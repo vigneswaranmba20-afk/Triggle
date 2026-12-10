@@ -277,7 +277,7 @@ def records():
                  "இரு கலப்புப் பகுதி வகைக்கெழுக்களும் «\\mathbb{R}^2»-இல் தொடர்ச்சியானவை என்பதால் கிளாராய்டின் தேற்றப்படி «f_{xy} = f_{yx}» எப்போதும் சமம்.")
            ],
            b("First and mixed partial derivatives:", "முதல் மற்றும் கலப்புப் பகுதி வகைக்கெழுக்கள்:",
-             r"\begin{aligned} f_x &= y^2\cos(xy^2) + 3x^2 e^{x^3+5y}, \quad f_y = 2xy\cos(xy^2) + 5e^{x^3+5y} \\ \dfrac{\partial^2 f}{\partial y \partial x} &= \dfrac{\partial^2 f}{\partial x \partial y} = 2y\cos(xy^2) - 2xy^3\sin(xy^2) + 15x^2 e^{x^3+5y} \end{aligned}")),
+             r"\begin{aligned} &f_x = y^2\cos(xy^2) \\ &\qquad + 3x^2 e^{x^3+5y} \\ &f_y = 2xy\cos(xy^2) \\ &\qquad + 5e^{x^3+5y} \\ &\dfrac{\partial^2 f}{\partial y \partial x} = \dfrac{\partial^2 f}{\partial x \partial y} \\ &\qquad = 2y\cos(xy^2) \\ &\qquad - 2xy^3\sin(xy^2) \\ &\qquad + 15x^2 e^{x^3+5y} \end{aligned}")),
 
         # Example 8.14
         ex(14,
@@ -334,7 +334,7 @@ def records():
                  "ஒவ்வொரு பகுதி வகைக்கெழுவிலும் மற்ற இரு மாறிகளும் மாறிலிகளாகக் கருதப்படுகின்றன.")
            ],
            b("The total differential is", "மொத்த வகையீடு",
-             r"dw = (2xy + z^2)\,dx + (2yz + x^2)\,dy + (2zx + y^2)\,dz")),
+             r"\begin{aligned} dw ={}& (2xy + z^2)\,dx \\ &+ (2yz + x^2)\,dy \\ &+ (2zx + y^2)\,dz \end{aligned}")),
 
         # Example 8.17
         ex(17,
@@ -393,7 +393,7 @@ def records():
                  "சார்பு மரத்தில் «g»-லிருந்து «t»-க்கு «x» மற்றும் «y» வழியே இரு பாதைகள் உள்ளன; ஒவ்வொன்றையும் பெருக்கிக் கூட்ட «dg/dt» கிடைக்கும்.")
            ],
            b("The total derivative is", "மொத்த வகைக்கெழு",
-             r"\dfrac{dg}{dt} = 6e^{6t} - (3t^2 + 2t)e^{3t} + (3e^{3t} + 2t)\cos(e^{3t} + t^2)"),
+             r"\begin{aligned} \dfrac{dg}{dt} ={}& 6e^{6t} \\ &- (3t^2 + 2t)e^{3t} \\ &+ (3e^{3t} + 2t) \\ &\quad\cdot\cos(e^{3t} + t^2) \end{aligned}"),
            figure=fig(
                "ex8-19-tree.svg",
                "Dependency tree for g(x, y) with x(t) and y(t).",
@@ -419,7 +419,7 @@ def records():
                  "நேரடிப் பிரதியிடல் சரிபார்ப்பு: «g(r,s) = 6r^2 - 4rs + s^2 + 4s»; இதன் பகுதி வகைக்கெழுக்கள் «12r - 4s» மற்றும் «2s - 4r + 4».")
            ],
            b("The partial derivatives are", "பகுதி வகைக்கெழுக்கள்",
-             r"\dfrac{\partial g}{\partial r} = 12r - 4s,\qquad \dfrac{\partial g}{\partial s} = 2s - 4r + 4"),
+             r"\begin{aligned} \dfrac{\partial g}{\partial r} &= 12r - 4s \\ \dfrac{\partial g}{\partial s} &= 2s - 4r + 4 \end{aligned}"),
            figure=fig(
                "ex8-20-tree.svg",
                "Dependency tree for g(x, y) with x(r, s) and y(r, s).",

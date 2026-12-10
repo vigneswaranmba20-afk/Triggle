@@ -12331,5 +12331,839 @@ window.SocratesGrade12 = {
       "question": "15",
       "marks": 1
     }
+  },
+  "g12-ch8-example-8.1": {
+    "diagram": null,
+    "planEn": "A tangent is a local substitute for a curve. Use the known function value and slope at 3 to predict a nearby value.",
+    "planTa": "வளைவரைக்கு அருகில் தொடுகோட்டைத் தோராயமாகப் பயன்படுத்தலாம். 3-இல் சார்பு மதிப்பையும் சாய்வையும் கொண்டு அருகிலுள்ள மதிப்பைக் காண்க.",
+    "checkEn": "The true square root is about 2.04939. The tangent estimate is slightly larger because the curve is concave down; at the base point both agree exactly.",
+    "checkTa": "உண்மையான வர்க்கமூலம் சுமார் 2.04939. வளைவு கீழ்நோக்கிக் குழிவானதால் தொடுகோட்டு மதிப்பீடு சற்று அதிகம்; அடிப்படைப் புள்ளியில் இரண்டும் சமம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Evaluate the function at the base point.",
+        "ta": "அடிப்படைப் புள்ளியில் சார்பு மதிப்பைக் காண்க.",
+        "math": [
+          "f(3)=\\sqrt4=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and calculate the tangent slope.",
+        "ta": "வகையிட்டு தொடுகோட்டுச் சாய்வைக் காண்க.",
+        "math": [
+          "f'(x)=\\frac1{2\\sqrt{1+x}}",
+          "f'(3)=\\frac14"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the tangent approximation and substitute 3.2.",
+        "ta": "தொடுகோட்டு நேரியல் தோராயத்தை எழுதி 3.2-ஐப் பிரதியிடுக.",
+        "math": [
+          "L(x)=2+\\frac{x-3}{4}",
+          "L(x)=\\frac{x+5}{4}",
+          "f(3.2)\\approx2+\\frac{0.2}{4}=2.05"
+        ]
+      }
+    ],
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 2
+    }
+  },
+  "g12-ch8-example-8.2": {
+    "diagram": null,
+    "planEn": "Choose the nearby perfect square 9, not 10, so the square root and tangent slope can be calculated without a calculator.",
+    "planTa": "அருகிலுள்ள முழு வர்க்கம் 9-ஐத் தேர்ந்தெடுக்க; அதன் வர்க்கமூலமும் தொடுகோட்டுச் சாய்வும் கணிப்பான் இல்லாமல் கிடைக்கும்.",
+    "checkEn": "Squaring the estimate gives about 9.20111, slightly above 9.2, consistent with the concave-down square-root graph.",
+    "checkTa": "மதிப்பீட்டின் வர்க்கம் சுமார் 9.20111; இது 9.2-ஐவிடச் சற்று அதிகம். வர்க்கமூல வளைவு கீழ்நோக்கிக் குழிவானதுடன் இது பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Choose the base point and calculate its slope.",
+        "ta": "அடிப்படைப் புள்ளியையும் அதன் சாய்வையும் காண்க.",
+        "math": [
+          "f(x)=\\sqrt x,\\quad x_0=9",
+          "f(9)=3,\\quad f'(9)=\\frac16"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the slope times the small increment.",
+        "ta": "சாய்வைச் சிறிய மாற்றத்தால் பெருக்கி அடிப்படை மதிப்புடன் கூட்டுக.",
+        "math": [
+          "\\Delta x=9.2-9=0.2",
+          "\\sqrt{9.2}\\approx3+\\frac{0.2}{6}",
+          "=\\frac{91}{30}\\approx3.03333"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-example-8.3": {
+    "diagram": null,
+    "planEn": "Estimate the change in surface area using its differential, then compare against the exact change, not the total surface area.",
+    "planTa": "புறப்பரப்பு மாற்றத்தை வகையீட்டால் மதிப்பிட்டு மொத்தப் பரப்புடன் அல்லாமல் உண்மை மாற்றத்துடன் ஒப்பிடுக.",
+    "checkEn": "Expanding the square adds a positive quadratic correction of «4\\pi(0.2)^2=0.16\\pi». This explains why the estimate is low.",
+    "checkTa": "வர்க்கத்தை விரித்தால் «4\\pi(0.2)^2=0.16\\pi» என்ற மிகை இருபடி உறுப்பு சேரும். எனவே தோராய மதிப்பு குறைவு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the sphere surface area and differentiate.",
+        "ta": "கோளப் புறப்பரப்பை எழுதி வகையிடுக.",
+        "math": [
+          "S=4\\pi r^2",
+          "dS=8\\pi r\\,dr"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the original radius and increment.",
+        "ta": "தொடக்க ஆரத்தையும் ஆர மாற்றத்தையும் பிரதியிடுக.",
+        "math": [
+          "r=5,\\quad dr=0.2",
+          "dS=8\\pi(5)(0.2)=8\\pi",
+          "\\Delta S\\approx8\\pi\\ \\text{cm}^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the exact increase and percentage error.",
+        "ta": "உண்மை அதிகரிப்பையும் சதவீதப் பிழையையும் காண்க.",
+        "math": [
+          "\\Delta S=4\\pi(5.2^2-5^2)",
+          "=8.16\\pi\\ \\text{cm}^2",
+          "\\frac{|8.16-8|}{8.16}\\times100",
+          "=\\frac{100}{51}\\%\\approx1.9608\\%"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-example-8.4": {
+    "diagram": null,
+    "planEn": "Height is fixed, so differentiate volume with respect to radius, not time. Relative error divides the difference by the exact increase; percentage error multiplies that ratio by 100.",
+    "planTa": "உயரம் மாறாததால் நேரத்தை அல்ல ஆரத்தைப் பொறுத்து வகையிடுக. உண்மை அதிகரிப்பால் பிழையை வகுத்தால் சார்புப் பிழை; அதை 100-ஆல் பெருக்கினால் சதவீதப் பிழை.",
+    "checkEn": "The omitted quadratic term is «20\\pi(0.1)^2=0.2\\pi». Adding it to the differential gives the exact increase.",
+    "checkTa": "விடுபட்ட இருபடி உறுப்பு «20\\pi(0.1)^2=0.2\\pi». இதை வகையீட்டுடன் கூட்டினால் உண்மை அதிகரிப்பு கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write volume in terms of radius alone.",
+        "ta": "கன அளவை ஆரத்தின் சார்பாக எழுதுக.",
+        "math": [
+          "V=\\pi r^2h=20\\pi r^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate and estimate the increase.",
+        "ta": "வகையிட்டு அதிகரிப்பை மதிப்பிடுக.",
+        "math": [
+          "dV=40\\pi r\\,dr",
+          "dV=40\\pi(10)(0.1)",
+          "\\Delta V\\approx40\\pi\\ \\text{cm}^3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the exact increase and the relative and percentage errors.",
+        "ta": "உண்மை அதிகரிப்பு, சார்புப் பிழை, சதவீதப் பிழை ஆகியவற்றைக் காண்க.",
+        "math": [
+          "\\Delta V=20\\pi(10.1^2-10^2)",
+          "=40.2\\pi\\ \\text{cm}^3",
+          "\\frac{0.2\\pi}{40.2\\pi}=\\frac1{201}",
+          "\\frac{100}{201}\\%\\approx0.498\\%"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-example-8.5": {
+    "diagram": null,
+    "planEn": "A differential is the derivative multiplied by the independent-variable change. Apply the derivative product rule before regrouping the factors.",
+    "planTa": "வகைக்கெழுவைச் சார்பற்ற மாறியின் மாற்றத்தால் பெருக்கினால் வகையீடு கிடைக்கும். முதலில் பெருக்கல் விதியைப் பயன்படுத்துக.",
+    "checkEn": "For example, choosing «f=x» and «g=x^2» gives «3x^2\\,dx» on both sides.",
+    "checkTa": "எடுத்துக்காட்டாக «f=x», «g=x^2» என எடுத்தால் இருபக்கமும் «3x^2\\,dx» கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Define the product and use the product rule.",
+        "ta": "பெருக்கலை வரையறுத்து பெருக்கல் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "h=fg",
+          "h'=fg'+gf'"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply by dx and identify the differential factors.",
+        "ta": "dx-ஆல் பெருக்கி வகையீட்டு உறுப்புகளைக் கண்டறிக.",
+        "math": [
+          "dh=fg'\\,dx+gf'\\,dx",
+          "df=f'\\,dx,\\quad dg=g'\\,dx",
+          "d(fg)=f\\,dg+g\\,df"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-example-8.6": {
+    "diagram": null,
+    "planEn": "The derivative measures slope; the differential includes the input change dx. Differentiate each term, then multiply by dx.",
+    "planTa": "வகைக்கெழு சாய்வைக் குறிக்கும்; வகையீட்டில் dx என்ற உள்ளீட்டு மாற்றமும் இடம்பெறும். ஒவ்வொரு உறுப்பையும் வகையிட்டு dx-ஆல் பெருக்குக.",
+    "checkEn": "At zero the slope is one, so the local differential is dx. Both terms are differentiable everywhere on the real line.",
+    "checkTa": "பூச்சியத்தில் சாய்வு ஒன்று; எனவே அங்குள்ள வகையீடு dx. இரு உறுப்புகளும் மெய்யெண் கோட்டில் எங்கும் வகையிடத்தக்கவை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the two terms separately.",
+        "ta": "இரு உறுப்புகளையும் தனித்தனியே வகையிடுக.",
+        "math": [
+          "g(x)=x^2+\\sin x",
+          "g'(x)=2x+\\cos x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply the derivative by the input differential.",
+        "ta": "வகைக்கெழுவை உள்ளீட்டு வகையீட்டால் பெருக்குக.",
+        "math": [
+          "dg=(2x+\\cos x)\\,dx"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-example-8.7": {
+    "diagram": null,
+    "planEn": "A shrinking sphere has a negative radius change. The volume differential is surface area times that signed change; the requested amount of decrease is positive.",
+    "planTa": "சுருங்கும் கோளத்தின் ஆர மாற்றம் எதிர்மம். புறப்பரப்பை ஆர மாற்றத்தால் பெருக்கினால் கன அளவு வகையீடு கிடைக்கும். குறையும் அளவை மிகை எண்ணாகக் குறிப்பிடுக.",
+    "checkEn": "The exact decrease is «\\frac43\\pi(10^3-9.9^3)», about «39.6013\\pi», slightly smaller than the linear estimate.",
+    "checkTa": "உண்மை குறைவு «\\frac43\\pi(10^3-9.9^3)», சுமார் «39.6013\\pi»; இது நேரியல் மதிப்பீட்டைவிடச் சற்றுக் குறைவு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write volume and differentiate with respect to radius.",
+        "ta": "கன அளவை எழுதி ஆரத்தைப் பொறுத்து வகையிடுக.",
+        "math": [
+          "V=\\frac43\\pi r^3",
+          "dV=4\\pi r^2\\,dr"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the signed radius decrease.",
+        "ta": "ஆரக் குறைவை எதிர்க்குறியுடன் பிரதியிடுக.",
+        "math": [
+          "r=10,\\quad dr=-0.1",
+          "dV=4\\pi(10)^2(-0.1)=-40\\pi"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the magnitude of the decrease.",
+        "ta": "குறையும் அளவைக் குறிப்பிடுக.",
+        "math": [
+          "40\\pi\\ \\text{cm}^3"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "June 2025",
+      "question": "37",
+      "marks": 3
+    }
+  },
+  "g12-ch8-example-8.8": {
+    "diagram": null,
+    "planEn": "A quotient of continuous polynomials is continuous wherever its denominator is not zero. Choose an arbitrary point, not just the origin.",
+    "planTa": "தொடர்ச்சியான பல்லுறுப்புக்கோவைகளின் ஈவில் பகுதி பூச்சியமற்ற இடங்களில் தொடர்ச்சி கிடைக்கும். ஆதியை மட்டும் அல்லாமல் ஏதேனும் ஒரு புள்ளியை எடுத்துக்கொள்க.",
+    "checkEn": "The denominator is at least one even at the origin, so there are no exceptional points.",
+    "checkTa": "ஆதியிலும் பகுதி குறைந்தது ஒன்று; எனவே விலக்க வேண்டிய புள்ளி இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Check the denominator at an arbitrary real point.",
+        "ta": "ஏதேனும் ஒரு மெய்யெண் புள்ளியில் பகுதியைச் சரிபார்க்கவும்.",
+        "math": [
+          "a^2+b^2+1\\ge1>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the quotient limit rule.",
+        "ta": "ஈவின் எல்லை விதியைப் பயன்படுத்துக.",
+        "math": [
+          "\\lim_{(x,y)\\to(a,b)}f(x,y)",
+          "=\\frac{3a-5b+8}{a^2+b^2+1}=f(a,b)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Conclude continuity since the point was arbitrary.",
+        "ta": "புள்ளி ஏதேனும் ஒன்றாக இருப்பதால் முழுத்தளத்திலும் தொடர்ச்சி என நிறுவுக.",
+        "math": [
+          "\\mathbb R^2"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-example-8.9": {
+    "diagram": null,
+    "planEn": "Away from the origin the denominator is positive. At the origin two different approaching paths with unequal limits disprove existence of a two-variable limit.",
+    "planTa": "ஆதியைத் தவிர பகுதி மிகையாகும். ஆதியில் இரு வேறுபட்ட அணுகும் பாதைகளில் எல்லைகள் சமமில்லாவிட்டால் இருமாறி எல்லை இல்லை.",
+    "checkEn": "The x-axis gives zero, but the diagonal gives one half. Checking only the two coordinate axes would miss the discontinuity.",
+    "checkTa": "x-அச்சில் பூச்சியம்; மூலைவிட்டத்தில் அரை. இரு ஆய அச்சுகளை மட்டும் சோதித்தால் தொடர்ச்சியின்மை தெரியாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Show continuity at every nonzero point by the quotient rule.",
+        "ta": "ஆதி அல்லாத எல்லாப் புள்ளிகளிலும் ஈவு விதியால் தொடர்ச்சியை நிறுவுக.",
+        "math": [
+          "a^2+b^2>0\\quad((a,b)\\ne(0,0))",
+          "\\lim_{(x,y)\\to(a,b)}f(x,y)=f(a,b)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Approach the origin on the x-axis.",
+        "ta": "x-அச்சு வழியாக ஆதியை அணுகுக.",
+        "math": [
+          "f(x,0)=0\\quad(x\\ne0)",
+          "\\lim_{x\\to0}f(x,0)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Approach along the diagonal and compare.",
+        "ta": "மூலைவிட்டம் வழியாக அணுகி ஒப்பிடுக.",
+        "math": [
+          "f(x,x)=\\frac{x^2}{2x^2}=\\frac12",
+          "0\\ne\\frac12"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-example-8.10": {
+    "diagram": null,
+    "planEn": "Testing a few paths cannot prove a two-variable limit. Bound the absolute value by a quantity that tends to zero along every approach.",
+    "planTa": "சில பாதைகளை மட்டும் சோதித்தால் இருமாறி எல்லையை நிறுவ முடியாது. எல்லாப் பாதைகளிலும் பூச்சியத்தை அணுகும் அளவால் தனிமதிப்பை வரம்பிடுக.",
+    "checkEn": "The bound comes from «(|x|-|y|)^2\\ge0». Because x tends to zero on every approach to the origin, this establishes the full limit.",
+    "checkTa": "«(|x|-|y|)^2\\ge0» என்பதால் வரம்பு கிடைக்கிறது. ஆதியை அணுகும் எல்லாப் பாதைகளிலும் x பூச்சியத்தை அணுகுவதால் முழு எல்லையும் நிறுவப்படுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the inequality to bound the absolute value.",
+        "ta": "சமனிலையால் தனிமதிப்பை வரம்பிடுக.",
+        "math": [
+          "2|xy|\\le x^2+y^2",
+          "|g(x,y)|=\\frac{2|xy||x|}{x^2+y^2}",
+          "0\\le |g(x,y)|\\le |x|"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the squeeze theorem at the origin.",
+        "ta": "ஆதியில் நெருக்கல் தேற்றத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\lim_{(x,y)\\to(0,0)}|x|=0",
+          "\\lim_{(x,y)\\to(0,0)}g(x,y)=0",
+          "=g(0,0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the nonzero denominator to establish continuity elsewhere.",
+        "ta": "மற்ற புள்ளிகளில் பூச்சியமற்ற பகுதியால் தொடர்ச்சியை நிறுவுக.",
+        "math": [
+          "x^2+y^2>0\\quad((x,y)\\ne(0,0))"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-example-8.11": {
+    "diagram": null,
+    "planEn": "Partial derivatives vary only one coordinate at a time. Continuity requires the function to approach its assigned value along every path.",
+    "planTa": "பகுதி வகைக்கெழுவில் ஒரு ஆயம் மட்டும் மாறும். தொடர்ச்சிக்கு எல்லாப் பாதைகளிலும் சார்பு கொடுக்கப்பட்ட மதிப்பை அணுக வேண்டும்.",
+    "checkEn": "The function stays at one on either axis but equals zero on the diagonal away from the origin. Existence of both partial derivatives does not imply continuity.",
+    "checkTa": "இரு அச்சுகளிலும் சார்பு ஒன்று; ஆதியைத் தவிர மூலைவிட்டத்தில் பூச்சியம். இரு பகுதி வகைக்கெழுக்களும் இருப்பதால் மட்டும் தொடர்ச்சி கிடைக்காது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Compute the x partial by definition.",
+        "ta": "வரையறையால் x பகுதி வகைக்கெழுவைக் காண்க.",
+        "math": [
+          "f_x(0,0)=\\lim_{h\\to0}\\frac{f(h,0)-f(0,0)}h",
+          "=\\lim_{h\\to0}\\frac{1-1}h=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the y partial by definition.",
+        "ta": "வரையறையால் y பகுதி வகைக்கெழுவைக் காண்க.",
+        "math": [
+          "f_y(0,0)=\\lim_{k\\to0}\\frac{f(0,k)-f(0,0)}k",
+          "=\\lim_{k\\to0}\\frac{1-1}k=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Test continuity along the diagonal.",
+        "ta": "மூலைவிட்டப் பாதையில் தொடர்ச்சியைச் சோதிக்கவும்.",
+        "math": [
+          "f(t,t)=0\\quad(t\\ne0)",
+          "\\lim_{t\\to0}f(t,t)=0\\ne1=f(0,0)"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-example-8.12": {
+    "diagram": null,
+    "planEn": "Hold y fixed for the x partial and x fixed for the y partial. Notice that the requested evaluation points are different.",
+    "planTa": "x-ஐப் பொறுத்து வகையிடும்போது y மாறிலி; y-ஐப் பொறுத்து வகையிடும்போது x மாறிலி. கொடுக்கப்பட்ட மதிப்பீட்டுப் புள்ளிகள் வேறுபட்டவை.",
+    "checkEn": "Fixing «y=3» gives «3x^3+9x+7», whose derivative at «-1» is 18. Fixing «x=-2» gives «-8y-2y^2+7», whose derivative at 1 is «-12».",
+    "checkTa": "«y=3» எனக் கொண்டால் «3x^3+9x+7»; «-1»-இல் வகைக்கெழு 18. «x=-2» எனக் கொண்டால் «-8y-2y^2+7»; 1-இல் வகைக்கெழு «-12».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Hold y fixed and evaluate the first derivative.",
+        "ta": "y-ஐ மாறிலியாகக் கொண்டு முதல் பகுதி வகைக்கெழுவை மதிப்பிடுக.",
+        "math": [
+          "F_x=3x^2y+y^2",
+          "F_x(-1,3)=9+9=18"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Hold x fixed and evaluate the second derivative.",
+        "ta": "x-ஐ மாறிலியாகக் கொண்டு இரண்டாம் பகுதி வகைக்கெழுவை மதிப்பிடுக.",
+        "math": [
+          "F_y=x^3+2xy",
+          "F_y(-2,1)=-8-4=-12"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-example-8.13": {
+    "diagram": null,
+    "planEn": "Use the chain rule on each term. For a mixed derivative, calculate the inner partial first, then differentiate in the other variable. The trigonometric products also require the product rule.",
+    "planTa": "ஒவ்வொரு உறுப்புக்கும் சங்கிலி விதியைப் பயன்படுத்துக. கலப்பு வகைக்கெழுவில் முதலில் உட்புறப் பகுதி வகைக்கெழுவையும் பின்னர் மற்ற மாறியைப் பொறுத்த வகைக்கெழுவையும் காண்க. முக்கோணவியல் பெருக்கல்களுக்கு பெருக்கல் விதியும் தேவை.",
+    "checkEn": "The functions are smooth on the real plane, so the mixed partials agree. At (0,1) both mixed formulas give 2.",
+    "checkTa": "சார்புகள் மெய்த்தளத்தில் மென்மையானவை; எனவே கலப்பு வகைக்கெழுக்கள் சமம். (0,1)-இல் இரு கலப்பு வகைக்கெழுக்களும் 2 தருகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the x partial using the chain rule.",
+        "ta": "சங்கிலி விதியால் x பகுதி வகைக்கெழுவைக் காண்க.",
+        "math": [
+          "\\begin{aligned}f_x={}&y^2\\cos(xy^2)\\\\&+3x^2e^{x^3+5y}\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the y partial with x held fixed.",
+        "ta": "x-ஐ மாறிலியாகக் கொண்டு y பகுதி வகைக்கெழுவைக் காண்க.",
+        "math": [
+          "\\begin{aligned}f_y={}&2xy\\cos(xy^2)\\\\&+5e^{x^3+5y}\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the x partial in y using the product rule.",
+        "ta": "x பகுதி வகைக்கெழுவை y-ஐப் பொறுத்து பெருக்கல் விதியால் வகையிடுக.",
+        "math": [
+          "\\partial_y(y^2\\cos(xy^2))",
+          "=2y\\cos(xy^2)-2xy^3\\sin(xy^2)",
+          "\\partial_y(3x^2e^{x^3+5y})",
+          "=15x^2e^{x^3+5y}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the y partial in x independently.",
+        "ta": "y பகுதி வகைக்கெழுவை x-ஐப் பொறுத்துத் தனியாக வகையிடுக.",
+        "math": [
+          "\\partial_x(2xy\\cos(xy^2))",
+          "=2y\\cos(xy^2)-2xy^3\\sin(xy^2)",
+          "\\partial_x(5e^{x^3+5y})=15x^2e^{x^3+5y}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the common mixed partial derivative.",
+        "ta": "பொதுக் கலப்பு பகுதி வகைக்கெழுவைக் குறிப்பிடுக.",
+        "math": [
+          "f_{xy}=f_{yx}",
+          "\\begin{aligned} &=2y\\cos(xy^2)\\\\ &\\quad-2xy^3\\sin(xy^2)\\\\ &\\quad+15x^2e^{x^3+5y}\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-example-8.14": {
+    "diagram": null,
+    "planEn": "The fraction depends only on y, so its x derivative is zero. The mixed partials come entirely from the product xy.",
+    "planTa": "பின்னம் y-ஐ மட்டுமே பொறுத்தது; அதன் x வகைக்கெழு பூச்சியம். கலப்பு வகைக்கெழுக்கள் xy உறுப்பிலிருந்து மட்டுமே கிடைக்கும்.",
+    "checkEn": "Writing the function as «xy+H(y)» shows that the x derivative of the second term always vanishes, regardless of its complexity.",
+    "checkTa": "சார்பை «xy+H(y)» என எழுதினால் இரண்டாம் உறுப்பின் x வகைக்கெழு எப்போதும் பூச்சியம் என்பது தெளிவாகும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate first in x, then in y.",
+        "ta": "முதலில் x-ஐப் பொறுத்தும் பின்னர் y-ஐப் பொறுத்தும் வகையிடுக.",
+        "math": [
+          "w_x=y",
+          "\\frac{\\partial^2w}{\\partial y\\partial x}=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the quotient rule to find the y partial.",
+        "ta": "ஈவு விதியால் y பகுதி வகைக்கெழுவைக் காண்க.",
+        "math": [
+          "w_y=x+\\frac{e^y(y^2+1-2y)}{(y^2+1)^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate that result in x.",
+        "ta": "இம்முடிவை x-ஐப் பொறுத்து வகையிடுக.",
+        "math": [
+          "\\frac{\\partial^2w}{\\partial x\\partial y}=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-example-8.15": {
+    "diagram": null,
+    "planEn": "A harmonic function has a zero sum of its pure second partial derivatives. Compute the x and y second derivatives separately, not mixed derivatives.",
+    "planTa": "இசைவுச் சார்பின் இரு தனித்த இரண்டாம் பகுதி வகைக்கெழுக்களின் கூட்டுத்தொகை பூச்சியம். கலப்பு வகைக்கெழுக்கள் அல்லாமல் x, y இரண்டாம் வகைக்கெழுக்களைக் காண்க.",
+    "checkEn": "The second x derivative multiplies the original function by «-4», while the second y derivative multiplies it by «+4». They cancel at every real point.",
+    "checkTa": "இரண்டாம் x வகைக்கெழு மூலச் சார்பை «-4»-ஆலும் இரண்டாம் y வகைக்கெழு «+4»-ஆலும் பெருக்குகிறது. எல்லா மெய்யெண் புள்ளிகளிலும் இவை நீங்குகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the first and second x partials.",
+        "ta": "முதல் மற்றும் இரண்டாம் x பகுதி வகைக்கெழுக்களைக் காண்க.",
+        "math": [
+          "u_x=-2e^{-2y}\\sin(2x)",
+          "u_{xx}=-4e^{-2y}\\cos(2x)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the first and second y partials.",
+        "ta": "முதல் மற்றும் இரண்டாம் y பகுதி வகைக்கெழுக்களைக் காண்க.",
+        "math": [
+          "u_y=-2e^{-2y}\\cos(2x)",
+          "u_{yy}=4e^{-2y}\\cos(2x)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the second partials and conclude.",
+        "ta": "இரண்டாம் பகுதி வகைக்கெழுக்களைக் கூட்டி முடிவைக் கூறுக.",
+        "math": [
+          "u_{xx}+u_{yy}=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-example-8.16": {
+    "diagram": null,
+    "planEn": "A total differential adds the contribution of each independent input change. Find each partial derivative while the other two variables remain fixed.",
+    "planTa": "மொத்த வகையீடு ஒவ்வொரு சார்பற்ற உள்ளீட்டு மாற்றத்தின் பங்களிப்பையும் கூட்டுகிறது. ஒவ்வொரு பகுதி வகைக்கெழுவிலும் மற்ற இரு மாறிகளையும் மாறிலியாகக் கொள்க.",
+    "checkEn": "If only x changes, setting dy and dz to zero gives «dw=(2xy+z^2)\\,dx», exactly the ordinary differential with y and z fixed.",
+    "checkTa": "x மட்டும் மாறினால் dy, dz பூச்சியம். «dw=(2xy+z^2)\\,dx» கிடைக்கும்; இது y, z மாறிலியாகக் கொண்ட சாதாரண வகையீட்டுடன் பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find all three partial derivatives.",
+        "ta": "மூன்று பகுதி வகைக்கெழுக்களையும் காண்க.",
+        "math": [
+          "w_x=2xy+z^2",
+          "w_y=x^2+2yz",
+          "w_z=y^2+2zx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply each slope by its own input differential and add.",
+        "ta": "ஒவ்வொரு சாய்வையும் அதற்குரிய மாறியின் வகையீட்டால் பெருக்கிக் கூட்டுக.",
+        "math": [
+          "dw=w_x\\,dx+w_y\\,dy+w_z\\,dz",
+          "\\begin{aligned}dw={}&(2xy+z^2)\\,dx\\\\&+(x^2+2yz)\\,dy\\\\&+(y^2+2zx)\\,dz\\end{aligned}"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "June 2025",
+      "question": "27",
+      "marks": 2
+    }
+  },
+  "g12-ch8-example-8.17": {
+    "diagram": null,
+    "planEn": "The linear approximation is the function value at the base point plus one slope-times-displacement term for each variable. Evaluate every slope at the same base point.",
+    "planTa": "நேரியல் தோராயத்தில் அடிப்படைப் புள்ளியின் மதிப்புடன் ஒவ்வொரு மாறிக்கும் சாய்வு-மாற்ற உறுப்பு சேரும். அனைத்துச் சாய்வுகளையும் அதே புள்ளியில் மதிப்பிடுக.",
+    "checkEn": "The final line returns 6 at «(2,-1,0)»; its slopes are «5,-2,3», exactly the original partial derivatives there.",
+    "checkTa": "இறுதி நேரியல் கோவை «(2,-1,0)»-இல் 6 தருகிறது. அதன் சாய்வுகள் «5,-2,3»; இவை அப்புள்ளியில் மூலச் சார்பின் பகுதி வகைக்கெழுக்களுடன் சமம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Evaluate the function at the given base point.",
+        "ta": "கொடுக்கப்பட்ட அடிப்படைப் புள்ளியில் சார்பு மதிப்பைக் காண்க.",
+        "math": [
+          "U(2,-1,0)=4+2+0=6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find and evaluate the three partial derivatives.",
+        "ta": "மூன்று பகுதி வகைக்கெழுக்களையும் கண்டறிந்து மதிப்பிடுக.",
+        "math": [
+          "U_x=2x-y,\\quad U_x(2,-1,0)=5",
+          "U_y=-x,\\quad U_y(2,-1,0)=-2",
+          "U_z=3\\cos z,\\quad U_z(2,-1,0)=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the linear approximation formula and simplify.",
+        "ta": "நேரியல் தோராயச் சூத்திரத்தைப் பயன்படுத்திச் சுருக்குக.",
+        "math": [
+          "L=6+5(x-2)-2(y+1)+3z",
+          "L=5x-2y+3z-6"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-example-8.18": {
+    "diagram": null,
+    "planEn": "Verify the chain rule by two methods: substitute the parametrization first, then independently calculate the derivative along the two paths through x and y.",
+    "planTa": "சங்கிலி விதியை இரு முறைகளில் சரிபார்க்கவும்: முதலில் துணையலகுச் சார்புகளைப் பிரதியிடுக; பின்னர் x, y வழிகளால் தனியாக வகைக்கெழுவைக் காண்க.",
+    "checkEn": "Double-angle identities give the composed function «-\\frac12+\\frac32\\cos2t+\\sin2t». Its derivative «-3\\sin2t+2\\cos2t» agrees with both calculations.",
+    "checkTa": "இரட்டைக் கோண முற்றொருமைகளால் இணைப்புச் சார்பு «-\\frac12+\\frac32\\cos2t+\\sin2t». அதன் வகைக்கெழு «-3\\sin2t+2\\cos2t» இரு கணக்குகளுடனும் பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute the parametrization.",
+        "ta": "துணையலகுச் சார்புகளைப் பிரதியிடுக.",
+        "math": [
+          "\\begin{aligned}F(t)={}&\\cos^2t-2\\sin^2t\\\\&+2\\cos t\\sin t\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate directly with respect to t.",
+        "ta": "நேரடியாக t-ஐப் பொறுத்து வகையிடுக.",
+        "math": [
+          "\\begin{aligned}\\frac{dF}{dt}={}&-6\\cos t\\sin t\\\\&+2(\\cos^2t-\\sin^2t)\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the outer and inner derivatives.",
+        "ta": "வெளிப்புற மற்றும் உட்புற வகைக்கெழுக்களைக் காண்க.",
+        "math": [
+          "F_x=2x+2y,\\quad F_y=2x-4y",
+          "x'=-\\sin t,\\quad y'=\\cos t"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the chain rule and substitute.",
+        "ta": "சங்கிலி விதியைப் பயன்படுத்திப் பிரதியிடுக.",
+        "math": [
+          "F_xx'+F_yy'",
+          "=-2(\\cos t+\\sin t)\\sin t",
+          "\\quad+(2\\cos t-4\\sin t)\\cos t"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Simplify and compare both derivatives.",
+        "ta": "சுருக்கி இரு வகைக்கெழுக்களையும் ஒப்பிடுக.",
+        "math": [
+          "\\begin{aligned}F_xx'+F_yy'={}&-6\\cos t\\sin t\\\\&+2(\\cos^2t-\\sin^2t)\\\\&=\\frac{dF}{dt}\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-example-8.19": {
+    "diagram": null,
+    "planEn": "The input t affects g through both x and y. Multiply the derivatives along each branch and add; substitute the inner functions at the end.",
+    "planTa": "t ஆனது x, y என்ற இரு வழிகளில் g-ஐப் பாதிக்கிறது. ஒவ்வொரு வழியிலும் வகைக்கெழுக்களைப் பெருக்கிக் கூட்டுக; இறுதியில் உட்புறச் சார்புகளைப் பிரதியிடுக.",
+    "checkEn": "Direct substitution gives «g(t)=e^{6t}-t^2e^{3t}+\\sin(e^{3t}+t^2)». Differentiating these three terms independently reproduces the answer.",
+    "checkTa": "நேரடிப் பிரதியிடலால் «g(t)=e^{6t}-t^2e^{3t}+\\sin(e^{3t}+t^2)» கிடைக்கும். இம்மூன்று உறுப்புகளையும் தனியாக வகையிட்டாலும் அதே விடை கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate g in each of its two inputs.",
+        "ta": "g-ஐ இரு உள்ளீடுகளையும் பொறுத்துத் தனித்தனியே வகையிடுக.",
+        "math": [
+          "g_x=2x-y+\\cos(x+y)",
+          "g_y=-x+\\cos(x+y)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the inner derivatives.",
+        "ta": "உட்புற வகைக்கெழுக்களைக் காண்க.",
+        "math": [
+          "x'=3e^{3t},\\quad y'=2t"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add contributions from the two paths.",
+        "ta": "இரு வழிகளின் பங்களிப்புகளையும் கூட்டுக.",
+        "math": [
+          "\\frac{dg}{dt}=g_xx'+g_yy'",
+          "=(2x-y+\\cos(x+y))3e^{3t}",
+          "\\quad+(-x+\\cos(x+y))2t"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Substitute and factor common terms.",
+        "ta": "பிரதியிட்டுப் பொது உறுப்புகளைக் காரணிப்படுத்துக.",
+        "math": [
+          "\\begin{aligned}\\frac{dg}{dt}={}&6e^{6t}\\\\&-(3t^2+2t)e^{3t}\\\\&+(3e^{3t}+2t)\\\\&\\quad\\cdot\\cos(e^{3t}+t^2)\\end{aligned}"
+        ]
+      }
+    ],
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 1
+    }
+  },
+  "g12-ch8-example-8.20": {
+    "diagram": null,
+    "planEn": "Both r and s affect x and y. For each partial derivative, add the products along its two paths and hold the other independent input fixed.",
+    "planTa": "r, s இரண்டும் x, y-ஐப் பாதிக்கின்றன. ஒவ்வொரு பகுதி வகைக்கெழுவுக்கும் இரு வழிகளின் பெருக்கல்களைக் கூட்டுக; மற்ற சார்பற்ற மாறியை மாறிலியாகக் கொள்க.",
+    "checkEn": "Direct substitution gives «g=6r^2-4rs+s^2+4s». Ordinary partial differentiation of this polynomial gives the same two answers.",
+    "checkTa": "நேரடிப் பிரதியிடலால் «g=6r^2-4rs+s^2+4s». இப்பல்லுறுப்புக்கோவையின் பகுதி வகைக்கெழுக்களும் அதே விடைகளைத் தருகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the two outer partial derivatives.",
+        "ta": "இரு வெளிப்புறப் பகுதி வகைக்கெழுக்களைக் காண்க.",
+        "math": [
+          "g_x=2x,\\quad g_y=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the four inner partial derivatives.",
+        "ta": "நான்கு உட்புறப் பகுதி வகைக்கெழுக்களைக் காண்க.",
+        "math": [
+          "x_r=2,\\quad y_r=2r",
+          "x_s=-1,\\quad y_s=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the two paths for r and substitute x.",
+        "ta": "r-க்கான இரு வழிகளையும் கூட்டி x-ஐப் பிரதியிடுக.",
+        "math": [
+          "g_r=g_xx_r+g_yy_r",
+          "=4x+4r=12r-4s"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Repeat for s and simplify.",
+        "ta": "s-க்கும் இதே முறையைப் பயன்படுத்திச் சுருக்குக.",
+        "math": [
+          "g_s=g_xx_s+g_yy_s",
+          "=-2x+4=2s-4r+4"
+        ]
+      }
+    ],
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 1
+    }
+  },
+  "g12-ch8-example-8.21": {
+    "diagram": null,
+    "planEn": "Homogeneity describes the effect of multiplying every input by the same factor. The numerator has degree two and the denominator degree one, predicting degree one.",
+    "planTa": "எல்லா உள்ளீடுகளும் ஒரே காரணியால் பெருக்கப்படும்போது சார்பு எவ்வாறு மாறுகிறது என்பதே ஒருபடித்தன்மை. தொகுதியின் படி இரண்டு; பகுதியின் படி ஒன்று; எனவே படி ஒன்று கிடைக்கும் என எதிர்பார்க்கலாம்.",
+    "checkEn": "At (1,0) the value is one third; at (2,0) it is two thirds. The proof requires a nonzero denominator and a scale preserving the domain.",
+    "checkTa": "(1,0)-இல் மதிப்பு மூன்றில் ஒன்று; (2,0)-இல் மூன்றில் இரண்டு. பகுதி பூச்சியமற்றதாகவும் அளவுமாற்றம் வரையறுக்களத்தைப் பாதுகாப்பதாகவும் இருக்க வேண்டும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Scale both inputs by a common nonzero factor.",
+        "ta": "இரு உள்ளீடுகளையும் ஒரே பூச்சியமற்ற காரணியால் பெருக்குக.",
+        "math": [
+          "F(\\lambda x,\\lambda y)",
+          "=\\frac{\\lambda^2(x^2+5xy-10y^2)}{\\lambda(3x+7y)}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Cancel and identify the homogeneous degree.",
+        "ta": "சுருக்கி ஒருபடித்தன்மையின் படியைக் கண்டறிக.",
+        "math": [
+          "F(\\lambda x,\\lambda y)=\\lambda F(x,y)",
+          "n=1"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2025",
+      "question": "26",
+      "marks": 2
+    }
+  },
+  "g12-ch8-example-8.22": {
+    "diagram": null,
+    "planEn": "The inverse sine itself is not homogeneous. Take sine on both sides, find the degree of the resulting quotient, and apply Euler’s theorem followed by the chain rule.",
+    "planTa": "தலைகீழ் சைன் தானாகவே ஒருபடிச் சார்பு அல்ல. இருபக்கமும் சைன் எடுத்து ஈவின் படியைக் கண்டறிந்து ஆய்லர் தேற்றத்தையும் சங்கிலி விதியையும் பயன்படுத்துக.",
+    "checkEn": "The argument scales by the square root of a positive scale factor, explaining the coefficient one half. The proof holds at differentiable points in the domain where cos u is nonzero.",
+    "checkTa": "மிகை அளவுக்காரணியின் வர்க்கமூலத்தால் ஈவு மாறுகிறது; எனவே அரை என்ற குணகம் கிடைக்கிறது. வரையறுக்களத்தில் cos u பூச்சியமற்ற வகையிடத்தக்க புள்ளிகளில் நிரூபணம் பொருந்தும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Take sine of both sides and name the quotient.",
+        "ta": "இருபக்கமும் சைன் எடுத்து ஈவுக்குப் பெயரிடுக.",
+        "math": [
+          "v=\\sin u=\\frac{x+y}{\\sqrt x+\\sqrt y}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Scale both variables by a positive factor.",
+        "ta": "இரு மாறிகளையும் மிகை காரணியால் பெருக்குக.",
+        "math": [
+          "v(\\lambda x,\\lambda y)",
+          "=\\frac{\\lambda(x+y)}{\\sqrt\\lambda(\\sqrt x+\\sqrt y)}",
+          "=\\lambda^{1/2}v(x,y)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply Euler’s theorem for degree one half.",
+        "ta": "அரைப் படிக்கான ஆய்லர் தேற்றத்தைப் பயன்படுத்துக.",
+        "math": [
+          "xv_x+yv_y=\\frac12v"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the chain rule for the sine.",
+        "ta": "சைன் சார்புக்குச் சங்கிலி விதியைப் பயன்படுத்துக.",
+        "math": [
+          "v_x=\\cos u\\,u_x,\\quad v_y=\\cos u\\,u_y",
+          "\\cos u(xu_x+yu_y)=\\frac12\\sin u"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide by the nonzero cosine.",
+        "ta": "பூச்சியமற்ற கொசைனால் வகுக்குக.",
+        "math": [
+          "x\\frac{\\partial u}{\\partial x}+y\\frac{\\partial u}{\\partial y}=\\frac12\\tan u"
+        ]
+      }
+    ]
   }
 };
