@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 264" width="360" height="264" role="img" aria-label="Function and tangent at (27, 3)">
+<rect width="360" height="264" rx="8" fill="#fff"/>
+<defs><clipPath id="plot"><rect x="48" y="40" width="284" height="158"/></clipPath></defs>
+<text x="48" y="24" text-anchor="start" font-family="system-ui,sans-serif" font-weight="600" font-size="15" fill="#166353">y = ∛x</text>
+<line x1="48" y1="40" x2="48" y2="198" stroke="#E2E9E4" stroke-width="1.6" />
+<text x="48" y="216" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="12" fill="#3D4546">15</text>
+<line x1="119" y1="40" x2="119" y2="198" stroke="#E2E9E4" stroke-width="1.6" />
+<text x="119" y="216" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="12" fill="#3D4546">21</text>
+<line x1="190" y1="40" x2="190" y2="198" stroke="#E2E9E4" stroke-width="1.6" />
+<text x="190" y="216" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="12" fill="#3D4546">27</text>
+<line x1="261" y1="40" x2="261" y2="198" stroke="#E2E9E4" stroke-width="1.6" />
+<text x="261" y="216" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="12" fill="#3D4546">33</text>
+<line x1="332" y1="40" x2="332" y2="198" stroke="#E2E9E4" stroke-width="1.6" />
+<text x="332" y="216" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="12" fill="#3D4546">39</text>
+<line x1="48" y1="184.26086956521738" x2="332" y2="184.26086956521738" stroke="#E2E9E4" stroke-width="1.6" />
+<text x="42" y="188.26086956521738" text-anchor="end" font-family="system-ui,sans-serif" font-weight="600" font-size="12" fill="#3D4546">2.5</text>
+<line x1="48" y1="115.56521739130433" x2="332" y2="115.56521739130433" stroke="#E2E9E4" stroke-width="1.6" />
+<text x="42" y="119.56521739130433" text-anchor="end" font-family="system-ui,sans-serif" font-weight="600" font-size="12" fill="#3D4546">3</text>
+<line x1="48" y1="46.86956521739128" x2="332" y2="46.86956521739128" stroke="#E2E9E4" stroke-width="1.6" />
+<text x="42" y="50.86956521739128" text-anchor="end" font-family="system-ui,sans-serif" font-weight="600" font-size="12" fill="#3D4546">3.5</text>
+<line x1="48" y1="198" x2="338" y2="198" stroke="#3D4546" stroke-width="1.6" />
+<line x1="48" y1="198" x2="48" y2="34" stroke="#3D4546" stroke-width="1.6" />
+<text x="345" y="213" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="14" fill="#3D4546">x</text>
+<text x="23" y="36" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="14" fill="#3D4546">y</text>
+<g clip-path="url(#plot)">
+<path d="M48.00 188.90 L50.37 187.40 L52.73 185.92 L55.10 184.44 L57.47 182.98 L59.83 181.53 L62.20 180.10 L64.57 178.67 L66.93 177.26 L69.30 175.86 L71.67 174.47 L74.03 173.09 L76.40 171.72 L78.77 170.36 L81.13 169.01 L83.50 167.67 L85.87 166.34 L88.23 165.02 L90.60 163.71 L92.97 162.41 L95.33 161.12 L97.70 159.84 L100.07 158.57 L102.43 157.30 L104.80 156.05 L107.17 154.80 L109.53 153.56 L111.90 152.33 L114.27 151.11 L116.63 149.89 L119.00 148.69 L121.37 147.49 L123.73 146.30 L126.10 145.11 L128.47 143.93 L130.83 142.76 L133.20 141.60 L135.57 140.44 L137.93 139.29 L140.30 138.15 L142.67 137.02 L145.03 135.89 L147.40 134.76 L149.77 133.65 L152.13 132.54 L154.50 131.43 L156.87 130.34 L159.23 129.24 L161.60 128.16 L163.97 127.08 L166.33 126.00 L168.70 124.94 L171.07 123.87 L173.43 122.82 L175.80 121.76 L178.17 120.72 L180.53 119.68 L182.90 118.64 L185.27 117.61 L187.63 116.59 L190.00 115.57 L192.37 114.55 L194.73 113.54 L197.10 112.53 L199.47 111.53 L201.83 110.54 L204.20 109.55 L206.57 108.56 L208.93 107.58 L211.30 106.60 L213.67 105.63 L216.03 104.66 L218.40 103.70 L220.77 102.74 L223.13 101.78 L225.50 100.83 L227.87 99.89 L230.23 98.94 L232.60 98.01 L234.97 97.07 L237.33 96.14 L239.70 95.21 L242.07 94.29 L244.43 93.37 L246.80 92.46 L249.17 91.55 L251.53 90.64 L253.90 89.74 L256.27 88.84 L258.63 87.94 L261.00 87.05 L263.37 86.16 L265.73 85.28 L268.10 84.40 L270.47 83.52 L272.83 82.64 L275.20 81.77 L277.57 80.91 L279.93 80.04 L282.30 79.18 L284.67 78.32 L287.03 77.47 L289.40 76.62 L291.77 75.77 L294.13 74.92 L296.50 74.08 L298.87 73.24 L301.23 72.41 L303.60 71.58 L305.97 70.75 L308.33 69.92 L310.70 69.10 L313.07 68.28 L315.43 67.46 L317.80 66.64 L320.17 65.83 L322.53 65.02 L324.90 64.22 L327.27 63.41 L329.63 62.61 L332.00 61.82" stroke="#166353" fill="none" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="48" y1="176.6280193236715" x2="332" y2="54.50241545893715" stroke="#792D40" stroke-width="1.6" stroke-dasharray="6 4" stroke-width="2.1"/>
+<line x1="190" y1="115.56521739130433" x2="190" y2="198" stroke="#936324" stroke-width="1.6" stroke-dasharray="3 4"/>
+<circle cx="190" cy="115.56521739130433" r="4" fill="#166353"/>
+</g>
+<text x="203" y="102.56521739130433" text-anchor="start" font-family="system-ui,sans-serif" font-weight="600" font-size="13" fill="#3D4546">(27, 3)</text>
+<line x1="56" y1="242" x2="78" y2="242" stroke="#166353" stroke-width="1.6" />
+<text x="84" y="247" text-anchor="start" font-family="system-ui,sans-serif" font-weight="600" font-size="13" fill="#166353">Curve</text>
+<line x1="181" y1="242" x2="203" y2="242" stroke="#792D40" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="209" y="247" text-anchor="start" font-family="system-ui,sans-serif" font-weight="600" font-size="13" fill="#792D40">Tangent L</text>
+</svg>
