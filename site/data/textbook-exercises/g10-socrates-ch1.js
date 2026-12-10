@@ -656,6 +656,405 @@
       stages: [stage([0, 1]), stage([2])]
     },
 
+    'c10-1-example-1-12': {
+      understand: bilingual(
+        'The curves are already given as function graphs. We are checking whether each output has at most one input. A horizontal test line fixes an output.',
+        'வளைவரைகள் ஏற்கெனவே சார்பு வரைபடங்களாகக் கொடுக்கப்பட்டுள்ளன. ஒவ்வொரு வெளியீட்டிற்கும் அதிகபட்சம் ஓர் உள்ளீடு உள்ளதா எனச் சோதிக்கிறோம். கிடைமட்டச் சோதனைக் கோடு ஒரு வெளியீட்டை நிலையாக வைத்திருக்கிறது.'
+      ),
+      plan: bilingual(
+        'Slide a horizontal line up and down each panel. A repeated height at distinct horizontal positions disproves one-to-one. For the other panels, check that the graph never revisits a height.',
+        'ஒவ்வொரு படத்திலும் ஒரு கிடைமட்டக் கோட்டை மேலும் கீழும் நகர்த்தவும். வேறுபட்ட கிடை இடங்களில் ஒரே உயரம் மீண்டும் வந்தால் அது ஒன்றுக்கொன்றான சார்பு அல்ல. மற்ற படங்களில் வரைபடம் ஏற்கெனவே அடைந்த உயரத்தை மீண்டும் அடைவதில்லையா எனப் பார்க்கவும்.'
+      ),
+      verify: bilingual(
+        'The descending line and increasing curve each pass through a given height at most once. The central curve has two marked points at the same height, P and Q, with different inputs.',
+        'இறங்கும் நேர்க்கோடும் ஏறுமுக வளைவரையும் கொடுத்த ஒரு உயரத்தை அதிகபட்சம் ஒருமுறை அடைகின்றன. நடு வளைவரையில் P, Q ஆகியவை ஒரே உயரத்தைக் கொண்ட இரு குறிக்கப்பட்ட புள்ளிகள். அவற்றின் உள்ளீடுகள் வேறுபடுகின்றன.'
+      ),
+      stages: [stage([1]), stage([2])],
+      working: {
+        1: { math: formula(String.raw`\bigl|\{x:f(x)=y\}\bigr|\le1`, 'At most one input reaches a given output in these panels.') },
+        2: { math: formula(String.raw`y_P=y_Q,\qquad x_P\ne x_Q`, 'The two distinct inputs at P and Q have the same output.') }
+      },
+      answerMath: {
+        en: formula(String.raw`\begin{aligned}&\text{One-to-one: 1.35(a), 1.35(c)}\\&\text{Not one-to-one: 1.35(b)}\end{aligned}`, 'Fig. 1.35(a) and Fig. 1.35(c) are one-to-one. Fig. 1.35(b) is not.'),
+        ta: formula(String.raw`\begin{aligned}&\text{ஒன்றுக்கொன்றானவை: 1.35(i), 1.35(iii)}\\&\text{ஒன்றுக்கொன்றானதல்ல: 1.35(ii)}\end{aligned}`, 'படம் 1.35(i), படம் 1.35(iii) ஒன்றுக்கொன்றான சார்புகள். படம் 1.35(ii) ஒன்றுக்கொன்றானதல்ல.')
+      }
+    },
+
+    'c10-1-example-1-13': {
+      understand: bilingual(
+        'Distinct inputs must have distinct images for one-to-one. Onto additionally requires every element of the specified target set B to have a preimage.',
+        'ஒன்றுக்கொன்றான சார்பில் வெவ்வேறு உள்ளீடுகளுக்கு வெவ்வேறு நிழல் உருக்கள் வேண்டும். மேல் சார்பில் கொடுக்கப்பட்ட B இலக்குக் கணத்தின் ஒவ்வோர் உறுப்பிற்கும் ஒரு முன் உரு இருக்க வேண்டும்.'
+      ),
+      plan: bilingual(
+        'Read the images of 1, 2 and 3 from the pairs. Check whether they repeat, then compare their set with all four members of B.',
+        '1, 2, 3 ஆகியவற்றின் நிழல் உருக்களைச் சோடிகளிலிருந்து படிக்கவும். அவை மீண்டும் வருகின்றனவா எனச் சோதித்துப் பிறகு அவற்றின் கணத்தை B-இன் நான்கு உறுப்புகளுடனும் ஒப்பிடுக.'
+      ),
+      verify: bilingual(
+        'The three arrows end at different targets 4, 5 and 6. The fourth target 7 receives no arrow. Indeed three inputs cannot cover a four-member target set.',
+        'மூன்று அம்புகளும் 4, 5, 6 என்ற வெவ்வேறு இலக்குகளில் முடிகின்றன. நான்காவது இலக்கு 7 எந்த அம்பையும் பெறுவதில்லை. மூன்று உள்ளீடுகளால் நான்கு உறுப்புகள் கொண்ட இலக்குக் கணம் முழுவதையும் அடைய முடியாது.'
+      ),
+      stages: [stage([1]), stage([2])],
+      working: {
+        1: { math: formula(String.raw`f(1)=4,\quad f(2)=5,\quad f(3)=6`, 'The images 4, 5 and 6 are distinct.') },
+        2: { math: formula(String.raw`7\in B,\quad 7\notin\{f(1),f(2),f(3)\}`, '7 is in B but is not an attained image.') }
+      },
+      answerMath: {
+        en: formula(String.raw`f\text{ is one-to-one and not onto.}`, 'f is one-to-one and not onto.'),
+        ta: formula(String.raw`f\text{ ஒன்றுக்கொன்றான சார்பு. மேல் சார்பு அல்ல.}`, 'f ஒன்றுக்கொன்றான சார்பு. மேல் சார்பு அல்ல.')
+      }
+    },
+
+    'c10-1-example-1-14': {
+      understand: bilingual(
+        'B is unknown, and f is onto B. Therefore B must be exactly the set of values attained at the five allowed inputs.',
+        'B தெரியாத கணம். f என்பது B-க்கு மேல் சார்பு. ஆகவே அனுமதிக்கப்பட்ட ஐந்து உள்ளீடுகளில் கிடைக்கும் மதிப்புகளின் கணமே B.'
+      ),
+      plan: bilingual(
+        'Substitute all five values into the quadratic. Write the distinct outputs only once in B, even when different inputs give the same output.',
+        'ஐந்து மதிப்புகளையும் இருபடிக் கோவையில் பிரதியிடுக. வெவ்வேறு உள்ளீடுகளுக்கு ஒரே வெளியீடு கிடைத்தாலும், B-இல் ஒவ்வொரு வேறுபட்ட வெளியீட்டையும் ஒருமுறை மட்டும் எழுதுக.'
+      ),
+      verify: bilingual(
+        'Writing the rule as the product of x and x + 1, plus 1, shows why −1 and 0 both yield 1 and why −2 and 1 both yield 3. The remaining input 2 gives 7.',
+        'விதியில் x-ஐ x + 1-ஆல் பெருக்கி 1-ஐக் கூட்டுவதாக எழுதினால், −1, 0 ஆகிய இரண்டிற்கும் ஏன் 1 கிடைக்கிறது என்றும் −2, 1 ஆகியவற்றுக்கு ஏன் 3 கிடைக்கிறது என்றும் தெரியும். எஞ்சிய உள்ளீடு 2, 7-ஐத் தருகிறது.'
+      ),
+      stages: [stage([1], 2), stage([2])],
+      working: {
+        2: { math: formula(String.raw`B=\{f(x):x\in A\}=\{1,3,7\}`, 'B equals the range {1, 3, 7}.') }
+      }
+    },
+
+    'c10-1-example-1-15': {
+      understand: bilingual(
+        'An image is the output for a known input. A preimage is an input that gives a known output. Both the input and the target sets are the natural numbers here.',
+        'தெரிந்த உள்ளீட்டின் வெளியீடு நிழல் உரு. தெரிந்த வெளியீட்டைத் தரும் உள்ளீடு முன் உரு. இங்கு உள்ளீட்டுக் கணமும் இலக்குக் கணமும் இயல் எண்களின் கணம்.'
+      ),
+      plan: bilingual(
+        'Substitute directly for the first three images. To reverse the rule, subtract 2 from the target and divide by 3. Check the resulting numbers are natural and then test whether every natural target can occur.',
+        'முதல் மூன்று நிழல் உருக்களுக்கு நேரடியாகப் பிரதியிடுக. விதியைத் திருப்ப இலக்கு மதிப்பிலிருந்து 2-ஐக் கழித்து 3-ஆல் வகுக்கவும். கிடைத்த எண்கள் இயல் எண்களா என்றும், ஒவ்வோர் இயல் எண் இலக்கும் கிடைக்குமா என்றும் சோதிக்கவும்.'
+      ),
+      verify: bilingual(
+        'The inputs 9 and 17 yield 29 and 53. Consecutive permitted inputs give outputs differing by 3, and output 4 would require two thirds as input. Hence outputs are distinct but the target set is not fully reached.',
+        '9, 17 என்ற உள்ளீடுகள் 29, 53-ஐத் தருகின்றன. அடுத்தடுத்த இயல் எண் உள்ளீடுகளுக்கு வெளியீடுகள் 3 அளவு வேறுபடும். வெளியீடு 4 கிடைக்க மூன்றில் இரண்டு உள்ளீடாக வேண்டும். எனவே வெளியீடுகள் வேறுபடுகின்றன. ஆனால் இலக்குக் கணம் முழுவதும் அடையப்படுவதில்லை.'
+      ),
+      stages: [stage([1]), stage([2], 2), stage([3], 2)],
+      historicalMarks: 5,
+      working: {
+        3: { math: formula(String.raw`\begin{aligned}f(x_1)=f(x_2)&\implies 3x_1+2=3x_2+2\\&\implies x_1=x_2\\\{f(x):x\in\mathbb{N}\}&=\{5,8,11,14,\dots\}\subsetneq\mathbb{N}\end{aligned}`, 'Equal outputs give equal inputs. The range is a proper subset of the natural numbers.') }
+      },
+      answerMath: {
+        en: formula(String.raw`\begin{aligned}&\text{(i) }5,8,11\quad\text{(ii) }9,17\\&\text{(iii) }f\text{ is one-to-one and into.}\end{aligned}`, '(i) Images: 5, 8 and 11. (ii) Preimages: 9 and 17. (iii) One-to-one and into.'),
+        ta: formula(String.raw`\begin{aligned}&\text{(i) }5,8,11\quad\text{(ii) }9,17\\&\text{(iii) }f\text{ ஒன்றுக்கொன்றான உட்சார்பு.}\end{aligned}`, '(i) நிழல் உருக்கள் 5, 8, 11. (ii) முன் உருக்கள் 9, 17. (iii) ஒன்றுக்கொன்றான உட்சார்பு.')
+      }
+    },
+
+    'c10-1-example-1-16': {
+      understand: bilingual(
+        'The model takes thigh-bone length b in centimetres and produces an estimated height in centimetres. The coefficient 2.47 is positive, so changing b changes the modeled output.',
+        'இந்த மாதிரி தொடை எலும்பின் நீளம் b-ஐச் சென்டிமீட்டரில் உள்ளீடாகப் பெற்று, உயர மதிப்பீட்டைச் சென்டிமீட்டரில் தருகிறது. 2.47 என்னும் கெழு நேர்மம் என்பதால் b மாறினால் மாதிரி வெளியீடும் மாறுகிறது.'
+      ),
+      plan: bilingual(
+        'Set two heights equal to prove the corresponding lengths must agree. For the forward calculation, replace b with 50. For the reverse calculation, subtract the intercept from the given height and divide by 2.47.',
+        'பொருந்தும் நீளங்கள் சமம் எனக் காட்ட இரு உயரங்களைச் சமப்படுத்துக. நேரடிக் கணக்கில் b-க்கு 50-ஐப் பிரதியிடுக. மறு கணக்கில் கொடுத்துள்ள உயரத்திலிருந்து வெட்டுத்துண்டைக் கழித்து 2.47-ஆல் வகுக்கவும்.'
+      ),
+      verify: bilingual(
+        'Multiplying 38 by 2.47 yields 93.86. Adding 54.10 gives 147.96 cm, the height in the reverse problem. This checks the inverse calculation within the supplied model.',
+        '38-ஐ 2.47-ஆல் பெருக்கினால் 93.86 கிடைக்கும். 54.10-ஐக் கூட்டினால் மறு கணக்கில் கொடுத்துள்ள 147.96 செ.மீ உயரம் கிடைக்கும். கொடுத்த மாதிரிக்குள் மறு கணக்கை இது சரிபார்க்கிறது.'
+      ),
+      stages: [stage([1], 2), stage([2]), stage([3], 2)],
+      working: {
+        1: { math: formula(String.raw`\begin{aligned}h(b_1)=h(b_2)&\implies 2.47b_1+54.10=2.47b_2+54.10\\&\implies 2.47b_1=2.47b_2\\&\implies b_1=b_2\end{aligned}`, 'Equal heights in the model imply equal lengths.') },
+        2: { mathTa: formula(String.raw`\begin{aligned}h(50)&=2.47(50)+54.10\\&=123.50+54.10=177.6\,\text{செ.மீ.}\end{aligned}`, 'h(50) = 177.6 செ.மீ.') },
+        3: { mathTa: formula(String.raw`\begin{aligned}2.47b+54.10&=147.96\\2.47b&=93.86\\b&=\dfrac{93.86}{2.47}=38\,\text{செ.மீ.}\end{aligned}`, 'தொடை எலும்பின் நீளம் 38 செ.மீ.') }
+      },
+      answerMath: {
+        en: formula(String.raw`\begin{aligned}&h\text{ is one-to-one.}\\&h(50)=177.6\,\text{cm},\quad b=38\,\text{cm}.\end{aligned}`, 'h is one-to-one. Height = 177.6 cm. Length = 38 cm.'),
+        ta: formula(String.raw`\begin{aligned}&h\text{ ஒன்றுக்கொன்றான சார்பு.}\\&h(50)=177.6\,\text{செ.மீ.},\quad b=38\,\text{செ.மீ.}\end{aligned}`, 'h ஒன்றுக்கொன்றான சார்பு. உயரம் = 177.6 செ.மீ. நீளம் = 38 செ.மீ.')
+      }
+    },
+
+    'c10-1-example-1-17': {
+      understand: bilingual(
+        'In the first pair the input is unknown but the output is 4. In the second pair the input is 1 and the output is unknown.',
+        'முதல் சோடியில் உள்ளீடு தெரியாது. வெளியீடு 4. இரண்டாம் சோடியில் உள்ளீடு 1. வெளியீடு தெரியாது.'
+      ),
+      plan: bilingual(
+        'Use the output 4 to set up a linear equation for a. Then evaluate the function at 1 to find b.',
+        'வெளியீடு 4-ஐக் கொண்டு a-க்கான நேரிய சமன்பாட்டை அமைக்கவும். பிறகு 1-இல் சார்பின் மதிப்பைக் கண்டு b-ஐக் காண்க.'
+      ),
+      verify: bilingual(
+        'The rule sends 3 to 9 − 5 = 4 and sends 1 to 3 − 5 = −2. The resulting pairs are therefore both in the function.',
+        'விதி 3-க்கு 9 − 5 = 4-ஐயும் 1-க்கு 3 − 5 = −2-ஐயும் தருகிறது. எனவே கிடைத்த இரு சோடிகளும் சார்பில் இடம்பெறுகின்றன.'
+      ),
+      stages: [stage([1]), stage([2])]
+    },
+
+    'c10-1-example-1-18': {
+      understand: bilingual(
+        'The formulas partition the real line into three intervals. The sign beside a boundary tells which interval owns that input. In particular, −2 belongs to the middle interval.',
+        'மூன்று கோவைகள் மெய்யெண் கோட்டை மூன்று இடைவெளிகளாகப் பிரிக்கின்றன. எல்லை மதிப்பின் அருகிலுள்ள குறி அந்த உள்ளீடு எந்த இடைவெளியில் உள்ளது எனக் காட்டுகிறது. குறிப்பாக −2 நடு இடைவெளியில் உள்ளது.'
+      ),
+      plan: bilingual(
+        'Locate the four different inputs before evaluating. Reuse f(4) and f(1) when forming the sum and fraction. Check f(−3) separately because it is the denominator.',
+        'நான்கு வெவ்வேறு உள்ளீடுகளும் எங்கு உள்ளன எனக் கண்ட பிறகு மதிப்பிடுக. கூட்டுத்தொகையிலும் பின்னத்திலும் f(4), f(1) மதிப்புகளை மீண்டும் பயன்படுத்துக. f(−3) பகுதியாக இருப்பதால் அதைத் தனியாகச் சோதிக்கவும்.'
+      ),
+      verify: bilingual(
+        'The left formula would incorrectly give 3 at the excluded endpoint −2. The middle formula gives 2 there. In part (iv) the denominator is 1, so the fraction has the same value as its numerator −31.',
+        'விலக்கப்பட்ட எல்லை −2-இல் இடப்புறக் கோவையைப் பயன்படுத்தினால் தவறாக 3 கிடைக்கும். நடுக் கோவை அங்கு 2-ஐத் தருகிறது. பகுதி (iv)-இல் பகுதி 1. எனவே பின்னத்தின் மதிப்பு அதன் தொகுதியான −31-க்கு சமம்.'
+      ),
+      stages: [stage([1], 2), stage([2]), stage([3], 2)]
+    },
+
+    'c10-1-example-1-19': {
+      understand: bilingual(
+        'The two compositions apply the same rules in opposite orders. In one, squaring happens before doubling and adding. In the other, doubling and adding happens before squaring.',
+        'இரு சேர்ப்புகளும் அதே விதிகளை எதிர் வரிசையில் பயன்படுத்துகின்றன. ஒன்றில் இருமடங்காக்கிக் கூட்டுவதற்கு முன் வர்க்கப்படுத்துதல் நடக்கும். மற்றொன்றில் வர்க்கப்படுத்துவதற்கு முன் இருமடங்காக்கிக் கூட்டுதல் நடக்கும்.'
+      ),
+      plan: bilingual(
+        'For each composition, replace the outer function’s input with the full expression from the inner function. Keep the binomial in brackets while squaring in the second order.',
+        'ஒவ்வொரு சேர்ப்பிலும் வெளிப்புறச் சார்பின் உள்ளீட்டில் உட்புறச் சார்பின் முழுக் கோவையையும் பிரதியிடுக. இரண்டாம் வரிசையில் ஈருறுப்புக் கோவையை அடைப்புக்குறிக்குள் வைத்து வர்க்கப்படுத்துக.'
+      ),
+      verify: bilingual(
+        'At x = 0, applying g then f produces −3, while applying f then g produces −1. The respective constant terms in the two simplified expressions match these results.',
+        'x = 0 எனில் முதலில் g, பிறகு f செயல்பட்டால் −3 கிடைக்கும். முதலில் f, பிறகு g செயல்பட்டால் −1 கிடைக்கும். சுருக்கப்பட்ட இரு கோவைகளின் மாறிலி உறுப்புகளும் முறையே இம்முடிவுகளுடன் பொருந்துகின்றன.'
+      ),
+      stages: [stage([1]), stage([2])],
+      historicalMarks: 2
+    },
+
+    'c10-1-example-1-20': {
+      understand: bilingual(
+        'The expression carries out two operations. It computes a quadratic from x and then takes a square root. The square root acts only when its input is nonnegative.',
+        'கோவை இரு செயல்களைச் செய்கிறது. x-இலிருந்து இருபடிக் கோவையைக் கணக்கிட்டுப் பிறகு வர்க்கமூலம் காண்கிறது. உள்ளீடு எதிர்மறையற்றதாக இருந்தால் மட்டுமே மெய் வர்க்கமூலம் கிடைக்கும்.'
+      ),
+      plan: bilingual(
+        'Name the quadratic the inner rule and the square root the outer rule. Compose in that order. Factor the quadratic to determine which inputs the inner rule can pass to the square root.',
+        'இருபடிக் கோவையை உட்புற விதியாகவும் வர்க்கமூலத்தை வெளிப்புற விதியாகவும் பெயரிடுக. அந்த வரிசையில் சேர்க்கவும். வர்க்கமூலத்திற்கு எந்த உள்ளீடுகள் அனுப்பப்படலாம் என்பதை அறிய இருபடிக் கோவையைக் காரணிப்படுத்துக.'
+      ),
+      verify: bilingual(
+        'The quadratic has roots at 1 and three halves, so the composition gives zero at both endpoints. At x = 0 the radicand is 3. Between the two roots the factors have opposite signs, and the real square root is undefined.',
+        'இருபடிக் கோவையின் மூலங்கள் 1 மற்றும் மூன்று அரைகள். எனவே இரு முனைகளிலும் சேர்ப்பு பூச்சியத்தைத் தருகிறது. x = 0-இல் வர்க்கமூலத்தின் உட்பகுதி 3. இரு மூலங்களுக்கு இடையே காரணிகளின் குறிகள் எதிராக இருப்பதால் மெய் வர்க்கமூலம் வரையறுக்கப்படவில்லை.'
+      ),
+      stages: [stage([1]), stage([2]), stage([3])],
+      working: {
+        1: { math: formula(String.raw`f_2(x)=2x^2-5x+3,\qquad f_1(t)=\sqrt{t}\quad(t\ge0)`, 'The inner rule is the quadratic and the outer rule is the square root on nonnegative inputs.') },
+        3: {
+          ...bilingual('Factor the inner expression and find where its factors have a nonnegative product.',
+            'உட்புறக் கோவையைக் காரணிப்படுத்தி, காரணிகளின் பெருக்கற்பலன் எதிர்மறையற்ற இடங்களைக் காண்க.'),
+          math: formula(String.raw`\begin{aligned}2x^2-5x+3&=(x-1)(2x-3)\\(x-1)(2x-3)\ge0&\iff x\le1\;\text{or}\;x\ge\dfrac32\end{aligned}`, 'The domain is x at most 1 or at least three halves.'),
+          mathTa: formula(String.raw`\begin{aligned}2x^2-5x+3&=(x-1)(2x-3)\\(x-1)(2x-3)\ge0&\iff x\le1\;\text{அல்லது}\;x\ge\dfrac32\end{aligned}`, 'சார்பகம்: x அதிகபட்சம் 1 அல்லது குறைந்தது மூன்று அரைகள்.')
+        }
+      }
+    },
+
+    'c10-1-example-1-21': {
+      understand: bilingual(
+        'The letter k is a constant. The equality of compositions is a statement about every x, so the two linear formulas must agree in both slope and constant term.',
+        'k ஒரு மாறிலி. சேர்ப்புகளின் சமத்துவம் ஒவ்வொரு x மதிப்பிற்கும் பொருந்தும். எனவே இரண்டு நேரிய கோவைகளின் சாய்வும் மாறிலி உறுப்பும் பொருந்த வேண்டும்.'
+      ),
+      plan: bilingual(
+        'Compute both compositions before solving. Each has coefficient 6 on x, so only the two constant expressions need to match.',
+        'தீர்க்குமுன் இரு சேர்ப்புகளையும் கணக்கிடுக. இரண்டிலும் x-இன் கெழு 6. எனவே மாறிலிக் கோவைகள் மட்டும் சமமாக வேண்டும்.'
+      ),
+      verify: bilingual(
+        'When k = −1, the first constant is 3 times −1 minus 2, and the second is −4 plus −1. Both are −5, so the two functions agree everywhere.',
+        'k = −1 எனில் முதல் மாறிலி −1-இன் மும்மடங்கிலிருந்து 2-ஐக் கழித்தது. இரண்டாவது −4 உடன் −1-ஐக் கூட்டியது. இரண்டும் −5. எனவே இரு சார்புகளும் எல்லா உள்ளீடுகளிலும் பொருந்துகின்றன.'
+      ),
+      stages: [stage([1, 2]), stage([3])],
+      historicalMarks: 2
+    },
+
+    'c10-1-example-1-22': {
+      understand: bilingual(
+        'The repeated rule doubles its input and subtracts 1, then does the same to the resulting value. Only the final output is required to be 5.',
+        'மீண்டும் செயல்படும் விதி உள்ளீட்டை இருமடங்காக்கி 1-ஐக் கழிக்கிறது. பிறகு கிடைத்த மதிப்பிற்கு அதையே செய்கிறது. இறுதி வெளியீடு மட்டும் 5 ஆக வேண்டும்.'
+      ),
+      plan: bilingual(
+        'Substitute the first result into the rule again, keeping it in brackets. Simplify the whole expression and solve the linear equation.',
+        'முதலில் கிடைத்த மதிப்பை அடைப்புக்குறிக்குள் வைத்தே விதியில் மீண்டும் பிரதியிடுக. முழுக் கோவையையும் சுருக்கி நேரிய சமன்பாட்டைத் தீர்க்கவும்.'
+      ),
+      verify: bilingual(
+        'Starting at 2 gives 3 after one application and 5 after the second. The simplified equation has nonzero coefficient 4, so no other input can give this result.',
+        '2-இலிருந்து தொடங்கினால் முதல் செயலுக்குப் பிறகு 3, இரண்டாம் செயலுக்குப் பிறகு 5 கிடைக்கிறது. சுருக்கிய சமன்பாட்டில் பூச்சியமற்ற கெழு 4 உள்ளது. எனவே வேறு உள்ளீடு இம்முடிவைக் கொடுக்க முடியாது.'
+      ),
+      stages: [stage([1]), stage([2])],
+      historicalMarks: 2
+    },
+
+    'c10-1-example-1-23': {
+      understand: bilingual(
+        'The outer rule is f and the first rule applied is h on both sides. The brackets only decide whether f is grouped with g or g with h before the final substitution.',
+        'இரு பக்கங்களிலும் வெளிப்புற விதி f. முதலில் செயல்படும் விதி h. இறுதிப் பிரதியீட்டிற்கு முன் f உடன் g சேருமா அல்லது g உடன் h சேருமா என்பதை மட்டும் அடைப்புக்குறிகள் தீர்மானிக்கின்றன.'
+      ),
+      plan: bilingual(
+        'Work out the two grouped pairs separately. Then substitute h into the first pair and substitute the second pair into f. Expand and compare both the constant and linear terms.',
+        'அடைப்புக்குறியிலுள்ள இரு சேர்ப்புகளையும் தனித்தனியாகக் கணக்கிடுக. பிறகு முதல் சேர்ப்பில் h-ஐப் பிரதியிடுக. இரண்டாம் சேர்ப்பை f-இல் பிரதியிடுக. விரித்து மாறிலி, நேரிய உறுப்புகள் இரண்டையும் ஒப்பிடுக.'
+      ),
+      verify: bilingual(
+        'The chain triples the input, doubles it with a negative sign and adds 1, then doubles that result and adds 3. The net coefficient is −12 and the net constant is 5, independent of grouping.',
+        'செயல்முறை உள்ளீட்டை மும்மடங்காக்கிப் பிறகு எதிர்க் குறியுடன் இருமடங்காக்கி 1-ஐக் கூட்டுகிறது. கடைசியில் அந்த மதிப்பை இருமடங்காக்கி 3-ஐக் கூட்டுகிறது. சேர்ப்பு முறை எதுவாயினும் மொத்தக் கெழு −12, மாறிலி 5.'
+      ),
+      stages: [stage([1], 2), stage([2, 3], 2)],
+      working: {
+        1: { math: formula(String.raw`\begin{aligned}(f\circ g)(x)&=2(1-2x)+3=5-4x\\((f\circ g)\circ h)(x)&=(f\circ g)(3x)\\&=5-4(3x)=5-12x\end{aligned}`, 'The f after g rule is 5 − 4x. Applying it to 3x gives 5 − 12x.') },
+        2: { math: formula(String.raw`\begin{aligned}(g\circ h)(x)&=1-2(3x)=1-6x\\(f\circ(g\circ h))(x)&=f(1-6x)\\&=2(1-6x)+3=5-12x\end{aligned}`, 'The g after h rule is 1 − 6x. Applying f gives 5 − 12x.') }
+      }
+    },
+
+    'c10-1-example-1-24': {
+      understand: bilingual(
+        'Read each composition from right to left. The first expression applies f twice then g, while the second applies g twice then f.',
+        'ஒவ்வொரு சேர்ப்பையும் வலமிருந்து இடமாகப் படிக்கவும். முதல் கோவையில் f இருமுறையும் பிறகு g-உம் செயல்படுகின்றன. இரண்டாம் கோவையில் g இருமுறையும் பிறகு f-உம் செயல்படுகின்றன.'
+      ),
+      plan: bilingual(
+        'Compute the two chains independently. Equate their simplified linear expressions and bring the terms in x to one side.',
+        'இரு செயல்முறைகளையும் தனித்தனியாகக் கணக்கிடுக. சுருக்கிய நேரிய கோவைகளைச் சமப்படுத்தி x உள்ள உறுப்புகளை ஒரே பக்கத்திற்குக் கொண்டு வருக.'
+      ),
+      verify: bilingual(
+        'At input 2 the first chain gives 7, then 22, then 25. The second gives 5, then 8, then 25. Both final outputs match at that input.',
+        'உள்ளீடு 2 எனில் முதல் செயல்முறை 7, பிறகு 22, பிறகு 25 ஆகியவற்றைக் கொடுக்கிறது. இரண்டாவது 5, பிறகு 8, பிறகு 25 ஆகியவற்றைக் கொடுக்கிறது. அந்த உள்ளீட்டில் இரு இறுதி வெளியீடுகளும் பொருந்துகின்றன.'
+      ),
+      stages: [stage([1]), stage([2]), stage([3])]
+    },
+
+    'c10-1-example-1-4': {
+      understand: bilingual(
+        'A relation from A to B is a set of ordered pairs with first coordinates from A and second coordinates from B. One pair outside the product rejects an entire proposed relation.',
+        'A-இலிருந்து B-க்கான உறவு என்பது முதல் ஆயத்தொலை A-இலிருந்தும் இரண்டாம் ஆயத்தொலை B-இலிருந்தும் வரும் வரிசைச் சோடிகளின் கணம். பெருக்கலுக்கு வெளியே ஒரு சோடி இருந்தாலே அந்தக் கணம் உறவாகாது.'
+      ),
+      plan: bilingual(
+        'Form the Cartesian product or test coordinate membership directly. In particular, check whether outputs 12, 8 and 11 belong to B, rather than to A.',
+        'கார்ட்டீசியன் பெருக்கலை அமைக்கவும் அல்லது ஒவ்வோர் ஆயத்தொலையும் உரிய கணத்தில் உள்ளதா என நேரடியாகச் சோதிக்கவும். குறிப்பாக வெளியீடுகள் 12, 8, 11 ஆகியவை B-இல் உள்ளனவா எனப் பார்க்கவும்.'
+      ),
+      verify: bilingual(
+        'All four second coordinates of R₁ are allowed by B. R₂ fails at (4, 12). R₃ fails at (7, 8), even though 8 belongs to A, because it is in the second position.',
+        'R₁-இன் நான்கு இரண்டாம் ஆயத்தொலைகளும் B-இல் உள்ளன. (4, 12) காரணமாக R₂ பொருந்தாது. (7, 8) காரணமாக R₃ பொருந்தாது. 8 என்பது A-இல் இருந்தாலும் இச்சோடியில் இரண்டாம் இடத்தில் உள்ளது.'
+      ),
+      stages: [stage([0, 1]), stage([2]), stage([3])],
+      working: {
+        0: bilingual('List the possible pairs in A × B.', 'A × B-இல் சாத்தியமான சோடிகளைப் பட்டியலிடுக.'),
+        1: { math: formula(String.raw`R_1\subseteq A\times B`, 'R₁ ⊆ A × B') }
+      },
+      answerMath: {
+        en: formula(String.raw`\begin{aligned}&\text{Relation: }R_1\\&\text{Neither }R_2\text{ nor }R_3\text{ is a relation.}\end{aligned}`, 'R₁ is a relation from A to B. R₂ and R₃ are not.'),
+        ta: formula(String.raw`\begin{aligned}&\text{உறவு: }R_1\\&R_2,\ R_3\text{ ஆகியவை உறவுகள் அல்ல.}\end{aligned}`, 'R₁ என்பது A-இலிருந்து B-க்கான உறவு. R₂, R₃ ஆகியவை உறவுகள் அல்ல.')
+      }
+    },
+
+    'c10-1-example-1-5': {
+      understand: bilingual(
+        'Each arrow starts at an element of P and ends at an element of Q. A set-builder form names a rule. A roster form lists the pairs. The domain and range list only coordinates that actually occur.',
+        'ஒவ்வோர் அம்பும் P-இன் ஓர் உறுப்பில் தொடங்கி Q-இன் ஓர் உறுப்பில் முடிகிறது. கணக்கட்டமைப்பு முறை ஒரு விதியைக் குறிப்பிடுகிறது. பட்டியல் முறை சோடிகளை எழுதுகிறது. உண்மையில் இடம்பெறும் ஆயத்தொலைகள் மட்டுமே சார்பகத்திலும் வீச்சகத்திலும் சேரும்.'
+      ),
+      plan: bilingual(
+        'Subtract the arrow target from its starting value for each arrow. This gives the pattern, which must still use the given sets P and Q. Then read the pairs and collect distinct coordinates.',
+        'ஒவ்வோர் அம்பின் தொடக்க மதிப்பிலிருந்தும் அதன் இலக்கைக் கழிக்கவும். இதனால் ஒரு முறை கிடைக்கும். அந்த விதியிலும் கொடுத்துள்ள P, Q கணங்களையே பயன்படுத்த வேண்டும். பிறகு சோடிகளைப் படித்து வெவ்வேறு ஆயத்தொலைகளைத் தொகுக்கவும்.'
+      ),
+      verify: bilingual(
+        'The rule gives 3, 4 and 5 from 5, 6 and 7 respectively. If applied to 8 it would give 6, which lies outside Q. The absence of an arrow from 8 agrees with the set-builder restriction.',
+        'விதி 5, 6, 7 ஆகியவற்றிற்கு முறையே 3, 4, 5-ஐக் கொடுக்கிறது. 8-க்குப் பயன்படுத்தினால் 6 கிடைக்கும். 6 என்பது Q-க்கு வெளியே உள்ளது. 8-இலிருந்து அம்பு இல்லாதது கணக்கட்டமைப்பின் நிபந்தனையுடன் பொருந்துகிறது.'
+      ),
+      stages: [stage([0, 1]), stage([2]), stage([3])],
+      working: {
+        0: bilingual('Read the three arrows and their common difference.', 'மூன்று அம்புகளையும் அவற்றின் பொது வித்தியாசத்தையும் படிக்கவும்.'),
+        3: {
+          mathTa: formula(String.raw`\begin{aligned}\text{சார்பகம்}&=\{5,6,7\}\\\text{வீச்சகம்}&=\{3,4,5\}\end{aligned}`, 'சார்பகம் = {5, 6, 7}. வீச்சகம் = {3, 4, 5}.')
+        }
+      },
+      answerMath: {
+        en: formula(String.raw`\begin{aligned}R&=\{(x,y)\mid y=x-2,\ x\in P,\ y\in Q\}\\R&=\{(5,3),(6,4),(7,5)\}\\\text{Domain}&=\{5,6,7\}\\\text{Range}&=\{3,4,5\}\end{aligned}`, 'R consists of pairs with y = x − 2, x in P and y in Q. The pairs are (5, 3), (6, 4), (7, 5). Domain = {5, 6, 7}. Range = {3, 4, 5}.'),
+        ta: formula(String.raw`\begin{aligned}R&=\{(x,y)\mid y=x-2,\ x\in P,\ y\in Q\}\\R&=\{(5,3),(6,4),(7,5)\}\\\text{சார்பகம்}&=\{5,6,7\}\\\text{வீச்சகம்}&=\{3,4,5\}\end{aligned}`, 'y = x − 2, x என்பது P-இல், y என்பது Q-இல் உள்ள சோடிகள் R-இல் உள்ளன. சோடிகள் (5, 3), (6, 4), (7, 5). சார்பகம் = {5, 6, 7}. வீச்சகம் = {3, 4, 5}.')
+      }
+    },
+
+    'c10-1-example-1-6': {
+      understand: bilingual(
+        'A function must assign each member of X exactly one output in Y. The codomain is all of Y, while the range includes only the outputs listed in the relation.',
+        'X-இன் ஒவ்வோர் உறுப்புக்கும் Y-இல் ஒரே ஒரு வெளியீட்டைச் சார்பு கொடுக்க வேண்டும். துணைச் சார்பகம் Y முழுவதும். உறவில் பட்டியலிடப்பட்ட வெளியீடுகள் மட்டுமே வீச்சகத்தில் இடம்பெறும்.'
+      ),
+      plan: bilingual(
+        'Read the first coordinates to check that X is covered exactly once. Then collect the second coordinates separately and compare them with Y.',
+        'X-இன் ஒவ்வோர் உறுப்பும் ஒருமுறை இடம்பெறுகிறதா என முதல் ஆயத்தொலைகளைப் படிக்கவும். பிறகு இரண்டாம் ஆயத்தொலைகளைத் தனியாகத் தொகுத்து Y-உடன் ஒப்பிடுக.'
+      ),
+      verify: bilingual(
+        'The diagram has one outgoing arrow from each of 1, 2, 3 and 4. It has no incoming arrow at 10. That explains why 10 is in the codomain but not in the range.',
+        'படத்தில் 1, 2, 3, 4 ஆகிய ஒவ்வொன்றிலிருந்தும் ஓர் அம்பு செல்கிறது. 10-ஐ எந்த அம்பும் வந்தடையவில்லை. எனவே 10 துணைச் சார்பகத்தில் இருந்தாலும் வீச்சகத்தில் இல்லை.'
+      ),
+      stages: [stage([0, 1]), stage([2], 2)],
+      working: {
+        0: bilingual('Read the pairs as mappings from X to Y.', 'சோடிகளை X-இலிருந்து Y-க்கான பொருத்தங்களாகப் படிக்கவும்.'),
+        1: { math: formula(String.raw`\forall x\in X,\quad \exists!\,y\in Y:\ (x,y)\in R`, 'Every input has exactly one output in Y.') },
+        2: { mathTa: formula(String.raw`\begin{aligned}\text{சார்பகம்}&=\{1,2,3,4\}\\\text{துணைச் சார்பகம்}&=\{2,4,6,8,10\}\\\text{வீச்சகம்}&=\{2,4,6,8\}\end{aligned}`, 'சார்பகம் = {1, 2, 3, 4}. துணைச் சார்பகம் = {2, 4, 6, 8, 10}. வீச்சகம் = {2, 4, 6, 8}.') }
+      },
+      answerMath: {
+        en: formula(String.raw`\begin{aligned}&R\text{ is a function.}\\\text{Domain}&=\{1,2,3,4\}\\\text{Codomain}&=\{2,4,6,8,10\}\\\text{Range}&=\{2,4,6,8\}\end{aligned}`, 'R is a function. Domain = {1, 2, 3, 4}. Codomain = {2, 4, 6, 8, 10}. Range = {2, 4, 6, 8}.'),
+        ta: formula(String.raw`\begin{aligned}&R\text{ ஒரு சார்பு.}\\\text{சார்பகம்}&=\{1,2,3,4\}\\\text{துணைச் சார்பகம்}&=\{2,4,6,8,10\}\\\text{வீச்சகம்}&=\{2,4,6,8\}\end{aligned}`, 'R ஒரு சார்பு. சார்பகம் = {1, 2, 3, 4}. துணைச் சார்பகம் = {2, 4, 6, 8, 10}. வீச்சகம் = {2, 4, 6, 8}.')
+      }
+    },
+
+    'c10-1-example-1-7': {
+      understand: bilingual(
+        'The domain contains four real inputs, including negative values and zero. Each ordered pair must record its input first and the value of the rule second.',
+        'சார்பகத்தில் எதிர்மறை மதிப்புகள் மற்றும் பூச்சியம் உட்பட நான்கு மெய்யெண் உள்ளீடுகள் உள்ளன. ஒவ்வொரு சோடியிலும் உள்ளீட்டை முதலிலும் விதியின் மதிப்பை இரண்டாவதாகவும் எழுத வேண்டும்.'
+      ),
+      plan: bilingual(
+        'Substitute each input into the squared term, using brackets for negative numbers, and then subtract 2. Determine whether every allowed input appears exactly once.',
+        'எதிர்மறை எண்களுக்கு அடைப்புக்குறிகளைப் பயன்படுத்தி ஒவ்வோர் உள்ளீட்டையும் வர்க்க உறுப்பில் பிரதியிட்டு 2-ஐக் கழிக்கவும். அனுமதிக்கப்பட்ட ஒவ்வோர் உள்ளீடும் ஒருமுறை மட்டுமே தோன்றுகிறதா எனக் காண்க.'
+      ),
+      verify: bilingual(
+        'Adding 2 to the second coordinates gives 4, 1, 0 and 9, which are the squares of the respective first coordinates. Each input has one real output.',
+        'இரண்டாம் ஆயத்தொலைகளுடன் 2-ஐக் கூட்டினால் 4, 1, 0, 9 கிடைக்கும். அவை பொருந்தும் முதல் ஆயத்தொலைகளின் வர்க்கங்கள். ஒவ்வோர் உள்ளீட்டிற்கும் ஒரு மெய்யெண் வெளியீடு கிடைக்கிறது.'
+      ),
+      stages: [stage([1, 2], 2), stage([3])],
+      working: {
+        3: { math: formula(String.raw`\forall x\in X,\quad \exists!\,y\in\mathbb{R}:\ y=x^2-2`, 'Each input has exactly one real-valued output.') }
+      },
+      answerMath: {
+        en: formula(String.raw`\begin{aligned}f&=\{(-2,2),(-1,-1),(0,-2),(3,7)\}\\&f\text{ is a function.}\end{aligned}`, 'f = {(−2, 2), (−1, −1), (0, −2), (3, 7)}. f is a function.'),
+        ta: formula(String.raw`\begin{aligned}f&=\{(-2,2),(-1,-1),(0,-2),(3,7)\}\\&f\text{ ஒரு சார்பு.}\end{aligned}`, 'f = {(−2, 2), (−1, −1), (0, −2), (3, 7)}. f ஒரு சார்பு.')
+      }
+    },
+
+    'c10-1-example-1-8': {
+      understand: bilingual(
+        'An arrow from each allowed input is required, and no allowed input may have two distinct arrows to different target values. Two inputs may point to the same value.',
+        'அனுமதிக்கப்பட்ட ஒவ்வோர் உள்ளீட்டிலிருந்தும் ஓர் அம்பு செல்ல வேண்டும். ஓர் உள்ளீட்டிலிருந்து வெவ்வேறு இலக்கு மதிப்புகளுக்கு இரு அம்புகள் செல்லக்கூடாது. இரு உள்ளீடுகள் ஒரே மதிப்பை நோக்கிச் செல்லலாம்.'
+      ),
+      plan: bilingual(
+        'For each relation, count distinct outputs for each input in X. A count of zero or more than one rules out a function with this domain.',
+        'ஒவ்வோர் உறவுக்கும் X-இன் ஒவ்வோர் உள்ளீட்டின் வெவ்வேறு வெளியீடுகளை எண்ணுக. எண்ணிக்கை பூச்சியமாகவோ ஒன்றிற்கு அதிகமாகவோ இருந்தால், இந்தச் சார்பகத்துடன் அது சார்பாகாது.'
+      ),
+      verify: bilingual(
+        'In the first arrow diagram 4 has no arrow. In the third, 1 points to both a and b. Only in the second does every input have one arrow, even though −5 and 1 both reach b.',
+        'முதல் அம்புக்குறிப் படத்தில் 4-இலிருந்து அம்பு செல்லவில்லை. மூன்றாவதில் 1 என்பது a, b இரண்டையும் அடைகிறது. இரண்டாவதில் மட்டுமே ஒவ்வோர் உள்ளீட்டிற்கும் ஓர் அம்பு உள்ளது. இதில் −5, 1 ஆகிய இரண்டும் b-ஐ அடைவது அனுமதிக்கப்படுகிறது.'
+      ),
+      stages: [stage([1]), stage([2]), stage([3])],
+      working: {
+        1: { math: formula(String.raw`4\in X,\quad \{y:(4,y)\in R_1\}=\varnothing`, '4 has no image in R₁.') },
+        2: { math: formula(String.raw`-5\mapsto b,\quad 1\mapsto b,\quad 3\mapsto a,\quad 4\mapsto c`, '−5 maps to b, 1 to b, 3 to a, and 4 to c.') },
+        3: { math: formula(String.raw`(1,a),(1,b)\in R_3,\quad a\ne b`, 'The input 1 has two distinct images in R₃.') }
+      },
+      answerMath: {
+        en: formula(String.raw`\text{Only }R_2\text{ is a function from }X\text{ to }Y.`, 'Only R₂ is a function from X to Y.'),
+        ta: formula(String.raw`X\text{-இலிருந்து }Y\text{-க்கு }R_2\text{ மட்டுமே சார்பு.}`, 'X-இலிருந்து Y-க்கு R₂ மட்டுமே சார்பு.')
+      }
+    },
+
+    'c10-1-example-1-9': {
+      understand: bilingual(
+        'The value f(1) is a number. The expression f(x + 1) shifts the input of the rule, while f(x) + f(1) increases the output.',
+        'f(1) என்பது ஓர் எண். f(x + 1) என்ற கோவை விதியின் உள்ளீட்டை மாற்றுகிறது. f(x) + f(1) என்ற கோவை வெளியீட்டுடன் ஓர் எண்ணைக் கூட்டுகிறது.'
+      ),
+      plan: bilingual(
+        'Evaluate the number first. For the shifted input, replace both instances of x and expand the square. For the sum, leave the original rule unchanged and add the number found earlier.',
+        'முதலில் எண் மதிப்பைக் காண்க. மாறிய உள்ளீட்டுக்கு x தோன்றும் இரு இடங்களிலும் பிரதியிட்டு வர்க்கத்தை விரிக்கவும். கூட்டலுக்கு முதற் கோவையை அப்படியே வைத்துக் கொண்டு முன்பு கண்ட எண்ணைக் கூட்டுக.'
+      ),
+      verify: bilingual(
+        'Completing the square rewrites f(x) as one minus the square of x − 1. This makes f(x + 1) equal to one minus x squared. At x = 1 the shifted-input value is zero, whereas the sum of the two outputs is two.',
+        'வர்க்கத்தை நிறைவு செய்தால் f(x) என்பது ஒன்றிலிருந்து x − 1-இன் வர்க்கத்தைக் கழித்த கோவையாகும். இதனால் f(x + 1) என்பது ஒன்றிலிருந்து x-இன் வர்க்கத்தைக் கழித்தது. x = 1 எனில் மாறிய உள்ளீட்டின் மதிப்பு பூச்சியம். ஆனால் இரு வெளியீடுகளின் கூட்டுத்தொகை இரண்டு.'
+      ),
+      stages: [stage([1]), stage([2]), stage([3])]
+    },
+
     'c10-1-1-unit-q1': {
       understand: bilingual(
         'Equal ordered pairs have equal corresponding coordinates. The first coordinate contains only x and the second contains only y, so the two equations can be solved independently.',
@@ -814,6 +1213,405 @@
         'உள்ளீடு 9 முதல் கோவையில் மட்டும் விலக்கப்படுகிறது. இரண்டாம் கோவையின் பகுதி குறைந்தது ஒன்று. பூச்சியத்தின் வர்க்கமூலம் இருப்பதால் மூன்றாம் கோவை 2-ஐச் சேர்த்துக்கொள்கிறது. ஆனால் 1-ஐ விலக்குகிறது. கடைசிக் கோவை எதிர்மறை, நேர்ம மற்றும் பூச்சிய உள்ளீடுகளை ஏற்கிறது.'
       ),
       stages: [stage([0]), stage([1]), stage([2]), stage([3])]
+    },
+
+    'c10-1-example-1-12': {
+      understand: bilingual(
+        'The curves are already given as function graphs. We are checking whether each output has at most one input. A horizontal test line fixes an output.',
+        'வளைவரைகள் ஏற்கெனவே சார்பு வரைபடங்களாகக் கொடுக்கப்பட்டுள்ளன. ஒவ்வொரு வெளியீட்டிற்கும் அதிகபட்சம் ஓர் உள்ளீடு உள்ளதா எனச் சோதிக்கிறோம். கிடைமட்டச் சோதனைக் கோடு ஒரு வெளியீட்டை நிலையாக வைத்திருக்கிறது.'
+      ),
+      plan: bilingual(
+        'Slide a horizontal line up and down each panel. A repeated height at distinct horizontal positions disproves one-to-one. For the other panels, check that the graph never revisits a height.',
+        'ஒவ்வொரு படத்திலும் ஒரு கிடைமட்டக் கோட்டை மேலும் கீழும் நகர்த்தவும். வேறுபட்ட கிடை இடங்களில் ஒரே உயரம் மீண்டும் வந்தால் அது ஒன்றுக்கொன்றான சார்பு அல்ல. மற்ற படங்களில் வரைபடம் ஏற்கெனவே அடைந்த உயரத்தை மீண்டும் அடைவதில்லையா எனப் பார்க்கவும்.'
+      ),
+      verify: bilingual(
+        'The descending line and increasing curve each pass through a given height at most once. The central curve has two marked points at the same height, P and Q, with different inputs.',
+        'இறங்கும் நேர்க்கோடும் ஏறுமுக வளைவரையும் கொடுத்த ஒரு உயரத்தை அதிகபட்சம் ஒருமுறை அடைகின்றன. நடு வளைவரையில் P, Q ஆகியவை ஒரே உயரத்தைக் கொண்ட இரு குறிக்கப்பட்ட புள்ளிகள். அவற்றின் உள்ளீடுகள் வேறுபடுகின்றன.'
+      ),
+      stages: [stage([1]), stage([2])],
+      working: {
+        1: { math: formula(String.raw`\bigl|\{x:f(x)=y\}\bigr|\le1`, 'At most one input reaches a given output in these panels.') },
+        2: { math: formula(String.raw`y_P=y_Q,\qquad x_P\ne x_Q`, 'The two distinct inputs at P and Q have the same output.') }
+      },
+      answerMath: {
+        en: formula(String.raw`\begin{aligned}&\text{One-to-one: 1.35(a), 1.35(c)}\\&\text{Not one-to-one: 1.35(b)}\end{aligned}`, 'Fig. 1.35(a) and Fig. 1.35(c) are one-to-one. Fig. 1.35(b) is not.'),
+        ta: formula(String.raw`\begin{aligned}&\text{ஒன்றுக்கொன்றானவை: 1.35(i), 1.35(iii)}\\&\text{ஒன்றுக்கொன்றானதல்ல: 1.35(ii)}\end{aligned}`, 'படம் 1.35(i), படம் 1.35(iii) ஒன்றுக்கொன்றான சார்புகள். படம் 1.35(ii) ஒன்றுக்கொன்றானதல்ல.')
+      }
+    },
+
+    'c10-1-example-1-13': {
+      understand: bilingual(
+        'Distinct inputs must have distinct images for one-to-one. Onto additionally requires every element of the specified target set B to have a preimage.',
+        'ஒன்றுக்கொன்றான சார்பில் வெவ்வேறு உள்ளீடுகளுக்கு வெவ்வேறு நிழல் உருக்கள் வேண்டும். மேல் சார்பில் கொடுக்கப்பட்ட B இலக்குக் கணத்தின் ஒவ்வோர் உறுப்பிற்கும் ஒரு முன் உரு இருக்க வேண்டும்.'
+      ),
+      plan: bilingual(
+        'Read the images of 1, 2 and 3 from the pairs. Check whether they repeat, then compare their set with all four members of B.',
+        '1, 2, 3 ஆகியவற்றின் நிழல் உருக்களைச் சோடிகளிலிருந்து படிக்கவும். அவை மீண்டும் வருகின்றனவா எனச் சோதித்துப் பிறகு அவற்றின் கணத்தை B-இன் நான்கு உறுப்புகளுடனும் ஒப்பிடுக.'
+      ),
+      verify: bilingual(
+        'The three arrows end at different targets 4, 5 and 6. The fourth target 7 receives no arrow. Indeed three inputs cannot cover a four-member target set.',
+        'மூன்று அம்புகளும் 4, 5, 6 என்ற வெவ்வேறு இலக்குகளில் முடிகின்றன. நான்காவது இலக்கு 7 எந்த அம்பையும் பெறுவதில்லை. மூன்று உள்ளீடுகளால் நான்கு உறுப்புகள் கொண்ட இலக்குக் கணம் முழுவதையும் அடைய முடியாது.'
+      ),
+      stages: [stage([1]), stage([2])],
+      working: {
+        1: { math: formula(String.raw`f(1)=4,\quad f(2)=5,\quad f(3)=6`, 'The images 4, 5 and 6 are distinct.') },
+        2: { math: formula(String.raw`7\in B,\quad 7\notin\{f(1),f(2),f(3)\}`, '7 is in B but is not an attained image.') }
+      },
+      answerMath: {
+        en: formula(String.raw`f\text{ is one-to-one and not onto.}`, 'f is one-to-one and not onto.'),
+        ta: formula(String.raw`f\text{ ஒன்றுக்கொன்றான சார்பு. மேல் சார்பு அல்ல.}`, 'f ஒன்றுக்கொன்றான சார்பு. மேல் சார்பு அல்ல.')
+      }
+    },
+
+    'c10-1-example-1-14': {
+      understand: bilingual(
+        'B is unknown, and f is onto B. Therefore B must be exactly the set of values attained at the five allowed inputs.',
+        'B தெரியாத கணம். f என்பது B-க்கு மேல் சார்பு. ஆகவே அனுமதிக்கப்பட்ட ஐந்து உள்ளீடுகளில் கிடைக்கும் மதிப்புகளின் கணமே B.'
+      ),
+      plan: bilingual(
+        'Substitute all five values into the quadratic. Write the distinct outputs only once in B, even when different inputs give the same output.',
+        'ஐந்து மதிப்புகளையும் இருபடிக் கோவையில் பிரதியிடுக. வெவ்வேறு உள்ளீடுகளுக்கு ஒரே வெளியீடு கிடைத்தாலும், B-இல் ஒவ்வொரு வேறுபட்ட வெளியீட்டையும் ஒருமுறை மட்டும் எழுதுக.'
+      ),
+      verify: bilingual(
+        'Writing the rule as the product of x and x + 1, plus 1, shows why −1 and 0 both yield 1 and why −2 and 1 both yield 3. The remaining input 2 gives 7.',
+        'விதியில் x-ஐ x + 1-ஆல் பெருக்கி 1-ஐக் கூட்டுவதாக எழுதினால், −1, 0 ஆகிய இரண்டிற்கும் ஏன் 1 கிடைக்கிறது என்றும் −2, 1 ஆகியவற்றுக்கு ஏன் 3 கிடைக்கிறது என்றும் தெரியும். எஞ்சிய உள்ளீடு 2, 7-ஐத் தருகிறது.'
+      ),
+      stages: [stage([1], 2), stage([2])],
+      working: {
+        2: { math: formula(String.raw`B=\{f(x):x\in A\}=\{1,3,7\}`, 'B equals the range {1, 3, 7}.') }
+      }
+    },
+
+    'c10-1-example-1-15': {
+      understand: bilingual(
+        'An image is the output for a known input. A preimage is an input that gives a known output. Both the input and the target sets are the natural numbers here.',
+        'தெரிந்த உள்ளீட்டின் வெளியீடு நிழல் உரு. தெரிந்த வெளியீட்டைத் தரும் உள்ளீடு முன் உரு. இங்கு உள்ளீட்டுக் கணமும் இலக்குக் கணமும் இயல் எண்களின் கணம்.'
+      ),
+      plan: bilingual(
+        'Substitute directly for the first three images. To reverse the rule, subtract 2 from the target and divide by 3. Check the resulting numbers are natural and then test whether every natural target can occur.',
+        'முதல் மூன்று நிழல் உருக்களுக்கு நேரடியாகப் பிரதியிடுக. விதியைத் திருப்ப இலக்கு மதிப்பிலிருந்து 2-ஐக் கழித்து 3-ஆல் வகுக்கவும். கிடைத்த எண்கள் இயல் எண்களா என்றும், ஒவ்வோர் இயல் எண் இலக்கும் கிடைக்குமா என்றும் சோதிக்கவும்.'
+      ),
+      verify: bilingual(
+        'The inputs 9 and 17 yield 29 and 53. Consecutive permitted inputs give outputs differing by 3, and output 4 would require two thirds as input. Hence outputs are distinct but the target set is not fully reached.',
+        '9, 17 என்ற உள்ளீடுகள் 29, 53-ஐத் தருகின்றன. அடுத்தடுத்த இயல் எண் உள்ளீடுகளுக்கு வெளியீடுகள் 3 அளவு வேறுபடும். வெளியீடு 4 கிடைக்க மூன்றில் இரண்டு உள்ளீடாக வேண்டும். எனவே வெளியீடுகள் வேறுபடுகின்றன. ஆனால் இலக்குக் கணம் முழுவதும் அடையப்படுவதில்லை.'
+      ),
+      stages: [stage([1]), stage([2], 2), stage([3], 2)],
+      historicalMarks: 5,
+      working: {
+        3: { math: formula(String.raw`\begin{aligned}f(x_1)=f(x_2)&\implies 3x_1+2=3x_2+2\\&\implies x_1=x_2\\\{f(x):x\in\mathbb{N}\}&=\{5,8,11,14,\dots\}\subsetneq\mathbb{N}\end{aligned}`, 'Equal outputs give equal inputs. The range is a proper subset of the natural numbers.') }
+      },
+      answerMath: {
+        en: formula(String.raw`\begin{aligned}&\text{(i) }5,8,11\quad\text{(ii) }9,17\\&\text{(iii) }f\text{ is one-to-one and into.}\end{aligned}`, '(i) Images: 5, 8 and 11. (ii) Preimages: 9 and 17. (iii) One-to-one and into.'),
+        ta: formula(String.raw`\begin{aligned}&\text{(i) }5,8,11\quad\text{(ii) }9,17\\&\text{(iii) }f\text{ ஒன்றுக்கொன்றான உட்சார்பு.}\end{aligned}`, '(i) நிழல் உருக்கள் 5, 8, 11. (ii) முன் உருக்கள் 9, 17. (iii) ஒன்றுக்கொன்றான உட்சார்பு.')
+      }
+    },
+
+    'c10-1-example-1-16': {
+      understand: bilingual(
+        'The model takes thigh-bone length b in centimetres and produces an estimated height in centimetres. The coefficient 2.47 is positive, so changing b changes the modeled output.',
+        'இந்த மாதிரி தொடை எலும்பின் நீளம் b-ஐச் சென்டிமீட்டரில் உள்ளீடாகப் பெற்று, உயர மதிப்பீட்டைச் சென்டிமீட்டரில் தருகிறது. 2.47 என்னும் கெழு நேர்மம் என்பதால் b மாறினால் மாதிரி வெளியீடும் மாறுகிறது.'
+      ),
+      plan: bilingual(
+        'Set two heights equal to prove the corresponding lengths must agree. For the forward calculation, replace b with 50. For the reverse calculation, subtract the intercept from the given height and divide by 2.47.',
+        'பொருந்தும் நீளங்கள் சமம் எனக் காட்ட இரு உயரங்களைச் சமப்படுத்துக. நேரடிக் கணக்கில் b-க்கு 50-ஐப் பிரதியிடுக. மறு கணக்கில் கொடுத்துள்ள உயரத்திலிருந்து வெட்டுத்துண்டைக் கழித்து 2.47-ஆல் வகுக்கவும்.'
+      ),
+      verify: bilingual(
+        'Multiplying 38 by 2.47 yields 93.86. Adding 54.10 gives 147.96 cm, the height in the reverse problem. This checks the inverse calculation within the supplied model.',
+        '38-ஐ 2.47-ஆல் பெருக்கினால் 93.86 கிடைக்கும். 54.10-ஐக் கூட்டினால் மறு கணக்கில் கொடுத்துள்ள 147.96 செ.மீ உயரம் கிடைக்கும். கொடுத்த மாதிரிக்குள் மறு கணக்கை இது சரிபார்க்கிறது.'
+      ),
+      stages: [stage([1], 2), stage([2]), stage([3], 2)],
+      working: {
+        1: { math: formula(String.raw`\begin{aligned}h(b_1)=h(b_2)&\implies 2.47b_1+54.10=2.47b_2+54.10\\&\implies 2.47b_1=2.47b_2\\&\implies b_1=b_2\end{aligned}`, 'Equal heights in the model imply equal lengths.') },
+        2: { mathTa: formula(String.raw`\begin{aligned}h(50)&=2.47(50)+54.10\\&=123.50+54.10=177.6\,\text{செ.மீ.}\end{aligned}`, 'h(50) = 177.6 செ.மீ.') },
+        3: { mathTa: formula(String.raw`\begin{aligned}2.47b+54.10&=147.96\\2.47b&=93.86\\b&=\dfrac{93.86}{2.47}=38\,\text{செ.மீ.}\end{aligned}`, 'தொடை எலும்பின் நீளம் 38 செ.மீ.') }
+      },
+      answerMath: {
+        en: formula(String.raw`\begin{aligned}&h\text{ is one-to-one.}\\&h(50)=177.6\,\text{cm},\quad b=38\,\text{cm}.\end{aligned}`, 'h is one-to-one. Height = 177.6 cm. Length = 38 cm.'),
+        ta: formula(String.raw`\begin{aligned}&h\text{ ஒன்றுக்கொன்றான சார்பு.}\\&h(50)=177.6\,\text{செ.மீ.},\quad b=38\,\text{செ.மீ.}\end{aligned}`, 'h ஒன்றுக்கொன்றான சார்பு. உயரம் = 177.6 செ.மீ. நீளம் = 38 செ.மீ.')
+      }
+    },
+
+    'c10-1-example-1-17': {
+      understand: bilingual(
+        'In the first pair the input is unknown but the output is 4. In the second pair the input is 1 and the output is unknown.',
+        'முதல் சோடியில் உள்ளீடு தெரியாது. வெளியீடு 4. இரண்டாம் சோடியில் உள்ளீடு 1. வெளியீடு தெரியாது.'
+      ),
+      plan: bilingual(
+        'Use the output 4 to set up a linear equation for a. Then evaluate the function at 1 to find b.',
+        'வெளியீடு 4-ஐக் கொண்டு a-க்கான நேரிய சமன்பாட்டை அமைக்கவும். பிறகு 1-இல் சார்பின் மதிப்பைக் கண்டு b-ஐக் காண்க.'
+      ),
+      verify: bilingual(
+        'The rule sends 3 to 9 − 5 = 4 and sends 1 to 3 − 5 = −2. The resulting pairs are therefore both in the function.',
+        'விதி 3-க்கு 9 − 5 = 4-ஐயும் 1-க்கு 3 − 5 = −2-ஐயும் தருகிறது. எனவே கிடைத்த இரு சோடிகளும் சார்பில் இடம்பெறுகின்றன.'
+      ),
+      stages: [stage([1]), stage([2])]
+    },
+
+    'c10-1-example-1-18': {
+      understand: bilingual(
+        'The formulas partition the real line into three intervals. The sign beside a boundary tells which interval owns that input. In particular, −2 belongs to the middle interval.',
+        'மூன்று கோவைகள் மெய்யெண் கோட்டை மூன்று இடைவெளிகளாகப் பிரிக்கின்றன. எல்லை மதிப்பின் அருகிலுள்ள குறி அந்த உள்ளீடு எந்த இடைவெளியில் உள்ளது எனக் காட்டுகிறது. குறிப்பாக −2 நடு இடைவெளியில் உள்ளது.'
+      ),
+      plan: bilingual(
+        'Locate the four different inputs before evaluating. Reuse f(4) and f(1) when forming the sum and fraction. Check f(−3) separately because it is the denominator.',
+        'நான்கு வெவ்வேறு உள்ளீடுகளும் எங்கு உள்ளன எனக் கண்ட பிறகு மதிப்பிடுக. கூட்டுத்தொகையிலும் பின்னத்திலும் f(4), f(1) மதிப்புகளை மீண்டும் பயன்படுத்துக. f(−3) பகுதியாக இருப்பதால் அதைத் தனியாகச் சோதிக்கவும்.'
+      ),
+      verify: bilingual(
+        'The left formula would incorrectly give 3 at the excluded endpoint −2. The middle formula gives 2 there. In part (iv) the denominator is 1, so the fraction has the same value as its numerator −31.',
+        'விலக்கப்பட்ட எல்லை −2-இல் இடப்புறக் கோவையைப் பயன்படுத்தினால் தவறாக 3 கிடைக்கும். நடுக் கோவை அங்கு 2-ஐத் தருகிறது. பகுதி (iv)-இல் பகுதி 1. எனவே பின்னத்தின் மதிப்பு அதன் தொகுதியான −31-க்கு சமம்.'
+      ),
+      stages: [stage([1], 2), stage([2]), stage([3], 2)]
+    },
+
+    'c10-1-example-1-19': {
+      understand: bilingual(
+        'The two compositions apply the same rules in opposite orders. In one, squaring happens before doubling and adding. In the other, doubling and adding happens before squaring.',
+        'இரு சேர்ப்புகளும் அதே விதிகளை எதிர் வரிசையில் பயன்படுத்துகின்றன. ஒன்றில் இருமடங்காக்கிக் கூட்டுவதற்கு முன் வர்க்கப்படுத்துதல் நடக்கும். மற்றொன்றில் வர்க்கப்படுத்துவதற்கு முன் இருமடங்காக்கிக் கூட்டுதல் நடக்கும்.'
+      ),
+      plan: bilingual(
+        'For each composition, replace the outer function’s input with the full expression from the inner function. Keep the binomial in brackets while squaring in the second order.',
+        'ஒவ்வொரு சேர்ப்பிலும் வெளிப்புறச் சார்பின் உள்ளீட்டில் உட்புறச் சார்பின் முழுக் கோவையையும் பிரதியிடுக. இரண்டாம் வரிசையில் ஈருறுப்புக் கோவையை அடைப்புக்குறிக்குள் வைத்து வர்க்கப்படுத்துக.'
+      ),
+      verify: bilingual(
+        'At x = 0, applying g then f produces −3, while applying f then g produces −1. The respective constant terms in the two simplified expressions match these results.',
+        'x = 0 எனில் முதலில் g, பிறகு f செயல்பட்டால் −3 கிடைக்கும். முதலில் f, பிறகு g செயல்பட்டால் −1 கிடைக்கும். சுருக்கப்பட்ட இரு கோவைகளின் மாறிலி உறுப்புகளும் முறையே இம்முடிவுகளுடன் பொருந்துகின்றன.'
+      ),
+      stages: [stage([1]), stage([2])],
+      historicalMarks: 2
+    },
+
+    'c10-1-example-1-20': {
+      understand: bilingual(
+        'The expression carries out two operations. It computes a quadratic from x and then takes a square root. The square root acts only when its input is nonnegative.',
+        'கோவை இரு செயல்களைச் செய்கிறது. x-இலிருந்து இருபடிக் கோவையைக் கணக்கிட்டுப் பிறகு வர்க்கமூலம் காண்கிறது. உள்ளீடு எதிர்மறையற்றதாக இருந்தால் மட்டுமே மெய் வர்க்கமூலம் கிடைக்கும்.'
+      ),
+      plan: bilingual(
+        'Name the quadratic the inner rule and the square root the outer rule. Compose in that order. Factor the quadratic to determine which inputs the inner rule can pass to the square root.',
+        'இருபடிக் கோவையை உட்புற விதியாகவும் வர்க்கமூலத்தை வெளிப்புற விதியாகவும் பெயரிடுக. அந்த வரிசையில் சேர்க்கவும். வர்க்கமூலத்திற்கு எந்த உள்ளீடுகள் அனுப்பப்படலாம் என்பதை அறிய இருபடிக் கோவையைக் காரணிப்படுத்துக.'
+      ),
+      verify: bilingual(
+        'The quadratic has roots at 1 and three halves, so the composition gives zero at both endpoints. At x = 0 the radicand is 3. Between the two roots the factors have opposite signs, and the real square root is undefined.',
+        'இருபடிக் கோவையின் மூலங்கள் 1 மற்றும் மூன்று அரைகள். எனவே இரு முனைகளிலும் சேர்ப்பு பூச்சியத்தைத் தருகிறது. x = 0-இல் வர்க்கமூலத்தின் உட்பகுதி 3. இரு மூலங்களுக்கு இடையே காரணிகளின் குறிகள் எதிராக இருப்பதால் மெய் வர்க்கமூலம் வரையறுக்கப்படவில்லை.'
+      ),
+      stages: [stage([1]), stage([2]), stage([3])],
+      working: {
+        1: { math: formula(String.raw`f_2(x)=2x^2-5x+3,\qquad f_1(t)=\sqrt{t}\quad(t\ge0)`, 'The inner rule is the quadratic and the outer rule is the square root on nonnegative inputs.') },
+        3: {
+          ...bilingual('Factor the inner expression and find where its factors have a nonnegative product.',
+            'உட்புறக் கோவையைக் காரணிப்படுத்தி, காரணிகளின் பெருக்கற்பலன் எதிர்மறையற்ற இடங்களைக் காண்க.'),
+          math: formula(String.raw`\begin{aligned}2x^2-5x+3&=(x-1)(2x-3)\\(x-1)(2x-3)\ge0&\iff x\le1\;\text{or}\;x\ge\dfrac32\end{aligned}`, 'The domain is x at most 1 or at least three halves.'),
+          mathTa: formula(String.raw`\begin{aligned}2x^2-5x+3&=(x-1)(2x-3)\\(x-1)(2x-3)\ge0&\iff x\le1\;\text{அல்லது}\;x\ge\dfrac32\end{aligned}`, 'சார்பகம்: x அதிகபட்சம் 1 அல்லது குறைந்தது மூன்று அரைகள்.')
+        }
+      }
+    },
+
+    'c10-1-example-1-21': {
+      understand: bilingual(
+        'The letter k is a constant. The equality of compositions is a statement about every x, so the two linear formulas must agree in both slope and constant term.',
+        'k ஒரு மாறிலி. சேர்ப்புகளின் சமத்துவம் ஒவ்வொரு x மதிப்பிற்கும் பொருந்தும். எனவே இரண்டு நேரிய கோவைகளின் சாய்வும் மாறிலி உறுப்பும் பொருந்த வேண்டும்.'
+      ),
+      plan: bilingual(
+        'Compute both compositions before solving. Each has coefficient 6 on x, so only the two constant expressions need to match.',
+        'தீர்க்குமுன் இரு சேர்ப்புகளையும் கணக்கிடுக. இரண்டிலும் x-இன் கெழு 6. எனவே மாறிலிக் கோவைகள் மட்டும் சமமாக வேண்டும்.'
+      ),
+      verify: bilingual(
+        'When k = −1, the first constant is 3 times −1 minus 2, and the second is −4 plus −1. Both are −5, so the two functions agree everywhere.',
+        'k = −1 எனில் முதல் மாறிலி −1-இன் மும்மடங்கிலிருந்து 2-ஐக் கழித்தது. இரண்டாவது −4 உடன் −1-ஐக் கூட்டியது. இரண்டும் −5. எனவே இரு சார்புகளும் எல்லா உள்ளீடுகளிலும் பொருந்துகின்றன.'
+      ),
+      stages: [stage([1, 2]), stage([3])],
+      historicalMarks: 2
+    },
+
+    'c10-1-example-1-22': {
+      understand: bilingual(
+        'The repeated rule doubles its input and subtracts 1, then does the same to the resulting value. Only the final output is required to be 5.',
+        'மீண்டும் செயல்படும் விதி உள்ளீட்டை இருமடங்காக்கி 1-ஐக் கழிக்கிறது. பிறகு கிடைத்த மதிப்பிற்கு அதையே செய்கிறது. இறுதி வெளியீடு மட்டும் 5 ஆக வேண்டும்.'
+      ),
+      plan: bilingual(
+        'Substitute the first result into the rule again, keeping it in brackets. Simplify the whole expression and solve the linear equation.',
+        'முதலில் கிடைத்த மதிப்பை அடைப்புக்குறிக்குள் வைத்தே விதியில் மீண்டும் பிரதியிடுக. முழுக் கோவையையும் சுருக்கி நேரிய சமன்பாட்டைத் தீர்க்கவும்.'
+      ),
+      verify: bilingual(
+        'Starting at 2 gives 3 after one application and 5 after the second. The simplified equation has nonzero coefficient 4, so no other input can give this result.',
+        '2-இலிருந்து தொடங்கினால் முதல் செயலுக்குப் பிறகு 3, இரண்டாம் செயலுக்குப் பிறகு 5 கிடைக்கிறது. சுருக்கிய சமன்பாட்டில் பூச்சியமற்ற கெழு 4 உள்ளது. எனவே வேறு உள்ளீடு இம்முடிவைக் கொடுக்க முடியாது.'
+      ),
+      stages: [stage([1]), stage([2])],
+      historicalMarks: 2
+    },
+
+    'c10-1-example-1-23': {
+      understand: bilingual(
+        'The outer rule is f and the first rule applied is h on both sides. The brackets only decide whether f is grouped with g or g with h before the final substitution.',
+        'இரு பக்கங்களிலும் வெளிப்புற விதி f. முதலில் செயல்படும் விதி h. இறுதிப் பிரதியீட்டிற்கு முன் f உடன் g சேருமா அல்லது g உடன் h சேருமா என்பதை மட்டும் அடைப்புக்குறிகள் தீர்மானிக்கின்றன.'
+      ),
+      plan: bilingual(
+        'Work out the two grouped pairs separately. Then substitute h into the first pair and substitute the second pair into f. Expand and compare both the constant and linear terms.',
+        'அடைப்புக்குறியிலுள்ள இரு சேர்ப்புகளையும் தனித்தனியாகக் கணக்கிடுக. பிறகு முதல் சேர்ப்பில் h-ஐப் பிரதியிடுக. இரண்டாம் சேர்ப்பை f-இல் பிரதியிடுக. விரித்து மாறிலி, நேரிய உறுப்புகள் இரண்டையும் ஒப்பிடுக.'
+      ),
+      verify: bilingual(
+        'The chain triples the input, doubles it with a negative sign and adds 1, then doubles that result and adds 3. The net coefficient is −12 and the net constant is 5, independent of grouping.',
+        'செயல்முறை உள்ளீட்டை மும்மடங்காக்கிப் பிறகு எதிர்க் குறியுடன் இருமடங்காக்கி 1-ஐக் கூட்டுகிறது. கடைசியில் அந்த மதிப்பை இருமடங்காக்கி 3-ஐக் கூட்டுகிறது. சேர்ப்பு முறை எதுவாயினும் மொத்தக் கெழு −12, மாறிலி 5.'
+      ),
+      stages: [stage([1], 2), stage([2, 3], 2)],
+      working: {
+        1: { math: formula(String.raw`\begin{aligned}(f\circ g)(x)&=2(1-2x)+3=5-4x\\((f\circ g)\circ h)(x)&=(f\circ g)(3x)\\&=5-4(3x)=5-12x\end{aligned}`, 'The f after g rule is 5 − 4x. Applying it to 3x gives 5 − 12x.') },
+        2: { math: formula(String.raw`\begin{aligned}(g\circ h)(x)&=1-2(3x)=1-6x\\(f\circ(g\circ h))(x)&=f(1-6x)\\&=2(1-6x)+3=5-12x\end{aligned}`, 'The g after h rule is 1 − 6x. Applying f gives 5 − 12x.') }
+      }
+    },
+
+    'c10-1-example-1-24': {
+      understand: bilingual(
+        'Read each composition from right to left. The first expression applies f twice then g, while the second applies g twice then f.',
+        'ஒவ்வொரு சேர்ப்பையும் வலமிருந்து இடமாகப் படிக்கவும். முதல் கோவையில் f இருமுறையும் பிறகு g-உம் செயல்படுகின்றன. இரண்டாம் கோவையில் g இருமுறையும் பிறகு f-உம் செயல்படுகின்றன.'
+      ),
+      plan: bilingual(
+        'Compute the two chains independently. Equate their simplified linear expressions and bring the terms in x to one side.',
+        'இரு செயல்முறைகளையும் தனித்தனியாகக் கணக்கிடுக. சுருக்கிய நேரிய கோவைகளைச் சமப்படுத்தி x உள்ள உறுப்புகளை ஒரே பக்கத்திற்குக் கொண்டு வருக.'
+      ),
+      verify: bilingual(
+        'At input 2 the first chain gives 7, then 22, then 25. The second gives 5, then 8, then 25. Both final outputs match at that input.',
+        'உள்ளீடு 2 எனில் முதல் செயல்முறை 7, பிறகு 22, பிறகு 25 ஆகியவற்றைக் கொடுக்கிறது. இரண்டாவது 5, பிறகு 8, பிறகு 25 ஆகியவற்றைக் கொடுக்கிறது. அந்த உள்ளீட்டில் இரு இறுதி வெளியீடுகளும் பொருந்துகின்றன.'
+      ),
+      stages: [stage([1]), stage([2]), stage([3])]
+    },
+
+    'c10-1-example-1-4': {
+      understand: bilingual(
+        'A relation from A to B is a set of ordered pairs with first coordinates from A and second coordinates from B. One pair outside the product rejects an entire proposed relation.',
+        'A-இலிருந்து B-க்கான உறவு என்பது முதல் ஆயத்தொலை A-இலிருந்தும் இரண்டாம் ஆயத்தொலை B-இலிருந்தும் வரும் வரிசைச் சோடிகளின் கணம். பெருக்கலுக்கு வெளியே ஒரு சோடி இருந்தாலே அந்தக் கணம் உறவாகாது.'
+      ),
+      plan: bilingual(
+        'Form the Cartesian product or test coordinate membership directly. In particular, check whether outputs 12, 8 and 11 belong to B, rather than to A.',
+        'கார்ட்டீசியன் பெருக்கலை அமைக்கவும் அல்லது ஒவ்வோர் ஆயத்தொலையும் உரிய கணத்தில் உள்ளதா என நேரடியாகச் சோதிக்கவும். குறிப்பாக வெளியீடுகள் 12, 8, 11 ஆகியவை B-இல் உள்ளனவா எனப் பார்க்கவும்.'
+      ),
+      verify: bilingual(
+        'All four second coordinates of R₁ are allowed by B. R₂ fails at (4, 12). R₃ fails at (7, 8), even though 8 belongs to A, because it is in the second position.',
+        'R₁-இன் நான்கு இரண்டாம் ஆயத்தொலைகளும் B-இல் உள்ளன. (4, 12) காரணமாக R₂ பொருந்தாது. (7, 8) காரணமாக R₃ பொருந்தாது. 8 என்பது A-இல் இருந்தாலும் இச்சோடியில் இரண்டாம் இடத்தில் உள்ளது.'
+      ),
+      stages: [stage([0, 1]), stage([2]), stage([3])],
+      working: {
+        0: bilingual('List the possible pairs in A × B.', 'A × B-இல் சாத்தியமான சோடிகளைப் பட்டியலிடுக.'),
+        1: { math: formula(String.raw`R_1\subseteq A\times B`, 'R₁ ⊆ A × B') }
+      },
+      answerMath: {
+        en: formula(String.raw`\begin{aligned}&\text{Relation: }R_1\\&\text{Neither }R_2\text{ nor }R_3\text{ is a relation.}\end{aligned}`, 'R₁ is a relation from A to B. R₂ and R₃ are not.'),
+        ta: formula(String.raw`\begin{aligned}&\text{உறவு: }R_1\\&R_2,\ R_3\text{ ஆகியவை உறவுகள் அல்ல.}\end{aligned}`, 'R₁ என்பது A-இலிருந்து B-க்கான உறவு. R₂, R₃ ஆகியவை உறவுகள் அல்ல.')
+      }
+    },
+
+    'c10-1-example-1-5': {
+      understand: bilingual(
+        'Each arrow starts at an element of P and ends at an element of Q. A set-builder form names a rule. A roster form lists the pairs. The domain and range list only coordinates that actually occur.',
+        'ஒவ்வோர் அம்பும் P-இன் ஓர் உறுப்பில் தொடங்கி Q-இன் ஓர் உறுப்பில் முடிகிறது. கணக்கட்டமைப்பு முறை ஒரு விதியைக் குறிப்பிடுகிறது. பட்டியல் முறை சோடிகளை எழுதுகிறது. உண்மையில் இடம்பெறும் ஆயத்தொலைகள் மட்டுமே சார்பகத்திலும் வீச்சகத்திலும் சேரும்.'
+      ),
+      plan: bilingual(
+        'Subtract the arrow target from its starting value for each arrow. This gives the pattern, which must still use the given sets P and Q. Then read the pairs and collect distinct coordinates.',
+        'ஒவ்வோர் அம்பின் தொடக்க மதிப்பிலிருந்தும் அதன் இலக்கைக் கழிக்கவும். இதனால் ஒரு முறை கிடைக்கும். அந்த விதியிலும் கொடுத்துள்ள P, Q கணங்களையே பயன்படுத்த வேண்டும். பிறகு சோடிகளைப் படித்து வெவ்வேறு ஆயத்தொலைகளைத் தொகுக்கவும்.'
+      ),
+      verify: bilingual(
+        'The rule gives 3, 4 and 5 from 5, 6 and 7 respectively. If applied to 8 it would give 6, which lies outside Q. The absence of an arrow from 8 agrees with the set-builder restriction.',
+        'விதி 5, 6, 7 ஆகியவற்றிற்கு முறையே 3, 4, 5-ஐக் கொடுக்கிறது. 8-க்குப் பயன்படுத்தினால் 6 கிடைக்கும். 6 என்பது Q-க்கு வெளியே உள்ளது. 8-இலிருந்து அம்பு இல்லாதது கணக்கட்டமைப்பின் நிபந்தனையுடன் பொருந்துகிறது.'
+      ),
+      stages: [stage([0, 1]), stage([2]), stage([3])],
+      working: {
+        0: bilingual('Read the three arrows and their common difference.', 'மூன்று அம்புகளையும் அவற்றின் பொது வித்தியாசத்தையும் படிக்கவும்.'),
+        3: {
+          mathTa: formula(String.raw`\begin{aligned}\text{சார்பகம்}&=\{5,6,7\}\\\text{வீச்சகம்}&=\{3,4,5\}\end{aligned}`, 'சார்பகம் = {5, 6, 7}. வீச்சகம் = {3, 4, 5}.')
+        }
+      },
+      answerMath: {
+        en: formula(String.raw`\begin{aligned}R&=\{(x,y)\mid y=x-2,\ x\in P,\ y\in Q\}\\R&=\{(5,3),(6,4),(7,5)\}\\\text{Domain}&=\{5,6,7\}\\\text{Range}&=\{3,4,5\}\end{aligned}`, 'R consists of pairs with y = x − 2, x in P and y in Q. The pairs are (5, 3), (6, 4), (7, 5). Domain = {5, 6, 7}. Range = {3, 4, 5}.'),
+        ta: formula(String.raw`\begin{aligned}R&=\{(x,y)\mid y=x-2,\ x\in P,\ y\in Q\}\\R&=\{(5,3),(6,4),(7,5)\}\\\text{சார்பகம்}&=\{5,6,7\}\\\text{வீச்சகம்}&=\{3,4,5\}\end{aligned}`, 'y = x − 2, x என்பது P-இல், y என்பது Q-இல் உள்ள சோடிகள் R-இல் உள்ளன. சோடிகள் (5, 3), (6, 4), (7, 5). சார்பகம் = {5, 6, 7}. வீச்சகம் = {3, 4, 5}.')
+      }
+    },
+
+    'c10-1-example-1-6': {
+      understand: bilingual(
+        'A function must assign each member of X exactly one output in Y. The codomain is all of Y, while the range includes only the outputs listed in the relation.',
+        'X-இன் ஒவ்வோர் உறுப்புக்கும் Y-இல் ஒரே ஒரு வெளியீட்டைச் சார்பு கொடுக்க வேண்டும். துணைச் சார்பகம் Y முழுவதும். உறவில் பட்டியலிடப்பட்ட வெளியீடுகள் மட்டுமே வீச்சகத்தில் இடம்பெறும்.'
+      ),
+      plan: bilingual(
+        'Read the first coordinates to check that X is covered exactly once. Then collect the second coordinates separately and compare them with Y.',
+        'X-இன் ஒவ்வோர் உறுப்பும் ஒருமுறை இடம்பெறுகிறதா என முதல் ஆயத்தொலைகளைப் படிக்கவும். பிறகு இரண்டாம் ஆயத்தொலைகளைத் தனியாகத் தொகுத்து Y-உடன் ஒப்பிடுக.'
+      ),
+      verify: bilingual(
+        'The diagram has one outgoing arrow from each of 1, 2, 3 and 4. It has no incoming arrow at 10. That explains why 10 is in the codomain but not in the range.',
+        'படத்தில் 1, 2, 3, 4 ஆகிய ஒவ்வொன்றிலிருந்தும் ஓர் அம்பு செல்கிறது. 10-ஐ எந்த அம்பும் வந்தடையவில்லை. எனவே 10 துணைச் சார்பகத்தில் இருந்தாலும் வீச்சகத்தில் இல்லை.'
+      ),
+      stages: [stage([0, 1]), stage([2], 2)],
+      working: {
+        0: bilingual('Read the pairs as mappings from X to Y.', 'சோடிகளை X-இலிருந்து Y-க்கான பொருத்தங்களாகப் படிக்கவும்.'),
+        1: { math: formula(String.raw`\forall x\in X,\quad \exists!\,y\in Y:\ (x,y)\in R`, 'Every input has exactly one output in Y.') },
+        2: { mathTa: formula(String.raw`\begin{aligned}\text{சார்பகம்}&=\{1,2,3,4\}\\\text{துணைச் சார்பகம்}&=\{2,4,6,8,10\}\\\text{வீச்சகம்}&=\{2,4,6,8\}\end{aligned}`, 'சார்பகம் = {1, 2, 3, 4}. துணைச் சார்பகம் = {2, 4, 6, 8, 10}. வீச்சகம் = {2, 4, 6, 8}.') }
+      },
+      answerMath: {
+        en: formula(String.raw`\begin{aligned}&R\text{ is a function.}\\\text{Domain}&=\{1,2,3,4\}\\\text{Codomain}&=\{2,4,6,8,10\}\\\text{Range}&=\{2,4,6,8\}\end{aligned}`, 'R is a function. Domain = {1, 2, 3, 4}. Codomain = {2, 4, 6, 8, 10}. Range = {2, 4, 6, 8}.'),
+        ta: formula(String.raw`\begin{aligned}&R\text{ ஒரு சார்பு.}\\\text{சார்பகம்}&=\{1,2,3,4\}\\\text{துணைச் சார்பகம்}&=\{2,4,6,8,10\}\\\text{வீச்சகம்}&=\{2,4,6,8\}\end{aligned}`, 'R ஒரு சார்பு. சார்பகம் = {1, 2, 3, 4}. துணைச் சார்பகம் = {2, 4, 6, 8, 10}. வீச்சகம் = {2, 4, 6, 8}.')
+      }
+    },
+
+    'c10-1-example-1-7': {
+      understand: bilingual(
+        'The domain contains four real inputs, including negative values and zero. Each ordered pair must record its input first and the value of the rule second.',
+        'சார்பகத்தில் எதிர்மறை மதிப்புகள் மற்றும் பூச்சியம் உட்பட நான்கு மெய்யெண் உள்ளீடுகள் உள்ளன. ஒவ்வொரு சோடியிலும் உள்ளீட்டை முதலிலும் விதியின் மதிப்பை இரண்டாவதாகவும் எழுத வேண்டும்.'
+      ),
+      plan: bilingual(
+        'Substitute each input into the squared term, using brackets for negative numbers, and then subtract 2. Determine whether every allowed input appears exactly once.',
+        'எதிர்மறை எண்களுக்கு அடைப்புக்குறிகளைப் பயன்படுத்தி ஒவ்வோர் உள்ளீட்டையும் வர்க்க உறுப்பில் பிரதியிட்டு 2-ஐக் கழிக்கவும். அனுமதிக்கப்பட்ட ஒவ்வோர் உள்ளீடும் ஒருமுறை மட்டுமே தோன்றுகிறதா எனக் காண்க.'
+      ),
+      verify: bilingual(
+        'Adding 2 to the second coordinates gives 4, 1, 0 and 9, which are the squares of the respective first coordinates. Each input has one real output.',
+        'இரண்டாம் ஆயத்தொலைகளுடன் 2-ஐக் கூட்டினால் 4, 1, 0, 9 கிடைக்கும். அவை பொருந்தும் முதல் ஆயத்தொலைகளின் வர்க்கங்கள். ஒவ்வோர் உள்ளீட்டிற்கும் ஒரு மெய்யெண் வெளியீடு கிடைக்கிறது.'
+      ),
+      stages: [stage([1, 2], 2), stage([3])],
+      working: {
+        3: { math: formula(String.raw`\forall x\in X,\quad \exists!\,y\in\mathbb{R}:\ y=x^2-2`, 'Each input has exactly one real-valued output.') }
+      },
+      answerMath: {
+        en: formula(String.raw`\begin{aligned}f&=\{(-2,2),(-1,-1),(0,-2),(3,7)\}\\&f\text{ is a function.}\end{aligned}`, 'f = {(−2, 2), (−1, −1), (0, −2), (3, 7)}. f is a function.'),
+        ta: formula(String.raw`\begin{aligned}f&=\{(-2,2),(-1,-1),(0,-2),(3,7)\}\\&f\text{ ஒரு சார்பு.}\end{aligned}`, 'f = {(−2, 2), (−1, −1), (0, −2), (3, 7)}. f ஒரு சார்பு.')
+      }
+    },
+
+    'c10-1-example-1-8': {
+      understand: bilingual(
+        'An arrow from each allowed input is required, and no allowed input may have two distinct arrows to different target values. Two inputs may point to the same value.',
+        'அனுமதிக்கப்பட்ட ஒவ்வோர் உள்ளீட்டிலிருந்தும் ஓர் அம்பு செல்ல வேண்டும். ஓர் உள்ளீட்டிலிருந்து வெவ்வேறு இலக்கு மதிப்புகளுக்கு இரு அம்புகள் செல்லக்கூடாது. இரு உள்ளீடுகள் ஒரே மதிப்பை நோக்கிச் செல்லலாம்.'
+      ),
+      plan: bilingual(
+        'For each relation, count distinct outputs for each input in X. A count of zero or more than one rules out a function with this domain.',
+        'ஒவ்வோர் உறவுக்கும் X-இன் ஒவ்வோர் உள்ளீட்டின் வெவ்வேறு வெளியீடுகளை எண்ணுக. எண்ணிக்கை பூச்சியமாகவோ ஒன்றிற்கு அதிகமாகவோ இருந்தால், இந்தச் சார்பகத்துடன் அது சார்பாகாது.'
+      ),
+      verify: bilingual(
+        'In the first arrow diagram 4 has no arrow. In the third, 1 points to both a and b. Only in the second does every input have one arrow, even though −5 and 1 both reach b.',
+        'முதல் அம்புக்குறிப் படத்தில் 4-இலிருந்து அம்பு செல்லவில்லை. மூன்றாவதில் 1 என்பது a, b இரண்டையும் அடைகிறது. இரண்டாவதில் மட்டுமே ஒவ்வோர் உள்ளீட்டிற்கும் ஓர் அம்பு உள்ளது. இதில் −5, 1 ஆகிய இரண்டும் b-ஐ அடைவது அனுமதிக்கப்படுகிறது.'
+      ),
+      stages: [stage([1]), stage([2]), stage([3])],
+      working: {
+        1: { math: formula(String.raw`4\in X,\quad \{y:(4,y)\in R_1\}=\varnothing`, '4 has no image in R₁.') },
+        2: { math: formula(String.raw`-5\mapsto b,\quad 1\mapsto b,\quad 3\mapsto a,\quad 4\mapsto c`, '−5 maps to b, 1 to b, 3 to a, and 4 to c.') },
+        3: { math: formula(String.raw`(1,a),(1,b)\in R_3,\quad a\ne b`, 'The input 1 has two distinct images in R₃.') }
+      },
+      answerMath: {
+        en: formula(String.raw`\text{Only }R_2\text{ is a function from }X\text{ to }Y.`, 'Only R₂ is a function from X to Y.'),
+        ta: formula(String.raw`X\text{-இலிருந்து }Y\text{-க்கு }R_2\text{ மட்டுமே சார்பு.}`, 'X-இலிருந்து Y-க்கு R₂ மட்டுமே சார்பு.')
+      }
+    },
+
+    'c10-1-example-1-9': {
+      understand: bilingual(
+        'The value f(1) is a number. The expression f(x + 1) shifts the input of the rule, while f(x) + f(1) increases the output.',
+        'f(1) என்பது ஓர் எண். f(x + 1) என்ற கோவை விதியின் உள்ளீட்டை மாற்றுகிறது. f(x) + f(1) என்ற கோவை வெளியீட்டுடன் ஓர் எண்ணைக் கூட்டுகிறது.'
+      ),
+      plan: bilingual(
+        'Evaluate the number first. For the shifted input, replace both instances of x and expand the square. For the sum, leave the original rule unchanged and add the number found earlier.',
+        'முதலில் எண் மதிப்பைக் காண்க. மாறிய உள்ளீட்டுக்கு x தோன்றும் இரு இடங்களிலும் பிரதியிட்டு வர்க்கத்தை விரிக்கவும். கூட்டலுக்கு முதற் கோவையை அப்படியே வைத்துக் கொண்டு முன்பு கண்ட எண்ணைக் கூட்டுக.'
+      ),
+      verify: bilingual(
+        'Completing the square rewrites f(x) as one minus the square of x − 1. This makes f(x + 1) equal to one minus x squared. At x = 1 the shifted-input value is zero, whereas the sum of the two outputs is two.',
+        'வர்க்கத்தை நிறைவு செய்தால் f(x) என்பது ஒன்றிலிருந்து x − 1-இன் வர்க்கத்தைக் கழித்த கோவையாகும். இதனால் f(x + 1) என்பது ஒன்றிலிருந்து x-இன் வர்க்கத்தைக் கழித்தது. x = 1 எனில் மாறிய உள்ளீட்டின் மதிப்பு பூச்சியம். ஆனால் இரு வெளியீடுகளின் கூட்டுத்தொகை இரண்டு.'
+      ),
+      stages: [stage([1]), stage([2]), stage([3])]
     },
 
     'c10-1-ex1-1-q1-i': {
