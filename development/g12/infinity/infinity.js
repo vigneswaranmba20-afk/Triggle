@@ -764,7 +764,7 @@ window.InfinityReview = (() => {
   }
 
   function optionContent(item, option) {
-    return item.origin === 'textbook' ? text(option) : math(option.math, false);
+    return item.origin === 'textbook' ? text(option) : math(option.math, isChapter9Integral(option.math));
   }
 
   function feedback(item, choice) {
@@ -834,7 +834,7 @@ window.InfinityReview = (() => {
     fieldset.append(legend);
     const stem = el('div', '', 'practice-stem');
     stem.id = 'stem-' + item.id;
-    stem.append(...[item.stem].flat().map(text));
+    stem.append(...[item.stem].flat().map(block => paragraph(block, {displayIntegrals: true})));
     fieldset.setAttribute('aria-describedby', stem.id);
     fieldset.append(stem);
     if (item.figure) {

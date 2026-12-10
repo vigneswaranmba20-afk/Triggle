@@ -177,12 +177,24 @@ const DISPLAY_TEX_RE=/\\begin\{(?:aligned|align\*?|gathered|gather\*?|bmatrix|pm
 const TRAILING_GLUE_RE=/^([.,;:!?)\]]+|-[\u0B80-\u0BFF]+[.,;:!?]?)/u;
 const DISPLAY_PUNCT_RE=/^([.,;:!?]+)(?=\s|$)/;
 const STANDALONE_MATH_RE=/^\s*«([^»]+)»\s*([.,;:!?]?)\s*$/;
+const CHAPTER9_MATH_ROUTE_RE=/^(?:(?:concept\/|practice\/)?g12-ch9-|practice\/9$)/;
+const INTEGRAL_TEX_RE=/\\(?:int|iint|iiint|iiiint|oint|oiint|oiiint|intop|smallint)(?![a-zA-Z])/;
 const REDUNDANT_ANSWER_EN=/^(?:the\s+)?(?:value|result|answer|simplified\s+value)(?:\s+is)?[:.]?$/i;
 const REDUNDANT_ANSWER_TA=/^(?:விடை|மதிப்பு|சுருக்கிய\s+மதிப்பு|பதில்)[:.]?$/u;
 const normTex=s=>String(s||'').replace(/\s+/g,'');
 function isDisplayTex(tex){return DISPLAY_TEX_RE.test(tex);}
+function isChapter9Integral(tex){
+  return CHAPTER9_MATH_ROUTE_RE.test(root.dataset.route) && INTEGRAL_TEX_RE.test(tex);
+}
+function isChapter9DisplayIntegral(tex,before,after,requested){
+  // Keep references within prose inline. Set off exercise targets, authored
+  // formula lines and integral equations followed by a clause boundary.
+  return isChapter9Integral(tex) && (requested || /[:\n]\s*$/.test(before) ||
+    (tex.includes('=') && DISPLAY_PUNCT_RE.test(after)));
+}
 function math(tex,display=true){
   const n=el(display?'div':'span','',display?'formula':'formula-inline');
+  if(display && isChapter9Integral(tex))n.classList.add('integration-display');
   katex.render(localizeTex(tex),n,{displayMode:display,throwOnError:true,trust:false,strict:'ignore',output:'htmlAndMathml'});
   queueFormulaLayout();
   return n;
@@ -297,7 +309,7 @@ function appendDisplayRow(container,tex,punct=''){
   return row;
 }
 
-function paragraph(b){
+function paragraph(b,options){
   const n=el('div','','step');
   const raw=b[lang]||'';
   const standalone=raw.match(STANDALONE_MATH_RE);
@@ -326,7 +338,8 @@ function paragraph(b){
         let text=parts[i];
         if(!text)continue;
         if(lastDisplayRow&&!currentP){
-          const pm=text.match(DISPLAY_PUNCT_RE);
+          const pm=text.match(lastDisplayRow.firstElementChild.classList.contains('integration-display')?
+            TRAILING_GLUE_RE:DISPLAY_PUNCT_RE);
           if(pm){
             lastDisplayRow.append(el('span',pm[1],'display-punct'));
             text=text.slice(pm[1].length).replace(/^[ \t]+/,'');
@@ -345,7 +358,7 @@ function paragraph(b){
       }else{
         const tex=parts[i];
         if(!tex.trim())continue;
-        if(isDisplayTex(tex)){
+        if(isDisplayTex(tex)||isChapter9DisplayIntegral(tex,parts[i-1],parts[i+1],options?.displayIntegrals)){
           flushP();
           lastDisplayRow=appendDisplayRow(n,tex);
         }else{
@@ -857,7 +870,9 @@ function question(q,keepOpen=false){
     heading,
     questionNav(q,true)
   );
-  const prompt=el('article','','card prompt');prompt.append(...q.prompt.map(paragraph));root.append(prompt);
+  const prompt=el('article','','card prompt');
+  prompt.append(...q.prompt.map(block=>paragraph(block,{displayIntegrals:true})));
+  root.append(prompt);
   if(q.options)root.append(...answerOptions(q));
   const examMetadata = window.TriggleEcho.render(q.id, 12, lang);
   if(examMetadata)root.append(examMetadata);

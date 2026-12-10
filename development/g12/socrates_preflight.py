@@ -176,7 +176,7 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
     expect(panel).to_have_attribute("data-mode", "exam")
     expect(page.locator(".prompt")).to_be_visible()
     # The canonical question and final answer must survive the overlay intact.
-    expected_prompt = page.evaluate("(blocks)=>blocks.map(b=>paragraph(b).textContent)", row["prompt"])
+    expected_prompt = page.evaluate("(blocks)=>blocks.map(b=>paragraph(b,{displayIntegrals:true}).textContent)", row["prompt"])
     assert page.locator(".prompt > .step").all_text_contents() == expected_prompt, rid
     expected_answer = page.evaluate("(block)=>answerSection(block).textContent", row["answer"])
     assert page.locator(".answer").text_content() == expected_answer, rid
