@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 250" width="360" height="250" role="img" aria-label="Cross-section showing shrinking radius">
+<rect width="360" height="250" rx="8" fill="#fff"/>
+<circle cx="124" cy="122" r="84" fill="#EBDAC0" stroke="#936324" stroke-width="2"/>
+<circle cx="124" cy="122" r="82.32000000000001" fill="#EDF5F1" stroke="#166353" stroke-width="2"/>
+<circle cx="124" cy="122" r="3.2" fill="#3D4546"/>
+<line x1="124" y1="122" x2="208" y2="122" stroke="#3D4546" stroke-width="1.6" />
+<circle cx="208" cy="122" r="3.2" fill="#936324"/>
+<circle cx="206.32" cy="122" r="3.2" fill="#166353"/>
+<path d="M 206.32 122 L 232 83 L 255 83" stroke="#166353" fill="none" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="260" y="87" text-anchor="start" font-family="system-ui,sans-serif" font-weight="600" font-size="15" fill="#166353">9.8</text>
+<path d="M 208 122 L 238 146 L 255 146" stroke="#936324" fill="none" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="260" y="151" text-anchor="start" font-family="system-ui,sans-serif" font-weight="600" font-size="15" fill="#936324">10</text>
+<text x="124" y="24" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="15" fill="#3D4546">r</text>
+<text x="280" y="190" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="14" fill="#792D40">Δr = −0.2</text>
+<text x="180" y="229" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="14" fill="#3D4546">Cross-section</text>
+</svg>
