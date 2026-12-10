@@ -18809,5 +18809,104 @@ window.SocratesGrade12 = {
       }
     ],
     "figureRequired": true
+  },
+  "g12-ch9-ex9.1-q1": {
+    "diagram": null,
+    "planEn": "The printed partition starts at 1.1. Include the lower limit 1 to obtain five equal subintervals, each of width «\\Delta x=\\dfrac{1.5-1}{5}=0.1». Use the left endpoint of each subinterval as its rectangle height.",
+    "checkEn": "The function is increasing, so the left-end sum is smaller than the exact integral. «\\int_1^{1.5}x\\,dx=\\dfrac{5}{8}=0.625» confirms this.",
+    "planTa": "அச்சிடப்பட்ட பிரிவினைப் புள்ளிகள் 1.1-இல் தொடங்குகின்றன. கீழ் எல்லை 1-ஐச் சேர்த்தால் ஐந்து சம பகுதி இடைவெளிகள் கிடைக்கும். அகலம் «\\Delta x=\\dfrac{1.5-1}{5}=0.1». ஒவ்வொரு பகுதி இடைவெளியின் இடது முனை மதிப்பைச் செவ்வகத்தின் உயரமாகப் பயன்படுத்துக.",
+    "checkTa": "சார்பு ஏறுவதால் இடது-முனைக் கூட்டுத்தொகை துல்லியத் தொகையீட்டைவிடக் குறைவு. «\\int_1^{1.5}x\\,dx=\\dfrac{5}{8}=0.625» இதை உறுதிப்படுத்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Include the lower limit and calculate the width.",
+        "ta": "கீழ் எல்லையைச் சேர்த்து அகலத்தைக் கணக்கிடுக.",
+        "math": [
+          "\\Delta x=\\dfrac{1.5-1}{5}=0.1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the five left endpoints and multiply the sum by the width.",
+        "ta": "ஐந்து இடது முனை மதிப்புகளின் கூட்டுத்தொகையை அகலத்தால் பெருக்குக.",
+        "math": [
+          "L_5=0.1(1+1.1+1.2+1.3+1.4)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Simplify to obtain the approximate value.",
+        "ta": "சுருக்கித் தோராய மதிப்பைக் காண்க.",
+        "math": [
+          "L_5=0.1(6)=\\boxed{0.6}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.1-q2": {
+    "diagram": null,
+    "planEn": "The printed partition starts at 1.1. Include the lower limit 1 to obtain five equal subintervals, each of width «\\Delta x=\\dfrac{1.5-1}{5}=0.1». Square each right endpoint to get the rectangle height.",
+    "checkEn": "On this positive interval the square function is increasing, so the right-end sum is larger than the exact integral «\\int_1^{1.5}x^2\\,dx=\\dfrac{19}{24}».",
+    "planTa": "அச்சிடப்பட்ட பிரிவினைப் புள்ளிகள் 1.1-இல் தொடங்குகின்றன. கீழ் எல்லை 1-ஐச் சேர்த்தால் ஐந்து சம பகுதி இடைவெளிகள் கிடைக்கும். அகலம் «\\Delta x=\\dfrac{1.5-1}{5}=0.1». ஒவ்வொரு வலது முனை மதிப்பையும் வர்க்கப்படுத்திச் செவ்வகத்தின் உயரத்தைக் காண்க.",
+    "checkTa": "இந்த நேர்ம இடைவெளியில் வர்க்கச் சார்பு ஏறுவதால் வலது-முனைக் கூட்டுத்தொகை துல்லியத் தொகையீடு «\\int_1^{1.5}x^2\\,dx=\\dfrac{19}{24}»-ஐ விட அதிகம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Include the lower limit and calculate the width.",
+        "ta": "கீழ் எல்லையைச் சேர்த்து அகலத்தைக் கணக்கிடுக.",
+        "math": [
+          "\\Delta x=\\dfrac{1.5-1}{5}=0.1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Square the five right endpoints and multiply their sum by the width.",
+        "ta": "ஐந்து வலது முனை மதிப்புகளின் வர்க்கங்களின் கூட்டுத்தொகையை அகலத்தால் பெருக்குக.",
+        "math": [
+          "\\begin{aligned}R_5={}&0.1(1.1^2+1.2^2+1.3^2\\\\&\\qquad+1.4^2+1.5^2)\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Simplify to obtain the approximate value.",
+        "ta": "சுருக்கித் தோராய மதிப்பைக் காண்க.",
+        "math": [
+          "R_5=0.1(8.55)=\\boxed{0.855}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.1-q3": {
+    "diagram": null,
+    "planEn": "The printed partition starts at 1.1. Include the lower limit 1 to obtain five equal subintervals, each of width «\\Delta x=\\dfrac{1.5-1}{5}=0.1». The midpoints are 1.05, 1.15, 1.25, 1.35 and 1.45. At each midpoint, subtract its value from 2 to obtain the height.",
+    "checkEn": "Since the function is linear, the midpoint sum equals the exact integral «\\int_1^{1.5}(2-x)\\,dx=\\dfrac{3}{8}=0.375».",
+    "planTa": "அச்சிடப்பட்ட பிரிவினைப் புள்ளிகள் 1.1-இல் தொடங்குகின்றன. கீழ் எல்லை 1-ஐச் சேர்த்தால் ஐந்து சம பகுதி இடைவெளிகள் கிடைக்கும். அகலம் «\\Delta x=\\dfrac{1.5-1}{5}=0.1». நடுப்புள்ளிகள் 1.05, 1.15, 1.25, 1.35, 1.45. ஒவ்வொரு நடுப்புள்ளி மதிப்பையும் 2-இலிருந்து கழித்து உயரத்தைக் காண்க.",
+    "checkTa": "சார்பு நேரியல் என்பதால் நடு-முனைக் கூட்டுத்தொகை துல்லியத் தொகையீடு «\\int_1^{1.5}(2-x)\\,dx=\\dfrac{3}{8}=0.375»-க்குச் சமம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Include the lower limit and calculate the width.",
+        "ta": "கீழ் எல்லையைச் சேர்த்து அகலத்தைக் கணக்கிடுக.",
+        "math": [
+          "\\Delta x=\\dfrac{1.5-1}{5}=0.1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the five midpoint heights and multiply by the width.",
+        "ta": "ஐந்து நடுப்புள்ளி உயரங்களைக் கூட்டி அகலத்தால் பெருக்குக.",
+        "math": [
+          "\\begin{aligned}M_5={}&0.1(0.95+0.85+0.75\\\\&\\qquad+0.65+0.55)\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Simplify to obtain the approximate value.",
+        "ta": "சுருக்கித் தோராய மதிப்பைக் காண்க.",
+        "math": [
+          "M_5=0.1(3.75)=\\boxed{0.375}"
+        ]
+      }
+    ]
   }
 };
