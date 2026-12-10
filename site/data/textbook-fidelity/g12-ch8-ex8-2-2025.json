@@ -10,6 +10,101 @@
   "exercise": "8.2",
   "sourceReview": "Compared both exercise page pairs and printed keys. The painted-cube key uses one thickness for the total side increase; coating both opposite faces gives two.",
   "questions": {
+    "4": {
+      "enPage": 67,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "Given «\\log_{10}e=0.4343», approximate «\\log_{10}1003».",
+          "ta": "«\\log_{10}e=0.4343» எனக் கொண்டு «\\log_{10}1003»-ன் தோராய மதிப்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "6": {
+      "enPage": 68,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "An egg is nearly spherical. The inside radius of its shell is 5 mm and the outside radius is 5.3 mm. Estimate the volume of the shell.",
+          "ta": "ஒரு முட்டை ஏறத்தாழக் கோள வடிவம் உடையது. அதன் ஓட்டின் உள் ஆரம் 5 மி.மீ., வெளி ஆரம் 5.3 மி.மீ. ஓட்டின் கன அளவைக் தோராயமாகக் காண்க.",
+          "math": []
+        }
+      ],
+      "figure": {
+        "src": "ex8-2-q6-spherical-shell.svg",
+        "alt": {
+          "en": "Inner radius 5 mm, outer radius 5.3 mm; shell highlighted.",
+          "ta": "உள் ஆரம் 5 மி.மீ., வெளி ஆரம் 5.3 மி.மீ.; ஓடு வண்ணமிடப்பட்டுள்ளது."
+        },
+        "caption": {
+          "en": "The thin spherical shell is approximated by the inner sphere surface area times the radial thickness.",
+          "ta": "மெல்லிய கோள ஓட்டின் கன அளவு உட்கோளத்தின் புறப்பரப்பு மற்றும் ஆரத் தடிமனின் பெருக்கலால் தோராயமாகக் கிடைக்கிறது.",
+          "math": []
+        },
+        "placement": "quick"
+      }
+    },
+    "7": {
+      "enPage": 68,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "An artery has a circular cross-section. A drug increases its radius from 2 mm to 2.1 mm. Estimate the increase in cross-sectional area.",
+          "ta": "ஒரு தமனியின் குறுக்கு வெட்டு வட்ட வடிவம் உடையது. மருந்தால் ஆரம் 2 மி.மீ.-லிருந்து 2.1 மி.மீ. ஆக அதிகரிக்கிறது. குறுக்கு வெட்டுப் பரப்பின் தோராய அதிகரிப்பைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "8": {
+      "enPage": 68,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "A new city’s voting population in thousands is modelled by «V(t)», where «t» is in years. Estimate the change in the number of voters from year 4 to «4\\tfrac16».",
+          "ta": "புதிய நகரத்தின் வாக்காளர் எண்ணிக்கை ஆயிரங்களில் «V(t)» என மதிப்பிடப்படுகிறது. «t» ஆண்டுகளைக் குறிக்கிறது. 4-ஆம் ஆண்டிலிருந்து «4\\tfrac16» ஆண்டுவரை வாக்காளர்களின் எண்ணிக்கை மாற்றத்தைத் தோராயமாகக் காண்க.",
+          "math": [
+            "V(t)=30+12t^2-t^3,\\quad 0\\le t\\le8"
+          ]
+        }
+      ]
+    },
+    "10": {
+      "enPage": 68,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "A circular plate expands uniformly when heated. Its radius grows from 10.5 cm to 10.75 cm. Estimate the change in area and the percentage change.",
+          "ta": "வெப்பத்தால் ஒரு வட்டத் தகடு சீராக விரிவடைகிறது. ஆரம் 10.5 செ.மீ.-லிருந்து 10.75 செ.மீ. ஆக உயர்கிறது. பரப்பு மாற்றத்தையும் சதவீத மாற்றத்தையும் தோராயமாகக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "11": {
+      "enPage": 68,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "A 0.2 cm coat of paint is applied to the faces of a cube of edge 10 cm. Estimate the paint volume using differentials and calculate the exact volume.",
+          "ta": "10 செ.மீ. பக்கமுள்ள கனச்சதுரத்தின் முகங்களில் 0.2 செ.மீ. தடிமனுக்குச் சாயம் பூசப்படுகிறது. வகையீட்டால் சாயத்தின் தோராய கன அளவைக் கண்டு, துல்லியமான கன அளவையும் கணக்கிடுக.",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "The paired answer keys give 60 and 61.2 cubic centimetres, equivalent to a total edge increase of 0.2 cm. The stated thickness on each face gives an edge increase of 0.4 cm.",
+      "figure": {
+        "src": "ex8-2-q11-coated-cube.svg",
+        "alt": {
+          "en": "Schematic square cross-section of a cube painted on all faces; two coatings add to each edge.",
+          "ta": "அனைத்து முகங்களிலும் பூச்சிடப்பட்ட கனசதுரத்தின் திட்டவட்ட வெட்டு; ஒவ்வொரு பக்கத்திற்கும் இரு தடிமன்கள் சேரும்."
+        },
+        "caption": {
+          "en": "Both opposite faces contribute 0.2 cm, so the new edge is 10.4 cm. The thickness is exaggerated for clarity.",
+          "ta": "எதிரெதிர் முகங்கள் தலா 0.2 செ.மீ. சேர்ப்பதால் புதிய பக்கம் 10.4 செ.மீ.; தெளிவுக்காகத் தடிமன் பெரிதாகக் காட்டப்பட்டுள்ளது.",
+          "math": []
+        },
+        "placement": "quick"
+      }
+    },
     "1-i": {
       "enPage": 67,
       "taPage": 70,
@@ -105,17 +200,6 @@
         }
       ]
     },
-    "4": {
-      "enPage": 67,
-      "taPage": 71,
-      "prompt": [
-        {
-          "en": "Given «\\log_{10}e=0.4343», approximate «\\log_{10}1003».",
-          "ta": "«\\log_{10}e=0.4343» எனக் கொண்டு «\\log_{10}1003»-ன் தோராய மதிப்பைக் காண்க.",
-          "math": []
-        }
-      ]
-    },
     "5-i": {
       "enPage": 68,
       "taPage": 71,
@@ -138,41 +222,6 @@
         }
       ],
       "sourceDiscrepancy": "This subpart asks for the percentage increase. Both printed keys give the first-order estimate 40/pi percent. The exact increase includes an additional 4/pi^2 percentage points."
-    },
-    "6": {
-      "enPage": 68,
-      "taPage": 71,
-      "prompt": [
-        {
-          "en": "An egg is nearly spherical. The inside radius of its shell is 5 mm and the outside radius is 5.3 mm. Estimate the volume of the shell.",
-          "ta": "ஒரு முட்டை ஏறத்தாழக் கோள வடிவம் உடையது. அதன் ஓட்டின் உள் ஆரம் 5 மி.மீ., வெளி ஆரம் 5.3 மி.மீ. ஓட்டின் கன அளவைக் தோராயமாகக் காண்க.",
-          "math": []
-        }
-      ]
-    },
-    "7": {
-      "enPage": 68,
-      "taPage": 71,
-      "prompt": [
-        {
-          "en": "An artery has a circular cross-section. A drug increases its radius from 2 mm to 2.1 mm. Estimate the increase in cross-sectional area.",
-          "ta": "ஒரு தமனியின் குறுக்கு வெட்டு வட்ட வடிவம் உடையது. மருந்தால் ஆரம் 2 மி.மீ.-லிருந்து 2.1 மி.மீ. ஆக அதிகரிக்கிறது. குறுக்கு வெட்டுப் பரப்பின் தோராய அதிகரிப்பைக் காண்க.",
-          "math": []
-        }
-      ]
-    },
-    "8": {
-      "enPage": 68,
-      "taPage": 71,
-      "prompt": [
-        {
-          "en": "A new city’s voting population in thousands is modelled by «V(t)», where «t» is in years. Estimate the change in the number of voters from year 4 to «4\\tfrac16».",
-          "ta": "புதிய நகரத்தின் வாக்காளர் எண்ணிக்கை ஆயிரங்களில் «V(t)» என மதிப்பிடப்படுகிறது. «t» ஆண்டுகளைக் குறிக்கிறது. 4-ஆம் ஆண்டிலிருந்து «4\\tfrac16» ஆண்டுவரை வாக்காளர்களின் எண்ணிக்கை மாற்றத்தைத் தோராயமாகக் காண்க.",
-          "math": [
-            "V(t)=30+12t^2-t^3,\\quad 0\\le t\\le8"
-          ]
-        }
-      ]
     },
     "9-i": {
       "enPage": 68,
@@ -199,29 +248,6 @@
           ]
         }
       ]
-    },
-    "10": {
-      "enPage": 68,
-      "taPage": 71,
-      "prompt": [
-        {
-          "en": "A circular plate expands uniformly when heated. Its radius grows from 10.5 cm to 10.75 cm. Estimate the change in area and the percentage change.",
-          "ta": "வெப்பத்தால் ஒரு வட்டத் தகடு சீராக விரிவடைகிறது. ஆரம் 10.5 செ.மீ.-லிருந்து 10.75 செ.மீ. ஆக உயர்கிறது. பரப்பு மாற்றத்தையும் சதவீத மாற்றத்தையும் தோராயமாகக் காண்க.",
-          "math": []
-        }
-      ]
-    },
-    "11": {
-      "enPage": 68,
-      "taPage": 71,
-      "prompt": [
-        {
-          "en": "A 0.2 cm coat of paint is applied to the faces of a cube of edge 10 cm. Estimate the paint volume using differentials and calculate the exact volume.",
-          "ta": "10 செ.மீ. பக்கமுள்ள கனச்சதுரத்தின் முகங்களில் 0.2 செ.மீ. தடிமனுக்குச் சாயம் பூசப்படுகிறது. வகையீட்டால் சாயத்தின் தோராய கன அளவைக் கண்டு, துல்லியமான கன அளவையும் கணக்கிடுக.",
-          "math": []
-        }
-      ],
-      "sourceDiscrepancy": "The paired answer keys give 60 and 61.2 cubic centimetres, equivalent to a total edge increase of 0.2 cm. The stated thickness on each face gives an edge increase of 0.4 cm."
     }
   }
 }

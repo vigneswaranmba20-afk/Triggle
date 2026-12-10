@@ -71,48 +71,6 @@
         }
       ]
     },
-    "5-i": {
-      "enPage": 73,
-      "taPage": 77,
-      "prompt": [
-        {
-          "en": "Let the function be given by the following formulas.",
-          "ta": "சார்பு பின்வரும் சூத்திரங்களால் கொடுக்கப்பட்டுள்ளது என்க.",
-          "math": [
-            "g(x,y)=\\dfrac{x^2y}{x^4+y^2}",
-            "(x,y)\\ne(0,0),\\quad g(0,0)=0"
-          ]
-        },
-        {
-          "en": "Show that the limit is zero along every line «y=mx», «m\\in\\mathbb{R}».",
-          "ta": "ஒவ்வொரு «y=mx», «m\\in\\mathbb{R}» நேர்கோட்டுப் பாதையிலும் எல்லை மதிப்பு பூச்சியம் என நிறுவுக.",
-          "math": [
-            "\\lim_{(x,y)\\to(0,0)}g(x,y)=0"
-          ]
-        }
-      ]
-    },
-    "5-ii": {
-      "enPage": 73,
-      "taPage": 77,
-      "prompt": [
-        {
-          "en": "Let the function be given by the following formulas.",
-          "ta": "சார்பு பின்வரும் சூத்திரங்களால் கொடுக்கப்பட்டுள்ளது என்க.",
-          "math": [
-            "g(x,y)=\\dfrac{x^2y}{x^4+y^2}",
-            "(x,y)\\ne(0,0),\\quad g(0,0)=0"
-          ]
-        },
-        {
-          "en": "Show the stated limit along every parabola «y=kx^2», «k\\in\\mathbb{R}\\setminus\\{0\\}».",
-          "ta": "ஒவ்வொரு «y=kx^2», «k\\in\\mathbb{R}\\setminus\\{0\\}» பரவளையப் பாதையிலும் கொடுத்த எல்லை மதிப்பை நிறுவுக.",
-          "math": [
-            "\\lim_{(x,y)\\to(0,0)}g(x,y)=\\dfrac{k}{1+k^2}"
-          ]
-        }
-      ]
-    },
     "6": {
       "enPage": 73,
       "taPage": 77,
@@ -138,6 +96,74 @@
           ]
         }
       ]
+    },
+    "5-i": {
+      "enPage": 73,
+      "taPage": 77,
+      "prompt": [
+        {
+          "en": "Let the function be given by the following formulas.",
+          "ta": "சார்பு பின்வரும் சூத்திரங்களால் கொடுக்கப்பட்டுள்ளது என்க.",
+          "math": [
+            "g(x,y)=\\dfrac{x^2y}{x^4+y^2}",
+            "(x,y)\\ne(0,0),\\quad g(0,0)=0"
+          ]
+        },
+        {
+          "en": "Show that the limit is zero along every line «y=mx», «m\\in\\mathbb{R}».",
+          "ta": "ஒவ்வொரு «y=mx», «m\\in\\mathbb{R}» நேர்கோட்டுப் பாதையிலும் எல்லை மதிப்பு பூச்சியம் என நிறுவுக.",
+          "math": [
+            "\\lim_{(x,y)\\to(0,0)}g(x,y)=0"
+          ]
+        }
+      ],
+      "figure": {
+        "src": "ex8-3-q5-limit-paths.svg",
+        "alt": {
+          "en": "Straight-line paths and parabola y=x squared meeting at the origin.",
+          "ta": "ஆதியில் சந்திக்கும் நேர்கோட்டுப் பாதைகளும் y=x² பரவளையமும்."
+        },
+        "caption": {
+          "en": "Straight lines through the origin give limit zero. The path «y=x^2» gives one half, disproving a common limit.",
+          "ta": "ஆதி வழியாகச் செல்லும் நேர்கோடுகள் பூச்சிய எல்லை தருகின்றன. «y=x^2» பாதை அரை தருவதால் பொதுவான எல்லை இல்லை.",
+          "math": []
+        },
+        "placement": "quick"
+      }
+    },
+    "5-ii": {
+      "enPage": 73,
+      "taPage": 77,
+      "prompt": [
+        {
+          "en": "Let the function be given by the following formulas.",
+          "ta": "சார்பு பின்வரும் சூத்திரங்களால் கொடுக்கப்பட்டுள்ளது என்க.",
+          "math": [
+            "g(x,y)=\\dfrac{x^2y}{x^4+y^2}",
+            "(x,y)\\ne(0,0),\\quad g(0,0)=0"
+          ]
+        },
+        {
+          "en": "Show the stated limit along every parabola «y=kx^2», «k\\in\\mathbb{R}\\setminus\\{0\\}».",
+          "ta": "ஒவ்வொரு «y=kx^2», «k\\in\\mathbb{R}\\setminus\\{0\\}» பரவளையப் பாதையிலும் கொடுத்த எல்லை மதிப்பை நிறுவுக.",
+          "math": [
+            "\\lim_{(x,y)\\to(0,0)}g(x,y)=\\dfrac{k}{1+k^2}"
+          ]
+        }
+      ],
+      "figure": {
+        "src": "ex8-3-q5-limit-paths.svg",
+        "alt": {
+          "en": "Straight-line paths and parabola y=x squared meeting at the origin.",
+          "ta": "ஆதியில் சந்திக்கும் நேர்கோட்டுப் பாதைகளும் y=x² பரவளையமும்."
+        },
+        "caption": {
+          "en": "Straight lines through the origin give limit zero. The path «y=x^2» gives one half, disproving a common limit.",
+          "ta": "ஆதி வழியாகச் செல்லும் நேர்கோடுகள் பூச்சிய எல்லை தருகின்றன. «y=x^2» பாதை அரை தருவதால் பொதுவான எல்லை இல்லை.",
+          "math": []
+        },
+        "placement": "quick"
+      }
     }
   }
 }

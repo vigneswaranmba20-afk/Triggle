@@ -13165,5 +13165,2711 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch8-ex8.1-q1": {
+    "diagram": null,
+    "planEn": "Begin at the known cube root. The slope «\\frac{1}{27}» gives the approximate increase per unit change near 27. The input grows by «0.2», so add «0.2/27» to 3.",
+    "planTa": "தெரிந்த கனமூலமான 3-இல் தொடங்குக. 27-க்கு அருகில் ஓர் அலகு உள்ளீட்டு மாற்றத்திற்குரிய தோராய அதிகரிப்பு சாய்வான «\\frac{1}{27}». உள்ளீடு «0.2» அதிகரிப்பதால் 3-உடன் «0.2/27»-ஐக் கூட்டுக.",
+    "checkEn": "At 27 the line gives 3 and slope one twenty-seventh. Cubing the estimate gives slightly above 27.2.",
+    "checkTa": "27-இல் கோடு 3 தருகிறது; சாய்வு இருபத்தேழில் ஒன்று. தோராயத்தைக் கனப்படுத்தினால் 27.2-ஐவிடச் சற்று அதிகம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the tangent line at 27, where the cube root is 3.",
+        "ta": "கனமூலம் 3 ஆகும் 27-இல் தொடுகோட்டைப் பயன்படுத்துக.",
+        "math": [
+          "f(27)=3",
+          "f^{\\prime}(27)=\\dfrac1{27}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute and simplify the estimate.",
+        "ta": "பிரதியிட்டுத் தோராயத்தைச் சுருக்குக.",
+        "math": [
+          "L(x)=3+\\dfrac{x-27}{27}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The linear approximation and the resulting estimate are",
+        "ta": "நேரியல் தோராயச் சார்பும் அதிலிருந்து கிடைக்கும் மதிப்பும்",
+        "math": [
+          "L(27.2)=\\dfrac{406}{135}\\approx3.0074"
+        ]
+      }
+    ],
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 1
+    }
+  },
+  "g12-ch8-ex8.1-q2-i": {
+    "diagram": null,
+    "planEn": "The cube root of 125 is 5, and squaring it gives 25. The input must decrease by 2. Since the derivative is positive, the tangent-line estimate is smaller than 25.",
+    "planTa": "125-ன் கனமூலம் 5. அதன் வர்க்கம் 25. உள்ளீடு 2 குறைகிறது. வகைக்கெழு நேர்மம் என்பதால் தொடுகோட்டு மதிப்பீடு 25-ஐவிடக் குறைவு.",
+    "checkEn": "The concave-down power curve lies below its tangent; the estimate is below 25 but above the exact value.",
+    "checkTa": "கீழ்நோக்கிக் குழிவான வளைவரை தொடுகோட்டிற்குக் கீழ் உள்ளது; தோராயம் 25-ஐவிடக் குறைவு, உண்மை மதிப்பைவிட அதிகம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the nearby perfect cube 125 for the power function.",
+        "ta": "அடுக்குச் சார்பிற்கு அருகிலுள்ள முழுக் கனமான 125-ஐப் பயன்படுத்துக.",
+        "math": [
+          "f(x)=x^{2/3}",
+          "f(125)=25"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute and simplify the estimate.",
+        "ta": "பிரதியிட்டுத் தோராயத்தைச் சுருக்குக.",
+        "math": [
+          "f^{\\prime}(125)=\\dfrac2{3\\sqrt[3]{125}}=\\dfrac2{15}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The estimate rounds to 24.73.",
+        "ta": "தோராய மதிப்பை வட்டமிட்டால் 24.73.",
+        "math": [
+          "25-\\dfrac4{15}=\\dfrac{371}{15}\\approx24.73"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2023",
+      "question": "35",
+      "marks": 3
+    }
+  },
+  "g12-ch8-ex8.1-q2-ii": {
+    "diagram": null,
+    "planEn": "The tangent estimate is «f(a)+f^{\\prime}(a)(x-a)». Here «a=16» and the signed change «x-a=-1», so multiply the slope by minus one.",
+    "planTa": "நேரியல் தோராயம் «f(a)+f^{\\prime}(a)(x-a)». இங்கு «a=16», குறியுடனான மாற்றம் «x-a=-1». எனவே சாய்வை «-1»-ஆல் பெருக்குக.",
+    "checkEn": "The fourth power of the estimate is slightly above 15.",
+    "checkTa": "தோராயத்தின் நான்காம் அடுக்கு 15-ஐவிடச் சற்று அதிகம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The fourth root of 16 is 2. Use 16 as the centre and subtract one unit of slope.",
+        "ta": "16-ன் நான்காம் படி மூலம் 2. 16-ஐ அடிப்படையாகக் கொண்டு ஓர் அலகிற்குரிய சாய்வைக் கழிக்கவும்.",
+        "math": [
+          "f(x)=x^{1/4}",
+          "f^{\\prime}(16)=\\dfrac1{4\\cdot2^3}=\\dfrac1{32}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "The estimate rounds to 1.9688.",
+        "ta": "தோராய மதிப்பை வட்டமிட்டால் 1.9688.",
+        "math": [
+          "2-\\dfrac1{32}=\\dfrac{63}{32}\\approx1.9688"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2026",
+      "question": "36",
+      "marks": 3
+    }
+  },
+  "g12-ch8-ex8.1-q2-iii": {
+    "diagram": null,
+    "planEn": "Near the perfect cube 27, the cube root increases by about one twenty-seventh for each unit of input. Moving one unit left subtracts this amount.",
+    "planTa": "முழுக் கனமான 27-க்கு அருகில் உள்ளீடு ஓர் அலகு அதிகரிக்கும்போது கனமூலம் ஏறத்தாழ இருபத்தேழில் ஒரு பங்கு அதிகரிக்கும். ஓர் அலகு இடப்புறம் செல்லும்போது அந்த அளவைக் கழிக்கவும்.",
+    "checkEn": "Cubing the estimate gives slightly above 26, and the estimate is below 3.",
+    "checkTa": "தோராயத்தைக் கனப்படுத்தினால் 26-ஐவிடச் சற்று அதிகம்; தோராயம் 3-ஐவிடக் குறைவு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the cube-root tangent at 27 and the input change of minus one.",
+        "ta": "தொடுகோட்டுத் தோராயத்தை அமைக்கவும்.",
+        "math": [
+          "f(27)=3",
+          "f^{\\prime}(27)=\\dfrac1{27}",
+          "26-27=-1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The estimate rounds to 2.963.",
+        "ta": "தோராய மதிப்பை வட்டமிட்டால் 2.963.",
+        "math": [
+          "3-\\dfrac1{27}=\\dfrac{80}{27}\\approx2.963"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.1-q3-i": {
+    "diagram": null,
+    "planEn": "The line must pass through «(2,10)» with slope seven. Substitute these into «L(x)=f(a)+f^{\\prime}(a)(x-a)» with «a=2».",
+    "planTa": "கோடு «(2,10)» வழியாகச் செல்ல வேண்டும்; சாய்வு ஏழு. «a=2» எனக் கொண்டு «L(x)=f(a)+f^{\\prime}(a)(x-a)» என்ற சூத்திரத்தில் பிரதியிடுக.",
+    "checkEn": "At «x=2», the line has value 10 and derivative 7, matching the curve.",
+    "checkTa": "«x=2»-இல் கோட்டின் மதிப்பு 10, வகைக்கெழு 7; வளைவரையுடன் பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the value and derivative at two.",
+        "ta": "2-இல் சார்பின் மதிப்பையும் வகைக்கெழுவையும் காண்க.",
+        "math": [
+          "f(2)=8-10+12=10",
+          "f^{\\prime}(2)=3(2)^2-5=7"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The linear approximation is",
+        "ta": "நேரியல் தோராயம்",
+        "math": [
+          "L(x)=10+7(x-2)=7x-4"
+        ]
+      }
+    ],
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 1
+    }
+  },
+  "g12-ch8-ex8.1-q3-ii": {
+    "diagram": null,
+    "planEn": "The slope is negative at this point because the numerator of the derivative is negative. The horizontal displacement from «-4» is «x+4».",
+    "planTa": "வகைக்கெழுவின் தொகுதி குறையெண் என்பதால் இப்புள்ளியில் சாய்வு எதிர்மம். «-4»-இலிருந்து கிடைமட்ட இடப்பெயர்ச்சி «x+4».",
+    "checkEn": "At «x=-4», the line gives 5 and slope «-\\frac45».",
+    "checkTa": "«x=-4»-இல் கோடு 5 தருகிறது; சாய்வு «-\\frac45».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the square root by the chain rule and substitute minus four.",
+        "ta": "தொடுகோட்டுத் தோராயத்தை அமைக்கவும்.",
+        "math": [
+          "g^{\\prime}(x)=\\dfrac{x}{\\sqrt{x^2+9}}",
+          "g(-4)=5",
+          "g^{\\prime}(-4)=-\\dfrac45"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The linear approximation is",
+        "ta": "நேரியல் தோராயம்",
+        "math": [
+          "L(x)=5-\\dfrac45(x+4)=\\dfrac{9-4x}{5}"
+        ]
+      }
+    ],
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 1
+    }
+  },
+  "g12-ch8-ex8.1-q3-iii": {
+    "diagram": null,
+    "planEn": "The numerator of the derivative reduces to one. Use the value at one as the starting height and one quarter as the tangent slope.",
+    "planTa": "வகைக்கெழுவின் தொகுதி சுருங்கி 1 ஆகிறது. 1-இல் கிடைக்கும் சார்பு மதிப்பைத் தொடக்க உயரமாகவும், கால் பங்கைத் தொடுகோட்டுச் சாய்வாகவும் கொள்ளுக.",
+    "checkEn": "Rewrite the original quotient as «1-\\frac1{x+1}». At one its value is half and slope a quarter.",
+    "checkTa": "ஈவை «1-\\frac1{x+1}» என எழுதுக. ஒன்றில் மதிப்பு அரை; சாய்வு கால்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the quotient rule and evaluate at one.",
+        "ta": "வகுத்தல் விதியைப் பயன்படுத்தி 1-இல் மதிப்பிடுக.",
+        "math": [
+          "h^{\\prime}(x)=\\dfrac{(x+1)-x}{(x+1)^2}",
+          "h(1)=\\dfrac12",
+          "h^{\\prime}(1)=\\dfrac14"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The linear approximation is",
+        "ta": "நேரியல் தோராயம்",
+        "math": [
+          "L(x)=\\dfrac12+\\dfrac{x-1}{4}=\\dfrac{x+1}{4}"
+        ]
+      }
+    ],
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 1
+    }
+  },
+  "g12-ch8-ex8.1-q4-i": {
+    "diagram": null,
+    "planEn": "The question asks for the error in the calculated change. The exact change contains the extra term «\\pi(\\Delta r)^2», obtained by expanding the new area.",
+    "planTa": "கணக்கிட்ட மாற்றத்தில் உள்ள பிழையே இங்கு கேட்கப்படுகிறது. புதிய பரப்பை விரிவாக்கும்போது கூடுதல் உறுப்பு «\\pi(\\Delta r)^2» துல்லியமான மாற்றத்தில் இடம்பெறும்.",
+    "checkEn": "The omitted square term «\\pi(0.15)^2=0.0225\\pi» equals the absolute error.",
+    "checkTa": "விடுபட்ட வர்க்க உறுப்பு «\\pi(0.15)^2=0.0225\\pi» தனிப்பிழைக்குச் சமம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "At the actual radius, compute the linear change and the exact change.",
+        "ta": "உண்மை ஆரத்திலிருந்து நேரியல் மாற்றத்தையும் துல்லியமான மாற்றத்தையும் கணக்கிடுக.",
+        "math": [
+          "A=\\pi r^2",
+          "r=12.5",
+          "\\Delta r=0.15",
+          "dA=2\\pi(12.5)(0.15)=3.75\\pi",
+          "\\Delta A=\\pi(12.65^2-12.5^2)=3.7725\\pi"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the requested result.",
+        "ta": "கேட்ட முடிவைக் குறிப்பிடுக.",
+        "math": [
+          "\\left|\\Delta A-dA\\right|=0.0225\\pi"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "July 2026",
+      "question": "27",
+      "marks": 2
+    }
+  },
+  "g12-ch8-ex8.1-q4-ii": {
+    "diagram": null,
+    "planEn": "Divide the absolute error by the magnitude of the exact change. Both printed keys append an area unit to the ratio. The area units cancel, so the relative error is unitless.",
+    "planTa": "தனிப்பிழையைத் துல்லியமான மாற்றத்தின் தனிமதிப்பால் வகுக்கவும். இரு அச்சு விடைக்குறிப்புகளும் விகிதத்திற்குப் பரப்பு அலகைச் சேர்க்கின்றன. பரப்பு அலகுகள் நீங்குவதால் சார்பிழைக்கு அலகு இல்லை.",
+    "checkEn": "Cancel pi and reduce the ratio to «\\frac3{503}»; no units remain.",
+    "checkTa": "பை காரணியை நீக்கி விகிதத்தை «\\frac3{503}» எனச் சுருக்குக; அலகு இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "At the actual radius, compute the linear change and the exact change.",
+        "ta": "உண்மை ஆரத்திலிருந்து நேரியல் மாற்றத்தையும் துல்லியமான மாற்றத்தையும் கணக்கிடுக.",
+        "math": [
+          "A=\\pi r^2",
+          "r=12.5",
+          "\\Delta r=0.15"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute and simplify the estimate.",
+        "ta": "பிரதியிட்டுத் தோராயத்தைச் சுருக்குக.",
+        "math": [
+          "dA=2\\pi(12.5)(0.15)=3.75\\pi",
+          "\\Delta A=\\pi(12.65^2-12.5^2)=3.7725\\pi"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The relative error is approximately 0.006.",
+        "ta": "சார்பிழை ஏறத்தாழ 0.006.",
+        "math": [
+          "\\dfrac{0.0225\\pi}{3.7725\\pi}=\\dfrac3{503}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.1-q4-iii": {
+    "diagram": null,
+    "planEn": "Using the exact area change in the denominator gives the percentage error of the tangent estimate for that change.",
+    "planTa": "பகுதியில் துல்லியமான பரப்பு மாற்றத்தைப் பயன்படுத்துவதால், அந்த மாற்றத்திற்கான தொடுகோட்டு மதிப்பீட்டின் சதவீதப் பிழை கிடைக்கிறது.",
+    "checkEn": "The relative error is less than one hundredth, so the percentage is less than one percent.",
+    "checkTa": "சார்பிழை நூற்றில் ஒன்றைவிடக் குறைவு; சதவீதம் ஒன்றுக்குக் கீழ்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "At the actual radius, compute the linear change and the exact change.",
+        "ta": "உண்மை ஆரத்திலிருந்து நேரியல் மாற்றத்தையும் துல்லியமான மாற்றத்தையும் கணக்கிடுக.",
+        "math": [
+          "A=\\pi r^2",
+          "r=12.5",
+          "\\Delta r=0.15"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute and simplify the estimate.",
+        "ta": "பிரதியிட்டுத் தோராயத்தைச் சுருக்குக.",
+        "math": [
+          "dA=2\\pi(12.5)(0.15)=3.75\\pi",
+          "\\Delta A=\\pi(12.65^2-12.5^2)=3.7725\\pi"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply the relative error by 100 to express it as a percentage.",
+        "ta": "சார்பிழையைச் சதவீதமாக எழுத அதை 100-ஆல் பெருக்கவும்.",
+        "math": [
+          "100\\left(\\dfrac{3}{503}\\right)=\\dfrac{300}{503}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.1-q5-i": {
+    "diagram": null,
+    "planEn": "The volume derivative is positive at a positive radius. A decrease in radius therefore gives a negative signed change. The amount of the decrease is its magnitude.",
+    "planTa": "மிகை ஆரத்தில் கன அளவின் வகைக்கெழு நேர்மம். எனவே ஆரம் குறையும்போது குறியுடனான மாற்றம் எதிர்மம். அதன் தனிமதிப்பே குறைந்த அளவு.",
+    "checkEn": "The exact loss is «\\frac43\\pi(10^3-9.8^3)», about «78.4107\\pi». The tangent slightly overestimates the loss.",
+    "checkTa": "உண்மைக் குறைவு «\\frac43\\pi(10^3-9.8^3)», சுமார் «78.4107\\pi». தொடுகோட்டுத் தோராயம் சற்று அதிகம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the volume differential at the original radius.",
+        "ta": "தொடக்க ஆரத்தில் கன அளவின் வகையீட்டைப் பயன்படுத்துக.",
+        "math": [
+          "V=\\dfrac43\\pi r^3",
+          "\\Delta r=9.8-10=-0.2",
+          "dV=4\\pi(10)^2(-0.2)=-80\\pi"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the requested result.",
+        "ta": "கேட்ட முடிவைக் குறிப்பிடுக.",
+        "math": []
+      }
+    ]
+  },
+  "g12-ch8-ex8.1-q5-ii": {
+    "diagram": null,
+    "planEn": "The derivative of the square of the radius supplies a factor of twice the radius. Multiplying by the negative radius change produces a decrease in square centimetres.",
+    "planTa": "ஆரத்தின் வர்க்கத்தை வகையிட்டால் ஆரத்தின் இருமடங்கு கிடைக்கும். ஆரத்தின் எதிர்ம மாற்றத்தால் பெருக்கினால் வளைபரப்பின் குறைவு சதுர செ.மீ. அலகில் கிடைக்கும்.",
+    "checkEn": "The exact area loss is «4\\pi(100-9.8^2)=15.84\\pi», slightly below the estimate.",
+    "checkTa": "உண்மைப் பரப்புக் குறைவு «4\\pi(100-9.8^2)=15.84\\pi»; தோராயத்தைவிடச் சற்றுக் குறைவு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the surface-area differential at the original radius.",
+        "ta": "தொடக்க ஆரத்தில் வளைபரப்பின் வகையீட்டைப் பயன்படுத்துக.",
+        "math": [
+          "S=4\\pi r^2",
+          "\\Delta r=-0.2",
+          "dS=8\\pi(10)(-0.2)=-16\\pi"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the requested result.",
+        "ta": "கேட்ட முடிவைக் குறிப்பிடுக.",
+        "math": []
+      }
+    ],
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 1
+    }
+  },
+  "g12-ch8-ex8.1-q6": {
+    "diagram": null,
+    "planEn": "The factor one half comes from differentiating the square root. Taking absolute values gives the fraction by which the period may be off, and multiplying by 100 gives a percentage.",
+    "planTa": "வர்க்கமூலத்தை வகையிடும்போது அரை என்ற காரணி கிடைக்கிறது. தனிமதிப்புகளை எடுத்தால் அலைவு நேரத்தின் சார்பிழை கிடைக்கும். அதை 100-ஆல் பெருக்கினால் சதவீதப் பிழை கிடைக்கும்.",
+    "checkEn": "A two-percent length increase multiplies the period by «\\sqrt{1.02}», about 1.00995.",
+    "checkTa": "நீளம் இரண்டு சதவீதம் அதிகரித்தால் நேரம் «\\sqrt{1.02}» மடங்கு, சுமார் 1.00995.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "With gravity held constant, differentiate and divide by the original period.",
+        "ta": "புவியீர்ப்பு முடுக்கம் மாறாதபோது வகையிட்டு, தொடக்க அலைவு நேரத்தால் வகுக்கவும்.",
+        "math": [
+          "T=\\dfrac{2\\pi}{\\sqrt g}\\,l^{1/2}",
+          "\\dfrac{dT}{T}=\\dfrac12\\dfrac{dl}{l}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The approximate percentage error is 1%.",
+        "ta": "தோராயச் சதவீதப் பிழை 1%.",
+        "math": [
+          "\\tfrac12(2\\%)=1\\%"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.1-q7": {
+    "diagram": null,
+    "planEn": "A differential approximates the actual change for small input errors. Divide each change by its original quantity, take absolute values, and multiply by 100. A zero starting value makes relative error undefined.",
+    "planTa": "உள்ளீட்டுப் பிழை சிறியதாக இருந்தால் வகையீடு உண்மை மாற்றத்திற்குத் தோராயம் தரும். ஒவ்வொரு மாற்றத்தையும் தொடக்க மதிப்பால் வகுத்து, தனிமதிப்பை 100-ஆல் பெருக்கவும். தொடக்க மதிப்பு பூச்சியமெனில் சார்பிழை வரையறுக்கப்படாது.",
+    "checkEn": "For «n=2», a small one-percent input error gives about half a percent in the root.",
+    "checkTa": "«n=2» எனில் ஒரு சதவீத உள்ளீட்டுப் பிழை மூலத்தில் சுமார் அரை சதவீதம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Set up the tangent approximation.",
+        "ta": "தொடுகோட்டுத் தோராயத்தை அமைக்கவும்.",
+        "math": [
+          "y^n=x",
+          "ny^{n-1}\\,dy=dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute and simplify the estimate.",
+        "ta": "பிரதியிட்டுத் தோராயத்தைச் சுருக்குக.",
+        "math": [
+          "\\dfrac{dy}{y}=\\dfrac1n\\dfrac{dx}{x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The root’s percentage error is approximately one nth of the input’s.",
+        "ta": "மூலத்தின் சதவீதப் பிழை உள்ளீட்டின் சதவீதப் பிழையில் ஏறத்தாழ n-இல் ஒரு பங்கு.",
+        "math": [
+          "100\\left|\\dfrac{dy}{y}\\right|=\\dfrac1n\\,100\\left|\\dfrac{dx}{x}\\right|"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "July 2024",
+      "question": "38",
+      "marks": 3
+    }
+  },
+  "g12-ch8-ex8.2-q1-i": {
+    "diagram": null,
+    "planEn": "The numerator of the derivative has a common factor «2(1-2x)^2». After factoring, the remaining factor is «8x-7». The original denominator excludes «x=3/4».",
+    "planTa": "வகைக்கெழுவின் தொகுதியில் «2(1-2x)^2» பொதுக் காரணி. அதைப் பிரித்த பின் «8x-7» எஞ்சுகிறது. மூலப் பகுதி காரணமாக «x=3/4» சார்பகத்தில் இல்லை.",
+    "checkEn": "At «x=0» the quotient derivative is «-\\frac{14}{9}» before and after factoring. Exclude «x=\\frac34».",
+    "checkTa": "«x=0»-இல் காரணிப்படுத்தும் முன்னும் பின்னும் வகைக்கெழு «-\\frac{14}{9}». «x=\\frac34» விலக்குக.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the quotient rule, then multiply by the input differential.",
+        "ta": "வகுத்தல் விதியைப் பயன்படுத்தி, உள்ளீட்டு வகையீட்டால் பெருக்கவும்.",
+        "math": [
+          "u=(1-2x)^3",
+          "v=3-4x",
+          "u^{\\prime}=-6(1-2x)^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the signed input change.",
+        "ta": "குறியுடனான உள்ளீட்டு மாற்றத்தைப் பயன்படுத்துக.",
+        "math": [
+          "v^{\\prime}=-4",
+          "dy=\\dfrac{vu^{\\prime}-uv^{\\prime}}{v^2}\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The differential is",
+        "ta": "வகையீடு",
+        "math": [
+          "dy=\\dfrac{2(1-2x)^2(8x-7)}{(3-4x)^2}\\,dx"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.2-q1-ii": {
+    "diagram": null,
+    "planEn": "The derivative of sine is cosine. The factor two comes from differentiating its argument. Since the inner expression is at least two, its cube root stays nonzero.",
+    "planTa": "சைனின் வகைக்கெழு கொசைன். அதன் உள்ளீட்டை வகையிடும்போது 2 என்ற காரணி வருகிறது. உள் கோவை குறைந்தது 2 என்பதால் அதன் கனமூலம் பூச்சியமாகாது.",
+    "checkEn": "At zero the inner value is 3 and its derivative 2, giving «\\frac4{3\\sqrt[3]3}».",
+    "checkTa": "பூச்சியத்தில் உள் மதிப்பு 3, வகைக்கெழு 2; எனவே «\\frac4{3\\sqrt[3]3}».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the chain rule with the expression inside the power.",
+        "ta": "அடுக்கின் உள் கோவைக்குச் சங்கிலி விதியைப் பயன்படுத்துக.",
+        "math": [
+          "u=3+\\sin(2x)",
+          "du=2\\cos(2x)\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the signed input change.",
+        "ta": "குறியுடனான உள்ளீட்டு மாற்றத்தைப் பயன்படுத்துக.",
+        "math": [
+          "dy=\\dfrac23u^{-1/3}\\,du"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The differential is",
+        "ta": "வகையீடு",
+        "math": [
+          "dy=\\dfrac{4\\cos(2x)}{3\\sqrt[3]{3+\\sin(2x)}}\\,dx"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.2-q1-iii": {
+    "diagram": null,
+    "planEn": "Differentiate each factor in turn while keeping the other one unchanged. The negative sign comes from differentiating cosine. Both contributions have the same exponential factor.",
+    "planTa": "ஒவ்வொரு முறையும் ஒரு காரணியை மாறாமல் வைத்துக்கொண்டு மற்றதை வகையிடுக. கொசைனை வகையிடுவதால் எதிர்மக் குறி வருகிறது. இரு உறுப்புகளிலும் அடுக்குக்குறிச் சார்பு பொதுக் காரணி.",
+    "checkEn": "At zero the cosine factor has zero derivative. Only the differentiated exponential contribution remains.",
+    "checkTa": "பூச்சியத்தில் கொசைன் காரணியின் வகைக்கெழு பூச்சியம்; அடுக்குச் சார்பின் பங்களிப்பு மட்டும் எஞ்சும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the differential formula.",
+        "ta": "வகையீட்டுச் சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "d(e^u)=e^u(2x-5)\\,dx",
+          "d(\\cos v)=-2x\\sin v\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "With the substitutions above, the differential is",
+        "ta": "மேலுள்ள பிரதியீடுகளைக் கொண்டு வகையீடு",
+        "math": [
+          "\\begin{aligned}dy={}&e^u(2x-5)\\cos v\\,dx\\\\&-2xe^u\\sin v\\,dx\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.2-q2-i": {
+    "diagram": null,
+    "planEn": "At two, the slope is seven. For a positive increment of one tenth, the differential is seven tenths.",
+    "planTa": "2-இல் சாய்வு 7. பத்தில் ஒன்று என்ற மிகை அதிகரிப்பிற்கு வகையீடு பத்தில் ஏழு.",
+    "checkEn": "The exact quadratic change is 0.71; the extra 0.01 is the squared increment.",
+    "checkTa": "உண்மை மாற்றம் 0.71; கூடுதல் 0.01 அதிகரிப்பின் வர்க்கம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and multiply by the indicated input increment.",
+        "ta": "வகையிட்டு, கொடுத்த உள்ளீட்டு அதிகரிப்பால் பெருக்கவும்.",
+        "math": [
+          "df=(2x+3)\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the differential formula.",
+        "ta": "வகையீட்டுச் சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\begin{aligned}df&=(2(2)+3)(0.1)\\\\ &=7(0.1)=0.7\\end{aligned}",
+          "df=(2\\cdot2+3)(0.1)=0.7"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "May 2022",
+      "question": "25",
+      "marks": 2
+    }
+  },
+  "g12-ch8-ex8.2-q2-ii": {
+    "diagram": null,
+    "planEn": "At three, the slope is nine. Multiply it by two hundredths, the given increment.",
+    "planTa": "3-இல் சாய்வு 9. கொடுத்த அதிகரிப்பான நூற்றில் இரண்டால் அதைப் பெருக்குக.",
+    "checkEn": "The exact change is 0.1804; the omitted 0.0004 is the squared increment.",
+    "checkTa": "உண்மை மாற்றம் 0.1804; விடுபட்ட 0.0004 அதிகரிப்பின் வர்க்கம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate and multiply by the indicated input increment.",
+        "ta": "வகையிட்டு, கொடுத்த உள்ளீட்டு அதிகரிப்பால் பெருக்கவும்.",
+        "math": [
+          "df=(2x+3)\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the differential formula.",
+        "ta": "வகையீட்டுச் சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\begin{aligned}df&=(2(3)+3)(0.02)\\\\ &=9(0.02)=0.18\\end{aligned}",
+          "df=(2\\cdot3+3)(0.02)=0.18"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2024",
+      "question": "23",
+      "marks": 2
+    }
+  },
+  "g12-ch8-ex8.2-q3-i": {
+    "diagram": null,
+    "planEn": "The slope at the initial point remains fixed in the tangent approximation. Along the curve the slope increases over the step, so the actual change is larger.",
+    "planTa": "தொடுகோட்டுத் தோராயத்தில் தொடக்கப் புள்ளியின் சாய்வு மாறாது. வளைவரையில் அந்த இடைவெளியில் சாய்வு அதிகரிப்பதால் உண்மை மாற்றம் பெரிது.",
+    "checkEn": "Expansion about two gives first-order change 2 and higher-order change 1.125, totaling 3.125.",
+    "checkTa": "இரண்டை மையமாக விரித்தால் முதல் வரிசை 2, உயர் வரிசை 1.125; மொத்தம் 3.125.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "For the actual change use the two function values. For the differential use the initial slope.",
+        "ta": "உண்மை மாற்றத்திற்கு இரு சார்பு மதிப்புகளைப் பயன்படுத்துக. வகையீட்டிற்குத் தொடக்கச் சாய்வைப் பயன்படுத்துக.",
+        "math": [
+          "\\Delta f=f(2.5)-f(2)=3.125",
+          "df=(3\\cdot2^2-4\\cdot2)(0.5)=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The actual change exceeds the differential by 1.125.",
+        "ta": "உண்மை மாற்றம் வகையீட்டைவிட 1.125 அதிகம்.",
+        "math": [
+          "\\Delta f=3.125",
+          "df=2"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.2-q3-ii": {
+    "diagram": null,
+    "planEn": "Expanding the quadratic at the starting value gives a first-order term and the square «(\\Delta x)^2». The differential keeps the first-order term. The square supplies the additional «0.01».",
+    "planTa": "தொடக்க மதிப்பைச் சுற்றி இருபடிச் சார்பை விரிவாக்கினால் முதற்படி உறுப்பும் «(\\Delta x)^2» என்ற வர்க்க உறுப்பும் கிடைக்கும். வகையீட்டில் முதற்படி உறுப்பு மட்டுமே உள்ளது. வர்க்க உறுப்பு கூடுதலாக «0.01» தருகிறது.",
+    "checkEn": "The difference 0.01 between the exact and linear changes is the squared increment.",
+    "checkTa": "உண்மை மற்றும் நேரியல் மாற்றங்களின் வேறுபாடு 0.01; அது அதிகரிப்பின் வர்க்கம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use minus one half as the starting input. The new input is minus four tenths.",
+        "ta": "வகையீட்டுச் சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\Delta f=f(-0.4)-f(-0.5)=0.11",
+          "df=(2(-0.5)+2)(0.1)=0.1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The actual change exceeds the differential by 0.01.",
+        "ta": "உண்மை மாற்றம் வகையீட்டைவிட 0.01 அதிகம்.",
+        "math": [
+          "\\Delta f=0.11",
+          "df=0.10"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.2-q4": {
+    "diagram": null,
+    "planEn": "The base change gives «\\log_{10}x=(\\log_{10}e)\\ln x». Moving from 1000 to 1003 adds the slope times the input increase of three.",
+    "planTa": "அடிமானத்தை மாற்றினால் «\\log_{10}x=(\\log_{10}e)\\ln x». 1000-இலிருந்து 1003-க்குச் செல்ல, சாய்வை மூன்றால் பெருக்கித் தொடக்க மதிப்புடன் கூட்டுக.",
+    "checkEn": "The exact logarithm is «3+\\log_{10}(1.003)». The tangent slightly overestimates it.",
+    "checkTa": "உண்மை மடக்கை «3+\\log_{10}(1.003)». தொடுகோட்டு மதிப்பீடு சற்று அதிகம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the logarithm at 1000 and its derivative at that input.",
+        "ta": "1000-இல் மடக்கை மதிப்பையும் வகைக்கெழுவையும் பயன்படுத்துக.",
+        "math": [
+          "f(1000)=3",
+          "f^{\\prime}(x)=\\dfrac{\\log_{10}e}{x}",
+          "df=\\dfrac{0.4343}{1000}(3)=0.0013029"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The linear estimate is",
+        "ta": "நேரியல் தோராயம்",
+        "math": [
+          "\\log_{10}1003\\approx3.0013029"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.2-q5-i": {
+    "diagram": null,
+    "planEn": "For a circle, circumference is pi times the diameter. Divide the circumference change by pi to obtain the diameter change. The relationship is exactly linear.",
+    "planTa": "வட்டத்தின் சுற்றளவு விட்டத்தின் பை மடங்கு. சுற்றளவு மாற்றத்தைப் பையால் வகுத்தால் விட்டத்தின் மாற்றம் கிடைக்கும். இத்தொடர்பு துல்லியமாக நேரியல்.",
+    "checkEn": "Multiplying the diameter increment «\\frac6\\pi» by pi returns the observed 6 cm exactly.",
+    "checkTa": "விட்ட அதிகரிப்பு «\\frac6\\pi»-ஐ பையால் பெருக்கினால் 6 செ.மீ. சரியாகக் கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The relationship between circumference and diameter is linear.",
+        "ta": "சுற்றளவுக்கும் விட்டத்திற்கும் இடையிலான தொடர்பு நேரியல்.",
+        "math": [
+          "C=\\pi D",
+          "\\Delta D=\\dfrac{\\Delta C}{\\pi}=\\dfrac6\\pi"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The diameter grows by this many centimetres.",
+        "ta": "விட்டத்தின் அதிகரிப்பு சென்டிமீட்டரில்",
+        "math": [
+          "\\dfrac6\\pi"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.2-q5-ii": {
+    "diagram": null,
+    "planEn": "For the exact change, square the ratio of new diameter to original diameter and subtract one. Multiply that relative increase by 100. The printed keys use the differential estimate.",
+    "planTa": "துல்லியமான மாற்றத்திற்குப் புதிய விட்டத்திற்கும் தொடக்க விட்டத்திற்கும் உள்ள விகிதத்தை வர்க்கப்படுத்தி ஒன்றைக் கழிக்கவும். சார்பு அதிகரிப்பை 100-ஆல் பெருக்கவும். அச்சு விடைக்குறிப்புகள் வகையீட்டுத் தோராயத்தைப் பயன்படுத்துகின்றன.",
+    "checkEn": "The exact percentage is larger because the square of the diameter increase adds area.",
+    "checkTa": "விட்ட அதிகரிப்பின் வர்க்கமும் பரப்பைச் சேர்ப்பதால் உண்மைச் சதவீதம் அதிகம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The relationship between circumference and diameter is linear.",
+        "ta": "சுற்றளவுக்கும் விட்டத்திற்கும் இடையிலான தொடர்பு நேரியல்.",
+        "math": [
+          "C=\\pi D",
+          "\\Delta D=\\dfrac{\\Delta C}{\\pi}=\\dfrac6\\pi"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Since area is proportional to the square of diameter, divide its differential by the original area.",
+        "ta": "பரப்பு விட்டத்தின் வர்க்கத்திற்கு நேர்விகிதத்தில் உள்ளது. அதன் வகையீட்டைத் தொடக்கப் பரப்பால் வகுக்கவும்.",
+        "math": [
+          "A=\\dfrac{\\pi D^2}4",
+          "\\dfrac{dA}{A}=2\\dfrac{dD}{D}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The differential estimate is shown first. The exact percentage increase is shown second.",
+        "ta": "முதலில் வகையீட்டுத் தோராயம். இரண்டாவது துல்லியச் சதவீத அதிகரிப்பு.",
+        "math": [
+          "\\dfrac{40}{\\pi}\\%",
+          "\\left(\\dfrac{40}{\\pi}+\\dfrac{4}{\\pi^2}\\right)\\%"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.2-q6": {
+    "diagram": null,
+    "planEn": "The shell is the material between the two radii. For a thin layer, its volume is approximately the inner surface area times the thickness.",
+    "planTa": "இரு ஆரங்களுக்கு இடையிலுள்ள பொருளே ஓடு. மெல்லிய அடுக்கில் அதன் கன அளவு உள் வளைபரப்புக்கும் தடிமனுக்கும் உள்ள பெருக்கலுக்கு ஏறத்தாழச் சமம்.",
+    "checkEn": "The exact shell volume is «\\frac43\\pi(5.3^3-5^3)=31.836\\pi», above the estimate.",
+    "checkTa": "உண்மையான ஓட்டின் கன அளவு «\\frac43\\pi(5.3^3-5^3)=31.836\\pi»; தோராயத்தைவிட அதிகம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Approximate the shell volume by the sphere’s volume differential at the inside radius.",
+        "ta": "ஓட்டின் கன அளவை உள் ஆரத்தில் கோளத்தின் கன அளவு வகையீட்டால் தோராயமாக்குக.",
+        "math": [
+          "V=\\dfrac43\\pi r^3",
+          "dV=4\\pi r^2\\,dr",
+          "r=5",
+          "dr=5.3-5=0.3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the requested result.",
+        "ta": "கேட்ட முடிவைக் குறிப்பிடுக.",
+        "math": [
+          "dV=4\\pi(5)^2(0.3)=30\\pi"
+        ]
+      }
+    ],
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 1
+    }
+  },
+  "g12-ch8-ex8.2-q7": {
+    "diagram": null,
+    "planEn": "The radial increase adds a narrow ring. Its first-order area is the original circumference times the ring’s thickness.",
+    "planTa": "ஆரம் அதிகரிக்கும்போது மெல்லிய வளையம் சேர்கிறது. அதன் முதற்படித் தோராயப் பரப்பு தொடக்கச் சுற்றளவுக்கும் வளையத் தடிமனுக்கும் உள்ள பெருக்கல்.",
+    "checkEn": "The exact added area is «\\pi(2.1^2-2^2)=0.41\\pi». The extra «0.01\\pi» is second order.",
+    "checkTa": "உண்மை பரப்பு «\\pi(2.1^2-2^2)=0.41\\pi». கூடுதல் «0.01\\pi» இரண்டாம் வரிசை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the circular area at the initial radius.",
+        "ta": "தொடக்க ஆரத்தில் வட்டப் பரப்பை வகையிடுக.",
+        "math": [
+          "A=\\pi r^2",
+          "dA=2\\pi r\\,dr",
+          "dA=2\\pi(2)(0.1)=0.4\\pi"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the requested result.",
+        "ta": "கேட்ட முடிவைக் குறிப்பிடுக.",
+        "math": []
+      }
+    ]
+  },
+  "g12-ch8-ex8.2-q8": {
+    "diagram": null,
+    "planEn": "The derivative measures thousands of voters per year. Multiplying by the fraction of a year gives thousands of voters.",
+    "planTa": "வகைக்கெழு ஆண்டுக்கு எத்தனை ஆயிரம் வாக்காளர்கள் அதிகரிப்பார்கள் என்பதைக் குறிக்கிறது. ஆண்டின் பின்னப் பகுதியால் பெருக்கினால் வாக்காளர்களின் எண்ணிக்கை ஆயிரங்களில் கிடைக்கும்.",
+    "checkEn": "The exact change is «8-\\frac1{216}» thousand voters, close to 8000.",
+    "checkTa": "உண்மை மாற்றம் «8-\\frac1{216}» ஆயிரம் வாக்காளர்கள்; 8000-க்கு அருகில் உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the growth rate at year four for the time increment of one sixth of a year.",
+        "ta": "ஆண்டில் ஆறில் ஒரு பங்கு கால அதிகரிப்புக்கு நான்காம் ஆண்டின் வளர்ச்சி வீதத்தைப் பயன்படுத்துக.",
+        "math": [
+          "V^{\\prime}(t)=24t-3t^2",
+          "V^{\\prime}(4)=48",
+          "dV=48\\left(\\dfrac16\\right)=8"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Approximately 8,000 additional voters.",
+        "ta": "தோராயமாக 8,000 வாக்காளர்கள் கூடுவர்.",
+        "math": []
+      }
+    ]
+  },
+  "g12-ch8-ex8.2-q9-i": {
+    "diagram": null,
+    "planEn": "At one hour, the model’s slope is 26 words per hour. The extra time is a tenth of an hour, so the estimate rounds to three words.",
+    "planTa": "ஒரு மணி நேரத்தில் மாதிரியின் சாய்வு மணிக்கு 26 சொற்கள். கூடுதல் காலம் பத்தில் ஒரு மணி என்பதால் தோராய மதிப்பை முழு எண்ணாக வட்டமிட்டால் மூன்று சொற்கள்.",
+    "checkEn": "The concave-down square-root graph gives an exact increase slightly below 2.6 words.",
+    "checkTa": "கீழ்நோக்கிக் குழிவான வர்க்கமூல வளைவரையின் உண்மை அதிகரிப்பு 2.6 சொற்களைவிடச் சற்றுக் குறைவு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the square root and use the increment of one tenth of an hour.",
+        "ta": "வர்க்கமூலத்தை வகையிட்டு, பத்தில் ஒரு மணி என்ற அதிகரிப்பைப் பயன்படுத்துக.",
+        "math": [
+          "dy=\\dfrac{26}{\\sqrt{x}}\\,dx",
+          "dx=0.1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the differential formula.",
+        "ta": "வகையீட்டுச் சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "dy=\\dfrac{26}{\\sqrt{1}}(0.1)=26(0.1)=2.6",
+          "dy=26(0.1)=2.6"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.2-q9-ii": {
+    "diagram": null,
+    "planEn": "At four hours the denominator is two, so the slope is 13 words per hour. Multiplying by a tenth of an hour gives a result that rounds to one word.",
+    "planTa": "நான்கு மணி நேரத்தில் பகுதி 2. எனவே சாய்வு மணிக்கு 13 சொற்கள். பத்தில் ஒரு மணியால் பெருக்கிக் கிடைக்கும் மதிப்பை முழு எண்ணாக வட்டமிட்டால் ஒரு சொல்.",
+    "checkEn": "The rate at four hours is half that at one hour; equal time changes give 1.3 and 2.6.",
+    "checkTa": "நான்கு மணியில் வீதம் ஒரு மணியின் அரை; சம நேர மாற்றங்களின் மதிப்புகள் 1.3, 2.6.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the square root and use the increment of one tenth of an hour.",
+        "ta": "வர்க்கமூலத்தை வகையிட்டு, பத்தில் ஒரு மணி என்ற அதிகரிப்பைப் பயன்படுத்துக.",
+        "math": [
+          "dy=\\dfrac{26}{\\sqrt{x}}\\,dx",
+          "dx=0.1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the differential formula.",
+        "ta": "வகையீட்டுச் சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "dy=\\dfrac{26}{\\sqrt{4}}(0.1)=13(0.1)=1.3",
+          "dy=13(0.1)=1.3"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.2-q10": {
+    "diagram": null,
+    "planEn": "The radius increases by a quarter of a centimetre. The estimated added area is measured in square centimetres. For the percentage, compare that estimate with the original area.",
+    "planTa": "ஆரம் கால் சென்டிமீட்டர் அதிகரிக்கிறது. தோராயமாகச் சேர்ந்த பரப்பு சதுர சென்டிமீட்டரில் அளவிடப்படுகிறது. சதவீதத்திற்குத் தோராய அதிகரிப்பைத் தொடக்கப் பரப்புடன் ஒப்பிடுக.",
+    "checkEn": "The exact area increase is «5.3125\\pi». The extra «0.0625\\pi» is the quadratic correction.",
+    "checkTa": "உண்மை பரப்பு «5.3125\\pi»; கூடுதல் «0.0625\\pi» இருபடித் திருத்தம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the original radius and its increase in the area differential.",
+        "ta": "தொடக்க ஆரத்தையும் அதன் அதிகரிப்பையும் பரப்பு வகையீட்டில் பயன்படுத்துக.",
+        "math": [
+          "dA=2\\pi(10.5)(0.25)=5.25\\pi",
+          "100\\dfrac{dA}{A}=100\\dfrac{2(0.25)}{10.5}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the requested result.",
+        "ta": "கேட்ட முடிவைக் குறிப்பிடுக.",
+        "math": []
+      }
+    ]
+  },
+  "g12-ch8-ex8.2-q11": {
+    "diagram": null,
+    "planEn": "The differential counts the six original face areas times the thickness. The exact expanded cube also includes paint at its edges and corners. The printed answers 60 and 61.2 would correspond to a total edge increase of 0.2 cm.",
+    "planTa": "வகையீடு ஆறு தொடக்க முகங்களின் பரப்புகளைத் தடிமனால் பெருக்கிக் கூட்டுகிறது. துல்லியமான கன அளவில் விளிம்புகளிலும் மூலைகளிலும் உள்ள சாயமும் அடங்கும். அச்சிட்ட விடைகளான 60, 61.2 ஆகியவை மொத்தப் பக்க அதிகரிப்பு 0.2 செ.மீ. எனக் கொண்டால் கிடைக்கும்.",
+    "checkEn": "Two opposite coatings add 0.4 to the edge. Exact volume 124.864 exceeds 120.",
+    "checkTa": "எதிரெதிர் பூச்சுகள் பக்கத்தில் 0.4 சேர்க்கின்றன. உண்மை கன அளவு 124.864; 120-ஐவிட அதிகம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Coating opposite faces adds two thicknesses to each edge length.",
+        "ta": "எதிரெதிர் முகங்களில் சாயம் பூசுவதால் ஒவ்வொரு பக்க நீளமும் தடிமனின் இருமடங்கு அதிகரிக்கிறது.",
+        "math": [
+          "ds=2(0.2)=0.4",
+          "dV=3(10)^2(0.4)=120",
+          "\\Delta V=10.4^3-10^3=124.864"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The estimate is 120 cubic centimetres. The exact volume is 124.864 cubic centimetres.",
+        "ta": "தோராய கன அளவு 120 கன செ.மீ. துல்லியமான கன அளவு 124.864 கன செ.மீ.",
+        "math": []
+      }
+    ],
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 1
+    }
+  },
+  "g12-ch8-ex8.3-q1": {
+    "diagram": null,
+    "planEn": "Polynomials in two variables are continuous. Their quotient is continuous wherever the denominator is nonzero. Thus either variable may approach its target along any path, and the limit is still the value obtained by substitution.",
+    "planTa": "இரு மாறிப் பல்லுறுப்புக்கோவைகள் தொடர்ச்சியானவை. பகுதி பூச்சியமற்ற இடங்களில் அவற்றின் விகிதமும் தொடர்ச்சியானது. எனவே எந்தப் பாதையில் குறித்த புள்ளியை அணுகினாலும், பிரதியீட்டில் கிடைத்த மதிப்பே எல்லை.",
+    "checkEn": "The target numerator is one and denominator eight; continuity permits direct substitution.",
+    "checkTa": "குறித்த தொகுதி ஒன்று, பகுதி எட்டு; தொடர்ச்சியால் நேரடிப் பிரதியீடு செய்யலாம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The denominator is at least 3, so substitute the two coordinates.",
+        "ta": "பகுதி குறைந்தது 3. எனவே இரு ஆயத்தொலைவுகளையும் பிரதியிடுக.",
+        "math": [
+          "g(1,2)=\\dfrac{3-2}{1+4+3}=\\dfrac18"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The limit is one eighth.",
+        "ta": "எல்லை மதிப்பு எட்டில் ஒரு பங்கு.",
+        "math": [
+          "\\dfrac18"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.3-q2": {
+    "diagram": null,
+    "planEn": "The denominator stays nonzero near the origin by continuity. The inner quotient approaches zero along every path, and cosine is continuous at zero.",
+    "planTa": "தொடர்ச்சி காரணமாக ஆதிக்கு அருகில் பகுதி பூச்சியமாவதில்லை. உள் விகிதம் எல்லாப் பாதைகளிலும் பூச்சியத்தை அணுகுகிறது. கொசைன் சார்பு பூச்சியத்தில் தொடர்ச்சியானது.",
+    "checkEn": "The inner quotient tends to zero, but the outer cosine tends to one.",
+    "checkTa": "உள் ஈவு பூச்சியத்தை அணுகுகிறது; வெளிக் கொசைன் ஒன்றை அணுகுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The numerator tends to zero and the denominator tends to two. Take the cosine of their limiting quotient.",
+        "ta": "தொகுதி பூச்சியத்தையும் பகுதி 2-ஐயும் அணுகுகின்றன. அவற்றின் எல்லை விகிதத்தின் கொசைனைக் காண்க.",
+        "math": [
+          "\\dfrac{x^3+y^2}{x+y+2}\\longrightarrow0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The limit is one.",
+        "ta": "எல்லை மதிப்பு 1.",
+        "math": [
+          "\\cos0=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.3-q3": {
+    "diagram": null,
+    "planEn": "Cancellation uses «x\\ne y», which is already required by the original denominator. As a point in this domain approaches the origin, both square roots and the factor «y» approach zero. The diagonal is outside the domain of the printed quotient.",
+    "planTa": "மூலப் பகுதி பூச்சியமாகாதிருக்கவே «x\\ne y» தேவை. அதனால் பொதுக் காரணியை நீக்கலாம். இச்சார்பகத்தின் வழியாக ஆதியை அணுகும்போது இரு வர்க்கமூலங்களும் «y» என்ற காரணியும் பூச்சியத்தை அணுகுகின்றன. அச்சிட்ட விகிதத்தின் சார்பகத்தில் மூலைவிட்டம் அடங்காது.",
+    "checkEn": "On the allowed domain the magnitude is «y(\\sqrt x+\\sqrt y)», which tends to zero along all paths.",
+    "checkTa": "அனுமதிக்கப்பட்ட சார்பகத்தில் அளவு «y(\\sqrt x+\\sqrt y)»; எல்லாப் பாதைகளிலும் பூச்சியத்தை அணுகுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the limit rule on its domain.",
+        "ta": "சார்பகத்தில் எல்லை விதியைப் பயன்படுத்துக.",
+        "math": [
+          "y^2-xy=-y(x-y)",
+          "x-y=(\\sqrt x-\\sqrt y)(\\sqrt x+\\sqrt y)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Simplify and take the limit.",
+        "ta": "சுருக்கி எல்லையைக் காண்க.",
+        "math": [
+          "f(x,y)=-y(\\sqrt x+\\sqrt y)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The limit through the domain is zero.",
+        "ta": "சார்பகத்தின் வழியான எல்லை மதிப்பு பூச்சியம்.",
+        "math": [
+          "\\lim_{(x,y)\\to(0,0)}f(x,y)=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.3-q4": {
+    "diagram": null,
+    "planEn": "Use the standard sine limit with the angle in radians. The product tends to one whenever both coordinates tend to zero within the domain, and cosine preserves that limit by continuity.",
+    "planTa": "கோணத்தை ரேடியனில் கொண்டு சைனின் அடிப்படை எல்லையைப் பயன்படுத்துக. சார்பகத்திற்குள் இரு ஆயத்தொலைவுகளும் பூச்சியத்தை அணுகும்போது பெருக்கல் 1-ஐ அணுகும். கொசைனின் தொடர்ச்சியால் அந்த மதிப்பின் கொசைன் எல்லையாகும்.",
+    "checkEn": "Both inner factors tend to one. The outer limit is the cosine of one radian.",
+    "checkTa": "உள் காரணிகள் இரண்டும் ஒன்றை அணுகுகின்றன. வெளி எல்லை ஒரு ரேடியனின் கொசைன்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the limit rule on its domain.",
+        "ta": "சார்பகத்தில் எல்லை விதியைப் பயன்படுத்துக.",
+        "math": [
+          "e^x\\longrightarrow1",
+          "\\dfrac{\\sin y}{y}\\longrightarrow1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The limit is the cosine of one radian.",
+        "ta": "எல்லை மதிப்பு ஒரு ரேடியனின் கொசைன்.",
+        "math": [
+          "\\cos(1)"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.3-q5-i": {
+    "diagram": null,
+    "planEn": "If «m=0», then «y=0» and the numerator vanishes away from the origin. The vertical line «x=0», which the stated family does not include, also gives zero. Agreement along lines alone cannot prove a two-variable limit.",
+    "planTa": "«m=0» எனில் «y=0». ஆதியைத் தவிர நேர்கோட்டின் மற்ற புள்ளிகளில் தொகுதி பூச்சியம். கொடுத்த குடும்பத்தில் அடங்காத «x=0» என்ற செங்குத்துக் கோட்டிலும் மதிப்பு பூச்சியம். நேர்கோடுகளில் மட்டும் எல்லைகள் ஒன்றாக இருந்தால் இரு மாறி எல்லையை நிறுவ இயலாது.",
+    "checkEn": "Both axes give zero. Agreement on straight lines alone does not prove a multivariable limit.",
+    "checkTa": "இரு அச்சுகளும் பூச்சியம் தருகின்றன. நேர்கோடுகளில் ஒத்துப்போவது பொதுவான எல்லையை நிறுவாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the limit rule on its domain.",
+        "ta": "சார்பகத்தில் எல்லை விதியைப் பயன்படுத்துக.",
+        "math": [
+          "g(x,mx)=\\dfrac{mx^3}{x^4+m^2x^2}",
+          "g(x,mx)=\\dfrac{mx}{x^2+m^2}\\longrightarrow0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The limit along each specified line is zero.",
+        "ta": "குறிப்பிட்ட ஒவ்வொரு நேர்கோட்டுப் பாதையிலும் எல்லை பூச்சியம்.",
+        "math": [
+          "0"
+        ]
+      }
+    ],
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 1
+    }
+  },
+  "g12-ch8-ex8.3-q5-ii": {
+    "diagram": null,
+    "planEn": "The result is constant on each parabola away from the origin. For «k=1» this limit is «\\frac{1}{2}», whereas the horizontal line gives zero. These two paths disprove the unrestricted limit.",
+    "planTa": "ஆதியைத் தவிர ஒவ்வொரு பரவளையத்திலும் மதிப்பு மாறிலி. «k=1» எனில் எல்லை «\\frac{1}{2}». கிடைமட்டக் கோட்டில் எல்லை பூச்சியம். இரு பாதைகளில் வெவ்வேறு மதிப்புகள் கிடைப்பதால் பொதுவான எல்லை இல்லை.",
+    "checkEn": "The parabola «y=x^2» gives one half, but «y=0» gives zero. The unrestricted limit does not exist.",
+    "checkTa": "«y=x^2» பரவளையத்தில் அரை; «y=0»-இல் பூச்சியம். பொதுவான எல்லை இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the limit rule on its domain.",
+        "ta": "சார்பகத்தில் எல்லை விதியைப் பயன்படுத்துக.",
+        "math": [
+          "g(x,kx^2)=\\dfrac{kx^4}{x^4+k^2x^4}",
+          "g(x,kx^2)=\\dfrac{k}{1+k^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The parabolic path limit is",
+        "ta": "பரவளையப் பாதையின் எல்லை மதிப்பு",
+        "math": [
+          "\\dfrac{k}{1+k^2}"
+        ]
+      }
+    ],
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 1
+    }
+  },
+  "g12-ch8-ex8.3-q6": {
+    "diagram": null,
+    "planEn": "A square of a real number cannot be negative. Adding one therefore rules out division by zero at every real pair, and the quotient rule for continuous functions applies at each pair.",
+    "planTa": "மெய்யெண்ணின் வர்க்கம் குறையெண்ணாகாது. அதனுடன் 1-ஐக் கூட்டினால் எந்த மெய்யெண் சோடியிலும் பகுதி பூச்சியமாகாது. எனவே ஒவ்வொரு சோடியிலும் தொடர்ச்சியான சார்புகளின் விகித விதி பொருந்துகிறது.",
+    "checkEn": "The denominator is at least one everywhere, so the quotient of the polynomials is continuous.",
+    "checkTa": "பகுதி எங்கும் குறைந்தது ஒன்று; பல்லுறுப்புக்கோவைகளின் ஈவு தொடர்ச்சியானது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Both numerator and denominator are polynomials and the denominator is always positive.",
+        "ta": "தொகுதியும் பகுதியும் பல்லுறுப்புக்கோவைகள். பகுதி எப்போதும் நேர்மம்.",
+        "math": [
+          "y^2+1\\ge1>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The function is continuous on the entire real plane.",
+        "ta": "சார்பு மெய்யெண் தளம் முழுவதும் தொடர்ச்சியானது.",
+        "math": [
+          "\\mathbb{R}^2"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.3-q7": {
+    "diagram": null,
+    "planEn": "The limit at the origin uses points in the given domain. Along any such approach, the exponential factor depends only on the second coordinate and the sine quotient only on the first. Their product tends to the assigned origin value.",
+    "planTa": "ஆதியில் எல்லையைக் காண கொடுக்கப்பட்ட சார்பகத்திலுள்ள புள்ளிகளைப் பயன்படுத்த வேண்டும். அத்தகைய எந்த அணுகலிலும் அடுக்குக்குறிச் சார்பு இரண்டாம் ஆயத்தொலைவை மட்டும் சார்ந்தது; சைன் விகிதம் முதலாம் ஆயத்தொலைவை மட்டும் சார்ந்தது. அவற்றின் பெருக்கல் ஆதியில் கொடுத்த மதிப்பை அணுகுகிறது.",
+    "checkEn": "The exponential and sine quotient approach one independently, matching the origin value.",
+    "checkTa": "அடுக்குச் சார்பும் சைன் ஈவும் தனித்தனியே ஒன்றை அணுகி ஆதியின் மதிப்புடன் பொருந்துகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the limit rule on its domain.",
+        "ta": "சார்பகத்தில் எல்லை விதியைப் பயன்படுத்துக.",
+        "math": [
+          "e^y\\longrightarrow1",
+          "\\dfrac{\\sin x}{x}\\longrightarrow1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The limit equals the assigned value, so the function is continuous at the origin.",
+        "ta": "எல்லை மதிப்பு ஆதியில் கொடுத்த மதிப்புக்குச் சமம். எனவே சார்பு ஆதியில் தொடர்ச்சியானது.",
+        "math": [
+          "\\lim_{(x,y)\\to(0,0)}g(x,y)=g(0,0)=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q1-i": {
+    "diagram": null,
+    "planEn": "In «-2xy», the coefficient of x is «-2y» when y is fixed. When x is fixed the same term has coefficient «-2x» for y. Substitute both coordinates only after differentiating.",
+    "planTa": "«-2xy»-இல் y மாறிலியாக இருக்கும்போது x-இன் கெழு «-2y». x மாறிலியாக இருக்கும்போது y-இன் கெழு «-2x». வகையிட்ட பிறகு இரு ஆயத்தொலைவுகளையும் பிரதியிடுக.",
+    "checkEn": "Fixing y gives «3x^2+15x+27». Fixing x gives «y^2-4y+24». The slopes are 27 and «-14».",
+    "checkTa": "y-ஐ மாறிலியாகக் கொண்டால் «3x^2+15x+27»; x-ஐ மாறிலியாகக் கொண்டால் «y^2-4y+24». சாய்வுகள் 27, «-14».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Hold y fixed for the first derivative and x fixed for the second.",
+        "ta": "முதல் பகுதி வகைக்கெழுவிற்கு y-ஐயும் இரண்டாவதற்கு x-ஐயும் மாறிலியாகக் கொள்க.",
+        "math": [
+          "f_x=6x-2y+5",
+          "f_y=-2x+2y"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At the given point",
+        "ta": "கொடுத்த புள்ளியில்",
+        "math": [
+          "f_x(2,-5)=27",
+          "f_y(2,-5)=-14"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q1-ii": {
+    "diagram": null,
+    "planEn": "There is no product of the two variables. The y term is constant when differentiating in x. The x terms are constant when differentiating in y.",
+    "planTa": "இரு மாறிகளும் பெருக்கப்பட்ட உறுப்பு இல்லை. x-ஐப் பொறுத்து வகையிடும்போது y உறுப்பு மாறிலி. y-ஐப் பொறுத்து வகையிடும்போது x உறுப்புகள் மாறிலிகள்.",
+    "checkEn": "There is no mixed product; each derivative depends only on its own coordinate.",
+    "checkTa": "கலப்புப் பெருக்கல் இல்லை; ஒவ்வொரு வகைக்கெழுவும் அதன் ஆயத்தை மட்டும் பொறுத்தது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Each partial derivative keeps only the terms involving its own variable.",
+        "ta": "ஒவ்வொரு பகுதி வகைக்கெழுவிலும் அதற்குரிய மாறியுள்ள உறுப்புகள் மட்டுமே பங்களிக்கின்றன.",
+        "math": [
+          "g_x=6x+5",
+          "g_y=2y"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At the given point",
+        "ta": "கொடுத்த புள்ளியில்",
+        "math": [
+          "g_x(1,-2)=11",
+          "g_y(1,-2)=-4"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q1-iii": {
+    "diagram": null,
+    "planEn": "At the given point the product «xy» equals «\\pi/2». Its sine is one and its cosine is zero. In the z derivative the sine term is constant.",
+    "planTa": "கொடுத்த புள்ளியில் «xy» பெருக்கல் «\\pi/2». அதன் சைன் 1, கொசைன் பூச்சியம். z-ஐப் பொறுத்த வகைக்கெழுவில் சைன் உறுப்பு மாறிலி.",
+    "checkEn": "At «xy=\\frac\\pi2», sine is one and cosine zero; the slopes are 2, 0 and 4.",
+    "checkTa": "«xy=\\frac\\pi2»-இல் சைன் ஒன்று, கொசைன் பூச்சியம்; சாய்வுகள் 2, 0, 4.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the product and chain rules, holding the other coordinates fixed.",
+        "ta": "மற்ற ஆயத்தொலைவுகளை மாறிலிகளாகக் கொண்டு பெருக்கல் விதியையும் சங்கிலி விதியையும் பயன்படுத்துக.",
+        "math": [
+          "h_x=\\sin(xy)+xy\\cos(xy)+z^2",
+          "h_y=x^2\\cos(xy)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate or differentiate the partials.",
+        "ta": "பகுதி வகைக்கெழுக்களை மதிப்பிடுக அல்லது வகையிடுக.",
+        "math": [
+          "h_z=2zx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The three partial derivatives at the given point are",
+        "ta": "கொடுத்த புள்ளியில் மூன்று பகுதி வகைக்கெழுக்கள்",
+        "math": [
+          "(h_x,h_y,h_z)=(2,0,4)"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q1-iv": {
+    "diagram": null,
+    "planEn": "The logarithm is defined away from the origin. Each derivative has a product-rule term from the exponential and one from the logarithm. At the given point the argument is two and the exponential equals e squared.",
+    "planTa": "ஆதியைத் தவிர மடக்கை வரையறுக்கப்படுகிறது. ஒவ்வொரு வகைக்கெழுவிலும் அடுக்குக்குறிச் சார்பிலிருந்தும் மடக்கையிலிருந்தும் பெருக்கல் விதியால் தலா ஓர் உறுப்பு வருகிறது. கொடுத்த புள்ளியில் மடக்கையின் உள்ளீடு 2; அடுக்குக்குறிக் காரணி e-இன் வர்க்கம்.",
+    "checkEn": "The log argument is 2 and exponential «e^2» at the point; the log slopes are negative one and one.",
+    "checkTa": "அப்புள்ளியில் மடக்கை உள்ளீடு 2, அடுக்குச் சார்பு «e^2»; மடக்கைச் சாய்வுகள் எதிர்ம ஒன்று, ஒன்று.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the logarithm argument and exponential factor separately.",
+        "ta": "மடக்கையின் உள்ளீட்டையும் அடுக்குக்குறிக் காரணியையும் தனித்தனியாகக் குறிக்கவும்.",
+        "math": [
+          "S=x^2+y^2",
+          "E=e^{x+3y}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate or differentiate the partials.",
+        "ta": "பகுதி வகைக்கெழுக்களை மதிப்பிடுக அல்லது வகையிடுக.",
+        "math": [
+          "G_x=E(\\ln S+2x/S)",
+          "G_y=E(3\\ln S+2y/S)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At the given point",
+        "ta": "கொடுத்த புள்ளியில்",
+        "math": [
+          "G_x=e^2(\\ln2-1)",
+          "G_y=e^2(3\\ln2+1)"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q2-i": {
+    "diagram": null,
+    "planEn": "When differentiating the first result in y, the denominator derivative is one. When differentiating the second in x, differentiate both the numerator and the denominator factor. Each route gives the same two terms.",
+    "planTa": "முதலாவது முடிவை y-ஐப் பொறுத்து வகையிடும்போது பகுதியின் வகைக்கெழு 1. இரண்டாவது முடிவை x-ஐப் பொறுத்து வகையிடும்போது தொகுதியையும் பகுதியின் காரணியையும் வகையிடுக. இரண்டு முறைகளிலும் ஒரே இரு உறுப்புகள் கிடைக்கும்.",
+    "checkEn": "At «(0,1)» both orders of mixed differentiation give «-3».",
+    "checkTa": "«(0,1)»-இல் இரு கலப்பு வகையிடும் வரிசைகளும் «-3» தருகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the reciprocal of the denominator and apply the product rule.",
+        "ta": "பகுதியின் தலைகீழியை எழுதி பெருக்கல் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "D=y+\\sin x\\ne0",
+          "f_x=\\dfrac3D-\\dfrac{3x\\cos x}{D^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate or differentiate the partials.",
+        "ta": "பகுதி வகைக்கெழுக்களை மதிப்பிடுக அல்லது வகையிடுக.",
+        "math": [
+          "f_y=-\\dfrac{3x}{D^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The first partial derivatives and the common mixed derivative are",
+        "ta": "முதல் பகுதி வகைக்கெழுக்களும் பொதுவான கலப்புப் பகுதி வகைக்கெழுவும்",
+        "math": [
+          "\\begin{aligned}f_{xy}=f_{yx}&=-\\frac3{D^2}\\\\&+\\frac{6x\\cos x}{D^3}\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q2-ii": {
+    "diagram": null,
+    "planEn": "For «f_{xy}» the quotient rule gives numerator «S-2y^2». For «f_{yx}» it gives «-S+2x^2». Both simplify to «x^2-y^2». The original function still requires «y\\ne0».",
+    "planTa": "«f_{xy}»-க்கு வகுத்தல் விதியிலிருந்து «S-2y^2» என்ற தொகுதி கிடைக்கும். «f_{yx}»-க்கு «-S+2x^2» கிடைக்கும். இரண்டும் «x^2-y^2» ஆகச் சுருங்கும். மூலச் சார்பிற்கு «y\\ne0» என்ற நிபந்தனை தொடர்கிறது.",
+    "checkEn": "At «(1,1)» the mixed numerator vanishes; at «(0,1)» the mixed derivative is «-1».",
+    "checkTa": "«(1,1)»-இல் கலப்புத் தொகுதி பூச்சியம்; «(0,1)»-இல் கலப்பு வகைக்கெழு «-1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate with other variables fixed.",
+        "ta": "மற்ற மாறிகளை மாறிலியாகக் கொண்டு வகையிடுக.",
+        "math": [
+          "S=x^2+y^2",
+          "f_x=\\dfrac yS"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate or differentiate the partials.",
+        "ta": "பகுதி வகைக்கெழுக்களை மதிப்பிடுக அல்லது வகையிடுக.",
+        "math": [
+          "f_y=-\\dfrac xS"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The first partial derivatives and the common mixed derivative are",
+        "ta": "முதல் பகுதி வகைக்கெழுக்களும் பொதுவான கலப்புப் பகுதி வகைக்கெழுவும்",
+        "math": [
+          "f_{xy}=f_{yx}=\\dfrac{x^2-y^2}{S^2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q2-iii": {
+    "diagram": null,
+    "planEn": "From «f_y», differentiating «3x» gives «3\\sin u», and differentiating the sine gives the cosine term. From «f_x», differentiating «3y-2x» gives the same first term, while «u_y=-3x» gives the matching second term.",
+    "planTa": "«f_y»-இல் «3x»-ஐ வகையிட்டால் «3\\sin u» கிடைக்கும்; சைனை வகையிட்டால் கொசைன் உறுப்பு கிடைக்கும். «f_x»-இல் «3y-2x»-ஐ வகையிட்டால் அதே முதல் உறுப்பு கிடைக்கும். «u_y=-3x» அதே இரண்டாவது உறுப்பைத் தருகிறது.",
+    "checkEn": "At «(0,1)» both terms of either mixed derivative vanish.",
+    "checkTa": "«(0,1)»-இல் இரு கலப்பு வகைக்கெழுக்களின் உறுப்புகளும் பூச்சியமாகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the inner expression before applying the cosine chain rule.",
+        "ta": "கொசைனுக்குச் சங்கிலி விதியைப் பயன்படுத்துவதற்கு முன் உள் கோவையை வகையிடுக.",
+        "math": [
+          "u=x^2-3xy",
+          "f_x=(3y-2x)\\sin u"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate or differentiate the partials.",
+        "ta": "பகுதி வகைக்கெழுக்களை மதிப்பிடுக அல்லது வகையிடுக.",
+        "math": [
+          "f_y=3x\\sin u"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The first partial derivatives and the common mixed derivative are",
+        "ta": "முதல் பகுதி வகைக்கெழுக்களும் பொதுவான கலப்புப் பகுதி வகைக்கெழுவும்",
+        "math": [
+          "\\begin{aligned}f_{xy}=f_{yx}={}&3\\sin u\\\\&+3x(2x-3y)\\cos u\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q3": {
+    "diagram": null,
+    "planEn": "When differentiating in x, the first fraction is linear in x and the second is proportional to its reciprocal. Their roles swap for y. Only the last term depends on z.",
+    "planTa": "x-ஐப் பொறுத்து வகையிடும்போது முதல் பின்னம் x-இல் நேரியல்; இரண்டாவது x-இன் தலைகீழிக்கு நேர்விகிதம். y-ஐப் பொறுத்து வகையிடும்போது அவற்றின் பங்கு மாறுகிறது. கடைசி உறுப்பு மட்டுமே z-ஐச் சார்ந்துள்ளது.",
+    "checkEn": "At «(1,1,1)» the simplified fractions give partials 0, 3 and 6.",
+    "checkTa": "«(1,1,1)»-இல் எளிய பின்னங்களின் பகுதி வகைக்கெழுக்கள் 0, 3, 6.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate with other variables fixed.",
+        "ta": "மற்ற மாறிகளை மாறிலியாகக் கொண்டு வகையிடுக.",
+        "math": [
+          "U=\\dfrac xy+\\dfrac yx+3z^2y"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "The partial derivatives are",
+        "ta": "பகுதி வகைக்கெழுக்கள்",
+        "math": [
+          "U_x=\\dfrac1y-\\dfrac y{x^2}",
+          "U_y=\\dfrac1x-\\dfrac{x}{y^2}+3z^2",
+          "U_z=6zy"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q4": {
+    "diagram": null,
+    "planEn": "Keeping the other variables constant leaves one cube to differentiate in each numerator. All three fractions have the original logarithm argument as denominator.",
+    "planTa": "மற்ற மாறிகளை மாறிலிகளாகக் கொண்டால் ஒவ்வொரு தொகுதியிலும் ஒரு கன உறுப்பு மட்டுமே வகையிடப்படுகிறது. மூன்று பின்னங்களுக்கும் மடக்கையின் மூல உள்ளீடே பகுதி.",
+    "checkEn": "At «(1,1,1)» each log partial is one; the sum is 3.",
+    "checkTa": "«(1,1,1)»-இல் ஒவ்வொரு மடக்கைப் பகுதி வகைக்கெழுவும் ஒன்று; கூடுதல் 3.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the chain rule on the positive logarithm argument.",
+        "ta": "மடக்கையின் நேர்ம உள்ளீட்டிற்குச் சங்கிலி விதியைப் பயன்படுத்துக.",
+        "math": [
+          "S=x^3+y^3+z^3>0",
+          "U_x=\\dfrac{3x^2}S"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate or differentiate the partials.",
+        "ta": "பகுதி வகைக்கெழுக்களை மதிப்பிடுக அல்லது வகையிடுக.",
+        "math": [
+          "U_y=\\dfrac{3y^2}S",
+          "U_z=\\dfrac{3z^2}S"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the three fractions.",
+        "ta": "மூன்று பின்னங்களையும் கூட்டுக.",
+        "math": [
+          "U_x+U_y+U_z=\\dfrac{3(x^2+y^2+z^2)}{S}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q5-i": {
+    "diagram": null,
+    "planEn": "The exponential is constant in x and differentiates to itself in y. The term with the square of x contributes to the pure x derivative and the mixed derivatives.",
+    "planTa": "x-ஐப் பொறுத்து அடுக்குக்குறிச் சார்பு மாறிலி. y-ஐப் பொறுத்து அதன் வகைக்கெழு அதுவே. x-இன் வர்க்கம் கொண்ட உறுப்பு x-ஐப் பொறுத்த இரண்டாம் வகைக்கெழுவிலும் கலப்பு வகைக்கெழுக்களிலும் பங்களிக்கிறது.",
+    "checkEn": "At the origin the mixed partial is one and both pure second partials vanish.",
+    "checkTa": "ஆதியில் கலப்பு வகைக்கெழு ஒன்று; இரு தனித்த இரண்டாம் வகைக்கெழுக்களும் பூச்சியம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the two first derivatives before differentiating again.",
+        "ta": "மீண்டும் வகையிடுவதற்கு முன் இரு முதல் பகுதி வகைக்கெழுக்களைக் காண்க.",
+        "math": [
+          "g_x=e^y+6xy",
+          "g_y=xe^y+3x^2"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "The second partial derivatives are",
+        "ta": "இரண்டாம் பகுதி வகைக்கெழுக்கள்",
+        "math": [
+          "g_{xy}=g_{yx}=e^y+6x",
+          "g_{xx}=6y",
+          "g_{yy}=xe^y"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q5-ii": {
+    "diagram": null,
+    "planEn": "Differentiating a reciprocal gives a negative sign and a squared denominator. Multiply its numerator by five for an x derivative or by three for a y derivative.",
+    "planTa": "தலைகீழியை வகையிட்டால் எதிர்மக் குறியும் பகுதியின் வர்க்கமும் கிடைக்கும். x-ஐப் பொறுத்து வகையிடும்போது தொகுதியை 5-ஆலும் y-ஐப் பொறுத்து வகையிடும்போது 3-ஆலும் பெருக்கவும்.",
+    "checkEn": "The second derivative numerators are the products of linear coefficients: 25, 15 and 9, with a common negative factor.",
+    "checkTa": "இரண்டாம் வகைக்கெழுக்களின் தொகுதிகள் நேரியல் கெழுக்களின் பெருக்கல்கள் 25, 15, 9; பொதுவான எதிர்மக் காரணி உண்டு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Set the positive logarithm argument to S and differentiate.",
+        "ta": "மடக்கையின் நேர்ம உள்ளீட்டை S எனக் கொண்டு வகையிடுக.",
+        "math": [
+          "S=5x+3y>0",
+          "g_x=\\dfrac5S"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate or differentiate the partials.",
+        "ta": "பகுதி வகைக்கெழுக்களை மதிப்பிடுக அல்லது வகையிடுக.",
+        "math": [
+          "g_y=\\dfrac3S"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The second partial derivatives are",
+        "ta": "இரண்டாம் பகுதி வகைக்கெழுக்கள்",
+        "math": [
+          "g_{xy}=g_{yx}=-\\dfrac{15}{S^2}",
+          "g_{xx}=-\\dfrac{25}{S^2}",
+          "g_{yy}=-\\dfrac9{S^2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q5-iii": {
+    "diagram": null,
+    "planEn": "Only the product term contributes to the mixed derivatives. The y derivative has no y term, so the pure y second derivative is zero. The cosine argument contributes a factor of five at each x differentiation.",
+    "planTa": "பெருக்கல் உறுப்பு மட்டுமே கலப்புப் பகுதி வகைக்கெழுக்களில் பங்களிக்கிறது. y-ஐப் பொறுத்த முதல் வகைக்கெழுவில் y இல்லாததால் அதைப் பொறுத்த இரண்டாம் வகைக்கெழு பூச்சியம். x-ஐப் பொறுத்த ஒவ்வொரு வகையிடலிலும் கொசைனின் உள்ளீடு 5 என்ற காரணியைத் தருகிறது.",
+    "checkEn": "At zero x, the pure x second derivative is «-23»; the mixed partial is always 3.",
+    "checkTa": "x பூச்சியத்தில் இரண்டாம் x வகைக்கெழு «-23»; கலப்பு வகைக்கெழு எப்போதும் 3.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the first derivatives term by term.",
+        "ta": "முதல் பகுதி வகைக்கெழுக்களை உறுப்பு வாரியாகக் காண்க.",
+        "math": [
+          "g_x=2x+3y-5\\sin(5x)",
+          "g_y=3x-7"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "The second partial derivatives are",
+        "ta": "இரண்டாம் பகுதி வகைக்கெழுக்கள்",
+        "math": [
+          "g_{xy}=g_{yx}=3",
+          "g_{yy}=0",
+          "g_{xx}=2-25\\cos(5x)"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q6": {
+    "diagram": null,
+    "planEn": "The pure second derivatives in y and z have the same form, with the corresponding coordinate squared. When added, their positive terms factor into three times S times S to the minus five halves, cancelling the three negative terms.",
+    "planTa": "y மற்றும் z-ஐப் பொறுத்த இரண்டாம் பகுதி வகைக்கெழுக்களும் இதே வடிவம் உடையவை; தொடர்புடைய ஆயத்தொலைவின் வர்க்கம் வரும். கூட்டியபின் நேர்ம உறுப்புகள் S-இன் பெருக்கலாகச் சுருங்கி மூன்று எதிர்ம உறுப்புகளையும் நீக்குகின்றன.",
+    "checkEn": "At «(1,0,0)», pure second derivatives 2, negative one and negative one sum to zero.",
+    "checkTa": "«(1,0,0)»-இல் இரண்டாம் வகைக்கெழுக்கள் 2, எதிர்ம ஒன்று, எதிர்ம ஒன்று; கூடுதல் பூச்சியம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let S be the sum of the three squares. Use the chain and product rules.",
+        "ta": "மூன்று வர்க்கங்களின் கூடுதலை S என்க. சங்கிலி விதியையும் பெருக்கல் விதியையும் பயன்படுத்துக.",
+        "math": [
+          "w=S^{-1/2}",
+          "S=x^2+y^2+z^2>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate or differentiate the partials.",
+        "ta": "பகுதி வகைக்கெழுக்களை மதிப்பிடுக அல்லது வகையிடுக.",
+        "math": [
+          "w_x=-xS^{-3/2}",
+          "w_{xx}=-S^{-3/2}+3x^2S^{-5/2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The sum vanishes away from the origin.",
+        "ta": "ஆதியைத் தவிர இக்கூடுதல் பூச்சியம்.",
+        "math": [
+          "\\begin{aligned}w_{xx}+w_{yy}+w_{zz}={}&-3S^{-3/2}\\\\&+3S^{-3/2}=0\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q7": {
+    "diagram": null,
+    "planEn": "A second x differentiation adds another cosine term from the linear factor. A second y differentiation produces the same terms with opposite signs because the derivatives of sine and cosine have opposite signs.",
+    "planTa": "x-ஐப் பொறுத்த இரண்டாம் வகையிடலில் நேரிய காரணியிலிருந்து மேலும் ஒரு கொசைன் உறுப்பு கிடைக்கிறது. y-ஐப் பொறுத்து மீண்டும் வகையிடும்போது சைன், கொசைன் வகைக்கெழுக்களால் அதே உறுப்புகள் எதிர்க் குறிகளுடன் கிடைக்கின்றன.",
+    "checkEn": "At the origin the pure second derivatives are 2 and «-2»; they cancel.",
+    "checkTa": "ஆதியில் இரண்டாம் வகைக்கெழுக்கள் 2, «-2»; அவை நீங்குகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the product rule first in x and then separately in y.",
+        "ta": "முதலில் x-ஐப் பொறுத்தும் பின்னர் தனியாக y-ஐப் பொறுத்தும் பெருக்கல் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "V_x=e^x((x+1)\\cos y-y\\sin y)",
+          "V_y=-e^x((x+1)\\sin y+y\\cos y)"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "The second derivatives cancel.",
+        "ta": "இரண்டாம் வகைக்கெழுக்கள் ஒன்றையொன்று நீக்குகின்றன.",
+        "math": [
+          "V_{xx}=e^x((x+2)\\cos y-y\\sin y)",
+          "V_{yy}=-V_{xx}",
+          "V_{xx}+V_{yy}=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q8": {
+    "diagram": null,
+    "planEn": "In each order, the product rule gives the derivative of the leading factor times the bracket, plus a term from differentiating the cosine. The latter term is minus the product of both variables times the sine.",
+    "planTa": "இரு வரிசைகளிலும் பெருக்கல் விதியால் முதல் காரணியின் வகைக்கெழுவும் அடைப்புக்குறியும் பெருக்கப்படுகின்றன. கொசைனை வகையிடுவதால் மற்றோர் உறுப்பு கிடைக்கிறது. அது இரு மாறிகள் மற்றும் சைனின் எதிர்மப் பெருக்கல்.",
+    "checkEn": "At the origin both mixed derivatives are 2; reversing the order gives the same terms.",
+    "checkTa": "ஆதியில் இரு கலப்பு வகைக்கெழுக்களும் 2; வரிசையை மாற்றினாலும் அதே உறுப்புகள்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Put u equal to the product of the two variables and apply the chain rule.",
+        "ta": "இரு மாறிகளின் பெருக்கலை u எனக் கொண்டு சங்கிலி விதியைப் பயன்படுத்துக.",
+        "math": [
+          "u=xy",
+          "w_x=y(1+\\cos u)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate or differentiate the partials.",
+        "ta": "பகுதி வகைக்கெழுக்களை மதிப்பிடுக அல்லது வகையிடுக.",
+        "math": [
+          "w_y=x(1+\\cos u)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The two orders give the same derivative.",
+        "ta": "இரு வரிசைகளும் ஒரே வகைக்கெழுவைத் தருகின்றன.",
+        "math": [
+          "w_{xy}=w_{yx}=1+\\cos u-u\\sin u"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q9": {
+    "diagram": null,
+    "planEn": "For the second differentiation in the other variable, the square term is constant. The remaining product has x as a constant factor in either order.",
+    "planTa": "மற்ற மாறியைப் பொறுத்த இரண்டாம் வகையிடலில் வர்க்க உறுப்பு மாறிலி. இரு வரிசைகளிலும் எஞ்சிய பெருக்கலில் x மாறிலிக் காரணி.",
+    "checkEn": "Only the three-variable product survives both derivatives, leaving three times x.",
+    "checkTa": "இரு வகையிடல்களிலும் மும்மாறிப் பெருக்கல் மட்டும் எஞ்சும்; x-இன் மும்மடங்கு கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate first in each of the two variables.",
+        "ta": "இரு மாறிகளிலும் தனித்தனியாக முதல் பகுதி வகைக்கெழுவைக் காண்க.",
+        "math": [
+          "v_y=3y^2+3xz",
+          "v_z=3z^2+3xy"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The mixed derivatives agree.",
+        "ta": "கலப்புப் பகுதி வகைக்கெழுக்கள் சமம்.",
+        "math": [
+          "v_{yz}=v_{zy}=3x"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q10-i": {
+    "diagram": null,
+    "planEn": "The cost has no terms involving products or squares of output, so the corresponding revenue terms carry into profit unchanged. The fixed cost is subtracted once.",
+    "planTa": "செலவுச் சார்பில் உற்பத்தி எண்ணிக்கைகளின் பெருக்கல் அல்லது வர்க்க உறுப்புகள் இல்லை. எனவே அவற்றிற்குரிய வரவு உறுப்புகள் இலாபத்தில் அப்படியே வரும். நிலையான செலவு ஒருமுறை கழிக்கப்படுகிறது.",
+    "checkEn": "At zero output profit is a loss of 2000 rupees, matching the constant term.",
+    "checkTa": "பூச்சிய உற்பத்தியில் இலாபம் 2000 ரூபாய் இழப்பு; மாறிலி உறுப்புடன் பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract total cost from revenue and collect like terms.",
+        "ta": "வரவிலிருந்து மொத்தச் செலவைக் கழித்து ஒத்த உறுப்புகளைச் சேர்க்கவும்.",
+        "math": [
+          "P=R-C",
+          "80x-8x=72x",
+          "90y-6y=84y"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Weekly profit in rupees",
+        "ta": "வார இலாபம் ரூபாயில்",
+        "math": [
+          "\\begin{aligned}P(x,y)={}&72x+84y+0.04xy\\\\&-0.05x^2-0.05y^2\\\\&-2000\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.4-q10-ii": {
+    "diagram": null,
+    "planEn": "The partial rates predict the change in weekly profit per extra calculator, holding the other output fixed. These are local approximations. In this quadratic model the exact one-unit changes are 23.95 rupees and minus 48.05 rupees.",
+    "planTa": "மற்ற வகையின் உற்பத்தி மாறாதபோது ஒரு கூடுதல் கணிப்பானுக்கு வார இலாபம் எவ்வளவு மாறும் என்பதைப் பகுதி வீதங்கள் மதிப்பிடுகின்றன. இவை உள்ளூர்த் தோராயங்கள். இந்த இருபடி மாதிரியில் ஓர் அலகிற்கான துல்லிய மாற்றங்கள் முறையே 23.95 ரூபாயும் «-48.05» ரூபாயும்.",
+    "checkEn": "The exact one-unit changes are 23.95 rupees and a loss of 48.05 rupees, close to the marginal estimates.",
+    "checkTa": "ஓர் அலகின் உண்மை மாற்றங்கள் 23.95 ரூபாய் மற்றும் 48.05 ரூபாய் இழப்பு; ஓரநிலை மதிப்பீடுகளுக்கு அருகில் உள்ளன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the profit function with respect to each output separately.",
+        "ta": "ஒவ்வொரு உற்பத்தி எண்ணிக்கையையும் பொறுத்து இலாபச் சார்பைத் தனித்தனியாக வகையிடுக.",
+        "math": [
+          "P_x=72+0.04y-0.1x",
+          "P_y=84+0.04x-0.1y"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate or differentiate the partials.",
+        "ta": "பகுதி வகைக்கெழுக்களை மதிப்பிடுக அல்லது வகையிடுக.",
+        "math": [
+          "P_x(1200,1800)=24",
+          "P_y(1200,1800)=-48"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Holding output of the other type fixed, one more type A raises predicted weekly profit by about ₹24. One more type B reduces it by about ₹48.",
+        "ta": "மற்ற வகையின் உற்பத்தி மாறாதபோது, A வகையில் ஒன்று கூடினால் கணித்த வார இலாபம் ஏறத்தாழ ₹24 உயரும். B வகையில் ஒன்று கூடினால் ஏறத்தாழ ₹48 குறையும்.",
+        "math": []
+      }
+    ]
+  },
+  "g12-ch8-ex8.5-q1": {
+    "diagram": null,
+    "planEn": "The linear approximation starts at the value six. An increment «x-1» contributes six times that increment, and «y+1» contributes minus seven times its increment. The plane matches both partial slopes at the given point.",
+    "planTa": "நேரியல் தோராயம் 6 என்ற சார்பு மதிப்பிலிருந்து தொடங்குகிறது. «x-1» என்ற மாற்றம் அதன் ஆறு மடங்கையும் «y+1» என்ற மாற்றம் அதன் «-7» மடங்கையும் தருகிறது. கொடுத்த புள்ளியில் தளம் இரு பகுதி சாய்வுகளையும் பொருத்துகிறது.",
+    "checkEn": "At «(1,-1)» the line has value 6 and slopes 6 and «-7».",
+    "checkTa": "«(1,-1)»-இல் கோட்டின் மதிப்பு 6; சாய்வுகள் 6, «-7».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the two slopes and the function value at the given point.",
+        "ta": "கொடுத்த புள்ளியில் இரு சாய்வுகளையும் சார்பு மதிப்பையும் காண்க.",
+        "math": [
+          "w_x=3x^2-3y",
+          "w_y=-3x+4y"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Combine the first-order changes.",
+        "ta": "முதல் வரிசை மாற்றங்களைக் கூட்டுக.",
+        "math": [
+          "w(1,-1)=6",
+          "(w_x,w_y)(1,-1)=(6,-7)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The linear approximation is",
+        "ta": "நேரியல் தோராயம்",
+        "math": [
+          "L=6+6(x-1)-7(y+1)",
+          "L=6x-7y-7"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.5-q2": {
+    "diagram": null,
+    "planEn": "The input increments from «(2,-1)» are «x-2» and «y+1». Multiply each by its partial slope and add the two corrections to the starting height. The odd third power of minus one gives the negative term in the second slope.",
+    "planTa": "«(2,-1)»-இலிருந்து உள்ளீட்டு மாற்றங்கள் «x-2», «y+1». ஒவ்வொன்றையும் அதற்குரிய பகுதிச் சாய்வால் பெருக்கி, இரு மாற்றங்களையும் தொடக்க உயரத்துடன் கூட்டுக. «-1»-இன் கனத்தால் இரண்டாம் சாய்வில் எதிர்ம உறுப்பு கிடைக்கிறது.",
+    "checkEn": "At «(2,-1)», «-x-20y-16» gives 2 and slopes «-1», «-20».",
+    "checkTa": "«(2,-1)»-இல் «-x-20y-16» மதிப்பு 2; சாய்வுகள் «-1», «-20».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Hold one variable fixed at a time, then evaluate at the given point.",
+        "ta": "ஒரு நேரத்தில் ஒரு மாறியை மாறிலியாகக் கொண்டு வகையிட்டு, பிறகு கொடுத்த புள்ளியில் மதிப்பிடுக.",
+        "math": [
+          "z_x=2xy+3y^4",
+          "z_y=x^2+12xy^3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Combine the first-order changes.",
+        "ta": "முதல் வரிசை மாற்றங்களைக் கூட்டுக.",
+        "math": [
+          "z(2,-1)=2",
+          "(z_x,z_y)(2,-1)=(-1,-20)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The linear approximation is",
+        "ta": "நேரியல் தோராயம்",
+        "math": [
+          "L=2-(x-2)-20(y+1)",
+          "L=-x-20y-16"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.5-q3": {
+    "diagram": null,
+    "planEn": "«dx» and «dy» are the input increments. The terms «v_x\\,dx» and «v_y\\,dy» are the corresponding first-order changes. Their sum is the total differential.",
+    "planTa": "«dx», «dy» என்பன உள்ளீட்டு மாற்றங்கள். «v_x\\,dx», «v_y\\,dy» ஆகியவை அவற்றுக்குரிய முதற்படி மாற்றங்கள். அவற்றின் கூடுதலே மொத்த வகையீடு.",
+    "checkEn": "Set «dy=0» to check the x differential and «dx=0» to check the y differential.",
+    "checkTa": "«dy=0» எனக் கொண்டு x வகையீட்டையும் «dx=0» எனக் கொண்டு y வகையீட்டையும் சரிபார்க்கவும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find each partial derivative, then multiply it by its corresponding differential.",
+        "ta": "ஒவ்வொரு பகுதி வகைக்கெழுவையும் கண்டு அதற்குரிய வகையீட்டால் பெருக்குக.",
+        "math": [
+          "v_x=2x-y",
+          "v_y=-x+\\dfrac y2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The total differential is",
+        "ta": "மொத்த வகையீடு",
+        "math": [
+          "\\begin{aligned}dv={}&(2x-y)\\,dx\\\\&+\\left(-x+\\frac y2\\right)dy\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.5-q4": {
+    "diagram": null,
+    "planEn": "For example, in the x derivative, «yz» is constant. The other products give y and z because those variables are held fixed. Repeat with y and z, and multiply by their input increments.",
+    "planTa": "எடுத்துக்காட்டாக x-ஐப் பொறுத்த வகைக்கெழுவில் «yz» மாறிலி. y, z மாறிலிகளாக இருப்பதால் மற்ற பெருக்கல்களின் வகைக்கெழுக்கள் y, z. இதே முறையை y, z-க்கும் செய்து உரிய உள்ளீட்டு மாற்றங்களால் பெருக்குக.",
+    "checkEn": "Expand the three products after input changes. The differential is precisely the first-order part.",
+    "checkTa": "உள்ளீட்டு மாற்றங்களுக்குப் பிறகு மூன்று பெருக்கல்களை விரிக்கவும். வகையீடு முதல் வரிசைப் பகுதியாகும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Each derivative receives one term from each of the two products involving its variable.",
+        "ta": "ஒவ்வொரு மாறியும் இடம்பெறும் இரண்டு பெருக்கல்களிலிருந்து அதன் வகைக்கெழுவிற்கு தலா ஓர் உறுப்பு கிடைக்கும்.",
+        "math": [
+          "V_x=y+z",
+          "V_y=x+z",
+          "V_z=x+y"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The total differential is",
+        "ta": "மொத்த வகையீடு",
+        "math": [
+          "\\begin{aligned}dV={}&(y+z)\\,dx+(x+z)\\,dy\\\\&+(x+y)\\,dz\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.6-q1": {
+    "diagram": null,
+    "planEn": "Both inputs vary with time, so both contributions are included. At zero the inputs are one and zero, respectively. The first partial derivative then vanishes and the second equals one.",
+    "planTa": "இரு உள்ளீடுகளும் காலத்துடன் மாறுவதால் இரண்டின் பங்களிப்பும் சேரும். பூச்சியத்தில் அவற்றின் மதிப்புகள் முறையே 1, 0. அப்போது முதல் பகுதி வகைக்கெழு பூச்சியம்; இரண்டாவது 1.",
+    "checkEn": "Direct substitution gives «u=e^{2t}\\sin t+3e^t\\sin^4t». Its derivative at zero is one.",
+    "checkTa": "நேரடிப் பிரதியீட்டால் «u=e^{2t}\\sin t+3e^t\\sin^4t». பூச்சியத்தில் வகைக்கெழு ஒன்று.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Multiply each partial derivative by the rate of its input.",
+        "ta": "ஒவ்வொரு பகுதி வகைக்கெழுவையும் அதற்குரிய உள்ளீட்டின் மாறுபாட்டு வீதத்தால் பெருக்குக.",
+        "math": [
+          "u_x=2xy+3y^4",
+          "u_y=x^2+12xy^3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the chain or product rule.",
+        "ta": "சங்கிலி அல்லது பெருக்கல் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "u^{\\prime}=u_x e^t+u_y\\cos t"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The time derivative and its value at zero are",
+        "ta": "காலத்தைப் பொறுத்த வகைக்கெழுவும் பூச்சியத்தில் அதன் மதிப்பும்",
+        "math": [
+          "\\begin{aligned}u^{\\prime}(t)={}&2e^{2t}\\sin t+e^{2t}\\cos t\\\\&+3e^t\\sin^4t\\\\&+12e^t\\sin^3t\\cos t\\end{aligned}",
+          "u^{\\prime}(0)=1"
+        ]
+      }
+    ],
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 1
+    }
+  },
+  "g12-ch8-ex8.6-q2": {
+    "diagram": null,
+    "planEn": "The sine contributes its cosine derivative. The squared cosine contributes minus twice the product of sine and cosine. The cubed last factor contributes three times its square times the derivative of its inner exponential.",
+    "planTa": "சைனின் வகைக்கெழு கொசைன். கொசைனின் வர்க்கத்தை வகையிட்டால் சைன், கொசைன் பெருக்கலின் «-2» மடங்கு. கடைசிக் காரணியின் கனத்தை வகையிட்டால் அதன் வர்க்கத்தின் மூன்று மடங்கை உள் அடுக்குக்குறிச் சார்பின் வகைக்கெழுவால் பெருக்க வேண்டும்.",
+    "checkEn": "At zero only the sine derivative contributes; cosine is one and the last factor is two cubed, giving eight.",
+    "checkTa": "பூச்சியத்தில் சைன் வகைக்கெழு மட்டும் பங்களிக்கிறது; கொசைன் ஒன்று, கடைசிக் காரணி இரண்டின் கனம்; எட்டு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute the three inputs and use the product rule on all three factors.",
+        "ta": "மூன்று உள்ளீடுகளையும் பிரதியிட்டு மூன்று காரணிகளுக்கும் பெருக்கல் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "S=\\sin t",
+          "C=\\cos t"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the chain or product rule.",
+        "ta": "சங்கிலி அல்லது பெருக்கல் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "Z=1+e^{2t}",
+          "u=SC^2Z^3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The time derivative is",
+        "ta": "காலத்தைப் பொறுத்த வகைக்கெழு",
+        "math": [
+          "\\begin{aligned}u^{\\prime}={}&(C^3-2S^2C)Z^3\\\\&+6SC^2 Z^2e^{2t}\\end{aligned}"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "July 2026",
+      "question": "37",
+      "marks": 3
+    }
+  },
+  "g12-ch8-ex8.6-q3": {
+    "diagram": null,
+    "planEn": "Sine squared plus cosine squared is always one. The remaining exponential has inner derivative two, which doubles the leading factor when differentiating.",
+    "planTa": "சைன் வர்க்கமும் கொசைன் வர்க்கமும் சேர்ந்தால் எப்போதும் 1. எஞ்சிய அடுக்குக்குறிச் சார்பின் உள் வகைக்கெழு 2 என்பதால் அதை வகையிடும்போது தலைமைக் காரணி இரட்டிப்பாகிறது.",
+    "checkEn": "At zero the function is two and derivative four. Differentiating all three squares gives the same result.",
+    "checkTa": "பூச்சியத்தில் சார்பு இரண்டு, வகைக்கெழு நான்கு. மூன்று வர்க்கங்களையும் வகையிட்டாலும் இதே முடிவு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute first, then simplify the sum of the last two squares.",
+        "ta": "முதலில் பிரதியிட்டு கடைசி இரு வர்க்கங்களின் கூடுதலைச் சுருக்குக.",
+        "math": [
+          "w=e^{2t}(1+\\sin^2t+\\cos^2t)",
+          "w=2e^{2t}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The rate is",
+        "ta": "மாறுபாட்டு வீதம்",
+        "math": [
+          "w^{\\prime}=4e^{2t}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.6-q4": {
+    "diagram": null,
+    "planEn": "One product-rule contribution differentiates the exponential, yielding minus the original sine factor after cancelling two. The other differentiates sine, yielding the cosine factor.",
+    "planTa": "பெருக்கல் விதியின் முதல் உறுப்பு அடுக்குக்குறிச் சார்பை வகையிடுகிறது. இரண்டை நீக்கியபின் சைன் உறுப்பு எதிர்க் குறியுடன் கிடைக்கும். மற்ற உறுப்பு சைனை வகையிடுவதால் கொசைன் கிடைக்கும்.",
+    "checkEn": "At zero the sine vanishes and cosine is one, so the derivative is one.",
+    "checkTa": "பூச்சியத்தில் சைன் பூச்சியம், கொசைன் ஒன்று; வகைக்கெழு ஒன்று.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute and use the double-angle identity.",
+        "ta": "பிரதியிட்டு இரட்டைக் கோண முற்றொருமையைப் பயன்படுத்துக.",
+        "math": [
+          "U=e^{-2t}\\cos t\\sin t",
+          "U=\\tfrac12e^{-2t}\\sin(2t)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The rate is",
+        "ta": "மாறுபாட்டு வீதம்",
+        "math": [
+          "U^{\\prime}=e^{-2t}(\\cos(2t)-\\sin(2t))"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.6-q5": {
+    "diagram": null,
+    "planEn": "At zero the inputs are both one. The exponential input has rate one and the cosine input has rate zero. Only the x partial derivative contributes.",
+    "planTa": "பூச்சியத்தில் இரு உள்ளீடுகளும் 1. அடுக்குக்குறி உள்ளீட்டின் மாறுபாட்டு வீதம் 1; கொசைன் உள்ளீட்டின் வீதம் பூச்சியம். x-ஐப் பொறுத்த பகுதி வகைக்கெழு மட்டுமே பங்களிக்கிறது.",
+    "checkEn": "At zero the cosine input rate vanishes. The exponential rate times the x partial gives 15.",
+    "checkTa": "பூச்சியத்தில் கொசைன் வீதம் பூச்சியம். அடுக்குச் சார்பு வீதத்தால் x பகுதி வகைக்கெழுவைப் பெருக்கினால் 15.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the chain rule to the two inputs.",
+        "ta": "இரு உள்ளீடுகளுக்கும் சங்கிலி விதியைப் பயன்படுத்துக.",
+        "math": [
+          "w_x=18x^2-3y",
+          "w_y=-3x+4y"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the chain or product rule.",
+        "ta": "சங்கிலி அல்லது பெருக்கல் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "w^{\\prime}=w_x e^s-w_y\\sin s"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The derivative and its value at zero are",
+        "ta": "வகைக்கெழுவும் பூச்சியத்தில் அதன் மதிப்பும்",
+        "math": [
+          "\\begin{aligned}w^{\\prime}(s)={}&18e^{3s}-3e^s\\cos s\\\\&+3e^s\\sin s-4\\sin s\\cos s\\end{aligned}",
+          "w^{\\prime}(0)=15"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.6-q6": {
+    "diagram": null,
+    "planEn": "With respect to s, the leading «t^2» is constant. With respect to t, the product rule also differentiates that factor. In both partials the inverse tangent contributes «1/(1+A^2)». At the given point A equals e.",
+    "planTa": "s-ஐப் பொறுத்து «t^2» மாறிலி. t-ஐப் பொறுத்து பெருக்கல் விதியால் அக்காரணியையும் வகையிட வேண்டும். இரு வகைக்கெழுக்களிலும் நேர்மாறு டேன்ஜென்ட் «1/(1+A^2)» என்ற காரணியைத் தருகிறது. கொடுத்த புள்ளியில் A மதிப்பு e.",
+    "checkEn": "Only the t partial differentiates the leading squared factor, adding twice the inverse tangent of e at one.",
+    "checkTa": "t பகுதி வகைக்கெழு மட்டும் முன்னிலை வர்க்கக் காரணியை வகையிடுகிறது; ஒன்றில் e-இன் தலைகீழ் டேன்ஜென்டின் இருமடங்கு சேரும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the composition with an inner expression A.",
+        "ta": "உள் கோவையை A எனக் கொண்டு தொகுப்புச் சார்பை எழுதுக.",
+        "math": [
+          "A=st^2e^t",
+          "z=t^2\\tan^{-1} A"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the chain or product rule.",
+        "ta": "சங்கிலி அல்லது பெருக்கல் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "A_s=t^2 e^t",
+          "A_t=se^t(2t+t^2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At the specified point the partial derivatives are",
+        "ta": "குறிப்பிட்ட புள்ளியில் பகுதி வகைக்கெழுக்கள்",
+        "math": [
+          "z_s(1,1)=\\dfrac e{1+e^2}",
+          "z_t(1,1)=2\\tan^{-1}e+\\dfrac{3e}{1+e^2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.6-q7": {
+    "diagram": null,
+    "planEn": "To find «U_s», multiply the outer derivatives by the two s rates and add. Use the two t rates for «U_t». At the given point both inner coordinates equal one. Both printed keys label the second expression «du/dt». It is the partial derivative «\\partial U/\\partial t», taken with s fixed.",
+    "planTa": "«U_s»-ஐக் காண வெளி வகைக்கெழுக்களை அவற்றிற்குரிய s வீதங்களால் பெருக்கிக் கூட்டுக. «U_t»-க்கு t வீதங்களைப் பயன்படுத்துக. கொடுத்த புள்ளியில் இரு உள் ஆயத்தொலைவுகளும் 1. இரு அச்சு விடைக்குறிப்புகளும் இரண்டாம் கோவையை «du/dt» எனக் குறிக்கின்றன. s-ஐ மாறிலியாகக் கொண்டு காணும் பகுதி வகைக்கெழு «\\partial U/\\partial t» ஆகும்.",
+    "checkEn": "Direct substitution gives «U=e^{st^2}\\sin(s^2t)». Differentiate in both inputs independently.",
+    "checkTa": "நேரடிப் பிரதியீட்டால் «U=e^{st^2}\\sin(s^2t)». இரு உள்ளீடுகளிலும் தனித்தனியே வகையிடுக.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the two outer partial derivatives and the four inner rates.",
+        "ta": "இரு வெளிப் பகுதி வகைக்கெழுக்களையும் நான்கு உள் மாறுபாட்டு வீதங்களையும் காண்க.",
+        "math": [
+          "U_x=e^x\\sin y",
+          "U_y=e^x\\cos y",
+          "x_s=t^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the chain or product rule.",
+        "ta": "சங்கிலி அல்லது பெருக்கல் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "y_s=2st",
+          "x_t=2st",
+          "y_t=s^2"
+        ]
+      },
+      {
+        "m": 3,
+        "en": "The general rates and evaluated values are",
+        "ta": "பொது வீதங்களும் கொடுத்த புள்ளி மதிப்புகளும்",
+        "math": [
+          "\\begin{aligned}U_s={}&t^2e^{st^2}\\sin(s^2t)\\\\&+2ste^{st^2}\\cos(s^2t)\\end{aligned}",
+          "\\begin{aligned}U_t={}&2ste^{st^2}\\sin(s^2t)\\\\&+s^2e^{st^2}\\cos(s^2t)\\end{aligned}",
+          "U_s(1,1)=e(\\sin1+2\\cos1)",
+          "U_t(1,1)=e(2\\sin1+\\cos1)"
+        ]
+      }
+    ],
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 1
+    }
+  },
+  "g12-ch8-ex8.6-q8": {
+    "diagram": null,
+    "planEn": "The mixed product contributes «s^5» and the exponent «2t-3t=-t». When differentiating with respect to s the exponentials are constant. With respect to t, the derivative of the negative exponent cancels the minus sign of the second term.",
+    "planTa": "கலப்புப் பெருக்கலிலிருந்து «s^5» மற்றும் «2t-3t=-t» என்ற அடுக்கு கிடைக்கும். s-ஐப் பொறுத்து அடுக்குக்குறிச் சார்புகள் மாறிலிகள். t-ஐப் பொறுத்து எதிர்ம அடுக்கின் வகைக்கெழு இரண்டாம் உறுப்பின் எதிர்க் குறியை நீக்குகிறது.",
+    "checkEn": "At «(s,t)=(1,0)» the s partial is «-12» and t partial 6.",
+    "checkTa": "«(s,t)=(1,0)»-இல் s பகுதி வகைக்கெழு «-12», t பகுதி வகைக்கெழு 6.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute and combine powers of the exponential.",
+        "ta": "பிரதியிட்டு அடுக்குக்குறிச் சார்பின் அடுக்குகளைச் சேர்க்கவும்.",
+        "math": [
+          "z=s^3e^{3t}-3s^5e^{-t}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The two partial derivatives are",
+        "ta": "இரு பகுதி வகைக்கெழுக்கள்",
+        "math": [
+          "z_s=3s^2e^{3t}-15s^4e^{-t}",
+          "z_t=3s^3e^{3t}+3s^5e^{-t}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.6-q9": {
+    "diagram": null,
+    "planEn": "For the u derivative hold v at its current value. For the v derivative hold u fixed. Only after differentiating substitute one half for u and one for v.",
+    "planTa": "u-ஐப் பொறுத்து வகையிடும்போது v-ஐ மாறிலியாகக் கொள்க. v-ஐப் பொறுத்து வகையிடும்போது u-ஐ மாறிலியாகக் கொள்க. வகையிட்ட பிறகு மட்டுமே u-க்கு அரையையும் v-க்கு 1-ஐயும் பிரதியிடுக.",
+    "checkEn": "Direct substitution gives «2u^2v+u^2-v^2», with slopes 3 and «-\\frac32» at the point.",
+    "checkTa": "பிரதியிட்டால் «2u^2v+u^2-v^2»; கொடுத்த புள்ளியில் சாய்வுகள் 3, «-\\frac32».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Group the terms containing y and substitute the three inputs.",
+        "ta": "y உள்ள உறுப்புகளைத் தொகுத்து மூன்று உள்ளீடுகளையும் பிரதியிடுக.",
+        "math": [
+          "W=y(x+z)+xz",
+          "W=2u^2v+u^2-v^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the chain or product rule.",
+        "ta": "சங்கிலி அல்லது பெருக்கல் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "W_u=4uv+2u",
+          "W_v=2u^2-2v"
+        ]
+      },
+      {
+        "m": 3,
+        "en": "The partial derivatives and their values at the given point are",
+        "ta": "பகுதி வகைக்கெழுக்களும் கொடுத்த புள்ளியில் அவற்றின் மதிப்புகளும்",
+        "math": [
+          "W_u=2u(1+2v)",
+          "W_v=2(u^2-v)",
+          "W_u(1/2,1)=3",
+          "W_v(1/2,1)=-\\dfrac32"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.7-q1-i": {
+    "diagram": null,
+    "planEn": "The constant term retains degree zero while the other terms have degree three. At the origin the nonzero value would force degree zero, but scaling a point where the cubic part is nonzero changes its value.",
+    "planTa": "மாறிலி உறுப்பின் படி பூச்சியம்; மற்ற உறுப்புகளின் படி மூன்று. ஆதியில் பூச்சியமற்ற மதிப்பு இருப்பதால் சமபடித்தானது எனில் படி பூச்சியமாக வேண்டும். ஆனால் முப்படி உறுப்பு பூச்சியமற்ற புள்ளியை அளவுமாற்றினால் மதிப்பு மாறுகிறது.",
+    "checkEn": "The nonzero constant forces degree zero at the origin, yet «f(1,0)=13» and «f(2,0)=55» contradict it.",
+    "checkTa": "ஆதியின் பூச்சியமற்ற மாறிலி படி பூச்சியம் எனக் காட்டுகிறது; ஆனால் «f(1,0)=13», «f(2,0)=55» முரண்படுகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Scale both coordinates by the same positive factor.",
+        "ta": "இரு ஆயத்தொலைவுகளையும் ஒரே நேர்மக் காரணியால் பெருக்குக.",
+        "math": [
+          "f(\\lambda x,\\lambda y)=\\lambda^3(x^2y+6x^3)+7"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The function is not homogeneous.",
+        "ta": "சார்பு சமபடித்தானதல்ல.",
+        "math": []
+      }
+    ]
+  },
+  "g12-ch8-ex8.7-q1-ii": {
+    "diagram": null,
+    "planEn": "The numerator scales by the fifth power and the denominator by the second power. Their quotient scales by the third power. The positive weighted sum of squares in the denominator excludes only the origin.",
+    "planTa": "தொகுதிக்கு ஐந்தாம் அடுக்கும் பகுதிக்கு இரண்டாம் அடுக்கும் பொதுக் காரணிகள். எனவே விகிதம் மூன்றாம் அடுக்கால் மாறுகிறது. பகுதியிலுள்ள நேர்ம எடையுள்ள வர்க்கக் கூடுதல் ஆதியில் மட்டுமே பூச்சியம்.",
+    "checkEn": "Doubling inputs scales numerator by 32 and denominator by 4, giving a factor of 8.",
+    "checkTa": "உள்ளீடுகளை இரட்டிப்பாக்கினால் தொகுதி 32, பகுதி 4 மடங்கு; ஈவு 8 மடங்கு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Count the total degree of each numerator term and each denominator term.",
+        "ta": "தொகுதி, பகுதியின் ஒவ்வோர் உறுப்பின் மொத்தப் படியையும் எண்ணுக.",
+        "math": [
+          "N(\\lambda x,\\lambda y)=\\lambda^5N(x,y)",
+          "D(\\lambda x,\\lambda y)=\\lambda^2D(x,y)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The function is homogeneous of degree three.",
+        "ta": "சார்பு மூன்றாம் படிச் சமபடித்தானது.",
+        "math": [
+          "h(\\lambda x,\\lambda y)=\\lambda^3h(x,y)"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.7-q1-iii": {
+    "diagram": null,
+    "planEn": "The denominator must satisfy «4x+7y\\ne0». For «\\lambda>0», the two factors cancel, giving degree zero. A negative dilation crosses between the two halves of the domain and reverses the sign; the degree-zero scaling rule is for positive dilations.",
+    "planTa": "பகுதி «4x+7y\\ne0» ஆக வேண்டும். «\\lambda>0» எனில் இரு காரணிகளும் நீங்கி படி பூச்சியம் கிடைக்கிறது. எதிர்மக் காரணி சார்பகத்தின் ஒரு பாதியிலிருந்து மற்றதற்கு மாற்றி மதிப்பின் குறியைத் திருப்பும். பூச்சியப் படி விதி நேர்ம அளவுமாற்றத்திற்குப் பொருந்தும்.",
+    "checkEn": "Positive doubling cancels between numerator and denominator. Negative dilation changes sign.",
+    "checkTa": "மிகை இரட்டிப்பு தொகுதி, பகுதியில் நீங்குகிறது. எதிர்ம அளவுமாற்றம் குறியை மாற்றுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "For positive scaling, the square root and the denominator each acquire one factor of the scale.",
+        "ta": "நேர்ம அளவுமாற்றத்தில் வர்க்கமூலத்திலும் பகுதியிலும் தலா ஓர் அளவுக் காரணி கிடைக்கிறது.",
+        "math": [
+          "\\sqrt{\\lambda^2(3x^2+5y^2+z^2)}",
+          "=|\\lambda|\\sqrt{3x^2+5y^2+z^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Degree zero for positive dilations.",
+        "ta": "நேர்ம அளவுமாற்றத்தில் படி பூச்சியம்.",
+        "math": [
+          "g(\\lambda x,\\lambda y,\\lambda z)=g(x,y,z)",
+          "(\\lambda>0)"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.7-q1-iv": {
+    "diagram": null,
+    "planEn": "At «(1,1,0)» the scaling law gives «\\lambda^2+\\sin1». As positive «\\lambda» tends to zero this has a finite nonzero limit, so a single power would have to be degree zero. The expression still varies with the factor.",
+    "planTa": "«(1,1,0)»-இல் அளவுமாற்றம் «\\lambda^2+\\sin1» தருகிறது. நேர்ம «\\lambda» பூச்சியத்தை அணுகும்போது முடிவுறு பூச்சியமற்ற எல்லை கிடைப்பதால் ஒரே அடுக்கு என்றால் அதன் படி பூச்சியமாக வேண்டும். ஆனால் காரணியை மாற்றும்போது கோவை மதிப்பு மாறுகிறது.",
+    "checkEn": "Along positive dilations of «(1,1,0)», the quadratic part varies but the nonzero sine part stays fixed.",
+    "checkTa": "«(1,1,0)»-இன் மிகை அளவுமாற்றத்தில் இருபடி உறுப்பு மாறும்; பூச்சியமற்ற சைன் உறுப்பு மாறாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The ratio inside sine has degree zero, while the product outside it has degree two.",
+        "ta": "சைனின் உள் விகிதத்தின் படி பூச்சியம்; வெளிப் பெருக்கலின் படி இரண்டு.",
+        "math": [
+          "A=\\dfrac{y^2-2z^2}{xy}",
+          "U(\\lambda x,\\lambda y,\\lambda z)=\\lambda^2xy+\\sin A"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The function is not homogeneous.",
+        "ta": "சார்பு சமபடித்தானதல்ல.",
+        "math": []
+      }
+    ]
+  },
+  "g12-ch8-ex8.7-q2": {
+    "diagram": null,
+    "planEn": "Scaling each variable multiplies every monomial by the cube of the scale. In the weighted derivative sum, each exponent contributes its count to the original term, so each term is reproduced three times.",
+    "planTa": "இரு மாறிகளையும் அளவுமாற்றும்போது ஒவ்வொரு தனியுறுப்பிலும் அளவுக் காரணியின் கனம் பொதுவாகிறது. எடையிட்ட வகைக்கெழுக் கூடுதலில் ஒவ்வோர் அடுக்கும் அதன் எண்ணிக்கையை மூல உறுப்புக்குத் தருவதால் ஒவ்வோர் உறுப்பும் மூன்று மடங்காகிறது.",
+    "checkEn": "Weight each partial by its variable. Each cubic monomial is reproduced three times, giving «3f».",
+    "checkTa": "ஒவ்வொரு பகுதி வகைக்கெழுவையும் அதன் மாறியால் பெருக்குக; முப்படி உறுப்புகள் மும்மடங்காகி «3f» தருகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Every term has total degree three. Differentiate separately in the two variables.",
+        "ta": "ஒவ்வோர் உறுப்பின் மொத்தப் படியும் மூன்று. இரு மாறிகளிலும் தனித்தனியாக வகையிடுக.",
+        "math": [
+          "f_x=3x^2-4xy+3y^2",
+          "f_y=-2x^2+6xy+3y^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Degree three. Euler’s identity is verified.",
+        "ta": "படி மூன்று. ஆய்லரின் சமன்பாடு சரிபார்க்கப்பட்டது.",
+        "math": [
+          "xf_x+yf_y=3f"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.7-q3": {
+    "diagram": null,
+    "planEn": "The logarithm requires a positive ratio. Differentiating in x uses both the product and chain rules. The correction from that derivative cancels the weighted y derivative.",
+    "planTa": "மடக்கைக்கு நேர்ம விகிதம் தேவை. x-ஐப் பொறுத்து வகையிடும்போது பெருக்கல் மற்றும் சங்கிலி விதிகள் இரண்டும் பயன்படும். அந்த வகைக்கெழுவில் கிடைக்கும் திருத்த உறுப்பு, y எடையிட்ட வகைக்கெழுவால் நீங்குகிறது.",
+    "checkEn": "At «(1,1)» the function is zero; the weighted partials negative one and one cancel.",
+    "checkTa": "«(1,1)»-இல் சார்பு பூச்சியம்; எடையிட்ட வகைக்கெழுக்கள் எதிர்ம ஒன்று, ஒன்று நீங்குகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The ratio is unchanged by scaling while the prefactor scales once.",
+        "ta": "அளவுமாற்றத்தில் விகிதம் மாறாது; வெளியிலுள்ள காரணி ஒருமுறை அளவுமாறும்.",
+        "math": [
+          "y/x>0",
+          "g(\\lambda x,\\lambda y)=\\lambda g(x,y)",
+          "g_x=\\ln(y/x)-1",
+          "g_y=\\dfrac xy"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Degree one. Euler’s identity is verified.",
+        "ta": "படி ஒன்று. ஆய்லரின் சமன்பாடு சரிபார்க்கப்பட்டது.",
+        "math": [
+          "xg_x+yg_y=x\\ln(y/x)=g"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.7-q4": {
+    "diagram": null,
+    "planEn": "For positive dilation, subtract the denominator degree from the numerator degree to get three halves. The quotient is differentiable wherever the denominator is positive, so Euler’s theorem applies.",
+    "planTa": "நேர்ம அளவுமாற்றத்தில் தொகுதியின் படியிலிருந்து பகுதியின் படியைக் கழித்தால் மூன்று அரைகள், அதாவது «\\frac{3}{2}», கிடைக்கும். பகுதி நேர்மமாக உள்ள இடங்களில் விகிதம் வகையிடத்தக்கது; எனவே ஆய்லரின் தேற்றம் பொருந்தும்.",
+    "checkEn": "Positive doubling multiplies numerator by four and denominator by «\\sqrt2». The quotient scales by «2^{3/2}».",
+    "checkTa": "மிகை இரட்டிப்பில் தொகுதி நான்கு, பகுதி «\\sqrt2» மடங்கு. ஈவு «2^{3/2}» மடங்கு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The numerator scales quadratically and the square-root denominator scales with exponent one half.",
+        "ta": "தொகுதி இரண்டாம் அடுக்காலும் வர்க்கமூலப் பகுதி அரை அடுக்காலும் அளவுமாறுகிறது.",
+        "math": [
+          "x+y>0",
+          "u(\\lambda x,\\lambda y)=\\lambda^{3/2}u(x,y)"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Euler’s identity gives",
+        "ta": "ஆய்லரின் சமன்பாட்டின்படி",
+        "math": [
+          "xu_x+yu_y=\\dfrac32u"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2024",
+      "question": "34",
+      "marks": 3
+    }
+  },
+  "g12-ch8-ex8.7-q5": {
+    "diagram": null,
+    "planEn": "The numerator is quadratic and the denominator linear. For the natural logarithm the derivative of each partial divides the corresponding partial of F by F. This common divisor cancels in the weighted sum.",
+    "planTa": "தொகுதி இருபடி; பகுதி நேரியல். இயல் மடக்கையை வகையிடும்போது F-இன் உரிய பகுதி வகைக்கெழுவை F-ஆல் வகுக்க வேண்டும். எடையிட்ட கூடுதலில் இந்தப் பொதுப் பகுதி நீங்குகிறது.",
+    "checkEn": "Positive scaling adds «\\ln\\lambda» to the log. Its scale derivative at one is one.",
+    "checkTa": "மிகை அளவுமாற்றத்தில் «\\ln\\lambda» சேரும். ஒன்றில் அளவுக்காரணியின் வகைக்கெழு ஒன்று.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Call the positive logarithm argument F. It has degree one.",
+        "ta": "மடக்கையின் நேர்ம உள்ளீட்டை F என்க. அதன் படி ஒன்று.",
+        "math": [
+          "F=\\dfrac{x^2+y^2}{x+y}",
+          "x+y>0",
+          "xF_x+yF_y=F"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The sum is one.",
+        "ta": "கூடுதல் 1.",
+        "math": [
+          "xv_x+yv_y=\\dfrac{xF_x+yF_y}{F}=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.7-q6": {
+    "diagram": null,
+    "planEn": "Use the natural logarithm only where the denominator is nonzero and the ratio is positive. The chain rule divides each partial of the homogeneous ratio by that ratio. Euler’s theorem supplies five times the ratio in the numerator.",
+    "planTa": "பகுதி பூச்சியமற்றதாகவும் விகிதம் நேர்மமாகவும் இருக்கும்போது இயல் மடக்கை வரையறுக்கப்படும். சங்கிலி விதியில் சமபடித்தான விகிதத்தின் ஒவ்வொரு பகுதி வகைக்கெழுவையும் அந்த விகிதத்தால் வகுக்கவும். ஆய்லரின் தேற்றத்தின்படி தொகுதி அந்த விகிதத்தின் ஐந்து மடங்கு.",
+    "checkEn": "Positive scaling adds «5\\ln\\lambda» to the log. Its scale derivative at one is five.",
+    "checkTa": "மிகை அளவுமாற்றத்தில் «5\\ln\\lambda» சேரும். ஒன்றில் அளவுக்காரணியின் வகைக்கெழு ஐந்து.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Each numerator term has degree seven. The denominator has degree two.",
+        "ta": "தொகுதியின் ஒவ்வோர் உறுப்பும் ஏழாம் படி. பகுதி இரண்டாம் படி.",
+        "math": [
+          "F=\\dfrac{N}{x^2+y^2}>0",
+          "F(\\lambda x,\\lambda y,\\lambda z)=\\lambda^5F(x,y,z)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The sum is five.",
+        "ta": "கூடுதல் 5.",
+        "math": [
+          "xw_x+yw_y+zw_z=\\dfrac{5F}F=5"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.8-q1": {
+    "diagram": null,
+    "planEn": "A square in the area formula makes the relative error about twice the relative radius error. Divide 0.02 by 10, double the result and convert it to a percentage.",
+    "planTa": "பரப்புச் சூத்திரத்தில் வர்க்கம் இருப்பதால் சார்பிழை ஆரத்தின் சார்பிழையின் ஏறத்தாழ இருமடங்கு. 0.02-ஐ 10-ஆல் வகுத்து, இரட்டிப்பாக்கிச் சதவீதமாக மாற்றுக.",
+    "checkEn": "The radius error is 0.2 percent. The square doubles the first-order relative error to 0.4 percent.",
+    "checkTa": "ஆரப் பிழை 0.2 சதவீதம். வர்க்கம் முதல் வரிசை சார்பிழையை இரட்டிப்பாக்கி 0.4 சதவீதம் தருகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the relative differential of circular area.",
+        "ta": "வட்டப் பரப்பின் சார்பு வகையீட்டைப் பயன்படுத்துக.",
+        "math": [
+          "A=\\pi r^2",
+          "\\dfrac{dA}{A}=2\\dfrac{dr}{r}",
+          "100\\left(2\\dfrac{0.02}{10}\\right)\\%=0.4\\%"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.8-q2": {
+    "diagram": null,
+    "planEn": "The relative error is the absolute change divided by the original quantity. Both relative errors are converted to percentages by multiplying by the same factor.",
+    "planTa": "தனிப்பிழையைத் தொடக்க மதிப்பால் வகுத்தால் சார்பிழை கிடைக்கும். இரு சார்பிழைகளையும் சதவீதமாக மாற்ற ஒரே காரணியால் பெருக்க வேண்டும்.",
+    "checkEn": "The fifth-root exponent is one fifth. Multiply relative error by that exponent.",
+    "checkTa": "ஐந்தாம் படி மூலத்தின் அடுக்கு ஐந்தில் ஒன்று; சார்பிழையை அந்த அடுக்கால் பெருக்குக.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the fifth-root power and divide by the original root.",
+        "ta": "ஐந்தாம் படி மூலத்தை வகையிட்டு மூலத்தின் தொடக்க மதிப்பால் வகுக்கவும்.",
+        "math": [
+          "y=x^{1/5}",
+          "\\dfrac{dy}{y}=\\dfrac15\\dfrac{dx}{x}",
+          "\\dfrac15"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2026",
+      "question": "12",
+      "marks": 1
+    }
+  },
+  "g12-ch8-ex8.8-q3": {
+    "diagram": null,
+    "planEn": "While differentiating in x, the square of y is constant. The outer exponential gives the original function back, and the inner square supplies twice x.",
+    "planTa": "x-ஐப் பொறுத்து வகையிடும்போது y-இன் வர்க்கம் மாறிலி. வெளி அடுக்குக்குறிச் சார்பு மூலச் சார்பையே தருகிறது; உள் வர்க்கம் x-இன் இருமடங்கைத் தருகிறது.",
+    "checkEn": "The inner x square supplies twice x; the y square stays constant.",
+    "checkTa": "உள் x வர்க்கம் x-இன் இருமடங்கு தருகிறது; y வர்க்கம் மாறிலி.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the exponential with the chain rule.",
+        "ta": "சங்கிலி விதியால் அடுக்குக்குறிச் சார்பை வகையிடுக.",
+        "math": [
+          "u_x=e^{x^2+y^2}\\cdot2x",
+          "u_x=2xu"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2025",
+      "question": "9",
+      "marks": 1
+    }
+  },
+  "g12-ch8-ex8.8-q4": {
+    "diagram": null,
+    "planEn": "Each numerator is the derivative of the inner expression with respect to its variable. The natural logarithm supplies the same positive denominator in both cases.",
+    "planTa": "உள் கோவையை உரிய மாறியைப் பொறுத்து வகையிட்டால் ஒவ்வொரு தொகுதியும் கிடைக்கும். இயல் மடக்கையால் இரண்டிலும் ஒரே நேர்மப் பகுதி கிடைக்கிறது.",
+    "checkEn": "The common denominator is the sum of the numerators, so the result is one.",
+    "checkTa": "பொதுப் பகுதி தொகுதிகளின் கூடுதலுக்குச் சமம்; முடிவு ஒன்று.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The chain rule gives one fraction for each partial derivative.",
+        "ta": "சங்கிலி விதியில் ஒவ்வொரு பகுதி வகைக்கெழுவிற்கும் ஒரு பின்னம் கிடைக்கும்.",
+        "math": [
+          "S=e^x+e^y",
+          "v_x=\\dfrac{e^x}{S}",
+          "v_y=\\dfrac{e^y}{S}",
+          "v_x+v_y=\\dfrac{S}{S}=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.8-q5": {
+    "diagram": null,
+    "planEn": "Because x is positive, any real fixed exponent defines a differentiable power. A logarithm factor would arise when differentiating in the exponent instead.",
+    "planTa": "x மிகையெண் என்பதால் எந்த நிலையான மெய்யெண் அடுக்கிற்கும் வகையிடத்தக்க சார்பு கிடைக்கும். அடுக்கைப் பொறுத்து வகையிட்டால் மடக்கைக் காரணி வரும்.",
+    "checkEn": "Setting «y=2» gives «2x», the ordinary square derivative.",
+    "checkTa": "«y=2» எனில் «2x» கிடைக்கும்; வர்க்கத்தின் சாதாரண வகைக்கெழு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Hold the exponent fixed and apply the power rule.",
+        "ta": "அடுக்கை மாறிலியாகக் கொண்டு அடுக்கு விதியைப் பயன்படுத்துக.",
+        "math": [
+          "w_x=yx^{y-1}",
+          "yx^{y-1}"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "June 2025",
+      "question": "12",
+      "marks": 1
+    }
+  },
+  "g12-ch8-ex8.8-q6": {
+    "diagram": null,
+    "planEn": "The leading x contributes one. The exponential contributes an extra factor y. Factoring out the common exponential gives the same expression as using the reverse order.",
+    "planTa": "முதல் x-ஐ வகையிட்டால் 1 கிடைக்கும். அடுக்குக்குறிச் சார்பின் வகைக்கெழு y என்ற கூடுதல் காரணியைத் தருகிறது. பொதுக் காரணியைப் பிரித்தால் வகையிடல் வரிசையை மாற்றினாலும் இதே கோவை கிடைக்கும்.",
+    "checkEn": "Reverse the order starting with «f_x=ye^{xy}»; the same product-rule terms appear.",
+    "checkTa": "வரிசையை மாற்றி «f_x=ye^{xy}» எனத் தொடங்குக; அதே பெருக்கல் விதி உறுப்புகள்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate in y, then use the product rule in x.",
+        "ta": "y-ஐப் பொறுத்து வகையிட்டு, பின்னர் x-ஐப் பொறுத்துப் பெருக்கல் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "f_y=xe^{xy}",
+          "(f_y)_x=e^{xy}+xye^{xy}",
+          "(1+xy)e^{xy}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.8-q7": {
+    "diagram": null,
+    "planEn": "This is a first-order estimate. If the reference side is 4 cm, increasing it to 4.1 adds 4.921 cubic centimetres, while decreasing it to 3.9 removes 4.681 cubic centimetres.",
+    "planTa": "இது முதற்படித் தோராயம். தொடக்கப் பக்க அளவு 4 செ.மீ. எனில் 4.1 ஆக அதிகரிக்கும்போது 4.921 கன செ.மீ. கூடும்; 3.9 ஆகக் குறையும்போது 4.681 கன செ.மீ. குறையும்.",
+    "checkEn": "The differential estimate is 4.8; the exact positive increase is 4.921 cubic centimetres.",
+    "checkTa": "வகையீட்டுத் தோராயம் 4.8; உண்மை மிகை அதிகரிப்பு 4.921 கன செ.மீ.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Multiply the slope of the volume at side four by the size of the length error.",
+        "ta": "பக்க அளவு 4-இல் கன அளவின் சாய்வைப் பக்கப் பிழையின் அளவால் பெருக்குக.",
+        "math": [
+          "V=a^3",
+          "|dV|=3(4)^2(0.1)=4.8"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.8-q8": {
+    "diagram": null,
+    "planEn": "Expanding the square at the new side gives one additional term «6(dx)^2». The listed answer keeps only the first-order term.",
+    "planTa": "புதிய பக்கத்தின் வர்க்கத்தை விரிவாக்கும்போது «6(dx)^2» என்ற கூடுதல் உறுப்பு கிடைக்கும். பட்டியலிலுள்ள விடையில் முதற்படி உறுப்பு மட்டுமே உள்ளது.",
+    "checkEn": "The exact finite change includes «6(dx)^2», not present in the offered differential.",
+    "checkTa": "உண்மை மாற்றத்தில் «6(dx)^2» உள்ளது; கொடுத்த வகையீட்டுத் தெரிவில் இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the differential of the surface-area function at the original side.",
+        "ta": "தொடக்கப் பக்க அளவில் வளைபரப்புச் சார்பின் வகையீட்டைப் பயன்படுத்துக.",
+        "math": [
+          "dS=12x_0\\,dx",
+          "\\Delta S=12x_0\\,dx+6(dx)^2"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.8-q9": {
+    "diagram": null,
+    "planEn": "The English question asks for an approximation. The Tamil question asks for the change. The printed choices use the differential, and the exact difference also includes the higher-order terms.",
+    "planTa": "ஆங்கில வினா தோராய மதிப்பைக் கேட்கிறது. தமிழ் வினா மாற்றத்தைக் கேட்கிறது. அச்சிட்ட விடைகள் வகையீட்டைப் பயன்படுத்துகின்றன. துல்லியமான மாற்றத்தில் உயர் அடுக்கு உறுப்புகளும் சேரும்.",
+    "checkEn": "Volume's relative differential triples the side change. The exact percentage increase is 3.0301.",
+    "checkTa": "கன அளவின் சார்பு வகையீடு பக்க மாற்றத்தின் மும்மடங்கு; உண்மை சதவீத அதிகரிப்பு 3.0301.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the relation to identify the option.",
+        "ta": "தொடர்பால் பொருந்தும் தெரிவைக் காண்க.",
+        "math": [
+          "dx=0.01x",
+          "dV=3x^2\\,dx",
+          "\\Delta V=(1.01x)^3-x^3",
+          "dV=0.03x^3",
+          "\\Delta V=0.030301x^3"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.8-q10": {
+    "diagram": null,
+    "planEn": "Cosine gives a negative sine. Multiplying that negative rate by the negative constant in the y partial gives the positive sine term.",
+    "planTa": "கொசைனின் வகைக்கெழு எதிர்மச் சைன். அந்த எதிர்ம வீதத்தை y-ஐப் பொறுத்த பகுதி வகைக்கெழுவின் எதிர்ம மாறிலியால் பெருக்கும்போது சைன் உறுப்பு நேர்மமாகிறது.",
+    "checkEn": "At zero the sine terms vanish and the derivative is 6. Differentiate the substituted expression to verify the signs.",
+    "checkTa": "பூச்சியத்தில் சைன் உறுப்புகள் நீங்கி வகைக்கெழு 6. பிரதியிட்ட கோவையை வகையிட்டுக் குறிகளைச் சரிபார்க்கவும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Take the partial derivatives and multiply by the two input rates.",
+        "ta": "பகுதி வகைக்கெழுக்களை அந்தந்த உள்ளீட்டு வீதங்களால் பெருக்குக.",
+        "math": [
+          "g_x=6x",
+          "g_y=-5+4y",
+          "\\dfrac{dg}{dt}=g_x e^t-g_y\\sin t",
+          "\\begin{aligned}\\frac{dg}{dt}={}&6e^{2t}+5\\sin t\\\\&-4\\cos t\\sin t\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.8-q11": {
+    "diagram": null,
+    "planEn": "Both the numerator and the denominator have derivative one. The two x terms in the derivative numerator therefore cancel, leaving one. The original domain excludes minus one.",
+    "planTa": "தொகுதி, பகுதி இரண்டின் வகைக்கெழுவும் 1. எனவே வகைக்கெழுவின் தொகுதியிலுள்ள இரு x உறுப்புகளும் நீங்கி 1 எஞ்சுகிறது. மூலச் சார்பகத்தில் «-1» இல்லை.",
+    "checkEn": "Rewrite «f=1-\\frac1{x+1}». The derivative is positive on its domain.",
+    "checkTa": "«f=1-\\frac1{x+1}» என எழுதுக. அதன் சார்பகத்தில் வகைக்கெழு மிகை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the quotient rule and multiply by the input differential.",
+        "ta": "வகுத்தல் விதியைப் பயன்படுத்தி உள்ளீட்டு வகையீட்டால் பெருக்குக.",
+        "math": [
+          "f^{\\prime}(x)=\\dfrac{(x+1)-x}{(x+1)^2}",
+          "df=\\dfrac{dx}{(x+1)^2}"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "July 2026",
+      "question": "8",
+      "marks": 1
+    }
+  },
+  "g12-ch8-ex8.8-q12": {
+    "diagram": null,
+    "planEn": "The y term and constant vanish in the x partial. The product term contributes three times the fixed value of y at the point.",
+    "planTa": "x-ஐப் பொறுத்த பகுதி வகைக்கெழுவில் y உறுப்பும் மாறிலியும் நீங்கும். பெருக்கல் உறுப்பு அப்புள்ளியில் நிலையான y மதிப்பின் மூன்று மடங்கைத் தருகிறது.",
+    "checkEn": "Holding y at negative five gives a square minus fifteen times x. At four the derivative is negative seven.",
+    "checkTa": "y எதிர்ம ஐந்து எனக் கொண்டால் வர்க்கத்திலிருந்து x-இன் பதினைந்து மடங்கைக் கழிக்க வேண்டும். நான்கில் வகைக்கெழு எதிர்ம ஏழு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate with y fixed, then substitute the given point.",
+        "ta": "y-ஐ மாறிலியாகக் கொண்டு வகையிட்டு, கொடுத்த புள்ளியைப் பிரதியிடுக.",
+        "math": [
+          "u_x=2x+3y",
+          "u_x(4,-5)=8-15=-7"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.8-q13": {
+    "diagram": null,
+    "planEn": "The tangent line starts at height zero. Multiply the signed horizontal displacement from the centre by the slope minus one.",
+    "planTa": "தொடுகோட்டின் தொடக்க உயரம் பூச்சியம். மையத்திலிருந்து கிடைமட்டக் குறியுடனான மாற்றத்தை «-1» என்ற சாய்வால் பெருக்குக.",
+    "checkEn": "At «x=\\frac\\pi2», the line is zero and slope negative one, matching cosine.",
+    "checkTa": "«x=\\frac\\pi2»-இல் கோடு பூச்சியம், சாய்வு எதிர்ம ஒன்று; கொசைனுடன் பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The cosine value is zero and the derivative is minus one at the stated point.",
+        "ta": "தொடர்பால் பொருந்தும் தெரிவைக் காண்க.",
+        "math": [
+          "g(\\pi/2)=0",
+          "g^{\\prime}(\\pi/2)=-1",
+          "L(x)=-\\left(x-\\dfrac\\pi2\\right)=\\dfrac\\pi2-x"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.8-q14": {
+    "diagram": null,
+    "planEn": "Expansion introduces an «h^2» term proportional to «(y-z)+(z-x)+(x-y)», which vanishes. The coefficient of «h» is twice «x(y-z)+y(z-x)+z(x-y)», which also vanishes. The derivative in the common-increment direction is the sum of the three partials.",
+    "planTa": "விரிவாக்கத்தில் «h^2»-இன் கெழு «(y-z)+(z-x)+(x-y)» என்பதால் பூச்சியம். «h»-இன் கெழு «x(y-z)+y(z-x)+z(x-y)» என்பதன் இருமடங்கு; அதுவும் பூச்சியம். பொது அதிகரிப்புத் திசையின் வகைக்கெழு மூன்று பகுதி வகைக்கெழுக்களின் கூடுதல்.",
+    "checkEn": "Adding the same increment to all coordinates leaves the function unchanged; their partial sum is zero.",
+    "checkTa": "எல்லா ஆயங்களுக்கும் ஒரே அதிகரிப்பைக் கூட்டினால் சார்பு மாறாது; பகுதி வகைக்கெழுக்களின் கூடுதல் பூச்சியம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Add the same increment to all three variables. Each difference stays unchanged.",
+        "ta": "மூன்று மாறிகளுக்கும் ஒரே அதிகரிப்பைக் கூட்டுக. ஒவ்வொரு வித்தியாசமும் மாறாது.",
+        "math": [
+          "(y+h)-(z+h)=y-z",
+          "w_x+w_y+w_z=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch8-ex8.8-q15": {
+    "diagram": null,
+    "planEn": "Both partial derivatives contain y. Subtracting the z partial from the x partial cancels this common term.",
+    "planTa": "இரு பகுதி வகைக்கெழுக்களிலும் y உள்ளது. x-ஐப் பொறுத்த வகைக்கெழுவிலிருந்து z-ஐப் பொறுத்ததை கழித்தால் பொதுவான y நீங்கும்.",
+    "checkEn": "The common y term cancels; subtract in the stated order to leave z minus x.",
+    "checkTa": "பொதுவான y உறுப்பு நீங்கும்; கேட்ட வரிசையில் கழித்தால் z-இலிருந்து x கழித்தது எஞ்சும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate separately in x and in z.",
+        "ta": "x, z ஆகியவற்றைப் பொறுத்துத் தனித்தனியாக வகையிடுக.",
+        "math": [
+          "f_x=y+z",
+          "f_z=x+y",
+          "f_x-f_z=z-x"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "July 2024",
+      "question": "16",
+      "marks": 1
+    }
   }
 };

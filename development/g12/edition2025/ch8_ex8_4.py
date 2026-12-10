@@ -46,7 +46,7 @@ def records():
           b('The first partial derivatives and the common mixed derivative are',
             'முதல் பகுதி வகைக்கெழுக்களும் பொதுவான கலப்புப் பகுதி வகைக்கெழுவும்',
             r'f_x=\dfrac3D-\dfrac{3x\cos x}{D^2}',r'f_y=-\dfrac{3x}{D^2}',
-            r'f_{xy}=f_{yx}=-\dfrac3{D^2}+\dfrac{6x\cos x}{D^3}')),
+            r'\begin{aligned}f_{xy}=f_{yx}&=-\dfrac3{D^2}\\&+\dfrac{6x\cos x}{D^3}\end{aligned}')),
         q('2-ii', [b(r'Apply the derivative of inverse tangent with inner expression «x/y» on «y\ne0».',
                      r'«y\ne0» என்ற சார்பகத்தில் «x/y» என்ற உள் கோவைக்கு நேர்மாறு டேன்ஜென்ட்டின் வகைக்கெழுவைப் பயன்படுத்துக.',
                      r'S=x^2+y^2',r'f_x=\dfrac yS,\quad f_y=-\dfrac xS')],

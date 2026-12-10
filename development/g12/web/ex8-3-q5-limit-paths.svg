@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" width="360" height="280" role="img" aria-label="Line and parabolic approaches to the origin">
+<rect width="360" height="280" rx="8" fill="#fff"/>
+<defs><clipPath id="p"><rect x="50" y="24" width="260" height="234"/></clipPath></defs>
+<line x1="75" y1="24" x2="75" y2="258" stroke="#E2E9E4" stroke-width="1.6" />
+<line x1="50" y1="255" x2="310" y2="255" stroke="#E2E9E4" stroke-width="1.6" />
+<line x1="127.5" y1="24" x2="127.5" y2="258" stroke="#E2E9E4" stroke-width="1.6" />
+<line x1="50" y1="202.5" x2="310" y2="202.5" stroke="#E2E9E4" stroke-width="1.6" />
+<line x1="232.5" y1="24" x2="232.5" y2="258" stroke="#E2E9E4" stroke-width="1.6" />
+<line x1="50" y1="97.5" x2="310" y2="97.5" stroke="#E2E9E4" stroke-width="1.6" />
+<line x1="285" y1="24" x2="285" y2="258" stroke="#E2E9E4" stroke-width="1.6" />
+<line x1="50" y1="45" x2="310" y2="45" stroke="#E2E9E4" stroke-width="1.6" />
+<line x1="48" y1="150" x2="320" y2="150" stroke="#3D4546" stroke-width="1.6" />
+<line x1="180" y1="260" x2="180" y2="18" stroke="#3D4546" stroke-width="1.6" />
+<text x="330" y="154" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="14" fill="#3D4546">x</text>
+<text x="193" y="20" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="14" fill="#3D4546">y</text>
+<g clip-path="url(#p)"><line x1="54" y1="276" x2="306" y2="24" stroke="#936324" stroke-width="1.6" stroke-dasharray="6 4"/>
+<path d="M 64.50 22.95 L 66.42 27.15 L 68.35 31.28 L 70.27 35.34 L 72.20 39.33 L 74.12 43.24 L 76.05 47.09 L 77.97 50.87 L 79.90 54.57 L 81.82 58.21 L 83.75 61.77 L 85.67 65.26 L 87.60 68.69 L 89.52 72.04 L 91.45 75.32 L 93.38 78.53 L 95.30 81.68 L 97.22 84.75 L 99.15 87.75 L 101.08 90.67 L 103.00 93.53 L 104.92 96.32 L 106.85 99.04 L 108.77 101.69 L 110.70 104.26 L 112.63 106.77 L 114.55 109.20 L 116.47 111.57 L 118.40 113.86 L 120.32 116.08 L 122.25 118.24 L 124.17 120.32 L 126.10 122.33 L 128.03 124.27 L 129.95 126.14 L 131.88 127.94 L 133.80 129.67 L 135.72 131.33 L 137.65 132.92 L 139.57 134.44 L 141.50 135.88 L 143.43 137.26 L 145.35 138.57 L 147.28 139.80 L 149.20 140.97 L 151.13 142.06 L 153.05 143.08 L 154.97 144.04 L 156.90 144.92 L 158.82 145.73 L 160.75 146.47 L 162.68 147.14 L 164.60 147.74 L 166.53 148.27 L 168.45 148.73 L 170.38 149.12 L 172.30 149.44 L 174.22 149.68 L 176.15 149.86 L 178.07 149.96 L 180.00 150.00 L 181.93 149.96 L 183.85 149.86 L 185.78 149.68 L 187.70 149.44 L 189.63 149.12 L 191.55 148.73 L 193.47 148.27 L 195.40 147.74 L 197.32 147.14 L 199.25 146.47 L 201.18 145.73 L 203.10 144.92 L 205.03 144.04 L 206.95 143.08 L 208.88 142.06 L 210.80 140.97 L 212.72 139.80 L 214.65 138.57 L 216.57 137.26 L 218.50 135.88 L 220.43 134.44 L 222.35 132.92 L 224.28 131.33 L 226.20 129.67 L 228.13 127.94 L 230.05 126.14 L 231.97 124.27 L 233.90 122.33 L 235.83 120.32 L 237.75 118.24 L 239.68 116.08 L 241.60 113.86 L 243.53 111.57 L 245.45 109.20 L 247.38 106.77 L 249.30 104.26 L 251.22 101.69 L 253.15 99.04 L 255.07 96.32 L 257.00 93.53 L 258.93 90.67 L 260.85 87.75 L 262.77 84.75 L 264.70 81.68 L 266.63 78.53 L 268.55 75.32 L 270.48 72.04 L 272.40 68.69 L 274.33 65.26 L 276.25 61.77 L 278.18 58.21 L 280.10 54.57 L 282.02 50.87 L 283.95 47.09 L 285.88 43.24 L 287.80 39.33 L 289.73 35.34 L 291.65 31.28 L 293.57 27.15 L 295.50 22.95" stroke="#166353" fill="none" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="54" y1="150" x2="306" y2="150" stroke="#792D40" stroke-dasharray="4 4" stroke-width="2.4"/>
+</g>
+<circle cx="180" cy="150" r="4" fill="#3D4546"/>
+<text x="167" y="168" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="13" fill="#3D4546">O</text>
+<text x="94" y="54" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="16" fill="#166353">y = x²</text>
+<text x="254" y="55" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="15" fill="#936324">y = x</text>
+<text x="266" y="169" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="15" fill="#792D40">y = 0</text>
+<text x="86" y="273" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="13" fill="#166353">x² path: ½</text>
+<text x="260" y="273" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="600" font-size="13" fill="#792D40">Lines: 0</text>
+</svg>

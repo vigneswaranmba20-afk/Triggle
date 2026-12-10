@@ -75,7 +75,7 @@ def records():
                     r'\dfrac{dg}{dt}=g_x e^t-g_y\sin t'),
                b('Cosine gives a negative sine. Multiplying that negative rate by the negative constant in the y partial gives the positive sine term.',
                  'கொசைனின் வகைக்கெழு எதிர்மச் சைன். அந்த எதிர்ம வீதத்தை y-ஐப் பொறுத்த பகுதி வகைக்கெழுவின் எதிர்ம மாறிலியால் பெருக்கும்போது சைன் உறுப்பு நேர்மமாகிறது.'),
-               b('Choice 1.', 'விடை 1.',r'\dfrac{dg}{dt}=6e^{2t}+5\sin t-4\cos t\sin t'),1),
+               b('Choice 1.', 'விடை 1.',r'\begin{aligned}\dfrac{dg}{dt}={}&6e^{2t}+5\sin t\\&-4\cos t\sin t\end{aligned}'),1),
         choice(11,b('Apply the quotient rule and multiply by the input differential.',
                     'வகுத்தல் விதியைப் பயன்படுத்தி உள்ளீட்டு வகையீட்டால் பெருக்குக.',
                     r'f^{\prime}(x)=\dfrac{(x+1)-x}{(x+1)^2}'),
