@@ -3046,4 +3046,79 @@
       ]
     }
   });
+  Object.assign(window.TriggleG10SocratesChapter3, {
+  'c10-3-ex3-17-q1-i': {
+    understand: { en: "An element is one entry in a row and column. Radical expressions and zero each occupy one position.", ta: "உறுப்பு என்பது ஒரு நிரை, நிரலில் உள்ள ஒரு பதிவு. மூலக்குறிக் கோவையும் பூச்சியமும் தலா ஓர் இடத்தைப் பிடிக்கும்." },
+    plan: { en: "Count the entries in one row and the number of equal-length rows. Multiply to find the total.", ta: "ஒரு நிரையிலுள்ள உறுப்புகளையும் சம நீளமுள்ள நிரைகளின் எண்ணிக்கையையும் எண்ணிப் பெருக்குக." },
+    verify: { en: "Counting by columns gives four columns with four entries each, also 16.", ta: "நிரல் வாரியாக எண்ணினாலும் நான்கு நிரல்களில் தலா நான்கு உறுப்புகள். மொத்தம் 16." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Count the rows and columns.", "ta": "நிரைகளையும் நிரல்களையும் எண்ணுக."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-3-ex3-17-q1-ii': {
+    understand: { en: "Matrix order records the shape as rows × columns. The actual entry values do not affect the order.", ta: "அணி வரிசை வடிவத்தை நிரைகள் × நிரல்கள் எனப் பதிவு செய்கிறது. உறுப்புகளின் மதிப்புகள் வரிசையை மாற்றாது." },
+    plan: { en: "Read across to find the column count and down to find the row count. Write rows first.", ta: "நிரல் எண்ணிக்கைக்குக் குறுக்காகவும் நிரை எண்ணிக்கைக்குக் கீழ்நோக்கியும் எண்ணுக. நிரை எண்ணிக்கையை முதலில் எழுதுக." },
+    verify: { en: "The bottom-right entry lies in row four and column four. This confirms the 4 × 4 square order.", ta: "கீழ் வலது உறுப்பு நான்காம் நிரையிலும் நான்காம் நிரலிலும் உள்ளது. இது 4 × 4 சதுர வரிசையை உறுதிசெய்கிறது." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Identify the two dimensions of A.", "ta": "A-வின் இரு பரிமாணங்களைக் குறிக்கவும்."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-3-ex3-17-q1-iii': {
+    understand: { en: "In aᵢⱼ the first index gives the row and the second gives the column. Use the indices in their printed order.", ta: "aᵢⱼ-இல் முதல் சுட்டு நிரையையும் இரண்டாம் சுட்டு நிரலையும் குறிக்கிறது. கொடுத்த வரிசையில் சுட்டுகளைப் பயன்படுத்துக." },
+    plan: { en: "Locate each requested row, then move along that row to the requested column.", ta: "கேட்கப்பட்ட ஒவ்வொரு நிரையையும் கண்டு, அந்த நிரையில் கேட்கப்பட்ட நிரலுக்குச் செல்லுக." },
+    verify: { en: "The fourth row is 6, 8, −11, 1, so a₄₃ and a₄₄ are −11 and 1. The fourth column gives a₂₄ = 5 and a₃₄ = 0.", ta: "நான்காம் நிரை 6, 8, −11, 1. எனவே a₄₃, a₄₄ மதிப்புகள் −11, 1. நான்காம் நிரலில் a₂₄ = 5, a₃₄ = 0." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Read each entry using row index before column index.", "ta": "நிரல் சுட்டுக்கு முன் நிரை சுட்டைப் படித்து உறுப்புகளைக் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-17-q2': {
+    understand: { en: "Possible orders are positive ordered factor pairs of the element count. For unequal factors, reversing them gives a distinct order.", ta: "சாத்திய வரிசைகள் உறுப்பு எண்ணிக்கையின் நேர்ம வரிசைக் காரணிச் சோடிகள். காரணிகள் சமமல்லாதபோது அவற்றை மாற்றினால் வேறு வரிசை கிடைக்கும்." },
+    plan: { en: "List divisors up to the square root of each count and pair them with their quotients. Include both orientations.", ta: "ஒவ்வொரு எண்ணின் வர்க்கமூலம் வரையிலான வகுத்திகளைப் பட்டியலிட்டு அவற்றின் ஈவுகளுடன் இணைக்கவும். இரு வரிசைகளையும் சேர்க்கவும்." },
+    verify: { en: "The smaller candidates for 18 are 1, 2, 3 and 4, and only 4 fails to divide. For 6, the smaller divisors are 1 and 2. This gives exactly six and four ordered possibilities.", ta: "18-க்கு சிறிய காரணிப் பரிசோதனைகள் 1, 2, 3, 4. 4 மட்டும் வகுக்காது. 6-க்கு சிறிய காரணிகள் 1, 2. எனவே முறையே ஆறு, நான்கு வரிசைகள் உள்ளன." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Relate the two dimensions to the total element count.", "ta": "இரு பரிமாணங்களையும் மொத்த உறுப்பு எண்ணிக்கையுடன் தொடர்புபடுத்துக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-17-q3-i': {
+    understand: { en: "Use each pair of row and column indices from one to three. Take the absolute value after subtracting twice the column index.", ta: "ஒன்று முதல் மூன்று வரையிலான நிரை, நிரல் சுட்டுச் சோடிகளைப் பயன்படுத்துக. நிரல் சுட்டின் இருமடங்கைக் கழித்த பின்னர் தனிமதிப்பை எடுக்கவும்." },
+    plan: { en: "Hold i fixed for a row and calculate the three entries as j increases. Repeat for all three rows.", ta: "ஒரு நிரைக்கு i-ஐ நிலையாக வைத்து j அதிகரிக்கும்போது மூன்று உறுப்புகளையும் கணக்கிடுக. மூன்று நிரைகளுக்கும் மீண்டும் செய்க." },
+    verify: { en: "At i = 2 and j = 1 the difference is zero. The other entries in that row are the absolute values of 2 − 4 and 2 − 6, giving 2 and 4.", ta: "i = 2, j = 1 எனில் வேறுபாடு பூச்சியம். அந்த நிரையின் மற்ற இரு உறுப்புகள் 2 − 4, 2 − 6 ஆகியவற்றின் தனிமதிப்புகள். அவை 2, 4." },
+    historicalMarks: 2,
+    stages: [stage([0], 1, "Substitute the first row and column indices", "முதல் நிரை, நிரல் சுட்டுகளைப் பிரதியிடுக"), stage([1], 1, "Complete the matrix", "அணியை நிறைவு செய்யவும்")]
+  },
+  'c10-3-ex3-17-q3-ii': {
+    understand: { en: "The sum of the indices is cubed before division by three. Equal index sums yield equal entries.", ta: "நிரை, நிரல் சுட்டுகளின் கூடுதல் மூன்றால் வகுப்பதற்கு முன் கனப்படுத்தப்படுகிறது. சமச் சுட்டுக் கூடுதல்கள் சம உறுப்புகளைத் தரும்." },
+    plan: { en: "Find each sum i + j and evaluate its cube divided by 3. Keep the noninteger entries as exact fractions.", ta: "ஒவ்வொரு i + j கூடுதலையும் கண்டு அதன் கனத்தை 3-ஆல் வகுக்கவும். முழு எண்ணல்லாத மதிப்புகளைத் துல்லியப் பின்னங்களாக வைக்கவும்." },
+    verify: { en: "All entries with index sum four equal 64/3, and the bottom-right value is 6 cubed divided by 3, or 72.", ta: "சுட்டுக் கூடுதல் நான்காக உள்ள உறுப்புகள் 64/3. கீழ் வலது உறுப்பு 6-இன் கனத்தை 3-ஆல் வகுத்த 72." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Evaluate the rule for the first entries.", "ta": "முதல் உறுப்புகளுக்கு விதியைப் பயன்படுத்துக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-17-q4': {
+    understand: { en: "Transposition switches row and column positions. The matrix stays square but off-diagonal entries can move.", ta: "நிரைநிரல் மாற்றம் நிரை, நிரல் இடங்களைப் பரிமாறும். அணி சதுரமாகவே இருக்கும். பிற உறுப்புகளின் இடங்கள் மாறலாம்." },
+    plan: { en: "Write each original row as a column in the transpose.", ta: "ஒவ்வொரு தொடக்க நிரையையும் மாற்றிய அணியின் ஒரு நிரலாக எழுதுக." },
+    verify: { en: "The centre entry −7 stays fixed, while the original first-row second-column value 4 appears in the second row, first column.", ta: "மைய உறுப்பு −7 மாறாது. தொடக்க முதல் நிரை, இரண்டாம் நிரலிலுள்ள 4, இரண்டாம் நிரை, முதல் நிரலுக்கு மாறும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Turn the first row into the first column.", "ta": "முதல் நிரையை முதல் நிரலாக மாற்றுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-17-q5': {
+    understand: { en: "First negate every entry of the rectangular matrix. Then the transpose exchanges its 3 × 2 order for 2 × 3.", ta: "முதலில் செவ்வக அணியின் எல்லா உறுப்புகளின் குறியையும் மாற்றுக. பின்னர் நிரைநிரல் மாற்றத்தில் 3 × 2 வரிசை 2 × 3 ஆகிறது." },
+    plan: { en: "Form −A and write the two resulting columns as the two rows.", ta: "−A-ஐ உருவாக்கி அதன் இரு நிரல்களையும் இரு நிரைகளாக எழுதுக." },
+    verify: { en: "The original entry −√5 at row two, column one becomes +√5 at row one, column two. Negating and transposing this test entry gives the displayed result.", ta: "தொடக்கத்தின் இரண்டாம் நிரை, முதல் நிரலிலுள்ள −√5, முதல் நிரை, இரண்டாம் நிரலுக்கு +√5 என மாறும். குறி மாற்றமும் இடமாற்றமும் காட்டிய முடிவுடன் பொருந்தும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Reverse all signs before changing the order.", "ta": "வரிசையை மாற்றுவதற்கு முன் எல்லாக் குறிகளையும் மாற்றுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-17-q6': {
+    understand: { en: "A second transpose reverses the first position swap. Entry values stay the same throughout.", ta: "இரண்டாம் நிரைநிரல் மாற்றம் முதல் இடமாற்றத்தைத் தலைகீழாக்குகிறது. உறுப்புகளின் மதிப்புகள் இரு செயல்களிலும் மாறாது." },
+    plan: { en: "Transpose A by swapping rows and columns. Apply the swap again and compare to A.", ta: "நிரைகள், நிரல்களைப் பரிமாறி A-ஐ மாற்றுக. மீண்டும் பரிமாறி A-உடன் ஒப்பிடுக." },
+    verify: { en: "The value −√17 goes from position (2,1) to (1,2), then returns to (2,1). The same index swap reversal applies to every entry.", ta: "−√17 என்ற மதிப்பு (2,1)-இலிருந்து (1,2)-க்கு மாறிப் பின்னர் (2,1)-க்குத் திரும்புகிறது. ஒவ்வொரு உறுப்புக்கும் இதே இடமாற்றத் திருப்பம் பொருந்தும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find the first transpose before applying the second.", "ta": "இரண்டாம் மாற்றத்திற்கு முன் முதல் நிரைநிரல் மாற்றத்தைக் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-17-q7-i': {
+    understand: { en: "The two 2 × 2 matrices are equal only when each pair of corresponding entries agrees.", ta: "இரு 2 × 2 அணிகளின் ஒவ்வொரு பொருந்தும் உறுப்புச் சோடியும் சமமானால் மட்டுமே அணிகள் சமம்." },
+    plan: { en: "Read x, y and z from their matching positions. The bottom-right entry already agrees.", ta: "x, y, z ஆகியவற்றைப் பொருந்தும் இடங்களிலிருந்து வாசிக்கவும். கீழ் வலது உறுப்பு ஏற்கெனவே சமம்." },
+    verify: { en: "Replacing x by 3, y by 12 and z by 3 gives the same two rows, (12,3) and (3,5), on both sides.", ta: "x-க்கு 3, y-க்கு 12, z-க்கு 3 எனப் பிரதியிட்டால் இருபக்கமும் (12,3), (3,5) என்ற இரு நிரைகள் கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Match entries in the same matrix positions.", "ta": "அணியில் ஒரே இடங்களிலுள்ள உறுப்புகளைப் பொருத்துக."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-3-ex3-17-q7-ii': {
+    understand: { en: "The entries specify a sum and product for x and y, while a separate entry fixes z.", ta: "உறுப்புகள் x, y-க்கு ஒரு கூடுதலையும் ஒரு பெருக்கலையும் தருகின்றன. வேறு உறுப்பு z-ஐ நிர்ணயிக்கிறது." },
+    plan: { en: "Find z directly. Substitute y from the sum into the product and solve the quadratic for both possibilities.", ta: "z-ஐ நேரடியாகக் காண்க. கூடுதலிலிருந்து y-ஐப் பெருக்கலில் பிரதியிட்டு இரு சாத்தியங்களுக்கும் இருபடிச் சமன்பாட்டைத் தீர்க்கவும்." },
+    verify: { en: "Both ordered pairs (2,4) and (4,2) have sum 6 and product 8. In both cases z = 0 gives the remaining required entry 5.", ta: "(2,4), (4,2) என்ற இரு வரிசை இணைகளுக்கும் கூடுதல் 6, பெருக்கல் 8. இரண்டிலும் z = 0 எனில் மீதித் தேவை உறுப்பு 5 கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Translate the matrix entries into a sum, product, and z equation.", "ta": "அணி உறுப்புகளைக் கூடுதல், பெருக்கல், z சமன்பாடு என மாற்றுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-17-q7-iii': {
+    understand: { en: "A single-column equality is three scalar equations. The first two share the combination x + z.", ta: "ஒற்றை நிரல் அணிச் சமம் மூன்று தனிச் சமன்பாடுகள். முதல் இரண்டிற்கும் x + z பொது." },
+    plan: { en: "Subtract the second equation from the first for y. Then solve for z using the third and for x using the second.", ta: "y-க்காக முதலில் இருந்து இரண்டாம் சமன்பாட்டைக் கழிக்கவும். பின்னர் மூன்றாவதால் z, இரண்டாவதால் x-ஐக் காண்க." },
+    verify: { en: "The triple (2,4,3) gives column entries 2 + 4 + 3 = 9, 2 + 3 = 5 and 4 + 3 = 7.", ta: "(2,4,3) என்ற மும்மை 2 + 4 + 3 = 9, 2 + 3 = 5, 4 + 3 = 7 நிரல் உறுப்புகளைத் தருகிறது." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Write the three entry equations.", "ta": "மூன்று உறுப்புச் சமன்பாடுகளையும் எழுதுக."}}, {"indexes": [1], "marks": 2}]
+  }
+  });
 })();

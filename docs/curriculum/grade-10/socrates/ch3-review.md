@@ -251,3 +251,7 @@ Checks cover common-denominator domains, symmetric-sum expansions, exact values 
 All 12 routes were checked on English printed p. 129 (PDF p. 135) and Tamil printed p. 131 (PDF p. 137), including the three printed tables. The appendix values were checked on English PDF p. 345 and Tamil PDF p. 359. All six existing graph assets are retained and load from local files. Each answer was checked against the source table, direct ratio, or inverse product for its graph. Q5(ii) requires extending the inverse-variation curve to the requested 12 participants beyond the final table entry.
 
 The existing ECHO links for Q1–Q5 label their two parts separately but record eight marks for the enclosing exam question. Each route retains its ECHO link and uses suggested stage marks.
+
+## Exercise 3.17
+
+English PDF p. 150 (printed p. 144) and Tamil PDF pp. 152–153 (printed pp. 146–147) were compared, including every entry of the printed arrays. Independent checks use positive factor enumeration, direct evaluation of all indexed entries, coordinate swapping for transposes, and substituted equality solutions. Q3(i) uses two verified ECHO marks. Both ordered solutions of Q7(ii) are retained.
