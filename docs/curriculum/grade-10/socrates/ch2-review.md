@@ -186,3 +186,19 @@ Both 2025 PDF editions were visually checked against the four existing bilingual
 | 2.51 | 81 / 81 | Summed repeated-digit integers directly for n = 1 through 20 and checked the symbolic formula by subtracting the sum for n − 1. | March 2023 Q31, 5 marks |
 
 The four overlays passed the staged curriculum loader, bilingual stage checks, 18 strict KaTeX renders, and exact ECHO checks. Example 2.51's two variant ECHO matches remain variants.
+### Worked Examples 2.11–2.18
+
+The eight source prompts and their printed working were checked in both 2025 PDF editions. The listed spans include solutions on following pages. All stage credits in this batch are suggested practice marks.
+
+| Example | English / Tamil PDF pages | Independent check |
+| --- | --- | --- |
+| 2.11 | 55 / 55–56 | Dividing 70,004 and 778 by 7 gives remainders 4 and 1 respectively. |
+| 2.12 | 55 / 56 | For positive moduli, the congruence requires a divisor of 12, giving 1, 2, 3, 4, 6 and 12. Both books treat 3 as the actual remainder, which further requires d > 3 and gives 4, 6 and 12. The lesson shows both readings. |
+| 2.13 | 55 / 56 | Testing positive integers in increasing order gives first solutions 2 and 4. The underlying divisibility checks are 68 ÷ 4 and 90 ÷ 5. |
+| 2.14 | 56 / 56–57 | Multiplying by 7 modulo 11 gives the full solution class x = 7 + 11t for integer t. The printed solutions in both editions begin with the positive members. The lesson derives the class, including negative members. |
+| 2.15 | 56 / 57 | 10,000 = 19 × 526 + 6. Both books give the least nonnegative representative 6. The lesson also states the full congruence x ≡ 6 modulo 19. |
+| 2.16 | 56 / 57 | Checking each residue from 0 to 14 gives no solution. The divisibility proof shows that a solution would require 3 to divide 1. |
+| 2.17 | 56–57 / 57 | Wednesday 22:30 plus 32 hours is Friday 06:30 by calendar arithmetic. The lesson uses integral minutes to preserve the 30-minute component of the printed clock notation. |
+| 2.18 | 57 / 57–58 | Subtracting 75 days from a Monday reaches Wednesday. The weekday residue is 3 when Sunday is coded 0. |
+
+All eight staged routes passed the curriculum loader, bilingual stage and canonical ordering checks, exact ECHO checks, and 49 strict KaTeX renders.

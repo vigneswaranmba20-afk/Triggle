@@ -637,5 +637,83 @@ window.TriggleG10SocratesChapter6 = {
     plan: { en: "Apply the tangent of the 30° angle to the 12 km run, then simplify and round the vertical rise.", ta: "12 கி.மீ கிடைத்தளத் தொலைவுக்கு 30° டேஞ்சன்டைப் பயன்படுத்தி செங்குத்து ஏற்றத்தைச் சுருக்கி வட்டமிடுக." },
     verify: { en: "The exact ratio of the rise 4√3 km to 12 km is √3/3. That equals tangent 30° independently of decimal rounding.", ta: "4√3 கி.மீ ஏற்றத்திற்கும் 12 கி.மீ-க்கும் துல்லிய விகிதம் √3/3. தசம வட்டமிடலைச் சாராமல் அது 30° டேஞ்சன்டிற்குச் சமம்." },
     stages: [{"indexes": [0], "marks": 1, "title": {"en": "Use tangent to relate the B-to-C vertical and horizontal changes.", "ta": "B, C இடையிலான செங்குத்து, கிடைத்தள வேறுபாடுகளை டேஞ்சன்டால் தொடர்புபடுத்துக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-unit-q1-i': {
+    understand: { en: "The two fractions have different denominators. Work only where all ratios and both original fractions exist, so sine and cosine are nonzero.", ta: "இரு பின்னங்களுக்கும் வேறு பகுதிகள் உள்ளன. எல்லா விகிதங்களும் இரு தொடக்கப் பின்னங்களும் வரையறுக்கப்படும் பகுதியிலேயே செய்க. எனவே சைனும் கொசைனும் பூச்சியமல்ல." },
+    plan: { en: "Use the product of denominators, then collapse the two conjugate products. Apply the secant and tangent identity and the sine and cosine identity to cancel the numerator.", ta: "பகுதிகளின் பெருக்கலைப் பொதுப் பகுதியாகப் பயன்படுத்தி இரு இணைக்காரணிப் பெருக்கல்களைச் சுருக்குக. சீக்கன்ட், டேஞ்சன்ட் முற்றொருமையையும் சைன், கொசைன் முற்றொருமையையும் கொண்டு தொகுதியை நீக்குக." },
+    verify: { en: "The first numerator term becomes cotangent squared times tangent squared, or one. The second becomes negative secant squared times cosine squared, or minus one.", ta: "முதல் தொகுதி உறுப்பு கொடேஞ்சன்ட் வர்க்கம், டேஞ்சன்ட் வர்க்கம் ஆகியவற்றின் பெருக்கல், அதாவது ஒன்று. இரண்டாம் உறுப்பு சீக்கன்ட் வர்க்கத்தையும் கொசைன் வர்க்கத்தையும் பெருக்கி எதிர்க்குறி இட்டது, அதாவது −1." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Combine the two fractions and multiply the conjugates.", "ta": "இரு பின்னங்களையும் இணைத்து இணைக் காரணிகளைப் பெருக்குக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-unit-q1-ii': {
+    understand: { en: "Tangent is defined only when cosine is nonzero. The addition of one to tangent squared makes the quotient denominator positive.", ta: "கொசைன் பூச்சியமல்லாதபோது மட்டுமே டேஞ்சன்ட் வரையறுக்கப்படுகிறது. டேஞ்சன்ட் வர்க்கத்துடன் ஒன்றைக் கூட்டுவதால் பின்னத்தின் பகுதி நேர்மம்." },
+    plan: { en: "Use the same cosine-squared denominator for both halves of the complex fraction. After cancellation replace sine squared by one minus cosine squared.", ta: "கூட்டுப் பின்னத்தின் இருபகுதிகளிலும் ஒரே கொசைன் வர்க்கப் பகுதியைப் பயன்படுத்துக. நீக்கிய பின் சைன் வர்க்கத்துக்கு ஒன்று கழித்தல் கொசைன் வர்க்கம் எனப் பதிலிடுக." },
+    verify: { en: "At 45°, tangent squared is one, so the left side is zero. Cosine squared is one half, giving zero on the right side too.", ta: "45°-இல் டேஞ்சன்ட் வர்க்கம் ஒன்று. எனவே இடப்பக்கம் பூச்சியம். கொசைன் வர்க்கம் அரை என்பதால் வலப்பக்கமும் பூச்சியம்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Rewrite the quotient in sine and cosine.", "ta": "பின்னத்தை சைன், கொசைன் மூலம் மாற்றி எழுதுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-unit-q2': {
+    understand: { en: "The whole fraction is squared. Both printed denominators must be nonzero, including the one inside the square.", ta: "முழுப் பின்னமும் வர்க்கப்படுத்தப்படுகிறது. வர்க்கத்திற்குள் உள்ள பகுதி உட்படக் கொடுக்கப்பட்ட இரு பகுதிகளும் பூச்சியமல்ல." },
+    plan: { en: "Expand the numerator and denominator squares separately, use the relation between sine and cosine squares, then cancel their nonzero common factor.", ta: "தொகுதி, பகுதி வர்க்கங்களைத் தனித்தனியாக விரிக்கவும். சைன், கொசைன் வர்க்கத் தொடர்பைப் பயன்படுத்திப் பூச்சியமற்ற பொதுக்காரணியை நீக்குக." },
+    verify: { en: "At 90°, sine is one and cosine is zero. The unsquared fraction is one, and the right side is also one.", ta: "90°-இல் சைன் ஒன்று, கொசைன் பூச்சியம். வர்க்கப்படுத்தாத பின்னம் ஒன்று. வலப்பக்கமும் ஒன்று." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Expand and factor the squared numerator.", "ta": "வர்க்கத் தொகுதியை விரித்துக் காரணிப்படுத்துக."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-6-unit-q3': {
+    understand: { en: "The textbook derivation applies when sine and cosine are both nonzero. The existing solution also checks what happens at an excluded angle.", ta: "சைனும் கொசைனும் பூச்சியமல்லாதபோது பாடநூல் நிரூபணம் பொருந்துகிறது. விலக்கப்பட்ட கோணத்தில் என்ன நடக்கும் என்பதையும் தீர்வு சரிபார்க்கிறது." },
+    plan: { en: "Substitute the common value of x sine and y cosine in both terms of the first equation. Their squared coefficients add to one, leaving an equation for the common value.", ta: "முதல் சமன்பாட்டின் இரு உறுப்புகளிலும் x சைன், y கொசைன் ஆகியவற்றின் பொதுமதிப்பைப் பிரதியிடுக. அவற்றின் வர்க்கக் கெழுக்கள் ஒன்றாகக் கூடுவதால் பொதுமதிப்பிற்கான சமன்பாடு கிடைக்கும்." },
+    verify: { en: "The derived pair x = cos θ, y = sin θ satisfies both conditions wherever cancellation is allowed. At zero degrees x and y can both be zero, so the conclusion requires the stated domain.", ta: "பொதுக்காரணியை நீக்க முடியும் பகுதியில் x = cos θ, y = sin θ என்ற இணை இரு நிபந்தனைகளையும் நிறைவேற்றுகிறது. பூச்சியக் கோணத்தில் x, y இரண்டும் பூச்சியமாக இருக்கலாம். எனவே சொன்ன வரையறைப் பகுதி தேவை." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Use the second equality to collect the first equation.", "ta": "இரண்டாம் சமன்பாட்டைப் பயன்படுத்தி முதல் சமன்பாட்டின் உறுப்புகளை ஒருங்கிணைக்கவும்."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-6-unit-q4': {
+    understand: { en: "The given and target expressions have matching coefficients. Their squares cancel their opposite mixed terms when added.", ta: "கொடுத்த கோவைக்கும் தேடப்படும் கோவைக்கும் பொருந்தும் கெழுக்கள் உள்ளன. அவற்றின் வர்க்கங்களைக் கூட்டும்போது எதிர்க்குறி கலப்பு உறுப்புகள் நீங்குகின்றன." },
+    plan: { en: "Add the two squares and use sine squared plus cosine squared equals one. Replace the first square by c squared and solve for both possible signs.", ta: "இரு வர்க்கங்களையும் கூட்டிச் சைன் வர்க்கம், கொசைன் வர்க்கத்தின் கூடுதல் ஒன்று என்பதைப் பயன்படுத்துக. முதல் வர்க்கத்துக்கு c வர்க்கம் என மாற்றி இரு சாத்தியக் குறிகளையும் எழுதுக." },
+    verify: { en: "With a = 3, b = 4 and θ = 0°, c = 3 and the target expression is 4. This is the positive root of 9 + 16 − 9. The squared relation alone leaves the sign open.", ta: "a = 3, b = 4, θ = 0° எனில் c = 3. கேட்ட கோவையின் மதிப்பு 4. அது 9 + 16 − 9-இன் நேர்ம வர்க்கமூலம். வர்க்கச் சமன்பாடு மட்டும் குறியை முடிவு செய்யாது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Add the two squared expressions.", "ta": "இரு கோவைகளின் வர்க்கங்களையும் கூட்டுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-unit-q5': {
+    understand: { en: "The bird stays 80 m above the ground and flies directly away in the textbook sight-line plane. The change in horizontal distance is the distance flown.", ta: "பறவை தரைக்கு மேல் 80 மீ உயரத்திலேயே இருந்து பாடநூல் பார்வைத்தளத்தில் நேராக விலகிப் பறக்கிறது. கிடைத்தளத் தொலைவின் மாற்றமே அது பறந்த தொலைவு." },
+    plan: { en: "Find the two ranges using the tangents of 45° and 30°. Divide their difference by two seconds.", ta: "45°, 30° டேஞ்சன்டுகளைப் பயன்படுத்தி இரு தொலைவுகளைக் காண்க. அவற்றின் வேறுபாட்டை இரு வினாடிகளால் வகுக்கவும்." },
+    verify: { en: "At 29.28 m/s the bird travels 58.56 m in two seconds. After adding the initial 80 m, the resulting 138.56 m agrees with 80√3 at the stated approximation.", ta: "29.28 மீ/வி வேகத்தில் பறவை இரு வினாடிகளில் 58.56 மீ செல்கிறது. தொடக்க 80 மீ-ஐக் கூட்டினால் 138.56 மீ. அது கொடுத்த தோராயத்தில் 80√3 உடன் பொருந்தும்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Find the initial and final horizontal ranges.", "ta": "தொடக்க மற்றும் இறுதிக் கிடைத்தளத் தொலைவுகளைக் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-unit-q6': {
+    understand: { en: "The plane is at fixed height and approaches along the horizontal line in the sight-plane model. A larger elevation angle means a smaller ground range.", ta: "விமானம் மாறாத உயரத்தில் பார்வைத்தள மாதிரியின் கிடைக்கோட்டில் நெருங்குகிறது. பெரிய ஏற்றக்கோணம் குறைந்த தரைத் தொலைவைக் குறிக்கிறது." },
+    plan: { en: "Divide 600 m by each tangent to find the two ranges. Subtract the final range from the initial one and divide by 175 m/s.", ta: "இரு தொலைவுகளையும் காண 600 மீ-ஐ ஒவ்வொரு டேஞ்சன்டாலும் வகுக்கவும். தொடக்கத் தொலைவிலிருந்து இறுதித் தொலைவைக் கழித்து 175 மீ/வி-ஆல் வகுக்கவும்." },
+    verify: { en: "The plane covers about 344 m in about 1.97 seconds at 175 m/s. Moving that far toward the observer leaves about 452 m, consistent with the 53° sighting.", ta: "175 மீ/வி வேகத்தில் விமானம் சுமார் 1.97 வினாடிகளில் 344 மீ செல்கிறது. பார்வையாளரை நோக்கி அவ்வளவு சென்றால் சுமார் 452 மீ மீதம். அது 53° பார்வையுடன் பொருந்துகிறது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Find both horizontal distances using the supplied tangents.", "ta": "கொடுத்த டேஞ்சன்டுகளால் இரு கிடைத்தளத் தொலைவுகளையும் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-unit-q7-i': {
+    understand: { en: "The bearing context puts B north and west of A. The first leg is 35° west of north, hence 55° north of west in the solution diagram.", ta: "திசைச் சூழலின்படி B, A-க்கு வடமேற்கில் உள்ளது. முதல் பாதை வடக்கிலிருந்து 35° மேற்காக, அதாவது தீர்வுப் படத்தில் மேற்கிலிருந்து 55° வடக்காக உள்ளது." },
+    plan: { en: "Take the component of the 30 km leg opposite the 55° angle measured from west.", ta: "மேற்கிலிருந்து அளக்கும் 55° கோணத்திற்கு எதிரான 30 கி.மீ பாதையின் கூறைக் காண்க." },
+    verify: { en: "The same north component equals 30 times cosine of 35°, because north is the adjacent direction to that angle.", ta: "அதே வடக்குக் கூறு 30-ஐ 35° கொசைனால் பெருக்கிய மதிப்பு. ஏனெனில் அந்தக் கோணத்திற்கு வடக்கு அடுத்துள்ள திசை." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Select the north component of the first leg.", "ta": "முதல் பாதையின் வடக்குக் கூறைத் தேர்ந்தெடுக்கவும்."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-6-unit-q7-ii': {
+    understand: { en: "The first leg is directed northwest. This part asks for the magnitude of only its westward component.", ta: "முதல் பாதை வடமேற்கு நோக்கி உள்ளது. அதன் மேற்குக் கூறின் அளவு மட்டுமே இப்பகுதியில் கேட்கப்படுகிறது." },
+    plan: { en: "Use the component adjacent to 55° when the angle is measured from west. Multiply the leg length by cosine of that angle.", ta: "மேற்கிலிருந்து கோணத்தை அளக்கும்போது 55°-க்கு அடுத்துள்ள கூறைப் பயன்படுத்துக. பாதை நீளத்தை அந்தக் கோணத்தின் கொசைனால் பெருக்குக." },
+    verify: { en: "From the north axis the same component is opposite 35°, so sine of 35° is the same multiplier as cosine of 55°.", ta: "வடக்கு அச்சிலிருந்து அதே கூறு 35°-க்கு எதிரே உள்ளது. ஆகவே 35° சைனும் 55° கொசைனும் ஒரே பெருக்குக் காரணி." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Select the west component of the first leg.", "ta": "முதல் பாதையின் மேற்குக் கூறைத் தேர்ந்தெடுக்கவும்."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-6-unit-q7-iii': {
+    understand: { en: "The second bearing, 48°, is measured clockwise from north. In the northeast quadrant it makes 42° with east.", ta: "இரண்டாம் திசைக்கோணம் 48° வடக்கிலிருந்து கடிகாரத் திசையில் அளக்கப்படுகிறது. வடகிழக்குப் பகுதியில் அது கிழக்குடன் 42° கோணத்தை உருவாக்குகிறது." },
+    plan: { en: "Take the opposite component to 42° in the 32 km right triangle to get the northward distance.", ta: "வடக்குத் தொலைவிற்கு 32 கி.மீ செங்கோண முக்கோணத்தில் 42°-க்கு எதிரான கூறை எடுத்துக்கொள்ளவும்." },
+    verify: { en: "Measuring from north instead gives the adjacent component, 32 times cosine of 48°, equal to 32 times sine of 42°.", ta: "வடக்கிலிருந்து அளந்தால் அடுத்துள்ள கூறு 32 × cos 48°. அது 32 × sin 42°-க்குச் சமம்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Select the north component of the second leg.", "ta": "இரண்டாம் பாதையின் வடக்குக் கூறைத் தேர்ந்தெடுக்கவும்."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-6-unit-q7-iv': {
+    understand: { en: "C lies east of B on the second leg. The 32 km path is the hypotenuse and the eastward projection is adjacent to 42°.", ta: "இரண்டாம் பாதையில் C, B-க்குக் கிழக்கில் உள்ளது. 32 கி.மீ பாதை கர்ணம். கிழக்குக் கூறு 42°-க்கு அடுத்துள்ளது." },
+    plan: { en: "Multiply 32 km by cosine of 42°. Use the printed approximation and round in kilometres.", ta: "32 கி.மீ-ஐ 42° கொசைனால் பெருக்குக. கொடுத்த தோராயத்தைப் பயன்படுத்திக் கி.மீ-யில் வட்டமிடுக." },
+    verify: { en: "The east and north lengths 23.78 and 21.41 give a hypotenuse of about 32 km through Pythagoras.", ta: "கிழக்கு, வடக்கு நீளங்கள் 23.78, 21.41. பிதாகரஸ் தேற்றத்தால் அவை சுமார் 32 கி.மீ கர்ணத்தைத் தருகின்றன." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Select the east component of the second leg.", "ta": "இரண்டாம் பாதையின் கிழக்குக் கூறைத் தேர்ந்தெடுக்கவும்."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-6-unit-q8': {
+    understand: { en: "The lighthouse foot lies between the ships in the sight-plane model. Each distance is measured horizontally from that foot.", ta: "பார்வைத்தள மாதிரியில் கலங்கரை விளக்கத்தின் அடி இரு கப்பல்களுக்கு இடையில் உள்ளது. ஒவ்வொரு தொலைவும் அடியிலிருந்து கிடைத்தளத்தில் அளக்கப்படுகிறது." },
+    plan: { en: "Use the two tangent ratios to express both distances in terms of height h. Add them and match the given separation.", ta: "இரு டேஞ்சன்ட் விகிதங்களால் இரு தொலைவுகளையும் உயரம் h மூலம் எழுதுக. அவற்றைக் கூட்டிக் கொடுத்த இடைவெளியுடன் சமப்படுத்துக." },
+    verify: { en: "A 200 m lighthouse gives runs of 200 m and 200/√3 m. The sum factors into the exact separation stated.", ta: "200 மீ கலங்கரை விளக்கத்துக்கு 200 மீ, 200/√3 மீ தரைத் தொலைவுகள் கிடைக்கும். அவற்றின் கூடுதலைக் காரணிப்படுத்தினால் கொடுத்த இடைவெளி கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Write the sum of the opposite-side ground ranges.", "ta": "எதிரெதிர்ப் பக்கங்களின் தரைத் தொலைவுகளைக் கூட்டி எழுதுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-unit-q9': {
+    understand: { en: "The horizontal sight line cuts the statue height into an upper rise and a lower drop. Both right triangles have a 35 m horizontal leg.", ta: "கிடைத்தளப் பார்வைக்கோடு சிலை உயரத்தை மேல் ஏற்றம், கீழ் இறக்கம் எனப் பிரிக்கிறது. இரு முக்கோணங்களுக்கும் 35 மீ கிடைத்தளப் பக்கம் உள்ளது." },
+    plan: { en: "Multiply 35 m by each supplied tangent, add the two vertical lengths, and round the total.", ta: "35 மீ-ஐக் கொடுத்த ஒவ்வொரு டேஞ்சன்டாலும் பெருக்குக. இரு செங்குத்து நீளங்களையும் கூட்டி மொத்தத்தை வட்டமிடுக." },
+    verify: { en: "The sum of the two tangent values is 1.1197. Multiplying 35 m once by this sum gives 39.1895 m, matching the separate calculation.", ta: "இரு டேஞ்சன்ட் மதிப்புகளின் கூடுதல் 1.1197. 35 மீ-ஐ இந்தக் கூடுதலால் பெருக்கினால் 39.1895 மீ. அது தனித்தனிக் கணக்குடன் பொருந்தும்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Calculate the vertical rise and drop from roof level.", "ta": "கூரை மட்டத்திலிருந்து செங்குத்து ஏற்றம், இறக்கத்தைக் கணக்கிடுக."}}, {"indexes": [1], "marks": 2}]
   }
 };

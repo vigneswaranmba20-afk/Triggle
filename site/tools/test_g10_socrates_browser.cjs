@@ -104,7 +104,7 @@ async function main() {
         for (const id of ids) {
           try {
             await page.goto(`${app.base}/index.html?class=10&question=${id}`, { waitUntil: 'domcontentloaded' });
-            const figure = figureRoutes.has(id) || id.startsWith('c10-4-ex4-2-');
+            const figure = figureRoutes.has(id) || /^c10-(?:4-ex4-2-|6-ex6-[34]-|6-unit-q[5-9])/.test(id);
             await check(page, id, overlays.get(id), { width, figure });
             const route = inventory.get(id);
             if (route.historicalTags.length) {

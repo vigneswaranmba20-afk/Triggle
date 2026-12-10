@@ -2034,6 +2034,187 @@
       ),
       historicalMarks: 5
     },
+    'c10-2-example-2-11': progression(
+        ["Which nearby multiples of 7 differ from 70,004 and 778 by amounts below 7?",
+          "70,004 மற்றும் 778 ஆகிய எண்களிலிருந்து 7-ஐ விடச் சிறிய அளவில் வேறுபடும், அருகிலுள்ள 7-இன் மடங்குகள் எவை?"],
+        ["Subtract a convenient multiple of 7 from each number and retain the difference in the range 0 to 6.",
+          "ஒவ்வொரு எண்ணிலிருந்தும் அருகிலுள்ள 7-இன் மடங்கைக் கழித்து, 0 முதல் 6 வரையிலான வித்தியாசத்தைக் காண்க."],
+        ["The equalities 70,004 = 7 × 10,000 + 4 and 778 = 7 × 111 + 1 give valid remainders 4 and 1.",
+          "70,004 = 7 × 10,000 + 4, 778 = 7 × 111 + 1. எனவே மீதிகள் 4, 1; இரண்டும் 7-ஐ விடச் சிறியவை."],
+        [stage([0,1], 1, "Find the first remainder", "முதல் மீதியைக் காணுதல்"),
+          stage([2], 1, "Find the second remainder", "இரண்டாம் மீதியைக் காணுதல்")]
+      ),
+    'c10-2-example-2-12': {
+      ...progression(
+        ["What must divide the difference between 15 and 3? When can 3 itself be the remainder?",
+          "15, 3 ஆகியவற்றின் வித்தியாசத்தை எது வகுக்க வேண்டும்? எந்த நேர்வில் 3-ஐ மீதியாகக் கொள்ளலாம்?"],
+        ["List all positive divisors of 15 − 3. Apply the additional bound 0 ≤ 3 < d for the textbook interpretation where 3 is the remainder.",
+          "15 − 3-இன் அனைத்து மிகை வகுத்திகளையும் பட்டியலிடுக. பாடநூலின்படி 3-ஐ மீதியாகக் கொள்ள, கூடுதல் நிபந்தனையான 0 ≤ 3 < d-ஐப் பயன்படுத்துக."],
+        ["The numbers 1, 2 and 3 divide the difference 12, and 15 leaves remainder 0 for each. The divisors 4, 6 and 12 each leave remainder 3.",
+          "1, 2, 3 ஆகியவை 12-ஐ வகுக்கின்றன. அவை ஒவ்வொன்றாலும் 15-ஐ வகுக்கும்போது மீதி 0. 4, 6, 12 ஆகியவற்றால் வகுக்கும்போது மீதி 3."],
+        [stage([0,1], 1, "List the congruence moduli", "ஒருங்கிசைவுக்கு உரிய மட்டுகளைப் பட்டியலிடுதல்"),
+          stage([2], 1, "Check the remainder condition", "மீதிக்கான நிபந்தனையைச் சரிபார்த்தல்")],
+        {
+          1: {
+          mathTa: display(String.raw`\text{12-இன் மிகை வகுத்திகள்}=\{1,2,3,4,6,12\}`, "12-இன் மிகை வகுத்திகள் = {1, 2, 3, 4, 6, 12}")
+          },
+          2: {
+          en: "To make 3 the remainder on dividing 15 by d, use d > 3. The qualifying moduli are 4, 6 and 12.",
+          ta: "15-ஐ d-ஆல் வகுக்கும்போது 3 மீதியாக அமைய d > 3 வேண்டும். இதை நிறைவு செய்யும் மட்டுகள் 4, 6, 12.",
+          mathTa: display(String.raw`d>3,\quad d\mid12\implies d\in\{4,6,12\}`, "d > 3, மேலும் d ஆனது 12-ஐ வகுக்கும் எனில் d ∈ {4, 6, 12}.")
+          }
+        }
+      ),
+      answerMath: {
+        en: display(String.raw`\begin{aligned}d&\in\{1,2,3,4,6,12\}\\d&\in\{4,6,12\}\quad\text{if the remainder is }3\end{aligned}`, "Congruence: d = 1, 2, 3, 4, 6, or 12. Remainder 3: d = 4, 6, or 12."),
+        ta: display(String.raw`\begin{aligned}d&\in\{1,2,3,4,6,12\}\\d&\in\{4,6,12\}\quad\text{மீதி }3\text{ எனில்}\end{aligned}`, "ஒருங்கிசைவுக்கு d = 1, 2, 3, 4, 6, 12. மீதி 3 எனில் d = 4, 6, 12.")
+      }
+    },
+    'c10-2-example-2-13': progression(
+        ["In which part does increasing x increase the difference, and in which part does it decrease the difference?",
+          "எந்தப் பகுதியில் x அதிகரிக்கும்போது வித்தியாசம் அதிகரிக்கும்? எந்தப் பகுதியில் அது குறையும்?"],
+        ["Rewrite each congruence as a multiple of its modulus. In part (i), find the next multiple above 66. In part (ii), find the preceding multiple below 94.",
+          "ஒவ்வொரு ஒருங்கிசைவையும் அதன் மட்டின் மடங்காக எழுதுக. பகுதி (i)-இல் 66-க்கு அடுத்த மிகை மடங்கையும், பகுதி (ii)-இல் 94-க்கு முந்தைய சிறிய மடங்கையும் காண்க."],
+        ["For x = 2 in (i) the difference is 68, a multiple of 4. For x = 4 in (ii) the difference is 90, a multiple of 5. No earlier positive x reaches such a multiple.",
+          "(i)-இல் x = 2 எனில் வித்தியாசம் 68, அது 4-இன் மடங்கு. (ii)-இல் x = 4 எனில் வித்தியாசம் 90, அது 5-இன் மடங்கு. இவற்றுக்கு முந்தைய மிகை x மதிப்புகளுக்கு அத்தகைய மடங்கு கிடைக்காது."],
+        [stage([0,1], 1, "Use the next multiple of 4", "அடுத்த 4-இன் மடங்கைப் பயன்படுத்துதல்"),
+          stage([2], 1, "Use the preceding multiple of 5", "முந்தைய 5-இன் மடங்கைப் பயன்படுத்துதல்")]
+      ),
+    'c10-2-example-2-14': {
+      ...progression(
+        ["What must hold for (11k + 1)/8 to be an integer?",
+          "(11k + 1)/8 ஒரு முழுவாக அமைவதற்கு என்ன நிபந்தனை வேண்டும்?"],
+        ["Rewrite 8x − 1 as 11k. Reduce 11k + 1 modulo 8 to solve for k, then substitute back into x.",
+          "8x − 1-ஐ 11k என எழுதுக. k-ஐக் காண 11k + 1-ஐ மட்டு 8-இல் சுருக்கி, கிடைக்கும் மதிப்பை x-இல் பிரதியிடுக."],
+        ["Multiplying the original congruence by 7 gives x ≡ 7 (mod 11), since 7 × 8 ≡ 1 (mod 11). This checks the full solution class.",
+          "7 × 8 ≡ 1 (மட்டு 11) என்பதால், அசல் ஒருங்கிசைவை 7-ஆல் பெருக்க x ≡ 7 (மட்டு 11) கிடைக்கிறது. இது அனைத்து முழு எண் தீர்வுகளையும் சரிபார்க்கிறது."],
+        [stage([0], 1, "Express the congruence using an integer parameter", "ஒரு முழு அளவுருவைக் கொண்டு ஒருங்கிசைவை எழுதுதல்"),
+          stage([1,2], 1, "Derive all integer solutions", "அனைத்து முழு எண் தீர்வுகளையும் காணுதல்")],
+        {
+          1: {
+          en: "Because 11 leaves remainder 3 on division by 8, the numerator is divisible by 8 exactly when 3k ≡ −1 ≡ 7 (mod 8). Multiplying by 3, which has inverse 3 modulo 8, gives k ≡ 5 (mod 8).",
+          ta: "11-ஐ 8-ஆல் வகுத்தால் மீதி 3. எனவே தொகுதி 8-ஆல் வகுபடுவதற்கு 3k ≡ −1 ≡ 7 (மட்டு 8) தேவை. மட்டு 8-இல் 3-இன் பெருக்கல் நேர்மாறு 3, ஆகவே 3-ஆல் பெருக்க k ≡ 5 (மட்டு 8) கிடைக்கிறது.",
+          math: display(String.raw`\begin{aligned}11k+1&\equiv 0\pmod{8}\\3k&\equiv 7\pmod{8}\\k&\equiv 5\pmod{8}\end{aligned}`, "11k + 1 ≡ 0 (mod 8) gives 3k ≡ 7, hence k ≡ 5."),
+          mathTa: display(String.raw`\begin{aligned}11k+1&\equiv 0\pmod{8}\\3k&\equiv 7\pmod{8}\\k&\equiv 5\pmod{8}\end{aligned}`, "11k + 1 ≡ 0 (மட்டு 8) எனில் 3k ≡ 7. எனவே k ≡ 5.")
+          },
+          2: {
+          en: "Write k = 5 + 8t for any integer t and substitute. The resulting class x = 7 + 11t gives every integer solution. Its positive members begin 7, 18, 29, 40.",
+          ta: "எந்த முழு t-க்கும் k = 5 + 8t என எழுதி பிரதியிடுக. x = 7 + 11t என்பது அனைத்து முழு எண் தீர்வுகளையும் தருகிறது. அதன் மிகை உறுப்புகள் 7, 18, 29, 40 எனத் தொடங்குகின்றன.",
+          math: display(String.raw`x=\frac{11(5+8t)+1}{8}=7+11t,\qquad t\in\mathbb Z`, "x = [11(5 + 8t) + 1]/8 = 7 + 11t, t an integer."),
+          mathTa: display(String.raw`x=\frac{11(5+8t)+1}{8}=7+11t,\qquad t\in\mathbb Z`, "x = [11(5 + 8t) + 1]/8 = 7 + 11t, இங்கு t ஒரு முழு.")
+          }
+        }
+      ),
+      answerMath: {
+        en: display(String.raw`x\equiv7\pmod{11}\quad\bigl(x=7+11t,\ t\in\mathbb Z\bigr)`, "x ≡ 7 (mod 11), equivalently x = 7 + 11t for every integer t."),
+        ta: display(String.raw`x\equiv7\pmod{11}\quad\bigl(x=7+11t,\ t\in\mathbb Z\bigr)`, "x ≡ 7 (மட்டு 11), அதாவது எந்த முழு t-க்கும் x = 7 + 11t.")
+      }
+    },
+    'c10-2-example-2-15': {
+      ...progression(
+        ["Which smaller power of 10 can you square to obtain 10⁴?",
+          "10⁴-ஐப் பெற 10-இன் எந்தச் சிறிய அடுக்கை வர்க்கம் செய்யலாம்?"],
+        ["Reduce 10² modulo 19 first. Square the resulting remainder and reduce it a second time.",
+          "முதலில் 10²-ஐ மட்டு 19-இல் சுருக்குக. கிடைக்கும் மீதியை வர்க்கம் செய்து மீண்டும் மட்டு 19-இல் சுருக்குக."],
+        ["The direct calculation 10,000 = 19 × 526 + 6 confirms that 6 is the least nonnegative representative. Adding multiples of 19 gives the same congruence class.",
+          "10,000 = 19 × 526 + 6 என்பதால், குறையற்ற மிகச்சிறிய மீதி 6. 19-இன் முழு மடங்குகளைக் கூட்டினாலும் அதே ஒருங்கிசைவு கிடைக்கும்."],
+        [stage([0,1], 1, "Reduce the square first", "முதலில் வர்க்கத்தைச் சுருக்குதல்"),
+          stage([2], 1, "Find the least nonnegative residue", "குறையற்ற மிகச்சிறிய மீதியைக் காணுதல்")],
+        {
+          2: {
+          en: "Squaring the reduced value gives 25, which is 19 + 6. Thus x ≡ 6 (mod 19), and 6 is the least nonnegative residue.",
+          ta: "சுருக்கிய மதிப்பை வர்க்கம் செய்ய 25 கிடைக்கிறது. அது 19 + 6. எனவே x ≡ 6 (மட்டு 19); குறையற்ற மிகச்சிறிய மீதி 6.",
+          math: display(String.raw`10^4\equiv 5^2\equiv 25\equiv 6\pmod{19}`, "10⁴ ≡ 5² ≡ 25 ≡ 6 (mod 19)."),
+          mathTa: display(String.raw`10^4\equiv 5^2\equiv 25\equiv 6\pmod{19}`, "10⁴ ≡ 5² ≡ 25 ≡ 6 (மட்டு 19).")
+          }
+        }
+      ),
+      answerMath: {
+        en: display(String.raw`x\equiv6\pmod{19}\quad(0\le x<19\implies x=6)`, "x ≡ 6 (mod 19); the least nonnegative residue is 6."),
+        ta: display(String.raw`x\equiv6\pmod{19}\quad(0\le x<19\implies x=6)`, "x ≡ 6 (மட்டு 19); குறையற்ற மிகச்சிறிய மீதி 6.")
+      }
+    },
+    'c10-2-example-2-16': {
+      ...progression(
+        ["What common factor of 3 and 15 would also have to divide 1 for a solution to exist?",
+          "தீர்வு இருக்க வேண்டுமெனில் 3, 15 ஆகியவற்றின் எந்தப் பொது வகுத்தியும் 1-ஐ வகுக்க வேண்டும்?"],
+        ["Rewrite the congruence as 3x − 1 = 15k. Isolate x and determine whether the resulting expression can be an integer.",
+          "ஒருங்கிசைவை 3x − 1 = 15k என எழுதுக. x-ஐத் தனிமைப்படுத்திக் கிடைக்கும் கோவை ஒரு முழுவாக அமையுமா எனக் காண்க."],
+        ["Every multiple of 15 is divisible by 3. If 3x − 15k equalled 1, then 3 would divide 1, which is impossible.",
+          "15-இன் ஒவ்வொரு மடங்கையும் 3 வகுக்கும். 3x − 15k = 1 எனில் 3 ஆனது 1-ஐ வகுக்க வேண்டும். அது இயலாது."],
+        [stage([0,1], 1, "Isolate the unknown", "தெரியாத எண்ணைத் தனிமைப்படுத்துதல்"),
+          stage([2], 1, "Rule out an integer solution", "முழு எண் தீர்வு இல்லை எனக் காட்டுதல்")],
+        {
+          2: {
+          mathTa: display(String.raw`5k\in\mathbb Z\implies 5k+\frac13\notin\mathbb Z`, "5k முழு என்பதால் 5k + 1/3 முழு அல்ல.")
+          }
+        }
+      ),
+      answerMath: {
+        en: display(String.raw`\text{No integer solutions }(0)`, "No integer solutions (0)."),
+        ta: display(String.raw`\text{முழு எண் தீர்வுகள் இல்லை }(0)`, "முழு எண் தீர்வுகள் இல்லை (0).")
+      }
+    },
+    'c10-2-example-2-17': {
+      ...progression(
+        ["Which part of Wednesday 22:30 is the hour count, and which part is the minute count? How many midnights are crossed?",
+          "புதன்கிழமை 22:30-இல் மணி எது, நிமிடம் எது? பயணத்தில் எத்தனை முறை நள்ளிரவைக் கடக்கிறார்?"],
+        ["Convert the departure time and journey length to minutes. Divide their sum by 1,440 minutes per day, then use the quotient for the weekday and the remainder for the time.",
+          "புறப்படும் நேரத்தையும் பயண நேரத்தையும் நிமிடங்களாக மாற்றுக. அவற்றின் கூடுதலை ஒரு நாளுக்குரிய 1,440 நிமிடங்களால் வகுக்கவும். ஈவு கிழமையையும் மீதி நேரத்தையும் தீர்மானிக்கும்."],
+        ["After 24 hours it is Thursday at 22:30. Another 90 minutes reaches midnight, and the remaining 6 hours 30 minutes lead to Friday at 06:30.",
+          "24 மணி நேரத்துக்குப் பின் வியாழக்கிழமை 22:30 ஆகும். மேலும் 90 நிமிடங்களில் நள்ளிரவை அடைந்து, எஞ்சிய 6 மணி 30 நிமிடங்களில் வெள்ளிக்கிழமை 06:30 ஆகும்."],
+        [stage([0,1], 1, "Add the elapsed minutes and count days", "பயண நிமிடங்களைக் கூட்டி நாள்களைக் கணக்கிடுதல்"),
+          stage([2], 1, "Read the weekday and local time", "கிழமையையும் நேரத்தையும் காணுதல்")],
+        {
+          0: {
+          en: "Departure is 22 hours 30 minutes after Wednesday midnight. Convert this and the 32-hour journey to minutes before adding them.",
+          ta: "புதன்கிழமை நள்ளிரவுக்குப் பிறகு 22 மணி 30 நிமிடங்களில் புறப்படுகிறார். புறப்படும் நேரத்தையும் 32 மணி நேரப் பயணத்தையும் நிமிடங்களாக மாற்றிக் கூட்டுக.",
+          math: display(String.raw`22\times60+30=1350,\qquad 32\times60=1920`, "Departure offset 1,350 min, journey 1,920 min."),
+          mathTa: display(String.raw`22\times60+30=1350,\qquad 32\times60=1920`, "புறப்படும் நேரத்தின் நிமிடங்கள் 1,350, பயண நேரத்தின் நிமிடங்கள் 1,920.")
+          },
+          1: {
+          en: "The sum is 3,270 minutes after Wednesday midnight. Removing two full calendar days leaves 390 minutes after Friday midnight.",
+          ta: "புதன்கிழமை நள்ளிரவிலிருந்து கூடுதல் 3,270 நிமிடங்கள். இரண்டு முழு நாள்களைக் கழித்தால் வெள்ளிக்கிழமை நள்ளிரவிலிருந்து 390 நிமிடங்கள் எஞ்சுகின்றன.",
+          math: display(String.raw`1350+1920=3270=2\times1440+390`, "1,350 + 1,920 = 3,270 = 2 × 1,440 + 390."),
+          mathTa: display(String.raw`1350+1920=3270=2\times1440+390`, "1,350 + 1,920 = 3,270 = 2 × 1,440 + 390.")
+          },
+          2: {
+          en: "Two calendar days after Wednesday is Friday. The remaining 390 minutes are 6 hours 30 minutes, so the train arrives Friday at 06:30.",
+          ta: "புதன்கிழமையிலிருந்து இரண்டு நாள்கள் கழித்து வெள்ளிக்கிழமை வரும். மீதமுள்ள 390 நிமிடங்கள் 6 மணி 30 நிமிடங்களுக்குச் சமம். எனவே வெள்ளிக்கிழமை 06:30-க்கு இரயில் வந்து சேரும்.",
+          math: display(String.raw`390=6\times60+30`, "390 minutes = 6 hours 30 minutes."),
+          mathTa: display(String.raw`390=6\times60+30`, "390 நிமிடங்கள் = 6 மணி 30 நிமிடங்கள்.")
+          }
+        }
+      ),
+      answerMath: {
+        en: display(String.raw`\text{Friday at }06{:}30`, "Friday at 06:30."),
+        ta: display(String.raw`\text{வெள்ளிக்கிழமை }06{:}30`, "வெள்ளிக்கிழமை 06:30.")
+      }
+    },
+    'c10-2-example-2-18': {
+      ...progression(
+        ["Why can you remove whole groups of seven days when counting backwards from Monday?",
+          "திங்கள்கிழமையிலிருந்து பின்னோக்கி எண்ணும்போது, ஏழு நாள்கள் கொண்ட முழுக் குழுக்களை ஏன் நீக்கலாம்?"],
+        ["Assign codes to the weekdays. Subtract 75 from Monday’s code, take the least nonnegative residue modulo 7, and read the weekday.",
+          "கிழமைகளுக்கு எண் குறியீடுகளை ஒதுக்குக. திங்கள்கிழமையின் குறியீட்டிலிருந்து 75-ஐக் கழித்து, மட்டு 7-க்குரிய குறையற்ற மிகச்சிறிய மீதியின் கிழமையைக் காண்க."],
+        ["Seventy-five days is ten weeks and five days. Counting back five days from Monday gives Sunday, Saturday, Friday, Thursday, then Wednesday.",
+          "75 நாள்கள் என்பது பத்து வாரங்களும் ஐந்து நாள்களும் ஆகும். திங்கள்கிழமையிலிருந்து ஐந்து நாள்கள் பின்னோக்கி எண்ண, ஞாயிறு, சனி, வெள்ளி, வியாழன், புதன் கிடைக்கும்."],
+        [stage([0,1], 1, "Reduce the weekday code", "கிழமைக்குரிய எண்ணை மட்டில் சுருக்குதல்"),
+          stage([2], 1, "Read the weekday", "கிழமையைக் காணுதல்")],
+        {
+          0: {
+          mathTa: display(String.raw`\begin{aligned}\text{ஞாயிறு}&=0,\quad\text{திங்கள்}=1,\quad\text{செவ்வாய்}=2\\\text{புதன்}&=3,\quad\text{வியாழன்}=4,\quad\text{வெள்ளி}=5,\quad\text{சனி}=6\end{aligned}`, "ஞாயிறு 0, திங்கள் 1, செவ்வாய் 2, புதன் 3, வியாழன் 4, வெள்ளி 5, சனி 6.")
+          },
+          2: {
+          mathTa: display(String.raw`1-75\equiv3\pmod7\implies\text{புதன்கிழமை}`, "1 − 75 ≡ 3 (மட்டு 7). எனவே புதன்கிழமை.")
+          }
+        }
+      ),
+      answerMath: {
+        en: display(String.raw`\text{Wednesday}`, "Wednesday."),
+        ta: display(String.raw`\text{புதன்கிழமை}`, "புதன்கிழமை.")
+      }
+    },
     'c10-2-example-2-6': {
       historicalMarks: 5,
       working: {
