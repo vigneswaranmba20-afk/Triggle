@@ -175,12 +175,12 @@ async function navigateOffline(browser, base) {
     await ready(page);
     assert.equal(await page.evaluate(()=>window.TriggleStudentRelease.chapter),'g10-ch5');
     assert.equal(await page.locator('html').getAttribute('lang'),'ta');
-    const details=page.locator('#stepsRegion [data-mode="detailed"]');
+    const details=page.locator('#stepsRegion button[data-mode="detailed"]');
     await details.click();
     assert.equal(await details.getAttribute('aria-pressed'),'true');
     assert(await page.locator('#stepsList [data-solution-stage="verify"]').isVisible());
     assert.equal(await page.locator('#stepsList .math-fallback').count(),0);
-    const exam=page.locator('#stepsRegion [data-mode="exam"]');
+    const exam=page.locator('#stepsRegion button[data-mode="exam"]');
     await exam.click();
     assert.equal(await exam.getAttribute('aria-pressed'),'true');
     assert(await page.locator('#stepsList .vp-mark').first().isVisible());
