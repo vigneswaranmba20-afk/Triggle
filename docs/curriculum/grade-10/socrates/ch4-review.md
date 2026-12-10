@@ -115,3 +115,5 @@ Both editions were checked visually through the illustrated worked solutions. Ex
 | 4.34 | 203 / 210 | The printed text places R on AB, and the figure specifies the extension past B. The signed Menelaus product is −1 and the unsigned source expression with RA/RB is 1. A coordinate construction with the listed distances independently identifies a single line through P, Q and R. |
 
 Example 4.9 restores the two missing printed base-segment labels x = CL and y = LA in the existing vector drawing.
+
+The compact final-answer layouts for Examples 4.18, 4.19, 4.30 and 4.31 give multi-line KaTeX output on narrow screens, retaining the original formulas and bilingual wording.

@@ -745,8 +745,8 @@
         3: {mathTa: display(String.raw`\angle QPR=\angle QSR=30^\circ,\quad h=GM=4.2\text{ செ.மீ.}`, "∠QPR = ∠QSR = 30°, h = GM = 4.2 செ.மீ.")}
       },
       answerMath: {
-        en: display(String.raw`QR=5\text{ cm},\quad\angle P=30^\circ,\quad h=4.2\text{ cm}`, "In the constructed triangle, QR = 5 cm, ∠P = 30°, and the altitude is 4.2 cm."),
-        ta: display(String.raw`QR=5\text{ செ.மீ.},\quad\angle P=30^\circ,\quad h=4.2\text{ செ.மீ.}`, "வரைந்த முக்கோணத்தில் QR = 5 செ.மீ., ∠P = 30°, உயரம் 4.2 செ.மீ.")
+        en: display(String.raw`\begin{aligned} QR&=5\text{ cm},\quad\angle P=30^\circ\\h&=4.2\text{ cm}\end{aligned}`, "In the constructed triangle, QR = 5 cm, ∠P = 30°, and the altitude is 4.2 cm."),
+        ta: display(String.raw`\begin{aligned} QR&=5\text{ செ.மீ.},\quad\angle P=30^\circ\\h&=4.2\text{ செ.மீ.}\end{aligned}`, "வரைந்த முக்கோணத்தில் QR = 5 செ.மீ., ∠P = 30°, உயரம் 4.2 செ.மீ.")
       }
     },
     'c10-4-example-4-19': {
@@ -773,8 +773,8 @@
         2: {mathTa: display(String.raw`BD=6\text{ செ.மீ.},\quad\overgroup{BI}=\overgroup{IC}\implies\angle BAI=\angle CAI=30^\circ`, "BD = 6 செ.மீ., வில் BI = வில் IC. எனவே ∠BAI = ∠CAI = 30°.")}
       },
       answerMath: {
-        en: display(String.raw`BC=8\text{ cm},\quad BD=6\text{ cm},\quad \angle BAD=\angle DAC=30^\circ`, "In the constructed triangle, BC = 8 cm, BD = 6 cm and ∠BAD = ∠DAC = 30°."),
-        ta: display(String.raw`BC=8\text{ செ.மீ.},\quad BD=6\text{ செ.மீ.},\quad \angle BAD=\angle DAC=30^\circ`, "வரைந்த முக்கோணத்தில் BC = 8 செ.மீ., BD = 6 செ.மீ., ∠BAD = ∠DAC = 30°.")
+        en: display(String.raw`\begin{gathered}BC=8\text{ cm},\quad BD=6\text{ cm}\\ \angle BAD=\angle DAC=30^\circ\end{gathered}`, "In the constructed triangle, BC = 8 cm, BD = 6 cm and ∠BAD = ∠DAC = 30°."),
+        ta: display(String.raw`\begin{gathered}BC=8\text{ செ.மீ.}\\BD=6\text{ செ.மீ.}\\ \angle BAD=\angle DAC=30^\circ\end{gathered}`, "வரைந்த முக்கோணத்தில் BC = 8 செ.மீ., BD = 6 செ.மீ., ∠BAD = ∠DAC = 30°.")
       },
       historicalMarks: 8
     },
@@ -1542,8 +1542,8 @@
         3: {mathTa: display(String.raw`\angle TLM=\angle MNL\iff TT'\text{ என்பது }L\text{-இல் தொடுகோடு}`, "∠TLM = ∠MNL எனில், மேலும் எனில் மட்டுமே TT′ என்பது L-இல் தொடுகோடு.")}
       },
       answerMath: {
-        en: display(String.raw`\angle TLM=\angle MNL\implies TT'\text{ tangent at }L`, "TT′ is tangent at L."),
-        ta: display(String.raw`\angle TLM=\angle MNL\implies L\text{-இல் }TT'\text{ தொடுகோடு}`, "TT′ என்பது L-இல் தொடுகோடு.")
+        en: display(String.raw`\begin{aligned}\angle TLM&=\angle MNL\\TT'&:\ \text{tangent at }L\end{aligned}`, "TT′ is tangent at L."),
+        ta: display(String.raw`\begin{aligned}\angle TLM&=\angle MNL\\TT'&:\ L\text{-இல் தொடுகோடு}\end{aligned}`, "TT′ என்பது L-இல் தொடுகோடு.")
       }
     },
     'c10-4-example-4-31': {
@@ -1573,8 +1573,8 @@
         4: {mathTa: display(String.raw`\angle OAP=\angle OBP=90^\circ\quad\text{(அரைவட்டக் கோணங்கள்)}`, "∠OAP = ∠OBP = 90°, இவை அரைவட்டக் கோணங்கள்.")}
       },
       answerMath: {
-        en: display(String.raw`PA=PB=\sqrt{55}\text{ cm}\approx7.4\text{ cm}`, "PA and PB are the two tangents. Their measured lengths are about 7.4 cm."),
-        ta: display(String.raw`PA=PB=\sqrt{55}\text{ செ.மீ.}\approx7.4\text{ செ.மீ.}`, "PA, PB இரு தொடுகோடுகள். அளந்த நீளம் சுமார் 7.4 செ.மீ.")
+        en: display(String.raw`\begin{aligned}PA=PB&=\sqrt{55}\text{ cm}\\&\approx7.4\text{ cm}\end{aligned}`, "PA and PB are the two tangents. Their measured lengths are about 7.4 cm."),
+        ta: display(String.raw`\begin{aligned}PA=PB&=\sqrt{55}\text{ செ.மீ.}\\&\approx7.4\text{ செ.மீ.}\end{aligned}`, "PA, PB இரு தொடுகோடுகள். அளந்த நீளம் சுமார் 7.4 செ.மீ.")
       },
       historicalMarks: 8
     },
