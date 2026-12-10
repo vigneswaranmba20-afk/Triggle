@@ -235,6 +235,190 @@ window.TriggleG10SocratesChapter5 = {
       { indexes: [2, 3], marks: 1 }
     ]
   },
+  'c10-5-example-5-13': {
+    understand: {
+      en: "The four points form a quadrilateral. The first two parts ask for slopes in opposite-side pairs, and the last part asks what their directions show.",
+      ta: "நான்கு புள்ளிகள் ஒரு நாற்கரத்தை அமைக்கின்றன. முதலில் எதிர்ப்பக்கச் சோடிகளின் சாய்வுகளும் கடைசியில் அவற்றின் திசைகளிலிருந்து கிடைக்கும் முடிவும் கேட்கப்படுகின்றன."
+    },
+    plan: {
+      en: "Compute both opposite pairs' slopes. Only the two horizontal sides have equal slopes, so the figure is a trapezium.",
+      ta: "இரு எதிர்ப்பக்கச் சோடிகளின் சாய்வுகளையும் கணக்கிடுக. கிடைமட்ட இரு பக்கங்களுக்கு மட்டும் சாய்வுகள் சமம். எனவே உருவம் சரிவகம்."
+    },
+    verify: {
+      en: "AB lies at height −2 and CD at height 1. The two other sides move inward by one unit as they rise by three, on opposite sides of the figure. Their slopes thus have opposite signs.",
+      ta: "AB உயரம் −2-இலும் CD உயரம் 1-இலும் அமைகின்றன. மற்ற இரு பக்கங்களும் மூன்று அலகுகள் உயரும்போது உருவத்தின் எதிர் பக்கங்களில் இருந்து உள்நோக்கி ஓர் அலகு நகர்கின்றன. எனவே அவற்றின் சாய்வுகளின் குறிகள் எதிரானவை."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Calculate the horizontal pair's slopes", ta: "கிடைமட்டப் பக்கச் சோடியின் சாய்வுகளைக் கணக்கிடுதல்" } },
+      { indexes: [2], marks: 1 },
+      { indexes: [3, 4], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-14': {
+    understand: {
+      en: "The graph records year horizontally and population in crores vertically. The 2030 value is an extrapolation beyond the two given years.",
+      ta: "வரைபடத்தின் கிடைமட்ட அச்சு ஆண்டையும் செங்குத்து அச்சு மக்கள்தொகையைக் கோடிகளிலும் காட்டுகிறது. 2030 மதிப்பு தரப்பட்ட இரு ஆண்டுகளுக்கு அப்பால் நீட்டித்துக் கணிக்கப்படும் மதிப்பு."
+    },
+    plan: {
+      en: "Use the increase of 4 crores over 10 years as the slope. Continue that constant rate to 2030.",
+      ta: "10 ஆண்டுகளில் 4 கோடி உயர்வு என்பதைச் சாய்வாகப் பயன்படுத்துக. அந்த மாறாத வளர்ச்சி விகிதத்தை 2030 வரை நீட்டிக்கவும்."
+    },
+    verify: {
+      en: "From 2015 to 2030 there are 15 more years. At 0.4 crores per year this adds 6 crores to 100, giving an estimated 106.",
+      ta: "2015 முதல் 2030 வரை மேலும் 15 ஆண்டுகள் உள்ளன. ஆண்டுக்கு 0.4 கோடி எனில் 100 கோடியுடன் 6 கோடி சேர்க்கப்படும். மதிப்பீடு 106 கோடி."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Find the annual growth rate", ta: "ஆண்டுக்கு ஏற்படும் மக்கள்தொகை வளர்ச்சியைக் காணுதல்" } },
+      { indexes: [2, 3], marks: 2 }
+    ]
+  },
+  'c10-5-example-5-15': {
+    understand: {
+      en: "The problem asks for a proof using directions rather than squared side lengths.",
+      ta: "வர்க்கப் பக்க நீளங்களுக்குப் பதிலாகத் திசைகளைப் பயன்படுத்தி நிறுவ வேண்டும்."
+    },
+    plan: {
+      en: "Find the slopes of the sides meeting at A. A product of −1 shows that these two nonvertical lines are perpendicular.",
+      ta: "A-இல் சந்திக்கும் பக்கங்களின் சாய்வுகளைக் காண்க. இரு கோடுகளும் செங்குத்து அச்சுத் திசையில் இல்லை. அவற்றின் சாய்வுகளின் பெருக்கற்பலன் −1 எனில் அவை ஒன்றுக்கொன்று செங்குத்தானவை."
+    },
+    verify: {
+      en: "From A the two displacements are (1, 1) and (3, −3). Turning the first direction by a right angle gives a direction parallel to the second.",
+      ta: "A-இலிருந்து இரு இடப்பெயர்ச்சிகள் (1, 1), (3, −3). முதல் திசையைச் செங்கோண அளவு திருப்பினால் இரண்டாம் திசைக்கு இணையான திசை கிடைக்கும்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Calculate the side slopes", ta: "பக்கங்களின் சாய்வுகளைக் கணக்கிடுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-16': {
+    understand: {
+      en: "S and T are the midpoints of two sides sharing P. The proof must show both parallel directions and a factor of one half in length.",
+      ta: "P-ஐப் பொதுமுனையாகக் கொண்ட இரு பக்கங்களின் நடுப்புள்ளிகள் S, T. திசைகள் இணை என்பதையும் நீளம் பாதி என்பதையும் நிறுவ வேண்டும்."
+    },
+    plan: {
+      en: "Average the coordinates to express S and T. Their coordinate difference is half the difference from Q to R. Use this for the direction, including the vertical case, and for the distance.",
+      ta: "ஆயத்தொலைகளின் சராசரியைக் கொண்டு S, T-ஐ எழுதுக. அவற்றின் ஆயத்தொலை வேறுபாடு Q-இலிருந்து R-க்கான வேறுபாட்டில் பாதி. செங்குத்து நிலையையும் உள்ளடக்கித் திசையையும் தொலைவையும் காண இதைப் பயன்படுத்துக."
+    },
+    verify: {
+      en: "The midpoint-to-midpoint displacement has half the horizontal and half the vertical change of QR. This makes its direction identical and its length half, including when the horizontal change is zero.",
+      ta: "நடுப்புள்ளிகளுக்கு இடையிலான கிடைமட்ட, செங்குத்து மாற்றங்கள் QR-இன் உரிய மாற்றங்களில் பாதி. கிடைமட்ட மாற்றம் பூச்சியமாக இருக்கும்போதும் திசை ஒன்றே, நீளம் பாதி."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Write the side midpoint coordinates", ta: "பக்க நடுப்புள்ளிகளின் ஆயத்தொலைகளை எழுதுதல்" } },
+      { indexes: [2], marks: 2 },
+      { indexes: [3, 4], marks: 2 }
+    ]
+  },
+  'c10-5-example-5-17': {
+    understand: {
+      en: "Both lines must contain (5, 7). A horizontal line keeps the second coordinate fixed, and a vertical line keeps the first fixed.",
+      ta: "இரு கோடுகளும் (5, 7) வழியே செல்ல வேண்டும். கிடைமட்டக் கோட்டில் இரண்டாம் ஆயத்தொலை மாறாது. செங்குத்துக் கோட்டில் முதல் ஆயத்தொலை மாறாது."
+    },
+    plan: {
+      en: "Use the point's vertical coordinate for the horizontal line and its horizontal coordinate for the vertical line.",
+      ta: "கிடைமட்டக் கோட்டிற்குப் புள்ளியின் செங்குத்து ஆயத்தொலையையும் செங்குத்துக் கோட்டிற்குப் புள்ளியின் கிடைமட்ட ஆயத்தொலையையும் பயன்படுத்துக."
+    },
+    verify: {
+      en: "The point (5, 7) satisfies both equations. The first line also contains (0, 7), while the second contains (5, 0), confirming their directions.",
+      ta: "(5, 7) இரு சமன்பாடுகளையும் நிறைவு செய்கிறது. முதல் கோட்டில் (0, 7), இரண்டாம் கோட்டில் (5, 0) ஆகியவையும் அமைவதால் திசைகள் உறுதியாகின்றன."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Find the line parallel to the horizontal axis", ta: "கிடைமட்ட அச்சுக்கு இணையான கோட்டைக் காணுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-18': {
+    understand: {
+      en: "Both parts give a vertical intercept. The first gives a slope directly, while the second gives an inclination.",
+      ta: "இரு பகுதிகளிலும் செங்குத்து வெட்டுத்துண்டு தரப்பட்டுள்ளது. முதலாவது நேரடியாகச் சாய்வையும் இரண்டாவது சாய்வுக்கோணத்தையும் தருகிறது."
+    },
+    plan: {
+      en: "Insert the slope and intercept in slope-intercept form. In the second part first take the tangent of 45 degrees.",
+      ta: "சாய்வு, வெட்டுத்துண்டு ஆகியவற்றைச் சாய்வு வெட்டுத்துண்டு வடிவில் பிரதியிடுக. இரண்டாம் பகுதியில் முதலில் 45 பாகையின் டேஞ்சன்டைக் காண்க."
+    },
+    verify: {
+      en: "The first equation has vertical intercept −9 and rises five units for one unit to the right. The second intercept is 11 and has equal rise and run, matching 45 degrees.",
+      ta: "முதற் சமன்பாட்டின் செங்குத்து வெட்டுத்துண்டு −9. வலப்புறம் ஓர் அலகுக்கு ஐந்து அலகுகள் உயர்கிறது. இரண்டாம் வெட்டுத்துண்டு 11. செங்குத்து, கிடைமட்ட மாற்றங்கள் சமம் என்பதால் 45 பாகைக்குப் பொருந்துகிறது."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Use the given slope and intercept", ta: "தரப்பட்ட சாய்வு, வெட்டுத்துண்டைப் பயன்படுத்துதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-19': {
+    understand: {
+      en: "The slope and vertical intercept can be read once the vertical coordinate is written by itself.",
+      ta: "செங்குத்து ஆயத்தொலையைத் தனியே எழுதியபின் சாய்வையும் செங்குத்து வெட்டுத்துண்டையும் காணலாம்."
+    },
+    plan: {
+      en: "Move the vertical term to the other side and divide by seven. The horizontal coefficient is the slope and the constant is the intercept.",
+      ta: "செங்குத்து உறுப்பை மறுபக்கத்திற்கு மாற்றி ஏழால் வகுக்கவும். கிடைமட்ட ஆயத்தொலையின் கெழு சாய்வு, மாறா உறுப்பு வெட்டுத்துண்டு."
+    },
+    verify: {
+      en: "At horizontal coordinate zero the source equation gives six sevenths. Moving seven units right then raises the vertical coordinate by eight units.",
+      ta: "கிடைமட்ட ஆயத்தொலை பூச்சியம் எனில் மூலச் சமன்பாடு ஏழில் ஆறைத் தருகிறது. பின்னர் ஏழு அலகுகள் வலப்புறம் நகர்ந்தால் செங்குத்து ஆயத்தொலை எட்டு அலகுகள் அதிகரிக்கும்."
+    },
+    historicalMarks: 2,
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Isolate the vertical coordinate", ta: "செங்குத்து ஆயத்தொலையைத் தனியே எழுதுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-20': {
+    understand: {
+      en: "The horizontal axis measures Celsius and the vertical axis measures Fahrenheit. The vertical intercept is the Fahrenheit reading at zero Celsius.",
+      ta: "கிடைமட்ட அச்சு செல்சியஸையும் செங்குத்து அச்சு ஃபாரன்ஹீட்டையும் அளக்கிறது. செல்சியஸ் பூச்சியமாக இருக்கும்போது கிடைக்கும் ஃபாரன்ஹீட் மதிப்பே செங்குத்து வெட்டுத்துண்டு."
+    },
+    plan: {
+      en: "Use the two plotted points to find the change in Fahrenheit per Celsius degree. Write the conversion line and substitute 25 for Celsius.",
+      ta: "ஒரு செல்சியஸ் பாகைக்கு ஏற்படும் ஃபாரன்ஹீட் மாற்றத்தைக் காண வரைபடத்தின் இரு புள்ளிகளைப் பயன்படுத்துக. மாற்றக் கோட்டின் சமன்பாட்டை எழுதி செல்சியஸுக்கு 25-ஐப் பிரதியிடுக."
+    },
+    verify: {
+      en: "Going from 20 to 25 Celsius adds five Celsius degrees. At the computed rate it adds nine Fahrenheit degrees, giving 77 from the known value 68.",
+      ta: "20 முதல் 25 செல்சியஸ் வரை ஐந்து பாகைகள் கூடுகின்றன. கணக்கிட்ட விகிதத்தில் ஃபாரன்ஹீட் ஒன்பது பாகைகள் கூடுகின்றன. தரப்பட்ட 68-இலிருந்து 77 கிடைக்கிறது."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 2, title: { en: "Find the conversion slope and intercept", ta: "மாற்றத்திற்கான சாய்வு, வெட்டுத்துண்டைக் காணுதல்" } },
+      { indexes: [2], marks: 1 },
+      { indexes: [3, 4], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-21': {
+    understand: {
+      en: "One given point fixes where the line lies, and the given negative slope fixes its direction.",
+      ta: "தரப்பட்ட புள்ளி கோட்டின் இடத்தை நிர்ணயிக்கிறது. கொடுக்கப்பட்ட குறைச் சாய்வு அதன் திசையை நிர்ணயிக்கிறது."
+    },
+    plan: {
+      en: "Substitute the coordinates and slope in the point-slope form. Multiply through by seven and collect the terms.",
+      ta: "ஆயத்தொலைகளையும் சாய்வையும் புள்ளிச் சாய்வு வடிவில் பிரதியிடுக. ஏழால் பெருக்கி உறுப்புகளைத் தொகுக்கவும்."
+    },
+    verify: {
+      en: "The equation contains (3, −4). Moving seven units right along it lowers the vertical coordinate by five, as the given slope requires.",
+      ta: "சமன்பாடு (3, −4) புள்ளியை நிறைவு செய்கிறது. அதில் ஏழு அலகுகள் வலப்புறம் நகரும்போது செங்குத்து ஆயத்தொலை ஐந்து அலகுகள் குறைகிறது. இது தரப்பட்ட சாய்வுடன் பொருந்துகிறது."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Use the point-slope form", ta: "புள்ளிச் சாய்வு வடிவைப் பயன்படுத்துதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-22': {
+    understand: {
+      en: "The two points B and C determine the known line. The new line must go through A and be perpendicular to that line.",
+      ta: "B, C புள்ளிகள் தெரிந்த கோட்டை நிர்ணயிக்கின்றன. புதிய கோடு A வழியாகச் சென்று அக்கோட்டிற்குச் செங்குத்தாக வேண்டும்."
+    },
+    plan: {
+      en: "Find the slope of BC and use its negative reciprocal through A. Substitute the point in point-slope form.",
+      ta: "BC-இன் சாய்வைக் கண்டு அதன் குறியெதிர்த் தலைகீழியை A வழியாகச் செல்லும் கோட்டிற்குப் பயன்படுத்துக. புள்ளிச் சாய்வு வடிவில் A-ஐப் பிரதியிடுக."
+    },
+    verify: {
+      en: "The new line contains A. The two direction vectors (1, 1) and (1, −1) have zero dot product, which checks the right angle shown in the figure.",
+      ta: "புதிய கோடு A-ஐக் கொண்டுள்ளது. (1, 1), (1, −1) ஆகிய திசை இடப்பெயர்ச்சிகளின் ஒத்த உறுப்புப் பெருக்கல்களின் கூட்டுத்தொகை பூச்சியம். படத்தில் உள்ள செங்கோணம் உறுதியாகிறது."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Find the perpendicular slope", ta: "செங்குத்துக் கோட்டின் சாய்வைக் காணுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
   'c10-5-ex5-1-q1-i': {
     understand: {
       en: 'The exercise gives three vertices of a triangle and asks for its area in square units. The negative coordinates locate points to the left of or below the origin.',

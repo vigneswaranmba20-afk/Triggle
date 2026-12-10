@@ -1,6 +1,6 @@
 # Chapter 5 · Coordinate Geometry
 
-One hundred nine routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
+One hundred nineteen routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
 
 The revised 2025 books are the English PDF with Drive ID `13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of` and the Tamil PDF with Drive ID `1BLAJHjMzbBuYesS2qL6NDEl7Tf3xmNBC`. The source hashes are recorded in the [edition manifest](../trace/g10-2025-complete-inventory.json).
 
@@ -91,7 +91,7 @@ All 97 canonical Chapter 5 exercise and MCQ student routes now have bilingual ov
 
 ## Worked Examples 5.3–5.12
 
-These 10 examples were checked on both 2025 books' page images. Both standard mode and detailed mode use the checked coordinate derivations, and the original student route IDs retain their figures and history.
+These 10 examples were checked on both 2025 books' page images. Both exam mode and detailed mode use the checked coordinate derivations, and the original student route IDs retain their figures and history.
 
 | Examples | English printed / PDF | Tamil printed / PDF | Independent check |
 | --- | --- | --- | --- |
@@ -101,4 +101,18 @@ These 10 examples were checked on both 2025 books' page images. Both standard mo
 | 5.8–5.9 | 217 / 223 | 224 / 230 | Special-angle tangent ratios give the two Example 5.8 results. Exact coordinate differences yield slopes one third and negative three twenty-sixths for the first two Example 5.9 pairs. The third pair has zero horizontal displacement, so slope is undefined. |
 | 5.10–5.12 | 218 / 224 | 224–225 / 230–231 | The two Example 5.10 direction vectors have dot product zero. The Example 5.11 slopes agree while the two heights at x = 12 differ. In Example 5.12 the third point is the midpoint of the first two, confirming the plot and collinearity. |
 
-Example 5.6 retains two exact five-mark exam appearances (March 2026 Q35 and March 2023 Q36). Example 5.11 retains the two-mark July 2024 supplementary Q21 appearance. The Example 5.9 history tag applies to part (iii) only and does not determine the total for the grouped worked example. The remaining allocations are suggested. The combined candidate now covers all 97 exercise routes and Examples 5.1–5.12. Examples 5.13–5.37 remain pending.
+Example 5.6 retains two exact five-mark exam appearances (March 2026 Q35 and March 2023 Q36). Example 5.11 retains the two-mark July 2024 supplementary Q21 appearance. The Example 5.9 history tag applies to part (iii) only and does not determine the total for the grouped worked example. The remaining allocations are suggested. Later worked-example batches are recorded below.
+
+## Worked Examples 5.13–5.22
+
+These 10 examples were checked on the paired 2025 source page images. Source locations below include continuation pages where needed. The existing plots retain their checked labels and geometry.
+
+| Examples | English printed / PDF | Tamil printed / PDF | Independent check |
+| --- | --- | --- | --- |
+| 5.13–5.15 | 218–219 / 224–225 | 225–226 / 231–232 | Example 5.13 has horizontal opposite sides and opposite-signed slopes on the other pair. Example 5.14 gains 6 crores from 2015 to 2030 at the stated linear rate, confirming 106. The plot's translated grid labels map to the source years and population values. Example 5.15 uses slopes and perpendicular directions, as requested. |
+| 5.16 | 220 / 226 | 226–227 / 232–233 | Subtracting the midpoint coordinates gives half the displacement from Q to R. This verifies direction and the scale in length, including the vertical case. The retained diagram places each midpoint precisely halfway along its side. |
+| 5.17–5.18 | 222 / 228 | 229 / 235 | In 5.17, the source Tamil working repeats b = 7 in the vertical-line part, but then correctly gives x = 5. The original prompt is retained and the overlay uses the correct fixed coordinate. In 5.18, the standard-form equations return the two signed intercepts and the slopes 5 and 1. |
+| 5.19–5.20 | 223 / 229 | 230 / 236 | Exact substitutions confirm the Example 5.19 slope and intercept. From 20 to 25 Celsius the five-unit horizontal change increases Fahrenheit by 9, confirming 77. The plotted coordinates match the source conversion data. |
+| 5.21–5.22 | 224 / 230 | 231 / 237 | Point substitution and direction displacements check both equations. In 5.22 opposite unit slopes give a right angle, matching the retained schematic. |
+
+Example 5.19 retains the July 2026 supplementary Q24 match for two historical marks. The remaining allocations are suggested practice marks. The cumulative overlay covers all 97 exercises and Examples 5.1–5.22. Examples 5.23–5.37 remain pending.
