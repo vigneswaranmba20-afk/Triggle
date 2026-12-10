@@ -98,7 +98,7 @@ jobs:
     timeout-minutes: 55
     strategy:
       fail-fast: false
-      max-parallel: 6
+      max-parallel: 10
       matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
     steps:
       - run: echo "LANE_STARTED_MS=$(date +%s%3N)" >> "$GITHUB_ENV"
