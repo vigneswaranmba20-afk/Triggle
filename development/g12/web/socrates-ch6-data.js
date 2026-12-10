@@ -15871,5 +15871,2943 @@ window.SocratesGrade12 = {
       "question": "16",
       "marks": 1
     }
+  },
+  "g12-ch9-example-9.1": {
+    "diagram": null,
+    "planEn": "Each Riemann sum adds five rectangle areas. Keep the width fixed and change only the point used for each height: left endpoint, right endpoint or midpoint.",
+    "planTa": "ஒவ்வொரு ரீமன் கூட்டலும் ஐந்து செவ்வகங்களின் பரப்புகளைச் சேர்க்கிறது. அகலத்தை மாற்றாமல், உயரத்தைக் காண இடதுமுனை, வலதுமுனை அல்லது நடுப்புள்ளியைப் பயன்படுத்துக.",
+    "checkEn": "The exact integral is «1/24\\approx0.04167». Since «x^2» increases here, the left sum is smaller and the right sum is larger. The midpoint value is the closest of these three estimates.",
+    "checkTa": "சரியான தொகை மதிப்பு «1/24\\approx0.04167». இங்கு «x^2» அதிகரிப்பதால் இடதுமுனைக் கூட்டல் குறைவாகவும் வலதுமுனைக் கூட்டல் அதிகமாகவும் உள்ளது. இம்மூன்றில் நடுப்புள்ளி மதிப்பு மிக அருகில் உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Divide the interval into five equal pieces. Each rectangle has width 0.1.",
+        "ta": "இடைவெளியை ஐந்து சமப் பகுதிகளாகப் பிரிக்க. ஒவ்வொரு செவ்வகத்தின் அகலமும் 0.1.",
+        "math": [
+          "\\Delta x=\\frac{0.5-0}{5}=0.1",
+          "x_r=0.1r\\quad(r=0,1,\\ldots,5)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "(i) For left endpoints, use 0 through 0.4. Square each point to obtain its height, then multiply the sum of heights by the width.",
+        "ta": "(i) இடதுமுனைகளுக்கு 0 முதல் 0.4 வரை எடுத்துக்கொள்க. ஒவ்வொரு புள்ளியையும் வர்க்கப்படுத்தி உயரம் கண்டு, உயரங்களின் கூட்டலை அகலத்தால் பெருக்குக.",
+        "math": [
+          "L_5=0.1\\sum_{r=0}^{4}(0.1r)^2",
+          "L_5=0.1(0+0.01+0.04+0.09+0.16)",
+          "L_5=0.03"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "(ii) For right endpoints, use 0.1 through 0.5. The width is still 0.1.",
+        "ta": "(ii) வலதுமுனைகளுக்கு 0.1 முதல் 0.5 வரை எடுத்துக்கொள்க. அகலம் மீண்டும் 0.1 ஆகும்.",
+        "math": [
+          "R_5=0.1\\sum_{r=1}^{5}(0.1r)^2",
+          "R_5=0.1(0.01+0.04+0.09+0.16+0.25)",
+          "R_5=0.055"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "(iii) The midpoints lie halfway across each piece. Use their squared values as heights and report all three estimates.",
+        "ta": "(iii) ஒவ்வொரு பகுதியின் நடுவிலும் நடுப்புள்ளி உள்ளது. அவற்றின் வர்க்கங்களை உயரங்களாகக் கொண்டு மூன்று தோராய மதிப்புகளையும் எழுதுக.",
+        "math": [
+          "m_r=0.05+0.1r\\quad(r=0,\\ldots,4)",
+          "M_5=0.1\\sum_{r=0}^{4}m_r^2",
+          "\\sum_{r=0}^{4}m_r^2=0.4125",
+          "M_5=0.04125",
+          "L_5=0.03,\\quad R_5=0.055",
+          "M_5=0.04125"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.2": {
+    "diagram": null,
+    "planEn": "Build the integral from right-endpoint rectangles on the unit interval. The sum of the first n natural numbers will turn the Riemann sum into an expression whose limit is easy.",
+    "planTa": "அலகு இடைவெளியில் வலதுமுனைச் செவ்வகங்களால் தொகையை அமைக்க. முதல் n இயல் எண்களின் கூட்டல் வாய்பாடு ரீமன் கூட்டலை எளிய எல்லையாக மாற்றும்.",
+    "checkEn": "Direct integration gives «[x^2/2]_0^1=1/2», agreeing with the limit of the sums. It is also the area of a right triangle with base and height one.",
+    "checkTa": "நேரடித் தொகையிடலில் «[x^2/2]_0^1=1/2» கிடைக்கிறது; இது கூட்டல்களின் எல்லையுடன் பொருந்துகிறது. அடியும் உயரமும் ஒன்று உள்ள செங்கோண முக்கோணத்தின் பரப்பும் இதுவே.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use n equal subintervals. The right endpoint of the rth piece is r/n.",
+        "ta": "n சமப் பகுதி இடைவெளிகளை எடுக்க. r-ஆவது பகுதியின் வலதுமுனை r/n ஆகும்.",
+        "math": [
+          "\\Delta x=\\frac1n,\\quad x_r=\\frac rn",
+          "S_n=\\frac1n\\sum_{r=1}^{n}\\frac rn"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Replace the finite sum by its formula and simplify before taking the limit.",
+        "ta": "முடிவுறு கூட்டலுக்கான வாய்பாட்டைப் பயன்படுத்தி, எல்லை காண்பதற்கு முன் சுருக்குக.",
+        "math": [
+          "\\sum_{r=1}^{n}r=\\frac{n(n+1)}2",
+          "S_n=\\frac{n(n+1)}{2n^2}",
+          "S_n=\\frac12\\left(1+\\frac1n\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "As n increases without bound, the rectangle width tends to zero and the Riemann sum tends to the integral.",
+        "ta": "n எல்லையின்றி அதிகரிக்கும்போது செவ்வக அகலம் பூச்சியத்தை அணுகும்; ரீமன் கூட்டல் தொகை மதிப்பை அணுகும்.",
+        "math": [
+          "\\int_0^1x\\,dx=\\lim_{n\\to\\infty}S_n",
+          "\\int_0^1x\\,dx=\\frac12"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.3": {
+    "diagram": null,
+    "planEn": "Use right endpoints on n equal pieces. Cubing the endpoint introduces the sum of cubes, whose closed form lets us take the limit.",
+    "planTa": "n சமப் பகுதிகளில் வலதுமுனைகளைப் பயன்படுத்துக. முனைப்புள்ளியின் முப்படியால் முப்படிகளின் கூட்டல் கிடைக்கும்; அதன் வாய்பாட்டைக் கொண்டு எல்லை காணலாம்.",
+    "checkEn": "The antiderivative «x^4/4» gives the same value «1/4». For finite n the right sum is larger, as expected because «x^3» increases on this interval.",
+    "checkTa": "எதிர்வகைக்கெழு «x^4/4» இதே «1/4» மதிப்பைத் தருகிறது. இவ்விடைவெளியில் «x^3» அதிகரிப்பதால் முடிவுறு n-க்கான வலதுமுனைக் கூட்டல் இதைவிட அதிகமாக உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write each rectangle area as its width times the cube of its right endpoint.",
+        "ta": "ஒவ்வொரு செவ்வகப் பரப்பையும் அகலம் பெருக்கல் வலதுமுனையின் முப்படி என எழுதுக.",
+        "math": [
+          "\\Delta x=\\frac1n,\\quad x_r=\\frac rn",
+          "S_n=\\frac1{n^4}\\sum_{r=1}^{n}r^3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the sum-of-cubes identity and cancel the powers of n.",
+        "ta": "முப்படிகளின் கூட்டல் முற்றொருமையைப் பயன்படுத்தி n-இன் அடுக்குகளைச் சுருக்குக.",
+        "math": [
+          "\\sum_{r=1}^{n}r^3=\\left[\\frac{n(n+1)}2\\right]^2",
+          "S_n=\\frac14\\left(1+\\frac1n\\right)^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take the limit as the partition becomes finer.",
+        "ta": "பிரிப்பு மேலும் நுண்ணியதாகும்போது எல்லையைக் காண்க.",
+        "math": [
+          "\\int_0^1x^3\\,dx=\\lim_{n\\to\\infty}S_n",
+          "\\int_0^1x^3\\,dx=\\frac14"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.4": {
+    "diagram": null,
+    "planEn": "The interval begins at 1, so the right endpoints must include that shift. Expand the quadratic at those points, then use the sums of integers and squares.",
+    "planTa": "இடைவெளி 1-இல் தொடங்குவதால் வலதுமுனைகளில் அந்த நகர்வைச் சேர்க்க வேண்டும். அப்புள்ளிகளில் இருபடிச் சார்பை விரித்து இயல் எண்கள் மற்றும் வர்க்கங்களின் கூட்டல்களைப் பயன்படுத்துக.",
+    "checkEn": "Using an antiderivative gives «[2x^3/3+3x]_1^4=51». This independently checks both the shifted endpoints and the factor «3/n» in the rectangle width.",
+    "checkTa": "எதிர்வகைக்கெழுவால் «[2x^3/3+3x]_1^4=51» கிடைக்கிறது. இது நகர்த்தப்பட்ட முனைப்புள்ளிகளையும் செவ்வக அகலத்திலுள்ள «3/n» காரணியையும் தனியாகச் சரிபார்க்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Calculate the width and the rth right endpoint on [1,4].",
+        "ta": "[1,4]-இல் அகலத்தையும் r-ஆவது வலதுமுனையையும் காண்க.",
+        "math": [
+          "\\Delta x=\\frac{4-1}{n}=\\frac3n",
+          "x_r=1+\\frac{3r}{n}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the endpoint into the quadratic and collect the constant, linear and square terms.",
+        "ta": "இருபடிச் சார்பில் முனைப்புள்ளியைப் பிரதியிட்டு மாறிலி, நேரியல் மற்றும் வர்க்க உறுப்புகளைத் தொகுக்க.",
+        "math": [
+          "f(x_r)=2\\left(1+\\frac{3r}{n}\\right)^2+3",
+          "f(x_r)=5+\\frac{12r}{n}+\\frac{18r^2}{n^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply by the width and split the finite sum into three simpler sums.",
+        "ta": "அகலத்தால் பெருக்கி முடிவுறு கூட்டலை மூன்று எளிய கூட்டல்களாகப் பிரிக்க.",
+        "math": [
+          "S_n=\\frac3n\\sum_{r=1}^{n}f(x_r)",
+          "\\begin{aligned}S_n={}&15+\\frac{36}{n^2}\\sum_{r=1}^{n}r\\\\&+\\frac{54}{n^3}\\sum_{r=1}^{n}r^2\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Insert the standard formulas. Each term now has a finite limit.",
+        "ta": "கூட்டல் வாய்பாடுகளைப் பிரதியிடுக. இப்போது ஒவ்வொரு உறுப்புக்கும் முடிவுறு எல்லை உள்ளது.",
+        "math": [
+          "\\sum r=\\frac{n(n+1)}2",
+          "\\sum r^2=\\frac{n(n+1)(2n+1)}6",
+          "\\begin{aligned}S_n={}&15+18\\left(1+\\frac1n\\right)\\\\&+9\\left(1+\\frac1n\\right)\\left(2+\\frac1n\\right)\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Let n tend to infinity; every term containing 1/n vanishes.",
+        "ta": "n முடிவிலியை அணுகட்டும்; 1/n உள்ள உறுப்புகள் பூச்சியத்தை அணுகும்.",
+        "math": [
+          "\\lim_{n\\to\\infty}S_n=15+18+18",
+          "\\int_1^4(2x^2+3)\\,dx=51"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.5": {
+    "diagram": null,
+    "planEn": "Integrate the polynomial term by term. The definite integral is the antiderivative at the upper limit minus its value at the lower limit.",
+    "planTa": "பல்லுறுப்புக்கோவையை உறுப்பு வாரியாகத் தொகையிடுக. மேல் எல்லையின் எதிர்வகைக்கெழு மதிப்பிலிருந்து கீழ் எல்லையின் மதிப்பைக் கழித்தால் வரையறுத்த தொகை கிடைக்கும்.",
+    "checkEn": "Differentiating «x^3-2x^2+5x» returns «3x^2-4x+5». Also «3x^2-4x+5=3(x-2/3)^2+11/3» is positive, consistent with the positive integral.",
+    "checkTa": "«x^3-2x^2+5x»-ஐ வகையிட்டால் «3x^2-4x+5» மீண்டும் கிடைக்கும். மேலும் «3x^2-4x+5=3(x-2/3)^2+11/3» நேர்மமானது; நேர்மத் தொகை மதிப்புடன் இது பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the power rule separately to all three terms.",
+        "ta": "மூன்று உறுப்புகளுக்கும் தனித்தனியாக அடுக்கு விதியைப் பயன்படுத்துக.",
+        "math": [
+          "F(x)=x^3-2x^2+5x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate both endpoints, retaining the subtraction of the lower endpoint.",
+        "ta": "கீழ் எல்லையின் மதிப்பைக் கழிப்பதை நினைவில் கொண்டு இரு எல்லைகளிலும் மதிப்பிடுக.",
+        "math": [
+          "F(3)=27-18+15=24",
+          "F(0)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the lower value from the upper value.",
+        "ta": "மேல் எல்லையின் மதிப்பிலிருந்து கீழ் எல்லையின் மதிப்பைக் கழிக்க.",
+        "math": [
+          "I=F(3)-F(0)",
+          "\\int_0^3(3x^2-4x+5)\\,dx=24"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "July 2024",
+      "question": "40",
+      "marks": 3
+    }
+  },
+  "g12-ch9-example-9.6": {
+    "diagram": null,
+    "planEn": "Split the numerator. The term containing x is a multiple of the denominator’s derivative; the constant term has the standard inverse-tangent form. All logarithms here are natural.",
+    "planTa": "தொகுதியைப் பிரிக்க. x உள்ள உறுப்பு பகுதியின் வகைக்கெழுவின் மடங்காகும்; மாறிலி உறுப்பு நேர்மாறு டேன்ஜன்ட் வடிவில் உள்ளது. இங்குள்ள மடக்கைகள் இயற்கை மடக்கைகள்.",
+    "checkEn": "Differentiating the logarithmic term gives «2x/(5x^2+9)», while differentiating the inverse-tangent term gives «7/(5x^2+9)». Their sum recovers the full integrand.",
+    "checkTa": "மடக்கை உறுப்பை வகையிட்டால் «2x/(5x^2+9)» கிடைக்கும்; நேர்மாறு டேன்ஜன்ட் உறுப்பை வகையிட்டால் «7/(5x^2+9)» கிடைக்கும். இரண்டின் கூட்டல் அசல் தொகையிடப்படும் சார்பாகும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Separate the two numerator terms so each integral has a recognizable form.",
+        "ta": "ஒவ்வொரு தொகையும் அறிந்த வடிவில் அமையத் தொகுதியின் இரு உறுப்புகளையும் பிரிக்க.",
+        "math": [
+          "A=\\int_0^1\\frac{2x}{5x^2+9}\\,dx",
+          "B=\\int_0^1\\frac{7}{5x^2+9}\\,dx",
+          "I=A+B"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The denominator has derivative 10x, so the logarithm needs the factor 1/5.",
+        "ta": "பகுதியின் வகைக்கெழு 10x என்பதால் மடக்கைக்கு 1/5 காரணி தேவை.",
+        "math": [
+          "A=\\frac15[\\log(5x^2+9)]_0^1",
+          "A=\\frac15\\log\\frac{14}{9}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Scale x to turn the denominator into a constant times one plus a square.",
+        "ta": "பகுதியை ஒரு மாறிலி பெருக்கல் ஒன்று கூட்டல் வர்க்கம் என்ற வடிவிற்கு மாற்ற x-ஐ அளவுமாற்றம் செய்க.",
+        "math": [
+          "t=\\frac{\\sqrt5x}{3}",
+          "B=\\frac7{3\\sqrt5}\\left[\\tan^{-1}t\\right]_0^{\\sqrt5/3}",
+          "B=\\frac7{3\\sqrt5}\\tan^{-1}\\frac{\\sqrt5}{3}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Combine the two evaluated parts. The denominator is positive throughout, so no singularity or logarithm sign issue occurs.",
+        "ta": "கணக்கிட்ட இரு பகுதிகளையும் சேர்க்க. பகுதி முழு இடைவெளியிலும் நேர்மமாக இருப்பதால் முறையற்ற முனைப்புள்ளியோ மடக்கையின் குறி சிக்கலோ இல்லை.",
+        "math": [
+          "\\begin{aligned}I={}&\\frac15\\log\\frac{14}{9}\\\\&+\\frac7{3\\sqrt5}\\tan^{-1}\\frac{\\sqrt5}{3}\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.7": {
+    "diagram": null,
+    "planEn": "A greatest-integer function stays constant between successive jumps. Locate the jump where 2x reaches one, then integrate the constant pieces.",
+    "planTa": "மீப்பெரு முழுஎண் சார்பு அடுத்தடுத்த தாவல்களுக்கு இடையில் மாறாமல் இருக்கும். 2x ஒன்று அடையும் புள்ளியில் பிரித்து மாறிலிப் பகுதிகளைத் தொகையிடுக.",
+    "checkEn": "The graph has height zero over the first half and height one over the second half, giving area «\\frac12». Changing the value at the isolated endpoint «x=1» does not change an integral.",
+    "checkTa": "முதல் பாதியில் உயரம் பூச்சியம்; அடுத்த பாதியில் உயரம் ஒன்று. எனவே பரப்பு «\\frac12». தனித்த முனைப்புள்ளி «x=1»-இன் மதிப்பு தொகை மதிப்பை மாற்றாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Determine the floor value on each interval. At x=1 the value is two, but this single point has zero width.",
+        "ta": "ஒவ்வொரு இடைவெளியிலும் மீப்பெரு முழுஎண் மதிப்பைக் காண்க. x=1-இல் மதிப்பு இரண்டு; ஆனால் அந்தத் தனிப்புள்ளிக்கு அகலம் இல்லை.",
+        "math": [
+          "\\lfloor2x\\rfloor=0\\quad(0\\le x<1/2)",
+          "\\lfloor2x\\rfloor=1\\quad(1/2\\le x<1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the areas of the two constant pieces.",
+        "ta": "இரு மாறிலிப் பகுதிகளின் பரப்புகளையும் சேர்க்க.",
+        "math": [
+          "I=\\int_0^{1/2}0\\,dx+\\int_{1/2}^{1}1\\,dx",
+          "I=0+\\left(1-\\frac12\\right)=\\frac12"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.8": {
+    "diagram": null,
+    "planEn": "The numerator is exactly the derivative of sec x. Substituting sec x therefore turns the integrand into the derivative of an inverse tangent.",
+    "planTa": "தொகுதி துல்லியமாக sec x-இன் வகைக்கெழுவாகும். எனவே sec x-ஐப் பிரதியிட்டால் நேர்மாறு டேன்ஜன்டின் வகைக்கெழு வடிவம் கிடைக்கும்.",
+    "checkEn": "By the chain rule, «d(\\tan^{-1}(\\sec x))/dx=\\sec x\\tan x/(1+\\sec^2x)». Both secant endpoint values are finite on the given interval.",
+    "checkTa": "சங்கிலி விதியால் «d(\\tan^{-1}(\\sec x))/dx=\\sec x\\tan x/(1+\\sec^2x)». கொடுக்கப்பட்ட இடைவெளியின் இரு முனைகளிலும் sec மதிப்புகள் முடிவுறுகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Choose the expression whose derivative appears in the numerator, and change both limits.",
+        "ta": "தொகுதியில் வகைக்கெழு உள்ள கோவையைப் பிரதியிட்டு இரு எல்லைகளையும் மாற்றுக.",
+        "math": [
+          "u=\\sec x,\\quad du=\\sec x\\tan x\\,dx",
+          "x=0\\Rightarrow u=1",
+          "x=\\pi/3\\Rightarrow u=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate with respect to the new variable.",
+        "ta": "புதிய மாறியைப் பொறுத்துத் தொகையிடுக.",
+        "math": [
+          "I=\\int_1^2\\frac{du}{1+u^2}",
+          "I=[\\tan^{-1}u]_1^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the endpoints and use the known value of the inverse tangent of one.",
+        "ta": "எல்லைகளில் மதிப்பிட்டு ஒன்றின் நேர்மாறு டேன்ஜன்ட் மதிப்பைப் பயன்படுத்துக.",
+        "math": [
+          "\\tan^{-1}1=\\frac\\pi4",
+          "I=\\tan^{-1}2-\\frac\\pi4"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.9": {
+    "diagram": null,
+    "planEn": "The integrand is undefined at zero, so begin at a positive lower limit and take a limit at the end. Substituting the square root removes the root from the denominator.",
+    "planTa": "பூச்சியத்தில் சார்பு வரையறுக்கப்படவில்லை. எனவே நேர்மக் கீழ் எல்லையில் தொடங்கி இறுதியில் எல்லை காண்க. வர்க்கமூலத்தைப் பிரதியிட்டால் பகுதியிலுள்ள மூலம் நீங்கும்.",
+    "checkEn": "For «x>0», the derivative of «2\\log(1+\\sqrt x)» is «1/(x+\\sqrt x)». Its limit at zero is zero, confirming convergence and the value «\\log16».",
+    "checkTa": "«x>0»-க்கு «2\\log(1+\\sqrt x)»-இன் வகைக்கெழு «1/(x+\\sqrt x)». பூச்சியத்தில் அதன் எல்லை பூச்சியம்; எனவே தொகை ஒருங்குவதும் «\\log16» மதிப்பும் உறுதியாகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Replace the singular lower endpoint by ε>0. Only after integration will ε tend to zero.",
+        "ta": "முறையற்ற கீழ் முனைக்கு பதிலாக ε>0 எடுக்க. தொகையிட்ட பிறகே ε பூச்சியத்தை அணுகட்டும்.",
+        "math": [
+          "I=\\lim_{\\varepsilon\\to0^+}I_\\varepsilon",
+          "I_\\varepsilon=\\int_\\varepsilon^9\\frac{dx}{x+\\sqrt x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set u equal to the square root. Because u is positive on the truncated interval, cancel its common factor safely.",
+        "ta": "u-ஐ வர்க்கமூலமாக எடுக்க. குறுக்கப்பட்ட இடைவெளியில் u நேர்மமாக இருப்பதால் பொதுக் காரணியைச் சுருக்கலாம்.",
+        "math": [
+          "u=\\sqrt x,\\quad dx=2u\\,du",
+          "I_\\varepsilon=\\int_{\\sqrt\\varepsilon}^{3}\\frac{2u}{u^2+u}\\,du",
+          "I_\\varepsilon=2\\int_{\\sqrt\\varepsilon}^{3}\\frac{du}{1+u}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the logarithm and then pass to the lower-endpoint limit.",
+        "ta": "மடக்கையை மதிப்பிட்டு பின்னர் கீழ் முனையின் எல்லையைக் காண்க.",
+        "math": [
+          "I_\\varepsilon=2\\log4-2\\log(1+\\sqrt\\varepsilon)",
+          "I=2\\log4=\\log16"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.10": {
+    "diagram": null,
+    "planEn": "Resolve the rational function into two simple fractions. Each then integrates to a logarithm, and the definite endpoints combine into a logarithm of a ratio.",
+    "planTa": "விகிதமுறு சார்பை இரு எளிய பகுதிப்பின்னங்களாகப் பிரிக்க. ஒவ்வொன்றின் தொகையும் மடக்கையாகும்; எல்லை மதிப்புகள் ஒரு விகிதத்தின் மடக்கையாக இணையும்.",
+    "checkEn": "Recombining «-1/(x+1)+2/(x+2)» gives numerator «-(x+2)+2(x+1)=x». This verifies the decomposition; the final logarithm is positive because «32/27>1».",
+    "checkTa": "«-1/(x+1)+2/(x+2)»-ஐ இணைத்தால் தொகுதி «-(x+2)+2(x+1)=x». இதனால் பகுதிப்பின்னப் பிரிப்பு சரிபார்க்கப்படுகிறது; «32/27>1» என்பதால் இறுதி மடக்கை நேர்மமானது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find constants A and B by equating coefficients in the numerator.",
+        "ta": "தொகுதியின் கெழுக்களை ஒப்பிட்டு A, B மாறிலிகளைக் காண்க.",
+        "math": [
+          "x=A(x+2)+B(x+1)",
+          "A+B=1,\\quad2A+B=0",
+          "A=-1,\\quad B=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the two fractions. Their denominators are positive from 1 to 2.",
+        "ta": "இரு பின்னங்களையும் தொகையிடுக. 1 முதல் 2 வரை அவற்றின் பகுதிகள் நேர்மமானவை.",
+        "math": [
+          "I=\\int_1^2\\left(-\\frac1{x+1}+\\frac2{x+2}\\right)dx",
+          "F(x)=-\\log(x+1)+2\\log(x+2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the upper and lower endpoints, then combine the logarithms.",
+        "ta": "மேல் மற்றும் கீழ் எல்லைகளைப் பிரதியிட்டு மடக்கைகளை இணைக்க.",
+        "math": [
+          "F(2)=\\log\\frac{16}{3}",
+          "F(1)=\\log\\frac92",
+          "I=\\log\\frac{16}{3}-\\log\\frac92",
+          "I=\\log\\frac{32}{27}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.11": {
+    "diagram": null,
+    "planEn": "Use one plus sine as the new variable; its derivative supplies the cosine in the numerator. The remaining fraction splits into two logarithmic terms.",
+    "planTa": "ஒன்று கூட்டல் சைனைப் புதிய மாறியாக எடுக்க; அதன் வகைக்கெழு தொகுதியிலுள்ள கோசைனைத் தருகிறது. மீதமுள்ள பின்னம் இரு மடக்கை உறுப்புகளாகப் பிரியும்.",
+    "checkEn": "The identity «1/u-1/(u+1)=1/[u(u+1)]» verifies the partial fractions. Applying the chain rule to «\\log[(1+\\sin\\theta)/(2+\\sin\\theta)]» recovers the original integrand.",
+    "checkTa": "«1/u-1/(u+1)=1/[u(u+1)]» என்ற முற்றொருமை பகுதிப்பின்னங்களைச் சரிபார்க்கிறது. «\\log[(1+\\sin\\theta)/(2+\\sin\\theta)]»-க்கு சங்கிலி விதியைப் பயன்படுத்தினால் அசல் சார்பு கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Change the variable and both endpoints.",
+        "ta": "மாறியையும் இரு எல்லைகளையும் மாற்றுக.",
+        "math": [
+          "u=1+\\sin\\theta,\\quad du=\\cos\\theta\\,d\\theta",
+          "\\theta=0\\Rightarrow u=1",
+          "\\theta=\\pi/2\\Rightarrow u=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Resolve the reciprocal product into a difference.",
+        "ta": "பெருக்கலின் தலைகீழியை இரு பின்னங்களின் வேறுபாடாக எழுதுக.",
+        "math": [
+          "I=\\int_1^2\\frac{du}{u(u+1)}",
+          "\\frac1{u(u+1)}=\\frac1u-\\frac1{u+1}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the logarithmic antiderivative. Keep the lower endpoint inside the subtraction.",
+        "ta": "மடக்கை எதிர்வகைக்கெழுவை மதிப்பிடுக. கீழ் எல்லையின் மதிப்பைக் கழிக்க மறவாதீர்.",
+        "math": [
+          "I=\\left[\\log\\frac{u}{u+1}\\right]_1^2",
+          "I=\\log\\frac23-\\log\\frac12",
+          "I=\\log\\frac43"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.12": {
+    "diagram": null,
+    "planEn": "The upper limit is «1/\\sqrt2». Substitute «x=\\sin u» so the inverse sine becomes u and the root denominator becomes a trigonometric power. Then integrate by parts.",
+    "planTa": "மேல் எல்லை «1/\\sqrt2». «x=\\sin u» எனப் பிரதியிட்டால் நேர்மாறு சைன் u ஆகவும் மூலமுள்ள பகுதி முக்கோணவியல் அடுக்காகவும் மாறும். பின்னர் பகுதித் தொகையிடுக.",
+    "checkEn": "Differentiating «u\\tan u+\\log(\\cos u)» gives «u\\sec^2u» because the two tangent terms cancel. The limits «0,\\pi/4» follow from the actual upper bound «1/\\sqrt2».",
+    "checkTa": "«u\\tan u+\\log(\\cos u)»-ஐ வகையிட்டால் இரு டேன்ஜன்ட் உறுப்புகள் நீங்கி «u\\sec^2u» கிடைக்கும். உண்மையான மேல் எல்லை «1/\\sqrt2»-இலிருந்து «0,\\pi/4» எல்லைகள் கிடைக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Choose the inverse-sine variable and change the limits. Cosine is positive throughout this new interval.",
+        "ta": "நேர்மாறு சைனை மாறியாகத் தேர்ந்தெடுத்து எல்லைகளை மாற்றுக. புதிய இடைவெளி முழுவதும் கோசைன் நேர்மமானது.",
+        "math": [
+          "u=\\sin^{-1}x,\\quad x=\\sin u",
+          "dx=\\cos u\\,du",
+          "0\\le u\\le\\frac\\pi4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Replace the denominator using the positive cosine. The transformed integral is a product suitable for integration by parts.",
+        "ta": "நேர்மக் கோசைனைப் பயன்படுத்திப் பகுதியை மாற்றுக. மாற்றப்பட்ட தொகை பகுதித் தொகையிடலுக்குப் பொருத்தமான பெருக்கலாகும்.",
+        "math": [
+          "(1-x^2)^{3/2}=\\cos^3u",
+          "I=\\int_0^{\\pi/4}u\\sec^2u\\,du"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate u and integrate the secant square. The remaining tangent integral produces a logarithm.",
+        "ta": "u-ஐ வகையிட்டு sec வர்க்கத்தைத் தொகையிடுக. மீதமுள்ள டேன்ஜன்ட் தொகை ஒரு மடக்கையைத் தரும்.",
+        "math": [
+          "\\int u\\sec^2u\\,du=u\\tan u-\\int\\tan u\\,du",
+          "F(u)=u\\tan u+\\log(\\cos u)"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Evaluate the endpoints. The logarithm at the upper endpoint equals minus half log 2.",
+        "ta": "எல்லைகளில் மதிப்பிடுக. மேல் எல்லையின் மடக்கை மதிப்பு கழித்தல் அரை log 2 ஆகும்.",
+        "math": [
+          "F(0)=0",
+          "F(\\pi/4)=\\frac\\pi4+\\log\\frac1{\\sqrt2}",
+          "I=\\frac\\pi4-\\frac12\\log2"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.13": {
+    "diagram": null,
+    "planEn": "Combine the two roots into one fraction, then look for a substitution whose derivative is the numerator. The difference of sine and cosine does exactly this.",
+    "planTa": "இரு மூலங்களையும் ஒரு பின்னமாக இணைத்து, தொகுதி அதன் வகைக்கெழுவாக இருக்கும் பிரதியீட்டைத் தேர்ந்தெடுக்க. சைன் மற்றும் கோசைனின் வேறுபாடு இதற்குப் பொருந்தும்.",
+    "checkEn": "The inverse-sine antiderivative differentiates back to the transformed integrand. Near each original endpoint the singular term has the form of «1/\\sqrt t», whose integral is finite, so the improper endpoints are legitimate.",
+    "checkTa": "நேர்மாறு சைன் எதிர்வகைக்கெழுவை வகையிட்டால் மாற்றப்பட்ட சார்பு கிடைக்கும். அசல் முனைப்புள்ளிகள் ஒவ்வொன்றின் அருகிலும் முறையற்ற உறுப்பு «1/\\sqrt t» வடிவில் உள்ளது; அதன் தொகை முடிவுறுவதால் இரு முனைகளிலும் தொகை ஒருங்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "On the open interval, sine and cosine are positive. Put the two square roots over a common denominator.",
+        "ta": "திறந்த இடைவெளியில் சைனும் கோசைனும் நேர்மமானவை. இரு வர்க்கமூலங்களையும் பொதுப் பகுதியில் எழுதுக.",
+        "math": [
+          "\\sqrt{\\tan x}=\\frac{\\sin x}{\\sqrt{\\sin x\\cos x}}",
+          "\\sqrt{\\cot x}=\\frac{\\cos x}{\\sqrt{\\sin x\\cos x}}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the difference of sine and cosine. Its derivative is the sum in the numerator.",
+        "ta": "சைன் மற்றும் கோசைனின் வேறுபாட்டைப் பயன்படுத்துக. அதன் வகைக்கெழு தொகுதியிலுள்ள கூட்டலாகும்.",
+        "math": [
+          "u=\\sin x-\\cos x",
+          "du=(\\cos x+\\sin x)\\,dx",
+          "1-u^2=2\\sin x\\cos x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Transform the integral and the endpoint limits. Interpret both endpoints as one-sided limits.",
+        "ta": "தொகையையும் முனை எல்லைகளையும் மாற்றுக. இரு முனைகளையும் ஒருபக்க எல்லைகளாகக் கருதுக.",
+        "math": [
+          "x\\to0^+\\Rightarrow u\\to-1^+",
+          "x\\to(\\pi/2)^-\\Rightarrow u\\to1^-",
+          "I=\\sqrt2\\int_{-1}^{1}\\frac{du}{\\sqrt{1-u^2}}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "The inverse sine has finite limits at both ends. Their difference completes the improper integral.",
+        "ta": "இரு முனைகளிலும் நேர்மாறு சைனுக்கு முடிவுறு எல்லைகள் உள்ளன. அவற்றின் வேறுபாடு முறையற்ற தொகையின் மதிப்பைத் தருகிறது.",
+        "math": [
+          "I=\\sqrt2[\\sin^{-1}u]_{-1}^{1}",
+          "I=\\sqrt2\\left(\\frac\\pi2+\\frac\\pi2\\right)",
+          "I=\\pi\\sqrt2"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.14": {
+    "diagram": null,
+    "planEn": "The floor of x squared changes whenever x squared crosses an integer. Find those crossing points first; the integral is then a sum of rectangle areas shown in the step graph.",
+    "planTa": "x-இன் வர்க்கம் ஒரு முழுஎண்ணைக் கடக்கும்போது அதன் மீப்பெரு முழுஎண் மதிப்பு மாறும். முதலில் அப்புள்ளிகளைக் காண்க; பின்னர் படிக்கட்டு வரைபடத்திலுள்ள செவ்வகப் பரப்புகளைச் சேர்க்க.",
+    "checkEn": "The nonzero rectangle widths are «\\sqrt2-1» and «3/2-\\sqrt2», with heights one and two. Their area is about 0.58579, positive and below one; isolated jump values do not affect it.",
+    "checkTa": "பூச்சியமற்ற செவ்வகங்களின் அகலங்கள் «\\sqrt2-1», «3/2-\\sqrt2»; உயரங்கள் ஒன்று, இரண்டு. அவற்றின் பரப்பு சுமார் 0.58579; இது நேர்மமாகவும் ஒன்றைவிடக் குறைவாகவும் உள்ளது. தனித்த தாவல் புள்ளிகளின் மதிப்புகள் பரப்பை மாற்றாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Since the largest square is 9/4, only the levels zero, one and two occur. The jumps are at x=1 and x=√2.",
+        "ta": "மிகப்பெரிய வர்க்கம் 9/4 என்பதால் பூச்சியம், ஒன்று, இரண்டு ஆகிய மதிப்புகள் மட்டுமே வருகின்றன. x=1 மற்றும் x=√2-இல் தாவல்கள் ஏற்படும்.",
+        "math": [
+          "\\lfloor x^2\\rfloor=0\\quad(0\\le x<1)",
+          "\\lfloor x^2\\rfloor=1\\quad(1\\le x<\\sqrt2)",
+          "\\lfloor x^2\\rfloor=2\\quad(\\sqrt2\\le x\\le3/2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate each constant height over its own interval.",
+        "ta": "ஒவ்வொரு மாறிலி உயரத்தையும் அதற்குரிய இடைவெளியில் தொகையிடுக.",
+        "math": [
+          "A_0=\\int_0^1 0\\,dx=0",
+          "A_1=\\int_1^{\\sqrt2}1\\,dx=\\sqrt2-1",
+          "A_2=\\int_{\\sqrt2}^{3/2}2\\,dx=3-2\\sqrt2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the three contributions and simplify.",
+        "ta": "மூன்று பகுதிகளின் மதிப்புகளையும் கூட்டிச் சுருக்குக.",
+        "math": [
+          "I=A_0+A_1+A_2",
+          "I=(\\sqrt2-1)+(3-2\\sqrt2)",
+          "I=2-\\sqrt2"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.15": {
+    "diagram": null,
+    "planEn": "The absolute value changes its rule where x+3 becomes zero. Split at that point, integrate the two straight-line pieces, and add their nonnegative areas.",
+    "planTa": "x+3 பூச்சியமாகும் இடத்தில் தனிமதிப்பின் விதி மாறுகிறது. அப்புள்ளியில் பிரித்து இரு நேர்கோட்டுப் பகுதிகளையும் தொகையிட்டு அவற்றின் எதிர்மமற்ற பரப்புகளைச் சேர்க்க.",
+    "checkEn": "The graph gives two right triangles. Their base-height pairs are (1,1) and (7,7), so their total area is «(1^2+7^2)/2=25», independently confirming the integration.",
+    "checkTa": "வரைபடத்தில் இரு செங்கோண முக்கோணங்கள் உள்ளன. அவற்றின் அடி-உயர இணைகள் (1,1), (7,7); எனவே மொத்தப் பரப்பு «(1^2+7^2)/2=25». இது தொகையிடலைத் தனியாக உறுதிப்படுத்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Solve for the sign-change point and write the absolute value without bars on each side.",
+        "ta": "குறி மாறும் புள்ளியைக் கண்டு அதன் இருபுறமும் தனிமதிப்புக் குறிகளை நீக்கி எழுதுக.",
+        "math": [
+          "x+3=0\\Rightarrow x=-3",
+          "|x+3|=-x-3\\quad(x<-3)",
+          "|x+3|=x+3\\quad(x\\ge-3)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find each part separately. The first interval has length one; the second has length seven.",
+        "ta": "ஒவ்வொரு பகுதியையும் தனியாகக் காண்க. முதல் இடைவெளியின் நீளம் ஒன்று; இரண்டாவது இடைவெளியின் நீளம் ஏழு.",
+        "math": [
+          "L=\\int_{-4}^{-3}(-x-3)\\,dx",
+          "L=\\left[-\\frac{x^2}{2}-3x\\right]_{-4}^{-3}=\\frac12",
+          "R=\\int_{-3}^{4}(x+3)\\,dx",
+          "R=\\left[\\frac{x^2}{2}+3x\\right]_{-3}^{4}=\\frac{49}{2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the two parts of the original integral.",
+        "ta": "அசல் தொகையின் இரு பகுதிகளையும் கூட்டுக.",
+        "math": [
+          "I=L+R=\\frac12+\\frac{49}{2}",
+          "\\int_{-4}^{4}|x+3|\\,dx=25"
+        ]
+      }
+    ],
+    "figureRequired": true,
+    "historical": {
+      "session": "July 2026",
+      "question": "34",
+      "marks": 3
+    }
+  },
+  "g12-ch9-example-9.16": {
+    "diagram": null,
+    "planEn": "Use the tangent of half the angle to replace sine and dx by rational expressions. The resulting quadratic factors, so partial fractions finish the calculation.",
+    "planTa": "சைனையும் dx-ஐயும் விகிதமுறு கோவைகளாக மாற்ற அரைக்கோண டேன்ஜன்டைப் பயன்படுத்துக. கிடைக்கும் இருபடிக் கோவையைக் காரணிப்படுத்தி பகுதிப்பின்னங்களால் கணக்கிடுக.",
+    "checkEn": "The derivative of «\\frac13\\log[(2t+1)/(t+2)]» is «1/[(2t+1)(t+2)]». At «t=1» the logarithm is zero; at «t=0» it is «-\\log2/3», giving a positive result.",
+    "checkTa": "«\\frac13\\log[(2t+1)/(t+2)]»-இன் வகைக்கெழு «1/[(2t+1)(t+2)]». «t=1»-இல் மடக்கை பூச்சியம்; «t=0»-இல் மதிப்பு «-\\log2/3». எனவே விடை நேர்மமாக அமைகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Introduce the half-angle variable and record both identities needed for substitution.",
+        "ta": "அரைக்கோண மாறியை அறிமுகப்படுத்தி பிரதியீட்டிற்குத் தேவையான இரு முற்றொருமைகளையும் எழுதுக.",
+        "math": [
+          "t=\\tan\\frac x2",
+          "\\sin x=\\frac{2t}{1+t^2}",
+          "dx=\\frac{2\\,dt}{1+t^2}",
+          "x:0\\to\\pi/2\\quad\\Rightarrow\\quad t:0\\to1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute and cancel the common factor. The denominator becomes a quadratic.",
+        "ta": "பிரதியிட்டுப் பொதுக் காரணியைச் சுருக்குக. பகுதி இருபடிக் கோவையாக மாறும்.",
+        "math": [
+          "I=\\int_0^1\\frac{2\\,dt}{4(1+t^2)+10t}",
+          "I=\\int_0^1\\frac{dt}{2t^2+5t+2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Factor the quadratic and split it into two simple fractions.",
+        "ta": "இருபடிக் கோவையைக் காரணிப்படுத்தி இரு எளிய பின்னங்களாகப் பிரிக்க.",
+        "math": [
+          "2t^2+5t+2=(2t+1)(t+2)",
+          "\\frac1{(2t+1)(t+2)}=\\frac13\\left(\\frac2{2t+1}-\\frac1{t+2}\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate each fraction. Both logarithm arguments are positive on [0,1].",
+        "ta": "ஒவ்வொரு பின்னத்தையும் தொகையிடுக. [0,1]-இல் இரு மடக்கைகளுக்குள்ள கோவைகளும் நேர்மமானவை.",
+        "math": [
+          "I=\\frac13\\left[\\log(2t+1)-\\log(t+2)\\right]_0^1",
+          "I=\\frac13\\left[\\log\\frac{2t+1}{t+2}\\right]_0^1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the ratio at each endpoint and subtract.",
+        "ta": "ஒவ்வொரு எல்லையிலும் விகிதத்தை மதிப்பிட்டுக் கழிக்க.",
+        "math": [
+          "I=\\frac13\\left(\\log1-\\log\\frac12\\right)",
+          "I=\\frac13\\log2"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.17": {
+    "diagram": null,
+    "planEn": "Rewrite the fourth powers using the double-angle identity. This reveals a denominator involving cos 2x, whose derivative is already present in the numerator.",
+    "planTa": "இரட்டைக்கோண முற்றொருமையால் நான்காம் அடுக்குகளை மாற்றுக. அப்போது பகுதியில் cos 2x தோன்றும்; அதன் வகைக்கெழு ஏற்கனவே தொகுதியில் உள்ளது.",
+    "checkEn": "The derivative of «-\\tan^{-1}(\\cos2x)» equals «2\\sin2x/(1+\\cos^22x)», the simplified integrand. Its endpoint difference is «0-(-\\pi/4)=\\pi/4».",
+    "checkTa": "«-\\tan^{-1}(\\cos2x)»-இன் வகைக்கெழு «2\\sin2x/(1+\\cos^22x)»; இதுவே சுருக்கிய சார்பு. அதன் எல்லை மதிப்புகளின் வேறுபாடு «0-(-\\pi/4)=\\pi/4».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Expand the square of the identity sin²x+cos²x=1, then replace sin²2x by 1−cos²2x.",
+        "ta": "sin²x+cos²x=1 என்ற முற்றொருமையை வர்க்கப்படுத்தி விரிக்க; பின்னர் sin²2x-க்கு பதிலாக 1−cos²2x இடுக.",
+        "math": [
+          "\\sin^4x+\\cos^4x=1-2\\sin^2x\\cos^2x",
+          "\\sin^4x+\\cos^4x=\\frac{1+\\cos^22x}{2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set u=cos 2x. The minus sign in du is removed when the limits are reversed.",
+        "ta": "u=cos 2x என எடுக்க. எல்லைகளை மாற்றி எழுதும்போது du-இன் எதிர்மக் குறி நீங்கும்.",
+        "math": [
+          "u=\\cos2x,\\quad du=-2\\sin2x\\,dx",
+          "x=0\\Rightarrow u=1",
+          "x=\\pi/4\\Rightarrow u=0",
+          "I=-\\int_1^0\\frac{du}{1+u^2}=\\int_0^1\\frac{du}{1+u^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the standard inverse-tangent integral.",
+        "ta": "நேர்மாறு டேன்ஜன்ட் தொகை வாய்பாட்டைப் பயன்படுத்துக.",
+        "math": [
+          "I=[\\tan^{-1}u]_0^1",
+          "I=\\frac\\pi4"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.18": {
+    "diagram": null,
+    "planEn": "With a and b positive, the denominator never vanishes. Divide numerator and denominator by cosine squared so that the substitution tan x gives a standard quadratic denominator.",
+    "planTa": "a, b நேர்மமாக இருப்பதால் பகுதி பூச்சியமாகாது. தொகுதி மற்றும் பகுதியை கோசைன் வர்க்கத்தால் வகுத்து, tan x பிரதியீட்டால் அறிந்த இருபடிப் பகுதியைப் பெறுக.",
+    "checkEn": "If «a=b», the original denominator is the constant «a^2». The result becomes «\\pi/(4a^2)», exactly the interval length divided by that constant.",
+    "checkTa": "«a=b» எனில் அசல் பகுதி «a^2» என்ற மாறிலியாகும். விடை «\\pi/(4a^2)» ஆகிறது; இது இடைவெளியின் நீளத்தை அம்மாறிலியால் வகுத்த மதிப்பே.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Cosine is nonzero on the interval, so divide by its square and introduce the tangent variable.",
+        "ta": "இடைவெளியில் கோசைன் பூச்சியமற்றதால் அதன் வர்க்கத்தால் வகுத்து டேன்ஜன்ட் மாறியை அறிமுகப்படுத்துக.",
+        "math": [
+          "I=\\int_0^{\\pi/4}\\frac{\\sec^2x}{a^2\\tan^2x+b^2}\\,dx",
+          "u=\\tan x,\\quad du=\\sec^2x\\,dx",
+          "u:0\\to1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Scale the quadratic denominator to the inverse-tangent form. Positivity of a and b fixes the prefactor.",
+        "ta": "இருபடிப் பகுதியை நேர்மாறு டேன்ஜன்ட் வடிவிற்கு அளவுமாற்றம் செய்க. a, b-இன் நேர்மத் தன்மை முன்காரணியை உறுதி செய்கிறது.",
+        "math": [
+          "I=\\int_0^1\\frac{du}{a^2u^2+b^2}",
+          "\\int\\frac{du}{a^2u^2+b^2}=\\frac1{ab}\\tan^{-1}\\frac{au}{b}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate between zero and one.",
+        "ta": "பூச்சியம் மற்றும் ஒன்றுக்கு இடையில் மதிப்பிடுக.",
+        "math": [
+          "I=\\frac1{ab}\\left[\\tan^{-1}\\frac{au}{b}\\right]_0^1",
+          "I=\\frac1{ab}\\tan^{-1}\\frac ab"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.19": {
+    "diagram": null,
+    "planEn": "Combine sine plus cosine into a shifted cosine. A reflected angle changes the integral into the standard secant integral.",
+    "planTa": "சைன் கூட்டல் கோசைனை நகர்த்தப்பட்ட கோசைனாக எழுதுக. கோணத்தைப் பிரதிபலிக்கும் பிரதியீடு தொகையை அறிந்த sec தொகையாக மாற்றும்.",
+    "checkEn": "The derivative of «\\log(\\sec u+\\tan u)» is «\\sec u». Also the original denominator lies between one and «\\sqrt2», so the result lies between «\\pi/(4\\sqrt2)» and «\\pi/4», as the final value does.",
+    "checkTa": "«\\log(\\sec u+\\tan u)»-இன் வகைக்கெழு «\\sec u». அசல் பகுதி ஒன்று மற்றும் «\\sqrt2»-க்கு இடையில் உள்ளதால் விடை «\\pi/(4\\sqrt2)», «\\pi/4»-க்கு இடையில் இருக்க வேண்டும்; இறுதி மதிப்பும் அவ்வாறே உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the cosine subtraction identity to express the sum as a single trigonometric function.",
+        "ta": "கோசைன் வேறுபாட்டு முற்றொருமையால் கூட்டலை ஒற்றை முக்கோணவியல் சார்பாக எழுதுக.",
+        "math": [
+          "\\sin x+\\cos x=\\sqrt2\\cos\\left(\\frac\\pi4-x\\right)",
+          "I=\\frac1{\\sqrt2}\\int_0^{\\pi/4}\\sec\\left(\\frac\\pi4-x\\right)dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Reflect the angle. Reversing the new limits cancels the minus sign from dx.",
+        "ta": "கோணத்தைப் பிரதிபலிக்க. புதிய எல்லைகளை மாற்றி எழுதுவதால் dx-இலுள்ள எதிர்மக் குறி நீங்கும்.",
+        "math": [
+          "u=\\frac\\pi4-x,\\quad dx=-du",
+          "I=\\frac1{\\sqrt2}\\int_0^{\\pi/4}\\sec u\\,du"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the secant antiderivative and substitute the two endpoints.",
+        "ta": "sec-இன் எதிர்வகைக்கெழுவைப் பயன்படுத்தி இரு எல்லைகளையும் பிரதியிடுக.",
+        "math": [
+          "I=\\frac1{\\sqrt2}[\\log(\\sec u+\\tan u)]_0^{\\pi/4}",
+          "I=\\frac1{\\sqrt2}[\\log(\\sqrt2+1)-\\log1]",
+          "I=\\frac1{\\sqrt2}\\log(\\sqrt2+1)"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.20": {
+    "diagram": null,
+    "planEn": "Assume the composed function is integrable. Split the interval into equal halves and reflect the second half; sine has the same value at reflected points.",
+    "planTa": "இணைப்புச் சார்பு தொகையிடத்தக்கது எனக் கொள்க. இடைவெளியை இரு சமப் பகுதிகளாகப் பிரித்து இரண்டாம் பகுதியைப் பிரதிபலிக்க; பிரதிபலித்த புள்ளிகளில் சைன் மதிப்பு சமமாகும்.",
+    "checkEn": "The needed symmetry is «\\sin(\\pi-u)=\\sin u», so it holds for every integrable composition «g(\\sin x)». For «g(t)=1» the two sides both equal «\\pi»; no assumption that g is even is needed.",
+    "checkTa": "தேவையான சமச்சீர் «\\sin(\\pi-u)=\\sin u» ஆகும். ஆகவே தொகையிடத்தக்க எல்லா «g(\\sin x)»-க்கும் முடிவு பொருந்தும். «g(t)=1» எனில் இருபுறமும் «\\pi»; g இரட்டைப்படைச் சார்பாக இருக்க வேண்டியதில்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Name the two halves of the integral.",
+        "ta": "தொகையின் இரு பாதிகளுக்கும் பெயரிடுக.",
+        "math": [
+          "A=\\int_0^{\\pi/2}g(\\sin x)\\,dx",
+          "B=\\int_{\\pi/2}^{\\pi}g(\\sin x)\\,dx",
+          "I=A+B"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "In the second half use x=π−u. The reflected sine equals sin u and the new interval is the first half.",
+        "ta": "இரண்டாம் பாதியில் x=π−u எனப் பிரதியிடுக. பிரதிபலித்த சைன் sin u-க்குச் சமம்; புதிய இடைவெளி முதல் பாதியாகும்.",
+        "math": [
+          "x=\\pi-u,\\quad dx=-du",
+          "B=\\int_0^{\\pi/2}g(\\sin(\\pi-u))\\,du",
+          "B=\\int_0^{\\pi/2}g(\\sin u)\\,du=A"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Replace the second half by the equal first half to obtain the required identity.",
+        "ta": "இரண்டாம் பாதிக்கு பதிலாகச் சமமான முதல் பாதியை வைத்து வேண்டிய முற்றொருமையைப் பெறுக.",
+        "math": [
+          "I=A+A=2A",
+          "\\int_0^\\pi g(\\sin x)\\,dx=2\\int_0^{\\pi/2}g(\\sin x)\\,dx"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.21": {
+    "diagram": null,
+    "planEn": "Reflection about the midpoint removes the factor x after two copies of the integral are added. The remaining integral can then be halved by sine symmetry and evaluated with a half-angle identity.",
+    "planTa": "நடுப்புள்ளியைப் பொறுத்த பிரதிபலிப்புக்குப் பின் இரு தொகைகளையும் சேர்த்தால் x காரணி நீங்கும். மீதித் தொகையை சைன் சமச்சீரால் பாதியாக்கி அரைக்கோண முற்றொருமையால் மதிப்பிடலாம்.",
+    "checkEn": "The denominator factor «1/(1+\\sin x)» is symmetric about «\\pi/2», so its weighted mean of x is «\\pi/2». Its total integral is 2, giving «I=(\\pi/2)\\cdot2=\\pi».",
+    "checkTa": "«1/(1+\\sin x)» என்ற காரணி «\\pi/2»-ஐப் பொறுத்துச் சமச்சீரானது; எனவே அதனால் எடையிடப்பட்ட x-இன் சராசரி «\\pi/2». அதன் மொத்தத் தொகை 2 என்பதால் «I=(\\pi/2)\\cdot2=\\pi».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Reflect x to π−x. The denominator remains unchanged while the numerator becomes π−x.",
+        "ta": "x-க்கு பதிலாக π−x எனப் பிரதிபலிக்க. பகுதி மாறாமல் இருக்க, தொகுதி π−x ஆகிறது.",
+        "math": [
+          "I=\\int_0^\\pi\\frac{x}{1+\\sin x}\\,dx",
+          "I=\\int_0^\\pi\\frac{\\pi-x}{1+\\sin x}\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the two equal integrals. Define J for the remaining integral without x.",
+        "ta": "சமமான இரு தொகைகளையும் கூட்டுக. x இல்லாத மீதித் தொகையை J எனக் குறிக்க.",
+        "math": [
+          "J=\\int_0^\\pi\\frac{dx}{1+\\sin x}",
+          "2I=\\pi J",
+          "I=\\frac\\pi2J"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The sine symmetry makes the two halves of J equal.",
+        "ta": "சைன் சமச்சீரால் J-இன் இரு பாதிகளும் சமமாகின்றன.",
+        "math": [
+          "J=2K",
+          "K=\\int_0^{\\pi/2}\\frac{dx}{1+\\sin x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Reflect the half-interval to replace sine by cosine, then apply the half-angle identity.",
+        "ta": "அரை இடைவெளியைப் பிரதிபலித்து சைனை கோசைனாக மாற்றி, அரைக்கோண முற்றொருமையைப் பயன்படுத்துக.",
+        "math": [
+          "K=\\int_0^{\\pi/2}\\frac{du}{1+\\cos u}",
+          "1+\\cos u=2\\cos^2(u/2)",
+          "K=\\left[\\tan\\frac u2\\right]_0^{\\pi/2}=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Return through J to the original integral I.",
+        "ta": "J-இன் மதிப்பைக் கொண்டு அசல் தொகை I-ஐக் காண்க.",
+        "math": [
+          "J=2K=2",
+          "I=\\frac\\pi2\\times2",
+          "I=\\pi"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.22": {
+    "diagram": null,
+    "planEn": "Assume g(cos x) is integrable. Reflect the second half of the full period onto the first; cosine is unchanged by this reflection.",
+    "planTa": "g(cos x) தொகையிடத்தக்கது எனக் கொள்க. முழுச் சுழற்சியின் இரண்டாம் பாதியை முதல் பாதிக்கு பிரதிபலிக்க; இப்பிரதிபலிப்பில் கோசைன் மாறாது.",
+    "checkEn": "The identity uses «\\cos(2\\pi-u)=\\cos u». With «g(t)=t^2», both sides are «\\pi», giving a concrete check of the factor two.",
+    "checkTa": "இம்முற்றொருமை «\\cos(2\\pi-u)=\\cos u» என்பதைப் பயன்படுத்துகிறது. «g(t)=t^2» எனில் இருபுறமும் «\\pi»; இது இரண்டு என்ற காரணியை ஒரு குறிப்பிட்ட எடுத்துக்காட்டில் சரிபார்க்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Split at π, the midpoint of the interval.",
+        "ta": "இடைவெளியின் நடுப்புள்ளியான π-இல் பிரிக்க.",
+        "math": [
+          "A=\\int_0^\\pi g(\\cos x)\\,dx",
+          "B=\\int_\\pi^{2\\pi}g(\\cos x)\\,dx",
+          "I=A+B"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For B set x=2π−u. The new bounds run from π to zero before reversing them.",
+        "ta": "B-இல் x=2π−u எனப் பிரதியிடுக. எல்லைகளை மாற்றி எழுதும்முன் புதிய எல்லைகள் π முதல் பூச்சியம் வரை செல்கின்றன.",
+        "math": [
+          "x=2\\pi-u,\\quad dx=-du",
+          "B=\\int_0^\\pi g(\\cos(2\\pi-u))\\,du",
+          "B=\\int_0^\\pi g(\\cos u)\\,du=A"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the equal halves to prove the required result.",
+        "ta": "சமமான இரு பாதிகளையும் கூட்டி வேண்டிய முடிவை நிறுவுக.",
+        "math": [
+          "I=2A",
+          "\\int_0^{2\\pi}g(\\cos x)\\,dx=2\\int_0^\\pi g(\\cos x)\\,dx"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.23": {
+    "diagram": null,
+    "planEn": "Assume f is integrable over the intervals in the question. The relation says that shifting the input by a leaves the function unchanged. Shift the second interval onto the first.",
+    "planTa": "வினாவிலுள்ள இடைவெளிகளில் f தொகையிடத்தக்கது எனக் கொள்க. உள்ளீட்டை a அளவு நகர்த்தினாலும் சார்பு மாறாது எனக் கொடுக்கப்பட்டுள்ளது. இரண்டாம் இடைவெளியை முதல் இடைவெளிக்கு நகர்த்துக.",
+    "checkEn": "This proof uses translation by a. The values repeat after that shift, so both adjacent intervals have equal integrals; no reflection or even-function assumption is required.",
+    "checkTa": "இந்நிறுவல் a அளவு நகர்த்தலைப் பயன்படுத்துகிறது. அந்த நகர்வுக்குப் பிறகு சார்பு மதிப்புகள் மீண்டும் வருவதால் அடுத்தடுத்த இரு இடைவெளிகளின் தொகைகளும் சமம்; பிரதிபலிப்போ இரட்டைப்படை நிபந்தனையோ தேவையில்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Split the full integral at a.",
+        "ta": "முழுத் தொகையை a-இல் பிரிக்க.",
+        "math": [
+          "A=\\int_0^a f(x)\\,dx",
+          "B=\\int_a^{2a}f(x)\\,dx",
+          "I=A+B"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Shift the second interval by setting x=a+u. Use the given repeated-value property.",
+        "ta": "x=a+u எனப் பிரதியிட்டு இரண்டாம் இடைவெளியை நகர்த்துக. கொடுக்கப்பட்ட மீளும் மதிப்புப் பண்பைப் பயன்படுத்துக.",
+        "math": [
+          "x=a+u,\\quad dx=du",
+          "B=\\int_0^a f(a+u)\\,du",
+          "f(a+u)=f(u)",
+          "B=\\int_0^a f(u)\\,du=A"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The two adjacent integrals are equal, so their sum is twice the first.",
+        "ta": "அடுத்தடுத்த இரு தொகைகளும் சமம்; எனவே அவற்றின் கூட்டல் முதல் தொகையின் இருமடங்காகும்.",
+        "math": [
+          "I=A+A=2A",
+          "\\int_0^{2a}f(x)\\,dx=2\\int_0^a f(x)\\,dx"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.24": {
+    "diagram": null,
+    "planEn": "The limits are symmetric about zero. Check whether the integrand is odd before using integration by parts; odd symmetry makes the two signed areas cancel.",
+    "planTa": "எல்லைகள் பூச்சியத்தைப் பொறுத்துச் சமச்சீராக உள்ளன. பகுதித் தொகையிடுவதற்கு முன் சார்பு ஒற்றைப்படையா எனச் சோதிக்க; ஒற்றைப்படைச் சமச்சீரால் குறியிட்ட இரு பரப்புகளும் ஒன்றையொன்று நீக்கும்.",
+    "checkEn": "An independent antiderivative is «F(x)=x\\sin x+\\cos x». At both endpoints its value is «\\pi/2», so the endpoint difference is indeed zero.",
+    "checkTa": "தனியான சரிபார்ப்புக்கு «F(x)=x\\sin x+\\cos x» என்ற எதிர்வகைக்கெழுவைப் பயன்படுத்தலாம். இரு எல்லைகளிலும் அதன் மதிப்பு «\\pi/2» என்பதால் வேறுபாடு பூச்சியம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Cosine is even, while the factor x changes sign. Their product is odd.",
+        "ta": "கோசைன் இரட்டைப்படைச் சார்பு; x காரணி குறி மாறுகிறது. எனவே அவற்றின் பெருக்கல் ஒற்றைப்படைச் சார்பு.",
+        "math": [
+          "f(x)=x\\cos x",
+          "f(-x)=(-x)\\cos(-x)",
+          "f(-x)=-x\\cos x=-f(x)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the zero-integral property for a continuous odd function over symmetric bounds.",
+        "ta": "சமச்சீர் எல்லைகளுக்கிடையில் தொடர்ச்சியான ஒற்றைப்படைச் சார்பின் தொகை பூச்சியம் என்ற பண்பைப் பயன்படுத்துக.",
+        "math": [
+          "\\int_{-c}^{c}f(x)\\,dx=0\\quad(f\\text{ odd})",
+          "\\int_{-\\pi/2}^{\\pi/2}x\\cos x\\,dx=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.25": {
+    "diagram": null,
+    "planEn": "The absolute value makes the exponential even. Double the integral over the positive half, where the absolute value can be removed directly.",
+    "planTa": "தனிமதிப்பால் அடுக்குக்குறிச் சார்பு இரட்டைப்படையாகிறது. நேர்மப் பாதியின் தொகையை இருமடங்காக்குக; அங்கு தனிமதிப்புக் குறியை நேரடியாக நீக்கலாம்.",
+    "checkEn": "On the negative half the function is «e^x», giving integral «1/2». On the positive half it is «e^{-x}», also giving «1/2»; the two halves total one.",
+    "checkTa": "எதிர்மப் பாதியில் சார்பு «e^x»; அதன் தொகை «1/2». நேர்மப் பாதியில் சார்பு «e^{-x}»; அதன் தொகையும் «1/2». இரு பாதிகளின் கூட்டல் ஒன்று.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Verify even symmetry using the fact that |−x|=|x|.",
+        "ta": "|−x|=|x| என்பதால் இரட்டைப்படைச் சமச்சீரைச் சரிபார்க்க.",
+        "math": [
+          "f(x)=e^{-|x|}",
+          "f(-x)=e^{-|-x|}=e^{-|x|}=f(x)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Double the positive-half integral. There |x| equals x.",
+        "ta": "நேர்மப் பாதியின் தொகையை இருமடங்காக்குக. அங்கு |x| என்பது x-க்குச் சமம்.",
+        "math": [
+          "I=2\\int_0^{\\log2}e^{-x}\\,dx",
+          "I=2[-e^{-x}]_0^{\\log2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the inverse relation between the exponential and natural logarithm.",
+        "ta": "அடுக்குக்குறிச் சார்புக்கும் இயற்கை மடக்கைக்கும் உள்ள நேர்மாறு உறவைப் பயன்படுத்துக.",
+        "math": [
+          "e^{-\\log2}=\\frac12",
+          "I=2\\left(1-\\frac12\\right)",
+          "I=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.26": {
+    "diagram": null,
+    "planEn": "Assume the denominator is nonzero and the quotient is integrable on the interval. Reflect x to a−x so the two numerators become complementary; adding the two forms removes f entirely.",
+    "planTa": "பகுதி பூச்சியமற்றதாகவும் பின்னச் சார்பு இடைவெளியில் தொகையிடத்தக்கதாகவும் உள்ளது எனக் கொள்க. x-க்கு பதிலாக a−x எனப் பிரதிபலித்தால் இரு தொகுதிகளும் ஒன்றுக்கொன்று துணையாகும்; இரு வடிவங்களைக் கூட்டினால் f முழுவதும் நீங்கும்.",
+    "checkEn": "For any nonzero constant f the integrand is exactly «1/2», so its integral is «a/2». The reflection proof extends this result to all admissible f; a zero denominator cannot simply be cancelled.",
+    "checkTa": "f பூச்சியமற்ற மாறிலி எனில் தொகையிடப்படும் சார்பு துல்லியமாக «1/2»; அதன் தொகை «a/2». பிரதிபலிப்பு நிறுவல் இதை நிபந்தனைகளுக்கு உட்பட்ட எல்லா f-க்கும் நீட்டிக்கிறது; பூச்சியப் பகுதியைச் சுருக்க முடியாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Name the denominator D(x). Reflection leaves this denominator unchanged.",
+        "ta": "பகுதியை D(x) எனக் குறிக்க. பிரதிபலிப்பில் இப்பகுதி மாறாமல் இருக்கும்.",
+        "math": [
+          "D(x)=f(x)+f(a-x)\\ne0",
+          "D(a-x)=D(x)",
+          "I=\\int_0^a\\frac{f(x)}{D(x)}\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use x=a−u and reverse the transformed limits. Rename the integration variable after the substitution.",
+        "ta": "x=a−u எனப் பிரதியிட்டு மாற்றப்பட்ட எல்லைகளைத் திருப்பி எழுதுக. பிரதியீட்டிற்குப் பிறகு தொகையிடும் மாறிக்கு மீண்டும் x எனப் பெயரிடலாம்.",
+        "math": [
+          "I=\\int_0^a\\frac{f(a-u)}{D(u)}\\,du",
+          "I=\\int_0^a\\frac{f(a-x)}{D(x)}\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the equal integrals. The combined numerator equals the nonzero denominator, giving the integral of one over the stated bounds.",
+        "ta": "சமமான இரு தொகைகளையும் கூட்டுக. இணைந்த தொகுதி பூச்சியமற்ற பகுதிக்குச் சமம்; எனவே கொடுக்கப்பட்ட எல்லைகளில் ஒன்றின் தொகையிடல் கிடைக்கும்.",
+        "math": [
+          "2I=\\int_0^a\\frac{f(x)+f(a-x)}{D(x)}\\,dx",
+          "2I=\\int_0^a1\\,dx=a",
+          "I=\\frac a2"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.27": {
+    "diagram": null,
+    "planEn": "Reflect the angle about the midpoint of the interval. The tangent subtraction formula turns the new logarithm into log 2 minus the original logarithm, so the integral can be solved algebraically.",
+    "planTa": "இடைவெளியின் நடுப்புள்ளியைப் பொறுத்துக் கோணத்தைப் பிரதிபலிக்க. டேன்ஜன்ட் வேறுபாட்டு வாய்பாடு புதிய மடக்கையை log 2 கழித்தல் அசல் மடக்கையாக மாற்றும்; பின்னர் இயற்கணிதத்தால் தொகையைக் காணலாம்.",
+    "checkEn": "The reflected pair of integrand values always sums to «\\log2». Its average is therefore «\\log2/2» across an interval of length «\\pi/4», yielding «\\pi\\log2/8». All logarithm arguments are positive here.",
+    "checkTa": "பிரதிபலித்த புள்ளிகளின் சார்பு மதிப்புகளின் கூட்டல் எப்போதும் «\\log2». எனவே «\\pi/4» நீள இடைவெளியில் சராசரி «\\log2/2»; இதனால் «\\pi\\log2/8» கிடைக்கிறது. இங்கு மடக்கைகளுக்குள்ள கோவைகள் அனைத்தும் நேர்மமானவை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Name the original integral and reflect x to π/4−x. The bounds return to the same interval after reversal.",
+        "ta": "அசல் தொகையை I எனக் குறித்துப் பின்னர் x-ஐ π/4−x ஆகப் பிரதிபலிக்க. எல்லைகளைத் திருப்பி எழுதினால் மீண்டும் அதே இடைவெளி கிடைக்கும்.",
+        "math": [
+          "I=\\int_0^{\\pi/4}\\log(1+\\tan x)\\,dx",
+          "I=\\int_0^{\\pi/4}\\log\\left(1+\\tan\\left(\\frac\\pi4-x\\right)\\right)dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the tangent subtraction identity. On the interval its denominator 1+tan x is positive.",
+        "ta": "டேன்ஜன்ட் வேறுபாட்டு முற்றொருமையைப் பயன்படுத்துக. இடைவெளியில் அதன் பகுதி 1+tan x நேர்மமானது.",
+        "math": [
+          "\\tan\\left(\\frac\\pi4-x\\right)=\\frac{1-\\tan x}{1+\\tan x}",
+          "1+\\tan\\left(\\frac\\pi4-x\\right)=\\frac2{1+\\tan x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the logarithm-of-a-quotient rule to separate the constant from the original integrand.",
+        "ta": "வகுத்தலின் மடக்கை விதியால் மாறிலியை அசல் சார்பிலிருந்து பிரிக்க.",
+        "math": [
+          "\\log\\frac2{1+\\tan x}=\\log2-\\log(1+\\tan x)",
+          "I=\\int_0^{\\pi/4}[\\log2-\\log(1+\\tan x)]\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The constant integrates to its value times the interval length. The second integral is I again.",
+        "ta": "மாறிலியின் தொகை அதன் மதிப்பு பெருக்கல் இடைவெளி நீளமாகும். இரண்டாம் தொகை மீண்டும் I ஆகும்.",
+        "math": [
+          "I=\\frac\\pi4\\log2-I",
+          "2I=\\frac\\pi4\\log2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide by two to obtain the stated value.",
+        "ta": "இரண்டால் வகுத்துக் கொடுக்கப்பட்ட மதிப்பைப் பெறுக.",
+        "math": [
+          "I=\\frac\\pi8\\log2"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2026",
+      "question": "42B",
+      "marks": 5
+    }
+  },
+  "g12-ch9-example-9.28": {
+    "diagram": null,
+    "planEn": "Reflection x→1−x shows that the two inverse-tangent terms have equal integrals. Evaluate just one by integration by parts and double it.",
+    "planTa": "x→1−x பிரதிபலிப்பால் இரு நேர்மாறு டேன்ஜன்ட் உறுப்புகளின் தொகைகளும் சமம் எனத் தெரிகிறது. ஒன்றை மட்டும் பகுதித் தொகையிட்டு இருமடங்காக்குக.",
+    "checkEn": "Differentiating «x\\tan^{-1}x-\\tfrac12\\log(1+x^2)» gives «\\tan^{-1}x», since the two rational terms cancel. The positive final value is consistent with both original terms being nonnegative.",
+    "checkTa": "«x\\tan^{-1}x-\\tfrac12\\log(1+x^2)»-ஐ வகையிட்டால் இரு விகிதமுறு உறுப்புகள் நீங்கி «\\tan^{-1}x» கிடைக்கும். அசல் இரு உறுப்புகளும் எதிர்மமற்றதால் இறுதி நேர்ம மதிப்பு பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute u=1−x in the second integral. It becomes a copy of the first.",
+        "ta": "இரண்டாம் தொகையில் u=1−x எனப் பிரதியிடுக. அது முதல் தொகைக்குச் சமமாக மாறும்.",
+        "math": [
+          "\\int_0^1\\tan^{-1}(1-x)\\,dx=\\int_0^1\\tan^{-1}u\\,du",
+          "J=\\int_0^1\\tan^{-1}x\\,dx",
+          "I=2J"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate J by parts: differentiate the inverse tangent and integrate one.",
+        "ta": "J-ஐ பகுதித் தொகையிடுக: நேர்மாறு டேன்ஜன்டை வகையிட்டு ஒன்றைத் தொகையிடுக.",
+        "math": [
+          "u=\\tan^{-1}x,\\quad dv=dx",
+          "du=\\frac{dx}{1+x^2},\\quad v=x",
+          "J=[x\\tan^{-1}x]_0^1-\\int_0^1\\frac{x}{1+x^2}\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The remaining numerator is half the derivative of its denominator, so use a logarithm.",
+        "ta": "மீதிப் பின்னத்தின் தொகுதி, பகுதியின் வகைக்கெழுவில் பாதி என்பதால் மடக்கையைப் பயன்படுத்துக.",
+        "math": [
+          "\\int\\frac{x}{1+x^2}\\,dx=\\frac12\\log(1+x^2)",
+          "J=\\frac\\pi4-\\frac12[\\log(1+x^2)]_0^1",
+          "J=\\frac\\pi4-\\frac12\\log2"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Double J to restore both terms from the question.",
+        "ta": "வினாவிலுள்ள இரு உறுப்புகளையும் பெற J-ஐ இருமடங்காக்குக.",
+        "math": [
+          "I=2\\left(\\frac\\pi4-\\frac12\\log2\\right)",
+          "I=\\frac\\pi2-\\log2"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.29": {
+    "diagram": null,
+    "planEn": "Reflect the interval about its midpoint: replacing x by 5 − x swaps the two square roots. Add the original and reflected integrals so their common denominator cancels.",
+    "planTa": "இடைவெளியை அதன் நடுப்புள்ளியைப் பொறுத்துப் பிரதிபலிக்கவும்: x-க்கு பதிலாக 5 − x வைத்தால் இரு வர்க்கமூலங்களும் இடமாறும். மூலத் தொகையிடலையும் பிரதிபலித்த தொகையிடலையும் கூட்டினால் பொதுப் பகுதி சுருங்கும்.",
+    "checkEn": "If «f(x)=\\sqrt{x}/(\\sqrt{x}+\\sqrt{5-x})», then «f(x)+f(5-x)=1». The paired average is «\\frac12» over an interval of length 1, confirming the integral «\\frac12».",
+    "checkTa": "«f(x)=\\sqrt{x}/(\\sqrt{x}+\\sqrt{5-x})» எனில் «f(x)+f(5-x)=1». இணை மதிப்புகளின் சராசரி «\\frac12»; இடைவெளியின் நீளம் 1. எனவே தொகையிடல் மதிப்பு «\\frac12» என்பது உறுதியாகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the reflection rule on the interval from 2 to 3. The endpoint sum is 5.",
+        "ta": "2 முதல் 3 வரையுள்ள இடைவெளியில் பிரதிபலிப்பு விதியைப் பயன்படுத்துக. எல்லைகளின் கூட்டுத்தொகை 5.",
+        "math": [
+          "I=\\int_2^3\\frac{\\sqrt{x}}{\\sqrt{x}+\\sqrt{5-x}}\\,dx",
+          "x\\mapsto5-x",
+          "I=\\int_2^3\\frac{\\sqrt{5-x}}{\\sqrt{x}+\\sqrt{5-x}}\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the two equal integrals and divide by two.",
+        "ta": "சமமான இரு தொகையிடல்களையும் கூட்டி இரண்டால் வகுக்கவும்.",
+        "math": [
+          "2I=\\int_2^3\\frac{\\sqrt{x}+\\sqrt{5-x}}{\\sqrt{x}+\\sqrt{5-x}}\\,dx",
+          "2I=\\int_2^3 1\\,dx=3-2=1",
+          "\\boxed{I=\\frac12}"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "July 2026",
+      "question": "28",
+      "marks": 2
+    }
+  },
+  "g12-ch9-example-9.30": {
+    "diagram": null,
+    "planEn": "Assume «a>0», so the real exponential is defined throughout the interval. Reflect x to −x and add the paired integrals; the factors containing a cancel.",
+    "planTa": "«a>0» என்க; அப்போது இடைவெளி முழுவதும் மெய் அடுக்குச் சார்பு வரையறுக்கப்படும். x-ஐ −x ஆகப் பிரதிபலித்து இணைத் தொகையிடல்களைக் கூட்டுக; a உள்ள காரணிகள் சுருங்கும்.",
+    "checkEn": "At «a=1», the integrand is «\\cos^2x/2», whose integral on «[-\\pi,\\pi]» is «\\pi/2». For every positive a, «1/(1+a^x)+1/(1+a^{-x})=1», explaining why the answer is unchanged.",
+    "checkTa": "«a=1» எனில் தொகைச் சார்பு «\\cos^2x/2»; «[-\\pi,\\pi]»-இல் அதன் தொகையிடல் «\\pi/2». ஒவ்வொரு நேர்ம a-க்கும் «1/(1+a^x)+1/(1+a^{-x})=1» என்பதால் விடை மாறாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Reflect the symmetric interval and use the evenness of cosine square.",
+        "ta": "சமச்சீரான இடைவெளியைப் பிரதிபலித்து கோசைன் வர்க்கத்தின் இரட்டைப் படைப் பண்பைப் பயன்படுத்துக.",
+        "math": [
+          "I=\\int_{-\\pi}^{\\pi}\\frac{\\cos^2x}{1+a^x}\\,dx",
+          "\\cos^2(-x)=\\cos^2x",
+          "I=\\int_{-\\pi}^{\\pi}\\frac{a^x\\cos^2x}{1+a^x}\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the two forms; the common denominator cancels. Then use even symmetry.",
+        "ta": "இரு வடிவங்களையும் கூட்டுக; பொதுப் பகுதி சுருங்கும். பின்னர் இரட்டைப் படைச் சமச்சீரைப் பயன்படுத்துக.",
+        "math": [
+          "2I=\\int_{-\\pi}^{\\pi}\\cos^2x\\,dx",
+          "2I=2\\int_0^\\pi\\cos^2x\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Reduce the cosine square and evaluate its antiderivative.",
+        "ta": "கோசைன் வர்க்கத்தைக் குறைத்து அதன் எதிர்வகைக்கெழுவை மதிப்பிடுக.",
+        "math": [
+          "I=\\int_0^\\pi\\frac{1+\\cos2x}{2}\\,dx",
+          "I=\\left[\\frac x2+\\frac{\\sin2x}{4}\\right]_0^\\pi",
+          "\\boxed{I=\\frac\\pi2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.31": {
+    "diagram": null,
+    "planEn": "Use integration by parts twice, differentiating the polynomial each time. The positive-integer condition on n makes the sine terms vanish at both endpoints.",
+    "planTa": "ஒவ்வொரு முறையும் பல்லுறுப்பை வகையிட்டு இருமுறை பகுதித் தொகையிடுக. n மிகை முழு எண் என்பதால் இரு எல்லைகளிலும் சைன் உறுப்புகள் பூச்சியமாகும்.",
+    "checkEn": "Differentiating F gives «F'(x)=x^2\\cos(nx)», so the endpoint difference is verified. The sign alternates with n: the formula gives «-2\\pi» at «n=1» and «\\pi/2» at «n=2».",
+    "checkTa": "F-ஐ வகையிட்டால் «F'(x)=x^2\\cos(nx)» கிடைக்கிறது; எனவே எல்லை வேறுபாடு சரிபார்க்கப்படுகிறது. n-ஐப் பொறுத்து குறி மாறும்: «n=1»-இல் «-2\\pi», «n=2»-இல் «\\pi/2» கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Take the polynomial as u and integrate the cosine factor.",
+        "ta": "பல்லுறுப்பை u ஆக எடுத்து கோசைன் காரணியைத் தொகையிடுக.",
+        "math": [
+          "n\\in\\mathbb Z,\\qquad n>0",
+          "u=x^2,\\quad dv=\\cos(nx)\\,dx",
+          "du=2x\\,dx,\\quad v=\\frac{\\sin(nx)}n"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "After the first integration by parts, a linear polynomial remains.",
+        "ta": "முதல் பகுதித் தொகையிடலுக்குப் பிறகு நேரியல் பல்லுறுப்பு மீதமுள்ளது.",
+        "math": [
+          "\\int x^2\\cos(nx)\\,dx",
+          "=\\frac{x^2\\sin(nx)}n-\\frac2nJ",
+          "J=\\int x\\sin(nx)\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the remaining product by parts once more.",
+        "ta": "மீதமுள்ள பெருக்கலை மீண்டும் ஒருமுறை பகுதித் தொகையிடுக.",
+        "math": [
+          "J=-\\frac{x\\cos(nx)}n+\\frac{\\sin(nx)}{n^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Combine the terms into an antiderivative and use the integer endpoint values.",
+        "ta": "உறுப்புகளைச் சேர்த்து ஓர் எதிர்வகைக்கெழுவைப் பெற்று, முழு எண் நிபந்தனை தரும் எல்லை மதிப்புகளைப் பயன்படுத்துக.",
+        "math": [
+          "F(x)=\\frac{x^2\\sin(nx)}n+\\frac{2x\\cos(nx)}{n^2}",
+          "\\qquad{}-\\frac{2\\sin(nx)}{n^3}",
+          "\\sin(n\\pi)=0,\\qquad\\cos(n\\pi)=(-1)^n"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The lower endpoint contributes zero. Subtract it from the upper endpoint.",
+        "ta": "கீழ் எல்லை மதிப்பு பூச்சியம். அதனை மேல் எல்லை மதிப்பிலிருந்து கழிக்கவும்.",
+        "math": [
+          "F(0)=0,\\qquad F(\\pi)=\\frac{2\\pi(-1)^n}{n^2}",
+          "\\boxed{I=\\frac{2\\pi(-1)^n}{n^2}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.32": {
+    "diagram": null,
+    "planEn": "Apply repeated integration by parts to the cubic polynomial times the exponential. The fourth derivative is zero, so the expansion stops after four terms.",
+    "planTa": "முப்படிப் பல்லுறுப்பும் அடுக்குச் சார்பும் உள்ள பெருக்கலுக்குத் தொடர்ச்சியாகப் பகுதித் தொகையிடுக. நான்காம் வகைக்கெழு பூச்சியம் என்பதால் நான்கு உறுப்புகளுக்குப் பிறகு விரிவு முடியும்.",
+    "checkEn": "Write «F=e^{-2x}Q», where «Q=x^3+3x^2/2+x». The product rule gives «F'=e^{-2x}(Q'-2Q)», and «Q'-2Q=1+x-2x^3», exactly the original integrand factor.",
+    "checkTa": "«Q=x^3+3x^2/2+x» எனக் கொண்டு «F=e^{-2x}Q» என எழுதுக. பெருக்கல் விதியால் «F'=e^{-2x}(Q'-2Q)»; மேலும் «Q'-2Q=1+x-2x^3». இது மூலத் தொகைச் சார்பின் காரணியே.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "List the successive derivatives of the polynomial.",
+        "ta": "பல்லுறுப்பின் அடுத்தடுத்த வகைக்கெழுக்களை எழுதுக.",
+        "math": [
+          "P=1+x-2x^3",
+          "P'=1-6x^2,\\quad P''=-12x",
+          "P'''=-12,\\quad P^{(4)}=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Each integration of the exponential contributes another factor of −1/2.",
+        "ta": "அடுக்குச் சார்பை ஒவ்வொரு முறை தொகையிடும்போதும் −1/2 என்ற மேலும் ஒரு காரணி கிடைக்கும்.",
+        "math": [
+          "v_1=-\\frac12e^{-2x},\\quad v_2=\\frac14e^{-2x}",
+          "v_3=-\\frac18e^{-2x},\\quad v_4=\\frac1{16}e^{-2x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the alternating signs in the repeated integration-by-parts formula.",
+        "ta": "தொடர் பகுதித் தொகையிடல் சூத்திரத்தில் மாறிமாறி வரும் குறிகளைப் பயன்படுத்துக.",
+        "math": [
+          "F=Pv_1-P'v_2+P''v_3-P'''v_4",
+          "F=e^{-2x}\\left(-\\frac P2-\\frac{P'}4-\\frac{P''}8-\\frac{P'''}{16}\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the derivatives and collect like powers of x.",
+        "ta": "வகைக்கெழுக்களைப் பிரதியிட்டு x-இன் ஒத்த அடுக்குகளைச் சேர்க்கவும்.",
+        "math": [
+          "F(x)=e^{-2x}\\left(x^3+\\frac32x^2+x\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the antiderivative at 1 and 0.",
+        "ta": "1 மற்றும் 0-இல் எதிர்வகைக்கெழுவை மதிப்பிடுக.",
+        "math": [
+          "F(1)=e^{-2}\\left(1+\\frac32+1\\right)",
+          "F(0)=0",
+          "\\boxed{I=\\frac7{2e^2}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.33": {
+    "diagram": null,
+    "planEn": "Use two integrations by parts. Keep the lower-endpoint cosine term: it is nonzero and cancels the corresponding constant at the upper endpoint.",
+    "planTa": "இருமுறை பகுதித் தொகையிடுக. கீழ் எல்லையின் கோசைன் உறுப்பை விடக்கூடாது: அது பூச்சியமல்ல; மேல் எல்லையில் உள்ள அதே மாறாத உறுப்புடன் சுருங்கும்.",
+    "checkEn": "The product rule verifies «F'(x)=x^2\\sin(nx)». In particular, «F(0)=2/n^3», so treating the lower endpoint as zero would leave an incorrect extra term.",
+    "checkTa": "பெருக்கல் விதியால் «F'(x)=x^2\\sin(nx)» என்பது சரிபார்க்கப்படுகிறது. குறிப்பாக «F(0)=2/n^3»; கீழ் எல்லையைப் பூச்சியம் என எடுத்தால் தவறான கூடுதல் உறுப்பு மீதமாகும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the polynomial and integrate the sine factor.",
+        "ta": "பல்லுறுப்பை வகையிட்டு சைன் காரணியைத் தொகையிடுக.",
+        "math": [
+          "n\\in\\mathbb Z,\\qquad n>0",
+          "u=x^2,\\quad dv=\\sin(nx)\\,dx",
+          "du=2x\\,dx,\\quad v=-\\frac{\\cos(nx)}n"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the first integration-by-parts result and identify the remaining product.",
+        "ta": "முதல் பகுதித் தொகையிடல் முடிவை எழுதி மீதமுள்ள பெருக்கலை அடையாளம் காண்க.",
+        "math": [
+          "\\int x^2\\sin(nx)\\,dx",
+          "=-\\frac{x^2\\cos(nx)}n+\\frac2nJ",
+          "J=\\int x\\cos(nx)\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the remaining product and substitute it back.",
+        "ta": "மீதமுள்ள பெருக்கலைத் தொகையிட்டு மீண்டும் பிரதியிடுக.",
+        "math": [
+          "J=\\frac{x\\sin(nx)}n+\\frac{\\cos(nx)}{n^2}",
+          "F(x)=-\\frac{x^2\\cos(nx)}n+\\frac{2x\\sin(nx)}{n^2}",
+          "\\qquad{}+\\frac{2\\cos(nx)}{n^3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For a positive integer n, evaluate the sine and cosine at both endpoints.",
+        "ta": "மிகை முழு எண் n-க்கு இரு எல்லைகளிலும் சைன், கோசைன் மதிப்புகளைக் காண்க.",
+        "math": [
+          "\\sin(2n\\pi)=0,\\qquad\\cos(2n\\pi)=1",
+          "F(2\\pi)=-\\frac{4\\pi^2}{n}+\\frac2{n^3}",
+          "F(0)=\\frac2{n^3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the lower value; the constant cosine terms cancel.",
+        "ta": "கீழ் எல்லை மதிப்பைக் கழிக்கவும்; மாறாத கோசைன் உறுப்புகள் சுருங்கும்.",
+        "math": [
+          "I=-\\frac{4\\pi^2}{n}+\\frac2{n^3}-\\frac2{n^3}",
+          "\\boxed{I=-\\frac{4\\pi^2}{n}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.34": {
+    "diagram": null,
+    "planEn": "Separate «\\lambda=0» before dividing by the parameter. For «\\lambda\\ne0», repeated integration by parts stops after the quadratic polynomial has been differentiated twice.",
+    "planTa": "அளபுருவால் வகுப்பதற்கு முன் «\\lambda=0» நிலையைத் தனியாகக் காண்க. «\\lambda\\ne0» எனில் இருபடிப் பல்லுறுப்பை இருமுறை வகையிட்ட பின் தொடர் பகுதித் தொகையிடல் முடியும்.",
+    "checkEn": "Reflection «x\\mapsto-x» shows that the value is unchanged by «\\lambda\\mapsto-\\lambda»; the answer has this even symmetry. The nonzero-parameter formula has limit «4/3» as «\\lambda\\to0», agreeing with the direct zero case.",
+    "checkTa": "«x\\mapsto-x» என்ற பிரதிபலிப்பால் «\\lambda\\mapsto-\\lambda» என மாற்றினாலும் மதிப்பு மாறாது; விடையில் இந்த இரட்டைப் படைச் சமச்சீர் உள்ளது. «\\lambda\\to0»-இல் பூச்சியமற்ற அளபுரு சூத்திரத்தின் வரம்பு «4/3»; இது நேரடியாகக் கண்ட பூச்சிய நிலையுடன் பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "When the parameter is zero, the exponential is 1 and the integral is a polynomial integral.",
+        "ta": "அளபுரு பூச்சியமாயின் அடுக்குச் சார்பு 1 ஆகும்; தொகையிடல் ஒரு பல்லுறுப்புத் தொகையிடலாகிறது.",
+        "math": [
+          "\\lambda=0:\\quad I=\\int_{-1}^{1}(1-x^2)\\,dx",
+          "I=\\left[x-\\frac{x^3}{3}\\right]_{-1}^{1}",
+          "\\boxed{I=\\frac43\\quad(\\lambda=0)}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For a nonzero parameter, differentiate the polynomial and repeatedly integrate the exponential.",
+        "ta": "பூச்சியமற்ற அளபுருவுக்கு, பல்லுறுப்பை வகையிட்டு அடுக்குச் சார்பைத் தொடர்ந்து தொகையிடுக.",
+        "math": [
+          "P=1-x^2,\\quad P'=-2x,\\quad P''=-2",
+          "P'''=0,\\qquad\\lambda\\ne0",
+          "v_1=-\\frac{e^{-\\lambda x}}\\lambda,\\quad v_2=\\frac{e^{-\\lambda x}}{\\lambda^2}",
+          "v_3=-\\frac{e^{-\\lambda x}}{\\lambda^3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the three-term integration-by-parts formula and collect the exponential factor.",
+        "ta": "மூன்று உறுப்புகள் கொண்ட பகுதித் தொகையிடல் சூத்திரத்தைப் பயன்படுத்தி அடுக்குச் சார்பைப் பொதுக் காரணியாக எடுக்கவும்.",
+        "math": [
+          "F=Pv_1-P'v_2+P''v_3",
+          "F(x)=e^{-\\lambda x}Q(x)",
+          "Q(x)=\\frac{x^2-1}\\lambda+\\frac{2x}{\\lambda^2}+\\frac2{\\lambda^3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At both endpoints the quadratic term vanishes; retain the signs of the linear term.",
+        "ta": "இரு எல்லைகளிலும் இருபடி உறுப்பு மறைகிறது; நேரியல் உறுப்பின் குறிகளைக் கவனிக்கவும்.",
+        "math": [
+          "F(1)=e^{-\\lambda}\\left(\\frac2{\\lambda^2}+\\frac2{\\lambda^3}\\right)",
+          "F(-1)=e^{\\lambda}\\left(-\\frac2{\\lambda^2}+\\frac2{\\lambda^3}\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract and group the terms with the same parameter denominator.",
+        "ta": "கழித்த பின் ஒரே அளபுருப் பகுதியைக் கொண்ட உறுப்புகளைத் தொகுக்கவும்.",
+        "math": [
+          "I=F(1)-F(-1)",
+          "\\boxed{\\begin{aligned}I={}&\\frac2{\\lambda^2}(e^\\lambda+e^{-\\lambda})\\\\&-\\frac2{\\lambda^3}(e^\\lambda-e^{-\\lambda})\\end{aligned}}",
+          "\\lambda\\ne0"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.35": {
+    "diagram": null,
+    "planEn": "For «a>0» and finite real b, replace infinity with an upper endpoint T. Integrate using inverse tangent, then take the limit as T tends to infinity.",
+    "planTa": "«a>0» மற்றும் முடிவுள்ள மெய் எண் b-க்கு, முடிவிலிக்குப் பதிலாக T என்ற மேல் எல்லையை அமைக்கவும். டேன்ஜென்ட் எதிர்ச் சார்பால் தொகையிட்ட பின் T முடிவிலியை அணுகும் வரம்பைக் காண்க.",
+    "checkEn": "At «b=0», the result is «\\pi/(2a)»; at «b=a», it is «\\pi/(4a)». For every finite real b the integral is positive and less than «\\pi/a», consistent with integrating a positive function over part of the real line.",
+    "checkTa": "«b=0» எனில் விடை «\\pi/(2a)»; «b=a» எனில் «\\pi/(4a)». முடிவுள்ள ஒவ்வொரு மெய் b-க்கும் தொகையிடல் நேர்மமாகவும் «\\pi/a»-ஐ விடக் குறைவாகவும் உள்ளது. இது மெய் எண் கோட்டின் ஒரு பகுதியில் நேர்மச் சார்பைத் தொகையிடுவதுடன் பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the improper integral as a limit and use the inverse-tangent antiderivative.",
+        "ta": "முறையற்ற தொகையிடலை வரம்பாக எழுதி டேன்ஜென்ட் எதிர்ச் சார்பின் எதிர்வகைக்கெழுவைப் பயன்படுத்துக.",
+        "math": [
+          "a>0,\\quad b\\in\\mathbb R",
+          "I=\\lim_{T\\to\\infty}\\int_b^T\\frac{dx}{a^2+x^2}",
+          "F(x)=\\frac1a\\tan^{-1}\\!\\left(\\frac xa\\right)",
+          "I=\\lim_{T\\to\\infty}\\bigl(F(T)-F(b)\\bigr)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The inverse tangent tends to a right angle. Subtract the finite lower-endpoint value.",
+        "ta": "டேன்ஜென்ட் எதிர்ச் சார்பு செங்கோண மதிப்பை அணுகுகிறது. முடிவுள்ள கீழ் எல்லை மதிப்பைக் கழிக்கவும்.",
+        "math": [
+          "\\lim_{T\\to\\infty}\\tan^{-1}(T/a)=\\frac\\pi2",
+          "\\boxed{I=\\frac1a\\left[\\frac\\pi2-\\tan^{-1}\\!\\left(\\frac ba\\right)\\right]}"
+        ]
+      }
+    ],
+    "historical": {
+      "session": "March 2023",
+      "question": "25",
+      "marks": 2
+    }
+  },
+  "g12-ch9-example-9.36": {
+    "diagram": null,
+    "planEn": "Divide by the cosine square to reveal the derivative of tangent. Change the limits with the variable; the new infinite limit is evaluated as a limit.",
+    "planTa": "கோசைன் வர்க்கத்தால் வகுத்தால் டேன்ஜென்டின் வகைக்கெழு கிடைக்கும். மாறியை மாற்றும்போது எல்லைகளையும் மாற்றுக; புதிய முடிவிலி எல்லையை வரம்பாக மதிப்பிடுக.",
+    "checkEn": "The denominator lies between 4 and 5, so the answer must lie between «\\pi/10» and «\\pi/8». The value «\\pi/(4\\sqrt5)» satisfies these bounds.",
+    "checkTa": "பகுதி 4-க்கும் 5-க்கும் இடையில் உள்ளது. எனவே விடை «\\pi/10»-க்கும் «\\pi/8»-க்கும் இடையில் இருக்க வேண்டும்; «\\pi/(4\\sqrt5)» இவ்வரம்புகளுக்குள் உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Divide numerator and denominator by the cosine square, then choose the new variable.",
+        "ta": "தொகுதியையும் பகுதியையும் கோசைன் வர்க்கத்தால் வகுத்து புதிய மாறியைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "I=\\int_0^{\\pi/2}\\frac{\\sec^2x}{4\\tan^2x+5}\\,dx",
+          "u=\\tan x,\\qquad du=\\sec^2x\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At the upper endpoint, tangent tends to infinity. Transform the integral.",
+        "ta": "மேல் எல்லையில் டேன்ஜென்ட் முடிவிலியை அணுகும். தொகையிடலை மாற்றுக.",
+        "math": [
+          "x=0\\Rightarrow u=0",
+          "x\\to\\frac\\pi2^-\\Rightarrow u\\to\\infty",
+          "I=\\int_0^\\infty\\frac{du}{4u^2+5}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the inverse-tangent antiderivative and take the limit.",
+        "ta": "டேன்ஜென்ட் எதிர்ச் சார்பின் எதிர்வகைக்கெழுவைப் பயன்படுத்தி வரம்பைக் காண்க.",
+        "math": [
+          "I=\\frac1{2\\sqrt5}\\left[\\tan^{-1}\\frac{2u}{\\sqrt5}\\right]_0^\\infty",
+          "I=\\frac1{2\\sqrt5}\\left(\\frac\\pi2-0\\right)",
+          "\\boxed{I=\\frac\\pi{4\\sqrt5}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.37": {
+    "diagram": null,
+    "planEn": "Integrate the two terms separately. On a quarter-period, sine and cosine powers have the same reduction rule.",
+    "planTa": "இரு உறுப்புகளையும் தனித்தனியாகத் தொகையிடுக. கால் சுற்று இடைவெளியில் சைன், கோசைன் அடுக்குகளுக்கு ஒரே குறைப்புச் சூத்திரம் பொருந்தும்.",
+    "checkEn": "Power reduction gives constant terms «\\frac12» and «\\frac38». The remaining cosine terms integrate to zero on the quarter-period, leaving «(7/8)(\\pi/2)=7\\pi/16».",
+    "checkTa": "அடுக்குக் குறைப்பு விரிவுகளில் மாறாத உறுப்புகள் «1/2» மற்றும் «3/8». மற்ற கோசைன் உறுப்புகளின் தொகையிடல் பூச்சியம்; ஆகவே விடை «(7/8)(\\pi/2)=7\\pi/16».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the reduction rule with its starting value.",
+        "ta": "தொடக்க மதிப்புடன் குறைப்புச் சூத்திரத்தை எழுதுக.",
+        "math": [
+          "J_n=\\int_0^{\\pi/2}\\sin^nx\\,dx",
+          "J_n=\\frac{n-1}{n}J_{n-2},\\quad J_0=\\frac\\pi2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the two required powers. Cosine has the same values on these limits.",
+        "ta": "தேவையான இரு அடுக்குகளின் மதிப்புகளைக் காண்க. இவ்வெல்லைகளில் கோசைனுக்கும் இதே மதிப்புகள் கிடைக்கும்.",
+        "math": [
+          "\\int_0^{\\pi/2}\\sin^2x\\,dx=\\frac\\pi4",
+          "\\int_0^{\\pi/2}\\cos^4x\\,dx=\\frac34\\cdot\\frac12\\cdot\\frac\\pi2",
+          "=\\frac{3\\pi}{16}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the integrals using a common denominator.",
+        "ta": "பொதுப் பகுதியைப் பயன்படுத்தித் தொகையிடல் மதிப்புகளைக் கூட்டுக.",
+        "math": [
+          "I=\\frac\\pi4+\\frac{3\\pi}{16}",
+          "\\boxed{I=\\frac{7\\pi}{16}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.38": {
+    "diagram": null,
+    "planEn": "Expand the determinant before integrating. Evaluate the even cosine power and odd sine power with their respective starting values.",
+    "planTa": "தொகையிடுவதற்கு முன் அணிக்கோவையை விரிக்கவும். இரட்டைக் கோசைன் அடுக்கையும் ஒற்றைச் சைன் அடுக்கையும் அவற்றின் தொடக்க மதிப்புகளைக் கொண்டு காண்க.",
+    "checkEn": "The sine-power integral is also «\\int_0^1(1-u^2)^2\\,du=8/15» after setting «u=\\cos x». The determinant need not be positive, so a negative final integral is valid.",
+    "checkTa": "«u=\\cos x» எனில் சைன் அடுக்கின் தொகையிடல் «\\int_0^1(1-u^2)^2\\,du=8/15». அணிக்கோவை எப்போதும் நேர்மமாக இருக்க வேண்டியதில்லை; எனவே எதிர்மத் தொகையிடல் மதிப்பு சரியானதே.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "For a two-by-two determinant, subtract the other diagonal product from the main diagonal product.",
+        "ta": "இரண்டாம் வரிசை அணிக்கோவையில் முதன்மை மூலைவிட்டப் பெருக்கலிலிருந்து மற்ற மூலைவிட்டப் பெருக்கலைக் கழிக்கவும்.",
+        "math": [
+          "\\begin{vmatrix}\\cos^4x&7\\\\\\sin^5x&3\\end{vmatrix}",
+          "=3\\cos^4x-7\\sin^5x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Reduce the powers. The even chain ends at the integral of 1; the odd chain ends at the integral of sine.",
+        "ta": "அடுக்குகளைக் குறைக்கவும். இரட்டை அடுக்குத் தொடர் 1-இன் தொகையிடலிலும், ஒற்றை அடுக்குத் தொடர் சைனின் தொகையிடலிலும் முடியும்.",
+        "math": [
+          "C_4=\\frac34\\cdot\\frac12\\cdot\\frac\\pi2=\\frac{3\\pi}{16}",
+          "S_5=\\frac45\\cdot\\frac23\\cdot1=\\frac8{15}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Restore the determinant coefficients.",
+        "ta": "அணிக்கோவையின் கெழுக்களை மீண்டும் பயன்படுத்துக.",
+        "math": [
+          "I=3C_4-7S_5",
+          "\\boxed{I=\\frac{9\\pi}{16}-\\frac{56}{15}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.39": {
+    "diagram": null,
+    "planEn": "Keep the two parts separate. Use the mixed-power reduction for the even powers; for the odd sine power, save one sine factor for substitution.",
+    "planTa": "இரு உட்பிரிவுகளையும் தனித்தனியாகச் செய்க. இரட்டை அடுக்குகளுக்குக் கலப்பு அடுக்குக் குறைப்பைப் பயன்படுத்துக; ஒற்றைச் சைன் அடுக்கில் ஒரு சைன் காரணியைப் பிரதியீட்டிற்காகப் பிரிக்கவும்.",
+    "checkEn": "In (i), interchanging sine and cosine leaves the integral unchanged by «x\\mapsto\\pi/2-x». In (ii), the polynomial integral «1/5-2/7+1/9» independently gives «8/315». Both integrands are nonnegative.",
+    "checkTa": "(i)-இல் «x\\mapsto\\pi/2-x» என்ற மாற்றத்தால் சைனையும் கோசைனையும் பரிமாற்றினாலும் மதிப்பு மாறாது. (ii)-இல் «1/5-2/7+1/9=8/315» என்பதைச் சரிபார்க்கலாம். இரு தொகைச் சார்புகளும் எதிர்மமற்றவை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "(i) Define the mixed-power integral and reduce the cosine exponent by two at each step.",
+        "ta": "(i) கலப்பு அடுக்குத் தொகையிடலைக் குறித்து, ஒவ்வொரு படியிலும் கோசைன் அடுக்கை இரண்டால் குறைக்கவும்.",
+        "math": [
+          "J_{m,n}=\\int_0^{\\pi/2}\\sin^mx\\cos^nx\\,dx",
+          "J_{m,n}=\\frac{n-1}{m+n}J_{m,n-2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Reduce the remaining sine power and multiply the factors.",
+        "ta": "மீதமுள்ள சைன் அடுக்கைக் குறைத்து காரணிகளைப் பெருக்குக.",
+        "math": [
+          "J_{4,6}=\\frac5{10}\\cdot\\frac3{8}\\cdot\\frac1{6}J_{4,0}",
+          "J_{4,0}=\\frac34\\cdot\\frac12\\cdot\\frac\\pi2",
+          "\\boxed{J_{4,6}=\\frac{3\\pi}{512}}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "(ii) Write four sine factors as a polynomial in cosine, leaving one sine for the differential.",
+        "ta": "(ii) நான்கு சைன் காரணிகளைக் கோசைனின் பல்லுறுப்பாக எழுதி, ஒரு சைன் காரணியை வகையீட்டிற்காக விடுக.",
+        "math": [
+          "\\sin^5x=(1-\\cos^2x)^2\\sin x",
+          "u=\\cos x,\\qquad du=-\\sin x\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Transform the limits and expand the polynomial.",
+        "ta": "எல்லைகளை மாற்றிப் பல்லுறுப்பை விரிக்கவும்.",
+        "math": [
+          "x=0\\Rightarrow u=1,\\quad x=\\frac\\pi2\\Rightarrow u=0",
+          "J_{5,4}=\\int_0^1(u^4-2u^6+u^8)\\,du"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate each power and simplify.",
+        "ta": "ஒவ்வோர் அடுக்கையும் தொகையிட்டுச் சுருக்குக.",
+        "math": [
+          "J_{5,4}=\\left[\\frac{u^5}5-\\frac{2u^7}7+\\frac{u^9}9\\right]_0^1",
+          "=\\frac15-\\frac27+\\frac19",
+          "\\boxed{J_{5,4}=\\frac8{315}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.40": {
+    "diagram": null,
+    "planEn": "First take the textbook case «a>0». The substitution «x=2a\\cos^2\\theta» turns the square root into a product of sine and cosine. Then account for zero and negative a.",
+    "planTa": "முதலில் பாடநூலின் «a>0» நிலையை எடுத்துக்கொள்க. «x=2a\\cos^2\\theta» என்ற பிரதியீடு வர்க்கமூலத்தைச் சைன், கோசைன் பெருக்கலாக மாற்றும். பின்னர் பூச்சியம் மற்றும் எதிர்ம a-ஐக் கவனிக்கவும்.",
+    "checkEn": "Set «x=a+at» when «a>0». The odd term vanishes on «[-1,1]», while the semicircle moments are «\\pi/2» and «\\pi/8»; their sum gives «5\\pi a^4/8». Reversing the original limits when a is negative reverses the sign.",
+    "checkTa": "«a>0» எனில் «x=a+at» என்க. «[-1,1]»-இல் ஒற்றை உறுப்பு மறையும்; மீதமுள்ள அரைவட்டத் தொகையிடல்கள் «\\pi/2», «\\pi/8». அவற்றின் கூட்டம் «5\\pi a^4/8». a எதிர்மமாயின் மூல எல்லைகளின் திசை மாறுவதால் குறியும் மாறும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "For positive a, introduce the trigonometric substitution and change the limits.",
+        "ta": "நேர்ம a-க்கு முக்கோணவியல் பிரதியீட்டைச் செய்து எல்லைகளை மாற்றுக.",
+        "math": [
+          "x=2a\\cos^2\\theta",
+          "dx=-4a\\sin\\theta\\cos\\theta\\,d\\theta",
+          "x=0\\Rightarrow\\theta=\\frac\\pi2",
+          "x=2a\\Rightarrow\\theta=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Simplify the square root; sine and cosine are nonnegative on this interval.",
+        "ta": "இந்த இடைவெளியில் சைனும் கோசைனும் எதிர்மமற்றவை என்பதால் வர்க்கமூலத்தைச் சுருக்குக.",
+        "math": [
+          "2ax-x^2=4a^2\\sin^2\\theta\\cos^2\\theta",
+          "\\sqrt{2ax-x^2}=2a\\sin\\theta\\cos\\theta"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute every factor and reverse the limits to remove the minus sign.",
+        "ta": "அனைத்துக் காரணிகளையும் பிரதியிட்டு, எதிர்மக் குறியை நீக்க எல்லைகளை மாற்றுக.",
+        "math": [
+          "I=32a^4\\int_0^{\\pi/2}\\cos^6\\theta\\sin^2\\theta\\,d\\theta",
+          "\\int_0^{\\pi/2}\\cos^6\\theta\\sin^2\\theta\\,d\\theta",
+          "=\\frac58\\cdot\\frac36\\cdot\\frac14\\cdot\\frac12\\cdot\\frac\\pi2",
+          "=\\frac{5\\pi}{256}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply to obtain the usual positive-parameter answer.",
+        "ta": "பெருக்கிப் பாடநூலின் நேர்ம அளபுரு விடையைப் பெறுக.",
+        "math": [
+          "I=32a^4\\cdot\\frac{5\\pi}{256}",
+          "I=\\frac{5\\pi a^4}{8}\\quad(a>0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For a negative a, substitution by its absolute value gives the same magnitude with reversed limits. At a = 0 the interval has zero length.",
+        "ta": "a எதிர்மமாயின் அதன் தனிமதிப்பைக் கொண்டு பிரதியிடும்போது அதே அளவும் எதிர்த்திசை எல்லைகளும் கிடைக்கும். a = 0 எனில் இடைவெளியின் நீளம் பூச்சியம்.",
+        "math": [
+          "\\boxed{I=\\frac{5\\pi}{8}a^3|a|\\quad(a\\in\\mathbb R)}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.41": {
+    "diagram": null,
+    "planEn": "Use the textbook sine substitution so that the remaining factor becomes a cosine power. An odd sine power then reduces to a short chain of rational factors.",
+    "planTa": "பாடநூலின் சைன் பிரதியீட்டைப் பயன்படுத்தி மீதமுள்ள காரணியைக் கோசைன் அடுக்காக மாற்றுக. ஒற்றைச் சைன் அடுக்கு குறுகிய விகிதமுறு காரணிகளாகக் குறையும்.",
+    "checkEn": "An independent substitution «u=x^2» gives «\\tfrac12\\int_0^1u^2(1-u)^5\\,du». The factorial formula evaluates this as «\\tfrac12(2!5!/8!)=1/336».",
+    "checkTa": "தனியாக «u=x^2» எனப் பிரதியிட்டால் «\\tfrac12\\int_0^1u^2(1-u)^5\\,du» கிடைக்கும். காரணியல் சூத்திரத்தால் இது «\\tfrac12(2!5!/8!)=1/336».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Put x equal to sine theta and transform both endpoints.",
+        "ta": "x-ஐ சைன் தீட்டாவாக வைத்து இரு எல்லைகளையும் மாற்றுக.",
+        "math": [
+          "x=\\sin\\theta,\\qquad dx=\\cos\\theta\\,d\\theta",
+          "x=0,1\\Rightarrow\\theta=0,\\frac\\pi2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Replace the bracket by a cosine square and collect powers.",
+        "ta": "அடைப்புக்குறிக்குள் உள்ளதைக் கோசைன் வர்க்கமாக மாற்றி அடுக்குகளைக் கூட்டுக.",
+        "math": [
+          "1-x^2=\\cos^2\\theta",
+          "I=\\int_0^{\\pi/2}\\sin^5\\theta\\cos^{11}\\theta\\,d\\theta"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Reduce the cosine exponent to five, then finish the remaining reduction with the integral of sine to the fifth power times cosine.",
+        "ta": "கோசைன் அடுக்கை ஐந்தாகக் குறைத்து, மீதமுள்ள குறைப்பைச் சைனின் ஐந்தாம் அடுக்கு மற்றும் கோசைன் பெருக்கலின் தொகையிடலுடன் முடிக்கவும்.",
+        "math": [
+          "I=\\frac{10}{16}\\cdot\\frac8{14}\\cdot\\frac6{12}J",
+          "J=\\int_0^{\\pi/2}\\sin^5\\theta\\cos^5\\theta\\,d\\theta",
+          "J=\\frac4{10}\\cdot\\frac2{8}\\cdot\\frac1{6}=\\frac1{60}",
+          "\\boxed{I=\\frac1{336}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.42": {
+    "diagram": null,
+    "planEn": "Match the powers to the factorial formula for an integral on the unit interval. Keep the extra one in the denominator factorial.",
+    "planTa": "அலகு இடைவெளித் தொகையிடலுக்கான காரணியல் சூத்திரத்துடன் அடுக்குகளைப் பொருத்துக. பகுதியிலுள்ள காரணியலில் கூடுதலாக வரும் ஒன்றை மறக்க வேண்டாம்.",
+    "checkEn": "Expanding the fourth power and integrating gives «1/4-4/5+1-4/7+1/8=1/280», confirming the factorial evaluation.",
+    "checkTa": "நான்காம் அடுக்கை விரித்துத் தொகையிட்டால் «1/4-4/5+1-4/7+1/8=1/280» கிடைக்கும்; இது காரணியல் மதிப்பை உறுதிப்படுத்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Identify the two nonnegative integer powers.",
+        "ta": "எதிர்மமற்ற இரு முழு எண் அடுக்குகளை அடையாளம் காண்க.",
+        "math": [
+          "m=3,\\qquad n=4",
+          "\\int_0^1x^m(1-x)^n\\,dx=\\frac{m!n!}{(m+n+1)!}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the powers, including the extra one in the factorial.",
+        "ta": "காரணியலில் கூடுதலாக வரும் ஒன்றுடன் அடுக்குகளைப் பிரதியிடுக.",
+        "math": [
+          "I=\\frac{3!4!}{(3+4+1)!}=\\frac{3!4!}{8!}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Cancel the factorial factors and simplify.",
+        "ta": "காரணியல் காரணிகளைச் சுருக்குக.",
+        "math": [
+          "I=\\frac{6}{8\\cdot7\\cdot6\\cdot5}",
+          "\\boxed{I=\\frac1{280}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.43": {
+    "diagram": null,
+    "planEn": "Integration by parts lowers the power by one. Check the boundary term before repeating the recurrence down to the integral of the exponential alone.",
+    "planTa": "பகுதித் தொகையிடல் அடுக்கை ஒன்றால் குறைக்கும். எல்லை உறுப்பைச் சரிபார்த்த பின், அடுக்குச் சார்பு மட்டும் உள்ள தொகையிடல் வரை மீள்வரு தொடர்பைப் பயன்படுத்துக.",
+    "checkEn": "For «n=1», direct integration gives «[-(x+1)e^{-x}]_0^\\infty=1=1!». Each recurrence step contributes the next integer factor, as a factorial requires.",
+    "checkTa": "«n=1» எனில் நேரடித் தொகையிடலால் «[-(x+1)e^{-x}]_0^\\infty=1=1!» கிடைக்கும். ஒவ்வொரு மீள்வரு படியும் காரணியலுக்குத் தேவையான அடுத்த முழு எண் காரணியைத் தருகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Define the integral for a positive integer n. Choose the power as the part to differentiate.",
+        "ta": "மிகை முழு எண் n-க்குத் தொகையிடலைக் குறிக்கவும். வகையிட வேண்டிய பகுதியாக அடுக்கைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "I_n=\\int_0^\\infty x^ne^{-x}\\,dx",
+          "u=x^n,\\quad dv=e^{-x}\\,dx",
+          "du=nx^{n-1}\\,dx,\\quad v=-e^{-x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Since «e^x» grows faster than the fixed power «x^n», their quotient tends to zero. The boundary term vanishes at both endpoints.",
+        "ta": "«e^x» என்பது நிலையான அடுக்கு «x^n»-ஐ விட வேகமாக வளர்வதால் அவற்றின் ஈவு பூச்சியத்தை அணுகும். இரு எல்லைகளிலும் எல்லை உறுப்பு பூச்சியமாகும்.",
+        "math": [
+          "\\lim_{x\\to\\infty}x^ne^{-x}=0",
+          "[-x^ne^{-x}]_0^\\infty=0",
+          "I_n=nI_{n-1}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Start with n = 0 and apply the recurrence repeatedly.",
+        "ta": "n = 0-இல் தொடங்கி மீள்வரு தொடர்பைத் தொடர்ந்து பயன்படுத்துக.",
+        "math": [
+          "I_0=[-e^{-x}]_0^\\infty=1",
+          "I_n=n(n-1)\\cdots1\\,I_0",
+          "\\boxed{\\int_0^\\infty x^ne^{-x}\\,dx=n!}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.44": {
+    "diagram": null,
+    "planEn": "For «a>0» and a nonnegative integer n, rescale x so that the exponential becomes the standard gamma-integral exponential. Track the power and the differential separately.",
+    "planTa": "«a>0» மற்றும் எதிர்மமற்ற முழு எண் n-க்கு, அடுக்குச் சார்பு வழக்கமான காமா தொகையிடல் வடிவமாகும்படி x-இன் அளவை மாற்றுக. அடுக்கையும் வகையீட்டையும் தனித்தனியாகக் கவனிக்கவும்.",
+    "checkEn": "At «n=0», direct integration gives «1/a», matching the formula. More generally, for real «n>-1» the numerator is «\\Gamma(n+1)»; the factorial form requires a nonnegative integer n.",
+    "checkTa": "«n=0» எனில் நேரடித் தொகையிடல் «1/a» தருகிறது; இது சூத்திரத்துடன் பொருந்துகிறது. பொதுவாக மெய் «n>-1»-க்கு தொகுதி «\\Gamma(n+1)»; காரணியல் வடிவத்திற்கு n எதிர்மமற்ற முழு எண்ணாக இருக்க வேண்டும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Put u = ax. Since a is positive, the new limits remain zero and infinity.",
+        "ta": "u = ax என்க. a நேர்மம் என்பதால் புதிய எல்லைகள் பூச்சியம் மற்றும் முடிவிலியாகவே இருக்கும்.",
+        "math": [
+          "u=ax,\\qquad x=\\frac ua,\\qquad dx=\\frac{du}{a}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The nth power contributes n factors of a in the denominator; the differential contributes one more.",
+        "ta": "n-ஆம் அடுக்கு பகுதியிலே a-இன் n காரணிகளைத் தரும்; வகையீடு மேலும் ஒரு காரணியைத் தரும்.",
+        "math": [
+          "I=\\frac1{a^{n+1}}\\int_0^\\infty e^{-u}u^n\\,du"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the standard gamma integral.",
+        "ta": "வழக்கமான காமா தொகையிடல் மதிப்பைப் பயன்படுத்துக.",
+        "math": [
+          "\\int_0^\\infty e^{-u}u^n\\,du=n!",
+          "\\boxed{I=\\frac{n!}{a^{n+1}}}",
+          "a>0,\\qquad n=0,1,2,\\ldots"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.45": {
+    "diagram": null,
+    "planEn": "Use «u=x^2» so that the exponential becomes «e^{-u}». Pair one x with the differential and simplify the remaining power.",
+    "planTa": "அடுக்குச் சார்பு «e^{-u}» ஆகும்படி «u=x^2» என்க. ஒரு x காரணியை வகையீட்டுடன் சேர்த்து மீதமுள்ள அடுக்கைச் சுருக்குக.",
+    "checkEn": "For «n=1», «2\\int_0^\\infty xe^{-x^2}\\,dx=[-e^{-x^2}]_0^\\infty=1=\\Gamma(1)». The assumption «n>0» ensures convergence at zero.",
+    "checkTa": "«n=1» எனில் «2\\int_0^\\infty xe^{-x^2}\\,dx=[-e^{-x^2}]_0^\\infty=1=\\Gamma(1)». «n>0» என்ற நிபந்தனை பூச்சியத்தில் ஒருங்குதலை உறுதிசெய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Assume n is positive and introduce the new variable.",
+        "ta": "n நேர்மம் எனக் கொண்டு புதிய மாறியை அறிமுகப்படுத்துக.",
+        "math": [
+          "u=x^2,\\qquad du=2x\\,dx",
+          "x=0,\\infty\\Rightarrow u=0,\\infty"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Separate one factor of x so the differential cancels exactly.",
+        "ta": "வகையீடு சரியாகப் பொருந்தும்படி ஒரு x காரணியைப் பிரிக்கவும்.",
+        "math": [
+          "x^{2n-1}=x(x^2)^{n-1}",
+          "2x^{2n-1}\\,dx=u^{n-1}\\,du"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Recognize the defining gamma integral.",
+        "ta": "காமா தொகையிடலின் வரையறையைப் பயன்படுத்துக.",
+        "math": [
+          "2\\int_0^\\infty e^{-x^2}x^{2n-1}\\,dx",
+          "=\\int_0^\\infty e^{-u}u^{n-1}\\,du",
+          "\\boxed{2\\int_0^\\infty e^{-x^2}x^{2n-1}\\,dx=\\Gamma(n)}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.46": {
+    "diagram": null,
+    "planEn": "Rewrite the variable power in the denominator as an exponential. For the given integer «n\\ge2», the natural logarithm is positive and gives a convergent gamma integral.",
+    "planTa": "பகுதியிலுள்ள மாறி அடுக்கை அடுக்குச் சார்பாக எழுதுக. கொடுக்கப்பட்ட முழு எண் «n\\ge2»-க்கு இயல் மடக்கை நேர்மம்; எனவே ஒருங்கும் காமா தொகையிடல் கிடைக்கும்.",
+    "checkEn": "At «n=2» the result is «2/(\\log2)^3». The restriction matters: at «n=1» the original integrand is x and its improper integral diverges.",
+    "checkTa": "«n=2» எனில் விடை «2/(\\log2)^3». நிபந்தனை அவசியம்: «n=1» எனில் மூலத் தொகைச் சார்பு x ஆகும்; அதன் முறையற்ற தொகையிடல் விரிகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the natural logarithm to express the denominator as an exponential.",
+        "ta": "பகுதியை அடுக்குச் சார்பாக எழுத இயல் மடக்கையைப் பயன்படுத்துக.",
+        "math": [
+          "n^x=e^{x\\log n}",
+          "I=\\int_0^\\infty x^ne^{-x\\log n}\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Rescale by log n; it is positive for every allowed n.",
+        "ta": "அனுமதிக்கப்பட்ட ஒவ்வொரு n-க்கும் நேர்மமான log n-ஆல் அளவை மாற்றுக.",
+        "math": [
+          "u=x\\log n,\\qquad dx=\\frac{du}{\\log n}",
+          "I=\\frac1{(\\log n)^{n+1}}\\int_0^\\infty u^ne^{-u}\\,du"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the gamma integral.",
+        "ta": "காமா தொகையிடலை மதிப்பிடுக.",
+        "math": [
+          "\\int_0^\\infty u^ne^{-u}\\,du=\\Gamma(n+1)=n!",
+          "\\boxed{I=\\frac{n!}{(\\log n)^{n+1}}}",
+          "n\\in\\mathbb Z,\\qquad n\\ge2"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-example-9.47": {
+    "diagram": null,
+    "planEn": "Solve the line equation for its height y. The whole bounded region lies above the x-axis, so integrate that positive height from «-1» to 3.",
+    "planTa": "கோட்டுச் சமன்பாட்டிலிருந்து உயரமான y-ஐக் காண்க. முழு அரங்கமும் x-அச்சுக்கு மேலே இருப்பதால், அந்த நேர்ம உயரத்தை «-1» முதல் 3 வரை தொகையிடுக.",
+    "checkEn": "The shaded region is a trapezium of width 4 and parallel heights «36/5» and «12/5». Its area is «\\tfrac12(36/5+12/5)4=96/5», agreeing with integration.",
+    "checkTa": "நிழலிட்ட அரங்கம் அகலம் 4 உடைய சரிவகம்; இணையான உயரங்கள் «36/5», «12/5». அதன் பரப்பு «\\tfrac12(36/5+12/5)4=96/5»; இது தொகையிடலுடன் பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Express the line as a height and check its sign on the interval.",
+        "ta": "கோட்டை உயரத்தின் வடிவில் எழுதி இடைவெளியில் அதன் குறியைச் சரிபார்க்கவும்.",
+        "math": [
+          "6x+5y=30\\Rightarrow y=\\frac{30-6x}{5}",
+          "y(-1)=\\frac{36}{5},\\qquad y(3)=\\frac{12}{5}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use vertical strips: area is the integral of the height.",
+        "ta": "செங்குத்துப் பட்டைகளைப் பயன்படுத்துக: உயரத்தின் தொகையிடலே பரப்பாகும்.",
+        "math": [
+          "A=\\int_{-1}^{3}\\frac{30-6x}{5}\\,dx",
+          "A=\\left[\\frac{30x-3x^2}{5}\\right]_{-1}^{3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the lower-limit value, including its negative sign.",
+        "ta": "கீழ் எல்லை மதிப்பை அதன் எதிர்மக் குறியுடன் கழிக்கவும்.",
+        "math": [
+          "A=\\frac{63}{5}-\\left(-\\frac{33}{5}\\right)",
+          "\\boxed{A=\\frac{96}{5}\\text{ square units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.48": {
+    "diagram": null,
+    "planEn": "The line lies below the x-axis throughout the given interval. Its distance from the axis is −y, which must be integrated to obtain positive area.",
+    "planTa": "கொடுக்கப்பட்ட இடைவெளி முழுவதும் கோடு x-அச்சுக்குக் கீழே உள்ளது. அச்சிலிருந்து அதன் தொலைவு −y; நேர்மப் பரப்பைக் காண இதைத் தொகையிடுக.",
+    "checkEn": "The trapezium has width 5 and depths «49/5» and «14/5». Its area is «\\tfrac12(49/5+14/5)5=63/2». This also checks the sign change in the integral.",
+    "checkTa": "சரிவகத்தின் அகலம் 5; ஆழங்கள் «49/5», «14/5». அதன் பரப்பு «\\tfrac12(49/5+14/5)5=63/2». இது தொகையிடலில் செய்யப்பட்ட குறி மாற்றத்தையும் சரிபார்க்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Solve for y and establish that both endpoint heights are negative.",
+        "ta": "y-ஐக் கண்டு இரு எல்லை உயரங்களும் எதிர்மம் என்பதை உறுதிப்படுத்துக.",
+        "math": [
+          "y=\\frac{7x-35}{5}",
+          "y(-2)=-\\frac{49}{5},\\quad y(3)=-\\frac{14}{5}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the positive distance from the line to the x-axis.",
+        "ta": "கோட்டிலிருந்து x-அச்சு வரையுள்ள நேர்மத் தொலைவைத் தொகையிடுக.",
+        "math": [
+          "A=\\int_{-2}^{3}\\frac{35-7x}{5}\\,dx",
+          "A=\\left[7x-\\frac{7x^2}{10}\\right]_{-2}^{3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the endpoint difference.",
+        "ta": "எல்லை மதிப்புகளின் வேறுபாட்டைக் காண்க.",
+        "math": [
+          "A=\\frac{147}{10}-\\left(-\\frac{168}{10}\\right)",
+          "\\boxed{A=\\frac{63}{2}\\text{ square units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.49": {
+    "diagram": null,
+    "planEn": "Assume positive semi-axes a and b. Symmetry makes the whole area four times the first-quadrant area; a sine substitution evaluates the remaining semicircle integral.",
+    "planTa": "அரை அச்சுகள் a, b நேர்மம் என்க. சமச்சீரால் முழுப் பரப்பு முதல் கால்வட்டப் பரப்பின் நான்கு மடங்கு. மீதமுள்ள அரைவட்டத் தொகையிடலைச் சைன் பிரதியீட்டால் காண்க.",
+    "checkEn": "When «b=a», the ellipse becomes a circle and «\\pi ab» becomes «\\pi a^2». Alternatively, scaling a unit circle by a horizontally and b vertically multiplies its area by ab.",
+    "checkTa": "«b=a» எனில் நீள்வட்டம் வட்டமாகி «\\pi ab» என்பது «\\pi a^2» ஆகும். வேறுவழியில், அலகு வட்டத்தின் கிடைமட்ட அளவை a மடங்கும் செங்குத்து அளவை b மடங்கும் மாற்றினால் பரப்பு ab மடங்காகும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Solve for the upper half of the ellipse.",
+        "ta": "நீள்வட்டத்தின் மேல் பாதிக்கான y-ஐக் காண்க.",
+        "math": [
+          "\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1",
+          "y=\\frac ba\\sqrt{a^2-x^2},\\qquad a,b>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use symmetry about both axes.",
+        "ta": "இரு அச்சுகளையும் பொறுத்த சமச்சீரைப் பயன்படுத்துக.",
+        "math": [
+          "A=4\\int_0^a y\\,dx",
+          "A=\\frac{4b}{a}\\int_0^a\\sqrt{a^2-x^2}\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Put x equal to a sine theta; cosine is nonnegative on the new interval.",
+        "ta": "x-ஐ a சைன் தீட்டாவாக வைக்கவும்; புதிய இடைவெளியில் கோசைன் எதிர்மமற்றது.",
+        "math": [
+          "x=a\\sin\\theta,\\qquad dx=a\\cos\\theta\\,d\\theta",
+          "0\\le x\\le a\\Rightarrow0\\le\\theta\\le\\frac\\pi2",
+          "A=4ab\\int_0^{\\pi/2}\\cos^2\\theta\\,d\\theta"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the cosine-square identity and integrate.",
+        "ta": "கோசைன் வர்க்க முற்றொருமையைப் பயன்படுத்தித் தொகையிடுக.",
+        "math": [
+          "\\cos^2\\theta=\\frac{1+\\cos2\\theta}{2}",
+          "A=4ab\\left[\\frac\\theta2+\\frac{\\sin2\\theta}{4}\\right]_0^{\\pi/2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The sine term vanishes at both endpoints.",
+        "ta": "இரு எல்லைகளிலும் சைன் உறுப்பு பூச்சியமாகும்.",
+        "math": [
+          "A=4ab\\cdot\\frac\\pi4",
+          "\\boxed{A=\\pi ab\\text{ square units}}"
+        ]
+      }
+    ],
+    "figureRequired": true,
+    "historical": {
+      "session": "March 2024",
+      "question": "46A",
+      "marks": 5
+    }
+  },
+  "g12-ch9-example-9.50": {
+    "diagram": null,
+    "planEn": "For «a>0», the latus rectum is the vertical line «x=a». Use the upper half of the bounded region and double its area by symmetry.",
+    "planTa": "«a>0» எனில் செவ்வகலம் «x=a» என்ற செங்குத்துக் கோடு. சமச்சீரைப் பயன்படுத்தி அடைபட்ட அரங்கத்தின் மேல் பாதிப் பரப்பை இரட்டிக்கவும்.",
+    "checkEn": "Horizontal strips give «\\int_{-2a}^{2a}(a-y^2/(4a))\\,dy=8a^2/3». The answer is two-thirds of the surrounding rectangle of area «4a^2».",
+    "checkTa": "கிடைமட்டப் பட்டைகள் «\\int_{-2a}^{2a}(a-y^2/(4a))\\,dy=8a^2/3» தருகின்றன. விடை, «4a^2» பரப்புடைய சுற்றுச் செவ்வகத்தின் மூன்றில் இரண்டு பங்கு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Locate the latus rectum endpoints and choose the upper branch.",
+        "ta": "செவ்வகலத்தின் முனைப்புள்ளிகளைக் கண்டு மேல் கிளையைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "x=a\\Rightarrow y=\\pm2a",
+          "y=2\\sqrt{ax},\\qquad0\\le x\\le a"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Double the upper-half integral.",
+        "ta": "மேல் பாதித் தொகையிடலை இரட்டிக்கவும்.",
+        "math": [
+          "A=2\\int_0^a2\\sqrt{ax}\\,dx",
+          "A=4\\sqrt a\\left[\\frac23x^{3/2}\\right]_0^a"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate and combine the powers of a.",
+        "ta": "மதிப்பிட்டு a-இன் அடுக்குகளைச் சேர்க்கவும்.",
+        "math": [
+          "A=\\frac83\\sqrt a\\,a^{3/2}",
+          "\\boxed{A=\\frac{8a^2}{3}\\text{ square units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.51": {
+    "diagram": null,
+    "planEn": "Because x is already expressed in terms of y, use horizontal strips. The y-axis is the left boundary and the parabola is the right boundary.",
+    "planTa": "x ஏற்கெனவே y-இன் சார்பாக இருப்பதால் கிடைமட்டப் பட்டைகளைப் பயன்படுத்துக. y-அச்சு இடது எல்லையாகவும் பரவளையம் வலது எல்லையாகவும் அமையும்.",
+    "checkEn": "Writing «x=9-(y+2)^2» gives the vertex «(9,-2)» and symmetry about «y=-2». Substitution «u=y+2» gives «\\int_{-3}^{3}(9-u^2)\\,du=36».",
+    "checkTa": "«x=9-(y+2)^2» என எழுதினால் உச்சி «(9,-2)» மற்றும் «y=-2»-ஐப் பொறுத்த சமச்சீர் கிடைக்கும். «u=y+2» எனில் «\\int_{-3}^{3}(9-u^2)\\,du=36».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find where the parabola meets the y-axis.",
+        "ta": "பரவளையம் y-அச்சைச் சந்திக்கும் இடங்களைக் காண்க.",
+        "math": [
+          "0=5-4y-y^2",
+          "(y+5)(y-1)=0",
+          "y=-5,\\quad y=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The strip width is x minus zero. Integrate over the y-limits.",
+        "ta": "பட்டையின் அகலம் x-இலிருந்து பூச்சியத்தைக் கழித்த மதிப்பு. y எல்லைகளுக்கு இடையில் தொகையிடுக.",
+        "math": [
+          "A=\\int_{-5}^{1}(5-4y-y^2)\\,dy",
+          "A=\\left[5y-2y^2-\\frac{y^3}{3}\\right]_{-5}^{1}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the endpoint values.",
+        "ta": "எல்லை மதிப்புகளைக் கழிக்கவும்.",
+        "math": [
+          "A=\\frac83-\\left(-\\frac{100}{3}\\right)",
+          "\\boxed{A=36\\text{ square units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.52": {
+    "diagram": null,
+    "planEn": "Geometric area counts both lobes positively. Split at the zero «x=\\pi», where sine changes sign.",
+    "planTa": "வடிவியல் பரப்பில் இரு வளைவுப் பகுதிகளும் நேர்மமாகக் கணக்கிடப்படும். சைனின் குறி மாறும் பூச்சியமான «x=\\pi»-இல் பிரிக்கவும்.",
+    "checkEn": "One positive lobe has area 2, and the second has the same area by translation and reflection. The signed integral over the full period is zero, while the geometric area is 4.",
+    "checkTa": "ஒரு நேர்ம வளைவுப் பகுதியின் பரப்பு 2; பெயர்ப்பு மற்றும் பிரதிபலிப்பால் மற்றதன் பரப்பும் 2. முழுச் சுற்றின் குறியுள்ள தொகையிடல் பூச்சியம்; வடிவியல் பரப்பு 4.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Identify the sign on each half of the interval.",
+        "ta": "இடைவெளியின் ஒவ்வொரு பாதியிலும் குறியை அறிக.",
+        "math": [
+          "\\sin x\\ge0\\quad(0\\le x\\le\\pi)",
+          "\\sin x\\le0\\quad(\\pi\\le x\\le2\\pi)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate positive strip heights on both halves.",
+        "ta": "இரு பாதிகளிலும் நேர்மப் பட்டை உயரங்களைத் தொகையிடுக.",
+        "math": [
+          "A_1=\\int_0^\\pi\\sin x\\,dx=[-\\cos x]_0^\\pi",
+          "A_1=2",
+          "A_2=-\\int_\\pi^{2\\pi}\\sin x\\,dx",
+          "A_2=[\\cos x]_\\pi^{2\\pi}=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the two geometric areas.",
+        "ta": "இரு வடிவியல் பரப்புகளையும் கூட்டுக.",
+        "math": [
+          "\\boxed{A=A_1+A_2=4\\text{ square units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.53": {
+    "diagram": null,
+    "planEn": "The absolute value reflects the negative half of cosine above the axis. Split at «\\pi/2» and use the appropriate expression on each side.",
+    "planTa": "தனிமதிப்பு கோசைனின் எதிர்மப் பாதியை அச்சுக்கு மேலே பிரதிபலிக்கிறது. «\\pi/2»-இல் பிரித்து ஒவ்வொரு பக்கத்திலும் பொருத்தமான கோவையைப் பயன்படுத்துக.",
+    "checkEn": "The graph is symmetric about «x=\\pi/2». Each lobe has area «\\int_0^{\\pi/2}\\cos x\\,dx=1», so their combined area is 2.",
+    "checkTa": "வரைபடம் «x=\\pi/2»-ஐப் பொறுத்துச் சமச்சீரானது. ஒவ்வொரு பகுதியின் பரப்பும் «\\int_0^{\\pi/2}\\cos x\\,dx=1»; எனவே மொத்தப் பரப்பு 2.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Remove the absolute value by checking the sign of cosine.",
+        "ta": "கோசைனின் குறியைச் சரிபார்த்துத் தனிமதிப்புக் குறியை நீக்குக.",
+        "math": [
+          "|\\cos x|=\\cos x\\quad(0\\le x\\le\\pi/2)",
+          "|\\cos x|=-\\cos x\\quad(\\pi/2\\le x\\le\\pi)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the two positive heights.",
+        "ta": "இரு நேர்ம உயரங்களையும் தொகையிடுக.",
+        "math": [
+          "A_1=\\int_0^{\\pi/2}\\cos x\\,dx=1",
+          "A_2=-\\int_{\\pi/2}^{\\pi}\\cos x\\,dx",
+          "A_2=-[\\sin x]_{\\pi/2}^{\\pi}=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Combine the two parts.",
+        "ta": "இரு பகுதிகளையும் கூட்டுக.",
+        "math": [
+          "\\boxed{A=A_1+A_2=2\\text{ square units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.54": {
+    "diagram": null,
+    "planEn": "First find the intersections. Over the enclosed first-quadrant region, the square-root branch is above the quadratic branch; integrate upper height minus lower height.",
+    "planTa": "முதலில் வெட்டுப் புள்ளிகளைக் காண்க. முதல் கால்வட்டத்தின் அடைபட்ட அரங்கத்தில் வர்க்கமூலக் கிளை இருபடிக் கிளைக்கு மேலே உள்ளது; மேல் உயரத்திலிருந்து கீழ் உயரத்தைக் கழித்துத் தொகையிடுக.",
+    "checkEn": "The equations interchange when x and y are swapped. Horizontal strips therefore produce the same integral «\\int_0^4(2\\sqrt y-y^2/4)\\,dy=16/3», confirming both the boundaries and the area.",
+    "checkTa": "x, y-ஐப் பரிமாற்றினால் சமன்பாடுகள் ஒன்றுக்கொன்று மாறுகின்றன. எனவே கிடைமட்டப் பட்டைகளும் «\\int_0^4(2\\sqrt y-y^2/4)\\,dy=16/3» என்ற அதே மதிப்பைத் தருகின்றன; எல்லைகளும் பரப்பும் உறுதியாகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Eliminate y to find the intersection x-values.",
+        "ta": "வெட்டுப் புள்ளிகளின் x மதிப்புகளைக் காண y-ஐ நீக்குக.",
+        "math": [
+          "y=\\frac{x^2}{4}",
+          "\\left(\\frac{x^2}{4}\\right)^2=4x",
+          "x(x^3-64)=0\\Rightarrow x=0,4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Recover the points and identify the upper and lower branches.",
+        "ta": "புள்ளிகளைக் கண்டு மேல், கீழ்க் கிளைகளை அடையாளம் காண்க.",
+        "math": [
+          "(x,y)=(0,0),(4,4)",
+          "y_U=2\\sqrt x,\\qquad y_L=\\frac{x^2}{4}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract lower height from upper height.",
+        "ta": "மேல் உயரத்திலிருந்து கீழ் உயரத்தைக் கழிக்கவும்.",
+        "math": [
+          "A=\\int_0^4\\left(2\\sqrt x-\\frac{x^2}{4}\\right)dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate each power.",
+        "ta": "ஒவ்வோர் அடுக்கையும் தொகையிடுக.",
+        "math": [
+          "A=\\left[\\frac43x^{3/2}-\\frac{x^3}{12}\\right]_0^4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the endpoint difference.",
+        "ta": "எல்லை மதிப்புகளின் வேறுபாட்டைக் காண்க.",
+        "math": [
+          "A=\\frac{32}{3}-\\frac{16}{3}",
+          "\\boxed{A=\\frac{16}{3}\\text{ square units}}"
+        ]
+      }
+    ],
+    "figureRequired": true,
+    "historical": {
+      "session": "July 2026",
+      "question": "42B",
+      "marks": 5
+    }
+  },
+  "g12-ch9-example-9.55": {
+    "diagram": null,
+    "planEn": "Both graphs are symmetric about the y-axis. Find the area of the right-hand lobe, where the straight line is above the parabola, then double it.",
+    "planTa": "இரு வரைபடங்களும் y-அச்சைப் பொறுத்துச் சமச்சீரானவை. வலது பகுதியில் நேர்கோடு பரவளையத்திற்கு மேலே உள்ளது; அந்தப் பரப்பைக் கண்டு இரட்டிக்கவும்.",
+    "checkEn": "On «0<x<1», «x-x^2» is positive, and the left lobe is its mirror image. Each lobe has area «1/6», so both together give «1/3».",
+    "checkTa": "«0<x<1»-இல் «x-x^2» நேர்மம்; இடதுபகுதி அதன் பிரதிபலிப்பு. ஒவ்வொரு பகுதியின் பரப்பும் «1/6»; இரண்டும் சேர்ந்து «1/3» தருகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Solve for all intersections, including the origin.",
+        "ta": "ஆதிப்புள்ளி உட்பட எல்லா வெட்டுப் புள்ளிகளையும் காண்க.",
+        "math": [
+          "x^2=|x|\\Rightarrow |x|(|x|-1)=0",
+          "x=-1,0,1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use symmetry and the upper-minus-lower rule on the right half.",
+        "ta": "சமச்சீரையும் வலது பாதியில் மேல் உயரம் கழித்தல் கீழ் உயரம் விதியையும் பயன்படுத்துக.",
+        "math": [
+          "A=2\\int_0^1(x-x^2)\\,dx",
+          "A=2\\left[\\frac{x^2}{2}-\\frac{x^3}{3}\\right]_0^1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate and include both lobes.",
+        "ta": "மதிப்பிட்டு இரு பகுதிகளையும் சேர்க்கவும்.",
+        "math": [
+          "A=2\\left(\\frac12-\\frac13\\right)",
+          "\\boxed{A=\\frac13\\text{ square units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.56": {
+    "diagram": null,
+    "planEn": "Determine which curve stays above the other between the given intersections. The sine curve is the upper boundary throughout this interval.",
+    "planTa": "கொடுக்கப்பட்ட வெட்டுப் புள்ளிகளுக்கு இடையில் எந்த வளைவரை மேலே உள்ளது என்பதை அறிக. இந்த முழு இடைவெளியிலும் சைன் வளைவரையே மேல் எல்லை.",
+    "checkEn": "Put «u=x-\\pi/4». Then the height difference becomes «\\sqrt2\\sin u» on «0\\le u\\le\\pi», so the area is «\\sqrt2\\cdot2=2\\sqrt2».",
+    "checkTa": "«u=x-\\pi/4» என்க. உயரங்களின் வேறுபாடு «0\\le u\\le\\pi»-இல் «\\sqrt2\\sin u» ஆகும்; எனவே பரப்பு «\\sqrt2\\cdot2=2\\sqrt2».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Check the height difference is nonnegative over the full interval.",
+        "ta": "முழு இடைவெளியிலும் உயரங்களின் வேறுபாடு எதிர்மமற்றது என்பதைச் சரிபார்க்கவும்.",
+        "math": [
+          "\\sin x-\\cos x=\\sqrt2\\sin\\left(x-\\frac\\pi4\\right)",
+          "0\\le x-\\frac\\pi4\\le\\pi"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate upper minus lower.",
+        "ta": "மேலுள்ள சார்பிலிருந்து கீழுள்ள சார்பைக் கழித்துத் தொகையிடுக.",
+        "math": [
+          "A=\\int_{\\pi/4}^{5\\pi/4}(\\sin x-\\cos x)\\,dx",
+          "A=[-\\cos x-\\sin x]_{\\pi/4}^{5\\pi/4}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At the upper endpoint both trigonometric values are negative; at the lower endpoint both are positive.",
+        "ta": "மேல் எல்லையில் இரு முக்கோணவியல் மதிப்புகளும் எதிர்மம்; கீழ் எல்லையில் இரண்டும் நேர்மம்.",
+        "math": [
+          "A=\\sqrt2-(-\\sqrt2)",
+          "\\boxed{A=2\\sqrt2\\text{ square units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.57": {
+    "diagram": null,
+    "planEn": "Let «d=|h|» be the distance of the chord from the centre. For «0\\le d<a», symmetry places the smaller segment on the side from d to a; double its upper-half area.",
+    "planTa": "மையத்திலிருந்து நாணின் தொலைவை «d=|h|» என்க. «0\\le d<a»-க்கு சமச்சீரால் சிறிய துண்டின் பரப்பை d முதல் a வரையுள்ள பகுதியில் காணலாம்; அதன் மேல் பாதிப் பரப்பை இரட்டிக்கவும்.",
+    "checkEn": "At «d=0», the formula gives the semicircle area «\\pi a^2/2». As «d\\to a», it tends to zero. Thus a tangent chord is the zero-area limiting case; for «|h|>a» the line does not cut the circle.",
+    "checkTa": "«d=0»-இல் சூத்திரம் அரைவட்டப் பரப்பான «\\pi a^2/2» தருகிறது. «d\\to a»-இல் அது பூச்சியத்தை அணுகுகிறது. எனவே தொடுகோட்டு நிலை பூச்சியப் பரப்புடைய வரம்பு; «|h|>a»-இல் கோடு வட்டத்தை வெட்டாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the distance from the centre so the formula also covers a chord on the left.",
+        "ta": "இடப்புற நாணுக்கும் சூத்திரம் பொருந்த மையத்திலிருந்து தொலைவைப் பயன்படுத்துக.",
+        "math": [
+          "a>0,\\qquad d=|h|,\\qquad0\\le d<a",
+          "y=\\sqrt{a^2-x^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "By symmetry about the x-axis, double the upper part of the smaller segment.",
+        "ta": "x-அச்சைப் பொறுத்த சமச்சீரால் சிறிய துண்டின் மேல் பகுதியை இரட்டிக்கவும்.",
+        "math": [
+          "A=2\\int_d^a\\sqrt{a^2-x^2}\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the standard semicircle antiderivative.",
+        "ta": "வழக்கமான அரைவட்ட எதிர்வகைக்கெழுவைப் பயன்படுத்துக.",
+        "math": [
+          "F(x)=x\\sqrt{a^2-x^2}",
+          "\\qquad{}+a^2\\sin^{-1}\\!\\left(\\frac xa\\right)",
+          "A=F(a)-F(d)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the endpoint values, taking the inverse sine at 1 as a right angle.",
+        "ta": "எல்லை மதிப்புகளைக் காண்க; 1-இன் சைன் எதிர்ச் சார்பு மதிப்பு செங்கோணம் ஆகும்.",
+        "math": [
+          "F(a)=\\frac{\\pi a^2}{2}",
+          "F(d)=d\\sqrt{a^2-d^2}",
+          "\\qquad{}+a^2\\sin^{-1}\\!\\left(\\frac da\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the complementary inverse-trigonometric identity. The final area is in square units.",
+        "ta": "நிரப்புக்கோண எதிர் முக்கோணவியல் முற்றொருமையைப் பயன்படுத்துக. இறுதிப் பரப்பு சதுர அலகுகளில் உள்ளது.",
+        "math": [
+          "\\frac\\pi2-\\sin^{-1}\\!\\left(\\frac da\\right)=\\cos^{-1}\\!\\left(\\frac da\\right)",
+          "\\boxed{\\begin{aligned}A={}&a^2\\cos^{-1}\\!\\left(\\frac da\\right)\\\\&-d\\sqrt{a^2-d^2}\\end{aligned}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.58": {
+    "diagram": null,
+    "planEn": "Find the first-quadrant intersection, then use horizontal strips from the y-axis. The right boundary changes from the parabola to the line at height 2.",
+    "planTa": "முதல் கால்வட்ட வெட்டுப் புள்ளியைக் கண்டு y-அச்சிலிருந்து கிடைமட்டப் பட்டைகளைப் பயன்படுத்துக. உயரம் 2-இல் வலது எல்லை பரவளையத்திலிருந்து கோட்டுக்கு மாறுகிறது.",
+    "checkEn": "A single vertical-strip integral gives «\\int_0^1(3-x-2\\sqrt x)\\,dx=7/6». The second algebraic intersection «(9,-6)» lies outside the first quadrant and is excluded.",
+    "checkTa": "ஒரே செங்குத்துப் பட்டைத் தொகையிடலான «\\int_0^1(3-x-2\\sqrt x)\\,dx=7/6» இதைச் சரிபார்க்கிறது. மற்ற இயற்கணித வெட்டுப் புள்ளியான «(9,-6)» முதல் கால்வட்டத்திற்கு வெளியே இருப்பதால் எடுத்துக்கொள்ளப்படாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the intersections by substituting x from the line into the parabola.",
+        "ta": "கோட்டிலிருந்து x-ஐப் பரவளையத்தில் பிரதியிட்டு வெட்டுப் புள்ளிகளைக் காண்க.",
+        "math": [
+          "x=3-y,\\qquad y^2=4(3-y)",
+          "(y-2)(y+6)=0",
+          "y=2\\Rightarrow(x,y)=(1,2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The line meets the y-axis at height 3. Identify the right boundary on each height interval.",
+        "ta": "கோடு y-அச்சை உயரம் 3-இல் சந்திக்கும். ஒவ்வொரு உயர இடைவெளியிலும் வலது எல்லையை அடையாளம் காண்க.",
+        "math": [
+          "x_R=\\frac{y^2}{4}\\quad(0\\le y\\le2)",
+          "x_R=3-y\\quad(2\\le y\\le3)",
+          "x_L=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the lower part from the axis to the parabola.",
+        "ta": "கீழ்ப் பகுதியில் அச்சிலிருந்து பரவளையம் வரை தொகையிடுக.",
+        "math": [
+          "A_1=\\int_0^2\\frac{y^2}{4}\\,dy",
+          "A_1=\\left[\\frac{y^3}{12}\\right]_0^2=\\frac23"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the upper part from the axis to the straight line.",
+        "ta": "மேல் பகுதியில் அச்சிலிருந்து நேர்கோடு வரை தொகையிடுக.",
+        "math": [
+          "A_2=\\int_2^3(3-y)\\,dy",
+          "A_2=\\left[3y-\\frac{y^2}{2}\\right]_2^3=\\frac12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the two disjoint parts.",
+        "ta": "ஒன்றோடொன்று மேற்பொருந்தாத இரு பகுதிகளைக் கூட்டுக.",
+        "math": [
+          "A=\\frac23+\\frac12",
+          "\\boxed{A=\\frac76\\text{ square units}}"
+        ]
+      }
+    ],
+    "figureRequired": true,
+    "historical": {
+      "session": "June 2025",
+      "question": "42B",
+      "marks": 5
+    }
+  },
+  "g12-ch9-example-9.59": {
+    "diagram": null,
+    "planEn": "Find the triangle vertices. Horizontal strips avoid splitting the region: their width is the right-hand line minus the left-hand line.",
+    "planTa": "முக்கோணத்தின் முனைகளைக் காண்க. கிடைமட்டப் பட்டைகளால் அரங்கத்தைப் பிரிக்க வேண்டியதில்லை: அவற்றின் அகலம் வலப்புறக் கோட்டின் x மதிப்பு கழித்தல் இடப்புறக் கோட்டின் x மதிப்பு.",
+    "checkEn": "The x-axis base runs from «-4» to 3, so its length is 7. The lowest vertex has height «-5», giving altitude 5. The triangle formula gives «\\tfrac12\\cdot7\\cdot5=35/2».",
+    "checkTa": "x-அச்சிலுள்ள அடிப்பக்கம் «-4» முதல் 3 வரை; அதன் நீளம் 7. கீழ் முனையின் y மதிப்பு «-5» என்பதால் உயரம் 5. முக்கோணச் சூத்திரம் «\\tfrac12\\cdot7\\cdot5=35/2» தருகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the two x-intercepts and solve the pair of lines for the lower vertex.",
+        "ta": "இரு x-வெட்டுகளைக் கண்டு கோடுகளைத் தீர்த்து கீழ் முனையைக் காண்க.",
+        "math": [
+          "y=0\\Rightarrow x=3,-4",
+          "y=-4-x",
+          "5x-2(-4-x)=15\\Rightarrow x=1",
+          "(x,y)=(1,-5)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the horizontal strip width and integrate from −5 to 0.",
+        "ta": "கிடைமட்டப் பட்டையின் அகலத்தை எழுதி −5 முதல் 0 வரை தொகையிடுக.",
+        "math": [
+          "x_R=\\frac{15+2y}{5},\\qquad x_L=-4-y",
+          "x_R-x_L=7+\\frac{7y}{5}",
+          "A=\\int_{-5}^0\\left(7+\\frac{7y}{5}\\right)dy"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the antiderivative at both limits.",
+        "ta": "இரு எல்லைகளிலும் எதிர்வகைக்கெழுவை மதிப்பிடுக.",
+        "math": [
+          "A=\\left[7y+\\frac{7y^2}{10}\\right]_{-5}^0",
+          "A=0-\\left(-35+\\frac{35}{2}\\right)",
+          "\\boxed{A=\\frac{35}{2}\\text{ square units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.60": {
+    "diagram": null,
+    "planEn": "Find equations of the three sides. The upper boundary changes at vertex C on the y-axis, while AB stays the lower boundary.",
+    "planTa": "மூன்று பக்கங்களின் சமன்பாடுகளைக் காண்க. y-அச்சிலுள்ள C முனையில் மேல் எல்லை மாறும்; AB தொடர்ந்து கீழ் எல்லையாக இருக்கும்.",
+    "checkEn": "The vectors from A are «B-A=(4,1)» and «C-A=(1,4)». Half the absolute determinant is «|16-1|/2=15/2», independently checking the integral.",
+    "checkTa": "A-இலிருந்து வெக்டர்கள் «B-A=(4,1)», «C-A=(1,4)». அணிக்கோவையின் தனிமதிப்பின் பாதி «|16-1|/2=15/2»; இது தொகையிடலைத் தனியாகச் சரிபார்க்கிறது.",
+    "steps": [
+      {
+        "m": 2,
+        "en": "Find each side slope from its two vertices, then use a vertex in the point-slope equation.",
+        "ta": "ஒவ்வொரு பக்கத்தின் சாய்வையும் அதன் இரு முனைகளிலிருந்து கண்டு, புள்ளி–சாய்வுச் சமன்பாட்டில் ஒரு முனையைப் பயன்படுத்துக.",
+        "math": [
+          "y-y_1=m(x-x_1)",
+          "m_{AB}=\\frac{2-1}{3-(-1)}=\\frac14",
+          "AB:\\quad y=\\frac{x+5}{4}",
+          "m_{AC}=\\frac{5-1}{0-(-1)}=4",
+          "AC:\\quad y=4x+5",
+          "m_{BC}=\\frac{5-2}{0-3}=-1",
+          "BC:\\quad y=-x+5"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Integrate the two upper boundaries and subtract the area under AB.",
+        "ta": "இரு மேல் எல்லைகளையும் தொகையிட்டு AB-க்குக் கீழுள்ள பரப்பைக் கழிக்கவும்.",
+        "math": [
+          "U_1=\\int_{-1}^{0}(4x+5)\\,dx",
+          "U_1=[2x^2+5x]_{-1}^{0}=3",
+          "U_2=\\int_0^3(-x+5)\\,dx",
+          "U_2=\\left[-\\frac{x^2}{2}+5x\\right]_0^3=\\frac{21}{2}",
+          "L=\\int_{-1}^3\\frac{x+5}{4}\\,dx",
+          "L=\\left[\\frac{x^2}{8}+\\frac{5x}{4}\\right]_{-1}^3=6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Combine the areas; the part below AB cancels.",
+        "ta": "பரப்புகளைச் சேர்க்கவும்; AB-க்குக் கீழுள்ள பகுதி கழிக்கப்படுகிறது.",
+        "math": [
+          "A=U_1+U_2-L",
+          "A=3+\\frac{21}{2}-6",
+          "\\boxed{A=\\frac{15}{2}\\text{ square units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.61": {
+    "diagram": null,
+    "planEn": "Derive the tangent and normal at the given circle point. They meet the x-axis at different points, so split vertical strips at the point of tangency.",
+    "planTa": "கொடுக்கப்பட்ட வட்டப் புள்ளியில் தொடுகோட்டையும் செங்கோட்டையும் காண்க. அவை x-அச்சை வெவ்வேறு புள்ளிகளில் சந்திப்பதால், தொடுபுள்ளியின் x மதிப்பில் செங்குத்துப் பட்டைகளைப் பிரிக்கவும்.",
+    "checkEn": "The triangle has x-axis base 4 and altitude «\\sqrt3», so its area is «2\\sqrt3». Horizontal strips also give «\\int_0^{\\sqrt3}(4-\\sqrt3y-y/\\sqrt3)\\,dy=2\\sqrt3».",
+    "checkTa": "முக்கோணத்தின் x-அச்சு அடிப்பக்கம் 4; உயரம் «\\sqrt3». ஆகவே பரப்பு «2\\sqrt3». கிடைமட்டப் பட்டைகளும் «\\int_0^{\\sqrt3}(4-\\sqrt3y-y/\\sqrt3)\\,dy=2\\sqrt3» தருகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the circle implicitly and evaluate the tangent slope at P.",
+        "ta": "வட்டத்தை மறைமுகமாக வகையிட்டு P-இல் தொடுகோட்டுச் சாய்வைக் காண்க.",
+        "math": [
+          "2x+2yy^\\prime=0",
+          "y^\\prime=-\\frac xy",
+          "P=(1,\\sqrt3),\\qquad m_T=-\\frac1{\\sqrt3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the tangent and find its x-intercept.",
+        "ta": "தொடுகோட்டை எழுதி அதன் x-வெட்டைக் காண்க.",
+        "math": [
+          "y-\\sqrt3=-\\frac{x-1}{\\sqrt3}",
+          "x+\\sqrt3y=4",
+          "y=0\\Rightarrow x=4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The normal has the negative reciprocal slope and passes through the origin.",
+        "ta": "செங்கோட்டின் சாய்வு தொடுகோட்டுச் சாய்வின் எதிர்மத் தலைகீழி; அது ஆதிப்புள்ளி வழியே செல்கிறது.",
+        "math": [
+          "m_N=\\sqrt3",
+          "y-\\sqrt3=\\sqrt3(x-1)",
+          "y=\\sqrt3x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The normal bounds the first strip region and the tangent bounds the second.",
+        "ta": "முதல் பட்டைப் பகுதியைச் செங்கோடும் இரண்டாம் பகுதியைத் தொடுகோடும் எல்லைப்படுத்துகின்றன.",
+        "math": [
+          "A_1=\\int_0^1\\sqrt3x\\,dx=\\frac{\\sqrt3}{2}",
+          "A_2=\\int_1^4\\frac{4-x}{\\sqrt3}\\,dx",
+          "A_2=\\frac1{\\sqrt3}\\left[4x-\\frac{x^2}{2}\\right]_1^4",
+          "A_2=\\frac9{2\\sqrt3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add and simplify the two areas.",
+        "ta": "இரு பரப்புகளையும் கூட்டிச் சுருக்குக.",
+        "math": [
+          "A=\\frac{\\sqrt3}{2}+\\frac{3\\sqrt3}{2}",
+          "\\boxed{A=2\\sqrt3\\text{ square units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.62": {
+    "diagram": null,
+    "planEn": "Rotate the upper semicircle about the x-axis. Each thin slice forms a disk whose radius is y, so integrate «\\pi y^2» over the sphere diameter.",
+    "planTa": "மேல் அரைவட்டத்தை x-அச்சைப் பொறுத்துச் சுழற்றுக. ஒவ்வொரு மெல்லிய துண்டும் y ஆரமுடைய வட்டத்தட்டை உருவாக்கும்; எனவே கோளத்தின் விட்டம் முழுவதும் «\\pi y^2»-ஐத் தொகையிடுக.",
+    "checkEn": "The sphere occupies two-thirds of its surrounding cylinder, whose radius is a and height is «2a»: «(2/3)(\\pi a^2)(2a)=4\\pi a^3/3». The result scales with the cube of the radius.",
+    "checkTa": "கோளம் தன்னைச் சுற்றியுள்ள உருளையின் மூன்றில் இரண்டு பங்கை அடைக்கிறது. உருளையின் ஆரம் a, உயரம் «2a» என்பதால் «(2/3)(\\pi a^2)(2a)=4\\pi a^3/3». விடை ஆரத்தின் கன அடுக்கிற்கு ஏற்ப மாறுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the circle equation to find the squared disk radius.",
+        "ta": "வட்டச் சமன்பாட்டிலிருந்து வட்டத்தட்டின் ஆர வர்க்கத்தைக் காண்க.",
+        "math": [
+          "x^2+y^2=a^2,\\qquad a>0",
+          "y^2=a^2-x^2,\\qquad-a\\le x\\le a"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the disk areas and use even symmetry.",
+        "ta": "வட்டத்தட்டுப் பரப்புகளைத் தொகையிட்டு இரட்டைப் படைச் சமச்சீரைப் பயன்படுத்துக.",
+        "math": [
+          "V=\\pi\\int_{-a}^a(a^2-x^2)\\,dx",
+          "V=2\\pi\\left[a^2x-\\frac{x^3}{3}\\right]_0^a"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate at the radius and simplify.",
+        "ta": "ஆர எல்லையில் மதிப்பிட்டுச் சுருக்குக.",
+        "math": [
+          "V=2\\pi\\left(a^3-\\frac{a^3}{3}\\right)",
+          "\\boxed{V=\\frac43\\pi a^3\\text{ cubic units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.63": {
+    "diagram": null,
+    "planEn": "A cone is generated by rotating a right triangle about its height. Similar triangles make the disk radius grow linearly from zero to r.",
+    "planTa": "ஒரு செங்கோண முக்கோணத்தை அதன் உயரத்தைப் பொறுத்துச் சுழற்றினால் கூம்பு உருவாகும். வடிவொத்த முக்கோணங்களால் வட்டத்தட்டின் ஆரம் பூச்சியத்திலிருந்து r வரை நேரியலாக அதிகரிக்கும்.",
+    "checkEn": "The mean squared-radius factor on the unit interval is «\\int_0^1t^2\\,dt=1/3». Thus the cone has one-third the volume of a cylinder with the same base and height.",
+    "checkTa": "அலகு இடைவெளியில் ஆர வர்க்கக் காரணியின் சராசரி «\\int_0^1t^2\\,dt=1/3». எனவே அதே அடிப்பக்கமும் உயரமும் உள்ள உருளையின் கன அளவில் மூன்றில் ஒரு பங்கு கூம்பிற்கு உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Place the vertex at the origin and the base at x = h. The radius follows the sloping side.",
+        "ta": "கூம்பின் உச்சியை ஆதிப்புள்ளியிலும் அடிப்பக்கத்தை x = h-இலும் வைக்கவும். ஆரம் சாய்வுப் பக்கத்தைப் பின்பற்றும்.",
+        "math": [
+          "y=\\frac rhx,\\qquad0\\le x\\le h",
+          "r>0,\\qquad h>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Square the radius for each disk area.",
+        "ta": "ஒவ்வொரு வட்டத்தட்டின் பரப்பிற்கும் ஆரத்தை வர்க்கப்படுத்துக.",
+        "math": [
+          "V=\\pi\\int_0^h\\left(\\frac rhx\\right)^2dx",
+          "V=\\frac{\\pi r^2}{h^2}\\left[\\frac{x^3}{3}\\right]_0^h"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate and cancel two powers of the height.",
+        "ta": "மதிப்பிட்டு உயரத்தின் இரு அடுக்குகளைச் சுருக்குக.",
+        "math": [
+          "V=\\frac{\\pi r^2}{h^2}\\cdot\\frac{h^3}{3}",
+          "\\boxed{V=\\frac13\\pi r^2h\\text{ cubic units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.64": {
+    "diagram": null,
+    "planEn": "Measure x from the sphere centre along the cap axis. A cap of height h occupies the interval from «r-h» to r; the cross-section radius comes from the circle equation.",
+    "planTa": "மூடியின் அச்சு வழியே கோள மையத்திலிருந்து x-ஐ அளக்கவும். h உயரமுள்ள கோள மூடி «r-h» முதல் r வரையுள்ள இடைவெளியில் அமையும்; குறுக்குவெட்டு ஆரம் வட்டச் சமன்பாட்டிலிருந்து கிடைக்கும்.",
+    "checkEn": "The endpoint checks are «V(0)=0», «V(r)=2\\pi r^3/3» for a hemisphere, and «V(2r)=4\\pi r^3/3» for the full sphere. All match the geometry.",
+    "checkTa": "எல்லைச் சோதனைகள் «V(0)=0», அரைக்கோளத்திற்கு «V(r)=2\\pi r^3/3», முழுக் கோளத்திற்கு «V(2r)=4\\pi r^3/3». அனைத்தும் வடிவியலுடன் பொருந்துகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Set the valid height range and write the squared cross-section radius.",
+        "ta": "செல்லுபடியாகும் உயர வரம்பை அமைத்து குறுக்குவெட்டு ஆர வர்க்கத்தை எழுதுக.",
+        "math": [
+          "r>0,\\qquad0\\le h\\le2r",
+          "y^2=r^2-x^2,\\qquad r-h\\le x\\le r"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the disk areas over the cap thickness.",
+        "ta": "மூடியின் தடிமன் முழுவதும் வட்டத்தட்டுப் பரப்புகளைத் தொகையிடுக.",
+        "math": [
+          "V=\\pi\\int_{r-h}^{r}(r^2-x^2)\\,dx",
+          "V=\\pi\\left[r^2x-\\frac{x^3}{3}\\right]_{r-h}^{r}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the endpoint difference, expand the cube, and cancel. The volume is in cubic units.",
+        "ta": "எல்லை வேறுபாட்டைப் பயன்படுத்தி கன அடுக்கை விரித்துச் சுருக்குக. கன அளவு கன அலகுகளில் உள்ளது.",
+        "math": [
+          "V=\\pi\\left(r^2h-\\frac{r^3-(r-h)^3}{3}\\right)",
+          "r^3-(r-h)^3=3r^2h-3rh^2+h^3",
+          "V=\\pi\\left(rh^2-\\frac{h^3}{3}\\right)",
+          "\\boxed{V=\\frac{\\pi h^2}{3}(3r-h)}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.65": {
+    "diagram": null,
+    "planEn": "The rotation axis is the x-axis, so the disk radius is the curve height «y=x^2». Square that height before integrating.",
+    "planTa": "சுழற்சி அச்சு x-அச்சு என்பதால் வட்டத்தட்டின் ஆரம் வளைவரையின் உயரமான «y=x^2». தொகையிடுவதற்கு முன் அந்த உயரத்தை வர்க்கப்படுத்துக.",
+    "checkEn": "Cylindrical shells provide an independent check: «2\\pi\\int_0^1y(1-\\sqrt y)\\,dy=\\pi/5». The radius increases from zero to one, so the volume is also less than the unit cylinder volume «\\pi».",
+    "checkTa": "உருளை ஓடுகள் தனிச் சோதனை தருகின்றன: «2\\pi\\int_0^1y(1-\\sqrt y)\\,dy=\\pi/5». ஆரம் பூச்சியத்திலிருந்து ஒன்று வரை அதிகரிப்பதால் கன அளவு அலகு உருளையின் «\\pi» கன அளவை விடவும் குறைவாக உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Identify the disk radius and its squared value.",
+        "ta": "வட்டத்தட்டின் ஆரத்தையும் அதன் வர்க்கத்தையும் அறிக.",
+        "math": [
+          "y=x^2,\\qquad y^2=x^4",
+          "0\\le x\\le1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the circular cross-section area.",
+        "ta": "வட்டக் குறுக்குவெட்டுப் பரப்பைத் தொகையிடுக.",
+        "math": [
+          "V=\\pi\\int_0^1x^4\\,dx",
+          "V=\\pi\\left[\\frac{x^5}{5}\\right]_0^1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the two endpoint values.",
+        "ta": "இரு எல்லை மதிப்புகளைக் காண்க.",
+        "math": [
+          "V=\\pi\\left(\\frac15-0\\right)",
+          "\\boxed{V=\\frac\\pi5\\text{ cubic units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.66": {
+    "diagram": null,
+    "planEn": "Since «a>b>0», the major axis is the x-axis. Rotating the ellipse about this axis makes disks with radius y; use symmetry to integrate one half.",
+    "planTa": "«a>b>0» என்பதால் நெட்டச்சு x-அச்சு. நீள்வட்டத்தை இந்த அச்சைப் பொறுத்துச் சுழற்றினால் y ஆரமுள்ள வட்டத்தட்டுகள் உருவாகும்; சமச்சீரால் ஒரு பாதியைத் தொகையிடுக.",
+    "checkEn": "Setting «b=a» gives the sphere volume «4\\pi a^3/3». The ellipsoid also has two-thirds of the surrounding cylinder volume «2\\pi ab^2».",
+    "checkTa": "«b=a» எனில் கோளத்தின் «4\\pi a^3/3» கன அளவு கிடைக்கும். நீள்வட்டத் திண்மத்தின் கன அளவு சுற்றியுள்ள உருளையின் «2\\pi ab^2» கன அளவில் மூன்றில் இரண்டு பங்காகும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Solve the ellipse equation for the squared disk radius.",
+        "ta": "வட்டத்தட்டின் ஆர வர்க்கத்திற்காக நீள்வட்டச் சமன்பாட்டை மாற்றுக.",
+        "math": [
+          "\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1",
+          "y^2=\\frac{b^2}{a^2}(a^2-x^2)",
+          "a>b>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate from −a to a, doubling the nonnegative half.",
+        "ta": "−a முதல் a வரை தொகையிடுக; எதிர்மமற்ற பாதியின் மதிப்பை இரட்டிக்கவும்.",
+        "math": [
+          "V=\\frac{\\pi b^2}{a^2}\\int_{-a}^{a}(a^2-x^2)\\,dx",
+          "V=\\frac{2\\pi b^2}{a^2}\\left[a^2x-\\frac{x^3}{3}\\right]_0^a"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate and simplify the powers of a.",
+        "ta": "மதிப்பிட்டு a-இன் அடுக்குகளைச் சுருக்குக.",
+        "math": [
+          "V=\\frac{2\\pi b^2}{a^2}\\cdot\\frac{2a^3}{3}",
+          "\\boxed{V=\\frac{4\\pi ab^2}{3}\\text{ cubic units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.67": {
+    "diagram": null,
+    "planEn": "Rotation is about the y-axis, so x is the disk radius and y is the integration variable. Expand the squared radius and use its even symmetry.",
+    "planTa": "சுழற்சி y-அச்சைப் பொறுத்தது என்பதால் x வட்டத்தட்டின் ஆரம்; y தொகையிடும் மாறி. ஆர வர்க்கத்தை விரித்து அதன் இரட்டைப் படைச் சமச்சீரைப் பயன்படுத்துக.",
+    "checkEn": "Throughout «-1\\le y\\le1», the radius lies between 1 and 2. Hence the volume lies between «2\\pi» and «8\\pi»; «56\\pi/15» satisfies this. The squared-radius polynomial is also nonnegative and even.",
+    "checkTa": "«-1\\le y\\le1» முழுவதும் ஆரம் 1-க்கும் 2-க்கும் இடையில் உள்ளது. ஆகவே கன அளவு «2\\pi»-க்கும் «8\\pi»-க்கும் இடையில் இருக்கும்; «56\\pi/15» இதைப் பூர்த்திசெய்கிறது. ஆர வர்க்கப் பல்லுறுப்பும் எதிர்மமற்ற இரட்டைப் படைச் சார்பாகும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The region reaches the rotation axis, so each cross-section is a full disk.",
+        "ta": "அரங்கம் சுழற்சி அச்சைத் தொடுவதால் ஒவ்வொரு குறுக்குவெட்டும் முழு வட்டத்தட்டு.",
+        "math": [
+          "x=y^2+1,\\qquad-1\\le y\\le1",
+          "V=\\pi\\int_{-1}^{1}(y^2+1)^2\\,dy"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Expand and double the integral over the upper half.",
+        "ta": "விரித்து மேல் பாதித் தொகையிடலை இரட்டிக்கவும்.",
+        "math": [
+          "(y^2+1)^2=y^4+2y^2+1",
+          "V=2\\pi\\int_0^1(y^4+2y^2+1)\\,dy",
+          "V=2\\pi\\left[\\frac{y^5}{5}+\\frac{2y^3}{3}+y\\right]_0^1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Combine the rational terms.",
+        "ta": "விகிதமுறு உறுப்புகளைக் கூட்டுக.",
+        "math": [
+          "V=2\\pi\\left(\\frac15+\\frac23+1\\right)",
+          "\\boxed{V=\\frac{56\\pi}{15}\\text{ cubic units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.68": {
+    "diagram": null,
+    "planEn": "Use disks perpendicular to the y-axis. Rewrite the given curve to obtain «x^2» directly; there is no need to take another square root before integration.",
+    "planTa": "y-அச்சுக்குச் செங்குத்தான வட்டத்தட்டுகளைப் பயன்படுத்துக. «x^2»-ஐ நேரடியாகப் பெறக் கொடுக்கப்பட்ட வளைவரையை மாற்றுக; தொகையிடுவதற்கு முன் மீண்டும் வர்க்கமூலம் காணத் தேவையில்லை.",
+    "checkEn": "At heights 1 and 6, the squared radii are «160/9» and 80. Thus the volume must lie between «800\\pi/9» and «400\\pi», which «5600\\pi/27» does. Expanding the antiderivative difference also gives «45+(216-1)/3=350/3».",
+    "checkTa": "உயரங்கள் 1 மற்றும் 6-இல் ஆர வர்க்கங்கள் «160/9», 80. ஆகவே கன அளவு «800\\pi/9»-க்கும் «400\\pi»-க்கும் இடையில் இருக்க வேண்டும்; «5600\\pi/27» அதற்குள் உள்ளது. எதிர்வகைக்கெழு வேறுபாட்டை விரித்தாலும் «45+(216-1)/3=350/3» கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Square the given relation and isolate the squared radius. The given branch has x at least 4.",
+        "ta": "கொடுக்கப்பட்ட தொடர்பை வர்க்கப்படுத்தி ஆர வர்க்கத்தைத் தனிமைப்படுத்துக. கொடுக்கப்பட்ட கிளையில் x குறைந்தது 4 ஆகும்.",
+        "math": [
+          "y=\\frac34\\sqrt{x^2-16}",
+          "\\frac{16y^2}{9}=x^2-16",
+          "x^2=\\frac{16}{9}(9+y^2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate full disks from height 1 to height 6.",
+        "ta": "உயரம் 1 முதல் 6 வரை முழு வட்டத்தட்டுகளைத் தொகையிடுக.",
+        "math": [
+          "V=\\frac{16\\pi}{9}\\int_1^6(9+y^2)\\,dy",
+          "V=\\frac{16\\pi}{9}\\left[9y+\\frac{y^3}{3}\\right]_1^6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the lower endpoint before multiplying by the constant.",
+        "ta": "மாறிலியால் பெருக்குவதற்கு முன் கீழ் எல்லை மதிப்பைக் கழிக்கவும்.",
+        "math": [
+          "\\left[9y+\\frac{y^3}{3}\\right]_1^6",
+          "=126-\\frac{28}{3}=\\frac{350}{3}",
+          "\\boxed{V=\\frac{5600\\pi}{27}\\text{ cubic units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch9-example-9.69": {
+    "diagram": null,
+    "planEn": "Express the logarithmic curve as x in terms of y because the rotation axis is the y-axis. The region runs from the axis to the curve, producing full disks.",
+    "planTa": "சுழற்சி அச்சு y-அச்சு என்பதால் மடக்கை வளைவரையை y-இன் சார்பாக x என எழுதுக. அரங்கம் அச்சிலிருந்து வளைவரை வரை இருப்பதால் முழு வட்டத்தட்டுகள் உருவாகும்.",
+    "checkEn": "For a variable upper height «H\\ge0», the same method gives «V(H)=\\pi(e^{2H}-1)/2». Differentiating gives «V^\\prime(H)=\\pi e^{2H}», exactly the area of the top disk, and «V(0)=0».",
+    "checkTa": "மாறும் மேல் உயரம் «H\\ge0»-க்கு இதே முறை «V(H)=\\pi(e^{2H}-1)/2» தருகிறது. வகையிட்டால் «V^\\prime(H)=\\pi e^{2H}» கிடைக்கும்; இது மேல் வட்டத்தட்டின் பரப்பே. மேலும் «V(0)=0».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Invert the natural logarithm and identify the radius over the given heights.",
+        "ta": "இயல் மடக்கையை எதிர்மாற்றி கொடுக்கப்பட்ட உயரங்களில் ஆரத்தை அறிக.",
+        "math": [
+          "y=\\log x\\Rightarrow x=e^y",
+          "0\\le y\\le2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Square the radius to obtain the disk area, then integrate in y.",
+        "ta": "வட்டத்தட்டுப் பரப்பைக் காண ஆரத்தை வர்க்கப்படுத்தி y-ஐப் பொறுத்துத் தொகையிடுக.",
+        "math": [
+          "V=\\pi\\int_0^2x^2\\,dy",
+          "V=\\pi\\int_0^2e^{2y}\\,dy",
+          "V=\\pi\\left[\\frac{e^{2y}}2\\right]_0^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The lower endpoint contributes 1, not zero.",
+        "ta": "கீழ் எல்லை மதிப்பு பூச்சியம் அல்ல; அது 1 ஆகும்.",
+        "math": [
+          "V=\\frac\\pi2(e^4-e^0)",
+          "\\boxed{V=\\frac\\pi2(e^4-1)\\text{ cubic units}}"
+        ]
+      }
+    ],
+    "figureRequired": true
   }
 };

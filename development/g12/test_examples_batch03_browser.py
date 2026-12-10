@@ -9,6 +9,8 @@ import threading
 
 from playwright.sync_api import expect, sync_playwright
 from test_browser import Silent
+from test_examples_batch02_browser import open_detailed
+from test_ch3_browser import SOCRATES_DATA, assert_socrates_paragraph
 
 def run(build: Path):
     server = ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Silent, directory=str(build)))
@@ -44,11 +46,17 @@ def run(build: Path):
                     page.locator(".exercise-grid a").first.tap()
                     expect(page.locator("main")).to_have_attribute("data-route", f"g12-ch{ch}-example-{ch}.1")
                     expect(page.locator("h1")).to_contain_text(f"Example {ch}.1")
-                    page.locator("#deep summary").tap()
-                    expect(page.locator("#deep")).to_have_attribute("open", "")
+                    qid = f"g12-ch{ch}-example-{ch}.1"
+                    open_detailed(page, qid, "en")
                     page.locator("#language").tap()
                     expect(page.locator("html")).to_have_attribute("lang", "ta")
                     expect(page.locator("h1")).to_contain_text(f"எடுத்துக்காட்டு {ch}.1")
+                    if qid in SOCRATES_DATA:
+                        expect(page.locator(".vp-panel")).to_have_attribute("data-mode", "detailed")
+                        expect(page.locator('.vp-toggle [data-mode="detailed"]')).to_have_attribute("aria-pressed", "true")
+                        assert_socrates_paragraph(
+                            page, page.locator(".vp-panel .vp-stage").first, SOCRATES_DATA[qid]["planTa"]
+                        )
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), f"TA overflow at ch{ch} ex1 ({width}px)"
                     page.locator(".nav-top a.next").tap()
                     expect(page.locator("main")).to_have_attribute("data-route", f"g12-ch{ch}-example-{ch}.2")
@@ -67,7 +75,7 @@ def run(build: Path):
                 for q in examples:
                     page.evaluate("(id) => location.hash = id", q["id"])
                     page.wait_for_function('(id) => document.querySelector("main").dataset.route === id', arg=q["id"])
-                    page.locator("#deep").evaluate("d => d.open = true")
+                    open_detailed(page, q["id"], lang, touch=False)
                     assert page.locator(".katex-error").count() == 0, f"KaTeX error on {q['id']} ({lang})"
                     assert page.locator(".answer").inner_text().strip(), f"Empty answer on {q['id']} ({lang})"
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), f"Overflow on {q['id']} ({lang})"
@@ -85,7 +93,7 @@ def run(build: Path):
 
     assert not errors, f"Page errors: {errors}"
     assert not missing, f"404 assets: {missing}"
-    print("PASS 140/140 Grade 12 worked examples browser check (Ch 9-12, EN & TA, 320px/390px, KaTeX, SVGs, navigation).")
+    print("PASS 140/140 Grade 12 worked examples browser check (Ch 9-12, EN & TA, 320px/390px, KaTeX, SVGs, navigation, legacy/SOCRATES readers).")
 
 
 if __name__ == "__main__":

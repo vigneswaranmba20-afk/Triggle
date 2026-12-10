@@ -981,9 +981,10 @@ def records():
                  "«0\\le d<a» எனில் நாண் வட்டத்தை இரு பகுதிகளாக்கும். «d=0» எனில் இரண்டும் சமம். சூத்திரம் அரைவட்டத்தின் பரப்பைத் தருகிறது.")
            ],
            b("Area in square units, with «d=|h|»:", "«d=|h|» எனில் பரப்பு (சதுர அலகுகளில்):", r"a^2\cos^{-1}(d/a)-d\sqrt{a^2-d^2}"),
-           figure=fig("ex9-57-segment.svg", "Smaller circular segment of x^2 + y^2 = a^2 to the right of x = h.",
-                      "x^2 + y^2 = a^2 வட்டத்தில் x = h-க்கு வலப்புறமுள்ள சிறிய துண்டு.",
-                      "Smaller circular segment cut by «x = h».", "«x = h» வெட்டும் சிறிய வட்டத் துண்டு.")),
+           figure=fig("ex9-57-segment.svg", "By symmetry, the smaller segment of x^2 + y^2 = a^2 is shown to the right of x = d, where d = |h|.",
+                      "சமச்சீரால் x^2 + y^2 = a^2 வட்டத்தின் சிறிய துண்டு x = d-க்கு வலப்புறம் காட்டப்படுகிறது; இங்கு d = |h|.",
+                      "By symmetry, place the smaller segment to the right of «x=d», where «d=|h|».",
+                      "சமச்சீரால் சிறிய துண்டை «x=d»-க்கு வலப்புறம் அமைக்கலாம்; இங்கு «d=|h|».")),
 
         # 9.58
         ex(58,
