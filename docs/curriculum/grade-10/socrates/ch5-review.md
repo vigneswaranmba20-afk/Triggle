@@ -1,6 +1,6 @@
 # Chapter 5 · Coordinate Geometry
 
-Fifty-two routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
+Seventy-four routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
 
 The revised 2025 books are the English PDF with Drive ID `13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of` and the Tamil PDF with Drive ID `1BLAJHjMzbBuYesS2qL6NDEl7Tf3xmNBC`. The source hashes are recorded in the [edition manifest](../trace/g10-2025-complete-inventory.json).
 
@@ -50,3 +50,16 @@ All 17 subparts were checked on the 2025 English printed pp. 220–221 (PDF pp. 
 | Q12–Q13 | Q12: the two non-adjacent printed sides BC and DA meet at (6, −25/4), inside both segments, so the literal ABCD claim fails in both source editions. The existing canonical explanation and SOCRATES copy distinguish that from the valid corrected order ABDC. Q13: the triangle midpoint theorem and diagonal midpoint equality confirm the four midpoints form a parallelogram. |
 
 The existing diagram coordinates for Q9, Q10, Q12 and Q13 support the checked geometries. For Q12 the existing SVG records the corrected boundary and the crossed printed order. No textbook question or figure asset was edited in this batch.
+
+## Exercise 5.3
+
+All 22 routes were checked against English printed pp. 229–230 (PDF pp. 235–236) and Tamil printed pp. 236–237 (PDF pp. 242–243) in the 2025 revision. The [Exercise 5.3 fidelity manifest](../../../../site/data/textbook-fidelity/g10-ch5-ex5-3.json) records the medium-specific page for each item. The [TRACE inventory](../trace/g10-2025-complete-inventory.json) lists Tamil PDF p. 240, which precedes the exercise. The existing diagrams for the cat's path and the median and altitude show their checked coordinates.
+
+| Routes | Independent checks |
+| --- | --- |
+| Q1(i–ii), Q2–Q6 | Averaging the endpoints gives midpoint (5/2, −3/2); the fixed coordinates give the required horizontal and vertical directions. The extracted slopes and intercepts in Q2–Q4 satisfy their original equations by substitution. Q5 slopes multiply to −1. Q6 passes through (19, 3) and rises one unit per unit run. |
+| Q7(i–ii), Q8–Q10 | The two endpoint coordinates satisfy each derived line in Q7 and Q8. Both A and the calculated midpoint satisfy the median equation. The altitude contains A and has slope −3/5, the negative reciprocal of 5/3. Q10 contains (−1, 2) and rearranges to slope −5/4. |
+| Q11(i–iii) | The two printed editions give a remaining fraction and request the file size in part (i). The same fraction function works for distinct positive file sizes, so the total in MB is undetermined. The overlay preserves the baseline clarification. Substituting 7.5 seconds and 10 seconds gives the required remaining fractions of one quarter and zero. |
+| Q12(i–ii), Q13(i–ii), Q14(i–ii) | Direct substitution of each axis intersection confirms the intercept signs and values. In Q14(i) the two signed intercepts are −0.6 and −1.5, and the line contains (1, −4). Q14(ii) uses the lesson's nonzero-intercept form to give both intercepts −4. A through-origin line meets both axes at zero and lies outside that form. |
+
+Historical whole-question totals are retained for Q8 (March 2023 Q21, 2 marks), Q9(i) (July 2026 supplementary Q36, 5 marks), Q10 (March 2024 Q22, 2 marks), Q12(i) (March 2026 Q24, 2 marks) and Q13(ii) (July 2025 supplementary Q23, 2 marks). The remaining exercises use suggested allocations.

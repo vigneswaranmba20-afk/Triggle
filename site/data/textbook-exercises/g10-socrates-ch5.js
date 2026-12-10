@@ -719,6 +719,407 @@ window.TriggleG10SocratesChapter5 = {
       { indexes: [2], marks: 2 }
     ]
   },
+  'c10-5-ex5-3-q1-i': {
+    understand: {
+      en: "The requested line is horizontal and passes through the midpoint, not through either given endpoint.",
+      ta: "கேட்கப்பட்ட கிடைமட்டக் கோடு தரப்பட்ட இரு முனைகளில் எதன் வழியாகவும் செல்லாமல், அவற்றின் நடுப்புள்ளி வழியாகச் செல்கிறது."
+    },
+    plan: {
+      en: "Average the corresponding endpoint coordinates, then set the vertical coordinate of the entire line to the midpoint's vertical coordinate.",
+      ta: "ஒத்த முனை ஆயத்தொலைகளின் சராசரியைக் காண்க. பின்னர் கோட்டின் செங்குத்து ஆயத்தொலை முழுவதும் நடுப்புள்ளியின் செங்குத்து ஆயத்தொலைக்குச் சமம் என அமைக்கவும்."
+    },
+    verify: {
+      en: "The two vertical coordinates −5 and 2 average to negative three halves. A line at that fixed height is parallel to the horizontal axis.",
+      ta: "−5, 2 என்ற செங்குத்து ஆயத்தொலைகளின் சராசரி −1.5. அந்த உயரம் மாறாததால் கோடு கிடைமட்ட அச்சுக்கு இணையாகும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Find the midpoint", ta: "நடுப்புள்ளியைக் காணுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-3-q1-ii': {
+    understand: {
+      en: "A line parallel to the vertical axis keeps its horizontal coordinate fixed. Here that coordinate comes from the midpoint.",
+      ta: "செங்குத்து அச்சுக்கு இணையான கோட்டின் கிடைமட்ட ஆயத்தொலை மாறாது. இங்கு அந்த ஆயத்தொலை நடுப்புள்ளியிலிருந்து கிடைக்கும்."
+    },
+    plan: {
+      en: "Average the coordinates and write the line with horizontal coordinate equal to the midpoint's horizontal coordinate.",
+      ta: "ஆயத்தொலைகளின் சராசரியைக் கண்டறிக. நடுப்புள்ளியின் கிடைமட்ட ஆயத்தொலைக்கு சமமான கிடைமட்ட ஆயத்தொலையைக் கொண்ட கோட்டை எழுதுக."
+    },
+    verify: {
+      en: "The midpoint's horizontal coordinate is 2.5. Substituting it into the proposed equation gives zero for any vertical coordinate.",
+      ta: "நடுப்புள்ளியின் கிடைமட்ட ஆயத்தொலை 2.5. அதனைக் கிடைத்த சமன்பாட்டில் பிரதியிட, எந்தச் செங்குத்து ஆயத்தொலைக்கும் பூச்சியம் கிடைக்கும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Find the midpoint", ta: "நடுப்புள்ளியைக் காணுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-3-q2': {
+    understand: {
+      en: "The slope, inclination and vertical intercept are three features of the same line.",
+      ta: "சாய்வு, சாய்வுக்கோணம், செங்குத்து வெட்டுத்துண்டு ஆகியவை ஒரே கோட்டின் மூன்று பண்புகள்."
+    },
+    plan: {
+      en: "Isolate the vertical coordinate to read the slope and intercept. Then use the slope as the tangent of the inclination.",
+      ta: "செங்குத்து ஆயத்தொலையைத் தனியே எழுதி சாய்வையும் வெட்டுத்துண்டையும் காண்க. சாய்வைச் சாய்வுக்கோணத்தின் டேஞ்சன்டாகப் பயன்படுத்துக."
+    },
+    verify: {
+      en: "At horizontal coordinate zero the original equation gives vertical coordinate 2.5. Increasing the horizontal coordinate by one raises the vertical coordinate by one, confirming inclination 45 degrees.",
+      ta: "கிடைமட்ட ஆயத்தொலை பூச்சியம் எனில் மூலச் சமன்பாட்டில் செங்குத்து ஆயத்தொலை 2.5. கிடைமட்ட ஆயத்தொலை ஒன்றால் அதிகரிக்கும்போது செங்குத்து ஆயத்தொலையும் ஒன்றால் அதிகரிக்கும். எனவே சாய்வுக்கோணம் 45 பாகை."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Write the equation in slope-intercept form", ta: "சமன்பாட்டைச் சாய்வு வெட்டுத்துண்டு வடிவில் எழுதுதல்" } },
+      { indexes: [1], marks: 2 }
+    ]
+  },
+  'c10-5-ex5-3-q3': {
+    understand: {
+      en: "The given intercept −3 is the vertical coordinate of the point where the line meets the vertical axis.",
+      ta: "தரப்பட்ட −3 என்ற வெட்டுத்துண்டு, கோடு செங்குத்து அச்சைச் சந்திக்கும் புள்ளியின் செங்குத்து ஆயத்தொலை."
+    },
+    plan: {
+      en: "Use the tangent of 30 degrees for the slope and put it with the intercept in slope-intercept form.",
+      ta: "30 பாகையின் டேஞ்சன்டைச் சாய்வாக எடுத்துக்கொள்க. சாய்வு, வெட்டுத்துண்டு இரண்டையும் சாய்வு வெட்டுத்துண்டு வடிவில் இடுக."
+    },
+    verify: {
+      en: "The equation contains (0, −3). An increase of a square root of three in the horizontal coordinate raises the vertical coordinate by one, as required by the tangent.",
+      ta: "சமன்பாடு (0, −3) புள்ளியை நிறைவு செய்கிறது. கிடைமட்ட ஆயத்தொலை 3-இன் வர்க்கமூல அளவு அதிகரிக்கும்போது செங்குத்து ஆயத்தொலை ஒன்று அதிகரிக்கும். இது டேஞ்சன்ட் மதிப்புடன் பொருந்துகிறது."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Convert inclination to slope", ta: "சாய்வுக்கோணத்திலிருந்து சாய்வைக் காணுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-3-q4': {
+    understand: {
+      en: "The vertical-coordinate coefficient is nonzero. Therefore the line has a finite slope and a vertical-axis intercept.",
+      ta: "செங்குத்து ஆயத்தொலையின் கெழு பூச்சியமல்ல. எனவே கோட்டின் சாய்வு வரையறுக்கப்படும். செங்குத்து அச்சில் வெட்டுத்துண்டும் கிடைக்கும்."
+    },
+    plan: {
+      en: "Divide by the coefficient of the vertical coordinate. Rationalize the two resulting denominators by multiplying by the conjugate.",
+      ta: "செங்குத்து ஆயத்தொலையின் கெழுவால் வகுக்கவும். கிடைத்த இரு பின்னங்களின் தொகுதி, பகுதியை இணைக் காரணியால் பெருக்கிப் பகுதியிலுள்ள வேரை நீக்கவும்."
+    },
+    verify: {
+      en: "The coefficient used as divisor is negative, so the slope is positive and the intercept is negative. At horizontal coordinate zero the intercept times that divisor returns 3.",
+      ta: "வகுத்த கெழு குறை எண். எனவே சாய்வு மிகை, வெட்டுத்துண்டு குறை. கிடைமட்ட ஆயத்தொலை பூச்சியம் எனில் அந்தக் கெழுவையும் வெட்டுத்துண்டையும் பெருக்க 3 கிடைக்கும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Isolate the vertical coordinate", ta: "செங்குத்து ஆயத்தொலையைத் தனியாக்குதல்" } },
+      { indexes: [1], marks: 2 }
+    ]
+  },
+  'c10-5-ex5-3-q5': {
+    understand: {
+      en: "The unknown a is the slope of the second line. Its constant term changes where it crosses the vertical axis.",
+      ta: "தெரியாத a என்பது இரண்டாம் கோட்டின் சாய்வு. அதன் மாறா உறுப்பு செங்குத்து அச்சைச் சந்திக்கும் இடத்தைக் குறிக்கிறது."
+    },
+    plan: {
+      en: "Find the first slope from its given points. For the second slope use the negative reciprocal, since the lines are perpendicular.",
+      ta: "தரப்பட்ட புள்ளிகளிலிருந்து முதற்கோட்டின் சாய்வைக் காண்க. கோடுகள் செங்குத்தாக இருப்பதால் இரண்டாம் சாய்விற்குக் குறியெதிர்த் தலைகீழியைப் பயன்படுத்துக."
+    },
+    verify: {
+      en: "The directed changes of the first line are (10, 2). A direction (1, −5) for the second line has zero dot product with it.",
+      ta: "முதற்கோட்டின் திசை மாற்றங்கள் (10, 2). இரண்டாம் கோட்டின் (1, −5) திசையுடன் ஒத்த உறுப்புகளைப் பெருக்கிக் கூட்டினால் பூச்சியம் கிடைக்கும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Calculate the slope of the known line", ta: "தெரிந்த கோட்டின் சாய்வைக் கணக்கிடுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-3-q6': {
+    understand: {
+      en: "The given foot is a point on the required line. The inclination specifies the line's direction.",
+      ta: "தரப்பட்ட அடிப்புள்ளி கேட்கப்பட்ட கோட்டில் உள்ளது. சாய்வுக்கோணம் கோட்டின் திசையைக் குறிக்கிறது."
+    },
+    plan: {
+      en: "Use the tangent of the inclination to find the slope. Substitute the slope and foot coordinates in the point-slope equation.",
+      ta: "சாய்வுக்கோணத்தின் டேஞ்சன்டைக் கொண்டு சாய்வைக் காண்க. சாய்வையும் அடிப்புள்ளியின் ஆயத்தொலைகளையும் புள்ளிச் சாய்வு வடிவில் பிரதியிடுக."
+    },
+    verify: {
+      en: "The proposed line contains (19, 3). It rises one unit for each unit to the right, as a 45-degree inclination requires.",
+      ta: "கிடைத்த கோடு (19, 3) வழிச் செல்கிறது. 45 பாகைச் சாய்வுக்கோணத்திற்குரியதாக வலப்புறம் ஓர் அலகு நகரும்போது உயரம் ஓர் அலகு கூடுகிறது."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Write a point-slope equation", ta: "புள்ளிச் சாய்வு வடிவில் சமன்பாட்டை எழுதுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-3-q7-i': {
+    understand: {
+      en: "The line goes through two distinct points with fractional coordinates. Keep the fractions exact.",
+      ta: "கோடு பின்ன ஆயத்தொலைகள் கொண்ட இரு வெவ்வேறு புள்ளிகள் வழிச் செல்கிறது. பின்னங்களைத் தோராயமாக்காமல் பயன்படுத்துக."
+    },
+    plan: {
+      en: "Find the slope with a common denominator in each difference. Substitute either point and clear all fractions.",
+      ta: "ஒவ்வொரு வேறுபாட்டிலும் பொதுப் பகுதியைப் பயன்படுத்திச் சாய்வைக் காண்க. ஒரு புள்ளியைப் பிரதியிட்டுப் பின்னங்களை நீக்குக."
+    },
+    verify: {
+      en: "Substitution gives zero at both points. The first gives 32 minus 10 minus 22, and the second gives −8 plus 30 minus 22.",
+      ta: "இரு புள்ளிகளையும் பிரதியிடும்போது பூச்சியம் கிடைக்கும். முதற்புள்ளிக்கு 32-இலிருந்து 10, 22 கழிகின்றன. இரண்டாம் புள்ளிக்கு −8 உடன் 30 கூட்டப்பட்டு 22 கழிக்கப்படுகிறது."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Calculate the slope from the fractional coordinates", ta: "பின்ன ஆயத்தொலைகளிலிருந்து சாய்வைக் கணக்கிடுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-3-q7-ii': {
+    understand: {
+      en: "From the first point to the second, both horizontal and vertical changes are negative.",
+      ta: "முதற்புள்ளியிலிருந்து இரண்டாம் புள்ளிக்குக் கிடைமட்ட, செங்குத்து மாற்றங்கள் இரண்டும் குறை எண்கள்."
+    },
+    plan: {
+      en: "Use the same coordinate order so the two negative differences produce a positive slope. Substitute the first point to determine the line.",
+      ta: "இரு குறை வேறுபாடுகள் மிகைச் சாய்வைத் தருமாறு ஆயத்தொலைகளை ஒரே வரிசையில் கழிக்கவும். கோட்டைக் காண முதற்புள்ளியைப் பிரதியிடுக."
+    },
+    verify: {
+      en: "At (2, 3), substitution gives 8 minus 27 plus 19. At (−7, −1), it gives −28 plus 9 plus 19. Both are zero.",
+      ta: "(2, 3) இல் பிரதியிட 8-இலிருந்து 27 கழித்து 19 சேர்கிறது. (−7, −1) இல் −28 உடன் 9, 19 சேர்கின்றன. இரண்டிலும் மதிப்பு பூச்சியம்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Calculate the slope from the two points", ta: "இரு புள்ளிகளிலிருந்து சாய்வைக் கணக்கிடுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-3-q8': {
+    understand: {
+      en: "In an unobstructed plane the shortest path is the straight segment between the cat and the bottle. We need the equation of its supporting line.",
+      ta: "தடையற்ற தளத்தில் பூனையையும் புட்டியையும் இணைக்கும் நேர்கோட்டுத்துண்டே மிகக்குறைந்த தொலைவு. அத்துண்டு அமைந்துள்ள கோட்டின் சமன்பாடு தேவை."
+    },
+    plan: {
+      en: "Use the vertical and horizontal displacements between the two points to get slope. Then substitute either endpoint.",
+      ta: "இரு புள்ளிகளுக்கிடையிலான செங்குத்து, கிடைமட்ட இடப்பெயர்ச்சிகளைக் கொண்டு சாய்வைக் காண்க. பின்னர் ஏதாவது ஒரு முனையைப் பிரதியிடுக."
+    },
+    verify: {
+      en: "The two specified endpoints each satisfy the proposed line's equation, so the straight segment joining them lies on it.",
+      ta: "தரப்பட்ட இரு புள்ளிகளும் கிடைத்த கோட்டின் சமன்பாட்டை நிறைவு செய்கின்றன. எனவே அவற்றை இணைக்கும் நேர்கோட்டுத்துண்டு அக்கோட்டில் உள்ளது."
+    },
+    historicalMarks: 2,
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Find the direction of the direct path", ta: "நேரடிப் பாதையின் திசையைக் காணுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-3-q9-i': {
+    understand: {
+      en: "The median from A meets the opposite side at its midpoint. It does not in general meet that side at a right angle.",
+      ta: "A-இலிருந்து வரும் நடுக்கோடு எதிர்ப்பக்கத்தை அதன் நடுப்புள்ளியில் சந்திக்கும். பொதுவாக அது அப்பக்கத்திற்குச் செங்குத்தாக இருக்க வேண்டியதில்லை."
+    },
+    plan: {
+      en: "Average B and C, then use the midpoint and A as the two points defining the line.",
+      ta: "B, C ஆயத்தொலைகளின் சராசரியை எடுக்கவும். கிடைத்த நடுப்புள்ளி, A ஆகியவற்றைக் கொண்டு நேர்க்கோட்டின் சமன்பாட்டைக் காண்க."
+    },
+    verify: {
+      en: "Substituting A and (−2, 4) into the final equation gives zero both times. The latter point is equally far from B and C along their segment.",
+      ta: "இறுதிச் சமன்பாட்டில் A, (−2, 4) ஆகிய இரு புள்ளிகளையும் பிரதியிடும்போது பூச்சியம் கிடைக்கும். இரண்டாம் புள்ளி BC கோட்டுத்துண்டில் B, C இரண்டிலிருந்தும் சம தொலைவில் உள்ளது."
+    },
+    historicalMarks: 5,
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Find the opposite side's midpoint", ta: "எதிர்ப்பக்கத்தின் நடுப்புள்ளியைக் காணுதல்" } },
+      { indexes: [1], marks: 3 }
+    ]
+  },
+  'c10-5-ex5-3-q9-ii': {
+    understand: {
+      en: "The altitude from A has the same starting point as the median but must be perpendicular to side BC.",
+      ta: "A-இன் குத்துக்கோடு நடுக்கோட்டைப் போல A-இல் தொடங்கும். ஆனால் அது BC பக்கத்திற்குச் செங்குத்தாக அமைய வேண்டும்."
+    },
+    plan: {
+      en: "Find the slope of BC and use its negative reciprocal for the altitude. Substitute A in the point-slope form.",
+      ta: "BC-இன் சாய்வைக் கண்டறிந்து அதன் குறியெதிர்த் தலைகீழியைக் குத்துக்கோட்டின் சாய்வாகக் கொள்ளவும். A-ஐப் புள்ளிச் சாய்வு வடிவில் பிரதியிடுக."
+    },
+    verify: {
+      en: "The proposed line contains (6, 2). Its slope times the slope of BC gives −1, confirming the required perpendicular direction.",
+      ta: "கிடைத்த கோடு (6, 2) வழியாகச் செல்கிறது. அதன் சாய்வையும் BC-இன் சாய்வையும் பெருக்கினால் −1. எனவே செங்குத்துத் திசை உறுதியாகிறது."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Find the slope of the opposite side", ta: "எதிர்ப்பக்கத்தின் சாய்வைக் காணுதல்" } },
+      { indexes: [1], marks: 2 }
+    ]
+  },
+  'c10-5-ex5-3-q10': {
+    understand: {
+      en: "The direction is set by the given slope. The point fixes the location of the line.",
+      ta: "தரப்பட்ட சாய்வு கோட்டின் திசையை நிர்ணயிக்கிறது. புள்ளி கோட்டின் இடத்தை நிர்ணயிக்கிறது."
+    },
+    plan: {
+      en: "Write the vertical difference from 2 as the given slope times the horizontal difference from −1. Multiply by four to clear the denominator.",
+      ta: "2-இலிருந்து உள்ள செங்குத்து வேறுபாட்டை, −1-இலிருந்து உள்ள கிடைமட்ட வேறுபாட்டுக்கும் தரப்பட்ட சாய்வுக்கும் பெருக்கலாக எழுதுக. பகுதியை நீக்க நான்கால் பெருக்கவும்."
+    },
+    verify: {
+      en: "Substitution of (−1, 2) gives −5 plus 8 minus 3, which is zero. Isolating the vertical coordinate recovers the given slope.",
+      ta: "(−1, 2)-ஐப் பிரதியிட்டால் −5 உடன் 8 கூட்டி 3-ஐக் கழித்த மதிப்பு பூச்சியம். செங்குத்து ஆயத்தொலையைத் தனியே எழுதினால் தரப்பட்ட சாய்வு மீண்டும் கிடைக்கும்."
+    },
+    historicalMarks: 2,
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Substitute in the point-slope form", ta: "புள்ளிச் சாய்வு வடிவில் பிரதியிடுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-3-q11-i': {
+    understand: {
+      en: "The model gives a fraction of the song still to download. A fraction alone does not give a size measured in megabytes.",
+      ta: "மாதிரிச் சமன்பாடு பதிவிறக்கப்பட வேண்டிய மீதிப் பங்கைக் குறிக்கிறது. அந்தப் பங்கு மட்டும் மெகாபைட்டில் அளக்கும் கோப்பின் அளவைத் தராது."
+    },
+    plan: {
+      en: "Set time to zero for the initial fraction. Then test whether different total sizes can have the same fraction remaining at every time.",
+      ta: "தொடக்கப் பங்கைக் காண நேரத்தைப் பூச்சியமாகப் பிரதியிடுக. பின்னர் வெவ்வேறு மொத்த அளவுகளுக்குக் கூட ஒவ்வொரு நேரத்திலும் அதே மீதிப் பங்கு இருக்க முடியுமா எனச் சோதிக்கவும்."
+    },
+    verify: {
+      en: "At five seconds a 2 MB file would have 1 MB left; a 4 MB file would have 2 MB left. Both are half complete and match the same model, establishing that the total is undetermined.",
+      ta: "ஐந்து வினாடிகளில் 2 மெகாபைட் கோப்பில் 1 மெகாபைட் மீதம் இருக்கும். 4 மெகாபைட் கோப்பில் 2 மெகாபைட் மீதம் இருக்கும். இரண்டிலும் பாதி பதிவிறக்கப்பட்டுள்ளது. இரண்டும் ஒரே மாதிரிக்குப் பொருந்துவதால் மொத்த அளவைத் தீர்மானிக்க முடியாது."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Interpret the initial value as a fraction", ta: "தொடக்க மதிப்பைப் பின்னமாக விளக்குதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-3-q11-ii': {
+    understand: {
+      en: "Three quarters downloaded means only one quarter remains. The equation uses the remaining fraction.",
+      ta: "நான்கில் மூன்று பங்கு பதிவிறக்கப்பட்டால் நான்கில் ஒரு பங்கு மீதம். சமன்பாடு மீதிப் பங்கைப் பயன்படுத்துகிறது."
+    },
+    plan: {
+      en: "Substitute 0.25 for the fraction, then rearrange the linear equation to find elapsed seconds.",
+      ta: "மீதிப் பங்கிற்கு 0.25-ஐப் பிரதியிடுக. நேரியல் சமன்பாட்டை மாற்றி எழுதி கடந்த வினாடிகளைக் காண்க."
+    },
+    verify: {
+      en: "At 7.5 seconds the equation gives 1 minus 0.75, leaving 0.25. The downloaded fraction is therefore 0.75.",
+      ta: "7.5 வினாடிகளில் சமன்பாடு 1-இலிருந்து 0.75-ஐக் கழித்த 0.25-ஐத் தருகிறது. எனவே பதிவிறக்கப்பட்ட பங்கு 0.75."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Convert downloaded percentage to remaining fraction", ta: "பதிவிறக்கச் சதவீதத்தை மீதிப் பங்காக மாற்றுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-3-q11-iii': {
+    understand: {
+      en: "The download is complete when no part of the song remains.",
+      ta: "பாடலில் எப்பகுதியும் பதிவிறக்கப்படாமல் மீதமில்லாத போது பதிவிறக்கம் நிறைவடைகிறது."
+    },
+    plan: {
+      en: "Set the remaining fraction equal to zero in the equation and solve for elapsed time.",
+      ta: "சமன்பாட்டில் மீதிப் பங்கைப் பூச்சியத்திற்குச் சமப்படுத்திக் கடந்த நேரத்தைக் காண்க."
+    },
+    verify: {
+      en: "At 10 seconds the equation gives zero. The model describes the download only up to completion.",
+      ta: "10 வினாடிகளில் சமன்பாடு பூச்சியத்தைத் தருகிறது. பதிவிறக்கம் நிறைவடையும் வரையிலான நேரத்திற்கே மாதிரி பொருந்தும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Set the remaining fraction to zero", ta: "மீதிப் பங்கைப் பூச்சியமாக அமைத்தல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-3-q12-i': {
+    understand: {
+      en: "The line crosses the horizontal axis at positive 4 and the vertical axis at negative 6.",
+      ta: "கோடு கிடைமட்ட அச்சை மிகை 4-இலும் செங்குத்து அச்சைக் குறை 6-இலும் சந்திக்கிறது."
+    },
+    plan: {
+      en: "Divide each coordinate by its matching nonzero intercept and set their sum to one. Multiply through by 12 to clear the denominators.",
+      ta: "ஒவ்வொரு ஆயத்தொலையையும் அதற்குரிய பூச்சியமற்ற வெட்டுத்துண்டால் வகுத்து கூட்டுத்தொகையை ஒன்றுக்குச் சமப்படுத்துக. பகுதிகளை நீக்க 12-ஆல் பெருக்கவும்."
+    },
+    verify: {
+      en: "Both (4, 0) and (0, −6) make the proposed equation zero, confirming both intercepts.",
+      ta: "(4, 0), (0, −6) ஆகிய இரு புள்ளிகளும் கிடைத்த சமன்பாட்டைப் பூச்சியமாக்குகின்றன. இரு வெட்டுத்துண்டுகளும் உறுதியாகின்றன."
+    },
+    historicalMarks: 2,
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Write the intercept form", ta: "வெட்டுத்துண்டு வடிவை எழுதுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-3-q12-ii': {
+    understand: {
+      en: "The horizontal intercept is negative. The vertical intercept is three quarters.",
+      ta: "கிடைமட்ட வெட்டுத்துண்டு குறை எண். செங்குத்து வெட்டுத்துண்டு நான்கில் மூன்று பங்கு."
+    },
+    plan: {
+      en: "Use the intercept form and convert division by three quarters to multiplication by four thirds. Clear the remaining denominators.",
+      ta: "வெட்டுத்துண்டு வடிவைப் பயன்படுத்துக. நான்கில் மூன்றால் வகுப்பதற்குப் பதிலாக மூன்றில் நான்கால் பெருக்குக. எஞ்சிய பகுதிகளை நீக்கவும்."
+    },
+    verify: {
+      en: "At (−5, 0) the first term in the final equation is −15. For the vertical intercept its vertical term is also −15. The constant 15 cancels each exactly.",
+      ta: "(−5, 0) இல் இறுதிச் சமன்பாட்டின் முதல் உறுப்பு −15. செங்குத்து வெட்டுத்துண்டில் செங்குத்து உறுப்பு −15. இரண்டிலும் மாறா உறுப்பு 15 அவற்றை நீக்குகிறது."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Write the intercept form with a fractional intercept", ta: "பின்ன வெட்டுத்துண்டைக் கொண்ட வெட்டுத்துண்டு வடிவை எழுதுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-3-q13-i': {
+    understand: {
+      en: "An axis intercept is found where the other coordinate is zero.",
+      ta: "ஓர் அச்சின் வெட்டுத்துண்டைக் காண மற்ற ஆயத்தொலையைப் பூச்சியமாக்க வேண்டும்."
+    },
+    plan: {
+      en: "Rearrange the equation so the constant is alone on one side. Divide by it, then read both intercepts from the denominators.",
+      ta: "மாறா உறுப்பு ஒரு பக்கத்தில் தனியாக அமையுமாறு சமன்பாட்டை மாற்றுக. அதனால் வகுத்துப் பகுதிகளிலிருந்து இரு வெட்டுத்துண்டுகளையும் காண்க."
+    },
+    verify: {
+      en: "At vertical coordinate zero the horizontal coordinate is 2. At horizontal coordinate zero the vertical coordinate is −3.",
+      ta: "செங்குத்து ஆயத்தொலை பூச்சியம் எனில் கிடைமட்ட ஆயத்தொலை 2. கிடைமட்ட ஆயத்தொலை பூச்சியம் எனில் செங்குத்து ஆயத்தொலை −3."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Show the intercept form and read both values", ta: "வெட்டுத்துண்டு வடிவிலிருந்து இரு மதிப்புகளையும் காணுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-3-q13-ii': {
+    understand: {
+      en: "Both intercepts can be negative because they are signed coordinates, not lengths.",
+      ta: "வெட்டுத்துண்டுகள் குறியுள்ள ஆயத்தொலைகள் என்பதால் இரண்டும் குறை எண்களாக இருக்கலாம்."
+    },
+    plan: {
+      en: "Move the constant and divide by its negative value to form a right-hand side of one. Retain both negative signs in the intercepts.",
+      ta: "மாறா உறுப்பை மறுபக்கம் மாற்றி அதன் குறை மதிப்பால் வகுக்கவும். வலப்பக்கம் ஒன்று கிடைக்கும். இரு வெட்டுத்துண்டுகளின் குறைகளையும் தக்கவைக்கவும்."
+    },
+    verify: {
+      en: "Substituting (−3, 0) gives −12 plus 12. Substituting (0, −4) also gives −12 plus 12. Both are zero.",
+      ta: "(−3, 0)-ஐப் பிரதியிட −12 உடன் 12 சேர்கிறது. (0, −4)-ஐப் பிரதியிட்டாலும் −12 உடன் 12 சேர்கிறது. இரண்டும் பூச்சியம்."
+    },
+    historicalMarks: 2,
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Read the signed intercepts", ta: "குறியுடன் கூடிய வெட்டுத்துண்டுகளைக் காணுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-3-q14-i': {
+    understand: {
+      en: "The ratio fixes the relationship between the two nonzero intercepts, but their common scale is unknown.",
+      ta: "விகிதம் பூச்சியமற்ற இரு வெட்டுத்துண்டுகளின் தொடர்பைத் தருகிறது. அவற்றின் பொது அளவுக்காரணி தெரியாது."
+    },
+    plan: {
+      en: "Write the intercepts as two and five times a common scale. Insert the point (1, −4) into the intercept form to find that scale.",
+      ta: "வெட்டுத்துண்டுகளை ஒரே அளவுக்காரணியின் இரு மடங்கு, ஐந்து மடங்கு என எழுதுக. அளவுக்காரணியைக் காண (1, −4)-ஐ வெட்டுத்துண்டு வடிவில் பிரதியிடுக."
+    },
+    verify: {
+      en: "The equation passes through (1, −4) and gives intercepts −0.6 and −1.5, whose ratio is 2 to 5.",
+      ta: "சமன்பாடு (1, −4) வழியாகச் செல்கிறது. வெட்டுத்துண்டுகள் −0.6, −1.5. அவற்றின் விகிதம் 2 : 5."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Model the two intercepts with one scale", ta: "ஒரே அளவுக்காரணியால் இரு வெட்டுத்துண்டுகளையும் எழுதுதல்" } },
+      { indexes: [1, 2], marks: 2 }
+    ]
+  },
+  'c10-5-ex5-3-q14-ii': {
+    understand: {
+      en: "In the chapter's intercept form, both axis intercepts are nonzero. Equal intercepts mean the two denominators are the same.",
+      ta: "பாடநூலின் வெட்டுத்துண்டு வடிவில் இரு அச்சு வெட்டுத்துண்டுகளும் பூச்சியமல்ல. அவை சமமெனில் இரு பகுதிகளும் சமம்."
+    },
+    plan: {
+      en: "Multiply the intercept form by their shared value. The passed-through point gives the sum of its two coordinates as the common intercept.",
+      ta: "வெட்டுத்துண்டு வடிவைப் பொதுவான வெட்டுத்துண்டால் பெருக்கவும். கோடு வழியாகச் செல்லும் புள்ளியின் இரு ஆயத்தொலைகளின் கூட்டுத்தொகையே பொது வெட்டுத்துண்டு."
+    },
+    verify: {
+      en: "The proposed equation contains (−8, 4), (−4, 0) and (0, −4). A line through the origin would have equal zero crossings, which the intercept form does not cover.",
+      ta: "கிடைத்த சமன்பாடு (−8, 4), (−4, 0), (0, −4) ஆகியவற்றை நிறைவு செய்கிறது. ஆதிப்புள்ளி வழிக் கோடு இரு அச்சுகளையும் பூச்சியத்தில் வெட்டும். அந்நிலை வெட்டுத்துண்டு வடிவின் வரையறைக்குள் வராது."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Solve for the shared nonzero intercept", ta: "சமமான பூச்சியமற்ற வெட்டுத்துண்டைக் காணுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
   'c10-5-ex5-5-q1': {
     understand: {
       en: "Two vertices lie on the horizontal axis and the third is five units below it.",
