@@ -149,7 +149,9 @@
       }
       body += `<circle cx="${cxA}" cy="${cy}" r="${r}" fill="none" stroke="${SOC.jade}" stroke-width="2.4"/>`;
       body += `<circle cx="${cxB}" cy="${cy}" r="${r}" fill="none" stroke="${SOC.wine}" stroke-width="2.4"/>`;
-      if (showU) body += sText(uLabel === 'U' ? 348 : 330, 30, uLabel, 'venn-u');
+      if (showU) body += uLabel === 'U'
+        ? sText(348, 30, uLabel, 'venn-u')
+        : sText(330, 186, uLabel, 'venn-u');
       body += sText(82, 42, leftLabel, 'venn-label', SOC.jade);
       body += sText(298, 42, rightLabel, 'venn-label', SOC.wine);
       body += sLines(120, cy, leftLines, 20);
