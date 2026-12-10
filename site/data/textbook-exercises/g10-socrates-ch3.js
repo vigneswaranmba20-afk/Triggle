@@ -512,6 +512,79 @@
         stage([1], 1, "Use q(x) to cancel known factors", "q(x) மூலம் தெரிந்த காரணிகளை நீக்குக"),
         stage([2], 1, "Complete the p(x) entry", "p(x) பதிவை நிரப்புக")
       ]
+    },
+    "c10-3-ex3-4-q1-i": {
+      understand: bilingual("Find a quotient in lowest form. The numerator is a difference of squares and the denominator contains a factor x.", "விகிதமுறு கோவையை எளிய வடிவில் எழுதுக. தொகுதி வர்க்கங்களின் வித்தியாசம். பகுதியில் x ஒரு காரணி."),
+      plan: bilingual("Factor x² − 1 and take x out of x² + x. Cancel x + 1 on the original domain, where x differs from 0 and −1.", "x² − 1 ஐக் காரணிப்படுத்தி x² + x இலிருந்து x-ஐ வெளியே எடுக்க. x ≠ 0, −1 என்ற மூல வரையறைப் பகுதியில் x + 1 ஐ நீக்குக."),
+      verify: bilingual("Multiplying x − 1 and x by x + 1 recovers the original numerator and denominator. Their roots 1 and 0 are distinct.", "x − 1, x இரண்டையும் x + 1 ஆல் பெருக்கினால் அசல் தொகுதியும் பகுதியும் கிடைக்கும். அவற்றின் மூலங்கள் 1, 0 வெவ்வேறானவை."),
+      stages: [
+        stage([0], 1, "Factor numerator and denominator", "தொகுதியையும் பகுதியையும் காரணிப்படுத்துக"),
+        stage([1], 1, "Cancel x + 1", "x + 1 ஐ நீக்குக")
+      ]
+    },
+    "c10-3-ex3-4-q1-ii": {
+      understand: bilingual("The denominator is the square of a linear factor. Determine how many copies of that factor also occur in the numerator.", "பகுதி ஒரு நேரியல் காரணியின் வர்க்கம். அதே காரணியின் எத்தனை அடுக்குகள் தொகுதியில் உள்ளன என்பதைக் காண்க."),
+      plan: bilingual("Use −9 and −2, whose sum is −11 and product is 18. Cancel one copy of x − 2 and retain the denominator restriction x ≠ 2.", "கூடுதல் −11, பெருக்கற்பலன் 18 கொண்ட −9, −2 எண்களைப் பயன்படுத்துக. x − 2 இன் ஓர் அடுக்கை நீக்கி x ≠ 2 என்ற கட்டுப்பாட்டைப் பேணுக."),
+      verify: bilingual("The reduced numerator vanishes at 9 and the reduced denominator at 2. Multiplying each by x − 2 reverses the cancellation.", "எளிய வடிவில் தொகுதி x = 9 இலும் பகுதி x = 2 இலும் பூச்சியமாகின்றன. இரண்டையும் x − 2 ஆல் பெருக்கினால் நீக்கிய காரணி மீண்டும் கிடைக்கும்."),
+      stages: [
+        stage([0], 1, "Expose the repeated denominator factor", "பகுதியில் மீண்டும் வரும் காரணியைக் காண்க"),
+        stage([1], 1, "Cancel one x − 2 factor", "x − 2 இன் ஓர் அடுக்கை நீக்குக")
+      ]
+    },
+    "c10-3-ex3-4-q1-iii": {
+      understand: bilingual("The numerator and denominator each have a factor x. There may be an additional common factor in the remaining polynomials.", "தொகுதி, பகுதி இரண்டிலும் x ஒரு காரணி. எஞ்சிய கோவைகளிலும் கூடுதல் பொதுக்காரணி இருக்கலாம்."),
+      plan: bilingual("Take out 9x and x first, then split the remaining quadratic into x + 9 and x − 1. Keep the original restrictions x ≠ 0, −9, 1.", "முதலில் 9x, x ஆகியவற்றை வெளியே எடுக்க. எஞ்சிய இரண்டாம் படிக் கோவையை x + 9, x − 1 எனக் காரணிப்படுத்துக. x ≠ 0, −9, 1 என்ற மூலக் கட்டுப்பாடுகளைப் பேணுக."),
+      verify: bilingual("Putting back x(x + 9) gives the original numerator and denominator. The reduced numerator is the constant 9 and the reduced denominator has coefficient 1 on x, so no common factor remains.", "x(x + 9) ஐ மீண்டும் பெருக்கினால் அசல் தொகுதியும் பகுதியும் கிடைக்கும். எளிய வடிவின் தொகுதி மாறிலி 9. பகுதியில் x இன் கெழு 1 என்பதால் பொதுக்காரணி எஞ்சவில்லை."),
+      stages: [
+        stage([0], 1, "Extract 9x and x", "9x, x ஆகியவற்றை வெளியே எடுக்க"),
+        stage([1], 1, "Factor the quadratic and cancel", "இரண்டாம் படிக் கோவையைக் காரணிப்படுத்தி நீக்குக")
+      ]
+    },
+    "c10-3-ex3-4-q1-iv": {
+      understand: bilingual("Find what the quadratic numerator shares with the cubic denominator. The denominator has a visible factor 2p.", "இரண்டாம் படித் தொகுதிக்கும் மூன்றாம் படிப் பகுதிக்கும் உள்ள பொதுக்காரணியைக் காண்க. பகுதியில் 2p ஒரு காரணி."),
+      plan: bilingual("Factor the numerator and take 2p out of the denominator. Factor p² − 12p + 32 and cancel p − 8 for p ≠ 0, 4, 8.", "தொகுதியைக் காரணிப்படுத்திப் பகுதியிலிருந்து 2p-ஐ வெளியே எடுக்க. p² − 12p + 32 ஐக் காரணிப்படுத்தி p ≠ 0, 4, 8 எனும்போது p − 8 ஐ நீக்குக."),
+      verify: bilingual("The remaining numerator has root −5, while the remaining denominator has roots 0 and 4. Restoring p − 8 reconstructs both original polynomials.", "எஞ்சிய தொகுதியின் மூலம் −5. பகுதியின் மூலங்கள் 0, 4. p − 8 ஐ மீண்டும் பெருக்கினால் அசல் இரு கோவைகளும் கிடைக்கும்."),
+      stages: [
+        stage([0], 1, "Factor the numerator and extract 2p", "தொகுதியைக் காரணிப்படுத்தி 2p-ஐ வெளியே எடுக்க"),
+        stage([1], 1, "Cancel p − 8", "p − 8 ஐ நீக்குக")
+      ]
+    },
+    "c10-3-ex3-4-q2-i": {
+      understand: bilingual("The expression is already in lowest form. Find where its denominator becomes zero.", "கோவை ஏற்கெனவே எளிய வடிவில் உள்ளது. பகுதி பூச்சியமாகும் மதிப்புகளைக் காண்க."),
+      plan: bilingual("Write y² − 25 as (y + 5)(y − 5), then set each linear factor equal to zero.", "y² − 25 ஐ (y + 5)(y − 5) என எழுதி ஒவ்வொரு நேரியல் காரணியையும் பூச்சியத்திற்குச் சமப்படுத்துக."),
+      verify: bilingual("Both −5 and 5 have square 25. The denominator has only the two displayed linear factors, so these are all the excluded values.", "−5, 5 ஆகிய இரண்டின் வர்க்கமும் 25. பகுதியில் காட்டப்பட்ட இரு நேரியல் காரணிகள் மட்டுமே உள்ளதால் இவையே விலக்கப்பட்ட மதிப்புகள்."),
+      stages: [
+        stage([0], 1, "Set the difference of squares to zero", "வர்க்க வித்தியாசத்தைப் பூச்சியத்திற்குச் சமப்படுத்துக"),
+        stage([1], 1, "Read the two roots", "இரு மூலங்களைக் காண்க")
+      ]
+    },
+    "c10-3-ex3-4-q2-ii": {
+      understand: bilingual("The numerator is t, and the denominator is the quadratic t² − 5t + 6. Find the two roots of the denominator.", "தொகுதி t. பகுதி t² − 5t + 6 என்ற இரண்டாம் படிக் கோவை. பகுதியின் இரு மூலங்களைக் காண்க."),
+      plan: bilingual("Use the factors t − 2 and t − 3. They give the denominator roots and neither shares the numerator’s root t = 0.", "t − 2, t − 3 ஆகிய காரணிகளைப் பயன்படுத்துக. அவை பகுதியின் மூலங்களைத் தருகின்றன. தொகுதியின் மூலம் t = 0 அவற்றுக்குப் பொதுவானதல்ல."),
+      verify: bilingual("Substitution gives 4 − 10 + 6 = 0 and 9 − 15 + 6 = 0. The numerator is nonzero at both points.", "பிரதியிட்டால் 4 − 10 + 6 = 0, 9 − 15 + 6 = 0 கிடைக்கும். இரண்டு மதிப்புகளிலும் தொகுதி பூச்சியமல்ல."),
+      historicalMarks: 2,
+      stages: [
+        stage([0], 1, "Factor the denominator", "பகுதியைக் காரணிப்படுத்துக"),
+        stage([1], 1, "Find t from the two factors", "இரு காரணிகளிலிருந்து t-ஐக் காண்க")
+      ]
+    },
+    "c10-3-ex3-4-q2-iii": {
+      understand: bilingual("The textbook defines excluded values using the lowest form. The original expression has an additional domain restriction if a denominator factor cancels.", "பாடநூல் எளிய வடிவைப் பயன்படுத்தி விலக்கப்பட்ட மதிப்பை வரையறுக்கிறது. பகுதியிலுள்ள காரணி நீங்கினால், அசல் கோவைக்கு ஒரு கூடுதல் வரையறைக் கட்டுப்பாடு இருக்கலாம்."),
+      plan: bilingual("Factor both quadratics and cancel x + 2 where it is nonzero. Then solve x − 1 = 0 for the textbook’s excluded value.", "இரு இரண்டாம் படிக் கோவைகளையும் காரணிப்படுத்துக. x + 2 பூச்சியமல்லாதபோது அதை நீக்குக. பாடநூலின் விலக்கப்பட்ட மதிப்பைப் பெற x − 1 = 0 ஐத் தீர்க்க."),
+      verify: bilingual("At x = −2 the original denominator is zero, although the reduced expression has value −2/3. At x = 1 both denominators are zero, giving the textbook answer 1.", "x = −2 இல் அசல் பகுதி பூச்சியம். எளிய வடிவின் மதிப்பு அங்கு −2/3. x = 1 இல் இரு பகுதிகளும் பூச்சியமாவதால் பாடநூலின் விடை 1."),
+      stages: [
+        stage([0], 1, "Reduce by cancelling x + 2", "x + 2 ஐ நீக்கி எளிய வடிவைப் பெறுக"),
+        stage([1], 1, "Find the zero of the reduced denominator", "எளிய வடிவின் பகுதியைப் பூச்சியமாக்கும் மதிப்பைக் காண்க")
+      ]
+    },
+    "c10-3-ex3-4-q2-iv": {
+      understand: bilingual("The numerator is a cube difference and the denominator is a cubic with a common factor x. Check for cancellation before finding exclusions.", "தொகுதி கனங்களின் வித்தியாசம். மூன்றாம் படிப் பகுதியில் x ஒரு பொதுக்காரணி. விலக்கப்பட்ட மதிப்புகளைக் காணும்முன் பொதுக்காரணிகள் நீங்குமா எனச் சரிபார்க்க."),
+      plan: bilingual("Factor the numerator with the cube identity and write the denominator as x(x + 3)(x − 2). All three denominator factors remain.", "கன முற்றொருமையால் தொகுதியைக் காரணிப்படுத்தி, பகுதியை x(x + 3)(x − 2) என எழுதுக. இம்மூன்று பகுதிக் காரணிகளும் எஞ்சுகின்றன."),
+      verify: bilingual("The numerator at x = 0, −3 and 2 is −27, −54 and −19 respectively. Each denominator factor supplies one of those three distinct roots.", "x = 0, −3, 2 இல் தொகுதியின் மதிப்புகள் முறையே −27, −54, −19. பகுதியின் ஒவ்வொரு காரணியும் இம்மூன்று வெவ்வேறு மூலங்களில் ஒன்றைத் தருகிறது."),
+      stages: [
+        stage([0], 1, "Factor both cubics", "இரு மூன்றாம் படிக் கோவைகளையும் காரணிப்படுத்துக"),
+        stage([1], 1, "Read all denominator roots", "பகுதியின் அனைத்து மூலங்களையும் காண்க")
+      ]
     }
   };
 })();

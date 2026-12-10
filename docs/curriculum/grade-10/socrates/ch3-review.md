@@ -63,3 +63,24 @@ Both languages retain all 27 working rows. The overlay adds bilingual GCD and LC
 Q2(ii) treats a and x as indeterminates, in agreement with the given GCD. If a is specialized to 0 first, the resulting x⁴ and x² have a different GCD of x², so that specialization does not satisfy the given premise.
 
 Exact polynomial arithmetic over the integers reproduced the GCD and LCM of each of the nine polynomial pairs and confirmed nine product identities, ten quotient identities and the difference-of-squares factorization. Static overlay checks preserved all 20 preceding Algebra routes and compiled 72 English/Tamil KaTeX fields. No exact ECHO matches were found for these subparts. Their marks are suggested practice marks.
+
+## Exercise 3.4
+
+Reviewed all eight subparts and both task headings on official 2025 images in English (PDF 105, printed 99) and Tamil (PDF 107, printed 101). Compared the expressions and signs with the canonical records. Both Answer Appendices also agree (English PDF 343, printed 337, and Tamil PDF 357, printed 351). The overlay retains all 16 canonical working rows.
+
+| Subpart | Reduced form or textbook excluded values | Original denominator zeros |
+| --- | --- | --- |
+| 1(i) | (x − 1)/x | −1, 0 |
+| 1(ii) | (x − 9)/(x − 2) | 2 |
+| 1(iii) | 9/(x − 1) | −9, 0, 1 |
+| 1(iv) | (p + 5)/[2p(p − 4)] | 0, 4, 8 |
+| 2(i) | −5, 5 | −5, 5 |
+| 2(ii) | 2, 3 | 2, 3 |
+| 2(iii) | 1 | −2, 1 |
+| 2(iv) | −3, 0, 2 | −3, 0, 2 |
+
+For Q2(iii), the textbook defines excluded values using the lowest form and both keys give 1. Cancelling x + 2 yields (x + 4)/(x − 1). At x = −2 the original denominator is zero and the new fraction has value −2/3. The bilingual working and verification preserve that original-domain distinction.
+
+Independent exact arithmetic checked eight rational identities and the original and reduced denominator root sets for every subpart. Static overlay checks preserved 29 previous routes and compiled 46 bilingual KaTeX fields. Q2(iii) also retains its localized text answer.
+
+ECHO supplies an exact July 2025 supplementary Q19 match for Q2(ii). The two stages allocate one of the two historical marks each. The other stages use suggested practice marks.
