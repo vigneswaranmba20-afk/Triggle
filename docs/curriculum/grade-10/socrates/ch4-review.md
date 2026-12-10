@@ -42,3 +42,29 @@ Both editions were compared on English printed pp. 187–188 (PDF pp. 193–194)
 ## Exercise 4.4
 
 English printed pp. 198–199 (PDF pp. 204–205) and Tamil printed pp. 205–206 (PDF pp. 211–212) were checked, including the labelled circles and window. All 16 student routes are eligible. The checks include a 7–24–25 triangle, area decomposition for an incircle, reproducing the labelled side lengths, supplementary and isosceles angle sums, a coordinate intersection check for the two tangents in Q6, recomputing the two-circle chord by coordinates for Q8, and an equidistance argument independently supporting Ceva for Q9. Q9 retains five verified marks. The four external-tangent figures were checked from the right-angle diameter construction, with complete ECHO totals of eight marks each. Q16 uses the plural construction required by the Tamil source and includes the single tangent asked for in English.
+
+## Exercise 4.5
+
+All fifteen prompts, option order and source figures were compared in English PDF pp. 205–206 (printed pp. 199–200) and Tamil PDF pp. 212–213 (printed pp. 206–207). Corroborating tests were included for all options selected, using side-to-angle correspondence, area scaling, Pythagorean triples, tangent incidence, equal-length tangent segments and reverse substitution. Exact one-mark totals retained for Q1, Q6, Q8, Q9, Q11 and Q12. The existing interactive four-choice presentation is used.
+
+## Unit Exercise 4
+
+Both editions and the printed figures were reviewed on English printed pp. 200–201 (PDF pp. 206–207) and Tamil printed pp. 207–208 (PDF pp. 213–214). Ten eligible routes were enhanced. Independent checks include matching angle sines in Q1, the crossing-line coordinate check in Q2, cyclic cancellation in Q3, angle sums in Q4, a common-distance scaling in Q5, signed-coordinate cancellation and reflection in Q6(iii), equal rise/run ratios in Q7–Q8, and a direct circle-coordinate example in Q9. Neither printed Q6(i–ii) specifies E's position relative to D. Q10 omits the concurrency and interior placement assumptions required for the printed answer; its diagnostic is preserved.
+### Worked Examples 4.1–4.10
+
+The 2025 English and Tamil problem and solution page images were checked through all continuations. The existing vector geometry was cross-checked against the printed figures where the problem depends on a diagram. The figures are unchanged by this authoring batch.
+
+| Example | English / Tamil PDF pages | Independent check |
+| --- | --- | --- |
+| 4.1 | 171 / 176 | Both pairs of side segments from P have common scale factors, 2/3 and 2/5 respectively. A dilation at P maps the outer vertices to the inner vertices in each figure. |
+| 4.2 | 171 / 176 | The prescribed side correspondence would require scale factors 1/2 and 2/5 simultaneously. |
+| 4.3 | 172 / 176 | The sides have scale ratio 2, and the corresponding angle is C. In the right triangle opposite P, 6/12 = 1/2 also gives P = 30°. |
+| 4.4 | 172 / 177 | The light ray drops 2.7 m over 4.8 m of horizontal distance. Its final drop is 0.9 m, giving a shadow of 1.6 m. |
+| 4.5 | 172 / 177 | All three ratios agree at 3/2. Using the lengths shown, coordinates D = (4.2, 5.6) and E = (9, 2) independently give distance 6 cm. |
+| 4.6 | 173 / 177 | The signed slopes of the diagonally aligned rays agree. The slope magnitude 9/6 over an adjacent length 10 yields AQ = 15 cm. |
+| 4.7 | 173 / 177–178 | The side scale factor is 36/24 = 3/2, giving AB = 15 cm. The two remaining sides have combined length 14 cm in PQR and 21 cm in ABC. |
+| 4.8 | 173 / 178 | The altitude to BC in ABC is 36 cm. Scaling to DEF gives altitude 48 cm and area 96 cm². |
+| 4.9 | 173–174 / 178–179 | Direct symbolic solution of intersecting lines at heights at/p and b(1 − t/p) gives ab/(a + b). |
+| 4.10 | 175 / 180 | Independent exact coordinates verify that the two required parallel intersections apply the dilation with factor 3/5 about Q to both R and P. |
+
+Whole-question ECHO evidence supports the following totals. Example 4.6 has 2 marks from July 2024 supplementary Q20. Example 4.8 has 2 marks from July 2026 supplementary Q22. Example 4.9 has 5 marks from March 2023 Q34. Example 4.10 has 8 marks from March 2026 Q43(a). Individual stage credits and other example totals are practice guidance. The ten overlays passed the staged curriculum loader checks and 75 strict KaTeX renders.

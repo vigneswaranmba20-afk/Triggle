@@ -314,6 +314,267 @@
         'QR-இன் இருமடங்கு ஆறு இடைவெளிகளுக்குச் சமம். அதிலிருந்து QR-இன் மூன்றில் ஒரு பங்கு மேலும் அதே கதிரில் சென்றால் R′ அமையும். அது அசல் முக்கோணத்திற்கு உள்ளே இருந்தால் தொகுதி, பகுதி குறிகள் இடமாறியுள்ளன.'
       )
     ),
+    'c10-4-example-4-1': {
+      understand: bilingual(
+        "Which two sides enclose angle P in each triangle, and which labels represent only parts of the outer sides?",
+        "ஒவ்வொரு முக்கோணத்திலும் P கோணத்தைச் சுற்றியுள்ள இரு பக்கங்கள் எவை? எந்த அளவுகள் வெளிப் பக்கங்களின் பகுதிகளை மட்டும் குறிக்கின்றன?"
+      ),
+      plan: bilingual(
+        "Add each pair of collinear segments to find PQ and PR. Compare the inner-to-outer ratios on the two sides meeting at P. Apply side–angle–side similarity in each figure.",
+        "ஒரே நேர்க்கோட்டிலுள்ள துண்டுகளைச் சேர்த்து PQ, PR ஆகியவற்றைக் காண்க. P-இல் சந்திக்கும் இரு பக்கங்களிலும் உள் மற்றும் வெளி நீளங்களின் விகிதங்களை ஒப்பிடுக. ஒவ்வொரு படத்திற்கும் பக்கம்–கோணம்–பக்கம் வடிவொத்த விதியைப் பயன்படுத்துக."
+      ),
+      verify: bilingual(
+        "The corresponding scale factors from P are 2/3 and 2/5 in the first and second figures respectively. In each figure, one dilation centred at P sends Q to S and R to T.",
+        "முதல், இரண்டாம் படங்களில் P-ஐ மையமாகக் கொண்ட அளவுக் காரணிகள் முறையே 2/3, 2/5. ஒவ்வொரு படத்திலும் P-ஐ மையமாகக் கொண்ட ஒரே அளவு மாற்றம் Q-ஐ S-க்கும் R-ஐ T-க்கும் பொருத்துகிறது."
+      ),
+      stages: [
+        stage([0,1,2], 1, "Prove similarity in the first figure", "முதல் படத்தில் வடிவொத்த தன்மையை நிறுவுதல்"),
+        stage([3], 1, "Prove similarity in the second figure", "இரண்டாம் படத்தில் வடிவொத்த தன்மையை நிறுவுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`\frac{PS}{PQ}=\frac{PT}{PR},\quad \angle P\text{ பொது}\implies\triangle PST\sim\triangle PQR`, "PS/PQ = PT/PR மற்றும் ∠P பொது எனில் முக்கோணங்கள் PST, PQR வடிவொத்தவை.")},
+        2: {mathTa: display(String.raw`\frac{PS}{PQ}=\frac{PT}{PR}=\frac23,\quad \angle P\text{ பொது}\implies\triangle PST\sim\triangle PQR`, "விகிதங்கள் 2/3, ∠P பொது. எனவே PST, PQR வடிவொத்தவை.")},
+        3: {mathTa: display(String.raw`\frac{PS}{PQ}=\frac{PT}{PR}=\frac25,\quad \angle P\text{ பொது}\implies\triangle PST\sim\triangle PQR`, "விகிதங்கள் 2/5, ∠P பொது. எனவே PST, PQR வடிவொத்தவை.")}
+      },
+      answerMath: {
+        en: display(String.raw`\triangle PST\sim\triangle PQR\quad\text{(i), (ii)}`, "△PST ~ △PQR in both (i) and (ii)."),
+        ta: display(String.raw`\triangle PST\sim\triangle PQR\quad\text{(i), (ii)}`, "(i), (ii) இரண்டிலும் △PST ~ △PQR.")
+      }
+    },
+    'c10-4-example-4-2': {
+      understand: bilingual(
+        "In the stated order ABC and PQR, which side corresponds to AB and which corresponds to BC?",
+        "ABC, PQR என்ற கொடுக்கப்பட்ட வரிசையில் AB-க்கு ஒத்த பக்கம் எது? BC-க்கு ஒத்த பக்கம் எது?"
+      ),
+      plan: bilingual(
+        "Pair AB with PQ and BC with QR. Compare the two ratios in the same direction.",
+        "AB-ஐ PQ உடனும் BC-ஐ QR உடனும் பொருத்துக. இரு விகிதங்களையும் ஒரே திசையில் ஒப்பிடுக."
+      ),
+      verify: bilingual(
+        "A scale factor of 1/2 would take AB = 6 to PQ = 3. It would take BC = 10 to 5, while QR is 4.",
+        "1/2 என்ற அளவுக் காரணி AB = 6-ஐ PQ = 3 ஆக மாற்றும். அதே காரணி BC = 10-ஐ 5 ஆக மாற்றும்; கொடுக்கப்பட்ட QR = 4."
+      ),
+      stages: [
+        stage([0,1], 1, "Pair and compare the given sides", "கொடுக்கப்பட்ட பக்கங்களைப் பொருத்தி ஒப்பிடுதல்"),
+        stage([2], 1, "Decide the stated similarity", "கேட்கப்பட்ட வடிவொத்த தன்மையைத் தீர்மானித்தல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`\frac{PQ}{AB}\quad\text{மற்றும்}\quad\frac{QR}{BC}`, "PQ/AB மற்றும் QR/BC ஆகியவற்றை ஒப்பிடுக.")}
+      },
+      answerMath: {
+        en: display(String.raw`\triangle ABC\nsim\triangle PQR`, "△ABC and △PQR are not similar in the given order."),
+        ta: display(String.raw`\triangle ABC\nsim\triangle PQR`, "ABC, PQR ஆகிய முக்கோணங்கள் கொடுக்கப்பட்ட வரிசையில் வடிவொத்தவை அல்ல.")
+      }
+    },
+    'c10-4-example-4-3': {
+      understand: bilingual(
+        "Which vertex of ABC corresponds to P when the three side lengths are matched?",
+        "மூன்று பக்க நீளங்களையும் பொருத்தும்போது ABC-இன் எந்த முனை P-க்கு ஒத்துள்ளது?"
+      ),
+      plan: bilingual(
+        "Match AB with RQ, BC with QP and CA with PR. Use side–side–side similarity, then the angle sum of ABC to find the angle corresponding to P.",
+        "AB-ஐ RQ உடனும் BC-ஐ QP உடனும் CA-ஐ PR உடனும் பொருத்துக. பக்கம்–பக்கம்–பக்கம் வடிவொத்த விதியைப் பயன்படுத்தி, பின்னர் ABC-இன் கோணக் கூடுதலைக் கொண்டு P-க்கு ஒத்த கோணத்தைக் காண்க."
+      ),
+      verify: bilingual(
+        "In the right triangle PQR, the side opposite P is RQ = 6 cm and the hypotenuse is PQ = 12 cm. Their ratio 1/2 gives the same acute angle 30°.",
+        "செங்கோண முக்கோணம் PQR-இல் P-க்கு எதிர்ப்பக்கம் RQ = 6 செ.மீ., கர்ணம் PQ = 12 செ.மீ. அவற்றின் விகிதம் 1/2 என்பதால் குறுங்கோணம் 30° கிடைக்கிறது."
+      ),
+      stages: [
+        stage([0,1,2], 1, "Establish the vertex correspondence", "ஒத்த முனைகளை நிறுவுதல்"),
+        stage([3], 1, "Use the angle sum", "கோணக் கூடுதலைப் பயன்படுத்துதல்")
+      ]
+    },
+    'c10-4-example-4-4': {
+      understand: bilingual(
+        "Which part of the large triangle’s base represents the distance walked, and which part represents the shadow?",
+        "பெரிய முக்கோணத்தின் அடிப்பக்கத்தில் எந்தப் பகுதி நடந்த தூரத்தைக் குறிக்கிறது? எந்தப் பகுதி நிழலின் நீளத்தைக் குறிக்கிறது?"
+      ),
+      plan: bilingual(
+        "Convert the boy’s height to metres and calculate the distance walked in four seconds. Use the common angle at the shadow tip and the two right angles to relate the two base lengths and heights.",
+        "சிறுவனின் உயரத்தை மீட்டராக மாற்றி, நான்கு வினாடிகளில் நடந்த தூரத்தைக் கணக்கிடுக. நிழல் நுனியிலுள்ள பொதுக் கோணத்தையும் இரு செங்கோணங்களையும் கொண்டு அடிப்பக்க நீளங்களையும் உயரங்களையும் விகிதத்தில் அமைக்கவும்."
+      ),
+      verify: bilingual(
+        "The ray drops from 3.6 m to 0.9 m, a drop of 2.7 m over 4.8 m. A remaining drop of 0.9 m is one third of that, so the remaining horizontal length is 1.6 m.",
+        "கதிர் 3.6 மீ. உயரத்திலிருந்து 0.9 மீ. உயரத்துக்கு 4.8 மீ. கிடைமட்டத் தூரத்தில் இறங்குகிறது. அந்த இறக்கம் 2.7 மீ. எஞ்சிய இறக்கம் 0.9 மீ. அதன் மூன்றில் ஒரு பங்கு என்பதால், எஞ்சிய கிடைமட்ட நீளம் 1.6 மீ."
+      ),
+      stages: [
+        stage([0,1], 1, "Convert the units and find the distance walked", "அலகுகளை மாற்றி நடந்த தூரத்தைக் காணுதல்"),
+        stage([2,3], 1, "Use similar triangles to find the shadow", "வடிவொத்த முக்கோணங்களைக் கொண்டு நிழலின் நீளத்தைக் காணுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`BD=1.2\times4=4.8\text{ மீ.},\quad \frac{4.8+x}{x}=\frac{3.6}{0.9}`, "BD = 4.8 மீ., (4.8 + x)/x = 3.6/0.9.")},
+        1: {mathTa: display(String.raw`\begin{aligned}CD&=90\text{ செ.மீ.}=0.9\text{ மீ.}\\AB&=3.6\text{ மீ.}\\BD&=1.2\times4=4.8\text{ மீ.}\end{aligned}`, "CD = 90 செ.மீ. = 0.9 மீ., AB = 3.6 மீ., BD = 4.8 மீ.")},
+        3: {mathTa: display(String.raw`\begin{aligned}4.8+x&=4x\\3x&=4.8\\x&=1.6\text{ மீ.}\end{aligned}`, "4.8 + x = 4x, ஆகவே x = 1.6 மீ.")}
+      },
+      answerMath: {
+        en: display(String.raw`DE=1.6\text{ m }`, "Shadow length DE = 1.6 m."),
+        ta: display(String.raw`DE=1.6\text{ மீ. }`, "நிழலின் நீளம் DE = 1.6 மீ.")
+      }
+    },
+    'c10-4-example-4-5': {
+      understand: bilingual(
+        "Which inner vertex matches A, and why is the angle at C common?",
+        "A-க்கு எந்த உள் முனை ஒத்துள்ளது? C-இல் உள்ள கோணம் ஏன் பொது?"
+      ),
+      plan: bilingual(
+        "Use the given equality ∠A = ∠CED and the shared angle at C. In the order CAB and CED, pair AB with ED and CB with CD.",
+        "∠A = ∠CED என்ற கொடுக்கப்பட்ட சமன்பாட்டையும் C-இல் உள்ள பொதுக் கோணத்தையும் பயன்படுத்துக. CAB, CED என்ற வரிசையில் AB-ஐ ED உடனும் CB-ஐ CD உடனும் பொருத்துக."
+      ),
+      verify: bilingual(
+        "The unused side ratio CA/CE = (8 + 7)/10 = 3/2 agrees with CB/CD = 12/8 and AB/DE = 9/6.",
+        "பயன்படுத்தாத பக்க விகிதமான CA/CE = (8 + 7)/10 = 3/2 என்பது CB/CD = 12/8, AB/DE = 9/6 ஆகியவற்றுடன் பொருந்துகிறது."
+      ),
+      stages: [
+        stage([0,1], 1, "Identify both equal angles", "சமமான இரு கோணங்களையும் கண்டறிதல்"),
+        stage([2], 1, "Use corresponding sides to find DE", "ஒத்த பக்கங்களைக் கொண்டு DE-ஐக் காணுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`\angle C\text{ பொது},\quad\angle A=\angle CED\implies\triangle CAB\sim\triangle CED`, "∠C பொது, ∠A = ∠CED. எனவே CAB, CED வடிவொத்தவை.")},
+        2: {mathTa: display(String.raw`\frac{9}{x}=\frac{10+2}{8}\implies x=6\text{ செ.மீ.}`, "9/x = (10 + 2)/8. எனவே x = 6 செ.மீ.")}
+      },
+      answerMath: {
+        en: display(String.raw`\triangle CAB\sim\triangle CED,\quad x=6\text{ cm }`, "△CAB ~ △CED, and x = 6 cm."),
+        ta: display(String.raw`\triangle CAB\sim\triangle CED,\quad x=6\text{ செ.மீ. }`, "△CAB ~ △CED, மேலும் x = 6 செ.மீ.")
+      }
+    },
+    'c10-4-example-4-6': {
+      understand: bilingual(
+        "Which angles come from perpendicular lines, and which pair meet at the intersection O?",
+        "செங்குத்துக் கோடுகளால் அமையும் கோணங்கள் எவை? O வெட்டுப்புள்ளியில் அமையும் கோணச் சோடி எது?"
+      ),
+      plan: bilingual(
+        "Use right angles at A and B and the vertically opposite angles at O to prove similarity. Then match AO with BO and AQ with BP.",
+        "A, B ஆகியவற்றிலுள்ள செங்கோணங்களையும் O-இல் உள்ள குத்தெதிர்க் கோணங்களையும் பயன்படுத்தி வடிவொத்த தன்மையை நிறுவுக. பிறகு AO-ஐ BO உடனும் AQ-ஐ BP உடனும் பொருத்துக."
+      ),
+      verify: bilingual(
+        "Along the same straight line QOP, the height changes per horizontal unit have equal magnitudes to either side of O. The right side gives 9/6 = 3/2, so the left height is 10 × 3/2 = 15 cm.",
+        "ஒரே நேர்க்கோடான QOP-இல் O-வின் இருபுறமும் கிடைமட்ட ஓர் அலகுக்குரிய உயர மாற்றங்களின் தனி மதிப்புகள் சமம். ஒரு பக்கத்தில் அது 9/6 = 3/2. எனவே மற்ற பக்கத்தின் உயரம் 10 × 3/2 = 15 செ.மீ."
+      ),
+      stages: [
+        stage([0,1], 1, "Prove angle–angle similarity", "கோணம்–கோணம் வடிவொத்த தன்மையை நிறுவுதல்"),
+        stage([2], 1, "Calculate the corresponding perpendicular", "ஒத்த செங்குத்தின் நீளத்தைக் கணக்கிடுதல்")
+      ],
+      working: {
+        2: {mathTa: display(String.raw`\frac{10}{6}=\frac{AQ}{9}\implies AQ=15\text{ செ.மீ.}`, "10/6 = AQ/9. எனவே AQ = 15 செ.மீ.")}
+      },
+      answerMath: {
+        en: display(String.raw`AQ=15\text{ cm }`, "AQ = 15 cm."),
+        ta: display(String.raw`AQ=15\text{ செ.மீ. }`, "AQ = 15 செ.மீ.")
+      },
+      historicalMarks: 2
+    },
+    'c10-4-example-4-7': {
+      understand: bilingual(
+        "What linear scale factor links the perimeters and the corresponding sides?",
+        "சுற்றளவுகளையும் ஒத்த பக்கங்களையும் இணைக்கும் அளவுக் காரணி எது?"
+      ),
+      plan: bilingual(
+        "Take the ratio 36/24 of the perimeters in the order ABC to PQR. Use that same ratio for AB to PQ.",
+        "ABC முதல் PQR என்ற வரிசையில் சுற்றளவுகளின் விகிதம் 36/24-ஐக் காண்க. அதே விகிதத்தை AB-க்கும் PQ-க்கும் பயன்படுத்துக."
+      ),
+      verify: bilingual(
+        "In PQR, the two other sides have total length 24 − 10 = 14 cm. Scaling that total by 3/2 gives 21 cm in ABC, leaving 36 − 21 = 15 cm for AB.",
+        "PQR-இல் மற்ற இரு பக்கங்களின் மொத்த நீளம் 24 − 10 = 14 செ.மீ. அதை 3/2-ஆல் பெருக்க ABC-இல் 21 செ.மீ. கிடைக்கும். எனவே AB-க்கு 36 − 21 = 15 செ.மீ. எஞ்சுகிறது."
+      ),
+      stages: [
+        stage([0,1], 1, "Find the scale factor from the perimeters", "சுற்றளவுகளிலிருந்து அளவுக் காரணியைக் காணுதல்"),
+        stage([2], 1, "Apply the scale factor to PQ", "PQ-க்கு அளவுக் காரணியைப் பயன்படுத்துதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`\frac{AB}{PQ}=\frac{\text{ABC-இன் சுற்றளவு}}{\text{PQR-இன் சுற்றளவு}}=\frac{36}{24}`, "AB/PQ என்பது சுற்றளவுகளின் விகிதம் 36/24.")},
+        2: {mathTa: display(String.raw`\frac{AB}{10}=\frac{36}{24}\implies AB=15\text{ செ.மீ.}`, "AB/10 = 36/24. எனவே AB = 15 செ.மீ.")}
+      },
+      answerMath: {
+        en: display(String.raw`AB=15\text{ cm }`, "AB = 15 cm."),
+        ta: display(String.raw`AB=15\text{ செ.மீ. }`, "AB = 15 செ.மீ.")
+      }
+    },
+    'c10-4-example-4-8': {
+      understand: bilingual(
+        "How do the base and its corresponding altitude both change from ABC to DEF?",
+        "ABC-இலிருந்து DEF-க்கு மாறும்போது அடிப்பக்கமும் அதற்குரிய உயரமும் எவ்வாறு மாறுகின்றன?"
+      ),
+      plan: bilingual(
+        "Use the ratio of corresponding sides BC and EF. Square that ratio for the two areas, then solve using the known area of ABC.",
+        "ஒத்த பக்கங்களான BC, EF ஆகியவற்றின் விகிதத்தைப் பயன்படுத்துக. இரு பரப்பளவுகளுக்காக அந்த விகிதத்தை வர்க்கம் செய்து, ABC-இன் பரப்பளவைக் கொண்டு விடையைக் காண்க."
+      ),
+      verify: bilingual(
+        "The altitude to BC in ABC is 2 × 54/3 = 36 cm. The corresponding altitude in DEF is 48 cm, so its area is 4 × 48/2 = 96 cm².",
+        "ABC-இல் BC-க்கு உரிய உயரம் 2 × 54/3 = 36 செ.மீ. DEF-இல் ஒத்த உயரம் 48 செ.மீ. எனவே அதன் பரப்பளவு 4 × 48/2 = 96 ச.செ.மீ."
+      ),
+      stages: [
+        stage([0,1], 1, "Set up the ratio of areas", "பரப்பளவுகளின் விகிதத்தை அமைத்தல்"),
+        stage([2], 1, "Calculate the unknown area", "தெரியாத பரப்பளவைக் கணக்கிடுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`\frac{\text{ABC-இன் பரப்பளவு}}{\text{DEF-இன் பரப்பளவு}}=\frac{BC^2}{EF^2}`, "ABC, DEF பரப்பளவுகளின் விகிதம் BC²/EF².")},
+        1: {mathTa: display(String.raw`\frac{54}{\text{DEF-இன் பரப்பளவு}}=\frac{3^2}{4^2}=\frac9{16}`, "54-க்கும் DEF-இன் பரப்பளவுக்கும் உள்ள விகிதம் 9/16.")},
+        2: {mathTa: display(String.raw`\text{DEF-இன் பரப்பளவு}=\frac{16\times54}{9}=96\text{ ச.செ.மீ.}`, "DEF-இன் பரப்பளவு = 16 × 54/9 = 96 ச.செ.மீ.")}
+      },
+      answerMath: {
+        en: display(String.raw`A_{\triangle DEF}=96\text{ cm }^2`, "Area of △DEF = 96 cm²."),
+        ta: display(String.raw`A_{\triangle DEF}=96\text{ ச.செ.மீ. }`, "DEF முக்கோணத்தின் பரப்பளவு 96 ச.செ.மீ.")
+      },
+      historicalMarks: 2
+    },
+    'c10-4-example-4-9': {
+      understand: bilingual(
+        "What do CL and LA represent, and why does their sum equal the pole separation?",
+        "CL, LA எதைக் குறிக்கின்றன? அவற்றின் கூடுதல் ஏன் கம்பங்களுக்கு இடையிலான தூரத்துக்குச் சமம்?"
+      ),
+      plan: bilingual(
+        "Drop OL to the ground. On each side, use a pair of right triangles with a second shared angle to express CL or LA in terms of the crossing height. Add and cancel the separation p.",
+        "O-இலிருந்து தரைக்கு OL என்ற செங்குத்தை வரைக. ஒவ்வொரு பக்கத்திலும் மற்றொரு பொதுக் கோணமுள்ள இரு செங்கோண முக்கோணங்களைப் பயன்படுத்தி CL அல்லது LA-ஐச் சந்திப்பு உயரத்தைக் கொண்டு எழுதுக. பின்னர் கூட்டி இடைத்தூரம் p-ஐ நீக்குக."
+      ),
+      verify: bilingual(
+        "Place the feet at horizontal coordinates 0 and p, with heights b and a respectively. The crossing lines have heights at/p and b(1 − t/p) at coordinate t. Equating them gives t = bp/(a + b) and crossing height ab/(a + b).",
+        "அடிகளை கிடைமட்ட ஆயத்தொலைவுகள் 0, p ஆகியவற்றில் கொள்க. அவற்றின் உயரங்கள் முறையே b, a. t என்ற இடத்தில் வெட்டும் கோடுகளின் உயரங்கள் at/p, b(1 − t/p). அவற்றைச் சமப்படுத்த t = bp/(a + b), சந்திப்பு உயரம் ab/(a + b) கிடைக்கிறது."
+      ),
+      stages: [
+        stage([0,1], 1, "Define the perpendicular height and ground segments", "செங்குத்து உயரத்தையும் தரைக் கோட்டுத்துண்டுகளையும் குறித்தல்"),
+        stage([2], 1, "Relate the first ground segment to the height", "முதல் தரைக் கோட்டுத்துண்டை உயரத்துடன் தொடர்புபடுத்துதல்"),
+        stage([3], 1, "Relate the second ground segment to the height", "இரண்டாம் தரைக் கோட்டுத்துண்டை உயரத்துடன் தொடர்புபடுத்துதல்"),
+        stage([4], 2, "Eliminate the pole separation", "கம்பங்களுக்கு இடையிலான தூரத்தை நீக்குதல்")
+      ],
+      working: {
+        2: {mathTa: display(String.raw`\frac{CA}{CL}=\frac{AB}{LO}\implies\frac{p}{x}=\frac{a}{h}\implies x=\frac{ph}{a}\quad(1)`, "p/x = a/h எனில் x = ph/a.")},
+        3: {mathTa: display(String.raw`\frac{AL}{AC}=\frac{OL}{DC}\implies\frac{y}{p}=\frac{h}{b}\implies y=\frac{ph}{b}\quad(2)`, "y/p = h/b எனில் y = ph/b.")},
+        4: {mathTa: display(String.raw`\begin{aligned}x+y&=\frac{ph}{a}+\frac{ph}{b}\\p&=ph\left(\frac1a+\frac1b\right)\\h&=\frac{ab}{a+b}\text{ மீ.}\end{aligned}`, "x + y = p. எனவே h = ab/(a + b) மீ.")}
+      },
+      answerMath: {
+        en: display(String.raw`h=\frac{ab}{a+b}\text{ m }`, "The crossing height is ab/(a + b) metres."),
+        ta: display(String.raw`h=\frac{ab}{a+b}\text{ மீ. }`, "சந்திப்பு உயரம் ab/(a + b) மீட்டர்.")
+      },
+      historicalMarks: 5
+    },
+    'c10-4-example-4-10': {
+      understand: bilingual(
+        "Why are five equal compass steps needed, and why does the parallel start at the third step?",
+        "கவராயால் ஏன் ஐந்து சம இடைவெளிகள் தேவை? இணைகோடு ஏன் மூன்றாவது குறியிலிருந்து தொடங்குகிறது?"
+      ),
+      plan: bilingual(
+        "Draw an acute ray from Q on the other side of QR from P. Mark five equal steps, connect Q₅ to R, and copy its angle at Q₃ to locate R′. Then copy the angle of RP at R′ to locate P′ on QP.",
+        "QR-இன் P இல்லாத மறுபுறத்தில் Q-இலிருந்து குறுங்கோணம் அமைக்கும் கதிரை வரைக. ஐந்து சம இடைவெளிகளைக் குறித்து, Q₅-ஐ R உடன் இணைக்கவும். அதன் கோணத்தை Q₃-இல் நகலெடுத்து R′-ஐக் காண்க. RP அமைக்கும் கோணத்தை R′-இல் நகலெடுத்து QP மீது P′-ஐக் காண்க."
+      ),
+      verify: bilingual(
+        "The first parallel gives QR′/QR = QQ₃/QQ₅ = 3/5. The second parallel makes the smaller triangle a dilation about Q, so QP′/QP and P′R′/PR have the same ratio.",
+        "முதல் இணைகோட்டால் QR′/QR = QQ₃/QQ₅ = 3/5. இரண்டாம் இணைகோட்டால் சிறிய முக்கோணம் Q-ஐ மையமாகக் கொண்ட அளவு மாற்றமாக அமைகிறது. எனவே QP′/QP, P′R′/PR ஆகியவையும் அதே விகிதத்தில் அமையும்."
+      ),
+      stages: [
+        stage([0,1], 2, "Draw the base triangle and mark five equal steps", "அடிப்படை முக்கோணத்தை வரைந்து ஐந்து சம இடைவெளிகளைக் குறித்தல்"),
+        stage([2], 3, "Draw the two parallels and complete the triangle", "இரு இணைகோடுகளை வரைந்து முக்கோணத்தை நிறைவு செய்தல்"),
+        stage([3], 3, "Prove the required scale factor", "தேவையான அளவுக் காரணியை நிறுவுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`\frac35<1,\qquad\triangle P'QR'\sim\triangle PQR`, "அளவுக் காரணி 3/5 என்பது 1-ஐ விடச் சிறியது. P′QR′, PQR வடிவொத்தவை.")},
+        2: {mathTa: display(String.raw`\begin{aligned}Q_3R'&\parallel Q_5R,\quad R'P'\parallel RP\\\frac{QR'}{QR}&=\frac{QP'}{QP}=\frac{P'R'}{PR}=\frac35\end{aligned}`, "Q₃R′ ∥ Q₅R, R′P′ ∥ RP. மூன்று ஒத்த பக்கங்களின் விகிதமும் 3/5.")}
+      },
+      answerMath: {
+        en: display(String.raw`\triangle P'QR'\sim\triangle PQR,\quad\frac{QR'}{QR}=\frac35`, "△P′QR′ is similar to △PQR with scale factor 3/5."),
+        ta: display(String.raw`\triangle P'QR'\sim\triangle PQR,\quad\frac{QR'}{QR}=\frac35`, "△P′QR′, △PQR-க்கு வடிவொத்தது. அளவுக் காரணி 3/5.")
+      },
+      historicalMarks: 8
+    },
     'c10-4-example-4-11': {
       historicalMarks: 8,
       understand: bilingual(
@@ -638,5 +899,165 @@
       en: "The centre distance is twice the radius, so the tangent length is √3 times 3.6 cm, about 6.24 cm. The two tangency points reflect across OP.",
       ta: "மையத் தொலைவு ஆரத்தின் இருமடங்கு. எனவே தொடுகோட்டு நீளம் 3.6 செ.மீ-இன் √3 மடங்கு, சுமார் 6.24 செ.மீ. இரு தொடுபுள்ளிகளும் OP-ஐப் பொறுத்து எதிரொளிப்புகள்."
     })
+  });
+  Object.assign(window.TriggleG10SocratesChapter4, {
+  'c10-4-ex4-5-q1': {
+    understand: { en: "The two printed ratios compare two sides incident at B and the matching sides incident at D.", ta: "கொடுத்த இரு விகிதங்கள் B-இல் சந்திக்கும் இரு பக்கங்களையும் D-இல் சந்திக்கும் பொருந்தும் பக்கங்களையும் ஒப்பிடுகின்றன." },
+    plan: { en: "Use side–angle–side similarity. The angle must be included between the compared sides in each triangle.", ta: "பக்கம்–கோணம்–பக்கம் வடிவொற்றுமையைப் பயன்படுத்துக. ஒவ்வொரு முக்கோணத்திலும் ஒப்பிடும் பக்கங்களுக்கு இடைப்பட்ட கோணம் தேவை." },
+    verify: { en: "AB and BC meet at B. DE and FD meet at D. Matching these included angles selects option C.", ta: "AB, BC ஆகியவை B-இல் சந்திக்கின்றன. DE, FD ஆகியவை D-இல் சந்திக்கின்றன. இந்த இடைக்கோணங்களைப் பொருத்துவது தேர்வு C." },
+    historicalMarks: 1,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Identify both included angles.", "ta": "இரு இடைக்கோணங்களையும் அடையாளம் காண்க."}}]
+  },
+  'c10-4-ex4-5-q2': {
+    understand: { en: "The ordered similarity matches N in the first triangle to R in the second.", ta: "கொடுத்த வடிவொற்றுமை வரிசையில் முதல் முக்கோணத்தின் N, இரண்டாம் முக்கோணத்தின் R-உடன் பொருந்துகிறது." },
+    plan: { en: "Find the remaining angle in LMN, then transfer it to the matching vertex.", ta: "LMN-இன் மீதிக் கோணத்தைக் கண்டு பொருந்தும் உச்சிக்கு மாற்றுக." },
+    verify: { en: "60°, 50° and 70° sum to 180°. As the third angles match, R has 70°.", ta: "60°, 50°, 70° கூடுதல் 180°. மூன்றாம் கோணங்கள் பொருந்துவதால் R = 70°." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Find N and match it with R.", "ta": "N-ஐக் கண்டு R-உடன் பொருத்துக."}}]
+  },
+  'c10-4-ex4-5-q3': {
+    understand: { en: "C is the right angle, so the equal legs meet there. AB is opposite the right angle.", ta: "C செங்கோணம் என்பதால் சமப் பக்கங்கள் அங்கே சந்திக்கின்றன. AB செங்கோணத்திற்கு எதிரே உள்ளது." },
+    plan: { en: "Apply Pythagoras to the two 5 cm legs.", ta: "இரு 5 செ.மீ பக்கங்களுக்குப் பிதாகரஸ் தேற்றத்தைப் பயன்படுத்துக." },
+    verify: { en: "Squaring 5√2 gives 50, the sum of the two leg squares.", ta: "5√2-ஐ வர்க்கப்படுத்தினால் 50. அதுவே இரு பக்க வர்க்கங்களின் கூடுதல்." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Find the hypotenuse of the isosceles right triangle.", "ta": "இருசமபக்கச் செங்கோண முக்கோணத்தின் கர்ணத்தைக் காண்க."}}]
+  },
+  'c10-4-ex4-5-q4': {
+    understand: { en: "The parallel ST creates a smaller triangle sharing vertex P with the full triangle. The given lengths 2 and 3 are pieces of the full side PQ.", ta: "ST இணைக்கோடு முழு முக்கோணத்தின் P உச்சியைப் பகிரும் சிறிய முக்கோணத்தை உருவாக்குகிறது. 2, 3 ஆகியவை PQ முழுப் பக்கத்தின் பகுதிகள்." },
+    plan: { en: "Add the two pieces to find PQ. Square the whole-to-small length ratio for the area ratio.", ta: "PQ-ஐக் காண இரு பகுதிகளையும் கூட்டுக. பரப்பு விகிதத்திற்கு முழுப் பக்கம், சிறிய பக்கம் ஆகியவற்றின் விகிதத்தை வர்க்கப்படுத்துக." },
+    verify: { en: "The lengths scale by 5/2 in two directions, so areas scale by 25/4.", ta: "இரு திசைகளிலும் நீளங்கள் 5/2 மடங்காகின்றன. எனவே பரப்பு விகிதம் 25/4." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Find the full side and square the corresponding scale.", "ta": "முழுப் பக்கத்தைக் கண்டு பொருந்தும் விகிதத்தை வர்க்கப்படுத்துக."}}]
+  },
+  'c10-4-ex4-5-q5': {
+    understand: { en: "Corresponding lengths in similar triangles share one scale. This applies to each side and to the perimeter.", ta: "வடிவொத்த முக்கோணங்களின் பொருந்தும் நீளங்கள் ஒரே விகிதத்தைக் கொண்டுள்ளன. இது ஒவ்வொரு பக்கத்திற்கும் சுற்றளவுக்கும் பொருந்தும்." },
+    plan: { en: "Reduce the perimeter ratio, then apply the resulting factor to PQ.", ta: "சுற்றளவு விகிதத்தைச் சுருக்கிப் பெறும் காரணியை PQ-க்குப் பயன்படுத்துக." },
+    verify: { en: "The ratio 15:10 reduces to 3:2, as does 36:24.", ta: "15:10 என்ற விகிதமும் 36:24 என்ற சுற்றளவு விகிதமும் 3:2 ஆகச் சுருங்குகின்றன." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Use the perimeter ratio to find the corresponding side.", "ta": "சுற்றளவு விகிதத்தால் பொருந்தும் பக்கத்தைக் காண்க."}}]
+  },
+  'c10-4-ex4-5-q6': {
+    understand: { en: "DE is parallel to BC. The two triangles share angle A, and AD and AE are corresponding portions of AB and AC.", ta: "DE, BC-க்கு இணை. இரு முக்கோணங்களுக்கும் A கோணம் பொது. AD, AE ஆகியவை AB, AC பக்கங்களில் பொருந்தும் பகுதிகள்." },
+    plan: { en: "Use similarity to multiply AC by the fraction AD/AB.", ta: "வடிவொற்றுமைப்படி AC-ஐ AD/AB பின்னத்தால் பெருக்குக." },
+    verify: { en: "Both AD/AB and 1.4/2.4 reduce to 7/12.", ta: "AD/AB மற்றும் 1.4/2.4 இரண்டும் 7/12 ஆகச் சுருங்குகின்றன." },
+    historicalMarks: 1,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Compare the corresponding ratios to find AE.", "ta": "AE-ஐக் காணப் பொருந்தும் விகிதங்களை ஒப்பிடுக."}}]
+  },
+  'c10-4-ex4-5-q7': {
+    understand: { en: "The internal bisector at A cuts BC into lengths 6 and 3. Those parts correspond to sides AB and AC respectively.", ta: "A-இன் உள்கோண இருசமவெட்டி BC-ஐ 6, 3 எனப் பிரிக்கிறது. அவை முறையே AB, AC பக்கங்களுடன் பொருந்துகின்றன." },
+    plan: { en: "Apply the angle-bisector theorem to determine the ratio AB:AC, then solve for AC.", ta: "கோண இருசமவெட்டித் தேற்றத்தால் AB:AC விகிதத்தைக் கண்டு AC-ஐத் தீர்க்கவும்." },
+    verify: { en: "The answer 4 cm makes 8:4 equal to 6:3, both two to one.", ta: "4 செ.மீ என்ற விடையால் 8:4 மற்றும் 6:3 சமம். இரண்டும் 2:1." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Relate the adjacent sides to the two base segments.", "ta": "அடுத்துள்ள பக்கங்களை இரு அடி நீளங்களுடன் தொடர்புபடுத்துக."}}]
+  },
+  'c10-4-ex4-5-q8': {
+    understand: { en: "The altitude AD to the hypotenuse splits the right triangle into two smaller similar right triangles.", ta: "கர்ணத்தின் மேல் AD என்ற உயரம் செங்கோண முக்கோணத்தை இரண்டு சிறிய வடிவொத்த செங்கோண முக்கோணங்களாகப் பிரிக்கிறது." },
+    plan: { en: "Use similarity to express AD as the geometric mean of BD and DC. Then multiply the proportion through.", ta: "வடிவொற்றுமையால் AD-ஐ BD, DC ஆகியவற்றின் பெருக்குச் சராசரியாக எழுதுக. பிறகு விகிதத்தில் குறுக்காகப் பெருக்குக." },
+    verify: { en: "The repeated middle length in BD:AD = AD:DC squares upon cross-multiplication, giving the product in option C.", ta: "BD:AD = AD:DC-இல் மீண்டும் வரும் நடு நீளம் குறுக்குப் பெருக்கலில் வர்க்கமாகிறது. அது C தேர்விலுள்ள பெருக்கலைத் தருகிறது." },
+    historicalMarks: 1,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Use the similarity relation across the altitude.", "ta": "உயரத்தின் இருபக்கங்களிலும் வடிவொற்றுமைத் தொடர்பைப் பயன்படுத்துக."}}]
+  },
+  'c10-4-ex4-5-q9': {
+    understand: { en: "The two tops differ vertically by the difference of the pole heights, while their horizontal gap is 12 m.", ta: "இரு உச்சிகளின் செங்குத்து வேறுபாடு கம்ப உயரங்களின் வேறுபாடு. கிடைத்தள இடைவெளி 12 மீ." },
+    plan: { en: "Subtract the heights and use the result together with the horizontal gap in Pythagoras.", ta: "உயரங்களைக் கழித்து, அந்த முடிவையும் கிடைத்தள இடைவெளியையும் பிதாகரஸ் தேற்றத்தில் பயன்படுத்துக." },
+    verify: { en: "The top-to-top distance completes a 5–12–13 triangle. The square of 13 is 169, matching 25 + 144.", ta: "இரு உச்சித் தொலைவு 5–12–13 முக்கோணத்தை நிறைவு செய்கிறது. 13-இன் வர்க்கம் 169 என்பது 25 + 144 உடன் பொருந்துகிறது." },
+    historicalMarks: 1,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Find the perpendicular legs between the two tops.", "ta": "இரு உச்சிகளுக்கிடையேயான செங்குத்துப் பக்கங்களைக் காண்க."}}]
+  },
+  'c10-4-ex4-5-q10': {
+    understand: { en: "The right angle at A allows PQ to be computed. The requested angle uses PQ, QR and PR in a second triangle.", ta: "A-இன் செங்கோணத்தால் PQ-ஐக் கணக்கிடலாம். கேட்ட கோணம் PQ, QR, PR ஆகியவற்றைக் கொண்ட இரண்டாம் முக்கோணத்தில் உள்ளது." },
+    plan: { en: "Calculate PQ from the 6 and 8 cm legs. Test the three resulting sides with the converse of Pythagoras.", ta: "6, 8 செ.மீ பக்கங்களால் PQ-ஐக் காண்க. கிடைக்கும் மூன்று பக்கங்களையும் பிதாகரஸ் தேற்ற மறுதலையால் சோதிக்கவும்." },
+    verify: { en: "The sides 10, 24, 26 are twice those of a 5–12–13 triangle. The right angle is opposite PR, at Q.", ta: "10, 24, 26 பக்கங்கள் 5–12–13 முக்கோணப் பக்கங்களின் இருமடங்கு. செங்கோணம் PR-க்கு எதிரே Q-இல் உள்ளது." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Find PQ and identify the angle opposite the longest side.", "ta": "PQ-ஐக் கண்டு நீண்ட பக்கத்திற்கு எதிரான கோணத்தை அடையாளம் காண்க."}}]
+  },
+  'c10-4-ex4-5-q11': {
+    understand: { en: "A tangent meets the circle once. The radius relevant to this angle joins the centre to that common point.", ta: "தொடுகோடு வட்டத்தை ஒருமுறை சந்திக்கிறது. இந்தக் கோணத்திற்குரிய ஆரம் மையத்தையும் அந்தப் பொதுப் புள்ளியையும் இணைக்கிறது." },
+    plan: { en: "Apply the tangent-radius theorem at the common point.", ta: "பொதுப் புள்ளியில் தொடுகோடு–ஆரம் தேற்றத்தைப் பயன்படுத்துக." },
+    verify: { en: "The perpendicular foot of the centre on the tangent lies exactly one radius away, which is its point of contact.", ta: "தொடுகோட்டின் மீது மையத்தின் செங்குத்தடி ஓர் ஆரத் தொலைவில் உள்ளது. அதுவே தொடுபுள்ளி." },
+    historicalMarks: 1,
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Identify where the perpendicular radius meets the tangent.", "ta": "செங்குத்து ஆரம் தொடுகோட்டை எங்கே சந்திக்கிறது என்பதைக் கண்டறிக."}}]
+  },
+  'c10-4-ex4-5-q12': {
+    understand: { en: "The point lies strictly outside the circle. Drawing a diameter circle through it and the centre gives the possible contacts.", ta: "புள்ளி வட்டத்திற்கு வெளியே உள்ளது. அதன் வழியும் மையத்தின் வழியும் செல்லும் விட்ட வட்டம் சாத்தியமான தொடுபுள்ளிகளைத் தருகிறது." },
+    plan: { en: "Use the right-angle condition at tangency to identify exactly the two intersections of the original and auxiliary circles.", ta: "தொடுபுள்ளியில் செங்கோண நிபந்தனையைப் பயன்படுத்தி அசல் வட்டம் மற்றும் துணை வட்டத்தின் சரியான இரு வெட்டுப்புள்ளிகளைக் காண்க." },
+    verify: { en: "The two contacts are mirror images across the line joining the external point to the centre.", ta: "இரு தொடுபுள்ளிகளும் வெளிப்புள்ளி, மையத்தை இணைக்கும் கோட்டைப் பொறுத்து எதிரொளிப்புகளாகும்." },
+    historicalMarks: 1,
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Count both right-angle contact points.", "ta": "இரு செங்கோணத் தொடுபுள்ளிகளையும் எண்ணுக."}}]
+  },
+  'c10-4-ex4-5-q13': {
+    understand: { en: "Two radii and the two tangents make a quadrilateral with right angles at A and B.", ta: "இரு ஆரங்களும் இரு தொடுகோடுகளும் A, B-இல் செங்கோணமுள்ள நாற்கரத்தை அமைக்கின்றன." },
+    plan: { en: "Subtract the two right angles and the given 70° exterior-point angle from the quadrilateral angle sum.", ta: "நாற்கரக் கோணக் கூடுதலிலிருந்து இரு செங்கோணங்களையும் கொடுத்த 70° வெளிப்புள்ளிக் கோணத்தையும் கழிக்கவும்." },
+    verify: { en: "The central angle and the angle between tangents sum to 180°. Thus 110° pairs with 70°.", ta: "மையக்கோணமும் தொடுகோடுகளுக்கிடையிலான கோணமும் கூடி 180°. எனவே 110°, 70° ஒருசோடி." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Use the two right angles at the contacts.", "ta": "தொடுபுள்ளிகளில் உள்ள இரு செங்கோணங்களைப் பயன்படுத்துக."}}]
+  },
+  'c10-4-ex4-5-q14': {
+    understand: { en: "From C, the lengths CP and CQ are equal. From B, the tangent lengths BQ and BR are equal.", ta: "C-இலிருந்து CP, CQ சம நீளங்கள். B-இலிருந்து BQ, BR சமத் தொடுகோட்டு நீளங்கள்." },
+    plan: { en: "Read the segment order C, B, Q and subtract BC from CQ. Transfer the remaining length at B to BR.", ta: "C, B, Q என்ற வரிசையைப் படித்து CQ-லிருந்து BC-ஐக் கழிக்கவும். B-இல் மீதமுள்ள நீளத்தை BR-க்கு மாற்றுக." },
+    verify: { en: "If BR is 4 cm, BQ is 4 cm and C to Q measures 7 + 4 = 11 cm, matching CP.", ta: "BR = 4 செ.மீ எனில் BQ = 4 செ.மீ. C முதல் Q வரை 7 + 4 = 11 செ.மீ. அது CP-யுடன் பொருந்துகிறது." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Match the equal tangent lengths from C and B.", "ta": "C மற்றும் B-இலிருந்து சமத் தொடுகோட்டு நீளங்களைப் பொருத்துக."}}]
+  },
+  'c10-4-ex4-5-q15': {
+    understand: { en: "The figure marks 60° between the tangent ray PR and chord PQ. OP is perpendicular to PR and OP equals OQ.", ta: "படம் PR தொடுகதிருக்கும் PQ நாணுக்கும் இடையில் 60°-ஐக் குறிக்கிறது. OP, PR-க்குச் செங்குத்து; OP, OQ சமம்." },
+    plan: { en: "Subtract the marked angle from the right angle at P. Use the equal base angles to compute the angle at O.", ta: "P-இன் செங்கோணத்திலிருந்து குறித்த கோணத்தைக் கழிக்கவும். சம அடிக்கோணங்களால் O-இன் கோணத்தைக் கணக்கிடுக." },
+    verify: { en: "The triangle angles 30°, 30° and 120° sum to 180°, and the 30° angle at P complements 60°.", ta: "30°, 30°, 120° என்ற முக்கோணக் கோணங்கள் கூடி 180°. P-இலுள்ள 30°, 60° கோணத்தின் நிரப்புக் கோணம்." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Find the base angle of triangle POQ and double it in the angle sum.", "ta": "POQ முக்கோணத்தின் அடிக்கோணத்தைக் கண்டு கோணக் கூடுதலில் இரட்டிப்பாக்குக."}}]
+  }
+  });
+  Object.assign(window.TriggleG10SocratesChapter4, {
+  'c10-4-unit-q1-i': {
+    understand: { en: "CE is perpendicular to AB and BD is perpendicular to AC. The two triangles have the same angle at A.", ta: "CE, AB-க்குச் செங்குத்து; BD, AC-க்குச் செங்குத்து. இரு முக்கோணங்களிலும் A கோணம் ஒன்றே." },
+    plan: { en: "Match the right angles first, then the common A angle. Apply angle–angle similarity in the correct vertex order.", ta: "முதலில் செங்கோணங்களைப் பொருத்துக. பின்னர் பொது A கோணத்தைப் பொருத்துக. சரியான உச்சி வரிசையில் கோணம்–கோணம் வடிவொற்றுமையைப் பயன்படுத்துக." },
+    verify: { en: "The correspondence is A with A, E with D and C with B. The unmatched angles are equal because both triangle angle sums are 180°.", ta: "உச்சிப் பொருத்தம் A-க்கு A, E-க்கு D, C-க்கு B. இரு முக்கோணக் கோணக் கூடுதலும் 180° என்பதால் மீதிக் கோணங்கள் சமம்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Identify the right angle in each triangle.", "ta": "ஒவ்வொரு முக்கோணத்திலும் செங்கோணத்தை அடையாளம் காண்க."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-4-unit-q1-ii': {
+    understand: { en: "Both ratios compare a side of AEC with the matching side of ADB. CA and AB are their hypotenuses.", ta: "இரு விகிதங்களும் AEC-இன் ஒரு பக்கத்தை ADB-இன் பொருந்தும் பக்கத்துடன் ஒப்பிடுகின்றன. CA, AB அவற்றின் கர்ணங்கள்." },
+    plan: { en: "Recover the similarity from the right angles and shared A angle. Match their hypotenuses and the perpendicular legs CE and DB.", ta: "செங்கோணங்களாலும் பொது A கோணத்தாலும் வடிவொற்றுமையைப் பெறுக. கர்ணங்களையும் CE, DB செங்குத்துப் பக்கங்களையும் பொருத்துக." },
+    verify: { en: "Dividing CE by CA and DB by AB gives sine of the same A angle. Rearranging this equality independently gives the printed ratio.", ta: "CE-ஐ CA-ஆலும் DB-ஐ AB-ஆலும் வகுத்தால் ஒரே A கோணத்தின் சைன் கிடைக்கும். இந்தச் சமன்பாட்டை மாற்றினால் கொடுத்த விகிதம் கிடைக்கிறது." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Establish the matching angles of AEC and ADB.", "ta": "AEC, ADB முக்கோணங்களின் பொருந்தும் கோணங்களை நிறுவுக."}}, {"indexes": [2], "marks": 1}, {"indexes": [3], "marks": 2}]
+  },
+  'c10-4-unit-q2': {
+    understand: { en: "D is the crossing of BE and AF. The given lengths 6 cm and 4 cm lie on parallel sides AB and EF.", ta: "D என்பது BE, AF வெட்டுப்புள்ளி. 6 செ.மீ, 4 செ.மீ நீளங்கள் AB, EF இணைப் பக்கங்களில் உள்ளன." },
+    plan: { en: "Use the two triangles meeting at D to relate BD:DE to AB:EF. Then use CD parallel to AB to recover the height at D.", ta: "D-இல் சந்திக்கும் இரு முக்கோணங்களால் BD:DE-ஐ AB:EF உடன் தொடர்புபடுத்துக. பின்னர் CD, AB-க்கு இணை என்பதால் D-இலுள்ள உயரத்தைக் காண்க." },
+    verify: { en: "If the bottom horizontal span is one unit, the two crossing diagonals have height functions 6(1 − t) and 4t. They intersect at t = 3/5 and height 12/5, consistent with x.", ta: "கீழ் கிடைத்தள நீளம் ஓர் அலகெனில் இரு மூலைவிட்ட உயரங்கள் 6(1 − t), 4t. அவை t = 3/5, உயரம் 12/5-இல் சந்திக்கின்றன. இது x-உடன் பொருந்துகிறது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Use the crossing triangles to find DE.", "ta": "வெட்டும் முக்கோணங்களால் DE-ஐக் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-4-unit-q3': {
+    understand: { en: "O is inside ABC. Each printed bisector cuts a side of one of the three smaller triangles with vertex O.", ta: "O என்பது ABC-க்குள் உள்ளது. கொடுத்த ஒவ்வோர் இருசமவெட்டியும் O உச்சி கொண்ட ஒரு சிறிய முக்கோணத்தின் பக்கத்தை வெட்டுகிறது." },
+    plan: { en: "Apply the angle-bisector theorem to each of those triangles. Multiply the side ratios and cancel the three distances from O.", ta: "ஒவ்வொரு சிறிய முக்கோணத்திற்கும் கோண இருசமவெட்டித் தேற்றத்தைப் பயன்படுத்துக. பக்க விகிதங்களைப் பெருக்கி O-இலிருந்து உள்ள மூன்று தொலைவுகளை நீக்குக." },
+    verify: { en: "Each of OA, OB and OC appears once above and once below in the product. The product is exactly one, so cross-multiplication gives the required equality.", ta: "OA, OB, OC ஒவ்வொன்றும் பெருக்கலில் தொகுதியில் ஒருமுறையும் பகுதியில் ஒருமுறையும் வருகின்றன. பெருக்கல் சரியாக ஒன்று. குறுக்குப் பெருக்கினால் கேட்ட சமம் கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Write the three internal angle-bisector ratios.", "ta": "மூன்று உள்கோண இருசமவெட்டி விகிதங்களை எழுதுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-4-unit-q4': {
+    understand: { en: "Equal lengths from A create a smaller isosceles triangle ADE above the base of ABC. The four points form the outside quadrilateral BCED.", ta: "A-லிருந்து சம நீளங்கள் ABC-இன் அடிக்கு மேலாக ADE என்ற சிறிய இருசமபக்க முக்கோணத்தை அமைக்கின்றன. நான்கு புள்ளிகள் BCED என்ற வெளி நாற்கரத்தை உருவாக்குகின்றன." },
+    plan: { en: "Prove DE parallel to BC using the side ratios. Use the supplementary opposite angles of the resulting isosceles trapezium to show that it is cyclic.", ta: "பக்க விகிதங்களால் DE, BC-க்கு இணை என நிறுவுக. கிடைக்கும் இருசமபக்கச் சரிவகத்தின் எதிர்க்கோணங்கள் மிகைநிரப்புக் கோணங்கள் என்பதைப் பயன்படுத்தி வட்ட நாற்கரம் எனக் காட்டுக." },
+    verify: { en: "An isosceles trapezium has equal angles at each base. The two angles along one nonparallel side add to 180°, so the opposite angles also add to 180°.", ta: "இருசமபக்கச் சரிவகத்தில் ஒவ்வோர் அடியிலும் இரு அடுத்த கோணங்கள் சமம். இணையற்ற ஒரு பக்கத்தின் இரு கோணங்கள் கூடி 180°. அதனால் எதிர்க்கோணங்களின் கூடுதலும் 180°." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Use the two pairs of equal lengths to show parallel bases.", "ta": "இரு சம நீளச் சோடிகளால் இணை அடிகளை நிறுவுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-4-unit-q5': {
+    understand: { en: "The trains travel in perpendicular directions for the same two hours. Their distances from the station form the legs of a right triangle.", ta: "இரு தொடர்வண்டிகளும் ஒரே இரண்டு மணி நேரம் செங்குத்துத் திசைகளில் செல்கின்றன. நிலையத்திலிருந்து அவற்றின் தொலைவுகள் செங்கோண முக்கோணத்தின் பக்கங்கள்." },
+    plan: { en: "Multiply each speed by two hours. Apply Pythagoras and factor out the common distance scale.", ta: "ஒவ்வொரு வேகத்தையும் இரு மணி நேரத்தால் பெருக்குக. பிதாகரஸ் தேற்றத்தைப் பயன்படுத்தி பொது நீளக் காரணியை எடுக்கவும்." },
+    verify: { en: "The legs are 20 times 2 and 20 times 3, giving a hypotenuse 20 times √(4 + 9) kilometres.", ta: "பக்கங்கள் 20 × 2, 20 × 3. கர்ணம் 20 × √(4 + 9) கி.மீ." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Calculate each train's distance from the station.", "ta": "ஒவ்வொரு தொடர்வண்டிக்கும் நிலையத்திலிருந்து தொலைவைக் கணக்கிடுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-4-unit-q6-iii': {
+    understand: { en: "The sum of the two squared side lengths is independent of whether E is to the left or right of the midpoint D.", ta: "இரு பக்க வர்க்கங்களின் கூடுதல் நடுப்புள்ளி D-க்கு E இடதுபுறமா வலதுபுறமா என்பதில் சார்ந்திருக்காது." },
+    plan: { en: "Use a signed coordinate for E on the line BC. Write both squared leg expressions and add them so the mixed terms cancel.", ta: "BC கோட்டில் E-க்கு குறியுடைய ஆயத்தொலைவைக் கொள்க. இரு பக்க வர்க்கக் கோவைகளையும் எழுதி, கலப்பு உறுப்புகள் நீங்கும்படி கூட்டுக." },
+    verify: { en: "Reflecting the position of E across D swaps the two squared side expressions and leaves their sum unchanged. At E = D the same sum follows from two congruent right triangles.", ta: "E-ஐ D-ஐப் பொறுத்து எதிரொளித்தால் இரு பக்க வர்க்கக் கோவைகள் இடம் மாறும்; கூடுதல் மாறாது. E = D எனில் இரு சர்வசமச் செங்கோண முக்கோணங்களிலிருந்தும் அதே கூடுதல் கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Express the three squared lengths using one signed coordinate.", "ta": "ஒரே குறியுடைய ஆயத்தொலைவால் மூன்று வர்க்க நீளங்களையும் எழுதுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-4-unit-q7': {
+    understand: { en: "A horizontal mirror gives equal incidence and reflection angles. The observer's eye is 2 m above ground and the mirror lies between observer and tree.", ta: "கிடைமட்டக் கண்ணாடி சம வீழ்ச்சி, எதிரொளிப்புக் கோணங்களைத் தருகிறது. பார்வையாளரின் கண் தரையிலிருந்து 2 மீ மேலே. கண்ணாடி பார்வையாளருக்கும் மரத்திற்கும் இடையில் உள்ளது." },
+    plan: { en: "Use the two right triangles sharing the reflected angle. Compare 20 m with 4 m and multiply the eye height by the ratio.", ta: "எதிரொளிப்புக் கோணத்துடன் உருவாகும் இரு செங்கோண முக்கோணங்களைப் பயன்படுத்துக. 20 மீ-ஐ 4 மீ-உடன் ஒப்பிட்டு கண் உயரத்தை விகிதத்தால் பெருக்குக." },
+    verify: { en: "The rise/run ratio for a 10 m tree at 20 m is one half. The observer's 2 m eye height at 4 m gives the same ratio.", ta: "20 மீ தொலைவில் 10 மீ மரத்திற்கான உயரம், தரைத் தொலைவு விகிதம் அரை. 4 மீ தொலைவில் 2 மீ கண் உயரமும் அதே விகிதத்தைத் தருகிறது." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Use the reflected sight line to match the right triangles.", "ta": "எதிரொளித்த பார்வைக்கோட்டால் செங்கோண முக்கோணங்களைப் பொருத்துக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-4-unit-q8': {
+    understand: { en: "In the textbook shadow model, the top of the pillar, the top of the emu and the shadow tip are collinear. The full base is d + s.", ta: "பாடநூலின் நிழல் மாதிரியில் தூண் உச்சி, ஈமு உச்சி, நிழல் முனை ஒரே கோட்டில் உள்ளன. முழு அடிப்பக்கம் d + s ஆகும்." },
+    plan: { en: "Match the right triangles with the shared angle at the shadow tip. Solve their height-to-base proportion for s.", ta: "நிழல் முனையில் பொதுக்கோணம் உள்ள செங்கோண முக்கோணங்களைப் பொருத்துக. உயரம், அடி விகிதத்திலிருந்து s-ஐத் தீர்க்கவும்." },
+    verify: { en: "If the emu is 11 ft from the pillar, the formula gives a 4 ft shadow. Then 8/4 and 30/(11+4) are both two.", ta: "ஈமு தூணிலிருந்து 11 அடி தொலைவில் எனில் சூத்திரம் 4 அடி நிழலைத் தரும். அப்போது 8/4, 30/(11+4) ஆகிய இரண்டும் இரண்டு." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Mark the two shadow bases and the two heights.", "ta": "நிழல் முக்கோணங்களின் இரு அடிகளையும் இரு உயரங்களையும் குறிக்கவும்."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-4-unit-q9': {
+    understand: { en: "P, A and C lie on one line, and P, B and D on another. Use directed angles modulo 180° to include either order along each line.", ta: "P, A, C ஒரு கோட்டிலும் P, B, D மற்றொரு கோட்டிலும் உள்ளன. கோட்டின் இரு வரிசைகளுக்கும் 180° அடிப்படையில் திசைக் கோணங்களைப் பயன்படுத்துக." },
+    plan: { en: "Use the common chord on the second circle to match the angles at C and B. Use the tangent–chord theorem on the first circle to match the same angle to the tangent at P.", ta: "இரண்டாம் வட்டத்தின் பொது நாணால் C, B கோணங்களைப் பொருத்துக. முதல் வட்டத்தின் தொடுகோடு–நாண் தேற்றத்தால் அதே கோணத்தை P-இன் தொடுகோட்டுடன் பொருத்துக." },
+    verify: { en: "For example, in a unit circle with P = (0,1), A = (1,0), B = (−1,0), take the second circle centred at P through A and B. Then C and D both have height 2, and the tangent at P is horizontal.", ta: "எடுத்துக்காட்டாக ஓரலகு வட்டத்தில் P = (0,1), A = (1,0), B = (−1,0) என்க. இரண்டாம் வட்டத்தின் மையம் P, அது A, B வழியாகச் செல்லட்டும். அப்போது C, D உயரங்கள் 2; P-இன் தொடுகோடு கிடைக்கோடு." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Use the second circle to connect the angles at C and B.", "ta": "C, B கோணங்களைத் தொடர்புபடுத்த இரண்டாம் வட்டத்தைப் பயன்படுத்துக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  }
   });
 })();
