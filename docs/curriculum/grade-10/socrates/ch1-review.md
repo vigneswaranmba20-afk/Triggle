@@ -83,3 +83,14 @@ All ten existing routes covered. Checked English printed pp. 31–32 / PDF pp. 3
 - Q9–10: Confirmed each given integer pair, the constant slope, and expansion of the weighted input for the superposition identity.
 
 This brings the chapter overlay to 69 records, including 64 exercise routes and five examples.
+
+## Unit Exercise 1
+
+All ten grouped Unit Exercise routes covered. Visually inspected English printed pp. 33–34 / PDF pp. 39–40 and Tamil printed pp. 34–35 / PDF pp. 40–41. The correct Tamil question pages are 40–41. The TRACE manifest lists 41–42, where p. 42 contains an ICT activity. Checked the complete ordered-pair data, all radical nesting, conditions and subpart order. The existing canonical formatting and combined subpart presentation differ from the printed source. Literal fidelity remains pending.
+
+- Q1–2: Recomputed both independent factorizations, substituted every combination of the allowable coordinate values and compared the Cartesian square minus the two given pairs.
+- Q3–5: Recomputed the piecewise evaluations at and away from the boundary, enumerated the highest prime divisor for each of 9–17 and checked the bounds on all three radicands. The domain includes both endpoints because all three roots stay real there.
+- Q6–7: Checked the two equal compositions and the proper subset inclusion by Cartesian enumeration.
+- Q8–10: Checked the two independent exclusions for the repeated fractional function, the composed fraction under both orders asked, and the four formula domains. In Q8, 0 becomes −1 after the first application. The second application is therefore undefined, as required.
+
+The cumulative overlay covers 79 learning records. This includes all 74 existing Chapter 1 exercise routes and five of 24 worked examples. The chapter's remaining 19 records are worked examples. Mode, language, and figure regression for the expanded cohort remains pending.

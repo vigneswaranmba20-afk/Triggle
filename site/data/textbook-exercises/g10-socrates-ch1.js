@@ -656,6 +656,166 @@
       stages: [stage([0, 1]), stage([2])]
     },
 
+    'c10-1-1-unit-q1': {
+      understand: bilingual(
+        'Equal ordered pairs have equal corresponding coordinates. The first coordinate contains only x and the second contains only y, so the two equations can be solved independently.',
+        'சமமான வரிசைச் சோடிகளில் பொருந்தும் ஆயத்தொலைகள் சமம். முதல் ஆயத்தொலையில் x மட்டுமே உள்ளது. இரண்டாம் ஆயத்தொலையில் y மட்டுமே உள்ளது. எனவே இரு சமன்பாடுகளையும் தனித்தனியாகத் தீர்க்கலாம்.'
+      ),
+      plan: bilingual(
+        'Equate the first coordinate to −2 and the second to 5. Move all terms of each equation to one side and use the zero-product property after factoring.',
+        'முதல் ஆயத்தொலையை −2-க்கும் இரண்டாம் ஆயத்தொலையை 5-க்கும் சமப்படுத்துக. ஒவ்வொரு சமன்பாட்டின் எல்லா உறுப்புகளையும் ஒரே பக்கத்திற்குக் கொண்டு வருக. காரணிப்படுத்திய பிறகு பெருக்கற்பலன் பூச்சியம் என்ற பண்பைப் பயன்படுத்தவும்.'
+      ),
+      verify: bilingual(
+        'Substituting 1 and 2 into the first coordinate gives −2 in both cases. Substituting 1 and −5 into the second gives 5 in both cases. Either valid x can be combined with either valid y.',
+        'முதல் ஆயத்தொலையில் 1, 2 ஆகியவற்றைப் பிரதியிட்டால் இரண்டிற்கும் −2 கிடைக்கும். இரண்டாம் ஆயத்தொலையில் 1, −5 ஆகியவற்றைப் பிரதியிட்டால் இரண்டிற்கும் 5 கிடைக்கும். ஏதேனும் ஒரு பொருந்தும் x-ஐ ஏதேனும் ஒரு பொருந்தும் y-உடன் இணைக்கலாம்.'
+      ),
+      stages: [stage([0, 1], 2), stage([2, 3], 2)]
+    },
+
+    'c10-1-1-unit-q2': {
+      understand: bilingual(
+        'Both entries of each given pair belong to the same set A. The total number of pairs in A × A tells us how many members A has.',
+        'கொடுத்துள்ள ஒவ்வொரு சோடியின் இரு உறுப்புகளும் ஒரே A கணத்தில் உள்ளன. A × A-இல் உள்ள மொத்தச் சோடிகளின் எண்ணிக்கை A-இன் உறுப்பு எண்ணிக்கையைக் காட்டுகிறது.'
+      ),
+      plan: bilingual(
+        'Take the positive square root of 9 to get the number of elements in A. Collect the distinct values occurring in the given pairs. Form the full Cartesian square and remove exactly the two supplied pairs.',
+        'A-இன் உறுப்பு எண்ணிக்கைக்காக 9-இன் மிகை வர்க்கமூலத்தைக் காண்க. கொடுத்துள்ள சோடிகளில் வரும் வெவ்வேறு மதிப்புகளைச் சேகரிக்கவும். முழு கார்ட்டீசியன் பெருக்கலை அமைத்துப் பிறகு கொடுக்கப்பட்ட இரு சோடிகளை மட்டும் நீக்குக.'
+      ),
+      verify: bilingual(
+        'There are three pairs beginning with each of −1, 0 and 1 before removal. Removing one from each of the first two groups leaves 2, 2 and 3 pairs, giving seven in total.',
+        'நீக்குவதற்கு முன் −1, 0, 1 ஆகிய ஒவ்வொன்றிலும் தொடங்கும் மூன்று சோடிகள் உள்ளன. முதல் இரு குழுக்களிலிருந்தும் தலா ஒன்றை நீக்கினால் 2, 2, 3 சோடிகள் எஞ்சும். மொத்தம் ஏழு.'
+      ),
+      stages: [stage([0, 1]), stage([2], 2)]
+    },
+
+    'c10-1-1-unit-q3': {
+      understand: bilingual(
+        'The two formulas apply on opposite sides of 1. The branch with the square root includes 1. The assumption a ≥ 0 makes a + 1 at least 1.',
+        'இரு கோவைகளும் 1-இன் இரு புறங்களில் பொருந்துகின்றன. வர்க்கமூலப் பகுதியில் 1 சேரும். a ≥ 0 என்ற நிபந்தனையால் a + 1 குறைந்தது 1 ஆகும்.'
+      ),
+      plan: bilingual(
+        'Choose the branch from the input, then evaluate. For a + 1, simplify inside the square root before leaving the result in terms of a.',
+        'உள்ளீட்டைப் பார்த்து உரிய பகுதியைத் தேர்ந்தெடுத்துப் பிறகு மதிப்பைக் காண்க. a + 1-க்கு, a-இன் அடிப்படையில் விடையை எழுதுமுன் வர்க்கமூலத்தின் உட்பகுதியைச் சுருக்கவும்.'
+      ),
+      verify: bilingual(
+        'At a = 0, the expression gives zero, agreeing with f(1) from the included endpoint. At a = 2 it gives the same square root as the direct evaluation of f(3).',
+        'a = 0 எனில் கோவை பூச்சியத்தைக் கொடுக்கும். சேர்க்கப்பட்ட எல்லை மதிப்பில் f(1)-உம் பூச்சியம். a = 2 எனில் f(3)-ஐ நேரடியாகக் காணும்போது கிடைக்கும் அதே வர்க்கமூலம் கிடைக்கும்.'
+      ),
+      stages: [stage([0]), stage([1]), stage([2])]
+    },
+
+    'c10-1-1-unit-q4': {
+      understand: bilingual(
+        'Each input is an integer from 9 to 17. Its output is its greatest prime divisor, so different inputs may have the same output.',
+        'ஒவ்வோர் உள்ளீடும் 9 முதல் 17 வரையிலான ஒரு முழு எண். அதன் வெளியீடு அதனை வகுக்கும் மிகப் பெரிய பகா எண். எனவே வெவ்வேறு உள்ளீடுகளுக்கு ஒரே வெளியீடு வரலாம்.'
+      ),
+      plan: bilingual(
+        'Factor each composite into primes and keep the largest factor. Each prime input is its own largest prime factor. List the resulting ordered pairs and remove repeated outputs for the range.',
+        'ஒவ்வொரு பகு எண்ணையும் பகாக் காரணிகளாகப் பிரித்து மிகப் பெரிய காரணியை எடுத்துக்கொள்ளவும். பகா உள்ளீட்டின் மிகப் பெரிய பகாக் காரணி அதே எண். வரிசைச் சோடிகளைப் பட்டியலிட்டு, வீச்சகத்திற்காக மீண்டும் வரும் வெளியீடுகளை நீக்குக.'
+      ),
+      verify: bilingual(
+        'The inputs 9 and 12 both have largest prime factor 3, and 10 and 15 both have largest prime factor 5. These repeated images explain why nine pairs yield seven distinct range elements.',
+        '9, 12 ஆகிய இரு உள்ளீடுகளுக்கும் மிகப் பெரிய பகாக் காரணி 3. 10, 15 ஆகிய இரண்டிற்கும் மிகப் பெரிய பகாக் காரணி 5. இவ்வாறு மீண்டும் வரும் நிழல் உருக்களால் ஒன்பது சோடிகளிலிருந்து ஏழு வெவ்வேறு வீச்சக உறுப்புகள் கிடைக்கின்றன.'
+      ),
+      stages: [stage([0, 1]), stage([2]), stage([3])]
+    },
+
+    'c10-1-1-unit-q5': {
+      understand: bilingual(
+        'The function contains three nested square roots. Each root is real only when the expression immediately underneath it is nonnegative.',
+        'சார்பில் ஒன்றுக்குள் ஒன்றாக மூன்று வர்க்கமூலங்கள் உள்ளன. ஒவ்வொரு வர்க்கமூலத்தின் கீழுள்ள கோவை எதிர்மறையற்றதாக இருந்தால் மட்டுமே அது மெய்யெண்ணாகும்.'
+      ),
+      plan: bilingual(
+        'Start with the innermost inequality. On the resulting interval, bound the first square root between zero and one. Subtracting it from one keeps the second radicand nonnegative, and the outer radicand then adds one to a nonnegative root.',
+        'மிக உட்புறச் சமனின்மையிலிருந்து தொடங்குக. கிடைக்கும் இடைவெளியில் முதல் வர்க்கமூலம் பூச்சியத்திற்கும் ஒன்றுக்கும் இடையே இருக்கும். ஒன்றிலிருந்து அதைக் கழித்தாலும் இரண்டாம் வர்க்கமூலத்தின் உட்பகுதி எதிர்மறையாகாது. வெளிப்புற உட்பகுதியில் பிறகு எதிர்மறையற்ற வர்க்கமூலத்துடன் ஒன்று சேரும்.'
+      ),
+      verify: bilingual(
+        'At the endpoints −1 and 1 the inner root is zero, so all three roots are defined. At zero the middle root is zero and the outer root is one. Outside the interval, the inner radicand is negative.',
+        '−1, 1 என்ற முனைகளில் உட்புற வர்க்கமூலம் பூச்சியம். எனவே மூன்று வர்க்கமூலங்களும் வரையறுக்கப்படுகின்றன. பூச்சியத்தில் நடு வர்க்கமூலம் பூச்சியம், வெளிப்புற வர்க்கமூலம் ஒன்று. இடைவெளிக்கு வெளியே உட்புற வர்க்கமூலத்தின் கீழ் கோவை எதிர்மறை.'
+      ),
+      stages: [stage([0, 1]), stage([2, 3], 2)]
+    },
+
+    'c10-1-1-unit-q6': {
+      understand: bilingual(
+        'Both bracketings apply h first, g second and f last. Their difference is which pair is grouped before substituting the remaining function.',
+        'இரு அடைப்புக்குறி முறைகளிலும் முதலில் h, பிறகு g, இறுதியாக f செயல்படுகின்றன. எஞ்சிய சார்பைப் பிரதியிடுவதற்குமுன் எந்த இரு சார்புகள் சேர்க்கப்படுகின்றன என்பதே வேறுபாடு.'
+      ),
+      plan: bilingual(
+        'Compute f ∘ g and substitute x − 2 into it. Separately compute g ∘ h and square the result using f. Compare the resulting formulas.',
+        'f ∘ g-ஐக் கணக்கிட்டு அதில் x − 2-ஐப் பிரதியிடுக. தனியாக g ∘ h-ஐக் கணக்கிட்டு f மூலம் அதன் வெளியீட்டை வர்க்கப்படுத்துக. கிடைக்கும் கோவைகளை ஒப்பிடுக.'
+      ),
+      verify: bilingual(
+        'The operation chain subtracts two, triples the result and then squares it. Squaring the factor 3 gives 9 in both formulas. For example, input 3 gives 9 in either order of grouping.',
+        'செயல்முறை இரண்டைக் கழித்து, விடையை மும்மடங்காக்கிப் பிறகு வர்க்கப்படுத்துகிறது. இரு கோவைகளிலும் காரணி 3-ஐ வர்க்கப்படுத்தினால் 9 கிடைக்கும். எடுத்துக்காட்டாக, உள்ளீடு 3-க்கு இரு சேர்ப்பு முறைகளிலும் 9 கிடைக்கிறது.'
+      ),
+      stages: [stage([0, 1]), stage([2, 3])]
+    },
+
+    'c10-1-1-unit-q7': {
+      understand: bilingual(
+        'For A × C to be a subset of B × D, every ordered pair in the first product must belong to the second in the same coordinate order.',
+        'A × C என்பது B × D-இன் உட்கணமாக இருக்க வேண்டுமெனில், முதல் பெருக்கலின் ஒவ்வொரு சோடியும் அதே ஆயத்தொலை வரிசையில் இரண்டாம் பெருக்கலில் இடம்பெற வேண்டும்.'
+      ),
+      plan: bilingual(
+        'Compare A with B for the first coordinate and C with D for the second. List the four pairs of A × C and check that each still has a permitted first and second coordinate in B × D.',
+        'முதல் ஆயத்தொலைக்காக A-ஐ B-உடனும் இரண்டாம் ஆயத்தொலைக்காக C-ஐ D-உடனும் ஒப்பிடுக. A × C-இன் நான்கு சோடிகளைப் பட்டியலிட்டு, ஒவ்வொரு சோடியின் இரு ஆயத்தொலைகளும் B × D-இல் அனுமதிக்கப்படுகின்றனவா எனச் சோதிக்கவும்.'
+      ),
+      verify: bilingual(
+        'The four pairs with first coordinate 1 or 2 and second coordinate 5 or 6 are present in B × D. There are additional pairs such as (3, 7), so the inclusion is proper.',
+        'முதல் ஆயத்தொலை 1 அல்லது 2, இரண்டாம் ஆயத்தொலை 5 அல்லது 6 ஆகிய நான்கு சோடிகளும் B × D-இல் உள்ளன. (3, 7) போன்ற கூடுதல் சோடிகள் இருப்பதால் இது தகு உட்கணம்.'
+      ),
+      stages: [stage([0]), stage([1, 2])]
+    },
+
+    'c10-1-1-unit-q8': {
+      understand: bilingual(
+        'The inner call requires x ≠ −1. The outer call requires f(x) ≠ −1, which imposes a second restriction on the original input.',
+        'உட்புறச் செயலுக்கு x ≠ −1 தேவை. வெளிப்புறச் செயலுக்கு f(x) ≠ −1 தேவை. இதனால் தொடக்க உள்ளீட்டுக்கு இன்னொரு நிபந்தனை கிடைக்கிறது.'
+      ),
+      plan: bilingual(
+        'Substitute the full fraction into both places in the outer rule. Write the numerator and denominator separately over x + 1. Then divide, keeping both the original and new restrictions.',
+        'வெளிப்புற விதியின் இரு இடங்களிலும் முழுப் பின்னத்தையும் பிரதியிடுக. தொகுதி, பகுதி இரண்டையும் x + 1 என்ற பொதுப் பகுதியுடன் தனித்தனியாக எழுதுக. பிறகு தொடக்க மற்றும் புதிய நிபந்தனைகளை வைத்துக்கொண்டு வகுக்கவும்.'
+      ),
+      verify: bilingual(
+        'Input 1 first gives zero and then −1, agreeing with negative one divided by 1. Input zero first gives −1, which the outer function cannot accept. Input −1 is excluded before either simplification.',
+        'உள்ளீடு 1 முதலில் பூச்சியத்தையும் பின்னர் −1-ஐயும் தருகிறது. இது −1-ஐ 1-ஆல் வகுத்ததுடன் பொருந்துகிறது. உள்ளீடு பூச்சியம் முதலில் −1-ஐத் தருகிறது. அதை வெளிப்புறச் சார்பு ஏற்காது. உள்ளீடு −1 ஆரம்பத்திலேயே விலக்கப்படுகிறது.'
+      ),
+      stages: [stage([0]), stage([1, 2]), stage([3])]
+    },
+
+    'c10-1-1-unit-q9': {
+      understand: bilingual(
+        'Here gg means g applied twice, and gf means g applied after f. The letters are shorthand for compositions.',
+        'இங்கு gg என்பது g-ஐ இருமுறை செயல்படுத்துவதைக் குறிக்கிறது. gf என்பது f-க்குப் பிறகு g-ஐச் செயல்படுத்துவதைக் குறிக்கிறது. இவ்வெழுத்துகள் சேர்ப்புகளின் சுருக்கக் குறியீடுகள்.'
+      ),
+      plan: bilingual(
+        'Apply g to one half and apply g again to that value. For the second part, replace the input of g with the complete expression 6x + 8 before simplifying.',
+        'ஒரு அரைக்கு g-ஐச் செயல்படுத்திப் பிறகு கிடைத்த மதிப்பிற்கு மீண்டும் g-ஐச் செயல்படுத்துக. இரண்டாம் பகுதிக்கு, சுருக்குமுன் g-இன் உள்ளீட்டில் 6x + 8 என்ற முழுக் கோவையையும் பிரதியிடுக.'
+      ),
+      verify: bilingual(
+        'When the first g gives negative one half, subtracting two gives negative five halves. Dividing by three gives negative five sixths. At x = 0 the second composition takes 0 to 8 and then to 2, agreeing with the simplified expression.',
+        'முதல் g எதிர்மறை அரையைக் கொடுக்கும். அதிலிருந்து இரண்டைக் கழித்தால் எதிர்மறை ஐந்து அரைகள் கிடைக்கும். மூன்றால் வகுத்தால் எதிர்மறை ஐந்து ஆறுகள் கிடைக்கும். x = 0 எனில் இரண்டாம் சேர்ப்பில் 0-இலிருந்து 8-உம் பிறகு 2-உம் கிடைக்கின்றன. இது சுருக்கப்பட்ட கோவையுடன் பொருந்துகிறது.'
+      ),
+      stages: [stage([0, 1]), stage([2, 3])]
+    },
+
+    'c10-1-1-unit-q10': {
+      understand: bilingual(
+        'The domain is the set of real inputs for which the given formula produces a real result. The two fractions, one square root and one polynomial have different restrictions.',
+        'கொடுக்கப்பட்ட கோவை மெய்யெண் வெளியீட்டைக் கொடுக்கும் மெய்யெண் உள்ளீடுகளின் கணமே சார்பகம். இரு பின்னங்கள், ஒரு வர்க்கமூலம், ஒரு பல்லுறுப்புக்கோவை ஆகியவற்றுக்கு வேறுபட்ட நிபந்தனைகள் உள்ளன.'
+      ),
+      plan: bilingual(
+        'For the fractions, exclude exactly the zeros of the denominator. For the square root, require a nonnegative radicand. A polynomial needs neither restriction.',
+        'பின்னங்களில் பகுதியைப் பூச்சியமாக்கும் மதிப்புகளை மட்டும் விலக்குக. வர்க்கமூலத்தின் உட்பகுதி எதிர்மறையற்றதாக இருக்க வேண்டும். பல்லுறுப்புக்கோவைக்கு இந்நிபந்தனைகள் இரண்டுமே தேவையில்லை.'
+      ),
+      verify: bilingual(
+        'Input 9 is forbidden only in the first rule. The second denominator is at least one. The third rule includes 2 because the square root of zero exists, but excludes 1. The last rule accepts both negative and positive inputs and zero.',
+        'உள்ளீடு 9 முதல் கோவையில் மட்டும் விலக்கப்படுகிறது. இரண்டாம் கோவையின் பகுதி குறைந்தது ஒன்று. பூச்சியத்தின் வர்க்கமூலம் இருப்பதால் மூன்றாம் கோவை 2-ஐச் சேர்த்துக்கொள்கிறது. ஆனால் 1-ஐ விலக்குகிறது. கடைசிக் கோவை எதிர்மறை, நேர்ம மற்றும் பூச்சிய உள்ளீடுகளை ஏற்கிறது.'
+      ),
+      stages: [stage([0]), stage([1]), stage([2]), stage([3])]
+    },
+
     'c10-1-ex1-1-q1-i': {
       understand: bilingual(
         'A has three elements and B has two. The order in an ordered pair matters. For example, (2, 1) and (1, 2) have different first coordinates.',
