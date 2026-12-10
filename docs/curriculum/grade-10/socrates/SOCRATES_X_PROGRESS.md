@@ -26,6 +26,7 @@ Both connected Drive books matched the revision-2025 SHA-256 fingerprints in the
 - The five-route Chromium pilot passed at 320, 360, 390 and 412 px. It covers an ordinary exercise, a worked example, a figure-dependent example, a legacy MCQ and an interactive MCQ. The Grade 10 offline pilot passed in Chromium.
 - The same mobile pilot passed online in WebKit. A local WebKit offline navigation reports an internal error on both the unchanged main checkout and this checkpoint.
 - Chromium has verified 1181 authored routes at 390 px in both media and modes. The route inventory records the consolidated pass per route. The complete unit suite passed at an earlier checkpoint.
+- A separate Chromium sweep inspected all 1191 tracked routes at 390 px. All 251 routes with a fullscreen figure opened and closed the figure in both languages. The route inventory distinguishes this browser evidence from the mathematical and source checks in the chapter ledgers.
 
 ## Continuation points
 
