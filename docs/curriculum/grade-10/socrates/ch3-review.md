@@ -259,3 +259,7 @@ English PDF p. 150 (printed p. 144) and Tamil PDF pp. 152–153 (printed pp. 146
 ## Exercise 3.16
 
 Both prompts were compared on English PDF p. 143 (printed p. 137) and Tamil PDF p. 145 (printed p. 139). The 13 existing graph SVGs are retained. Independent checks use symmetry-axis and vertex calculations, exact factorization of all real-root cases, completing the square for Q1(iii), a positive curve-minus-line difference for Q3, and point substitution into each comparison line. Exact eight-mark graph totals are retained on Q1(i), Q1(v), Q5, Q6 and Q7.
+
+## Unit Exercise 3
+
+English PDF pp. 162–164 (printed pp. 156–158) and Tamil PDF pp. 166–168 (printed pp. 160–162) were compared. All 23 eligible routes are enhanced. In Q2 the Tamil wording explicitly limits the equal counts after transfer to A and C. The bilingual teaching copy adopts that reading and checks against the three numerical conditions. Q4 treats k symbolically, Q6–Q7 retain cancellation domains, Q9 checks the principal root, Q10 rejects the extraneous result of squaring, and Q18 retains the zero-sine case. Independent substitutions, factor expansion/division, inverse root transformations and matrix products cover all results.

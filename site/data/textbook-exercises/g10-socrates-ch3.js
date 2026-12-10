@@ -3206,4 +3206,144 @@
     stages: [{"indexes": [0], "marks": 2, "title": {"en": "Sketch the factor-form parabola before drawing the comparison line.", "ta": "ஒப்பீட்டுக் கோட்டை வரைவதற்கு முன் காரணி வடிவப் பரவளையத்தை வரைக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
   }
   });
+  Object.assign(window.TriggleG10SocratesChapter3, {
+  'c10-3-ex3-unit-q1': {
+    understand: { en: "The four expressions share a single value. Set selected pairs equal to obtain three linear equations.", ta: "நான்கு கோவைகளுக்கும் ஒரே மதிப்பு. தேர்ந்தெடுத்த சோடிகளைச் சமப்படுத்தி மூன்று நேரியல் சமன்பாடுகளைப் பெறுக." },
+    plan: { en: "Use 2x − 11 as the common expression. Solve for y and z in terms of x where possible, then substitute.", ta: "2x − 11-ஐப் பொதுக் கோவையாகப் பயன்படுத்துக. முடிந்தவரை y, z-ஐ x மூலம் எழுதி பிரதியிடுக." },
+    verify: { en: "Substituting (6,2,1) makes the four expressions 1, 1, 1 and 1.", ta: "(6,2,1)-ஐப் பிரதியிட்டால் நான்கு கோவைகளும் 1, 1, 1, 1 ஆகின்றன." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Use the common expression to write the first two equations.", "ta": "பொதுக் கோவையால் முதல் இரு சமன்பாடுகளை எழுதுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-3-ex3-unit-q2': {
+    understand: { en: "The equal-size condition is for A and C after the transfer, as the Tamil text specifies. B is unaffected by that transfer.", ta: "தமிழ் உரையின்படி மாற்றத்துக்குப் பின் A, C ஆகிய இரு பிரிவுகளின் எண்ணிக்கைகள் சமம். B பிரிவு மாறாது." },
+    plan: { en: "Write the total count and the transfer relation, then translate the four-times condition. Combine the total and four-times equations first.", ta: "மொத்த எண்ணிக்கையையும் மாற்றத் தொடர்பையும் எழுதுக. நான்கு மடங்கு நிபந்தனையைச் சமன்பாடாக்கி முதலில் மொத்தச் சமன்பாட்டுடன் இணைக்கவும்." },
+    verify: { en: "The counts 42, 78 and 30 total 150. The transfer makes A and C both 36, and 4 × 30 − 42 equals 78.", ta: "42, 78, 30 கூடுதல் 150. மாற்றத்துக்குப் பின் A, C இரண்டும் 36. 4 × 30 − 42 = 78." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Translate the three statements into equations.", "ta": "மூன்று கூற்றுகளையும் சமன்பாடுகளாக மாற்றுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-unit-q3': {
+    understand: { en: "Hundreds, tens and units are digit values. Interchanging two digits changes their place-value multipliers.", ta: "நூறு, பத்து, ஒன்று இடங்களில் உள்ளவை இலக்க மதிப்புகள். இரு இலக்கங்களை மாற்றினால் அவற்றின் இடமதிப்புப் பெருக்கிகள் மாறுகின்றன." },
+    plan: { en: "Use the reversal to relate the end digits. Express the tens digit with that relation and substitute in the other place-value equation.", ta: "தலைகீழ் மாற்றத்தால் முனை இலக்குகளைத் தொடர்புபடுத்துக. அதனால் பத்து இலக்கை எழுதி மற்ற இடமதிப்புச் சமன்பாட்டில் பிரதியிடுக." },
+    verify: { en: "Swapping 1 and 5 in 153 gives 513, which equals 3 × 153 + 54. Also 153 + 198 = 351 and 5 − 1 = 2(5 − 3).", ta: "153-இல் 1, 5-ஐ மாற்றினால் 513 = 3 × 153 + 54. மேலும் 153 + 198 = 351 மற்றும் 5 − 1 = 2(5 − 3)." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Write the equation from reversing the digits.", "ta": "இலக்கங்களைத் தலைகீழாக்குவதிலிருந்து சமன்பாட்டை எழுதுக."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-3-ex3-unit-q4': {
+    understand: { en: "Treat k as a symbolic variable. The two full expressions have a shared polynomial factor.", ta: "k-ஐக் குறியீட்டு மாறியாகக் கொள்க. இரு முழுக் கோவைகளுக்கும் ஒரு பொதுப் பல்லுறுப்புக் காரணி உள்ளது." },
+    plan: { en: "Group terms in each expression to find the common factor, then form the least common multiple from the required factors.", ta: "ஒவ்வொரு கோவையிலும் உறுப்புகளைத் தொகுத்துப் பொதுக்காரணியைக் காண்க. பின்னர் தேவைப்படும் காரணிகளால் மீச்சிறு பொது மடங்கை உருவாக்குக." },
+    verify: { en: "Dividing the resulting product by the first expression leaves kx − y. Dividing it by the second leaves kx + y.", ta: "கிடைத்த பெருக்கலை முதல் கோவையால் வகுத்தால் kx − y, இரண்டாம் கோவையால் வகுத்தால் kx + y கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Factor the first polynomial by grouping.", "ta": "முதல் பல்லுறுப்புக்கோவையை உறுப்புத் தொகுப்பால் காரணிப்படுத்துக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-unit-q5': {
+    understand: { en: "The printed list contains three polynomials, in descending degrees four, three and two.", ta: "அச்சிட்ட பட்டியலில் இறங்கு படிகளில் நான்கு, மூன்று, இரண்டு படியுடைய மூன்று பல்லுறுப்புக்கோவைகள் உள்ளன." },
+    plan: { en: "Use polynomial division successively. Once a remainder is zero, retain the last nonzero divisor and compare it with the remaining polynomial.", ta: "பல்லுறுப்புக் கோவை வகுத்தலைத் தொடர்ச்சியாகப் பயன்படுத்துக. மீதி பூச்சியமானால் கடைசி பூச்சியமற்ற வகுத்தியை வைத்துப் பிற கோவையுடன் ஒப்பிடுக." },
+    verify: { en: "The cubic is (x + 1)³ and the quadratic is (x + 1)². The quartic is (2x + 7) times the cubic, so the quadratic divides all three and is already a member of the list.", ta: "மூன்றாம் படிக் கோவை (x + 1)³, இருபடி (x + 1)². நான்காம் படிக் கோவை மூன்றாம் படியின் (2x + 7) மடங்கு. எனவே பட்டியலிலுள்ள இருபடி மூன்றையும் வகுக்கிறது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Divide the quartic by the cubic first.", "ta": "முதலில் நான்காம் படிக் கோவையை மூன்றாம் படிக் கோவையால் வகுக்கவும்."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-unit-q6-i': {
+    understand: { en: "Writing u = x raised to a power makes the numerator a difference of cubes. Use the domain on which that real power is defined.", ta: "u என்பதை x-இன் a அடுக்கு எனக் கொண்டால் தொகுதி கன வேறுபாடு. அந்த மெய் அடுக்கு வரையறுக்கப்படும் பகுதியைப் பயன்படுத்துக." },
+    plan: { en: "Factor u cubed minus eight. Verify that the quadratic denominator is positive before cancelling it.", ta: "u-இன் கனம் கழித்தல் எட்டை காரணிப்படுத்துக. இருபடிப் பகுதி நேர்மம் என்று பார்த்துப் பின்னர் நீக்குக." },
+    verify: { en: "Multiplying u − 2 by u² + 2u + 4 gives u³ − 8. The denominator is (u + 1)² + 3, hence never zero for real u.", ta: "u − 2, u² + 2u + 4 ஆகியவற்றைப் பெருக்கினால் u³ − 8. பகுதி (u + 1)² + 3 என்பதால் மெய் u-க்கு ஒருபோதும் பூச்சியமல்ல." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Use a substitution and factor the difference of cubes.", "ta": "மாற்றீட்டைப் பயன்படுத்திக் கனங்களின் வேறுபாட்டைக் காரணிப்படுத்துக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-unit-q6-ii': {
+    understand: { en: "The numerator has four terms. The denominator is always negative on the real domain and has a factor proportional to the grouped numerator factor.", ta: "தொகுதியில் நான்கு உறுப்புகள். மெய் பகுதியில் பகுதி எப்போதும் எதிர்மம். அதன் காரணி தொகுப்பால் பெற்ற தொகுதிக் காரணிக்கு நேர்விகிதத்தில் உள்ளது." },
+    plan: { en: "Group the numerator in pairs, then factor the denominator by taking out −2. Cancel the common positive factor 5x² + 2.", ta: "தொகுதி உறுப்புகளைச் சோடிகளாகத் தொகுக்கவும். பகுதியில் −2-ஐப் பொதுக்காரணியாக எடுக்கவும். நேர்மப் பொதுக்காரணி 5x² + 2-ஐ நீக்குக." },
+    verify: { en: "Multiplying −x + 5/2 by −4 − 10x² gives the original cubic expression, verifying the simplification.", ta: "−x + 5/2-ஐ −4 − 10x²-ஆல் பெருக்கினால் தொடக்கக் கனக் கோவை கிடைக்கிறது. சுருக்கம் உறுதியாகிறது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Factor the numerator by grouping.", "ta": "தொகுதியை உறுப்புத் தொகுப்பால் காரணிப்படுத்துக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-unit-q7': {
+    understand: { en: "The original fractions require nonzero p, q, r and q + r. The denominator of the outer quotient also requires p different from q + r.", ta: "தொடக்கப் பின்னங்களுக்கு p, q, r, q + r பூச்சியமல்ல. வெளிப் பின்னத்தின் பகுதிக்காக p, q + r-க்கு வேறாக வேண்டும்." },
+    plan: { en: "Combine each sum or difference of reciprocal terms. Factor the other multiplied numerator as a difference of squares, then cancel.", ta: "தலைகீழி உறுப்புகளின் கூடுதல், வேறுபாட்டைத் தனித்தனியாக இணைக்கவும். பெருக்கப்படும் மற்ற தொகுதியை வர்க்க வேறுபாடாகக் காரணிப்படுத்தி நீக்குக." },
+    verify: { en: "With p = 1, q = 2, r = 3, the outer quotient is 3/2 and the other factor is 2. Their product 3 equals 36/12 in the reduced form.", ta: "p = 1, q = 2, r = 3 எனில் வெளிப் பின்னம் 3/2, மற்ற காரணி 2. பெருக்கல் 3. சுருக்கிய வடிவத்தில் 36/12-ம் 3." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Combine the reciprocal terms above and below the division.", "ta": "வகுத்தலின் மேலும் கீழுமுள்ள தலைகீழி உறுப்புகளை இணைக்கவும்."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-unit-q8': {
+    understand: { en: "The times are in the ratio 1:2:3, so their hourly work rates are their reciprocals. The combined rate is one store in six hours.", ta: "நேரங்கள் 1:2:3 விகிதத்தில் உள்ளன. மணிநேர வேலை வீதங்கள் அவற்றின் தலைகீழிகள். கூட்டுவீதம் ஆறு மணி நேரத்தில் ஒரு கடை." },
+    plan: { en: "Write Arul's time as h and use 2h and 3h for the others. Add the three hourly rates and solve.", ta: "அருளின் நேரம் h என்க. மற்றவர்களுக்கு 2h, 3h. மூன்று மணிநேர வீதங்களையும் கூட்டித் தீர்க்கவும்." },
+    verify: { en: "With times 11, 22 and 33 hours, their rates in sixty-sixths are 6, 3 and 2. The sum 11/66 is exactly one sixth.", ta: "நேரங்கள் 11, 22, 33 எனில் அறுபத்தாறில் வீதங்கள் முறையே 6, 3, 2 பங்கு. கூடுதல் 11/66 என்பது சரியாக ஆறில் ஒரு பங்கு." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Set up the sum of the independent work rates.", "ta": "தனித்தனி வேலை வீதங்களின் கூடுதலை அமைக்கவும்."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-unit-q9': {
+    understand: { en: "The quartic is the square of a quadratic. For the principal square root, also check the sign of the recovered quadratic.", ta: "நான்காம் படிக் கோவை ஓர் இருபடிக் கோவையின் வர்க்கம். முதன்மை வர்க்கமூலத்துக்கு மீட்ட இருபடிக் கோவையின் குறியையும் சரிபார்க்கவும்." },
+    plan: { en: "Use the leading term, then match the cubic and remaining quadratic coefficients to recover the root. Complete its square to check positivity.", ta: "முதன்மை உறுப்பைப் பெற்று, கனக் கெழுவையும் மீதி இருபடிக் கெழுவையும் பொருத்தி மூலத்தைக் காண்க. நேர்மத்தைச் சோதிக்க வர்க்க நிறைவு செய்க." },
+    verify: { en: "Expanding the square of 17x² − 18x + 19 gives all five original coefficients. Completing the square leaves a positive minimum 242/17.", ta: "17x² − 18x + 19-இன் வர்க்கத்தை விரித்தால் ஐந்து தொடக்கக் கெழுக்களும் வருகின்றன. வர்க்க நிறைவில் 242/17 என்ற நேர்மக் குறைந்த மதிப்பு கிடைக்கிறது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Recover the first two terms of the quadratic root.", "ta": "இருபடி மூலத்தின் முதல் இரு உறுப்புகளைக் காண்க."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-unit-q10': {
+    understand: { en: "Both square roots must exist and each is at most three, bounding y from below and above. Squaring can create extraneous roots.", ta: "இரு வர்க்கமூலங்களும் வரையறுக்கப்பட வேண்டும். ஒவ்வொன்றும் அதிகபட்சம் மூன்று. இதனால் y-க்கு கீழ், மேல் வரம்புகள் கிடைக்கும். வர்க்கப்படுத்தலில் பொருந்தா மூலங்கள் தோன்றலாம்." },
+    plan: { en: "Isolate one square root and square. Isolate the remaining root and square again, then check candidates in the original equation.", ta: "ஒரு வர்க்கமூலத்தைத் தனியாக்கி வர்க்கப்படுத்துக. மீதியுள்ள மூலத்தையும் தனியாக்கி மீண்டும் வர்க்கப்படுத்துக. தொடக்கச் சமன்பாட்டில் மூலங்களைச் சரிபார்க்கவும்." },
+    verify: { en: "At y = 3 the terms are 2 and 1, totaling 3. The algebraic candidate 63 lies above the permitted upper bound 7.", ta: "y = 3 எனில் உறுப்புகள் 2, 1. கூடுதல் 3. இயற்கணிதத்தில் கிடைத்த 63, அனுமதிக்கப்பட்ட மேல் வரம்பு 7-ஐவிட அதிகம்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find the allowable interval before squaring.", "ta": "வர்க்கப்படுத்துவதற்கு முன் அனுமதிக்கப்பட்ட இடைவெளியைக் காண்க."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-3-ex3-unit-q11': {
+    understand: { en: "The current subtracts 4 km/h upstream and adds 4 downstream. The still-water speed must exceed 4.", ta: "நீரோட்டம் எதிர்த்திசையில் மணிக்கு 4 கி.மீ-ஐக் குறைத்து, உடன்திசையில் 4-ஐக் கூட்டுகிறது. அமைதிநீர் வேகம் 4-ஐவிட அதிகமாக வேண்டும்." },
+    plan: { en: "Write the two travel times as distance over speed. Set upstream time minus downstream time to 1.6 and solve.", ta: "இரு பயண நேரங்களையும் தொலைவு வகுத்தல் வேகம் என எழுதுக. எதிர்நீர்ப் பயண நேரம் கழித்தல் உடன்நீர்ப் பயண நேரத்தை 1.6 ஆகச் சமப்படுத்துக." },
+    verify: { en: "At 14 km/h the travel speeds are 10 and 18. Times for 36 km are 3.6 and 2 hours, with difference 1.6.", ta: "மணிக்கு 14 கி.மீ எனில் பயண வேகங்கள் 10, 18. 36 கி.மீ-க்கு நேரங்கள் 3.6, 2 மணி. வேறுபாடு 1.6." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Express the upstream and downstream times.", "ta": "எதிர்நீர், உடன்நீர்ப் பயண நேரங்களை எழுதுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-unit-q12': {
+    understand: { en: "A rectangle with the requested perimeter has length plus breadth 160 m. Both dimensions must be positive and have product 4800.", ta: "கேட்ட சுற்றளவுள்ள செவ்வகத்தின் நீளம் கூட்டல் அகலம் 160 மீ. இரு அளவுகளும் நேர்மம்; பெருக்கல் 4800 ஆக வேண்டும்." },
+    plan: { en: "Use the sum to write one dimension in terms of the other. Solve the product equation and recover the two dimensions.", ta: "கூடுதலால் ஓர் அளவை மற்ற அளவின் மூலம் எழுதுக. பெருக்கல் சமன்பாட்டைத் தீர்த்து இரு அளவுகளையும் பெறுக." },
+    verify: { en: "The 120 m and 40 m sides give perimeter 320 m and area 4800 square metres, so the park is feasible.", ta: "120 மீ, 40 மீ பக்கங்கள் 320 மீ சுற்றளவையும் 4800 சதுர மீ பரப்பையும் தருகின்றன. எனவே பூங்காவை அமைக்க முடியும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Write the two conditions for length and breadth.", "ta": "நீளம், அகலத்திற்கான இரு நிபந்தனைகளையும் எழுதுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-unit-q13': {
+    understand: { en: "The elapsed and remaining minutes from 2 pm to 3 pm add to 60. The elapsed time cannot be negative.", ta: "பிற்பகல் 2 மணி முதல் 3 மணி வரை கடந்த, மீதமுள்ள நிமிடங்கள் கூடி 60. கடந்த நேரம் எதிர்மமாக முடியாது." },
+    plan: { en: "Set the remaining time 60 − t equal to the stated three-less expression. Factor the quadratic and keep the time in the allowed range.", ta: "மீதமுள்ள நேரம் 60 − t-ஐ மூன்று குறைவான கொடுத்த கோவைக்குச் சமப்படுத்துக. இருபடியைக் காரணிப்படுத்தி அனுமதிக்கப்பட்ட நேரத்தைத் தேர்க." },
+    verify: { en: "At t = 14 the remaining time is 46 minutes. Fourteen squared divided by four gives 49, which is 3 more than 46.", ta: "t = 14 எனில் மீதிநேரம் 46 நிமிடங்கள். 14-இன் வர்க்கத்தை நான்கால் வகுத்தால் 49. அது 46-ஐவிட 3 அதிகம்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Translate the two expressions for remaining time.", "ta": "மீதிநேரத்தின் இரு கோவைகளையும் எழுதுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-unit-q14': {
+    understand: { en: "If there are n original rows, there are n seats in each. After the change the row count is 2n and the seats per row are n − 5.", ta: "தொடக்கத்தில் n வரிசைகள் எனில் வரிசைக்கு n இருக்கைகள். மாற்றத்தின் பின் 2n வரிசைகளும் வரிசைக்கு n − 5 இருக்கைகளும் உள்ளன." },
+    plan: { en: "Subtract the original seat total from the changed total and set it equal to 375. Solve while requiring n greater than five.", ta: "மாறிய மொத்தத்திலிருந்து தொடக்க மொத்தத்தைக் கழித்து 375-க்குச் சமப்படுத்துக. n ஐந்தைவிடப் பெரியது என்ற நிபந்தனையுடன் தீர்க்கவும்." },
+    verify: { en: "Originally there are 25 × 25 = 625 seats. After the change there are 50 × 20 = 1000 seats, an increase of 375.", ta: "தொடக்கத்தில் 25 × 25 = 625 இருக்கைகள். மாற்றத்திற்குப் பின் 50 × 20 = 1000. அதிகரிப்பு 375." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Build the equation for the increase in seats.", "ta": "இருக்கைகள் அதிகரிப்புக்கான சமன்பாட்டை அமைக்கவும்."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-unit-q15-i': {
+    understand: { en: "Both roots are shifted by two. The original roots may be complex, but their sum and product still follow the coefficient relationships.", ta: "இரு மூலங்களும் இரண்டு அளவு நகர்த்தப்படுகின்றன. தொடக்க மூலங்கள் கலப்பு எண்களாக இருக்கலாம்; அவற்றின் கூடுதல், பெருக்கல் கெழுத் தொடர்புகளைப் பின்பற்றும்." },
+    plan: { en: "Use the original sum and product to calculate those of the shifted pair, then form a monic polynomial.", ta: "தொடக்கக் கூடுதல், பெருக்கலால் நகர்த்திய இணையின் கூடுதல், பெருக்கலைக் கணக்கிட்டு முதன்மைக் கெழு ஒன்று கொண்ட கோவையை அமைக்கவும்." },
+    verify: { en: "Substitute x − 2 for the original polynomial variable. Expanding (x − 2)² − 2(x − 2) + 3 gives x² − 6x + 11.", ta: "தொடக்கக் கோவையின் மாறிக்கு x − 2-ஐப் பிரதியிடுக. (x − 2)² − 2(x − 2) + 3-ஐ விரித்தால் x² − 6x + 11." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find the original sum and product of roots.", "ta": "தொடக்க மூலங்களின் கூடுதலையும் பெருக்கலையும் காண்க."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-unit-q15-ii': {
+    understand: { en: "Both transformed fractions are defined because −1 is not a root of x² − 2x + 3.", ta: "−1 என்பது x² − 2x + 3-இன் மூலம் அல்ல. எனவே மாற்றிய இரு பின்னங்களும் வரையறுக்கப்படும்." },
+    plan: { en: "Use common denominators for the new sum and product, express them through the old sum and product, and clear coefficients' denominators.", ta: "புதிய கூடுதலுக்கும் பெருக்கலுக்கும் பொதுப் பகுதிகளைப் பயன்படுத்துக. அவற்றைப் பழைய கூடுதல், பெருக்கல் மூலம் எழுதி கெழுப் பகுதிகளை நீக்குக." },
+    verify: { en: "Scale the polynomial to monic form. Its root sum is 2/3 and product is 1/3, as computed directly for the two transformed values.", ta: "கோவையை முதன்மைக் கெழு ஒன்று கொண்ட வடிவத்துக்கு மாற்றுக. அதன் மூலக் கூடுதல் 2/3, பெருக்கல் 1/3. நேரடியாகக் கணக்கிட்ட மதிப்புகள் இவையே." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Read the sum and product of the original roots.", "ta": "தொடக்க மூலக் கூடுதலையும் பெருக்கலையும் காண்க."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-unit-q16': {
+    understand: { en: "The first equation has a known root and determines p. The second equation uses that same p and has a repeated root.", ta: "முதல் சமன்பாட்டிற்கு தெரிந்த மூலம் உள்ளது; அது p-ஐ நிர்ணயிக்கிறது. இரண்டாம் சமன்பாட்டில் அதே p உள்ளது; அது மீளும் மூலம் கொண்டது." },
+    plan: { en: "Substitute −4 into the first equation. Set the discriminant of the second to zero using the resulting p.", ta: "முதல் சமன்பாட்டில் −4-ஐப் பிரதியிடுக. கிடைத்த p மூலம் இரண்டாம் சமன்பாட்டின் பகுபாட்டெண்ணைப் பூச்சியமாக்குக." },
+    verify: { en: "For p = 3 the first equation vanishes at −4. With q = 9/4 the second is (x + 3/2)², confirming the equal roots.", ta: "p = 3 எனில் முதல் சமன்பாடு −4-இல் பூச்சியம். q = 9/4 எனில் இரண்டாவது (x + 3/2)². இது சம மூலங்களை உறுதிசெய்கிறது." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Use the known root to solve for p.", "ta": "தெரிந்த மூலத்தால் p-ஐத் தீர்க்கவும்."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-unit-q17-i': {
+    understand: { en: "The rows identify farmers and the columns identify grains. May is twice April in each matching position.", ta: "நிரைகள் விவசாயிகளையும் நிரல்கள் தானியங்களையும் குறிக்கின்றன. பொருந்தும் ஒவ்வொரு இடத்திலும் மே விற்பனை ஏப்ரலின் இருமடங்கு." },
+    plan: { en: "Write May as 2A, add it to April and halve each entry of the sum.", ta: "மே மாதத்தை 2A என எழுதி ஏப்ரலுடன் கூட்டுக. கூடுதலின் ஒவ்வொரு உறுப்பையும் பாதியாக்குக." },
+    verify: { en: "For Thilagan's rice, the average of ₹500 and ₹1000 is ₹750. For Kausigan's rice, the average of ₹2500 and ₹5000 is ₹3750.", ta: "திலகனின் அரிசி விற்பனை ₹500, ₹1000 ஆகியவற்றின் சராசரி ₹750. கௌசிகனுக்கு ₹2500, ₹5000 சராசரி ₹3750." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Construct the May sales matrix.", "ta": "மே மாத விற்பனை அணியை அமைக்கவும்."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-unit-q17-ii': {
+    understand: { en: "August is four monthly doubling steps after April. The factor applies to every farmer and grain combination.", ta: "ஏப்ரலுக்குப் பின் நான்கு மாத இரட்டிப்புகளைக் கடந்தது ஆகஸ்ட். ஒவ்வொரு விவசாயி, தானிய இணைக்கும் காரணி பொருந்தும்." },
+    plan: { en: "List the successive matrix multiples from April through August. Multiply every April entry by the August factor.", ta: "ஏப்ரல் முதல் ஆகஸ்ட் வரையிலான அணி மடங்குகளைப் பட்டியலிடுக. ஏப்ரலின் ஒவ்வொரு உறுப்பையும் ஆகஸ்ட் காரணியால் பெருக்குக." },
+    verify: { en: "A ₹500 April entry becomes ₹1000, ₹2000, ₹4000 and then ₹8000. This is multiplication by 16.", ta: "ஏப்ரலின் ₹500 உறுப்பு ₹1000, ₹2000, ₹4000, பின்னர் ₹8000 ஆகிறது. இது 16-ஆல் பெருக்குவதாகும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Count the four doubling steps from April.", "ta": "ஏப்ரலிலிருந்து நான்கு இரட்டிப்பு படிகளை எண்ணுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-unit-q18': {
+    understand: { en: "Both scaled matrices have the same off-diagonal magnitudes with opposite signs. Keep the zero-sine case when solving for x.", ta: "இரு பெருக்கிய அணிகளின் மூலைவிட்டமல்லாத உறுப்புகள் சம அளவும் எதிர்க் குறிகளும் உடையவை. x-ஐத் தீர்க்கும்போது சைன் பூச்சியமான நிலையையும் காக்கவும்." },
+    plan: { en: "Add the scaled matrices entrywise and compare their diagonals with the identity. Factor rather than dividing by sine immediately.", ta: "பெருக்கிய அணிகளை உறுப்புவாரியாகக் கூட்டி மூலைவிட்டங்களை அலகு அணியுடன் ஒப்பிடுக. உடனடியாகச் சைனால் வகுக்காமல் காரணிப்படுத்துக." },
+    verify: { en: "At θ = 0 the second whole matrix is multiplied by zero and the first is the identity. Thus any x works. For nonzero sine, substituting x = sin θ gives both diagonal entries one.", ta: "θ = 0-இல் இரண்டாம் முழு அணி பூச்சியத்தால் பெருக்கப்படுகிறது. முதல் அணி அலகு அணி. எனவே எந்த x-ம் பொருந்தும். சைன் பூச்சியமல்லாதபோது x = sin θ என வைத்தால் இரு மூலைவிட்ட உறுப்புகளும் ஒன்று." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Multiply both matrices by their displayed factors and add.", "ta": "இரு அணிகளையும் கொடுத்த காரணிகளால் பெருக்கிக் கூட்டுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-unit-q19': {
+    understand: { en: "The equation uses BA in that order, and C squared means C multiplied by itself.", ta: "சமன்பாட்டில் BA என்ற வரிசை பயன்படுத்தப்படுகிறது. C வர்க்கம் என்பது C-ஐ அதனாலேயே பெருக்குவது." },
+    plan: { en: "Calculate BA and C², then compare their corresponding off-diagonal entries to solve for p and q.", ta: "BA, C² ஆகியவற்றைக் கணக்கிட்டு பொருந்தும் மூலைவிட்டமல்லாத உறுப்புகளை ஒப்பிட்டு p, q-ஐத் தீர்க்கவும்." },
+    verify: { en: "With p = 8 and q = 4, BA has entries 0, −8, 8, 0 in row order, identical to C².", ta: "p = 8, q = 4 எனில் BA-வின் நிரை வரிசை உறுப்புகள் 0, −8, 8, 0. C²-க்கும் அதே உறுப்புகள்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Find the two products to be equated.", "ta": "சமப்படுத்த வேண்டிய இரு பெருக்கல்களையும் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-unit-q20': {
+    understand: { en: "The condition is CD = AB. Since C is on the left of D, its rows combine the unknown entries within each column separately.", ta: "நிபந்தனை CD = AB. C, D-க்கு இடப்புறம் இருப்பதால் அதன் நிரைகள் ஒவ்வொரு நிரலிலும் தெரியாத உறுப்புகளைத் தனித்தனியாக இணைக்கின்றன." },
+    plan: { en: "Compute AB and let D have four unknown entries. Equate its two product columns with the two known columns, then solve each pair.", ta: "AB-ஐக் கணக்கிட்டு D-க்கு நான்கு தெரியாத உறுப்புகளை அமைக்கவும். பெருக்கலின் இரு நிரல்களையும் தெரிந்த இரு நிரல்களுடன் சமப்படுத்தித் தனித்தனியே தீர்க்கவும்." },
+    verify: { en: "The proposed D gives the first product column (18,64) and the second (9,37). These are exactly the columns of AB.", ta: "பெற்ற D முதல் பெருக்கல் நிரலாக (18,64), இரண்டாவது நிரலாக (9,37) தருகிறது. இவையே AB-வின் நிரல்கள்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Calculate AB and express CD with the unknown entries.", "ta": "AB-ஐக் கணக்கிட்டு தெரியாத உறுப்புகளுடன் CD-ஐ எழுதுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}]
+  }
+  });
 })();
