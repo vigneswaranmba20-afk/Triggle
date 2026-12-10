@@ -3121,4 +3121,89 @@
     stages: [{"indexes": [0], "marks": 1, "title": {"en": "Write the three entry equations.", "ta": "மூன்று உறுப்புச் சமன்பாடுகளையும் எழுதுக."}}, {"indexes": [1], "marks": 2}]
   }
   });
+  Object.assign(window.TriggleG10SocratesChapter3, {
+  'c10-3-ex3-16-q1-i': {
+    understand: { en: "The roots are horizontal coordinates where the upward-opening curve reaches zero. The axis of symmetry is x = 9/2.", ta: "மேல்நோக்கித் திறக்கும் வளைவரை பூச்சியத்தை அடையும் இடங்களின் கிடைத்தள ஆயத்தொலைவுகளே மூலங்கள். சமச்சீர் அச்சு x = 9/2." },
+    plan: { en: "Plot symmetric point pairs around 4.5, including x = 3 and 6, then mark the two crossings with the x-axis.", ta: "4.5-ஐச் சுற்றி x = 3, 6 உள்ளிட்ட சமச்சீர்ப் புள்ளிச் சோடிகளை வரைந்து x-அச்சுடனான இரு வெட்டுப்புள்ளிகளைக் குறிக்கவும்." },
+    verify: { en: "The vertex height is −1/4, so the curve dips below zero. The factorization gives 4 and 5, confirming both crossings.", ta: "உச்சிப் புள்ளியின் உயரம் −1/4; வளைவரை பூச்சியத்துக்குக் கீழே இறங்குகிறது. காரணிப்படுத்தல் 4, 5 என்ற இரு வெட்டுகளையும் உறுதிசெய்கிறது." },
+    historicalMarks: 8,
+    stages: [{"indexes": [0], "marks": 3, "title": {"en": "Set up the parabola and its symmetry axis.", "ta": "பரவளையத்தையும் அதன் சமச்சீர் அச்சையும் அமைக்கவும்."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 3}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-3-ex3-16-q1-ii': {
+    understand: { en: "The upward curve has vertex x-coordinate 2. The question asks how many distinct real solutions its intercepts represent.", ta: "மேல்நோக்கிய வளைவரையின் உச்சி x-ஆயத்தொலைவு 2. அச்சுத் தொடுபுள்ளிகள் எத்தனை வெவ்வேறு மெய்த் தீர்வுகளைக் குறிக்கின்றன என்று கேட்கப்படுகிறது." },
+    plan: { en: "Plot the vertex and symmetric pairs such as x = 1 and 3 and x = 0 and 4. Read the vertex where it touches the x-axis.", ta: "உச்சியையும் x = 1, 3 மற்றும் x = 0, 4 போன்ற சமச்சீர்ச் சோடிகளையும் குறிக்கவும். x-அச்சைத் தொடும் உச்சியை வாசிக்கவும்." },
+    verify: { en: "The square (x − 2)² is nonnegative and equals zero only at x = 2. This gives one distinct real root with multiplicity two.", ta: "(x − 2)² எதிர்மமற்றது. x = 2-இல் மட்டும் பூச்சியம். இதனால் இருமடங்காக வரும் ஒரு தனித்த மெய் மூலம் கிடைக்கிறது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Locate the vertex and plot pairs around it.", "ta": "உச்சியையும் அதைச் சுற்றிய புள்ளிச் சோடிகளையும் குறிக்கவும்."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-3-ex3-16-q1-iii': {
+    understand: { en: "The curve opens upwards. The lowest point and its height decide whether there can be a real crossing of the x-axis.", ta: "வளைவரை மேல்நோக்கித் திறக்கிறது. அதன் மிகத் தாழ்ந்த புள்ளியின் உயரமே x-அச்சுடன் மெய் வெட்டு இருக்குமா என முடிவு செய்கிறது." },
+    plan: { en: "Place the symmetry axis at x = −1/2. Plot its vertex and pairs such as x = −1 and 0, then compare the minimum height with zero.", ta: "சமச்சீர் அச்சை x = −1/2-இல் வைக்கவும். உச்சியையும் x = −1, 0 போன்ற சோடிகளையும் வரைந்து குறைந்த உயரத்தை பூச்சியத்துடன் ஒப்பிடுக." },
+    verify: { en: "Completing the square gives a minimum of 27/4. Since it is strictly positive, no point on the curve lies on the x-axis.", ta: "வர்க்க நிறைவு குறைந்த மதிப்பு 27/4 எனத் தருகிறது. அது நேர்மம் என்பதால் வளைவரையின் எந்தப் புள்ளியும் x-அச்சில் இல்லை." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Plot the minimum and use it to check for intercepts.", "ta": "குறைந்த மதிப்புள்ள புள்ளியை வரைந்து அச்சு வெட்டுகள் உள்ளனவா எனச் சோதிக்கவும்."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-3-ex3-16-q1-iv': {
+    understand: { en: "The parabola x squared minus nine is symmetric about the vertical axis. Its vertex sits nine units below the x-axis.", ta: "x வர்க்கம் கழித்தல் ஒன்பது என்ற பரவளையம் குத்து அச்சைப் பொறுத்துச் சமச்சீராக உள்ளது. அதன் உச்சி x-அச்சுக்குக் கீழே ஒன்பது அலகுகளில் உள்ளது." },
+    plan: { en: "Plot matching points at positive and negative x-values. Find the places where the graph crosses y = 0.", ta: "நேர்ம மற்றும் எதிர்ம x மதிப்புகளின் பொருந்தும் புள்ளிகளைக் குறிக்கவும். வரைபடம் y = 0-ஐ வெட்டும் இடங்களைக் காண்க." },
+    verify: { en: "The equation x squared equals nine has the two real roots −3 and 3. They appear equally far from the symmetry axis.", ta: "x வர்க்கம் ஒன்பது என்ற சமன்பாட்டிற்கு −3, 3 இரு மெய் மூலங்கள். இரண்டும் சமச்சீர் அச்சிலிருந்து சமத் தொலைவில் உள்ளன." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Locate the axis and the vertex.", "ta": "அச்சையும் உச்சிப் புள்ளியையும் குறிக்கவும்."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-3-ex3-16-q1-v': {
+    understand: { en: "The quadratic reaches its vertex at x = 3. A touch at y = 0 counts as one distinct solution.", ta: "இருபடிக் கோவை x = 3-இல் உச்சியை அடைகிறது. y = 0-ஐத் தொடுவது ஒரு தனித்த தீர்வாக எண்ணப்படும்." },
+    plan: { en: "Plot the vertex and symmetric pairs such as x = 2, 4 and x = 1, 5. Identify the tangency at the axis.", ta: "உச்சியையும் x = 2, 4 மற்றும் x = 1, 5 போன்ற சமச்சீர்ச் சோடிகளையும் குறிக்கவும். அச்சுடனான தொடுபுள்ளியை அடையாளம் காண்க." },
+    verify: { en: "The factored form (x − 3)² gives y-values 1 at 2 and 4, and 0 only at 3. This matches a repeated root.", ta: "(x − 3)² என்ற காரணி வடிவம் 2, 4-இல் y = 1, 3-இல் மட்டும் y = 0 தருகிறது. இது மீண்டும் வரும் மூலத்துடன் பொருந்தும்." },
+    historicalMarks: 8,
+    stages: [{"indexes": [0], "marks": 3, "title": {"en": "Set up the parabola and its vertex.", "ta": "பரவளையத்தையும் அதன் உச்சியையும் அமைக்கவும்."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 3}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-3-ex3-16-q1-vi': {
+    understand: { en: "The equation is already in factored form. On the graph, each zero factor contributes an x-intercept.", ta: "சமன்பாடு ஏற்கெனவே காரணி வடிவில் உள்ளது. வரைபடத்தில் பூச்சியமாகும் ஒவ்வொரு காரணியும் ஓர் x-அச்சு வெட்டுப்புள்ளியைத் தரும்." },
+    plan: { en: "Use the average of the two intercepts to locate the symmetry axis. Plot the vertex and intercepts, then read their x-coordinates.", ta: "இரு வெட்டுப்புள்ளிகளின் x மதிப்புகளின் சராசரியால் சமச்சீர் அச்சைக் காண்க. உச்சியையும் வெட்டுகளையும் வரைந்து அவற்றின் x மதிப்புகளைப் படிக்கவும்." },
+    verify: { en: "The two factors vanish at 3/2 and −2. Their midpoint is −1/4, and the value there is −49/8, confirming a dip below the axis.", ta: "இரு காரணிகள் 3/2, −2 ஆகியவற்றில் பூச்சியமாகின்றன. அவற்றின் நடுமதிப்பு −1/4. அங்கு மதிப்பு −49/8; ஆகவே வளைவரை அச்சுக்குக் கீழே இறங்குகிறது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Find the symmetry axis for the factored parabola.", "ta": "காரணி வடிவப் பரவளையத்தின் சமச்சீர் அச்சைக் காண்க."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-3-ex3-16-q2': {
+    understand: { en: "The curve to draw is x squared minus four. The target equation is equivalent to that curve meeting a line, with no need to change the parabola.", ta: "வரைய வேண்டிய வளைவரை x வர்க்கம் கழித்தல் நான்கு. இலக்குச் சமன்பாடு அந்த வளைவரை ஒரு நேர்க்கோட்டைச் சந்திப்பதற்குச் சமமானது. பரவளையத்தை மாற்ற வேண்டியதில்லை." },
+    plan: { en: "Draw the parabola and rewrite the given equation as x squared minus four equals x + 8. Draw that line and read the crossing x-coordinates.", ta: "பரவளையத்தை வரைக. கொடுத்த சமன்பாட்டை x வர்க்கம் கழித்தல் நான்கு என்பது x + 8-க்குச் சமம் என மாற்றுக. அந்தக் கோட்டை வரைந்து வெட்டுகளின் x மதிப்புகளைப் படிக்கவும்." },
+    verify: { en: "At x = −3 the curve and line both give 5, and at x = 4 both give 12. These x-values also make the original quadratic zero.", ta: "x = −3 எனில் வளைவரையும் கோடும் 5 தருகின்றன. x = 4 எனில் இரண்டும் 12 தருகின்றன. இவ்விரு x மதிப்புகளும் தொடக்க இருபடிக் கோவையைப் பூச்சியமாக்குகின்றன." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Sketch the specified parabola.", "ta": "குறிப்பிட்ட பரவளையத்தை வரைக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-3-ex3-16-q3': {
+    understand: { en: "The plotted parabola is x squared plus x. The target x squared plus one is the vertical difference between this parabola and an appropriate line.", ta: "வரையப்படும் பரவளையம் x வர்க்கம் கூட்டல் x. இலக்குக் கோவை x வர்க்கம் கூட்டல் ஒன்று என்பது பரவளையத்துக்கும் பொருத்தமான ஒரு நேர்க்கோட்டிற்கும் இடையேயான செங்குத்து வேறுபாடு." },
+    plan: { en: "Rewrite the target as x squared plus x equals x − 1. Draw the line and look for intersections.", ta: "இலக்கை x வர்க்கம் கூட்டல் x என்பது x − 1-க்குச் சமம் என எழுதுக. கோட்டை வரைந்து வெட்டுப்புள்ளிகளைத் தேடுக." },
+    verify: { en: "Subtracting the line from the curve gives x squared plus one, at least one for every real x. Therefore there is no crossing.", ta: "வளைவரையிலிருந்து கோட்டைக் கழித்தால் x வர்க்கம் கூட்டல் ஒன்று. அது எந்த மெய் x-க்கும் குறைந்தது ஒன்று. எனவே வெட்டுப்புள்ளி இல்லை." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Plot the parabola using its symmetry axis.", "ta": "சமச்சீர் அச்சுடன் பரவளையத்தை வரைக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-3-ex3-16-q4': {
+    understand: { en: "The plotted parabola differs from the target polynomial by x + 1. A point where the parabola and that line agree gives a solution.", ta: "வரையப்படும் பரவளையம் இலக்குப் பல்லுறுப்புக்கோவையிலிருந்து x + 1 அளவு வேறுபடுகிறது. பரவளையமும் அக்கோடும் ஒத்த புள்ளி ஒரு தீர்வைத் தருகிறது." },
+    plan: { en: "Draw the parabola and the line y = x + 1. Identify their single point of contact and read its x-coordinate.", ta: "பரவளையத்தையும் y = x + 1 கோட்டையும் வரைக. ஒன்றேயான தொடுபுள்ளியைக் கண்டு அதன் x-ஆயத்தொலைவைப் படிக்கவும்." },
+    verify: { en: "Subtracting the line gives (x + 1)². It is zero only at x = −1 and positive on both sides, confirming contact without a crossing.", ta: "கோட்டைக் கழித்தால் (x + 1)². அது x = −1-இல் மட்டும் பூச்சியம்; இருபுறமும் நேர்மம். எனவே வெட்டின்றித் தொடுகிறது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Draw the given parabola first.", "ta": "முதலில் கொடுத்த பரவளையத்தை வரைக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-3-ex3-16-q5': {
+    understand: { en: "The curve and target polynomial are the same. Use the x-axis to locate roots rather than a separate nonzero line.", ta: "வளைவரையும் இலக்குப் பல்லுறுப்புக்கோவையும் ஒன்றே. மூலங்களைக் காணத் தனி பூச்சியமற்ற கோட்டுக்கு பதில் x-அச்சைப் பயன்படுத்துக." },
+    plan: { en: "Use the symmetry axis x = −3/2 and plot values on each side. Mark where the curve reaches y = 0.", ta: "x = −3/2 சமச்சீர் அச்சைப் பயன்படுத்தி இருபுற மதிப்புகளை வரைந்து, வளைவரை y = 0-ஐ அடையும் இடங்களைக் குறிக்கவும்." },
+    verify: { en: "At x = −4 the value is 16 − 12 − 4 = 0, and at x = 1 it is 1 + 3 − 4 = 0. The two distinct real crossings match the factorization.", ta: "x = −4 எனில் 16 − 12 − 4 = 0; x = 1 எனில் 1 + 3 − 4 = 0. இரு தனித்த மெய் வெட்டுகளும் காரணிப்படுத்தலுடன் பொருந்துகின்றன." },
+    historicalMarks: 8,
+    stages: [{"indexes": [0], "marks": 3, "title": {"en": "Plot the assigned curve and its axis of symmetry.", "ta": "கொடுத்த வளைவரையையும் சமச்சீர் அச்சையும் வரைக."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 3}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-3-ex3-16-q6': {
+    understand: { en: "The target differs from the plotted quadratic by a constant eight. This makes the comparison line horizontal at height 8.", ta: "இலக்குச் சமன்பாடு வரையப்படும் இருபடிக் கோவையிலிருந்து மாறிலி எட்டு அளவு வேறுபடுகிறது. எனவே ஒப்பீட்டுக் கோடு உயரம் 8 உள்ள கிடைக்கோடு." },
+    plan: { en: "Draw the parabola and y = 8, then read the two intersection x-coordinates.", ta: "பரவளையத்தையும் y = 8 கிடைக்கோட்டையும் வரைந்து இரு வெட்டுகளின் x மதிப்புகளைப் படிக்கவும்." },
+    verify: { en: "At x = −2 and x = 7 the parabola has height 8. They are equally spaced by 4.5 units from the symmetry axis x = 2.5.", ta: "x = −2, x = 7-இல் பரவளைய உயரம் 8. இரண்டும் x = 2.5 என்ற சமச்சீர் அச்சிலிருந்து 4.5 அலகுகள் சமத் தொலைவில் உள்ளன." },
+    historicalMarks: 8,
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Set up the parabola before adding the horizontal line.", "ta": "கிடைக்கோட்டைச் சேர்க்கும் முன் பரவளையத்தை அமைக்கவும்."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 3}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-3-ex3-16-q7': {
+    understand: { en: "The target is a different quadratic from the curve specified. Moving their difference to the other side produces a straight line.", ta: "குறிப்பிட்ட வளைவரையும் இலக்கு இருபடிக் கோவையும் வேறுபடும். அவற்றின் வேறுபாட்டை மறுபக்கம் மாற்றினால் நேர்க்கோடு கிடைக்கும்." },
+    plan: { en: "Rewrite the target as 2x squared minus 3x minus 5 equals x + 1. Plot the parabola and that line together.", ta: "இலக்கை 2x வர்க்கம் கழித்தல் 3x கழித்தல் 5 என்பது x + 1-க்குச் சமம் என எழுதுக. பரவளையத்தையும் அக்கோட்டையும் ஒன்றாக வரைக." },
+    verify: { en: "The points (−1,0) and (3,4) satisfy both plotted equations. Their x-values also solve 2(x − 3)(x + 1) = 0.", ta: "(−1,0), (3,4) ஆகியவை வரைந்த இரு சமன்பாடுகளையும் நிறைவேற்றுகின்றன. அவற்றின் x மதிப்புகள் 2(x − 3)(x + 1) = 0-ஐயும் தீர்க்கின்றன." },
+    historicalMarks: 8,
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Plot the quadratic with the given leading coefficient.", "ta": "கொடுத்த முதன்மைக் கெழுவுடைய பரவளையத்தை வரைக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 3}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-3-ex3-16-q8': {
+    understand: { en: "The product form determines the plotted curve. Its zeros belong to that curve, while the target uses the crossings with a different line.", ta: "காரணி வடிவம் வரையப்படும் வளைவரையை நிர்ணயிக்கிறது. அதன் பூச்சியங்கள் அந்த வளைவரைக்குரியவை. இலக்குச் சமன்பாடு வேறு நேர்க்கோட்டுடனான வெட்டுகளைப் பயன்படுத்துகிறது." },
+    plan: { en: "Expand the given product and compare with the target. Plot y = 3x + 3 on the same axes and read where it crosses the parabola.", ta: "கொடுத்த பெருக்கலை விரித்து இலக்குடன் ஒப்பிடுக. அதே அச்சுகளில் y = 3x + 3-ஐ வரைந்து அது பரவளையத்தை வெட்டும் இடங்களைப் படிக்கவும்." },
+    verify: { en: "The line and curve agree at (−2,−3) and (3,12). Substitution of −2 and 3 into x squared minus x minus six gives zero.", ta: "(−2,−3), (3,12) ஆகியவற்றில் கோடும் வளைவரையும் பொருந்துகின்றன. x வர்க்கம் கழித்தல் x கழித்தல் ஆறில் −2, 3-ஐப் பிரதியிட்டால் பூச்சியம்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Sketch the factor-form parabola before drawing the comparison line.", "ta": "ஒப்பீட்டுக் கோட்டை வரைவதற்கு முன் காரணி வடிவப் பரவளையத்தை வரைக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  }
+  });
 })();

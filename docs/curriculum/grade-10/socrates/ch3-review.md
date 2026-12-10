@@ -255,3 +255,7 @@ The existing ECHO links for Q1–Q5 label their two parts separately but record 
 ## Exercise 3.17
 
 English PDF p. 150 (printed p. 144) and Tamil PDF pp. 152–153 (printed pp. 146–147) were compared, including every entry of the printed arrays. Independent checks use positive factor enumeration, direct evaluation of all indexed entries, coordinate swapping for transposes, and substituted equality solutions. Q3(i) uses two verified ECHO marks. Both ordered solutions of Q7(ii) are retained.
+
+## Exercise 3.16
+
+Both prompts were compared on English PDF p. 143 (printed p. 137) and Tamil PDF p. 145 (printed p. 139). The 13 existing graph SVGs are retained. Independent checks use symmetry-axis and vertex calculations, exact factorization of all real-root cases, completing the square for Q1(iii), a positive curve-minus-line difference for Q3, and point substitution into each comparison line. Exact eight-mark graph totals are retained on Q1(i), Q1(v), Q5, Q6 and Q7.
