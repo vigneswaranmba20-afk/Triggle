@@ -41,3 +41,25 @@ The ten subparts retain all 30 canonical working rows. Layout changes wrap long 
 Independent polynomial computations over the integers verified ten GCD/LCM results and 22 quotient identities. The existing Chapter 3 Exercises 3.2–3.6 release check also passed all 49 tasks. Static overlay validation checked all ten new routes, preserved the ten introductory routes and compiled 80 English/Tamil KaTeX fields.
 
 ECHO supplies an exact whole-question match for Q2(ii), July 2024 supplementary Q18, 2 marks. Its stages allocate one mark each to the numerical LCM and to the variable powers and completed answer. The other nine allocations are suggested practice marks.
+
+## Exercise 3.3
+
+Reviewed the official 2025 page images in English (PDF 103–104, printed 97–98) and Tamil (PDF 105, printed 99). Compared all nine subparts with the existing canonical records. The two Q4 routes linearize the printed table into accessible statements. The given values, position of the missing polynomial, and mathematical task match both editions. Canonical question records and references are unchanged.
+
+Both languages retain all 27 working rows. The overlay adds bilingual GCD and LCM labels in the final answer for Q1 and breaks longer products and quotients into aligned lines. For Q4, the table’s p(x), q(x) labels are retained, including Q4(i), where the polynomials are written in a.
+
+| Subpart | Verified result | Independent check |
+| --- | --- | --- |
+| 1(i) | GCD 7xy, LCM 105x²y² | Both products equal 735x³y³. |
+| 1(ii) | GCD x + 1, LCM (x − 1)(x + 1)(x² + x + 1)(x² − x + 1) | The products have identical multiplicities, including (x + 1)². |
+| 1(iii) | GCD x(x + y), LCM xy(x + y) | The second input divides the first, and both products equal x²y(x + y)². |
+| 2(i) | LCM (a + 6)(a − 2)(a − 3) | The quotients by the inputs are a − 3 and a + 6. |
+| 2(ii) | LCM x(x − 3a)²(x² + 3ax + 9a²) | The quotients by the inputs are x − 3a and x(x² + 3ax + 9a²). |
+| 3(i) | GCD 4x²(x − 1) | The quotients of the inputs are 3x and 2(x − 2), which are coprime. |
+| 3(ii) | GCD x² − xy + y² | The quotients of the inputs are x + y and x² + xy + y², which are coprime. |
+| 4(i) | q(x) = (a + 2)(a − 7) | Pairing with the given p(x) reproduces the supplied GCD and LCM. |
+| 4(ii) | p(x) = (x² − y²)(x² + xy + y²) | Pairing with the given q(x) reproduces the supplied GCD and LCM. |
+
+Q2(ii) treats a and x as indeterminates, in agreement with the given GCD. If a is specialized to 0 first, the resulting x⁴ and x² have a different GCD of x², so that specialization does not satisfy the given premise.
+
+Exact polynomial arithmetic over the integers reproduced the GCD and LCM of each of the nine polynomial pairs and confirmed nine product identities, ten quotient identities and the difference-of-squares factorization. Static overlay checks preserved all 20 preceding Algebra routes and compiled 72 English/Tamil KaTeX fields. No exact ECHO matches were found for these subparts. Their marks are suggested practice marks.

@@ -373,6 +373,145 @@
         stage([1], 1, "Factor the difference of cubes", "கனங்களின் வித்தியாசத்தைக் காரணிப்படுத்துக"),
         stage([2], 1, "Assemble all required powers", "தேவையான அடுக்குகள் அனைத்தையும் தொகுக்க")
       ]
+    },
+    "c10-3-ex3-3-q1-i": {
+      understand: bilingual("Find the GCD and LCM of 21x²y and 35xy², then compare their product with the product of the original monomials.", "21x²y, 35xy² ஆகியவற்றின் மீ.பெ.வ, மீ.சி.ம ஆகியவற்றைக் காண்க. அவற்றின் பெருக்கற்பலனை அசல் ஓருறுப்புக் கோவைகளின் பெருக்கற்பலனுடன் ஒப்பிடுக."),
+      plan: bilingual("Write 21 and 35 as products of primes. Use the smaller powers of x and y for the GCD and the greater powers for the LCM.", "21, 35 ஆகியவற்றைப் பகா எண்களின் பெருக்கற்பலனாக எழுதுக. x, y இன் சிறிய அடுக்குகளை மீ.பெ.வ.க்கும் பெரிய அடுக்குகளை மீ.சி.ம.க்கும் எடுக்க."),
+      verify: bilingual("The numerical products 21 × 35 and 7 × 105 both give 735. Both pairs have total exponent 3 for x and for y, so their products agree.", "21 × 35, 7 × 105 ஆகிய இரு எண் பெருக்கல்களிலும் 735 கிடைக்கிறது. இரு சோடிகளிலும் x, y ஆகியவற்றின் மொத்த அடுக்கு தலா 3. எனவே பெருக்கற்பலன்கள் சமம்."),
+      working: {
+        1: {math: display("\\begin{aligned}\\text{GCD}&=7xy\\\\\\text{LCM}&=3\\times5\\times7\\times x^2y^2\\\\&=105x^2y^2\\end{aligned}", "GCD = 7xy. LCM = 3 × 5 × 7 × x²y² = 105x²y²."), mathTa: display("\\begin{aligned}\\text{மீ.பெ.வ}&=7xy\\\\\\text{மீ.சி.ம}&=3\\times5\\times7\\times x^2y^2\\\\&=105x^2y^2\\end{aligned}", "மீ.பெ.வ = 7xy. மீ.சி.ம = 3 × 5 × 7 × x²y² = 105x²y².")},
+        2: {math: display("\\begin{aligned}f(x)g(x)&=(21x^2y)(35xy^2)\\\\&=735x^3y^3\\\\\\text{LCM}\\times\\text{GCD}&=(105x^2y^2)(7xy)\\\\&=735x^3y^3\\end{aligned}", "f(x) × g(x) = (21x²y)(35xy²) = 735x³y³. LCM × GCD = (105x²y²)(7xy) = 735x³y³."), mathTa: display("\\begin{aligned}f(x)g(x)&=(21x^2y)(35xy^2)\\\\&=735x^3y^3\\\\\\text{மீ.சி.ம}\\times\\text{மீ.பெ.வ}&=(105x^2y^2)(7xy)\\\\&=735x^3y^3\\end{aligned}", "f(x) × g(x) = (21x²y)(35xy²) = 735x³y³. மீ.சி.ம × மீ.பெ.வ = (105x²y²)(7xy) = 735x³y³.")}
+      },
+      answerMath: {
+        en: display("\\begin{aligned}\\text{GCD}&=7xy\\\\\\text{LCM}&=105x^2y^2\\end{aligned}", "GCD = 7xy. LCM = 105x²y²."),
+        ta: display("\\begin{aligned}\\text{மீ.பெ.வ}&=7xy\\\\\\text{மீ.சி.ம}&=105x^2y^2\\end{aligned}", "மீ.பெ.வ = 7xy. மீ.சி.ம = 105x²y².")
+      },
+      stages: [
+        stage([0], 1, "Separate prime and variable factors", "பகா எண் காரணிகளையும் மாறிக் காரணிகளையும் பிரிக்க"),
+        stage([1], 1, "Read the smaller and larger powers", "சிறிய, பெரிய அடுக்குகளைத் தேர்ந்தெடுக்க"),
+        stage([2], 1, "Compare the two products", "இரண்டு பெருக்கற்பலன்களையும் ஒப்பிடுக")
+      ]
+    },
+    "c10-3-ex3-3-q1-ii": {
+      understand: bilingual("One input already has the factor x + 1. The other is a sum of cubes, so it may have that same factor.", "முதல் கோவையில் x + 1 ஏற்கெனவே ஒரு காரணி. இரண்டாவது கனங்களின் கூடுதல் என்பதால் அதே காரணி அதிலும் இருக்கலாம்."),
+      plan: bilingual("Factor x³ − 1 and x³ + 1 using the two cube identities. Count the shared factor when finding the GCD and each required factor when finding the LCM.", "கனங்களின் கூடுதல், வித்தியாச முற்றொருமைகளால் x³ − 1, x³ + 1 ஆகியவற்றைக் காரணிப்படுத்துக. பொதுக்காரணியை மீ.பெ.வ.யிலும் தேவைப்படும் எல்லாக் காரணிகளையும் மீ.சி.ம.யிலும் எடுக்க."),
+      verify: bilingual("Both products contain two copies of x + 1. They also contain one copy each of x − 1, x² + x + 1 and x² − x + 1, so the products are equal.", "இரு பெருக்கற்பலன்களிலும் (x + 1)² உள்ளது. x − 1, x² + x + 1, x² − x + 1 ஆகிய காரணிகள் ஒவ்வொன்றும் ஓர் அடுக்கில் உள்ளன. எனவே பெருக்கற்பலன்கள் சமம்."),
+      working: {
+        1: {math: display("\\begin{aligned}\\text{GCD}&=x+1\\\\\\text{LCM}&=(x-1)(x+1)\\\\&\\quad\\times(x^2+x+1)(x^2-x+1)\\end{aligned}", "GCD = x + 1. LCM = (x − 1)(x + 1)(x² + x + 1)(x² − x + 1)."), mathTa: display("\\begin{aligned}\\text{மீ.பெ.வ}&=x+1\\\\\\text{மீ.சி.ம}&=(x-1)(x+1)\\\\&\\quad\\times(x^2+x+1)(x^2-x+1)\\end{aligned}", "மீ.பெ.வ = x + 1. மீ.சி.ம = (x − 1)(x + 1)(x² + x + 1)(x² − x + 1).")},
+        2: {math: display("\\begin{aligned}f(x)g(x)&=(x^3-1)(x^3+1)(x+1)\\\\&=\\text{LCM}\\times\\text{GCD}\\end{aligned}", "f(x) × g(x) = (x³ − 1)(x³ + 1)(x + 1) = LCM × GCD."), mathTa: display("\\begin{aligned}f(x)g(x)&=(x^3-1)(x^3+1)(x+1)\\\\&=\\text{மீ.சி.ம}\\times\\text{மீ.பெ.வ}\\end{aligned}", "f(x) × g(x) = (x³ − 1)(x³ + 1)(x + 1) = மீ.சி.ம × மீ.பெ.வ.")}
+      },
+      answerMath: {
+        en: display("\\begin{aligned}\\text{GCD}&=x+1\\\\\\text{LCM}&=(x-1)(x+1)\\\\&\\quad\\times(x^2+x+1)(x^2-x+1)\\end{aligned}", "GCD = x + 1. LCM = (x − 1)(x + 1)(x² + x + 1)(x² − x + 1)."),
+        ta: display("\\begin{aligned}\\text{மீ.பெ.வ}&=x+1\\\\\\text{மீ.சி.ம}&=(x-1)(x+1)\\\\&\\quad\\times(x^2+x+1)(x^2-x+1)\\end{aligned}", "மீ.பெ.வ = x + 1. மீ.சி.ம = (x − 1)(x + 1)(x² + x + 1)(x² − x + 1).")
+      },
+      stages: [
+        stage([0], 1, "Apply sum and difference of cubes", "கனங்களின் கூடுதல், வித்தியாச முற்றொருமைகளைப் பயன்படுத்துக"),
+        stage([1], 1, "Find the shared factor and the LCM", "பொதுக்காரணியையும் மீ.சி.ம.யையும் காண்க"),
+        stage([2], 1, "Compare the multiplicities in both products", "இரு பெருக்கற்பலன்களிலும் காரணிகளின் அடுக்குகளை ஒப்பிடுக")
+      ]
+    },
+    "c10-3-ex3-3-q1-iii": {
+      understand: bilingual("Each polynomial has two terms. Factoring will show how the extra factor y connects the two expressions.", "ஒவ்வொரு கோவையிலும் இரு உறுப்புகள் உள்ளன. காரணிப்படுத்தினால் கூடுதல் காரணி y இரண்டு கோவைகளையும் எவ்வாறு தொடர்புபடுத்துகிறது எனத் தெரியும்."),
+      plan: bilingual("Take xy out of x²y + xy² and x out of x² + xy. Compare the two factored expressions to determine the GCD and LCM.", "x²y + xy² இலிருந்து xy-ஐயும் x² + xy இலிருந்து x-ஐயும் வெளியே எடுக்க. காரணிப்படுத்திய வடிவங்களை ஒப்பிட்டு மீ.பெ.வ, மீ.சி.ம ஆகியவற்றைக் காண்க."),
+      verify: bilingual("The first polynomial is y times the second. Their GCD is the second and their LCM is the first, and multiplying either pair gives x²y(x + y)².", "முதல் கோவை இரண்டாவதின் y மடங்கு. இரண்டாவது கோவை மீ.பெ.வ. ஆகவும் முதலாவது மீ.சி.ம. ஆகவும் அமைகின்றன. எந்தச் சோடியைப் பெருக்கினாலும் x²y(x + y)² கிடைக்கும்."),
+      working: {
+        1: {math: display("\\begin{aligned}\\text{GCD}&=x(x+y)\\\\\\text{LCM}&=xy(x+y)\\end{aligned}", "GCD = x(x + y). LCM = xy(x + y)."), mathTa: display("\\begin{aligned}\\text{மீ.பெ.வ}&=x(x+y)\\\\\\text{மீ.சி.ம}&=xy(x+y)\\end{aligned}", "மீ.பெ.வ = x(x + y). மீ.சி.ம = xy(x + y).")},
+        2: {math: display("\\begin{aligned}f(x)g(x)&=[xy(x+y)][x(x+y)]\\\\&=x^2y(x+y)^2\\\\&=\\text{LCM}\\times\\text{GCD}\\end{aligned}", "f(x) × g(x) = [xy(x + y)][x(x + y)] = x²y(x + y)² = LCM × GCD."), mathTa: display("\\begin{aligned}f(x)g(x)&=[xy(x+y)][x(x+y)]\\\\&=x^2y(x+y)^2\\\\&=\\text{மீ.சி.ம}\\times\\text{மீ.பெ.வ}\\end{aligned}", "f(x) × g(x) = [xy(x + y)][x(x + y)] = x²y(x + y)² = மீ.சி.ம × மீ.பெ.வ.")}
+      },
+      answerMath: {
+        en: display("\\begin{aligned}\\text{GCD}&=x(x+y)\\\\\\text{LCM}&=xy(x+y)\\end{aligned}", "GCD = x(x + y). LCM = xy(x + y)."),
+        ta: display("\\begin{aligned}\\text{மீ.பெ.வ}&=x(x+y)\\\\\\text{மீ.சி.ம}&=xy(x+y)\\end{aligned}", "மீ.பெ.வ = x(x + y). மீ.சி.ம = xy(x + y).")
+      },
+      stages: [
+        stage([0], 1, "Extract xy and x", "xy, x ஆகியவற்றை வெளியே எடுக்க"),
+        stage([1], 1, "Use the fact that one is a multiple of the other", "ஒரு கோவை மற்றதன் மடங்கு என்பதைப் பயன்படுத்துக"),
+        stage([2], 1, "Verify the common product", "பொதுப் பெருக்கற்பலனைச் சரிபார்க்க")
+      ]
+    },
+    "c10-3-ex3-3-q2-i": {
+      understand: bilingual("The shared factor a − 2 is given. Find the LCM of the two quadratics using the factors each one requires.", "பொதுக்காரணி a − 2 கொடுக்கப்பட்டுள்ளது. ஒவ்வொரு இரண்டாம் படிக் கோவைக்கும் தேவைப்படும் காரணிகளைக் கொண்டு மீ.சி.ம. காண்க."),
+      plan: bilingual("Factor both quadratics, multiply the factored forms and divide by the given GCD. One of the two copies of a − 2 is removed.", "இரு இரண்டாம் படிக் கோவைகளையும் காரணிப்படுத்திப் பெருக்குக. கொடுக்கப்பட்ட மீ.பெ.வ.யால் வகுக்கும்போது a − 2 இன் ஓர் அடுக்கு நீங்கும்."),
+      verify: bilingual("The LCM divided by the first and second original polynomials gives a − 3 and a + 6 respectively. These quotients have different roots, so the multiple contains only the factors required.", "மீ.சி.ம.யை முதல், இரண்டாம் அசல் கோவைகளால் வகுத்தால் முறையே a − 3, a + 6 கிடைக்கின்றன. அவற்றின் மூலங்கள் வேறுபடுவதால் தேவையான காரணிகள் மட்டுமே மீ.சி.ம.யில் உள்ளன."),
+      working: {
+        0: {math: display("\\begin{aligned}f(a)&=(a+6)(a-2)\\\\g(a)&=(a-2)(a-3)\\end{aligned}", "f(a) = (a + 6)(a − 2). g(a) = (a − 2)(a − 3)."), mathTa: display("\\begin{aligned}f(a)&=(a+6)(a-2)\\\\g(a)&=(a-2)(a-3)\\end{aligned}", "f(a) = (a + 6)(a − 2). g(a) = (a − 2)(a − 3).")},
+        1: {math: display("\\begin{aligned}\\text{LCM}&=\\dfrac{f(a)g(a)}{\\text{GCD}}\\\\&=(a+6)\\cdot\\dfrac{(a-2)^2}{a-2}\\cdot(a-3)\\end{aligned}", "LCM = f(a)g(a) / GCD = (a + 6) × [(a − 2)² / (a − 2)] × (a − 3)."), mathTa: display("\\begin{aligned}\\text{மீ.சி.ம}&=\\dfrac{f(a)g(a)}{\\text{மீ.பெ.வ}}\\\\&=(a+6)\\cdot\\dfrac{(a-2)^2}{a-2}\\cdot(a-3)\\end{aligned}", "மீ.சி.ம = f(a)g(a) / மீ.பெ.வ = (a + 6) × [(a − 2)² / (a − 2)] × (a − 3).")}
+      },
+      stages: [
+        stage([0], 1, "Factor both quadratics", "இரு இரண்டாம் படிக் கோவைகளையும் காரணிப்படுத்துக"),
+        stage([1], 1, "Divide the product by the given GCD", "பெருக்கற்பலனைக் கொடுக்கப்பட்ட மீ.பெ.வ.யால் வகுக்க"),
+        stage([2], 1, "Keep one copy of a − 2", "a − 2 இன் ஓர் அடுக்கை வைத்துக்கொள்ளவும்")
+      ]
+    },
+    "c10-3-ex3-3-q2-ii": {
+      understand: bilingual("The first input contains a difference of cubes after x is extracted. The second is the square of the given GCD x − 3a.", "முதல் கோவையிலிருந்து x-ஐ வெளியே எடுத்தால் கனங்களின் வித்தியாசம் கிடைக்கும். இரண்டாவது கோவை கொடுக்கப்பட்ட மீ.பெ.வ. x − 3a இன் வர்க்கம்."),
+      plan: bilingual("Apply the difference-of-cubes identity with 3a as the cube base. Use the product of the two inputs divided by the given GCD.", "3a-ஐ கனத்தின் அடியாகக் கொண்டு கன வித்தியாச முற்றொருமையைப் பயன்படுத்துக. இரு கோவைகளின் பெருக்கற்பலனைக் கொடுக்கப்பட்ட மீ.பெ.வ.யால் வகுக்க."),
+      verify: bilingual("The result is x − 3a times the first input and x(x² + 3ax + 9a²) times the second. These identities verify divisibility with a treated symbolically as in the supplied GCD.", "விடை முதல் கோவையின் x − 3a மடங்கு. அது இரண்டாவது கோவையின் x(x² + 3ax + 9a²) மடங்கும் ஆகும். கொடுக்கப்பட்ட மீ.பெ.வ.யில் உள்ளபடி a-ஐக் குறியீடாகக் கொண்டு இந்த வகுபடுதலைச் சரிபார்க்கலாம்."),
+      working: {
+        0: {math: display("\\begin{aligned}f(x)&=x(x^3-27a^3)\\\\&=x(x-3a)(x^2+3ax+9a^2)\\end{aligned}", "f(x) = x(x³ − 27a³) = x(x − 3a)(x² + 3ax + 9a²)."), mathTa: display("\\begin{aligned}f(x)&=x(x^3-27a^3)\\\\&=x(x-3a)(x^2+3ax+9a^2)\\end{aligned}", "f(x) = x(x³ − 27a³) = x(x − 3a)(x² + 3ax + 9a²).")},
+        1: {math: display("\\begin{aligned}\\text{LCM}&=\\dfrac{f(x)g(x)}{\\text{GCD}}\\\\&=\\dfrac{x(x-3a)(x-3a)^2}{x-3a}\\\\&\\quad\\times(x^2+3ax+9a^2)\\end{aligned}", "LCM = f(x)g(x) / GCD = [x(x − 3a)(x − 3a)² / (x − 3a)] × (x² + 3ax + 9a²)."), mathTa: display("\\begin{aligned}\\text{மீ.சி.ம}&=\\dfrac{f(x)g(x)}{\\text{மீ.பெ.வ}}\\\\&=\\dfrac{x(x-3a)(x-3a)^2}{x-3a}\\\\&\\quad\\times(x^2+3ax+9a^2)\\end{aligned}", "மீ.சி.ம = f(x)g(x) / மீ.பெ.வ = [x(x − 3a)(x − 3a)² / (x − 3a)] × (x² + 3ax + 9a²).")},
+        2: {math: display("\\begin{aligned}\\text{LCM}&=x(x-3a)^2\\\\&\\quad\\times(x^2+3ax+9a^2)\\end{aligned}", "LCM = x(x − 3a)²(x² + 3ax + 9a²)."), mathTa: display("\\begin{aligned}\\text{மீ.சி.ம}&=x(x-3a)^2\\\\&\\quad\\times(x^2+3ax+9a^2)\\end{aligned}", "மீ.சி.ம = x(x − 3a)²(x² + 3ax + 9a²).")}
+      },
+      stages: [
+        stage([0], 1, "Extract x and factor the difference of cubes", "x-ஐ வெளியே எடுத்துக் கன வித்தியாசத்தைக் காரணிப்படுத்துக"),
+        stage([1], 1, "Cancel the given common factor", "கொடுக்கப்பட்ட பொதுக்காரணியை நீக்குக"),
+        stage([2], 1, "Retain the square factor in the LCM", "மீ.சி.ம.யில் வர்க்கக் காரணியை வைத்துக்கொள்ளவும்")
+      ]
+    },
+    "c10-3-ex3-3-q3-i": {
+      understand: bilingual("The LCM is given, so the GCD can be recovered from the product of the two inputs. The inputs have different numerical factors and lowest powers of x.", "மீ.சி.ம. கொடுக்கப்பட்டுள்ளது. இரு கோவைகளின் பெருக்கற்பலனிலிருந்து மீ.பெ.வ. காணலாம். கோவைகளின் எண் காரணிகளும் x-இன் சிறிய அடுக்குகளும் வேறுபடுகின்றன."),
+      plan: bilingual("Extract 12x³ and 8x² and factor the second bracket. Divide the resulting product by 24x³(x − 1)(x − 2).", "12x³, 8x² ஆகியவற்றை முறையே வெளியே எடுத்து, இரண்டாவது அடைப்புக்குறியைக் காரணிப்படுத்துக. கிடைத்த பெருக்கற்பலனை 24x³(x − 1)(x − 2) ஆல் வகுக்க."),
+      verify: bilingual("Dividing the inputs by 4x²(x − 1) leaves 3x and 2(x − 2). Their numerical contents and linear factors share no additional divisor. Multiplying the answer by the given LCM recovers the original product.", "கோவைகளை 4x²(x − 1) ஆல் வகுத்தால் 3x, 2(x − 2) கிடைக்கின்றன. அவற்றின் எண் காரணிகளும் நேரியல் காரணிகளும் கூடுதலாகப் பொதுவகுத்தியைத் தருவதில்லை. விடையைக் கொடுக்கப்பட்ட மீ.சி.ம. ஆல் பெருக்கினால் அசல் பெருக்கற்பலன் கிடைக்கும்."),
+      working: {
+        0: {math: display("\\begin{aligned}f(x)&=12x^3(x-1)\\\\g(x)&=8x^2(x^2-3x+2)\\\\&=8x^2(x-1)(x-2)\\end{aligned}", "f(x) = 12x³(x − 1). g(x) = 8x²(x² − 3x + 2) = 8x²(x − 1)(x − 2)."), mathTa: display("\\begin{aligned}f(x)&=12x^3(x-1)\\\\g(x)&=8x^2(x^2-3x+2)\\\\&=8x^2(x-1)(x-2)\\end{aligned}", "f(x) = 12x³(x − 1). g(x) = 8x²(x² − 3x + 2) = 8x²(x − 1)(x − 2).")},
+        1: {math: display("\\begin{aligned}\\text{GCD}&=\\dfrac{f(x)g(x)}{\\text{LCM}}\\\\&=12x^3(x-1)\\cdot\\dfrac{8x^2(x-1)(x-2)}{24x^3(x-1)(x-2)}\\end{aligned}", "GCD = f(x)g(x) / LCM = 12x³(x − 1) × [8x²(x − 1)(x − 2) / 24x³(x − 1)(x − 2)]."), mathTa: display("\\begin{aligned}\\text{மீ.பெ.வ}&=\\dfrac{f(x)g(x)}{\\text{மீ.சி.ம}}\\\\&=12x^3(x-1)\\cdot\\dfrac{8x^2(x-1)(x-2)}{24x^3(x-1)(x-2)}\\end{aligned}", "மீ.பெ.வ = f(x)g(x) / மீ.சி.ம = 12x³(x − 1) × [8x²(x − 1)(x − 2) / 24x³(x − 1)(x − 2)].")}
+      },
+      stages: [
+        stage([0], 1, "Factor the two given inputs", "கொடுக்கப்பட்ட இரு கோவைகளையும் காரணிப்படுத்துக"),
+        stage([1], 1, "Divide by the given LCM", "கொடுக்கப்பட்ட மீ.சி.ம.யால் வகுக்க"),
+        stage([2], 1, "Identify the remaining common factor", "எஞ்சிய பொதுக்காரணியைக் காண்க")
+      ]
+    },
+    "c10-3-ex3-3-q3-ii": {
+      understand: bilingual("The supplied LCM contains x³ + y³ in full and adds the quadratic x² + xy + y². The GCD can be isolated from the other input.", "கொடுக்கப்பட்ட மீ.சி.ம.யில் x³ + y³ முழுவதும் உள்ளது. அதனுடன் x² + xy + y² என்ற இரண்டாம் படிக் கோவையும் உள்ளது. மற்ற கோவையிலிருந்து மீ.பெ.வ.யைப் பிரித்தறியலாம்."),
+      plan: bilingual("Write the quartic as (x² + y²)² − (xy)². Factor that difference of squares and divide the product by the supplied LCM.", "நான்காம் படிக் கோவையை (x² + y²)² − (xy)² என எழுதுக. இந்த வர்க்க வித்தியாசத்தைக் காரணிப்படுத்தி, இரு கோவைகளின் பெருக்கற்பலனைக் கொடுக்கப்பட்ட மீ.சி.ம.யால் வகுக்க."),
+      verify: bilingual("The proposed GCD divides the sum of cubes with quotient x + y, and divides the quartic with quotient x² + xy + y². Substituting x = −y in the latter gives y², so the quotients are coprime.", "கிடைத்த மீ.பெ.வ.யால் கனங்களின் கூடுதலை வகுத்தால் x + y, நான்காம் படிக் கோவையை வகுத்தால் x² + xy + y² கிடைக்கின்றன. பின்னதில் x = −y எனப் பிரதியிட்டால் y² கிடைப்பதால் ஈவுகளுக்குப் பொதுக்காரணி இல்லை."),
+      working: {
+        0: {math: display("\\begin{aligned}x^4+x^2y^2+y^4&=(x^2+y^2)^2-(xy)^2\\\\&=(x^2+xy+y^2)\\\\&\\quad\\times(x^2-xy+y^2)\\end{aligned}", "x⁴ + x²y² + y⁴ = (x² + y²)² − (xy)² = (x² + xy + y²)(x² − xy + y²)."), mathTa: display("\\begin{aligned}x^4+x^2y^2+y^4&=(x^2+y^2)^2-(xy)^2\\\\&=(x^2+xy+y^2)\\\\&\\quad\\times(x^2-xy+y^2)\\end{aligned}", "x⁴ + x²y² + y⁴ = (x² + y²)² − (xy)² = (x² + xy + y²)(x² − xy + y²).")},
+        1: {math: display("\\begin{aligned}\\text{GCD}&=\\dfrac{f(x)g(x)}{\\text{LCM}}\\\\&=\\dfrac{x^3+y^3}{x^3+y^3}\\cdot\\dfrac{x^2+xy+y^2}{x^2+xy+y^2}\\\\&\\quad\\times(x^2-xy+y^2)\\end{aligned}", "GCD = f(x)g(x) / LCM = [(x³ + y³) / (x³ + y³)] × [(x² + xy + y²) / (x² + xy + y²)] × (x² − xy + y²)."), mathTa: display("\\begin{aligned}\\text{மீ.பெ.வ}&=\\dfrac{f(x)g(x)}{\\text{மீ.சி.ம}}\\\\&=\\dfrac{x^3+y^3}{x^3+y^3}\\cdot\\dfrac{x^2+xy+y^2}{x^2+xy+y^2}\\\\&\\quad\\times(x^2-xy+y^2)\\end{aligned}", "மீ.பெ.வ = f(x)g(x) / மீ.சி.ம = [(x³ + y³) / (x³ + y³)] × [(x² + xy + y²) / (x² + xy + y²)] × (x² − xy + y²).")}
+      },
+      stages: [
+        stage([0], 1, "Factor the quartic by a square difference", "வர்க்க வித்தியாசத்தால் நான்காம் படிக் கோவையைக் காரணிப்படுத்துக"),
+        stage([1], 1, "Cancel the supplied LCM factors", "கொடுக்கப்பட்ட மீ.சி.ம. காரணிகளை நீக்குக"),
+        stage([2], 1, "Read the remaining quadratic", "எஞ்சிய இரண்டாம் படிக் கோவையைக் காண்க")
+      ]
+    },
+    "c10-3-ex3-3-q4-i": {
+      understand: bilingual("The table gives p(x), the GCD and the LCM in terms of a. Fill the missing q(x) entry.", "அட்டவணையில் p(x), மீ.பெ.வ, மீ.சி.ம ஆகியவை a மூலம் கொடுக்கப்பட்டுள்ளன. விடுபட்ட q(x)-ஐ நிரப்புக."),
+      plan: bilingual("Use p(x)q(x) = LCM × GCD and solve by division. Factor the given quadratic and check that its two factors divide the LCM.", "p(x)q(x) = மீ.சி.ம × மீ.பெ.வ என்ற தொடர்பைப் பயன்படுத்தி வகுத்துத் தீர்க்க. கொடுக்கப்பட்ட இரண்டாம் படிக் கோவையைக் காரணிப்படுத்தி, அதன் இரு காரணிகளும் மீ.சி.ம.யை வகுப்பதைச் சரிபார்க்க."),
+      verify: bilingual("Pair (a + 2)(a − 7) with p(x) = (a − 7)(a − 5). The only shared linear factor is a − 7, and the product of the three distinct factors expands to the given cubic.", "(a + 2)(a − 7) உடன் p(x) = (a − 7)(a − 5) ஐ ஒப்பிடுக. ஒரே பொது நேரியல் காரணி a − 7. மூன்று வெவ்வேறு காரணிகளைப் பெருக்கினால் கொடுக்கப்பட்ட மூன்றாம் படிக் கோவை கிடைக்கும்."),
+      working: {
+        0: {math: display("\\begin{aligned}p(x)&=(a-7)(a-5)\\\\\\text{LCM}&=a^3-10a^2+11a+70\\\\&=(a-7)(a-5)(a+2)\\end{aligned}", "p(x) = (a − 7)(a − 5). LCM = a³ − 10a² + 11a + 70 = (a − 7)(a − 5)(a + 2)."), mathTa: display("\\begin{aligned}p(x)&=(a-7)(a-5)\\\\\\text{மீ.சி.ம}&=a^3-10a^2+11a+70\\\\&=(a-7)(a-5)(a+2)\\end{aligned}", "p(x) = (a − 7)(a − 5). மீ.சி.ம = a³ − 10a² + 11a + 70 = (a − 7)(a − 5)(a + 2).")},
+        1: {math: display("\\begin{aligned}q(x)&=\\dfrac{\\text{LCM}\\times\\text{GCD}}{p(x)}\\\\&=\\dfrac{(a-7)(a-5)}{(a-7)(a-5)}\\\\&\\quad\\times(a+2)(a-7)\\end{aligned}", "q(x) = (LCM × GCD) / p(x) = [(a − 7)(a − 5) / ((a − 7)(a − 5))] × (a + 2)(a − 7)."), mathTa: display("\\begin{aligned}q(x)&=\\dfrac{\\text{மீ.சி.ம}\\times\\text{மீ.பெ.வ}}{p(x)}\\\\&=\\dfrac{(a-7)(a-5)}{(a-7)(a-5)}\\\\&\\quad\\times(a+2)(a-7)\\end{aligned}", "q(x) = (மீ.சி.ம × மீ.பெ.வ) / p(x) = [(a − 7)(a − 5) / ((a − 7)(a − 5))] × (a + 2)(a − 7).")}
+      },
+      stages: [
+        stage([0], 1, "Factor p(x) and the LCM", "p(x), மீ.சி.ம ஆகியவற்றைக் காரணிப்படுத்துக"),
+        stage([1], 1, "Divide LCM times GCD by p(x)", "மீ.சி.ம, மீ.பெ.வ ஆகியவற்றின் பெருக்கற்பலனை p(x) ஆல் வகுக்க"),
+        stage([2], 1, "Complete the q(x) entry", "q(x) பதிவை நிரப்புக")
+      ]
+    },
+    "c10-3-ex3-3-q4-ii": {
+      understand: bilingual("Here q(x) is given and p(x) is missing. The quartic factor in the LCM can be split to expose the factors already present in q(x).", "இங்கு q(x) கொடுக்கப்பட்டுள்ளது, p(x) விடுபட்டுள்ளது. மீ.சி.ம.யிலுள்ள நான்காம் படிக் காரணியைப் பிரித்தால் q(x)-இல் ஏற்கெனவே உள்ள காரணிகள் தெரியும்."),
+      plan: bilingual("Factor x⁴ + x²y² + y⁴ as a difference of squares. Multiply the LCM by x² − y² and divide by the factors of q(x).", "x⁴ + x²y² + y⁴ ஐ வர்க்க வித்தியாசமாகக் காரணிப்படுத்துக. மீ.சி.ம.யை x² − y² ஆல் பெருக்கி, q(x)-இன் காரணிகளால் வகுக்க."),
+      verify: bilingual("Both recovered polynomials share x² − y². After removing it, the quotients x² + xy + y² and (x² + y²)(x² + y² − xy) are coprime over integer polynomials, so their LCM has the supplied factorisation.", "மீட்ட p(x), கொடுக்கப்பட்ட q(x) இரண்டுக்கும் x² − y² பொதுவானது. அதை நீக்கினால் x² + xy + y² மற்றும் (x² + y²)(x² + y² − xy) கிடைக்கின்றன. இவை முழு எண் கெழுக்களுள்ள கோவைகளில் சார்பகாக் கோவைகள். எனவே மீ.சி.ம. கொடுக்கப்பட்ட காரணிப்படுத்தலைக் கொண்டுள்ளது."),
+      working: {
+        0: {math: display("\\begin{aligned}x^4+x^2y^2+y^4&=(x^2+y^2)^2-(xy)^2\\\\&=(x^2+xy+y^2)\\\\&\\quad\\times(x^2+y^2-xy)\\end{aligned}", "x⁴ + x²y² + y⁴ = (x² + y²)² − (xy)² = (x² + xy + y²)(x² + y² − xy)."), mathTa: display("\\begin{aligned}x^4+x^2y^2+y^4&=(x^2+y^2)^2-(xy)^2\\\\&=(x^2+xy+y^2)\\\\&\\quad\\times(x^2+y^2-xy)\\end{aligned}", "x⁴ + x²y² + y⁴ = (x² + y²)² − (xy)² = (x² + xy + y²)(x² + y² − xy).")},
+        1: {math: display("\\begin{aligned}p(x)&=\\dfrac{\\text{LCM}\\times\\text{GCD}}{q(x)}\\\\&=\\dfrac{x^4-y^4}{x^4-y^4}\\cdot\\dfrac{x^2+y^2-xy}{x^2+y^2-xy}\\\\&\\quad\\times(x^2+xy+y^2)(x^2-y^2)\\end{aligned}", "p(x) = (LCM × GCD) / q(x) = [(x⁴ − y⁴) / (x⁴ − y⁴)] × [(x² + y² − xy) / (x² + y² − xy)] × (x² + xy + y²)(x² − y²)."), mathTa: display("\\begin{aligned}p(x)&=\\dfrac{\\text{மீ.சி.ம}\\times\\text{மீ.பெ.வ}}{q(x)}\\\\&=\\dfrac{x^4-y^4}{x^4-y^4}\\cdot\\dfrac{x^2+y^2-xy}{x^2+y^2-xy}\\\\&\\quad\\times(x^2+xy+y^2)(x^2-y^2)\\end{aligned}", "p(x) = (மீ.சி.ம × மீ.பெ.வ) / q(x) = [(x⁴ − y⁴) / (x⁴ − y⁴)] × [(x² + y² − xy) / (x² + y² − xy)] × (x² + xy + y²)(x² − y²).")}
+      },
+      stages: [
+        stage([0], 1, "Factor the quartic", "நான்காம் படிக் கோவையைக் காரணிப்படுத்துக"),
+        stage([1], 1, "Use q(x) to cancel known factors", "q(x) மூலம் தெரிந்த காரணிகளை நீக்குக"),
+        stage([2], 1, "Complete the p(x) entry", "p(x) பதிவை நிரப்புக")
+      ]
     }
   };
 })();
