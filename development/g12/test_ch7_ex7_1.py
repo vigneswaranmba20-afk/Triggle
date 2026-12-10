@@ -46,8 +46,12 @@ def verify():
     assert simplify(diff(shoreline,theta).subs(theta,pi/4)*2*pi/10)==2*pi
     assert sec(pi/4)**2==2
     figure=ElementTree.parse(HERE/'web/beacon-related-rates.svg').getroot()
-    assert [node.text for node in figure.findall('.//{*}text')]==['5','θ','x']
-    assert 'M84 31l100 100' in [path.get('d') for path in figure.findall('.//{*}path')]
+    assert [node.text for node in figure.findall('.//{*}text')]==['5 km','θ','x']
+    bank,perpendicular,beam=figure.findall('.//{*}line')
+    assert bank.get('y1')==bank.get('y2')==perpendicular.get('y2')==beam.get('y2')
+    assert perpendicular.get('x1')==perpendicular.get('x2')==beam.get('x1')
+    assert perpendicular.get('y1')==beam.get('y1')
+    assert float(beam.get('x2'))-float(beam.get('x1'))==float(beam.get('y2'))-float(beam.get('y1'))
     water=pi*(Rational(5,12)*h)**2*h/3
     assert simplify(10/diff(water,h).subs(h,8))==9/(10*pi)
     assert rows['8']['answer']['math']==[r'\dfrac9{10\pi}']

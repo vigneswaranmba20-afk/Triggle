@@ -1,5 +1,6 @@
 """Exact optimization checks for admissible dimensions and model assumptions."""
 from xml.etree import ElementTree
+import re
 
 from sympy import Rational, diff, limit, pi, simplify, solve, sqrt, symbols
 
@@ -30,7 +31,12 @@ def verify():
 
     semicircle=ElementTree.parse(HERE/'web/semicircle-rectangle.svg').getroot()
     assert [node.text for node in semicircle.findall('.//{*}text')]==['x','y','r']
-    assert (245-170)**2+(150-50)**2==125**2
+    arc,rectangle=semicircle.findall('.//{*}path')
+    left,baseline,radius,_,diameter=map(float,re.findall(r'[-\d.]+',arc.get('d'))[:4]+re.findall(r'[-\d.]+',arc.get('d'))[-2:-1])
+    start,rect_base,rise,width=map(float,re.findall(r'[-\d.]+',rectangle.get('d'))[:4])
+    assert baseline==rect_base and diameter==2*radius
+    assert start+width/2==left+radius
+    assert abs((width/2)**2+rise**2-radius**2)<1
     assert 2*(r/sqrt(2))**2==r*r and 2*r/sqrt(2)==r*sqrt(2)
 
     box=x*(108-x*x)/4
@@ -45,8 +51,13 @@ def verify():
     assert simplify(cone_cylinder.subs(x,b/3)/(pi*a*a*b/3))==Rational(4,9)
     figure=ElementTree.parse(HERE/'web/cone-cylinder-optimization.svg').getroot()
     assert [node.text for node in figure.findall('.//{*}text')]==['h','b','a','r']
-    assert Rational(172-122,172-22)==Rational(1,3)
-    assert Rational(260-180,300-180)==Rational(2,3)
+    cone,cylinder=figure.findall('.//{*}path')
+    left,base,centre,apex,right,_=map(float,re.findall(r'[-\d.]+',cone.get('d')))
+    cylinder_left,cylinder_base,rise,width,_=map(float,re.findall(r'[-\d.]+',cylinder.get('d')))
+    assert base==cylinder_base and abs(cylinder_left+width/2-centre)<.01
+    assert right-centre==centre-left
+    assert abs(-rise/(base-apex)-1/3)<.0001
+    assert abs((width/2)/(right-centre)-2/3)<.0001
     print('PASS twelve bilingual optimization solutions and two exact geometry diagrams.')
 
 

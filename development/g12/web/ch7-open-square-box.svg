@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" role="img" aria-labelledby="title">
+  <title id="title">An open square box has one square base and four side faces.</title>
+  <rect width="400" height="264" rx="12" fill="#fcfefd"/>
+  <g font-family="system-ui,sans-serif" font-size="16" font-weight="600" fill="#20354a">
+    <path d="M95 79l67-38h148l-67 38Z M95 79v117h148V79 M243 196l67-38V41" fill="#14837518" stroke="#148375" stroke-width="3"/><path d="M162 41v117h148 M95 196l67-38" fill="none" stroke="#20354a" stroke-width="1.5" stroke-dasharray="5 5"/><text x="170.0" y="222.0" text-anchor="middle" fill="#20354a">x</text><text x="284.0" y="203.0" text-anchor="middle" fill="#20354a">x</text><text x="75.0" y="143.0" text-anchor="middle" fill="#20354a">h</text>
+  </g>
+</svg>
