@@ -992,10 +992,6 @@
         2: {en: "Let c be the final quotient term. Its square is 16, so c can be 4 or −4. Multiply c by the doubled partial quotient plus c to find the term to subtract.", ta: "ஈவின் கடைசி உறுப்பை c என்க. அதன் வர்க்கம் 16 என்பதால் c = 4 அல்லது −4. பகுதி ஈவின் இருமடங்குடன் c ஐக் கூட்டி c ஆல் பெருக்கினால் கழிக்க வேண்டிய உறுப்பு கிடைக்கும்.", math: display("\\begin{aligned}c^2&=16\\implies c\\in\\{4,-4\\}\\\\c(2x^2-8x+c)&=2cx^2-8cx+16\\end{aligned}", "c² = 16 gives c = 4 or −4. c(2x² − 8x + c) = 2cx² − 8cx + 16."), mathTa: display("\\begin{aligned}c^2&=16\\implies c\\in\\{4,-4\\}\\\\c(2x^2-8x+c)&=2cx^2-8cx+16\\end{aligned}", "c² = 16 எனில் c = 4 அல்லது −4. c(2x² − 8x + c) = 2cx² − 8cx + 16.")},
         3: {en: "For zero remainder, compare the x² and x coefficients for each choice of c. Both pairs give perfect squares.", ta: "மீதி பூச்சியமாக இருக்க c இன் ஒவ்வொரு மதிப்புக்கும் x², x கெழுக்களை ஒப்பிடுக. இரு சோடிகளும் முழு வர்க்கங்களைத் தருகின்றன.", math: display("\\begin{aligned}m-16&=2c,\\quad n=-8c\\\\c=4&\\implies(m,n)=(24,-32)\\\\c=-4&\\implies(m,n)=(8,32)\\end{aligned}", "m − 16 = 2c, n = −8c. c = 4 gives (m, n) = (24, −32). c = −4 gives (m, n) = (8, 32)."), mathTa: display("\\begin{aligned}m-16&=2c,\\quad n=-8c\\\\c=4&\\implies(m,n)=(24,-32)\\\\c=-4&\\implies(m,n)=(8,32)\\end{aligned}", "m − 16 = 2c, n = −8c. c = 4 எனில் (m, n) = (24, −32). c = −4 எனில் (m, n) = (8, 32).")}
       },
-      answerMath: {
-        en: display("\\begin{aligned}(m,n)&=(24,-32)\\\\(m,n)&=(8,32)\\end{aligned}", "(m, n) = (24, −32) or (8, 32)."),
-        ta: display("\\begin{aligned}(m,n)&=(24,-32)\\\\(m,n)&=(8,32)\\end{aligned}", "(m, n) = (24, −32) அல்லது (8, 32).")
-      },
       stages: [
         stage([0], 1, "Take the first quotient term", "ஈவின் முதல் உறுப்பைக் காண்க"),
         stage([1], 1, "Double the partial quotient and subtract", "பகுதி ஈவை இருமடங்காக்கிக் கழிக்க"),
