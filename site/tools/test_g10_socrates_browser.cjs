@@ -104,7 +104,8 @@ async function main() {
         for (const id of ids) {
           try {
             await page.goto(`${app.base}/index.html?class=10&question=${id}`, { waitUntil: 'domcontentloaded' });
-            await check(page, id, overlays.get(id), { width, figure: figureRoutes.has(id) });
+            const figure = figureRoutes.has(id) || id.startsWith('c10-4-ex4-2-');
+            await check(page, id, overlays.get(id), { width, figure });
             const route = inventory.get(id);
             if (route.historicalTags.length) {
               const history = page.locator('#lessonCard > .exam-metadata');

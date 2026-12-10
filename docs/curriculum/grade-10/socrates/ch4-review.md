@@ -22,3 +22,15 @@ The overlay covers all 17 student routes in Exercise 4.1 and worked construction
 The existing matched figures and diagram assets are reused. Their source geometry and SVG structure are checked by the canonical Grade 10 Geometry validation. No diagram was redrawn. Example 4.11 uses eight marks from ECHO's exact July 2025 supplementary Q43A appearance. Its stage split is pedagogical. Exercise 4.1 uses suggested practice marks. Local validation passed strict KaTeX for the 51 scored displays, independent coordinate and arithmetic checks, and the existing Grade 10 Geometry release test. Human Tamil editorial review remains pending.
 
 At 390 px in mobile Chromium, all 14 distinct diagram assets used by the batch loaded and opened in the existing fullscreen figure dialog. The rendered figures were inspected for label placement, source relationships and readability. The three other Q7 records share the same square diagram as Q7(i). Q8 has no diagram requirement.
+
+## Exercise 4.2 Q1–Q10
+
+The bilingual prompts and source figures were checked on English PDF pp. 187–188 and Tamil PDF pp. 193–194, printed pp. 181–182 and 187–188 respectively. Twelve eligible subpart routes have overlays. Q8(i) remains source-blocked because its printed sides are collinear. The current source-derived outline for Q11 onward is retained pending the construction batch.
+
+Independent checks include complementary lengths and root substitution (Q1), an affine fraction of the crossing sides (Q2–Q4), side length 4 checked in the small similar triangle (Q5), an affine spacing model (Q6), symbolic composition of two dilation factors (Q7), the predicted angle-bisector division at 1.6 cm for Q8(ii), and a 3:4 right triangle check for Q9. Q10 uses two equal side-to-diagonal ratios and the resulting dilation about C. The existing figures are retained.
+
+## Exercise 4.2 Q11–Q16
+
+English PDF pp. 188–189 and Tamil PDF pp. 194–195 contain the six construction prompts, with the shared source method illustrated immediately before Exercise 4.2. Existing construction SVGs are retained. Q11–Q12 use the angle arc and a midpoint-centred circle. Q13–Q14 intersect the angle arc with an altitude parallel. Q15–Q16 use equal chords to the lower arc midpoint, and the angle-bisector theorem supplies an independent side ratio.
+
+For the angle arc, the centre's signed distance above the midpoint is half the chord times the cotangent of the desired angle. Subtracting the squared-distance equations verifies Q12's altitude of about 2.20 cm, while the existing answer-key note records 2.1 cm in both books. The parallel in Q13 gives two valid reflected points; in Q14 the horizontal displacement at altitude 4 exceeds half the base, so the perpendicular foot belongs on the extended base. Q11, Q12 and Q14 use exact whole-construction totals of 8 marks.

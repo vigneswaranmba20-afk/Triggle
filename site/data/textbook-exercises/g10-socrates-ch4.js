@@ -352,4 +352,119 @@
       ]
     }
   };
+  Object.assign(window.TriggleG10SocratesChapter4, {
+  'c10-4-ex4-2-q1-i': {
+    understand: { en: "D and E lie on the two sides from A. The segment DE is parallel to BC, so the sides are split in the same ratio.", ta: "D, E என்பவை A-இலிருந்து செல்லும் இரு பக்கங்களில் உள்ளன. DE, BC-க்கு இணை என்பதால் பக்கங்கள் ஒரே விகிதத்தில் பிரிகின்றன." },
+    plan: { en: "Use the proportionality theorem for AE to EC. Split the full 15 cm into seven equal parts and take the three belonging to AE.", ta: "AE, EC ஆகியவற்றுக்கு விகிதசமத் தேற்றத்தைப் பயன்படுத்துக. 15 செ.மீ-ஐ ஏழு சம பங்குகளாகப் பிரித்து AE-க்கு உரிய மூன்றை எடுத்துக்கொள்ளவும்." },
+    verify: { en: "The companion length EC is 60/7 cm. Adding it to 45/7 returns 15, and their ratio simplifies to 3:4.", ta: "இணை நீளம் EC என்பது 60/7 செ.மீ. அதை 45/7 உடன் கூட்டினால் 15 கிடைக்கும். அவற்றின் விகிதம் 3:4 ஆகச் சுருங்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Apply the proportionality theorem to both split sides.", "ta": "பிரிக்கப்பட்ட இரு பக்கங்களுக்கும் விகிதசமத் தேற்றத்தைப் பயன்படுத்துக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-4-ex4-2-q1-ii': {
+    understand: { en: "All four expressions represent lengths between distinct points, so admissible values of x make all four positive.", ta: "நான்கு கோவைகளும் வேறு புள்ளிகளுக்கிடையேயான நீளங்கள். எனவே பொருந்தும் x மதிப்பு நான்கையும் நேர்மமாக்க வேண்டும்." },
+    plan: { en: "Equate the two split-side ratios, cross-multiply with positive denominators and factor. Check each algebraic root against the lengths.", ta: "பிரிபக்கங்களின் இரு விகிதங்களையும் சமப்படுத்துக. நேர்மப் பகுதிகளுடன் குறுக்காகப் பெருக்கிக் காரணிப்படுத்துக. ஒவ்வொரு மூலத்தையும் நீளங்களில் சரிபார்க்கவும்." },
+    verify: { en: "At x = 1 the lengths are 1, 2, 1 and 2, giving matching ratios. At x = −1/2, AD is −11, which cannot be a length.", ta: "x = 1 எனில் நீளங்கள் 1, 2, 1, 2. விகிதங்கள் பொருந்துகின்றன. x = −1/2 எனில் AD என்பது −11. அது நீளமாக இருக்க முடியாது." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Set up the ratio equality from the parallel segment.", "ta": "இணைக் கோட்டுத்துண்டிலிருந்து விகிதச் சமன்பாட்டை அமைக்கவும்."}}, {"indexes": [1, 2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-4-ex4-2-q2': {
+    understand: { en: "The three parallel segments split both non-parallel sides. PD is the lower piece on AD, and BQ and QC are the two corresponding pieces on BC.", ta: "மூன்று இணைக் கோட்டுத்துண்டுகளும் இணையற்ற இரு பக்கங்களைப் பிரிக்கின்றன. AD-இன் கீழ்ப்பகுதி PD. BC-இல் பொருந்தும் இரண்டு பகுதிகள் BQ, QC." },
+    plan: { en: "Intersect the diagonal AC with PQ. Apply the proportionality theorem in the two resulting triangles to match AP:PD with BQ:QC.", ta: "மூலைவிட்டம் AC, PQ-வைச் சந்திக்கட்டும். கிடைக்கும் இரு முக்கோணங்களிலும் விகிதசமத் தேற்றம் கொண்டு AP:PD மற்றும் BQ:QC ஆகியவற்றைப் பொருத்துக." },
+    verify: { en: "The lower fraction of BC is 15 out of 50, or three tenths. Applying that fraction to AD = 60 gives the stated PD of 18.", ta: "BC-இன் கீழ்ப்பகுதி 50-இல் 15, அதாவது பத்தில் மூன்று பங்கு. AD = 60-இல் அந்தப் பங்கை எடுத்தால் கொடுக்கப்பட்ட PD = 18 கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Match both side ratios to the ratio on diagonal AC.", "ta": "இரு பக்க விகிதங்களையும் AC மூலைவிட்ட விகிதத்துடன் பொருத்துக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-4-ex4-2-q3': {
+    understand: { en: "AB and AC are whole sides. AD and AE are their upper pieces. The claim to prove is that the connecting line is parallel to BC.", ta: "AB, AC ஆகியவை முழுப் பக்கங்கள். AD, AE ஆகியவை அவற்றின் மேற்பகுதிகள். இணைக்கும் கோடு BC-க்கு இணை என்பதை நிறுவ வேண்டும்." },
+    plan: { en: "Subtract to obtain DB and EC. If the two split ratios agree, use the converse of the proportionality theorem.", ta: "DB, EC ஆகியவற்றைக் கழித்துக் காண்க. இரு பிரிப்பு விகிதங்களும் சமமெனில் விகிதசமத் தேற்றத்தின் மறுதலையைப் பயன்படுத்துக." },
+    verify: { en: "Both AD/AB and AE/AC are two thirds. A dilation about A by that factor maps B to D and C to E, giving the claimed parallel line.", ta: "AD/AB, AE/AC ஆகிய இரண்டும் மூன்றில் இரு பங்கு. A-வை மையமாகக் கொண்டு அதே காரணி விகிதத்தில் சுருக்கினால் B, D-க்கும் C, E-க்கும் செல்கின்றன. எனவே கேட்ட இணைக்கோடு கிடைக்கிறது." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find the remaining pieces on AB and AC.", "ta": "AB, AC ஆகியவற்றின் மீதிப் பகுதிகளைக் காண்க."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-4-ex4-2-q4-i': {
+    understand: { en: "P lies on the shared side AC of triangles ABC and ACD. The two parallel segments link that point to Q and R.", ta: "ABC, ACD முக்கோணங்களின் பொதுப் பக்கம் AC-இல் P உள்ளது. இரு இணைக் கோட்டுத்துண்டுகள் அந்தப் புள்ளியை Q, R உடன் இணைக்கின்றன." },
+    plan: { en: "Apply similarity from A in each triangle. Identify AQ/AB and AR/AD as the same whole-side scale AP/AC.", ta: "ஒவ்வொரு முக்கோணத்திலும் A-இலிருந்து வடிவொற்றுமையைப் பயன்படுத்துக. AQ/AB, AR/AD இரண்டுமே பொதுவான AP/AC விகிதம் என்பதை அடையாளம் காண்க." },
+    verify: { en: "For any admissible position of P, a single dilation about A puts B at Q and D at R. It multiplies both AB and AD by the same factor.", ta: "P-இன் எந்தப் பொருந்தும் இடத்திற்கும் A மைய ஒரே விகித அளவுமாற்றம் B-ஐ Q-க்கும் D-ஐ R-க்கும் கொண்டு செல்கிறது. அது AB, AD இரண்டையும் ஒரே காரணியால் பெருக்குகிறது." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find the whole-side ratio in triangle ABC.", "ta": "ABC முக்கோணத்தில் முழுப் பக்க விகிதத்தைக் காண்க."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-4-ex4-2-q4-ii': {
+    understand: { en: "The required fractions compare the outside remainder with the inside piece. In both triangles the matching split is PC against AP.", ta: "கேட்ட பின்னங்கள் வெளிப்பக்க மீதியையும் உள்பகுதியையும் ஒப்பிடுகின்றன. இரு முக்கோணங்களிலும் பொருந்தும் பிரிப்பு PC-க்கும் AP-க்கும் இடையிலானது." },
+    plan: { en: "Use the proportionality theorem once for PQ and once for PR. Both ratios then equal PC/AP.", ta: "PQ-க்கு ஒருமுறையும் PR-க்கு ஒருமுறையும் விகிதசமத் தேற்றத்தைப் பயன்படுத்துக. இரு விகிதங்களும் PC/AP-க்குச் சமம்." },
+    verify: { en: "If P is one third of the way from A to C, AQ and AR take one third of their sides. The remaining pieces are twice as long, confirming both ratios equal two in that case.", ta: "P, A-இலிருந்து C நோக்கி மூன்றில் ஒரு பங்கு தொலைவில் எனில் AQ, AR தத்தம் பக்கங்களில் மூன்றில் ஒரு பங்கு. மீதிப் பகுதிகள் இருமடங்கு. அவ்விடத்தில் இரு விகிதங்களும் இரண்டு." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Match QB and AQ to the corresponding AC pieces.", "ta": "QB, AQ ஆகியவற்றை AC-இன் பொருந்தும் பகுதிகளுடன் இணைக்கவும்."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-4-ex4-2-q5': {
+    understand: { en: "All sides of the rhombus have length x. Since P lies on AB, the segment AP has length 12 − x.", ta: "சாய்சதுரத்தின் எல்லாப் பக்கங்களின் நீளமும் x. P, AB-இல் இருப்பதால் AP-இன் நீளம் 12 − x." },
+    plan: { en: "Use PQ parallel to BC to relate the smaller triangle to ABC. Solve for the side that appears in both the scale and the remaining length.", ta: "PQ, BC-க்கு இணை என்பதால் சிறிய முக்கோணத்தையும் ABC-யையும் தொடர்புபடுத்துக. விகிதத்திலும் மீதி நீளத்திலும் வரும் பக்கத்தைக் காண்க." },
+    verify: { en: "If x is 4 cm, AP is 8 cm and the similar triangle is scaled by two thirds. Applying that to BC = 6 cm gives PQ = 4 cm, also the length of RB.", ta: "x = 4 செ.மீ எனில் AP = 8 செ.மீ. வடிவொத்த முக்கோணத்தின் விகிதம் மூன்றில் இரு பங்கு. அதை BC = 6 செ.மீ-க்குப் பயன்படுத்தினால் PQ = 4 செ.மீ. அதுவே RB-இன் நீளமும் ஆகும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Use the equal sides and parallel sides of the rhombus.", "ta": "சாய்சதுரத்தின் சமப் பக்கங்களையும் இணைப் பக்கங்களையும் பயன்படுத்துக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-4-ex4-2-q6': {
+    understand: { en: "The middle parallel EF cuts both non-parallel sides. Its intersection with diagonal AC gives a shared split ratio.", ta: "நடுவிலுள்ள இணைக்கோடு EF, இணையற்ற இரு பக்கங்களையும் வெட்டுகிறது. AC மூலைவிட்டத்துடன் அதன் வெட்டுப் புள்ளி பொதுப் பிரிப்பு விகிதத்தைத் தருகிறது." },
+    plan: { en: "In triangle ADC compare AE:ED with the diagonal split. In triangle ABC use the other parallelism to obtain BF:FC from the same diagonal.", ta: "ADC முக்கோணத்தில் AE:ED-ஐ மூலைவிட்டப் பிரிப்புடன் ஒப்பிடுக. ABC முக்கோணத்தில் மற்ற இணைநிலையால் அதே மூலைவிட்டத்திலிருந்து BF:FC-ஐப் பெறுக." },
+    verify: { en: "Each side meets the three parallel lines in the same fractional order. If the intermediate line is halfway across the spacing, both split ratios are one.", ta: "ஒவ்வொரு பக்கமும் மூன்று இணைக்கோடுகளையும் ஒரே பங்கு வரிசையில் சந்திக்கிறது. நடுக்கோடு இடைவெளியின் பாதியில் இருந்தால் இரு பிரிப்பு விகிதங்களும் ஒன்று." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Draw AC through the trapezium and label its crossing with EF.", "ta": "சரிவகத்தின் வழியே AC-ஐ வரைந்து EF-உடன் அதன் வெட்டுப் புள்ளிக்குப் பெயரிடுக."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-4-ex4-2-q7': {
+    understand: { en: "D and F lie on AB and E lies on AC. The parallel pairs give two similarities with the same scale measured along AC.", ta: "D, F ஆகியவை AB-இலும் E என்பது AC-இலும் உள்ளன. இணைக் கோட்டு இரு சோடிகள் AC வழி ஒரே விகிதத்துடன் இரண்டு வடிவொற்றுமைகளைத் தருகின்றன." },
+    plan: { en: "Use DE parallel to BC for AD/AB. Use EF parallel to CD for AF/AD. Equate the common ratio and cross-multiply.", ta: "AD/AB-க்கு DE, BC-க்கு இணை என்பதைப் பயன்படுத்துக. AF/AD-க்கு EF, CD-க்கு இணை என்பதைப் பயன்படுத்துக. பொதுவிகிதத்தைச் சமப்படுத்திக் குறுக்காகப் பெருக்குக." },
+    verify: { en: "If the scale along AC is t, then AD is t times AB and AF is t squared times AB. Both sides of the required identity become t squared times AB squared.", ta: "AC வழி விகிதம் t எனில் AD என்பது AB-இன் t மடங்கு; AF என்பது AB-இன் t வர்க்க மடங்கு. கேட்ட சமன்பாட்டின் இரு பக்கங்களும் t வர்க்கம் × AB வர்க்கம் ஆகின்றன." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Use similarity in the larger triangle to express AD/AB.", "ta": "பெரிய முக்கோணத்தின் வடிவொற்றுமையால் AD/AB-ஐ எழுதுக."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-4-ex4-2-q8-ii': {
+    understand: { en: "D splits side BC into 1.6 cm and 2.4 cm. The full third side is 4 cm, so 4, 6 and 4 form a nondegenerate triangle.", ta: "D, BC-ஐ 1.6 செ.மீ மற்றும் 2.4 செ.மீ எனப் பிரிக்கிறது. மூன்றாம் பக்கத்தின் நீளம் 4 செ.மீ. எனவே 4, 6, 4 பக்கங்களால் ஒரு முக்கோணம் அமைகிறது." },
+    plan: { en: "Compare BD:DC with AB:AC in matching order. Equality allows the converse angle-bisector theorem.", ta: "BD:DC மற்றும் AB:AC ஆகியவற்றைப் பொருந்தும் வரிசையில் ஒப்பிடுக. சமமாக இருந்தால் கோண இருசமவெட்டித் தேற்றத்தின் மறுதலையைப் பயன்படுத்துக." },
+    verify: { en: "The bisector would place D two fifths of the way from B to C because AB:AC is 2:3. Two fifths of 4 is exactly 1.6 cm.", ta: "AB:AC = 2:3 என்பதால் இருசமவெட்டி B-இலிருந்து C வரை ஐந்தில் இரு பங்கு இடத்தில் D-ஐ அமைக்கும். 4-இன் ஐந்தில் இரு பங்கு சரியாக 1.6 செ.மீ." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Identify the two side ratios for the bisector test.", "ta": "இருசமவெட்டிச் சோதனைக்கான இரு பக்க விகிதங்களைக் குறிக்கவும்."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-4-ex4-2-q9': {
+    understand: { en: "PQ is perpendicular to PR, and ST is also perpendicular to PR, so ST is parallel to PQ. S lies on the hypotenuse.", ta: "PQ, PR-க்குச் செங்குத்து; ST-யும் PR-க்குச் செங்குத்து. எனவே ST, PQ-க்கு இணை. S கர்ணத்தில் உள்ளது." },
+    plan: { en: "Use the angle-bisector theorem on QR to obtain SR/QR. Then use similarity of RST and RQP to replace SR/QR by ST/PQ.", ta: "QR-இல் கோண இருசமவெட்டித் தேற்றத்தால் SR/QR-ஐப் பெறுக. பின்னர் RST, RQP வடிவொற்றுமையால் SR/QR-க்குப் பதில் ST/PQ-ஐப் பயன்படுத்துக." },
+    verify: { en: "For legs 3 and 4, the corresponding ST is 12/7. Multiplying by the leg sum 7 returns their product 12, matching the symbolic identity.", ta: "செங்குத்துப் பக்கங்கள் 3, 4 எனில் ST என்பது 12/7. பக்கக் கூடுதல் 7-ஆல் பெருக்கினால் அவற்றின் பெருக்கல் 12 கிடைக்கிறது. அது நிறுவிய சமன்பாட்டுடன் பொருந்துகிறது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Translate the angle bisector into the split of QR.", "ta": "கோண இருசமவெட்டியைக் கொண்டு QR-இன் பிரிப்பு விகிதத்தை எழுதுக."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-4-ex4-2-q10': {
+    understand: { en: "AC divides the quadrilateral into two triangles. Their angle bisectors meet BC at E and DC at F, with AB and AD equal.", ta: "AC நாற்கரத்தை இரு முக்கோணங்களாகப் பிரிக்கிறது. அவற்றின் கோண இருசமவெட்டிகள் BC-ஐ E-யிலும் DC-ஐ F-இலும் சந்திக்கின்றன. AB, AD சமம்." },
+    plan: { en: "Apply the angle-bisector theorem on each side of AC. Invert the equal ratios to compare the pieces measured from C, then apply the converse proportionality theorem.", ta: "AC-இன் இருபக்கங்களிலும் கோண இருசமவெட்டித் தேற்றத்தைப் பயன்படுத்துக. சம விகிதங்களைத் தலைகீழாக்கி C-இலிருந்து அளக்கும் பகுதிகளை ஒப்பிடுக. பின்னர் விகிதசமத் தேற்ற மறுதலையைப் பயன்படுத்துக." },
+    verify: { en: "If the common side AB = AD is twice AC, then CE and CF each occupy one third of their corresponding sides from C. This is a dilation of BD about C.", ta: "பொதுப் பக்க நீளம் AB = AD என்பது AC-இன் இருமடங்கு எனில் CE, CF ஆகியவை C-இலிருந்து தத்தம் பக்கங்களில் மூன்றில் ஒரு பங்கு. அது C மையத்தில் BD-இன் விகித அளவுமாற்றம்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Apply the angle-bisector theorem in triangle ABC.", "ta": "ABC முக்கோணத்தில் கோண இருசமவெட்டித் தேற்றத்தைப் பயன்படுத்துக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}]
+  }
+  });
+  Object.assign(window.TriggleG10SocratesChapter4, {
+  'c10-4-ex4-2-q11': {
+    understand: { en: "The median is measured from the midpoint G of the fixed base. The prescribed vertex angle and median give two loci for R.", ta: "நிலையான அடியின் நடுப்புள்ளி G-லிருந்து நடுக்கோடு அளக்கப்படுகிறது. கொடுக்கப்பட்ட உச்சிக்கோணமும் நடுக்கோடும் R-க்கு இரு நியமப்பாதைகளைத் தருகின்றன." },
+    plan: { en: "Construct the fixed-angle arc through P and Q using a tangent, then intersect it with the 6 cm circle about G.", ta: "தொடுகோட்டைப் பயன்படுத்தி P, Q வழியாக நிலையான கோண வில்லை வரைக. பின்னர் G-ஐ மையமாகக் கொண்ட 6 செ.மீ ஆர வட்டத்துடன் வெட்டுக." },
+    verify: { en: "The distance to G is fixed by the second circle. The equal subtended angle on the upper arc is 35°. Reflecting the intersection across the perpendicular bisector preserves both conditions.", ta: "இரண்டாம் வட்டத்தால் G-க்கான தொலைவு நிலைக்கிறது. மேல் வில்லில் தாங்கும் கோணம் 35°. வெட்டுப்புள்ளியைக் குத்திருசமவெட்டியில் எதிரொளித்தால் இரு நிபந்தனைகளும் காக்கப்படும்." },
+    historicalMarks: 8,
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Draw the base and identify the median's endpoint.", "ta": "அடிப்பக்கத்தை வரைந்து நடுக்கோட்டின் முனையை அடையாளம் காண்க."}}, {"indexes": [1], "marks": 3}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-4-ex4-2-q12': {
+    understand: { en: "The 4.4 cm segment is a median to G. The requested altitude is measured perpendicular to the line QR and its foot can lie on the extension.", ta: "4.4 செ.மீ கோட்டுத்துண்டு G-க்குச் செல்லும் நடுக்கோடு. கேட்ட உயரம் QR கோட்டுக்குச் செங்குத்தாக அளக்கப்படுகிறது. அதன் அடி நீட்டிப்பில் அமையலாம்." },
+    plan: { en: "Intersect the 40° arc with the median circle, then drop the perpendicular. Compare squared distances to the two centres to calculate the height.", ta: "40° வில்லை நடுக்கோட்டுக்கான வட்டத்துடன் வெட்டிப் பின்னர் செங்குத்துக்கோடு வரைக. உயரத்தைக் கணக்கிட இரு மையங்களுக்கான தொலைவுகளின் வர்க்கங்களை ஒப்பிடுக." },
+    verify: { en: "With OG about 2.979 and PH about 2.200, the horizontal distance from G is about 3.81. The distances to G and O recover 4.4 and about 3.89 cm respectively. Both printed keys give 2.1 cm.", ta: "OG சுமார் 2.979, PH சுமார் 2.200 எனில் G-லிருந்து கிடைத்தளத் தொலைவு சுமார் 3.81. G, O ஆகியவற்றுக்கான தொலைவுகள் முறையே 4.4, சுமார் 3.89 செ.மீ ஆகின்றன. இரு அச்சு விடைக்குறிப்புகளும் 2.1 செ.மீ எனத் தருகின்றன." },
+    historicalMarks: 8,
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Construct the fixed-angle arc through Q and R.", "ta": "Q, R வழியாக நிலையான கோண வில்லை அமைக்கவும்."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}, {"indexes": [4], "marks": 1}]
+  },
+  'c10-4-ex4-2-q13': {
+    understand: { en: "The 4.5 cm altitude fixes the distance to the base line. All eligible vertices on one side of the base lie on a single parallel to it.", ta: "4.5 செ.மீ உயரம் அடிக்கோட்டுக்கான தொலைவை நிர்ணயிக்கிறது. அடியின் ஒரே பக்கத்தில் பொருந்தும் எல்லா உச்சிகளும் அதற்கான ஒரே இணைக்கோட்டில் உள்ளன." },
+    plan: { en: "Draw the arc from which QR subtends 60°. Intersect it with the parallel 4.5 cm above the base.", ta: "QR, 60° கோணத்தைத் தாங்கும் வில்லை வரைக. அடியிலிருந்து 4.5 செ.மீ மேலுள்ள இணைக்கோட்டுடன் அதை வெட்டுக." },
+    verify: { en: "With the midpoint as origin, the circle's centre is about 1.88 cm above the base and its radius is about 3.75 cm. The 4.5 cm parallel meets it at two reflected points.", ta: "நடுப்புள்ளியை ஆதியாகக் கொண்டால் வட்ட மையம் அடிக்கு மேல் சுமார் 1.88 செ.மீ. அதன் ஆரம் சுமார் 3.75 செ.மீ. 4.5 செ.மீ உயர இணைக்கோடு வட்டத்தை இரு எதிரொளிப்புப் புள்ளிகளில் வெட்டுகிறது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Set up the base and the 60° arc construction.", "ta": "அடியையும் 60° வில் அமைப்பையும் தொடங்குக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-4-ex4-2-q14': {
+    understand: { en: "The 4 cm altitude is the distance to the infinite line AB. When the vertex is selected on the arc, its foot may be outside the base segment.", ta: "4 செ.மீ உயரம் என்பது AB நீட்டும் கோட்டுக்கான தொலைவு. வில்லில் உச்சி தேர்ந்தெடுக்கும்போது அதன் செங்குத்தடி அடிக்கோட்டுத்துண்டுக்கு வெளியே அமையலாம்." },
+    plan: { en: "Construct the arc for 25° using a 65° radius direction. Take an intersection with the 4 cm parallel and join to the base endpoints.", ta: "65° ஆரத் திசையால் 25° கோணத்துக்கான வில்லை அமைக்கவும். 4 செ.மீ இணைக்கோட்டில் ஒரு வெட்டுப்புள்ளியை எடுத்து அடி முனைகளுடன் இணைக்கவும்." },
+    verify: { en: "The circle centre is about 5.90 cm above the base, with radius about 6.51 cm. At height 4 the horizontal displacement from the midpoint is about 6.22 cm, beyond either endpoint.", ta: "வட்ட மையம் அடிக்கு மேல் சுமார் 5.90 செ.மீ. ஆரம் சுமார் 6.51 செ.மீ. உயரம் 4 எனில் நடுப்புள்ளியிலிருந்து கிடைத்தள விலகல் சுமார் 6.22 செ.மீ; ஆகவே அது அடி முனைக்கு அப்பால் உள்ளது." },
+    historicalMarks: 8,
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Draw the base and the fixed-angle circle.", "ta": "அடிப்பக்கத்தையும் நிலையான கோண வட்டத்தையும் வரைக."}}, {"indexes": [1], "marks": 3}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-4-ex4-2-q15': {
+    understand: { en: "D is 4 cm from C along the 5.6 cm base, leaving 1.6 cm to B. The bisector must run through this fixed point.", ta: "5.6 செ.மீ அடியில் D, C-லிருந்து 4 செ.மீ தொலைவில் உள்ளது. B வரை 1.6 செ.மீ மீதம். இருசமவெட்டி இந்த நிலைப் புள்ளி வழியாகச் செல்ல வேண்டும்." },
+    plan: { en: "Construct the 40° vertex arc and its opposite arc midpoint I. Extend ID to the upper arc to locate A.", ta: "40° உச்சிக்கோண வில்லையும் எதிர் வில்லின் நடுப்புள்ளி I-ஐயும் அமைக்கவும். A-ஐக் காண ID-ஐ மேல் வில் வரை நீட்டுக." },
+    verify: { en: "Equal arcs on either side of I give the two 20° angles at A. The angle-bisector theorem also predicts AB:AC = 1.6:4 = 2:5.", ta: "I-இன் இருபுறமும் சம வில்கள் இருப்பதால் A-இல் இரு 20° கோணங்கள் கிடைக்கின்றன. கோண இருசமவெட்டித் தேற்றத்தின்படி AB:AC = 1.6:4 = 2:5." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Draw BC and mark the point D on it.", "ta": "BC-ஐ வரைந்து அதில் D புள்ளியைக் குறிக்கவும்."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-4-ex4-2-q16': {
+    understand: { en: "The vertex opposite fixed base PQ is R. The marked division PD = 5.2 cm leaves a shorter segment DQ = 1.6 cm.", ta: "நிலையான அடி PQ-க்கு எதிர் உச்சி R. குறிக்கப்பட்ட PD = 5.2 செ.மீ என்பதால் குறுகிய பகுதி DQ = 1.6 செ.மீ." },
+    plan: { en: "Construct the 50° arc and choose the midpoint I of the lower arc. Extend ID to the upper arc to locate R.", ta: "50° வில்லை அமைத்துக் கீழ் வில்லின் நடுப்புள்ளி I-ஐத் தேர்ந்தெடுக்கவும். R-ஐக் காண ID-ஐ மேல் வில் வரை நீட்டுக." },
+    verify: { en: "Equal arcs IP and IQ give two angles of 25° at R. Independently, the bisector theorem predicts RP:RQ = 5.2:1.6 = 13:4.", ta: "IP, IQ ஆகிய சம வில்கள் R-இல் இரு 25° கோணங்களைத் தருகின்றன. தனியாகக் கோண இருசமவெட்டித் தேற்றம் RP:RQ = 5.2:1.6 = 13:4 எனத் தருகிறது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Mark D on the base and draw the perpendicular bisector.", "ta": "அடியில் D-ஐக் குறித்துக் குத்திருசமவெட்டியை வரைக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  }
+  });
 })();

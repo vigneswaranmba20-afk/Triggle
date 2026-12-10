@@ -18,3 +18,26 @@ This SOCRATES batch covers Exercise 3.1’s nine student routes and Example 3.9.
 | Example 3.9 | The original three coefficients form a matrix with nonzero determinant. Substitution of (−1, 2, 3) gives 5, 2 and 1 respectively. |
 
 The existing ECHO index identifies an exact five-mark March 2023 Q32 match for the entire Exercise 3.1 Q1(iii) route. Its stage split is pedagogical. The other nine routes use suggested marks. These ten source prompts do not require figures. The local check validated all 41 scored mathematical displays with strict KaTeX and compared the route results independently using exact substitution, matrix determinants and integer enumeration. The existing combined Chapter 2 and Exercise 3.1 integrity test passed. Human Tamil editorial review remains pending.
+
+## Exercise 3.2
+
+Reviewed the official 2025 textbook page images in English (PDF 102–103, printed 96–97) and Tamil (PDF 104, printed 98). Checked both task headings, all ten subpart labels, coefficients, signs, variables and exponents against the existing canonical records. The working is instructional material. The bilingual overlay leaves the canonical question, translation and reference fields intact.
+
+The ten subparts retain all 30 canonical working rows. Layout changes wrap long Euclidean identities and distinguish the common numerical content from a leading coefficient in Q1(iv). The Tamil equations use the book’s abbreviations மீ.பெ.வ and மீ.சி.ம, including the numerical-content calculations in Q1(iii–iv).
+
+| Subpart | Verified result | Independent check |
+| --- | --- | --- |
+| 1(i) | GCD x² + 2x − 3 | Quotients x² + x + 1 and x − 1 are coprime. |
+| 1(ii) | GCD x² + 1 | Quotients x² − 1 and x − 11 are coprime. |
+| 1(iii) | GCD x(x² + 4x + 4) | Quotients 3(x − 2) and 2(2x − 1) are coprime over integer polynomials. |
+| 1(iv) | GCD 3(x² + 1) | Quotients x + 1 and 2(x + 2) are coprime over integer polynomials. |
+| 2(i) | LCM 8x³y² | Quotients 2xy and 1. |
+| 2(ii) | LCM 36a³b²c | Quotients 4c and 3a. |
+| 2(iii) | LCM 48m²n² | Quotients 3mn², 4 and 6m². |
+| 2(iv) | LCM (p − 1)(p − 2)(p + 2) | Quotients p + 2 and p − 1. |
+| 2(v) | LCM 4(x + 3)(2x + 1)(x − 3) | Quotients 4(x + 3) and 2x + 1. |
+| 2(vi) | LCM 2³x²(2x − 3y)³(4x² + 6xy + 9y²) | With H = 2x − 3y and Q = 4x² + 6xy + 9y², quotients 8HQ, x²Q and 8x²H². |
+
+Independent polynomial computations over the integers verified ten GCD/LCM results and 22 quotient identities. The existing Chapter 3 Exercises 3.2–3.6 release check also passed all 49 tasks. Static overlay validation checked all ten new routes, preserved the ten introductory routes and compiled 80 English/Tamil KaTeX fields.
+
+ECHO supplies an exact whole-question match for Q2(ii), July 2024 supplementary Q18, 2 marks. Its stages allocate one mark each to the numerical LCM and to the variable powers and completed answer. The other nine allocations are suggested practice marks.

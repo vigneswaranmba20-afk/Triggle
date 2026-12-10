@@ -1,4 +1,4 @@
-/* Grade 10 SOCRATES · Algebra, Exercise 3.1 and Example 3.9. */
+/* Grade 10 SOCRATES · Algebra. */
 (() => {
   'use strict';
 
@@ -251,6 +251,127 @@
         stage([0], 1, 'Translate the three sentences', 'மூன்று வாக்கியங்களையும் சமன்பாடுகளாக எழுதுக'),
         stage([1], 2, 'Eliminate x from two pairs of equations', 'இரு சமன்பாட்டுச் சோடிகளிலிருந்து x-ஐ நீக்குக'),
         stage([2], 2, 'Solve and back-substitute', 'தீர்த்துப் பின்பிரதியிடுக')
+      ]
+    },
+    "c10-3-ex3-2-q1-i": {
+      understand: bilingual("Find a polynomial that divides both expressions. The quartic and cubic both have numerical content 1, so there is no extra numerical factor to retain.", "இரு கோவைகளையும் மீதியின்றி வகுக்கும் பல்லுறுப்புக் கோவையைக் காண்க. நான்காம் படி, மூன்றாம் படிக் கோவைகளின் கெழுக்களின் மீ.பெ.வ. தலா 1 என்பதால் தனி எண் காரணி தேவையில்லை."),
+      plan: bilingual("Divide the quartic by the cubic. Remove the numerical factor 3 from the remainder and apply the next division to its primitive quadratic part.", "நான்காம் படிக் கோவையை மூன்றாம் படிக் கோவையால் வகுக்க. மீதியிலிருந்து எண் காரணி 3-ஐ நீக்கி, கிடைக்கும் இரண்டாம் படிக் கோவையால் அடுத்த வகுத்தலைச் செய்க."),
+      verify: bilingual("The answer factors as (x − 1)(x + 3). Dividing the two original polynomials by it leaves x² + x + 1 and x − 1. The first quotient is 3 at x = 1, so the quotients have no common nonconstant factor.", "விடையை (x − 1)(x + 3) எனக் காரணிப்படுத்தலாம். அசல் கோவைகளை இதனால் வகுத்தால் x² + x + 1, x − 1 கிடைக்கின்றன. x = 1 இல் முதல் ஈவு 3 என்பதால் ஈவுகளுக்குப் பொதுவான மாறிக் காரணி இல்லை."),
+      working: {
+        0: {math: display("\\begin{aligned}x^4+3x^3-x-3&=(x+2)(x^3+x^2-5x+3)\\\\&\\quad +(3x^2+6x-9)\\end{aligned}", "x⁴ + 3x³ − x − 3 = (x + 2)(x³ + x² − 5x + 3) + (3x² + 6x − 9)"), mathTa: display("\\begin{aligned}x^4+3x^3-x-3&=(x+2)(x^3+x^2-5x+3)\\\\&\\quad +(3x^2+6x-9)\\end{aligned}", "x⁴ + 3x³ − x − 3 = (x + 2)(x³ + x² − 5x + 3) + (3x² + 6x − 9)")},
+        2: {math: display("\\begin{aligned}x^3+x^2-5x+3&=(x-1)(x^2+2x-3)+0\\\\\\text{GCD}&=x^2+2x-3\\end{aligned}", "x³ + x² − 5x + 3 = (x − 1)(x² + 2x − 3) + 0 ⇒ GCD = x² + 2x − 3"), mathTa: display("\\begin{aligned}x^3+x^2-5x+3&=(x-1)(x^2+2x-3)+0\\\\\\text{மீ.பெ.வ}&=x^2+2x-3\\end{aligned}", "x³ + x² − 5x + 3 = (x − 1)(x² + 2x − 3) + 0 ⇒ மீ.பெ.வ = x² + 2x − 3")}
+      },
+      stages: [
+        stage([0], 1, "Divide the quartic by the cubic", "நான்காம் படிக் கோவையை மூன்றாம் படிக் கோவையால் வகுக்க"),
+        stage([1], 1, "Reduce the remainder to a primitive quadratic", "மீதியிலிருந்து எண் காரணியை நீக்குக"),
+        stage([2], 1, "Check the next remainder", "அடுத்த மீதியைச் சரிபார்க்க")
+      ]
+    },
+    "c10-3-ex3-2-q1-ii": {
+      understand: bilingual("Find the GCD of x⁴ − 1 and the cubic with leading terms x³ − 11x². Both polynomials have numerical content 1.", "x⁴ − 1 மற்றும் x³ − 11x² எனத் தொடங்கும் மூன்றாம் படிக் கோவையின் மீ.பெ.வ. காண்க. இரு கோவைகளின் கெழுக்களின் மீ.பெ.வ. தலா 1."),
+      plan: bilingual("Use x + 11 as the first quotient. The even-power terms in the resulting remainder have common numerical factor 120.", "x + 11-ஐ முதல் ஈவாகப் பெறுக. மீதியிலுள்ள உறுப்புகளுக்கு 120 ஒரு பொது எண் காரணி."),
+      verify: bilingual("The quotients by x² + 1 are x² − 1 and x − 11. Since x² − 1 is 120 at x = 11, these quotients share no nonconstant factor.", "x² + 1 ஆல் வகுத்த ஈவுகள் x² − 1 மற்றும் x − 11. x = 11 இல் x² − 1 இன் மதிப்பு 120 என்பதால் இரு ஈவுகளுக்கும் பொதுவான மாறிக் காரணி இல்லை."),
+      working: {
+        0: {math: display("\\begin{aligned}x^4-1&=(x+11)(x^3-11x^2+x-11)\\\\&\\quad +(120x^2+120)\\end{aligned}", "x⁴ − 1 = (x + 11)(x³ − 11x² + x − 11) + (120x² + 120)"), mathTa: display("\\begin{aligned}x^4-1&=(x+11)(x^3-11x^2+x-11)\\\\&\\quad +(120x^2+120)\\end{aligned}", "x⁴ − 1 = (x + 11)(x³ − 11x² + x − 11) + (120x² + 120)")},
+        2: {math: display("\\begin{aligned}x^3-11x^2+x-11&=(x-11)(x^2+1)+0\\\\\\text{GCD}&=x^2+1\\end{aligned}", "x³ − 11x² + x − 11 = (x − 11)(x² + 1) + 0 ⇒ GCD = x² + 1"), mathTa: display("\\begin{aligned}x^3-11x^2+x-11&=(x-11)(x^2+1)+0\\\\\\text{மீ.பெ.வ}&=x^2+1\\end{aligned}", "x³ − 11x² + x − 11 = (x − 11)(x² + 1) + 0 ⇒ மீ.பெ.வ = x² + 1")}
+      },
+      stages: [
+        stage([0], 1, "Find the first quotient and remainder", "முதல் ஈவையும் மீதியையும் காண்க"),
+        stage([1], 1, "Remove the factor 120", "120 என்ற காரணியை நீக்குக"),
+        stage([2], 1, "Use the zero remainder", "பூச்சிய மீதியிலிருந்து மீ.பெ.வ. காண்க")
+      ]
+    },
+    "c10-3-ex3-2-q1-iii": {
+      understand: bilingual("Each polynomial has a factor x. Their numerical contents are 3 and 2, and the remaining cubic factors may contribute another common divisor.", "இரு கோவைகளிலும் x ஒரு காரணி. அவற்றிலிருந்து வெளியே எடுக்கக்கூடிய மிகப்பெரிய எண் காரணிகள் 3 மற்றும் 2. மீதமுள்ள மூன்றாம் படிக் கோவைகளிலும் பொதுக்காரணி இருக்கலாம்."),
+      plan: bilingual("Take out 3x and 2x, keeping x as their common factor. Divide the primitive cubic from the second polynomial by the primitive cubic from the first.", "3x, 2x ஆகியவற்றை முறையே வெளியே எடுத்து, பொதுக்காரணி x-ஐ வைத்துக்கொள்ளவும். இரண்டாவது கோவையின் மீதமுள்ள மூன்றாம் படிக் காரணியை முதலாவதின் மூன்றாம் படிக் காரணியால் வகுக்க."),
+      verify: bilingual("Direct factorisation gives x(x + 2)² as the common part. The quotients are 3(x − 2) and 2(2x − 1). Their numerical contents are coprime and their linear factors have distinct roots.", "நேரடிக் காரணிப்படுத்தலில் x(x + 2)² பொதுப்பகுதியாகிறது. ஈவுகள் 3(x − 2), 2(2x − 1). அவற்றின் எண் காரணிகள் 3, 2 சார்பகா எண்கள். நேரியல் காரணிகளின் மூலங்களும் வேறுபடுகின்றன."),
+      working: {
+        0: {math: display("\\begin{aligned}f(x)&=3x(x^3+2x^2-4x-8)\\\\g(x)&=2x(2x^3+7x^2+4x-4)\\\\\\gcd(3x,2x)&=x\\end{aligned}", "f(x) = 3x(x³ + 2x² − 4x − 8). g(x) = 2x(2x³ + 7x² + 4x − 4). GCD(3x, 2x) = x."), mathTa: display("\\begin{aligned}f(x)&=3x(x^3+2x^2-4x-8)\\\\g(x)&=2x(2x^3+7x^2+4x-4)\\\\\\text{மீ.பெ.வ}(3x,2x)&=x\\end{aligned}", "f(x) = 3x(x³ + 2x² − 4x − 8). g(x) = 2x(2x³ + 7x² + 4x − 4). மீ.பெ.வ(3x, 2x) = x.")},
+        1: {math: display("\\begin{aligned}2x^3+7x^2+4x-4&=2(x^3+2x^2-4x-8)\\\\&\\quad +3(x^2+4x+4)\\end{aligned}", "2x³ + 7x² + 4x − 4 = 2(x³ + 2x² − 4x − 8) + 3(x² + 4x + 4)"), mathTa: display("\\begin{aligned}2x^3+7x^2+4x-4&=2(x^3+2x^2-4x-8)\\\\&\\quad +3(x^2+4x+4)\\end{aligned}", "2x³ + 7x² + 4x − 4 = 2(x³ + 2x² − 4x − 8) + 3(x² + 4x + 4)")},
+        2: {math: display("\\begin{aligned}x^3+2x^2-4x-8&=(x-2)(x^2+4x+4)+0\\\\\\text{GCD}&=x(x^2+4x+4)\\end{aligned}", "x³ + 2x² − 4x − 8 = (x − 2)(x² + 4x + 4) + 0 ⇒ GCD = x(x² + 4x + 4)"), mathTa: display("\\begin{aligned}x^3+2x^2-4x-8&=(x-2)(x^2+4x+4)+0\\\\\\text{மீ.பெ.வ}&=x(x^2+4x+4)\\end{aligned}", "x³ + 2x² − 4x − 8 = (x − 2)(x² + 4x + 4) + 0 ⇒ மீ.பெ.வ = x(x² + 4x + 4)")}
+      },
+      stages: [
+        stage([0], 1, "Extract 3x and 2x", "3x, 2x ஆகியவற்றை வெளியே எடுக்க"),
+        stage([1], 1, "Divide the remaining cubics", "மூன்றாம் படிக் கோவைகளை வகுக்க"),
+        stage([2], 1, "Restore the common factor x", "பொதுக்காரணி x-ஐ மீண்டும் பெருக்குக")
+      ]
+    },
+    "c10-3-ex3-2-q1-iv": {
+      understand: bilingual("All coefficients of the first polynomial have GCD 3, and all coefficients of the second have GCD 6. The common numerical part is therefore 3.", "முதல் கோவையின் கெழுக்களின் மீ.பெ.வ. 3, இரண்டாம் கோவையின் கெழுக்களின் மீ.பெ.வ. 6. எனவே பொது எண் காரணி 3."),
+      plan: bilingual("Take out 3 and 6 before dividing. Subtract the first primitive cubic from the second, divide by the resulting quadratic and restore the common numerical factor.", "வகுத்தலுக்கு முன் 3, 6 ஆகியவற்றை வெளியே எடுக்க. இரண்டாவது மூன்றாம் படிக் கோவையிலிருந்து முதலாவதைக் கழிக்க. கிடைக்கும் இரண்டாம் படிக் கோவையால் வகுத்துப் பொது எண் காரணி 3-ஐ மீண்டும் பெருக்குக."),
+      verify: bilingual("Dividing by 3(x² + 1) leaves x + 1 and 2(x + 2). Their different linear roots leave no additional common polynomial factor, and x + 1 has numerical content 1.", "3(x² + 1) ஆல் வகுத்தால் x + 1, 2(x + 2) கிடைக்கின்றன. அவற்றின் நேரியல் மூலங்கள் வேறுபடுகின்றன. மேலும் x + 1 இன் கெழுக்களின் மீ.பெ.வ. 1."),
+      working: {
+        0: {en: "The numerical contents of the two polynomials are 3 and 6. Factor these out before computing the polynomial part. Their numerical GCD is 3.", math: display("\\begin{aligned}f(x)&=3(x^3+x^2+x+1)\\\\g(x)&=6(x^3+2x^2+x+2)\\\\\\gcd(3,6)&=3\\end{aligned}", "f(x) = 3(x³ + x² + x + 1). g(x) = 6(x³ + 2x² + x + 2). GCD(3, 6) = 3."), mathTa: display("\\begin{aligned}f(x)&=3(x^3+x^2+x+1)\\\\g(x)&=6(x^3+2x^2+x+2)\\\\\\text{மீ.பெ.வ}(3,6)&=3\\end{aligned}", "f(x) = 3(x³ + x² + x + 1). g(x) = 6(x³ + 2x² + x + 2). மீ.பெ.வ(3, 6) = 3.")},
+        1: {math: display("\\begin{aligned}x^3+2x^2+x+2&=(x^3+x^2+x+1)\\\\&\\quad +(x^2+1)\\end{aligned}", "x³ + 2x² + x + 2 = (x³ + x² + x + 1) + (x² + 1)"), mathTa: display("\\begin{aligned}x^3+2x^2+x+2&=(x^3+x^2+x+1)\\\\&\\quad +(x^2+1)\\end{aligned}", "x³ + 2x² + x + 2 = (x³ + x² + x + 1) + (x² + 1)")},
+        2: {math: display("\\begin{aligned}x^3+x^2+x+1&=(x+1)(x^2+1)+0\\\\\\text{GCD}&=3(x^2+1)\\end{aligned}", "x³ + x² + x + 1 = (x + 1)(x² + 1) + 0 ⇒ GCD = 3(x² + 1)"), mathTa: display("\\begin{aligned}x^3+x^2+x+1&=(x+1)(x^2+1)+0\\\\\\text{மீ.பெ.வ}&=3(x^2+1)\\end{aligned}", "x³ + x² + x + 1 = (x + 1)(x² + 1) + 0 ⇒ மீ.பெ.வ = 3(x² + 1)")}
+      },
+      stages: [
+        stage([0], 1, "Find the common numerical part", "பொது எண் காரணியைக் காண்க"),
+        stage([1], 1, "Subtract the primitive cubics", "மூன்றாம் படிக் கோவைகளைக் கழிக்க"),
+        stage([2], 1, "Restore the factor 3", "3 என்ற காரணியை மீண்டும் பெருக்குக")
+      ]
+    },
+    "c10-3-ex3-2-q2-i": {
+      understand: bilingual("Find the smallest common multiple of the two monomials by comparing their numerical and variable factors.", "இரு ஓருறுப்புக் கோவைகளின் எண் காரணிகளையும் மாறிக் காரணிகளையும் ஒப்பிட்டு மீ.சி.ம. காண்க."),
+      plan: bilingual("Use the least common multiple of 4 and 8 with the highest powers of x and y. Both of those powers occur in the second term.", "4, 8 ஆகியவற்றின் மீ.சி.ம. உடன் x, y ஆகியவற்றின் மிகப்பெரிய அடுக்குகளைப் பெருக்குக. இரண்டு அடுக்குகளும் இரண்டாவது உறுப்பிலேயே உள்ளன."),
+      verify: bilingual("The second term is 2xy times the first. Its quotients by the two inputs are 2xy and 1, so the second term itself is the least common multiple.", "இரண்டாவது உறுப்பு முதலாவதின் 2xy மடங்கு. இரு உறுப்புகளாலும் வகுத்தால் முறையே 2xy, 1 வருவதால் இரண்டாவது உறுப்பே மீ.சி.ம."),
+      stages: [
+        stage([0], 1, "Compare 4 and 8", "4, 8 ஆகியவற்றை ஒப்பிடுக"),
+        stage([1], 1, "Keep the higher powers of x and y", "x, y ஆகியவற்றின் மிகை அடுக்குகளை எடுக்க"),
+        stage([2], 1, "Multiply the selected factors", "தேர்ந்தெடுத்த காரணிகளைப் பெருக்குக")
+      ]
+    },
+    "c10-3-ex3-2-q2-ii": {
+      understand: bilingual("Compare 9a³b² with 12a²b²c. Both contain b², a has different powers, and only the second term contains c.", "9a³b², 12a²b²c ஆகியவற்றை ஒப்பிடுக. இரண்டிலும் b² உள்ளது. a-இன் அடுக்குகள் வேறுபடுகின்றன. c இரண்டாவது உறுப்பில் மட்டும் உள்ளது."),
+      plan: bilingual("Use prime powers to find the numerical LCM. Then keep a³, b² and c using the highest exponent of each variable.", "பகா எண் அடுக்குகளால் எண் கெழுக்களின் மீ.சி.ம. காண்க. பின்னர் ஒவ்வொரு மாறிக்கும் மிகப்பெரிய அடுக்கைத் தேர்ந்தெடுத்து a³, b², c ஆகியவற்றை வைத்துக்கொள்ளவும்."),
+      verify: bilingual("36a³b²c is the first term multiplied by 4c and the second term multiplied by 3a. Each numerical or variable power is already required by one of the inputs.", "முதல் உறுப்பை 4c ஆலும் இரண்டாவது உறுப்பை 3a ஆலும் பெருக்கினால் 36a³b²c கிடைக்கும். இதில் உள்ள ஒவ்வொரு எண் அல்லது மாறி அடுக்கும் கொடுக்கப்பட்ட ஓர் உறுப்புக்குத் தேவைப்படுகிறது."),
+      historicalMarks: 2,
+      stages: [
+        stage([0], 1, "Find the coefficient LCM", "எண் கெழுக்களின் மீ.சி.ம. காண்க"),
+        stage([1, 2], 1, "Select variable powers and combine", "மாறி அடுக்குகளைத் தேர்ந்தெடுத்துப் பெருக்குக")
+      ]
+    },
+    "c10-3-ex3-2-q2-iii": {
+      understand: bilingual("Three monomials are given. The numerical factors come from all three terms, while the middle term has both m² and n².", "மூன்று ஓருறுப்புக் கோவைகள் கொடுக்கப்பட்டுள்ளன. மூன்றின் எண் கெழுக்களையும் கவனிக்க வேண்டும். நடு உறுப்பில் m², n² இரண்டும் உள்ளன."),
+      plan: bilingual("Find the numerical LCM of 16, 12 and 8, then combine it with m²n², which supplies the greatest variable powers.", "16, 12, 8 ஆகியவற்றின் எண் மீ.சி.ம. காண்க. அதனை மிகப்பெரிய மாறி அடுக்குகளைக் கொண்ட m²n² உடன் பெருக்குக."),
+      verify: bilingual("The quotients of 48m²n² by the three monomials are 3mn², 4 and 6m². The factor 16 is required by the first coefficient, and the factor 3 and squared variable powers are required by the second.", "48m²n²-ஐ மூன்று உறுப்புகளால் வகுத்தால் 3mn², 4, 6m² கிடைக்கின்றன. முதல் கெழுவுக்கு 16 தேவை. இரண்டாவது உறுப்புக்கு 3, m², n² தேவை."),
+      stages: [
+        stage([0], 1, "Compare 16, 12 and 8", "16, 12, 8 ஆகியவற்றை ஒப்பிடுக"),
+        stage([1], 1, "Take m² and n²", "m², n² ஆகியவற்றை எடுக்க"),
+        stage([2], 1, "Combine the coefficient and variable parts", "எண் கெழுவையும் மாறிப் பகுதியையும் பெருக்குக")
+      ]
+    },
+    "c10-3-ex3-2-q2-iv": {
+      understand: bilingual("Both expressions are quadratic in p. Their linear factors may overlap, which affects how many copies the LCM needs.", "இரண்டும் p-இல் இரண்டாம் படிக் கோவைகள். பொதுவான நேரியல் காரணி இருந்தால் அதன் தேவைப்படும் அடுக்கை மட்டும் மீ.சி.ம.யில் எடுக்க வேண்டும்."),
+      plan: bilingual("Split −3p using −p − 2p in the first expression. Use a difference of squares in the second and retain the union of the resulting factors.", "முதல் கோவையில் −3p-ஐ −p − 2p எனப் பிரிக்க. இரண்டாவதில் வர்க்கங்களின் வித்தியாசத்தைப் பயன்படுத்தி, கிடைக்கும் எல்லாக் காரணிகளையும் எடுக்க."),
+      verify: bilingual("The product (p − 1)(p − 2)(p + 2) leaves quotients p + 2 and p − 1. The two inputs both require one copy of p − 2, and each of the other factors is required by one input.", "(p − 1)(p − 2)(p + 2) என்ற பெருக்கற்பலனின் ஈவுகள் p + 2, p − 1. இரு கோவைகளுக்கும் p − 2 இன் ஓர் அடுக்கு தேவை. மற்ற ஒவ்வொரு காரணியும் ஒரு கோவைக்குத் தேவை."),
+      stages: [
+        stage([0], 1, "Factor the first quadratic", "முதல் இரண்டாம் படிக் கோவையைக் காரணிப்படுத்துக"),
+        stage([1], 1, "Factor the difference of squares", "வர்க்க வித்தியாசத்தைக் காரணிப்படுத்துக"),
+        stage([2], 1, "Include each required linear factor", "தேவையான நேரியல் காரணிகளை எடுக்க")
+      ]
+    },
+    "c10-3-ex3-2-q2-v": {
+      understand: bilingual("The first quadratic has integer linear factors. The second expression has numerical content 4 and a difference of squares.", "முதல் இரண்டாம் படிக் கோவைக்கு முழு எண் கெழுக்களுள்ள நேரியல் காரணிகள் உள்ளன. இரண்டாவது கோவையில் 4 பொது எண் காரணி. அதை வெளியே எடுத்தால் வர்க்க வித்தியாசம் கிடைக்கும்."),
+      plan: bilingual("Use −6x + x to factor the first expression. Extract 4 from the second and keep the largest power needed of every resulting factor.", "முதல் கோவையில் −5x-ஐ −6x + x எனப் பிரித்துக் காரணிப்படுத்துக. இரண்டாவதிலிருந்து 4-ஐ வெளியே எடுத்து, ஒவ்வொரு காரணியின் தேவைப்படும் மிகப்பெரிய அடுக்கையும் எடுக்க."),
+      verify: bilingual("Dividing the proposed multiple by the first input leaves 4(x + 3). Dividing by the second leaves 2x + 1. One copy of x − 3 covers the common linear factor.", "கிடைத்த மடங்கை முதல் கோவையால் வகுத்தால் 4(x + 3), இரண்டாவதால் வகுத்தால் 2x + 1 கிடைக்கிறது. பொதுவான நேரியல் காரணி x − 3 இன் ஓர் அடுக்கு போதும்."),
+      stages: [
+        stage([0], 1, "Split the middle term", "நடு உறுப்பைப் பிரிக்க"),
+        stage([1], 1, "Take out 4 and factor the square difference", "4-ஐ வெளியே எடுத்து வர்க்க வித்தியாசத்தைக் காரணிப்படுத்துக"),
+        stage([2], 1, "Collect factors with their greatest powers", "காரணிகளை மிகை அடுக்குகளுடன் தொகுக்க")
+      ]
+    },
+    "c10-3-ex3-2-q2-vi": {
+      understand: bilingual("The first two expressions contain powers of related binomials. The third is a difference of cubes, which may provide the same binomial again.", "முதல் இரு கோவைகளில் தொடர்புடைய ஈருறுப்புக் கோவைகளின் அடுக்குகள் உள்ளன. மூன்றாவது கனங்களின் வித்தியாசம். அதிலும் அதே ஈருறுப்புக் காரணி கிடைக்கலாம்."),
+      plan: bilingual("Extract x and 2 inside the first two powers. Factor the two cubes in the third. Compare the exponents of 2x − 3y across all three.", "முதல் இரு கோவைகளின் அடைப்புக்குறிகளுக்குள் முறையே x, 2 ஆகியவற்றை வெளியே எடுக்க. மூன்றில் கன வித்தியாசத்தைக் காரணிப்படுத்துக. மூன்றிலும் 2x − 3y இன் அடுக்குகளை ஒப்பிடுக."),
+      verify: bilingual("Write H = 2x − 3y and Q = 4x² + 6xy + 9y². The proposed multiple divided by the three inputs gives 8HQ, x²Q and 8x²H². The greatest needed power of H is 3, and Q occurs in the third input.", "H = 2x − 3y, Q = 4x² + 6xy + 9y² என்க. கிடைத்த மடங்கை மூன்று கோவைகளால் வகுத்தால் 8HQ, x²Q, 8x²H² கிடைக்கின்றன. H-க்குத் தேவைப்படும் மிகப்பெரிய அடுக்கு 3. Q மூன்றாவது கோவையில் உள்ளது."),
+      working: {
+        0: {math: display("\\begin{aligned}(2x^2-3xy)^2&=[x(2x-3y)]^2\\\\&=x^2(2x-3y)^2\\\\(4x-6y)^3&=[2(2x-3y)]^3\\\\&=2^3(2x-3y)^3\\end{aligned}", "(2x² − 3xy)² = [x(2x − 3y)]² = x²(2x − 3y)². (4x − 6y)³ = [2(2x − 3y)]³ = 2³(2x − 3y)³."), mathTa: display("\\begin{aligned}(2x^2-3xy)^2&=[x(2x-3y)]^2\\\\&=x^2(2x-3y)^2\\\\(4x-6y)^3&=[2(2x-3y)]^3\\\\&=2^3(2x-3y)^3\\end{aligned}", "(2x² − 3xy)² = [x(2x − 3y)]² = x²(2x − 3y)². (4x − 6y)³ = [2(2x − 3y)]³ = 2³(2x − 3y)³.")}
+      },
+      stages: [
+        stage([0], 1, "Extract the shared binomial", "பொது ஈருறுப்புக் காரணியை வெளியே எடுக்க"),
+        stage([1], 1, "Factor the difference of cubes", "கனங்களின் வித்தியாசத்தைக் காரணிப்படுத்துக"),
+        stage([2], 1, "Assemble all required powers", "தேவையான அடுக்குகள் அனைத்தையும் தொகுக்க")
       ]
     }
   };

@@ -1390,6 +1390,187 @@ window.TriggleG10SocratesChapter5 = {
       { indexes: [1], marks: 2 }
     ]
   },
+  'c10-5-unit-q1': {
+    understand: {
+      en: "The outer figure is a rectangle, 6 units wide and 5 units tall. The four interior points are its side midpoints.",
+      ta: "வெளி உருவம் 6 அலகுகள் அகலமும் 5 அலகுகள் உயரமும் கொண்ட செவ்வகம். உட்புற நான்கு புள்ளிகள் அதன் பக்க நடுப்புள்ளிகள்."
+    },
+    plan: {
+      en: "Calculate the midpoints. Compare the four side lengths and test whether adjacent sides form a right angle. Equal side lengths alone do not imply a square.",
+      ta: "நடுப்புள்ளிகளைக் கணக்கிடுக. நான்கு பக்க நீளங்களையும் ஒப்பிட்டு அடுத்தடுத்த பக்கங்கள் செங்கோணத்தில் சந்திக்கின்றனவா எனச் சோதிக்கவும். சமப் பக்க நீளங்கள் மட்டும் சதுரத்தை நிறுவாது."
+    },
+    verify: {
+      en: "The diagonals are horizontal and vertical and bisect each other. They have lengths 6 and 5. The equal-sided parallelogram is a rhombus with unequal diagonals, so it cannot be a square or rectangle.",
+      ta: "மூலைவிட்டங்கள் கிடைமட்டமாகவும் செங்குத்தாகவும் அமைந்து ஒன்றையொன்று இருசமமாக வெட்டுகின்றன. அவற்றின் நீளங்கள் 6, 5. சமப் பக்கங்களும் சமமற்ற மூலைவிட்டங்களும் கொண்ட இச்சாய்சதுரம் சதுரமோ செவ்வகமோ ஆகாது."
+    },
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Find the four side midpoints", ta: "நான்கு பக்க நடுப்புள்ளிகளைக் காணுதல்" } },
+      { indexes: [1], marks: 2 }
+    ]
+  },
+  'c10-5-unit-q2': {
+    understand: {
+      en: "Two vertices are fixed. The unknown third point must lie on the given line and give area 5.",
+      ta: "இரு முனைப்புள்ளிகள் நிலையானவை. தெரியாத மூன்றாம் புள்ளி தரப்பட்ட கோட்டில் அமைந்து பரப்பு 5-ஐத் தர வேண்டும்."
+    },
+    plan: {
+      en: "Use the absolute value of the signed area, since no orientation is specified. Substitute the given relation between the coordinates and solve both signs.",
+      ta: "சுற்றும் திசை குறிப்பிடப்படவில்லை. எனவே குறியுள்ள பரப்பின் தனிமதிப்பைப் பயன்படுத்துக. தரப்பட்ட ஆயத்தொலைத் தொடர்பைப் பிரதியிட்டு இரு குறிகளுக்கும் தீர்க்கவும்."
+    },
+    verify: {
+      en: "Both points lie on the required line. Substitution gives signed double area 10 for the first and −10 for the second. Their ordinary areas are both 5.",
+      ta: "இரு புள்ளிகளும் கேட்கப்பட்ட கோட்டில் உள்ளன. பிரதியிட்டால் குறியுள்ள இருமடங்குப் பரப்பு முதல் புள்ளிக்கு 10, இரண்டாம் புள்ளிக்கு −10. இரண்டுக்கும் சாதாரணப் பரப்பு 5."
+    },
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Combine the area and line conditions", ta: "பரப்பு, கோடு ஆகிய நிபந்தனைகளை இணைத்தல்" } },
+      { indexes: [1], marks: 2 }
+    ]
+  },
+  'c10-5-unit-q3': {
+    understand: {
+      en: "Three distinct pairwise intersections would form the vertices of a triangle. The problem's lines may instead share one point.",
+      ta: "சோடிவாரியான மூன்று வெவ்வேறு வெட்டுப்புள்ளிகள் ஒரு முக்கோணத்தின் முனைகளாகும். இங்கு தரப்பட்ட கோடுகள் ஒரே புள்ளியில் சந்திக்கக்கூடும்."
+    },
+    plan: {
+      en: "Find the intersection of two lines, then substitute its coordinates into the third. If all three pass through that point, they enclose no region.",
+      ta: "இரு கோடுகளின் வெட்டுப்புள்ளியைக் கண்டு அதன் ஆயத்தொலைகளை மூன்றாம் கோட்டில் பிரதியிடுக. மூன்றும் அப்புள்ளி வழியாகச் சென்றால் உள்ளே ஒரு பகுதியைச் சூழாது."
+    },
+    verify: {
+      en: "Substituting (1, −1) produces zero in all three equations. The distinct slopes confirm three different lines that meet at a single point. The degenerate area is zero.",
+      ta: "(1, −1)-ஐப் பிரதியிட்டால் மூன்று சமன்பாடுகளிலும் பூச்சியம் கிடைக்கும். வெவ்வேறு சாய்வுகளைக் கொண்ட மூன்று கோடுகளும் ஒரே புள்ளியில் சந்திக்கின்றன. மூடிய பகுதி இல்லாததால் பரப்பு பூச்சியம்."
+    },
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Find and test a common intersection", ta: "பொது வெட்டுப்புள்ளியைக் கண்டறிந்து சோதித்தல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-unit-q4': {
+    understand: {
+      en: "The vertical coordinate of B is unknown. The area formula is valid for the simple boundary formed by joining the named vertices.",
+      ta: "B-இன் செங்குத்து ஆயத்தொலை தெரியாது. பெயரிட்ட முனைகளை இணைத்துக் கிடைக்கும் குறுக்கிடாத எல்லைக்கு பரப்புச் சூத்திரம் பொருந்தும்."
+    },
+    plan: {
+      en: "Compute the signed difference and equate its magnitude to twice the area. For each algebraic value check whether the non-adjacent sides cross.",
+      ta: "குறியுள்ள வேறுபாட்டைக் கணக்கிட்டு அதன் தனிமதிப்பைப் பரப்பின் இருமடங்கிற்குச் சமப்படுத்துக. கிடைக்கும் ஒவ்வொரு மதிப்பிற்கும் அடுத்தடுத்தவை அல்லாத பக்கங்கள் குறுக்கிடுகின்றனவா எனச் சோதிக்கவும்."
+    },
+    verify: {
+      en: "At −5 the diagonal AC splits the polygon into triangles of areas 17.5 and 54.5. Their sum is 72. At 67 the printed sides BC and DA cross inside both segments.",
+      ta: "−5 எனில் AC மூலைவிட்டம் பலகோணத்தை 17.5, 54.5 பரப்புகளைக் கொண்ட இரு முக்கோணங்களாகப் பிரிக்கிறது. அவற்றின் கூட்டுத்தொகை 72. 67 எனில் அச்சிட்ட வரிசையிலுள்ள BC, DA பக்கங்கள் இரு கோட்டுத்துண்டுகளின் உள்ளேயே குறுக்கிடுகின்றன."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 2, title: { en: "Find both signed-area candidates", ta: "குறியுள்ள பரப்பிலிருந்து இரு சாத்திய மதிப்புகளைக் காணுதல்" } },
+      { indexes: [2], marks: 2 },
+      { indexes: [3], marks: 1 }
+    ]
+  },
+  'c10-5-unit-q5': {
+    understand: {
+      en: "The proof must use the direction of the sides, without calculating their lengths.",
+      ta: "பக்க நீளங்களைக் கணக்கிடாமல் அவற்றின் திசைகளைப் பயன்படுத்தி நிறுவ வேண்டும்."
+    },
+    plan: {
+      en: "Calculate each opposite pair's slopes using coordinate differences. Equal slopes in both pairs establish a parallelogram.",
+      ta: "ஆயத்தொலை வேறுபாடுகளைக் கொண்டு ஒவ்வொரு எதிர்ப்பக்கச் சோடியின் சாய்வுகளைக் கணக்கிடுக. இரு சோடிகளிலும் சாய்வுகள் சமம் எனில் உருவம் இணைகரம்."
+    },
+    verify: {
+      en: "As an independent check, adding the same displacement (6, 1) takes the first point to the second and the fourth to the third. The opposite edges have the same direction.",
+      ta: "தனியாகச் சரிபார்க்க, ஒரே இடப்பெயர்ச்சி (6, 1)-ஐச் சேர்த்தால் முதல் புள்ளி இரண்டாமதாகவும் நான்காம் புள்ளி மூன்றாமதாகவும் மாறுகிறது. எதிர்ப்பக்கங்களுக்கு ஒரே திசை."
+    },
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Compare slopes of opposite sides", ta: "எதிர்ப்பக்கங்களின் சாய்வுகளை ஒப்பிடுதல்" } },
+      { indexes: [1], marks: 2 }
+    ]
+  },
+  'c10-5-unit-q6': {
+    understand: {
+      en: "The two intercepts have sum 1 and negative product, so one is positive and one negative. Either could be on the horizontal axis.",
+      ta: "இரு வெட்டுத்துண்டுகளின் கூட்டுத்தொகை 1, பெருக்கற்பலன் குறை எண். எனவே ஒன்று மிகை, மற்றொன்று குறை. இவற்றில் எதுவும் கிடைமட்ட அச்சில் அமையலாம்."
+    },
+    plan: {
+      en: "Use the sum equation to eliminate one intercept from the product equation. Solve the quadratic and put both ordered pairs into intercept form.",
+      ta: "கூட்டுத்தொகைச் சமன்பாட்டால் பெருக்கற்பலன் சமன்பாட்டிலிருந்து ஒரு வெட்டுத்துண்டை நீக்குக. இருபடிச் சமன்பாட்டைத் தீர்த்து இரு வரிசைச் சோடிகளையும் வெட்டுத்துண்டு வடிவில் பயன்படுத்துக."
+    },
+    verify: {
+      en: "Both lines have the intercept values 3 and −2 with the axes exchanged. The sum is 1 and the product is −6 in each case.",
+      ta: "இரு கோடுகளுக்கும் வெட்டுத்துண்டுகள் 3, −2. அவை அமையும் அச்சுகள் மட்டும் இடம் மாறுகின்றன. இரண்டிலும் கூட்டுத்தொகை 1, பெருக்கற்பலன் −6."
+    },
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Find the two intercept values", ta: "இரு வெட்டுத்துண்டு மதிப்புகளைக் காணுதல்" } },
+      { indexes: [1], marks: 2 }
+    ]
+  },
+  'c10-5-unit-q7': {
+    understand: {
+      en: "Each observation pairs a price per litre with litres sold per week. The question assumes the same linear rate of change at the new price.",
+      ta: "ஒவ்வொரு தரவும் ஒரு லிட்டருக்கான விலையையும் வாரத்திற்கு விற்கப்படும் லிட்டர்களையும் இணைக்கிறது. புதிய விலையிலும் அதே நேரியல் மாற்ற விகிதம் தொடர்வதாகக் கொள்ளப்படுகிறது."
+    },
+    plan: {
+      en: "Divide the observed increase in litres by the increase in price. Starting at the second observation, add one rupee's worth of extra weekly litres.",
+      ta: "காணப்பட்ட லிட்டர் அதிகரிப்பை விலை அதிகரிப்பால் வகுக்கவும். இரண்டாம் தரவிலிருந்து தொடங்கி, ஒரு ரூபாய் விலையேற்றத்திற்குரிய கூடுதல் வாராந்திர லிட்டர்களைச் சேர்க்கவும்."
+    },
+    verify: {
+      en: "The given observations increase by 240 litres over 2 rupees. A rise of one more rupee therefore adds 120 litres to 1220, giving 1340 litres per week.",
+      ta: "தரப்பட்ட தரவுகளில் 2 ரூபாய் விலையேற்றத்திற்கு 240 லிட்டர்கள் கூடுகின்றன. மேலும் ஒரு ரூபாய் உயர்வுக்கு 1220 உடன் 120 லிட்டர்கள் சேர்ந்து வாரத்திற்கு 1340 லிட்டர்கள் கிடைக்கும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Find the change in weekly litres per rupee", ta: "ஒரு ரூபாய் மாற்றத்திற்கான வாராந்திர லிட்டர் மாற்றத்தைக் காணுதல்" } },
+      { indexes: [1], marks: 2 }
+    ]
+  },
+  'c10-5-unit-q8': {
+    understand: {
+      en: "The mirror is the given straight line. The image lies on the perpendicular through the object, the same distance from the mirror on the other side.",
+      ta: "தரப்பட்ட நேர்க்கோடே ஆடி. பொருள் வழிச் செல்லும் செங்குத்துக் கோட்டில், ஆடியின் மறுபுறத்தில் சமத் தொலைவில் பிம்பம் அமையும்."
+    },
+    plan: {
+      en: "Find the perpendicular and its intersection with the mirror. This foot is the midpoint of the object and image, so double its coordinates and subtract the object's.",
+      ta: "செங்குத்துக் கோட்டையும் அது ஆடியைச் சந்திக்கும் புள்ளியையும் காண்க. அந்தப் புள்ளி பொருளுக்கும் பிம்பத்திற்கும் நடுப்புள்ளி. எனவே அதன் ஆயத்தொலைகளை இருமடங்காக்கிப் பொருளின் ஆயத்தொலைகளைக் கழிக்கவும்."
+    },
+    verify: {
+      en: "The midpoint of (3, 8) and (−1, −4) is (1, 2), which satisfies the mirror equation. Their joining line has slope 3, perpendicular to the mirror.",
+      ta: "(3, 8), (−1, −4) ஆகியவற்றின் நடுப்புள்ளி (1, 2). அது ஆடியின் சமன்பாட்டை நிறைவு செய்கிறது. அவற்றை இணைக்கும் கோட்டின் சாய்வு 3. அக்கோடு ஆடிக்குச் செங்குத்தானது."
+    },
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Find the perpendicular to the mirror", ta: "ஆடிக்குச் செங்குத்தான கோட்டைக் காணுதல்" } },
+      { indexes: [1], marks: 2 }
+    ]
+  },
+  'c10-5-unit-q9': {
+    understand: {
+      en: "The required line goes through the intersection of two given lines. Its nonzero intercepts on the axes are equal.",
+      ta: "கேட்கப்பட்ட கோடு தரப்பட்ட இரு கோடுகளின் வெட்டுப்புள்ளி வழியாகச் செல்கிறது. அதன் இரு பூச்சியமற்ற அச்சு வெட்டுத்துண்டுகளும் சமம்."
+    },
+    plan: {
+      en: "Eliminate one variable to find the intersection. In the equal-intercept form the sum of the intersection coordinates is the common intercept.",
+      ta: "வெட்டுப்புள்ளியைக் காண ஒரு மாறியை நீக்கவும். சம வெட்டுத்துண்டு வடிவில் வெட்டுப்புள்ளியின் ஆயத்தொலைகளின் கூட்டுத்தொகையே பொது வெட்டுத்துண்டு."
+    },
+    verify: {
+      en: "The proposed equation gives 6 divided by 13 when either coordinate is set to zero. Substituting the derived intersection gives a left side of zero.",
+      ta: "கிடைத்த சமன்பாட்டில் ஓர் ஆயத்தொலையைப் பூச்சியமாக்கினால் மற்றது பதின்மூன்றில் ஆறு. கண்ட வெட்டுப்புள்ளியைப் பிரதியிட்டால் இடப்பக்கம் பூச்சியம்."
+    },
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Find the common point of the given lines", ta: "தரப்பட்ட இரு கோடுகளின் பொதுப்புள்ளியைக் காணுதல்" } },
+      { indexes: [1], marks: 2 }
+    ]
+  },
+  'c10-5-unit-q10': {
+    understand: {
+      en: "The person starts at the intersection of the first two paths. At a fixed travel speed the least time is achieved by the shortest distance to the target line.",
+      ta: "முதல் இரு பாதைகள் சந்திக்கும் புள்ளியில் நபர் தொடங்குகிறார். பயண வேகம் மாறாவிட்டால் இலக்குக் கோட்டை அடையும் மிகக்குறைந்த நேரம் மிகக்குறைந்த தொலைவுப் பாதையில் கிடைக்கும்."
+    },
+    plan: {
+      en: "Find the initial intersection. The shortest segment from a point to a line is perpendicular to it, so use the negative reciprocal of the target path's slope.",
+      ta: "தொடக்க வெட்டுப்புள்ளியைக் காண்க. ஒரு புள்ளியிலிருந்து ஒரு கோட்டிற்கான மிகக்குறைந்த தொலைவு செங்குத்துக் கோட்டுத்துண்டு. எனவே இலக்குக் கோட்டின் சாய்வின் குறியெதிர்த் தலைகீழியைப் பயன்படுத்துக."
+    },
+    verify: {
+      en: "The junction satisfies the derived route equation. The new slope is negative seven sixths and the target slope is six sevenths. Their product verifies the right angle.",
+      ta: "சந்திப்புப் புள்ளி கிடைத்த பாதைச் சமன்பாட்டை நிறைவு செய்கிறது. புதிய சாய்வு ஆறில் குறை ஏழு, இலக்குச் சாய்வு ஏழில் ஆறு. அவற்றின் பெருக்கற்பலன் செங்கோணத்தை உறுதிசெய்கிறது."
+    },
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Find the starting junction", ta: "தொடங்கும் சந்திப்புப் புள்ளியைக் காணுதல்" } },
+      { indexes: [1], marks: 2 }
+    ]
+  },
   'c10-5-ex5-5-q1': {
     understand: {
       en: "Two vertices lie on the horizontal axis and the third is five units below it.",

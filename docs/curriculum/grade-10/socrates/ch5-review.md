@@ -1,6 +1,6 @@
 # Chapter 5 · Coordinate Geometry
 
-Eighty-nine routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
+Ninety-nine routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
 
 The revised 2025 books are the English PDF with Drive ID `13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of` and the Tamil PDF with Drive ID `1BLAJHjMzbBuYesS2qL6NDEl7Tf3xmNBC`. The source hashes are recorded in the [edition manifest](../trace/g10-2025-complete-inventory.json).
 
@@ -76,3 +76,15 @@ All 15 routes were checked against 2025 English printed p. 235 (PDF p. 241) and 
 | Q9–Q12 | Substitute the independently calculated intersections and midpoint into the source line equations and the proposed line equations. Match scaled coefficients for the parallel line and negative reciprocal slopes for the perpendicular line. |
 
 Exact historical totals are retained for Q4 (March 2023 Q22, 2 marks), Q7 (March 2026 Q36, 5 marks), Q8 (March 2024 Q36, 5 marks), and Q9 (July 2024 supplementary Q37, 5 marks). Other marks are recommended practice allocations. Exact-rational point and slope substitutions passed for the whole group.
+
+## Unit Exercise 5
+
+All 10 student routes were compared with 2025 English printed p. 237 (PDF p. 243) and Tamil printed pp. 244–245 (PDF pp. 250–251). The [Unit Exercise 5 fidelity manifest](../../../../site/data/textbook-fidelity/g10-ch5-ex5-unit.json) lists per-route locators. The existing illustrations for Q1, Q8 and Q10 depict the checked geometry. No ECHO match provides verified historical marks for this group. All stage allocations are suggested.
+
+| Routes | Independent checks |
+| --- | --- |
+| Q1–Q3 | The midpoint quadrilateral has equal squared side lengths and diagonals of unequal lengths 6 and 5. Both Q2 solutions satisfy the coordinate line and give signed double areas of opposite sign and magnitude 10. In Q3 direct substitution shows that three distinct lines meet at (1, −1), so no positive-area triangle is enclosed. |
+| Q4–Q6 | The valid Q4 value −5 produces triangle areas 17.5 and 54.5 when split along AC. The alternative 67 gives intersecting non-adjacent edges. Q5 opposite displacement vectors match without using a distance calculation. Both Q6 lines pass through the corresponding axes points with intercept set {3, −2}. |
+| Q7–Q10 | Direct linear extrapolation adds 120 litres at the new price. The Q8 mirror passes through the object-image midpoint and meets their joining line perpendicularly. In Q9 the derived line contains the intersection and has equal nonzero axis intercepts. Q10 includes the fixed-speed assumption: the perpendicular route is shortest and hence takes least time under that model. The computed junction solves both source equations and the new path equation. |
+
+All 97 canonical Chapter 5 exercise and MCQ student routes now have bilingual overlays. The source inventories count 99 exercise subpart tasks because some tasks share a student route. The two already-authored examples give 99 Chapter 5 overlays overall. Worked Examples 5.3–5.37 remain pending.
