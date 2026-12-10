@@ -1079,6 +1079,146 @@
         stage([0], 1, "Identify the three coefficients", "மூன்று கெழுக்களையும் காண்க"),
         stage([1], 1, "Calculate the root sum and product", "மூலங்களின் கூடுதலையும் பெருக்கற்பலனையும் காண்க")
       ]
+    },
+    "c10-3-ex3-10-q1-i": {
+      understand: bilingual("The quadratic already equals zero. Factoring will provide two linear equations.", "இருபடிக் கோவை ஏற்கெனவே பூச்சியத்திற்குச் சமம். காரணிப்படுத்தினால் இரு நேரியல் சமன்பாடுகள் கிடைக்கும்."),
+      plan: bilingual("Split −7x into −8x + x. The two new coefficients add to −7 and multiply to 4 × (−2). Group terms around x − 2.", "−7x ஐ −8x + x எனப் பிரிக்க. புதிய கெழுக்களின் கூடுதல் −7, பெருக்கற்பலன் 4 × (−2). x − 2 என்ற பொதுக்காரணியைக் கொண்டு தொகுக்க."),
+      verify: bilingual("At x = 2 the terms give 16 − 14 − 2 = 0. At x = −1/4 they give 1/4 + 7/4 − 2 = 0.", "x = 2 இல் 16 − 14 − 2 = 0. x = −1/4 இல் 1/4 + 7/4 − 2 = 0."),
+      stages: [
+        stage([0], 1, "Choose the two middle-term coefficients", "நடு உறுப்புக்கான இரு கெழுக்களைத் தேர்ந்தெடுக்க"),
+        stage([1], 1, "Split and factor the middle term", "நடு உறுப்பைப் பிரித்துக் காரணிப்படுத்துக"),
+        stage([2], 1, "Set each factor to zero", "ஒவ்வொரு காரணியையும் பூச்சியத்திற்குச் சமப்படுத்துக")
+      ]
+    },
+    "c10-3-ex3-10-q1-ii": {
+      understand: bilingual("Both sides contain a p² term. Put all terms on one side before factoring.", "இரு பக்கங்களிலும் p² உறுப்பு உள்ளது. காரணிப்படுத்தும்முன் எல்லா உறுப்புகளையும் ஒரே பக்கத்தில் கொண்டு வருக."),
+      plan: bilingual("Expand and collect to get 2p² − 5p − 18 = 0. Split the linear coefficient using 4 and −9, whose product is −36.", "விரித்துத் தொகுத்தால் 2p² − 5p − 18 = 0. பெருக்கற்பலன் −36 தரும் 4, −9 ஆகியவற்றால் நேரியல் கெழுவைப் பிரிக்க."),
+      verify: bilingual("In the original equation, both sides are −6 at p = −2 and 171/4 at p = 9/2.", "அசல் சமன்பாட்டில் p = −2 இல் இரு பக்கங்களும் −6. p = 9/2 இல் இரு பக்கங்களும் 171/4."),
+      stages: [
+        stage([0], 1, "Expand both sides and collect terms", "இரு பக்கங்களையும் விரித்து உறுப்புகளைத் தொகுக்க"),
+        stage([1], 1, "Split and factor the middle term", "நடு உறுப்பைப் பிரித்துக் காரணிப்படுத்துக"),
+        stage([2], 1, "Set each factor to zero", "ஒவ்வொரு காரணியையும் பூச்சியத்திற்குச் சமப்படுத்துக")
+      ]
+    },
+    "c10-3-ex3-10-q1-iii": {
+      understand: bilingual("The radical covers a(a − 7), so this product must be nonnegative. The right-hand side 3√2 is positive.", "வர்க்கமூலக் குறிக்குள் a(a − 7) முழுவதும் உள்ளது. ஆகவே அப்பெருக்கற்பலன் குறையற்றதாக இருக்க வேண்டும். வலப்பக்கம் 3√2 நேர்மம்."),
+      plan: bilingual("Square both sides, factor the resulting quadratic and substitute both candidates into the original radical equation.", "இரு பக்கங்களையும் வர்க்கப்படுத்தி கிடைக்கும் இருபடிக் கோவையைக் காரணிப்படுத்துக. இரு மூலங்களையும் அசல் வர்க்கமூலச் சமன்பாட்டில் பிரதியிடுக."),
+      verify: bilingual("Each candidate makes a(a − 7) equal 18, so its principal square root is 3√2 in both cases.", "இரு மூலங்களும் a(a − 7) க்கு 18 என்ற மதிப்பைக் கொடுக்கின்றன. இரண்டுக்கும் முதன்மை வர்க்கமூலம் 3√2."),
+      working: {
+        2: {mathTa: display("\\begin{aligned}a=-2&\\implies\\sqrt{(-2)(-9)}=3\\sqrt2\\\\a=9&\\implies\\sqrt{9\\cdot2}=3\\sqrt2\\end{aligned}", "சரிபார்ப்பு: a = −2 எனில் √[(−2)(−9)] = 3√2. a = 9 எனில் √(9 × 2) = 3√2.")}
+      },
+      stages: [
+        stage([0], 1, "Square to get an ordinary quadratic", "வர்க்கப்படுத்தி இருபடிச் சமன்பாட்டைப் பெறுக"),
+        stage([1], 1, "Factor and find the two candidates", "காரணிப்படுத்தி இரு மூலங்களைக் காண்க"),
+        stage([2], 1, "Check both in the original radical equation", "அசல் வர்க்கமூலச் சமன்பாட்டில் இரண்டையும் சரிபார்க்க")
+      ]
+    },
+    "c10-3-ex3-10-q1-iv": {
+      understand: bilingual("The leading coefficient is √2 and the constant is 5√2. Their product is the integer 10.", "முதல் கெழு √2, மாறிலி 5√2. அவற்றின் பெருக்கற்பலன் முழு எண் 10."),
+      plan: bilingual("Split 7x into 2x + 5x. Rewrite 2x as (√2 x)√2 so grouping produces x + √2 as a shared factor.", "7x ஐ 2x + 5x எனப் பிரிக்க. 2x ஐ (√2 x)√2 என எழுதினால் தொகுத்தலில் x + √2 பொதுக்காரணியாகும்."),
+      verify: bilingual("The proposed roots have product 5 and sum −7/√2. These agree with 5√2/√2 and −7/√2 from the equation.", "கிடைத்த மூலங்களின் பெருக்கற்பலன் 5, கூடுதல் −7/√2. இவை சமன்பாட்டிலிருந்து கிடைக்கும் 5√2/√2, −7/√2 உடன் பொருந்துகின்றன."),
+      stages: [
+        stage([0], 1, "Find the coefficient split using 10 and 7", "10, 7 ஆகியவற்றைப் பயன்படுத்திக் கெழுக்களைப் பிரிக்க"),
+        stage([1], 1, "Split and factor the middle term", "நடு உறுப்பைப் பிரித்துக் காரணிப்படுத்துக"),
+        stage([2], 1, "Set each factor to zero", "ஒவ்வொரு காரணியையும் பூச்சியத்திற்குச் சமப்படுத்துக")
+      ]
+    },
+    "c10-3-ex3-10-q1-v": {
+      understand: bilingual("The fraction 1/8 can be cleared before factorization. The resulting quadratic has a repeated linear factor.", "காரணிப்படுத்தும்முன் 1/8 என்ற பின்னத்தை நீக்கலாம். கிடைக்கும் இருபடிக் கோவையில் ஒரே நேரியல் காரணி இருமுறை வரும்."),
+      plan: bilingual("Multiply by 8 and split −8x into −4x − 4x. Factoring gives the same factor from both groups.", "8 ஆல் பெருக்கி −8x ஐ −4x − 4x எனப் பிரிக்க. காரணிப்படுத்தினால் இரு தொகுப்புகளிலும் ஒரே காரணி கிடைக்கும்."),
+      verify: bilingual("At x = 1/4 the original expression gives 1/8 − 1/4 + 1/8 = 0. The squared factor shows this is a repeated root.", "x = 1/4 இல் அசல் கோவை 1/8 − 1/4 + 1/8 = 0 தருகிறது. வர்க்கக் காரணி இது இரட்டை மூலம் என்பதைக் காட்டுகிறது."),
+      stages: [
+        stage([0], 1, "Multiply by 8 to clear the fraction", "8 ஆல் பெருக்கிப் பின்னத்தை நீக்குக"),
+        stage([1], 1, "Factor as a repeated linear factor", "ஒரே நேரியல் காரணியின் வர்க்கமாக எழுதுக"),
+        stage([2], 1, "Find the repeated root", "இரட்டை மூலத்தைக் காண்க")
+      ]
+    },
+    "c10-3-ex3-10-q2": {
+      understand: bilingual("The formula counts matches between distinct pairs of teams. The unknown n must be a positive integer.", "வாய்பாடு வெவ்வேறு அணிச் சோடிகளுக்கு இடையிலான போட்டிகளை எண்ணுகிறது. n ஒரு மிகை முழு எண்ணாக இருக்க வேண்டும்."),
+      plan: bilingual("Set G(n) equal to 15 and rearrange. Factor the resulting quadratic and keep the root that can count teams.", "G(n) ஐ 15 க்குச் சமப்படுத்தி மாற்றி எழுதுக. கிடைக்கும் இருபடிக் கோவையைக் காரணிப்படுத்தி, அணிகளின் எண்ணிக்கையாக இருக்கக்கூடிய மூலத்தை எடுக்க."),
+      verify: bilingual("Six teams each face five others. Counting each match once gives 6 × 5 ÷ 2 = 15.", "ஆறு அணிகளில் ஒவ்வொன்றும் மற்ற ஐந்து அணிகளுடன் விளையாடும். ஒவ்வொரு போட்டியையும் ஒருமுறை எண்ணினால் 6 × 5 ÷ 2 = 15."),
+      stages: [
+        stage([0], 1, "Write the quadratic for 15 games", "15 போட்டிகளுக்கான இருபடிச் சமன்பாட்டை எழுதுக"),
+        stage([1], 1, "Factor and find the candidate values", "காரணிப்படுத்திச் சாத்திய மதிப்புகளைக் காண்க"),
+        stage([2], 1, "Select the valid team count", "பொருத்தமான அணி எண்ணிக்கையைத் தேர்ந்தெடுக்க")
+      ]
+    },
+    "c10-3-ex3-11-q1-i": {
+      understand: bilingual("The required method is completing the square. Start by giving the quadratic a leading coefficient of 1.", "வர்க்கப் பூர்த்தி முறையைப் பயன்படுத்த வேண்டும். முதலில் இருபடிச் சமன்பாட்டின் முதல் கெழுவை 1 ஆக மாற்றுக."),
+      plan: bilingual("Divide all terms by 9. Move 4/9 to the right and add the square of half of −4/3 to both sides.", "எல்லா உறுப்புகளையும் 9 ஆல் வகுக்க. 4/9 ஐ வலப்பக்கத்திற்கு மாற்றி −4/3 இன் பாதியின் வர்க்கத்தை இரு பக்கங்களிலும் கூட்டுக."),
+      verify: bilingual("At x = 2/3 the original terms give 4 − 8 + 4 = 0. The completed square has right-hand side 0, so the two roots coincide.", "x = 2/3 இல் அசல் உறுப்புகள் 4 − 8 + 4 = 0 தருகின்றன. பூர்த்தி செய்த வர்க்கத்தின் வலப்பக்கம் 0 என்பதால் இரு மூலங்களும் ஒன்றே."),
+      stages: [
+        stage([0], 1, "Put the equation in monic form", "முதல் கெழு 1 ஆகச் சமன்பாட்டை மாற்றுக"),
+        stage([1], 1, "Complete the square", "வர்க்கத்தைப் பூர்த்தி செய்க"),
+        stage([2], 1, "Read the repeated root", "இரட்டை மூலத்தைக் காண்க")
+      ]
+    },
+    "c10-3-ex3-11-q1-ii": {
+      understand: bilingual("The rational equation requires x ≠ 1. Clear the denominator before completing the square.", "விகிதமுறு சமன்பாட்டுக்கு x ≠ 1. வர்க்கப் பூர்த்திக்கு முன் பகுதியை நீக்குக."),
+      plan: bilingual("Multiply by x − 1, simplify and divide by 3. Half the resulting linear coefficient is −1, so add 1 to both sides.", "x − 1 ஆல் பெருக்கிச் சுருக்கி 3 ஆல் வகுக்க. கிடைத்த நேரியல் கெழுவின் பாதி −1. எனவே இரு பக்கங்களிலும் 1 ஐக் கூட்டுக."),
+      verify: bilingual("At x = −1 both sides of the original equation equal −1. At x = 3 both equal 11. Neither value makes the denominator zero.", "x = −1 இல் அசல் சமன்பாட்டின் இரு பக்கங்களும் −1. x = 3 இல் இரண்டும் 11. இவ்விரு மதிப்புகளும் பகுதியைப் பூச்சியமாக்குவதில்லை."),
+      stages: [
+        stage([0], 1, "Clear the denominator and rearrange", "பகுதியை நீக்கிச் சமன்பாட்டை மாற்றி எழுதுக"),
+        stage([1], 1, "Complete the square", "வர்க்கத்தைப் பூர்த்தி செய்க"),
+        stage([2], 1, "Solve both square-root cases", "வர்க்கமூலத்தின் இரு நிலைகளையும் தீர்க்க")
+      ]
+    },
+    "c10-3-ex3-11-q2-i": {
+      understand: bilingual("Use the quadratic formula with coefficients 2, −5 and 2.", "2, −5, 2 ஆகிய கெழுக்களுக்கு இருபடிச் சமன்பாட்டு வாய்பாட்டைப் பயன்படுத்துக."),
+      plan: bilingual("The first numerator term is −(−5) = 5. Evaluate 25 − 16 before taking the square root.", "தொகுதியின் முதல் உறுப்பு −(−5) = 5. வர்க்கமூலம் எடுக்கும்முன் 25 − 16 ஐக் கணக்கிடுக."),
+      verify: bilingual("The two roots 2 and 1/2 have sum 5/2 and product 1, matching −(−5)/2 and 2/2.", "2, 1/2 ஆகிய மூலங்களின் கூடுதல் 5/2, பெருக்கற்பலன் 1. இவை −(−5)/2, 2/2 உடன் பொருந்துகின்றன."),
+      stages: [
+        stage([0], 1, "Identify the quadratic coefficients", "இருபடிச் சமன்பாட்டின் கெழுக்களைக் காண்க"),
+        stage([1], 1, "Evaluate the discriminant and substitute", "தன்மைகாட்டியைக் கணக்கிட்டுப் பிரதியிடுக"),
+        stage([2], 1, "Simplify both roots", "இரு மூலங்களையும் சுருக்குக")
+      ]
+    },
+    "c10-3-ex3-11-q2-ii": {
+      understand: bilingual("The unknown is f. The leading coefficient and constant both contain √2.", "மாறி f. முதல் கெழுவிலும் மாறிலியிலும் √2 உள்ளது."),
+      plan: bilingual("In the quadratic formula, multiply 4(√2)(3√2) to obtain 24. Simplify the resulting √12 to 2√3 before reducing the fractions.", "இருபடிச் சமன்பாட்டு வாய்பாட்டில் 4(√2)(3√2) ஐப் பெருக்கி 24 ஐப் பெறுக. பின்னங்களைச் சுருக்கும்முன் √12 ஐ 2√3 என எழுதுக."),
+      verify: bilingual("The predicted sum is 6/√2. Their product is (9 − 3)/2 = 3, matching the ratio of constant to leading coefficient.", "மூலங்களின் கூடுதல் 6/√2. அவற்றின் பெருக்கற்பலன் (9 − 3)/2 = 3. இது மாறிலிக்கும் முதல் கெழுவுக்கும் உள்ள விகிதத்துடன் பொருந்துகிறது."),
+      stages: [
+        stage([0], 1, "Identify the quadratic coefficients", "இருபடிச் சமன்பாட்டின் கெழுக்களைக் காண்க"),
+        stage([1], 1, "Evaluate the discriminant and substitute", "தன்மைகாட்டியைக் கணக்கிட்டுப் பிரதியிடுக"),
+        stage([2], 1, "Simplify both roots", "இரு மூலங்களையும் சுருக்குக")
+      ]
+    },
+    "c10-3-ex3-11-q2-iii": {
+      understand: bilingual("The unknown is y and both the linear coefficient and constant are negative.", "மாறி y. நேரியல் கெழு, மாறிலி இரண்டும் எதிர்மம்."),
+      plan: bilingual("In the quadratic formula −4AC is positive because C = −23. Evaluate 400 + 276 and use both signs of its square root.", "இருபடிச் சமன்பாட்டு வாய்பாட்டில் C = −23 என்பதால் −4AC நேர்மம். 400 + 276 ஐக் கணக்கிட்டு, அதன் வர்க்கமூலத்தின் இரு குறிகளையும் பயன்படுத்துக."),
+      verify: bilingual("The roots add to 20/3 and multiply to −23/3. These match the coefficient ratios, including the negative product.", "மூலங்களின் கூடுதல் 20/3, பெருக்கற்பலன் −23/3. இவை எதிர்மப் பெருக்கற்பலன் உட்பட கெழு விகிதங்களுடன் பொருந்துகின்றன."),
+      stages: [
+        stage([0], 1, "Identify the quadratic coefficients", "இருபடிச் சமன்பாட்டின் கெழுக்களைக் காண்க"),
+        stage([1], 1, "Evaluate the discriminant and substitute", "தன்மைகாட்டியைக் கணக்கிட்டுப் பிரதியிடுக"),
+        stage([2], 1, "Simplify both roots", "இரு மூலங்களையும் சுருக்குக")
+      ]
+    },
+    "c10-3-ex3-11-q2-iv": {
+      understand: bilingual("The equation is quadratic in y with real parameters a and b. Use capital letters for the coefficients to distinguish them from the parameters.", "மெய்யெண் அளவுருக்கள் a, b கொண்ட இது y இல் இருபடிச் சமன்பாடு. அளவுருக்களிலிருந்து வேறுபடுத்தக் கெழுக்களைப் பெரிய எழுத்துகளால் குறிக்க."),
+      plan: bilingual("In the quadratic formula the a² terms cancel in the discriminant, leaving 144b². Use its principal square root 12|b| and simplify both signs.", "இருபடிச் சமன்பாட்டு வாய்பாட்டின் தன்மைகாட்டியில் a² உறுப்புகள் நீங்கி 144b² எஞ்சும். அதன் முதன்மை வர்க்கமூலம் 12|b| ஐ எடுத்து இரு குறிகளையும் சுருக்குக."),
+      verify: bilingual("Both results satisfy (6y − a)² = b². Using b in place of |b| only swaps their order when b is negative. At b = 0 the roots coincide.", "இரு விடைகளும் (6y − a)² = b² ஐ நிறைவு செய்கின்றன. b எதிர்மமாக இருக்கும்போது |b| க்குப் பதிலாக b ஐப் பயன்படுத்தினால் மூலங்களின் வரிசை மட்டும் மாறும். b = 0 இல் இரு மூலங்களும் ஒன்றே."),
+      working: {
+        1: {math: display("\\begin{aligned}B^2-4AC&=144a^2-144(a^2-b^2)\\\\&=144b^2\\\\y&=\\dfrac{12a\\pm12|b|}{72}\\end{aligned}", "B² − 4AC = 144a² − 144(a² − b²) = 144b². y = (12a ± 12|b|)/72."), mathTa: display("\\begin{aligned}B^2-4AC&=144a^2-144(a^2-b^2)\\\\&=144b^2\\\\y&=\\dfrac{12a\\pm12|b|}{72}\\end{aligned}", "B² − 4AC = 144a² − 144(a² − b²) = 144b². y = (12a ± 12|b|)/72.")},
+        2: {math: display("\\begin{aligned}y&=\\dfrac{a\\pm|b|}{6}\\\\y&\\in\\left\\{\\dfrac{a+b}{6},\\dfrac{a-b}{6}\\right\\}\\end{aligned}", "y = (a ± |b|)/6. The roots are (a + b)/6 and (a − b)/6."), mathTa: display("\\begin{aligned}y&=\\dfrac{a\\pm|b|}{6}\\\\y&\\in\\left\\{\\dfrac{a+b}{6},\\dfrac{a-b}{6}\\right\\}\\end{aligned}", "y = (a ± |b|)/6. மூலங்கள் (a + b)/6, (a − b)/6.")}
+      },
+      stages: [
+        stage([0], 1, "Identify the quadratic coefficients", "இருபடிச் சமன்பாட்டின் கெழுக்களைக் காண்க"),
+        stage([1], 1, "Evaluate the discriminant and substitute", "தன்மைகாட்டியைக் கணக்கிட்டுப் பிரதியிடுக"),
+        stage([2], 1, "Simplify both roots", "இரு மூலங்களையும் சுருக்குக")
+      ]
+    },
+    "c10-3-ex3-11-q3": {
+      understand: bilingual("The distance is 11.25 feet and the task is to find elapsed time. A valid time is nonnegative.", "தொலைவு 11.25 அடி. கடந்த நேரத்தைக் காண வேண்டும். பொருத்தமான நேரம் குறையற்றது."),
+      plan: bilingual("Substitute the distance and multiply by 4 to clear the decimals. Apply the quadratic formula and select the valid time from the two roots.", "தொலைவைப் பிரதியிட்டு, தசம எண்களை நீக்க 4 ஆல் பெருக்குக. இருபடிச் சமன்பாட்டு வாய்பாட்டைப் பயன்படுத்தி இரு மூலங்களில் பொருத்தமான நேரத்தைத் தேர்ந்தெடுக்க."),
+      verify: bilingual("At t = 3.75 the distance is 14.0625 − 2.8125 = 11.25 feet. The other algebraic root −3 cannot represent elapsed time.", "t = 3.75 இல் தொலைவு 14.0625 − 2.8125 = 11.25 அடி. மற்றொரு மூலம் −3 கடந்த நேரத்தைக் குறிக்க முடியாது."),
+      working: {
+        2: {math: display("\\begin{aligned}t_1&=\\dfrac{3+27}{8}=3.75\\text{ seconds}\\\\t_2&=\\dfrac{3-27}{8}=-3\\\\t&=t_1\\end{aligned}", "First root: t = 3.75 seconds. Second root: t = −3. The valid time is 3.75 seconds."), mathTa: display("\\begin{aligned}t_1&=\\dfrac{3+27}{8}=3.75\\text{ வினாடிகள்}\\\\t_2&=\\dfrac{3-27}{8}=-3\\\\t&=t_1\\end{aligned}", "முதல் மூலம்: t = 3.75 வினாடிகள். இரண்டாம் மூலம்: t = −3. பொருத்தமான நேரம் 3.75 வினாடிகள்.")}
+      },
+      stages: [
+        stage([0], 1, "Build the quadratic from the distance", "தொலைவிலிருந்து இருபடிச் சமன்பாட்டை அமைக்க"),
+        stage([1], 1, "Evaluate the discriminant and substitute", "தன்மைகாட்டியைக் கணக்கிட்டுப் பிரதியிடுக"),
+        stage([2], 1, "Check and select the valid time", "சரிபார்த்துப் பொருத்தமான நேரத்தைத் தேர்ந்தெடுக்க")
+      ]
     }
   };
   Object.assign(window.TriggleG10SocratesChapter3, {
@@ -1321,5 +1461,1589 @@
     'c10-3-ex3-19-q1-iii': matrixOrder(4, 2, 2),
     'c10-3-ex3-19-q1-iv': matrixOrder(4, 5, 1),
     'c10-3-ex3-19-q1-v': matrixOrder(1, 1, 3)
+  });
+  Object.assign(window.TriggleG10SocratesChapter3, {
+  'c10-3-ex3-18-q1-i': {
+    understand: { en: "A and B have equal order, so each entry has a partner in the same position.", ta: "A, B இரண்டும் ஒரே வரிசை உடையவை. எனவே ஒவ்வொரு உறுப்புக்கும் அதே இடத்தில் இணை உறுப்பு உள்ளது." },
+    plan: { en: "Add corresponding entries twice with the order reversed. Match the resulting arrays.", ta: "பொருந்தும் உறுப்புகளை இரு முறையும் எதிர் வரிசையில் கூட்டுக. கிடைக்கும் அணிகளைப் பொருத்துக." },
+    verify: { en: "The bottom-right entry is −3 + 0 in one order and 0 − 3 in the other. Both give −3, as addition of numbers is commutative.", ta: "கீழ் வலது உறுப்பு ஒரு வரிசையில் −3 + 0, மற்றொன்றில் 0 − 3. எண் கூட்டலின் பரிமாற்றுப் பண்பால் இரண்டும் −3." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Compute the sum A + B first.", "ta": "முதலில் A + B கூடுதலைக் கணக்கிடுக."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-3-ex3-18-q1-ii': {
+    understand: { en: "The additive inverse has the same shape as A. Its entries have signs reversed individually.", ta: "கூட்டல் நேர்மாறுக்கு A-வின் அதே வடிவம் உள்ளது. ஒவ்வொரு உறுப்பின் குறியும் தனித்தனியாக மாறும்." },
+    plan: { en: "Write −A and add it to A in either order. The zero matrix must have three rows and two columns.", ta: "−A-ஐ எழுதி எந்த வரிசையிலும் A உடன் கூட்டுக. பூச்சிய அணிக்கு மூன்று நிரைகளும் இரண்டு நிரல்களும் வேண்டும்." },
+    verify: { en: "The entry −3 is paired with +3 and the entry 9 is paired with −9. Every such pair cancels.", ta: "−3 உறுப்பு +3 உடனும் 9 உறுப்பு −9 உடனும் இணைகின்றது. இத்தகைய ஒவ்வொரு சோடியின் கூடுதலும் பூச்சியம்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Reverse the signs of every entry in A.", "ta": "A-வின் எல்லா உறுப்புகளின் குறிகளையும் மாற்றுக."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-3-ex3-18-q2': {
+    understand: { en: "All three matrices have order 3 × 3. The order of the addends stays as A, B, C while their grouping changes.", ta: "மூன்று அணிகளும் 3 × 3 வரிசை உடையவை. அடைப்புக்குறி மாறினாலும் கூட்டுறுப்புகளின் வரிசை A, B, C எனவே இருக்கும்." },
+    plan: { en: "Evaluate the inner sum first in each expression. Then add the remaining matrix and compare corresponding entries.", ta: "ஒவ்வொரு கோவையிலும் உள்ளிருக்கும் கூடுதலை முதலில் கணக்கிடுக. மீதி அணியைக் கூட்டிப் பொருந்தும் உறுப்புகளை ஒப்பிடுக." },
+    verify: { en: "The lower-left entry is 1 + (−7 + 2) or (1 − 7) + 2, both −4. Grouping does not affect any numerical entry sum.", ta: "கீழ் இடது உறுப்பு 1 + (−7 + 2) அல்லது (1 − 7) + 2. இரண்டும் −4. குழுவாக்கம் எந்த உறுப்பு கூடுதலையும் மாற்றாது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Compute the left grouping B + C first.", "ta": "இடப்பக்கத்தில் முதலில் B + C-ஐக் கணக்கிடுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-18-q3': {
+    understand: { en: "The two equations have matching 2 × 2 shapes. Entrywise addition cancels Y, and subtraction of the equations cancels X.", ta: "இரு சமன்பாடுகளும் பொருந்தும் 2 × 2 வடிவம் உடையவை. உறுப்புவாரியாகக் கூட்டினால் Y நீங்கும். சமன்பாடுகளைக் கழித்தால் X நீங்கும்." },
+    plan: { en: "Add the given matrices for 2X and subtract the second from the first for 2Y. Halve each entry of the results.", ta: "2X-க்கு கொடுத்த அணிகளைக் கூட்டுக. 2Y-க்கு முதலிலிருந்து இரண்டாவதைக் கழிக்கவும். கிடைக்கும் ஒவ்வொரு உறுப்பையும் பாதியாக்குக." },
+    verify: { en: "The lower-right entries of X and Y are 9/2 and 1/2. Their sum is 5 and their difference is 4, matching that position in the original equations.", ta: "X, Y-ன் கீழ் வலது உறுப்புகள் 9/2, 1/2. அவற்றின் கூடுதல் 5, வேறுபாடு 4. தொடக்கச் சமன்பாடுகளின் அதே இடத்துடன் பொருந்துகின்றன." },
+    historicalMarks: 5,
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Add the equations and isolate X.", "ta": "சமன்பாடுகளைக் கூட்டி X-ஐத் தனிமைப்படுத்துக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-18-q4-i': {
+    understand: { en: "The factor 5 applies to every entry of A. Subtract the resulting matrix from B entry by entry.", ta: "5 என்ற காரணி A-வின் ஒவ்வொரு உறுப்புக்கும் பொருந்தும். கிடைக்கும் அணியை B-லிருந்து உறுப்புவாரியாகக் கழிக்கவும்." },
+    plan: { en: "Form 5A, then subtract each scaled entry from its B entry at the same row and column.", ta: "5A-ஐ உருவாக்கிப் பொருந்தும் நிரை, நிரலில் உள்ள B உறுப்பிலிருந்து பெருக்கிய உறுப்பைக் கழிக்கவும்." },
+    verify: { en: "Adding 5A back to the result restores B. For example −39 + 40 = 1 at the lower left.", ta: "முடிவுடன் 5A-ஐ மீண்டும் கூட்டினால் B கிடைக்கும். எடுத்துக்காட்டாக கீழ் இடதில் −39 + 40 = 1." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Calculate the scaled matrix 5A.", "ta": "5A என்ற பெருக்கிய அணியைக் கணக்கிடுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-18-q4-ii': {
+    understand: { en: "The two scalar factors differ. Both scaled matrices remain 2 × 3 and can be subtracted entrywise.", ta: "இரு மாறிலிக் காரணிகள் வேறு. பெருக்கிய இரு அணிகளும் 2 × 3 வரிசையிலேயே உள்ளன. உறுப்புவாரியாகக் கழிக்கலாம்." },
+    plan: { en: "Calculate 3A and 9B separately, then subtract in the printed order.", ta: "3A, 9B ஆகியவற்றைத் தனியே கணக்கிட்டுக் கொடுத்த வரிசையில் கழிக்கவும்." },
+    verify: { en: "Factoring 3 gives 3(A − 3B). In the lower-right position this yields 3(7 − 27) = −60, matching the direct calculation.", ta: "3-ஐக் காரணியாக எடுத்தால் 3(A − 3B). கீழ் வலது இடத்தில் 3(7 − 27) = −60. இது நேரடிக் கணக்குடன் பொருந்தும்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Scale both matrices before subtracting.", "ta": "கழிப்பதற்கு முன் இரு அணிகளையும் பெருக்குக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-18-q5-i': {
+    understand: { en: "Equal matrices have equal entries in corresponding positions. One entry fixes x alone, so use it first.", ta: "சம அணிகளின் பொருந்தும் இடங்களில் உறுப்புகள் சமம். ஓர் உறுப்பு x-ஐ மட்டும் நிர்ணயிக்கிறது. அதை முதலில் பயன்படுத்துக." },
+    plan: { en: "Compare all four positions. Derive x, then z and y, and check the remaining equation.", ta: "நான்கு இடங்களையும் ஒப்பிடுக. x, பின்னர் z, y ஆகியவற்றைக் கண்டு மீதிச் சமன்பாட்டைச் சரிபார்க்கவும்." },
+    verify: { en: "With (4, −10, 12), the entries become 1, 0, 1, 6 in that order, reproducing the target matrix.", ta: "(4, −10, 12) எனில் உறுப்புகள் வரிசையில் 1, 0, 1, 6. கேட்ட அணி மீண்டும் கிடைக்கிறது." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Equate corresponding entries.", "ta": "பொருந்தும் உறுப்புகளைச் சமப்படுத்துக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-18-q5-ii': {
+    understand: { en: "Both addends are one-row matrices. The last position involves only z after addition.", ta: "இரு கூட்டுறுப்புகளும் ஓர் நிரை அணிகள். கூட்டியபின் கடைசி இடத்தில் z மட்டும் உள்ளது." },
+    plan: { en: "Match each position of the sum to the target. Solve from the last position to the first.", ta: "கூடுதலின் ஒவ்வொரு இடத்தையும் இலக்கு அணியுடன் பொருத்துக. கடைசியிலிருந்து முதல்வரை தீர்க்கவும்." },
+    verify: { en: "With x = −10, y = 14, z = 10 the three sums are −10 + 14, 14 − 10 + 4 and 10 + 6, giving 4, 8, 16.", ta: "x = −10, y = 14, z = 10 எனில் மூன்று கூடுதல்கள் −10 + 14, 14 − 10 + 4, 10 + 6. விடைகள் 4, 8, 16." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Use the last entry to obtain a one-variable equation.", "ta": "கடைசி உறுப்பால் ஒரு மாறிச் சமன்பாட்டைப் பெறுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-18-q6': {
+    understand: { en: "The column equality yields two scalar equations. Their coefficients can be simplified separately without changing the solution.", ta: "நிரல் அணிச் சமம் இரு தனிச் சமன்பாடுகளைத் தருகிறது. தீர்வை மாற்றாமல் அவற்றின் கெழுக்களைத் தனியாகச் சுருக்கலாம்." },
+    plan: { en: "Equate both entries, divide each equation by its common coefficient and add to eliminate y.", ta: "இரு உறுப்புகளையும் சமப்படுத்துக. ஒவ்வொரு சமன்பாட்டையும் அதன் பொதுக் கெழுவால் வகுத்து, y-ஐ நீக்கக் கூட்டுக." },
+    verify: { en: "For x = 4 and y = 6, the top entry is 16 − 12 = 4 and the bottom is −12 + 18 = 6.", ta: "x = 4, y = 6 எனில் மேல் உறுப்பு 16 − 12 = 4; கீழ் உறுப்பு −12 + 18 = 6." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Write the two entry equations and eliminate y.", "ta": "இரு உறுப்புச் சமன்பாடுகளையும் எழுதி y-ஐ நீக்குக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-18-q7': {
+    understand: { en: "Equality of all four entries is required. The top-right position gives a single linear equation for x.", ta: "நான்கு உறுப்புகளும் சமமாக வேண்டும். மேல் வலது இடம் x-க்கு ஒரு நேரியல் சமன்பாட்டைத் தருகிறது." },
+    plan: { en: "Use the top-right entry to obtain x. Check the three other entries with the result.", ta: "மேல் வலது உறுப்பால் x-ஐக் காண்க. முடிவை மற்ற மூன்று உறுப்புகளில் சரிபார்க்கவும்." },
+    verify: { en: "With x = 4 the two sides both have rows (48,48) and (20,48). The candidate meets the nonzero condition.", ta: "x = 4 எனில் இரு பக்கங்களிலும் (48,48), (20,48) நிரைகள் உள்ளன. மதிப்பு பூச்சியமற்றது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Compare the top-right entries to find x.", "ta": "x-ஐக் காண மேல் வலது உறுப்புகளை ஒப்பிடுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-18-q8': {
+    understand: { en: "The upper equation contains only x and the lower one only y. Every root of the first can pair with every root of the second.", ta: "மேல் சமன்பாட்டில் x மட்டும்; கீழ் சமன்பாட்டில் y மட்டும். முதலின் ஒவ்வொரு மூலமும் இரண்டாவதின் ஒவ்வொரு மூலத்துடன் இணையலாம்." },
+    plan: { en: "Move each entry to its own quadratic equation, factor both and form the ordered pairs of compatible roots.", ta: "ஒவ்வொரு உறுப்புக்கும் தனி இருபடிச் சமன்பாட்டை அமைத்துக் காரணிப்படுத்துக. பொருந்தும் மூலங்களின் வரிசை இணைகளை உருவாக்குக." },
+    verify: { en: "Both x values produce x squared minus 4x = 5. Both y values produce y squared minus 2y = 8. There are four combinations because the two tests are independent.", ta: "இரு x மதிப்புகளும் x வர்க்கம் கழித்தல் 4x = 5 தருகின்றன. இரு y மதிப்புகளும் y வர்க்கம் கழித்தல் 2y = 8 தருகின்றன. இரு சோதனைகளும் தனித்தனி என்பதால் நான்கு இணைகள் உள்ளன." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Turn the matrix equality into two independent quadratics.", "ta": "அணிச் சமத்தை இரண்டு தனித்தனி இருபடிச் சமன்பாடுகளாக மாற்றுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  }
+  });
+  Object.assign(window.TriggleG10SocratesChapter3, {
+    "c10-3-ex3-12-q1": {
+      "understand": {
+        "en": "The reciprocal 1/x is defined only for x ≠ 0.",
+        "ta": "x ≠ 0 எனில் மட்டுமே தலைகீழி 1/x வரையறுக்கப்படுகிறது."
+      },
+      "plan": {
+        "en": "Multiply the given difference equation by 5x and factor the quadratic.",
+        "ta": "கொடுத்த வித்தியாசச் சமன்பாட்டை 5x-ஆல் பெருக்கி, இருபடிக் கோவையைக் காரணிப்படுத்துக."
+      },
+      "verify": {
+        "en": "Both 5 − 1/5 and −1/5 − (−5) give 24/5.",
+        "ta": "5 − 1/5, −1/5 − (−5) ஆகிய இரண்டும் 24/5 தருகின்றன."
+      },
+      "historicalMarks": 2,
+      "stages": [
+        {
+          "indexes": [
+            0,
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2,
+            3
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-12-q2": {
+      "understand": {
+        "en": "The path adds w metres at each end of each dimension.",
+        "ta": "தோட்டத்தின் ஒவ்வொரு பரிமாணத்திலும் இரு முனைகளில் தலா w மீ கூடுகிறது."
+      },
+      "plan": {
+        "en": "Set the product of the outside dimensions equal to 285 m² and solve for a positive width.",
+        "ta": "வெளிப்புறப் பரிமாணங்களின் பெருக்கலை 285 ச.மீ எனச் சமப்படுத்தி, மிகை அகலத்தைக் காண்க."
+      },
+      "verify": {
+        "en": "With 1.5 m on each side, the outside rectangle is 15 m by 19 m and its area is 285 m².",
+        "ta": "ஒவ்வொரு பக்கத்திலும் 1.5 மீ சேர்க்க வெளிச் செவ்வகம் 15 மீ × 19 மீ ஆகும். அதன் பரப்பு 285 ச.மீ."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1,
+            2
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            3
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-12-q3": {
+      "understand": {
+        "en": "Both journeys cover 90 km. The faster journey takes half an hour less.",
+        "ta": "இரு பயணங்களும் 90 கி.மீ தொலைவைக் கடக்கின்றன. வேகம் கூடும்போது அரை மணி நேரம் குறைகிறது."
+      },
+      "plan": {
+        "en": "Write both times as distance divided by speed and set their difference equal to 1/2 hour.",
+        "ta": "தொலைவை வேகத்தால் வகுத்து இரு நேரங்களையும் எழுதுக. அவற்றின் வித்தியாசத்தை 1/2 மணி என அமைக்கவும்."
+      },
+      "verify": {
+        "en": "At 45 and 60 km/h, the journey takes 2 and 1.5 hours respectively.",
+        "ta": "45, 60 கி.மீ/மணி வேகங்களில் பயண நேரங்கள் முறையே 2 மணி, 1.5 மணி."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1,
+            2
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            3
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-12-q4": {
+      "understand": {
+        "en": "If the sister’s age is x, the girl’s age is 2x. Both ages increase by five years.",
+        "ta": "சகோதரியின் வயது x எனில் பெண்ணின் வயது 2x. இருவரின் வயதும் ஐந்து ஆண்டுகள் கூடும்."
+      },
+      "plan": {
+        "en": "Multiply the two future ages and equate the product to 375. Keep the positive age.",
+        "ta": "எதிர்கால வயதுகளின் பெருக்கலை 375 என அமைத்து, மிகை வயதைத் தேர்ந்தெடுக்கவும்."
+      },
+      "verify": {
+        "en": "The current ages 10 and 20 become 15 and 25, whose product is 375.",
+        "ta": "இப்போதைய 10, 20 வயதுகள் 15, 25 ஆகும். அவற்றின் பெருக்கற்பலன் 375."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1,
+            2
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            3
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-12-q5": {
+      "understand": {
+        "en": "The two gates mark the endpoints of a diameter, so the pole on the circle gives a right angle.",
+        "ta": "வாயில்கள் விட்டத்தின் முனைகள். வட்டத்தில் கம்பம் அமைக்கும் புள்ளியில் அவை செங்கோணத்தை ஏற்படுத்துகின்றன."
+      },
+      "plan": {
+        "en": "Let the shorter pole-to-gate distance be x. Use x + 4 and the 20 m hypotenuse in Pythagoras’ theorem.",
+        "ta": "கம்பத்திலிருந்து அருகிலுள்ள வாயிலின் தொலைவை x என்க. மற்றொரு தொலைவு x + 4, கர்ணம் 20 மீ ஆகியவற்றைப் பிதாகரஸ் தேற்றத்தில் பயன்படுத்துக."
+      },
+      "verify": {
+        "en": "The two lengths differ by 4 m and 12² + 16² = 20², so a right triangle with those sides can be placed on the diameter.",
+        "ta": "தொலைவுகளின் வித்தியாசம் 4 மீ. 12² + 16² = 20² என்பதால் இந்தப் பக்கங்களுடன் விட்டத்தை அடிப்படையாகக் கொண்ட செங்கோண முக்கோணத்தை அமைக்க முடியும்."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1,
+            2
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            3
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-12-q6": {
+      "understand": {
+        "en": "Choose x as the nonnegative square root of half the original group. The eight ninths are taken from the original total.",
+        "ta": "மொத்தத் தேனீக்களின் பாதியின் வர்க்கமூலமாகக் குறையற்ற x-ஐத் தேர்ந்தெடுக்கவும். ஒன்பதில் எட்டுப் பங்கு தொடக்க மொத்தத்தில் கணக்கிடப்படுகிறது."
+      },
+      "plan": {
+        "en": "Add x, eight ninths of 2x², and the two remaining bees. Set their sum equal to 2x².",
+        "ta": "x, 2x²-இன் ஒன்பதில் எட்டுப் பங்கு, எஞ்சிய இரண்டு தேனீக்கள் ஆகியவற்றின் கூடுதலை 2x² என அமைக்கவும்."
+      },
+      "verify": {
+        "en": "Of 72 bees, the square root of half is 6 and eight ninths is 64, leaving 72 − 6 − 64 = 2.",
+        "ta": "72 தேனீக்களில் பாதியின் வர்க்கமூலம் 6, ஒன்பதில் எட்டுப் பங்கு 64. எஞ்சுவது 72 − 6 − 64 = 2."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1,
+            2
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            3
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-12-q7": {
+      "understand": {
+        "en": "Use a point on the straight segment between the galleries and the textbook model of equally strong singers.",
+        "ta": "அரங்குகளை இணைக்கும் நேர்க்கோட்டுத் துண்டில் ஒரு இடத்தைக் கொள்ளவும். எல்லாப் பாடகர்களின் தனித்தனி ஒலி வலிமையும் சமம் என்ற பாடநூல் மாதிரியைப் பயன்படுத்துக."
+      },
+      "plan": {
+        "en": "Set the inverse-square intensities from 4 and 9 singers equal, with distances x and 70 − x.",
+        "ta": "4 மற்றும் 9 பாடகர்களுக்கான ஒலிச் செறிவுகள் சமம் என அமைக்கவும். தொலைவுகள் x, 70 − x. ஒலிச் செறிவு தொலைவின் வர்க்கத்திற்கு எதிர் மாறுபாட்டில் உள்ளது."
+      },
+      "verify": {
+        "en": "The two distances add to 70 m, and 4/28² = 9/42² = 1/196 in the model.",
+        "ta": "இரு தொலைவுகளின் கூடுதல் 70 மீ. இம்மாதிரியில் 4/28² = 9/42² = 1/196."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1,
+            2
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            3
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-12-q8": {
+      "understand": {
+        "en": "The inner square loses w metres on each side, so its side length is 10 − 2w.",
+        "ta": "உட்சதுரத்தின் இரு முனைகளிலும் தலா w மீ குறைவதால் அதன் பக்க அளவு 10 − 2w."
+      },
+      "plan": {
+        "en": "Find the bed and path areas, multiply by their separate rates, and solve the total-cost equation with 0 < w < 5.",
+        "ta": "மலர் மேடை, பாதை ஆகியவற்றின் பரப்புகளைக் கண்டு அவற்றுக்குரிய கட்டணங்களால் பெருக்குக. 0 < w < 5 என்ற கட்டுப்பாட்டுடன் மொத்தச் செலவுச் சமன்பாட்டைத் தீர்க்கவும்."
+      },
+      "verify": {
+        "en": "A 2 m path leaves a 6 m square. The cost is 3 × 36 + 4 × 64 = ₹364.",
+        "ta": "2 மீ பாதை அமைத்தால் 6 மீ பக்கமுள்ள சதுரம் எஞ்சும். செலவு 3 × 36 + 4 × 64 = ₹364."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1,
+            2
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            3
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-12-q9": {
+      "understand": {
+        "en": "The two legs add to 31 cm after subtracting the 25 cm hypotenuse from the perimeter.",
+        "ta": "சுற்றளவிலிருந்து 25 செ.மீ கர்ணத்தைக் கழித்தால் இரு செங்குத்துப் பக்கங்களின் கூடுதல் 31 செ.மீ."
+      },
+      "plan": {
+        "en": "Express one leg in terms of the other and apply Pythagoras’ theorem. The two quadratic solutions give the two legs.",
+        "ta": "ஒரு செங்குத்துப் பக்கத்தை மற்றொன்றின் வாயிலாக எழுதி பிதாகரஸ் தேற்றத்தைப் பயன்படுத்துக. இருபடிச் சமன்பாட்டின் இரு தீர்வுகளும் இரு பக்கங்களைக் குறிக்கின்றன."
+      },
+      "verify": {
+        "en": "7 + 24 + 25 = 56 and 7² + 24² = 25². The smaller leg is 7 cm.",
+        "ta": "7 + 24 + 25 = 56, 7² + 24² = 25². சிறிய செங்குத்துப் பக்கம் 7 செ.மீ."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1,
+            2
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            3
+          ],
+          "marks": 1
+        }
+      ]
+    }
+  });
+  Object.assign(window.TriggleG10SocratesChapter3, {
+    "c10-3-ex3-13-q1-i": {
+      "understand": {
+        "en": "The question asks for the nature of the roots. Read the coefficients of the square, linear and constant terms.",
+        "ta": "கேள்வி மூலங்களின் தன்மையைக் கேட்கிறது. வர்க்க உறுப்பு, நேரியல் உறுப்பு, மாறிலி உறுப்பு ஆகியவற்றின் கெழுக்களை அறிக."
+      },
+      "plan": {
+        "en": "Calculate the discriminant B² − 4AC and classify the roots by its sign.",
+        "ta": "தன்மைகாட்டி B² − 4AC-ஐக் கணக்கிட்டு, அதன் குறியால் மூலங்களின் தன்மையைத் தீர்மானிக்கவும்."
+      },
+      "verify": {
+        "en": "The polynomial factors as (3x + 1)(5x + 2). The roots −1/3 and −2/5 are real and distinct.",
+        "ta": "கோவையின் காரணிகள் (3x + 1)(5x + 2). −1/3, −2/5 ஆகியவை வெவ்வேறு மெய் மூலங்கள்."
+      },
+      "historicalMarks": 2,
+      "stages": [
+        {
+          "indexes": [
+            0,
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-13-q1-ii": {
+      "understand": {
+        "en": "The question asks for the nature of the roots. Read the coefficients of the square, linear and constant terms.",
+        "ta": "கேள்வி மூலங்களின் தன்மையைக் கேட்கிறது. வர்க்க உறுப்பு, நேரியல் உறுப்பு, மாறிலி உறுப்பு ஆகியவற்றின் கெழுக்களை அறிக."
+      },
+      "plan": {
+        "en": "Calculate the discriminant B² − 4AC and classify the roots by its sign.",
+        "ta": "தன்மைகாட்டி B² − 4AC-ஐக் கணக்கிட்டு, அதன் குறியால் மூலங்களின் தன்மையைத் தீர்மானிக்கவும்."
+      },
+      "verify": {
+        "en": "Completing the square gives (x − 1/2)² = 5/4, which gives two different real values.",
+        "ta": "முழு வர்க்கமாக்கினால் (x − 1/2)² = 5/4. இதிலிருந்து வெவ்வேறு இரண்டு மெய் மதிப்புகள் கிடைக்கும்."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-13-q1-iii": {
+      "understand": {
+        "en": "The question asks for the nature of the roots. Read the coefficients of the square, linear and constant terms.",
+        "ta": "கேள்வி மூலங்களின் தன்மையைக் கேட்கிறது. வர்க்க உறுப்பு, நேரியல் உறுப்பு, மாறிலி உறுப்பு ஆகியவற்றின் கெழுக்களை அறிக."
+      },
+      "plan": {
+        "en": "Calculate the discriminant B² − 4AC and classify the roots by its sign.",
+        "ta": "தன்மைகாட்டி B² − 4AC-ஐக் கணக்கிட்டு, அதன் குறியால் மூலங்களின் தன்மையைத் தீர்மானிக்கவும்."
+      },
+      "verify": {
+        "en": "The discriminant is −15, so the square root required in the quadratic formula is outside the real numbers.",
+        "ta": "தன்மைகாட்டி −15. எனவே இருபடிச் சூத்திரத்தில் தேவைப்படும் வர்க்கமூலம் மெய்யெண் அல்ல."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-13-q1-iv": {
+      "understand": {
+        "en": "The question asks for the nature of the roots. Read the coefficients of the square, linear and constant terms.",
+        "ta": "கேள்வி மூலங்களின் தன்மையைக் கேட்கிறது. வர்க்க உறுப்பு, நேரியல் உறுப்பு, மாறிலி உறுப்பு ஆகியவற்றின் கெழுக்களை அறிக."
+      },
+      "plan": {
+        "en": "Calculate the discriminant B² − 4AC and classify the roots by its sign.",
+        "ta": "தன்மைகாட்டி B² − 4AC-ஐக் கணக்கிட்டு, அதன் குறியால் மூலங்களின் தன்மையைத் தீர்மானிக்கவும்."
+      },
+      "verify": {
+        "en": "The polynomial is (3y − √2)², which vanishes at the repeated root √2/3.",
+        "ta": "கோவை (3y − √2)² ஆகும். √2/3 என்ற இரட்டை மூலத்தில் அது பூச்சியமாகும்."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-13-q1-v": {
+      "understand": {
+        "en": "The question asks for the nature of the roots. Read the coefficients of the square, linear and constant terms.",
+        "ta": "கேள்வி மூலங்களின் தன்மையைக் கேட்கிறது. வர்க்க உறுப்பு, நேரியல் உறுப்பு, மாறிலி உறுப்பு ஆகியவற்றின் கெழுக்களை அறிக."
+      },
+      "plan": {
+        "en": "Calculate the discriminant B² − 4AC and classify the roots by its sign.",
+        "ta": "தன்மைகாட்டி B² − 4AC-ஐக் கணக்கிட்டு, அதன் குறியால் மூலங்களின் தன்மையைத் தீர்மானிக்கவும்."
+      },
+      "verify": {
+        "en": "The polynomial is (3abx − 4cd)². The nonzero a and b give the single repeated root 4cd/(3ab).",
+        "ta": "கோவை (3abx − 4cd)². a, b பூச்சியமல்ல என்பதால் 4cd/(3ab) என்ற இரட்டை மூலம் கிடைக்கிறது."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-13-q2-i": {
+      "understand": {
+        "en": "The leading coefficient depends on k. It must remain nonzero for a quadratic equation.",
+        "ta": "இருபடிக் கெழு k-ஐப் பொறுத்தது. சமன்பாடு இருபடியாக இருக்க அக்கெழு பூச்சியமல்லாமல் இருக்க வேண்டும்."
+      },
+      "plan": {
+        "en": "Set the discriminant to zero, factor the resulting equation in k, and test the leading coefficient at each value.",
+        "ta": "தன்மைகாட்டியைப் பூச்சியமாக்கி, k-இல் கிடைக்கும் சமன்பாட்டைக் காரணிப்படுத்துக. ஒவ்வொரு மதிப்பிலும் இருபடிக் கெழுவைச் சரிபார்க்கவும்."
+      },
+      "verify": {
+        "en": "At k = 2 the polynomial is (2x + 1)². At k = 3 it is (3x + 1)².",
+        "ta": "k = 2 எனில் கோவை (2x + 1)². k = 3 எனில் கோவை (3x + 1)²."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1,
+            2
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            3
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-13-q2-ii": {
+      "understand": {
+        "en": "The leading coefficient depends on k. It must remain nonzero for a quadratic equation.",
+        "ta": "இருபடிக் கெழு k-ஐப் பொறுத்தது. சமன்பாடு இருபடியாக இருக்க அக்கெழு பூச்சியமல்லாமல் இருக்க வேண்டும்."
+      },
+      "plan": {
+        "en": "Set the discriminant to zero, factor the resulting equation in k, and test the leading coefficient at each value.",
+        "ta": "தன்மைகாட்டியைப் பூச்சியமாக்கி, k-இல் கிடைக்கும் சமன்பாட்டைக் காரணிப்படுத்துக. ஒவ்வொரு மதிப்பிலும் இருபடிக் கெழுவைச் சரிபார்க்கவும்."
+      },
+      "verify": {
+        "en": "At k = 1 the polynomial is (x + 4)². At k = 1/9 it is (x/3 + 4)².",
+        "ta": "k = 1 எனில் கோவை (x + 4)². k = 1/9 எனில் கோவை (x/3 + 4)²."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1,
+            2
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            3
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-13-q3": {
+      "understand": {
+        "en": "Equal roots of the stated quadratic force a zero discriminant. The order in the claimed progression is b, a, c.",
+        "ta": "கொடுத்த இருபடிச் சமன்பாட்டில் சம மூலங்கள் இருப்பதால் தன்மைகாட்டி பூச்சியம். கூட்டுத் தொடர்வரிசையில் உறுப்புகளின் வரிசை b, a, c."
+      },
+      "plan": {
+        "en": "Expand the discriminant as a perfect square. Use its zero value to relate the differences a − b and c − a.",
+        "ta": "தன்மைகாட்டியை முழு வர்க்கமாக எழுதுக. அது பூச்சியம் என்பதிலிருந்து a − b, c − a வேறுபாடுகளைத் தொடர்புபடுத்துக."
+      },
+      "verify": {
+        "en": "The resulting condition b + c = 2a makes both consecutive differences equal. With this relation the quadratic is (a − b)(x − 1)².",
+        "ta": "b + c = 2a என்பதிலிருந்து அடுத்தடுத்த இரு வேறுபாடுகளும் சமம். இத்தொடர்பைப் பிரதியிட்டால் இருபடிக் கோவை (a − b)(x − 1)² ஆகிறது."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1,
+            2
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            3
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-13-q4": {
+      "understand": {
+        "en": "Check whether the equation remains quadratic before applying the discriminant test.",
+        "ta": "தன்மைகாட்டியைப் பயன்படுத்தும் முன் சமன்பாடு இருபடியாக உள்ளதா எனச் சரிபார்க்கவும்."
+      },
+      "plan": {
+        "en": "For a ≠ b, express the discriminant as a sum of squares. For a = b, substitute directly into the original equation.",
+        "ta": "a ≠ b எனில் தன்மைகாட்டியை வர்க்கங்களின் கூடுதலாக எழுதுக. a = b எனில் மூலச் சமன்பாட்டில் நேரடியாகப் பிரதியிடுக."
+      },
+      "verify": {
+        "en": "When a ≠ b, the term 36(a − b)² is positive. At a = b the equation is −12ax = 0, with only x = 0 if a ≠ 0 and every real x if a = 0.",
+        "ta": "a ≠ b எனில் 36(a − b)² மிகையாகும். a = b எனில் −12ax = 0. a ≠ 0 என்றால் x = 0 மட்டுமே தீர்வு. a = 0 என்றால் எல்லா மெய்யெண்களும் தீர்வுகள்."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1,
+            2,
+            3
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            4
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-13-q5": {
+      "understand": {
+        "en": "The premise gives a zero discriminant for the quadratic with leading coefficient c² − ab.",
+        "ta": "c² − ab என்ற இருபடிக் கெழுவுள்ள சமன்பாட்டிற்கு, கொடுத்த நிபந்தனையால் தன்மைகாட்டி பூச்சியமாகிறது."
+      },
+      "plan": {
+        "en": "Expand the discriminant after dividing by 4 and factor the resulting expression without dividing by a.",
+        "ta": "தன்மைகாட்டியை 4-ஆல் வகுத்து விரிக்கவும். கிடைக்கும் கோவையில் a-ஐப் பொதுக் காரணியாக எடுக்கவும்."
+      },
+      "verify": {
+        "en": "One quarter of the discriminant factors as a(a³ + b³ + c³ − 3abc). A zero product allows either stated case.",
+        "ta": "தன்மைகாட்டியின் நான்கில் ஒரு பங்கு a(a³ + b³ + c³ − 3abc) ஆகக் காரணிப்படும். பெருக்கல் பூச்சியம் என்பதால் கூறிய இரு நிலைகளில் ஒன்று அமையும்."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1,
+            2
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            3
+          ],
+          "marks": 1
+        }
+      ]
+    }
+  });
+  Object.assign(window.TriggleG10SocratesChapter3, {
+    "c10-3-ex3-14-q1-i": {
+      "understand": {
+        "en": "The result must use only the sum α + β and the product αβ.",
+        "ta": "விடையில் α + β என்ற கூடுதலும் αβ என்ற பெருக்கற்பலனும் மட்டுமே இருக்க வேண்டும்."
+      },
+      "plan": {
+        "en": "Combine or expand the expression, then group it into sums and products of α and β.",
+        "ta": "கோவையில் உள்ள பின்னங்களை இணைக்கவும் அல்லது அடைப்புக்குறிகளை விரிக்கவும். பின்னர் α, β-இன் கூடுதல்கள் மற்றும் பெருக்கல்களாகத் தொகுக்கவும்."
+      },
+      "verify": {
+        "en": "For α = 2 and β = 3 both expressions give 13/18. The original denominators require αβ ≠ 0.",
+        "ta": "α = 2, β = 3 எனில் இரு கோவைகளும் 13/18 தருகின்றன. முதலில் கொடுத்த பகுதிகளுக்கு αβ ≠ 0 வேண்டும்."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-14-q1-ii": {
+      "understand": {
+        "en": "The result must use only the sum α + β and the product αβ.",
+        "ta": "விடையில் α + β என்ற கூடுதலும் αβ என்ற பெருக்கற்பலனும் மட்டுமே இருக்க வேண்டும்."
+      },
+      "plan": {
+        "en": "Combine or expand the expression, then group it into sums and products of α and β.",
+        "ta": "கோவையில் உள்ள பின்னங்களை இணைக்கவும் அல்லது அடைப்புக்குறிகளை விரிக்கவும். பின்னர் α, β-இன் கூடுதல்கள் மற்றும் பெருக்கல்களாகத் தொகுக்கவும்."
+      },
+      "verify": {
+        "en": "The common denominator is α²β². Multiplication by it leaves β + α, provided αβ ≠ 0.",
+        "ta": "பொதுப் பகுதி α²β². αβ ≠ 0 எனில் அதனால் பெருக்கும்போது β + α எஞ்சும்."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-14-q1-iii": {
+      "understand": {
+        "en": "The result must use only the sum α + β and the product αβ.",
+        "ta": "விடையில் α + β என்ற கூடுதலும் αβ என்ற பெருக்கற்பலனும் மட்டுமே இருக்க வேண்டும்."
+      },
+      "plan": {
+        "en": "Combine or expand the expression, then group it into sums and products of α and β.",
+        "ta": "கோவையில் உள்ள பின்னங்களை இணைக்கவும் அல்லது அடைப்புக்குறிகளை விரிக்கவும். பின்னர் α, β-இன் கூடுதல்கள் மற்றும் பெருக்கல்களாகத் தொகுக்கவும்."
+      },
+      "verify": {
+        "en": "With α = 2 and β = 3, expansion gives 54 − 15 + 1 = 40, equal to 5 × 8.",
+        "ta": "α = 2, β = 3 எனில் விரித்த வடிவம் 54 − 15 + 1 = 40 தருகிறது. இது 5 × 8-க்குச் சமம்."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-14-q1-iv": {
+      "understand": {
+        "en": "The result must use only the sum α + β and the product αβ.",
+        "ta": "விடையில் α + β என்ற கூடுதலும் αβ என்ற பெருக்கற்பலனும் மட்டுமே இருக்க வேண்டும்."
+      },
+      "plan": {
+        "en": "Combine or expand the expression, then group it into sums and products of α and β.",
+        "ta": "கோவையில் உள்ள பின்னங்களை இணைக்கவும் அல்லது அடைப்புக்குறிகளை விரிக்கவும். பின்னர் α, β-இன் கூடுதல்கள் மற்றும் பெருக்கல்களாகத் தொகுக்கவும்."
+      },
+      "verify": {
+        "en": "Multiplying by the nonzero αβ gives α² + β² + 3α + 3β. Expanding the proposed numerator gives the same terms.",
+        "ta": "பூச்சியமல்லாத αβ-ஆல் பெருக்கினால் α² + β² + 3α + 3β கிடைக்கிறது. விடையின் தொகுதியை விரித்தாலும் அதே உறுப்புகள் கிடைக்கும்."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-14-q2-i": {
+      "understand": {
+        "en": "For the roots of 2x² − 7x + 5 = 0, use the coefficients to obtain their sum and product.",
+        "ta": "2x² − 7x + 5 = 0 என்ற சமன்பாட்டின் கெழுக்களிலிருந்து மூலங்களின் கூடுதலையும் பெருக்கற்பலனையும் பெறுக."
+      },
+      "plan": {
+        "en": "Rewrite the requested expression in terms of α + β and αβ and substitute 7/2 and 5/2.",
+        "ta": "தேவையான கோவையை α + β, αβ வாயிலாக எழுதி 7/2, 5/2 ஆகிய மதிப்புகளைப் பிரதியிடுக."
+      },
+      "verify": {
+        "en": "Multiplying 7/5 by the nonzero product 5/2 restores the root sum 7/2.",
+        "ta": "பூச்சியமல்லாத பெருக்கற்பலன் 5/2-ஆல் 7/5-ஐப் பெருக்கினால் மூலங்களின் கூடுதல் 7/2 கிடைக்கும்."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-14-q2-ii": {
+      "understand": {
+        "en": "For the roots of 2x² − 7x + 5 = 0, use the coefficients to obtain their sum and product.",
+        "ta": "2x² − 7x + 5 = 0 என்ற சமன்பாட்டின் கெழுக்களிலிருந்து மூலங்களின் கூடுதலையும் பெருக்கற்பலனையும் பெறுக."
+      },
+      "plan": {
+        "en": "Rewrite the requested expression in terms of α + β and αβ and substitute 7/2 and 5/2.",
+        "ta": "தேவையான கோவையை α + β, αβ வாயிலாக எழுதி 7/2, 5/2 ஆகிய மதிப்புகளைப் பிரதியிடுக."
+      },
+      "verify": {
+        "en": "The numerator is (7/2)² − 2 × (5/2) = 29/4. Multiplying the result 29/10 by 5/2 returns 29/4.",
+        "ta": "தொகுதி (7/2)² − 2 × (5/2) = 29/4. விடை 29/10-ஐ 5/2-ஆல் பெருக்கினால் 29/4 கிடைக்கிறது."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-14-q2-iii": {
+      "understand": {
+        "en": "For the roots of 2x² − 7x + 5 = 0, use the coefficients to obtain their sum and product.",
+        "ta": "2x² − 7x + 5 = 0 என்ற சமன்பாட்டின் கெழுக்களிலிருந்து மூலங்களின் கூடுதலையும் பெருக்கற்பலனையும் பெறுக."
+      },
+      "plan": {
+        "en": "Rewrite the requested expression in terms of α + β and αβ and substitute 7/2 and 5/2.",
+        "ta": "தேவையான கோவையை α + β, αβ வாயிலாக எழுதி 7/2, 5/2 ஆகிய மதிப்புகளைப் பிரதியிடுக."
+      },
+      "verify": {
+        "en": "The shifted pair has sum 15/2 and nonzero product 27/2. The ratio sum is (15/2)² ÷ (27/2) − 2 = 13/6.",
+        "ta": "மாற்றிய மூலங்களின் கூடுதல் 15/2, பூச்சியமல்லாத பெருக்கற்பலன் 27/2. விகிதங்களின் கூடுதல் (15/2)² ÷ (27/2) − 2 = 13/6."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1,
+            2
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            3
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-14-q3-i": {
+      "understand": {
+        "en": "The original equation gives α + β = −6 and αβ = −4.",
+        "ta": "மூலச் சமன்பாட்டிலிருந்து α + β = −6, αβ = −4 கிடைக்கின்றன."
+      },
+      "plan": {
+        "en": "Find the sum and product of the transformed pair. Insert them into the monic quadratic x² − (sum)x + product = 0.",
+        "ta": "மாற்றப்பட்ட மூலங்களின் கூடுதலையும் பெருக்கற்பலனையும் காண்க. அவற்றை x² − (கூடுதல்)x + பெருக்கற்பலன் = 0 என்பதில் பிரதியிடுக."
+      },
+      "verify": {
+        "en": "Expanding (x − α²)(x − β²) gives coefficient −44 for x and constant 16.",
+        "ta": "(x − α²)(x − β²)-ஐ விரித்தால் x-இன் கெழு −44, மாறிலி 16 கிடைக்கும்."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-14-q3-ii": {
+      "understand": {
+        "en": "The original equation gives α + β = −6 and αβ = −4.",
+        "ta": "மூலச் சமன்பாட்டிலிருந்து α + β = −6, αβ = −4 கிடைக்கின்றன."
+      },
+      "plan": {
+        "en": "Find the sum and product of the transformed pair. Insert them into the monic quadratic x² − (sum)x + product = 0.",
+        "ta": "மாற்றப்பட்ட மூலங்களின் கூடுதலையும் பெருக்கற்பலனையும் காண்க. அவற்றை x² − (கூடுதல்)x + பெருக்கற்பலன் = 0 என்பதில் பிரதியிடுக."
+      },
+      "verify": {
+        "en": "The nonzero product αβ allows both reciprocals. Their doubled values have sum 3 and product −1, agreeing with x² − 3x − 1.",
+        "ta": "αβ பூச்சியமல்ல என்பதால் இரு தலைகீழிகளும் வரையறுக்கப்படுகின்றன. அவற்றின் இருமடங்கு மதிப்புகளின் கூடுதல் 3, பெருக்கற்பலன் −1. இவை x² − 3x − 1 உடன் பொருந்துகின்றன."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-14-q3-iii": {
+      "understand": {
+        "en": "The original equation gives α + β = −6 and αβ = −4.",
+        "ta": "மூலச் சமன்பாட்டிலிருந்து α + β = −6, αβ = −4 கிடைக்கின்றன."
+      },
+      "plan": {
+        "en": "Find the sum and product of the transformed pair. Insert them into the monic quadratic x² − (sum)x + product = 0.",
+        "ta": "மாற்றப்பட்ட மூலங்களின் கூடுதலையும் பெருக்கற்பலனையும் காண்க. அவற்றை x² − (கூடுதல்)x + பெருக்கற்பலன் = 0 என்பதில் பிரதியிடுக."
+      },
+      "verify": {
+        "en": "The new roots are −4α and −4β. Their sum is −4(−6) = 24 and product is 16(−4) = −64.",
+        "ta": "புதிய மூலங்கள் −4α, −4β. கூடுதல் −4(−6) = 24, பெருக்கற்பலன் 16(−4) = −64."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-14-q4": {
+      "understand": {
+        "en": "The root difference β − α is signed. Either coefficient value must allow α to be the larger root.",
+        "ta": "β − α குறியுடன் கொடுக்கப்பட்டுள்ளது. இரு கெழு மதிப்புகளுக்கும் α பெரிய மூலமாக இருக்க முடிகிறதா எனச் சரிபார்க்க வேண்டும்."
+      },
+      "plan": {
+        "en": "Use the square of the root difference and the sum and product from the coefficients. Solve for a and confirm the root order is possible.",
+        "ta": "மூலங்களின் வித்தியாசத்தின் வர்க்கத்தையும் கெழுக்களால் கிடைக்கும் கூடுதல், பெருக்கற்பலனையும் பயன்படுத்துக. a-ஐக் கண்டு மூலங்களின் வரிசையைச் சரிபார்க்கவும்."
+      },
+      "verify": {
+        "en": "For a = −15 the roots can be assigned (α, β) = (2, 1/7). For a = 15 use (−1/7, −2). Both differences are −13/7.",
+        "ta": "a = −15 எனில் (α, β) = (2, 1/7) எனவும், a = 15 எனில் (−1/7, −2) எனவும் கொள்ளலாம். இரு வித்தியாசங்களும் −13/7."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1,
+            2
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            3
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-14-q5": {
+      "understand": {
+        "en": "The roots can be written as α and 2α, with either a positive or a negative α.",
+        "ta": "மூலங்களை α, 2α என எழுதலாம். α மிகையாகவோ குறையாகவோ இருக்கலாம்."
+      },
+      "plan": {
+        "en": "Find α² from the product, then use the sum for the two signs of α.",
+        "ta": "மூலங்களின் பெருக்கலிலிருந்து α²-ஐக் காண்க. α-இன் இரு குறிகளையும் மூலங்களின் கூடுதலில் பயன்படுத்துக."
+      },
+      "verify": {
+        "en": "The pairs (4, 8) and (−4, −8) both have product 32. Their sums 12 and −12 give a = 24 and a = −24.",
+        "ta": "(4, 8), (−4, −8) ஆகிய இரு இணைகளின் பெருக்கற்பலன் 32. அவற்றின் கூடுதல்கள் 12, −12 என்பதால் a = 24, a = −24 கிடைக்கும்."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1,
+            2
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            3
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-14-q6": {
+      "understand": {
+        "en": "One real root is α and the other is its square α².",
+        "ta": "ஒரு மெய் மூலம் α, மற்றொரு மூலம் அதன் வர்க்கமான α²."
+      },
+      "plan": {
+        "en": "Use the product to solve α³ = 27, then use the sum to calculate k.",
+        "ta": "மூலங்களின் பெருக்கலிலிருந்து α³ = 27-ஐத் தீர்க்கவும். மூலங்களின் கூடுதலால் k-ஐக் காண்க."
+      },
+      "verify": {
+        "en": "The factorization 3(x − 3)(x − 9) restores 3x² − 36x + 81 and confirms that 9 is the square of 3.",
+        "ta": "3(x − 3)(x − 9)-ஐ விரித்தால் 3x² − 36x + 81 கிடைக்கும். மேலும் 9 என்பது 3-இன் வர்க்கம்."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1,
+            2
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            3
+          ],
+          "marks": 1
+        }
+      ]
+    }
+  });
+  Object.assign(window.TriggleG10SocratesChapter3, {
+    "c10-3-ex3-15-q1-i": {
+      "understand": {
+        "en": "Put marked price x on the horizontal axis and the 50% discount y on the vertical axis. Both are in rupees.",
+        "ta": "குறித்த விலை x-ஐக் கிடைமட்ட அச்சிலும் 50% தள்ளுபடி y-ஐச் செங்குத்து அச்சிலும் குறிக்கவும். இரண்டும் ரூபாயில் உள்ளன."
+      },
+      "plan": {
+        "en": "Draw the straight line y = x/2 through the origin and read the requested coordinate from it.",
+        "ta": "ஆதிப்புள்ளி வழியாக y = x/2 என்ற நேர்க்கோட்டை வரைக. அதிலிருந்து கேட்ட ஆயத்தொலைவைக் காண்க."
+      },
+      "verify": {
+        "en": "From y = 3250, trace horizontally to the line and down to x = 6500. Half of ₹6500 is ₹3250.",
+        "ta": "y = 3250-லிருந்து கிடைமட்டமாகக் கோட்டை அடைந்து கீழே x = 6500-ஐப் படிக்கவும். ₹6500-இன் பாதி ₹3250."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-15-q1-ii": {
+      "understand": {
+        "en": "Put marked price x on the horizontal axis and the 50% discount y on the vertical axis. Both are in rupees.",
+        "ta": "குறித்த விலை x-ஐக் கிடைமட்ட அச்சிலும் 50% தள்ளுபடி y-ஐச் செங்குத்து அச்சிலும் குறிக்கவும். இரண்டும் ரூபாயில் உள்ளன."
+      },
+      "plan": {
+        "en": "Draw the straight line y = x/2 through the origin and read the requested coordinate from it.",
+        "ta": "ஆதிப்புள்ளி வழியாக y = x/2 என்ற நேர்க்கோட்டை வரைக. அதிலிருந்து கேட்ட ஆயத்தொலைவைக் காண்க."
+      },
+      "verify": {
+        "en": "From x = 2500, trace vertically to the line and across to y = 1250. The marked price is twice the discount.",
+        "ta": "x = 2500-லிருந்து செங்குத்தாகக் கோட்டை அடைந்து கிடைமட்டமாக y = 1250-ஐப் படிக்கவும். குறித்த விலை தள்ளுபடியின் இருமடங்கு."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-15-q2-i": {
+      "understand": {
+        "en": "The positive coordinates satisfy xy = 24, so the curve is in the first quadrant and falls as x increases.",
+        "ta": "மிகை ஆயத்தொலைவுகள் xy = 24-ஐ நிறைவு செய்கின்றன. வளைவு முதல் காற்பகுதியில் இருக்கும். x அதிகரிக்கும்போது y குறையும்."
+      },
+      "plan": {
+        "en": "Plot positive coordinate pairs with product 24. Use the curve to read off the requested coordinate.",
+        "ta": "பெருக்கற்பலன் 24 தரும் மிகை ஆயத்தொலைவு இணைகளைக் குறிக்கவும். வளைவிலிருந்து கேட்ட ஆயத்தொலைவைப் படிக்கவும்."
+      },
+      "verify": {
+        "en": "The curve point (3, 8) gives y = 8, and 3 × 8 = 24.",
+        "ta": "வளைவிலுள்ள (3, 8) புள்ளி y = 8 எனத் தருகிறது. 3 × 8 = 24."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-15-q2-ii": {
+      "understand": {
+        "en": "The positive coordinates satisfy xy = 24, so the curve is in the first quadrant and falls as x increases.",
+        "ta": "மிகை ஆயத்தொலைவுகள் xy = 24-ஐ நிறைவு செய்கின்றன. வளைவு முதல் காற்பகுதியில் இருக்கும். x அதிகரிக்கும்போது y குறையும்."
+      },
+      "plan": {
+        "en": "Plot positive coordinate pairs with product 24. Use the curve to read off the requested coordinate.",
+        "ta": "பெருக்கற்பலன் 24 தரும் மிகை ஆயத்தொலைவு இணைகளைக் குறிக்கவும். வளைவிலிருந்து கேட்ட ஆயத்தொலைவைப் படிக்கவும்."
+      },
+      "verify": {
+        "en": "Tracing across from y = 6 gives the point (4, 6). Its product is 24.",
+        "ta": "y = 6-லிருந்து கிடைமட்டமாகச் சென்றால் (4, 6) புள்ளி கிடைக்கிறது. அதன் ஆயத்தொலைவுகளின் பெருக்கற்பலன் 24."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-15-q3-i": {
+      "understand": {
+        "en": "In y = x/2, the constant of direct variation is y/x = 1/2 for nonzero x.",
+        "ta": "y = x/2 என்பதில் பூச்சியமல்லாத x-க்கு நேர் மாறுபாட்டு மாறிலி y/x = 1/2."
+      },
+      "plan": {
+        "en": "Draw the straight line through the origin. Check its slope with two points before reading the unknown coordinate.",
+        "ta": "ஆதிப்புள்ளி வழியாக நேர்க்கோட்டை வரைக. தேடும் ஆயத்தொலைவைப் படிக்கும் முன் இரண்டு புள்ளிகளைக் கொண்டு சாய்வைச் சரிபார்க்கவும்."
+      },
+      "verify": {
+        "en": "The slope from (0, 0) to (4, 2) is 1/2. At x = 9 the same slope gives y = 4.5.",
+        "ta": "(0, 0) முதல் (4, 2) வரையிலான சாய்வு 1/2. அதே சாய்வில் x = 9 எனில் y = 4.5."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-15-q3-ii": {
+      "understand": {
+        "en": "In y = x/2, the constant of direct variation is y/x = 1/2 for nonzero x.",
+        "ta": "y = x/2 என்பதில் பூச்சியமல்லாத x-க்கு நேர் மாறுபாட்டு மாறிலி y/x = 1/2."
+      },
+      "plan": {
+        "en": "Draw the straight line through the origin. Check its slope with two points before reading the unknown coordinate.",
+        "ta": "ஆதிப்புள்ளி வழியாக நேர்க்கோட்டை வரைக. தேடும் ஆயத்தொலைவைப் படிக்கும் முன் இரண்டு புள்ளிகளைக் கொண்டு சாய்வைச் சரிபார்க்கவும்."
+      },
+      "verify": {
+        "en": "The pair (15, 7.5) lies on the line because 7.5 ÷ 15 = 1/2.",
+        "ta": "7.5 ÷ 15 = 1/2 என்பதால் (15, 7.5) என்ற புள்ளி நேர்க்கோட்டில் உள்ளது."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-15-q4-i": {
+      "understand": {
+        "en": "The horizontal coordinate is the number of pipes, and the vertical coordinate is filling time in minutes. The table has a constant product.",
+        "ta": "கிடைமட்ட ஆயத்தொலைவு குழாய்களின் எண்ணிக்கை. செங்குத்து ஆயத்தொலைவு நிமிடங்களில் நிரப்பும் நேரம். அட்டவணையில் பெருக்கற்பலன் மாறாமல் உள்ளது."
+      },
+      "plan": {
+        "en": "Plot the table pairs on the inverse-variation curve xy = 90 and read the requested coordinate.",
+        "ta": "அட்டவணையில் உள்ள இணைகளை xy = 90 என்ற எதிர் மாறுபாட்டு வளைவில் குறித்து, கேட்ட ஆயத்தொலைவைக் காண்க."
+      },
+      "verify": {
+        "en": "The curve gives (5, 18). Five pipes working for 18 minutes keep the product at 90.",
+        "ta": "வளைவு (5, 18)-ஐத் தருகிறது. 5 குழாய்கள் 18 நிமிடங்கள் இயங்கும்போது பெருக்கற்பலன் 90."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-15-q4-ii": {
+      "understand": {
+        "en": "The horizontal coordinate is the number of pipes, and the vertical coordinate is filling time in minutes. The table has a constant product.",
+        "ta": "கிடைமட்ட ஆயத்தொலைவு குழாய்களின் எண்ணிக்கை. செங்குத்து ஆயத்தொலைவு நிமிடங்களில் நிரப்பும் நேரம். அட்டவணையில் பெருக்கற்பலன் மாறாமல் உள்ளது."
+      },
+      "plan": {
+        "en": "Plot the table pairs on the inverse-variation curve xy = 90 and read the requested coordinate.",
+        "ta": "அட்டவணையில் உள்ள இணைகளை xy = 90 என்ற எதிர் மாறுபாட்டு வளைவில் குறித்து, கேட்ட ஆயத்தொலைவைக் காண்க."
+      },
+      "verify": {
+        "en": "At y = 9 the curve gives 10 pipes. The product 10 × 9 agrees with all table rows.",
+        "ta": "y = 9 எனில் வளைவு 10 குழாய்களைக் காட்டுகிறது. 10 × 9 என்ற பெருக்கற்பலன் அட்டவணையின் எல்லா இணைகளுடனும் பொருந்துகிறது."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-15-q5-i": {
+      "understand": {
+        "en": "The total prize is shared equally, so number of participants × rupees per participant is fixed.",
+        "ta": "பரிசுத் தொகை சமமாகப் பகிரப்படுவதால் பங்கேற்பாளர் எண்ணிக்கை × ஒருவருக்கான தொகை மாறாமல் இருக்கும்."
+      },
+      "plan": {
+        "en": "Use the table to find or confirm the constant product. This determines the curve for all positive participant counts.",
+        "ta": "அட்டவணையிலிருந்து மாறாத பெருக்கற்பலனைக் காண்க அல்லது சரிபார்க்கவும். மிகை பங்கேற்பாளர் எண்ணிக்கைகளுக்கு இதுவே வளைவைத் தீர்மானிக்கிறது."
+      },
+      "verify": {
+        "en": "The products 2 × 180, 6 × 60 and 10 × 36 are all 360, and the other two table pairs give the same total.",
+        "ta": "2 × 180, 6 × 60, 10 × 36 ஆகிய அனைத்தின் பெருக்கற்பலனும் 360. அட்டவணையின் மற்ற இரு இணைகளும் இதே தொகையைத் தருகின்றன."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-15-q5-ii": {
+      "understand": {
+        "en": "The total prize is shared equally, so number of participants × rupees per participant is fixed.",
+        "ta": "பரிசுத் தொகை சமமாகப் பகிரப்படுவதால் பங்கேற்பாளர் எண்ணிக்கை × ஒருவருக்கான தொகை மாறாமல் இருக்கும்."
+      },
+      "plan": {
+        "en": "Use the table to find or confirm the constant product. This determines the curve for all positive participant counts.",
+        "ta": "அட்டவணையிலிருந்து மாறாத பெருக்கற்பலனைக் காண்க அல்லது சரிபார்க்கவும். மிகை பங்கேற்பாளர் எண்ணிக்கைகளுக்கு இதுவே வளைவைத் தீர்மானிக்கிறது."
+      },
+      "verify": {
+        "en": "Extend the curve past the final table entry to x = 12. The point (12, 30) distributes the full ₹360.",
+        "ta": "அட்டவணையின் கடைசி இணைக்கு அப்பால் வளைவை x = 12 வரை நீட்டிக்கவும். (12, 30) என்ற புள்ளியில் மொத்தம் ₹360 பகிரப்படுகிறது."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-15-q6-i": {
+      "understand": {
+        "en": "Take x as parking time in hours and y as the charge in rupees. The table gives a constant ratio y/x of 15.",
+        "ta": "நிறுத்த நேரம் x மணிகள், கட்டணம் y ரூபாய் என்க. அட்டவணையில் y/x என்ற விகிதம் எப்போதும் 15."
+      },
+      "plan": {
+        "en": "Plot the given points on the direct-variation line y = 15x, then use it to read the missing coordinate.",
+        "ta": "கொடுத்த புள்ளிகளை y = 15x என்ற நேர் மாறுபாட்டு நேர்க்கோட்டில் குறிக்கவும். அதிலிருந்து தேடும் ஆயத்தொலைவைப் படிக்கவும்."
+      },
+      "verify": {
+        "en": "The line passes through (6, 90), and ₹90 ÷ 6 gives the same ₹15 per hour as the table.",
+        "ta": "நேர்க்கோடு (6, 90) வழியாகச் செல்கிறது. ₹90 ÷ 6 என்பது அட்டவணையில் உள்ள அதே ₹15 மணிக் கட்டணமாகும்."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    "c10-3-ex3-15-q6-ii": {
+      "understand": {
+        "en": "Take x as parking time in hours and y as the charge in rupees. The table gives a constant ratio y/x of 15.",
+        "ta": "நிறுத்த நேரம் x மணிகள், கட்டணம் y ரூபாய் என்க. அட்டவணையில் y/x என்ற விகிதம் எப்போதும் 15."
+      },
+      "plan": {
+        "en": "Plot the given points on the direct-variation line y = 15x, then use it to read the missing coordinate.",
+        "ta": "கொடுத்த புள்ளிகளை y = 15x என்ற நேர் மாறுபாட்டு நேர்க்கோட்டில் குறிக்கவும். அதிலிருந்து தேடும் ஆயத்தொலைவைப் படிக்கவும்."
+      },
+      "verify": {
+        "en": "At y = ₹150, the line gives x = 10 hours. The hourly rate reproduces the charge since 15 × 10 = 150.",
+        "ta": "y = ₹150 எனில் நேர்க்கோடு x = 10 மணி எனத் தருகிறது. மணிக் கட்டணத்தைப் பயன்படுத்தினால் 15 × 10 = 150."
+      },
+      "stages": [
+        {
+          "indexes": [
+            0
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            1
+          ],
+          "marks": 1
+        },
+        {
+          "indexes": [
+            2
+          ],
+          "marks": 1
+        }
+      ]
+    }
   });
 })();

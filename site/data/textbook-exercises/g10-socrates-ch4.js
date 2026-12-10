@@ -778,6 +778,206 @@
       },
       historicalMarks: 8
     },
+    'c10-4-example-4-20': {
+      understand: bilingual(
+        "Which length is the distance already crawled, and which length is still between the insect and the foot?",
+        "பூச்சி ஏற்கெனவே நகர்ந்த தூரம் எது? பூச்சிக்கும் கம்பத்தின் அடிக்கும் இடையே எஞ்சிய தூரம் எது?"
+      ),
+      plan: bilingual(
+        "Let x be the distance crawled and also the hypotenuse from the insect to the top. The remaining ground distance is 8 − x. Apply Pythagoras and then find that remaining distance.",
+        "x என்பது பூச்சி நகர்ந்த தூரம்; அதுவே பூச்சியிலிருந்து உச்சி வரையிலான கர்ணம். எஞ்சிய தரைத்தூரம் 8 − x. பிதாகரஸ் தேற்றத்தைப் பயன்படுத்தி அந்த எஞ்சிய தூரத்தைக் காண்க."
+      ),
+      verify: bilingual(
+        "The sides 1.75, 6 and 6.25 are one quarter of 7, 24 and 25. Since 7² + 24² = 25², the remaining length satisfies the right triangle relation.",
+        "1.75, 6, 6.25 ஆகிய பக்கங்கள் 7, 24, 25 ஆகியவற்றின் நான்கில் ஒரு பங்கு. 7² + 24² = 25² என்பதால் எஞ்சிய நீளம் செங்கோண முக்கோண உறவை நிறைவு செய்கிறது."
+      ),
+      stages: [
+        stage([0,1], 1, "Identify the distance moved and the remaining distance", "நகர்ந்த தூரத்தையும் எஞ்சிய தூரத்தையும் கண்டறிதல்"),
+        stage([2,3], 1, "Apply Pythagoras and find the distance to the foot", "பிதாகரஸ் தேற்றத்தைப் பயன்படுத்தி அடிக்கான தூரத்தைக் காணுதல்")
+      ],
+      working: {
+        1: {mathTa: display(String.raw`AB=6\text{ மீ.},\quad AC=x\text{ மீ.},\quad BC=(8-x)\text{ மீ.},\quad \angle B=90^\circ`, "AB = 6 மீ., AC = x மீ., BC = (8 − x) மீ., ∠B = 90°.")},
+        2: {mathTa: display(String.raw`\begin{aligned}x^2&=6^2+(8-x)^2\\x^2&=36+64-16x+x^2\\16x&=100\implies x=6.25\text{ மீ.}\end{aligned}`, "x² = 6² + (8 − x)², எனவே x = 6.25 மீ.")},
+        3: {mathTa: display(String.raw`BC=8-6.25=1.75\text{ மீ.}`, "BC = 8 − 6.25 = 1.75 மீ.")}
+      },
+      answerMath: {
+        en: display(String.raw`BC=1.75\text{ m}`, "BC=1.75 m"),
+        ta: display(String.raw`BC=1.75\text{ மீ.}`, "BC=1.75 மீ.")
+      }
+    },
+    'c10-4-example-4-21': {
+      understand: bilingual(
+        "Which three triangles share a right angle at C, and how do the midpoints halve the two legs?",
+        "C-இல் செங்கோணம் கொண்ட மூன்று முக்கோணங்கள் எவை? நடுப்புள்ளிகள் இரு செங்கோணப் பக்கங்களையும் எவ்வாறு இரண்டாகப் பிரிக்கின்றன?"
+      ),
+      plan: bilingual(
+        "Write the three Pythagorean equations. Add the equations for AQ² and BP², and replace the squared half-lengths before comparing with AB².",
+        "மூன்று பிதாகரஸ் சமன்பாடுகளை எழுதுக. AQ², BP² ஆகியவற்றின் சமன்பாடுகளைக் கூட்டி, பாதி நீளங்களின் வர்க்கங்களை மாற்றி எழுதி AB² உடன் ஒப்பிடுக."
+      ),
+      verify: bilingual(
+        "Assign coordinates C = (0, 0), A = (a, 0), B = (0, b). The two squared distances are a² + b²/4 and b² + a²/4, which sum to 5(a² + b²)/4.",
+        "C = (0, 0), A = (a, 0), B = (0, b) என ஆயத்தொலைவுகள் கொள்க. இரு தூரங்களின் வர்க்கங்கள் a² + b²/4, b² + a²/4 ஆகும். அவற்றின் கூடுதல் 5(a² + b²)/4."
+      ),
+      stages: [
+        stage([0,1], 1, "Write the three Pythagorean equations", "மூன்று பிதாகரஸ் சமன்பாடுகளை எழுதுதல்"),
+        stage([2,3], 1, "Use the midpoint lengths to complete the proof", "நடுப்புள்ளி நீளங்களைப் பயன்படுத்தி நிறுவுதலை முடித்தல்")
+      ],
+      working: {
+        1: {mathTa: display(String.raw`\begin{aligned}AQ^2&=AC^2+QC^2\quad(1)\\BP^2&=BC^2+CP^2\quad(2)\\AB^2&=AC^2+BC^2\quad(3)\end{aligned}`, "AQ² = AC² + QC² (1), BP² = BC² + CP² (2), AB² = AC² + BC² (3).")}
+      }
+    },
+    'c10-4-example-4-22': {
+      understand: bilingual(
+        "Which length is measured along the wall, which along the ground, and which along the ladder?",
+        "எந்த நீளம் சுவரிலும், எது தரையிலும், எது ஏணியிலும் அளவிடப்படுகிறது?"
+      ),
+      plan: bilingual(
+        "Model the wall and ground as perpendicular sides of lengths 7 and 4 feet. Find the hypotenuse and express it to one decimal place.",
+        "சுவரையும் தரையையும் 7, 4 அடி நீளமுள்ள செங்குத்துப் பக்கங்களாகக் கொள்க. கர்ணத்தின் நீளத்தைக் கண்டு, ஒரு தசம இடம் வரை எழுதுக."
+      ),
+      verify: bilingual(
+        "The squares 8.05² = 64.8025 and 8.1² = 65.61 place √65 above the rounding midpoint and below 8.1. Both rounding to the nearest tenth and taking the next tenth give 8.1 ft.",
+        "8.05² = 64.8025, 8.1² = 65.61 என்பதால் √65 என்பது நடு மதிப்பு 8.05-க்கும் 8.1-க்கும் இடையே உள்ளது. அருகிலுள்ள பத்திலொரு இடத்திற்கோ, அடுத்த பத்திலொரு இடத்திற்கோ மாற்றினால் 8.1 அடி கிடைக்கும்."
+      ),
+      stages: [
+        stage([0,1], 1, "Find the hypotenuse", "கர்ணத்தின் நீளத்தைக் காணுதல்"),
+        stage([2], 1, "Round to one decimal place", "ஒரு தசம இடத்திற்கு முழுமையாக்குதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`x^2=7^2+4^2=65\implies x=\sqrt{65}\approx8.1\text{ அடி}`, "x = √65 ≈ 8.1 அடி.")},
+        2: {mathTa: display(String.raw`8^2<65<8.1^2,\quad \sqrt{65}\approx8.062\approx8.1\text{ அடி}`, "8² < 65 < 8.1². எனவே √65 ≈ 8.062 ≈ 8.1 அடி.")}
+      },
+      answerMath: {
+        en: display(String.raw`x=\sqrt{65}\approx8.1\text{ ft}`, "x=\\sqrt{65}\\approx8.1 ft"),
+        ta: display(String.raw`x=\sqrt{65}\approx8.1\text{ அடி}`, "x=\\sqrt{65}\\approx8.1 அடி")
+      }
+    },
+    'c10-4-example-4-23': {
+      understand: bilingual(
+        "How do westward and northward travel from the same point form the two legs of one right triangle?",
+        "ஒரே புள்ளியிலிருந்து மேற்கிலும் வடக்கிலும் பயணிப்பதால் செங்கோண முக்கோணத்தின் இரு பக்கங்கள் எவ்வாறு அமைகின்றன?"
+      ),
+      plan: bilingual(
+        "Multiply each speed by 3/2 hours. Use the resulting perpendicular distances as the legs in Pythagoras, then extract the largest convenient square factor.",
+        "ஒவ்வொரு வேகத்தையும் 3/2 மணி நேரத்தால் பெருக்குக. கிடைக்கும் செங்குத்துத் தூரங்களைப் பிதாகரஸ் தேற்றத்தில் பயன்படுத்தி, பொருத்தமான வர்க்கக் காரணியைப் பிரித்தெடுக்கவும்."
+      ),
+      verify: bilingual(
+        "The north and west distances are respectively 5 and 6 multiples of 300 km. The scaled hypotenuse is therefore 300√(5² + 6²) km.",
+        "வடக்கு, மேற்குத் தூரங்கள் 300 கி.மீ.-இன் முறையே 5, 6 மடங்குகள். எனவே அளவு மாற்றிய கர்ணம் 300√(5² + 6²) கி.மீ."
+      ),
+      stages: [
+        stage([0,1], 1, "Calculate the two flight distances", "இரு பறப்புத் தூரங்களையும் கணக்கிடுதல்"),
+        stage([2], 1, "Find and simplify the distance between the planes", "விமானங்களுக்கு இடைப்பட்ட தூரத்தைக் கண்டு சுருக்குதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`OA=1500\text{ கி.மீ.},\quad OB=1800\text{ கி.மீ.}`, "OA = 1500 கி.மீ., OB = 1800 கி.மீ.")},
+        1: {mathTa: display(String.raw`\begin{aligned}OA&=1000\times\frac32=1500\text{ கி.மீ.}\\OB&=1200\times\frac32=1800\text{ கி.மீ.}\end{aligned}`, "வடக்குத் தூரம் 1500 கி.மீ., மேற்குத் தூரம் 1800 கி.மீ.")},
+        2: {mathTa: display(String.raw`\begin{aligned}AB^2&=1500^2+1800^2\\&=100^2\times9\times61\\AB&=300\sqrt{61}\text{ கி.மீ.}\end{aligned}`, "AB² = 1500² + 1800² = 100² × 9 × 61. எனவே AB = 300√61 கி.மீ.")}
+      },
+      answerMath: {
+        en: display(String.raw`AB=300\sqrt{61}\text{ km}`, "AB=300\\sqrt{61} km"),
+        ta: display(String.raw`AB=300\sqrt{61}\text{ கி.மீ.}`, "AB=300\\sqrt{61} கி.மீ.")
+      }
+    },
+    'c10-4-example-4-24': {
+      understand: bilingual(
+        "Where is the right angle formed by the radius and the tangent?",
+        "ஆரமும் தொடுகோடும் அமைக்கும் செங்கோணம் எங்கு உள்ளது?"
+      ),
+      plan: bilingual(
+        "At the point of contact, the radius is perpendicular to the tangent. Use the distance 5 cm from the centre as the hypotenuse and radius 3 cm as one leg.",
+        "தொடுபுள்ளியில் ஆரம் தொடுகோட்டுக்குச் செங்குத்தாகும். மையத்திலிருந்து உள்ள 5 செ.மீ. தூரத்தைக் கர்ணமாகவும் 3 செ.மீ. ஆரத்தை ஒரு பக்கமாகவும் பயன்படுத்துக."
+      ),
+      verify: bilingual(
+        "A tangent of length 4 cm paired with the 3 cm radius gives hypotenuse √(9 + 16) = 5 cm, matching the stated distance.",
+        "4 செ.மீ. தொடுகோட்டு நீளமும் 3 செ.மீ. ஆரமும் சேர்ந்து √(9 + 16) = 5 செ.மீ. என்ற கர்ணத்தைத் தருகின்றன. இது கொடுக்கப்பட்ட தூரத்துக்குச் சமம்."
+      ),
+      stages: [
+        stage([0,1], 1, "Identify the right triangle", "செங்கோண முக்கோணத்தைக் கண்டறிதல்"),
+        stage([2], 1, "Calculate the tangent length", "தொடுகோட்டின் நீளத்தைக் கணக்கிடுதல்")
+      ],
+      working: {
+        2: {mathTa: display(String.raw`PT^2=OP^2-OT^2=5^2-3^2=16\implies PT=4\text{ செ.மீ.}`, "PT² = 5² − 3² = 16. எனவே PT = 4 செ.மீ.")}
+      },
+      answerMath: {
+        en: display(String.raw`PT=4\text{ cm}`, "PT=4 cm"),
+        ta: display(String.raw`PT=4\text{ செ.மீ.}`, "PT=4 செ.மீ.")
+      }
+    },
+    'c10-4-example-4-25': {
+      understand: bilingual(
+        "Why must the line through the centre and the tangent intersection pass through the chord midpoint at a right angle?",
+        "மையத்தையும் தொடுகோடுகளின் சந்திப்பையும் இணைக்கும் கோடு ஏன் நாணின் நடுப்புள்ளி வழியாகச் செங்குத்தாகச் செல்ல வேண்டும்?"
+      ),
+      plan: bilingual(
+        "Use equal tangents and equal radii to identify the perpendicular bisector OT. Find OR from the half-chord, then combine two Pythagorean equations to find TR and TP.",
+        "சம தொடுகோட்டு நீளங்களையும் சம ஆரங்களையும் கொண்டு OT என்ற செங்குத்து இருசமவெட்டியைக் கண்டறிக. அரை நாணிலிருந்து OR-ஐக் காண்க. பிறகு இரு பிதாகரஸ் சமன்பாடுகளை இணைத்து TR, TP ஆகியவற்றைக் காண்க."
+      ),
+      verify: bilingual(
+        "The right triangles OPT and ORP share the angle at O. Hence TP/PR = OP/OR = 5/3, giving TP = 20/3 cm directly.",
+        "செங்கோண முக்கோணங்கள் OPT, ORP ஆகியவற்றுக்கு O-இல் கோணம் பொது. எனவே TP/PR = OP/OR = 5/3. இதிலிருந்து TP = 20/3 செ.மீ. நேரடியாகக் கிடைக்கிறது."
+      ),
+      stages: [
+        stage([0,1], 1, "Bisect the chord and find OR", "நாணை இருசமமாகப் பிரித்து OR-ஐக் காணுதல்"),
+        stage([2,3], 1, "Use both right triangles to find TP", "இரு செங்கோண முக்கோணங்களைக் கொண்டு TP-ஐக் காணுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`PR=4\text{ செ.மீ.},\quad OR=3\text{ செ.மீ.},\quad (3+y)^2=y^2+4^2+5^2`, "PR = 4 செ.மீ., OR = 3 செ.மீ., (3 + y)² = y² + 4² + 5².")},
+        1: {mathTa: display(String.raw`\begin{aligned}PR&=\frac82=4\text{ செ.மீ.}\\ OR^2&=5^2-4^2=9\\ OR&=3\text{ செ.மீ.}\end{aligned}`, "PR = 4 செ.மீ.; OR² = 9 எனவே OR = 3 செ.மீ.")},
+        2: {mathTa: display(String.raw`\begin{aligned}OT^2&=TP^2+OP^2\\(3+y)^2&=(y^2+4^2)+5^2\\6y&=32\implies y=\frac{16}{3}\text{ செ.மீ.}\end{aligned}`, "(3 + y)² = y² + 4² + 5². எனவே 6y = 32, y = 16/3 செ.மீ.")},
+        3: {mathTa: display(String.raw`TP=\sqrt{\left(\frac{16}{3}\right)^2+4^2}=\frac{20}{3}\text{ செ.மீ.}`, "TP = √[(16/3)² + 4²] = 20/3 செ.மீ.")}
+      },
+      answerMath: {
+        en: display(String.raw`TP=\frac{20}{3}\text{ cm}`, "TP=\\frac{20}{3} cm"),
+        ta: display(String.raw`TP=\frac{20}{3}\text{ செ.மீ.}`, "TP=\\frac{20}{3} செ.மீ.")
+      }
+    },
+    'c10-4-example-4-26': {
+      understand: bilingual(
+        "Which angle is complementary to the 50° angle between the chord and tangent?",
+        "நாணுக்கும் தொடுகோட்டுக்கும் இடையிலுள்ள 50° கோணத்தின் நிரப்புக் கோணம் எது?"
+      ),
+      plan: bilingual(
+        "Use the right angle at P to obtain ∠OPQ. Equal radii make the triangle isosceles, so use its two equal base angles to find the central angle.",
+        "P-இல் உள்ள செங்கோணத்தைக் கொண்டு ∠OPQ-ஐக் காண்க. சம ஆரங்களால் முக்கோணம் இருசமபக்கமாகிறது. அதன் இரு சம அடிக்கோணங்களைக் கொண்டு மையக்கோணத்தைக் காண்க."
+      ),
+      verify: bilingual(
+        "The alternate segment theorem gives a 50° inscribed angle on chord PQ on the opposite side of the chord. The corresponding central angle is twice that, or 100°.",
+        "மாற்று வட்டத்துண்டுத் தேற்றப்படி, PQ நாணின் மறுபுறத்தில் அது தாங்கும் வட்டக்கோணம் 50°. அதற்கு ஒத்த மையக்கோணம் அதன் இரு மடங்கு, அதாவது 100°."
+      ),
+      stages: [
+        stage([0,1], 1, "Find the angle between the radius and chord", "ஆரத்துக்கும் நாணுக்கும் இடைப்பட்ட கோணத்தைக் காணுதல்"),
+        stage([2], 1, "Use the equal radii and angle sum", "சம ஆரங்களையும் கோணக் கூடுதலையும் பயன்படுத்துதல்")
+      ]
+    },
+    'c10-4-example-4-27': {
+      understand: bilingual(
+        "Which two tangent lengths are equal at each vertex A, B and C?",
+        "A, B, C ஆகிய ஒவ்வொரு முனையிலும் எந்த இரு தொடுகோட்டுத் துண்டுகளின் நீளங்கள் சமம்?"
+      ),
+      plan: bilingual(
+        "Use equal tangents from A to find AM, then subtract it from AC to find CM. Transfer lengths from B and C to BC and add them.",
+        "A-இலிருந்து வரையப்பட்ட சம தொடுகோடுகளைக் கொண்டு AM-ஐக் காண்க. அதை AC-லிருந்து கழித்து CM-ஐக் காண்க. B, C ஆகியவற்றிலிருந்து BC மீது அமையும் ஒத்த துண்டுகளின் நீளங்களைக் கூட்டுக."
+      ),
+      verify: bilingual(
+        "On each side, add the lengths extending from its two vertices. The three sides are 7, 9 and 10 cm, and their semiperimeter 13 cm equals the sum 3 + 4 + 6 of the three vertex contributions.",
+        "ஒவ்வொரு பக்கத்திலும் அதன் இரு முனைகளிலிருந்து அளந்த துண்டுகளைச் சேர்க்கவும். மூன்று பக்கங்கள் 7, 9, 10 செ.மீ. அவற்றின் அரைச்சுற்றளவு 13 செ.மீ. என்பது முனைகளுக்கு உரிய 3 + 4 + 6 என்ற கூடுதலுக்குச் சமம்."
+      ),
+      stages: [
+        stage([0,1], 1, "Match the equal tangents", "சம தொடுகோடுகளைப் பொருத்துதல்"),
+        stage([2], 1, "Find both pieces of BC and add", "BC-இன் இரு துண்டுகளையும் கண்டு கூட்டுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`\begin{aligned}AM&=AN=3\text{ செ.மீ.}\\BL&=BN=4\text{ செ.மீ.}\\CL&=CM=6\text{ செ.மீ.}\end{aligned}`, "AM = AN = 3 செ.மீ., BL = BN = 4 செ.மீ., CL = CM = 6 செ.மீ.")},
+        1: {mathTa: display(String.raw`AN=AM=3\text{ செ.மீ.},\quad BN=BL=4\text{ செ.மீ.}`, "AN = AM = 3 செ.மீ., BN = BL = 4 செ.மீ.")},
+        2: {mathTa: display(String.raw`\begin{aligned}CL&=CM=9-3=6\text{ செ.மீ.}\\BC&=4+6=10\text{ செ.மீ.}\end{aligned}`, "CL = CM = 6 செ.மீ., BC = 10 செ.மீ.")}
+      },
+      answerMath: {
+        en: display(String.raw`BC=10\text{ cm}`, "BC=10 cm"),
+        ta: display(String.raw`BC=10\text{ செ.மீ.}`, "BC=10 செ.மீ.")
+      },
+      historicalMarks: 2
+    },
     'c10-4-example-4-11': {
       historicalMarks: 8,
       understand: bilingual(

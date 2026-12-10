@@ -86,3 +86,17 @@ The 2025 English and Tamil prompts, printed geometry and worked instructions wer
 Exact whole-question ECHO totals are 2 for Example 4.13 (March 2026 Q22), 2 for Example 4.15 (March 2025 Q20), 2 for Example 4.16 (March 2023 Q20), and 8 for Example 4.19 (March 2025 Q43(a), March 2023 Q43(b)). Individual stage credits and all other example totals are practice guidance.
 
 All eight staged routes passed the curriculum loader, the bilingual and ordered-stage checks, exact ECHO checks, and 61 strict KaTeX renders.
+### Worked Examples 4.20–4.27
+
+Both 2025 editions were examined visually, including each continuation. The solved examples use the existing diagram labels. Only Example 4.27 carries an exact whole-question historical total of 2 marks, from July 2025 supplementary Q21. Individual stage credits and other totals are practice guidance.
+
+| Example | English / Tamil PDF pages | Independent check |
+| --- | --- | --- |
+| 4.20 | 191 / 197 | The candidate side lengths are a quarter of the 7–24–25 triple. The required distance is 7/4 m. |
+| 4.21 | 192 / 198 | The squared coordinate distances sum to 5(a² + b²)/4. Symbolic expansion verifies the identity. |
+| 4.22 | 192 / 198 | The exact length √65 sits above 8.05 and below 8.1. The nearest tenth and the next higher tenth are both 8.1 ft. |
+| 4.23 | 192–193 / 198–199 | The perpendicular displacements 1500 and 1800 km have squares summing to 300² × 61. |
+| 4.24 | 197 / 204 | Radius 3, tangent 4, and centre-to-point distance 5 form a Pythagorean triple. |
+| 4.25 | 198 / 204–205 | Similar right triangles give TP = 4 × 5/3 = 20/3 cm. The independent right triangle check gives TP² = (16/3)² + 4². |
+| 4.26 | 198 / 205 | The alternate segment theorem gives a corresponding inscribed angle of 50° and central angle 100°. |
+| 4.27 | 198 / 205 | The equal tangent pieces at the vertices have lengths 3, 4 and 6 cm. The side BC has pieces 4 and 6 cm. |

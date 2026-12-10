@@ -194,3 +194,60 @@ ECHO identifies Q1(i) as an exact whole-question match to July 2026 supplementar
 ## Exercise 3.19
 
 Both editions were visually compared on English PDF pp. 159–160 and Tamil PDF p. 163, printed pp. 153–154 and p. 157. All 19 student routes include the order table's five columns. Independently checked inner/outer dimensions, symbolic dimensions, all numerical matrix products, row-dot-product orthogonality and cancellation, transpose properties, and the two matrix polynomial identities. Q2 preserves the condition p = r for BA to be defined. Exact ECHO totals are 2 for Q10 and 5 each for Q12 and Q13.
+
+## Exercise 3.18
+
+Both editions were compared on English PDF pp. 154–155 (printed pp. 148–149) and Tamil PDF pp. 157–158 (printed pp. 151–152). Independent checks cover elementwise addition in reverse orders, negative-entry cancellation, associativity, reverse combinations recovering the original matrices, entrywise substitutions and the four independent real-root combinations in Q8. Q3 retains a complete five-mark ECHO total.
+
+## Exercise 3.10
+
+Compared six question routes against the revised 2025 English exercise (PDF 117, printed 111) and Tamil exercise (PDF 119, printed 113), as well as the English PDF 344 and Tamil PDF 358 answer keys. In Q1(iii), the radical covers the complete product a(a − 7) in both books. In Q1(iv), √2 is the coefficient of x². In Q2, the formula counts each matchup once. The bilingual overlay retains all 18 working rows.
+
+| Subpart | Verified roots or result |
+| --- | --- |
+| 1(i) | −1/4 and 2 |
+| 1(ii) | −2 and 9/2 |
+| 1(iii) | −2 and 9, both giving the original radical value 3√2 |
+| 1(iv) | −√2 and −5/√2 |
+| 1(v) | 1/4 with multiplicity two |
+| 2 | 6 teams |
+
+Independent exact arithmetic factored each quadratic, confirmed the complete root set and repeated-root multiplicity, substituted the Q1(iii) roots into the original radical equation, and solved the league equation over positive integers. Static checks preserved all 82 prior routes and compiled 48 bilingual KaTeX fields. ECHO supplied no exact whole-question matches, so all marks are suggested practice marks.
+
+## Exercise 3.11
+
+Checked all seven routes against the revised 2025 English exercise (PDF 120, printed 114) and Tamil exercise (PDF 122, printed 116), and both Answer Appendices (English PDF 344 and Tamil PDF 358). Both editions require completing the square for Q1 and the quadratic formula for Q2. The overlay retains all 21 working rows.
+
+| Subpart | Verified result |
+| --- | --- |
+| 1(i) | x = 2/3, multiplicity two |
+| 1(ii) | x = −1 and 3, with original restriction x ≠ 1 |
+| 2(i) | x = 2 and 1/2 |
+| 2(ii) | f = (3 + √3)/√2 and (3 − √3)/√2 |
+| 2(iii) | y = −1 and 23/3 |
+| 2(iv) | y = (a + b)/6 and (a − b)/6 |
+| 3 | t = 3.75 seconds, distance 11.25 feet |
+
+Q2(iv) explicitly shows that the principal square root of 144b² is 12|b|. The unordered pair can be written using ±b, and it coincides when b = 0. Q3 displays both formula branches before selecting the nonnegative time.
+
+Independent exact arithmetic checked the six quadratic root pairs, the rational equation’s original domain and both substitutions, the coincident parameter roots and the elapsed-time calculation. Static validation compiled 56 bilingual KaTeX fields and preserved 88 previous routes. The existing 3.10–3.12 release check passed 22 of 22 tasks. ECHO supplied no exact whole-question matches for 3.11, so its marks are suggested practice marks.
+## Exercise 3.12
+
+All nine English and Tamil questions were visually checked on English printed pp. 116–117 (PDF pp. 122–123) and Tamil printed pp. 118–119 (PDF pp. 124–125). The answers agree with the appendices on English printed p. 338 (PDF p. 344) and Tamil printed p. 352 (PDF p. 358). Q1 retains the exact March 2026 Q20 total of two marks.
+
+Independent substitution and domain checks cover both nonzero reciprocal solutions in Q1, positive widths, speeds, and ages in Q2–Q4, and the diameter-angle construction in Q5. Q6 uses the nonnegative square root of half the bee count and checks that 6 + 64 + 2 = 72; the eight ninths refer to the original total. Q7 states the straight segment and equally strong singers used in the textbook model. The inverse-square check gives 4/28² = 9/42². In Q8 the inner square must have positive side length, and Q9 gives sides 7, 24, and 25 cm.
+## Exercise 3.13
+
+All ten routes were checked on English printed p. 119 (PDF p. 125) and Tamil printed p. 121 (PDF p. 127), with the listed appendix answers checked on English PDF p. 344 and Tamil PDF p. 358. Q1(i) retains the exact July 2024 supplementary Q19 total of two marks.
+
+The independent discriminants for Q1 are 1, 5, −15, 0, and 0, in printed order. For Q2, both values in each pair preserve a nonzero quadratic coefficient and produce a perfect square. In Q3 the discriminant is (b + c − 2a)². For Q4 both books omit a ≠ b. The canonical solution and overlay account for the linear and zero-polynomial cases when a = b. For Q5, the discriminant is 4a(a³ + b³ + c³ − 3abc), which proves the stated alternatives without discarding the case a = 0.
+## Exercise 3.14
+
+All 13 routes were checked on English printed p. 122 (PDF p. 128) and Tamil printed p. 124 (PDF p. 130), and against the answers on English PDF pp. 344–345 and Tamil PDF p. 359. Stage scores are suggested practice marks.
+
+Checks cover common-denominator domains, symmetric-sum expansions, exact values and transformed polynomial roots. Direct substitution verifies the two signed root assignments in Q4, both signed root pairs with a ratio of two in Q5, and the roots 3 and 9 in Q6.
+## Exercise 3.15
+
+All 12 routes were checked on English printed p. 129 (PDF p. 135) and Tamil printed p. 131 (PDF p. 137), including the three printed tables. The appendix values were checked on English PDF p. 345 and Tamil PDF p. 359. All six existing graph assets are retained and load from local files. Each answer was checked against the source table, direct ratio, or inverse product for its graph. Q5(ii) requires extending the inverse-variation curve to the requested 12 participants beyond the final table entry.
+
+The existing ECHO links for Q1–Q5 label their two parts separately but record eight marks for the enclosing exam question. Each route retains its ECHO link and uses suggested stage marks.
