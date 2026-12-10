@@ -63,3 +63,7 @@ The English prompts and worked diagrams were checked on PDF pp. 279, 281–282, 
 ## Worked examples 7.15–7.23
 
 English PDF pp. 289–292, 294–295 and Tamil PDF pp. 297–300, 302–303 were compared, including the cylinder comparison in Fig. 7.27 and frustum dimensions in Fig. 7.35. Independent checks used layered volume, reverse unit conversion, factoring the radius-square and radius-cube differences, a cylinder scale comparison, direct cone/hemisphere substitutions, and the difference of similar cones. Example 7.22 uses the question's stated density and preserves the exact cube difference before rounding. The canonical 1080.98 g differs from the two printed solutions' 1080.90 g, which follows from their early rounding. Examples 7.15 and 7.23 retain verified totals of 2 and 5 marks.
+
+## Worked examples 7.24–7.31
+
+English PDF pp. 297–299 and 301–302 and Tamil PDF pp. 305–307 and 309–310 were compared, including continuation pages and Figs. 7.38–7.42. Independently checked area sums, the end-section method for a half-cylinder lid, tent volume by subtraction, exact open-funnel area, and separate solid volume conservation or serving totals. Example 7.27 preserves the canonical 1018.29 cm² obtained by rounding 7128/7 at two decimals, and records 1018.28 cm² as printed in both books. Example 7.30 needs only equal radii. Example 7.24, 7.26, 7.29 and 7.31 each use a complete five-mark ECHO total. This closes the 31-example and 62-exercise overlays for Chapter 7.

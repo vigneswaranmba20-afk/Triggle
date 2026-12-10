@@ -804,5 +804,57 @@ window.TriggleG10SocratesChapter7 = {
     verify: { en: "Extending the sides gives similar cones with heights 60 and 15 cm. Subtracting their volumes gives 15435π cubic centimetres, or 48510 at π = 22/7.", ta: "பக்கங்களை நீட்டித்தால் 60, 15 செ.மீ உயரங்களுடைய வடிவொத்த கூம்புகள் கிடைக்கும். கனஅளவுகளைக் கழித்தால் 15435π கன செ.மீ. π = 22/7 எனில் 48510." },
     historicalMarks: 5,
     stages: [{"indexes": [0], "marks": 1, "title": {"en": "Read the end radii and perpendicular height from the diagram.", "ta": "படத்திலிருந்து முனை ஆரங்களையும் செங்குத்து உயரத்தையும் வாசிக்கவும்."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-7-example-7-24': {
+    understand: { en: "The hemisphere contributes one radius to the toy's height. The joining disk is internal, and the cylinder's lower disk is exposed.", ta: "பொம்மை உயரத்திற்கு அரைக்கோளம் ஓர் ஆர அளவு தருகிறது. இணையும் வட்டம் உள்ளே உள்ளது. உருளையின் கீழ் வட்டம் வெளிப்பட்டது." },
+    plan: { en: "Subtract the hemisphere height from 25 cm. Add the cylinder wall, hemisphere curved surface and one base disk.", ta: "25 செ.மீ-லிருந்து அரைக்கோள உயரத்தைக் கழிக்கவும். உருளை வளைபரப்பு, அரைக்கோள வளைபரப்பு மற்றும் ஓர் அடி வட்டத்தைக் கூட்டுக." },
+    verify: { en: "The three area terms are 228π, 72π and 36π square centimetres. Their total is 336π, which gives 1056 using π = 22/7.", ta: "மூன்று பரப்புகள் 228π, 72π, 36π சதுர செ.மீ. மொத்தம் 336π. π = 22/7 எனில் 1056." },
+    historicalMarks: 5,
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Read the radius and split the total height.", "ta": "ஆரத்தைப் படித்து மொத்த உயரத்தைப் பிரிக்கவும்."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-7-example-7-25': {
+    understand: { en: "The half-cylinder runs along the 30 cm length. Its diameter is the 15 cm width of the cuboid, so its radius is 7.5 cm.", ta: "அரை உருளை 30 செ.மீ நீளத் திசையில் உள்ளது. அதன் விட்டம் கனச்செவ்வகத்தின் 15 செ.மீ அகலம். எனவே ஆரம் 7.5 செ.மீ." },
+    plan: { en: "Find the cuboid volume and half the volume of a cylinder with radius 7.5 cm and length 30 cm. Add them before rounding.", ta: "கனச்செவ்வகக் கனஅளவையும் 7.5 செ.மீ ஆரம், 30 செ.மீ நீளமுள்ள உருளைக் கனஅளவின் பாதியையும் காண்க. வட்டமிடுவதற்கு முன் கூட்டுக." },
+    verify: { en: "An alternative calculation takes the rectangular and semicircular areas in the end view, then multiplies their sum by the same 30 cm length.", ta: "மாற்றுக் கணக்கில் முனைப் பார்வையில் செவ்வக, அரைவட்டப் பரப்புகளைக் கண்டு அவற்றின் கூடுதலை அதே 30 செ.மீ நீளத்தால் பெருக்கலாம்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Identify the dimensions of the two parts from Fig. 7.39.", "ta": "படம் 7.39-லிருந்து இரு பகுதிகளின் அளவுகளையும் அடையாளம் காண்க."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-7-example-7-26': {
+    understand: { en: "The floor area and air volume are per person. The cylinder and cone share the full 150-person floor area as their base area.", ta: "தரைப்பரப்பும் காற்றுக் கனஅளவும் ஒருவருக்கானவை. உருளைக்கும் கூம்புக்கும் 150 பேரின் முழுத் தரைப்பரப்பே பொது அடிப்பரப்பு." },
+    plan: { en: "Multiply both requirements by 150. Subtract the cylindrical volume from the required total, then solve for the cone height.", ta: "இரு தேவைகளையும் 150-ஆல் பெருக்குக. தேவைப்படும் மொத்தத்திலிருந்து உருளைக் கனஅளவைக் கழித்துப் பின்னர் கூம்பு உயரத்தைக் காண்க." },
+    verify: { en: "The cylinder contributes 4800 cubic metres. A 6 m cone on the 600-square-metre base contributes 1200, bringing the total to 6000.", ta: "உருளை 4800 கன மீ தருகிறது. 600 சதுர மீ அடியிலுள்ள 6 மீ கூம்பு 1200 தருகிறது. மொத்தம் 6000 கன மீ ஆகிறது." },
+    historicalMarks: 5,
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Compute the full floor area and air volume required.", "ta": "தேவையான முழுத் தரைப்பரப்பையும் காற்றுக் கனஅளவையும் கணக்கிடுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-example-7-27': {
+    understand: { en: "Both ends of the funnel are open. The required outside area comprises the frustum wall and cylindrical wall.", ta: "புனலின் இரு முனைகளும் திறந்துள்ளன. கேட்ட வெளிப்பரப்பு இடைக்கண்ட வளைந்த பக்கமும் உருளை வளைந்த பக்கமும் சேர்ந்தது." },
+    plan: { en: "Find the frustum's perpendicular height and end radii, then its slant height. Compute and add the two lateral areas.", ta: "இடைக்கண்டத்தின் செங்குத்து உயரம், முனை ஆரங்கள், சாயுயரம் ஆகியவற்றைக் காண்க. இரு வளைபரப்புகளையும் கணக்கிட்டுக் கூட்டுக." },
+    verify: { en: "The frustum contributes 180π and the lower tube 144π. At π = 22/7 the sum is exactly 7128/7 and conventionally rounds to 1018.29. Both printed solutions show 1018.28.", ta: "இடைக்கண்டம் 180π, கீழ்க்குழாய் 144π தருகின்றன. π = 22/7 எனில் கூடுதல் சரியாக 7128/7. வழக்கமான வட்டமிடலில் 1018.29. இரு அச்சுத் தீர்வுகளிலும் 1018.28 உள்ளது." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find the frustum height and both radii.", "ta": "இடைக்கண்ட உயரத்தையும் இரு ஆரங்களையும் காண்க."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-7-example-7-28': {
+    understand: { en: "The hole's opening occupies a disk of diameter equal to the cube edge. Its inner curved surface is newly exposed.", ta: "குழிவின் திறப்பு கனசதுர விளிம்புக்குச் சம விட்டமுள்ள வட்டம். அதன் உள் வளைந்த பரப்பு புதிதாக வெளிப்படுகிறது." },
+    plan: { en: "Begin with the six square faces. Subtract the removed disk and add the inner hemisphere's curved surface.", ta: "ஆறு சதுர முகங்களின் பரப்புடன் தொடங்குக. நீக்கப்பட்ட வட்டத்தைக் கழித்து உள் அரைக்கோள வளைபரப்பைச் சேர்க்கவும்." },
+    verify: { en: "For side length 2 the cube area is 24 and the opening radius is one. The new surface adds a net π, giving 24 + π, consistent with the general expression.", ta: "பக்க நீளம் 2 எனில் கனசதுரப் பரப்பு 24, திறப்பு ஆரம் ஒன்று. நிகரப் புதிய பரப்பு π. எனவே 24 + π கிடைக்கிறது. அது பொதுக் கோவையுடன் பொருந்தும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Express the cavity radius in terms of the cube edge.", "ta": "கனசதுர விளிம்பால் குழிவு ஆரத்தை எழுதுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-example-7-29': {
+    understand: { en: "The same metal is recast without changing its volume. Each small sphere has a radius of 2 cm.", ta: "அதே உலோகம் கனஅளவு மாறாமல் மறுவார்ப்பு செய்யப்படுகிறது. ஒவ்வொரு சிறிய கோளத்தின் ஆரம் 2 செ.மீ." },
+    plan: { en: "Equate the starting sphere volume to the number of small spheres times one small volume. Cancel the common sphere factor and solve.", ta: "தொடக்கக் கோளக் கனஅளவைச் சிறிய கோளங்களின் எண்ணிக்கை × ஒரு சிறிய கோளக் கனஅளவுடன் சமப்படுத்துக. பொது கோளக் காரணியை நீக்கித் தீர்க்கவும்." },
+    verify: { en: "The radius scale from small to large is eight. Cubing the scale gives the volume multiplier 512, exactly the number of small spheres.", ta: "சிறிய கோளத்திலிருந்து பெரிய கோளத்திற்கான ஆரக் காரணி எட்டு. அதைக் கனப்படுத்தினால் கனஅளவுக் காரணி 512. அதுவே சிறிய கோளங்களின் எண்ணிக்கை." },
+    historicalMarks: 5,
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Write conservation of volume for the metal spheres.", "ta": "உலோகக் கோளங்களுக்குக் கனஅளவு மாறாமையை எழுதுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-example-7-30': {
+    understand: { en: "The reshaped clay keeps its volume and its base radius. The value of the radius cancels.", ta: "மாற்றியமைத்த களிமண்ணின் கனஅளவும் அடி ஆரமும் மாறாது. ஆரத்தின் மதிப்பு பொதுக்காரணியாக நீங்கும்." },
+    plan: { en: "Set the cone and cylinder volumes equal. Cancel their positive common base area and divide the cone height by three.", ta: "கூம்பு, உருளைக் கனஅளவுகளைச் சமப்படுத்துக. அவற்றின் நேர்மப் பொது அடிப்பரப்பை நீக்கிக் கூம்பு உயரத்தை மூன்றால் வகுக்கவும்." },
+    verify: { en: "With any shared base area, a cylinder of height 8 occupies exactly the volume of a cone of height 24, since one third of 24 is 8.", ta: "எந்தப் பொது அடிப்பரப்பிலும் 8 உயர உருளையின் கனஅளவு 24 உயரக் கூம்பின் கனஅளவுக்குச் சமம். ஏனெனில் 24-இன் மூன்றில் ஒரு பங்கு 8." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Equate the two volumes using the same base area.", "ta": "ஒரே அடிப்பரப்பைப் பயன்படுத்தி இரு கனஅளவுகளையும் சமப்படுத்துக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-7-example-7-31': {
+    understand: { en: "Each serving fills a cone and a hemispherical cap with the same base radius. The supply occupies the full cylinder.", ta: "ஒவ்வொரு பரிமாறலும் ஒரே அடி ஆரமுள்ள கூம்பையும் அரைக்கோள மூடியையும் நிரப்புகிறது. மொத்தப் பனிக்கூழ் முழு உருளையை நிரப்புகிறது." },
+    plan: { en: "Find the cylinder capacity and the volume of one complete serving. Divide the first by the second, cancelling π.", ta: "உருளைக் கொள்ளளவையும் ஒரு முழுப் பரிமாறலின் கனஅளவையும் காண்க. முதலை இரண்டாவதால் வகுத்து π-ஐ நீக்குக." },
+    verify: { en: "Twelve servings use 12 × 27π in the cones and 12 × 18π in the caps. This equals 540π, so the cylinder is emptied exactly.", ta: "12 பரிமாறல்களில் கூம்புகள் 12 × 27π, மூடிகள் 12 × 18π கனஅளவு எடுக்கும். மொத்தம் 540π. ஆகவே உருளை சரியாகக் காலியாகும்." },
+    historicalMarks: 5,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Calculate the capacity of the cylindrical container.", "ta": "உருளைக் கொள்கலனின் கொள்ளளவைக் கணக்கிடுக."}}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 2}]
   }
 };
