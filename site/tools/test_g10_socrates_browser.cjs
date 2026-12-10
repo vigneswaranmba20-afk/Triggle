@@ -95,7 +95,7 @@ async function main() {
         for (const id of ids) {
           try {
             await page.goto(`${app.base}/index.html?class=10&question=${id}`, { waitUntil: 'domcontentloaded' });
-            await check(page, id, overlays.get(id), { width, figure: id === 'c10-1-example-1-10' });
+            await check(page, id, overlays.get(id), { width, figure: ['c10-1-example-1-10', 'c10-8-ex8-4-q6'].includes(id) });
             const route = inventory.get(id);
             if (route.historicalTags.length) {
               const history = page.locator('#lessonCard > .exam-metadata');

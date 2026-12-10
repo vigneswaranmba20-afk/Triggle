@@ -80,6 +80,14 @@ function readSocrates() {
     }
   }
 
+  const sourceBlocks = new Map([
+    ['c10-8-ex8-1-q5', 'The Tamil textbook says ten workers and lists nine wages. The established calculation is conditional on the nine values printed.']
+  ]);
+  for (const [id, reason] of sourceBlocks) {
+    assert(routes.has(id), id);
+    routes.get(id).sourceBlock = reason;
+  }
+
   const overlays = new Map();
   for (let chapter = 1; chapter <= 8; chapter++) {
     const entries = Object.entries(JSON.parse(JSON.stringify(scope['TriggleG10SocratesChapter' + chapter] || {})));
@@ -93,7 +101,7 @@ function readSocrates() {
       const route = routes.get(id);
       const item = items.get(id);
       assert(route?.chapter === chapter && item, `Noncanonical route ${id}`);
-      assert(!route.tasks?.some(task => task.status === 'BLOCKED'), `Source-blocked route ${id}`);
+      assert(!route.sourceBlock && !route.tasks?.some(task => task.status === 'BLOCKED'), `Source-blocked route ${id}`);
       for (const key of ['understand', 'plan', 'verify']) assertBilingual(record[key], `${id} ${key}`);
       assert(record.stages?.length, `${id} has no stages`);
       let previous = -1;
@@ -131,8 +139,8 @@ function readSocrates() {
     const item = items.get(route.id);
     const tags = scope.TriggleEchoIndex.byItem[route.id] || [];
     const record = overlays.get(route.id);
-    const figure = !!(item?.figure || item?.diagram || item?.figureHtml || item?.figureId);
-    const blocked = route.tasks?.some(t => t.status === 'BLOCKED');
+    const figure = !!(item?.figure || item?.figureSrc || item?.diagram || item?.figureHtml || item?.figureId);
+    const blocked = route.sourceBlock || route.tasks?.some(t => t.status === 'BLOCKED');
     Object.assign(route, {
       english: record ? 'authored-working-present' : 'pending',
       tamil: record ? 'authored-working-present' : 'pending',

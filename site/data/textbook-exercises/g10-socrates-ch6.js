@@ -103,6 +103,132 @@ window.TriggleG10SocratesChapter6 = {
       1: { en: 'Use cosine squared in the denominator, cancel once and split the fraction.', ta: 'பகுதியைக் கொசைனின் வர்க்கமாக எழுதி, ஒரு கொசைன் காரணியை நீக்கிப் பின்னத்தைப் பிரிக்கவும்.' }
     }
   },
+  'c10-6-ex6-2-q1': {
+    understand: {
+      en: "The tower height is the vertical side and the 30 metres is the horizontal distance. The angle is measured at the point on the ground.",
+      ta: "கோபுரத்தின் உயரம் செங்குத்துப் பக்கம். 30 மீட்டர் என்பது கிடைமட்டத் தொலைவு. தரையிலுள்ள புள்ளியில் கோணம் அளக்கப்படுகிறது."
+    },
+    plan: {
+      en: "Tangent relates the side opposite the angle to the adjacent side. Divide the tower height by the ground distance and compare with the standard angle values.",
+      ta: "டேஞ்சன்ட் என்பது கோணத்தின் எதிர்ப்பக்கத்திற்கும் அடுத்த பக்கத்திற்கும் உள்ள விகிதம். கோபுர உயரத்தைத் தரைத் தொலைவால் வகுத்து, சிறப்புக் கோணங்களின் மதிப்புகளுடன் ஒப்பிடுக."
+    },
+    verify: {
+      en: "At 30 degrees the tangent is the reciprocal of the square root of three. Multiplying it by 30 gives ten times the square root of three, the stated height.",
+      ta: "30 பாகையில் டேஞ்சன்ட் 3-இன் வர்க்கமூலத்தின் தலைகீழி. அதை 30-ஆல் பெருக்கினால் தரப்பட்ட உயரமான 3-இன் வர்க்கமூலத்தின் பத்து மடங்கு கிடைக்கும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Form the tangent ratio", ta: "டேஞ்சன்ட் விகிதத்தை அமைத்தல்" } },
+      { indexes: [1], marks: 1, title: { en: "Identify the angle of elevation", ta: "ஏற்றக்கோணத்தைக் கண்டறிதல்" } }
+    ]
+  },
+  'c10-6-ex6-2-q2': {
+    understand: {
+      en: "The pedestrian stands at the midpoint. The distance to the house in view is therefore only half of the road width.",
+      ta: "பாதசாரி சாலையின் நடுவில் நிற்கிறார். எனவே அவர் பார்க்கும் வீட்டிற்கான தொலைவு, சாலையின் அகலத்தில் பாதி மட்டுமே."
+    },
+    plan: {
+      en: "Use the 30-degree tangent with the house height as the opposite side. Solve for the adjacent distance and double it for the whole road.",
+      ta: "வீட்டின் உயரத்தை எதிர்ப்பக்கமாகக் கொண்டு 30 பாகைக்கான டேஞ்சன்டைப் பயன்படுத்துக. அடுத்த பக்கத் தொலைவைக் கண்டறிந்து முழுச் சாலை அகலத்திற்கு இருமடங்காக்குக."
+    },
+    verify: {
+      en: "A width of 24 metres leaves 12 metres on each side of the median. At 30 degrees that adjacent distance gives the stated height, four times the square root of three.",
+      ta: "24 மீட்டர் அகலம் எனில் நடுவிலிருந்து ஒவ்வொரு பக்கமும் 12 மீட்டர். 30 பாகையில் அந்த அடுத்த பக்கம், தரப்பட்ட 3-இன் வர்க்கமூலத்தின் நான்கு மடங்கு உயரத்தைத் தரும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Find the distance from the median to one house", ta: "சாலையின் நடுவிலிருந்து ஒரு வீட்டுக்கான தொலைவைக் காணுதல்" } },
+      { indexes: [1], marks: 1, title: { en: "Double the half-width", ta: "அரை அகலத்தை இருமடங்காக்குதல்" } }
+    ]
+  },
+  'c10-6-ex6-2-q3': {
+    understand: {
+      en: "The angles are measured from the same viewing height, with the 60-degree sightline meeting the top of the window. Both sightlines reach the same wall 5 metres away.",
+      ta: "இரு கோணங்களும் ஒரே பார்வை உயரத்திலிருந்து அளக்கப்படுகின்றன. 60 பாகைப் பார்வைக்கோடு சன்னலின் மேல் விளிம்பை அடைகிறது. இரு பார்வைக்கோடுகளும் 5 மீட்டர் தொலைவிலுள்ள ஒரே சுவரை அடைகின்றன."
+    },
+    plan: {
+      en: "Calculate the two rises above the horizontal through the observer. Their difference is the window height. Adding the 1.8-metre observer height to both rises would cancel in the subtraction.",
+      ta: "பார்வையாளர் வழியே செல்லும் கிடைமட்டத்துக்கு மேலுள்ள இரு உயரங்களைக் காண்க. அவற்றின் வேறுபாடு சன்னலின் உயரம். பார்வையாளர் உயரம் 1.8 மீட்டரை இரண்டிற்கும் கூட்டினால், கழிக்கும்போது அது நீங்கிவிடும்."
+    },
+    verify: {
+      en: "With the given approximation, the two rises are 5 and 8.66 metres. Measured from the ground, the two endpoints would instead be 6.8 and 10.46 metres, still separated by 3.66 metres.",
+      ta: "தரப்பட்ட தோராய மதிப்பின்படி பார்வைக் கிடைமட்டத்திற்கு மேலுள்ள உயரங்கள் 5, 8.66 மீட்டர். தரையிலிருந்து அவை 6.8, 10.46 மீட்டர். அவற்றின் வேறுபாடும் 3.66 மீட்டர்."
+    },
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Find the heights above the sightline baseline", ta: "கிடைமட்டப் பார்வைக்கோட்டிற்கு மேலுள்ள உயரங்களைக் காணுதல்" } },
+      { indexes: [1], marks: 1, title: { en: "Subtract to find the window height", ta: "கழித்துச் சன்னலின் உயரத்தைக் காணுதல்" } }
+    ]
+  },
+  'c10-6-ex6-2-q4': {
+    understand: {
+      en: "The lower sightline meets the pedestal top. The upper sightline reaches the statue top, 1.6 metres higher.",
+      ta: "கீழ் பார்வைக்கோடு பீடத்தின் உச்சியைச் சந்திக்கிறது. மேல் பார்வைக்கோடு அதைவிட 1.6 மீட்டர் உயரத்திலுள்ள சிலையின் உச்சியைச் சந்திக்கிறது."
+    },
+    plan: {
+      en: "Use the same adjacent ground distance in both tangent equations. Eliminate that distance and use the given tangent values to solve for the pedestal height.",
+      ta: "இரு டேஞ்சன்ட் சமன்பாடுகளுக்கும் ஒரே அடுத்த பக்கத் தரைத் தொலைவைப் பயன்படுத்துக. அந்தத் தொலைவை நீக்கி, தரப்பட்ட டேஞ்சன்ட் மதிப்புகளால் பீடத்தின் உயரத்தைக் காண்க."
+    },
+    verify: {
+      en: "A pedestal height of about 1.50 metres implies a ground distance about 1.79 metres from the 40-degree line. The combined height is about 3.10 metres, giving the steeper tangent near 1.732.",
+      ta: "பீடத்தின் உயரம் சுமார் 1.50 மீட்டர் எனில் 40 பாகைக் கோட்டிலிருந்து தரைத் தொலைவு சுமார் 1.79 மீட்டர். மொத்த உயரம் சுமார் 3.10 மீட்டர் என்பதால் பெரிய கோணத்திற்கான டேஞ்சன்ட் 1.732-க்கு அருகில் கிடைக்கும்."
+    },
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Write the two tangent equations", ta: "இரு டேஞ்சன்ட் சமன்பாடுகளை எழுதுதல்" } },
+      { indexes: [1], marks: 2, title: { en: "Eliminate the shared distance", ta: "பொதுவான தொலைவை நீக்குதல்" } }
+    ]
+  },
+  'c10-6-ex6-2-q5-i': {
+    understand: {
+      en: "The first observation is 7 metres from the dome edge. The flagpole is vertically above the dome centre, one radius further along the ground.",
+      ta: "முதல் பார்வைப் புள்ளி குவிமாடத்தின் விளிம்பிலிருந்து 7 மீட்டர் தொலைவில் உள்ளது. தரையில் மேலும் ஒரு ஆரத் தொலைவிலுள்ள மையத்திற்கு நேர்மேலே கொடிக்கம்பம் உள்ளது."
+    },
+    plan: {
+      en: "The rise to the pole top is the dome radius plus the pole height. At 45 degrees the rise and ground distance are equal, so the radius appears on both sides and cancels.",
+      ta: "கம்பத்தின் உச்சி வரையிலான உயரம் குவிமாட ஆரம், கம்ப உயரம் ஆகியவற்றின் கூட்டுத்தொகை. 45 பாகையில் செங்குத்து உயரமும் தரைத் தொலைவும் சமம். இரு பக்கங்களிலும் உள்ள ஆரம் நீங்குகிறது."
+    },
+    verify: {
+      en: "A pole height of 7 metres makes the total rise equal to the radius plus 7 metres, exactly the horizontal distance from the first observer to the centre.",
+      ta: "கம்பத்தின் உயரம் 7 மீட்டர் எனில் மொத்த உயரம் ஆரத்துடன் 7 மீட்டரைக் கூட்டிய மதிப்பு. அது முதல் பார்வையாளரிலிருந்து மையம் வரையிலான கிடைமட்டத் தொலைவுக்குச் சரியாகச் சமம்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Locate the top of the flagpole relative to the observer", ta: "பார்வையாளரிலிருந்து கொடிக்கம்பத்தின் உச்சியை அமைத்தல்" } },
+      { indexes: [1], marks: 1, title: { en: "Use equal legs at 45 degrees", ta: "45 பாகையில் சம பக்கங்களைப் பயன்படுத்துதல்" } }
+    ]
+  },
+  'c10-6-ex6-2-q5-ii': {
+    understand: {
+      en: "The second observer is 12 metres from the dome edge. The line of sight ends at the foot of the pole, the highest point of the dome.",
+      ta: "இரண்டாம் பார்வைப் புள்ளி குவிமாடத்தின் விளிம்பிலிருந்து 12 மீட்டர் தொலைவில் உள்ளது. பார்வைக்கோடு கம்பத்தின் அடியில், அதாவது குவிமாடத்தின் உச்சியில் முடிகிறது."
+    },
+    plan: {
+      en: "Use the radius as the rise and the radius plus 12 metres as the ground distance. The tangent is the reciprocal of the square root of three. Clear the denominator and solve for the radius.",
+      ta: "ஆரத்தைச் செங்குத்து உயரமாகவும் ஆரத்துடன் 12 மீட்டரைக் கூட்டிய மதிப்பைத் தரைத் தொலைவாகவும் பயன்படுத்துக. டேஞ்சன்ட் 3-இன் வர்க்கமூலத்தின் தலைகீழி. பகுதிகளை நீக்கி ஆரத்தைக் காண்க."
+    },
+    verify: {
+      en: "For a radius near 16.39 metres the horizontal distance is 28.39 metres. The ratio of rise to run is about 0.577, the tangent of 30 degrees.",
+      ta: "ஆரம் சுமார் 16.39 மீட்டர் எனில் கிடைமட்டத் தொலைவு 28.39 மீட்டர். உயரத்திற்கும் கிடைமட்டத் தொலைவிற்கும் உள்ள விகிதம் சுமார் 0.577. அது 30 பாகைக்கான டேஞ்சன்ட்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Use the second position and the dome radius", ta: "இரண்டாம் பார்வைப் புள்ளியையும் குவிமாட ஆரத்தையும் பயன்படுத்துதல்" } },
+      { indexes: [1], marks: 2, title: { en: "Solve the 30-degree tangent equation", ta: "30 பாகை டேஞ்சன்ட் சமன்பாட்டைத் தீர்த்தல்" } }
+    ]
+  },
+  'c10-6-ex6-2-q6': {
+    understand: {
+      en: "The two sightlines reach the same tower top. From the pole foot the rise is 15 metres, and from the pole top it is 15 metres less the pole height.",
+      ta: "இரு பார்வைக்கோடுகளும் ஒரே கோபுர உச்சியை அடைகின்றன. கம்பத்தின் அடியிலிருந்து உயரம் 15 மீட்டர். கம்பத்தின் உச்சியிலிருந்து உயரம் 15 மீட்டரிலிருந்து கம்ப உயரத்தைக் கழித்த மதிப்பு."
+    },
+    plan: {
+      en: "Use the tangent of 60 degrees from the pole foot to find the common horizontal distance. Use the tangent of 30 degrees from the pole top to find the smaller rise.",
+      ta: "கம்பத்தின் அடியிலிருந்து 60 பாகைக்கான டேஞ்சன்டைக் கொண்டு பொது கிடைமட்டத் தொலைவைக் காண்க. கம்பத்தின் உச்சியிலிருந்து 30 பாகைக்கான டேஞ்சன்டைக் கொண்டு சிறிய உயரத்தைக் காண்க."
+    },
+    verify: {
+      en: "For the same horizontal distance, the 60-degree tangent is three times the 30-degree tangent. The smaller rise must therefore be 5 metres, which leaves a 10-metre pole.",
+      ta: "ஒரே கிடைமட்டத் தொலைவுக்கு 60 பாகை டேஞ்சன்ட் 30 பாகை டேஞ்சன்டின் மூன்று மடங்கு. எனவே சிறிய உயரம் 5 மீட்டர். எஞ்சிய 10 மீட்டர் கம்பத்தின் உயரம்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Find the tower–pole separation", ta: "கோபுரத்திற்கும் கம்பத்திற்கும் இடையிலான தொலைவைக் காணுதல்" } },
+      { indexes: [1], marks: 2, title: { en: "Find the pole height from the remaining rise", ta: "எஞ்சிய உயரத்திலிருந்து கம்பத்தின் உயரத்தைக் காணுதல்" } }
+    ]
+  },
   'c10-6-ex6-5-q1': {
     understand: {
       en: "We need a constant value on the domain where tangent is defined.",

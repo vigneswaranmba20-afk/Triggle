@@ -133,6 +133,288 @@ window.TriggleG10SocratesChapter5 = {
       3: { en: 'The expanded polynomials agree, so the area is zero.', ta: 'விரித்த பல்லுறுப்புக்கோவைகள் சமம். எனவே பரப்பு பூச்சியம்.' }
     }
   },
+  'c10-5-ex5-1-q3-i': {
+    understand: {
+      en: "One vertex is the origin. The unknown horizontal coordinate belongs to the vertex at height 8. In this chapter, vertices “taken in order” are taken counterclockwise.",
+      ta: "ஒரு முனைப்புள்ளி ஆதிப்புள்ளி. உயரம் 8 உடைய முனைப்புள்ளியின் கிடைமட்ட ஆயத்தொலை தெரியாது. பாடநூலில் முனைப்புள்ளிகள் “வரிசையாக” அமைந்தவை என்பது எதிர்க்கடிகார வரிசையைக் குறிக்கிறது."
+    },
+    plan: {
+      en: "In the coordinate formula every product involving a coordinate of the origin is zero. The remaining signed expression must equal the positive area 20.",
+      ta: "ஆயத்தொலைப் பரப்புச் சூத்திரத்தில் ஆதிப்புள்ளியின் ஆயத்தொலை இடம்பெறும் பெருக்கல்கள் அனைத்தும் பூச்சியம். எஞ்சிய குறியுள்ள கோவை மிகைப் பரப்பு 20-க்குச் சமம்."
+    },
+    verify: {
+      en: "At 44 the two remaining products are 88 and 48. Their difference is positive 40, giving area 20 and the required orientation.",
+      ta: "44 எனப் பிரதியிட எஞ்சிய பெருக்கற்பலன்கள் 88, 48. அவற்றின் வேறுபாடு மிகை 40. எனவே பரப்பு 20, வரிசை எதிர்க்கடிகாரத் திசையில் உள்ளது."
+    },
+    working: {
+      2: {
+        en: "The two signed equations give the candidates 44 and 4. Keep 44: the problem's counterclockwise order requires a positive signed double area.",
+        ta: "குறியுள்ள இரு சமன்பாடுகளும் 44, 4 ஆகிய மதிப்புகளைத் தருகின்றன. வினாவில் உள்ள எதிர்க்கடிகார வரிசையில் குறியுள்ள இருமடங்குப் பரப்பு மிகையாக இருக்க வேண்டும். எனவே 44-ஐ எடுத்துக்கொள்க."
+      }
+    },
+    answerMath: {
+      en: { latex: 'p=44', fallback: 'p = 44', display: true },
+      ta: { latex: 'p=44', fallback: 'p = 44', display: true }
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Set up the signed area", ta: "குறியுடன் கூடிய பரப்பை அமைத்தல்" } },
+      { indexes: [2], marks: 2, title: { en: "Solve for the horizontal coordinate", ta: "கிடைமட்ட ஆயத்தொலையைக் காணுதல்" } }
+    ]
+  },
+  'c10-5-ex5-1-q3-ii': {
+    understand: {
+      en: "The two points with horizontal coordinate 5 form a vertical base. The first point has the same unknown value for both coordinates.",
+      ta: "கிடைமட்ட ஆயத்தொலை 5 கொண்ட இரு புள்ளிகள் செங்குத்து அடிப்பக்கத்தை அமைக்கின்றன. முதற்புள்ளியின் இரு ஆயத்தொலைகளும் ஒரே தெரியாத மதிப்பு."
+    },
+    plan: {
+      en: "Use the textbook's counterclockwise convention for vertices taken in order. The signed coordinate area is positive, so equate it to 32.",
+      ta: "வரிசையாக அமைந்த முனைப்புள்ளிகளுக்குப் பாடநூலின் எதிர்க்கடிகார மரபைப் பயன்படுத்துக. குறியுள்ள ஆயத்தொலைப் பரப்பு மிகை என்பதால் அதை 32-க்குச் சமப்படுத்துக."
+    },
+    verify: {
+      en: "The vertical base has length 8 and p = 13 makes the perpendicular distance 8 on the required side. Half their product is 32.",
+      ta: "செங்குத்து அடிப்பக்கத்தின் நீளம் 8. p-இன் மதிப்பு 13 எனில் தேவையான பக்கத்தில் செங்குத்துத் தொலைவு 8. அவற்றின் பெருக்கற்பலனில் பாதி 32."
+    },
+    working: {
+      2: {
+        en: "The two signed equations give the candidates 13 and -3. Keep 13: the problem's counterclockwise order requires a positive signed double area.",
+        ta: "குறியுள்ள இரு சமன்பாடுகளும் 13, −3 ஆகிய மதிப்புகளைத் தருகின்றன. வினாவில் உள்ள எதிர்க்கடிகார வரிசையில் குறியுள்ள இருமடங்குப் பரப்பு மிகையாக இருக்க வேண்டும். எனவே 13-ஐ எடுத்துக்கொள்க."
+      }
+    },
+    answerMath: {
+      en: { latex: 'p=13', fallback: 'p = 13', display: true },
+      ta: { latex: 'p=13', fallback: 'p = 13', display: true }
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Substitute the three vertices", ta: "மூன்று முனைப்புள்ளிகளையும் பிரதியிடுதல்" } },
+      { indexes: [2], marks: 2, title: { en: "Solve for the common coordinate", ta: "இரு இடங்களிலும் உள்ள ஒரே ஆயத்தொலையைக் காணுதல்" } }
+    ]
+  },
+  'c10-5-ex5-1-q4-i': {
+    understand: {
+      en: "The point with horizontal coordinate 4 must lie on the straight line through the two fixed points.",
+      ta: "கிடைமட்ட ஆயத்தொலை 4 உடைய புள்ளி, தரப்பட்ட இரு நிலையான புள்ளிகள் வழியே செல்லும் கோட்டில் அமைய வேண்டும்."
+    },
+    plan: {
+      en: "Set the coordinate area of the three points equal to zero. This leaves a linear equation in the unknown vertical coordinate.",
+      ta: "மூன்று புள்ளிகளின் ஆயத்தொலைப் பரப்பைப் பூச்சியத்திற்குச் சமப்படுத்துக. தெரியாத செங்குத்து ஆயத்தொலையில் ஓர் நேரியல் சமன்பாடு கிடைக்கும்."
+    },
+    verify: {
+      en: "The horizontal coordinate 4 is halfway between 2 and 6. The matching vertical coordinate is halfway between 3 and −3, which is 0.",
+      ta: "கிடைமட்ட ஆயத்தொலை 4 என்பது 2-க்கும் 6-க்கும் நடுவில் உள்ளது. அதற்குரிய செங்குத்து ஆயத்தொலை 3-க்கும் −3-க்கும் நடுவிலுள்ள 0."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Set up zero triangle area", ta: "முக்கோணப் பரப்பைப் பூச்சியமாக அமைத்தல்" } },
+      { indexes: [2], marks: 1, title: { en: "Find the middle point's ordinate", ta: "நடுப்புள்ளியின் செங்குத்து ஆயத்தொலையைக் காணுதல்" } }
+    ]
+  },
+  'c10-5-ex5-1-q4-ii': {
+    understand: {
+      en: "All three points move with the same parameter. A valid value places them on one line, including the case when two of the points coincide.",
+      ta: "மூன்று புள்ளிகளும் ஒரே அளவுருவைப் பொறுத்து மாறுகின்றன. பொருந்தும் மதிப்பு அவற்றை ஒரே கோட்டில் அமைக்கும். இரண்டு புள்ளிகள் ஒன்றின்மேல் ஒன்று அமைவதும் இதில் அடங்கும்."
+    },
+    plan: {
+      en: "Compute the two cyclic product sums and equate them for zero triangle area. The squared terms leave a quadratic, so factor it to check both solutions.",
+      ta: "இரு சுற்றுச் சுழற்சிப் பெருக்கல் கூட்டுத்தொகைகளையும் கணக்கிடுக. முக்கோணப் பரப்பு பூச்சியம் எனில் அவை சமம். வர்க்க உறுப்புகளால் இருபடிச் சமன்பாடு கிடைக்கிறது. காரணிப்படுத்தி இரு தீர்வுகளையும் காண்க."
+    },
+    verify: {
+      en: "At one half the first two points coincide. At −1, the three points are (−1, 4), (2, −2), (−3, 8). Each satisfies the line with vertical coordinate equal to negative twice the horizontal coordinate plus 2.",
+      ta: "அரை எனில் முதல் இரு புள்ளிகளும் ஒன்றாகின்றன. −1 எனில் புள்ளிகள் (−1, 4), (2, −2), (−3, 8). கிடைமட்ட ஆயத்தொலையின் குறை இருமடங்குடன் 2-ஐக் கூட்டினால் செங்குத்து ஆயத்தொலை கிடைக்கும் ஒரே கோட்டில் அவை அமைகின்றன."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Set up the collinearity condition", ta: "ஒரு கோடமைவு நிபந்தனையை அமைத்தல்" } },
+      { indexes: [1, 2], marks: 2, title: { en: "Expand both coordinate sums", ta: "இரு ஆயத்தொலைக் கூட்டுத்தொகைகளையும் விரித்தல்" } },
+      { indexes: [3], marks: 1, title: { en: "Factor the quadratic", ta: "இருபடிச் சமன்பாட்டைக் காரணிப்படுத்துதல்" } }
+    ]
+  },
+  'c10-5-ex5-1-q5-i': {
+    understand: {
+      en: "The points specify the corners but do not list them in boundary order. The diagram shows the quadrilateral with uncrossed sides.",
+      ta: "புள்ளிகள் மூலைகளைக் குறிக்கின்றன. அவை எல்லையின் வரிசையில் தரப்படவில்லை. ஒன்றையொன்று வெட்டாத பக்கங்களுடன் நாற்கரம் படத்தில் காட்டப்பட்டுள்ளது."
+    },
+    plan: {
+      en: "Follow the diagram around the perimeter before applying the coordinate formula. A diagonal that jumps ahead would change the enclosed polygon.",
+      ta: "ஆயத்தொலைச் சூத்திரத்தைப் பயன்படுத்துமுன் படத்தில் சுற்றெல்லையைப் பின்தொடர்க. இடையில் ஒரு பக்கத்தைத் தவிர்த்து மூலைவிட்டத்தில் சென்றால் சூழப்படும் பலகோணம் மாறிவிடும்."
+    },
+    verify: {
+      en: "Split the ordered quadrilateral along its diagonal AC. The two triangles have double areas 19 and 51, giving the same total area 35.",
+      ta: "வரிசைப்படுத்திய நாற்கரத்தை AC மூலைவிட்டம் வழியாகப் பிரிக்கவும். இரு முக்கோணங்களின் இருமடங்குப் பரப்புகள் 19, 51. அவற்றிலிருந்து அதே மொத்தப் பரப்பு 35 கிடைக்கும்."
+    },
+    historicalMarks: 5,
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Arrange the vertices around the boundary", ta: "முனைப்புள்ளிகளை எல்லையைச் சுற்றி வரிசைப்படுத்துதல்" } },
+      { indexes: [2], marks: 2, title: { en: "Calculate the paired product sums", ta: "குறுக்குப் பெருக்கல் கூட்டுத்தொகைகளைக் கணக்கிடுதல்" } },
+      { indexes: [3], marks: 2, title: { en: "Find the enclosed area", ta: "சூழப்பட்ட பரப்பைக் காணுதல்" } }
+    ]
+  },
+  'c10-5-ex5-1-q5-ii': {
+    understand: {
+      en: "The leftmost vertex lies on the horizontal axis. Use the picture to follow the other three vertices around the outside.",
+      ta: "இடக்கோடியில் உள்ள முனைப்புள்ளி கிடைமட்ட அச்சில் உள்ளது. மற்ற மூன்று முனைப்புள்ளிகளையும் வெளி எல்லையில் படத்தின்படி வரிசைப்படுத்துக."
+    },
+    plan: {
+      en: "Use the cycle that begins at the leftmost point and goes to the lower point next. Calculate the two cross-product sums and take half their absolute difference.",
+      ta: "இடக்கோடிப் புள்ளியில் தொடங்கி அடுத்ததாகக் கீழ்ப்புள்ளிக்குச் செல்லும் சுற்றுவரிசையைப் பயன்படுத்துக. இரு குறுக்குப் பெருக்கல் கூட்டுத்தொகைகளைக் கணக்கிட்டு அவற்றின் வேறுபாட்டின் தனிமதிப்பில் பாதியை எடுக்கவும்."
+    },
+    verify: {
+      en: "The diagonal from the leftmost point to the rightmost point divides the quadrilateral into triangles with double areas 18 and 50. Their areas sum to 34.",
+      ta: "இடக்கோடிப் புள்ளியிலிருந்து வலக்கோடிப் புள்ளிக்குச் செல்லும் மூலைவிட்டம் நாற்கரத்தை இரு முக்கோணங்களாகப் பிரிக்கிறது. அவற்றின் இருமடங்குப் பரப்புகள் 18, 50. பரப்புகளின் கூட்டுத்தொகை 34."
+    },
+    historicalMarks: 5,
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Arrange the vertices around the boundary", ta: "முனைப்புள்ளிகளை எல்லையைச் சுற்றி வரிசைப்படுத்துதல்" } },
+      { indexes: [2], marks: 2, title: { en: "Calculate both product sums", ta: "இரு பெருக்கல் கூட்டுத்தொகைகளையும் காணுதல்" } },
+      { indexes: [3], marks: 2, title: { en: "Take half the signed difference in magnitude", ta: "வேறுபாட்டின் தனிமதிப்பில் பாதியைக் காணுதல்" } }
+    ]
+  },
+  'c10-5-ex5-1-q6': {
+    understand: {
+      en: "The second vertex has unknown vertical coordinate k. The four vertices are taken in the order specified, so use the counterclockwise boundary convention.",
+      ta: "இரண்டாம் முனைப்புள்ளியின் செங்குத்து ஆயத்தொலை k தெரியாது. நான்கு முனைப்புள்ளிகளும் குறிப்பிட்ட வரிசையில் உள்ளதால் எதிர்க்கடிகாரச் சுற்றெல்லை மரபைப் பயன்படுத்துக."
+    },
+    plan: {
+      en: "Write the signed coordinate area in the given order, then solve for both signs of double area. Check the vertex order and require a perimeter with no crossed sides.",
+      ta: "தரப்பட்ட வரிசையில் குறியுள்ள ஆயத்தொலைப் பரப்பை எழுதுக. இருமடங்குப் பரப்பின் இரு குறிகளுக்கும் தீர்வு காண்க. முனைகளின் வரிசையைச் சோதித்து, பக்கங்கள் குறுக்கிடாத சுற்றெல்லையைத் தேர்ந்தெடுக்கவும்."
+    },
+    verify: {
+      en: "With k equal to −5, the second and fourth vertices are on opposite sides of the horizontal diagonal. It splits the figure into triangles with base 7 and heights 3 and 5, giving area 28. The opposite sign would give a crossing boundary.",
+      ta: "k-இன் மதிப்பு −5 எனில் இரண்டாவது, நான்காவது முனைகள் கிடைமட்ட மூலைவிட்டத்தின் இருபுறமும் அமையும். அது நாற்கரத்தை அடிப்பக்கம் 7, உயரங்கள் 3, 5 கொண்ட இரு முக்கோணங்களாகப் பிரிக்கிறது. மொத்தப் பரப்பு 28. எதிர்க்குறியை எடுத்தால் ஒன்றையொன்று வெட்டும் பக்கங்கள் கிடைக்கும்."
+    },
+    historicalMarks: 5,
+    stages: [
+      { indexes: [0, 1], marks: 2, title: { en: "Find the potential values from the area", ta: "பரப்பிலிருந்து சாத்தியமான மதிப்புகளைக் காணுதல்" } },
+      { indexes: [2], marks: 2, title: { en: "Reject the crossed boundary", ta: "பக்கங்கள் குறுக்கிடும் எல்லையை நீக்குதல்" } },
+      { indexes: [3], marks: 1, title: { en: "Verify the valid coordinate", ta: "பொருந்தும் ஆயத்தொலையைச் சரிபார்த்தல்" } }
+    ]
+  },
+  'c10-5-ex5-1-q7': {
+    understand: {
+      en: "The unknown point must lie on the line through the two fixed points. Its coordinates must also sum to one.",
+      ta: "தெரியாத புள்ளி தரப்பட்ட இரு நிலையான புள்ளிகள் வழிச் செல்லும் கோட்டில் அமைய வேண்டும். அதன் ஆயத்தொலைகளின் கூட்டுத்தொகை ஒன்றாகவும் இருக்க வேண்டும்."
+    },
+    plan: {
+      en: "Set the triangle area to zero to turn the first condition into a linear equation. Subtract the given sum equation to eliminate the second coordinate.",
+      ta: "முதல் நிபந்தனையை நேரியல் சமன்பாடாக மாற்ற முக்கோணப் பரப்பைப் பூச்சியமாக்குக. இரண்டாவது ஆயத்தொலையை நீக்கத் தரப்பட்ட கூட்டுத்தொகைச் சமன்பாட்டைக் கழிக்கவும்."
+    },
+    verify: {
+      en: "The point (2, −1) has coordinate sum 1. From A to this point the changes are (5, −10), and from it to C they are (2, −4). Both slopes are −2.",
+      ta: "(2, −1) புள்ளியின் ஆயத்தொலைகளின் கூட்டுத்தொகை 1. A-இலிருந்து இப்புள்ளிக்கான மாற்றங்கள் (5, −10). அங்கிருந்து C-க்கான மாற்றங்கள் (2, −4). இரு சாய்வுகளும் −2."
+    },
+    historicalMarks: 2,
+    stages: [
+      { indexes: [0, 1, 2], marks: 1, title: { en: "Translate collinearity to a linear equation", ta: "ஒரு கோடமைவை நேரியல் சமன்பாடாக எழுதுதல்" } },
+      { indexes: [3], marks: 1, title: { en: "Solve the two conditions together", ta: "இரு நிபந்தனைகளையும் சேர்த்துத் தீர்த்தல்" } }
+    ]
+  },
+  'c10-5-ex5-1-q8': {
+    understand: {
+      en: "The given points are side midpoints, not vertices of the larger triangle. Each midpoint is the average of its two endpoints.",
+      ta: "தரப்பட்ட புள்ளிகள் பெரிய முக்கோணத்தின் முனைகள் அல்ல, அதன் பக்க நடுப்புள்ளிகள். ஒவ்வொரு நடுப்புள்ளியும் அதற்குரிய இரு முனைகளின் சராசரி."
+    },
+    plan: {
+      en: "For a particular vertex, add the two midpoints of sides meeting at it and subtract the remaining midpoint. Do this in each coordinate, then calculate the two areas.",
+      ta: "ஒரு முனைக்குரிய இரு பக்கங்களின் நடுப்புள்ளிகளைக் கூட்டி, மற்ற பக்கத்தின் நடுப்புள்ளியைக் கழிக்கவும். இரு ஆயத்தொலைகளுக்கும் இதைச் செய்து பின்னர் பரப்புகளைக் கணக்கிடுக."
+    },
+    verify: {
+      en: "Averaging the recovered endpoints returns all three given midpoints. The inner triangle formed by joining those midpoints has sides half as long, so its area is one fourth of 24.",
+      ta: "பெறப்பட்ட முனைப்புள்ளிகளின் சராசரி தரப்பட்ட மூன்று நடுப்புள்ளிகளையும் மீண்டும் தருகிறது. நடுப்புள்ளிகளை இணைத்த முக்கோணத்தின் பக்கங்கள் பாதி நீளம். எனவே அதன் பரப்பு 24-இல் நான்கில் ஒரு பங்கு."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Recover each vertex from side midpoints", ta: "பக்க நடுப்புள்ளிகளிலிருந்து ஒவ்வொரு முனையையும் பெறுதல்" } },
+      { indexes: [1, 2], marks: 2, title: { en: "Calculate the vertex coordinates", ta: "முனைப்புள்ளிகளின் ஆயத்தொலைகளைக் கணக்கிடுதல்" } },
+      { indexes: [3, 4], marks: 2, title: { en: "Compare the two triangle areas", ta: "இரு முக்கோணப் பரப்புகளை ஒப்பிடுதல்" } }
+    ]
+  },
+  'c10-5-ex5-1-q9': {
+    understand: {
+      en: "The concrete patio is the region inside the outer quadrilateral and outside the inner pool.",
+      ta: "வெளி நாற்கரத்திற்குள், உட்புற நீச்சல் குளத்திற்கு வெளியே உள்ள பகுதியே தளமிட்ட உள்முற்றம்."
+    },
+    plan: {
+      en: "Follow each closed boundary in the diagram and apply the coordinate area formula separately. Subtract the pool from the whole region.",
+      ta: "படத்தில் ஒவ்வொரு மூடிய எல்லையையும் தனித்தனியாகப் பின்தொடர்ந்து ஆயத்தொலைப் பரப்புச் சூத்திரத்தைப் பயன்படுத்துக. முழுப் பரப்பிலிருந்து குளத்தின் பரப்பைக் கழிக்கவும்."
+    },
+    verify: {
+      en: "Splitting the outer quadrilateral along AC gives triangle areas 88 and 124. The pool sides at E are perpendicular and each has squared length 90, giving pool area 90. The difference is 122.",
+      ta: "வெளி நாற்கரத்தை AC வழியாகப் பிரித்தால் முக்கோணப் பரப்புகள் 88, 124. E-இல் குளத்தின் இரு பக்கங்கள் செங்குத்தானவை. ஒவ்வொன்றின் நீள வர்க்கம் 90 என்பதால் குளத்தின் பரப்பு 90. வேறுபாடு 122."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Identify the patio as an area difference", ta: "உள்முற்றத்தைப் பரப்புகளின் வேறுபாடாகக் குறித்தல்" } },
+      { indexes: [1, 2], marks: 3, title: { en: "Calculate the outer and inner areas", ta: "வெளிப்புற, உட்புறப் பரப்புகளைக் கணக்கிடுதல்" } },
+      { indexes: [3], marks: 1, title: { en: "Subtract the pool area", ta: "நீச்சல் குளத்தின் பரப்பைக் கழித்தல்" } }
+    ]
+  },
+  'c10-5-ex5-1-q10': {
+    understand: {
+      en: "The glass is one triangular surface. Each bucket covers six square feet with one coat.",
+      ta: "கண்ணாடி ஒரே முக்கோண வடிவப் பரப்பு. ஒரு வாளி வண்ணத்தால் ஆறு சதுர அடி பரப்புக்கு ஒரு முறை பூசலாம்."
+    },
+    plan: {
+      en: "Calculate the area from the three vertices, then divide by the coverage of one bucket. Round up only if the division leaves a remainder.",
+      ta: "மூன்று முனைப்புள்ளிகளிலிருந்து பரப்பைக் கணக்கிடுக. பின்னர் ஒரு வாளியால் பூச முடியும் பரப்பால் வகுக்கவும். மீதி இருந்தால் மட்டும் அடுத்த முழு எண்ணை எடுக்கவும்."
+    },
+    verify: {
+      en: "AC is horizontal, with length 12 feet. B is ten feet above that line. Half their product is 60 square feet, exactly the coverage of ten buckets.",
+      ta: "AC கிடைமட்டமானது, அதன் நீளம் 12 அடி. B அக்கோட்டிலிருந்து பத்து அடி மேலே உள்ளது. அவற்றின் பெருக்கற்பலனில் பாதி 60 சதுர அடி. அது பத்து வாளிகள் பூசும் பரப்பிற்குச் சரியாகச் சமம்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 2, title: { en: "Find the glass area", ta: "கண்ணாடியின் பரப்பைக் காணுதல்" } },
+      { indexes: [2], marks: 1, title: { en: "Convert area to buckets for one coat", ta: "ஒரு முறை பூசுவதற்குத் தேவையான வாளிகளைக் காணுதல்" } }
+    ]
+  },
+  'c10-5-ex5-1-q11-i': {
+    understand: {
+      en: "Only the portion labelled AGF is requested. Its top side AF lies on the horizontal line through vertical coordinate 3.",
+      ta: "AGF எனக் குறிக்கப்பட்ட பகுதியே கேட்கப்பட்டுள்ளது. அதன் மேல்பக்கம் AF செங்குத்து ஆயத்தொலை 3 வழியே செல்லும் கிடைமட்டக் கோட்டில் உள்ளது."
+    },
+    plan: {
+      en: "Read A, G and F from the grid in perimeter order, then substitute their coordinates into the triangle-area formula.",
+      ta: "கட்டத்தில் A, G, F ஆகியவற்றைச் சுற்றெல்லை வரிசையில் அடையாளம் கண்டு, அவற்றின் ஆயத்தொலைகளை முக்கோணப் பரப்புச் சூத்திரத்தில் பிரதியிடுக."
+    },
+    verify: {
+      en: "The horizontal base AF is 3 units long. G is 2.5 units below it. Half their product is 3.75 square units.",
+      ta: "கிடைமட்ட அடிப்பக்கம் AF-இன் நீளம் 3 அலகுகள். G அதிலிருந்து 2.5 அலகுகள் கீழே உள்ளது. பெருக்கற்பலனில் பாதி 3.75 சதுர அலகுகள்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Read the three selected vertices", ta: "குறிக்கப்பட்ட மூன்று முனைப்புள்ளிகளைக் கண்டறிதல்" } },
+      { indexes: [1, 2], marks: 1, title: { en: "Calculate the triangle area", ta: "முக்கோணப் பரப்பைக் கணக்கிடுதல்" } }
+    ]
+  },
+  'c10-5-ex5-1-q11-ii': {
+    understand: {
+      en: "The requested triangle is FED. F and D are at the same vertical coordinate and E is below their joining line.",
+      ta: "கேட்கப்பட்ட முக்கோணம் FED. F, D ஆகியவற்றின் செங்குத்து ஆயத்தொலை ஒன்றே. E அவற்றை இணைக்கும் கோட்டிற்குக் கீழே உள்ளது."
+    },
+    plan: {
+      en: "Use only those three marked points in the coordinate area formula. The horizontal top side also gives a way to check the result.",
+      ta: "குறிக்கப்பட்ட அந்த மூன்று புள்ளிகளை மட்டும் ஆயத்தொலைப் பரப்புச் சூத்திரத்தில் பயன்படுத்துக. கிடைமட்ட மேல்பக்கத்தைக் கொண்டும் விடையைச் சரிபார்க்கலாம்."
+    },
+    verify: {
+      en: "The side FD spans 3 units and the vertical distance down to E is 2 units. The base-height area is 3 square units.",
+      ta: "FD பக்கத்தின் நீளம் 3 அலகுகள். அங்கிருந்து E வரையிலான கீழ்நோக்கிய செங்குத்துத் தொலைவு 2 அலகுகள். அடிப்பக்கம், உயரம் மூலம் பெறும் பரப்பு 3 சதுர அலகுகள்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Read vertices F, E and D", ta: "F, E, D முனைப்புள்ளிகளைக் கண்டறிதல்" } },
+      { indexes: [1, 2], marks: 1, title: { en: "Calculate the triangle area", ta: "முக்கோணப் பரப்பைக் கணக்கிடுதல்" } }
+    ]
+  },
+  'c10-5-ex5-1-q11-iii': {
+    understand: {
+      en: "The lower quadrilateral follows B, C, E and G around the boundary. The triangles above it do not count toward its area.",
+      ta: "கீழுள்ள நாற்கரத்தின் எல்லை B, C, E, G வழியே செல்கிறது. அதற்கு மேலுள்ள முக்கோணங்கள் அதன் பரப்பில் சேராது."
+    },
+    plan: {
+      en: "Use the four indicated vertices in boundary order. Keep the decimal coordinates through the multiplication and round only the final area if needed.",
+      ta: "குறிக்கப்பட்ட நான்கு முனைப்புள்ளிகளையும் எல்லை வரிசையில் எடுத்துக்கொள்க. பெருக்கல்களில் தசம ஆயத்தொலைகளை அப்படியே பயன்படுத்துக. தேவையெனில் இறுதிப் பரப்பை மட்டும் முழுமையாக்குக."
+    },
+    verify: {
+      en: "Split the quadrilateral along BE. The double areas of the two triangles are 12.5 and 15.25. Their half-sum is exactly 13.875 square units.",
+      ta: "BE வழியாக நாற்கரத்தைப் பிரிக்கவும். இரு முக்கோணங்களின் இருமடங்குப் பரப்புகள் 12.5, 15.25. அவற்றின் கூட்டுத்தொகையில் பாதி சரியாக 13.875 சதுர அலகுகள்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Read the four boundary vertices", ta: "எல்லையிலுள்ள நான்கு முனைப்புள்ளிகளைக் கண்டறிதல்" } },
+      { indexes: [1, 2], marks: 1, title: { en: "Calculate the quadrilateral area", ta: "நாற்கரத்தின் பரப்பைக் கணக்கிடுதல்" } }
+    ]
+  },
   'c10-5-ex5-5-q1': {
     understand: {
       en: "Two vertices lie on the horizontal axis and the third is five units below it.",

@@ -26,3 +26,56 @@ All nine routes were compared with page images of 2025 English printed p. 46 / P
 Independent verification checked the 4 ↔ 6 units digit recurrence and the factor of 10 for Q1 and Q2. Trial divisibility gave 10101 for Q3. Reconstructing the prime products with exact integer arithmetic gave 13824 and 113400 for Q4 and Q5. Independent common-divisor and common-multiple searches gave 34 and 2040 for Q6. Descending search from 999999 found 999720 for Q7. Exhaustive positive-candidate search through 3647 confirmed both interpretations of Q8. Divisibility by every number from 1 to 10 gave 2520 as the first common multiple for Q9. Strict KaTeX validated 46 scored or localized display instances. The existing Exercise 2.2 math and source release test passed.
 
 ECHO preserves the five-mark March 2025 Q31 exact match for Q5 and the one-mark March 2024 Q3 exact match for Q9. Other stage marks are suggested practice. None of these nine prompts requires a figure. Human Tamil editorial review remains pending.
+## Exercise 2.3 checkpoint
+
+All 14 student routes were compared with both 2025 PDF page images. In English, Q1(i–v) and Q2–Q9 are on printed p. 51 / PDF p. 57, and Q10 continues on printed p. 52 / PDF p. 58. In Tamil, all are on printed p. 52 / PDF p. 58. TRACE's English section locator omits Q10's continuation page. The canonical prompt's last sentence for Q7 substitutes a modern English phrasing for the printed sentence. The weekday and day count agree, and the source wording discrepancy remains for a separate fidelity correction. Q10 uses the offset printed in the problem, four hours and thirty minutes, with no external clock assumptions.
+
+| Routes | Independent verification |
+| --- | --- |
+| Q1(i–v) | Exhaustive checking over the first applicable residue classes established least positive values 7, 5, 2, 7 and 2. In part (iv) only multiples of 7 give an integer quotient. |
+| Q2 | Substitution into the original expression confirms remainder 3. Its difference for any congruent input is 7 times a multiple of 17. |
+| Q3 and Q4 | Checked every residue class, including negative representatives. Solutions are x congruent to 2 modulo 6 and x congruent to 8 modulo 11 respectively. |
+| Q5–Q7 | Exact cyclic arithmetic gives 11 a.m., 8 a.m. and Friday. |
+| Q8 | Factoring the difference of two powers independently establishes divisibility by 7 for every positive exponent. BigInt checks agreed for exponents 1–80. |
+| Q9 | Exact BigInt calculation gives remainder 2. |
+| Q10 | Converting departure to London time first and adding 660 elapsed minutes gives Monday 06:00. |
+
+Strict KaTeX validated 37 scored or localized display instances. The existing modular arithmetic release test passed. ECHO gives two marks for Q1(i)'s exact March 2026 Q17 match. Other marks are suggested practice. None of these 14 prompts requires a textbook figure. Human Tamil editorial review remains pending.
+## Exercise 2.4 checkpoint
+
+The English 2025 source is printed p. 55 / PDF p. 61. The Tamil 2025 source is printed p. 56 / PDF p. 62. Both images were inspected for all six numbered questions and their thirteen tasks. The existing Q1 student route groups parts (i)–(iii), so the section has eleven routes. The original canonical content and route identities are retained. There are no textbook figure dependencies.
+
+| Record | Independent mathematical review |
+| --- | --- |
+| Q1(i–iii) | Directly recomputed the first six terms under the observed power-of-three, constant difference and indexed-fraction patterns. The continuation gives (216, 648, 1944), (−7, −11, −15) and (4/25, 5/36, 6/49). |
+| Q2(i–iii) | Reversed the cube and square formulas by adding the subtracted constants. For alternating products, checked parity and evaluated the unsigned product of consecutive integers. |
+| Q3(i–iii) | Substituted the initial indices into the square-plus-one, one-minus-reciprocal and arithmetic-progressions formulas. The values reproduce each printed prefix. As with any finite prefix, other continuations can exist without further constraints. |
+| Q4(i–ii) | Exact cross-products confirm 15/4 and 13/3. Factoring 4 minus the square confirms −12 and −117. |
+| Q5 | Both denominator and numerator independently recomputed using the appropriate parity branch yield 63/11 and 225/31. |
+| Q6 | Reversed each recurrence step by subtracting twice the preceding term from the later term, recovering the correct older term throughout the list 1, 1, 3, 7, 17, 41. |
+
+ECHO gives two marks for the whole Q4(i) route in the July 2026 supplementary paper, Q17. Remaining marks are suggested practice. Strict KaTeX passed the scored and localized displays, and the existing Exercise 2.4 staging validation passed. Independent human Tamil editorial review remains pending.
+## Exercise 2.5 and Example 2.30 checkpoint
+
+The 2025 English Exercise 2.5 Q1–Q2 appear on printed p. 61 / PDF p. 67 and Q3–Q14 on printed p. 62 / PDF p. 68. The 2025 Tamil Q1–Q8 appear on printed p. 62 / PDF p. 68 and Q9–Q14 on printed p. 63 / PDF p. 69. The existing TRACE Tamil section locator lists p. 68 only. Both English and Tamil page images were checked. The same images establish Example 2.30 on English printed p. 61 and Tamil printed p. 62. All 21 exercise student routes and Example 2.30 use the existing canonical source identities and working, with supplemental bilingual reasoning and formula typesetting. No prompt requires a textbook figure.
+
+| Record | Independent mathematical review |
+| --- | --- |
+| Q1(i–v) | Comparable integer or rational differences give −2, inconsistent fractions, 4, one-third, and inconsistent alternating signed differences. |
+| Q2(i–iii) | Generating the first four terms from the supplied first term and common difference gives 5, 11, 17, 23; 7, 2, −3, −8; and 3/4, 5/4, 7/4, 9/4. The comma-separated sequences correspond to the given values exactly. |
+| Q3(i–ii) | Directly evaluating the two first terms and then comparing successive values yields first term and difference pairs (−1, 2) and (−3, −7). |
+| Q4–Q6 | The nineteenth term is −83, −54 occurs at position 15, and indexing the thirty values gives middle terms 93 and 99. |
+| Q7–Q9 | Expansion gives a as −23 times the common difference in Q7. Substitution verifies 7, 14, 21 when k is 4 in Q8, and exact adjacent differences verify x, y and z as 3, 17 and 31 in Q9. |
+| Q10–Q11 | Direct generation gives 78 seats at position 30. The increasing sequence 2, 9, 16 and its reverse both have sum 27 and product 288. |
+| Q12 | Equal step differences relate the scaled sixth and eighth terms. Advancing the same steps gives 10 to 14 for the ninth and thirteenth, reduced to 5 to 7. The given ratio requires a nonzero denominator before cancellation. |
+| Q13–Q14 | The five-day change is 3 °C per day and the two temperature group sums recompute to 0 °C and 18 °C. After 29 salary-and-expense adjustments, savings are ₹19,400 monthly. After 30 adjustments they are ₹20,000, at the start of year 31. |
+| Example 2.30 | Exact arithmetic gives sum 207, smaller product 4623 and common difference 2 for the three amounts ₹67, ₹69 and ₹71. |
+
+ECHO's exact July 2024 supplementary Q28 match supplies two marks for Q5. Its exact July 2026 supplementary Q31 match supplies five marks for Example 2.30. All other marks are suggested practice. Strict KaTeX passed for 67 scored and localized display instances. The existing Exercise 2.5 release validation passed. Human Tamil editorial review remains pending.
+## Exercise 2.6 checkpoint
+
+The complete English exercise appears on 2025 printed p. 67 / PDF p. 73. In Tamil, Q1–Q9 are on printed p. 67 / PDF p. 73 and Q10–Q12 on printed p. 68 / PDF p. 74. Both books were inspected from page images. TRACE's Tamil section locator lists only PDF p. 74. The 13 existing routes collectively cover all 16 printed tasks through grouped parts in Q1, Q8 and Q10. None of the exercise prompts requires a textbook figure.
+
+Independent exact checks validated both Q1 mixed groups and endpoint sums, term counts, direct integer sums, cash and instalment totals, bracket and denominator algebra, the full formula on a grid of small m and n values, and the exact weighted symbolic coefficients in Q12. The latter now shows the condition that its common denominator must be nonzero. Q7 is interpreted as excluding the bounding integers, as in both original prompts. The independent sum of the three allowed residue classes confirms 168,448.
+
+Strict KaTeX validated 38 scored or localized displays, and the existing Exercise 2.6 release test passed. No exact whole-route ECHO marks are recorded for these routes, so each uses suggested practice marks. Human Tamil editorial review remains pending.

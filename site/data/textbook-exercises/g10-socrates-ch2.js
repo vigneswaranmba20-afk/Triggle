@@ -7,6 +7,11 @@
   const display = (latex, fallback) => ({latex, fallback, display: true});
   const parity = display(String.raw`n = 2k \quad\text{அல்லது}\quad n = 2k + 1`, 'n = 2k அல்லது n = 2k + 1');
 
+  const progression = (understand, plan, verify, stages, working) => ({
+    understand: bilingual(...understand), plan: bilingual(...plan), verify: bilingual(...verify),
+    stages, ...(working ? {working} : {})
+  });
+
   window.TriggleG10SocratesChapter2 = {
     'c10-2-ex2-1-q1': {
       understand: bilingual(
@@ -453,6 +458,780 @@
         stage([0, 1, 2, 3], 1, 'Find the least common multiple of 1 to 10', '1 முதல் 10 வரையிலான எண்களின் மீ.சி.ம. காண்க')
       ]
     },
+    'c10-2-ex2-3-q1-i': {
+      historicalMarks: 2,
+      understand: bilingual(
+        'The congruence asks for a positive integer x whose difference from 71 is divisible by 8. We want the least such integer.',
+        '71-க்கும் மிகை முழு எண் x-க்கும் உள்ள வித்தியாசம் 8 ஆல் வகுபட வேண்டும். அவ்வாறு அமையும் மிகச்சிறிய எண்ணைக் காண்க.'
+      ),
+      plan: bilingual(
+        'Divide 71 by 8. The remainder is the representative between zero and seven. A nonzero remainder is already the least positive member of its congruence class.',
+        '71-ஐ 8 ஆல் வகுக்கவும். மீதி பூச்சியத்திற்கும் ஏழிற்கும் இடையில் உள்ள மட்டு மதிப்பு. மீதி பூச்சியமல்லாவிட்டால் அதுவே அதன் ஒருங்கிசைவு வகுப்பின் மிகச்சிறிய மிகை எண்.'
+      ),
+      verify: bilingual(
+        'Subtracting 7 from 71 gives 64, which is eight groups of 8. The previous representative is −1, so none of the positive integers below 7 belongs to this class.',
+        '71-இலிருந்து 7-ஐக் கழித்தால் 64. அது 8-இன் எட்டு மடங்கு. இதற்கு முந்தைய ஒருங்கிசைவு மதிப்பு −1. ஆகவே 7-க்குக் கீழ் உள்ள எந்த மிகை முழுவும் இந்த வகுப்பில் இல்லை.'
+      ),
+      stages: [
+        stage([0], 1, 'Find the remainder modulo 8', 'மட்டு 8-இன் மீதியைக் காண்க'),
+        stage([1], 1, 'Choose the least positive representative', 'மிகச்சிறிய மிகை ஒருங்கிசைவு மதிப்பைத் தேர்ந்தெடுக்கவும்')
+      ]
+    },
+    'c10-2-ex2-3-q1-ii': {
+      understand: bilingual(
+        'Adding x to 78 must leave a remainder of 3 when divided by 5. The word positive excludes zero from the requested answer.',
+        '78 உடன் x-ஐக் கூட்டிக் கிடைக்கும் எண்ணை 5 ஆல் வகுத்தால் மீதி 3 இருக்க வேண்டும். மிகை என்ற சொல் விடையில் பூச்சியத்தை விலக்குகிறது.'
+      ),
+      plan: bilingual(
+        'Replace 78 by its remainder modulo 5. It already has the target remainder, so the added x must consist of whole groups of 5. Choose the first positive multiple.',
+        '78-க்குப் பதிலாக 5 ஆல் வகுத்த அதன் மீதியை எடுத்துக்கொள்ளவும். அந்த மீதியே தேவையானது என்பதால் கூடுதலாகச் சேரும் x முழுமையான 5 குழுக்களைக் கொண்டிருக்க வேண்டும். முதல் மிகை மடங்கைத் தேர்ந்தெடுக்கவும்.'
+      ),
+      verify: bilingual(
+        'Adding 5 gives 83, which leaves 3 upon division by 5. Adding any of 1 through 4 would change the remainder, so no smaller positive candidate works.',
+        '5-ஐக் கூட்டினால் 83. அதை 5 ஆல் வகுத்தால் மீதி 3. 1 முதல் 4 வரை எதைக் கூட்டினாலும் மீதி மாறும். எனவே அதைவிடச் சிறிய மிகை விடை இல்லை.'
+      ),
+      stages: [
+        stage([0, 1], 1, 'Reduce the left-hand side modulo 5', 'இடப்பக்கத்தை மட்டு 5-இல் சுருக்குக'),
+        stage([2], 1, 'Exclude zero and take the first multiple', 'பூச்சியத்தை விலக்கி முதல் மிகை மடங்கை எடுக்கவும்')
+      ]
+    },
+    'c10-2-ex2-3-q1-iii': {
+      understand: bilingual(
+        'The quantity x plus 3 has to land in the same class as 89 modulo 4. Moving the added 3 changes the class for x itself.',
+        'x உடன் 3 கூட்டிய கோவை 89-உடன் மட்டு 4-இல் ஒருங்கிசைவாக இருக்க வேண்டும். சேர்க்கப்பட்ட 3-ஐ மறுபக்கம் கொண்டுசென்றால் x-க்கான மட்டு மதிப்பு மாறும்.'
+      ),
+      plan: bilingual(
+        'Find the remainder of 89. Subtract 3 from that remainder and add a full group of 4 as needed to get the smallest positive representative.',
+        '89-ஐ 4 ஆல் வகுத்த மீதியைக் காண்க. அந்த மீதியிலிருந்து 3-ஐக் கழிக்கவும். மிகச்சிறிய மிகை மதிப்பைப் பெறத் தேவையானால் 4 என்ற ஒரு முழுக் குழுவைக் கூட்டுக.'
+      ),
+      verify: bilingual(
+        'For x equal to 2, x plus 3 is 5, and both 5 and 89 leave 1 modulo 4. Trying the only smaller positive integer, 1, gives a sum of 4 with remainder zero.',
+        'x என்பது 2 எனில் x உடன் 3 கூட்டினால் 5. 5, 89 ஆகிய இரண்டையும் 4 ஆல் வகுத்தால் மீதி 1. அதைவிடச் சிறிய ஒரே மிகை முழு 1-ஐ எடுத்தால் கூடுதல் 4, மீதி பூச்சியம்.'
+      ),
+      stages: [
+        stage([0, 1], 1, 'Isolate the residue of x', 'x-இன் மட்டு மதிப்பைத் தனியாகக் காண்க'),
+        stage([2], 1, 'Select and test the least positive value', 'மிகச்சிறிய மிகை மதிப்பைத் தேர்ந்தெடுத்துச் சோதிக்கவும்')
+      ]
+    },
+    'c10-2-ex2-3-q1-iv': {
+      understand: bilingual(
+        'The congruence compares 96 with the integer quotient x divided by 7. That quotient must be an integer, so acceptable x values are positive multiples of 7.',
+        'ஒருங்கிசைவு 96-ஐ x-ஐ 7 ஆல் வகுக்கும் முழு ஈவுடன் ஒப்பிடுகிறது. ஈவு முழு எண்ணாக இருக்க வேண்டும் என்பதால் ஏற்கத்தக்க x மதிப்புகள் 7-இன் மிகை மடங்குகள்.'
+      ),
+      plan: bilingual(
+        'Name the quotient k and solve for its least positive value modulo 5. Multiplication by positive 7 preserves order, so the smallest available k also gives the smallest x.',
+        'ஈவுக்கு k எனப் பெயரிட்டு மட்டு 5-இல் அதன் மிகச்சிறிய மிகை மதிப்பைக் காண்க. மிகை எண் 7 ஆல் பெருக்கினாலும் வரிசை மாறாது. எனவே மிகச்சிறிய k மதிப்பே மிகச்சிறிய x மதிப்பைத் தரும்.'
+      ),
+      verify: bilingual(
+        'At x equal to 7 the quotient is 1, and 96 minus 1 equals 95, a multiple of 5. Every positive integer below 7 fails the requirement that the quotient be integral.',
+        'x என்பது 7 எனில் ஈவு 1. 96-இலிருந்து 1-ஐக் கழித்தால் 95 என்ற 5-இன் மடங்கு கிடைக்கிறது. 7-க்குக் கீழ் உள்ள எந்த மிகை முழுவையும் 7 ஆல் வகுத்தால் முழு ஈவு கிடைக்காது.'
+      ),
+      stages: [
+        stage([0, 1], 1, 'Find the least qualifying integer quotient', 'பொருந்தும் மிகச்சிறிய முழு ஈவைக் காண்க'),
+        stage([2], 1, 'Recover the least positive x', 'மிகச்சிறிய மிகை x-ஐக் காண்க')
+      ]
+    },
+    'c10-2-ex2-3-q1-v': {
+      understand: bilingual(
+        'We need the smallest positive x whose product with 5 has remainder 4 modulo 6. This asks for only the first positive solution, while Exercise 2.3 Question 3 asks for the entire solution class.',
+        '5 உடன் பெருக்கி 6 ஆல் வகுக்கும்போது மீதி 4 கிடைக்கும் மிகச்சிறிய மிகை x-ஐக் காண வேண்டும். இங்கு முதல் மிகைத் தீர்வு மட்டுமே தேவை. பயிற்சி 2.3-இன் மூன்றாம் வினாவில் தீர்வு வகுப்பு முழுவதும் கேட்கப்படுகிறது.'
+      ),
+      plan: bilingual(
+        'Modulo 6, the coefficient 5 can be replaced by minus one. Negate the resulting congruence and use the smallest positive representative of the residue.',
+        'மட்டு 6-இல் கெழு 5-க்குப் பதிலாக எதிர்ம ஒன்று எடுத்துக்கொள்ளலாம். கிடைத்த ஒருங்கிசைவின் இருபக்கக் குறிகளையும் மாற்றி மிகச்சிறிய மிகை மட்டு மதிப்பை எடுத்துக்கொள்ளவும்.'
+      ),
+      verify: bilingual(
+        'Twice 5 gives 10, which has remainder 4 modulo 6. The value 1 would instead give remainder 5. Every further solution increases x by a multiple of 6.',
+        '5-இன் இருமடங்கு 10. அதை 6 ஆல் வகுத்தால் மீதி 4. x என்பது 1 எனில் மீதி 5. மேலும் கிடைக்கும் ஒவ்வொரு தீர்வும் x-ஐ 6-இன் மடங்கால் அதிகரிக்கும்.'
+      ),
+      stages: [
+        stage([0, 1], 1, 'Replace the coefficient and isolate x', 'கெழுவை மாற்றி x-ஐத் தனியாக்குக'),
+        stage([2], 1, 'Test the smallest positive solution', 'மிகச்சிறிய மிகைத் தீர்வைச் சோதிக்கவும்')
+      ]
+    },
+    'c10-2-ex2-3-q2': {
+      understand: bilingual(
+        'The value of x is unknown, but its remainder modulo 17 is known. We need the remainder of a different expression built from x.',
+        'x-இன் மதிப்பு தெரியாது. ஆனால் 17 ஆல் வகுத்த அதன் மீதி தெரியும். x-ஐக் கொண்டு அமைந்த வேறொரு கோவையின் மீதியைக் காண வேண்டும்.'
+      ),
+      plan: bilingual(
+        'Replace x by 13 within the expression. The difference between the two inputs is a multiple of 17, so multiplying by 7 still gives a multiple of 17 as the difference.',
+        'கோவையில் x-க்குப் பதிலாக 13-ஐப் பிரதியிடுக. இரு உள்ளீடுகளின் வித்தியாசம் 17-இன் மடங்கு. அதனை 7 ஆல் பெருக்கினாலும் வித்தியாசம் 17-இன் மடங்காகவே இருக்கும்.'
+      ),
+      verify: bilingual(
+        'Two valid inputs are 13 and 30. The expressions give 88 and 207. Their difference is 119, a multiple of 17, and both leave remainder 3.',
+        '13, 30 இரண்டும் பொருந்தும் உள்ளீடுகள். கோவை மதிப்புகள் 88, 207. அவற்றின் வித்தியாசம் 119 என்ற 17-இன் மடங்கு. இரண்டையும் 17 ஆல் வகுத்தால் மீதி 3.'
+      ),
+      stages: [
+        stage([0, 1], 1, 'Replace x by its known residue', 'x-க்குப் பதிலாக அதன் தெரிந்த மட்டு மதிப்பைப் பயன்படுத்துக'),
+        stage([2], 1, 'Reduce the result modulo 17', 'விடையை மட்டு 17-இல் சுருக்குக')
+      ]
+    },
+    'c10-2-ex2-3-q3': {
+      understand: bilingual(
+        'To solve a congruence means to determine every integer x that works. Positive, zero and negative candidates can all be considered until the congruence rules them in or out.',
+        'ஒரு ஒருங்கிசைவுக்குத் தீர்வு காண்பது என்பது பொருந்தும் அனைத்து முழு எண்களையும் காண்பது. மிகை, பூச்சியம், எதிர்மம் என எல்லா முழுக்களையும் எடுத்துக்கொண்டு எவை பொருந்துகின்றன என்று காணலாம்.'
+      ),
+      plan: bilingual(
+        'Replace 5 by minus one modulo 6, then negate both sides. Convert the resulting residue class to a formula using an arbitrary integer multiple of 6.',
+        'மட்டு 6-இல் 5-க்குப் பதிலாக எதிர்ம ஒன்றைப் பயன்படுத்தி, இருபக்கக் குறிகளையும் மாற்றுக. கிடைத்த மட்டு வகுப்பை 6-இன் தன்னிச்சையான முழு மடங்கைக் கொண்டு ஒரு சூத்திரமாக எழுதுக.'
+      ),
+      verify: bilingual(
+        'In the solution family, raising x by 6 raises the left side by 30, which is divisible by 6. Lowering x by 6 works for the same reason. For example, both 2 and −4 give remainder 4.',
+        'தீர்வு குடும்பத்தில் x-ஐ 6 அதிகரித்தால் இடப்பக்கம் 30 அதிகரிக்கும். 30 என்பது 6-இன் மடங்கு. அதே காரணத்தால் x-ஐ 6 குறைத்தாலும் பொருந்தும். எடுத்துக்காட்டாக 2, −4 இரண்டுமே மீதி 4-ஐத் தருகின்றன.'
+      ),
+      stages: [
+        stage([0, 1], 1, 'Find the residue class of x', 'x-இன் மட்டு வகுப்பைக் காண்க'),
+        stage([2], 1, 'Write every integer solution', 'அனைத்து முழுத் தீர்வுகளையும் எழுதுக')
+      ]
+    },
+    'c10-2-ex2-3-q4': {
+      understand: bilingual(
+        'The expression three times x minus 2 must be a multiple of 11. x may be any integer. We need a rule for all such x.',
+        'x-இன் மும்மடங்கிலிருந்து 2-ஐக் கழித்த கோவை 11-இன் மடங்காக இருக்க வேண்டும். x எந்த முழுவாகவும் இருக்கலாம். பொருந்தும் எல்லா x மதிப்புகளுக்குமான விதி தேவை.'
+      ),
+      plan: bilingual(
+        'Move 2 to the right. Multiplying by 4 makes the coefficient 12, which behaves like 1 modulo 11. The resulting residue class is the entire solution set.',
+        '2-ஐ வலப்புறம் கொண்டு செல்லவும். 4 ஆல் பெருக்கினால் கெழு 12. மட்டு 11-இல் அது 1 போலச் செயல்படும். கிடைக்கும் மட்டு வகுப்பே முழுத் தீர்வுக் கணம்.'
+      ),
+      verify: bilingual(
+        'For x equal to 8 the expression is 22. Each step of 11 in x changes the expression by 33. Conversely, if two values work, 11 must divide three times their difference, and therefore must divide the difference itself.',
+        'x என்பது 8 எனில் கோவை மதிப்பு 22. x-இல் ஒவ்வொரு 11 மாற்றமும் கோவையில் 33 மாற்றத்தைத் தரும். மறுதலையாக, இரு மதிப்புகள் பொருந்தினால் அவற்றின் வித்தியாசத்தின் மும்மடங்கை 11 வகுக்க வேண்டும். எனவே அந்த வித்தியாசத்தையே 11 வகுக்கும்.'
+      ),
+      stages: [
+        stage([0, 1], 1, 'Use the modular inverse of 3', '3-இன் மட்டு பெருக்கல் நேர்மாற்றைப் பயன்படுத்துக'),
+        stage([2], 1, 'Test the representative value', 'மட்டு மதிப்பைச் சோதிக்கவும்')
+      ]
+    },
+    'c10-2-ex2-3-q5': {
+      understand: bilingual(
+        'The starting clock time is 7 in the morning. After a whole number of 24-hour days, the date changes but the clock time returns to the same hour.',
+        'தொடக்கக் கடிகார நேரம் காலை 7 மணி. 24 மணி நேரம் கொண்ட முழு நாள்கள் கடந்தால் தேதி மாறும். ஆனால் கடிகாரத்தில் அதே மணி நேரம் மீண்டும் வரும்.'
+      ),
+      plan: bilingual(
+        'Split 100 hours into four whole days and the remaining hours. Move forward only by the remaining hours to find the requested clock time.',
+        '100 மணி நேரத்தை நான்கு முழு நாள்களாகவும் மீதமுள்ள மணி நேரங்களாகவும் பிரிக்கவும். வேண்டிய கடிகார நேரத்தைக் காண மீதமுள்ள மணி நேரங்கள் மட்டும் முன்னோக்கிச் செல்லவும்.'
+      ),
+      verify: bilingual(
+        'Counting back four hours from 11 in the morning takes us to 7 in the morning. Adding those four hours to four complete days gives 100 hours exactly.',
+        'காலை 11 மணியிலிருந்து நான்கு மணி நேரம் பின்னோக்கிச் சென்றால் காலை 7 கிடைக்கும். அந்த நான்கு மணி நேரத்துடன் நான்கு முழு நாள்களைக் கூட்டினால் சரியாக 100 மணி நேரம்.'
+      ),
+      stages: [
+        stage([0], 1, 'Remove the whole days', 'முழு நாள்களைப் பிரிக்கவும்'),
+        stage([1], 1, 'Add the remaining hours', 'மீதமுள்ள மணி நேரங்களைக் கூட்டுக')
+      ]
+    },
+    'c10-2-ex2-3-q6': {
+      understand: bilingual(
+        'The starting time is 11 at night and the question asks for an earlier time. Reading the time as 23:00 avoids confusing the two appearances of 11 on a 12-hour clock.',
+        'தொடக்க நேரம் இரவு 11 மணி. அதற்கு முந்தைய நேரத்தைக் கேட்கிறது. 23:00 என 24 மணி முறையில் படித்தால் 12 மணி கடிகாரத்தில் வரும் இரு 11 நேரங்களையும் குழப்பாமல் கணக்கிடலாம்.'
+      ),
+      plan: bilingual(
+        'Convert the starting time to 24-hour notation and subtract 15 hours. The result is above zero, so the earlier time is still on the same calendar day.',
+        'தொடக்க நேரத்தை 24 மணி முறைக்கு மாற்றி 15 மணி நேரத்தைக் கழிக்கவும். விடை பூச்சியத்தைவிட அதிகம் என்பதால் முந்தைய நேரமும் அதே நாளில் உள்ளது.'
+      ),
+      verify: bilingual(
+        'From 8 in the morning to noon is four hours. From noon to 11 at night is eleven more. Together they give the required 15 hours.',
+        'காலை 8 மணியிலிருந்து நண்பகல் வரை நான்கு மணி நேரம். நண்பகலிலிருந்து இரவு 11 மணி வரை மேலும் பதினொரு மணி நேரம். மொத்தம் தேவையான 15 மணி நேரம்.'
+      ),
+      working: {
+        0: {math: display(String.raw`11\,\text{p.m.}=23{:}00`, '11 p.m. = 23:00.')}
+      },
+      stages: [
+        stage([0], 1, 'Read the time in the 24-hour clock', 'நேரத்தை 24 மணி முறையில் எழுதுக'),
+        stage([1], 1, 'Subtract 15 hours', '15 மணி நேரத்தைக் கழிக்கவும்')
+      ]
+    },
+    'c10-2-ex2-3-q7': {
+      understand: bilingual(
+        'Tuesday is the starting point. The first day after Tuesday is Wednesday, so count forward from Tuesday without counting Tuesday itself as day one.',
+        'செவ்வாய்க்கிழமை தொடக்க நாள். செவ்வாய்க்கு அடுத்த முதல் நாள் புதன்கிழமை. எனவே செவ்வாயையே முதல் நாளாக எண்ணாமல் முன்னோக்கி எண்ணுக.'
+      ),
+      plan: bilingual(
+        'A whole week returns to the same weekday. Divide 45 by 7 and use only the remaining three days to move forward from Tuesday.',
+        'ஒரு முழு வாரம் கடந்தால் அதே கிழமை மீண்டும் வரும். 45-ஐ 7 ஆல் வகுத்து எஞ்சிய மூன்று நாள்கள் மட்டும் செவ்வாயிலிருந்து முன்னோக்கிச் செல்லவும்.'
+      ),
+      verify: bilingual(
+        'After 42 days it is again Tuesday. The next three days are Wednesday, Thursday and Friday, in that order. The destination is Friday.',
+        '42 நாள்களுக்குப் பின் மீண்டும் செவ்வாய்க்கிழமை. அதற்கடுத்த மூன்று நாள்கள் முறையே புதன், வியாழன், வெள்ளி. ஆகவே அவர் வெள்ளிக்கிழமை வருவார்.'
+      ),
+      working: {
+        1: {math: display(String.raw`\text{Tuesday}\xrightarrow{3\,\text{days}}\text{Friday}`, 'Tuesday plus 3 days is Friday.')}
+      },
+      stages: [
+        stage([0], 1, 'Remove the whole weeks', 'முழு வாரங்களைப் பிரிக்கவும்'),
+        stage([1], 1, 'Count the remaining weekdays', 'எஞ்சிய கிழமைகளை எண்ணுக')
+      ]
+    },
+    'c10-2-ex2-3-q8': {
+      understand: bilingual(
+        'We are proving a divisibility statement for every positive integer exponent. The two bases differ by 7, which is the divisor we need.',
+        'ஒவ்வொரு மிகை முழு அடுக்குக்குறிக்கும் வகுபடும் பண்பை நிறுவ வேண்டும். இரு அடிகளின் வித்தியாசம் 7. அதுவே தேவையான வகுத்தி.'
+      ),
+      plan: bilingual(
+        'The powers of 9 and 2 have the same remainder modulo 7 because their bases do. Substitute that common residue into the expression, then collect the two terms.',
+        '9, 2 ஆகிய அடிகள் மட்டு 7-இல் ஒருங்கிசைவாக இருப்பதால் அவற்றின் அடுக்குகளும் ஒரே மீதியைத் தரும். அந்தப் பொது மட்டு மதிப்பைக் கோவையில் பிரதியிட்டு இரு உறுப்புகளையும் ஒன்று சேர்க்கவும்.'
+      ),
+      verify: bilingual(
+        'As an alternative, split the expression into six times the difference of the powers and seven times the power of 2. The difference of the powers is divisible by the difference of their bases, 7. Both pieces are therefore multiples of 7.',
+        'வேறு ஒரு சரிபார்ப்பாக, அடுக்குகளின் வித்தியாசத்தின் ஆறு மடங்கு மற்றும் 2-இன் அடுக்கின் ஏழு மடங்கு எனக் கோவையைப் பிரிக்கலாம். அடுக்குகளின் வித்தியாசம் அவற்றின் அடிகளின் வித்தியாசமான 7 ஆல் வகுபடும். ஆகவே இரு பகுதிகளும் 7-இன் மடங்குகள்.'
+      ),
+      stages: [
+        stage([0], 1, 'Match the two powers modulo 7', 'இரு அடுக்குகளையும் மட்டு 7-இல் பொருத்துக'),
+        stage([1, 2], 1, 'Show the whole expression has remainder zero', 'முழுக் கோவையின் மீதி பூச்சியம் என நிறுவுக')
+      ]
+    },
+    'c10-2-ex2-3-q9': {
+      understand: bilingual(
+        'The exponent 81 is too large to make direct multiplication convenient. We only need the remainder after division by 17, so we can work with small residues.',
+        'அடுக்குக்குறி 81 என்பதால் நேரடிப் பெருக்கல் வசதியாக இருக்காது. 17 ஆல் வகுத்த மீதி மட்டுமே தேவை. எனவே சிறிய மட்டு மதிப்புகளை வைத்துக் கணக்கிடலாம்.'
+      ),
+      plan: bilingual(
+        'The fourth power of 2 is one below 17. Squaring its residue gives 1 for the eighth power. Break the exponent into groups of eight plus one remaining power.',
+        '2-இன் நான்காம் அடுக்கு 17-ஐ விட ஒன்று குறைவு. அதன் மட்டு மதிப்பை வர்க்கப்படுத்தினால் எட்டாம் அடுக்கின் மட்டு மதிப்பு 1. அடுக்குக்குறியை எட்டு எட்டாகப் பிரித்து எஞ்சிய ஒரு அடுக்கையும் எடுத்துக்கொள்ளவும்.'
+      ),
+      verify: bilingual(
+        'The direct value 256 for the eighth power is one more than fifteen groups of 17. Ten such residue-one factors do not change the final factor of 2.',
+        'எட்டாம் அடுக்கின் நேரடி மதிப்பு 256. அது 17-இன் பதினைந்து மடங்கைவிட ஒன்று அதிகம். மீதி 1 கொண்ட அத்தகைய பத்து காரணிகளால் கடைசிக் காரணி 2 மாறாது.'
+      ),
+      stages: [
+        stage([0, 1], 1, 'Find a power with remainder one', 'மீதி ஒன்று தரும் அடுக்கைக் காண்க'),
+        stage([2], 1, 'Use the exponent 81 and find its remainder', 'அடுக்குக்குறி 81-ஐப் பிரித்து மீதியைக் காண்க')
+      ]
+    },
+    'c10-2-ex2-3-q10': {
+      understand: bilingual(
+        'The departure is a Sunday night Chennai clock reading. The duration measures elapsed time. The stated difference between the two clocks is four and a half hours, or four hours and thirty minutes.',
+        'புறப்படும் நேரம் சென்னை கடிகாரத்தில் ஞாயிறு இரவு. பயண நேரம் என்பது கடந்த நேரம். இரு கடிகாரங்களுக்கும் உள்ள கொடுக்கப்பட்ட வித்தியாசம் நான்கரை மணி நேரம். அதாவது நான்கு மணி முப்பது நிமிடங்கள்.'
+      ),
+      plan: bilingual(
+        'Add the full duration while keeping the Chennai time scale. Carry over one day when passing midnight. Then subtract the stated difference to change that clock reading to London time.',
+        'சென்னை நேர முறையிலேயே முழுப் பயண நேரத்தையும் கூட்டுக. நள்ளிரவைத் தாண்டும்போது ஒரு நாள் முன்னோக்கிச் செல்லவும். பின்னர் கொடுக்கப்பட்ட நேர வித்தியாசத்தைக் கழித்து லண்டன் நேரத்திற்கு மாற்றுக.'
+      ),
+      verify: bilingual(
+        'Convert the departure first as a second method. Sunday 23:30 in Chennai corresponds to Sunday 19:00 in London. Eleven hours later it is Monday 06:00 in London, confirming the same arrival.',
+        'வேறு முறையில் முதலில் புறப்படும் நேரத்தை மாற்றுக. சென்னையில் ஞாயிறு 23:30 என்பது லண்டனில் ஞாயிறு 19:00. அதிலிருந்து பதினொரு மணி நேரத்திற்குப் பிறகு லண்டனில் திங்கள் 06:00 கிடைக்கிறது. அதே வருகை நேரம் உறுதியாகிறது.'
+      ),
+      working: {
+        0: {math: display(String.raw`\begin{aligned}\text{Sunday }23{:}30+11\,\text{h} &=\text{Monday }10{:}30\end{aligned}`, 'Sunday 23:30 + 11 hours = Monday 10:30 Chennai time.')},
+        1: {math: display(String.raw`\text{Monday }10{:}30-4{:}30=\text{Monday }06{:}00`, 'Monday 10:30 − 4 hours 30 minutes = Monday 06:00 London time.')}
+      },
+      stages: [
+        stage([0], 1, 'Find arrival in Chennai clock time', 'சென்னை கடிகாரத்தில் வருகை நேரத்தைக் காண்க'),
+        stage([1], 1, 'Convert to the London clock', 'லண்டன் கடிகார நேரத்திற்கு மாற்றுக')
+      ]
+    },
+    'c10-2-ex2-4-q1': {
+      understand: bilingual(
+        'The three lists have independent patterns. Look for a constant ratio in the first, a constant difference in the second, and an index-based fraction in the third.',
+        'மூன்று பட்டியல்களும் தனித்தனி அமைப்புகளைக் கொண்டவை. முதலாவதில் மாறாத விகிதம், இரண்டாவதில் மாறாத வித்தியாசம், மூன்றாவதில் இட எண்ணைச் சார்ந்த பின்னம் ஆகியவற்றைக் கவனிக்கவும்.'
+      ),
+      plan: bilingual(
+        'For the first list, multiply each last term by 3. For the second, subtract 4. For the fraction list, increase the numerator by one each time and use the square of the next integer as its denominator.',
+        'முதல் பட்டியலில் ஒவ்வொரு கடைசி உறுப்பையும் 3 ஆல் பெருக்கவும். இரண்டாவதில் 4-ஐக் கழிக்கவும். பின்னப் பட்டியலில் தொகுதியை ஒவ்வொரு முறையும் ஒன்று அதிகரித்து, அத்தொகுதிக்கு அடுத்த முழு எண்ணின் வர்க்கத்தைப் பகுதியாக எழுதுக.'
+      ),
+      verify: bilingual(
+        'Divide the new first-list terms back by 3 or add 4 to the new second-list terms to recover their predecessors. In the fractions, 25, 36 and 49 are the next squares after 16 and the numerators continue with 4, 5 and 6. These are continuations of the observed patterns.',
+        'முதல் பட்டியலின் புதிய உறுப்புகளை 3 ஆல் வகுத்தும் இரண்டாம் பட்டியலின் புதிய உறுப்புகளுடன் 4-ஐக் கூட்டியும் அவற்றுக்கு முந்தைய உறுப்புகளைப் பெறலாம். பின்னங்களில் 16-க்கு அடுத்த வர்க்கங்கள் 25, 36, 49. தொகுதிகள் 4, 5, 6 எனத் தொடர்கின்றன. இவை கொடுக்கப்பட்ட அமைப்புகளின் தொடர்ச்சிகள்.'
+      ),
+      working: {
+        0: {
+          math: display(String.raw`\begin{aligned}72\times3&=216\\216\times3&=648\\648\times3&=1944\end{aligned}`, '72 × 3 = 216. 216 × 3 = 648. 648 × 3 = 1944.')
+        },
+        1: {
+          math: display(String.raw`\begin{aligned}-3-4&=-7\\-7-4&=-11\\-11-4&=-15\end{aligned}`, '−3 − 4 = −7. −7 − 4 = −11. −11 − 4 = −15.')
+        }
+      },
+      answerMath: {
+        en: display(String.raw`\begin{aligned}\text{(i)}\;&216,648,1944\\\text{(ii)}\;&-7,-11,-15\\\text{(iii)}\;&\dfrac4{25},\dfrac5{36},\dfrac6{49}\end{aligned}`, '(i) 216, 648, 1944. (ii) −7, −11, −15. (iii) 4/25, 5/36, 6/49.'),
+        ta: display(String.raw`\begin{aligned}\text{(i)}\;&216,648,1944\\\text{(ii)}\;&-7,-11,-15\\\text{(iii)}\;&\dfrac4{25},\dfrac5{36},\dfrac6{49}\end{aligned}`, '(i) 216, 648, 1944. (ii) −7, −11, −15. (iii) 4/25, 5/36, 6/49.')
+      },
+      stages: [
+        stage([0], 1, '(i) Continue the multiplication pattern', '(i) பெருக்கல் அமைப்பைத் தொடர்க'),
+        stage([1], 1, '(ii) Continue the subtraction pattern', '(ii) கழித்தல் அமைப்பைத் தொடர்க'),
+        stage([2], 1, '(iii) Continue the fractions', '(iii) பின்ன அமைப்பைத் தொடர்க')
+      ]
+    },
+    'c10-2-ex2-4-q2-i': {
+      understand: bilingual(
+        'The subscript tells the position in the list. The first four terms use indices 1 through 4, and the rule subtracts 2 from the cube of each index.',
+        'கீழொட்டு பட்டியலில் உள்ள இடத்தைக் குறிக்கும். முதல் நான்கு உறுப்புகளுக்கு 1 முதல் 4 வரையிலான இட எண்களைப் பயன்படுத்த வேண்டும். ஒவ்வோர் இட எண்ணின் கனத்திலிருந்தும் 2-ஐக் கழிக்க வேண்டும்.'
+      ),
+      plan: bilingual(
+        'Substitute each index individually. Cube it first, then subtract 2. The subtraction applies after the exponent.',
+        'ஒவ்வோர் இட எண்ணையும் தனித்தனியாகப் பிரதியிடுக. முதலில் கனத்தைக் கண்டு பின் 2-ஐக் கழிக்கவும். கழித்தல் அடுக்குக் கணக்கிற்குப் பிறகு செய்யப்படுகிறது.'
+      ),
+      verify: bilingual(
+        'Add 2 back to the four proposed terms. The values become 1, 8, 27 and 64, the cubes of the four required indices.',
+        'கிடைத்த நான்கு உறுப்புகளுடனும் 2-ஐ மீண்டும் கூட்டுக. 1, 8, 27, 64 கிடைக்கும். அவையே வேண்டிய நான்கு இட எண்களின் கனங்கள்.'
+      ),
+      stages: [
+        stage([0, 1], 1, 'Substitute the first three indices', 'முதல் மூன்று இட எண்களைப் பிரதியிடுக'),
+        stage([2], 1, 'Find the fourth term', 'நான்காவது உறுப்பைக் காண்க')
+      ]
+    },
+    'c10-2-ex2-4-q2-ii': {
+      understand: bilingual(
+        'The power of negative one determines the sign. The product of the index and the next index determines the magnitude. Find both for each of the first four positions.',
+        'எதிர்ம ஒன்றின் அடுக்கு குறியைத் தீர்மானிக்கிறது. இட எண்ணையும் அதற்கு அடுத்த எண்ணையும் பெருக்கினால் உறுப்பின் அளவு கிடைக்கும். முதல் நான்கு இடங்களுக்கும் இரண்டையும் காண்க.'
+      ),
+      plan: bilingual(
+        'An odd index makes the exponent even, so its term is positive. An even index makes the exponent odd, so its term is negative. Then multiply each index by its successor.',
+        'ஒற்றை இட எண்ணுக்கு அடுக்குக்குறி இரட்டை. எனவே அதன் உறுப்பு மிகை. இரட்டை இட எண்ணுக்கு அடுக்குக்குறி ஒற்றை. எனவே அதன் உறுப்பு எதிர்மம். பின் ஒவ்வோர் இட எண்ணையும் அடுத்த எண்ணால் பெருக்குக.'
+      ),
+      verify: bilingual(
+        'The magnitudes are twice 1, twice 3, twice 6 and twice 10, because a number times its successor is twice the corresponding triangular number. Applying alternating signs gives the same four terms.',
+        'உறுப்புகளின் அளவுகள் முறையே 1, 3, 6, 10 ஆகியவற்றின் இருமடங்குகள். ஓர் எண்ணையும் அதன் அடுத்த எண்ணையும் பெருக்கினால் உரிய முக்கோண எண்ணின் இருமடங்கு கிடைக்கும். மாறும் குறிகளைப் பயன்படுத்தினால் அதே நான்கு உறுப்புகள் கிடைக்கின்றன.'
+      ),
+      stages: [
+        stage([0], 1, 'Determine the alternating signs', 'மாறும் குறிகளைக் காண்க'),
+        stage([1, 2], 1, 'Compute the four signed products', 'குறியுடன் நான்கு பெருக்கல்களைக் கணக்கிடுக')
+      ]
+    },
+    'c10-2-ex2-4-q2-iii': {
+      understand: bilingual(
+        'Each term comes from squaring its position, doubling that square and removing 6. Use the positions 1, 2, 3 and 4.',
+        'ஒவ்வொரு உறுப்பிற்கும் அதன் இட எண்ணை வர்க்கப்படுத்தி, அந்த வர்க்கத்தை இருமடங்காக்கி, 6-ஐக் கழிக்க வேண்டும். 1, 2, 3, 4 ஆகிய இடங்களைப் பயன்படுத்துக.'
+      ),
+      plan: bilingual(
+        'List the four squares first. Then double each square and subtract 6. In particular, the first doubled square is only 2, so its term should be negative.',
+        'முதலில் நான்கு வர்க்கங்களையும் எழுதுக. ஒவ்வொரு வர்க்கத்தையும் இருமடங்காக்கி 6-ஐக் கழிக்கவும். முதல் வர்க்கத்தின் இருமடங்கு 2 மட்டுமே. எனவே முதல் உறுப்பு எதிர்மமாக இருக்க வேண்டும்.'
+      ),
+      verify: bilingual(
+        'Adding 6 to each proposed term and halving gives 1, 4, 9 and 16. This reverses the given rule and verifies all four positions.',
+        'கிடைத்த ஒவ்வொரு உறுப்புடனும் 6-ஐக் கூட்டி இரண்டால் வகுத்தால் 1, 4, 9, 16 கிடைக்கும். இது கொடுக்கப்பட்ட விதியைப் பின்னோக்கிச் செய்து நான்கு இடங்களையும் சரிபார்க்கிறது.'
+      ),
+      stages: [
+        stage([0, 1], 1, 'Evaluate the first three positions', 'முதல் மூன்று இடங்களின் மதிப்புகளைக் காண்க'),
+        stage([2], 1, 'Evaluate the fourth position', 'நான்காவது இடத்தின் மதிப்பைக் காண்க')
+      ]
+    },
+    'c10-2-ex2-4-q3-i': {
+      understand: bilingual(
+        'The positions start at 1 and the first four terms are 2, 5, 10 and 17. A useful candidate rule must match each of those values.',
+        'இட வரிசை 1-இல் தொடங்குகிறது. முதல் நான்கு உறுப்புகள் 2, 5, 10, 17. அமைக்கும் விதி இந்த நான்கு மதிப்புகளுடனும் பொருந்த வேண்டும்.'
+      ),
+      plan: bilingual(
+        'Compare the terms with the squares of successive positions. All four are exactly one more than the corresponding square, which suggests a square-plus-one general term.',
+        'உறுப்புகளை அடுத்தடுத்த இட எண்களின் வர்க்கங்களுடன் ஒப்பிடுக. நான்கும் உரிய வர்க்கத்தைவிடச் சரியாக ஒன்று அதிகம். எனவே பொதுவுறுப்பை வர்க்கத்துடன் ஒன்று கூட்டிய வடிவில் எழுதலாம்.'
+      ),
+      verify: bilingual(
+        'The consecutive differences are 3, 5 and 7. Consecutive squares differ by these same odd numbers, and adding the same 1 to each square preserves the differences.',
+        'அடுத்தடுத்த வித்தியாசங்கள் 3, 5, 7. அடுத்தடுத்த வர்க்கங்களின் வித்தியாசங்களும் இதே ஒற்றை எண்கள். ஒவ்வொரு வர்க்கத்துடனும் ஒரே 1-ஐக் கூட்டினால் வித்தியாசங்கள் மாறாது.'
+      ),
+      stages: [
+        stage([0], 1, 'Recognize the shifted squares', 'ஒன்று அதிகமான வர்க்கங்களை அறிக'),
+        stage([1, 2], 1, 'Write and test the general term', 'பொதுவுறுப்பை எழுதிச் சோதிக்கவும்')
+      ]
+    },
+    'c10-2-ex2-4-q3-ii': {
+      understand: bilingual(
+        'The first term is zero, but writing it as zero over one makes its place in the fraction pattern visible.',
+        'முதல் உறுப்பு பூச்சியம். ஆனால் அதன் தொகுதி பூச்சியம், பகுதி ஒன்று எனப் பின்னமாக எழுதினால் அதன் பின்ன அமைப்பு தெளிவாகும்.'
+      ),
+      plan: bilingual(
+        'Compare each numerator and denominator with the position. The denominator equals the position and the numerator is one less. This gives a rule for positive positions.',
+        'ஒவ்வொரு தொகுதியையும் பகுதியையும் இட எண்ணுடன் ஒப்பிடுக. பகுதி இட எண்ணுக்குச் சமம். தொகுதி அதை விட ஒன்று குறைவு. இது மிகை இடங்களுக்கான விதியைத் தருகிறது.'
+      ),
+      verify: bilingual(
+        'The fractions are each one unit fraction below 1: one whole unit, one-half and one-third respectively. Subtracting the reciprocal of a position from 1 gives the same result as the discovered rule.',
+        'ஒவ்வொரு பின்னமும் 1-இலிருந்து முறையே ஒரு முழு அலகு, அரை, மூன்றில் ஒரு பங்கு குறைவாக உள்ளது. இட எண்ணின் தலைகீழியை 1-இலிருந்து கழித்தாலும் கண்ட விதியின் அதே மதிப்பு கிடைக்கிறது.'
+      ),
+      stages: [
+        stage([0, 1], 1, 'Link the fraction to its position', 'பின்னத்தை அதன் இட எண்ணுடன் தொடர்புபடுத்துக'),
+        stage([2], 1, 'Check the first three positions', 'முதல் மூன்று இடங்களைச் சரிபார்க்கவும்')
+      ]
+    },
+    'c10-2-ex2-4-q3-iii': {
+      understand: bilingual(
+        'The sequence starts at 3. Each move to the next term adds the same amount, so this pattern is an arithmetic progression.',
+        'தொடர்வரிசை 3-இல் தொடங்குகிறது. அடுத்த உறுப்புக்குச் செல்லும் ஒவ்வொரு முறையும் ஒரே அளவு கூட்டப்படுகிறது. ஆகவே இது ஒரு கூட்டுத் தொடர்வரிசை.'
+      ),
+      plan: bilingual(
+        'Find the common difference by subtracting neighboring terms. Starting at position 1, it takes one fewer than the target position in moves to reach that target. Add the common difference that many times.',
+        'அடுத்தடுத்த உறுப்புகளைக் கழித்துப் பொது வித்தியாசத்தைக் காண்க. முதல் இடத்திலிருந்து வேண்டிய இடம் வரை செல்ல அந்த இட எண்ணைவிட ஒன்று குறைவான நகர்வுகள் தேவை. அந்த எண்ணிக்கையில் பொது வித்தியாசத்தைக் கூட்டுக.'
+      ),
+      verify: bilingual(
+        'A general term increasing by 5 at every step generates the same list once its first value is 3. Substituting the first and second positions gives 3 and 8 as required.',
+        'பொதுவுறுப்பு ஒவ்வொரு படியிலும் 5 அதிகரித்தால் அதன் முதல் மதிப்பு 3 என அமையும்போது அதே பட்டியல் கிடைக்கும். முதல், இரண்டாம் இட எண்களைப் பிரதியிட்டால் முறையே 3, 8 கிடைக்கும்.'
+      ),
+      stages: [
+        stage([0], 1, 'Find the common difference', 'பொது வித்தியாசத்தைக் காண்க'),
+        stage([1, 2], 1, 'Use the number of moves from the first term', 'முதல் உறுப்பிலிருந்து உள்ள நகர்வுகளின் எண்ணிக்கையைப் பயன்படுத்துக')
+      ]
+    },
+    'c10-2-ex2-4-q4-i': {
+      historicalMarks: 2,
+      understand: bilingual(
+        'The subscript identifies the index to substitute. The requested indices are 6 and 13, and each occurs in both numerator and denominator of the rule.',
+        'கீழொட்டு பிரதியிட வேண்டிய இட எண்ணைக் குறிக்கிறது. தேவையான இட எண்கள் 6, 13. ஒவ்வொன்றையும் விதியின் தொகுதியிலும் பகுதியிலும் பிரதியிட வேண்டும்.'
+      ),
+      plan: bilingual(
+        'For each index, multiply it by 5 in the numerator and add 2 in the denominator. Reduce the two resulting fractions by their common factors.',
+        'ஒவ்வோர் இட எண்ணையும் தொகுதியில் 5 ஆல் பெருக்கி, பகுதியில் அதனுடன் 2-ஐக் கூட்டுக. கிடைத்த இரு பின்னங்களையும் அவற்றின் பொதுக் காரணிகளால் சுருக்குக.'
+      ),
+      verify: bilingual(
+        'Cross-multiplying confirms that fifteen quarters equals thirty over eight and thirteen-thirds equals sixty-five fifteenths. Both denominators are nonzero.',
+        'குறுக்குப் பெருக்கினால் பதினைந்தை நான்கால் வகுத்த மதிப்பு முப்பதை எட்டால் வகுத்த மதிப்பிற்குச் சமம் என உறுதியாகிறது. பதின்மூன்றை மூன்றால் வகுத்த மதிப்பு அறுபத்தைந்தைப் பதினைந்தால் வகுத்ததற்குச் சமம். இரு பகுதிகளும் பூச்சியமற்றவை.'
+      ),
+      answerMath: {
+        en: display(String.raw`a_6=\dfrac{15}{4},\quad a_{13}=\dfrac{13}{3}`, 'a₆ = 15/4. a₁₃ = 13/3.'),
+        ta: display(String.raw`a_6=\dfrac{15}{4},\quad a_{13}=\dfrac{13}{3}`, 'a₆ = 15/4. a₁₃ = 13/3.')
+      },
+      stages: [
+        stage([0], 1, 'Find the sixth term', 'ஆறாவது உறுப்பைக் காண்க'),
+        stage([1], 1, 'Find the thirteenth term', 'பதின்மூன்றாவது உறுப்பைக் காண்க')
+      ]
+    },
+    'c10-2-ex2-4-q4-ii': {
+      understand: bilingual(
+        'The outside negative sign acts on the entire difference in parentheses. The indices requested are 4 and 11.',
+        'வெளியில் உள்ள எதிர்க்குறி அடைப்புக்குறிக்குள் இருக்கும் முழு வித்தியாசத்தையும் மாற்றுகிறது. தேவையான இட எண்கள் 4, 11.'
+      ),
+      plan: bilingual(
+        'Work inside the parentheses first. Square the index, subtract 4 and then negate the result. Do this separately for each requested index.',
+        'முதலில் அடைப்புக்குறிக்குள் கணக்கிடுக. இட எண்ணை வர்க்கப்படுத்தி 4-ஐக் கழித்த பின் கிடைத்த மதிப்பின் குறியை மாற்றுக. வேண்டிய ஒவ்வோர் இடத்திற்கும் இதைத் தனியே செய்க.'
+      ),
+      verify: bilingual(
+        'Distributing the outside negative sign rewrites the term rule as 4 minus the square of the index. For the two indices, the squares are 16 and 121, which give −12 and −117.',
+        'வெளிப்புற எதிர்க்குறியை அடைப்புக்குறிக்குள் பகிர்ந்தால் இட எண்ணின் வர்க்கத்தை 4-இலிருந்து கழிக்கும் விதி கிடைக்கும். இரு இட எண்களின் வர்க்கங்கள் 16, 121. அதனால் −12, −117 கிடைக்கும்.'
+      ),
+      stages: [
+        stage([0], 1, 'Apply the outside sign for position 4', 'நான்காம் இடத்திற்கு வெளிப்புறக் குறியைப் பயன்படுத்துக'),
+        stage([1], 1, 'Apply the outside sign for position 11', 'பதினோராம் இடத்திற்கு வெளிப்புறக் குறியைப் பயன்படுத்துக')
+      ]
+    },
+    'c10-2-ex2-4-q5': {
+      understand: bilingual(
+        'The rule has two branches, and the correct branch depends on whether the position number is even or odd. Position 8 is even and position 15 is odd.',
+        'விதிக்கு இரண்டு கிளைகள் உள்ளன. இட எண் இரட்டையா ஒற்றையா என்பதைப் பொறுத்தே சரியான கிளை அமையும். 8 இரட்டை இட எண். 15 ஒற்றை இட எண்.'
+      ),
+      plan: bilingual(
+        'For the even position, square the index and subtract one, then divide by the index plus three. For the odd position, square the index and divide by twice the index plus one.',
+        'இரட்டை இடத்தில் இட எண்ணை வர்க்கப்படுத்தி ஒன்றைக் கழிக்கவும். பின் இட எண்ணுடன் மூன்று கூட்டிய மதிப்பால் வகுக்கவும். ஒற்றை இடத்தில் இட எண்ணை வர்க்கப்படுத்தி அதன் இருமடங்குடன் ஒன்று கூட்டிய மதிப்பால் வகுக்கவும்.'
+      ),
+      verify: bilingual(
+        'Multiply the first result by its denominator 11 to recover 63, which is 64 minus 1. Multiply the second result by its denominator 31 to recover 225, the square of 15.',
+        'முதல் விடையை அதன் பகுதி 11 ஆல் பெருக்கினால் 63 கிடைக்கும். அது 64-இலிருந்து 1-ஐக் கழித்த மதிப்பு. இரண்டாம் விடையை அதன் பகுதி 31 ஆல் பெருக்கினால் 225 கிடைக்கும். அது 15-இன் வர்க்கம்.'
+      ),
+      working: {
+        2: {
+          math: display(String.raw`8=2\times4,\quad 15=2\times7+1`, '8 = 2 × 4. 15 = 2 × 7 + 1.'),
+          mathTa: display(String.raw`8=2\times4,\quad 15=2\times7+1`, '8 = 2 × 4. 15 = 2 × 7 + 1.')
+        }
+      },
+      answerMath: {
+        en: display(String.raw`a_8=\dfrac{63}{11},\quad a_{15}=\dfrac{225}{31}`, 'a₈ = 63/11. a₁₅ = 225/31.'),
+        ta: display(String.raw`a_8=\dfrac{63}{11},\quad a_{15}=\dfrac{225}{31}`, 'a₈ = 63/11. a₁₅ = 225/31.')
+      },
+      stages: [
+        stage([0], 1, 'Use the even-position rule', 'இரட்டை இடத்திற்கான விதியைப் பயன்படுத்துக'),
+        stage([1, 2], 1, 'Use the odd-position rule and check the branches', 'ஒற்றை இட விதியைப் பயன்படுத்திக் கிளைகளைச் சரிபார்க்கவும்')
+      ]
+    },
+    'c10-2-ex2-4-q6': {
+      understand: bilingual(
+        'The first two terms are supplied. For every later position, the formula uses the previous term and the term before that, so six terms require four new calculations.',
+        'முதல் இரு உறுப்புகள் கொடுக்கப்பட்டுள்ளன. அதற்குப் பிந்தைய ஒவ்வோர் இடத்திற்கும் முந்தைய உறுப்பும் அதற்கு முந்தைய உறுப்பும் விதியில் தேவை. எனவே ஆறு உறுப்புகளைப் பெற நான்கு புதிய கணக்குகள் செய்ய வேண்டும்.'
+      ),
+      plan: bilingual(
+        'Starting at the third position, double the immediately previous term and add the older term. As soon as the new term is known it becomes the previous term for the next calculation.',
+        'மூன்றாம் இடத்திலிருந்து தொடங்கி உடனடியாக முந்தைய உறுப்பை இருமடங்காக்கி, அதற்கு முந்தைய உறுப்பைக் கூட்டுக. புதிய உறுப்பு கிடைத்தவுடன் அது அடுத்த கணக்கின் உடனடி முந்தைய உறுப்பாக மாறும்.'
+      ),
+      verify: bilingual(
+        'Reverse the last step: subtract twice 17 from 41 to get 7. Reverse the preceding step by subtracting twice 7 from 17 to get 3. Both recovered terms are the earlier terms the rule requires.',
+        'கடைசிப் படியைப் பின்னோக்கிச் செய்யவும். 41-இலிருந்து 17-இன் இருமடங்கைக் கழித்தால் 7. அதற்கு முந்தைய படியில் 17-இலிருந்து 7-இன் இருமடங்கைக் கழித்தால் 3. இரு மதிப்புகளும் விதிக்குத் தேவையான முந்தைய உறுப்புகளே.'
+      ),
+      stages: [
+        stage([0, 1], 1, 'Start from the two supplied terms', 'கொடுக்கப்பட்ட இரு உறுப்புகளிலிருந்து தொடங்குக'),
+        stage([2], 1, 'Use each new term through the sixth', 'ஆறாவது உறுப்பு வரை புதிய உறுப்புகளைப் பயன்படுத்துக')
+      ]
+    },
+    'c10-2-ex2-5-q1-i': progression(
+      ['The letter a is fixed throughout. Each subtraction compares a term with the one immediately before it.', 'a எல்லா உறுப்புகளிலும் மாறாதது. ஒவ்வொரு கழித்தலும் ஓர் உறுப்பை அதற்கு முந்தைய உறுப்புடன் ஒப்பிடுகிறது.'],
+      ['Subtract adjacent expressions. The matching a terms cancel, leaving the change in the constant parts. Use the pattern of odd numbers to verify the change for any position.', 'அடுத்தடுத்த கோவைகளைக் கழிக்கவும். ஒரே a உறுப்புகள் நீங்கும்போது மாறிலிப் பகுதியின் மாற்றம் மட்டும் கிடைக்கும். ஒற்றை எண்களின் அமைப்பைக் கொண்டு எந்த இடத்திற்கும் வித்தியாசத்தைச் சரிபார்க்கவும்.'],
+      ['Starting from a minus 3 and repeatedly subtracting 2 regenerates the given form. The general difference stays −2 regardless of the value of a.', 'a-இலிருந்து 3 கழித்த உறுப்பில் தொடங்கி ஒவ்வொரு முறையும் 2-ஐக் கழித்தால் அதே வடிவம் மீண்டும் கிடைக்கும். a-இன் மதிப்பு எதுவாயினும் பொது வித்தியாசம் −2.'],
+      [stage([0, 1], 1, 'Compare the adjacent terms', 'அடுத்தடுத்த உறுப்புகளை ஒப்பிடுக'), stage([2], 1, 'Confirm the general difference', 'பொது வித்தியாசத்தை உறுதிசெய்க')]
+    ),
+    'c10-2-ex2-5-q1-ii': progression(
+      ['Decreasing fraction sizes alone do not imply an arithmetic progression. The decreases must all be the same.', 'பின்னங்களின் அளவு குறைவது மட்டும் கூட்டுத் தொடர்வரிசையாக அமையப் போதாது. அனைத்துக் குறைவுகளும் சமமாக இருக்க வேண்டும்.'],
+      ['Compute two consecutive differences using equal denominators within each subtraction. A single unequal pair is enough to disprove arithmetic progression.', 'இரு அடுத்தடுத்த வித்தியாசங்களைக் காண, ஒவ்வொரு கழித்தலிலும் பின்னங்களின் பகுதிகளைச் சமமாக்குக. ஒரு சமமற்ற சோடியே கூட்டுத் தொடர்வரிசை இல்லை எனக் காட்டப் போதும்.'],
+      ['The magnitude of the first difference is twice the magnitude of the second. In an arithmetic progression they would be equal, so the condition fails.', 'முதல் வித்தியாசத்தின் அளவு இரண்டாம் வித்தியாசத்தின் அளவின் இருமடங்கு. கூட்டுத் தொடர்வரிசையில் அவை சமமாக இருக்க வேண்டும். எனவே அந்நிபந்தனை பொருந்தவில்லை.'],
+      [stage([0, 1], 1, 'Calculate two consecutive differences', 'இரு அடுத்தடுத்த வித்தியாசங்களைக் காண்க'), stage([2], 1, 'Compare their values', 'அவற்றின் மதிப்புகளை ஒப்பிடுக')],
+      {
+        0: {math: display(String.raw`d_1=\dfrac13-\dfrac12=\dfrac26-\dfrac36=-\dfrac16`, 'd₁ = 1/3 − 1/2 = −1/6.')},
+        1: {math: display(String.raw`d_2=\dfrac14-\dfrac13=\dfrac3{12}-\dfrac4{12}=-\dfrac1{12}`, 'd₂ = 1/4 − 1/3 = −1/12.')},
+        2: {math: display(String.raw`-\dfrac16\ne-\dfrac1{12}`, '−1/6 ≠ −1/12.')}
+      }
+    ),
+    'c10-2-ex2-5-q1-iii': progression(
+      ['The first five terms increase. An arithmetic progression needs the amount of increase to stay constant.', 'முதல் ஐந்து உறுப்புகள் அதிகரிக்கின்றன. கூட்டுத் தொடர்வரிசையில் அதிகரிக்கும் அளவு மாறாமல் இருக்க வேண்டும்.'],
+      ['Subtract each term from its successor to find the steps between the displayed values. Use the common step to identify the intended continuation.', 'காட்டப்பட்ட மதிப்புகளுக்கு இடையிலான படிகளைக் காண, ஒவ்வோர் உறுப்பையும் அதன் அடுத்த உறுப்பிலிருந்து கழிக்கவும். கிடைத்த பொது வித்தியாசத்தை வைத்து தொடரும் அமைப்பை அறிக.'],
+      ['Starting at 9 and adding 4 four times gives 13, 17, 21 and 25. The four equal increases exactly reproduce the given prefix.', '9-இல் தொடங்கி 4-ஐ நான்கு முறை கூட்டினால் 13, 17, 21, 25 கிடைக்கும். நான்கு சம அதிகரிப்புகளும் கொடுக்கப்பட்ட தொடக்கப் பட்டியலைத் தருகின்றன.'],
+      [stage([0, 1, 2], 2, 'Check for a constant difference', 'வித்தியாசம் மாறாமல் உள்ளதா எனச் சோதிக்கவும்')],
+      {
+        0: {math: display(String.raw`13-9=4,\quad 17-13=4`, '13 − 9 = 4. 17 − 13 = 4.')},
+        1: {math: display(String.raw`21-17=4,\quad 25-21=4`, '21 − 17 = 4. 25 − 21 = 4.')},
+        2: {math: display('d=4', 'd = 4.')}
+      }
+    ),
+    'c10-2-ex2-5-q1-iv': progression(
+      ['The terms pass through zero, but the common difference depends on equal steps during that change, even as the signs change.', 'உறுப்புகள் பூச்சியத்தைக் கடந்து செல்கின்றன. ஒவ்வோர் உறுப்பின் குறியைவிட, மாறும்போது இடைவெளிகள் சமமா என்பதே பொது வித்தியாசத்தைத் தீர்மானிக்கிறது.'],
+      ['Write each number in thirds. Starting with a negative third, compare how much the numerator changes at each next position.', 'ஒவ்வோர் எண்ணையும் பகுதி 3 உடைய பின்னமாக எழுதுக. எதிர்ம மூன்றில் ஒரு பங்கிலிருந்து தொடங்கி ஒவ்வோர் அடுத்த இடத்திலும் தொகுதி எவ்வளவு மாறுகிறது என்று ஒப்பிடுக.'],
+      ['The equivalent numerators are −1, 0, 1 and 2 with denominator 3. A rise of one in the numerator gives a rise of one-third in the term, including the step across zero.', 'பகுதி 3 ஆக இருக்கும்போது ஒத்த தொகுதிகள் −1, 0, 1, 2. பூச்சியத்தைக் கடக்கும் படியிலும் தொகுதி ஒன்று உயர்ந்தால் உறுப்பு மூன்றில் ஒரு பங்கு உயரும்.'],
+      [stage([0, 1, 2], 2, 'Compare all shown adjacent fractions', 'காட்டிய அடுத்தடுத்த பின்னங்கள் அனைத்தையும் ஒப்பிடுக')],
+      {
+        0: {math: display(String.raw`0-\left(-\dfrac13\right)=\dfrac13`, '0 − (−1/3) = 1/3.')},
+        1: {math: display(String.raw`\dfrac13-0=\dfrac13,\quad\dfrac23-\dfrac13=\dfrac13`, '1/3 − 0 = 1/3. 2/3 − 1/3 = 1/3.')},
+        2: {math: display(String.raw`d=\dfrac13`, 'd = 1/3.'), mathTa: display(String.raw`d=\dfrac13`, 'd = 1/3.')}
+      }
+    ),
+    'c10-2-ex2-5-q1-v': progression(
+      ['The sequence repeats two values. Test whether the change from 1 to −1 agrees with the change back from −1 to 1.', 'தொடர்வரிசையில் இரண்டு மதிப்புகள் மீண்டும் வருகின்றன. 1-இலிருந்து −1-க்கு ஏற்படும் மாற்றம், −1-இலிருந்து 1-க்கு ஏற்படும் மாற்றத்துடன் சமமா எனச் சோதிக்கவும்.'],
+      ['Subtract the earlier term from the later term in both cases. Keep the subtraction order because it determines the sign of each difference.', 'இரு நிலைகளிலும் பின்னர் வரும் உறுப்பிலிருந்து முந்தைய உறுப்பைக் கழிக்கவும். கழிக்கும் வரிசை ஒவ்வொரு வித்தியாசத்தின் குறியையும் தீர்மானிப்பதால் அதை மாற்ற வேண்டாம்.'],
+      ['If the progression used the first difference of −2 at every step, its third term would be −3. The actual third term is 1, which contradicts that continuation.', 'முதல் வித்தியாசமான −2 ஒவ்வொரு படியிலும் இருந்தால் மூன்றாம் உறுப்பு −3 ஆகும். கொடுக்கப்பட்ட மூன்றாம் உறுப்பு 1. அது அந்தத் தொடர்ச்சியுடன் முரண்படுகிறது.'],
+      [stage([0, 1], 1, 'Find the upward and downward changes', 'ஏறும், இறங்கும் மாற்றங்களைக் காண்க'), stage([2], 1, 'Compare the signed differences', 'குறியுள்ள வித்தியாசங்களை ஒப்பிடுக')]
+    ),
+    'c10-2-ex2-5-q2-i': progression(
+      ['The first term is 5 and the common difference is positive 6. The answer is the sequence generated from those two values.', 'முதல் உறுப்பு 5. பொது வித்தியாசம் மிகை 6. இந்த இரு மதிப்புகளிலிருந்து அமைக்கப்படும் தொடர்வரிசையே விடை.'],
+      ['Begin with 5 and add 6 to reach every next term. The first term is already at the starting position, so no addition is needed for it.', '5-இல் தொடங்கி ஒவ்வோர் அடுத்த உறுப்புக்கும் 6-ஐக் கூட்டவும். முதல் உறுப்பு தொடக்க இடத்திலேயே உள்ளது. அதற்கு எதையும் கூட்டத் தேவையில்லை.'],
+      ['The fourth term is three steps beyond 5. Three steps of size 6 add 18, giving 23. The intermediate values differ by 6 as required.', 'நான்காம் உறுப்பு 5-இலிருந்து மூன்று படிகள் தொலைவில் உள்ளது. 6 அளவுள்ள மூன்று படிகள் 18-ஐக் கூட்டி 23-ஐத் தருகின்றன. இடை உறுப்புகளின் வித்தியாசமும் தேவையான 6.'],
+      [stage([0, 1], 1, 'Build the progression by adding 6', '6-ஐக் கூட்டித் தொடர்வரிசையை அமைக்கவும்'), stage([2], 1, 'Check the consecutive differences', 'அடுத்தடுத்த வித்தியாசங்களைச் சரிபார்க்கவும்')],
+      {
+        0: {math: display(String.raw`a_1=5,\quad a_2=5+6=11`, 'a₁ = 5. a₂ = 5 + 6 = 11.')},
+        1: {math: display(String.raw`a_3=11+6=17,\quad a_4=17+6=23`, 'a₃ = 11 + 6 = 17. a₄ = 17 + 6 = 23.')},
+        2: {math: display('11-5=17-11=23-17=6', '11 − 5 = 17 − 11 = 23 − 17 = 6.')}
+      }
+    ),
+    'c10-2-ex2-5-q2-ii': progression(
+      ['The first term is 7 and the common difference is negative 5. Moving forward therefore reduces each term by 5, even when the terms pass below zero.', 'முதல் உறுப்பு 7, பொது வித்தியாசம் −5. எனவே முன்னோக்கிச் செல்லும்போது ஒவ்வோர் உறுப்பும் 5 குறையும். பூச்சியத்திற்குக் கீழும் இதே விதி பொருந்தும்.'],
+      ['Use 7 as the starting term. Add negative 5 at each new position, equivalently subtract positive 5 at each step.', '7-ஐத் தொடக்க உறுப்பாக எடுக்கவும். அடுத்த ஒவ்வோர் இடத்திற்கும் −5-ஐக் கூட்டவும். அதாவது ஒவ்வொரு படியிலும் மிகை 5-ஐக் கழிக்கவும்.'],
+      ['Reverse the progression from −8 by adding 5 three times. The preceding values are −3, 2 and 7, restoring the given first term.', '−8-இலிருந்து பின்னோக்கி மூன்று முறை 5-ஐக் கூட்டுக. முறையே −3, 2, 7 கிடைக்கும். கொடுக்கப்பட்ட முதல் உறுப்பு மீண்டும் கிடைக்கிறது.'],
+      [stage([0], 1, 'Identify the starting term and the signed step', 'தொடக்க உறுப்பையும் குறியுடன் படி அளவையும் அறிக'), stage([1, 2], 1, 'Continue by subtracting 5 each time', 'ஒவ்வொரு முறையும் 5-ஐக் கழித்துத் தொடர்க')],
+      {
+        0: {math: display(String.raw`a_1=7,\quad d=-5`, 'a₁ = 7. d = −5.')},
+        1: {math: display(String.raw`a_2=7-5=2,\quad a_3=2-5=-3`, 'a₂ = 7 − 5 = 2. a₃ = 2 − 5 = −3.')},
+        2: {math: display('a_4=-3-5=-8', 'a₄ = −3 − 5 = −8.')}
+      }
+    ),
+    'c10-2-ex2-5-q2-iii': progression(
+      ['The first term is in quarters and the step is one-half. Rewrite the step as two quarters to make repeated addition straightforward.', 'முதல் உறுப்பு நான்கில் பங்குகளாக உள்ளது. படி அளவு அரை. தொடர்ச்சியாக எளிதில் கூட்ட அந்த அரையை நான்கில் இரண்டு பங்காக எழுதுக.'],
+      ['Leave the denominator 4 fixed and add 2 to the numerator at each step. Write the generated terms and the formula describing every position.', 'பகுதி 4-ஐ மாறாமல் வைத்துத் தொகுதியில் ஒவ்வொரு முறையும் 2-ஐக் கூட்டுக. கிடைத்த உறுப்புகளையும் எல்லா இடங்களுக்குமான பொதுவுறுப்பையும் எழுதுக.'],
+      ['The numerators 3, 5, 7 and 9 differ by two. With a denominator of 4, that change is one-half, so the given step is preserved.', '3, 5, 7, 9 ஆகிய தொகுதிகளின் அடுத்தடுத்த வித்தியாசம் 2. பகுதி 4 என்பதால் இது அரைக்கு சமம். கொடுக்கப்பட்ட படி அளவு மாறவில்லை.'],
+      [stage([0, 1, 2], 1, 'Add the common difference in quarters', 'நான்கில் பங்குகளாகப் பொது வித்தியாசத்தைக் கூட்டுக'), stage([3], 1, 'Write the rule for all positions', 'அனைத்து இடங்களுக்கான விதியை எழுதுக')]
+    ),
+    'c10-2-ex2-5-q3-i': progression(
+      ['The given expression gives the term at any positive position. The first term comes from evaluating position 1, not by taking the constant in the expression alone.', 'கொடுக்கப்பட்ட கோவை எந்த மிகை இடத்திலும் உள்ள உறுப்பைக் காட்டுகிறது. முதல் உறுப்புக்கு முதலாம் இட எண்ணைப் பிரதியிட வேண்டும். கோவையின் மாறிலியை மட்டும் எடுக்கக் கூடாது.'],
+      ['Find the values at positions 1 and 2 and subtract in that order from the later to the earlier. Then use the coefficient of the position to confirm the common difference.', 'முதல், இரண்டாம் இட மதிப்புகளைக் கண்டு இரண்டாவதிலிருந்து முதலாவதைக் கழிக்கவும். பின்னர் இட எண்ணின் கெழுவைக் கொண்டு பொது வித்தியாசத்தை உறுதிசெய்க.'],
+      ['With first term −1 and step 2, the term at position n is obtained from −1 by taking n minus one steps of size 2. Expanding restores the original expression.', 'முதல் உறுப்பு −1, படி 2 எனில் n-ஆம் உறுப்புக்கு −1-இலிருந்து n-ஐ விட ஒன்று குறைவான எண்ணிக்கையில் 2 அளவுள்ள படிகள் செல்ல வேண்டும். இதை விரித்தால் அசல் கோவை கிடைக்கும்.'],
+      [stage([0], 1, 'Substitute the first position', 'முதல் இட எண்ணைப் பிரதியிடுக'), stage([1, 2, 3], 1, 'Find and verify the common difference', 'பொது வித்தியாசத்தைக் கண்டு சரிபார்க்கவும்')]
+    ),
+    'c10-2-ex2-5-q3-ii': progression(
+      ['The coefficient of the position is negative, so larger positions produce smaller terms. Find the first term and the signed common difference.', 'இட எண்ணின் கெழு எதிர்மம். எனவே பெரிய இட எண்கள் சிறிய உறுப்புகளைத் தருகின்றன. முதல் உறுப்பையும் குறியுடன் பொது வித்தியாசத்தையும் காண்க.'],
+      ['Substitute 1 and 2 into the rule. Calculate second term minus first term, then compare it with the change caused by raising any position by 1.', 'விதியில் 1, 2-ஐப் பிரதியிடுக. இரண்டாம் உறுப்பிலிருந்து முதல் உறுப்பைக் கழிக்கவும். பிறகு எந்த இட எண்ணையும் 1 அதிகரிக்கும்போது ஏற்படும் மாற்றத்துடன் ஒப்பிடுக.'],
+      ['At index 3 the given rule yields −17. Starting from −3 and applying the proposed −7 step twice also yields −17.', 'மூன்றாவது இடத்தில் கொடுக்கப்பட்ட விதி −17-ஐத் தருகிறது. −3-இல் தொடங்கி −7 என்ற படியை இருமுறை பயன்படுத்தினாலும் −17 கிடைக்கிறது.'],
+      [stage([0], 1, 'Find the first term', 'முதல் உறுப்பைக் காண்க'), stage([1, 2, 3], 1, 'Find the constant signed change', 'மாறாத குறியுள்ள வித்தியாசத்தைக் காண்க')]
+    ),
+    'c10-2-ex2-5-q4': progression(
+      ['The progression starts below zero and decreases. We need its nineteenth value, which is eighteen changes after the first term.', 'தொடர்வரிசை பூச்சியத்திற்குக் கீழிருந்து தொடங்கிக் குறைகிறது. முதல் உறுப்புக்குப் பிறகு பதினெட்டு மாற்றங்களில் கிடைக்கும் பத்தொன்பதாம் உறுப்பைக் காண வேண்டும்.'],
+      ['Subtract the first term from the second to find the signed step. Add eighteen copies of that step to the starting value.', 'இரண்டாம் உறுப்பிலிருந்து முதலாவதைக் கழித்துக் குறியுள்ள படி அளவைக் காண்க. தொடக்க மதிப்புடன் அந்தப் படி அளவைப் பதினெட்டு முறை கூட்டுக.'],
+      ['Moving backward from −83 by eighteen increases of 4 gives −11. This returns to the correct starting point.', '−83-இலிருந்து பின்னோக்கி 4-ஐப் பதினெட்டு முறை கூட்டினால் −11. சரியான தொடக்க மதிப்பு மீண்டும் கிடைக்கிறது.'],
+      [stage([0], 1, 'Identify the first term and step', 'முதல் உறுப்பையும் படி அளவையும் காண்க'), stage([1], 1, 'Take eighteen steps', 'பதினெட்டு படிகள் செல்க')],
+      {0: {math: display(String.raw`a=-11,\quad d=-15-(-11)=-4`, 'a = −11. d = −15 − (−11) = −4.')}}
+    ),
+    'c10-2-ex2-5-q5': {
+      ...progression(
+        ['The target value is −54. Unlike a term-evaluation problem, the index is the unknown and must be a positive integer.', 'தேவையான உறுப்பு மதிப்பு −54. உறுப்பின் மதிப்பைக் காணும் கணக்கிலிருந்து இது வேறுபடுகிறது. இங்கு இட எண் தெரியாது, அது மிகை முழுவாக இருக்க வேண்டும்.'],
+        ['Find the step from the first two terms. Determine how many decreases of 5 are needed to get from 16 to −54, then add one to convert the step count to the index.', 'முதல் இரு உறுப்புகளிலிருந்து படி அளவைக் காண்க. 16-இலிருந்து −54-ஐ அடைய 5-ஐ எத்தனை முறை கழிக்க வேண்டும் என்று காண்க. படிகளின் எண்ணிக்கையுடன் 1-ஐக் கூட்டி இட எண்ணைப் பெறுக.'],
+        ['The decrease from 16 to −54 is 70, so exactly fourteen steps of 5 are needed. The sequence decreases strictly, making position 15 the only matching position.', '16-இலிருந்து −54 வரை குறைவு 70. எனவே 5 அளவுள்ள பதினான்கு படிகள் துல்லியமாகத் தேவை. தொடர்வரிசை தொடர்ந்து குறைவதால் 15-ஆம் இடம் மட்டுமே பொருந்தும்.'],
+        [stage([0], 1, 'Write the first term and common difference', 'முதல் உறுப்பையும் பொது வித்தியாசத்தையும் எழுதுக'), stage([1], 1, 'Solve for the positive index', 'மிகை இட எண்ணைக் காண்க')],
+        {0: {math: display(String.raw`a=16,\quad d=11-16=-5`, 'a = 16. d = 11 − 16 = −5.')}}
+      ),
+      historicalMarks: 2
+    },
+    'c10-2-ex2-5-q6': progression(
+      ['The progression includes both 9 and 183, so the number of terms is one more than the number of steps. The parity of the term count determines whether there are one or two middle terms.', 'தொடர்வரிசையில் 9, 183 இரண்டும் அடங்கும். ஆகவே உறுப்புகளின் எண்ணிக்கை படிகளின் எண்ணிக்கையைவிட ஒன்று அதிகம். அது ஒற்றையா இரட்டையா என்பதைப் பொறுத்து நடுவில் ஒன்று அல்லது இரண்டு உறுப்புகள் அமையும்.'],
+      ['Use the endpoints and the common difference 6 to find the number of terms. With an even count, find the term at half that count and the next term.', 'இரு முனை உறுப்புகளையும் பொது வித்தியாசம் 6-ஐயும் கொண்டு உறுப்புகளின் எண்ணிக்கையைக் காண்க. எண்ணிக்கை இரட்டையெனில் அதன் பாதி இடத்திலுள்ள உறுப்பையும் அடுத்த உறுப்பையும் காண்க.'],
+      ['The midpoint of the endpoint values is 96. The two reported middle values are 3 below and 3 above 96, separated by precisely the common difference of 6.', 'முனை மதிப்புகளின் சராசரி 96. கிடைத்த ஒரு நடு உறுப்பு 96-ஐவிட 3 குறைவு. மற்றொன்று 3 அதிகம். அவற்றின் வித்தியாசம் துல்லியமாகப் பொது வித்தியாசம் 6.'],
+      [stage([0], 1, 'Find the number of terms', 'உறுப்புகளின் எண்ணிக்கையைக் காண்க'), stage([1], 1, 'Evaluate the two middle positions', 'இரு நடு இடங்களின் மதிப்புகளைக் காண்க')]
+    ),
+    'c10-2-ex2-5-q7': progression(
+      ['The ninth and fifteenth terms are related after multiplying them by 9 and 15. The target concerns the twenty-fourth term of the same progression.', 'ஒன்பதாம், பதினைந்தாம் உறுப்புகளை முறையே 9, 15 ஆல் பெருக்கிய பின் அவை சமம். அதே தொடர்வரிசையின் இருபத்துநான்காம் உறுப்பைப் பற்றிய முடிவை நிறுவ வேண்டும்.'],
+      ['Write all three terms with the same first term and common difference. Expand the given equality. Its difference will isolate the linear expression for the twenty-fourth term.', 'மூன்று உறுப்புகளையும் ஒரே முதல் உறுப்பு, பொது வித்தியாசம் மூலம் எழுதுக. கொடுக்கப்பட்ட சமன்பாட்டை விரிக்கவும். அதன் வித்தியாசம் இருபத்துநான்காம் உறுப்பின் நேரியல் கோவையைத் தனியாக்கும்.'],
+      ['If the first term is minus twenty-three times the common difference, the ninth and fifteenth terms are respectively minus fifteen and minus nine times that same difference. The two weighted terms then match, and the twenty-fourth term is zero.', 'முதல் உறுப்பு பொது வித்தியாசத்தின் எதிர்ம இருபத்துமூன்று மடங்கு எனில், ஒன்பதாம், பதினைந்தாம் உறுப்புகள் முறையே அதன் எதிர்ம பதினைந்து, எதிர்ம ஒன்பது மடங்குகள். எனவே பெருக்கப்பட்ட இரு உறுப்புகள் சமம். இருபத்துநான்காம் உறுப்பு பூச்சியம்.'],
+      [stage([0], 1, 'Translate the weighted-term condition', 'பெருக்கப்பட்ட உறுப்புகளின் நிபந்தனையை எழுதுக'), stage([1, 2], 2, 'Reduce it to the required identity', 'வேண்டிய முற்றொருமைக்கு மாற்றுக')],
+      {
+        0: {math: display('9(a+8d)=15(a+14d)', '9(a + 8d) = 15(a + 14d).')},
+        1: {math: display(String.raw`9a+72d=15a+210d\implies6a+138d=0\implies a+23d=0`, '9a + 72d = 15a + 210d. 6a + 138d = 0. a + 23d = 0.')},
+        2: {math: display('6t_{24}=6(a+23d)=0', '6t₂₄ = 6(a + 23d) = 0.')}
+      }
+    ),
+    'c10-2-ex2-5-q8': progression(
+      ['Three terms are given as expressions involving k. Their order matters because the middle term must lie equally far from its two neighbors.', 'மூன்று உறுப்புகள் k உள்ள கோவைகளாகக் கொடுக்கப்பட்டுள்ளன. நடு உறுப்பு இரு அடுத்துள்ள உறுப்புகளிலிருந்தும் சமத் தொலைவில் இருக்க வேண்டும் என்பதால் அவற்றின் வரிசை முக்கியம்.'],
+      ['Equate twice the middle term to the sum of the outer terms. This is equivalent to making the two consecutive differences equal. Solve the resulting linear equation.', 'நடு உறுப்பின் இருமடங்கை இரு முனை உறுப்புகளின் கூடுதலுக்குச் சமமாக்குக. இது அடுத்தடுத்த இரு வித்தியாசங்களையும் சமமாக்குவதற்கு இணையானது. கிடைக்கும் நேரியல் சமன்பாட்டைத் தீர்க்கவும்.'],
+      ['Substituting 4 gives 7, 14 and 21, so both consecutive differences are 7. The linear equation has a nonzero coefficient of k and gives a unique value.', '4-ஐப் பிரதியிட்டால் 7, 14, 21 கிடைக்கின்றன. அடுத்தடுத்த இரு வித்தியாசங்களும் 7. நேரியல் சமன்பாட்டில் k-இன் கெழு பூச்சியமற்றது என்பதால் ஒரே ஒரு மதிப்பு கிடைக்கும்.'],
+      [stage([0, 1], 1, 'Use the middle-term condition', 'நடு உறுப்பின் நிபந்தனையைப் பயன்படுத்துக'), stage([2, 3], 1, 'Find and verify k', 'k-ஐக் கண்டு சரிபார்க்கவும்')]
+    ),
+    'c10-2-ex2-5-q9': progression(
+      ['The known values 10 and 24 occur at positions two and four. They are two steps apart because y lies between them.', 'தெரிந்த மதிப்புகளான 10, 24 ஆகியவை இரண்டு, நான்கு இடங்களில் உள்ளன. அவற்றுக்கு இடையில் y இருப்பதால் அவை இரண்டு படிகள் தொலைவில் உள்ளன.'],
+      ['Divide their difference by two to get the step. Move one step back from 10 to get x, one step forward from 10 to get y and one step forward from 24 to get z.', 'படி அளவைக் காண அவற்றின் வித்தியாசத்தை இரண்டால் வகுக்கவும். 10-இலிருந்து ஒரு படி பின்னோக்கிச் சென்று x-ஐயும் ஒரு படி முன்னோக்கிச் சென்று y-ஐயும் காண்க. 24-இலிருந்து ஒரு படி முன்னோக்கிச் சென்று z-ஐக் காண்க.'],
+      ['The complete list is 3, 10, 17, 24, 31. Both known terms remain in their required places and every successive difference is 7.', 'முழுப் பட்டியல் 3, 10, 17, 24, 31. கொடுக்கப்பட்ட இரு உறுப்புகளும் தங்கள் இடங்களில் உள்ளன. அடுத்தடுத்த உறுப்புகளின் வித்தியாசம் எப்போதும் 7.'],
+      [stage([0], 1, 'Find the step between adjacent positions', 'அடுத்தடுத்த இடங்களுக்கான படி அளவைக் காண்க'), stage([1], 1, 'Fill all three missing terms', 'விடுபட்ட மூன்று உறுப்புகளையும் நிரப்புக')],
+      {1: {math: display(String.raw`\begin{aligned}x&=10-7=3\\y&=10+7=17\\z&=24+7=31\end{aligned}`, 'x = 10 − 7 = 3. y = 10 + 7 = 17. z = 24 + 7 = 31.')}}
+    ),
+    'c10-2-ex2-5-q10': progression(
+      ['Only the last row’s seat count is requested. Each row is one term, with 20 seats in row one and an increase of 2 between rows.', 'கடைசி வரிசையின் இருக்கை எண்ணிக்கை மட்டுமே கேட்கப்பட்டுள்ளது. ஒவ்வொரு வரிசையும் ஒரு உறுப்பு. முதல் வரிசையில் 20 இருக்கைகள். அடுத்தடுத்த வரிசைகளுக்கு இடையே 2 இருக்கைகள் அதிகரிக்கின்றன.'],
+      ['From row one to row thirty there are twenty-nine row changes. Add two seats for each change to the front row’s count.', 'முதல் வரிசையிலிருந்து முப்பதாம் வரிசை வரை இருபத்தொன்பது வரிசை மாற்றங்கள் உள்ளன. ஒவ்வொரு மாற்றத்திற்கும் இரண்டு இருக்கைகளை முதல் வரிசையின் எண்ணிக்கையுடன் கூட்டுக.'],
+      ['Through row ten there are nine increases of two, giving 38. Twenty more row changes add 40 to give the same final count of 78.', 'பத்தாம் வரிசை வரை இரண்டு அளவுள்ள ஒன்பது அதிகரிப்புகள், எனவே 38 இருக்கைகள். மேலும் இருபது வரிசை மாற்றங்கள் 40-ஐக் கூட்டி அதே இறுதி எண்ணிக்கையான 78-ஐத் தருகின்றன.'],
+      [stage([0], 1, 'Identify the progression parameters', 'தொடர்வரிசையின் தேவையான மதிப்புகளை அறிக'), stage([1], 1, 'Find the seat count in row 30', 'முப்பதாம் வரிசையின் இருக்கை எண்ணிக்கையைக் காண்க')],
+      {0: {math: display(String.raw`a=20,\quad d=2,\quad n=30`, 'a = 20. d = 2. n = 30.')}}
+    ),
+    'c10-2-ex2-5-q11': progression(
+      ['The three consecutive terms are equally spaced. Their middle value is their mean, so their sum fixes the center before the product is used.', 'அடுத்தடுத்த மூன்று உறுப்புகளுக்கும் இடைவெளி சமம். அவற்றின் நடு மதிப்பே சராசரி. எனவே பெருக்கற்பலனைப் பயன்படுத்துவதற்கு முன்பே கூடுதல் நடு மதிப்பைத் தீர்மானிக்கிறது.'],
+      ['Write the outer terms as 9 minus and plus the same difference. Their product is a difference of squares. Multiply by the middle term, equate to 288 and solve for the difference.', 'முனை உறுப்புகளை 9-இலிருந்து ஒரே வித்தியாசத்தைக் கழித்தும் கூட்டியும் எழுதுக. அவற்றின் பெருக்கல் வர்க்கங்களின் வித்தியாசம். நடு உறுப்பால் பெருக்கி 288-க்குச் சமமாக்கி வித்தியாசத்தைக் காண்க.'],
+      ['The increasing order 2, 9, 16 has step 7, sum 27 and product 288. The reverse order has step −7 and the same sum and product.', 'ஏறு வரிசையான 2, 9, 16-க்கு பொது வித்தியாசம் 7, கூடுதல் 27, பெருக்கற்பலன் 288. தலைகீழ் வரிசைக்கு வித்தியாசம் −7. கூடுதலும் பெருக்கற்பலனும் மாறாது.'],
+      [stage([0], 1, 'Use the sum to find the middle term', 'கூடுதலைக் கொண்டு நடு உறுப்பைக் காண்க'), stage([1], 1, 'Use the product to find the difference', 'பெருக்கற்பலனைக் கொண்டு வித்தியாசத்தைக் காண்க'), stage([2], 1, 'Check the two possible orders', 'இரு சாத்தியமான வரிசைகளையும் சரிபார்க்கவும்')],
+      {
+        0: {math: display(String.raw`a=\dfrac{27}{3}=9,\quad (9-d)+9+(9+d)=27`, 'a = 27/3 = 9. (9 − d) + 9 + (9 + d) = 27.')},
+        2: {math: display(String.raw`d=\pm7,\quad 2+9+16=27,\quad 2\times9\times16=288`, 'd = ±7. 2 + 9 + 16 = 27. 2 × 9 × 16 = 288.')}
+      }
+    ),
+    'c10-2-ex2-5-q12': progression(
+      ['A sixth-to-eighth term ratio of 7 to 9 means both terms are proportional to a common nonzero scale. A zero eighth term would make the given ratio undefined.', 'ஆறாம், எட்டாம் உறுப்புகளின் விகிதம் 7:9 என்பதால் இரண்டும் ஒரு பூச்சியமற்ற பொது அளவிற்கு விகிதசமம். எட்டாம் உறுப்பு பூச்சியமாக இருந்தால் விகிதம் வரையறுக்கப்படாது.'],
+      ['Write both given terms using the first term and difference. Cross-multiplication relates those two parameters. Substitute that relation into the ninth and thirteenth terms before simplifying their ratio.', 'கொடுக்கப்பட்ட இரு உறுப்புகளையும் முதல் உறுப்பு, பொது வித்தியாசம் மூலம் எழுதுக. குறுக்குப் பெருக்கல் இரு மதிப்புகளுக்கும் உறவைத் தரும். அந்த உறவை ஒன்பதாம், பதின்மூன்றாம் உறுப்புகளில் பிரதியிட்டுப் பின் விகிதத்தைச் சுருக்குக.'],
+      ['The given terms differ by two equal steps, just as 7 and 9 differ by 2. Extending these scaled values makes position 9 correspond to 10 and position 13 to 14. Their reduced ratio is 5:7.', 'கொடுக்கப்பட்ட உறுப்புகள் இரு சமப் படிகள் தொலைவில் உள்ளன. 7, 9 ஆகியவற்றின் வித்தியாசமும் 2. இந்த அளவிலான மதிப்புகளைத் தொடர்ந்தால் ஒன்பதாம் இடத்திற்கு 10, பதின்மூன்றாம் இடத்திற்கு 14 பொருந்துகின்றன. அவற்றின் சுருக்கிய விகிதம் 5:7.'],
+      [stage([0], 1, 'Relate the first term and common difference', 'முதல் உறுப்பையும் பொது வித்தியாசத்தையும் தொடர்புபடுத்துக'), stage([1], 1, 'Compare the ninth and thirteenth terms', 'ஒன்பதாம், பதின்மூன்றாம் உறுப்புகளை ஒப்பிடுக')],
+      {
+        1: {
+          en: 'Substitute the relation into the desired terms. The given ratio ensures the eighth term, nine times d, is nonzero, so we can cancel d.',
+          ta: 'வேண்டிய உறுப்புகளில் கிடைத்த உறவைப் பிரதியிடுக. கொடுக்கப்பட்ட விகிதத்தின் எட்டாம் உறுப்பு d-இன் ஒன்பது மடங்கு, அது பூச்சியமல்ல. எனவே d-ஐச் சுருக்கலாம்.'
+        }
+      }
+    ),
+    'c10-2-ex2-5-q13': progression(
+      ['Five daily temperatures form a progression. The first and last three-day totals share Wednesday, so the data give two separate equations using the same first term and step.', 'ஐந்து நாள்களின் வெப்பநிலைகள் ஒரு கூட்டுத் தொடர்வரிசை. முதல் மூன்று நாள், கடைசி மூன்று நாள் கூடுதல்கள் இரண்டிலும் புதன்கிழமை உள்ளது. ஒரே முதல் உறுப்பு, படி அளவைப் பயன்படுத்தி இரு சமன்பாடுகள் அமைக்கலாம்.'],
+      ['Write the five terms starting from Monday. Add the first three and last three separately. Subtracting the sums cancels the shared starting-value contributions and determines the daily change.', 'திங்களிலிருந்து தொடங்கி ஐந்து உறுப்புகளை எழுதுக. முதல் மூன்றையும் கடைசி மூன்றையும் தனித்தனியாகக் கூட்டுக. இரு கூடுதல்களைக் கழித்தால் முதல் உறுப்பின் பங்களிப்புகள் நீங்கி நாள்தோறும் ஏற்படும் மாற்றம் கிடைக்கும்.'],
+      ['The averages of the given three-day groups are 0 and 6 degrees. An equally spaced three-term group has its middle value as its average, so Tuesday and Thursday differ by 6 degrees over two days. The daily change is 3 degrees.', 'கொடுக்கப்பட்ட மூன்று நாள் குழுக்களின் சராசரிகள் 0, 6 பாகைகள். சம இடைவெளியுள்ள மூன்று உறுப்புகளின் சராசரி நடு உறுப்பாகும். ஆகவே இரண்டு நாள் இடைவெளியுள்ள செவ்வாய், வியாழன் வெப்பநிலைகளின் வித்தியாசம் 6 பாகைகள். நாள் மாற்றம் 3 பாகைகள்.'],
+      [stage([0, 1], 2, 'Set up the two sums and solve for the step', 'இரு கூடுதல் சமன்பாடுகளை அமைத்துப் படி அளவைக் காண்க'), stage([2], 1, 'List the five daily temperatures', 'ஐந்து நாள்களின் வெப்பநிலைகளைப் பட்டியலிடுக')],
+      {2: {math: display(String.raw`(-3,\ 0,\ 3,\ 6,\ 9)\,{}^\circ\mathrm{C}`, '−3, 0, 3, 6, 9 °C.')}}
+    ),
+    'c10-2-ex2-5-q14': progression(
+      ['Monthly saving means monthly income minus monthly expenses. Both monthly amounts change once per year. The question asks when the monthly rate reaches ₹20,000.', 'மாதச் சேமிப்பு என்பது மாத வருமானத்திலிருந்து மாதச் செலவைக் கழித்த மதிப்பு. இரு மாதத் தொகைகளும் ஆண்டுக்கு ஒருமுறை மாறுகின்றன. மாதச் சேமிப்பு எப்போது ₹20,000 ஆகும் என்று வினா கேட்கிறது.'],
+      ['Subtract the starting expenses from the starting income. Then subtract the annual expense increase from the annual salary increase to get the yearly change in monthly saving. Solve for the number of completed increases.', 'தொடக்க வருமானத்திலிருந்து தொடக்கச் செலவைக் கழிக்கவும். மாதச் சேமிப்பின் ஆண்டு மாற்றத்தைக் காண ஆண்டு வருமான உயர்விலிருந்து ஆண்டு செலவு உயர்வைக் கழிக்கவும். நிறைவடைந்த உயர்வுகளின் எண்ணிக்கையைக் காண்க.'],
+      ['After 30 annual changes, the monthly income is ₹60,000 and expenses are ₹40,000, so the saving is ₹20,000. After only 29 changes it is ₹19,400. Thus the target first holds in the thirty-first year.', '30 ஆண்டு மாற்றங்களுக்குப் பிறகு மாத வருமானம் ₹60,000, செலவு ₹40,000. எனவே சேமிப்பு ₹20,000. 29 மாற்றங்களுக்குப் பிறகு அது ₹19,400 மட்டுமே. ஆகவே இலக்கு முப்பத்தொன்றாம் ஆண்டில்தான் முதலில் நிறைவேறும்.'],
+      [stage([0], 1, 'Find the initial saving and yearly change', 'தொடக்கச் சேமிப்பையும் ஆண்டு மாற்றத்தையும் காண்க'), stage([1], 1, 'Find the first year reaching the target', 'இலக்கை முதலில் அடையும் ஆண்டைக் காண்க')],
+      {0: {math: display(String.raw`\begin{aligned}a&=15000-13000=2000\\d&=1500-900=600\end{aligned}`, 'a = 15000 − 13000 = 2000. d = 1500 − 900 = 600.')}}
+    ),
+    'c10-2-example-2-30': {
+      ...progression(
+        ['The three amounts total ₹207 and are equally spaced. The product concerns the two smaller amounts, so it helps to arrange the amounts in increasing order with a positive common difference.', 'மூன்று தொகைகளின் கூடுதல் ₹207. அவற்றின் இடைவெளிகள் சமம். பெருக்கற்பலன் இரு சிறிய தொகைகளுக்குரியது என்பதால் மிகை பொது வித்தியாசத்துடன் தொகைகளை ஏறு வரிசையில் அமைப்பது உதவும்.'],
+        ['Let the middle amount be the center. The offsets of the two outer amounts cancel in the sum, giving the center immediately. Divide the given product by that center to get the smallest amount.', 'நடு தொகையை மையமாகக் கொள்ளவும். இரு முனைத் தொகைகளின் மாற்றங்கள் கூடுதலில் நீங்குவதால் மையத் தொகை நேரடியாகக் கிடைக்கும். கொடுக்கப்பட்ட பெருக்கற்பலனை மையத் தொகையால் வகுத்துச் சிறிய தொகையைக் காண்க.'],
+        ['Subtract the two smaller amounts from ₹207 to obtain ₹71 independently. The differences 69 minus 67 and 71 minus 69 are equal. The product ₹4623 is obtained from exactly the two smaller amounts.', '₹207-இலிருந்து இரு சிறிய தொகைகளையும் கழித்துத் தனியாக ₹71-ஐக் காணலாம். 69-இலிருந்து 67-ஐக் கழித்ததும் 71-இலிருந்து 69-ஐக் கழித்ததும் சமம். சரியாக இரு சிறிய தொகைகளைப் பெருக்கினால்தான் ₹4623 கிடைக்கும்.'],
+        [stage([0, 1], 2, 'Use the sum to find the middle amount', 'கூடுதலைக் கொண்டு நடுத் தொகையைக் காண்க'), stage([2], 2, 'Use the product to find the smallest amount', 'பெருக்கற்பலனைக் கொண்டு மிகச்சிறிய தொகையைக் காண்க'), stage([3], 1, 'Find all three amounts', 'மூன்று தொகைகளையும் காண்க')],
+        {0: {en: 'Arrange the shares in increasing order around the middle share.', ta: 'நடுத் தொகையை மையமாகக் கொண்டு பங்குகளை ஏறு வரிசையில் அமைக்கவும்.', math: display(String.raw`(a-d),\quad a,\quad(a+d),\qquad d>0`, 'a − d, a, a + d. d > 0.')}}
+      ),
+      historicalMarks: 5,
+      answerMath: {
+        en: display(String.raw`\text{Rs. }67,\quad\text{Rs. }69,\quad\text{Rs. }71`, '₹67, ₹69, ₹71.'),
+        ta: display(String.raw`\text{ரூ. }67,\quad\text{ரூ. }69,\quad\text{ரூ. }71`, '₹67, ₹69, ₹71.')
+      }
+    },
+    'c10-2-ex2-6-q1': progression(
+      ['The first two parts each give a starting term, a constant step and a term count. In part (i) the step increases the terms, while in part (ii) it decreases them.', 'முதல் இரு பகுதிகளிலும் தொடக்க உறுப்பு, மாறாத படி, உறுப்புகளின் எண்ணிக்கை ஆகியவை கொடுக்கப்பட்டுள்ளன. முதல் பகுதியில் படி உறுப்புகளை அதிகரிக்கிறது. இரண்டாம் பகுதியில் குறைக்கிறது.'],
+      ['Use the arithmetic-series formula separately. The last term is one fewer step from the first than the number of terms. The sum equals the number of terms times the average of those endpoints.', 'கூட்டுத் தொடரின் கூடுதல் சூத்திரத்தைத் தனித்தனியாகப் பயன்படுத்துக. கடைசி உறுப்புக்கும் முதல் உறுப்புக்கும் இடையிலான படிகள் உறுப்புகளின் எண்ணிக்கையைவிட ஒன்று குறைவு. கூடுதல் என்பது முனை உறுப்புகளின் சராசரியும் உறுப்புகளின் எண்ணிக்கையும் பெருக்கப்பட்ட மதிப்பு.'],
+      ['In part (i), the endpoints 3 and 159 have mean 81, and 40 copies of 81 give 3240. In part (ii), the endpoints 102 and −28 have mean 37, and 27 copies give 999.', 'முதல் பகுதியில் 3, 159 ஆகிய முனை உறுப்புகளின் சராசரி 81. அதன் 40 மடங்கு 3240. இரண்டாம் பகுதியில் 102, −28 ஆகியவற்றின் சராசரி 37. அதன் 27 மடங்கு 999.'],
+      [stage([0], 1, '(i) Sum the increasing progression', '(i) அதிகரிக்கும் தொடரின் கூடுதலைக் காண்க'), stage([1], 1, '(ii) Sum the decreasing progression', '(ii) குறையும் தொடரின் கூடுதலைக் காண்க')]
+    ),
+    'c10-2-ex2-6-q1-iii': progression(
+      ['The last term is stated, but how many terms precede it is unknown. The terms increase by 7, beginning at 6.', 'கடைசி உறுப்பு கொடுக்கப்பட்டுள்ளது. ஆனால் மொத்த உறுப்புகளின் எண்ணிக்கை தெரியாது. உறுப்புகள் 6-இல் தொடங்கி 7 வீதம் அதிகரிக்கின்றன.'],
+      ['Subtract the first term from 97 and divide by the step to count intervals. Add one to count terms. Then pair the first and last terms, second and next-to-last terms, and so on.', '97-இலிருந்து முதல் உறுப்பைக் கழித்துப் படி அளவால் வகுத்து இடைவெளிகளை எண்ணுக. உறுப்புகளின் எண்ணிக்கைக்கு ஒன்று கூட்டுக. அடுத்து முதல், கடைசி உறுப்புகளையும் இரண்டாம், கடைசிக்கு முந்தைய உறுப்புகளையும் இவ்வாறே சோடிகளாக இணைக்கவும்.'],
+      ['There are seven endpoint pairs. Each sums to 103, which also holds for 13 plus 90. Seven such pairs give 721.', 'முனைகளிலிருந்து ஏழு சோடிகள் கிடைக்கின்றன. ஒவ்வொரு சோடியின் கூடுதலும் 103. 13 உடன் 90-ஐக் கூட்டினாலும் அதே மதிப்பு. ஏழு சோடிகளின் கூடுதல் 721.'],
+      [stage([0, 1], 1, 'Find the number of terms', 'உறுப்புகளின் எண்ணிக்கையைக் காண்க'), stage([2], 1, 'Sum the endpoint pairs', 'முனைச் சோடிகளின் கூடுதலைக் காண்க')]
+    ),
+    'c10-2-ex2-6-q2': progression(
+      ['The odd integers start at 5 and continue without skipping any odd number. Their sum is given, while the positive number of terms is unknown.', 'ஒற்றை முழுக்கள் 5-இல் தொடங்கி எந்த ஒற்றை எண்ணையும் தவிர்க்காமல் தொடர்கின்றன. அவற்றின் கூடுதல் தெரியும். மிகையான உறுப்புகளின் எண்ணிக்கை தெரியாது.'],
+      ['Use a first term of 5 and a difference of 2 in the sum formula. Equate the result to 480 and solve the quadratic. Discard a negative root because it cannot count terms.', 'கூடுதல் சூத்திரத்தில் முதல் உறுப்பு 5, வித்தியாசம் 2 எனப் பிரதியிடுக. கிடைத்ததை 480-க்குச் சமமாக்கி இருபடிச் சமன்பாட்டைத் தீர்க்கவும். உறுப்புகளை எண்ணும்போது எதிர்ம மூலம் பொருந்தாததால் அதை விலக்குக.'],
+      ['With 20 terms, the last odd integer is 43. The mean of 5 and 43 is 24, and 20 times 24 is 480 exactly.', '20 உறுப்புகள் எனில் கடைசி ஒற்றை முழு 43. 5, 43 ஆகியவற்றின் சராசரி 24. 24-இன் 20 மடங்கு சரியாக 480.'],
+      [stage([0, 1], 1, 'Model the sum in terms of its count', 'உறுப்புகளின் எண்ணிக்கையைக் கொண்டு கூடுதலை அமைக்கவும்'), stage([2], 1, 'Solve for a positive count', 'மிகை உறுப்பெண்ணிக்கையைக் காண்க')],
+      {0: {math: display(String.raw`a=5,\quad d=2`, 'a = 5. d = 2.')}}
+    ),
+    'c10-2-ex2-6-q3': progression(
+      ['The term rule gives the value at a particular position. The sum of the first 28 terms uses all those positions from 1 to 28.', 'உறுப்பு விதி ஒரு குறிப்பிட்ட இடத்தின் மதிப்பைத் தருகிறது. முதல் 28 உறுப்புகளின் கூடுதலுக்கு 1 முதல் 28 வரையிலான எல்லா இடங்களும் தேவை.'],
+      ['Evaluate the term rule at the first and twenty-eighth positions. Their average is the mean of every pair taken from the ends, so multiply by the term count.', 'முதல், இருபத்தெட்டாம் இடங்களில் உறுப்பு விதியைப் பயன்படுத்துக. அவற்றின் சராசரி முனைகளிலிருந்து எடுக்கப்படும் ஒவ்வொரு சோடியின் சராசரியும் ஆகும். எனவே உறுப்புகளின் எண்ணிக்கையால் பெருக்குக.'],
+      ['Alternatively, sum four times the positions and subtract three for each position. The positions sum to 406. Four times 406 minus 84 gives 1540.', 'வேறு முறையில் இட எண்களின் கூடுதலை நான்கு மடங்காக்கி, ஒவ்வோர் இடத்திற்கும் 3 வீதம் கழிக்கவும். இட எண்களின் கூடுதல் 406. அதன் நான்கு மடங்கிலிருந்து 84-ஐக் கழித்தால் 1540.'],
+      [stage([0, 1], 1, 'Find both endpoint values', 'இரு முனை உறுப்புகளையும் காண்க'), stage([2], 1, 'Use the endpoint sum formula', 'முனை உறுப்புகளின் கூடுதல் சூத்திரத்தைப் பயன்படுத்துக')]
+    ),
+    'c10-2-ex2-6-q4': progression(
+      ['A partial sum contains every term through its index. The difference of consecutive partial sums therefore gives the new term added at the later index.', 'ஒரு பகுதிக் கூடுதலில் அதன் இட எண் வரையிலான எல்லா உறுப்புகளும் அடங்கும். எனவே அடுத்தடுத்த பகுதிக் கூடுதல்களின் வித்தியாசம் பிந்தைய இடத்தில் புதிதாகச் சேர்ந்த உறுப்பைத் தரும்.'],
+      ['Subtract the formula at the previous position from the formula at the current position. A linear expression in the position has a constant difference, which proves the required arithmetic progression.', 'தற்போதைய இடத்திற்கான கூடுதல் சூத்திரத்திலிருந்து முந்தைய இடத்திற்கான சூத்திரத்தைக் கழிக்கவும். இட எண்ணில் நேரியலான கோவைக்கு வித்தியாசம் மாறாது. இது வேண்டிய கூட்டுத் தொடர்வரிசையை நிறுவுகிறது.'],
+      ['Check the first term −1 and difference 4 in the sum formula. It reproduces the given expression for every positive term count, including one term.', 'முதல் உறுப்பு −1, வித்தியாசம் 4 ஆகியவற்றைக் கூடுதல் சூத்திரத்தில் பிரதியிடுக. ஓர் உறுப்பு உட்பட அனைத்து மிகை உறுப்பெண்ணிக்கைகளுக்கும் கொடுக்கப்பட்ட கோவை மீண்டும் கிடைக்கிறது.'],
+      [stage([0, 1], 2, 'Recover the term from consecutive sums', 'அடுத்தடுத்த கூடுதல்களிலிருந்து உறுப்பைப் பெறுக'), stage([2], 1, 'Show the difference is constant', 'வித்தியாசம் மாறாதது எனக் காட்டுக')]
+    ),
+    'c10-2-ex2-6-q5': progression(
+      ['Two terms are given well apart. The 104th is a hundred equal steps beyond the fourth. Their difference therefore determines the common step.', 'இடைவெளியில் தொலைவில் உள்ள இரு உறுப்புகள் கொடுக்கப்பட்டுள்ளன. 104-ஆம் உறுப்பு நான்காம் உறுப்பிலிருந்து நூறு சமப் படிகள் தொலைவில் உள்ளது. அவற்றின் வித்தியாசம் பொது படி அளவைத் தரும்.'],
+      ['First find the step from those two known terms. Go three steps backward from the fourth term to get the first, then use the first term and step to find the sum through position 35.', 'முதலில் தெரிந்த இரு உறுப்புகளிலிருந்து படி அளவைக் காண்க. நான்காம் உறுப்பிலிருந்து மூன்று படிகள் பின்னோக்கிச் சென்று முதல் உறுப்பைப் பெறுக. பின் முதல் உறுப்பு, படி அளவு ஆகியவற்றைக் கொண்டு 35-ஆம் இடம் வரையிலான கூடுதலைக் காண்க.'],
+      ['The first and thirty-fifth terms are −3.75 and 38.75. Their mean is 17.5, and 35 times that mean is 612.5. The fourth term is three increases from −3.75, returning to zero.', 'முதல், முப்பத்தைந்தாம் உறுப்புகள் −3.75, 38.75. அவற்றின் சராசரி 17.5. அதனை 35 ஆல் பெருக்கினால் 612.5. −3.75-இலிருந்து மூன்று முறை படி அளவைக் கூட்டினால் நான்காம் உறுப்பு பூச்சியம் கிடைக்கிறது.'],
+      [stage([0], 1, 'Find the common difference', 'பொது வித்தியாசத்தைக் காண்க'), stage([1], 1, 'Recover the first term', 'முதல் உறுப்பை மீட்டெடுக்கவும்'), stage([2], 1, 'Find the 35-term sum', '35 உறுப்புகளின் கூடுதலைக் காண்க')]
+    ),
+    'c10-2-ex2-6-q6': progression(
+      ['This sum includes every positive odd number strictly below 450. The first included number is 1 and the last is 449.', 'இக்கூடுதலில் 450-ஐ விடச் சிறிய அனைத்து மிகை ஒற்றை எண்களும் அடங்கும். முதல் உறுப்பு 1, கடைசி உறுப்பு 449.'],
+      ['Count the progression with common difference 2. Then use the mean of its endpoints to compute the sum, or use the equivalent square formula for the first positive odd numbers.', 'பொது வித்தியாசம் 2 கொண்ட தொடர்வரிசையின் உறுப்புகளை எண்ணுக. பின் முனை உறுப்புகளின் சராசரியைக் கொண்டு கூடுதலைக் கணக்கிடுக. முதல் மிகை ஒற்றை எண்களுக்கான சமமான வர்க்கச் சூத்திரத்தையும் பயன்படுத்தலாம்.'],
+      ['The endpoint mean is 225, and there are 225 odd integers. Their sum is therefore 225 squared, which equals 50,625.', 'முனை உறுப்புகளின் சராசரி 225. ஒற்றை முழுக்களின் எண்ணிக்கையும் 225. எனவே கூடுதல் 225-இன் வர்க்கமான 50,625.'],
+      [stage([0], 1, 'Identify the starting and ending odd terms', 'முதல், கடைசி ஒற்றை உறுப்புகளைக் காண்க'), stage([1], 1, 'Count and add the odd integers', 'ஒற்றை முழுக்களை எண்ணிக் கூட்டுக')],
+      {0: {math: display(String.raw`1,\ 3,\ 5,\ \dots,\ 449`, '1, 3, 5, …, 449.')}}
+    ),
+    'c10-2-ex2-6-q7': progression(
+      ['Between the two stated bounds means starting at 603 and ending at 901. Every fourth number is divisible by 4 and must be omitted.', 'கொடுக்கப்பட்ட இரு எல்லைகளுக்கு இடையே என்பதால் 603-இல் தொடங்கி 901-இல் முடிகிறது. ஒவ்வொரு நான்காவது எண்ணும் 4 ஆல் வகுபடும். அவற்றை விலக்க வேண்டும்.'],
+      ['Find the sum of every integer strictly between the endpoints. Separately sum the progression of multiples of 4, from 604 through 900. Subtract the latter sum.', 'எல்லைகளுக்கு இடையில் உள்ள எல்லா முழுக்களின் கூடுதலைக் காண்க. 604 முதல் 900 வரை உள்ள 4-இன் மடங்குகளைத் தனியாகக் கூட்டுக. பிறகு இரண்டாவது கூடுதலைக் கழிக்கவும்.'],
+      ['An independent check sums the classes with residues 1, 2 and 3 modulo 4. They start at 605, 606 and 603. Their sums are 56,475, 55,648 and 56,325, giving the same 168,448.', 'தனிச் சரிபார்ப்பாக மட்டு 4-இல் மீதி 1, 2, 3 தரும் வகுப்புகளைச் சேர்க்கவும். அவை முறையே 605, 606, 603-இல் தொடங்குகின்றன. அவற்றின் கூடுதல்கள் 56,475, 55,648, 56,325. மொத்தம் அதே 168,448.'],
+      [stage([0, 1], 1, 'Sum all the interior integers', 'எல்லைகளுக்கு இடையிலான முழுக்களைக் கூட்டுக'), stage([2], 1, 'Sum only the multiples of 4', '4-இன் மடங்குகளை மட்டும் கூட்டுக'), stage([3], 1, 'Subtract the excluded numbers', 'விலக்க வேண்டிய எண்களின் கூடுதலைக் கழிக்கவும்')],
+      {
+        0: {math: display('n=901-603+1=299', 'n = 901 − 603 + 1 = 299.')},
+        1: {math: display(String.raw`\dfrac{299}{2}(603+901)=224848`, '299/2 × (603 + 901) = 224848.')},
+        2: {math: display(String.raw`\begin{aligned}n_4&=\dfrac{900-604}{4}+1=75\\\dfrac{75}{2}(604+900)&=56400\end{aligned}`, 'n₄ = (900 − 604)/4 + 1 = 75. 75/2 × (604 + 900) = 56400.')},
+        3: {math: display('224848-56400=168448', '224848 − 56400 = 168448.')}
+      }
+    ),
+    'c10-2-ex2-6-q8': progression(
+      ['The monthly instalments form a decreasing arithmetic progression. The cash price is paid once. The two requested amounts are the total instalments and how much that total exceeds the cash price.', 'மாதத் தவணைகள் குறையும் கூட்டுத் தொடர்வரிசையாக உள்ளன. ரொக்க விலை ஒருமுறை செலுத்தப்படுவது. மொத்தத் தவணைத் தொகையையும் அது ரொக்க விலையைவிட எவ்வளவு அதிகம் என்பதையும் காண வேண்டும்.'],
+      ['Use the first instalment, the decrease of 50 and the ten-month count to add the instalments. Subtract the cash price only after finding that total.', 'முதல் தவணை, 50 என்ற குறைவு, பத்து மாதங்கள் ஆகியவற்றைக் கொண்டு தவணைகளைக் கூட்டுக. மொத்தத் தொகையைக் கண்ட பிறகே ரொக்க விலையைக் கழிக்கவும்.'],
+      ['The last payment is ₹4,350, and the first and last average to ₹4,575. Ten payments with that average total ₹45,750. The difference from ₹40,000 is ₹5,750.', 'கடைசித் தவணை ₹4,350. முதல், கடைசித் தவணைகளின் சராசரி ₹4,575. அந்தச் சராசரியுள்ள பத்துத் தவணைகளின் மொத்தம் ₹45,750. ₹40,000 உடன் உள்ள வித்தியாசம் ₹5,750.'],
+      [stage([0, 1], 1, '(i) Add the ten instalments', '(i) பத்துத் தவணைகளைக் கூட்டுக'), stage([2], 1, '(ii) Find the additional cost', '(ii) கூடுதல் செலவைக் காண்க')],
+      {
+        0: {math: display(String.raw`4800,\ 4750,\ 4700,\ \dots\qquad d=-50`, '4800, 4750, 4700, … . d = −50.')},
+        2: {math: display('45750-40000=5750', '45750 − 40000 = 5750.')}
+      }
+    ),
+    'c10-2-ex2-6-q9': progression(
+      ['Each monthly payment rises by ₹300. The cumulative paid amount must reach ₹65,000, so the unknown is the count of full monthly payments.', 'ஒவ்வொரு மாதக் கடன் செலுத்துதலும் ₹300 அதிகரிக்கிறது. இதுவரை செலுத்திய மொத்தம் ₹65,000-ஐ அடைய வேண்டும். ஆகவே முழு மாதத் தவணைகளின் எண்ணிக்கை தெரியாதது.'],
+      ['Write the sum of the first n payments, set it equal to the loan amount and multiply to clear the fraction. Solve for the positive whole-number payment count.', 'முதல் n தவணைகளின் கூடுதலை எழுதிக் கடன் தொகைக்குச் சமமாக்குக. பின்னத்தை நீக்கப் பெருக்கவும். மிகை முழுத் தவணை எண்ணிக்கைக்குச் சமன்பாட்டைத் தீர்க்கவும்.'],
+      ['The twentieth payment is ₹6,100. Its mean with the first payment is ₹3,250, giving ₹65,000 over 20 payments. With the last payment omitted, the balance would still be ₹6,100.', 'இருபதாவது தவணை ₹6,100. முதல் தவணையுடன் அதன் சராசரி ₹3,250. இருபது தவணைகளின் மொத்தம் ₹65,000. கடைசித் தவணையைச் செலுத்தாவிட்டால் ₹6,100 கடன் எஞ்சும்.'],
+      [stage([0], 1, 'Model the total repayment', 'மொத்தக் கடன் செலுத்துதலைச் சமன்பாடாக அமைக்கவும்'), stage([1, 2], 2, 'Solve and check the payment count', 'தவணைகளின் எண்ணிக்கையைக் கண்டு சரிபார்க்கவும்')]
+    ),
+    'c10-2-ex2-6-q10': progression(
+      ['The bottom is step 1 and the top is step 30. Successive steps use two fewer bricks, so the common difference is −2.', 'கீழ்ப்படி முதல் படி. மேலே உள்ளது முப்பதாம் படி. ஒவ்வோர் அடுத்த படிக்கும் இரண்டு செங்கற்கள் குறைவாகத் தேவை. எனவே பொது வித்தியாசம் −2.'],
+      ['Move twenty-nine changes from the bottom to find the top count. Then combine the top and bottom counts to compute the average and multiply by 30 to find the full brick count.', 'கீழ்ப்படியிலிருந்து இருபத்தொன்பது மாற்றங்கள் சென்று மேல்படியின் எண்ணிக்கையைக் காண்க. பின் மேல்படி, கீழ்ப்படி எண்ணிக்கைகளின் சராசரியைக் கொண்டு 30 ஆல் பெருக்கி முழுச் செங்கல் எண்ணிக்கையைக் காண்க.'],
+      ['Pair the bottom and top step, then the second from bottom and second from top. Each of the fifteen pairs uses 142 bricks. Those pairs account for all 2,130 bricks.', 'கீழ்ப்படியையும் மேல்படியையும் இணைக்கவும். அடுத்து இரு முனைகளிலிருந்தும் இரண்டாம் படிகளை இணைக்கவும். பதினைந்து சோடிகளிலும் ஒவ்வொரு சோடிக்கும் 142 செங்கற்கள். அனைத்து சோடிகளும் மொத்தம் 2,130 செங்கற்களைத் தருகின்றன.'],
+      [stage([0], 1, '(i) Count the top step’s bricks', '(i) மேல்படிக்கு வேண்டிய செங்கற்களை எண்ணுக'), stage([1], 1, '(ii) Count all the bricks', '(ii) மொத்தச் செங்கற்களின் எண்ணிக்கையைக் காண்க')],
+      {0: {math: display(String.raw`a_{30}=100+29(-2)=42`, 'a₃₀ = 100 + 29(−2) = 42.')}}
+    ),
+    'c10-2-ex2-6-q11': progression(
+      ['There are m distinct progressions with n terms each. The index k tells which progression is being summed. Both its starting term and its step depend on k.', 'தலா n உறுப்புகள் கொண்ட m வெவ்வேறு கூட்டுத் தொடர்வரிசைகள் உள்ளன. எந்தத் தொடர்வரிசையின் கூடுதலைக் காண்கிறோம் என்பதை இட எண் k காட்டுகிறது. அதன் முதல் உறுப்பும் படி அளவும் k-ஐப் பொறுத்தவை.'],
+      ['Use the n-term sum formula for the kth progression and collect terms involving k. The result is linear in k, so the m sums themselves form an arithmetic progression. Sum their two endpoints by the same formula.', 'k-ஆம் தொடர்வரிசைக்கு n உறுப்புகளின் கூடுதல் சூத்திரத்தைப் பயன்படுத்தி k உள்ள உறுப்புகளை ஒன்று சேர்க்கவும். விடை k-இல் நேரியல். எனவே m கூடுதல்களும் ஒரு கூட்டுத் தொடர்வரிசையாக அமைகின்றன. அதன் முனை உறுப்புகளைப் பயன்படுத்தி அதே முறையில் கூட்டுக.'],
+      ['As a second check, sum the first terms over all progressions and sum their differences separately. The first-term sum is half of m times its successor. The difference sum is m squared. Weight those sums by the n terms and the total of the step counts, and the same closed form follows.', 'வேறு ஒரு சரிபார்ப்பாக, எல்லாத் தொடர்வரிசைகளின் முதல் உறுப்புகளையும் பொது வித்தியாசங்களையும் தனித்தனியாகக் கூட்டுக. முதல் உறுப்புகளின் கூடுதல் m-ஐ அதன் அடுத்த எண்ணால் பெருக்கிக் கிடைத்ததன் பாதி. பொது வித்தியாசங்களின் கூடுதல் m-இன் வர்க்கம். முதல் கூடுதலை n ஆலும் இரண்டாவதைப் படி எண்ணிக்கைகளின் கூடுதலாலும் பெருக்கிக் கூட்டினால் அதே இறுதிச் சூத்திரம் கிடைக்கும்.'],
+      [stage([0], 2, 'Find the sum of the kth progression', 'k-ஆம் தொடர்வரிசையின் கூடுதலைக் காண்க'), stage([1], 1, 'Find the first and last of those sums', 'அந்தக் கூடுதல்களின் முதல், கடைசி உறுப்புகளைக் காண்க'), stage([2], 2, 'Sum the progression of sums', 'கூடுதல்களின் தொடர்வரிசையைக் கூட்டுக')]
+    ),
+    'c10-2-ex2-6-q12': progression(
+      ['All terms have the same denominator, which must be nonzero. The numerators increase by a fixed expression, so the fractions form an arithmetic progression.', 'அனைத்து உறுப்புகளுக்கும் ஒரே பகுதி உள்ளது. அது பூச்சியமற்றதாக இருக்க வேண்டும். தொகுதிகள் ஒரு நிலையான கோவையால் அதிகரிப்பதால் பின்னங்கள் கூட்டுத் தொடர்வரிசையாக அமைகின்றன.'],
+      ['Keep the common denominator and subtract successive numerators to get the step. Insert that step and the first fraction into the twelve-term sum formula, then collect the coefficients of a and b.', 'பொதுப் பகுதியை வைத்துக்கொண்டு அடுத்தடுத்த தொகுதிகளைக் கழித்துப் படி அளவைக் காண்க. அந்தப் படியையும் முதல் பின்னத்தையும் பன்னிரண்டு உறுப்புகளின் கூடுதல் சூத்திரத்தில் பிரதியிட்டு a, b ஆகியவற்றின் கெழுக்களை ஒன்று சேர்க்கவும்.'],
+      ['The coefficients of a are the first 12 positive odd numbers and sum to 144. The coefficients subtracted with b are the first 12 positive integers and sum to 78. These give the same numerator after expanding the factored answer.', 'a-இன் கெழுக்கள் முதல் 12 மிகை ஒற்றை எண்கள். அவற்றின் கூடுதல் 144. b-உடன் கழிக்கப்படும் கெழுக்கள் முதல் 12 மிகை முழுக்கள். அவற்றின் கூடுதல் 78. காரணிப்படுத்திய விடையை விரித்தால் இதே தொகுதி கிடைக்கும்.'],
+      [stage([0], 1, 'Identify the first term and difference', 'முதல் உறுப்பையும் பொது வித்தியாசத்தையும் காண்க'), stage([1, 2], 2, 'Sum twelve terms with the common denominator', 'பொதுப் பகுதியுடன் பன்னிரண்டு உறுப்புகளைக் கூட்டுக')],
+      {
+        0: {
+          math: display(String.raw`\begin{aligned}a+b&\ne0\\T_1&=\dfrac{a-b}{a+b}\\d&=\dfrac{(3a-2b)-(a-b)}{a+b}=\dfrac{2a-b}{a+b}\end{aligned}`, 'a + b ≠ 0. T₁ = (a − b)/(a + b). d = (2a − b)/(a + b).')
+        }
+      }
+    ),
     'c10-2-example-2-6': {
       historicalMarks: 5,
       working: {

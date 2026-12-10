@@ -404,3 +404,622 @@ window.TriggleG10SocratesChapter8 = {
     )
   });
 })();
+
+(() => {
+  'use strict';
+  const bilingual = ([en, ta]) => ({ en, ta });
+  const probability = (understand, plan, verify, stageMarks, historicalMarks) => ({
+    understand: bilingual(understand), plan: bilingual(plan), verify: bilingual(verify),
+    stages: stageMarks.map((marks, index) => ({ indexes: [index], marks })),
+    ...(historicalMarks ? { historicalMarks } : {})
+  });
+
+  Object.assign(window.TriggleG10SocratesChapter8, {
+    'c10-8-ex8-4-q6': probability(
+      ['A pair records the first die before the second. A roll qualifies if the first value is even, if the two values add to eight, or if both conditions hold.',
+       'வரிசைச் சோடியில் முதல் பகடையின் மதிப்பு முன்னால் வரும். முதல் மதிப்பு இரட்டைப்படையாக இருந்தாலோ, இரு மதிப்புகளின் கூடுதல் எட்டாக இருந்தாலோ, இரு நிபந்தனைகளும் நிறைவேறினாலோ அந்தச் சோடி பொருந்தும்.'],
+      ['In the outcome grid, shade the three even rows. Mark the cells whose entries sum to eight. The rows and marked cells can overlap, so count any cell meeting both conditions once.',
+       'விளைவு அட்டவணையில் மூன்று இரட்டைப்படை வரிசைகளுக்கு நிறமிடுக. மதிப்புகளின் கூடுதல் எட்டாகும் கட்டங்களைக் குறிக்கவும். இருவகைக் குறிகளும் உள்ள கட்டங்களை ஒருமுறை மட்டும் எண்ணுக.'],
+      ['The even rows contribute 18 outcomes. In the remaining odd rows, only first values 3 and 5 can pair with a second value to make eight. This adds two outcomes, giving 20 out of 36.',
+       'இரட்டைப்படை வரிசைகளில் 18 விளைவுகள் உள்ளன. மீதமுள்ள ஒற்றைப்படை வரிசைகளில் 3, 5 ஆகிய முதல் மதிப்புகளுக்கு மட்டுமே எட்டுக் கூடுதல் தரும் இரண்டாம் மதிப்பு உண்டு. மேலும் இரண்டு விளைவுகள் கிடைப்பதால் 36-இல் 20 சாதகமானவை.'],
+      [1, 2, 2], 5
+    ),
+    'c10-8-ex8-4-q7': probability(
+      ['The cards are the consecutive odd numbers from 3 through 37. A card qualifies if its number is a multiple of 7 or is prime. The number 7 satisfies both conditions.',
+       'அட்டைகளில் 3 முதல் 37 வரையான அடுத்தடுத்த ஒற்றைப்படை எண்கள் உள்ளன. ஓர் எண் 7-ன் மடங்காகவோ பகா எண்ணாகவோ இருந்தால் அதன் அட்டை பொருந்தும். 7 இரு நிபந்தனைகளையும் நிறைவேற்றுகிறது.'],
+      ['Count the cards from the first value, last value and step size. Test primality by looking for small divisors. Add the two event counts, removing the repeated 7.',
+       'முதல் எண், கடைசி எண், பொதுவித்தியாசம் ஆகியவற்றிலிருந்து அட்டைகளின் எண்ணிக்கையைக் காண்க. சிறிய காரணிகளைக் கொண்டு பகா எண்களைக் கண்டறிக. இரு நிகழ்ச்சிகளின் எண்ணிக்கைகளைக் கூட்டி, இருமுறை வந்த 7-ஐ ஒருமுறை கழிக்கவும்.'],
+      ['The only cards failing both conditions are 9, 15, 25, 27 and 33. All five are composite and none is divisible by 7. Removing them leaves 13 of the 18 cards.',
+       'இரு நிபந்தனைகளுக்கும் பொருந்தாத அட்டைகள் 9, 15, 25, 27, 33 மட்டுமே. ஐந்தும் பகு எண்கள். எதுவும் 7-ஆல் வகுபடாது. அவற்றை நீக்கினால் 18 அட்டைகளில் 13 கிடைக்கும்.'],
+      [1, 1, 1]
+    ),
+    'c10-8-ex8-4-q8': probability(
+      ['There are three coins. At most two tails means zero, one or two tails. At least two heads means two or three heads.',
+       'மூன்று நாணயங்கள் உள்ளன. அதிகபட்சம் இரு பூக்கள் என்றால் பூச்சியம், ஒன்று அல்லது இரண்டு பூக்கள். குறைந்தபட்சம் இரு தலைகள் என்றால் இரண்டு அல்லது மூன்று தலைகள்.'],
+      ['Each coin shows either a head or a tail. An outcome with at least two heads already has fewer than two tails. Counting the larger event is enough.',
+       'ஒவ்வொரு நாணயத்திலும் தலை அல்லது பூ கிடைக்கும். குறைந்தபட்சம் இரு தலைகள் வந்தால் அதிகபட்சம் ஒரு பூ மட்டுமே இருக்க முடியும். அதனால் பெரிய நிகழ்ச்சியை மட்டும் எண்ணினால் போதும்.'],
+      ['It is easier to count the excluded outcome: all three tails. For independent fair coins this has probability one eighth, so the required probability is seven eighths.',
+       'விலக்கப்படும் விளைவை எண்ணுவது எளிது. அது மூன்று பூக்களும் வருவது மட்டுமே. சாராத சீரான நாணயங்களுக்கு அதன் நிகழ்தகவு எட்டில் ஒன்று. எனவே வேண்டிய நிகழ்தகவு எட்டில் ஏழு.'],
+      [1, 1, 1]
+    ),
+    'c10-8-ex8-4-q9': probability(
+      ['The plumbing figure refers to not getting that contract. At least one refers to getting either contract or both. We need the overlap of the two successful outcomes.',
+       'குழாய்கள் பொருத்தும் ஒப்பந்தத்திற்குக் கொடுக்கப்பட்ட மதிப்பு அது கிடைக்காததற்குரியது. குறைந்தது ஒன்று என்பது ஏதேனும் ஓர் ஒப்பந்தமோ இரண்டுமோ கிடைப்பதைக் குறிக்கும். இரு ஒப்பந்தங்களும் கிடைப்பதற்கான நிகழ்தகவைக் காண வேண்டும்.'],
+      ['Convert the plumbing complement into a success probability. The sum of the two success probabilities counts the overlap twice. Subtract the probability of at least one success to leave the overlap.',
+       'குழாய்கள் பொருத்தும் ஒப்பந்தம் கிடைக்காத நிகழ்தகவிலிருந்து அது கிடைக்கும் நிகழ்தகவைக் காண்க. இரு வெற்றிகளின் நிகழ்தகவுகளைக் கூட்டினால் வெட்டு இருமுறை எண்ணப்படும். அதிலிருந்து குறைந்தது ஒரு வெற்றியின் நிகழ்தகவைக் கழித்தால் வெட்டின் நிகழ்தகவு கிடைக்கும்.'],
+      ['On a common denominator of 280, the both, electrification-only, plumbing-only and neither counts are 73, 95, 32 and 80. All are nonnegative, they add to 280, and the first three account for 200 out of 280.',
+       'பொது பகுதி 280-இல், இரண்டு ஒப்பந்தங்களும், மின்சாரம் மட்டும், குழாய்ப் பணி மட்டும், இரண்டுமில்லை என்ற பகுதிகளின் தொகுதிகள் முறையே 73, 95, 32, 80. அனைத்தும் குறையற்றவை. கூடுதல் 280. முதல் மூன்று பகுதிகளின் கூடுதல் 200.'],
+      [1, 1, 1]
+    ),
+    'c10-8-ex8-4-q10': probability(
+      ['The town has 8000 residents. The two groups are females and residents older than 50. The 30 percent refers to the group of 3000 females.',
+       'நகரத்தில் 8000 பேர் உள்ளனர். பெண்களும் 50 வயதிற்கு மேற்பட்டவர்களும் இரு தொகுதிகள். 30 சதவீதம் என்பது 3000 பெண்களை அடிப்படையாகக் கொண்டது.'],
+      ['First compute how many women are already included in the older group. Then count all women and add only the older residents who have yet to be counted.',
+       'வயதானோர் தொகுதியில் ஏற்கெனவே உள்ள பெண்களின் எண்ணிக்கையை முதலில் காண்க. பின் எல்லாப் பெண்களையும் எண்ணி, இதுவரை எண்ணப்படாத 50 வயதிற்கு மேற்பட்டவர்களை மட்டும் அதனுடன் கூட்டுக.'],
+      ['The 1300 older residents include 900 women and 400 others. Add the 400 to all 3000 women to get 3400 qualifying residents. The remaining 4600 residents are outside both groups.',
+       '50 வயதிற்கு மேற்பட்ட 1300 பேரில் 900 பெண்களும் 400 மற்றவர்களும் உள்ளனர். 3000 பெண்களுடன் 400-ஐக் கூட்டினால் 3400 பேர் பொருந்துகின்றனர். மீதமுள்ள 4600 பேர் இரு தொகுதிகளுக்கும் வெளியே உள்ளனர்.'],
+      [1, 1, 1]
+    ),
+    'c10-8-ex8-4-q11': probability(
+      ['The three conditions form a union. Two consecutive heads means there is a pair of heads next to each other. Three heads in a row also contains such a pair.',
+       'மூன்று நிபந்தனைகளின் சேர்ப்பைக் காண வேண்டும். அடுத்தடுத்து இரண்டு தலைகள் என்றால் அருகருகே தலை வரும் ஒரு சோடி இருக்க வேண்டும். அடுத்தடுத்து மூன்று தலைகள் வந்தாலும் அத்தகைய சோடி உள்ளது.'],
+      ['Start with the event that at least one tail appears. Its complement is the one all-heads sequence. Check whether that sequence satisfies either of the other conditions.',
+       'குறைந்தபட்சம் ஒரு பூ வரும் நிகழ்ச்சியிலிருந்து தொடங்குக. அதன் நிரப்பு மூன்று தலைகளும் வரும் ஒரே வரிசை. அது மற்ற இரு நிபந்தனைகளில் ஏதேனும் ஒன்றைப் பூர்த்தி செய்கிறதா என்று பாருங்கள்.'],
+      ['Every sequence either contains a tail or consists entirely of heads. In the second case the first two tosses already give consecutive heads. The complement has no outcomes, so the union has probability one.',
+       'ஒவ்வொரு வரிசையிலும் குறைந்தது ஒரு பூ இருக்கும் அல்லது அனைத்தும் தலைகளாக இருக்கும். இரண்டாம் நிலையில் முதல் இரு சுண்டல்களே அடுத்தடுத்த தலைகளைத் தருகின்றன. நிரப்பில் எந்த விளைவும் இல்லை என்பதால் சேர்ப்பின் நிகழ்தகவு ஒன்று.'],
+      [1, 1, 1]
+    ),
+    'c10-8-ex8-4-q12': probability(
+      ['Three event probabilities are in the ratio 1 to 2 to 3. The problem also gives their three pairwise overlaps, their common overlap and the probability of at least one event.',
+       'மூன்று நிகழ்ச்சிகளின் நிகழ்தகவுகள் 1, 2, 3 என்ற விகிதத்தில் உள்ளன. இரண்டிரண்டு நிகழ்ச்சிகளின் வெட்டுகள், மொத்தப் பொது வெட்டு மற்றும் குறைந்தது ஒரு நிகழ்ச்சி நிகழும் நிகழ்தகவு ஆகியவையும் கொடுக்கப்பட்டுள்ளன.'],
+      ['Represent the three probabilities by one unknown and its two multiples. Inclusion–exclusion counts a pairwise-only overlap twice in the first sum, while the triple overlap is counted three times and then subtracted three times. Add the triple overlap back so it is counted once.',
+       'மூன்று நிகழ்தகவுகளையும் ஒரு தெரியாத மதிப்பாலும் அதன் இரு மடங்குகளாலும் எழுதுக. முதல் கூடுதலில் இரண்டுக்கு மட்டும் பொதுவான பகுதி இருமுறை எண்ணப்படுகிறது. முப்பொது வெட்டு மூன்றுமுறை எண்ணப்பட்டு மூன்றுமுறை கழிக்கப்படுகிறது. அதை ஒருமுறை எண்ண மீண்டும் கூட்டுக.'],
+      ['Use 240 as a common denominator. The numerators for A-only, B-only and C-only are 1, 26 and 91. For the AB-only, BC-only and AC-only pairs, they are 24, 44 and 14. The triple intersection contributes 16. These seven parts sum to 216, and the remaining 24 are outside the union.',
+       '240-ஐப் பொது பகுதியாகப் பயன்படுத்துக. A மட்டும், B மட்டும், C மட்டும் ஆகிய பகுதிகளின் தொகுதிகள் 1, 26, 91. AB மட்டும், BC மட்டும், AC மட்டும் ஆகிய பகுதிகளின் தொகுதிகள் 24, 44, 14. முப்பொது வெட்டின் தொகுதி 16. ஏழு பகுதிகளின் கூடுதல் 216. மீதமுள்ள 24 சேர்ப்பிற்கு வெளியே உள்ளது.'],
+      [1, 1, 2, 1]
+    ),
+    'c10-8-ex8-4-q13': probability(
+      ['The ratio gives boys the first 20 numbers and girls the last 15 numbers. We need all even numbers, plus any odd numbers that meet the condition for their group.',
+       'விகிதப்படி முதல் 20 வரிசை எண்கள் மாணவர்களுக்கும் கடைசி 15 எண்கள் மாணவிகளுக்கும் உரியவை. அனைத்து இரட்டைப்படை எண்களும் பொருந்தும். மீதமுள்ள ஒற்றைப்படை எண்களில் தங்கள் தொகுதிக்குரிய நிபந்தனையை நிறைவேற்றுபவையும் பொருந்தும்.'],
+      ['Count the even numbers in one pass. Then inspect just the odds. The boys’ qualifying odds are prime, and the girls’ qualifying odds are composite. These sets cannot overlap the even numbers or each other.',
+       'இரட்டைப்படை எண்களை முதலில் எண்ணுக. பிறகு ஒற்றைப்படை எண்களை மட்டும் பார்க்கவும். மாணவர்களுக்குப் பகா எண்களும் மாணவிகளுக்குப் பகு எண்களும் பொருந்தும். அவை இரட்டைப்படை எண்களுடன் அல்லது ஒன்றுடன் ஒன்று பொதுவானவை அல்ல.'],
+      ['Only six numbers fail: 1, 9 and 15 from the first group, and 23, 29 and 31 from the second. The number 1 is not prime, and the last three are prime rather than composite. Removing these six leaves 29 favourable outcomes.',
+       'ஆறு எண்கள் மட்டுமே பொருந்தாது. முதல் தொகுதியில் 1, 9, 15. இரண்டாம் தொகுதியில் 23, 29, 31. 1 பகா எண் அல்ல. கடைசி மூன்றும் பகா எண்கள் என்பதால் பகு எண் நிபந்தனைக்குப் பொருந்தாது. ஆறை நீக்கினால் 29 சாதகமான விளைவுகள் உள்ளன.'],
+      [1, 1, 1]
+    )
+  });
+})();
+
+(() => {
+  'use strict';
+  const bilingual = ([en, ta]) => ({ en, ta });
+  const record = (understand, plan, verify, stages, historicalMarks) => ({
+    understand: bilingual(understand), plan: bilingual(plan), verify: bilingual(verify),
+    stages: stages.map(([marks, ...indexes]) => ({ indexes, marks })),
+    ...(historicalMarks ? { historicalMarks } : {})
+  });
+
+  const spread = (
+    understand, plan, { centre, count, sum, squares, unitEn, unitTa, result }
+  ) => record(
+    understand,
+    plan,
+    [
+      `An independent calculation measures deviations from ${centre}. Over all ${count} observations, the deviation sum is ${sum} and the squared-deviation sum is ${squares}. Divide the second sum by ${count} and subtract the square of the mean deviation. Taking the square root gives about ${result} ${unitEn}.`,
+      `தனிச் சரிபார்ப்புக்கு ${centre}-இலிருந்து விலக்கங்களைக் காண்க. ${count} தரவுகளுக்கும் விலக்கங்களின் கூடுதல் ${sum}. அவற்றின் வர்க்கங்களின் கூடுதல் ${squares}. இரண்டாம் கூடுதலை ${count}-ஆல் வகுத்து, சராசரி விலக்கத்தின் வர்க்கத்தைக் கழிக்கவும். வர்க்கமூலம் எடுத்தால் தோராயமாக ${result} ${unitTa} கிடைக்கும்.`
+    ],
+    [[1, 0, 1], [2, 2, 3, 4], [2, 5, 6]]
+  );
+
+  Object.assign(window.TriggleG10SocratesChapter8, {
+    'c10-8-ex8-1-q1-i': record(
+      ['The eight values are not in order. The range is the absolute spread between the two extreme values. The coefficient of range compares the same spread with the sum of the extremes.',
+       'எட்டு மதிப்புகளும் வரிசைப்படுத்தப்படவில்லை. மிகப்பெரிய மற்றும் மிகச்சிறிய மதிப்புகளின் வித்தியாசமே வீச்சு. அந்த வித்தியாசத்தை இரு மதிப்புகளின் கூடுதலுடன் ஒப்பிடுவது வீச்சுக்கெழு.'],
+      ['Find the smallest and largest values by comparing every entry. Use their difference for the range, then divide by their sum to obtain the coefficient.',
+       'எல்லா மதிப்புகளையும் ஒப்பிட்டு மிகச்சிறிய, மிகப்பெரிய மதிப்புகளைக் காண்க. அவற்றின் வித்தியாசமே வீச்சு. அதை அவற்றின் கூடுதலால் வகுத்து வீச்சுக்கெழுவைப் பெறுக.'],
+      ['The first and fourth entries, 63 and 125, bound every value in the list. Starting at 63 and adding the proposed range of 62 returns 125. The spread is about one third of the sum 188.',
+       'பட்டியலின் முதல் மதிப்பு 63, நான்காம் மதிப்பு 125. மற்ற மதிப்புகள் இவற்றுக்கு இடையில் உள்ளன. 63 உடன் வீச்சு 62-ஐக் கூட்டினால் 125 கிடைக்கும். வீச்சு 188 என்ற கூடுதலில் சுமார் மூன்றில் ஒரு பங்கு.'],
+      [[1, 0, 1], [1, 2]], 2
+    ),
+    'c10-8-ex8-1-q1-ii': record(
+      ['These six values have tenths. The relative spread uses the same maximum and minimum as the range. Keep the decimal values until the division is set up.',
+       'இந்த ஆறு மதிப்புகளும் பத்தில் ஓர் இடம் வரை கொடுக்கப்பட்டுள்ளன. வீச்சுக்கும் வீச்சுக்கெழுவுக்கும் ஒரே மிகப்பெரிய, மிகச்சிறிய மதிப்புகளைப் பயன்படுத்த வேண்டும். வகுத்தலை அமைக்கும் வரை தசம மதிப்புகளை அப்படியே வைத்திருக்கவும்.'],
+      ['Subtract the smaller extreme from the larger one. For the coefficient, divide that difference by the sum of the two extremes. Multiplying numerator and denominator by ten removes decimals from the fraction.',
+       'மிகப்பெரிய மதிப்பிலிருந்து மிகச்சிறிய மதிப்பைக் கழிக்கவும். வீச்சுக்கெழுவுக்கு அந்த வித்தியாசத்தை இரு மதிப்புகளின் கூடுதலால் வகுக்கவும். தொகுதியையும் பகுதியையும் பத்தால் பெருக்கினால் பின்னத்திலுள்ள தசமங்கள் நீங்கும்.'],
+      ['In tenths, the extremes are 136 and 614. Their difference is 478 tenths and their sum is 750 tenths. This gives a range of 47.8 and the same coefficient after dividing both integers by two.',
+       'பத்தில் ஒரு பங்கு என்ற அலகில் எல்லை மதிப்புகள் 136, 614. அவற்றின் வித்தியாசம் 478 பத்திலொரு பங்குகள், கூடுதல் 750 பத்திலொரு பங்குகள். எனவே வீச்சு 47.8. இரு முழு எண்களையும் இரண்டால் வகுத்தால் அதே வீச்சுக்கெழுப் பின்னம் கிடைக்கும்.'],
+      [[1, 0, 1], [1, 2]]
+    ),
+    'c10-8-ex8-1-q2': record(
+      ['The smallest value is 13.4. The range 36.8 measures the upward distance from that value to the largest value.',
+       'மிகச்சிறிய மதிப்பு 13.4. மிகச்சிறிய மதிப்பிலிருந்து மிகப்பெரிய மதிப்பு வரையிலான தொலைவு 36.8. அதுவே வீச்சு.'],
+      ['Write the range as the largest value minus the smallest. Then add the minimum to each side to isolate the unknown maximum.',
+       'வீச்சை மிகப்பெரிய மதிப்பிலிருந்து மிகச்சிறிய மதிப்பைக் கழித்த மதிப்பாக எழுதுக. இரு பக்கங்களுடனும் மிகச்சிறிய மதிப்பைக் கூட்டி தெரியாத மிகப்பெரிய மதிப்பைத் தனியே காண்க.'],
+      ['Count in tenths. Moving 368 tenths from 134 tenths reaches 502 tenths. Subtracting 13.4 from 50.2 recovers the given range of 36.8.',
+       'பத்தில் ஒரு பங்கு என்ற அலகில் 134-இலிருந்து 368 முன்னேறினால் 502 கிடைக்கும். 50.2-லிருந்து 13.4-ஐக் கழித்தால் கொடுக்கப்பட்ட வீச்சு 36.8 கிடைக்கிறது.'],
+      [[1, 0, 1], [1, 2]], 2
+    ),
+    'c10-8-ex8-1-q3': record(
+      ['The table gives groups of incomes and their frequencies. The individual incomes are unknown, so the textbook’s grouped-data range uses the outside endpoints of the occupied classes.',
+       'அட்டவணை வருமானப் பிரிவுகளையும் அவற்றின் நிகழ்வெண்களையும் தருகிறது. தனித்தனி வருமானங்கள் தெரியாததால், இப்பாடநூல் முறையில் தரவுள்ள பிரிவுகளின் வெளி எல்லைகளைக் கொண்டு வீச்சைக் காண வேண்டும்.'],
+      ['Locate the first and last occupied classes. Use the lower boundary of the first and the upper boundary of the last. Frequencies tell which classes are occupied.',
+       'நிகழ்வெண் உள்ள முதல், கடைசிப் பிரிவுகளைக் காண்க. முதல் பிரிவின் கீழ் எல்லையையும் கடைசிப் பிரிவின் மேல் எல்லையையும் பயன்படுத்துக. எந்தப் பிரிவுகளில் தரவுகள் உள்ளன என்பதை நிகழ்வெண்கள் தெரிவிக்கின்றன.'],
+      ['There are five consecutive intervals of width 50 between the outside endpoints. Five widths give 250. Subtracting worker counts would compare frequencies rather than incomes.',
+       'வெளி எல்லைகளுக்கிடையில் 50 அகலம் கொண்ட ஐந்து அடுத்தடுத்த இடைவெளிகள் உள்ளன. ஐந்து அகலங்களின் கூடுதல் 250. ஊழியர் எண்ணிக்கைகளைக் கழித்தால் வருமானங்களுக்கு பதில் நிகழ்வெண்களை ஒப்பிட்டதாகிவிடும்.'],
+      [[1, 0, 1], [1, 2, 3]]
+    ),
+    'c10-8-ex8-1-q4': record(
+      ['Use the eight observed counts of completed pages. The assigned 60 pages describe the target. The requested standard deviation measures variation among the eight actual counts.',
+       'முடித்த பக்கங்களின் எட்டு எண்ணிக்கைகளையே பயன்படுத்துக. கொடுக்கப்பட்ட 60 பக்கங்கள் இலக்கு. வேண்டிய திட்டவிலக்கம், எட்டு உண்மையான எண்ணிக்கைகள் எவ்வாறு மாறுபடுகின்றன என்பதைக் காட்டுகிறது.'],
+      ['Calculate the mean and mean of the squared counts. The direct variance formula subtracts the square of the mean. Take the positive square root to express the result in pages.',
+       'சராசரியையும் எண்ணிக்கைகளின் வர்க்கச் சராசரியையும் காண்க. நேரடி விலக்க வர்க்கச் சராசரிச் சூத்திரத்தில் சராசரியின் வர்க்கத்தைக் கழிக்கவும். பக்கங்கள் என்ற அலகில் விடையைப் பெற மிகை வர்க்கமூலத்தை எடுக்கவும்.'],
+      ['Subtracting 34 from each of the eight counts gives deviations whose sum is 3 and whose squares sum to 45. Correcting for the mean deviation gives the same variance, 351 over 64.',
+       'எட்டு எண்ணிக்கைகளிலிருந்தும் 34-ஐக் கழிக்கும்போது விலக்கங்களின் கூடுதல் 3, அவற்றின் வர்க்கங்களின் கூடுதல் 45. சராசரி விலக்கத்திற்காகத் திருத்தினால் அதே 351-ஐ 64-ஆல் வகுத்த விலக்க வர்க்கச் சராசரி கிடைக்கும்.'],
+      [[1, 0, 1], [1, 2], [2, 3], [1, 4, 5]], 5
+    ),
+    'c10-8-ex8-1-q6': record(
+      ['A conventional twelve-hour striking clock repeats its pattern twice in a full day. The first answer counts all strikes. The standard deviation describes the 24 hourly counts.',
+       'பன்னிரண்டு மணி முறையிலான கடிகாரம் ஒரு நாளில் அதே ஒலி வரிசையை இருமுறை எழுப்பும். முதலில் எல்லா ஒலிகளின் மொத்தத்தைக் காண வேண்டும். திட்டவிலக்கம் 24 மணி நேரங்களுக்குரிய ஒலி எண்ணிக்கைகளின் பரவலைக் காட்டுகிறது.'],
+      ['Sum the integers from 1 to 12 and double the total for the full day. Duplicating every observation doubles the data count, total and squared total, so the mean and the variance stay equal to those of one cycle.',
+       '1 முதல் 12 வரை கூட்டி, ஒரு நாளுக்கான மொத்தத்தைப் பெற இரட்டிப்பாக்குக. ஒவ்வொரு மதிப்பும் இருமுறை வருவதால் எண்ணிக்கை, கூடுதல், வர்க்கக் கூடுதல் ஆகியவை இரட்டிப்பாகின்றன. எனவே சராசரியும் விலக்க வர்க்கச் சராசரியும் ஒரு சுற்றின் மதிப்புகளுக்குச் சமமாகவே இருக்கும்.'],
+      ['Pair the hourly counts 1 and 12, 2 and 11, and so on. Each of the six pairs contributes 13 strikes per cycle. For the variance, the distances from 6.5 range from 0.5 to 5.5, each occurring twice per cycle. Squaring and averaging gives 143 over 12.',
+       'மணிநேர ஒலி எண்ணிக்கைகளாக 1, 12 மற்றும் 2, 11 எனச் சோடி அமைக்கவும். ஆறு சோடிகளிலும் தலா 13 ஒலிகள். விலக்க வர்க்கச் சராசரிக்காக 6.5-லிருந்து உள்ள தொலைவுகளைப் பாருங்கள். 0.5 முதல் 5.5 வரை ஒவ்வொரு தொலைவும் ஒரு சுற்றில் இருமுறை வருகிறது. வர்க்கப்படுத்திச் சராசரி எடுத்தால் 143-ஐ 12-ஆல் வகுத்த மதிப்பு கிடைக்கும்.'],
+      [[1, 0, 1], [1, 2, 3], [2, 4, 5]]
+    ),
+    'c10-8-ex8-1-q7': record(
+      ['The list is every integer from 1 to 21, once each. Standard deviation is the square root of the mean squared deviation from their mean.',
+       '1 முதல் 21 வரையான ஒவ்வொரு இயல் எண்ணும் ஒருமுறை இடம்பெறுகிறது. சராசரியிலிருந்து உள்ள விலக்கங்களின் வர்க்கச் சராசரியின் வர்க்கமூலம் திட்டவிலக்கம்.'],
+      ['The values pair around their mean 11. Compute either the squared total first or the sum of the squared distances from 11. Both yield the population variance when used with the proper formula.',
+       'மதிப்புகள் சராசரி 11-க்கு இருபுறமாகச் சோடிகளாக அமைகின்றன. முதலில் மதிப்புகளின் வர்க்கக் கூடுதலையோ, அல்லது 11-லிருந்து உள்ள விலக்கங்களின் வர்க்கக் கூடுதலையோ காணலாம். உரிய சூத்திரத்தைப் பயன்படுத்தினால் இரண்டும் ஒரே விலக்க வர்க்கச் சராசரியைக் கொடுக்கும்.'],
+      ['Relative to 11, there is one zero deviation and two distances of each size 1 through 10. Their squared deviations total 770. Dividing by 21 gives 110 over 3, which agrees with the displayed variance.',
+       '11-ஐப் பொறுத்து ஒரு பூச்சிய விலக்கமும், 1 முதல் 10 வரையிலான ஒவ்வொரு தொலைவும் இருமுறையும் கிடைக்கின்றன. அவற்றின் வர்க்கங்களின் கூடுதல் 770. 21-ஆல் வகுத்தால் காட்டப்பட்ட விலக்க வர்க்கச் சராசரியான 110-ஐ 3-ஆல் வகுத்த மதிப்பு கிடைக்கும்.'],
+      [[1, 0, 1, 2], [1, 3, 4, 5]], 2
+    ),
+    'c10-8-ex8-1-q8': record(
+      ['Every value is moved five units downward. Standard deviation measures the distance of values from their own mean, which also moves.',
+       'ஒவ்வொரு மதிப்பும் ஐந்து அலகுகள் குறைக்கப்படுகிறது. திட்டவிலக்கம் மதிப்புகள் அவற்றின் சராசரியிலிருந்து எவ்வளவு விலகியுள்ளன என்பதைக் காட்டுகிறது. சராசரியும் மாறுகிறது.'],
+      ['Subtract five from the old mean to obtain the new mean. Write the new deviation explicitly. The two subtractions of five cancel, so each squared deviation is unchanged.',
+       'புதிய சராசரியைப் பெற பழைய சராசரியிலிருந்து ஐந்தைக் கழிக்கவும். புதிய விலக்கத்தை எழுதினால் இரு ஐந்துகளும் நீங்குகின்றன. எனவே ஒவ்வொரு விலக்கத்தின் வர்க்கமும் மாறாது.'],
+      ['Take two values 0 and 9. Each lies 4.5 from their mean. After subtracting five, the values are −5 and 4, each 4.5 from the new mean of −0.5. This illustrates the general cancellation.',
+       '0, 9 என்ற மதிப்புகளை எடுத்துக்கொள்ளுங்கள். இரண்டும் சராசரியிலிருந்து 4.5 தொலைவில் உள்ளன. ஐந்தைக் கழித்தால் −5, 4 கிடைக்கும். புதிய சராசரி −0.5-லிருந்து இரண்டும் 4.5 தொலைவில் உள்ளன. இதுவே பொதுவான நீக்கத்தை விளக்குகிறது.'],
+      [[1, 0, 1, 2], [1, 3, 4]]
+    ),
+    'c10-8-ex8-1-q9': record(
+      ['The old standard deviation is 3.6. Every value is divided by 3. We need the new standard deviation and its square, the new variance.',
+       'பழைய திட்டவிலக்கம் 3.6. ஒவ்வொரு மதிப்பும் 3-ஆல் வகுக்கப்படுகிறது. புதிய திட்டவிலக்கத்தையும் அதன் வர்க்கமான புதிய விலக்க வர்க்கச் சராசரியையும் காண வேண்டும்.'],
+      ['The mean is divided by three as well. Thus each signed deviation is one third of its original value. The squared deviations become one ninth as large.',
+       'சராசரியும் மூன்றால் வகுக்கப்படுகிறது. எனவே ஒவ்வொரு குறியுடனான விலக்கமும் அதன் தொடக்க மதிப்பில் மூன்றில் ஒரு பங்காகிறது. விலக்க வர்க்கங்கள் ஒன்பதில் ஒரு பங்காகின்றன.'],
+      ['A pair of values 0 and 7.2 has standard deviation 3.6. Scaling gives 0 and 2.4, each 1.2 from the new mean. Their variance is 1.44, which agrees with the scale-factor calculation.',
+       '0, 7.2 ஆகிய இரு மதிப்புகளின் திட்டவிலக்கம் 3.6. மூன்றால் வகுத்தால் 0, 2.4 கிடைக்கும். இரண்டும் புதிய சராசரியிலிருந்து 1.2 தொலைவில் உள்ளன. அவற்றின் விலக்க வர்க்கச் சராசரி 1.44. இது மடங்கு மாற்றக் கணக்குடன் பொருந்துகிறது.'],
+      [[1, 0], [1, 1, 2, 3]]
+    ),
+    'c10-8-ex8-1-q10': spread(
+      ['The rainfall readings are exact values in millimetres. Each reading occurs as many times as the corresponding place count. The five districts are context. The observations are the recorded places.',
+       'மழையளவுகள் மில்லிமீட்டரில் தரப்பட்ட தனி மதிப்புகள். ஒவ்வொரு மதிப்பும் அதற்குரிய இடங்களின் எண்ணிக்கை அளவு மீண்டும் வருகிறது. ஐந்து மாவட்டங்கள் பின்னணி. தரவாகக் கணக்கிடப்படுபவை மழையளவு பதிவான இடங்கள்.'],
+      ['Use the place counts as weights. Compute the rainfall total and the squared-rainfall total across every place, then apply the direct variance formula.',
+       'இடங்களின் எண்ணிக்கைகளை எடைகளாகப் பயன்படுத்துக. எல்லா இடங்களுக்கும் மழையளவுகளின் கூடுதலையும் அவற்றின் வர்க்கக் கூடுதலையும் காண்க. பின் நேரடி விலக்க வர்க்கச் சராசரிச் சூத்திரத்தைப் பயன்படுத்துக.'],
+      { centre: 55, count: 40, sum: 40, squares: 2450, unitEn: 'mm', unitTa: 'மி.மீ.', result: '7.76' }
+    ),
+    'c10-8-ex8-1-q11': spread(
+      ['Ages are grouped into ten-year intervals. The frequency is the number of affected people in each age group. The calculation estimates the spread of their ages from the grouped data.',
+       'வயதுகள் பத்தாண்டு இடைவெளிகளாகத் தொகுக்கப்பட்டுள்ளன. ஒவ்வொரு வயதுப் பிரிவிலும் பாதிக்கப்பட்டவர்களின் எண்ணிக்கையே நிகழ்வெண். இத்தொகுக்கப்பட்ட தரவிலிருந்து அவர்களின் வயதுப் பரவலை மதிப்பிட வேண்டும்.'],
+      ['Represent an age group by its midpoint, such as 35 for the 30–40 group. Count each midpoint as many times as its frequency when finding the weighted mean and variance.',
+       'ஒரு வயதுப் பிரிவை அதன் மைய மதிப்பால் குறிக்கவும். எடுத்துக்காட்டாக, 30–40 பிரிவுக்கு 35. எடையிட்ட சராசரியும் விலக்க வர்க்கச் சராசரியும் காணும்போது ஒவ்வொரு மைய மதிப்பையும் அதன் நிகழ்வெண் அளவு எண்ணுக.'],
+      { centre: 35, count: 65, sum: 30, squares: 13900, unitEn: 'years', unitTa: 'ஆண்டுகள்', result: '14.6' }
+    ),
+    'c10-8-ex8-1-q12': spread(
+      ['The table groups the plate diameters in centimetres. Individual measurements inside each class are unavailable. The midpoint represents the plates in that class.',
+       'தட்டுகளின் விட்டங்களைச் சென்டிமீட்டர் பிரிவுகளாக அட்டவணை தருகிறது. பிரிவுக்குள் உள்ள தனிப்பட்ட அளவுகள் தெரியாது. அப்பிரிவிலுள்ள தட்டுகளை அதன் மைய மதிப்பு குறிக்கிறது.'],
+      ['Average each pair of class endpoints. Notice that 21 and 24 give 22.5, so retain the half centimetre. Weight the midpoint and its square by the number of plates in that class.',
+       'ஒவ்வொரு பிரிவின் இரு எல்லைகளின் சராசரியைக் காண்க. 21, 24 ஆகியவை 22.5 தருவதால் அரை சென்டிமீட்டரைத் தக்கவைக்கவும். மைய மதிப்பையும் அதன் வர்க்கத்தையும் அப்பிரிவிலுள்ள தட்டுகளின் எண்ணிக்கையால் பெருக்குக.'],
+      { centre: '30.5', count: 84, sum: 20, squares: 3024, unitEn: 'cm', unitTa: 'செ.மீ.', result: '6' }
+    ),
+    'c10-8-ex8-1-q13': spread(
+      ['The race times are grouped. The frequency row gives the 50 students, and the time row gives class endpoints in seconds.',
+       'பந்தய நேரங்கள் பிரிவுகளாகக் கொடுக்கப்பட்டுள்ளன. நிகழ்வெண் நிரை 50 மாணவர்களின் எண்ணிக்கையையும், நேர நிரை வினாடிகளில் பிரிவு எல்லைகளையும் தருகிறது.'],
+      ['Replace each time class by its midpoint. For example, the 10.5–11.5 class contributes seventeen observations represented by 11 seconds. Average the squared values with the same frequencies as the original times.',
+       'ஒவ்வொரு நேரப் பிரிவையும் அதன் மைய மதிப்பால் குறிக்கவும். எடுத்துக்காட்டாக 10.5–11.5 பிரிவின் பதினேழு மாணவர்களுக்கும் 11 வினாடிகள் என்று எடுத்துக்கொள்ளலாம். நேரங்களுக்குரிய அதே நிகழ்வெண்களைப் பயன்படுத்தி வர்க்கச் சராசரியைக் காண்க.'],
+      { centre: 11, count: 50, sum: 8, squares: 78, unitEn: 'seconds', unitTa: 'வினாடிகள்', result: '1.24' }
+    ),
+    'c10-8-ex8-1-q14': record(
+      ['The first mean and standard deviation were calculated from two wrong entries. Replace the entered values 40 and 27 with 45 and 72. The number of candidates stays 100.',
+       'முதல் சராசரியும் திட்டவிலக்கமும் இரு தவறான பதிவுகளைப் பயன்படுத்திக் கணக்கிடப்பட்டன. பதியப்பட்ட 40, 27 ஆகியவற்றுக்கு பதிலாக 45, 72 ஆகியவற்றைச் சேர்க்க வேண்டும். மாணவர் எண்ணிக்கை 100 ஆகவே இருக்கும்.'],
+      ['Recover the original total from the mean. Recover the original square total from the variance and mean. Replace the wrong contributions in each total separately, then recompute both measures.',
+       'சராசரியிலிருந்து தொடக்கக் கூடுதலைக் காண்க. விலக்க வர்க்கச் சராசரியையும் சராசரியையும் பயன்படுத்தித் தொடக்க வர்க்கக் கூடுதலைக் காண்க. இரண்டிலும் தவறான பங்களிப்புகளைத் தனித்தனியாக மாற்றி இரு அளவுகளையும் மீண்டும் கணக்கிடுக.'],
+      ['Use 60 as a reference. The old deviations sum to zero and their squares to 22500. Replacing the two entries makes the deviation sum 50 and the squared-deviation sum 21380. The mean deviation is 0.5, so subtract its square from 213.8 to verify variance 213.55.',
+       '60-ஐக் குறிப்பு மதிப்பாகக் கொள்க. பழைய விலக்கங்களின் கூடுதல் பூச்சியம், வர்க்கங்களின் கூடுதல் 22500. இரு பதிவுகளை மாற்றிய பின் விலக்கங்களின் கூடுதல் 50, வர்க்கங்களின் கூடுதல் 21380. சராசரி விலக்கம் 0.5. அதன் வர்க்கத்தை 213.8-லிருந்து கழித்தால் விலக்க வர்க்கச் சராசரி 213.55 கிடைக்கும்.'],
+      [[2, 0, 1, 2], [2, 3, 4], [1, 5, 6]]
+    ),
+    'c10-8-ex8-1-q15': record(
+      ['The mean gives the total of all seven observations. The variance supplies a second condition through the total of their squares. Five observations are known.',
+       'ஏழு தரவுகளின் சராசரியிலிருந்து மொத்தக் கூடுதல் கிடைக்கிறது. விலக்க வர்க்கச் சராசரி அவற்றின் வர்க்கக் கூடுதல் மூலம் இரண்டாவது நிபந்தனையைக் கொடுக்கிறது. ஐந்து தரவு மதிப்புகள் தெரியும்.'],
+      ['Subtract the known contributions from the overall sum and square sum. The square of the unknowns’ sum gives their product once their square sum is removed. Use their sum and product to identify the two roots.',
+       'மொத்தக் கூடுதலிலிருந்தும் வர்க்கக் கூடுதலிலிருந்தும் தெரிந்த பங்களிப்புகளைக் கழிக்கவும். தெரியாத இரு மதிப்புகளின் கூடுதலின் வர்க்கத்திலிருந்து அவற்றின் வர்க்கக் கூடுதலைக் கழித்து பெருக்கலைக் காண்க. கூடுதல் மற்றும் பெருக்கலிலிருந்து இரண்டு மூலங்களைக் காண்க.'],
+      ['Measure deviations from the given mean 8. The five known deviations add to 2, so the other two must add to −2. Their squares must total 4. The two deviations −2 and 0 meet both requirements and correspond to observations 6 and 8.',
+       'சராசரி 8-லிருந்து விலக்கங்களைக் காண்க. தெரிந்த ஐந்து விலக்கங்களின் கூடுதல் 2. மற்ற இரு விலக்கங்களின் கூடுதல் −2 ஆக வேண்டும். அவற்றின் வர்க்கக் கூடுதல் 4 ஆக வேண்டும். −2, 0 என்ற விலக்கங்கள் இரு நிபந்தனைகளையும் நிறைவேற்றுகின்றன. அவற்றுக்குரிய தரவு மதிப்புகள் 6, 8 ஆகும்.'],
+      [[1, 0, 1], [1, 2, 3], [2, 4, 5], [1, 6]]
+    )
+  });
+})();
+
+(() => {
+  'use strict';
+  const both = ([en, ta]) => ({ en, ta });
+  const variation = (understand, plan, verify, stages, historicalMarks) => ({
+    understand: both(understand), plan: both(plan), verify: both(verify),
+    stages: stages.map(([marks, ...indexes]) => ({ indexes, marks })),
+    ...(historicalMarks ? { historicalMarks } : {})
+  });
+
+  Object.assign(window.TriggleG10SocratesChapter8, {
+    'c10-8-ex8-2-q1': variation(
+      ['The standard deviation 6.5 is a measure of absolute spread. The coefficient of variation asks what percentage of the mean 12.5 that spread represents.',
+       'திட்டவிலக்கம் 6.5 என்பது தரவின் பரவல் அளவு. மாறுபாட்டுக் கெழு அந்தப் பரவல் 12.5 என்ற சராசரியில் எத்தனை சதவீதம் எனக் கேட்கிறது.'],
+      ['Use the mean as the denominator and the standard deviation as the numerator. Multiply that ratio by 100 to express it as a percentage.',
+       'சராசரியைப் பகுதியாகவும் திட்டவிலக்கத்தைத் தொகுதியாகவும் எழுதுக. விகிதத்தைச் சதவீதமாக்க 100-ஆல் பெருக்கவும்.'],
+      ['Half of 12.5 is 6.25, so the requested ratio must be just over one half. Two percent of 12.5 is 0.25. Combining the two pieces gives 6.5, verifying 52 percent.',
+       '12.5-இன் பாதி 6.25. எனவே வேண்டிய விகிதம் பாதியைச் சற்றே விட அதிகமாக இருக்க வேண்டும். 12.5-இன் இரண்டு சதவீதம் 0.25. இரண்டையும் கூட்டினால் 6.5 கிடைக்கிறது. இதனால் 52 சதவீதம் சரிபார்க்கப்படுகிறது.'],
+      [[1, 0, 1], [1, 2, 3, 4]], 2
+    ),
+    'c10-8-ex8-2-q2': variation(
+      ['The standard deviation is 1.2. A coefficient of 25.6 means 1.2 is 25.6 percent of the unknown mean.',
+       'திட்டவிலக்கம் 1.2. மாறுபாட்டுக் கெழு 25.6 என்றால் தெரியாத சராசரியில் 25.6 சதவீதம் 1.2 ஆகும்.'],
+      ['Write the percentage as the decimal 0.256. Multiplying the mean by this decimal would produce the given standard deviation. Divide 1.2 by the decimal to reverse that operation.',
+       'சதவீதத்தை 0.256 என்ற தசமமாக எழுதுக. சராசரியை அந்தத் தசமத்தால் பெருக்கினால் கொடுக்கப்பட்ட திட்டவிலக்கம் கிடைக்கும். மாறாக 1.2-ஐ அந்தத் தசமத்தால் வகுத்தால் சராசரி கிடைக்கும்.'],
+      ['The mean should be a little less than four times 1.2 because 25.6 percent is slightly more than a quarter. The answer 4.6875 is less than 4.8, and multiplying it by 0.256 gives exactly 1.2.',
+       '25.6 சதவீதம் கால்பங்கை விடச் சற்று அதிகம். அதனால் சராசரி 1.2-இன் நான்கு மடங்கை விடச் சற்றுக் குறைவாக இருக்கும். 4.6875 என்பது 4.8-ஐ விடக் குறைவு. அதை 0.256-ஆல் பெருக்கினால் சரியாக 1.2 கிடைக்கிறது.'],
+      [[1, 0, 1, 2], [1, 3, 4, 5]]
+    ),
+    'c10-8-ex8-2-q3': variation(
+      ['The given coefficient, 48 percent, tells us how large the unknown standard deviation is relative to the mean of 15.',
+       'கொடுக்கப்பட்ட மாறுபாட்டுக் கெழு 48 சதவீதம். தெரியாத திட்டவிலக்கம் 15 என்ற சராசரியில் எவ்வளவு பங்கு என்பதை அது காட்டுகிறது.'],
+      ['Take 48 hundredths of the mean. This one step reverses the division by the mean in the coefficient formula.',
+       'சராசரியில் நூறில் 48 பங்கைக் காண்க. மாறுபாட்டுக் கெழுச் சூத்திரத்தில் சராசரியால் வகுப்பதற்கு இது எதிர்ச் செயல்.'],
+      ['Half of 15 is 7.5, and two percent of 15 is 0.3. Subtract 0.3 from 7.5 to get 7.2. This confirms the result independently of the rearrangement.',
+       '15-இன் பாதி 7.5. அதன் இரண்டு சதவீதம் 0.3. 7.5-லிருந்து 0.3-ஐக் கழித்தால் 7.2 கிடைக்கும். இவ்வாறு சூத்திரத்தை மாற்றாமலேயே விடையைச் சரிபார்க்கலாம்.'],
+      [[1, 0, 1, 2], [1, 3, 4, 5]]
+    ),
+    'c10-8-ex8-2-q4': variation(
+      ['The five observations are summarised by their mean and square total. The symbol Σ means add over all five entries. The standard deviation must be found before its size can be compared with the mean.',
+       'ஐந்து தரவுகளை அவற்றின் சராசரியும் வர்க்கக் கூடுதலும் சுருக்கமாகக் காட்டுகின்றன. Σ குறி ஐந்து மதிப்புகளையும் கூட்டுவதைக் குறிக்கும். திட்டவிலக்கத்தைக் கண்ட பின்பே அதைச் சராசரியுடன் ஒப்பிட முடியும்.'],
+      ['Divide the square total by five to get the mean of squares. Subtract the square of the mean to obtain the variance. Take its square root and divide by the mean for the coefficient.',
+       'வர்க்கங்களின் கூடுதலை ஐந்தால் வகுத்து வர்க்கச் சராசரியைக் காண்க. அதிலிருந்து சராசரியின் வர்க்கத்தைக் கழித்து விலக்க வர்க்கச் சராசரியைப் பெறுக. அதன் வர்க்கமூலத்தைச் சராசரியால் வகுத்து மாறுபாட்டுக் கெழுவைக் காண்க.'],
+      ['The total of the observations is 30. Expanding the squares of the deviations from 6 gives 765 minus 12 times 30 plus 5 times 36, or 585. Its mean is 117. The square root exceeds 6, so a coefficient above 100 percent is reasonable.',
+       'தரவு மதிப்புகளின் கூடுதல் 30. 6-லிருந்து உள்ள விலக்கங்களின் வர்க்கங்களை விரித்தால் 765-லிருந்து 12 மடங்கு 30-ஐக் கழித்து, 5 மடங்கு 36-ஐக் கூட்ட வேண்டும். இதனால் 585 கிடைக்கும். அதன் சராசரி 117. வர்க்கமூலம் 6-ஐ விட அதிகம் என்பதால் மாறுபாட்டுக் கெழு 100 சதவீதத்தை விட அதிகமாக இருப்பது பொருத்தமானது.'],
+      [[1, 0, 1], [1, 2], [1, 3, 4]]
+    ),
+    'c10-8-ex8-2-q5': variation(
+      ['All six numbers belong to one data set. We need the spread as a percentage of their mean, so both the mean and standard deviation must be computed.',
+       'ஆறு எண்களும் ஒரே தரவுத் தொகுப்பைச் சேர்ந்தவை. சராசரியின் சதவீதமாகப் பரவலைக் காண வேண்டும். எனவே சராசரியும் திட்டவிலக்கமும் இரண்டையும் கணக்கிட வேண்டும்.'],
+      ['First average the six values. Deviations from the mean are small integers here, which makes the sum of their squares convenient. Use the resulting standard deviation in the coefficient formula.',
+       'முதலில் ஆறு மதிப்புகளின் சராசரியைக் காண்க. இங்கு சராசரியிலிருந்து உள்ள விலக்கங்கள் சிறிய முழு எண்கள். அவற்றின் வர்க்கக் கூடுதலை எளிதாகக் காணலாம். கிடைக்கும் திட்டவிலக்கத்தை மாறுபாட்டுக் கெழுச் சூத்திரத்தில் பயன்படுத்துக.'],
+      ['Directly squaring and adding the original six values gives 5512. Dividing by six and subtracting the square of 30 gives 112 over 6 for the variance. The spread is about 4.32, or a little more than fourteen percent of 30.',
+       'தொடக்க ஆறு மதிப்புகளையும் நேரடியாக வர்க்கப்படுத்திக் கூட்டினால் 5512. ஆறால் வகுத்து 30-இன் வர்க்கத்தைக் கழித்தால் விலக்க வர்க்கச் சராசரி 112-ஐ 6-ஆல் வகுத்த மதிப்பு. பரவல் சுமார் 4.32. அது 30-இன் பதினான்கு சதவீதத்தை விடச் சற்று அதிகம்.'],
+      [[1, 0], [1, 1], [1, 2], [1, 3], [1, 4]], 5
+    ),
+    'c10-8-ex8-2-q6': variation(
+      ['There are eight times in minutes. The mean and standard deviation both have minutes as their unit. In their ratio the units cancel, and the result is reported as a percent.',
+       'எட்டு நேரங்கள் நிமிடங்களில் கொடுக்கப்பட்டுள்ளன. சராசரிக்கும் திட்டவிலக்கத்திற்கும் நிமிடமே அலகு. இவற்றின் விகிதத்தில் அலகுகள் நீங்குகின்றன. விடை சதவீதமாகக் கூறப்படுகிறது.'],
+      ['Find the mean and variance from the eight entries. In the percentage computation, retain the square root until the final rounding. Also show the textbook convention, which rounds the standard deviation first.',
+       'எட்டு மதிப்புகளிலிருந்து சராசரியையும் விலக்க வர்க்கச் சராசரியையும் காண்க. சதவீதத்தைக் கணக்கிடும்போது இறுதித் தோராயமாக்கல் வரை வர்க்கமூலத்தின் துல்லியத்தைத் தக்கவைக்கவும். திட்டவிலக்கத்தை முதலில் தோராயமாக்கும் பாடநூல் முறையையும் காட்டவும்.'],
+      ['The exact variance is 20.5 and the exact mean is 45. A coefficient of 10 percent would correspond to a standard deviation of 4.5, slightly below the true value. The two rounding paths therefore give values just over 10 percent.',
+       'சரியான விலக்க வர்க்கச் சராசரி 20.5. சரியான சராசரி 45. மாறுபாட்டுக் கெழு 10 சதவீதம் என்றால் திட்டவிலக்கம் 4.5 ஆகும். அது உண்மை மதிப்பை விடச் சற்றுக் குறைவு. எனவே இரு தோராயமாக்கல் முறைகளும் 10 சதவீதத்தை விடச் சற்றே அதிகமான விடைகளைக் கொடுக்கின்றன.'],
+      [[1, 0, 1], [2, 2, 3], [1, 4]]
+    ),
+    'c10-8-ex8-2-q7': variation(
+      ['Each student has five marks. The two totals give different means. Compare each standard deviation with its own mean to decide whose marks vary less relative to their usual level.',
+       'ஒவ்வொரு மாணவருக்கும் ஐந்து பாட மதிப்பெண்கள் உள்ளன. இரு கூடுதல்களும் வேறு சராசரிகளைத் தருகின்றன. தங்கள் வழக்கமான மதிப்பெண்ணைக் காட்டிலும் யாருடைய மதிப்பெண்கள் குறைவாக மாறுகின்றன என்பதை அறிய, ஒவ்வொரு திட்டவிலக்கத்தையும் அந்தந்தச் சராசரியுடன் ஒப்பிடுக.'],
+      ['Divide each total by five to get its mean. Compare the coefficients of variation. The smaller coefficient identifies the more consistent set of marks.',
+       'ஒவ்வொரு கூடுதலையும் ஐந்தால் வகுத்துச் சராசரியைக் காண்க. மாறுபாட்டுக் கெழுக்களை ஒப்பிடுக. குறைந்த கெழு அதிக நிலைத்தன்மையுள்ள மதிப்பெண் தொகுப்பைக் காட்டுகிறது.'],
+      ['Sathya’s mean 92 is twenty times 4.6. Vidhya’s mean 96 is forty times 2.4. Therefore Vidhya’s relative spread is half of Sathya’s, agreeing with the comparison.',
+       'சத்யாவின் சராசரி 92 என்பது 4.6-இன் இருபது மடங்கு. வித்யாவின் சராசரி 96 என்பது 2.4-இன் நாற்பது மடங்கு. எனவே வித்யாவின் சார்புப் பரவல் சத்யாவின் சார்புப் பரவலில் பாதியாக உள்ளது.'],
+      [[1, 0], [1, 1], [1, 2], [1, 3], [1, 4]], 5
+    ),
+    'c10-8-ex8-2-q8': variation(
+      ['The table gives the mean and standard deviation separately for three subjects. The subjects have different mean scores. The count of 40 students is context for these summaries.',
+       'அட்டவணை மூன்று பாடங்களுக்கும் சராசரியையும் திட்டவிலக்கத்தையும் தனித்தனியாகத் தருகிறது. பாடங்களின் சராசரி மதிப்பெண்கள் வேறுபடுகின்றன. 40 மாணவர்கள் என்பது இந்தச் சுருக்கங்களுக்குரிய தரவின் எண்ணிக்கை.'],
+      ['For each subject, divide its spread by its mean. Rank the three percentages from smallest to largest. Keep sufficient precision because the Mathematics and Science percentages are close.',
+       'ஒவ்வொரு பாடத்துக்கும் அதன் திட்டவிலக்கத்தை அதன் சராசரியால் வகுக்கவும். மூன்று சதவீதங்களையும் சிறியது முதல் பெரியது வரை வரிசைப்படுத்துக. கணிதத்துக்கும் அறிவியலுக்கும் மதிப்புகள் நெருக்கமாக இருப்பதால் போதிய துல்லியத்துடன் கணக்கிடுக.'],
+      ['Before rounding, compare 12 divided by 56 with 14 divided by 65. Cross-multiplication gives 780 and 784, so Science has the larger ratio. Social Science has ratio one sixth, which is less than both.',
+       'தோராயமாக்குவதற்கு முன் 12-ஐ 56-ஆல் வகுத்த விகிதத்தையும் 14-ஐ 65-ஆல் வகுத்த விகிதத்தையும் ஒப்பிடுக. குறுக்குப் பெருக்கல்கள் 780, 784. எனவே அறிவியலின் விகிதம் பெரியது. சமூக அறிவியலின் விகிதம் ஆறில் ஒன்று. அது இரண்டையும் விடச் சிறியது.'],
+      [[1, 0], [1, 1, 2, 3], [1, 4]]
+    )
+  });
+})();
+
+(() => {
+  'use strict';
+  const both = ([en, ta]) => ({ en, ta });
+  const route = (understand, plan, verify, groups, historicalMarks) => ({
+    understand: both(understand), plan: both(plan), verify: both(verify),
+    stages: groups.map(indexes => ({ indexes, marks: 1 })),
+    ...(historicalMarks ? { historicalMarks } : {})
+  });
+  const sample = [[0], [1, 2]];
+  const die = (understand, plan, verify) => route(understand, plan, verify, sample);
+  const coin = (understand, plan, verify) => route(understand, plan, verify, sample);
+  const bag = (understand, plan, verify) => route(understand, plan, verify, sample);
+
+  Object.assign(window.TriggleG10SocratesChapter8, {
+    'c10-8-ex8-3-q1': route(
+      ['Label the coins first, second and third. H means heads, and T means tails. Each final result records three letters in the same order.',
+       'நாணயங்களை முதல், இரண்டாம், மூன்றாம் எனக் குறிக்கவும். H தலை, T பூ. ஒவ்வொரு இறுதி விளைவும் மூன்று குறிகளை அதே வரிசையில் பதிவு செய்கிறது.'],
+      ['From the start draw two branches, H and T. At every branch endpoint add H and T for the next coin until you have three levels. Read each path from start to end.',
+       'தொடக்கத்திலிருந்து H, T என இரு கிளைகளை வரைக. அடுத்த நாணயத்திற்காக ஒவ்வொரு கிளை முனையிலும் H, T எனக் கிளைகளைச் சேர்க்கவும். மூன்று நிலைகள் ஆனதும் தொடக்கத்திலிருந்து இறுதிவரை ஒவ்வொரு பாதையையும் வாசிக்கவும்.'],
+      ['The tree has two branches at each of three levels, so it has eight leaves. Four leaves start with H and four start with T. Within each group the last two letters run through HH, HT, TH and TT.',
+       'மூன்று நிலைகளிலும் தலா இரு கிளைகள் இருப்பதால் மரத்தில் எட்டு இறுதி முனைகள் உள்ளன. நான்கு விளைவுகள் H-இலும் நான்கு T-இலும் தொடங்குகின்றன. ஒவ்வொரு தொகுதியிலும் கடைசி இரு குறிகள் HH, HT, TH, TT என மாறுகின்றன.'],
+      [[0, 1], [2]]
+    ),
+    'c10-8-ex8-3-q2': route(
+      ['Each of the six balls has a distinct label. The words “at a time” allow unordered pairs. To build the requested tree, temporarily distinguish the first and second branches of a selection.',
+       'ஆறு பந்துகளுக்கும் வெவ்வேறு எண்கள் உள்ளன. “ஒரே நேரத்தில்” என்ற சொற்றொடர் வரிசையற்ற சோடிகளையும் அனுமதிக்கிறது. கேட்கப்பட்ட மர வரைபடத்தை உருவாக்கத் தேர்வின் முதல், இரண்டாம் கிளைகளைத் தற்காலிகமாக வேறுபடுத்துக.'],
+      ['Draw six first branches. For any first label, draw the five second branches that use a different label. Follow each path to obtain an ordered pair. If order is ignored, keep one representative with smaller label first.',
+       'ஆறு முதல் கிளைகளை வரைக. ஒவ்வொரு முதல் எண்ணுக்கும் அதிலிருந்து வேறுபட்ட ஐந்து எண்களை இரண்டாம் கிளைகளாக வரைக. ஒவ்வொரு பாதையிலிருந்தும் ஒரு வரிசைச் சோடி கிடைக்கும். வரிசையைக் கருதாவிட்டால் சிறிய எண் முதலில் வரும் ஒரே சோடியை வைத்துக்கொள்ளவும்.'],
+      ['No path repeats a label. Switching the two labels pairs each ordered leaf with one other leaf, so the tree has 30 ordered leaves and represents 15 distinct simultaneous pairs.',
+       'எந்தப் பாதையிலும் ஒரே எண் மீண்டும் வராது. இரு எண்களின் இடத்தை மாற்றினால் ஒவ்வொரு வரிசை விளைவுக்கும் ஒரு துணை விளைவு கிடைக்கும். எனவே மரத்தில் 30 வரிசை விளைவுகள் உள்ளன. அவை ஒரே நேரத்தில் எடுக்கப்படும் 15 வெவ்வேறு சோடிகளைக் குறிக்கின்றன.'],
+      [[0], [1]]
+    ),
+    'c10-8-ex8-3-q3-i': route(
+      ['The overbar denotes the complement of A, so the probabilities for A and its complement account for the whole sample space. Their ratio is 17 to 15.',
+       'மேல்கோடு A-இன் நிரப்பு நிகழ்ச்சியைக் குறிக்கிறது. A மற்றும் அதன் நிரப்பின் நிகழ்தகவுகள் முழுக் கூறுவெளியையும் நிரப்புகின்றன. அவற்றின் விகிதம் 17 : 15.'],
+      ['Split total probability one into 32 equal shares. Allocate 17 shares to A and 15 to its complement. The count 640 is only needed if converting to outcome counts.',
+       'மொத்த நிகழ்தகவு ஒன்றை 32 சம பங்குகளாகப் பிரிக்கவும். A-க்கு 17 பங்குகளையும் அதன் நிரப்புக்கு 15 பங்குகளையும் ஒதுக்கவும். விளைவு எண்ணிக்கைகளாக மாற்ற 640 தேவை.'],
+      ['The two probabilities have a common denominator of 32. The numerators add to 32 and are in the stated 17 to 15 ratio.',
+       'இரு நிகழ்தகவுகளுக்கும் பொது பகுதி 32. தொகுதிகளின் கூடுதல் 32. அவற்றின் விகிதம் கொடுக்கப்பட்ட 17 : 15 ஆகும்.'],
+      [[0, 1], [2]]
+    ),
+    'c10-8-ex8-3-q3-ii': route(
+      ['This part asks for the number of outcomes in A, rather than its probability. The textbook model treats the 640 outcomes as equally likely.',
+       'இந்தப் பகுதி A-இன் நிகழ்தகவைக் கேட்கவில்லை. அதிலுள்ள விளைவுகளின் எண்ணிக்கையைக் கேட்கிறது. பாடநூல் மாதிரியில் 640 விளைவுகளும் சமவாய்ப்புடையவை.'],
+      ['The ratio describes 32 equal shares of the whole space. Find the size of one share by dividing 640 by 32. The event A contains 17 such shares.',
+       'விகிதப்படி மொத்தக் கூறுவெளி 32 சம பங்குகளாக உள்ளது. ஒரு பங்கின் அளவைப் பெற 640-ஐ 32-ஆல் வகுக்கவும். A-இல் அத்தகைய 17 பங்குகள் உள்ளன.'],
+      ['The complement contains 15 groups of 20 outcomes, which is 300. Subtract 300 from 640 to obtain 340 for A.',
+       'நிரப்பு நிகழ்ச்சியில் தலா 20 விளைவுகள் கொண்ட 15 பங்குகள் உள்ளன. மொத்தம் 300. 640-லிருந்து 300-ஐக் கழித்தால் A-க்கு 340 கிடைக்கும்.'],
+      [[0], [1]]
+    ),
+    'c10-8-ex8-3-q4': route(
+      ['Two consecutive tails means an adjacent pair of tails. Three tails also qualifies because it contains adjacent pairs. Use independent fair tosses.',
+       'அடுத்தடுத்து இரண்டு பூக்கள் என்றால் அருகருகே வரும் பூக்களின் ஒரு சோடி. மூன்று பூக்களும் பொருந்தும். அதில் அடுத்தடுத்த பூக்கள் உள்ளன. சாராத சீரான சுண்டல்களைக் கொள்க.'],
+      ['Check positions one and two, then positions two and three. Include a result satisfying either pair and count the all-tails result once.',
+       'முதல், இரண்டாம் இடங்களைப் பார்த்துப் பின்னர் இரண்டாம், மூன்றாம் இடங்களைப் பாருங்கள். ஏதாவது ஒரு சோடி பொருந்தும் விளைவைச் சேர்க்கவும். மூன்று பூக்கள் வரும் விளைவை ஒருமுறை எண்ணுக.'],
+      ['The first adjacent pair gives two of the eight outcomes, and the second gives two. They overlap only at TTT. There are three distinct favourable outcomes.',
+       'முதல் இடச்சோடி எட்டில் இரண்டு விளைவுகளைத் தருகிறது. இரண்டாம் இடச்சோடியும் இரண்டைத் தருகிறது. TTT மட்டுமே பொதுவானது. மூன்று வெவ்வேறு சாதகமான விளைவுகள் உள்ளன.'],
+      sample, 2
+    ),
+    'c10-8-ex8-3-q5-i': route(
+      ['The first player chooses from all 1000 cards. A winning number is a perfect square strictly greater than 500 and at most 1000.',
+       'முதல் வீரர் 1000 அட்டைகளிலிருந்தும் தேர்ந்தெடுக்கிறார். வெற்றி எண் 500-ஐ விடப் பெரியதும் 1000-ஐ விட அதிகமில்லாததுமான வர்க்க எண்ணாக இருக்க வேண்டும்.'],
+      ['Look for the first integer whose square exceeds 500, then the last whose square is at most 1000. Count the integers in between, including both endpoints.',
+       'வர்க்கம் 500-ஐ விட அதிகமாகும் முதல் முழு எண்ணையும், வர்க்கம் 1000-ஐ விட அதிகமில்லாத கடைசி முழு எண்ணையும் காண்க. எல்லைகள் இரண்டையும் சேர்த்து இடையிலுள்ள முழு எண்களை எண்ணுக.'],
+      ['The square of 22 is 484, and the square of 32 is 1024. The allowed roots are 23 through 31 inclusive. There are nine, one for each winning card.',
+       '22-இன் வர்க்கம் 484, 32-இன் வர்க்கம் 1024. பொருந்தும் மூலங்கள் 23 முதல் 31 வரை. ஒன்பது மூலங்கள் உள்ளன. ஒவ்வொன்றுக்கும் ஒரு வெற்றி அட்டை உண்டு.'],
+      sample
+    ),
+    'c10-8-ex8-3-q5-ii': route(
+      ['The first player has already won, and that winning card is not put back. The second player chooses from a changed box.',
+       'முதல் வீரர் ஏற்கெனவே வென்றுள்ளார். அந்த வெற்றி அட்டை திரும்ப வைக்கப்படவில்லை. இரண்டாம் வீரர் இப்போது மாறிய பெட்டியிலிருந்து தேர்ந்தெடுக்கிறார்.'],
+      ['Reduce the total by one and also reduce the count of winning cards by one. The 991 losing cards remain, since the removed card was a winner.',
+       'மொத்த எண்ணிக்கையையும் வெற்றி அட்டைகளின் எண்ணிக்கையையும் தலா ஒன்றால் குறைக்கவும். எடுத்த அட்டை வெற்றி அட்டை என்பதால் 991 தோல்வி அட்டைகளும் மாறாமல் உள்ளன.'],
+      ['The remaining box has eight winners and 991 losers. These counts add to 999, and exactly the eight winners are favourable to the second player.',
+       'மீதமுள்ள பெட்டியில் எட்டு வெற்றி அட்டைகளும் 991 தோல்வி அட்டைகளும் உள்ளன. இவற்றின் கூடுதல் 999. எட்டு வெற்றி அட்டைகள் மட்டுமே இரண்டாம் வீரருக்குச் சாதகமானவை.'],
+      sample
+    ),
+    'c10-8-ex8-3-q6-i': route(
+      ['The bag initially holds 12 blue balls and an unknown count x of red balls. We want the probability of red before any extra balls are added.',
+       'தொடக்கப் பையில் 12 நீலப் பந்துகளும் தெரியாத எண்ணிக்கையான x சிவப்புப் பந்துகளும் உள்ளன. புதிய பந்துகளைச் சேர்ப்பதற்கு முன் சிவப்புப் பந்து கிடைக்கும் நிகழ்தகவைக் காண வேண்டும்.'],
+      ['Put the red count in the numerator and the total of blue and red in the denominator. Keep x in the answer because this part alone does not give its value.',
+       'தொகுதியில் சிவப்புப் பந்துகளின் எண்ணிக்கையையும், பகுதியில் நீல மற்றும் சிவப்புப் பந்துகளின் மொத்தத்தையும் எழுதுக. இந்தப் பகுதியில் x-இன் மதிப்பு தெரியாததால் விடையில் x-ஐ வைத்துக்கொள்ளவும்.'],
+      ['When x is zero, the probability is zero. With equal blue and red counts, the fraction becomes one half. Both checks agree with the meaning of the fraction.',
+       'x பூச்சியம் எனில் நிகழ்தகவு பூச்சியம். நீல, சிவப்புப் பந்துகளின் எண்ணிக்கைகள் சமம் எனில் பின்னம் பாதியாகிறது. இரு சரிபார்ப்புகளும் பின்னத்தின் பொருளுடன் பொருந்துகின்றன.'],
+      [[0], [1]]
+    ),
+    'c10-8-ex8-3-q6-ii': route(
+      ['Eight red balls are added. Both the number of favourable outcomes and the total number of outcomes increase by eight. The blue count stays 12.',
+       'எட்டு சிவப்புப் பந்துகள் சேர்க்கப்படுகின்றன. சாதகமான விளைவுகளின் எண்ணிக்கையும் மொத்த விளைவுகளின் எண்ணிக்கையும் எட்டால் அதிகரிக்கின்றன. நீலப் பந்துகளின் எண்ணிக்கை 12 ஆகவே உள்ளது.'],
+      ['Write the new and old fractions, then set the new probability equal to twice the old one. The denominators are positive. Cross-multiply, factor the quadratic and keep the nonnegative count.',
+       'புதிய, பழைய பின்னங்களை எழுதி, புதிய நிகழ்தகவைப் பழைய நிகழ்தகவின் இரு மடங்கிற்குச் சமமாக்குக. பகுதிகள் மிகையானவை. குறுக்குப் பெருக்கி, இருபடிச் சமன்பாட்டைக் காரணிப்படுத்தி, குறையற்ற எண்ணிக்கையை எடுத்துக்கொள்ளவும்.'],
+      ['With four red balls, the original ratio is four out of sixteen. The added balls give twelve red out of twenty-four. The new probability is exactly twice the old one, whereas a negative root cannot count balls.',
+       'நான்கு சிவப்புப் பந்துகள் எனில் முதலில் பதினாறில் நான்கு என்ற விகிதம் கிடைக்கிறது. சேர்த்த பின் இருபத்துநான்கில் பன்னிரண்டு சிவப்புப் பந்துகள். புதிய நிகழ்தகவு பழையதன் சரியான இரு மடங்கு. குறை எண்ணைக் கொண்டு பந்துகளை எண்ண முடியாது.'],
+      [[0], [1, 2], [3]]
+    ),
+    'c10-8-ex8-3-q7-i': die(
+      ['A doublet is a pair of equal face values. The pair records the first die and second die separately.',
+       'இரு பகடைகளிலும் ஒரே முகமதிப்பு வருவது இரட்டை. சோடியில் முதல், இரண்டாம் பகடைகளின் மதிப்புகள் தனித்தனியாகப் பதிவாகின்றன.'],
+      ['Hold the first die fixed. Exactly one second-die value matches it. Repeat for each possible first face.',
+       'முதல் பகடையின் மதிப்பை நிலையாக வைத்துக்கொள்ளவும். அதற்கு இணையாக இரண்டாம் பகடையில் ஒரே ஒரு மதிப்பு பொருந்தும். ஒவ்வொரு முதல் மதிப்புக்கும் இதைச் செய்க.'],
+      ['The matching cells form the six-cell diagonal of a six-by-six grid, giving one sixth of the total.',
+       'பொருந்தும் கட்டங்கள் ஆறுக்கு ஆறு அட்டவணையின் ஆறு மூலைவிட்டக் கட்டங்கள். மொத்தத்தில் ஆறில் ஒரு பங்கு கிடைக்கிறது.']
+    ),
+    'c10-8-ex8-3-q7-ii': die(
+      ['The product must have exactly two positive divisors. If both faces exceed 1, their product has a nontrivial factor and cannot be prime.',
+       'பெருக்கற்பலனுக்கு சரியாக இரண்டு மிகைக் காரணிகள் இருக்க வேண்டும். இரு முக மதிப்புகளும் 1-ஐ விட அதிகமானால் பெருக்கற்பலனுக்கு வேறு காரணி உண்டு. எனவே அது பகா எண்ணாக இருக்காது.'],
+      ['Use 1 on one die and choose 2, 3 or 5 on the other. Count both orders for each prime face.',
+       'ஒரு பகடையில் 1-ஐ வைத்துப் பிற பகடையில் 2, 3, 5 ஆகியவற்றில் ஒன்றைத் தேர்ந்தெடுக்கவும். ஒவ்வொரு பகா முகத்திற்கும் இரு வரிசைகளையும் எண்ணுக.'],
+      ['The only possible primes are 2, 3 and 5, because a prime product equals the face on the die that does not show 1. Each occurs in exactly two orders.',
+       'ஒரு பகடை 1 காட்டும்போது மற்ற பகடையின் முகமதிப்பே பகா பெருக்கற்பலன். எனவே 2, 3, 5 மட்டுமே சாத்தியமான பகா எண்கள். ஒவ்வொன்றும் சரியாக இரு வரிசைகளில் கிடைக்கும்.']
+    ),
+    'c10-8-ex8-3-q7-iii': die(
+      ['The smallest sum is 2 and the largest is 12. The possible prime sums in that interval are 2, 3, 5, 7 and 11.',
+       'மிகச்சிறிய கூடுதல் 2, மிகப்பெரிய கூடுதல் 12. அந்த இடைவெளியில் சாத்தியமான பகா கூடுதல்கள் 2, 3, 5, 7, 11.'],
+      ['Group the face pairs by their sum. For each prime sum, fix the first die and check that the needed second face lies between 1 and 6.',
+       'முக மதிப்புச் சோடிகளை அவற்றின் கூடுதலின்படி தொகுக்கவும். ஒவ்வொரு பகா கூடுதலுக்கும் முதல் மதிப்பை வைத்து, வேண்டிய இரண்டாம் மதிப்பு 1 முதல் 6 வரை உள்ளதா என்று பாருங்கள்.'],
+      ['The five prime sums occur in 1, 2, 4, 6 and 2 ordered pairs respectively. Adding gives 15 qualifying cells in the grid.',
+       'ஐந்து பகா கூடுதல்களும் முறையே 1, 2, 4, 6, 2 வரிசைச் சோடிகளில் கிடைக்கின்றன. அவற்றைக் கூட்டினால் அட்டவணையில் 15 கட்டங்கள் பொருந்துகின்றன.']
+    ),
+    'c10-8-ex8-3-q7-iv': die(
+      ['Each face is at least 1. We need to check whether two such faces can add to 1.',
+       'ஒவ்வொரு பகடையின் முகமதிப்பும் குறைந்தபட்சம் 1. அத்தகைய இரு முகமதிப்புகளின் கூடுதல் 1 ஆக முடியுமா என்று காண வேண்டும்.'],
+      ['Add the smallest face of each die to obtain a lower bound. If that bound exceeds the requested sum, the event is impossible.',
+       'இரு பகடைகளின் மிகச்சிறிய முகமதிப்புகளைக் கூட்டிக் கீழ் எல்லையைக் காண்க. அது கேட்கப்பட்ட கூடுதலை விட அதிகமெனில் நிகழ்ச்சி இயலாது.'],
+      ['The smallest pair is (1, 1) with sum 2. Every one of the remaining pairs has at least this sum, so no pair meets the condition.',
+       'மிகச்சிறிய சோடி (1, 1). அதன் கூடுதல் 2. மற்ற எல்லாச் சோடிகளின் கூடுதலும் குறைந்தபட்சம் 2. எனவே எந்தச் சோடியும் நிபந்தனைக்குப் பொருந்தாது.']
+    ),
+    'c10-8-ex8-3-q8-i': coin(
+      ['All heads means the first, second and third coins must each show heads.',
+       'அனைத்தும் தலை என்றால் முதல், இரண்டாம், மூன்றாம் நாணயங்கள் ஒவ்வொன்றிலும் தலை வர வேண்டும்.'],
+      ['Label the coins and count the eight equally likely sequences. Keep only the sequence with H at all three positions.',
+       'நாணயங்களை வரிசைப்படுத்தி எட்டு சமவாய்ப்பு வரிசைகளை எண்ணுக. மூன்று இடங்களிலும் H உள்ள வரிசையை மட்டும் வைத்துக்கொள்ளவும்.'],
+      ['Independently, each coin has a one-half chance of heads. Multiplying three halves as factors gives one eighth.',
+       'தனித்தனியாக ஒவ்வொரு நாணயத்திலும் தலை வர அரை வாய்ப்பு. அரை என்ற காரணியை மூன்றுமுறை பெருக்கினால் எட்டில் ஒன்று கிடைக்கும்.']
+    ),
+    'c10-8-ex8-3-q8-ii': coin(
+      ['At least one tail includes sequences with one, two or three tails.',
+       'குறைந்தபட்சம் ஒரு பூ என்பதில் ஒன்று, இரண்டு அல்லது மூன்று பூக்கள் உள்ள வரிசைகள் அடங்கும்.'],
+      ['Count the complementary event first. A sequence with no tails must have heads at all three positions.',
+       'நிரப்பு நிகழ்ச்சியை முதலில் எண்ணுக. பூ இல்லாத வரிசையில் மூன்று இடங்களிலும் தலை வர வேண்டும்.'],
+      ['There are three ways to place exactly one tail, three ways to place exactly two, and one all-tail sequence. The total is seven.',
+       'சரியாக ஒரு பூவை அமைக்க மூன்று வழிகள், இரண்டு பூக்களை அமைக்க மூன்று வழிகள், மூன்று பூக்கள் வர ஒரு வழி. மொத்தம் ஏழு.']
+    ),
+    'c10-8-ex8-3-q8-iii': coin(
+      ['At most one head means exactly zero or one head. A sequence containing two heads does not qualify.',
+       'அதிகபட்சம் ஒரு தலை என்றால் பூச்சியம் அல்லது சரியாக ஒரு தலை. இரண்டு தலைகள் உள்ள வரிசை பொருந்தாது.'],
+      ['Count the all-tails sequence, then choose one of the three positions to be the sole head.',
+       'அனைத்தும் பூ வரும் வரிசையை எண்ணுக. பிறகு மூன்று இடங்களில் ஒன்றை மட்டும் தலை வரும் இடமாகத் தேர்ந்தெடுக்கவும்.'],
+      ['Switching every H and T pairs each of the four qualifying sequences with one sequence having at least two heads. Thus the two events divide the eight outcomes equally.',
+       'ஒவ்வொரு H, T குறியையும் மாற்றினால் பொருந்தும் நான்கு வரிசைகளுக்கும் குறைந்தது இரு தலைகள் உள்ள துணை வரிசை கிடைக்கும். எனவே இரு நிகழ்ச்சிகளும் எட்டு விளைவுகளைச் சமமாகப் பிரிக்கின்றன.']
+    ),
+    'c10-8-ex8-3-q8-iv': coin(
+      ['At most two tails allows zero, one or two tails. Three tails is excluded.',
+       'அதிகபட்சம் இரண்டு பூக்கள் என்பது பூச்சியம், ஒன்று அல்லது இரண்டு பூக்களை அனுமதிக்கிறது. மூன்று பூக்கள் விலக்கப்படுகின்றன.'],
+      ['The excluded result is the all-tails sequence. Count every other sequence of the labelled coins.',
+       'மூன்று பூக்கள் வருவதுதான் விலக்கப்பட்ட விளைவு. வரிசைப்படுத்தப்பட்ட நாணயங்களின் மற்ற எல்லா விளைவுகளையும் எண்ணுக.'],
+      ['Count by tail total: one sequence has none, three have one, and three have two. The seven outcomes agree with eight minus the one excluded sequence.',
+       'பூக்களின் எண்ணிக்கையின்படி எண்ணுக. பூ இல்லாமல் ஒரு வரிசை, ஒரு பூவுடன் மூன்று வரிசைகள், இரண்டு பூக்களுடன் மூன்று வரிசைகள். ஏழு விளைவுகள் கிடைக்கின்றன. அது எட்டிலிருந்து விலக்கப்பட்ட ஒரு வரிசையைக் கழித்ததற்குச் சமம்.']
+    ),
+    'c10-8-ex8-3-q9-i': bag(
+      ['A single ball is drawn uniformly. Only the six white balls belong to this event.',
+       'ஒரு பந்து சமவாய்ப்பில் எடுக்கப்படுகிறது. ஆறு வெள்ளைப் பந்துகள் மட்டுமே இந்த நிகழ்ச்சிக்குச் சாதகமானவை.'],
+      ['Add the counts for all four colours for the denominator. Use the white count alone in the numerator.',
+       'பகுதிக்காக நான்கு நிறங்களின் எண்ணிக்கைகளையும் கூட்டுக. வெள்ளைப் பந்துகளின் எண்ணிக்கையை மட்டும் தொகுதியில் எழுதுக.'],
+      ['The other three colours account for 20 balls. Adding 6 white balls gives 26, and reducing both 6 and 26 by a factor of two gives 3 out of 13.',
+       'மற்ற மூன்று நிறங்களும் 20 பந்துகளைக் கொண்டுள்ளன. ஆறு வெள்ளைப் பந்துகளைச் சேர்த்தால் 26. 6, 26 இரண்டையும் இரண்டால் வகுத்தால் 13-இல் 3 கிடைக்கும்.']
+    ),
+    'c10-8-ex8-3-q9-ii': bag(
+      ['The chosen ball may be black or red. One ball cannot be both colours, so the favourable groups are disjoint.',
+       'தேர்ந்தெடுக்கப்படும் பந்து கருப்பாகவோ சிவப்பாகவோ இருக்கலாம். ஒரு பந்து இரு நிறங்களாகவும் இருக்க முடியாது. எனவே சாதகமான தொகுதிகளுக்குப் பொது உறுப்புகள் இல்லை.'],
+      ['Add eight black and five red balls. Divide by the total from all four colours, since each ball has the same chance.',
+       'எட்டு கருப்புப் பந்துகளையும் ஐந்து சிவப்புப் பந்துகளையும் கூட்டுக. ஒவ்வொரு பந்துக்கும் சமவாய்ப்பு உள்ளதால் நான்கு நிறங்களின் மொத்தத்தால் வகுக்கவும்.'],
+      ['White and green together also total 13. Thus the favoured colours and their complement contain equal numbers, and each has probability one half.',
+       'வெள்ளை, பச்சை இரு நிறங்களிலும் மொத்தம் 13 பந்துகள். எனவே சாதகமான நிறங்களிலும் அவற்றின் நிரப்பிலும் எண்ணிக்கைகள் சமம். ஒவ்வொன்றுக்கும் நிகழ்தகவு பாதி.']
+    ),
+    'c10-8-ex8-3-q9-iii': route(
+      ['Not white means any of the three remaining colours. It is the complement of drawing a white ball.',
+       'வெள்ளை அல்ல என்றால் மீதமுள்ள மூன்று நிறங்களில் ஏதாவது ஒன்று. அது வெள்ளைப் பந்து எடுக்கும் நிகழ்ச்சியின் நிரப்பு.'],
+      ['Find the probability of white first and subtract it from one. The total number of balls is the same for both events.',
+       'முதலில் வெள்ளைப் பந்துக்கான நிகழ்தகவைக் கண்டு ஒன்றிலிருந்து கழிக்கவும். இரு நிகழ்ச்சிகளுக்கும் பந்துகளின் மொத்த எண்ணிக்கை ஒன்றே.'],
+      ['Count favourable balls directly: five red plus seven green plus eight black gives 20. Their fraction of the 26 balls simplifies to 10 out of 13.',
+       'சாதகமான பந்துகளை நேரடியாக எண்ணுக. ஐந்து சிவப்பு, ஏழு பச்சை, எட்டு கருப்பு சேர்த்து 20. 26 பந்துகளில் அவற்றின் பங்கு சுருக்கினால் 13-இல் 10.'],
+      [[0], [1]]
+    ),
+    'c10-8-ex8-3-q9-iv': bag(
+      ['The statement excludes white and also excludes black. The remaining favourable colours are red and green.',
+       'வெள்ளையும் கருப்பும் இரண்டும் விலக்கப்படுகின்றன. மீதமுள்ள சாதகமான நிறங்கள் சிவப்பு, பச்சை.'],
+      ['Count the two included groups together, then divide by the total count. Keep excluded balls in the denominator because they can still be drawn.',
+       'சேர்க்கப்பட்ட இரு தொகுதிகளின் எண்ணிக்கைகளைக் கூட்டிப் பந்துகளின் மொத்தத்தால் வகுக்கவும். விலக்கப்பட்ட பந்துகளும் எடுக்கப்படலாம் என்பதால் அவற்றைப் பகுதியிலிருந்து நீக்க வேண்டாம்.'],
+      ['White and black account for six plus eight, or 14 balls. Their complement contains 26 minus 14, or 12 balls, matching the direct count.',
+       'வெள்ளை, கருப்பு பந்துகள் ஆறு கூட்டல் எட்டு, அதாவது 14. அவற்றின் நிரப்பில் 26-லிருந்து 14-ஐக் கழித்த 12 பந்துகள் உள்ளன. அது நேரடிக் கணக்குடன் பொருந்துகிறது.']
+    ),
+    'c10-8-ex8-3-q10': route(
+      ['The 20 bulbs are the non-defective ones. The total also includes an unknown count of defective bulbs, so 20 is not the denominator.',
+       '20 என்பது குறைபாடில்லாத விளக்குகளின் எண்ணிக்கை. குறைபாடுள்ள விளக்குகளின் தெரியாத எண்ணிக்கையும் மொத்தத்தில் அடங்கும். எனவே 20 மட்டும் பகுதி அல்ல.'],
+      ['Since three of every eight units of probability are defective, the other five are non-defective. This ratio gives a quick way to calculate the unknown count as well as the fraction equation.',
+       'எட்டு சம நிகழ்தகவுப் பங்குகளில் மூன்று குறைபாடுள்ளவை எனில் மற்ற ஐந்து குறைபாடில்லாதவை. பின்னச் சமன்பாட்டோடு இந்த விகிதத்தையும் பயன்படுத்தித் தெரியாத எண்ணிக்கையை எளிதில் காணலாம்.'],
+      ['The five non-defective ratio shares correspond to 20 bulbs, so one share is four. The three defective shares give 12. The box then has 32 bulbs, and twelve out of thirty-two reduces to three eighths.',
+       'குறைபாடில்லாத ஐந்து விகிதப் பங்குகள் 20 விளக்குகளுக்குச் சமம். ஒரு பங்கு நான்கு. குறைபாடுள்ள மூன்று பங்குகள் 12. மொத்தம் 32 விளக்குகள். 32-இல் 12 என்பது சுருக்கினால் எட்டில் மூன்று.'],
+      [[0], [1]]
+    ),
+    'c10-8-ex8-3-q11': route(
+      ['The rectangle is the full landing area in the textbook model. The circular area is favourable. Assume the stone lands uniformly in the rectangle. The labelled one foot is a radius.',
+       'பாடநூல் மாதிரியில் முழு விழும் பகுதி செவ்வகம். வட்டப்பகுதி சாதகமானது. கல் செவ்வகத்தில் சீரான சமவாய்ப்புடன் விழும் எனக் கொள்க. குறிக்கப்பட்ட ஓர் அடி ஆரமாகும்.'],
+      ['Compute both areas in square feet. Divide the circle’s area by the rectangle’s area, using the specified value 3.14 for π.',
+       'இரு பரப்பளவுகளையும் சதுர அடியில் காண்க. π-க்கு கொடுக்கப்பட்ட 3.14-ஐப் பயன்படுத்தி வட்டப்பரப்பைச் செவ்வகப்பரப்பால் வகுக்கவும்.'],
+      ['The non-winning region has area 12 minus 3.14, or 8.86 square feet. The two disjoint areas add to 12, and the winning share is a little more than one quarter.',
+       'வெற்றி பெறாத பகுதியின் பரப்பு 12-லிருந்து 3.14-ஐக் கழித்த 8.86 சதுர அடி. இரு பகுதிகளின் பரப்புகளும் சேர்ந்து 12 ஆகின்றன. வெற்றிப் பகுதி கால்பங்கை விடச் சற்றே அதிகம்.'],
+      [[0, 1], [2]]
+    ),
+    'c10-8-ex8-3-q12-i': route(
+      ['A result records Priya’s day and Amuthan’s day. Assume the independently chosen days Monday through Saturday are equally likely for both customers.',
+       'ஒரு விளைவு பிரியாவின் நாளையும் அமுதனின் நாளையும் பதிவு செய்கிறது. திங்கள் முதல் சனி வரை இருவரும் நாளைத் தனித்தனியாகவும் சமவாய்ப்பிலும் தேர்ந்தெடுக்கின்றனர் எனக் கொள்க.'],
+      ['For every Priya day there is one matching Amuthan day. Count matching ordered pairs, then compare with the full six-by-six grid.',
+       'பிரியா செல்லும் ஒவ்வொரு நாளுக்கும் அமுதன் செல்லப் பொருந்தும் ஒரே நாள் உள்ளது. பொருந்தும் வரிசைச் சோடிகளை எண்ணி முழு ஆறுக்கு ஆறு அட்டவணையுடன் ஒப்பிடுக.'],
+      ['If Priya’s day is fixed, Amuthan has six equally likely choices and exactly one matches. This gives the same probability whichever day Priya chose.',
+       'பிரியாவின் நாள் நிலையாக இருந்தால் அமுதனுக்கு ஆறு சமவாய்ப்புத் தேர்வுகள் உள்ளன. ஒன்று மட்டுமே பொருந்தும். பிரியா எந்த நாளைத் தேர்ந்தெடுத்தாலும் இதே நிகழ்தகவு கிடைக்கும்.'],
+      sample
+    ),
+    'c10-8-ex8-3-q12-ii': route(
+      ['Different days is the complement of matching days. Each customer still has the same six choices.',
+       'வெவ்வேறு நாட்கள் என்பது ஒரே நாள் நிகழ்ச்சியின் நிரப்பு. ஒவ்வொரு வாடிக்கையாளருக்கும் அதே ஆறு தேர்வுகள் உள்ளன.'],
+      ['Subtract the matching probability from one. The two events together exhaust all ordered weekday pairs.',
+       'ஒரே நாள் நிகழ்தகவை ஒன்றிலிருந்து கழிக்கவும். இரு நிகழ்ச்சிகளும் சேர்ந்தால் அனைத்து வரிசை நாள் சோடிகளும் அடங்கும்.'],
+      ['Fix any of the six days for Priya. Exactly five choices for Amuthan are different. This counts 30 ordered pairs out of 36, reducing to five sixths.',
+       'பிரியாவுக்கு ஆறு நாட்களில் ஒன்றை நிலைப்படுத்துக. அமுதனுக்கு அதிலிருந்து வேறுபட்ட ஐந்து தேர்வுகள் உள்ளன. 36 வரிசைச் சோடிகளில் 30 கிடைக்கும். சுருக்கினால் ஆறில் ஐந்து.'],
+      [[0], [1]]
+    ),
+    'c10-8-ex8-3-q12-iii': route(
+      ['Consecutive means adjacent in the Monday-to-Saturday list. Sunday is outside the stated interval, and Saturday and Monday are not adjacent in this week’s shop schedule.',
+       'அடுத்தடுத்த நாட்கள் என்றால் திங்கள் முதல் சனி வரையான பட்டியலில் அருகருகே உள்ள நாட்கள். ஞாயிறு கொடுக்கப்பட்ட இடைவெளிக்கு வெளியே உள்ளது. இவ்வாரத்தில் சனியும் திங்களும் அடுத்தடுத்த நாட்கள் அல்ல.'],
+      ['List the five adjacent pairs of days. For each pair, either person may visit on the earlier day, giving two orders.',
+       'அருகருகே உள்ள ஐந்து நாள் சோடிகளை எழுதுக. ஒவ்வொரு சோடியிலும் இருவரில் யாரேனும் ஒருவர் முந்தைய நாளில் வரலாம். அதனால் இரு வரிசைகள் கிடைக்கும்.'],
+      ['Condition on Priya’s day. Monday and Saturday offer one neighbouring choice each, and the four interior days offer two each. The total is ten matching orders.',
+       'பிரியாவின் நாளை வைத்துப் பாருங்கள். திங்கள், சனி ஆகியவற்றுக்கு தலா ஒரு அடுத்த நாள் தேர்வு. நடுவிலுள்ள நான்கு நாட்களுக்கு தலா இரண்டு தேர்வுகள். மொத்தம் பத்து பொருந்தும் வரிசைகள்.'],
+      sample
+    ),
+    'c10-8-ex8-3-q13-i': coin(
+      ['The amount paid to enter does not change how the coin lands. Getting double the entry fee requires three heads.',
+       'நுழைவுக் கட்டணம் நாணயத்தின் விளைவுகளை மாற்றாது. இரு மடங்கு நுழைவுக் கட்டணம் பெற மூன்று தலைகள் வேண்டும்.'],
+      ['Use the eight equally likely sequences of three fair independent tosses. Keep the one sequence with three heads.',
+       'மூன்று சாராத சீரான சுண்டல்களின் எட்டு சமவாய்ப்பு வரிசைகளைப் பயன்படுத்துக. மூன்று தலைகள் உள்ள ஒரே வரிசையை வைத்துக்கொள்ளவும்.'],
+      ['The probability of getting heads on the first, second and third tosses is the product of three probabilities each equal to one half. The amount returned would be ₹300.',
+       'முதல், இரண்டாம், மூன்றாம் சுண்டல்களில் தலை வரும் நிகழ்தகவு தலா அரை என்ற மூன்று நிகழ்தகவுகளின் பெருக்கல். திரும்பப் பெறும் தொகை ₹300.']
+    ),
+    'c10-8-ex8-3-q13-ii': coin(
+      ['Just getting the entry fee means breaking even. Exactly one or exactly two heads qualifies. Three heads belongs to the double-payment outcome.',
+       'நுழைவுக் கட்டணம் மட்டும் திரும்பக் கிடைப்பது செலுத்திய தொகையை மீட்டுக் கொள்வதாகும். சரியாக ஒன்று அல்லது இரண்டு தலைகள் பொருந்தும். மூன்று தலைகள் இரு மடங்கு திரும்பும் நிகழ்ச்சிக்குரியது.'],
+      ['Choose the location of the lone head for the one-head case. For the two-head case choose the location of the lone tail. The two cases cannot overlap.',
+       'ஒரு தலை வரும் நிலையில் அந்தத் தலைக்கான இடத்தைத் தேர்ந்தெடுக்கவும். இரண்டு தலைகள் வரும் நிலையில் ஒரே பூவின் இடத்தைத் தேர்ந்தெடுக்கவும். இரு நிலைகளும் ஒரே நேரத்தில் நிகழாது.'],
+      ['Only the all-heads and all-tails outcomes fail to break even. Removing those two from eight leaves six, which reduces to three quarters of the outcomes.',
+       'செலுத்திய தொகை மட்டும் மீளாத விளைவுகள் மூன்று தலைகளும் மூன்று பூக்களும் மட்டுமே. எட்டிலிருந்து அவற்றை நீக்கினால் ஆறு. அது விளைவுகளில் நான்கில் மூன்று பங்கு.']
+    ),
+    'c10-8-ex8-3-q13-iii': coin(
+      ['Any head triggers at least the return of the entry fee. Dhana loses that fee only if she gets no heads.',
+       'குறைந்தது ஒரு தலை வந்தால் நுழைவுக் கட்டணம் திரும்பக் கிடைக்கும். தலை எதுவும் வராவிட்டால் மட்டுமே தனா அந்தக் கட்டணத்தை இழப்பார்.'],
+      ['Find the unique no-head sequence among the eight fair, independent outcomes.',
+       'எட்டு சாராத சமவாய்ப்பு விளைவுகளில் தலை இல்லாத ஒரே வரிசையைக் காண்க.'],
+      ['The double-payment and break-even cases together cover seven sequences, so precisely one sequence remains for losing the fee. It is TTT.',
+       'இரு மடங்கு கட்டணம் மற்றும் கட்டணம் மட்டும் திரும்பும் நிலைகள் ஏழு வரிசைகளை உள்ளடக்குகின்றன. கட்டணத்தை இழப்பதற்கு ஒரே வரிசை மீதமுள்ளது. அது TTT.']
+    )
+  });
+})();
+
+Object.assign(window.TriggleG10SocratesChapter8['c10-8-ex8-3-q2'], {
+  working: {
+    1: {
+      en: 'Each ordered tree leaf has a distinct reverse. Count the ordered leaves, then divide by two if the selections are simultaneous and the order is ignored.',
+      ta: 'ஒவ்வொரு வரிசை இறுதி விளைவுக்கும் இடம் மாறிய தனி விளைவு உள்ளது. வரிசை விளைவுகளை எண்ணுக. ஒரே நேரத் தேர்வில் வரிசையைக் கருதாவிட்டால் எண்ணிக்கையை இரண்டால் வகுக்கவும்.',
+      math: {
+        latex: String.raw`\begin{aligned}6\times5&=30\\30\div2&=15\end{aligned}`,
+        fallback: '6 × 5 = 30 ordered leaves. 30 ÷ 2 = 15 unordered pairs.',
+        display: true
+      },
+      mathTa: {
+        latex: String.raw`\begin{aligned}6\times5&=30\\30\div2&=15\end{aligned}`,
+        fallback: '6 × 5 = 30 வரிசை விளைவுகள். 30 ÷ 2 = 15 வரிசையற்ற சோடிகள்.',
+        display: true
+      }
+    }
+  }
+});
+
+Object.assign(window.TriggleG10SocratesChapter8['c10-8-ex8-3-q6-ii'], {
+  working: {
+    2: {
+      en: 'Multiply by both positive denominators. Expand, move all terms to one side and factor. Keep the nonnegative root for a count.',
+      ta: 'மிகையான இரு பகுதிகளாலும் பெருக்குக. விரித்து, எல்லா உறுப்புகளையும் ஒரு பக்கத்திற்குக் கொண்டு வந்து காரணிப்படுத்துக. எண்ணிக்கைக்குக் குறையற்ற மூலத்தை எடுத்துக்கொள்ளவும்.',
+      math: {
+        latex: String.raw`\begin{aligned}(x+8)(x+12)&=2x(x+20)\\x^2+20x+96&=2x^2+40x\\x^2+20x-96&=0\\(x+24)(x-4)&=0,\quad x\ge0\implies x=4\end{aligned}`,
+        fallback: '(x + 8)(x + 12) = 2x(x + 20), so x² + 20x − 96 = 0 and (x + 24)(x − 4) = 0. Since x ≥ 0, x = 4.',
+        display: true
+      }
+    }
+  }
+});

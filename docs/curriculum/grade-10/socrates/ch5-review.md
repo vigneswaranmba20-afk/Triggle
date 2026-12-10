@@ -1,6 +1,6 @@
 # Chapter 5 · Coordinate Geometry
 
-Twenty-one routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
+Thirty-five routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
 
 The revised 2025 books are the English PDF with Drive ID `13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of` and the Tamil PDF with Drive ID `1BLAJHjMzbBuYesS2qL6NDEl7Tf3xmNBC`. The source hashes are recorded in the [edition manifest](../trace/g10-2025-complete-inventory.json).
 
@@ -23,3 +23,17 @@ The 15 MCQs and their options were checked against English printed pp. 235–236
 | Q5–Q8 | Q5: direct substitution of (3, 5) satisfies both equations. Q6: a = 2 gives rise −1 and run −8. Q7: rotating the given displacement by 90° gives a positive unit slope. Q8: the perpendicular slope has sign opposite to the original, and their product is −1. |
 | Q9–Q12 | Q9: (0, 8) and (5, 0) satisfy the equation. Q10: the origin satisfies the new equation and its slope times the old slope is −1. Q11: only the stated second/fourth pair in the options has product −1. Q12: the exact intercept is 2.625, confirmed by multiplying by 8. Both printed editions give 2.6 in the closest option without stating a rounding instruction. The existing answer and overlay explain the rounding. |
 | Q13–Q15 | Q13: under the textbook convention, a trapezium has one parallel opposite pair and one nonparallel opposite pair. Q14: comparing both opposite directions establishes a parallelogram, including vertical directions with undefined slopes. Q15: direct substitution satisfies both second-option equations, whose unequal slopes make the intersection unique. |
+
+## Remaining Exercise 5.1 routes
+
+All 18 source subparts now have overlays. The following 14 routes were checked against the same revised 2025 source books. The Chapter 5 area section explicitly defines vertices “taken in order” as counterclockwise in English printed p. 206 / PDF p. 212 and Tamil printed p. 212 / PDF p. 218. Both definition page images were checked as well.
+
+| Routes | English printed / PDF page | Tamil printed / PDF page | Independent mathematical check |
+| --- | ---: | ---: | --- |
+| Q3(i–ii) | 211 / 217 | 218 / 224 | Q3(i): p = 44 gives signed double area 40, while p = 4 would reverse that sign. Q3(ii): p = 13 gives positive base-distance product 64, while p = −3 would give the opposite orientation. The overlay retains the two signed candidates in the working and gives the counterclockwise value as the textbook answer. |
+| Q4(i–ii) | 212 / 218 | 218 / 224 | Q4(i): the midpoint is (4, 0). Q4(ii): at a = 1/2 the first two points coincide, and at a = −1 all three satisfy y = −2x + 2. |
+| Q5(i–ii) | 212 / 218 | 218 / 224 | Splitting along the diagonal from leftmost to rightmost or using the labelled AC gives double-area pairs 19 and 51, and 18 and 50 respectively. The source lists coordinates rather than a cyclic perimeter. The existing SVG labels and perimeter order use the correct simple quadrilaterals. |
+| Q6–Q8 | 212 / 218 | 218 / 224 | Q6: for k = −5 the diagonal base of length 7 divides the area into triangles of heights 3 and 5. The other signed branch k = 11 crosses the stated sides; BC and DA intersect at horizontal coordinate 19/18 in their interiors. Q7: (2, −1) has sum 1 and slope −2 to both known vertices. Q8: average each pair of recovered vertices to recover the three stated midpoints. Joining the midpoints divides the area 24 into four equal parts. |
+| Q9–Q11(iii) | 212 / 218 | 219 / 225 | Q9: the outer triangular pieces total 212, and the square pool has area 90. Q10: a base of 12 and height 10 give area 60, exactly ten 6-square-foot buckets. Q11(i–ii): horizontal bases of length 3 and heights 2.5 and 2 give areas 3.75 and 3. Q11(iii): splitting along BE gives double areas 12.5 and 15.25, for exact area 13.875. |
+
+Existing SVGs for Q5(i–ii), Q8, Q9 and Q11(i–iii) retain the checked coordinates; the Q9 and Q11 figure labels were compared directly with the source page images. The exact historical totals are 5 marks for Q5(i), Q5(ii) and Q6, and 2 marks for Q7. Other allocations in the additional routes are suggested practice marks. The exact-rational substitutions, determinant checks and diagonal subdivisions above were verified locally.

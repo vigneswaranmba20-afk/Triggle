@@ -12,3 +12,54 @@ Both revised 2025 books were inspected as page images. Their Drive IDs and hashe
 Example 8.1 retains the exact March 2024 Q26 match (2 marks) and Example 8.2 retains the exact March 2025 Q26 match (2 marks). Other routes in this batch use suggested marks. Both textbook renderings of Example 8.2 calculate 12 years from all listed classes while the accompanying note directs the student to skip the empty first class. The existing solution preserves that distinction and derives the 10-year estimate. The exact ages are unavailable from the grouped table.
 
 Exercise 8.4 Q1 remains source-blocked. Both inspected editions give the union probability as one third and the probability of A as two thirds, violating containment. The canonical explanation of the contradiction is preserved. No exam allocation was added to that route.
+
+## Exercise 8.4 Q6–Q13
+
+Compared the English printed p. 329 (PDF p. 335) and Tamil printed pp. 341–342 (PDF pp. 347–348). Q6–Q8 start on Tamil PDF p. 347 and Q9–Q13 on p. 348. The exerciser keeps the source’s bilingual wording, probabilities, figures and route IDs. The source-blocked Q1 retains its existing diagnostic.
+
+- Q6. A direct enumeration of all 36 ordered pairs gives 18 in the even rows and two additional pairs, (3, 5) and (5, 3). The existing diagram shades those even rows and outlines all five cells that sum to eight. Three outlined cells overlap the shaded rows. ECHO confirms five marks for March 2024 Q41.
+- Q7. Trial division confirms that exactly five of the 18 odd-numbered cards are neither prime nor divisible by seven.
+- Q8. The condition with at least two heads falls within the at-most-two-tails condition. The excluded triple tail has probability one eighth.
+- Q9. The four disjoint regions have numerators 73, 95, 32 and 80 over 280. The union and both individual probabilities agree with the source.
+- Q10. Count all 3000 women, plus the 400 older residents outside that group. This produces 3400 out of 8000 residents.
+- Q11. The canonical interpretation is that two consecutive heads means at least one adjacent pair of heads. With a tail the outcome satisfies the second condition, and without a tail it satisfies the third. The event is certain.
+- Q12. On denominator 240, the three single-only regions have counts 1, 26 and 91, the pair-only regions 24, 44 and 14, and the triple region 16. These nonnegative counts recover the printed intersection data and union 216/240.
+- Q13. Enumerating the complement gives roll numbers 1, 9, 15, 23, 29 and 31. All other numbers are favourable, so the probability is 29/35.
+
+## Exercise 8.1
+
+Inspected English printed pp. 313–314 (PDF pp. 319–320) and Tamil printed pp. 322–323 (PDF pp. 328–329). The exercise modules retain the prompts, frequency tables, route IDs and exact ECHO tags. The TRACE summary lists Tamil PDF p. 330, one page after the end of the exercise.
+
+Q5 is excluded from scored SOCRATES. English asks about nine workers and lists nine wages. Tamil says ten workers and lists the same nine wages. The baseline correctly restricts the Tamil calculation to the nine printed amounts. A tenth wage is required for a ten-worker variance.
+
+For Q1(i–ii) and Q2, scaled integer calculations confirm both decimal differences and coefficients. Q3 uses the five occupied intervals of width 50. Q4 uses deviations from 34 to independently recover variance 351/64. Q6 pairs the hour counts symmetrically around 6.5 and verifies 156 strikes across two twelve-hour cycles. Q7 sums the squared deviations from 11 and obtains 770/21. Q8 and Q9 are checked by subtracting or dividing the mean along with each observation and by constructing two-value examples. Q10–Q13 are checked with separate weighted deviation sums about 55, 35, 30.5 and 11 respectively. Q14 uses the old mean as the reference and obtains corrected deviation sum 50 and squared sum 21380. Q15 independently verifies both missing observations through deviations from 8.
+
+The exact historical totals used are March 2023 Q26 for Q1(i), July 2025 supplementary Q26 for Q2, July 2024 supplementary Q40 for Q4, and March 2026 Q26 plus July 2024 supplementary Q26 for Q7. The last two appearances carry the same total.
+
+## Exercise 8.2
+
+All eight bilingual prompts, including the Q8 table, were compared to English printed p. 316 (PDF p. 322) and Tamil printed pp. 325–326 (PDF pp. 331–332). No question or table cells were changed. The three verified ECHO totals are two marks on Q1 and five each on Q5 and Q7.
+
+- Q1–Q3. Substituting the three results back into the ratio of standard deviation to mean gives the specified percentages and preserves each given input.
+- Q4. Expanding the deviations from the mean gives square-deviation sum 585 and variance 117. The resulting coefficient exceeds 100 percent because the spread exceeds the mean.
+- Q5. Direct square summation gives 5512 and variance 112/6. The coefficient rounds to 14.4 percent.
+- Q6. Exact variance 20.5 and mean 45 give 10.0615 percent before final rounding. Rounding the standard deviation to 4.53 minutes first yields the textbook result 10.07 percent. Both versions are identified.
+- Q7. The two means 92 and 96 are 20 and 40 times their respective standard deviations. Vidhya therefore has half Sathya’s relative spread.
+- Q8. Cross-products 780 and 784 resolve the closeness of the Mathematics and Science ratios. Social Science is below both at one sixth.
+
+## Exercise 8.3
+
+Reviewed both source pages in each medium. English printed pp. 322–323 (PDF pp. 328–329), Tamil printed pp. 334–335 (PDF pp. 340–341). Q7 continues on the second Tamil page. The printed Q8 Tamil part labels repeat “(ii)” where the canonical reader uses “(iii)” for the third condition. The mathematical ordering agrees.
+
+| Questions | Independent review |
+| --- | --- |
+| Q1–Q2 | Enumerated the three-coin tree’s eight leaves and the numbered-ball tree’s 30 ordered leaves. The “at a time” wording also permits 15 unordered pairs. The overlay explains the distinction in both modes and retains the established ordered tree. |
+| Q3 | The complement and event divide 640 into 15 and 17 groups of 20 under the equally likely outcome model. |
+| Q4 | Enumerated both adjacent-position tail events and removed the one duplicate TTT. ECHO confirms two marks for July 2024 supplementary Q27. |
+| Q5–Q6 | Counted squares by testing 22 and 32 as the excluded boundaries. Checked the remaining winners after the first draw. For the red-ball equation, expanded both products and substituted x = 4 to confirm the doubling. |
+| Q7 | Enumerated all 36 ordered dice outcomes. Doublet, prime product, prime sum and sum one give counts 6, 6, 15 and 0. |
+| Q8–Q9 | Independently enumerated three fair coin outcomes, and computed separate four-colour bag event counts. Subpart tags for Q7–Q9 remain visible. The whole historical marks are not applied to individual parts. |
+| Q10–Q11 | The five non-defective shares correspond to 20 bulbs, so three defective shares correspond to 12. With uniform landing in the depicted rectangle, the winning share is the area of the radius-one circle divided by the area of the four-by-three rectangle. |
+| Q12–Q13 | Enumerated the 36 independent ordered weekday pairs and the eight fair coin sequences. The weekday counts are 6, 30 and 10. The payout counts are 1, 6 and 1. |
+
+All 29 routes have bilingual overlays. The original figure assets are retained. The source assumptions about ordering, coin fairness, uniformly distributed landing and independent weekday choices are explicit in the explanations.

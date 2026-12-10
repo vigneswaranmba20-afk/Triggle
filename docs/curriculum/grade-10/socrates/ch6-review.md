@@ -1,6 +1,6 @@
 # Chapter 6 · Trigonometry
 
-Twenty routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
+Twenty-seven routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
 
 Both revised 2025 books were inspected as page images. Their Drive IDs and hashes are in the [chapter source manifest](../../../../site/data/textbook-fidelity/g10-ch6-ex6-1.json).
 
@@ -20,3 +20,16 @@ All 15 questions and their options were checked against English printed pp. 265�
 | Q1–Q4 | Q1: replacing the reciprocal of secant squared by cosine squared gives 1. Q2: rewriting the factored expression in sine and cosine gives cotangent. Q3: the constants are 2 + 2 + 1 + 1 + 1. Q4: multiplication cancels the sine–cosine product, leaving twice the sum of sine and cosine. |
 | Q5–Q9 | Q5: multiplying 1/25 by 25 returns the identity difference of 1. Q6: the equal sine and cosine squares each equal one half. Q7: the secant term minus the tangent term equals 1 for nonzero scale factors. Q8: expanding the difference of squares gives twice the nonzero denominator. Q9: subtracting the squares cancels the cross terms and brings out cosecant squared minus cotangent squared, which equals 1. |
 | Q10–Q15 | Q10: tangent of 60° is √3. Q11: the two tangent factors give a pole height of one third of the vertical separation. Q12: 60√3 minus 60 rounds to 43.92 m. Q13: substitution gives the correct 30° and 60° tangent ratios. Q14: the proposed shorter height yields reciprocal tangents as required. Q15: the reflection distance equals cloud height plus observer height, while the elevation rise is their difference. Substitution recovers the given angles. |
+
+## Exercise 6.2
+
+All seven routes were checked against both 2025 textbook page images. The [Exercise 6.2 source manifest](../../../../site/data/textbook-fidelity/g10-ch6-ex6-2.json) records the bilingual source pages and figure assets. The question text, diagram assets, and student route IDs are retained. No verified whole-question historical match exists for this group, so the marks are suggested practice allocations.
+
+| Routes | English printed / PDF page | Tamil printed / PDF page | Independent mathematical and figure checks |
+| --- | ---: | ---: | --- |
+| Q1–Q2 | 257 / 263 | 265 / 271 | Q1: tangent of 30° gives a rise of 10√3 over the 30 m ground distance. Q2: a 12 m half-width at 30° gives 4√3 m height, and doubling gives the full width. The existing schematics label the opposite and adjacent lengths accordingly. |
+| Q3–Q4 | 257 / 263 | 266 / 272 | Q3: the common 1.8 m viewing height cancels. Subtracting the two rises with √3 ≈ 1.732 gives exactly 3.66 m under the supplied approximation. Q4: subtracting the two tangent equations gives ground distance about 1.79 m and pedestal height about 1.50 m. The SVGs match the two angles in each prompt and label their respective target heights. |
+| Q5(i–ii) | 257 / 263 | 266 / 272 | In both printed diagrams the 7 m starts at the dome edge, and the second position is another 5 m away. The dome centre is one radius inside the edge. The equal-leg check gives pole height 7 m, and substituting the derived radius in the second triangle gives tangent 30°. The retained SVG identifies the same edge, observations and pole endpoints. |
+| Q6 | 258 / 264 | 266 / 272 | The tower top is 15 m above the pole foot and 5 m above the pole top, with one common adjacent distance. Their ratio is 3, matching the ratio of the two tangents. The retained SVG presents that same geometry. |
+
+Independent ratio and arithmetic substitutions passed for all seven routes. The Grade 10 Ex6.2/6.3 source and mathematics regression passed.

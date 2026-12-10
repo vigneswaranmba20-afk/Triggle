@@ -21,13 +21,14 @@ window.TriggleCoordinateFigures = {
 };
 require(resolve(root, 'site/assets/g10-worked-example-plots.js'));
 
-const records = window.TriggleG10SocratesChapter1;
+const allRecords = window.TriggleG10SocratesChapter1;
 const expectedRecordIds = [
   ...['q1-i', 'q1-ii', 'q1-iii', 'q2', 'q3', 'q4', 'q5', 'q6-i', 'q6-ii', 'q6-iii', 'q7-i', 'q7-ii'].map(x => 'c10-1-ex1-1-' + x),
   ...Array.from({ length: 15 }, (_, i) => 'c10-1-1-6-q' + (i+1)),
   ...[1,2,3,10,11].map(n => 'c10-1-example-1-' + n)
 ];
-assert.deepEqual(Object.keys(records).sort(), expectedRecordIds.sort());
+for (const id of expectedRecordIds) assert(allRecords[id], id);
+const records = Object.fromEntries(expectedRecordIds.map(id => [id, allRecords[id]]));
 
 function authoredMath(item, record, index, lang) {
   const source = item.steps[index];
