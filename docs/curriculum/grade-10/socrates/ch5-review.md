@@ -1,6 +1,6 @@
 # Chapter 5 · Coordinate Geometry
 
-Seventy-four routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
+Eighty-nine routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
 
 The revised 2025 books are the English PDF with Drive ID `13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of` and the Tamil PDF with Drive ID `1BLAJHjMzbBuYesS2qL6NDEl7Tf3xmNBC`. The source hashes are recorded in the [edition manifest](../trace/g10-2025-complete-inventory.json).
 
@@ -63,3 +63,16 @@ All 22 routes were checked against English printed pp. 229–230 (PDF pp. 235–
 | Q12(i–ii), Q13(i–ii), Q14(i–ii) | Direct substitution of each axis intersection confirms the intercept signs and values. In Q14(i) the two signed intercepts are −0.6 and −1.5, and the line contains (1, −4). Q14(ii) uses the lesson's nonzero-intercept form to give both intercepts −4. A through-origin line meets both axes at zero and lies outside that form. |
 
 Historical whole-question totals are retained for Q8 (March 2023 Q21, 2 marks), Q9(i) (July 2026 supplementary Q36, 5 marks), Q10 (March 2024 Q22, 2 marks), Q12(i) (March 2026 Q24, 2 marks) and Q13(ii) (July 2025 supplementary Q23, 2 marks). The remaining exercises use suggested allocations.
+
+## Exercise 5.4
+
+All 15 routes were checked against 2025 English printed p. 235 (PDF p. 241) and Tamil printed pp. 242–243 (PDF pp. 248–249). The [Exercise 5.4 fidelity manifest](../../../../site/data/textbook-fidelity/g10-ch5-ex5-4.json) lists individual page locators. The English and Tamil editions present the two systems in Q11 in reverse order. The two intersections and the line between them are identical. The existing prompts and diagrams are retained.
+
+| Routes | Independent checks |
+| --- | --- |
+| Q1(i–ii), Q2(i–ii) | In the axis-parallel cases, coordinate differences yield zero horizontal slope and undefined vertical slope. The oblique parallel case retains rise 7 per run 10. |
+| Q3(i–ii), Q4–Q6 | Compare coefficients or compare the exact slope products. Substitution confirms p = 4 gives perpendicular lines. The derived lines contain the requested points and have the specified directions. |
+| Q7–Q8 | Each altitude contains its vertex and its slope has product −1 with the opposite side's slope. The bisector contains the segment midpoint and its slope has product −1 with the segment's slope. Existing diagrams illustrate these checked constraints. |
+| Q9–Q12 | Substitute the independently calculated intersections and midpoint into the source line equations and the proposed line equations. Match scaled coefficients for the parallel line and negative reciprocal slopes for the perpendicular line. |
+
+Exact historical totals are retained for Q4 (March 2023 Q22, 2 marks), Q7 (March 2026 Q36, 5 marks), Q8 (March 2024 Q36, 5 marks), and Q9 (July 2024 supplementary Q37, 5 marks). Other marks are recommended practice allocations. Exact-rational point and slope substitutions passed for the whole group.

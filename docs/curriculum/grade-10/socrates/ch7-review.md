@@ -51,3 +51,7 @@ Independent checks included reverse rate and unit conversions (Q1–Q2), the tex
 ## Exercise 7.2
 
 Both question pages were inspected, English printed p. 290 (PDF p. 296) and Tamil printed p. 298 (PDF p. 304). The older TRACE Tamil p. 306 locator points to a later topic. Independent checks include base-area and height scaling (Q1–Q2), circumference times radius over two (Q3), an integral-minute comparison (Q4), factorization and ratio checks (Q5–Q7), a substitution pair yielding equal surface areas (Q8), the algebraic difference of cubes (Q9), and subtraction of similar-cone volumes with litre conversion (Q10). Complete ECHO totals are 5 for Q3 and 2 each for Q6 and Q7.
+
+## Exercise 7.3
+
+All nine routes (seven numbered questions) were compared with English printed p. 294 (PDF p. 300) and Tamil printed p. 302 (PDF p. 308). The existing combined-solid and hemisphere-on-cube figures for Q4 and Q6 were compared to the source. Independent checks included separate component volumes (Q1–Q2), numerical subtraction (Q3), displaced versus remaining volume (Q4), equivalent cylinder height (Q5), separate exposed regions (Q6), and the unrolled cylinder wall (Q7). The exact symbolic volume in Q1 is 1568π/3. The fraction 4928/3 uses the textbook substitution π = 22/7. Complete ECHO totals are 5 each for Q2 and Q5.

@@ -137,3 +137,23 @@ Q1's Tamil source calls the quotient and remainder positive, whereas the English
 Independent checks verified all 15 options, rather than relying on the appendix key. Arithmetic checks used exact residues, divisors, prime products, recurrences, paired arithmetic terms, and a BigInt comparison of the geometric sums through the sixty-fourth power of 2. For Q2, the overlay now proves that the three residue cases apply generally before calculating the cubes. Display checks validated strict KaTeX for 34 scored or localized formula instances. The existing combined Exercise 2.10, Unit Exercise 2 and Exercise 3.1 release validation passed.
 
 Each route has one mark. ECHO exact marks provide the one-mark totals for Q3, Q5–Q7, Q9–Q10 and Q14–Q15. The other totals are suggested practice. No route requires a textbook figure. Human Tamil editorial review remains pending.
+## Unit Exercise 2 checkpoint
+
+The English 2025 edition places Q1–Q10 on printed p. 83 / PDF p. 89. The Tamil edition places Q1–Q6 on printed p. 83 / PDF p. 89 and Q7–Q10 on printed p. 84 / PDF p. 90. Both editions were checked visually. Ten printed questions map to 12 distinct routes because Q2 has three parts. None requires a textbook figure.
+
+| Record | Independent mathematical review |
+| --- | --- |
+| Q1 | The adjacent factors n and n−1 have opposite parity, so their product is even for every positive n. |
+| Q2(i–iii) | Both capacities divide exactly at 35 litres, giving five and three cans. The Tamil source expressly requests the maximum, while English only specifies equal capacity. If smaller equal capacities are allowed, 35/k litres gives counts 5k and 3k for positive integer k. |
+| Q3 | Independent modular reduction of 9 + 2×7 + 3×10 gives remainder 1. |
+| Q4 | English prints “for any integer q,” while Tamil asks for an integer q with the stated form. The equality holds at q = 26 uniquely, and the source distinction is explained in both student languages. |
+| Q5 | Subtracting twice either right-hand term from its left-hand partner gives the same algebraic expression in both the given and required equalities. |
+| Q6 | Position 12 from the end of a 50-term list equals position 39 from the start, giving −78. |
+| Q7 | The two printed editions differ in the conclusion. English equates corresponding-term gaps. Tamil also claims the gap equals the common difference. Taking a common difference of 3 gives gaps of 5 at both stated positions, disproving that extra claim. The overlay preserves the source stem and explicitly teaches the valid corresponding-term statement. |
+| Q8 | The ten annual savings starting at 1200 and ending at 2100 sum directly to 16500. |
+| Q9 | Both positive and negative square-root ratios have fourth power 9. Their separately derived starting values yield the same stipulated second and sixth terms. |
+| Q10 | Exact compound calculation produces ₹27,635.625 before the textbook rounding to ₹27,636. |
+
+All marks in this group are suggested practice. Strict KaTeX validated 43 scored or localized display instances. The combined exercise integrity test passed. Human Tamil editorial review remains pending.
+
+With this checkpoint the authored SOCRATES overlay covers 150 of 150 canonical Chapter 2 exercise student routes, spanning 161 printed tasks and including the 15 MCQ prompts in their existing baseline presentation. Seven of the chapter’s 58 worked examples have matching overlays. This count describes authored coverage. Separate browser acceptance and release gates still apply.

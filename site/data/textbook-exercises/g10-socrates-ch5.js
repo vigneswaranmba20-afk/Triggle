@@ -1120,6 +1120,276 @@ window.TriggleG10SocratesChapter5 = {
       { indexes: [1], marks: 1 }
     ]
   },
+  'c10-5-ex5-4-q1-i': {
+    understand: {
+      en: "The equation fixes the vertical coordinate and contains no horizontal-coordinate term.",
+      ta: "சமன்பாடு செங்குத்து ஆயத்தொலையை நிலைநிறுத்துகிறது. கிடைமட்ட ஆயத்தொலை உறுப்பு இதில் இல்லை."
+    },
+    plan: {
+      en: "Write zero as the coefficient of the horizontal coordinate. The slope is the negative ratio of this coefficient to the nonzero vertical coefficient.",
+      ta: "கிடைமட்ட ஆயத்தொலையின் கெழுவாகப் பூச்சியத்தை எழுதுக. அந்தக் கெழுவையும் பூச்சியமல்லாத செங்குத்துக் கெழுவையும் வகுத்துக் குறியை மாற்றினால் சாய்வு கிடைக்கும்."
+    },
+    verify: {
+      en: "Every point on the line has vertical coordinate 0.6. Any nonzero horizontal move has a vertical change of zero.",
+      ta: "கோட்டின் ஒவ்வொரு புள்ளியிலும் செங்குத்து ஆயத்தொலை 0.6. கிடைமட்டமாக எவ்வளவு நகர்ந்தாலும் செங்குத்து மாற்றம் பூச்சியம்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Identify the horizontal line", ta: "கிடைமட்டக் கோட்டைக் கண்டறிதல்" } }
+    ]
+  },
+  'c10-5-ex5-4-q1-ii': {
+    understand: {
+      en: "The horizontal coordinate is fixed and the vertical coordinate can vary.",
+      ta: "கிடைமட்ட ஆயத்தொலை மாறாது. செங்குத்து ஆயத்தொலை மாறலாம்."
+    },
+    plan: {
+      en: "The coefficient of the vertical coordinate is zero, so do not divide by it. Read the equation as a vertical line.",
+      ta: "செங்குத்து ஆயத்தொலையின் கெழு பூச்சியம். அதனால் வகுக்க இயலாது. சமன்பாடு ஒரு செங்குத்துக் கோட்டைக் குறிக்கிறது."
+    },
+    verify: {
+      en: "Take any two points on the line with different vertical coordinates. Their horizontal difference is zero, so the slope is undefined.",
+      ta: "கோட்டில் வெவ்வேறு செங்குத்து ஆயத்தொலைகளைக் கொண்ட இரு புள்ளிகளை எடுக்கவும். கிடைமட்ட வேறுபாடு பூச்சியம் என்பதால் சாய்வு வரையறுக்கப்படவில்லை."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Identify the vertical line", ta: "செங்குத்துக் கோட்டைக் கண்டறிதல்" } }
+    ]
+  },
+  'c10-5-ex5-4-q2-i': {
+    understand: {
+      en: "The given equation already expresses the vertical coordinate in terms of the horizontal one.",
+      ta: "தரப்பட்ட சமன்பாட்டில் செங்குத்து ஆயத்தொலை கிடைமட்ட ஆயத்தொலையின் மூலம் ஏற்கெனவே எழுதப்பட்டுள்ளது."
+    },
+    plan: {
+      en: "Read the horizontal-coordinate coefficient as the slope. A parallel line keeps this coefficient and may have a different intercept.",
+      ta: "கிடைமட்ட ஆயத்தொலையின் கெழுவே சாய்வு. இணைகோட்டில் இந்தக் கெழு மாறாது. வெட்டுத்துண்டு வேறாக இருக்கலாம்."
+    },
+    verify: {
+      en: "For a run of ten units the given line rises seven. Another line with that same rise for the same run has the same direction.",
+      ta: "கிடைமட்ட மாற்றம் பத்து அலகுகள் எனில் தரப்பட்ட கோட்டின் உயர்வு ஏழு. அதே கிடைமட்ட மாற்றத்திற்கு அதே உயர்வு கொண்ட மற்றொரு கோடும் அதே திசையில் அமையும்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Retain the given slope", ta: "தரப்பட்ட சாய்வைத் தக்கவைத்தல்" } }
+    ]
+  },
+  'c10-5-ex5-4-q2-ii': {
+    understand: {
+      en: "A fixed horizontal coordinate describes a vertical line, even when the coordinate is negative.",
+      ta: "கிடைமட்ட ஆயத்தொலை மாறாத கோடு செங்குத்தானது. அந்த ஆயத்தொலை குறை எண்ணாக இருந்தாலும் இது பொருந்தும்."
+    },
+    plan: {
+      en: "A right-angle turn from the vertical direction gives the horizontal direction. The resulting slope is zero.",
+      ta: "செங்குத்துத் திசையிலிருந்து செங்கோண அளவு திரும்பினால் கிடைமட்டத் திசை கிடைக்கும். அதன் சாய்வு பூச்சியம்."
+    },
+    verify: {
+      en: "A horizontal line keeps the vertical coordinate unchanged and meets the given line at a right angle.",
+      ta: "கிடைமட்டக் கோட்டில் செங்குத்து ஆயத்தொலை மாறாது. அது தரப்பட்ட கோட்டைச் செங்கோணத்தில் சந்திக்கும்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Identify the perpendicular direction", ta: "செங்குத்துத் திசையைக் கண்டறிதல்" } }
+    ]
+  },
+  'c10-5-ex5-4-q3-i': {
+    understand: {
+      en: "Both vertical-coordinate coefficients are nonzero. Compare the directions independently of the intercepts.",
+      ta: "இரு செங்குத்து ஆயத்தொலைக் கெழுக்களும் பூச்சியமல்ல. வெட்டுத்துண்டுகளைச் சாராமல் திசைகளை ஒப்பிடுக."
+    },
+    plan: {
+      en: "Find the slope of each line by dividing the negative horizontal coefficient by the vertical coefficient. Equal slopes indicate parallel directions.",
+      ta: "எதிர்க்குறியிட்ட கிடைமட்டக் கெழுவைச் செங்குத்துக் கெழுவால் வகுத்து ஒவ்வொரு சாய்வையும் காண்க. சமச் சாய்வுகள் இணைத் திசைகளைக் குறிக்கும்."
+    },
+    verify: {
+      en: "After doubling the first equation, its two variable coefficients match the second but its constant differs. The parallel lines are distinct.",
+      ta: "முதற் சமன்பாட்டை இருமடங்காக்க அதன் இரு மாறிக் கெழுக்களும் இரண்டாம் சமன்பாட்டுடன் பொருந்தும். மாறா உறுப்பு வேறுபடுகிறது. எனவே அவை வெவ்வேறு இணைகோடுகள்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Calculate both slopes", ta: "இரு சாய்வுகளையும் கணக்கிடுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-4-q3-ii': {
+    understand: {
+      en: "The sign of the vertical coefficient differs between the two lines. This changes the sign of the slope calculation.",
+      ta: "இரு கோடுகளின் செங்குத்து ஆயத்தொலைக் கெழுக்கள் எதிரெதிர் குறிகளுடன் உள்ளன. சாய்வைக் கணக்கிடும்போது அந்தக் குறிகளைக் கவனிக்க வேண்டும்."
+    },
+    plan: {
+      en: "Read both slopes, then multiply them. A product of negative one shows the lines are perpendicular.",
+      ta: "இரு சாய்வுகளையும் கண்டு அவற்றைப் பெருக்குக. பெருக்கற்பலன் −1 எனில் கோடுகள் செங்குத்தானவை."
+    },
+    verify: {
+      en: "Direction changes of (23, −5) and (5, 23) give equal products with opposite signs, so their dot product is zero.",
+      ta: "(23, −5), (5, 23) ஆகிய திசை மாற்றங்களின் ஒத்த உறுப்புப் பெருக்கல்கள் சம மதிப்பில் எதிர்க்குறி கொண்டவை. அவற்றின் கூட்டுத்தொகை பூச்சியம்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Calculate the slopes and test their product", ta: "சாய்வுகளைக் கணக்கிட்டு அவற்றின் பெருக்கற்பலனைச் சோதித்தல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-4-q4': {
+    understand: {
+      en: "The first line's slope depends on p, while the second slope is fixed and nonzero.",
+      ta: "முதற்கோட்டின் சாய்வு p-ஐப் பொறுத்தது. இரண்டாம் கோட்டின் சாய்வு நிலையானதும் பூச்சியமல்லாததும் ஆகும்."
+    },
+    plan: {
+      en: "Read both horizontal-coordinate coefficients after isolating the vertical coordinates. Set the product of the two slopes to −1 and solve.",
+      ta: "இரு சமன்பாடுகளிலும் செங்குத்து ஆயத்தொலைகளைத் தனியே எழுதி, கிடைமட்டக் கெழுக்களைக் காண்க. இரு சாய்வுகளின் பெருக்கற்பலனை −1 என அமைத்துத் தீர்க்கவும்."
+    },
+    verify: {
+      en: "When p equals 4, the first slope is negative seven twelfths and the second is twelve sevenths. Their product is −1.",
+      ta: "p-இன் மதிப்பு 4 எனில் முதல் சாய்வு பன்னிரண்டில் குறை ஏழு, இரண்டாம் சாய்வு ஏழில் பன்னிரண்டு. அவற்றின் பெருக்கற்பலன் −1."
+    },
+    historicalMarks: 2,
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Read the slope of each line", ta: "ஒவ்வொரு கோட்டின் சாய்வைக் காணுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-4-q5': {
+    understand: {
+      en: "Q and R determine the direction. P determines the location of the new parallel line.",
+      ta: "Q, R புள்ளிகள் திசையை நிர்ணயிக்கின்றன. P புதிய இணைகோட்டின் இடத்தை நிர்ணயிக்கிறது."
+    },
+    plan: {
+      en: "Find the slope from Q to R and use it with P in the point-slope equation. Clear the denominator to write standard form.",
+      ta: "Q-இலிருந்து R-க்கான சாய்வைக் கண்டறிக. அதையும் P-ஐயும் புள்ளிச் சாய்வு வடிவில் பயன்படுத்துக. பகுதியை நீக்கிப் பொது வடிவில் எழுதுக."
+    },
+    verify: {
+      en: "At P the left side is −15 plus 8 plus 7, which is zero. The equation's slope agrees with QR.",
+      ta: "P-இல் இடப்பக்கம் −15 உடன் 8, 7 கூட்டிய மதிப்பான பூச்சியம். சமன்பாட்டின் சாய்வு QR-இன் சாய்வுடன் பொருந்துகிறது."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Find the slope shared by the parallel lines", ta: "இணைகோடுகளின் பொதுச் சாய்வைக் காணுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-4-q6': {
+    understand: {
+      en: "The two given endpoints specify the original line, and the separate point specifies the requested line's location.",
+      ta: "தரப்பட்ட இரு முனைப்புள்ளிகள் மூலக் கோட்டைக் குறிக்கின்றன. தனியாகத் தரப்பட்ட புள்ளி கேட்கப்பட்ட கோட்டின் இடத்தைக் குறிக்கிறது."
+    },
+    plan: {
+      en: "Find the original slope and take its negative reciprocal. Use the resulting slope with the specified point.",
+      ta: "மூலக் கோட்டின் சாய்வைக் கண்டறிந்து அதன் குறியெதிர்த் தலைகீழியை எடுக்கவும். கிடைத்த சாய்வைக் குறிப்பிட்ட புள்ளியுடன் பயன்படுத்துக."
+    },
+    verify: {
+      en: "At (6, −2), the proposed equation gives 12 minus 10 minus 2. Its slope times that of the original line is −1.",
+      ta: "(6, −2)-இல் கிடைத்த சமன்பாடு 12-இலிருந்து 10, 2 ஆகியவற்றைக் கழித்த மதிப்பைத் தருகிறது. அதன் சாய்வையும் மூலக் கோட்டின் சாய்வையும் பெருக்கினால் −1."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Calculate the perpendicular slope", ta: "செங்குத்துக் கோட்டின் சாய்வைக் கணக்கிடுதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-4-q7': {
+    understand: {
+      en: "The altitude from A must be perpendicular to BC. The altitude from B must be perpendicular to AC.",
+      ta: "A-இன் குத்துக்கோடு BC-க்குச் செங்குத்தாக வேண்டும். B-இன் குத்துக்கோடு AC-க்குச் செங்குத்தாக வேண்டும்."
+    },
+    plan: {
+      en: "Find the slopes of BC and AC and take their negative reciprocals. Use A with the first new slope and B with the second.",
+      ta: "BC, AC ஆகியவற்றின் சாய்வுகளைக் கண்டு அவற்றின் குறியெதிர்த் தலைகீழிகளை எடுக்கவும். முதல் புதிய சாய்வுடன் A-ஐயும் இரண்டாம் சாய்வுடன் B-ஐயும் பயன்படுத்துக."
+    },
+    verify: {
+      en: "A and B satisfy their respective equations. The corresponding pairs of perpendicular slopes each multiply to −1.",
+      ta: "A, B ஆகிய புள்ளிகள் அவற்றுக்குரிய சமன்பாடுகளை நிறைவு செய்கின்றன. ஒவ்வொரு செங்குத்துச் சாய்வுச் சோடியின் பெருக்கற்பலனும் −1."
+    },
+    historicalMarks: 5,
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Find the altitude direction through A", ta: "A வழிச் செல்லும் குத்துக்கோட்டின் திசையைக் காணுதல்" } },
+      { indexes: [1], marks: 3 }
+    ]
+  },
+  'c10-5-ex5-4-q8': {
+    understand: {
+      en: "The perpendicular bisector must meet the segment at its midpoint and form a right angle.",
+      ta: "செங்குத்து இருசமவெட்டி கோட்டுத்துண்டை அதன் நடுப்புள்ளியில் செங்கோணத்தில் சந்திக்க வேண்டும்."
+    },
+    plan: {
+      en: "Average the two endpoints to locate the midpoint. Take the negative reciprocal of the segment slope and use it with that midpoint.",
+      ta: "இரு முனைகளின் சராசரியைக் கொண்டு நடுப்புள்ளியைக் காண்க. கோட்டுத்துண்டின் சாய்வின் குறியெதிர்த் தலைகீழியை அந்த நடுப்புள்ளியுடன் பயன்படுத்துக."
+    },
+    verify: {
+      en: "The midpoint (1, −1) satisfies the new equation. The two slopes are negative reciprocals, confirming both conditions.",
+      ta: "நடுப்புள்ளி (1, −1) புதிய சமன்பாட்டை நிறைவு செய்கிறது. இரு சாய்வுகளும் குறியெதிர்த் தலைகீழிகள். இரு நிபந்தனைகளும் நிறைவேறுகின்றன."
+    },
+    historicalMarks: 5,
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Find the midpoint and the segment slope", ta: "நடுப்புள்ளியையும் கோட்டுத்துண்டின் சாய்வையும் காணுதல்" } },
+      { indexes: [1], marks: 3 }
+    ]
+  },
+  'c10-5-ex5-4-q9': {
+    understand: {
+      en: "The required line is parallel to the third line and must contain the intersection of the first two.",
+      ta: "கேட்கப்பட்ட கோடு மூன்றாம் கோட்டுக்கு இணையாகவும் முதல் இரு கோடுகளின் வெட்டுப்புள்ளி வழியாகவும் செல்ல வேண்டும்."
+    },
+    plan: {
+      en: "Eliminate the vertical coordinate from the first two equations. For the new line, keep the third line's variable coefficients and find the new constant.",
+      ta: "முதல் இரு சமன்பாடுகளிலிருந்து செங்குத்து ஆயத்தொலையை நீக்குக. புதிய கோட்டிற்கு மூன்றாம் கோட்டின் மாறிக் கெழுக்களைத் தக்கவைத்து புதிய மாறா உறுப்பைக் காண்க."
+    },
+    verify: {
+      en: "The point (1, 1) satisfies the first two equations and the derived one. Matching variable coefficients gives the required parallel direction.",
+      ta: "(1, 1) முதல் இரு சமன்பாடுகளையும் பெறப்பட்ட சமன்பாட்டையும் நிறைவு செய்கிறது. ஒரே மாறிக் கெழுக்கள் தேவையான இணைத் திசையைத் தருகின்றன."
+    },
+    historicalMarks: 5,
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Find the intersection the new line passes through", ta: "புதிய கோடு வழிச் செல்லும் வெட்டுப்புள்ளியைக் காணுதல்" } },
+      { indexes: [1], marks: 3 }
+    ]
+  },
+  'c10-5-ex5-4-q10': {
+    understand: {
+      en: "The first two lines give the point. The third gives the perpendicularity requirement.",
+      ta: "முதல் இரு கோடுகளும் புள்ளியைத் தருகின்றன. மூன்றாம் கோடு செங்குத்துத் திசைக்கான நிபந்தனையைத் தருகிறது."
+    },
+    plan: {
+      en: "Eliminate the vertical coordinate to find the common point. Use the negative reciprocal slope of the third line and adjust the constant so the new line contains that point.",
+      ta: "செங்குத்து ஆயத்தொலையை நீக்கிப் பொதுப்புள்ளியைக் காண்க. மூன்றாம் கோட்டின் சாய்வின் குறியெதிர்த் தலைகீழியைப் பயன்படுத்தி, புதிய கோடு அந்தப் புள்ளி வழிச் செல்லுமாறு மாறா உறுப்பை நிர்ணயிக்கவும்."
+    },
+    verify: {
+      en: "At the intersection the final equation gives 112 plus 44 minus 156, which is zero. The final slope is negative seven quarters, perpendicular to the original slope of four sevenths.",
+      ta: "வெட்டுப்புள்ளியில் இறுதிச் சமன்பாடு 112 உடன் 44 கூட்டி 156-ஐக் கழித்த பூச்சியத்தைத் தருகிறது. இறுதிச் சாய்வு நான்கில் குறை ஏழு. மூலச் சாய்வு ஏழில் நான்கிற்கு அது செங்குத்துச் சாய்வு."
+    },
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Find the intersection by elimination", ta: "நீக்கல் முறையில் வெட்டுப்புள்ளியைக் காணுதல்" } },
+      { indexes: [1], marks: 2 }
+    ]
+  },
+  'c10-5-ex5-4-q11': {
+    understand: {
+      en: "There are two independent pairs of equations. Each pair supplies one endpoint of the required line.",
+      ta: "இரண்டு தனித்த சமன்பாட்டுச் சோடிகள் உள்ளன. ஒவ்வொரு சோடியும் கேட்கப்பட்ட கோட்டிற்கு ஒரு புள்ளியைத் தருகிறது."
+    },
+    plan: {
+      en: "Solve each pair, then form the line through the two distinct intersection points. Their horizontal difference is nonzero.",
+      ta: "ஒவ்வொரு சோடியையும் தீர்த்து இரு வெவ்வேறு வெட்டுப்புள்ளிகள் வழியே செல்லும் கோட்டை அமைக்கவும். அவற்றின் கிடைமட்ட வேறுபாடு பூச்சியமல்ல."
+    },
+    verify: {
+      en: "Substituting the two computed points gives zero in the final equation. Each point also satisfies both equations in its original pair.",
+      ta: "கணக்கிட்ட இரு புள்ளிகளையும் இறுதிச் சமன்பாட்டில் பிரதியிடும்போது பூச்சியம் கிடைக்கும். ஒவ்வொரு புள்ளியும் அதற்குரிய மூலச் சோடியின் இரு சமன்பாடுகளையும் நிறைவு செய்கிறது."
+    },
+    stages: [
+      { indexes: [0], marks: 3, title: { en: "Solve for both intersection points", ta: "இரு வெட்டுப்புள்ளிகளையும் காணுதல்" } },
+      { indexes: [1], marks: 2 }
+    ]
+  },
+  'c10-5-ex5-4-q12': {
+    understand: {
+      en: "The line must pass through the intersection of the two given lines and through the midpoint of the stated segment.",
+      ta: "கோடு தரப்பட்ட இரு கோடுகளின் வெட்டுப்புள்ளி வழியாகவும் குறிப்பிட்ட கோட்டுத்துண்டின் நடுப்புள்ளி வழியாகவும் செல்ல வேண்டும்."
+    },
+    plan: {
+      en: "Solve the simultaneous equations for the first point. Average the segment endpoints to get the second point and use the two-point form.",
+      ta: "முதல் புள்ளிக்குச் சமன்பாடுகளை ஒருங்கே தீர்க்கவும். கோட்டுத்துண்டின் முனைப்புள்ளிகளின் சராசரியால் இரண்டாம் புள்ளியைப் பெற்று இருபுள்ளி வடிவைப் பயன்படுத்துக."
+    },
+    verify: {
+      en: "At the intersection, four times the horizontal coordinate is 9 and the vertical term is zero. At midpoint (−1, 1), the terms give −4 plus 13 minus 9, also zero.",
+      ta: "வெட்டுப்புள்ளியில் கிடைமட்ட ஆயத்தொலையின் நான்கு மடங்கு 9, செங்குத்து உறுப்பு பூச்சியம். நடுப்புள்ளி (−1, 1)-இல் −4 உடன் 13 கூட்டி 9 கழித்தாலும் பூச்சியம்."
+    },
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Find the intersection and the midpoint", ta: "வெட்டுப்புள்ளியையும் நடுப்புள்ளியையும் காணுதல்" } },
+      { indexes: [1], marks: 2 }
+    ]
+  },
   'c10-5-ex5-5-q1': {
     understand: {
       en: "Two vertices lie on the horizontal axis and the third is five units below it.",

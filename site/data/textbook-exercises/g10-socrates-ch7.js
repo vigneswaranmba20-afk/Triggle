@@ -623,5 +623,61 @@ window.TriggleG10SocratesChapter7 = {
     plan: { en: "Calculate the full frustum volume, divide by 1000 to obtain litres, then multiply by ₹40.", ta: "முழு இடைக்கண்டக் கனஅளவைக் கணக்கிட்டு 1000-ஆல் வகுத்து லிட்டராக மாற்றுக. பின்னர் ₹40-ஆல் பெருக்குக." },
     verify: { en: "Extending the sides to meet yields similar cones of heights 80/3 and 32/3. Subtracting their volumes also gives 3328π cubic centimetres.", ta: "பக்கங்களை நீட்டித்துச் சந்திக்கச் செய்தால் 80/3, 32/3 உயரங்கள் கொண்ட வடிவொத்த கூம்புகள் கிடைக்கும். அவற்றின் கனஅளவு வேறுபாடும் 3328π கன செ.மீ." },
     stages: [{"indexes": [0], "marks": 1, "title": {"en": "Read the frustum height and circular end radii.", "ta": "இடைக்கண்ட உயரத்தையும் வட்ட முனைகளின் ஆரங்களையும் வாசிக்கவும்."}}, {"indexes": [1, 2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-7-ex7-3-q1': {
+    understand: { en: "The vessel is made of a bowl and a cylinder with one common radius. The bowl contributes one radius to the total height.", ta: "பாத்திரம் ஒரே ஆரமுள்ள கிண்ணத்தாலும் உருளையாலும் ஆனது. மொத்த உயரத்தில் கிண்ணம் ஓர் ஆர அளவுக்குப் பங்களிக்கிறது." },
+    plan: { en: "Halve the diameter and subtract the bowl's height from 13 cm. Add the sphere-half and cylinder volumes. Use 22/7 for the numerical approximation of π.", ta: "விட்டத்தைப் பாதியாக்கி, 13 செ.மீ-லிருந்து கிண்ண உயரத்தைக் கழிக்கவும். அரைக்கோள, உருளைக் கனஅளவுகளைக் கூட்டுக. π-இன் எண்ணியல் தோராயத்திற்கு 22/7 பயன்படுத்துக." },
+    verify: { en: "The cylinder has volume 294π and the bowl has volume 686π/3. Their sum is 1568π/3 cubic centimetres, which is about 1642.67 under the textbook approximation.", ta: "உருளையின் கனஅளவு 294π. கிண்ணத்தின் கனஅளவு 686π/3. மொத்தம் 1568π/3 கன செ.மீ. பாடநூல் தோராயத்தின்படி அது சுமார் 1642.67." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Find the shared radius and cylinder height.", "ta": "பொது ஆரத்தையும் உருளை உயரத்தையும் காண்க."}}, {"indexes": [2], "marks": 1}, {"indexes": [3], "marks": 2}]
+  },
+  'c10-7-ex7-3-q2': {
+    understand: { en: "Two equal cones occupy 2 cm each of the total length. The cones and cylinder share the same circular cross-section at each join.", ta: "இரு சமக் கூம்புகளும் மொத்த நீளத்தில் தலா 2 செ.மீ இடம் பெறுகின்றன. இணைப்புகளில் கூம்புகளுக்கும் உருளைக்கும் ஒரே வட்டக் குறுக்குவெட்டு உள்ளது." },
+    plan: { en: "Find the cylinder length after subtracting both cones. Add the cylinder volume and twice one cone volume.", ta: "இரு கூம்பு நீளங்களையும் கழித்து உருளை நீளத்தைக் காண்க. உருளையின் கனஅளவுடன் ஒரு கூம்பின் கனஅளவின் இரட்டை மடங்கைக் கூட்டுக." },
+    verify: { en: "The cylinder contributes 18π. Each cone adds 1.5π, so the sum is 21π cubic centimetres, or 66 using 22/7.", ta: "உருளை 18π தருகிறது. ஒவ்வொரு கூம்பும் 1.5π சேர்க்கிறது. மொத்தம் 21π கன செ.மீ, π-க்கு 22/7 பயன்படுத்தினால் 66." },
+    historicalMarks: 5,
+    stages: [{"indexes": [0, 1], "marks": 2, "title": {"en": "Find the shared radius and split the total length into three pieces.", "ta": "பொது ஆரத்தைக் கண்டு மொத்த நீளத்தை மூன்று பகுதிகளாகப் பிரிக்கவும்."}}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-7-ex7-3-q3': {
+    understand: { en: "The carved cone and original cylinder have the same circular base dimensions and the same perpendicular height.", ta: "செதுக்கி நீக்கிய கூம்புக்கும் தொடக்க உருளைக்கும் ஒரே வட்ட அடி அளவுகளும் ஒரே செங்குத்து உயரமும் உள்ளன." },
+    plan: { en: "Take away one third of the cylinder volume and calculate the remaining two thirds. Round once at the end.", ta: "உருளைக் கனஅளவில் மூன்றில் ஒரு பங்கைக் கழித்து மீதமுள்ள மூன்றில் இரு பங்கைக் கணக்கிடுக. இறுதியில் ஒருமுறை மட்டும் வட்டமிடுக." },
+    verify: { en: "The cylinder volume at π = 22/7 is 3.696 cubic centimetres and the carved part is 1.232. Their difference is 2.464, below the rounding boundary 2.5.", ta: "π = 22/7 எனில் உருளைக் கனஅளவு 3.696 கன செ.மீ. வெட்டி நீக்கிய பகுதி 1.232. அவற்றின் வேறுபாடு 2.464; அது வட்டமிடும் எல்லை 2.5-ஐவிடக் குறைவு." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Convert diameter to radius and identify the shared height.", "ta": "விட்டத்தை ஆரமாக மாற்றிப் பொது உயரத்தைக் குறிக்கவும்."}}, {"indexes": [1], "marks": 1}, {"indexes": [2, 3], "marks": 2}]
+  },
+  'c10-7-ex7-3-q4': {
+    understand: { en: "The hemisphere and cone together are 18 cm high, the same as the cylinder. The fully submerged solid takes the place of that much water.", ta: "அரைக்கோளமும் கூம்பும் சேர்ந்து 18 செ.மீ உயரம் உடையவை. அதுவே உருளையின் உயரம். முழுவதும் மூழ்கிய திண்மத்தின் கனஅளவு நீரின் இடம்பெயர்ந்த கனஅளவாகும்." },
+    plan: { en: "Add the volumes of the cone and hemisphere, measuring both with radius 6 cm.", ta: "ஆரம் 6 செ.மீ-ஐப் பயன்படுத்திக் கூம்பு மற்றும் அரைக்கோளக் கனஅளவுகளைக் கூட்டுக." },
+    verify: { en: "The cylinder could hold 648π cubic centimetres of water. With the solid inside it holds 360π, so it loses 288π cubic centimetres.", ta: "உருளை 648π கன செ.மீ நீரைக் கொள்ளும். திண்மம் உள்ளே இருக்கும்போது 360π கொள்ளும். ஆகவே 288π கன செ.மீ நீர் வெளியேறும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Check how the solid fits in the upright cylinder.", "ta": "திண்மம் நிமிர்ந்த உருளைக்குள் எப்படிப் பொருந்துகிறது எனக் காண்க."}}, {"indexes": [1, 2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-7-ex7-3-q5': {
+    understand: { en: "Two hemispherical ends together have the volume of a sphere. Their combined axial length is one diameter.", ta: "இரு அரைக்கோள முனைகளும் சேர்ந்து ஒரு கோளக் கனஅளவைக் கொண்டன. அவற்றின் மொத்த அச்சு நீளம் ஒரு விட்டம்." },
+    plan: { en: "Subtract the diameter from the total length to find the cylindrical portion. Add the cylinder and sphere volumes in cubic millimetres.", ta: "உருளைப் பகுதியின் நீளத்தைக் காண மொத்த நீளத்திலிருந்து விட்டத்தைக் கழிக்கவும். உருளை, கோளக் கனஅளவுகளைக் கன மி.மீ அலகில் கூட்டுக." },
+    verify: { en: "The cross-sectional area is 2.25π square millimetres. Relative to this area, the sphere contributes an equivalent length of 2 mm, so the total equals 2.25π times 11.", ta: "குறுக்குவெட்டுப் பரப்பு 2.25π சதுர மி.மீ. இப்பரப்புக்கு ஒப்பிடுகையில் கோளம் 2 மி.மீ இணைநீளத்தை அளிக்கிறது. ஆகவே மொத்தம் 2.25π-ஐ 11-ஆல் பெருக்கியது." },
+    historicalMarks: 5,
+    stages: [{"indexes": [0, 1], "marks": 2, "title": {"en": "Find the radius and the remaining cylindrical length.", "ta": "ஆரத்தையும் மீதமுள்ள உருளை நீளத்தையும் காண்க."}}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-7-ex7-3-q6': {
+    understand: { en: "The figure shows a hemisphere of diameter equal to the cube edge. The circular contact patch of the cube top is covered.", ta: "படத்தில் அரைக்கோள விட்டம் கனசதுர விளிம்புக்குச் சமம். கனசதுர மேற்பரப்பின் வட்டத் தொடுபகுதி மறைந்துள்ளது." },
+    plan: { en: "Start with the six square faces. Remove the covered circle and add the hemisphere's exposed curved surface.", ta: "ஆறு சதுர முகப் பரப்பில் தொடங்குக. மறைந்த வட்டத்தைக் கழித்து வெளிப்படும் அரைக்கோள வளைபரப்பைச் சேர்க்கவும்." },
+    verify: { en: "Five complete square faces total 245 square centimetres. The exposed top corners give 10.5 and the curved hemisphere gives 77. Together they make 332.5.", ta: "ஐந்து முழுச் சதுர முகங்கள் 245 சதுர செ.மீ. மேல் முகத்தின் வெளிப்பட்ட மூலைப் பகுதிகள் 10.5, அரைக்கோள வளைபரப்பு 77. மொத்தம் 332.5." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Use the figure to obtain the hemisphere radius.", "ta": "படத்தைப் பயன்படுத்தி அரைக்கோள ஆரத்தைக் காண்க."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-ex7-3-q7-i': {
+    understand: { en: "This part asks for the entire spherical surface. The containing cylinder gives context for the later comparison.", ta: "இப்பகுதி கோளத்தின் முழுப் பரப்பைக் கேட்கிறது. அதை அடக்கும் உருளை பின்னர் வரும் ஒப்பீட்டிற்கு உதவுகிறது." },
+    plan: { en: "Apply the sphere surface-area formula directly to the given radius.", ta: "கொடுக்கப்பட்ட ஆரத்துக்குக் கோளப் பரப்புச் சூத்திரத்தை நேரடியாகப் பயன்படுத்துக." },
+    verify: { en: "The result is four times the area of a great circle of the sphere, and that circle has radius r.", ta: "முடிவு கோளத்தின் பெருவட்டப் பரப்பின் நான்கு மடங்கு. அந்த வட்டத்தின் ஆரம் r." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Write the sphere surface area.", "ta": "கோளப் புறப்பரப்பை எழுதுக."}}]
+  },
+  'c10-7-ex7-3-q7-ii': {
+    understand: { en: "A cylinder that just encloses the sphere has radius r and height equal to the sphere's diameter.", ta: "கோளத்தைச் சரியாக அடக்கும் உருளையின் ஆரம் r. அதன் உயரம் கோள விட்டத்திற்குச் சமம்." },
+    plan: { en: "Unroll the curved wall to a rectangle whose sides are the cylinder circumference and the height.", ta: "உருளை வளைந்த பக்கத்தை விரிக்கும்போது கிடைக்கும் செவ்வகத்தின் பக்கங்கள் உருளைச் சுற்றளவும் உயரமும் ஆகும்." },
+    verify: { en: "For radius 1, the unrolled rectangle is 2π by 2. Its area is 4π, and scaling the radius to r scales the area by r squared.", ta: "ஆரம் 1 எனில் விரிந்த செவ்வகத்தின் அளவுகள் 2π, 2. அதன் பரப்பு 4π. ஆரம் r ஆகும்போது பரப்பு r-இன் வர்க்க மடங்காகும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Read the cylinder dimensions from the circumscribed sphere.", "ta": "அடக்கப்பட்ட கோளத்திலிருந்து உருளையின் அளவுகளைப் பெறுக."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-7-ex7-3-q7-iii': {
+    understand: { en: "Compare the area found in part (i) with the curved cylinder wall in part (ii). The cylinder ends contribute no area to this comparison.", ta: "பகுதி (i)-ன் பரப்பையும் பகுதி (ii)-ன் உருளை வளைபரப்பையும் ஒப்பிடுக. இவ்வொப்பீட்டில் உருளை முனைகளின் பரப்புகள் சேராது." },
+    plan: { en: "Write both areas in the same units and cancel their common positive factor.", ta: "இரு பரப்புகளையும் ஒரே அலகில் எழுதி அவற்றின் பொதுவான நேர்மக் காரணியை நீக்குக." },
+    verify: { en: "Both surfaces give four times the area of the radius-r circle, so each side of the ratio reduces to one.", ta: "இரு பரப்புகளும் r ஆர வட்டப் பரப்பின் நான்கு மடங்கு. ஆகவே விகிதத்தின் இரு பக்கங்களும் ஒன்றாகச் சுருங்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Set the two calculated areas side by side.", "ta": "கணக்கிட்ட இரு பரப்புகளையும் அருகருகே எழுதுக."}}, {"indexes": [1], "marks": 1}]
   }
 };
