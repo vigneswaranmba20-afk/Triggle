@@ -458,5 +458,91 @@ window.TriggleG10SocratesChapter6 = {
       ta: "ஏற்ற முக்கோணத்தின் செங்குத்துப் பக்கம் குறைவு என்பதால் ஏற்றக்கோணம் 45 பாகையைவிடக் குறைவு. டேஞ்சன்ட் அரை எனில் சூத்திரம் பார்வையாளர் உயரத்தின் மூன்று மடங்கை மேக உயரமாகத் தருகிறது. அப்போது மேல்நோக்கித் தொலைவு இரு மடங்கும் கீழ்நோக்கித் தொலைவு நான்கு மடங்கும் என்பதால் டேஞ்சன்ட் அரை கிடைக்கிறது."
     },
     stages: [{ indexes: [0, 1], marks: 1, title: { en: "Relate the cloud and reflection heights", ta: "மேகம், அதன் பிம்பம் ஆகியவற்றின் உயரங்களைத் தொடர்புபடுத்துதல்" } }]
+  },
+  'c10-6-ex6-1-q2-i': {
+    understand: { en: "Both tangent and cotangent are used, and the denominator cannot vanish. This excludes zero sine, zero cosine and tangent squared equal to one.", ta: "டேஞ்சன்ட், கொடேஞ்சன்ட் இரண்டும் உள்ளன. பகுதி பூச்சியமாகக் கூடாது. எனவே சைன் அல்லது கொசைன் பூச்சியமான கோணங்களும் டேஞ்சன்ட் வர்க்கம் ஒன்று ஆகும் கோணங்களும் விலக்கப்படும்." },
+    plan: { en: "Use the reciprocal relationship to express the denominator in terms of tangent squared. Cancel the shared numerator only on the stated domain.", ta: "தலைகீழித் தொடர்பால் பகுதியை டேஞ்சன்ட் வர்க்கத்தின் மூலம் எழுதுக. பொதுத் தொகுதியைச் சொல்லப்பட்ட வரையறைப் பகுதியில் மட்டும் நீக்குக." },
+    verify: { en: "At 30°, tangent squared is one third and cotangent squared is three. The original fraction has numerator two thirds and denominator two, giving one third.", ta: "30°-இல் டேஞ்சன்ட் வர்க்கம் மூன்றில் ஒரு பங்கு; கொடேஞ்சன்ட் வர்க்கம் மூன்று. தொடக்கப் பின்னத்தின் தொகுதி மூன்றில் இரு பங்கு, பகுதி இரண்டு. மதிப்பு மூன்றில் ஒரு பங்கு." },
+    historicalMarks: 2,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Rewrite the denominator in terms of tangent squared.", "ta": "பகுதியை டேஞ்சன்ட் வர்க்கத்தின் மூலம் மாற்றி எழுதுக."}}, {"indexes": [2, 3], "marks": 1}]
+  },
+  'c10-6-ex6-1-q3-i': {
+    understand: { en: "The square root represents its nonnegative value. For the acute-angle setting, cosine is positive, so removing its square from the radical preserves the sign.", ta: "வர்க்கமூலம் எதிர்மமற்ற மதிப்பைக் குறிக்கிறது. குறுங்கோணத்தில் கொசைன் நேர்மம். ஆகவே வர்க்கமூலத்திலிருந்து அதன் வர்க்கத்தை நீக்கும்போது குறி மாறாது." },
+    plan: { en: "Multiply the fraction by the conjugate factor over itself. Replace the difference of sine squares by cosine squared and take the positive root.", ta: "இணைக் காரணியைத் தொகுதி, பகுதி இரண்டிலும் பெருக்குக. சைன் வர்க்கம் சார்ந்த வர்க்க வேறுபாட்டுக்குப் பதில் கொசைன் வர்க்கத்தைக் கொண்டு நேர்ம வர்க்கமூலத்தை எடுக்கவும்." },
+    verify: { en: "At 30° the radical is √3, and the sum of secant and tangent is 2/√3 + 1/√3 = √3. More generally the displayed identity extends to the defined domain with positive cosine.", ta: "30°-இல் வர்க்கமூலம் √3. சீக்கன்ட், டேஞ்சன்ட் கூடுதல் 2/√3 + 1/√3 = √3. பொதுவாகக் கொசைன் நேர்மமாக வரையறுக்கப்படும் பகுதியிலும் இந்த முற்றொருமை பொருந்தும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Write the radicand with a squared numerator.", "ta": "வர்க்கத் தொகுதியுடன் மூலத்திற்குள் உள்ள பின்னத்தை எழுதுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-1-q3-ii': {
+    understand: { en: "The two radicands are reciprocals. Each principal square root is nonnegative, and the acute-angle assumption makes cosine positive.", ta: "மூலத்திற்குள் உள்ள இரு பின்னங்களும் ஒன்றுக்கொன்று தலைகீழிகள். முதன்மை வர்க்கமூலங்கள் எதிர்மமற்றவை. குறுங்கோணம் என்ற அனுமானத்தால் கொசைன் நேர்மம்." },
+    plan: { en: "Rationalize the two radicands separately. Their roots then have the same cosine denominator and opposite sine terms in the numerators.", ta: "மூலத்திற்குள் உள்ள இரு பின்னங்களையும் தனித்தனியாக இணைக்காரணியால் மாற்றுக. மூலங்களை எடுத்தால் ஒரே கொசைன் பகுதியும் தொகுதிகளில் எதிர்ச் சைன் உறுப்புகளும் கிடைக்கும்." },
+    verify: { en: "At 30°, the roots are √3 and 1/√3, which add to 4/√3. Twice the secant is also 4/√3.", ta: "30°-இல் வர்க்கமூலங்கள் √3, 1/√3. கூடுதல் 4/√3. சீக்கன்டின் இருமடங்கும் 4/√3." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Express both radicals with a common cosine denominator.", "ta": "இரு வர்க்கமூலங்களையும் பொது கொசைன் பகுதியுடன் எழுதுக."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-6-ex6-1-q4-i': {
+    understand: { en: "The sixth powers are cubes of the squared ratios. The difference between secant squared and tangent squared is one when cosine is nonzero.", ta: "ஆறாம் அடுக்குகள் வர்க்க விகிதங்களின் கனங்கள். கொசைன் பூச்சியமல்ல எனில் சீக்கன்ட் வர்க்கம், டேஞ்சன்ட் வர்க்கம் ஆகியவற்றின் வேறுபாடு ஒன்று." },
+    plan: { en: "Cube the squared-ratio identity and group the middle terms by their common product. Replace the remaining difference by one.", ta: "வர்க்க விகித முற்றொருமையைக் கனப்படுத்துக. நடு உறுப்புகளின் பொதுப் பெருக்கலைக் காரணியாக்கி மீதமுள்ள வேறுபாட்டுக்கு ஒன்று எனப் பதிலிடுக." },
+    verify: { en: "At 45°, the squared ratios are 2 and 1. The left side is 8, and the terms on the right add to 1 + 6 + 1 = 8.", ta: "45°-இல் விகிதங்களின் வர்க்கங்கள் 2, 1. இடப்பக்கம் 8. வலப்பக்க உறுப்புகளின் கூடுதல் 1 + 6 + 1 = 8." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Cube the Pythagorean identity for secant and tangent.", "ta": "சீக்கன்ட், டேஞ்சன்ட் சார்ந்த பிதாகரஸ் முற்றொருமையைக் கனப்படுத்துக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-1-q4-ii': {
+    understand: { en: "Each square creates a cross term. The left and right expressions both require nonzero sine and cosine.", ta: "ஒவ்வொரு வர்க்கத்திலும் கலப்பு உறுப்பு தோன்றும். இடப்பக்க, வலப்பக்கக் கோவைகள் இரண்டிற்கும் சைனும் கொசைனும் பூச்சியமல்லாமல் இருக்க வேண்டும்." },
+    plan: { en: "Expand the two squares on the left. Add sine squared and cosine squared, and combine the cross terms over a common denominator.", ta: "இடப்பக்க இரு வர்க்கங்களை விரிக்கவும். சைன், கொசைன் வர்க்கங்களைக் கூட்டி, கலப்பு உறுப்புகளைப் பொதுப் பகுதிக்கு மாற்றி இணைக்கவும்." },
+    verify: { en: "The sum of tangent and cotangent is the reciprocal of the product of sine and cosine. This matches the product of secant and cosecant needed to refactor the right side.", ta: "டேஞ்சன்ட், கொடேஞ்சன்ட் கூடுதல் சைன், கொசைன் பெருக்கலின் தலைகீழி. வலப்பக்கத்தை மீண்டும் வர்க்கமாக்கத் தேவையான சீக்கன்ட், கொசீக்கன்ட் பெருக்கலுடன் இது பொருந்தும்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Expand and collect the squares and cross terms.", "ta": "வர்க்கங்களையும் கலப்பு உறுப்புகளையும் விரித்து ஒருங்கிணைக்கவும்."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-1-q5-i': {
+    understand: { en: "The expression exists when cosine is nonzero. The fourth power of sine appears inside a difference of squares.", ta: "கொசைன் பூச்சியமல்லாதபோது கோவை வரையறுக்கப்படுகிறது. சைனின் நான்காம் அடுக்கு வர்க்கங்களின் வேறுபாட்டில் உள்ளது." },
+    plan: { en: "Factor one minus sine to the fourth power. Convert secant and tangent to sine and cosine, then use the shared cosine-squared denominator.", ta: "ஒன்றிலிருந்து சைனின் நான்காம் அடுக்கைக் கழித்த கோவையைக் காரணிப்படுத்துக. சீக்கன்ட், டேஞ்சன்டை சைன், கொசைன் மூலம் மாற்றிப் பொது கொசைன் வர்க்கப் பகுதியைப் பயன்படுத்துக." },
+    verify: { en: "The identity can also be checked by writing one plus sine squared as two minus cosine squared. The first product becomes two secant squared minus one, and subtracting two tangent squared leaves one.", ta: "ஒன்றுடன் சைன் வர்க்கத்தைக் கூட்டியதை இரண்டிலிருந்து கொசைன் வர்க்கத்தைக் கழித்ததாக எழுதியும் சரிபார்க்கலாம். முதல் பெருக்கல் சீக்கன்ட் வர்க்கத்தின் இருமடங்கிலிருந்து ஒன்று கழித்த மதிப்பு. அதிலிருந்து டேஞ்சன்ட் வர்க்கத்தின் இருமடங்கைக் கழித்தால் ஒன்று மீதம்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Factor the fourth-power difference.", "ta": "நான்காம் அடுக்கு வேறுபாட்டைக் காரணிப்படுத்துக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-1-q5-ii': {
+    understand: { en: "Both quotients include reciprocal ratios. On the common domain sine and cosine are nonzero, which also excludes sine equal to −1.", ta: "இரு பின்னங்களிலும் தலைகீழி விகிதங்கள் உள்ளன. பொதுப் பகுதியில் சைனும் கொசைனும் பூச்சியமல்ல. இதனால் சைன் −1 என்பதும் விலக்கப்படுகிறது." },
+    plan: { en: "Write cotangent as cosine divided by sine. Factor and cancel cosine, then recognize cosecant as reciprocal sine.", ta: "கொடேஞ்சன்டை சைனால் வகுக்கப்பட்ட கொசைனாக எழுதுக. கொசைனைப் பொதுக்காரணியாக நீக்கி, சைனின் தலைகீழி கொசீக்கன்ட் என்பதைக் காண்க." },
+    verify: { en: "At 30°, both sides reduce to one third. On the left the common factor cosine multiplies 2 − 1 and 2 + 1. On the right cosecant equals 2 directly.", ta: "30°-இல் இரு பக்கங்களும் மூன்றில் ஒரு பங்காகச் சுருங்குகின்றன. இடப்பக்கத்தில் கொசைன் என்ற பொதுக்காரணி 2 − 1, 2 + 1 இரண்டையும் பெருக்குகிறது. வலப்பக்கத்தில் கொசீக்கன்ட் நேரடியாக 2." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Replace cotangent and factor the same cosine from top and bottom.", "ta": "கொடேஞ்சன்டை மாற்றி, தொகுதி, பகுதியிலிருந்து ஒரே கொசைனைப் பொதுக்காரணியாக எடுக்கவும்."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-1-q6-i': {
+    understand: { en: "Both original denominators must be nonzero. The numerator after addition compares differences of sine and cosine squares at A and B.", ta: "தொடக்க இரு பகுதிகளும் பூச்சியமல்ல. கூட்டலுக்குப் பின் தொகுதி A, B-இல் சைன், கொசைன் வர்க்க வேறுபாடுகளை ஒப்பிடுகிறது." },
+    plan: { en: "Use a common denominator. Factor each new numerator product as a difference of squares and group the terms by angle.", ta: "பொதுப் பகுதியைப் பயன்படுத்துக. புதிய தொகுதியின் ஒவ்வொரு பெருக்கலையும் வர்க்க வேறுபாடாக மாற்றி, கோணத்தின்படி உறுப்புகளைச் சேர்க்கவும்." },
+    verify: { en: "For each angle the sine and cosine squares sum to one. The numerator is their difference, zero, independently of the allowed denominator values.", ta: "ஒவ்வொரு கோணத்திற்கும் சைன், கொசைன் வர்க்கங்களின் கூடுதல் ஒன்று. தொகுதி அவற்றின் வேறுபாடு பூச்சியம். அனுமதிக்கப்படும் பகுதி மதிப்புகள் எதுவாயினும் இது பொருந்தும்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Combine the two fractions over a common denominator.", "ta": "இரு பின்னங்களையும் பொதுப் பகுதியுடன் கூட்டுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-1-q6-ii': {
+    understand: { en: "The two fractions use the sum and difference of sine and cosine. Each may be cancelled only when it is nonzero.", ta: "இரு பின்னங்களிலும் சைன், கொசைன் ஆகியவற்றின் கூடுதலும் வேறுபாடும் உள்ளன. அவை பூச்சியமல்லாதபோது மட்டும் நீக்கலாம்." },
+    plan: { en: "Factor the cube sum and cube difference. After cancellation, add the two resulting expressions and simplify by the Pythagorean identity.", ta: "கனக் கூடுதலையும் கன வேறுபாட்டையும் காரணிப்படுத்துக. பொதுக்காரணிகளை நீக்கிய பின் கிடைக்கும் கோவைகளைக் கூட்டிப் பிதாகரஸ் முற்றொருமையால் சுருக்குக." },
+    verify: { en: "At A = 0°, the first quotient is 1 and the second quotient is also 1. In general the mixed sine–cosine terms cancel and the two sums of squares contribute one each.", ta: "A = 0° எனில் முதல் பின்னம் 1, இரண்டாம் பின்னமும் 1. பொதுவாக சைன், கொசைன் கலப்பு உறுப்புகள் நீங்குகின்றன. வர்க்கக் கூடுதல்கள் தலா ஒன்று தருகின்றன." },
+    historicalMarks: 5,
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Factor both cubic numerators.", "ta": "இரு கனத் தொகுதிகளையும் காரணிப்படுத்துக."}}, {"indexes": [1], "marks": 3}]
+  },
+  'c10-6-ex6-1-q8-i': {
+    understand: { en: "The two definitions share the numerator cosine of alpha. Sine and cosine of beta must both be nonzero.", ta: "இரு வரையறைகளுக்கும் ஆல்ஃபாவின் கொசைன் பொதுத் தொகுதி. பீட்டாவின் சைன், கொசைன் இரண்டும் பூச்சியமல்ல." },
+    plan: { en: "Square and substitute both ratios. Collect their common numerator and use a common denominator before multiplying by cosine squared of beta.", ta: "இரு விகிதங்களையும் வர்க்கப்படுத்திப் பிரதியிடுக. பொதுத் தொகுதியைத் திரட்டி, பீட்டா கொசைன் வர்க்கத்தால் பெருக்கும் முன் பொதுப் பகுதியைப் பயன்படுத்துக." },
+    verify: { en: "An alternative proof uses m times cosine beta = n times sine beta. After squaring, the claimed left side is n squared multiplied by the sum of beta's sine and cosine squares.", ta: "மற்றொரு நிரூபணத்தில் m × பீட்டாவின் கொசைன் = n × பீட்டாவின் சைன். வர்க்கப்படுத்தியபின் கேட்ட இடப்பக்கம் n வர்க்கத்தைப் பீட்டாவின் சைன், கொசைன் வர்க்கங்களின் கூடுதலால் பெருக்கியதாகும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Substitute the squared definitions of m and n.", "ta": "m, n வரையறைகளை வர்க்கப்படுத்திப் பிரதியிடுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-1-q8-ii': {
+    understand: { en: "Read the two-thirds power as the square of the real cube root. Tangent, cotangent, and secant must all be defined.", ta: "மூன்றில் இரண்டு அடுக்கை மெய்க் கனமூலத்தின் வர்க்கமாக வாசிக்கவும். டேஞ்சன்ட், கொடேஞ்சன்ட், சீக்கன்ட் மூன்றும் வரையறுக்கப்பட வேண்டும்." },
+    plan: { en: "Express x and y using sine and cosine. The two products are cubes, so recover secant and tangent by taking cube roots before squaring.", ta: "x, y-ஐ சைன், கொசைன் மூலம் எழுதுக. இரு பெருக்கல்களும் கனங்கள். எனவே வர்க்கப்படுத்தும் முன் கனமூலத்தால் சீக்கன்ட், டேஞ்சன்டைப் பெறுக." },
+    verify: { en: "At 45°, x = 2 and y = 1/√2. Their products have cube roots √2 and 1. The difference of their squares is one.", ta: "45°-இல் x = 2, y = 1/√2. கேட்ட இரு பெருக்கல்களின் கனமூலங்கள் √2, 1. அவற்றின் வர்க்க வேறுபாடு ஒன்று." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Simplify x and y in sine and cosine.", "ta": "x, y-ஐ சைன், கொசைன் மூலம் சுருக்குக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-1-q9-i': {
+    understand: { en: "The variable p is the sum of two ratios and q adds their reciprocals. The common domain requires that neither original ratio be zero.", ta: "p என்பது இரு விகிதங்களின் கூடுதல். q அவற்றின் தலைகீழிகளைக் கூட்டுகிறது. பொதுப் பகுதியில் எந்தத் தொடக்க விகிதமும் பூச்சியமாகக் கூடாது." },
+    plan: { en: "Expand p squared to find p squared minus one. Express q over a common denominator, then multiply and cancel the shared product.", ta: "p வர்க்கத்தை விரித்து p வர்க்கம் கழித்தல் ஒன்று என்பதைக் காண்க. q-ஐப் பொதுப் பகுதியில் எழுதி, பெருக்கும்போது பொது பெருக்கலை நீக்குக." },
+    verify: { en: "At 45°, p is √2 and q is 2√2, so q times p squared minus one equals 2√2, exactly twice p.", ta: "45°-இல் p என்பது √2, q என்பது 2√2. p வர்க்கத்திலிருந்து ஒன்றைக் கழித்ததை q-ஆல் பெருக்கினால் 2√2. அது p-இன் இருமடங்கு." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Express p squared minus one and combine the reciprocals in q.", "ta": "p வர்க்கம் கழித்தல் ஒன்றை எழுதி q-இன் தலைகீழிகளை இணைக்கவும்."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-1-q9-ii': {
+    understand: { en: "The given premise allows sine to be written with a factor that depends only on cosine squared. Squaring is used to deduce the result from the premise.", ta: "கொடுத்த நிபந்தனையில் சைனுடன் கொசைன் வர்க்கத்தை மட்டும் சார்ந்த காரணியை எழுதலாம். நிபந்தனையிலிருந்து முடிவைப் பெற வர்க்கப்படுத்தப்படுகிறது." },
+    plan: { en: "Replace one plus sine squared by two minus cosine squared. Square both sides, replace sine squared, and expand in powers of cosine squared.", ta: "ஒன்று கூட்டல் சைன் வர்க்கத்துக்குப் பதிலாக இரண்டு கழித்தல் கொசைன் வர்க்கத்தை எழுதுக. இருபக்கமும் வர்க்கப்படுத்தி, சைன் வர்க்கத்தை மாற்றி கொசைன் வர்க்கத்தின் அடுக்குகளில் விரிக்கவும்." },
+    verify: { en: "Let u be cosine squared. The squared premise gives (1 − u)(2 − u)² = u². Expanding and collecting gives u³ − 4u² + 8u − 4 = 0, which is the target in u.", ta: "u என்பது கொசைன் வர்க்கம் என்க. வர்க்கப்படுத்திய நிபந்தனை (1 − u)(2 − u)² = u² எனத் தருகிறது. விரித்துத் திரட்டினால் u³ − 4u² + 8u − 4 = 0. இதுவே u-இல் கேட்ட வடிவம்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Rewrite the premise using a factor in cosine squared.", "ta": "கொசைன் வர்க்கக் காரணியால் நிபந்தனையை மாற்றி எழுதுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-1-q10': {
+    understand: { en: "The equation gives the reciprocal of a. In its real defined domain, a is nonzero and sine cannot equal either endpoint −1 or 1.", ta: "சமன்பாடு a-இன் தலைகீழியைத் தருகிறது. வரையறுக்கப்படும் மெய்ப் பகுதியில் a பூச்சியமல்ல. சைன் −1 அல்லது 1 என்ற எல்லை மதிப்பை அடையாது." },
+    plan: { en: "Invert and square the given equation. Use the cosine-squared identity and cancel the common factor, then substitute in the target quotient.", ta: "கொடுத்த சமன்பாட்டைத் தலைகீழாக்கி வர்க்கப்படுத்துக. கொசைன் வர்க்க முற்றொருமையால் பொதுக்காரணியை நீக்கி, கேட்ட பின்னத்தில் பிரதியிடுக." },
+    verify: { en: "At θ = 30°, a is √3. The target ratio is (3 − 1)/(3 + 1) = 1/2, matching sine of 30°.", ta: "θ = 30° எனில் a என்பது √3. கேட்ட விகிதம் (3 − 1)/(3 + 1) = 1/2. இது 30° சைன் மதிப்புடன் பொருந்துகிறது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Find a squared in terms of sine.", "ta": "a வர்க்கத்தைச் சைன் மூலம் காண்க."}}, {"indexes": [1], "marks": 2}]
   }
 };

@@ -81,6 +81,8 @@ function readSocrates() {
   }
 
   const sourceBlocks = new Map([
+    ['c10-6-ex6-1-q7-i', 'Both books give sin θ + cos θ = √3, which exceeds the real maximum √2. The existing route records the formal implication and the incompatible premise.'],
+    ['c10-6-ex6-1-q7-ii', 'Both books impose tan θ = 1/√3. The triple-angle tangent and the printed quotient are both undefined on this premise.'],
     ['c10-8-ex8-1-q5', 'The Tamil textbook says ten workers and lists nine wages. The established calculation is conditional on the nine values printed.']
   ]);
   for (const [id, reason] of sourceBlocks) {

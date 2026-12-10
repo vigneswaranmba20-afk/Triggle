@@ -157,3 +157,20 @@ The English 2025 edition places Q1–Q10 on printed p. 83 / PDF p. 89. The Tamil
 All marks in this group are suggested practice. Strict KaTeX validated 43 scored or localized display instances. The combined exercise integrity test passed. Human Tamil editorial review remains pending.
 
 With this checkpoint the authored SOCRATES overlay covers 150 of 150 canonical Chapter 2 exercise student routes, spanning 161 printed tasks and including the 15 MCQ prompts in their existing baseline presentation. Seven of the chapter’s 58 worked examples have matching overlays. This count describes authored coverage. Separate browser acceptance and release gates still apply.
+### Worked Examples 2.1–2.5 and 2.7–2.10
+
+The nine added routes use the existing worked examples. Compare English source PDF pp. 44–47 and 51 with Tamil source PDF pp. 44–48 and 51–52. Example 2.1 starts on Tamil PDF p. 44 and the worked table continues on p. 45. Example 2.7 uses the same factor tree on English and Tamil PDF p. 51. The existing vector and bilingual alternative text give the same four branch pairs. Example 2.6 was reviewed separately.
+
+| Example | English / Tamil PDF page | Independent mathematics |
+| --- | --- | --- |
+| 2.1 | 44 / 44–45 | 34 = 5 × 6 + 4. Six complete groups and four unpacked cakes implement the printed interpretation. |
+| 2.2 | 44 / 45 | Enumerating integer quotients under the Euclidean remainder bound gives (−3, 3), (−5, 2), (5, 1) respectively. |
+| 2.3 | 45 / 46 | An odd square expands to 4k(k + 1) + 1. The product of successive integers is even, so the remainder is also 1 modulo 8. |
+| 2.4 | 46 / 47 | 210 = 5 × 42 and 55 = 5 × 11, with 42 and 11 coprime. The substitution x = 6 gives 55x − 325 = 5. |
+| 2.5 | 47 / 48 | Subtracting the remainders gives 441 = 63 × 7 and 567 = 63 × 9. Their highest common factor is 63 and the resulting remainders are 4 and 5. |
+| 2.7 | 51 / 51 | Multiplication from the four branch pairs gives 10, n = 50, 150 and m = 300. The products of all leaves and of the subtree below n independently give 300 and 50. |
+| 2.8 | 51 / 52 | The powers are even for n ≥ 1. Their units digit is 6 because multiplication by 6 fixes that digit. |
+| 2.9 | 51 / 52 | The direct total is 213, with digit sum 6 and proper factor 3. Its complementary factor is 71. |
+| 2.10 | 51 / 52 | The two printed solutions (2, 5) and (5, 2) satisfy the exercise. The positive-integer domain also allows (1, 800) and (800, 1). Enumeration among the positive divisors of 800 verifies exactly these four pairs. |
+
+Example 2.10 carries an ECHO-supported two-mark total for March 2024 Q17 and July 2025 supplementary Q17. The two individual stage credits are practice guidance. The remaining eight examples use suggested practice marks. All nine records passed the existing canonical worked-example suite, the staged bilingual and stage-order checks, and 54 strict KaTeX renders across working and answers. The factor tree was compared with the PDF and existing vector labels. This batch did not run a fresh standalone fullscreen browser pass.

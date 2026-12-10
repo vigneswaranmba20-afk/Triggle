@@ -1826,6 +1826,155 @@
       ['The successive values are ₹38,250, ₹32,512.50 and exactly ₹27,635.625. The last is ₹27,636 to the nearest rupee.', 'அடுத்தடுத்த மதிப்புகள் ₹38,250, ₹32,512.50 மற்றும் சரியாக ₹27,635.625. கடைசி மதிப்பை அருகிலுள்ள ரூபாய்க்கு முழுமையாக்கினால் ₹27,636.'],
       [stage([0], 1, 'Find the retained annual fraction', 'ஆண்டுதோறும் எஞ்சும் பின்னத்தைக் காண்க'), stage([1, 2], 1, 'Apply three reductions and round', 'மூன்று குறைவுகளைப் பயன்படுத்தி முழுமையாக்கவும்')]
     ),
+    'c10-2-example-2-1': {
+      ...progression(
+        ["What does each full box represent when 34 cakes are grouped in fives?",
+          "34 கேக்குகளை ஐந்து ஐந்தாகப் பிரிக்கும்போது, நிரம்பிய பெட்டி எதைக் குறிக்கும்?"],
+        ["Find the largest multiple of 5 at or below 34. Use its quotient for the full boxes and subtract the multiple from 34 to count the leftovers.",
+          "34-ஐ மிகாத மிகப்பெரிய 5-இன் மடங்கைக் காண்க. ஈவு நிரம்பிய பெட்டிகளைக் குறிக்கும். அந்த மடங்கை 34-லிருந்து கழித்து மீதிக் கேக்குகளைக் காண்க."],
+        ["Six boxes hold 30 cakes, and 30 + 4 = 34. Four cakes cannot fill a seventh box.",
+          "ஆறு பெட்டிகளில் 30 கேக்குகள் அமையும், மேலும் 30 + 4 = 34. நான்கு கேக்குகளால் ஏழாவது பெட்டியை நிரப்ப முடியாது."],
+        [stage([0,1], 1, "Divide into full groups", "முழுக் குழுக்களாகப் பிரித்தல்"),
+          stage([2], 1, "Interpret the quotient and remainder", "ஈவையும் மீதியையும் பொருள்படுத்துதல்")],
+      {
+        2: {mathTa: display(String.raw`\text{நிரம்பிய பெட்டிகள்}=6,\quad\text{மீதிக் கேக்குகள்}=4`, "நிரம்பிய பெட்டிகள் = 6, மீதிக் கேக்குகள் = 4")}
+      }
+      ),
+      answerMath: {
+        en: display(String.raw`\text{Full boxes}=6,\quad\text{Unpacked cakes}=4`, "Full boxes = 6, unpacked cakes = 4"),
+        ta: display(String.raw`\text{நிரம்பிய பெட்டிகள்}=6,\quad\text{மீதிக் கேக்குகள்}=4`, "நிரம்பிய பெட்டிகள் = 6, மீதிக் கேக்குகள் = 4")
+      }
+    },
+    'c10-2-example-2-2': progression(
+        ["What bounds still constrain the remainder when a dividend or divisor is negative?",
+          "வகுபடும் எண்ணோ வகுக்கும் எண்ணோ குறையாக இருந்தாலும், மீதிக்கு உரிய வரம்புகள் யாவை?"],
+        ["For each pair, choose the greatest multiple of |b| at or below a, then write it as bq using the original sign of b. Subtract it from a.",
+          "ஒவ்வொரு சோடிக்கும் a-ஐ மிகாத |b|-இன் மிகப்பெரிய மடங்கைத் தேர்ந்தெடுக்கவும். b-இன் அசல் குறியுடன் அம்மடங்கை bq என எழுதி, a-லிருந்து கழிக்கவும்."],
+        ["The three remainders lie in the intervals 0 ≤ r < 5, 0 ≤ r < 3, and 0 ≤ r < 4 respectively. Adding each to its product bq recovers the dividend.",
+          "மூன்று மீதிகளும் முறையே 0 ≤ r < 5, 0 ≤ r < 3, 0 ≤ r < 4 ஆகிய வரம்புகளில் உள்ளன. ஒவ்வொரு மீதியையும் அதற்குரிய bq உடன் கூட்டினால் வகுபடும் எண் கிடைக்கும்."],
+        [stage([0,1], 1, "Use the remainder bound for the first pair", "முதல் சோடிக்கு மீதியின் வரம்பைப் பயன்படுத்துதல்"),
+          stage([2], 1, "Use the negative divisor", "குறை வகுக்கும் எண்ணைக் கையாளுதல்"),
+          stage([3], 1, "Handle both negative signs", "இரு குறை குறிகளையும் கையாளுதல்")]
+    ),
+    'c10-2-example-2-3': progression(
+        ["How can one expression represent every odd integer, including negative examples?",
+          "குறை ஒற்றை முழுக்கள் உட்பட எல்லா ஒற்றை முழுக்களையும் ஒரே கோவை மூலம் எவ்வாறு குறிக்கலாம்?"],
+        ["Write the odd integer as 2k + 1. Square it and factor out 4 from the two terms containing k.",
+          "ஒற்றை முழுவை 2k + 1 என எழுதுக. அதை வர்க்கம் செய்து, k உள்ள இரு உறுப்புகளிலிருந்து 4-ஐப் பொதுக்காரணியாக எடுக்கவும்."],
+        ["The coefficient k(k + 1) is an integer. One of the successive integers k and k + 1 is even, so the square also leaves remainder 1 on division by 8.",
+          "k(k + 1) ஒரு முழு. அடுத்தடுத்த இரு முழுக்களில் ஒன்று இரட்டை என்பதால் இப்பெருக்கற்பலனும் இரட்டை. எனவே ஒற்றை முழுவின் வர்க்கத்தை 8-ஆல் வகுத்தாலும் மீதி 1 கிடைக்கும்."],
+        [stage([0,1], 1, "Represent and square the odd integer", "ஒற்றை முழுவை எழுதி வர்க்கம் செய்தல்"),
+          stage([2], 1, "Identify the coefficient of 4", "4-இன் கெழுவைக் கண்டறிதல்")],
+      {
+        2: {mathTa: display(String.raw`\begin{aligned}x^2&=4k(k+1)+1\\&=4q+1,\quad q=k(k+1)\in\mathbb Z\end{aligned}`, "x² = 4k(k + 1) + 1 = 4q + 1, இங்கு q = k(k + 1) ஒரு முழு.")}
+      }
+    ),
+    'c10-2-example-2-4': progression(
+        ["Which fixed number must 55x − 325 equal?",
+          "55x − 325 என்ற கோவை எந்த மாறாத எண்ணுக்குச் சமமாக வேண்டும்?"],
+        ["Use the successive Euclidean remainders of 210 and 55 to find their highest common factor. Set the given expression equal to that factor.",
+          "210, 55 ஆகியவற்றின் அடுத்தடுத்த யூக்ளிட் மீதிகளைக் கொண்டு மீப்பெரு பொது வகுத்தியைக் காண்க. கொடுக்கப்பட்ட கோவையை அதற்குச் சமப்படுத்துக."],
+        ["Dividing 210 and 55 by 5 gives 42 and 11, which share no prime factor. Their highest common factor before division is 5, and 55 × 6 − 325 gives 5.",
+          "210, 55 ஆகியவற்றை 5-ஆல் வகுக்க 42, 11 கிடைக்கின்றன. அவற்றுக்குப் பொதுவான பகாக் காரணி இல்லாததால், 210, 55 ஆகியவற்றின் மீப்பெரு பொது வகுத்தி 5. மேலும் 55 × 6 − 325 = 5."],
+        [stage([0,1], 1, "Find the highest common factor", "மீப்பெரு பொது வகுத்தியைக் காணுதல்"),
+          stage([2], 1, "Solve for x", "x-ஐக் காணுதல்")],
+      {
+        0: {mathTa: display(String.raw`\gcd(210,55)=55x-325`, "மீ.பெ.வ. (210, 55) = 55x − 325")}
+      }
+    ),
+    'c10-2-example-2-5': progression(
+        ["Which two numbers become exact multiples of the missing divisor once the given remainders are removed?",
+          "கொடுக்கப்பட்ட மீதிகளைக் கழித்தால், எந்த இரு எண்கள் தேடும் வகுத்தியின் மடங்குகளாக அமையும்?"],
+        ["Subtract 4 from 445 and 5 from 572. Find the highest common factor of the adjusted numbers and check that it exceeds both remainders.",
+          "445-லிருந்து 4-ஐயும் 572-லிருந்து 5-ஐயும் கழிக்கவும். கிடைக்கும் எண்களின் மீப்பெரு பொது வகுத்தியைக் கண்டு, அது இரு மீதிகளையும் விடப் பெரியது எனச் சரிபார்க்கவும்."],
+        ["The adjusted numbers are 63 × 7 and 63 × 9. Since 7 and 9 are coprime, the highest common factor is 63. Both given remainders are less than 63.",
+          "மீதிகளைக் கழித்த எண்கள் 63 × 7, 63 × 9. 7, 9 சார்பகா எண்கள் என்பதால், மீப்பெரு பொது வகுத்தி 63. கொடுக்கப்பட்ட இரு மீதிகளும் 63-ஐ விடச் சிறியவை."],
+        [stage([0], 1, "Remove the remainders", "மீதிகளைக் கழித்தல்"),
+          stage([1,2], 1, "Find and check the largest divisor", "மிகப்பெரிய வகுத்தியைக் கண்டு சரிபார்த்தல்")],
+      {
+        0: {mathTa: display(String.raw`\gcd(445-4,572-5)=\gcd(441,567)`, "மீ.பெ.வ. (445 − 4, 572 − 5) = மீ.பெ.வ. (441, 567)")},
+        2: {mathTa: display(String.raw`\begin{aligned}\gcd(441,567)&=63\\445&=63\times7+4\\572&=63\times9+5\end{aligned}`, "மீ.பெ.வ. (441, 567) = 63, 445 = 63 × 7 + 4, 572 = 63 × 9 + 5")}
+      }
+    ),
+    'c10-2-example-2-7': progression(
+        ["Which two visible leaf values let you fill a box before knowing m or n?",
+          "m அல்லது n தெரியாமலேயே எந்த இரு கிளை நுனிகளின் மதிப்புகளைக் கொண்டு ஒரு பெட்டியை நிரப்பலாம்?"],
+        ["Multiply the two bottom leaves. At each fork, multiply its two branch values to get the parent value.",
+          "கீழே உள்ள இரு கிளை நுனிகளின் எண்களைப் பெருக்கவும். ஒவ்வொரு கிளைப் பிரிவிலும் இரு கிளைகளின் மதிப்புகளைப் பெருக்கி மேலுள்ள மதிப்பைக் காண்க."],
+        ["The three leaves below n give 5 × 5 × 2 = 50. Including the two additional leaves 3 and 2 gives 300 at m.",
+          "n-க்குக் கீழுள்ள மூன்று கிளை நுனிகளிலிருந்து 5 × 5 × 2 = 50 கிடைக்கிறது. மற்ற இரு கிளை நுனிகளின் எண்களான 3, 2-ஐயும் சேர்த்துப் பெருக்க m = 300 கிடைக்கும்."],
+        [stage([0,1], 1, "Complete the lower branches", "கீழ்க் கிளைகளை நிறைவு செய்தல்"),
+          stage([2], 1, "Complete the upper branches", "மேல் கிளைகளை நிறைவு செய்தல்")],
+      {
+        0: {mathTa: display(String.raw`\text{கீழ்ப் பெட்டி}\longrightarrow n\longrightarrow\text{மேல் பெட்டி}\longrightarrow m`, "கீழ்ப் பெட்டி → n → மேல் பெட்டி → m")},
+        1: {mathTa: display(String.raw`\begin{aligned}\text{கீழ்ப் பெட்டி}&=5\times2=10\\n&=5\times10=50\end{aligned}`, "கீழ்ப் பெட்டி = 5 × 2 = 10, n = 5 × 10 = 50")},
+        2: {mathTa: display(String.raw`\begin{aligned}\text{மேல் பெட்டி}&=3\times50=150\\m&=2\times150=300\end{aligned}`, "மேல் பெட்டி = 3 × 50 = 150, m = 2 × 150 = 300")}
+      }
+    ),
+    'c10-2-example-2-8': {
+      ...progression(
+        ["What does the factor 2 in 6 tell you about its positive powers? What parity does a final digit of 5 imply?",
+          "6-இல் உள்ள 2 என்ற காரணி அதன் மிகை அடுக்குகளைப் பற்றி என்ன கூறுகிறது? கடைசி இலக்கம் 5 எனில் அது இரட்டையா, ஒற்றையா?"],
+        ["Write a positive power of 6 as a product of powers of 2 and 3. Compare its parity with the parity of integers ending in 5.",
+          "6-இன் மிகை அடுக்கை 2, 3 ஆகியவற்றின் அடுக்குகளின் பெருக்கற்பலனாக எழுதுக. அதையும் 5-இல் முடியும் எண்களையும் இரட்டை, ஒற்றை அடிப்படையில் ஒப்பிடுக."],
+        ["The first positive power ends in 6. Multiplication by 6 preserves that last digit since 6 × 6 ends in 6, so every later power also ends in 6.",
+          "முதல் மிகை அடுக்கு 6-இல் முடிகிறது. 6 × 6 என்பது 6-இல் முடிவதால், மீண்டும் 6-ஆல் பெருக்கும்போதும் ஒன்றாம் இட இலக்கம் மாறாது. எனவே அடுத்தடுத்த அடுக்குகளும் 6-இலேயே முடியும்."],
+        [stage([0,1], 1, "Show that the power is even", "அடுக்கு ஓர் இரட்டை எண் எனக் காட்டுதல்"),
+          stage([2], 1, "Use the units digit", "ஒன்றாம் இட இலக்கத்தைப் பயன்படுத்துதல்")],
+      {
+        1: {mathTa: display(String.raw`n\ge1\implies 2\mid 6^n\implies 6^n\text{ ஓர் இரட்டை எண்}`, "n ≥ 1 எனில் 2 ஆனது 6ⁿ-ஐ வகுக்கும். எனவே 6ⁿ ஓர் இரட்டை எண்.")},
+        2: {mathTa: display(String.raw`\text{கடைசி இலக்கம் }5\implies\text{ ஒற்றை எண்}`, "கடைசி இலக்கம் 5 எனில் அது ஓர் ஒற்றை எண்.")}
+      }
+      ),
+      answerMath: {
+        en: display(String.raw`6^n=2^n\times3^n\quad(n\ge1)`, "No. For n ≥ 1, 6ⁿ = 2ⁿ × 3ⁿ is even and cannot end in 5."),
+        ta: display(String.raw`6^n=2^n\times3^n\quad(n\ge1)`, "முடியாது. n ≥ 1 எனில் 6ⁿ ஓர் இரட்டை எண் என்பதால் 5-இல் முடியாது.")
+      }
+    },
+    'c10-2-example-2-9': {
+      ...progression(
+        ["Which factor is shared by the product and the number added to it?",
+          "பெருக்கற்பலனுக்கும் அதனுடன் கூட்டப்படும் எண்ணுக்கும் பொதுவான காரணி எது?"],
+        ["Factor 3 out of the sum. Check that 3 and the remaining factor are each greater than 1.",
+          "கூட்டலில் 3-ஐப் பொதுக்காரணியாக எடுக்கவும். 3-உம் மீதமுள்ள காரணியும் 1-ஐ விடப் பெரியவை எனச் சரிபார்க்கவும்."],
+        ["Direct multiplication gives 210 + 3 = 213. Its digit sum is 6, so 3 divides 213, and 213 is greater than 3.",
+          "நேரடியாகப் பெருக்கிக் கூட்டினால் 210 + 3 = 213. அதன் இலக்கங்களின் கூடுதல் 6 என்பதால், 3 ஆனது 213-ஐ வகுக்கும். மேலும் 213 என்பது 3-ஐ விடப் பெரியது."],
+        [stage([0,1], 1, "Factor out 3", "3-ஐப் பொதுக்காரணியாக எடுத்தல்"),
+          stage([2], 1, "Classify the resulting number", "கிடைத்த எண்ணின் வகையைக் கூறுதல்")],
+      {
+        2: {mathTa: display(String.raw`213=3\times71\implies213\text{ ஒரு பகு எண்}`, "213 = 3 × 71. எனவே 213 ஒரு பகு எண்.")}
+      }
+      ),
+      answerMath: {
+        en: display(String.raw`213=3\times71\quad\text{(composite)}`, "Yes. 213 = 3 × 71, a composite number."),
+        ta: display(String.raw`213=3\times71\quad\text{(பகு எண்)}`, "ஆம். 213 = 3 × 71 ஒரு பகு எண்.")
+      }
+    },
+    'c10-2-example-2-10': {
+      ...progression(
+        ["Which exponents of 2 and 5 occur in 800, and why can you consider the smaller base first?",
+          "800-இன் பகா காரணிப்படுத்தலில் 2, 5 ஆகியவற்றின் அடுக்குகள் யாவை? சிறிய அடிமானத்தை ஏன் முதலில் எடுத்துக்கொள்ளலாம்?"],
+        ["Order the bases, then check whether the smaller can equal 1 or be at least 3. Use the two prime exponents to settle the case when it equals 2.",
+          "இரு அடிமானங்களையும் ஏறுவரிசையில் அமைக்கவும். சிறிய அடிமானம் 1 ஆகவோ 3 அல்லது அதற்கு மேலாகவோ இருக்க முடியுமா எனக் காண்க. அது 2 ஆகும் நேர்வில் இரு பகாக் காரணிகளின் அடுக்குகளைப் பயன்படுத்தவும்."],
+        ["Both 1⁸⁰⁰ × 800¹ and 2⁵ × 5² equal 800, and reversing each pair preserves the product. The textbook lists the pairs whose bases both exceed 1.",
+          "1⁸⁰⁰ × 800¹, 2⁵ × 5² ஆகிய இரண்டும் 800-க்குச் சமம். ஒவ்வொரு சோடியின் வரிசையை மாற்றினாலும் பெருக்கற்பலன் மாறாது. இரு அடிமானங்களும் 1-ஐ விடப் பெரிய இரு வரிசைச் சோடிகளைப் பாடநூல் தருகிறது."],
+        [stage([0,1,2], 1, "Factorise 800 and constrain the smaller base", "800-ஐக் காரணிப்படுத்திச் சிறிய அடிமானத்தின் வாய்ப்புகளைக் குறைத்தல்"),
+          stage([3], 1, "Resolve the remaining case and list the pairs", "எஞ்சிய நேர்வைத் தீர்த்து வரிசைச் சோடிகளைப் பட்டியலிடுதல்")],
+      {
+        3: {
+          en: "If a = 2, the factors of 5 in 800 come from b², so 5 divides b. Also 2ᵇ divides 800, giving b ≤ 5. Thus b = 5. Include a = 1, b = 800 and reverse both pairs.",
+          ta: "a = 2 எனில், 800-இல் உள்ள 5 காரணிகள் b²-லிருந்து வர வேண்டும். எனவே 5 ஆனது b-ஐ வகுக்கும். மேலும் 2ᵇ ஆனது 800-ஐ வகுப்பதால் b ≤ 5. எனவே b = 5. a = 1, b = 800 என்ற தீர்வையும் சேர்த்து இரு சோடிகளின் வரிசை மாற்றங்களையும் காண்க.",
+          math: display(String.raw`\begin{aligned}a=2&\implies 5\mid b,\quad 2^b\mid800\\&\implies 5\mid b,\quad b\le5\\&\implies b=5\end{aligned}`, "If a = 2, then 5 divides b and 2ᵇ divides 800. Thus b ≤ 5 and b = 5."),
+          mathTa: display(String.raw`\begin{aligned}a=2&\implies 5\mid b,\quad 2^b\mid800\\&\implies 5\mid b,\quad b\le5\\&\implies b=5\end{aligned}`, "a = 2 எனில் 5 ஆனது b-ஐயும் 2ᵇ ஆனது 800-ஐயும் வகுக்கும். b ≤ 5 என்பதால் b = 5.")
+        }
+      }
+      ),
+      historicalMarks: 2,
+      answerMath: {
+        en: display(String.raw`\begin{aligned}(a,b)\in\{&(1,800),(800,1),\\&(2,5),(5,2)\}\end{aligned}`, "(a, b) = (1, 800), (800, 1), (2, 5), or (5, 2)"),
+        ta: display(String.raw`\begin{aligned}(a,b)\in\{&(1,800),(800,1),\\&(2,5),(5,2)\}\end{aligned}`, "(a, b) = (1, 800), (800, 1), (2, 5) அல்லது (5, 2)")
+      }
+    },
     'c10-2-example-2-6': {
       historicalMarks: 5,
       working: {

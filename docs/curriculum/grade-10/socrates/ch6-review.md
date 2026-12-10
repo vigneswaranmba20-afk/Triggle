@@ -33,3 +33,9 @@ All seven routes were checked against both 2025 textbook page images. The [Exerc
 | Q6 | 258 / 264 | 266 / 272 | The tower top is 15 m above the pole foot and 5 m above the pole top, with one common adjacent distance. Their ratio is 3, matching the ratio of the two tangents. The retained SVG presents that same geometry. |
 
 Independent ratio and arithmetic substitutions passed for all seven routes. The Grade 10 Ex6.2/6.3 source and mathematics regression passed.
+
+## Exercise 6.1
+
+The English exercise spans printed pp. 249–250 (PDF pp. 255–256), and the Tamil exercise is printed p. 258 (PDF p. 264). Both question versions and the printed fractional powers were inspected. Seventeen eligible routes now have overlays, including Q2(i) (2 historical marks) and Q6(ii) (5 historical marks). The two Q7 routes remain unscored. In Q7(i), the real range of sine plus cosine is from −√2 to √2, which excludes √3. In Q7(ii), every solution has θ = 30° modulo 180°, so the tangent of three times the angle and the printed quotient are undefined. The baseline source clarifications are preserved.
+
+Checks include direct evaluation at defined angles, Pythagorean substitutions, factorization of cube sums and differences, and polynomial expansion for Q9(ii). Q3(i–ii) explicitly use the positive-cosine domain for the principal square roots. Q8(ii) uses squares of real cube roots, including where the cubed ratios are negative.
