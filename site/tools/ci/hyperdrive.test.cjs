@@ -454,8 +454,8 @@ test('HYPERDRIVE V2 textbook proof recognizes isolated math layout and rejects s
 
 test('TURBO browser capacity preserves exact test inventory and engine requirements', () => {
   const browser = tasks.filter(task => task.group === 'browser');
-  assert.equal(maxLanes, 6);
-  for (const capacity of [1, 2, 4, 6]) {
+  assert.equal(maxLanes, 10);
+  for (const capacity of [1, 2, 4, 6, 8, 10]) {
     const result = schedule(browser, [], capacity);
     assert(result.lanes.length <= capacity);
     assert.deepEqual(result.lanes.flatMap(lane => lane.tests).sort(), browser.map(task => task.id).sort());
