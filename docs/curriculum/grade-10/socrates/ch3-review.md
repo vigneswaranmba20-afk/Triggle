@@ -84,3 +84,27 @@ For Q2(iii), the textbook defines excluded values using the lowest form and both
 Independent exact arithmetic checked eight rational identities and the original and reduced denominator root sets for every subpart. Static overlay checks preserved 29 previous routes and compiled 46 bilingual KaTeX fields. Q2(iii) also retains its localized text answer.
 
 ECHO supplies an exact July 2025 supplementary Q19 match for Q2(ii). The two stages allocate one of the two historical marks each. The other stages use suggested practice marks.
+
+## Exercise 3.5
+
+Checked the expressions, operations and two final prompts in the official 2025 English and Tamil page images (English PDF 107, printed 101, and Tamil PDF 109, printed 103). Also checked both Answer Appendices (English PDF 344, printed 338, and Tamil PDF 357, printed 351). All 11 bilingual routes are present with their 24 canonical working rows.
+
+| Subpart | Verified result | Original restrictions |
+| --- | --- | --- |
+| 1(i) | 3x³z/(5y³) | y, z nonzero |
+| 1(ii) | p + 4 | p ≠ 3, 7 |
+| 1(iii) | 3t²/4 | t ≠ 0, 2 |
+| 2(i) | (3x − 4y)/(2x − 5) | 3x + 4y nonzero, x ≠ −4, 5/2 |
+| 2(ii) | (x² + xy + y²)/[3(x + 2y)] | x ≠ −2y, −y, y |
+| 3(i) | −5 | a ≠ −5, −2, −3/2, −1 |
+| 3(ii) | (b − 4)/(b + 2) | b ≠ −7, −2, 7 |
+| 3(iii) | 3y/(x − 3) | y nonzero, x ≠ −2, 3 |
+| 3(iv) | 4(2t − 1)/3 | t ≠ −2, 0, 4/3 |
+| 4 | 4/9 | a ≠ −4, −1, 1, 2 |
+| 5 | q(x) = x² + 4x + 4 | x ≠ −2 for the quotient |
+
+For Q5, cross-multiplication allows cancellation of x − 7 as a factor of a polynomial identity. Substitution into the recovered quotient verifies that x = 7 remains in its domain. At x = −2 the recovered divisor vanishes, so the quotient is undefined.
+
+Independent exact arithmetic verified eleven results, ten numerical substitutions and the original-domain factors. Static overlay checks preserved 37 previous routes and compiled 70 bilingual KaTeX fields.
+
+ECHO identifies exact 2-mark whole-question matches for Q1(i), March 2024 regular Q18, and Q3(iii), March 2023 regular Q18. Each historical match has two one-mark working stages. All other marks are suggested practice marks.

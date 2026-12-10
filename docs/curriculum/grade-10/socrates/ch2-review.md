@@ -230,3 +230,19 @@ Both 2025 PDF editions were visually checked. Example 2.30 was reviewed separate
 | 2.33 | 70 / 71 | Directly summing positive arithmetic prefixes finds 190 at n = 10. Strict increase ensures uniqueness. |
 | 2.34 | 70–71 / 71 | A first term of 33 and common difference −5/2 produce t₁₃ = 3, S₁₃ = 234 and S₂₁ = 168 by exact fraction enumeration. |
 | 2.35 | 71 / 71 | Exact evaluation gives S₁₇ − S₁₆ = 748 − 664 = 84. Subtracting the polynomial at n and n − 1 gives the general term 5n − 1. |
+### Worked Examples 2.37, 2.39–2.41, 2.43–2.44 and 2.46–2.47
+
+Both 2025 PDF editions were examined visually, including all continuation pages. All stage credits in this batch are suggested practice marks.
+
+| Example | English / Tamil PDF pages | Independent check |
+| --- | --- | --- |
+| 2.37 | 71–72 / 72 | The source mosaic and existing vector each have 12 rows with upright white and inverted blue tiles. Summing the two row counts gives 78 and 66. The area ratio gives an independent total 12² = 144. |
+| 2.39 | 72 / 73 | Symbolically expanded the identity using the arithmetic sum polynomial. A second proof uses three equal-size blocks with common difference n²d between block totals. |
+| 2.40 | 75–76 / 76 | Direct calculation yields three distinct ratios in (i), a common ratio 2 in (ii), and three distinct ratios in (iii). |
+| 2.41 | 76 / 76 | Generated −7, −42, −252 and 256, 128, 64 using the two exact multipliers. |
+| 2.43 | 76–77 / 77 | The ratio 2/3 and first term 3 produce 8/9 and 64/243 at the two required indices. |
+| 2.44 | 77 / 77–78 | The two reciprocal ratios produce reversed triples whose product equals 343 and whose sum equals 91/3. |
+| 2.46 | 80 / 80 | Directly summed the eight signed powers of −3, obtaining −1640. Both books give r < 1 at this step, which holds for −3; the lesson correctly uses the finite formula for r ≠ 1. |
+| 2.47 | 80 / 80 | The first six powers of 4 sum to 1365, so the first term is 4095/1365 = 3. |
+
+The existing vector for the mosaic was compared against the source by row count, orientation and unit label. This batch did not run a fresh fullscreen browser pass.

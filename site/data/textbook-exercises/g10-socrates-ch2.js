@@ -2402,6 +2402,126 @@
         [stage([0,1,2], 1, "Evaluate both partial sums", "இரு பகுதிக் கூடுதல்களையும் கணக்கிடுதல்"),
           stage([3], 1, "Subtract to find the seventeenth term", "கழித்துப் பதினேழாம் உறுப்பைக் காணுதல்")]
       ),
+    'c10-2-example-2-37': {
+      ...progression(
+        ["After converting the units, how many tile edges fit along each side of the mosaic?",
+          "அலகுகளை மாற்றிய பின், தளஅலங்காரத்தின் ஒவ்வொரு பக்கத்திலும் எத்தனை ஓடுகளின் பக்கங்கள் அமையும்?"],
+        ["Convert 12 inches to one foot. Count upright and inverted tiles in each row separately, then sum the two arithmetic progressions.",
+          "12 அங்குலங்களை ஓர் அடியாக மாற்றுக. ஒவ்வொரு வரிசையிலும் நிமிர்ந்த மற்றும் தலைகீழான ஓடுகளைத் தனித்தனியே எண்ணி, கிடைக்கும் இரு கூட்டுத் தொடர்களையும் கூட்டுக."],
+        ["The large equilateral triangle has side length 12 times one tile’s side, so the area ratio is 12² = 144. This agrees with the sum 78 + 66.",
+          "பெரிய சமபக்க முக்கோணத்தின் பக்கம் ஓட்டின் பக்கத்தைப் போல் 12 மடங்கு. எனவே பரப்பளவுகளின் விகிதம் 12² = 144. இது 78 + 66 என்ற கூடுதலுடன் பொருந்துகிறது."],
+        [stage([0], 1, "Find the number of rows and both patterns", "வரிசைகளின் எண்ணிக்கையையும் இரு அமைப்புகளையும் காணுதல்"),
+          stage([1,2], 1, "Sum the two colours separately", "இரு வண்ண ஓடுகளையும் தனித்தனியே கூட்டுதல்"),
+          stage([3], 1, "Add both tile counts", "இரு ஓடு எண்ணிக்கைகளையும் கூட்டுதல்")],
+        {
+          0: {mathTa: display(String.raw`\begin{aligned}\text{வரிசைகள்}&=\frac{12\text{ அடி}}{1\text{ அடி}}=12\\\text{வெள்ளை}&:\ 1,2,\ldots,12\\\text{நீலம்}&:\ 0,1,\ldots,11\end{aligned}`, "வரிசைகள் = 12 அடி ÷ 1 அடி = 12. வெள்ளை 1, 2, …, 12, நீலம் 0, 1, …, 11.")},
+          1: {mathTa: display(String.raw`\text{வெள்ளை ஓடுகள்}=1+2+\cdots+12=\frac{12}{2}(1+12)=78`, "வெள்ளை ஓடுகள் = 1 + 2 + ⋯ + 12 = 78.")},
+          2: {mathTa: display(String.raw`\text{நீல ஓடுகள்}=0+1+\cdots+11=\frac{12}{2}(0+11)=66`, "நீல ஓடுகள் = 0 + 1 + ⋯ + 11 = 66.")},
+          3: {mathTa: display(String.raw`\text{மொத்த ஓடுகள்}=78+66=144`, "மொத்த ஓடுகள் = 78 + 66 = 144.")}
+        }
+      ),
+      answerMath: {
+        en: display(String.raw`\begin{aligned}\text{White}&=78\\\text{Blue}&=66\\\text{Total}&=144\end{aligned}`, "White tiles = 78, blue tiles = 66, total tiles = 144."),
+        ta: display(String.raw`\begin{aligned}\text{வெள்ளை ஓடுகள்}&=78\\\text{நீல ஓடுகள்}&=66\\\text{மொத்தம்}&=144\end{aligned}`, "வெள்ளை ஓடுகள் = 78, நீல ஓடுகள் = 66, மொத்தம் = 144.")
+      }
+    },
+    'c10-2-example-2-39': {
+      ...progression(
+        ["What does S₂ − S₁ represent among the first 3n terms?",
+          "முதல் 3n உறுப்புகளில் S₂ − S₁ எதைக் குறிக்கிறது?"],
+        ["Use the arithmetic sum formula for prefixes of n, 2n and 3n terms. Simplify the difference of the first two prefix sums and compare three times that result with the third.",
+          "முதல் n, 2n, 3n உறுப்புகளுக்குக் கூட்டுத் தொடர் கூடுதல் சூத்திரத்தைப் பயன்படுத்துக. முதல் இரு கூடுதல்களின் வித்தியாசத்தைச் சுருக்கி, அதன் மூன்று மடங்கை மூன்றாவது கூடுதலுடன் ஒப்பிடுக."],
+        ["The first 3n terms divide into three blocks of n. Each successive block sum increases by n²d, so the total equals three times the middle block sum S₂ − S₁.",
+          "முதல் 3n உறுப்புகளை n உறுப்புகள் கொண்ட மூன்று தொகுதிகளாகப் பிரிக்கலாம். தொடர்ச்சியான தொகுதிக் கூடுதல்கள் n²d அளவு அதிகரிப்பதால், மொத்தம் நடுத்தொகுதியின் கூடுதலான S₂ − S₁-இன் மூன்று மடங்காகும்."],
+        [stage([0,1], 1, "Write and subtract the partial sums", "பகுதிக் கூடுதல்களை எழுதியும் கழித்தும் காணுதல்"),
+          stage([2,3], 1, "Match the third sum", "மூன்றாவது கூடுதலுடன் பொருத்துதல்")]
+      ),
+      answerMath: {
+        en: display(String.raw`S_3=3(S_2-S_1)`, "Proved: S₃ = 3(S₂ − S₁)."),
+        ta: display(String.raw`S_3=3(S_2-S_1)`, "S₃ = 3(S₂ − S₁) என நிறுவப்பட்டது.")
+      }
+    },
+    'c10-2-example-2-40': {
+      ...progression(
+        ["When consecutive terms are all nonzero, what must remain constant in a geometric progression?",
+          "அடுத்தடுத்த உறுப்புகள் பூச்சியமற்றவையாக இருக்கும்போது, பெருக்குத் தொடர்வரிசையில் எது மாறாமல் இருக்க வேண்டும்?"],
+        ["Divide each displayed term by its predecessor and compare the ratios. The same multiplier must give each step of the intended pattern.",
+          "காட்டப்பட்ட ஒவ்வோர் உறுப்பையும் அதற்கு முந்தைய உறுப்பால் வகுத்து, விகிதங்களை ஒப்பிடுக. கொடுக்கப்பட்ட அமைப்பின் ஒவ்வொரு படிக்கும் ஒரே பெருக்கி அமைய வேண்டும்."],
+        ["Parts (i) and (iii) each fail at the first two ratios. For (ii), the intended nth term 2ⁿ⁻² gives common ratio 2.",
+          "(i), (iii) ஆகியவற்றில் முதல் இரு விகிதங்களே சமமற்றவை. (ii)-இல் கொடுக்கப்பட்ட அமைப்புக்கு 2ⁿ⁻² என்ற n-வது உறுப்பு பொது விகிதம் 2-ஐத் தருகிறது."],
+        [stage([0,1], 1, "Compare the ratios in the first sequence", "முதல் தொடரின் விகிதங்களை ஒப்பிடுதல்"),
+          stage([2,3], 1, "Classify the other two sequences", "மற்ற இரு தொடர்களை வகைப்படுத்துதல்")],
+        {
+          0: {mathTa: display(String.raw`\frac{t_2}{t_1}=\frac{t_3}{t_2}=\frac{t_4}{t_3}=r`, "தொடர்ச்சியான உறுப்புகளின் விகிதம் மாறாமல் அமைய வேண்டும்.")},
+          1: {mathTa: display(String.raw`\text{(i)}\quad\frac{14}{7}=2,\quad\frac{21}{14}=\frac32,\quad\frac{28}{21}=\frac43`, "(i) விகிதங்கள் 2, 3/2, 4/3 என மாறுகின்றன.")},
+          2: {mathTa: display(String.raw`\text{(ii)}\quad\frac1{1/2}=2,\quad\frac21=2,\quad\frac42=2`, "(ii) பொது விகிதம் 2.")},
+          3: {mathTa: display(String.raw`\text{(iii)}\quad\frac{25}{5}=5,\quad\frac{50}{25}=2,\quad\frac{75}{50}=\frac32`, "(iii) விகிதங்கள் 5, 2, 3/2 என மாறுகின்றன.")}
+        }
+      ),
+      answerMath: {
+        en: display(String.raw`\begin{aligned}\text{(i) Not a G.P.}\\\text{(ii) G.P. with }r=2\\\text{(iii) Not a G.P.}\end{aligned}`, "Only (ii) is a G.P., with r = 2."),
+        ta: display(String.raw`\begin{aligned}\text{(i) பெருக்குத் தொடர்வரிசை அல்ல}\\\text{(ii) பெருக்குத் தொடர்வரிசை, }r=2\\\text{(iii) பெருக்குத் தொடர்வரிசை அல்ல}\end{aligned}`, "(ii) மட்டுமே பெருக்குத் தொடர்வரிசை, பொது விகிதம் r = 2.")
+      }
+    },
+    'c10-2-example-2-41': progression(
+        ["How does each given ratio determine the term after the first one?",
+          "கொடுக்கப்பட்ட ஒவ்வொரு பொது விகிதமும் முதல் உறுப்புக்கு அடுத்த உறுப்பை எவ்வாறு தீர்மானிக்கிறது?"],
+        ["Start at the given a and multiply by r twice to obtain the next two terms for each progression.",
+          "கொடுக்கப்பட்ட a-இல் தொடங்கி, ஒவ்வொரு தொடருக்கும் அடுத்த இரு உறுப்புகளைப் பெற r-ஆல் இரண்டு முறை பெருக்குக."],
+        ["For (i), −42/−7 and −252/−42 both equal 6. For (ii), 128/256 and 64/128 both equal one half.",
+          "(i)-இல் −42/−7, −252/−42 இரண்டும் 6. (ii)-இல் 128/256, 64/128 இரண்டும் அரை."],
+        [stage([0,1], 1, "Use the first common ratio", "முதல் பொது விகிதத்தைப் பயன்படுத்துதல்"),
+          stage([2], 1, "Use the second common ratio", "இரண்டாம் பொது விகிதத்தைப் பயன்படுத்துதல்")]
+      ),
+    'c10-2-example-2-43': progression(
+        ["How many multiplications by the common ratio take the fourth term to the seventh?",
+          "நான்காம் உறுப்பிலிருந்து ஏழாம் உறுப்பை அடைய பொது விகிதத்தால் எத்தனை முறை பெருக்க வேண்டும்?"],
+        ["Write the two terms as ar³ and ar⁶. Divide the latter by the former to isolate r³, then use the fourth term to recover a.",
+          "இரு உறுப்புகளை ar³, ar⁶ என எழுதுக. r³-ஐத் தனிமைப்படுத்த இரண்டாவதை முதலாவதால் வகுக்கவும். பின்னர் நான்காம் உறுப்பைக் கொண்டு a-ஐக் காண்க."],
+        ["Multiplying 3 by (2/3)³ and (2/3)⁶ gives the required 8/9 and 64/243. The cube equation for r has exactly one real root.",
+          "3-ஐ (2/3)³, (2/3)⁶ ஆகியவற்றால் பெருக்க முறையே 8/9, 64/243 கிடைக்கின்றன. r-க்கான கனச் சமன்பாட்டுக்கு ஒரே ஒரு மெய்யெண் மூலம் உள்ளது."],
+        [stage([0,1], 1, "Find the ratio from the given terms", "கொடுக்கப்பட்ட உறுப்புகளிலிருந்து பொது விகிதத்தைக் காணுதல்"),
+          stage([2,3], 1, "Find the first term and write the progression", "முதல் உறுப்பைக் கண்டு தொடரை எழுதுதல்")]
+      ),
+    'c10-2-example-2-44': {
+      ...progression(
+        ["What happens to the common ratio when you multiply three terms centred at a?",
+          "a-ஐ நடு உறுப்பாகக் கொண்ட மூன்று உறுப்புகளைப் பெருக்கும்போது பொது விகிதத்துக்கு என்ன ஆகும்?"],
+        ["Write the terms as a/r, a and ar. Use their product to determine a, then their sum to form and solve a quadratic in r.",
+          "மூன்று உறுப்புகளை a/r, a, ar என எழுதுக. அவற்றின் பெருக்கற்பலனைக் கொண்டு a-ஐக் காண்க. பிறகு அவற்றின் கூடுதலைக் கொண்டு r-இல் இருபடிச் சமன்பாடு அமைத்துத் தீர்க்கவும்."],
+        ["The product of 7/3, 7 and 21 is 343 and the sum is 91/3. Reversing those terms changes the ratio from 3 to 1/3 and preserves both totals.",
+          "7/3, 7, 21 ஆகியவற்றின் பெருக்கற்பலன் 343, கூடுதல் 91/3. வரிசையை மாற்றும்போது விகிதம் 3-லிருந்து 1/3 ஆக மாறுகிறது; கூடுதலும் பெருக்கற்பலனும் மாறாது."],
+        [stage([0,1], 1, "Use the product and sum conditions", "பெருக்கற்பலன், கூடுதல் நிபந்தனைகளைப் பயன்படுத்துதல்"),
+          stage([2,3], 1, "Find both ratios and write both orders", "இரு விகிதங்களையும் கண்டு இரு வரிசைகளையும் எழுதுதல்")],
+        {
+          2: {mathTa: display(String.raw`\begin{aligned}3r^2-10r+3&=0\\(3r-1)(r-3)&=0\\r=3&\quad\text{அல்லது}\quad r=\frac13\end{aligned}`, "r = 3 அல்லது r = 1/3.")}
+        }
+      ),
+      answerMath: {
+        en: display(String.raw`\frac73,\,7,\,21\quad\text{or}\quad21,\,7,\,\frac73`, "7/3, 7, 21 or 21, 7, 7/3."),
+        ta: display(String.raw`\frac73,\,7,\,21\quad\text{அல்லது}\quad21,\,7,\,\frac73`, "7/3, 7, 21 அல்லது 21, 7, 7/3.")
+      }
+    },
+    'c10-2-example-2-46': progression(
+        ["What sign does the eighth power of −3 have, and what sign does r − 1 have?",
+          "−3-இன் எட்டாம் அடுக்கின் குறி என்ன? r − 1-இன் குறி என்ன?"],
+        ["Use the finite geometric sum formula with a = 1, r = −3 and n = 8. Keep parentheses around the negative base when raising it to a power.",
+          "a = 1, r = −3, n = 8 ஆகியவற்றுடன் முடிவுறு பெருக்குத் தொடரின் கூடுதல் சூத்திரத்தைப் பயன்படுத்துக. குறை அடிமானத்தை அடுக்கிடும்போது அடைப்புக்குறிக்குள் எழுதுக."],
+        ["Pair the terms in order. Their sums are −2, −18, −162 and −1458, giving −1640 in total.",
+          "உறுப்புகளை வரிசைப்படிச் சோடிகளாகக் கூட்டுக. அவற்றின் கூடுதல்கள் −2, −18, −162, −1458. மொத்தம் −1640."],
+        [stage([0], 1, "Identify the finite sum inputs", "முடிவுறு கூடுதலுக்கான மதிப்புகளைக் காணுதல்"),
+          stage([1], 1, "Evaluate the sum with the correct sign", "சரியான குறியுடன் கூடுதலைக் கணக்கிடுதல்")]
+      ),
+    'c10-2-example-2-47': progression(
+        ["What fixed multiplier links the first term to the sum of six terms when r = 4?",
+          "r = 4 எனில் முதல் உறுப்பையும் ஆறு உறுப்புகளின் கூடுதலையும் இணைக்கும் மாறாப் பெருக்கி எது?"],
+        ["Substitute r = 4 and n = 6 into the finite sum formula. Divide the given sum by the resulting multiplier of a.",
+          "முடிவுறு கூடுதல் சூத்திரத்தில் r = 4, n = 6 எனப் பிரதியிடுக. கொடுக்கப்பட்ட கூடுதலை a-க்குக் கிடைக்கும் பெருக்கியால் வகுக்கவும்."],
+        ["The six powers of 4 from 4⁰ through 4⁵ sum to 1365. Multiplying by the first term 3 gives the required 4095.",
+          "4⁰ முதல் 4⁵ வரையுள்ள ஆறு அடுக்குகளின் கூடுதல் 1365. முதல் உறுப்பு 3-ஆல் பெருக்க, கொடுக்கப்பட்ட 4095 கிடைக்கிறது."],
+        [stage([0], 1, "Write the equation for the six-term sum", "ஆறு உறுப்புகளின் கூடுதல் சமன்பாட்டை எழுதுதல்"),
+          stage([1], 1, "Find the first term", "முதல் உறுப்பைக் காணுதல்")]
+      ),
     'c10-2-example-2-6': {
       historicalMarks: 5,
       working: {

@@ -467,4 +467,55 @@
     stages: [{"indexes": [0], "marks": 2, "title": {"en": "Mark D on the base and draw the perpendicular bisector.", "ta": "அடியில் D-ஐக் குறித்துக் குத்திருசமவெட்டியை வரைக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
   }
   });
+  Object.assign(window.TriggleG10SocratesChapter4, {
+  'c10-4-ex4-3-q1': {
+    understand: { en: "East and north are perpendicular directions. The net distance is the line segment from the starting point to the final point.", ta: "கிழக்கும் வடக்கும் ஒன்றுக்கொன்று செங்குத்துத் திசைகள். நேரடித் தொலைவு தொடக்கப் புள்ளியிலிருந்து இறுதிப் புள்ளிவரையிலான கோட்டுத்துண்டு." },
+    plan: { en: "Use the 18 m eastward and 24 m northward legs of a right triangle. Add their squares and take the positive square root.", ta: "செங்கோண முக்கோணத்தின் 18 மீ கிழக்குப் பக்கத்தையும் 24 மீ வடக்குப் பக்கத்தையும் பயன்படுத்துக. அவற்றின் வர்க்கங்களைக் கூட்டி நேர்ம வர்க்கமூலத்தை எடுக்கவும்." },
+    verify: { en: "The legs are six times the 3 and 4 legs of a 3–4–5 triangle. The hypotenuse is therefore six times 5, or 30 m.", ta: "பக்கங்கள் 3–4–5 முக்கோணத்தின் 3, 4 ஆகிய பக்கங்களின் ஆறு மடங்கு. எனவே கர்ணம் 5-இன் ஆறு மடங்கு, அதாவது 30 மீ." },
+    historicalMarks: 2,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Set up the perpendicular directions and apply Pythagoras.", "ta": "செங்குத்துத் திசைகளை அமைத்துப் பிதாகரஸ் தேற்றத்தைப் பயன்படுத்துக."}}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-4-ex4-3-q2': {
+    understand: { en: "The figure shows perpendicular streets of 2 miles and 1.5 miles. Street C goes directly between the two homes.", ta: "படத்தில் 2 மைல் மற்றும் 1.5 மைல் செங்குத்துத் தெருக்கள் உள்ளன. C தெரு இரு வீடுகளையும் நேரடியாக இணைக்கிறது." },
+    plan: { en: "Add the two-leg path and use Pythagoras for the direct path. Subtract the direct distance from the distance along the two streets.", ta: "இரு பக்கப் பாதையின் நீளங்களைச் சேர்க்கவும். நேரடிப் பாதைக்குப் பிதாகரஸ் தேற்றத்தைப் பயன்படுத்துக. இரு தெருத் தொலைவிலிருந்து நேரடித் தொலைவைக் கழிக்கவும்." },
+    verify: { en: "The three lengths 1.5, 2 and 2.5 are half of the 3–4–5 lengths. A 3.5 mile detour therefore saves 1 mile when replaced by the direct route.", ta: "1.5, 2, 2.5 நீளங்கள் 3–4–5 நீளங்களின் பாதி. ஆகவே 3.5 மைல் சுற்றுப்பாதைக்குப் பதில் நேரடியாகச் சென்றால் 1 மைல் மிச்சம்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Calculate the path along streets A and B.", "ta": "A, B தெருக்கள் வழிப் பாதை நீளத்தைக் கணக்கிடுக."}}, {"indexes": [1, 2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-4-ex4-3-q3': {
+    understand: { en: "The south and east legs are perpendicular. The walking distance around the pond is their sum and the direct path is their hypotenuse.", ta: "தெற்கும் கிழக்கும் செங்குத்துத் திசைகள். குளத்தைச் சுற்றும் நடைப்பாதை இரு நீளங்களின் கூடுதல். நேரடிப் பாதை கர்ணம்." },
+    plan: { en: "Calculate both distances, subtract them, and round only the saved distance to the nearest metre.", ta: "இரு தொலைவுகளையும் கணக்கிட்டுக் கழிக்கவும். மிச்சத் தொலைவை மட்டும் அருகிலுள்ள முழு மீட்டருக்கு வட்டமிடுக." },
+    verify: { en: "The direct length lies between 53 and 54 m since their squares bracket 2837. The detour is 75 m, and the more precise difference is 21.74 m.", ta: "53, 54 ஆகியவற்றின் வர்க்கங்களுக்கு இடையில் 2837 உள்ளது. அதனால் நேரடித் தொலைவு 53, 54 மீ இடையில். சுற்றுப்பாதை 75 மீ. துல்லியமான வேறுபாடு 21.74 மீ." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Add the lengths of the two walking legs.", "ta": "நடைப்பாதையின் இருபக்க நீளங்களையும் கூட்டுக."}}, {"indexes": [1, 2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-4-ex4-3-q4': {
+    understand: { en: "XY and YZ are adjacent rectangle sides. Its two diagonals have equal lengths, so each has half their sum.", ta: "XY, YZ செவ்வகத்தின் அடுத்துள்ள பக்கங்கள். அதன் இரு மூலைவிட்டங்கள் சம நீளமுடையவை. எனவே ஒவ்வொன்றும் அவற்றின் கூடுதலில் பாதி." },
+    plan: { en: "Use the side sum and the diagonal square to find the product of the sides. Then find two positive lengths with the resulting sum and product.", ta: "பக்கக் கூடுதலையும் மூலைவிட்ட வர்க்கத்தையும் கொண்டு பக்கங்களின் பெருக்கலைக் காண்க. பிறகு கிடைத்த கூடுதலும் பெருக்கலும் உடைய இரு நேர்ம நீளங்களைக் காண்க." },
+    verify: { en: "The numbers 12 and 5 sum to 17. Their squared sum is 144 + 25 = 169, giving two 13 cm diagonals and total diagonal length 26 cm.", ta: "12, 5 ஆகியவற்றின் கூடுதல் 17. வர்க்கக் கூடுதல் 144 + 25 = 169. இரு மூலைவிட்டங்களும் தலா 13 செ.மீ; மொத்தம் 26 செ.மீ." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Use equal diagonals to recover the one-diagonal length.", "ta": "சம மூலைவிட்டங்களால் ஒரு மூலைவிட்டத்தின் நீளத்தைக் காண்க."}}, {"indexes": [2], "marks": 1}, {"indexes": [3, 4], "marks": 2}]
+  },
+  'c10-4-ex4-3-q5': {
+    understand: { en: "Name the shortest side x. The hypotenuse is 2x + 6, and the remaining leg is two metres less than that.", ta: "சிறிய பக்கத்தை x என்க. கர்ணம் 2x + 6. மற்ற செங்குத்துப் பக்கம் அதைவிட 2 மீ குறைவு." },
+    plan: { en: "Substitute all three lengths into the Pythagorean equation, factor and keep the positive root.", ta: "மூன்று நீளங்களையும் பிதாகரஸ் சமன்பாட்டில் பிரதியிட்டுக் காரணிப்படுத்துக. நேர்ம மூலத்தைத் தேர்ந்தெடுக்கவும்." },
+    verify: { en: "The candidate sides are 10, 24 and 26. The longest is 6 more than twice 10 and 2 more than 24. The squared legs sum to 676, the longest side's square.", ta: "பெற்ற பக்கங்கள் 10, 24, 26. நீண்ட பக்கம் 10-இன் இருமடங்கைவிட 6 அதிகம்; 24-ஐ விட 2 அதிகம். செங்குத்துப் பக்கங்களின் வர்க்கக் கூடுதல் 676; அதுவே நீண்ட பக்கத்தின் வர்க்கம்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Express each side in terms of the shortest side.", "ta": "சிறிய பக்கத்தைக் கொண்டு ஒவ்வொரு பக்கத்தையும் எழுதுக."}}, {"indexes": [1], "marks": 1}, {"indexes": [2, 3], "marks": 2}, {"indexes": [4], "marks": 1}]
+  },
+  'c10-4-ex4-3-q6': {
+    understand: { en: "The ladder has the same 5 m length in both positions. Moving its foot changes the base leg, and the question asks for the change in the vertical leg.", ta: "இரு நிலைகளிலும் ஏணி நீளம் 5 மீ. அதன் அடியை நகர்த்தினால் கிடைத்தளப் பக்கம் மாறும். செங்குத்துப் பக்கத்தின் மாற்றம் கேட்கப்படுகிறது." },
+    plan: { en: "Find the first ground distance. Subtract 1.6 m, use the smaller ground distance to find the new height, then compare both heights.", ta: "முதல் தரைத் தொலைவைக் காண்க. 1.6 மீ-ஐக் கழித்து புதிய தரைத் தொலைவைக் கொண்டு உயரத்தைக் காண்க. இரு உயரங்களையும் ஒப்பிடுக." },
+    verify: { en: "The new legs 1.4 and 4.8 have squares 1.96 and 23.04, totaling 25. The ladder still measures 5 m, and its top moves up by 0.8 m.", ta: "புதிய பக்கங்கள் 1.4, 4.8. அவற்றின் வர்க்கங்கள் 1.96, 23.04. கூடுதல் 25. ஏணியின் நீளம் 5 மீ ஆகவே உள்ளது; அதன் மேல் முனை 0.8 மீ மேலே செல்கிறது." },
+    stages: [{"indexes": [0, 1], "marks": 2, "title": {"en": "Find the initial distance from the ladder foot to the wall.", "ta": "ஏணியின் அடியிலிருந்து சுவருக்கான தொடக்கத் தொலைவைக் காண்க."}}, {"indexes": [2], "marks": 1}, {"indexes": [3, 4], "marks": 2}]
+  },
+  'c10-4-ex4-3-q7': {
+    understand: { en: "The perpendicular PS is shared by two right triangles. The ratio QS:SR = 3:1 means QR has four equal parts.", ta: "PS என்ற செங்குத்துக் கோடு இரு செங்கோண முக்கோணங்களுக்கும் பொதுவானது. QS:SR = 3:1 என்பதால் QR நான்கு சம பங்குகள் கொண்டது." },
+    plan: { en: "Represent SR by one unit of scale. Subtract the two Pythagorean equations so the shared altitude term disappears, then rewrite the remainder using QR.", ta: "SR-ஐ ஓர் அளவுப்பங்காகக் குறிக்கவும். பொதுவான உயர உறுப்பு நீங்க இரு பிதாகரஸ் சமன்பாடுகளையும் கழிக்கவும். மீதியைக் QR மூலம் மாற்றி எழுதுக." },
+    verify: { en: "For SR = 1 and PS = 4, the squared hypotenuses are 25 and 17. Twice their difference is 16, the square of QR = 4.", ta: "SR = 1, PS = 4 எனில் கர்ண வர்க்கங்கள் 25, 17. அவற்றின் வேறுபாட்டின் இருமடங்கு 16. அதுவே QR = 4-இன் வர்க்கம்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Write QS and QR using the same scale as SR.", "ta": "SR-க்கான ஒரே அளவைக் கொண்டு QS, QR ஆகியவற்றை எழுதுக."}}, {"indexes": [1, 2], "marks": 2}, {"indexes": [3, 4], "marks": 2}]
+  },
+  'c10-4-ex4-3-q8': {
+    understand: { en: "B, D, E and C are equally spaced in that order along BC. The right angle at B gives three triangles sharing AB as a vertical leg.", ta: "B, D, E, C ஆகியவை BC-இல் அந்த வரிசையில் சம இடைவெளியில் உள்ளன. B-இன் செங்கோணம் AB-ஐப் பொதுச் செங்குத்துப் பக்கமாகக் கொண்ட மூன்று முக்கோணங்களைத் தருகிறது." },
+    plan: { en: "Write each squared hypotenuse using AB and the first, second or third base piece count. Combine with the given coefficients and compare with eight times AE squared.", ta: "AB-ஐயும் முதல், இரண்டாம் அல்லது மூன்றாம் அடி பங்கு எண்ணிக்கையையும் கொண்டு ஒவ்வொரு கர்ண வர்க்கத்தையும் எழுதுக. கொடுத்த கெழுக்களுடன் கூட்டி AE வர்க்கத்தின் எட்டு மடங்குடன் ஒப்பிடுக." },
+    verify: { en: "With AB = 1 and one trisection length 1, the squared lengths AD, AE, AC are 2, 5, 10. Both sides then equal 40, matching the symbolic check.", ta: "AB = 1 மற்றும் ஒரு சமப்பங்கு 1 எனில் AD, AE, AC வர்க்கங்கள் 2, 5, 10. இரு பக்கங்களும் 40; இது குறியீட்டுச் சரிபார்ப்புடன் பொருந்துகிறது." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Set one trisection length as the common unit.", "ta": "ஒரு சமப்பிரிப்பு நீளத்தைப் பொதுப் பங்காக அமைக்கவும்."}}, {"indexes": [1, 2, 3], "marks": 2}, {"indexes": [4, 5], "marks": 2}]
+  }
+  });
 })();

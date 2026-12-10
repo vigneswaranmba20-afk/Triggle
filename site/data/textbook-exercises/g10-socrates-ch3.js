@@ -585,6 +585,112 @@
         stage([0], 1, "Factor both cubics", "இரு மூன்றாம் படிக் கோவைகளையும் காரணிப்படுத்துக"),
         stage([1], 1, "Read all denominator roots", "பகுதியின் அனைத்து மூலங்களையும் காண்க")
       ]
+    },
+    "c10-3-ex3-5-q1-i": {
+      understand: bilingual("Multiply two monomial fractions. The original denominators require y and z to be nonzero.", "இரு ஓருறுப்பு பின்னங்களைப் பெருக்குக. அசல் பகுதிகளில் y, z பூச்சியமாகக் கூடாது."),
+      plan: bilingual("Combine the numerical coefficients and add exponents of each repeated variable. Reduce 24/40 and cancel the common powers of y and z.", "எண் கெழுக்களைப் பெருக்கி ஒரே மாறியின் அடுக்குகளைக் கூட்டுக. 24/40 ஐச் சுருக்கி y, z இன் பொதுவான அடுக்குகளை நீக்குக."),
+      verify: bilingual("At x = 1, y = 2 and z = 3, both the original product and 3x³z/(5y³) equal 9/40. The remaining powers follow from 2 + 1 for x, 4 − 1 for y downstairs, and 3 − 2 for z upstairs.", "x = 1, y = 2, z = 3 இல் அசல் பெருக்கற்பலனும் 3x³z/(5y³) உம் 9/40 ஆகும். x இன் அடுக்கு 2 + 1, பகுதியின் y அடுக்கு 4 − 1, தொகுதியின் z அடுக்கு 3 − 2."),
+      historicalMarks: 2,
+      stages: [
+        stage([0], 1, "Combine the products and powers", "பெருக்கற்பலன்களையும் அடுக்குகளையும் தொகுக்க"),
+        stage([1], 1, "Reduce the coefficient ratio and cancel powers", "கெழுக்களின் விகிதத்தைச் சுருக்கி அடுக்குகளை நீக்குக")
+      ]
+    },
+    "c10-3-ex3-5-q1-ii": {
+      understand: bilingual("The denominators are p − 7 and (p − 3)². Check whether the two quadratic numerators provide those same factors.", "பகுதிகள் p − 7, (p − 3)². இரு இரண்டாம் படித் தொகுதிகளிலும் அதே காரணிகள் கிடைக்கின்றனவா எனக் காண்க."),
+      plan: bilingual("Factor each quadratic. Count two copies of p − 3 across the numerators and one copy of p − 7. The original product requires p ≠ 3, 7.", "இரு இரண்டாம் படிக் கோவைகளையும் காரணிப்படுத்துக. தொகுதிகளில் p − 3 இன் இரு அடுக்குகளும் p − 7 இன் ஓர் அடுக்கும் உள்ளன. அசல் பெருக்கலில் p ≠ 3, 7."),
+      verify: bilingual("At p = 0 the first factor is −3 and the second is −4/3, so the product is 4, the value of p + 4 there.", "p = 0 இல் முதல் பின்னம் −3, இரண்டாம் பின்னம் −4/3. அவற்றின் பெருக்கற்பலன் 4, அதாவது அங்குள்ள p + 4 இன் மதிப்பு."),
+      stages: [
+        stage([0], 1, "Factor both quadratic numerators", "இரு இரண்டாம் படித் தொகுதிகளையும் காரணிப்படுத்துக"),
+        stage([1], 1, "Cancel p − 7 and both p − 3 factors", "p − 7 ஐயும் p − 3 இன் இரு அடுக்குகளையும் நீக்குக")
+      ]
+    },
+    "c10-3-ex3-5-q1-iii": {
+      understand: bilingual("The expressions 4t − 8 and 6t − 12 are multiples of the same linear factor. The original product is defined for t ≠ 0, 2.", "4t − 8, 6t − 12 இரண்டும் ஒரே நேரியல் காரணியின் மடங்குகள். அசல் பெருக்கலில் t ≠ 0, 2."),
+      plan: bilingual("Take out 4 and 6 to expose t − 2. After cancelling, reduce the numerical ratio and retain the remaining t².", "t − 2 தெரியும்படி 4, 6 ஆகியவற்றை வெளியே எடுக்க. பொதுக்காரணிகளை நீக்கி எண் விகிதத்தைச் சுருக்கி எஞ்சிய t² ஐ வைத்துக்கொள்ளவும்."),
+      verify: bilingual("At t = 1 the two factors are −5/4 and −3/5. Their product is 3/4, as obtained from 3t²/4.", "t = 1 இல் இரு பின்னங்கள் −5/4, −3/5. அவற்றின் பெருக்கற்பலன் 3/4, அதாவது 3t²/4 இன் மதிப்பு."),
+      stages: [
+        stage([0], 1, "Expose the shared factor t − 2", "t − 2 என்ற பொதுக்காரணியைக் காண்க"),
+        stage([1], 1, "Cancel and simplify the ratio", "பொதுக்காரணிகளை நீக்கி விகிதத்தைச் சுருக்குக")
+      ]
+    },
+    "c10-3-ex3-5-q2-i": {
+      understand: bilingual("The denominator 3x + 4y can occur in the difference of squares. The other denominator is a quadratic in x.", "3x + 4y என்ற பகுதி வர்க்க வித்தியாசத்தில் ஒரு காரணியாக இருக்கலாம். மற்ற பகுதி x-இல் இரண்டாம் படிக் கோவை."),
+      plan: bilingual("Factor 9x² − 16y² and 2x² + 3x − 20. Look for 3x + 4y and x + 4 in both the combined numerator and denominator.", "9x² − 16y², 2x² + 3x − 20 ஆகியவற்றைக் காரணிப்படுத்துக. இணைந்த தொகுதி, பகுதி இரண்டிலும் 3x + 4y, x + 4 ஆகியவற்றைத் தேடுக."),
+      verify: bilingual("The cancelled factors remain nonzero in the original product, and x ≠ 5/2. At x = 1, y = 0 the original product simplifies to −1, matching (3x − 4y)/(2x − 5).", "நீக்கப்பட்ட காரணிகள் அசல் பெருக்கலில் பூச்சியமல்ல. மேலும் x ≠ 5/2. x = 1, y = 0 இல் அசல் பெருக்கற்பலன் −1 ஆகிறது. இதுவே (3x − 4y)/(2x − 5) இன் மதிப்பு."),
+      stages: [
+        stage([0], 1, "Factor the square difference and quadratic", "வர்க்க வித்தியாசத்தையும் இரண்டாம் படிக் கோவையையும் காரணிப்படுத்துக"),
+        stage([1], 1, "Cancel the two shared factors", "இரு பொதுக்காரணிகளையும் நீக்குக")
+      ]
+    },
+    "c10-3-ex3-5-q2-ii": {
+      understand: bilingual("The four polynomials feature cubes, a perfect square and a difference of squares. The original denominators exclude x = y, −y, −2y.", "நான்கு கோவைகளில் கன வித்தியாசம், முழு வர்க்கம், வர்க்க வித்தியாசம் ஆகியவை உள்ளன. அசல் பகுதிகள் x = y, −y, −2y ஆகியவற்றை விலக்குகின்றன."),
+      plan: bilingual("Factor each polynomial. In the combined fraction, look for one copy of x − y and two copies of x + y on both sides of the division bar.", "ஒவ்வொரு கோவையையும் காரணிப்படுத்துக. இணைந்த பின்னத்தின் தொகுதியிலும் பகுதியிலும் x − y இன் ஓர் அடுக்கையும் x + y இன் இரு அடுக்குகளையும் காண்க."),
+      verify: bilingual("At x = 2, y = 1, the factors are 7/36 and 3, so the product is 7/12. The proposed fraction gives the same value.", "x = 2, y = 1 இல் பின்னங்கள் 7/36, 3. அவற்றின் பெருக்கற்பலன் 7/12. எளிய வடிவத்திலும் அதே மதிப்பு கிடைக்கிறது."),
+      stages: [
+        stage([0], 1, "Apply the cube and square identities", "கன, வர்க்க முற்றொருமைகளைப் பயன்படுத்துக"),
+        stage([1], 1, "Cancel x − y and (x + y)²", "x − y, (x + y)² ஆகியவற்றை நீக்குக")
+      ]
+    },
+    "c10-3-ex3-5-q3-i": {
+      understand: bilingual("Divide by a rational expression whose value must exist and be nonzero. The reciprocal will place its numerical factor −5 in the numerator.", "வரையறுக்கப்பட்டு பூச்சியமல்லாத விகிதமுறு கோவையால் வகுக்க. அதனைத் தலைகீழாக்கும்போது −5 என்ற எண் காரணி தொகுதியில் வரும்."),
+      plan: bilingual("Factor all four quadratics and multiply by the reciprocal. Check a ≠ −5, −2, −3/2, −1 before cancelling.", "நான்கு இரண்டாம் படிக் கோவைகளையும் காரணிப்படுத்தித் தலைகீழியால் பெருக்குக. பொதுக்காரணிகளை நீக்கும்முன் a ≠ −5, −2, −3/2, −1 என்பதை உறுதிசெய்க."),
+      verify: bilingual("At a = 0 the dividend is 1/2 and the divisor is −1/10. Their quotient is −5, the constant remaining after all variable factors cancel.", "a = 0 இல் வகுபடும் பின்னம் 1/2, வகுக்கும் பின்னம் −1/10. அவற்றின் ஈவு −5. மாறிக் காரணிகள் அனைத்தையும் நீக்கியபின் இதே மாறிலியே எஞ்சுகிறது."),
+      stages: [
+        stage([0], 1, "Factor and use the reciprocal", "காரணிப்படுத்தித் தலைகீழியைப் பயன்படுத்துக"),
+        stage([1], 1, "Cancel the variable factors", "மாறிக் காரணிகளை நீக்குக")
+      ]
+    },
+    "c10-3-ex3-5-q3-ii": {
+      understand: bilingual("The divisor numerator is a difference of squares, and the dividend denominator is a perfect square. The original operation requires b ≠ −7, −2, 7.", "வகுக்கும் பின்னத்தின் தொகுதி வர்க்க வித்தியாசம். வகுபடும் பின்னத்தின் பகுதி முழு வர்க்கம். அசல் வகுத்தலில் b ≠ −7, −2, 7."),
+      plan: bilingual("Factor the quadratics and multiply by the reciprocal. Compare the powers of b + 2 with the single copies of b − 7 and b + 7.", "இரண்டாம் படிக் கோவைகளைக் காரணிப்படுத்தித் தலைகீழியால் பெருக்குக. b + 2 இன் அடுக்குகளையும் b − 7, b + 7 இன் ஓர் அடுக்கையும் ஒப்பிடுக."),
+      verify: bilingual("At b = 0 the original quotient is (−7)/(7/2) = −2. The proposed (b − 4)/(b + 2) also gives −2.", "b = 0 இல் அசல் ஈவு (−7)/(7/2) = −2. (b − 4)/(b + 2) என்ற எளிய வடிவமும் −2 தருகிறது."),
+      stages: [
+        stage([0], 1, "Factor and invert the divisor", "காரணிப்படுத்தி வகுக்கும் பின்னத்தைத் தலைகீழாக்குக"),
+        stage([1], 1, "Track the remaining b + 2", "எஞ்சிய b + 2 காரணியைக் காண்க")
+      ]
+    },
+    "c10-3-ex3-5-q3-iii": {
+      understand: bilingual("The divisor must be defined and nonzero. The denominator 12y² requires y ≠ 0, and the divisor’s numerator requires x ≠ −2, 3.", "வகுக்கும் பின்னம் வரையறுக்கப்பட்டு பூச்சியமல்லாமல் இருக்க வேண்டும். அதன் பகுதி 12y² என்பதால் y ≠ 0. அதன் தொகுதியால் x ≠ −2, 3."),
+      plan: bilingual("Factor x² − x − 6 and move it to the denominator by taking the reciprocal. Cancel x + 2 and reduce 12y²/(4y).", "x² − x − 6 ஐக் காரணிப்படுத்தித் தலைகீழியை எடுக்கும்போது அதைப் பகுதிக்குக் கொண்டு வருக. x + 2 ஐ நீக்கி 12y²/(4y) ஐச் சுருக்குக."),
+      verify: bilingual("At x = 0, y = 1 the dividend is 1/2 and the divisor is −1/2, so the quotient is −1. The fraction 3y/(x − 3) gives that same value.", "x = 0, y = 1 இல் வகுபடும் பின்னம் 1/2, வகுக்கும் பின்னம் −1/2. ஈவு −1. 3y/(x − 3) என்ற எளிய வடிவமும் அதே மதிப்பைத் தருகிறது."),
+      historicalMarks: 2,
+      stages: [
+        stage([0], 1, "Factor the divisor numerator and invert", "வகுக்கும் பின்னத்தின் தொகுதியைக் காரணிப்படுத்தித் தலைகீழாக்குக"),
+        stage([1], 1, "Cancel x + 2 and simplify the powers of y", "x + 2 ஐ நீக்கி y இன் அடுக்குகளைச் சுருக்குக")
+      ]
+    },
+    "c10-3-ex3-5-q3-iv": {
+      understand: bilingual("After reciprocating the second fraction, the three factorizable expressions can be compared. Keep t ≠ 0, −2, 4/3.", "இரண்டாவது பின்னத்தைத் தலைகீழாக்கியபின் காரணிப்படுத்தக்கூடிய மூன்று கோவைகளை ஒப்பிடலாம். t ≠ 0, −2, 4/3 என்ற கட்டுப்பாடுகளைப் பேணுக."),
+      plan: bilingual("Factor the first numerator and both components of the divisor. Multiply by the reciprocal and cancel t, t + 2 and 3t − 4.", "முதல் தொகுதியையும் வகுக்கும் பின்னத்தின் தொகுதி, பகுதி இரண்டையும் காரணிப்படுத்துக. தலைகீழியால் பெருக்கி t, t + 2, 3t − 4 ஆகியவற்றை நீக்குக."),
+      verify: bilingual("At t = 1 the dividend is −2/3 and the divisor is −1/2. The quotient 4/3 is also the value of 4(2t − 1)/3.", "t = 1 இல் வகுபடும் பின்னம் −2/3, வகுக்கும் பின்னம் −1/2. ஈவு 4/3. 4(2t − 1)/3 இன் மதிப்பும் இதுவே."),
+      stages: [
+        stage([0], 1, "Factor and multiply by the reciprocal", "காரணிப்படுத்தித் தலைகீழியால் பெருக்குக"),
+        stage([1], 1, "Cancel the three common factors", "மூன்று பொதுக்காரணிகளையும் நீக்குக")
+      ]
+    },
+    "c10-3-ex3-5-q4": {
+      understand: bilingual("The negative power makes x²y⁻² the square of x/y. Both fractions must be defined and y must be nonzero.", "எதிர் அடுக்கின்படி x²y⁻² என்பது x/y இன் வர்க்கம். இரு பின்னங்களும் வரையறுக்கப்பட்டு y பூச்சியமல்லாமல் இருக்க வேண்டும்."),
+      plan: bilingual("Reduce x and y separately, then divide and square. The original expressions require a ≠ −4, −1, 1, 2.", "x, y இரண்டையும் தனித்தனியாகச் சுருக்குக. பின்னர் வகுத்து வர்க்கப்படுத்துக. அசல் கோவைகளில் a ≠ −4, −1, 1, 2."),
+      verify: bilingual("At a = 0, x = 4/3 and y = 2. Their quotient is 2/3 and its square is 4/9.", "a = 0 இல் x = 4/3, y = 2. அவற்றின் ஈவு 2/3. அதன் வர்க்கம் 4/9."),
+      stages: [
+        stage([0], 1, "Simplify the two input fractions", "கொடுக்கப்பட்ட இரு பின்னங்களையும் சுருக்குக"),
+        stage([1], 1, "Find x divided by y", "x ஐ y ஆல் வகுக்க"),
+        stage([2], 1, "Square the ratio", "விகிதத்தை வர்க்கப்படுத்துக")
+      ]
+    },
+    "c10-3-ex3-5-q5": {
+      understand: bilingual("The given quotient is a rational expression, and the missing object q(x) is a polynomial. Recover it from the relation between dividend, divisor and quotient.", "கொடுக்கப்பட்ட ஈவு விகிதமுறு கோவை. விடுபட்ட q(x) ஒரு பல்லுறுப்புக் கோவை. வகுபடும் கோவை, வகுக்கும் கோவை, ஈவு ஆகியவற்றின் தொடர்பைப் பயன்படுத்துக."),
+      plan: bilingual("Factor p(x) and cross-multiply the quotient identity. Cancel x − 7 as a common polynomial factor, then expand the result.", "p(x)-ஐக் காரணிப்படுத்தி ஈவு முற்றொருமையைக் குறுக்குப் பெருக்குக. பல்லுறுப்புப் பொதுக்காரணி x − 7 ஐ நீக்கி, கிடைப்பதை விரித்தெழுதுக."),
+      verify: bilingual("Dividing (x − 7)(x + 2) by (x + 2)² gives the prescribed quotient whenever x ≠ −2. At x = 7 that quotient is defined and equals zero.", "(x − 7)(x + 2) ஐ (x + 2)² ஆல் வகுத்தால் x ≠ −2 எனும்போது கொடுக்கப்பட்ட ஈவு கிடைக்கும். x = 7 இல் அந்த ஈவு வரையறுக்கப்பட்டு பூச்சியமாகும்."),
+      working: {
+        1: {en: "Cross-multiply the identity. Both sides contain x − 7 as a polynomial factor, so cancel it as a factor of the identity.", ta: "முற்றொருமையைக் குறுக்குப் பெருக்குக. இரு பக்கங்களிலும் x − 7 பொதுப் பல்லுறுப்புக் காரணியாக இருப்பதால் அதை நீக்குக.", math: display("\\begin{aligned}(x-7)q(x)&=(x-7)(x+2)^2\\\\q(x)&=(x+2)^2\\end{aligned}", "(x − 7)q(x) = (x − 7)(x + 2)². Therefore q(x) = (x + 2)²."), mathTa: display("\\begin{aligned}(x-7)q(x)&=(x-7)(x+2)^2\\\\q(x)&=(x+2)^2\\end{aligned}", "(x − 7)q(x) = (x − 7)(x + 2)². எனவே q(x) = (x + 2)².")}
+      },
+      stages: [
+        stage([0], 1, "Factor the dividend", "வகுபடும் கோவையைக் காரணிப்படுத்துக"),
+        stage([1], 1, "Cross-multiply and cancel the polynomial factor", "குறுக்குப் பெருக்கிப் பொதுக்காரணியை நீக்குக"),
+        stage([2], 1, "Expand the recovered polynomial", "கிடைத்த பல்லுறுப்புக் கோவையை விரிக்க")
+      ]
     }
   };
 })();

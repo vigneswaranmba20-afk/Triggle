@@ -1,5 +1,188 @@
 /* Grade 10 SOCRATES X — Trigonometry. Source and checks in ch6-review.md. */
 window.TriggleG10SocratesChapter6 = {
+  'c10-6-example-6-3': {
+    understand: {
+      en: "The left side contains cotangent squared and a denominator of one plus cosecant. Both cosecant and that denominator must be defined and the denominator must be nonzero.",
+      ta: "இடப்பக்கத்தில் கொடேஞ்சன்டின் வர்க்கமும், ஒன்றுடன் கோசெகண்டைக் கூட்டிய பகுதியும் உள்ளன. கோசெகண்ட் வரையறுக்கப்பட வேண்டும். பகுதி பூச்சியமல்ல."
+    },
+    plan: {
+      en: "Replace cotangent squared by cosecant squared minus one. Its factored form contains exactly the denominator as a factor, so it cancels on the common domain.",
+      ta: "கொடேஞ்சன்டின் வர்க்கத்திற்குப் பதிலாகக் கோசெகண்டின் வர்க்கத்திலிருந்து 1-ஐக் கழித்த மதிப்பை இடுக. காரணிப்படுத்தும்போது பகுதியே ஒரு காரணியாகக் கிடைக்கிறது. பொது வரையறைப் பகுதியில் அதை நீக்கலாம்."
+    },
+    verify: {
+      en: "Starting with the claimed result minus 1, multiply by the original denominator. The product is cosecant squared minus 1, the original cotangent-squared numerator.",
+      ta: "கூறப்பட்ட விடையிலிருந்து 1-ஐக் கழித்து மூலப் பகுதியால் பெருக்குக. கோசெகண்டின் வர்க்கத்திலிருந்து 1-ஐக் கழித்த மதிப்பு கிடைக்கும். அது மூலத் தொகுதியான கொடேஞ்சன்டின் வர்க்கம்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Factor the difference of squares", ta: "வர்க்கங்களின் வேறுபாட்டைக் காரணிப்படுத்துதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-4': {
+    understand: {
+      en: "Secant is the reciprocal of cosine. The identity is defined only when cosine is nonzero.",
+      ta: "செகண்ட் என்பது கொசைனின் தலைகீழி. கொசைன் பூச்சியமல்லாதபோது மட்டுமே முற்றொருமை வரையறுக்கப்படுகிறது."
+    },
+    plan: {
+      en: "Write both left-side terms over cosine. One minus cosine squared is sine squared, which can be written as sine times tangent after dividing by cosine.",
+      ta: "இடப்பக்கத்தின் இரு உறுப்புகளுக்கும் கொசைனைப் பொதுப் பகுதியாக எழுதுக. ஒன்றிலிருந்து கொசைனின் வர்க்கத்தைக் கழித்தால் சைனின் வர்க்கம். அதைக் கொசைனால் வகுக்கும்போது சைன், டேஞ்சன்ட் பெருக்கல் கிடைக்கும்."
+    },
+    verify: {
+      en: "Multiplying the original left side by cosine yields one minus cosine squared. Multiplying the right side by cosine yields sine squared. They agree by the Pythagorean identity.",
+      ta: "மூல இடப்பக்கத்தைக் கொசைனால் பெருக்கினால் ஒன்றிலிருந்து கொசைனின் வர்க்கத்தைக் கழித்த மதிப்பு. வலப்பக்கத்தைக் கொசைனால் பெருக்கினால் சைனின் வர்க்கம். பித்தாகரஸ் முற்றொருமையால் அவை சமம்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Write the left side over one denominator", ta: "இடப்பக்கத்தை ஒரே பகுதியுடன் எழுதுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-5': {
+    understand: {
+      en: "The square root is nonnegative. When extracting the square root of sine squared, use the absolute value of sine.",
+      ta: "வர்க்கமூலத்தின் மதிப்பு குறையற்றது. சைனின் வர்க்கத்திலிருந்து வர்க்கமூலம் எடுக்கும்போது சைனின் தனிமதிப்பைப் பயன்படுத்த வேண்டும்."
+    },
+    plan: {
+      en: "Multiply inside the root by the conjugate over itself. The denominator becomes sine squared. For the lesson's acute angle, sine is positive, so its absolute value equals sine.",
+      ta: "வர்க்கமூலத்திற்குள் இணைக் காரணியைத் தொகுதியிலும் பகுதியிலும் பெருக்குக. பகுதி சைனின் வர்க்கமாக மாறும். இப்பாடத்தின் குறுங்கோணத்தில் சைன் மிகை. எனவே அதன் தனிமதிப்பு சைனுக்குச் சமம்."
+    },
+    verify: {
+      en: "Recombining cosecant and cotangent gives one plus cosine over sine. Squaring it recovers the radicand, and its positive sign on the acute-angle domain selects the principal root. A negative sine would require the absolute value on the right.",
+      ta: "கோசெகண்ட், கொடேஞ்சன்ட் ஆகியவற்றை ஒரே பின்னமாக எழுதினால் தொகுதி ஒன்றுடன் கொசைனைக் கூட்டிய மதிப்பு, பகுதி சைன். அதன் வர்க்கம் மூலத்தினுள் உள்ள கோவை. குறுங்கோணத்தில் மிகைக் குறி இருப்பதால் இது முதன்மை வர்க்கமூலம். சைன் குறை எனில் வலப்பக்கத்தில் தனிமதிப்பு தேவை."
+    },
+    historicalMarks: 2,
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Rationalize inside the square root", ta: "வர்க்கமூலத்திற்குள் பகுதியின் வடிவை மாற்றுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-6': {
+    understand: {
+      en: "The first term is secant divided by sine. Sine and cosine must both be nonzero.",
+      ta: "முதல் உறுப்பு செகண்டைச் சைனால் வகுத்த மதிப்பு. சைனும் கொசைனும் பூச்சியமல்ல."
+    },
+    plan: {
+      en: "Replace secant by its reciprocal form and use the product of sine and cosine as common denominator. The numerator simplifies by the Pythagorean identity.",
+      ta: "செகண்டிற்குப் பதிலாக அதன் தலைகீழி வடிவைப் பயன்படுத்துக. சைன், கொசைன் பெருக்கலைப் பொதுப் பகுதியாக எழுதுக. தொகுதியைப் பித்தாகரஸ் முற்றொருமையால் சுருக்குக."
+    },
+    verify: {
+      en: "Multiplying both sides by the common denominator gives one minus sine squared on the left and cosine squared on the right. These are equal.",
+      ta: "இரு பக்கங்களையும் பொதுப் பகுதியால் பெருக்குக. இடப்பக்கம் ஒன்றிலிருந்து சைனின் வர்க்கத்தைக் கழித்த மதிப்பு, வலப்பக்கம் கொசைனின் வர்க்கம். இரண்டும் சமம்."
+    },
+    historicalMarks: 2,
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Rewrite using sine and cosine", ta: "சைன், கொசைன் மூலம் மீண்டும் எழுதுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-7': {
+    understand: {
+      en: "Each term contains one factor from angle A and one from angle B. All four choices of a sine-square or cosine-square factor occur.",
+      ta: "ஒவ்வொரு உறுப்பிலும் A கோணத்திலிருந்து ஒரு காரணியும் B கோணத்திலிருந்து ஒரு காரணியும் உள்ளது. சைன் வர்க்கம் அல்லது கொசைன் வர்க்கம் எடுக்கும் நான்கு சேர்க்கைகளும் உள்ளன."
+    },
+    plan: {
+      en: "Group the two terms with sine squared of A, then the two with cosine squared of A. In each bracket the remaining factors add to one.",
+      ta: "A-இன் சைன் வர்க்கம் உள்ள இரு உறுப்புகளையும், கொசைன் வர்க்கம் உள்ள இரு உறுப்புகளையும் தனித்தனியாகத் தொகுக்கவும். ஒவ்வோர் அடைப்புக்குறியிலும் எஞ்சிய காரணிகளின் கூட்டுத்தொகை ஒன்று."
+    },
+    verify: {
+      en: "Multiply the sum of the two squared ratios for A by the corresponding sum for B. Expanding produces all four original terms, and each sum equals one.",
+      ta: "A-க்கான இரு விகித வர்க்கங்களின் கூட்டுத்தொகையை B-க்கான அதே கூட்டுத்தொகையால் பெருக்குக. விரிக்கும்போது மூல நான்கு உறுப்புகளும் கிடைக்கும். ஒவ்வொரு கூட்டுத்தொகையும் ஒன்று."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Group the sine and cosine squares", ta: "சைன், கொசைன் வர்க்க உறுப்புகளைத் தொகுத்தல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-8': {
+    understand: {
+      en: "The given equation relates the sine and cosine of one angle. Cosine cannot be zero here, since the equation would then force sine to be zero as well.",
+      ta: "தரப்பட்ட சமன்பாடு ஒரே கோணத்தின் சைன், கொசைனைத் தொடர்புபடுத்துகிறது. கொசைன் பூச்சியம் எனில் சமன்பாடு சைனையும் பூச்சியமாக்கும். இரண்டும் ஒரே நேரத்தில் பூச்சியமாக முடியாது."
+    },
+    plan: {
+      en: "Square the given equality to obtain a difference of squares. Factor it and use the original equality for the sum factor before dividing.",
+      ta: "தரப்பட்ட சமன்பாட்டை வர்க்கமாக்கி வர்க்கங்களின் வேறுபாட்டைப் பெறுக. காரணிப்படுத்தி, வகுக்குமுன் கூட்டுத் தொகைக் காரணிக்கு மூலச் சமன்பாட்டைப் பயன்படுத்துக."
+    },
+    verify: {
+      en: "The given relation also writes sine as cosine times the square root of two minus one. Subtracting that factor of cosine from one leaves two minus the square root of two, equal to the square root of two times the original factor.",
+      ta: "தரப்பட்ட தொடர்பிலிருந்து சைன் என்பது கொசைனை, 2-இன் வர்க்கமூலத்திலிருந்து 1-ஐக் கழித்த காரணியால் பெருக்கிய மதிப்பு. அக்காரணியை 1-இலிருந்து கழிக்கும்போது 2-இலிருந்து 2-இன் வர்க்கமூலத்தைக் கழித்த மதிப்பு கிடைக்கிறது. இது மூலக் காரணியை 2-இன் வர்க்கமூலத்தால் பெருக்கிய மதிப்புக்குச் சமம்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Square the given equation and factor", ta: "தரப்பட்ட சமன்பாட்டை வர்க்கமாக்கிக் காரணிப்படுத்துதல்" } },
+      { indexes: [2, 3], marks: 2 }
+    ]
+  },
+  'c10-6-example-6-9': {
+    understand: {
+      en: "The product contains three factors with reciprocal ratios. Work on the domain where sine and cosine are both nonzero.",
+      ta: "பெருக்கலில் தலைகீழி விகிதங்கள் கொண்ட மூன்று காரணிகள் உள்ளன. சைனும் கொசைனும் பூச்சியமல்லாத வரையறைப் பகுதியில் கணக்கிடுக."
+    },
+    plan: {
+      en: "Give each factor a single denominator. Replace one minus sine squared and one minus cosine squared using the Pythagorean identity, then cancel.",
+      ta: "ஒவ்வொரு காரணிக்கும் ஒரு பகுதியை அமைக்கவும். ஒன்றிலிருந்து சைன் அல்லது கொசைன் வர்க்கத்தைக் கழித்த வடிவங்களைப் பித்தாகரஸ் முற்றொருமையால் மாற்றி பொதுக்காரணிகளை நீக்குக."
+    },
+    verify: {
+      en: "The first two factors multiply to the product of sine and cosine. The third is the reciprocal of that same product, giving one.",
+      ta: "முதல் இரு காரணிகளைப் பெருக்கினால் சைன், கொசைன் பெருக்கல் கிடைக்கும். மூன்றாவது அதன் தலைகீழி. மொத்தப் பெருக்கற்பலன் ஒன்று."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Convert all three factors into sine and cosine", ta: "மூன்று காரணிகளையும் சைன், கொசைன் வடிவிற்கு மாற்றுதல்" } },
+      { indexes: [2, 3], marks: 2 }
+    ]
+  },
+  'c10-6-example-6-10': {
+    understand: {
+      en: "Both numerators are sine. The denominators are one plus cosine and one minus cosine.",
+      ta: "இரு தொகுதிகளும் சைன். பகுதிகள் ஒன்றுடன் கொசைனைக் கூட்டியதும் ஒன்றிலிருந்து கொசைனைக் கழித்ததுமாகும்."
+    },
+    plan: {
+      en: "Combine the fractions. The conjugate denominator becomes sine squared and the opposite cross terms cancel in the numerator.",
+      ta: "பின்னங்களை இணைக்கவும். இணைக் காரணிகள் உள்ள பகுதி சைனின் வர்க்கமாக மாறுகிறது. தொகுதியில் எதிர்க்குறியுள்ள குறுக்கு உறுப்புகள் நீங்குகின்றன."
+    },
+    verify: {
+      en: "Multiplying both sides by sine squared on the common domain gives twice sine. The original denominators exclude zero sine, so the cancellation is legal.",
+      ta: "பொது வரையறைப் பகுதியில் இரு பக்கங்களையும் சைனின் வர்க்கத்தால் பெருக்கினால் சைனின் இருமடங்கு கிடைக்கும். மூலப் பகுதிகளில் சைன் பூச்சியமாகும் கோணங்கள் விலக்கப்படுவதால் காரணியை நீக்கலாம்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Put the two fractions over a common denominator", ta: "இரு பின்னங்களையும் ஒரே பகுதியுடன் எழுதுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-11': {
+    understand: {
+      en: "P is the sum of cosecant and cotangent. Their difference multiplied by their sum equals one, so P is nonzero wherever the ratios are defined.",
+      ta: "P என்பது கோசெகண்ட், கொடேஞ்சன்ட் ஆகியவற்றின் கூட்டுத்தொகை. அவற்றின் வேறுபாட்டையும் கூட்டுத்தொகையையும் பெருக்கினால் ஒன்று. எனவே விகிதங்கள் வரையறுக்கப்படும் இடத்தில் P பூச்சியமல்ல."
+    },
+    plan: {
+      en: "Use the product of sum and difference to write the difference as the reciprocal of P. Add and subtract those two equations to isolate the two ratios, then divide cotangent by cosecant.",
+      ta: "கூட்டுத்தொகை, வேறுபாடு ஆகியவற்றின் பெருக்கலைக் கொண்டு வேறுபாட்டை P-இன் தலைகீழியாக எழுதுக. இரு சமன்பாடுகளைக் கூட்டியும் கழித்தும் விகிதங்களைத் தனியாக்குக. பிறகு கொடேஞ்சன்டைக் கோசெகண்டால் வகுக்கவும்."
+    },
+    verify: {
+      en: "The resulting ratio is cosine because the sine in the two reciprocal definitions cancels. The final denominator is one plus a real square, which is positive.",
+      ta: "இரு வரையறைகளிலும் உள்ள சைன் காரணி நீங்குவதால் கிடைக்கும் விகிதம் கொசைன். இறுதிப் பகுதியில் ஒரு மெய்யெண்ணின் வர்க்கத்துடன் ஒன்று சேர்வதால் அது மிகை."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Find the reciprocal relation for the difference", ta: "வேறுபாட்டிற்கான தலைகீழித் தொடர்பைக் காணுதல்" } },
+      { indexes: [1, 2], marks: 2 },
+      { indexes: [3, 4], marks: 2 }
+    ]
+  },
+  'c10-6-example-6-12': {
+    understand: {
+      en: "The two tangent terms use different angles. The expression requires nonzero cosine for each angle.",
+      ta: "இரு டேஞ்சன்ட் உறுப்புகளும் வெவ்வேறு கோணங்களைப் பயன்படுத்துகின்றன. இரு கோணங்களுக்கும் கொசைன் பூச்சியமல்ல."
+    },
+    plan: {
+      en: "Write both terms as sine squared divided by cosine squared. Form their common denominator and replace the cosine squares in the numerator.",
+      ta: "இரு உறுப்புகளையும் சைன் வர்க்கத்தைக் கொசைன் வர்க்கத்தால் வகுத்த வடிவில் எழுதுக. பொதுப் பகுதியை அமைத்துத் தொகுதியிலுள்ள கொசைன் வர்க்கங்களை மாற்றுக."
+    },
+    verify: {
+      en: "Swapping the angles reverses the sign on both sides and leaves the denominator unchanged. With B zero, both sides reduce to tangent squared of A.",
+      ta: "கோணங்களை இடம் மாற்றினால் இரு பக்கங்களின் குறிகளும் மாறும். பகுதி மாறாது. B பூச்சியம் எனில் இரு பக்கங்களும் A-இன் டேஞ்சன்ட் வர்க்கமாகச் சுருங்குகின்றன."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Rewrite tangent squares with a common denominator", ta: "டேஞ்சன்ட் வர்க்கங்களை ஒரே பகுதியுடன் எழுதுதல்" } },
+      { indexes: [2, 3], marks: 2 }
+    ]
+  },
   'c10-6-example-6-1': {
     understand: {
       en: 'Both sides must have the same value for every angle for which tangent is defined. The superscript 2 squares the value of the ratio.',

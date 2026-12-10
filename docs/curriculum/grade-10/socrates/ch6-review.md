@@ -1,6 +1,6 @@
 # Chapter 6 · Trigonometry
 
-Twenty-seven routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
+Seventy-nine routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
 
 Both revised 2025 books were inspected as page images. Their Drive IDs and hashes are in the [chapter source manifest](../../../../site/data/textbook-fidelity/g10-ch6-ex6-1.json).
 
@@ -49,3 +49,16 @@ The independent checks used reverse tangent ratios, separate unit conversions, h
 ## Unit Exercise 6
 
 The 13 routes from nine numbered questions were checked in English printed p. 267 (PDF p. 273) and Tamil printed p. 275 (PDF p. 281). The older Tamil TRACE locators are after the exercise. The algebraic checks covered conjugate expansion, ratio cancellation on the common domain, and addition of two squares. Q3 proves the identity on the nonzero sine/cosine domain and preserves the canonical counterexample outside it. Q5 and Q6 explicitly state the straight-line sight-plane setup used in the textbook calculation. In Q7 the first printed course says only “an angle of 35°”. The north and west prompts and supplied 55° values support the northwest interpretation used by the existing diagram. The second bearing is measured clockwise from north. All current diagrams are retained.
+
+## Worked Examples 6.3–6.12
+
+All ten examples were checked on the 2025 English and Tamil page images. Example 6.5 retains both exact two-mark tags (March 2026 Q25, March 2024 Q23), and Example 6.6 retains March 2023 Q23 for two marks. Other allocations are suggested.
+
+| Examples | English printed / PDF | Tamil printed / PDF | Independent check |
+| --- | --- | --- | --- |
+| 6.3–6.4 | 244–245 / 250–251 | 252–253 / 258–259 | Factor the difference of squares in 6.3 and cancel only on its common domain. Clearing the nonzero cosine denominator in 6.4 leaves the Pythagorean identity. |
+| 6.5–6.7 | 245 / 251 | 253 / 259 | In 6.5 the principal square root requires the absolute value of sine before restricting to acute angles as in the lesson. Squaring the recombined right side verifies the magnitude, and checking its sign verifies the actual square root. Clearing the denominators in 6.6 gives the identity; factoring the four-product sum in 6.7 gives two unit factors. |
+| 6.8–6.11 | 245–247 / 251–253 | 254–255 / 260–261 | The given equality in 6.8 forces nonzero cosine and yields the claimed relation directly without squaring. Rewrite the three factors in 6.9 and cancel on the nonzero sine/cosine domain. In 6.10 multiplication by the conjugate-product denominator leaves twice sine. In 6.11 the product of the sum and difference is 1, supporting division by nonzero P. |
+| 6.12 | 247 / 253 | 255 / 261 | A common denominator gives a numerator whose sine-square cross terms cancel exactly. Both cosines must be nonzero. |
+
+Symbolic trig identities were checked locally on the recorded domains. No figures are required for these examples.
