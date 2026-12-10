@@ -691,6 +691,141 @@
         stage([1], 1, "Cross-multiply and cancel the polynomial factor", "குறுக்குப் பெருக்கிப் பொதுக்காரணியை நீக்குக"),
         stage([2], 1, "Expand the recovered polynomial", "கிடைத்த பல்லுறுப்புக் கோவையை விரிக்க")
       ]
+    },
+    "c10-3-ex3-6-q1-i": {
+      understand: bilingual("Both summands have denominator x − 2, so the original sum is defined for x ≠ 2.", "இரு பின்னங்களுக்கும் x − 2 என்ற ஒரே பகுதி உள்ளது. அசல் கூட்டல் x ≠ 2 எனும்போது வரையறுக்கப்படுகிறது."),
+      plan: bilingual("Add the numerators above the unchanged denominator. Expanding reveals one positive and one negative x² term.", "பகுதியை மாற்றாமல் தொகுதிகளைக் கூட்டுக. விரித்தால் x², −x² ஆகிய உறுப்புகள் வெளிப்படும்."),
+      verify: bilingual("Factoring x out of the combined numerator gives x[(x + 1) + (1 − x)] = 2x. At x = 1 both methods give −2.", "இணைந்த தொகுதியிலிருந்து x-ஐ வெளியே எடுத்தால் x[(x + 1) + (1 − x)] = 2x. x = 1 இல் இரு முறைகளும் −2 தருகின்றன."),
+      stages: [
+        stage([0], 1, "Combine over the common denominator", "பொதுப் பகுதிக்கு மேல் தொகுதிகளை இணைக்க"),
+        stage([1], 1, "Collect the numerator terms", "தொகுதியின் ஒத்த உறுப்புகளைத் தொகுக்க")
+      ]
+    },
+    "c10-3-ex3-6-q1-ii": {
+      understand: bilingual("The denominators are x + 3 and x − 2. They are distinct linear factors, so use their product for the common denominator.", "பகுதிகள் x + 3, x − 2 என்ற வெவ்வேறு நேரியல் காரணிகள். எனவே அவற்றின் பெருக்கற்பலனைப் பொதுப் பகுதியாக எடுக்க."),
+      plan: bilingual("Multiply the first numerator by x − 2 and the second by x + 3. Expand and collect above the common denominator, with x ≠ −3, 2.", "முதல் தொகுதியை x − 2 ஆலும் இரண்டாவதை x + 3 ஆலும் பெருக்குக. x ≠ −3, 2 எனும்போது பொதுப் பகுதிக்கு மேலே விரித்துத் தொகுக்க."),
+      verify: bilingual("The numerator has value 5 at x = −3 and at x = 2, so neither denominator factor cancels. At x = 0 the two original fractions add to 2/3 + 1/2 = 7/6.", "x = −3, x = 2 ஆகிய இரண்டிலும் தொகுதியின் மதிப்பு 5. எனவே பகுதிக் காரணிகள் நீங்குவதில்லை. x = 0 இல் அசல் பின்னங்களின் கூடுதல் 2/3 + 1/2 = 7/6."),
+      stages: [
+        stage([0], 1, "Construct the common denominator", "பொதுப் பகுதியை அமைக்க"),
+        stage([1], 1, "Expand and combine the two numerators", "இரு தொகுதிகளையும் விரித்துக் கூட்டுக")
+      ]
+    },
+    "c10-3-ex3-6-q1-iii": {
+      understand: bilingual("The denominators x − y and y − x are opposites. The original sum requires x ≠ y.", "x − y, y − x ஆகிய பகுதிகள் எதிர்க்குறி கொண்டவை. அசல் கூட்டலுக்கு x ≠ y."),
+      plan: bilingual("Rewrite the second fraction with denominator x − y, keeping its minus sign. Factor the resulting difference of cubes.", "இரண்டாம் பின்னத்தை எதிர்க்குறியுடன் x − y என்ற பகுதிக்கு மாற்றுக. கிடைக்கும் கன வித்தியாசத்தைக் காரணிப்படுத்துக."),
+      verify: bilingual("Multiplying x² + xy + y² by x − y gives x³ − y³. At x = 2, y = 1 the original sum is 8 − 1 = 7, which matches the simplified expression.", "x² + xy + y² ஐ x − y ஆல் பெருக்கினால் x³ − y³ கிடைக்கும். x = 2, y = 1 இல் அசல் கூட்டல் 8 − 1 = 7. எளிய வடிவமும் 7 தருகிறது."),
+      historicalMarks: 2,
+      stages: [
+        stage([0], 1, "Use opposite denominators to combine terms", "பகுதிகளின் எதிர்க்குறியைப் பயன்படுத்தி உறுப்புகளை இணைக்க"),
+        stage([1], 1, "Factor and cancel x − y", "காரணிப்படுத்தி x − y ஐ நீக்குக")
+      ]
+    },
+    "c10-3-ex3-6-q2-i": {
+      understand: bilingual("Both fractions have denominator x − 4. The subtraction applies to the whole second numerator.", "இரு பின்னங்களுக்கும் x − 4 என்ற ஒரே பகுதி உள்ளது. கழித்தல் இரண்டாவது தொகுதி முழுவதற்கும் பொருந்தும்."),
+      plan: bilingual("Expand (2x + 1)(x − 2), then subtract the bracket containing the entire quadratic. Keep x ≠ 4.", "(2x + 1)(x − 2) ஐ விரித்து, இரண்டாம் படிக் கோவை முழுவதையும் அடைப்புக்குறியுடன் கழிக்க. x ≠ 4 என்க."),
+      verify: bilingual("The x² terms cancel, the x terms give −3x + 5x = 2x, and the constants give −2 − 2 = −4. Substituting x = 0 into either form gives 1.", "x² உறுப்புகள் நீங்குகின்றன. x உறுப்புகள் −3x + 5x = 2x தருகின்றன. மாறிலிகள் −2 − 2 = −4 தருகின்றன. எந்த வடிவத்திலும் x = 0 ஐப் பிரதியிட்டால் 1 கிடைக்கும்."),
+      stages: [
+        stage([0], 1, "Expand and subtract the entire numerator", "விரித்து இரண்டாம் தொகுதி முழுவதையும் கழிக்க"),
+        stage([1], 1, "Factor 2 out of the result", "விடையிலிருந்து 2-ஐ வெளியே எடுக்க")
+      ]
+    },
+    "c10-3-ex3-6-q2-ii": {
+      understand: bilingual("The denominator x² − 1 already contains the other denominator x − 1. The original difference requires x ≠ −1, 1.", "x² − 1 என்ற பகுதியில் x − 1 ஏற்கெனவே ஒரு காரணி. அசல் கழித்தலுக்கு x ≠ −1, 1."),
+      plan: bilingual("Factor the common denominator and multiply the second numerator by x + 1. Expand the resulting square with the subtraction applied to every term.", "பொதுப் பகுதியைக் காரணிப்படுத்தி இரண்டாவது தொகுதியை x + 1 ஆல் பெருக்குக. கிடைக்கும் வர்க்கத்தை விரித்து ஒவ்வொரு உறுப்புக்கும் கழித்தலைப் பயன்படுத்துக."),
+      verify: bilingual("The numerator is −(x − 1)², leaving 1 − x after cancellation. At x = 0 the original difference and the reduced fraction both give 1.", "தொகுதி −(x − 1)². பொதுக்காரணியை நீக்கியபின் 1 − x எஞ்சுகிறது. x = 0 இல் அசல் கழித்தலும் எளிய பின்னமும் 1 தருகின்றன."),
+      stages: [
+        stage([0], 1, "Use the factorization of x² − 1", "x² − 1 இன் காரணிப்படுத்தலைப் பயன்படுத்துக"),
+        stage([1], 1, "Reduce the negative square", "எதிர்க்குறி கொண்ட வர்க்கத்தைச் சுருக்குக")
+      ]
+    },
+    "c10-3-ex3-6-q3": {
+      understand: bilingual("Subtract 1/(x² + 2) from the fraction with squared denominator. For real x, x² + 2 is always positive.", "வர்க்கப் பகுதி கொண்ட பின்னத்திலிருந்து 1/(x² + 2) ஐக் கழிக்க. மெய்யெண் x-க்கு x² + 2 எப்போதும் நேர்மம்."),
+      plan: bilingual("Multiply the second numerator and denominator by x² + 2 to make the denominators equal. Subtract x² + 2 from the first numerator.", "பகுதிகளைச் சமமாக்க இரண்டாம் பின்னத்தின் தொகுதியையும் பகுதியையும் x² + 2 ஆல் பெருக்குக. முதல் தொகுதியிலிருந்து x² + 2 ஐக் கழிக்க."),
+      verify: bilingual("Adding the subtracted fraction back gives numerator (2x³ + 1) + (x² + 2) = 2x³ + x² + 3 over the same squared denominator.", "கழித்த பின்னத்தைத் திரும்பக் கூட்டினால் அதே வர்க்கப் பகுதியின் மேல் (2x³ + 1) + (x² + 2) = 2x³ + x² + 3 என்ற தொகுதி கிடைக்கும்."),
+      working: {
+        0: {math: display("\\begin{aligned}&\\dfrac{2x^3+x^2+3}{(x^2+2)^2}-\\dfrac1{x^2+2}\\\\&=\\dfrac{(2x^3+x^2+3)-(x^2+2)}{(x^2+2)^2}\\end{aligned}", "(2x³ + x² + 3)/(x² + 2)² − 1/(x² + 2) = [(2x³ + x² + 3) − (x² + 2)]/(x² + 2)²"), mathTa: display("\\begin{aligned}&\\dfrac{2x^3+x^2+3}{(x^2+2)^2}-\\dfrac1{x^2+2}\\\\&=\\dfrac{(2x^3+x^2+3)-(x^2+2)}{(x^2+2)^2}\\end{aligned}", "(2x³ + x² + 3)/(x² + 2)² − 1/(x² + 2) = [(2x³ + x² + 3) − (x² + 2)]/(x² + 2)²")}
+      },
+      stages: [
+        stage([0], 1, "Match the squared denominator", "வர்க்கப் பகுதியைப் பொதுப் பகுதியாக்குக"),
+        stage([1], 1, "Subtract and collect the numerator", "தொகுதிகளைக் கழித்துத் தொகுக்க")
+      ]
+    },
+    "c10-3-ex3-6-q4": {
+      understand: bilingual("The first fraction minus the missing expression equals the target fraction. Find the missing expression by subtracting the target from the first fraction.", "முதல் பின்னத்திலிருந்து விடுபட்ட கோவையைக் கழித்தால் கொடுக்கப்பட்ட பின்னம் கிடைக்கிறது. முதல் பின்னத்திலிருந்து கொடுக்கப்பட்ட பின்னத்தைக் கழித்து விடுபட்ட கோவையைப் பெறுக."),
+      plan: bilingual("Use the sum-of-cubes factorization of x³ + 8 and cancel x + 2 after factoring the numerator. Then both fractions have denominator x² − 2x + 4.", "x³ + 8 ஐக் கனக் கூடுதல் முற்றொருமையால் காரணிப்படுத்துக. தொகுதியையும் காரணிப்படுத்தி x + 2 ஐ நீக்குக. இரு பகுதிகளும் x² − 2x + 4 ஆகின்றன."),
+      verify: bilingual("Subtracting the answer leaves x + 4 − (x + 1) = 3 in the numerator, which is the target. The original first fraction requires x ≠ −2.", "விடையைக் கழித்தால் தொகுதியில் x + 4 − (x + 1) = 3 எஞ்சுகிறது. இதுவே கொடுக்கப்பட்ட பின்னத்தின் தொகுதி. அசல் முதல் பின்னத்தில் x ≠ −2."),
+      stages: [
+        stage([0], 1, "Factor and simplify the first fraction", "முதல் பின்னத்தைக் காரணிப்படுத்திச் சுருக்குக"),
+        stage([1], 1, "Subtract the target to recover the missing term", "கொடுக்கப்பட்ட பின்னத்தைக் கழித்து விடுபட்ட கோவையைப் பெறுக")
+      ]
+    },
+    "c10-3-ex3-6-q5": {
+      understand: bilingual("The input fractions A and B are reciprocals. Their difference also appears as a factor in A² − B².", "கொடுக்கப்பட்ட A, B பின்னங்கள் ஒன்றுக்கொன்று தலைகீழிகள். அவற்றின் வித்தியாசம் A² − B² இலும் ஒரு காரணி."),
+      plan: bilingual("Use the difference of squares to simplify in A and B before substituting x. This leaves the reciprocal of A + B, with x ≠ −1/2, 0, 1/2.", "x-ஐப் பிரதியிடும்முன் வர்க்க வித்தியாச முற்றொருமையால் A, B இல் சுருக்குக. A + B இன் தலைகீழி எஞ்சுகிறது. இங்கு x ≠ −1/2, 0, 1/2."),
+      verify: bilingual("At x = 1, A = 3 and B = 1/3. The original expression gives 3/8 − 3/40 = 3/10, and the simplified expression also gives 3/10.", "x = 1 இல் A = 3, B = 1/3. அசல் கோவை 3/8 − 3/40 = 3/10 தருகிறது. எளிய வடிவமும் 3/10 தருகிறது."),
+      working: {
+        0: {math: display("\\begin{aligned}&\\dfrac1{A-B}-\\dfrac{2B}{(A-B)(A+B)}\\\\&=\\dfrac{A+B-2B}{(A-B)(A+B)}\\\\&=\\dfrac{A-B}{(A-B)(A+B)}\\\\&=\\dfrac1{A+B}\\end{aligned}", "1/(A − B) − 2B/[(A − B)(A + B)] = (A + B − 2B)/[(A − B)(A + B)] = (A − B)/[(A − B)(A + B)] = 1/(A + B)"), mathTa: display("\\begin{aligned}&\\dfrac1{A-B}-\\dfrac{2B}{(A-B)(A+B)}\\\\&=\\dfrac{A+B-2B}{(A-B)(A+B)}\\\\&=\\dfrac{A-B}{(A-B)(A+B)}\\\\&=\\dfrac1{A+B}\\end{aligned}", "1/(A − B) − 2B/[(A − B)(A + B)] = (A + B − 2B)/[(A − B)(A + B)] = (A − B)/[(A − B)(A + B)] = 1/(A + B)")}
+      },
+      stages: [
+        stage([0], 1, "Simplify the difference using A and B", "A, B மூலம் வித்தியாசத்தைச் சுருக்குக"),
+        stage([1], 1, "Compute A + B", "A + B ஐக் காண்க"),
+        stage([2], 1, "Take the reciprocal", "தலைகீழியை எடுக்க")
+      ]
+    },
+    "c10-3-ex3-6-q6": {
+      understand: bilingual("Prove the stated identity on its original domain. A and B require x ≠ −1, and division by A ÷ B also requires x ≠ 0.", "கொடுக்கப்பட்ட முற்றொருமையை அதன் மூல வரையறைப் பகுதியில் நிரூபிக்க. A, B ஆகியவற்றுக்கு x ≠ −1. A ÷ B ஆல் வகுக்க x ≠ 0 தேவை."),
+      plan: bilingual("Compute A + B, A − B and A ÷ B. Combine the squared terms over (x + 1)² before dividing by x.", "A + B, A − B, A ÷ B ஆகியவற்றைக் காண்க. வர்க்க உறுப்புகளை (x + 1)² என்ற பொதுப் பகுதிக்கு மேல் கூட்டி x ஆல் வகுக்க."),
+      verify: bilingual("Independently expand the numerator as 2A² + 2B². Substituting the given values gives 2(x² + 1)/(x + 1)², and division by A ÷ B adds the factor x in the denominator.", "தொகுதியைத் தனியாக விரித்தால் 2A² + 2B² கிடைக்கும். கொடுத்த மதிப்புகளைப் பிரதியிட்டால் 2(x² + 1)/(x + 1)² கிடைக்கும். A ÷ B ஆல் வகுத்தால் பகுதியில் x என்ற காரணி சேர்கிறது."),
+      working: {
+        0: {math: display("\\begin{aligned}A+B&=\\dfrac{x+1}{x+1}=1\\\\A-B&=\\dfrac{x-1}{x+1}\\\\A\\div B&=\\dfrac{x}{x+1}\\times\\dfrac{x+1}{1}=x\\end{aligned}", "A + B = (x + 1)/(x + 1) = 1. A − B = (x − 1)/(x + 1). A ÷ B = [x/(x + 1)] × [(x + 1)/1] = x."), mathTa: display("\\begin{aligned}A+B&=\\dfrac{x+1}{x+1}=1\\\\A-B&=\\dfrac{x-1}{x+1}\\\\A\\div B&=\\dfrac{x}{x+1}\\times\\dfrac{x+1}{1}=x\\end{aligned}", "A + B = (x + 1)/(x + 1) = 1. A − B = (x − 1)/(x + 1). A ÷ B = [x/(x + 1)] × [(x + 1)/1] = x.")},
+        1: {math: display("\\begin{aligned}(A+B)^2+(A-B)^2&=1+\\dfrac{(x-1)^2}{(x+1)^2}\\\\&=\\dfrac{(x+1)^2+(x-1)^2}{(x+1)^2}\\\\&=\\dfrac{2(x^2+1)}{(x+1)^2}\\end{aligned}", "(A + B)² + (A − B)² = 1 + (x − 1)²/(x + 1)² = [(x + 1)² + (x − 1)²]/(x + 1)² = 2(x² + 1)/(x + 1)²."), mathTa: display("\\begin{aligned}(A+B)^2+(A-B)^2&=1+\\dfrac{(x-1)^2}{(x+1)^2}\\\\&=\\dfrac{(x+1)^2+(x-1)^2}{(x+1)^2}\\\\&=\\dfrac{2(x^2+1)}{(x+1)^2}\\end{aligned}", "(A + B)² + (A − B)² = 1 + (x − 1)²/(x + 1)² = [(x + 1)² + (x − 1)²]/(x + 1)² = 2(x² + 1)/(x + 1)².")}
+      },
+      answerMath: {
+        en: display("\\begin{aligned}\\dfrac{(A+B)^2+(A-B)^2}{A\\div B}\\\\=\\dfrac{2(x^2+1)}{x(x+1)^2}\\end{aligned}", "[(A + B)² + (A − B)²]/(A ÷ B) = 2(x² + 1)/[x(x + 1)²]. Hence proved."),
+        ta: display("\\begin{aligned}\\dfrac{(A+B)^2+(A-B)^2}{A\\div B}\\\\=\\dfrac{2(x^2+1)}{x(x+1)^2}\\end{aligned}", "[(A + B)² + (A − B)²]/(A ÷ B) = 2(x² + 1)/[x(x + 1)²]. நிரூபிக்கப்பட்டது.")
+      },
+      stages: [
+        stage([0], 1, "Find the sum, difference and ratio", "கூடுதல், வித்தியாசம், ஈவு ஆகியவற்றைக் காண்க"),
+        stage([1], 1, "Add the squares", "வர்க்கங்களைக் கூட்டுக"),
+        stage([2], 1, "Divide to obtain the right-hand side", "வகுத்து வலப்பக்கக் கோவையைப் பெறுக")
+      ]
+    },
+    "c10-3-ex3-6-q7": {
+      understand: bilingual("Each person completes the same full job in a different time. Express the work each person can do in one hour.", "இருவரும் தனித்தனியாக அதே முழு வேலையை வெவ்வேறு நேரங்களில் முடிக்கின்றனர். ஒருவர் ஒரு மணி நேரத்தில் செய்யும் வேலைப் பங்கை எழுதுக."),
+      plan: bilingual("Add the fractions of the job done each hour. Divide one full job by that combined rate and convert the fractional hour to minutes.", "ஒரு மணி நேரத்தில் இருவரும் செய்யும் வேலைப் பங்குகளைக் கூட்டுக. முழு வேலையை அந்தக் கூட்டு வீதத்தால் வகுத்து, மணியின் பின்னப் பகுதியை நிமிடங்களாக மாற்றுக."),
+      verify: bilingual("In 12/5 hours Pari completes 3/5 of the job and Yuvan completes 2/5. Together those fractions equal one full job.", "12/5 மணி நேரத்தில் பாரி வேலையில் 3/5 பங்கும் யுவன் 2/5 பங்கும் செய்கிறார்கள். இரு பங்குகளின் கூடுதல் ஒரு முழு வேலை."),
+      working: {
+        0: {math: display("\\begin{aligned}\\text{Pari's 1-hour work}&=\\dfrac14\\\\\\text{Yuvan's 1-hour work}&=\\dfrac16\\end{aligned}", "Pari’s 1-hour work = 1/4. Yuvan’s 1-hour work = 1/6."), mathTa: display("\\begin{aligned}\\text{பாரியின் ஒரு மணி நேர வேலை}&=\\dfrac14\\\\\\text{யுவனின் ஒரு மணி நேர வேலை}&=\\dfrac16\\end{aligned}", "பாரியின் ஒரு மணி நேர வேலை = 1/4. யுவனின் ஒரு மணி நேர வேலை = 1/6.")},
+        1: {math: display("\\dfrac14+\\dfrac16=\\dfrac{3+2}{12}=\\dfrac5{12}", "Combined 1-hour work = 1/4 + 1/6 = (3 + 2)/12 = 5/12."), mathTa: display("\\dfrac14+\\dfrac16=\\dfrac{3+2}{12}=\\dfrac5{12}", "சேர்ந்து ஒரு மணி நேர வேலை = 1/4 + 1/6 = (3 + 2)/12 = 5/12.")},
+        2: {math: display("\\begin{aligned}\\text{Time}&=\\dfrac{12}{5}\\text{ hours}=2\\dfrac25\\text{ hours}\\\\&=2\\text{ hours }24\\text{ minutes}\\end{aligned}", "Time = 12/5 hours = 2 and 2/5 hours = 2 hours 24 minutes."), mathTa: display("\\begin{aligned}\\text{நேரம்}&=\\dfrac{12}{5}\\text{ மணி}=2\\dfrac25\\text{ மணி}\\\\&=2\\text{ மணி }24\\text{ நிமிடங்கள்}\\end{aligned}", "நேரம் = 12/5 மணி = 2 முழு 2/5 மணி = 2 மணி 24 நிமிடங்கள்.")}
+      },
+      answerMath: {
+        en: display("2\\text{ hours }24\\text{ minutes}", "2 hours 24 minutes"),
+        ta: display("2\\text{ மணி }24\\text{ நிமிடங்கள்}", "2 மணி 24 நிமிடங்கள்")
+      },
+      stages: [
+        stage([0], 1, "Find both hourly work rates", "இருவரின் மணிநேர வேலை வீதங்களைக் காண்க"),
+        stage([1], 1, "Add the hourly work rates", "மணிநேர வேலை வீதங்களைக் கூட்டுக"),
+        stage([2], 1, "Find the time and convert to minutes", "நேரத்தைக் கண்டு நிமிடங்களாக மாற்றுக")
+      ]
+    },
+    "c10-3-ex3-6-q8": {
+      understand: bilingual("The total weight and separate spending totals are known. The apple price per kilogram is twice the banana price.", "மொத்த எடையும் இரு பழங்களுக்குச் செலவிட்ட தொகைகளும் கொடுக்கப்பட்டுள்ளன. ஒரு கிலோ ஆப்பிளின் விலை ஒரு கிலோ வாழைப்பழத்தின் விலையைவிட இருமடங்கு."),
+      plan: bilingual("Let x be the positive banana price per kilogram. Divide each spending amount by its price per kilogram, and set the sum of the weights equal to 50.", "ஒரு கிலோ வாழைப்பழத்தின் நேர்ம விலையை x என்க. செலவிட்ட தொகைகளை அந்தந்த ஒரு கிலோ விலையால் வகுத்து, எடைகளின் கூடுதலை 50 க்குச் சமப்படுத்துக."),
+      verify: bilingual("The weights 30 kg and 20 kg total 50 kg. At ₹60 and ₹30 per kilogram they cost ₹1800 and ₹600 respectively, and the apple price is twice the banana price.", "30 கிலோ, 20 கிலோ ஆகியவற்றின் மொத்தம் 50 கிலோ. கிலோ முறையே ₹60, ₹30 என்றால் செலவுகள் ₹1800, ₹600. ஆப்பிளின் கிலோ விலை வாழைப்பழத்தின் கிலோ விலையைப் போல இருமடங்கு."),
+      working: {
+        0: {math: display("\\begin{aligned}\\text{Apples}&=\\dfrac{1800}{2x}=\\dfrac{900}x\\text{ kg}\\\\\\text{Bananas}&=\\dfrac{600}x\\text{ kg}\\end{aligned}", "Apples = 1800/(2x) = 900/x kg. Bananas = 600/x kg."), mathTa: display("\\begin{aligned}\\text{ஆப்பிள்கள்}&=\\dfrac{1800}{2x}=\\dfrac{900}x\\text{ கிலோ}\\\\\\text{வாழைப்பழங்கள்}&=\\dfrac{600}x\\text{ கிலோ}\\end{aligned}", "ஆப்பிள்கள் = 1800/(2x) = 900/x கிலோ. வாழைப்பழங்கள் = 600/x கிலோ.")},
+        2: {math: display("\\begin{aligned}\\text{Apples}&=\\dfrac{900}{30}=30\\text{ kg}\\\\\\text{Bananas}&=\\dfrac{600}{30}=20\\text{ kg}\\end{aligned}", "Apples = 900/30 = 30 kg. Bananas = 600/30 = 20 kg."), mathTa: display("\\begin{aligned}\\text{ஆப்பிள்கள்}&=\\dfrac{900}{30}=30\\text{ கிலோ}\\\\\\text{வாழைப்பழங்கள்}&=\\dfrac{600}{30}=20\\text{ கிலோ}\\end{aligned}", "ஆப்பிள்கள் = 900/30 = 30 கிலோ. வாழைப்பழங்கள் = 600/30 = 20 கிலோ.")}
+      },
+      answerMath: {
+        en: display("\\begin{aligned}\\text{Apples}&=30\\text{ kg}\\\\\\text{Bananas}&=20\\text{ kg}\\end{aligned}", "Apples: 30 kg. Bananas: 20 kg."),
+        ta: display("\\begin{aligned}\\text{ஆப்பிள்கள்}&=30\\text{ கிலோ}\\\\\\text{வாழைப்பழங்கள்}&=20\\text{ கிலோ}\\end{aligned}", "ஆப்பிள்கள் 30 கிலோ. வாழைப்பழங்கள் 20 கிலோ.")
+      },
+      stages: [
+        stage([0], 1, "Express both weights using the price", "விலையைப் பயன்படுத்தி இரு எடைகளையும் எழுதுக"),
+        stage([1], 1, "Use the 50 kg total to find the price", "50 கிலோ மொத்தத்திலிருந்து விலையைக் காண்க"),
+        stage([2], 1, "Find the apple and banana weights", "ஆப்பிள், வாழைப்பழ எடைகளைக் காண்க")
+      ]
     }
   };
 })();

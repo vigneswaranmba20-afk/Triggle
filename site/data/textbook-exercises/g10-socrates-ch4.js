@@ -518,4 +518,125 @@
     stages: [{"indexes": [0], "marks": 1, "title": {"en": "Set one trisection length as the common unit.", "ta": "ஒரு சமப்பிரிப்பு நீளத்தைப் பொதுப் பங்காக அமைக்கவும்."}}, {"indexes": [1, 2, 3], "marks": 2}, {"indexes": [4, 5], "marks": 2}]
   }
   });
+  Object.assign(window.TriggleG10SocratesChapter4, {
+  'c10-4-ex4-4-q1': {
+    understand: { en: "The centre, tangency point and external point form a right triangle. The 25 cm centre-to-point distance is its hypotenuse.", ta: "மையம், தொடுபுள்ளி, வெளிப்புள்ளி ஆகியவை செங்கோண முக்கோணத்தை அமைக்கின்றன. மையத்திலிருந்து புள்ளிக்கான 25 செ.மீ தொலைவு அதன் கர்ணம்." },
+    plan: { en: "Use the right angle between the radius and the 24 cm tangent to solve for the other leg by Pythagoras.", ta: "ஆரத்திற்கும் 24 செ.மீ தொடுகோட்டுக்கும் இடையேயான செங்கோணத்தால் மற்ற பக்கத்தைப் பிதாகரஸ் தேற்றத்துடன் காண்க." },
+    verify: { en: "The 7, 24 and 25 lengths satisfy the Pythagorean equation because 49 + 576 = 625.", ta: "7, 24, 25 நீளங்கள் பிதாகரஸ் சமன்பாட்டை நிறைவேற்றுகின்றன. ஏனெனில் 49 + 576 = 625." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Identify the right triangle at the tangency point.", "ta": "தொடுபுள்ளியிலுள்ள செங்கோண முக்கோணத்தை அடையாளம் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-4-ex4-4-q2': {
+    understand: { en: "The circle touches all three sides. Lines from the centre to those sides have the same perpendicular length, the inradius.", ta: "வட்டம் மூன்று பக்கங்களையும் தொடுகிறது. மையத்திலிருந்து பக்கங்களுக்கான செங்குத்து நீளங்கள் சமம். இதுவே உள்வட்ட ஆரம்." },
+    plan: { en: "Find the area and hypotenuse of the right triangle. Divide the full area by the semiperimeter, using the sum of the three incircle-centred triangles.", ta: "செங்கோண முக்கோணத்தின் பரப்பையும் கர்ணத்தையும் காண்க. உள்வட்ட மையத்துடன் அமையும் மூன்று முக்கோணங்களின் கூடுதலைப் பயன்படுத்தி முழுப் பரப்பை அரைச்சுற்றளவால் வகுக்கவும்." },
+    verify: { en: "At radius 2, the three triangular areas are 6, 8 and 10 square centimetres. Their sum is the original area 24.", ta: "ஆரம் 2 எனில் மூன்று முக்கோணப் பரப்புகள் 6, 8, 10 சதுர செ.மீ. அவற்றின் கூடுதல் தொடக்கப் பரப்பு 24 ஆகும்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Find the third side and the full triangle area.", "ta": "மூன்றாம் பக்கத்தையும் முழு முக்கோணப் பரப்பையும் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-4-ex4-4-q3': {
+    understand: { en: "The two tangents drawn from each vertex have equal lengths. Reading the figure gives AB = 12, BC = 8 and CA = 10 cm.", ta: "ஒவ்வொரு உச்சியிலிருந்தும் வரையும் இரு தொடுகோடுகளின் நீளங்கள் சமம். படத்திலிருந்து AB = 12, BC = 8, CA = 10 செ.மீ." },
+    plan: { en: "Assign one tangent length to each vertex. Pair the three lengths to make the side lengths, or subtract the opposite side from the semiperimeter for each vertex.", ta: "ஒவ்வொரு உச்சிக்கும் ஒரு தொடுகோட்டு நீளத்தைக் குறிக்கவும். இரண்டிரண்டாகக் கூட்டிப் பக்க நீளங்களைப் பெறுக. அல்லது அரைச்சுற்றளவிலிருந்து எதிர்ப்பக்கத்தைக் கழிக்கவும்." },
+    verify: { en: "Lengths 7, 5 and 3 pair to 12, 8 and 10. This verifies both the figure labels and the equal tangent pairs.", ta: "7, 5, 3 நீளங்களை இரண்டிரண்டாகக் கூட்டினால் 12, 8, 10. படத்தின் அளவுகளும் சமத் தொடுகோட்டுச் சோடிகளும் இதனால் உறுதியாகின்றன." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Form an equation for each full side.", "ta": "ஒவ்வொரு முழுப் பக்கத்திற்கும் சமன்பாட்டை அமைக்கவும்."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-4-ex4-4-q4': {
+    understand: { en: "Q and R are opposite ends of a diameter, so the rays OQ and OR are opposite. PQ is perpendicular to OQ.", ta: "Q, R விட்டத்தின் எதிர் முனைகள். எனவே OQ, OR எதிர்க் கதிர்கள். PQ, OQ-க்குச் செங்குத்து." },
+    plan: { en: "Subtract ∠POR from 180° to get ∠POQ. Use the right angle at Q and the triangle angle sum to find ∠OPQ.", ta: "180°-லிருந்து ∠POR-ஐக் கழித்து ∠POQ-ஐக் காண்க. Q-இன் செங்கோணத்தையும் முக்கோணக் கோணக் கூடுதலையும் கொண்டு ∠OPQ-ஐக் காண்க." },
+    verify: { en: "The three angles of OPQ are 60°, 90° and 30°. Their sum is 180°, and 60° and the printed 120° form a straight angle.", ta: "OPQ-இன் மூன்று கோணங்கள் 60°, 90°, 30°. கூடுதல் 180°. 60°-மும் அச்சிட்ட 120°-மும் நேர்க்கோணத்தை அமைக்கின்றன." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find the interior angle at the centre O.", "ta": "மையம் O-இன் உட்கோணத்தைக் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-4-ex4-4-q5': {
+    understand: { en: "The radius OB stands perpendicular to the tangent. OA and OB are equal radii, making triangle AOB isosceles.", ta: "OB ஆரம் தொடுகோட்டிற்குச் செங்குத்து. OA, OB சம ஆரங்கள். ஆகவே AOB இருசமபக்க முக்கோணம்." },
+    plan: { en: "Find the base angle beside the tangent, then subtract the two equal base angles from 180°.", ta: "தொடுகோட்டிற்கு அருகிலுள்ள அடிக்கோணத்தைக் கண்டு இரு சம அடிக்கோணங்களையும் 180°-லிருந்து கழிக்கவும்." },
+    verify: { en: "The tangent-chord theorem also gives an inscribed angle of 65° subtending the minor arc AB. The central angle is twice it, or 130°.", ta: "தொடுகோடு-நாண் தேற்றத்தின்படி சிறிய AB வில்லைத் தாங்கும் சுற்றளவுக் கோணம் 65°. மையக்கோணம் அதன் இருமடங்கு, அதாவது 130°." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Convert the tangent angle at B to a triangle base angle.", "ta": "B-இலுள்ள தொடுகோட்டுக் கோணத்தை முக்கோண அடிக்கோணமாக மாற்றுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-4-ex4-4-q6': {
+    understand: { en: "E is the near intersection of OT with the circle. The tangent AB at E crosses the other two tangents from T at A and B.", ta: "OT கோடு வட்டத்தைச் சந்திக்கும் அருகிலுள்ள புள்ளி E. E-இல் தொடுகோடு AB, T-இலிருந்து வரும் மற்ற இரு தொடுகோடுகளை A, B-இல் வெட்டுகிறது." },
+    plan: { en: "Find TP from the 5–12–13 triangle and ET by subtraction. Use the common angle at T to get EA through similarity, then double it by symmetry.", ta: "5–12–13 முக்கோணத்தால் TP-ஐயும் கழித்தலால் ET-ஐயும் காண்க. T-இன் பொதுக் கோணத்தால் வடிவொற்றுமையைப் பயன்படுத்தி EA-ஐக் கண்டு சமச்சீரால் இரட்டிப்பாக்குக." },
+    verify: { en: "With O at the origin and T at (13,0), the upper tangent has slope −5/12. At the vertical line x = 5 its height is 8 × 5/12 = 10/3. Reflection about OT doubles that length.", ta: "O ஆதியிலும் T (13,0)-இலும் எனில் மேல் தொடுகோட்டின் சாய்வு −5/12. x = 5 குத்துக்கோட்டில் உயரம் 8 × 5/12 = 10/3. OT-இல் எதிரொளிப்பு அந்த நீளத்தை இரட்டிப்பாக்கும்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Find the tangent segment TP and the distance ET.", "ta": "TP தொடுகோட்டுத் துண்டையும் ET தொலைவையும் காண்க."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-4-ex4-4-q7': {
+    understand: { en: "The chord of the larger circle touches the smaller circle. The common centre is 6 cm from the chord, along a perpendicular that bisects it.", ta: "பெரிய வட்டத்தின் நாண் சிறிய வட்டத்தைத் தொடுகிறது. பொது மையம் நாணிலிருந்து 6 செ.மீ தொலைவில், நாணை இருசமமாகப் பிரிக்கும் செங்குத்தில் உள்ளது." },
+    plan: { en: "Halve the chord length and use that half with the perpendicular distance. Their hypotenuse is the outer radius.", ta: "நாண் நீளத்தைப் பாதியாக்கி அதனைச் செங்குத்துத் தொலைவுடன் பயன்படுத்துக. அவற்றின் கர்ணமே வெளி ஆரம்." },
+    verify: { en: "An outer radius of 10 gives half-chord √(100 − 36) = 8 cm at distance 6, so the full chord is 16 cm.", ta: "வெளி ஆரம் 10 எனில் தொலைவு 6-இல் அரை நாண் √(100 − 36) = 8 செ.மீ. முழு நாண் 16 செ.மீ." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Identify the midpoint and half-length of the chord.", "ta": "நாணின் நடுப்புள்ளியையும் அரை நீளத்தையும் அடையாளம் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-4-ex4-4-q8': {
+    understand: { en: "At P the radii meet at a right angle because each is tangent to the other circle. The line joining the centres bisects the shared chord at right angles.", ta: "P-இல் ஒவ்வோர் ஆரமும் மற்ற வட்டத்திற்குத் தொடுகோடு என்பதால் ஆரங்கள் செங்கோணமாகச் சந்திக்கின்றன. மையங்களை இணைக்கும் கோடு பொதுநாணைச் செங்குத்தாக இருசமமாகப் பிரிக்கிறது." },
+    plan: { en: "Find the distance between centres. Equate two expressions for the area of the 3–4–5 triangle to find the perpendicular height to that side. Double it for the chord.", ta: "மையங்களுக்கிடையிலான தொலைவைக் காண்க. 3–4–5 முக்கோணப் பரப்பின் இரண்டு வடிவங்களைச் சமப்படுத்தி அந்தப் பக்கத்திற்கான செங்குத்து உயரத்தைக் காண்க. நாணுக்கு அதை இரட்டிப்பாக்குக." },
+    verify: { en: "Set O = (0,0), O′ = (5,0). The two circle equations give intersection x-coordinate 1.8 and heights ±2.4. The chord length is 4.8.", ta: "O = (0,0), O′ = (5,0) என்க. இரு வட்டச் சமன்பாடுகள் வெட்டுப்புள்ளிகளுக்கு x-ஆயத்தொலைவு 1.8, உயரங்கள் ±2.4 எனத் தருகின்றன. நாண் நீளம் 4.8." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Use the perpendicular radii to get the distance between centres.", "ta": "செங்குத்து ஆரங்களால் மையத் தொலைவைக் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-4-ex4-4-q9': {
+    understand: { en: "The three internal angle bisectors determine three positive side-split ratios. Concurrency follows when their cyclic product equals one.", ta: "மூன்று உள்கோண இருசமவெட்டிகள் நேர்மமான மூன்று பக்கப் பிரிப்பு விகிதங்களைத் தருகின்றன. அவற்றின் சுழற்சிப் பெருக்கல் ஒன்று எனில் அவை ஒரு புள்ளியில் சந்திக்கும்." },
+    plan: { en: "Use the angle-bisector theorem to express each ratio in terms of triangle sides. Multiply the three and use the converse of Ceva's theorem.", ta: "ஒவ்வொரு விகிதத்தையும் முக்கோணப் பக்கங்கள் மூலம் எழுதக் கோண இருசமவெட்டித் தேற்றத்தைப் பயன்படுத்துக. மூன்றையும் பெருக்கிச் செவா தேற்றத்தின் மறுதலையைப் பயன்படுத்துக." },
+    verify: { en: "The intersection of any two internal bisectors is equidistant from all three side lines. Equal perpendicular distances to the remaining pair put it on the third internal bisector.", ta: "இரு உள்கோண இருசமவெட்டிகளின் சந்திப்பு மூன்று பக்கக் கோடுகளிலிருந்தும் சமத் தொலைவில் உள்ளது. மீதமுள்ள சோடிக்குச் சமச் செங்குத்துத் தொலைவு என்பதால் அது மூன்றாம் உள்கோண இருசமவெட்டியிலும் உள்ளது." },
+    historicalMarks: 5,
+    stages: [{"indexes": [0], "marks": 3, "title": {"en": "Write the three ratios given by the angle-bisector theorem.", "ta": "கோண இருசமவெட்டித் தேற்றம் தரும் மூன்று விகிதங்களையும் எழுதுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-4-ex4-4-q10': {
+    understand: { en: "The three window strips meet at one interior point as shown. The missing length lies on side AB between B and F.", ta: "படத்தில் மூன்று சாளரத் துண்டுகள் ஓர் உள்புள்ளியில் சந்திக்கின்றன. தெரியாத நீளம் AB பக்கத்தில் B, F இடையே உள்ளது." },
+    plan: { en: "Use the cyclic side ratios for the concurrent strips. Substitute the five marked lengths and solve for BF.", ta: "ஒரு புள்ளியில் சந்திக்கும் கோடுகளுக்கான சுழற்சிப் பக்க விகிதங்களைப் பயன்படுத்துக. குறித்த ஐந்து நீளங்களைப் பிரதியிட்டு BF-ஐக் காண்க." },
+    verify: { en: "With BF = 2, the product (5/2) × (3/10) × (4/3) is one, consistent with concurrency and the figure.", ta: "BF = 2 எனில் (5/2) × (3/10) × (4/3) என்ற பெருக்கல் ஒன்று. அது படத்திலுள்ள ஒருபுள்ளிச் சந்திப்புடன் பொருந்துகிறது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Write Ceva's ratio product in cyclic order.", "ta": "செவா விகிதப் பெருக்கலைச் சுழற்சி வரிசையில் எழுதுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-4-ex4-4-q11': {
+    understand: { en: "The tangent is required at the already chosen point R on the circle. The radius PR has length 3.4 cm.", ta: "வட்டத்தில் தேர்ந்தெடுத்த R புள்ளியில் தொடுகோடு தேவை. PR ஆரத்தின் நீளம் 3.4 செ.மீ." },
+    plan: { en: "Draw the radius to R. Construct its perpendicular at R with equal compass arcs from two equidistant points on the radius line.", ta: "R-க்கு ஆரத்தை வரைக. ஆரக் கோட்டில் R-இலிருந்து சமத்தொலைவில் உள்ள இரு புள்ளிகளிலிருந்து சம ஆர விற்களை வரைந்து R-இல் செங்குத்தைக் கட்டமைக்கவும்." },
+    verify: { en: "Since the constructed line is at distance 3.4 cm from P and its perpendicular foot is R, it meets the circle once at R.", ta: "கட்டமைத்த கோடு P-இலிருந்து 3.4 செ.மீ தொலைவில் உள்ளது; செங்குத்தடி R. எனவே அது வட்டத்தை R-இல் மட்டுமே சந்திக்கிறது." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Draw the circle and radius PR.", "ta": "வட்டத்தையும் PR ஆரத்தையும் வரைக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-4-ex4-4-q12': {
+    understand: { en: "Construct the tangent at a point on a 4.5 cm circle. Use a chord at the chosen point and an inscribed angle in the alternate segment.", ta: "4.5 செ.மீ ஆர வட்டத்தின் ஒரு புள்ளியில் தொடுகோடு கட்டமைக்கவும். தேர்ந்தெடுத்த புள்ளியின் நாணையும் மாற்று வட்டத்துண்டிலுள்ள சுற்றளவுக் கோணத்தையும் பயன்படுத்துக." },
+    plan: { en: "Draw the chord PQ and pick R on the other arc. Copy the angle PRQ at P on the side of PQ opposite R.", ta: "PQ நாணை வரைந்து மற்ற வில்லில் R-ஐத் தேர்ந்தெடுக்கவும். PQ-க்கு R-இன் எதிர்ப்பக்கத்தில் P-இல் PRQ கோணத்தைக் கட்டமைக்கவும்." },
+    verify: { en: "A tangent at P is unique and perpendicular to its radius. The tangent–chord theorem gives the same measured angle on the chosen side, so the copied ray belongs to that tangent.", ta: "P-இன் தொடுகோடு ஒன்றே; அது அதன் ஆரத்திற்குச் செங்குத்து. தொடுகோடு-நாண் தேற்றம் தேர்ந்த பக்கத்தில் அதே கோணத்தைத் தருகிறது. எனவே படியெடுத்த கதிர் அந்தத் தொடுகோட்டில் உள்ளது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Draw the circle, chord PQ and the alternate-segment angle.", "ta": "வட்டம், PQ நாண், மாற்று வட்டத்துண்டுக் கோணம் ஆகியவற்றை வரைக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  }
+  });
+  const externalTangent = (understand, verify) => ({
+    understand,
+    plan: {
+      en: "Find the midpoint of OP and draw the auxiliary circle with diameter OP. Its intersections with the original circle are the tangency points, because each angle subtended by OP is a right angle.",
+      ta: "OP-இன் நடுப்புள்ளியைக் கண்டு OP-ஐ விட்டமாகக் கொண்ட துணை வட்டத்தை வரைக. அது அசல் வட்டத்தை வெட்டும் புள்ளிகளே தொடுபுள்ளிகள். ஏனெனில் OP தாங்கும் ஒவ்வொரு கோணமும் செங்கோணம்."
+    },
+    verify,
+    historicalMarks: 8,
+    stages: [
+      stage([0], 2, "Set the circle and external point", "வட்டத்தையும் வெளிப்புள்ளியையும் அமைக்கவும்"),
+      stage([1], 3, "Draw the auxiliary diameter circle", "விட்டத்தால் துணை வட்டத்தை வரைக"),
+      stage([2], 2, "Join the external point to each contact", "வெளிப்புள்ளியை ஒவ்வொரு தொடுபுள்ளியுடனும் இணைக்கவும்"),
+      stage([3], 1, "Check the equal tangent lengths", "சமத் தொடுகோட்டு நீளங்களைச் சரிபார்க்கவும்")
+    ]
+  });
+
+  Object.assign(window.TriggleG10SocratesChapter4, {
+    'c10-4-ex4-4-q13': externalTangent({
+      en: "The external point P is 10 cm from O and the circle has radius 5 cm. Construct two tangents and measure both segments.",
+      ta: "வெளிப்புள்ளி P, O-இலிருந்து 10 செ.மீ தொலைவில் உள்ளது. வட்ட ஆரம் 5 செ.மீ. இரு தொடுகோடுகளை வரைந்து இரு கோட்டுத்துண்டுகளையும் அளக்கவும்."
+    }, {
+      en: "A and B are reflected across OP. Each tangent has length √75 = 5√3 cm, about 8.66 cm, consistent with a drawing measurement of 8.7 cm.",
+      ta: "A, B ஆகியவை OP-இல் ஒன்றுக்கொன்று எதிரொளிப்புகள். ஒவ்வொரு தொடுகோட்டின் நீளம் √75 = 5√3 செ.மீ, சுமார் 8.66 செ.மீ. இது பட அளவீடு 8.7 செ.மீ உடன் பொருந்தும்."
+    }),
+    'c10-4-ex4-4-q14': externalTangent({
+      en: "Use an 11 cm centre distance and a 4 cm radius. Both points of contact must lie on the original circle.",
+      ta: "மையத் தொலைவு 11 செ.மீ, ஆரம் 4 செ.மீ பயன்படுத்துக. இரு தொடுபுள்ளிகளும் அசல் வட்டத்தில் இருக்க வேண்டும்."
+    }, {
+      en: "The right triangle with hypotenuse 11 and leg 4 gives a tangent of √105 cm. Its value of about 10.25 cm agrees with the schematic measurement.",
+      ta: "கர்ணம் 11, பக்கம் 4 கொண்ட செங்கோண முக்கோணம் √105 செ.மீ தொடுகோட்டு நீளத்தைத் தருகிறது. அதன் சுமார் 10.25 செ.மீ மதிப்பு பட அளவுடன் பொருந்துகிறது."
+    }),
+    'c10-4-ex4-4-q15': externalTangent({
+      en: "The printed 6 cm is a diameter. The original radius is 3 cm, and the external point is 5 cm from the centre.",
+      ta: "கொடுத்த 6 செ.மீ விட்டம். அசல் ஆரம் 3 செ.மீ. வெளிப்புள்ளி மையத்திலிருந்து 5 செ.மீ தொலைவில் உள்ளது."
+    }, {
+      en: "A tangent length of 4 cm completes a 3–4–5 triangle. The other contact gives the reflected triangle and the same length.",
+      ta: "4 செ.மீ தொடுகோட்டு நீளம் 3–4–5 முக்கோணத்தை நிறைவு செய்கிறது. மற்ற தொடுபுள்ளி எதிரொளித்த முக்கோணத்தையும் அதே நீளத்தையும் தருகிறது."
+    }),
+    'c10-4-ex4-4-q16': externalTangent({
+      en: "The original radius is 3.6 cm and P is 7.2 cm from O. The English asks for one tangent and Tamil asks for the tangents, so show both.",
+      ta: "அசல் ஆரம் 3.6 செ.மீ. P, O-இலிருந்து 7.2 செ.மீ தொலைவில் உள்ளது. ஆங்கிலத்தில் ஒரு தொடுகோடும் தமிழில் தொடுகோடுகளும் கேட்கப்படுகின்றன. எனவே இரண்டையும் காட்டுக."
+    }, {
+      en: "The centre distance is twice the radius, so the tangent length is √3 times 3.6 cm, about 6.24 cm. The two tangency points reflect across OP.",
+      ta: "மையத் தொலைவு ஆரத்தின் இருமடங்கு. எனவே தொடுகோட்டு நீளம் 3.6 செ.மீ-இன் √3 மடங்கு, சுமார் 6.24 செ.மீ. இரு தொடுபுள்ளிகளும் OP-ஐப் பொறுத்து எதிரொளிப்புகள்."
+    })
+  });
 })();

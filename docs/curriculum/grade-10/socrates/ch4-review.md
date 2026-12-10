@@ -38,3 +38,7 @@ For the angle arc, the centre's signed distance above the midpoint is half the c
 ## Exercise 4.3
 
 Both editions were compared on English printed pp. 187–188 (PDF pp. 193–194) and Tamil printed pp. 193–194 (PDF pp. 199–200), including the three printed figures. Independent verification uses the scaled 3–4–5 triples (Q1–Q2), bounding square roots (Q3), substituted rectangle dimensions (Q4), the positive triangle dimensions (Q5), the unchanged ladder length (Q6), common altitude cancellation and a numeric instance (Q7), and independent squared-length grouping (Q8). Q1 retains two verified historical marks. No source figure is replaced.
+
+## Exercise 4.4
+
+English printed pp. 198–199 (PDF pp. 204–205) and Tamil printed pp. 205–206 (PDF pp. 211–212) were checked, including the labelled circles and window. All 16 student routes are eligible. The checks include a 7–24–25 triangle, area decomposition for an incircle, reproducing the labelled side lengths, supplementary and isosceles angle sums, a coordinate intersection check for the two tangents in Q6, recomputing the two-circle chord by coordinates for Q8, and an equidistance argument independently supporting Ceva for Q9. Q9 retains five verified marks. The four external-tangent figures were checked from the right-angle diameter construction, with complete ECHO totals of eight marks each. Q16 uses the plural construction required by the Tamil source and includes the single tangent asked for in English.

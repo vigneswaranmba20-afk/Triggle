@@ -108,3 +108,25 @@ For Q5, cross-multiplication allows cancellation of x − 7 as a factor of a pol
 Independent exact arithmetic verified eleven results, ten numerical substitutions and the original-domain factors. Static overlay checks preserved 37 previous routes and compiled 70 bilingual KaTeX fields.
 
 ECHO identifies exact 2-mark whole-question matches for Q1(i), March 2024 regular Q18, and Q3(iii), March 2023 regular Q18. Each historical match has two one-mark working stages. All other marks are suggested practice marks.
+
+## Exercise 3.6
+
+Checked both official revised 2025 exercise images (English PDF 109, printed 103, and Tamil PDF 111, printed 105) and Answer Appendices (English PDF 344, printed 338, and Tamil PDF 358, printed 352). Both editions have two Q2 subparts. English uses “Simplify” for Q1 and Q2, while Tamil specifies “Add” and “Subtract” respectively. Both versions give the same corresponding expressions. Q6 is a proof and has no entry in either answer key. All 11 question routes and 26 canonical working rows are covered.
+
+| Subpart | Verified result | Original restrictions over real numbers |
+| --- | --- | --- |
+| 1(i) | 2x/(x − 2) | x ≠ 2 |
+| 1(ii) | (2x² + 2x − 7)/[(x + 3)(x − 2)] | x ≠ −3, 2 |
+| 1(iii) | x² + xy + y² | x ≠ y |
+| 2(i) | 2(x − 2)/(x − 4) | x ≠ 4 |
+| 2(ii) | (1 − x)/(1 + x) | x ≠ −1, 1 |
+| 3 | (2x³ + 1)/(x² + 2)² | All real x |
+| 4 | (x + 1)/(x² − 2x + 4) | x ≠ −2 |
+| 5 | (4x² − 1)/[2(4x² + 1)] | x ≠ −1/2, 0, 1/2 |
+| 6 | 2(x² + 1)/[x(x + 1)²] | x ≠ −1, 0 |
+| 7 | 2 hours 24 minutes | Combined rate 5/12 jobs per hour |
+| 8 | 30 kg apples, 20 kg bananas | Prices ₹60/kg and ₹30/kg reproduce the spending totals |
+
+Q6 was independently verified by expanding its numerator to 2A² + 2B², then evaluating A ÷ B = x. The localized workings for Q7 and Q8 retain named rates, weight labels and units. Formula breaks preserve the canonical operations and make long rows easier to read at phone widths.
+
+Independent exact arithmetic checked nine rational identities and both word problems. Static overlay checks preserved all 48 earlier routes and compiled 74 bilingual KaTeX fields. ECHO identifies an exact 2-mark whole-question match for Q1(iii), March 2025 regular Q18. The two stages allocate a mark each. All other allocations are suggested practice marks.
