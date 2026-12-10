@@ -12,19 +12,48 @@ const {schedule, runner, maxLanes, validDuration} = require('./schedule.cjs');
 
 const fixed = ['core', 'security', 'g12-preview'];
 const studentLane = 'g12-preview-student';
-const studentIds = new Set(require('./g12-inventory.cjs').student.map(command =>
-  command.replaceAll('/tmp/samacheer-release', '"$G12_STAGE"').replaceAll('/tmp/g12-screenshots', '"$G12_SCREENSHOTS"')));
+const studentLane2 = 'g12-preview-student-2';
+const socratesLane = 'g12-preview-socrates';
+const extraPreviewLanes = [studentLane, studentLane2, socratesLane];
+const previewLanes = ['g12-preview', ...extraPreviewLanes];
+const studentCommands = require('./g12-inventory.cjs').student.map(command =>
+  command.replaceAll('/tmp/samacheer-release', '"$G12_STAGE"').replaceAll('/tmp/g12-screenshots', '"$G12_SCREENSHOTS"'));
+const studentIds = new Set(studentCommands);
+// Measured task seconds from verified production run 48456497353.
+// Timing determines placement only, never test coverage or pass evidence.
+const studentSeconds = {
+  'test_browser.py':23.7,'test_ch3_browser.py':32.3,'test_ch4_browser.py':37.6,
+  'test_ch5_browser.py':42.5,'test_ch6_browser.py':136.8,'test_ch7_browser.py':169.2,
+  'test_ch8_browser.py':43.3,'test_ch9_browser.py':40.3,'test_ch10_browser.py':47.8,
+  'test_ch11_browser.py':39.7,'test_ch12_browser.py':31.2,'test_euclid_examples.py':0.6,
+  'test_examples_browser.py':12.3,'test_examples_batch02_browser.py':41.4,
+  'test_examples_batch03_browser.py':13.4,'test_cache.py':2.7,'test_workshop.py':9.5,
+  'test_home_entry.py':2.9,'test_cloudflare_release_browser.cjs':37.3
+};
+const studentWeight = id => studentSeconds[id.split(' ')[1].split('/').at(-1)] ?? 45;
+const studentPartitions = [new Set(), new Set()];
+const studentLoads = [0,0];
+for (const id of [...studentCommands].sort((a,b) => studentWeight(b)-studentWeight(a) || (a<b?-1:a>b?1:0))) {
+  const index = studentLoads[0] <= studentLoads[1] ? 0 : 1;
+  studentPartitions[index].add(id);
+  studentLoads[index] += studentWeight(id);
+}
 function fixedLanes(strategy) {
-  return strategy === 'shadow' ? [...fixed, studentLane] : fixed;
+  return strategy === 'shadow' ? [...fixed, ...extraPreviewLanes] : fixed;
 }
 function fixedTasks(selected, strategy, id) {
-  if (strategy === 'shadow' && (id === 'g12-preview' || id === studentLane)) {
-    return selected.filter(task => task.group === 'g12-preview' &&
-      (studentIds.has(task.id) === (id === studentLane)));
+  if (strategy === 'shadow' && previewLanes.includes(id)) {
+    return selected.filter(task => {
+      if (task.group !== 'g12-preview') return false;
+      if (id === socratesLane) return task.id === 'socrates-preflight';
+      if (id === studentLane) return studentPartitions[0].has(task.id);
+      if (id === studentLane2) return studentPartitions[1].has(task.id);
+      return !studentIds.has(task.id) && task.id !== 'socrates-preflight';
+    });
   }
   return selected.filter(task => task.group === id);
 }
-const setupClassFor = id => id === 'g12-preview' || id === studentLane ? 'chromium-python' : 'tooling';
+const setupClassFor = id => previewLanes.includes(id) ? 'chromium-python' : 'tooling';
 const render = 'bash site/tools/ci/tasks.sh trace-render';
 const traceInput = /^(\.github\/workflows\/trace-video-|site\/tools\/trace_video_|site\/video-factory\/)/;
 const targeted = 'grade-12-difficulty';
@@ -272,8 +301,8 @@ function verifyEvidence(plan, planHash, evidence, results) {
     assert.equal(record.runner, runner);
     assert.equal(record.setupClass, lane.setupClass);
     assert(validDuration(record.setupMs) && validDuration(record.testMs));
-    if (lane.id === studentLane) {
-      assert.equal(record.preparation?.id, 'g12-staged', 'Missing independent student-stage evidence');
+    if (extraPreviewLanes.includes(lane.id)) {
+      assert.equal(record.preparation?.id, 'g12-staged', 'Missing independent Grade 12 stage evidence');
       assert.equal(record.preparation.outcome, 'passed');
       assert(validDuration(record.preparation.ms));
       assert(record.testMs >= record.preparation.ms);
@@ -315,12 +344,12 @@ function runLane(plan, checksum, laneId, target) {
     planHash: checksum, runner, setupClass: lane.setupClass,
     setupMs: start - setupStart, testMs: 0, results: [],
   };
-  if (lane.id === studentLane) {
-    // This runner builds its own isolated tree from the identical checked-out
-    // candidate. Stage construction is setup, not a duplicated registry test.
+  if (extraPreviewLanes.includes(lane.id)) {
+    // Every added runner builds an isolated tree from the exact candidate.
+    // Stage construction is separately required preparation evidence.
     const stage = byId.get('g12-staged');
     const stageStarted = Date.now();
-    console.log('=== TURBO independent Grade 12 student-stage preparation ===');
+    console.log('=== TURBO independent Grade 12 stage preparation ===');
     const result = spawnSync('bash', ['-euo', 'pipefail', '-c', stage.command],
       {cwd: root, env, stdio: 'inherit'});
     record.preparation = {id: stage.id,
@@ -373,8 +402,7 @@ function verifyAll(plan, checksum, evidenceDir, results, output) {
     console.log('Actions job timing API unavailable; test and setup timings are recorded.');
   }
   const names = {core: 'Required tests for selected risk', security: 'Firestore security on major changes',
-    'g12-preview': 'Grade 12 published preview integrity - g12-preview',
-    [studentLane]: 'Grade 12 published preview integrity - ' + studentLane};
+    ...Object.fromEntries(previewLanes.map(id => [id, 'Grade 12 published preview integrity - ' + id]))};
   const rows = evidence.map(record => {
     const name = names[record.id] || 'Full Chromium/WebKit regression - ' + record.id;
     const started = times?.started[name];
@@ -411,7 +439,7 @@ function main([action, file, argument, output]) {
     write(file, plan);
     const matrix = plan.lanes.filter(lane => lane.id.startsWith('browser-')).map(lane =>
       ({id: lane.id, engine: lane.setupClass, pages: lane.tests.includes('pages-staged'), pagesOnly: plan.strategy === socrates}));
-    const g12matrix = plan.lanes.filter(lane => lane.id === 'g12-preview' || lane.id === studentLane)
+    const g12matrix = plan.lanes.filter(lane => previewLanes.includes(lane.id))
       .map(lane => ({id: lane.id}));
     const execution = plan.lanes.reduce((count, lane) => count + lane.tests.length, 0);
     console.log(plan.strategy + ' ' + plan.projection.tier + ': ' + plan.projection.ids.length + '/' + tasks.length +
