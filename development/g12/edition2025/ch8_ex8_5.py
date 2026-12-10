@@ -31,7 +31,7 @@ def records():
           [b(r'«dx» and «dy» are the input increments. The terms «v_x\,dx» and «v_y\,dy» are the corresponding first-order changes. Their sum is the total differential.',
              r'«dx», «dy» என்பன உள்ளீட்டு மாற்றங்கள். «v_x\,dx», «v_y\,dy» ஆகியவை அவற்றுக்குரிய முதற்படி மாற்றங்கள். அவற்றின் கூடுதலே மொத்த வகையீடு.')],
           b('The total differential is', 'மொத்த வகையீடு',
-            r'dv=(2x-y)\,dx+\left(-x+\dfrac y2\right)dy')),
+            r'\begin{aligned}dv={}&(2x-y)\,dx\\&+\left(-x+\dfrac y2\right)dy\end{aligned}')),
         q('4', [b('Each derivative receives one term from each of the two products involving its variable.',
                   'ஒவ்வொரு மாறியும் இடம்பெறும் இரண்டு பெருக்கல்களிலிருந்து அதன் வகைக்கெழுவிற்கு தலா ஓர் உறுப்பு கிடைக்கும்.',
                   r'V_x=y+z,\quad V_y=x+z',r'V_z=x+y')],
