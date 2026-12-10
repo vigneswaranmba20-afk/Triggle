@@ -72,13 +72,17 @@ async function check(page, id, data, { width, figure } = {}) {
 
 async function main() {
   const { overlays, routes } = readSocrates();
-  const chapters = process.argv.find(argument => argument.startsWith('--chapters='))?.split('=')[1].split(',').map(Number);
-  const exercises = process.argv.find(argument => argument.startsWith('--exercises='))?.split('=')[1].split(',');
-  const widths = process.argv.find(argument => argument.startsWith('--widths='))?.split('=')[1].split(',').map(Number) || mobileWidths;
+  const values = key => process.argv.find(argument => argument.startsWith(`--${key}=`))?.split('=')[1].split(',');
+  const chapters = values('chapters')?.map(Number);
+  const exercises = values('exercises');
+  const routeIds = values('ids');
+  const filtered = chapters || exercises || routeIds;
+  const widths = values('widths')?.map(Number) || mobileWidths;
   assert(widths.every(width => mobileWidths.includes(width)), 'Unsupported mobile width');
   const inventory = new Map(routes.map(route => [route.id, route]));
   const matches = id => (!chapters || chapters.includes(inventory.get(id).chapter)) &&
-    (!exercises || exercises.includes(inventory.get(id).exercise));
+    (!exercises || exercises.includes(inventory.get(id).exercise)) &&
+    (!routeIds || routeIds.includes(id));
   const selected = process.argv.includes('--pilot') ? pilot : [...overlays.keys()].filter(matches);
   assert(selected.length, 'No matching SOCRATES records');
   const app = await server();
@@ -108,7 +112,7 @@ async function main() {
             console.error(failure);
           }
         }
-        if (width === 390 && !chapters && !exercises) {
+        if (width === 390 && !filtered) {
           const id = pilot[0];
           await page.goto(`${app.base}/index.html?class=9&chapter=g9-ch1`);
           assert.equal(await page.locator('.g10-socrates-chrome').count(), 0);
@@ -124,7 +128,7 @@ async function main() {
         await context.close();
       }
     }
-    if (widths.includes(390) && !chapters && !exercises && !process.argv.includes('--online-only')) {
+    if (widths.includes(390) && !filtered && !process.argv.includes('--online-only')) {
       const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
       try {
         const page = await context.newPage();

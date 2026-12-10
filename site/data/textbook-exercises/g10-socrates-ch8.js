@@ -1081,3 +1081,89 @@ Object.assign(window.TriggleG10SocratesChapter8['c10-8-ex8-3-q6-ii'], {
     )
   });
 })();
+
+(() => {
+  'use strict';
+  const both = ([en, ta]) => ({ en, ta });
+  const example = (understand, plan, verify, opening, groups, historicalMarks) => ({
+    understand: both(understand), plan: both(plan), verify: both(verify),
+    stages: groups.map(([marks, ...indexes]) => ({ indexes, marks })),
+    working: { 0: both(opening) },
+    ...(historicalMarks ? { historicalMarks } : {})
+  });
+
+  Object.assign(window.TriggleG10SocratesChapter8, {
+    'c10-8-example-8-9': example(
+      ['Find the spread of the five original values and then of five new values obtained by multiplying each original value by four.',
+       'தொடக்க ஐந்து மதிப்புகளின் பரவலையும், ஒவ்வொரு மதிப்பையும் நான்கால் பெருக்கிக் கிடைக்கும் புதிய ஐந்து மதிப்புகளின் பரவலையும் காண வேண்டும்.'],
+      ['Calculate the two standard deviations using the direct method. The new mean is also four times the old mean, so this comparison should show a fourfold change in standard deviation.',
+       'இரு திட்டவிலக்கங்களையும் நேரடி முறையில் காண்க. புதிய சராசரி பழைய சராசரியின் நான்கு மடங்கு. ஆகவே திட்டவிலக்கமும் நான்கு மடங்காக மாற வேண்டும்.'],
+      ['The original deviations from 5 are −3, −2, 0, 2 and 3. The new deviations from 20 are −12, −8, 0, 8 and 12. Their squares are 16 times as large. Taking square roots accounts for the factor of four.',
+       '5-லிருந்து உள்ள தொடக்க விலக்கங்கள் −3, −2, 0, 2, 3. 20-லிருந்து உள்ள புதிய விலக்கங்கள் −12, −8, 0, 8, 12. அவற்றின் வர்க்கங்கள் 16 மடங்கு. வர்க்கமூலம் எடுத்தால் நான்கு மடங்கு கிடைக்கும்.'],
+      ['Write the original and scaled data.', 'தொடக்கத் தரவையும் பெருக்கிய தரவையும் எழுதுக.'], [[2, 0, 1], [2, 2]]
+    ),
+    'c10-8-example-8-10': example(
+      ['Here n is a positive integer. The data contain each natural number from 1 through n once. The requested variance is an average of squared deviations, so divide by n.',
+       'இங்கு n ஒரு மிகை முழு எண். 1 முதல் n வரையிலான ஒவ்வொரு இயல் எண்ணும் ஒருமுறை வருகிறது. கேட்ட விலக்க வர்க்கச் சராசரி விலக்கங்களின் வர்க்கச் சராசரி என்பதால் n-ஆல் வகுக்க வேண்டும்.'],
+      ['Use the formulas for the sum of the first n integers and the sum of their squares. Find the mean first. To combine the two terms in the variance, express both with denominator 12.',
+       'முதல் n இயல் எண்களின் கூடுதலுக்கும் அவற்றின் வர்க்கக் கூடுதலுக்கும் உள்ள சூத்திரங்களைப் பயன்படுத்துக. முதலில் சராசரியைக் காண்க. விலக்க வர்க்கச் சராசரியின் இரு உறுப்புகளையும் இணைக்க, இரண்டையும் பகுதி 12 உடன் எழுதுக.'],
+      ['For n = 3 the list is 1, 2, 3. Its mean is 2 and its squared deviations are 1, 0 and 1. The variance is two thirds, and substituting 3 into the general expression gives the same value.',
+       'n = 3 எனில் பட்டியல் 1, 2, 3. அதன் சராசரி 2. விலக்க வர்க்கங்கள் 1, 0, 1. விலக்க வர்க்கச் சராசரி மூன்றில் இரண்டு பங்கு. பொதுச் சமன்பாட்டில் 3-ஐப் பிரதியிட்டாலும் அதே மதிப்பு கிடைக்கும்.'],
+      ['Take the n observations from 1 to n.', '1 முதல் n வரையான n மதிப்புகளை எடுத்துக்கொள்க.'], [[2, 0, 1], [3, 2]], 5
+    ),
+    'c10-8-example-8-11': example(
+      ['The seven entries in the top row are observation values in hours. The frequency below an hour count tells how many of the 48 students reported that value.',
+       'மேல் நிரையின் ஏழு மதிப்புகள் மணி நேரங்களில் உள்ளன. ஒவ்வொரு மணி நேர எண்ணிக்கைக்குக் கீழுள்ள நிகழ்வெண், அந்த மதிப்பைக் கூறிய 48 மாணவர்களில் எத்தனை பேர் என்பதைத் தெரிவிக்கிறது.'],
+      ['Find the mean by weighting each hour count by the number of students. Now measure each value’s deviation from that mean. Weight its square by the same frequency before averaging.',
+       'ஒவ்வொரு மணி நேர எண்ணிக்கையையும் அதற்குரிய மாணவர் எண்ணிக்கையால் பெருக்கிச் சராசரி காண்க. பின் ஒவ்வொரு மதிப்பும் அந்தச் சராசரியிலிருந்து எவ்வளவு விலகுகிறது என்பதைக் காண்க. அதன் வர்க்கத்தை மீண்டும் அதே நிகழ்வெண்ணால் பெருக்கிச் சராசரி காண்க.'],
+      ['The weighted sum of the raw squares is 4012. Dividing by 48 and subtracting 81 gives variance 31 over 12, the same result as the weighted deviations from 9.',
+       'தொடக்க வர்க்கங்களின் எடையிட்ட கூடுதல் 4012. 48-ஆல் வகுத்து 81-ஐக் கழித்தால் 31-ஐ 12-ஆல் வகுத்த விலக்க வர்க்கச் சராசரி கிடைக்கும். அது 9-லிருந்து கணக்கிட்ட எடையிட்ட விலக்க முடிவுடன் பொருந்துகிறது.'],
+      ['Find the total frequency and the weighted total of hours.', 'மொத்த நிகழ்வெண்ணையும் எடையிட்ட மணி நேரக் கூடுதலையும் காண்க.'], [[1, 0, 1], [2, 2]]
+    ),
+    'c10-8-example-8-12': example(
+      ['The mark values are exact, and each appears according to the frequency row. The choice of 8 as an assumed mean is a computational reference.',
+       'மதிப்பெண்கள் தனி மதிப்புகளாகக் கொடுக்கப்பட்டுள்ளன. ஒவ்வொன்றும் நிகழ்வெண் நிரையில் உள்ள அளவு இடம்பெறுகிறது. 8 என்பது கணக்கிட வசதியாக எடுத்த ஊகச் சராசரி.'],
+      ['Subtract 8 from every mark and weight each deviation and each squared deviation by the correct frequency. The average deviation is not zero, so subtract its square in the variance formula.',
+       'ஒவ்வொரு மதிப்பெண்ணிலிருந்தும் 8-ஐக் கழித்து, ஒவ்வொரு விலக்கத்தையும் அதன் வர்க்கத்தையும் உரிய நிகழ்வெண்ணால் பெருக்குக. சராசரி விலக்கம் பூச்சியம் அல்ல. அதன் வர்க்கத்தை விலக்க வர்க்கச் சராசரிச் சூத்திரத்தில் கழிக்க வேண்டும்.'],
+      ['Using the original marks gives weighted total 236 and weighted square total 2160. Divide each by 29 and apply the direct formula. The variance is 6944 over 841.',
+       'தொடக்க மதிப்பெண்களைப் பயன்படுத்தினால் எடையிட்ட கூடுதல் 236, எடையிட்ட வர்க்கக் கூடுதல் 2160. இரண்டையும் 29-ஆல் வகுத்து நேரடிச் சூத்திரத்தைப் பயன்படுத்துக. விலக்க வர்க்கச் சராசரி 6944-ஐ 841-ஆல் வகுத்த மதிப்பு.'],
+      ['Choose 8 as the assumed mean and find the total frequency.', '8-ஐ ஊகச் சராசரியாகக் கொண்டு மொத்த நிகழ்வெண்ணைக் காண்க.'], [[1, 0], [2, 1], [2, 2]], 5
+    ),
+    'c10-8-example-8-13': example(
+      ['The marks are grouped into intervals of width ten. A midpoint describes the whole interval for this estimate. The frequencies count students in those intervals.',
+       'மதிப்பெண்கள் பத்து அகலம் கொண்ட பிரிவுகளாகத் தொகுக்கப்பட்டுள்ளன. இந்த மதிப்பீட்டுக்கு ஒரு பிரிவின் மைய மதிப்பு முழுப் பிரிவையும் குறிக்கிறது. அப்பிரிவுகளில் உள்ள மாணவர்களை நிகழ்வெண்கள் எண்ணுகின்றன.'],
+      ['Code each midpoint by subtracting 35 and dividing by ten. Use the frequencies to average the codes and the code squares. Multiply the coded standard deviation by ten to return to marks.',
+       'ஒவ்வொரு மைய மதிப்பிலிருந்தும் 35-ஐக் கழித்துப் பத்தால் வகுத்து படி விலக்கம் பெறுக. படி விலக்கங்களுக்கும் அவற்றின் வர்க்கங்களுக்கும் நிகழ்வெண்களை வைத்து சராசரி காண்க. விடையை மதிப்பெண் அலகில் பெற படி விலக்கத்தின் திட்டவிலக்கத்தைப் பத்தால் பெருக்குக.'],
+      ['Without coding, the weighted total of midpoints is 2185 and the weighted square total is 86975. Dividing each by 71 and applying the direct method gives a standard deviation of about 16.67 marks.',
+       'படி விலக்கம் இல்லாமல் நேரடியாகக் கணக்கிட்டால் மைய மதிப்புகளின் எடையிட்ட கூடுதல் 2185, எடையிட்ட வர்க்கக் கூடுதல் 86975. இரண்டையும் 71-ஆல் வகுத்து நேரடி முறையைப் பயன்படுத்தினால் சுமார் 16.67 மதிப்பெண்கள் திட்டவிலக்கமாகக் கிடைக்கும்.'],
+      ['Read the midpoints and frequencies, then choose 35 and ten for the step-deviation calculation.', 'மைய மதிப்புகளையும் நிகழ்வெண்களையும் வாசித்து, படி விலக்கக் கணக்குக்கு 35 மற்றும் பத்தைத் தேர்ந்தெடுக்கவும்.'], [[1, 0], [2, 1], [2, 2]]
+    ),
+    'c10-8-example-8-14': example(
+      ['The given mean and standard deviation use a wrong entry of 8. The corrected entry is 23. Replacing one entry leaves the number of observations at 15.',
+       'கொடுக்கப்பட்ட சராசரியும் திட்டவிலக்கமும் தவறாகப் பதிந்த 8-ஐப் பயன்படுத்துகின்றன. சரியான மதிப்பு 23. ஒரு பதிவை மாற்றினாலும் தரவு எண்ணிக்கை 15 ஆகவே உள்ளது.'],
+      ['Recover the sum and square sum from the old mean and variance. In the first total replace 8 with 23. In the second replace the square of 8 with the square of 23. Recalculate using the two corrected totals.',
+       'பழைய சராசரியையும் விலக்க வர்க்கச் சராசரியையும் பயன்படுத்திக் கூடுதலையும் வர்க்கக் கூடுதலையும் பெறுக. முதல் கூடுதலில் 8-க்கு பதில் 23-ஐச் சேர்க்கவும். இரண்டாவதில் 8-இன் வர்க்கத்துக்கு பதில் 23-இன் வர்க்கத்தைச் சேர்க்கவும். திருத்தப்பட்ட இரு கூடுதல்களிலிருந்து மறுகணக்கிடுக.'],
+      ['Use the old mean 10 as a reference. Replacing the deviation −2 by 13 changes the sum of deviations from zero to 15. The squared-deviation sum changes from 375 to 540. The mean deviation is one, giving variance 36 minus 1, or 35.',
+       'பழைய சராசரி 10-ஐக் குறிப்பு மதிப்பாகக் கொள்ளுங்கள். விலக்கம் −2-க்கு பதில் 13 வருவதால் விலக்கக் கூடுதல் பூச்சியத்திலிருந்து 15 ஆகிறது. விலக்க வர்க்கக் கூடுதல் 375-லிருந்து 540 ஆகிறது. சராசரி விலக்கம் ஒன்று. எனவே விலக்க வர்க்கச் சராசரி 36-லிருந்து ஒன்றைக் கழித்த 35.'],
+      ['Correct the total and then find the new mean.', 'மொத்தத்தைக் திருத்திப் புதிய சராசரியைக் காண்க.'], [[1, 0], [2, 1], [2, 2]]
+    ),
+    'c10-8-example-8-15': example(
+      ['The mean is 25.6. The coefficient 18.75 is expressed as a percentage of that mean. We need the spread value in the original units.',
+       'சராசரி 25.6. மாறுபாட்டுக் கெழு 18.75 என்பது அந்தச் சராசரியின் சதவீதமாகும். தொடக்க அலகுகளிலேயே பரவல் மதிப்பைக் காண வேண்டும்.'],
+      ['Turn 18.75 percent into the decimal 0.1875. Multiply the given mean by that proportion, which reverses the division by the mean in the coefficient formula.',
+       '18.75 சதவீதத்தை 0.1875 என்ற தசமமாக மாற்றுக. அந்த விகிதத்தால் கொடுக்கப்பட்ட சராசரியைப் பெருக்குக. இது கெழுச் சூத்திரத்தில் சராசரியால் வகுப்பதன் எதிர்ச் செயல்.'],
+      ['18.75 percent is three sixteenths. One sixteenth of 25.6 is 1.6, so three sixteenths is 4.8. Dividing back by 25.6 recovers the original percentage.',
+       '18.75 சதவீதம் பதினாறில் மூன்று பங்கு. 25.6-இல் பதினாறில் ஒரு பங்கு 1.6. மூன்று பங்கு 4.8. 25.6-ஆல் திரும்ப வகுத்தால் தொடக்க சதவீதம் கிடைக்கும்.'],
+      ['Identify the mean and the percentage.', 'சராசரியையும் சதவீதத்தையும் அடையாளம் காண்க.'], [[1, 0], [1, 1]]
+    ),
+    'c10-8-example-8-16': example(
+      ['The table gives heights in centimetres and weights in kilograms, with variances in squared units. The English asks which varies more and the Tamil asks which is more consistent. The same percentage comparison answers both.',
+       'அட்டவணை உயரங்களைச் சென்டிமீட்டரிலும் எடைகளைக் கிலோகிராமிலும் தருகிறது. விலக்க வர்க்கச் சராசரிகள் வர்க்க அலகுகளில் உள்ளன. ஆங்கிலத்தில் எந்தத் தரவு அதிகம் மாறுபடுகிறது என்றும் தமிழில் எந்தத் தரவு அதிக நிலைத்தன்மை உடையது என்றும் கேட்கப்படுகிறது. ஒரே சதவீத ஒப்பீடு இரு கேள்விகளுக்கும் விடை தரும்.'],
+      ['Take the square root of each variance to obtain standard deviations in the units of its own mean. Divide each by that mean. Compare the resulting unit-free percentages.',
+       'ஒவ்வொரு விலக்க வர்க்கச் சராசரியின் வர்க்கமூலத்தை எடுத்து அதன் சராசரியின் அலகிலேயே திட்டவிலக்கத்தைப் பெறுக. ஒவ்வொன்றையும் அதற்குரிய சராசரியால் வகுக்கவும். அலகற்ற சதவீதங்களை ஒப்பிடுக.'],
+      ['At full precision the two ratios are 17 over 310 and 53 over 465. Cross-multiplication gives 7905 and 16430 respectively, so the second is larger. Heights therefore have the smaller relative spread.',
+       'முழுத் துல்லியத்துடன் இரு விகிதங்களும் முறையே 17-ஐ 310-ஆல் வகுத்த மதிப்பும் 53-ஐ 465-ஆல் வகுத்த மதிப்பும் ஆகும். குறுக்குப் பெருக்கல்கள் முறையே 7905, 16430. இரண்டாவது விகிதம் அதிகம். எனவே உயரங்களின் சார்புப் பரவல் குறைவு.'],
+      ['Read the two means and their corresponding variances from the table.', 'அட்டவணையில் இரு சராசரிகளையும் அவற்றிற்குரிய விலக்க வர்க்கச் சராசரிகளையும் வாசிக்கவும்.'], [[1, 0], [1, 1], [1, 2], [1, 3]]
+    )
+  });
+})();

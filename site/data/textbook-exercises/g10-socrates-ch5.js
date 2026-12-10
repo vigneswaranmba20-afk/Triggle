@@ -415,6 +415,310 @@ window.TriggleG10SocratesChapter5 = {
       { indexes: [1, 2], marks: 1, title: { en: "Calculate the quadrilateral area", ta: "நாற்கரத்தின் பரப்பைக் கணக்கிடுதல்" } }
     ]
   },
+  'c10-5-ex5-2-q1-i': {
+    understand: {
+      en: "An inclination of 90 degrees puts the line perpendicular to the horizontal axis.",
+      ta: "90 பாகைச் சாய்வுக்கோணம் கொண்ட கோடு கிடைமட்ட அச்சுக்குச் செங்குத்தானது."
+    },
+    plan: {
+      en: "Use tangent of the inclination. At 90 degrees sine is one and cosine is zero, so the tangent is undefined.",
+      ta: "சாய்வுக்கோணத்தின் டேஞ்சன்டைப் பயன்படுத்துக. 90 பாகையில் சைன் ஒன்று, கொசைன் பூச்சியம். எனவே டேஞ்சன்ட் வரையறுக்கப்படவில்லை."
+    },
+    verify: {
+      en: "Two distinct points on a vertical line have equal horizontal coordinates, so the denominator in rise over run is zero.",
+      ta: "செங்குத்துக் கோட்டின் இரு வெவ்வேறு புள்ளிகளின் கிடைமட்ட ஆயத்தொலைகள் சமம். எனவே செங்குத்து மாற்றத்தைக் கிடைமட்ட மாற்றத்தால் வகுக்கும் விகிதத்தின் பகுதி பூச்சியம்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Find the slope of the vertical line", ta: "செங்குத்துக் கோட்டின் சாய்வைக் காணுதல்" } }
+    ]
+  },
+  'c10-5-ex5-2-q1-ii': {
+    understand: {
+      en: "An inclination of zero degrees means the line runs in the horizontal direction.",
+      ta: "பூச்சிய பாகைச் சாய்வுக்கோணம் எனில் கோடு கிடைமட்டத் திசையில் அமையும்."
+    },
+    plan: {
+      en: "Take the tangent of the given inclination. Sine is zero and cosine is one.",
+      ta: "கொடுக்கப்பட்ட சாய்வுக்கோணத்தின் டேஞ்சன்டைக் காண்க. சைன் பூச்சியம், கொசைன் ஒன்று."
+    },
+    verify: {
+      en: "Moving between distinct points on this line changes the horizontal coordinate only. The rise is zero, giving zero slope.",
+      ta: "இக்கோட்டின் வெவ்வேறு புள்ளிகளுக்கு இடையே நகரும்போது கிடைமட்ட ஆயத்தொலை மட்டுமே மாறும். செங்குத்து மாற்றம் பூச்சியம். எனவே சாய்வு பூச்சியம்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Find the slope of the horizontal line", ta: "கிடைமட்டக் கோட்டின் சாய்வைக் காணுதல்" } }
+    ]
+  },
+  'c10-5-ex5-2-q2-i': {
+    understand: {
+      en: "A slope of zero means the vertical coordinate does not change along the line.",
+      ta: "சாய்வு பூச்சியம் எனில் கோட்டில் செல்லும் போது செங்குத்து ஆயத்தொலை மாறாது."
+    },
+    plan: {
+      en: "Find the inclination whose tangent is zero. In the chapter’s interval from zero up to, but excluding, 180 degrees, that angle is zero degrees.",
+      ta: "டேஞ்சன்ட் பூச்சியமாக உள்ள சாய்வுக்கோணத்தைக் காண்க. பாடநூலின் வரையறைப்படி 0 பாகை முதல் 180 பாகைக்கு உட்பட்ட கோணங்களில் அந்த மதிப்பு 0 பாகை."
+    },
+    verify: {
+      en: "A horizontal line runs parallel to the horizontal axis. Its inclination measured from the positive horizontal direction is zero.",
+      ta: "கிடைமட்டக் கோடு கிடைமட்ட அச்சுக்கு இணையாக அமைகிறது. அதன் மிகைத் திசையிலிருந்து அளக்கப்படும் சாய்வுக்கோணம் பூச்சியம்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Identify the inclination for zero slope", ta: "பூச்சியச் சாய்வுக்கான சாய்வுக்கோணத்தைக் காணுதல்" } }
+    ]
+  },
+  'c10-5-ex5-2-q2-ii': {
+    understand: {
+      en: "Slope one means one unit of rise per unit of horizontal movement to the right.",
+      ta: "சாய்வு ஒன்று எனில் வலப்புறம் கிடைமட்டமாக ஓர் அலகு நகரும்போது மேல்நோக்கி ஓர் அலகு நகரும்."
+    },
+    plan: {
+      en: "Use the acute angle from an isosceles right triangle whose two shorter sides are equal.",
+      ta: "இருசமபக்கச் செங்கோண முக்கோணத்தில் சம நீளமுள்ள இரு பக்கங்களுக்குரிய குறுங்கோணத்தைப் பயன்படுத்துக."
+    },
+    verify: {
+      en: "The two acute angles are equal and sum to 90 degrees. Each is therefore 45 degrees.",
+      ta: "இரு குறுங்கோணங்களும் சமம்; அவற்றின் கூட்டுத்தொகை 90 பாகை. எனவே ஒவ்வொன்றும் 45 பாகை."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Identify the angle whose tangent is one", ta: "டேஞ்சன்ட் ஒன்று ஆகும் கோணத்தைக் காணுதல்" } }
+    ]
+  },
+  'c10-5-ex5-2-q3-i': {
+    understand: {
+      en: "The origin is the starting point and both coordinates of the other point are positive.",
+      ta: "ஆதிப்புள்ளியைத் தொடக்கமாக எடுத்துக்கொள்க. மற்ற புள்ளியின் இரு ஆயத்தொலைகளும் மிகை எண்கள்."
+    },
+    plan: {
+      en: "Divide its vertical coordinate by its horizontal coordinate, since both coordinates at the origin are zero.",
+      ta: "ஆதிப்புள்ளியின் இரு ஆயத்தொலைகளும் பூச்சியம் என்பதால் மற்ற புள்ளியின் செங்குத்து ஆயத்தொலையைக் கிடைமட்ட ஆயத்தொலையால் வகுக்கவும்."
+    },
+    verify: {
+      en: "Multiplying the reciprocal of the square root of five by a run of five gives a rise of the square root of five.",
+      ta: "5-இன் வர்க்கமூலத்தின் தலைகீழியை 5 என்ற கிடைமட்ட மாற்றத்தால் பெருக்கினால் 5-இன் வர்க்கமூலம் என்ற செங்குத்து மாற்றம் கிடைக்கும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Use vertical change over horizontal change", ta: "செங்குத்து மாற்றம், கிடைமட்ட மாற்றத்தின் விகிதத்தைப் பயன்படுத்துதல்" } },
+      { indexes: [1], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-2-q3-ii': {
+    understand: {
+      en: "The coordinates of the two points have opposite signs in both positions. Their midpoint is the origin.",
+      ta: "இரு புள்ளிகளின் ஒவ்வொரு ஆயத்தொலையும் எதிரெதிர் குறிகளுடன் உள்ளது. அவற்றின் நடுப்புள்ளி ஆதிப்புள்ளி."
+    },
+    plan: {
+      en: "Subtraction doubles each signed coordinate. Cancel the common factor of two and keep the restriction that the horizontal difference must be nonzero.",
+      ta: "கழிக்கும்போது குறியுடன் கூடிய ஒவ்வொரு ஆயத்தொலையும் இருமடங்காகிறது. பொதுக்காரணி இரண்டை நீக்குக. கிடைமட்ட வேறுபாடு பூச்சியமல்ல என்ற நிபந்தனையைக் கவனிக்கவும்."
+    },
+    verify: {
+      en: "The slope from the origin to the first point is negative cosine divided by sine. When sine is zero, the pair instead forms a vertical line and the slope is undefined.",
+      ta: "ஆதிப்புள்ளியிலிருந்து முதற்புள்ளிக்கான சாய்வு குறைக் கொசைனைச் சைனால் வகுத்த மதிப்பு. சைன் பூச்சியம் எனில் இரு புள்ளிகளும் செங்குத்துக் கோட்டை அமைக்கின்றன. அப்போது சாய்வு வரையறுக்கப்படவில்லை."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Subtract the two coordinates in the same order", ta: "இரு ஆயத்தொலைகளையும் ஒரே வரிசையில் கழித்தல்" } },
+      { indexes: [2], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-2-q4': {
+    understand: {
+      en: "Point P is specified indirectly as a midpoint. We need the direction perpendicular to the segment AP.",
+      ta: "P புள்ளி ஒரு நடுப்புள்ளியாகத் தரப்பட்டுள்ளது. AP கோட்டுத்துண்டிற்குச் செங்குத்தான திசையின் சாய்வைக் காண வேண்டும்."
+    },
+    plan: {
+      en: "Average the corresponding endpoint coordinates to find P. Use A and P for a slope, then take its negative reciprocal.",
+      ta: "ஒத்த ஆயத்தொலைகளின் சராசரியைக் கொண்டு P-ஐக் காண்க. A, P புள்ளிகளைக் கொண்டு சாய்வைக் கணக்கிட்டு அதன் குறியெதிர்த் தலைகீழியை எடுக்கவும்."
+    },
+    verify: {
+      en: "The directed changes from A to P are −6 and 2. A perpendicular direction can have changes 1 and 3, whose dot product with the first direction is zero.",
+      ta: "A-இலிருந்து P-க்கான மாற்றங்கள் −6, 2. செங்குத்துத் திசைக்கு 1, 3 என்ற மாற்றங்களை எடுக்கலாம். அவற்றின் ஒத்த மாற்றங்களைப் பெருக்கிக் கூட்டினால் பூச்சியம்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Find the midpoint and the perpendicular slope", ta: "நடுப்புள்ளியையும் செங்குத்துக் கோட்டின் சாய்வையும் காணுதல்" } },
+      { indexes: [2, 3], marks: 2 }
+    ]
+  },
+  'c10-5-ex5-2-q5': {
+    understand: {
+      en: "The middle point must lie on the same straight line as the first and last points.",
+      ta: "நடுவில் தரப்பட்ட புள்ளி முதல், கடைசிப் புள்ளிகள் வழியே செல்லும் அதே நேர்க்கோட்டில் அமைய வேண்டும்."
+    },
+    plan: {
+      en: "Calculate the slopes from the first point to the second and from the second to the third. Equal slopes for distinct points joined at the second point give one line.",
+      ta: "முதற்புள்ளியிலிருந்து இரண்டாம் புள்ளிக்கும், அங்கிருந்து மூன்றாம் புள்ளிக்கும் உள்ள சாய்வுகளைக் காண்க. பொதுப் புள்ளியைக் கொண்ட இவ்விரு கோட்டுத்துண்டுகளின் சாய்வுகள் சமமெனில் அவை ஒரே கோட்டில் அமையும்."
+    },
+    verify: {
+      en: "The first displacement is (10, 6) and the second is (5, 3). The first is twice the second, confirming identical directions.",
+      ta: "முதல் இடப்பெயர்ச்சி (10, 6), இரண்டாவது (5, 3). முதலாவது இரண்டாவதன் இருமடங்கு. எனவே திசைகள் ஒன்றே."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Compare the two consecutive slopes", ta: "அடுத்தடுத்த இரு சாய்வுகளை ஒப்பிடுதல்" } },
+      { indexes: [1, 2], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-2-q6': {
+    understand: {
+      en: "Two points are fully known. The third has vertical coordinate 3 and unknown horizontal coordinate a.",
+      ta: "இரு புள்ளிகள் முழுமையாகத் தரப்பட்டுள்ளன. மூன்றாம் புள்ளியின் செங்குத்து ஆயத்தொலை 3; கிடைமட்ட ஆயத்தொலை a தெரியாது."
+    },
+    plan: {
+      en: "Find the slope between the known points. The segment from either of those points to the unknown point must have the same slope.",
+      ta: "தெரிந்த இரு புள்ளிகளுக்கிடையிலான சாய்வைக் காண்க. அவற்றில் ஒன்றிலிருந்து தெரியாத புள்ளிக்குச் செல்லும் கோட்டுத்துண்டுக்கும் அதே சாய்வு இருக்க வேண்டும்."
+    },
+    verify: {
+      en: "For a equal to 7, subtracting the horizontal coordinate from the vertical coordinate gives −4 at all three points. They lie on one line.",
+      ta: "a-இன் மதிப்பு 7 எனில் மூன்று புள்ளிகளிலும் செங்குத்து ஆயத்தொலையிலிருந்து கிடைமட்ட ஆயத்தொலையைக் கழித்தால் −4. ஆகவே அவை ஒரே கோட்டில் அமையும்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Use a fixed line to find the unknown coordinate", ta: "நிலையான கோட்டிலிருந்து தெரியாத ஆயத்தொலையைக் காணுதல்" } },
+      { indexes: [2], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-2-q7': {
+    understand: {
+      en: "The horizontal change from the first point to the second is 11. The vertical change depends on a.",
+      ta: "முதற்புள்ளியிலிருந்து இரண்டாம் புள்ளிக்குக் கிடைமட்ட மாற்றம் 11. செங்குத்து மாற்றம் a-ஐப் பொறுத்தது."
+    },
+    plan: {
+      en: "Set rise divided by run equal to negative one half. Multiply both sides by the nonzero denominators and solve for a.",
+      ta: "செங்குத்து மாற்றத்தைக் கிடைமட்ட மாற்றத்தால் வகுத்த மதிப்பைக் குறை அரைக்குச் சமப்படுத்துக. இரு பக்கங்களையும் பூச்சியமற்ற பகுதிகளால் பெருக்கி a-ஐக் காண்க."
+    },
+    verify: {
+      en: "At a equal to 8.5, moving 11 units right produces a decrease of 5.5 units. The slope is negative one half.",
+      ta: "a-இன் மதிப்பு 8.5 எனில் வலப்புறம் 11 அலகுகள் நகரும்போது உயரம் 5.5 அலகுகள் குறையும். சாய்வு குறை அரை."
+    },
+    historicalMarks: 2,
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Use the given negative slope", ta: "கொடுக்கப்பட்ட குறைச் சாய்வைப் பயன்படுத்துதல்" } },
+      { indexes: [1, 2], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-2-q8': {
+    understand: {
+      en: "The first line is fixed and has a finite, nonzero slope. The second line has a fixed vertical change of 12 and unknown horizontal change.",
+      ta: "முதல் கோட்டின் வரையறுக்கப்பட்ட சாய்வு பூச்சியமல்ல. இரண்டாம் கோட்டில் செங்குத்து மாற்றம் 12. கிடைமட்ட மாற்றம் தெரியாது."
+    },
+    plan: {
+      en: "Find the two slopes using their endpoint differences. Their product must be −1, so derive and solve an equation for the unknown horizontal coordinate.",
+      ta: "முனைப்புள்ளிகளின் ஆயத்தொலை வேறுபாடுகளைக் கொண்டு இரு சாய்வுகளையும் கணக்கிடுக. அவற்றின் பெருக்கற்பலன் −1 என அமைத்துத் தெரியாத கிடைமட்ட ஆயத்தொலையைக் காண்க."
+    },
+    verify: {
+      en: "With x equal to 4 the two direction changes are (6, 2) and (−4, 12). Their dot product is −24 plus 24, which is zero.",
+      ta: "x-இன் மதிப்பு 4 எனில் இரு திசை மாற்றங்கள் (6, 2), (−4, 12). ஒத்த உறுப்புகளின் பெருக்கல்களைக் கூட்டினால் −24 உடன் 24 சேர்ந்து பூச்சியமாகிறது."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 2, title: { en: "Apply the perpendicular slope condition", ta: "செங்குத்துக் கோடுகளின் சாய்வு நிபந்தனையைப் பயன்படுத்துதல்" } },
+      { indexes: [2], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-2-q9-i': {
+    understand: {
+      en: "The task is to locate a pair of triangle sides meeting at a right angle.",
+      ta: "முக்கோணத்தின் இரு பக்கங்கள் செங்கோணத்தில் சந்திக்கும் முனையைக் கண்டறிய வேண்டும்."
+    },
+    plan: {
+      en: "Compare the slopes of AB and AC, which both start at A. Their product of −1 proves perpendicularity.",
+      ta: "A-இல் தொடங்கும் AB, AC பக்கங்களின் சாய்வுகளை ஒப்பிடுக. அவற்றின் பெருக்கற்பலன் −1 எனில் அவை செங்குத்தானவை."
+    },
+    verify: {
+      en: "The squared lengths of AB and AC are 2 and 18. Their sum 20 is the squared length of BC, verifying the right angle at A.",
+      ta: "AB, AC நீளங்களின் வர்க்கங்கள் 2, 18. அவற்றின் கூட்டுத்தொகை 20 என்பது BC நீளத்தின் வர்க்கம். எனவே A-இல் செங்கோணம் உறுதியாகிறது."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 2, title: { en: "Find the right angle at A", ta: "A-இல் செங்கோணம் இருப்பதைக் காட்டுதல்" } },
+      { indexes: [2], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-2-q9-ii': {
+    understand: {
+      en: "Sides MN and LN meet at N. Their directions can be compared without first finding their lengths.",
+      ta: "MN, LN பக்கங்கள் N-இல் சந்திக்கின்றன. பக்க நீளங்களைக் கணக்கிடாமலேயே அவற்றின் திசைகளை ஒப்பிடலாம்."
+    },
+    plan: {
+      en: "Use the coordinate differences for both sides. Negative reciprocal slopes put the right angle at their common vertex.",
+      ta: "இரு பக்கங்களுக்கும் ஆயத்தொலை வேறுபாடுகளைப் பயன்படுத்துக. சாய்வுகள் குறியெதிர்த் தலைகீழிகள் எனில் பொதுவான முனையில் செங்கோணம் அமையும்."
+    },
+    verify: {
+      en: "The squared lengths of MN and LN are 40 and 90. Their sum 130 is the squared length of LM, confirming the right angle at N.",
+      ta: "MN, LN நீளங்களின் வர்க்கங்கள் 40, 90. கூட்டுத்தொகை 130 என்பது LM நீளத்தின் வர்க்கம். எனவே N-இல் செங்கோணம் உறுதியாகிறது."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 2, title: { en: "Find the right angle at N", ta: "N-இல் செங்கோணம் இருப்பதைக் காட்டுதல்" } },
+      { indexes: [2], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-2-q10': {
+    understand: {
+      en: "The named quadrilateral has two distinct pairs of opposite sides. Both pairs must be parallel.",
+      ta: "கொடுக்கப்பட்ட நாற்கரத்தில் இரு வெவ்வேறு எதிர்ப்பக்கச் சோடிகள் உள்ளன. இரு சோடிகளும் இணையாக இருக்க வேண்டும்."
+    },
+    plan: {
+      en: "Compare AB with CD and BC with DA. Each pair of equal slopes gives one pair of parallel opposite sides.",
+      ta: "AB-ஐ CD-உடனும் BC-ஐ DA-உடனும் ஒப்பிடுக. சமச் சாய்வுகளைக் கொண்ட ஒவ்வொரு சோடியும் இணையான எதிர்ப்பக்கங்களைத் தருகிறது."
+    },
+    verify: {
+      en: "The diagonals AC and BD both have midpoint (2.5, 0.5). This independent midpoint test also confirms a parallelogram.",
+      ta: "AC, BD மூலைவிட்டங்கள் இரண்டிற்கும் நடுப்புள்ளி (2.5, 0.5). இந்தத் தனியான நடுப்புள்ளிச் சோதனையும் அது இணைகரம் என்பதை உறுதிசெய்கிறது."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 2, title: { en: "Show both pairs of opposite sides are parallel", ta: "இரு எதிர்ப்பக்கச் சோடிகளும் இணை எனக் காட்டுதல்" } },
+      { indexes: [2], marks: 2 }
+    ]
+  },
+  'c10-5-ex5-2-q11': {
+    understand: {
+      en: "The three known vertices specify two endpoints of AC and one endpoint of BD.",
+      ta: "தெரிந்த மூன்று முனைப்புள்ளிகள் AC-இன் இரு முனைகளையும் BD-இன் ஒரு முனையையும் தருகின்றன."
+    },
+    plan: {
+      en: "The diagonals of a parallelogram bisect one another. Set their two midpoint coordinates equal and solve one equation for each missing coordinate.",
+      ta: "இணைகரத்தின் மூலைவிட்டங்கள் ஒன்றையொன்று இருசமமாக வெட்டும். இரு நடுப்புள்ளிகளின் ஒத்த ஆயத்தொலைகளைச் சமப்படுத்தி ஒவ்வொரு தெரியாத ஆயத்தொலைக்கும் தீர்வு காண்க."
+    },
+    verify: {
+      en: "With D at (5, 2), AD and BC are both rightward horizontal displacements of 3. AB and DC both have displacement (−4, −5).",
+      ta: "D என்பது (5, 2) எனில் AD, BC இரண்டும் வலப்புறம் 3 அலகுகள் நகர்கின்றன. AB, DC இரண்டிற்கும் இடப்பெயர்ச்சி (−4, −5)."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Equate the diagonal midpoints and solve", ta: "மூலைவிட்ட நடுப்புள்ளிகளைச் சமப்படுத்தித் தீர்த்தல்" } },
+      { indexes: [2], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-2-q12': {
+    understand: {
+      en: "AB and CD are horizontal. The printed vertex order also needs checking: a trapezium has a simple boundary with no crossing sides.",
+      ta: "AB, CD கிடைமட்டமானவை. அச்சிட்ட முனை வரிசையையும் சோதிக்க வேண்டும். சரிவகத்தின் பக்கங்கள் ஒன்றையொன்று குறுக்கிடாமல் எளிய எல்லையை அமைக்க வேண்டும்."
+    },
+    plan: {
+      en: "Compare horizontal sides first. Solve for the intersection of BC and DA in the printed order. Then check the nonparallel legs in the simple order ABDC.",
+      ta: "முதலில் கிடைமட்டப் பக்கங்களை ஒப்பிடுக. அச்சிட்ட வரிசையில் BC, DA-வின் வெட்டுப்புள்ளியைக் காண்க. பிறகு குறுக்கிடாத ABDC வரிசையில் மற்ற இரு பக்கங்களும் இணையற்றவை எனச் சோதிக்கவும்."
+    },
+    verify: {
+      en: "The intersection has horizontal coordinate 6, strictly inside both printed crossing segments. Connecting the right-hand top and right-hand bottom points in ABDC avoids the crossing.",
+      ta: "வெட்டுப்புள்ளியின் கிடைமட்ட ஆயத்தொலை 6. அது குறுக்கிடும் இரு கோட்டுத்துண்டுகளின் உள்ளேயும் உள்ளது. ABDC வரிசையில் வலப்புற மேல், கீழ்ப் புள்ளிகளை இணைத்தால் குறுக்கீடு நீங்கும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Check the printed order and the corrected boundary", ta: "அச்சிட்ட வரிசையையும் திருத்தப்பட்ட எல்லையையும் சோதித்தல்" } },
+      { indexes: [1], marks: 1 },
+      { indexes: [2], marks: 1 }
+    ]
+  },
+  'c10-5-ex5-2-q13': {
+    understand: {
+      en: "The new quadrilateral is formed by joining the midpoints of four consecutive sides of the original quadrilateral.",
+      ta: "மூல நாற்கரத்தின் அடுத்தடுத்த நான்கு பக்கங்களின் நடுப்புள்ளிகளை இணைத்துப் புதிய நாற்கரம் அமைக்கப்படுகிறது."
+    },
+    plan: {
+      en: "Average the endpoint coordinates for each side. Then compare the slopes of opposite sides of the new quadrilateral.",
+      ta: "ஒவ்வொரு பக்கத்திற்கும் முனைப்புள்ளி ஆயத்தொலைகளின் சராசரியைக் காண்க. பிறகு புதிய நாற்கரத்தின் எதிர்ப்பக்கங்களின் சாய்வுகளை ஒப்பிடுக."
+    },
+    verify: {
+      en: "By the triangle midpoint theorem, PQ and SR are each parallel to AC, and QR and PS are each parallel to BD. This gives the same two pairs of parallel sides.",
+      ta: "முக்கோண நடுப்புள்ளித் தேற்றத்தின்படி PQ, SR இரண்டும் AC-க்கு இணை. QR, PS இரண்டும் BD-க்கு இணை. எனவே அதே இரு இணை எதிர்ப்பக்கச் சோடிகள் கிடைக்கின்றன."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 2, title: { en: "Find the midpoints and compare opposite directions", ta: "நடுப்புள்ளிகளைக் கண்டறிந்து எதிர்ப்பக்கத் திசைகளை ஒப்பிடுதல்" } },
+      { indexes: [2], marks: 2 }
+    ]
+  },
   'c10-5-ex5-5-q1': {
     understand: {
       en: "Two vertices lie on the horizontal axis and the third is five units below it.",

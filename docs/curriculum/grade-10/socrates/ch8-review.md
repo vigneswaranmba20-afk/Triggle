@@ -69,3 +69,9 @@ All 29 routes have bilingual overlays. The original figure assets are retained. 
 Inspected English printed pp. 306–309 (PDF pp. 312–315) and Tamil printed pp. 314–318 (PDF pp. 320–324), including the solution continuations. The direct centred sums for Examples 8.4, 8.7 and 8.8 are 56, 1050 and 30 respectively. A direct raw square sum gives 1401.22 for 8.5 and 13333 for 8.6. These checks independently recover the displayed variances.
 
 Example 8.5 rounds to 2.9 cm to one decimal place. Example 8.7 gives 11.46 when rounded at the end. Both printed books show 11.45 after rounding the coded standard deviation to 2.29 before multiplying by five. Both conventions are explained using the same exact radical. No historical total applies to these five routes.
+
+## Worked Examples 8.9–8.16
+
+Compared English printed pp. 310–313 and 315–316 (PDF pp. 316–319 and 321–322) and Tamil printed pp. 318–322 and 325 (PDF pp. 324–328 and 331). The cited ranges include page continuations of the scaling, grouped-data and correction examples. Example 8.16 asks which variation is greater in English and which measure is more consistent in Tamil. The overlay answers both from the same coefficients.
+
+The five scaled values in 8.9 have deviations four times as large. The result in 8.10 was checked by directly averaging squared deviations for the first three natural numbers, and algebraically by reducing the difference of the two mean-square terms. ECHO supports its five-mark total. The raw weighted square sums 4012, 2160 and 86975 independently check the grouped methods in 8.11–8.13. ECHO also supports the five-mark total in 8.12. For 8.14, correcting deviations about 10 gives a mean shift of one and the variance 35. For 8.15, multiplying three sixteenths by 25.6 gives 4.8. Exact cross-multiplication checks the relative variation of weights and heights in 8.16.

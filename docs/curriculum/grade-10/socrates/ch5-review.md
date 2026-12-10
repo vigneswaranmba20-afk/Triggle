@@ -1,6 +1,6 @@
 # Chapter 5 · Coordinate Geometry
 
-Thirty-five routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
+Fifty-two routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
 
 The revised 2025 books are the English PDF with Drive ID `13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of` and the Tamil PDF with Drive ID `1BLAJHjMzbBuYesS2qL6NDEl7Tf3xmNBC`. The source hashes are recorded in the [edition manifest](../trace/g10-2025-complete-inventory.json).
 
@@ -37,3 +37,16 @@ All 18 source subparts now have overlays. The following 14 routes were checked a
 | Q9–Q11(iii) | 212 / 218 | 219 / 225 | Q9: the outer triangular pieces total 212, and the square pool has area 90. Q10: a base of 12 and height 10 give area 60, exactly ten 6-square-foot buckets. Q11(i–ii): horizontal bases of length 3 and heights 2.5 and 2 give areas 3.75 and 3. Q11(iii): splitting along BE gives double areas 12.5 and 15.25, for exact area 13.875. |
 
 Existing SVGs for Q5(i–ii), Q8, Q9 and Q11(i–iii) retain the checked coordinates; the Q9 and Q11 figure labels were compared directly with the source page images. The exact historical totals are 5 marks for Q5(i), Q5(ii) and Q6, and 2 marks for Q7. Other allocations in the additional routes are suggested practice marks. The exact-rational substitutions, determinant checks and diagonal subdivisions above were verified locally.
+
+## Exercise 5.2
+
+All 17 subparts were checked on the 2025 English printed pp. 220–221 (PDF pp. 226–227) and Tamil printed pp. 227–228 (PDF pp. 233–234). The [Exercise 5.2 fidelity manifest](../../../../site/data/textbook-fidelity/g10-ch5-ex5-2.json) gives the page per route. The [TRACE inventory](../trace/g10-2025-complete-inventory.json) has a stale Tamil locator (PDF p. 230). Exact March 2025 Q21 evidence supplies 2 historical marks for Q7. Other allocations are suggested practice marks.
+
+| Routes | Independent checks |
+| --- | --- |
+| Q1(i–ii), Q2(i–ii), Q3(i–ii) | Vertical and horizontal coordinate differences give undefined and zero slopes respectively. An isosceles right triangle gives inclination 45° at slope 1. For Q3(i), multiplying the slope by the run gives the original rise. For Q3(ii), the midpoint is the origin, and the slope from it to the first point agrees with the two-point formula wherever sine is nonzero. |
+| Q4–Q8 | Q4: the computed midpoint and direction slope 3 give a zero dot product. Q5: direction changes are proportional. Q6: the three resulting points have y − x constant. Q7: the resulting vertical change is −5.5 over horizontal change 11. Q8: the two displacement vectors have zero dot product. |
+| Q9(i–ii), Q10–Q11 | Q9: the squared side lengths satisfy the Pythagorean theorem with the indicated right-angle vertices. Q10 and Q11: opposite sides and diagonal midpoints independently agree with parallelogram geometry. |
+| Q12–Q13 | Q12: the two non-adjacent printed sides BC and DA meet at (6, −25/4), inside both segments, so the literal ABCD claim fails in both source editions. The existing canonical explanation and SOCRATES copy distinguish that from the valid corrected order ABDC. Q13: the triangle midpoint theorem and diagonal midpoint equality confirm the four midpoints form a parallelogram. |
+
+The existing diagram coordinates for Q9, Q10, Q12 and Q13 support the checked geometries. For Q12 the existing SVG records the corrected boundary and the crossed printed order. No textbook question or figure asset was edited in this batch.
