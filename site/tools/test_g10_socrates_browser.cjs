@@ -10,6 +10,10 @@ const pilot = [
   'c10-1-1-6-q6', 'c10-1-example-1-10', 'c10-8-ex8-5-q2'
 ];
 const mobileWidths = [320, 360, 390, 412];
+const figureRoutes = new Set([
+  'c10-1-example-1-10', 'c10-8-ex8-4-q6',
+  'c10-8-example-8-17', 'c10-8-example-8-22', 'c10-8-example-8-24'
+]);
 
 async function check(page, id, data, { width, figure } = {}) {
   const lesson = page.locator('#lessonCard');
@@ -99,7 +103,7 @@ async function main() {
         for (const id of ids) {
           try {
             await page.goto(`${app.base}/index.html?class=10&question=${id}`, { waitUntil: 'domcontentloaded' });
-            await check(page, id, overlays.get(id), { width, figure: ['c10-1-example-1-10', 'c10-8-ex8-4-q6'].includes(id) });
+            await check(page, id, overlays.get(id), { width, figure: figureRoutes.has(id) });
             const route = inventory.get(id);
             if (route.historicalTags.length) {
               const history = page.locator('#lessonCard > .exam-metadata');

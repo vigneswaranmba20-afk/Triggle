@@ -91,6 +91,17 @@
       return panel(175,`${title} (${first})`,segment(51,86,116,86)+leaves+node(51,86)+node(116,86)+text(116,68,first));
     }).join('');
   }
+  function dieAndCoin(lang,title) {
+    const columns = lang==='ta'?['பகடை','நாணயம்']:['Die','Coin'];
+    let body = text(142,21,columns[0])+text(264,21,columns[1])+node(38,155);
+    for (let face=1;face<=6;face++) {
+      const y = 54+40*(face-1);
+      body += segment(38,155,122,y)+text(142,y,face)+
+        segment(159,y,240,y-10)+segment(159,y,240,y+10)+
+        text(264,y-10,'H')+text(264,y+10,'T');
+    }
+    return panel(284,title,body);
+  }
   function spinner(title) {
     const center = [180,113], radius=91;
     const pos = (degrees,r) => [center[0]+r*Math.sin(degrees*Math.PI/180),center[1]-r*Math.cos(degrees*Math.PI/180)];
@@ -264,6 +275,8 @@
       'விளிம்பு நீளம் ℓ கொண்ட கனசதுரத்தின் மேல் முகத்தில் ℓ விட்டம் கொண்ட அரைக்கோளக் குழி உள்ளது.',(_,title)=>cubeCavity(title)],
     'c10-8-example-8-17': ['Two dice. Each of the six first-roll values leads to six possible ordered outcomes.',
       'இரு பகடைகள். முதற்பகடையின் ஆறு மதிப்புகளில் ஒவ்வொன்றிலிருந்தும் ஆறு வரிசைப்படுத்தப்பட்ட விளைவுகள் கிடைக்கும்.',(_,title)=>dice(title)],
+    'c10-8-example-8-22': ['Each of six die faces branches to heads (H) and tails (T), making 12 outcomes.',
+      'பகடையின் ஆறு முகங்களில் ஒவ்வொன்றும் தலை (H), பூ (T) என்று கிளை பிரிந்து 12 விளைவுகளைத் தருகிறது.',dieAndCoin],
     'c10-8-example-8-24': ['A spinner with twelve equal sectors numbered 1 to 12.',
       '1 முதல் 12 வரை எண்ணிடப்பட்ட பன்னிரண்டு சம வட்டக்கோணப் பகுதிகள் கொண்ட சுழலி.',(_,title)=>spinner(title)]
   };
