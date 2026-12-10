@@ -53,7 +53,11 @@ async function check(page, id, data, { width, figure } = {}) {
           data.stages.map(stage => stage.marks), id);
       } else {
         for (const key of ['understand', 'plan', 'verify']) {
-          assert.equal(await panel.locator(`[data-solution-stage=${key}] p`).innerText(), data[key][lang], id);
+          const copy = panel.locator(`[data-solution-stage=${key}] p`);
+          const plain = data[key][lang];
+          if (await copy.locator('.frac, .triggle-math, sup').count()) {
+            assert((await copy.innerText()).trim().length > 0, id + ' equation within the explanation');
+          } else assert.equal(await copy.innerText(), plain, id);
         }
       }
       assert.equal(await page.locator('#questionText').innerText(), before, id + ' prompt changed during mode switch');

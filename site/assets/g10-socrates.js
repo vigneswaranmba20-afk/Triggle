@@ -16,6 +16,14 @@
     return window['TriggleG10SocratesChapter' + item.chapter]?.[item.id] || null;
   }
 
+  function formatExplanation(text) {
+    // Preserve prose and unit ratios. An explicit numeric fraction uses the
+    // existing inline fraction syntax, and the renderer escapes the copy.
+    const notation = text.replace(/(^|[^\p{L}\d/])([−-]?\d+)\/(\d+)(?![\p{L}\d/])/gu,
+      (_, before, numerator, denominator) => `${before}[[${numerator}|${denominator}]]`);
+    return window.TriggleNotation.render(notation);
+  }
+
   function mount({ record, region, list, lang, steps, buildStep, appendAnswer, onModeChange }) {
     const ta = lang === 'ta';
     const t = (en, tamil) => ta ? tamil : en;
@@ -52,7 +60,9 @@
     function explanation(title, copy, key) {
       const item = node('li', '', 'vp-stage');
       item.dataset.solutionStage = key;
-      item.append(node('h3', title), node('p', copy[lang]));
+      const paragraph = node('p');
+      paragraph.innerHTML = formatExplanation(copy[lang]);
+      item.append(node('h3', title), paragraph);
       return item;
     }
 
