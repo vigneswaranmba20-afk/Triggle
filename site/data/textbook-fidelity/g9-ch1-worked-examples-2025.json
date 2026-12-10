@@ -1,0 +1,734 @@
+{
+  "schemaVersion": 1,
+  "scope": "Grade 9, Set Language, Worked Examples 1.1–1.35",
+  "edition": "2025 revised",
+  "reviewedOn": "2026-12-10",
+  "verification": "English and Tamil question text, notation and given figures were compared with the original PDF page images. Spacing and typographic math glyphs are normalized for the web.",
+  "source": {
+    "en": {
+      "driveId": "1WxLnjLPhAGkTylUHNFvh8UL34Z8eqC4J",
+      "fileName": "Class_9_Mathematics_English_2025_Edition-www.tntextbooks.in.pdf",
+      "sha256": "e6890ec79f4ad09c42f4829f0a14f4fbc3c6814887c4ba14f2b3fa559638c037"
+    },
+    "ta": {
+      "driveId": "1gp6z1UOuqoH6MCuZt_qNi492R3vZUWaj",
+      "fileName": "Class_9_Mathematics_Tamil_2025_Edition-www.tntextbooks.in.pdf",
+      "sha256": "f1ca8c449f3af848edd7ef844f47ebcf4b7f0c8ef2cb4a8a1ded32687c2e1303"
+    }
+  },
+  "tamilEditorial": "pending",
+  "items": [
+    {
+      "id": "c9-1-example-1-1",
+      "exampleNumber": "1.1",
+      "subparts": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v"
+      ],
+      "sourcePages": {
+        "en": {
+          "printed": 3,
+          "pdf": 9
+        },
+        "ta": {
+          "printed": 3,
+          "pdf": 9
+        }
+      },
+      "textbookPrompt": {
+        "en": "Consider the set A = {Ashwin, Murali Vijay, Vijay Shankar, Badrinath}. Fill in the blanks with the appropriate symbol ∈ or ∉. (i) Murali Vijay ______ A. (ii) Ashwin ______ A. (iii) Badrinath ______ A. (iv) Ganguly ______ A. (v) Tendulkar ______ A",
+        "ta": "A = {அஸ்வின், முரளிவிஜய், விஜய்சங்கர், பத்ரிநாத்}. கோடிட்ட இடங்களை ∈ அல்லது ∉ என்ற பொருத்தமான குறியிட்டு நிரப்புக. (i) முரளிவிஜய் ______ A. (ii) அஸ்வின் ______ A. (iii) பத்ரிநாத் ______ A. (iv) கங்குலி ______ A. (v) டெண்டுல்கர் ______ A."
+      }
+    },
+    {
+      "id": "c9-1-example-1-2",
+      "exampleNumber": "1.2",
+      "subparts": [
+        "i",
+        "ii"
+      ],
+      "sourcePages": {
+        "en": {
+          "printed": 4,
+          "pdf": 10
+        },
+        "ta": {
+          "printed": 5,
+          "pdf": 11
+        }
+      },
+      "textbookPrompt": {
+        "en": "Write the set of letters of the following words in Roster form (i) ASSESSMENT (ii) PRINCIPAL",
+        "ta": "பின்வரும் சொற்களிலுள்ள எழுத்துக்களின் கணத்தைப் பட்டியல் முறையில் எழுதுக (i) ASSESSMENT (ii) PRINCIPAL"
+      }
+    },
+    {
+      "id": "c9-1-example-1-3",
+      "exampleNumber": "1.3",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 7,
+          "pdf": 13
+        },
+        "ta": {
+          "printed": 8,
+          "pdf": 14
+        }
+      },
+      "textbookPrompt": {
+        "en": "If A = {1, 2, 3, 4, 5, 7, 9, 11}, find n(A).",
+        "ta": "A = {1, 2, 3, 4, 5, 7, 9, 11} எனில் n(A) காண்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-4",
+      "exampleNumber": "1.4",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 7,
+          "pdf": 13
+        },
+        "ta": {
+          "printed": 8,
+          "pdf": 14
+        }
+      },
+      "textbookPrompt": {
+        "en": "Are P = {x : −3 ≤ x ≤ 0, x ∈ ℤ} and Q = The set of all prime factors of 210, equivalent sets?",
+        "ta": "P = {x : −3 ≤ x ≤ 0, x ∈ ℤ} மற்றும் Q = 210 என்ற எண்ணின் பகாக் காரணிகளின் தொகுப்பு, இவை இரண்டும் சமான கணங்களா?"
+      }
+    },
+    {
+      "id": "c9-1-example-1-5",
+      "exampleNumber": "1.5",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 8,
+          "pdf": 14
+        },
+        "ta": {
+          "printed": 9,
+          "pdf": 15
+        }
+      },
+      "textbookPrompt": {
+        "en": "Are A = {x : x ∈ ℕ, 4 ≤ x ≤ 8} and B = {4, 5, 6, 7, 8} equal sets?",
+        "ta": "A = {x : x ∈ ℕ, 4 ≤ x ≤ 8} மற்றும் B = {4, 5, 6, 7, 8} என்பது சம கணங்களா என ஆராய்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-6",
+      "exampleNumber": "1.6",
+      "subparts": [
+        "i",
+        "ii"
+      ],
+      "sourcePages": {
+        "en": {
+          "printed": 9,
+          "pdf": 15
+        },
+        "ta": {
+          "printed": 10,
+          "pdf": 16
+        }
+      },
+      "textbookPrompt": {
+        "en": "Insert the appropriate symbol ⊆ or ⊈ in each blank to make a true statement. (i) {10, 20, 30} ______ {10, 20, 30, 40} (ii) {p, q, r} ______ {w, x, y, z}",
+        "ta": "கோடிட்ட இடங்களில் ⊆ அல்லது ⊈ எனத் தகுந்த குறியிட்டு நிரப்புக. (i) {10, 20, 30} ______ {10, 20, 30, 40} (ii) {p, q, r} ______ {w, x, y, z}"
+      }
+    },
+    {
+      "id": "c9-1-example-1-7",
+      "exampleNumber": "1.7",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 9,
+          "pdf": 15
+        },
+        "ta": {
+          "printed": 10,
+          "pdf": 16
+        }
+      },
+      "textbookPrompt": {
+        "en": "Write all the subsets of A = {a, b}.",
+        "ta": "A = {a, b} என்ற கணத்தின் உட்கணங்களை எழுதுக."
+      }
+    },
+    {
+      "id": "c9-1-example-1-8",
+      "exampleNumber": "1.8",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 10,
+          "pdf": 16
+        },
+        "ta": {
+          "printed": 11,
+          "pdf": 17
+        }
+      },
+      "textbookPrompt": {
+        "en": "Verify whether A = {20, 22, 23, 24} and B = {25, 30, 40, 45} are disjoint sets.",
+        "ta": "A = {20, 22, 23, 24} B = {25, 30, 40, 45} என்பவை வெட்டாக்கணங்களா என ஆராய்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-9",
+      "exampleNumber": "1.9",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 11,
+          "pdf": 17
+        },
+        "ta": {
+          "printed": 12,
+          "pdf": 18
+        }
+      },
+      "textbookPrompt": {
+        "en": "Find the number of subsets and the number of proper subsets of a set X = {a, b, c, x, y, z}.",
+        "ta": "X = {a, b, c, x, y, z} என்ற கணத்தின் உட்கணங்களின் எண்ணிக்கையையும், தகு உட்கணங்களின் எண்ணிக்கையையும் காண்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-10",
+      "exampleNumber": "1.10",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 13,
+          "pdf": 19
+        },
+        "ta": {
+          "printed": 15,
+          "pdf": 21
+        }
+      },
+      "textbookPrompt": {
+        "en": "If U = {c, d, e, f, g, h, i, j} and A = {c, d, g, j}, find A′.",
+        "ta": "U = {c, d, e, f, g, h, i, j} மற்றும் A = {c, d, g, j} எனில், A′ காண்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-11",
+      "exampleNumber": "1.11",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 14,
+          "pdf": 20
+        },
+        "ta": {
+          "printed": 16,
+          "pdf": 22
+        }
+      },
+      "textbookPrompt": {
+        "en": "If P = {m, n} and Q = {m, i, j}, then, represent P and Q in Venn diagram and hence find P ∪ Q.",
+        "ta": "P = {m, n} மற்றும் Q = {m, i, j} எனில், P மற்றும் Q என்ற கணங்களை வென் படத்தில் குறித்து, அதன் மூலம் P ∪ Q காண்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-12",
+      "exampleNumber": "1.12",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 15,
+          "pdf": 21
+        },
+        "ta": {
+          "printed": 17,
+          "pdf": 23
+        }
+      },
+      "textbookPrompt": {
+        "en": "Let A = {x : x is an even natural number and 1 < x ≤ 12} and B = {x : x is a multiple of 3, x ∈ ℕ and x ≤ 12} be two sets. Find A ∩ B.",
+        "ta": "A = {x : x ஓர் இரட்டை இயல் எண் மற்றும் 1 < x ≤ 12}, B = {x : x ஆனது 3 இன் மடங்கு, x ∈ ℕ மற்றும் x ≤ 12} A ∩ B காண்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-13",
+      "exampleNumber": "1.13",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 15,
+          "pdf": 21
+        },
+        "ta": {
+          "printed": 17,
+          "pdf": 23
+        }
+      },
+      "textbookPrompt": {
+        "en": "If A = {2, 3} and C = { }, find A ∩ C.",
+        "ta": "A = {2, 3} மற்றும் C = { } எனில், A ∩ C காண்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-14",
+      "exampleNumber": "1.14",
+      "subparts": [
+        "i",
+        "ii"
+      ],
+      "sourcePages": {
+        "en": {
+          "printed": 16,
+          "pdf": 22
+        },
+        "ta": {
+          "printed": 18,
+          "pdf": 24
+        }
+      },
+      "textbookPrompt": {
+        "en": "If A = {−3, −2, 1, 4} and B = {0, 1, 2, 4}, find (i) A − B (ii) B − A.",
+        "ta": "A = {−3, −2, 1, 4} மற்றும் B = {0, 1, 2, 4} எனில், (i) A − B (ii) B − A ஐக் காண்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-15",
+      "exampleNumber": "1.15",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 16,
+          "pdf": 22
+        },
+        "ta": {
+          "printed": 19,
+          "pdf": 25
+        }
+      },
+      "textbookPrompt": {
+        "en": "If A = {6, 7, 8, 9} and B = {8, 10, 12}, find A Δ B.",
+        "ta": "A = {6, 7, 8, 9} மற்றும் B = {8, 10, 12} எனில், A Δ B காண்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-16",
+      "exampleNumber": "1.16",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 17,
+          "pdf": 23
+        },
+        "ta": {
+          "printed": 19,
+          "pdf": 25
+        }
+      },
+      "textbookPrompt": {
+        "en": "Represent A Δ B through Venn diagram.",
+        "ta": "A Δ B ஐ வென்படம் மூலம் வரைக."
+      }
+    },
+    {
+      "id": "c9-1-example-1-17",
+      "exampleNumber": "1.17",
+      "subparts": [
+        "i",
+        "ii",
+        "iii",
+        "iv",
+        "v",
+        "vi",
+        "vii"
+      ],
+      "sourcePages": {
+        "en": {
+          "printed": 17,
+          "pdf": 23
+        },
+        "ta": {
+          "printed": 19,
+          "pdf": 25
+        }
+      },
+      "textbookPrompt": {
+        "en": "From the given Venn diagram, write the elements of (i) A (ii) B (iii) A − B (iv) B − A (v) A′ (vi) B′ (vii) U",
+        "ta": "அருகில் உள்ள படத்தில் இருந்து பின்வருவனவற்றைக் காண்க (i) A (ii) B (iii) A − B (iv) B − A (v) A′ (vi) B′ (vii) U"
+      }
+    },
+    {
+      "id": "c9-1-example-1-18",
+      "exampleNumber": "1.18",
+      "subparts": [
+        "i",
+        "ii",
+        "iii"
+      ],
+      "sourcePages": {
+        "en": {
+          "printed": 17,
+          "pdf": 23
+        },
+        "ta": {
+          "printed": 20,
+          "pdf": 26
+        }
+      },
+      "textbookPrompt": {
+        "en": "Draw Venn diagram and shade the region representing the following sets (i) A′ (ii) (A − B)′ (iii) (A ∪ B)′",
+        "ta": "வென்படம் வரைந்து, பின்வரும் கணச் செயல்களை வென்படத்தில் குறிக்கவும். (i) A′ (ii) (A − B)′ (iii) (A ∪ B)′"
+      }
+    },
+    {
+      "id": "c9-1-example-1-19",
+      "exampleNumber": "1.19",
+      "subparts": [
+        "i",
+        "ii"
+      ],
+      "sourcePages": {
+        "en": {
+          "printed": 20,
+          "pdf": 26
+        },
+        "ta": {
+          "printed": 22,
+          "pdf": 28
+        }
+      },
+      "textbookPrompt": {
+        "en": "If A = {b, e, f, g} and B = {c, e, g, h}, then verify the commutative property of (i) union of sets (ii) intersection of sets.",
+        "ta": "A = {b, e, f, g} மற்றும் B = {c, e, g, h} எனில், (i) கணங்களின் சேர்ப்பு (ii) கணங்களின் வெட்டுக்கான பரிமாற்றுப் பண்புகளைச் சரிபார்க்கவும்."
+      }
+    },
+    {
+      "id": "c9-1-example-1-20",
+      "exampleNumber": "1.20",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 21,
+          "pdf": 27
+        },
+        "ta": {
+          "printed": 24,
+          "pdf": 30
+        }
+      },
+      "textbookPrompt": {
+        "en": "If A = {−1/2, 0, 1/4, 3/4, 2}, B = {0, 1/4, 3/4, 2, 5/2} and C = {−1/2, 1/4, 1, 2, 5/2}, then verify A ∩ (B ∩ C) = (A ∩ B) ∩ C.",
+        "ta": "A = {−1/2, 0, 1/4, 3/4, 2}, B = {0, 1/4, 3/4, 2, 5/2} மற்றும் C = {−1/2, 1/4, 1, 2, 5/2} எனில், A ∩ (B ∩ C) = (A ∩ B) ∩ C என்பதைச் சரிபார்க்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-21",
+      "exampleNumber": "1.21",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 23,
+          "pdf": 29
+        },
+        "ta": {
+          "printed": 25,
+          "pdf": 31
+        }
+      },
+      "textbookPrompt": {
+        "en": "If A = {0, 2, 4, 6, 8}, B = {x : x is a prime number and x < 11} and C = {x : x ∈ ℕ and 5 ≤ x < 9} then verify A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C).",
+        "ta": "A = {0, 2, 4, 6, 8}, B = {x : x ஒரு பகா எண் மற்றும் x < 11} மற்றும் C = {x : x ∈ ℕ மற்றும் 5 ≤ x < 9} எனில், A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C) என்பதைச் சரிபார்க்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-22",
+      "exampleNumber": "1.22",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 23,
+          "pdf": 29
+        },
+        "ta": {
+          "printed": 25,
+          "pdf": 31
+        }
+      },
+      "textbookPrompt": {
+        "en": "Verify A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C) using Venn diagrams.",
+        "ta": "வென்படங்களைப் பயன்படுத்தி A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C) என்பதைச் சரிபார்க்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-23",
+      "exampleNumber": "1.23",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 25,
+          "pdf": 31
+        },
+        "ta": {
+          "printed": 27,
+          "pdf": 33
+        }
+      },
+      "textbookPrompt": {
+        "en": "Verify A − (B ∪ C) = (A − B) ∩ (A − C) using Venn diagrams.",
+        "ta": "வென்படங்களைப் பயன்படுத்தி A − (B ∪ C) = (A − B) ∩ (A − C) என்பதைச் சரிபார்க்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-24",
+      "exampleNumber": "1.24",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 25,
+          "pdf": 31
+        },
+        "ta": {
+          "printed": 27,
+          "pdf": 33
+        }
+      },
+      "textbookPrompt": {
+        "en": "If P = {x : x ∈ 𝕎 and 0 < x < 10}, Q = {x : x = 2n + 1, n ∈ 𝕎 and n < 5} and R = {2, 3, 5, 7, 11, 13}, then verify P − (Q ∩ R) = (P − Q) ∪ (P − R)",
+        "ta": "P = {x : x ∈ 𝕎 மற்றும் 0 < x < 10}, Q = {x : x = 2n + 1, n ∈ 𝕎 மற்றும் n < 5} மற்றும் R = {2, 3, 5, 7, 11, 13} எனில், P − (Q ∩ R) = (P − Q) ∪ (P − R) என்பதைச் சரிபார்க்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-25",
+      "exampleNumber": "1.25",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 26,
+          "pdf": 32
+        },
+        "ta": {
+          "printed": 28,
+          "pdf": 34
+        }
+      },
+      "textbookPrompt": {
+        "en": "Verify (A ∪ B)′ = A′ ∩ B′ using Venn diagrams.",
+        "ta": "வென்படங்களைப் பயன்படுத்திச் சரிபார் : (A ∪ B)′ = A′ ∩ B′"
+      }
+    },
+    {
+      "id": "c9-1-example-1-26",
+      "exampleNumber": "1.26",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 27,
+          "pdf": 33
+        },
+        "ta": {
+          "printed": 29,
+          "pdf": 35
+        }
+      },
+      "textbookPrompt": {
+        "en": "If U = {x : x ∈ ℤ, −2 ≤ x ≤ 10}, A = {x : x = 2p + 1, p ∈ ℤ, −1 ≤ p ≤ 4}, B = {x : x = 3q + 1, q ∈ ℤ, −1 ≤ q < 4}, verify De Morgan’s laws for complementation.",
+        "ta": "U = {x : x ∈ ℤ, −2 ≤ x ≤ 10}, A = {x : x = 2p + 1, p ∈ ℤ, −1 ≤ p ≤ 4}, B = {x : x = 3q + 1, q ∈ ℤ, −1 ≤ q < 4} என்ற கணங்களுக்குக் கணநிரப்பிக்கான டி மார்கன் விதிகளைச் சரிபார்க்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-27",
+      "exampleNumber": "1.27",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 29,
+          "pdf": 35
+        },
+        "ta": {
+          "printed": 31,
+          "pdf": 37
+        }
+      },
+      "textbookPrompt": {
+        "en": "From the Venn diagram, verify that n(A ∪ B) = n(A) + n(B) − n(A ∩ B)",
+        "ta": "கொடுக்கப்பட்டுள்ள வென்படத்தில் இருந்து n(A ∪ B) = n(A) + n(B) − n(A ∩ B) என்பதை சரிபார்க்க"
+      }
+    },
+    {
+      "id": "c9-1-example-1-28",
+      "exampleNumber": "1.28",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 29,
+          "pdf": 35
+        },
+        "ta": {
+          "printed": 31,
+          "pdf": 37
+        }
+      },
+      "textbookPrompt": {
+        "en": "If n(A) = 36, n(B) = 10, n(A ∪ B) = 40, and n(A′) = 27 find n(U) and n(A ∩ B).",
+        "ta": "n(A) = 36, n(B) = 10, n(A ∪ B) = 40, மற்றும் n(A′) = 27 எனில், n(U) மற்றும் n(A ∩ B) காண்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-29",
+      "exampleNumber": "1.29",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 30,
+          "pdf": 36
+        },
+        "ta": {
+          "printed": 32,
+          "pdf": 38
+        }
+      },
+      "textbookPrompt": {
+        "en": "Let A = {b, d, e, g, h} and B = {a, e, c, h}. Verify that n(A − B) = n(A) − n(A ∩ B).",
+        "ta": "A = {b, d, e, g, h} மற்றும் B = {a, e, c, h} எனில், n(A − B) = n(A) − n(A ∩ B) என்பதைச் சரிபார்க்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-30",
+      "exampleNumber": "1.30",
+      "subparts": [
+        "i",
+        "ii",
+        "iii"
+      ],
+      "sourcePages": {
+        "en": {
+          "printed": 30,
+          "pdf": 36
+        },
+        "ta": {
+          "printed": 32,
+          "pdf": 38
+        }
+      },
+      "textbookPrompt": {
+        "en": "In a school, all students play either Hockey or Cricket or both. 300 play Hockey, 250 play Cricket and 110 play both games. Find (i) the number of students who play only Hockey. (ii) the number of students who play only Cricket. (iii) the total number of students in the School.",
+        "ta": "ஒரு பள்ளியில் எல்லா மாணவர்களும் வளைகோல்பந்தாட்டம் அல்லது மட்டைப் பந்து அல்லது இரண்டும் விளையாடுகிறார்கள். 300 மாணவர்கள் வளைகோல்பந்தாட்டத்தையும் 250 மாணவர்கள் மட்டைப் பந்து விளையாட்டையும், 110 மாணவர்கள் இரண்டையும் விளையாடுகிறார்கள் எனில் (i) எத்தனை மாணவர்கள் வளைகோல்பந்தாட்டம் மட்டும் விளையாடுகிறார்கள். (ii) எத்தனை மாணவர்கள் மட்டைப் பந்து மட்டும் விளையாடுகிறார்கள். (iii) பள்ளியில் உள்ள மொத்த மாணவர்களின் எண்ணிக்கையைக் காண்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-31",
+      "exampleNumber": "1.31",
+      "subparts": [
+        "i",
+        "ii",
+        "iii"
+      ],
+      "sourcePages": {
+        "en": {
+          "printed": 31,
+          "pdf": 37
+        },
+        "ta": {
+          "printed": 33,
+          "pdf": 39
+        }
+      },
+      "textbookPrompt": {
+        "en": "In a party of 60 people, 35 had Vanilla ice cream, 30 had Chocolate ice cream. All the people had at least one ice cream. Then how many of them had, (i) both Vanilla and Chocolate ice cream. (ii) only Vanilla ice cream. (iii) only Chocolate ice cream.",
+        "ta": "ஒரு விருந்தில் 60 பேர் கலந்து கொண்டனர். அதில் 35 பேர் வெண்ணிலா பனிக்கூழ் (vennila ice cream) மற்றும் 30 பேர் சாக்லேட் பனிக்கூழ் (chocolate ice cream) எடுத்துக்கொண்டனர். பங்கேற்றவர்களில் அனைவரும் குறைந்தபட்சம் ஒரு வகைப் பனிக்கூழையாவது எடுத்துக் கொண்டால், (i) வெண்ணிலா மற்றும் சாக்லேட் என இரண்டு வகைப் பனிக் கூழையும் எடுத்துக்கொண்டவர்கள், (ii) வெண்ணிலா பனிக்கூழ் மட்டும் எடுத்துக்கொண்டவர்கள் மற்றும் (iii) சாக்லேட் பனிக்கூழ் மட்டும் எடுத்துக்கொண்டவர்கள் எண்ணிக்கையைக் காண்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-32",
+      "exampleNumber": "1.32",
+      "subparts": [
+        "i",
+        "ii"
+      ],
+      "sourcePages": {
+        "en": {
+          "printed": 32,
+          "pdf": 38
+        },
+        "ta": {
+          "printed": 34,
+          "pdf": 40
+        }
+      },
+      "textbookPrompt": {
+        "en": "In a college, 240 students play cricket, 180 students play football, 164 students play hockey, 42 play both cricket and football, 38 play both football and hockey, 40 play both cricket and hockey and 16 play all the three games. If each student participate in atleast one game, then find (i) the number of students in the college (ii) the number of students who play only one game.",
+        "ta": "ஒரு கல்லூரியில் உள்ள மாணவர்களில், 240 மாணவர்கள் மட்டைப்பந்தும் (cricket), 180 மாணவர்கள் கால்பந்தும் (football), 164 மாணவர்கள் வளைகோல் பந்தும் (hockey), 42 பேர் மட்டைப்பந்து மற்றும் கால்பந்தும், 38 பேர் கால்பந்து மற்றும் வளைகோல் பந்தும், 40 பேர் மட்டைப் பந்து மற்றும் வளைகோல் பந்தும், 16 பேர் மூன்று விளையாட்டுகளும் விளையாடுகிறார்கள். ஒவ்வொரு மாணவரும் குறைந்தது ஒரு விளையாட்டிலாவது பங்கேற்கிறார் எனில், (i) கல்லூரியில் உள்ள மொத்த மாணவர்களின் எண்ணிக்கை. (ii) ஒரே ஒரு விளையாட்டு மட்டும் விளையாடும் மாணவர்களின் எண்ணிக்கை ஆகியவற்றைக் காண்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-33",
+      "exampleNumber": "1.33",
+      "subparts": [
+        "i",
+        "ii"
+      ],
+      "sourcePages": {
+        "en": {
+          "printed": 33,
+          "pdf": 39
+        },
+        "ta": {
+          "printed": 35,
+          "pdf": 41
+        }
+      },
+      "textbookPrompt": {
+        "en": "In a residential area with 600 families 3/5 owned scooter, 1/3 owned car, 1/4 owned bicycle, 120 families owned scooter and car, 86 owned car and bicylce while 90 families owned scooter and bicylce. If 2/15 of families owned all the three types of vehicles, then find (i) the number of families owned atleast two types of vehicle. (ii) the number of families owned no vehicle.",
+        "ta": "600 குடும்பங்கள் உள்ள ஒரு குடியிருப்பில் 3/5 பங்கு துள்ளுந்து (scooter), 1/3 பங்கு மகிழுந்து (car), 1/4 பங்கு மிதிவண்டி (bicycle) வைத்துள்ளனர். 120 குடும்பங்கள் துள்ளுந்து மற்றும் மகிழுந்தும், 86 குடும்பங்கள் மகிழுந்து மற்றும் மிதிவண்டியும், 90 குடும்பங்கள் துள்ளுந்து மற்றும் மிதிவண்டியும் 2/15 பங்கு குடும்பங்கள் மூன்று வகை வாகனங்களையும் வைத்திருக்கிறார்கள் எனில், (i) குறைந்தது இரண்டு வகை வாகனங்களை வைத்திருக்கும் குடும்பங்களின் எண்ணிக்கை, (ii) எந்த ஒரு வாகனமும் வைத்திருக்காத குடும்பங்களின் எண்ணிக்கை ஆகியவற்றைக் காண்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-34",
+      "exampleNumber": "1.34",
+      "subparts": [],
+      "sourcePages": {
+        "en": {
+          "printed": 33,
+          "pdf": 39
+        },
+        "ta": {
+          "printed": 36,
+          "pdf": 42
+        }
+      },
+      "textbookPrompt": {
+        "en": "In a group of 100 students, 85 students speak Tamil, 40 students speak English, 20 students speak French, 32 speak Tamil and English, 13 speak English and French and 10 speak Tamil and French. If each student knows atleast any one of these languages, then find the number of students who speak all these three languages.",
+        "ta": "100 மாணவர்கள் உள்ள ஒரு குழுவில், 85 மாணவர்கள் தமிழ் பேசுபவர்கள், 40 மாணவர்கள் ஆங்கிலம் பேசுபவர்கள், 20 மாணவர்கள் பிரெஞ்சு பேசுபவர்கள், 32 பேர் தமிழ் மற்றும் ஆங்கிலமும், 13 பேர் ஆங்கிலம் மற்றும் பிரெஞ்சும், 10 பேர் தமிழ் மற்றும் பிரெஞ்சும் பேசுபவர்கள். ஒவ்வொரு மாணவரும் குறைந்தது ஒரு மொழியாவது பேசுகிறார் எனில், மூன்று மொழிகளும் பேசும் மாணவர்களின் எண்ணிக்கையைக் காண்க."
+      }
+    },
+    {
+      "id": "c9-1-example-1-35",
+      "exampleNumber": "1.35",
+      "subparts": [
+        "i",
+        "ii"
+      ],
+      "sourcePages": {
+        "en": {
+          "printed": 34,
+          "pdf": 40
+        },
+        "ta": {
+          "printed": 36,
+          "pdf": 42
+        }
+      },
+      "textbookPrompt": {
+        "en": "A survey was conducted among 200 magazine subscribers of three different magazines A, B and C. It was found that 75 members do not subscribe magazine A, 100 members do not subscribe magazine B, 50 members do not subscribe magazine C and 125 subscribe atleast two of the three magazines. Find (i) Number of members who subscribe exactly two magazines. (ii) Number of members who subscribe only one magazine.",
+        "ta": "A, B மற்றும் C என்ற மூன்று வெவ்வேறு வகையான இதழ்கள் வாங்கும் 200 சந்தாதாரர்களிடம் நடத்தப்பட்ட ஆய்வில், 75 நபர்கள் A என்ற இதழை வாங்குவதில்லை எனவும், 100 நபர்கள் B என்ற இதழை வாங்குவதில்லை எனவும், 50 நபர்கள் C என்ற இதழை வாங்குவதில்லை எனவும், 125 நபர்கள் குறைந்தது இரண்டு இதழ்களாவது வாங்குவதாகவும் கண்டறியப்பட்டது. அதில், (i) சரியாக இரண்டு இதழ்களை வாங்கும் சந்தாதாரர்களின் எண்ணிக்கை, (ii) ஒரே ஓர் இதழை மட்டும் வாங்கும் சந்தாதாரர்களின் எண்ணிக்கை ஆகியவற்றைக் காண்க."
+      }
+    }
+  ]
+}
