@@ -895,6 +895,190 @@
         stage([1], 1, "Pair the matching factors", "ஒரே மாதிரியான காரணிகளைச் சோடியாக்குக"),
         stage([2], 1, "Take the principal square root", "முதன்மை வர்க்கமூலத்தைக் காண்க")
       ]
+    },
+    "c10-3-ex3-8-q1-i": {
+      understand: bilingual("Use division to recover a square root of the quartic. The leading term x⁴ supplies x² as the first quotient term.", "மூன்றாம் படிக்கு மேற்பட்ட இக்கோவையின் வர்க்கமூலத்தை வகுத்தல் முறையில் காண்க. முதல் உறுப்பு x⁴ என்பதால் ஈவின் முதல் உறுப்பு x²."),
+      plan: bilingual("Subtract the first square, divide the leading remainder by twice the current quotient’s leading term, and repeat until the remainder is zero.", "முதல் வர்க்கத்தைக் கழிக்க. மீதியின் முதல் உறுப்பை நடப்பு ஈவின் முதல் உறுப்பின் இருமடங்கால் வகுக்க. மீதி பூச்சியம் ஆகும்வரை இதைத் தொடர்க."),
+      verify: bilingual("Squaring x² − 6x + 3 gives the x² coefficient 36 + 6 = 42, the x coefficient −36 and the constant 9. The leading terms are x⁴ − 12x³.", "x² − 6x + 3 ஐ வர்க்கப்படுத்தினால் x² கெழு 36 + 6 = 42, x கெழு −36, மாறிலி 9 கிடைக்கும். முதல் உறுப்புகள் x⁴ − 12x³."),
+      working: {
+        1: {mathTa: display("\\begin{aligned}\\dfrac{-12x^3}{2x^2}&=-6x\\\\(2x^2-6x)(-6x)&=-12x^3+36x^2\\\\(-12x^3+42x^2)-(-12x^3+36x^2)&=6x^2\\\\\\text{அடுத்த வகுபடு கோவை}&=6x^2-36x+9\\end{aligned}", "−12x³ ÷ 2x² = −6x; (−12x³ + 42x²) − (−12x³ + 36x²) = 6x²; அடுத்த உறுப்புகளை இறக்குக → 6x² − 36x + 9")}
+      },
+      stages: [
+        stage([0], 1, "Take the first quotient term", "ஈவின் முதல் உறுப்பைக் காண்க"),
+        stage([1], 1, "Double the partial quotient and subtract", "பகுதி ஈவை இருமடங்காக்கிக் கழிக்க"),
+        stage([2], 1, "Find the final term and check zero remainder", "கடைசி உறுப்பைக் கொண்டு பூச்சிய மீதியைச் சரிபார்க்க")
+      ]
+    },
+    "c10-3-ex3-8-q1-ii": {
+      understand: bilingual("The source lists the x² term first. Sort the terms before dividing so the leading square is 4x⁴.", "பாடநூலில் x² உறுப்பு முதலில் உள்ளது. முதல் வர்க்கம் 4x⁴ ஆக வருமாறு உறுப்புகளை வரிசைப்படுத்திப் பின்னர் வகுக்க."),
+      plan: bilingual("Begin with 2x². After finding −7x, subtract its contribution to x² and divide the remaining −12x² by 4x² for the constant term.", "2x² உடன் தொடங்குக. −7x கிடைத்தபின் x² க்கு அது தரும் பங்கைக் கழிக்க. மாறிலியைக் காண எஞ்சிய −12x² ஐ 4x² ஆல் வகுக்க."),
+      verify: bilingual("Expanding (2x² − 7x − 3)² gives 49 − 12 = 37 as the x² coefficient and +42 as the x coefficient. The constant and leading coefficient are 9 and 4.", "(2x² − 7x − 3)² ஐ விரித்தால் x² கெழு 49 − 12 = 37, x கெழு +42. மாறிலி 9, முதல் கெழு 4."),
+      historicalMarks: 5,
+      working: {
+        0: {mathTa: display("\\begin{aligned}37x^2-28x^3+4x^4+42x+9&=4x^4-28x^3+37x^2+42x+9\\\\\\text{முதல் உறுப்பு}&=\\sqrt{4x^4}=2x^2\\end{aligned}", "இறங்கு வரிசை: 4x⁴ − 28x³ + 37x² + 42x + 9; முதல் உறுப்பு = 2x²; மீதி = −28x³ + 37x²")}
+      },
+      stages: [
+        stage([0], 1, "Arrange the terms and find the first quotient term", "உறுப்புகளை வரிசைப்படுத்தி ஈவின் முதல் உறுப்பைக் காண்க"),
+        stage([1], 2, "Double the partial quotient and subtract", "பகுதி ஈவை இருமடங்காக்கிக் கழிக்க"),
+        stage([2], 2, "Find the final term and check zero remainder", "கடைசி உறுப்பைக் கொண்டு பூச்சிய மீதியைச் சரிபார்க்க")
+      ]
+    },
+    "c10-3-ex3-8-q1-iii": {
+      understand: bilingual("Only even powers are present, so the x³ and x positions in the division contain zeros.", "இரட்டைப்படை அடுக்குகள் மட்டுமே உள்ளன. எனவே வகுத்தலில் x³, x ஆகிய இடங்களில் பூச்சியக் கெழுக்களை வைக்கவும்."),
+      plan: bilingual("Start with 4x². The missing x³ term calls for no linear quotient term, and dividing 8x² by the doubled leading term gives the constant.", "4x² உடன் தொடங்குக. x³ உறுப்பு இல்லாததால் ஈவில் நேரியல் உறுப்பு இல்லை. 8x² ஐ முதல் உறுப்பின் இருமடங்கால் வகுத்து மாறிலியைக் காண்க."),
+      verify: bilingual("The square of 4x² + 1 is 16x⁴ + 8x² + 1. The expression inside the absolute value is already positive for all real x.", "4x² + 1 இன் வர்க்கம் 16x⁴ + 8x² + 1. தனிமதிப்புக்குள் உள்ள கோவை எந்த மெய்யெண் x-க்கும் நேர்மம்."),
+      stages: [
+        stage([0], 1, "Set up the missing powers and first quotient term", "விடுபட்ட அடுக்குகளையும் ஈவின் முதல் உறுப்பையும் அமைக்க"),
+        stage([1], 1, "Find the final term and check zero remainder", "கடைசி உறுப்பைக் கொண்டு பூச்சிய மீதியைச் சரிபார்க்க")
+      ]
+    },
+    "c10-3-ex3-8-q1-iv": {
+      understand: bilingual("The leading term gives 11x². The x³ and x² coefficients will determine the two remaining quotient terms.", "முதல் உறுப்பிலிருந்து 11x² கிடைக்கிறது. x³, x² கெழுக்கள் ஈவின் எஞ்சிய இரு உறுப்புகளைத் தீர்மானிக்கின்றன."),
+      plan: bilingual("After finding −9x, subtract its product with the augmented divisor. The x² coefficient of the new remainder is −183 − 81 = −264.", "−9x கிடைத்தபின் அதை மாற்றிய வகுத்தியால் பெருக்கிக் கழிக்க. புதிய மீதியில் x² இன் கெழு −183 − 81 = −264."),
+      verify: bilingual("In the reconstructed square, the x² coefficient is 81 − 264 = −183. The x coefficient is 2(−9)(−12) = 216, and the constant is 144.", "மீண்டும் உருவாக்கிய வர்க்கத்தில் x² கெழு 81 − 264 = −183. x கெழு 2(−9)(−12) = 216. மாறிலி 144."),
+      working: {
+        1: {mathTa: display("\\begin{aligned}\\dfrac{-198x^3}{22x^2}&=-9x\\\\(22x^2-9x)(-9x)&=-198x^3+81x^2\\\\(-198x^3-183x^2)-(-198x^3+81x^2)&=-264x^2\\\\\\text{அடுத்த வகுபடு கோவை}&=-264x^2+216x+144\\end{aligned}", "−198x³ ÷ 22x² = −9x; (−198x³ − 183x²) − (−198x³ + 81x²) = −264x²; அடுத்த உறுப்புகளை இறக்குக → −264x² + 216x + 144")}
+      },
+      stages: [
+        stage([0], 1, "Take the first quotient term", "ஈவின் முதல் உறுப்பைக் காண்க"),
+        stage([1], 1, "Double the partial quotient and subtract", "பகுதி ஈவை இருமடங்காக்கிக் கழிக்க"),
+        stage([2], 1, "Find the final term and check zero remainder", "கடைசி உறுப்பைக் கொண்டு பூச்சிய மீதியைச் சரிபார்க்க")
+      ]
+    },
+    "c10-3-ex3-8-q2-i": {
+      understand: bilingual("The known leading three coefficients determine the square’s quadratic, linear and constant terms before a and b are used.", "a, b ஐப் பயன்படுத்தும்முன் தெரிந்த முதல் மூன்று கெழுக்கள் வர்க்கமூலத்தின் இரண்டாம் படி, நேரியல், மாறிலி உறுப்புகளைத் தருகின்றன."),
+      plan: bilingual("Find the next terms after 2x² by successive division. Require the final linear and constant remainder to be identically zero.", "2x² க்குப் பின் வரும் உறுப்புகளைத் தொடர் வகுத்தலால் காண்க. எஞ்சிய நேரியல் உறுப்பும் மாறிலியும் பூச்சியமாக வேண்டும்."),
+      verify: bilingual("Expanding (2x² − 3x + 7)² gives coefficient −42 on x and constant 49. Its x² coefficient is 9 + 28 = 37.", "(2x² − 3x + 7)² ஐ விரித்தால் x கெழு −42, மாறிலி 49. x² கெழு 9 + 28 = 37."),
+      working: {
+        0: {en: "Order the polynomial by descending powers of x. Take 2x² as the first quotient term and subtract its square, 4x⁴. Bring down −12x³ + 37x²."}
+      },
+      stages: [
+        stage([0], 1, "Take the first quotient term", "ஈவின் முதல் உறுப்பைக் காண்க"),
+        stage([1], 1, "Double the partial quotient and subtract", "பகுதி ஈவை இருமடங்காக்கிக் கழிக்க"),
+        stage([2], 1, "Find the final quotient term", "ஈவின் கடைசி உறுப்பைக் காண்க"),
+        stage([3], 1, "Match the remaining coefficients", "மீதமுள்ள கெழுக்களைப் பொருத்துக")
+      ]
+    },
+    "c10-3-ex3-8-q2-ii": {
+      understand: bilingual("The high-degree coefficients are unknown. Start in ascending powers, from the known constant 100 and the known linear and quadratic terms.", "உயர் படிக் கெழுக்கள் தெரியவில்லை. தெரிந்த மாறிலி 100, நேரியல், இரண்டாம் படி உறுப்புகளிலிருந்து ஏறு வரிசையில் தொடங்குக."),
+      plan: bilingual("Use 10 as the first term and divide by twice that constant to find the next term. Continue to the x² term and match the remaining high-degree coefficients.", "முதல் உறுப்பாக 10 ஐ எடுத்து அதன் இருமடங்கால் வகுத்து அடுத்த உறுப்பைக் காண்க. x² உறுப்புவரை தொடர்ந்தபின் எஞ்சிய உயர் படிக் கெழுக்களைப் பொருத்துக."),
+      verify: bilingual("The square of 10 + 11x + 12x² has x² coefficient 121 + 240 = 361, cubic coefficient 264 and quartic coefficient 144.", "10 + 11x + 12x² இன் வர்க்கத்தில் x² கெழு 121 + 240 = 361, x³ கெழு 264, x⁴ கெழு 144."),
+      working: {
+        0: {mathTa: display("\\begin{aligned}&100+220x+361x^2+bx^3+ax^4\\\\\\text{முதல் உறுப்பு}&=\\sqrt{100}=10,\\quad 10^2=100\\end{aligned}", "ஏறு வரிசை: 100 + 220x + 361x² + bx³ + ax⁴; முதல் உறுப்பு = 10; மீதி = 220x + 361x²")}
+      },
+      stages: [
+        stage([0], 1, "Start with the known constant", "தெரிந்த மாறிலியிலிருந்து தொடங்குக"),
+        stage([1], 1, "Double the partial quotient and subtract", "பகுதி ஈவை இருமடங்காக்கிக் கழிக்க"),
+        stage([2], 1, "Find the final quotient term", "ஈவின் கடைசி உறுப்பைக் காண்க"),
+        stage([3], 1, "Match the remaining coefficients", "மீதமுள்ள கெழுக்களைப் பொருத்துக")
+      ]
+    },
+    "c10-3-ex3-8-q3-i": {
+      understand: bilingual("The unknown linear coefficient is −m, and the constant is n. The leading terms determine the expression whose square is required.", "தெரியாத நேரியல் கெழு −m, மாறிலி n. முதல் உறுப்புகள் எந்தக் கோவையை வர்க்கப்படுத்த வேண்டும் என்பதைத் தருகின்றன."),
+      plan: bilingual("Start with 6x² and find the next quotient terms. Set the final linear and constant remainder to zero, keeping the sign of −m.", "6x² உடன் தொடங்கி ஈவின் அடுத்த உறுப்புகளைக் காண்க. −m இன் குறியைக் கவனித்து எஞ்சிய நேரியல் உறுப்பையும் மாறிலியையும் பூச்சியத்திற்குச் சமப்படுத்துக."),
+      verify: bilingual("Squaring 6x² − 5x + 3 gives an x coefficient of −30 and constant 9. Matching the given −mx means m is 30.", "6x² − 5x + 3 ஐ வர்க்கப்படுத்தினால் x கெழு −30, மாறிலி 9. கொடுக்கப்பட்ட −mx உடன் பொருத்தும்போது m = 30."),
+      stages: [
+        stage([0], 1, "Take the first quotient term", "ஈவின் முதல் உறுப்பைக் காண்க"),
+        stage([1], 1, "Double the partial quotient and subtract", "பகுதி ஈவை இருமடங்காக்கிக் கழிக்க"),
+        stage([2], 1, "Find the final quotient term", "ஈவின் கடைசி உறுப்பைக் காண்க"),
+        stage([3], 1, "Match the remaining coefficients", "மீதமுள்ள கெழுக்களைப் பொருத்துக")
+      ]
+    },
+    "c10-3-ex3-8-q3-ii": {
+      understand: bilingual("The leading terms fix x² − 4x as the first part of the quotient. The final constant has square 16 and can have either sign.", "முதல் உறுப்புகள் ஈவின் தொடக்கப் பகுதியை x² − 4x எனத் தீர்மானிக்கின்றன. கடைசி மாறிலியின் வர்க்கம் 16 என்பதால் அதற்கு இரு குறிகளும் சாத்தியம்."),
+      plan: bilingual("Let the last term be c. Use c² = 16 and compare m and n with the two coefficient pairs from c = 4 and c = −4.", "கடைசி உறுப்பை c என்க. c² = 16 ஐப் பயன்படுத்தி c = 4, c = −4 ஆகியவற்றிலிருந்து கிடைக்கும் இரு கெழுச் சோடிகளுடன் m, n ஐப் பொருத்துக."),
+      verify: bilingual("The textbook’s pair (24, −32) comes from (x² − 4x + 4)². Expanding (x² − 4x − 4)² confirms the additional pair (8, 32).", "பாடநூலின் சோடி (24, −32), (x² − 4x + 4)² இலிருந்து கிடைக்கிறது. (x² − 4x − 4)² ஐ விரித்தால் கூடுதல் சோடி (8, 32) உறுதியாகிறது."),
+      working: {
+        2: {en: "Let c be the final quotient term. Its square is 16, so c can be 4 or −4. Multiply c by the doubled partial quotient plus c to find the term to subtract.", ta: "ஈவின் கடைசி உறுப்பை c என்க. அதன் வர்க்கம் 16 என்பதால் c = 4 அல்லது −4. பகுதி ஈவின் இருமடங்குடன் c ஐக் கூட்டி c ஆல் பெருக்கினால் கழிக்க வேண்டிய உறுப்பு கிடைக்கும்.", math: display("\\begin{aligned}c^2&=16\\implies c\\in\\{4,-4\\}\\\\c(2x^2-8x+c)&=2cx^2-8cx+16\\end{aligned}", "c² = 16 gives c = 4 or −4. c(2x² − 8x + c) = 2cx² − 8cx + 16."), mathTa: display("\\begin{aligned}c^2&=16\\implies c\\in\\{4,-4\\}\\\\c(2x^2-8x+c)&=2cx^2-8cx+16\\end{aligned}", "c² = 16 எனில் c = 4 அல்லது −4. c(2x² − 8x + c) = 2cx² − 8cx + 16.")},
+        3: {en: "For zero remainder, compare the x² and x coefficients for each choice of c. Both pairs give perfect squares.", ta: "மீதி பூச்சியமாக இருக்க c இன் ஒவ்வொரு மதிப்புக்கும் x², x கெழுக்களை ஒப்பிடுக. இரு சோடிகளும் முழு வர்க்கங்களைத் தருகின்றன.", math: display("\\begin{aligned}m-16&=2c,\\quad n=-8c\\\\c=4&\\implies(m,n)=(24,-32)\\\\c=-4&\\implies(m,n)=(8,32)\\end{aligned}", "m − 16 = 2c, n = −8c. c = 4 gives (m, n) = (24, −32). c = −4 gives (m, n) = (8, 32)."), mathTa: display("\\begin{aligned}m-16&=2c,\\quad n=-8c\\\\c=4&\\implies(m,n)=(24,-32)\\\\c=-4&\\implies(m,n)=(8,32)\\end{aligned}", "m − 16 = 2c, n = −8c. c = 4 எனில் (m, n) = (24, −32). c = −4 எனில் (m, n) = (8, 32).")}
+      },
+      answerMath: {
+        en: display("\\begin{aligned}(m,n)&=(24,-32)\\\\(m,n)&=(8,32)\\end{aligned}", "(m, n) = (24, −32) or (8, 32)."),
+        ta: display("\\begin{aligned}(m,n)&=(24,-32)\\\\(m,n)&=(8,32)\\end{aligned}", "(m, n) = (24, −32) அல்லது (8, 32).")
+      },
+      stages: [
+        stage([0], 1, "Take the first quotient term", "ஈவின் முதல் உறுப்பைக் காண்க"),
+        stage([1], 1, "Double the partial quotient and subtract", "பகுதி ஈவை இருமடங்காக்கிக் கழிக்க"),
+        stage([2], 1, "Determine both possible constants", "சாத்தியமான இரு மாறிலிகளையும் காண்க"),
+        stage([3], 1, "Match the remaining coefficients", "மீதமுள்ள கெழுக்களைப் பொருத்துக")
+      ]
+    },
+    "c10-3-ex3-9-q1-i": {
+      understand: bilingual("The required roots have sum −9 and product 20.", "தேவையான மூலங்களின் கூடுதல் −9, பெருக்கற்பலன் 20."),
+      plan: bilingual("Use x² − Sx + P = 0, where S is the root sum and P is the root product. Subtracting the sum −9 makes the linear term positive.", "மூலங்களின் கூடுதல் S, பெருக்கற்பலன் P எனக் கொண்டு x² − Sx + P = 0 ஐப் பயன்படுத்துக. கூடுதல் −9 ஐக் கழிப்பதால் நேரியல் உறுப்பு நேர்மமாகிறது."),
+      verify: bilingual("The equation factors as (x + 4)(x + 5) = 0. Its roots −4 and −5 have sum −9 and product 20.", "சமன்பாடு (x + 4)(x + 5) = 0 எனக் காரணிப்படும். அதன் மூலங்கள் −4, −5. கூடுதல் −9, பெருக்கற்பலன் 20."),
+      historicalMarks: 2,
+      working: {
+        0: {math: display("x^2-(\\alpha+\\beta)x+\\alpha\\beta=0", "x² − (α + β)x + αβ = 0"), mathTa: display("x^2-(\\alpha+\\beta)x+\\alpha\\beta=0", "x² − (α + β)x + αβ = 0")}
+      },
+      stages: [
+        stage([0], 1, "Substitute the root sum and product", "மூலங்களின் கூடுதலையும் பெருக்கற்பலனையும் பிரதியிடுக"),
+        stage([1], 1, "Resolve the double negative", "இரட்டை எதிர்க்குறியைச் சுருக்குக")
+      ]
+    },
+    "c10-3-ex3-9-q1-ii": {
+      understand: bilingual("The required sum 5/3 is fractional, and the required product is 4.", "தேவையான கூடுதல் 5/3 ஒரு பின்னம். பெருக்கற்பலன் 4."),
+      plan: bilingual("Use x² − Sx + P = 0, where S is the root sum and P is the root product. Multiply the whole equation by 3 for integer coefficients.", "மூலங்களின் கூடுதல் S, பெருக்கற்பலன் P எனக் கொண்டு x² − Sx + P = 0 ஐப் பயன்படுத்துக. முழு எண் கெழுக்களைப் பெற சமன்பாடு முழுவதையும் 3 ஆல் பெருக்குக."),
+      verify: bilingual("The resulting coefficients 3, −5 and 12 give sum −(−5)/3 = 5/3 and product 12/3 = 4.", "கிடைத்த கெழுக்கள் 3, −5, 12. கூடுதல் −(−5)/3 = 5/3, பெருக்கற்பலன் 12/3 = 4."),
+      stages: [
+        stage([0], 1, "Substitute the root sum and product", "மூலங்களின் கூடுதலையும் பெருக்கற்பலனையும் பிரதியிடுக"),
+        stage([1], 1, "Clear the fractional coefficient", "பின்னக் கெழுவை நீக்குக")
+      ]
+    },
+    "c10-3-ex3-9-q1-iii": {
+      understand: bilingual("The root sum is −3/2 and the root product is −1. Each sign affects a different coefficient.", "மூலங்களின் கூடுதல் −3/2, பெருக்கற்பலன் −1. இரு குறிகளும் வெவ்வேறு கெழுக்களைப் பாதிக்கின்றன."),
+      plan: bilingual("Use x² − Sx + P = 0, where S is the root sum and P is the root product. The linear coefficient becomes positive, the constant remains negative, and multiplying by 2 clears the denominator.", "மூலங்களின் கூடுதல் S, பெருக்கற்பலன் P எனக் கொண்டு x² − Sx + P = 0 ஐப் பயன்படுத்துக. நேரியல் கெழு நேர்மமாகிறது. மாறிலி எதிர்மமாகவே உள்ளது. 2 ஆல் பெருக்கினால் பின்னத்தின் பகுதி நீங்கும்."),
+      verify: bilingual("Factoring 2x² + 3x − 2 yields (2x − 1)(x + 2), so the roots 1/2 and −2 have sum −3/2 and product −1.", "2x² + 3x − 2 ஐக் காரணிப்படுத்தினால் (2x − 1)(x + 2) கிடைக்கும். மூலங்கள் 1/2, −2. கூடுதல் −3/2, பெருக்கற்பலன் −1."),
+      stages: [
+        stage([0], 1, "Substitute the root sum and product", "மூலங்களின் கூடுதலையும் பெருக்கற்பலனையும் பிரதியிடுக"),
+        stage([1], 1, "Clear the fractional coefficient", "பின்னக் கெழுவை நீக்குக")
+      ]
+    },
+    "c10-3-ex3-9-q1-iv": {
+      understand: bilingual("The sum is the negative of a square, −(2 − a)². The product is the square (a + 5)².", "கூடுதல் −(2 − a)² என்ற எதிர்க்குறி கொண்ட வர்க்கம். பெருக்கற்பலன் (a + 5)² என்ற வர்க்கம்."),
+      plan: bilingual("Use x² − Sx + P = 0, where S is the root sum and P is the root product. Subtract the entire sum, including its negative sign, and add the product as the constant term.", "மூலங்களின் கூடுதல் S, பெருக்கற்பலன் P எனக் கொண்டு x² − Sx + P = 0 ஐப் பயன்படுத்துக. எதிர்க்குறியுடன் கூடிய கூடுதல் முழுவதையும் கழிக்க. பெருக்கற்பலனை மாறிலியாகக் கூட்டுக."),
+      verify: bilingual("The leading coefficient stays 1 for every a. The negative of the linear coefficient is the required sum, and the constant is the required product.", "எந்த a மதிப்புக்கும் முதல் கெழு 1. நேரியல் கெழுவின் எதிர்மதிப்பு தேவைப்படும் கூடுதல். மாறிலி தேவைப்படும் பெருக்கற்பலன்."),
+      stages: [
+        stage([0], 1, "Substitute the root sum and product", "மூலங்களின் கூடுதலையும் பெருக்கற்பலனையும் பிரதியிடுக"),
+        stage([1], 1, "Simplify the sign of the linear term", "நேரியல் உறுப்பின் குறியைச் சுருக்குக")
+      ]
+    },
+    "c10-3-ex3-9-q2-i": {
+      understand: bilingual("The coefficient of x² is 1 and the constant term is negative.", "x² இன் கெழு 1. மாறிலி எதிர்மம்."),
+      plan: bilingual("Read the signs of 3 and −28 directly from the equation. For leading, linear and constant coefficients A, B and C, the root sum is −B/A and the product is C/A.", "சமன்பாட்டிலுள்ள 3, −28 ஆகியவற்றின் குறிகளைக் கவனிக்க. முதல், நேரியல், மாறிலிக் கெழுக்கள் A, B, C எனில் மூலங்களின் கூடுதல் −B/A, பெருக்கற்பலன் C/A."),
+      verify: bilingual("Factoring gives (x + 7)(x − 4). The individual roots −7 and 4 have sum −3 and product −28.", "காரணிப்படுத்தினால் (x + 7)(x − 4) கிடைக்கும். மூலங்கள் −7, 4. கூடுதல் −3, பெருக்கற்பலன் −28."),
+      stages: [
+        stage([0], 1, "Identify the three coefficients", "மூன்று கெழுக்களையும் காண்க"),
+        stage([1], 1, "Calculate the root sum and product", "மூலங்களின் கூடுதலையும் பெருக்கற்பலனையும் காண்க")
+      ]
+    },
+    "c10-3-ex3-9-q2-ii": {
+      understand: bilingual("There is no written constant in x² + 3x = 0. Its constant coefficient is 0.", "x² + 3x = 0 இல் மாறிலி எழுதப்படவில்லை. அதன் மதிப்பு 0."),
+      plan: bilingual("Write x² + 3x + 0 = 0 before reading the coefficients. For leading, linear and constant coefficients A, B and C, the root sum is −B/A and the product is C/A.", "கெழுக்களைப் படிக்கும்முன் x² + 3x + 0 = 0 என எழுதுக. முதல், நேரியல், மாறிலிக் கெழுக்கள் A, B, C எனில் மூலங்களின் கூடுதல் −B/A, பெருக்கற்பலன் C/A."),
+      verify: bilingual("The factorization x(x + 3) gives roots 0 and −3. Their sum is −3 and one zero factor makes the product 0.", "x(x + 3) என்ற காரணிப்படுத்தல் 0, −3 ஆகிய மூலங்களைத் தருகிறது. கூடுதல் −3. ஒரு மூலம் 0 என்பதால் பெருக்கற்பலன் 0."),
+      stages: [
+        stage([0], 1, "Identify the three coefficients", "மூன்று கெழுக்களையும் காண்க"),
+        stage([1], 1, "Calculate the root sum and product", "மூலங்களின் கூடுதலையும் பெருக்கற்பலனையும் காண்க")
+      ]
+    },
+    "c10-3-ex3-9-q2-iii": {
+      understand: bilingual("Here a is the unknown in the equation and a cannot be zero. First turn the rational equation into a quadratic.", "இங்கு a சமன்பாட்டின் மாறி, அது பூச்சியமாகக் கூடாது. முதலில் விகிதமுறு சமன்பாட்டை இருபடிச் சமன்பாடாக மாற்றுக."),
+      plan: bilingual("Multiply by a², move 10 to the left, and label the coefficients A, B and C to distinguish them from the variable a. For leading, linear and constant coefficients A, B and C, the root sum is −B/A and the product is C/A.", "a² ஆல் பெருக்கி 10 ஐ இடப்பக்கத்திற்கு மாற்றுக. a என்ற மாறியிலிருந்து வேறுபடுத்தக் கெழுக்களை A, B, C எனக் குறிக்க. முதல், நேரியல், மாறிலிக் கெழுக்கள் A, B, C எனில் மூலங்களின் கூடுதல் −B/A, பெருக்கற்பலன் C/A."),
+      verify: bilingual("The cleared equation factors as (3a − 5)(a + 2) = 0. Both roots, 5/3 and −2, satisfy a ≠ 0. Their sum is −1/3 and their product is −10/3.", "பகுதிகளை நீக்கிய சமன்பாடு (3a − 5)(a + 2) = 0 எனக் காரணிப்படும். 5/3, −2 ஆகிய இரு மூலங்களும் பூச்சியமல்ல. கூடுதல் −1/3, பெருக்கற்பலன் −10/3."),
+      stages: [
+        stage([0], 1, "Clear denominators on the original domain", "அசல் வரையறைப் பகுதியில் பகுதிகளை நீக்குக"),
+        stage([1], 1, "Identify the three coefficients", "மூன்று கெழுக்களையும் காண்க"),
+        stage([2], 1, "Calculate the root sum and product", "மூலங்களின் கூடுதலையும் பெருக்கற்பலனையும் காண்க")
+      ]
+    },
+    "c10-3-ex3-9-q2-iv": {
+      understand: bilingual("The unknown is y and the coefficient of −y is −1. The leading coefficient is 3.", "மாறி y. −y இன் கெழு −1. முதல் கெழு 3."),
+      plan: bilingual("Keep the negative linear coefficient when applying the negative sign in the sum formula. For leading, linear and constant coefficients A, B and C, the root sum is −B/A and the product is C/A.", "கூடுதல் வாய்பாட்டிலுள்ள எதிர்க்குறியைப் பயன்படுத்தும்போது நேரியல் கெழுவின் எதிர்க்குறியையும் சேர்த்துக்கொள்ளவும். முதல், நேரியல், மாறிலிக் கெழுக்கள் A, B, C எனில் மூலங்களின் கூடுதல் −B/A, பெருக்கற்பலன் C/A."),
+      verify: bilingual("The factors are (3y − 4)(y + 1). Their roots 4/3 and −1 give sum 1/3 and product −4/3.", "காரணிகள் (3y − 4)(y + 1). அவற்றின் மூலங்கள் 4/3, −1. கூடுதல் 1/3, பெருக்கற்பலன் −4/3."),
+      stages: [
+        stage([0], 1, "Identify the three coefficients", "மூன்று கெழுக்களையும் காண்க"),
+        stage([1], 1, "Calculate the root sum and product", "மூலங்களின் கூடுதலையும் பெருக்கற்பலனையும் காண்க")
+      ]
     }
   };
   Object.assign(window.TriggleG10SocratesChapter3, {

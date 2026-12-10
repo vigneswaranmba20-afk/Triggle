@@ -150,3 +150,43 @@ Independent symbolic arithmetic squared each displayed result and recovered its 
 ## Exercise 3.20
 
 Both source editions were inspected on English PDF pp. 160–162 (printed pp. 154–156) and Tamil PDF pp. 164–166 (printed pp. 158–160). Nineteen scored MCQ routes use their existing option order and answer feedback. Q11 retains the bilingual source diagnostic without scoring, since the two premises are reversed. Each eligible answer was checked by direct substitution, factorization, dimensions, row-by-column operations, or an independent equivalent characterization. Q1 uses empty common intersection of the three planes. Q8 gives the offered positive middle term and documents the other square with the unoffered negative middle term.
+
+## Exercise 3.8
+
+Checked all eight questions against official revised 2025 English PDF 112 (printed 106) and Tamil PDF 114 (printed 108), and against the English PDF 344 and Tamil PDF 358 Answer Appendices. Both editions list Q1(ii) out of descending order. Its working explicitly reorders the terms before starting division.
+
+| Subpart | Verified result |
+| --- | --- |
+| 1(i) | Absolute value of x² − 6x + 3 |
+| 1(ii) | Absolute value of 2x² − 7x − 3 |
+| 1(iii) | Absolute value of 4x² + 1 |
+| 1(iv) | Absolute value of 11x² − 9x − 12 |
+| 2(i) | a = 49, b = −42 |
+| 2(ii) | a = 144, b = 264 |
+| 3(i) | m = 30, n = 9 |
+| 3(ii) | (m, n) = (24, −32) or (8, 32) |
+
+Both Answer Appendices list only (24, −32) for Q3(ii). The other pair is valid because the final quotient term can also be −4. The revised steps work both cases from c² = 16 and compare their coefficients. Both results were already present in the canonical answer. Q2(i) also corrects an extraneous factor in the canonical English description of subtracting 4x⁴.
+
+Static overlay validation preserved all 66 earlier routes and compiled 70 bilingual KaTeX fields. All 27 working rows remain represented. Exact symbolic checks squared the four roots and solved each of the four perfect-square coefficient systems. The existing Exercise 3.7–3.9 release checks passed 23 of 23 tasks.
+
+ECHO identifies Q1(ii) as an exact whole-question match to July 2026 supplementary Q33 for 5 marks. Its stages allocate marks 1, 2, and 2. Other routes show suggested practice marks.
+
+## Exercise 3.9
+
+Checked both official revised 2025 exercise pages (English PDF 115, printed 109, and Tamil PDF 117, printed 111) and the Answer Appendices (English PDF 344, printed 338, and Tamil PDF 358, printed 352). All eight routes and 17 working rows are covered. Q1(i) uses a language-neutral α, β identity in its displayed formula. Q2(iii) preserves the source’s use of a as the unknown and keeps the original restriction a ≠ 0 after clearing the denominators.
+
+| Subpart | Verified result |
+| --- | --- |
+| 1(i) | x² + 9x + 20 = 0 |
+| 1(ii) | 3x² − 5x + 12 = 0 |
+| 1(iii) | 2x² + 3x − 2 = 0 |
+| 1(iv) | x² + (2 − a)²x + (a + 5)² = 0 |
+| 2(i) | Sum −3, product −28 |
+| 2(ii) | Sum −3, product 0 |
+| 2(iii) | Sum −1/3, product −10/3 |
+| 2(iv) | Sum 1/3, product −4/3 |
+
+Independent exact symbolic solutions verified both the sum and product of every root pair, including the complex pair in Q1(ii) and the parameterized pair in Q1(iv). Static overlay checks preserved all 74 earlier routes and compiled 50 bilingual KaTeX fields.
+
+ECHO identifies Q1(i) as an exact whole-question match to July 2026 supplementary Q19 for 2 marks. The two stages allocate one mark each. Other marks are suggested practice marks.
