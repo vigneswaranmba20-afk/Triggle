@@ -1097,9 +1097,9 @@ window.TriggleG10SocratesChapter6 = {
   'c10-6-ex6-1-q2-i': {
     understand: { en: "Both tangent and cotangent are used, and the denominator cannot vanish. This excludes zero sine, zero cosine and tangent squared equal to one.", ta: "டேஞ்சன்ட், கொடேஞ்சன்ட் இரண்டும் உள்ளன. பகுதி பூச்சியமாகக் கூடாது. எனவே சைன் அல்லது கொசைன் பூச்சியமான கோணங்களும் டேஞ்சன்ட் வர்க்கம் ஒன்று ஆகும் கோணங்களும் விலக்கப்படும்." },
     plan: { en: "Use the reciprocal relationship to express the denominator in terms of tangent squared. Cancel the shared numerator only on the stated domain.", ta: "தலைகீழித் தொடர்பால் பகுதியை டேஞ்சன்ட் வர்க்கத்தின் மூலம் எழுதுக. பொதுத் தொகுதியைச் சொல்லப்பட்ட வரையறைப் பகுதியில் மட்டும் நீக்குக." },
-    verify: { en: "At 30°, tangent squared is one third and cotangent squared is three. The original fraction has numerator two thirds and denominator two, giving one third.", ta: "30°-இல் டேஞ்சன்ட் வர்க்கம் மூன்றில் ஒரு பங்கு; கொடேஞ்சன்ட் வர்க்கம் மூன்று. தொடக்கப் பின்னத்தின் தொகுதி மூன்றில் இரு பங்கு, பகுதி இரண்டு. மதிப்பு மூன்றில் ஒரு பங்கு." },
+    verify: { en: "At 60°, tangent squared is 3 and cotangent squared is 1/3. The original fraction has numerator −2 and denominator −2/3, so it equals 3. Both negative signs cancel.", ta: "60°-இல் டேஞ்சன்ட் வர்க்கம் 3; கொடேஞ்சன்ட் வர்க்கம் 1/3. தொடக்கப் பின்னத்தின் தொகுதி −2, பகுதி −2/3. இரண்டு எதிர்மக் குறிகளும் நீங்கி, மதிப்பு 3 ஆகிறது." },
     historicalMarks: 2,
-    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Rewrite the denominator in terms of tangent squared.", "ta": "பகுதியை டேஞ்சன்ட் வர்க்கத்தின் மூலம் மாற்றி எழுதுக."}}, {"indexes": [2, 3], "marks": 1}]
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Rewrite the denominator in terms of tangent squared.", "ta": "பகுதியை டேஞ்சன்ட் வர்க்கத்தின் மூலம் மாற்றி எழுதுக."}}, {"indexes": [2, 3, 4, 5], "marks": 1}]
   },
   'c10-6-ex6-1-q3-i': {
     understand: { en: "The square root represents its nonnegative value. For the acute-angle setting, cosine is positive, so removing its square from the radical preserves the sign.", ta: "வர்க்கமூலம் எதிர்மமற்ற மதிப்பைக் குறிக்கிறது. குறுங்கோணத்தில் கொசைன் நேர்மம். ஆகவே வர்க்கமூலத்திலிருந்து அதன் வர்க்கத்தை நீக்கும்போது குறி மாறாது." },
