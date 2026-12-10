@@ -3,6 +3,7 @@
 
 module.exports = {
   math: [
+    "python -m unittest discover -s development/g12 -p 'test_socrates_*.py'",
     'python development/g12/test_math.py',
     'python development/g12/test_ch2_math.py',
     'python development/g12/test_examples_math.py',
