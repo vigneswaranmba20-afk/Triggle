@@ -39,3 +39,9 @@ Independent ratio and arithmetic substitutions passed for all seven routes. The 
 The English exercise spans printed pp. 249–250 (PDF pp. 255–256), and the Tamil exercise is printed p. 258 (PDF p. 264). Both question versions and the printed fractional powers were inspected. Seventeen eligible routes now have overlays, including Q2(i) (2 historical marks) and Q6(ii) (5 historical marks). The two Q7 routes remain unscored. In Q7(i), the real range of sine plus cosine is from −√2 to √2, which excludes √3. In Q7(ii), every solution has θ = 30° modulo 180°, so the tangent of three times the angle and the printed quotient are undefined. The baseline source clarifications are preserved.
 
 Checks include direct evaluation at defined angles, Pythagorean substitutions, factorization of cube sums and differences, and polynomial expansion for Q9(ii). Q3(i–ii) explicitly use the positive-cosine domain for the principal square roots. Q8(ii) uses squares of real cube roots, including where the cubed ratios are negative.
+
+## Exercises 6.3 and 6.4
+
+The complete bilingual questions were checked on English PDF p. 267 and Tamil PDF p. 275 for Exercise 6.3, and English PDF pp. 270–271 and Tamil PDF pp. 278–279 for Exercise 6.4. The existing diagrams are retained. Source-model assumptions include a common ground level, same-side boats in 6.3 Q4, straight-line opposite-side ships in 6.3 Q5, and reflection symmetry about the lake surface in 6.4 Q3. The 120 m threshold in 6.4 Q4 is the printed problem's comparison value.
+
+The independent checks used reverse tangent ratios, separate unit conversions, height and distance multipliers, and an independent reflected-cloud substitution. Exact ECHO totals retained in Exercise 6.3 are Q1 (2), Q4 (5), and Q5 (5).

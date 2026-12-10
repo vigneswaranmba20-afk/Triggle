@@ -1,6 +1,6 @@
 # Chapter 5 · Coordinate Geometry
 
-Ninety-nine routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
+One hundred nine routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
 
 The revised 2025 books are the English PDF with Drive ID `13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of` and the Tamil PDF with Drive ID `1BLAJHjMzbBuYesS2qL6NDEl7Tf3xmNBC`. The source hashes are recorded in the [edition manifest](../trace/g10-2025-complete-inventory.json).
 
@@ -87,4 +87,18 @@ All 10 student routes were compared with 2025 English printed p. 237 (PDF p. 243
 | Q4–Q6 | The valid Q4 value −5 produces triangle areas 17.5 and 54.5 when split along AC. The alternative 67 gives intersecting non-adjacent edges. Q5 opposite displacement vectors match without using a distance calculation. Both Q6 lines pass through the corresponding axes points with intercept set {3, −2}. |
 | Q7–Q10 | Direct linear extrapolation adds 120 litres at the new price. The Q8 mirror passes through the object-image midpoint and meets their joining line perpendicularly. In Q9 the derived line contains the intersection and has equal nonzero axis intercepts. Q10 includes the fixed-speed assumption: the perpendicular route is shortest and hence takes least time under that model. The computed junction solves both source equations and the new path equation. |
 
-All 97 canonical Chapter 5 exercise and MCQ student routes now have bilingual overlays. The source inventories count 99 exercise subpart tasks because some tasks share a student route. The two already-authored examples give 99 Chapter 5 overlays overall. Worked Examples 5.3–5.37 remain pending.
+All 97 canonical Chapter 5 exercise and MCQ student routes now have bilingual overlays. The source inventories count 99 exercise subpart tasks because some tasks share a student route. Worked-example progress is tracked below.
+
+## Worked Examples 5.3–5.12
+
+These 10 examples were checked on both 2025 books' page images. Both standard mode and detailed mode use the checked coordinate derivations, and the original student route IDs retain their figures and history.
+
+| Examples | English printed / PDF | Tamil printed / PDF | Independent check |
+| --- | --- | --- | --- |
+| 5.3–5.4 | 208–209 / 214–215 | 215 / 221 | Example 5.3: the chapter's explicit counterclockwise convention for “taken in order” makes k = 5 the textbook answer. Its signed double area is 44. The clockwise candidate −39 has the same magnitude and remains visible in the working as an excluded case. Example 5.4: b = 3 and c = −2 meet both the collinearity and sum conditions. |
+| 5.5–5.6 | 209–210 / 215–216 | 216 / 222 | Example 5.5: horizontal base 4 and perpendicular height 3 give a tile area of 6 and total 660. Example 5.6: diagonal AC splits the quadrilateral into pieces with signed double areas 47 and 111. Existing plot coordinates match Figures 5.11 and 5.12. |
+| 5.7 | 210 / 216 | 217 / 223 | Independent diagonal calculations give 16 square feet. Multiplication by the quoted rate gives ₹20,800. The retained plot uses the four coordinates in Figure 5.14. |
+| 5.8–5.9 | 217 / 223 | 224 / 230 | Special-angle tangent ratios give the two Example 5.8 results. Exact coordinate differences yield slopes one third and negative three twenty-sixths for the first two Example 5.9 pairs. The third pair has zero horizontal displacement, so slope is undefined. |
+| 5.10–5.12 | 218 / 224 | 224–225 / 230–231 | The two Example 5.10 direction vectors have dot product zero. The Example 5.11 slopes agree while the two heights at x = 12 differ. In Example 5.12 the third point is the midpoint of the first two, confirming the plot and collinearity. |
+
+Example 5.6 retains two exact five-mark exam appearances (March 2026 Q35 and March 2023 Q36). Example 5.11 retains the two-mark July 2024 supplementary Q21 appearance. The Example 5.9 history tag applies to part (iii) only and does not determine the total for the grouped worked example. The remaining allocations are suggested. The combined candidate now covers all 97 exercise routes and Examples 5.1–5.12. Examples 5.13–5.37 remain pending.

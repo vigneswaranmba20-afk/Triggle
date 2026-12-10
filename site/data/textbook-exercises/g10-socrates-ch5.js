@@ -37,6 +37,204 @@ window.TriggleG10SocratesChapter5 = {
       { indexes: [2, 3], marks: 1, title: { en: 'Show the three points lie on one line', ta: 'மூன்று புள்ளிகளும் ஒரே கோட்டில் அமைவதைக் காட்டுதல்' } }
     ]
   },
+  'c10-5-example-5-3': {
+    understand: {
+      en: "The three vertices are taken in order. The chapter defines this as counterclockwise, giving a positive signed double area.",
+      ta: "மூன்று முனைப்புள்ளிகளும் வரிசையாக எடுக்கப்பட்டுள்ளன. இப்பாடத்தில் அது எதிர்க்கடிகார வரிசையைக் குறிக்கிறது. எனவே குறியுள்ள இருமடங்குப் பரப்பு மிகையாகும்."
+    },
+    plan: {
+      en: "Use the area formula with the coordinates as given. Solve for the unknown horizontal coordinate and check the sign of the double area before choosing the answer.",
+      ta: "தரப்பட்ட ஆயத்தொலைகளுடன் பரப்புச் சூத்திரத்தைப் பயன்படுத்துக. தெரியாத கிடைமட்ட ஆயத்தொலையைக் காண்க. விடையைத் தேர்ந்தெடுக்குமுன் இருமடங்குப் பரப்பின் குறியைச் சரிபார்க்கவும்."
+    },
+    verify: {
+      en: "The value 5 gives signed double area 44. The value −39 gives signed double area −44 and reverses the required vertex order. Only 5 satisfies the specified orientation.",
+      ta: "5 என்ற மதிப்பு குறியுள்ள இருமடங்குப் பரப்பு 44-ஐத் தருகிறது. −39 என்ற மதிப்பு −44-ஐத் தந்து தேவையான முனை வரிசையைத் திருப்புகிறது. குறிப்பிட்ட திசைக்கு 5 மட்டுமே பொருந்தும்."
+    },
+    working: {
+      2: {
+        en: "The unsigned equation produces two algebraic candidates. The counterclockwise order requires the positive signed difference, which gives 5.",
+        ta: "தனிமதிப்புச் சமன்பாட்டிலிருந்து இரு மதிப்புகள் கிடைக்கின்றன. எதிர்க்கடிகார வரிசைக்கு குறியுள்ள வேறுபாடு மிகையாக வேண்டும். அதிலிருந்து 5 கிடைக்கிறது."
+      },
+      3: {
+        en: "The clockwise value gives the same unsigned area but fails the required order.",
+        ta: "கடிகாரத் திசைக்கான மதிப்பு அதே பரப்பைத் தந்தாலும், தேவையான முனை வரிசையை நிறைவு செய்யாது."
+      }
+    },
+    answerMath: {
+      en: { latex: 'k=5', fallback: 'k = 5', display: true },
+      ta: { latex: 'k=5', fallback: 'k = 5', display: true }
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Set up the coordinate area", ta: "ஆயத்தொலைப் பரப்பை அமைத்தல்" } },
+      { indexes: [2, 3], marks: 2 }
+    ]
+  },
+  'c10-5-example-5-4': {
+    understand: {
+      en: "The unknown point Q must lie on the line through P and R. Its two coordinates must also satisfy the equation given in the question.",
+      ta: "தெரியாத Q புள்ளி P, R வழிச் செல்லும் கோட்டில் அமைய வேண்டும். அதன் இரு ஆயத்தொலைகளும் வினாவில் கொடுக்கப்பட்ட சமன்பாட்டை நிறைவு செய்ய வேண்டும்."
+    },
+    plan: {
+      en: "Use zero triangle area to obtain one linear equation. Combine it with the given equation so the terms in c cancel.",
+      ta: "முக்கோணப் பரப்பைப் பூச்சியமாக்கி ஒரு நேரியல் சமன்பாட்டைப் பெறுக. c உள்ள உறுப்புகள் நீங்குமாறு அதனுடன் தரப்பட்ட சமன்பாட்டை இணைக்கவும்."
+    },
+    verify: {
+      en: "From P to (3, −2) the displacement is 4 across and 2 up. From P to R it is 6 across and 3 up. The ratios agree, and twice 3 minus 2 is 4.",
+      ta: "(3, −2) என்பது P-இலிருந்து 4 அலகுகள் வலப்புறமும் 2 மேலுமாக அமைந்துள்ளது. R-க்கு அவை 6, 3. இரு சாய்வுகளும் சமம். 3-இன் இருமடங்கிலிருந்து 2-ஐக் கழித்தால் 4 கிடைக்கும்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Turn collinearity into an equation", ta: "ஒரு கோடமைவைச் சமன்பாடாக எழுதுதல்" } },
+      { indexes: [2, 3], marks: 2 }
+    ]
+  },
+  'c10-5-example-5-5': {
+    understand: {
+      en: "The same triangular tile covers each part of the floor. Its three vertices specify the size of a single tile.",
+      ta: "தரையின் ஒவ்வொரு பகுதியையும் ஒரே மாதிரியான முக்கோண ஓடு மூடுகிறது. ஓர் ஓட்டின் மூன்று முனைப்புள்ளிகள் அதன் அளவைக் குறிக்கின்றன."
+    },
+    plan: {
+      en: "Calculate the area of a tile using its coordinates. Multiply by 110 because the tiles cover the floor without overlap.",
+      ta: "ஆயத்தொலைகளிலிருந்து ஓர் ஓட்டின் பரப்பைக் கணக்கிடுக. ஓடுகள் ஒன்றின்மேல் ஒன்று அமையாமல் தரையை மூடுவதால் பரப்பை 110-ஆல் பெருக்குக."
+    },
+    verify: {
+      en: "The horizontal base between the two upper vertices is 4 units and the third vertex is 3 units below it. The triangle area is 6, and 11 groups of 10 tiles give 660.",
+      ta: "மேலுள்ள இரு முனைப்புள்ளிகளுக்கிடையே கிடைமட்ட அடிப்பக்கம் 4 அலகுகள். மூன்றாவது முனை அதற்கு 3 அலகுகள் கீழே உள்ளது. முக்கோணப் பரப்பு 6. பத்து ஓடுகள் கொண்ட 11 தொகுதிகளின் பரப்பு 660."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Find the area of one tile", ta: "ஓர் ஓட்டின் பரப்பைக் காணுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-6': {
+    understand: {
+      en: "The four points give a quadrilateral. The polygon's boundary order matters because other connections could cross.",
+      ta: "நான்கு புள்ளிகளும் ஒரு நாற்கரத்தை அமைக்கின்றன. வேறு வரிசையில் இணைத்தால் பக்கங்கள் குறுக்கிடலாம். ஆகவே எல்லை வரிசை முக்கியம்."
+    },
+    plan: {
+      en: "Follow the figure around the boundary and form the two cross-product sums. Their absolute difference is twice the area.",
+      ta: "படத்தில் காட்டப்பட்ட எல்லை வரிசையைப் பின்பற்றி இரு குறுக்குப் பெருக்கல் கூட்டுத்தொகைகளை அமைக்கவும். அவற்றின் வேறுபாட்டின் தனிமதிப்பு பரப்பின் இருமடங்கு."
+    },
+    verify: {
+      en: "The diagonal AC splits the region into triangles with double areas 47 and 111. Half their sum is 79 square units.",
+      ta: "AC மூலைவிட்டம் பகுதியை 47, 111 என்ற இருமடங்குப் பரப்புகள் கொண்ட இரு முக்கோணங்களாகப் பிரிக்கிறது. அவற்றின் கூட்டுத்தொகையில் பாதி 79 சதுர அலகுகள்."
+    },
+    historicalMarks: 5,
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Arrange the four boundary vertices", ta: "எல்லையில் நான்கு முனைப்புள்ளிகளை வரிசைப்படுத்துதல்" } },
+      { indexes: [2], marks: 3 },
+      { indexes: [3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-7': {
+    understand: {
+      en: "The diagram shows the four corners of the lot. The cost rate is given for each square foot.",
+      ta: "வாகன நிறுத்தத்தின் நான்கு மூலைகள் படத்தில் காட்டப்பட்டுள்ளன. ஒரு சதுர அடிக்கான செலவு தரப்பட்டுள்ளது."
+    },
+    plan: {
+      en: "Use the vertex order in the diagram to compute the quadrilateral's area. Multiply it by the cost per square foot.",
+      ta: "படத்தின் முனை வரிசையைப் பயன்படுத்தி நாற்கரத்தின் பரப்பைக் கணக்கிடுக. அதை ஒரு சதுர அடிக்கான செலவால் பெருக்கவும்."
+    },
+    verify: {
+      en: "The surrounding 4-by-7 rectangle has area 28. Subtracting the four corner gaps leaves 16 square feet. Ten square feet cost ₹13,000 and six cost ₹7,800, for ₹20,800.",
+      ta: "சுற்றியுள்ள 4 அடி அகலமும் 7 அடி உயரமும் கொண்ட செவ்வகத்தின் பரப்பு 28. நான்கு மூலை இடைவெளிகளைக் கழித்தால் 16 சதுர அடி எஞ்சும். பத்து சதுர அடிக்கு ₹13,000, ஆறு சதுர அடிக்கு ₹7,800. மொத்தம் ₹20,800."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 2, title: { en: "Find the parking area's square footage", ta: "வாகன நிறுத்தத்தின் பரப்பைச் சதுர அடியில் காணுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-8': {
+    understand: {
+      en: "The first part gives the inclination and asks for the slope. The second gives the slope and asks for the inclination.",
+      ta: "முதல் பகுதியில் சாய்வுக்கோணம் தரப்பட்டு சாய்வு கேட்கப்படுகிறது. இரண்டாம் பகுதியில் சாய்வு தரப்பட்டு சாய்வுக்கோணம் கேட்கப்படுகிறது."
+    },
+    plan: {
+      en: "Use tangent for the first part. For the second part, find the standard angle whose tangent equals the given positive slope.",
+      ta: "முதல் பகுதிக்குச் சாய்வுக்கோணத்தின் டேஞ்சன்டைப் பயன்படுத்துக. இரண்டாம் பகுதியில் தரப்பட்ட மிகைச் சாய்வை டேஞ்சன்டாகக் கொண்ட சிறப்புக் கோணத்தைக் காண்க."
+    },
+    verify: {
+      en: "In the standard 30–60 right triangle the legs have ratio 1 to the square root of three. Exchanging the angle exchanges opposite and adjacent legs, so the two slopes are reciprocals.",
+      ta: "30, 60 பாகை கொண்ட செங்கோண முக்கோணத்தில் கர்ணம் அல்லாத இரு பக்கங்களின் விகிதம் 1 : 3-இன் வர்க்கமூலம். கோணம் மாறும்போது எதிர், அடுத்த பக்கங்கள் இடம் மாறுவதால் இரு சாய்வுகளும் ஒன்றுக்கொன்று தலைகீழிகள்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Find the slope for the given inclination", ta: "தரப்பட்ட சாய்வுக்கோணத்திற்கான சாய்வைக் காணுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-9': {
+    understand: {
+      en: "Each part gives a distinct pair of points. The three parts include integer coordinates, fractional coordinates and equal horizontal coordinates.",
+      ta: "ஒவ்வொரு பகுதியும் ஒரு தனிப் புள்ளிச் சோடியைத் தருகிறது. முழு எண் ஆயத்தொலைகள், பின்ன ஆயத்தொலைகள், சம கிடைமட்ட ஆயத்தொலைகள் ஆகிய மூன்று நிலைகள் உள்ளன."
+    },
+    plan: {
+      en: "Subtract the coordinates in the same endpoint order, calculate rise over run, and use common denominators for fractions. If the run is zero, the line is vertical.",
+      ta: "ஆயத்தொலைகளை ஒரே முனை வரிசையில் கழித்து செங்குத்து மாற்றத்தைக் கிடைமட்ட மாற்றத்தால் வகுக்கவும். பின்னங்களுக்கு பொதுப் பகுதியைப் பயன்படுத்துக. கிடைமட்ட மாற்றம் பூச்சியமெனில் கோடு செங்குத்தானது."
+    },
+    verify: {
+      en: "The first pair moves 3 right and 1 up. The second has negative rise with positive run. In the third, both points have horizontal coordinate 14, so there is no finite slope.",
+      ta: "முதற் சோடியில் வலப்புற மாற்றம் 3, மேல்நோக்கிய மாற்றம் 1. இரண்டாம் சோடியில் கிடைமட்ட மாற்றம் மிகை, செங்குத்து மாற்றம் குறை. மூன்றாம் சோடியில் இரு கிடைமட்ட ஆயத்தொலைகளும் 14 என்பதால் சாய்வு வரையறுக்கப்படவில்லை."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Calculate the first pair's slope", ta: "முதல் புள்ளிச் சோடியின் சாய்வைக் கணக்கிடுதல்" } },
+      { indexes: [2], marks: 1 },
+      { indexes: [3, 4], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-10': {
+    understand: {
+      en: "The endpoints specify two lines, and both pairs have different horizontal coordinates.",
+      ta: "முனைப்புள்ளிகள் இரு கோடுகளைக் குறிக்கின்றன. இரு சோடிகளிலும் கிடைமட்ட ஆயத்தொலைகள் வேறுபடுகின்றன."
+    },
+    plan: {
+      en: "Find the two slopes from their endpoint differences. Their product is −1 exactly when these lines are perpendicular.",
+      ta: "முனை ஆயத்தொலை வேறுபாடுகளிலிருந்து இரு சாய்வுகளையும் காண்க. அவற்றின் பெருக்கற்பலன் −1 எனில் இக்கோடுகள் செங்குத்தானவை."
+    },
+    verify: {
+      en: "The direction vectors are (7, 6) and (6, −7). Their pairwise product sum is 42 minus 42, so the directions are perpendicular.",
+      ta: "திசை இடப்பெயர்ச்சிகள் (7, 6), (6, −7). ஒத்த உறுப்புப் பெருக்கல்களின் கூட்டுத்தொகை 42-இலிருந்து 42-ஐக் கழித்த பூச்சியம். எனவே திசைகள் செங்குத்தானவை."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Find the two finite slopes", ta: "வரையறுக்கப்பட்ட இரு சாய்வுகளைக் காணுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-11': {
+    understand: {
+      en: "Compare the directions of p and q. Lines with the same slope may coincide or be distinct and parallel.",
+      ta: "p, q கோடுகளின் திசைகளை ஒப்பிடுக. ஒரே சாய்வுள்ள கோடுகள் ஒன்றாகவோ வெவ்வேறாக இணையாகவோ அமையலாம்."
+    },
+    plan: {
+      en: "Compute both slopes and compare the heights at a common horizontal coordinate to confirm the lines are distinct.",
+      ta: "இரு சாய்வுகளையும் கணக்கிடுக. கோடுகள் வெவ்வேறானவை என உறுதிசெய்ய ஒரே கிடைமட்ட ஆயத்தொலையில் அவற்றின் செங்குத்து ஆயத்தொலைகளை ஒப்பிடுக."
+    },
+    verify: {
+      en: "At horizontal coordinate 12 the lines have vertical coordinates 4 and 2. Their rise-to-run ratios are equal, so they are distinct parallel lines.",
+      ta: "கிடைமட்ட ஆயத்தொலை 12-இல் கோடுகளின் செங்குத்து ஆயத்தொலைகள் 4, 2. அவற்றின் சாய்வு விகிதங்கள் சமம் என்பதால் அவை வெவ்வேறு இணைகோடுகள்."
+    },
+    historicalMarks: 2,
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Calculate the slope of each line", ta: "ஒவ்வொரு கோட்டின் சாய்வைக் கணக்கிடுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-12': {
+    understand: {
+      en: "The three points must lie on one straight line. The diagram suggests the result; the coordinates give the proof.",
+      ta: "மூன்று புள்ளிகளும் ஒரே நேர்க்கோட்டில் அமைய வேண்டும். படம் முடிவைக் காட்டுகிறது. ஆயத்தொலைகளால் அதை நிறுவலாம்."
+    },
+    plan: {
+      en: "Compare the slopes of the two segments that share B. Since each is finite, their equality places both segments on the same line.",
+      ta: "B-ஐப் பொதுப் புள்ளியாகக் கொண்ட இரு கோட்டுத்துண்டுகளின் சாய்வுகளை ஒப்பிடுக. இரண்டும் வரையறுக்கப்பட்டவை. அவை சமம் எனில் இரு கோட்டுத்துண்டுகளும் ஒரே கோட்டில் அமையும்."
+    },
+    verify: {
+      en: "The average of the coordinates of A and B is (2, 2), exactly C. Thus C actually lies halfway between the other two points.",
+      ta: "A, B ஆயத்தொலைகளின் சராசரி (2, 2). அதுவே C. எனவே C மற்ற இரு புள்ளிகளுக்கு நடுவில் அமைந்துள்ளது."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Calculate slopes through the common point", ta: "பொதுப்புள்ளி வழிச் செல்லும் சாய்வுகளைக் கணக்கிடுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
   'c10-5-ex5-1-q1-i': {
     understand: {
       en: 'The exercise gives three vertices of a triangle and asks for its area in square units. The negative coordinates locate points to the left of or below the origin.',

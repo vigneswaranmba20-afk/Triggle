@@ -174,3 +174,15 @@ The nine added routes use the existing worked examples. Compare English source P
 | 2.10 | 51 / 52 | The two printed solutions (2, 5) and (5, 2) satisfy the exercise. The positive-integer domain also allows (1, 800) and (800, 1). Enumeration among the positive divisors of 800 verifies exactly these four pairs. |
 
 Example 2.10 carries an ECHO-supported two-mark total for March 2024 Q17 and July 2025 supplementary Q17. The two individual stage credits are practice guidance. The remaining eight examples use suggested practice marks. All nine records passed the existing canonical worked-example suite, the staged bilingual and stage-order checks, and 54 strict KaTeX renders across working and answers. The factor tree was compared with the PDF and existing vector labels. This batch did not run a fresh standalone fullscreen browser pass.
+### ECHO-linked Worked Examples 2.36, 2.38, 2.42 and 2.51
+
+Both 2025 PDF editions were visually checked against the four existing bilingual routes. The ECHO total for each route is supported by a whole-question exact match. Individual stage credits are practice guidance.
+
+| Example | English / Tamil PDF page | Independent check | ECHO match |
+| --- | --- | --- | --- |
+| 2.36 | 71 / 72 | Enumerated all 43 multiples of 7 strictly between 300 and 600. They run from 301 through 595 and sum to 19,264. | March 2026 Q31, 5 marks |
+| 2.38 | 72 / 72 | Directly summed each side for house numbers 1 through 49. Only 35 yields equal sides, each 595. | March 2023 Q30, 5 marks |
+| 2.42 | 76 / 76 | Divided 9 by 3 seven times using exact rational arithmetic, obtaining 1/243. | July 2024 supplementary Q17, 2 marks |
+| 2.51 | 81 / 81 | Summed repeated-digit integers directly for n = 1 through 20 and checked the symbolic formula by subtracting the sum for n − 1. | March 2023 Q31, 5 marks |
+
+The four overlays passed the staged curriculum loader, bilingual stage checks, 18 strict KaTeX renders, and exact ECHO checks. Example 2.51's two variant ECHO matches remain variants.

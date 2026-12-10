@@ -544,5 +544,98 @@ window.TriggleG10SocratesChapter6 = {
     plan: { en: "Invert and square the given equation. Use the cosine-squared identity and cancel the common factor, then substitute in the target quotient.", ta: "கொடுத்த சமன்பாட்டைத் தலைகீழாக்கி வர்க்கப்படுத்துக. கொசைன் வர்க்க முற்றொருமையால் பொதுக்காரணியை நீக்கி, கேட்ட பின்னத்தில் பிரதியிடுக." },
     verify: { en: "At θ = 30°, a is √3. The target ratio is (3 − 1)/(3 + 1) = 1/2, matching sine of 30°.", ta: "θ = 30° எனில் a என்பது √3. கேட்ட விகிதம் (3 − 1)/(3 + 1) = 1/2. இது 30° சைன் மதிப்புடன் பொருந்துகிறது." },
     stages: [{"indexes": [0], "marks": 2, "title": {"en": "Find a squared in terms of sine.", "ta": "a வர்க்கத்தைச் சைன் மூலம் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-3-q1': {
+    understand: { en: "The angle of depression at the top equals the angle of elevation at the car. The requested distance is horizontal.", ta: "மேலுள்ள இறக்கக்கோணம் மகிழுந்திலுள்ள ஏற்றக்கோணத்திற்குச் சமம். கேட்டது கிடைத்தளத் தொலைவு." },
+    plan: { en: "Use tangent of 30° as the vertical height divided by the ground distance, then solve for the distance.", ta: "30° டேஞ்சன்டைச் செங்குத்து உயரத்தைக் கிடைத்தளத் தொலைவால் வகுத்த விகிதமாகப் பயன்படுத்தித் தொலைவைக் காண்க." },
+    verify: { en: "A rise of 50√3 over a run of 150 gives √3/3, the tangent of 30°.", ta: "150 கிடைத்தளத் தொலைவில் 50√3 உயரம் எனில் விகிதம் √3/3. அதுவே 30° டேஞ்சன்ட்." },
+    historicalMarks: 2,
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Form the right triangle with the rock height and ground distance.", "ta": "பாறை உயரத்தையும் தரைத் தொலைவையும் கொண்டு செங்கோண முக்கோணத்தை அமைக்கவும்."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-6-ex6-3-q2': {
+    understand: { en: "The two roof heights differ by the vertical leg of the sight triangle. Its horizontal leg is the 70 m building separation.", ta: "கூரை உயரங்களின் வேறுபாடே பார்வை முக்கோணத்தின் செங்குத்துப் பக்கம். அதன் கிடைத்தளப் பக்கம் கட்டடங்களுக்கு இடையிலான 70 மீ." },
+    plan: { en: "At 45° the vertical drop equals the horizontal run. Subtract this drop from the taller building's height.", ta: "45°-இல் செங்குத்து இறக்கமும் கிடைத்தளத் தொலைவும் சமம். இந்த இறக்கத்தை உயரமான கட்டட உயரத்திலிருந்து கழிக்கவும்." },
+    verify: { en: "The derived roof at 50 m is 70 m below the 120 m roof. The equal 70 m legs give a 45° line of sight.", ta: "பெற்ற 50 மீ கூரை, 120 மீ கூரைக்கு 70 மீ கீழே உள்ளது. சமமான 70 மீ பக்கங்கள் 45° பார்வைக்கோட்டைத் தருகின்றன." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Relate the two roof heights to the sight triangle.", "ta": "இரு கூரை உயரங்களையும் பார்வை முக்கோணத்துடன் தொடர்புபடுத்துக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-3-q3': {
+    understand: { en: "Both sightings have the same horizontal distance to the post. A larger depression angle looks down to the bottom, so 60° is paired with the full tower height.", ta: "இரு பார்வைகளுக்கும் கம்பம் வரையிலான கிடைத்தளத் தொலைவு ஒன்றே. அதிக இறக்கக்கோணம் கம்பத்தின் அடியை நோக்குகிறது. 60° முழுக் கோபுர உயரத்துடன் பொருந்தும்." },
+    plan: { en: "Use the bottom sighting to get horizontal distance. Use the 38° sighting to get the drop from the tower top to the post top and subtract it from 60 m.", ta: "அடிப் பார்வையிலிருந்து கிடைத்தளத் தொலைவைப் பெறுக. 38° பார்வையிலிருந்து இரு உச்சிகளுக்கிடையேயான இறக்கத்தைக் கண்டு 60 மீ-இலிருந்து கழிக்கவும்." },
+    verify: { en: "The derived post height leaves a 27.07 m drop. Dividing by about 34.64 m gives 0.781 after rounding, consistent with the supplied tangent 0.7813.", ta: "பெற்ற கம்ப உயரத்தால் 27.07 மீ இறக்கம் எஞ்சுகிறது. அதைச் சுமார் 34.64 மீ-ஆல் வகுத்தால் வட்டமிடலுக்குப் பின் சுமார் 0.781. கொடுத்த டேஞ்சன்ட் 0.7813-க்கு இது பொருந்துகிறது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Find the horizontal distance with the steeper sight line.", "ta": "அதிக இறக்கமுள்ள பார்வைக்கோட்டைக் கொண்டு கிடைத்தளத் தொலைவைக் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-3-q4': {
+    understand: { en: "Both boats are on the same side of the point below the plane in the textbook model. Their angles use the same vertical height of 1800 m.", ta: "பாடநூல் மாதிரியில் விமானத்தின் கீழுள்ள புள்ளிக்கு ஒரே பக்கத்தில் இரு படகுகளும் உள்ளன. அவற்றின் கோணங்களுக்கு ஒரே செங்குத்து உயரம் 1800 மீ." },
+    plan: { en: "Find both horizontal distances with tangent, placing the 60° boat nearer. Subtract the nearer distance from the farther one.", ta: "டேஞ்சன்ட் மூலம் இரு கிடைத்தளத் தொலைவுகளையும் காண்க. 60° படகு அருகில் உள்ளது. தொலைவிலுள்ள படகின் தொலைவிலிருந்து அருகிலுள்ளதைக் கழிக்கவும்." },
+    verify: { en: "The 30° run is three times the 60° run, so the gap equals twice the 60° run. This gives 1200√3 m.", ta: "30° கிடைத்தளத் தொலைவு 60° தொலைவின் மும்மடங்கு. இடைவெளி 60° தொலைவின் இருமடங்கு. ஆகவே அது 1200√3 மீ." },
+    historicalMarks: 5,
+    stages: [{"indexes": [0], "marks": 3, "title": {"en": "Calculate the two distances from the point below the aircraft.", "ta": "விமானத்தின் கீழுள்ள புள்ளியிலிருந்து இரு தொலைவுகளையும் கணக்கிடுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-3-q5': {
+    understand: { en: "The ships are on opposite sides of the lighthouse foot, on a line through it. Their separation is the sum of the two ground distances.", ta: "கப்பல்கள் கலங்கரை விளக்கத்தின் அடிக்கு எதிரெதிர் பக்கங்களில் ஒரே கோட்டில் உள்ளன. அவற்றுக்கிடையிலான தொலைவு இரு தரைத் தொலைவுகளின் கூடுதல்." },
+    plan: { en: "Divide the lighthouse height by each tangent. Add the resulting distances using a common denominator.", ta: "கலங்கரை விளக்க உயரத்தை ஒவ்வொரு டேஞ்சன்டாலும் வகுக்கவும். கிடைக்கும் தொலைவுகளைப் பொதுப் பகுதியுடன் கூட்டுக." },
+    verify: { en: "If h equals √3 m, the two runs are 3 m and 1 m. The 4 m total agrees with 4h/√3.", ta: "h என்பது √3 மீ எனில் இரு கிடைத்தளத் தொலைவுகள் 3 மீ, 1 மீ. அவற்றின் கூடுதல் 4 மீ என்பது 4h/√3 உடன் பொருந்துகிறது." },
+    historicalMarks: 5,
+    stages: [{"indexes": [0], "marks": 3, "title": {"en": "Form the tangent relation on each side of the lighthouse.", "ta": "கலங்கரை விளக்கத்தின் ஒவ்வொரு பக்கத்திலும் டேஞ்சன்ட் தொடர்பை அமைக்கவும்."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-3-q6': {
+    understand: { en: "The lift moves vertically, so the distance along the ground to the fountain stays fixed at 30√3 feet.", ta: "மின்தூக்கி செங்குத்தாக நகர்வதால் நீரூற்றுக்கான தரைத் தொலைவு 30√3 அடியாக மாறாமல் உள்ளது." },
+    plan: { en: "Use the 30° angle to find the lift's later height. Subtract the later height from 90 feet and divide by two minutes.", ta: "30° கோணத்திலிருந்து மின்தூக்கியின் பிந்தைய உயரத்தைக் காண்க. அதை 90 அடியிலிருந்து கழித்து இரு நிமிடங்களால் வகுக்கவும்." },
+    verify: { en: "At the derived speed of 30 feet per minute, the lift falls 60 feet in two minutes. A remaining height of 30 feet over 30√3 feet gives tangent 30°.", ta: "பெற்ற நிமிடத்திற்கு 30 அடி வேகத்தில் மின்தூக்கி இரண்டு நிமிடங்களில் 60 அடி இறங்கும். 30√3 அடி தரைத் தொலைவுக்கு 30 அடி மீதி உயரம் 30° டேஞ்சன்டைத் தருகிறது." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Find the lift height after the angle becomes 30°.", "ta": "கோணம் 30° ஆன பின் மின்தூக்கி உயரத்தைக் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-4-q1': {
+    understand: { en: "A horizontal line from the first treetop separates the second tree into a lower segment 13 m high and an unknown upper segment.", ta: "முதல் மர உச்சியிலிருந்து வரையும் கிடைக்கோடு இரண்டாம் மரத்தை 13 மீ உயரக் கீழ்ப்பகுதியாகவும் தெரியாத மேற்பகுதியாகவும் பிரிக்கிறது." },
+    plan: { en: "Use the 30° depression to find the gap. The 45° rise equals the gap, so add it to 13 m.", ta: "30° இறக்கக்கோணத்தால் இடைவெளியைக் காண்க. 45° ஏற்றத்தின் உயரம் அந்த இடைவெளிக்குச் சமம். அதை 13 மீ-உடன் கூட்டுக." },
+    verify: { en: "A 22.52 m gap gives a drop/run ratio of about 0.577 and an upper rise/run ratio of one, consistent with 30° and 45°.", ta: "22.52 மீ இடைவெளியில் இறக்கம், கிடைத்தளத் தொலைவு விகிதம் சுமார் 0.577. மேல் ஏற்றம், கிடைத்தளத் தொலைவு விகிதம் ஒன்று. இவை 30°, 45° உடன் பொருந்துகின்றன." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Write tangent relations for the downward and upward views.", "ta": "கீழ்நோக்கு, மேல்நோக்குப் பார்வைகளுக்கு டேஞ்சன்ட் தொடர்புகளை எழுதுக."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-6-ex6-4-q2': {
+    understand: { en: "The waterline at the hill base is 40 m below the deck. The hilltop is above the deck, so its total height includes both vertical pieces.", ta: "குன்றின் அடியிலுள்ள நீர்மட்டம் கப்பல் தளத்திலிருந்து 40 மீ கீழே. குன்றின் உச்சி தளத்திற்கு மேலே உள்ளது. எனவே மொத்த உயரத்தில் இரு செங்குத்துப் பகுதிகளும் அடங்கும்." },
+    plan: { en: "Use the 30° downward sight to get the horizontal distance, then multiply that distance by tangent 60° to get the rise above deck level.", ta: "30° கீழ்நோக்குப் பார்வையால் கிடைத்தளத் தொலைவைக் காண்க. தளத்திற்கு மேலுள்ள உயரத்துக்கு அந்தத் தொலைவை 60° டேஞ்சன்டால் பெருக்குக." },
+    verify: { en: "A 160 m hilltop is 120 m above the deck. With distance 40√3 m, its rise/run ratio is √3 and the base drop/run ratio is 1/√3.", ta: "160 மீ குன்றின் உச்சி கப்பல் தளத்தைவிட 120 மீ மேலே. 40√3 மீ தொலைவில் ஏற்ற விகிதம் √3, அடி இறக்க விகிதம் 1/√3." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Set up both right triangles from deck level.", "ta": "கப்பல் தள மட்டத்திலிருந்து இரு செங்கோண முக்கோணங்களையும் அமைக்கவும்."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-6-ex6-4-q3': {
+    understand: { en: "The reflection is as far below the lake surface as the cloud is above it. Both sight lines share the same horizontal run.", ta: "மேகம் ஏரிப் பரப்பிற்கு எவ்வளவு மேலே உள்ளதோ அதன் பிம்பம் அவ்வளவு கீழே உள்ளது. இரு பார்வைக்கோடுகளுக்கும் ஒரே கிடைத்தளத் தொலைவு." },
+    plan: { en: "Write the upward rise as x and the downward drop as 2h + x. Equate the two forms for horizontal distance and solve for h + x.", ta: "மேல்நோக்கிய உயரத்தை x எனவும் கீழ்நோக்கிய இறக்கத்தை 2h + x எனவும் எழுதுக. கிடைத்தளத் தொலைவுக்கான இரு வடிவங்களையும் சமப்படுத்தி h + x-ஐக் காண்க." },
+    verify: { en: "If the two tangents are 1/2 and 1, the height formula gives 3h. Then the rises and drops are 2h and 4h over one common run of 4h.", ta: "இரு டேஞ்சன்டுகள் 1/2, 1 எனில் சூத்திரம் 3h உயரத்தைக் கொடுக்கிறது. அப்போது ஏற்றம் 2h, இறக்கம் 4h; பொது கிடைத்தளத் தொலைவு 4h." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Express the same horizontal run from both sight lines.", "ta": "இரு பார்வைக்கோடுகளிலிருந்தும் ஒரே கிடைத்தளத் தொலைவை எழுதுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-6-ex6-4-q4': {
+    understand: { en: "The separation of the two buildings is common to both right triangles. The comparison threshold 120 m is supplied by the question.", ta: "இரு கட்டடங்களுக்கிடையிலான தொலைவு இரு செங்கோண முக்கோணங்களுக்கும் பொதுவானது. ஒப்பிட வேண்டிய 120 மீ வரம்பு கேள்வியிலேயே தரப்பட்டுள்ளது." },
+    plan: { en: "Use the 30° angle with the known apartment height to get the distance. Use the 60° angle and that distance for the tower height, then compare with 120 m.", ta: "தெரிந்த குடியிருப்பு உயரத்தையும் 30° கோணத்தையும் கொண்டு தொலைவைக் காண்க. அதனுடன் 60° கோணத்தைப் பயன்படுத்திக் கோபுர உயரத்தைக் கண்டு 120 மீ-உடன் ஒப்பிடுக." },
+    verify: { en: "The tangent ratio between 60° and 30° is three, making the tower three times 50 m. It exceeds the problem's threshold by 30 m.", ta: "60°, 30° டேஞ்சன்டுகளின் விகிதம் மூன்று. எனவே கோபுர உயரம் 50 மீ-இன் மும்மடங்கு. கேள்வியின் வரம்பைவிட அது 30 மீ அதிகம்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Write tangent relations using the common separation.", "ta": "பொதுத் தொலைவுடன் டேஞ்சன்ட் தொடர்புகளை எழுதுக."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-6-ex6-4-q5-i': {
+    understand: { en: "The lamp extends above the top of the apartment. Its total height equals the apartment height plus the additional rise.", ta: "விளக்குக் கம்பம் குடியிருப்பின் உச்சியை விட உயர்ந்துள்ளது. அதன் மொத்த உயரம் குடியிருப்பின் உயரத்துடன் கூடுதல் ஏற்றத்தைக் கூட்டியதாகும்." },
+    plan: { en: "Find the horizontal separation using 30°. Use tangent 60° for the rise and add the apartment's 66 m.", ta: "30° மூலம் கிடைத்தளத் தொலைவைக் காண்க. 60° டேஞ்சன்டால் ஏற்றத்தைக் கணக்கிட்டு குடியிருப்பின் 66 மீ-ஐக் கூட்டுக." },
+    verify: { en: "The rise is three times the drop of 66 m because both angles share a horizontal leg. The total height is therefore four times 66 m.", ta: "இரு கோணங்களுக்கும் ஒரே கிடைத்தளப் பக்கம். ஏற்றம் 66 மீ இறக்கத்தின் மும்மடங்கு. எனவே மொத்த உயரம் 66 மீ-இன் நான்கு மடங்கு." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Use the lower sight line to find the separation.", "ta": "கீழ்ப் பார்வைக்கோட்டால் இடைவெளியைக் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-4-q5-ii': {
+    understand: { en: "The difference in heights is just the lamp's rise above the roof level. The rise uses the 60° sight angle.", ta: "உயரங்களின் வேறுபாடு கூரை மட்டத்திற்கு மேலுள்ள விளக்கின் உயரம். அந்த ஏற்றத்துக்கு 60° பார்வைக்கோணம் பயன்படும்." },
+    plan: { en: "Apply tangent 60° to the common horizontal leg, or subtract the apartment height from the full lamp height.", ta: "பொது கிடைத்தளப் பக்கத்துடன் 60° டேஞ்சன்டைப் பயன்படுத்துக. அல்லது முழுக் கம்ப உயரத்திலிருந்து குடியிருப்பு உயரத்தைக் கழிக்கவும்." },
+    verify: { en: "Adding the difference 198 m to the 66 m apartment returns the full 264 m lamp height.", ta: "198 மீ வேறுபாட்டை 66 மீ குடியிருப்பு உயரத்துடன் கூட்டினால் முழு விளக்குக் கம்ப உயரம் 264 மீ கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find the vertical rise above the apartment roof.", "ta": "குடியிருப்புக் கூரைக்கு மேலுள்ள செங்குத்து ஏற்றத்தைக் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-4-q5-iii': {
+    understand: { en: "This part asks for the horizontal gap between the two vertical structures. The apartment supplies the 66 m vertical drop to the lamp foot.", ta: "இப்பகுதி இரு செங்குத்து அமைப்புகளுக்கிடையேயான கிடைத்தள இடைவெளியைக் கேட்கிறது. குடியிருப்பிலிருந்து கம்பத்தின் அடிவரை 66 மீ செங்குத்து இறக்கம் உள்ளது." },
+    plan: { en: "Use the known drop with the 30° tangent and round the resulting horizontal length at the end.", ta: "தெரிந்த இறக்கத்துடன் 30° டேஞ்சன்டைப் பயன்படுத்துக. கிடைக்கும் கிடைத்தள நீளத்தை இறுதியில் வட்டமிடுக." },
+    verify: { en: "Dividing the 66 m drop by about 114.31 m gives 0.577, the expected tangent for a 30° angle.", ta: "66 மீ இறக்கத்தைச் சுமார் 114.31 மீ-ஆல் வகுத்தால் 0.577. இது 30°-க்கான எதிர்பார்க்கப்படும் டேஞ்சன்ட்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Set the depression tangent equal to drop over run.", "ta": "இறக்கக்கோணத்தின் டேஞ்சன்டை இறக்கம் வகுத்தல் கிடைத்தளத் தொலைவு என அமைக்கவும்."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-6-ex6-4-q6-i': {
+    understand: { en: "The required vertical change belongs to the A-to-B sight triangle alone. Its horizontal leg is 8 km.", ta: "தேவையான செங்குத்து வேறுபாடு A முதல் B வரையுள்ள பார்வை முக்கோணத்துக்கு மட்டும் உரியது. அதன் கிடைத்தளப் பக்கம் 8 கி.மீ." },
+    plan: { en: "Multiply that horizontal leg by tangent 20° to get the vertical drop.", ta: "செங்குத்து இறக்கத்தைக் காண அந்தக் கிடைத்தளப் பக்கத்தை 20° டேஞ்சன்டால் பெருக்குக." },
+    verify: { en: "Dividing the unrounded 2.912 km drop by 8 km recovers the input tangent exactly, 0.3640.", ta: "வட்டமிடாத 2.912 கி.மீ இறக்கத்தை 8 கி.மீ-ஆல் வகுத்தால் கொடுத்த டேஞ்சன்ட் 0.3640 சரியாகக் கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Write the tangent relation between A and B.", "ta": "A, B இடையேயான டேஞ்சன்ட் தொடர்பை எழுதுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-6-ex6-4-q6-ii': {
+    understand: { en: "The B-to-C sight line rises at 30° over a horizontal run of 12 km. This triangle is independent of the A-to-B measurement.", ta: "B முதல் C வரையுள்ள பார்வைக்கோடு 12 கி.மீ கிடைத்தளத் தொலைவுக்கு 30° ஏறுகிறது. இந்த முக்கோணம் A முதல் B வரையிலான அளவிலிருந்து தனியானது." },
+    plan: { en: "Apply the tangent of the 30° angle to the 12 km run, then simplify and round the vertical rise.", ta: "12 கி.மீ கிடைத்தளத் தொலைவுக்கு 30° டேஞ்சன்டைப் பயன்படுத்தி செங்குத்து ஏற்றத்தைச் சுருக்கி வட்டமிடுக." },
+    verify: { en: "The exact ratio of the rise 4√3 km to 12 km is √3/3. That equals tangent 30° independently of decimal rounding.", ta: "4√3 கி.மீ ஏற்றத்திற்கும் 12 கி.மீ-க்கும் துல்லிய விகிதம் √3/3. தசம வட்டமிடலைச் சாராமல் அது 30° டேஞ்சன்டிற்குச் சமம்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Use tangent to relate the B-to-C vertical and horizontal changes.", "ta": "B, C இடையிலான செங்குத்து, கிடைத்தள வேறுபாடுகளை டேஞ்சன்டால் தொடர்புபடுத்துக."}}, {"indexes": [1], "marks": 2}]
   }
 };

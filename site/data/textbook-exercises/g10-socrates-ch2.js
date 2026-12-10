@@ -1975,6 +1975,65 @@
         ta: display(String.raw`\begin{aligned}(a,b)\in\{&(1,800),(800,1),\\&(2,5),(5,2)\}\end{aligned}`, "(a, b) = (1, 800), (800, 1), (2, 5) அல்லது (5, 2)")
       }
     },
+    'c10-2-example-2-36': {
+      ...progression(
+        ["How can you find the first and last multiples of 7 strictly between 300 and 600?",
+          "300-க்கும் 600-க்கும் இடையே உள்ள 7-இன் முதல் மற்றும் கடைசி மடங்குகளை எவ்வாறு காணலாம்?"],
+        ["Locate the endpoint multiples. Count the steps of 7 between them and add one for the starting term. Multiply the term count by the mean of the endpoints.",
+          "இரு எல்லைகளில் உள்ள மடங்குகளைக் காண்க. அவற்றுக்கு இடையிலுள்ள 7 அளவிலான இடைவெளிகளை எண்ணி, தொடக்க உறுப்புக்காக ஒன்றைக் கூட்டுக. உறுப்புகளின் எண்ணிக்கையை எல்லை உறுப்புகளின் சராசரியால் பெருக்குக."],
+        ["The coefficients of 7 run from 43 through 85. Their sum is 43 × 64, so the required sum is 7 × 43 × 64 = 19,264.",
+          "7-இன் மடங்குகளுக்குரிய கெழுக்கள் 43 முதல் 85 வரை அமையும். அவற்றின் கூடுதல் 43 × 64. எனவே தேவைப்படும் கூடுதல் 7 × 43 × 64 = 19,264."],
+        [stage([0], 1, "Locate both endpoint multiples", "இரு எல்லை மடங்குகளைக் காணுதல்"),
+          stage([1], 2, "Count the terms", "உறுப்புகளை எண்ணுதல்"),
+          stage([2], 2, "Sum the arithmetic progression", "கூட்டுத் தொடர்வரிசையைக் கூட்டுதல்")]
+      ),
+      historicalMarks: 5
+    },
+    'c10-2-example-2-38': {
+      ...progression(
+        ["Which house number must be excluded from each side of the equality?",
+          "சமன்பாட்டின் இருபுறமும் எந்த வீட்டின் எண்ணைச் சேர்க்கக் கூடாது?"],
+        ["Let x be the house number. Write the sum after x as the sum from 1 to 49 minus the sum from 1 through x. Apply the triangular-number formula and solve.",
+          "வீட்டு எண்ணை x என்க. 1 முதல் 49 வரையுள்ள கூடுதலிலிருந்து 1 முதல் x வரையுள்ள கூடுதலைக் கழித்து, x-க்குப் பிந்தைய கூடுதலை எழுதுக. இயல் எண்களின் கூடுதல் சூத்திரத்தைப் பயன்படுத்தித் தீர்க்கவும்."],
+        ["The houses numbered 1 to 34 sum to 595. The 14 houses numbered 36 to 49 have mean 42.5 and sum to 595 as well.",
+          "1 முதல் 34 வரையுள்ள வீட்டு எண்களின் கூடுதல் 595. 36 முதல் 49 வரையுள்ள 14 வீட்டு எண்களின் சராசரி 42.5 என்பதால், அவற்றின் கூடுதலும் 595."],
+        [stage([0], 1, "Write the two equal sums", "சமமான இரு கூடுதல்களை எழுதுதல்"),
+          stage([1], 1, "Apply the sum formula", "கூடுதல் சூத்திரத்தைப் பயன்படுத்துதல்"),
+          stage([2,3], 3, "Solve for the positive house number", "மிகை வீட்டு எண்ணைக் கண்டறிதல்")]
+      ),
+      historicalMarks: 5
+    },
+    'c10-2-example-2-42': {
+      ...progression(
+        ["How many times is the common ratio applied to move from term 1 to term 8?",
+          "முதல் உறுப்பிலிருந்து எட்டாவது உறுப்புக்குச் செல்லப் பொது விகிதத்தால் எத்தனை முறை பெருக்க வேண்டும்?"],
+        ["Find the ratio from the first two terms, then apply it seven times to the first term. Simplify by cancelling powers of 3.",
+          "முதல் இரு உறுப்புகளிலிருந்து பொது விகிதத்தைக் காண்க. அதனால் முதல் உறுப்பை ஏழு முறை பெருக்குக. 3-இன் அடுக்குகளைச் சுருக்குக."],
+        ["Starting with the third term 1, five more divisions by 3 lead to the eighth term 1/243.",
+          "மூன்றாவது உறுப்பான 1-லிருந்து தொடர்ந்து ஐந்து முறை 3-ஆல் வகுக்க எட்டாவது உறுப்பு 1/243 கிடைக்கும்."],
+        [stage([0], 1, "Find the first term and common ratio", "முதல் உறுப்பையும் பொது விகிதத்தையும் காணுதல்"),
+          stage([1], 1, "Evaluate the eighth term", "எட்டாவது உறுப்பைக் கணக்கிடுதல்")]
+      ),
+      historicalMarks: 2
+    },
+    'c10-2-example-2-51': {
+      ...progression(
+        ["What expression in a power of 10 yields k copies of 9, and how can you turn those digits into 5s?",
+          "k முறை 9 என்ற இலக்கம் அமைய 10-இன் அடுக்கைப் பயன்படுத்தி எந்தக் கோவையை எழுதலாம்? அந்த இலக்கங்களை எவ்வாறு 5 ஆக மாற்றலாம்?"],
+        ["Write the term with k copies of 5 as (5/9)(10ᵏ − 1). Sum the powers of 10 as a geometric progression and subtract one for each of the n terms.",
+          "k முறை 5 என்ற இலக்கம் உள்ள உறுப்பை (5/9)(10ᵏ − 1) என எழுதுக. 10-இன் அடுக்குகளைப் பெருக்குத் தொடர்வரிசையாகக் கூட்டி, n உறுப்புகள் ஒவ்வொன்றிற்கும் ஒன்றைக் கழிக்கவும்."],
+        ["For n = 1 and n = 2, the formula gives 5 and 60. In general its successive difference is (5/9)(10ⁿ − 1), the nth repeated-digit term.",
+          "n = 1 மற்றும் n = 2 எனில் சூத்திரம் 5, 60 ஆகியவற்றைத் தருகிறது. பொதுவாகத் தொடர்ச்சியான இரு கூடுதல்களின் வித்தியாசம் (5/9)(10ⁿ − 1), அதுவே 5 என்ற இலக்கம் மீண்டும் வரும் n-வது உறுப்பு."],
+        [stage([0], 1, "Rewrite the repeated digits", "மீண்டும் வரும் இலக்கங்களை மாற்றி எழுதுதல்"),
+          stage([1], 2, "Separate the powers and the constants", "அடுக்குகளையும் மாறிலிகளையும் பிரித்தல்"),
+          stage([2], 2, "Sum the geometric progression", "பெருக்குத் தொடர்வரிசையைக் கூட்டுதல்")],
+        {
+          0: {mathTa: display(String.raw`S_n=\frac59\left(9+99+999+\cdots+\underbrace{(10^n-1)}_{n\text{-வது உறுப்பு}}\right)`, "Sₙ = (5/9)[9 + 99 + 999 + ⋯ + (10ⁿ − 1)]")},
+          1: {mathTa: display(String.raw`\begin{aligned}S_n&=\frac59\big[(10-1)+(100-1)+\cdots+(10^n-1)\big]\\&=\frac59\big[(10+100+\cdots+10^n)-n\big]\end{aligned}`, "Sₙ = (5/9)[(10 − 1) + (100 − 1) + ⋯ + (10ⁿ − 1)] = (5/9)[(10 + 100 + ⋯ + 10ⁿ) − n]")}
+        }
+      ),
+      historicalMarks: 5
+    },
     'c10-2-example-2-6': {
       historicalMarks: 5,
       working: {
