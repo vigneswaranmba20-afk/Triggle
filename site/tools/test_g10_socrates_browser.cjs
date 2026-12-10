@@ -54,10 +54,14 @@ async function check(page, id, data, { width, figure } = {}) {
       } else {
         for (const key of ['understand', 'plan', 'verify']) {
           const copy = panel.locator(`[data-solution-stage=${key}] p`);
-          const plain = data[key][lang];
-          if (await copy.locator('.frac, .triggle-math, sup').count()) {
-            assert((await copy.innerText()).trim().length > 0, id + ' equation within the explanation');
-          } else assert.equal(await copy.innerText(), plain, id);
+          const expected = await page.evaluate(text => {
+            const paragraph = document.createElement('p');
+            const authored = text.replace(/(^|[^\p{L}\d./])([−-]?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)(?![\p{L}\d/])/gu,
+              (_, before, numerator, denominator) => `${before}[[${numerator}|${denominator}]]`);
+            paragraph.innerHTML = window.TriggleNotation.render(authored);
+            return paragraph.innerHTML;
+          }, data[key][lang]);
+          assert.equal(await copy.innerHTML(), expected, `${id} ${lang} ${key} with inline notation`);
         }
       }
       assert.equal(await page.locator('#questionText').innerText(), before, id + ' prompt changed during mode switch');

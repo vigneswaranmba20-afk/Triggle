@@ -19,7 +19,7 @@
   function formatExplanation(text) {
     // Preserve prose and unit ratios. An explicit numeric fraction uses the
     // existing inline fraction syntax, and the renderer escapes the copy.
-    const notation = text.replace(/(^|[^\p{L}\d/])([−-]?\d+)\/(\d+)(?![\p{L}\d/])/gu,
+    const notation = text.replace(/(^|[^\p{L}\d./])([−-]?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)(?![\p{L}\d/])/gu,
       (_, before, numerator, denominator) => `${before}[[${numerator}|${denominator}]]`);
     return window.TriggleNotation.render(notation);
   }
