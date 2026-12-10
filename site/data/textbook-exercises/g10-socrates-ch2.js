@@ -2215,6 +2215,102 @@
         ta: display(String.raw`\text{புதன்கிழமை}`, "புதன்கிழமை.")
       }
     },
+    'c10-2-example-2-19': progression(
+        ["What changes in the denominator, the signed term and the decimal term in the three lists?",
+          "மூன்று பட்டியல்களிலும் முறையே பகுதி, குறியுடன் கூடிய உறுப்பு, தசம உறுப்பு எவ்வாறு மாறுகின்றன?"],
+        ["Keep the numerator of (i) fixed and add 4 to its denominator. For (ii), subtract 3 from each term. For (iii), divide each term by 10. Repeat each rule three times.",
+          "(i)-இல் தொகுதியை மாற்றாமல் பகுதியுடன் 4-ஐக் கூட்டுக. (ii)-இல் ஒவ்வொரு உறுப்பிலிருந்தும் 3-ஐக் கழிக்கவும். (iii)-இல் ஒவ்வொரு உறுப்பையும் 10-ஆல் வகுக்கவும். ஒவ்வொரு விதியையும் மூன்று முறை பயன்படுத்துக."],
+        ["The intended rules can also be written as 1/(4n − 2), 8 − 3n and 10¹⁻ⁿ. Substituting the next three indices in each confirms the continuations.",
+          "முறையே 1/(4n − 2), 8 − 3n, 10¹⁻ⁿ எனப் பொது உறுப்புகளை எழுதலாம். ஒவ்வொன்றிலும் அடுத்த மூன்று உறுப்பு எண்களைப் பிரதியிட்டுத் தொடரைச் சரிபார்க்கவும்."],
+        [stage([0,1], 1, "Extend the fractions", "பின்னங்களின் தொடரை நீட்டித்தல்"),
+          stage([2], 1, "Extend the signed and decimal terms", "குறியுள்ள எண்கள் மற்றும் தசம எண்களின் தொடர்களை நீட்டித்தல்")],
+        {
+          0: {mathTa: display(String.raw`\begin{aligned}\text{(i) பகுதியுடன் }&4\text{ கூட்டுக}\\\text{(ii) உறுப்பிலிருந்து }&3\text{ கழிக்கவும்}\\\text{(iii) உறுப்பை }&10\text{-ஆல் வகுக்கவும்}\end{aligned}`, "(i) பகுதியுடன் 4 கூட்டுக, (ii) உறுப்பிலிருந்து 3 கழிக்கவும், (iii) உறுப்பை 10-ஆல் வகுக்கவும்.")}
+        }
+      ),
+    'c10-2-example-2-20': progression(
+        ["How does the position of each term determine its multiple, its numerator and denominator, or its sign?",
+          "ஓர் உறுப்பின் இடம் அதன் மடங்கு, தொகுதி, பகுதி அல்லது குறியை எவ்வாறு தீர்மானிக்கிறது?"],
+        ["Match n with the factor of 3 in (i), with the numerator and its successor in (ii), and with the exponent of 5 and the alternating sign in (iii).",
+          "(i)-இல் 3-இன் மடங்கைக் குறிக்கும் எண்ணாக n-ஐப் பயன்படுத்துக. (ii)-இல் n மற்றும் n + 1-ஐத் தொகுதி, பகுதியாகப் பயன்படுத்துக. (iii)-இல் n-ஐ 5-இன் அடுக்கிலும் மாறி வரும் குறியிலும் பயன்படுத்துக."],
+        ["At n = 3 the formulas give 9, 3/4 and 125. The third formula also gives −25 at n = 2, confirming the sign alternation.",
+          "n = 3 எனில் சூத்திரங்கள் 9, 3/4, 125 தருகின்றன. மூன்றாவது சூத்திரத்தில் n = 2 எனில் −25 கிடைப்பதால் குறி மாறுவது உறுதியாகிறது."],
+        [stage([0,1], 1, "Express the multiples and fractions using n", "மடங்குகளையும் பின்னங்களையும் n-ஐக் கொண்டு எழுதுதல்"),
+          stage([2], 1, "Represent the alternating sign", "மாறி வரும் குறியைக் குறித்தல்")]
+      ),
+    'c10-2-example-2-21': progression(
+        ["Which formula applies at position 11, and which applies at position 18?",
+          "11-ஆம் உறுப்புக்கு எந்தக் கோவையைப் பயன்படுத்த வேண்டும்? 18-ஆம் உறுப்புக்கு எந்தக் கோவையைப் பயன்படுத்த வேண்டும்?"],
+        ["Check whether each index is odd or even. Substitute an odd index into n(n + 3) and an even index into n² + 1.",
+          "ஒவ்வோர் உறுப்பு எண்ணும் ஒற்றையா, இரட்டையா எனக் காண்க. ஒற்றை எண்ணை n(n + 3)-இலும் இரட்டை எண்ணை n² + 1-இலும் பிரதியிடுக."],
+        ["The eleventh term is 11² + 3 × 11 = 154. The eighteenth term is exactly one more than 18² = 324.",
+          "பதினொன்றாம் உறுப்பு 11² + 3 × 11 = 154. பதினெட்டாம் உறுப்பு 18² = 324-ஐ விட ஒன்று அதிகம்."],
+        [stage([0,1], 1, "Use the odd-index formula", "ஒற்றை உறுப்பு எண்ணுக்கான கோவையைப் பயன்படுத்துதல்"),
+          stage([2], 1, "Use the even-index formula", "இரட்டை உறுப்பு எண்ணுக்கான கோவையைப் பயன்படுத்துதல்")],
+        {
+          0: {mathTa: display(String.raw`a_n=\begin{cases}n(n+3)& n\text{ ஒற்றை எண்}\\n^2+1&n\text{ இரட்டை எண்}\end{cases}`, "n ஓர் ஒற்றை எண் எனில் aₙ = n(n + 3). n ஓர் இரட்டை எண் எனில் aₙ = n² + 1.")}
+        }
+      ),
+    'c10-2-example-2-22': progression(
+        ["Which two earlier terms are needed for each new term, and which goes in the denominator?",
+          "புதிய ஒவ்வோர் உறுப்புக்கும் முந்தைய எந்த இரு உறுப்புகள் தேவை? அவற்றில் எது பகுதியில் இடம்பெறும்?"],
+        ["Begin with the two given terms. For n = 3, 4 and 5, divide the immediately previous term by the sum of 3 and the term before it.",
+          "கொடுக்கப்பட்ட முதல் இரு உறுப்புகளிலிருந்து தொடங்குக. n = 3, 4, 5 ஆகியவற்றுக்கு, உடனடியாக முந்தைய உறுப்பை அதற்கு முந்தைய உறுப்புடன் 3-ஐக் கூட்டிய கூடுதலால் வகுக்கவும்."],
+        ["Check the final step in reverse: (1/52)(1/4 + 3) = 1/16, recovering the fourth term.",
+          "கடைசிப் படியைத் தலைகீழாகச் சரிபார்க்க (1/52)(1/4 + 3) = 1/16 என நான்காவது உறுப்பு மீண்டும் கிடைக்கிறது."],
+        [stage([0,1], 1, "Compute the third and fourth terms", "மூன்றாம், நான்காம் உறுப்புகளைக் கணக்கிடுதல்"),
+          stage([2], 1, "Compute the fifth term", "ஐந்தாம் உறுப்பைக் கணக்கிடுதல்")]
+      ),
+    'c10-2-example-2-23': {
+      ...progression(
+        ["Which successive differences stay constant, and where is the first unequal pair?",
+          "எந்தத் தொடர்களில் அடுத்தடுத்த உறுப்புகளின் வித்தியாசம் மாறாமல் உள்ளது? எந்தத் தொடரில் முதல் சமமற்ற வித்தியாசச் சோடி வருகிறது?"],
+        ["Subtract each earlier term from the term immediately after it. In (i) and (iii), simplify to one common expression; in (ii), compare the first two differences.",
+          "ஒவ்வோர் உறுப்பையும் அடுத்த உடனடி உறுப்பிலிருந்து கழிக்கவும். (i), (iii)-இல் ஒரே பொது வித்தியாசமாகச் சுருக்குக. (ii)-இல் முதல் இரு வித்தியாசங்களை ஒப்பிடுக."],
+        ["The assumed continuations in (i) and (iii) have general terms n(x + 1) + 1 and (2n + 1)√2, giving differences x + 1 and 2√2. Part (ii) already has unequal differences 2 and 4.",
+          "(i), (iii)-இன் கொடுக்கப்பட்ட அமைப்புகளுக்கான பொது உறுப்புகள் n(x + 1) + 1, (2n + 1)√2. அவற்றின் பொது வித்தியாசங்கள் x + 1, 2√2. (ii)-இல் 2, 4 என்ற வித்தியாசங்கள் சமமற்றவை."],
+        [stage([0,1], 1, "Check the algebraic sequence", "இயற்கணிதத் தொடரைச் சரிபார்த்தல்"),
+          stage([2], 1, "Check the numerical and radical sequences", "எண் மற்றும் வர்க்கமூலத் தொடர்களைச் சரிபார்த்தல்")],
+        {
+          1: {mathTa: display(String.raw`\begin{aligned}t_2-t_1&=(2x+3)-(x+2)=x+1\\t_3-t_2&=(3x+4)-(2x+3)=x+1\end{aligned}`, "அடுத்தடுத்த உறுப்புகளின் வித்தியாசம் x + 1.")},
+          2: {mathTa: display(String.raw`\begin{aligned}\text{(ii)}\quad4-2&=2\ne4=8-4\\\text{(iii)}\quad 5\sqrt2-3\sqrt2&=7\sqrt2-5\sqrt2\\&=9\sqrt2-7\sqrt2=2\sqrt2\end{aligned}`, "(ii) வித்தியாசங்கள் 2, 4 என மாறுகின்றன. (iii) பொது வித்தியாசம் 2√2.")}
+        }
+      ),
+      answerMath: {
+        en: display(String.raw`\begin{aligned}\text{(i) A.P.}&\quad d=x+1\\\text{(ii) Not A.P.}&\\\text{(iii) A.P.}&\quad d=2\sqrt2\end{aligned}`, "(i) A.P. (ii) Not in A.P. (iii) A.P."),
+        ta: display(String.raw`\begin{aligned}\text{(i) கூட்டுத் தொடர்வரிசை}&\quad d=x+1\\\text{(ii) கூட்டுத் தொடர்வரிசை அல்ல}&\\\text{(iii) கூட்டுத் தொடர்வரிசை}&\quad d=2\sqrt2\end{aligned}`, "(i) கூட்டுத் தொடர்வரிசை. (ii) கூட்டுத் தொடர்வரிசை அல்ல. (iii) கூட்டுத் தொடர்வரிசை.")
+      }
+    },
+    'c10-2-example-2-24': progression(
+        ["How many increments of 8 separate the first term from the fourth term?",
+          "முதல் உறுப்புக்கும் நான்காம் உறுப்புக்கும் இடையே 8 என்ற அளவிலான எத்தனை இடைவெளிகள் உள்ளன?"],
+        ["Start at 20 and repeatedly add 8. The nth term uses n − 1 increments.",
+          "20-இல் தொடங்கி ஒவ்வொரு முறையும் 8-ஐக் கூட்டுக. n-வது உறுப்புக்கு n − 1 முறை கூட்ட வேண்டும்."],
+        ["The differences 28 − 20, 36 − 28 and 44 − 36 are all 8. The rule tₙ = 8n + 12 gives all subsequent terms.",
+          "28 − 20, 36 − 28, 44 − 36 ஆகிய வித்தியாசங்கள் அனைத்தும் 8. tₙ = 8n + 12 என்பது அடுத்தடுத்த உறுப்புகளைத் தருகிறது."],
+        [stage([0,1], 1, "Generate terms using the common difference", "பொது வித்தியாசத்தைக் கொண்டு உறுப்புகளை உருவாக்குதல்"),
+          stage([2], 1, "Write the progression", "கூட்டுத் தொடர்வரிசையை எழுதுதல்")]
+      ),
+    'c10-2-example-2-25': progression(
+        ["How many steps of 12 are needed to reach the 15th and 24th terms from the first term?",
+          "முதல் உறுப்பிலிருந்து 15-ஆம், 24-ஆம் உறுப்புகளை அடைய 12 என்ற அளவிலான எத்தனை படிகள் தேவை?"],
+        ["Take a = 3 and d = 12. Substitute each requested index into a + (n − 1)d, then simplify the same expression with n left variable.",
+          "a = 3, d = 12 என்க. கேட்கப்பட்ட ஒவ்வோர் உறுப்பு எண்ணையும் a + (n − 1)d-இல் பிரதியிடுக. பின்னர் n-ஐ மாறியாக வைத்துக் கோவையைச் சுருக்குக."],
+        ["The formula 12n − 9 gives 3 at n = 1 and increases by 12 each step. In addition, the two requested terms differ by 279 − 171 = 9 × 12, as their indices differ by 9.",
+          "12n − 9 என்பது n = 1 எனில் 3-ஐத் தருகிறது. ஒவ்வொரு படியிலும் 12 அதிகரிக்கிறது. கேட்கப்பட்ட உறுப்பு எண்களின் வித்தியாசம் 9 என்பதால் உறுப்புகளின் வித்தியாசம் 279 − 171 = 9 × 12."],
+        [stage([0,1], 1, "Find both specified terms", "கேட்கப்பட்ட இரு உறுப்புகளைக் காணுதல்"),
+          stage([2], 1, "Find the general term", "பொது உறுப்பைக் காணுதல்")]
+      ),
+    'c10-2-example-2-26': progression(
+        ["Does (111 − 3)/3 count terms or gaps between terms?",
+          "(111 − 3)/3 என்பது உறுப்புகளை எண்ணுகிறதா, உறுப்புகளுக்கு இடையிலுள்ள இடைவெளிகளை எண்ணுகிறதா?"],
+        ["Find the common difference and divide the difference between the last and first terms by it. Add one to count the starting term.",
+          "பொது வித்தியாசத்தைக் காண்க. கடைசி உறுப்புக்கும் முதல் உறுப்புக்கும் உள்ள வித்தியாசத்தை அதனால் வகுக்கவும். முதல் உறுப்பை எண்ணிக்கையில் சேர்க்க ஒன்றைக் கூட்டுக."],
+        ["The terms are 3 × 1, 3 × 2 through 3 × 37. Their multipliers give an independent count of 37.",
+          "உறுப்புகள் 3 × 1, 3 × 2 முதல் 3 × 37 வரை அமைகின்றன. மடங்குகளைக் குறிக்கும் எண்களின் எண்ணிக்கை 37."],
+        [stage([0], 1, "Identify the endpoints and step", "எல்லை உறுப்புகளையும் பொது வித்தியாசத்தையும் காணுதல்"),
+          stage([1,2], 1, "Count gaps and include the first term", "இடைவெளிகளை எண்ணி முதல் உறுப்பைச் சேர்த்தல்")]
+      ),
     'c10-2-example-2-6': {
       historicalMarks: 5,
       working: {

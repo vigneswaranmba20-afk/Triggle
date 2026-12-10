@@ -202,3 +202,17 @@ The eight source prompts and their printed working were checked in both 2025 PDF
 | 2.18 | 57 / 57–58 | Subtracting 75 days from a Monday reaches Wednesday. The weekday residue is 3 when Sunday is coded 0. |
 
 All eight staged routes passed the curriculum loader, bilingual stage and canonical ordering checks, exact ECHO checks, and 49 strict KaTeX renders.
+### Worked Examples 2.19–2.26
+
+Both 2025 PDF editions were checked visually through each worked solution. The source routes preserve the textbook's intended continuations of the displayed finite prefixes. Stage credits are suggested practice marks.
+
+| Example | English / Tamil PDF pages | Independent check |
+| --- | --- | --- |
+| 2.19 | 59–60 / 60 | Evaluated general terms 1/(4n − 2), 8 − 3n and 10^(1 − n) at the requested indices. The extensions agree with the three printed arrow patterns. |
+| 2.20 | 60 / 60–61 | Substituted indices 1, 2 and 3 into 3n, n/(n + 1) and (−1)^(n + 1)5^n. All three reproduce the printed sequences. |
+| 2.21 | 60 / 61 | The odd branch gives 11² + 3 × 11 = 154 and the even branch gives 18² + 1 = 325. |
+| 2.22 | 60–61 / 61 | Exact fraction iteration gave 1, 1, 1/4, 1/16 and 1/52. Multiplying the last result by its divisor 1/4 + 3 recovers 1/16. |
+| 2.23 | 63–64 / 64–65 | Symbolic successive differences of the visible patterns give x + 1, 2^n and 2√2. Only the middle difference varies. |
+| 2.24 | 64 / 65 | Adding 8 repeatedly to 20 gives 20, 28, 36 and 44. |
+| 2.25 | 64 / 65 | Generating the sequence at step size 12 gives terms 171 and 279. The general term 12n − 9 starts at 3 and has the same step. |
+| 2.26 | 65 / 66 | Enumerating the multiples of 3 from 3 through 111 gives 37 terms. |
