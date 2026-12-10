@@ -22,10 +22,10 @@ Both connected Drive books matched the revision-2025 SHA-256 fingerprints in the
 
 - The Grade 12 production reader was built locally from fetched main and exercised in Chromium on a vector-proof question with a figure. The Grade 10 adapter uses the same labels, segmented control, marks, numbered stages and KaTeX conventions. It reuses the Grade 10 prompt, figure modal, answer display and student routes.
 - Both modes are present for each authored route in both media. The route audits describe independent arithmetic, symbolic, geometry and probability checks. A claim-level count is unavailable across the different review methods.
-- The underlying textbook records and all 287 exact ECHO index entries for tracked routes are preserved. The overlays use the historical total on 100 routes. One source-backed die-and-coin tree was added for Example 8.22. All 14 distinct figures associated with the Chapter 4 batch opened and rendered in Chromium at 390 px.
+- The underlying textbook records and all 287 exact ECHO index entries for tracked routes are preserved. The overlays use verified whole-question totals on 212 routes. Source-backed figures were added for the line intersection in Example 3.2 and the die-and-coin tree in Example 8.22. The existing Example 4.9 figure gained the printed base-segment labels. The Tamil caption for Exercise 1.4 Q1 now identifies the matching source figure. All 14 distinct figures associated with the Chapter 4 exercise batch opened and rendered in Chromium at 390 px.
 - The five-route Chromium pilot passed at 320, 360, 390 and 412 px. It covers an ordinary exercise, a worked example, a figure-dependent example, a legacy MCQ and an interactive MCQ. The Grade 10 offline pilot passed in Chromium.
 - The same mobile pilot passed online in WebKit. A local WebKit offline navigation reports an internal error on both the unchanged main checkout and this checkpoint.
-- Chromium has verified 960 authored routes at 390 px in both media and modes. The route inventory records the consolidated pass per route. The complete unit suite passed at an earlier checkpoint.
+- Chromium has verified 1181 authored routes at 390 px in both media and modes. The route inventory records the consolidated pass per route. The complete unit suite passed at an earlier checkpoint.
 
 ## Continuation points
 
@@ -44,4 +44,4 @@ The individually reviewed batches are in [Chapter 1](ch1-review.md), [Chapter 2]
 
 The blocked records are Exercise 3.20 Q11, Exercise 4.2 Q8(i), Unit Exercise 4 Q6(i), Q6(ii) and Q10, Exercise 6.1 Q7(i) and Q7(ii), Exercise 8.1 Q5, Exercise 8.4 Q1, and Exercise 8.5 Q11. The individual route entries and chapter reviews document the source conflicts and existing diagnostic behavior.
 
-Before release, finish the pending route authoring, compare the remaining PDF pages and Tamil terminology, resolve or formally document source and diagram exceptions, run the full HYPERDRIVE quality gate, then verify the deployed revision. No release PR, hosted CI or deployment is recorded for this checkpoint.
+The release candidate is in [pull request #643](https://github.com/vigneswaranmba20-afk/Triggle/pull/643). Release acceptance requires the full HYPERDRIVE quality gate and verification of the deployed revision. The chapter ledgers record source discrepancies, editorial wording differences and the independent checks behind this candidate.

@@ -39,6 +39,27 @@ async function noOverflow(page, label) {
   assert(metrics.scrollWidth <= metrics.innerWidth + 1, `${label}: horizontal overflow ${metrics.scrollWidth} > ${metrics.innerWidth}`);
 }
 
+async function checkSolutionModes(page, lang) {
+  const solution = page.locator('#stepsList');
+  const exam = page.locator('.vp-toggle button[data-mode="exam"]');
+  const detailed = page.locator('.vp-toggle button[data-mode="detailed"]');
+  assert.equal(await exam.innerText(), lang === 'ta' ? 'தேர்வு முறை' : 'Exam Mode');
+  assert.equal(await detailed.innerText(), lang === 'ta' ? 'விரிவான முறை' : 'Detailed Mode');
+  await exam.click();
+  assert.equal(await exam.getAttribute('aria-pressed'), 'true');
+  assert.ok(await solution.locator('.vp-mark:visible').count(), 'Exam steps show their marks');
+  const answer = await solution.locator('.final-answer-value').innerHTML();
+  await detailed.click();
+  assert.equal(await exam.getAttribute('aria-pressed'), 'false');
+  assert.equal(await detailed.getAttribute('aria-pressed'), 'true');
+  for (const stage of ['understand', 'plan', 'verify']) {
+    const copy = solution.locator(`[data-solution-stage="${stage}"] p`);
+    assert.ok(await copy.isVisible(), `Worked example includes the ${stage} explanation`);
+    assert.match(await copy.innerText(), lang === 'ta' ? /\p{Script=Tamil}/u : /[a-z]{4}/i);
+  }
+  assert.equal(await solution.locator('.final-answer-value').innerHTML(), answer);
+}
+
 async function main() {
   const screenshotDir = process.env.EUREKA_SCREENSHOT_DIR || '';
   const server = await startServer();
@@ -105,9 +126,7 @@ async function main() {
     assert.equal(await page.locator('#difficultyIndicator').isVisible(), true, 'Difficulty badge must be visible');
     assert.ok((await page.locator('#stepsList .katex').count()) > 0, 'KaTeX glyphs must render');
     assert.equal(await page.locator('#lessonCard .math-fallback').count(), 0, 'Zero KaTeX fallbacks allowed');
-    const stepTexts = await page.locator('#stepsList').innerText();
-    assert.match(stepTexts, /Quick Solution Plan:/);
-    assert.match(stepTexts, /Understand Deeply/);
+    await checkSolutionModes(page, 'en');
     await noOverflow(page, 'Example 3.1 EN 390px');
 
     // Test Next & Previous navigation across examples
@@ -129,9 +148,7 @@ async function main() {
     // Switch to Tamil and verify Tamil UI + Tamil Worked Examples
     await page.locator('#langTa').click();
     assert.match(await page.locator('#questionHead').innerText(), /எடுத்துக்காட்டு 3\.67/);
-    const taSteps = await page.locator('#stepsList').innerText();
-    assert.match(taSteps, /விரைவுத் தீர்வு:/);
-    assert.match(taSteps, /ஆழமாகப் புரிந்துகொள்ளுங்கள்/);
+    await checkSolutionModes(page, 'ta');
     await noOverflow(page, 'Example 3.67 TA 390px');
     if (screenshotDir) {
       await page.screenshot({ path: path.join(screenshotDir, 'eureka_g10_ex3_67_ta_390.png'), fullPage: false });
