@@ -79,3 +79,20 @@ The complete English exercise appears on 2025 printed p. 67 / PDF p. 73. In Tami
 Independent exact checks validated both Q1 mixed groups and endpoint sums, term counts, direct integer sums, cash and instalment totals, bracket and denominator algebra, the full formula on a grid of small m and n values, and the exact weighted symbolic coefficients in Q12. The latter now shows the condition that its common denominator must be nonzero. Q7 is interpreted as excluding the bounding integers, as in both original prompts. The independent sum of the three allowed residue classes confirms 168,448.
 
 Strict KaTeX validated 38 scored or localized displays, and the existing Exercise 2.6 release test passed. No exact whole-route ECHO marks are recorded for these routes, so each uses suggested practice marks. Human Tamil editorial review remains pending.
+## Exercise 2.7 and Example 2.45 checkpoint
+
+Exercise 2.7 Q1–Q5 appear in the English 2025 edition on printed p. 72 / PDF p. 78 and Q6–Q12 on printed p. 73 / PDF p. 79. In Tamil, Q1–Q2 appear on printed p. 72 / PDF p. 78 and Q3–Q12 on printed p. 73 / PDF p. 79. Both page sets were read. TRACE's Tamil section locator lists PDF p. 79 only. Example 2.45 appears on English and Tamil printed p. 72 / PDF p. 78.
+
+All 19 existing exercise routes cover the 21 printed tasks. Q2's grouped route also displays part (ii), and the existing standalone Q2(ii) route was preserved. No textbook figures are needed. The source prompt for Q12 omits a domain restriction. Both language overlays state that positive G.P. bases suffice for real powers, preserving the source wording. For example, the legitimate G.P. 1, −1, 1 and equally spaced exponents 0, 1/4, 1/2 make the middle base's exponent 1/2, which is undefined over the reals.
+
+| Record | Independent mathematical review |
+| --- | --- |
+| Q1(i–vii) | Cross-products of neighboring terms independently identify the geometric cases (i), (iii), (iv), (v), (vii). Direct forward or backward reconstruction checks each ratio. |
+| Q2 and standalone Q2(ii) | Direct multiplication gives (6, 18, 54), (square root of 2, 2, twice the root) and (1000, 400, 160). |
+| Q3–Q7 | Exact powers and substitutions confirm seventh term 1, x = −18 with consecutive ratios of 1/2, term counts 12 and 7, twelfth term 885,735, and tenth term 3072. |
+| Q8 | Dividing neighboring powers of 3 gives equal ratios because the exponent differences are equal. |
+| Q9 | Both orderings of 2, 3 and 9/2 have product 27 and pair-product sum 57/2. |
+| Q10–Q11 and Example 2.45 | Exact rational growth or decay gives 76,576.89375 after five salary increases, fourth-year offers 23,820.32 and 24,039.994 before rounding, and sixth-year machine value 23,619.60. |
+| Q12 | The exponents of each factor cancel when the bases are expressed using a positive common ratio. The missing unrestricted-real assumption is documented above. |
+
+ECHO gives two marks for Q3's exact July 2025 supplementary Q18 match and two marks for Q4's exact March 2023 Q17 match. All other marks are suggested practice. Strict KaTeX validated 60 scored or localized displays and the existing Exercise 2.7 release check passed. Human Tamil editorial review remains pending.

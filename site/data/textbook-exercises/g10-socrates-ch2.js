@@ -1232,6 +1232,165 @@
         }
       }
     ),
+    'c10-2-ex2-7-q1-i': progression(
+      ['The question tests whether each term has the same multiplier to reach its successor. The given numbers all increase, but the multiplier matters more than the increase.', 'ஒவ்வோர் உறுப்பிலிருந்தும் அடுத்த உறுப்பைப் பெற ஒரே பெருக்கி பயன்படுகிறதா என்று வினா கேட்கிறது. கொடுக்கப்பட்ட எண்கள் அதிகரிக்கின்றன. அதிகரிக்கும் அளவை விடப் பெருக்கி முக்கியம்.'],
+      ['Divide each displayed term after the first by the term before it. Test whether all three quotients agree.', 'முதல் உறுப்பைத் தவிர மற்ற காட்டப்பட்ட ஒவ்வோர் உறுப்பையும் அதற்கு முந்தைய உறுப்பால் வகுக்கவும். மூன்று ஈவுகளும் சமமா எனச் சோதிக்கவும்.'],
+      ['Starting with 3 and multiplying by 3 repeatedly gives 9, 27 and 81. The same rule reproduces each displayed term.', '3-இல் தொடங்கி மீண்டும் மீண்டும் 3 ஆல் பெருக்கினால் 9, 27, 81 கிடைக்கும். அதே விதி காட்டப்பட்ட ஒவ்வோர் உறுப்பையும் தருகிறது.'],
+      [stage([0, 1], 1, 'Compare the consecutive ratios', 'அடுத்தடுத்த விகிதங்களை ஒப்பிடுக'), stage([2], 1, 'State the common multiplier', 'பொதுப் பெருக்கியைக் குறிப்பிடுக')],
+      {
+        0: {math: display(String.raw`r=\dfrac{t_{n+1}}{t_n}`, 'r = tₙ₊₁/tₙ.')},
+        1: {math: display(String.raw`\dfrac93=\dfrac{27}9=\dfrac{81}{27}=3`, '9/3 = 27/9 = 81/27 = 3.')},
+        2: {math: display('r=3', 'r = 3.')}
+      }
+    ),
+    'c10-2-ex2-7-q1-ii': progression(
+      ['Repeating the digit 4 gives visually similar numbers. A geometric progression requires that the multiplicative change be exactly the same, even when the terms look alike.', '4 என்ற இலக்கத்தைத் திரும்பத் திரும்ப எழுதுவதால் ஒரே மாதிரி தோன்றும் எண்கள் கிடைக்கின்றன. பெருக்குத் தொடர்வரிசையில் தோற்றம் அல்ல, பெருக்கல் மாற்றம் துல்லியமாகச் சமமாக இருக்க வேண்டும்.'],
+      ['Compute the first two ratios and check equality by cross-multiplication. Because all terms are nonzero, unequal ratios disprove a common multiplier immediately.', 'முதல் இரு விகிதங்களைக் கண்டு குறுக்குப் பெருக்கலால் சமமா எனச் சோதிக்கவும். உறுப்புகள் பூச்சியமற்றவை என்பதால் விகிதங்கள் சமமில்லாவிட்டால் பொதுப் பெருக்கி இல்லை என நேரடியாகத் தெரியும்.'],
+      ['The first multiplier is 11. Applying it to 44 would produce 484, which differs from 444, so that proposed multiplier fails the third term.', 'முதல் பெருக்கி 11. 44-ஐ அதனால் பெருக்கினால் 484 கிடைக்கும். அது 444-லிருந்து வேறுபடுவதால் மூன்றாம் உறுப்பில் அந்தப் பெருக்கி பொருந்தவில்லை.'],
+      [stage([0, 1], 1, 'Find the first two ratios', 'முதல் இரு விகிதங்களைக் காண்க'), stage([2], 1, 'Show the ratios are unequal', 'விகிதங்கள் சமமில்லை எனக் காட்டுக')],
+      {
+        0: {math: display(String.raw`\dfrac{44}{4}=11`, '44/4 = 11.')},
+        1: {math: display(String.raw`\dfrac{444}{44}=\dfrac{111}{11}`, '444/44 = 111/11.')},
+        2: {math: display(String.raw`11\ne\dfrac{111}{11}`, '11 ≠ 111/11.')}
+      }
+    ),
+    'c10-2-ex2-7-q1-iii': progression(
+      ['Each term is a decimal with the same nonzero digit shifted a place. The test for geometric progression is the ratio between neighbors.', 'ஒவ்வோர் உறுப்பிலும் அதே பூச்சியமற்ற இலக்கம் ஒரு இடம் நகர்ந்துள்ளது. பெருக்குத் தொடர்வரிசைக்கான சோதனை அடுத்தடுத்த உறுப்புகளின் விகிதம்.'],
+      ['Divide each term by its predecessor. Moving the digit one place to the right makes the value one-tenth as large.', 'ஒவ்வோர் உறுப்பையும் முந்தைய உறுப்பால் வகுக்கவும். இலக்கம் ஒரு இடம் வலப்புறம் நகர்ந்தால் மதிப்பு பத்தில் ஒரு பங்காகும்.'],
+      ['Working backward, 0.005 multiplied by 10 gives 0.05 and another multiplication by 10 gives 0.5. Both reverse changes confirm the one-tenth forward multiplier.', 'பின்னோக்கிக் கணக்கிட்டால் 0.005-ஐ 10 ஆல் பெருக்க 0.05 கிடைக்கும். மீண்டும் 10 ஆல் பெருக்க 0.5 கிடைக்கும். இரு பின்னோக்கி மாற்றங்களும் முன்னோக்கிப் பெருக்கி பத்தில் ஒன்று என்பதை உறுதிப்படுத்துகின்றன.'],
+      [stage([0, 1, 2], 2, 'Compare decimal ratios and conclude', 'தசம விகிதங்களை ஒப்பிட்டு முடிவு செய்க')],
+      {
+        0: {math: display(String.raw`\dfrac{0.05}{0.5}=0.1`, '0.05/0.5 = 0.1.')},
+        1: {math: display(String.raw`\dfrac{0.005}{0.05}=0.1`, '0.005/0.05 = 0.1.')},
+        2: {math: display(String.raw`r=0.1=\dfrac1{10}`, 'r = 0.1 = 1/10.')}
+      }
+    ),
+    'c10-2-ex2-7-q1-iv': progression(
+      ['The numerators are all 1, while the denominators double. Determine how doubling a denominator changes the fraction’s value.', 'அனைத்துத் தொகுதிகளும் 1. பகுதிகள் இருமடங்காகின்றன. பகுதியை இருமடங்காக்கும்போது பின்னத்தின் மதிப்பு எவ்வாறு மாறுகிறது என்று காண்க.'],
+      ['For each pair divide the later fraction by the earlier. Use the reciprocal of the earlier fraction to carry out each division.', 'ஒவ்வொரு சோடியிலும் பின்னர் வரும் பின்னத்தை முந்தைய பின்னத்தால் வகுக்கவும். ஒவ்வொரு வகுத்தலுக்கும் முந்தைய பின்னத்தின் தலைகீழியைப் பயன்படுத்துக.'],
+      ['Dividing each term’s value by 2 produces the next written term. This is exactly multiplication by one-half, so the same action repeats.', 'ஒவ்வோர் உறுப்பையும் 2 ஆல் வகுத்தால் அடுத்துக் காட்டிய உறுப்பு கிடைக்கிறது. இது அரையால் பெருக்குவதற்குச் சமம். அதே செயல் மீண்டும் நிகழ்கிறது.'],
+      [stage([0, 1, 2], 2, 'Compare the two fraction ratios', 'இரு பின்ன விகிதங்களையும் ஒப்பிடுக')],
+      {
+        0: {math: display(String.raw`\dfrac16\div\dfrac13=\dfrac16\times3=\dfrac12`, '(1/6) ÷ (1/3) = 1/2.')},
+        1: {math: display(String.raw`\dfrac1{12}\div\dfrac16=\dfrac1{12}\times6=\dfrac12`, '(1/12) ÷ (1/6) = 1/2.')},
+        2: {math: display(String.raw`r=\dfrac12`, 'r = 1/2.')}
+      }
+    ),
+    'c10-2-ex2-7-q1-v': progression(
+      ['The signs alternate. A negative common ratio can generate alternating signs, so this alone does not rule out a geometric progression.', 'குறிகள் மாறி மாறி வருகின்றன. எதிர்மப் பொது விகிதம் குறிகளை மாறச் செய்யும். எனவே குறி மாற்றம் மட்டும் பெருக்குத் தொடர்வரிசையை விலக்காது.'],
+      ['Divide neighboring terms in next-to-previous order. Include the negative signs when checking whether the multiplier is constant.', 'அடுத்தடுத்த உறுப்புகளில் அடுத்ததை முந்தையதால் வகுக்கவும். பெருக்கி மாறாமல் உள்ளதா என்று சோதிக்கும்போது எதிர்க்குறிகளையும் கணக்கில் கொள்ளவும்.'],
+      ['The magnitudes are successive powers of 5 from 1. Each step multiplies the magnitude by 5 and reverses the sign, which is the effect of multiplying by −5.', 'அளவுகள் 1-இலிருந்து தொடங்கும் 5-இன் அடுத்தடுத்த அடுக்குகள். ஒவ்வொரு படியிலும் அளவு 5 மடங்காகிக் குறி மாறுகிறது. அதுவே −5 ஆல் பெருக்குவதன் விளைவு.'],
+      [stage([0, 1], 1, 'Compare the signed quotients', 'குறியுள்ள ஈவுகளை ஒப்பிடுக'), stage([2], 1, 'Identify the negative ratio', 'எதிர்மப் பொது விகிதத்தைக் காண்க')]
+    ),
+    'c10-2-ex2-7-q1-vi': progression(
+      ['The first changes look like repeated halving. Check every displayed change, including the move from 30 to 18.', 'முதல் மாற்றங்கள் மீண்டும் மீண்டும் பாதியாக்குவது போலத் தோன்றுகின்றன. 30-இலிருந்து 18-க்கு மாறுவதையும் சேர்த்துக் காட்டப்பட்ட எல்லா மாற்றங்களையும் சோதிக்கவும்.'],
+      ['Compare the first two fractions with the ratio of the fourth term to the third. A geometric progression may not switch its multiplier partway through.', 'முதல் இரு விகிதங்களையும் நான்காம் உறுப்புக்கும் மூன்றாம் உறுப்புக்கும் உள்ள விகிதத்துடன் ஒப்பிடுக. பெருக்குத் தொடர்வரிசையில் பெருக்கி பாதியில் மாற முடியாது.'],
+      ['Keeping the first multiplier would give a fourth term of 15. The actual fourth term 18 proves the multiplier changes.', 'முதல் பெருக்கியைத் தொடர்ந்து பயன்படுத்தினால் நான்காம் உறுப்பு 15. கொடுக்கப்பட்ட நான்காம் உறுப்பு 18 என்பதால் பெருக்கி மாறுகிறது.'],
+      [stage([0, 1], 1, 'Calculate each displayed ratio', 'காட்டப்பட்ட ஒவ்வொரு விகிதத்தையும் காண்க'), stage([2], 1, 'Show the final ratio changes', 'கடைசி விகிதம் மாறுகிறது எனக் காட்டுக')],
+      {
+        0: {math: display(String.raw`\dfrac{60}{120}=\dfrac{30}{60}=\dfrac12`, '60/120 = 30/60 = 1/2.')},
+        1: {math: display(String.raw`\dfrac{18}{30}=\dfrac35`, '18/30 = 3/5.')},
+        2: {math: display(String.raw`\dfrac12\ne\dfrac35`, '1/2 ≠ 3/5.')}
+      }
+    ),
+    'c10-2-ex2-7-q1-vii': progression(
+      ['The sequence decreases toward zero and all displayed terms are positive. Test whether the last fraction follows the same multiplication rule as the integer terms.', 'உறுப்புகள் பூச்சியத்தை நோக்கிக் குறைகின்றன. காட்டப்பட்ட அனைத்தும் மிகையானவை. கடைசிப் பின்னமும் முழு உறுப்புகளுக்குப் பொருந்திய அதே பெருக்கல் விதியைப் பின்பற்றுகிறதா எனச் சோதிக்கவும்.'],
+      ['Divide each term by the one before it. Because one-quarter of 4 is 1 and one-quarter of 1 is one-quarter, check the first change against those two.', 'ஒவ்வோர் உறுப்பையும் அதற்கு முந்தைய உறுப்பால் வகுக்கவும். 4-இன் நான்கில் ஒரு பங்கு 1, 1-இன் நான்கில் ஒரு பங்கு நான்கில் ஒன்று. முதல் மாற்றத்தையும் அவற்றுடன் ஒப்பிடுக.'],
+      ['From the last written term, multiplying by 4 three times in reverse gives 1, 4 and 16. The forward rule is one-quarter at every shown step.', 'கடைசிக் கொடுக்கப்பட்ட உறுப்பிலிருந்து பின்னோக்கி மூன்று முறை 4 ஆல் பெருக்கினால் 1, 4, 16 கிடைக்கும். காட்டப்பட்ட ஒவ்வொரு முன்னோக்கிப் படியிலும் பெருக்கி நான்கில் ஒன்று.'],
+      [stage([0, 1], 1, 'Compare all neighboring ratios', 'அடுத்தடுத்த விகிதங்கள் அனைத்தையும் ஒப்பிடுக'), stage([2], 1, 'State the quarter multiplier', 'நான்கில் ஒன்று என்ற பெருக்கியைக் குறிப்பிடுக')]
+    ),
+    'c10-2-ex2-7-q2': progression(
+      ['Three separate geometric progressions are given. The first term is supplied, and the common ratio determines the next two terms independently for each part.', 'மூன்று தனித்தனி பெருக்குத் தொடர்வரிசைகள் கொடுக்கப்பட்டுள்ளன. முதல் உறுப்பு தெரியும். ஒவ்வொரு பகுதிக்கும் அதன் பொது விகிதமே அடுத்த இரு உறுப்புகளைத் தனியாகத் தீர்மானிக்கிறது.'],
+      ['Write the starting term, then multiply by the stated ratio twice. This applies to an integer multiplier, a square-root multiplier and a fractional multiplier in the three parts.', 'தொடக்க உறுப்பை எழுதி, கூறப்பட்ட பொது விகிதத்தால் இருமுறை பெருக்குக. மூன்று பகுதிகளிலும் முறையே முழு எண் பெருக்கி, வர்க்கமூலப் பெருக்கி, பின்னப் பெருக்கி ஆகியவற்றுக்கு இதே முறை பொருந்தும்.'],
+      ['The successive ratios of 6, 18 and 54 are both 3. Dividing 2 by the square root of 2 gives the square root of 2, as does dividing twice that root by 2. The last two ratios, 400 over 1000 and 160 over 400, are both two-fifths.', '6, 18, 54 ஆகியவற்றின் அடுத்தடுத்த விகிதங்கள் இரண்டும் 3. 2-ஐ அதன் வர்க்கமூலத்தால் வகுத்தாலும் அந்த வர்க்கமூலத்தின் இருமடங்கை 2 ஆல் வகுத்தாலும் 2-இன் வர்க்கமூலம் கிடைக்கும். 400-ஐ 1000 ஆல் வகுத்த விகிதமும் 160-ஐ 400 ஆல் வகுத்த விகிதமும் ஐந்தில் இரண்டு பங்கு.'],
+      [stage([0], 1, 'Write the rule for the first three terms', 'முதல் மூன்று உறுப்புகளுக்கான விதியை எழுதுக'), stage([1], 1, 'Apply the integer and square-root ratios', 'முழு எண் மற்றும் வர்க்கமூல விகிதங்களைப் பயன்படுத்துக'), stage([2], 1, 'Apply the fractional ratio', 'பின்ன விகிதத்தைப் பயன்படுத்துக')]
+    ),
+    'c10-2-ex2-7-q2-ii': progression(
+      ['Both the first term and the multiplying ratio are the square root of 2. The second term squares that root, and the third adds one more copy as a factor.', 'முதல் உறுப்பும் பொது விகிதமும் 2-இன் வர்க்கமூலம். இரண்டாம் உறுப்பு அந்த வர்க்கமூலத்தின் வர்க்கம். மூன்றாம் உறுப்பில் அதே வர்க்கமூலம் மேலும் ஒரு காரணியாகச் சேர்கிறது.'],
+      ['Start with the root. Multiply by the root once to get 2, then multiply by it again to obtain twice the root.', 'வர்க்கமூலத்திலிருந்து தொடங்குக. அதனால் ஒருமுறை பெருக்கினால் 2. மீண்டும் அதே வர்க்கமூலத்தால் பெருக்கினால் அதன் இருமடங்கு கிடைக்கும்.'],
+      ['The second term 2 is positive and its square is 4. The product of the first and third terms is also 4, so the three nonzero terms meet the geometric condition.', 'இரண்டாம் உறுப்பு 2 மிகையானது. அதன் வர்க்கம் 4. முதல், மூன்றாம் உறுப்புகளின் பெருக்கற்பலனும் 4. எனவே மூன்று பூச்சியமற்ற உறுப்புகளும் பெருக்குத் தொடர்வரிசை நிபந்தனையை நிறைவு செய்கின்றன.'],
+      [stage([0, 1, 2], 2, 'Evaluate the successive root products', 'அடுத்தடுத்த வர்க்கமூலப் பெருக்கல்களைக் காண்க')]
+    ),
+    'c10-2-ex2-7-q3': {
+      ...progression(
+        ['The positive terms shrink by a constant multiplicative factor. The seventh term lies six multiplications beyond the first term.', 'மிகை உறுப்புகள் மாறாத பெருக்கல் காரணியால் குறைகின்றன. ஏழாம் உறுப்பு முதல் உறுப்பிலிருந்து ஆறு பெருக்கல்கள் தொலைவில் உள்ளது.'],
+        ['Find the common ratio by dividing 243 by 729. Multiply the first term by six copies of that ratio to move to the requested position.', '243-ஐ 729 ஆல் வகுத்துப் பொது விகிதத்தைக் காண்க. வேண்டிய இடத்தை அடைய முதல் உறுப்பை அந்த விகிதத்தால் ஆறு முறை பெருக்கவும்.'],
+        ['Since 729 is three to the sixth power, dividing by 3 at each move lowers that exponent by one. After six moves the value becomes one.', '729 என்பது 3-இன் ஆறாம் அடுக்கு. ஒவ்வொரு படியிலும் 3 ஆல் வகுத்தால் அடுக்குக்குறி ஒன்று குறையும். ஆறு படிகளுக்குப் பிறகு மதிப்பு ஒன்று.'],
+        [stage([0], 1, 'Find the common ratio', 'பொது விகிதத்தைக் காண்க'), stage([1], 1, 'Evaluate the seventh term', 'ஏழாம் உறுப்பைக் காண்க')],
+        {0: {math: display(String.raw`a=729,\quad r=\dfrac{243}{729}=\dfrac13`, 'a = 729. r = 243/729 = 1/3.')}}
+      ),
+      historicalMarks: 2
+    },
+    'c10-2-ex2-7-q4': {
+      ...progression(
+        ['The three algebraic expressions are ordered. To be a geometric progression, the middle term squared must equal the product of its neighbors. Check the solved terms are nonzero so the ratio is defined.', 'மூன்று இயற்கணிதக் கோவைகளும் வரிசையில் உள்ளன. பெருக்குத் தொடர்வரிசையாக அமைய, நடு உறுப்பின் வர்க்கம் அடுத்துள்ள இரு உறுப்புகளின் பெருக்கற்பலனுக்குச் சமமாக வேண்டும். தீர்த்த பின் விகிதம் வரையறுக்க உறுப்புகள் பூச்சியமற்றவை எனச் சோதிக்கவும்.'],
+        ['Form that square-and-product equation and expand each side. The squared-variable terms cancel, leaving a linear equation. Then check both ratios for its solution.', 'வர்க்கம், பெருக்கற்பலன் உள்ள சமன்பாட்டை அமைத்து இருபுறமும் விரிக்கவும். மாறியின் வர்க்க உறுப்புகள் நீங்கி நேரியல் சமன்பாடு கிடைக்கும். அதன் தீர்வுக்கு இரு விகிதங்களையும் சரிபார்க்கவும்.'],
+        ['Substituting −18 gives −12, −6 and −3. Moving from either term to the next halves its magnitude and preserves its sign, so both ratios are one-half.', '−18-ஐப் பிரதியிட்டால் −12, −6, −3. எந்த உறுப்பிலிருந்தும் அடுத்ததற்குச் செல்ல அதன் அளவு அரையாகிறது; குறி மாறாது. எனவே இரு விகிதங்களும் அரை.'],
+        [stage([0], 1, 'Use the three-term geometric condition', 'மூன்று உறுப்புகளுக்கான பெருக்குத் தொடர் நிபந்தனையைப் பயன்படுத்துக'), stage([1, 2], 1, 'Solve for x and check its ratios', 'x-ஐக் கண்டு விகிதங்களைச் சரிபார்க்கவும்')],
+        {2: {math: display(String.raw`(-12,-6,-3),\quad \dfrac{-6}{-12}=\dfrac{-3}{-6}=\dfrac12`, '−12, −6, −3. Both ratios equal 1/2.')}}
+      ),
+      historicalMarks: 2
+    },
+    'c10-2-ex2-7-q5': progression(
+      ['The end value of each progression is given, but the number of terms is not. One progression doubles and the other divides by 3 at each step.', 'இரு பெருக்குத் தொடர்வரிசைகளிலும் கடைசி உறுப்பு தெரியும். உறுப்புகளின் எண்ணிக்கை தெரியாது. ஒன்று ஒவ்வொரு படியிலும் இருமடங்காகிறது. மற்றொன்று 3 ஆல் வகுக்கப்படுகிறது.'],
+      ['Rewrite the first progression as powers of 2 and the second as inverse powers of 3. Track the starting exponent before converting the final exponent to a position.', 'முதல் தொடர்வரிசையை 2-இன் அடுக்குகளாகவும் இரண்டாவதை 3-இன் எதிர்ம அடுக்குகளாகவும் எழுதுக. இறுதி அடுக்குக்குறியை இட எண்ணாக மாற்றுவதற்கு முன் தொடக்க அடுக்குக்குறியைக் கவனிக்கவும்.'],
+      ['The exponents 2 through 13 inclusive contain twelve positions. The second progression starts with denominator 3 raised to one and ends with denominator 3 raised to seven, giving seven positions.', '2 முதல் 13 வரையிலான அடுக்குக்குறிகள் முனைகளையும் சேர்த்துப் பன்னிரண்டு இடங்கள். இரண்டாம் தொடர்வரிசை 3-இன் முதல் அடுக்கைப் பகுதியாகக் கொண்டு தொடங்கி அதன் ஏழாம் அடுக்கில் முடிகிறது. எனவே ஏழு இடங்கள்.'],
+      [stage([0], 1, '(i) Count the powers of 2', '(i) 2-இன் அடுக்குகளை எண்ணுக'), stage([1], 1, '(ii) Count the inverse powers of 3', '(ii) 3-இன் எதிர்ம அடுக்குகளை எண்ணுக')]
+    ),
+    'c10-2-ex2-7-q6': progression(
+      ['The sixth and ninth terms are three positions apart. The twelfth is again three positions beyond the ninth. Equal jumps in a geometric progression multiply by equal powers of its common ratio.', 'ஆறாம், ஒன்பதாம் உறுப்புகள் மூன்று இடங்கள் தொலைவில் உள்ளன. பன்னிரண்டாம் உறுப்பு ஒன்பதாமதிலிருந்து மேலும் மூன்று இடங்கள் தொலைவில் உள்ளது. பெருக்குத் தொடர்வரிசையில் சம இடத் தாவல்கள் பொது விகிதத்தின் சம அடுக்குகளால் பெருக்குகின்றன.'],
+      ['Divide the ninth term by the sixth to find the multiplier for a three-position jump. Apply that multiplier to the ninth term without needing the first term.', 'மூன்று இடத் தாவலின் பெருக்கியைக் காண ஒன்பதாம் உறுப்பை ஆறாமதால் வகுக்கவும். முதல் உறுப்பு தேவையின்றி அதே பெருக்கியை ஒன்பதாம் உறுப்பிற்குப் பயன்படுத்தவும்.'],
+      ['Every three-place jump here multiplies by 27. Dividing 885,735 twice by 27 gives 32,805 and then 1,215, returning to both known terms.', 'இங்கு ஒவ்வொரு மூன்று இடத் தாவலும் 27 ஆல் பெருக்குகிறது. 885,735-ஐ 27 ஆல் இருமுறை வகுக்கும்போது 32,805, பின் 1,215 கிடைக்கின்றன. கொடுக்கப்பட்ட இரு உறுப்புகளும் மீண்டும் கிடைக்கின்றன.'],
+      [stage([0], 1, 'Find the three-position multiplier', 'மூன்று இடத் தாவலின் பெருக்கியைக் காண்க'), stage([1], 1, 'Apply it from the ninth term', 'ஒன்பதாம் உறுப்பிலிருந்து அதைப் பயன்படுத்துக')]
+    ),
+    'c10-2-ex2-7-q7': progression(
+      ['The eighth term is supplied and the tenth is requested. There are two forward steps, and each step doubles the current value.', 'எட்டாம் உறுப்பு கொடுக்கப்பட்டுள்ளது. பத்தாம் உறுப்பு தேவை. முன்னோக்கி இரண்டு படிகள் உள்ளன. ஒவ்வொரு படியும் தற்போதைய மதிப்பை இருமடங்காக்குகிறது.'],
+      ['Multiply the eighth term by 2 for the ninth term, then by 2 again for the tenth. Combining the two steps multiplies by the square of the ratio.', 'எட்டாம் உறுப்பை 2 ஆல் பெருக்கி ஒன்பதாம் உறுப்பைப் பெறுக. மீண்டும் 2 ஆல் பெருக்கிப் பத்தாம் உறுப்பைப் பெறுக. இரு படிகளும் சேர்ந்து பொது விகிதத்தின் வர்க்கத்தால் பெருக்குகின்றன.'],
+      ['Halving 3072 first gives 1536, then halving again gives the stated eighth term 768.', '3072-ஐப் பாதியாக்கினால் 1536. மீண்டும் பாதியாக்கினால் கொடுக்கப்பட்ட எட்டாம் உறுப்பு 768 கிடைக்கும்.'],
+      [stage([0], 1, 'Count the geometric steps', 'பெருக்கல் படிகளை எண்ணுக'), stage([1], 1, 'Calculate the tenth term', 'பத்தாம் உறுப்பைக் காண்க')]
+    ),
+    'c10-2-ex2-7-q8': progression(
+      ['The exponents are equally spaced because they are in arithmetic progression. The question asks about the ratios of their powers of 3, which are positive.', 'அடுக்குக்குறிகள் கூட்டுத் தொடர்வரிசையில் இருப்பதால் சம இடைவெளி கொண்டவை. அவற்றின் 3-இன் அடுக்குகள் மிகையானவை. அடுத்தடுத்த அடுக்கு மதிப்புகளின் விகிதங்களைப் பற்றியே வினா கேட்கிறது.'],
+      ['Using the arithmetic condition, equate twice the middle exponent with the sum of the outer exponents. The exponent laws then give the geometric condition on the three powers.', 'கூட்டுத் தொடர்வரிசை நிபந்தனையின்படி நடு அடுக்குக்குறியின் இருமடங்கை முனை அடுக்குக்குறிகளின் கூடுதலுக்குச் சமமாக்குக. அடுக்கு விதிகள் மூலம் மூன்று அடுக்குகளுக்கான பெருக்குத் தொடர் நிபந்தனை கிடைக்கும்.'],
+      ['Independently divide neighboring powers of 3. The quotients have exponents b minus a and c minus b, which are equal because of the constant arithmetic difference.', 'தனியாகச் சரிபார்க்க 3-இன் அடுத்தடுத்த அடுக்குகளை வகுக்கவும். ஈவுகளின் அடுக்குக்குறிகள் b-இலிருந்து a-ஐக் கழித்த மதிப்பும் c-இலிருந்து b-ஐக் கழித்த மதிப்பும் ஆகும். பொது வித்தியாசம் மாறாததால் இரண்டும் சமம்.'],
+      [stage([0], 1, 'Use the condition on the exponents', 'அடுக்குக்குறிகளுக்கான நிபந்தனையைப் பயன்படுத்துக'), stage([1, 2], 1, 'Prove the condition on the powers', 'அடுக்குகளுக்கான நிபந்தனையை நிறுவுக')],
+      {
+        0: {math: display('2b=a+c', '2b = a + c.')},
+        1: {math: display(String.raw`3^{2b}=3^{a+c}=3^a\times3^c`, '3²ᵇ = 3ᵃ⁺ᶜ = 3ᵃ × 3ᶜ.')},
+        2: {math: display(String.raw`\left(3^b\right)^2=3^a\times3^c`, '(3ᵇ)² = 3ᵃ × 3ᶜ.')}
+      }
+    ),
+    'c10-2-ex2-7-q9': progression(
+      ['Three consecutive terms of the progression have nonzero product, so the ratio is nonzero. The second condition adds three pair products, one for each possible pair.', 'அடுத்தடுத்த மூன்று உறுப்புகளின் பெருக்கற்பலன் பூச்சியமல்ல. ஆகவே பொது விகிதமும் பூச்சியமல்ல. இரண்டாம் நிபந்தனை சாத்தியமான மூன்று சோடிகளின் பெருக்கற்பலன்களைக் கூட்டுகிறது.'],
+      ['Write the terms around their middle term by dividing and multiplying by the common ratio. Their product is the cube of the middle term. Substitute that value into the pair-product equation and solve for the ratio.', 'நடு உறுப்பை பொது விகிதத்தால் வகுத்தும் பெருக்கியும் மற்ற உறுப்புகளை எழுதுக. மூன்றின் பெருக்கற்பலன் நடு உறுப்பின் கனம். அந்த மதிப்பைச் சோடிப் பெருக்கற்பலன் சமன்பாட்டில் பிரதியிட்டுப் பொது விகிதத்தைக் காண்க.'],
+      ['The values 2, 3 and four and a half multiply to 27. The pair products are 6, 9 and thirteen and a half, totaling twenty-eight and a half. Reversing the order preserves the products and takes the reciprocal ratio.', '2, 3, நான்கரை ஆகியவற்றைப் பெருக்கினால் 27. சோடிப் பெருக்கல்கள் 6, 9, பதின்மூன்றரை. அவற்றின் கூடுதல் இருபத்தெட்டரை. வரிசையைத் தலைகீழாக்கினால் பெருக்கற்பலன்கள் மாறாது. விகிதம் மட்டும் தலைகீழியாகும்.'],
+      [stage([0], 1, 'Use the product to find the middle term', 'பெருக்கற்பலனைக் கொண்டு நடு உறுப்பைக் காண்க'), stage([1], 2, 'Model the sum of pair products', 'சோடிப் பெருக்கல்களின் கூடுதலைச் சமன்பாடாக எழுதுக'), stage([2], 2, 'Solve for the ratio and recover the terms', 'விகிதத்தைக் கண்டறிந்து உறுப்புகளைப் பெறுக')]
+    ),
+    'c10-2-ex2-7-q10': progression(
+      ['The starting monthly salary is ₹60,000. After five completed years, five increases have been applied. Each increase is a percentage of the salary immediately before it.', 'தொடக்க மாத ஊதியம் ₹60,000. ஐந்து ஆண்டுகள் முடிந்த பின் ஐந்து உயர்வுகள் பயன்படுத்தப்பட்டிருக்கும். ஒவ்வொரு உயர்வும் அதற்கு உடனே முந்தைய ஊதியத்தின் சதவீதம்.'],
+      ['Convert each increase of 5% to multiplication by 1.05. Apply the same factor five times to the starting salary. Round to rupees only after computing the compound result.', 'ஒவ்வொரு 5% உயர்வையும் 1.05 ஆல் பெருக்குவதற்கு மாற்றுக. தொடக்க ஊதியத்திற்கு அந்தக் காரணியை ஐந்து முறை பயன்படுத்துக. கூட்டு மதிப்பைக் கணக்கிட்ட பிறகே ரூபாய்க்கு முழுமையாக்கவும்.'],
+      ['Five rounds of integer-ratio multiplication by 105 over 100 give ₹76,576.89375 before rounding. This lies closer to ₹76,577 than to ₹76,576.', '105-ஐ 100 ஆல் வகுத்த விகிதத்தை ஐந்து முறை பெருக்கும்போது முழுமையாக்கும் முன் ₹76,576.89375 கிடைக்கிறது. இது ₹76,576-ஐ விட ₹76,577-க்கு அருகில் உள்ளது.'],
+      [stage([0], 1, 'Find the yearly multiplier', 'ஆண்டு பெருக்கியைக் காண்க'), stage([1, 2], 1, 'Apply five increases and round', 'ஐந்து உயர்வுகளைப் பயன்படுத்தி முழுமையாக்கவும்')]
+    ),
+    'c10-2-ex2-7-q11': progression(
+      ['Offer B starts higher while offer A increases at the higher annual percentage. The fourth-year salary is reached after three increases from the first-year starting salary.', 'வாய்ப்பு B-யின் தொடக்க ஊதியம் அதிகம். வாய்ப்பு A-வின் ஆண்டு உயர்வு சதவீதம் அதிகம். முதல் ஆண்டு தொடக்க ஊதியத்தில் மூன்று உயர்வுகளைப் பயன்படுத்திய பின் நான்காம் ஆண்டு ஊதியம் கிடைக்கும்.'],
+      ['For each offer, turn the percentage into a multiplier and apply it three times to that offer’s own starting amount. Round the final monthly salaries to paise, then compare them.', 'ஒவ்வொரு வாய்ப்பிலும் சதவீதத்தைப் பெருக்கியாக மாற்றி அந்த வாய்ப்பின் தொடக்க ஊதியத்திற்கு மும்முறை பயன்படுத்துக. இறுதி மாத ஊதியங்களைப் பைசா அளவுக்கு முழுமையாக்கிப் பின் ஒப்பிடுக.'],
+      ['Using exact rational multipliers, offer A gives ₹23,820.32 and offer B gives ₹24,039.994 before rounding. Subtracting the exact amounts gives ₹219.674. Offer B is ahead by ₹219.67 to the nearest paise.', 'துல்லியப் பின்னப் பெருக்கிகளைக் கொண்டு கணக்கிட்டால் வாய்ப்பு A-க்கு ₹23,820.32, முழுமையாக்கும் முன் வாய்ப்பு B-க்கு ₹24,039.994 கிடைக்கிறது. துல்லியத் தொகைகளின் வித்தியாசம் ₹219.674. அருகிலுள்ள பைசாவுக்கு வாய்ப்பு B ₹219.67 அதிகம்.'],
+      [stage([0], 1, 'Match the fourth year to three increases', 'நான்காம் ஆண்டிற்கு மூன்று உயர்வுகளைப் பொருத்துக'), stage([1, 2], 2, 'Compute and compare the two salaries', 'இரு ஊதியங்களையும் கணக்கிட்டு ஒப்பிடுக')]
+    ),
+    'c10-2-ex2-7-q12': progression(
+      ['The arithmetic progression controls the exponent differences and the geometric progression controls the bases. Positive bases suffice to make every real power and the divisions in the proof well-defined.', 'கூட்டுத் தொடர்வரிசை அடுக்குக்குறிகளின் வித்தியாசங்களையும் பெருக்குத் தொடர்வரிசை அடிகளையும் தீர்மானிக்கிறது. அனைத்து மெய் அடுக்குகளும் நிரூபணத்திலுள்ள வகுத்தல்களும் வரையறுக்கப்பட மிகை அடிகள் போதுமான நிபந்தனை.'],
+      ['Use a common difference to express the three exponents. The two negative exponents move the outside bases into the denominator. Then substitute the geometric progression identity for the product of those outside bases.', 'மூன்று அடுக்குக்குறிகளையும் பொது வித்தியாசத்தால் எழுதுக. இரு எதிர்ம அடுக்குக்குறிகள் வெளிப்புற அடிகளைப் பகுதிக்குக் கொண்டுசெல்கின்றன. பிறகு அந்த அடிகளின் பெருக்கற்பலனுக்குப் பெருக்குத் தொடர்வரிசை முற்றொருமையைப் பிரதியிடுக.'],
+      ['For an independent check let the common ratio be positive. Write the middle base as the first base times the ratio, and the last as the first base times its square. The exponents of the first base add to zero, and so do the exponents of the common ratio. Without domain conditions, a negative base to a noninteger power can be undefined over the reals.', 'தனியாகச் சரிபார்க்க, பொது விகிதம் மிகையாக இருக்கட்டும். நடு அடியை முதல் அடிக்கும் விகிதத்திற்கும் உள்ள பெருக்கலாகவும் கடைசி அடியை முதல் அடிக்கும் விகிதத்தின் வர்க்கத்திற்கும் உள்ள பெருக்கலாகவும் எழுதுக. முதல் அடியின் அடுக்குக்குறிகள் கூட்டினால் பூச்சியம். பொது விகிதத்தின் அடுக்குக்குறிகளையும் கூட்டினால் பூச்சியம். வரையறைக் கள நிபந்தனையின்றி எதிர்ம அடியின் முழுவல்லாத அடுக்கு மெய்யெண்களில் வரையறுக்கப்படாமல் போகலாம்.'],
+      [stage([0], 1, 'Express the exponents using the common difference', 'பொது வித்தியாசம் மூலம் அடுக்குக்குறிகளை எழுதுக'), stage([1, 2], 2, 'Use the geometric identity on the allowed domain', 'அனுமதிக்கப்பட்ட களத்தில் பெருக்குத் தொடர் முற்றொருமையைப் பயன்படுத்துக')]
+    ),
+    'c10-2-example-2-45': progression(
+      ['The value at the start of the first year is ₹40,000. In the sixth year, five full years of depreciation have already taken place. Each loss is measured against the latest value of the machine.', 'முதல் ஆண்டின் தொடக்கத்தில் மதிப்பு ₹40,000. ஆறாம் ஆண்டில் ஐந்து முழு ஆண்டுகளின் தேய்மானம் ஏற்கெனவே நிகழ்ந்துள்ளது. ஒவ்வொரு குறைவும் இயந்திரத்தின் அப்போதைய மதிப்பில் கணக்கிடப்படுகிறது.'],
+      ['A 10% loss leaves 90% of the current value, so the sequence has ratio nine-tenths. Apply that multiplier once for every completed year before the sixth year begins.', '10% குறைந்தால் தற்போதைய மதிப்பில் 90% எஞ்சும். ஆகவே பொது விகிதம் பத்தில் ஒன்பது பங்கு. ஆறாம் ஆண்டு தொடங்குவதற்கு முன் முடிந்த ஒவ்வோர் ஆண்டிற்கும் அந்தப் பெருக்கியை ஒருமுறை பயன்படுத்துக.'],
+      ['Following the yearly changes separately gives ₹36,000, ₹32,400, ₹29,160, ₹26,244 and ₹23,619.60. Each result preserves 90% of the preceding value and the fifth change gives the requested sixth-year value.', 'தனித்தனியாக ஆண்டு மாற்றங்களைக் கணக்கிட்டால் ₹36,000, ₹32,400, ₹29,160, ₹26,244, ₹23,619.60 கிடைக்கின்றன. ஒவ்வொன்றும் முந்தைய மதிப்பில் 90% ஆகும். ஐந்தாவது மாற்றம் வேண்டிய ஆறாம் ஆண்டு மதிப்பைத் தருகிறது.'],
+      [stage([0, 1], 1, 'Model the yearly depreciation', 'ஆண்டுதோறும் ஏற்படும் தேய்மான மாதிரியை அமைக்கவும்'), stage([2], 2, 'Apply five yearly changes', 'ஐந்து ஆண்டு மாற்றங்களைப் பயன்படுத்துக')],
+      {0: {en: 'Each year preserves 90% of the previous value. Treat the starting value as the first term.', ta: 'ஒவ்வோர் ஆண்டும் முந்தைய மதிப்பில் 90% எஞ்சும். தொடக்க மதிப்பை முதல் உறுப்பாக எடுத்துக்கொள்ளவும்.'}}
+    ),
     'c10-2-example-2-6': {
       historicalMarks: 5,
       working: {

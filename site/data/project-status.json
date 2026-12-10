@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "vigneswaranmba20-afk/Triggle",
-  "sourceCommit": "337e422abce547619ccc13cdc4534e8aafb566fe",
-  "updatedAt": "2026-12-10T17:23:26Z",
+  "sourceCommit": "ccb93786a60d27148c30a4194a81ed278be05da3",
+  "updatedAt": "2026-12-10T17:25:59Z",
   "inputHashes": {
     "docs/aegis/CURRICULUM_COMPLETION_LEDGER.json": "cb1807c4523884da77297a22e8669c297c9b2889e09a2895f7f33ba5240eed59",
     "docs/curriculum/audit-2026-11-10.json": "5103e989721ce2b66e5fff4360cb3ca953acee0ca9f7b0aaef52cad5e27b1fa5",
@@ -176,7 +176,7 @@
     "site/data/textbook-exercises/g10-geometry-worked-tamil.js": "b057a8c90ed734b3ddb35b849875f1a70a6db4ca0db87a2574907137ae899557",
     "site/data/textbook-exercises/g10-seven-recovery-20261113-en.js": "b3a704bf15e5c250c05318af8eb9c1fce16b55ec8c0dcf4977f76ce74ee3621b",
     "site/data/textbook-exercises/g10-socrates-ch1.js": "6f01960608c17fba1d814109450e481f7fbad51bafc944d7222554174b3bfedf",
-    "site/data/textbook-exercises/g10-socrates-ch2.js": "61b001bfbc747082a22821b3450cbe14da1c309d1c6b66799631adb26e489894",
+    "site/data/textbook-exercises/g10-socrates-ch2.js": "69c64bfb887f19bb61938d9e0d1d5a9dc840007b68796488128692c6fc44dcf7",
     "site/data/textbook-exercises/g10-socrates-ch3.js": "1684179e1009db00ba26a92b486e05984536a51dd422ff32a3d757db3f7498a1",
     "site/data/textbook-exercises/g10-socrates-ch4.js": "2ee2ce463231c38eabfb598cf3bc52d86c0d5c833e6a38267b47365e3d4bcd94",
     "site/data/textbook-exercises/g10-socrates-ch5.js": "e2c3792b33b7df8a554f5327b8057b18bd4341c6956b108f7786ac7dd372df82",
