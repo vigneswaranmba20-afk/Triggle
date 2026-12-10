@@ -1,18 +1,18 @@
 # Project SOCRATES X · Grade 10 checkpoint
 
-The branch contains 783 bilingual SOCRATES overlays for 171 worked examples and 612 exercise routes across eight chapters. There are 398 eligible records awaiting authoring and 10 source-blocked routes. The chapter reviews document mathematical checks and source exceptions. Tamil editorial and exact-text review remain open where recorded. Production deployment requires completion and release acceptance.
+The branch contains 1181 bilingual SOCRATES overlays for 321 worked examples and 860 exercise routes across eight chapters. All eligible route overlays are authored. 10 routes retain unscored source diagnostics. The chapter reviews document mathematical checks and source exceptions. Tamil editorial and exact-text review remain open where recorded. Production deployment requires completion and release acceptance.
 
 | Chapter | Worked examples | Exercise routes | MCQs | Source-blocked |
 | --- | ---: | ---: | ---: | ---: |
 | 1. Relations and Functions | 24/24 | 74/74 | 15/15 | 0 |
-| 2. Numbers and Sequences | 44/58 | 150/150 | 15/15 | 0 |
-| 3. Algebra | 1/73 | 36/236 | 0/20 | 1 |
-| 4. Geometry | 1/34 | 35/88 | 0/15 | 4 |
+| 2. Numbers and Sequences | 58/58 | 150/150 | 15/15 | 0 |
+| 3. Algebra | 73/73 | 235/236 | 19/20 | 1 |
+| 4. Geometry | 34/34 | 84/88 | 15/15 | 4 |
 | 5. Coordinate Geometry | 37/37 | 97/97 | 15/15 | 0 |
-| 6. Trigonometry | 2/33 | 67/69 | 15/15 | 2 |
+| 6. Trigonometry | 33/33 | 67/69 | 15/15 | 2 |
 | 7. Mensuration | 31/31 | 62/62 | 15/15 | 0 |
 | 8. Statistics and Probability | 31/31 | 91/94 | 14/15 | 3 |
-| **Total** | **171/321** | **612/870** | **89/125** | **10** |
+| **Total** | **321/321** | **860/870** | **123/125** | **10** |
 
 The current TRACE reconciliation counts 664 printed exercise questions and 932 printed tasks across 69 sections. Several student routes cover more than one printed task. The 870 linked exercise routes exclude 17 legacy Trigonometry records that TRACE does not map to a prescribed textbook task. The 321 worked-example IDs come from the EUCLID source inventory. A fresh runtime reconciliation resolves diagnostic IDs that were absent from the earlier committed TRACE snapshot.
 
@@ -25,7 +25,7 @@ Both connected Drive books matched the revision-2025 SHA-256 fingerprints in the
 - The underlying textbook records and all 287 exact ECHO index entries for tracked routes are preserved. The overlays use the historical total on 100 routes. One source-backed die-and-coin tree was added for Example 8.22. All 14 distinct figures associated with the Chapter 4 batch opened and rendered in Chromium at 390 px.
 - The five-route Chromium pilot passed at 320, 360, 390 and 412 px. It covers an ordinary exercise, a worked example, a figure-dependent example, a legacy MCQ and an interactive MCQ. The Grade 10 offline pilot passed in Chromium.
 - The same mobile pilot passed online in WebKit. A local WebKit offline navigation reports an internal error on both the unchanged main checkout and this checkpoint.
-- Chromium has verified 707 authored routes at 390 px in both media and modes. The route inventory records the consolidated pass per route. The complete unit suite passed at an earlier checkpoint.
+- Chromium has verified 960 authored routes at 390 px in both media and modes. The route inventory records the consolidated pass per route. The complete unit suite passed at an earlier checkpoint.
 
 ## Continuation points
 
@@ -34,11 +34,11 @@ The individually reviewed batches are in [Chapter 1](ch1-review.md), [Chapter 2]
 | Chapter | First unauthored example | First unauthored exercise with eligible routes |
 | --- | --- | --- |
 | 1 | Complete | Complete |
-| 2 | 37 | Complete |
-| 3 | 1 | 3.5 |
-| 4 | 1 | 4.3 |
+| 2 | Complete | Complete |
+| 3 | Complete | Complete |
+| 4 | Complete | Complete |
 | 5 | Complete | Complete |
-| 6 | 3 | Complete |
+| 6 | Complete | Complete |
 | 7 | Complete | Complete |
 | 8 | Complete | Complete |
 
