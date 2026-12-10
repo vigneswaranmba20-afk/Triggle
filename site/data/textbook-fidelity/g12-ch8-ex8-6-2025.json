@@ -22,7 +22,20 @@
             "x=e^t,\\quad y=\\sin t"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ex8-6-q1-chain-tree.svg",
+        "alt": {
+          "en": "Two chain-rule paths through x and y to time t.",
+          "ta": "x, y வழியாக t-க்குச் செல்லும் இரு சங்கிலி விதிப் பாதைகள்."
+        },
+        "caption": {
+          "en": "Multiply derivatives along each path and add the two contributions to «du/dt».",
+          "ta": "ஒவ்வொரு பாதையிலும் வகைக்கெழுக்களைப் பெருக்கி «du/dt»-க்கான இரு பங்களிப்புகளையும் கூட்டுக.",
+          "math": []
+        },
+        "placement": "quick"
+      }
     },
     "2": {
       "enPage": 84,
@@ -109,7 +122,20 @@
             "x=st^2,\\quad y=s^2t,\\quad s,t\\in\\mathbb R"
           ]
         }
-      ]
+      ],
+      "figure": {
+        "src": "ex8-6-q7-two-input-chain-tree.svg",
+        "alt": {
+          "en": "Separate x and y branches for partial derivatives with respect to s and t.",
+          "ta": "s, t பகுதி வகைக்கெழுக்களுக்கான தனித்தனி x, y கிளைகள்."
+        },
+        "caption": {
+          "en": "For each requested partial derivative, add the two paths through x and y and hold the other independent input fixed.",
+          "ta": "ஒவ்வொரு கேட்ட பகுதி வகைக்கெழுவுக்கும் x, y வழிகளைக் கூட்டி மற்ற சார்பற்ற உள்ளீட்டை மாறிலியாகக் கொள்க.",
+          "math": []
+        },
+        "placement": "quick"
+      }
     },
     "8": {
       "enPage": 84,
