@@ -12718,8 +12718,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "Hold y fixed for the x partial and x fixed for the y partial. Notice that the requested evaluation points are different.",
     "planTa": "x-ஐப் பொறுத்து வகையிடும்போது y மாறிலி; y-ஐப் பொறுத்து வகையிடும்போது x மாறிலி. கொடுக்கப்பட்ட மதிப்பீட்டுப் புள்ளிகள் வேறுபட்டவை.",
-    "checkEn": "Fixing y at 3 gives «3x^3+9x+7», whose derivative at −1 is 18. Fixing x at −2 gives «-8y-2y^2+7», whose derivative at 1 is −12.",
-    "checkTa": "y=3 எனக் கொண்டால் «3x^3+9x+7»; −1-இல் வகைக்கெழு 18. x=−2 எனக் கொண்டால் «-8y-2y^2+7»; 1-இல் வகைக்கெழு −12.",
+    "checkEn": "Fixing «y=3» gives «3x^3+9x+7», whose derivative at «-1» is 18. Fixing «x=-2» gives «-8y-2y^2+7», whose derivative at 1 is «-12».",
+    "checkTa": "«y=3» எனக் கொண்டால் «3x^3+9x+7»; «-1»-இல் வகைக்கெழு 18. «x=-2» எனக் கொண்டால் «-8y-2y^2+7»; 1-இல் வகைக்கெழு «-12».",
     "steps": [
       {
         "m": 1,
@@ -12834,8 +12834,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "A harmonic function has a zero sum of its pure second partial derivatives. Compute the x and y second derivatives separately, not mixed derivatives.",
     "planTa": "இசைவுச் சார்பின் இரு தனித்த இரண்டாம் பகுதி வகைக்கெழுக்களின் கூட்டுத்தொகை பூச்சியம். கலப்பு வகைக்கெழுக்கள் அல்லாமல் x, y இரண்டாம் வகைக்கெழுக்களைக் காண்க.",
-    "checkEn": "The second x derivative multiplies the original function by −4, while the second y derivative multiplies it by +4. They cancel at every real point.",
-    "checkTa": "இரண்டாம் x வகைக்கெழு மூலச் சார்பை −4-ஆலும் இரண்டாம் y வகைக்கெழு +4-ஆலும் பெருக்குகிறது. எல்லா மெய்யெண் புள்ளிகளிலும் இவை நீங்குகின்றன.",
+    "checkEn": "The second x derivative multiplies the original function by «-4», while the second y derivative multiplies it by «+4». They cancel at every real point.",
+    "checkTa": "இரண்டாம் x வகைக்கெழு மூலச் சார்பை «-4»-ஆலும் இரண்டாம் y வகைக்கெழு «+4»-ஆலும் பெருக்குகிறது. எல்லா மெய்யெண் புள்ளிகளிலும் இவை நீங்குகின்றன.",
     "steps": [
       {
         "m": 1,
@@ -12902,8 +12902,8 @@ window.SocratesGrade12 = {
     "diagram": null,
     "planEn": "The linear approximation is the function value at the base point plus one slope-times-displacement term for each variable. Evaluate every slope at the same base point.",
     "planTa": "நேரியல் தோராயத்தில் அடிப்படைப் புள்ளியின் மதிப்புடன் ஒவ்வொரு மாறிக்கும் சாய்வு-மாற்ற உறுப்பு சேரும். அனைத்துச் சாய்வுகளையும் அதே புள்ளியில் மதிப்பிடுக.",
-    "checkEn": "The final line returns 6 at (2,−1,0); its slopes are 5, −2 and 3, exactly the original partial derivatives there.",
-    "checkTa": "இறுதி நேரியல் கோவை (2,−1,0)-இல் 6 தருகிறது. அதன் சாய்வுகள் 5, −2, 3; இவை அப்புள்ளியில் மூலச் சார்பின் பகுதி வகைக்கெழுக்களுடன் சமம்.",
+    "checkEn": "The final line returns 6 at «(2,-1,0)»; its slopes are «5,-2,3», exactly the original partial derivatives there.",
+    "checkTa": "இறுதி நேரியல் கோவை «(2,-1,0)»-இல் 6 தருகிறது. அதன் சாய்வுகள் «5,-2,3»; இவை அப்புள்ளியில் மூலச் சார்பின் பகுதி வகைக்கெழுக்களுடன் சமம்.",
     "steps": [
       {
         "m": 1,
