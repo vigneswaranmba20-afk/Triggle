@@ -63,6 +63,14 @@ The first browser run identified plain-text fractions, equalities and Greek symb
 
 Hosted CI and production results are linked from the PR and release report; they are not inferred from local checks. The 89.07-second local check is not the elapsed authoring, hosted CI, or deployment time.
 
+### Hosted regression follow-up
+
+The first hosted PR run, [48526679382](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/48526679382), passed all ten browser lanes and three of the four Grade 12 lanes, including the full SOCRATES lane. The remaining lane exposed a stale assertion in `test_euclid_examples.py`: the 9.53 diagram check required the old pixel ordinates 45/100 and a fixed 21-point sampling split. The refined diagram has a larger scale and 161 points. The aggregate gate correctly blocked publication.
+
+The regression now calibrates from the actual x-axis, y-axis and marked unit/pi ticks, then checks every plotted point against `|cos(theta)|` in mathematical coordinates. It retains and strengthens the nonnegative-curve, endpoint, midpoint and monotonicity checks without fixing a pixel scale or sample count. The complete 467-example bilingual source-transcription and mathematical regression passes locally with this change. The student-facing candidate is unchanged by this test repair; a new hosted run must pass on the updated commit before merge.
+
+Separate-agent mutation checks accepted the current plot, a translated plot, an independently rescaled/translated plot, and a correct 41-point resampling. They rejected both a signed cosine and a straight V with matching endpoints and midpoint. No production diagram was altered for those temporary checks.
+
 This batch changes figures and a regression entry point and exceeds the data-only Express scope. It must pass the existing full HYPERDRIVE quality strategy. No workflow, risk-policy, worker-count, test-selection, or release-gate configuration is changed by this batch.
 
 ## Source page inventory
