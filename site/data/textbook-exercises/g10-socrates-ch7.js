@@ -748,5 +748,61 @@ window.TriggleG10SocratesChapter7 = {
     plan: { en: "Convert the two diameters into radii. Use their difference and the 4 m height for the slant height, then calculate wall area and add the bottom.", ta: "இரு விட்டங்களையும் ஆரங்களாக மாற்றுக. அவற்றின் வேறுபாட்டையும் 4 மீ உயரத்தையும் கொண்டு சாயுயரத்தைக் காண்க. பின் வளைபரப்பைக் கணக்கிட்டு கீழ் வட்டத்தைச் சேர்க்கவும்." },
     verify: { en: "The radius difference, height and slant height form a 3–4–5 triangle. The bottom adds 4π to the wall's 35π, giving 39π square metres.", ta: "ஆர வேறுபாடு, உயரம், சாயுயரம் ஆகியவை 3–4–5 முக்கோணத்தை உருவாக்குகின்றன. வளைபரப்பு 35π உடன் அடியின் 4π சேர்ந்து 39π சதுர மீ கிடைக்கும்." },
     stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find both radii before using the height triangle.", "ta": "உயர முக்கோணத்தைப் பயன்படுத்துமுன் இரு ஆரங்களையும் காண்க."}}, {"indexes": [1], "marks": 1}, {"indexes": [2, 3], "marks": 2}]
+  },
+  'c10-7-example-7-15': {
+    understand: { en: "The base area is already given in square metres. Multiply it by the perpendicular height in metres.", ta: "அடிப்பரப்பு ஏற்கெனவே சதுர மீட்டரில் தரப்பட்டுள்ளது. அதை மீட்டரிலுள்ள செங்குத்து உயரத்தால் பெருக்குக." },
+    plan: { en: "Use base area times height for a cylinder, keeping the units as area times length.", ta: "உருளைக்கான அடிப்பரப்பு × உயரம் சூத்திரத்தைப் பயன்படுத்துக. அலகு பரப்பு × நீளம் ஆகும்." },
+    verify: { en: "Two slices, each 1 m thick with cross-sectional area 250 square metres, occupy 250 cubic metres each. Together they give 500 cubic metres.", ta: "தலா 1 மீ தடிமனும் 250 சதுர மீ குறுக்குவெட்டும் கொண்ட இரு அடுக்குகளின் கனஅளவு தலா 250 கன மீ. சேர்த்து 500 கன மீ." },
+    historicalMarks: 2,
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Choose the area-times-height formula.", "ta": "அடிப்பரப்பு மடங்கு உயரம் சூத்திரத்தைத் தேர்ந்தெடுக்கவும்."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-7-example-7-16': {
+    understand: { en: "The capacity is given in litres, but the diameter is in metres. Convert capacity to cubic metres and then find the radius.", ta: "கொள்ளளவு லிட்டரில் கொடுக்கப்பட்டுள்ளது; விட்டம் மீட்டரில் உள்ளது. கொள்ளளவைக் கன மீட்டராக மாற்றிப் பின்னர் ஆரத்தைக் காண்க." },
+    plan: { en: "Calculate the base area with π = 22/7. Divide the capacity by that area to obtain the height.", ta: "π = 22/7 கொண்டு அடிப்பரப்பைக் கணக்கிடுக. கொள்ளளவை அந்தப் பரப்பால் வகுத்து உயரத்தைப் பெறுக." },
+    verify: { en: "A base area of 38.5 square metres times 28 m gives 1078 cubic metres. Converting back gives 1,078,000 litres.", ta: "38.5 சதுர மீ அடிப்பரப்பை 28 மீ-ஆல் பெருக்கினால் 1078 கன மீ. மீண்டும் மாற்றினால் 1,078,000 லிட்டர் கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Convert capacity and diameter to the units needed for volume.", "ta": "கொள்ளளவையும் விட்டத்தையும் கனஅளவு கணக்குக்குத் தேவையான அலகுகளுக்கு மாற்றுக."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-7-example-7-17': {
+    understand: { en: "The hollow part contains no iron. The metal occupies an annular cross-section of constant size over the height.", ta: "உள்ளீடற்ற பகுதியில் இரும்பு இல்லை. மாறாத அளவுள்ள வளையக் குறுக்குவெட்டுடன் உலோகம் உயரம் முழுவதும் உள்ளது." },
+    plan: { en: "Subtract the inner disk area from the outer disk area and multiply by 9 cm. Use the given radii directly.", ta: "வெளி வட்டப் பரப்பிலிருந்து உள் வட்டப் பரப்பைக் கழித்து 9 செ.மீ-ஆல் பெருக்குக. கொடுத்த ஆரங்களை நேரடியாகப் பயன்படுத்துக." },
+    verify: { en: "Factor the area difference as π times the radius sum 49 times the radius difference 7. Multiplying by 9 and taking π = 22/7 gives 9702.", ta: "பரப்பு வேறுபாட்டை π × ஆரக் கூடுதல் 49 × ஆர வேறுபாடு 7 எனக் காரணிப்படுத்துக. 9-ஆல் பெருக்கி π = 22/7 எடுத்தால் 9702 கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Write the annular area and the volume formula.", "ta": "வளையப் பரப்பையும் கனஅளவுச் சூத்திரத்தையும் எழுதுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-example-7-18': {
+    understand: { en: "In Fig. 7.27 the given horizontal measures are diameters. B has triple A's radius and one third of A's height.", ta: "படம் 7.27-இல் கொடுத்த கிடைத்தள அளவுகள் விட்டங்கள். B-ன் ஆரம் A-ன் மும்மடங்கு; உயரம் A-ன் உயரத்தில் மூன்றில் ஒரு பங்கு." },
+    plan: { en: "Compute both volumes and whole surface areas separately. Compare each pair, then write the volume ratio in the order A to B.", ta: "இரு கனஅளவுகளையும் மொத்தப் புறப்பரப்புகளையும் தனித்தனியாகக் கணக்கிடுக. ஒவ்வொரு சோடியையும் ஒப்பிட்டு A முதல் B வரிசையில் கனஅளவு விகிதத்தை எழுதுக." },
+    verify: { en: "B's base area is nine times A's and its height is one third, giving three times the volume. The curved areas are equal because radius times height is the same, but B's two ends have larger total area.", ta: "B-ன் அடிப்பரப்பு A-ன் ஒன்பது மடங்கு; உயரம் மூன்றில் ஒரு பங்கு. அதனால் கனஅளவு மூன்று மடங்கு. ஆரம் × உயரம் சமம் என்பதால் வளைபரப்புகள் சமம். B-ன் இரு முனைகளின் பரப்புக் கூடுதல் அதிகம்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Read the diameters and heights from the figure.", "ta": "படத்திலிருந்து விட்டங்களையும் உயரங்களையும் வாசிக்கவும்."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}, {"indexes": [3], "marks": 1}]
+  },
+  'c10-7-example-7-19': {
+    understand: { en: "The volume and height are known. The unknown radius is positive, so use the positive square root after finding its square.", ta: "கனஅளவும் உயரமும் தெரியும். தெரியாத ஆரம் நேர்மம். எனவே அதன் வர்க்கத்தைக் கண்ட பின் நேர்ம வர்க்கமூலத்தை எடுக்கவும்." },
+    plan: { en: "Rearrange the cone volume formula to isolate radius squared and substitute the given values.", ta: "ஆர வர்க்கத்தைத் தனியாக்கும்படி கூம்புக் கனஅளவுச் சூத்திரத்தை மாற்றிக் கொடுத்த மதிப்புகளைப் பிரதியிடுக." },
+    verify: { en: "One third of the height is 8 cm. A radius of 21 cm gives base area 1386 square centimetres at π = 22/7, and 1386 times 8 is 11088.", ta: "உயரத்தின் மூன்றில் ஒரு பங்கு 8 செ.மீ. π = 22/7 எனில் 21 செ.மீ ஆரத்திற்கு அடிப்பரப்பு 1386 சதுர செ.மீ. 1386 × 8 = 11088." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Set up the equation for the cone's volume.", "ta": "கூம்பின் கனஅளவுக்கான சமன்பாட்டை அமைக்கவும்."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-7-example-7-20': {
+    understand: { en: "The order is cone one then cone two. The second cone has twice the height of the first, so the height ratio is one half.", ta: "முதல் கூம்பு, இரண்டாம் கூம்பு என்ற வரிசை. இரண்டாம் கூம்பின் உயரம் முதலின் இருமடங்கு என்பதால் உயர விகிதம் அரை." },
+    plan: { en: "Divide the volume ratio by the height ratio to obtain the squared radius ratio. Then take the positive square root.", ta: "வர்க்க ஆர விகிதத்தைப் பெறக் கனஅளவு விகிதத்தை உயர விகிதத்தால் வகுக்கவும். பிறகு நேர்ம வர்க்கமூலத்தை எடுக்கவும்." },
+    verify: { en: "Choose radii 2 and √3 and heights 1 and 2 in matching order. The volume factors are 4 and 6, reducing to the given 2:3.", ta: "அதே வரிசையில் ஆரங்கள் 2, √3 மற்றும் உயரங்கள் 1, 2 என எடுத்துக்கொள்க. கனஅளவுக் காரணிகள் 4, 6. அவை கொடுத்த 2:3 ஆகச் சுருங்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find the ordered ratio of the two heights.", "ta": "இரு உயரங்களின் வரிசை விகிதத்தைக் காண்க."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-example-7-21': {
+    understand: { en: "The requested radius belongs to the carved hemisphere, whose volume is two thirds of the original volume.", ta: "கேட்ட ஆரம் வெட்டியெடுத்த அரைக்கோளத்திற்கு உரியது. அதன் கனஅளவு தொடக்க அளவின் மூன்றில் இரு பங்கு." },
+    plan: { en: "Find the smaller volume and set it equal to the hemisphere formula. Isolate the radius cube and take the cube root.", ta: "சிறிய கனஅளவைக் கண்டு அதை அரைக்கோளச் சூத்திரத்துக்குச் சமப்படுத்துக. ஆரத்தின் கனத்தைத் தனியாக்கிக் கனமூலம் எடுக்கவும்." },
+    verify: { en: "At radius 21 cm the hemisphere volume at π = 22/7 is 19404 cubic centimetres. This is exactly two thirds of 29106.", ta: "ஆரம் 21 செ.மீ, π = 22/7 எனில் அரைக்கோளக் கனஅளவு 19404 கன செ.மீ. இது சரியாக 29106-இன் மூன்றில் இரு பங்கு." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Calculate the volume of the carved hemisphere.", "ta": "வெட்டி எடுத்த அரைக்கோளத்தின் கனஅளவைக் கணக்கிடுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-example-7-22': {
+    understand: { en: "The density in the question is in grams per cubic centimetre. Convert the thickness to centimetres and find only the metal volume.", ta: "கேள்வியில் அடர்த்தி ஒரு கன செ.மீ-க்கு கிராமில் தரப்பட்டுள்ளது. தடிமனைச் செ.மீ-க்கு மாற்றி உலோகக் கனஅளவை மட்டும் காண்க." },
+    plan: { en: "Subtract the inner sphere volume from the outer volume. Multiply by the stated density before rounding the final result.", ta: "வெளிக் கோளக் கனஅளவிலிருந்து உள் கோளக் கனஅளவைக் கழிக்கவும். இறுதி விடையை வட்டமிடுவதற்கு முன் கொடுத்த அடர்த்தியால் பெருக்குக." },
+    verify: { en: "Factor the difference of cubes as 0.1 times the sum 50.41 + 49.7 + 49 = 149.11. It is 14.911. Keeping this precision gives 1080.98 g. Both printed solutions report 1080.90 g after rounding earlier.", ta: "கனங்களின் வேறுபாட்டை 0.1 × (50.41 + 49.7 + 49) எனக் காரணிப்படுத்தினால் 14.911. இந்தத் துல்லியத்தைக் காத்தால் 1080.98 கிராம். இரு பாடநூல் தீர்வுகளும் முன்கூட்டிய வட்டமிடலால் 1080.90 கிராம் எனத் தருகின்றன." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find the inner and outer radii using the given thickness.", "ta": "கொடுத்த தடிமனால் உள், வெளி ஆரங்களைக் காண்க."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-7-example-7-23': {
+    understand: { en: "The 45 cm is the perpendicular distance between the circular ends. The radii are 28 and 7 cm.", ta: "45 செ.மீ என்பது வட்ட முனைகளுக்கிடையேயான செங்குத்துத் தொலைவு. ஆரங்கள் 28, 7 செ.மீ." },
+    plan: { en: "Calculate the sum of the two squared radii and their product. Multiply by one third of π times the perpendicular height.", ta: "இரு ஆர வர்க்கங்களையும் அவற்றின் பெருக்கலையும் கூட்டுக. அதை π × செங்குத்து உயரத்தின் மூன்றில் ஒரு பங்கால் பெருக்குக." },
+    verify: { en: "Extending the sides gives similar cones with heights 60 and 15 cm. Subtracting their volumes gives 15435π cubic centimetres, or 48510 at π = 22/7.", ta: "பக்கங்களை நீட்டித்தால் 60, 15 செ.மீ உயரங்களுடைய வடிவொத்த கூம்புகள் கிடைக்கும். கனஅளவுகளைக் கழித்தால் 15435π கன செ.மீ. π = 22/7 எனில் 48510." },
+    historicalMarks: 5,
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Read the end radii and perpendicular height from the diagram.", "ta": "படத்திலிருந்து முனை ஆரங்களையும் செங்குத்து உயரத்தையும் வாசிக்கவும்."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}]
   }
 };

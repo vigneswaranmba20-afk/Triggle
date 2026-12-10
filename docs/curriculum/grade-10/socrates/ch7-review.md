@@ -59,3 +59,7 @@ All nine routes (seven numbered questions) were compared with English printed p.
 ## Worked examples 7.4–7.14
 
 The English prompts and worked diagrams were checked on PDF pp. 279, 281–282, 284–287 and the Tamil on PDF pp. 287, 289–290, 292–296. The registered examples continue to use the existing source-backed illustrations. Independent numerical checks used separate unrolled wall areas, a 7–24–25 triangle, reverse substitution, separate exposed regions, a diameter-only sphere formula, and exact ratios. In Example 7.12 Fig. 7.20 fixes the common radius and the cylinder and cone heights, resolving the English phrase “all of the same height”. Example 7.14 has an open top. Examples 7.5, 7.10 and 7.13 each retain a verified two-mark ECHO total.
+
+## Worked examples 7.15–7.23
+
+English PDF pp. 289–292, 294–295 and Tamil PDF pp. 297–300, 302–303 were compared, including the cylinder comparison in Fig. 7.27 and frustum dimensions in Fig. 7.35. Independent checks used layered volume, reverse unit conversion, factoring the radius-square and radius-cube differences, a cylinder scale comparison, direct cone/hemisphere substitutions, and the difference of similar cones. Example 7.22 uses the question's stated density and preserves the exact cube difference before rounding. The canonical 1080.98 g differs from the two printed solutions' 1080.90 g, which follows from their early rounding. Examples 7.15 and 7.23 retain verified totals of 2 and 5 marks.
