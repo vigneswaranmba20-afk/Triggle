@@ -55,3 +55,7 @@ Both question pages were inspected, English printed p. 290 (PDF p. 296) and Tami
 ## Exercise 7.3
 
 All nine routes (seven numbered questions) were compared with English printed p. 294 (PDF p. 300) and Tamil printed p. 302 (PDF p. 308). The existing combined-solid and hemisphere-on-cube figures for Q4 and Q6 were compared to the source. Independent checks included separate component volumes (Q1–Q2), numerical subtraction (Q3), displaced versus remaining volume (Q4), equivalent cylinder height (Q5), separate exposed regions (Q6), and the unrolled cylinder wall (Q7). The exact symbolic volume in Q1 is 1568π/3. The fraction 4928/3 uses the textbook substitution π = 22/7. Complete ECHO totals are 5 each for Q2 and Q5.
+
+## Worked examples 7.4–7.14
+
+The English prompts and worked diagrams were checked on PDF pp. 279, 281–282, 284–287 and the Tamil on PDF pp. 287, 289–290, 292–296. The registered examples continue to use the existing source-backed illustrations. Independent numerical checks used separate unrolled wall areas, a 7–24–25 triangle, reverse substitution, separate exposed regions, a diameter-only sphere formula, and exact ratios. In Example 7.12 Fig. 7.20 fixes the common radius and the cylinder and cone heights, resolving the English phrase “all of the same height”. Example 7.14 has an open top. Examples 7.5, 7.10 and 7.13 each retain a verified two-mark ECHO total.

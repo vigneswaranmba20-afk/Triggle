@@ -679,5 +679,74 @@ window.TriggleG10SocratesChapter7 = {
     plan: { en: "Write both areas in the same units and cancel their common positive factor.", ta: "இரு பரப்புகளையும் ஒரே அலகில் எழுதி அவற்றின் பொதுவான நேர்மக் காரணியை நீக்குக." },
     verify: { en: "Both surfaces give four times the area of the radius-r circle, so each side of the ratio reduces to one.", ta: "இரு பரப்புகளும் r ஆர வட்டப் பரப்பின் நான்கு மடங்கு. ஆகவே விகிதத்தின் இரு பக்கங்களும் ஒன்றாகச் சுருங்கும்." },
     stages: [{"indexes": [0], "marks": 1, "title": {"en": "Set the two calculated areas side by side.", "ta": "கணக்கிட்ட இரு பரப்புகளையும் அருகருகே எழுதுக."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-7-example-7-4': {
+    understand: { en: "The tunnel is open along its axis. The painted area consists of the outer and inner curved walls of the 25 m tunnel.", ta: "சுரங்கம் அதன் அச்சுத் திசையில் திறந்துள்ளது. 25 மீ நீளமுள்ள சுரங்கத்தில் உள், வெளி வளைந்த பக்கங்களே வண்ணம் பூசப்படும் பரப்புகள்." },
+    plan: { en: "Find the outer radius by adding the thickness. Compute both circumferences times the tunnel length and divide the combined area by the coverage per litre.", ta: "தடிமனைக் கூட்டி வெளி ஆரத்தைக் காண்க. இரு சுற்றளவுகளையும் சுரங்க நீளத்தால் பெருக்கிக் கூட்டி, ஒரு லிட்டர் பூசும் பரப்பால் வகுக்கவும்." },
+    verify: { en: "Unrolling the inner and outer walls separately gives 300π and 400π square metres. Their total is 2200 at π = 22/7, which takes 220 litres.", ta: "உள், வெளி வளைந்த பக்கங்களைத் தனித்தனியே விரித்தால் 300π, 400π சதுர மீ கிடைக்கும். π = 22/7 எனில் மொத்தம் 2200; அதற்கு 220 லிட்டர் தேவை." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Read the two radii and the axial length.", "ta": "இரு ஆரங்களையும் அச்சு நீளத்தையும் காண்க."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-example-7-5': {
+    understand: { en: "Canvas covers the curved cone. The 4 m measurement belongs to the canvas roll and the 24 m measurement is the tent's perpendicular height.", ta: "துணி கூம்பின் வளைபரப்பை மூடுகிறது. 4 மீ என்பது துணியின் அகலம். 24 மீ கூடாரத்தின் செங்குத்து உயரம்." },
+    plan: { en: "Find the cone slant height using the 7 m radius and 24 m height. Then find the curved area and divide by the fabric width.", ta: "7 மீ ஆரத்தையும் 24 மீ உயரத்தையும் கொண்டு கூம்பின் சாயுயரத்தைக் காண்க. வளைபரப்பைக் கணக்கிட்டுத் துணி அகலத்தால் வகுக்கவும்." },
+    verify: { en: "Seven, 24 and 25 form a right triangle. Multiplying 137.5 by 4 recovers 550 square metres, the required curved area.", ta: "7, 24, 25 ஆகியவை செங்கோண முக்கோணத்தை உருவாக்குகின்றன. 137.5-ஐ 4-ஆல் பெருக்கினால் தேவையான வளைபரப்பு 550 சதுர மீ மீண்டும் கிடைக்கிறது." },
+    historicalMarks: 2,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Find the slant height from the axial section.", "ta": "அச்சுவழி வெட்டிலிருந்து சாயுயரத்தைக் காண்க."}}, {"indexes": [2, 3], "marks": 1}]
+  },
+  'c10-7-example-7-6': {
+    understand: { en: "The stated area includes both the base disk and the lateral wall. The required length is the slant height.", ta: "கொடுக்கப்பட்ட பரப்பில் அடி வட்டமும் வளைந்த பக்கமும் உள்ளன. கேட்ட நீளம் சாயுயரம்." },
+    plan: { en: "Factor the combined cone area using the common term πr. Divide by it and subtract the radius.", ta: "கூம்பின் மொத்தப் பரப்பில் πr-ஐப் பொதுக்காரணியாக எடுக்கவும். அதனால் வகுத்து பின்னர் ஆரத்தைக் கழிக்கவும்." },
+    verify: { en: "The base area is 154 square centimetres. Removing it from 704 leaves 550. Dividing by πr = 22 gives slant height 25 cm.", ta: "அடிப்பரப்பு 154 சதுர செ.மீ. அதை 704-இலிருந்து கழித்தால் 550. πr = 22-ஆல் வகுத்தால் 25 செ.மீ சாயுயரம் கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Write the total cone area in terms of the missing slant height.", "ta": "தெரியாத சாயுயரத்தைக் கொண்டு கூம்பின் மொத்தப் பரப்பை எழுதுக."}}, {"indexes": [1, 2], "marks": 2}]
+  },
+  'c10-7-example-7-7': {
+    understand: { en: "The cone cavity opens across the entire top disk and its tip reaches the lower face. The remaining exposed surfaces include the curved cavity wall.", ta: "கூம்புக் குழிவு முழு மேல் வட்டத்தையும் திறக்கிறது. அதன் உச்சி கீழ் முகத்தை அடைகிறது. மீதமுள்ள வெளிப்பட்ட பரப்பில் குழிவின் வளைந்த பக்கமும் உள்ளது." },
+    plan: { en: "Find the cavity slant height. Add the outside cylindrical wall, the inside conical wall and the lower circular base.", ta: "குழிவின் சாயுயரத்தைக் காண்க. வெளி உருளை வளைபரப்பு, உள் கூம்பு வளைபரப்பு, கீழ் வட்ட அடி ஆகியவற்றைக் கூட்டுக." },
+    verify: { en: "The three contributions using π = 22/7 are 10.56, 5.50 and 1.54 square centimetres. Their sum is 17.60.", ta: "π = 22/7 எனில் மூன்று பரப்புப் பங்களிப்புகளும் 10.56, 5.50, 1.54 சதுர செ.மீ. அவற்றின் கூடுதல் 17.60." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Identify the exposed surfaces from the cavity diagram.", "ta": "குழிவுப் படத்திலிருந்து வெளிப்பட்ட பரப்புகளை அடையாளம் காண்க."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-7-example-7-8': {
+    understand: { en: "The given value is the entire surface area of a sphere. The requested diameter is twice its positive radius.", ta: "கொடுக்கப்பட்டது கோளத்தின் முழுப் பரப்பு. கேட்ட விட்டம் நேர்ம ஆரத்தின் இருமடங்கு." },
+    plan: { en: "Set 4π times the squared radius equal to 154. Find the radius and then double it.", ta: "4π × ஆர வர்க்கத்தை 154-க்குச் சமப்படுத்துக. ஆரத்தைக் கண்டு அதை இரட்டிப்பாக்குக." },
+    verify: { en: "Using diameter directly, the surface is π times diameter squared. A diameter of 7 m gives 49π square metres, or 154 at π = 22/7.", ta: "விட்டத்தை நேரடியாகப் பயன்படுத்தினால் பரப்பு π × விட்ட வர்க்கம். 7 மீ விட்டம் 49π சதுர மீ தருகிறது. π = 22/7 எனில் அது 154." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Set up the sphere surface area in terms of radius.", "ta": "ஆரத்தைக் கொண்டு கோளப் பரப்பை அமைக்கவும்."}}, {"indexes": [1], "marks": 1}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-example-7-9': {
+    understand: { en: "Compare the original area at 12 cm radius with the final area at 16 cm, in that order.", ta: "12 செ.மீ ஆரத்திலுள்ள தொடக்கப் பரப்பையும் 16 செ.மீ ஆரத்திலுள்ள இறுதிப் பரப்பையும் அதே வரிசையில் ஒப்பிடுக." },
+    plan: { en: "Take the quotient of the two sphere areas. Cancel 4π, simplify the radius ratio and then square it.", ta: "இரு கோளப் பரப்புகளின் விகிதத்தை எடுக்கவும். 4π-ஐ நீக்கி ஆர விகிதத்தைச் சுருக்கிய பின் வர்க்கப்படுத்துக." },
+    verify: { en: "Direct squared radii 144 and 256 have greatest common divisor 16. Their ratio reduces to 9:16.", ta: "நேரடியாக ஆர வர்க்கங்கள் 144, 256. இவற்றின் மீப்பெரு பொது வகுத்தி 16. விகிதம் 9:16 ஆகச் சுருங்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Cancel the common factor in the area ratio.", "ta": "பரப்பு விகிதத்தில் பொதுக்காரணியை நீக்குக."}}, {"indexes": [1, 2], "marks": 1}]
+  },
+  'c10-7-example-7-10': {
+    understand: { en: "The hemisphere is solid, so its exposed area is a curved surface and a flat circle. The given value is the area of that circle.", ta: "அரைக்கோளம் திடமானது. அதன் வெளிப்பரப்பில் வளைபரப்பும் தட்டை வட்டமும் உள்ளன. கொடுக்கப்பட்ட மதிப்பு அந்த வட்டத்தின் பரப்பு." },
+    plan: { en: "The curved area equals twice the base area. Add one more base area to get the total.", ta: "வளைபரப்பு அடிப்பரப்பின் இருமடங்கு. மொத்தப் பரப்புக்கு மேலும் ஓர் அடிப்பரப்பைச் சேர்க்கவும்." },
+    verify: { en: "Twice 1386 gives 2772 for the curved area. Adding the base once gives 4158 square metres.", ta: "1386-இன் இருமடங்கு 2772. அது வளைபரப்பு. அதனுடன் அடியை ஒருமுறை சேர்த்தால் 4158 சதுர மீ கிடைக்கும்." },
+    historicalMarks: 2,
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Relate total area to the given base area.", "ta": "கொடுத்த அடிப்பரப்புடன் மொத்தப் பரப்பைத் தொடர்புபடுத்துக."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-7-example-7-11': {
+    understand: { en: "The shell has two curved sides. Its total area includes an annular face at the opening, where the outer radius is 5 m and inner radius is 3 m.", ta: "ஓட்டிற்கு இரு வளைந்த பக்கங்கள். மொத்தப் பரப்பில் திறப்பிலுள்ள வளைய முகமும் உள்ளது. வெளி ஆரம் 5 மீ, உள் ஆரம் 3 மீ." },
+    plan: { en: "Add the two hemispherical curved areas. Add the annulus area only for the total surface area.", ta: "இரு அரைக்கோள வளைபரப்புகளையும் கூட்டுக. மொத்தப் பரப்பிற்காக மட்டும் வளையப் பரப்பைச் சேர்க்கவும்." },
+    verify: { en: "The curved terms add to 68π, and the annulus adds 16π. Thus the total is 84π, or 264 at π = 22/7.", ta: "வளைந்த பரப்புகளின் கூடுதல் 68π. வளையம் 16π சேர்க்கிறது. எனவே மொத்தம் 84π. π = 22/7 எனில் 264." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Identify both radii and the three surface regions.", "ta": "இரு ஆரங்களையும் மூன்று பரப்புப் பகுதிகளையும் அடையாளம் காண்க."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 2}]
+  },
+  'c10-7-example-7-12': {
+    understand: { en: "Figure 7.20 gives all three solids radius r and gives the cone and cylinder height r. Compare their curved areas in the stated order.", ta: "படம் 7.20-இல் மூன்று திண்மங்களுக்கும் ஆரம் r. கூம்புக்கும் உருளைக்கும் உயரம் r. அவற்றின் வளைபரப்புகளைச் சொல்லப்பட்ட வரிசையில் ஒப்பிடுக." },
+    plan: { en: "Compute the cone slant height. Express all three areas using the common square-radius factor and simplify the ratio.", ta: "கூம்பின் சாயுயரத்தைக் கணக்கிடுக. பொது ஆர வர்க்கக் காரணியுடன் மூன்று பரப்புகளையும் எழுதி விகிதத்தைச் சுருக்குக." },
+    verify: { en: "At a radius of one unit the areas are 4π, 2π and √2π. Dividing by the cone area gives 2√2, √2 and 1.", ta: "ஆரம் ஓர் அலகெனில் பரப்புகள் 4π, 2π, √2π. கூம்புப் பரப்பால் வகுத்தால் 2√2, √2, 1 கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Read the common radius and find the cone's slant height.", "ta": "பொது ஆரத்தைப் படித்து கூம்பின் சாயுயரத்தைக் காண்க."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-7-example-7-13': {
+    understand: { en: "The slant height and both radii are known. The request is for the side wall's curved area.", ta: "சாயுயரமும் இரு ஆரங்களும் தெரியும். கேட்டது பக்கத்தின் வளைபரப்பு." },
+    plan: { en: "Multiply the sum of the radii by the slant height and by π to obtain the curved area.", ta: "ஆரங்களின் கூடுதலைச் சாயுயரத்தாலும் π-ஆலும் பெருக்கி வளைபரப்பைப் பெறுக." },
+    verify: { en: "The circular circumferences are 8π and 2π. Their mean is 5π, which times the slant length 5 gives 25π square centimetres.", ta: "வட்டச் சுற்றளவுகள் 8π, 2π. அவற்றின் சராசரி 5π. அதைச் சாயுயரம் 5-ஆல் பெருக்கினால் 25π சதுர செ.மீ கிடைக்கும்." },
+    historicalMarks: 2,
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Write the lateral-area formula with both end radii.", "ta": "இரு முனை ஆரங்களுடன் வளைபரப்புச் சூத்திரத்தை எழுதுக."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-7-example-7-14': {
+    understand: { en: "The bucket is open at the wider end. Total surface area includes the curved wall and the smaller bottom disk.", ta: "வாளி அகலமான முனையில் திறந்துள்ளது. மொத்தப் பரப்பில் வளைந்த பக்கமும் சிறிய கீழ் வட்டமும் உள்ளன." },
+    plan: { en: "Convert the two diameters into radii. Use their difference and the 4 m height for the slant height, then calculate wall area and add the bottom.", ta: "இரு விட்டங்களையும் ஆரங்களாக மாற்றுக. அவற்றின் வேறுபாட்டையும் 4 மீ உயரத்தையும் கொண்டு சாயுயரத்தைக் காண்க. பின் வளைபரப்பைக் கணக்கிட்டு கீழ் வட்டத்தைச் சேர்க்கவும்." },
+    verify: { en: "The radius difference, height and slant height form a 3–4–5 triangle. The bottom adds 4π to the wall's 35π, giving 39π square metres.", ta: "ஆர வேறுபாடு, உயரம், சாயுயரம் ஆகியவை 3–4–5 முக்கோணத்தை உருவாக்குகின்றன. வளைபரப்பு 35π உடன் அடியின் 4π சேர்ந்து 39π சதுர மீ கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Find both radii before using the height triangle.", "ta": "உயர முக்கோணத்தைப் பயன்படுத்துமுன் இரு ஆரங்களையும் காண்க."}}, {"indexes": [1], "marks": 1}, {"indexes": [2, 3], "marks": 2}]
   }
 };
