@@ -73,10 +73,13 @@ async function check(page, id, data, { width, figure } = {}) {
 async function main() {
   const { overlays, routes } = readSocrates();
   const chapters = process.argv.find(argument => argument.startsWith('--chapters='))?.split('=')[1].split(',').map(Number);
+  const exercises = process.argv.find(argument => argument.startsWith('--exercises='))?.split('=')[1].split(',');
   const widths = process.argv.find(argument => argument.startsWith('--widths='))?.split('=')[1].split(',').map(Number) || mobileWidths;
   assert(widths.every(width => mobileWidths.includes(width)), 'Unsupported mobile width');
-  const chapterFor = new Map(routes.map(route => [route.id, route.chapter]));
-  const selected = process.argv.includes('--pilot') ? pilot : [...overlays.keys()].filter(id => !chapters || chapters.includes(chapterFor.get(id)));
+  const inventory = new Map(routes.map(route => [route.id, route]));
+  const matches = id => (!chapters || chapters.includes(inventory.get(id).chapter)) &&
+    (!exercises || exercises.includes(inventory.get(id).exercise));
+  const selected = process.argv.includes('--pilot') ? pilot : [...overlays.keys()].filter(matches);
   assert(selected.length, 'No matching SOCRATES records');
   const app = await server();
   const target = process.argv.includes('--webkit') ? webkit : chromium;
@@ -93,7 +96,7 @@ async function main() {
           try {
             await page.goto(`${app.base}/index.html?class=10&question=${id}`, { waitUntil: 'domcontentloaded' });
             await check(page, id, overlays.get(id), { width, figure: id === 'c10-1-example-1-10' });
-            const route = routes.find(row => row.id === id);
+            const route = inventory.get(id);
             if (route.historicalTags.length) {
               const history = page.locator('#lessonCard > .exam-metadata');
               await history.waitFor();
@@ -105,7 +108,7 @@ async function main() {
             console.error(failure);
           }
         }
-        if (width === 390 && !chapters) {
+        if (width === 390 && !chapters && !exercises) {
           const id = pilot[0];
           await page.goto(`${app.base}/index.html?class=9&chapter=g9-ch1`);
           assert.equal(await page.locator('.g10-socrates-chrome').count(), 0);
@@ -121,7 +124,7 @@ async function main() {
         await context.close();
       }
     }
-    if (widths.includes(390) && !chapters && !process.argv.includes('--online-only')) {
+    if (widths.includes(390) && !chapters && !exercises && !process.argv.includes('--online-only')) {
       const context = await browser.newContext({ viewport: { width: 390, height: 844 } });
       try {
         const page = await context.newPage();
