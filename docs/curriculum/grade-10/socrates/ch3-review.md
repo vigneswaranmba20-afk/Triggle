@@ -337,3 +337,41 @@ The English and Tamil 2025 PDF editions were visually checked, including all lis
 | 3.60 | 151 / 154 | Checked all nine sums entry by entry and compared the three row totals. |
 
 The supplementary simultaneous-equations graph in Example 3.2 is now drawn using the existing coordinate renderer. Its intersection (9/5, −4/5) satisfies both original equations.
+
+## Worked Examples 3.19–3.24
+
+Checked both revised 2025 editions for six canonical worked examples. All 24 working rows remain represented. The square-root examples keep the principal-root convention and the question-specific factorization or division method.
+
+| Example | English PDF | Tamil PDF | Verified result |
+| --- | --- | --- | --- |
+| 3.19 | 110 | 112 | 16 times the absolute value of (x − a)⁴(x − b)²(x − c)⁸(x − d)¹⁰; 4/3 times the absolute value of a⁴b⁶c⁸/(f⁶g²h⁷) |
+| 3.20 | 110 | 112–113 | Absolute values of 4x − 3y + 3; (3x − 1)(2x + 1)(x + 1); (√5 x + 1)(√3 x + √2)(x + 2) |
+| 3.21 | 111 | 113 | Absolute value of 8x² − x + 1 |
+| 3.22 | 111–112 | 114 | a = 16, b = 16 |
+| 3.23 | 114 | 116 | −2 and −6 |
+| 3.24 | 114 | 116–117 | x² − 9x + 14 = 0; 2x² + 7x + 5 = 0; 10x² + 6x − 5 = 0 |
+
+The 3.20 overlay verifies the signs of coefficients using exact cross-term expansions. The 3.24 overlay gives the positive linear coefficient for a negative root sum, correcting the previous comparison involving the full term −Sx.
+
+Independent exact arithmetic verified six square-root identities, solved the perfect-square coefficient system, found both polynomial zeroes, and recovered the sums and products of the three quadratics. Static validation compiled 60 bilingual KaTeX fields.
+
+ECHO identifies two verified exact matches. Example 3.21 matches March 2024 regular Q32 for 5 marks, staged 1 + 2 + 1 + 1. Example 3.22 matches July 2024 supplementary Q32 for 5 marks, staged 1 + 1 + 2 + 1. Other marks are suggested practice marks.
+### Worked Examples 3.61–3.73
+
+The English and Tamil 2025 PDF images were examined at the listed pages, including continuation pages. The matrix entries and all results were independently recomputed in exact arithmetic. Example 3.68 carries an exact whole-question ECHO total of 2 marks from March 2025 Q19, and Example 3.73 an exact total of 5 marks from March 2025 Q33. Individual stage credits and other totals are practice guidance.
+
+| Example | English / Tamil PDF pages | Independent check |
+| --- | --- | --- |
+| 3.61 | 151 / 154 | All 12 scores were added in the printed order. The three totals by group are 187, 290 and 403. |
+| 3.62 | 152 / 154 | Compared the printed 3 × 3 and 3 × 2 orders. Addition is undefined. |
+| 3.63 | 152 / 155 | Recomputed all nine entries of 2A + B. |
+| 3.64 | 152 / 155 | Recomputed all nine entries of 4A − 3B. The fractional and radical terms were kept exact. |
+| 3.65 | 153 / 156 | Solved the four corresponding-entry equations and checked both original sums. |
+| 3.66 | 154 / 157 | Recomputed both three-by-three results exactly. |
+| 3.67 | 156 / 159–160 | All six row-by-column products match, including the last column (3, 9). |
+| 3.68 | 157 / 160 | The two product matrices are different. Their top-left entries are 5 and 4. |
+| 3.69 | 157 / 160 | Direct multiplication in both orders gives 8I₂. |
+| 3.70 | 157–158 / 161 | Solved the two equations for x = 1, y = 2 and verified the original column result. |
+| 3.71 | 158 / 161 | Both groupings give the row matrix (9, −2). |
+| 3.72 | 158–159 / 162 | Both the grouped and expanded evaluations give rows (−7, 12) and (3, 4). |
+| 3.73 | 159 / 162 | Independent products yield (AB)ᵀ = BᵀAᵀ with rows (0, 5) and (9, −4). |

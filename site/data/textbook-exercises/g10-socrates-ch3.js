@@ -4787,4 +4787,379 @@
       }
     }
   });
+  Object.assign(window.TriggleG10SocratesChapter3, {
+"c10-3-example-3-19": {
+      understand: bilingual("All displayed variable exponents are even. The second expression is defined only when f, g and h are nonzero.", "கொடுக்கப்பட்ட மாறி அடுக்கெண்கள் அனைத்தும் இரட்டைப்படை. இரண்டாம் கோவை வரையறுக்கப்பட f, g, h பூச்சியமல்லாமல் இருக்க வேண்டும்."),
+      plan: bilingual("Take square roots of 256 and 144/81. Halve the exponents and use the absolute value of the resulting product or quotient.", "256, 144/81 ஆகியவற்றின் வர்க்கமூலங்களை எடுக்க. அடுக்கெண்களைப் பாதியாக்கி, கிடைத்த பெருக்கற்பலன் அல்லது ஈவின் தனிமதிப்பை எடுக்க."),
+      verify: bilingual("Squaring restores all numerator exponents from the two examples’ numerators and restores the denominator exponents in (ii). For instance, the factor h⁷ becomes h¹⁴ and (4/3)² = 144/81.", "வர்க்கப்படுத்தினால் இரு கோவைகளின் தொகுதி அடுக்குகளும் (ii) இன் பகுதி அடுக்குகளும் மீண்டும் கிடைக்கின்றன. எடுத்துக்காட்டாக h⁷ என்பது h¹⁴ ஆகிறது. (4/3)² = 144/81."),
+      working: {
+        0: {en: "Take the positive square root of the numerical coefficient (reducing fractions first if helpful), halve every even exponent, and wrap the algebraic part in absolute value bars.", ta: "எண் கெழுவின் மிகை வர்க்கமூலத்தைக் கண்டு, ஒவ்வொரு இரட்டை அடுக்கையும் பாதியாக்கி, இயற்கணிதப் பகுதியை மட்டு (|...|) குறியீட்டுக்குள் எழுதுக."},
+        3: {mathTa: display("\\sqrt{u^2}=|u|\\ge0", "முதன்மை வர்க்கமூலம் √(u²) = |u| ≥ 0. (ii) f, g, h பூச்சியமல்ல."), en: "Because the principal square root is always non-negative while variables like h^7 can be negative, writing absolute value bars |...| ensures the answer is always non-negative. In part (ii), each of f, g and h must be nonzero for the original quotient to be defined.", ta: "முதன்மை வர்க்கமூலம் எப்போதும் குறையற்றது; ஆனால் h^7 போன்ற உறுப்புகள் குறை மதிப்பு பெறக்கூடும் என்பதால் மட்டுக் குறியீடு |...| பயன்படுத்துவது அவசியம். (ii)-இல் மூலப் பின்னம் வரையறுக்கப்பட f, g, h ஆகிய ஒவ்வொன்றும் பூச்சியமற்றதாக இருக்க வேண்டும்."}
+      },
+      answerMath: {
+        en: display("\\begin{aligned}\\text{(i)}\\quad &16|(x-a)^4(x-b)^2|\\\\ &\\qquad{}\\cdot|(x-c)^8(x-d)^{10}|\\\\ \\text{(ii)}\\quad &\\dfrac43\\left|\\dfrac{a^4b^6c^8}{f^6g^2h^7}\\right|\\\\ &f\\ne0,\\quad g\\ne0,\\quad h\\ne0\\end{aligned}", "(i) 16|(x - a)^4 (x - b)^2 (x - c)^8 (x - d)^10|  (ii) (4/3)|(a^4 b^6 c^8)/(f^6 g^2 h^7)| Conditions: (ii) f ≠ 0, g ≠ 0 and h ≠ 0."),
+        ta: display("\\begin{aligned}\\text{(i)}\\quad &16|(x-a)^4(x-b)^2|\\\\ &\\qquad{}\\cdot|(x-c)^8(x-d)^{10}|\\\\ \\text{(ii)}\\quad &\\dfrac43\\left|\\dfrac{a^4b^6c^8}{f^6g^2h^7}\\right|\\\\ &f\\ne0,\\quad g\\ne0,\\quad h\\ne0\\end{aligned}", "(i) 16|(x − a)⁴(x − b)²(x − c)⁸(x − d)¹⁰|. (ii) (4/3)|(a⁴b⁶c⁸)/(f⁶g²h⁷)|. நிபந்தனை (ii) f, g, h பூச்சியமல்ல.")
+      },
+      stages: [
+        stage([0], 1, "Apply the principal square-root identity", "முதன்மை வர்க்கமூல முற்றொருமையைப் பயன்படுத்துக"),
+        stage([1], 1, "Reduce the polynomial powers", "பல்லுறுப்புக் கோவை அடுக்குகளைச் சுருக்குக"),
+        stage([2], 1, "Reduce the quotient powers", "ஈவின் அடுக்குகளைச் சுருக்குக"),
+        stage([3], 1, "Check the sign and domain", "குறியையும் வரையறைப் பகுதியையும் சரிபார்க்க")
+      ]
+    },
+    "c10-3-example-3-20": {
+      understand: bilingual("Part (i) has three square terms and three cross terms. Parts (ii) and (iii) are products of three quadratics whose linear factors can repeat.", "(i) இல் மூன்று வர்க்க உறுப்புகளும் மூன்று கலப்பு உறுப்புகளும் உள்ளன. (ii), (iii) மூன்று இரண்டாம் படிக் கோவைகளின் பெருக்கல்கள். அவற்றின் நேரியல் காரணிகள் மீண்டும் வரலாம்."),
+      plan: bilingual("Match 4x, −3y and 3 to the cross coefficients. Factor the three quadratics in each remaining part, group equal factors and apply √(u²) = |u|.", "4x, −3y, 3 ஆகியவற்றைக் கலப்பு உறுப்புகளின் கெழுக்களுடன் பொருத்துக. மற்ற உட்பிரிவுகளில் மூன்று கோவைகளையும் காரணிப்படுத்தி ஒரே காரணிகளைச் சேர்த்து √(u²) = |u| ஐப் பயன்படுத்துக."),
+      verify: bilingual("Squaring the first answer recovers cross coefficients −24, −18 and +24. In each product, every listed linear factor occurs twice. In (iii), the first factorization gives middle coefficient √3 + √10.", "முதல் விடையை வர்க்கப்படுத்தினால் கலப்புக் கெழுக்கள் −24, −18, +24 கிடைக்கின்றன. ஒவ்வொரு பெருக்கலிலும் காணப்பட்ட நேரியல் காரணிகள் இருமுறை வருகின்றன. (iii) இன் முதல் காரணிப்படுத்தல் நடுக் கெழு √3 + √10 ஐத் தருகிறது."),
+      working: {
+        0: {en: "Rewrite (i) using the three-term square identity (a + b + c)^2, and factor every quadratic factor in (ii) and (iii) into linear factors so identical factors pair up into perfect squares.", ta: "(i)-ஐ (a + b + c)^2 முற்றொருமை வடிவில் எழுதுக; (ii) மற்றும் (iii)-இல் உள்ள ஒவ்வொரு இருபடிக் கோவையையும் நேரிய காரணிகளாகப் பிரித்து இரட்டைக் காரணிகளாக்கி வர்க்கமூலம் காண்க."},
+        3: {math: display("\\begin{aligned}\\sqrt{15}x^2+(\\sqrt3+\\sqrt{10})x+\\sqrt2\\\\\\quad=(\\sqrt5x+1)(\\sqrt3x+\\sqrt2)\\\\\\sqrt5x^2+(2\\sqrt5+1)x+2\\\\\\quad=(\\sqrt5x+1)(x+2)\\\\\\sqrt3x^2+(\\sqrt2+2\\sqrt3)x+2\\sqrt2\\\\\\quad=(x+2)(\\sqrt3x+\\sqrt2)\\\\\\implies\\left|(\\sqrt5x+1)(\\sqrt3x+\\sqrt2)(x+2)\\right|\\end{aligned}", "The three factors are (√5 x + 1)(√3 x + √2), (√5 x + 1)(x + 2), and (x + 2)(√3 x + √2). Their combined principal root is |(√5 x + 1)(√3 x + √2)(x + 2)|."), mathTa: display("\\begin{aligned}\\sqrt{15}x^2+(\\sqrt3+\\sqrt{10})x+\\sqrt2\\\\\\quad=(\\sqrt5x+1)(\\sqrt3x+\\sqrt2)\\\\\\sqrt5x^2+(2\\sqrt5+1)x+2\\\\\\quad=(\\sqrt5x+1)(x+2)\\\\\\sqrt3x^2+(\\sqrt2+2\\sqrt3)x+2\\sqrt2\\\\\\quad=(x+2)(\\sqrt3x+\\sqrt2)\\\\\\implies\\left|(\\sqrt5x+1)(\\sqrt3x+\\sqrt2)(x+2)\\right|\\end{aligned}", "மூன்று காரணிப்படுத்தல்கள் (√5 x + 1)(√3 x + √2), (√5 x + 1)(x + 2), (x + 2)(√3 x + √2). அவற்றின் பெருக்கலின் முதன்மை வர்க்கமூலம் |(√5 x + 1)(√3 x + √2)(x + 2)|.")},
+        4: {en: "In part (i), compare the signs of the cross-term coefficients. Choosing 4x, −3y and 3 yields the three required terms for every x and y.", ta: "(i) இல் கலப்பு உறுப்புகளின் கெழுக்களின் குறிகளை ஒப்பிடுக. 4x, −3y, 3 ஐத் தேர்ந்தெடுத்தால் எந்த x, y மதிப்புக்கும் தேவைப்படும் மூன்று உறுப்புகளும் கிடைக்கின்றன.", math: display("\\begin{aligned}2(4x)(-3y)&=-24xy\\\\2(-3y)(3)&=-18y\\\\2(4x)(3)&=24x\\end{aligned}", "2(4x)(−3y) = −24xy. 2(−3y)(3) = −18y. 2(4x)(3) = 24x."), mathTa: display("\\begin{aligned}2(4x)(-3y)&=-24xy\\\\2(-3y)(3)&=-18y\\\\2(4x)(3)&=24x\\end{aligned}", "2(4x)(−3y) = −24xy. 2(−3y)(3) = −18y. 2(4x)(3) = 24x.")}
+      },
+      stages: [
+        stage([0], 1, "Identify the square identities", "வர்க்க முற்றொருமைகளைக் கண்டறிக"),
+        stage([1], 1, "Match the cross terms of the trinomial square", "மூவுறுப்பு வர்க்கத்தின் கலப்பு உறுப்புகளைப் பொருத்துக"),
+        stage([2], 1, "Pair the integer-coefficient factors", "முழு எண் கெழுக் காரணிகளைச் சோடியாக்குக"),
+        stage([3], 1, "Pair the factors with surds", "கரணி கொண்ட காரணிகளைச் சோடியாக்குக"),
+        stage([4], 1, "Check the cross coefficients", "கலப்பு உறுப்புகளின் கெழுக்களைச் சரிபார்க்க")
+      ]
+    },
+    "c10-3-example-3-21": {
+      understand: bilingual("The leading term 64x⁴ starts the polynomial square-root division with 8x². The quartic is already in descending order.", "முதல் உறுப்பு 64x⁴ என்பதால் வர்க்கமூல வகுத்தலில் 8x² உடன் தொடங்குக. நான்காம் படிக் கோவை ஏற்கெனவே இறங்கு வரிசையில் உள்ளது."),
+      plan: bilingual("After subtracting the first square, divide the leading remainder by 16x² to obtain the next term. Repeat with the augmented quotient and check that the last remainder is zero.", "முதல் வர்க்கத்தைக் கழித்தபின் மீதியின் முதல் உறுப்பை 16x² ஆல் வகுத்து அடுத்த உறுப்பைக் காண்க. மாற்றிய ஈவுடன் தொடர்க. கடைசி மீதி பூச்சியம் என்பதை உறுதிசெய்க."),
+      verify: bilingual("Squaring 8x² − x + 1 gives x² coefficient 1 + 16 = 17, x coefficient −2, and constant 1. The leading terms are 64x⁴ − 16x³.", "8x² − x + 1 ஐ வர்க்கப்படுத்தினால் x² கெழு 1 + 16 = 17, x கெழு −2, மாறிலி 1 கிடைக்கும். முதல் உறுப்புகள் 64x⁴ − 16x³."),
+      historicalMarks: 5,
+      working: {
+        0: {math: display("\\begin{aligned}P(x)&=64x^4-16x^3+17x^2-2x+1\\\\\\sqrt{64x^4}&=8x^2\\end{aligned}", "P(x) = 64x⁴ − 16x³ + 17x² − 2x + 1. √(64x⁴) = 8x²."), mathTa: display("\\begin{aligned}P(x)&=64x^4-16x^3+17x^2-2x+1\\\\\\sqrt{64x^4}&=8x^2\\end{aligned}", "P(x) = 64x⁴ − 16x³ + 17x² − 2x + 1. √(64x⁴) = 8x²."), en: "Verify the polynomial is in descending powers of x, then apply the long-division square-root algorithm term by term starting from sqrt(64x^4) = 8x^2.", ta: "கோவை x-இன் இறங்கு வரிசையில் உள்ளதை உறுதி செய்து, sqrt(64x^4) = 8x^2 என்பதிலிருந்து தொடங்கி வகுத்தல் முறையில் வர்க்கமூலம் காண்க."},
+        3: {en: "Every step of polynomial square-root division mirrors the identity (A + B)^2 = A^2 + (2A + B)B, which is why we double the current partial root A to form the trial divisor 2A.", ta: "வர்க்கமூல வகுத்தல் முறையின் ஒவ்வொரு படியும் (A + B)^2 = A^2 + (2A + B)B என்ற முற்றொருமையின் அடிப்படையில் செயல்படுவதால், தற்போதைய ஈவு A-ஐ இரட்டித்து 2A என வகுத்தியாக எடுக்கிறோம்."}
+      },
+      stages: [
+        stage([0], 1, "Start with the leading square", "முதல் வர்க்கத்திலிருந்து தொடங்குக"),
+        stage([1], 2, "Find the linear quotient term", "ஈவின் நேரியல் உறுப்பைக் காண்க"),
+        stage([2], 1, "Find the constant and finish the division", "மாறிலியைக் கண்டு வகுத்தலை முடிக்க"),
+        stage([3], 1, "Square the quotient to verify", "ஈவை வர்க்கப்படுத்திச் சரிபார்க்க")
+      ]
+    },
+    "c10-3-example-3-22": {
+      understand: bilingual("The known quartic, cubic and quadratic coefficients fix the three terms of the polynomial square root. The final remainder will contain the unknowns a and b.", "தெரிந்த நான்காம், மூன்றாம், இரண்டாம் படிக் கெழுக்கள் வர்க்கமூலத்தின் மூன்று உறுப்புகளைத் தீர்மானிக்கின்றன. இறுதி மீதியில் தெரியாத a, b இருக்கும்."),
+      plan: bilingual("Apply the division method starting with 3x². Compute the final remainder and set each of its coefficients equal to zero.", "3x² இலிருந்து வகுத்தல் முறையைத் தொடங்குக. இறுதி மீதியைக் கண்டு அதன் ஒவ்வொரு கெழுவையும் பூச்சியத்திற்குச் சமப்படுத்துக."),
+      verify: bilingual("The square of 3x² + 2x + 4 gives x² coefficient 4 + 24 = 28, x coefficient 16 and constant 16.", "3x² + 2x + 4 இன் வர்க்கத்தில் x² கெழு 4 + 24 = 28, x கெழு 16, மாறிலி 16."),
+      historicalMarks: 5,
+      working: {
+        0: {en: "Apply the polynomial square-root division method to 9x^4 + 12x^3 + 28x^2 + ax + b and equate the final remainder (a - 16)x + (b - 16) identically to zero.", ta: "9x^4 + 12x^3 + 28x^2 + ax + b-க்கு வகுத்தல் முறையில் வர்க்கமூலம் காணும் செயல்முறையைப் பயன்படுத்தி, இறுதி மீதி (a - 16)x + (b - 16)-ஐப் பூச்சியத்திற்குச் சமப்படுத்தி a, b மதிப்புகளைக் காண்க."},
+        1: {math: display("\\begin{aligned}\\dfrac{12x^3}{6x^2}&=2x\\\\(12x^3+28x^2)-2x(6x^2+2x)&=24x^2\\\\&\\implies24x^2+ax+b\\end{aligned}", "12x³/6x² = 2x. Subtract 2x(6x² + 2x) from 12x³ + 28x² to get 24x². Bring down ax + b."), mathTa: display("\\begin{aligned}\\dfrac{12x^3}{6x^2}&=2x\\\\(12x^3+28x^2)-2x(6x^2+2x)&=24x^2\\\\&\\implies24x^2+ax+b\\end{aligned}", "12x³/6x² = 2x. 12x³ + 28x² இலிருந்து 2x(6x² + 2x) ஐக் கழித்தால் 24x² கிடைக்கும். ax + b ஐ இறக்குக.")},
+        2: {math: display("\\begin{aligned}24x^2+ax+b-4(6x^2+4x+4)\\\\\\quad=(a-16)x+(b-16)\\\\a-16=0,\\quad b-16=0\\\\\\quad\\implies a=b=16\\end{aligned}", "24x² + ax + b − 4(6x² + 4x + 4) = (a − 16)x + (b − 16). Therefore a − 16 = 0 and b − 16 = 0, so a = b = 16."), mathTa: display("\\begin{aligned}24x^2+ax+b-4(6x^2+4x+4)\\\\\\quad=(a-16)x+(b-16)\\\\a-16=0,\\quad b-16=0\\\\\\quad\\implies a=b=16\\end{aligned}", "24x² + ax + b − 4(6x² + 4x + 4) = (a − 16)x + (b − 16). a − 16 = 0, b − 16 = 0 எனில் a = b = 16.")},
+        3: {en: "Because a and b sit on the lowest-degree terms (x and constant), keeping the polynomial in descending powers pushes both unknowns to the very last subtraction, making them trivial to read off.", ta: "a, b ஆகியவை குறைந்த அடுக்கு உறுப்புகளில் உள்ளதால் இறங்கு வரிசையில் வகுத்தால் அவை கடைசிப் படியில் மட்டுமே தோன்றி எளிதாகத் தீர்வு தரும்."}
+      },
+      stages: [
+        stage([0], 1, "Start with the leading square", "முதல் வர்க்கத்திலிருந்து தொடங்குக"),
+        stage([1], 1, "Find 2x and the next remainder", "2x மற்றும் அடுத்த மீதியைக் காண்க"),
+        stage([2], 2, "Set the last remainder to zero", "இறுதி மீதியைப் பூச்சியத்திற்குச் சமப்படுத்துக"),
+        stage([3], 1, "Expand to verify both values", "விரித்து இரு மதிப்புகளையும் சரிபார்க்க")
+      ]
+    },
+    "c10-3-example-3-23": {
+      understand: bilingual("A zero is a value making the expression x² + 8x + 12 equal to zero. Factor the polynomial to list all such values.", "x² + 8x + 12 ஐப் பூச்சியமாக்கும் மதிப்பே அதன் பூச்சியம். அம்மதிப்புகள் அனைத்தையும் காண கோவையைக் காரணிப்படுத்துக."),
+      plan: bilingual("Use the integers 2 and 6, whose sum is 8 and product is 12. Set each resulting linear factor equal to zero.", "கூடுதல் 8, பெருக்கற்பலன் 12 தரும் 2, 6 ஆகிய முழு எண்களைப் பயன்படுத்துக. கிடைக்கும் ஒவ்வொரு நேரியல் காரணியையும் பூச்சியத்திற்குச் சமப்படுத்துக."),
+      verify: bilingual("At −2 the original terms give 4 − 16 + 12 = 0. At −6 they give 36 − 48 + 12 = 0.", "−2 இல் அசல் உறுப்புகள் 4 − 16 + 12 = 0. −6 இல் 36 − 48 + 12 = 0."),
+      working: {
+        0: {en: "Factor x^2 + 8x + 12 by finding two integers whose product is 12 and sum is 8, then identify the values of x that make each factor zero.", ta: "பெருக்கற்பலன் 12-ம் கூடுதல் 8-ம் தரும் இரு எண்களைக் கொண்டு x^2 + 8x + 12-ஐக் காரணிப்படுத்தி, ஒவ்வொரு காரணியையும் பூச்சியமாக்கும் x மதிப்புகளைக் காண்க."},
+        2: {en: "A zero of a polynomial p(x) is an x-intercept of the graph y = p(x). Notice the sign flip: the factor (x + 2) gives the zero x = -2, and (x + 6) gives x = -6.", ta: "p(x) என்ற பல்லுறுப்புக்கோவையின் பூச்சியங்கள் y = p(x) வரைபடத்தின் x-வெட்டுத்துண்டுகள் ஆகும். (x + 2) காரணி x = -2 என்ற பூச்சியத்தையும், (x + 6) காரணி x = -6 என்ற பூச்சியத்தையும் தரும்."}
+      },
+      answerMath: {
+        en: display("-2,\\;-6", "−2 and −6"),
+        ta: display("-2,\\;-6", "−2 மற்றும் −6")
+      },
+      stages: [
+        stage([0], 1, "Factor the quadratic polynomial", "இரண்டாம் படிக் கோவையைக் காரணிப்படுத்துக"),
+        stage([1], 1, "Substitute both candidates", "இரு மதிப்புகளையும் பிரதியிடுக"),
+        stage([2], 1, "State the zeroes", "பூச்சியங்களை எழுதுக")
+      ]
+    },
+    "c10-3-example-3-24": {
+      understand: bilingual("Each ordered pair gives the root sum S and product P. Use the same monic equation form for all three parts.", "ஒவ்வொரு வரிசைச் சோடியும் மூலங்களின் கூடுதல் S, பெருக்கற்பலன் P ஆகியவற்றைத் தருகிறது. மூன்று உட்பிரிவுகளுக்கும் முதல் கெழு 1 கொண்ட ஒரே வடிவத்தைப் பயன்படுத்துக."),
+      plan: bilingual("Write x² − Sx + P = 0 and substitute each pair. Multiply the second equation by 2 and the third by 10 to obtain integer coefficients.", "x² − Sx + P = 0 என எழுதி ஒவ்வொரு சோடியையும் பிரதியிடுக. முழு எண் கெழுக்களைப் பெற இரண்டாம் சமன்பாட்டை 2 ஆலும் மூன்றாவதை 10 ஆலும் பெருக்குக."),
+      verify: bilingual("Reading back the coefficient ratios gives (9, 14), (−7/2, 5/2) and (−3/5, −1/2), exactly as supplied.", "கெழு விகிதங்களிலிருந்து (9, 14), (−7/2, 5/2), (−3/5, −1/2) ஆகிய கொடுக்கப்பட்ட சோடிகளே திரும்பக் கிடைக்கின்றன."),
+      working: {
+        0: {math: display("x^2-Sx+P=0", "x² − Sx + P = 0"), mathTa: display("x^2-Sx+P=0", "x² − Sx + P = 0"), en: "Substitute the given sum S and product P into the standard template x^2 - Sx + P = 0, then clear any denominators to write each equation with integer coefficients.", ta: "கொடுக்கப்பட்ட கூடுதல் S மற்றும் பெருக்கற்பலன் P ஆகியவற்றை x^2 - Sx + P = 0 என்ற வடிவில் பிரதியிட்டு, பின்னங்களை நீக்கி முழு எண் கெழுக்களில் எழுதுக."},
+        3: {en: "The coefficient of x is −S in the monic form. A negative root sum gives a positive linear coefficient.", ta: "முதல் கெழு 1 கொண்ட வடிவில் x இன் கெழு −S. மூலங்களின் கூடுதல் எதிர்மமாக இருந்தால் நேரியல் கெழு நேர்மம்.", math: display("S<0\\implies -S>0", "S < 0 implies −S > 0."), mathTa: display("S<0\\implies -S>0", "S < 0 எனில் −S > 0.")}
+      },
+      stages: [
+        stage([0], 1, "Write the sum-and-product form", "கூடுதல், பெருக்கற்பலன் வடிவத்தை எழுதுக"),
+        stage([1], 1, "Form the first two quadratics", "முதல் இரு இருபடிச் சமன்பாடுகளை அமைக்க"),
+        stage([2], 1, "Form the third quadratic", "மூன்றாம் இருபடிச் சமன்பாட்டை அமைக்க"),
+        stage([3], 1, "Verify the linear coefficient sign", "நேரியல் கெழுவின் குறியைச் சரிபார்க்க")
+      ]
+    },
+'c10-3-example-3-61': {
+      understand: bilingual(
+        "Why must the row labels and subject columns match in both examination matrices?",
+        "இரு தேர்வு அணிகளிலும் நிரைத் தலைப்புகளும் பாட நிரல்களும் ஏன் பொருந்த வேண்டும்?"
+      ),
+      plan: bilingual(
+        "Keep the three groups in row order and Tamil, English, Science and Mathematics in column order. Add entries for the same group and subject.",
+        "மூன்று குழுக்களை நிரைகளிலும், தமிழ், ஆங்கிலம், அறிவியல், கணிதம் ஆகியவற்றை அதே வரிசையில் நிரல்களிலும் அமைக்கவும். ஒரே குழுவுக்கும் பாடத்திற்கும் உரிய உறுப்புகளைக் கூட்டுக."
+      ),
+      verify: bilingual(
+        "The group totals in the result are 187, 290 and 403. Each equals the sum of the two exam row totals for that group.",
+        "விடையணியின் குழுக் கூடுதல்கள் 187, 290, 403. ஒவ்வொன்றும் அதே குழுவுக்குரிய இரு தேர்வு நிரைக் கூடுதல்களின் கூட்டுத்தொகை."
+      ),
+      stages: [
+        stage([0,1], 1, "Align the groups and subjects", "குழுக்களையும் பாடங்களையும் பொருத்துதல்"),
+        stage([2], 1, "Evaluate the combined marks", "இரு தேர்வுகளின் மொத்த மதிப்பெண்களைக் காணுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`\text{மொத்த மதிப்பெண்கள்}=A+B\quad\text{(இரண்டும் }3\times4\text{ வரிசை)}`, "மொத்த மதிப்பெண்கள் A + B. இரு அணிகளின் வரிசை 3 × 4.")}
+      }
+    },
+    'c10-3-example-3-62': {
+      understand: bilingual(
+        "Do the two matrices have the same number of columns as well as the same number of rows?",
+        "இரு அணிகளிலும் நிரைகளின் எண்ணிக்கையைப் போலவே நிரல்களின் எண்ணிக்கையும் சமமா?"
+      ),
+      plan: bilingual(
+        "Write each order as rows by columns. Determine whether every cell of A has a corresponding cell in B.",
+        "ஒவ்வொரு அணி வரிசையையும் நிரை எண்ணிக்கை × நிரல் எண்ணிக்கை என எழுதுக. A-இன் ஒவ்வொரு உறுப்புக்கும் B-இல் ஒத்த உறுப்பு உள்ளதா எனக் காண்க."
+      ),
+      verify: bilingual(
+        "A has an entry at position (1, 3), but B has only two columns. This missing correspondence prevents the sum.",
+        "A-இல் (1, 3) என்ற இடத்தில் ஓர் உறுப்பு உள்ளது. B-இல் இரு நிரல்கள் மட்டுமே உள்ளதால், அந்த இடத்துக்குரிய உறுப்பு கிடைக்கவில்லை. எனவே கூட்டலைச் செய்ய முடியாது."
+      ),
+      stages: [
+        stage([0], 1, "Read both matrix orders", "இரு அணிகளின் வரிசைகளைக் காணுதல்"),
+        stage([1], 1, "Check whether addition is defined", "கூட்டல் வரையறுக்கப்பட்டதா எனச் சோதித்தல்")
+      ],
+      working: {
+        1: {mathTa: display(String.raw`\underbrace{3\times3}_{A}\ne \underbrace{3\times2}_{B}\implies A+B\text{ வரையறுக்கப்படவில்லை}`, "A-இன் வரிசை 3 × 3, B-இன் வரிசை 3 × 2. எனவே A + B வரையறுக்கப்படவில்லை.")}
+      },
+      answerMath: {
+        en: display(String.raw`A+B\text{ is undefined}\quad(3\times3\ne3\times2)`, "A + B is undefined. The matrix orders are 3 × 3 and 3 × 2."),
+        ta: display(String.raw`A+B\text{ வரையறுக்கப்படவில்லை}\quad(3\times3\ne3\times2)`, "A + B வரையறுக்கப்படவில்லை. அணி வரிசைகள் 3 × 3, 3 × 2.")
+      }
+    },
+    'c10-3-example-3-63': {
+      understand: bilingual(
+        "Which matrix is multiplied by 2 before the addition?",
+        "கூட்டுவதற்கு முன் எந்த அணியை 2-ஆல் பெருக்க வேண்டும்?"
+      ),
+      plan: bilingual(
+        "Double each entry in A. Then add B one cell at a time, keeping all entries in their original positions.",
+        "A-இன் ஒவ்வோர் உறுப்பையும் இரட்டிக்கவும். பிறகு ஒவ்வொரு இடத்திற்கும் உரிய B உறுப்பைக் கூட்டி, விடையை அதே இடத்தில் எழுதுக."
+      ),
+      verify: bilingual(
+        "The third result row is 2(−4, 3, −1) + (7, 5, 0) = (−1, 11, −2), which checks both negative entries and the effect of the zero.",
+        "விடையின் மூன்றாவது நிரை 2(−4, 3, −1) + (7, 5, 0) = (−1, 11, −2). இது குறை உறுப்புகள் இரண்டையும் பூச்சியத்தின் விளைவையும் சரிபார்க்கிறது."
+      ),
+      stages: [
+        stage([0], 1, "Double the entries of A", "A-இன் உறுப்புகளை இரட்டித்தல்"),
+        stage([1,2], 1, "Add matching entries from B", "B-இன் ஒத்த உறுப்புகளைக் கூட்டுதல்")
+      ]
+    },
+    'c10-3-example-3-64': {
+      understand: bilingual(
+        "What happens when the factor −3 multiplies negative entries of B?",
+        "−3 என்ற காரணி B-இன் குறை உறுப்புகளைப் பெருக்கும்போது என்ன ஆகும்?"
+      ),
+      plan: bilingual(
+        "Form 4A and −3B separately, then add each pair of corresponding entries. Keep the fractions and square root in exact form.",
+        "4A, −3B ஆகியவற்றைத் தனித்தனியே அமைத்து, ஒவ்வோர் ஒத்த உறுப்புச் சோடியையும் கூட்டுக. பின்னங்களையும் வர்க்கமூலத்தையும் துல்லிய வடிவிலேயே வைத்திருக்கவும்."
+      ),
+      verify: bilingual(
+        "The second row checks the fractions and radical directly: 4(1/2) − 3(1/4) = 5/4, 4(3/4) − 3(7/2) = −15/2, and 4√2 − 3(3) = 4√2 − 9.",
+        "இரண்டாம் நிரையை நேரடியாகச் சரிபார்க்க, 4(1/2) − 3(1/4) = 5/4, 4(3/4) − 3(7/2) = −15/2, 4√2 − 3(3) = 4√2 − 9."
+      ),
+      stages: [
+        stage([0,1], 1, "Scale the two matrices", "இரு அணிகளையும் திசையிலிகளால் பெருக்குதல்"),
+        stage([2], 1, "Combine corresponding entries", "ஒத்த உறுப்புகளை இணைத்தல்")
+      ]
+    },
+    'c10-3-example-3-65': {
+      understand: bilingual(
+        "In which position does c appear, and which other variable must be known to determine it?",
+        "c எந்த இடத்தில் உள்ளது? அதைக் காண வேறு எந்த மாறியின் மதிப்பு தேவை?"
+      ),
+      plan: bilingual(
+        "Add the matrices on each side first. Compare matching entries for d, a and b, then use the remaining equation to find c.",
+        "முதலில் ஒவ்வொரு பக்கத்திலுள்ள அணிகளையும் கூட்டுக. ஒத்த உறுப்புகளை ஒப்பிட்டு d, a, b மதிப்புகளைக் கண்டு, கடைசிச் சமன்பாட்டிலிருந்து c-ஐக் காண்க."
+      ),
+      verify: bilingual(
+        "Substituting all four values in each original side gives the same matrix with rows (2, 15) and (−13/2, 3).",
+        "நான்கு மதிப்புகளையும் அசல் சமன்பாட்டின் இருபுறமும் பிரதியிட, (2, 15), (−13/2, 3) என்ற நிரைகளைக் கொண்ட ஒரே அணி கிடைக்கிறது."
+      ),
+      stages: [
+        stage([0,1], 1, "Combine both sides and solve three entries", "இருபுறத்தையும் கூட்டி மூன்று உறுப்புச் சமன்பாடுகளைத் தீர்த்தல்"),
+        stage([2], 1, "Use the final entry to find c", "கடைசி உறுப்பைக் கொண்டு c-ஐக் காணுதல்")
+      ]
+    },
+    'c10-3-example-3-66': {
+      understand: bilingual(
+        "Which scalars belong to the matrices in each part, and what common factor simplifies part (ii)?",
+        "ஒவ்வொரு பகுதியிலும் எந்தத் திசையிலிகள் எந்த அணிகளுக்கு உரியவை? (ii)-ஐச் சுருக்க எந்தப் பொதுக்காரணியை எடுக்கலாம்?"
+      ),
+      plan: bilingual(
+        "In (i) scale and combine the three matrices. In (ii) compute A − 3B before halving each entry.",
+        "(i)-இல் மூன்று அணிகளையும் உரிய திசையிலிகளால் பெருக்கி இணைக்கவும். (ii)-இல் முதலில் A − 3B-ஐக் கண்டு, பிறகு ஒவ்வோர் உறுப்பையும் பாதியாக்கவும்."
+      ),
+      verify: bilingual(
+        "At position (2, 3), part (i) gives 3(0) + 2(−3) − 2 = −8. Part (ii) at the same position gives [0 − 3(−3)]/2 = 9/2.",
+        "(2, 3) என்ற இடத்தில் (i) தருவது 3(0) + 2(−3) − 2 = −8. அதே இடத்தில் (ii) தருவது [0 − 3(−3)]/2 = 9/2."
+      ),
+      stages: [
+        stage([0,1], 1, "Compute the first linear combination", "முதல் நேரியல் சேர்க்கையைக் கணக்கிடுதல்"),
+        stage([2], 1, "Factor out one half and compute the second", "பாதியைப் பொதுக்காரணியாக எடுத்து இரண்டாவதைக் கணக்கிடுதல்")
+      ]
+    },
+    'c10-3-example-3-67': {
+      understand: bilingual(
+        "Which dimensions must match to form AB, and which dimensions determine its order?",
+        "AB-ஐப் பெற எந்த அணி அளவுகள் பொருந்த வேண்டும்? பெருக்கல் அணியின் வரிசையை எந்த அளவுகள் நிர்ணயிக்கின்றன?"
+      ),
+      plan: bilingual(
+        "Match the three columns of A with the three rows of B. For each of the six output cells, take the dot product of the corresponding row of A and column of B.",
+        "A-இன் மூன்று நிரல்களையும் B-இன் மூன்று நிரைகளையும் பொருத்துக. விடையணியின் ஆறு உறுப்புகளுக்கும் A-இன் உரிய நிரையையும் B-இன் உரிய நிரலையும் பெருக்கிக் கூட்டுக."
+      ),
+      verify: bilingual(
+        "The third column of B consists of ones, so the third column of AB must contain the row sums of A, namely 3 and 9.",
+        "B-இன் மூன்றாம் நிரலின் உறுப்புகள் அனைத்தும் 1. எனவே AB-இன் மூன்றாம் நிரலில் A-இன் நிரைக் கூடுதல்கள் 3, 9 அமைய வேண்டும்."
+      ),
+      stages: [
+        stage([0], 1, "Determine the order of the product", "பெருக்கல் அணியின் வரிசையைக் காணுதல்"),
+        stage([1,2], 1, "Calculate the six dot products", "ஆறு நிரை–நிரல் பெருக்கல்களைக் கணக்கிடுதல்")
+      ]
+    },
+    'c10-3-example-3-68': {
+      understand: bilingual(
+        "What changes in each dot product when the factor order changes from AB to BA?",
+        "AB-லிருந்து BA என அணிகளின் வரிசையை மாற்றும்போது ஒவ்வொரு நிரை–நிரல் பெருக்கலிலும் எது மாறுகிறது?"
+      ),
+      plan: bilingual(
+        "Compute AB and BA separately. Compare corresponding entries to decide whether the matrices are equal.",
+        "AB, BA ஆகியவற்றைத் தனித்தனியே கணக்கிடுக. அணிகள் சமமா எனத் தீர்மானிக்க ஒத்த உறுப்புகளை ஒப்பிடுக."
+      ),
+      verify: bilingual(
+        "For position (1, 1), AB uses (2, 1) with (2, 1), giving 5. BA uses (2, 0) with (2, 1), giving 4. One differing entry settles the comparison.",
+        "(1, 1) என்ற இடத்தில் AB என்பது (2, 1), (2, 1) ஆகியவற்றைப் பெருக்கி 5 தருகிறது. BA என்பது (2, 0), (2, 1) ஆகியவற்றைப் பெருக்கி 4 தருகிறது. வேறுபட்ட ஓர் உறுப்பே அணிகள் சமமில்லை எனத் தீர்மானிக்கப் போதுமானது."
+      ),
+      stages: [
+        stage([0], 1, "Compute AB", "AB-ஐக் கணக்கிடுதல்"),
+        stage([1,2], 1, "Compute BA and compare", "BA-ஐக் கணக்கிட்டு ஒப்பிடுதல்")
+      ],
+      historicalMarks: 2
+    },
+    'c10-3-example-3-69': {
+      understand: bilingual(
+        "Which radical products become rational, and which opposite terms cancel in the off-diagonal entries?",
+        "எந்த வர்க்கமூலப் பெருக்கல்கள் விகிதமுறு எண்ணாகின்றன? மூலைவிட்டத்திற்கு வெளியே எந்த எதிர் உறுப்புகள் நீங்குகின்றன?"
+      ),
+      plan: bilingual(
+        "Multiply in both orders. Use (√2)² = 2 for the diagonal entries and simplify the signed terms in the other entries.",
+        "இரு வரிசைகளிலும் பெருக்குக. மூலைவிட்ட உறுப்புகளுக்கு (√2)² = 2-ஐப் பயன்படுத்தி, மற்ற உறுப்புகளில் குறியுள்ள கோவைகளைச் சுருக்குக."
+      ),
+      verify: bilingual(
+        "Write A = 2I + N and B = 2I − N, where N consists of the off-diagonal entries of A. Since N² = −4I, both products equal 4I − N² = 8I.",
+        "A = 2I + N, B = 2I − N என எழுதுக. இங்கு A-இன் மூலைவிட்டத்துக்கு வெளியிலுள்ள உறுப்புகள் N-இல் உள்ளன. N² = −4I என்பதால் இரு பெருக்கல்களும் 4I − N² = 8I."
+      ),
+      stages: [
+        stage([0], 1, "Compute AB using exact radicals", "துல்லிய வர்க்கமூலங்களைக் கொண்டு AB-ஐக் கணக்கிடுதல்"),
+        stage([1,2], 1, "Compute BA and compare", "BA-ஐக் கணக்கிட்டு ஒப்பிடுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`\begin{aligned}AB&=\begin{pmatrix}2&-2\sqrt2\\\sqrt2&2\end{pmatrix}\begin{pmatrix}2&2\sqrt2\\-\sqrt2&2\end{pmatrix}\\&=\begin{pmatrix}4+4&4\sqrt2-4\sqrt2\\2\sqrt2-2\sqrt2&4+4\end{pmatrix}=\begin{pmatrix}8&0\\0&8\end{pmatrix}\end{aligned}`, "AB-இல் மூலைவிட்ட உறுப்புகள் 8, மற்றவை 0.")},
+        1: {mathTa: display(String.raw`\begin{aligned}BA&=\begin{pmatrix}2&2\sqrt2\\-\sqrt2&2\end{pmatrix}\begin{pmatrix}2&-2\sqrt2\\\sqrt2&2\end{pmatrix}\\&=\begin{pmatrix}4+4&-4\sqrt2+4\sqrt2\\-2\sqrt2+2\sqrt2&4+4\end{pmatrix}=\begin{pmatrix}8&0\\0&8\end{pmatrix}\end{aligned}`, "BA-இல் மூலைவிட்ட உறுப்புகள் 8, மற்றவை 0.")}
+      },
+      answerMath: {
+        en: display(String.raw`AB=BA=\begin{pmatrix}8&0\\0&8\end{pmatrix}`, "The products AB and BA are equal to 8I₂."),
+        ta: display(String.raw`AB=BA=\begin{pmatrix}8&0\\0&8\end{pmatrix}`, "AB, BA ஆகிய பெருக்கல்கள் இரண்டும் 8I₂-க்குச் சமம்.")
+      }
+    },
+    'c10-3-example-3-70': {
+      understand: bilingual(
+        "What scalar equation comes from each row of the matrix product?",
+        "அணிப் பெருக்கலின் ஒவ்வொரு நிரையிலிருந்தும் எந்தச் சமன்பாடு கிடைக்கிறது?"
+      ),
+      plan: bilingual(
+        "Multiply the coefficient rows by the unknown column. Equate each result to the corresponding constant and eliminate one variable.",
+        "கெழு அணியின் ஒவ்வொரு நிரையையும் தெரியாத எண்களின் நிரலுடன் பெருக்குக. ஒவ்வொரு விடையையும் அதற்குரிய மாறிலிக்குச் சமப்படுத்தி ஒரு மாறியை நீக்குக."
+      ),
+      verify: bilingual(
+        "Adding the equations gives x + y = 3 and subtracting the second from the first gives x − y = −1. Solving this pair yields x = 1 and y = 2.",
+        "சமன்பாடுகளைக் கூட்ட x + y = 3. முதலிலிருந்து இரண்டாவதைக் கழிக்க x − y = −1. இவ்விரண்டையும் தீர்த்தால் x = 1, y = 2."
+      ),
+      stages: [
+        stage([0], 1, "Translate the product into two equations", "பெருக்கலை இரு சமன்பாடுகளாக மாற்றுதல்"),
+        stage([1,2], 1, "Eliminate and substitute", "நீக்கல் மற்றும் பிரதியிடலைப் பயன்படுத்துதல்")
+      ],
+      working: {
+        2: {mathTa: display(String.raw`\begin{aligned}2x+2&=4\implies x=1\\1+2(2)&=5\end{aligned}`, "2x + 2 = 4 என்பதால் x = 1. இரண்டாம் சமன்பாட்டில் 1 + 2(2) = 5.")}
+      }
+    },
+    'c10-3-example-3-71': {
+      understand: bilingual(
+        "Which factor pair is multiplied first in each expression, and what is the order of the final matrix?",
+        "ஒவ்வொரு கோவையிலும் எந்த அணி சோடி முதலில் பெருக்கப்படுகிறது? இறுதி அணியின் வரிசை என்ன?"
+      ),
+      plan: bilingual(
+        "Find AB and then multiply by C. Separately find BC and multiply A by that result. Keep the order A, B, C in both calculations.",
+        "AB-ஐக் கண்டு C-ஆல் பெருக்குக. தனியே BC-ஐக் கண்டு, A-ஐ அந்த அணியால் பெருக்குக. இரு கணக்குகளிலும் A, B, C என்ற வரிசையைப் பேணுக."
+      ),
+      verify: bilingual(
+        "The vector AB is (1, 4). Multiplying by the columns of C gives 1 + 8 = 9 and 2 − 4 = −2, matching the second grouping.",
+        "AB என்பது (1, 4) என்ற நிரை அணி. C-இன் நிரல்களுடன் பெருக்க 1 + 8 = 9, 2 − 4 = −2 கிடைக்கின்றன. இவை இரண்டாவது தொகுப்புடனும் பொருந்துகின்றன."
+      ),
+      stages: [
+        stage([0,1], 1, "Calculate (AB)C", "(AB)C-ஐக் கணக்கிடுதல்"),
+        stage([2], 1, "Calculate A(BC) and compare", "A(BC)-ஐக் கணக்கிட்டு ஒப்பிடுதல்")
+      ],
+      working: {
+        1: {mathTa: display(String.raw`(AB)C=\begin{pmatrix}1&4\end{pmatrix}\begin{pmatrix}1&2\\2&-1\end{pmatrix}=\begin{pmatrix}9&-2\end{pmatrix}`, "இடப்பக்கம் (AB)C = (9, −2).")},
+        2: {mathTa: display(String.raw`\begin{aligned}BC&=\begin{pmatrix}1&-1\\2&1\\1&3\end{pmatrix}\begin{pmatrix}1&2\\2&-1\end{pmatrix}=\begin{pmatrix}-1&3\\4&3\\7&-1\end{pmatrix}\\A(BC)&=\begin{pmatrix}1&-1&2\end{pmatrix}\begin{pmatrix}-1&3\\4&3\\7&-1\end{pmatrix}\\&=\begin{pmatrix}-1-4+14&3-3-2\end{pmatrix}=\begin{pmatrix}9&-2\end{pmatrix}\end{aligned}`, "முதலில் BC-ஐக் கண்டு, A உடன் பெருக்க வலப்பக்கம் A(BC) = (9, −2).")}
+      }
+    },
+    'c10-3-example-3-72': {
+      understand: bilingual(
+        "Where does A appear in each product after distributing over B + C?",
+        "B + C மீது பங்கீடு செய்தபின் ஒவ்வொரு பெருக்கலிலும் A எங்கு அமைகிறது?"
+      ),
+      plan: bilingual(
+        "On the left, add B and C before multiplying by A from the left. On the right, compute AB and AC individually, then add.",
+        "இடப்புறத்தில் B, C ஆகியவற்றைக் கூட்டி, அதன் இடப்புறத்திலிருந்து A-ஆல் பெருக்குக. வலப்புறத்தில் AB, AC ஆகியவற்றைத் தனித்தனியே கணக்கிட்டுக் கூட்டுக."
+      ),
+      verify: bilingual(
+        "In the lower-left cell, A(B + C) gives (−1)(−6) + 3(−1) = 3. Adding the same cell from the two products gives −13 + 16 = 3.",
+        "கீழ் இடப்புற உறுப்பிற்கு A(B + C) தருவது (−1)(−6) + 3(−1) = 3. இரு பெருக்கல் அணிகளின் அதே உறுப்புகளைக் கூட்ட −13 + 16 = 3."
+      ),
+      stages: [
+        stage([0], 1, "Compute the left-hand side", "இடப்பக்கத்தைக் கணக்கிடுதல்"),
+        stage([1,2], 1, "Compute and compare the right-hand side", "வலப்பக்கத்தைக் கணக்கிட்டு ஒப்பிடுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`\begin{aligned}B+C&=\begin{pmatrix}1&2\\-4&2\end{pmatrix}+\begin{pmatrix}-7&6\\3&2\end{pmatrix}=\begin{pmatrix}-6&8\\-1&4\end{pmatrix}\\A(B+C)&=\begin{pmatrix}1&1\\-1&3\end{pmatrix}\begin{pmatrix}-6&8\\-1&4\end{pmatrix}=\begin{pmatrix}-7&12\\3&4\end{pmatrix}\end{aligned}`, "இடப்பக்கம் A(B + C) = ((−7, 12), (3, 4)).")},
+        2: {mathTa: display(String.raw`AB+AC=\begin{pmatrix}-3&4\\-13&4\end{pmatrix}+\begin{pmatrix}-4&8\\16&0\end{pmatrix}=\begin{pmatrix}-7&12\\3&4\end{pmatrix}`, "வலப்பக்கம் AB + AC = ((−7, 12), (3, 4)).")}
+      }
+    },
+    'c10-3-example-3-73': {
+      understand: bilingual(
+        "How do the row and column roles swap when the product AB is transposed?",
+        "AB பெருக்கல் அணியை நிரைநிரல் மாற்றும்போது நிரை, நிரல்களின் பங்குகள் எவ்வாறு மாறுகின்றன?"
+      ),
+      plan: bilingual(
+        "Compute AB and transpose it. Separately transpose both factors and multiply Bᵀ on the left by Aᵀ on the right. Compare the resulting 2 × 2 matrices.",
+        "AB-ஐக் கணக்கிட்டு நிரைநிரல் மாற்றுக. தனியே இரு அணிகளையும் நிரைநிரல் மாற்றி, Bᵀ-ஐ இடப்புறத்திலும் Aᵀ-ஐ வலப்புறத்திலும் வைத்துப் பெருக்குக. கிடைக்கும் 2 × 2 அணிகளை ஒப்பிடுக."
+      ),
+      verify: bilingual(
+        "The (1, 2) entry of (AB)ᵀ is the (2, 1) entry of AB, calculated as 2(2) + (−1)(−1) + 1(0) = 5. The first row of Bᵀ paired with the second column of Aᵀ gives the same sum.",
+        "(AB)ᵀ-இன் (1, 2) உறுப்பு AB-இன் (2, 1) உறுப்பு. அதன் மதிப்பு 2(2) + (−1)(−1) + 1(0) = 5. Bᵀ-இன் முதல் நிரையையும் Aᵀ-இன் இரண்டாவது நிரலையும் பொருத்தினாலும் அதே கூடுதல் கிடைக்கும்."
+      ),
+      stages: [
+        stage([0], 2, "Multiply AB and transpose the result", "AB-ஐப் பெருக்கி விடையணியை நிரைநிரல் மாற்றுதல்"),
+        stage([1], 1, "Form Bᵀ and Aᵀ", "Bᵀ, Aᵀ அணிகளை அமைத்தல்"),
+        stage([2], 2, "Multiply in reversed factor order and compare", "அணிகளின் வரிசையை மாற்றிப் பெருக்கி ஒப்பிடுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`\begin{aligned}AB&=\begin{pmatrix}1&2&1\\2&-1&1\end{pmatrix}\begin{pmatrix}2&-1\\-1&4\\0&2\end{pmatrix}=\begin{pmatrix}0&9\\5&-4\end{pmatrix}\\(AB)^T&=\begin{pmatrix}0&5\\9&-4\end{pmatrix}\end{aligned}`, "AB = ((0, 9), (5, −4)). எனவே (AB)ᵀ = ((0, 5), (9, −4)).")},
+        2: {mathTa: display(String.raw`B^TA^T=\begin{pmatrix}2&-1&0\\-1&4&2\end{pmatrix}\begin{pmatrix}1&2\\2&-1\\1&1\end{pmatrix}=\begin{pmatrix}0&5\\9&-4\end{pmatrix}`, "BᵀAᵀ = ((0, 5), (9, −4)), இது (AB)ᵀ-உடன் சமம்.")}
+      },
+      historicalMarks: 5
+    }
+  });
 })();
