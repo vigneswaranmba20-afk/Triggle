@@ -685,7 +685,7 @@
         }
       },
       "textbookPrompt": {
-        "en": "In a residential area with 600 families 3/5 owned scooter, 1/3 owned car, 1/4 owned bicycle, 120 families owned scooter and car, 86 owned car and bicycle while 90 families owned scooter and bicycle. If 2/15 of families owned all the three types of vehicles, then find (i) the number of families owned atleast two types of vehicle. (ii) the number of families owned no vehicle.",
+        "en": "In a residential area with 600 families 3/5 owned scooter, 1/3 owned car, 1/4 owned bicycle, 120 families owned scooter and car, 86 owned car and bicylce while 90 families owned scooter and bicylce. If 2/15 of families owned all the three types of vehicles, then find (i) the number of families owned atleast two types of vehicle. (ii) the number of families owned no vehicle.",
         "ta": "600 குடும்பங்கள் உள்ள ஒரு குடியிருப்பில் 3/5 பங்கு துள்ளுந்து (scooter), 1/3 பங்கு மகிழுந்து (car), 1/4 பங்கு மிதிவண்டி (bicycle) வைத்துள்ளனர். 120 குடும்பங்கள் துள்ளுந்து மற்றும் மகிழுந்தும், 86 குடும்பங்கள் மகிழுந்து மற்றும் மிதிவண்டியும், 90 குடும்பங்கள் துள்ளுந்து மற்றும் மிதிவண்டியும் 2/15 பங்கு குடும்பங்கள் மூன்று வகை வாகனங்களையும் வைத்திருக்கிறார்கள் எனில், (i) குறைந்தது இரண்டு வகை வாகனங்களை வைத்திருக்கும் குடும்பங்களின் எண்ணிக்கை, (ii) எந்த ஒரு வாகனமும் வைத்திருக்காத குடும்பங்களின் எண்ணிக்கை ஆகியவற்றைக் காண்க."
       }
     },
