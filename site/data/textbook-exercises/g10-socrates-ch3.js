@@ -897,4 +897,130 @@
       ]
     }
   };
+  Object.assign(window.TriggleG10SocratesChapter3, {
+  'c10-3-ex3-20-q1': {
+    understand: { en: "A solution is a point common to all three planes. Pairwise intersections may exist without a point common to all three.", ta: "மூன்று தளங்களுக்கும் பொதுவான புள்ளியே தீர்வு. இரண்டிரண்டாக வெட்டினாலும் மூன்றுக்கும் பொதுப்புள்ளி இல்லாமல் இருக்கலாம்." },
+    plan: { en: "Interpret inconsistent as an empty common intersection and match it to the corresponding choice.", ta: "முரண்பட்டது என்பது பொதுவெட்டு வெற்றுக்கணம் எனப் பொருள்படும். அந்த விளக்கத்திற்குரிய தேர்வைக் காண்க." },
+    verify: { en: "For instance x = 0, y = 0 and x + y = 1 meet in pairs but cannot all hold. The three planes have no common point.", ta: "எடுத்துக்காட்டாக x = 0, y = 0, x + y = 1 ஆகியவை இரண்டிரண்டாக வெட்டினாலும் மூன்றும் ஒரே நேரத்தில் நிறைவேறாது. பொதுப்புள்ளி இல்லை." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Connect solvability to the intersection of all three planes.", "ta": "தீர்வு இருப்பதை மூன்று தளங்களின் பொதுவெட்டுடன் தொடர்புபடுத்துக."}}]
+  },
+  'c10-3-ex3-20-q2': {
+    understand: { en: "The last equation contains only z, and the middle equation then gives y. The first one fixes x.", ta: "கடைசிச் சமன்பாட்டில் z மட்டும் உள்ளது. பின் நடுச் சமன்பாடு y-ஐத் தருகிறது. முதல் சமன்பாடு x-ஐ நிர்ணயிக்கிறது." },
+    plan: { en: "Use back-substitution from the last equation upward.", ta: "கடைசிச் சமன்பாட்டிலிருந்து மேல்நோக்கிப் பின்னோக்குப் பிரதியிடலைப் பயன்படுத்துக." },
+    verify: { en: "The triple (1, 2, 3) gives 1 + 2 − 9 = −6, −14 + 21 = 7 and 3 × 3 = 9.", ta: "(1, 2, 3) என்ற மும்மை 1 + 2 − 9 = −6, −14 + 21 = 7, 3 × 3 = 9 ஆகியவற்றைத் தருகிறது." },
+    historicalMarks: 1,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Find z, then y, then x.", "ta": "z, y, x ஆகியவற்றை வரிசையாகக் காண்க."}}]
+  },
+  'c10-3-ex3-20-q3': {
+    understand: { en: "If x − 6 is a common factor, x = 6 must be a root of both polynomials.", ta: "x − 6 பொதுக்காரணி எனில் x = 6 இரு பல்லுறுப்புக்கோவைகளுக்கும் மூலமாகும்." },
+    plan: { en: "Use the factor theorem with the polynomial that contains k, then check the common factor after finding k.", ta: "k உள்ள பல்லுறுப்புக்கோவையில் காரணித் தேற்றத்தைப் பயன்படுத்துக. k-ஐக் கண்டபின் பொதுக்காரணியைச் சரிபார்க்கவும்." },
+    verify: { en: "At k = 5 both polynomials factor with x − 6. Their remaining linear factors are distinct, so the common factor cannot be larger.", ta: "k = 5 எனில் இரு கோவைகளுக்கும் x − 6 காரணி. மீதமுள்ள நேரியல் காரணிகள் வேறு என்பதால் பொதுக்காரணி இதைவிடப் பெரியதாகாது." },
+    historicalMarks: 1,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Substitute the root implied by the common factor.", "ta": "பொதுக்காரணி தரும் மூலத்தைப் பிரதியிடுக."}}]
+  },
+  'c10-3-ex3-20-q4': {
+    understand: { en: "The original division needs y nonzero and the second fraction nonzero. Thus y also differs from one.", ta: "தொடக்க வகுத்தலில் y பூச்சியமல்ல. இரண்டாம் பின்னமும் பூச்சியமல்ல. எனவே y ஒன்றுக்கும் சமமல்ல." },
+    plan: { en: "Factor both numerators, invert the divisor and cancel common factors on the allowed domain.", ta: "இரு தொகுதிகளையும் காரணிப்படுத்தி வகுக்கும் பின்னத்தைத் தலைகீழாக்குக. அனுமதிக்கப்பட்ட பகுதியில் பொதுக்காரணிகளை நீக்குக." },
+    verify: { en: "At y = 2 the original division gives (3/2) ÷ (7/12) = 18/7, and 9y/7 gives the same number.", ta: "y = 2 எனில் தொடக்க வகுத்தல் (3/2) ÷ (7/12) = 18/7. 9y/7-ம் அதே எண்ணைத் தருகிறது." },
+    historicalMarks: 1,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Restrict the domain and simplify the quotient.", "ta": "வரையறைப் பகுதியைக் குறிப்பிட்டுப் பின்னத்தைச் சுருக்குக."}}]
+  },
+  'c10-3-ex3-20-q5': {
+    understand: { en: "The question asks for the expression that fails to equal the target. The original expression requires y nonzero.", ta: "கொடுக்கப்பட்ட கோவைக்குச் சமமில்லாத தேர்வு கேட்கப்படுகிறது. தொடக்கக் கோவைக்கு y பூச்சியமல்ல." },
+    plan: { en: "Expand the squares and track the middle constant term, then identify the expression lacking its correction.", ta: "வர்க்கங்களை விரித்து நடு மாறிலி உறுப்பைக் கவனிக்கவும். அதன் திருத்தம் விடுபட்ட கோவையை அடையாளம் காண்க." },
+    verify: { en: "At y = 1 the target and choices A, C, D all give 2. Choice B gives 4, so it fails.", ta: "y = 1 எனில் தொடக்கக் கோவையும் A, C, D தேர்வுகளும் 2 தருகின்றன. B தேர்வு 4 தருகிறது. அது பொருந்தாது." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Expand both binomial squares and compare.", "ta": "இரு ஈருறுப்புக் கோவைகளின் வர்க்கங்களையும் விரித்து ஒப்பிடுக."}}]
+  },
+  'c10-3-ex3-20-q6': {
+    understand: { en: "The denominators have a shared factor x + 5. Their excluded values remain excluded after combining the fractions.", ta: "இரு பகுதிகளுக்கும் x + 5 பொதுக்காரணி. பின்னங்களை இணைத்த பின்னும் தொடக்கத்தில் விலக்கிய மதிப்புகள் விலக்கப்பட்டவையே." },
+    plan: { en: "Factor both denominators and use their least common multiple. Expand the new numerator with the subtraction sign distributed.", ta: "இரு பகுதிகளையும் காரணிப்படுத்தி அவற்றின் மீச்சிறு பொது மடங்கைப் பயன்படுத்துக. கழித்தல் குறியைப் பரப்பிப் புதிய தொகுதியை விரிக்கவும்." },
+    verify: { en: "At x = 0, the original expression gives −8/5. The selected option gives 40/(−25) = −8/5.", ta: "x = 0 எனில் தொடக்கக் கோவை −8/5. தேர்ந்தெடுத்த கோவை 40/(−25) = −8/5 தருகிறது." },
+    historicalMarks: 1,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Factor the denominators and form the common denominator.", "ta": "பகுதிகளைக் காரணிப்படுத்திப் பொதுப் பகுதியை அமைக்கவும்."}}]
+  },
+  'c10-3-ex3-20-q7': {
+    understand: { en: "For nonzero x, y and z, the fraction simplifies to a perfect square. The principal square root is nonnegative regardless of signs.", ta: "x, y, z பூச்சியமல்ல எனில் பின்னம் நிறை வர்க்கமாகச் சுருங்குகிறது. குறிகள் எதுவாயினும் முதன்மை வர்க்கமூலம் எதிர்மமற்றது." },
+    plan: { en: "Subtract exponents for matching factors, then take the absolute value of the expression being squared.", ta: "பொருந்தும் காரணிகளின் அடுக்குகளைக் கழிக்கவும். பிறகு வர்க்கப்படுத்திய கோவையின் தனிமதிப்பை எடுக்கவும்." },
+    verify: { en: "For x = −2, y = 3 and z = 2, the selected expression gives 128/15, a positive result. Squaring it reproduces the simplified radicand.", ta: "x = −2, y = 3, z = 2 எனில் தேர்ந்தெடுத்த கோவை நேர்ம 128/15 தருகிறது. அதை வர்க்கப்படுத்தினால் மூலத்திற்குள் சுருக்கிய கோவை கிடைக்கும்." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Reduce the radicand and take its principal square root.", "ta": "மூலத்திற்குள் உள்ள கோவையைச் சுருக்கி முதன்மை வர்க்கமூலத்தை எடுக்கவும்."}}]
+  },
+  'c10-3-ex3-20-q8': {
+    understand: { en: "The given polynomial already contains the squares of x squared and 8. The missing term is twice their product.", ta: "கொடுத்த பல்லுறுப்புக்கோவையில் x வர்க்கத்தின் வர்க்கமும் 8-இன் வர்க்கமும் உள்ளன. விடுபட்ட உறுப்பு அவற்றின் பெருக்கலின் இருமடங்கு." },
+    plan: { en: "Compare with the expansion of the square of their sum and choose the matching added term.", ta: "அவற்றின் கூடுதலின் வர்க்க விரிவாக்கத்துடன் ஒப்பிட்டு பொருந்தும் கூட்டலைத் தேர்ந்தெடுக்கவும்." },
+    verify: { en: "Adding 16x squared gives exactly the square of x squared plus 8. The other sign, −16x squared, would also form a square but is not offered.", ta: "16x வர்க்கத்தைக் கூட்டினால் x வர்க்கம் கூட்டல் 8-இன் வர்க்கம் கிடைக்கும். −16x வர்க்கமும் மற்றொரு நிறை வர்க்கத்தைத் தரும். அந்த உறுப்பு தேர்வுகளில் இல்லை." },
+    historicalMarks: 1,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Find the middle term in the binomial square.", "ta": "ஈருறுப்பு வர்க்கத்தின் நடு உறுப்பைக் காண்க."}}]
+  },
+  'c10-3-ex3-20-q9': {
+    understand: { en: "A real quantity can have square 9 if it is 3 or −3. Both signs yield a candidate x.", ta: "ஒரு மெய்யெண்ணின் வர்க்கம் 9 எனில் அது 3 அல்லது −3. இரு குறிகளும் ஒரு x மதிப்பைத் தருகின்றன." },
+    plan: { en: "Solve the two linear equations produced by the two square roots of 9.", ta: "9-இன் இரு வர்க்கமூலங்களால் கிடைக்கும் இரு நேரியல் சமன்பாடுகளையும் தீர்க்கவும்." },
+    verify: { en: "At x = 2 the quantity 2x − 1 equals 3. At x = −1 it equals −3. Both squares are 9.", ta: "x = 2 எனில் 2x − 1 என்பது 3; x = −1 எனில் அது −3. இரண்டின் வர்க்கமும் 9." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Solve both sign branches.", "ta": "இரு குறி நிலைகளையும் தீர்க்கவும்."}}]
+  },
+  'c10-3-ex3-20-q10': {
+    understand: { en: "A perfect square of degree four comes from squaring a quadratic. Choose its leading term as 2x squared.", ta: "நான்காம் படி நிறை வர்க்கம் ஒரு இருபடிக் கோவையை வர்க்கப்படுத்துவதால் கிடைக்கும். முதன்மை உறுப்பை 2x வர்க்கம் எனக் கொள்க." },
+    plan: { en: "Compare cubic and quadratic coefficients to obtain the remaining quadratic coefficients. Expand to read a and b.", ta: "மூன்றாம் படி மற்றும் இரண்டாம் படி கெழுக்களை ஒப்பிட்டு மீதிக் கெழுக்களைக் காண்க. விரித்துப் பார்த்து a, b மதிப்புகளைப் படிக்கவும்." },
+    verify: { en: "Expanding the square of 2x squared minus 6x plus 10 gives linear coefficient −120 and constant 100, with the three original coefficients unchanged.", ta: "2x வர்க்கம் கழித்தல் 6x கூட்டல் 10-இன் வர்க்கத்துக்கு நேரியல் கெழு −120, மாறிலி 100. தொடக்க மூன்று கெழுக்களும் மாறாது." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Match coefficients in the square of a quadratic.", "ta": "இருபடிக் கோவையின் வர்க்கத்தில் கெழுக்களைப் பொருத்துக."}}]
+  },
+  'c10-3-ex3-20-q12': {
+    understand: { en: "In a two-variable linear equation, the variable coefficients cannot both be zero. The graph may be vertical.", ta: "இரு மாறிகளுள்ள நேரியல் சமன்பாட்டில் இரு மாறிக் கெழுக்களும் ஒரே நேரத்தில் பூச்சியமல்ல. வரைபடம் குத்துக்கோடாகவும் இருக்கலாம்." },
+    plan: { en: "Solve for y when its coefficient is nonzero. When it is zero, solve for the constant value of x.", ta: "y-இன் கெழு பூச்சியமல்லாதபோது y-ஐத் தீர்க்கவும். அது பூச்சியமானால் மாறாத x மதிப்பைக் காண்க." },
+    verify: { en: "For y = 2x + 1, equal steps in x give equal changes in y. For x = 3 all points share the same x-coordinate. Both are straight lines.", ta: "y = 2x + 1-இல் x-இன் சம மாற்றங்கள் y-இல் சம மாற்றங்களைத் தரும். x = 3-இல் எல்லாப் புள்ளிகளுக்கும் ஒரே x-ஆயத்தொலைவு. இரண்டுமே நேர்க்கோடுகள்." },
+    historicalMarks: 1,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Distinguish the slope form and vertical-line case.", "ta": "சாய்வு வடிவத்தையும் குத்துக்கோட்டு நிலையையும் வேறுபடுத்துக."}}]
+  },
+  'c10-3-ex3-20-q13': {
+    understand: { en: "An intersection with the x-axis has y = 0. Count distinct real roots, so a repeated root gives one point.", ta: "x-அச்சை வெட்டும்போது y = 0. வெவ்வேறு மெய் மூலங்களை எண்ணுக. இருமுறை வரும் மூலம் ஒரு புள்ளியைத் தரும்." },
+    plan: { en: "Factor the quadratic as one squared linear expression and solve it equal to zero.", ta: "இருபடிக் கோவையை ஒரு நேரியல் கோவையின் வர்க்கமாகக் காரணிப்படுத்தி அதை பூச்சியத்துக்குச் சமப்படுத்தித் தீர்க்கவும்." },
+    verify: { en: "The discriminant is 16 − 16 = 0, independently confirming a repeated root and one x-axis point.", ta: "பகுபாட்டெண் 16 − 16 = 0. அதனால் இருமுறை வரும் மூலமும் ஒரே x-அச்சுப் புள்ளியும் உறுதியாகின்றன." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Find the number of distinct zeros.", "ta": "வெவ்வேறு பூச்சியங்களின் எண்ணிக்கையைக் காண்க."}}]
+  },
+  'c10-3-ex3-20-q14': {
+    understand: { en: "The printed array has three rows and four columns. Matrix order is written rows first.", ta: "அச்சிட்ட அணிக்கு மூன்று நிரைகள், நான்கு நிரல்கள் உள்ளன. அணி வரிசையில் நிரைகளின் எண்ணிக்கை முதலில் எழுதப்படும்." },
+    plan: { en: "Exchange rows and columns when transposing.", ta: "நிரைநிரல் மாற்றத்தில் நிரைகளையும் நிரல்களையும் இடமாற்றுக." },
+    verify: { en: "The fourth original column becomes the fourth row, and its three entries show that each transposed row has length three.", ta: "தொடக்கத்தின் நான்காம் நிரல் நான்காம் நிரையாகிறது. அதன் மூன்று உறுப்புகள் மாற்றிய அணியின் ஒவ்வொரு நிரைக்கும் நீளம் மூன்று என்பதைக் காட்டுகின்றன." },
+    historicalMarks: 1,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Count the original rows and columns, then swap them.", "ta": "தொடக்க நிரைகள், நிரல்களை எண்ணி இடமாற்றுக."}}]
+  },
+  'c10-3-ex3-20-q15': {
+    understand: { en: "The matched inner dimensions are both 3, so AB is defined. Its columns come from B.", ta: "பொருந்தும் உட்பரிமாணங்கள் இரண்டும் 3. எனவே AB வரையறுக்கப்படுகிறது. அதன் நிரல்கள் B-யிலிருந்து வருகின்றன." },
+    plan: { en: "Use the outer dimensions of the product to obtain its order, then read the column count.", ta: "பெருக்கலின் வெளிப்பரிமாணங்களால் அதன் வரிசையைப் பெற்று நிரல்களின் எண்ணிக்கையைக் காண்க." },
+    verify: { en: "A fixed row of A makes one entry for each of the four columns of B. Hence each of the two output rows contains four entries.", ta: "A-வின் ஒரு நிரை B-யின் நான்கு நிரல்களில் ஒவ்வொன்றுடனும் ஓர் உறுப்பை உருவாக்கும். எனவே முடிவின் இரு நிரைகளிலும் தலா நான்கு உறுப்புகள்." },
+    historicalMarks: 1,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Read the allowed product and its outer dimensions.", "ta": "பொருந்தும் அணி பெருக்கலையும் அதன் வெளிப்பரிமாணங்களையும் காண்க."}}]
+  },
+  'c10-3-ex3-20-q16': {
+    understand: { en: "The defining information is that the row and column counts are unequal. No entries are needed.", ta: "நிரைகளின் எண்ணிக்கையும் நிரல்களின் எண்ணிக்கையும் சமமல்ல என்பதே கொடுக்கப்பட்டது. அணி உறுப்புகள் தேவையில்லை." },
+    plan: { en: "Rule out the square order m by m and match the remaining definition to the choices.", ta: "m × m என்ற சதுர வரிசையை விலக்கி, பொருந்தும் வரையறையைத் தேர்வுகளுடன் ஒப்பிடுக." },
+    verify: { en: "A 2 × 3 matrix has unequal counts and is rectangular. Diagonal and identity matrices have square order.", ta: "2 × 3 அணியின் இரு எண்ணிக்கைகளும் சமமல்ல; அது செவ்வக அணி. மூலைவிட்ட, அலகு அணிகள் சதுர வரிசை உடையவை." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Classify a matrix with unequal dimensions.", "ta": "சமமற்ற பரிமாணங்கள் கொண்ட அணியை வகைப்படுத்துக."}}]
+  },
+  'c10-3-ex3-20-q17': {
+    understand: { en: "A column matrix has one column and potentially several rows. Transposition exchanges these two counts.", ta: "நிரல் அணிக்கு ஒரு நிரலும் பல நிரைகள் இருக்கக்கூடும். நிரைநிரல் மாற்றம் இந்த இரு எண்ணிக்கைகளையும் பரிமாறும்." },
+    plan: { en: "Translate order m × 1 to 1 × m and use the name of the resulting shape.", ta: "m × 1 வரிசையை 1 × m ஆக மாற்றி, கிடைக்கும் வடிவத்தின் பெயரைப் பயன்படுத்துக." },
+    verify: { en: "For example the column with entries 2 and 5 becomes the single row [2, 5].", ta: "எடுத்துக்காட்டாக 2, 5 கொண்ட நிரல், [2, 5] என்ற ஒரே நிரையாக மாறும்." },
+    historicalMarks: 1,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Transpose a one-column array.", "ta": "ஒரு நிரல் கொண்ட அணியை நிரைநிரல் மாற்றுக."}}]
+  },
+  'c10-3-ex3-20-q18': {
+    understand: { en: "All matrices have order 2 × 2. Subtraction and division by the scalar apply entry by entry.", ta: "எல்லா அணிகளும் 2 × 2 வரிசை கொண்டவை. கழித்தலும் மாறிலியால் வகுத்தலும் உறுப்பு வாரியாகச் செய்யப்படும்." },
+    plan: { en: "Subtract the known addend from the right-hand matrix, then halve each remaining entry.", ta: "வலப்பக்க அணியிலிருந்து கொடுத்த கூட்டுறுப்பைக் கழித்து, மீதமுள்ள ஒவ்வொரு உறுப்பையும் பாதியாக்குக." },
+    verify: { en: "Doubling option B gives 4, 4, 4 and −2 in row order. Adding the original constant matrix returns 5, 7, 9 and 5.", ta: "B தேர்வை இரட்டிப்பாக்கினால் நிரை வரிசையில் 4, 4, 4, −2. கொடுத்த நிலையான அணியைக் கூட்டினால் 5, 7, 9, 5 கிடைக்கின்றன." },
+    historicalMarks: 1,
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Isolate 2X and divide each entry by two.", "ta": "2X-ஐத் தனியாக்கி ஒவ்வொரு உறுப்பையும் இரண்டால் வகுக்கவும்."}}]
+  },
+  'c10-3-ex3-20-q19': {
+    understand: { en: "Check each product in its printed order. A has order 3 × 2 and B has order 3 × 3.", ta: "ஒவ்வொரு பெருக்கலையும் கொடுத்த வரிசையில் சரிபார்க்கவும். A-ன் வரிசை 3 × 2; B-ன் வரிசை 3 × 3." },
+    plan: { en: "Compare the left matrix's column count to the right matrix's row count for each proposed product.", ta: "ஒவ்வொரு பெருக்கலிலும் இட அணியின் நிரல் எண்ணிக்கையையும் வல அணியின் நிரை எண்ணிக்கையையும் ஒப்பிடுக." },
+    verify: { en: "Both A squared and AB try to match an inner 2 with 3. B squared and BA match 3 with 3.", ta: "A வர்க்கமும் AB-யும் உள்ளே 2, 3 ஆகியவற்றைப் பொருத்த முயல்கின்றன. B வர்க்கமும் BA-வும் 3, 3-ஐப் பொருத்துகின்றன." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Use inner dimensions to filter the valid products.", "ta": "உட்பரிமாணங்களால் பொருந்தும் பெருக்கல்களைத் தேர்ந்தெடுக்கவும்."}}]
+  },
+  'c10-3-ex3-20-q20': {
+    understand: { en: "Check dimensions before addition. For products with matching dimensions, compare each printed result entry by entry.", ta: "கூட்டுவதற்கு முன் பரிமாணங்களைச் சரிபார்க்கவும். பொருந்தும் பெருக்கல்களுக்கு அச்சிட்ட முடிவுகளை உறுப்பு வாரியாக ஒப்பிடுக." },
+    plan: { en: "Compute AB and BC, add C to AB, then test BA + C by size and (AB)C by multiplication.", ta: "AB, BC ஆகியவற்றைக் கணக்கிட்டு AB-க்கு C-ஐக் கூட்டுக. BA + C-ஐ வரிசையாலும் (AB)C-ஐப் பெருக்கலாலும் சோதிக்கவும்." },
+    verify: { en: "In (AB)C the top-right entry is 5 × 1 + 4 × 5 = 25, while the printed candidate has 20. BA has three rows and columns, so adding C is undefined.", ta: "(AB)C-இன் மேல் வலது உறுப்பு 5 × 1 + 4 × 5 = 25. அச்சிட்ட தேர்வில் 20. BA-க்கு மூன்று நிரைகள், மூன்று நிரல்கள் உள்ளன. எனவே C-ஐக் கூட்டுவது வரையறுக்கப்படவில்லை." },
+    stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Check the four proposed calculations.", "ta": "கொடுக்கப்பட்ட நான்கு கணக்குகளையும் சோதிக்கவும்."}}]
+  }
+  });
 })();

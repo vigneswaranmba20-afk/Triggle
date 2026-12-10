@@ -68,3 +68,21 @@ The 2025 English and Tamil problem and solution page images were checked through
 | 4.10 | 175 / 180 | Independent exact coordinates verify that the two required parallel intersections apply the dilation with factor 3/5 about Q to both R and P. |
 
 Whole-question ECHO evidence supports the following totals. Example 4.6 has 2 marks from July 2024 supplementary Q20. Example 4.8 has 2 marks from July 2026 supplementary Q22. Example 4.9 has 5 marks from March 2023 Q34. Example 4.10 has 8 marks from March 2026 Q43(a). Individual stage credits and other example totals are practice guidance. The ten overlays passed the staged curriculum loader checks and 75 strict KaTeX renders.
+### Worked Examples 4.12–4.19
+
+The 2025 English and Tamil prompts, printed geometry and worked instructions were checked visually. Example 4.11 was reviewed separately.
+
+| Example | English / Tamil PDF pages | Independent check |
+| --- | --- | --- |
+| 4.12 | 182 / 188 | Solved the proportion for its unique solution x = 4. Both full-side fractions equal 2/3 and the full sides are 6 and 9. |
+| 4.13 | 182 / 188 | Direct whole-side comparisons give 1.4/5.6 = 1.8/7.2 = 1/4, supporting parallelism. |
+| 4.14 | 183 / 189 | A common dilation ratio k on BA expresses the two target proportions as k/(1 − k). |
+| 4.15 | 183 / 189 | Comparing areas using the common altitude and then the equal included angles independently gives AC = 6 × 3/4 = 4.5 cm. |
+| 4.16 | 183 / 189 | A division of 6 cm into 12 equal parts with allocation 5:7 gives 2.5 and 3.5 cm. |
+| 4.17 | 185 / 191 | Exact circle equations give the altitude about 3.819 cm. The left-hand solution has its perpendicular foot outside segment PQ, as illustrated. |
+| 4.18 | 186 / 192 | The circumcircle has radius 5 cm and centre height 5√3/2 cm. The line at 4.2 cm has two intersections on the major arc. |
+| 4.19 | 187 / 193 | An exact coordinate construction gives AB/AC = 3 and an angle at A of 60°. The cosine rule independently predicts AC = 8/√7 and AB = 24/√7. |
+
+Exact whole-question ECHO totals are 2 for Example 4.13 (March 2026 Q22), 2 for Example 4.15 (March 2025 Q20), 2 for Example 4.16 (March 2023 Q20), and 8 for Example 4.19 (March 2025 Q43(a), March 2023 Q43(b)). Individual stage credits and all other example totals are practice guidance.
+
+All eight staged routes passed the curriculum loader, the bilingual and ordered-stage checks, exact ECHO checks, and 61 strict KaTeX renders.

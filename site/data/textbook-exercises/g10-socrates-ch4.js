@@ -575,6 +575,209 @@
       },
       historicalMarks: 8
     },
+    'c10-4-example-4-12': {
+      understand: bilingual(
+        "Which expressions represent the two pieces of AB and the two pieces of AC?",
+        "AB, AC ஆகிய இரு பக்கங்களின் துண்டுகளை எந்தக் கோவைகள் குறிக்கின்றன?"
+      ),
+      plan: bilingual(
+        "Use DE ∥ BC to equate AD/DB and AE/EC. Solve the equation, then add the resulting segment lengths along each side.",
+        "DE ∥ BC என்பதால் AD/DB, AE/EC ஆகியவற்றைச் சமப்படுத்துக. சமன்பாட்டைத் தீர்த்து, ஒவ்வொரு பக்கத்திலுள்ள துண்டுகளின் நீளங்களையும் கூட்டுக."
+      ),
+      verify: bilingual(
+        "At x = 4 all the lengths are positive. The whole-side fractions AD/AB = 4/6 and AE/AC = 6/9 are both 2/3, confirming the same position on each side.",
+        "x = 4 எனில் அனைத்து நீளங்களும் மிகை. முழுப் பக்க விகிதங்களான AD/AB = 4/6, AE/AC = 6/9 இரண்டும் 2/3. எனவே இரு பக்கங்களிலும் அதே விகிதத்தில் புள்ளிகள் அமைந்துள்ளன."
+      ),
+      stages: [
+        stage([0,1], 1, "Set up and solve the proportion", "விகிதசமத்தை அமைத்துத் தீர்த்தல்"),
+        stage([2,3], 1, "Find both complete side lengths", "இரு முழுப் பக்க நீளங்களையும் காணுதல்")
+      ]
+    },
+    'c10-4-example-4-13': {
+      understand: bilingual(
+        "Which given lengths are entire sides, and which are the parts measured from A?",
+        "கொடுக்கப்பட்ட நீளங்களில் எவை முழுப் பக்கங்கள்? எவை A-இலிருந்து அளந்த துண்டுகள்?"
+      ),
+      plan: bilingual(
+        "Subtract AD from AB and AE from AC. Compare the two ratios of pieces and use the converse of the basic proportionality theorem.",
+        "AB-லிருந்து AD-ஐயும் AC-லிருந்து AE-ஐயும் கழிக்கவும். இரு துண்டு விகிதங்களையும் ஒப்பிட்டு அடிப்படை விகிதசமத் தேற்றத்தின் மறுதலையைப் பயன்படுத்துக."
+      ),
+      verify: bilingual(
+        "Because AD is one quarter of AB and AE is one quarter of AC, a dilation of scale 1/4 centred at A takes B to D and C to E. This also proves the lines parallel.",
+        "AD என்பது AB-இன் நான்கில் ஒரு பங்கு, AE என்பது AC-இன் நான்கில் ஒரு பங்கு. A-ஐ மையமாகக் கொண்ட 1/4 அளவு மாற்றம் B-ஐ D-க்கும் C-ஐ E-க்கும் எடுத்துச் செல்கிறது. இதனாலும் கோடுகள் இணையானவை என நிறுவலாம்."
+      ),
+      stages: [
+        stage([0,1], 1, "Find the remaining segment lengths", "மீதிக் கோட்டுத்துண்டுகளின் நீளங்களைக் காணுதல்"),
+        stage([2,3], 1, "Compare the ratios and conclude parallelism", "விகிதங்களை ஒப்பிட்டு இணைத்தன்மையை நிறுவுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`DB=AB-AD,\quad EC=AC-AE,\quad \frac{AD}{DB}\overset{?}{=}\frac{AE}{EC}`, "DB = AB − AD, EC = AC − AE. AD/DB, AE/EC ஆகியவற்றை ஒப்பிடுக.")},
+        1: {mathTa: display(String.raw`\begin{aligned}BD&=5.6-1.4=4.2\text{ செ.மீ.}\\EC&=7.2-1.8=5.4\text{ செ.மீ.}\end{aligned}`, "BD = 4.2 செ.மீ., EC = 5.4 செ.மீ.")}
+      },
+      historicalMarks: 2
+    },
+    'c10-4-example-4-14': {
+      understand: bilingual(
+        "Which two triangles share the divided side BA?",
+        "BA என்ற பிரிக்கப்பட்ட பக்கத்தைப் பொதுவாகக் கொண்ட இரு முக்கோணங்கள் எவை?"
+      ),
+      plan: bilingual(
+        "In BPA, apply proportionality using DC ∥ AP. In BCA, apply it using DE ∥ AC. Compare the ratios that both equal BD/DA.",
+        "BPA-இல் DC ∥ AP என்பதைப் பயன்படுத்தி விகிதசமத்தை எழுதுக. BCA-இல் DE ∥ AC என்பதைப் பயன்படுத்துக. BD/DA-க்குச் சமமான இரு விகிதங்களையும் ஒப்பிடுக."
+      ),
+      verify: bilingual(
+        "Let k = BD/BA. The two parallel configurations give BC = k·BP and BE = k·BC. Each desired part-to-remainder ratio is therefore k/(1 − k).",
+        "k = BD/BA என்க. இரு இணைகோடு அமைப்புகளால் BC = k·BP, BE = k·BC. எனவே கேட்கப்பட்ட இரு பகுதி–மீதிப் பகுதி விகிதங்களும் k/(1 − k)."
+      ),
+      stages: [
+        stage([0,1], 1, "Apply proportionality in triangle BPA", "BPA முக்கோணத்தில் விகிதசமத்தைப் பயன்படுத்துதல்"),
+        stage([2,3], 1, "Apply proportionality in triangle BCA and combine", "BCA முக்கோணத்தில் விகிதசமத்தைப் பயன்படுத்தி முடிவுகளை இணைத்தல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`\frac{BC}{CP}=\frac{BD}{DA}=\frac{BE}{EC}`, "BC/CP, BE/EC ஆகிய இரு விகிதங்களும் BD/DA-க்குச் சமம்.")},
+        1: {mathTa: display(String.raw`\frac{BC}{CP}=\frac{BD}{DA}\quad(1)`, "BC/CP = BD/DA (1).")},
+        2: {mathTa: display(String.raw`\frac{BE}{EC}=\frac{BD}{DA}\quad(2)`, "BE/EC = BD/DA (2).")}
+      }
+    },
+    'c10-4-example-4-15': {
+      understand: bilingual(
+        "Which base segment pairs with AB in the angle-bisector theorem?",
+        "கோண இருசமவெட்டித் தேற்றத்தில் AB-க்கு ஒத்த அடிப்பக்கத் துண்டு எது?"
+      ),
+      plan: bilingual(
+        "Match BD with AB and DC with AC. Insert the three known lengths in BD/DC = AB/AC and solve.",
+        "BD-ஐ AB உடனும் DC-ஐ AC உடனும் பொருத்துக. தெரிந்த மூன்று நீளங்களை BD/DC = AB/AC-இல் பிரதியிட்டுத் தீர்க்கவும்."
+      ),
+      verify: bilingual(
+        "The two triangles ABD and ACD have the same altitude to BC, so their area ratio is 4/3. Their angles at A are equal and AD is shared, so comparing areas also gives AB/AC = 4/3.",
+        "ABD, ACD ஆகியவற்றுக்கு BC மீது ஒரே உயரம் இருப்பதால் அவற்றின் பரப்பளவு விகிதம் 4/3. A-இல் அவற்றின் கோணங்கள் சமம், AD பொது. எனவே பரப்பளவுகளை ஒப்பிட்டாலும் AB/AC = 4/3 கிடைக்கிறது."
+      ),
+      stages: [
+        stage([0,1], 1, "Match the angle-bisector ratios", "கோண இருசமவெட்டியின் விகிதங்களைப் பொருத்துதல்"),
+        stage([2], 1, "Calculate AC", "AC-ஐக் கணக்கிடுதல்")
+      ],
+      working: {
+        2: {mathTa: display(String.raw`\frac43=\frac6{AC}\implies AC=\frac{18}4=4.5\text{ செ.மீ.}`, "4/3 = 6/AC. எனவே AC = 4.5 செ.மீ.")}
+      },
+      answerMath: {
+        en: display(String.raw`AC=4.5\text{ cm}`, "AC = 4.5 cm."),
+        ta: display(String.raw`AC=4.5\text{ செ.மீ.}`, "AC = 4.5 செ.மீ.")
+      },
+      historicalMarks: 2
+    },
+    'c10-4-example-4-16': {
+      understand: bilingual(
+        "How must BD and DC add up, and in what ratio must they divide the base?",
+        "BD, DC ஆகியவற்றின் கூடுதல் என்ன? அவை அடிப்பக்கத்தை எந்த விகிதத்தில் பிரிக்க வேண்டும்?"
+      ),
+      plan: bilingual(
+        "Write BD = x and DC = 6 − x. Apply the angle-bisector theorem with sides 10 and 14, then solve for both base pieces.",
+        "BD = x, DC = 6 − x என எழுதுக. 10, 14 என்ற பக்கங்களுடன் கோண இருசமவெட்டித் தேற்றத்தைப் பயன்படுத்தி இரு அடிப்பக்கத் துண்டுகளையும் காண்க."
+      ),
+      verify: bilingual(
+        "The ratio 10:14 reduces to 5:7. Splitting 6 cm into twelve equal units gives 0.5 cm per unit, so the base pieces are 2.5 and 3.5 cm.",
+        "10:14 என்ற விகிதம் 5:7 ஆகச் சுருங்குகிறது. 6 செ.மீ.-ஐ பன்னிரண்டு சம பங்குகளாகப் பிரிக்க ஒவ்வொரு பங்கும் 0.5 செ.மீ. எனவே துண்டுகள் 2.5, 3.5 செ.மீ."
+      ),
+      stages: [
+        stage([0,1], 1, "Set up the ratio and the base partition", "விகிதத்தையும் அடிப்பக்கப் பிரிவையும் அமைத்தல்"),
+        stage([2], 1, "Find both base segments", "இரு அடிப்பக்கத் துண்டுகளையும் காணுதல்")
+      ],
+      working: {
+        2: {mathTa: display(String.raw`\begin{aligned}5(6-x)&=7x\implies 12x=30\\BD&=2.5\text{ செ.மீ.},\quad DC=3.5\text{ செ.மீ.}\end{aligned}`, "5(6 − x) = 7x. எனவே BD = 2.5 செ.மீ., DC = 3.5 செ.மீ.")}
+      },
+      answerMath: {
+        en: display(String.raw`BD=2.5\text{ cm},\quad DC=3.5\text{ cm}`, "BD = 2.5 cm and DC = 3.5 cm."),
+        ta: display(String.raw`BD=2.5\text{ செ.மீ.},\quad DC=3.5\text{ செ.மீ.}`, "BD = 2.5 செ.மீ., DC = 3.5 செ.மீ.")
+      },
+      historicalMarks: 2
+    },
+    'c10-4-example-4-17': {
+      understand: bilingual(
+        "What locus gives a 60° angle on chord PQ, and what locus fixes the median from R?",
+        "PQ நாணுக்கு எதிரே 60° கோணத்தை எந்தப் புள்ளிகளின் நியமப்பாதை தருகிறது? R-இன் நடுக்கோட்டு நீளத்தை எந்த நியமப்பாதை நிர்ணயிக்கிறது?"
+      ),
+      plan: bilingual(
+        "Use the 60° tangent at P and the perpendicular bisector of PQ to generate the angle locus. Intersect its major arc with the radius 5.8 cm circle at G, then drop a perpendicular to the line PQ.",
+        "P-இல் 60° தொடுகோட்டையும் PQ-இன் செங்குத்து இருசமவெட்டியையும் கொண்டு கோணத்திற்கான வட்டத்தை அமைக்கவும். G-ஐ மையமாகக் கொண்ட 5.8 செ.மீ. ஆர வட்டத்தால் அதன் பெருவில்லை வெட்டி, கிடைக்கும் முனையிலிருந்து PQ கோட்டுக்குச் செங்குத்து வரைக."
+      ),
+      verify: bilingual(
+        "The circumcentre is 4/√3 cm above G. Subtracting the two circle equations gives the altitude (5.8² − 4²)√3/8 ≈ 3.82 cm. The left-hand solution has its foot beyond P.",
+        "சுற்றுவட்ட மையம் G-க்கு மேலே 4/√3 செ.மீ. உள்ளது. இரு வட்டச் சமன்பாடுகளையும் கழிக்க உயரம் (5.8² − 4²)√3/8 ≈ 3.82 செ.மீ. கிடைக்கிறது. இடப்புறத் தீர்வின் செங்குத்து அடி P-க்கு அப்பால் அமைகிறது."
+      ),
+      stages: [
+        stage([0,1], 1, "Construct the circle for the given angle", "கொடுக்கப்பட்ட கோணத்திற்கான வட்டத்தை வரைதல்"),
+        stage([2], 1, "Locate a vertex and measure the altitude", "முனையைக் கண்டு உயரத்தை அளத்தல்"),
+        stage([3], 1, "Check the measured altitude analytically", "அளந்த உயரத்தைக் கணக்கால் சரிபார்த்தல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`PQ=8\text{ செ.மீ.},\quad \angle R=60^\circ,\quad RG=5.8\text{ செ.மீ.}`, "PQ = 8 செ.மீ., ∠R = 60°, RG = 5.8 செ.மீ.")},
+        1: {mathTa: display(String.raw`\begin{aligned}\angle QPE&=60^\circ,\quad PF\perp PE\\OG&\perp PQ,\quad PG=GQ=4\text{ செ.மீ.}\end{aligned}`, "∠QPE = 60°, PF ⟂ PE, OG ⟂ PQ, PG = GQ = 4 செ.மீ.")},
+        2: {mathTa: display(String.raw`GR=5.8\text{ செ.மீ.},\quad RM\perp PQ,\quad RM\approx3.8\text{ செ.மீ.}`, "GR = 5.8 செ.மீ., RM ⟂ PQ, RM ≈ 3.8 செ.மீ.")},
+        3: {mathTa: display(String.raw`RM=\frac{(5.8^2-4^2)\sqrt3}{8}\approx3.82\text{ செ.மீ.}`, "RM = (5.8² − 4²)√3/8 ≈ 3.82 செ.மீ.")}
+      },
+      answerMath: {
+        en: display(String.raw`RM\approx3.8\text{ cm}`, "The constructed altitude RM is approximately 3.8 cm."),
+        ta: display(String.raw`RM\approx3.8\text{ செ.மீ.}`, "வரைந்த உயரம் RM சுமார் 3.8 செ.மீ.")
+      }
+    },
+    'c10-4-example-4-18': {
+      understand: bilingual(
+        "What curve fixes the vertex angle, and what line fixes a distance of 4.2 cm from QR?",
+        "எந்த வளைவு உச்சிக் கோணத்தை நிர்ணயிக்கிறது? QR-இலிருந்து 4.2 செ.மீ. தூரத்தை எந்தக் கோடு நிர்ணயிக்கிறது?"
+      ),
+      plan: bilingual(
+        "Construct the circle whose tangent at Q makes 30° with QR. Mark a point 4.2 cm from the base on its perpendicular bisector and draw a parallel through it to cut the major arc.",
+        "Q-இல் QR உடன் 30° அமைக்கும் தொடுகோட்டுக்குரிய வட்டத்தை வரைக. அடிப்பக்கத்தின் செங்குத்து இருசமவெட்டியில் அடிப்பக்கத்திலிருந்து 4.2 செ.மீ. தூரத்தில் ஒரு புள்ளியைக் குறிக்கவும். அதன் வழியாக இணைகோடு வரைந்து பெருவில்லில் வெட்டவும்."
+      ),
+      verify: bilingual(
+        "The circle centre lies 5√3/2 cm from the base and its radius is 5 cm. The 4.2 cm line is less than one radius from the centre and lies above the base, so it cuts the major arc in two points.",
+        "வட்ட மையம் அடிப்பக்கத்திலிருந்து 5√3/2 செ.மீ. தூரத்தில் உள்ளது. ஆரம் 5 செ.மீ. 4.2 செ.மீ. உயரத்திலுள்ள இணைகோடு மையத்திலிருந்து ஓர் ஆரத்தை விடக் குறைந்த தூரத்தில், அடிப்பக்கத்துக்கு மேலே உள்ளது. எனவே அது பெருவில்லை இரு புள்ளிகளில் வெட்டும்."
+      ),
+      stages: [
+        stage([0,1], 1, "Construct the circle for the 30° angle", "30° கோணத்திற்கான வட்டத்தை வரைதல்"),
+        stage([2], 1, "Use the altitude line to locate the vertex", "உயரத்திற்குரிய இணைகோட்டைக் கொண்டு முனையைக் காணுதல்"),
+        stage([3], 1, "Justify both possible triangles", "இரு முக்கோணத் தீர்வுகளையும் நிறுவுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`QR=5\text{ செ.மீ.},\quad \angle P=30^\circ,\quad GM=4.2\text{ செ.மீ.}`, "QR = 5 செ.மீ., ∠P = 30°, GM = 4.2 செ.மீ.")},
+        1: {mathTa: display(String.raw`\begin{aligned}\angle RQE&=30^\circ,\quad QF\perp QE\\XY&\perp QR,\quad QG=GR=2.5\text{ செ.மீ.}\end{aligned}`, "∠RQE = 30°, QF ⟂ QE, XY ⟂ QR, QG = GR = 2.5 செ.மீ.")},
+        2: {mathTa: display(String.raw`GM=4.2\text{ செ.மீ.},\quad AB\parallel QR\implies\text{உயரம் }4.2\text{ செ.மீ.}`, "GM = 4.2 செ.மீ., AB ∥ QR. எனவே உயரம் 4.2 செ.மீ.")},
+        3: {mathTa: display(String.raw`\angle QPR=\angle QSR=30^\circ,\quad h=GM=4.2\text{ செ.மீ.}`, "∠QPR = ∠QSR = 30°, h = GM = 4.2 செ.மீ.")}
+      },
+      answerMath: {
+        en: display(String.raw`QR=5\text{ cm},\quad\angle P=30^\circ,\quad h=4.2\text{ cm}`, "In the constructed triangle, QR = 5 cm, ∠P = 30°, and the altitude is 4.2 cm."),
+        ta: display(String.raw`QR=5\text{ செ.மீ.},\quad\angle P=30^\circ,\quad h=4.2\text{ செ.மீ.}`, "வரைந்த முக்கோணத்தில் QR = 5 செ.மீ., ∠P = 30°, உயரம் 4.2 செ.மீ.")
+      }
+    },
+    'c10-4-example-4-19': {
+      understand: bilingual(
+        "Where must D lie on BC, and what does the midpoint of the minor arc BC tell you about the angle bisector?",
+        "BC மீது D எங்கு அமைய வேண்டும்? சிறுவில் BC-இன் நடுப்புள்ளி கோண இருசமவெட்டியைப் பற்றி என்ன காட்டுகிறது?"
+      ),
+      plan: bilingual(
+        "Construct the 60° angle locus on chord BC, then mark D at 6 cm from B. Draw from the minor-arc midpoint I through D to the major arc at A. Join AB and AC.",
+        "BC நாணுக்கு எதிரே 60° அமையும் வட்டத்தை வரைக. B-இலிருந்து 6 செ.மீ. தொலைவில் D-ஐக் குறிக்கவும். சிறுவில்லின் நடுப்புள்ளி I-லிருந்து D வழியே கோடு வரைந்து பெருவில்லை A-இல் வெட்டுக. AB, AC ஆகியவற்றை இணைக்கவும்."
+      ),
+      verify: bilingual(
+        "The required ratio is BD/DC = 3. An independent check uses the cosine rule at 60° with AC = u and AB = 3u. It gives 64 = 7u², so the constructed sides should measure about 3.02 cm and 9.07 cm respectively.",
+        "தேவையான விகிதம் BD/DC = 3. AC = u, AB = 3u எனக் கொண்டு 60° கோணத்துக்குக் கொசைன் விதியைப் பயன்படுத்தினால் 64 = 7u². எனவே வரைந்த AC, AB நீளங்கள் முறையே சுமார் 3.02 செ.மீ., 9.07 செ.மீ. அமைய வேண்டும்."
+      ),
+      stages: [
+        stage([0,1], 3, "Construct the 60° angle locus", "60° கோணத்திற்கான நியமப்பாதையை வரைதல்"),
+        stage([2], 3, "Mark the base point and find the third vertex", "அடிப்பக்கப் புள்ளியைக் குறித்து மூன்றாவது முனையைக் காணுதல்"),
+        stage([3], 2, "Prove that AD bisects the angle", "AD கோணத்தை இருசமமாகப் பிரிப்பதை நிறுவுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`BC=8\text{ செ.மீ.},\quad \angle A=60^\circ,\quad BD=6\text{ செ.மீ.}`, "BC = 8 செ.மீ., ∠A = 60°, BD = 6 செ.மீ.")},
+        1: {mathTa: display(String.raw`\begin{aligned}\angle CBE&=60^\circ,\quad BF\perp BE\\OG&\perp BC,\quad BG=GC=4\text{ செ.மீ.}\end{aligned}`, "∠CBE = 60°, BF ⟂ BE, OG ⟂ BC, BG = GC = 4 செ.மீ.")},
+        2: {mathTa: display(String.raw`BD=6\text{ செ.மீ.},\quad\overgroup{BI}=\overgroup{IC}\implies\angle BAI=\angle CAI=30^\circ`, "BD = 6 செ.மீ., வில் BI = வில் IC. எனவே ∠BAI = ∠CAI = 30°.")}
+      },
+      answerMath: {
+        en: display(String.raw`BC=8\text{ cm},\quad BD=6\text{ cm},\quad \angle BAD=\angle DAC=30^\circ`, "In the constructed triangle, BC = 8 cm, BD = 6 cm and ∠BAD = ∠DAC = 30°."),
+        ta: display(String.raw`BC=8\text{ செ.மீ.},\quad BD=6\text{ செ.மீ.},\quad \angle BAD=\angle DAC=30^\circ`, "வரைந்த முக்கோணத்தில் BC = 8 செ.மீ., BD = 6 செ.மீ., ∠BAD = ∠DAC = 30°.")
+      },
+      historicalMarks: 8
+    },
     'c10-4-example-4-11': {
       historicalMarks: 8,
       understand: bilingual(

@@ -146,3 +146,7 @@ Checked seven expressions against both official revised 2025 exercise images (En
 | 2(iv) | 1/6 times the absolute value of (4x + 3)(3x + 2)(x + 2) | All real x |
 
 Independent symbolic arithmetic squared each displayed result and recovered its radicand. It also confirmed the original denominator restrictions. Static validation compiled 48 English/Tamil KaTeX fields and preserved all 59 earlier routes. No exact ECHO matches were found. Marks are suggested practice marks.
+
+## Exercise 3.20
+
+Both source editions were inspected on English PDF pp. 160–162 (printed pp. 154–156) and Tamil PDF pp. 164–166 (printed pp. 158–160). Nineteen scored MCQ routes use their existing option order and answer feedback. Q11 retains the bilingual source diagnostic without scoring, since the two premises are reversed. Each eligible answer was checked by direct substitution, factorization, dimensions, row-by-column operations, or an independent equivalent characterization. Q1 uses empty common intersection of the three planes. Q8 gives the offered positive middle term and documents the other square with the unoffered negative middle term.
