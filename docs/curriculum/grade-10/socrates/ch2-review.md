@@ -96,3 +96,22 @@ All 19 existing exercise routes cover the 21 printed tasks. Q2's grouped route a
 | Q12 | The exponents of each factor cancel when the bases are expressed using a positive common ratio. The missing unrestricted-real assumption is documented above. |
 
 ECHO gives two marks for Q3's exact July 2025 supplementary Q18 match and two marks for Q4's exact March 2023 Q17 match. All other marks are suggested practice. Strict KaTeX validated 60 scored or localized displays and the existing Exercise 2.7 release check passed. Human Tamil editorial review remains pending.
+## Exercise 2.8 and Examples 2.52–2.53 checkpoint
+
+English 2025 Exercise 2.8 is printed p. 76 / PDF p. 82. Tamil Q1–Q5 are on printed p. 76 / PDF p. 82 and Q6–Q10 on printed p. 77 / PDF p. 83. TRACE's Tamil section locator lists p. 83 only. Both textbooks were inspected in page images. The exercise's 12 student routes cover 13 printed tasks because Q4 groups two parts. No question here needs a textbook figure.
+
+Examples 2.52–2.53 start on English printed p. 75 / PDF p. 81, with Example 2.53's solution continuing on PDF p. 82. Both Tamil examples appear on printed p. 76 / PDF p. 82. Example 2.52's two printed solutions conflate the highest exponent and the count of terms. Under the original printed question the least exponent is 5, giving six terms. The familiar textbook answer 6 is the term count. The overlay preserves the stem and explains the existing correction in both languages.
+
+| Record | Independent mathematical review |
+| --- | --- |
+| Q1–Q3 | Direct rational sequence summation agrees with both parameterized formulas. Direct addition of six terms gives 1820 in Q2 and 46872 when Q3's first term is 12. |
+| Q4–Q5 | Multiply each claimed infinite sum by one minus its strictly convergent ratio to recover the original first term. |
+| Q6(i)–(ii) | Exact integer sums after clearing powers of ten agree with both closed forms for several n. The general formulas follow from digit rewriting and finite geometric sums. |
+| Q7 | Exact direct summation of ten terms gives 3069. |
+| Q8 | Direct addition yields 87,380 letters and ₹174,760 through round eight. The English phrase “when 8th set of letters is mailed” could refer to only that round, but Tamil expressly asks the cumulative total, and the English appendix also lists ₹174,760. The eighth round by itself costs ₹131,072. |
+| Q9 | Both printed bars span 123. Multiplying the decimal by 1000 and subtracting the original yields 123/999, which equals 41/333. |
+| Q10 | Exact polynomial and integer checks for representative pairs and indices agree with the difference-of-powers formula. The printed quotient expression requires x and y both different from 1. x may equal y. |
+| Example 2.52 | Exact summation through exponents 4 and 5 gives 1555 and 9331, settling the threshold because every term is positive. |
+| Example 2.53 | Direct exact addition of 4000, 2000, 1000, 500, 250 and 125 yields 7875. |
+
+ECHO documents exact whole-route five-mark matches for Q6(ii) in March 2026 Q32 and July 2024 supplementary Q31, plus five marks for Q7 in July 2026 supplementary Q32. The Q4(i) March 2026 Q18 entry stays on that evidenced subpart and is not used as a whole-route mark total for grouped Q4. Strict KaTeX validated 41 scored or localized displays. The existing Exercise 2.8 release validation passed. Human Tamil editorial review remains pending.

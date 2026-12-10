@@ -1391,6 +1391,115 @@
       [stage([0, 1], 1, 'Model the yearly depreciation', 'ஆண்டுதோறும் ஏற்படும் தேய்மான மாதிரியை அமைக்கவும்'), stage([2], 2, 'Apply five yearly changes', 'ஐந்து ஆண்டு மாற்றங்களைப் பயன்படுத்துக')],
       {0: {en: 'Each year preserves 90% of the previous value. Treat the starting value as the first term.', ta: 'ஒவ்வோர் ஆண்டும் முந்தைய மதிப்பில் 90% எஞ்சும். தொடக்க மதிப்பை முதல் உறுப்பாக எடுத்துக்கொள்ளவும்.'}}
     ),
+    'c10-2-ex2-8-q1-i': progression(
+      ['The signs alternate, but each next term is obtained using the same negative multiplier. The question asks for a finite sum with n terms.', 'குறிகள் மாறி மாறி வருகின்றன. ஆனாலும் ஒவ்வோர் அடுத்த உறுப்பும் ஒரே எதிர்மப் பெருக்கியால் கிடைக்கிறது. வினா n உறுப்புகளின் முடிவுறு கூடுதலைக் கேட்கிறது.'],
+      ['Find the signed ratio from the first two terms. Use the finite geometric sum and keep brackets around the negative ratio before raising it to the nth power.', 'முதல் இரு உறுப்புகளிலிருந்து குறியுள்ள விகிதத்தைக் காண்க. முடிவுறு பெருக்குத் தொடரின் கூடுதலைப் பயன்படுத்துக. எதிர்ம விகிதத்தை n-ஆம் அடுக்குக்கு உயர்த்தும்போது அடைப்புக்குறிக்குள் வைத்திருக்கவும்.'],
+      ['The proposed formula gives 5 for one term and 2 for two terms, which equal the direct sums. Subtracting its value at n−1 from its value at n gives the required nth term, confirming the formula for every n.', 'கிடைத்த சூத்திரம் ஓர் உறுப்புக்கு 5-ஐயும் இரண்டு உறுப்புகளுக்கு 2-ஐயும் தருகிறது. இவை நேரடிக் கூடுதல்களுடன் பொருந்துகின்றன. n-க்கான கூடுதலிலிருந்து n−1-க்கான கூடுதலைக் கழித்தால் வேண்டிய n-ஆம் உறுப்பு கிடைக்கிறது. எனவே எல்லா n-க்கும் சூத்திரம் பொருந்துகிறது.'],
+      [stage([0], 1, 'Find the ratio and choose the finite formula', 'விகிதத்தைக் கண்டு முடிவுறு சூத்திரத்தைத் தேர்ந்தெடுக்கவும்'), stage([1, 2], 1, 'Substitute the signed ratio and simplify', 'குறியுள்ள விகிதத்தைப் பிரதியிட்டுச் சுருக்குக')]
+    ),
+    'c10-2-ex2-8-q1-ii': progression(
+      ['The positive terms shrink because each is one-quarter of its predecessor. Even though the progression can continue, the requested sum stops at the nth term.', 'ஒவ்வோர் உறுப்பும் முந்தைய உறுப்பின் நான்கில் ஒரு பங்கு என்பதால் மிகை உறுப்புகள் குறைகின்றன. தொடர்வரிசை தொடர்ந்து செல்ல முடிந்தாலும் வேண்டிய கூடுதல் n-ஆம் உறுப்பில் நிற்கிறது.'],
+      ['Write the finite sum using first term 256 and ratio one-quarter. Subtract the ratio from one in the denominator and divide the numerator by the resulting fraction.', 'முதல் உறுப்பு 256, பொது விகிதம் நான்கில் ஒன்று என்று வைத்து முடிவுறு கூடுதலை எழுதுக. பகுதியில் ஒன்றிலிருந்து விகிதத்தைக் கழித்து, கிடைத்த பின்னத்தால் தொகுதியை வகுக்கவும்.'],
+      ['Setting n to 2 gives 320, exactly 256 plus 64. For arbitrary n, multiplying the proposed sum by one minus one-quarter leaves the first term minus the next omitted term, as required by cancellation.', 'n-க்கு 2 எனப் பிரதியிட்டால் 320. அது சரியாக 256-உம் 64-உம் சேர்ந்த கூடுதல். எந்த n-க்கும் கிடைத்த கூடுதலை ஒன்றிலிருந்து நான்கில் ஒன்று கழித்த மதிப்பால் பெருக்கினால், முதல் உறுப்பிலிருந்து அடுத்து விடுபட்ட உறுப்பைக் கழித்த மதிப்பு கிடைக்கும்.'],
+      [stage([0], 1, 'Find the quarter ratio', 'நான்கில் ஒரு பங்கு விகிதத்தைக் காண்க'), stage([1, 2], 1, 'Find the finite sum formula', 'முடிவுறு கூடுதல் சூத்திரத்தைக் காண்க')]
+    ),
+    'c10-2-ex2-8-q2': progression(
+      ['The progression starts with 5 and the next entries are 15 and 45. The requested quantity is the total of six terms, including each of the first five terms as well.', 'தொடர்வரிசை 5-இல் தொடங்குகிறது. அடுத்த உறுப்புகள் 15, 45. ஆறு உறுப்புகளின் கூடுதலே தேவை. ஆறாம் உறுப்பின் மதிப்பு மட்டும் போதாது.'],
+      ['Find the multiplier from adjacent terms and use it in the six-term sum formula with 5 as the first term.', 'அடுத்தடுத்த உறுப்புகளிலிருந்து பெருக்கியைக் காண்க. முதல் உறுப்பு 5 என வைத்து, அந்தப் பெருக்கியை ஆறு உறுப்புகளின் கூடுதல் சூத்திரத்தில் பயன்படுத்துக.'],
+      ['Directly add 5, 15, 45, 135, 405 and 1215. Their sum is 1820, agreeing with the formula.', '5, 15, 45, 135, 405, 1215 ஆகியவற்றை நேரடியாகக் கூட்டுக. அவற்றின் கூடுதல் 1820. அது சூத்திர விடையுடன் பொருந்துகிறது.'],
+      [stage([0], 1, 'Identify the first term, ratio and count', 'முதல் உறுப்பு, விகிதம், உறுப்பெண்ணிக்கை ஆகியவற்றைக் காண்க'), stage([1], 1, 'Evaluate the six-term sum', 'ஆறு உறுப்புகளின் கூடுதலைக் காண்க')],
+      {0: {math: display(String.raw`a=5,\quad r=\dfrac{15}{5}=3,\quad n=6`, 'a = 5. r = 15/5 = 3. n = 6.')}}
+    ),
+    'c10-2-ex2-8-q3': progression(
+      ['The ratio and the six-term total are known, while the initial amount is unknown. Every term is a known multiple of that unknown first term.', 'பொது விகிதமும் ஆறு உறுப்புகளின் கூடுதலும் தெரியும். முதல் உறுப்பு தெரியாது. ஒவ்வொரு உறுப்பும் தெரியாத முதல் உறுப்பின் தெரிந்த மடங்காகும்.'],
+      ['The finite geometric sum gives a single multiplier of the first term. Divide the stated total by that multiplier after evaluating it with the known ratio.', 'முடிவுறு பெருக்குத் தொடரின் கூடுதல் முதல் உறுப்பிற்கான ஒரே பெருக்கியைத் தருகிறது. தெரிந்த விகிதத்தைப் பயன்படுத்தி அந்தப் பெருக்கியைக் கண்ட பின், கொடுக்கப்பட்ட மொத்தத்தை அதனால் வகுக்கவும்.'],
+      ['The direct six-term list starting at 12 is 12, 60, 300, 1500, 7500 and 37,500. Adding gives the required 46,872.', '12-இல் தொடங்கும் நேரடியான ஆறு உறுப்புகள் 12, 60, 300, 1500, 7500, 37,500. அவற்றைக் கூட்டினால் வேண்டிய 46,872 கிடைக்கிறது.'],
+      [stage([0], 1, 'Write the total as a multiple of the first term', 'மொத்தத்தை முதல் உறுப்பின் மடங்காக எழுதுக'), stage([1], 1, 'Isolate and find the first term', 'முதல் உறுப்பைத் தனியாக்கிக் காண்க')]
+    ),
+    'c10-2-ex2-8-q4': progression(
+      ['These are two separate infinite series. To use the infinite geometric sum, the magnitude of each ratio must be less than one.', 'இவை இரு தனித்தனி முடிவிலாத் தொடர்கள். முடிவிலாப் பெருக்குத் தொடரின் கூடுதலைப் பயன்படுத்த ஒவ்வொரு விகிதத்தின் அளவும் ஒன்றைவிடச் சிறியதாக இருக்க வேண்டும்.'],
+      ['Compute the ratios from neighboring terms. Once each ratio is confirmed smaller than one, divide each first term by one minus its own ratio.', 'அடுத்தடுத்த உறுப்புகளிலிருந்து பொது விகிதங்களைக் கணக்கிடுக. ஒவ்வொரு விகிதமும் ஒன்றைவிடச் சிறியது என்பதை உறுதிசெய்த பின், முதல் உறுப்பை ஒன்றிலிருந்து அதற்குரிய விகிதத்தைக் கழித்த மதிப்பால் வகுக்கவும்.'],
+      ['For each proposed sum, subtract its ratio times itself. The remaining value must be the first term. This gives 9 from 13.5 in the first series and 21 from 63 in the second.', 'கிடைத்த ஒவ்வொரு கூடுதலிலிருந்தும் அதன் பொது விகித மடங்கைக் கழிக்கவும். எஞ்சுவது முதல் உறுப்பாக இருக்க வேண்டும். முதல் தொடரில் 13.5-இலிருந்து 9, இரண்டாம் தொடரில் 63-இலிருந்து 21 கிடைக்கின்றன.'],
+      [stage([0], 1, 'Check both convergence ratios', 'இரு குவிவு விகிதங்களையும் சோதிக்கவும்'), stage([1], 1, '(i) Find the first infinite sum', '(i) முதல் முடிவிலாக் கூடுதலைக் காண்க'), stage([2], 1, '(ii) Find the second infinite sum', '(ii) இரண்டாம் முடிவிலாக் கூடுதலைக் காண்க')],
+      {0: {math: display(String.raw`r_1=\dfrac39=\dfrac13,\quad r_2=\dfrac{14}{21}=\dfrac23`, 'r₁ = 3/9 = 1/3. r₂ = 14/21 = 2/3.')}}
+    ),
+    'c10-2-ex2-8-q5': progression(
+      ['A convergent infinite progression begins at 8 and has a given total of thirty-two thirds. Its ratio is unknown but must have magnitude below one.', 'குவியும் முடிவிலாப் பெருக்குத் தொடர்வரிசை 8-இல் தொடங்குகிறது. அதன் மொத்தம் முப்பத்திரண்டை மூன்றால் வகுத்த மதிப்பு. அதன் விகிதம் தெரியாது. ஆனால் அதன் அளவு ஒன்றைவிடக் குறைய வேண்டும்.'],
+      ['Set the infinite sum formula equal to the given total. Rearrange to obtain one minus the ratio, then subtract that value from one.', 'முடிவிலாக் கூடுதல் சூத்திரத்தைக் கொடுக்கப்பட்ட மொத்தத்திற்குச் சமமாக்குக. ஒன்றிலிருந்து விகிதத்தைக் கழித்த மதிப்பைத் தனியாக்கி, கிடைத்த மதிப்பை ஒன்றிலிருந்து கழிக்கவும்.'],
+      ['A ratio of one-quarter is strictly between zero and one. Substituting it back makes the denominator three-quarters, and dividing 8 by that value gives the original total.', 'நான்கில் ஒரு பங்கு பூச்சியத்திற்கும் ஒன்றிற்கும் நடுவில் உள்ளது. அதனை மீண்டும் பிரதியிட்டால் பகுதி நான்கில் மூன்று பங்கு. 8-ஐ அதனால் வகுத்தால் கொடுக்கப்பட்ட மொத்தம் கிடைக்கிறது.'],
+      [stage([0, 1], 2, 'Solve and check the convergent ratio', 'விகிதத்தைக் கண்டறிந்து குவிவைச் சரிபார்க்கவும்')]
+    ),
+    'c10-2-ex2-8-q6-i': progression(
+      ['The k-th term has k copies of the digit 4 after the point. The terms themselves do not share a constant ratio, so first rewrite them.', 'k-ஆம் உறுப்பில் தசமப் புள்ளிக்குப் பிறகு k நான்குகள் உள்ளன. உறுப்புகளுக்கு மாறாத பொது விகிதம் இல்லை. எனவே முதலில் அவற்றை வேறொரு வடிவில் எழுதுக.'],
+      ['Replace the repeated fours with repeated nines multiplied by four ninths. Each repeated-nine decimal is one minus a reciprocal power of 10. The constant ones add directly, and the remaining powers form a geometric series.', 'மீண்டும் வரும் நான்குகளுக்குப் பதிலாக மீண்டும் வரும் ஒன்பதுகளின் ஒன்பதில் நான்கு பங்கைப் பயன்படுத்துக. ஒவ்வொரு ஒன்பது தசமமும் ஒன்றிலிருந்து 10-இன் தலைகீழ் அடுக்கைக் கழித்த வடிவம். ஒன்றுகளை நேரடியாகக் கூட்டலாம். மீதமுள்ள அடுக்குகள் பெருக்குத் தொடராக உள்ளன.'],
+      ['With one term, the formula returns 0.4. With two terms it returns 0.84, the direct sum of 0.4 and 0.44. The difference of two consecutive formula totals is the corresponding repeated-four decimal.', 'ஓர் உறுப்பின் சூத்திர விடை 0.4. இரண்டு உறுப்புகளுக்கு 0.84. அது 0.4, 0.44 ஆகியவற்றின் நேரடிக் கூடுதல். சூத்திரத்தில் அடுத்தடுத்த இரு கூடுதல்களின் வித்தியாசம் உரிய மீண்டும் வரும் நான்கு தசமத்தைத் தருகிறது.'],
+      [stage([0], 1, 'Rewrite the repeated digits using nines', 'மீண்டும் வரும் இலக்கங்களை ஒன்பதுகளால் எழுதுக'), stage([1], 1, 'Separate the geometric series', 'பெருக்குத் தொடரைத் தனியாகப் பிரிக்கவும்'), stage([2], 1, 'Add and simplify the two components', 'இரு பகுதிகளையும் கூட்டிச் சுருக்குக')]
+    ),
+    'c10-2-ex2-8-q6-ii': {
+      ...progression(
+        ['The number of repeated digits increases from one term to the next. The ratios of consecutive terms are not constant, so do not apply the geometric sum to the original list.', 'ஒவ்வோர் அடுத்த உறுப்பிலும் மீண்டும் வரும் இலக்கங்களின் எண்ணிக்கை அதிகரிக்கிறது. அடுத்தடுத்த உறுப்புகளின் விகிதம் மாறுகிறது. எனவே அசல் பட்டியலுக்குப் பெருக்குத் தொடரின் கூடுதல் சூத்திரத்தை நேரடியாகப் பயன்படுத்த முடியாது.'],
+        ['Multiply each term by 3 to turn every 3 into a 9. A string of k nines is one less than the kth power of ten. Sum those powers geometrically, subtract one for each term and divide by 3.', 'ஒவ்வோர் உறுப்பையும் 3 ஆல் பெருக்கினால் ஒவ்வொரு 3-உம் 9 ஆகிறது. k ஒன்பதுகள் கொண்ட எண் பத்தின் k-ஆம் அடுக்கைவிட ஒன்று குறைவு. அவ்வடுக்குகளைப் பெருக்குத் தொடராகக் கூட்டி ஒவ்வோர் உறுப்புக்கும் ஒன்று கழித்துப் பின் 3 ஆல் வகுக்கவும்.'],
+        ['For two terms, the factored formula gives 36, equal to 3 plus 33. For three terms it gives 369. The increase from the two-term sum is exactly 333.', 'இரண்டு உறுப்புகளுக்குச் சூத்திரம் 36-ஐத் தருகிறது. அது 3, 33 ஆகியவற்றின் கூடுதல். மூன்று உறுப்புகளுக்கு 369 கிடைக்கிறது. இரு உறுப்புகளின் கூடுதலிலிருந்து அதிகரித்த மதிப்பு சரியாக 333.'],
+        [stage([0], 2, 'Convert the repeated digits to powers of ten', 'மீண்டும் வரும் இலக்கங்களைப் பத்தின் அடுக்குகளாக மாற்றுக'), stage([1], 2, 'Use the geometric sum on the powers', 'அடுக்குகளுக்குப் பெருக்குத் தொடர் கூடுதலைப் பயன்படுத்துக'), stage([2], 1, 'Simplify and restore the original scale', 'சுருக்கி அசல் அளவை மீட்டெடுக்கவும்')]
+      ),
+      historicalMarks: 5
+    },
+    'c10-2-ex2-8-q7': {
+      ...progression(
+        ['The geometric sum starts at 3 and doubles each time until 1536. The given endpoint must be converted to a number of terms before using the finite formula.', 'பெருக்குத் தொடர் 3-இல் தொடங்கி 1536 வரை ஒவ்வொரு முறையும் இருமடங்காகிறது. முடிவுறு கூடுதல் சூத்திரத்தைப் பயன்படுத்தும் முன் கடைசி உறுப்பிலிருந்து உறுப்புகளின் எண்ணிக்கையைக் காண வேண்டும்.'],
+        ['Divide 1536 by the first term and express the quotient as a power of 2. The exponent counts the number of doubling steps, so add one to count the terms. Insert that count into the sum formula.', '1536-ஐ முதல் உறுப்பால் வகுத்து, ஈவை 2-இன் அடுக்காக எழுதுக. அடுக்குக்குறி இருமடங்காகும் படிகளின் எண்ணிக்கை. உறுப்புகளை எண்ண ஒன்று கூட்டுக. அந்த எண்ணிக்கையைக் கூடுதல் சூத்திரத்தில் பிரதியிடுக.'],
+        ['Write the sum and its double one term apart. On subtraction all overlapping terms cancel, leaving twice the last term minus the first term. That gives 3072 minus 3, or 3069.', 'கூடுதலையும் அதன் இருமடங்கையும் ஓர் உறுப்பு இடைவெளியில் எழுதுக. கழிக்கும்போது பொதுவான உறுப்புகள் நீங்கும். கடைசி உறுப்பின் இருமடங்கிலிருந்து முதல் உறுப்பைக் கழித்தது மட்டும் எஞ்சும். அது 3072-இலிருந்து 3-ஐக் கழித்த 3069.'],
+        [stage([0], 2, 'Find the term count from the last term', 'கடைசி உறுப்பிலிருந்து உறுப்பெண்ணிக்கையைக் காண்க'), stage([1], 3, 'Use and evaluate the finite geometric sum', 'முடிவுறு பெருக்குத் தொடரின் கூடுதலைக் கணக்கிடுக')]
+      ),
+      historicalMarks: 5
+    },
+    'c10-2-ex2-8-q8': progression(
+      ['Kumar’s four letters form the first round. Each later round has four times as many letters. The Tamil wording explicitly asks for the total expense through round eight, including earlier rounds.', 'குமாரின் நான்கு கடிதங்கள் முதல் நிலை. ஒவ்வோர் அடுத்த நிலையிலும் கடிதங்களின் எண்ணிக்கை நான்கு மடங்காகிறது. தமிழ் வினா முந்தைய நிலைகளையும் சேர்த்து எட்டாம் நிலை வரையிலான மொத்தச் செலவைக் கேட்கிறது.'],
+      ['Add the counts for all eight rounds using the finite geometric formula. Then multiply the total letters by the postage per letter.', 'எட்டு நிலைகளின் கடித எண்ணிக்கைகளையும் முடிவுறு பெருக்குத் தொடர் சூத்திரத்தைப் பயன்படுத்திக் கூட்டுக. பின் மொத்தக் கடித எண்ணிக்கையைக் கடிதம் ஒன்றின் அஞ்சல் செலவால் பெருக்குக.'],
+      ['Directly adding the eight powers of 4 from 4 to 65,536 gives 87,380 letters. Round eight alone costs ₹131,072. Adding ₹43,688 for the previous seven rounds gives the requested cumulative ₹174,760.', '4 முதல் 65,536 வரை 4-இன் எட்டு அடுக்குகளை நேரடியாகக் கூட்டினால் 87,380 கடிதங்கள். எட்டாம் நிலை மட்டும் ₹131,072 செலவாகும். முந்தைய ஏழு நிலைகளின் செலவு ₹43,688-ஐச் சேர்த்தால் வேண்டிய மொத்தச் செலவு ₹174,760.'],
+      [stage([0], 1, 'Identify the mailing count progression', 'கடித எண்ணிக்கைகளின் தொடர்வரிசையைக் காண்க'), stage([1], 1, 'Add all eight rounds', 'எட்டு நிலைகளின் எண்ணிக்கைகளையும் கூட்டுக'), stage([2], 1, 'Convert the letter count to cost', 'கடித எண்ணிக்கையிலிருந்து செலவைக் காண்க')]
+    ),
+    'c10-2-ex2-8-q9': progression(
+      ['The bar marks all three digits 123 as a repeating block. Every later copy of the block moves three decimal places to the right.', 'மேற்கோடு 123 என்ற மூன்று இலக்கத் தொகுதியும் மீண்டும் வருவதைக் குறிக்கிறது. அந்தத் தொகுதியின் ஒவ்வொரு அடுத்த நகலும் மூன்று தசம இடங்கள் வலப்புறம் நகரும்.'],
+      ['Break the decimal into contributions from each copy of the block. Those contributions form an infinite geometric series with ratio one-thousandth. Find its sum and reduce the fraction.', 'ஒவ்வொரு இலக்கத் தொகுதியின் பங்களிப்பாகத் தசம எண்ணைப் பிரிக்கவும். அவை ஆயிரத்தில் ஒன்று என்ற விகிதமுள்ள முடிவிலாப் பெருக்குத் தொடராக அமைகின்றன. அதன் கூடுதலைக் கண்டு பின்னத்தைச் சுருக்குக.'],
+      ['To check without a series, call the decimal z and multiply by 1000. Subtracting the original decimal cancels the repeated tail and leaves 123. Thus 999 times z is 123, which reduces to the same fraction.', 'தொடர் இல்லாமல் சரிபார்க்கத் தசம எண்ணை z என வைத்து 1000 ஆல் பெருக்குக. அசல் தசம எண்ணைக் கழித்தால் மீண்டும் வரும் இறுதிப் பகுதி நீங்கி 123 எஞ்சுகிறது. எனவே z-இன் 999 மடங்கு 123. இதனைச் சுருக்கினாலும் அதே பின்னம் கிடைக்கிறது.'],
+      [stage([0, 1], 1, 'Separate the repeated three-digit blocks', 'மீண்டும் வரும் மூவிலக்கத் தொகுதிகளைப் பிரிக்கவும்'), stage([2], 1, 'Find and reduce the infinite sum', 'முடிவிலாக் கூடுதலைக் கண்டுச் சுருக்குக')]
+    ),
+    'c10-2-ex2-8-q10': progression(
+      ['Each parenthesis has terms of one total degree, with increasing powers of y and decreasing powers of x. The written fractions on the right require x and y each different from 1.', 'ஒவ்வொரு அடைப்புக்குறியிலும் ஒரே மொத்தப் படியுடைய உறுப்புகள் உள்ளன. y-இன் அடுக்குகள் அதிகரிக்கவும் x-இன் அடுக்குகள் குறையவும் செய்கின்றன. வலப்பக்கத்தில் எழுதிய பின்னங்களுக்கு x, y இரண்டும் 1-இலிருந்து வேறுபட வேண்டும்.'],
+      ['Multiply each parenthesis first by x and then by negative y. The internal mixed terms cancel pairwise. The surviving pure powers produce two separate finite geometric sums, which can be subtracted.', 'ஒவ்வொரு அடைப்புக்குறியையும் முதலில் x-ஆலும் பின் எதிர்ம y-ஆலும் பெருக்குக. உள்ளே உள்ள கலப்பு உறுப்புகள் சோடியாக நீங்குகின்றன. எஞ்சிய தனித்த அடுக்குகள் இரு முடிவுறு பெருக்குத் தொடர்களைத் தருகின்றன. அவற்றைக் கூட்டிய பின் கழிக்கலாம்.'],
+      ['For one term the right side reduces to x squared minus y squared, equal to x minus y times x plus y. More generally the difference between consecutive right-side sums is the next difference of pure powers, matching the cancellation at each index.', 'ஓர் உறுப்புக்கு வலப்பக்கம் x-இன் வர்க்கத்திலிருந்து y-இன் வர்க்கத்தைக் கழித்ததாகச் சுருங்கும். அது x கழித்தல் y, x கூட்டல் y ஆகியவற்றின் பெருக்கலுக்குச் சமம். பொதுவாக அடுத்தடுத்த வலப்பக்கக் கூடுதல்களின் வித்தியாசம் அடுத்த தனித்த அடுக்குகளின் வித்தியாசமாகும். ஒவ்வோர் இடத்திலும் நீக்கப்படும் உறுப்புகளுடன் இது பொருந்துகிறது.'],
+      [stage([0], 2, 'Cancel mixed powers in each bracket', 'ஒவ்வோர் அடைப்புக்குறியிலும் கலப்பு அடுக்குகளை நீக்குக'), stage([1], 1, 'Separate the two geometric series', 'இரு பெருக்குத் தொடர்களைப் பிரிக்கவும்'), stage([2], 2, 'Evaluate the two finite sums', 'இரு முடிவுறு கூடுதல்களையும் காண்க')],
+      {
+        2: {
+          en: 'For x and y different from 1, use the finite geometric sum for each remaining series. No division by x minus y is needed.',
+          ta: 'x, y இரண்டும் 1-இலிருந்து வேறுபட்டால் எஞ்சிய இரு தொடர்களுக்கும் முடிவுறு பெருக்குத் தொடரின் சூத்திரத்தைப் பயன்படுத்துக. x-இலிருந்து y-ஐக் கழித்த மதிப்பால் வகுக்க வேண்டியதில்லை.'
+        }
+      }
+    ),
+    'c10-2-example-2-52': progression(
+      ['The highest exponent is n, while the first exponent is zero because 1 equals 6 raised to zero. This makes n plus one terms. The textbooks’ printed answer of 6 counts terms, although the prompt asks for the highest exponent.', 'கடைசி அடுக்குக்குறி n. முதல் உறுப்பு 1 என்பது 6-இன் பூச்சிய அடுக்கு என்பதால் முதல் அடுக்குக்குறி பூச்சியம். எனவே n உடன் ஒன்று கூட்டிய எண்ணிக்கையில் உறுப்புகள் உள்ளன. பாடநூலின் 6 என்ற அச்சு விடை உறுப்புகளை எண்ணுகிறது. ஆனால் வினா மிகப்பெரிய அடுக்குக்குறியைக் கேட்கிறது.'],
+      ['Use the geometric sum with n plus one terms and isolate its power of 6. Find the first power that exceeds the resulting bound and subtract one to convert the exponent in the formula to the exponent in the question.', 'n உடன் ஒன்று கூட்டிய எண்ணிக்கையில் உறுப்புகளைக் கொண்ட பெருக்குத் தொடரின் கூடுதலைப் பயன்படுத்துக. 6-இன் அடுக்கைத் தனியாக்கி, கிடைத்த எல்லையைத் தாண்டும் முதல் அடுக்கைக் காண்க. சூத்திர அடுக்குக்குறியை வினாவின் அடுக்குக்குறியாக மாற்ற ஒன்றைக் கழிக்கவும்.'],
+      ['With highest exponent 4 the direct sum is 1555, too small. Including exponent 5 adds 7776 and gives 9331. Every additional term is positive, so the first qualifying exponent is 5.', 'மிகப்பெரிய அடுக்குக்குறி 4 எனில் நேரடிக் கூடுதல் 1555. அது போதாது. அடுக்குக்குறி 5-ஐச் சேர்த்தால் 7776 மேலும் சேர்ந்து 9331 கிடைக்கும். சேர்க்கப்படும் ஒவ்வோர் உறுப்பும் மிகையானது. எனவே பொருந்தும் முதல் அடுக்குக்குறி 5.'],
+      [stage([0], 1, 'Count terms from exponent zero', 'பூச்சிய அடுக்குக்குறியிலிருந்து உறுப்புகளை எண்ணுக'), stage([1, 2], 2, 'Solve the inequality for the least exponent', 'மிகச்சிறிய அடுக்குக்குறிக்கான சமமின்மையைத் தீர்க்கவும்'), stage([3], 1, 'Check the threshold by direct addition', 'எல்லையை நேரடிக் கூடுதலால் சரிபார்க்கவும்')],
+      {
+        0: {
+          en: 'There are n plus one terms. The finite progression starts at 1 and has ratio 6.',
+          ta: 'n உடன் ஒன்று கூட்டிய எண்ணிக்கையில் உறுப்புகள் உள்ளன. முடிவுறு தொடர்வரிசை 1-இல் தொடங்குகிறது. அதன் விகிதம் 6.',
+          math: display(String.raw`a=1,\quad r=6,\qquad S_{n+1}=\dfrac{6^{n+1}-1}{5}`, 'a = 1. r = 6. Sₙ₊₁ = (6ⁿ⁺¹ − 1)/5.')
+        },
+        2: {
+          math: display(String.raw`6^5=7776<25001<46656=6^6\quad\implies\quad n+1\ge6\quad\implies\quad \min n=5`, '6⁵ = 7776 < 25001 < 46656 = 6⁶. n + 1 ≥ 6. The least n is 5.')
+        }
+      }
+    ),
+    'c10-2-example-2-53': progression(
+      ['Savings halve each year. The first six years total ₹7,875, so we must recover the first-year saving rather than find a later yearly amount.', 'ஆண்டுதோறும் சேமிப்பு பாதியாகிறது. முதல் ஆறு ஆண்டுகளின் மொத்தம் ₹7,875. எனவே பிந்தைய ஆண்டின் தொகையை அல்ல, முதல் ஆண்டு சேமிப்பைக் காண வேண்டும்.'],
+      ['Represent each of the six yearly savings as a fraction of the first. The fractions form a finite geometric sum with ratio one-half. Divide the given total by their sum to get the first year.', 'ஆறு ஆண்டுகளின் ஒவ்வொரு சேமிப்பையும் முதல் ஆண்டுச் சேமிப்பின் பின்னமாக எழுதுக. அந்தப் பின்னங்கள் அரை விகிதமுள்ள முடிவுறு பெருக்குத் தொடராக அமைகின்றன. அவற்றின் கூடுதலால் கொடுக்கப்பட்ட மொத்தத்தை வகுத்து முதல் ஆண்டைத் தீர்மானிக்கவும்.'],
+      ['Starting from ₹4,000 and halving successively yields ₹2,000, ₹1,000, ₹500, ₹250 and ₹125. These five terms plus the first year add to ₹7,875 exactly.', '₹4,000-இல் தொடங்கித் தொடர்ந்து பாதியாக்கினால் ₹2,000, ₹1,000, ₹500, ₹250, ₹125 கிடைக்கின்றன. இந்த ஐந்து உறுப்புகளுடன் முதல் ஆண்டைச் சேர்த்துக் கூட்டினால் சரியாக ₹7,875.'],
+      [stage([0, 1], 2, 'Model the six yearly savings', 'ஆறு ஆண்டுகளின் சேமிப்பு மாதிரியை அமைக்கவும்'), stage([2], 1, 'Solve for the first-year amount', 'முதல் ஆண்டு சேமிப்புத் தொகையைக் காண்க')],
+      {0: {en: 'Let the first-year saving be a. The ratio is one-half and the six-year sum is 7875 rupees.', ta: 'முதல் ஆண்டு சேமிப்பை a என்க. விகிதம் அரை. ஆறு ஆண்டுகளின் கூடுதல் 7875 ரூபாய்.'}}
+    ),
     'c10-2-example-2-6': {
       historicalMarks: 5,
       working: {

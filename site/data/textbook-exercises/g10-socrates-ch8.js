@@ -1166,4 +1166,142 @@ Object.assign(window.TriggleG10SocratesChapter8['c10-8-ex8-3-q6-ii'], {
       ['Read the two means and their corresponding variances from the table.', 'அட்டவணையில் இரு சராசரிகளையும் அவற்றிற்குரிய விலக்க வர்க்கச் சராசரிகளையும் வாசிக்கவும்.'], [[1, 0], [1, 1], [1, 2], [1, 3]]
     )
   });
+
+  Object.assign(window.TriggleG10SocratesChapter8, {
+    'c10-8-example-8-17': example(
+      ["Read each path from the root to a leaf as a pair. The first number comes from the first die and the second number comes from the second die.",
+       "மரத்தின் தொடக்கத்திலிருந்து இறுதிவரை செல்லும் ஒவ்வொரு பாதையையும் ஓர் இணையாக வாசிக்கவும். முதல் எண் முதல் பகடைக்கும் இரண்டாம் எண் இரண்டாம் பகடைக்கும் உரியது."],
+      ["Make six first-die branches. From each branch draw six labelled second-die branches and list the pairs in six rows.",
+       "முதல் பகடைக்கு ஆறு கிளைகளை வரைக. ஒவ்வொன்றிலிருந்தும் இரண்டாம் பகடைக்கான ஆறு பெயரிட்ட கிளைகளை வரைந்து, இணைகளை ஆறு வரிசைகளாக எழுதுக."],
+      ["A six-by-six table gives the same list. For example the path 2 then 5 gives (2,5), and the distinct path 5 then 2 gives (5,2).",
+       "ஆறுக்கு ஆறு அட்டவணையும் இதே பட்டியலைத் தரும். 2-க்குப் பின் 5 வரும் பாதை (2,5) ஆகும். 5-க்குப் பின் 2 வரும் வேறு பாதை (5,2) ஆகும்."],
+      ["Start with one branch for each of the six faces of the first die.", "முதல் பகடையின் ஆறு முகங்களுக்கும் தலா ஒரு கிளையைத் தொடங்குக."], [[1, 0], [2, 1], [1, 2]]
+    ),
+    'c10-8-example-8-18': example(
+      ["Each of the nine individual balls is equally likely to be drawn. Green is the only other colour in this bag.",
+       "ஒன்பது பந்துகளில் ஒவ்வொன்றும் எடுக்கப்படுவதற்குச் சம வாய்ப்பு உண்டு. இப்பையில் உள்ள மற்ற ஒரே நிறம் பச்சை."],
+      ["Count all balls first. Divide the blue count by that total, then take the complement for the second part.",
+       "முதலில் மொத்தப் பந்துகளை எண்ணுக. நீலப் பந்துகளின் எண்ணிக்கையை மொத்தத்தால் வகுக்கவும். இரண்டாம் பகுதிக்கு நிரப்பு நிகழ்ச்சியைப் பயன்படுத்துக."],
+      ["Count the four green balls directly. Four ninths added to five ninths accounts for all nine possible draws.",
+       "நான்கு பச்சைப் பந்துகளை நேரடியாக எண்ணுக. ஒன்பதில் நான்கு பங்கையும் ஒன்பதில் ஐந்து பங்கையும் கூட்டினால் ஒன்பது வாய்ப்புகளும் கணக்கில் வருகின்றன."],
+      ["Find the total number of balls.", "மொத்தப் பந்துகளின் எண்ணிக்கையைக் காண்க."], [[1, 0], [1, 1], [1, 2]]
+    ),
+    'c10-8-example-8-19': example(
+      ["The dice are distinguished by their positions. Count ordered face pairs for the three conditions on their sum.",
+       "பகடைகளை அவற்றின் இடத்தால் வேறுபடுத்தலாம். முக மதிப்புகளின் கூடுதல் பற்றிய மூன்று நிபந்தனைகளுக்கும் வரிசை இணைகளை எண்ண வேண்டும்."],
+      ["List the pairs for sum 4. For sums above 10, consider 11 and 12 separately. For the third part compare 13 with the largest possible sum.",
+       "கூடுதல் 4 தரும் இணைகளை எழுதுக. 10-ஐவிட அதிகமான கூடுதல்களுக்கு 11, 12 ஆகியவற்றைத் தனித்தனியாகக் கருதுக. மூன்றாம் பகுதியில் 13-ஐ மிகப்பெரிய கூடுதலுடன் ஒப்பிடுக."],
+      ["In the six-by-six table, the sum-4 diagonal contains three entries. The last two sum diagonals contain two and one entries. Every entry has sum at most 12.",
+       "ஆறுக்கு ஆறு அட்டவணையில் கூடுதல் 4 உள்ள மூலைவிட்டத்தில் மூன்று உறுப்புகள் உள்ளன. கடைசி இரு கூடுதல் மூலைவிட்டங்களில் இரண்டு மற்றும் ஓர் உறுப்பு உள்ளன. எல்லா உறுப்புகளின் கூடுதலும் அதிகபட்சம் 12."],
+      ["Count the full sample space of both dice.", "இரு பகடைகளின் முழுக் கூறுவெளியை எண்ணுக."], [[1, 0], [1, 1], [1, 2], [2, 3]], 5
+    ),
+    'c10-8-example-8-20': example(
+      ["Name the coins first and second so that head-tail and tail-head are distinct outcomes.",
+       "தலை-பூ, பூ-தலை ஆகியவை வேறு விளைவுகள் என்பதை உணர நாணயங்களை முதல் நாணயம், இரண்டாம் நாணயம் எனக் குறிக்கவும்."],
+      ["List the four equally likely ordered results and select the two with one head and one tail.",
+       "சம வாய்ப்புள்ள நான்கு வரிசை விளைவுகளையும் எழுதி, ஒரு தலையும் ஒரு பூவும் உள்ள இரண்டைத் தேர்ந்தெடுக்கவும்."],
+      ["Both-heads and both-tails account for two outcomes. Their complement also has probability one half.",
+       "இரு தலைகளும் இரு பூக்களும் சேர்ந்து இரண்டு விளைவுகள். அவற்றின் நிரப்பு நிகழ்ச்சியின் நிகழ்தகவும் அரை."],
+      ["Write the four ordered coin outcomes.", "நாணயங்களின் நான்கு வரிசை விளைவுகளையும் எழுதுக."], [[1, 0], [1, 1]], 2
+    ),
+    'c10-8-example-8-21': example(
+      ["Each complete week contributes one Saturday. Use the textbook model in which the seven possible starting weekdays have equal probability.",
+       "ஒவ்வொரு முழு வாரமும் ஒரு சனிக்கிழமையைத் தரும். ஏழு தொடக்கக் கிழமைகளுக்கும் சம வாய்ப்பு என்ற பாடநூல் மாதிரியைப் பயன்படுத்துக."],
+      ["Divide 366 by seven and list the starting weekdays for which Saturday lies among the two extra days.",
+       "366-ஐ ஏழால் வகுக்கவும். மீதமுள்ள இரண்டு நாட்களில் சனிக்கிழமை வரும் தொடக்கக் கிழமைகளை எழுதுக."],
+      ["If the year starts on Friday or Saturday, one extra day is Saturday. None of the five other starting weekdays gives an extra Saturday.",
+       "ஆண்டு வெள்ளி அல்லது சனியில் தொடங்கினால் மீதமுள்ள நாட்களில் ஒன்று சனி. மற்ற ஐந்து தொடக்கக் கிழமைகளிலும் கூடுதலாகச் சனி வராது."],
+      ["Count the weeks and the days left over.", "முழு வாரங்களையும் மீதமுள்ள நாட்களையும் எண்ணுக."], [[1, 0, 1], [1, 2]], 2
+    ),
+    'c10-8-example-8-22': example(
+      ["One outcome contains both the face of the die and the face of the coin. Both conditions must hold for that outcome.",
+       "ஒரு விளைவில் பகடையின் முகமும் நாணயத்தின் முகமும் உள்ளன. அவ்விளைவுக்கு இரு நிபந்தனைகளும் பொருந்த வேண்டும்."],
+      ["Branch first by the six die faces and then by head or tail. Keep the head leaf under each odd face.",
+       "முதலில் பகடையின் ஆறு முகங்களாகவும் பின்னர் தலை அல்லது பூ எனவும் கிளை பிரிக்கவும். ஒவ்வோர் ஒற்றை முகத்தின் கீழும் தலை வரும் கிளையைத் தேர்ந்தெடுக்கவும்."],
+      ["Half the die faces are odd and the independent coin shows head half the time. The product is one quarter.",
+       "பகடை முகங்களில் பாதி ஒற்றை எண்கள். சார்பற்ற நாணயத்தில் தலை வருவதற்கும் அரை வாய்ப்பு. இவற்றின் பெருக்கல் கால்பங்கு."],
+      ["Write the sample space using the tree branches.", "மரக்கிளைகளைப் பயன்படுத்திக் கூறுவெளியை எழுதுக."], [[1, 0], [1, 1]], 2
+    ),
+    'c10-8-example-8-23': example(
+      ["The unknowns are counts of red and black balls. Each colour probability has the same positive denominator, the total ball count.",
+       "சிவப்பு மற்றும் கருப்புப் பந்துகளின் எண்ணிக்கைகள் தெரியாதவை. ஒவ்வொரு நிற நிகழ்தகவுக்கும் நேர்மமான ஒரே பகுதி, அதாவது மொத்தப் பந்து எண்ணிக்கை, உள்ளது."],
+      ["Let red be x and black be twice x. Use the ratio of green to red probabilities to solve for x, then find the two requested counts.",
+       "சிவப்புப் பந்துகளின் எண்ணிக்கையை x எனவும் கருப்பை அதன் இருமடங்கு எனவும் கொள்க. பச்சை, சிவப்பு நிகழ்தகவுகளின் விகிதத்திலிருந்து x-ஐக் கண்டு கேட்ட இரு எண்ணிக்கைகளையும் பெறுக."],
+      ["Counts 6 green, 2 red and 4 black sum to 12. Green is three times red and black is twice red, as required.",
+       "6 பச்சை, 2 சிவப்பு, 4 கருப்பு ஆகியவை சேர்ந்து 12. கேட்டபடி பச்சை சிவப்பின் மும்மடங்கும் கருப்பு சிவப்பின் இருமடங்கும் ஆகும்."],
+      ["Write each colour count and the total in terms of x.", "ஒவ்வொரு நிறத்தின் எண்ணிக்கையையும் மொத்தத்தையும் x-ஐக் கொண்டு எழுதுக."], [[1, 0], [2, 1], [1, 2]]
+    ),
+    'c10-8-example-8-24': example(
+      ["Each of the 12 labels is equally likely. Classify the labels by divisibility and keep 1 separate from both primes and composites.",
+       "12 எண்களுக்கும் சம வாய்ப்பு. வகுபடும் தன்மையைப் பொறுத்து எண்களை வகைப்படுத்துக. 1 பகா எண்களிலும் பகு எண்களிலும் சேராது."],
+      ["Count the single label 7. List five primes and six composites, then divide each count by 12.",
+       "7 என்ற ஓர் எண்ணை எண்ணுக. ஐந்து பகா எண்களையும் ஆறு பகு எண்களையும் பட்டியலிடுக. ஒவ்வொரு எண்ணிக்கையையும் 12-ஆல் வகுக்கவும்."],
+      ["The five primes, six composites and the separate label 1 account for every sector. The probabilities of those three groups sum to one.",
+       "ஐந்து பகா எண்கள், ஆறு பகு எண்கள் மற்றும் தனியாக 1 சேர்ந்து எல்லாப் பகுதிகளையும் தருகின்றன. இந்த மூன்று குழுக்களின் நிகழ்தகவுகளின் கூடுதல் ஒன்று."],
+      ["Read the 12 outcomes from the spinner.", "சுழல் அட்டையிலிருந்து 12 விளைவுகளையும் வாசிக்கவும்."], [[1, 0], [1, 1], [1, 2], [1, 3]]
+    ),
+    'c10-8-example-8-25': example(
+      ["The given overlap contributes to both individual probabilities. The union counts that overlap once.",
+       "கொடுக்கப்பட்ட வெட்டுப்பகுதி இரு தனி நிகழ்தகவுகளிலும் உள்ளது. சேர்ப்பில் அது ஒருமுறை மட்டும் எண்ணப்படும்."],
+      ["Add the two individual probabilities and subtract the common probability once.",
+       "இரு தனி நிகழ்தகவுகளையும் கூட்டிப் பொது நிகழ்தகவை ஒருமுறை கழிக்கவும்."],
+      ["The disjoint parts are A only 0.28, both 0.09 and B only 0.33. Their sum is 0.70, leaving 0.30 for neither event.",
+       "பொதுவில்லாத பகுதிகள் A மட்டும் 0.28, இரண்டும் 0.09, B மட்டும் 0.33. இவற்றின் கூடுதல் 0.70. எந்த நிகழ்ச்சியும் நிகழாததற்கு 0.30 மீதம்."],
+      ["Identify the two individual probabilities and their overlap.", "இரு தனி நிகழ்தகவுகளையும் அவற்றின் வெட்டுப்பகுதியையும் அடையாளம் காண்க."], [[1, 0], [2, 1]]
+    ),
+    'c10-8-example-8-26': example(
+      ["One selected flower belongs to just one of the three colour groups. Yellow and red are mutually exclusive.",
+       "தேர்ந்தெடுக்கும் ஒரு பூ மூன்று நிறக் குழுக்களில் ஒன்றில்தான் இருக்கும். மஞ்சளும் சிவப்பும் ஒன்றையொன்று விலக்கும் நிகழ்ச்சிகள்."],
+      ["Add the yellow and red counts and divide by the count of all three colours.",
+       "மஞ்சள் மற்றும் சிவப்புப் பூக்களின் எண்ணிக்கைகளைக் கூட்டி, மூன்று நிறப் பூக்களின் மொத்தத்தால் வகுக்கவும்."],
+      ["The only excluded colour is white. Remove its 50 chances out of 200 to obtain 150 out of 200 again.",
+       "விடுபடும் ஒரே நிறம் வெள்ளை. 200 வாய்ப்புகளிலிருந்து அதற்கான 50 வாய்ப்புகளை நீக்கினால் மீண்டும் 200-இல் 150 கிடைக்கும்."],
+      ["Count the total and the two favourable colour groups.", "மொத்தத்தையும் சாதகமான இரு நிறக் குழுக்களையும் எண்ணுக."], [[1, 0], [1, 1]], 2
+    ),
+    'c10-8-example-8-27': example(
+      ["A doublet means that both dice show the same face. The word “or” includes results that meet both conditions.",
+       "இரட்டிப்பு விளைவில் இரு பகடைகளிலும் ஒரே முக மதிப்பு வரும். “அல்லது” என்பது இரு நிபந்தனைகளையும் நிறைவேற்றும் விளைவுகளையும் உள்ளடக்கும்."],
+      ["List the equal-face pairs and the pairs summing to 4. Identify the common pair and remove its duplicate before dividing by 36.",
+       "சம முக இணைகளையும் கூடுதல் 4 தரும் இணைகளையும் எழுதுக. பொது இணையை அடையாளம் கண்டு இருமுறை எண்ணப்பட்டதை ஒருமுறை நீக்கிய பின் 36-ஆல் வகுக்கவும்."],
+      ["Keep all six doublets. Of the sum-4 outcomes, only (1,3) and (3,1) add new pairs. That gives eight distinct results.",
+       "ஆறு சம முக இணைகளையும் எடுத்துக்கொள்ளுங்கள். கூடுதல் 4 தரும் இணைகளில் (1,3), (3,1) மட்டுமே புதியவை. ஆகவே எட்டு வேறுபட்ட விளைவுகள் கிடைக்கின்றன."],
+      ["List the sample size and both event sets.", "கூறுவெளி எண்ணிக்கையையும் இரு நிகழ்ச்சிகளின் கணங்களையும் எழுதுக."], [[2, 0], [1, 1], [2, 2]], 5
+    ),
+    'c10-8-example-8-28': example(
+      ["The first part counts at least one event. The second part asks for neither event, the complement of that union.",
+       "முதல் பகுதி குறைந்தது ஒரு நிகழ்ச்சியைக் கணக்கிடுகிறது. இரண்டாம் பகுதி எந்த நிகழ்ச்சியும் நிகழாததைக் கேட்கிறது. அது சேர்ப்பின் நிரப்பு நிகழ்ச்சி."],
+      ["Compute the union by subtracting the overlap once. Subtract the resulting probability from one for the second answer.",
+       "வெட்டுப்பகுதியை ஒருமுறை கழித்துச் சேர்ப்பைக் கணக்கிடவும். இரண்டாம் விடைக்கு அந்த நிகழ்தகவை ஒன்றிலிருந்து கழிக்கவும்."],
+      ["The disjoint parts A only, both, B only and neither have probabilities 1/8, 1/8, 3/8 and 3/8 respectively. All four sum to one.",
+       "A மட்டும், இரண்டும், B மட்டும், இரண்டும் இல்லை என்ற தனித்தனி பகுதிகளின் நிகழ்தகவுகள் முறையே 1/8, 1/8, 3/8, 3/8. நான்கின் கூடுதல் ஒன்று."],
+      ["Record the three given probabilities.", "கொடுக்கப்பட்ட மூன்று நிகழ்தகவுகளையும் எழுதுக."], [[1, 0], [1, 1], [1, 2]]
+    ),
+    'c10-8-example-8-29': example(
+      ["There are 100 equally likely door numbers. Some numbers satisfy two or all three of the even, square and cube conditions.",
+       "சம வாய்ப்புள்ள 100 கதவு எண்கள் உள்ளன. சில எண்கள் இரட்டை எண், முழு வர்க்கம், முழு கன எண் ஆகிய நிபந்தனைகளில் இரண்டையோ மூன்றையுமோ நிறைவேற்றுகின்றன."],
+      ["Count each set, then each pairwise intersection. Subtract the pairwise overlaps and add back the triple overlap before dividing by 100.",
+       "ஒவ்வொரு கணத்தையும் பின்னர் இரு கணங்களின் வெட்டுகளையும் எண்ணுக. இரட்டைப் பொது எண்ணிக்கைகளைக் கழித்து மும்மைப் பொது எண்ணிக்கையை மீண்டும் கூட்டிய பின் 100-ஆல் வகுக்கவும்."],
+      ["Count all 50 evens first, then the five odd squares. Among the odd cubes, 1 is already included, so only 27 adds another door. The total is 56.",
+       "முதலில் 50 இரட்டை எண்களையும் பின்னர் ஐந்து ஒற்றை வர்க்க எண்களையும் எண்ணுக. ஒற்றை கன எண்களில் 1 ஏற்கெனவே உள்ளது. 27 மட்டும் கூடுதலாகச் சேர்கிறது. மொத்தம் 56."],
+      ["List the three sets or their counts before finding the overlaps.", "வெட்டுகளைக் காணும் முன் மூன்று கணங்களையோ அவற்றின் எண்ணிக்கைகளையோ எழுதுக."], [[2, 0], [2, 1], [2, 2]]
+    ),
+    'c10-8-example-8-30': example(
+      ["The 18 students in both groups are included in both printed group counts. “Exactly one” is the union of the two separate one-group regions.",
+       "இரு குழுக்களிலும் உள்ள 18 மாணவர்கள் கொடுக்கப்பட்ட இரு குழு எண்ணிக்கைகளிலும் அடங்குவர். “ஒன்றில் மட்டும்” என்பது தனித்தனி இரு ஒரு குழுப் பகுதிகளின் சேர்ப்பு."],
+      ["Subtract 18 from each group count and divide each result by 50. Then add those two probabilities because the regions are disjoint.",
+       "ஒவ்வொரு குழு எண்ணிக்கையிலிருந்தும் 18-ஐக் கழித்து, கிடைக்கும் மதிப்பை 50-ஆல் வகுக்கவும். இரு பகுதிகளும் ஒன்றையொன்று விலக்குவதால் அவற்றின் நிகழ்தகவுகளைக் கூட்டுக."],
+      ["The four regions contain 10 NCC only, 18 both, 12 NSS only and 10 neither. Their counts add to 50, and exactly one has 22 students.",
+       "நான்கு பகுதிகளில் NCC மட்டும் 10, இரண்டும் 18, NSS மட்டும் 12, இரண்டும் இல்லை 10 பேர். மொத்தம் 50 பேர். ஒன்றில் மட்டும் 22 பேர் உள்ளனர்."],
+      ["Set up the class size, each group count and their overlap.", "வகுப்பின் எண்ணிக்கை, ஒவ்வொரு குழுவின் எண்ணிக்கை, பொதுவான எண்ணிக்கை ஆகியவற்றை எழுதுக."], [[1, 0], [1, 1], [1, 2], [1, 3]]
+    ),
+    'c10-8-example-8-31': example(
+      ["The question asks for an upper bound on B. The probability of at least one selection can be at most one.",
+       "கேள்வி B-க்கான மேல் வரம்பைக் கேட்கிறது. குறைந்தது ஒருவர் தேர்வாவதன் நிகழ்தகவு அதிகபட்சம் ஒன்று."],
+      ["Expand the union probability and substitute 0.5 for A and 0.3 for the intersection. Rearrange the inequality for P(B).",
+       "சேர்ப்பு நிகழ்தகவை விரித்து, A-க்கு 0.5-ஐயும் வெட்டுக்கு 0.3-ஐயும் பதிலிடுக. சமனிலியை P(B)-க்காக மாற்றி எழுதுக."],
+      ["The bound is attained with probabilities 0.2 for A only, 0.3 for both and 0.5 for B only. These three numbers total one and B has probability 0.8.",
+       "A மட்டும் 0.2, இரண்டும் 0.3, B மட்டும் 0.5 என இருந்தால் மேல் வரம்பு அடையப்படும். மூன்றின் கூடுதல் ஒன்று. B-ன் நிகழ்தகவு 0.8."],
+      ["Write the given probabilities and the bound on their union.", "கொடுக்கப்பட்ட நிகழ்தகவுகளையும் அவற்றின் சேர்ப்புக்கான வரம்பையும் எழுதுக."], [[1, 0], [1, 1]], 2
+    )
+  });
 })();

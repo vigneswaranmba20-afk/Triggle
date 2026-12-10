@@ -95,69 +95,6 @@ All ten grouped Unit Exercise routes covered. Visually inspected English printed
 
 The cumulative overlay covers 79 learning records. This includes all 74 existing Chapter 1 exercise routes and five of 24 worked examples. The chapter's remaining 19 records are worked examples. Mode, language, and figure regression for the expanded cohort remains pending.
 
-## Exercise 1.2
-
-Additional overlay coverage includes the five existing Question 1–5 routes in Exercise 1.2 (nine printed tasks). Checked the complete English prompt images at printed pp. 9–10 / PDF pp. 15–16, and Tamil printed p. 10 / PDF p. 16. All mathematical data and subpart ordering match. The Tamil runtime uses editorial punctuation, modernized spacing, equivalent wording and an explicit Tamil rendering of “less than 10”. Literal prompt fidelity remains pending.
-
-- Q1: Verified the membership of each complete pair against the Cartesian product. R₁, R₂ and R₄ each have specific counterexamples. All three of R₃'s pairs pass.
-- Q2: Enumerated pairs with both entries between 1 and 45. Squares of 1 through 6 qualify and 7² = 49 fails. The source phrase leaves the direction implicit. The English appendix lists domain first and range second in increasing-square order, matching the solution's pair direction.
-- Q3: Evaluated all six inputs under the given shift and reversed the shift on the resulting range. The historical 2 marks match ECHO March 2026 Q15.
-- Q4: Computed both relations from the published allowed sets and checked the arrow endpoints, plot coordinates and discrete-point counts in the existing source figure. Both plot layouts use independent per-axis scale values as marked.
-- Q5: Mapped each of the 14 employees to the specified salary and checked the ordered-pair roster and salary-to-employee arrow counts of 5, 4, 3 and 2. The English and Tamil salary figures use the same mapping. The example labeled Figure 1.11 on the following textbook page presents a different, reversed employee-to-salary relation and was not used.
-
-This brings the chapter overlay to 37 records, including 32 exercise routes and five examples.
-
-## Exercise 1.3
-
-All ten existing questions covered, preserving the grouped subparts. Compared English printed pp. 13–15 / PDF pp. 19–21 and Tamil printed pp. 14–15 / PDF pp. 20–21. Cross-checked the Fig. 1.16 graph, Fig. 1.17 folded box, and Q10's table against both media. The TRACE section-level page summary lists the opening Tamil page and omits the continuation. Q10(iii–iv) are also on English PDF p. 21. Existing register and route identities are preserved. Canonical bilingual forms have editorial spacing and formatting differences. Literal fidelity remains pending.
-
-- Q1 and Q2: Verified the natural-number mapping and codomain restriction and independently evaluated the four finite inputs in Q2.
-- Q3, Q5, Q6 and Q8: Checked substitutions by independent evaluation, coefficient multiplication and algebra. The quotient in Q5 uses the stated nonzero condition. Q8 has exactly one solution because the equation reduces to a positive constant times a square equal to zero.
-- Q4: Recomputed all requested function readings and the inverse reading using linear interpolation from the four visual vertices. Confirmed the rendered SVG path decodes to those four vertices using its axis scales.
-- Q7: Checked that the SVG net has four equal square corners and a central square of dimensions reduced by twice the corner width. Independent expansion gives the displayed cubic. A nondegenerate open box requires strictly positive cut size and base dimensions.
-- Q9: Confirmed the units, nonnegative elapsed time, and the direct proportionality from constant speed.
-- Q10: Recomputed the affine coefficients using arithmetic in tenths of an inch. Independently confirmed all four table values and the forward and inverse predictions. The English book calls the measurement “forehand”. The explanatory prose uses “forearm” for the same measured length, while the original prompt and table remain intact.
-
-This brings the chapter overlay to 47 records, including 42 exercise routes and five examples.
-
-## Exercise 1.4
-
-All twelve existing routes covered. Checked English printed pp. 24–25 / PDF pp. 30–31 and Tamil printed pp. 26–27 / PDF pp. 32–33. Tamil Q11–12 continue on p. 33 beyond the TRACE page summary. Verified panel shapes, all grouped subparts, the strict and inclusive endpoint conditions in Q9–10 and temperature units in Q12. The canonical prompt formatting and legacy wording differ in places from the printed source. Literal fidelity remains pending.
-
-- Q1: Rechecked vertical lines against reconstructed SVG curve paths. Panels (i) and (iii) have repeated x-values across distinct heights. For (ii), the successive quadratic control x-coordinates increase, including the reflected control point. Panel (iv) rises along a nonvertical straight line. The Tamil caption for this preserved exercise SVG mentions Fig. 1.18, which is actually the worked-example figure reference. The exercise itself has four unnumbered panels. Caption repair remains pending.
-- Q2–3: Recomputed all output pairs and checked the English and Tamil SVG graph points and both table rows. Existing arrow figures remain available.
-- Q4–8: Independently checked equal-output equations, exact counterexamples, the range of the cube mapping and both onto affine assignments.
-- Q9–10: Evaluated each input in its specified branch, including boundary values 2 and 6 in Q10. Verified the nonzero denominator and reduced fraction by exact cross multiplication.
-- Q11: The proof uses nonnegative elapsed time and positive gravitational acceleration as a physical magnitude. The quadratic would not be injective if the input domain were all real times.
-- Q12: Confirmed three direct conversions and both inverse/equal-reading calculations using tenths of a degree.
-- ECHO verified the complete five-mark Q2 and Q10 matches. These scores are used without changing existing examination tags.
-
-This brings the chapter overlay to 59 records, including 54 exercise routes and five examples.
-
-## Exercise 1.5
-
-All ten existing routes covered. Checked English printed pp. 31–32 / PDF pp. 37–38 and Tamil printed pp. 32–33 / PDF pp. 38–39. Verified all printed subparts and the order of the functions in every composition. The canonical prompts reorganize some printed punctuation and grouped parts. Literal fidelity remains pending.
-
-- Q1: Compared each composition on allowed inputs and independently checked denominator restrictions in part (ii). The different domains alone distinguish the functions in that part.
-- Q2–4: Checked both affine commutation values, the inverse-function cancellation and both solutions to the quadratic composition. The verified complete ECHO appearance supplies two marks for Q4.
-- Q5: The reverse composition may have a domain smaller than B because the problem supplies no assumption that every square from B lies in A. The existing solution correctly uses inputs in B whose squares lie in A. The printed key's natural-number range is recovered when A, B and C are all the natural numbers. Checked both directions on explicit finite examples.
-- Q6–7: Checked the repeated polynomial compositions, the strictly increasing fifth power and the counterexamples for the two even powers.
-- Q8: Confirmed the three symbolic groupings lead to the same ordered chain. An ECHO five-mark question matches only textbook part (i). The grouped student route receives practice marks and retains the historical subpart tag.
-- Q9–10: Confirmed each given integer pair, the constant slope, and expansion of the weighted input for the superposition identity.
-
-This brings the chapter overlay to 69 records, including 64 exercise routes and five examples.
-
-## Unit Exercise 1
-
-All ten grouped Unit Exercise routes covered. Visually inspected English printed pp. 33–34 / PDF pp. 39–40 and Tamil printed pp. 34–35 / PDF pp. 40–41. The correct Tamil question pages are 40–41. The TRACE manifest lists 41–42, where p. 42 contains an ICT activity. Checked the complete ordered-pair data, all radical nesting, conditions and subpart order. The existing canonical formatting and combined subpart presentation differ from the printed source. Literal fidelity remains pending.
-
-- Q1–2: Recomputed both independent factorizations, substituted every combination of the allowable coordinate values and compared the Cartesian square minus the two given pairs.
-- Q3–5: Recomputed the piecewise evaluations at and away from the boundary, enumerated the highest prime divisor for each of 9–17 and checked the bounds on all three radicands. The domain includes both endpoints because all three roots stay real there.
-- Q6–7: Checked the two equal compositions and the proper subset inclusion by Cartesian enumeration.
-- Q8–10: Checked the two independent exclusions for the repeated fractional function, the composed fraction under both orders asked, and the four formula domains. In Q8, 0 becomes −1 after the first application. The second application is therefore undefined, as required.
-
-The cumulative overlay covers 79 learning records. This includes all 74 existing Chapter 1 exercise routes and five of 24 worked examples. The chapter's remaining 19 records are worked examples. Mode, language, and figure regression for the expanded cohort remains pending.
-
 ## Remaining Chapter 1 worked examples
 
 All 19 remaining worked examples are included. Matched paired 2025 source page images, including continuations. The source question identities, mathematical values, diagrams and original site wording are preserved. A visually compared prompt can still have literal wording differences.
