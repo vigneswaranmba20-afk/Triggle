@@ -63,3 +63,9 @@ Reviewed both source pages in each medium. English printed pp. 322–323 (PDF pp
 | Q12–Q13 | Enumerated the 36 independent ordered weekday pairs and the eight fair coin sequences. The weekday counts are 6, 30 and 10. The payout counts are 1, 6 and 1. |
 
 All 29 routes have bilingual overlays. The original figure assets are retained. The source assumptions about ordering, coin fairness, uniformly distributed landing and independent weekday choices are explicit in the explanations.
+
+## Worked Examples 8.4–8.8
+
+Inspected English printed pp. 306–309 (PDF pp. 312–315) and Tamil printed pp. 314–318 (PDF pp. 320–324), including the solution continuations. The direct centred sums for Examples 8.4, 8.7 and 8.8 are 56, 1050 and 30 respectively. A direct raw square sum gives 1401.22 for 8.5 and 13333 for 8.6. These checks independently recover the displayed variances.
+
+Example 8.5 rounds to 2.9 cm to one decimal place. Example 8.7 gives 11.46 when rounded at the end. Both printed books show 11.45 after rounding the coded standard deviation to 2.29 before multiplying by five. Both conventions are explained using the same exact radical. No historical total applies to these five routes.

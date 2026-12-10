@@ -1023,3 +1023,61 @@ Object.assign(window.TriggleG10SocratesChapter8['c10-8-ex8-3-q6-ii'], {
     }
   }
 });
+
+(() => {
+  'use strict';
+  const both = ([en, ta]) => ({ en, ta });
+  const standardDeviation = (understand, plan, verify, opening, marks) => ({
+    understand: both(understand), plan: both(plan), verify: both(verify),
+    stages: marks.map((m, index) => ({ marks: m, indexes: index === 0 ? [0, 1] : [2] })),
+    working: { 0: both(opening) }
+  });
+
+  Object.assign(window.TriggleG10SocratesChapter8, {
+    'c10-8-example-8-4': standardDeviation(
+      ['Seven daily television sales counts form one complete week. The goal is to measure spread in the daily counts, in the same units as the original counts.',
+       'ஒரு முழு வாரத்திற்கான ஏழு நாள் தொலைக்காட்சிப் பெட்டி விற்பனை எண்ணிக்கைகள் கொடுக்கப்பட்டுள்ளன. அவற்றின் பரவலை அதே அலகில் காண வேண்டும்.'],
+      ['The direct method uses the sum of the original counts and the sum of their squares. Divide both totals by seven, then take the square root of the difference between the mean of squares and the square of the mean.',
+       'நேரடி முறையில் தரவுகளின் கூடுதலும் அவற்றின் வர்க்கக் கூடுதலும் தேவை. இரு கூடுதல்களையும் ஏழால் வகுக்கவும். வர்க்கச் சராசரிக்கும் சராசரியின் வர்க்கத்திற்கும் இடையிலான வித்தியாசத்தின் வர்க்கமூலத்தைக் காண்க.'],
+      ['The mean is 9. The deviations are 4, −1, −5, 0, −2, 3 and 1. Their squared values total 56. Dividing by seven gives the same variance, 8.',
+       'சராசரி 9. விலக்கங்கள் 4, −1, −5, 0, −2, 3, 1. அவற்றின் வர்க்கங்களின் கூடுதல் 56. ஏழால் வகுத்தால் அதே விலக்க வர்க்கச் சராசரி 8 கிடைக்கும்.'],
+      ['Use all seven observed counts.', 'கொடுக்கப்பட்ட ஏழு எண்ணிக்கைகளையும் பயன்படுத்துக.'], [1, 1]
+    ),
+    'c10-8-example-8-5': standardDeviation(
+      ['Six rainfall totals are given in centimetres. Standard deviation measures how far daily rainfall typically lies from the mean.',
+       'ஆறு நாட்களின் மழையளவுகள் சென்டிமீட்டரில் கொடுக்கப்பட்டுள்ளன. நாள் மழையளவு அதன் சராசரியிலிருந்து எவ்வளவு விலகுகிறது என்பதைத் திட்டவிலக்கம் அளக்கிறது.'],
+      ['The mean is exactly 15 cm, so the mean method is convenient. Square the six deviations from 15, average the squares, and take the square root.',
+       'சராசரி சரியாக 15 செ.மீ. என்பதால் கூட்டுச் சராசரி முறை எளிது. 15-லிருந்து உள்ள ஆறு விலக்கங்களையும் வர்க்கப்படுத்திச் சராசரி எடுத்து அதன் வர்க்கமூலத்தைக் காண்க.'],
+      ['The six deviations sum to zero. Directly squaring the raw rainfall values gives 1401.22, and the mean of those squares minus 225 gives the same variance. Keeping full precision gives about 2.92 cm, which rounds to 2.9 cm to one decimal place.',
+       'ஆறு விலக்கங்களின் கூடுதல் பூச்சியம். தொடக்க மழையளவுகளை நேரடியாக வர்க்கப்படுத்திக் கூட்டினால் 1401.22. அதைப் பிரித்துக் கிடைக்கும் வர்க்கச் சராசரியிலிருந்து 225-ஐக் கழித்தாலும் அதே விலக்க வர்க்கச் சராசரி கிடைக்கும். முழுத் துல்லியத்துடன் திட்டவிலக்கம் சுமார் 2.92 செ.மீ. ஒரு தசம இடத்துக்குத் தோராயமாக்கினால் 2.9 செ.மீ.'],
+      ['Find the arithmetic mean of the six readings.', 'ஆறு மழையளவுகளின் கூட்டுச் சராசரியைக் காண்க.'], [1, 2]
+    ),
+    'c10-8-example-8-6': standardDeviation(
+      ['There are ten marks with a non-integer mean. The assumed mean is a convenient reference for subtraction. It can differ from the true mean.',
+       'பத்து மதிப்பெண்கள் உள்ளன. அவற்றின் சராசரி முழு எண் அல்ல. ஊகச் சராசரி என்பது கழிப்பதற்கு வசதியான குறிப்பு மதிப்பு. அது உண்மைச் சராசரியிலிருந்து மாறலாம்.'],
+      ['Choose 35 as a reference so the deviations are small integers. Since these deviations need not sum to zero, subtract the square of their mean from the mean of their squares before taking the square root.',
+       'விலக்கங்கள் சிறிய முழு எண்களாக அமைய 35-ஐக் குறிப்பு மதிப்பாகத் தேர்ந்தெடுக்கவும். இவ்விலக்கங்களின் கூடுதல் பூச்சியம் ஆக வேண்டியதில்லை. வர்க்கமூலம் எடுப்பதற்கு முன், விலக்கங்களின் வர்க்கச் சராசரியிலிருந்து அவற்றின் சராசரியின் வர்க்கத்தைக் கழிக்கவும்.'],
+      ['The original values total 359 and their squares total 13333. Applying the direct variance formula to these totals gives 44.49, the same value as the assumed-mean method.',
+       'தொடக்க மதிப்புகளின் கூடுதல் 359. அவற்றின் வர்க்கங்களின் கூடுதல் 13333. இவற்றுக்கு நேரடி விலக்க வர்க்கச் சராசரிச் சூத்திரத்தைப் பயன்படுத்தினால் 44.49 கிடைக்கும். அது ஊகச் சராசரி முறை விடைக்கு சமம்.'],
+      ['Take 35 as the assumed mean.', '35-ஐ ஊகச் சராசரியாகக் கொள்க.'], [1, 2]
+    ),
+    'c10-8-example-8-7': standardDeviation(
+      ['Eight amounts are five units apart. The question specifically asks for the step-deviation method. One coded step represents five original units.',
+       'எட்டு செலவுத் தொகைகளும் தலா ஐந்து அலகுகள் இடைவெளியில் உள்ளன. படி விலக்க முறை கேட்கப்பட்டுள்ளது. ஒரு படி என்பது தொடக்க அலகுகளில் ஐந்தைக் குறிக்கிறது.'],
+      ['Choose 20 as the assumed mean. Subtract 20 and divide by 5 to obtain the small integer codes. Find the code variance, take the square root and multiply by 5 to recover the original units.',
+       '20-ஐ ஊகச் சராசரியாகக் கொள்க. 20-ஐக் கழித்து 5-ஆல் வகுத்து சிறிய முழு எண் படி விலக்கங்களைப் பெறுக. அவற்றின் விலக்க வர்க்கச் சராசரியின் வர்க்கமூலத்தை எடுத்து 5-ஆல் பெருக்கினால் தொடக்க அலகுகளில் திட்டவிலக்கம் கிடைக்கும்.'],
+      ['Around the actual mean 22.5, the squared deviations sum to 1050. Dividing by eight gives variance 131.25, exactly 25 times the coded variance 5.25. Keep the root unrounded until the last step to get 11.46. The textbook’s intermediate rounding gives 11.45.',
+       'உண்மைச் சராசரி 22.5-லிருந்து விலக்க வர்க்கங்களின் கூடுதல் 1050. எட்டால் வகுத்தால் 131.25 கிடைக்கிறது. அது படி விலக்க வர்க்கச் சராசரி 5.25-இன் சரியான 25 மடங்கு. வர்க்கமூலத்தை இறுதி வரை தோராயமாக்காமல் வைத்தால் 11.46 கிடைக்கும். பாடநூல் இடையில் தோராயமாக்குவதால் 11.45 கிடைக்கிறது.'],
+      ['Use 20 as the reference and 5 as the common step.', '20-ஐக் குறிப்பு மதிப்பாகவும் 5-ஐப் பொதுப் படியாகவும் கொள்க.'], [2, 2]
+    ),
+    'c10-8-example-8-8': standardDeviation(
+      ['Compare the spread of the original five values and the five values obtained by adding three to each value. Both lists have five observations.',
+       'தொடக்க ஐந்து மதிப்புகளின் பரவலையும், ஒவ்வொரு மதிப்புடனும் மூன்றைக் கூட்டிப் பெற்ற ஐந்து மதிப்புகளின் பரவலையும் ஒப்பிட வேண்டும். இரு பட்டியல்களிலும் ஐந்து மதிப்புகள் உள்ளன.'],
+      ['Compute the original standard deviation. Add three to each value and compute the new mean and mean of squares. Also compare the signed deviations from each list’s own mean.',
+       'தொடக்கத் திட்டவிலக்கத்தைக் காண்க. ஒவ்வொரு மதிப்புடனும் மூன்றைக் கூட்டிப் புதிய சராசரியையும் வர்க்கச் சராசரியையும் காண்க. ஒவ்வொரு பட்டியலின் சொந்தச் சராசரியிலிருந்து உள்ள குறியுடனான விலக்கங்களையும் ஒப்பிடுக.'],
+      ['The old mean is 8 and the new mean is 11. In increasing order, both lists have deviations −4, −1, 0, 2 and 3. Hence both have squared-deviation sum 30 and variance 6.',
+       'பழைய சராசரி 8, புதிய சராசரி 11. ஏறுவரிசையில் இரு பட்டியல்களின் விலக்கங்களும் −4, −1, 0, 2, 3. எனவே இரண்டிலும் விலக்க வர்க்கக் கூடுதல் 30, விலக்க வர்க்கச் சராசரி 6.'],
+      ['List the original five observations.', 'தொடக்க ஐந்து தரவு மதிப்புகளை எழுதுக.'], [2, 2]
+    )
+  });
+})();
