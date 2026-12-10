@@ -1207,4 +1207,119 @@
     stages: [{"indexes": [0, 1], "marks": 1, "title": {"en": "Check the four proposed calculations.", "ta": "கொடுக்கப்பட்ட நான்கு கணக்குகளையும் சோதிக்கவும்."}}]
   }
   });
+  Object.assign(window.TriggleG10SocratesChapter3, {
+  'c10-3-ex3-19-q2': {
+    understand: { en: "The factors have orders p × q and q × r. Reversing the order also reverses which inner dimensions must agree.", ta: "காரணிகளின் வரிசைகள் p × q, q × r. பெருக்கல் வரிசையை மாற்றினால் பொருந்த வேண்டிய உட்பரிமாணங்களும் மாறும்." },
+    plan: { en: "For AB match q with q and take its outer dimensions. For BA match r with p and state the condition for the product to exist.", ta: "AB-க்கு q, q பொருந்துவதைக் கண்டு வெளிப்பரிமாணங்களை எடுக்கவும். BA-க்கு r, p-ஐ ஒப்பிட்டு பெருக்கல் இருப்பதற்கான நிபந்தனையை எழுதுக." },
+    verify: { en: "For p = 2, q = 3 and r = 4, AB has dimensions 2 × 4 while BA is undefined. If r changes to 2, BA becomes a 3 × 3 product.", ta: "p = 2, q = 3, r = 4 எனில் AB வரிசை 2 × 4. BA வரையறுக்கப்படாது. r என்பது 2 என மாறினால் BA வரிசை 3 × 3." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Check dimensions for AB before reversing the order.", "ta": "வரிசையை மாற்றும் முன் AB-க்கான பரிமாணங்களைச் சரிபார்க்கவும்."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-19-q3': {
+    understand: { en: "Since both products exist, each matrix's column count equals the other's row count.", ta: "இரு பெருக்கல்களும் இருப்பதால் ஒவ்வொரு அணியின் நிரல் எண்ணிக்கையும் மற்றதின் நிரை எண்ணிக்கைக்குச் சமம்." },
+    plan: { en: "Write the two dimension equations and substitute one into the other to find a and b.", ta: "இரு பரிமாணச் சமன்பாடுகளையும் எழுதி ஒன்றை மற்றொன்றில் பிரதியிட்டு a, b மதிப்புகளைக் காண்க." },
+    verify: { en: "At a = 7 and b = 10, A is 7 × 10 and B is 10 × 7. Both inner-dimension matches are visible, and their products have orders 7 × 7 and 10 × 10.", ta: "a = 7, b = 10 எனில் A வரிசை 7 × 10, B வரிசை 10 × 7. இரு உட்பரிமாணப் பொருத்தங்களும் உள்ளன. பெருக்கல் வரிசைகள் 7 × 7, 10 × 10." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Set up both inner-dimension equalities.", "ta": "இரு உட்பரிமாணச் சமன்பாடுகளையும் அமைக்கவும்."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-19-q4': {
+    understand: { en: "Both products are defined because the factors are square of the same order. Equality still requires all corresponding entries to match.", ta: "இரு காரணிகளும் ஒரே வரிசையுள்ள சதுர அணிகள் என்பதால் இரு பெருக்கல்களும் வரையறுக்கப்படும். சமத்திற்குப் பொருந்தும் எல்லா உறுப்புகளும் சமமாக வேண்டும்." },
+    plan: { en: "Compute AB and then BA by taking row–column products in the indicated order. Compare corresponding entries.", ta: "குறித்த வரிசையில் நிரை–நிரல் பெருக்கலால் AB, பின்னர் BA-ஐக் கணக்கிடுக. பொருந்தும் உறுப்புகளை ஒப்பிடுக." },
+    verify: { en: "The top-left entries alone differ: AB gives 2 + 10 = 12 while BA gives 2 − 12 = −10. Hence these matrices do not commute.", ta: "மேல் இடது உறுப்புகளே வேறுபடுகின்றன. AB என்பது 2 + 10 = 12, BA என்பது 2 − 12 = −10 தருகிறது. ஆகவே இவ்வணிகள் பரிமாற்றுப் பண்பை நிறைவேற்றவில்லை." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Calculate AB row by column.", "ta": "நிரை–நிரல் முறையில் AB-ஐக் கணக்கிடுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-19-q5': {
+    understand: { en: "B and C both have order 2 × 3. Multiplying either by A on the left gives another 2 × 3 matrix.", ta: "B, C ஆகிய இரண்டும் 2 × 3 வரிசை உடையவை. ஒவ்வொன்றையும் இடப்புறம் A-ஆல் பெருக்கினால் மற்றொரு 2 × 3 அணி கிடைக்கும்." },
+    plan: { en: "Compute the sum inside parentheses, multiply it by A, then calculate and add the products AB and AC separately.", ta: "அடைப்புக்குறிக்குள் உள்ள கூடுதலைக் கணக்கிட்டு A-ஆல் பெருக்குக. பின் AB, AC ஆகியவற்றைத் தனியே கணக்கிட்டுக் கூட்டுக." },
+    verify: { en: "The lower right entry on the left is 5 × 4 − 5 = 15. On the right it is 8 + 7 = 15. The same row–column distribution applies to the other entries.", ta: "இடப்பக்கக் கீழ் வலது உறுப்பு 5 × 4 − 5 = 15. வலப்பக்கத்தில் 8 + 7 = 15. மற்ற உறுப்புகளுக்கும் இதே நிரை–நிரல் பங்கீடு பொருந்தும்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Calculate the left side by adding the two inner matrices.", "ta": "உள்ளிரு அணிகளையும் கூட்டி இடப்பக்கத்தைக் கணக்கிடுக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
+  },
+  'c10-3-ex3-19-q6': {
+    understand: { en: "The question checks commutativity for these particular matrices. Their diagonal entries match while their off-diagonal entries have opposite signs.", ta: "இந்த அணிகளுக்கு மட்டும் பரிமாற்றுப் பண்பைச் சரிபார்க்க வேண்டும். மூலைவிட்ட உறுப்புகள் சமம்; பிற உறுப்புகளின் குறிகள் எதிரானவை." },
+    plan: { en: "Multiply in both orders. Compare the diagonal and off-diagonal entries.", ta: "இரு வரிசைகளிலும் பெருக்குக. மூலைவிட்ட உறுப்புகளையும் மற்ற உறுப்புகளையும் ஒப்பிடுக." },
+    verify: { en: "Write A = I + K and B = I − K, with K having off-diagonal entries 2 and 3. Either product equals I − K² = −5I.", ta: "A = I + K, B = I − K என்க. K-இன் பிற உறுப்புகள் 2, 3. எந்த வரிசையிலும் பெருக்கல் I − K² = −5I." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Evaluate the first ordered product.", "ta": "முதல் வரிசைப் பெருக்கலைக் கணக்கிடுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-19-q7-i': {
+    understand: { en: "The three factors stay in the same order. Only the placement of parentheses changes.", ta: "மூன்று காரணிகளின் வரிசை மாறாது. அடைப்புக்குறி அமைந்த இடம் மட்டுமே மாறும்." },
+    plan: { en: "Find BC and AB first. Then use them to complete both grouped products and compare corresponding entries.", ta: "முதலில் BC, AB காண்க. இரு அடைப்புக்குறிப் பெருக்கல்களையும் நிறைவு செய்து பொருந்தும் உறுப்புகளை ஒப்பிடுக." },
+    verify: { en: "For the top-left entry, the two orders of grouping give 1 × 8 + 2 × 7 = 22 and 6 × 2 + 10 × 1 = 22.", ta: "மேல் இடது உறுப்பிற்கு இரு குழுவாக்க முறைகளும் முறையே 1 × 8 + 2 × 7 = 22, 6 × 2 + 10 × 1 = 22 தருகின்றன." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Compute the two products inside parentheses.", "ta": "அடைப்புக்குறிகளுக்குள் உள்ள இரு பெருக்கல்களையும் கணக்கிடுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-19-q7-ii': {
+    understand: { en: "Both terms are multiplied by C on the right. Keep C on that side while comparing subtraction before and after multiplication.", ta: "இரு உறுப்புகளும் வலப்புறம் C-ஆல் பெருக்கப்படுகின்றன. பெருக்கலுக்கு முன்பும் பின்பும் கழித்தலை ஒப்பிடும்போது C-ஐ அதே பக்கத்தில் வைக்கவும்." },
+    plan: { en: "Find A − B and independently find AC and BC. Complete the remaining operations and compare the two matrices.", ta: "A − B-ஐக் காண்க. தனியே AC, BC ஆகியவற்றைக் காண்க. மீதிச் செயல்களை முடித்து இரு அணிகளையும் ஒப்பிடுக." },
+    verify: { en: "The upper-right entry is −3 × 0 + 2 × 2 = 4 on the left, and 4 − 0 = 4 on the right.", ta: "மேல் வலது உறுப்பு இடப்பக்கத்தில் −3 × 0 + 2 × 2 = 4. வலப்பக்கத்தில் 4 − 0 = 4." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Compute the difference and the two right products.", "ta": "வேறுபாட்டையும் வலப்புற இரு பெருக்கல்களையும் கணக்கிடுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-19-q7-iii': {
+    understand: { en: "Transposition swaps row and column positions. A and B have matching order, so subtraction is allowed.", ta: "நிரைநிரல் மாற்றம் நிரை, நிரல் இடங்களை மாற்றுகிறது. A, B ஒரே வரிசை உடையதால் கழித்தல் செய்யலாம்." },
+    plan: { en: "Subtract first and transpose for the left side. Transpose the original matrices and subtract for the right side.", ta: "இடப்பக்கத்திற்கு முதலில் கழித்துப் பின்னர் நிரைநிரல் மாற்றுக. வலப்பக்கத்திற்கு தொடக்க அணிகளை மாற்றிய பின் கழிக்கவும்." },
+    verify: { en: "The original top-right difference 2 − 0 = 2 becomes the bottom-left entry after transposing. Transposing first yields the same difference at that entry.", ta: "தொடக்க மேல் வலது வேறுபாடு 2 − 0 = 2, மாற்றத்திற்குப் பின் கீழ் இடது உறுப்பாகிறது. முதலில் மாற்றினாலும் அதே இடத்தில் அதே வேறுபாடு கிடைக்கும்." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Find A − B and the two separate transposes.", "ta": "A − B மற்றும் இரு தனித்தனி நிரைநிரல் மாற்றங்களைக் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-19-q8': {
+    understand: { en: "Both matrices are scalar multiples of the identity. Squaring them squares each diagonal value and leaves the other entries zero.", ta: "இரு அணிகளும் அலகு அணியின் மாறிலிப் பெருக்கல்கள். அவற்றை வர்க்கப்படுத்தினால் மூலைவிட்ட மதிப்புகள் வர்க்கமாகும். மற்ற உறுப்புகள் பூச்சியமாகவே இருக்கும்." },
+    plan: { en: "Square both matrices, then apply the sine–cosine identity on the diagonal of their sum.", ta: "இரு அணிகளையும் வர்க்கப்படுத்தி, அவற்றின் கூடுதலின் மூலைவிட்டத்தில் சைன்–கொசைன் முற்றொருமையைப் பயன்படுத்துக." },
+    verify: { en: "At 45°, each square is one half of the identity matrix. Their sum is therefore the identity matrix.", ta: "45°-இல் ஒவ்வொரு வர்க்கமும் அலகு அணியின் அரை. அவற்றின் கூடுதல் அலகு அணி." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Square the two diagonal matrices.", "ta": "இரு மூலைவிட்ட அணிகளையும் வர்க்கப்படுத்துக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-19-q9': {
+    understand: { en: "Multiplication by the transpose gives row dot products. The two rows of A have unit length and are perpendicular.", ta: "நிரைநிரல் மாற்ற அணியால் பெருக்கும்போது நிரைகளின் உள்பெருக்கல்கள் கிடைக்கும். A-வின் இரு நிரைகளும் அலகு நீளமுடைய செங்குத்து நிரைகள்." },
+    plan: { en: "Transpose A and calculate the product. Use the squared sine–cosine sum for diagonal entries and cancellation for off-diagonal entries.", ta: "A-ஐ நிரைநிரல் மாற்றிப் பெருக்குக. மூலைவிட்ட உறுப்புகளுக்குச் சைன்–கொசைன் வர்க்கக் கூடுதலையும் மற்ற உறுப்புகளுக்கு எதிர்க்குறி நீக்கத்தையும் பயன்படுத்துக." },
+    verify: { en: "The first row's dot product with itself is one. Its dot product with the second row is zero because the two sine–cosine products have opposite signs.", ta: "முதல் நிரையின் தன்னுடனான உள்பெருக்கல் ஒன்று. இரண்டாம் நிரையுடனான உள்பெருக்கல் பூச்சியம். இரு சைன்–கொசைன் பெருக்கல்களின் குறிகள் எதிரானவை." },
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Form the transpose by exchanging the off-diagonal entries.", "ta": "மூலைவிட்டமல்லாத உறுப்புகளைப் பரிமாறி நிரைநிரல் மாற்றத்தைக் காண்க."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-19-q10': {
+    understand: { en: "A squared means the matrix product A times A. The identity needs ones on the diagonal and zeros elsewhere.", ta: "A வர்க்கம் என்பது A × A அணி பெருக்கல். அலகு அணியில் மூலைவிட்டத்தில் ஒன்றுகளும் பிற இடங்களில் பூச்சியங்களும் வேண்டும்." },
+    plan: { en: "Evaluate all four row–column products and compare the result with the identity matrix.", ta: "நான்கு நிரை–நிரல் பெருக்கல்களையும் கணக்கிட்டு முடிவை அலகு அணியுடன் ஒப்பிடுக." },
+    verify: { en: "The diagonal products are 25 − 24 and −24 + 25, giving one each. The off-diagonal products cancel: −20 + 20 and 30 − 30.", ta: "மூலைவிட்டப் பெருக்கல்கள் 25 − 24, −24 + 25 என்பதால் தலா ஒன்று. மற்றவை −20 + 20, 30 − 30 என நீங்குகின்றன." },
+    historicalMarks: 2,
+    stages: [{"indexes": [0], "marks": 1, "title": {"en": "Multiply A by itself row by column.", "ta": "A-ஐ அதனாலேயே நிரை–நிரல் முறையில் பெருக்குக."}}, {"indexes": [1], "marks": 1}]
+  },
+  'c10-3-ex3-19-q11': {
+    understand: { en: "The identity is a symbolic statement for an arbitrary 2 × 2 matrix. Off-diagonal entries must vanish after subtraction.", ta: "இது எந்த 2 × 2 அணிக்கும் உரிய குறியீட்டு முற்றொருமை. கழித்த பின் மூலைவிட்டமல்லாத உறுப்புகள் பூச்சியமாக வேண்டும்." },
+    plan: { en: "Compute A² and the scalar product (a + d)A. Subtract entrywise and factor the remaining common diagonal entry.", ta: "A வர்க்கத்தையும் மாறிலிப் பெருக்கல் (a + d)A-யையும் கணக்கிடுக. உறுப்புவாரியாகக் கழித்து மீதமுள்ள பொது மூலைவிட்ட உறுப்பைக் காரணிப்படுத்துக." },
+    verify: { en: "The off-diagonal terms from the square are b(a + d) and c(a + d), exactly the same as in the scalar product. Subtracting leaves both diagonal terms equal to bc − ad.", ta: "வர்க்க அணியின் மூலைவிட்டமல்லாத உறுப்புகள் b(a + d), c(a + d). இவையே மாறிலிப் பெருக்கலிலும் உள்ளன. கழித்தபின் இரு மூலைவிட்ட உறுப்புகளும் bc − ad." },
+    stages: [{"indexes": [0], "marks": 2, "title": {"en": "Write both symbolic matrices before subtracting.", "ta": "கழிக்கும் முன் இரு குறியீட்டு அணிகளையும் எழுதுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-19-q12': {
+    understand: { en: "AB is a 2 × 2 product. When transposing a product, the individual transposes appear in reverse order.", ta: "AB என்பது 2 × 2 பெருக்கல். ஒரு பெருக்கலை நிரைநிரல் மாற்றும்போது தனித்தனி மாற்ற அணிகள் எதிர் வரிசையில் வரும்." },
+    plan: { en: "Calculate AB and transpose it. Separately transpose B and A and multiply them in that order.", ta: "AB-ஐக் கணக்கிட்டு நிரைநிரல் மாற்றுக. தனியே B, A அணிகளை மாற்றி அதே வரிசையில் பெருக்குக." },
+    verify: { en: "The upper-right entry after transposing AB is the original lower-left entry 1 + 2 + 40 = 43. The separate reversed product gives the same entry.", ta: "AB-ஐ மாற்றியபின் மேல் வலது உறுப்பு தொடக்கக் கீழ் இடது உறுப்பு 1 + 2 + 40 = 43. தனி எதிர் வரிசைப் பெருக்கலும் அதே உறுப்பைத் தருகிறது." },
+    historicalMarks: 5,
+    stages: [{"indexes": [0], "marks": 3, "title": {"en": "Compute the product and transpose it.", "ta": "பெருக்கலைக் கணக்கிட்டு நிரைநிரல் மாற்றுக."}}, {"indexes": [1], "marks": 2}]
+  },
+  'c10-3-ex3-19-q13': {
+    understand: { en: "The constant term 7I means seven times the identity, and the result should be the 2 × 2 zero matrix.", ta: "மாறிலி உறுப்பு 7I என்பது அலகு அணியின் ஏழு மடங்கு. முடிவு 2 × 2 பூச்சிய அணியாக இருக்க வேண்டும்." },
+    plan: { en: "Compute the square, the scalar multiple and the scaled identity. Combine their four corresponding entries.", ta: "வர்க்கம், மாறிலிப் பெருக்கல், அலகு அணியின் ஏழு மடங்கு ஆகியவற்றைக் கணக்கிடுக. அவற்றின் நான்கு பொருந்தும் உறுப்புகளை இணைக்கவும்." },
+    verify: { en: "The diagonal checks are 8 − 15 + 7 = 0 and 3 − 10 + 7 = 0. The matching off-diagonal terms subtract to zero.", ta: "மூலைவிட்டச் சரிபார்ப்புகள் 8 − 15 + 7 = 0, 3 − 10 + 7 = 0. மற்ற பொருந்தும் உறுப்புகளைக் கழித்தாலும் பூச்சியம்." },
+    historicalMarks: 5,
+    stages: [{"indexes": [0], "marks": 3, "title": {"en": "Calculate the three matrices in the polynomial.", "ta": "அணிப் பல்லுறுப்புக்கோவையின் மூன்று அணிகளையும் கணக்கிடுக."}}, {"indexes": [1], "marks": 2}]
+  }
+  });
+  const matrixOrder = (rows, inner, columns) => ({
+    understand: bilingual(
+      `A has ${rows} rows and ${inner} columns. B has ${inner} rows and ${columns} columns. The inside counts agree.`,
+      `A-க்கு ${rows} நிரைகள், ${inner} நிரல்கள். B-க்கு ${inner} நிரைகள், ${columns} நிரல்கள். உட்பரிமாண எண்ணிக்கைகள் சமம்.`
+    ),
+    plan: bilingual(
+      "Verify the inner dimensions, then take the outer dimensions in order: the rows of A and columns of B.",
+      "உட்பரிமாணங்களைச் சரிபார்த்துப் பின்னர் வெளிப்பரிமாணங்களை வரிசையில் எடுக்கவும்: A-வின் நிரைகள், B-யின் நிரல்கள்."
+    ),
+    verify: bilingual(
+      `Each of the ${rows} rows of A contributes one output entry for each of the ${columns} columns of B, so the shape is ${rows} × ${columns}.`,
+      `A-வின் ${rows} நிரைகளில் ஒவ்வொன்றும் B-யின் ${columns} நிரல்களில் ஒவ்வொன்றுக்கும் ஓர் உறுப்பு தருகிறது. எனவே வரிசை ${rows} × ${columns}.`
+    ),
+    stages: [
+      stage([0], 1, "Check the inner dimension", "உட்பரிமாணத்தைச் சரிபார்க்கவும்"),
+      stage([1], 1, "Read the order of the result", "பெருக்கல் அணியின் வரிசையைக் காண்க")
+    ]
+  });
+
+  Object.assign(window.TriggleG10SocratesChapter3, {
+    'c10-3-ex3-19-q1-i': matrixOrder(3, 3, 3),
+    'c10-3-ex3-19-q1-ii': matrixOrder(4, 3, 2),
+    'c10-3-ex3-19-q1-iii': matrixOrder(4, 2, 2),
+    'c10-3-ex3-19-q1-iv': matrixOrder(4, 5, 1),
+    'c10-3-ex3-19-q1-v': matrixOrder(1, 1, 3)
+  });
 })();

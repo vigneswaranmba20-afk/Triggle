@@ -190,3 +190,7 @@ Checked both official revised 2025 exercise pages (English PDF 115, printed 109,
 Independent exact symbolic solutions verified both the sum and product of every root pair, including the complex pair in Q1(ii) and the parameterized pair in Q1(iv). Static overlay checks preserved all 74 earlier routes and compiled 50 bilingual KaTeX fields.
 
 ECHO identifies Q1(i) as an exact whole-question match to July 2026 supplementary Q19 for 2 marks. The two stages allocate one mark each. Other marks are suggested practice marks.
+
+## Exercise 3.19
+
+Both editions were visually compared on English PDF pp. 159–160 and Tamil PDF p. 163, printed pp. 153–154 and p. 157. All 19 student routes include the order table's five columns. Independently checked inner/outer dimensions, symbolic dimensions, all numerical matrix products, row-dot-product orthogonality and cancellation, transpose properties, and the two matrix polynomial identities. Q2 preserves the condition p = r for BA to be defined. Exact ECHO totals are 2 for Q10 and 5 each for Q12 and Q13.

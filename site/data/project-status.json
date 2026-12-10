@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "vigneswaranmba20-afk/Triggle",
-  "sourceCommit": "9efdd2c7fd67436a1f0ab89f44334a078c5b77ce",
-  "updatedAt": "2026-12-10T18:11:03Z",
+  "sourceCommit": "d30179e47a2c5969de1ba724452c672a2ab2fbf9",
+  "updatedAt": "2026-12-10T18:11:29Z",
   "inputHashes": {
     "docs/aegis/CURRICULUM_COMPLETION_LEDGER.json": "cb1807c4523884da77297a22e8669c297c9b2889e09a2895f7f33ba5240eed59",
     "docs/curriculum/audit-2026-11-10.json": "5103e989721ce2b66e5fff4360cb3ca953acee0ca9f7b0aaef52cad5e27b1fa5",
@@ -177,7 +177,7 @@
     "site/data/textbook-exercises/g10-seven-recovery-20261113-en.js": "b3a704bf15e5c250c05318af8eb9c1fce16b55ec8c0dcf4977f76ce74ee3621b",
     "site/data/textbook-exercises/g10-socrates-ch1.js": "bcabae6a7ecdb2d21be7930e531b5e0e8411687e402b5af64d712c4b6057dfea",
     "site/data/textbook-exercises/g10-socrates-ch2.js": "876ea23642d415f2ed40a16d6de9db7f56f4bb920294b69c3dab5c87124c1aaf",
-    "site/data/textbook-exercises/g10-socrates-ch3.js": "b941890a27d6416ed08a4cc6652431228a1c870e15a0ac8ef329c75017b3acc0",
+    "site/data/textbook-exercises/g10-socrates-ch3.js": "0c78fae71a79224cc5f1a2c4cb0f34c011701c3c25f3ab13ba04d5367c2f6ba3",
     "site/data/textbook-exercises/g10-socrates-ch4.js": "893dbbc05c6e7d0eedbe0661501310c70c1734c2975f13f5614bd4138dd8e5d3",
     "site/data/textbook-exercises/g10-socrates-ch5.js": "c59c25e05ae2d7f6b21a5103ad8b92049919dd8060b6ab4cc08b67ee1ea6ec28",
     "site/data/textbook-exercises/g10-socrates-ch6.js": "72f540c017b523afddad726a7d62c0267e67ec8ee6ddde35c574f443cc1f8b33",
