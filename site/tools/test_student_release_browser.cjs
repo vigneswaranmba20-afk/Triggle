@@ -92,9 +92,11 @@ async function compareChapters(browser, authored, staged) {
         chapter:window.TriggleStudentRelease.chapter,
         current:window.TRIGGLE_CLASSES[grade].items.find(item=>item.id===id)?.steps?.length,
         other:window.TRIGGLE_CLASSES[grade].items.some(item=>item.chapter!==window.TRIGGLE_CLASSES[grade].items.find(item=>item.id===id)?.chapter&&!Object.hasOwn(item,'steps')),
+        socratesChapters:Object.keys(window).filter(key=>/^TriggleG10SocratesChapter\d+$/.test(key)),
       }),{grade,id:item.id});
       assert.equal(projected.chapter,chapter.id);
       assert(projected.current&&projected.other,'Expected complete chapter and lightweight directory records');
+      assert.deepEqual(projected.socratesChapters,grade===10?['TriggleG10SocratesChapter'+chapter.number]:[],chapter.id+' SOCRATES data scope');
       const records = page=>page.evaluate(({grade,id})=>{
         const chapters=window.TRIGGLE_CURRICULUM.grades.find(item=>item.grade===grade).chapters;
         return window.TRIGGLE_CLASSES[grade].items.filter(item=>{
@@ -173,6 +175,15 @@ async function navigateOffline(browser, base) {
     await ready(page);
     assert.equal(await page.evaluate(()=>window.TriggleStudentRelease.chapter),'g10-ch5');
     assert.equal(await page.locator('html').getAttribute('lang'),'ta');
+    const details=page.locator('#stepsRegion button[data-mode="detailed"]');
+    await details.click();
+    assert.equal(await details.getAttribute('aria-pressed'),'true');
+    assert(await page.locator('#stepsList [data-solution-stage="verify"]').isVisible());
+    assert.equal(await page.locator('#stepsList .math-fallback').count(),0);
+    const exam=page.locator('#stepsRegion button[data-mode="exam"]');
+    await exam.click();
+    assert.equal(await exam.getAttribute('aria-pressed'),'true');
+    assert(await page.locator('#stepsList .vp-mark').first().isVisible());
     await page.locator('#inlineFigureVisual svg.diagramguard-coordinate[data-dg-ready]').waitFor();
     await page.locator('#inlineFigureOpen').click();
     const coordinateFigure = page.locator('#figureDialog svg.diagramguard-coordinate[data-dg-ready]');

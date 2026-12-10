@@ -1,0 +1,29 @@
+/* SOCRATES controls and stages follow the Grade 12 reader. */
+.g10-socrates .g10-socrates-chrome { min-width: 0; margin: .8rem 0 0; }
+.g10-socrates .vp-toggle { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .3rem; padding: .3rem; border: 1px solid var(--bond-border); border-radius: 13px; background: var(--bond-tint); margin-bottom: .7rem; }
+.g10-socrates .vp-toggle button { font: inherit; font-weight: 750; font-size: .88rem; line-height: 1.35; min-height: 46px; min-width: 0; overflow-wrap: anywhere; background: transparent; border: 1px solid transparent; border-radius: 9px; color: var(--text-primary); cursor: pointer; padding: .45rem .35rem; }
+.g10-socrates .vp-toggle button[aria-pressed="true"] { background: var(--text-primary); color: white; border-color: var(--text-primary); }
+.g10-socrates .lesson-divider { display: none; }
+.g10-socrates .vp-exam-heading, .g10-socrates .vp-stage-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: .5rem; flex-wrap: wrap; }
+.g10-socrates .vp-exam-heading { align-items: center; padding-bottom: .3rem; }
+.g10-socrates .vp-exam-heading h2, .g10-socrates .vp-stage h3 { margin: 0; min-width: 0; flex: 1 1 12rem; overflow-wrap: anywhere; color: var(--text-primary); }
+.g10-socrates .vp-exam-heading h2 { font-size: 1.12rem; }
+.g10-socrates .vp-stage h3 { font-size: .96rem; line-height: 1.5; font-weight: 700; }
+.g10-socrates .vp-stage { padding: .8rem 0; border-top: 1px solid var(--bond-border); min-width: 0; list-style: none; }
+.g10-socrates .vp-stage p { margin: .35rem 0 0; overflow-wrap: anywhere; }
+.g10-socrates .vp-mark, .g10-socrates .vp-total { display: inline-block; max-width: 100%; border-radius: 6px; background: var(--bond-tint); color: var(--text-navigation); font-size: .78rem; font-weight: 750; padding: .22rem .45rem; line-height: 1.4; }
+.g10-socrates .vp-total[hidden] { display: none; }
+.g10-socrates .g10-socrates-working { display: grid; gap: .3rem; list-style: none; padding: 0; margin: .25rem 0 0; }
+.g10-socrates .g10-socrates-working .worked-step { display: block; padding: .15rem 0; border: 0; background: none; box-shadow: none; min-width: 0; }
+.g10-socrates .g10-socrates-working .step-circle { display: none; }
+.g10-socrates .g10-socrates-working .step-equation { font-size: clamp(.90rem, 3.75vw, 1.12rem); }
+.ver-glyph.textbook-reader #lessonCard .g10-socrates .worked-step .structured-equation .triggle-tex-display {
+  width: 100%;
+  max-width: 100%;
+  margin-inline-start: 0 !important;
+}
+.g10-socrates .vp-key-note { border-top: 1px solid var(--bond-border); padding: .65rem 0 .1rem; color: var(--text-secondary); font-size: .79rem; line-height: 1.5; list-style: none; }
+@media (max-width: 355px) {
+  .g10-socrates .vp-stage h3 { font-size: .92rem; }
+  .g10-socrates .vp-mark { font-size: .72rem; }
+}

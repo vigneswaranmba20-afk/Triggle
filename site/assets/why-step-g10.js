@@ -104,11 +104,11 @@ function mount(event){
  const allSteps=[...root.querySelectorAll('li.worked-step:not(.final-answer-step)')];
  const lang=lesson.lang==='ta'?'ta':'en';
  for(const hint of hints){
-  if(!Number.isInteger(hint?.step)||hint.step<0||hint.step>=allSteps.length)continue;
+  if(!Number.isInteger(hint?.step)||hint.step<0)continue;
   const original=lesson.item.steps?.[hint.step];
   // Strictly reject mismatched source revisions; never attach generic guesses.
   if(typeof original?.en!=='string'||!original.en.includes(hint.expected)||!hint.en)continue;
-  const li=allSteps[hint.step],body=li?.children[1],eq=body?.querySelector('.step-equation');
+  const li=root.dataset.mode ? root.querySelector('[data-source-step="'+hint.step+'"]') : allSteps[hint.step],body=li?.children[1],eq=body?.querySelector('.step-equation');
   if(!body||!eq||li.classList.contains('twd-worked-step'))continue;
   const details=make('details','why-step-g10');
   details.dataset.question=lesson.item.id;
@@ -155,4 +155,5 @@ function mount(event){
  }
 }
 window.addEventListener('triggle:lessonchange',mount);
+window.addEventListener('triggle:solutionchange',mount);
 })();

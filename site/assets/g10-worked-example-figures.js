@@ -605,13 +605,14 @@
       }))
     },
     'c10-4-example-4-9': {
-      en:'Poles AB and CD have symbolic heights a and b. Their feet A and C are p metres apart. The joins from each top to the opposite foot meet at O, h metres above L.',
-      ta:'AB, CD கம்பங்களின் உயரங்கள் முறையே a, b. அவற்றின் அடிகள் A, C இடையே p மீ. எதிர் அடிகளை உச்சிகளுடன் இணைக்கும் கோடுகள் L-க்கு மேல் h உயரத்தில் O-இல் வெட்டுகின்றன.',
+      en:'Poles AB and CD have heights a and b. The feet A and C are p metres apart. Their diagonals meet at O, h metres above L. The distances CL and LA are x and y.',
+      ta:'AB, CD கம்பங்களின் உயரங்கள் முறையே a, b. அவற்றின் அடிகள் A, C இடையே p மீ. மூலைவிட்டங்கள் L-க்கு மேல் h உயரத்தில் O-இல் வெட்டுகின்றன. CL, LA தொலைவுகள் x, y.',
       panels:[{
         vertices:{A:[5,0],B:[5,2],C:[0,0],D:[0,3],O:[3,1.2],L:[3,0]},
         edges:[['C','A'],['A','B'],['C','D'],['D','A','marked'],['C','B','marked']], reference:[['O','L']],
         labels:[['A',11,15],['B',10,-12],['C',-12,15],['D',-10,-12],['O',3,-13],['L',2,15]],
-        sides:[['A','B','a',16,0],['C','D','b',-17,0],['C','A','p',-4,30],['O','L','h',15,0]]
+        sides:[['A','B','a',16,0],['C','D','b',-17,0],['C','L','x',0,15],['L','A','y',0,15],
+          ['C','A','p',-4,30],['O','L','h',15,0]]
       }]
     },
     'c10-6-example-6-18': {

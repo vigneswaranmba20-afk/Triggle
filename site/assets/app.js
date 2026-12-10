@@ -542,7 +542,7 @@
    const detail=document.createElement('p'),edition=document.createElement('span'),locator=document.createElement('span');edition.lang='en';edition.textContent=source.edition;locator.lang='en';locator.textContent=ref.locator;detail.append(document.createTextNode(ui('edition')+': '),edition,document.createTextNode(' · '+ui('locator')+': '),locator);entry.append(detail);references.append(entry)
   }container.append(references);
  }
- function buildStep(s,index){
+ function buildStep(s,index,workingOverride){
   s={...s,...grade9Presentation(current)?.steps[index]};
   const chapter1Math=window.TriggleChapter1Math?.getStep?.(current,index);
   if(chapter1Math)s={...s,math:chapter1Math};
@@ -550,6 +550,7 @@
    const remainingMath=window.TriggleG10RemainingMath?.getStep?.(current,index)||window.TriggleG10Ch2FractionMath?.getStep?.(current,index);
    if(remainingMath)s={...s,math:remainingMath};
   }
+  if(workingOverride)s={...s,...workingOverride};
   const li=document.createElement('li');li.className='worked-step';
   const number=document.createElement('span');number.className='step-circle';number.textContent=index+1;
   const body=document.createElement('div');const reason=document.createElement('div');reason.className='step-reason';
@@ -564,7 +565,7 @@
   body.append(reason,equation);li.append(number,body);return li;
  }
 
- function appendFinalStep(steps){
+ function appendFinalStep(steps,answerLanguageText=tr(lang==='ta'&&current.answerTa?current.answerTa:current.answer)){
   // Show the answer once after all worked calculations, not in a separate card.
   const answer=$('answerText');
   if(!answer.textContent.trim())return;
@@ -576,7 +577,7 @@
   const title=document.createElement('strong');title.className='final-answer-label';
   title.textContent=ui('finalAnswer');
   const result=document.createElement('div');result.className='final-answer-value';
-  if(englishInTamilReader(tr(lang==='ta'&&current.answerTa?current.answerTa:current.answer)))result.lang='en';
+  if(englishInTamilReader(answerLanguageText))result.lang='en';
   result.classList.toggle('answer-grid',answer.classList.contains('answer-grid'));
   result.classList.toggle('answer-grid-many',answer.classList.contains('answer-grid-many'));
   result.innerHTML=answer.innerHTML;
@@ -590,6 +591,9 @@
  const lessonMathObserver=typeof ResizeObserver==='function'?new ResizeObserver(prepareLessonMath):null;
  function renderSteps(authored){
   lessonMathObserver?.disconnect();
+  const socrates = window.TriggleG10Socrates;
+  socrates?.clear($('stepsRegion'), $('stepsList'));
+  const socratesRecord = socrates?.recordFor(grade, current);
   $('lessonCard').classList.toggle('twd-lesson',!!authored);
   $('lessonCard').classList.toggle('g10-worked-example-lesson',isWorkedExample(current));
   $('questionText').classList.toggle('twd-question',!!authored);
@@ -635,8 +639,8 @@
    formula.innerHTML=math(teacherBridge.math);
    intro.append(title,p,formula);rows.append(intro);
   }
-  if(!grade9Example)all.forEach((s,i)=>rows.append(buildStep(s,i)));
-  else all.forEach((step,index)=>{
+  if(!grade9Example&&!socratesRecord)all.forEach((s,i)=>rows.append(buildStep(s,i)));
+  if(grade9Example)all.forEach((step,index)=>{
    const deepStep=step.en.startsWith('Understand Deeply');
    const learnerStep={...step,
     en:step.en.replace(/^(?:Quick Solution Plan:|Understand Deeply [—–-])\s*/, ''),
@@ -646,7 +650,7 @@
   });
   const localizedAnswer=tr(lang==='ta'&&current.answerTa?current.answerTa:current.answer)||'';const parts=String(localizedAnswer).split(/\s+;\s+/);
   const grade9Answer=grade9Presentation(current)?.answerMath;
-  const possibleAnswerMath=(grade===9&&current.answerMath?.[lang])||
+  const possibleAnswerMath=socratesRecord?.answerMath||(grade===9&&current.answerMath?.[lang])||
     (grade9Answer?.[lang]||grade9Answer?.en||grade9Answer)||current.answerMath||window.TriggleChapter1Math?.getAnswer?.(current)||(!isGeometryExercise(current)&&window.TriggleG10RemainingMath?.getAnswer?.(current))||window.TriggleG10Ch2FractionMath?.getAnswer?.(current);
   const selectedAnswerMath=possibleAnswerMath?.[lang]||possibleAnswerMath?.en||possibleAnswerMath;
   const answerMath=lang==='ta'&&typeof current.answer?.ta==='string'&&selectedAnswerMath?.fallback===current.answer.en
@@ -655,10 +659,19 @@
   $('answerText').classList.toggle('answer-grid',canGrid);
   $('answerText').classList.toggle('answer-grid-many',canGrid&&parts.length>=4);
   $('answerText').innerHTML=answerMath?workedMath(answerMath):(canGrid?parts.map(v=>'<span class="answer-part">'+workedMath(v)+'</span>').join(''):workedMath(localizedAnswer));
-  if(grade9Example)$('answerBox').hidden=false;else appendFinalStep(rows);
-  $('stepsList').replaceChildren(rows);
   $('stepCount').textContent=lang==='ta'?all.length+' படிகள்':all.length+' steps';
   $('lessonCard').classList.toggle('many-steps',all.length>3);
+  if(socratesRecord){
+   socrates.mount({record:socratesRecord,region:$('stepsRegion'),list:$('stepsList'),lang,steps:all,
+    buildStep,appendAnswer:rows=>appendFinalStep(rows,socratesRecord.answerMath?answerMath?.fallback||localizedAnswer:localizedAnswer),onModeChange:()=>{
+     window.dispatchEvent(new CustomEvent('triggle:solutionchange',{detail:{item:current,lang,grade}}));
+     lessonMathObserver?.disconnect();
+     observeLessonMath();
+    }});
+   return;
+  }
+  if(grade9Example)$('answerBox').hidden=false;else appendFinalStep(rows);
+  $('stepsList').replaceChildren(rows);
  }
  function observeLessonMath(){
   // Keep wide expressions keyboard reachable as soon as the question changes.
@@ -686,7 +699,7 @@
   'c10-1-1-3-q4':{src:'./assets/grade10-ch1/figure1-16.svg',alt:'Piecewise linear graph of y = f(x) passing through (0, 9), (4, 3), (7, 6) and (10, 0)',altTa:'(0, 9), (4, 3), (7, 6) மற்றும் (10, 0) வழியாகச் செல்லும் y = f(x) வரைபடம் (படம் 1.16)',caption:'Original diagram replacing Fig. 1.16 for Exercise 1.3 Q4.',captionTa:'பயிற்சி 1.3 வினா 4-க்கான படம் 1.16 வரைபடம்.'},
   'c10-1-1-3-q7':{src:'./assets/grade10-ch1/figure1-17.svg',alt:'Open cuboid tray folded from a 24 cm square with x by x corner cut-outs',altTa:'24 செ.மீ சதுரத் தாளின் மூலைகளில் x × x சதுரங்களை வெட்டி மடித்து உருவாக்கும் திறந்த பெட்டி (படம் 1.17)',caption:'Original diagram replacing Fig. 1.17 for Exercise 1.3 Q7.',captionTa:'பயிற்சி 1.3 வினா 7-க்கான படம் 1.17 வரைபடம்.'},
   'c10-1-1-3-q10':{src:'./assets/grade10-ch1/ex1-3-q10.svg',srcTa:'./assets/grade10-ch1/ex1-3-q10-ta.svg',alt:'Data table and linear plot y = 0.9x + 24.5 for forehand length vs height',altTa:'முன்கை நீளம் மற்றும் உயரத்திற்கான தரவு அட்டவணையும் y = 0.9x + 24.5 நேர்க்கோட்டு வரைபடமும்',caption:'Original data table and linear plot for Exercise 1.3 Q10.',captionTa:'பயிற்சி 1.3 வினா 10-க்கான தரவு அட்டவணை மற்றும் நேர்க்கோட்டு வரைபடம்.'},
-  'c10-1-1-4-q1':{src:'./assets/grade10-ch1/figure1-4-graphs.svg',alt:'Four vertical line test graphs (i) through (iv) in Exercise 1.4 Q1',altTa:'பயிற்சி 1.4 வினா 1-க்கான நான்கு குத்துக்கோடு சோதனை வரைபடங்கள் (i)–(iv)',caption:'Original vertical-line-test graphs replacing Fig. 1.4 graphs for Exercise 1.4 Q1.',captionTa:'பயிற்சி 1.4 வினா 1-க்கான குத்துக்கோடு சோதனை வரைபடங்கள் (படம் 1.18).'},
+  'c10-1-1-4-q1':{src:'./assets/grade10-ch1/figure1-4-graphs.svg',alt:'Four vertical line test graphs (i) through (iv) in Exercise 1.4 Q1',altTa:'பயிற்சி 1.4 வினா 1-க்கான நான்கு குத்துக்கோடு சோதனை வரைபடங்கள் (i)–(iv)',caption:'Original vertical-line-test graphs replacing Fig. 1.4 graphs for Exercise 1.4 Q1.',captionTa:'பயிற்சி 1.4 வினா 1-க்கான நான்கு குத்துக்கோடு சோதனை வரைபடங்கள்.'},
   'c10-1-1-4-q2':{src:'./assets/grade10-ch1/ex1-4-q2.svg',srcTa:'./assets/grade10-ch1/ex1-4-q2-ta.svg',alt:'Arrow diagram, table and graph of f(x) = x/2 - 1 from A to B with 9 unmapped',altTa:'f(x) = x/2 - 1 சார்பிற்கான அம்புக்குறிப் படம், அட்டவணை மற்றும் வரைபடம் (பயிற்சி 1.4 வினா 2)',caption:'Original arrow diagram, table and plot for Exercise 1.4 Q2.',captionTa:'பயிற்சி 1.4 வினா 2-க்கான அம்புக்குறிப் படம், அட்டவணை மற்றும் வரைபடம்.'},
   'c10-1-1-4-q3':{src:'./assets/grade10-ch1/ex1-4-q3.svg',srcTa:'./assets/grade10-ch1/ex1-4-q3-ta.svg',alt:'Many-to-one arrow diagram, table and graph for f = {(1,2),(2,2),(3,2),(4,3),(5,4)}',altTa:'f = {(1,2),(2,2),(3,2),(4,3),(5,4)} சார்பிற்கான அம்புக்குறிப் படம், அட்டவணை மற்றும் வரைபடம் (பயிற்சி 1.4 வினா 3)',caption:'Original arrow diagram, table and graph for Exercise 1.4 Q3.',captionTa:'பயிற்சி 1.4 வினா 3-க்கான அம்புக்குறிப் படம், அட்டவணை மற்றும் வரைபடம்.'},
   'g9-ch7-ex7.1-q6':{src:'./assets/grade9-ch7/ex7-1-q6.svg',alt:'Outer triangle ABC with BC = 42 cm and CA = 34 cm, containing shaded right triangle ABD with AD = 12 cm, BD = 16 cm, and right angle at D.',altTa:'BC = 42 செ.மீ, CA = 34 செ.மீ கொண்ட முக்கோணம் ABC-க்குள் AD = 12 செ.மீ, BD = 16 செ.மீ மற்றும் D-இல் செங்கோணம் கொண்ட நிழலிடப்பட்ட முக்கோணம் ABD.',caption:'Textbook Fig. 7.8: Shaded right triangle ABD inside ΔABC',captionTa:'பாடநூல் படம் 7.8: ΔABC-க்குள் நிழலிடப்பட்ட செங்கோண முக்கோணம் ABD'},

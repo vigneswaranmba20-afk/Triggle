@@ -72,7 +72,9 @@ function readerMetrics() {
       overlapping('.appbar .brand-mobile, .appbar #browseBtn, .appbar #homeBtn, .appbar .lang-switch'),
     replacementGlyphs: /�/.test(lesson.innerText),
     firstWordLines: firstWord.getClientRects().length,
-    visibleQuestionHeadings: [...lesson.querySelectorAll('h1, h2')].filter(el => el.offsetWidth).map(el => el.innerText),
+    visibleQuestionHeadings: [...lesson.querySelectorAll('h1, h2')].filter(el => el.offsetWidth && !el.closest('.vp-exam-heading')).map(el => el.innerText),
+    visibleModeHeadings: [...lesson.querySelectorAll('.vp-exam-heading h2')].filter(el => el.offsetWidth).length,
+    hasSolutionModes: !!lesson.querySelector('.g10-socrates-chrome'),
     displayMathSizes: [...new Set(formulas.filter(el => el.classList.contains('triggle-tex-display'))
       .map(el => Math.round(parseFloat(getComputedStyle(el.querySelector('.katex')).fontSize) * 10) / 10))],
     formulas: formulas.length,
@@ -197,6 +199,7 @@ async function testActions(page, base) {
           check(metrics.mathErrors === 0 && metrics.clips === 0, 'invalid or clipped mathematics');
           check(metrics.wideWithoutKeyboard === 0, 'wide formula has no keyboard access');
           check(metrics.visibleQuestionHeadings.length === 1, 'expected one question heading');
+          check(metrics.visibleModeHeadings === Number(metrics.hasSolutionModes), 'expected one heading for the active solution mode');
           check(!/\\(?:d?frac|sqrt|begin|end|left|right)\b/.test(metrics.promptText), 'raw TeX in prompt');
           check(metrics.controls.every(target => target.height >= 47 && target.width >= 44), 'small essential control');
         }

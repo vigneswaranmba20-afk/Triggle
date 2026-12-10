@@ -28,7 +28,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
         parts[0]?.textContent==='k'&&parts[1]?.textContent==='2';
     });
     return {groups:groups.length,valid,
-      original:document.querySelector('#stepsList .worked-step:nth-child(3) .step-equation')?.textContent||'',
+      original:document.querySelectorAll('#stepsList .worked-step:not(.final-answer-step)')[2]?.querySelector('.step-equation')?.textContent||'',
       overflowY:getComputedStyle(document.querySelector('.lesson-container')).overflowY,
       horizontal:document.documentElement.scrollWidth-innerWidth};
    });
