@@ -826,6 +826,75 @@
         stage([1], 1, "Use the 50 kg total to find the price", "50 கிலோ மொத்தத்திலிருந்து விலையைக் காண்க"),
         stage([2], 1, "Find the apple and banana weights", "ஆப்பிள், வாழைப்பழ எடைகளைக் காண்க")
       ]
+    },
+    "c10-3-ex3-7-q1-i": {
+      understand: bilingual("All the exponents are even. The original denominator requires x, y and z to be nonzero.", "அனைத்து அடுக்கெண்களும் இரட்டைப்படை எண்கள். அசல் பகுதியில் x, y, z பூச்சியமாகக் கூடாது."),
+      plan: bilingual("Divide 400 by 100 and subtract the powers of matching variables before halving the remaining exponents. Then use the nonnegative square-root rule √(u²) = |u|.", "400 ஐ 100 ஆல் வகுக்க. ஒரே மாறியின் அடுக்கெண்களைக் கழித்து எஞ்சிய அடுக்கெண்களைப் பாதியாக்குக. பின்னர் குறையற்ற வர்க்கமூல விதி √(u²) = |u| ஐப் பயன்படுத்துக."),
+      verify: bilingual("Squaring the result gives 4y⁸z¹²/x⁴. Multiplying numerator and denominator by 100x⁴y⁴z⁴ restores the original fraction.", "விடையை வர்க்கப்படுத்தினால் 4y⁸z¹²/x⁴ கிடைக்கும். தொகுதி, பகுதி இரண்டையும் 100x⁴y⁴z⁴ ஆல் பெருக்கினால் அசல் பின்னம் கிடைக்கும்."),
+      stages: [
+        stage([0], 1, "Reduce coefficient and variable powers", "எண் கெழுவையும் மாறி அடுக்குகளையும் சுருக்குக"),
+        stage([1], 1, "Take the principal square root", "முதன்மை வர்க்கமூலத்தைக் காண்க")
+      ]
+    },
+    "c10-3-ex3-7-q1-ii": {
+      understand: bilingual("The square terms in the numerator are 7x² and 2. The denominator is another perfect square with its zero at x = 1/4.", "தொகுதியின் வர்க்க உறுப்புகள் 7x², 2. பகுதியும் ஒரு முழு வர்க்கம். அது x = 1/4 இல் பூச்சியமாகிறது."),
+      plan: bilingual("Use the two middle terms to identify the signs inside the squares. Rewrite the denominator as (4x − 1)²/16. Then use the nonnegative square-root rule √(u²) = |u|.", "இரு நடு உறுப்புகளிலிருந்து வர்க்கங்களுக்குள் வரும் குறிகளைக் காண்க. பகுதியை (4x − 1)²/16 என எழுதுக. பின்னர் குறையற்ற வர்க்கமூல விதி √(u²) = |u| ஐப் பயன்படுத்துக."),
+      verify: bilingual("Expanding (√7 x + √2)² recovers the middle term 2√14 x. Squaring 4/(4x − 1) supplies the reciprocal of the original denominator.", "(√7 x + √2)² ஐ விரித்தால் 2√14 x என்ற நடு உறுப்பு கிடைக்கும். 4/(4x − 1) ஐ வர்க்கப்படுத்தினால் அசல் பகுதியின் தலைகீழி கிடைக்கும்."),
+      stages: [
+        stage([0], 1, "Identify the numerator square", "தொகுதியின் முழு வர்க்கத்தைக் காண்க"),
+        stage([1], 1, "Identify the denominator square", "பகுதியின் முழு வர்க்கத்தைக் காண்க"),
+        stage([2], 1, "Take the principal square root", "முதன்மை வர்க்கமூலத்தைக் காண்க")
+      ]
+    },
+    "c10-3-ex3-7-q1-iii": {
+      understand: bilingual("The denominator contains two separate copies of (b − c)⁴. The original fraction requires a ≠ b and b ≠ c.", "பகுதியில் (b − c)⁴ இருமுறை உள்ளது. அசல் பின்னத்துக்கு a ≠ b, b ≠ c."),
+      plan: bilingual("Combine the two factors to make (b − c)⁸ and cancel the matching numerator factor. Take roots of 121 and 81 and halve the surviving powers. Then use the nonnegative square-root rule √(u²) = |u|.", "இரு காரணிகளையும் இணைத்து (b − c)⁸ ஐப் பெற்று தொகுதியிலுள்ள அதே காரணியை நீக்குக. 121, 81 இன் வர்க்கமூலங்களை எடுத்து எஞ்சிய அடுக்குகளைப் பாதியாக்குக. பின்னர் குறையற்ற வர்க்கமூல விதி √(u²) = |u| ஐப் பயன்படுத்துக."),
+      verify: bilingual("The squared result has coefficient 121/81 and exponents 8, 8, 12 on a + b, x + y, a − b respectively. Restoring (b − c)⁸ to both parts recovers the given fraction.", "விடையின் வர்க்கத்தின் எண் கெழு 121/81. a + b, x + y, a − b இன் அடுக்குகள் முறையே 8, 8, 12. தொகுதி, பகுதி இரண்டிலும் (b − c)⁸ ஐ மீண்டும் பெருக்கினால் அசல் பின்னம் கிடைக்கும்."),
+      stages: [
+        stage([0], 1, "Combine and cancel the repeated factor", "மீண்டும் வரும் காரணிகளை இணைத்து நீக்குக"),
+        stage([1], 1, "Take the principal square root", "முதன்மை வர்க்கமூலத்தைக் காண்க")
+      ]
+    },
+    "c10-3-ex3-7-q2-i": {
+      understand: bilingual("The first and last terms are the squares of 2x and 5.", "முதல், கடைசி உறுப்புகள் 2x, 5 ஆகியவற்றின் வர்க்கங்கள்."),
+      plan: bilingual("Check that twice the product of 2x and 5 equals the middle term 20x. Then use the nonnegative square-root rule √(u²) = |u|.", "2x, 5 ஆகியவற்றின் பெருக்கற்பலனின் இருமடங்கு நடு உறுப்பு 20x என்பதைச் சரிபார்க்க. பின்னர் குறையற்ற வர்க்கமூல விதி √(u²) = |u| ஐப் பயன்படுத்துக."),
+      verify: bilingual("At x = −3 the radicand is 1 and 2x + 5 is −1. The absolute value gives the required square root 1.", "x = −3 இல் வர்க்கமூலக் குறிக்குள் உள்ள மதிப்பு 1. 2x + 5 இன் மதிப்பு −1. தனிமதிப்பை எடுத்தால் தேவையான வர்க்கமூலம் 1."),
+      stages: [
+        stage([0], 1, "Identify the square of a binomial", "ஈருறுப்புக் கோவையின் வர்க்கத்தைக் காண்க"),
+        stage([1], 1, "Take the principal square root", "முதன்மை வர்க்கமூலத்தைக் காண்க")
+      ]
+    },
+    "c10-3-ex3-7-q2-ii": {
+      understand: bilingual("The three square terms supply magnitudes 3x, 4y and 5z. The cross terms determine their relative signs.", "மூன்று வர்க்க உறுப்புகளிலிருந்து 3x, 4y, 5z கிடைக்கின்றன. கலப்பு உறுப்புகள் அவற்றின் உறவுக் குறிகளைத் தீர்மானிக்கின்றன."),
+      plan: bilingual("Choose −4y so both y cross terms are negative, and keep 3x and 5z with the same sign to obtain +30xz. Then use the nonnegative square-root rule √(u²) = |u|.", "y இடம்பெறும் இரு கலப்பு உறுப்புகளும் எதிர்க்குறியாக இருக்க −4y ஐத் தேர்ந்தெடுக்க. +30xz பெற 3x, 5z ஆகியவற்றுக்கு ஒரே குறியை எடுக்க. பின்னர் குறையற்ற வர்க்கமூல விதி √(u²) = |u| ஐப் பயன்படுத்துக."),
+      verify: bilingual("Expansion produces 2(3x)(−4y) = −24xy, 2(3x)(5z) = 30xz and 2(−4y)(5z) = −40yz. The three squares match the remaining terms.", "விரித்தால் 2(3x)(−4y) = −24xy, 2(3x)(5z) = 30xz, 2(−4y)(5z) = −40yz கிடைக்கின்றன. மூன்று வர்க்கங்களும் எஞ்சிய உறுப்புகளுடன் பொருந்துகின்றன."),
+      stages: [
+        stage([0], 1, "Match the squares and cross terms", "வர்க்க உறுப்புகளையும் கலப்பு உறுப்புகளையும் பொருத்துக"),
+        stage([1], 1, "Take the principal square root", "முதன்மை வர்க்கமூலத்தைக் காண்க")
+      ]
+    },
+    "c10-3-ex3-7-q2-iii": {
+      understand: bilingual("The radicand is a product of three quadratics. A linear factor can occur in more than one of the brackets.", "வர்க்கமூலக் குறிக்குள் மூன்று இரண்டாம் படிக் கோவைகளின் பெருக்கற்பலன் உள்ளது. ஒரு நேரியல் காரணி ஒன்றுக்கு மேற்பட்ட அடைப்புக்குறிகளில் வரலாம்."),
+      plan: bilingual("Split the middle terms using (−8, −1), (−14, 1) and (−7, 4). Count the copies of x − 2, 7x + 1 and 4x − 1. Then use the nonnegative square-root rule √(u²) = |u|.", "நடு உறுப்புகளை (−8, −1), (−14, 1), (−7, 4) எனப் பிரிக்க. x − 2, 7x + 1, 4x − 1 ஆகியவற்றின் அடுக்குகளை எண்ணுக. பின்னர் குறையற்ற வர்க்கமூல விதி √(u²) = |u| ஐப் பயன்படுத்துக."),
+      verify: bilingual("At x = 0 the three given factors multiply to 2 × (−2) × (−1) = 4. The proposed square root gives 2.", "x = 0 இல் மூன்று காரணிகளின் பெருக்கற்பலன் 2 × (−2) × (−1) = 4. கிடைத்த வர்க்கமூலம் 2 தருகிறது."),
+      stages: [
+        stage([0], 1, "Factor the three quadratics", "மூன்று இரண்டாம் படிக் கோவைகளையும் காரணிப்படுத்துக"),
+        stage([1], 1, "Pair the matching factors", "ஒரே மாதிரியான காரணிகளைச் சோடியாக்குக"),
+        stage([2], 1, "Take the principal square root", "முதன்மை வர்க்கமூலத்தைக் காண்க")
+      ]
+    },
+    "c10-3-ex3-7-q2-iv": {
+      understand: bilingual("The three quadratics have fractional coefficients. Pulling out a constant from each will reveal which linear factors pair up.", "மூன்று இரண்டாம் படிக் கோவைகளிலும் பின்னக் கெழுக்கள் உள்ளன. ஒவ்வொன்றிலிருந்தும் மாறிலியை வெளியே எடுத்தால் சோடியாகும் நேரியல் காரணிகள் தெரியும்."),
+      plan: bilingual("Extract 1/6, 1/2 and 1/3 before factoring. Pair the equal linear factors and rewrite their numerical product 1/36 as (1/6)². Then use the nonnegative square-root rule √(u²) = |u|.", "காரணிப்படுத்தும்முன் 1/6, 1/2, 1/3 ஆகியவற்றை வெளியே எடுக்க. ஒரே நேரியல் காரணிகளைச் சோடியாக்கி எண் பெருக்கற்பலன் 1/36 ஐ (1/6)² என எழுதுக. பின்னர் குறையற்ற வர்க்கமூல விதி √(u²) = |u| ஐப் பயன்படுத்துக."),
+      verify: bilingual("At x = 0 the three original factors give 1 × 2 × 2 = 4. The formula gives (1/6)|3 × 2 × 2| = 2.", "x = 0 இல் மூன்று அசல் காரணிகள் 1 × 2 × 2 = 4 தருகின்றன. விடையில் (1/6)|3 × 2 × 2| = 2 கிடைக்கிறது."),
+      working: {
+        1: {mathTa: display("\\text{பெருக்கற்பலன்}=\\dfrac{1}{36}(4x+3)^2(3x+2)^2(x+2)^2", "பெருக்கற்பலன் = (1/36)(4x + 3)²(3x + 2)²(x + 2)²")}
+      },
+      stages: [
+        stage([0], 1, "Extract the fractional constants and factor", "பின்ன மாறிலிகளை வெளியே எடுத்துக் காரணிப்படுத்துக"),
+        stage([1], 1, "Pair the matching factors", "ஒரே மாதிரியான காரணிகளைச் சோடியாக்குக"),
+        stage([2], 1, "Take the principal square root", "முதன்மை வர்க்கமூலத்தைக் காண்க")
+      ]
     }
   };
 })();

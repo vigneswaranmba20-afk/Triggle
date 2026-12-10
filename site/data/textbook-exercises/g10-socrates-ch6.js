@@ -1,5 +1,225 @@
 /* Grade 10 SOCRATES X — Trigonometry. Source and checks in ch6-review.md. */
 window.TriggleG10SocratesChapter6 = {
+  'c10-6-example-6-23': {
+    understand: {
+      en: "C is directly across the canal and D is 20 m farther from the tower on the same line. Both sight lines reach the same height AB.",
+      ta: "கால்வாயின் மறுகரையில் B-க்கு நேரெதிரே C உள்ளது. அதே நேர்க்கோட்டில் கோபுரத்திலிருந்து மேலும் 20 மீ தொலைவில் D உள்ளது. இரு பார்வைக்கோடுகளும் AB உயரத்தை அடைகின்றன."
+    },
+    plan: {
+      en: "Write tangent equations with horizontal distances BC and BC + 20. Divide the equations to eliminate AB, then substitute the canal width back into the first equation.",
+      ta: "BC, BC + 20 ஆகிய கிடைமட்டத் தொலைவுகளைப் பயன்படுத்தி இரு tan சமன்பாடுகளை எழுதுக. ஒன்றை மற்றொன்றால் வகுத்து AB-ஐ நீக்குக. கிடைத்த கால்வாய் அகலத்தை முதல் சமன்பாட்டில் பிரதியிடுக."
+    },
+    verify: {
+      en: "At the rounded answers, 18.07/11.29 is about 1.6005 and 18.07/31.29 is about 0.5775. These agree with the two given angles at the precision of the distances.",
+      ta: "முழுமையாக்கிய விடைகளில் 18.07/11.29 சுமார் 1.6005, 18.07/31.29 சுமார் 0.5775. தொலைவுகளின் துல்லிய அளவில் இவை கொடுக்கப்பட்ட இரு கோணங்களுக்குப் பொருந்துகின்றன."
+    },
+    working: {
+      "3": {
+        "en": "The textbook substitutes the already rounded width 11.29 m and obtains 18.07 m. Retaining the width before rounding gives approximately 18.0649 m, which rounds to 18.06 m.",
+        "ta": "பாடநூல், முழுமையாக்கிய அகலமான 11.29 மீ-ஐப் பிரதியிட்டு 18.07 மீ பெறுகிறது. அகலத்தை முன்கூட்டியே முழுமையாக்காமல் கணக்கிட்டால் சுமார் 18.0649 மீ கிடைக்கும். அது நூறில் ஒரு பங்கு வரை 18.06 மீ ஆகும்."
+      }
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Use the nearer point", ta: "அருகிலுள்ள புள்ளியைப் பயன்படுத்துக" } },
+      { indexes: [1], marks: 1 },
+      { indexes: [2, 3], marks: 2 },
+      { indexes: [4], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-24': {
+    understand: {
+      en: "The first leg is 24° east of north. The diagram shows the 55° turn clockwise, so the second leg is 79° east of north, or 11° north of east.",
+      ta: "முதல் பயணம் வடக்கிலிருந்து கிழக்கு நோக்கி 24° கோணத்தில் உள்ளது. படத்தில் 55° திருப்பம் கடிகாரத் திசையில் உள்ளது. எனவே அடுத்த பயணம் வடக்கிலிருந்து 79°, அதாவது கிழக்கிலிருந்து வடக்கு நோக்கி 11° கோணத்தில் உள்ளது."
+    },
+    plan: {
+      en: "Resolve the 250 km leg using the angle from north. Then resolve the 180 km leg using the angle from east and use the supplied trigonometric values.",
+      ta: "வடக்கிலிருந்து அளந்த கோணத்தால் 250 கி.மீ பாதையின் கூறுகளைக் காண்க. கிழக்கிலிருந்து அளந்த கோணத்தால் 180 கி.மீ பாதையின் கூறுகளைக் கணக்கிடுக. கொடுத்துள்ள முக்கோணவியல் விகிதங்களைப் பயன்படுத்துக."
+    },
+    verify: {
+      en: "On the first leg the northern component is larger. On the second leg the eastern component is larger. The component squares on each leg also sum approximately to its length squared.",
+      ta: "முதல் பாதையில் வடக்குக் கூறு பெரியது. இரண்டாம் பாதையில் கிழக்குக் கூறு பெரியது. ஒவ்வொரு பாதையின் கூறுகளின் வர்க்கங்களைக் கூட்டினால் அப்பாதை நீளத்தின் வர்க்கம் தோராயமாகக் கிடைக்கும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Set the two bearings", ta: "இரு திசைக் கோணங்களையும் குறிக்கவும்" } },
+      { indexes: [1], marks: 2 },
+      { indexes: [2], marks: 2 },
+      { indexes: [3], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-25': {
+    understand: {
+      en: "From X the two tree tops lie on the same 40° line in the figure. The smaller tree is 8 m away horizontally and the segment between the tops is 20 m.",
+      ta: "படத்தில் X-இலிருந்து இரு மர உச்சிகளும் 40° பார்வைக்கோட்டில் உள்ளன. சிறிய மரம் கிடைமட்டமாக 8 மீ தொலைவில் உள்ளது. இரு உச்சிகளுக்கு இடையிலான நீளம் 20 மீ."
+    },
+    plan: {
+      en: "Use the cosine of 40° for the sight distance to the smaller tree. For the second part, apply the same cosine to the longer triangle and subtract the initial horizontal span.",
+      ta: "சிறிய மரத்தின் உச்சி வரையிலான பார்வைத் தொலைவை cos 40° கொண்டு காண்க. அடுத்த பகுதிக்கு, பெரிய முக்கோணத்தில் இதே cos விகிதத்தைப் பயன்படுத்தி முதல் கிடைமட்டத் தொலைவைக் கழிக்கவும்."
+    },
+    verify: {
+      en: "Since the two tops share the sight line, their ground separation also equals the horizontal projection 20 cos 40° = 15.32 m using the supplied cosine.",
+      ta: "இரு உச்சிகளும் ஒரே பார்வைக்கோட்டில் உள்ளன. எனவே கொடுத்துள்ள cos மதிப்பைப் பயன்படுத்தினால் அவற்றின் கிடைமட்ட இடைவெளி 20 cos 40° = 15.32 மீ ஆகும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Identify the shared sight line", ta: "பொதுவான பார்வைக்கோட்டை அறிக" } },
+      { indexes: [1], marks: 1 },
+      { indexes: [2], marks: 2 },
+      { indexes: [3], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-26': {
+    understand: {
+      en: "The 60° depression is measured from the horizontal at C. The horizontal ground is parallel to that line, so the angle at the ball is also 60°.",
+      ta: "C-இல் உள்ள கிடைமட்டக் கோட்டிலிருந்து 60° இறக்கக்கோணம் அளக்கப்படுகிறது. தரை அந்தக் கோட்டிற்கு இணை என்பதால் பந்து உள்ள இடத்திலும் 60° கோணம் கிடைக்கிறது."
+    },
+    plan: {
+      en: "In the right triangle, use the 20 m height as the opposite side and the required distance AB as the adjacent side. Solve tan 60° = 20/AB.",
+      ta: "செங்கோண முக்கோணத்தில் 20 மீ உயரம் எதிர்ப்பக்கம், தேடும் தொலைவு AB அடுத்துள்ள பக்கம். tan 60° = 20/AB சமன்பாட்டைத் தீர்க்கவும்."
+    },
+    verify: {
+      en: "Using the rounded length, 20/11.55 is about 1.732, consistent with tan 60°.",
+      ta: "முழுமையாக்கிய நீளத்தைப் பயன்படுத்தினால் 20/11.55 சுமார் 1.732. இது tan 60° மதிப்புடன் பொருந்துகிறது."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Transfer the angle to the ground", ta: "கோணத்தைத் தரை மட்டத்திற்கு மாற்றுக" } },
+      { indexes: [1], marks: 1 },
+      { indexes: [2], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-27': {
+    understand: {
+      en: "M is on the taller building at the same level as A, the top of the 60 m building. The 140 m span is AM and the height difference is CM.",
+      ta: "60 மீ உயரமுள்ள கட்டடத்தின் உச்சி A. உயர்ந்த கட்டடத்தில் அதே மட்டத்திலுள்ள புள்ளி M. AM என்ற கிடைமட்டத் தொலைவு 140 மீ, CM உயர வேறுபாடு."
+    },
+    plan: {
+      en: "Transfer the 30° depression at C to the equal elevation at A. Find CM with tangent and add the 60 m below M.",
+      ta: "C-இல் உள்ள 30° இறக்கக்கோணத்துக்கு இணையான A-இன் ஏற்றக்கோணத்தைப் பயன்படுத்துக. tan விகிதத்தால் CM-ஐக் கண்டு, M-க்குக் கீழுள்ள 60 மீ-ஐக் கூட்டுக."
+    },
+    verify: {
+      en: "The difference 140.83 − 60 = 80.83 m over the 140 m horizontal span gives about 0.5774, agreeing with tan 30°.",
+      ta: "உயர வேறுபாடு 140.83 − 60 = 80.83 மீ. அதை 140 மீ கிடைமட்டத் தொலைவால் வகுத்தால் சுமார் 0.5774 கிடைக்கும். இது tan 30°-க்குப் பொருந்துகிறது."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Draw the horizontal at the lower roof", ta: "தாழ்ந்த கட்டட உச்சியில் கிடைமட்டம் வரைக" } },
+      { indexes: [1], marks: 2 },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-28': {
+    understand: {
+      en: "Both sight lines are measured from the 50 m tower top. The 45° line reaches the foot of the tree, and the 30° line reaches its top.",
+      ta: "50 மீ கோபுரத்தின் உச்சியிலிருந்து இரு பார்வைக்கோடுகளும் தொடங்குகின்றன. 45° பார்வைக்கோடு மரத்தின் அடியையும் 30° கோடு அதன் உச்சியையும் அடைகின்றன."
+    },
+    plan: {
+      en: "Use 45° to find the horizontal separation. Then use 30° and the same separation to find the drop to the tree top. Subtract that drop from 50 m.",
+      ta: "45° கோணத்தால் கிடைமட்ட இடைவெளியைக் காண்க. அதே இடைவெளியையும் 30° கோணத்தையும் பயன்படுத்தி மர உச்சி வரையிலான உயரக் குறைவைக் கணக்கிடுக. அதை 50 மீ-லிருந்து கழிக்கவும்."
+    },
+    verify: {
+      en: "For a 21.13 m tree, the drop from the tower top is 28.87 m. The two ratios are 50/50 = 1 and 28.87/50 ≈ 0.5774.",
+      ta: "மரத்தின் உயரம் 21.13 மீ எனில் கோபுர உச்சிக்கும் மர உச்சிக்கும் உள்ள உயர வேறுபாடு 28.87 மீ. இரு விகிதங்கள் 50/50 = 1, 28.87/50 ≈ 0.5774."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Find the ground separation", ta: "தரையிலுள்ள இடைவெளியைக் காண்க" } },
+      { indexes: [1], marks: 2 },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-29': {
+    understand: {
+      en: "Both ships lie on the same side along one line from the 60 m lighthouse. The 45° sight line reaches the nearer ship B.",
+      ta: "60 மீ கலங்கரை விளக்கத்திலிருந்து ஒரே பக்கத்தில் ஒரே நேர்க்கோட்டில் இரு கப்பல்களும் உள்ளன. 45° பார்வைக்கோடு அருகிலுள்ள B கப்பலை அடைகிறது."
+    },
+    plan: {
+      en: "Convert each depression angle to its equal angle of elevation and use tangent to find the ground-level distances from C. Subtract the nearer distance from the farther one.",
+      ta: "ஒவ்வொரு இறக்கக்கோணத்திற்கும் சமமான ஏற்றக்கோணத்தைப் பயன்படுத்துக. tan விகிதங்களால் C-இலிருந்து தரை மட்டத் தொலைவுகளைக் கண்டு, அதிகத் தொலைவிலிருந்து குறைந்த தொலைவைக் கழிக்கவும்."
+    },
+    verify: {
+      en: "The 45° triangle has equal 60 m legs. Adding the rounded gap of 52.85 m gives 112.85 m, whose height-to-distance ratio agrees with tan 28°.",
+      ta: "45° முக்கோணத்தின் இரு செங்குத்துப் பக்கங்களும் 60 மீ. அதனுடன் 52.85 மீ இடைவெளியைக் கூட்டினால் 112.85 மீ கிடைக்கும். அதற்கான உயரம்–தொலைவு விகிதம் tan 28°-க்குப் பொருந்துகிறது."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Find the nearer ship", ta: "அருகிலுள்ள கப்பலின் தொலைவைக் காண்க" } },
+      { indexes: [1], marks: 2 },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-30': {
+    understand: {
+      en: "The boat first lies 200 m horizontally from the tower foot. After 10 seconds it is farther along the same line in the diagram.",
+      ta: "முதலில் படகு கோபுர அடியிலிருந்து கிடைமட்டமாக 200 மீ தொலைவில் உள்ளது. படத்தில் 10 வினாடிகளுக்குப் பிறகு அதே நேர்க்கோட்டில் மேலும் விலகிச் செல்கிறது."
+    },
+    plan: {
+      en: "Use the 60° position to find the observer’s height and the 45° position to find the second distance from the tower. Subtract, divide by 10 seconds and convert metres per second to kilometres per hour.",
+      ta: "60° நிலையிலிருந்து பார்வையாளரின் உயரத்தையும் 45° நிலையிலிருந்து கோபுரத்திற்கான இரண்டாம் தொலைவையும் காண்க. தொலைவுகளைக் கழித்து 10 வினாடிகளால் வகுத்து, மீ/வி-ஐ கி.மீ/மணி ஆக மாற்றுக."
+    },
+    verify: {
+      en: "Converting 52.704 km/h back gives 14.64 m/s. In 10 seconds that is 146.4 m, matching the change in the boat’s distance from the tower.",
+      ta: "52.704 கி.மீ/மணியை மாற்றினால் 14.64 மீ/வி கிடைக்கும். 10 வினாடிகளில் இது 146.4 மீ. கோபுரத்திலிருந்து படகின் தொலைவில் ஏற்பட்ட மாற்றம் இதுவே."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Find the observer’s height", ta: "பார்வையாளரின் உயரத்தைக் காண்க" } },
+      { indexes: [1], marks: 2 },
+      { indexes: [2, 3], marks: 2 }
+    ]
+  },
+  'c10-6-example-6-31': {
+    understand: {
+      en: "The observation point O is 12 m above ground. The horizontal OM cuts the tower so MP′ = 12 m and MP = h − 12.",
+      ta: "பார்வைப் புள்ளி O தரையிலிருந்து 12 மீ உயரத்தில் உள்ளது. கிடைமட்டக் கோடு OM கோபுரத்தை M-இல் சந்திக்கிறது. எனவே MP′ = 12 மீ, MP = h − 12."
+    },
+    plan: {
+      en: "Use tangent in the two triangles above and below OM. Both give the same horizontal span, so equate the two expressions and solve for h.",
+      ta: "OM-க்கு மேலேயும் கீழேயும் உள்ள முக்கோணங்களில் tan விகிதத்தைப் பயன்படுத்துக. இரண்டிலும் கிடைமட்டத் தொலைவு ஒன்றே என்பதால் இரு கோவைகளையும் சமப்படுத்தி h-ஐக் காண்க."
+    },
+    verify: {
+      en: "With OM = 12√3 m, the upper rise is 36 m and the lower drop is 12 m. Their ratios to OM give tan 60° and tan 30° respectively.",
+      ta: "OM = 12√3 மீ எனில் மேலுள்ள உயரம் 36 மீ, கீழுள்ள உயரம் 12 மீ. இவற்றை OM-ஆல் வகுக்கும்போது முறையே tan 60°, tan 30° கிடைக்கின்றன."
+    },
+    historicalMarks: 5,
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Mark the common horizontal span", ta: "பொதுவான கிடைமட்டத் தொலைவைக் குறிக்கவும்" } },
+      { indexes: [1], marks: 2 },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-32': {
+    understand: {
+      en: "Point A sees the tower top C at 45° and the pole top D at 60°. The two vertical heights are x and x + 5, with the same ground distance y.",
+      ta: "A-இலிருந்து கோபுர உச்சி C-ஐ 45° கோணத்திலும் கம்ப உச்சி D-ஐ 60° கோணத்திலும் காணலாம். செங்குத்து உயரங்கள் x, x + 5. இரண்டுக்கும் y என்ற பொதுக் கிடைமட்டத் தொலைவு உள்ளது."
+    },
+    plan: {
+      en: "Use 45° to show x = y. Substitute into the tangent equation for 60°, solve for x and rationalise before using √3 ≈ 1.732.",
+      ta: "45° கோணத்தால் x = y எனக் காண்க. அதை 60°-க்கான tan சமன்பாட்டில் பிரதியிட்டு x-ஐக் காண்க. பகுதியை விகிதமுறு எண்ணாக்கிய பிறகு √3 ≈ 1.732 பயன்படுத்துக."
+    },
+    verify: {
+      en: "The rounded value x = 6.83 m gives (x + 5)/x ≈ 1.732. The height excluding the pole equals the ground distance, as the 45° ratio requires.",
+      ta: "தோராய மதிப்பு x = 6.83 மீ எனில் (x + 5)/x ≈ 1.732. 45° விகிதத்தின்படி கம்பமற்ற கோபுர உயரமும் கிடைமட்டத் தொலைவும் சமம்."
+    },
+    historicalMarks: 5,
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Use the 45° sight line", ta: "45° பார்வைக்கோட்டைப் பயன்படுத்துக" } },
+      { indexes: [1], marks: 2 },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-33': {
+    understand: {
+      en: "The window W is h metres above level ground. Segment AW is horizontal, so AQ = h and PA = x is the extra height of the opposite house above the window.",
+      ta: "சன்னல் W சமமான தரையிலிருந்து h மீ உயரத்தில் உள்ளது. AW கிடைமட்டம் என்பதால் AQ = h. சன்னல் மட்டத்திற்கு மேல் எதிர் வீட்டின் உயரம் PA = x."
+    },
+    plan: {
+      en: "Write the street width AW in terms of the elevation angle θ₁ and again in terms of the depression angle θ₂. Equate them to find x, then add h.",
+      ta: "தெரு அகலம் AW-ஐ ஏற்றக்கோணம் θ₁ மூலமும் இறக்கக்கோணம் θ₂ மூலமும் எழுதுக. அவற்றைச் சமப்படுத்தி x-ஐக் காண்க. பின்னர் h-ஐக் கூட்டுக."
+    },
+    verify: {
+      en: "Equal elevation and depression angles would place the window halfway up the opposite house. Equal cotangents reduce the formula to 2h.",
+      ta: "ஏற்றக்கோணமும் இறக்கக்கோணமும் சமமாக இருந்தால் சன்னல் மட்டம் எதிர் வீட்டின் பாதி உயரத்தில் அமையும். cot மதிப்புகள் சமமாகும்போது சூத்திரம் 2h எனச் சுருங்கும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Express the width using the top triangle", ta: "மேல் முக்கோணத்தின் வழியே தெரு அகலத்தை எழுதுக" } },
+      { indexes: [1], marks: 1 },
+      { indexes: [2, 3], marks: 2 }
+    ]
+  },
   'c10-6-example-6-13': {
     understand: {
       en: "The two fractions share the same cosine and sine but have different denominators. Both cos A − sin A and cos A + sin A must be nonzero.",

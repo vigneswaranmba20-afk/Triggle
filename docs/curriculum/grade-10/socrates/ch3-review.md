@@ -130,3 +130,19 @@ Checked both official revised 2025 exercise images (English PDF 109, printed 103
 Q6 was independently verified by expanding its numerator to 2A² + 2B², then evaluating A ÷ B = x. The localized workings for Q7 and Q8 retain named rates, weight labels and units. Formula breaks preserve the canonical operations and make long rows easier to read at phone widths.
 
 Independent exact arithmetic checked nine rational identities and both word problems. Static overlay checks preserved all 48 earlier routes and compiled 74 bilingual KaTeX fields. ECHO identifies an exact 2-mark whole-question match for Q1(iii), March 2025 regular Q18. The two stages allocate a mark each. All other allocations are suggested practice marks.
+
+## Exercise 3.7
+
+Checked seven expressions against both official revised 2025 exercise images (English PDF 111, printed 105, and Tamil PDF 113, printed 107) and Answer Appendices (English PDF 344, printed 338, and Tamil PDF 358, printed 352). Both editions show two copies of (b − c)⁴ in Q1(iii)'s denominator and place x outside the radical √14 in Q1(ii). The overlay uses the source’s principal, nonnegative square-root convention and keeps all 17 canonical working rows. In Q2(iv), the Tamil working labels the product in Tamil.
+
+| Subpart | Verified principal square root | Original restriction |
+| --- | --- | --- |
+| 1(i) | 2 times the absolute value of y⁴z⁶/x² | x, y, z nonzero |
+| 1(ii) | 4 times the absolute value of (√7 x + √2)/(4x − 1) | x ≠ 1/4 |
+| 1(iii) | 11/9 times the absolute value of (a + b)⁴(x + y)⁴/(a − b)⁶ | a ≠ b, b ≠ c |
+| 2(i) | Absolute value of 2x + 5 | All real x |
+| 2(ii) | Absolute value of 3x − 4y + 5z | All real x, y, z |
+| 2(iii) | Absolute value of (x − 2)(7x + 1)(4x − 1) | All real x |
+| 2(iv) | 1/6 times the absolute value of (4x + 3)(3x + 2)(x + 2) | All real x |
+
+Independent symbolic arithmetic squared each displayed result and recovered its radicand. It also confirmed the original denominator restrictions. Static validation compiled 48 English/Tamil KaTeX fields and preserved all 59 earlier routes. No exact ECHO matches were found. Marks are suggested practice marks.

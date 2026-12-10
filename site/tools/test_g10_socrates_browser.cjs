@@ -11,6 +11,11 @@ const pilot = [
 ];
 const mobileWidths = [320, 360, 390, 412];
 const figureRoutes = new Set([
+  'c10-4-ex4-3-q2', 'c10-4-ex4-3-q4', 'c10-4-ex4-3-q8',
+  'c10-4-ex4-4-q3', 'c10-4-ex4-4-q6', 'c10-4-ex4-4-q10',
+  'c10-4-ex4-5-q4', 'c10-4-ex4-5-q8', 'c10-4-ex4-5-q10',
+  'c10-4-ex4-5-q14', 'c10-4-ex4-5-q15',
+  'c10-4-unit-q1-i', 'c10-4-unit-q1-ii', 'c10-4-unit-q2', 'c10-4-unit-q4',
   'c10-1-example-1-10', 'c10-7-ex7-1-q10', 'c10-7-ex7-3-q4',
   'c10-7-ex7-3-q6', 'c10-8-ex8-4-q6',
   'c10-8-example-8-17', 'c10-8-example-8-22', 'c10-8-example-8-24'
@@ -104,7 +109,8 @@ async function main() {
         for (const id of ids) {
           try {
             await page.goto(`${app.base}/index.html?class=10&question=${id}`, { waitUntil: 'domcontentloaded' });
-            const figure = figureRoutes.has(id) || /^c10-(?:4-ex4-2-|6-ex6-[34]-|6-unit-q[5-9])/.test(id);
+            const figure = figureRoutes.has(id) ||
+              /^c10-(?:4-ex4-2-|4-ex4-4-q1[1-6]$|6-ex6-[34]-|6-unit-q[5-9])/.test(id);
             await check(page, id, overlays.get(id), { width, figure });
             const route = inventory.get(id);
             if (route.historicalTags.length) {

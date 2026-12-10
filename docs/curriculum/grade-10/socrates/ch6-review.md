@@ -1,6 +1,6 @@
 # Chapter 6 · Trigonometry
 
-Eighty-nine routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
+One hundred routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
 
 Both revised 2025 books were inspected as page images. Their Drive IDs and hashes are in the [chapter source manifest](../../../../site/data/textbook-fidelity/g10-ch6-ex6-1.json).
 
@@ -73,3 +73,16 @@ All ten examples and their printed figures where applicable were checked in both
 | 6.15–6.17 | 248–249 / 254–255 | 256–257 / 262–263 | In 6.15 exclude tan A = 1 as well as zero sine and cosine. In 6.16 the common secant/cosecant difference is nonzero, and 1 + sin A cos A is at least 1/2. In 6.17 expansion of the cube of sin² θ + cos² θ gives exactly the simplified left side. |
 | 6.18–6.20 | 252–253 / 258–259 | 261–262 / 267–268 | Inverse tangent gives 38.6598° and 69.4439° in 6.18. Both editions print the truncated intermediate tangent 2.66 and use equality notation for approximate tangent values. The overlay gives exact ratios and approximation symbols for the angles. Reverse substitutions recover tan 30° in 6.19 and sin 60° in 6.20. |
 | 6.21–6.22 | 253–254 / 259–260 | 262–263 / 268–269 | In 6.21 the figures place the ships and tower foot on one straight line, with the foot between the ships. In 6.22 the total height divided by the common ground distance reproduces the supplied approximation 1.732. |
+
+## Worked Examples 6.23–6.33
+
+Both editions’ problems, solutions and diagrams were visually checked. Example 6.31 retains July 2025 supplementary Q37 for five marks. Example 6.32 retains July 2024 supplementary Q38 for five marks. Other scores are suggested.
+
+| Examples | English printed / PDF | Tamil printed / PDF | Independent check |
+| --- | --- | --- | --- |
+| 6.23–6.25 | 254–257 / 260–263 | 263–265 / 269–271 | For 6.23, solve the two tangent equations using the same vertical height and the ground spans differing by 20 m. Both editions round the canal width to 11.29 m before computing the tower height as 18.07 m. Retaining precision through the last calculation gives 18.06 m to the nearest hundredth. The overlay explains the difference while preserving the printed result. For 6.24, the figure fixes the 55° turn as clockwise. Project both paths using the supplied rounded trig values. In 6.25 the ground separation is also the horizontal projection of the 20 m line between the two tree tops. |
+| 6.26–6.28 | 258–259 / 264–265 | 266–267 / 272–273 | Parallel horizontal lines give the angle transfer in 6.26. In 6.27 and 6.28, compute the vertical difference separately and reverse-check the ratios using the corresponding shared horizontal distances. |
+| 6.29–6.30 | 260–261 / 266–267 | 268–269 / 274–275 | The diagrams show the same-side positions, so horizontal ranges are subtracted. For 6.30, convert the result back from kilometres per hour to metres per second and multiply by 10 seconds to verify the displacement. |
+| 6.31–6.33 | 262–264 / 268–270 | 270–272 / 276–278 | Substitution verifies both given angles in 6.31 and 6.32. For 6.33, tan θ₁/tan θ₂ gives the same height multiplier as the printed cotangent ratio. Equal angles independently give twice the window height. |
+
+All 33 canonically registered worked examples and 67 eligible exercise or MCQ routes have bilingual SOCRATES overlays. The two canonical Exercise 6.1 Q7 routes remain unscored for the documented source conflicts.
