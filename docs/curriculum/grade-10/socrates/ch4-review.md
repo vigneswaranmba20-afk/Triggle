@@ -100,3 +100,18 @@ Both 2025 editions were examined visually, including each continuation. The solv
 | 4.25 | 198 / 204–205 | Similar right triangles give TP = 4 × 5/3 = 20/3 cm. The independent right triangle check gives TP² = (16/3)² + 4². |
 | 4.26 | 198 / 205 | The alternate segment theorem gives a corresponding inscribed angle of 50° and central angle 100°. |
 | 4.27 | 198 / 205 | The equal tangent pieces at the vertices have lengths 3, 4 and 6 cm. The side BC has pieces 4 and 6 cm. |
+### Worked Examples 4.28–4.34
+
+Both editions were checked visually through the illustrated worked solutions. Example 4.31 has an exact whole-question ECHO total of 8 marks from March 2024 Q43(b) and March 2026 Q43(b). Individual stage credits and the remaining example totals are practice guidance.
+
+| Example | English / Tamil PDF pages | Independent check |
+| --- | --- | --- |
+| 4.28 | 199 / 205 | In coordinates the tangent line y = −4 cuts the outer circle x² + y² = 25 at x = ±3, giving chord length 6 cm. |
+| 4.29 | 199 / 206 | The perpendicular through a point 3 cm from the centre has only that point in common with the circle. |
+| 4.30 | 200 / 206 | Example coordinates confirm equality of the copied and inscribed angles and perpendicularity to the radius. The constructed line uses the ray on the side of LM opposite N. |
+| 4.31 | 200–201 / 207 | Exact intersections of the two circles have coordinates (9/8, ±3√55/8), distance √55 from P, and perpendicular radii at contact. |
+| 4.32 | 202 / 209 | The average of the three vertex vectors lies on every median, as verified independently of the Ceva proof. |
+| 4.33 | 203 / 209–210 | The printed diagram supplies concurrence, which the printed sentence leaves implicit in both editions. The cyclic product equals 1 for BD = 12 and DC = 3, with sum 15. |
+| 4.34 | 203 / 210 | The printed text places R on AB, and the figure specifies the extension past B. The signed Menelaus product is −1 and the unsigned source expression with RA/RB is 1. A coordinate construction with the listed distances independently identifies a single line through P, Q and R. |
+
+Example 4.9 restores the two missing printed base-segment labels x = CL and y = LA in the existing vector drawing.

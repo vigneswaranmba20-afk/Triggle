@@ -1463,4 +1463,196 @@
     stages: [{"indexes": [0], "marks": 2, "title": {"en": "Use the second circle to connect the angles at C and B.", "ta": "C, B கோணங்களைத் தொடர்புபடுத்த இரண்டாம் வட்டத்தைப் பயன்படுத்துக."}}, {"indexes": [1], "marks": 2}, {"indexes": [2], "marks": 1}]
   }
   });
+  Object.assign(window.TriggleG10SocratesChapter4, {
+'c10-4-example-4-28': {
+      understand: bilingual(
+        "Which circle contains the endpoints of the chord, and which circle touches the chord at its midpoint?",
+        "நாணின் முனைகள் எந்த வட்டத்தில் உள்ளன? எந்த வட்டம் நாணை அதன் நடுப்புள்ளியில் தொடுகிறது?"
+      ),
+      plan: bilingual(
+        "Draw the radius OA to the point of tangency and the larger radius OB to a chord endpoint. Use OA perpendicular to BC to find half the chord, then double it.",
+        "தொடுபுள்ளிக்கு OA ஆரத்தையும் நாணின் முனைக்கு OB என்ற பெரிய ஆரத்தையும் வரைக. OA என்பது BC-க்குச் செங்குத்து என்பதைப் பயன்படுத்தி அரை நாணைக் காண்க. பின்னர் இரட்டிக்கவும்."
+      ),
+      verify: bilingual(
+        "Place the centre at (0, 0) and the tangent chord on the line y = −4. The outer circle equation gives x² + 16 = 25, so the chord endpoints have x-coordinates −3 and 3.",
+        "மையத்தை (0, 0)-இல் வைத்து, தொடும் நாணை y = −4 என்ற கோட்டில் கொள்க. வெளி வட்டச் சமன்பாட்டிலிருந்து x² + 16 = 25. எனவே நாணின் முனைகளின் x ஆயத்தொலைவுகள் −3, 3."
+      ),
+      stages: [
+        stage([0,1], 1, "Identify the radius perpendicular to the chord", "நாணுக்குச் செங்குத்தான ஆரத்தைக் கண்டறிதல்"),
+        stage([2], 1, "Find and double the half-chord", "அரை நாணைக் கண்டு இரட்டித்தல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`AB=\sqrt{5^2-4^2}=3\text{ செ.மீ.}\implies BC=6\text{ செ.மீ.}`, "அரை நாண் AB = 3 செ.மீ., முழு நாண் BC = 6 செ.மீ.")},
+        1: {mathTa: display(String.raw`OA=4\text{ செ.மீ.},\quad OB=5\text{ செ.மீ.},\quad OA\perp BC`, "OA = 4 செ.மீ., OB = 5 செ.மீ., OA ⟂ BC.")},
+        2: {mathTa: display(String.raw`\begin{aligned}AB^2&=5^2-4^2=9\\AB&=3\text{ செ.மீ.}\\BC&=2AB=6\text{ செ.மீ.}\end{aligned}`, "AB² = 9, AB = 3 செ.மீ. எனவே BC = 6 செ.மீ.")}
+      },
+      answerMath: {
+        en: display(String.raw`BC=6\text{ cm}`, "BC = 6 cm."),
+        ta: display(String.raw`BC=6\text{ செ.மீ.}`, "BC = 6 செ.மீ.")
+      }
+    },
+    'c10-4-example-4-29': {
+      understand: bilingual(
+        "What line through P makes a right angle with the radius OP?",
+        "P வழியாக OP ஆரத்துடன் செங்கோணம் அமைக்கும் கோடு எது?"
+      ),
+      plan: bilingual(
+        "Draw the radius to P. Mark equal distances on either side of P on the radius line, then use intersecting equal compass arcs to construct a perpendicular through P.",
+        "P வரை ஆரத்தை வரைக. ஆரக்கோட்டில் P-இன் இருபுறமும் சம தூரங்களைக் குறிக்கவும். அந்தப் புள்ளிகளிலிருந்து சம ஆர விற்களை வெட்டச் செய்து P வழியாகச் செங்குத்து வரைக."
+      ),
+      verify: bilingual(
+        "For any other point X on the perpendicular, OX² = OP² + PX² is greater than 3². So P is its only point on the circle.",
+        "செங்குத்துக் கோட்டிலுள்ள மற்றொரு புள்ளி X-க்கு OX² = OP² + PX² என்பது 3²-ஐ விட அதிகம். எனவே அந்தக் கோட்டில் P மட்டுமே வட்டத்தின் மீது உள்ளது."
+      ),
+      stages: [
+        stage([0,1], 1, "Draw the circle and mark the radius", "வட்டத்தை வரைந்து ஆரத்தைக் குறித்தல்"),
+        stage([2,3], 1, "Construct and justify the perpendicular tangent", "செங்குத்துத் தொடுகோட்டை வரைந்து நிறுவுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`OP=3\text{ செ.மீ.},\quad TT'\perp OP`, "OP = 3 செ.மீ., TT′ ஆனது P-இல் OP-க்குச் செங்குத்து.")},
+        1: {mathTa: display(String.raw`OP=r=3\text{ செ.மீ.}`, "OP = ஆரம் = 3 செ.மீ.")},
+        2: {mathTa: display(String.raw`\angle OPT=\angle OPT'=90^\circ\implies TT'\text{ தொடுகோடு}`, "∠OPT = ∠OPT′ = 90°. எனவே TT′ தொடுகோடு.")}
+      },
+      answerMath: {
+        en: display(String.raw`TT'\perp OP\quad\text{at }P`, "TT′ is the tangent, perpendicular to radius OP at P."),
+        ta: display(String.raw`P\text{-இல் }TT'\perp OP`, "TT′ என்பது P-இல் OP-க்குச் செங்குத்தான தொடுகோடு.")
+      }
+    },
+    'c10-4-example-4-30': {
+      understand: bilingual(
+        "Which inscribed angle is subtended by chord LM and on which side of LM must its copied ray lie?",
+        "LM நாண் எந்த வட்டக்கோணத்தைத் தாங்குகிறது? அந்தக் கோணத்தை நகலெடுக்கும் கதிர் LM-இன் எந்தப் புறத்தில் அமைய வேண்டும்?"
+      ),
+      plan: bilingual(
+        "Draw a chord LM and choose N on the circle distinct from its ends. Copy ∠MNL onto L on the opposite side of LM from N, then extend the copied ray to a line.",
+        "LM நாணை வரைந்து அதன் முனைகள் அல்லாத N என்ற வட்டப் புள்ளியைத் தேர்ந்தெடுக்கவும். N இருக்கும் புறத்துக்கு எதிர்ப்புறத்தில் L-இல் ∠MNL-ஐ நகலெடுக்கவும். நகலெடுத்த கதிரை முழுக் கோடாக நீட்டிக்கவும்."
+      ),
+      verify: bilingual(
+        "The copied angle and the inscribed angle stand on the same chord from opposite segments. The converse tangent–chord result guarantees tangency at L, and the resulting line is perpendicular to OL.",
+        "நகலெடுத்த கோணமும் வட்டக்கோணமும் ஒரே நாணை எதிரெதிர் வட்டத்துண்டுகளிலிருந்து தாங்குகின்றன. தொடுகோடு–நாண் தேற்றத்தின் மறுதலைப்படி L-இல் தொடுகோடு கிடைக்கிறது. அக்கோடு OL-க்குச் செங்குத்தாக அமையும்."
+      ),
+      stages: [
+        stage([0,1], 1, "Draw the chord and its inscribed angle", "நாணையும் அதற்குரிய வட்டக்கோணத்தையும் வரைதல்"),
+        stage([2,3], 1, "Copy the alternate angle and justify the tangent", "மாற்றுக் கோணத்தை நகலெடுத்துத் தொடுகோட்டை நிறுவுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`r=4\text{ செ.மீ.},\quad\angle TLM=\angle MNL`, "ஆரம் 4 செ.மீ., ∠TLM = ∠MNL.")},
+        1: {mathTa: display(String.raw`\text{நாண் }LM\quad\longrightarrow\quad\text{வட்டக்கோணம் }\angle MNL`, "LM என்ற நாண் ∠MNL என்ற வட்டக்கோணத்தைத் தாங்குகிறது.")},
+        2: {mathTa: display(String.raw`\angle TLM=\angle MNL\implies TT'\text{ தொடுகோடு}`, "∠TLM = ∠MNL என்பதால் TT′ தொடுகோடு.")},
+        3: {mathTa: display(String.raw`\angle TLM=\angle MNL\iff TT'\text{ என்பது }L\text{-இல் தொடுகோடு}`, "∠TLM = ∠MNL எனில், மேலும் எனில் மட்டுமே TT′ என்பது L-இல் தொடுகோடு.")}
+      },
+      answerMath: {
+        en: display(String.raw`\angle TLM=\angle MNL\implies TT'\text{ tangent at }L`, "TT′ is tangent at L."),
+        ta: display(String.raw`\angle TLM=\angle MNL\implies L\text{-இல் }TT'\text{ தொடுகோடு}`, "TT′ என்பது L-இல் தொடுகோடு.")
+      }
+    },
+    'c10-4-example-4-31': {
+      understand: bilingual(
+        "Which segment should be the diameter of the auxiliary circle so that each possible tangent point gives a right angle?",
+        "ஒவ்வொரு தொடுபுள்ளியிலும் செங்கோணம் கிடைக்க துணை வட்டத்தின் விட்டமாக எந்தக் கோட்டுத்துண்டை எடுக்க வேண்டும்?"
+      ),
+      plan: bilingual(
+        "Draw the given circle with radius 3 cm and a point P at distance 8 cm. Bisect OP and use it as the diameter of a second circle. Join its two intersections with the given circle to P.",
+        "ஆரம் 3 செ.மீ. கொண்ட வட்டத்தை வரைந்து, மையத்திலிருந்து 8 செ.மீ. தொலைவில் P-ஐக் குறிக்கவும். OP-ஐ இருசமமாகப் பிரித்து அதைத் துணை வட்டத்தின் விட்டமாகக் கொள்க. இரு வட்டங்களும் வெட்டும் புள்ளிகளை P உடன் இணைக்கவும்."
+      ),
+      verify: bilingual(
+        "Using O = (0, 0) and P = (8, 0), the intersection points have x-coordinate 9/8 and y-coordinates ±3√55/8. Their distance to P is √55 cm, which agrees with the measured 7.4 cm.",
+        "O = (0, 0), P = (8, 0) எனில் இரு வெட்டுப்புள்ளிகளின் x ஆயத்தொலைவு 9/8, y ஆயத்தொலைவுகள் ±3√55/8. அவற்றிலிருந்து P வரையிலான தூரம் √55 செ.மீ.; அளந்த 7.4 செ.மீ.-உடன் பொருந்துகிறது."
+      ),
+      stages: [
+        stage([0,1], 2, "Draw the given circle and bisect OP", "கொடுக்கப்பட்ட வட்டத்தை வரைந்து OP-ஐ இருசமமாகப் பிரித்தல்"),
+        stage([2], 2, "Find and join the two tangency points", "இரு தொடுபுள்ளிகளைக் கண்டு இணைத்தல்"),
+        stage([3], 2, "Check both measured lengths", "அளந்த இரு நீளங்களையும் சரிபார்த்தல்"),
+        stage([4], 2, "Prove tangency using the semicircle", "அரைவட்டத்தைப் பயன்படுத்தித் தொடுகோடுகளை நிறுவுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`r=\frac62=3\text{ செ.மீ.},\quad OP=8\text{ செ.மீ.}`, "ஆரம் r = 3 செ.மீ., OP = 8 செ.மீ.")},
+        1: {mathTa: display(String.raw`r=3\text{ செ.மீ.},\quad OP=8\text{ செ.மீ.},\quad OM=MP=4\text{ செ.மீ.}`, "r = 3 செ.மீ., OP = 8 செ.மீ., OM = MP = 4 செ.மீ.")},
+        2: {mathTa: display(String.raw`PA=PB\approx7.4\text{ செ.மீ.}`, "PA = PB ≈ 7.4 செ.மீ.")},
+        3: {mathTa: display(String.raw`\begin{aligned}PA^2&=8^2-3^2=55\\PA&=\sqrt{55}\text{ செ.மீ.}\approx7.4\text{ செ.மீ.}\end{aligned}`, "PA² = 55. எனவே PA = √55 செ.மீ. ≈ 7.4 செ.மீ.")},
+        4: {mathTa: display(String.raw`\angle OAP=\angle OBP=90^\circ\quad\text{(அரைவட்டக் கோணங்கள்)}`, "∠OAP = ∠OBP = 90°, இவை அரைவட்டக் கோணங்கள்.")}
+      },
+      answerMath: {
+        en: display(String.raw`PA=PB=\sqrt{55}\text{ cm}\approx7.4\text{ cm}`, "PA and PB are the two tangents. Their measured lengths are about 7.4 cm."),
+        ta: display(String.raw`PA=PB=\sqrt{55}\text{ செ.மீ.}\approx7.4\text{ செ.மீ.}`, "PA, PB இரு தொடுகோடுகள். அளந்த நீளம் சுமார் 7.4 செ.மீ.")
+      },
+      historicalMarks: 8
+    },
+    'c10-4-example-4-32': {
+      understand: bilingual(
+        "What are the side ratios at the three midpoint intersections of the medians?",
+        "நடுக்கோடுகள் தொடும் மூன்று நடுப்புள்ளிகளிலும் பக்க விகிதங்கள் என்ன?"
+      ),
+      plan: bilingual(
+        "Identify the three midpoint ratios in cyclic order. Multiply them and use the converse direction of Ceva’s theorem to establish concurrence.",
+        "மூன்று நடுப்புள்ளிகளுக்குரிய விகிதங்களைச் சுழற்சி வரிசையில் காண்க. அவற்றைப் பெருக்கி, சீவா தேற்றத்தின் மறுதலை வழியே ஒருங்கிசைவைக் காண்க."
+      ),
+      verify: bilingual(
+        "The point with position vector (A + B + C)/3 lies two thirds of the way from each vertex to its opposite midpoint. It therefore belongs to all three medians.",
+        "(A + B + C)/3 என்ற நிலைத் திசையன் கொண்ட புள்ளி ஒவ்வொரு முனையிலிருந்தும் எதிர்ப்பக்க நடுப்புள்ளி செல்லும் வழியில் மூன்றில் இரண்டு பங்கு தூரத்தில் உள்ளது. எனவே அது மூன்று நடுக்கோடுகளிலும் அமைகிறது."
+      ),
+      stages: [
+        stage([0,1,2], 1, "Write the three midpoint ratios", "மூன்று நடுப்புள்ளி விகிதங்களை எழுதுதல்"),
+        stage([3], 1, "Use Ceva’s theorem to conclude concurrence", "சீவா தேற்றத்தைப் பயன்படுத்தி ஒருங்கிசைவை நிறுவுதல்")
+      ],
+      working: {
+        2: {mathTa: display(String.raw`\frac{BD}{DC}=1\quad(1),\qquad\frac{CE}{EA}=1\quad(2),\qquad\frac{AF}{FB}=1\quad(3)`, "BD/DC = 1, CE/EA = 1, AF/FB = 1.")},
+        3: {mathTa: display(String.raw`\frac{BD}{DC}\cdot\frac{CE}{EA}\cdot\frac{AF}{FB}=1\implies\text{நடுக்கோடுகள் ஒரே புள்ளியில் சந்திக்கும்}`, "விகிதங்களின் பெருக்கற்பலன் 1. எனவே நடுக்கோடுகள் ஒரே புள்ளியில் சந்திக்கும்.")}
+      },
+      answerMath: {
+        en: display(String.raw`\frac{BD}{DC}\cdot\frac{CE}{EA}\cdot\frac{AF}{FB}=1`, "The medians are concurrent by Ceva’s theorem."),
+        ta: display(String.raw`\frac{BD}{DC}\cdot\frac{CE}{EA}\cdot\frac{AF}{FB}=1`, "சீவா தேற்றப்படி நடுக்கோடுகள் ஒரே புள்ளியில் சந்திக்கும்.")
+      }
+    },
+    'c10-4-example-4-33': {
+      understand: bilingual(
+        "What feature of Fig. 4.73 allows Ceva’s theorem, and which side length fixes the absolute values of BD and DC?",
+        "படம் 4.73-இல் சீவா தேற்றத்தைப் பயன்படுத்த உதவும் அமைப்பு எது? எந்தப் பக்க நீளம் BD, DC ஆகியவற்றின் மதிப்புகளை நிர்ணயிக்கிறது?"
+      ),
+      plan: bilingual(
+        "Use the concurrence of AD, BE and CF shown in the figure. Insert the two given ratios into Ceva’s product, then divide the base length 15 according to the resulting ratio.",
+        "படத்தில் AD, BE, CF ஆகியவை ஒரே புள்ளியில் சந்திப்பதைப் பயன்படுத்துக. தரப்பட்ட இரு விகிதங்களைச் சீவாவின் பெருக்கலில் பிரதியிட்டு, கிடைக்கும் விகிதத்தில் அடிப்பக்க நீளம் 15-ஐப் பிரிக்கவும்."
+      ),
+      verify: bilingual(
+        "The candidate pieces sum to 12 + 3 = 15, and the cyclic product is (12/3)(5/8)(2/5) = 1. This verifies the concurrence shown in the figure.",
+        "கிடைத்த துண்டுகளின் கூடுதல் 12 + 3 = 15. சுழற்சி விகிதங்களின் பெருக்கற்பலன் (12/3)(5/8)(2/5) = 1. இது படத்தில் காட்டப்பட்ட ஒரே புள்ளிச் சந்திப்பைச் சரிபார்க்கிறது."
+      ),
+      stages: [
+        stage([0,1,2], 1, "Find the missing ratio using Ceva", "சீவா தேற்றத்தால் விடுபட்ட விகிதத்தைக் காணுதல்"),
+        stage([3], 1, "Divide the base in that ratio", "அந்த விகிதத்தில் அடிப்பக்கத்தைப் பிரித்தல்")
+      ],
+      working: {
+        1: {mathTa: display(String.raw`\frac{BD}{DC}\cdot\frac{CE}{EA}\cdot\frac{AF}{FB}=1\quad(1)`, "BD/DC × CE/EA × AF/FB = 1.")},
+        2: {mathTa: display(String.raw`\frac{x}{y}\times\frac58\times\frac25=1\implies x=4y\quad(2)`, "(x/y) × (5/8) × (2/5) = 1. எனவே x = 4y.")},
+        3: {mathTa: display(String.raw`\begin{aligned}x+y&=15\quad(3)\\4y+y&=15\implies y=3\\BD&=12,\quad DC=3\end{aligned}`, "x + y = 15, x = 4y. எனவே BD = 12, DC = 3.")}
+      }
+    },
+    'c10-4-example-4-34': {
+      understand: bilingual(
+        "Which tree lies on a side extension in Fig. 4.74, and how does that affect the sign of the directed ratio?",
+        "படம் 4.74-இல் எந்த மரம் பக்கத்தின் நீட்சியில் உள்ளது? திசையுள்ள விகிதத்தின் குறியை அது எவ்வாறு மாற்றுகிறது?"
+      ),
+      plan: bilingual(
+        "Use the figure to take R beyond B on line AB. Apply Menelaus with the positive lengths BP/PC, CQ/QA and RA/RB, which must multiply to 1 for this exterior intersection.",
+        "படத்தின்படி AB கோட்டில் B-க்கு அப்பால் R-ஐ எடுத்துக்கொள்க. BP/PC, CQ/QA, RA/RB ஆகிய மிகை நீள விகிதங்களுடன் மெனிலாஸ் தேற்றத்தைப் பயன்படுத்துக. இந்த வெளிப்புற வெட்டுக்கு அவற்றின் பெருக்கற்பலன் 1 ஆக வேண்டும்."
+      ),
+      verify: bilingual(
+        "In directed form, AR/RB is negative because the directions are opposite. Thus the directed product is −1, also confirming that P, Q and R are collinear.",
+        "திசையுள்ள வடிவத்தில் AR, RB ஆகியவற்றின் திசைகள் எதிரெதிரானவை. எனவே AR/RB குறை விகிதம். திசையுள்ள பெருக்கற்பலன் −1 என்பதும் P, Q, R ஒரே நேர்க்கோட்டில் இருப்பதை நிறுவுகிறது."
+      ),
+      stages: [
+        stage([0,1], 1, "Identify the side positions and state Menelaus", "பக்க நிலைகளைக் கண்டறிந்து மெனிலாஸ் தேற்றத்தைக் கூறுதல்"),
+        stage([2,3], 1, "Evaluate the product and conclude collinearity", "பெருக்கற்பலனைக் கணக்கிட்டு ஒரே கோட்டில் அமைவதை நிறுவுதல்")
+      ],
+      working: {
+        0: {mathTa: display(String.raw`\frac{BP}{PC}\cdot\frac{CQ}{QA}\cdot\frac{RA}{RB}\overset{?}{=}1`, "BP/PC × CQ/QA × RA/RB என்பது 1-க்குச் சமமா எனச் சோதிக்கவும்.")},
+        1: {mathTa: display(String.raw`\begin{aligned}BP&=2\text{ மீ.},\quad PC=6\text{ மீ.},\quad CQ=3\text{ மீ.}\\QA&=5\text{ மீ.},\quad RA=10\text{ மீ.},\quad RB=2\text{ மீ.}\end{aligned}`, "BP = 2 மீ., PC = 6 மீ., CQ = 3 மீ., QA = 5 மீ., RA = 10 மீ., RB = 2 மீ.")},
+        3: {mathTa: display(String.raw`\frac{BP}{PC}\cdot\frac{CQ}{QA}\cdot\frac{RA}{RB}=1\implies P,Q,R\text{ ஒரே நேர்க்கோட்டில் உள்ளன}`, "விகிதங்களின் பெருக்கற்பலன் 1. எனவே P, Q, R ஒரே நேர்க்கோட்டில் உள்ளன.")}
+      },
+      answerMath: {
+        en: display(String.raw`\frac{BP}{PC}\cdot\frac{CQ}{QA}\cdot\frac{RA}{RB}=1`, "The trees P, Q and R lie on one straight line."),
+        ta: display(String.raw`\frac{BP}{PC}\cdot\frac{CQ}{QA}\cdot\frac{RA}{RB}=1`, "P, Q, R ஆகிய மரங்கள் ஒரே நேர்க்கோட்டில் உள்ளன.")
+      }
+    }
+  });
 })();

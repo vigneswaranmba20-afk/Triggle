@@ -19,6 +19,12 @@
       bounds:bounds(-.7,5,-.7,12),yToX:.4,gridStep:[1,1],axisTicks:{x:[1,2,3,4],y:[2,5,8,11]}},
     'Part (iv). The graph consists of the four points (1, 2), (2, 5), (3, 8), and (4, 11).',
     'பகுதி (iv). வரைபடத்தில் (1, 2), (2, 5), (3, 8), (4, 11) ஆகிய நான்கு புள்ளிகள் உள்ளன.'),
+    '3-example-3-2': chart({points:{P:[9/5,-4/5]},key:true,bounds:bounds(-2.5,5.7,-4.4,4.4),
+      gridStep:1,axisTicks:{x:[-2,1,3,5],y:[-4,-2,2,4]},analyticLines:[
+        colorLine('first',[2,-3,-6],'2x − 3y = 6'),
+        {id:'second',coefficients:[1,1,-1],color:curve,label:'x + y = 1'}]},
+    'The two lines meet at P with x-coordinate 9/5 and y-coordinate −4/5.',
+    'இரு கோடுகளும் x-ஆயத்தொலைவு 9/5 மற்றும் y-ஆயத்தொலைவு −4/5 கொண்ட P புள்ளியில் வெட்டுகின்றன.'),
     '3-example-3-47': variation({points:points([[1,3.1],[2,6.2],[3,9.3],[4,12.4],[5,15.5],[6,18.6]]),
       bounds:bounds(-.6,6.9,-1,21),yToX:.25,gridStep:[1,3],axisTicks:{x:[1,2,3,4,5,6],y:[3,6,9,12,15,18]},
       analyticLines:[colorLine('direct',[-3.1,1,0],'y = 3.1x')],projectionSegments:projections([6,18.6])},

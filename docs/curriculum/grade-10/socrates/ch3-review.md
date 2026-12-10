@@ -263,3 +263,77 @@ Both prompts were compared on English PDF p. 143 (printed p. 137) and Tamil PDF 
 ## Unit Exercise 3
 
 English PDF pp. 162–164 (printed pp. 156–158) and Tamil PDF pp. 166–168 (printed pp. 160–162) were compared. All 23 eligible routes are enhanced. In Q2 the Tamil wording explicitly limits the equal counts after transfer to A and C. The bilingual teaching copy adopts that reading and checks against the three numerical conditions. Q4 treats k symbolically, Q6–Q7 retain cancellation domains, Q9 checks the principal root, Q10 rejects the extraneous result of squaring, and Q18 retains the zero-sine case. Independent substitutions, factor expansion/division, inverse root transformations and matrix products cover all results.
+
+## Worked Examples 3.1–3.8
+
+Checked both revised 2025 textbook editions against the canonical prompts, then independently solved the systems. All 32 working rows are represented in both languages. The working rows remove the generic Quick Solution Plan and Understand Deeply prefixes and retain the labelled equations, elimination, substitutions and explanatory mathematics.
+
+| Example | English PDF | Tamil PDF | Verified result |
+| --- | --- | --- | --- |
+| 3.1 | 92 | 93 | Son 9 years, father 54 years |
+| 3.2 | 92–93 | 94 | x = 9/5, y = −4/5 |
+| 3.3 | 94–95 | 96 | (1, 2, 3) |
+| 3.4 | 95 | 96–97 | 4 first places, 8 second places, 12 third places |
+| 3.5 | 95–96 | 97 | (t, 3 − 2t, 1 − 3t) for every real t |
+| 3.6 | 96 | 97 | No solution |
+| 3.7 | 96–97 | 98 | (10, 18, 14) |
+| 3.8 | 97 | 98–99 | (3, 1, 2) |
+
+The print solution for 3.5 concludes that there are infinitely many solutions. The canonical parameterization is independently verified and makes that solution set explicit. Figure 3.1 accompanies 3.2 in both books and illustrates the independently calculated intersection (9/5, −4/5). The equation-solving route has no canonical figure asset and uses the algebraic equations directly.
+
+All eight overlays passed static rendering checks covering 80 bilingual KaTeX fields. ECHO identified no exact matches for these examples. The allocations are suggested practice marks.
+
+## Worked Examples 3.10–3.18
+
+Checked both revised 2025 textbook editions against all nine canonical prompts and solutions. The two GCD examples keep the Euclidean divisions. The rational-expression examples make the original denominator and divisor restrictions available in both languages. There are 36 working rows.
+
+| Example | English PDF | Tamil PDF | Verified result |
+| --- | --- | --- | --- |
+| 3.10 | 100 | 101–102 | GCD x² − x + 1 |
+| 3.11 | 100–101 | 102 | GCD 3(x − 2) |
+| 3.12 | 101–102 | 103 | 48x⁴y⁴, 5(x + 2)(x − 2), (x² + 1)(x + 1)(x − 1)², (x − 3)²(x + 3)(x² + 3x + 9) |
+| 3.13 | 104 | 106 | 1/(x + 3), (x − 4)/(x + 4) |
+| 3.14 | 105 | 106–107 | 0; −5/8 and −1; no real excluded values |
+| 3.15 | 106 | 108 | 3/(x²y), x⁴(x + 1)/(a⁴b) |
+| 3.16 | 106–107 | 108 | 6x³y³, x + 4, (2x² − 9x + 4)/(x² − 1) |
+| 3.17 | 108 | 110 | 8/(x − 7), original x ≠ −4, 7 |
+| 3.18 | 108–109 | 110 | (x − 9)/[(x − 1)(x − 3)(x − 5)], original x ≠ 1, 2, 3, 5 |
+
+Exact calculations confirmed both polynomial GCDs, all four polynomial LCMs, nine rational identities and eight denominator-root sets. Static validation compiled 90 bilingual math fields. Example 3.13 retains the March 2026 regular Q19 exact tag on part (ii). Its full example retains suggested marks because the tag identifies only that part.
+## Worked Examples 3.25–3.33
+
+The nine examples were visually checked in English printed pp. 108–113 (PDF pp. 114–119) and Tamil printed pp. 111–115 (PDF pp. 117–121), including the page continuations in 3.25, 3.29, 3.30 and 3.32. Example 3.25 retains the March 2024 Q19 two-mark ECHO link to part (i). The whole example uses suggested marks.
+
+Independent algebra reproduces the original polynomials from their sums and products in 3.25. In part (iii) k must be nonzero for the stated quadratic results. At k = 0 the equation is identically zero. The checks verify the repeated and distinct factors in 3.26–3.27, all four real roots after the substitution in 3.28, the common domain x ≠ 0, 1 in 3.29, and the complete real solution sets from the completed squares and quadratic formula in 3.30–3.33.
+## Worked Examples 3.34–3.42
+
+Both editions were visually checked on English printed pp. 113–119 (PDF pp. 119–125) and Tamil printed pp. 115–121 (PDF pp. 121–127), including the ladder figure and solution continuations. Stage scores are suggested.
+
+The coefficient check in 3.34 confirms the printed values and keeps the variable p used by both questions. The English final line prints x. Example 3.35 uses the absolute value in the quadratic-formula branch and treats pq = 0 directly. The independent product (px − p − q)(qx − p − q) checks all cases. In both books the printed formula only covers pq ≠ 0 and absorbs the square-root sign into the ± pair. In Examples 3.36–3.39 independent domain and substitution checks confirm the 3-year age, 15-foot height, 144 swans, and train speeds of 60 and 80 km/h.
+
+The independent discriminants in 3.40 are 81, 0 and −68. In 3.41 the leading coefficients remain nonzero at the resulting parameter values and throughout the open interval. In 3.42 the stated repeated-root conclusion requires p² + q² > 0. If p = q = 0, the equation reduces to r² + s² = 0 and is either identically true or inconsistent. On the quadratic domain, the sum-of-squares expansion independently verifies the discriminant criterion.
+## Worked Examples 3.43–3.50
+
+All eight examples were visually checked in both editions. Examples 3.43–3.46 span English printed pp. 120–122 (PDF pp. 126–128) and Tamil printed pp. 122–124 (PDF pp. 128–130). Examples 3.47–3.50 span English printed pp. 125–128 (PDF pp. 131–134) and Tamil printed pp. 127–130 (PDF pp. 133–136). The existing graph specifications for 3.47–3.50 were checked against Figures 3.10, 3.11, 3.13 and 3.14 respectively.
+
+In 3.43 direct factorization checks the root difference. Both editions use the root ordering α = −2, β = −5 in 3.44. The overlay explains the linked sign reversal in parts (i) and (iii) if the roots are relabelled. The other quantities are symmetric. Independent substitution using the actual roots verifies the fractions in 3.45 and the three transformed equations in 3.46.
+
+For 3.47 the graph uses the approximate circumference measurements given in the table. In 3.48 the slope is in kilometres per minute and was independently checked by converting from 50 km/h. For 3.49 and 3.50 the products of the tabular pairs and the graph readings are constant at 6,000 worker-days and 12 km respectively. Example 3.47 retains March 2023 Q44(a) for eight marks, and 3.48 retains March 2025 Q44(b) for eight marks. Other stage scores are suggested practice marks.
+### Worked Examples 3.51–3.60
+
+The English and Tamil 2025 PDF editions were visually checked, including all listed continuation pages. For Examples 3.51–3.55, the printed plots and tables were checked against the canonical working and existing reader plots. Example 3.54 has an exact whole-question ECHO total of 8 marks from July 2024 supplementary Q44(b). Individual stage credits and other example totals use suggested practice marks.
+
+| Example | English / Tamil PDF pages | Independent check |
+| --- | --- | --- |
+| 3.51 | 137–139 / 139–141 | Recomputed all three printed value tables. Factoring and discriminants confirm roots −4 and 3, repeated root 4, and no real roots respectively. |
+| 3.52 | 140–141 / 142–143 | The parabola and line meet at (−1.5, 4.5) and (2, 8). Factoring the difference confirms exactly those x-coordinates. |
+| 3.53 | 141 / 143 | Completing the square shows the parabola exceeds the line by at least 3/4. |
+| 3.54 | 141–142 / 143–144 | The graph’s crossings agree with the factorisation (x + 2)(x − 1). |
+| 3.55 | 142 / 144 | The curve minus the line equals (x − 3)², which vanishes only at 3. |
+| 3.56 | 148–149 / 151 | The table yields a 3 × 2 matrix and entry a₂₁ = 47 men in Factory II. |
+| 3.57 | 149 / 151 | Enumeration of all positive divisors of 16 gives five ordered matrix sizes. |
+| 3.58 | 149 / 152 | The requested matrix equals the outer product of the column (1, 4, 9) and its transpose. |
+| 3.59 | 149–150 / 152 | Solving and substituting a = −1, b = −2, c = 7 and d = −19 reproduces all four cells. |
+| 3.60 | 151 / 154 | Checked all nine sums entry by entry and compared the three row totals. |
+
+The supplementary simultaneous-equations graph in Example 3.2 is now drawn using the existing coordinate renderer. Its intersection (9/5, −4/5) satisfies both original equations.
