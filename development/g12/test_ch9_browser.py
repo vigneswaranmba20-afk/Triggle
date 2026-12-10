@@ -21,6 +21,48 @@ from edition2025.ch9_ex9_10 import SOURCE as EX910
 from test_ch3_browser import Silent, check_source
 
 
+def check_integration_typography(page, width):
+    def go(route):
+        page.evaluate('(route) => location.hash = route', route)
+        expect(page.locator('main')).to_have_attribute('data-route', route)
+
+    def check_displays():
+        displays = page.locator('.integration-display:visible')
+        assert displays.count(), page.url
+        for display in displays.all():
+            expect(display.locator('.katex-display math[display="block"]')).to_have_count(1)
+            assert display.evaluate('e => e.scrollWidth <= e.clientWidth + 1'), (width, page.url, display.inner_text())
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (width, page.url)
+
+    go('g12-ch9-example-9.5')
+    prompt = page.locator('.prompt')
+    integral = prompt.locator('.formula-display-row > .integration-display')
+    label = prompt.locator('.prose')
+    expect(integral.locator('annotation')).to_have_text(r'\int_0^3 (3x^2 - 4x + 5)\,dx')
+    expect(integral.locator('.op-symbol.large-op')).to_be_visible()
+    assert label.bounding_box()['y'] + label.bounding_box()['height'] <= integral.bounding_box()['y']
+    for example in ('9.4', '9.19', '9.28', '9.47'):
+        go(f'g12-ch9-example-{example}')
+        for mode in ('exam', 'detailed'):
+            page.locator(f'.vp-toggle [data-mode="{mode}"]').tap()
+            expect(page.locator('.vp-panel')).to_have_attribute('data-mode', mode)
+            expect(page.locator('.vp-panel .integration-display').first).to_be_visible()
+            check_displays()
+
+    go('g12-ch9-ex9.10-q1')
+    check_displays()
+    expect(page.locator('.options button')).to_have_count(4)
+    go('concept/g12-ch9-area-between-curves-and-volume')
+    check_displays()
+    # The two abbreviated integral references embedded in prose remain inline.
+    for tex in (r'\int_a^c', r'\int_c^b'):
+        expect(page.locator('.formula-inline annotation').get_by_text(tex, exact=True)).to_have_count(1)
+
+    go('g12-ch10-ex10.9-q9')
+    expect(page.locator('.quick .formula').filter(has_text=r'\int(1-1/x)')).to_be_visible()
+    expect(page.locator('.integration-display')).to_have_count(0)
+
+
 def run(build):
     server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Silent,directory=build))
     threading.Thread(target=server.serve_forever,daemon=True).start()
@@ -60,6 +102,18 @@ def run(build):
                         has_tamil=any('\u0b80'<=ch<='\u0bff' for ch in figure.get_attribute('alt'))
                         assert has_tamil==(language=='ta')
                 context.close()
+            for width in (320, 360, 390, 412):
+                context=browser.new_context(viewport={'width':width,'height':844},is_mobile=True,has_touch=True)
+                page=context.new_page()
+                page.on('pageerror',lambda error: errors.append(str(error)))
+                page.goto(f'http://127.0.0.1:{server.server_port}/')
+                expect(page.locator('main h1')).to_be_visible()
+                page.evaluate('document.fonts.ready')
+                check_integration_typography(page,width)
+                page.locator('#language').tap()
+                expect(page.locator('html')).to_have_attribute('lang','ta')
+                check_integration_typography(page,width)
+                context.close()
             browser.close()
     finally:
         server.shutdown()
@@ -67,6 +121,7 @@ def run(build):
     assert not overflows,overflows
     assert not errors,errors
     print('PASS 75 Exercises 9.1–9.10 routes in English and Tamil at 320/390/412px, including four diagrams.')
+    print('PASS bilingual Chapter 9 integral displays at 320/360/390/412px, including both SOCRATES modes, textbook MCQs and concept rules.')
 
 
 if __name__=='__main__':
