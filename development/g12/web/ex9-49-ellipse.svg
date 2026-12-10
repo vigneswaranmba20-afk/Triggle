@@ -1,248 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 367" width="280" height="367">
-  <rect width="280" height="185" fill="#ffffff" rx="8"/>
-  <ellipse cx="140" cy="95" rx="95" ry="55" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
-  <line x1="25" y1="95" x2="255" y2="95" stroke="#475569" stroke-width="1.4"/>
-  <line x1="140" y1="170" x2="140" y2="20" stroke="#475569" stroke-width="1.4"/>
-  <rect x="180" y="51" width="10" height="44" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1"/>
-  <text x="238" y="109" font-family="serif" font-size="11" fill="#1e293b">(a, 0)</text>
-  <text x="144" y="36" font-family="serif" font-size="11" fill="#1e293b">(0, b)</text>
-  <text x="128" y="108" font-family="serif" font-size="11" fill="#1e293b">O</text>
-
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" x="0" y="185" width="280" height="182" viewBox="0 0 288 187.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
- <metadata>
-  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
-   <cc:Work>
-    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:format>image/svg+xml</dc:format>
-    <dc:creator>
-     <cc:Agent>
-      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
-     </cc:Agent>
-    </dc:creator>
-   </cc:Work>
-  </rdf:RDF>
- </metadata>
- <defs>
-  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
- </defs>
- <g id="panel185-figure_1">
-  <g id="panel185-patch_1">
-   <path d="M 0 187.2
-L 288 187.2
-L 288 0
-L 0 0
-z
-" style="fill: #ffffff"/>
-  </g>
-  <g id="panel185-axes_1">
-   <g id="panel185-patch_2">
-    <path d="M 46.08 151.632
-L 276.48 151.632
-L 276.48 9.36
-L 46.08 9.36
-z
-" style="fill: #ffffff"/>
-   </g>
-   <g id="panel185-FillBetweenPolyCollection_1">
-    <defs>
-     <path id="panel185-mf7a3d7ea5f" d="M 231.752406 -99.445224
-L 52.856471 -99.445224
-L 52.856471 -99.685515
-L 52.856471 -99.925805
-L 52.856471 -100.166096
-L 52.856471 -100.406386
-L 52.856471 -100.646677
-L 52.856471 -100.886967
-L 52.856471 -101.127258
-L 52.856471 -101.367548
-L 52.856471 -101.607839
-L 52.856471 -101.848129
-L 52.856471 -102.08842
-L 52.856471 -102.32871
-L 52.856471 -102.569001
-L 52.856471 -102.809291
-L 52.856471 -103.049582
-L 52.856471 -103.289872
-L 52.856471 -103.530163
-L 52.856471 -103.770453
-L 52.856471 -104.010744
-L 52.856471 -104.251034
-L 52.856471 -104.491325
-L 52.856471 -104.731615
-L 52.856471 -104.971906
-L 52.856471 -105.212196
-L 52.856471 -105.452487
-L 52.856471 -105.692777
-L 52.856471 -105.933068
-L 52.856471 -106.173358
-L 52.856471 -106.413649
-L 224.609924 -106.413649
-L 224.609924 -106.413649
-L 224.875553 -106.173358
-L 225.139745 -105.933068
-L 225.402508 -105.692777
-L 225.663847 -105.452487
-L 225.923769 -105.212196
-L 226.182281 -104.971906
-L 226.439389 -104.731615
-L 226.695098 -104.491325
-L 226.949416 -104.251034
-L 227.202348 -104.010744
-L 227.453901 -103.770453
-L 227.70408 -103.530163
-L 227.952891 -103.289872
-L 228.20034 -103.049582
-L 228.446433 -102.809291
-L 228.691175 -102.569001
-L 228.934573 -102.32871
-L 229.176631 -102.08842
-L 229.417355 -101.848129
-L 229.656751 -101.607839
-L 229.894824 -101.367548
-L 230.131579 -101.127258
-L 230.367022 -100.886967
-L 230.601157 -100.646677
-L 230.833991 -100.406386
-L 231.065528 -100.166096
-L 231.295772 -99.925805
-L 231.52473 -99.685515
-L 231.752406 -99.445224
-z
-" style="stroke: #92bdf1"/>
-    </defs>
-    <g clip-path="url(#panel185-pc2e16397d8)">
-     <use xlink:href="#panel185-mf7a3d7ea5f" x="0" y="187.2" style="fill: #92bdf1; stroke: #92bdf1"/>
-    </g>
-   </g>
-   <g id="panel185-matplotlib.axis_1">
-    <g id="panel185-xtick_1">
-     <g id="panel185-line2d_1">
-      <defs>
-       <path id="panel185-mbe1de478ca" d="M 0 0
-L 0 3.5
-" style="stroke: #000000; stroke-width: 0.8"/>
-      </defs>
-      <g>
-       <use xlink:href="#panel185-mbe1de478ca" x="52.856471" y="151.632" style="stroke: #000000; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="panel185-text_1">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="52.856471" y="166.230438" transform="rotate(-0 52.856471 166.230438)">0</text>
-     </g>
-    </g>
-    <g id="panel185-xtick_2">
-     <g id="panel185-line2d_2">
-      <g>
-       <use xlink:href="#panel185-mbe1de478ca" x="256.150588" y="151.632" style="stroke: #000000; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="panel185-text_2">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="256.150588" y="166.230438" transform="rotate(-0 256.150588 166.230438)">a</text>
-     </g>
-    </g>
-    <g id="panel185-text_3">
-     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle" x="161.28" y="176.668406" transform="rotate(-0 161.28 176.668406)">x</text>
-    </g>
-   </g>
-   <g id="panel185-matplotlib.axis_2">
-    <g id="panel185-ytick_1">
-     <g id="panel185-line2d_3">
-      <defs>
-       <path id="panel185-m0346c1422b" d="M 0 0
-L -3.5 0
-" style="stroke: #000000; stroke-width: 0.8"/>
-      </defs>
-      <g>
-       <use xlink:href="#panel185-m0346c1422b" x="46.08" y="142.921469" style="stroke: #000000; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="panel185-text_4">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="39.08" y="146.720688" transform="rotate(-0 39.08 146.720688)">0</text>
-     </g>
-    </g>
-    <g id="panel185-ytick_2">
-     <g id="panel185-line2d_4">
-      <g>
-       <use xlink:href="#panel185-m0346c1422b" x="46.08" y="26.781061" style="stroke: #000000; stroke-width: 0.8"/>
-      </g>
-     </g>
-     <g id="panel185-text_5">
-      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="39.08" y="30.58028" transform="rotate(-0 39.08 30.58028)">b</text>
-     </g>
-    </g>
-   </g>
-   <g id="panel185-line2d_5">
-    <path d="M 52.856471 151.632
-L 52.856471 9.36
-" clip-path="url(#panel185-pc2e16397d8)" style="fill: none; stroke: #586270; stroke-width: 0.8; stroke-linecap: square"/>
-   </g>
-   <g id="panel185-line2d_6">
-    <path d="M 46.08 142.921469
-L 276.48 142.921469
-" clip-path="url(#panel185-pc2e16397d8)" style="fill: none; stroke: #586270; stroke-width: 0.8; stroke-linecap: square"/>
-   </g>
-   <g id="panel185-line2d_7">
-    <path d="M 52.856471 26.781061
-L 61.942241 26.897111
-L 71.028012 27.245959
-L 80.113782 27.829722
-L 89.199553 28.652
-L 98.285324 29.71799
-L 107.371094 31.034659
-L 115.321144 32.39938
-L 123.271193 33.970332
-L 131.221242 35.756585
-L 139.171291 37.769111
-L 147.121341 40.021184
-L 155.07139 42.528925
-L 161.885718 44.896727
-L 168.700046 47.481819
-L 175.514374 50.302394
-L 182.328702 53.380703
-L 188.007309 56.162562
-L 193.685915 59.162182
-L 199.364522 62.403896
-L 205.043128 65.918275
-L 210.721735 69.744592
-L 215.26462 73.064538
-L 219.807506 76.651906
-L 224.350391 80.552825
-L 227.757555 83.72137
-L 231.164719 87.137258
-L 234.571883 90.849145
-L 237.979047 94.925655
-L 241.386211 99.469292
-L 243.657654 102.835592
-L 245.929096 106.558086
-L 248.200539 110.760221
-L 250.471982 115.662924
-L 251.607703 118.506176
-L 252.743424 121.747362
-L 253.879146 125.60855
-L 255.014867 130.662205
-L 256.150588 142.921469
-L 256.150588 142.921469
-" clip-path="url(#panel185-pc2e16397d8)" style="fill: none; stroke: #245b9c; stroke-width: 2; stroke-linecap: square"/>
-   </g>
-   <g id="panel185-patch_3">
-    <path d="M 46.08 151.632
-L 46.08 9.36
-" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
-   </g>
-   <g id="panel185-patch_4">
-    <path d="M 46.08 151.632
-L 276.48 151.632
-" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
-   </g>
-   <g id="panel185-text_6">
-    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start" x="93.515294" y="76.721437" transform="rotate(-0 93.515294 76.721437)">Δy</text>
-   </g>
-  </g>
- </g>
- <defs>
-  <clipPath id="panel185-pc2e16397d8">
-   <rect x="46.08" y="9.36" width="230.4" height="142.272"/>
-  </clipPath>
- </defs>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 500" width="360" height="500" role="img" aria-label="Ellipse with a vertical strip in the first quadrant, and the same quadrant with a horizontal strip">
+<rect width="360" height="500" rx="8" fill="#FFFFFF"/>
+<ellipse cx="180.00" cy="135.00" rx="124.00" ry="78.00" fill="#166353" stroke="#166353" opacity="0.12" stroke-width="0"/>
+<polygon points="180.00,135.00 180.00,57.00 181.24,57.00 182.48,57.02 183.72,57.04 184.96,57.06 186.20,57.10 187.44,57.14 188.68,57.19 189.92,57.25 191.16,57.32 192.40,57.39 193.64,57.47 194.88,57.56 196.12,57.66 197.36,57.77 198.60,57.88 199.84,58.00 201.08,58.14 202.32,58.27 203.56,58.42 204.80,58.58 206.04,58.74 207.28,58.91 208.52,59.09 209.76,59.28 211.00,59.48 212.24,59.68 213.48,59.90 214.72,60.12 215.96,60.35 217.20,60.59 218.44,60.84 219.68,61.10 220.92,61.37 222.16,61.65 223.40,61.93 224.64,62.23 225.88,62.54 227.12,62.85 228.36,63.18 229.60,63.51 230.84,63.86 232.08,64.21 233.32,64.58 234.56,64.96 235.80,65.34 237.04,65.74 238.28,66.15 239.52,66.57 240.76,67.01 242.00,67.45 243.24,67.91 244.48,68.38 245.72,68.86 246.96,69.35 248.20,69.86 249.44,70.38 250.68,70.91 251.92,71.46 253.16,72.02 254.40,72.60 255.64,73.19 256.88,73.80 258.12,74.43 259.36,75.07 260.60,75.73 261.84,76.40 263.08,77.10 264.32,77.81 265.56,78.54 266.80,79.30 268.04,80.07 269.28,80.87 270.52,81.69 271.76,82.54 273.00,83.41 274.24,84.31 275.48,85.23 276.72,86.19 277.96,87.18 279.20,88.20 280.44,89.26 281.68,90.36 282.92,91.49 284.16,92.68 285.40,93.91 286.64,95.20 287.88,96.54 289.12,97.95 290.36,99.44 291.60,101.00 292.84,102.66 294.08,104.43 295.32,106.33 296.56,108.39 297.80,110.64 299.04,113.16 300.28,116.04 301.52,119.48 302.76,124.00 304.00,135.00 304.00,135.00" fill="#166353" stroke="none" stroke-width="2.3" opacity="0.12" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="22.00" y1="135.00" x2="334.00" y2="135.00" stroke="#3D4546" stroke-width="1.5" opacity="1"/>
+<line x1="180.00" y1="231.00" x2="180.00" y2="24.00" stroke="#3D4546" stroke-width="1.5" opacity="1"/>
+<polygon points="334.00,135.00 328.00,132.00 328.00,138.00" fill="#3D4546" stroke="none" stroke-width="2.3" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="180.00,24.00 177.00,30.00 183.00,30.00" fill="#3D4546" stroke="none" stroke-width="2.3" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="341.00" y="140.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="500" fill="#3D4546">x</text>
+<text x="169.00" y="26.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="500" fill="#3D4546">y</text>
+<ellipse cx="180.00" cy="135.00" rx="124.00" ry="78.00" fill="none" stroke="#166353" opacity="1" stroke-width="2.3"/>
+<polygon points="232.70,135.00 245.10,135.00 245.10,68.61 244.48,68.38 243.86,68.14 243.24,67.91 242.62,67.68 242.00,67.45 241.38,67.23 240.76,67.01 240.14,66.79 239.52,66.57 238.90,66.36 238.28,66.15 237.66,65.95 237.04,65.74 236.42,65.54 235.80,65.34 235.18,65.15 234.56,64.96 233.94,64.77 233.32,64.58 232.70,64.39" fill="#936324" stroke="none" stroke-width="2.3" opacity="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="238.90" y="156.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="500" fill="#936324">dx</text>
+<line x1="56.00" y1="135.00" x2="38.00" y2="164.00" stroke="#3D4546" stroke-width="1.1" opacity="0.7"/>
+<text x="43.00" y="184.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3D4546">(−a, 0)</text>
+<line x1="304.00" y1="135.00" x2="319.00" y2="164.00" stroke="#3D4546" stroke-width="1.1" opacity="0.7"/>
+<text x="318.00" y="184.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3D4546">(a, 0)</text>
+<text x="190.00" y="47.00" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3D4546">(0, b)</text>
+<text x="190.00" y="229.00" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3D4546">(0, −b)</text>
+<text x="169.00" y="154.00" text-anchor="end" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3D4546">O</text>
+<line x1="25.00" y1="248.00" x2="335.00" y2="248.00" stroke="#3D4546" stroke-width="1" opacity="0.18"/>
+<polygon points="70.00,435.00 70.00,309.00 72.20,309.01 74.40,309.03 76.60,309.06 78.80,309.10 81.00,309.16 83.20,309.23 85.40,309.31 87.60,309.40 89.80,309.51 92.00,309.63 94.20,309.76 96.40,309.91 98.60,310.07 100.80,310.24 103.00,310.43 105.20,310.62 107.40,310.83 109.60,311.06 111.80,311.30 114.00,311.55 116.20,311.81 118.40,312.09 120.60,312.38 122.80,312.68 125.00,313.00 127.20,313.33 129.40,313.68 131.60,314.04 133.80,314.41 136.00,314.80 138.20,315.21 140.40,315.63 142.60,316.06 144.80,316.51 147.00,316.97 149.20,317.45 151.40,317.94 153.60,318.45 155.80,318.98 158.00,319.52 160.20,320.08 162.40,320.65 164.60,321.24 166.80,321.85 169.00,322.48 171.20,323.12 173.40,323.78 175.60,324.46 177.80,325.16 180.00,325.88 182.20,326.62 184.40,327.38 186.60,328.15 188.80,328.95 191.00,329.77 193.20,330.61 195.40,331.47 197.60,332.36 199.80,333.27 202.00,334.20 204.20,335.16 206.40,336.14 208.60,337.15 210.80,338.18 213.00,339.25 215.20,340.34 217.40,341.46 219.60,342.62 221.80,343.80 224.00,345.02 226.20,346.27 228.40,347.56 230.60,348.89 232.80,350.25 235.00,351.66 237.20,353.11 239.40,354.61 241.60,356.15 243.80,357.75 246.00,359.40 248.20,361.11 250.40,362.88 252.60,364.72 254.80,366.63 257.00,368.63 259.20,370.70 261.40,372.88 263.60,375.15 265.80,377.55 268.00,380.08 270.20,382.76 272.40,385.62 274.60,388.69 276.80,392.01 279.00,395.66 281.20,399.72 283.40,404.37 285.60,409.93 287.80,417.23 290.00,435.00 290.00,435.00" fill="#166353" stroke="none" stroke-width="2.3" opacity="0.17" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="22.00" y1="435.00" x2="334.00" y2="435.00" stroke="#3D4546" stroke-width="1.5" opacity="1"/>
+<line x1="70.00" y1="455.00" x2="70.00" y2="279.00" stroke="#3D4546" stroke-width="1.5" opacity="1"/>
+<polygon points="334.00,435.00 328.00,432.00 328.00,438.00" fill="#3D4546" stroke="none" stroke-width="2.3" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="70.00,279.00 67.00,285.00 73.00,285.00" fill="#3D4546" stroke="none" stroke-width="2.3" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="341.00" y="440.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="500" fill="#3D4546">x</text>
+<text x="59.00" y="281.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="500" fill="#3D4546">y</text>
+<polyline points="70.00,309.00 72.20,309.01 74.40,309.03 76.60,309.06 78.80,309.10 81.00,309.16 83.20,309.23 85.40,309.31 87.60,309.40 89.80,309.51 92.00,309.63 94.20,309.76 96.40,309.91 98.60,310.07 100.80,310.24 103.00,310.43 105.20,310.62 107.40,310.83 109.60,311.06 111.80,311.30 114.00,311.55 116.20,311.81 118.40,312.09 120.60,312.38 122.80,312.68 125.00,313.00 127.20,313.33 129.40,313.68 131.60,314.04 133.80,314.41 136.00,314.80 138.20,315.21 140.40,315.63 142.60,316.06 144.80,316.51 147.00,316.97 149.20,317.45 151.40,317.94 153.60,318.45 155.80,318.98 158.00,319.52 160.20,320.08 162.40,320.65 164.60,321.24 166.80,321.85 169.00,322.48 171.20,323.12 173.40,323.78 175.60,324.46 177.80,325.16 180.00,325.88 182.20,326.62 184.40,327.38 186.60,328.15 188.80,328.95 191.00,329.77 193.20,330.61 195.40,331.47 197.60,332.36 199.80,333.27 202.00,334.20 204.20,335.16 206.40,336.14 208.60,337.15 210.80,338.18 213.00,339.25 215.20,340.34 217.40,341.46 219.60,342.62 221.80,343.80 224.00,345.02 226.20,346.27 228.40,347.56 230.60,348.89 232.80,350.25 235.00,351.66 237.20,353.11 239.40,354.61 241.60,356.15 243.80,357.75 246.00,359.40 248.20,361.11 250.40,362.88 252.60,364.72 254.80,366.63 257.00,368.63 259.20,370.70 261.40,372.88 263.60,375.15 265.80,377.55 268.00,380.08 270.20,382.76 272.40,385.62 274.60,388.69 276.80,392.01 279.00,395.66 281.20,399.72 283.40,404.37 285.60,409.93 287.80,417.23 290.00,435.00" fill="none" stroke="#166353" stroke-width="2.3" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="70.00,377.25 265.53,377.25 265.01,376.67 264.48,376.09 263.94,375.52 263.40,374.94 262.85,374.36 262.29,373.78 261.73,373.21 261.16,372.63 260.58,372.05 259.99,371.48 259.40,370.90 258.80,370.32 258.19,369.74 257.58,369.17 256.96,368.59 256.33,368.01 255.69,367.43 255.05,366.86 254.40,366.28 253.74,365.70 70.00,365.70" fill="#936324" stroke="none" stroke-width="2.3" opacity="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="52.00" y="376.48" text-anchor="end" font-family="system-ui, sans-serif" font-size="14" font-weight="500" fill="#936324">dy</text>
+<line x1="290.00" y1="432.00" x2="290.00" y2="438.00" stroke="#3D4546" stroke-width="1.5" opacity="1"/>
+<text x="290.00" y="456.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3D4546">a</text>
+<line x1="67.00" y1="309.00" x2="73.00" y2="309.00" stroke="#3D4546" stroke-width="1.5" opacity="1"/>
+<text x="60.00" y="314.00" text-anchor="end" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3D4546">b</text>
+<text x="59.00" y="455.00" text-anchor="end" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3D4546">O</text>
+<text x="180.00" y="486.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="500" fill="#166353">x²/a² + y²/b² = 1</text>
 </svg>

@@ -511,7 +511,7 @@ main[data-route*="-example-"] .math-unit :is(.formula-inline,.katex,.katex-html)
 .vp-panel{margin:0}
 .vp-exam-heading,.vp-stage-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
 .vp-exam-heading{align-items:center;padding-bottom:.3rem}
-.vp-exam-heading h2,.vp-stage-heading h3{margin:0;min-width:0;flex:1;overflow-wrap:anywhere}
+.vp-exam-heading h2,.vp-stage-heading h3{margin:0;min-width:0;flex:1 1 12rem;overflow-wrap:anywhere}
 .vp-stage-heading h3{font-size:1rem;line-height:1.4;color:var(--text-primary)}
 .vp-mark,.vp-total{display:inline-block;flex:none;border-radius:6px;background:var(--bond-tint);color:var(--text-navigation);font-size:.78rem;font-weight:750;padding:.22rem .45rem;line-height:1.4}
 .vp-stage{padding:.8rem 0;border-top:1px solid var(--bond-border);min-width:0}

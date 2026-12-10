@@ -159,4 +159,6 @@ def verify_math():
 if __name__ == "__main__":
     verify_schema_and_assets()
     verify_math()
+    from test_ch9_examples_socrates import verify as verify_ch9_socrates
+    verify_ch9_socrates()
     print("PASS 140/140 Grade 12 worked examples (Ch 9-12): schema, SVGs, provenance, difficulty, and SymPy checks.")

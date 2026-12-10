@@ -1,11 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 190" width="230" height="190">
-  <rect width="230" height="190" fill="#ffffff" rx="8"/>
-  <path d="M 150 34.3782 A 70 70 0 0 1 150 155.6218 Z" fill="#bfdbfe"/>
-  <circle cx="115" cy="95" r="70" fill="none" stroke="#2563eb" stroke-width="2"/>
-  <line x1="25" y1="95" x2="205" y2="95" stroke="#475569" stroke-width="1.4"/>
-  <line x1="115" y1="180" x2="115" y2="12" stroke="#475569" stroke-width="1.4"/>
-  <line x1="150" y1="25" x2="150" y2="165" stroke="#dc2626" stroke-width="1.6"/>
-  <text x="153" y="34" font-family="serif" font-size="11" fill="#dc2626">x = h</text>
-  <text x="188" y="109" font-family="serif" font-size="11" fill="#1e293b">(a, 0)</text>
-  <text x="103" y="108" font-family="serif" font-size="11" fill="#1e293b">O</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" width="360" height="280" role="img" aria-label="Smaller circle segment at distance d = absolute h from the centre; the illustrated chord is on the right">
+<rect width="360" height="280" rx="8" fill="#FFFFFF"/>
+<polygon points="225.00,207.94 226.62,206.98 228.22,205.99 229.81,204.96 231.36,203.90 232.90,202.81 234.41,201.69 235.90,200.53 237.37,199.35 238.81,198.13 240.22,196.88 241.61,195.61 242.97,194.30 244.30,192.97 245.61,191.61 246.88,190.22 248.13,188.81 249.35,187.37 250.53,185.90 251.69,184.41 252.81,182.90 253.90,181.36 254.96,179.81 255.99,178.22 256.98,176.62 257.94,175.00 258.87,173.36 259.76,171.70 260.61,170.02 261.43,168.32 262.22,166.61 262.97,164.88 263.68,163.13 264.36,161.37 264.99,159.60 265.60,157.81 266.16,156.01 266.68,154.20 267.17,152.38 267.62,150.55 268.03,148.71 268.41,146.86 268.74,145.01 269.03,143.15 269.29,141.28 269.51,139.41 269.68,137.53 269.82,135.65 269.92,133.77 269.98,131.88 270.00,130.00 269.98,128.12 269.92,126.23 269.82,124.35 269.68,122.47 269.51,120.59 269.29,118.72 269.03,116.85 268.74,114.99 268.41,113.14 268.03,111.29 267.62,109.45 267.17,107.62 266.68,105.80 266.16,103.99 265.60,102.19 264.99,100.40 264.36,98.63 263.68,96.87 262.97,95.12 262.22,93.39 261.43,91.68 260.61,89.98 259.76,88.30 258.87,86.64 257.94,85.00 256.98,83.38 255.99,81.78 254.96,80.19 253.90,78.64 252.81,77.10 251.69,75.59 250.53,74.10 249.35,72.63 248.13,71.19 246.88,69.78 245.61,68.39 244.30,67.03 242.97,65.70 241.61,64.39 240.22,63.12 238.81,61.87 237.37,60.65 235.90,59.47 234.41,58.31 232.90,57.19 231.36,56.10 229.81,55.04 228.22,54.01 226.62,53.02 225.00,52.06" fill="#166353" stroke="none" stroke-width="2.3" opacity="0.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="22.00" y1="130.00" x2="334.00" y2="130.00" stroke="#3D4546" stroke-width="1.5" opacity="1"/>
+<line x1="180.00" y1="236.00" x2="180.00" y2="24.00" stroke="#3D4546" stroke-width="1.5" opacity="1"/>
+<polygon points="334.00,130.00 328.00,127.00 328.00,133.00" fill="#3D4546" stroke="none" stroke-width="2.3" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="180.00,24.00 177.00,30.00 183.00,30.00" fill="#3D4546" stroke="none" stroke-width="2.3" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="341.00" y="135.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="500" fill="#3D4546">x</text>
+<text x="169.00" y="26.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="500" fill="#3D4546">y</text>
+<ellipse cx="180.00" cy="130.00" rx="90.00" ry="90.00" fill="none" stroke="#166353" opacity="1" stroke-width="2.3"/>
+<line x1="225.00" y1="29.00" x2="225.00" y2="234.00" stroke="#936324" stroke-width="2" opacity="1"/>
+<text x="230.00" y="25.00" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#936324">x = d</text>
+<text x="279.00" y="122.00" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3D4546">(a, 0)</text>
+<text x="170.00" y="151.00" text-anchor="end" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3D4546">O</text>
+<text x="104.00" y="260.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#166353">x² + y² = a²</text>
+<text x="268.00" y="260.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#936324">d = |h|</text>
 </svg>

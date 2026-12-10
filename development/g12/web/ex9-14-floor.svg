@@ -1,22 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 185" width="270" height="185">
-  <rect width="270" height="185" fill="#ffffff" rx="8"/>
-  <line x1="35" y1="150" x2="245" y2="150" stroke="#475569" stroke-width="1.5"/>
-  <line x1="55" y1="165" x2="55" y2="20" stroke="#475569" stroke-width="1.5"/>
-  <text x="248" y="154" font-family="serif" font-size="12" fill="#334155" font-style="italic">x</text>
-  <text x="42" y="16" font-family="serif" font-size="12" fill="#334155" font-style="italic">y</text>
-  <!-- x in [0, 1.5] -> 55 + 110*x; y in [0, 2] -> 150 - 50*y -->
-  <line x1="55" y1="150" x2="165" y2="150" stroke="#2563eb" stroke-width="2.4"/>
-  <line x1="165" y1="100" x2="210.6" y2="100" stroke="#2563eb" stroke-width="2.4"/>
-  <line x1="210.6" y1="50" x2="220" y2="50" stroke="#2563eb" stroke-width="2.4"/>
-  <line x1="165" y1="150" x2="165" y2="100" stroke="#94a3b8" stroke-dasharray="3,2"/>
-  <line x1="210.6" y1="150" x2="210.6" y2="50" stroke="#94a3b8" stroke-dasharray="3,2"/>
-  <line x1="220" y1="150" x2="220" y2="50" stroke="#94a3b8" stroke-dasharray="3,2"/>
-  <circle cx="165" cy="100" r="3" fill="#2563eb"/><circle cx="165" cy="150" r="3" fill="#ffffff" stroke="#2563eb" stroke-width="1.3"/>
-  <circle cx="210.6" cy="50" r="3" fill="#2563eb"/><circle cx="210.6" cy="100" r="3" fill="#ffffff" stroke="#2563eb" stroke-width="1.3"/>
-  <circle cx="220" cy="50" r="3" fill="#2563eb"/>
-  <text x="161" y="166" font-family="serif" font-size="11.5" fill="#1e293b">1</text>
-  <text x="198" y="166" font-family="serif" font-size="11.5" fill="#dc2626">√2</text>
-  <text x="218" y="166" font-family="serif" font-size="11.5" fill="#1e293b">1.5</text>
-  <text x="41" y="104" font-family="serif" font-size="11.5" fill="#1e293b">1</text>
-  <text x="41" y="54" font-family="serif" font-size="11.5" fill="#1e293b">2</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 270" width="340" height="270" role="img" aria-labelledby="floor-title floor-desc">
+  <title id="floor-title">Greatest integer of x squared on zero to one and a half</title>
+  <desc id="floor-desc">The graph has height zero before x equals one, height one from one up to the square root of two, and height two from the square root of two to one and a half. Open circles mark excluded right endpoints and filled circles mark included endpoints.</desc>
+  <rect width="340" height="270" fill="#fff" rx="8"/>
+  <!-- Exact linear scales: x = 48 + 160t; y = 205 - 65f(t). -->
+  <rect x="208" y="140" width="66.27417" height="65" fill="#E8F2EE"/>
+  <rect x="274.27417" y="75" width="13.72583" height="130" fill="#D4E8DF"/>
+  <g fill="none" stroke="#3D4546" stroke-width="1.6">
+    <path d="M28 205H319M48 222V42"/>
+    <path d="M314 201L319 205L314 209M44 47L48 42L52 47"/>
+    <path d="M43 140H53M43 75H53"/>
+  </g>
+  <g fill="none" stroke="#6B7B75" stroke-width="1.3" stroke-dasharray="4 4">
+    <path d="M208 205V140M274.27417 205V75M288 205V75"/>
+  </g>
+  <g fill="none" stroke="#166353" stroke-width="3.2">
+    <path d="M48 205H208M208 140H274.27417M274.27417 75H288"/>
+  </g>
+  <g fill="#166353">
+    <circle cx="48" cy="205" r="3.6"/>
+    <circle cx="208" cy="140" r="4"/>
+    <circle cx="274.27417" cy="75" r="4"/>
+    <circle cx="288" cy="75" r="4"/>
+  </g>
+  <g fill="#fff" stroke="#166353" stroke-width="2">
+    <circle cx="208" cy="205" r="4"/>
+    <circle cx="274.27417" cy="140" r="4"/>
+  </g>
+  <!-- Stagger the two close labels without changing the graph's scale. -->
+  <g fill="none" stroke="#6B7B75" stroke-width="1.2">
+    <path d="M274.27417 210V236L265 241"/>
+    <path d="M288 210V216H305"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#3D4546" text-anchor="middle">
+    <text x="322" y="194">x</text>
+    <text x="33" y="39">y</text>
+    <text x="39" y="230">0</text>
+    <text x="208" y="231">1</text>
+    <text x="305" y="236">1.5</text>
+    <text x="265" y="262" fill="#792D40">√2</text>
+    <text x="31" y="146">1</text>
+    <text x="31" y="81">2</text>
+    <text x="169" y="30" font-size="19" fill="#166353">y = ⌊x²⌋</text>
+  </g>
 </svg>

@@ -1,14 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 190" width="265" height="190">
-  <rect width="265" height="190" fill="#ffffff" rx="8"/>
-  <!-- O=(85,120), scale 35px per unit: (1, sqrt(3))->(120, 59.4), (4,0)->(225, 120) -->
-  <polygon points="85,120 120,59.4 225,120" fill="#bfdbfe"/>
-  <circle cx="85" cy="120" r="70" fill="none" stroke="#94a3b8" stroke-width="1.5"/>
-  <line x1="10" y1="120" x2="250" y2="120" stroke="#475569" stroke-width="1.4"/>
-  <line x1="85" y1="185" x2="85" y2="15" stroke="#475569" stroke-width="1.4"/>
-  <line x1="85" y1="120" x2="140" y2="24.8" stroke="#16a34a" stroke-width="1.8"/>
-  <line x1="65" y1="27.6" x2="235" y2="125.8" stroke="#dc2626" stroke-width="1.8"/>
-  <circle cx="120" cy="59.4" r="3.2" fill="#1e293b"/>
-  <text x="124" y="52" font-family="serif" font-size="11" fill="#1e293b">(1, √3)</text>
-  <text x="218" y="136" font-family="serif" font-size="11" fill="#1e293b">(4, 0)</text>
-  <text x="73" y="133" font-family="serif" font-size="11" fill="#1e293b">O</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 310" width="360" height="310" role="img" aria-label="Circle x squared plus y squared = 4 with tangent and normal at one square root three, enclosing a triangle above the x-axis">
+<rect width="360" height="310" rx="8" fill="#FFFFFF"/>
+<polygon points="115.00,150.00 158.00,75.52 287.00,150.00" fill="#166353" stroke="none" stroke-width="2.3" opacity="0.17" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="22.00" y1="150.00" x2="334.00" y2="150.00" stroke="#3D4546" stroke-width="1.5" opacity="1"/>
+<line x1="115.00" y1="246.00" x2="115.00" y2="24.00" stroke="#3D4546" stroke-width="1.5" opacity="1"/>
+<polygon points="334.00,150.00 328.00,147.00 328.00,153.00" fill="#3D4546" stroke="none" stroke-width="2.3" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="115.00,24.00 112.00,30.00 118.00,30.00" fill="#3D4546" stroke="none" stroke-width="2.3" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="341.00" y="155.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="500" fill="#3D4546">x</text>
+<text x="104.00" y="26.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="500" fill="#3D4546">y</text>
+<ellipse cx="115.00" cy="150.00" rx="86.00" ry="86.00" fill="none" stroke="#3D4546" opacity="0.4" stroke-width="1.7"/>
+<line x1="115.00" y1="150.00" x2="177.35" y2="42.01" stroke="#166353" stroke-width="2.5" opacity="1"/>
+<line x1="106.40" y1="45.73" x2="317.10" y2="167.38" stroke="#792D40" stroke-width="2.5" opacity="1"/>
+<line x1="158.00" y1="75.52" x2="158.00" y2="150.00" stroke="#936324" stroke-width="1.3" opacity="1" stroke-dasharray="4 3"/>
+<polyline points="153.50,83.32 161.29,87.82 165.79,80.02" fill="none" stroke="#3D4546" stroke-width="1.2" opacity="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="158.00" cy="75.52" r="3" fill="#166353"/>
+<text x="167.00" y="65.52" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3D4546">(1, √3)</text>
+<text x="105.00" y="171.00" text-anchor="end" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3D4546">O</text>
+<line x1="158.00" y1="147.00" x2="158.00" y2="153.00" stroke="#3D4546" stroke-width="1.5" opacity="1"/>
+<text x="158.00" y="171.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3D4546">1</text>
+<text x="287.00" y="172.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3D4546">(4, 0)</text>
+<text x="251.00" y="29.00" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#3D4546">x² + y² = 4</text>
+<line x1="43.00" y1="273.00" x2="62.00" y2="273.00" stroke="#792D40" stroke-width="2.5" opacity="1"/>
+<text x="69.00" y="278.00" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#792D40">x + √3y = 4</text>
+<line x1="43.00" y1="296.00" x2="62.00" y2="296.00" stroke="#166353" stroke-width="2.5" opacity="1"/>
+<text x="69.00" y="301.00" text-anchor="start" font-family="system-ui, sans-serif" font-size="15" font-weight="500" fill="#166353">y = √3x</text>
 </svg>

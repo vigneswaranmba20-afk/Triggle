@@ -1,10 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 175" width="230" height="175">
-  <rect width="230" height="175" fill="#ffffff" rx="8"/>
-  <path d="M 55 110 A 60 60 0 0 1 175 110 Z" fill="#bfdbfe"/>
-  <circle cx="115" cy="110" r="60" fill="none" stroke="#2563eb" stroke-width="1.8"/>
-  <line x1="25" y1="110" x2="205" y2="110" stroke="#475569" stroke-width="1.4"/>
-  <line x1="115" y1="170" x2="115" y2="20" stroke="#475569" stroke-width="1.4"/>
-  <text x="36" y="124" font-family="serif" font-size="11" fill="#1e293b">−a</text>
-  <text x="176" y="124" font-family="serif" font-size="11" fill="#1e293b">a</text>
-  <text x="119" y="44" font-family="serif" font-size="11" fill="#1e40af">y = √(a² − x²)</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280" width="320" height="280" role="img" aria-labelledby="title">
+<title id="title">Upper semicircle of radius a rotated about the x-axis to form a sphere</title>
+<defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#3D4546"/></marker></defs>
+<rect width="320" height="280" rx="10" fill="#fff"/>
+<path d="M52,150 A88,88 0 0 1 228,150 Z" fill="#E7F1EB" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M52,150 A88,88 0 0 0 228,150" fill="none" stroke="#A3B2AA" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 5"/>
+<line x1="23.00" y1="150.00" x2="295.00" y2="150.00" stroke="#3D4546" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="140.00" y1="251.00" x2="140.00" y2="35.00" stroke="#3D4546" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="304" y="156" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="#3D4546">x</text>
+<text x="140" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="#3D4546">y</text>
+<text x="126" y="171" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="#3D4546">O</text>
+<path d="M52,150 A88,88 0 0 1 228,150" fill="none" stroke="#166353" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="52.00" cy="150.00" r="3" fill="#166353"/>
+<circle cx="228.00" cy="150.00" r="3" fill="#166353"/>
+<text x="52" y="174" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="#3D4546">−a</text>
+<text x="228" y="174" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="#3D4546">a</text>
+<text x="220" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="#166353">y² = a² − x²</text>
+<path d="M 263,137 C 279,130 279,170 263,163" fill="none" stroke="#3D4546" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
 </svg>
