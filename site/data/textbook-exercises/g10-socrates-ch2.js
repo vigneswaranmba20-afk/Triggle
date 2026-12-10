@@ -2311,6 +2311,97 @@
         [stage([0], 1, "Identify the endpoints and step", "எல்லை உறுப்புகளையும் பொது வித்தியாசத்தையும் காணுதல்"),
           stage([1,2], 1, "Count gaps and include the first term", "இடைவெளிகளை எண்ணி முதல் உறுப்பைச் சேர்த்தல்")]
       ),
+    'c10-2-example-2-27': progression(
+        ["How many common-difference steps separate terms 7 and 16?",
+          "7-ஆம் மற்றும் 16-ஆம் உறுப்புகளுக்கு இடையே பொது வித்தியாசத்தின் எத்தனை படிகள் உள்ளன?"],
+        ["Write each given term as a + (n − 1)d. Subtract the equations to remove a, then substitute to recover it and write the general term.",
+          "கொடுக்கப்பட்ட ஒவ்வோர் உறுப்பையும் a + (n − 1)d என எழுதுக. சமன்பாடுகளைக் கழித்து a-ஐ நீக்குக. பின்னர் பிரதியிட்டு a-ஐக் கண்டு, பொது உறுப்பை எழுதுக."],
+        ["At positions 7 and 16, 2n − 15 gives −1 and 17. Their difference of 18 across nine steps agrees with the common difference 2.",
+          "7, 16 ஆகிய இடங்களில் 2n − 15 என்பது −1, 17 தருகிறது. ஒன்பது படிகளுக்கான வித்தியாசம் 18 என்பதால் பொது வித்தியாசம் 2."],
+        [stage([0], 1, "Form two equations", "இரு சமன்பாடுகளை அமைத்தல்"),
+          stage([1,2], 1, "Find the first term, common difference and general term", "முதல் உறுப்பு, பொது வித்தியாசம், பொது உறுப்பு ஆகியவற்றைக் காணுதல்")],
+        {
+          0: {mathTa: display(String.raw`\begin{aligned}t_7&=a+6d=-1 \quad (1)\\t_{16}&=a+15d=17 \quad (2)\end{aligned}`, "t₇ = a + 6d = −1 (1), t₁₆ = a + 15d = 17 (2).")},
+          1: {mathTa: display(String.raw`\begin{aligned}(2)-(1):\quad9d&=18\implies d=2\\a+6(2)&=-1\implies a=-13\end{aligned}`, "(2) − (1) தருவது 9d = 18, எனவே d = 2. (1)-இல் பிரதியிட a = −13.")}
+        }
+      ),
+    'c10-2-example-2-28': progression(
+        ["Which part of each term is fixed, and which part changes with the index?",
+          "ஒவ்வோர் உறுப்பிலும் மாறாத பகுதி எது? உறுப்பு எண்ணுக்கேற்ப மாறும் பகுதி எது?"],
+        ["Use tᵣ = a + (r − 1)d for each given index. In (i), collect coefficients of a and d. In (ii), take pairwise differences to remove a before expanding.",
+          "கொடுக்கப்பட்ட ஒவ்வோர் உறுப்பு எண்ணுக்கும் tᵣ = a + (r − 1)d-ஐப் பயன்படுத்துக. (i)-இல் a, d ஆகியவற்றின் கெழுக்களைத் தொகுக்கவும். (ii)-இல் விரிவுபடுத்துவதற்கு முன்னர் உறுப்புகளைச் சோடியாகக் கழித்து a-ஐ நீக்குக."],
+        ["Regrouping (x − y)n + (y − z)l + (z − x)m by x, y and z gives the negative of the expression in (i). Therefore the two expressions vanish together.",
+          "(x − y)n + (y − z)l + (z − x)m என்பதை x, y, z ஆகியவற்றின்படி தொகுத்தால் (i)-இல் உள்ள கோவையின் எதிர்மதிப்பு கிடைக்கும். எனவே இரு கோவைகளும் பூச்சியமாகும்."],
+        [stage([0,1], 1, "Prove the first cyclic identity", "முதல் சுழற்சி முற்றொருமையை நிறுவுதல்"),
+          stage([2], 1, "Prove the second cyclic identity", "இரண்டாம் சுழற்சி முற்றொருமையை நிறுவுதல்")]
+      ),
+    'c10-2-example-2-29': progression(
+        ["What happens to the offsets when four terms are spaced symmetrically about their mean?",
+          "சராசரியைச் சுற்றி நான்கு உறுப்புகளைச் சமச்சீராக அமைக்கும்போது, அவற்றின் விலகல்களுக்கு என்ன ஆகும்?"],
+        ["Use offsets −3d, −d, d and 3d about the mean a. The sum gives a, and the sum of squares gives d² after the mixed terms cancel.",
+          "சராசரி a-ஐச் சுற்றி −3d, −d, d, 3d என்ற விலகல்களைப் பயன்படுத்துக. கூடுதல் a-ஐத் தருகிறது. கலப்பு உறுப்புகள் நீங்கியபின் வர்க்கங்களின் கூடுதல் d²-ஐத் தருகிறது."],
+        ["The numbers sum to 28, their squares sum to 276, and adjacent values differ by 4 in increasing order. Reversing the order gives common difference −4.",
+          "எண்களின் கூடுதல் 28, அவற்றின் வர்க்கங்களின் கூடுதல் 276. ஏறுவரிசையில் அடுத்தடுத்த எண்களின் வித்தியாசம் 4. வரிசையை மாற்றினால் பொது வித்தியாசம் −4."],
+        [stage([0,1], 1, "Find the mean of the four terms", "நான்கு உறுப்புகளின் சராசரியைக் காணுதல்"),
+          stage([2,3], 1, "Use the sum of squares to find the terms", "வர்க்கங்களின் கூடுதலைக் கொண்டு உறுப்புகளைக் காணுதல்")]
+      ),
+    'c10-2-example-2-31': progression(
+        ["Why is the common difference negative, and how many steps lie between the first and fifteenth terms?",
+          "பொது வித்தியாசம் ஏன் குறை எண்? முதல் மற்றும் பதினைந்தாம் உறுப்புகளுக்கு இடையே எத்தனை படிகள் உள்ளன?"],
+        ["Convert the mixed numbers to quarters, then use the first term and the common difference in the sum formula for n = 15.",
+          "கலப்பு எண்களைக் நான்கில் ஒரு பங்குகளாக மாற்றுக. பின் முதல் உறுப்பையும் பொது வித்தியாசத்தையும் n = 15 என்ற கூடுதல் சூத்திரத்தில் பயன்படுத்துக."],
+        ["The fifteenth term is −5/2. The mean of 8 and −5/2 is 11/4, so fifteen times that mean again gives 165/4.",
+          "பதினைந்தாம் உறுப்பு −5/2. 8, −5/2 ஆகியவற்றின் சராசரி 11/4. இந்தச் சராசரியை 15-ஆல் பெருக்க மீண்டும் 165/4 கிடைக்கும்."],
+        [stage([0], 1, "Find the fractional common difference", "பின்ன வடிவப் பொது வித்தியாசத்தைக் காணுதல்"),
+          stage([1,2], 1, "Calculate the sum", "கூடுதலைக் கணக்கிடுதல்")]
+      ),
+    'c10-2-example-2-32': progression(
+        ["How many steps of 0.03 take you from the first term 0.40 to the last term 1?",
+          "முதல் உறுப்பு 0.40-லிருந்து கடைசி உறுப்பு 1-ஐ அடைய 0.03 என்ற அளவிலான எத்தனை படிகள் தேவை?"],
+        ["Divide the total increase by 0.03 and add one to count the first term too. Multiply the resulting term count by the mean of the endpoints.",
+          "மொத்த அதிகரிப்பை 0.03-ஆல் வகுக்கவும். முதல் உறுப்பையும் எண்ணிக்கையில் சேர்க்க ஒன்றைக் கூட்டுக. கிடைக்கும் எண்ணிக்கையை எல்லை உறுப்புகளின் சராசரியால் பெருக்குக."],
+        ["In hundredths the list is 40, 43, …, 100. It has 21 terms with average 70 hundredths, so the total is 1,470 hundredths.",
+          "நூறில் ஒரு பங்குகளாக எழுதினால் 40, 43, …, 100. அதன் 21 உறுப்புகளின் சராசரி 70 நூற்றிலொரு பங்குகள். எனவே கூடுதல் 1,470 நூற்றிலொரு பங்குகள்."],
+        [stage([0,1], 1, "Find the number of terms", "உறுப்புகளின் எண்ணிக்கையைக் காணுதல்"),
+          stage([2], 1, "Use the endpoint sum formula", "எல்லை உறுப்புகளைக் கொண்ட கூடுதல் சூத்திரத்தைப் பயன்படுத்துதல்")]
+      ),
+    'c10-2-example-2-33': progression(
+        ["Why must the unknown number of terms be a positive integer?",
+          "தெரியாத உறுப்புகளின் எண்ணிக்கை ஏன் ஒரு மிகை முழுவாக இருக்க வேண்டும்?"],
+        ["Set the arithmetic sum with first term 1 and step 4 equal to 190. Factor the resulting quadratic, then apply the condition on the term count.",
+          "முதல் உறுப்பு 1, பொது வித்தியாசம் 4 கொண்ட கூட்டுத் தொடரின் கூடுதலை 190-க்குச் சமப்படுத்துக. கிடைக்கும் இருபடிச் சமன்பாட்டைக் காரணிப்படுத்தி, உறுப்பு எண்ணிக்கைக்கான நிபந்தனையைப் பயன்படுத்துக."],
+        ["The tenth term is 37. The mean of 1 and 37 is 19, so the first ten terms sum to 190. All terms are positive, so the sum grows strictly with the term count.",
+          "பத்தாம் உறுப்பு 37. 1, 37 ஆகியவற்றின் சராசரி 19 என்பதால் முதல் பத்து உறுப்புகளின் கூடுதல் 190. எல்லா உறுப்புகளும் மிகை என்பதால், உறுப்புகளின் எண்ணிக்கை அதிகரிக்கக் கூடுதலும் அதிகரிக்கிறது."],
+        [stage([0,1], 1, "Set up the quadratic equation", "இருபடிச் சமன்பாட்டை அமைத்தல்"),
+          stage([2,3], 1, "Factor and select a valid term count", "காரணிப்படுத்திப் பொருந்தும் உறுப்பு எண்ணிக்கையைக் காணுதல்")],
+        {
+          2: {mathTa: display(String.raw`\begin{aligned}2n^2-20n+19n-190&=0\\(n-10)(2n+19)&=0\\n=10&\quad\text{அல்லது}\quad n=-\frac{19}{2}\end{aligned}`, "n = 10 அல்லது n = −19/2.")},
+          3: {mathTa: display(String.raw`n\in\mathbb N\implies n=10`, "உறுப்புகளின் எண்ணிக்கை ஒரு மிகை முழு என்பதால் n = 10.")}
+        }
+      ),
+    'c10-2-example-2-34': progression(
+        ["Which two equations connect the first term and common difference to the two given facts?",
+          "கொடுக்கப்பட்ட இரு தகவல்களையும் முதல் உறுப்பு, பொது வித்தியாசம் ஆகியவற்றுடன் இணைக்கும் சமன்பாடுகள் எவை?"],
+        ["Use t₁₃ = a + 12d and the sum formula for S₁₃. Eliminate 12d to find a, recover d, and then compute S₂₁.",
+          "t₁₃ = a + 12d மற்றும் S₁₃-க்கான கூடுதல் சூத்திரத்தைப் பயன்படுத்துக. 12d-ஐ நீக்கி a-ஐக் காண்க. பின்னர் d-ஐக் கண்டு S₂₁-ஐக் கணக்கிடுக."],
+        ["The first term 33 and step −5/2 give t₁₃ = 3 and S₁₃ = 13(33 + 3)/2 = 234. They give t₂₁ = −17, so S₂₁ = 21(33 − 17)/2 = 168.",
+          "முதல் உறுப்பு 33, பொது வித்தியாசம் −5/2 எனில் t₁₃ = 3, S₁₃ = 13(33 + 3)/2 = 234 கிடைக்கின்றன. மேலும் t₂₁ = −17 என்பதால் S₂₁ = 21(33 − 17)/2 = 168."],
+        [stage([0,1], 1, "Form and simplify the two equations", "இரு சமன்பாடுகளை அமைத்துச் சுருக்குதல்"),
+          stage([2,3], 1, "Find the difference and new sum", "பொது வித்தியாசத்தையும் புதிய கூடுதலையும் காணுதல்")],
+        {
+          2: {mathTa: display(String.raw`\begin{aligned}(2)-(1):\quad a&=36-3=33\\33+12d&=3\implies d=-\frac52\end{aligned}`, "(2) − (1) தருவது a = 33. (1)-இல் பிரதியிட d = −5/2.")}
+        }
+      ),
+    'c10-2-example-2-35': progression(
+        ["What remains when you subtract the first sixteen terms from the first seventeen?",
+          "முதல் பதினேழு உறுப்புகளின் கூடுதலிலிருந்து முதல் பதினாறு உறுப்புகளின் கூடுதலைக் கழித்தால் எது எஞ்சும்?"],
+        ["Evaluate the given sum at n = 17 and n = 16. Subtract the two partial sums in that order to isolate the final term.",
+          "கொடுக்கப்பட்ட கூடுதல் சூத்திரத்தில் n = 17, n = 16 எனப் பிரதியிடுக. அந்த வரிசையில் முதல் கூடுதலிலிருந்து இரண்டாம் கூடுதலைக் கழித்துக் கடைசி உறுப்பைக் காண்க."],
+        ["Subtracting the formulas for Sₙ and Sₙ₋₁ gives the general term 5n − 1, which evaluates to 84 at n = 17.",
+          "Sₙ, Sₙ₋₁ ஆகியவற்றின் சூத்திரங்களைக் கழிக்க 5n − 1 என்ற பொது உறுப்பு கிடைக்கிறது. n = 17 எனில் அதன் மதிப்பு 84."],
+        [stage([0,1,2], 1, "Evaluate both partial sums", "இரு பகுதிக் கூடுதல்களையும் கணக்கிடுதல்"),
+          stage([3], 1, "Subtract to find the seventeenth term", "கழித்துப் பதினேழாம் உறுப்பைக் காணுதல்")]
+      ),
     'c10-2-example-2-6': {
       historicalMarks: 5,
       working: {

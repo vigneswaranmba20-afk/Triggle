@@ -419,6 +419,305 @@ window.TriggleG10SocratesChapter5 = {
       { indexes: [2, 3], marks: 1 }
     ]
   },
+  'c10-5-example-5-23': {
+    understand: {
+      en: "The two points determine a unique line. Moving from the first to the second goes two units right and one unit down.",
+      ta: "இரு புள்ளிகள் ஒரு தனித்த கோட்டை நிர்ணயிக்கின்றன. முதலிலிருந்து இரண்டாவதற்குச் செல்லும்போது வலப்புறம் இரண்டு அலகுகளும் கீழே ஓர் அலகும் நகர்கின்றன."
+    },
+    plan: {
+      en: "Use the two-point form and keep the order of both coordinate differences consistent. Multiply to clear the denominators and rearrange.",
+      ta: "இருபுள்ளி வடிவைப் பயன்படுத்துக. இரு ஆயத்தொலை வேறுபாடுகளுக்கும் ஒரே புள்ளி வரிசையைப் பின்பற்றுக. பகுதிகளைப் பெருக்கி நீக்கிச் சமன்பாட்டை மாற்றி எழுதுக."
+    },
+    verify: {
+      en: "Both original points satisfy the resulting equation. Its direction has one unit of fall for two units of horizontal run.",
+      ta: "மூலப் புள்ளிகள் இரண்டும் பெறப்பட்ட சமன்பாட்டை நிறைவு செய்கின்றன. கிடைமட்டமாக இரண்டு அலகுகள் நகரும்போது இந்தத் திசையில் ஓர் அலகு குறைகிறது."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Substitute both endpoints in the two-point form", ta: "இரு முனைப்புள்ளிகளையும் இருபுள்ளி வடிவில் பிரதியிடுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-24': {
+    understand: {
+      en: "The rod is a straight segment between the two terrace points in the figure. Find the equation of the line containing that segment.",
+      ta: "படத்திலுள்ள இரு மாடிப் புள்ளிகளுக்கு இடையில் கம்பி ஒரு நேர்க்கோட்டுத் துண்டு. அந்தக் கோட்டுத்துண்டு அமையும் கோட்டின் சமன்பாட்டைக் காண வேண்டும்."
+    },
+    plan: {
+      en: "Use the two terrace coordinates in the two-point equation. The rod rises two units over eight horizontal units.",
+      ta: "இரு மாடிகளின் ஆயத்தொலைகளையும் இருபுள்ளிச் சமன்பாட்டில் பிரதியிடுக. எட்டு கிடைமட்ட அலகுகளுக்கு கம்பி இரண்டு அலகுகள் உயர்கிறது."
+    },
+    verify: {
+      en: "The first point gives 6 minus 40 plus 34. The second gives 14 minus 48 plus 34. Both equal zero, so the proposed line contains the rod.",
+      ta: "முதற்புள்ளியில் 6-இலிருந்து 40 கழித்து 34 சேர்கிறது. இரண்டாம் புள்ளியில் 14-இலிருந்து 48 கழித்து 34 சேர்கிறது. இரண்டும் பூச்சியம் என்பதால் கம்பி அக்கோட்டில் அமைந்துள்ளது."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Use the two attachment points", ta: "இணைப்புப் புள்ளிகள் இரண்டையும் பயன்படுத்துதல்" } },
+      { indexes: [2, 3], marks: 2 }
+    ]
+  },
+  'c10-5-example-5-25': {
+    understand: {
+      en: "The two nonzero axis intercepts are the same distance from the origin, one on the negative side of its axis and one on the positive side.",
+      ta: "இரு பூச்சியமற்ற அச்சு வெட்டுத்துண்டுகளும் ஆதியிலிருந்து சம தொலைவில் உள்ளன. ஒன்று அதன் அச்சின் குறைப் பக்கத்திலும் மற்றது மிகைப் பக்கத்திலும் உள்ளது."
+    },
+    plan: {
+      en: "Write the intercepts as a and its negative. Substitute those values in intercept form, then use (5, 7) to determine a.",
+      ta: "வெட்டுத்துண்டுகளை a, அதன் எதிர்க்குறி மதிப்பு என எழுதுக. அவற்றை வெட்டுத்துண்டு வடிவில் பிரதியிட்டுப் பின்னர் (5, 7) மூலம் a-ஐக் காண்க."
+    },
+    verify: {
+      en: "The new line goes through (5, 7). Setting the vertical coordinate to zero gives horizontal intercept −2, and setting the horizontal coordinate to zero gives vertical intercept 2.",
+      ta: "புதிய கோடு (5, 7) வழியாகச் செல்கிறது. செங்குத்து ஆயத்தொலை பூச்சியம் எனில் கிடைமட்ட வெட்டுத்துண்டு −2. கிடைமட்ட ஆயத்தொலை பூச்சியம் எனில் செங்குத்து வெட்டுத்துண்டு 2."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Use intercepts with opposite signs", ta: "எதிர்க்குறி கொண்ட வெட்டுத்துண்டுகளைப் பயன்படுத்துதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-26': {
+    understand: {
+      en: "Each axis intercept records the coordinate where the other coordinate is zero.",
+      ta: "ஒவ்வோர் அச்சின் வெட்டுத்துண்டும் மற்ற ஆயத்தொலை பூச்சியமாகும் இடத்தைக் குறிக்கிறது."
+    },
+    plan: {
+      en: "Move the constant to the other side, then divide to give one on the right. Read the signed intercepts from the two denominators.",
+      ta: "மாறா உறுப்பை மறுபக்கம் மாற்றிப் பிறகு வகுத்து வலப்பக்கத்தில் ஒன்றைப் பெறுக. இரு பகுதிகளிலிருந்து குறியுள்ள வெட்டுத்துண்டுகளைக் காண்க."
+    },
+    verify: {
+      en: "Substitution of (−9, 0) cancels the constant with the horizontal term. Substitution of (0, 4) cancels it with the vertical term.",
+      ta: "(−9, 0)-ஐப் பிரதியிடும்போது கிடைமட்ட உறுப்பு மாறா உறுப்பை நீக்குகிறது. (0, 4)-ஐப் பிரதியிடும்போது செங்குத்து உறுப்பு அதை நீக்குகிறது."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Convert to intercept form", ta: "வெட்டுத்துண்டு வடிவிற்கு மாற்றுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-27': {
+    understand: {
+      en: "The model gives the remaining fraction of full charge. Forty percent is 0.40, and an empty battery has remaining fraction zero.",
+      ta: "முழு மின்னூட்டத்தில் மீதமுள்ள பங்கை மாதிரி தருகிறது. நாற்பது சதவீதம் 0.40. மின்னூட்டம் தீர்ந்தபின் மீதிப் பங்கு பூச்சியம்."
+    },
+    plan: {
+      en: "Solve the same equation for elapsed hours at each of the two remaining fractions.",
+      ta: "மீதிப் பங்கின் இரு மதிப்புகளையும் ஒரே சமன்பாட்டில் தனித்தனியாகப் பிரதியிட்டுக் கடந்த மணிநேரத்தைக் காண்க."
+    },
+    verify: {
+      en: "At the constant drain of 25 percentage points per hour, using 60 percentage points takes 2.4 hours. Using all 100 takes four hours.",
+      ta: "மணிக்கு 25 சதவீதப் புள்ளிகள் மாறாத வீதத்தில் குறைகின்றன. 60 சதவீதப் புள்ளிகள் குறைய 2.4 மணி. 100 சதவீதப் புள்ளிகளும் குறைய நான்கு மணி."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Find the time for forty percent remaining", ta: "நாற்பது சதவீதம் மீதமிருக்கும் நேரத்தைக் காணுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-28': {
+    understand: {
+      en: "The horizontal and vertical intercepts are positive and add to seven. The line must also contain (−3, 8).",
+      ta: "கிடைமட்ட, செங்குத்து வெட்டுத்துண்டுகள் மிகை எண்கள். அவற்றின் கூட்டுத்தொகை ஏழு. கோடு (−3, 8) வழியாகவும் செல்ல வேண்டும்."
+    },
+    plan: {
+      en: "Express the vertical intercept as seven minus the horizontal one. Use the given point in intercept form, clear the nonzero denominators, and keep only the positive solution.",
+      ta: "செங்குத்து வெட்டுத்துண்டை ஏழிலிருந்து கிடைமட்ட வெட்டுத்துண்டைக் கழித்த மதிப்பாக எழுதுக. தரப்பட்ட புள்ளியை வெட்டுத்துண்டு வடிவில் பிரதியிட்டுப் பூச்சியமற்ற பகுதிகளை நீக்குக. மிகைத் தீர்வை மட்டும் எடுத்துக்கொள்க."
+    },
+    verify: {
+      en: "The proposed line passes through (−3, 8). Its axis crossings are 3 and 4, both positive and summing to seven.",
+      ta: "கிடைத்த கோடு (−3, 8) வழியாகச் செல்கிறது. அச்சு வெட்டுத்துண்டுகள் 3, 4. இரண்டும் மிகை எண்கள்; கூட்டுத்தொகை ஏழு."
+    },
+    historicalMarks: 5,
+    stages: [
+      { indexes: [0, 1], marks: 2, title: { en: "Form the quadratic from the intercept sum", ta: "வெட்டுத்துண்டுக் கூட்டுத்தொகையிலிருந்து இருபடிச் சமன்பாட்டை அமைத்தல்" } },
+      { indexes: [2], marks: 1 },
+      { indexes: [3, 4], marks: 2 }
+    ]
+  },
+  'c10-5-example-5-29': {
+    understand: {
+      en: "East Avenue is horizontal through B and C, North Street is vertical through C, and Cross Road touches the garden at A.",
+      ta: "கிழக்கு நிழற்சாலை B, C வழியே கிடைமட்டமாகவும் வடக்குத் தெரு C வழியே செங்குத்தாகவும் செல்கின்றன. குறுக்குச் சாலை தோட்டத்தை A-இல் தொடுகிறது."
+    },
+    plan: {
+      en: "Read the constant coordinate for each axis-aligned street. Find the tangent through A using its right angle to the radius. Substitute each street's equation into the tangent equation.",
+      ta: "அச்சுத் திசையிலுள்ள ஒவ்வொரு தெருவிற்கும் மாறாத ஆயத்தொலையைக் காண்க. ஆரத்திற்குச் செங்குத்தான A வழித் தொடுகோட்டைக் கண்டறிக. ஒவ்வொரு தெருச் சமன்பாட்டையும் தொடுகோட்டுச் சமன்பாட்டில் பிரதியிடுக."
+    },
+    verify: {
+      en: "The radius toward A has length 5 and is perpendicular to Cross Road. D satisfies its equation with horizontal coordinate zero, while E satisfies it with vertical coordinate 2.",
+      ta: "A நோக்கிய ஆரத்தின் நீளம் 5. அது குறுக்குச் சாலைக்குச் செங்குத்தானது. கிடைமட்ட ஆயத்தொலை பூச்சியத்துடன் D அதன் சமன்பாட்டை நிறைவு செய்கிறது. செங்குத்து ஆயத்தொலை 2 உடன் E அதைப் பூர்த்தி செய்கிறது."
+    },
+    working: {
+      0: {
+        eq: 'y = 2, x = 0, AD ⟂ MA',
+        math: {
+          latex: String.raw`y=2,\qquad x=0,\qquad AD\perp MA`,
+          fallback: 'y = 2, x = 0, AD ⟂ MA',
+          display: true
+        }
+      },
+      1: {
+        en: 'B and C have equal vertical coordinates, so East Avenue is horizontal at height 2. North Street is vertical through C, where the horizontal coordinate is zero.',
+        ta: 'B, C புள்ளிகளின் செங்குத்து ஆயத்தொலைகள் சமம். எனவே கிழக்கு நிழற்சாலை உயரம் 2-இல் கிடைமட்டமாகச் செல்கிறது. C வழிச் செல்லும் வடக்குத் தெரு செங்குத்தானது. அதன் கிடைமட்ட ஆயத்தொலை பூச்சியம்.',
+        eq: '(a)(i) y = 2. (a)(ii) x = 0.',
+        math: {
+          latex: String.raw`\begin{aligned}\text{(a)(i)}&\quad y=2\\\text{(a)(ii)}&\quad x=0\end{aligned}`,
+          fallback: '(a)(i) y = 2. (a)(ii) x = 0.',
+          display: true
+        }
+      },
+      4: {
+        ta: 'M(7, 7)-இலிருந்து B(7, 2) வரையிலான செங்குத்துத் தொலைவு 5. A(3, 10)-க்கான தொலைவும் 5. அந்த ஆரங்களுக்கு முறையே செங்குத்தான கிழக்கு நிழற்சாலை, குறுக்குச் சாலை இரண்டும் வட்டத்தின் தொடுகோடுகள்.'
+      }
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Find the horizontal and vertical street equations", ta: "கிடைமட்ட, செங்குத்துத் தெருக்களின் சமன்பாடுகளைக் காணுதல்" } },
+      { indexes: [2], marks: 2 },
+      { indexes: [3, 4], marks: 2 }
+    ]
+  },
+  'c10-5-example-5-30': {
+    understand: {
+      en: "Both variable terms are present, so the line has a well-defined slope. The constant moves the line without changing the direction.",
+      ta: "இரு மாறி உறுப்புகளும் உள்ளதால் சாய்வு வரையறுக்கப்படும். மாறா உறுப்பு கோட்டின் இடத்தை மாற்றும்; திசையை மாற்றாது."
+    },
+    plan: {
+      en: "Take the negative horizontal coefficient divided by the nonzero vertical coefficient, then reduce the fraction.",
+      ta: "கிடைமட்டக் கெழுவின் குறியை மாற்றிப் பூச்சியமற்ற செங்குத்துக் கெழுவால் வகுக்கவும். பின்னத்தைச் சுருக்குக."
+    },
+    verify: {
+      en: "An increase of four units in the horizontal coordinate adds 24 to the first term. Decreasing the vertical coordinate by three removes 24 from the second term, leaving the equation satisfied.",
+      ta: "கிடைமட்ட ஆயத்தொலை நான்கு அலகுகள் அதிகரித்தால் முதல் உறுப்பில் 24 கூடும். செங்குத்து ஆயத்தொலையை மூன்று அலகுகள் குறைத்தால் இரண்டாம் உறுப்பில் 24 குறையும். சமன்பாடு தொடர்ந்து நிறைவேறும்."
+    },
+    historicalMarks: 2,
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Identify the two variable coefficients", ta: "இரு மாறிக் கெழுக்களைக் கண்டறிதல்" } },
+      { indexes: [1, 2], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-31': {
+    understand: {
+      en: "The two parts refer to different original lines. The first asks for a parallel direction and the second for a perpendicular direction.",
+      ta: "இரு பகுதிகளிலும் வெவ்வேறு மூலக் கோடுகள் தரப்பட்டுள்ளன. முதலாவது இணைத் திசையையும் இரண்டாவது செங்குத்துத் திசையையும் கேட்கின்றன."
+    },
+    plan: {
+      en: "Find each original slope from its variable coefficients. Keep the first slope and take the negative reciprocal of the second.",
+      ta: "ஒவ்வொரு மூலச் சாய்வையும் மாறிக் கெழுக்களிலிருந்து காண்க. முதல் சாய்வை அப்படியே எடுத்து, இரண்டாம் சாய்வின் குறியெதிர்த் தலைகீழியைக் காண்க."
+    },
+    verify: {
+      en: "The parallel slope gives a rise of 3 for a run of 7. The other requested slope, negative three halves, multiplies the original two thirds to give −1.",
+      ta: "இணைச் சாய்வில் கிடைமட்ட மாற்றம் 7-க்கு செங்குத்து மாற்றம் 3. மற்றொரு சாய்வான இரண்டில் குறை மூன்றை மூன்றில் இரண்டால் பெருக்கினால் −1."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Find the parallel slope", ta: "இணைகோட்டின் சாய்வைக் காணுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-32': {
+    understand: {
+      en: "The two displayed lines have different constants. Their slopes determine whether their directions agree.",
+      ta: "காட்டப்பட்ட இரு கோடுகளின் மாறா உறுப்புகள் வேறுபடுகின்றன. அவற்றின் திசைகள் ஒன்றா என்பதைச் சாய்வுகள் தீர்மானிக்கும்."
+    },
+    plan: {
+      en: "Find both slopes from the negative ratio of the coefficients. If they agree, compare the constants after making the variable coefficients match.",
+      ta: "மாறிக் கெழுக்களின் விகிதத்தின் குறியை மாற்றி இரு சாய்வுகளையும் காண்க. அவை சமமெனில் மாறிக் கெழுக்கள் ஒன்றுபடுமாறு மாற்றி மாறா உறுப்புகளை ஒப்பிடுக."
+    },
+    verify: {
+      en: "Doubling the first equation makes its variable coefficients match the second. Its constant becomes −16, whereas the second has 18. Thus the parallel lines are distinct.",
+      ta: "முதற் சமன்பாட்டை இருமடங்காக்க அதன் மாறிக் கெழுக்கள் இரண்டாவதுடன் பொருந்தும். மாறா உறுப்பு −16 ஆகும். இரண்டாவதில் 18. எனவே இவை வெவ்வேறு இணைகோடுகள்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Calculate and compare both slopes", ta: "இரு சாய்வுகளையும் கணக்கிட்டு ஒப்பிடுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-33': {
+    understand: {
+      en: "Both vertical-coordinate coefficients are nonzero, so the slope product test applies.",
+      ta: "இரு செங்குத்து ஆயத்தொலைக் கெழுக்களும் பூச்சியமல்ல. எனவே சாய்வுப் பெருக்கற்பலன் சோதனை பொருந்தும்."
+    },
+    plan: {
+      en: "Find both slopes and multiply them. A product of negative one verifies perpendicular directions.",
+      ta: "இரு சாய்வுகளையும் கணக்கிட்டுப் பெருக்குக. பெருக்கற்பலன் −1 என்பது செங்குத்துத் திசைகளை உறுதிசெய்கிறது."
+    },
+    verify: {
+      en: "A run of two rises one unit on the first line. A run of one descends two on the second. The displacements (2, 1) and (1, −2) have dot product zero.",
+      ta: "முதற்கோட்டில் கிடைமட்ட மாற்றம் இரண்டு எனில் ஓர் அலகு உயர்கிறது. இரண்டாம் கோட்டில் ஓர் அலகு கிடைமட்ட மாற்றத்திற்கு இரண்டு அலகுகள் குறைகின்றன. (2, 1), (1, −2) இடப்பெயர்ச்சிகளின் ஒத்த உறுப்புப் பெருக்கல்களின் கூட்டுத்தொகை பூச்சியம்."
+    },
+    historicalMarks: 2,
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Find the slopes and test perpendicularity", ta: "சாய்வுகளைக் கண்டறிந்து செங்குத்துத் தன்மையைச் சோதித்தல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-34': {
+    understand: {
+      en: "Parallel lines have identical directions. The point (6, 4) selects the position of the new line.",
+      ta: "இணைகோடுகளின் திசைகள் ஒன்றே. (6, 4) புள்ளி புதிய கோட்டின் இடத்தை நிர்ணயிக்கிறது."
+    },
+    plan: {
+      en: "Keep the horizontal and vertical coefficients of the original line. Replace its constant with an unknown and substitute the point.",
+      ta: "மூலக் கோட்டின் கிடைமட்ட, செங்குத்து ஆயத்தொலைக் கெழுக்களைத் தக்கவைக்கவும். மாறா உறுப்பைத் தெரியாத மதிப்பாக வைத்து புள்ளியைப் பிரதியிடுக."
+    },
+    verify: {
+      en: "At (6, 4), the final expression evaluates to 18 minus 28 plus 10, or zero. Its slope agrees with that of the given line.",
+      ta: "(6, 4)-இல் இறுதிக் கோவை 18-இலிருந்து 28 கழித்து 10 கூட்டிய பூச்சியத்தைத் தருகிறது. அதன் சாய்வு தரப்பட்ட கோட்டின் சாய்வுடன் சமம்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Keep the variable coefficients and solve for the constant", ta: "மாறிக் கெழுக்களைத் தக்கவைத்து மாறா உறுப்பைக் காணுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-35': {
+    understand: {
+      en: "The given line has a positive slope of four thirds. The new line must have a perpendicular direction and contain (7, −1).",
+      ta: "தரப்பட்ட கோட்டின் மிகைச் சாய்வு மூன்றில் நான்கு. புதிய கோடு செங்குத்துத் திசையில் (7, −1) வழியாகச் செல்ல வேண்டும்."
+    },
+    plan: {
+      en: "Use the negative reciprocal slope, or exchange the original standard-form coefficients and reverse one sign. Substitute the given point to find the constant.",
+      ta: "சாய்வின் குறியெதிர்த் தலைகீழியைப் பயன்படுத்துக. அல்லது பொதுவடிவக் கெழுக்களை இடம் மாற்றி ஒன்றின் குறியை மாற்றுக. தரப்பட்ட புள்ளியைப் பிரதியிட்டு மாறா உறுப்பைக் காண்க."
+    },
+    verify: {
+      en: "The two slopes multiply to −1. Substituting the required point into the new equation gives 21 minus 4 minus 17, or zero.",
+      ta: "இரு சாய்வுகளின் பெருக்கற்பலன் −1. தேவையான புள்ளியைப் புதிய சமன்பாட்டில் பிரதியிட்டால் 21-இலிருந்து 4, 17 ஆகியவற்றைக் கழித்த பூச்சியம் கிடைக்கும்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Set up a perpendicular line family", ta: "செங்குத்தான கோடுகளின் பொது வடிவை அமைத்தல்" } },
+      { indexes: [2, 3], marks: 2 }
+    ]
+  },
+  'c10-5-example-5-36': {
+    understand: {
+      en: "The required line is vertical. Only the horizontal coordinate of the intersection is needed to locate it.",
+      ta: "கேட்கப்பட்ட கோடு செங்குத்தானது. அதன் இடத்தைக் காண வெட்டுப்புள்ளியின் கிடைமட்ட ஆயத்தொலை மட்டும் தேவை."
+    },
+    plan: {
+      en: "Solve the given equations for their intersection. For a quick independent check, eliminate the vertical term directly. Set the constant horizontal coordinate to the resulting value.",
+      ta: "வெட்டுப்புள்ளியைப் பெற தரப்பட்ட சமன்பாடுகளைத் தீர்க்கவும். தனியாகச் சரிபார்க்க செங்குத்து உறுப்பை நேரடியாக நீக்கவும். மாறாத கிடைமட்ட ஆயத்தொலையைப் பெறப்பட்ட மதிப்புக்குச் சமமாக அமைக்கவும்."
+    },
+    verify: {
+      en: "The intersection satisfies both original equations. Its horizontal coordinate also satisfies the derived vertical line, regardless of vertical coordinate.",
+      ta: "வெட்டுப்புள்ளி இரு மூலச் சமன்பாடுகளையும் நிறைவு செய்கிறது. அதன் கிடைமட்ட ஆயத்தொலை பெறப்பட்ட செங்குத்துக் கோட்டையும் நிறைவு செய்கிறது. செங்குத்து ஆயத்தொலை எந்த மதிப்பாகவும் இருக்கலாம்."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 2, title: { en: "Find the intersection coordinates", ta: "வெட்டுப்புள்ளியின் ஆயத்தொலைகளைக் காணுதல்" } },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-5-example-5-37': {
+    understand: {
+      en: "A and B are on the tangent. The unknown contact point is where the radius from C meets that tangent at a right angle.",
+      ta: "A, B தொடுகோட்டில் உள்ளன. C-இலிருந்து வரும் ஆரம் அந்தத் தொடுகோட்டைச் செங்கோணத்தில் சந்திக்கும் புள்ளியே தெரியாத தொடுபுள்ளி."
+    },
+    plan: {
+      en: "Use A and B to write the tangent. Write the perpendicular through C using the negative reciprocal slope, then solve the two equations together.",
+      ta: "A, B வழியாகச் செல்லும் தொடுகோட்டுச் சமன்பாட்டை எழுதுக. சாய்வின் குறியெதிர்த் தலைகீழியைக் கொண்டு C வழிச் செல்லும் செங்குத்துக் கோட்டை எழுதுக. இரு சமன்பாடுகளையும் ஒருங்கே தீர்க்கவும்."
+    },
+    verify: {
+      en: "The proposed contact point has both coordinates 2.5, so their sum is 5 and difference zero. It satisfies both lines. The two directions are perpendicular as shown in the figure.",
+      ta: "பெறப்பட்ட தொடுபுள்ளியின் இரு ஆயத்தொலைகளும் 2.5. அவற்றின் கூட்டுத்தொகை 5, வேறுபாடு பூச்சியம். புள்ளி இரு கோடுகளையும் நிறைவு செய்கிறது. படத்தில் உள்ளபடி இரு திசைகளும் செங்குத்தானவை."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: "Find the tangent through A and B", ta: "A, B வழிச் செல்லும் தொடுகோட்டைக் காணுதல்" } },
+      { indexes: [2], marks: 2 },
+      { indexes: [3, 4], marks: 2 }
+    ]
+  },
   'c10-5-ex5-1-q1-i': {
     understand: {
       en: 'The exercise gives three vertices of a triangle and asks for its area in square units. The negative coordinates locate points to the left of or below the origin.',

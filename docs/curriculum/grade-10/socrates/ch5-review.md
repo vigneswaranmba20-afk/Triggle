@@ -1,6 +1,6 @@
 # Chapter 5 · Coordinate Geometry
 
-One hundred nineteen routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
+One hundred thirty-four routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
 
 The revised 2025 books are the English PDF with Drive ID `13XJXdPhuGqU3BG3BPrsmzZwUUFOuH6Of` and the Tamil PDF with Drive ID `1BLAJHjMzbBuYesS2qL6NDEl7Tf3xmNBC`. The source hashes are recorded in the [edition manifest](../trace/g10-2025-complete-inventory.json).
 
@@ -115,4 +115,29 @@ These 10 examples were checked on the paired 2025 source page images. Source loc
 | 5.19–5.20 | 223 / 229 | 230 / 236 | Exact substitutions confirm the Example 5.19 slope and intercept. From 20 to 25 Celsius the five-unit horizontal change increases Fahrenheit by 9, confirming 77. The plotted coordinates match the source conversion data. |
 | 5.21–5.22 | 224 / 230 | 231 / 237 | Point substitution and direction displacements check both equations. In 5.22 opposite unit slopes give a right angle, matching the retained schematic. |
 
-Example 5.19 retains the July 2026 supplementary Q24 match for two historical marks. The remaining allocations are suggested practice marks. The cumulative overlay covers all 97 exercises and Examples 5.1–5.22. Examples 5.23–5.37 remain pending.
+Example 5.19 retains the July 2026 supplementary Q24 match for two historical marks. The remaining allocations are suggested practice marks. Later worked-example batches are recorded below.
+
+## Worked Examples 5.23–5.30
+
+Both 2025 editions were checked as page images, including continuations. ECHO evidence supplies the historical totals for Example 5.28 (March 2025 Q36, five marks) and Example 5.30 (July 2024 supplementary Q22, two marks). The other allocations are suggested.
+
+| Examples | English printed / PDF | Tamil printed / PDF | Independent check |
+| --- | --- | --- | --- |
+| 5.23–5.24 | 224–225 / 230–231 | 232 / 238 | Each original endpoint satisfies its derived equation. The 5.24 figure contains the matching terrace points (6, 10) and (14, 12). |
+| 5.25–5.27 | 226 / 232 | 233–234 / 239–240 | Axis crossings have the assigned signs and values. Under the specified linear drain model, substituting 2.4 and 4 hours gives 40% and 0%. The retained plot shows those time-charge pairs. |
+| 5.28–5.29 | 227–228 / 233–234 | 234–235 / 240–241 | The 5.28 equation contains the given point and crosses the positive axes at 3 and 4. In 5.29, both editions divide by zero in the printed East Avenue derivation. The overlay replaces that displayed step with equal-ordinate reasoning, retaining the result y = 2. Checked the other street, tangent slopes, both intersection points and the plot's labelled circle geometry. |
+| 5.30 | 231 / 237 | 239 / 245 | The direction change (4, −3) leaves the original line's left side unchanged, independently confirming the reduced slope. |
+
+The final worked-example batch is recorded below.
+
+## Worked Examples 5.31–5.37
+
+The final seven examples were visually checked against both 2025 books. Continuation pages are included below. Example 5.33 retains the verified two-mark March 2025 Q22 appearance. Other allocations are suggested practice marks.
+
+| Examples | English printed / PDF | Tamil printed / PDF | Independent check |
+| --- | --- | --- | --- |
+| 5.31–5.33 | 231–232 / 237–238 | 239–240 / 245–246 | Exact slope ratios confirm the parallel directions and negative reciprocal directions. Example 5.32 has distinct intercepts while the slopes match. In Example 5.33 the direction-vector dot product independently vanishes. |
+| 5.34–5.36 | 232–233 / 238–239 | 240–241 / 246–247 | The 5.34 and 5.35 proposed lines contain the required points and have the stated relationships. The exact intersection for 5.36 satisfies both source equations; the proposed vertical line fixes its horizontal coordinate. |
+| 5.37 | 233–234 / 239–240 | 241 / 247 | Both given points are on the proposed tangent. The line through the centre has the perpendicular slope, and contact (5/2, 5/2) satisfies both equations. Its squared distance from the centre is 9/2, matching the geometry of the retained circle plot. |
+
+Chapter 5 now has bilingual SOCRATES content for all 134 canonical student routes: 37 worked examples and 97 exercise and MCQ routes representing 99 source tasks. This is a source and mathematics authoring checkpoint. Consolidated browser and release gates remain tracked in the project ledger.

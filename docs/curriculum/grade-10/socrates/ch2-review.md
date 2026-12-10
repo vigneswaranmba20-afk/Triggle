@@ -216,3 +216,17 @@ Both 2025 PDF editions were checked visually through each worked solution. The s
 | 2.24 | 64 / 65 | Adding 8 repeatedly to 20 gives 20, 28, 36 and 44. |
 | 2.25 | 64 / 65 | Generating the sequence at step size 12 gives terms 171 and 279. The general term 12n − 9 starts at 3 and has the same step. |
 | 2.26 | 65 / 66 | Enumerating the multiples of 3 from 3 through 111 gives 37 terms. |
+### Worked Examples 2.27–2.29 and 2.31–2.35
+
+Both 2025 PDF editions were visually checked. Example 2.30 was reviewed separately. The eight added routes use suggested practice marks.
+
+| Example | English / Tamil PDF pages | Independent check |
+| --- | --- | --- |
+| 2.27 | 65 / 66 | Solving the simultaneous equations gives a = −13 and d = 2. The resulting 2n − 15 gives −1 and 17 at the two requested indices. |
+| 2.28 | 65–66 / 66 | Symbolically expanded both cyclic expressions after substituting the general term, giving zero. Regrouping the second by x, y and z gives the negative of the first. |
+| 2.29 | 66 / 67 | The mean is 7, and solving the sum-of-squares equation gives both possible signs for the half-step. The four numbers 1, 5, 9 and 13 satisfy the original sum and square sum in either order. |
+| 2.31 | 69 / 70 | Exact fraction summation of fifteen terms gives 165/4. |
+| 2.32 | 70 / 70 | Direct summation of integers 40, 43, …, 100 yields 1,470 hundredths. |
+| 2.33 | 70 / 71 | Directly summing positive arithmetic prefixes finds 190 at n = 10. Strict increase ensures uniqueness. |
+| 2.34 | 70–71 / 71 | A first term of 33 and common difference −5/2 produce t₁₃ = 3, S₁₃ = 234 and S₂₁ = 168 by exact fraction enumeration. |
+| 2.35 | 71 / 71 | Exact evaluation gives S₁₇ − S₁₆ = 748 − 664 = 84. Subtracting the polynomial at n and n − 1 gives the general term 5n − 1. |
