@@ -1,5 +1,237 @@
 /* Grade 10 SOCRATES X — Trigonometry. Source and checks in ch6-review.md. */
 window.TriggleG10SocratesChapter6 = {
+  'c10-6-example-6-13': {
+    understand: {
+      en: "The two fractions share the same cosine and sine but have different denominators. Both cos A − sin A and cos A + sin A must be nonzero.",
+      ta: "இரு பின்னங்களிலும் cos A, sin A உள்ளன. அவற்றின் பகுதிகளான cos A − sin A, cos A + sin A ஆகிய இரண்டும் பூச்சியமல்ல."
+    },
+    plan: {
+      en: "Factor the difference and sum of cubes separately. Reduce each fraction before subtracting and use cos² A + sin² A = 1.",
+      ta: "கனங்களின் வித்தியாசத்தையும் கூடுதலையும் தனித்தனியாகக் காரணிப்படுத்துக. ஒவ்வொரு பின்னத்தையும் சுருக்கி, cos² A + sin² A = 1 பயன்படுத்திக் கழிக்கவும்."
+    },
+    verify: {
+      en: "After cancellation, the first fraction contributes +sin A cos A and the second contributes −sin A cos A. The two constant terms cancel.",
+      ta: "சுருக்கிய பின் முதல் பின்னத்தில் +sin A cos A, இரண்டாவதில் −sin A cos A கிடைக்கின்றன. அவற்றைக் கழிக்கும்போது மாறிலி உறுப்புகள் நீங்கும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Factor the cubes", ta: "கனங்களைக் காரணிப்படுத்துக" } },
+      { indexes: [1, 2], marks: 2 },
+      { indexes: [3], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-14': {
+    understand: {
+      en: "The expression contains all four ratios secant, tangent, cosecant and cotangent. Work where sin A and cos A are both nonzero.",
+      ta: "கோவையில் sec A, tan A, cosec A, cot A ஆகிய நான்கு விகிதங்களும் உள்ளன. sin A, cos A இரண்டும் பூச்சியமில்லாதபோது கணக்கிடுக."
+    },
+    plan: {
+      en: "Use a common denominator, simplify the numerator, then convert the denominator to sine and cosine. Its remaining factors form a difference of squares.",
+      ta: "பொதுப் பகுதி எடுத்து தொகுதியைச் சுருக்குக. பகுதியை sin A, cos A வடிவில் மாற்றுக. எஞ்சிய காரணிகளின் பெருக்கல் வர்க்கங்களின் வித்தியாசமாகும்."
+    },
+    verify: {
+      en: "The product of the converted denominator factors is 2 sin A cos A, the same as the converted numerator. It is nonzero on the stated domain.",
+      ta: "மாற்றிய பகுதியிலுள்ள காரணிகளின் பெருக்கல் 2 sin A cos A. மாற்றிய தொகுதியும் இதுவே. குறிப்பிட்ட வரையறைப் பகுதியில் இது பூச்சியமல்ல."
+    },
+    stages: [
+      { indexes: [0, 1], marks: 2, title: { en: "Combine the fractions", ta: "பின்னங்களை இணைக்கவும்" } },
+      { indexes: [2, 3], marks: 2 },
+      { indexes: [4], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-15': {
+    understand: {
+      en: "Both tan A and cot A must be defined. Also cot A cannot be 1, because 1 − cot A is a denominator.",
+      ta: "tan A, cot A இரண்டும் வரையறுக்கப்பட்டிருக்க வேண்டும். 1 − cot A பகுதியாக இருப்பதால் cot A மதிப்பு 1 ஆகக் கூடாது."
+    },
+    plan: {
+      en: "Write cot A as 1/tan A and simplify each side separately. On the right, account for the sign before squaring.",
+      ta: "cot A-ஐ 1/tan A என எழுதி இரு பக்கங்களையும் தனித்தனியாகச் சுருக்குக. வலப்பக்கத்தை வர்க்கப்படுத்தும் முன் குறியைக் கவனிக்கவும்."
+    },
+    verify: {
+      en: "The fraction inside the square equals −tan A. Squaring makes it tan² A, which matches the left side.",
+      ta: "வர்க்கத்திற்குள்ளுள்ள பின்னம் −tan A. அதை வர்க்கப்படுத்த tan² A கிடைக்கிறது. இதுவே இடப்பக்கத்தின் மதிப்பு."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Use reciprocal ratios", ta: "தலைகீழ் விகிதங்களைப் பயன்படுத்துக" } },
+      { indexes: [1, 2, 3], marks: 2 },
+      { indexes: [4], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-16': {
+    understand: {
+      en: "The original expression requires nonzero sine, nonzero cosine and distinct secant and cosecant values.",
+      ta: "மூலக் கோவை வரையறுக்கப்பட sin A, cos A ஆகிய இரண்டும் பூச்சியமல்லாமல் இருக்க வேண்டும். sec A, cosec A மதிப்புகள் வேறுபட வேண்டும்."
+    },
+    plan: {
+      en: "Factor sec³ A − cosec³ A. Express the tangent, cotangent and the remaining denominator factor using sine and cosine so the common factors appear.",
+      ta: "sec³ A − cosec³ A-ஐக் காரணிப்படுத்துக. பொதுக் காரணிகள் வெளிப்பட tan A, cot A மற்றும் எஞ்சிய பகுதியின் காரணியை sin A, cos A வடிவில் எழுதுக."
+    },
+    verify: {
+      en: "The numerator introduces sec A − cosec A. The other cancelled factor is 1 + sin A cos A, which is at least 1/2 because |sin A cos A| ≤ 1/2.",
+      ta: "தொகுதியில் sec A − cosec A காரணி கிடைக்கிறது. நீக்கப்பட்ட மற்றொரு காரணி 1 + sin A cos A. |sin A cos A| ≤ 1/2 என்பதால் அது குறைந்தது 1/2 ஆகும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Factor the difference of cubes", ta: "கனங்களின் வித்தியாசத்தைக் காரணிப்படுத்துக" } },
+      { indexes: [1, 2, 3], marks: 3 },
+      { indexes: [4], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-17': {
+    understand: {
+      en: "The given p and q swap sine and cosine between their numerators and denominators. Both sine and cosine must be nonzero.",
+      ta: "கொடுத்துள்ள p, q விகிதங்களில் sin θ, cos θ ஆகியவை தொகுதி, பகுதிகளில் இடம் மாறுகின்றன. இரண்டும் பூச்சியமல்ல."
+    },
+    plan: {
+      en: "Simplify p²q² first. Distribute it over p² + q² + 3 and compare the result with the cube of cos² θ + sin² θ.",
+      ta: "முதலில் p²q²-ஐச் சுருக்குக. அதனை p² + q² + 3-இன் ஒவ்வோர் உறுப்புடனும் பெருக்கி, கிடைப்பதை cos² θ + sin² θ-இன் கனத்துடன் ஒப்பிடுக."
+    },
+    verify: {
+      en: "Cubing cos² θ + sin² θ gives the two sixth powers and the cross term 3 sin² θ cos² θ, since the original sum is 1.",
+      ta: "cos² θ + sin² θ = 1 என்பதால், அதன் கனத்தை விரித்தால் இரண்டு ஆறாம் அடுக்குகளுடனும் 3 sin² θ cos² θ என்ற கலப்பு உறுப்பும் கிடைக்கின்றன."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Simplify the product", ta: "பெருக்கலைச் சுருக்குக" } },
+      { indexes: [1, 2], marks: 2 },
+      { indexes: [3], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-18': {
+    understand: {
+      en: "The right angle is at B in both figures. Relative to angle A, BC is opposite and AB is adjacent.",
+      ta: "இரு படங்களிலும் B-இல் செங்கோணம் உள்ளது. A கோணத்தைப் பொறுத்து BC எதிர்ப்பக்கம், AB அடுத்துள்ள பக்கம்."
+    },
+    plan: {
+      en: "Use tan A = BC/AB in each triangle. Match the ratios to the angles using the supplied tangent values as approximations.",
+      ta: "இரு முக்கோணங்களிலும் tan A = BC/AB பயன்படுத்துக. கொடுக்கப்பட்ட தோராயமான tan மதிப்புகளுடன் ஒப்பிட்டுக் கோணங்களைக் காண்க."
+    },
+    verify: {
+      en: "Inverse tangent gives about 38.6598° and 69.4439°. Rounding to the nearest tenth gives 38.7° and 69.4° respectively.",
+      ta: "தலைகீழ் tan விகிதத்தால் சுமார் 38.6598°, 69.4439° கிடைக்கின்றன. பத்தில் ஒரு பங்கு வரை முழுமையாக்கினால் முறையே 38.7°, 69.4° கிடைக்கும்."
+    },
+    working: {
+      "1": {
+        "en": "The exact ratio is 4/5. The supplied tangent near 0.8 gives an angle of about 38.7°.",
+        "ta": "துல்லிய விகிதம் 4/5. கொடுத்துள்ள tan மதிப்பை 0.8 உடன் ஒப்பிடக் கோணம் சுமார் 38.7° கிடைக்கிறது.",
+        "eq": "tan θ = 4/5 = 0.8 ⇒ θ ≈ 38.7°",
+        "math": {
+          "latex": "\\tan\\theta=\\dfrac45=0.8\\implies\\theta\\approx38.7^\\circ",
+          "fallback": "tan θ = 4/5 = 0.8 ⇒ θ ≈ 38.7°",
+          "display": true
+        }
+      },
+      "2": {
+        "en": "Use the exact ratio 8/3 and compare it with the supplied tangent value near 2.6604. The angle rounds to 69.4°.",
+        "ta": "துல்லிய விகிதம் 8/3-ஐக் கொடுத்துள்ள தோராய tan மதிப்பு 2.6604 உடன் ஒப்பிடுக. கோணம் பத்தில் ஒரு பங்கு வரை 69.4° ஆகும்.",
+        "eq": "tan θ = 8/3 ⇒ θ ≈ 69.4°",
+        "math": {
+          "latex": "\\tan\\theta=\\dfrac83\\implies\\theta\\approx69.4^\\circ",
+          "fallback": "tan θ = 8/3 ⇒ θ ≈ 69.4°",
+          "display": true
+        }
+      },
+      "3": {
+        "eq": "4/5 < 8/3 ⇒ 38.7° < 69.4°",
+        "math": {
+          "latex": "\\dfrac45<\\dfrac83\\implies38.7^\\circ<69.4^\\circ",
+          "fallback": "4/5 < 8/3 ⇒ 38.7° < 69.4°",
+          "display": true
+        }
+      }
+    },
+    answerMath: {
+      "en": {
+        "latex": "\\text{(i)}\\ \\angle BAC\\approx38.7^\\circ,\\qquad\\text{(ii)}\\ \\angle BAC\\approx69.4^\\circ",
+        "fallback": "(i) ∠BAC ≈ 38.7°; (ii) ∠BAC ≈ 69.4°",
+        "display": true
+      },
+      "ta": {
+        "latex": "\\text{(i)}\\ \\angle BAC\\approx38.7^\\circ,\\qquad\\text{(ii)}\\ \\angle BAC\\approx69.4^\\circ",
+        "fallback": "(i) ∠BAC ≈ 38.7°; (ii) ∠BAC ≈ 69.4°",
+        "display": true
+      }
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Identify the legs at A", ta: "A-ஐப் பொறுத்த பக்கங்களை அறிக" } },
+      { indexes: [1], marks: 1 },
+      { indexes: [2], marks: 1 },
+      { indexes: [3], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-19': {
+    understand: {
+      en: "QR is the horizontal distance of 48 m. The 30° angle is at R, so the vertical height PQ is the opposite leg.",
+      ta: "QR என்பது 48 மீ கிடைமட்டத் தொலைவு. 30° கோணம் R-இல் உள்ளதால் செங்குத்து உயரமான PQ எதிர்ப்பக்கமாகும்."
+    },
+    plan: {
+      en: "Write tan 30° = PQ/QR, multiply by 48 and rationalise the result.",
+      ta: "tan 30° = PQ/QR என எழுதுக. 48-ஆல் பெருக்கிக் கிடைக்கும் விடையின் பகுதியை விகிதமுறு எண்ணாக்குக."
+    },
+    verify: {
+      en: "Dividing 16√3 by the 48 m ground distance gives √3/3 = tan 30°, the stated ratio.",
+      ta: "16√3-ஐத் தரைத் தொலைவான 48-ஆல் வகுத்தால் √3/3 = tan 30° என்ற கொடுத்த விகிதம் கிடைக்கும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Model the vertical tower", ta: "செங்குத்துக் கோபுரத்தை முக்கோணத்தில் குறிக்கவும்" } },
+      { indexes: [1, 2], marks: 2 }
+    ]
+  },
+  'c10-6-example-6-20': {
+    understand: {
+      en: "The taut string AC is the hypotenuse. The 75 m vertical height AB is opposite the 60° ground angle.",
+      ta: "இறுக்கமான நூல் AC கர்ணம். 75 மீ செங்குத்து உயரமான AB தரையிலுள்ள 60° கோணத்திற்கு எதிர்ப்பக்கம்."
+    },
+    plan: {
+      en: "Use sin 60° = 75/AC and isolate the hypotenuse. Rationalise the denominator to give the exact length.",
+      ta: "sin 60° = 75/AC பயன்படுத்தி கர்ணம் AC-ஐத் தனிமைப்படுத்துக. துல்லிய நீளம் பெறப் பகுதியை விகிதமுறு எண்ணாக்குக."
+    },
+    verify: {
+      en: "The string is longer than 75 m, and 75/(50√3) simplifies to √3/2, the sine of 60°.",
+      ta: "நூலின் நீளம் 75 மீ-ஐ விட அதிகம். 75/(50√3)-ஐச் சுருக்கினால் sin 60°-இன் மதிப்பான √3/2 கிடைக்கும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Identify the kite-string triangle", ta: "பட்ட நூல் அமைக்கும் முக்கோணத்தை அறிக" } },
+      { indexes: [1, 2], marks: 2 }
+    ]
+  },
+  'c10-6-example-6-21': {
+    understand: {
+      en: "The 200 m lighthouse gives both right triangles the same vertical leg. In the figure, the ships and the foot of the lighthouse lie on a straight line with the foot between the ships.",
+      ta: "200 மீ உயரமுள்ள கலங்கரை விளக்கம் இரு செங்கோண முக்கோணங்களுக்கும் பொதுச் செங்குத்துப் பக்கமாகும். படத்தில் இரண்டு கப்பல்களும் விளக்கத்தின் அடிப்பகுதியும் ஒரே நேர்க்கோட்டில் உள்ளன. அடிப்பகுதி கப்பல்களுக்கு இடையே உள்ளது."
+    },
+    plan: {
+      en: "Find each ship’s horizontal distance from the base using its tangent ratio. Add those distances and use the given approximation √3 ≈ 1.732.",
+      ta: "ஒவ்வொரு கப்பலின் கிடைமட்டத் தொலைவையும் அதன் ஏற்றக்கோண tan விகிதத்தால் காண்க. தொலைவுகளைக் கூட்டி √3 ≈ 1.732 எனப் பயன்படுத்துக."
+    },
+    verify: {
+      en: "The 45° triangle has equal 200 m legs. The ship at 30° is farther away, about 346.4 m from the base. Their distances add to 546.4 m.",
+      ta: "45° முக்கோணத்தின் இரு செங்குத்துப் பக்கங்களும் 200 மீ. 30° கோணமுள்ள கப்பல் அடிப்பகுதியிலிருந்து சுமார் 346.4 மீ தொலைவில் உள்ளது. கூடுதல் 546.4 மீ."
+    },
+    historicalMarks: 5,
+    stages: [
+      { indexes: [0], marks: 2, title: { en: "Find the first ship’s distance", ta: "முதல் கப்பலின் தொலைவைக் காண்க" } },
+      { indexes: [1], marks: 2 },
+      { indexes: [2, 3], marks: 1 }
+    ]
+  },
+  'c10-6-example-6-22': {
+    understand: {
+      en: "The sight line at 45° reaches the top of the 30 m building. The 60° sight line reaches the top of the tower, a total height of 30 + h metres.",
+      ta: "45° பார்வைக்கோடு 30 மீ உயரமுள்ள கட்டடத்தின் உச்சியை அடைகிறது. 60° பார்வைக்கோடு தரையிலிருந்து 30 + h மீ உயரமுள்ள கோபுர உச்சியை அடைகிறது."
+    },
+    plan: {
+      en: "Use the 45° triangle to find BP. Use the same BP for the 60° triangle, then subtract the 30 m building from the total height.",
+      ta: "45° முக்கோணத்திலிருந்து BP-ஐக் காண்க. அதே BP-ஐ 60° முக்கோணத்தில் பயன்படுத்தி, மொத்த உயரத்திலிருந்து 30 மீ கட்டட உயரத்தைக் கழிக்கவும்."
+    },
+    verify: {
+      en: "Adding 21.96 m to 30 m gives 51.96 m. Dividing by BP = 30 m gives 1.732, the supplied approximation for tan 60°.",
+      ta: "21.96 மீ மற்றும் 30 மீ ஆகியவற்றின் கூடுதல் 51.96 மீ. அதனை BP = 30 மீ-ஆல் வகுத்தால் tan 60°-க்குக் கொடுக்கப்பட்ட தோராய மதிப்பு 1.732 கிடைக்கும்."
+    },
+    stages: [
+      { indexes: [0], marks: 1, title: { en: "Find the common ground distance", ta: "பொதுவான கிடைமட்டத் தொலைவைக் காண்க" } },
+      { indexes: [1], marks: 1 },
+      { indexes: [2, 3], marks: 2 }
+    ]
+  },
   'c10-6-example-6-3': {
     understand: {
       en: "The left side contains cotangent squared and a denominator of one plus cosecant. Both cosecant and that denominator must be defined and the denominator must be nonzero.",

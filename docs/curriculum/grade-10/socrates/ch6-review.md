@@ -1,6 +1,6 @@
 # Chapter 6 · Trigonometry
 
-Seventy-nine routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
+Eighty-nine routes have bilingual SOCRATES content. Independent Tamil editorial review and release validation remain pending.
 
 Both revised 2025 books were inspected as page images. Their Drive IDs and hashes are in the [chapter source manifest](../../../../site/data/textbook-fidelity/g10-ch6-ex6-1.json).
 
@@ -62,3 +62,14 @@ All ten examples were checked on the 2025 English and Tamil page images. Example
 | 6.12 | 247 / 253 | 255 / 261 | A common denominator gives a numerator whose sine-square cross terms cancel exactly. Both cosines must be nonzero. |
 
 Symbolic trig identities were checked locally on the recorded domains. No figures are required for these examples.
+
+## Worked Examples 6.13–6.22
+
+All ten examples and their printed figures where applicable were checked in both languages. Example 6.21 retains both exact five-mark tags, March 2026 Q37 and March 2024 Q37. Other scores are suggested.
+
+| Examples | English printed / PDF | Tamil printed / PDF | Independent check |
+| --- | --- | --- | --- |
+| 6.13–6.14 | 247–248 / 253–254 | 255–256 / 261–262 | In 6.13 preserve the nonzero cosine sum and difference denominators when cancelling cubic factors. In 6.14 the converted denominator product reduces to 2 sin A cos A and is nonzero on the sine/cosine domain. |
+| 6.15–6.17 | 248–249 / 254–255 | 256–257 / 262–263 | In 6.15 exclude tan A = 1 as well as zero sine and cosine. In 6.16 the common secant/cosecant difference is nonzero, and 1 + sin A cos A is at least 1/2. In 6.17 expansion of the cube of sin² θ + cos² θ gives exactly the simplified left side. |
+| 6.18–6.20 | 252–253 / 258–259 | 261–262 / 267–268 | Inverse tangent gives 38.6598° and 69.4439° in 6.18. Both editions print the truncated intermediate tangent 2.66 and use equality notation for approximate tangent values. The overlay gives exact ratios and approximation symbols for the angles. Reverse substitutions recover tan 30° in 6.19 and sin 60° in 6.20. |
+| 6.21–6.22 | 253–254 / 259–260 | 262–263 / 268–269 | In 6.21 the figures place the ships and tower foot on one straight line, with the foot between the ships. In 6.22 the total height divided by the common ground distance reproduces the supplied approximation 1.732. |

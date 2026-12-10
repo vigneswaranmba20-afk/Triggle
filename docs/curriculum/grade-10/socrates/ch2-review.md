@@ -246,3 +246,15 @@ Both 2025 PDF editions were examined visually, including all continuation pages.
 | 2.47 | 80 / 80 | The first six powers of 4 sum to 1365, so the first term is 4095/1365 = 3. |
 
 The existing vector for the mosaic was compared against the source by row count, orientation and unit label. This batch did not run a fresh fullscreen browser pass.
+### Worked Examples 2.48–2.50 and 2.54–2.56
+
+Both source editions were checked visually. All six routes use suggested practice marks. Worked Examples 2.51–2.53 were reviewed separately.
+
+| Example | English / Tamil PDF pages | Independent check |
+| --- | --- | --- |
+| 2.48 | 80 / 80 | Direct prefix summation yields 1365 at n = 6. Every additional term is positive, proving uniqueness. |
+| 2.49 | 80 / 81 | Exact finite partial sums differ from 9/2 by (9/2)(1/3)^n. The difference tends to zero. |
+| 2.50 | 80 / 81 | Subtracting x = 0.666… from 10x = 6.666… gives 9x = 6, verifying 2/3 by a separate method. |
+| 2.54 | 86 / 86 | Direct enumeration and endpoint pairing give 1275 for 1 through 50 and 2730 for 16 through 75. |
+| 2.55 | 86 / 86–87 | Direct summation gives 1600 for 40 odd terms, 1640 for the even terms through 80, and 784 for the odd terms through 55. |
+| 2.56 | 86 / 87 | Directly summing each requested square list gives, in order, 2470, 82,775, and 6699. |

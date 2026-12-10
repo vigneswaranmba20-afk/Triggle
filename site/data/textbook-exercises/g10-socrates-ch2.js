@@ -2522,6 +2522,71 @@
         [stage([0], 1, "Write the equation for the six-term sum", "ஆறு உறுப்புகளின் கூடுதல் சமன்பாட்டை எழுதுதல்"),
           stage([1], 1, "Find the first term", "முதல் உறுப்பைக் காணுதல்")]
       ),
+    'c10-2-example-2-48': progression(
+        ["What power of 4 can you isolate from the equation for the sum?",
+          "கூடுதலுக்கான சமன்பாட்டிலிருந்து 4-இன் எந்த அடுக்கைத் தனிமைப்படுத்தலாம்?"],
+        ["Insert first term 1 and ratio 4 into the finite geometric sum formula. Isolate 4ⁿ and rewrite its value as a power of 4.",
+          "முதல் உறுப்பு 1, பொது விகிதம் 4 ஆகியவற்றை முடிவுறு பெருக்குத் தொடரின் கூடுதல் சூத்திரத்தில் பிரதியிடுக. 4ⁿ-ஐத் தனிமைப்படுத்தி, கிடைக்கும் எண்ணை 4-இன் அடுக்காக எழுதுக."],
+        ["The first six terms sum to 1 + 4 + 16 + 64 + 256 + 1024 = 1365. Every term is positive, so no other prefix has the same sum.",
+          "முதல் ஆறு உறுப்புகளின் கூடுதல் 1 + 4 + 16 + 64 + 256 + 1024 = 1365. எல்லா உறுப்புகளும் மிகை என்பதால், வேறு எந்தத் தொடக்கத் தொகுதியும் இதே கூடுதலைத் தராது."],
+        [stage([0,1], 1, "Set up the sum and isolate the power", "கூடுதல் சமன்பாட்டை அமைத்து அடுக்கைத் தனிமைப்படுத்துதல்"),
+          stage([2], 1, "Identify the number of terms", "உறுப்புகளின் எண்ணிக்கையைக் காணுதல்")]
+      ),
+    'c10-2-example-2-49': progression(
+        ["What is the common ratio, and does its magnitude allow an infinite sum?",
+          "பொது விகிதம் என்ன? அதன் தனி மதிப்பு முடிவிலாக் கூடுதல் கிடைக்க அனுமதிக்கிறதா?"],
+        ["Find the common ratio from the first two terms. After checking |r| < 1, divide the first term by 1 − r.",
+          "முதல் இரு உறுப்புகளிலிருந்து பொது விகிதத்தைக் காண்க. |r| < 1 என்பதைச் சரிபார்த்த பின் முதல் உறுப்பை 1 − r-ஆல் வகுக்கவும்."],
+        ["Multiplying the full sum by 1/3 shifts its terms by one position. Their difference leaves only 3, so the sum satisfies S − S/3 = 3 and equals 9/2.",
+          "முழுக் கூடுதலை 1/3-ஆல் பெருக்கும்போது உறுப்புகள் ஓர் இடம் நகர்கின்றன. இரு கூடுதல்களின் வித்தியாசத்தில் 3 மட்டும் எஞ்சுகிறது. எனவே S − S/3 = 3, கூடுதல் 9/2."],
+        [stage([0], 1, "Find the ratio and check convergence", "பொது விகிதத்தைக் கண்டு முடிவிலாக் கூடுதலின் நிபந்தனையைச் சரிபார்த்தல்"),
+          stage([1], 1, "Calculate the infinite sum", "முடிவிலாக் கூடுதலைக் கணக்கிடுதல்")]
+      ),
+    'c10-2-example-2-50': progression(
+        ["What does the repeated digit 6 contribute at each successive decimal place?",
+          "மீண்டும் வரும் 6 என்ற இலக்கம் அடுத்தடுத்த தசம இடங்களில் எந்த மதிப்பைச் சேர்க்கிறது?"],
+        ["Expand the number by place value. The first part is 0.6, and each later part is one tenth of the previous one. Sum the resulting infinite progression.",
+          "இடமதிப்பின்படி எண்ணை விரிவாக்குக. முதல் உறுப்பு 0.6; அதற்குப் பிந்தைய ஒவ்வோர் உறுப்பும் முந்தைய உறுப்பில் பத்தில் ஒரு பங்கு. கிடைக்கும் முடிவிலாப் பெருக்குத் தொடரைக் கூட்டுக."],
+        ["If x = 0.666…, then 10x = 6.666…. Subtracting gives 9x = 6, confirming x = 2/3.",
+          "x = 0.666… எனில் 10x = 6.666…. கழிக்க 9x = 6 கிடைக்கிறது. எனவே x = 2/3."],
+        [stage([0,1], 1, "Expand the decimal and find the common ratio", "தசம எண்ணை விரிவாக்கிப் பொது விகிதத்தைக் காணுதல்"),
+          stage([2], 1, "Express the total as a reduced fraction", "கூடுதலைச் சுருங்கிய பின்னமாக எழுதுதல்")]
+      ),
+    'c10-2-example-2-54': progression(
+        ["Which initial block of natural numbers must be removed so that the second sum starts at 16?",
+          "இரண்டாவது கூடுதல் 16-இல் தொடங்க, இயல் எண்களின் எந்தத் தொடக்கத் தொகுதியை நீக்க வேண்டும்?"],
+        ["Use n(n + 1)/2 for the sum to 50. For the second part, subtract the sum to 15 from the sum to 75.",
+          "50 வரையிலான கூடுதலுக்கு n(n + 1)/2-ஐப் பயன்படுத்துக. இரண்டாம் பகுதிக்கு 75 வரையிலான கூடுதலிலிருந்து 15 வரையிலான கூடுதலைக் கழிக்கவும்."],
+        ["For (i), 25 endpoint pairs each total 51. For (ii), the 60 terms form 30 endpoint pairs each totalling 91. These give 1275 and 2730.",
+          "(i)-இல் எதிர் எல்லைகளிலிருந்து இணைத்த 25 சோடிகள் ஒவ்வொன்றின் கூடுதல் 51. (ii)-இல் 60 உறுப்புகளை 30 சோடிகளாக இணைக்க, ஒவ்வொன்றின் கூடுதல் 91. எனவே 1275, 2730 கிடைக்கின்றன."],
+        [stage([0,1], 1, "Sum the first 50 natural numbers", "முதல் 50 இயல் எண்களைக் கூட்டுதல்"),
+          stage([2], 1, "Subtract the prefix ending at 15", "15 வரை உள்ள தொடக்கக் கூடுதலைக் கழித்தல்")]
+      ),
+    'c10-2-example-2-55': progression(
+        ["Where is the number of terms given, and where must it be found from the last term?",
+          "உறுப்புகளின் எண்ணிக்கை எப்பகுதியில் தரப்பட்டுள்ளது? எப்பகுதியில் கடைசி உறுப்பிலிருந்து அதைக் காண வேண்டும்?"],
+        ["Use n² for the first n odd numbers and n(n + 1) for the first n even numbers. Recover each missing count from its last term.",
+          "முதல் n ஒற்றை எண்களுக்கு n²-ஐயும் முதல் n இரட்டை எண்களுக்கு n(n + 1)-ஐயும் பயன்படுத்துக. எண்ணிக்கை தரப்படாதபோது கடைசி உறுப்பிலிருந்து அதைக் காண்க."],
+        ["Each of the first 40 even numbers exceeds its corresponding odd number by 1, so their sums differ by 40. For (iii), the 28 odd terms average (1 + 55)/2 = 28, giving 784.",
+          "முதல் 40 இரட்டை எண்களில் ஒவ்வொன்றும் அதற்குரிய ஒற்றை எண்ணை விட 1 அதிகம். எனவே அவற்றின் கூடுதல்கள் 40 அளவு வேறுபடும். (iii)-இல் 28 ஒற்றை உறுப்புகளின் சராசரி (1 + 55)/2 = 28 என்பதால் கூடுதல் 784."],
+        [stage([0,1], 1, "Sum the first 40 odd numbers", "முதல் 40 ஒற்றை எண்களைக் கூட்டுதல்"),
+          stage([2], 1, "Sum the even numbers through 80", "80 வரையிலான இரட்டை எண்களைக் கூட்டுதல்"),
+          stage([3], 1, "Count and sum the odd numbers through 55", "55 வரையிலான ஒற்றை எண்களை எண்ணிக் கூட்டுதல்")],
+        {
+          1: {mathTa: display(String.raw`\sum_{k=1}^{40}(2k-1)=40^2=1600`, "முதல் 40 ஒற்றை எண்களின் கூடுதல் 40² = 1600.")}
+        }
+      ),
+    'c10-2-example-2-56': progression(
+        ["Which part already starts at 1², which part has a common squared factor, and which part requires removing a prefix?",
+          "எப்பகுதி 1²-இல் தொடங்குகிறது? எப்பகுதியில் பொதுவான வர்க்கக் காரணி உள்ளது? எப்பகுதியில் தொடக்கக் கூடுதலைக் கழிக்க வேண்டும்?"],
+        ["Use the square-sum formula directly for (i). Take out 25 from (ii), and in (iii) subtract the square sum through 14 from that through 28.",
+          "(i)-இல் வர்க்கங்களின் கூடுதல் சூத்திரத்தை நேரடியாகப் பயன்படுத்துக. (ii)-இல் 25-ஐப் பொதுக்காரணியாக எடுக்கவும். (iii)-இல் 28 வரையிலான வர்க்கக் கூடுதலிலிருந்து 14 வரையிலானதைக் கழிக்கவும்."],
+        ["In (ii), 105 = 5 × 21 and (5k)² = 25k², so the total is 25 × 3311. In (iii), subtracting through 14 preserves the first requested contribution 15².",
+          "(ii)-இல் 105 = 5 × 21, (5k)² = 25k² என்பதால் கூடுதல் 25 × 3311. (iii)-இல் 14 வரை கழிப்பதால் கேட்கப்பட்ட முதல் வர்க்கமான 15² எஞ்சுகிறது."],
+        [stage([0,1], 1, "Evaluate the square sum through 19", "19 வரையிலான வர்க்கக் கூடுதலைக் காணுதல்"),
+          stage([2], 1, "Factor out the common square", "பொது வர்க்கக் காரணியை எடுத்தல்"),
+          stage([3], 1, "Subtract the excluded squares", "தேவையற்ற தொடக்க வர்க்கங்களைக் கழித்தல்")]
+      ),
     'c10-2-example-2-6': {
       historicalMarks: 5,
       working: {
