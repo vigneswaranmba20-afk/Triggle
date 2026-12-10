@@ -542,7 +542,7 @@
    const detail=document.createElement('p'),edition=document.createElement('span'),locator=document.createElement('span');edition.lang='en';edition.textContent=source.edition;locator.lang='en';locator.textContent=ref.locator;detail.append(document.createTextNode(ui('edition')+': '),edition,document.createTextNode(' · '+ui('locator')+': '),locator);entry.append(detail);references.append(entry)
   }container.append(references);
  }
- function buildStep(s,index){
+ function buildStep(s,index,workingOverride){
   s={...s,...grade9Presentation(current)?.steps[index]};
   const chapter1Math=window.TriggleChapter1Math?.getStep?.(current,index);
   if(chapter1Math)s={...s,math:chapter1Math};
@@ -550,6 +550,7 @@
    const remainingMath=window.TriggleG10RemainingMath?.getStep?.(current,index)||window.TriggleG10Ch2FractionMath?.getStep?.(current,index);
    if(remainingMath)s={...s,math:remainingMath};
   }
+  if(workingOverride)s={...s,...workingOverride};
   const li=document.createElement('li');li.className='worked-step';
   const number=document.createElement('span');number.className='step-circle';number.textContent=index+1;
   const body=document.createElement('div');const reason=document.createElement('div');reason.className='step-reason';
@@ -590,6 +591,9 @@
  const lessonMathObserver=typeof ResizeObserver==='function'?new ResizeObserver(prepareLessonMath):null;
  function renderSteps(authored){
   lessonMathObserver?.disconnect();
+  const socrates = window.TriggleG10Socrates;
+  socrates?.clear($('stepsRegion'), $('stepsList'));
+  const socratesRecord = socrates?.recordFor(grade, current);
   $('lessonCard').classList.toggle('twd-lesson',!!authored);
   $('lessonCard').classList.toggle('g10-worked-example-lesson',isWorkedExample(current));
   $('questionText').classList.toggle('twd-question',!!authored);
@@ -635,8 +639,8 @@
    formula.innerHTML=math(teacherBridge.math);
    intro.append(title,p,formula);rows.append(intro);
   }
-  if(!grade9Example)all.forEach((s,i)=>rows.append(buildStep(s,i)));
-  else all.forEach((step,index)=>{
+  if(!grade9Example&&!socratesRecord)all.forEach((s,i)=>rows.append(buildStep(s,i)));
+  if(grade9Example)all.forEach((step,index)=>{
    const deepStep=step.en.startsWith('Understand Deeply');
    const learnerStep={...step,
     en:step.en.replace(/^(?:Quick Solution Plan:|Understand Deeply [—–-])\s*/, ''),
@@ -646,7 +650,7 @@
   });
   const localizedAnswer=tr(lang==='ta'&&current.answerTa?current.answerTa:current.answer)||'';const parts=String(localizedAnswer).split(/\s+;\s+/);
   const grade9Answer=grade9Presentation(current)?.answerMath;
-  const possibleAnswerMath=(grade===9&&current.answerMath?.[lang])||
+  const possibleAnswerMath=socratesRecord?.answerMath||(grade===9&&current.answerMath?.[lang])||
     (grade9Answer?.[lang]||grade9Answer?.en||grade9Answer)||current.answerMath||window.TriggleChapter1Math?.getAnswer?.(current)||(!isGeometryExercise(current)&&window.TriggleG10RemainingMath?.getAnswer?.(current))||window.TriggleG10Ch2FractionMath?.getAnswer?.(current);
   const selectedAnswerMath=possibleAnswerMath?.[lang]||possibleAnswerMath?.en||possibleAnswerMath;
   const answerMath=lang==='ta'&&typeof current.answer?.ta==='string'&&selectedAnswerMath?.fallback===current.answer.en
@@ -655,10 +659,18 @@
   $('answerText').classList.toggle('answer-grid',canGrid);
   $('answerText').classList.toggle('answer-grid-many',canGrid&&parts.length>=4);
   $('answerText').innerHTML=answerMath?workedMath(answerMath):(canGrid?parts.map(v=>'<span class="answer-part">'+workedMath(v)+'</span>').join(''):workedMath(localizedAnswer));
-  if(grade9Example)$('answerBox').hidden=false;else appendFinalStep(rows);
-  $('stepsList').replaceChildren(rows);
   $('stepCount').textContent=lang==='ta'?all.length+' படிகள்':all.length+' steps';
   $('lessonCard').classList.toggle('many-steps',all.length>3);
+  if(socratesRecord){
+   socrates.mount({record:socratesRecord,region:$('stepsRegion'),list:$('stepsList'),lang,steps:all,
+    buildStep,appendAnswer:appendFinalStep,onModeChange:()=>{
+     prepareLessonMath();
+     window.dispatchEvent(new CustomEvent('triggle:solutionchange',{detail:{item:current,lang,grade}}));
+    }});
+   return;
+  }
+  if(grade9Example)$('answerBox').hidden=false;else appendFinalStep(rows);
+  $('stepsList').replaceChildren(rows);
  }
  function observeLessonMath(){
   // Keep wide expressions keyboard reachable as soon as the question changes.

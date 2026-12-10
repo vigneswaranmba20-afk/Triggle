@@ -1,0 +1,369 @@
+/* Grade 10 SOCRATES X — Coordinate Geometry. Source and checks in ch5-review.md. */
+window.TriggleG10SocratesChapter5 = {
+  'c10-5-example-5-1': {
+    understand: {
+      en: 'The three coordinate pairs give the vertices, with horizontal position first and vertical position second. Two vertices already share a vertical line.',
+      ta: 'மூன்று ஆயத்தொலைச் சோடிகளும் முக்கோணத்தின் முனைப்புள்ளிகளைக் குறிக்கின்றன. ஒவ்வொரு சோடியிலும் முதல் உறுப்பு கிடைமட்ட நிலையையும் இரண்டாம் உறுப்பு செங்குத்து நிலையையும் குறிக்கும். இரு முனைப்புள்ளிகள் ஒரே செங்குத்துக் கோட்டில் உள்ளன.'
+    },
+    plan: {
+      en: 'Walk around the triangle counterclockwise as in Figure 5.10. Pair each horizontal coordinate with the next vertical coordinate, then reverse the pairing. Half the difference of the two sums gives the area in this order.',
+      ta: 'படம் 5.10-இல் உள்ளதுபோல் முனைப்புள்ளிகளை எதிர்க்கடிகார வரிசையில் எடுத்துக்கொள்க. ஒவ்வொரு கிடைமட்ட ஆயத்தொலையையும் அடுத்த செங்குத்து ஆயத்தொலையுடன் பெருக்கிக் கூட்டுக. எதிர் திசையில் அவ்வாறே பெறும் கூட்டுத்தொகையைக் கழிக்கவும். வேறுபாட்டில் பாதி முக்கோணத்தின் பரப்பு.'
+    },
+    verify: {
+      en: 'Use the vertical side as the base. Its length is 8 units, and the horizontal distance from the other vertex to that line is also 8 units. Half their product is 32 square units.',
+      ta: 'செங்குத்துப் பக்கத்தை அடிப்பக்கமாக எடுத்துக்கொள்க. அதன் நீளம் 8 அலகுகள். மற்ற முனைப்புள்ளியிலிருந்து அக்கோட்டுக்குக் கிடைமட்டத் தொலைவும் 8 அலகுகள். அவற்றின் பெருக்கற்பலனில் பாதி 32 சதுர அலகுகள்.'
+    },
+    historicalMarks: 2,
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: 'Set up the coordinate area formula', ta: 'ஆயத்தொலைப் பரப்புச் சூத்திரத்தை அமைத்தல்' } },
+      { indexes: [2, 3], marks: 1, title: { en: 'Find the area', ta: 'பரப்பைக் காணுதல்' } }
+    ]
+  },
+  'c10-5-example-5-2': {
+    understand: {
+      en: 'Collinear points lie on one straight line. The question asks whether the third point lies on the line through the other two.',
+      ta: 'ஒரு கோடமைந்த புள்ளிகள் ஒரே நேர்க்கோட்டில் அமையும். இரு புள்ளிகள் வழியே செல்லும் நேர்க்கோட்டில் மூன்றாவது புள்ளியும் அமைகிறதா எனக் காண வேண்டும்.'
+    },
+    plan: {
+      en: 'Treat the points as triangle vertices. Their triangle has zero area precisely when the perpendicular height from one point to the line through the other two is zero.',
+      ta: 'இப்புள்ளிகளை முக்கோணத்தின் முனைகளாகக் கருதுக. இரு புள்ளிகள் வழியே செல்லும் கோட்டிலிருந்து மற்ற புள்ளியின் செங்குத்துத் தொலைவு பூச்சியமாக இருக்கும்போதுதான் பரப்பும் பூச்சியமாகும்.'
+    },
+    verify: {
+      en: 'The slope from P to Q is the vertical change of −5 divided by the horizontal change of 7.5. From R to P the changes are −1 and 1.5. The two slopes agree, which confirms collinearity.',
+      ta: 'P-இலிருந்து Q வரை செங்குத்து மாற்றம் −5, கிடைமட்ட மாற்றம் 7.5. R-இலிருந்து P வரை அவை முறையே −1, 1.5. இரு சாய்வுகளும் சமம் என்பதால் புள்ளிகள் ஒரு கோடமைந்தவை.'
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: 'Set up the zero-area test', ta: 'பூச்சியப் பரப்புச் சோதனையை அமைத்தல்' } },
+      { indexes: [2, 3], marks: 1, title: { en: 'Show the three points lie on one line', ta: 'மூன்று புள்ளிகளும் ஒரே கோட்டில் அமைவதைக் காட்டுதல்' } }
+    ]
+  },
+  'c10-5-ex5-1-q1-i': {
+    understand: {
+      en: 'The exercise gives three vertices of a triangle and asks for its area in square units. The negative coordinates locate points to the left of or below the origin.',
+      ta: 'முக்கோணத்தின் மூன்று முனைப்புள்ளிகளின் ஆயத்தொலைகள் தரப்பட்டுள்ளன. பரப்பைச் சதுர அலகுகளில் காண வேண்டும். குறை ஆயத்தொலைகள் புள்ளியின் ஆதியிலிருந்து இடப்புற அல்லது கீழ்ப்புற நிலையைக் குறிக்கின்றன.'
+    },
+    plan: {
+      en: 'Use the coordinate area formula. Label the points in the given counterclockwise order and multiply coordinates across adjacent pairs, returning to the first point after the third.',
+      ta: 'ஆயத்தொலைப் பரப்புச் சூத்திரத்தைப் பயன்படுத்துக. கொடுக்கப்பட்ட எதிர்க்கடிகார வரிசையில் புள்ளிகளைக் குறிக்கவும். அடுத்தடுத்த புள்ளிகளின் ஆயத்தொலைகளைக் குறுக்காகப் பெருக்கி, மூன்றாம் புள்ளிக்குப் பிறகு முதற்புள்ளிக்குத் திரும்புக.'
+    },
+    verify: {
+      en: 'From the first vertex the two side displacements are (−5, 7) and (−4, −4). Their cross-products are 20 and −28, so their difference is 48. Half of 48 is 24.',
+      ta: 'முதற்புள்ளியிலிருந்து மற்ற இரு முனைகளுக்குரிய இடப்பெயர்ச்சிகள் (−5, 7), (−4, −4). அவற்றின் குறுக்குப் பெருக்கற்பலன்கள் 20, −28. அவற்றின் வேறுபாடு 48. அதன் பாதி 24.'
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: 'Set up the coordinate area formula', ta: 'ஆயத்தொலைப் பரப்புச் சூத்திரத்தை அமைத்தல்' } },
+      { indexes: [2, 3], marks: 1, title: { en: 'Evaluate the two sums and the area', ta: 'இரு கூட்டுத்தொகைகளையும் பரப்பையும் கணக்கிடுதல்' } }
+    ],
+    working: {
+      0: { en: 'Apply the triangle area formula to the coordinates.', ta: 'ஆயத்தொலைகளுக்கு முக்கோணப் பரப்புச் சூத்திரத்தைப் பயன்படுத்துக.' },
+      1: { en: 'Label the vertices in the given order.', ta: 'கொடுக்கப்பட்ட வரிசையில் முனைப்புள்ளிகளைக் குறிக்கவும்.' },
+      2: { en: 'Compute the two sums of cross-products.', ta: 'இரு குறுக்குப் பெருக்கல் கூட்டுத்தொகைகளைக் காண்க.' },
+      3: { en: 'Take half the absolute difference.', ta: 'வேறுபாட்டின் தனிமதிப்பில் பாதியை எடுக்கவும்.' }
+    }
+  },
+  'c10-5-ex5-1-q1-ii': {
+    understand: {
+      en: 'All three vertices lie in the third quadrant. A negative coordinate records a position relative to the origin, while the area is positive.',
+      ta: 'மூன்று முனைப்புள்ளிகளும் மூன்றாம் காற்பகுதியில் உள்ளன. குறை ஆயத்தொலை ஆதியிலிருந்து புள்ளியின் நிலையைக் குறிக்கிறது. முக்கோணத்தின் பரப்பு நேர்மறையானது.'
+    },
+    plan: {
+      en: 'Start with the leftmost point, then visit the bottom-right point and the top point. Taking the absolute value means reversing this order would give the same area.',
+      ta: 'இடக்கோடிப் புள்ளியில் தொடங்கி, கீழ் வலப்புறப் புள்ளியையும் பிறகு மேலுள்ள புள்ளியையும் எடுத்துக்கொள்க. தனிமதிப்பைப் பயன்படுத்துவதால் எதிர் வரிசையில் எடுத்தாலும் அதே பரப்பு கிடைக்கும்.'
+    },
+    verify: {
+      en: 'Subtract the first vertex from the other two in the order given in the question. The displacements are (2, 3) and (7, −1), and the signed double area is −23. Its magnitude is 23, so the area is 11.5 square units.',
+      ta: 'வினாவில் கொடுக்கப்பட்ட வரிசையில் மற்ற இரு முனைகளிலிருந்து முதற்புள்ளியைக் கழிக்கவும். இடப்பெயர்ச்சிகள் (2, 3), (7, −1). குறியுடன் கூடிய இருமடங்குப் பரப்பு −23. அதன் தனிமதிப்பு 23 என்பதால் பரப்பு 11.5 சதுர அலகுகள்.'
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: 'Set up the coordinate area formula', ta: 'ஆயத்தொலைப் பரப்புச் சூத்திரத்தை அமைத்தல்' } },
+      { indexes: [2, 3], marks: 1, title: { en: 'Evaluate the two sums and the area', ta: 'இரு கூட்டுத்தொகைகளையும் பரப்பையும் கணக்கிடுதல்' } }
+    ],
+    working: {
+      0: { en: 'Use the coordinate area formula with an absolute value.', ta: 'தனிமதிப்புடன் கூடிய ஆயத்தொலைப் பரப்புச் சூத்திரத்தைப் பயன்படுத்துக.' },
+      1: { en: 'Label the points in counterclockwise order.', ta: 'புள்ளிகளை எதிர்க்கடிகார வரிசையில் குறிக்கவும்.' },
+      2: { en: 'Both factors in each product are negative, so all the products are positive.', ta: 'ஒவ்வொரு பெருக்கலிலும் இரு காரணிகளும் குறை எண்கள். எனவே எல்லாப் பெருக்கற்பலன்களும் மிகை எண்கள்.' },
+      3: { en: 'Take half the difference of the two sums.', ta: 'இரு கூட்டுத்தொகைகளின் வேறுபாட்டில் பாதியை எடுக்கவும்.' }
+    }
+  },
+  'c10-5-ex5-1-q2-i': {
+    understand: {
+      en: 'The question asks whether all three given points lie on one straight line. The first point is half a unit to the left of the vertical axis.',
+      ta: 'கொடுக்கப்பட்ட மூன்று புள்ளிகளும் ஒரே நேர்க்கோட்டில் உள்ளனவா எனக் காண வேண்டும். முதல் புள்ளி செங்குத்து அச்சிலிருந்து அரை அலகு இடப்புறத்தில் உள்ளது.'
+    },
+    plan: {
+      en: 'Compute the area of the triangle formed by the points. If the two cross-product sums are equal, the area is zero and the three points lie on one line.',
+      ta: 'புள்ளிகள் அமைக்கும் முக்கோணத்தின் பரப்பைக் கணக்கிடுக. இரு குறுக்குப் பெருக்கல் கூட்டுத்தொகைகளும் சமம் எனில் பரப்பு பூச்சியம். எனவே புள்ளிகள் ஒரே கோட்டில் அமையும்.'
+    },
+    verify: {
+      en: 'Moving from the first point to the second changes the horizontal and vertical coordinates by −4.5 and 3. Moving from the second to the third changes them by −3 and 2. Both moves have the same slope.',
+      ta: 'முதற்புள்ளியிலிருந்து இரண்டாம் புள்ளிக்குச் செல்லும்போது கிடைமட்ட, செங்குத்து மாற்றங்கள் முறையே −4.5, 3. இரண்டாம் புள்ளியிலிருந்து மூன்றாம் புள்ளிக்கு அவை முறையே −3, 2. இரு நகர்வுகளுக்கும் சாய்வு சமம்.'
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: 'Set up the collinearity test', ta: 'ஒரு கோடமைவுக்கான சோதனையை அமைத்தல்' } },
+      { indexes: [2, 3], marks: 1, title: { en: 'Show that the area vanishes', ta: 'பரப்பு பூச்சியம் எனக் காட்டுதல்' } }
+    ],
+    working: {
+      0: { en: 'Check whether the coordinate area formula gives zero.', ta: 'ஆயத்தொலைப் பரப்புச் சூத்திரம் பூச்சியத்தைத் தருகிறதா எனச் சோதிக்கவும்.' },
+      1: { en: 'Write the coordinate pairs, keeping the negative half in the first position.', ta: 'ஆயத்தொலைச் சோடிகளை எழுதுக. முதற்சோடியின் முதல் உறுப்பு குறை அரை என்பதை கவனிக்கவும்.' },
+      2: { en: 'Compute the cross-product sums, keeping the signs of the fractional products.', ta: 'பின்னம் இடம்பெறும் பெருக்கல்களின் குறிகளைக் கவனித்து இரு குறுக்குப் பெருக்கல் கூட்டுத்தொகைகளைக் காண்க.' },
+      3: { en: 'Since both sums are −67, the area is zero and the points are collinear.', ta: 'இரு கூட்டுத்தொகைகளும் −67. எனவே பரப்பு பூச்சியம், புள்ளிகள் ஒரு கோடமைந்தவை.' }
+    }
+  },
+  'c10-5-ex5-1-q2-ii': {
+    understand: {
+      en: 'Each horizontal coordinate is one of the three parameters. Its vertical coordinate is the sum of the other two.',
+      ta: 'ஒவ்வொரு கிடைமட்ட ஆயத்தொலையும் கொடுக்கப்பட்ட மூன்று மாறிலிகளில் ஒன்று. அதற்குரிய செங்குத்து ஆயத்தொலை மற்ற இரண்டின் கூட்டுத்தொகை.'
+    },
+    plan: {
+      en: 'Write out the two cross-product sums and expand their brackets. Terms may appear in a different order, so compare them after collecting like terms.',
+      ta: 'இரு குறுக்குப் பெருக்கல் கூட்டுத்தொகைகளையும் எழுதி அடைப்புக்குறிகளை விரிக்கவும். உறுப்புகள் வெவ்வேறு வரிசையில் வரலாம். ஒத்த உறுப்புகளைத் தொகுத்துப் பின்னர் ஒப்பிடுக.'
+    },
+    verify: {
+      en: 'For every point, adding its two coordinates gives the same constant, the sum of all three parameters. All three points therefore satisfy one straight-line equation, even if some of them coincide.',
+      ta: 'எந்தப் புள்ளியின் இரு ஆயத்தொலைகளைக் கூட்டினாலும் மூன்று மாறிலிகளின் கூட்டுத்தொகை கிடைக்கும். ஆகவே புள்ளிகள் ஒன்றின்மேல் ஒன்று அமைந்தாலும் மூன்றும் ஒரே நேர்க்கோட்டுச் சமன்பாட்டை நிறைவு செய்கின்றன.'
+    },
+    stages: [
+      { indexes: [0, 1], marks: 1, title: { en: 'Set up the area with symbolic coordinates', ta: 'குறியீட்டு ஆயத்தொலைகளைக் கொண்டு பரப்பை அமைத்தல்' } },
+      { indexes: [2, 3], marks: 1, title: { en: 'Cancel matching terms and conclude', ta: 'ஒத்த உறுப்புகளை நீக்கி முடிவுக்கு வருதல்' } }
+    ],
+    working: {
+      0: { en: 'Use zero area as the test for collinearity.', ta: 'புள்ளிகள் ஒரே கோட்டில் உள்ளனவா என அறியப் பரப்பு பூச்சியமா என்று சோதிக்கவும்.' },
+      1: { en: 'Assign each given coordinate pair to its vertex.', ta: 'கொடுக்கப்பட்ட ஒவ்வொரு ஆயத்தொலைச் சோடியையும் அதற்குரிய முனைப்புள்ளிக்குக் குறிக்கவும்.' },
+      2: { en: 'Distribute multiplication over the terms inside each bracket.', ta: 'ஒவ்வோர் அடைப்புக்குறிக்குள்ளும் உள்ள உறுப்புகளைத் தனித்தனியே பெருக்குக.' },
+      3: { en: 'The expanded polynomials agree, so the area is zero.', ta: 'விரித்த பல்லுறுப்புக்கோவைகள் சமம். எனவே பரப்பு பூச்சியம்.' }
+    }
+  },
+  'c10-5-ex5-5-q1': {
+    understand: {
+      en: "Two vertices lie on the horizontal axis and the third is five units below it.",
+      ta: "இரு முனைப்புள்ளிகள் கிடைமட்ட அச்சில் உள்ளன. மூன்றாவது முனைப்புள்ளி அச்சிற்கு ஐந்து அலகுகள் கீழே உள்ளது."
+    },
+    plan: {
+      en: "Join the two points on the axis to form a base. Use their horizontal separation and the third point's perpendicular distance.",
+      ta: "அச்சிலுள்ள இரு புள்ளிகளையும் இணைத்து அடிப்பக்கத்தை அமைக்கவும். அவற்றின் கிடைமட்டத் தொலைவையும் மூன்றாம் புள்ளியின் செங்குத்துத் தொலைவையும் பயன்படுத்துக."
+    },
+    verify: {
+      en: "A rectangle of width 10 and height 5 has area 50. The triangle with the same base and height occupies half that area.",
+      ta: "அகலம் 10, உயரம் 5 கொண்ட செவ்வகத்தின் பரப்பு 50. அதே அடிப்பக்கமும் உயரமும் கொண்ட முக்கோணத்தின் பரப்பு அதில் பாதி."
+    },
+    historicalMarks: 1,
+    stages: [{ indexes: [0, 1], marks: 1, title: { en: "Find the triangle's area", ta: "முக்கோணத்தின் பரப்பைக் காணுதல்" } }]
+  },
+  'c10-5-ex5-5-q2': {
+    understand: {
+      en: "The vertical axis represents the wall. The shortest distance from a point to it is the magnitude of the point's horizontal coordinate.",
+      ta: "செங்குத்து அச்சு சுவரைக் குறிக்கிறது. ஒரு புள்ளியிலிருந்து சுவருக்கு மிகக்குறைந்த தொலைவு அப்புள்ளியின் கிடைமட்ட ஆயத்தொலையின் தனிமதிப்பு."
+    },
+    plan: {
+      en: "Moving along one side of the wall at a constant distance keeps the horizontal coordinate fixed. Compare the proposed lines to find the one ten units away.",
+      ta: "சுவரின் ஒரு பக்கத்தில் மாறாத தொலைவில் செல்லும்போது கிடைமட்ட ஆயத்தொலை மாறாது. சுவரிலிருந்து பத்து அலகுகள் தொலைவிலுள்ள நேர்க்கோட்டை விருப்பங்களிலிருந்து தேர்ந்தெடுக்கவும்."
+    },
+    verify: {
+      en: "On the first option every point is 10 units from the wall. There is another possible path at horizontal coordinate −10 on the other side of the wall; it is absent from the choices.",
+      ta: "முதல் விருப்பத்திலுள்ள எல்லாப் புள்ளிகளும் சுவரிலிருந்து 10 அலகுகள் தொலைவில் உள்ளன. சுவரின் மறுபுறத்தில் கிடைமட்ட ஆயத்தொலை −10 உடைய மற்றொரு பாதையும் சாத்தியம். அது விருப்பங்களில் இல்லை."
+    },
+    historicalMarks: 1,
+    stages: [{ indexes: [0, 1], marks: 1, title: { en: "Identify the path at a fixed distance from the wall", ta: "சுவரிலிருந்து மாறாத தொலைவில் உள்ள பாதையைக் காணுதல்" } }]
+  },
+  'c10-5-ex5-5-q3': {
+    understand: {
+      en: "The number 11 fixes the horizontal coordinate. The vertical coordinate is unrestricted.",
+      ta: "11 என்ற எண் கிடைமட்ட ஆயத்தொலையை நிலைநிறுத்துகிறது. செங்குத்து ஆயத்தொலை எந்த மதிப்பாகவும் இருக்கலாம்."
+    },
+    plan: {
+      en: "Choose two points with horizontal coordinate 11 and different vertical coordinates. The segment joining them is vertical.",
+      ta: "கிடைமட்ட ஆயத்தொலை 11 ஆகவும் செங்குத்து ஆயத்தொலைகள் வெவ்வேறாகவும் உள்ள இரு புள்ளிகளைத் தேர்ந்தெடுக்கவும். அவற்றை இணைக்கும் கோட்டுத்துண்டு செங்குத்தானது."
+    },
+    verify: {
+      en: "The points (11, 0) and (11, 2) lie on the line. They align vertically as points on the vertical axis do.",
+      ta: "(11, 0), (11, 2) ஆகிய புள்ளிகள் இக்கோட்டில் உள்ளன. செங்குத்து அச்சிலுள்ள புள்ளிகளைப் போல அவையும் செங்குத்தாக அமைந்துள்ளன."
+    },
+    historicalMarks: 1,
+    stages: [{ indexes: [0, 1], marks: 1, title: { en: "Read the equation as a fixed horizontal coordinate", ta: "சமன்பாட்டை மாறாத கிடைமட்ட ஆயத்தொலையாகக் கருதுதல்" } }]
+  },
+  'c10-5-ex5-5-q4': {
+    understand: {
+      en: "All three points lie on a single line. The two known points fix its direction.",
+      ta: "மூன்று புள்ளிகளும் ஒரே நேர்க்கோட்டில் உள்ளன. தெரிந்த இரு புள்ளிகள் அதன் திசையை நிர்ணயிக்கின்றன."
+    },
+    plan: {
+      en: "Find the slope from the two fully specified points. The segment to the unknown point must have the same slope.",
+      ta: "முழுமையாகத் தரப்பட்ட இரு புள்ளிகளிலிருந்து சாய்வைக் காண்க. தெரியாத புள்ளிக்குச் செல்லும் கோட்டுத்துண்டுக்கும் அதே சாய்வு இருக்க வேண்டும்."
+    },
+    verify: {
+      en: "For p equal to 9, every point has coordinate sum 12. This is the equation of one straight line.",
+      ta: "p-இன் மதிப்பு 9 எனில் ஒவ்வொரு புள்ளியின் ஆயத்தொலைகளின் கூட்டுத்தொகையும் 12. இது ஒரே நேர்க்கோட்டின் சமன்பாடு."
+    },
+    stages: [{ indexes: [0, 1], marks: 1, title: { en: "Match the slopes of two segments", ta: "இரு கோட்டுத்துண்டுகளின் சாய்வுகளைச் சமப்படுத்துதல்" } }]
+  },
+  'c10-5-ex5-5-q5': {
+    understand: {
+      en: "The intersection is a coordinate pair that satisfies both equations.",
+      ta: "வெட்டுப்புள்ளி என்பது இரு சமன்பாடுகளையும் நிறைவு செய்யும் ஓர் ஆயத்தொலைச் சோடி."
+    },
+    plan: {
+      en: "The vertical-coordinate terms have opposite coefficients. Add the equations to eliminate them, solve for the horizontal coordinate and substitute back.",
+      ta: "செங்குத்து ஆயத்தொலை உறுப்புகளின் கெழுக்கள் எதிரெதிர் குறிகளுடன் உள்ளன. சமன்பாடுகளைக் கூட்டி அவற்றை நீக்கிக் கிடைமட்ட ஆயத்தொலையைக் காண்க. அதை மீண்டும் பிரதியிடுக."
+    },
+    verify: {
+      en: "At (3, 5) the first left side is 9 minus 5, and the second is 3 plus 5. These give 4 and 8 as required.",
+      ta: "(3, 5) இல் முதல் இடப்பக்கம் 9-இலிருந்து 5-ஐக் கழித்த மதிப்பு. இரண்டாம் இடப்பக்கம் 3, 5 ஆகியவற்றின் கூட்டுத்தொகை. அவை முறையே தேவையான 4, 8 தருகின்றன."
+    },
+    historicalMarks: 1,
+    stages: [{ indexes: [0, 1], marks: 1, title: { en: "Eliminate the vertical coordinate and substitute", ta: "செங்குத்து ஆயத்தொலையை நீக்கிப் பிரதியிடுதல்" } }]
+  },
+  'c10-5-ex5-5-q6': {
+    understand: {
+      en: "The two points have horizontal coordinates 12 and 4, and the slope is positive.",
+      ta: "இரு புள்ளிகளின் கிடைமட்ட ஆயத்தொலைகள் 12, 4. சாய்வு நேர்மறையானது."
+    },
+    plan: {
+      en: "Use the same point order for the numerator and denominator. From the first point to the second, the run is −8, so the rise must be negative as well.",
+      ta: "தொகுதியிலும் பகுதியிலும் புள்ளிகளை ஒரே வரிசையில் எழுதுக. முதற்புள்ளியிலிருந்து இரண்டாம் புள்ளிக்கு கிடைமட்ட மாற்றம் −8. எனவே செங்குத்து மாற்றமும் குறையாக இருக்க வேண்டும்."
+    },
+    verify: {
+      en: "The proposed vertical coordinate 2 gives a rise of −1 over a run of −8, which gives the stated positive slope.",
+      ta: "கிடைத்த செங்குத்து ஆயத்தொலை 2 எனில் செங்குத்து மாற்றம் −1, கிடைமட்ட மாற்றம் −8. அவற்றின் விகிதம் கொடுக்கப்பட்ட மிகைச் சாய்வைத் தருகிறது."
+    },
+    historicalMarks: 1,
+    stages: [{ indexes: [0, 1], marks: 1, title: { en: "Use rise over run to find the missing vertical coordinate", ta: "செங்குத்து, கிடைமட்ட மாற்றங்களின் விகிதத்தால் தெரியாத ஆயத்தொலையைக் காணுதல்" } }]
+  },
+  'c10-5-ex5-5-q7': {
+    understand: {
+      en: "The line through the two points moves eight units left and eight units up. We need the slope of a perpendicular line.",
+      ta: "இரு புள்ளிகள் வழியே செல்லும் கோடு எட்டு அலகுகள் இடப்புறமும் எட்டு அலகுகள் மேலுமாக நகர்கிறது. அதற்குச் செங்குத்தான கோட்டின் சாய்வு தேவை."
+    },
+    plan: {
+      en: "Compute the first slope as rise divided by run. The product of the two finite, nonzero perpendicular slopes is −1.",
+      ta: "செங்குத்து மாற்றத்தைக் கிடைமட்ட மாற்றத்தால் வகுத்து முதல் சாய்வைக் காண்க. செங்குத்தான இரு கோடுகளின் வரையறுக்கப்பட்ட பூச்சியமற்ற சாய்வுகளின் பெருக்கற்பலன் −1."
+    },
+    verify: {
+      en: "Rotating the displacement (−8, 8) by a right angle gives a direction with equal horizontal and vertical displacement. Its slope is 1.",
+      ta: "(−8, 8) என்ற இடப்பெயர்ச்சியை ஒரு செங்கோண அளவு சுழற்றினால் கிடைமட்ட, செங்குத்து மாற்றங்கள் சமமாக உள்ள திசை கிடைக்கும். அதன் சாய்வு 1."
+    },
+    historicalMarks: 1,
+    stages: [{ indexes: [0, 1], marks: 1, title: { en: "Find the negative reciprocal of the given slope", ta: "கொடுக்கப்பட்ட சாய்வின் குறியெதிர்த் தலைகீழியைக் காணுதல்" } }]
+  },
+  'c10-5-ex5-5-q8': {
+    understand: {
+      en: "A perpendicular bisector passes through the midpoint of the segment and meets it at a right angle. Only its slope is requested.",
+      ta: "செங்குத்து இருசமவெட்டி கோட்டுத்துண்டின் நடுப்புள்ளி வழியாகச் சென்று அதைச் செங்கோணத்தில் சந்திக்கும். அதன் சாய்வு மட்டும் கேட்கப்படுகிறது."
+    },
+    plan: {
+      en: "Take the reciprocal of the given nonzero slope and reverse its sign. Moving a perpendicular line through the midpoint does not change that slope.",
+      ta: "கொடுக்கப்பட்ட பூச்சியமற்ற சாய்வின் தலைகீழியை எடுத்து குறியை மாற்றுக. செங்குத்துக் கோட்டை நடுப்புள்ளி வழியாக நகர்த்தினாலும் சாய்வு மாறாது."
+    },
+    verify: {
+      en: "The slope of PQ is positive, so its perpendicular slope is negative. The product of the proposed slope and the given slope is −1.",
+      ta: "PQ-இன் சாய்வு நேர்மறையானது. எனவே அதன் செங்குத்துக் கோட்டின் சாய்வு எதிர்மறையானது. கிடைத்த சாய்வையும் கொடுக்கப்பட்ட சாய்வையும் பெருக்கினால் −1."
+    },
+    stages: [{ indexes: [0, 1], marks: 1, title: { en: "Find the perpendicular bisector's slope", ta: "செங்குத்து இருசமவெட்டியின் சாய்வைக் காணுதல்" } }]
+  },
+  'c10-5-ex5-5-q9': {
+    understand: {
+      en: "A lies on the vertical axis and B lies on the horizontal axis. Their respective coordinates are (0, 8) and (5, 0).",
+      ta: "A செங்குத்து அச்சிலும் B கிடைமட்ட அச்சிலும் உள்ளன. அவற்றின் ஆயத்தொலைகள் முறையே (0, 8), (5, 0)."
+    },
+    plan: {
+      en: "Use the two nonzero intercepts in the intercept form of a line. Clear the denominators by multiplying by 40.",
+      ta: "பூச்சியமற்ற இரு வெட்டுத்துண்டுகளையும் நேர்க்கோட்டின் வெட்டுத்துண்டு வடிவில் பயன்படுத்துக. 40-ஆல் பெருக்கிப் பகுதிகளை நீக்குக."
+    },
+    verify: {
+      en: "At A the vertical term contributes 40 and at B the horizontal term contributes 40. The first option contains both points.",
+      ta: "A-இல் செங்குத்து உறுப்பு 40 தருகிறது. B-இல் கிடைமட்ட உறுப்பு 40 தருகிறது. முதல் விருப்பத்தில் இரு புள்ளிகளும் இடம்பெறுகின்றன."
+    },
+    stages: [{ indexes: [0, 1], marks: 1, title: { en: "Write the equation from its axis intercepts", ta: "அச்சு வெட்டுத்துண்டுகளிலிருந்து சமன்பாட்டை எழுதுதல்" } }]
+  },
+  'c10-5-ex5-5-q10': {
+    understand: {
+      en: "The new line must meet one direction condition and one point condition. It is perpendicular to the given line and contains the origin.",
+      ta: "புதிய கோடு ஒரு திசை நிபந்தனையையும் ஒரு புள்ளி நிபந்தனையையும் நிறைவு செய்ய வேண்டும். அது தரப்பட்ட கோட்டிற்குச் செங்குத்தானது, ஆதிப்புள்ளி வழியாகச் செல்கிறது."
+    },
+    plan: {
+      en: "Rewrite the given line to identify its slope. Use the negative reciprocal for the new slope and a zero vertical intercept.",
+      ta: "கொடுக்கப்பட்ட கோட்டை மாற்றி எழுதி அதன் சாய்வைக் காண்க. புதிய சாய்வுக்குக் குறியெதிர்த் தலைகீழியையும் செங்குத்து வெட்டுத்துண்டுக்குப் பூச்சியத்தையும் பயன்படுத்துக."
+    },
+    verify: {
+      en: "The third option vanishes at the origin. Its slope is negative three sevenths. Multiplying it by the given slope of seven thirds gives −1.",
+      ta: "ஆதிப்புள்ளியை மூன்றாம் விருப்பத்தில் பிரதியிட்டால் பூச்சியம் கிடைக்கும். அதன் சாய்வு ஏழில் குறை மூன்று. அதைக் கொடுக்கப்பட்ட மூன்றில் ஏழு என்ற சாய்வால் பெருக்கினால் −1."
+    },
+    historicalMarks: 1,
+    stages: [{ indexes: [0, 1], marks: 1, title: { en: "Find a perpendicular line through the origin", ta: "ஆதிப்புள்ளி வழிச் செல்லும் செங்குத்துக் கோட்டைக் காணுதல்" } }]
+  },
+  'c10-5-ex5-5-q11': {
+    understand: {
+      en: "Each option states whether a pair of the four lines is parallel or perpendicular.",
+      ta: "ஒவ்வொரு விருப்பமும் நான்கு கோடுகளில் ஒரு சோடி இணையாகவோ செங்குத்தாகவோ உள்ளதாகக் கூறுகிறது."
+    },
+    plan: {
+      en: "Isolate the vertical coordinate in each equation. Compare the resulting slopes. Equal slopes give parallel directions, and a product of −1 gives perpendicular directions here.",
+      ta: "ஒவ்வொரு சமன்பாட்டிலும் செங்குத்து ஆயத்தொலையைத் தனியே எழுதுக. கிடைத்த சாய்வுகளை ஒப்பிடுக. சமச் சாய்வுகள் இணைத் திசைகளைத் தரும். இங்கு பெருக்கற்பலன் −1 எனில் திசைகள் செங்குத்தானவை."
+    },
+    verify: {
+      en: "The four slopes are all distinct. Only the listed pair consisting of the second and fourth lines has a slope product of −1.",
+      ta: "நான்கு சாய்வுகளும் வெவ்வேறானவை. விருப்பங்களில் இரண்டாம், நான்காம் கோடுகள் அடங்கிய சோடியின் சாய்வுகளுக்கு மட்டுமே பெருக்கற்பலன் −1."
+    },
+    stages: [{ indexes: [0, 1], marks: 1, title: { en: "Compare the four slopes", ta: "நான்கு சாய்வுகளையும் ஒப்பிடுதல்" } }]
+  },
+  'c10-5-ex5-5-q12': {
+    understand: {
+      en: "The line's vertical intercept is where the horizontal coordinate is zero. The decimal values in the choices are given to one decimal place.",
+      ta: "கிடைமட்ட ஆயத்தொலை பூச்சியமாக இருக்கும் இடத்தில் செங்குத்து வெட்டுத்துண்டு கிடைக்கும். விருப்பங்களிலுள்ள தசம எண்கள் ஓரிடத் தசமத்தில் கொடுக்கப்பட்டுள்ளன."
+    },
+    plan: {
+      en: "Divide the whole equation by eight. The horizontal-coordinate coefficient gives the slope and the constant gives the vertical intercept.",
+      ta: "முழுச் சமன்பாட்டையும் எட்டால் வகுக்கவும். கிடைமட்ட ஆயத்தொலையின் கெழு சாய்வையும் மாறா உறுப்பு செங்குத்து வெட்டுத்துண்டையும் தரும்."
+    },
+    verify: {
+      en: "The intercept is exactly 2.625 because eight times 2.625 is 21. Rounding to one decimal place gives 2.6, the value shown in the first option.",
+      ta: "2.625-ஐ எட்டால் பெருக்கினால் 21 என்பதால் சரியான வெட்டுத்துண்டு 2.625. ஓரிடத் தசமத்திற்கு முழுமையாக்கினால் முதல் விருப்பத்திலுள்ள 2.6 கிடைக்கும்."
+    },
+    stages: [{ indexes: [0, 1], marks: 1, title: { en: "Read the exact slope and intercept", ta: "சரியான சாய்வையும் வெட்டுத்துண்டையும் காணுதல்" } }]
+  },
+  'c10-5-ex5-5-q13': {
+    understand: {
+      en: "The question uses the textbook definition of a trapezium. It concerns pairs of opposite sides.",
+      ta: "வினா பாடநூலில் உள்ள சரிவக வரையறையைப் பயன்படுத்துகிறது. அது எதிர்ப்பக்கச் சோடிகளைப் பற்றியது."
+    },
+    plan: {
+      en: "Identify one parallel pair of opposite sides, then confirm that the other opposite pair is nonparallel.",
+      ta: "இணையான ஒரு எதிர்ப்பக்கச் சோடியைக் கண்டறிக. பிறகு மற்ற எதிர்ப்பக்கச் சோடி இணையாக இல்லை என உறுதிசெய்க."
+    },
+    verify: {
+      en: "A parallelogram also has two parallel sides, so showing only one parallel pair does not establish the chapter's exclusive trapezium condition. The second option specifies the second pair as well.",
+      ta: "இணைகரத்திலும் இரண்டு இணைப்பக்கங்கள் உள்ளன. எனவே ஒரு இணைச் சோடியை மட்டும் காட்டுவது பாடநூலின் சரிவக நிபந்தனையை நிறுவாது. இரண்டாம் விருப்பம் மற்ற சோடியைப் பற்றியும் குறிப்பிடுகிறது."
+    },
+    historicalMarks: 1,
+    stages: [{ indexes: [0, 1], marks: 1, title: { en: "Identify the textbook's trapezium condition", ta: "பாடநூலின் சரிவக நிபந்தனையைக் கண்டறிதல்" } }]
+  },
+  'c10-5-ex5-5-q14': {
+    understand: {
+      en: "The test must show that each opposite side is parallel to its partner.",
+      ta: "ஒவ்வொரு எதிர்ப்பக்கமும் அதற்குரிய மற்ற பக்கத்துக்கு இணை எனக் காட்ட வேண்டும்."
+    },
+    plan: {
+      en: "Compare the slopes within each opposite pair. For vertical sides compare their common vertical direction, since vertical slope is undefined.",
+      ta: "ஒவ்வோர் எதிர்ப்பக்கச் சோடியிலும் சாய்வுகளை ஒப்பிடுக. செங்குத்துக் கோட்டிற்குச் சாய்வு வரையறுக்கப்படாததால் செங்குத்துப் பக்கங்களின் ஒரே செங்குத்துத் திசையைக் கொண்டு இணையை அறியலாம்."
+    },
+    verify: {
+      en: "Checking only one opposite pair would also permit a trapezium. The second option calls for the directions of both opposite pairs.",
+      ta: "ஓர் எதிர்ப்பக்கச் சோடியை மட்டும் சோதித்தால் சரிவகமாகவும் இருக்கலாம். இரண்டாம் விருப்பம் இரு எதிர்ப்பக்கச் சோடிகளின் திசைகளையும் சோதிக்கிறது."
+    },
+    stages: [{ indexes: [0, 1], marks: 1, title: { en: "Compare both pairs of opposite sides", ta: "இரு எதிர்ப்பக்கச் சோடிகளையும் ஒப்பிடுதல்" } }]
+  },
+  'c10-5-ex5-5-q15': {
+    understand: {
+      en: "The point must lie on both lines in one of the listed pairs.",
+      ta: "கொடுக்கப்பட்ட விருப்பங்களில் ஒரு சோடியின் இரு கோடுகளிலும் அப்புள்ளி அமைய வேண்டும்."
+    },
+    plan: {
+      en: "Substitute the two coordinates into both equations in each candidate pair. A true equation in only one line is insufficient.",
+      ta: "ஒவ்வொரு விருப்பத்திலும் ஆயத்தொலைகளை இரு சமன்பாடுகளிலும் பிரதியிடுக. ஒரு கோட்டின் சமன்பாட்டை மட்டும் நிறைவு செய்வது போதாது."
+    },
+    verify: {
+      en: "The equations in the second option give 2 plus 1 and three times 2 plus 1, matching 3 and 7. Their slopes differ, so the intersection is unique.",
+      ta: "இரண்டாம் விருப்பத்தின் சமன்பாடுகள் 2 உடன் 1-ஐக் கூட்டியதும், 2-இன் மூன்று மடங்குடன் 1-ஐக் கூட்டியதுமாகும். அவை 3, 7 உடன் பொருந்துகின்றன. சாய்வுகள் வேறுபடுவதால் ஒரே வெட்டுப்புள்ளி கிடைக்கும்."
+    },
+    stages: [{ indexes: [0, 1], marks: 1, title: { en: "Test the point in both equations", ta: "புள்ளியை இரு சமன்பாடுகளிலும் சோதித்தல்" } }]
+  }
+};
