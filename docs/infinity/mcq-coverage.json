@@ -4,8 +4,8 @@
   "rights": "Existing reader records reused. No new textbook transcription introduced.",
   "textbookCanonicalCount": 250,
   "textbookLanguageCount": 500,
-  "textbookScoredInReview": 218,
-  "textbookHeldFromScoring": 32,
+  "textbookScoredInReview": 217,
+  "textbookHeldFromScoring": 33,
   "textbookWithConceptAndDifficultyTags": 250,
   "originalCount": 146,
   "originalNewConceptCount": 105,
@@ -543,7 +543,7 @@
         "ta"
       ],
       "solutionRoute": "#g12-ch1-ex1.8-q19",
-      "practiceDisposition": "eligible"
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch1-ex1-8-euclid-2025.json"
     },
     {
       "id": "g12-ch1-ex1.8-q20",

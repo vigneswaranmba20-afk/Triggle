@@ -1,9 +1,10 @@
 """Chapter 2 Complex Numbers: Exercises 2.5 to 2.7 (2025 Tamil Nadu edition)."""
-from content import block as b, ch2_item as q, pair as p, textbook_item, textbook_source
+from content import block as b, pair as p, textbook_item, textbook_source
 
 
 EX25 = textbook_source('g12-ch2-ex2-5-2025.json')
 EX26 = textbook_source('g12-ch2-ex2-6-2025.json')
+EX27 = textbook_source('g12-ch2-ex2-7-2025.json')
 
 
 def ex25(key, quick, deep, answer, **extra):
@@ -11,6 +12,10 @@ def ex25(key, quick, deep, answer, **extra):
 
 def ex26(key, quick, deep, answer):
     return textbook_item(EX26, key, quick, deep, answer)
+
+
+def ex27(key, quick, deep, answer):
+    return textbook_item(EX27, key, quick, deep, answer)
 
 
 def records():
@@ -381,8 +386,7 @@ def records():
           b("Cartesian locus", "கார்ட்டீசியன் சமன்பாடு", r"6x + 1 = 0")),
 
         # --- Exercise 2.7 (EN p.83, TA p.89) ---
-        q(7, "1-i", 83, 89,
-          [b("Write in polar form: «2 + i2\\sqrt{3}».", "துருவ வடிவினைக் காண்க: «2 + i2\\sqrt{3}».")],
+        ex27("1-i",
           [
               b("Find modulus «r» and principal argument «\\theta» (Quadrant I: «x > 0, y > 0»).",
                 "மட்டு «r» மற்றும் முதன்மை வீச்சு «\\theta» காண்க (முதல் கால்பகுதி: «x > 0, y > 0»).",
@@ -395,10 +399,9 @@ def records():
               b("Verification: «4(\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}) = 4(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}) = 2 + i2\\sqrt{3}».",
                 "சரிபார்ப்பு: «4(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}) = 2 + i2\\sqrt{3}».")
           ],
-          b("Polar form", "துருவ வடிவம்", r"4\left(\cos\left(2k\pi + \frac{\pi}{3}\right) + i\sin\left(2k\pi + \frac{\pi}{3}\right)\right),\; k \in \mathbb{Z}")),
+          b("Polar form", "துருவ வடிவம்", r"\begin{gathered}4\left(\begin{gathered}\cos\left(2k\pi + \frac{\pi}{3}\right)\\+i\sin\left(2k\pi + \frac{\pi}{3}\right)\end{gathered}\right),\\k \in \mathbb{Z}\end{gathered}")),
 
-        q(7, "1-ii", 83, 89,
-          [b("Write in polar form: «3 - i\\sqrt{3}».", "துருவ வடிவினைக் காண்க: «3 - i\\sqrt{3}».")],
+        ex27("1-ii",
           [
               b("Compute «r» and «\\theta» (Quadrant IV: «x > 0, y < 0», so «\\theta = -\\alpha»).",
                 "«r» மற்றும் «\\theta» காண்க (நான்காம் கால்பகுதி: «x > 0, y < 0», எனவே «\\theta = -\\alpha»).",
@@ -410,10 +413,9 @@ def records():
               b("Verification: «2\\sqrt{3}(\\frac{\\sqrt{3}}{2} - i\\frac{1}{2}) = 3 - i\\sqrt{3}».",
                 "சரிபார்ப்பு: «2\\sqrt{3}(\\frac{\\sqrt{3}}{2} - i\\frac{1}{2}) = 3 - i\\sqrt{3}».")
           ],
-          b("Polar form", "துருவ வடிவம்", r"2\sqrt{3}\left(\cos\left(2k\pi - \frac{\pi}{6}\right) + i\sin\left(2k\pi - \frac{\pi}{6}\right)\right),\; k \in \mathbb{Z}")),
+          b("Polar form", "துருவ வடிவம்", r"\begin{gathered}2\sqrt{3}\left(\begin{gathered}\cos\left(2k\pi - \frac{\pi}{6}\right)\\+i\sin\left(2k\pi - \frac{\pi}{6}\right)\end{gathered}\right),\\k \in \mathbb{Z}\end{gathered}")),
 
-        q(7, "1-iii", 83, 89,
-          [b("Write in polar form: «-2 - i2».", "துருவ வடிவினைக் காண்க: «-2 - i2».")],
+        ex27("1-iii",
           [
               b("Compute «r» and «\\theta» (Quadrant III: «x < 0, y < 0», so «\\theta = -(\\pi - \\alpha)»).",
                 "«r» மற்றும் «\\theta» காண்க (மூன்றாம் கால்பகுதி: «x < 0, y < 0», எனவே «\\theta = -(\\pi - \\alpha)»).",
@@ -425,11 +427,9 @@ def records():
               b("Common mistake: using «\\theta = \\frac{\\pi}{4}» because «\\frac{-2}{-2} = 1» without checking that «(-2, -2)» lies in Quadrant III.",
                 "பொதுவான தவறு: «(-2, -2)» மூன்றாம் கால்பகுதியில் உள்ளதைக் கவனிக்காமல் «\\theta = \\frac{\\pi}{4}» என எழுதுவது.")
           ],
-          b("Polar form", "துருவ வடிவம்", r"2\sqrt{2}\left(\cos\left(2k\pi - \frac{3\pi}{4}\right) + i\sin\left(2k\pi - \frac{3\pi}{4}\right)\right),\; k \in \mathbb{Z}")),
+          b("Polar form", "துருவ வடிவம்", r"\begin{gathered}2\sqrt{2}\left(\begin{gathered}\cos\left(2k\pi - \frac{3\pi}{4}\right)\\+i\sin\left(2k\pi - \frac{3\pi}{4}\right)\end{gathered}\right),\\k \in \mathbb{Z}\end{gathered}")),
 
-        q(7, "1-iv", 83, 89,
-          [b("Write in polar form: «\\dfrac{i - 1}{\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}}».",
-             "துருவ வடிவினைக் காண்க: «\\dfrac{i - 1}{\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}}».")],
+        ex27("1-iv",
           [
               b("Convert the numerator «-1 + i» (Quadrant II) to polar form.",
                 "தொகுதி «-1 + i»-ஐத் துருவ வடிவிற்கு மாற்றுக (இரண்டாம் கால்பகுதி).",
@@ -445,11 +445,9 @@ def records():
                 "பகுதியின் மட்டு «r_2>0» எனில் மட்டுக்களை வகுத்து வீச்சுகளைக் கழிக்கவும்.",
                 r"\begin{aligned}\frac{r_1\operatorname{cis}\theta_1}{r_2\operatorname{cis}\theta_2}&=\frac{r_1}{r_2}\operatorname{cis}(\theta_1-\theta_2)\end{aligned}")
           ],
-          b("Polar form", "துருவ வடிவம்", r"\sqrt{2}\left(\cos\left(2k\pi + \frac{5\pi}{12}\right) + i\sin\left(2k\pi + \frac{5\pi}{12}\right)\right),\; k \in \mathbb{Z}")),
+          b("Polar form", "துருவ வடிவம்", r"\begin{gathered}\sqrt{2}\left(\begin{gathered}\cos\left(2k\pi + \frac{5\pi}{12}\right)\\+i\sin\left(2k\pi + \frac{5\pi}{12}\right)\end{gathered}\right),\\k \in \mathbb{Z}\end{gathered}")),
 
-        q(7, "2-i", 83, 89,
-          [b("Find the rectangular form of «\\left(\\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}\\right)\\left(\\cos\\frac{\\pi}{12} + i\\sin\\frac{\\pi}{12}\\right)».",
-             "செவ்வக வடிவில் எழுதுக: «\\left(\\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}\\right)\\left(\\cos\\frac{\\pi}{12} + i\\sin\\frac{\\pi}{12}\\right)».")],
+        ex27("2-i",
           [
               b("Add the arguments when multiplying polar forms.", "பெருக்கலில் வீச்சுகளைக் கூட்டவும்.",
                 r"\cos\left(\frac{\pi}{6} + \frac{\pi}{12}\right) + i\sin\left(\frac{\pi}{6} + \frac{\pi}{12}\right) = \cos\frac{\pi}{4} + i\sin\frac{\pi}{4} = \frac{1}{\sqrt{2}}(1 + i)")
@@ -460,9 +458,7 @@ def records():
           ],
           b("Rectangular form", "செவ்வக வடிவம்", r"\frac{1}{\sqrt{2}}(1 + i)")),
 
-        q(7, "2-ii", 83, 89,
-          [b("Find the rectangular form of «\\dfrac{\\cos\\frac{\\pi}{6} - i\\sin\\frac{\\pi}{6}}{2\\left(\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}\\right)}».",
-             "செவ்வக வடிவில் எழுதுக: «\\dfrac{\\cos\\frac{\\pi}{6} - i\\sin\\frac{\\pi}{6}}{2\\left(\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}\\right)}».")],
+        ex27("2-ii",
           [
               b("Rewrite «\\cos\\frac{\\pi}{6} - i\\sin\\frac{\\pi}{6} = \\cos\\left(-\\frac{\\pi}{6}\\right) + i\\sin\\left(-\\frac{\\pi}{6}\\right)» and subtract the denominator's argument.",
                 "தொகுதியை «\\operatorname{cis}\\left(-\\frac{\\pi}{6}\\right)» என எழுதிப் பகுதியின் வீச்சைக் கழிக்கவும்.",
@@ -474,9 +470,7 @@ def records():
           ],
           b("Rectangular form", "செவ்வக வடிவம்", r"\frac{-i}{2}")),
 
-        q(7, "3-i", 83, 89,
-          [b("If «(x_1 + iy_1)(x_2 + iy_2)\\cdots(x_n + iy_n) = a + ib», show that «(x_1^2 + y_1^2)(x_2^2 + y_2^2)\\cdots(x_n^2 + y_n^2) = a^2 + b^2».",
-             "«(x_1 + iy_1)(x_2 + iy_2)\\cdots(x_n + iy_n) = a + ib» எனில் «(x_1^2 + y_1^2)(x_2^2 + y_2^2)\\cdots(x_n^2 + y_n^2) = a^2 + b^2» எனக்காட்டுக.")],
+        ex27("3-i",
           [
               b("Take modulus on both sides and square.", "இருபுறமும் மட்டு எடுத்து வர்க்கப்படுத்தவும்.",
                 r"\begin{aligned} |x_1+iy_1|\cdot|x_2+iy_2|\cdots|x_n+iy_n| &= |a+ib| \\ \sqrt{x_1^2+y_1^2}\cdots\sqrt{x_n^2+y_n^2} &= \sqrt{a^2+b^2} \\ (x_1^2+y_1^2)(x_2^2+y_2^2)\cdots(x_n^2+y_n^2) &= a^2+b^2 \end{aligned}")
@@ -487,10 +481,15 @@ def records():
           ],
           b("Shown: product of squared moduli equals «a^2 + b^2»", "நிறுவப்பட்டது", r"(x_1^2+y_1^2)\cdots(x_n^2+y_n^2) = a^2+b^2")),
 
-        q(7, "3-ii", 83, 89,
-          [b("If «(x_1 + iy_1)(x_2 + iy_2)\\cdots(x_n + iy_n) = a + ib», show that «\\sum_{r=1}^{n} \\tan^{-1}\\left(\\dfrac{y_r}{x_r}\\right) = \\tan^{-1}\\left(\\dfrac{b}{a}\\right) + 2k\\pi,\\; k \\in \\mathbb{Z}».",
-             "«(x_1 + iy_1)(x_2 + iy_2)\\cdots(x_n + iy_n) = a + ib» எனில் «\\sum_{r=1}^{n} \\tan^{-1}\\left(\\dfrac{y_r}{x_r}\\right) = \\tan^{-1}\\left(\\dfrac{b}{a}\\right) + 2k\\pi,\\; k \\in \\mathbb{Z}» எனக்காட்டுக.")],
+        ex27("3-ii",
           [
+              b(r"The printed claim is false without a quadrant condition. Take each of three factors equal to «1+i».",
+                r"கால்பகுதி நிபந்தனையின்றி அச்சிட்ட கூற்று பொருந்தாது. மூன்று காரணிகளையும் «1+i» என எடுத்துக்கொள்க.",
+                r"(1+i)^3=-2+2i",
+                r"3\tan^{-1}(1)=\frac{3\pi}{4}",
+                r"\tan^{-1}\left(\frac{2}{-2}\right)=-\frac{\pi}{4}"),
+              b(r"The difference is «\pi», which is not an integer multiple of «2\pi».",
+                r"வேறுபாடு «\pi». அது «2\pi»-ன் முழு மடங்கு அல்ல."),
               b(r"The printed formula needs a quadrant condition. It holds, for example, if every «x_r>0» and «a>0». Then the principal inverse tangent gives the argument of each factor and of the product.",
                 r"அச்சிடப்பட்ட சூத்திரத்திற்குக் கால்பகுதி நிபந்தனை தேவை. எடுத்துக்காட்டாக எல்லா «x_r>0» மற்றும் «a>0» எனில், முதன்மை நேர்மாறு டேன் மதிப்பு ஒவ்வொரு காரணியின் வீச்சையும் பெருக்கற்பலனின் வீச்சையும் தரும்.",
                 r"\theta_r=\tan^{-1}\left(\dfrac{y_r}{x_r}\right)",
@@ -498,6 +497,8 @@ def records():
               b(r"Multiplication adds arguments up to an integer multiple of «2\pi».",
                 r"கலப்பெண்களைப் பெருக்கும்போது வீச்சுகளின் கூடுதலுக்கும் பெருக்கற்பலனின் வீச்சுக்கும் இடையிலான வேறுபாடு «2\pi»-ன் முழு மடங்கு.",
                 r"\sum_{r=1}^n\theta_r=\phi+2k\pi"),
+              b(r"When every displayed ratio is defined, each principal inverse tangent differs from its argument by an integer multiple of «\pi». The argument sum then gives the corrected conclusion, modulo «\pi».",
+                r"அச்சிட்ட ஒவ்வொரு பின்னமும் வரையறுக்கப்படும்போது, முதன்மை நேர்மாறு டேன் மதிப்பும் அதற்குரிய வீச்சும் «\pi»-ன் முழு மடங்கால் வேறுபடும். ஆகவே வீச்சுகளின் கூடுதல், «\pi»-ன் முழு மடங்கு வரை பொருந்தும் திருத்தப்பட்ட முடிவைத் தருகிறது."),
           ],
           [
               b(r"For a negative real part, the principal inverse tangent can differ from the argument by «\pi». For example, take three factors equal to «1+i». Their product is «-2+2i».",
@@ -514,9 +515,7 @@ def records():
             r"\sum_{r=1}^n\tan^{-1}\left(\dfrac{y_r}{x_r}\right)",
             r"=\tan^{-1}\left(\dfrac ba\right)+m\pi,\quad m\in\mathbb Z")),
 
-        q(7, "4", 83, 89,
-          [b("If «\\dfrac{1 + z}{1 - z} = \\cos 2\\theta + i\\sin 2\\theta», show that «z = i\\tan\\theta».",
-             "«\\dfrac{1 + z}{1 - z} = \\cos 2\\theta + i\\sin 2\\theta» எனில், «z = i\\tan\\theta» என நிறுவுக.")],
+        ex27("4",
           [
               b("The given quotient requires «z\\ne1». Apply Euler’s formula to the right-hand side, cross-multiply and collect the terms containing «z».",
                 "கொடுக்கப்பட்ட ஈவு வரையறுக்கப்பட «z\\ne1» தேவை. வலப்பக்கத்தில் ஆய்லரின் சூத்திரத்தைப் பயன்படுத்திக் குறுக்குப் பெருக்கி «z» உள்ள உறுப்புகளைச் சேர்க்கவும்.",
@@ -531,9 +530,7 @@ def records():
           ],
           b("Shown: «z = i\\tan\\theta»", "நிறுவப்பட்டது: «z = i\\tan\\theta»", r"z = i\tan\theta")),
 
-        q(7, "5-i", 83, 89,
-          [b("If «\\cos\\alpha + \\cos\\beta + \\cos\\gamma = \\sin\\alpha + \\sin\\beta + \\sin\\gamma = 0», show that «\\cos 3\\alpha + \\cos 3\\beta + \\cos 3\\gamma = 3\\cos(\\alpha + \\beta + \\gamma)».",
-             "«\\cos\\alpha + \\cos\\beta + \\cos\\gamma = \\sin\\alpha + \\sin\\beta + \\sin\\gamma = 0» எனில், «\\cos 3\\alpha + \\cos 3\\beta + \\cos 3\\gamma = 3\\cos(\\alpha + \\beta + \\gamma)» என நிறுவுக.")],
+        ex27("5-i",
           [
               b("Let «a = \\operatorname{cis}\\alpha», «b = \\operatorname{cis}\\beta», «c = \\operatorname{cis}\\gamma». Then «a + b + c = 0».",
                 "«a = \\operatorname{cis}\\alpha», «b = \\operatorname{cis}\\beta», «c = \\operatorname{cis}\\gamma» என்க. கொடுக்கப்பட்டதிலிருந்து «a + b + c = 0».",
@@ -548,11 +545,9 @@ def records():
                 r"\begin{aligned}a^3+b^3+c^3&=a^3+b^3-(a+b)^3\\&=-3ab(a+b)=3abc.\end{aligned}")
           ],
           b("Shown: «\\cos 3\\alpha + \\cos 3\\beta + \\cos 3\\gamma = 3\\cos(\\alpha+\\beta+\\gamma)»",
-            "நிறுவப்பட்டது", r"\cos 3\alpha + \cos 3\beta + \cos 3\gamma = 3\cos(\alpha+\beta+\gamma)")),
+            "நிறுவப்பட்டது", r"\begin{gathered}\cos 3\alpha + \cos 3\beta + \cos 3\gamma\\=3\cos(\alpha+\beta+\gamma)\end{gathered}")),
 
-        q(7, "5-ii", 83, 89,
-          [b("If «\\cos\\alpha + \\cos\\beta + \\cos\\gamma = \\sin\\alpha + \\sin\\beta + \\sin\\gamma = 0», show that «\\sin 3\\alpha + \\sin 3\\beta + \\sin 3\\gamma = 3\\sin(\\alpha + \\beta + \\gamma)».",
-             "«\\cos\\alpha + \\cos\\beta + \\cos\\gamma = \\sin\\alpha + \\sin\\beta + \\sin\\gamma = 0» எனில், «\\sin 3\\alpha + \\sin 3\\beta + \\sin 3\\gamma = 3\\sin(\\alpha + \\beta + \\gamma)» என நிறுவுக.")],
+        ex27("5-ii",
           [
               b("Let «a=\\operatorname{cis}\\alpha», «b=\\operatorname{cis}\\beta» and «c=\\operatorname{cis}\\gamma». The two given sums make «a+b+c=0», so «a^3+b^3+c^3=3abc». Apply De Moivre’s theorem and equate imaginary parts.",
                 "«a=\\operatorname{cis}\\alpha», «b=\\operatorname{cis}\\beta», «c=\\operatorname{cis}\\gamma» என்க. கொடுக்கப்பட்ட இரு கூட்டல்களிலிருந்து «a+b+c=0»; எனவே «a^3+b^3+c^3=3abc». டி மாய்வரின் தேற்றத்தைப் பயன்படுத்திக் கற்பனைப் பகுதிகளைச் சமப்படுத்தவும்.",
@@ -563,11 +558,9 @@ def records():
                 "«c^3=-(a+b)^3»-ஐ விரித்தால் மூன்றாம் படி முற்றொருமை கிடைக்கும். «abc»-ன் வீச்சு «\\alpha+\\beta+\\gamma», மட்டு 1.")
           ],
           b("Shown: «\\sin 3\\alpha + \\sin 3\\beta + \\sin 3\\gamma = 3\\sin(\\alpha+\\beta+\\gamma)»",
-            "நிறுவப்பட்டது", r"\sin 3\alpha + \sin 3\beta + \sin 3\gamma = 3\sin(\alpha+\beta+\gamma)")),
+            "நிறுவப்பட்டது", r"\begin{gathered}\sin 3\alpha + \sin 3\beta + \sin 3\gamma\\=3\sin(\alpha+\beta+\gamma)\end{gathered}")),
 
-        q(7, "6", 83, 89,
-          [b("If «z = x + iy» and «\\arg\\left(\\dfrac{z - i}{z + 2}\\right) = \\dfrac{\\pi}{4}», show that «x^2 + y^2 + 3x - 3y + 2 = 0».",
-             "«z = x + iy» மற்றும் «\\arg\\left(\\dfrac{z - i}{z + 2}\\right) = \\dfrac{\\pi}{4}» எனில், «x^2 + y^2 + 3x - 3y + 2 = 0» எனக்காட்டுக.")],
+        ex27("6",
           [
               b("The given argument requires a defined, nonzero quotient. Hence «z\\ne-2» and «z\\ne i». Substitute «z=x+iy» and rationalize the denominator.",
                 "கொடுக்கப்பட்ட வீச்சுக்கு ஈவு வரையறுக்கப்பட்டதாகவும் பூச்சியமற்றதாகவும் இருக்க வேண்டும். எனவே «z\\ne-2», «z\\ne i». «z=x+iy» எனப் பிரதியிட்டுப் பகுதியை மெய்யாக்கவும்.",

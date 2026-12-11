@@ -1,8 +1,9 @@
 """Chapter 2 Complex Numbers: Exercises 2.8 and 2.9 (2025 Tamil Nadu edition)."""
-from content import block as b, ch2_item as q
+from content import block as b, ch2_item as q, textbook_source
 
 
 def records():
+    source = textbook_source("g12-ch2-ex2-9-2025.json")["questions"]
     root_branches = b(
         r"Each quadratic gives the two indicated sign choices. The printed result follows for the choices «x=e^{i\alpha}» and «y=e^{i\beta}».",
         r"ஒவ்வொரு இருபடிச் சமன்பாட்டிற்கும் காட்டப்பட்ட இரு குறித் தேர்வுகள் கிடைக்கும். «x=e^{i\alpha}», «y=e^{i\beta}» என எடுத்தால் அச்சிடப்பட்ட முடிவு கிடைக்கும்.",
@@ -35,7 +36,7 @@ def records():
           [
               b("Write both bases in polar form using «\\cos\\frac{\\pi}{6} = \\frac{\\sqrt{3}}{2}» and «\\sin\\frac{\\pi}{6} = \\frac{1}{2}».",
                 "«\\cos\\frac{\\pi}{6} = \\frac{\\sqrt{3}}{2}» மற்றும் «\\sin\\frac{\\pi}{6} = \\frac{1}{2}» எனக் கொண்டு துருவ வடிவில் எழுதுக.",
-                r"\left(\cos\frac{\pi}{6} + i\sin\frac{\\pi}{6}\right)^5 + \left(\cos\frac{\pi}{6} - i\sin\frac{\pi}{6}\right)^5"),
+                r"\left(\cos\frac{\pi}{6} + i\sin\frac{\pi}{6}\right)^5 + \left(\cos\frac{\pi}{6} - i\sin\frac{\pi}{6}\right)^5"),
               b("Apply De Moivre's theorem and simplify.", "டி மாய்வரின் தேற்றத்தைப் பயன்படுத்திச் சுருக்கவும்.",
                 r"\begin{aligned} &= \left(\cos\frac{5\pi}{6} + i\sin\frac{5\pi}{6}\right) + \left(\cos\frac{5\pi}{6} - i\sin\frac{5\pi}{6}\right) \\ &= 2\cos\frac{5\pi}{6} = 2\left(-\frac{\sqrt{3}}{2}\right) = -\sqrt{3} \end{aligned}")
           ],
@@ -63,6 +64,7 @@ def records():
           ],
           b("The value is", "மதிப்பு", r"1")),
 
+        # The printed cosine equations leave the two root signs independent.
         q(8, "4-i", 92, 98,
           [b("If «2\\cos\\alpha = x + \\dfrac{1}{x}» and «2\\cos\\beta = y + \\dfrac{1}{y}», show that «\\dfrac{x}{y} + \\dfrac{y}{x} = 2\\cos(\\alpha - \\beta)».",
              "«2\\cos\\alpha = x + \\dfrac{1}{x}» மற்றும் «2\\cos\\beta = y + \\dfrac{1}{y}» எனக் கொண்டு, «\\dfrac{x}{y} + \\dfrac{y}{x} = 2\\cos(\\alpha - \\beta)» என நிறுவுக.")],
@@ -76,7 +78,8 @@ def records():
               b(r"The givens also allow «\alpha=\beta=\pi/3», «x=e^{i\pi/3}», and «y=e^{-i\pi/3}». Then the sum of the quotients is «2\cos(2\pi/3)=-1». The printed right-hand side is «2\cos(0)=2».",
                 r"«\alpha=\beta=\pi/3», «x=e^{i\pi/3}», «y=e^{-i\pi/3}» ஆகியவையும் கொடுத்த சமன்பாடுகளை நிறைவு செய்கின்றன. இப்போது ஈவுகளின் கூடுதல் «2\cos(2\pi/3)=-1». அச்சிட்ட வலப்பக்கம் «2\cos(0)=2».")
           ],
-          b("For the stated root choices, the sum is", "குறிப்பிட்ட மூலத் தேர்வுகளுக்கு ஈவுகளின் கூடுதல்", r"2\cos(\alpha-\beta)")),
+          b("For the stated root choices, the sum is", "குறிப்பிட்ட மூலத் தேர்வுகளுக்கு ஈவுகளின் கூடுதல்", r"2\cos(\alpha-\beta)"),
+          assessmentHold=["en", "ta"]),
 
         q(8, "4-ii", 92, 98,
           [b("If «2\\cos\\alpha = x + \\dfrac{1}{x}» and «2\\cos\\beta = y + \\dfrac{1}{y}», show that «xy - \\dfrac{1}{xy} = 2i\\sin(\\alpha + \\beta)».",
@@ -91,7 +94,8 @@ def records():
               b(r"With «\alpha=\beta=\pi/3», «x=e^{i\pi/3}», and «y=e^{-i\pi/3}», the givens still hold. Then «xy=1» and the difference is zero. The printed right-hand side is «i\sqrt3».",
                 r"«\alpha=\beta=\pi/3», «x=e^{i\pi/3}», «y=e^{-i\pi/3}» ஆகியவையும் கொடுத்த நிபந்தனைகளை நிறைவு செய்கின்றன. அப்போது «xy=1»; வேறுபாடு பூச்சியம். அச்சிட்ட வலப்பக்கம் «i\sqrt3».")
           ],
-          b("For the stated root choices, the difference is", "குறிப்பிட்ட மூலத் தேர்வுகளுக்கு வேறுபாடு", r"2i\sin(\alpha+\beta)")),
+          b("For the stated root choices, the difference is", "குறிப்பிட்ட மூலத் தேர்வுகளுக்கு வேறுபாடு", r"2i\sin(\alpha+\beta)"),
+          assessmentHold=["en", "ta"]),
 
         q(8, "4-iii", 92, 98,
           [b("If «2\\cos\\alpha = x + \\dfrac{1}{x}» and «2\\cos\\beta = y + \\dfrac{1}{y}», show that «\\dfrac{x^m}{y^n} - \\dfrac{y^n}{x^m} = 2i\\sin(m\\alpha - n\\beta)».",
@@ -106,7 +110,8 @@ def records():
               b(r"Set «m=n=1» and «\alpha=\beta=\pi/3». The allowed roots «x=e^{i\pi/3}», «y=e^{-i\pi/3}» give a difference of «2i\sin(2\pi/3)=i\sqrt3». The printed right-hand side is zero.",
                 r"«m=n=1», «\alpha=\beta=\pi/3» என்க. அனுமதிக்கப்படும் மூலங்கள் «x=e^{i\pi/3}», «y=e^{-i\pi/3}» கொடுக்கும் வேறுபாடு «2i\sin(2\pi/3)=i\sqrt3». அச்சிட்ட வலப்பக்கம் பூச்சியம்.")
           ],
-          b("For the stated root choices, the difference is", "குறிப்பிட்ட மூலத் தேர்வுகளுக்கு வேறுபாடு", r"2i\sin(m\alpha-n\beta)")),
+          b("For the stated root choices, the difference is", "குறிப்பிட்ட மூலத் தேர்வுகளுக்கு வேறுபாடு", r"2i\sin(m\alpha-n\beta)"),
+          assessmentHold=["en", "ta"]),
 
         q(8, "4-iv", 92, 98,
           [b("If «2\\cos\\alpha = x + \\dfrac{1}{x}» and «2\\cos\\beta = y + \\dfrac{1}{y}», show that «x^m y^n + \\dfrac{1}{x^m y^n} = 2\\cos(m\\alpha + n\\beta)».",
@@ -121,7 +126,8 @@ def records():
               b(r"Set «m=n=1» and «\alpha=\beta=\pi/3». The allowed roots «x=e^{i\pi/3}», «y=e^{-i\pi/3}» give «xy=1» and the sum is 2. The printed right-hand side is «2\cos(2\pi/3)=-1».",
                 r"«m=n=1», «\alpha=\beta=\pi/3» என்க. அனுமதிக்கப்படும் மூலங்கள் «x=e^{i\pi/3}», «y=e^{-i\pi/3}» எனில் «xy=1»; கூடுதல் 2. அச்சிட்ட வலப்பக்கம் «2\cos(2\pi/3)=-1».")
           ],
-          b("For the stated root choices, the sum is", "குறிப்பிட்ட மூலத் தேர்வுகளுக்கு கூடுதல்", r"2\cos(m\alpha+n\beta)")),
+          b("For the stated root choices, the sum is", "குறிப்பிட்ட மூலத் தேர்வுகளுக்கு கூடுதல்", r"2\cos(m\alpha+n\beta)"),
+          assessmentHold=["en", "ta"]),
 
         q(8, "5", 92, 98,
           [b("Solve the equation «z^3 + 27 = 0».", "«z^3 + 27 = 0» என்ற சமன்பாட்டைத் தீர்க்க.")],
@@ -241,7 +247,7 @@ def records():
           [
               b("Multiply «z = 2\\sqrt{2}\\,e^{-i\\pi/4}» by «e^{i3\\pi/2}».",
                 "«z = 2\\sqrt{2}\\,e^{-i\\pi/4}»-ஐ «e^{i3\\pi/2}»-ஆல் பெருக்கவும்.",
-                r"z' = 2\sqrt{2}\,e^{i\left(-\frac{\\pi}{4} + \frac{3\pi}{2}\right)} = 2\sqrt{2}\,e^{\frac{i5\pi}{4}}")
+                r"z' = 2\sqrt{2}\,e^{i\left(-\frac{\pi}{4} + \frac{3\pi}{2}\right)} = 2\sqrt{2}\,e^{\frac{i5\pi}{4}}")
           ],
           [
               b("Notice «e^{i3\\pi/2} = -i», so in rectangular form «(2 - 2i)(-i) = -2 - 2i = 2\\sqrt{2}\\,e^{i5\\pi/4}».",
@@ -278,6 +284,7 @@ def records():
              "«z=1» எனில் «(1,0), (0,1), (1,1)» ஆகிய முனைப்புள்ளிகள் அரை சதுர அலகுப் பரப்புள்ள செங்கோண முக்கோணத்தைத் தருகின்றன. «z=0» எனில் மூன்று முனைகளும் ஒன்றுகின்றன. சூத்திரம் பூச்சியப் பரப்பைத் தருகிறது.")],
           b("Option (1), using the three vertices", "மூன்று முனைப்புள்ளிகளையும் பயன்படுத்தினால் முதல் தேர்வு", r"\frac{1}{2}|z|^2"),
           options=[b("«\\frac{1}{2}|z|^2»", "«\\frac{1}{2}|z|^2»"), b("«|z|^2»", "«|z|^2»"), b("«\\frac{3}{2}|z|^2»", "«\\frac{3}{2}|z|^2»"), b("«2|z|^2»", "«2|z|^2»")], correct=[1],
+          assessmentHold=source["3"]["assessmentHold"],
           figure={
               "src": "argand-area-triangle.svg",
               "placement": "quick",
@@ -479,7 +486,7 @@ def records():
              r"\omega^{2020} + \omega^{4040} = \omega^{3(673)+1} + \omega^{3(1346)+2} = \omega + \omega^2 = -1")],
           [b("Check both remainders after dividing the exponents by three.",
              "இரு அடுக்குகளையும் மூன்றால் வகுத்துக் கிடைக்கும் மீதிகளைச் சரிபார்க்கவும்.",
-             r"2020 \equiv 1 \pmod{3},\qquad 4040 \equiv 2 \pmod{3}")],
+             r"2020 \equiv 1 \pmod{3}", r"4040 \equiv 2 \pmod{3}")],
           b("Option (2): «-1»", "விடை (2): «-1»", r"-1"),
           options=[b("«-2»", "«-2»"), b("«-1»", "«-1»"), b("«1»", "«1»"), b("«2»", "«2»")], correct=[2]),
 

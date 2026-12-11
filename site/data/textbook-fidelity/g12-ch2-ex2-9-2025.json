@@ -9,6 +9,7 @@
       "sourcePdfPage": {"en": 101, "ta": 107},
       "printedPage": {"en": 93, "ta": 99},
       "pageImagesCompared": ["en", "ta"],
+      "assessmentHold": ["ta"],
       "sourceDiscrepancy": "The Tamil question prints only iz and z + iz, omitting z. Two vertices do not determine a triangle. The English prompt supplies all three vertices, yielding option 1 for nonzero z.",
       "disposition": "Retain the printed choices and the bilingual worked clarification. Keep the Tamil standard exercise unscored and exclude the item from shared bilingual INFINITY practice."
     }

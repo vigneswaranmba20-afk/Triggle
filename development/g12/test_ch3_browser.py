@@ -248,9 +248,15 @@ def check_source(page, source, lang, width, overflows):
                 expect(page.locator('.options button:disabled')).to_have_count(4)
             if (source['exercise'] == '5.6' and key == '6') or (source['exercise'] == '6.10' and key in {'3','4'}):
                 expect(page.locator('.options button:disabled')).to_have_count(4)
-            if source['exercise'] == '5.6' and key == '14':
-                choices.nth(2).tap()
-                expect(choices.nth(2)).to_have_class('good')
+            held_in_language = lang in evidence.get('assessmentHold', [])
+            if held_in_language:
+                expect(choices).to_have_count(4)
+                for choice in choices.all():
+                    expect(choice).to_be_disabled()
+            if source['exercise'] == '5.6' and key in ('14', '15') and not held_in_language:
+                correct_choice = choices.nth({'14': 2, '15': 0}[key])
+                correct_choice.tap()
+                expect(correct_choice).to_have_class('good')
             if source['exercise'] == '4.6' and key == '10':
                 for index in (0, 3):
                     choices.nth(index).tap()

@@ -1,6 +1,6 @@
 # SOCRATES XII · Final Convergence checkpoint
 
-**Partial draft.** The candidate adds 681 bilingual exercise overlays, including 472 in this continuation. Independent Tamil editorial approval, the remaining curriculum, and exact-commit release acceptance are pending.
+**Partial draft.** The candidate adds 751 bilingual exercise overlays, including 542 in this continuation. Independent Tamil editorial approval, the remaining curriculum, and exact-commit release acceptance are pending.
 
 The reconciled remote main was `73e29c371ef67020c7aa66bd5ac0bb89534b7ad1`. PRs #640 and #642–647 are merged. PR #641 was open, 83 commits behind main at intake, and had three review-only solutions. The three routes were recompiled from the pilot's existing authoring and checks against the canonical bank on current main. The stale PR was left open for provenance.
 
@@ -8,8 +8,8 @@ The reconciled remote main was `73e29c371ef67020c7aa66bd5ac0bb89534b7ad1`. PRs #
 
 | Chapter | Exercises | Worked examples | Existing exercise overlays preserved | Existing example overlays preserved | Candidate Exam and Detailed overlays | Routes without overlay |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 · Applications of Matrices and Determinants | 91 | 40 | 0 | 0 | 66 | 65 |
-| 2 · Complex Numbers | 112 | 36 | 0 | 0 | 60 | 88 |
+| 1 · Applications of Matrices and Determinants | 91 | 40 | 0 | 0 | 90 | 41 |
+| 2 · Complex Numbers | 112 | 36 | 0 | 0 | 106 | 42 |
 | 3 · Theory of Equations | 55 | 31 | 0 | 0 | 51 | 35 |
 | 4 · Inverse Trigonometric Functions | 81 | 29 | 0 | 0 | 80 | 30 |
 | 5 · Two Dimensional Analytical Geometry-II | 93 | 41 | 0 | 0 | 90 | 44 |
@@ -20,11 +20,11 @@ The reconciled remote main was `73e29c371ef67020c7aa66bd5ac0bb89534b7ad1`. PRs #
 | 10 · Ordinary Differential Equations | 107 | 30 | 0 | 0 | 106 | 31 |
 | 11 · Probability Distributions | 86 | 22 | 0 | 0 | 81 | 27 |
 | 12 · Discrete Mathematics | 75 | 19 | 0 | 0 | 73 | 21 |
-| **Total** | **1,096** | **467** | **321** | **219** | **681** | **342** |
+| **Total** | **1,096** | **467** | **321** | **219** | **751** | **272** |
 
-The 540 baseline routes include 539 unchanged data records and the original Exercise 6.1 Q9 pilot. The candidate has 1,221 routes with an overlay, including that pilot. The other 342 routes have canonical working and final answers. That count includes 248 worked examples, where the standing policy keeps new drafts private, and 94 exercise routes, including 17 evidence-based scoring holds.
+The 540 baseline routes include 539 unchanged data records and the original Exercise 6.1 Q9 pilot. The candidate has 1,291 routes with an overlay, including that pilot. The other 272 routes have canonical working and final answers. That count includes 248 worked examples, where the standing policy keeps new drafts private, and 24 exercise routes with documented scoring holds. All 1,072 eligible textbook exercise routes have bilingual overlays, including the existing baseline and original pilot.
 
-The inventory records 211 routes with canonical figures, 250 textbook MCQs with 32 held from mixed-language quiz scoring, and 298 exact whole-question ECHO mappings. The INFINITY register carries 34 authored lessons, 19 legacy concept routes, 80 mapped textbook sections, 11 introductory sections, and 143 authored conceptual MCQs. Exercises 9.8 and 9.9 retain their registered geometry. Exercise 2.2 places its two existing Argand plots at the plotting stage in both solution modes. [Exact route inventory](FINAL_CONVERGENCE_INVENTORY.json)
+The inventory records 211 routes with canonical figures, 250 textbook MCQs with 33 held from mixed-language quiz scoring, and 298 exact whole-question ECHO mappings. The INFINITY register carries 34 authored lessons, 19 legacy concept routes, 80 mapped textbook sections, 11 introductory sections, and 143 authored conceptual MCQs. Exercises 9.8 and 9.9 retain their registered geometry. Exercise 2.2 places its two existing Argand plots at the plotting stage in both solution modes. [Exact route inventory](FINAL_CONVERGENCE_INVENTORY.json)
 
 ## Sources and validation
 
@@ -103,7 +103,7 @@ Exercise 9.10 Q20 fails the original integral equation despite matching the equa
 
 Exercise 1.1 Q15 retains the repeated Tamil source matrix. Exercise 2.2 Q3 explains the real-domain assumption in both languages. In Exercise 10.8 Q7(ii), exact evaluation gives about 51.89 minutes, while both printed keys give 51.91 minutes. Q8 retains the printed rounding and gives the more precise values in the worked solution.
 
-The review build includes 48 independent practice pairs across all 12 chapters. Each uses an existing question from the checked 2025 edition, supplies two bilingual hints and a paper self-check, and reveals the canonical solution only after the learner opens it. The pairs are held from production. The attached route inventory records the count per chapter. Further defensible pair selection, concept coverage, original visuals and MCQ work remain open.
+The review build includes 48 independent practice pairs, four per chapter. Each uses an existing question from the checked 2025 edition, supplies two bilingual hints and a paper self-check, and reveals the canonical solution only after the learner opens it. The pairs are held from production. The attached route inventory records the count per chapter. The concept and MCQ updates use the same protected review build.
 
 ## Latest continuation
 
@@ -149,7 +149,7 @@ Exercise 5.2 Q1(ii), Q1(iv), and Q3(iii) accept any valid derivation and teach t
 
 Exercise 5.3 Q2 explains the empty real locus and the equivalent qualified imaginary-circle classification. Both published keys use the unqualified circle label.
 
-## Current review batch
+## Prior review batch
 
 | Exercise | New bilingual overlays |
 | --- | ---: |
@@ -180,7 +180,23 @@ Exercise 1.7 preserves the printed Tamil wording on the trivial solution and exp
 
 Exercise 5.6 keeps Q6 unscored in both languages because the printed rectangle has unequal sides and no inscribed circle. The displayed hyperbola in Q14 and the keyed circle in Q15 retain their English choices. The Tamil wording for each names a different conic and is held from scoring in that language. All seven verified ECHO occurrences are preserved.
 
-Continue from `routesWithoutOverlay` in the inventory using the same isolated CONVERGENCE procedure. The Chapter 9–12 exercise inventory is covered by overlays or explicit holds. The remaining exercise coverage is in Chapters 1–5. Continue the required visual assessment, source comparison, independent practice, concepts, MCQs and examination review for all remaining routes. [Essential PRISM backlog](FINAL_CONVERGENCE_PRISM_BACKLOG.md)
+## Exercise coverage closure
+
+| Exercise | New bilingual overlays | Scoring holds added |
+| --- | ---: | --- |
+| 1.8 | 24 | Q1 in both languages |
+| 2.7 | 11 | Q3(ii) in both languages |
+| 2.8 | 11 | Four parts of Q4 in both languages |
+| 2.9 | 24 | Q3 in Tamil |
+| **Total** | **70** | **Seven routes** |
+
+The assembly preserves every earlier overlay record and the standalone Exercise 6.1 pilot. It reconciles all 1,096 canonical exercise routes. The nine reverified ECHO bindings preserve their student-facing dates, exact status and whole-question mark totals. The signed input fingerprints track the exact source prompts. The completed exercise inventory retains the 24 documented scoring holds and all corresponding worked explanations.
+
+Exercise 1.8 Q1 has no uniquely determined matrix order. Q22 keeps both mathematically valid choices. Exercise 2.7 Q3(ii) retains the printed modulo-two-pi assertion and shows its counterexample together with the valid modulo-pi result. Exercise 2.8 Q4 retains the four printed identities and explains the missing sign conditions. Exercise 2.9 Q3 keeps its verified English option. The Tamil question omits a vertex and remains unscored. Q8 checks the English minimum and Tamil maximum separately.
+
+The refreshed INFINITY bank scores 217 textbook items and keeps 33 out of mixed-language scoring. All 146 original conceptual MCQs remain available in the review build. The exercise candidate is staged for protected exact-commit validation and independent Tamil editorial review.
+
+The remaining 248 canonical worked-example routes lack new student overlays. Their separate authoring and review remain governed by the repository’s private worked-example policy. Essential video topics are recorded in the existing backlog. [Essential PRISM backlog](FINAL_CONVERGENCE_PRISM_BACKLOG.md)
 
 ## Access and release
 
