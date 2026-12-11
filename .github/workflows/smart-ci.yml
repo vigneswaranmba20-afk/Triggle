@@ -176,6 +176,7 @@ jobs:
       - run: echo "LANE_STARTED_MS=$(date +%s%3N)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
@@ -215,6 +216,7 @@ jobs:
       - run: echo "LANE_STARTED_MS=$(date +%s%3N)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
@@ -278,7 +280,7 @@ jobs:
         run: test "$PLAN" = success
       - uses: actions/checkout@v4
         with:
-          fetch-depth: ${{ needs.plan.outputs.targeted == 'true' && '0' || '1' }}
+          fetch-depth: 0
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
