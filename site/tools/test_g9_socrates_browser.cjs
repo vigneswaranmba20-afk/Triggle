@@ -18,7 +18,7 @@ vm.runInContext(fs.readFileSync(path.join(site,'data/g9-independent-practice.js'
 const pairs = Object.values(context.window.TriggleG9IndependentPractice);
 const widths = [320,360,390,412];
 const representative = [
-  'g9-ch1-ex1.7-q1','c9-1-example-1-22','c9-2-example-2-3','g9-ch4-ex4.6-q2','c9-5-example-5-3',
+  'g9-ch1-ex1.7-q1','c9-1-example-1-22','c9-2-example-2-3','c9-3-example-3-47','g9-ch4-ex4.6-q2','c9-5-example-5-3',
 ];
 const tamil = /\p{Script=Tamil}/u;
 const engine = process.argv.includes('--webkit') ? 'webkit' : 'chromium';

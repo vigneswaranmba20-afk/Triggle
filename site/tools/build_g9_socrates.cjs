@@ -51,6 +51,7 @@ const examplesChecked = {
     'இரு பின்னங்களையும் ஒரே பகுதியுடன் சரிபாருங்கள். 27 × 37 = 999, 59 = 2 × 27 + 5. இரண்டாவது எண்ணின் சுழல் பகுதி 5 × 37 = 185 என்பதிலிருந்து கிடைக்கிறது.'),
   'c9-3-example-3-1': bi('Check the leading term: 6ab⁸ has total exponent 1 + 8 = 9. The next largest total is 2 + 3 + 2 = 7, so no other term can raise or cancel the degree of 9.',
     'மிக உயர்ந்த படியுள்ள உறுப்பைச் சரிபாருங்கள். 6ab⁸-இன் அடுக்குகளின் கூடுதல் 1 + 8 = 9. அடுத்த பெரிய கூடுதல் 2 + 3 + 2 = 7. எனவே 9 என்ற படி மாறாது.'),
+  'c9-3-example-3-47': null,
   'c9-4-example-4-1': bi('The two bisected angles still add to half of 180°, which is 90°. The three angles in triangle APB therefore add to 90° + 90° = 180°.',
     'இருசமவெட்டிகளால் கிடைத்த இரு கோணங்களின் கூடுதல் 180°-இன் பாதியான 90°. எனவே APB முக்கோணத்தின் மூன்று கோணங்களின் கூடுதல் 90° + 90° = 180°.'),
   'c9-5-example-5-3': bi('Check the four plotted points in order. The horizontal sides span 4 units, the vertical sides span 3 units, and horizontal and vertical sides meet at right angles.',
@@ -214,7 +215,7 @@ function exerciseCheck(item,task) {
 function visualFor(item, source) {
   const {id, exercise, q, diagram, figureSrc, geometryConstruction} = item;
   const figure = Boolean(figureSrc || diagram?.kind || source?.hasFigure || geometryConstruction);
-  const draw = /\b(?:draw|construct|solve graphically|graphical method)\b|\bplot\s+(?:the|each|these)\b|\b(?:represent|mark)\b.*\bnumber line\b|\busing Venn diagrams\b/i.test(q.en);
+  const draw = /\b(?:draw|construct|solve graphically|graphical method|method of graph)\b|\bplot\s+(?:the|each|these)\b|\b(?:represent|mark)\b.*\bnumber line\b|\busing Venn diagrams\b/i.test(q.en);
   if (geometryConstruction) return {classification:'V4',exam:2,detailed:'plan'};
   if (required.has(id)) return {classification:'V4',exam:id.startsWith('g9-ch4-ex4.6-')?2:1,detailed:'plan'};
   if (essential.has(id)) return {classification:'V3',exam:1,detailed:'plan'};
@@ -343,6 +344,10 @@ function build() {
       ...(tasks.length?{tasks:tasks.map(task=>task.id),sourceEvidence:inherited?'inherited-aegis':null}:{}),
       ...(reason?{reason}:{}),
       ...(status==='candidate'?{recordSha256:hashRecord(item),visual:visual.classification,score}:{}),
+      ...(status==='candidate'&&visual.classification!=='V0'?{figure:{
+        ref:item.id,exam:visual.exam,detailed:visual.detailed,given:Boolean(visual.given),
+        ...(item.figureSrc?{src:item.figureSrc,...(item.figureSrcTa?{srcTa:item.figureSrcTa}:{})}:{}),
+      }}:{}),
     });
   }
   for (const id of candidate.keys()) assert(rows.some(row=>row.id===id),id);
