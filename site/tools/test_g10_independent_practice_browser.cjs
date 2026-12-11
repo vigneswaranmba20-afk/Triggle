@@ -124,8 +124,11 @@ async function checkPair(page, base, pair, lang, enlarged = false) {
   }
   if (enlarged) await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
   const hint = page.locator('#g10PracticeHint');
-  await page.keyboard.press('Tab');
-  await hint.focus();
+  await page.locator('#quickSolutionAction').focus();
+  for (let remaining = 4; remaining > 0; remaining--) {
+    await page.keyboard.press('Tab');
+    if (await hint.evaluate(node => node === document.activeElement)) break;
+  }
   assert.equal(await hint.evaluate(node => node === document.activeElement &&
     node.matches(':focus-visible') && getComputedStyle(node).outlineStyle !== 'none'), true, `${tag} keyboard focus`);
   for (const [idx, clue] of hints.entries()) {
