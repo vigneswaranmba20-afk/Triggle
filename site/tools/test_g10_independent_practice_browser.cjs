@@ -116,11 +116,6 @@ async function checkPair(page, base, pair, lang, enlarged = false) {
     const description = await graphic.getAttribute('aria-label');
     assert.match(description, /FED/);
     if (lang === 'ta') assert.match(description, tamil, tag);
-    await page.locator('#inlineFigureOpen').click();
-    assert.equal(await page.locator('#diagramCompare').isVisible(), false, `${tag} modal keeps answer unrevealed`);
-    assert.equal(await page.locator('#diagramCompareAnswer').textContent(), '', tag);
-    await page.locator('#closeDiagram').click();
-    await page.waitForFunction(() => document.activeElement?.id === 'inlineFigureOpen');
   }
   if (enlarged) await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
   const hint = page.locator('#g10PracticeHint');
@@ -129,8 +124,13 @@ async function checkPair(page, base, pair, lang, enlarged = false) {
     await page.keyboard.press('Tab');
     if (await hint.evaluate(node => node === document.activeElement)) break;
   }
-  assert.equal(await hint.evaluate(node => node === document.activeElement &&
-    node.matches(':focus-visible') && getComputedStyle(node).outlineStyle !== 'none'), true, `${tag} keyboard focus`);
+  const focus = await hint.evaluate(node => ({
+    active: document.activeElement?.id,
+    visible: node.matches(':focus-visible'),
+    outline: getComputedStyle(node).outlineStyle,
+  }));
+  assert.equal(focus.active, 'g10PracticeHint', `${tag} hint reachable by Tab`);
+  assert.ok(focus.visible && focus.outline !== 'none', `${tag} visible focus outline ${JSON.stringify(focus)}`);
   for (const [idx, clue] of hints.entries()) {
     await hint.press('Enter');
     assert.equal(await page.locator('#g10PracticeHints li').count(), idx + 1, tag);
@@ -138,6 +138,17 @@ async function checkPair(page, base, pair, lang, enlarged = false) {
   }
   assert.equal(await hint.getAttribute('aria-disabled'), 'true');
   await checkLayout(page, tag);
+  if (givenFigure) {
+    await page.locator('#inlineFigureOpen').click();
+    assert.equal(await page.locator('#diagramCompare').isVisible(), false, `${tag} modal keeps answer unrevealed`);
+    assert.equal(await page.locator('#diagramCompareAnswer').textContent(), '', tag);
+    await page.locator('#figureDialog').evaluate(dialog => {
+      dialog.addEventListener('close', () => { dialog.dataset.practiceTestClosed = 'true'; }, { once: true });
+    });
+    await page.locator('#closeDiagram').click();
+    await page.waitForFunction(() => document.getElementById('figureDialog').dataset.practiceTestClosed === 'true' &&
+      document.activeElement?.id === 'inlineFigureOpen');
+  }
   const options = page.locator('.triggle-mcq-btn');
   if (response === 'mcq') {
     const key = await page.evaluate(id => window.TRIGGLE_CLASSES[10].items.find(item => item.id === id).correctIndex, target);
