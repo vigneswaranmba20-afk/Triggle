@@ -260,7 +260,7 @@ def run(build,shots):
             assert feedback.evaluate("""e=>e.getAnimations({subtree:true}).length===0
                 && getComputedStyle(e,'::after').animationName==='none'""")
             held = [
-                'g12-ch1-ex1.8-q1', 'g12-ch3-ex3.7-q6', 'g12-ch3-ex3.7-q7', 'g12-ch3-ex3.7-q8',
+                'g12-ch1-ex1.8-q1', 'g12-ch3-ex3.7-q7', 'g12-ch3-ex3.7-q8',
                 'g12-ch6-ex6.10-q7', 'g12-ch7-ex7.10-q5', 'g12-ch8-ex8.8-q8',
                 'g12-ch11-ex11.6-q11',
             ]

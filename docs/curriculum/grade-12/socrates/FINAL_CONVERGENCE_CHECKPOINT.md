@@ -1,6 +1,6 @@
 # SOCRATES XII · Final Convergence checkpoint
 
-**Partial draft.** The candidate adds 996 bilingual overlays, including 751 exercise routes and 245 worked examples. Exact-commit validation and release acceptance are pending.
+**Original convergence batch.** The release added 996 bilingual overlays, including 751 exercise routes and 245 worked examples. The table records that batch. The subsequent exercise scoring audit records five additional verified scoring changes and the current language-specific holds. [Exercise scoring audit](EXERCISE_SCORING_AUDIT.md)
 
 The reconciled remote main was `73e29c371ef67020c7aa66bd5ac0bb89534b7ad1`. PRs #640 and #642–647 are merged. PR #641 was open, 83 commits behind main at intake, and had three review-only solutions. The three routes were recompiled from the pilot's existing authoring and checks against the canonical bank on current main. The stale PR was left open for provenance.
 

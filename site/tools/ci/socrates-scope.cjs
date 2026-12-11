@@ -15,7 +15,8 @@ const MAX_CHANGED = 80;
 const records = JSON.parse(execFileSync('python3',
   ['development/g12/socrates_inventory.py'],
   {cwd:root,encoding:'utf8',maxBuffer:8*1024*1024,timeout:30000}));
-const validKeys = new Set(Object.keys(records).filter(id=>id!==pilot && !records[id].assessmentHold));
+const validKeys = new Set(Object.keys(records).filter(id=>id!==pilot &&
+  (!records[id].assessmentHold || records[id].assessmentOverlay)));
 const groups = {};
 for (const id of validKeys) {
   const r=records[id];

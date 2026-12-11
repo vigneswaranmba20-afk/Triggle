@@ -168,8 +168,16 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
     if page.locator("html").get_attribute("lang") != language:
         page.locator("#language").tap()
     expect(page.locator("html")).to_have_attribute("lang", language)
+    held = row.get("assessmentHold", [])
     panel = page.locator(".vp-panel")
     toggle = page.locator(".vp-toggle")
+    if language in held:
+        expect(toggle).to_have_count(0)
+        expect(page.locator(".assessment-hold")).to_be_visible()
+        expect(page.locator("#deep")).to_be_visible()
+        expect(page.locator(".answer")).to_be_visible()
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (rid, language, width)
+        return
     expect(toggle).to_be_visible()
     if panel.get_attribute("data-mode") != "exam":
         toggle.locator('[data-mode="exam"]').tap()
@@ -247,7 +255,11 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
         assert not overflow, (rid, language, width, mode, overflow)
     # Repeatedly changing language must not reset the selected study mode.
     page.locator("#language").tap()
-    expect(panel).to_have_attribute("data-mode", "detailed")
+    if held:
+        expect(toggle).to_have_count(0)
+        expect(page.locator(".assessment-hold")).to_be_visible()
+    else:
+        expect(panel).to_have_attribute("data-mode", "detailed")
     page.locator("#language").tap()
     expect(panel).to_have_attribute("data-mode", "detailed")
     toggle.locator('[data-mode="exam"]').tap()
@@ -295,6 +307,9 @@ def browser_at_width(url, rows, data, ids, width, screenshots):
             page.wait_for_function("navigator.serviceWorker.controller !== null", timeout=20000)
             page.evaluate("id => location.hash = id", ids[-1])
             expect(page.locator("main")).to_have_attribute("data-route", ids[-1])
+            if page.locator("html").get_attribute("lang") in rows[ids[-1]].get("assessmentHold", []):
+                page.locator("#language").tap()
+            expect(page.locator(".vp-toggle")).to_be_visible()
             context.set_offline(True)
             try:
                 page.reload(wait_until="domcontentloaded")

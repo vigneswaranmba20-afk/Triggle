@@ -87,7 +87,8 @@
       "sourceDiscrepancy": "English specifies surface area. Tamil specifies its rate of change. The shared printed key gives the constant negative radius rate obtained from the English wording.",
       "assessmentHold": [
         "ta"
-      ]
+      ],
+      "assessmentOverlay": true
     }
   }
 }

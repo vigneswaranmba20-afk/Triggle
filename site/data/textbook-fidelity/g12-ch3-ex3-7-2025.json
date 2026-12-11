@@ -266,10 +266,10 @@
         }
       ],
       "sourceDiscrepancy": "Key includes repeated roots at |k| = 6.",
-      "assessmentHold": [
-        "en",
-        "ta"
-      ]
+      "assessmentNote": {
+        "en": "Count repeated roots with their multiplicities, as in the textbook’s root-count convention.",
+        "ta": "பாடநூல் மரபுப்படி, மீண்டும் வரும் மூலங்களை அவற்றின் மடங்குடன் எண்ணுக."
+      }
     },
     "7": {
       "enPage": 128,
