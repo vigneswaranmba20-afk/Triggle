@@ -19907,7 +19907,7 @@ window.SocratesGrade12 = {
         "en": "Separate the tangent cube from the bounded terms.",
         "ta": "வரம்புடைய உறுப்புகளிலிருந்து டேன்ஜென்ட்டின் மூன்றாம் அடுக்கைப் பிரிக்கவும்.",
         "math": [
-          "f(x)=\\tan^3x+g(x),\\quad g(x)=x^5+x\\cos x+1"
+          "\\begin{aligned}f(x)&=\\tan^3x+g(x)\\\\g(x)&=x^5+x\\cos x+1\\end{aligned}"
         ]
       },
       {
@@ -20012,7 +20012,7 @@ window.SocratesGrade12 = {
         "en": "Reflect the sine ratio and average the weights.",
         "ta": "சைன் விகிதத்தைப் பிரதிபலித்து எடைகளின் சராசரியை எடுக்கவும்.",
         "math": [
-          "h(x)=\\dfrac{\\sin x}{1+\\sin x},\\quad h(\\pi-x)=h(x)",
+          "\\begin{aligned}h(x)&=\\dfrac{\\sin x}{1+\\sin x}\\\\h(\\pi-x)&=h(x)\\end{aligned}",
           "2I=\\int_0^\\pi[x+(\\pi-x)]h(x)\\,dx"
         ]
       },
@@ -20215,7 +20215,7 @@ window.SocratesGrade12 = {
         "en": "Reflect the angle and simplify the paired reciprocal.",
         "ta": "கோணத்தைப் பிரதிபலித்து இணைத் தலைகீழியை எளிமையாக்குக.",
         "math": [
-          "a=\\sqrt{\\tan x}>0,\\quad \\sqrt{\\tan(\\pi/2-x)}=\\dfrac1a",
+          "\\begin{aligned}a&=\\sqrt{\\tan x}>0\\\\\\sqrt{\\tan(\\pi/2-x)}&=\\dfrac1a\\end{aligned}",
           "\\dfrac1{1+a}+\\dfrac1{1+1/a}=1"
         ]
       },
@@ -21081,6 +21081,416 @@ window.SocratesGrade12 = {
       }
     ]
   },
+  "g12-ch9-ex9.8-q1": {
+    "diagram": null,
+    "planEn": "Rewrite the line as «y=\\dfrac32(x+2)». It lies below the horizontal axis to the left of the crossing and above it to the right. Reverse the sign of the first integral so each area contribution is positive.",
+    "checkEn": "The two pieces are right triangles. Their bases are one and three, and their heights are three halves and nine halves respectively. The sum of their areas agrees with the integral.",
+    "planTa": "கோட்டை «y=\\dfrac32(x+2)» என எழுதுக. சந்திப்புக்கு இடப்புறம் கோடு கிடைமட்ட அச்சுக்குக் கீழும், வலப்புறம் அச்சுக்கு மேலும் உள்ளது. இரு பரப்புகளும் நேர்மமாக இருக்க முதல் தொகையீட்டின் குறியை மாற்றுக.",
+    "checkTa": "இரு பகுதிகளும் செங்கோண முக்கோணங்கள். அவற்றின் அடிப்பக்கங்கள் 1, 3. உயரங்கள் முறையே மூன்றின் அரைப்பங்கும் ஒன்பதின் அரைப்பங்கும். அவற்றின் பரப்புகளின் கூட்டுத்தொகை தொகையீட்டுடன் பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the height and its zero.",
+        "ta": "உயரத்தையும் அது பூச்சியமாகும் இடத்தையும் காண்க.",
+        "math": [
+          "y=\\dfrac32(x+2)",
+          "y=0\\Rightarrow x=-2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Split at the crossing and use positive heights.",
+        "ta": "சந்திப்பில் பிரித்து நேர்ம உயரங்களைப் பயன்படுத்துக.",
+        "math": [
+          "\\begin{aligned}A={}&-\\int_{-3}^{-2}\\dfrac32(x+2)\\,dx\\\\&+\\int_{-2}^{1}\\dfrac32(x+2)\\,dx\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate and add the two contributions.",
+        "ta": "இரு பங்களிப்புகளையும் மதிப்பிட்டுக் கூட்டுக.",
+        "math": [
+          "F(x)=\\dfrac34(x+2)^2",
+          "A=\\dfrac34+\\dfrac{27}4=\\boxed{\\dfrac{15}2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.8-q10": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Solving «\\begin{aligned}6x&=16-x^2\\\\(x-2)(x+8)&=0\\end{aligned}» gives one root outside the real parabola. The sketch shows that the parabola bounds the upper half up to the remaining root, and the circle bounds it after that point. Reflection across the axis accounts for the lower half.",
+    "checkEn": "Doubling the area above the axis gives the full right-hand circular cap. The parabolic contribution also includes the reflected lower half. The two contributions fill the overlap.",
+    "planTa": "«\\begin{aligned}6x&=16-x^2\\\\(x-2)(x+8)&=0\\end{aligned}» என்ற சமன்பாட்டின் ஒரு மூலம் மெய்ப் பரவளையத்திற்கு வெளியே உள்ளது. எஞ்சிய மூலம் வரை மேல் பாதியைப் பரவளையம் வரம்பிடுகிறது. அதற்குப் பிறகு வட்டம் வரம்பிடுவதைப் படம் காட்டுகிறது. அச்சைப் பொறுத்துப் பிரதிபலித்தால் கீழ் பாதி கிடைக்கும்.",
+    "checkTa": "அச்சுக்கு மேலுள்ள வட்டப் பகுதியின் பரப்பை இரட்டிப்பாக்கினால் வட்டத்தின் வலப்புறத் துண்டின் முழுப் பரப்பு கிடைக்கிறது. பரவளையப் பங்களிப்பிலும் பிரதிபலித்த கீழ்ப் பாதி சேர்கிறது. இரு பகுதிகளும் பொதுப் பகுதியை நிரப்புகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the real intersections and the split point.",
+        "ta": "மெய்ச் சந்திப்புகளையும் பிரிப்புப் புள்ளியையும் காண்க.",
+        "math": [
+          "\\begin{aligned}6x&=16-x^2\\\\(x-2)(x+8)&=0\\end{aligned}",
+          "x=2,\\quad y=\\pm2\\sqrt3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the smaller height and double by symmetry.",
+        "ta": "குறைந்த உயரத்தைப் பயன்படுத்திச் சமச்சீரால் இரட்டிப்பாக்குக.",
+        "math": [
+          "\\begin{aligned}A={}&2\\int_0^2\\sqrt{6x}\\,dx\\\\&+2\\int_2^4\\sqrt{16-x^2}\\,dx\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the contribution from the parabola.",
+        "ta": "பரவளையத்தின் பங்களிப்பை மதிப்பிடுக.",
+        "math": [
+          "2\\int_0^2\\sqrt{6x}\\,dx=\\dfrac{16\\sqrt3}{3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use a sine substitution for the circle part.",
+        "ta": "வட்டப் பகுதிக்குச் சைன் பிரதியீட்டைப் பயன்படுத்துக.",
+        "math": [
+          "x=4\\sin t,\\quad t\\in\\left[\\dfrac\\pi6,\\dfrac\\pi2\\right]",
+          "\\begin{aligned}B&=32\\int_{\\pi/6}^{\\pi/2}\\cos^2t\\,dt\\\\&=\\left[16t+8\\sin(2t)\\right]_{\\pi/6}^{\\pi/2}\\\\&=\\dfrac{16\\pi}{3}-4\\sqrt3\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the two contributions.",
+        "ta": "இரு பங்களிப்புகளையும் கூட்டுக.",
+        "math": [
+          "A=\\boxed{\\dfrac{16\\pi+4\\sqrt3}{3}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.8-q2": {
+    "diagram": null,
+    "planEn": "Use horizontal strips, so the distance to the vertical axis is the absolute value of «x=\\dfrac{y-1}{2}». The horizontal coordinate changes sign at height one. Split the integral there.",
+    "checkEn": "Both pieces are right triangles with vertical base two and horizontal height one.",
+    "planTa": "கிடைமட்டத் துண்டுகளைப் பயன்படுத்துக. செங்குத்து அச்சிலிருந்து உள்ள தொலைவு «x=\\dfrac{y-1}{2}» என்பதன் தனிமதிப்பு. உயரம் 1-இல் கிடைமட்ட ஆயத்தொலைவின் குறி மாறுகிறது. அங்கு தொகையீட்டைப் பிரிக்கவும்.",
+    "checkTa": "இரு பகுதிகளும் செங்கோண முக்கோணங்கள். ஒவ்வொன்றின் செங்குத்து அடிப்பக்கம் 2, கிடைமட்ட உயரம் 1.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Solve for the horizontal coordinate.",
+        "ta": "கிடைமட்ட ஆயத்தொலைவைக் காண்க.",
+        "math": [
+          "x=\\dfrac{y-1}{2}",
+          "x=0\\Rightarrow y=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use positive widths on both sides of the axis.",
+        "ta": "அச்சின் இருபுறமும் நேர்ம அகலங்களைப் பயன்படுத்துக.",
+        "math": [
+          "\\begin{aligned}A={}&\\int_{-1}^{1}\\dfrac{1-y}{2}\\,dy\\\\&+\\int_{1}^{3}\\dfrac{y-1}{2}\\,dy\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the two equal areas.",
+        "ta": "சமமான இரு பரப்புகளையும் கூட்டுக.",
+        "math": [
+          "A=1+1=\\boxed{2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.8-q3": {
+    "diagram": null,
+    "planEn": "The product in «f(x)=x^2-x-2=(x+1)(x-2)» gives both zeros. The factors have opposite signs only between the zeros. The area uses the opposite of the signed integral on that middle interval.",
+    "checkEn": "Differentiate the primitive to recover the quadratic height. The middle signed integral is negative, so its magnitude contributes nine halves.",
+    "planTa": "«f(x)=x^2-x-2=(x+1)(x-2)» என்ற பெருக்கல் வடிவம் இரு பூச்சியங்களையும் தருகிறது. பூச்சியங்களுக்கு இடையில் மட்டும் காரணிகளுக்கு எதிரெதிர் குறிகள் உள்ளன. அந்நடுப் பகுதியில் குறியுடனான தொகையீட்டின் எதிர்மதிப்பைப் பரப்பாக எடுத்துக்கொள்க.",
+    "checkTa": "எதிர்வகைக்கெழுவை வகையிட்டால் இருபடி உயரச் சார்பு மீண்டும் கிடைக்கும். நடுப்பகுதியின் குறியுடனான தொகையீடு எதிர்மம். அதன் தனிமதிப்பான ஒன்பதின் அரைப்பங்கு பரப்பில் சேர்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Factor the height to find both crossings.",
+        "ta": "இரு சந்திப்புகளையும் காண உயரத்தைக் காரணிப்படுத்துக.",
+        "math": [
+          "f(x)=x^2-x-2=(x+1)(x-2)",
+          "f(x)=0\\Rightarrow x=-1,\\quad x=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Split at the two crossings and reverse the middle sign.",
+        "ta": "இரு சந்திப்புகளிலும் பிரித்து நடுப்பகுதியின் குறியை மாற்றுக.",
+        "math": [
+          "\\begin{aligned}A={}&\\int_{-3}^{-1}f(x)\\,dx-\\int_{-1}^{2}f(x)\\,dx\\\\&+\\int_{2}^{3}f(x)\\,dx\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the primitive and add the positive areas.",
+        "ta": "எதிர்வகைக்கெழுவைப் பயன்படுத்தி நேர்மப் பரப்புகளைக் கூட்டுக.",
+        "math": [
+          "F(x)=\\dfrac{x^3}{3}-\\dfrac{x^2}{2}-2x",
+          "A=\\dfrac{26}3+\\dfrac92+\\dfrac{11}6=\\boxed{15}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.8-q4": {
+    "diagram": null,
+    "planEn": "The vertical gap «\\begin{aligned}d(x)&=(2x+5)-(x^2-2x)\\\\&=9-(x-2)^2\\end{aligned}» is nonnegative between the two crossings. The line is therefore the upper boundary. Measure horizontal position from the midpoint to make the integration limits symmetric.",
+    "checkEn": "The shifted height is even. Doubling the positive-half integral gives the same area as integrating over both halves.",
+    "planTa": "«\\begin{aligned}d(x)&=(2x+5)-(x^2-2x)\\\\&=9-(x-2)^2\\end{aligned}» என்ற செங்குத்து உயர வேறுபாடு இரு சந்திப்புகளுக்கு இடையே குறையெண்ணல்ல. எனவே கோடே மேல் எல்லை. எல்லைகள் சமச்சீராகக் கிடைமட்ட இடத்தை நடுப்புள்ளியிலிருந்து அளவிடுக.",
+    "checkTa": "இடமாற்றிய உயரம் இரட்டைச் சார்பு. நேர்மப் பாதியின் தொகையீட்டை இரட்டிப்பாக்கினால் இரு பாதிகளின் மொத்தப் பரப்பு கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract the parabola from the line and solve for the crossings.",
+        "ta": "கோட்டிலிருந்து பரவளையத்தைக் கழித்துச் சந்திப்புகளைக் காண்க.",
+        "math": [
+          "\\begin{aligned}d(x)&=(2x+5)-(x^2-2x)\\\\&=9-(x-2)^2\\end{aligned}",
+          "d(x)=0\\Rightarrow x=-1,\\quad x=5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Shift the variable to obtain symmetric limits.",
+        "ta": "எல்லைகள் சமச்சீராக மாறியை இடமாற்றுக.",
+        "math": [
+          "\\begin{aligned}u&=x-2\\\\A&=\\int_{-3}^{3}(9-u^2)\\,du\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the polynomial integral.",
+        "ta": "பல்லுறுப்புக்கோவைத் தொகையீட்டை மதிப்பிடுக.",
+        "math": [
+          "\\begin{aligned}A&=\\left[9u-\\dfrac{u^3}{3}\\right]_{-3}^{3}\\\\&=54-18=\\boxed{36}\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.8-q5": {
+    "diagram": null,
+    "planEn": "Use «\\sin x=\\cos x\\Rightarrow x=\\dfrac\\pi4» to split the interval. Cosine starts above sine, and sine is above cosine after the only crossing before pi. For each strip, subtract the lower height from the upper height.",
+    "checkEn": "The same primitive can be used for both contributions by reversing its sign on the second interval.",
+    "planTa": "«\\sin x=\\cos x\\Rightarrow x=\\dfrac\\pi4» என்பதைக் கொண்டு இடைவெளியைப் பிரிக்கவும். தொடக்கத்தில் கொசைன் சைனுக்கு மேலே உள்ளது. பைக்கு முன் உள்ள ஒரே சந்திப்புக்குப் பிறகு சைன் மேலே உள்ளது. ஒவ்வொரு துண்டிலும் மேல் உயரத்திலிருந்து கீழ் உயரத்தைக் கழிக்கவும்.",
+    "checkTa": "இரண்டாம் இடைவெளியில் குறியை மாற்றினால் அதே எதிர்வகைக்கெழுவை இரு பங்களிப்புகளுக்கும் பயன்படுத்தலாம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Locate the sine and cosine crossing.",
+        "ta": "சைனும் கொசைனும் சந்திக்கும் இடத்தைக் காண்க.",
+        "math": [
+          "\\sin x=\\cos x\\Rightarrow x=\\dfrac\\pi4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the lower curve on each interval.",
+        "ta": "ஒவ்வோர் இடைவெளியிலும் கீழ் வளைவரையைக் கழிக்கவும்.",
+        "math": [
+          "\\begin{aligned}A={}&\\int_0^{\\pi/4}(\\cos x-\\sin x)\\,dx\\\\&+\\int_{\\pi/4}^{\\pi}(\\sin x-\\cos x)\\,dx\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the two pieces and add.",
+        "ta": "இரு பகுதிகளையும் மதிப்பிட்டுக் கூட்டுக.",
+        "math": [
+          "\\begin{aligned}F(x)&=\\sin x+\\cos x\\\\F^{\\prime}(x)&=\\cos x-\\sin x\\end{aligned}",
+          "A=(\\sqrt2-1)+(1+\\sqrt2)=\\boxed{2\\sqrt2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.8-q6": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "The branches meet at «\\begin{aligned}\\tan x=\\cot x&\\Rightarrow\\tan^2x=1\\\\x&=\\dfrac\\pi4,\\quad y=1\\end{aligned}». The sketch shows tangent going up from the horizontal axis to the crossing and cotangent coming down to the axis on the other side. Together with the axis they close the region.",
+    "checkEn": "Reflecting the first branch about the vertical line through the crossing gives the second. The two areas are equal. Each branch stays finite on the closed interval used for it.",
+    "planTa": "இரு கிளைகளும் «\\begin{aligned}\\tan x=\\cot x&\\Rightarrow\\tan^2x=1\\\\x&=\\dfrac\\pi4,\\quad y=1\\end{aligned}» என்ற புள்ளியில் சந்திக்கின்றன. படத்தில் டேன்ஜென்ட் கிடைமட்ட அச்சிலிருந்து சந்திப்புவரை ஏறுகிறது. மறுபுறம் கோடேன்ஜென்ட் அச்சுவரை இறங்குகிறது. இவை அச்சுடன் சேர்ந்து அரங்கை அடைக்கின்றன.",
+    "checkTa": "சந்திப்பு வழியாகச் செல்லும் செங்குத்துக் கோட்டைப் பொறுத்து முதல் கிளையைப் பிரதிபலித்தால் இரண்டாம் கிளை கிடைக்கும். இரு பரப்புகளும் சமம். பயன்படுத்தப்படும் மூடிய இடைவெளியில் ஒவ்வொரு கிளையும் முடிவுறு மதிப்புகளைக் கொண்டுள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Locate the crossing of the upper branches.",
+        "ta": "மேல் எல்லையாகும் கிளைகளின் சந்திப்பைக் காண்க.",
+        "math": [
+          "\\begin{aligned}\\tan x=\\cot x&\\Rightarrow\\tan^2x=1\\\\x&=\\dfrac\\pi4,\\quad y=1\\end{aligned}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Use the lower curve above the axis on each piece.",
+        "ta": "ஒவ்வொரு பகுதியிலும் அச்சுக்கு மேலுள்ள கீழ் வளைவரையைப் பயன்படுத்துக.",
+        "math": [
+          "\\begin{aligned}A={}&\\int_0^{\\pi/4}\\tan x\\,dx\\\\&+\\int_{\\pi/4}^{\\pi/2}\\cot x\\,dx\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate using the two logarithmic primitives.",
+        "ta": "இரு மடக்கை எதிர்வகைக்கெழுக்களைக் கொண்டு மதிப்பிடுக.",
+        "math": [
+          "\\begin{aligned}A={}&[-\\ln(\\cos x)]_0^{\\pi/4}\\\\&+[\\ln(\\sin x)]_{\\pi/4}^{\\pi/2}\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Combine the equal logarithmic parts.",
+        "ta": "சமமான மடக்கைப் பகுதிகளைச் சேர்க்கவும்.",
+        "math": [
+          "A=2\\ln(\\sqrt2)=\\boxed{\\ln 2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.8-q7": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2025",
+      "question": "42B",
+      "marks": 5
+    },
+    "planEn": "Horizontal strips work directly with «x=y^2,\\quad x=y+2». At height zero the line is to the right of the parabola. There is no further intersection between the two limits, so their order stays the same.",
+    "checkEn": "The horizontal width vanishes at the two endpoints and stays positive inside. Its integral gives square units.",
+    "planTa": "«x=y^2,\\quad x=y+2» என்ற எல்லைகளைப் பயன்படுத்தக் கிடைமட்டத் துண்டுகள் பொருந்தும். உயரம் பூச்சியத்தில் கோடு பரவளையத்திற்கு வலப்புறம் உள்ளது. இரு எல்லைகளுக்கு இடையே வேறு சந்திப்பு இல்லாததால் அவற்றின் வரிசை மாறாது.",
+    "checkTa": "கிடைமட்ட அகலம் இரு முனைகளிலும் பூச்சியம். அவற்றுக்கு இடையே நேர்மமாக உள்ளது. அதன் தொகையீடு சதுர அலகுகளில் பரப்பைத் தருகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write both boundaries in terms of the vertical coordinate.",
+        "ta": "இரு எல்லைகளையும் செங்குத்து ஆயத்தொலைவைக் கொண்டு எழுதுக.",
+        "math": [
+          "x=y^2,\\quad x=y+2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve for the intersection heights.",
+        "ta": "சந்திப்புகளின் உயரங்களைக் காண்க.",
+        "math": [
+          "y^2-y-2=(y-2)(y+1)=0",
+          "y=-1,\\quad y=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the horizontal width.",
+        "ta": "கிடைமட்ட அகலத்தைத் தொகையிடுக.",
+        "math": [
+          "A=\\int_{-1}^{2}(y+2-y^2)\\,dy"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find an antiderivative of the width.",
+        "ta": "அகலச் சார்பின் எதிர்வகைக்கெழுவைக் காண்க.",
+        "math": [
+          "F(y)=\\dfrac{y^2}{2}+2y-\\dfrac{y^3}{3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the antiderivative values at the limits.",
+        "ta": "எல்லைகளில் கிடைக்கும் எதிர்வகைக்கெழு மதிப்புகளைக் கழிக்கவும்.",
+        "math": [
+          "A=F(2)-F(-1)=\\boxed{\\dfrac92}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.8-q8": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Inside the square use the nonnegative branch of the right-opening parabola in «y_1=\\dfrac{x^2}{4},\\quad y_2=2\\sqrt{x}». The sketch shows the region below the lower curve, the region between the curves, and the region above the upper curve.",
+    "checkEn": "The three areas sum to sixteen, the area of the square. Since all three are equal, the requested division is possible.",
+    "planTa": "சதுரத்திற்குள் «y_1=\\dfrac{x^2}{4},\\quad y_2=2\\sqrt{x}» என்பதில் வலப்புறம் திறக்கும் பரவளையத்தின் குறையெண்ணல்லாத கிளையைப் பயன்படுத்துக. கீழ் வளைவரைக்குக் கீழுள்ள பகுதி, இரு வளைவரைகளுக்கு இடையிலுள்ள பகுதி, மேல் வளைவரைக்கு மேலுள்ள பகுதி ஆகியவற்றைப் படம் காட்டுகிறது.",
+    "checkTa": "மூன்று பகுதிகளின் பரப்புகளின் கூட்டுத்தொகை 16. அதுவே சதுரத்தின் பரப்பு. மூன்று பரப்புகளும் சமம் என்பதால் கேட்ட பிரிப்பு இயலும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Identify the lower and upper parabolas inside the square.",
+        "ta": "சதுரத்திற்குள் கீழ் மற்றும் மேல் பரவளையங்களைக் கண்டறிக.",
+        "math": [
+          "y_1=\\dfrac{x^2}{4},\\quad y_2=2\\sqrt{x}",
+          "y_1=y_2\\Rightarrow x=0,\\quad x=4"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Compute the areas below the two curves.",
+        "ta": "இரு வளைவரைகளுக்கும் கீழுள்ள பரப்புகளைக் கணக்கிடுக.",
+        "math": [
+          "L=\\int_0^4\\dfrac{x^2}{4}\\,dx=\\dfrac{16}3",
+          "U=\\int_0^4 2\\sqrt{x}\\,dx=\\dfrac{32}3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Obtain the lower, middle and top parts.",
+        "ta": "கீழ், நடு, மேல் பகுதிகளின் பரப்புகளைக் காண்க.",
+        "math": [
+          "U-L=\\dfrac{32}3-\\dfrac{16}3=\\dfrac{16}3",
+          "16-U=16-\\dfrac{32}3=\\dfrac{16}3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Conclude that the three parts are equal.",
+        "ta": "மூன்று பகுதிகளும் சமம் என முடிவு செய்க.",
+        "math": [
+          "A_1=A_2=A_3=\\boxed{\\dfrac{16}3}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.8-q9": {
+    "diagram": null,
+    "planEn": "Use the shift in «P=(2,1),\\quad t=x-2». The rise from the minimum is the square of the displacement. Dividing by the nonzero displacement gives the slope, so the slope determines the second point.",
+    "checkEn": "The gap is the product of the displacement and two minus the displacement. It is zero at the ends and positive between them, confirming that the chord supplies the upper boundary.",
+    "planTa": "«P=(2,1),\\quad t=x-2» என்ற இடமாற்றத்தைப் பயன்படுத்துக. மீச்சிறு புள்ளியிலிருந்து உயரம் அதிகரிப்பது இடப்பெயர்ச்சியின் வர்க்கம். பூச்சியமல்லாத இடப்பெயர்ச்சியால் வகுத்தால் சாய்வு கிடைக்கும். அதனால் இரண்டாம் புள்ளியைக் காணலாம்.",
+    "checkTa": "உயர வேறுபாடு என்பது இடப்பெயர்ச்சிக்கும் 2-இலிருந்து இடப்பெயர்ச்சியைக் கழித்த மதிப்பிற்கும் உள்ள பெருக்கல். முனைகளில் அது பூச்சியம். இடையில் நேர்மம் என்பதால் நாண் மேல் எல்லை என்பது உறுதியாகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the minimum from the completed square.",
+        "ta": "பூரண வர்க்க வடிவிலிருந்து மீச்சிறு புள்ளியைக் காண்க.",
+        "math": [
+          "P=(2,1),\\quad t=x-2",
+          "y=1+t^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the secant slope to find the second point.",
+        "ta": "நாணின் சாய்வைப் பயன்படுத்தி இரண்டாம் புள்ளியைக் காண்க.",
+        "math": [
+          "\\begin{aligned}m_{PQ}&=\\dfrac{(1+t^2)-1}{t}\\\\&=t\\quad(t\\ne0)\\end{aligned}",
+          "t=2\\Rightarrow Q=(4,5)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the curve height from the chord height.",
+        "ta": "நாணின் உயரத்திலிருந்து வளைவரையின் உயரத்தைக் கழிக்கவும்.",
+        "math": [
+          "y_{PQ}=1+2t",
+          "(1+2t)-(1+t^2)=2t-t^2"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Integrate the gap over the chord interval.",
+        "ta": "நாணின் இடைவெளியில் உயர வேறுபாட்டைத் தொகையிடுக.",
+        "math": [
+          "\\begin{aligned}A&=\\int_0^2(2t-t^2)\\,dt\\\\&=\\left[t^2-\\dfrac{t^3}3\\right]_0^2=\\boxed{\\dfrac43}\\end{aligned}"
+        ]
+      }
+    ]
+  },
   "g12-ch10-ex10.3-q1-i": {
     "diagram": null,
     "planEn": "Every non-vertical straight line has finite slope and an intercept on the vertical axis. The first derivative removes the intercept. The second derivative removes the slope.",
@@ -21632,6 +22042,388 @@ window.SocratesGrade12 = {
         "ta": "இரண்டாம் வகைக்கெழுவின் கோவையைப் பிரதியிடுக.",
         "math": [
           "y''+b^2y=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.5-q1": {
+    "diagram": null,
+    "planEn": "The chosen offset removes the constant forcing term. The shifted linear equation gives exponential change, including a zero shifted velocity if the force vanishes.",
+    "checkEn": "The velocity starts at zero in both cases. Differentiation recovers the original force balance. At zero drag the printed implicit relation alone does not determine the velocity.",
+    "planTa": "திசைவேகத்தைச் சமநிலை மதிப்பிலிருந்து அளந்தால் மாறாத விசை உறுப்பு நீங்கும். மாற்றிய நேரியல் சமன்பாடு அடுக்குக்குறி மாற்றத்தைக் கொடுக்கும். விசை பூச்சியம் எனில் மாற்றிய திசைவேகமும் பூச்சியம்.",
+    "checkTa": "இரு நிலைகளிலும் தொடக்கத் திசைவேகம் பூச்சியம். வகையிட்டால் மூல விசைச் சமநிலை கிடைக்கும். தடை இல்லாதபோது அச்சு விடைக்குறிப்பின் மறைமுகத் தொடர்பு மட்டும் திசைவேகத்தைத் தீர்மானிக்காது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "For nonzero drag, subtract the equilibrium velocity.",
+        "ta": "தடை அளபுரு பூச்சியமல்ல எனில் சமநிலைத் திசைவேகத்தைக் கழிக்கவும்.",
+        "math": [
+          "U=V-\\frac Fk,\\quad k\\ne0",
+          "\\frac{dU}{dt}=-\\frac{k}{M}U"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve the exponential equation and use the initial velocity.",
+        "ta": "அடுக்குக்குறிச் சமன்பாட்டைத் தீர்த்துத் தொடக்கத் திசைவேகத்தைப் பயன்படுத்துக.",
+        "math": [
+          "U(0)=-\\frac Fk",
+          "V=\\frac Fk(1-e^{-kt/M})"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For zero drag, integrate the constant acceleration directly.",
+        "ta": "தடை இல்லாதபோது மாறாத முடுக்கத்தை நேரடியாகத் தொகையிடுக.",
+        "math": [
+          "V=\\frac{Ft}{M}\\quad(k=0)"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.5-q2": {
+    "diagram": null,
+    "planEn": "The derivative of the squared velocity contains the product in the given equation. This substitution keeps the initial zero velocity without division.",
+    "checkEn": "For positive displacement the solution satisfies the differential equation directly. The initial zero velocity is obtained by continuity in displacement.",
+    "planTa": "வர்க்கத் திசைவேகத்தின் வகைக்கெழுவில் கொடுத்த சமன்பாட்டின் பெருக்கல் உள்ளது. இப்பிரதியீட்டில் தொடக்கப் பூச்சியத் திசைவேகத்தால் வகுக்க வேண்டியதில்லை.",
+    "checkTa": "நேர்ம இடப்பெயர்ச்சியில் தீர்வு வகைக்கெழுச் சமன்பாட்டை நேரடியாக நிறைவு செய்கிறது. இடப்பெயர்ச்சியைப் பொறுத்த தொடர்ச்சியால் தொடக்கத் திசைவேகம் பூச்சியம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the squared velocity so the initial zero is retained.",
+        "ta": "தொடக்கப் பூச்சியத்தைத் தக்கவைக்கத் திசைவேகத்தின் வர்க்கத்தைப் பயன்படுத்துக.",
+        "math": [
+          "u=v^2,\\quad \\frac{du}{dx}=2v\\frac{dv}{dx}",
+          "\\frac{du}{dx}=2g\\left(1-\\frac{u}{k^2}\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve the resulting linear equation with the initial data.",
+        "ta": "தொடக்க நிபந்தனையுடன் கிடைத்த நேரியல் சமன்பாட்டைத் தீர்க்கவும்.",
+        "math": [
+          "u(0)=0",
+          "u=k^2(1-e^{-2gx/k^2})"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For positive parameters and downward taken as positive, choose the nonnegative root.",
+        "ta": "அளபுருக்கள் நேர்மமாகவும் கீழ்நோக்குத் திசை நேர்மமாகவும் இருந்தால் குறையற்ற மூலத்தைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "v=k\\sqrt{1-e^{-2gx/k^2}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.5-q3": {
+    "diagram": null,
+    "planEn": "The initial point lies on the positive x interval. Its ordinate is below one, so the separated solution must have the negative sign in the difference from one.",
+    "checkEn": "Substituting x equal to one gives zero. Direct differentiation of the resulting quotient reproduces the slope on its positive x interval.",
+    "planTa": "தொடக்கப் புள்ளி நேர்ம x இடைவெளியில் உள்ளது. அதன் y மதிப்பு ஒன்றைவிடக் குறைவாக இருப்பதால் ஒன்றிலிருந்து அதன் வேறுபாடு எதிர்மமாக வேண்டும்.",
+    "checkTa": "x ஒன்றாக இருக்கும்போது y பூச்சியம். கிடைத்த விகிதத்தை வகையிட்டால் நேர்ம x இடைவெளியில் கொடுத்த சாய்வு மீண்டும் கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Separate the variables and use partial fractions.",
+        "ta": "மாறிகளைப் பிரித்துப் பகுதிப் பின்னங்களைப் பயன்படுத்துக.",
+        "math": [
+          "\\frac{dy}{y-1}=\\left(\\frac1x-\\frac1{x+1}\\right)dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate and combine the logarithms into a signed constant.",
+        "ta": "தொகையிட்டு மடக்கைகளை இணைத்துக் குறியுள்ள மாறிலியைப் பெறுக.",
+        "math": [
+          "y-1=C\\frac{x}{x+1}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the given point to find the constant.",
+        "ta": "கொடுத்த புள்ளியைப் பயன்படுத்தி மாறிலியைக் காண்க.",
+        "math": [
+          "-1=\\frac C2,\\quad C=-2",
+          "y=\\frac{1-x}{1+x},\\quad x>0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.5-q4-i": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2025",
+      "question": "27",
+      "marks": 2
+    },
+    "planEn": "The printed key uses the branch with both absolute values less than one. Since the radical covers the ratio, the original equation also permits exterior and constant branches.",
+    "checkEn": "On the exterior branches, integration gives «L(y)=L(x)+C». Differentiating this relation gives «\\frac{dy}{dx}=\\sqrt{\\frac{y^2-1}{x^2-1}}». Both squared differences are positive there, and the slope is the required nonnegative root.",
+    "planTa": "அச்சு விடைக்குறிப்பு இரு தனிமதிப்புகளும் ஒன்றைவிடக் குறைவான கிளையைப் பயன்படுத்துகிறது. வர்க்கமூலம் விகிதம் முழுமைக்கும் பொருந்துவதால் வெளிப்புற மற்றும் மாறிலிக் கிளைகளும் சாத்தியம்.",
+    "checkTa": "வெளிப்புறக் கிளைகளில் தொகையீட்டிலிருந்து «L(y)=L(x)+C» கிடைக்கும். இதை வகையிட்டால் «\\frac{dy}{dx}=\\sqrt{\\frac{y^2-1}{x^2-1}}». அங்கு இரு வர்க்க வேறுபாடுகளும் நேர்மம். சாய்வு கொடுத்த குறையற்ற வர்க்கமூலமாகும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Separate the variables on the nonconstant interior branch.",
+        "ta": "மாறும் உட்புறக் கிளையில் மாறிகளைப் பிரிக்கவும்.",
+        "math": [
+          "\\frac{dy}{\\sqrt{1-y^2}}=\\frac{dx}{\\sqrt{1-x^2}}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate both sides using the principal inverse sine.",
+        "ta": "முதன்மை நேர்மாறு சைனைப் பயன்படுத்தி இருபுறமும் தொகையிடுக.",
+        "math": [
+          "\\sin^{-1}y=\\sin^{-1}x+C"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.5-q4-ii": {
+    "diagram": null,
+    "planEn": "The factor multiplying y after division is the derivative of inverse tangent. This makes the product with y a useful antiderivative.",
+    "checkEn": "The method includes the zero solution without dividing by y. If the integration constant is nonzero, the graph excludes x equal to zero.",
+    "planTa": "வகுத்த பிறகு y-ஐப் பெருக்கும் காரணி நேர்மாறு டேன்ஜென்ட்டின் வகைக்கெழு. எனவே y-ஐ நேர்மாறு டேன்ஜென்ட்டால் பெருக்கிய கோவை பயன்படுகிறது.",
+    "checkTa": "y-ஆல் வகுக்காததால் பூச்சியத் தீர்வும் அடங்கும். தொகையீட்டு மாறிலி பூச்சியமற்றது எனில் வரைபடத்தில் x பூச்சியமாக இருக்க முடியாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Divide by one plus x squared.",
+        "ta": "ஒன்றும் x வர்க்கமும் சேர்ந்த கோவையால் வகுக்கவும்.",
+        "math": [
+          "\\frac{y\\,dx}{1+x^2}+\\tan^{-1}x\\,dy=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Recognize the product differential and integrate.",
+        "ta": "பெருக்கலின் வகையீட்டை அடையாளம் கண்டு தொகையிடுக.",
+        "math": [
+          "d(y\\tan^{-1}x)=0",
+          "y\\tan^{-1}x=C"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.5-q4-iii": {
+    "diagram": null,
+    "planEn": "A derivative has the intermediate value property. Since the allowed slopes are discrete, its value is constant on a connected interval. There is no real solution when the absolute value of a exceeds one.",
+    "checkEn": "The line has the prescribed value at zero and its slope has the required sine. The printed quotient in the key describes the same slopes away from zero.",
+    "planTa": "வகைக்கெழுவிற்கு இடைமதிப்புப் பண்பு உண்டு. அனுமதிக்கப்பட்ட சாய்வுகள் தனித்தனி மதிப்புகள் என்பதால் இணைந்த இடைவெளியில் சாய்வு மாறாது. a-இன் தனிமதிப்பு ஒன்றைவிடப் பெரிதானால் மெய்த் தீர்வு இல்லை.",
+    "checkTa": "நேர்க்கோடு பூச்சியத்தில் கொடுத்த மதிப்பைப் பெறுகிறது. அதன் சாய்வின் சைன் கொடுத்த மதிப்புக்குச் சமம். அச்சு விடைக்குறிப்பிலுள்ள விகிதம் பூச்சியமற்ற x-இல் அதே சாய்வுகளைக் குறிக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find both families of slopes allowed by the sine equation.",
+        "ta": "சைன் சமன்பாடு அனுமதிக்கும் இரு சாய்வுக் குடும்பங்களையும் காண்க.",
+        "math": [
+          "\\alpha=\\sin^{-1}a,\\quad |a|\\le1",
+          "m=\\alpha+2j\\pi",
+          "m=\\pi-\\alpha+2j\\pi"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the constant slope and use the initial point.",
+        "ta": "மாறாத சாய்வைத் தொகையிட்டுத் தொடக்கப் புள்ளியைப் பயன்படுத்துக.",
+        "math": [
+          "y=1+mx,\\quad j\\in\\mathbb{Z}"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.5-q4-iv": {
+    "diagram": null,
+    "planEn": "Both terms on the right share the exponential of y. Moving its reciprocal to the left leaves an exponential and a polynomial in x.",
+    "checkEn": "The right side of the implicit solution must be positive. Differentiation then recovers the original equation on that interval.",
+    "planTa": "வலப்புற உறுப்புகள் இரண்டிலும் y-இன் அடுக்குக்குறிச் சார்பு பொதுக் காரணி. அதன் தலைகீழியை இடப்புறம் கொண்டுவந்தால் வலப்புறம் x-இன் அடுக்குக்குறி மற்றும் பல்லுறுப்புக் கோவைகள் கிடைக்கும்.",
+    "checkTa": "மறைமுகத் தீர்வின் வலப்பக்கம் நேர்மமாக வேண்டும். அந்த இடைவெளியில் வகையிட்டால் மூலச் சமன்பாடு கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Factor the exponential in y and separate.",
+        "ta": "y உள்ள அடுக்குக்குறிப் பொதுக் காரணியைப் பிரித்து மாறிகளைப் பிரிக்கவும்.",
+        "math": [
+          "e^{-y}\\,dy=(e^x+x^3)\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate both sides and absorb the sign into the constant.",
+        "ta": "இருபுறமும் தொகையிட்டு மாறிலியின் குறியை மாற்றி எழுதுக.",
+        "math": [
+          "-e^{-y}=e^x+\\frac{x^4}{4}+C_1",
+          "e^{-y}=C-e^x-\\frac{x^4}{4}"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.5-q4-ix": {
+    "diagram": null,
+    "planEn": "The cosine addition formulas cancel the sine products. The original tangent requires cosine of y to be nonzero, permitting division by that cosine.",
+    "checkEn": "Neither step divides by sine of y. Differentiate the final relation on any interval where it defines a real differentiable graph.",
+    "planTa": "கொசைன் கூட்டல் வாய்ப்பாடுகளில் சைன் பெருக்கல்கள் நீங்குகின்றன. மூல டேன்ஜென்ட்டிற்கு y-இன் கொசைன் பூச்சியமற்றதாக வேண்டும். எனவே அந்தக் கொசைனால் வகுக்கலாம்.",
+    "checkTa": "எந்தப் படியிலும் y-இன் சைனால் வகுக்கவில்லை. இறுதித் தொடர்பு மெய்யான வகையிடத்தக்க வரைபடத்தைத் தரும் இடைவெளியில் வகையிட்டுச் சரிபார்க்கவும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Combine the cosine terms and separate.",
+        "ta": "கொசைன் உறுப்புகளை இணைத்து மாறிகளைப் பிரிக்கவும்.",
+        "math": [
+          "\\cos(x+y)+\\cos(x-y)=2\\cos x\\cos y",
+          "\\sec y\\tan y\\,dy=2\\cos x\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate using the differential of secant.",
+        "ta": "சீகன்ட்டின் வகையீட்டைப் பயன்படுத்தித் தொகையிடுக.",
+        "math": [
+          "\\sec y=2\\sin x+C"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.5-q4-v": {
+    "diagram": null,
+    "planEn": "The term with the differential of x comes from differentiating sine. The other term comes from the exponential. Together they form the product differential.",
+    "checkEn": "Differentiating the constant product gives both original terms. For a finite graph of y against x the sine of x cannot vanish, because the first term would be nonzero there.",
+    "planTa": "x-இன் வகையீடு உள்ள உறுப்பு சைனை வகையிடுவதால் கிடைக்கிறது. மற்ற உறுப்பு அடுக்குக்குறிச் சார்பிலிருந்து கிடைக்கிறது. இரண்டும் இணைந்து பெருக்கலின் வகையீடாகின்றன.",
+    "checkTa": "மாறிலிப் பெருக்கலை வகையிட்டால் மூல உறுப்புகள் இரண்டும் கிடைக்கும். x-ஐச் சார்ந்த முடிவுறு y வரைபடத்தில் x-இன் சைன் பூச்சியமாக முடியாது. அவ்விடத்தில் முதல் உறுப்பு பூச்சியமல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Recognize the left side as the differential of a product.",
+        "ta": "இடப்பக்கத்தைப் பெருக்கலின் வகையீடாகக் காண்க.",
+        "math": [
+          "d((e^y+1)\\sin x)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set that product equal to a constant.",
+        "ta": "அப்பெருக்கலை ஒரு மாறிலிக்குச் சமமாக்குக.",
+        "math": [
+          "(e^y+1)\\sin x=C"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.5-q4-vi": {
+    "diagram": null,
+    "planEn": "The numerator on the left is exactly the numerator in the quotient rule. After dividing by the square of y, both sides are separable.",
+    "checkEn": "The original equation excludes zero y and zero sine of the quotient. The positive exponential written in the keys is one sign branch. The absolute value in the logarithm also includes the negative-sine branch.",
+    "planTa": "இடப்புறத் தொகுதி வகுத்தல் விதியின் தொகுதியே. y-இன் வர்க்கத்தால் வகுத்த பிறகு மாறிகளைப் பிரிக்கலாம்.",
+    "checkTa": "மூலச் சமன்பாட்டில் y பூச்சியமாகவோ விகிதத்தின் சைன் பூச்சியமாகவோ இருக்க முடியாது. விடைக்குறிப்பிலுள்ள நேர்ம அடுக்குக்குறி ஒரு குறிக் கிளையைத் தருகிறது. மடக்கையின் தனிமதிப்பு எதிர்ம சைன் கிளையையும் உள்ளடக்குகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the quotient x over y and substitute its differential.",
+        "ta": "x வகுத்தல் y என்ற விகிதத்தையும் அதன் வகையீட்டையும் பயன்படுத்துக.",
+        "math": [
+          "u=\\frac xy,\\quad du=\\frac{y\\,dx-x\\,dy}{y^2}",
+          "\\cot u\\,du=n\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate cotangent and restore the original variables.",
+        "ta": "கோடேன்ஜென்ட்டைத் தொகையிட்டு மூல மாறிகளைப் பிரதியிடுக.",
+        "math": [
+          "\\ln|\\sin u|=nx+C",
+          "\\ln|\\sin(x/y)|=nx+C"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.5-q4-vii": {
+    "diagram": null,
+    "planEn": "The derivative of the expression under the radical is minus twice x. This determines the sign of the antiderivative.",
+    "checkEn": "Differentiating the solution gives «\\left.y'\\right|_{x=3}=12», as required by the original equation. The Tamil key gives minus twelve at the same point. The English key agrees with the differentiation.",
+    "planTa": "வர்க்கமூலத்தில் உள்ள கோவையின் வகைக்கெழு x-இன் எதிர்ம இருமடங்கு. இதுவே எதிர்வகைக்கெழுவின் குறியைத் தீர்மானிக்கிறது.",
+    "checkTa": "தீர்வை வகையிட்டால் மூலச் சமன்பாட்டின்படி «\\left.y'\\right|_{x=3}=12» கிடைக்கிறது. அதே புள்ளியில் தமிழ் விடைக்குறிப்பு எதிர் பன்னிரண்டைத் தருகிறது. ஆங்கில விடைக்குறிப்பு வகையீட்டுடன் ஒத்துள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute the expression under the radical and retain the negative factor.",
+        "ta": "வர்க்கமூலத்தில் உள்ள கோவையைப் பிரதியிட்டு எதிர்மக் காரணியைத் தக்கவைக்கவும்.",
+        "math": [
+          "u=25-x^2,\\quad du=-2x\\,dx",
+          "dy=-\\frac12u^{1/2}\\,du"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the square root and restore x.",
+        "ta": "வர்க்கமூலத்தைத் தொகையிட்டு x-ஐ மீண்டும் பிரதியிடுக.",
+        "math": [
+          "y=C-\\frac13(25-x^2)^{3/2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.5-q4-viii": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2023",
+      "question": "36",
+      "marks": 3
+    },
+    "planEn": "The left side is the sine differential. Splitting the right side after division reveals the derivative of an exponential times the natural logarithm.",
+    "checkEn": "Differentiate the implicit relation and multiply by x to recover the original equation. Use intervals where the relation gives a real differentiable branch.",
+    "planTa": "இடப்பக்கம் சைனின் வகையீடு. வகுத்த பின் வலப்பக்கத்தைப் பிரித்தால் அடுக்குக்குறிச் சார்பும் இயல் மடக்கையும் சேர்ந்த பெருக்கலின் வகைக்கெழு கிடைக்கும்.",
+    "checkTa": "மறைமுகத் தொடர்பை வகையிட்டு x-ஆல் பெருக்கினால் மூலச் சமன்பாடு கிடைக்கும். தொடர்பு மெய்யான வகையிடத்தக்க கிளையைக் கொடுக்கும் இடைவெளிகளைப் பயன்படுத்துக.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the positive logarithm domain and divide by x.",
+        "ta": "மடக்கையின் நேர்ம வரையறையகத்தில் x-ஆல் வகுக்கவும்.",
+        "math": [
+          "\\cos y\\,dy=e^x\\left(\\log x+\\frac1x\\right)dx"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Use the product rule to integrate and obtain the implicit relation.",
+        "ta": "பெருக்கல் விதியைப் பயன்படுத்தித் தொகையிட்டு மறைமுகத் தொடர்பைப் பெறுக.",
+        "math": [
+          "\\frac{d}{dx}(e^x\\log x)=e^x\\left(\\log x+\\frac1x\\right)",
+          "\\sin y=e^x\\log x+C,\\quad x>0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.5-q4-x": {
+    "diagram": null,
+    "planEn": "The equation depends on the sum of the two variables. Differentiating their sum adds one to the tangent squared, producing secant squared.",
+    "checkEn": "The original equation excludes zeros of the cosine of the sum. On other points, differentiating the implicit relation gives the original equation.",
+    "planTa": "சமன்பாடு இரு மாறிகளின் கூட்டலைச் சார்ந்துள்ளது. கூட்டலை வகையிட்டால் டேன்ஜென்ட் வர்க்கத்துடன் ஒன்று சேர்ந்து சீகன்ட் வர்க்கம் கிடைக்கும்.",
+    "checkTa": "x மற்றும் y கூட்டலின் கொசைன் பூச்சியமாகும் புள்ளிகள் மூலச் சமன்பாட்டில் இல்லை. மற்ற புள்ளிகளில் மறைமுகத் தொடர்பை வகையிட்டால் மூலச் சமன்பாடு கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute x plus y and apply the tangent-square identity.",
+        "ta": "x கூட்டல் y-ஐப் பிரதியிட்டுத் டேன்ஜென்ட் வர்க்க முற்றொருமையைப் பயன்படுத்துக.",
+        "math": [
+          "u=x+y,\\quad \\frac{du}{dx}=1+\\tan^2u=\\sec^2u"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Separate and integrate cosine squared with the half-angle identity.",
+        "ta": "மாறிகளைப் பிரித்து அரைக்கோண முற்றொருமையால் கொசைன் வர்க்கத்தைத் தொகையிடுக.",
+        "math": [
+          "\\cos^2u\\,du=dx",
+          "\\frac u2+\\frac{\\sin(2u)}4=x+C"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Return to the original variables.",
+        "ta": "மூல மாறிகளை மீண்டும் பிரதியிடுக.",
+        "math": [
+          "\\frac{x+y}{2}+\\frac{\\sin(2(x+y))}{4}=x+C"
         ]
       }
     ]
@@ -22522,6 +23314,281 @@ window.SocratesGrade12 = {
         "ta": "இரு குவிவு நிகழ்தகவுகளையும் கழிக்கவும்.",
         "math": [
           "\\dfrac34"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.4-q1-i": {
+    "diagram": null,
+    "planEn": "The two probability groups have total mass one. The mean is 2.3 and the second moment is 8.1. Variance measures the average squared distance from the mean, so subtract the square of the mean from the second moment.",
+    "checkEn": "Calculate the variance exactly before rounding. «8.1-(2.3)^2=2.81».",
+    "planTa": "இரு நிகழ்தகவுக் குழுக்களின் மொத்த நிறை ஒன்று. சராசரி 2.3. X-இன் வர்க்கத்தின் எதிர்பார்ப்பு மதிப்பு 8.1. பரவற்படி என்பது சராசரியிலிருந்து உள்ள விலகல்களின் வர்க்கச் சராசரி. எனவே X-இன் வர்க்கத்தின் எதிர்பார்ப்பு மதிப்பிலிருந்து சராசரியின் வர்க்கத்தைக் கழிக்கவும்.",
+    "checkTa": "தோராய மதிப்பைப் பெறுவதற்கு முன் பரவற்படியைத் துல்லியமாகக் கணக்கிடுக. «8.1-(2.3)^2=2.81».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Weight each value and each squared value by its probability.",
+        "ta": "ஒவ்வொரு மதிப்பையும் அதன் வர்க்கத்தையும் அதற்குரிய நிகழ்தகவால் பெருக்கிக் கூட்டுக.",
+        "math": [
+          "E(X)=\\dfrac{2+5}{10}+\\dfrac{0+1+3+4}5",
+          "E(X^2)=\\dfrac{4+25}{10}+\\dfrac{0+1+9+16}5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the mean and subtract its square from the second moment.",
+        "ta": "சராசரியை எழுதி அதன் வர்க்கத்தை இரண்டாம் எதிர்பார்ப்பு மதிப்பிலிருந்து கழிக்கவும்.",
+        "math": [
+          "\\mu=2.3,\\quad \\sigma^2=2.81"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.4-q1-ii": {
+    "diagram": null,
+    "planEn": "The first sum uses x times its mass, and the second uses x squared times its mass. Use the exact fractions before subtracting to avoid rounding error.",
+    "checkEn": "Calculate the variance exactly before rounding. «\\dfrac{10}3-\\left(\\dfrac53\\right)^2=\\dfrac59».",
+    "planTa": "முதல் கூடுதலில் ஒவ்வொரு மதிப்பையும் அதன் நிகழ்தகவால் பெருக்குகிறோம். இரண்டாவதில் ஒவ்வொரு மதிப்பின் வர்க்கத்தையும் அதன் நிகழ்தகவால் பெருக்குகிறோம். தோராயப் பிழையைத் தவிர்க்கத் துல்லியப் பின்னங்களைப் பயன்படுத்துக.",
+    "checkTa": "தோராய மதிப்பைப் பெறுவதற்கு முன் பரவற்படியைத் துல்லியமாகக் கணக்கிடுக. «\\dfrac{10}3-\\left(\\dfrac53\\right)^2=\\dfrac59».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "At x equal to one, two and three the probability numerators are three, two and one, with common denominator six.",
+        "ta": "x மதிப்புகள் 1, 2, 3-க்கு நிகழ்தகவுத் தொகுதிகள் முறையே 3, 2, 1. பொதுப்பகுதி 6.",
+        "math": [
+          "E(X)=\\dfrac{3+4+3}6",
+          "E(X^2)=\\dfrac{3+8+9}6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the mean and subtract its square from the second moment.",
+        "ta": "சராசரியை எழுதி அதன் வர்க்கத்தை இரண்டாம் எதிர்பார்ப்பு மதிப்பிலிருந்து கழிக்கவும்.",
+        "math": [
+          "\\mu=\\dfrac53,\\quad\\sigma^2=\\dfrac59"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.4-q1-iii": {
+    "diagram": null,
+    "planEn": "Outside the interval the density is zero. Inside it, expand each integrand and integrate its powers term by term. Subtract the square of the first moment from the second moment.",
+    "checkEn": "Calculate the variance exactly before rounding. «\\dfrac{17}6-\\left(\\dfrac53\\right)^2=\\dfrac1{18}».",
+    "planTa": "இடைவெளிக்கு வெளியே அடர்த்தி பூச்சியம். உள்ளே ஒவ்வொரு தொகைச் சார்பையும் விரிவுபடுத்தி அடுக்குகளை உறுப்பு வாரியாகத் தொகையிடுக. X-இன் வர்க்கத்தின் எதிர்பார்ப்பு மதிப்பிலிருந்து சராசரியின் வர்க்கத்தைக் கழிக்கவும்.",
+    "checkTa": "தோராய மதிப்பைப் பெறுவதற்கு முன் பரவற்படியைத் துல்லியமாகக் கணக்கிடுக. «\\dfrac{17}6-\\left(\\dfrac53\\right)^2=\\dfrac1{18}».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Integrate x and x squared against the density between one and two.",
+        "ta": "1 முதல் 2 வரை x, x வர்க்கம் ஆகியவற்றை அடர்த்தியால் பெருக்கித் தொகையிடுக.",
+        "math": [
+          "E(X)=\\int_1^2 2x(x-1)dx=\\dfrac53",
+          "E(X^2)=\\int_1^2 2x^2(x-1)dx=\\dfrac{17}6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the mean and subtract its square from the second moment.",
+        "ta": "சராசரியை எழுதி அதன் வர்க்கத்தை இரண்டாம் எதிர்பார்ப்பு மதிப்பிலிருந்து கழிக்கவும்.",
+        "math": [
+          "\\mu=\\dfrac53,\\quad\\sigma^2=\\dfrac1{18}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.4-q1-iv": {
+    "diagram": null,
+    "planEn": "Integration by parts gives the integrals of t and t squared against the rate-one density as one and two. Because x is twice t, the scale factor is two in the mean and four in the second moment.",
+    "checkEn": "Scaling the new variable by two multiplies its variance by four. «8-2^2=4».",
+    "planTa": "வீதம் 1 கொண்ட அடர்த்தியுடன் t, t வர்க்கம் ஆகியவற்றின் தொகையீடுகள் பகுதித் தொகையிடலில் முறையே 1, 2. x என்பது t-இன் இருமடங்கு என்பதால் சராசரிக்கான பெருக்குக் காரணி 2. x-இன் வர்க்கத்தின் எதிர்பார்ப்பு மதிப்புக்கான பெருக்குக் காரணி 4.",
+    "checkTa": "புதிய மாறியை இரண்டால் பெருக்கினால் அதன் பரவற்படி நான்கு மடங்காகும். «8-2^2=4».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute t equal to x over two. The new density is the exponential with rate one.",
+        "ta": "நேரத்தை இரண்டால் வகுத்து வீதம் ஒன்று கொண்ட அடுக்குக்குறி அடர்த்தியைப் பெறுக.",
+        "math": [
+          "\\dfrac12 e^{-x/2}dx=e^{-t}dt",
+          "E(X)=2\\int_0^\\infty te^{-t}dt=2",
+          "E(X^2)=4\\int_0^\\infty t^2e^{-t}dt=8"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the mean and subtract its square from the second moment.",
+        "ta": "சராசரியை எழுதி அதன் வர்க்கத்தை இரண்டாம் எதிர்பார்ப்பு மதிப்பிலிருந்து கழிக்கவும்.",
+        "math": [
+          "\\mu=2,\\quad\\sigma^2=4"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.4-q4": {
+    "diagram": null,
+    "planEn": "Each coin contributes a zero or one, with mean one half and variance one quarter. Independence lets us add the four variances as well as the means. Outside the listed values the mass is zero.",
+    "checkEn": "The weighted second moment gives the same variance. «E(X^2)-2^2=\\dfrac{80}{16}-4=1».",
+    "planTa": "ஒவ்வொரு நாணயமும் பூச்சியம் அல்லது ஒன்று தருகிறது. அதன் சராசரி பாதி. பரவற்படி கால் பங்கு. சார்பின்மையால் நான்கு சராசரிகளையும் நான்கு பரவற்படிகளையும் கூட்டலாம். பட்டியலுக்கு வெளியே நிறை பூச்சியம்.",
+    "checkTa": "நிகழ்தகவுகளால் பெருக்கிக் கூட்டிய இரண்டாம் எதிர்பார்ப்பு மதிப்பும் அதே பரவற்படியைத் தருகிறது. «E(X^2)-2^2=\\dfrac{80}{16}-4=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Count the outcomes with each possible head count.",
+        "ta": "ஒவ்வொரு சாத்தியமான தலை எண்ணிக்கைக்குமான விளைவுகளை எண்ணுக.",
+        "math": [
+          "f(x)=\\binom4x/16\\quad(x=0,1,2,3,4)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide the counts by sixteen and write the distribution.",
+        "ta": "எண்ணிக்கைகளைப் பதினாறால் வகுத்துப் பரவலை எழுதுக.",
+        "math": [
+          "\\begin{array}{c|rrrrr}x&0&1&2&3&4\\\\\\hline 16f(x)&1&4&6&4&1\\end{array}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the four means and the four variances.",
+        "ta": "நான்கு சராசரிகளையும் நான்கு பரவற்படிகளையும் கூட்டுக.",
+        "math": [
+          "\\mu=2,\\quad\\sigma^2=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.4-q5": {
+    "diagram": null,
+    "planEn": "The wait is uniform on the interval. The expected wait is the midpoint and describes the long-run average over repeated mornings with this model.",
+    "checkEn": "The midpoint is also the mean of the uniform distribution. «\\dfrac{0+30}{2}=15».",
+    "planTa": "இடைவெளியில் காத்திருக்கும் நேரத்தின் அடர்த்தி சீரானது. எதிர்பார்க்கப்படும் நேரம் அதன் நடுப்புள்ளி. இம்மாதிரிப்படி அதுவே பல காலைகளில் கிடைக்கும் நீண்டகாலச் சராசரி.",
+    "checkTa": "சீரான பரவலின் சராசரியும் இடைவெளியின் நடுப்புள்ளியும் ஒன்றே. «\\dfrac{0+30}{2}=15».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Integrate x times the uniform density from zero to thirty minutes.",
+        "ta": "x-ஐச் சீரான அடர்த்தியால் பெருக்கி பூச்சியத்திலிருந்து 30 நிமிடங்கள் வரை தொகையிடுக.",
+        "math": [
+          "E(X)=\\int_0^{30}\\dfrac{x}{30}dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The long-run average wait is fifteen minutes.",
+        "ta": "நீண்டகாலச் சராசரிக் காத்திருப்பு பதினைந்து நிமிடங்கள்.",
+        "math": [
+          "E(X)=15"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.4-q6": {
+    "diagram": null,
+    "planEn": "Integration by parts gives one for the last integral. The variable measures thousands of hours, so multiply its mean by a thousand to obtain hours.",
+    "checkEn": "Multiply by a thousand for the expected life in hours. «\\frac13\\cdot1000=\\frac{1000}{3}».",
+    "planTa": "கடைசித் தொகையீட்டைப் பகுதித் தொகையிடும்போது ஒன்று கிடைக்கிறது. மாறி ஆயிரம் மணிநேர அலகில் இருப்பதால் சராசரியை ஆயிரத்தால் பெருக்கினால் மணிநேரம் கிடைக்கும்.",
+    "checkTa": "எதிர்பார்க்கப்படும் ஆயுட்காலத்தை மணிநேரத்தில் பெற ஆயிரத்தால் பெருக்குக. «\\frac13\\cdot1000=\\frac{1000}{3}».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Integrate time against the exponential density. Substitute t equal to three x.",
+        "ta": "நேரத்தை அடுக்குக்குறி அடர்த்தியால் பெருக்கித் தொகையிடுக. மாறியின் மூன்று மடங்கைப் பிரதியிடுக.",
+        "math": [
+          "E(X)=\\int_0^\\infty 3xe^{-3x}dx",
+          "E(X)=\\dfrac13\\int_0^\\infty te^{-t}dt"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the expectation in thousands of hours.",
+        "ta": "எதிர்பார்ப்பு மதிப்பை ஆயிரம் மணிநேர அலகில் எழுதுக.",
+        "math": [
+          "E(X)=\\dfrac13"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.4-q2": {
+    "diagram": null,
+    "planEn": "The two draws are successive, but each unordered pair has the same two possible orders. Thus counting pairs gives the same probabilities as ordered draws. Multiply each count of red balls by its mass to find the mean.",
+    "checkEn": "The table accounts for every pair of drawn balls. «\\dfrac17+\\dfrac47+\\dfrac27=1».",
+    "planTa": "பந்துகள் அடுத்தடுத்து எடுக்கப்பட்டாலும் ஒவ்வொரு வரிசையற்ற இணைக்கும் தலா இரண்டு வரிசைகள் உண்டு. ஆகவே இணைகளை எண்ணுவதும் வரிசையுள்ள எடுப்புகளை எண்ணுவதும் ஒரே நிகழ்தகவுகளைத் தருகின்றன. சிவப்புப் பந்துகளின் ஒவ்வொரு எண்ணிக்கையையும் அதன் நிறையால் பெருக்கிக் கூட்டிச் சராசரியைக் காண்க.",
+    "checkTa": "அட்டவணையில் எடுக்கப்பட்ட பந்துகளின் எல்லா இணைகளும் அடங்குகின்றன. «\\dfrac17+\\dfrac47+\\dfrac27=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Count the unordered pairs containing zero, one and two red balls.",
+        "ta": "சிவப்புப் பந்துகள் பூச்சியம், ஒன்று, இரண்டு உள்ள வரிசையற்ற இணைகளை எண்ணுக.",
+        "math": [
+          "\\binom72=21,\\qquad n_0=3,\\ n_1=12,\\ n_2=6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide the pair counts by the total and simplify.",
+        "ta": "இணைகளின் எண்ணிக்கைகளை மொத்தத்தால் வகுத்துச் சுருக்குக.",
+        "math": [
+          "\\begin{array}{c|rrr}r&0&1&2\\\\\\hline 7f(r)&1&4&2\\end{array}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Weight each possible red-ball count by its probability.",
+        "ta": "சிவப்புப் பந்துகளின் ஒவ்வொரு எண்ணிக்கையையும் அதன் நிகழ்தகவால் பெருக்கிக் கூட்டுக.",
+        "math": [
+          "0\\cdot\\dfrac17+\\dfrac47+2\\cdot\\dfrac27=\\dfrac87"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.4-q3": {
+    "diagram": null,
+    "planEn": "The two values in the printed problem and its answer key use the expectation of the square. Squaring the shifted mean would give one hundred. Subtract three from the shifted mean. Shifting the values and their mean together leaves every deviation from the mean unchanged.",
+    "checkEn": "Add back the squared shifted mean to recover the stated second moment. «\\sigma^2+10^2=16+100=116».",
+    "planTa": "பாடநூலின் கொடுக்கப்பட்ட மதிப்புகளும் விடைக்குறிப்பும் வர்க்கத்தின் எதிர்பார்ப்பைப் பயன்படுத்துகின்றன. மாற்றிய சராசரியை வர்க்கப்படுத்தினால் நூறு கிடைக்கும். மாற்றிய சராசரியிலிருந்து மூன்றைக் கழிக்கவும். ஒவ்வொரு மதிப்பும் சராசரியும் ஒரே அளவு நகர்வதால் சராசரியிலிருந்து உள்ள விலகல்கள் மாறாது.",
+    "checkTa": "மாற்றிய சராசரியின் வர்க்கத்தைக் கூட்டினால் கொடுக்கப்பட்ட இரண்டாம் எதிர்பார்ப்பு மதிப்பு கிடைக்கும். «\\sigma^2+10^2=16+100=116».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use linearity for the mean and compute the variance of the shifted random variable.",
+        "ta": "சராசரிக்கு நேரியல் விதியைப் பயன்படுத்தி, மாறிலி கூட்டிய சமவாய்ப்பு மாறியின் பரவற்படியைக் கணக்கிடுக.",
+        "math": [
+          "\\mu+3=10",
+          "\\operatorname{Var}(X+3)=116-10^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Recover the original mean and variance.",
+        "ta": "மூல மாறியின் சராசரியையும் பரவற்படியையும் காண்க.",
+        "math": [
+          "\\mu=7,\\quad\\sigma^2=16"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.4-q7": {
+    "diagram": null,
+    "planEn": "Integration by parts gives two for the integral with t squared and six for the integral with t cubed. The resulting second moment is three eighths. Subtract one quarter, the square of the mean.",
+    "checkEn": "Subtract the squared mean from the second moment. «\\dfrac38-\\dfrac14=\\dfrac18».",
+    "planTa": "பகுதித் தொகையீட்டில் இரண்டாம் அடுக்குக்கான தொகையீடு இரண்டு, மூன்றாம் அடுக்குக்கானது ஆறு. வர்க்கத்தின் எதிர்பார்ப்பு மதிப்பு எட்டில் மூன்று பங்கு. அதிலிருந்து சராசரியின் வர்க்கமான கால் பங்கைக் கழிக்கவும்.",
+    "checkTa": "இரண்டாம் எதிர்பார்ப்பு மதிப்பிலிருந்து சராசரியின் வர்க்கத்தைக் கழிக்கவும். «\\dfrac38-\\dfrac14=\\dfrac18».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute t equal to four x in each moment. The transformed density is t times the rate-one exponential.",
+        "ta": "மாறியின் நான்கு மடங்கைப் பிரதியிட்டு முதல் மற்றும் இரண்டாம் எதிர்பார்ப்பு மதிப்புகளைக் கணக்கிடுக.",
+        "math": [
+          "16xe^{-4x}dx=te^{-t}dt",
+          "E(X)=\\dfrac14\\int_0^\\infty t^2e^{-t}dt",
+          "E(X^2)=\\dfrac1{16}\\int_0^\\infty t^3e^{-t}dt"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the mean and subtract its square from the second moment.",
+        "ta": "சராசரியை எழுதி அதன் வர்க்கத்தை இரண்டாம் எதிர்பார்ப்பு மதிப்பிலிருந்து கழிக்கவும்.",
+        "math": [
+          "\\mu=\\dfrac12,\\quad\\sigma^2=\\dfrac18"
         ]
       }
     ]
