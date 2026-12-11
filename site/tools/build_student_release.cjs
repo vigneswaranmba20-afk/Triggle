@@ -407,7 +407,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   let html = androidRelease || grade12Mode === 'PUBLIC' ? read('index.html').replace(/<dialog id="g12ComingSoonDialog"[\s\S]*?<\/dialog>\s*/, '') : read('index.html');
   if (grade12Preview && grade12Mode === 'PUBLIC') {
     const description = 'Free Samacheer Kalvi Maths for Classes 9, 10 and 12 in English and Tamil. Explore textbook solutions, detailed explanations, interactive diagrams, previous-year examination papers and visual lessons.';
-    html = html.replace(/(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]+"/g,
+    html = html.replace(/(<meta name="description" content=")[^"]+"/,
       (_tag, prefix) => prefix + escape(description) + '"');
   }
   const files = [...html.matchAll(classicTag)].map(match => match[1]);

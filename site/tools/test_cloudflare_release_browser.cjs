@@ -387,7 +387,13 @@ async function checkManifest(context, page, base) {
   assert.deepEqual((await cdp.send('Page.getInstallabilityErrors')).installabilityErrors, []);
   assert.equal(await page.evaluate(async () => (await navigator.serviceWorker.ready).scope), base.href);
   const xml = await (await context.request.get(new URL('sitemap.xml', base).href)).text();
-  assert.equal((xml.match(/<loc>/g) || []).length, 40);
+  const grade12Indexing = process.env.G12_ACCESS_MODE === 'PUBLIC' && process.env.G12_INDEXING_RELEASE === 'RELEASED';
+  const grade12Locations = [...xml.matchAll(/<loc>(https:\/\/samacheermaths\.in\/site\/class-12\/[^<]*)<\/loc>/g)].map(match => match[1]);
+  assert.equal((xml.match(/<loc>/g) || []).length, grade12Indexing ? 53 : 40);
+  const grade12Index = 'https://samacheermaths.in/site/class-12/';
+  assert.deepEqual(grade12Locations, grade12Indexing
+    ? [grade12Index, ...Array.from({length:12}, (_,i) => grade12Index + 'chapter-' + (i+1) + '/')]
+    : []);
   assert(!xml.includes('github.io') && xml.includes(expected.href));
   const manifestId = new URL(manifest.id, manifestUrl).href;
   await cdp.send('PWA.install', {manifestId, installUrlOrBundleUrl:base.href});
