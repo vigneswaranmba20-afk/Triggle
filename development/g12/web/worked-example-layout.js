@@ -280,5 +280,13 @@ const workedExampleLayouts = new Map([
   [
     "\\begin{bmatrix} 45+a^2 & 6b+6+6a & 12-3c+3a \\\\ 6b+6+6a & b^2+40 & 2b-2c+18 \\\\ 12-3c+3a & 2b-2c+18 & c^2+13 \\end{bmatrix} = \\begin{bmatrix} 49 & 0 & 0 \\\\ 0 & 49 & 0 \\\\ 0 & 0 & 49 \\end{bmatrix}",
     "\\small\\begin{gathered}\\begin{bmatrix} 45+a^2 & \\substack{6b+6\\\\+6a} & \\substack{12-3c\\\\+3a} \\\\ \\substack{6b+6\\\\+6a} & b^2+40 & \\substack{2b-2c\\\\+18} \\\\ \\substack{12-3c\\\\+3a} & \\substack{2b-2c\\\\+18} & c^2+13 \\end{bmatrix}\\\\= \\begin{bmatrix} 49 & 0 & 0 \\\\ 0 & 49 & 0 \\\\ 0 & 0 & 49 \\end{bmatrix}\\end{gathered}"
+  ],
+  [
+    "\\begin{aligned} |z+3+4i| &\\le |z| + |3+4i| = 2 + 5 = 7 \\\\ |z+3+4i| &\\ge \\big||z| - |3+4i|\\big| = |2 - 5| = 3 \\end{aligned}",
+    "\\begin{aligned} |z+3+4i| &\\le |z| + |3+4i| \\\\ &= 2 + 5 = 7 \\\\ |z+3+4i| &\\ge \\big||z| - |3+4i|\\big| \\\\ &= |2 - 5| = 3 \\end{aligned}"
+  ],
+  [
+    "\\begin{aligned} AB^2 &= |(z+iz)-z|^2 = |-2+3i|^2 = 13 \\\\ BC^2 &= |iz-(z+iz)|^2 = |-3-2i|^2 = 13 \\\\ CA^2 &= |z-iz|^2 = |5-i|^2 = 26 \\end{aligned}",
+    "\\begin{aligned} AB^2 &= |(z+iz)-z|^2 \\\\ &= |-2+3i|^2 = 13 \\\\ BC^2 &= |iz-(z+iz)|^2 \\\\ &= |-3-2i|^2 = 13 \\\\ CA^2 &= |z-iz|^2 \\\\ &= |5-i|^2 = 26 \\end{aligned}"
   ]
 ]);
