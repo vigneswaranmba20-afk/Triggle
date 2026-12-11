@@ -49,13 +49,21 @@ async function open(page, url) {
 }
 
 function solution(page) {
-  return page.evaluate(() => ({
-    final: document.querySelector('#answerText').textContent,
-    steps: document.querySelector('#stepsList').textContent,
-    math: [...document.querySelectorAll('#stepsList math')].map(node => node.textContent),
-    marks: [...document.querySelectorAll('.vp-mark,.vp-total')].map(node => node.textContent),
-    learned: document.querySelector('#markDone').getAttribute('aria-pressed'),
-  }));
+  return page.evaluate(() => {
+    const list = document.querySelector('#stepsList').cloneNode(true);
+    const figures = [...list.querySelectorAll('.g10-solution-figure')].map(node => node.dataset.figureRef);
+    // Plot labels are laid out on animation frames. Compare the figure identity
+    // and caption alongside the working, without snapshotting animation state.
+    list.querySelectorAll('.g10-solution-graphic').forEach(node => node.remove());
+    return {
+      final: document.querySelector('#answerText').textContent,
+      steps: list.textContent,
+      math: [...list.querySelectorAll('math')].map(node => node.textContent),
+      figures,
+      marks: [...document.querySelectorAll('.vp-mark,.vp-total')].map(node => node.textContent),
+      learned: document.querySelector('#markDone').getAttribute('aria-pressed'),
+    };
+  });
 }
 
 async function checkLayout(page, label) {
