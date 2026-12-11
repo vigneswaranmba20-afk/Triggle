@@ -8,15 +8,15 @@
   },
   "chapter": 10,
   "exercise": "10.8",
-  "sourceReview": "Both exercise page pairs visually checked. Printed logarithm approximations are retained. Solutions round the exact values only at the end.",
+  "sourceReview": "Compared all questions with English PDF pages 178–179 and Tamil PDF pages 188–189, and all answers with English PDF page 263 and Tamil PDF page 280. Both keys print 51.91 minutes for 7(ii); the exact expression gives 51.89 minutes when rounded to two places. Both keys give whole degrees or approximate clock minutes for 8(i) and 8(ii).",
   "questions": {
     "1": {
       "enPage": 174,
       "taPage": 184,
       "prompt": [
         {
-          "en": "The growth rate of a bacterial culture is proportional to the number present. The number triples in 5 hours. How many will be present after 10 hours?",
-          "ta": "நுண்ணுயிர் வளர்ப்பில் பாக்டீரியாக்களின் பெருக்க வீதம் அப்போதுள்ள எண்ணிக்கைக்கு நேர்விகிதம். 5 மணி நேரத்தில் எண்ணிக்கை மும்மடங்காகிறது. 10 மணி நேரத்திற்குப் பின் எண்ணிக்கை என்ன?",
+          "en": "The rate of increase in the number of bacteria in a certain bacteria culture is proportional to the number present. Given that the number triples in 5 hours, find how many bacteria will be present after 10 hours?",
+          "ta": "நுண்ணுயிர்களின் பெருக்கத்தில், பாக்டீரியாக்களின் எண்ணிக்கையின் பெருக்க வீதமானது அதில் காணப்படும் பாக்டீரியாக்களின் எண்ணிக்கையின் விகிதமாக உள்ளது. இப்பெருக்கத்தால் பாக்டீரியாவின் எண்ணிக்கை 5 மணி நேரத்தில் மும்மடங்காகிறது எனில், 10 மணி நேர முடிவில் பாக்டீரியாக்களின் எண்ணிக்கை என்னவாக இருக்கும்?",
           "math": []
         }
       ]
@@ -26,22 +26,21 @@
       "taPage": 184,
       "prompt": [
         {
-          "en": "The rate of increase of a city’s population is proportional to its population at any time «t». It grew from 3,00,000 to 4,00,000 in 40 years. Find the population at time «t».",
-          "ta": "ஒரு நகரத்தின் மக்கள் தொகை வளர்ச்சி வீதம் «t» நேரத்து மக்கள் தொகைக்கு நேர்விகிதம். 40 ஆண்டுகளில் மக்கள் தொகை 3,00,000-லிருந்து 4,00,000 ஆக அதிகரித்தது. «t» நேரத்தில் மக்கள் தொகையைக் காண்க.",
+          "en": "Find the population of a city at any time «t», given that the rate of increase of population is proportional to the population at that instant and that in a period of 40 years the population increased from 3,00,000 to 4,00,000.",
+          "ta": "ஒரு நகரத்தின் மக்கள் தொகை வளர்ச்சி வீதம் «t» நேரத்தில் உள்ள மக்கள் தொகையின் விகிதமாக அமைந்துள்ளது. மேலும் நகரத்தின் மக்கள் தொகை 40 ஆண்டுகளில் 3,00,000லிருந்து 4,00,000 ஆக அதிகரித்துள்ளது எனக் கொடுக்கப்பட்டுள்ளது எனில், «t» நேரத்தில் அந்நகரத்தின் மக்கள் தொகையைக் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "sourceNotationDifference": "Tamil names t both in the proportionality condition and in the request. English names t once and uses “that instant” in the condition."
     },
     "3": {
       "enPage": 174,
       "taPage": 184,
       "prompt": [
         {
-          "en": "An electric circuit has applied electromotive force «E», resistance «R» and self-inductance «L». Find the current «i» at time «t» when «E=0».",
-          "ta": "மின்சுற்றில் «E» செலுத்தப்படும் மின்னியக்கு விசை; «R» மின்தடை; «L» தன்மின் தூண்டல் எண். «E=0» எனில் «t» நேரத்தில் மின்னோட்டம் «i»-ஐக் காண்க.",
-          "math": [
-            "E=Ri+L\\dfrac{di}{dt}"
-          ]
+          "en": "The equation of electromotive force for an electric circuit containing resistance and self-inductance is «E=Ri+L\\dfrac{di}{dt}», where «E» is the electromotive force is given to the circuit, «R» the resistance and «L», the coefficient of induction. Find the current «i» at time «t» when «E=0».",
+          "ta": "மின்தடை மற்றும் தன் மின் தூண்டல் கொண்ட ஒரு மின் சுற்றின் மின் இயக்கு விசையின் சமன்பாடு «E=Ri+L\\dfrac{di}{dt}» ஆகும். இங்கு «E» என்பது மின் சுற்றுக்கு கொடுக்கப்படும் மின் இயக்கு விசை, «R» என்பது மின்தடை மற்றும் «L» என்பது தன் மின் தூண்டல் எண் ஆகும். «E=0» எனும்போது «t» நேரத்தில், மின்சாரம் «i»ஐக் காண்க.",
+          "math": []
         }
       ]
     },
@@ -50,8 +49,8 @@
       "taPage": 184,
       "prompt": [
         {
-          "en": "A motorboat travelling at 10 m/s has its engine shut off. Thereafter the retardation equals the velocity at that moment. Find the velocity after 2 seconds.",
-          "ta": "வினாடிக்கு 10 மீட்டர் வேகத்தில் செல்லும் விசைப்படகின் இயந்திரம் நிறுத்தப்படுகிறது. அதன் பின்னர் குறைமுடுக்கம் அந்நேரத் திசைவேகத்திற்குச் சமம். 2 வினாடிகளுக்குப் பின் திசைவேகத்தைக் காண்க.",
+          "en": "The engine of a motor boat moving at 10 m/s is shut off. Given that the retardation at any subsequent time (after shutting off the engine) equal to the velocity at that time. Find the velocity after 2 seconds of switching off the engine.",
+          "ta": "வினாடிக்கு 10 மீட்டர் வேகத்தில் இயங்கும் ஒரு மின்விசைப் படகின் இயந்திரம் நிறுத்தப்படுகிறது. அதன் பின்னர் ஏதேனும் ஒரு நேரத்தில் (இயந்திரம் நிறுத்தப்பட்ட பிறகு) மின் விசைப் படகின் வேகம் குறையும் வீதமானது அந்நேரத்தில் அதன் திசைவேகத்திற்கு சமமாக உள்ளது எனக் கொடுக்கப்பட்டுள்ளது. இயந்திரம் நிறுத்தப்பட்ட 2 வினாடிகளுக்குப் பிறகு விசைப்படகின் திசைவேகம் காண்க.",
           "math": []
         }
       ]
@@ -61,8 +60,8 @@
       "taPage": 184,
       "prompt": [
         {
-          "en": "A person deposits ₹10,000 at 5% annual interest compounded continuously. Find the balance after 18 months.",
-          "ta": "ஆண்டுக்கு 5% தொடர் கூட்டுவட்டியில் ஒருவர் ₹10,000 வைப்புச் செய்கிறார். 18 மாதங்களுக்குப் பின் இருப்புத் தொகையைக் காண்க.",
+          "en": "Suppose a person deposits ₹10,000 in a bank account at the rate of 5% per annum compounded continuously. How much money will be in his bank account 18 months later?",
+          "ta": "வருடத்திற்கு 5% தொடர் கூட்டு வீதத்தில் ஒருவர் ₹10,000-த்தை வங்கிக் கணக்கில் முதலீடு செய்கிறார். 18 மாதங்களுக்குப் பின்னர் அவர் வங்கிக் கணக்கில் எவ்வளவு தொகை இருக்கும்?",
           "math": []
         }
       ]
@@ -72,8 +71,8 @@
       "taPage": 184,
       "prompt": [
         {
-          "en": "Radioactive nuclei decay at a rate proportional to the number present. A sample loses 10% of its original nuclei in 100 years. What percentage remains after 1000 years?",
-          "ta": "கதிரியக்க அணுக்கருக்களின் சிதைவு வீதம் அப்போதுள்ள எண்ணிக்கைக்கு நேர்விகிதம். 100 ஆண்டுகளில் தொடக்க அணுக்கருக்களில் 10% சிதைகின்றன. 1000 ஆண்டுகளுக்குப் பின் எத்தனை சதவீதம் எஞ்சும்?",
+          "en": "Assume that the rate at which radioactive nuclei decay is proportional to the number of such nuclei that are present in a given sample. In a certain sample 10% of the original number of radioactive nuclei have undergone disintegration in a period of 100 years. What percentage of the original radioactive nuclei will remain after 1000 years?",
+          "ta": "ஒரு மாதிரியில் காணப்படும் கதிரியக்க அணுக்கருக்கள் சிதைவுறும் வீதமானது அந்நேரத்தில் அந்த மாதிரியில் காணப்படும் அணுக்கருக்களின் எண்ணிக்கைக்கு விகிதமாக அமைந்துள்ளது. 100 ஆண்டு கால இடைவெளியில் ஒரு மாதிரியில் ஆரம்பத்தில் காணப்படும் கதிரியக்க அணுக்கருக்களின் எண்ணிக்கையில் 10% சிதைவுறுகிறது. 1000 ஆண்டுகள் முடிவில் ஆரம்பத்தில் காணப்படும் கதிரியக்க அணுக்கருக்களின் எண்ணிக்கையில் எவ்வளவு மீதமிருக்கும்?",
           "math": []
         }
       ]
@@ -83,8 +82,8 @@
       "taPage": 185,
       "prompt": [
         {
-          "en": "Water at 100 °C cools to 80 °C in 10 minutes in a room at 25 °C. Find the water temperature after 20 minutes.",
-          "ta": "25 °C வெப்பநிலையுள்ள அறையில் 100 °C வெப்பநிலையிலுள்ள நீர் 10 நிமிடங்களில் 80 °C ஆகக் குளிர்கிறது. 20 நிமிடங்களுக்குப் பின் நீரின் வெப்பநிலையைக் காண்க.",
+          "en": "Water at temperature 100 °C cools in 10 minutes to 80 °C in a room temperature of 25 °C. Find (i) The temperature of water after 20 minutes",
+          "ta": "வெப்பநிலை 25 °C ஆக உள்ள ஒரு அறையில் வைக்கப்பட்டுள்ள நீரின் வெப்பநிலை 100 °C ஆகும். 10 நிமிடங்களில் நீரின் வெப்பநிலை 80 °C ஆகக் குறைந்து விடுகிறது எனில், (i) 20 நிமிடங்களுக்குப் பின்னர் நீரின் வெப்பநிலை",
           "math": []
         }
       ]
@@ -94,11 +93,10 @@
       "taPage": 185,
       "prompt": [
         {
-          "en": "Water at 100 °C cools to 80 °C in 10 minutes in a room at 25 °C. Find when the temperature is 40 °C.",
-          "ta": "25 °C வெப்பநிலையுள்ள அறையில் 100 °C வெப்பநிலையிலுள்ள நீர் 10 நிமிடங்களில் 80 °C ஆகக் குளிர்கிறது. வெப்பநிலை 40 °C ஆகும் நேரத்தைக் காண்க.",
+          "en": "Water at temperature 100 °C cools in 10 minutes to 80 °C in a room temperature of 25 °C. Find (ii) The time when the temperature is 40 °C",
+          "ta": "வெப்பநிலை 25 °C ஆக உள்ள ஒரு அறையில் வைக்கப்பட்டுள்ள நீரின் வெப்பநிலை 100 °C ஆகும். 10 நிமிடங்களில் நீரின் வெப்பநிலை 80 °C ஆகக் குறைந்து விடுகிறது எனில், (ii) வெப்பநிலை 40 °C ஆக இருக்கும்போது நேரம் காண்க.",
           "math": [
-            "\\log_e(11/15)=-0.3101",
-            "\\log_e5=1.6094"
+            "[\\log_e\\frac{11}{15}=-0.3101;\\ \\log_e5=1.6094]"
           ]
         }
       ]
@@ -108,10 +106,10 @@
       "taPage": 185,
       "prompt": [
         {
-          "en": "At 10:00 a.m., a woman puts coffee from a microwave oven on a kitchen counter to cool. It is 180 °F then and 160 °F ten minutes later. The kitchen stays at 70 °F. Find the coffee temperature at 10:15 a.m.",
-          "ta": "காலை 10:00 மணிக்கு ஒரு பெண் நுண்ணலை அடுப்பிலிருந்து சூடான காபியை எடுத்து சமையலறையில் குளிர வைக்கிறார். அப்போது வெப்பநிலை 180 °F; 10 நிமிடங்களுக்குப் பிறகு 160 °F. சமையலறை தொடர்ந்து 70 °F வெப்பநிலையில் உள்ளது. காலை 10:15 மணிக்கு காபியின் வெப்பநிலையைக் காண்க.",
+          "en": "At 10.00 A.M. a woman took a cup of hot instant coffee from her microwave oven and placed it on a nearby Kitchen counter to cool. At this instant the temperature of the coffee was 180 °F, and 10 minutes later it was 160 °F. Assume that constant temperature of the kitchen was 70 °F. (i) What was the temperature of the coffee at 10.15A.M.?",
+          "ta": "காலை 10.00 மணிக்கு பெண் ஒருவர் தன்னுடைய மைக்ரோ அலை சமையல் அடுப்பிலிருந்து சூடான காபியை வெளியில் எடுத்து அது குளிர்வதற்காக அருகில் உள்ள சமையல் அறையில் வைக்கிறார். அந்நேரத்தில் காபியின் வெப்பநிலை 180 °F ஆகும். மேலும், 10 நிமிடங்களுக்குப் பிறகு அதன் வெப்பநிலை 160 °F ஆகும். சமையல் அறையின் நிலையான வெப்பநிலை 70 °F எனில் (i) காலை 10.15 மணிக்கு காபியின் வெப்பநிலைக் காண்க.",
           "math": [
-            "\\log(9/11)=-0.2006"
+            "[\\log\\frac9{11}=-0.2006]"
           ]
         }
       ]
@@ -121,11 +119,11 @@
       "taPage": 185,
       "prompt": [
         {
-          "en": "At 10:00 a.m., a woman puts coffee from a microwave oven on a kitchen counter to cool. It is 180 °F then and 160 °F ten minutes later. The kitchen stays at 70 °F. When is the coffee between 130 °F and 140 °F?",
-          "ta": "காலை 10:00 மணிக்கு ஒரு பெண் நுண்ணலை அடுப்பிலிருந்து சூடான காபியை எடுத்து சமையலறையில் குளிர வைக்கிறார். அப்போது வெப்பநிலை 180 °F; 10 நிமிடங்களுக்குப் பிறகு 160 °F. சமையலறை தொடர்ந்து 70 °F வெப்பநிலையில் உள்ளது. காபி 130 °F-க்கும் 140 °F-க்கும் இடையில் இருக்கும் நேரத்தைக் காண்க.",
+          "en": "At 10.00 A.M. a woman took a cup of hot instant coffee from her microwave oven and placed it on a nearby Kitchen counter to cool. At this instant the temperature of the coffee was 180 °F, and 10 minutes later it was 160 °F. Assume that constant temperature of the kitchen was 70 °F. (ii) The woman likes to drink coffee when its temperature is between 130 °F and 140 °F. between what times should she have drunk the coffee?",
+          "ta": "காலை 10.00 மணிக்கு பெண் ஒருவர் தன்னுடைய மைக்ரோ அலை சமையல் அடுப்பிலிருந்து சூடான காபியை வெளியில் எடுத்து அது குளிர்வதற்காக அருகில் உள்ள சமையல் அறையில் வைக்கிறார். அந்நேரத்தில் காபியின் வெப்பநிலை 180 °F ஆகும். மேலும், 10 நிமிடங்களுக்குப் பிறகு அதன் வெப்பநிலை 160 °F ஆகும். சமையல் அறையின் நிலையான வெப்பநிலை 70 °F எனில் (ii) வெப்பநிலை 130 °F க்கும் 140 °F க்கும் இடைப்பட்டதாக இருக்கும்போது அவர் காபியை அருந்த நினைத்ததால், எந்நேரத்திற்கு இடையில் அவர் காபியை அருந்த வேண்டும்?",
           "math": [
-            "\\log(6/11)=-0.6061",
-            "\\log(7/11)=-0.4519"
+            "[\\log\\frac6{11}=-0.6061]",
+            "[\\log\\frac7{11}=-0.4519]"
           ]
         }
       ]
@@ -135,8 +133,8 @@
       "taPage": 185,
       "prompt": [
         {
-          "en": "Boiling water at 100 °C is removed from a stove at time zero and left to cool in the kitchen. It is 80 °C after 5 minutes and 65 °C after another 5 minutes. Find the kitchen temperature.",
-          "ta": "100 °C வெப்பநிலையில் கொதிக்கும் நீர் தொடக்க நேரத்தில் அடுப்பிலிருந்து இறக்கி சமையலறையில் குளிர வைக்கப்படுகிறது. 5 நிமிடங்களுக்குப் பின் 80 °C, மேலும் 5 நிமிடங்களுக்குப் பின் 65 °C. சமையலறையின் வெப்பநிலையைக் காண்க.",
+          "en": "A pot of boiling water at 100 °C is removed from a stove at time «t=0» and left to cool in the kitchen. After 5 minutes, the water temperature has decreased to 80 °C, and another 5 minutes later it has dropped to 65 °C. Determine the temperature of the kitchen.",
+          "ta": "ஒரு பாத்திரத்தில் 100 °C வெப்பநிலையில் கொதித்துக் கொண்டிருக்கும் நீரானது «t=0» எனும் நேரத்தில் அடுப்பின் மீது இருந்து இறக்கி குளிர்வதற்காக சமையலறையில் வைக்கப்படுகிறது. 5 நிமிடங்களுக்குப் பிறகு நீரின் வெப்பநிலை 80 °C ஆகக் குறைகிறது. மேலும், அடுத்த 5 நிமிடங்களுக்குப் பிறகு நீரின் வெப்பநிலை 65 °C ஆக குறைகிறது எனில், சமையலறையின் வெப்பநிலையைக் காண்க.",
           "math": []
         }
       ]
@@ -146,8 +144,8 @@
       "taPage": 185,
       "prompt": [
         {
-          "en": "A tank initially contains 50 litres of pure water. At time zero a solution containing 2 grams of salt per litre flows in at 3 litres per minute. The mixture is kept uniform and flows out at the same rate. Find the salt amount at time «t>0».",
-          "ta": "தொட்டியில் தொடக்கத்தில் 50 லிட்டர் தூய நீர் உள்ளது. தொடக்க நேரத்திலிருந்து லிட்டருக்கு 2 கிராம் உப்புள்ள கரைசல் நிமிடத்திற்கு 3 லிட்டர் வீதம் உள்ளே வருகிறது. சீராகக் கலக்கப்படும் கரைசல் அதே வீதத்தில் வெளியேறுகிறது. «t>0» நேரத்தில் உப்பின் அளவைக் காண்க.",
+          "en": "A tank initially contains 50 litres of pure water. Starting at time «t=0» a brine containing with 2 grams of dissolved salt per litre flows into the tank at the rate of 3 litres per minute. The mixture is kept uniform by stirring and the well-stirred mixture simultaneously flows out of the tank at the same rate. Find the amount of salt present in the tank at any time «t>0».",
+          "ta": "ஆரம்பத்தில் ஒரு தொட்டியில் 50 லிட்டர் தூய்மையான தண்ணீர் உள்ளது. தொடக்க நேரம் «t=0»-ல் ஒரு லிட்டர் நீரில் 2 கிராம் வீதம் கரைக்கப்பட்ட உப்புக் கரைசலானது ஒரு நிமிடத்திற்கு 3 லிட்டர் வீதம் தொட்டியில் விடப்படுகிறது. இக்கலவையானது தொடர்ந்து கலக்கப்பட்டு சீராக வைக்கப்படுகிறது. மேலும், அதே நேரத்தில் நன்கு கலக்கப்பட்ட இக்கலவையானது அதே வீதத்தில் தொட்டியிலிருந்து வெளியேறுகிறது. «t>0» எனும் ஏதேனும் ஒரு நேரத்தில் தொட்டியில் உள்ள உப்பின் அளவினைக் காண்க.",
           "math": []
         }
       ]

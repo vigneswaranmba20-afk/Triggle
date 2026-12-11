@@ -1,0 +1,92 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 2,
+  "exercise": "2.1",
+  "sourceReview": "Compared both question and answer page images. Each route repeats the printed shared instruction. All six items are symbolic simplifications. The neighbouring number-system diagram is outside the exercise and is not required for any item. The printed answer key is on English p. 283 / PDF 291 and Tamil p. 311 / PDF 319.",
+  "questions": {
+    "1": {
+      "enPage": 54,
+      "taPage": 60,
+      "prompt": [
+        {
+          "en": "Simplify the following:",
+          "ta": "பின்வருவனவற்றை சுருக்குக :",
+          "math": [
+            "i^{1947}+i^{1950}"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 54,
+      "taPage": 60,
+      "prompt": [
+        {
+          "en": "Simplify the following:",
+          "ta": "பின்வருவனவற்றை சுருக்குக :",
+          "math": [
+            "i^{1948}-i^{-1869}"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 54,
+      "taPage": 60,
+      "prompt": [
+        {
+          "en": "Simplify the following:",
+          "ta": "பின்வருவனவற்றை சுருக்குக :",
+          "math": [
+            "\\sum_{n=1}^{12} i^n"
+          ]
+        }
+      ]
+    },
+    "4": {
+      "enPage": 54,
+      "taPage": 60,
+      "prompt": [
+        {
+          "en": "Simplify the following:",
+          "ta": "பின்வருவனவற்றை சுருக்குக :",
+          "math": [
+            "i^{59}+\\frac{1}{i^{59}}"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "enPage": 54,
+      "taPage": 60,
+      "prompt": [
+        {
+          "en": "Simplify the following:",
+          "ta": "பின்வருவனவற்றை சுருக்குக :",
+          "math": [
+            "i\\,i^2i^3\\cdots i^{2000}"
+          ]
+        }
+      ]
+    },
+    "6": {
+      "enPage": 54,
+      "taPage": 60,
+      "prompt": [
+        {
+          "en": "Simplify the following:",
+          "ta": "பின்வருவனவற்றை சுருக்குக :",
+          "math": [
+            "\\sum_{n=1}^{10} i^{n+50}"
+          ]
+        }
+      ]
+    }
+  }
+}

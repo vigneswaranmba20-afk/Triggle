@@ -218,7 +218,21 @@ test('SOCRATES universal route registry and fail-closed data-only eligibility', 
   const originalData=dataDocument(originalText);
   const encode=value=>'window.SocratesGrade12 = '+JSON.stringify(value,null,2)+';\n';
   assert.equal(Object.keys(records).length,1563);
-  assert.equal(validKeys.size,1562);
+  const holds={
+    'g12-ch9-ex9.10-q20':['en','ta'],
+    'g12-ch10-ex10.2-q2':['ta'],
+    'g12-ch11-ex11.6-q3':['ta'],
+    'g12-ch11-ex11.6-q10':['en','ta'],
+    'g12-ch11-ex11.6-q11':['en','ta'],
+    'g12-ch11-ex11.6-q18':['ta'],
+    'g12-ch11-ex11.6-q20':['en','ta'],
+    'g12-ch12-ex12.2-q3-iii':['en'],
+    'g12-ch12-ex12.2-q4-iii':['en','ta'],
+  };
+  assert.deepEqual(Object.fromEntries(Object.entries(records).filter(([,r])=>r.assessmentHold)
+    .map(([id,r])=>[id,r.assessmentHold])),holds);
+  assert.equal(validKeys.size,1562-Object.keys(holds).length);
+  for(const rid of Object.keys(holds))assert(!validKeys.has(rid));
   assert.equal(Object.values(records).filter(r=>r.example).length,467);
   assert.deepEqual([...new Set(Object.values(records).map(r=>r.chapter))].sort((a,b)=>a-b),Array.from({length:12},(_,i)=>i+1));
   assert.deepEqual([...groups['6.4']].sort(),['1','2','3','4','5-i','5-ii','5-iii','6','7','8','9'].map(k=>'g12-ch6-ex6.4-q'+k).sort());
@@ -275,6 +289,14 @@ test('SOCRATES universal route registry and fail-closed data-only eligibility', 
     // The reverse change is a deletion, which must still fail closed.
     assert.equal(createPlan(ctx,trusted,'web',{...opts,readSocrates:rev=>rev===base?encode(after):encode(before)}).strategy,'shadow');
   };
+  const integration=groups['9.10'];
+  assert.equal(integration.length,19);
+  addition(integration);
+  const integrationBase=without(originalData,integration);
+  const incompleteIntegration={...integrationBase,...Object.fromEntries(integration.slice(1).map(rid=>[rid,fixture(rid)]))};
+  assert.equal(createPlan(ctx,trusted,'web',{...opts,readSocrates:rev=>rev===base?encode(integrationBase):encode(incompleteIntegration)}).strategy,'shadow');
+  const held='g12-ch9-ex9.10-q20';
+  assert.throws(()=>dataDocument(encode({...originalData,[held]:fixture(held)})));
   for(let chapter=1;chapter<=12;chapter++){
     const candidates=Object.keys(groups).filter(g=>!g.startsWith('examples-')&&
       records[groups[g][0]].chapter===chapter&&groups[g].length<=MAX_CHANGED);

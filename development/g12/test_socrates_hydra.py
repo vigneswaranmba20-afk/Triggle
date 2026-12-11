@@ -41,6 +41,21 @@ class HydraTests(unittest.TestCase):
         raw = PREFIX + '{}' + ';\n'
         self.assertNotEqual(plan['baseline_sha256'], self.plan(raw=raw)['baseline_sha256'])
 
+    def test_reviewed_hold_is_source_bound_and_excluded_from_assignment(self):
+        plan = self.plan()
+        held = self.ids[0]
+        self.registry[held]['assessmentHold'] = ['ta']
+        scoped = self.plan()
+        self.assertEqual(scoped['assessmentHolds'], {held: ['ta']})
+        self.assertEqual(scoped['routes'], plan['routes'] - 1)
+        self.assertNotIn(held, {rid for lane in scoped['lanes'] for rid in lane['ids']})
+        self.assertNotEqual(scoped['source_sha256'], plan['source_sha256'])
+        rows = copy.deepcopy(self.rows)
+        rows[0]['prompt'][0]['ta'] = 'மாற்றம்'
+        self.assertNotEqual(scoped['source_sha256'], self.plan(rows=rows)['source_sha256'])
+        with self.assertRaisesRegex(ValueError, 'held question already has a scored overlay'):
+            self.plan(raw=PREFIX + json.dumps({held: {'old': True}}) + ';\n')
+
     def test_assemble_preserves_existing_and_rejects_bad_fragments(self):
         plan = self.plan()
         existing = overlay(self.raw)

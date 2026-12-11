@@ -23,5 +23,10 @@
     "question": "tn-dge-g12-2025-mar-maths-q17",
     "item": "g12-ch9-ex9.9-q3",
     "reason": "Compared the original bilingual March 2025 paper PDF page 85 with textbook EN PDF 143 and TA PDF 150. The exam rotates the region enclosed by y^2=x(a-x) about the x-axis. Exercise 9.9 Q3 rotates the region between x^2=1+y and y=3 about the y-axis. The defining curves and axis differ."
+  },
+  {
+    "question": "tn-dge-g12-2025-jun-supp-maths-q17",
+    "item": "g12-ch11-ex11.6-q18",
+    "reason": "Compared the original bilingual June 2025 supplementary paper PDF page 6 with textbook EN PDF 225 and TA PDF 237. The English variance question and four options agree. The Tamil textbook asks for the distribution (பரவல்). The Tamil exam asks for the variance (பரவற்படி)."
   }
 ]

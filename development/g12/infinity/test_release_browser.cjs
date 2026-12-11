@@ -348,7 +348,8 @@ async function check(base, engine) {
         assert.equal(await page.locator('.practice-review-item[data-result="unanswered"]').count(),
           chapter === 1 ? 3 : expected.length);
       }
-      assert.equal(data.textbookHolds.length, 30);
+      assert.equal(data.textbookHolds.length, 32);
+      for (const key of [3, 10, 11, 18, 20]) assert(data.textbookHolds.includes(`g12-ch11-ex11.6-q${key}`));
       assert.deepEqual(heldLinks, new Set(data.textbookHolds));
       for (const {route, videoIds} of fusion) {
         await go(route);
@@ -358,7 +359,7 @@ async function check(base, engine) {
         assert.equal(await page.locator('main video').count(), 0, route);
       }
       assert.deepEqual(errors, []);
-      console.log(`PASS ${engine.name()} ${language} · ${base.origin} · 12 chapter concept indexes, 53 concept routes, ${scenes} scenes, 143 MCQ answers, 12 full chapter banks, Exam and 30 held links`);
+      console.log(`PASS ${engine.name()} ${language} · ${base.origin} · 12 chapter concept indexes, 53 concept routes, ${scenes} scenes, 143 MCQ answers, 12 full chapter banks, Exam and ${data.textbookHolds.length} held links`);
       await page.close();
     }
   } finally {

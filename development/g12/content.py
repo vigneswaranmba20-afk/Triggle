@@ -51,6 +51,12 @@ def textbook_item(source, key, quick, deep, answer, **extra):
     provenance = {'volume': source['volume'], 'pdfOffset': source['pdfOffset']} if source['volume'] != 1 else {}
     if 'figure' in row:
         extra.setdefault('figure', row['figure'])
+    if 'assessmentHold' in row:
+        hold = row['assessmentHold']
+        reason = row.get('sourceDiscrepancy')
+        if hold not in (['en'], ['ta'], ['en', 'ta']) or not isinstance(reason, str) or not reason.strip():
+            raise ValueError(f'Invalid source assessment hold for exercise {exercise}, question {key}')
+        extra['assessmentHold'] = hold
     return dict(
         id=f'g12-ch{chapter}-ex{exercise}-q{key}', chapter=chapter, exercise=exercise, key=key,
         pages=pair(row['enPage'], row['taPage']), prompt=row['prompt'],

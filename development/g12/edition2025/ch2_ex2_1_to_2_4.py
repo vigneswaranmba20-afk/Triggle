@@ -2,7 +2,12 @@
 from content import block as b, ch2_item as q, pair as p, textbook_item, textbook_source
 
 
+EX21 = textbook_source('g12-ch2-ex2-1-2025.json')
 EX22 = textbook_source('g12-ch2-ex2-2-2025.json')
+
+
+def ex21(key, quick, deep, answer):
+    return textbook_item(EX21, key, quick, deep, answer)
 
 
 def ex22(key, quick, deep, answer, **extra):
@@ -12,8 +17,7 @@ def ex22(key, quick, deep, answer, **extra):
 def records():
     return [
         # --- Exercise 2.1 (EN p.54, TA p.60) ---
-        q(1, "1", 54, 60,
-          [b("Simplify: «i^{1947} + i^{1950}»", "சுருக்குக: «i^{1947} + i^{1950}»")],
+        ex21("1",
           [
               b("Use the remainder of each exponent on division by 4, since «i^4=1».",
                 "«i^4=1» என்பதால் ஒவ்வொரு அடுக்கையும் 4-ஆல் வகுக்கும்போது கிடைக்கும் மீதியைப் பயன்படுத்துக.",
@@ -29,8 +33,7 @@ def records():
           ],
           b("The simplified value is", "சுருக்கிய மதிப்பு", r"-1 - i")),
 
-        q(1, "2", 54, 60,
-          [b("Simplify: «i^{1948} - i^{-1869}»", "சுருக்குக: «i^{1948} - i^{-1869}»")],
+        ex21("2",
           [
               b("Write each exponent as a multiple of 4 plus a remainder from 0 to 3.",
                 "ஒவ்வொரு அடுக்கையும் 4-ன் ஒரு மடங்குடன் 0 முதல் 3 வரையிலான மீதியைக் கூட்டி எழுதவும்.",
@@ -46,8 +49,7 @@ def records():
           ],
           b("The simplified value is", "சுருக்கிய மதிப்பு", r"1 + i")),
 
-        q(1, "3", 54, 60,
-          [b("Simplify: «\\sum_{n=1}^{12} i^n»", "சுருக்குக: «\\sum_{n=1}^{12} i^n»")],
+        ex21("3",
           [
               b("Group the 12 consecutive powers into three blocks of 4 consecutive powers.",
                 "12 தொடர்ச்சியான அடுக்குகளை 4-ன் மூன்று தொகுதிகளாகப் பிரிக்கவும்.",
@@ -64,8 +66,7 @@ def records():
           ],
           b("The sum is", "கூடுதல்", r"0")),
 
-        q(1, "4", 54, 60,
-          [b("Simplify: «i^{59} + \\dfrac{1}{i^{59}}»", "சுருக்குக: «i^{59} + \\dfrac{1}{i^{59}}»")],
+        ex21("4",
           [
               b("Reduce «i^{59}» using «59 = 4(14) + 3».", "«59 = 4(14) + 3» எனப் பிரித்து «i^{59}»-ஐக் காண்க.",
                 r"i^{59} = i^3 = -i"),
@@ -80,8 +81,7 @@ def records():
           ],
           b("The simplified value is", "சுருக்கிய மதிப்பு", r"0")),
 
-        q(1, "5", 54, 60,
-          [b("Simplify: «i \\, i^2 \\, i^3 \\cdots i^{2000}»", "சுருக்குக: «i \\, i^2 \\, i^3 \\cdots i^{2000}»")],
+        ex21("5",
           [
               b("Add the exponents using «1 + 2 + \\cdots + n = \\dfrac{n(n+1)}{2}».",
                 "அடுக்குகளைக் கூட்டவும்: «1 + 2 + \\cdots + n = \\dfrac{n(n+1)}{2}».",
@@ -98,8 +98,7 @@ def records():
           ],
           b("The product is", "பெருக்கற்பலன்", r"1")),
 
-        q(1, "6", 54, 60,
-          [b("Simplify: «\\sum_{n=1}^{10} i^{n+50}»", "சுருக்குக: «\\sum_{n=1}^{10} i^{n+50}»")],
+        ex21("6",
           [
               b("Factor out «i^{50}» and group the first 8 terms into two blocks of 4.",
                 "«i^{50}»-ஐப் பொதுவாக எடுத்து, முதல் 8 உறுப்புகளை 4-ன் இரு தொகுதிகளாகப் பிரிக்கவும்.",

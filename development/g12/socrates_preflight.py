@@ -187,7 +187,8 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
         expected_options = page.evaluate("(blocks)=>blocks.map(b=>paragraph(b).textContent)", row["options"])
         assert choices.locator(".step").all_text_contents() == expected_options, rid
         correct = row.get("correctByLanguage", {}).get(language, row.get("correct", []))
-        source_dependent = page.evaluate("(id)=>sourceDependentChoices.has(id) || (document.documentElement.lang==='ta' && tamilSourceDependentChoices.has(id))", rid)
+        source_dependent = language in row.get("assessmentHold", []) or page.evaluate(
+            "(id)=>sourceDependentChoices.has(id) || (document.documentElement.lang==='ta' && tamilSourceDependentChoices.has(id))", rid)
         if source_dependent or not correct:
             expect(page.locator(".options button:disabled")).to_have_count(len(row["options"]))
         else:

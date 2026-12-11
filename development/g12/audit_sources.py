@@ -8,6 +8,7 @@ import re
 import subprocess
 
 from build import HERE, REPO, content
+from edition2025.legacy import EX11
 from edition2025.ch3_ex3_1 import SOURCE as EX31
 from edition2025.ch3_ex3_7 import SOURCE as EX37
 from edition2025.ch4_ex4_6 import SOURCE as EX46
@@ -18,6 +19,7 @@ from edition2025.ch7_ex7_10 import SOURCE as EX710
 from edition2025.ch8_ex8_8 import SOURCE as EX88
 from edition2025.ch9_ex9_10 import SOURCE as EX910
 from edition2025.ch10_ex10_9 import SOURCE as EX109
+from edition2025.ch10_ex10_8 import SOURCE as EX108
 from edition2025.ch11_ex11_2 import SOURCE as EX112
 from edition2025.ch11_ex11_3 import SOURCE as EX113
 from edition2025.ch11_ex11_4 import SOURCE as EX114
@@ -157,7 +159,7 @@ def verify(source):
                 if q['chapter'] == 2:
                     inline_drift.add(q['id'])
                 else:
-                    source_differences = {'3.1': EX31, '3.7': EX37, '7.5': EX75, '8.8': EX88, '11.2': EX112, '11.3': EX113, '11.4': EX114, '11.5': EX115, '12.1': EX121, '12.3': EX123}
+                    source_differences = {'1.1': EX11, '3.1': EX31, '3.7': EX37, '7.5': EX75, '8.8': EX88, '10.8': EX108, '11.2': EX112, '11.3': EX113, '11.4': EX114, '11.5': EX115, '11.6': EX116, '12.1': EX121, '12.3': EX123}
                     assert q['exercise'] in source_differences, q['id']
                     evidence = source_differences[q['exercise']]['questions'][q['key']]
                     source_difference = evidence.get('sourceNotationDifference') or evidence.get('sourceDiscrepancy')

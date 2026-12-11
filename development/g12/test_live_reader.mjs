@@ -9,14 +9,33 @@ const { launchOptions } = require('../../site/tools/dashboard_test_support.cjs')
 
 export async function checkFinalStudyRoutes(page, origin) {
   const preview = new URL('/site/g12-preview/', origin).href;
-  const open = async id => {
-    await page.goto(`${preview}?lang=en#${id}`);
+  const open = async (id, language = 'en') => {
+    await page.goto(`${preview}?lang=${language}#${id}`);
     await page.locator(`main[data-route="${id}"] .answer`).waitFor();
     assert(await page.locator('.quick .katex').count(), `Missing solution math at ${id}`);
   };
   await open('g12-ch10-ex10.7-q2');
   await open('g12-ch11-ex11.6-q10');
   assert.equal(await page.locator('.options button:disabled').count(), 4);
+  for (const key of [3, 18]) {
+    const id = `g12-ch11-ex11.6-q${key}`;
+    await open(id);
+    assert.equal(await page.locator('.options button:enabled').count(), 4);
+    await page.locator('#language').tap();
+    assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
+    assert.equal(await page.locator('.options button:disabled').count(), 4);
+    assert.equal(await page.locator('.vp-toggle').count(), 0);
+  }
+  for (const language of ['en', 'ta']) {
+    await open('g12-ch11-ex11.6-q20', language);
+    assert.equal(await page.locator('.options button:disabled').count(), 4);
+    assert.equal(await page.locator('.vp-toggle').count(), 0);
+  }
+  await open('g12-ch10-ex10.2-q2', 'ta');
+  assert(await page.locator('.assessment-hold').isVisible());
+  assert.equal(await page.locator('.vp-toggle').count(), 0);
+  await page.locator('#language').tap();
+  assert.equal(await page.locator('.assessment-hold').count(), 0);
   await open('g12-ch12-ex12.3-q7');
   const correctChoice = page.locator('.options button').nth(2);
   await correctChoice.tap();

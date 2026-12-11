@@ -15,8 +15,8 @@
       "taPage": 179,
       "prompt": [
         {
-          "en": "Solve the linear differential equation.",
-          "ta": "நேரியல் வகைக்கெழுச் சமன்பாட்டின் தீர்வு காண்க.",
+          "en": "Solve the following Linear differential equations:",
+          "ta": "பின்வரும் நேரியல் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "\\cos x\\,\\dfrac{dy}{dx}+y\\sin x=1"
           ]
@@ -28,21 +28,22 @@
       "taPage": 179,
       "prompt": [
         {
-          "en": "Solve the linear differential equation.",
-          "ta": "நேரியல் வகைக்கெழுச் சமன்பாட்டின் தீர்வு காண்க.",
+          "en": "Solve the following Linear differential equations:",
+          "ta": "பின்வரும் நேரியல் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "(1-x^2)\\dfrac{dy}{dx}-xy=1"
           ]
         }
-      ]
+      ],
+      "sourceDiscrepancy": "Both printed keys give the interior real solution on |x|<1. The original equation also admits exterior branches, with a finite differentiable continuation at either endpoint when the adjacent constants are selected accordingly."
     },
     "3": {
       "enPage": 169,
       "taPage": 179,
       "prompt": [
         {
-          "en": "Solve the linear differential equation.",
-          "ta": "நேரியல் வகைக்கெழுச் சமன்பாட்டின் தீர்வு காண்க.",
+          "en": "Solve the following Linear differential equations:",
+          "ta": "பின்வரும் நேரியல் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "\\dfrac{dy}{dx}+\\dfrac yx=\\sin x"
           ]
@@ -54,8 +55,8 @@
       "taPage": 179,
       "prompt": [
         {
-          "en": "Solve the linear differential equation.",
-          "ta": "நேரியல் வகைக்கெழுச் சமன்பாட்டின் தீர்வு காண்க.",
+          "en": "Solve the following Linear differential equations:",
+          "ta": "பின்வரும் நேரியல் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "(x^2+1)\\dfrac{dy}{dx}+2xy=\\sqrt{x^2+4}"
           ]
@@ -67,8 +68,8 @@
       "taPage": 179,
       "prompt": [
         {
-          "en": "Solve the linear differential equation.",
-          "ta": "நேரியல் வகைக்கெழுச் சமன்பாட்டின் தீர்வு காண்க.",
+          "en": "Solve the following Linear differential equations:",
+          "ta": "பின்வரும் நேரியல் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "(2x-10y^3)\\,dy+y\\,dx=0"
           ]
@@ -80,8 +81,8 @@
       "taPage": 179,
       "prompt": [
         {
-          "en": "Solve the linear differential equation.",
-          "ta": "நேரியல் வகைக்கெழுச் சமன்பாட்டின் தீர்வு காண்க.",
+          "en": "Solve the following Linear differential equations:",
+          "ta": "பின்வரும் நேரியல் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "\\begin{aligned}x\\sin x\\,\\dfrac{dy}{dx}\\\\{}+(x\\cos x+\\sin x)y=\\sin x\\end{aligned}"
           ]
@@ -93,21 +94,22 @@
       "taPage": 179,
       "prompt": [
         {
-          "en": "Solve the linear differential equation.",
-          "ta": "நேரியல் வகைக்கெழுச் சமன்பாட்டின் தீர்வு காண்க.",
+          "en": "Solve the following Linear differential equations:",
+          "ta": "பின்வரும் நேரியல் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "(y-e^{\\sin^{-1}x})\\dfrac{dx}{dy}+\\sqrt{1-x^2}=0"
           ]
         }
-      ]
+      ],
+      "sourceDiscrepancy": "Both keys give the interior relation. Since the printed equation uses dx/dy, the original also admits the constant endpoint solutions x(y)≡1 and x(y)≡−1."
     },
     "8": {
       "enPage": 169,
       "taPage": 179,
       "prompt": [
         {
-          "en": "Solve the linear differential equation.",
-          "ta": "நேரியல் வகைக்கெழுச் சமன்பாட்டின் தீர்வு காண்க.",
+          "en": "Solve the following Linear differential equations:",
+          "ta": "பின்வரும் நேரியல் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "\\dfrac{dy}{dx}+\\dfrac{y}{(1-x)\\sqrt x}=1-\\sqrt x"
           ]
@@ -119,10 +121,10 @@
       "taPage": 179,
       "prompt": [
         {
-          "en": "Solve the linear differential equation.",
-          "ta": "நேரியல் வகைக்கெழுச் சமன்பாட்டின் தீர்வு காண்க.",
+          "en": "Solve the following Linear differential equations:",
+          "ta": "பின்வரும் நேரியல் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
-            "(1+x+xy^2)\\dfrac{dy}{dx}+y+y^3=0"
+            "(1+x+xy^2)\\dfrac{dy}{dx}+(y+y^3)=0"
           ]
         }
       ]
@@ -132,8 +134,8 @@
       "taPage": 179,
       "prompt": [
         {
-          "en": "Solve the linear differential equation.",
-          "ta": "நேரியல் வகைக்கெழுச் சமன்பாட்டின் தீர்வு காண்க.",
+          "en": "Solve the following Linear differential equations:",
+          "ta": "பின்வரும் நேரியல் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "\\dfrac{dy}{dx}+\\dfrac{y}{x\\log x}=\\dfrac{\\sin 2x}{\\log x}"
           ]
@@ -145,8 +147,8 @@
       "taPage": 179,
       "prompt": [
         {
-          "en": "Solve the linear differential equation.",
-          "ta": "நேரியல் வகைக்கெழுச் சமன்பாட்டின் தீர்வு காண்க.",
+          "en": "Solve the following Linear differential equations:",
+          "ta": "பின்வரும் நேரியல் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "(x+a)\\dfrac{dy}{dx}-2y=(x+a)^4"
           ]
@@ -158,8 +160,8 @@
       "taPage": 179,
       "prompt": [
         {
-          "en": "Solve the linear differential equation.",
-          "ta": "நேரியல் வகைக்கெழுச் சமன்பாட்டின் தீர்வு காண்க.",
+          "en": "Solve the following Linear differential equations:",
+          "ta": "பின்வரும் நேரியல் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "\\dfrac{dy}{dx}=\\dfrac{\\sin^2 x}{1+x^3}-\\dfrac{3x^2}{1+x^3}y"
           ]
@@ -171,8 +173,8 @@
       "taPage": 179,
       "prompt": [
         {
-          "en": "Solve the linear differential equation.",
-          "ta": "நேரியல் வகைக்கெழுச் சமன்பாட்டின் தீர்வு காண்க.",
+          "en": "Solve the following Linear differential equations:",
+          "ta": "பின்வரும் நேரியல் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "x\\dfrac{dy}{dx}+y=x\\log x"
           ]
@@ -184,8 +186,8 @@
       "taPage": 179,
       "prompt": [
         {
-          "en": "Solve the linear differential equation.",
-          "ta": "நேரியல் வகைக்கெழுச் சமன்பாட்டின் தீர்வு காண்க.",
+          "en": "Solve the following Linear differential equations:",
+          "ta": "பின்வரும் நேரியல் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "x\\dfrac{dy}{dx}+2y-x^2\\log x=0"
           ]
@@ -197,12 +199,16 @@
       "taPage": 179,
       "prompt": [
         {
-          "en": "Solve the linear differential equation.",
-          "ta": "நேரியல் வகைக்கெழுச் சமன்பாட்டின் தீர்வு காண்க.",
+          "en": "Solve the following Linear differential equations:",
+          "ta": "பின்வரும் நேரியல் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
-            "\\dfrac{dy}{dx}+\\dfrac{3y}{x}=\\dfrac1{x^2}",
-            "y=2\\quad(x=1)"
+            "\\dfrac{dy}{dx}+\\dfrac{3y}{x}=\\dfrac1{x^2},"
           ]
+        },
+        {
+          "en": "given that «y=2» when «x=1»",
+          "ta": "«x=1» எனில் «y=2»",
+          "math": []
         }
       ]
     }

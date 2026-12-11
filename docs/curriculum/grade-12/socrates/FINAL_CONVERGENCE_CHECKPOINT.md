@@ -1,6 +1,6 @@
 # SOCRATES XII · Final Convergence checkpoint
 
-**Status — PARTIAL / BLOCKED FOR PUBLICATION.** The draft candidate covers 209 exercise routes, including 172 added in this continuation. Independent human Tamil editorial approval, the remaining curriculum, and exact-commit release acceptance are pending. This checkpoint does not certify full chapter completion.
+**Partial draft.** The candidate adds 368 bilingual exercise overlays, including 159 in the latest continuation. Independent Tamil editorial approval, the remaining curriculum, and exact-commit release acceptance are pending.
 
 The reconciled remote main was `73e29c371ef67020c7aa66bd5ac0bb89534b7ad1`. PRs #640 and #642–647 are merged. PR #641 was open, 83 commits behind main at intake, and had three review-only solutions. The three routes were recompiled from the pilot's existing authoring and checks against the canonical bank on current main. The stale PR was left open for provenance.
 
@@ -8,21 +8,23 @@ The reconciled remote main was `73e29c371ef67020c7aa66bd5ac0bb89534b7ad1`. PRs #
 
 | Chapter | Exercises | Worked examples | Existing exercise overlays preserved | Existing example overlays preserved | Candidate Exam and Detailed overlays | Routes without overlay |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 · Applications of Matrices and Determinants | 91 | 40 | 0 | 0 | 0 | 131 |
-| 2 · Complex Numbers | 112 | 36 | 0 | 0 | 0 | 148 |
+| 1 · Applications of Matrices and Determinants | 91 | 40 | 0 | 0 | 19 | 112 |
+| 2 · Complex Numbers | 112 | 36 | 0 | 0 | 15 | 133 |
 | 3 · Theory of Equations | 55 | 31 | 0 | 0 | 0 | 86 |
 | 4 · Inverse Trigonometric Functions | 81 | 29 | 0 | 0 | 0 | 110 |
 | 5 · Two Dimensional Analytical Geometry-II | 93 | 41 | 0 | 0 | 0 | 134 |
 | 6 · Applications of Vector Algebra | 102 | 56 | 102 | 56 | 0 | 0 |
 | 7 · Applications of Differential Calculus | 125 | 72 | 125 | 72 | 0 | 0 |
 | 8 · Differentials and Partial Derivatives | 94 | 22 | 94 | 22 | 0 | 0 |
-| 9 · Applications of Integration | 75 | 69 | 0 | 69 | 55 | 20 |
-| 10 · Ordinary Differential Equations | 107 | 30 | 0 | 0 | 50 | 87 |
-| 11 · Probability Distributions | 86 | 22 | 0 | 0 | 66 | 42 |
-| 12 · Discrete Mathematics | 75 | 19 | 0 | 0 | 38 | 56 |
-| **Total** | **1,096** | **467** | **321** | **219** | **209** | **814** |
+| 9 · Applications of Integration | 75 | 69 | 0 | 69 | 74 | 1 |
+| 10 · Ordinary Differential Equations | 107 | 30 | 0 | 0 | 106 | 31 |
+| 11 · Probability Distributions | 86 | 22 | 0 | 0 | 81 | 27 |
+| 12 · Discrete Mathematics | 75 | 19 | 0 | 0 | 73 | 21 |
+| **Total** | **1,096** | **467** | **321** | **219** | **368** | **655** |
 
-The 540 baseline routes include 539 unchanged data records plus the separate original Exercise 6.1 Q9 pilot. The candidate has 749 routes with an overlay, including that pilot. Routes without overlays have existing canonical working and final answers. The inventory lists exact route IDs, per-chapter figure, concept, MCQ and marking counts, and known source holds. It counts 211 routes with canonical figures, 250 textbook MCQs (30 held from scoring), and 299 exact whole-question ECHO mappings. The current INFINITY register has 34 authored lessons, 19 legacy concept routes, 80 mapped textbook sections, 11 introductory sections, and 143 authored conceptual MCQs. These are inventory counts. Three Exercise 9.8 solution diagrams retain their existing registered artwork and appear at the relevant stages. The required Exercise 9.9 Q5 frustum remains with the question in both study modes. No new independent practice pairs, concept lessons, stand-alone figures, MCQs or ECHO matches are included in this checkpoint. [Exact route inventory](FINAL_CONVERGENCE_INVENTORY.json)
+The 540 baseline routes include 539 unchanged data records and the original Exercise 6.1 Q9 pilot. The candidate has 908 routes with an overlay, including that pilot. The other 655 routes have canonical working and final answers. That count includes 248 worked examples, where the standing policy keeps new drafts private, and 407 exercise routes, including nine evidence-based scoring holds.
+
+The inventory records 211 routes with canonical figures, 250 textbook MCQs with 32 held from mixed-language quiz scoring, and 298 exact whole-question ECHO mappings. The INFINITY register carries 34 authored lessons, 19 legacy concept routes, 80 mapped textbook sections, 11 introductory sections, and 143 authored conceptual MCQs. Exercises 9.8 and 9.9 retain their registered geometry. Exercise 2.2 places its two existing Argand plots at the plotting stage in both solution modes. [Exact route inventory](FINAL_CONVERGENCE_INVENTORY.json)
 
 ## Sources and validation
 
@@ -70,7 +72,7 @@ The English and Tamil answer keys both give the canonical antiderivative for Exe
 
 - **9.1 Q1–Q3.** Both editions omit 1 from the partition list. The questions retain the printed sets. The derivations explicitly include the integral's lower endpoint and agree with both answer keys.
 - **9.3 Q2(ii).** Both printed keys give π, the symmetric principal value. The ordinary improper integral diverges. The complete draft shows the independent endpoint limits and derives the printed value by applying an equal cutoff at both ends.
-- **10.2 Q2.** English gives loss proportional to surface area, while Tamil gives loss proportional to its rate of change. Both keys give the English result. Independent checks support separate models. Keep the complete five-item draft under review until the interpretation and scoring are approved.
+- **10.2 Q2.** English gives loss proportional to surface area, while Tamil gives loss proportional to its rate of change. Both keys give the English result. The canonical solution derives both models. The Tamil scoring hold excludes this route from the bilingual overlay. Each of the four determinate Q1 subparts has an overlay.
 - **11.1 Q2.** Preserve the textbook wording. Both keys classify the number of apples among all three-fruit draws. Under the literal all-apples reading there are four draws and every outcome has X = 3. The Detailed Mode explains both readings.
 - **10.3 Q4.** Both keys show right-opening parabolas. The printed question permits either orientation. The draft includes both differential equations and retains the keyed case.
 - **10.4 Q3.** The English statement and both keys use the ordinate. The Tamil axis-distance phrase also supports a literal alternative reading. The draft gives the keyed equation and explains the different local solution that this reading yields.
@@ -79,10 +81,31 @@ The English and Tamil answer keys both give the canonical antiderivative for Exe
 - **11.4 Q3.** Both keys read the printed square as part of the expectation. The solution writes the second moment with explicit brackets.
 - **11.5 Q6 and Q8.** Q6 preserves 600 hours in the English question and 600 minutes in the Tamil question. Each edition gives the same probability at its respective threshold. Q8 derives the keyed nondegenerate binomial result and describes the two endpoint distributions allowed by the probability equality.
 - **12.1 Q7 and Q9.** The English Q7 key's wording is ambiguous. The Tamil key and direct table counterexamples show neither commutativity nor associativity. Both keys omit Q9(i–ii). The candidate verifies them by multiplying the matrices and preserving the nonzero inverse condition.
-- **12.2.** Nine private drafts cover Q1–Q2. Q3(iii) and Q4(iii) contain source or key ambiguities. Q6(ii) has a key heading discrepancy. Review these before the full exercise assembly.
+- **12.2.** English Q3(iii) admits narrow or wide negation. In both editions Q4(iii) uses a free variable. The canonical solutions explain the alternative interpretations. Q6(ii)'s printed heading discrepancy is explained and the displayed statement is verified by enumeration.
 - **12.3 Q4, Q11 and Q17.** Q4 interprets the minimum of each displayed scalar as the minimum of a singleton. Q11 distinguishes the structural inverse from an equivalent converse. Q17 gives the formal dual by swapping the connectives. The solution distinguishes it from a distractor with the same truth function.
 
-Continue from `routesWithoutOverlay` in the inventory using the same isolated CONVERGENCE procedure. Prioritize the remaining Chapter 9–12 exercises and the private Chapter 10–12 example archive, followed by Chapters 1–5. Continue the required visual assessment, source comparison, independent practice, concepts, MCQs and examination review for all remaining routes. [Essential PRISM backlog](FINAL_CONVERGENCE_PRISM_BACKLOG.md)
+## Latest continuation
+
+| Exercise | Routes with new overlays | Source holds |
+| --- | ---: | --- |
+| 1.1 | 19 | |
+| 2.1–2.2 | 15 | |
+| 9.10 | 19 | Q20 in both languages |
+| 10.2 | 4 | Q2 in Tamil |
+| 10.7–10.9 | 52 | |
+| 11.6 | 15 | Q3 and Q18 in Tamil. Q10, Q11 and Q20 in both languages. |
+| 12.2 | 35 | Q3(iii) in English. Q4(iii) in both languages. |
+| **Total** | **159** | **9 question routes** |
+
+The source audit uses the four registered PDFs. The latest assembly preserves all 748 earlier data records and the separate pilot. Its 550 display formulas include 65 fields with supported structured checks. The other fields retain manual review evidence and require independent editorial sign-off. The Grade 12 authoring schema requires every eligible route in an exercise and keeps scored overlays off the reviewed holds. The reader preserves the canonical explanations and disables scoring only in the affected language.
+
+Exercise 9.10 Q20 fails the original integral equation despite matching the equation obtained by differentiation. Exercise 11.6 holds cover unstated die fairness, the number of printed distractors, the zero-mass Bernoulli endpoint, the difference between distribution and variance, and dependence between sales. The printed Q20 option has numerator 19³. The June 2025 supplementary Q17 match was removed from the public bilingual EXACT index because the Tamil textbook asks for the transformed distribution while the Tamil exam asks for its variance. The review history records the variant. The other reviewed links retain documented whole-question totals. No new official step allocations are assigned.
+
+Exercise 1.1 Q15 retains the repeated Tamil source matrix. Exercise 2.2 Q3 explains the real-domain assumption in both languages. In Exercise 10.8 Q7(ii), exact evaluation gives about 51.89 minutes, while both printed keys give 51.91 minutes. Q8 retains the printed rounding and gives the more precise values in the worked solution.
+
+The review build includes 13 independent practice pairs across all 12 chapters. Each uses an existing question from the checked 2025 edition, supplies two bilingual hints and a paper self-check, and reveals the canonical solution only after the learner opens it. The pairs are held from production. The attached route inventory records the count per chapter. Further defensible pair selection, concept coverage, original visuals and MCQ work remain open.
+
+Continue from `routesWithoutOverlay` in the inventory using the same isolated CONVERGENCE procedure. The Chapter 9–12 exercise inventory is covered by overlays or explicit holds. The remaining exercise coverage is in Chapters 1–5. Continue the required visual assessment, source comparison, independent practice, concepts, MCQs and examination review for all remaining routes. [Essential PRISM backlog](FINAL_CONVERGENCE_PRISM_BACKLOG.md)
 
 ## Access and release
 

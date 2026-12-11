@@ -4,11 +4,13 @@ from content import block as b, textbook_item, textbook_source
 SOURCE = textbook_source('g12-ch11-ex11-6-2025.json')
 
 
-def choice(n, correct, quick, deep, *answer):
+def choice(n, correct, quick, deep, *answer, caption=None):
     key = str(n)
     if correct is None:
         result = b('Literal wording gives no listed answer. The key intends choice 1.',
                    'சொல்லப்பட்டபடி எந்தத் தெரிவும் பொருந்தாது. விடைக்குறிப்பு தெரிவு 1-ஐக் குறிக்கிறது.', *answer)
+    elif caption:
+        result = b(*caption, *answer)
     else:
         result = b(f'Choice {correct}.', f'விடை {correct}.', *answer)
     return textbook_item(SOURCE, key, [quick], [deep], result,
@@ -35,11 +37,12 @@ def records():
                r'\mu=\ell/2,\quad\sigma^2=\ell^2/12'),
         choice(3, 2,
                b('Sum all six payoffs with their signs and divide by six.',
-                 'ஆறு வெற்றி அல்லது இழப்புத் தொகைகளையும் அவற்றின் குறிகளுடன் கூட்டி ஆறால் வகுக்கவும்.',
+                 'பகடை சீரானது எனில் ஆறு வெற்றி அல்லது இழப்புத் தொகைகளையும் அவற்றின் குறிகளுடன் கூட்டி ஆறால் வகுக்கவும்.',
                  r'1+4+9+16+25=55', r'E(X)=\dfrac{36-55}6'),
                b('Each face has probability one sixth. The win is positive and all five losses are negative, so the average is a loss even though the largest single payoff is positive.',
-                 'ஒவ்வொரு முகத்திற்கும் நிகழ்தகவு 1/6. வெற்றி நேர்மம்; ஐந்து இழப்புகளும் எதிர்மம். மிகப்பெரிய ஒற்றைத் தொகை நேர்மமாக இருந்தாலும் சராசரி இழப்பாகிறது.'),
-               r'E(X)=-\dfrac{19}6'),
+                 'முகங்கள் அனைத்தும் சம வாய்ப்புடையவை என்ற நிபந்தனையில் ஒவ்வொரு முகத்திற்கும் நிகழ்தகவு 1/6. அந்த நிபந்தனை தமிழ் வினாவில் இல்லை. எடுத்துக்காட்டாக, எப்போதும் ஆறு வரும் பகடையில் எதிர்பார்க்கப்படும் வெற்றி 36 ரூபாய்.'),
+               r'E(X)=-\dfrac{19}6',
+               caption=('Choice 2.', 'ஆறு முகங்களுக்கும் சம வாய்ப்பு எனில் தெரிவு 2.')),
         choice(4, 4,
                b('For each value of the four-faced die, find which value of the other die makes the sum seven.',
                  'நான்கு முகப் பகடையின் ஒவ்வொரு மதிப்பிற்கும் கூட்டுத்தொகை 7 தரும் மற்ற பகடையின் மதிப்பைக் காண்க.',
@@ -98,7 +101,9 @@ def records():
                  r'p=3p(1-p)'),
                b('When p is positive, cancel it to obtain one minus p equal to one third. The equation also permits p equal to zero, which gives a point mass at zero. Of the listed choices only one third is possible.',
                  'p நேர்மமாயின் அதை நீக்கும்போது 1−p=1/3. சமன்பாடு p=0-ஐயும் அனுமதிக்கிறது; அப்போது எல்லா நிறையும் பூச்சியத்தில்தான். பட்டியலிலுள்ள தெரிவுகளில் 1/3 மட்டுமே பொருந்துகிறது.'),
-               r'P(X=0)=1/3\quad(p>0)',r'P(X=0)=1\quad(p=0)'),
+               r'P(X=0)=1/3\quad(p>0)', r'P(X=0)=1\quad(p=0)',
+               caption=('Both cases satisfy the stem. Choice 4 gives the result for a positive success probability.',
+                        'இரு நிலைகளும் வினாவைப் பூர்த்தி செய்கின்றன. வெற்றி நிகழ்தகவு நேர்மம் எனில் தெரிவு 4 பொருந்தும்.')),
         choice(12, 4,
                b('Divide variance by mean to find one minus p, then solve for the number of trials.',
                  'பரவற்படியைச் சராசரியால் வகுத்து 1−p-ஐக் காண்க; பிறகு முயற்சிகளின் எண்ணிக்கையைக் காண்க.',
@@ -144,13 +149,15 @@ def records():
                  'எதிர்ம மதிப்புகள் எதிர்க்குறி உறுப்புகளைத் தருகின்றன; பூச்சியத்தின் பங்களிப்பு பூச்சியம். குறிகளுடன் எடையிட்ட கெழுக்களின் கூடுதல் 10.'),
                r'E(X)=10/15=2/3'),
         choice(18, 4,
-               b('A Bernoulli mean equals its success probability. A linear transformation multiplies variance by the square of its slope.',
-                 'பெர்னோலி சராசரி வெற்றி நிகழ்தகவுக்குச் சமம். நேரியல் மாற்றத்தில் பரவற்படி அதன் சாய்வின் வர்க்கத்தால் பெருக்கப்படுகிறது.',
+               b('A Bernoulli mean equals its success probability. First find the two masses of the transformed variable. The variance scales by the square of the slope.',
+                 'பெர்னோலி சராசரி வெற்றி நிகழ்தகவுக்குச் சமம். பூச்சியத்தையும் ஒன்றையும் நேரியல் மாற்றத்தில் பிரதியிட்டு, கிடைக்கும் இரு மதிப்புகளுக்கும் அவற்றின் நிகழ்தகவுகளை ஒதுக்குக.',
                  r'\operatorname{Var}(X)=0.4(0.6)'),
-               b('The Tamil question asks for the distribution. The table gives that distribution. The English question and the choices ask for its variance. Subtracting three leaves deviations unchanged, and multiplication by two quadruples their squares.',
-                 'தமிழ் வினா பரவலைக் கேட்கிறது. அந்தப் பரவல் அட்டவணையில் உள்ளது. ஆங்கில வினாவும் தெரிவுகளும் பரவற்படியைக் குறிக்கின்றன. 3-ஐக் கழித்தால் விலகல்கள் மாறாது. இரண்டால் பெருக்கினால் விலகல்களின் வர்க்கங்கள் நான்கு மடங்காகும்.'),
+               b('The Tamil question asks for the distribution, shown in the table. The English question asks for the variance. Subtracting three leaves deviations unchanged, and multiplication by two quadruples their squares.',
+                 'தமிழ் வினா கேட்கும் பரவல் அட்டவணையில் உள்ளது. ஆங்கில வினா பரவற்படியைக் கேட்கிறது. 3-ஐக் கழித்தால் விலகல்கள் மாறாது. இரண்டால் பெருக்கினால் விலகல்களின் வர்க்கங்கள் நான்கு மடங்காகும்.'),
                r'\begin{array}{c|rr}z&-3&-1\\\hline P(2X-3=z)&0.6&0.4\end{array}',
-               r'\operatorname{Var}(2X-3)=0.96'),
+               r'\operatorname{Var}(2X-3)=0.96',
+               caption=('Choice 4 gives the variance requested in English.',
+                        'தமிழ் வினா கேட்கும் பரவல் அட்டவணையில் உள்ளது.')),
         choice(19, 2,
                b('In the nondegenerate binomial model, cancel the common factors in the two masses.',
                  'சிதைவற்ற ஈருறுப்பு மாதிரியில் இரு நிறைகளிலுள்ள பொதுக் காரணிகளை நீக்குக.',
@@ -162,7 +169,9 @@ def records():
                b('Assuming independent customers with the given sale probability, choose two sale positions among three.',
                  'கொடுத்த விற்பனை நிகழ்தகவு கொண்ட வாடிக்கையாளர்கள் சார்பற்றவர்கள் எனில் மூன்றில் விற்பனை நடக்கும் இரு இடங்களைத் தேர்ந்தெடுக்கவும்.',
                  r'P(X=2)=\binom32(1/20)^2(19/20)'),
-               b('Each pattern contains two sales and one customer without a sale. The three patterns are mutually exclusive, so add their identical probabilities.',
-                 'ஒவ்வொரு அமைப்பிலும் இரு விற்பனைகளும் விற்பனை இல்லாத ஒருவரும் உள்ளனர். மூன்று அமைப்புகளும் ஒரே நேரத்தில் நிகழ முடியாது; அவற்றின் சம நிகழ்தகவுகளைக் கூட்டவும்.'),
-               r'P(X=2)=\dfrac{57}{20^3}'),
+               b('Independence gives three disjoint patterns with equal probability. The stem only gives each customer’s chance of a sale. If all three customers buy together with probability one twentieth and otherwise none buys, the same individual probability gives zero chance of exactly two sales.',
+                 'சார்பின்மையில் இரு விற்பனைகள் நிகழும் மூன்று தனித்தனி அமைப்புகளும் சம நிகழ்தகவு கொண்டவை. ஆனால் வினா ஒவ்வொரு வாடிக்கையாளரின் விற்பனை நிகழ்தகவை மட்டுமே தருகிறது. இருபதில் ஒரு பங்கு வாய்ப்பில் மூவரும் ஒன்றாக வாங்கி மற்ற நேரங்களில் யாரும் வாங்காவிட்டால், அதே தனிநபர் நிகழ்தகவு இருந்தும் சரியாக இரு விற்பனைகள் நிகழாது.'),
+               r'P(X=2)=\dfrac{57}{20^3}',
+               caption=('Choice 1 follows if the sales are independent.',
+                        'விற்பனைகள் சார்பற்றவை எனில் தெரிவு 1 பொருந்தும்.')),
     ]

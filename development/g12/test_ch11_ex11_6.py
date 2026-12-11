@@ -19,7 +19,11 @@ def check():
     by_key={row['key']:row for row in answers}
     assert r'p=1/4\implies P(X\ge4)=1/64' in by_key['10']['answer']['math']
     assert r'P(X=0)=1\quad(p=0)' in by_key['11']['answer']['math']
-    assert 'பரவல் என்ன?' in by_key['18']['prompt'][0]['ta']
+    assert by_key['18']['prompt'][0]['ta'].endswith('«(2X-3)»-ன் பரவல்')
+    assert 'சீரான' not in by_key['3']['prompt'][0]['ta']
+    assert 'fair die' in by_key['3']['prompt'][0]['en']
+    assert '3 possible destructives' in by_key['10']['prompt'][0]['en']
+    assert by_key['20']['options'][2]['math'] == [r'\dfrac{19^3}{20^3}']
 
     x = s.symbols('x', real=True)
     l = s.symbols('ell', positive=True)
@@ -60,7 +64,11 @@ def check():
     assert set(s.solve(equality,p))=={0,1,s.Rational(1,4),s.Rational(-1,2)}
     sales = sum(F(1,20)**sum(toss)*F(19,20)**(3-sum(toss))
                 for toss in product((0,1),repeat=3) if sum(toss)==2)
-    assert sales==F(57,20**3)
+    assert sales == F(57, 20**3)
+    correlated_sales = {(0, 0, 0): F(19, 20), (1, 1, 1): F(1, 20)}
+    assert all(sum(outcome[i] * chance for outcome, chance in correlated_sales.items()) == F(1, 20)
+               for i in range(3))
+    assert sum(chance for outcome, chance in correlated_sales.items() if sum(outcome) == 2) == 0
     print('PASS 20 bilingual probability review items, the printed key and its unscored ambiguity.')
 
 

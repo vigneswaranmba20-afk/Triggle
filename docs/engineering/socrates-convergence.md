@@ -17,6 +17,14 @@ locators and LOGOS source fingerprints. Page locators refer to question
 starts only; inspect continuations and figures separately. Do not commit
 private PDFs, page images or authoring workspaces.
 
+An exact-source fixture may record a verified scoring ambiguity with
+`sourceDiscrepancy` and `assessmentHold` for the affected language or
+languages. The plan fingerprints those questions and lists them in
+`assessmentHolds`. An overlay supplies both languages, so authoring skips
+the entire held route. The schema still requires every eligible route in an
+exercise and rejects scored overlays on held routes. The reader shows the
+canonical solution and disables answer scoring in the affected language.
+
 ## 2. Author independent lanes
 
 Use the existing supported agent environment to execute the lane assignments.

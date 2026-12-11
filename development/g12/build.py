@@ -42,7 +42,7 @@ def production_release_enabled(name, config=HERE/'production.env'):
     return values[0] == 'RELEASED'
 
 
-def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=False):
+def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=False, independent_practice=False):
     out=out.resolve()
     if REPO==out or REPO in out.parents:
         raise ValueError("Use a separate build directory outside the checkout")
@@ -95,6 +95,15 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
         scripts = ''.join(f'<script src="socrates-{name}"></script>' for name in names)
         html = html.replace('</head>', '<link rel="stylesheet" href="socrates-reader.css"></head>', 1)
         entry.write_text(html.replace('<script src="reader.js">', scripts + '<script src="reader.js">', 1), encoding='utf-8')
+    if independent_practice:
+        name = 'independent-practice.js'
+        shutil.copyfile(HERE/'independent-practice/pairs.js', out/name)
+        entry = out/'index.html'
+        html = entry.read_text(encoding='utf-8')
+        entry.write_text(html.replace('<script src="reader.js">',
+                                      f'<script src="{name}"></script><script src="reader.js">', 1), encoding='utf-8')
+    else:
+        (out/'independent-practice.js').unlink(missing_ok=True)
     site=REPO/'site'; assets=site/'assets'
     (out/'vendor/katex/fonts').mkdir(parents=True,exist_ok=True)
     for name in ['katex.min.css','katex.min.js','LICENSE']:
@@ -147,10 +156,11 @@ if __name__=='__main__':
     include_infinity = production_release_enabled('G12_INFINITY_RELEASE') if args.production else args.infinity_review
     include_fusion = production_release_enabled('G12_PRISM_FUSION_RELEASE') if args.production else args.prism_fusion_review
     include_socrates = production_release_enabled('G12_SOCRATES_RELEASE') if args.production else args.socrates_review
+    include_practice = production_release_enabled('G12_INDEPENDENT_PRACTICE_RELEASE') if args.production else args.socrates_review
     if args.production and include_fusion and not include_infinity:
         parser.error('PRISM Fusion requires the INFINITY chapter reader in production')
     if args.production and include_socrates and not include_fusion:
         parser.error('Socrates requires the PRISM Fusion chapter reader in production')
     size = build(args.output, infinity_review=include_infinity, prism_fusion_review=include_fusion,
-                 socrates=include_socrates)
+                 socrates=include_socrates, independent_practice=include_practice)
     print(f"Built Grade 12 reader; {size:,} bytes before service worker.")
