@@ -15,11 +15,13 @@ const inventory = new Map(fs.readFileSync(path.join(root,
   '../docs/curriculum/grade-10/socrates/route-inventory.jsonl'), 'utf8').trim().split('\n')
   .map(line => JSON.parse(line)).map(row => [row.id, row]));
 const tamil = /\p{Script=Tamil}/u;
+const chapters = [1, 2, 3, 4, 5, 6, 7, 8];
 
 function verifyManifest() {
-  assert.equal(pairs.length, 12);
+  assert.equal(pairs.length, 32);
   assert.equal(new Set(pairs.map(pair => pair.target)).size, pairs.length);
-  for (const chapter of [3, 5, 7]) assert.equal(pairs.filter(pair => pair.chapter === chapter).length, 4);
+  for (const chapter of chapters) assert.equal(pairs.filter(pair => pair.chapter === chapter).length, 4);
+  assert.equal(pairs.filter(pair => pair.response === 'mcq').length, 3);
   for (const pair of pairs) {
     const { source, target, chapter, hints, response, review } = pair;
     assert.notEqual(source, target);
@@ -29,7 +31,11 @@ function verifyManifest() {
       const row = inventory.get(id);
       assert.equal(row?.chapter, chapter, id);
       assert.ok(row.tasks?.length && row.tasks.every(task => task.status === 'COMPLETE'), id);
-      assert.ok(!row.blockers.includes('textbook-discrepancy') && row.sourceReview === 'page-images-compared-see-review', id);
+      assert.ok(!row.blockers.includes('textbook-discrepancy'), id);
+      const compared = row.sourceReview === 'page-images-compared-see-review';
+      const matchedChapter1Prompt = chapter === 1 && review.prompt === 'bilingual-task-matched' &&
+        row.sourceReview === 'page-images-checked-literal-tamil-wording-pending';
+      assert.ok(compared || matchedChapter1Prompt, id);
       assert.ok(Number.isInteger(review[slot].en) && Number.isInteger(review[slot].ta), id);
     }
   }
@@ -84,6 +90,16 @@ async function checkLayout(page, label) {
   assert.deepEqual(result, { ordered: true, contained: true, fits: true }, label);
 }
 
+async function checkPracticeAction(action, tag) {
+  const appearance = await action.evaluate(node => ({
+    touchSize: node.getBoundingClientRect().height >= 48,
+    icon: Boolean(node.querySelector('[data-ver-icon][aria-hidden=true] svg')),
+    label: Boolean(node.lastElementChild.textContent.trim()),
+    decoration: getComputedStyle(node).textDecorationLine,
+  }));
+  assert.deepEqual(appearance, { touchSize: true, icon: true, label: true, decoration: 'none' }, tag);
+}
+
 async function checkPair(page, base, pair, lang, enlarged = false) {
   const { source, target, response, hints, givenFigure } = pair;
   const tag = `${target} ${lang}`;
@@ -97,6 +113,7 @@ async function checkPair(page, base, pair, lang, enlarged = false) {
   const sourceSolution = await solution(page);
   const entry = page.locator('#g10PracticeOpen');
   await entry.waitFor();
+  await checkPracticeAction(entry, `${tag} launch control`);
   assert.equal(await entry.evaluate(node => {
     const steps = document.querySelector('#stepsRegion').getBoundingClientRect();
     return steps.bottom <= node.getBoundingClientRect().top;
@@ -106,6 +123,13 @@ async function checkPair(page, base, pair, lang, enlarged = false) {
   await entry.click();
   assert.equal(new URL(page.url()).searchParams.get('practiceFrom'), source);
   assert.equal(await page.locator('#questionText').innerHTML(), canonicalPrompt, `${tag} canonical prompt`);
+  if (target === 'c10-8-ex8-2-q8') {
+    const table = page.locator('#questionText table');
+    await table.waitFor();
+    const measures = await table.locator('tbody tr').evaluateAll(rows =>
+      rows.map(row => [...row.cells].slice(1).map(cell => cell.textContent.trim())));
+    assert.deepEqual(measures, [['56', '12'], ['65', '14'], ['60', '10']], tag);
+  }
   assert.equal(await page.locator('#stepsRegion').isVisible(), false, `${tag} solution hidden`);
   assert.equal(await page.locator('#answerBox').isVisible(), false, `${tag} answer hidden`);
   assert.equal(await page.locator('#g10PracticeHints li').count(), 0);
@@ -119,6 +143,8 @@ async function checkPair(page, base, pair, lang, enlarged = false) {
   }
   if (enlarged) await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
   const hint = page.locator('#g10PracticeHint');
+  await checkPracticeAction(hint, `${tag} hint control`);
+  await checkPracticeAction(page.locator('#g10PracticeReturn'), `${tag} return control`);
   await page.locator('#quickSolutionAction').focus();
   for (let remaining = 4; remaining > 0; remaining--) {
     await page.keyboard.press('Tab');
@@ -262,11 +288,14 @@ async function main() {
     const page = await browser.newPage(options);
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
-    const representative = [pairs[0], pairs.find(pair => pair.givenFigure), pairs.at(-1)];
-    for (const pair of live || usingWebKit ? representative : pairs) {
+    const byChapter = chapters.map(chapter => pairs.find(pair => pair.chapter === chapter));
+    const representative = [pairs[0], pairs.find(pair => pair.givenFigure), pairs.find(pair => pair.target === 'c10-7-ex7-4-q6')];
+    for (const pair of live || usingWebKit ? byChapter : pairs) {
       for (const lang of ['en', 'ta']) await checkPair(page, base, pair, lang);
     }
     if (!live) {
+      await page.setViewportSize({ width: 412, height: 892 });
+      for (const lang of ['en', 'ta']) await checkPair(page, base, representative.at(-1), lang);
       await page.setViewportSize({ width: 320, height: 780 });
       for (const pair of representative) for (const lang of ['en', 'ta']) await checkPair(page, base, pair, lang, true);
     }

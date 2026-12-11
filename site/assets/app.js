@@ -820,7 +820,7 @@
    href.searchParams.set('lang',lang);
    if(pair)href.searchParams.set('practiceFrom',pair.source);
    link.href=href.href;
-   link.textContent=ui(label);
+   link.lastElementChild.textContent=ui(label);
    link.onclick=event=>{
      if(event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
      event.preventDefault();
@@ -836,7 +836,7 @@
  function updatePracticeHintButton(){
    const used=practice.hints;
    const complete=used===practice.pair.hints.length;
-   $('g10PracticeHint').textContent=ui(complete?'allPracticeHints':used?'nextPracticeHint':'showPracticeHint');
+   $('g10PracticeHint').lastElementChild.textContent=ui(complete?'allPracticeHints':used?'nextPracticeHint':'showPracticeHint');
    $('g10PracticeHint').setAttribute('aria-disabled',String(complete));
  }
  function renderIndependentPractice(){
