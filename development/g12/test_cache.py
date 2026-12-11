@@ -41,7 +41,7 @@ def run(bundle):
                 browser=pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or None)
                 ctx=browser.new_context();p=ctx.new_page()
                 base=f'http://127.0.0.1:{origin.server_port}/'
-                fallback='g12-ch12-example-12.11'
+                fallback='g12-ch11-example-11.22'
                 overlay='g12-ch1-ex1.6-q3-iii'
                 p.goto(base+'#'+fallback)
                 p.locator('#language').click()
@@ -59,7 +59,8 @@ def run(bundle):
                 expect(p.locator('html')).to_have_attribute('lang', 'ta')
                 expect(p.locator('main')).to_have_attribute('data-route', fallback)
                 expect(p.locator('#deep')).to_have_attribute('open', '')
-                expect(p.locator('.answer')).to_contain_text('(1), (2), (3), (5)')
+                expect(p.locator('.assessment-hold')).to_be_visible()
+                expect(p.locator('.answer .katex').first).to_be_visible()
                 p.goto(base+'#'+overlay)
                 p.reload()
                 expect(p.locator('main')).to_have_attribute('data-route', overlay)

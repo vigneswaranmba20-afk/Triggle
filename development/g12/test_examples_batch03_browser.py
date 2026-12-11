@@ -75,7 +75,9 @@ def run(build: Path):
                 for q in examples:
                     page.evaluate("(id) => location.hash = id", q["id"])
                     page.wait_for_function('(id) => document.querySelector("main").dataset.route === id', arg=q["id"])
-                    open_detailed(page, q["id"], lang, touch=False)
+                    held = lang in q.get("assessmentHold", [])
+                    open_detailed(page, q["id"], lang, touch=False, held=held)
+                    expect(page.locator(".assessment-hold")).to_have_count(int(held))
                     assert page.locator(".katex-error").count() == 0, f"KaTeX error on {q['id']} ({lang})"
                     assert page.locator(".answer").inner_text().strip(), f"Empty answer on {q['id']} ({lang})"
                     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), f"Overflow on {q['id']} ({lang})"

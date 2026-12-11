@@ -48300,5 +48300,70 @@ window.SocratesGrade12 = {
         "m": 1
       }
     ]
+  },
+  "g12-ch11-example-11.20": {
+    "diagram": null,
+    "planEn": "Use the four choices in the Tamil question, with one correct answer. Take each guess to be uniform and independent.",
+    "planTa": "தமிழ் வினாவின்படி நான்கு விடைகளில் ஒன்று சரி. ஒவ்வொரு ஊகத்திலும் அனைத்து விடைகளும் சமவாய்ப்புடையவை என்றும் ஊகங்கள் சார்பற்றவை என்றும் கொள்க.",
+    "checkEn": "The probability of at least one correct answer is the complement of getting all ten wrong.",
+    "checkTa": "குறைந்தபட்சம் ஒரு விடை சரியாகும் நிகழ்தகவு, பத்து விடைகளும் தவறாகும் நிகழ்ச்சியின் நிரப்பு நிகழ்தகவு.",
+    "steps": [
+      {
+        "en": "For (i), use ten trials with the same probability of a correct guess.",
+        "ta": "(i) ஒவ்வொரு ஊகத்திலும் சரியான விடைக்கான நிகழ்தகவு ஒன்றே. பத்து முயற்சிகளுக்கான பரவலை எழுதுக.",
+        "math": [
+          "X\\sim B\\left(10,\\dfrac14\\right)",
+          "P(X=x)=\\binom{10}{x}\\left(\\dfrac14\\right)^x\\left(\\dfrac34\\right)^{10-x}",
+          "x=0,1,\\ldots,10"
+        ],
+        "m": 1
+      },
+      {
+        "en": "For (ii), substitute seven into the distribution.",
+        "ta": "(ii) பரவலில் ஏழைப் பிரதியிடுக.",
+        "math": [
+          "P(X=7)=\\binom{10}{7}\\left(\\dfrac14\\right)^7\\left(\\dfrac34\\right)^3",
+          "P(X=7)=\\dfrac{120\\cdot 3^3}{4^{10}}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "For (iii), subtract the probability of zero correct answers from one.",
+        "ta": "(iii) சரியான விடை எதுவும் இல்லாத நிகழ்தகவை ஒன்றிலிருந்து கழிக்கவும்.",
+        "math": [
+          "P(X\\ge1)=1-P(X=0)=1-\\left(\\dfrac34\\right)^{10}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch12-example-12.11": {
+    "diagram": null,
+    "planEn": "Classify the sentences by whether they have a definite truth value. Use the conditions printed in this edition.",
+    "planTa": "திட்டமான மெய்மதிப்பு உள்ளதா என்பதைக் கொண்டு வாக்கியங்களை வகைப்படுத்துக. இப்பதிப்பில் அச்சிட்ட நிபந்தனைகளைப் பயன்படுத்துக.",
+    "checkEn": "The printed English solution includes (5), but its English question leaves «x» free. The Tamil question supplies «x=3», so the lists differ.",
+    "checkTa": "ஆங்கில அச்சுத் தீர்வு (5)-ஐச் சேர்க்கிறது. ஆனால் ஆங்கில வினாவில் «x» கட்டற்றது. தமிழ் வினாவில் «x=3» எனக் கொடுக்கப்பட்டுள்ளதால் விடைப் பட்டியல்கள் வேறுபடுகின்றன.",
+    "steps": [
+      {
+        "en": "(1) and (3) are true and (2) is false. Each has a definite truth value.",
+        "ta": "(1), (3) மெய்; (2) பொய். இம்மூன்றுக்கும் திட்டமான மெய்மதிப்பு உண்டு.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "In (5), the equation is true at «x=3» and false at «x=0». The English prompt leaves «x» free, so (5) is an open sentence.",
+        "ta": "(5)-ல் «x=3» எனத் தமிழ் வினா தருகிறது. எனவே சமன்பாடு மெய். (5)-ம் ஒரு கூற்று.",
+        "math": [
+          "10-3=7"
+        ],
+        "m": 1
+      },
+      {
+        "en": "The command, exclamation, question, and wish do not give truth values. In (9), what is beginning or ending is unspecified. The statements as printed are (1), (2), and (3).",
+        "ta": "கட்டளை, வியப்பு, வினா, வாழ்த்து ஆகியவற்றுக்கு மெய்மதிப்பு இல்லை. (9)-ல் எது தொடங்குகிறது அல்லது முடிகிறது எனக் குறிப்பிடவில்லை. எனவே (1), (2), (3), (5) ஆகியவை கூற்றுகள்.",
+        "math": [],
+        "m": 1
+      }
+    ]
   }
 };

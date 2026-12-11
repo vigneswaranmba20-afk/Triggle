@@ -58,6 +58,7 @@ export async function checkFinalStudyRoutes(page, origin) {
     await page.locator('.assessment-note').waitFor();
     await page.locator('.vp-toggle [data-mode="exam"]').waitFor();
   }
+  await checkWorkedExampleScoring(page, origin);
   await open('g12-ch12-ex12.3-q7');
   const correctChoice = page.locator('.options button').nth(2);
   await correctChoice.tap();
@@ -79,6 +80,42 @@ export async function checkFinalStudyRoutes(page, origin) {
   await page.locator('main[data-route="g12-ch12-ex12.3-q8"] .answer').waitFor();
   await page.locator('a[href="#chapter-12"]').tap();
   await page.locator('main[data-route="chapter-12"] a[href="#ex-12.3"]').waitFor();
+}
+
+export async function checkWorkedExampleScoring(page, origin) {
+  const preview = new URL('/site/g12-preview/', origin).href;
+  for (const language of ['en', 'ta']) {
+    for (const [id, held] of [
+      ['g12-ch11-example-11.20', language === 'en'],
+      ['g12-ch11-example-11.22', true],
+      ['g12-ch12-example-12.11', false],
+    ]) {
+      await page.goto(`${preview}?lang=${language}#${id}`);
+      const question = page.locator(`main[data-route="${id}"]`);
+      const answer = question.locator('.answer');
+      await answer.waitFor();
+      assert.equal(await page.locator('html').getAttribute('lang'), language);
+      assert.equal(await question.locator('.assessment-hold').count(), Number(held));
+      if (held) {
+        assert.equal(await question.locator('.vp-toggle').count(), 0);
+        const openExplanation = question.locator('#deep[open]');
+        if (!await openExplanation.count()) await question.locator('#deep > summary').tap();
+        await openExplanation.waitFor();
+      } else {
+        await question.locator('.vp-toggle [data-mode="exam"]').tap();
+        assert.equal(await question.locator('.vp-panel').getAttribute('data-total'), '3');
+        assert.equal(await question.locator('.vp-mark').count(), 3);
+        await question.locator('.vp-toggle [data-mode="detailed"]').tap();
+        assert.equal(await question.locator('.vp-panel').getAttribute('data-mode'), 'detailed');
+        assert.equal(await question.locator('.vp-mark').count(), 0);
+      }
+      if (id.endsWith('12.11')) {
+        assert.equal((await answer.innerText()).includes('(5)'), language === 'ta');
+      }
+      assert.equal(await question.locator('.katex-error').count(), 0);
+      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+    }
+  }
 }
 
 export async function checkPublicEntry(page, origin, lang) {
