@@ -2,6 +2,7 @@
 
 const assert = require('node:assert/strict');
 const {chromium, webkit} = require('playwright');
+const mcqRegistry = require('../../../docs/infinity/mcq-coverage.json');
 const fusion = process.argv.includes('--fusion')
   ? require('../../../docs/curriculum/grade-12/prism-fusion/coverage.json').concepts.map(entry => ({
     ...entry, route: entry.id.startsWith('complex-lab-') ? entry.id : 'concept/' + entry.id
@@ -348,7 +349,10 @@ async function check(base, engine) {
         assert.equal(await page.locator('.practice-review-item[data-result="unanswered"]').count(),
           chapter === 1 ? 3 : expected.length);
       }
-      assert.equal(data.textbookHolds.length, 32);
+      const expectedHolds = new Set(mcqRegistry.textbook
+        .filter(item => item.practiceDisposition !== 'eligible').map(item => item.id));
+      assert.equal(expectedHolds.size, mcqRegistry.textbookHeldFromScoring);
+      assert.deepEqual(new Set(data.textbookHolds), expectedHolds);
       for (const key of [3, 10, 11, 18, 20]) assert(data.textbookHolds.includes(`g12-ch11-ex11.6-q${key}`));
       assert.deepEqual(heldLinks, new Set(data.textbookHolds));
       for (const {route, videoIds} of fusion) {
