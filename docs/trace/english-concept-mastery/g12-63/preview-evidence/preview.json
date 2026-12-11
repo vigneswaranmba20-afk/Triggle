@@ -1,0 +1,17 @@
+{
+  "id": "g12-ch1-lab-0-visual-preview",
+  "file": "PRISM_G12_Lab0_Cofactors_VISUAL_PREVIEW.mp4",
+  "sha256": "16f5b212fc3c132d59af99fb385d90f8a3353f8d0822699a943367d488818d17",
+  "durationSeconds": 28.0,
+  "bytes": 452128,
+  "status": "visual preview — narration pending",
+  "publishable": false,
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "audio": "silent AAC solely for the existing validator",
+  "mathRenderer": "latex",
+  "timing": "visual review only; no narration alignment",
+  "sourceScope": "2025 EN/TA Vol I PDF 10–11 and 13, printed 2–3 and 5; original Triggle matrix",
+  "bannerSha256": "c6ef9c2029ec73bfc73a1cd63f0bc067f6adeaa5ea6c28f506573369d3549e0d"
+}

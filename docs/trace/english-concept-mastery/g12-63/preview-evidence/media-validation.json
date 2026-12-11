@@ -1,0 +1,31 @@
+{
+  "sha256": "16f5b212fc3c132d59af99fb385d90f8a3353f8d0822699a943367d488818d17",
+  "bytes": 452128,
+  "decodeExit": 0,
+  "decodeErrors": "",
+  "audioMaximumAbsolute16BitSample": 0,
+  "audioSamples": 1344512,
+  "faststart": true,
+  "atoms": [
+    {
+      "type": "ftyp",
+      "offset": 0,
+      "size": 32
+    },
+    {
+      "type": "moov",
+      "offset": 32,
+      "size": 20370
+    },
+    {
+      "type": "free",
+      "offset": 20402,
+      "size": 8
+    },
+    {
+      "type": "mdat",
+      "offset": 20410,
+      "size": 431718
+    }
+  ]
+}

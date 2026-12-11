@@ -1,0 +1,8 @@
+{
+  "defaultCommandIdentical": true,
+  "defaultFrameBytesIdentical": true,
+  "frames": 12,
+  "rawBytes": 33177600,
+  "frameSha256": "b01b56a51b0a9072f65afee89344ef2913fa650c7e795818a3cfbcc48e6d6a86",
+  "covers": "default 720x1280/24 fps and header fade across two beats"
+}

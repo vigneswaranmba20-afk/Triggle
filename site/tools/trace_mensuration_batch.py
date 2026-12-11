@@ -128,17 +128,21 @@ def render_lesson(root, lesson, timing, formulas, pilot):
 
 
 def render_timed_lesson(root, lesson_id, audio, target, beats, paths, build_artwork,
-                        *, pad_audio=True, fade_out_seconds=0):
-    frames = math.ceil(beats[-1]["videoEnd"] * FPS - 1e-8)
+                        *, pad_audio=True, fade_out_seconds=0, width=WIDTH,
+                        height=HEIGHT, fps=FPS, fade_header=True):
+    """Encode timed RGB artwork; existing callers retain their original format."""
+    if width <= 0 or height <= 0 or width % 2 or height % 2 or fps <= 0:
+        raise ValueError("Video dimensions must be positive and even; fps must be positive")
+    frames = math.ceil(beats[-1]["videoEnd"] * fps - 1e-8)
     filters = ["-af", "apad"] if pad_audio else []
     if fade_out_seconds:
-        filters += ["-vf", f"fade=t=out:st={frames/FPS-fade_out_seconds:.6f}"
+        filters += ["-vf", f"fade=t=out:st={frames/fps-fade_out_seconds:.6f}"
                             f":d={fade_out_seconds:.6f}:color=0xf7f9fd"]
     command = [
         "ffmpeg", "-y", "-v", "error", "-threads", "1", "-filter_threads", "1",
-        "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{WIDTH}x{HEIGHT}", "-framerate",
-        str(FPS), "-i", "pipe:0", "-i", str(audio), *filters,
-        "-t", f"{frames/FPS:.6f}", "-c:v", "libx264", "-threads", "2",
+        "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{width}x{height}", "-framerate",
+        str(fps), "-i", "pipe:0", "-i", str(audio), *filters,
+        "-t", f"{frames/fps:.6f}", "-c:v", "libx264", "-threads", "2",
         "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
         "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
         "-c:a", "aac", "-ar", "48000", "-b:a", "112k", "-movflags", "+faststart", str(target)
@@ -151,8 +155,8 @@ def render_timed_lesson(root, lesson_id, audio, target, beats, paths, build_artw
             for beat, info in enumerate(beats):
                 changes = info["cues"]
                 previous = None
-                while frame < math.ceil(info["videoEnd"] * FPS - 1e-8):
-                    timestamp = frame / FPS
+                while frame < math.ceil(info["videoEnd"] * fps - 1e-8):
+                    timestamp = frame / fps
                     stage = sum(cue["videoTime"] <= timestamp for cue in changes)
                     progress = 0
                     if stage:
@@ -162,14 +166,17 @@ def render_timed_lesson(root, lesson_id, audio, target, beats, paths, build_artw
                     state = (stage, progress)
                     if state != previous:
                         image = build_artwork(beat, stage, progress, paths[beat][stage])
-                        if beat and timestamp-info["videoStart"] < .16:
+                        if image.mode != "RGB" or image.size != (width, height):
+                            raise ValueError("Artwork must be RGB at the requested video dimensions")
+                        fading_header = fade_header and beat and timestamp-info["videoStart"] < .16
+                        if fading_header:
                             from PIL import Image
                             blend = max(0, min(1, (timestamp-info["videoStart"])/.16))
                             header = image.crop((40,160,680,282))
                             blank = Image.new("RGB",header.size,image.getpixel((0,285)))
                             image.paste(Image.blend(blank,header,.4+.6*blend),(40,160))
                         payload = image.tobytes()
-                        previous = state if not beat or timestamp-info["videoStart"]>=.16 else None
+                        previous = None if fading_header else state
                     process.stdin.write(payload)
                     frame += 1
         finally:
@@ -177,7 +184,7 @@ def render_timed_lesson(root, lesson_id, audio, target, beats, paths, build_artw
             status = process.wait()
     if status:
         raise RuntimeError(console.read_text())
-    data = verify_video(target, WIDTH, HEIGHT)
+    data = verify_video(target, width, height)
     result = {"id": lesson_id, "file": target.name, "sha256": sha256(target),
               "durationSeconds": float(data["format"]["duration"]),
               "bytes": target.stat().st_size}

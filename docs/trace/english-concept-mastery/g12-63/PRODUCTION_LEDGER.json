@@ -1,0 +1,2410 @@
+{
+  "schemaVersion": 1,
+  "project": "PRISM — 63 Grade 12 Concept Videos",
+  "ownerScopeConfirmed": "2026-12-12 Asia/Kolkata",
+  "sourceCommit": "d1b0bbd138e1c04222fab5ad41d3ce74f178dd9a",
+  "scope": {
+    "grade": 12,
+    "canonicalConceptTargets": 63,
+    "language": "English",
+    "newTamilNarration": false,
+    "exerciseVideos": false,
+    "placement": "Matching concept page only; no Chapter 1 overview card",
+    "supersedes": "The prior >=8/10 selection threshold for this explicitly requested 63-concept programme"
+  },
+  "renderStandard": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "videoCodec": "H.264",
+    "pixelFormat": "yuv420p",
+    "audioCodec": "AAC",
+    "faststart": true,
+    "mainFormulaMinSourcePixels": 48,
+    "music": false,
+    "autoplay": false
+  },
+  "baselineCounts": {
+    "canonicalConcepts": 63,
+    "conceptsWithMappedVideo": 23,
+    "conceptsWithoutMappedVideo": 40,
+    "uniqueMappedConceptVideoFiles": 26,
+    "activeRouteVideoMappings": 26,
+    "existingMappedConceptsRequiringContentReview": 23,
+    "wholeConceptVideoCertificationsEstablishedByThisExport": 0,
+    "repeatedObjectsAcrossLegacyAndFusionCatalogs": 5,
+    "additionalLegacyQuestionVideosExcluded": 1,
+    "conceptsWithTextbookSectionMetadata": 63,
+    "byChapter": [
+      {
+        "chapter": 1,
+        "concepts": 11,
+        "conceptsWithMappedVideo": 1,
+        "conceptsWithoutMappedVideo": 10,
+        "uniqueMappedVideoFiles": 1,
+        "conceptRoutes": [
+          "#lab-0",
+          "#lab-1",
+          "#lab-2",
+          "#lab-3",
+          "#lab-4",
+          "#lab-5",
+          "#lab-6",
+          "#lab-7",
+          "#lab-8",
+          "#lab-9",
+          "#concept/g12-ch1-determinant-area"
+        ]
+      },
+      {
+        "chapter": 2,
+        "concepts": 12,
+        "conceptsWithMappedVideo": 10,
+        "conceptsWithoutMappedVideo": 2,
+        "uniqueMappedVideoFiles": 13,
+        "conceptRoutes": [
+          "#complex-lab-0",
+          "#concept/g12-ch2-non-real-quadratics",
+          "#complex-lab-1",
+          "#complex-lab-2",
+          "#complex-lab-3",
+          "#complex-lab-4",
+          "#concept/g12-ch2-square-roots",
+          "#complex-lab-5",
+          "#complex-lab-6",
+          "#complex-lab-7",
+          "#concept/g12-ch2-complex-rotation",
+          "#complex-lab-8"
+        ]
+      },
+      {
+        "chapter": 3,
+        "concepts": 9,
+        "conceptsWithMappedVideo": 6,
+        "conceptsWithoutMappedVideo": 3,
+        "uniqueMappedVideoFiles": 6,
+        "conceptRoutes": [
+          "#concept/g12-ch3-polynomial-roots",
+          "#concept/g12-ch3-vieta-transformations",
+          "#concept/g12-ch3-conjugate-roots",
+          "#concept/g12-ch3-polynomial-intersections",
+          "#concept/g12-ch3-higher-degree-equations",
+          "#concept/g12-ch3-transform-roots",
+          "#concept/g12-ch3-reciprocal-equations",
+          "#concept/g12-ch3-nonpolynomial-equations",
+          "#concept/g12-ch3-descartes-signs"
+        ]
+      },
+      {
+        "chapter": 4,
+        "concepts": 6,
+        "conceptsWithMappedVideo": 6,
+        "conceptsWithoutMappedVideo": 0,
+        "uniqueMappedVideoFiles": 6,
+        "conceptRoutes": [
+          "#concept/g12-ch4-principal-inverse-branches",
+          "#concept/g12-ch4-inverse-cosine",
+          "#concept/g12-ch4-inverse-tangent",
+          "#concept/g12-ch4-reciprocal-trig-inverses",
+          "#concept/g12-ch4-angle-folding",
+          "#concept/g12-ch4-inverse-trig-identities"
+        ]
+      },
+      {
+        "chapter": 5,
+        "concepts": 3,
+        "conceptsWithMappedVideo": 0,
+        "conceptsWithoutMappedVideo": 3,
+        "uniqueMappedVideoFiles": 0,
+        "conceptRoutes": [
+          "#concept/g12-ch5-circle-tangent-normal",
+          "#concept/g12-ch5-focus-and-directrix",
+          "#concept/g12-ch5-ellipse-hyperbola-parameters"
+        ]
+      },
+      {
+        "chapter": 6,
+        "concepts": 3,
+        "conceptsWithMappedVideo": 0,
+        "conceptsWithoutMappedVideo": 3,
+        "uniqueMappedVideoFiles": 0,
+        "conceptRoutes": [
+          "#concept/g12-ch6-vector-projection",
+          "#concept/g12-ch6-cross-and-triple-products",
+          "#concept/g12-ch6-lines-planes-and-reflection"
+        ]
+      },
+      {
+        "chapter": 7,
+        "concepts": 4,
+        "conceptsWithMappedVideo": 0,
+        "conceptsWithoutMappedVideo": 4,
+        "uniqueMappedVideoFiles": 0,
+        "conceptRoutes": [
+          "#concept/g12-ch7-secant-to-tangent",
+          "#concept/g12-ch7-mean-value-theorem",
+          "#concept/g12-ch7-series-and-indeterminate-forms",
+          "#concept/g12-ch7-extrema-and-curve-sketching"
+        ]
+      },
+      {
+        "chapter": 8,
+        "concepts": 3,
+        "conceptsWithMappedVideo": 0,
+        "conceptsWithoutMappedVideo": 3,
+        "uniqueMappedVideoFiles": 0,
+        "conceptRoutes": [
+          "#concept/g12-ch8-differentials-and-linearization",
+          "#concept/g12-ch8-two-variable-limits",
+          "#concept/g12-ch8-partial-derivative-slices"
+        ]
+      },
+      {
+        "chapter": 9,
+        "concepts": 4,
+        "conceptsWithMappedVideo": 0,
+        "conceptsWithoutMappedVideo": 4,
+        "uniqueMappedVideoFiles": 0,
+        "conceptRoutes": [
+          "#concept/g12-ch9-rectangles-to-integral",
+          "#concept/g12-ch9-signed-area-and-definite-integral",
+          "#concept/g12-ch9-improper-reduction-gamma-integrals",
+          "#concept/g12-ch9-area-between-curves-and-volume"
+        ]
+      },
+      {
+        "chapter": 10,
+        "concepts": 2,
+        "conceptsWithMappedVideo": 0,
+        "conceptsWithoutMappedVideo": 2,
+        "uniqueMappedVideoFiles": 0,
+        "conceptRoutes": [
+          "#concept/g12-ch10-differential-equation-families",
+          "#concept/g12-ch10-first-order-ode-methods"
+        ]
+      },
+      {
+        "chapter": 11,
+        "concepts": 4,
+        "conceptsWithMappedVideo": 0,
+        "conceptsWithoutMappedVideo": 4,
+        "uniqueMappedVideoFiles": 0,
+        "conceptRoutes": [
+          "#concept/g12-ch11-random-variables-and-mass",
+          "#concept/g12-ch11-density-and-cumulative-probability",
+          "#concept/g12-ch11-expectation-and-variance",
+          "#concept/g12-ch11-bernoulli-and-binomial"
+        ]
+      },
+      {
+        "chapter": 12,
+        "concepts": 2,
+        "conceptsWithMappedVideo": 0,
+        "conceptsWithoutMappedVideo": 2,
+        "uniqueMappedVideoFiles": 0,
+        "conceptRoutes": [
+          "#concept/g12-ch12-binary-operations-and-modular-arithmetic",
+          "#concept/g12-ch12-truth-tables-and-equivalence"
+        ]
+      }
+    ]
+  },
+  "completionDefinition": [
+    "Script covers the full named concept and uses checked mathematics",
+    "Existing assets reused only after topic and narration review",
+    "Narration, exact visuals and timing reviewed together",
+    "English transcript and aligned captions prepared where supported",
+    "Portrait readability, controls, metadata and full decode pass",
+    "Approved immutable media linked to its exact concept route",
+    "Required release gates pass and live playback is verified"
+  ],
+  "constraints": {
+    "billableGenerationApproval": "not_given_for_this_run",
+    "newNarration": "Await matching supplied WAVs or separately approved provider/voice/budget",
+    "audioIdentity": "Preserve the existing approved English/Fola benchmark; no silent substitution",
+    "publicDrafts": false,
+    "recurringSchedules": false
+  },
+  "recoveredAssetsStatus": "Three saved Chapter 5 clips recovered and decoded; partial support for two concept pages, not complete new lessons.",
+  "concepts": [
+    {
+      "sequence": 1,
+      "chapter": 1,
+      "chapterTitle": "Applications of Matrices and Determinants",
+      "conceptId": "lab-0",
+      "route": "#lab-0",
+      "url": "https://samacheermaths.in/site/g12-preview/#lab-0",
+      "title": "Rows, columns and cofactors",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "1.2"
+      ],
+      "sourceStatus": "paired_textbook_pages_reviewed; original_illustrations_independently_verified",
+      "scriptStatus": "draft_math_and_source_review_passed",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "28_second_silent_visual_preview_checked; full_lesson_not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false,
+      "scriptFile": "site/video-factory/g12/lessons/g12-ch1-lab-0-cofactors.json",
+      "scriptSha256": "a80e36509ff9861702beed11953de9f900063ac480337f9c9a8f291db81a3bb7",
+      "sourceReviewFile": "docs/trace/english-concept-mastery/g12-63/CHAPTER_1_SOURCE_AUDIT.md",
+      "nextAction": "Record approved English narration; align beats to actual audio, render and review the finished lesson"
+    },
+    {
+      "sequence": 2,
+      "chapter": 1,
+      "chapterTitle": "Applications of Matrices and Determinants",
+      "conceptId": "lab-1",
+      "route": "#lab-1",
+      "url": "https://samacheermaths.in/site/g12-preview/#lab-1",
+      "title": "Can an inverse undo a stretch?",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "1.2"
+      ],
+      "sourceStatus": "paired_textbook_pages_reviewed; original_illustrations_independently_verified",
+      "scriptStatus": "draft_math_and_source_review_passed",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false,
+      "scriptFile": "site/video-factory/g12/lessons/g12-ch1-lab-1-inverse-stretch.json",
+      "scriptSha256": "1467ce03019dd9fb54ec98861a46111421d279ef3d6d65ac0968056a8c000cec",
+      "sourceReviewFile": "docs/trace/english-concept-mastery/g12-63/CHAPTER_1_SOURCE_AUDIT.md",
+      "nextAction": "Record approved English narration; align beats to actual audio, render and review the finished lesson"
+    },
+    {
+      "sequence": 3,
+      "chapter": 1,
+      "chapterTitle": "Applications of Matrices and Determinants",
+      "conceptId": "lab-2",
+      "route": "#lab-2",
+      "url": "https://samacheermaths.in/site/g12-preview/#lab-2",
+      "title": "Order of multiplication",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "1.2"
+      ],
+      "sourceStatus": "chapter_source_pages_reviewed; original illustrations need independent math check",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 4,
+      "chapter": 1,
+      "chapterTitle": "Applications of Matrices and Determinants",
+      "conceptId": "lab-3",
+      "route": "#lab-3",
+      "url": "https://samacheermaths.in/site/g12-preview/#lab-3",
+      "title": "Turn a point or its axes",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "1.2"
+      ],
+      "sourceStatus": "chapter_source_pages_reviewed; original illustrations need independent math check",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 5,
+      "chapter": 1,
+      "chapterTitle": "Applications of Matrices and Determinants",
+      "conceptId": "lab-4",
+      "route": "#lab-4",
+      "url": "https://samacheermaths.in/site/g12-preview/#lab-4",
+      "title": "Encode and recover two letters",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "1.2"
+      ],
+      "sourceStatus": "chapter_source_pages_reviewed; original illustrations need independent math check",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 6,
+      "chapter": 1,
+      "chapterTitle": "Applications of Matrices and Determinants",
+      "conceptId": "lab-5",
+      "route": "#lab-5",
+      "url": "https://samacheermaths.in/site/g12-preview/#lab-5",
+      "title": "Elementary row operations",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "1.3"
+      ],
+      "sourceStatus": "chapter_source_pages_reviewed; original illustrations need independent math check",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 7,
+      "chapter": 1,
+      "chapterTitle": "Applications of Matrices and Determinants",
+      "conceptId": "lab-6",
+      "route": "#lab-6",
+      "url": "https://samacheermaths.in/site/g12-preview/#lab-6",
+      "title": "Count independent rows",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "1.3"
+      ],
+      "sourceStatus": "chapter_source_pages_reviewed; original illustrations need independent math check",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 8,
+      "chapter": 1,
+      "chapterTitle": "Applications of Matrices and Determinants",
+      "conceptId": "lab-7",
+      "route": "#lab-7",
+      "url": "https://samacheermaths.in/site/g12-preview/#lab-7",
+      "title": "One, none or infinitely many? (Linear systems)",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "rank-geometry",
+          "title": "Rank and Geometry",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch1/PRISM_G12_Rank_and_Geometry.mp4",
+          "duration": "1:43",
+          "durationSeconds": null,
+          "language": "en",
+          "sha256": "3207fd3e8a840540a8f4a54d16568019a1b04c1cedd3e18941951c641d87beec",
+          "activeMappingSource": "development/g12/web/prism.js",
+          "sourceFiles": [
+            "development/g12/web/prism.js"
+          ],
+          "historicalLedgerStatus": null,
+          "historicalDeliveryEvidence": null,
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "1.5"
+      ],
+      "sourceStatus": "chapter_source_pages_reviewed; original illustrations need independent math check",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 9,
+      "chapter": 1,
+      "chapterTitle": "Applications of Matrices and Determinants",
+      "conceptId": "lab-8",
+      "route": "#lab-8",
+      "url": "https://samacheermaths.in/site/g12-preview/#lab-8",
+      "title": "When a parameter changes the rank",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "1.5"
+      ],
+      "sourceStatus": "chapter_source_pages_reviewed; original illustrations need independent math check",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 10,
+      "chapter": 1,
+      "chapterTitle": "Applications of Matrices and Determinants",
+      "conceptId": "lab-9",
+      "route": "#lab-9",
+      "url": "https://samacheermaths.in/site/g12-preview/#lab-9",
+      "title": "Read matrix notation",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "1.5"
+      ],
+      "sourceStatus": "chapter_source_pages_reviewed; original illustrations need independent math check",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 11,
+      "chapter": 1,
+      "chapterTitle": "Applications of Matrices and Determinants",
+      "conceptId": "g12-ch1-determinant-area",
+      "route": "#concept/g12-ch1-determinant-area",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch1-determinant-area",
+      "title": "A determinant measures signed area",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "1.2"
+      ],
+      "sourceStatus": "chapter_source_pages_reviewed; original illustrations need independent math check",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 12,
+      "chapter": 2,
+      "chapterTitle": "Complex Numbers",
+      "conceptId": "complex-lab-0",
+      "route": "#complex-lab-0",
+      "url": "https://samacheermaths.in/site/g12-preview/#complex-lab-0",
+      "title": "Powers of i",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "001",
+          "title": "Why do complex numbers exist?",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch2/prism-001-e573211ac0ff4fbff57154e11cdf7ed46f88fbab272a986f50b8b503f7be322b.mp4",
+          "duration": "1:43",
+          "durationSeconds": 103.375,
+          "language": "English",
+          "sha256": "e573211ac0ff4fbff57154e11cdf7ed46f88fbab272a986f50b8b503f7be322b",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "development/g12/web/prism.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 4164309,
+            "contentMatch": "Constructs i from an equation with no real root"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "2.1"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 13,
+      "chapter": 2,
+      "chapterTitle": "Complex Numbers",
+      "conceptId": "g12-ch2-non-real-quadratics",
+      "route": "#concept/g12-ch2-non-real-quadratics",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch2-non-real-quadratics",
+      "title": "When a quadratic has non-real roots",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "012",
+          "title": "Polynomials with non-real roots",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch2/prism-012-5e7cb3d9ce4c6eafcbb5b7ad8ae7052bc72dc14586095308fec0d65fc8819998.mp4",
+          "duration": "3:05",
+          "durationSeconds": 185.083333,
+          "language": "English",
+          "sha256": "5e7cb3d9ce4c6eafcbb5b7ad8ae7052bc72dc14586095308fec0d65fc8819998",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 7645551,
+            "contentMatch": "Solves real quadratics in the complex plane and compares graphs"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "2.1"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 14,
+      "chapter": 2,
+      "chapterTitle": "Complex Numbers",
+      "conceptId": "complex-lab-1",
+      "route": "#complex-lab-1",
+      "url": "https://samacheermaths.in/site/g12-preview/#complex-lab-1",
+      "title": "Coordinates and vector addition",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "002",
+          "title": "Real and imaginary parts",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch2/prism-002-aff1dda460653fbf91426fb4f8ada801ff661c4e7935775d6178a9efb3f109e7.mp4",
+          "duration": "1:35",
+          "durationSeconds": 95.14,
+          "language": "English",
+          "sha256": "aff1dda460653fbf91426fb4f8ada801ff661c4e7935775d6178a9efb3f109e7",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "development/g12/web/prism.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 4021315,
+            "contentMatch": "Reads the coefficients of the rectangular form"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        },
+        {
+          "id": "003",
+          "title": "The Argand plane",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch2/prism-003-4a553313f8b4d1da32ae2ce89a0f49eabdfcc2a30fc0e76ddd27c4038018c612.mp4",
+          "duration": "1:55",
+          "durationSeconds": 114.88,
+          "language": "English",
+          "sha256": "4a553313f8b4d1da32ae2ce89a0f49eabdfcc2a30fc0e76ddd27c4038018c612",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "development/g12/web/prism.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 2212780,
+            "contentMatch": "Builds the real and imaginary axes and plots a point"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        },
+        {
+          "id": "004",
+          "title": "Vector addition",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch2/prism-004-c37782e2acb3abef04317fa4981131ded5468519f5aa27e15f14898017e8e4a4.mp4",
+          "duration": "2:25",
+          "durationSeconds": 144.71,
+          "language": "English",
+          "sha256": "c37782e2acb3abef04317fa4981131ded5468519f5aa27e15f14898017e8e4a4",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "development/g12/web/prism.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 2758375,
+            "contentMatch": "Adds displacements in the complex plane"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "2.2"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 15,
+      "chapter": 2,
+      "chapterTitle": "Complex Numbers",
+      "conceptId": "complex-lab-2",
+      "route": "#complex-lab-2",
+      "url": "https://samacheermaths.in/site/g12-preview/#complex-lab-2",
+      "title": "Complex arithmetic and identities",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "2.3"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 16,
+      "chapter": 2,
+      "chapterTitle": "Complex Numbers",
+      "conceptId": "complex-lab-3",
+      "route": "#complex-lab-3",
+      "url": "https://samacheermaths.in/site/g12-preview/#complex-lab-3",
+      "title": "Conjugates and division",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "006",
+          "title": "Conjugation as reflection",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch2/prism-006-1a81c848dba3795b7841308230bc0f0706c698e9ae1c25d8ce140b83fa0e4c98.mp4",
+          "duration": "1:05",
+          "durationSeconds": 65.166667,
+          "language": "English",
+          "sha256": "1a81c848dba3795b7841308230bc0f0706c698e9ae1c25d8ce140b83fa0e4c98",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 1316088,
+            "contentMatch": "Reflects a complex number across the real axis"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "2.4"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 17,
+      "chapter": 2,
+      "chapterTitle": "Complex Numbers",
+      "conceptId": "complex-lab-4",
+      "route": "#complex-lab-4",
+      "url": "https://samacheermaths.in/site/g12-preview/#complex-lab-4",
+      "title": "Modulus and triangle bounds",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "007",
+          "title": "Modulus of a complex number",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch2/prism-007-b40f646ba2c3c221c9e3cfca360a418126716c9592e69ed9c23d3792a75572a9.mp4",
+          "duration": "1:11",
+          "durationSeconds": 70.84,
+          "language": "English",
+          "sha256": "b40f646ba2c3c221c9e3cfca360a418126716c9592e69ed9c23d3792a75572a9",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 1754883,
+            "contentMatch": "Uses the 3–4–5 triangle to find a distance"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "2.5.1"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 18,
+      "chapter": 2,
+      "chapterTitle": "Complex Numbers",
+      "conceptId": "g12-ch2-square-roots",
+      "route": "#concept/g12-ch2-square-roots",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch2-square-roots",
+      "title": "Square roots of a complex number",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "2.5.2"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 19,
+      "chapter": 2,
+      "chapterTitle": "Complex Numbers",
+      "conceptId": "complex-lab-5",
+      "route": "#complex-lab-5",
+      "url": "https://samacheermaths.in/site/g12-preview/#complex-lab-5",
+      "title": "Distance and loci",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "008",
+          "title": "Geometry and locus",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch2/prism-008-a04ab244431ab2a3aef4fc604653cc1014d8bfaa339a8675e3c5e66c92b83ed9.mp4",
+          "duration": "1:14",
+          "durationSeconds": 74.17,
+          "language": "English",
+          "sha256": "a04ab244431ab2a3aef4fc604653cc1014d8bfaa339a8675e3c5e66c92b83ed9",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 4806463,
+            "contentMatch": "Moves a circle centre and derives the perpendicular bisector"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "2.6"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 20,
+      "chapter": 2,
+      "chapterTitle": "Complex Numbers",
+      "conceptId": "complex-lab-6",
+      "route": "#complex-lab-6",
+      "url": "https://samacheermaths.in/site/g12-preview/#complex-lab-6",
+      "title": "Polar form and principal argument",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "009",
+          "title": "Rectangular and polar form",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch2/prism-009-acac172f173be19b88e19b2752a91e97244f8d46997f2ec92616f770352a8f3b.mp4",
+          "duration": "2:45",
+          "durationSeconds": 165.125,
+          "language": "English",
+          "sha256": "acac172f173be19b88e19b2752a91e97244f8d46997f2ec92616f770352a8f3b",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 4202260,
+            "contentMatch": "Links coordinates to distance and directed angle"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "2.7.1"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 21,
+      "chapter": 2,
+      "chapterTitle": "Complex Numbers",
+      "conceptId": "complex-lab-7",
+      "route": "#complex-lab-7",
+      "url": "https://samacheermaths.in/site/g12-preview/#complex-lab-7",
+      "title": "Products and quotients in polar form",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "013",
+          "title": "Euler’s formula",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch2/prism-013-9649f84a2bdfdec786a51419f6d4b486fe1137ac8a0e1254a5774b9505b1b224.mp4",
+          "duration": "3:49",
+          "durationSeconds": 229.416667,
+          "language": "English",
+          "sha256": "9649f84a2bdfdec786a51419f6d4b486fe1137ac8a0e1254a5774b9505b1b224",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 13683891,
+            "contentMatch": "Relates the exponential and trigonometric forms"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "2.7.2"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 22,
+      "chapter": 2,
+      "chapterTitle": "Complex Numbers",
+      "conceptId": "g12-ch2-complex-rotation",
+      "route": "#concept/g12-ch2-complex-rotation",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch2-complex-rotation",
+      "title": "Predict a rotation and scaling",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "005",
+          "title": "Multiplication by i",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch2/prism-005-467d0b9b14f247881b041f4f9ecc455ed0fb72c3d23e9dd6706ee7faed6b0b44.mp4",
+          "duration": "2:46",
+          "durationSeconds": 165.958333,
+          "language": "English",
+          "sha256": "467d0b9b14f247881b041f4f9ecc455ed0fb72c3d23e9dd6706ee7faed6b0b44",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "development/g12/web/prism.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 3248249,
+            "contentMatch": "Shows the anticlockwise quarter-turn"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "2.7"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 23,
+      "chapter": 2,
+      "chapterTitle": "Complex Numbers",
+      "conceptId": "complex-lab-8",
+      "route": "#complex-lab-8",
+      "url": "https://samacheermaths.in/site/g12-preview/#complex-lab-8",
+      "title": "De Moivre and all the roots",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "010",
+          "title": "De Moivre’s theorem",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch2/prism-010-741be21f2c12234674e2a6b338f4f8f510f1b3d620458639e67fa819e2c3d9be.mp4",
+          "duration": "2:51",
+          "durationSeconds": 170.6,
+          "language": "English",
+          "sha256": "741be21f2c12234674e2a6b338f4f8f510f1b3d620458639e67fa819e2c3d9be",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 4619108,
+            "contentMatch": "Multiplies the angle on the unit circle"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        },
+        {
+          "id": "011",
+          "title": "Complex roots",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch2/prism-011-84e11db03f07d75c96c319de1aca647b8422db463f5701fc8cc83d88bb3d66d3.mp4",
+          "duration": "3:19",
+          "durationSeconds": 199.083333,
+          "language": "English",
+          "sha256": "84e11db03f07d75c96c319de1aca647b8422db463f5701fc8cc83d88bb3d66d3",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 11154530,
+            "contentMatch": "Constructs the fourth-root directions"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "2.8"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 24,
+      "chapter": 3,
+      "chapterTitle": "Theory of Equations",
+      "conceptId": "g12-ch3-polynomial-roots",
+      "route": "#concept/g12-ch3-polynomial-roots",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch3-polynomial-roots",
+      "title": "Roots, factors and multiplicity",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "014",
+          "title": "The hidden geometry of equations",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch3/prism-014-0c2e5127f68652f7c74587601532733ca946168445ce33979a2ef81cc3a8cf8d.mp4",
+          "duration": "0:58",
+          "durationSeconds": 57.79,
+          "language": "English",
+          "sha256": "0c2e5127f68652f7c74587601532733ca946168445ce33979a2ef81cc3a8cf8d",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 2745901,
+            "contentMatch": "Connects real roots with graph intercepts"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "3.1–3.2"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 25,
+      "chapter": 3,
+      "chapterTitle": "Theory of Equations",
+      "conceptId": "g12-ch3-vieta-transformations",
+      "route": "#concept/g12-ch3-vieta-transformations",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch3-vieta-transformations",
+      "title": "Vieta’s formulas and building equations",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "015",
+          "title": "Roots and coefficients",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch3/prism-015-b24da7904d805a79f2997edef10aa1207b33a941706b14677f97bfa2f015f54c.mp4",
+          "duration": "1:08",
+          "durationSeconds": 67.67,
+          "language": "English",
+          "sha256": "b24da7904d805a79f2997edef10aa1207b33a941706b14677f97bfa2f015f54c",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 3313114,
+            "contentMatch": "Builds a quadratic from its roots"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "3.3"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 26,
+      "chapter": 3,
+      "chapterTitle": "Theory of Equations",
+      "conceptId": "g12-ch3-conjugate-roots",
+      "route": "#concept/g12-ch3-conjugate-roots",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch3-conjugate-roots",
+      "title": "Conjugate, surd and rational roots",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "016",
+          "title": "The mystery of conjugate roots",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch3/PRISM_016_Conjugate_Roots_Portrait.mp4",
+          "duration": "1:13",
+          "durationSeconds": 73.3,
+          "language": "English",
+          "sha256": "fc85fcd94deeedc4c69791a18c50b568b98aad6a365fbec524ca684792c6327d",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 2155665,
+            "contentMatch": "States the real-coefficient condition; verifies 2 ± 3i"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "3.4"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 27,
+      "chapter": 3,
+      "chapterTitle": "Theory of Equations",
+      "conceptId": "g12-ch3-polynomial-intersections",
+      "route": "#concept/g12-ch3-polynomial-intersections",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch3-polynomial-intersections",
+      "title": "Use a polynomial to find intersections",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "3.5"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 28,
+      "chapter": 3,
+      "chapterTitle": "Theory of Equations",
+      "conceptId": "g12-ch3-higher-degree-equations",
+      "route": "#concept/g12-ch3-higher-degree-equations",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch3-higher-degree-equations",
+      "title": "Choose a method for higher degrees",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "3.6–3.8"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 29,
+      "chapter": 3,
+      "chapterTitle": "Theory of Equations",
+      "conceptId": "g12-ch3-transform-roots",
+      "route": "#concept/g12-ch3-transform-roots",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch3-transform-roots",
+      "title": "Shift, scale or invert roots",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "017",
+          "title": "The art of moving roots",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch3/PRISM_017_Transformation_of_Equations_Portrait.mp4",
+          "duration": "1:23",
+          "durationSeconds": 82.958333,
+          "language": "English",
+          "sha256": "a11107d3aed9d58e4e6a69daa598d69bf51d5fb8a9cfd0c21d1c92861ded3b81",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 2620138,
+            "contentMatch": "Shifts 1 and 3 by +3 via P(x−3), producing 4 and 6"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "3.3, 3.8.2"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 30,
+      "chapter": 3,
+      "chapterTitle": "Theory of Equations",
+      "conceptId": "g12-ch3-reciprocal-equations",
+      "route": "#concept/g12-ch3-reciprocal-equations",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch3-reciprocal-equations",
+      "title": "Solve reciprocal equations",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "018",
+          "title": "The hidden symmetry of roots",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch3/PRISM_018_Reciprocal_Equations_Portrait.mp4",
+          "duration": "2:15",
+          "durationSeconds": 135.05,
+          "language": "English",
+          "sha256": "7cfd9a6542883c388cc96c114987a36583ce5a1e56e9ae28f862e0a7407304af",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 3008266,
+            "contentMatch": "Reduces a quartic with nonzero constant using t=x+1/x; verifies both reciprocal pairs"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "3.8.2"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 31,
+      "chapter": 3,
+      "chapterTitle": "Theory of Equations",
+      "conceptId": "g12-ch3-nonpolynomial-equations",
+      "route": "#concept/g12-ch3-nonpolynomial-equations",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch3-nonpolynomial-equations",
+      "title": "Check roots after squaring",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "3.8.3"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 32,
+      "chapter": 3,
+      "chapterTitle": "Theory of Equations",
+      "conceptId": "g12-ch3-descartes-signs",
+      "route": "#concept/g12-ch3-descartes-signs",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch3-descartes-signs",
+      "title": "Descartes’ rule of signs",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "019",
+          "title": "Predicting roots without solving",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch3/PRISM_019_Descartes_Rule_of_Signs_Portrait.mp4",
+          "duration": "2:08",
+          "durationSeconds": 128.01,
+          "language": "English",
+          "sha256": "2f6ed56675076aea381e8aa8e41c7a8dbfdd71cb19e6cef81a740552e201b6a2",
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "owner-preview",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": 206,
+            "contentType": "video/mp4",
+            "bytes": 7140240,
+            "contentMatch": "Predicts 2 or 0 positive and 1 negative root; factorization confirms 1, 3, −2"
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "3.9"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 33,
+      "chapter": 4,
+      "chapterTitle": "Inverse Trigonometric Functions",
+      "conceptId": "g12-ch4-principal-inverse-branches",
+      "route": "#concept/g12-ch4-principal-inverse-branches",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch4-principal-inverse-branches",
+      "title": "Reverse sine: one value, one angle",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "020",
+          "title": "The Mystery of Inverse Trigonometry",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch4/PRISM_020_The_Mystery_of_Inverse_Trigonometry_Portrait.mp4",
+          "duration": "2:41",
+          "durationSeconds": 160.834,
+          "language": "English",
+          "sha256": null,
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "candidate; R2 object metadata verified; public playback and independent content review pending",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": null,
+            "contentType": "video/mp4",
+            "bytes": 4927208,
+            "contentMatch": null
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 34,
+      "chapter": 4,
+      "chapterTitle": "Inverse Trigonometric Functions",
+      "conceptId": "g12-ch4-inverse-cosine",
+      "route": "#concept/g12-ch4-inverse-cosine",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch4-inverse-cosine",
+      "title": "Inverse cosine: from value to angle",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "021",
+          "title": "The Secret of Inverse Cosine",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch4/PRISM_021_The_Secret_of_Inverse_Cosine_Portrait.mp4",
+          "duration": "2:31",
+          "durationSeconds": 151.42,
+          "language": "English",
+          "sha256": null,
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "candidate; R2 object metadata verified; public playback and independent content review pending",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": null,
+            "contentType": "video/mp4",
+            "bytes": 4634630,
+            "contentMatch": null
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "4.4"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 35,
+      "chapter": 4,
+      "chapterTitle": "Inverse Trigonometric Functions",
+      "conceptId": "g12-ch4-inverse-tangent",
+      "route": "#concept/g12-ch4-inverse-tangent",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch4-inverse-tangent",
+      "title": "Inverse tangent: every real input",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "022",
+          "title": "The Infinite World of Inverse Tangent",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch4/PRISM_022_The_Infinite_World_of_Inverse_Tangent_Portrait.mp4",
+          "duration": "2:46",
+          "durationSeconds": 165.72,
+          "language": "English",
+          "sha256": null,
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "candidate; R2 object metadata verified; public playback and independent content review pending",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": null,
+            "contentType": "video/mp4",
+            "bytes": 11565329,
+            "contentMatch": null
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "4.5"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 36,
+      "chapter": 4,
+      "chapterTitle": "Inverse Trigonometric Functions",
+      "conceptId": "g12-ch4-reciprocal-trig-inverses",
+      "route": "#concept/g12-ch4-reciprocal-trig-inverses",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch4-reciprocal-trig-inverses",
+      "title": "Three more inverses: cosecant, secant and cotangent",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "023",
+          "title": "The Three Hidden Inverse Functions",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch4/PRISM_023_The_Three_Hidden_Inverse_Functions_Portrait.mp4",
+          "duration": "3:41",
+          "durationSeconds": 220.709,
+          "language": "English",
+          "sha256": null,
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "candidate; R2 object metadata verified; public playback and independent content review pending",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": null,
+            "contentType": "video/mp4",
+            "bytes": 13097415,
+            "contentMatch": null
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "4.6",
+        "4.7",
+        "4.8"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 37,
+      "chapter": 4,
+      "chapterTitle": "Inverse Trigonometric Functions",
+      "conceptId": "g12-ch4-angle-folding",
+      "route": "#concept/g12-ch4-angle-folding",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch4-angle-folding",
+      "title": "Angle folding: find the principal value",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "024",
+          "title": "The Art of Angle Folding",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch4/PRISM_024_The_Art_of_Angle_Folding_Portrait.mp4",
+          "duration": "3:44",
+          "durationSeconds": 223.875,
+          "language": "English",
+          "sha256": null,
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "candidate; R2 object metadata verified; public playback and independent content review pending",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": null,
+            "contentType": "video/mp4",
+            "bytes": 14591309,
+            "contentMatch": null
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "4.9"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 38,
+      "chapter": 4,
+      "chapterTitle": "Inverse Trigonometric Functions",
+      "conceptId": "g12-ch4-inverse-trig-identities",
+      "route": "#concept/g12-ch4-inverse-trig-identities",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch4-inverse-trig-identities",
+      "title": "Inverse identities: check the branch before simplifying",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "video_mapped",
+      "existingClips": [
+        {
+          "id": "025",
+          "title": "The Hidden Symphony of Inverse Trigonometric Identities",
+          "url": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch4/PRISM_025_The_Hidden_Symphony_of_Inverse_Trigonometric_Identities_Portrait.mp4",
+          "duration": "4:22",
+          "durationSeconds": 261.584,
+          "language": "English",
+          "sha256": null,
+          "activeMappingSource": "development/g12/prism_fusion/media.js",
+          "sourceFiles": [
+            "development/g12/prism_fusion/media.js",
+            "docs/curriculum/grade-12/prism-fusion/media.json"
+          ],
+          "historicalLedgerStatus": "candidate; R2 object metadata verified; public playback and independent content review pending",
+          "historicalDeliveryEvidence": {
+            "rangeHttpStatus": null,
+            "contentType": "video/mp4",
+            "bytes": 15420198,
+            "contentMatch": null
+          },
+          "currentDeliveryVerification": "not_retested_by_this_inventory_export",
+          "completeConceptContentReview": "pending",
+          "captionsAndTranscriptReview": "pending_no_per_clip_runtime_fields"
+        }
+      ],
+      "contentReview": "pending_whole_concept_review",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "4.10"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "existing_clip_audio_pending_review",
+      "renderStatus": "existing_clip_available",
+      "releaseStatus": "existing_mapping_preserved",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 39,
+      "chapter": 5,
+      "chapterTitle": "Two Dimensional Analytical Geometry II",
+      "conceptId": "g12-ch5-circle-tangent-normal",
+      "route": "#concept/g12-ch5-circle-tangent-normal",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch5-circle-tangent-normal",
+      "title": "Locate a circle and find its tangent",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": {
+        "clips": [
+          "PRISM_026",
+          "PRISM_027"
+        ],
+        "coverage": "Circle equations, locus and completing squares; tangent and normal coverage remains missing.",
+        "reviewStatus": "Full decode passed; narration/sync pending; source fps15 below new24fps standard."
+      },
+      "textbookSections": [
+        "5.2"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 40,
+      "chapter": 5,
+      "chapterTitle": "Two Dimensional Analytical Geometry II",
+      "conceptId": "g12-ch5-focus-and-directrix",
+      "route": "#concept/g12-ch5-focus-and-directrix",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch5-focus-and-directrix",
+      "title": "Build a conic by measuring distances",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": {
+        "clips": [
+          "PRISM_028"
+        ],
+        "coverage": "Right-opening parabola only; broader conic/eccentricity coverage remains missing.",
+        "reviewStatus": "Full decode passed; narration/sync pending; source fps12 below new24fps standard; label crowding near60s."
+      },
+      "textbookSections": [
+        "5.3",
+        "5.4"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 41,
+      "chapter": 5,
+      "chapterTitle": "Two Dimensional Analytical Geometry II",
+      "conceptId": "g12-ch5-ellipse-hyperbola-parameters",
+      "route": "#concept/g12-ch5-ellipse-hyperbola-parameters",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch5-ellipse-hyperbola-parameters",
+      "title": "Axes, tangents, normals and real-life conics",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "5.3",
+        "5.5",
+        "5.6",
+        "5.7"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 42,
+      "chapter": 6,
+      "chapterTitle": "Applications of Vector Algebra",
+      "conceptId": "g12-ch6-vector-projection",
+      "route": "#concept/g12-ch6-vector-projection",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch6-vector-projection",
+      "title": "Use the dot product to read a projection",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "6.2",
+        "6.3"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 43,
+      "chapter": 6,
+      "chapterTitle": "Applications of Vector Algebra",
+      "conceptId": "g12-ch6-cross-and-triple-products",
+      "route": "#concept/g12-ch6-cross-and-triple-products",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch6-cross-and-triple-products",
+      "title": "Area, volume and order in vector products",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "6.3",
+        "6.4",
+        "6.5",
+        "6.6"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 44,
+      "chapter": 6,
+      "chapterTitle": "Applications of Vector Algebra",
+      "conceptId": "g12-ch6-lines-planes-and-reflection",
+      "route": "#concept/g12-ch6-lines-planes-and-reflection",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch6-lines-planes-and-reflection",
+      "title": "Lines, skew distances, planes and reflection",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "6.7",
+        "6.8",
+        "6.9",
+        "6.10"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 45,
+      "chapter": 7,
+      "chapterTitle": "Applications of Differential Calculus",
+      "conceptId": "g12-ch7-secant-to-tangent",
+      "route": "#concept/g12-ch7-secant-to-tangent",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch7-secant-to-tangent",
+      "title": "From average rate to instantaneous rate",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "7.2"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 46,
+      "chapter": 7,
+      "chapterTitle": "Applications of Differential Calculus",
+      "conceptId": "g12-ch7-mean-value-theorem",
+      "route": "#concept/g12-ch7-mean-value-theorem",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch7-mean-value-theorem",
+      "title": "When a tangent matches the average slope",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "7.3"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 47,
+      "chapter": 7,
+      "chapterTitle": "Applications of Differential Calculus",
+      "conceptId": "g12-ch7-series-and-indeterminate-forms",
+      "route": "#concept/g12-ch7-series-and-indeterminate-forms",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch7-series-and-indeterminate-forms",
+      "title": "Use local expansions and limits carefully",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "7.4",
+        "7.5"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 48,
+      "chapter": 7,
+      "chapterTitle": "Applications of Differential Calculus",
+      "conceptId": "g12-ch7-extrema-and-curve-sketching",
+      "route": "#concept/g12-ch7-extrema-and-curve-sketching",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch7-extrema-and-curve-sketching",
+      "title": "Extrema, asymptotes and complete curve sketching",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "7.6",
+        "7.7",
+        "7.8",
+        "7.9",
+        "7.10"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 49,
+      "chapter": 8,
+      "chapterTitle": "Differentials and Partial Derivatives",
+      "conceptId": "g12-ch8-differentials-and-linearization",
+      "route": "#concept/g12-ch8-differentials-and-linearization",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch8-differentials-and-linearization",
+      "title": "Linearization, tangent planes and approximation error",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "8.2",
+        "8.6"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 50,
+      "chapter": 8,
+      "chapterTitle": "Differentials and Partial Derivatives",
+      "conceptId": "g12-ch8-two-variable-limits",
+      "route": "#concept/g12-ch8-two-variable-limits",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch8-two-variable-limits",
+      "title": "Approach a point along more than one path",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "8.4"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 51,
+      "chapter": 8,
+      "chapterTitle": "Differentials and Partial Derivatives",
+      "conceptId": "g12-ch8-partial-derivative-slices",
+      "route": "#concept/g12-ch8-partial-derivative-slices",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch8-partial-derivative-slices",
+      "title": "Partial derivatives, multivariable chain rule and Euler’s theorem",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "8.3",
+        "8.5",
+        "8.6"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 52,
+      "chapter": 9,
+      "chapterTitle": "Applications of Integration",
+      "conceptId": "g12-ch9-rectangles-to-integral",
+      "route": "#concept/g12-ch9-rectangles-to-integral",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch9-rectangles-to-integral",
+      "title": "From rectangles to a definite integral",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "9.2"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 53,
+      "chapter": 9,
+      "chapterTitle": "Applications of Integration",
+      "conceptId": "g12-ch9-signed-area-and-definite-integral",
+      "route": "#concept/g12-ch9-signed-area-and-definite-integral",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch9-signed-area-and-definite-integral",
+      "title": "Separate signed accumulation from area",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "9.2",
+        "9.3",
+        "9.8"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 54,
+      "chapter": 9,
+      "chapterTitle": "Applications of Integration",
+      "conceptId": "g12-ch9-improper-reduction-gamma-integrals",
+      "route": "#concept/g12-ch9-improper-reduction-gamma-integrals",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch9-improper-reduction-gamma-integrals",
+      "title": "Reduction recurrences, gamma integrals and convergence",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "9.4",
+        "9.5",
+        "9.6",
+        "9.7"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 55,
+      "chapter": 9,
+      "chapterTitle": "Applications of Integration",
+      "conceptId": "g12-ch9-area-between-curves-and-volume",
+      "route": "#concept/g12-ch9-area-between-curves-and-volume",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch9-area-between-curves-and-volume",
+      "title": "Vertical or horizontal slices for area and volume",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "9.8",
+        "9.9"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 56,
+      "chapter": 10,
+      "chapterTitle": "Ordinary Differential Equations",
+      "conceptId": "g12-ch10-differential-equation-families",
+      "route": "#concept/g12-ch10-differential-equation-families",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch10-differential-equation-families",
+      "title": "A differential equation describes a family",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "10.2",
+        "10.3",
+        "10.4",
+        "10.5"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 57,
+      "chapter": 10,
+      "chapterTitle": "Ordinary Differential Equations",
+      "conceptId": "g12-ch10-first-order-ode-methods",
+      "route": "#concept/g12-ch10-first-order-ode-methods",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch10-first-order-ode-methods",
+      "title": "First-order ODE methods, equilibria and applications",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "10.6",
+        "10.7",
+        "10.8"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 58,
+      "chapter": 11,
+      "chapterTitle": "Probability Distributions",
+      "conceptId": "g12-ch11-random-variables-and-mass",
+      "route": "#concept/g12-ch11-random-variables-and-mass",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch11-random-variables-and-mass",
+      "title": "Turn outcomes into a mass function",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "11.2",
+        "11.3"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 59,
+      "chapter": 11,
+      "chapterTitle": "Probability Distributions",
+      "conceptId": "g12-ch11-density-and-cumulative-probability",
+      "route": "#concept/g12-ch11-density-and-cumulative-probability",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch11-density-and-cumulative-probability",
+      "title": "Density, piecewise CDF conversion and interval probability",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "11.4"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 60,
+      "chapter": 11,
+      "chapterTitle": "Probability Distributions",
+      "conceptId": "g12-ch11-expectation-and-variance",
+      "route": "#concept/g12-ch11-expectation-and-variance",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch11-expectation-and-variance",
+      "title": "Weighted centre and spread",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "11.5"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 61,
+      "chapter": 11,
+      "chapterTitle": "Probability Distributions",
+      "conceptId": "g12-ch11-bernoulli-and-binomial",
+      "route": "#concept/g12-ch11-bernoulli-and-binomial",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch11-bernoulli-and-binomial",
+      "title": "Bernoulli trials, binomial distribution and observed frequencies",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "11.6"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 62,
+      "chapter": 12,
+      "chapterTitle": "Discrete Mathematics",
+      "conceptId": "g12-ch12-binary-operations-and-modular-arithmetic",
+      "route": "#concept/g12-ch12-binary-operations-and-modular-arithmetic",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch12-binary-operations-and-modular-arithmetic",
+      "title": "Binary operations, Cayley tables and Boolean matrices",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "12.2"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    },
+    {
+      "sequence": 63,
+      "chapter": 12,
+      "chapterTitle": "Discrete Mathematics",
+      "conceptId": "g12-ch12-truth-tables-and-equivalence",
+      "route": "#concept/g12-ch12-truth-tables-and-equivalence",
+      "url": "https://samacheermaths.in/site/g12-preview/#concept/g12-ch12-truth-tables-and-equivalence",
+      "title": "Connectives, truth tables, equivalence and duality",
+      "target": "One complete, matching primary concept video",
+      "mappingStatus": "no_video_mapped",
+      "existingClips": [],
+      "contentReview": "new_concept_video_required",
+      "recoveredSupportingAssets": null,
+      "textbookSections": [
+        "12.3"
+      ],
+      "sourceStatus": "repository_source_references_present; actual page review pending for new production",
+      "scriptStatus": "not_started",
+      "audioStatus": "matching_narration_missing",
+      "renderStatus": "not_rendered",
+      "releaseStatus": "not_published",
+      "newWholeConceptCompletionClaim": false
+    }
+  ],
+  "currentBatch": {
+    "lessonIds": [
+      "lab-0",
+      "lab-1"
+    ],
+    "scriptCount": 2,
+    "scriptMathAndSourceReview": "passed",
+    "newNarrationRecordings": 0,
+    "newFinishedVideos": 0,
+    "previewStatus": "silent_visual_draft_rendered_and_checked; narration_pending; not_publishable",
+    "blocker": "Matching new English narration is not available",
+    "nextInput": "Approved English WAV recordings matching the first two scripts",
+    "preview": {
+      "file": "PRISM_G12_Lab0_Cofactors_VISUAL_PREVIEW.mp4",
+      "sha256": "16f5b212fc3c132d59af99fb385d90f8a3353f8d0822699a943367d488818d17",
+      "bytes": 452128,
+      "durationSeconds": 28,
+      "width": 1080,
+      "height": 1920,
+      "fps": 24,
+      "sound": "AAC track decodes to exact zero; no narration",
+      "faststart": true,
+      "decodeErrors": 0,
+      "visualReview": "Corrected matrix spacing and transpose glyph collisions; actual decoded mobile frames inspected",
+      "completedLesson": false,
+      "publication": "not_published"
+    }
+  }
+}
