@@ -193,7 +193,16 @@ async function checkViewport(browser, base, width, lang) {
       }
       if (id === 'g12-ch2-example-2.7') {
         assert(await page.locator('.quick .katex').count(), 'Grade 12 worked mathematics remains typeset');
-        assert(await page.locator('#deep').count(), 'Grade 12 detailed solution is available');
+        const detailed = page.locator('.vp-toggle [data-mode="detailed"]');
+        if (await detailed.count()) {
+          await detailed.click();
+          assert.equal(await page.locator('.vp-panel').getAttribute('data-mode'), 'detailed');
+        } else {
+          const fallback = page.locator('#deep');
+          assert.equal(await fallback.count(), 1, 'Grade 12 detailed solution is available');
+          await fallback.locator('summary').click();
+          assert(await fallback.evaluate(node => node.open), 'Grade 12 detailed solution opens');
+        }
       }
       if (id === 'c10-8-example-8-21') {
         assert(await page.locator('#stepsList .katex').count(), 'Grade 10 worked mathematics remains typeset');
