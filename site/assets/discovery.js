@@ -107,6 +107,7 @@
       (typeof window !== 'undefined' && window.Capacitor && typeof window.Capacitor.isNativePlatform === 'function' && window.Capacitor.isNativePlatform())
     );
     const showGrade12Directory = isPublic && !isAndroidApp && Boolean(opts.grade12Preview || window.TriggleStudentRelease?.grade12Preview);
+    const showGrade12Search = showGrade12Directory && Boolean(opts.grade12Search || window.TriggleStudentRelease?.grade12Search);
     const grade12DirectoryHref = './g12-preview/?lang=' + encodeURIComponent(lang) + '#home';
     function grade12Card(){
       if(androidRelease)return '';
@@ -175,6 +176,7 @@
           <small>© 2026 VER labs</small>
           <div class="home-footer-links">
             ${isAndroidApp ? '' : `<a href="./video-lessons/${lang === 'ta' ? '?lang=ta' : ''}">${homeCopy.videos}</a>`}
+            ${showGrade12Search ? `<a href="./class-12/">${lang === 'ta' ? '12 ஆம் வகுப்புக் கணித அத்தியாயங்கள்' : 'Class 12 Mathematics chapters'}</a>` : ''}
             <button type="button" data-triggle-install hidden></button>
             <a href="./privacy.html">${homeCopy.privacy}</a>
             <button type="button" data-triggle-about>${homeCopy.details}</button>

@@ -15,8 +15,8 @@
       "taPage": 102,
       "prompt": [
         {
-          "en": "Evaluate the following integral as the limit of sums.",
-          "ta": "கீழ்க்காணும் தொகையீட்டைக் கூட்டலின் எல்லையாகக் கணக்கிடுக.",
+          "en": "Evaluate the following integrals as the limits of sums:",
+          "ta": "கீழ்க்காணும் தொகையீடுகளை கூட்டலின் எல்லைகளாகக் கணக்கிடுக:",
           "math": [
             "\\int_0^1(5x+4)\\,dx"
           ]
@@ -28,8 +28,8 @@
       "taPage": 102,
       "prompt": [
         {
-          "en": "Evaluate the following integral as the limit of sums.",
-          "ta": "கீழ்க்காணும் தொகையீட்டைக் கூட்டலின் எல்லையாகக் கணக்கிடுக.",
+          "en": "Evaluate the following integrals as the limits of sums:",
+          "ta": "கீழ்க்காணும் தொகையீடுகளை கூட்டலின் எல்லைகளாகக் கணக்கிடுக:",
           "math": [
             "\\int_1^2(4x^2-1)\\,dx"
           ]

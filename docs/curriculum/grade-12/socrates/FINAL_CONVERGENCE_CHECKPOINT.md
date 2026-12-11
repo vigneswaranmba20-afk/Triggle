@@ -1,0 +1,59 @@
+# SOCRATES XII · Final Convergence checkpoint
+
+**Status — PARTIAL / BLOCKED FOR PUBLICATION.** The initial integrated candidate covers 37 exercise routes. Independent human Tamil editorial approval, the remaining curriculum, and exact-commit release acceptance are pending. This checkpoint does not certify full chapter completion.
+
+The reconciled remote main was `73e29c371ef67020c7aa66bd5ac0bb89534b7ad1`. PRs #640 and #642–647 are merged. PR #641 was open, 83 commits behind main at intake, and had three review-only solutions. The three routes were recompiled from the pilot's existing authoring and checks against the canonical bank on current main. The stale PR was left open for provenance.
+
+## Canonical bank and overlay coverage
+
+| Chapter | Exercises | Worked examples | Existing exercise overlays preserved | Existing example overlays preserved | Candidate Exam and Detailed overlays | Routes without overlay |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 · Applications of Matrices and Determinants | 91 | 40 | 0 | 0 | 0 | 131 |
+| 2 · Complex Numbers | 112 | 36 | 0 | 0 | 0 | 148 |
+| 3 · Theory of Equations | 55 | 31 | 0 | 0 | 0 | 86 |
+| 4 · Inverse Trigonometric Functions | 81 | 29 | 0 | 0 | 0 | 110 |
+| 5 · Two Dimensional Analytical Geometry-II | 93 | 41 | 0 | 0 | 0 | 134 |
+| 6 · Applications of Vector Algebra | 102 | 56 | 102 | 56 | 0 | 0 |
+| 7 · Applications of Differential Calculus | 125 | 72 | 125 | 72 | 0 | 0 |
+| 8 · Differentials and Partial Derivatives | 94 | 22 | 94 | 22 | 0 | 0 |
+| 9 · Applications of Integration | 75 | 69 | 0 | 69 | 5 | 70 |
+| 10 · Ordinary Differential Equations | 107 | 30 | 0 | 0 | 10 | 127 |
+| 11 · Probability Distributions | 86 | 22 | 0 | 0 | 4 | 104 |
+| 12 · Discrete Mathematics | 75 | 19 | 0 | 0 | 18 | 76 |
+| **Total** | **1,096** | **467** | **321** | **219** | **37** | **986** |
+
+The 540 baseline routes include 539 unchanged data records plus the separate original Exercise 6.1 Q9 pilot. The candidate has 577 routes with an overlay, including that pilot. Routes without overlays have existing canonical working and final answers. The inventory lists exact route IDs, per-chapter figure, concept, MCQ and marking counts, and known source holds. It counts 211 routes with canonical figures, 250 textbook MCQs (30 held from scoring), and 299 exact whole-question ECHO mappings. The current INFINITY register has 34 authored lessons, 19 legacy concept routes, 80 mapped textbook sections, 11 introductory sections, and 143 authored conceptual MCQs. These are inventory counts. No new independent practice pairs, concept lessons, stand-alone figures, MCQs or ECHO matches are included in this checkpoint. [Exact route inventory](FINAL_CONVERGENCE_INVENTORY.json)
+
+## Sources and validation
+
+The four private 2025 Drive PDFs were downloaded and matched all four byte SHA-256 values in the edition manifest. English chapter titles matched the textbook contents. The scope below uses page-image comparison, the same canonical solution and answer in both languages, and the existing CONVERGENCE and independent symbolic/arithmetic checks. The prompt repair preserves the printed wording, with normalization for KaTeX and line wraps. Multi-part routes repeat the printed common instruction with their existing subpart label. Question IDs, page locators, mathematical prompt data and canonical answers are preserved. No source facsimiles or private PDFs are included. [Registered source digests](../../../reference-library/2025-user-textbook-manifest.json)
+
+| Exercise | Routes | Questions EN print/PDF | Questions TA print/PDF | Answer key EN print/PDF | Answer key TA print/PDF |
+| --- | ---: | --- | --- | --- | --- |
+| 9.1 | 3 | 96/100 | 100/104 | 257/261 | 274/278 |
+| 9.2 | 2 | 98/102 | 102/106 | 257/261 | 274/278 |
+| 10.1 | 10 | 148/152 | 156/160 | 258/262 | 275/279 |
+| 11.1 | 4 | 184/188 | 195/199 | 259–260/263–264 | 276/280 |
+| 12.1 | 18 | 235–236/239–240 | 250–251/254–255 | 262–263/266–267 | 278–279/282–283 |
+
+The 37 overlays use 115 formula fields. ATHENA accepted 111 exact claims. Its supported language covers 56 formula fields. The remaining 59 require independent formula-to-claim review even where separate Fraction, SymPy, truth-table, matrix or domain checks passed. Two Exercise 10.1 routes retain verified whole-exam totals from ECHO (March 2025 Q5 and March 2026 Q29). All step allocations are explicitly suggested. The other 35 routes use suggested practice totals. No figures are required by the original questions in the integrated batches. Existing grids, tables and matrices are retained as structured mathematics.
+
+Automated bilingual checks verify rendered text and math, mode parity, stage totals, final answers and route behavior. The candidate includes no independent human Tamil certification. The review copy uses the standard protected release process. The 9.1 pilot prior to its source wording correction passed original PROMETHEUS in 47.2 s. Subsequent local per-batch preflights include 44.8 s for 9.2, 50.0 s for 10.1, and 93.4 s for 11.1 with exact wording. These timings vary with concurrent browser load and exclude hosted CI. The five final CONVERGENCE assemblies took approximately 11.2 s in aggregate, excluding source retrieval, PDF inspection, authoring, and browser validation.
+
+## Source exceptions and next eligible batches
+
+- **9.1 Q1–Q3.** Both editions omit 1 from the partition list. The questions retain the printed sets. The derivations explicitly include the integral's lower endpoint and agree with both answer keys.
+- **9.3 Q2(ii).** Both printed keys give π, the symmetric principal value. The ordinary improper integral diverges. The existing canonical record distinguishes the two. Six private Q1 drafts have validated exact derivations. The 11 Q2 overlays and the full exercise assembly remain pending.
+- **10.2 Q2.** English gives loss proportional to surface area, while Tamil gives loss proportional to its rate of change. Both keys give the English result. Independent checks support separate models. Keep the complete five-item draft under review until the interpretation and scoring are approved.
+- **11.1 Q2.** Preserve the textbook wording. Both keys classify the number of apples among all three-fruit draws. Under the literal all-apples reading there are four draws and every outcome has X = 3. The Detailed Mode explains both readings.
+- **11.2.** Six private drafts cover Q1, Q2(i–iv), and Q3. Twelve routes remain beyond that draft. Q3's key assumes independent births.
+- **12.1 Q7 and Q9.** The English Q7 key's wording is ambiguous. The Tamil key and direct table counterexamples show neither commutativity nor associativity. Both keys omit Q9(i–ii). The candidate verifies them by multiplying the matrices and preserving the nonzero inverse condition.
+- **12.2.** Nine private drafts cover Q1–Q2. Q3(iii) and Q4(iii) contain source or key ambiguities. Q6(ii) has a key heading discrepancy. Review these before the full exercise assembly.
+
+Continue from `routesWithoutOverlay` in the inventory using the same isolated CONVERGENCE procedure. Prioritize the remaining Chapter 9–12 exercises and the Chapter 10–12 example bank, followed by Chapters 1–5. Continue the required visual assessment, source comparison, independent practice, concepts, MCQs and examination review for all remaining routes. [Essential PRISM backlog](FINAL_CONVERGENCE_PRISM_BACKLOG.md)
+
+## Access and release
+
+The existing live reader returned 200 with `X-G12-Access-Mode: PUBLIC` on the custom domain and the Cloudflare mirror. Anonymous Chromium journeys for Grades 9, 10 and 12 worked in English and Tamil on each host. The live reader currently returns `X-Robots-Tag: noindex, nofollow`. Its robots rules exclude the fragment reader and the live sitemap has 40 URLs for the existing indexable site. Cloudflare's baseline workflow verified deployment of the baseline SHA on both hosts. [Baseline quality workflow](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/48735809195) · [Baseline deployment workflow](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/48738100751) · [Live site](https://samacheermaths.in/site/)
+
+The search candidate stages a bilingual static directory and twelve chapter pages with 13 distinct canonical URLs. The approved build contains 53 sitemap URLs. Landing pages link to the existing chapter and exercise routes. The protected reader and assets keep their current controls. Locked builds omit the new directory, and the GitHub Pages mirror carries noindex. The release config records `G12_INDEXING_RELEASE=HOLD` pending indexing approval. Qualification, merge, and exact-SHA production acceptance for this candidate are incomplete. [Release procedure](../../../G12_PUBLIC_RELEASE_PROCEDURE.md)

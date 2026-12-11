@@ -18809,5 +18809,1063 @@ window.SocratesGrade12 = {
       }
     ],
     "figureRequired": true
+  },
+  "g12-ch9-ex9.1-q1": {
+    "diagram": null,
+    "planEn": "The printed partition starts at 1.1. Include the lower limit 1 to obtain five equal subintervals, each of width «\\Delta x=\\dfrac{1.5-1}{5}=0.1». Use the left endpoint of each subinterval as its rectangle height.",
+    "checkEn": "The function is increasing, so the left-end sum is smaller than the exact integral. «\\int_1^{1.5}x\\,dx=\\dfrac{5}{8}=0.625» confirms this.",
+    "planTa": "அச்சிடப்பட்ட பிரிவினைப் புள்ளிகள் 1.1-இல் தொடங்குகின்றன. கீழ் எல்லை 1-ஐச் சேர்த்தால் ஐந்து சம பகுதி இடைவெளிகள் கிடைக்கும். அகலம் «\\Delta x=\\dfrac{1.5-1}{5}=0.1». ஒவ்வொரு பகுதி இடைவெளியின் இடது முனை மதிப்பைச் செவ்வகத்தின் உயரமாகப் பயன்படுத்துக.",
+    "checkTa": "சார்பு ஏறுவதால் இடது-முனைக் கூட்டுத்தொகை துல்லியத் தொகையீட்டைவிடக் குறைவு. «\\int_1^{1.5}x\\,dx=\\dfrac{5}{8}=0.625» இதை உறுதிப்படுத்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Include the lower limit and calculate the width.",
+        "ta": "கீழ் எல்லையைச் சேர்த்து அகலத்தைக் கணக்கிடுக.",
+        "math": [
+          "\\Delta x=\\dfrac{1.5-1}{5}=0.1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the five left endpoints and multiply the sum by the width.",
+        "ta": "ஐந்து இடது முனை மதிப்புகளின் கூட்டுத்தொகையை அகலத்தால் பெருக்குக.",
+        "math": [
+          "L_5=0.1(1+1.1+1.2+1.3+1.4)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Simplify to obtain the approximate value.",
+        "ta": "சுருக்கித் தோராய மதிப்பைக் காண்க.",
+        "math": [
+          "L_5=0.1(6)=\\boxed{0.6}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.1-q2": {
+    "diagram": null,
+    "planEn": "The printed partition starts at 1.1. Include the lower limit 1 to obtain five equal subintervals, each of width «\\Delta x=\\dfrac{1.5-1}{5}=0.1». Square each right endpoint to get the rectangle height.",
+    "checkEn": "On this positive interval the square function is increasing, so the right-end sum is larger than the exact integral «\\int_1^{1.5}x^2\\,dx=\\dfrac{19}{24}».",
+    "planTa": "அச்சிடப்பட்ட பிரிவினைப் புள்ளிகள் 1.1-இல் தொடங்குகின்றன. கீழ் எல்லை 1-ஐச் சேர்த்தால் ஐந்து சம பகுதி இடைவெளிகள் கிடைக்கும். அகலம் «\\Delta x=\\dfrac{1.5-1}{5}=0.1». ஒவ்வொரு வலது முனை மதிப்பையும் வர்க்கப்படுத்திச் செவ்வகத்தின் உயரத்தைக் காண்க.",
+    "checkTa": "இந்த நேர்ம இடைவெளியில் வர்க்கச் சார்பு ஏறுவதால் வலது-முனைக் கூட்டுத்தொகை துல்லியத் தொகையீடு «\\int_1^{1.5}x^2\\,dx=\\dfrac{19}{24}»-ஐ விட அதிகம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Include the lower limit and calculate the width.",
+        "ta": "கீழ் எல்லையைச் சேர்த்து அகலத்தைக் கணக்கிடுக.",
+        "math": [
+          "\\Delta x=\\dfrac{1.5-1}{5}=0.1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Square the five right endpoints and multiply their sum by the width.",
+        "ta": "ஐந்து வலது முனை மதிப்புகளின் வர்க்கங்களின் கூட்டுத்தொகையை அகலத்தால் பெருக்குக.",
+        "math": [
+          "\\begin{aligned}R_5={}&0.1(1.1^2+1.2^2+1.3^2\\\\&\\qquad+1.4^2+1.5^2)\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Simplify to obtain the approximate value.",
+        "ta": "சுருக்கித் தோராய மதிப்பைக் காண்க.",
+        "math": [
+          "R_5=0.1(8.55)=\\boxed{0.855}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.1-q3": {
+    "diagram": null,
+    "planEn": "The printed partition starts at 1.1. Include the lower limit 1 to obtain five equal subintervals, each of width «\\Delta x=\\dfrac{1.5-1}{5}=0.1». The midpoints are 1.05, 1.15, 1.25, 1.35 and 1.45. At each midpoint, subtract its value from 2 to obtain the height.",
+    "checkEn": "Since the function is linear, the midpoint sum equals the exact integral «\\int_1^{1.5}(2-x)\\,dx=\\dfrac{3}{8}=0.375».",
+    "planTa": "அச்சிடப்பட்ட பிரிவினைப் புள்ளிகள் 1.1-இல் தொடங்குகின்றன. கீழ் எல்லை 1-ஐச் சேர்த்தால் ஐந்து சம பகுதி இடைவெளிகள் கிடைக்கும். அகலம் «\\Delta x=\\dfrac{1.5-1}{5}=0.1». நடுப்புள்ளிகள் 1.05, 1.15, 1.25, 1.35, 1.45. ஒவ்வொரு நடுப்புள்ளி மதிப்பையும் 2-இலிருந்து கழித்து உயரத்தைக் காண்க.",
+    "checkTa": "சார்பு நேரியல் என்பதால் நடு-முனைக் கூட்டுத்தொகை துல்லியத் தொகையீடு «\\int_1^{1.5}(2-x)\\,dx=\\dfrac{3}{8}=0.375»-க்குச் சமம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Include the lower limit and calculate the width.",
+        "ta": "கீழ் எல்லையைச் சேர்த்து அகலத்தைக் கணக்கிடுக.",
+        "math": [
+          "\\Delta x=\\dfrac{1.5-1}{5}=0.1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the five midpoint heights and multiply by the width.",
+        "ta": "ஐந்து நடுப்புள்ளி உயரங்களைக் கூட்டி அகலத்தால் பெருக்குக.",
+        "math": [
+          "\\begin{aligned}M_5={}&0.1(0.95+0.85+0.75\\\\&\\qquad+0.65+0.55)\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Simplify to obtain the approximate value.",
+        "ta": "சுருக்கித் தோராய மதிப்பைக் காண்க.",
+        "math": [
+          "M_5=0.1(3.75)=\\boxed{0.375}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.2-q1-i": {
+    "diagram": null,
+    "planEn": "Split the interval into n equal parts and use each right endpoint. In «\\Delta x=\\dfrac{1}{n},\\quad x_i=\\dfrac{i}{n}», i indexes the parts from 1 to n. The width multiplies every height, so the constant 4 contributes 4 altogether. The linear term uses «\\displaystyle\\sum_{i=1}^{n}i=\\dfrac{n(n+1)}{2}». As n grows, the width tends to zero and the sums approach the integral.",
+    "checkEn": "The exact finite-sum difference is «S_n-\\dfrac{13}{2}=\\dfrac{5}{2n}». It is positive and tends to zero, as expected for right-end rectangles on an increasing graph.",
+    "planTa": "இடைவெளியை n சமப் பகுதிகளாகப் பிரித்து வலது முனைகளைப் பயன்படுத்துக. «\\Delta x=\\dfrac{1}{n},\\quad x_i=\\dfrac{i}{n}» என்பதில் i என்பது 1 முதல் n வரையிலான பகுதி எண். ஒவ்வொரு உயரமும் அகலத்தால் பெருக்கப்படுவதால் மாறிலி உறுப்பு மொத்தம் 4 தருகிறது. நேரியல் உறுப்புக்கு «\\displaystyle\\sum_{i=1}^{n}i=\\dfrac{n(n+1)}{2}» என்ற சூத்திரத்தைப் பயன்படுத்துக. n அதிகரிக்கும்போது அகலம் பூச்சியத்தை அணுகுகிறது; கூட்டல்கள் தொகையீட்டை அணுகுகின்றன.",
+    "checkTa": "முடிவுறு கூட்டலுக்கும் தொகையீட்டுக்கும் உள்ள வேறுபாடு «S_n-\\dfrac{13}{2}=\\dfrac{5}{2n}». ஏறும் சார்பின் வலது முனைச் செவ்வகங்களுக்குப் பொருந்துமாறு, இந்த வேறுபாடு நேர்மமாக இருந்து பூச்சியத்தை அணுகுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Choose equal intervals and their right endpoints.",
+        "ta": "சமப் பகுதி இடைவெளிகளையும் அவற்றின் வலது முனைகளையும் காண்க.",
+        "math": [
+          "\\Delta x=\\dfrac{1}{n},\\quad x_i=\\dfrac{i}{n}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply the heights by the width and simplify the sum.",
+        "ta": "உயரங்களை அகலத்தால் பெருக்கிக் கூட்டலைச் சுருக்குக.",
+        "math": [
+          "\\begin{aligned}S_n&=\\dfrac{1}{n}\\sum_{i=1}^{n}\\left(5\\dfrac{i}{n}+4\\right)\\\\&=4+\\dfrac{5}{n^2}\\sum_{i=1}^{n}i\\end{aligned}",
+          "\\displaystyle\\sum_{i=1}^{n}i=\\dfrac{n(n+1)}{2}",
+          "S_n=4+\\dfrac{5(n+1)}{2n}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take the limit as the number of intervals increases.",
+        "ta": "பகுதிகளின் எண்ணிக்கை அதிகரிக்கும்போது எல்லையைக் காண்க.",
+        "math": [
+          "\\begin{aligned}\\int_0^1(5x+4)\\,dx&=\\lim_{n\\to\\infty}S_n\\\\&=4+\\dfrac52=\\boxed{\\dfrac{13}{2}}\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.2-q1-ii": {
+    "diagram": null,
+    "planEn": "The interval starts at 1, so add 1 to the distance from the left endpoint when forming each right endpoint, as in «\\Delta x=\\dfrac{1}{n},\\quad x_i=1+\\dfrac{i}{n}». After expanding the height, sum the constant, linear and square terms separately. The finite sum formulas express the result in terms of the reciprocal of n. That reciprocal tends to zero.",
+    "checkEn": "Subtracting the result from the finite sum gives «S_n-\\dfrac{25}{3}=\\dfrac6n+\\dfrac{2}{3n^2}». Both terms tend to zero. The positive difference also agrees with using right endpoints of an increasing function on this interval.",
+    "planTa": "இடைவெளி 1-இல் தொடங்குகிறது. ஆகவே «\\Delta x=\\dfrac{1}{n},\\quad x_i=1+\\dfrac{i}{n}» என்பதில் இடது எல்லையிலிருந்து உள்ள தொலைவுடன் 1-ஐக் கூட்டினால் வலது முனை கிடைக்கும். உயரத்தை விரிவாக்கிய பின் மாறிலி, நேரியல், வர்க்க உறுப்புகளைத் தனித்தனியாகக் கூட்டுக. முடிவுறு கூட்டல் சூத்திரங்களைப் பிரதியிட்டால் n-இன் தலைகீழியைப் பயன்படுத்தி விடையை எழுதலாம். அந்தத் தலைகீழி பூச்சியத்தை அணுகுகிறது.",
+    "checkTa": "முடிவுறு கூட்டலிலிருந்து விடையைக் கழித்தால் «S_n-\\dfrac{25}{3}=\\dfrac6n+\\dfrac{2}{3n^2}» கிடைக்கும். இரண்டு உறுப்புகளும் பூச்சியத்தை அணுகுகின்றன. இந்த இடைவெளியில் சார்பு ஏறுவதால் வலது முனைகளைக் கொண்டு பெறும் வேறுபாடு நேர்மமாக இருப்பதும் பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Divide the interval into equal parts and find the right endpoints.",
+        "ta": "இடைவெளியைச் சமமாகப் பிரித்து வலது முனைகளைக் காண்க.",
+        "math": [
+          "\\Delta x=\\dfrac{1}{n},\\quad x_i=1+\\dfrac{i}{n}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Expand each height and split the rectangle sum.",
+        "ta": "ஒவ்வொரு உயரத்தையும் விரிவாக்கிச் செவ்வகக் கூட்டலைப் பிரிக்கவும்.",
+        "math": [
+          "4x_i^2-1=3+\\dfrac{8i}{n}+\\dfrac{4i^2}{n^2}",
+          "\\begin{aligned}S_n={}&3+\\dfrac{8}{n^2}\\sum_{i=1}^{n}i\\\\&+\\dfrac{4}{n^3}\\sum_{i=1}^{n}i^2\\end{aligned}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Substitute the sum formulas and take the limit.",
+        "ta": "கூட்டல் சூத்திரங்களைப் பிரதியிட்டு எல்லையைக் காண்க.",
+        "math": [
+          "\\displaystyle\\sum_{i=1}^{n}i=\\dfrac{n(n+1)}{2}",
+          "\\displaystyle\\sum_{i=1}^{n}i^2=\\dfrac{n(n+1)(2n+1)}{6}",
+          "\\begin{aligned}S_n={}&3+4\\left(1+\\dfrac{1}{n}\\right)\\\\&+\\dfrac{2}{3}\\left(1+\\dfrac{1}{n}\\right)\\left(2+\\dfrac{1}{n}\\right)\\end{aligned}",
+          "\\begin{aligned}\\int_1^2(4x^2-1)\\,dx&=\\lim_{n\\to\\infty}S_n\\\\&=3+4+\\dfrac43=\\boxed{\\dfrac{25}{3}}\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.1-q1-i": {
+    "diagram": null,
+    "planEn": "Order counts differentiations. Degree is the power of the highest derivative once the equation is polynomial in its derivatives.",
+    "checkEn": "The cotangent depends on the independent variable only. The rearranged equation is linear in the first derivative.",
+    "planTa": "எத்தனை முறை வகையிடப்பட்டது என்பதை வரிசை குறிக்கிறது. வகைக்கெழுக்களில் சமன்பாடு பல்லுறுப்புக்கோவையாக இருக்கும்போது, மிக உயர்ந்த வரிசை வகைக்கெழுவின் அடுக்கே படி.",
+    "checkTa": "கோடேன்ஜென்ட் சாரா மாறியை மட்டுமே சார்ந்தது. மாற்றி எழுதிய சமன்பாடு முதல் வகைக்கெழுவில் நேரியல் வடிவில் உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Isolate the first derivative on the domain of the cotangent.",
+        "ta": "கோடேன்ஜென்ட் வரையறுக்கப்படும் களத்தில் முதல் வகைக்கெழுவைத் தனியாக்குக.",
+        "math": [
+          "y'=\\cot x-xy,\\quad \\sin x\\ne0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The highest derivative is first order and has power one.",
+        "ta": "மிக உயர்ந்த வகைக்கெழுவின் வரிசை 1. அதன் அடுக்கு 1.",
+        "math": []
+      }
+    ]
+  },
+  "g12-ch10-ex10.1-q1-ii": {
+    "diagram": null,
+    "planEn": "The fractional power squares a real cube root. Isolating that term and cubing clears the fraction in its exponent.",
+    "checkEn": "Cubing is one-to-one on the real numbers. Taking the real cube root of both sides recovers «A=3y''-5y'-4,\\quad (y''')^{\\frac{2}{3}}=A». The isolated right side is nonnegative.",
+    "planTa": "பின்ன அடுக்கு என்பது மெய்க் கனமூலத்தை வர்க்கப்படுத்துவதைக் குறிக்கிறது. அந்த உறுப்பைத் தனியாக்கிக் கனப்படுத்தினால் அதன் அடுக்கிலுள்ள பின்னம் நீங்கும்.",
+    "checkTa": "வெவ்வேறு மெய்யெண்களின் கனங்கள் வெவ்வேறானவை. இருபுறமும் மெய்க் கனமூலம் எடுத்தால் «A=3y''-5y'-4,\\quad (y''')^{\\frac{2}{3}}=A» மீண்டும் கிடைக்கும். தனியாக்கிய வலப்பக்கம் குறையற்றது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Move the lower-order terms to the other side.",
+        "ta": "குறைந்த வரிசை உறுப்புகளை மறுபுறம் மாற்றுக.",
+        "math": [
+          "A=3y''-5y'-4,\\quad (y''')^{\\frac{2}{3}}=A"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Cube both sides. The third derivative has power two.",
+        "ta": "இருபுறமும் கனப்படுத்துக. மூன்றாம் வகைக்கெழுவின் அடுக்கு 2.",
+        "math": [
+          "(y''')^2=A^3,\\quad A\\ge0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.1-q1-iii": {
+    "diagram": null,
+    "planEn": "Find the highest derivative first. Then inspect every occurrence of a derivative before reading the degree.",
+    "checkEn": "The squared derivative term gives a polynomial term. The separate sine term still depends non-polynomially on the second derivative, so the degree is undefined.",
+    "planTa": "முதலில் மிக உயர்ந்த வகைக்கெழுவைக் கண்டறிக. பின்னர் படியைக் காண்பதற்கு முன் வகைக்கெழுக்கள் இடம்பெறும் எல்லா உறுப்புகளையும் பார்க்கவும்.",
+    "checkTa": "வகைக்கெழுவின் வர்க்க உறுப்பு ஒரு பல்லுறுப்புக்கோவை உறுப்பு. ஆனால் சைன் உறுப்பு இரண்டாம் வகைக்கெழுவில் பல்லுறுப்புக்கோவை வடிவில் இல்லை. எனவே படி வரையறுக்கப்படவில்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The highest derivative present is the second derivative.",
+        "ta": "சமன்பாட்டிலுள்ள மிக உயர்ந்த வகைக்கெழு இரண்டாம் வகைக்கெழு.",
+        "math": []
+      },
+      {
+        "m": 1,
+        "en": "The sine of a derivative prevents a polynomial in the derivatives.",
+        "ta": "ஒரு வகைக்கெழு சைன் சார்பின் உள்ளே இருப்பதால் வகைக்கெழுக்களில் இது பல்லுறுப்புக்கோவை அல்ல.",
+        "math": [
+          "sin(y'')"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.1-q1-iv": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2025",
+      "question": "5",
+      "marks": 1
+    },
+    "planEn": "The square root is the principal nonnegative root. Both the radicand and the expression equal to the square root must be nonnegative.",
+    "checkEn": "The coefficient of the term quadratic in the first derivative is 16 on the squared right side. The sign condition allows us to recover the original equation by taking its square root.",
+    "planTa": "வர்க்கமூலம் என்பது குறையற்ற முதன்மை மூலம். மூலத்தின் உட்பகுதியும் வர்க்கமூலத்திற்குச் சமமான கோவையும் குறையற்றவையாக இருக்க வேண்டும்.",
+    "checkTa": "வர்க்கப்படுத்திய வலப்பக்கத்தில் முதல் வகைக்கெழுவின் இருபடி உறுப்பின் கெழு 16. குறி நிபந்தனை இருப்பதால் வர்க்கமூலம் எடுத்து மூலச் சமன்பாட்டை மீண்டும் பெறலாம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Isolate the square root, retain both real-domain conditions, and square. The first derivative has power two.",
+        "ta": "வர்க்கமூலத்தைத் தனியாக்கி மெய்யெண் களத்தின் இரு நிபந்தனைகளையும் தக்கவைத்து வர்க்கப்படுத்துக. முதல் வகைக்கெழுவின் அடுக்கு 2.",
+        "math": [
+          "p=y',\\quad \\sqrt p=4p+7x",
+          "p\\ge0,\\quad 4p+7x\\ge0",
+          "p=(4p+7x)^2"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.1-q1-ix": {
+    "diagram": null,
+    "planEn": "The given relation contains an indefinite integral. Eliminate it before identifying the order and degree of the resulting differential equation.",
+    "checkEn": "Integrating the reduced equation recovers the original relation up to an additive constant, which belongs to the indefinite integral.",
+    "planTa": "கொடுத்த உறவில் வரையறுக்கப்படாத தொகையீடு உள்ளது. கிடைக்கும் வகைக்கெழுச் சமன்பாட்டின் வரிசையையும் படியையும் கண்டறியுமுன் தொகையீட்டை நீக்குக.",
+    "checkTa": "மாற்றிய சமன்பாட்டைத் தொகையிட்டால், ஒரு கூட்டல் மாறிலி வரை மூல உறவு கிடைக்கும். அந்த மாறிலி வரையறுக்கப்படாத தொகையீட்டிற்கு உரியது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the equation once. The derivative of the antiderivative of y is y.",
+        "ta": "சமன்பாட்டை ஒருமுறை வகையிடுக. y-இன் எதிர்வகைக்கெழுவை வகையிட்டால் y கிடைக்கும்.",
+        "math": [
+          "\\dfrac{d}{dx}(x^3)=3x^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "In the resulting differential equation, the third derivative has power one.",
+        "ta": "கிடைக்கும் வகைக்கெழுச் சமன்பாட்டில் மூன்றாம் வகைக்கெழுவின் அடுக்கு 1.",
+        "math": [
+          "y'''+5y''+y=3x^2"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.1-q1-v": {
+    "diagram": null,
+    "planEn": "Form a polynomial in the derivative by multiplying through by a denominator that is defined and nonzero.",
+    "checkEn": "The bracketed factor is strictly positive over the reals. The excluded zero derivative must stay excluded after multiplication. There is no need to divide by the coefficient of the highest power.",
+    "planTa": "வகைக்கெழுவில் ஒரு பல்லுறுப்புக்கோவை கிடைக்க, வரையறுக்கப்பட்ட பூச்சியமற்ற பகுதியால் பெருக்குக.",
+    "checkTa": "அடைப்புக்குறிக்குள் உள்ள காரணி மெய்யெண்களில் எப்போதும் மிகை. பெருக்கிய பின்னும் பூச்சிய வகைக்கெழுவை விலக்க வேண்டும். மிக உயர்ந்த அடுக்கின் கெழுவால் வகுக்க வேண்டியதில்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Factor the denominator. The first derivative must be nonzero.",
+        "ta": "பகுதியைக் காரணிப்படுத்துக. முதல் வகைக்கெழு பூச்சியமாக இருக்கக் கூடாது.",
+        "math": [
+          "p=y'",
+          "p+p^3=p(1+p^2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply by the denominator. The first derivative has power four.",
+        "ta": "பகுதியால் பெருக்குக. முதல் வகைக்கெழுவின் அடுக்கு 4.",
+        "math": [
+          "yp^4+yp^2-x=0,\\quad p\\ne0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.1-q1-vi": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2026",
+      "question": "29",
+      "marks": 2
+    },
+    "planEn": "The square root is strictly positive since its radicand is at least one. Its negative must equal the product on the left.",
+    "checkEn": "The left-hand product cannot vanish. The sign of the second derivative selects the negative square-root branch when recovering the original equation.",
+    "planTa": "மூலத்தின் உட்பகுதி குறைந்தது ஒன்று என்பதால் வர்க்கமூலம் கண்டிப்பாக மிகை. அதன் எதிர்மம் இடப்பக்கப் பெருக்கற்பலனுக்குச் சமமாக வேண்டும்.",
+    "checkTa": "இடப்பக்கப் பெருக்கற்பலன் பூச்சியமாக இருக்க முடியாது. மூலச் சமன்பாட்டை மீட்கும்போது இரண்டாம் வகைக்கெழுவின் குறி எதிர்ம வர்க்கமூலக் கிளையைத் தேர்ந்தெடுக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Isolate the square root and retain the sign of the second derivative.",
+        "ta": "வர்க்கமூலத்தைத் தனியாக்கி இரண்டாம் வகைக்கெழுவின் குறியைத் தக்கவைக்கவும்.",
+        "math": [
+          "x^2y''=-\\sqrt{1+(y')^2}",
+          "x\\ne0,\\quad y''<0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Square both sides. The second derivative has power two.",
+        "ta": "இருபுறமும் வர்க்கப்படுத்துக. இரண்டாம் வகைக்கெழுவின் அடுக்கு 2.",
+        "math": [
+          "x^4(y'')^2=1+(y')^2"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.1-q1-vii": {
+    "diagram": null,
+    "planEn": "The principal square root is nonnegative. A real number and its cube have the same sign.",
+    "checkEn": "Squaring alone could admit a negative second derivative. Keeping the original sign lets us recover the unsquared equality.",
+    "planTa": "முதன்மை வர்க்கமூலம் குறையற்றது. ஒரு மெய்யெண்ணும் அதன் கனமும் ஒரே குறியைக் கொண்டவை.",
+    "checkTa": "வர்க்கப்படுத்துதல் மட்டும் எதிர்ம இரண்டாம் வகைக்கெழுவையும் அனுமதிக்கலாம். மூலக் குறியைத் தக்கவைப்பதால் வர்க்கப்படுத்தாத சமன்பாட்டை மீண்டும் பெறலாம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Retain the real radicand and the nonnegative sign of the cube.",
+        "ta": "மெய் வர்க்கமூலத்தின் உட்பகுதி நிபந்தனையையும் கனத்தின் குறையற்ற குறியையும் தக்கவைக்கவும்.",
+        "math": [
+          "y''\\ge0,\\quad 1+y'\\ge0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Square both sides. The second derivative has power six.",
+        "ta": "இருபுறமும் வர்க்கப்படுத்துக. இரண்டாம் வகைக்கெழுவின் அடுக்கு 6.",
+        "math": [
+          "((y'')^3)^2=(y'')^6",
+          "(y'')^6=1+y'"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.1-q1-viii": {
+    "diagram": null,
+    "planEn": "Check the lower-order derivatives as well as the highest one when deciding whether the degree exists.",
+    "checkEn": "The highest derivative appears linearly. The cosine of the first derivative still makes the degree undefined.",
+    "planTa": "படி உள்ளதா எனத் தீர்மானிக்கும்போது மிக உயர்ந்த வகைக்கெழுவுடன் குறைந்த வரிசை வகைக்கெழுக்களையும் சரிபார்க்கவும்.",
+    "checkTa": "மிக உயர்ந்த வகைக்கெழு நேரியல் உறுப்பாக உள்ளது. முதல் வகைக்கெழுவின் கொசைன் இருப்பதால் படி வரையறுக்கப்படவில்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The highest derivative present is the second derivative.",
+        "ta": "சமன்பாட்டிலுள்ள மிக உயர்ந்த வகைக்கெழு இரண்டாம் வகைக்கெழு.",
+        "math": []
+      },
+      {
+        "m": 1,
+        "en": "The cosine of the first derivative prevents a polynomial in all the derivatives.",
+        "ta": "முதல் வகைக்கெழுவின் கொசைன் இருப்பதால் அனைத்து வகைக்கெழுக்களிலும் இது பல்லுறுப்புக்கோவை அல்ல.",
+        "math": [
+          "\\cos(y')"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.1-q1-x": {
+    "diagram": null,
+    "planEn": "A real exponential is strictly positive. Its inverse on positive values is the natural logarithm.",
+    "checkEn": "Exponentiating the reduced equality returns the original equation. There is no need to divide by y, which could be zero at x equal to one.",
+    "planTa": "மெய் அடுக்குக்குறிச் சார்பு கண்டிப்பாக மிகை. மிகை மதிப்புகளில் அதன் நேர்மாறு இயல் மடக்கை.",
+    "checkTa": "மாற்றிய சமன்பாட்டின் இருபுறத்திலும் அடுக்குக்குறிச் சார்பைப் பயன்படுத்தினால் மூலச் சமன்பாடு கிடைக்கும். x ஒன்று எனும்போது y பூச்சியமாக இருக்கலாம். எனவே y-ஆல் வகுக்க வேண்டியதில்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use positivity of the exponential and take natural logarithms.",
+        "ta": "அடுக்குக்குறிச் சார்பின் மிகைத் தன்மையைப் பயன்படுத்தி இயல் மடக்கை எடுக்கவும்.",
+        "math": [
+          "xy\\,y'=\\ln x,\\quad x>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The first derivative has power one in the resulting equation.",
+        "ta": "கிடைக்கும் சமன்பாட்டில் முதல் வகைக்கெழுவின் அடுக்கு 1.",
+        "math": []
+      }
+    ]
+  },
+  "g12-ch11-ex11.1-q1": {
+    "diagram": null,
+    "planEn": "Each coin contributes either zero tails or one tail. An inverse image contains the outcomes that give the same value of X. For example, if exactly one tail appears, any one of the three coins can show it. Once the tail positions are chosen, every other coin must show a head.",
+    "checkEn": "The four inverse images cover all outcomes of the three tosses: «1+3+3+1=2^3=8».",
+    "planTa": "ஒவ்வொரு நாணயத்திலும் பூ விழலாம் அல்லது தலை விழலாம். X-க்கு ஒரே மதிப்பைத் தரும் விளைவுகள் அதன் நேர்மாறு பிம்பத்தில் அமையும். எடுத்துக்காட்டாக, ஒரே ஒரு பூ விழுந்தால், அது மூன்று நாணயங்களில் ஏதேனும் ஒன்றில் விழலாம். பூ விழும் நாணயங்களைத் தேர்ந்தெடுத்த பின், மற்ற நாணயங்களில் தலை விழும்.",
+    "checkTa": "நான்கு நேர்மாறு பிம்பங்களிலும் உள்ள விளைவுகளைச் சேர்த்தால், மூன்று நாணயங்களையும் சுண்டுவதால் கிடைக்கும் மொத்த விளைவுகள் கிடைக்கின்றன: «1+3+3+1=2^3=8».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "List the possible numbers of tails.",
+        "ta": "பூ விழும் நாணயங்களின் சாத்தியமான எண்ணிக்கைகளை எழுதுக.",
+        "math": [
+          "x=0,1,2,3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Choose which coins show tails. Let n(x) denote the number of outcomes for x tails.",
+        "ta": "பூ விழும் நாணயங்களைத் தேர்க. x பூக்களுக்கான விளைவுகளின் எண்ணிக்கையை n(x) எனக் கொள்க.",
+        "math": [
+          "n(x)=\\binom{3}{x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the values of X and their inverse-image counts.",
+        "ta": "X-இன் மதிப்புகளையும் நேர்மாறு பிம்பங்களின் எண்ணிக்கைகளையும் எழுதுக.",
+        "math": [
+          "\\begin{array}{c|rrrr}x&0&1&2&3\\\\\\hline n(x)&1&3&3&1\\end{array}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.1-q2": {
+    "diagram": null,
+    "planEn": "Both answer keys count the apples among any three selected fruits. The order of selection does not matter. Each apple selection can be paired with each mango selection, so multiply the two counts. If the Tamil wording is read as requiring three apples, only «X=3» occurs, in four ways.",
+    "checkEn": "The four categories account for every selection of three fruits from nine: «10+40+30+4=\\binom{9}{3}=84».",
+    "planTa": "இரு விடைக்குறிப்புகளிலும் தேர்ந்தெடுக்கப்பட்ட மூன்று பழங்களில் உள்ள ஆப்பிள்களின் எண்ணிக்கையே X. தேர்வு செய்யும் வரிசை பொருட்டல்ல. ஒவ்வொரு ஆப்பிள் தேர்வுடனும் ஒவ்வொரு மாங்கனித் தேர்வையும் இணைக்கலாம். எனவே இரு எண்ணிக்கைகளையும் பெருக்குக. தமிழ் வினாவை மூன்று பழங்களும் ஆப்பிள்களாக இருக்க வேண்டும் என்று வாசித்தால், «X=3» மட்டுமே கிடைக்கும். அதற்கு நான்கு தேர்வுகள் உள்ளன.",
+    "checkTa": "ஒன்பது பழங்களில் மூன்றைத் தேர்ந்தெடுக்கும் எல்லா வழிகளும் இந்த நான்கு வகைகளில் அடங்கும்: «10+40+30+4=\\binom{9}{3}=84».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "As in the answer key, let X count the apples among the three fruits.",
+        "ta": "விடைக்குறிப்பின்படி, மூன்று பழங்களில் உள்ள ஆப்பிள்களின் எண்ணிக்கையை X என்க.",
+        "math": [
+          "x=0,1,2,3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply the ways to choose x apples by the ways to choose the remaining mangoes.",
+        "ta": "x ஆப்பிள்களைத் தேர்ந்தெடுக்கும் வழிகளையும் மீதியை மாங்கனிகளிலிருந்து தேர்ந்தெடுக்கும் வழிகளையும் பெருக்குக.",
+        "math": [
+          "n(x)=\\binom{4}{x}\\binom{5}{3-x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the values and counts n(x). If all three fruits must be apples, three apples are the only possible count, with four selections.",
+        "ta": "மதிப்புகளையும் எண்ணிக்கைகள் n(x)-ஐயும் எழுதுக. மூன்று பழங்களும் ஆப்பிள்களாக இருக்க வேண்டும் எனில் ஆப்பிள்களின் எண்ணிக்கை மூன்று மட்டுமே. அதற்கு நான்கு தேர்வுகள் உள்ளன.",
+        "math": [
+          "\\begin{array}{c|rrrr}x&0&1&2&3\\\\\\hline n(x)&10&40&30&4\\end{array}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.1-q3": {
+    "diagram": null,
+    "planEn": "Subtract the loss on the black balls from the gain on the red balls. Drawn pairs are unordered. For one ball of each colour, every one of the six red balls can be paired with any of the eight black balls, giving 48 pairs. The table uses rupees for X and counts for n(x).",
+    "checkEn": "Adding the three counts gives all pairs of balls that could be chosen: «28+48+15=\\binom{14}{2}=91».",
+    "planTa": "சிவப்புப் பந்துகளால் கிடைக்கும் தொகையிலிருந்து கருப்புப் பந்துகளால் ஏற்படும் இழப்பைக் கழிக்கவும். பந்துகளைத் தேர்ந்தெடுக்கும் வரிசை பொருட்டல்ல. ஒவ்வொரு நிறத்திலும் ஒரு பந்து கிடைக்க, ஆறு சிவப்புப் பந்துகளில் ஏதேனும் ஒன்றை எட்டு கருப்புப் பந்துகளில் ஏதேனும் ஒன்றுடன் இணைக்கலாம். எனவே 48 இணைகள் கிடைக்கும். அட்டவணையில் X என்பது ரூபாயில் நிகரத் தொகை. n(x) என்பது விளைவுகளின் எண்ணிக்கை.",
+    "checkTa": "மூன்று எண்ணிக்கைகளையும் கூட்டினால் தேர்ந்தெடுக்கக்கூடிய பந்து இணைகள் அனைத்தின் எண்ணிக்கையும் கிடைக்கும்: «28+48+15=\\binom{14}{2}=91».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the net amount in rupees when r red balls are drawn, where r is zero, one or two.",
+        "ta": "r சிவப்புப் பந்துகள் கிடைத்தால் நிகரத் தொகையை ரூபாயில் காண்க. r-இன் மதிப்பு பூச்சியம், ஒன்று அல்லது இரண்டு.",
+        "math": [
+          "X=15r-10(2-r)=25r-20"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For each net amount, choose the two balls by colour.",
+        "ta": "ஒவ்வொரு நிகரத் தொகைக்கும், நிறத்தின்படி இரு பந்துகளைத் தேர்ந்தெடுக்கும் வழிகளை எண்ணுக.",
+        "math": [
+          "|X^{-1}(25r-20)|=\\binom{6}{r}\\binom{8}{2-r}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the net amounts and the counts n(x).",
+        "ta": "நிகரத் தொகைகளையும் எண்ணிக்கைகள் n(x)-ஐயும் எழுதுக.",
+        "math": [
+          "\\begin{array}{c|rrr}x&-20&5&30\\\\\\hline n(x)&28&48&15\\end{array}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.1-q4": {
+    "diagram": null,
+    "planEn": "Each roll chooses a physical face. Faces with the same label still count separately. For a total of six, the label pairs are (2, 4), (3, 3) and (4, 2). For each pair multiply the face counts. Then add the results for all label pairs giving that total.",
+    "checkEn": "The counts sum to the number of ordered face pairs from two rolls: «1+4+10+12+9=6^2=36».",
+    "planTa": "ஒவ்வொரு உருட்டலிலும் பகடையின் ஒரு முகம் கிடைக்கும். ஒரே எண்ணைக் கொண்ட முகங்களையும் தனித்தனியாக எண்ண வேண்டும். கூட்டுத்தொகை 6 கிடைக்கும் எண் இணைகள் (2, 4), (3, 3), (4, 2). ஒவ்வொரு இணைக்கும் முகங்களின் எண்ணிக்கைகளைப் பெருக்கி, ஒரே கூட்டுத்தொகைக்குரிய பெருக்கற்பலன்களைக் கூட்டுக.",
+    "checkTa": "எண்ணிக்கைகளின் கூட்டுத்தொகை, இரு உருட்டல்களில் கிடைக்கும் வரிசையுள்ள முக இணைகளின் எண்ணிக்கைக்குச் சமம்: «1+4+10+12+9=6^2=36».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let m(x) count the faces marked x.",
+        "ta": "x எனக் குறிக்கப்பட்ட முகங்களின் எண்ணிக்கையை m(x) என்க.",
+        "math": [
+          "m(2)=1,\\quad m(3)=2,\\quad m(4)=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For each total, add the products of face counts for the possible ordered label pairs.",
+        "ta": "ஒவ்வொரு கூட்டுத்தொகைக்கும், அதற்குரிய வரிசையுள்ள எண் இணைகளின் முக எண்ணிக்கைகளைப் பெருக்கிக் கூட்டுக.",
+        "math": [
+          "\\begin{aligned}n(4)&=1\\cdot1=1\\\\n(5)&=1\\cdot2+2\\cdot1=4\\\\n(6)&=1\\cdot3+2\\cdot2+3\\cdot1=10\\end{aligned}",
+          "\\begin{aligned}n(7)&=2\\cdot3+3\\cdot2=12\\\\n(8)&=3\\cdot3=9\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the totals and their inverse-image counts.",
+        "ta": "கூட்டுத்தொகைகளையும் அவற்றின் நேர்மாறு பிம்பங்களின் எண்ணிக்கைகளையும் எழுதுக.",
+        "math": [
+          "\\begin{array}{c|rrrrr}x&4&5&6&7&8\\\\\\hline n(x)&1&4&10&12&9\\end{array}"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q1-i": {
+    "diagram": null,
+    "planEn": "A binary operation must take every ordered pair in the set to a single element of that same set. First take the absolute value of the second input, then multiply by the first input.",
+    "checkEn": "The absolute value is defined even when the second input is negative, and either input may be zero. In every case the result is real.",
+    "planTa": "ஈருறுப்புச் செயலி கணத்திலுள்ள ஒவ்வொரு வரிசை இணைக்கும் அதே கணத்தில் ஒரே பெறுபேற்றைத் தர வேண்டும். முதலில் இரண்டாம் உறுப்பின் தனிமதிப்பைக் கண்டு, அதை முதல் உறுப்பால் பெருக்குக.",
+    "checkTa": "இரண்டாம் உறுப்பு எதிர்மமாக இருந்தாலும் தனிமதிப்பு வரையறுக்கப்பட்டுள்ளது. எந்த உறுப்பும் பூச்சியமாக இருக்கலாம். எல்லா நிலைகளிலும் பெறுபேறு மெய்யெண்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Take two arbitrary real inputs and check the absolute value.",
+        "ta": "ஏதேனும் இரு மெய்யெண்களை எடுத்து தனிமதிப்பு மெய்யெண் என்பதை உறுதிப்படுத்துக.",
+        "math": [
+          "a,b\\in\\mathbb R\\implies |b|\\in\\mathbb R"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The product remains real. Therefore the rule is a binary operation.",
+        "ta": "பெருக்கற்பலன் மெய்யெண். எனவே இது ஓர் ஈருறுப்புச் செயலி.",
+        "math": [
+          "a\\ast b=a|b|\\in\\mathbb R"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q1-ii": {
+    "diagram": null,
+    "planEn": "The rule chooses the smaller input. Both inputs already belong to the set.",
+    "checkEn": "A tie still gives one value, namely the common value of both inputs.",
+    "planTa": "இவ்விதி இரு உள்ளீடுகளில் சிறியதைத் தேர்ந்தெடுக்கிறது. இரு உள்ளீடுகளும் ஏற்கெனவே கணத்தில் உள்ளன.",
+    "checkTa": "இரு உள்ளீடுகளும் சமமாக இருந்தால் அவற்றின் பொதுவான மதிப்பே ஒரே பெறுபேறு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Check what the minimum returns for arbitrary members of A.",
+        "ta": "A கணத்திலுள்ள ஏதேனும் இரு உறுப்புகளின் குறுமம் எதைத் தருகிறது எனக் காண்க.",
+        "math": [
+          "\\min(a,b)\\in\\{a,b\\}\\subseteq A"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The result belongs to A for every pair. The rule is a binary operation on A.",
+        "ta": "ஒவ்வொரு இணைக்கும் பெறுபேறு A-இல் உள்ளது. எனவே இது A கணத்தின் மீது ஓர் ஈருறுப்புச் செயலி.",
+        "math": []
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q1-iii": {
+    "diagram": null,
+    "planEn": "The inputs may be any real numbers, so try a negative second input and choose one as the first input.",
+    "checkEn": "Every real square is nonnegative. A single allowed pair with no real output is enough to disprove the binary-operation claim.",
+    "planTa": "எந்த இரு மெய்யெண்களையும் உள்ளீடுகளாக எடுக்கலாம். எனவே முதல் உறுப்பாக 1-ஐயும் இரண்டாம் உறுப்பாக ஓர் எதிர்ம எண்ணையும் எடுக்கவும்.",
+    "checkTa": "ஒவ்வொரு மெய்யெண்ணின் வர்க்கமும் குறையற்றது. அனுமதிக்கப்பட்ட ஓர் இணைக்கு மெய்யெண் பெறுபேறு இல்லை எனக் காட்டினாலே ஈருறுப்புச் செயலி இல்லை என்பதை நிறுவலாம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute the real pair one and negative one.",
+        "ta": "மெய்யெண் இணை 1, −1 ஆகியவற்றைப் பிரதியிடுக.",
+        "math": [
+          "1\\ast(-1)=1\\sqrt{-1}=\\sqrt{-1}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "There is no real output for this pair. The rule is not binary on the reals.",
+        "ta": "இந்த இணைக்கு மெய்யெண் பெறுபேறு இல்லை. எனவே இது மெய்யெண்களின் மீது ஈருறுப்புச் செயலி அன்று.",
+        "math": []
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q10-i": {
+    "diagram": null,
+    "planEn": "Subtract the operation output from one and factor the result. This checks whether the output can equal the excluded value one, and it also simplifies the comparison of the two bracketings.",
+    "checkEn": "Each bracketing leads to the same product of three factors. Two outputs with the same difference from one must themselves be equal.",
+    "planTa": "செயலியின் பெறுபேற்றை 1-இலிருந்து கழித்துக் காரணிப்படுத்துக. இதன் மூலம் விலக்கப்பட்ட மதிப்பு 1 கிடைக்குமா எனச் சோதிக்கலாம். இரு அடைப்பிடல் முறைகளையும் ஒப்பிடுவது எளிதாகிறது.",
+    "checkTa": "இரு அடைப்பிடல் முறைகளிலும் மூன்று காரணிகளின் ஒரே பெருக்கற்பலன் கிடைக்கிறது. 1-இலிருந்து கழிக்கும்போது சமமான வேறுபாட்டைத் தரும் இரு பெறுபேறுகளும் சமம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The output is rational and its difference from one is nonzero. The rule is binary on A.",
+        "ta": "பெறுபேறு விகிதமுறு எண். அதை 1-இலிருந்து கழித்தால் பூச்சியம் வராது. எனவே இது A கணத்தின் மீது ஈருறுப்புச் செயலி.",
+        "math": [
+          "1-(x\\ast y)=(1-x)(1-y)\\ne0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Swapping x and y preserves both the sum and product, so the operation is commutative.",
+        "ta": "x, y இடங்களை மாற்றினாலும் கூடுதலும் பெருக்கற்பலனும் மாறாது. எனவே பரிமாற்றுப் பண்பு உள்ளது.",
+        "math": [
+          "x+y-xy=y+x-yx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The two differences are equal, so the bracketed outputs agree and the operation is associative.",
+        "ta": "இரு வேறுபாடுகளும் சமம். எனவே இரு அடைப்பிடல் பெறுபேறுகளும் சமம். சேர்ப்புப் பண்பு உள்ளது.",
+        "math": [
+          "\\begin{aligned}1-((x\\ast y)\\ast z)&=(1-x)(1-y)(1-z)\\\\1-(x\\ast(y\\ast z))&=(1-x)(1-y)(1-z)\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q10-ii": {
+    "diagram": null,
+    "planEn": "First show that the rule gives a rational number other than one. Then find the number that leaves an input unchanged and solve for the number that returns this identity.",
+    "checkEn": "The inverse formula has a nonzero denominator because the input is not one. The computed inverse is also not one, since its difference from one is the reciprocal of the same nonzero denominator.",
+    "planTa": "முதலில் இவ்விதி 1 அல்லாத விகிதமுறு எண்ணைத் தருகிறது எனக் காட்டுக. பின்னர் உள்ளீட்டை மாற்றாமல் விடும் எண்ணைக் காண்க. அந்தச் சமனியைத் தரும் எதிர்மறை உறுப்பைச் சமன்பாட்டிலிருந்து காண்க.",
+    "checkTa": "உள்ளீடு 1 அல்ல என்பதால் எதிர்மறை உறுப்புக்கான கோவையின் பகுதி பூச்சியமல்ல. எதிர்மறை உறுப்பிலிருந்து 1-ஐக் கழித்தால் அதே பூச்சியமற்ற பகுதியின் தலைகீழி கிடைக்கும். எனவே எதிர்மறை உறுப்பும் 1 அல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The output is rational and cannot equal one, so the rule is binary on A.",
+        "ta": "பெறுபேறு விகிதமுறு எண். அது 1 ஆகாது. எனவே இது A கணத்தின் மீது ஓர் ஈருறுப்புச் செயலி.",
+        "math": [
+          "1-(x\\ast y)=(1-x)(1-y)\\ne0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Zero belongs to A and leaves x unchanged on either side. Thus zero is the identity.",
+        "ta": "0 என்பது A கணத்தின் உறுப்பு. இருபுறமும் x-ஐ மாற்றாமல் விடுகிறது. எனவே 0 சமனி உறுப்பு.",
+        "math": [
+          "x\\ast0=0\\ast x=x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve for the inverse and check that it belongs to A. Commutativity gives the same inverse on both sides.",
+        "ta": "எதிர்மறை உறுப்பைக் கணக்கிட்டு அது A கணத்தில் உள்ளதா எனச் சோதிக்கவும். பரிமாற்றுப் பண்பால் அது இருபுற எதிர்மறை உறுப்பு.",
+        "math": [
+          "\\begin{aligned}x\\ast y=0&\\implies y(1-x)=-x\\\\&\\implies y=\\dfrac{x}{x-1}\\end{aligned}",
+          "y-1=\\dfrac{1}{x-1}\\ne0"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q2": {
+    "diagram": null,
+    "planEn": "To disprove closure it is enough to find two allowed inputs with a result outside the integers. A negative exponent on a nonzero base can produce a fraction.",
+    "checkEn": "Here the first power is one half and the second is one. Their sum lies strictly between the integers one and two.",
+    "planTa": "அடைவுப் பண்பு இல்லை என்பதற்கு கணத்திலுள்ள இரு உள்ளீடுகளின் பெறுபேறு முழு எண்ணாகாத ஓர் எதிர்சான்று போதும். பூச்சியமற்ற அடிமானத்துக்கு எதிர்ம அடுக்கு இருந்தால் பின்னம் கிடைக்கலாம்.",
+    "checkTa": "இங்கு முதல் அடுக்கின் மதிப்பு அரை, இரண்டாம் அடுக்கின் மதிப்பு ஒன்று. அவற்றின் கூடுதல் 1, 2 ஆகிய முழு எண்களுக்கு நடுவில் உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Choose the integer inputs two and negative one and calculate both powers.",
+        "ta": "முழு எண் உள்ளீடுகள் 2, −1 ஆகியவற்றை எடுத்து இரு அடுக்குகளையும் கணக்கிடுக.",
+        "math": [
+          "2\\ast(-1)=2^{-1}+(-1)^2=\\dfrac12+1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The result is not an integer, so the rule is not binary on the integers.",
+        "ta": "பெறுபேறு முழு எண் அன்று. எனவே இது முழு எண்களின் மீது ஈருறுப்புச் செயலி அன்று.",
+        "math": [
+          "2\\ast(-1)=\\dfrac32\\notin\\mathbb Z"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q3": {
+    "diagram": null,
+    "planEn": "Check closure first. The rule uses only real addition, multiplication and subtraction. Then substitute the given pair to find the requested output.",
+    "checkEn": "The whole-number terms combine to negative four. Writing that as negative sixty fifteenths and adding negative twenty-eight fifteenths checks the result.",
+    "planTa": "முதலில் அடைவுப் பண்பைச் சோதிக்கவும். இவ்விதியில் மெய்யெண்களின் கூட்டல், பெருக்கல், கழித்தல் மட்டுமே உள்ளன. பின்னர் கொடுக்கப்பட்ட இணையைப் பிரதியிட்டு கேட்ட மதிப்பைக் காண்க.",
+    "checkTa": "முழு எண் உறுப்புகளின் கூடுதல் எதிர்ம நான்கு. அதை பதினைந்தில் எதிர்ம அறுபது என எழுதி, பதினைந்தில் எதிர்ம இருபத்தெட்டுடன் கூட்டினால் பெறுபேற்றைச் சரிபார்க்கலாம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "For real inputs, every term is real. Thus the rule is a binary operation on the reals.",
+        "ta": "மெய்யெண் உள்ளீடுகளுக்கு ஒவ்வொரு உறுப்பும் மெய்யெண். எனவே இது மெய்யெண்களின் மீது ஈருறுப்புச் செயலி.",
+        "math": [
+          "a,b\\in\\mathbb R\\implies a+b+ab-7\\in\\mathbb R"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the given inputs and evaluate the product term.",
+        "ta": "கொடுத்த உள்ளீடுகளைப் பிரதியிட்டு பெருக்கல் உறுப்பைக் கணக்கிடுக.",
+        "math": [
+          "3\\ast\\!\\left(-\\dfrac{7}{15}\\right)=3-\\dfrac7{15}-\\dfrac{21}{15}-7"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Combine the integer terms and then add the fractions.",
+        "ta": "முழு எண் உறுப்புகளைச் சேர்த்து பின்னங்களைக் கூட்டுக.",
+        "math": [
+          "-4-\\dfrac{28}{15}=-\\dfrac{88}{15}"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q4": {
+    "diagram": null,
+    "planEn": "A member of A has an integer part and an integer coefficient of the square root of five. Multiply two arbitrary members and collect these two parts.",
+    "checkEn": "The product of the two radical terms contributes to the integer part because the square of the square root of five is five. Both new coefficients are integers.",
+    "planTa": "A கணத்தின் ஒவ்வோர் உறுப்பும் ஒரு முழு எண்ணையும் 5-ன் வர்க்கமூலத்தின் முழு எண் கெழுவையும் கொண்டது. ஏதேனும் இரு உறுப்புகளைப் பெருக்கி இவ்விரு பகுதிகளையும் தனித்தனியாகச் சேர்க்கவும்.",
+    "checkTa": "5-ன் வர்க்கமூலத்தை வர்க்கப்படுத்தினால் 5 கிடைக்கும். எனவே வர்க்கமூலம் கொண்ட இரு உறுப்புகளின் பெருக்கற்பலன் முழு எண் பகுதியில் சேரும். புதிய கெழுக்கள் இரண்டும் முழு எண்கள்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Expand the product of two arbitrary members and collect like terms.",
+        "ta": "ஏதேனும் இரு உறுப்புகளின் பெருக்கற்பலனை விரிவாக்கி ஒத்த உறுப்புகளைச் சேர்க்கவும்.",
+        "math": [
+          "\\begin{aligned}(a+b\\sqrt5)(c+d\\sqrt5)\\\\=(ac+5bd)+(ad+bc)\\sqrt5\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The coefficients are integers. Thus ordinary multiplication is a binary operation on A.",
+        "ta": "இரு கெழுக்களும் முழு எண்கள். எனவே வழக்கமான பெருக்கல் A கணத்தின் மீது ஓர் ஈருறுப்புச் செயலி.",
+        "math": [
+          "ac+5bd,\\ ad+bc\\in\\mathbb Z"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q5-i": {
+    "diagram": null,
+    "planEn": "The operation averages two rationals. Check that the result remains rational and that swapping the inputs preserves the average. Then test the two groupings of the same three numbers.",
+    "checkEn": "Associativity requires the two groupings to agree for every triple. With zero, zero and four in that order, the first grouping gives greater weight to four than the second.",
+    "planTa": "இச்செயலி இரு விகிதமுறு எண்களின் சராசரியைத் தருகிறது. பெறுபேறு விகிதமுறு எண்ணாக உள்ளதா என்றும் உள்ளீடுகளின் வரிசையை மாற்றினால் சராசரி மாறுமா என்றும் பார்க்கவும். பிறகு ஒரே மூன்று எண்களுக்கு இரு அடைப்பிடல் முறைகளையும் சோதிக்கவும்.",
+    "checkTa": "சேர்ப்புப் பண்பிற்கு ஒவ்வொரு மூவுறுப்பு வரிசைக்கும் இரு அடைப்பிடல் முறைகளும் ஒரே பெறுபேற்றைத் தர வேண்டும். 0, 0, 4 என்ற வரிசையில் முதல் முறையில் 4-ன் பங்கு இரண்டாம் முறையைவிட அதிகம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The average of two rational numbers is rational, giving closure.",
+        "ta": "இரு விகிதமுறு எண்களின் சராசரி விகிதமுறு எண். எனவே அடைவுப் பண்பு உள்ளது.",
+        "math": [
+          "\\dfrac{a+b}{2}\\in\\mathbb Q"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Reversing the order preserves the sum, so the operation is commutative.",
+        "ta": "வரிசையை மாற்றினாலும் கூடுதல் மாறாது. எனவே பரிமாற்றுப் பண்பு உள்ளது.",
+        "math": [
+          "a\\ast b=\\dfrac{a+b}{2}=\\dfrac{b+a}{2}=b\\ast a"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The two groupings give different results, so the operation is not associative.",
+        "ta": "இரு அடைப்பிடல் முறைகளும் வெவ்வேறு பெறுபேறுகளைத் தருகின்றன. எனவே சேர்ப்புப் பண்பு இல்லை.",
+        "math": [
+          "(0\\ast0)\\ast4=0\\ast4=2",
+          "0\\ast(0\\ast4)=0\\ast2=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q5-ii": {
+    "diagram": null,
+    "planEn": "An identity is a single element that leaves every input unchanged. Set the average of a general input and this proposed element equal to the input.",
+    "checkEn": "For zero the proposed identity would have to be zero. For one it would have to be one. Since a common identity is absent, there is no identity relative to which an inverse could be defined.",
+    "planTa": "எல்லா உள்ளீடுகளையும் மாற்றாமல் விடும் ஒரே உறுப்பு சமனி ஆகும். ஓர் உள்ளீட்டையும் சமனியாகக் கருதும் உறுப்பையும் சராசரி எடுத்து, அதை அந்த உள்ளீட்டுக்குச் சமமாக வைக்கவும்.",
+    "checkTa": "உள்ளீடு 0 எனில் சமனி 0 ஆகவும், உள்ளீடு 1 எனில் சமனி 1 ஆகவும் இருக்க வேண்டும். பொதுவான சமனி இல்லாததால் அதனை அடிப்படையாகக் கொண்டு எதிர்மறை உறுப்பை வரையறுக்க இயலாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the condition an identity must satisfy and solve for it.",
+        "ta": "சமனி நிறைவு செய்ய வேண்டிய நிபந்தனையை எழுதி அதனைக் காண்க.",
+        "math": [
+          "a\\ast e=a\\implies \\dfrac{a+e}{2}=a\\implies e=a"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "One fixed element cannot meet both requirements. The operation has no identity or inverses.",
+        "ta": "ஒரே உறுப்பு இரு நிபந்தனைகளையும் நிறைவு செய்ய இயலாது. எனவே சமனி உறுப்பும் எதிர்மறை உறுப்புகளும் இல்லை.",
+        "math": [
+          "a=0\\implies e=0,\\qquad a=1\\implies e=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q6": {
+    "diagram": null,
+    "planEn": "A row gives the first input and a column gives the second input. Reversing the inputs exchanges a cell with its reflection across the main diagonal.",
+    "checkEn": "After filling the three blanks, compare each off-diagonal entry with its reflected entry. All three reflected pairs agree.",
+    "planTa": "நிரை முதல் உள்ளீட்டையும் நிரல் இரண்டாம் உள்ளீட்டையும் குறிக்கின்றன. உள்ளீடுகளின் வரிசை மாறும்போது, கட்டம் முதன்மை மூலைவிட்டத்திற்கு மறுபுறம் உள்ள ஒத்த கட்டத்துக்கு மாறுகிறது.",
+    "checkTa": "மூன்று காலியிடங்களையும் நிரப்பிய பிறகு, மூலைவிட்டத்திற்கு வெளியேயுள்ள ஒவ்வோர் கட்டத்தையும் மறுபுறக் கட்டத்துடன் ஒப்பிடுக. மூன்று சோடிகளிலும் மதிப்புகள் ஒத்துள்ளன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the reversed pairs to fill the three blanks.",
+        "ta": "உள்ளீடுகளின் வரிசையை மாற்றிய சோடிகளைப் பயன்படுத்தி மூன்று காலியிடங்களை நிரப்புக.",
+        "math": [
+          "a\\ast b=b\\ast a=c",
+          "a\\ast c=c\\ast a=a",
+          "c\\ast b=b\\ast c=a"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Read off the completed symmetric table.",
+        "ta": "நிரப்பிய சமச்சீர் அட்டவணையை எழுதுக.",
+        "math": [
+          "\\begin{array}{c|ccc}\\ast&a&b&c\\\\\\hline a&b&c&a\\\\b&c&b&a\\\\c&a&a&c\\end{array}"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q7": {
+    "diagram": null,
+    "planEn": "To test commutativity, reverse an ordered pair. For associativity, keep the same order of three inputs and change only the brackets.",
+    "checkEn": "Read the inner operation first in each bracketing, then use its result in the outer lookup. The two final outputs differ. This also clarifies the wording of the English answer key.",
+    "planTa": "பரிமாற்றுப் பண்பைச் சோதிக்க ஓர் இணையின் வரிசையை மாற்றுக. சேர்ப்புப் பண்பைச் சோதிக்க மூன்று உள்ளீடுகளின் வரிசையை மாற்றாமல் அடைப்புக்குறிகளை மட்டும் மாற்றுக.",
+    "checkTa": "ஒவ்வோர் அடைப்பிடல் முறையிலும் முதலில் உள்ளே உள்ள செயலியின் மதிப்பைக் காண்க. அந்த மதிப்பை வெளியிலுள்ள செயலியில் பயன்படுத்துக. இறுதிப் பெறுபேறுகள் இரண்டும் வேறுபடுகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The reversed pair gives a different entry, so the operation is not commutative.",
+        "ta": "வரிசையை மாற்றினால் வேறு மதிப்பு கிடைக்கிறது. எனவே பரிமாற்றுப் பண்பு இல்லை.",
+        "math": [
+          "a\\ast b=c,\\qquad b\\ast a=d,\\qquad c\\ne d"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The two bracketings also differ, so the operation is not associative.",
+        "ta": "இரு அடைப்பிடல் முறைகளின் மதிப்புகளும் வேறுபடுகின்றன. எனவே சேர்ப்புப் பண்பும் இல்லை.",
+        "math": [
+          "(a\\ast a)\\ast b=a\\ast b=c",
+          "a\\ast(a\\ast b)=a\\ast c=b"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q8-i": {
+    "diagram": null,
+    "planEn": "Use Boolean OR at each position of the two matrices. A one in either matrix gives a one in that position of the output.",
+    "checkEn": "The first two rows have complementary entries, so their OR gives all ones. The third row is the same in both inputs and is copied unchanged.",
+    "planTa": "இரு அணிகளின் ஒவ்வோர் ஒத்த இடத்திலும் பூலியன் அல்லது செயலியைப் பயன்படுத்துக. ஏதேனும் ஓர் அணியில் அந்த இடத்தில் 1 இருந்தால் பெறுபேற்றில் அந்த இடத்தில் 1 வரும்.",
+    "checkTa": "முதல் இரு நிரைகளில் ஓர் உள்ளீடு 0 எனில் மற்றொன்று 1. ஆகவே அவற்றின் அல்லது செயலியில் அனைத்தும் 1. மூன்றாம் நிரை இரு அணிகளிலும் ஒன்றே என்பதால் மாறாமல் வருகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "An output entry is zero only when both input entries are zero.",
+        "ta": "இரு ஒத்த உறுப்புகளும் 0 எனில் மட்டுமே பெறுபேறு 0.",
+        "math": [
+          "1\\lor 0=1,\\qquad 0\\lor 0=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the rule in all three rows.",
+        "ta": "மூன்று நிரைகளிலும் இந்த விதியைப் பயன்படுத்துக.",
+        "math": [
+          "A\\lor B=\\begin{pmatrix}1&1&1&1\\\\1&1&1&1\\\\1&0&0&1\\end{pmatrix}"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q8-ii": {
+    "diagram": null,
+    "planEn": "Use Boolean AND at each position of the two matrices. A one survives only where both input entries are one.",
+    "checkEn": "Each position in the first two rows has a zero in at least one of the inputs. Only the first and last positions of the third row have two ones.",
+    "planTa": "இரு அணிகளின் ஒவ்வோர் ஒத்த இடத்திலும் பூலியன் மற்றும் செயலியைப் பயன்படுத்துக. இரு உள்ளீட்டு உறுப்புகளும் 1 உள்ள இடத்தில் மட்டுமே பெறுபேறு 1.",
+    "checkTa": "முதல் இரு நிரைகளின் ஒவ்வோர் இடத்திலும் குறைந்தது ஓர் உள்ளீடு 0. மூன்றாம் நிரையின் முதல், இறுதி இடங்களில் மட்டுமே இரு உள்ளீடுகளும் 1.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "A zero in either input forces the AND output to be zero.",
+        "ta": "ஏதேனும் ஓர் உள்ளீடு 0 எனில் மற்றும் செயலியின் பெறுபேறு 0.",
+        "math": [
+          "1\\land 1=1,\\qquad 1\\land 0=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Keep just the positions with a one in both matrices.",
+        "ta": "இரு அணிகளிலும் 1 உள்ள இடங்களில் மட்டும் 1-ஐ எழுதுக.",
+        "math": [
+          "A\\land B=\\begin{pmatrix}0&0&0&0\\\\0&0&0&0\\\\1&0&0&1\\end{pmatrix}"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q8-iii": {
+    "diagram": null,
+    "planEn": "Evaluate the expression inside the brackets first. Use the resulting matrix to determine which entries of C pass through the AND operation unchanged.",
+    "checkEn": "The first two rows of the intermediate matrix contain only ones, so those rows keep all their C entries. Only columns one and four survive in the third row.",
+    "planTa": "முதலில் அடைப்புக்குறிக்குள் உள்ள கோவையை மதிப்பிடுக. கிடைத்த அணியின் உதவியுடன் C-இன் எவ்வுறுப்புகள் மற்றும் செயலியில் மாறாமல் வரும் எனக் காண்க.",
+    "checkTa": "இடைநிலை அணியின் முதல் இரு நிரைகளிலும் அனைத்தும் 1 என்பதால் C-இன் ஒத்த நிரைகள் மாறாது. மூன்றாம் நிரையில் முதல், நான்காம் நிரல்களின் உறுப்புகள் மட்டுமே தக்கவைக்கப்படுகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "First take the entrywise Boolean OR of A and B.",
+        "ta": "முதலில் A, B ஆகிய அணிகளுக்கு உறுப்பு வாரியாக அல்லது செயலியைச் செய்க.",
+        "math": [
+          "A\\lor B=\\begin{pmatrix}1&1&1&1\\\\1&1&1&1\\\\1&0&0&1\\end{pmatrix}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Now use the Boolean AND with matching entries of C.",
+        "ta": "பிறகு C-இன் ஒத்த உறுப்புகளுடன் மற்றும் செயலியைச் செய்க.",
+        "math": [
+          "(A\\lor B)\\land C=\\begin{pmatrix}1&1&0&1\\\\0&1&1&0\\\\1&0&0&1\\end{pmatrix}"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q8-iv": {
+    "diagram": null,
+    "planEn": "Evaluate the brackets with Boolean AND, then use Boolean OR on the intermediate result and C. A zero in the intermediate result leaves the corresponding entry of C unchanged.",
+    "checkEn": "The two ones in the intermediate matrix already correspond to ones in C, so they do not change C either.",
+    "planTa": "முதலில் அடைப்புக்குறிக்குள் மற்றும் செயலியைச் செய்க. பிறகு கிடைத்த அணிக்கும் C-க்கும் அல்லது செயலியைச் செய்க. இடைநிலை அணியில் ஓர் உறுப்பு 0 எனில் C-இன் ஒத்த உறுப்பு மாறாது.",
+    "checkTa": "இடைநிலை அணியில் 1 உள்ள இரு இடங்களிலும் C-இலும் 1 உள்ளது. எனவே அந்த இடங்களிலும் C மாறாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "First take the entrywise Boolean AND of A and B.",
+        "ta": "முதலில் A, B ஆகிய அணிகளுக்கு உறுப்பு வாரியாக மற்றும் செயலியைச் செய்க.",
+        "math": [
+          "A\\land B=\\begin{pmatrix}0&0&0&0\\\\0&0&0&0\\\\1&0&0&1\\end{pmatrix}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The Boolean OR with C therefore gives C itself.",
+        "ta": "எனவே C உடன் அல்லது செயலியைச் செய்தால் C-யே கிடைக்கிறது.",
+        "math": [
+          "(A\\land B)\\lor C=\\begin{pmatrix}1&1&0&1\\\\0&1&1&0\\\\1&1&1&1\\end{pmatrix}"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q9-i": {
+    "diagram": null,
+    "planEn": "Denote by M(x) the matrix whose four entries are all the same nonzero real number x. Every entry of a product is the dot product of a constant two-entry row and a constant two-entry column.",
+    "checkEn": "Both bracketings multiply the same three numbers and contribute a factor of two at each of the two matrix products. The resulting common entry is four times the product of the three numbers.",
+    "planTa": "நான்கு உறுப்புகளும் ஒரே பூச்சியமற்ற மெய்யெண் x ஆக உள்ள அணியை M(x) என்க. பெருக்கற்பலனின் ஒவ்வோர் உறுப்பும் இரு ஒத்த உறுப்புகள் கொண்ட நிரைக்கும் நிரலுக்கும் இடையேயான புள்ளிப் பெருக்கற்பலன்.",
+    "checkTa": "இரு அடைப்பிடல் முறைகளிலும் அதே மூன்று எண்கள் பெருக்கப்படுகின்றன. இரு அணிப் பெருக்கல்களிலும் ஒவ்வொன்றில் 2 என்ற காரணி கிடைக்கிறது. எனவே இறுதியில் மூன்று எண்களின் பெருக்கற்பலனின் நான்கு மடங்கு ஒவ்வோர் உறுப்பிலும் கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Multiply two matrices. The new constant entry is nonzero, so closure holds.",
+        "ta": "இரு அணிகளைப் பெருக்குக. புதிய பொது உறுப்பு பூச்சியமற்றது என்பதால் அடைவுப் பண்பு உள்ளது.",
+        "math": [
+          "M(x)=\\begin{pmatrix}x&x\\\\x&x\\end{pmatrix},\\quad x\\ne0",
+          "M(x)M(y)=M(xy+xy)=M(2xy)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The common entry is unchanged when x and y are swapped, so the operation is commutative.",
+        "ta": "x, y இடங்களை மாற்றினாலும் பொது உறுப்பு மாறாது. எனவே பரிமாற்றுப் பண்பு உள்ளது.",
+        "math": [
+          "M(x)M(y)=M(2xy)",
+          "M(y)M(x)=M(2yx)=M(2xy)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Both groupings give the same matrix. The operation is associative.",
+        "ta": "இரு அடைப்பிடல் முறைகளும் ஒரே அணியைத் தருகின்றன. எனவே சேர்ப்புப் பண்பு உள்ளது.",
+        "math": [
+          "\\bigl(M(x)M(y)\\bigr)M(z)=M(4xyz)",
+          "M(x)\\bigl(M(y)M(z)\\bigr)=M(4xyz)"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.1-q9-ii": {
+    "diagram": null,
+    "planEn": "Work within the given set of constant-entry matrices. Find a common entry for a matrix that leaves any member unchanged. Then find a common entry for a matrix whose product with the given member is this identity.",
+    "checkEn": "Both common entries are nonzero. These identity and inverse matrices belong to M. The identity used here acts on M and differs from the usual identity matrix for all two-by-two matrices.",
+    "planTa": "கொடுக்கப்பட்ட ஒத்த உறுப்புகள் கொண்ட அணிகளின் கணத்தைப் பயன்படுத்துக. எந்த அணியையும் மாற்றாமல் விடும் அணியின் பொது உறுப்பைக் காண்க. பின்னர் கொடுத்த அணியுடன் பெருக்கும்போது அந்தச் சமனி கிடைக்கும் அணியின் பொது உறுப்பைக் காண்க.",
+    "checkTa": "இரு பொது உறுப்புகளும் பூச்சியமற்றவை. சமனி அணியும் எதிர்மறை அணியும் M கணத்தில் உள்ளன. இங்குள்ள சமனி M கணத்திற்குரியது. இது இரண்டு நிரைகளும் இரண்டு நிரல்களும் கொண்ட அனைத்து அணிகளுக்குரிய வழக்கமான சமனி அணியிலிருந்து வேறுபட்டது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Take M(x) to have all entries x. A product of two members has the nonzero common entry 2xy, giving closure.",
+        "ta": "M(x) அணியின் அனைத்து உறுப்புகளும் x என்க. இரு அணிகளின் பெருக்கற்பலனின் பொது உறுப்பு 2xy பூச்சியமற்றது. எனவே அடைவுப் பண்பு உள்ளது.",
+        "math": [
+          "M(x)M(y)=M(2xy),\\quad x,y\\ne0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Match the common entry to x to get the identity. The same calculation works on both sides.",
+        "ta": "பொது உறுப்பை x-க்குச் சமமாக்கிச் சமனியைக் காண்க. இரு வரிசைகளிலும் இதே கணக்கீடு பொருந்தும்.",
+        "math": [
+          "2xe=x\\implies e=\\dfrac12",
+          "M(x)M\\!\\left(\\dfrac12\\right)=M(x)",
+          "M\\!\\left(\\dfrac12\\right)M(x)=M(x)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Match the new common entry to one half to obtain the two-sided inverse.",
+        "ta": "புதிய பொது உறுப்பை அரைக்குச் சமமாக்கி இருபுற எதிர்மறை அணியைக் காண்க.",
+        "math": [
+          "2xy=\\dfrac12\\implies y=\\dfrac{1}{4x}",
+          "M(x)M\\!\\left(\\dfrac{1}{4x}\\right)=M\\!\\left(\\dfrac12\\right)"
+        ]
+      }
+    ]
   }
 };

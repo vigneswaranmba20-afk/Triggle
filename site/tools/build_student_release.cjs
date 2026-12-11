@@ -11,6 +11,7 @@ const os = require('node:os');
 const {execFileSync} = require('node:child_process');
 const prepareRecords = require('../assets/student-records.js');
 const {buildCurriculumSync} = require('./build_curriculum_sync.cjs');
+const {section: grade12SearchSection, writeGrade12SearchPages} = require('./grade12_search_pages.cjs');
 const source = path.resolve(__dirname, '..');
 const mathFile = 'data/g9-clear-math.js';
 const appFile = 'assets/app.js';
@@ -19,6 +20,7 @@ const syncFile = 'assets/curriculum-sync.js';
 const androidBridgeFile = 'assets/android-bridge.js';
 const workerFile = path.join(__dirname, 'student_service_worker.js');
 const publicUrl = 'https://samacheermaths.in/site/';
+const mirrorMeta = '<meta name="robots" content="noindex,follow" data-github-pages-mirror>';
 const lessonScripts = new Set([
   'diagrams.js', 'probability-spinner.js', 'real-number-line.js', 'concept-figures.js',
   'katex.min.js', 'math-notation.js', 'phase2-lab.js', 'textbook-activities.js',
@@ -215,6 +217,7 @@ function bootSource(index) {
     grade12Preview:!!index.grade12Preview,
     grade12Mode:index.grade12Mode||'LOCKED',
     grade12ChapterCount:index.grade12ChapterCount,
+    grade12Search:!!index.grade12Search,
     conceptCounts:index.conceptCounts,
     searchReady:g=>searched.has(g),
     loadSearch(g,items){
@@ -278,7 +281,7 @@ function bootSource(index) {
 }
 
 const escape = value => String(value).replace(/[&<>"]/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[char]);
-function staticHome(html,curriculum,discovery,glyph,homeOptions) {
+function staticHome(html,curriculum,discovery,glyph,homeOptions,grade12Search) {
   const window = {TRIGGLE_CURRICULUM: curriculum};
   vm.runInNewContext(glyph, {window, document:{querySelectorAll:()=>[]}});
   vm.runInNewContext(discovery, {window});
@@ -292,6 +295,10 @@ function staticHome(html,curriculum,discovery,glyph,homeOptions) {
     row.chapters.map(chapter=>'<li><a href="./index.html?class='+row.grade+'&amp;chapter='+chapter.id+'">'+
       escape(chapter.title.en)+'</a> · <a lang="ta" href="./index.html?class='+row.grade+'&amp;chapter='+chapter.id+'&amp;lang=ta">'+
       escape(chapter.title.ta)+'</a></li>').join('')+'</ul>').join('');
+  const publicGrade12 = homeOptions.grade12Preview && homeOptions.grade12Mode === 'PUBLIC';
+  const gradesEn = publicGrade12 ? '9, 10 and 12' : '9 &amp; 10';
+  const gradesTa = publicGrade12 ? '9, 10 மற்றும் 12' : '9 மற்றும் 10';
+  const grade12Link = grade12Search ? `<p><a href="./${grade12SearchSection}/">Class 12 Mathematics chapters <span lang="ta">· 12 ஆம் வகுப்புக் கணித அத்தியாயங்கள்</span></a></p>` : '';
   return html.replace('tabindex="-1" hidden></main>','tabindex="-1" hidden></main>'+templates+`
       <script>
       if(window.TriggleStudentRelease.home){
@@ -307,12 +314,12 @@ function staticHome(html,curriculum,discovery,glyph,homeOptions) {
       }
       </script>
       <noscript><style>.ver-starting .app-shell,.ver-loading{display:none}</style>
-      <main class="triggle-unavailable"><h1>Samacheer Kalvi Mathematics — Grades 9 &amp; 10</h1>
-      <p lang="ta">சமச்சீர் கல்வி கணிதம் — 9 மற்றும் 10 ஆம் வகுப்புகள்</p><p>Enable JavaScript to open interactive lessons.</p>
-      ${chapters}</main></noscript>`);
+      <main class="triggle-unavailable"><h1>Samacheer Kalvi Mathematics — Grades ${gradesEn}</h1>
+      <p lang="ta">சமச்சீர் கல்வி கணிதம் — ${gradesTa} ஆம் வகுப்புகள்</p><p>Enable JavaScript to open interactive lessons.</p>
+      ${chapters}${grade12Link}</main></noscript>`);
 }
 
-function writeSitemap(out,curriculum) {
+function writeSitemap(out,curriculum,grade12SearchRoutes) {
   const routes = [''];
   for(const row of curriculum.grades){
     routes.push('?class='+row.grade);
@@ -331,7 +338,8 @@ function writeSitemap(out,curriculum) {
       const enUrl = publicUrl+route;
       const taUrl = publicUrl+route+(route?'&':'?')+'lang=ta';
       return [entry(enUrl, enUrl, taUrl), entry(taUrl, enUrl, taUrl)];
-    }).join('\n')+'\n</urlset>\n';
+    }).concat(grade12SearchRoutes.map(route => '  <url><loc>' + escape(publicUrl+route) + '</loc></url>'))
+      .join('\n')+'\n</urlset>\n';
   fs.writeFileSync(path.join(out,'sitemap.xml'),xml);
 }
 
@@ -360,16 +368,22 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const buildG12Bundle = !androidRelease && process.env.TRIGGLE_G12_PREVIEW === '1';
   const grade12Preview = !androidRelease && (buildG12Bundle || process.env.TRIGGLE_G12_HOME_CARD === '1');
   const grade12Mode = !androidRelease && String(process.env.G12_ACCESS_MODE || '').trim().toUpperCase() === 'PUBLIC' ? 'PUBLIC' : 'LOCKED';
-  if (buildG12Bundle) {
+  const grade12Search = grade12Preview && grade12Mode === 'PUBLIC' && process.env.G12_INDEXING_RELEASE === 'RELEASED';
+  let grade12SearchBank;
+  if (buildG12Bundle || grade12Search) {
     const temporary = fs.mkdtempSync(path.join(os.tmpdir(), 'samacheer-g12-'));
     try {
       const built = path.join(temporary, 'reader');
       execFileSync('python3', [path.resolve(source, '../development/g12/build.py'), '--production', built], {stdio:'inherit'});
-      const dest = path.join(out,'g12-preview');
-      assert(!fs.existsSync(dest),'Use a fresh staging copy for Grade 12 preview');
-      fs.cpSync(built,dest,{recursive:true});
-      for (const marker of ['.g12-preview', '.infinity-review', '.prism-fusion-review']) fs.rmSync(path.join(dest,marker),{force:true});
-      assert(fs.existsSync(path.join(dest,'questions.json')),'Missing Grade 12 data');
+      const questions = path.join(built, 'questions.json');
+      assert(fs.existsSync(questions), 'Missing Grade 12 data');
+      if (grade12Search) grade12SearchBank = JSON.parse(fs.readFileSync(questions, 'utf8'));
+      if (buildG12Bundle) {
+        const dest = path.join(out,'g12-preview');
+        assert(!fs.existsSync(dest),'Use a fresh staging copy for Grade 12 preview');
+        fs.cpSync(built,dest,{recursive:true});
+        for (const marker of ['.g12-preview', '.infinity-review', '.prism-fusion-review']) fs.rmSync(path.join(dest,marker),{force:true});
+      }
     } finally { fs.rmSync(temporary,{recursive:true,force:true}); }
   }
 
@@ -390,7 +404,12 @@ function buildStudentRelease(out, {androidRelease} = {}) {
         `<a id="vlPrismCollection" class="spotlight-btn-secondary" href="../g12-preview/#${route}">${label} →</a>\n  ` + marker));
     }
   }
-  const html = androidRelease || grade12Mode === 'PUBLIC' ? read('index.html').replace(/<dialog id="g12ComingSoonDialog"[\s\S]*?<\/dialog>\s*/, '') : read('index.html');
+  let html = androidRelease || grade12Mode === 'PUBLIC' ? read('index.html').replace(/<dialog id="g12ComingSoonDialog"[\s\S]*?<\/dialog>\s*/, '') : read('index.html');
+  if (grade12Preview && grade12Mode === 'PUBLIC') {
+    const description = 'Free Samacheer Kalvi Maths for Classes 9, 10 and 12 in English and Tamil. Explore textbook solutions, detailed explanations, interactive diagrams, previous-year examination papers and visual lessons.';
+    html = html.replace(/(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]+"/g,
+      (_tag, prefix) => prefix + escape(description) + '"');
+  }
   const files = [...html.matchAll(classicTag)].map(match => match[1]);
   assert(files.includes(mathFile) && files.includes(appFile) && files.includes('assets/visual-lessons.js'), 'Incomplete student script roster');
   const js = new Map(files.map(file => [file, read(file)]));
@@ -503,16 +522,19 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const androidBridgeAsset = writeAsset('android-bridge','js',js.get(androidBridgeFile));
   const search = Object.fromEntries(grades.map(grade=>[grade,writeAsset('search-g'+grade,'json',json(
     Object.fromEntries(classes[grade].items.map(item=>[item.id,{q:item.q,title:item.title,topic:item.topic}]))))]));
-  const grade12ChapterCount = fullCurriculum.grades.find(row => row.grade === 12).chapters.length;
+  const grade12Chapters = fullCurriculum.grades.find(row => row.grade === 12).chapters;
+  const grade12ChapterCount = grade12Chapters.length;
+  const grade12SearchRoutes = grade12Search
+    ? writeGrade12SearchPages(out, grade12Chapters, grade12SearchBank, publicUrl, escape, mirrorMeta) : [];
   const index = {ids,first,chapters:chapterKeys,conceptCounts:counts(window),packs,search,
-    ...(!androidRelease && {grade12Preview,grade12Mode,grade12ChapterCount})};
+    ...(!androidRelease && {grade12Preview,grade12Mode,grade12ChapterCount,grade12Search})};
   const boot = bootSource(index);
   new vm.Script(boot,{filename:'student bootstrap'});
   const examRevision = name => digest(read('exam-papers/' + name));
   let stylesInserted = false;
   let scriptsInserted = false;
   const staged = staticHome(html, curriculum, js.get('assets/discovery.js'), js.get('assets/ver-glyph.js'),
-    {grade12Preview,grade12Mode,grade12ChapterCount,androidRelease})
+    {grade12Preview,grade12Mode,grade12ChapterCount,grade12Search,androidRelease}, grade12Search)
     .replace(/<script data-echo-web>[\s\S]*?<\/script>/, tag => androidRelease ? '' : tag.replace(
       /(echo-index\.js|textbook-references\.js)(?:\?v=\w+)?/g,
       (_url, name) => name + '?v=' + examRevision(name)))
@@ -526,7 +548,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
       return '<script>window.TriggleStudentRelease.start();</script>';
     })
     .replace('<script>',()=>policyTag+'<script>')
-    .replace('</head>',()=>'<meta name="robots" content="noindex,follow" data-github-pages-mirror>\n<link rel="sitemap" type="application/xml" href="./sitemap.xml">\n<script src="'+syncAsset+'"></script>\n<script>\n'+boot+'\n</script>\n</head>');
+    .replace('</head>',()=>mirrorMeta+'\n<link rel="sitemap" type="application/xml" href="./sitemap.xml">\n<script src="'+syncAsset+'"></script>\n<script>\n'+boot+'\n</script>\n</head>');
   const manifest = JSON.parse(read('manifest.webmanifest'));
   const fonts = fs.readdirSync(path.join(source,'assets/vendor/katex/fonts')).map(name=>'./assets/vendor/katex/fonts/'+name);
   const media = fs.readdirSync(path.join(source,'assets'),{recursive:true})
@@ -566,7 +588,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   }
   // The canonical student reader has its own verified bundle in either access mode.
   pruneRawGrade12Files(out);
-  writeSitemap(out,curriculum);
+  writeSitemap(out,curriculum,grade12SearchRoutes);
   buildCurriculumSync(out);
   return assets;
 }

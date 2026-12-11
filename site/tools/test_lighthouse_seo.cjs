@@ -74,6 +74,59 @@ function checkStaticArtifacts(ghDir, cfDir) {
   console.log('PASS Lighthouse static SEO: robots.txt, 40-URL bilingual hreflang sitemap, cross-host duplicate protection, and legacy/G11-12 noindex');
 }
 
+async function checkGrade12SearchArtifacts(temp) {
+  const stage = path.join(temp, 'grade-12-search');
+  const stagedSite = path.join(stage, 'site');
+  const builder = path.join(site, 'tools/build_student_release.cjs');
+  const readerBuilder = path.join(repo, 'development/g12/build.py');
+  const adapter = path.join(site, 'tools/adapt_cloudflare_release.py');
+  const stageEnv = {...process.env, TRIGGLE_G12_HOME_CARD: '1', TRIGGLE_G12_PREVIEW: '0',
+    G12_ACCESS_MODE: 'LOCKED', G12_INDEXING_RELEASE: 'RELEASED'};
+  await fsp.cp(site, stagedSite, {recursive: true});
+  await fsp.cp(path.join(repo, 'index.html'), path.join(stage, 'index.html'));
+  await fsp.cp(path.join(repo, 'robots.txt'), path.join(stage, 'robots.txt'));
+  execFileSync(process.execPath, [builder, stagedSite], {env: stageEnv});
+  assert(!fs.existsSync(path.join(stagedSite, 'class-12')), 'Locked build must omit the Grade 12 search pages');
+  const mirror = path.join(temp, 'grade-12-mirror');
+  const mirrorSite = path.join(mirror, 'site');
+  await fsp.cp(site, mirrorSite, {recursive: true});
+  await fsp.cp(path.join(repo, 'index.html'), path.join(mirror, 'index.html'));
+  await fsp.cp(path.join(repo, 'robots.txt'), path.join(mirror, 'robots.txt'));
+  execFileSync(process.execPath, [builder, mirrorSite], {env: {...stageEnv, G12_ACCESS_MODE: 'PUBLIC'}});
+  assert(!fs.existsSync(path.join(mirrorSite, 'g12-preview/questions.json')), 'Search pages must not publish the reader payload on GitHub Pages');
+  const dir = path.join(mirrorSite, 'class-12');
+  const routes = ['', ...Array.from({length: 12}, (_, i) => `chapter-${i+1}/`)];
+  const pages = routes.map(route => route + 'index.html');
+  assert.deepEqual(fs.readdirSync(dir).sort(), ['index.html', ...routes.slice(1).map(route => route.slice(0,-1))].sort());
+  const sitemap = fs.readFileSync(path.join(mirrorSite, 'sitemap.xml'), 'utf8');
+  assert.equal((sitemap.match(/<loc>/g) || []).length, 53);
+  assert(!/<loc>[^<]*#/.test(sitemap), 'Sitemap must omit reader fragments');
+  const mirrorMeta = 'data-github-pages-mirror';
+  const home = fs.readFileSync(path.join(mirrorSite, 'index.html'), 'utf8');
+  assert(home.includes('href="./class-12/"') && home.includes('Classes 9, 10 and 12'));
+  for (let i = 0; i < pages.length; i++) {
+    const html = fs.readFileSync(path.join(dir, pages[i]), 'utf8');
+    const canonical = 'https://samacheermaths.in/site/class-12/' + routes[i];
+    assert(html.includes(mirrorMeta) && html.includes(`rel="canonical" href="${canonical}"`));
+    assert(sitemap.includes(`<loc>${canonical}</loc>`) && html.includes('lang="ta"'));
+    if (i) {
+      for (const language of ['en', 'ta']) {
+        assert(html.includes(`../../g12-preview/?lang=${language}#chapter-${i}`));
+        assert(html.includes(`../../g12-preview/?lang=${language}#ex-${i}.`));
+      }
+    }
+  }
+  // The Cloudflare pipeline attaches the verified reader only after unpacking the mirror.
+  execFileSync('python3', [readerBuilder, '--production', path.join(mirrorSite, 'g12-preview')]);
+  execFileSync('python3', [adapter, mirror]);
+  for (const file of pages) {
+    assert(!fs.readFileSync(path.join(dir, file), 'utf8').includes(mirrorMeta));
+  }
+  const reader = fs.readFileSync(path.join(mirrorSite, 'g12-preview/index.html'), 'utf8');
+  assert(reader.includes('content="noindex,nofollow"'), 'Fragment reader must retain noindex');
+  console.log('PASS Lighthouse Grade 12 search publication guard, 13 bilingual static pages, canonical links, and Cloudflare mirror policy');
+}
+
 async function serveCf(root) {
   const types = {
     '.html': 'text/html; charset=utf-8', '.js': 'application/javascript', '.json': 'application/json',
@@ -204,6 +257,7 @@ async function checkRenderedCrawlability(cfDir) {
     execFileSync('python3', [path.join(site, 'tools/adapt_cloudflare_release.py'), cfDir], {stdio: 'inherit'});
     checkStaticArtifacts(ghDir, cfDir);
     await checkRenderedCrawlability(cfDir);
+    await checkGrade12SearchArtifacts(temp);
   } finally {
     await fsp.rm(temp, {recursive: true, force: true});
   }
