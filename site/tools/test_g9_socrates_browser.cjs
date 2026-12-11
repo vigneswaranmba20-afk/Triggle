@@ -1,0 +1,264 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
+const vm = require('node:vm');
+const { chromium, webkit } = require('playwright');
+const { server, launchOptions } = require('./dashboard_test_support.cjs');
+const { build } = require('./build_g9_socrates.cjs');
+const { buildStudentRelease } = require('./build_student_release.cjs');
+
+const site = path.resolve(__dirname,'..');
+const {chapters,rows} = build();
+const inventory = new Map(rows.map(row=>[row.id,row]));
+const context = vm.createContext({window:{}});
+vm.runInContext(fs.readFileSync(path.join(site,'data/g9-independent-practice.js'),'utf8'),context);
+const pairs = Object.values(context.window.TriggleG9IndependentPractice);
+const widths = [320,360,390,412];
+const representative = [
+  'g9-ch1-ex1.7-q1','c9-1-example-1-22','c9-2-example-2-3','c9-3-example-3-47','g9-ch4-ex4.6-q2','c9-5-example-5-3',
+];
+const tamil = /\p{Script=Tamil}/u;
+const engine = process.argv.includes('--webkit') ? 'webkit' : 'chromium';
+const flag = name => process.argv.find(arg=>arg.startsWith('--'+name+'='))?.split('=').slice(1).join('=');
+const staged = flag('staged');
+const live = flag('live');
+const quick = process.argv.includes('--pilot');
+const baseRoute = (base,id,lang='en',source) => {
+  const url=new URL('index.html',base);
+  url.search=new URLSearchParams({class:'9',question:id,lang});
+  if(source) url.searchParams.set('practiceFrom',source);
+  return url.href;
+};
+
+function verifyManifest() {
+  const pages = source => Object.fromEntries(['en','ta'].map(lang =>
+    [lang,(Array.isArray(source.pages[lang])?source.pages[lang]:[source.pages[lang]]).map(page=>page.pdf)]));
+  assert(pairs.length>0&&pairs.length<=12);
+  assert.equal(new Set(pairs.map(pair=>pair.chapter)).size,3);
+  assert.equal(new Set(pairs.map(pair=>pair.target)).size,pairs.length);
+  for(const pair of pairs) {
+    assert.notEqual(pair.source,pair.target);
+    assert.ok(pair.skill&&pair.fit&&['mcq','self'].includes(pair.response));
+    assert(pair.hints.length>=1&&pair.hints.length<=3&&pair.hints.every(hint=>hint.en&&tamil.test(hint.ta)));
+    for(const key of ['source','target']) {
+      const row=inventory.get(pair[key]);
+      assert.equal(row?.chapter,pair.chapter,pair[key]);
+      assert.equal(row.status,'candidate',pair[key]);
+      for(const lang of ['en','ta']) assert(pages(row.source)[lang].includes(pair.review[key][lang]),pair[key]+' '+lang);
+    }
+    assert.equal(inventory.get(pair.target).type==='mcq',pair.response==='mcq');
+  }
+}
+
+async function checkRoute(page,id,data,width) {
+  const lists = await page.evaluate(async ({data,width,id})=>{
+    const read = key=>document.getElementById(key);
+    const prompt=read('questionText');
+    const list=read('stepsList');
+    const mode=name=>document.querySelector('.vp-toggle [data-mode='+name+']');
+    const results=[];
+    for(const lang of ['en','ta']) {
+      read(lang==='en'?'langEn':'langTa').click();
+      const question = prompt.textContent;
+      let answer;
+      for(const name of ['exam','detailed']) {
+        mode(name)?.click();
+        if (data.visual[name]) await new Promise(requestAnimationFrame);
+        const final = list.querySelector('.final-answer-value')?.textContent.trim();
+        const art = list.querySelector('.g10-solution-figure');
+        const graphic = art?.querySelector('svg,img,canvas,table');
+        const expected = Boolean(data.visual[name]);
+        results.push({
+          lang,name,answer:final,
+          mode:mode(name)?.getAttribute('aria-pressed')==='true',
+          sameQuestion:question===prompt.textContent,
+          sameAnswer:name==='exam'||answer===final,
+          marks:[...list.querySelectorAll('.vp-mark')].map(mark=>Number(mark.dataset.marks)),
+          total:list.dataset.total===undefined?null:Number(list.dataset.total),
+          expected,figure:!!graphic&&graphic.getBoundingClientRect().width>0&&
+            (!(graphic instanceof HTMLImageElement)||!graphic.complete||graphic.naturalWidth>0),
+          fallbacks:list.querySelectorAll('.katex-error,.math-fallback').length,
+          englishFallback:lang==='ta'&&!!list.querySelector('.step-reason[lang=en]'),
+          overflow:document.documentElement.scrollWidth>width+1,
+          solutionFigure:art?.closest('[data-solution-step],[data-solution-stage]')!=null,
+          checkedConstruction:!id.startsWith('g9-ch4-ex4.6-')||!!graphic?.querySelector('circle[stroke="#256987"]'),
+        });
+        answer = final;
+      }
+    }
+    return results;
+  },{data,id,width});
+  for(const check of lists) {
+    const label = id+' '+width+' '+check.lang+' '+check.name;
+    assert.ok(check.mode&&check.sameQuestion&&check.sameAnswer&&check.answer,label);
+    const marks=data.stages.map(stage=>stage.marks).filter(Boolean);
+    assert.deepEqual(check.marks,check.name==='exam'?marks:[],label);
+    assert.equal(check.total,marks.length?marks.reduce((sum,n)=>sum+n,0):null,label);
+    assert.equal(check.fallbacks,0,label+' formula rendering');
+    assert.equal(check.englishFallback,false,label+' English working fallback');
+    assert.equal(check.overflow,false,label+' page overflow');
+    assert.equal(check.figure,check.expected,label+' inline figure');
+    if(check.expected) {
+      assert(check.solutionFigure,label+' placement');
+      assert(check.checkedConstruction,label+' completed construction');
+    }
+  }
+}
+
+async function checkPairs(openPage,base) {
+  for(const pair of pairs) for(const lang of ['en','ta']) {
+    const label=pair.target+' '+lang;
+    const page=await openPage();
+    try {
+      await page.goto(baseRoute(base,pair.target,lang),{waitUntil:'domcontentloaded'});
+      await page.locator('.vp-toggle').waitFor();
+      const prompt=await page.locator('#questionText').innerHTML();
+      const answer=await page.locator('.final-answer-value').textContent();
+      await page.goto(baseRoute(base,pair.source,lang),{waitUntil:'domcontentloaded'});
+      await page.locator('#g10PracticeOpen').click();
+      await page.locator('#g10PracticePanel').waitFor();
+      assert.equal(new URL(page.url()).searchParams.get('practiceFrom'),pair.source,label);
+      assert.equal(await page.locator('#questionText').innerHTML(),prompt,label);
+      assert(!await page.locator('#stepsRegion').isVisible(),label);
+      assert.equal(await page.locator('#g10PracticeHints li').count(),0,label);
+      assert.equal(await page.locator('#inlineFigure').isVisible(),Boolean(pair.givenFigure),label);
+      if(pair.givenFigure) {
+        await page.locator('#inlineFigureOpen').click();
+        assert(!await page.locator('#diagramCompare').isVisible(),label);
+        await page.keyboard.press('Escape');
+        await page.waitForFunction(()=>document.activeElement?.id==='inlineFigureOpen');
+      }
+      for(const [index,hint] of pair.hints.entries()) {
+        await page.locator('#g10PracticeHint').click();
+        assert.equal(await page.locator('#g10PracticeHints li').nth(index).textContent(),hint[lang],label);
+      }
+      if(pair.response==='mcq') {
+        const choices=page.locator('.triggle-mcq-btn');
+        assert.equal(await choices.count(),4,label);
+        assert.equal(await page.locator('.triggle-mcq-feedback').textContent(),'',label);
+        await choices.nth(0).click();
+        await page.locator('.triggle-mcq-feedback.is-wrong').waitFor();
+        await choices.nth(1).click();
+        await page.locator('.triggle-mcq-feedback.is-correct').waitFor();
+      } else {
+        assert.equal(await page.locator('#g10PracticeStatus').textContent(),'',label);
+      }
+      await page.locator('#quickSolutionAction').click();
+      assert.equal(await page.locator('.final-answer-value').textContent(),answer,label);
+      await page.locator(lang==='en'?'#langTa':'#langEn').click();
+      assert.equal(await page.locator('#g10PracticeHints li').count(),pair.hints.length,label);
+      assert(await page.locator('#stepsRegion').isVisible(),label);
+      if(pair.response==='mcq') assert.equal(await page.locator('.triggle-mcq-btn').nth(1).getAttribute('aria-pressed'),'true',label);
+      await page.reload({waitUntil:'domcontentloaded'});
+      await page.locator('#g10PracticePanel').waitFor();
+      assert(!await page.locator('#stepsRegion').isVisible(),label);
+      assert.equal(await page.locator('#g10PracticeHints li').count(),0,label);
+      await page.locator('#g10PracticeReturn').click();
+      await page.waitForURL(url=>url.searchParams.get('question')===pair.source&&!url.searchParams.has('practiceFrom'));
+      await page.goBack();
+      await page.locator('#g10PracticePanel').waitFor();
+    } catch(error) {
+      throw new Error(label+': '+error.message,{cause:error});
+    } finally { await page.close(); }
+  }
+}
+
+async function offline(browser,base) {
+  const pair=pairs.find(row=>row.givenFigure);
+  const context=await browser.newContext({viewport:{width:390,height:844}});
+  try {
+    const page=await context.newPage();
+    await page.goto(baseRoute(base,pair.target,'ta'),{waitUntil:'domcontentloaded'});
+    await page.locator('html[data-offline-ready=true]').waitFor();
+    await context.setOffline(true);
+    await page.goto(baseRoute(base,pair.target,'ta',pair.source));
+    await page.locator('#g10PracticePanel').waitFor();
+    const diagram=page.locator('#inlineFigure img');
+    await diagram.waitFor();
+    assert(await diagram.evaluate(img=>img.complete&&img.naturalWidth>0));
+    await page.locator('#quickSolutionAction').click();
+    assert(await page.locator('.final-answer-value').isVisible());
+    const absent=pairs.find(row=>row.chapter===4);
+    await page.goto(baseRoute(base,absent.target,'ta',absent.source));
+    await page.locator('#triggleUnavailable').waitFor();
+  } finally { await context.close(); }
+}
+
+async function main() {
+  verifyManifest();
+  let temporary, app, browser;
+  const failures=[], tested=[];
+  try {
+    // WebKit exercises the same chapter-loaded package that students use.
+    // The authoring page eagerly loads both full curriculum banks.
+    if (engine==='webkit'&&!staged&&!live) {
+      temporary=fs.mkdtempSync(path.join(os.tmpdir(),'triggle-g9-webkit-'));
+      fs.cpSync(site,temporary,{recursive:true});
+      buildStudentRelease(temporary);
+    }
+    app=live?null:await server(staged||temporary||site);
+    const base=live||app.base+'/';
+    browser=engine==='webkit'?await webkit.launch():await chromium.launch(launchOptions());
+    const options={viewport:{width:390,height:844},serviceWorkers:'block'};
+    const openPage=async()=>{
+      const page=await browser.newPage(options);
+      page.setDefaultNavigationTimeout(60000);
+      page.on('pageerror',error=>failures.push({error:error.message,url:page.url()}));
+      return page;
+    };
+    const page=await openPage();
+    const targeted=flag('ids')?.split(',');
+    const selected=targeted||(quick?representative:engine==='webkit'||live?[...chapters.values()].map(group=>Object.keys(group)[0]):null);
+    for(const width of (live||quick||targeted?[390]:widths)) {
+      await page.setViewportSize({width,height:844});
+      for(const [,group] of chapters) {
+        let opened=false;
+        for(const [id,data] of Object.entries(group)) {
+          if(width!==390&&!representative.includes(id)) continue;
+          if(width===390&&selected&&!selected.includes(id)) continue;
+          if(!opened||live) {
+            await page.goto(baseRoute(base,id),{waitUntil:'domcontentloaded'});
+            await page.locator('.vp-toggle').waitFor();
+            opened=true;
+          } else {
+            await page.evaluate(url=>{
+              history.replaceState(null,'',url);
+              window.dispatchEvent(new PopStateEvent('popstate'));
+            },baseRoute(base,id));
+          }
+          try {
+            await checkRoute(page,id,data,width);
+            tested.push({id,width,engine,languages:['en','ta'],modes:['exam','detailed']});
+          } catch(error) { failures.push({id,width,error:error.message}); }
+        }
+      }
+    }
+    if (!live&&!quick&&!targeted) {
+      await page.setViewportSize({width:320,height:844});
+      for(const id of representative) {
+        await page.goto(baseRoute(base,id),{waitUntil:'domcontentloaded'});
+        await page.locator('.vp-toggle').waitFor();
+        await page.evaluate(()=>{document.documentElement.style.fontSize='200%';});
+        try {
+          await checkRoute(page,id,chapters.get(inventory.get(id).chapter)[id],320);
+          tested.push({id,width:320,textScale:2,engine,languages:['en','ta'],modes:['exam','detailed']});
+        } catch(error) { failures.push({id,width:320,textScale:2,error:error.message}); }
+      }
+    }
+    await page.close();
+    if (!targeted) await checkPairs(openPage,base).catch(error=>failures.push({phase:'practice',error:error.message}));
+    if(staged&&engine==='chromium') await offline(browser,base).catch(error=>failures.push({phase:'offline',error:error.message}));
+    if(flag('report')) fs.writeFileSync(flag('report'),JSON.stringify({tested,failures},null,2)+'\n');
+    for(const failure of failures) console.error(JSON.stringify(failure));
+    assert.equal(failures.length,0);
+    console.log('Grade 9 SOCRATES',engine,tested.length,'route/viewport checks,',targeted?0:pairs.length*2,'practice flows.');
+  } finally {
+    await browser?.close();
+    await app?.close();
+    if (temporary) fs.rmSync(temporary,{recursive:true,force:true});
+  }
+}
+main().catch(error=>{console.error(error);process.exitCode=1;});

@@ -116,7 +116,7 @@ async function coefficientConclusions(page, base) {
         assert.equal(await page.locator('[data-math-error]').count(), 0, id);
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), id + ' fits the page');
         const name = `${id} in ${language} at ${page.viewportSize().width}px`;
-        const rows = page.locator('#stepsList > .worked-step:not(.final-answer-step)');
+        const rows = page.locator('#stepsList .worked-step:not(.final-answer-step)');
         for (const [index, [value, mathText, structure]] of pair.entries()) {
           const row = rows.nth(index + 1);
           const reason = row.locator('.step-reason');

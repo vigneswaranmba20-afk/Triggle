@@ -32,7 +32,13 @@ async function main(){
     assert.match(await page.locator('#questionLabel').innerText(),/Exercise/);
     assert.equal(await page.locator('#questionHead').isVisible(),true,'Exercise question heading visible');
     assert.equal(await page.locator('#stepsRegion').isVisible(),true,'How it works must be visible without touch');
-    assert.match(await page.locator('#quickSteps').innerText(),/Solution|எப்படி|தீர்வு|WORKS/);
+    const solutionModes=page.locator('.vp-toggle');
+    if(grade===9){
+     assert.equal(await solutionModes.isVisible(),true,'Solution mode controls visible without touch');
+     assert.equal(await solutionModes.locator('[data-mode="exam"], [data-mode="detailed"]').count(),2);
+    }else{
+     assert.match(await page.locator('#quickSteps').innerText(),/Solution|எப்படி|தீர்வு|WORKS/);
+    }
     assert.ok(await page.locator('#stepsList li').count()>0,'Full explanation present');
     assert.equal(await page.locator('#stepsList li').first().isVisible(),true,'Explanation should actually render');
     assert.equal(await page.locator('#questionNavDock').isVisible(),true,'Bottom dock always visible');

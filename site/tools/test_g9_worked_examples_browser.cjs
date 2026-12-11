@@ -59,7 +59,7 @@ function startServer() {
   const { server, baseUrl } = await startServer();
   const defaultExe = chromium.executablePath();
   const fallbackExe = '/opt/ms-playwright/chromium-1255/chrome-linux64/chrome';
-  const executablePath = fs.existsSync(defaultExe) ? defaultExe : (fs.existsSync(fallbackExe) ? fallbackExe : undefined);
+  const executablePath = process.env.CHROMIUM_PATH || (fs.existsSync(defaultExe) ? defaultExe : (fs.existsSync(fallbackExe) ? fallbackExe : undefined));
   const browser = await chromium.launch({ headless: true, executablePath });
   const errors = [];
 
@@ -109,19 +109,28 @@ function startServer() {
 
     for (const sample of samples) {
       await page.goto(`${baseUrl}/index.html?class=9&question=${sample.id}`, { waitUntil: 'domcontentloaded' });
-      await page.locator('#answerBox').waitFor({ state: 'visible' });
-      assert.equal(await page.locator('#solutionHeading').textContent(), 'Quick Solution');
-      assert.equal(await page.locator('#workedExampleDeep').getAttribute('open'), null);
-      await page.locator('#workedExampleDeepLabel').click();
-      assert.ok(await page.locator('#workedExampleDeepSteps .worked-step').first().isVisible());
+      const modes = page.locator('.vp-toggle');
+      const upgraded = await modes.isVisible();
+      if (upgraded) {
+        await page.locator('#stepsList .final-answer-value').waitFor();
+        assert.equal(await modes.locator('[data-mode=exam]').textContent(), 'Exam Mode');
+        await modes.locator('[data-mode=detailed]').click();
+        assert.ok(await page.locator('#stepsList [data-solution-stage=plan]').isVisible());
+      } else {
+        await page.locator('#answerBox').waitFor({ state: 'visible' });
+        assert.equal(await page.locator('#solutionHeading').textContent(), 'Quick Solution');
+        assert.equal(await page.locator('#workedExampleDeep').getAttribute('open'), null);
+        await page.locator('#workedExampleDeepLabel').click();
+        assert.ok(await page.locator('#workedExampleDeepSteps .worked-step').first().isVisible());
+      }
       assert.ok(await page.locator('#questionTopNav').isVisible());
       assert.ok(await page.locator('#questionNavDock').isVisible());
       const enCheck = await page.evaluate(() => {
         const katexCount = document.querySelectorAll('.katex').length;
         const fallbackCount = document.querySelectorAll('.math-fallback').length;
-        const svgCount = document.querySelectorAll('#inlineFigure svg, #diagramContent svg').length;
+        const svgCount = document.querySelectorAll('#inlineFigure svg, #diagramContent svg, #stepsList .g10-solution-figure svg').length;
         const qText = document.querySelector('#questionText')?.textContent?.trim() || '';
-        const ansText = document.querySelector('#answerBox')?.textContent?.trim() || '';
+        const ansText = document.querySelector('#stepsList .final-answer-value, #answerBox:not([hidden])')?.textContent?.trim() || '';
         return { katexCount, fallbackCount, svgCount, qText, ansText };
       });
       assert.ok(enCheck.katexCount >= 2, `${sample.id} EN should render KaTeX (got ${enCheck.katexCount})`);
@@ -132,11 +141,12 @@ function startServer() {
         if (sample.id === 'c9-4-example-4-7') {
           assert.equal(enCheck.svgCount, 4, 'Example 4.7 has four distinct source figures');
         }
-        await page.locator('#inlineFigureOpen').click();
+        const expander = page.locator('#inlineFigureOpen:visible, #stepsList .g10-solution-expand:visible').first();
+        await expander.click();
         await page.locator('#figureDialog').waitFor({ state: 'visible' });
         await page.keyboard.press('Escape');
         await page.locator('#figureDialog').waitFor({ state: 'hidden' });
-        assert.equal(await page.locator('#inlineFigureOpen').evaluate(button => document.activeElement === button), true);
+        await page.waitForFunction(() => document.activeElement?.matches('#inlineFigureOpen, .g10-solution-expand'));
       }
 
       // Toggle to Tamil
@@ -149,8 +159,14 @@ function startServer() {
         const hasTamil = /[\u0B80-\u0BFF]/.test(qText);
         return { katexCount, fallbackCount, hasTamil };
       });
-      assert.equal(await page.locator('#solutionHeading').textContent(), 'சுருக்கமான தீர்வு');
-      assert.equal(await page.locator('#workedExampleDeep').getAttribute('open'), '');
+      if (upgraded) {
+        const detailed = modes.locator('[data-mode=detailed]');
+        assert.equal(await detailed.textContent(), 'விரிவான முறை');
+        assert.equal(await detailed.getAttribute('aria-pressed'), 'true');
+      } else {
+        assert.equal(await page.locator('#solutionHeading').textContent(), 'சுருக்கமான தீர்வு');
+        assert.equal(await page.locator('#workedExampleDeep').getAttribute('open'), '');
+      }
       assert.ok(taCheck.hasTamil, `${sample.id} TA should display Tamil text`);
       assert.ok(taCheck.katexCount >= 2, `${sample.id} TA should render KaTeX`);
       assert.equal(taCheck.fallbackCount, 0, `${sample.id} TA should have 0 .math-fallback`);
@@ -175,7 +191,7 @@ function startServer() {
       await page.setViewportSize({ width, height });
       for (const id of ['c9-1-example-1-25', 'c9-2-example-2-6', 'c9-3-example-3-44', 'c9-7-example-7-5', 'c9-8-example-8-12']) {
         await page.goto(`${baseUrl}/index.html?class=9&question=${id}`, { waitUntil: 'domcontentloaded' });
-        await page.locator('#workedExampleDeepLabel').click();
+        await page.locator('.vp-toggle [data-mode=detailed]:visible, #workedExampleDeepLabel:visible').click();
         const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
         assert.ok(overflow <= 1, `Horizontal overflow at ${width}px on ${id}: ${overflow}px`);
       }

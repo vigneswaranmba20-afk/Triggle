@@ -87,9 +87,10 @@ const grade10Topics = {
 
 function supportScope(file) {
   const name = path.basename(file);
-  if (/^assets\/g10-socrates(?:-visuals|-figure-models)?\.js$/.test(file)) return 'g10';
-  const socratesChapter = /^data\/textbook-exercises\/g10-socrates-ch([1-8])\.js$/.exec(file);
-  if (socratesChapter) return 'g10-ch' + socratesChapter[1];
+  if (file === 'assets/g10-socrates.js') return 'lesson';
+  if (/^assets\/g10-socrates-(?:visuals|figure-models)\.js$/.test(file)) return 'g10';
+  const socratesChapter = /^data\/textbook-exercises\/g(9|10)-socrates-ch([1-9])\.js$/.exec(file);
+  if (socratesChapter) return 'g'+socratesChapter[1]+'-ch'+socratesChapter[2];
   if (/^class-(?:9|10)\.js$/.test(name)) return 'g'+name.match(/\d+/)[0];
   if (lessonScripts.has(name)) return 'lesson';
   // These viewers capture their chapter's data as the script initializes.

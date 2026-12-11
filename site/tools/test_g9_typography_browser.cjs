@@ -8,7 +8,11 @@ const {applyReviewedRealNumbers}=require('./test_g9_ch2_frontier.cjs');
 const {applyReviewedAlgebra}=require('./test_g9_tamil_working.cjs');
 const {applyStatisticsTables}=require('./test_g9_statistics_frontier.cjs');
 const {applyFrontierGraphs}=require('./test_g9_frontier_graphs.cjs');
-const records=applyFrontierGraphs(applyStatisticsTables(applyReviewedAlgebra(applyReviewedRealNumbers(load())))),widths=[320,360,393,430],samples=new Map(records.map(q=>[q.chapter,q.id]));
+const allRecords=applyFrontierGraphs(applyStatisticsTables(applyReviewedAlgebra(applyReviewedRealNumbers(load()))));
+const requestedIds=process.argv.find(arg=>arg.startsWith('--ids='))?.slice(6).split(',');
+const records=requestedIds?allRecords.filter(q=>requestedIds.includes(q.id)):allRecords;
+assert(records.length&&(!requestedIds||records.length===new Set(requestedIds).size),'No matching Grade 9 exercise records');
+const widths=[320,360,393,430],samples=new Map(records.map(q=>[q.chapter,q.id]));
 const normalize=s=>String(s??'').replace(/\s+/g,' ').trim();
 const plain=value=>Array.isArray(value)?value.map(plain).join(''):value?.fallback??value;
 const normalizeAnswer=value=>normalize(value).replace(/\[\[([^\[\]|]+)\|([^\[\]|]+)\]\]/g,'$1/$2');
@@ -16,9 +20,10 @@ async function inspect(page,q,lang){
  const state=await page.evaluate(({q,lang})=>{
   const override=window.TriggleG9Ch5Overrides?.get(q.id)||null;
   const p=override||(q.notationSource==='authored'?q:window.TriggleG9Math.get(q))||q;
+  const socrates=window.TriggleG10Socrates?.recordFor(9,q);
   const sourcePrompt=q.dataTable?.sourcePrompt?.[lang];
   const count=v=>Array.isArray(v)?v.reduce((n,x)=>n+count(x),0):v?.questionOption?count(v.questionOption):v?.latex?1:0;
-  const fallback=selector=>{const el=document.querySelector(selector)?.cloneNode(true);if(!el)return null;
+  const fallback=selector=>{const el=(typeof selector==='string'?document.querySelector(selector):selector)?.cloneNode(true);if(!el)return null;
    el.querySelectorAll('.triggle-tex').forEach(math=>math.replaceWith(document.createTextNode(math.dataset.mathFallback)));
    el.querySelectorAll('math.triggle-math[aria-label]').forEach(math=>math.replaceWith(document.createTextNode(math.getAttribute('aria-label'))));
    const raised={'0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹','n':'ⁿ','k':'ᵏ'};
@@ -49,7 +54,7 @@ async function inspect(page,q,lang){
   });
   const expected=hintCount+choices+question+tableCount+
    count(q.answerMath?.[lang]||p.answerMath?.[lang]||p.answerMath)+p.steps.reduce((n,s,i)=>n+
-   count((lang==='ta'&&(override||q).steps[i].mathTa)||s.math)+count(s.reasonMath?.[lang]||s.reasonMath?.en),0);
+   count((lang==='ta'&&(override||q).steps[i].mathTa)||s.math)+count(socrates?.working?.[i]?.reasonMath?.[lang]||s.reasonMath?.[lang]||s.reasonMath?.en),0);
   const rendered=document.querySelectorAll('#questionText .katex,#stepsList .katex').length;
   const formulas=[...document.querySelectorAll('#questionText .triggle-tex,#stepsList .triggle-tex')].map(el=>{
    const visual=el.querySelector('.katex-html');
@@ -73,7 +78,7 @@ async function inspect(page,q,lang){
   return {expected,rendered,width:innerWidth,pageWidth:document.documentElement.scrollWidth,
    errors:document.querySelectorAll('[data-math-error]').length,
    question:fallback('#questionText'),answer:fallback('.final-answer-value'),
-   steps:[...document.querySelectorAll('#stepsList li.worked-step:not(.final-answer-step)')].map((li,i)=>({reason:fallback('#stepsList li.worked-step:nth-child('+(i+1)+') .step-reason'),eq:fallback('#stepsList li.worked-step:nth-child('+(i+1)+') .step-equation')})),
+   steps:[...document.querySelectorAll('#stepsList li.worked-step:not(.final-answer-step)')].map(li=>({reason:fallback(li.querySelector('.step-reason')),eq:fallback(li.querySelector('.step-equation'))})),
    formulas,override,localizedSteps,localizedAnswer:localizedFormula(answerFormula)};
  },{q,lang});
  const refQ=state.override||q;
@@ -123,7 +128,7 @@ async function inspect(page,q,lang){
 }
 (async()=>{
  const app=await server(),browser=await chromium.launch(launchOptions()),errors=[];
- const output=path.resolve('screenshots/g9-typography');await fs.mkdir(output,{recursive:true});
+ const output=path.resolve(requestedIds?'screenshots/g9-typography-targeted':'screenshots/g9-typography');await fs.mkdir(output,{recursive:true});
  try{
   const results=await Promise.all(widths.map(async width=>{
    const context=await browser.newContext({viewport:{width,height:852},isMobile:true,hasTouch:true,serviceWorkers:'block'}),page=await context.newPage();let formulas=0;

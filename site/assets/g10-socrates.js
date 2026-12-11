@@ -1,4 +1,4 @@
-/* Grade 10 adapter for source-reviewed SOCRATES overlays. */
+/* Student reader for source-reviewed SOCRATES overlays. */
 (() => {
   'use strict';
 
@@ -9,9 +9,10 @@
     return element;
   };
 
-  let mode = 'exam';
+  const modes = new Map();
 
   function recordFor(grade, item) {
+    if (grade === 9) return window['TriggleG9SocratesChapter' + item.chapter]?.[item.id] || null;
     if (grade !== 10 || !/^c10-[1-8]-/.test(item.id)) return null;
     return window['TriggleG10SocratesChapter' + item.chapter]?.[item.id] || null;
   }
@@ -24,17 +25,20 @@
     return window.TriggleNotation.render(notation);
   }
 
-  function mount({ record, region, list, lang, steps, buildStep, appendAnswer, onModeChange, visual, mountVisual }) {
+  function mount({ grade = 10, record, region, list, lang, steps, buildStep, appendAnswer, onModeChange, visual, mountVisual }) {
     const ta = lang === 'ta';
     const t = (en, tamil) => ta ? tamil : en;
     const marks = count => count + ' ' + t(count === 1 ? 'mark' : 'marks', count === 1 ? 'மதிப்பெண்' : 'மதிப்பெண்கள்');
-    const total = record.stages.reduce((sum, stage) => sum + stage.marks, 0);
+    const total = record.stages.reduce((sum, stage) => sum + (stage.marks || 0), 0);
     const toolbar = node('div', '', 'vp-toggle');
     toolbar.setAttribute('role', 'group');
     toolbar.setAttribute('aria-label', t('Solution mode', 'தீர்வு முறை'));
     const panel = node('div', '', 'vp-exam-heading');
     const heading = node('h2');
-    const badge = node('span', (record.historicalMarks ? '' : t('Suggested: ', 'பரிந்துரை: ')) + marks(total), 'vp-total');
+    const badgeLabel = grade === 9
+      ? t('Suggested practice marks', 'பரிந்துரைக்கப்பட்ட பயிற்சி மதிப்பெண்கள்') + ' · ' + total
+      : (record.historicalMarks ? '' : t('Suggested: ', 'பரிந்துரை: ')) + marks(total);
+    const badge = node('span', badgeLabel, 'vp-total');
     panel.append(heading, badge);
     const controls = [
       ['exam', t('Exam Mode', 'தேர்வு முறை')],
@@ -45,7 +49,7 @@
       button.dataset.mode = value;
       button.setAttribute('aria-controls', list.id);
       button.addEventListener('click', () => {
-        mode = value;
+        modes.set(grade, value);
         render();
         onModeChange();
       });
@@ -66,31 +70,52 @@
       return item;
     }
 
+    function detail(title, key, rows) {
+      const indexes = record.details?.[key];
+      const copy = record[key];
+      if (!indexes?.length && !copy) return null;
+      const section = copy ? explanation(title, copy, key) : node('li', '', 'vp-stage');
+      section.dataset.solutionStage = key;
+      if (!copy) section.append(node('h3', title));
+      if (indexes?.length) {
+        const working = node('ol', '', 'g10-socrates-working');
+        for (const index of indexes) {
+          const row = buildStep(steps[index], index, record.working?.[index]);
+          row.dataset.sourceStep = String(index);
+          working.append(row);
+        }
+        section.append(working);
+      }
+      rows.append(section);
+      return section;
+    }
+
     function render() {
+      const mode = modes.get(grade) || 'exam';
       const exam = mode === 'exam';
       const placement = visual?.[mode];
       let visualStage;
       controls.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.mode === mode)));
       heading.textContent = exam ? t('Exam-ready solution', 'தேர்வுக்கான தீர்வு') : t('Understand the solution', 'தீர்வைப் புரிந்துகொள்க');
-      badge.hidden = !exam;
+      badge.hidden = !exam || !total;
       list.dataset.mode = mode;
-      list.dataset.total = String(total);
+      if (total) list.dataset.total = String(total);
 
       const rows = document.createDocumentFragment();
       if (!exam) {
-        const understand = explanation(t('Understand', 'புரிந்துகொள்க'), record.understand, 'understand');
-        rows.append(
-          understand,
-          explanation(t('Plan', 'திட்டமிடுக'), record.plan, 'plan')
-        );
+        const understand = detail(t('Understand', 'புரிந்துகொள்க'), 'understand', rows);
+        const plan = detail(t('Plan', 'திட்டமிடுக'), 'plan', rows);
         if (placement === 'understand') visualStage = understand;
+        if (placement === 'plan') visualStage = plan;
       }
       record.stages.forEach((stage, stageIndex) => {
+        const indexes = exam ? stage.indexes : stage.indexes.filter(index => !record.details?.plan?.includes(index));
+        if (!indexes.length) return;
         const section = node('li', '', 'vp-stage');
         section.dataset.solutionStep = String(stageIndex + 1);
         const head = node('div', '', 'vp-stage-heading');
         const working = node('ol', '', 'g10-socrates-working');
-        stage.indexes.forEach(index => {
+        indexes.forEach(index => {
           const row = buildStep(steps[index], index, record.working?.[index]);
           row.dataset.sourceStep = String(index);
           if (!head.childElementCount) {
@@ -106,7 +131,7 @@
           }
           working.append(row);
         });
-        if (exam) {
+        if (exam && stage.marks) {
           const mark = node('span', marks(stage.marks), 'vp-mark');
           mark.dataset.marks = String(stage.marks);
           head.append(mark);
@@ -115,9 +140,9 @@
         if (placement === stageIndex + 1) visualStage = section;
         rows.append(section);
       });
-      if (!exam) rows.append(explanation(t('Look back and verify', 'மீண்டும் பார்த்துச் சரிபார்க்க'), record.verify, 'verify'));
+      if (!exam) detail(t('Look back and verify', 'மீண்டும் பார்த்துச் சரிபார்க்க'), 'verify', rows);
       appendAnswer(rows);
-      if (exam) rows.append(node('li', record.historicalMarks
+      if (exam && total && grade === 10) rows.append(node('li', record.historicalMarks
         ? t('The total comes from a verified exam appearance. The stage allocation is suggested.', 'மொத்த மதிப்பெண் சரிபார்க்கப்பட்ட தேர்வு வினாவிலிருந்து பெறப்பட்டது. படிநிலை ஒதுக்கீடு பரிந்துரைக்கப்பட்டது.')
         : t('Suggested practice marks and stage allocation.', 'பரிந்துரைக்கப்பட்ட பயிற்சி மதிப்பெண்களும் படிநிலை ஒதுக்கீடும்.'), 'vp-key-note'));
       list.replaceChildren(rows);

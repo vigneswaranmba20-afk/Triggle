@@ -1178,7 +1178,7 @@ async function main() {
         assert.equal(available,30,'All 30 textbook subparts remain in data');
         await cards.click();
         assert.match(await sourceText(page.locator('#questionText')),/1\. Which of the following are sets\?\s*\(i\) The collection of prime numbers upto 100\./,'Display the original 2025 English textbook question, including its unmodified spelling');
-        assert.equal(await page.locator('#stepsList li').count(),4);
+        assert.equal(await page.locator('#stepsList .worked-step').count(),4);
         assert.match(await sourceText(page.locator('#answerText')),/set/i);
         await page.locator('#langTa').click();
         assert.match(await sourceText(page.locator('#questionText')),/1\. பின்வருவனவற்றில் எவை கணங்களாகும்\?\s*\(i\) ஒன்று முதல் 100 வரையுள்ள பகா எண்களின் தொகுப்பு\./,'Preserve textbook-exact Tamil source wording');
@@ -1187,7 +1187,7 @@ async function main() {
         await gotoWithControls(page,url+'/index.html?class=9&question=g9-ch1-ex1.1-q2-iv');
         await page.locator('#stepsList li').first().waitFor({state:'visible'});
         assert.match(await sourceText(page.locator('#answerText')),/C, Z, E, H, O, S, L, V, A, K, I/);
-        assert.equal(await page.locator('#stepsList li').count(),4);
+        assert.equal(await page.locator('#stepsList .worked-step').count(),4);
         await noOverflow(page,'Grade 9 Q2 mobile at '+width+'px');
         await gotoWithControls(page,url+'/index.html?class=9&question=g9-ch1-ex1.1-q3-a-i');
         await page.locator('#stepsList .final-answer-step').waitFor({state:'visible'});
