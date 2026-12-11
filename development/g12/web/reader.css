@@ -542,4 +542,11 @@ main[data-route*="-example-"] .math-unit :is(.formula-inline,.katex,.katex-html)
 .socrates-figure>img,.socrates-figure>svg,.socrates-figure>button>:is(img,svg){display:block;width:100%;max-width:380px;height:auto;aspect-ratio:auto;margin-inline:auto}
 .socrates-figure figcaption{overflow-wrap:anywhere}
 .socrates-figure figcaption .step,.example-figure-dialog figcaption .step{margin:.35rem 0 0}
+
+/* Chapter 1 matrices: keep readable entries and room for tall fraction rows.
+   KaTeX owns the internal glyph/bracket layout; do not override its vlists. */
+main :is(.formula.matrix-formula,.vp-stage .formula.matrix-formula){
+  padding-block:.35rem;
+}
+main .matrix-formula .katex-display{padding-block:.2em}
 .example-figure-dialog .vp-figure{box-sizing:border-box;max-width:56rem}

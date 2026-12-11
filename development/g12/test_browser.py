@@ -309,3 +309,5 @@ def run(build,shots):
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('build',type=Path);parser.add_argument('screenshots',type=Path)
     a=parser.parse_args();run(a.build.resolve(),a.screenshots)
+    from test_matrix_spacing import run as check_matrix_spacing
+    check_matrix_spacing(a.build.resolve(),a.screenshots/'matrices')
