@@ -19994,7 +19994,7 @@ window.SocratesGrade12 = {
         "en": "Shift the second half by half a period and add the two halves.",
         "ta": "இரண்டாம் பாதியை அரை அலைவுக்காலம் நகர்த்தி இரு பாதிகளையும் கூட்டுக.",
         "math": [
-          "\\cos(x+\\pi)=-\\cos x,\\quad h(x+\\pi)=-h(x)",
+          "\\begin{aligned}\\cos(x+\\pi)&=-\\cos x\\\\h(x+\\pi)&=-h(x)\\end{aligned}",
           "I=\\pi\\int_0^\\pi[h(x)+h(x+\\pi)]\\,dx=\\boxed{0}"
         ]
       }
@@ -24450,6 +24450,479 @@ window.SocratesGrade12 = {
           "p=\\dfrac13:\\quad X\\sim B(6,1/3)",
           "\\mu=2,\\quad \\sigma=\\dfrac2{\\sqrt3}",
           "\\begin{array}{c|ccc}p&X&\\mu&\\sigma\\\\\\hline 0&0&0&0\\\\1&6&6&0\\end{array}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.9-q1": {
+    "diagram": null,
+    "planEn": "A vertical strip runs from the horizontal axis to the given curve. Its rotation fills a disc with radius «r(x)=2x^2,\\quad 0\\le x\\le1». Square the radius because the cross-sectional quantity is an area.",
+    "checkEn": "The radius increases from zero to two. The integrated disc area is positive and smaller than the volume of a cylinder of radius two and length one.",
+    "planTa": "ஒரு செங்குத்துத் துண்டு கிடைமட்ட அச்சிலிருந்து கொடுத்த வளைவரை வரை செல்கிறது. அதைச் சுழற்றினால் «r(x)=2x^2,\\quad 0\\le x\\le1» என்ற ஆரமுள்ள வட்டத் தகடு கிடைக்கும். குறுக்கு வெட்டு ஒரு பரப்பு என்பதால் ஆரத்தை வர்க்கப்படுத்துக.",
+    "checkTa": "ஆரம் பூச்சியத்திலிருந்து 2 வரை அதிகரிக்கிறது. தொகையிட்ட வட்டத் தகடுகளின் கனஅளவு நேர்மம். அது ஆரம் 2, நீளம் 1 கொண்ட உருளையின் கனஅளவைவிடக் குறைவு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the disc radius and the interval.",
+        "ta": "வட்டத் தகட்டின் ஆரத்தையும் இடைவெளியையும் காண்க.",
+        "math": [
+          "r(x)=2x^2,\\quad 0\\le x\\le1",
+          "r(x)^2=(2x^2)^2=4x^4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the cross-sectional area.",
+        "ta": "குறுக்கு வெட்டுப் பரப்பைத் தொகையிடுக.",
+        "math": [
+          "V=\\pi\\int_0^1 4x^4\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the primitive at the two limits.",
+        "ta": "இரு எல்லைகளிலும் எதிர்வகைக்கெழுவை மதிப்பிடுக.",
+        "math": [
+          "V=4\\pi\\left[\\dfrac{x^5}{5}\\right]_0^1=\\boxed{\\dfrac{4\\pi}{5}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.9-q2": {
+    "diagram": null,
+    "planEn": "The exponential stays above the horizontal axis. Each cross-section is a disc. In «r(x)^2=(e^{-2x})^2=e^{-4x}» squaring the radius doubles the exponent, and the outer factor of pi turns its square into area.",
+    "checkEn": "Differentiating the primitive multiplies the exponential by negative four. The prefactor then cancels, giving back the positive squared radius.",
+    "planTa": "அடுக்குச் சார்பு கிடைமட்ட அச்சுக்கு மேலே உள்ளது. ஒவ்வொரு குறுக்கு வெட்டும் ஒரு வட்டத் தகடு. «r(x)^2=(e^{-2x})^2=e^{-4x}» என்பதில் ஆரத்தை வர்க்கப்படுத்துவதால் அடுக்குக்குறி இரு மடங்காகிறது. ஆரத்தின் வர்க்கத்தைப் பையால் பெருக்கினால் பரப்பு கிடைக்கிறது.",
+    "checkTa": "எதிர்வகைக்கெழுவை வகையிடும்போது அடுக்குச் சார்பு எதிர்ம நான்கால் பெருகுகிறது. வெளியே உள்ள கெழுவுடன் அந்தக் காரணி நீங்கி ஆரத்தின் நேர்ம வர்க்கம் மீண்டும் கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Square the height above the axis.",
+        "ta": "அச்சுக்கு மேலுள்ள உயரத்தை வர்க்கப்படுத்துக.",
+        "math": [
+          "r(x)=e^{-2x},\\quad 0\\le x\\le1",
+          "r(x)^2=(e^{-2x})^2=e^{-4x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the disc integral and its primitive.",
+        "ta": "வட்டத் தகட்டுத் தொகையீட்டையும் எதிர்வகைக்கெழுவையும் எழுதுக.",
+        "math": [
+          "V=\\pi\\int_0^1 e^{-4x}\\,dx",
+          "F(x)=-\\dfrac{e^{-4x}}4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the value at zero.",
+        "ta": "பூச்சியத்தில் கிடைக்கும் மதிப்பைக் கழிக்கவும்.",
+        "math": [
+          "\\begin{aligned}V&=\\pi\\bigl(F(1)-F(0)\\bigr)\\\\&=\\boxed{\\dfrac\\pi4(1-e^{-4})}\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.9-q3": {
+    "diagram": null,
+    "planEn": "Use horizontal strips for the vertical axis of rotation. The segment between the two branches crosses that axis. Its rotation therefore fills a single disc of radius «r(y)=\\sqrt{1+y},\\quad -1\\le y\\le3».",
+    "checkEn": "The area rises linearly from zero to four pi. Its mean value is two pi, and the vertical interval has length four.",
+    "planTa": "செங்குத்துச் சுழற்சி அச்சிற்குக் கிடைமட்டத் துண்டுகளைப் பயன்படுத்துக. இரு கிளைகளுக்கும் இடையிலுள்ள துண்டு அச்சைக் கடக்கிறது. எனவே அதைச் சுழற்றினால் «r(y)=\\sqrt{1+y},\\quad -1\\le y\\le3» என்ற ஆரமுள்ள ஒரு முழு வட்டத் தகடு கிடைக்கும்.",
+    "checkTa": "பரப்பு பூச்சியத்திலிருந்து நான்கு பை வரை நேரியலாக அதிகரிக்கிறது. அதன் சராசரி இரண்டு பை. செங்குத்து இடைவெளியின் நீளம் 4.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the vertex and the horizontal radius.",
+        "ta": "உச்சியையும் கிடைமட்ட ஆரத்தையும் காண்க.",
+        "math": [
+          "x=0\\Rightarrow y=-1",
+          "r(y)=\\sqrt{1+y},\\quad -1\\le y\\le3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the horizontal disc areas.",
+        "ta": "கிடைமட்ட வட்டத் தகடுகளின் பரப்புகளைத் தொகையிடுக.",
+        "math": [
+          "V=\\pi\\int_{-1}^{3}(1+y)\\,dy"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate at the top and the vertex.",
+        "ta": "மேல் எல்லையிலும் உச்சியிலும் மதிப்பிடுக.",
+        "math": [
+          "F(y)=y+\\dfrac{y^2}{2}",
+          "V=\\pi\\left(\\dfrac{15}{2}+\\dfrac12\\right)=\\boxed{8\\pi}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.9-q4": {
+    "diagram": null,
+    "planEn": "Between «x=x^2\\Rightarrow x=0,\\quad x=1» the line is above the parabola. Each interior vertical strip starts above the axis and rotates into a washer. Its area is the difference of the outer and inner disc areas.",
+    "checkEn": "At both intersections the two radii agree and the washer area vanishes. The outer radius is larger inside, which makes the volume positive.",
+    "planTa": "«x=x^2\\Rightarrow x=0,\\quad x=1» என்பதிலுள்ள சந்திப்புகளுக்கு இடையே கோடு பரவளையத்திற்கு மேலே உள்ளது. உள்ளே ஒவ்வொரு செங்குத்துத் துண்டும் அச்சுக்கு மேலே தொடங்குகிறது. சுழற்றும்போது வளையம் கிடைக்கும். வெளித் தகட்டுப் பரப்பிலிருந்து உள் தகட்டுப் பரப்பைக் கழித்தால் அதன் பரப்பு கிடைக்கும்.",
+    "checkTa": "இரு சந்திப்புகளிலும் ஆரங்கள் சமம் என்பதால் வளையப் பரப்பு பூச்சியம். இடையில் வெளி ஆரம் பெரியது என்பதால் கனஅளவு நேர்மம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Solve for the two curve intersections.",
+        "ta": "இரு வளைவரைகளின் சந்திப்புகளைக் காண்க.",
+        "math": [
+          "x=x^2\\Rightarrow x=0,\\quad x=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the squared inner radius from the squared outer radius.",
+        "ta": "வெளி ஆர வர்க்கத்திலிருந்து உள் ஆர வர்க்கத்தைக் கழிக்கவும்.",
+        "math": [
+          "R_{\\mathrm{o}}(x)=x,\\quad R_{\\mathrm{i}}(x)=x^2",
+          "V=\\pi\\int_0^1(x^2-x^4)\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the resulting polynomial integral.",
+        "ta": "கிடைத்த பல்லுறுப்புக்கோவைத் தொகையீட்டை மதிப்பிடுக.",
+        "math": [
+          "F(x)=\\dfrac{x^3}{3}-\\dfrac{x^5}{5}",
+          "V=\\pi\\left(\\dfrac13-\\dfrac15\\right)=\\boxed{\\dfrac{2\\pi}{15}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.9-q5": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Measure height from the smaller end using «r(0)=1,\\quad r(2)=2,\\quad h=2». The side shown in the figure is straight. The radius therefore increases by one metre over a height of two metres, so its rate of change is one half.",
+    "checkEn": "Extending the straight sides to an apex gives a smaller cone of height two metres and a larger cone of height four metres. The difference of their volumes agrees with the disc integral.",
+    "planTa": "«r(0)=1,\\quad r(2)=2,\\quad h=2» என்பதன்படி சிறிய முனையிலிருந்து உயரத்தை அளவிடுக. படத்தில் காட்டப்பட்ட பக்க விளிம்பு நேரானது. இரண்டு மீட்டர் உயரத்தில் ஆரம் ஒரு மீட்டர் அதிகரிக்கிறது. எனவே உயரத்தைப் பொறுத்து ஆரம் மாறும் வீதம் அரைப் பங்கு.",
+    "checkTa": "நேரான பக்கங்களை உச்சி வரை நீட்டித்தால் இரண்டு மீட்டர் உயரமுள்ள சிறிய கூம்பும் நான்கு மீட்டர் உயரமுள்ள பெரிய கூம்பும் கிடைக்கும். அவற்றின் கனஅளவு வேறுபாடு வட்டத் தகடுகளின் தொகையீட்டுடன் பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the radii and height from the figure.",
+        "ta": "படத்திலிருந்து ஆரங்களையும் உயரத்தையும் அறிக.",
+        "math": [
+          "r(0)=1,\\quad r(2)=2,\\quad h=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Express the radius as a linear function of height.",
+        "ta": "ஆரத்தை உயரத்தின் நேரியல் சார்பாக எழுதுக.",
+        "math": [
+          "r(y)=1+\\dfrac y2,\\quad 0\\le y\\le2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the disc areas along the axis.",
+        "ta": "அச்சின் வழியாக வட்டத் தகடுகளின் பரப்புகளைத் தொகையிடுக.",
+        "math": [
+          "V=\\pi\\int_0^2\\left(1+\\dfrac y2\\right)^2dy",
+          "\\left(1+\\dfrac y2\\right)^2=1+y+\\dfrac{y^2}{4}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate each term after expanding.",
+        "ta": "விரிவாக்கிய பின் ஒவ்வோர் உறுப்பையும் தொகையிடுக.",
+        "math": [
+          "F(y)=y+\\dfrac{y^2}{2}+\\dfrac{y^3}{12}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate to obtain cubic metres.",
+        "ta": "மதிப்பிட்டுக் கன மீட்டரில் விடையைக் காண்க.",
+        "math": [
+          "\\begin{aligned}V&=\\pi\\left(2+2+\\dfrac23\\right)\\\\&=\\boxed{\\dfrac{14\\pi}{3}\\,\\mathrm{m}^3}\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.9-q6": {
+    "diagram": null,
+    "planEn": "The given lengths are full axes. The half-lengths determine «\\dfrac{x^2}{100}+\\dfrac{y^2}{25}=1», with the major axis horizontal. Rotating around it makes the squared vertical coordinate the squared disc radius.",
+    "checkEn": "Each positive horizontal coordinate has a matching negative one with the same radius. Doubling the right-hand integral accounts for the left half.",
+    "planTa": "கொடுத்த நீளங்கள் முழு அச்சுகளின் நீளங்கள். அவற்றின் அரை நீளங்களைக் கொண்டு, நெட்டச்சு கிடைமட்டமாக இருக்கும்படி «\\dfrac{x^2}{100}+\\dfrac{y^2}{25}=1» என்ற சமன்பாட்டை அமைக்கலாம். நெட்டச்சைப் பொறுத்துச் சுழற்றும்போது செங்குத்து ஆயத்தொலைவின் வர்க்கமே தகட்டின் ஆர வர்க்கம்.",
+    "checkTa": "ஒவ்வொரு நேர்ம கிடைமட்ட ஆயத்தொலைவுக்கும் அதே ஆரமுள்ள எதிர்ம ஆயத்தொலைவு உள்ளது. வலப்புறத் தொகையீட்டை இரட்டிப்பாக்கினால் இடப்பாதியும் கணக்கில் சேர்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Halve the two axis lengths.",
+        "ta": "இரு அச்சு நீளங்களையும் பாதியாக்குக.",
+        "math": [
+          "a=\\dfrac{20}{2}=10,\\quad b=\\dfrac{10}{2}=5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the ellipse to find the squared disc radius.",
+        "ta": "வட்டத் தகட்டின் ஆர வர்க்கத்தை நீள்வட்டத்திலிருந்து காண்க.",
+        "math": [
+          "\\dfrac{x^2}{100}+\\dfrac{y^2}{25}=1",
+          "y^2=25\\left(1-\\dfrac{x^2}{100}\\right)"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Use symmetry and integrate the disc areas.",
+        "ta": "சமச்சீரைப் பயன்படுத்தி வட்டத் தகடுகளின் பரப்புகளைத் தொகையிடுக.",
+        "math": [
+          "V=50\\pi\\int_0^{10}\\left(1-\\dfrac{x^2}{100}\\right)dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate to obtain cubic centimetres.",
+        "ta": "மதிப்பிட்டுக் கன சென்டிமீட்டரில் விடையைக் காண்க.",
+        "math": [
+          "F(x)=x-\\dfrac{x^3}{300}",
+          "\\begin{aligned}V&=50\\pi\\left(10-\\dfrac{10}{3}\\right)\\\\&=\\boxed{\\dfrac{1000\\pi}{3}\\,\\mathrm{cm}^3}\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.6-q1": {
+    "diagram": null,
+    "planEn": "The cosine depends only on the ratio of y to x. The product rule expresses its differential using the same terms as the given equation.",
+    "checkEn": "If the cosine vanishes at a point with nonzero x, the equation would require the coefficient x of the remaining differential to vanish as well. Thus a differentiable graph uses a branch with nonzero cosine.",
+    "planTa": "கொசைன் y வகுத்தல் x என்ற விகிதத்தை மட்டுமே சார்ந்துள்ளது. பெருக்கல் விதியால் கொடுத்த உறுப்புகள் விகித வகையீட்டில் தோன்றுகின்றன.",
+    "checkTa": "பூச்சியமற்ற x-இல் கொசைன் பூச்சியம் எனில் எஞ்சிய வகையீட்டின் கெழு x-உம் பூச்சியமாக வேண்டியிருக்கும். எனவே வகையிடத்தக்க வரைபடக் கிளையில் கொசைன் பூச்சியமல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the ratio as a new variable and cancel the common term.",
+        "ta": "விகிதத்தைப் புதிய மாறியாகப் பிரதியிட்டுப் பொது உறுப்பை நீக்குக.",
+        "math": [
+          "u=\\frac yx,\\quad dy=u\\,dx+x\\,du",
+          "\\cos u\\,du=\\frac{dx}{x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate both sides and restore the ratio.",
+        "ta": "இருபுறமும் தொகையிட்டு மூல விகிதத்தை மீண்டும் எழுதுக.",
+        "math": [
+          "\\sin(y/x)=\\ln|x|+C"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.6-q2": {
+    "diagram": null,
+    "planEn": "Grouping the x terms exposes the differential of a cubic ratio. This calculation applies wherever y is nonzero.",
+    "checkEn": "Differentiating the implicit relation and multiplying by the fourth power of y recovers the rearranged equation. A nonzero finite-slope branch cannot pass through a nonzero point where x equals minus y, because the coefficient of the y differential vanishes there while the remaining coefficient does not.",
+    "planTa": "x உள்ள உறுப்புகளை இணைத்தால் கன விகிதத்தின் வகையீடு கிடைக்கும். y பூச்சியமற்ற இடங்களில் இக்கணக்கீடு பொருந்தும்.",
+    "checkTa": "மறைமுகத் தொடர்பை வகையிட்டு y-இன் நான்காம் அடுக்கால் பெருக்கினால் மாற்றிய சமன்பாடு திரும்பக் கிடைக்கும். x மற்றும் y எதிரெதிர் பூச்சியமற்ற மதிப்புகளாகும்போது y வகையீட்டின் கெழு மட்டும் பூச்சியமாகிறது. எனவே அப்புள்ளியில் முடிவுறு சாய்வுடன் வரைபடக் கிளை செல்ல முடியாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "On a nonzero branch, rearrange to obtain the quotient differential.",
+        "ta": "பூச்சியமற்ற கிளையில் சமன்பாட்டை மாற்றி விகித வகையீட்டைப் பெறுக.",
+        "math": [
+          "x^2y\\,dx-x^3\\,dy=y^3\\,dy",
+          "d\\left(\\frac{x^3}{y^3}\\right)=3\\frac{dy}{y}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the quotient differential and check the zero solution in the original.",
+        "ta": "விகித வகையீட்டைத் தொகையிட்டு, பூச்சியத் தீர்வை மூலச் சமன்பாட்டில் சரிபார்க்கவும்.",
+        "math": [
+          "\\frac{x^3}{y^3}-3\\ln|y|=C",
+          "y\\equiv0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.6-q3": {
+    "diagram": null,
+    "planEn": "The ratio in the exponent identifies the substitution. After collecting the terms with the exponential, the numerator of its quotient differential appears.",
+    "checkEn": "The logarithm of the absolute value differentiates to the same reciprocal on either sign of y. Differentiating the implicit relation and multiplying by y squared recovers the original differential form.",
+    "planTa": "அடுக்கிலுள்ள விகிதமே பிரதியீட்டைத் தீர்மானிக்கிறது. அடுக்குக்குறி உறுப்புகளைச் சேர்த்தால் விகித வகையீட்டின் தொகுதி தோன்றுகிறது.",
+    "checkTa": "தனிமதிப்பின் மடக்கையை வகையிட்டால் y-இன் இரு குறிகளிலும் அதே தலைகீழி கிடைக்கிறது. மறைமுகத் தொடர்பை வகையிட்டு y வர்க்கத்தால் பெருக்கினால் மூல வகையீட்டுச் சமன்பாடு கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Move the exponential terms together and use the quotient rule.",
+        "ta": "அடுக்குக்குறி உறுப்புகளை ஒருபுறம் கொண்டுவந்து வகுத்தல் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "u=\\frac xy,\\quad du=\\frac{y\\,dx-x\\,dy}{y^2}",
+          "e^u\\,du=\\frac{dy}{y}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate on an interval where y stays nonzero.",
+        "ta": "y பூச்சியமற்ற ஓர் இடைவெளியில் தொகையிடுக.",
+        "math": [
+          "e^{x/y}-\\ln|y|=C"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.6-q4": {
+    "diagram": null,
+    "planEn": "The first two terms combine by the product rule. The remaining term comes from a cubic in y.",
+    "checkEn": "Differentiating the result gives three times the given equation. For zero constant the relation contains the graph with y identically zero.",
+    "planTa": "முதல் இரு உறுப்புகள் பெருக்கல் விதியால் இணைகின்றன. எஞ்சிய உறுப்பு y-இன் கனக் கோவையிலிருந்து கிடைக்கிறது.",
+    "checkTa": "தீர்வை வகையிட்டால் கொடுத்த சமன்பாட்டின் மூன்று மடங்கு கிடைக்கும். மாறிலி பூச்சியம் எனில் y எங்கும் பூச்சியமாகும் வரைபடம் இதில் அடங்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Identify the product differential and the cubic differential.",
+        "ta": "பெருக்கல் வகையீட்டையும் கன வகையீட்டையும் அடையாளம் காண்க.",
+        "math": [
+          "d(x^2y)=2xy\\,dx+x^2\\,dy",
+          "d\\left(\\frac23y^3\\right)=2y^2\\,dy"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the two original expressions and absorb the factor of three into the constant.",
+        "ta": "இரு மூலக் கோவைகளையும் கூட்டி மூன்றால் பெருக்கி மாறிலியை எழுதுக.",
+        "math": [
+          "3x^2y+2y^3=C"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.6-q5": {
+    "diagram": null,
+    "planEn": "A difference of two products has both the required coefficients. Its differential vanishes along a solution.",
+    "checkEn": "On the graph where y equals x, the two monomials cancel and the slope is one. The original differential form then has equal terms on both sides.",
+    "planTa": "இரு பெருக்கல்களின் வேறுபாடு தேவையான இரு கெழுக்களையும் தருகிறது. தீர்வில் அதன் வகையீடு பூச்சியம்.",
+    "checkTa": "y என்பது x எனில் இரு தனியுறுப்புகளும் நீங்கி, சாய்வு ஒன்று. அப்போது மூல வகையீட்டுச் சமன்பாட்டின் இரு பக்கங்களும் சமமாகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Bring the differential terms together and recognize the product rules.",
+        "ta": "வகையீட்டு உறுப்புகளை ஒருபுறம் கொண்டு வந்து பெருக்கல் விதிகளை அடையாளம் காண்க.",
+        "math": [
+          "\\begin{aligned}d(xy^2-x^2y)={}&(y^2-2xy)\\,dx\\\\&+(2xy-x^2)\\,dy\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set the resulting expression equal to a constant.",
+        "ta": "கிடைத்த கோவையை மாறிலிக்குச் சமமாக்குக.",
+        "math": [
+          "xy^2-x^2y=C"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.6-q6": {
+    "diagram": null,
+    "planEn": "The ratio substitution reduces the differential equation to an equation in that ratio and x.",
+    "checkEn": "For each listed straight line the cosine term vanishes. The remaining equation states that x times the slope equals the ordinate, which holds on that line.",
+    "planTa": "விகிதப் பிரதியீட்டால் வகைக்கெழுச் சமன்பாடு அந்த விகிதத்தையும் x-ஐயும் கொண்ட சமன்பாடாகக் குறைகிறது.",
+    "checkTa": "பட்டியலிட்ட ஒவ்வொரு நேர்க்கோட்டிற்கும் கொசைன் உறுப்பு பூச்சியம். எஞ்சிய சமன்பாட்டின்படி x மடங்கு சாய்வு y-க்குச் சமம். அது அந்நேர்க்கோட்டில் பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute for y and cancel the shared ratio term.",
+        "ta": "y-க்குப் பிரதியிட்டுப் பொதுவான விகித உறுப்பை நீக்குக.",
+        "math": [
+          "u=\\frac yx,\\quad x\\frac{du}{dx}=-\\cos^2u"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Separate where the cosine is nonzero and integrate.",
+        "ta": "கொசைன் பூச்சியமற்ற இடங்களில் மாறிகளைப் பிரித்துத் தொகையிடுக.",
+        "math": [
+          "\\sec^2u\\,du=-\\frac{dx}{x}\\quad(\\cos u\\ne0)",
+          "\\tan(y/x)+\\ln|x|=C"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check the constant ratios excluded by division.",
+        "ta": "வகுத்ததால் விலக்கப்பட்ட மாறிலி விகிதங்களைச் சரிபார்க்கவும்.",
+        "math": [
+          "y=(\\pi/2+j\\pi)x,\\quad j\\in\\mathbb Z"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.6-q7": {
+    "diagram": null,
+    "planEn": "The factors in both coefficients appear when differentiating x times the exponential of the ratio.",
+    "checkEn": "For each positive x, the left side of the implicit relation is strictly increasing with y and ranges over all real values. It determines a unique ordinate and includes the stated initial point.",
+    "planTa": "x மற்றும் விகிதத்தின் அடுக்குக்குறிச் சார்பின் பெருக்கலை வகையிடும்போது இரு கெழுக்களிலும் உள்ள காரணிகள் கிடைக்கின்றன.",
+    "checkTa": "ஒவ்வொரு நேர்ம x-க்கும் மறைமுகத் தொடர்பின் இடப்பக்கம் y-ஐப் பொறுத்து ஏறுகிறது. அது அனைத்து மெய் மதிப்புகளையும் எடுக்கும். எனவே கொடுத்த தொடக்கப் புள்ளியைக் கொண்ட ஒரே y மதிப்பு கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the product and identify the exact differential.",
+        "ta": "பெருக்கலை வகையிட்டுத் துல்லிய வகையீட்டை அடையாளம் காண்க.",
+        "math": [
+          "d(xe^{y/x})=e^{y/x}\\left[(1-y/x)\\,dx+dy\\right]",
+          "d(y+3xe^{y/x})=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate and use the initial point.",
+        "ta": "தொகையிட்டுத் தொடக்கப் புள்ளியைப் பயன்படுத்துக.",
+        "math": [
+          "C=0+3(1)e^0=3",
+          "y+3xe^{y/x}=3,\\quad x>0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.6-q8": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2026",
+      "question": "45B",
+      "marks": 5
+    },
+    "planEn": "The initial ordinate is positive. Using the ratio of x to y allows the method to follow the solution through x equal to zero.",
+    "checkEn": "The positive branch crosses x equal to zero at «y(0)=e^{-1/2}». The squared x in its relation means opposite x-values give the same ordinate on this branch, as both printed keys record.",
+    "planTa": "தொடக்க y மதிப்பு நேர்மம். x வகுத்தல் y என்ற விகிதத்தைப் பயன்படுத்துவதால் x பூச்சியமாகும் புள்ளி வழியாகவும் தீர்வைப் பின்தொடரலாம்.",
+    "checkTa": "நேர்மக் கிளை x பூச்சியமாகும்போது «y(0)=e^{-1/2}» என்ற மதிப்பைப் பெறுகிறது. அதன் தொடர்பில் x வர்க்கம் இருப்பதால் x-இன் எதிரெதிர் மதிப்புகளுக்கு ஒரே y மதிப்பு கிடைக்கிறது. இரு அச்சு விடைக்குறிப்புகளும் இரு மதிப்புகளையும் தருகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Rearrange the equation on the positive y branch through the initial point.",
+        "ta": "தொடக்கப் புள்ளி வழியான நேர்ம y கிளையில் சமன்பாட்டை மாற்றி எழுதுக.",
+        "math": [
+          "xy\\,dx-x^2\\,dy=y^2\\,dy"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write x as the product of y and their ratio.",
+        "ta": "x-ஐ y மற்றும் அவற்றின் விகிதத்தின் பெருக்கலாக எழுதுக.",
+        "math": [
+          "x=uy,\\quad dx=u\\,dy+y\\,du"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Substitute, integrate and apply the initial condition.",
+        "ta": "பிரதியிட்டுத் தொகையிட்டு தொடக்க நிபந்தனையைப் பயன்படுத்துக.",
+        "math": [
+          "u\\,du=\\frac{dy}{y}",
+          "\\frac{x^2}{y^2}=2\\ln y+C",
+          "C=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Insert the terminal ordinate and take both signs.",
+        "ta": "கொடுத்த இறுதி y மதிப்பைப் பிரதியிட்டு இரு குறிகளையும் பெறுக.",
+        "math": [
+          "\\frac{x_0^2}{e^2}=1+2\\ln e=3",
+          "x_0=\\pm e\\sqrt3"
         ]
       }
     ]

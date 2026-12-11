@@ -15,8 +15,8 @@
       "taPage": 175,
       "prompt": [
         {
-          "en": "Solve the differential equation.",
-          "ta": "வகைக்கெழுச் சமன்பாட்டின் தீர்வைக் காண்க.",
+          "en": "Solve the following differential equations:",
+          "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "\\begin{aligned}\\left[x+y\\cos\\left(\\dfrac yx\\right)\\right]dx\\\\{}=x\\cos\\left(\\dfrac yx\\right)dy\\end{aligned}"
           ]
@@ -28,21 +28,22 @@
       "taPage": 175,
       "prompt": [
         {
-          "en": "Solve the differential equation.",
-          "ta": "வகைக்கெழுச் சமன்பாட்டின் தீர்வைக் காண்க.",
+          "en": "Solve the following differential equations:",
+          "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "(x^3+y^3)\\,dy-x^2y\\,dx=0"
           ]
         }
-      ]
+      ],
+      "sourceDiscrepancy": "Both printed keys state the nonzero implicit relation. The original differential form also admits y≡0 and allows differentiable continuations across the origin, with independent constants on the two sides."
     },
     "3": {
       "enPage": 166,
       "taPage": 175,
       "prompt": [
         {
-          "en": "Solve the differential equation.",
-          "ta": "வகைக்கெழுச் சமன்பாட்டின் தீர்வைக் காண்க.",
+          "en": "Solve the following differential equations:",
+          "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "ye^{x/y}\\,dx=(xe^{x/y}+y)\\,dy"
           ]
@@ -54,8 +55,8 @@
       "taPage": 175,
       "prompt": [
         {
-          "en": "Solve the differential equation.",
-          "ta": "வகைக்கெழுச் சமன்பாட்டின் தீர்வைக் காண்க.",
+          "en": "Solve the following differential equations:",
+          "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "2xy\\,dx+(x^2+2y^2)\\,dy=0"
           ]
@@ -67,8 +68,8 @@
       "taPage": 175,
       "prompt": [
         {
-          "en": "Solve the differential equation.",
-          "ta": "வகைக்கெழுச் சமன்பாட்டின் தீர்வைக் காண்க.",
+          "en": "Solve the following differential equations:",
+          "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "(y^2-2xy)\\,dx=(x^2-2xy)\\,dy"
           ]
@@ -80,25 +81,30 @@
       "taPage": 175,
       "prompt": [
         {
-          "en": "Solve the differential equation.",
-          "ta": "வகைக்கெழுச் சமன்பாட்டின் தீர்வைக் காண்க.",
+          "en": "Solve the following differential equations:",
+          "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
             "x\\dfrac{dy}{dx}=y-x\\cos^2\\left(\\dfrac yx\\right)"
           ]
         }
-      ]
+      ],
+      "sourceDiscrepancy": "Both printed keys give the nonconstant implicit relation. The ODE also admits each ray of constant ratio y/x where cosine of that ratio vanishes. These branches must be retained separately."
     },
     "7": {
       "enPage": 166,
       "taPage": 175,
       "prompt": [
         {
-          "en": "Solve the differential equation.",
-          "ta": "வகைக்கெழுச் சமன்பாட்டின் தீர்வைக் காண்க.",
+          "en": "Solve the following differential equations:",
+          "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகளின் தீர்வு காண்க:",
           "math": [
-            "\\begin{aligned}(1+3e^{y/x})\\,dy\\\\{}+3e^{y/x}(1-y/x)\\,dx=0\\end{aligned}",
-            "y(1)=0"
+            "\\begin{aligned}(1+3e^{y/x})\\,dy\\\\{}+3e^{y/x}(1-y/x)\\,dx=0,\\end{aligned}"
           ]
+        },
+        {
+          "en": "given that «y=0» when «x=1»",
+          "ta": "«x=1» எனில் «y=0» எனக்கொடுக்கப்பட்டுள்ளது",
+          "math": []
         }
       ]
     },
@@ -107,12 +113,9 @@
       "taPage": 175,
       "prompt": [
         {
-          "en": "Find «x_0» for the differential equation with the given conditions.",
-          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாடும் நிபந்தனைகளும் நிறைவேறும்போது «x_0»-ஐக் காண்க.",
-          "math": [
-            "(x^2+y^2)\\,dy=xy\\,dx",
-            "y(1)=1,\\quad y(x_0)=e"
-          ]
+          "en": "«(x^2+y^2)\\,dy=xy\\,dx». It is given that «y(1)=1» and «y(x_0)=e». Find the value of «x_0».",
+          "ta": "«(x^2+y^2)\\,dy=xy\\,dx». «y(1)=1» மற்றும் «y(x_0)=e» எனக்கொடுக்கப்பட்டுள்ளது. «x_0»-ன் மதிப்பைக் காண்க.",
+          "math": []
         }
       ]
     }

@@ -1,6 +1,6 @@
 # SOCRATES XII · Final Convergence checkpoint
 
-**Status — PARTIAL / BLOCKED FOR PUBLICATION.** The draft candidate covers 195 exercise routes, including 158 added in this continuation. Independent human Tamil editorial approval, the remaining curriculum, and exact-commit release acceptance are pending. This checkpoint does not certify full chapter completion.
+**Status — PARTIAL / BLOCKED FOR PUBLICATION.** The draft candidate covers 209 exercise routes, including 172 added in this continuation. Independent human Tamil editorial approval, the remaining curriculum, and exact-commit release acceptance are pending. This checkpoint does not certify full chapter completion.
 
 The reconciled remote main was `73e29c371ef67020c7aa66bd5ac0bb89534b7ad1`. PRs #640 and #642–647 are merged. PR #641 was open, 83 commits behind main at intake, and had three review-only solutions. The three routes were recompiled from the pilot's existing authoring and checks against the canonical bank on current main. The stale PR was left open for provenance.
 
@@ -16,13 +16,13 @@ The reconciled remote main was `73e29c371ef67020c7aa66bd5ac0bb89534b7ad1`. PRs #
 | 6 · Applications of Vector Algebra | 102 | 56 | 102 | 56 | 0 | 0 |
 | 7 · Applications of Differential Calculus | 125 | 72 | 125 | 72 | 0 | 0 |
 | 8 · Differentials and Partial Derivatives | 94 | 22 | 94 | 22 | 0 | 0 |
-| 9 · Applications of Integration | 75 | 69 | 0 | 69 | 49 | 26 |
-| 10 · Ordinary Differential Equations | 107 | 30 | 0 | 0 | 42 | 95 |
+| 9 · Applications of Integration | 75 | 69 | 0 | 69 | 55 | 20 |
+| 10 · Ordinary Differential Equations | 107 | 30 | 0 | 0 | 50 | 87 |
 | 11 · Probability Distributions | 86 | 22 | 0 | 0 | 66 | 42 |
 | 12 · Discrete Mathematics | 75 | 19 | 0 | 0 | 38 | 56 |
-| **Total** | **1,096** | **467** | **321** | **219** | **195** | **828** |
+| **Total** | **1,096** | **467** | **321** | **219** | **209** | **814** |
 
-The 540 baseline routes include 539 unchanged data records plus the separate original Exercise 6.1 Q9 pilot. The candidate has 735 routes with an overlay, including that pilot. Routes without overlays have existing canonical working and final answers. The inventory lists exact route IDs, per-chapter figure, concept, MCQ and marking counts, and known source holds. It counts 211 routes with canonical figures, 250 textbook MCQs (30 held from scoring), and 299 exact whole-question ECHO mappings. The current INFINITY register has 34 authored lessons, 19 legacy concept routes, 80 mapped textbook sections, 11 introductory sections, and 143 authored conceptual MCQs. These are inventory counts. Three Exercise 9.8 solution diagrams retain their existing registered artwork and appear at the relevant stages. No new independent practice pairs, concept lessons, stand-alone figures, MCQs or ECHO matches are included in this checkpoint. [Exact route inventory](FINAL_CONVERGENCE_INVENTORY.json)
+The 540 baseline routes include 539 unchanged data records plus the separate original Exercise 6.1 Q9 pilot. The candidate has 749 routes with an overlay, including that pilot. Routes without overlays have existing canonical working and final answers. The inventory lists exact route IDs, per-chapter figure, concept, MCQ and marking counts, and known source holds. It counts 211 routes with canonical figures, 250 textbook MCQs (30 held from scoring), and 299 exact whole-question ECHO mappings. The current INFINITY register has 34 authored lessons, 19 legacy concept routes, 80 mapped textbook sections, 11 introductory sections, and 143 authored conceptual MCQs. These are inventory counts. Three Exercise 9.8 solution diagrams retain their existing registered artwork and appear at the relevant stages. The required Exercise 9.9 Q5 frustum remains with the question in both study modes. No new independent practice pairs, concept lessons, stand-alone figures, MCQs or ECHO matches are included in this checkpoint. [Exact route inventory](FINAL_CONVERGENCE_INVENTORY.json)
 
 ## Sources and validation
 
@@ -38,10 +38,12 @@ The four private 2025 Drive PDFs were downloaded and matched all four byte SHA-2
 | 9.6 | 8 | 120/124 | 125/129 | 258/262 | 274/278 |
 | 9.7 | 3 | 122/126 | 127/131 | 258/262 | 274/278 |
 | 9.8 | 10 | 134–135/138–139 | 140–141/144–145 | 258/262 | 274/278 |
+| 9.9 | 6 | 139/143 | 146/150 | 258/262 | 274/278 |
 | 10.1 | 10 | 148/152 | 156/160 | 258/262 | 275/279 |
 | 10.3 | 9 | 154/158 | 162–163/166–167 | 258/262 | 275/279 |
 | 10.4 | 10 | 157–158/161–162 | 166/170 | 258/262 | 275/279 |
 | 10.5 | 13 | 161–162/165–166 | 170–171/174–175 | 258/262 | 275/279 |
+| 10.6 | 8 | 165–166/169–170 | 175/179 | 259/263 | 275/279 |
 | 11.1 | 4 | 184/188 | 195/199 | 259–260/263–264 | 276/280 |
 | 11.2 | 18 | 194/198 | 205–206/209–210 | 260–261/264–265 | 276–277/280–281 |
 | 11.3 | 16 | 202–203/206–207 | 214/218 | 261/265 | 277/281 |
@@ -54,9 +56,9 @@ The first 37 overlays use 115 formula fields. ATHENA accepted 111 exact claims. 
 
 The two changed ECHO fingerprints were rebound after verifying the original Directorate of Government Examinations files against the source SHA-256 digests and inspecting their bilingual PDF pages 82 and 89 alongside both Exercise 10.1 pages. March 2025 Q5 asks for the order and degree of the same radical equation as Q1(iv), through four choices. March 2026 Q29 asks for the order and degree of the same equation as Q1(vi). The verified classifications, Q numbers, mark totals and student-facing index were preserved.
 
-The continuation adds 610 formula fields and 458 accepted ATHENA claims. Structured checks cover 302 fields, with 308 fields retained for independent formula review under ATHENA's bounded input rules. Independent symbolic, numerical, exact-enumeration and truth-table checks supplement the structured claims. The integrated stages preserve all 576 earlier data-driven overlays plus the separate pilot. Reviewers can compare the other canonical fields and provenance through the route inventory.
+The continuation adds 672 formula fields and 481 accepted ATHENA claims. Structured checks cover 324 fields, with 348 fields retained for independent formula review under ATHENA's bounded input rules. Independent symbolic, numerical, exact-enumeration and truth-table checks supplement the structured claims. The integrated stages preserve all 576 earlier data-driven overlays plus the separate pilot. Reviewers can compare the other canonical fields and provenance through the route inventory.
 
-The new historical totals apply where ECHO binds the complete routed task. Exercise 9.5 Q1(i) retains March 2025 Q37's three marks. Exercise 9.6 Q1(i) retains March 2026 Q28's two marks and its separate March 2024 Q28 match. Exercise 9.8 Q7 retains the five-mark March 2025 Q42B match. Exercise 10.5 Q4(i) and Q4(viii) retain the whole-question totals of two and three marks. Exercise 11.2 Q1 retains June 2025 supplementary Q29's two marks. March 2024 Q39 is a separate three-mark match for the same book question. The March 2024 Q42(a) tasks retain the ECHO links to the first three parts of 11.2 Q2. The March 2023 Q42(b) tasks retain their ECHO links to the three parts of 11.3 Q3. Exercise 11.5 Q8 retains March 2026 Q38's three marks. Exercise 12.3 retains its verified one-mark whole-task links. Each marked stage allocation is suggested. The other routes use suggested practice totals.
+The new historical totals apply where ECHO binds the complete routed task. Exercise 9.5 Q1(i) retains March 2025 Q37's three marks. Exercise 9.6 Q1(i) retains March 2026 Q28's two marks and its separate March 2024 Q28 match. Exercise 9.8 Q7 retains the five-mark March 2025 Q42B match. Exercise 10.5 Q4(i) and Q4(viii) retain the whole-question totals of two and three marks. Exercise 10.6 Q8 retains March 2026 Q45B's five marks. Exercise 11.2 Q1 retains June 2025 supplementary Q29's two marks. March 2024 Q39 is a separate three-mark match for the same book question. The March 2024 Q42(a) tasks retain the ECHO links to the first three parts of 11.2 Q2. The March 2023 Q42(b) tasks retain their ECHO links to the three parts of 11.3 Q3. Exercise 11.5 Q8 retains March 2026 Q38's three marks. Exercise 12.3 retains its verified one-mark whole-task links. Each marked stage allocation is suggested. The other routes use suggested practice totals.
 
 The full source audit checked the four registered PDFs, all 92 exercise headings, twelve objective-exercise answer keys, 1,096 ledger IDs and both PDF anchors. Six Exercise 12.1 routes use the existing source-audit mechanism for documented variations in the printed mathematical notation or repeated symbols. The remaining bilingual block and formula checks continue to apply. Q8 and Q9 group each language's prose around the same formulas without empty language blocks.
 

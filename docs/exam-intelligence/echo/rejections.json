@@ -18,5 +18,10 @@
     "question": "tn-dge-g10-2026-jul-supp-maths-q05",
     "item": "c10-6-ex6-5-q9",
     "reason": "The trigonometric expression, hypotheses and target differ."
+  },
+  {
+    "question": "tn-dge-g12-2025-mar-maths-q17",
+    "item": "g12-ch9-ex9.9-q3",
+    "reason": "Compared the original bilingual March 2025 paper PDF page 85 with textbook EN PDF 143 and TA PDF 150. The exam rotates the region enclosed by y^2=x(a-x) about the x-axis. Exercise 9.9 Q3 rotates the region between x^2=1+y and y=3 about the y-axis. The defining curves and axis differ."
   }
 ]
