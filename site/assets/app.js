@@ -8,6 +8,24 @@
  Object.assign(dictionary.ta,{backAllChapters:'அனைத்து அத்தியாயங்களுக்கும் திரும்பு',browse:'அத்தியாயங்கள்',exploreExercise:'அத்தியாயங்கள்',chapter:'அத்தியாயம்',chapters:'அத்தியாயங்கள்',overview:'அத்தியாயக் கண்ணோட்டம்',planned:'திட்டமிடப்பட்டுள்ளது',drafting:'எழுதப்படுகிறது',review:'மீளாய்வில் உள்ளது',published:'வெளியிடப்பட்டது',existingQuestions:'ஏற்கெனவே உள்ள வினாக்கள்',chapterNotComplete:'ஏற்கெனவே உள்ள வினாக்களைப் பயிற்சி செய்யலாம். வினாக்கள் இருப்பதால் மட்டும் இந்த அத்தியாயம் முழுமையானது அல்லது மீளாய்வு செய்யப்பட்டது என்று பொருளல்ல.',contentPlanned:'முழு அத்தியாய உள்ளடக்கம் திட்டமிடப்பட்டுள்ளது. கற்றல் பகுதிகள் எழுதப்பட்டு மீளாய்வு செய்யப்பட்டதும் இங்கே இடம்பெறும்.',noQuestions:'இந்த அத்தியாயத்திற்கான வினாக்கள் திட்டமிடப்பட்டுள்ளன.',terminologyPending:'தமிழ்வழிப் பாடநூல் கலைச்சொற்கள் சரிபார்க்கப்பட வேண்டும்.',terminologyVerified:'தமிழ்வழிப் பாடநூல் கலைச்சொற்கள் சரிபார்க்கப்பட்டுள்ளன.',concepts:'கருத்துகள்',prerequisites:'முன்தேவைகள்',workedExamples:'தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்',exercises:'பயிற்சிகள்',quizzes:'குறுவினாத் தேர்வுகள்',unitExercise:'தொகுப்புப் பயிற்சி',chooseLanguage:'மொழி',closeNavigation:'வழிசெலுத்தலை மூடு',navigationLabel:'வகுப்பு, அத்தியாயம் மற்றும் பயிற்சி வழிசெலுத்தல்',searchLabel:'அத்தியாயங்களையும் வினாக்களையும் தேடுக',visualMathematics:'காட்சி வழிக் கணிதம்',textbookReferences:'பாடநூல் குறிப்புகள்',edition:'பதிப்பு',locator:'பாடநூலில் உள்ள இடம்',englishMedium:'ஆங்கிலவழி',tamilMedium:'தமிழ்வழி',archivedReference:'காப்பகப் பாடநூல் குறிப்புகள்; உங்கள் பள்ளி பரிந்துரைக்கும் பதிப்புடன் ஒப்பிடுங்கள்.',figureLabel:'பொருத்தமான கணிதப் படத்தைத் திற',completeSolution:'தீர்வு விளக்கம்',workedSolution:'தீர்வு விளக்கம்',navigateQuestions:'வினாக்களுக்குச் செல்லவும்',switchClass:'வகுப்பை மாற்றவும்',diagramDialog:'கணிதப் படம்',reviewState:'மீளாய்வு நிலை',unreviewed:'மீளாய்வு செய்யப்படவில்லை',in_review:'மீளாய்வில் உள்ளது',approved:'ஏற்கப்பட்டது',home:'முகப்பு',browse:'தலைப்பைத் தேடுக'});
  Object.assign(dictionary.en,{nextShort:'Next',exerciseEnd:'End of exercise',textbookFigure:'2025 Tamil Nadu mathematics textbook figure'});
  Object.assign(dictionary.ta,{nextShort:'அடுத்தது',exerciseEnd:'பயிற்சி முடிந்தது',textbookFigure:'2025 தமிழ்நாடு கணிதப் பாடநூல் படம்'});
+ Object.assign(dictionary.en,{
+  trySimilar:'Try a similar question', independentPractice:'Independent practice', backToSolution:'Back to the previous solution',
+  practicePaper:'Try the question on paper.',
+  practiceChoice:'Choose an answer. Use the solution to compare your working.',
+  practiceCorrect:'Correct final answer. Compare your steps with the solution.',
+  practiceIncorrect:'That answer is incorrect. Try again or reveal a hint.',
+  compareSolution:'Compare with solution', practiceSelfCheck:'Compare your steps and final answer with the solution.',
+  showPracticeHint:'Show a hint', nextPracticeHint:'Show the next hint', allPracticeHints:'All hints shown',
+ });
+ Object.assign(dictionary.ta,{
+  trySimilar:'இதேபோன்ற வினாவை முயற்சி செய்க', independentPractice:'தனிப்பயிற்சி', backToSolution:'முந்தைய தீர்வுக்குத் திரும்புக',
+  practicePaper:'வினாவைத் தாளில் செய்து பாருங்கள்.',
+  practiceChoice:'ஒரு விடையைத் தேர்ந்தெடுங்கள். உங்கள் கணக்கீட்டைத் தீர்வுடன் ஒப்பிடுங்கள்.',
+  practiceCorrect:'இறுதி விடை சரி. உங்கள் படிகளைத் தீர்வுடன் ஒப்பிடுங்கள்.',
+  practiceIncorrect:'இந்த விடை சரியில்லை. மீண்டும் முயற்சி செய்யுங்கள் அல்லது குறிப்பைப் பாருங்கள்.',
+  compareSolution:'தீர்வுடன் ஒப்பிடுக', practiceSelfCheck:'உங்கள் படிகளையும் இறுதி விடையையும் தீர்வுடன் ஒப்பிடுங்கள்.',
+  showPracticeHint:'குறிப்பைக் காண்க', nextPracticeHint:'அடுத்த குறிப்பைக் காண்க', allPracticeHints:'அனைத்துக் குறிப்புகளும் காட்டப்பட்டன',
+ });
  // Keep archived practice records byte-for-byte and localize their displayed labels.
  const questionLabel=item=>tr(item.label)
   .replace(/^Triggle Practice ·/, 'Practice ·')
@@ -61,6 +79,14 @@
  let chapterOverview=url.searchParams.has('question')?null:chapterList().find(c=>c.id===url.searchParams.get('chapter'))||null;
  let homeView=!url.searchParams.has('class')&&!url.searchParams.has('question')&&!url.searchParams.has('chapter');
  let classIndex=!homeView&&!url.searchParams.has('question')&&!url.searchParams.has('chapter');
+ const practicePair=sourceId=>grade===10?window.TriggleG10IndependentPractice?.[sourceId]:null;
+ const practiceItem=id=>classes[10].items.find(item=>item.id===id&&item.q?.en&&item.q?.ta);
+ const practiceFromRoute=params=>{
+   const pair=practicePair(params.get('practiceFrom'));
+   return pair?.target===params.get('question') && pair.target===current?.id && practiceItem(pair.source) ? pair : null;
+ };
+ const openPractice=pair=>pair?{pair,hints:0,choice:null,solution:false}:null;
+ let practice=openPractice(practiceFromRoute(url.searchParams));
  const validSections=new Set(['concepts','examples','exercises','quizzes','activities','sources']);
  const requestedSection=url.searchParams.get('section');
  let chapterSection=chapterOverview&&validSections.has(requestedSection)&&(requestedSection!=='examples'||grade===9||grade===10)?requestedSection:null;
@@ -155,7 +181,7 @@
  const labelForGroup=(e)=>e.endsWith('.examples')?(lang==='ta'?'எடுத்துக்காட்டுகள்':'Worked examples'):(e.includes('practice')?ui('practice')+' '+e.split('.')[0]:(e.endsWith('.unit')?ui('unitExercise')+' '+e.split('.')[0]:(lang==='ta'?'பயிற்சி ':'Exercise ')+e));
  function updateUrl(replace=false){
   const u=new URL(location.href);
-  ['class','chapter','question','browse','section','concept'].forEach(k=>u.searchParams.delete(k));
+  ['class','chapter','question','browse','section','concept','practiceFrom'].forEach(k=>u.searchParams.delete(k));
   if(!homeView){
     u.searchParams.set('class',String(grade));
     if(classIndex)u.searchParams.set('browse','chapters');
@@ -165,7 +191,10 @@
         if(chapterSection==='concepts'&&Number.isInteger(conceptIndex))u.searchParams.set('concept',String(conceptIndex));
       }
     }
-    else u.searchParams.set('question',current.id);
+    else {
+      u.searchParams.set('question',current.id);
+      if(practice)u.searchParams.set('practiceFrom',practice.pair.source);
+    }
   }
   try{history[replace?'replaceState':'pushState']({
     grade,home:homeView,index:classIndex,
@@ -174,7 +203,7 @@
   },'',u.pathname+u.search+u.hash)}catch{}
  }
  function remember(){
-   if(homeView||classIndex||chapterOverview)return;
+   if(homeView||classIndex||chapterOverview||practice)return;
    lastByGrade[grade]=current.id;store('triggle.lastByGrade.v119',lastByGrade);
    store('triggle.lastOpened.v1',{grade,questionId:current.id});
  }
@@ -202,13 +231,14 @@
    $('search').value='';updateUrl();render();closeDrawer();resetScroll();
    $('discoveryView').focus({preventScroll:true});
  }
- function selectLesson(item){
-   if(chapterRelease?.open(grade,{question:item.id}))return;
+ function selectLesson(item,pair=null){
+   if(chapterRelease?.open(grade,{question:item.id,practiceFrom:pair?.source}))return;
    const wasQuestion=!homeView&&!classIndex&&!chapterOverview;
-   if(wasQuestion&&item.id===current.id){closeDrawer();return;}
+   if(wasQuestion&&item.id===current.id&&!practice&&!pair){closeDrawer();return;}
    if(chapterOverview)questionOrigin={grade,chapterId:chapterOverview.id,section:chapterSection};
    else if(!wasQuestion)questionOrigin=null;
    homeView=false;classIndex=false;chapterOverview=null;chapterSection=null;conceptIndex=null;current=item;
+   practice=openPractice(pair);
    updateUrl();remember();render();closeDrawer();resetScroll();
    $('lessonCard').focus({preventScroll:true});
  }
@@ -763,11 +793,13 @@
  }
  let renderedFigureItem, renderedFigureLanguage;
  function renderInlineFigure(){
+   const figure=$('inlineFigure');
+   const show=isQuestionFigure(current)&&(!practice||practice.solution||practice.pair.givenFigure);
+   figure.hidden=!show;
+   if(!show)return;
    if(renderedFigureItem===current&&renderedFigureLanguage===lang)return;
    renderedFigureItem=current;
    renderedFigureLanguage=lang;
-   const figure=$('inlineFigure');const yes=isQuestionFigure(current);
-   figure.hidden=!yes; if(!yes)return;
    const generated=window.TriggleG10WorkedExampleFigures?.render({item:current,lang})||
     window.TriggleG9WorkedExampleFigures?.render({item:current,lang})||
     window.TriggleSetVenn?.render(current,lang)||window.TriggleSightlineExercises?.render({item:current,lang});
@@ -780,6 +812,56 @@
    const plottedCaption=$('inlineFigureVisual').querySelector('svg[data-dg-caption]')?.dataset.dgCaption;
    $('inlineFigureCaption').textContent=figSpec?(figureCaption(current,figSpec)||ui('textbookFigure')):
     (plottedCaption??(generated?.caption||(measures+ui('inlineFigureNote'))));
+ }
+ function practiceLink(link,item,label,pair){
+   const href=new URL(location.pathname,location.href);
+   href.searchParams.set('class','10');
+   href.searchParams.set('question',item.id);
+   href.searchParams.set('lang',lang);
+   if(pair)href.searchParams.set('practiceFrom',pair.source);
+   link.href=href.href;
+   link.textContent=ui(label);
+   link.onclick=event=>{
+     if(event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+     event.preventDefault();
+     selectLesson(item,pair);
+     focusReaderSection($(pair?'questionText':'stepsRegion'));
+   };
+ }
+ function appendPracticeHint(hint){
+   const line=document.createElement('li');
+   line.textContent=tr(hint);
+   $('g10PracticeHints').append(line);
+ }
+ function updatePracticeHintButton(){
+   const used=practice.hints;
+   const complete=used===practice.pair.hints.length;
+   $('g10PracticeHint').textContent=ui(complete?'allPracticeHints':used?'nextPracticeHint':'showPracticeHint');
+   $('g10PracticeHint').setAttribute('aria-disabled',String(complete));
+ }
+ function renderIndependentPractice(){
+   const pair=practicePair(current.id);
+   const target=pair&&practiceItem(pair.target);
+   $('g10PracticeEntry').hidden=!!practice||!target;
+   if(target&&!practice)practiceLink($('g10PracticeOpen'),target,'trySimilar',pair);
+   $('g10PracticePanel').hidden=!practice;
+   $('lessonCard').classList.toggle('g10-practice',!!practice);
+   $('stepsRegion').hidden=!!practice&&!practice.solution;
+   if(!practice)return;
+   const selfCheck=practice.pair.response==='self';
+   $('g10PracticeHeading').textContent=ui('independentPractice');
+   $('g10PracticeInstruction').textContent=ui(selfCheck?'practicePaper':'practiceChoice');
+   $('g10PracticeStatus').textContent=selfCheck&&practice.solution?ui('practiceSelfCheck'):'';
+   $('g10PracticeHint').hidden=!practice.pair.hints.length;
+   $('g10PracticeHints').replaceChildren();
+   practice.pair.hints.slice(0,practice.hints).forEach(appendPracticeHint);
+   updatePracticeHintButton();
+   practiceLink($('g10PracticeReturn'),practiceItem(practice.pair.source),'backToSolution');
+   $('quickSolutionAction').setAttribute('aria-expanded',String(practice.solution));
+   if(selfCheck)$('quickSolutionAction').lastElementChild.textContent=ui('compareSolution');
+   $('g9GeometryHint').hidden=true;
+   // A solution illustration may contain worked values. The given figure remains available.
+   if(!practice.solution&&!practice.pair.givenFigure)$('figureBtn').hidden=true;
  }
  function renderText(){
   // Icon-only controls on narrow readers still have full bilingual names.
@@ -810,7 +892,7 @@
     document.body.classList.toggle('g10-ch2-type',grade===10&&String(typographyChapter)==='2');
    $('questionReturn').hidden=true;
    const showingQuestion=!homeView&&!classIndex&&!chapterOverview;
-   if(!showingQuestion)lessonMathObserver?.disconnect();
+   if(!showingQuestion){practice=null;lessonMathObserver?.disconnect()}
    document.body.classList.toggle('g9-math-first',grade===9&&!homeView&&!classIndex);
    if(grade===9&&showingQuestion)$('stepsList').setAttribute('role','list');else $('stepsList').removeAttribute('role');
    $('allChaptersReturn').hidden=true; // Chapters remain accessible through the existing breadcrumb/menu.
@@ -858,6 +940,7 @@
   $('questionPicker').setAttribute('aria-label',$('questionPickerLabel').textContent+' '+$('itemPosition').textContent);
   $('questionTrack').firstElementChild.style.inlineSize=(position/list.length*100)+'%';
   $('quickSolutionAction').lastElementChild.textContent=lang==='ta'?'தீர்வைக் காண்க':'View solution';
+  $('quickSolutionAction').removeAttribute('aria-expanded');
   const workedDisplay=window.TriggleWorkedDisplay?.get(current,lang);
   const questionMath=grade9Presentation(current)?.questionMath||current.questionMath||window.TriggleChapter1Math?.getQuestion?.(current,lang)||(!isGeometryExercise(current)&&window.TriggleG10RemainingMath?.getQuestion?.(current,lang));
   const renderDataTableHtml=dt=>{
@@ -870,26 +953,32 @@
   const ex82TamilPrompt=lang==='ta'&&grade===10&&current.chapter==='8'&&current.exercise==='8.2'&&!!current.q?.ta;
   // Ex8.2 uses its structured Tamil prompt when present, then the exact Tamil text.
   $('questionText').innerHTML=ex82TamilPrompt?math(questionMath?.ta||current.q.ta):(workedDisplay?.question||math(questionMath?.[lang]||current.q?.[lang]||questionMath?.en||tr(current.q)));
-  if(Array.isArray(current.choices)&&typeof current.correctIndex==='number'){
+  if((!practice||practice.pair.response==='mcq')&&Array.isArray(current.choices)&&typeof current.correctIndex==='number'){
     const mcqWrap=document.createElement('div');mcqWrap.className='triggle-mcq-choices';mcqWrap.setAttribute('role','group');
     mcqWrap.setAttribute('aria-label',lang==='ta'?'விருப்பங்களைத் தேர்ந்தெடுக்கவும்':'Choose an option');
     const feedback=document.createElement('p');feedback.className='triggle-mcq-feedback';feedback.setAttribute('role','status');feedback.setAttribute('aria-live','polite');
+    function showChoice(btn,idx,animate){
+      mcqWrap.querySelectorAll('.triggle-mcq-btn').forEach(b=>{b.setAttribute('aria-pressed','false');b.classList.remove('is-correct','is-wrong');});
+      btn.setAttribute('aria-pressed','true');
+      const ok=idx===current.correctIndex;
+      if(animate)window.TriggleFeedback.evaluate(btn,feedback,ok);
+      btn.classList.add(ok?'is-correct':'is-wrong');
+      feedback.textContent=practice?ui(ok?'practiceCorrect':'practiceIncorrect'):
+        ok?(lang==='ta'?'✓ சரியான விடை! கீழே உள்ள தீர்வைப் பார்க்கவும்.':'✓ Correct! See the worked solution below.'):(lang==='ta'?'✗ மீண்டும் முயற்சிக்கவும் அல்லது கீழே உள்ள தீர்வைப் பார்க்கவும்.':'✗ Try again or check the worked solution below.');
+      feedback.className='triggle-mcq-feedback '+(ok?'is-correct':'is-wrong');
+    }
     current.choices.forEach((choice,idx)=>{
       const btn=document.createElement('button');btn.type='button';btn.className='triggle-mcq-btn';
       btn.setAttribute('aria-pressed','false');
       btn.innerHTML=math(choice[lang]||choice.en||'');
       btn.addEventListener('click',()=>{
-        mcqWrap.querySelectorAll('.triggle-mcq-btn').forEach(b=>{b.setAttribute('aria-pressed','false');b.classList.remove('is-correct','is-wrong');});
-        btn.setAttribute('aria-pressed','true');
-        const ok=idx===current.correctIndex;
-        window.TriggleFeedback.evaluate(btn,feedback,ok);
-        btn.classList.add(ok?'is-correct':'is-wrong');
-        feedback.textContent=ok?(lang==='ta'?'✓ சரியான விடை! கீழே உள்ள தீர்வைப் பார்க்கவும்.':'✓ Correct! See the worked solution below.'):(lang==='ta'?'✗ மீண்டும் முயற்சிக்கவும் அல்லது கீழே உள்ள தீர்வைப் பார்க்கவும்.':'✗ Try again or check the worked solution below.');
-        feedback.className='triggle-mcq-feedback '+(ok?'is-correct':'is-wrong');
+        if(practice)practice.choice=idx;
+        showChoice(btn,idx,true);
       });
       mcqWrap.append(btn);
     });
     $('questionText').append(mcqWrap,feedback);
+    if(practice?.choice!=null)showChoice(mcqWrap.children[practice.choice],practice.choice,false);
   }
   if(current.dataTable){
     const tableHtml=renderDataTableHtml(current.dataTable);
@@ -980,6 +1069,7 @@
   $('previous').innerHTML=icon('previous')+'<span>'+esc(ui('previous'))+'</span>';
   $('next').innerHTML='<span>'+esc(ui(exerciseEnd?'exerciseEnd':'nextShort'))+'</span>'+icon(exerciseEnd?'check':'next');
   renderSteps(workedDisplay);
+  renderIndependentPractice();
   const difficulty=window.TriggleDifficulty?.get(current);
   const indicator=$('difficultyIndicator');
   const difficultyLabels=lang==='ta'?
@@ -1106,8 +1196,8 @@
   caption.textContent=coordinatePlot?(coordinatePlot.dataset.dgCaption??graphic.caption):'';
   caption.hidden=!caption.textContent;
   // Keep the final answer available for comparison while viewing the figure.
-  $('diagramCompare').hidden=isG9GeometryExercise(current);
-  $('diagramCompareAnswer').innerHTML=$('answerText').innerHTML;
+  $('diagramCompare').hidden=isG9GeometryExercise(current)||!!practice&&!practice.solution;
+  $('diagramCompareAnswer').innerHTML=practice&&!practice.solution?'':$('answerText').innerHTML;
   $('diagramCompareLabel').textContent=ui('finalAnswer');
   figureOpener=event?.currentTarget||document.activeElement;
   $('figureDialog').showModal();
@@ -1126,7 +1216,23 @@
    element.focus({preventScroll:true});
  };
  $('questionPicker').onclick=e=>openPath('question',e.currentTarget);
- $('quickSolutionAction').onclick=()=>focusReaderSection($('stepsRegion'));
+ $('quickSolutionAction').onclick=()=>{
+   if(practice&&!practice.solution){
+     practice.solution=true;
+     renderInlineFigure();
+     $('figureBtn').hidden=!$('inlineFigure').hidden||!hasUsefulFigure(current);
+     renderIndependentPractice();
+     observeLessonMath();
+   }
+   focusReaderSection($('stepsRegion'));
+ };
+ $('g10PracticeHint').onclick=()=>{
+   const hint=practice?.pair.hints[practice.hints];
+   if(!hint)return;
+   practice.hints++;
+   appendPracticeHint(hint);
+   updatePracticeHintButton();
+ };
  $('allChaptersButton').onclick=()=>changeGrade(grade);
  $('markDone').onclick=()=>{if(completed.has(current.id))completed.delete(current.id);else completed.add(current.id);store('triggle.learned.v119',[...completed]);render()};
  $('homeBtn').onclick=e=>{e.preventDefault();goHome()};
@@ -1163,7 +1269,9 @@
   if(e.target.matches('input,textarea,select,button')||e.target.closest('.triggle-tex,.triggle-table-wrap')||$('figureDialog').open||chapterOverview||drawerOpen||e.altKey||e.metaKey||e.ctrlKey)return;
   if(e.key==='ArrowRight'){e.preventDefault();navMove(1)}else if(e.key==='ArrowLeft'){e.preventDefault();navMove(-1)}
  });
- window.addEventListener('popstate',()=>{let p=new URL(location.href).searchParams;if(androidRelease?.isExcludedRoute(new URL(location.href))){history.replaceState(null,'',androidRelease.homeUrl(new URL(location.href),location.href));p=new URL(location.href).searchParams;}else if(restrictedRoute(p)){history.replaceState(null,'',location.pathname);p=new URL(location.href).searchParams;}const g=Number(p.get('class'));grade=publicGrade(g)&&classes[g]?g:9;current=classes[grade].items.find(x=>x.id===p.get('question'))||classes[grade].items.find(x=>x.id===lastByGrade[grade])||classes[grade].items[0];homeView=!p.has('class')&&!p.has('chapter')&&!p.has('question');classIndex=!homeView&&!p.has('chapter')&&!p.has('question');chapterOverview=p.has('question')?null:chapterList().find(c=>c.id===p.get('chapter'))||null;chapterSection=chapterOverview&&validSections.has(p.get('section'))?p.get('section'):null;conceptIndex=chapterSection==='concepts'&&/^\d+$/.test(p.get('concept')||'')?Number(p.get('concept')):null;$('search').value='';render();closeDrawer();resetScroll()});
+ window.addEventListener('popstate',()=>{let p=new URL(location.href).searchParams;if(androidRelease?.isExcludedRoute(new URL(location.href))){history.replaceState(null,'',androidRelease.homeUrl(new URL(location.href),location.href));p=new URL(location.href).searchParams;}else if(restrictedRoute(p)){history.replaceState(null,'',location.pathname);p=new URL(location.href).searchParams;}const g=Number(p.get('class'));grade=publicGrade(g)&&classes[g]?g:9;current=classes[grade].items.find(x=>x.id===p.get('question'))||classes[grade].items.find(x=>x.id===lastByGrade[grade])||classes[grade].items[0];homeView=!p.has('class')&&!p.has('chapter')&&!p.has('question');classIndex=!homeView&&!p.has('chapter')&&!p.has('question');chapterOverview=p.has('question')?null:chapterList().find(c=>c.id===p.get('chapter'))||null;chapterSection=chapterOverview&&validSections.has(p.get('section'))?p.get('section'):null;conceptIndex=chapterSection==='concepts'&&/^\d+$/.test(p.get('concept')||'')?Number(p.get('concept')):null;
+  practice=openPractice(practiceFromRoute(p));
+  $('search').value='';render();closeDrawer();resetScroll()});
  mobile.addEventListener('change',syncDrawer);remember();updateUrl(true);render();
  document.querySelector('.app-shell').inert=false;
  $('classDock').inert=false;

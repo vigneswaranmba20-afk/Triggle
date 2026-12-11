@@ -1,0 +1,38 @@
+#g10PracticeEntry[hidden], #g10PracticePanel[hidden],
+#lessonCard.g10-practice > #stepsRegion[hidden] { display: none !important; }
+
+.g10-practice-panel, .g10-practice-entry {
+  margin-block: .85rem;
+  padding-block: .65rem;
+  border-block-start: 1px solid var(--bond-border);
+}
+
+.g10-practice-panel { order: 6; }
+.g10-practice-entry { order: 8; }
+.g10-practice-panel p { margin: .4rem 0; overflow-wrap: anywhere; }
+.g10-practice-panel p:empty, .g10-practice-panel ol:empty { margin: 0; }
+.g10-practice-panel h2 { margin: 0; font-size: 1.05em; line-height: 1.5; }
+.g10-practice-panel ol { padding-inline-start: 1.5em; }
+.g10-practice-panel li + li { margin-block-start: .45em; }
+.g10-practice-panel li { overflow-wrap: anywhere; }
+
+.g10-practice-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+  padding: .3rem .55rem;
+  border: 1px solid var(--bond-border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-navigation);
+  font: inherit;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  text-align: start;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.g10-practice-action:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.g10-practice-action[aria-disabled="true"] { text-decoration: none; cursor: default; }
