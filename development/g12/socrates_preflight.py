@@ -342,6 +342,7 @@ def main():
     parser.add_argument("--workers", type=int, choices=(1,2,3), default=3)
     parser.add_argument("--syntax-only", action="store_true")
     parser.add_argument("--from-plan", action="store_true")
+    parser.add_argument("--shard", metavar="INDEX/COUNT", help="One partition of the full planned route inventory")
     parser.add_argument("--build", type=Path)
     capture_root = os.environ.get("G12_SCREENSHOTS")
     parser.add_argument("--screenshots", type=Path,
@@ -368,6 +369,14 @@ def main():
             for group in args.exercise))
     else:
         ids = sorted(data)
+    if args.shard:
+        assert args.from_plan and not planned, "Only the full CI inventory can be partitioned"
+        index, count = map(int, args.shard.split("/"))
+        assert 1 <= index <= count <= len(ids), "Invalid SOCRATES shard"
+        start_index = len(ids) * (index - 1) // count
+        end_index = len(ids) * index // count
+        ids = ids[start_index:end_index]
+        print(f"SOCRATES shard {index}/{count}: {len(ids)} routes ({ids[0]} to {ids[-1]})", flush=True)
     assert ids and all(rid in registry and rid in data for rid in ids), "Missing or unknown scoped route"
     timed("independent chapter mathematics", lambda:math_checks(ids,registry))
     def verify(build):
