@@ -127,7 +127,8 @@ async function checkPair(page, base, pair, lang, enlarged = false) {
     const table = page.locator('#questionText table');
     await table.waitFor();
     const measures = await table.locator('tbody tr').evaluateAll(rows =>
-      rows.map(row => [...row.cells].slice(1).map(cell => cell.textContent.trim())));
+      rows.map(row => [...row.cells].slice(1).map(cell =>
+        (cell.querySelector('annotation') || cell).textContent.trim())));
     assert.deepEqual(measures, [['56', '12'], ['65', '14'], ['60', '10']], tag);
   }
   assert.equal(await page.locator('#stepsRegion').isVisible(), false, `${tag} solution hidden`);
