@@ -662,7 +662,9 @@
   $('stepCount').textContent=lang==='ta'?all.length+' படிகள்':all.length+' steps';
   $('lessonCard').classList.toggle('many-steps',all.length>3);
   if(socratesRecord){
+   const visual=window.TriggleG10SolutionVisuals?.lookup(current.id);
    socrates.mount({record:socratesRecord,region:$('stepsRegion'),list:$('stepsList'),lang,steps:all,
+    visual,mountVisual:stage=>mountSolutionVisual(stage,visual),
     buildStep,appendAnswer:rows=>appendFinalStep(rows,socratesRecord.answerMath?answerMath?.fallback||localizedAnswer:localizedAnswer),onModeChange:()=>{
      window.dispatchEvent(new CustomEvent('triggle:solutionchange',{detail:{item:current,lang,grade}}));
      lessonMathObserver?.disconnect();
@@ -748,8 +750,8 @@
   const alt=figureOverride(item)?.description||tr(spec?.alt)||questionLabel(item)+' textbook figure';
   return '<img src="'+esc(encodeURI(spec?.src||''))+'" alt="'+esc(alt)+'" style="display:block;max-width:100%;max-height:'+maxHeight+'vh;width:auto;height:auto;margin:auto;object-fit:contain">';
  }
- function mountFigure(container,markup,item){
-  if(window.TriggleCoordinateFigures?.mount(container,item.id,figureOverride(item)?.description||tr(item.figureAlt),lang)){
+ function mountFigure(container,markup,item,options){
+  if(window.TriggleCoordinateFigures?.mount(container,item.id,figureOverride(item)?.description||tr(item.figureAlt),lang,options)){
    if(markup&&isWorkedExample(item))container.insertAdjacentHTML('afterbegin',markup);
    return;
   }
@@ -1027,20 +1029,77 @@
    $('browseBtn').focus({preventScroll:true});
  }
  let figureOpener;
- function showDiagram(event){
-  if(!hasUsefulFigure(current))return;
-  const context={item:current,lang,renderText:tr};
+ function lessonDiagram(context,maxHeight,solutionVisual){
+  if(solutionVisual?.model)return window.TriggleG10SolutionVisuals.render(solutionVisual.model,lang);
   const figSpec=resolveFigureSpec(current);
-  let graphic=figSpec?{html:textbookFigureImage(current,78),caption:figureCaption(current,figSpec)||ui('textbookFigure')}:
+  let graphic=figSpec?{html:textbookFigureImage(current,maxHeight),caption:figureCaption(current,figSpec)||ui('textbookFigure')}:
    (window.TriggleG10WorkedExampleFigures?.render(context)||window.TriggleG9WorkedExampleFigures?.render(context)||
     window.TriggleSetVenn?.render(current,lang)||
     window.TriggleSightlineExercises?.render(context)||window.TriggleConcept?.render(context));
   if(!graphic){let svg='';if(current.diagram&&typeof current.diagram==='object')svg=window.TriggleDraw.drawClassic({demo:current.diagram,ref:questionLabel(current),title:tr(current.title)});else svg=window.TriggleDraw.drawSimple(current.diagram||'identity');graphic={html:svg,caption:lang==='ta'?'படம் விளக்கத்திற்காக மட்டுமே; அளவுப்படி இல்லாமல் இருக்கலாம்.':'Original conceptual illustration; not necessarily drawn to scale.'}}
-  mountFigure($('diagramContent'),graphic.html,current);
+  return graphic;
+ }
+ function renderLessonDiagram(host,graphic,options){
+  mountFigure(host,graphic.html,current,options);
   if(current.geometryConstruction) {
-   window.TriggleGeometryConstruction.mount($('diagramContent'),current.geometryConstruction,current.steps,lang);
+   window.TriggleGeometryConstruction.mount(host,current.geometryConstruction,current.steps,lang);
   }
-  localizeInlineSvg($('diagramContent'),current);
+  localizeInlineSvg(host,current);
+ }
+ function mountSolutionVisual(stage,visual){
+  const context={item:current,lang,renderText:tr};
+  if(!visual.model&&!hasUsefulFigure(current))return;
+  const graphic=lessonDiagram(context,52,visual);
+  if(!graphic)return;
+  const figure=document.createElement('figure');
+  figure.className='g10-solution-figure';
+  figure.dataset.figureRef=visual.model||current.id;
+  const host=document.createElement('div');
+  host.className='g10-solution-graphic';
+  figure.append(host);
+  const label=document.createElement('figcaption');
+  const copy=document.createElement('span');
+  const expand=document.createElement('button');
+  expand.type='button';
+  expand.className='g10-solution-expand';
+  expand.textContent=ui('expandFigure');
+  expand.setAttribute('aria-haspopup','dialog');
+  expand.setAttribute('aria-controls','figureDialog');
+  expand.addEventListener('click',event=>showDiagram(event,visual));
+  label.append(copy,expand);
+  figure.append(label);
+  stage.insertBefore(figure,stage.querySelector('.g10-socrates-working'));
+  renderLessonDiagram(host,graphic,{solution:true});
+  const original=host.querySelector('img');
+  if(original&&visual.views){
+   host.classList.add('g10-solution-branches');
+   host.replaceChildren(...visual.views.map((view,index)=>{
+    const image=original.cloneNode();
+    const first=index+1;
+    const remaining=visual.views.map((_,i)=>i+1).filter(value=>value!==first).join(', ');
+    image.removeAttribute('style');
+    image.src=original.src+'#svgView(viewBox('+view.join(',')+'))';
+    image.alt=(lang==='ta'?'முதல் தேர்வு ':'First choice ')+first+' → '+remaining;
+    image.width=view[2];
+    image.height=view[3];
+    return image;
+   }));
+  }
+  copy.textContent=host.querySelector('[data-dg-caption]')?.dataset.dgCaption||graphic.caption;
+  function markUnavailable(){
+   figure.dataset.figureError='true';
+   figure.hidden=true;
+  }
+  if(!host.querySelector('svg,img,canvas,table'))markUnavailable();
+  host.addEventListener('error',event=>{if(event.target.tagName==='IMG')markUnavailable()},true);
+ }
+ function showDiagram(event,solutionVisual){
+  if(!solutionVisual?.model&&!hasUsefulFigure(current))return;
+  const context={item:current,lang,renderText:tr};
+  const figSpec=resolveFigureSpec(current);
+  const graphic=lessonDiagram(context,78,solutionVisual);
+  if(!graphic)return;
+  renderLessonDiagram($('diagramContent'),graphic);
   const coordinatePlot=$('diagramContent').querySelector('.diagramguard-coordinate');
   $('visualTitle').textContent=coordinatePlot?ui('diagram'):figSpec?graphic.caption:tr(current.title);
   const caption=$('coordinateFigureCaption');

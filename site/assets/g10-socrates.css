@@ -23,6 +23,20 @@
   margin-inline-start: 0 !important;
 }
 .g10-socrates .vp-key-note { border-top: 1px solid var(--bond-border); padding: .65rem 0 .1rem; color: var(--text-secondary); font-size: .79rem; line-height: 1.5; list-style: none; }
+.g10-solution-figure { margin: .65rem auto .8rem; max-width: 39rem; min-width: 0; }
+.g10-solution-figure[hidden] { display: none; }
+.g10-solution-graphic { display: grid; justify-items: center; gap: .5rem; min-width: 0; }
+.g10-solution-graphic > * { max-width: 100%; min-width: 0; }
+.g10-solution-graphic :is(.diagram-wrap,.diagramguard-figure) { width: 100%; margin: 0; }
+.g10-solution-graphic svg { display: block; max-width: 100%; height: auto; margin-inline: auto; }
+.g10-solution-graphic .g10-solution-number-line { width: 100%; max-width: 29rem; }
+.g10-solution-branches img { width: 100%; height: auto; }
+@media (min-width: 650px) {
+  .g10-solution-branches { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+.g10-solution-figure figcaption { display: flex; align-items: center; gap: .25rem .6rem; flex-wrap: wrap; color: var(--text-secondary); font-size: .83rem; }
+.g10-solution-figure figcaption span { flex: 1 1 12rem; min-width: 0; overflow-wrap: anywhere; }
+.g10-solution-expand { min-height: 44px; border: 0; background: transparent; padding: .3rem; color: var(--text-navigation); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
 @media (max-width: 355px) {
   .g10-socrates .vp-stage h3 { font-size: .92rem; }
   .g10-socrates .vp-mark { font-size: .72rem; }

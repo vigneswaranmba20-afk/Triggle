@@ -93,10 +93,12 @@ async function compareChapters(browser, authored, staged) {
         current:window.TRIGGLE_CLASSES[grade].items.find(item=>item.id===id)?.steps?.length,
         other:window.TRIGGLE_CLASSES[grade].items.some(item=>item.chapter!==window.TRIGGLE_CLASSES[grade].items.find(item=>item.id===id)?.chapter&&!Object.hasOwn(item,'steps')),
         socratesChapters:Object.keys(window).filter(key=>/^TriggleG10SocratesChapter\d+$/.test(key)),
+        solutionVisuals:!!window.TriggleG10SolutionVisuals,
       }),{grade,id:item.id});
       assert.equal(projected.chapter,chapter.id);
       assert(projected.current&&projected.other,'Expected complete chapter and lightweight directory records');
       assert.deepEqual(projected.socratesChapters,grade===10?['TriggleG10SocratesChapter'+chapter.number]:[],chapter.id+' SOCRATES data scope');
+      assert.equal(projected.solutionVisuals,grade===10,chapter.id+' solution visual engine scope');
       const records = page=>page.evaluate(({grade,id})=>{
         const chapters=window.TRIGGLE_CURRICULUM.grades.find(item=>item.grade===grade).chapters;
         return window.TRIGGLE_CLASSES[grade].items.filter(item=>{
@@ -179,11 +181,20 @@ async function navigateOffline(browser, base) {
     await details.click();
     assert.equal(await details.getAttribute('aria-pressed'),'true');
     assert(await page.locator('#stepsList [data-solution-stage="verify"]').isVisible());
+    const solutionPlot=page.locator('#stepsList .g10-solution-figure svg.diagramguard-coordinate[data-dg-ready]');
+    await solutionPlot.waitFor();
+    assert.equal(await solutionPlot.locator('[data-dg-point]').count(),8);
     assert.equal(await page.locator('#stepsList .math-fallback').count(),0);
     const exam=page.locator('#stepsRegion button[data-mode="exam"]');
     await exam.click();
     assert.equal(await exam.getAttribute('aria-pressed'),'true');
     assert(await page.locator('#stepsList .vp-mark').first().isVisible());
+    await solutionPlot.waitFor();
+    const solutionExpand=page.locator('#stepsList .g10-solution-expand');
+    await solutionExpand.click();
+    assert(await page.locator('#figureDialog').isVisible());
+    await page.keyboard.press('Escape');
+    await page.waitForFunction(()=>document.activeElement?.matches('#stepsList .g10-solution-expand'));
     await page.locator('#inlineFigureVisual svg.diagramguard-coordinate[data-dg-ready]').waitFor();
     await page.locator('#inlineFigureOpen').click();
     const coordinateFigure = page.locator('#figureDialog svg.diagramguard-coordinate[data-dg-ready]');
