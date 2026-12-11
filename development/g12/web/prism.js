@@ -20,7 +20,6 @@ window.PrismLessons = (() => {
   }));
   const byId = new Map(rows.map(row=>[row.id,row]));
   const routes = Object.freeze({
-    'chapter-1': {primary:'rank-geometry', extra:[]},
     'lab-7': {primary:'rank-geometry', extra:[]},
     'chapter-2': {primary:null, extra:['001','002','003','004','005']},
     'complex-lab-0': {primary:'005', extra:['001','002','003']},
@@ -257,7 +256,7 @@ window.PrismLessons = (() => {
       if(config.extra.length)section.append(lessonList());
     }
     section.append(stage);
-    if(route==='chapter-1'||route==='chapter-2'){
+    if(route==='chapter-2'){
       const target=root.querySelector('.chapter-block h2.section');
       if(target)target.before(section);else root.append(section);
     }else root.append(section);

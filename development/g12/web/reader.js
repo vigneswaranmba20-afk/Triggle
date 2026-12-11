@@ -622,7 +622,6 @@ function chapterView(ch){
     ch===1?renderChapter1Block():ch===2?renderChapter2Block():renderExerciseChapter(ch)
   );
   window.InfinityReview?.chapterLinks(ch);
-  if(ch===1)window.PrismLessons?.mount(root,'chapter-1',lang);
   if(ch===2&&!window.PrismFusion)window.PrismLessons?.mount(root,'chapter-2',lang);
 }
 
