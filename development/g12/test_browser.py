@@ -40,6 +40,66 @@ def check_changed_difficulty(page, url):
     print(f'PASS all {len(changed)} changed difficulty labels in English and Tamil', flush=True)
 
 
+def check_rank_video(browser, url):
+    """Check the new Chapter 1 entry in the same build that students receive."""
+    src = 'https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch1/PRISM_G12_Rank_and_Geometry.mp4'
+    ctx = browser.new_context(is_mobile=True, has_touch=True, service_workers='block')
+    page = ctx.new_page()
+    requests, errors = [], []
+    ctx.route(src, lambda route: (requests.append(route.request.url), route.abort()))
+    page.on('pageerror', lambda error: errors.append(str(error)))
+    try:
+        for width in (320, 390):
+            page.set_viewport_size({'width': width, 'height': 844})
+            for lang in ('en', 'ta'):
+                for route in ('chapter-1', 'lab-7'):
+                    requests.clear()
+                    page.goto(f'{url}?lang={lang}#{route}')
+                    expect(page.locator('main')).to_have_attribute('data-route', route)
+                    expect(page.locator('html')).to_have_attribute('lang', lang)
+                    panel = page.locator(f'[data-prism="{route}"]')
+                    expect(panel).to_have_count(1)
+                    button = panel.locator('[data-lesson="rank-geometry"]')
+                    expect(button).to_be_visible()
+                    expect(button).to_contain_text('Rank and Geometry')
+                    expect(button).to_contain_text('1:43')
+                    expect(button).to_contain_text('English' if lang == 'en' else 'ஆங்கிலம்')
+                    expect(panel.locator('video')).to_have_count(0)
+                    assert not requests, 'Opening a chapter or concept must not fetch video'
+                    if route == 'chapter-1':
+                        assert panel.evaluate('e => Boolean(e.compareDocumentPosition(document.querySelector(".chapter-block h2.section")) & Node.DOCUMENT_POSITION_FOLLOWING)')
+                    button.tap()
+                    video = panel.locator('video')
+                    expect(video).to_be_visible()
+                    expect(video).to_have_attribute('src', src)
+                    assert video.evaluate('v => v.controls && v.playsInline && v.paused && !v.autoplay && v.preload === "none"')
+                    panel.locator('.prism-speed select').select_option('1.5')
+                    assert video.evaluate('v => v.playbackRate') == 1.5
+                    check(page)
+                    page.evaluate('window.previousRankVideo = document.querySelector(".prism-video")')
+                    panel.locator('.prism-close').tap()
+                    expect(video).to_have_count(0)
+                    expect(button).to_have_attribute('aria-expanded', 'false')
+                    expect(button).to_be_focused()
+                    assert page.evaluate('previousRankVideo.paused && !previousRankVideo.getAttribute("src")')
+                    button.tap()
+                    page.evaluate('window.previousRankVideo = document.querySelector(".prism-video")')
+                    page.locator('#language').tap()
+                    expect(page.locator('html')).to_have_attribute('lang', 'ta' if lang == 'en' else 'en')
+                    expect(page.locator('.prism-video')).to_have_count(0)
+                    assert page.evaluate('previousRankVideo.paused && !previousRankVideo.getAttribute("src")')
+        page.goto(url + '?lang=en#lab-7')
+        page.locator('[data-lesson="rank-geometry"]').tap()
+        page.evaluate('window.previousRankVideo = document.querySelector(".prism-video"); location.hash = "lab-6"')
+        expect(page.locator('main')).to_have_attribute('data-route', 'lab-6')
+        expect(page.locator('[data-prism]')).to_have_count(0)
+        assert page.evaluate('previousRankVideo.paused && !previousRankVideo.getAttribute("src")')
+        assert not errors, errors
+        print('PASS Rank and Geometry: chapter/concept entry, bilingual mobile controls, no autoplay, close and navigation cleanup', flush=True)
+    finally:
+        ctx.close()
+
+
 def run(build,shots):
     server=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Silent,directory=str(build)))
     threading.Thread(target=server.serve_forever,daemon=True).start()
@@ -182,7 +242,9 @@ def run(build,shots):
             assert p.locator('.lab-output .katex').count()>0
             ctx.set_offline(False);assert not errors,errors;assert not external,external
             print('PASS offline reload, cached math lab, no external requests or runtime errors',flush=True)
-            ctx.close();browser.close()
+            ctx.close()
+            check_rank_video(browser, url)
+            browser.close()
     finally:server.shutdown();server.server_close()
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('build',type=Path);parser.add_argument('screenshots',type=Path)

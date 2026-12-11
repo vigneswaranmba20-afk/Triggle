@@ -1,8 +1,7 @@
 'use strict';
-/* PRISM Ascension v1: five owner-narrated, SHA-pinned Grade 12 lesson previews.
- * Release candidate: all five R2 object hashes verified, owner confirmed public 004 playback.
- * Merge and deployment remain subject to the mandatory quality gate and focused browser checks.
- * Review explicitly with ?prism-preview=1. No change to the rest of the curriculum.
+/* PRISM: approved Grade 12 visual lessons with verified R2 object hashes.
+ * Media loads only when a student opens its existing lesson player.
+ * Publication remains subject to the quality gate and focused browser checks.
  */
 window.PrismLessons = (() => {
   const RELEASED = true;
@@ -14,8 +13,15 @@ window.PrismLessons = (() => {
     ['004','Complex numbers and vector addition','2:25','c37782e2acb3abef04317fa4981131ded5468519f5aa27e15f14898017e8e4a4'],
     ['005','The magic of multiplying by i','2:46','467d0b9b14f247881b041f4f9ecc455ed0fb72c3d23e9dd6706ee7faed6b0b44']
   ].map(([id,title,duration,sha])=>Object.freeze({id,title,duration,sha,src:BASE+'prism-'+id+'-'+sha+'.mp4'}));
+  rows.push(Object.freeze({
+    id:'rank-geometry',title:'Rank and Geometry',duration:'1:43',
+    sha:'3207fd3e8a840540a8f4a54d16568019a1b04c1cedd3e18941951c641d87beec',
+    src:'https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch1/PRISM_G12_Rank_and_Geometry.mp4'
+  }));
   const byId = new Map(rows.map(row=>[row.id,row]));
   const routes = Object.freeze({
+    'chapter-1': {primary:'rank-geometry', extra:[]},
+    'lab-7': {primary:'rank-geometry', extra:[]},
     'chapter-2': {primary:null, extra:['001','002','003','004','005']},
     'complex-lab-0': {primary:'005', extra:['001','002','003']},
     'complex-lab-1': {primary:'004', extra:['001','002','003']}
@@ -251,7 +257,7 @@ window.PrismLessons = (() => {
       if(config.extra.length)section.append(lessonList());
     }
     section.append(stage);
-    if(route==='chapter-2'){
+    if(route==='chapter-1'||route==='chapter-2'){
       const target=root.querySelector('.chapter-block h2.section');
       if(target)target.before(section);else root.append(section);
     }else root.append(section);
