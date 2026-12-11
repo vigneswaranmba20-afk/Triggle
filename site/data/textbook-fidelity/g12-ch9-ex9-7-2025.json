@@ -15,8 +15,8 @@
       "taPage": 127,
       "prompt": [
         {
-          "en": "Evaluate the following.",
-          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "en": "Evaluate the following",
+          "ta": "பின்வருவனவற்றை மதிப்பிடுக :",
           "math": [
             "\\int_0^\\infty x^5e^{-3x}\\,dx"
           ]
@@ -28,8 +28,8 @@
       "taPage": 127,
       "prompt": [
         {
-          "en": "Evaluate the following.",
-          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "en": "Evaluate the following",
+          "ta": "பின்வருவனவற்றை மதிப்பிடுக :",
           "math": [
             "\\int_0^{\\pi/2}\\dfrac{e^{-\\tan x}}{\\cos^6x}\\,dx"
           ]
@@ -41,12 +41,9 @@
       "taPage": 127,
       "prompt": [
         {
-          "en": "Find «\\alpha» under the given conditions.",
-          "ta": "கொடுத்த நிபந்தனைகளுக்கு «\\alpha»-இன் மதிப்பைக் காண்க.",
-          "math": [
-            "\\int_0^\\infty e^{-\\alpha x^2}x^3\\,dx=32",
-            "\\alpha>0"
-          ]
+          "en": "If «\\int_0^\\infty e^{-\\alpha x^2}x^3\\,dx=32,\\quad \\alpha>0,» find «\\alpha»",
+          "ta": "«\\int_0^\\infty e^{-\\alpha x^2}x^3\\,dx=32,\\quad \\alpha>0,» எனில் «\\alpha» -ன் மதிப்பைக் காண்க.",
+          "math": []
         }
       ]
     }

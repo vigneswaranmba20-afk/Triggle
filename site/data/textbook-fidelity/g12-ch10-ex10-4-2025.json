@@ -15,11 +15,14 @@
       "taPage": 166,
       "prompt": [
         {
-          "en": "Show that the stated expression is a solution of the corresponding differential equation.",
-          "ta": "கொடுத்த கோவை அதற்கெதிரே உள்ள வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக் காட்டுக.",
-          "math": [
-            "y=2x^2,\\quad xy^{\\prime}=2y"
-          ]
+          "en": "Show that each of the following expressions is a solution of the corresponding given differential equation.",
+          "ta": "பின்வரும் சமன்பாடுகள் ஒவ்வொன்றும் அவற்றிற்கெதிரே கொடுக்கப்பட்டுள்ள வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக்காட்டுக.",
+          "math": []
+        },
+        {
+          "en": "(i) «y=2x^2\\ ;\\ xy'=2y»",
+          "ta": "(i) «y=2x^2\\ ;\\ xy'=2y»",
+          "math": []
         }
       ]
     },
@@ -28,12 +31,14 @@
       "taPage": 166,
       "prompt": [
         {
-          "en": "Show that the stated expression is a solution of the corresponding differential equation.",
-          "ta": "கொடுத்த கோவை அதற்கெதிரே உள்ள வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக் காட்டுக.",
-          "math": [
-            "y=ae^x+be^{-x}",
-            "y^{\\prime\\prime}-y=0"
-          ]
+          "en": "Show that each of the following expressions is a solution of the corresponding given differential equation.",
+          "ta": "பின்வரும் சமன்பாடுகள் ஒவ்வொன்றும் அவற்றிற்கெதிரே கொடுக்கப்பட்டுள்ள வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக்காட்டுக.",
+          "math": []
+        },
+        {
+          "en": "(ii) «y=ae^x+be^{-x}\\ ;\\ y''-y=0»",
+          "ta": "(ii) «y=ae^x+be^{-x}\\ ;\\ y''-y=0»",
+          "math": []
         }
       ]
     },
@@ -42,11 +47,14 @@
       "taPage": 166,
       "prompt": [
         {
-          "en": "Find the values of «m» for which «y=e^{mx}» solves the given differential equation.",
-          "ta": "«y=e^{mx}» கொடுத்த வகைக்கெழுச் சமன்பாட்டிற்குத் தீர்வாக அமையுமாறு «m»-இன் மதிப்புகளைக் காண்க.",
-          "math": [
-            "y^{\\prime}+2y=0"
-          ]
+          "en": "Find value of «m» so that the function «y=e^{mx}» is a solution of the given differential equation.",
+          "ta": "«y=e^{mx}» எனும் சார்பு கொடுக்கப்பட்ட வகைக்கெழுச் சமன்பாட்டிற்குத் தீர்வாக அமையுமாறு «m»-ன் மதிப்புகளைக் காண்க.",
+          "math": []
+        },
+        {
+          "en": "(i) «y'+2y=0»",
+          "ta": "(i) «y'+2y=0»",
+          "math": []
         }
       ]
     },
@@ -55,11 +63,14 @@
       "taPage": 166,
       "prompt": [
         {
-          "en": "Find the values of «m» for which «y=e^{mx}» solves the given differential equation.",
-          "ta": "«y=e^{mx}» கொடுத்த வகைக்கெழுச் சமன்பாட்டிற்குத் தீர்வாக அமையுமாறு «m»-இன் மதிப்புகளைக் காண்க.",
-          "math": [
-            "y^{\\prime\\prime}-5y^{\\prime}+6y=0"
-          ]
+          "en": "Find value of «m» so that the function «y=e^{mx}» is a solution of the given differential equation.",
+          "ta": "«y=e^{mx}» எனும் சார்பு கொடுக்கப்பட்ட வகைக்கெழுச் சமன்பாட்டிற்குத் தீர்வாக அமையுமாறு «m»-ன் மதிப்புகளைக் காண்க.",
+          "math": []
+        },
+        {
+          "en": "(ii) «y''-5y'+6y=0»",
+          "ta": "(ii) «y''-5y'+6y=0»",
+          "math": []
         }
       ]
     },
@@ -68,23 +79,21 @@
       "taPage": 166,
       "prompt": [
         {
-          "en": "The tangent slope at any point on a curve is the reciprocal of four times the ordinate. The curve passes through «(2,5)». Find its equation.",
-          "ta": "வளைவரையின் எந்தப் புள்ளியிலும் தொடுகோட்டுச் சாய்வு அதன் y-ஆயத்தொலைவின் நான்கு மடங்கின் தலைகீழி. வளைவரை «(2,5)» வழியாகச் செல்கிறது. அதன் சமன்பாட்டைக் காண்க.",
+          "en": "The slope of the tangent to the curve at any point is the reciprocal of four times the ordinate at that point. The curve passes through «(2,5)». Find the equation of the curve.",
+          "ta": "ஏதேனும் ஒரு புள்ளியில் ஒரு வளைவரையின் தொடுகோட்டின் சாய்வு, அப்புள்ளியின் y அச்சுத் தொலைவின் 4 மடங்கின் தலைகீழியாகும். மேலும் வளைவரை «(2,5)» எனும் புள்ளி வழியாகச் செல்கிறது எனில், வளைவரையின் சமன்பாட்டைக் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "English specifies the ordinate, and both printed answer keys give 2y² = x + 48. The Tamil phrase “y அச்சுத் தொலைவு” can also be read as distance from the y-axis. Under that literal reading the curve through (2,5) is y = 5 + (1/4) ln(x/2) on x > 0."
     },
     "4": {
       "enPage": 157,
       "taPage": 166,
       "prompt": [
         {
-          "en": "Show that the stated expression is a solution of the corresponding differential equation.",
-          "ta": "கொடுத்த கோவை அதற்கெதிரே உள்ள வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக் காட்டுக.",
-          "math": [
-            "y=e^{-x}+mx+n",
-            "e^x\\dfrac{d^2y}{dx^2}-1=0"
-          ]
+          "en": "Show that «y=e^{-x}+mx+n» is a solution of the differential equation «e^x\\left(\\frac{d^2y}{dx^2}\\right)-1=0».",
+          "ta": "«y=e^{-x}+mx+n» என்பது «e^x\\left(\\frac{d^2y}{dx^2}\\right)-1=0» எனும் வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக்காட்டுக.",
+          "math": []
         }
       ]
     },
@@ -93,12 +102,9 @@
       "taPage": 166,
       "prompt": [
         {
-          "en": "Show that the stated expression is a solution of the corresponding differential equation.",
-          "ta": "கொடுத்த கோவை அதற்கெதிரே உள்ள வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக் காட்டுக.",
-          "math": [
-            "y=ax+\\dfrac bx,\\quad x\\ne0",
-            "x^2y^{\\prime\\prime}+xy^{\\prime}-y=0"
-          ]
+          "en": "Show that «y=ax+\\frac bx,\\ x\\ne0» is a solution of the differential equation «x^2y''+xy'-y=0».",
+          "ta": "«y=ax+\\frac bx,\\ x\\ne0» என்பது «x^2y''+xy'-y=0» எனும் வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக்காட்டுக.",
+          "math": []
         }
       ]
     },
@@ -107,12 +113,9 @@
       "taPage": 166,
       "prompt": [
         {
-          "en": "Show that the expression solves the differential equation, where «a» and «b» are arbitrary constants.",
-          "ta": "«a», «b» எதேச்சை மாறிலிகள் எனில் கொடுத்த கோவை வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக் காட்டுக.",
-          "math": [
-            "y=ae^{-3x}+b",
-            "\\dfrac{d^2y}{dx^2}+3\\dfrac{dy}{dx}=0"
-          ]
+          "en": "Show that «y=ae^{-3x}+b», where «a» and «b» are arbitrary constants, is a solution of the differential equation «\\frac{d^2y}{dx^2}+3\\frac{dy}{dx}=0».",
+          "ta": "«y=ae^{-3x}+b» என்பது «\\frac{d^2y}{dx^2}+3\\frac{dy}{dx}=0» எனும் வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக்காட்டுக. இங்கு «a», «b» ஏதேனும் இரு எதேச்சை மாறிலிகள்.",
+          "math": []
         }
       ]
     },
@@ -121,12 +124,9 @@
       "taPage": 166,
       "prompt": [
         {
-          "en": "Show that the displayed differential equation represents the given family of curves, where «a» is positive.",
-          "ta": "«a» மிகை அளபுரு எனில் கொடுத்த வளைவரைக் குடும்பத்தைக் குறிக்கும் வகைக்கெழுச் சமன்பாடு தரப்பட்ட வடிவில் அமையும் எனக் காட்டுக.",
-          "math": [
-            "y^2=2a(x+a^{2/3})",
-            "(y^2-2xyy^{\\prime})^3=8(yy^{\\prime})^5"
-          ]
+          "en": "Show that the differential equation representing the family of curves «y^2=2a\\left(x+a^{\\frac{2}{3}}\\right)», where «a» is a positive parameter, is «\\left(y^2-2xy\\frac{dy}{dx}\\right)^3=8\\left(y\\frac{dy}{dx}\\right)^5».",
+          "ta": "«y^2=2a\\left(x+a^{\\frac{2}{3}}\\right)» எனும் வளைவரைத் தொகுதியைக் குறிக்கும் வகைக்கெழுச் சமன்பாடு «\\left(y^2-2xy\\frac{dy}{dx}\\right)^3=8\\left(y\\frac{dy}{dx}\\right)^5» எனக்காட்டுக. இங்கு «a» என்பது மிகை மதிப்புடைய துணையலகாகும்.",
+          "math": []
         }
       ]
     },
@@ -135,12 +135,9 @@
       "taPage": 166,
       "prompt": [
         {
-          "en": "Show that the stated expression is a solution of the corresponding differential equation.",
-          "ta": "கொடுத்த கோவை அதற்கெதிரே உள்ள வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக் காட்டுக.",
-          "math": [
-            "y=a\\cos(bx)",
-            "\\dfrac{d^2y}{dx^2}+b^2y=0"
-          ]
+          "en": "Show that «y=a\\cos bx» is a solution of the differential equation «\\frac{d^2y}{dx^2}+b^2y=0».",
+          "ta": "«y=a\\cos bx» என்பது «\\frac{d^2y}{dx^2}+b^2y=0» எனும் வகைக்கெழுச் சமன்பாட்டின் தீர்வாகும் எனக்காட்டுக.",
+          "math": []
         }
       ]
     }

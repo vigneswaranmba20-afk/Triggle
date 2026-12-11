@@ -15,8 +15,8 @@
       "taPage": 122,
       "prompt": [
         {
-          "en": "Evaluate the following.",
-          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "en": "Evaluate the following:",
+          "ta": "பின்வருவனவற்றை மதிப்பிடுக:",
           "math": [
             "\\int_0^{\\pi/2}\\dfrac{dx}{1+5\\cos^2x}"
           ]
@@ -28,8 +28,8 @@
       "taPage": 122,
       "prompt": [
         {
-          "en": "Evaluate the following.",
-          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "en": "Evaluate the following:",
+          "ta": "பின்வருவனவற்றை மதிப்பிடுக:",
           "math": [
             "\\int_0^{\\pi/2}\\dfrac{dx}{5+4\\sin^2x}"
           ]

@@ -15,8 +15,8 @@
       "taPage": 120,
       "prompt": [
         {
-          "en": "Evaluate the following.",
-          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "en": "Evaluate the following:",
+          "ta": "பின்வருவனவற்றை மதிப்பிடுக:",
           "math": [
             "\\int_0^1x^3e^{-2x}\\,dx"
           ]
@@ -28,8 +28,8 @@
       "taPage": 120,
       "prompt": [
         {
-          "en": "Evaluate the following.",
-          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "en": "Evaluate the following:",
+          "ta": "பின்வருவனவற்றை மதிப்பிடுக:",
           "math": [
             "\\int_0^1\\dfrac{\\sin(3\\tan^{-1}x)\\tan^{-1}x}{1+x^2}\\,dx"
           ]
@@ -41,8 +41,8 @@
       "taPage": 120,
       "prompt": [
         {
-          "en": "Evaluate the following.",
-          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "en": "Evaluate the following:",
+          "ta": "பின்வருவனவற்றை மதிப்பிடுக:",
           "math": [
             "\\int_0^{1/\\sqrt2}\\dfrac{e^{\\sin^{-1}x}\\sin^{-1}x}{\\sqrt{1-x^2}}\\,dx"
           ]
@@ -54,8 +54,8 @@
       "taPage": 120,
       "prompt": [
         {
-          "en": "Evaluate the following.",
-          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "en": "Evaluate the following:",
+          "ta": "பின்வருவனவற்றை மதிப்பிடுக:",
           "math": [
             "\\int_0^{\\pi/2}x^2\\cos(2x)\\,dx"
           ]

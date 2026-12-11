@@ -8,15 +8,15 @@
   },
   "chapter": 10,
   "exercise": "10.3",
-  "sourceReview": "Both printed page sets inspected. Vertical tangents require a separate coordinate representation in Question 2. The printed key for Question 4 uses the right-opening convention.",
+  "sourceReview": "Both printed page sets inspected. Vertical tangents require a separate coordinate representation in Question 2. The printed key for Question 4 uses the right-opening convention. Both routes for Question 1 retain the complete shared printed statement and its subpart labels.",
   "questions": {
     "1-i": {
       "enPage": 154,
       "taPage": 162,
       "prompt": [
         {
-          "en": "Find the differential equation of the family of all non-vertical lines in a plane.",
-          "ta": "ஒரு தளத்தில் நேர்க்குத்து அல்லாத எல்லா நேர்க்கோடுகளின் தொகுப்பின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
+          "en": "Find the differential equation of the family of (i) all non-vertical lines in a plane (ii) all non-horizontal lines in a plane.",
+          "ta": "ஒரு தளத்தில் (i) நேர்க்குத்து அல்லாத நேர்க்கோடுகள் (ii) கிடைமட்டம் அல்லாத நேர்க்கோடுகள் ஆகிய தொகுப்புகளின் வகைக்கெழுச் சமன்பாடுகளைக் காண்க.",
           "math": []
         }
       ]
@@ -26,8 +26,8 @@
       "taPage": 162,
       "prompt": [
         {
-          "en": "Find the differential equation of the family of all non-horizontal lines in a plane.",
-          "ta": "ஒரு தளத்தில் கிடைமட்டம் அல்லாத எல்லா நேர்க்கோடுகளின் தொகுப்பின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
+          "en": "Find the differential equation of the family of (i) all non-vertical lines in a plane (ii) all non-horizontal lines in a plane.",
+          "ta": "ஒரு தளத்தில் (i) நேர்க்குத்து அல்லாத நேர்க்கோடுகள் (ii) கிடைமட்டம் அல்லாத நேர்க்கோடுகள் ஆகிய தொகுப்புகளின் வகைக்கெழுச் சமன்பாடுகளைக் காண்க.",
           "math": []
         }
       ]
@@ -37,11 +37,9 @@
       "taPage": 162,
       "prompt": [
         {
-          "en": "Form the differential equation of all straight lines touching the given circle.",
-          "ta": "கொடுத்த வட்டத்தைத் தொடும் எல்லா நேர்க்கோடுகளின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
-          "math": [
-            "x^2+y^2=r^2"
-          ]
+          "en": "Form the differential equation of all straight lines touching the circle «x^2+y^2=r^2».",
+          "ta": "«x^2+y^2=r^2» எனும் வட்டத்தைத் தொடும் எல்லா நேர்க்கோடுகளின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
+          "math": []
         }
       ]
     },
@@ -50,8 +48,8 @@
       "taPage": 162,
       "prompt": [
         {
-          "en": "Find the differential equation of the family of circles passing through the origin with their centres on the x-axis.",
-          "ta": "ஆதி வழியாகச் செல்லும், மையம் x-அச்சின் மீது உள்ள எல்லா வட்டங்களின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
+          "en": "Find the differential equation of the family of circles passing through the origin and having their centres on the «x»-axis.",
+          "ta": "ஆதிப்புள்ளி வழியாகச் செல்லும், மையத்தினை «x»-அச்சின் மீது கொண்ட எல்லா வட்டங்களின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
           "math": []
         }
       ]
@@ -61,8 +59,8 @@
       "taPage": 162,
       "prompt": [
         {
-          "en": "Find the differential equation of the family of all parabolas with latus rectum «4a» and axes parallel to the x-axis.",
-          "ta": "செவ்வகலம் «4a», x-அச்சுக்கு இணையான அச்சுகள் கொண்ட பரவளையத் தொகுப்பின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
+          "en": "Find the differential equation of the family of all the parabolas with latus rectum «4a» and whose axes are parallel to the «x»-axis.",
+          "ta": "செவ்வகலம் «4a» மற்றும் «x»-அச்சுக்கு இணையான அச்சுகளைக் கொண்ட பரவளையத் தொகுப்பின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
           "math": []
         }
       ],
@@ -73,8 +71,8 @@
       "taPage": 162,
       "prompt": [
         {
-          "en": "Find the differential equation of the family of parabolas with vertex «(0,-1)» and axis along the y-axis.",
-          "ta": "முனை «(0,-1)» மற்றும் y-அச்சையே அச்சாகக் கொண்ட பரவளையக் குடும்பத்தின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
+          "en": "Find the differential equation of the family of parabolas with vertex at «(0,-1)» and having axis along the «y»-axis.",
+          "ta": "முனை «(0,-1)» மற்றும் «y»-அச்சை அச்சாகவும் கொண்ட பரவளையக் குடும்பத்தின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
           "math": []
         }
       ]
@@ -84,8 +82,8 @@
       "taPage": 163,
       "prompt": [
         {
-          "en": "Find the differential equations of the family of ellipses with foci on the y-axis and centre at the origin.",
-          "ta": "குவியங்கள் y-அச்சின் மீது அமைந்து ஆதிப்புள்ளியை மையமாகக் கொண்ட நீள்வட்டத் தொகுப்பின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
+          "en": "Find the differential equations of the family of all the ellipses having foci on the «y»-axis and centre at the origin.",
+          "ta": "ஆதிப்புள்ளியை மையமாகவும், «y»-அச்சின் மீது குவியங்களையும் கொண்ட நீள்வட்டத் தொகுதியின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
           "math": []
         }
       ]
@@ -95,11 +93,9 @@
       "taPage": 163,
       "prompt": [
         {
-          "en": "Find the differential equation corresponding to the given family, where «A» and «B» are arbitrary constants.",
-          "ta": "கொடுத்த வளைவரைக் குடும்பத்தின் வகைக்கெழுச் சமன்பாட்டைக் காண்க. இங்கு «A», «B» ஏதேனும் இரு மாறிலிகள்.",
-          "math": [
-            "y=Ae^{8x}+Be^{-8x}"
-          ]
+          "en": "Find the differential equation corresponding to the family of curves represented by the equation «y=Ae^{8x}+Be^{-8x}», where «A» and «B» are arbitrary constants.",
+          "ta": "«y=Ae^{8x}+Be^{-8x}» எனும் சமன்பாட்டைக் கொண்ட வளைவரைக் குடும்பத்தின் வகைக்கெழுச் சமன்பாட்டைக் காண்க. இங்கு «A», «B» என்பன ஏதேனும் இரு மாறிலிகள்.",
+          "math": []
         }
       ]
     },
@@ -108,11 +104,9 @@
       "taPage": 163,
       "prompt": [
         {
-          "en": "Find the differential equation for the curve represented by the given equation.",
-          "ta": "கொடுத்த சமன்பாட்டால் குறிப்பிடப்படும் வளைவரையின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
-          "math": [
-            "xy=ae^x+be^{-x}+x^2"
-          ]
+          "en": "Find the differential equation of the curve represented by «xy=ae^x+be^{-x}+x^2».",
+          "ta": "«xy=ae^x+be^{-x}+x^2» எனும் சமன்பாட்டால் குறிப்பிடப்படும் வளைவரையின் வகைக்கெழுச் சமன்பாட்டைக் காண்க.",
+          "math": []
         }
       ]
     }

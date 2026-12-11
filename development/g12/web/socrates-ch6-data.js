@@ -19867,5 +19867,3054 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch9-ex9.3-q2-i": {
+    "diagram": null,
+    "planEn": "Multiply the numerator and denominator of the reflected ratio by the positive exponential. Its sign reverses, so the cosine stays unchanged and the outside factor changes sign.",
+    "checkEn": "The denominator in «h(x)=\\dfrac{e^x-1}{e^x+1},\\quad f(x)=x\\cos h(x)» is always positive, so the integrand is continuous throughout the symmetric interval.",
+    "planTa": "பிரதிபலித்த விகிதத்தின் தொகுதியையும் பகுதியையும் நேர்ம அடுக்குச் சார்பால் பெருக்குக. உள் விகிதத்தின் குறி மாறும். எனவே கொசைன் மாறாது; வெளியிலுள்ள காரணியின் குறி மாறும்.",
+    "checkTa": "«h(x)=\\dfrac{e^x-1}{e^x+1},\\quad f(x)=x\\cos h(x)» என்பதன் பகுதி எப்போதும் நேர்மம். எனவே சமச்சீர் இடைவெளி முழுவதிலும் தொகையிடப்படும் சார்பு தொடர்ச்சியானது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Replace the input by its opposite in the inner ratio.",
+        "ta": "உள் விகிதத்தில் உள்ளீட்டின் எதிர்மதிப்பைப் பிரதியிடுக.",
+        "math": [
+          "h(x)=\\dfrac{e^x-1}{e^x+1},\\quad f(x)=x\\cos h(x)",
+          "h(-x)=\\dfrac{1-e^x}{1+e^x}=-h(x)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the evenness of cosine to pair opposite inputs.",
+        "ta": "கொசைனின் இரட்டைப்படைத் தன்மையால் எதிரெதிர் உள்ளீடுகளை இணைக்கவும்.",
+        "math": [
+          "f(-x)=-x\\cos(-h(x))=-f(x)",
+          "I=\\int_0^5[f(x)+f(-x)]\\,dx=\\boxed{0}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.3-q2-ii": {
+    "diagram": null,
+    "planEn": "The integral has two singular endpoints. To test ordinary convergence, first integrate up to each endpoint independently. The function formed by the remaining terms is continuous and bounded even at the endpoints.",
+    "checkEn": "At the right endpoint the square in «\\begin{aligned}u&=\\tan x\\to+\\infty\\\\T(x)&=\\dfrac12\\bigl[u^2-\\ln(1+u^2)\\bigr]\\to+\\infty\\end{aligned}» grows faster than the logarithm. Equal cutoffs cancel all the odd terms on every shortened interval and account for the value in both printed keys.",
+    "planTa": "தொகையீட்டின் இரு முனைகளிலும் டேன்ஜென்ட் வரையறுக்கப்படாது. வழக்கமான குவிதலைச் சோதிக்க ஒவ்வொரு முனையிலும் தனித்தனியாக எல்லை எடுக்கவும். எஞ்சிய உறுப்புகளின் சார்பு முனைகள் வரை தொடர்ச்சியாகவும் வரம்புடையதாகவும் உள்ளது.",
+    "checkTa": "வலது முனையில் «\\begin{aligned}u&=\\tan x\\to+\\infty\\\\T(x)&=\\dfrac12\\bigl[u^2-\\ln(1+u^2)\\bigr]\\to+\\infty\\end{aligned}» என்பதிலுள்ள வர்க்கம் மடக்கையைவிட வேகமாக வளர்கிறது. இரு முனைகளிலும் சம அளவு நீக்கினால் ஒவ்வொரு குறுக்கப்பட்ட இடைவெளியிலும் ஒற்றைப்படை உறுப்புகள் ஒன்றையொன்று நீக்குகின்றன. இதுவே இரு அச்சு விடைக்குறிப்புகளிலும் உள்ள மதிப்பைத் தருகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Separate the tangent cube from the bounded terms.",
+        "ta": "வரம்புடைய உறுப்புகளிலிருந்து டேன்ஜென்ட்டின் மூன்றாம் அடுக்கைப் பிரிக்கவும்.",
+        "math": [
+          "f(x)=\\tan^3x+g(x),\\quad g(x)=x^5+x\\cos x+1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Rewrite the tangent cube and find its antiderivative.",
+        "ta": "டேன்ஜென்ட்டின் மூன்றாம் அடுக்கை மாற்றி எழுதி எதிர்வகைக்கெழுவைக் காண்க.",
+        "math": [
+          "\\tan^3x=\\tan x(\\sec^2 x-1)",
+          "T(x)=\\dfrac12\\tan^2x+\\ln|\\cos x|"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the right endpoint limit separately.",
+        "ta": "வலது முனையின் எல்லையைத் தனியாகக் கணக்கிடுக.",
+        "math": [
+          "\\begin{aligned}u&=\\tan x\\to+\\infty\\\\T(x)&=\\dfrac12\\bigl[u^2-\\ln(1+u^2)\\bigr]\\to+\\infty\\end{aligned}",
+          "\\lim_{b\\to(\\pi/2)^-}\\int_0^b\\tan^3x\\,dx=+\\infty"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use oddness on the left half and conclude that the ordinary improper integral diverges.",
+        "ta": "இடப்பகுதியில் ஒற்றைப்படைத் தன்மையைப் பயன்படுத்துக. வழக்கமான தகாத் தொகையீடு குவிவதில்லை.",
+        "math": [
+          "\\lim_{a\\to(-\\pi/2)^+}\\int_a^0\\tan^3x\\,dx=-\\infty"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Match the printed key by imposing equal cutoffs for the Cauchy principal value.",
+        "ta": "கோஷி முதன்மை மதிப்பிற்கு இரு முனைகளிலும் சம அளவு நீக்கினால் அச்சு விடை கிடைக்கும்.",
+        "math": [
+          "\\int_{-\\pi/2+\\varepsilon}^{\\pi/2-\\varepsilon}f(x)\\,dx=\\pi-2\\varepsilon",
+          "\\boxed{\\operatorname{PV}I=\\pi}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.3-q2-iii": {
+    "diagram": null,
+    "planEn": "The two halves have the same integral. Use the double-angle form to reduce the antiderivative to a linear term and a sine term.",
+    "checkEn": "The doubled angle goes from zero to a right angle, where the sine values are zero and one.",
+    "planTa": "இரு பாதிகளின் தொகையீடுகளும் சமம். இரட்டைக் கோண வடிவத்தால் எதிர்வகைக்கெழு ஒரு நேரியல் உறுப்பாகவும் ஒரு சைன் உறுப்பாகவும் கிடைக்கிறது.",
+    "checkTa": "இரட்டைக் கோணம் பூச்சியத்திலிருந்து செங்கோணம் வரை மாறுகிறது. அந்த முனைகளில் சைன் மதிப்புகள் பூச்சியமும் 1-உம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use evenness and the cosine double-angle identity.",
+        "ta": "இரட்டைப்படைத் தன்மையையும் கொசைனின் இரட்டைக் கோண முற்றொருமையையும் பயன்படுத்துக.",
+        "math": [
+          "\\sin^2x=\\dfrac{1-\\cos(2x)}2",
+          "I=2\\int_0^{\\pi/4}\\dfrac{1-\\cos(2x)}2\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate and evaluate the sine at both ends.",
+        "ta": "தொகையிட்டு இரு எல்லைகளிலும் சைன் மதிப்பைப் பிரதியிடுக.",
+        "math": [
+          "\\begin{aligned}I&=2\\left[\\dfrac x2-\\dfrac{\\sin(2x)}4\\right]_0^{\\pi/4}\\\\&=2\\left(\\dfrac\\pi8-\\dfrac14\\right)=\\boxed{\\dfrac{\\pi-2}4}\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.3-q2-iv": {
+    "diagram": null,
+    "planEn": "Reflection preserves the cosine and therefore preserves «h(x)=\\log\\left(\\dfrac{3+\\cos x}{3-\\cos x}\\right)». Pair the original weight with the reflected weight before shifting one of the two unweighted halves.",
+    "checkEn": "The numerator and denominator of the logarithm argument are positive everywhere. A shift by half a period swaps them, changing the sign of the logarithm.",
+    "planTa": "பிரதிபலிப்பால் கொசைன் மாறாது. எனவே «h(x)=\\log\\left(\\dfrac{3+\\cos x}{3-\\cos x}\\right)» மாறாது. எடையற்ற இரு பாதிகளுள் ஒன்றை நகர்த்தும் முன் மூல எடையையும் பிரதிபலித்த எடையையும் இணைக்கவும்.",
+    "checkTa": "மடக்கையின் உள்ளீட்டுத் தொகுதியும் பகுதியும் எல்லா இடங்களிலும் நேர்மம். அரை அலைவுக்காலம் நகர்த்தினால் அவை இடம் மாறி மடக்கையின் குறி மாறும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Reflect the interval and average the two weights.",
+        "ta": "இடைவெளியைப் பிரதிபலித்து இரு எடைகளின் சராசரியை எடுக்கவும்.",
+        "math": [
+          "h(x)=\\log\\left(\\dfrac{3+\\cos x}{3-\\cos x}\\right)",
+          "\\begin{aligned}h(2\\pi-x)&=h(x)\\\\2I&=\\int_0^{2\\pi}[x+(2\\pi-x)]h(x)\\,dx\\end{aligned}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Shift the second half by half a period and add the two halves.",
+        "ta": "இரண்டாம் பாதியை அரை அலைவுக்காலம் நகர்த்தி இரு பாதிகளையும் கூட்டுக.",
+        "math": [
+          "\\cos(x+\\pi)=-\\cos x,\\quad h(x+\\pi)=-h(x)",
+          "I=\\pi\\int_0^\\pi[h(x)+h(x+\\pi)]\\,dx=\\boxed{0}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.3-q2-ix": {
+    "diagram": null,
+    "planEn": "Reflection preserves the ratio and replaces the weight by its complementary value. After splitting the ratio, the half-angle substitution reduces the remaining reciprocal to an inverse square.",
+    "checkEn": "Only the new coordinate becomes infinite at the upper endpoint. The original integrand stays continuous there, and the transformed endpoint limit is finite.",
+    "planTa": "பிரதிபலிப்பால் விகிதம் மாறாது; எடை அதன் நிரப்பு மதிப்பாக மாறும். விகிதத்தைப் பிரித்தபின் அரைக்கோணப் பிரதியீடு எஞ்சிய தலைகீழியைத் தலைகீழ் வர்க்கமாக மாற்றுகிறது.",
+    "checkTa": "மேல் முனையில் புதிய மாறி மட்டுமே முடிவிலியை அணுகுகிறது. மூலத் தொகையிடப்படும் சார்பு அங்குத் தொடர்ச்சியானது. மாற்றிய தொகையீட்டின் முனை எல்லை முடிவுறுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Reflect the sine ratio and average the weights.",
+        "ta": "சைன் விகிதத்தைப் பிரதிபலித்து எடைகளின் சராசரியை எடுக்கவும்.",
+        "math": [
+          "h(x)=\\dfrac{\\sin x}{1+\\sin x},\\quad h(\\pi-x)=h(x)",
+          "2I=\\int_0^\\pi[x+(\\pi-x)]h(x)\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the ratio as one minus a reciprocal.",
+        "ta": "விகிதத்தை 1 கழித்தல் ஒரு தலைகீழி என எழுதுக.",
+        "math": [
+          "h(x)=1-\\dfrac1{1+\\sin x}",
+          "I=\\dfrac\\pi2(\\pi-J),\\quad J=\\int_0^\\pi\\dfrac{dx}{1+\\sin x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the tangent of the half-angle to the reciprocal integral.",
+        "ta": "தலைகீழித் தொகையீட்டில் அரைக்கோண டேன்ஜென்ட்டைப் பயன்படுத்துக.",
+        "math": [
+          "u=\\tan\\dfrac x2,\\quad dx=\\dfrac{2\\,du}{1+u^2}",
+          "1+\\sin x=\\dfrac{(1+u)^2}{1+u^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the transformed integral as an endpoint limit.",
+        "ta": "மாற்றிய தொகையீட்டை முனை எல்லையாகக் கணக்கிடுக.",
+        "math": [
+          "J=2\\int_0^\\infty\\dfrac{du}{(1+u)^2}",
+          "J=2\\lim_{b\\to\\infty}\\left(1-\\dfrac{1}{1+b}\\right)=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute into the averaged expression.",
+        "ta": "சராசரிக் கோவையில் கிடைத்த மதிப்பைப் பிரதியிடுக.",
+        "math": [
+          "I=\\boxed{\\dfrac\\pi2(\\pi-2)}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.3-q2-v": {
+    "diagram": null,
+    "planEn": "Sine and cosine both change sign under the shift. The even exponent removes the sign change of sine, while the odd exponent keeps the sign change of cosine.",
+    "checkEn": "The two intervals have equal length and the shifted contributions have opposite signs at corresponding points.",
+    "planTa": "இடப்பெயர்ச்சியால் சைன், கொசைன் இரண்டின் குறியும் மாறும். இரட்டைப்படை அடுக்கு சைனின் குறி மாற்றத்தை நீக்குகிறது. ஒற்றைப்படை அடுக்கு கொசைனின் குறி மாற்றத்தைத் தக்கவைக்கிறது.",
+    "checkTa": "இரு இடைவெளிகளும் சம நீளமுடையவை. தொடர்புடைய புள்ளிகளில் இடம்பெயர்ந்த மதிப்புகளுக்குக் குறிகள் எதிரெதிராக உள்ளன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Pair inputs separated by half a period.",
+        "ta": "அரை அலைவுக்கால வேறுபாடுள்ள உள்ளீடுகளை இணைக்கவும்.",
+        "math": [
+          "f(x)=\\sin^4x\\cos^3x",
+          "\\begin{aligned}f(x+\\pi)&=(-\\sin x)^4(-\\cos x)^3\\\\&=-\\sin^4x\\cos^3x=-f(x)\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write both halves over the first interval and add.",
+        "ta": "இரு பாதிகளையும் முதல் இடைவெளியில் எழுதி கூட்டுக.",
+        "math": [
+          "I=\\int_0^\\pi[f(x)+f(x+\\pi)]\\,dx=\\boxed{0}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.3-q2-vi": {
+    "diagram": null,
+    "planEn": "The absolute-value graph consists of two straight segments meeting on the horizontal axis. Each segment and the axis bound a triangle over its own interval.",
+    "checkEn": "The total base length is one. The heights at the left endpoint, the sign-change point, and the right endpoint are three, zero, and two.",
+    "planTa": "தனிமதிப்பு வரைபடத்தில் கிடை அச்சில் சந்திக்கும் இரு நேர்க்கோட்டுத் துண்டுகள் உள்ளன. ஒவ்வொரு துண்டும் தன் இடைவெளியில் அச்சுடன் ஒரு முக்கோணத்தை உருவாக்குகிறது.",
+    "checkTa": "அடிப்பக்கங்களின் மொத்த நீளம் 1. இடது முனை, குறி மாறும் புள்ளி, வலது முனை ஆகியவற்றில் உயரங்கள் முறையே 3, பூச்சியம், 2.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the sign change and remove the absolute value on each part.",
+        "ta": "குறி மாறும் புள்ளியைக் கண்டு ஒவ்வொரு பகுதியிலும் தனிமதிப்பை நீக்குக.",
+        "math": [
+          "5x-3=0\\quad\\Longrightarrow\\quad x=\\dfrac35",
+          "\\begin{aligned}I={}&\\int_0^{3/5}(3-5x)\\,dx\\\\&+\\int_{3/5}^1(5x-3)\\,dx\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the two triangle areas from their bases and heights.",
+        "ta": "அடிப்பக்கங்களையும் உயரங்களையும் கொண்டு இரு முக்கோணப் பரப்புகளைக் காண்க.",
+        "math": [
+          "A_1=\\dfrac12\\cdot\\dfrac35\\cdot3=\\dfrac9{10}",
+          "A_2=\\dfrac12\\cdot\\dfrac25\\cdot2=\\dfrac25"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the nonnegative contributions.",
+        "ta": "குறையெண்ணல்லாத இரு பரப்புகளையும் கூட்டுக.",
+        "math": [
+          "I=\\dfrac9{10}+\\dfrac25=\\boxed{\\dfrac{13}{10}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.3-q2-vii": {
+    "diagram": null,
+    "planEn": "Both inner trigonometric functions are nonnegative, and the given interval lies within both relevant principal ranges. The fundamental theorem therefore gives the same coefficient when differentiating each term.",
+    "checkEn": "The antiderivative’s sine term vanishes at both bounds. Continuity includes the two endpoints in the constant value.",
+    "planTa": "இரு உள் முக்கோணவியல் சார்புகளும் குறையெண்ணல்ல. கொடுத்த இடைவெளி இரு நேர்மாறு சார்புகளின் உரிய முதன்மை வீச்சுகளிலும் உள்ளது. எனவே அடிப்படைத் தேற்றத்தால் இரு உறுப்புகளையும் வகையிடும்போது ஒரே கெழு கிடைக்கிறது.",
+    "checkTa": "எதிர்வகைக்கெழுவின் சைன் உறுப்பு இரு எல்லைகளிலும் பூச்சியமாகிறது. தொடர்ச்சி காரணமாக இரு முனைகளிலும் அதே மாறிலி மதிப்பு கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the principal values on the given interval.",
+        "ta": "கொடுத்த இடைவெளியில் முதன்மை மதிப்புகளைப் பயன்படுத்துக.",
+        "math": [
+          "\\sin^{-1}\\sqrt{\\sin^2x}=x",
+          "\\cos^{-1}\\sqrt{\\cos^2x}=x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the sum of integrals with respect to their moving limits.",
+        "ta": "மாறும் மேல் எல்லைகளைக் கொண்டு தொகையீடுகளின் கூடுதலை வகையிடுக.",
+        "math": [
+          "F^{\\prime}(x)=x(\\sin^2x)^{\\prime}+x(\\cos^2x)^{\\prime}",
+          "F^{\\prime}(x)=x(\\sin^2x+\\cos^2x)^{\\prime}=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the constant at zero and substitute for the integration variable.",
+        "ta": "பூச்சியத்தில் மாறிலியைக் கணக்கிடத் தொகையீட்டு மாறிக்குப் பிரதியிடுக.",
+        "math": [
+          "F(0)=\\int_0^1\\cos^{-1}\\sqrt t\\,dt",
+          "t=\\cos^2\\theta,\\quad dt=-\\sin(2\\theta)\\,d\\theta",
+          "F(0)=\\int_0^{\\pi/2}\\theta\\sin(2\\theta)\\,d\\theta"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the product by parts.",
+        "ta": "பெருக்கலைப் பகுதிகளாகத் தொகையிடுக.",
+        "math": [
+          "F(0)=\\left[-\\dfrac{\\theta\\cos(2\\theta)}2+\\dfrac{\\sin(2\\theta)}4\\right]_0^{\\pi/2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the bounds and report the value for the entire interval.",
+        "ta": "எல்லைகளைப் பிரதியிட்டு இடைவெளி முழுவதற்குமான மதிப்பைக் கொடுக்கவும்.",
+        "math": [
+          "F(x)=F(0)=-\\dfrac{(\\pi/2)(-1)}2=\\boxed{\\dfrac\\pi4}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.3-q2-viii": {
+    "diagram": null,
+    "planEn": "After substitution, reflect the angle about the midpoint of the new interval. The reflection formula makes the product of the positive logarithm arguments equal to two.",
+    "checkEn": "Both logarithm arguments stay positive. At either endpoint the paired arguments are one and two, confirming the constant product.",
+    "planTa": "பிரதியீட்டுக்குப் பிறகு புதிய இடைவெளியின் நடுப்புள்ளியைப் பொறுத்துக் கோணத்தைப் பிரதிபலிக்கவும். பிரதிபலிப்புச் சூத்திரத்தால் மடக்கைகளின் நேர்ம உள்ளீடுகளின் பெருக்கல் 2 ஆகிறது.",
+    "checkTa": "இரு மடக்கைகளின் உள்ளீடுகளும் நேர்மம். எந்த முனையை எடுத்தாலும் இணை உள்ளீடுகள் 1 மற்றும் 2. இவை மாறாத பெருக்கலை உறுதிப்படுத்துகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the tangent substitution and change the limits.",
+        "ta": "டேன்ஜென்ட்டைப் பிரதியிட்டு எல்லைகளை மாற்றுக.",
+        "math": [
+          "x=\\tan\\theta,\\quad \\dfrac{dx}{1+x^2}=d\\theta",
+          "I=\\int_0^{\\pi/4}\\ln(1+\\tan\\theta)\\,d\\theta"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Reflect the angle and combine the two logarithm arguments.",
+        "ta": "கோணத்தைப் பிரதிபலித்து இரு மடக்கைகளின் உள்ளீடுகளை இணைக்கவும்.",
+        "math": [
+          "\\tan(\\pi/4-\\theta)=\\dfrac{1-\\tan\\theta}{1+\\tan\\theta}",
+          "1+\\tan(\\pi/4-\\theta)=\\dfrac2{1+\\tan\\theta}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the paired integrals and divide by two.",
+        "ta": "இணைத் தொகையீடுகளைக் கூட்டி இரண்டால் வகுக்கவும்.",
+        "math": [
+          "2I=\\int_0^{\\pi/4}\\ln2\\,d\\theta=\\dfrac\\pi4\\ln2",
+          "I=\\boxed{\\dfrac\\pi8\\ln2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.3-q2-x": {
+    "diagram": null,
+    "planEn": "The complementary angle interchanges the endpoints. The two tangents are positive reciprocals throughout the interval, so their positive square roots are reciprocals too.",
+    "checkEn": "Every reflected pair contributes one, so the average integrand value is one half.",
+    "planTa": "நிரப்புக் கோணம் இரு முனைகளையும் இடம் மாற்றுகிறது. இடைவெளி முழுவதும் இரு டேன்ஜென்ட்களும் ஒன்றுக்கொன்று நேர்மத் தலைகீழிகள். எனவே அவற்றின் நேர்ம வர்க்கமூலங்களும் தலைகீழிகள்.",
+    "checkTa": "பிரதிபலித்த ஒவ்வொரு இணையின் கூட்டும் 1. எனவே தொகையிடப்படும் சார்பின் சராசரி மதிப்பு அரை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Reflect the angle and simplify the paired reciprocal.",
+        "ta": "கோணத்தைப் பிரதிபலித்து இணைத் தலைகீழியை எளிமையாக்குக.",
+        "math": [
+          "a=\\sqrt{\\tan x}>0,\\quad \\sqrt{\\tan(\\pi/2-x)}=\\dfrac1a",
+          "\\dfrac1{1+a}+\\dfrac1{1+1/a}=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the two equal integrals and halve the result.",
+        "ta": "சமமான இரு தொகையீடுகளைக் கூட்டி விடையை இரண்டால் வகுக்கவும்.",
+        "math": [
+          "2I=\\int_{\\pi/8}^{3\\pi/8}1\\,dx=\\dfrac\\pi4",
+          "I=\\boxed{\\dfrac\\pi8}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.3-q2-xi": {
+    "diagram": null,
+    "planEn": "Reflection changes the sign of the inner cosine. A right-angle shift interchanges the inner sine and cosine up to sign. The outer squares retain the equalities needed for both pairings.",
+    "checkEn": "For each inner angle the sine square and cosine square sum to one. There are two such angles in each shifted pair, giving a constant sum of two.",
+    "planTa": "பிரதிபலிப்பால் உள் கொசைனின் குறி மாறும். செங்கோண அளவு நகர்த்தும்போது உள் சைனும் கொசைனும் குறியுடன் இடம் மாறுகின்றன. வெளி வர்க்கங்களால் இரு இணைப்புகளுக்கும் தேவையான சமன்கள் கிடைக்கின்றன.",
+    "checkTa": "ஒவ்வொரு உள் கோணத்திற்கும் சைன் வர்க்கமும் கொசைன் வர்க்கமும் சேர்ந்தால் 1. இடம்பெயர்ந்த ஒவ்வொரு இணையிலும் அத்தகைய கோணங்கள் இரண்டு உள்ளதால் மாறாத கூடுதல் 2.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Reflect the bracketed function and pair the weights.",
+        "ta": "அடைப்புக்குறிக்குள் உள்ள சார்பைப் பிரதிபலித்து எடைகளை இணைக்கவும்.",
+        "math": [
+          "f(x)=\\sin^2(\\sin x)+\\cos^2(\\cos x)",
+          "f(\\pi-x)=f(x),\\quad 2I=\\pi\\int_0^\\pi f(x)\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Shift by a right angle and combine complementary squares.",
+        "ta": "செங்கோண அளவு நகர்த்திச் சைன், கொசைன் வர்க்கங்களை இணைக்கவும்.",
+        "math": [
+          "f(x+\\pi/2)=\\sin^2(\\cos x)+\\cos^2(\\sin x)",
+          "f(x)+f(x+\\pi/2)=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the paired halves and restore the constant weight.",
+        "ta": "இணைத்த இரு பாதிகளைத் தொகையிட்டு மாறாத எடையை மீண்டும் சேர்க்கவும்.",
+        "math": [
+          "\\int_0^\\pi f(x)\\,dx=\\int_0^{\\pi/2}2\\,dx=\\pi",
+          "I=\\dfrac\\pi2\\cdot\\pi=\\boxed{\\dfrac{\\pi^2}2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.3-q1-i": {
+    "diagram": null,
+    "planEn": "On the whole interval both factors in «x^2-4=(x-2)(x+2)» are positive. This lets us integrate the two reciprocal linear terms and combine their logarithms with a quotient.",
+    "checkEn": "The integrand is positive between 3 and 4. The resulting logarithm is also positive because its argument exceeds one.",
+    "planTa": "இடைவெளி முழுவதிலும் «x^2-4=(x-2)(x+2)» என்பதன் இரு காரணிகளும் நேர்மம். எனவே இரு நேரியல் காரணிகளின் தலைகீழிகளைத் தொகையிட்டு, அவற்றின் மடக்கைகளை ஒரு விகிதத்தின் மடக்கையாக இணைக்கலாம்.",
+    "checkTa": "3 முதல் 4 வரை தொகையிடப்படும் சார்பு நேர்மம். மடக்கையின் உள்ளீடு 1-ஐ விடப் பெரியது என்பதால் விடையும் நேர்மம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Resolve the integrand into partial fractions.",
+        "ta": "தொகையிடப்படும் சார்பைப் பகுதிப் பின்னங்களாகப் பிரிக்கவும்.",
+        "math": [
+          "x^2-4=(x-2)(x+2)",
+          "\\dfrac{1}{x^2-4}=\\dfrac14\\left(\\dfrac{1}{x-2}-\\dfrac{1}{x+2}\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the two terms and combine the logarithms.",
+        "ta": "இரு உறுப்புகளையும் தொகையிட்டு மடக்கைகளை இணைக்கவும்.",
+        "math": [
+          "F(x)=\\dfrac14\\ln\\left(\\dfrac{x-2}{x+2}\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the lower endpoint value.",
+        "ta": "கீழ் எல்லையின் மதிப்பைக் கழிக்கவும்.",
+        "math": [
+          "\\begin{aligned}I&=F(4)-F(3)\\\\&=\\dfrac14\\left(\\ln\\dfrac13-\\ln\\dfrac15\\right)\\\\&=\\boxed{\\dfrac14\\ln\\dfrac53}\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.3-q1-ii": {
+    "diagram": null,
+    "planEn": "The completed square suggests «u=\\dfrac{x+1}{2},\\quad dx=2\\,du». As x goes from negative one to one, u goes from 0 to 1. Dividing the denominator by its factor of four and accounting for the differential leaves the standard inverse-tangent integral.",
+    "checkEn": "The original denominator is always positive. At the two changed bounds the principal inverse-tangent values are zero and pi divided by four.",
+    "planTa": "பூரண வர்க்க வடிவம் «u=\\dfrac{x+1}{2},\\quad dx=2\\,du» என்ற பிரதியீட்டைக் காட்டுகிறது. x எதிர்ம ஒன்று முதல் ஒன்று வரை மாறும்போது u பூச்சியத்திலிருந்து 1 வரை மாறுகிறது. பகுதியிலிருந்து 4-ஐ வெளியே எடுத்தபின் வகையீட்டின் காரணியையும் சேர்த்தால் நேர்மாறு டேன்ஜென்ட்டின் நிலையான தொகையீடு கிடைக்கிறது.",
+    "checkTa": "மூலப் பகுதி எப்போதும் நேர்மம். மாற்றிய எல்லைகளில் நேர்மாறு டேன்ஜென்ட்டின் முதன்மை மதிப்புகள் முறையே பூச்சியமும் பையின் நான்கில் ஒரு பங்கும் ஆகும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Complete the square and change variables.",
+        "ta": "பூரண வர்க்கம் அமைத்து மாறியை மாற்றுக.",
+        "math": [
+          "x^2+2x+5=(x+1)^2+4",
+          "u=\\dfrac{x+1}{2},\\quad dx=2\\,du"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Change the bounds and identify the inverse tangent.",
+        "ta": "எல்லைகளை மாற்றி நேர்மாறு டேன்ஜென்ட்டைக் காண்க.",
+        "math": [
+          "I=\\dfrac12\\int_0^1\\dfrac{du}{1+u^2}",
+          "I=\\dfrac12\\bigl[\\tan^{-1}u\\bigr]_0^1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the two principal values.",
+        "ta": "இரு முதன்மை மதிப்புகளையும் கணக்கிடுக.",
+        "math": [
+          "I=\\dfrac12\\left(\\dfrac\\pi4-0\\right)=\\boxed{\\dfrac\\pi8}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.3-q1-iii": {
+    "diagram": null,
+    "planEn": "The expression over the radical can be rewritten as «\\sqrt{\\dfrac{1-x}{1+x}}=\\dfrac{1-x}{\\sqrt{1-x^2}}\\quad(0\\le x<1)» because both sides use the nonnegative square root. Splitting the numerator gives the derivative of inverse sine plus the derivative of the square-root term.",
+    "checkEn": "The original integrand is continuous at one and equals zero there. The rewritten form is used only below one. The antiderivative itself has a finite left limit at one.",
+    "planTa": "இரு பக்கங்களிலும் குறையெண்ணல்லாத வர்க்கமூலம் பயன்படுத்தப்படுவதால் «\\sqrt{\\dfrac{1-x}{1+x}}=\\dfrac{1-x}{\\sqrt{1-x^2}}\\quad(0\\le x<1)» என மாற்றி எழுதலாம். தொகுதியைப் பிரித்தால் நேர்மாறு சைனின் வகைக்கெழுவும் வர்க்கமூல உறுப்பின் வகைக்கெழுவும் கிடைக்கும்.",
+    "checkTa": "மூலத் தொகையிடப்படும் சார்பு 1-இல் தொடர்ச்சியானது; அதன் மதிப்பு பூச்சியம். மாற்றி எழுதிய வடிவம் 1-க்குக் கீழே மட்டுமே பயன்படுத்தப்படுகிறது. எதிர்வகைக்கெழுவுக்கு 1-இல் முடிவுறு இடப்புற எல்லை உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Rewrite the radical on the interval before the upper endpoint.",
+        "ta": "மேல் எல்லைக்கு முந்தைய இடைவெளியில் வர்க்கமூலத்தை மாற்றி எழுதுக.",
+        "math": [
+          "\\sqrt{\\dfrac{1-x}{1+x}}=\\dfrac{1-x}{\\sqrt{1-x^2}}\\quad(0\\le x<1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the two terms in the numerator.",
+        "ta": "தொகுதியிலுள்ள இரு உறுப்புகளையும் தொகையிடுக.",
+        "math": [
+          "F(x)=\\sin^{-1}x+\\sqrt{1-x^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the left limit at one and subtract the value at zero.",
+        "ta": "1-இல் இடப்புற எல்லையை எடுத்துப் பூச்சியத்தில் உள்ள மதிப்பைக் கழிக்கவும்.",
+        "math": [
+          "I=\\lim_{b\\to1^-}F(b)-F(0)=\\boxed{\\dfrac\\pi2-1}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.3-q1-iv": {
+    "diagram": null,
+    "planEn": "The denominator is positive throughout the interval. The quotient rule simplifies the derivative of «h(x)=\\dfrac{\\sin x}{1+\\cos x}». Multiplication by the exponential then gives one term from differentiating the exponential and another from differentiating the trigonometric factor.",
+    "checkEn": "At the lower endpoint the sine vanishes. At the upper endpoint the sine is one and the cosine is zero, so only the exponential value remains.",
+    "planTa": "பகுதி இடைவெளி முழுவதிலும் நேர்மம். வகுத்தல் விதி «h(x)=\\dfrac{\\sin x}{1+\\cos x}» என்பதன் வகைக்கெழுவை எளிமையாக்குகிறது. அடுக்குச் சார்புடன் பெருக்கிப் பெருக்கல் விதியைப் பயன்படுத்தும்போது இரு காரணிகளின் வகைக்கெழுக்களுக்கும் ஓர் உறுப்பு கிடைக்கிறது.",
+    "checkTa": "கீழ் எல்லையில் சைன் பூச்சியம். மேல் எல்லையில் சைன் 1, கொசைன் பூச்சியம். எனவே அடுக்குச் சார்பின் மதிப்பு மட்டும் எஞ்சுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the trigonometric factor.",
+        "ta": "முக்கோணவியல் காரணியை வகையிடுக.",
+        "math": [
+          "h(x)=\\dfrac{\\sin x}{1+\\cos x}",
+          "\\begin{aligned}h^{\\prime}(x)&=\\dfrac{\\cos x(1+\\cos x)+\\sin^2x}{(1+\\cos x)^2}\\\\&=\\dfrac{1}{1+\\cos x}\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Recognize the product derivative.",
+        "ta": "பெருக்கலின் வகைக்கெழுவை அடையாளம் காண்க.",
+        "math": [
+          "\\begin{aligned}(e^xh)^{\\prime}&=e^x(h+h^{\\prime})\\\\&=e^x\\dfrac{1+\\sin x}{1+\\cos x}\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the endpoint values of the product.",
+        "ta": "பெருக்கலின் முனை மதிப்புகளைப் பிரதியிடுக.",
+        "math": [
+          "I=\\bigl[e^xh(x)\\bigr]_0^{\\pi/2}=\\boxed{e^{\\pi/2}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.3-q1-v": {
+    "diagram": null,
+    "planEn": "Split the sine cube into a sine-square factor and a single sine. The single sine belongs to the differential in «u=\\cos\\theta,\\quad du=-\\sin\\theta\\,d\\theta». The new variable decreases from 1 to 0, and the negative differential reverses those limits.",
+    "checkEn": "The original radical and sine are nonnegative on the interval. The positive answer agrees with integrating a nonnegative function.",
+    "planTa": "சைனின் மூன்றாம் அடுக்கைச் சைன் வர்க்கமும் ஒரு சைன் காரணியுமாகப் பிரிக்கவும். ஒரு சைன் காரணி «u=\\cos\\theta,\\quad du=-\\sin\\theta\\,d\\theta» என்பதன் வகையீட்டுடன் சேர்கிறது. புதிய மாறி 1 முதல் பூச்சியம் வரை குறைகிறது; வகையீட்டின் எதிர்மக் குறி அவ்வெல்லைகளின் வரிசையை மாற்றுகிறது.",
+    "checkTa": "இடைவெளியில் மூல வர்க்கமூலமும் சைனும் குறையெண்ணல்ல. எனவே தொகையீட்டின் விடை நேர்மமாக இருப்பது பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Keep one sine for the change of variable.",
+        "ta": "மாறி மாற்றத்துக்கு ஒரு சைன் காரணியை வைத்துக்கொள்ளவும்.",
+        "math": [
+          "u=\\cos\\theta,\\quad du=-\\sin\\theta\\,d\\theta",
+          "\\sin^2\\theta=1-u^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Reverse the bounds and expand the transformed integrand.",
+        "ta": "எல்லைகளின் வரிசையை மாற்றிப் புதிய சார்பை விரிவாக்குக.",
+        "math": [
+          "\\begin{aligned}I&=\\int_0^1u^{1/2}(1-u^2)\\,du\\\\&=\\int_0^1\\left(u^{1/2}-u^{5/2}\\right)\\,du\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the powers and apply the bounds.",
+        "ta": "அடுக்குகளைத் தொகையிட்டு எல்லைகளைப் பிரதியிடுக.",
+        "math": [
+          "\\begin{aligned}I&=\\left[\\dfrac23u^{3/2}-\\dfrac27u^{7/2}\\right]_0^1\\\\&=\\dfrac23-\\dfrac27=\\boxed{\\dfrac8{21}}\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.3-q1-vi": {
+    "diagram": null,
+    "planEn": "The squared denominator is what the quotient rule gives for a denominator of one plus x squared. A numerator of x then produces exactly the numerator of the integrand.",
+    "checkEn": "The denominator is positive throughout the interval. Substitution at zero and one therefore gives valid endpoint values directly.",
+    "planTa": "1 உடன் x வர்க்கத்தைக் கூட்டிப் பகுதியாக எடுத்தால் வகுத்தல் விதியில் அதன் வர்க்கம் கிடைக்கிறது. தொகுதியாக x-ஐ எடுத்தால் தொகையிடப்படும் சார்பின் தொகுதியே கிடைக்கிறது.",
+    "checkTa": "இடைவெளி முழுவதிலும் பகுதி நேர்மம். எனவே பூச்சியத்தையும் 1-ஐயும் நேரடியாகப் பிரதியிட்டு முனை மதிப்புகளைக் காணலாம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the proposed quotient.",
+        "ta": "கொடுத்த பின்னத்தை வகுத்தல் விதியால் வகையிடுக.",
+        "math": [
+          "\\begin{aligned}\\left(\\dfrac{x}{1+x^2}\\right)^{\\prime}&=\\dfrac{1+x^2-2x^2}{(1+x^2)^2}\\\\&=\\dfrac{1-x^2}{(1+x^2)^2}\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate at the upper and lower endpoints.",
+        "ta": "மேல், கீழ் எல்லைகளில் மதிப்புகளைக் கணக்கிடுக.",
+        "math": [
+          "I=\\left[\\dfrac{x}{1+x^2}\\right]_0^1=\\dfrac12-0=\\boxed{\\dfrac12}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.4-q1": {
+    "diagram": null,
+    "planEn": "Choose «u=x^3,\\quad u^{\\prime}=3x^2» as the factor to differentiate. Each derivative lowers the degree. Each integration of the exponential divides it by negative two, so the four terms in the repeated parts formula are enough. The next derivative of the polynomial is zero.",
+    "checkEn": "Differentiate the factored antiderivative to check it. The terms of degree two and lower cancel, leaving the original cubic times the exponential.",
+    "planTa": "வகையிடும் காரணியாக «u=x^3,\\quad u^{\\prime}=3x^2» என எடுத்துக்கொள்க. ஒவ்வொரு வகைக்கெழுவிலும் படி ஒன்று குறைகிறது. அடுக்குச் சார்பை ஒவ்வொரு முறையும் தொகையிடும்போது எதிர்ம இரண்டால் வகுக்கிறோம். பல்லுறுப்புக்கோவையின் நான்காம் வகைக்கெழு பூச்சியம் என்பதால் பகுதித் தொகையிடல் சூத்திரத்தில் நான்கு உறுப்புகள் போதும்.",
+    "checkTa": "சரிபார்க்கக் காரணிப்படுத்தப்பட்ட எதிர்வகைக்கெழுவை வகையிடுக. இரண்டாம் படியும் அதற்குக் குறைந்த படிகளும் உள்ள உறுப்புகள் நீங்குகின்றன. மூல முப்படிக் கோவையும் அடுக்குச் சார்பும் சேர்ந்த பெருக்கல் எஞ்சுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the cubic successively.",
+        "ta": "முப்படிக் கோவையை அடுத்தடுத்து வகையிடுக.",
+        "math": [
+          "u=x^3,\\quad u^{\\prime}=3x^2",
+          "\\begin{aligned}u^{\\prime\\prime}&=6x,\\quad u^{\\prime\\prime\\prime}=6\\\\u^{(4)}&=0\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the exponential successively.",
+        "ta": "அடுக்குச் சார்பை அடுத்தடுத்துத் தொகையிடுக.",
+        "math": [
+          "v_1=-\\dfrac{e^{-2x}}{2},\\quad v_2=\\dfrac{e^{-2x}}{4}",
+          "v_3=-\\dfrac{e^{-2x}}{8},\\quad v_4=\\dfrac{e^{-2x}}{16}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Combine the terms using Bernoulli’s formula.",
+        "ta": "பெர்னோலி சூத்திரத்தால் உறுப்புகளை இணைக்கவும்.",
+        "math": [
+          "\\begin{aligned}F(x)={}&uv_1-u^{\\prime}v_2\\\\&+u^{\\prime\\prime}v_3-u^{\\prime\\prime\\prime}v_4\\end{aligned}",
+          "F(x)=-\\dfrac{e^{-2x}}{8}(4x^3+6x^2+6x+3)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate at one and zero.",
+        "ta": "1 மற்றும் பூச்சியத்தில் மதிப்பிடுக.",
+        "math": [
+          "\\begin{aligned}I&=F(1)-F(0)\\\\&=\\boxed{\\dfrac38-\\dfrac{19}{8}e^{-2}}\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.4-q2": {
+    "diagram": null,
+    "planEn": "The factor multiplying the two inverse-tangent expressions is exactly the differential in «t=\\tan^{-1}x,\\quad dt=\\dfrac{dx}{1+x^2}». The principal inverse tangent sends zero to zero and one to pi divided by four. After substitution the linear factor becomes one when differentiated.",
+    "checkEn": "The transformed integrand is nonnegative because t is nonnegative and three times the angle stays between zero and three quarters of pi. The positive answer is consistent with this.",
+    "planTa": "இரு நேர்மாறு டேன்ஜென்ட் கோவைகளுடன் பெருக்கப்படும் காரணி «t=\\tan^{-1}x,\\quad dt=\\dfrac{dx}{1+x^2}» என்பதிலுள்ள வகையீடே ஆகும். முதன்மை நேர்மாறு டேன்ஜென்ட் பூச்சியத்திற்குப் பூச்சியத்தையும் 1-க்குப் பையின் நான்கில் ஒரு பங்கையும் தருகிறது. பிரதியீட்டுக்குப் பின் நேரியல் காரணியை வகையிட்டால் 1 கிடைக்கும்.",
+    "checkTa": "புதிய தொகையிடப்படும் சார்பு குறையெண்ணல்ல. t குறையெண்ணல்ல. அதன் மும்மடங்கு பூச்சியத்திற்கும் பையின் முக்கால் பங்கிற்கும் இடையில் உள்ளது. ஆகவே விடை நேர்மமாக இருப்பது பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute inverse tangent and change the bounds.",
+        "ta": "நேர்மாறு டேன்ஜென்ட்டைப் பிரதியிட்டு எல்லைகளை மாற்றுக.",
+        "math": [
+          "t=\\tan^{-1}x,\\quad dt=\\dfrac{dx}{1+x^2}",
+          "I=\\int_0^{\\pi/4}t\\sin(3t)\\,dt"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the linear factor and integrate the sine.",
+        "ta": "நேரியல் காரணியை வகையிட்டு சைனைத் தொகையிடுக.",
+        "math": [
+          "\\begin{aligned}I={}&\\left[-\\dfrac{t\\cos(3t)}{3}\\right]_0^{\\pi/4}\\\\&+\\dfrac13\\int_0^{\\pi/4}\\cos(3t)\\,dt\\end{aligned}",
+          "F(t)=-\\dfrac{t\\cos(3t)}{3}+\\dfrac{\\sin(3t)}{9}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the endpoint values.",
+        "ta": "எல்லைகளில் கிடைக்கும் மதிப்புகளைப் பிரதியிடுக.",
+        "math": [
+          "\\begin{aligned}\\cos\\dfrac{3\\pi}{4}&=-\\dfrac{1}{\\sqrt2}\\\\\\sin\\dfrac{3\\pi}{4}&=\\dfrac{1}{\\sqrt2}\\end{aligned}",
+          "\\begin{aligned}I&=F\\left(\\dfrac\\pi4\\right)-F(0)\\\\&=\\boxed{\\dfrac1{\\sqrt2}\\left(\\dfrac\\pi{12}+\\dfrac19\\right)}\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.4-q3": {
+    "diagram": null,
+    "planEn": "On this interval the square-root denominator is positive. With «t=\\sin^{-1}x,\\quad dt=\\dfrac{dx}{\\sqrt{1-x^2}}» it becomes part of the new differential. The upper endpoint is the sine of pi divided by four, in the principal branch. Integrating the exponential leaves it unchanged, while differentiating the linear factor gives one.",
+    "checkEn": "The product rule gives the transformed integrand from the primitive. At zero the primitive is negative one, so subtracting it adds one.",
+    "planTa": "இந்த இடைவெளியில் வர்க்கமூலப் பகுதி நேர்மம். «t=\\sin^{-1}x,\\quad dt=\\dfrac{dx}{\\sqrt{1-x^2}}» என்ற பிரதியீட்டில் அது புதிய வகையீட்டின் பகுதியாகிறது. மேல் எல்லை பையின் நான்கில் ஒரு பங்கின் சைன். அந்தக் கோணம் முதன்மைக் கிளையில் உள்ளது. அடுக்குச் சார்பைத் தொகையிட்டால் அதுவே கிடைக்கும். நேரியல் காரணியை வகையிட்டால் 1 கிடைக்கும்.",
+    "checkTa": "பெருக்கல் விதியால் எதிர்வகைக்கெழுவை வகையிட்டால் பிரதியீட்டுக்குப் பின் கிடைக்கும் சார்பு வருகிறது. பூச்சியத்தில் எதிர்வகைக்கெழுவின் மதிப்பு எதிர்ம ஒன்று. அதைக் கழிக்கும்போது 1 சேர்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute inverse sine and change the bounds.",
+        "ta": "நேர்மாறு சைனைப் பிரதியிட்டு எல்லைகளை மாற்றுக.",
+        "math": [
+          "t=\\sin^{-1}x,\\quad dt=\\dfrac{dx}{\\sqrt{1-x^2}}",
+          "I=\\int_0^{\\pi/4}te^t\\,dt"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply integration by parts.",
+        "ta": "பகுதித் தொகையிடலைப் பயன்படுத்துக.",
+        "math": [
+          "\\begin{aligned}I&=\\left[te^t\\right]_0^{\\pi/4}-\\int_0^{\\pi/4}e^t\\,dt\\\\&=\\left[e^t(t-1)\\right]_0^{\\pi/4}\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the value at zero.",
+        "ta": "பூச்சியத்தில் உள்ள மதிப்பைக் கழிக்கவும்.",
+        "math": [
+          "\\begin{aligned}I&=\\left[e^t(t-1)\\right]_0^{\\pi/4}\\\\&=\\boxed{1+e^{\\pi/4}\\left(\\dfrac\\pi4-1\\right)}\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.4-q4": {
+    "diagram": null,
+    "planEn": "Choose «u=x^2,\\quad u^{\\prime}=2x,\\quad u^{\\prime\\prime}=2» for the factor to differentiate. The third derivative vanishes. Repeated integration of the cosine changes sine to cosine and back, bringing in one factor of one half each time. This makes the repeated parts formula finite.",
+    "checkEn": "At both endpoints the sine terms vanish. The term with cosine also vanishes at zero because it contains x. At the upper endpoint the cosine is negative one, leaving a negative result.",
+    "planTa": "வகையிடும் காரணியாக «u=x^2,\\quad u^{\\prime}=2x,\\quad u^{\\prime\\prime}=2» என எடுத்துக்கொள்க. மூன்றாம் வகைக்கெழு பூச்சியம். கொசைனைத் தொடர்ந்து தொகையிடும்போது சைனும் கொசைனும் மாறி வருகின்றன. ஒவ்வொரு முறையும் அரைப் பெருக்கி கிடைக்கிறது. எனவே பகுதித் தொகையிடல் சூத்திரம் முடிவுறுகிறது.",
+    "checkTa": "இரு எல்லைகளிலும் சைன் உறுப்புகள் பூச்சியம். கொசைன் உறுப்பில் x இருப்பதால் அது பூச்சியத்திலும் மறைகிறது. மேல் எல்லையில் கொசைன் எதிர்ம ஒன்று என்பதால் விடை எதிர்மம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the square and integrate the cosine successively.",
+        "ta": "வர்க்கத்தை வகையிட்டுக் கொசைனை அடுத்தடுத்துத் தொகையிடுக.",
+        "math": [
+          "u=x^2,\\quad u^{\\prime}=2x,\\quad u^{\\prime\\prime}=2",
+          "v_1=\\dfrac{\\sin(2x)}2,\\quad v_2=-\\dfrac{\\cos(2x)}4",
+          "v_3=-\\dfrac{\\sin(2x)}8"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply Bernoulli’s formula to combine the factors.",
+        "ta": "காரணிகளைப் பெர்னோலி சூத்திரத்தால் இணைக்கவும்.",
+        "math": [
+          "F(x)=uv_1-u^{\\prime}v_2+u^{\\prime\\prime}v_3",
+          "\\begin{aligned}F(x)={}&\\dfrac{x^2\\sin(2x)}2\\\\&+\\dfrac{x\\cos(2x)}2-\\dfrac{\\sin(2x)}4\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the primitive at both limits.",
+        "ta": "இரு எல்லைகளிலும் எதிர்வகைக்கெழுவை மதிப்பிடுக.",
+        "math": [
+          "\\begin{aligned}I&=F\\left(\\dfrac\\pi2\\right)-F(0)\\\\&=\\dfrac{\\pi}{4}(-1)-0=\\boxed{-\\dfrac\\pi4}\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.5-q1-i": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2025",
+      "question": "37",
+      "marks": 3
+    },
+    "planEn": "Start with «t=\\tan x,\\quad dx=\\dfrac{dt}{1+t^2}». The original integrand is continuous at the upper endpoint. Apply the substitution with an upper bound below that endpoint and let the bound approach it from the left. The squared cosine and the differential both contain the reciprocal of one plus the square of the new variable. Write the old denominator over that common denominator, then cancel it with the factor from the differential.",
+    "checkEn": "The inverse tangent is zero at the lower bound and approaches half pi at the upper limit. The positive multiplier comes from factoring six out of the new denominator and scaling the variable by the square root of six.",
+    "planTa": "«t=\\tan x,\\quad dx=\\dfrac{dt}{1+t^2}» என்ற பிரதியீட்டில் தொடங்குக. மூலத் தொகையிடப்படும் சார்பு மேல் முனையில் தொடர்ச்சியானது. மேல் முனைக்குக் குறைவான ஓர் எல்லையில் பிரதியீட்டைப் பயன்படுத்தி, அந்த எல்லையை இடப்புறத்திலிருந்து மேல் முனையை அணுகச் செய்க. கொசைன் வர்க்கத்திலும் வகையீட்டிலும் புதிய மாறியின் வர்க்கத்துடன் ஒன்றைக் கூட்டிய கோவையின் தலைகீழி வருகிறது. மூலப் பகுதியை அந்தப் பொதுப் பகுதியுடன் எழுதி, வகையீட்டில் உள்ள காரணியுடன் அதை நீக்குக.",
+    "checkTa": "நேர்மாறு டேன்ஜென்ட்டின் மதிப்பு கீழ் எல்லையில் பூச்சியம். மேல் எல்லையில் அது பையின் அரைப் பங்கை அணுகுகிறது. புதிய பகுதியிலிருந்து ஆறைப் பொதுக் காரணியாக எடுத்து, மாறியை ஆறின் வர்க்கமூலத்தால் வகுக்கும்போது நேர்மப் பெருக்கி கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute tangent and find the new bounds.",
+        "ta": "டேன்ஜென்ட்டைப் பிரதியிட்டு புதிய எல்லைகளைக் காண்க.",
+        "math": [
+          "t=\\tan x,\\quad dx=\\dfrac{dt}{1+t^2}",
+          "x=0\\Rightarrow t=0,\\quad x\\to\\left(\\dfrac\\pi2\\right)^{-}\\Rightarrow t\\to+\\infty"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Rewrite the squared cosine and simplify the denominator.",
+        "ta": "கொசைன் வர்க்கத்தைப் புதிய மாறியால் எழுதி பகுதியைச் சுருக்குக.",
+        "math": [
+          "\\cos^2x=\\dfrac1{1+t^2}",
+          "\\begin{aligned}I&=\\lim_{T\\to\\infty}\\int_0^T\\dfrac{dt/(1+t^2)}{1+5/(1+t^2)}\\\\&=\\lim_{T\\to\\infty}\\int_0^T\\dfrac{dt}{t^2+6}\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the inverse tangent and take the upper limit.",
+        "ta": "நேர்மாறு டேன்ஜென்ட்டைப் பயன்படுத்தி மேல் எல்லையைக் காண்க.",
+        "math": [
+          "F(t)=\\dfrac1{\\sqrt6}\\tan^{-1}\\!\\left(\\dfrac{t}{\\sqrt6}\\right)",
+          "I=\\lim_{T\\to\\infty}\\bigl(F(T)-F(0)\\bigr)=\\boxed{\\dfrac\\pi{2\\sqrt6}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.5-q1-ii": {
+    "diagram": null,
+    "planEn": "Start with «t=\\tan x,\\quad dx=\\dfrac{dt}{1+t^2}». The original integrand is continuous at the upper endpoint. Apply the substitution with an upper bound below that endpoint and let the bound approach it from the left. The squared sine gives a squared new variable in the numerator. Combining the two terms in the old denominator adds five and four copies of that square. The common denominator cancels with the factor from the differential.",
+    "checkEn": "Differentiating the inverse tangent supplies the factor three divided by the square root of five. Together with the prefactor, it reproduces the transformed integrand. The inverse tangent goes from zero to half pi as the new upper bound tends to infinity.",
+    "planTa": "«t=\\tan x,\\quad dx=\\dfrac{dt}{1+t^2}» என்ற பிரதியீட்டில் தொடங்குக. மூலத் தொகையிடப்படும் சார்பு மேல் முனையில் தொடர்ச்சியானது. மேல் முனைக்குக் குறைவான ஓர் எல்லையில் பிரதியீட்டைப் பயன்படுத்தி, அந்த எல்லையை இடப்புறத்திலிருந்து மேல் முனையை அணுகச் செய்க. சைன் வர்க்கத்தின் தொகுதியில் புதிய மாறியின் வர்க்கம் வருகிறது. மூலப் பகுதியின் இரு உறுப்புகளையும் சேர்க்கும்போது அந்த வர்க்கத்தின் ஐந்து மடங்கும் நான்கு மடங்கும் கூடுகின்றன. வகையீட்டில் உள்ள காரணியுடன் பொதுப் பகுதி நீங்குகிறது.",
+    "checkTa": "நேர்மாறு டேன்ஜென்ட்டை வகையிடும்போது மூன்றை ஐந்தின் வர்க்கமூலத்தால் வகுத்த காரணி கிடைக்கிறது. வெளியே உள்ள பெருக்கியுடன் சேர்ந்து அது மாற்றிய தொகையிடப்படும் சார்பைத் தருகிறது. புதிய மேல் எல்லை முடிவிலியை அணுகும்போது நேர்மாறு டேன்ஜென்ட்டின் மதிப்பு பூச்சியத்திலிருந்து பையின் அரைப் பங்கை நோக்கிச் செல்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute tangent and find the new bounds.",
+        "ta": "டேன்ஜென்ட்டைப் பிரதியிட்டு புதிய எல்லைகளைக் காண்க.",
+        "math": [
+          "t=\\tan x,\\quad dx=\\dfrac{dt}{1+t^2}",
+          "x=0\\Rightarrow t=0,\\quad x\\to\\left(\\dfrac\\pi2\\right)^{-}\\Rightarrow t\\to+\\infty"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Rewrite the squared sine and simplify the denominator.",
+        "ta": "சைன் வர்க்கத்தைப் புதிய மாறியால் எழுதி பகுதியைச் சுருக்குக.",
+        "math": [
+          "\\sin^2x=\\dfrac{t^2}{1+t^2}",
+          "\\begin{aligned}I&=\\lim_{T\\to\\infty}\\int_0^T\\dfrac{dt/(1+t^2)}{5+4t^2/(1+t^2)}\\\\&=\\lim_{T\\to\\infty}\\int_0^T\\dfrac{dt}{5+9t^2}\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the inverse tangent and take the upper limit.",
+        "ta": "நேர்மாறு டேன்ஜென்ட்டைப் பயன்படுத்தி மேல் எல்லையைக் காண்க.",
+        "math": [
+          "F(t)=\\dfrac1{3\\sqrt5}\\tan^{-1}\\!\\left(\\dfrac{3t}{\\sqrt5}\\right)",
+          "I=\\lim_{T\\to\\infty}\\bigl(F(T)-F(0)\\bigr)=\\boxed{\\dfrac\\pi{6\\sqrt5}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.6-q1-i": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2026",
+      "question": "28",
+      "marks": 2
+    },
+    "planEn": "Use «S_n=\\dfrac{n-1}{n}S_{n-2}\\quad(n\\ge 2)». To get it, integrate one sine factor by parts and differentiate the remaining power. The endpoint term vanishes. Writing cosine squared as one minus sine squared gives an equation in the original power integral and the one two powers lower.",
+    "checkEn": "The even exponent reaches zero after five reductions. The integral of the zeroth power is the interval length, which supplies the final factor of half pi.",
+    "planTa": "«S_n=\\dfrac{n-1}{n}S_{n-2}\\quad(n\\ge 2)» என்பதனைப் பயன்படுத்துக. இதைப் பெற ஒரு சைன் காரணியைப் பகுதித் தொகையிடலில் தொகையிட்டு, எஞ்சிய அடுக்கை வகையிடுக. முனை உறுப்பு பூச்சியம். கொசைன் வர்க்கத்தை 1 கழித்தல் சைன் வர்க்கம் என மாற்றினால் மூல அடுக்குத் தொகையீட்டையும் இரண்டு படிகள் குறைந்த தொகையீட்டையும் இணைக்கும் சமன்பாடு கிடைக்கும்.",
+    "checkTa": "இரட்டைப்படை அடுக்கு ஐந்து குறைப்புகளுக்குப் பின் பூச்சியத்தை அடைகிறது. பூச்சிய அடுக்கின் தொகையீடு இடைவெளியின் நீளம். அதிலிருந்து பையின் அரைப் பங்கு என்ற இறுதிக் காரணி கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Set up the sine-power reduction.",
+        "ta": "சைன் அடுக்கின் குறைப்புச் சூத்திரத்தை எழுதுக.",
+        "math": [
+          "S_n=\\int_0^{\\pi/2}\\sin^n t\\,dt",
+          "S_n=\\dfrac{n-1}{n}S_{n-2}\\quad(n\\ge 2)",
+          "S_0=\\int_0^{\\pi/2}1\\,dt=\\dfrac\\pi2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Reduce to the zeroth power and evaluate.",
+        "ta": "பூச்சிய அடுக்கு வரை குறைத்து மதிப்பிடுக.",
+        "math": [
+          "S_{10}=\\dfrac9{10}\\dfrac78\\dfrac56\\dfrac34\\dfrac12 S_0",
+          "I=\\dfrac{63}{256}\\cdot\\dfrac\\pi2=\\boxed{\\dfrac{63\\pi}{512}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.6-q1-ii": {
+    "diagram": null,
+    "planEn": "The cosine power obeys «C_n=\\dfrac{n-1}{n}C_{n-2}\\quad(n\\ge 2)». Reflecting the angle about the midpoint interchanges sine and cosine. Both powers therefore have the same integral on these bounds.",
+    "checkEn": "Each reduction lowers the exponent by two. Starting from seven therefore leaves the first power, whose integral is one.",
+    "planTa": "கொசைன் அடுக்கிற்கு «C_n=\\dfrac{n-1}{n}C_{n-2}\\quad(n\\ge 2)» பொருந்துகிறது. இடைவெளியின் நடுப்புள்ளியைப் பொறுத்துக் கோணத்தைப் பிரதிபலித்தால் சைனும் கொசைனும் இடம் மாறுகின்றன. எனவே இதே எல்லைகளில் இரு அடுக்குகளின் தொகையீடுகளும் சமம்.",
+    "checkTa": "ஒவ்வொரு குறைப்பும் அடுக்கை இரண்டால் குறைக்கிறது. ஏழில் தொடங்கும்போது முதல் அடுக்கு எஞ்சுகிறது. அதன் தொகையீடு 1.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Set up the cosine-power reduction.",
+        "ta": "கொசைன் அடுக்கின் குறைப்புச் சூத்திரத்தை எழுதுக.",
+        "math": [
+          "C_n=\\int_0^{\\pi/2}\\cos^n x\\,dx",
+          "C_n=\\dfrac{n-1}{n}C_{n-2}\\quad(n\\ge 2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Reduce the seventh power to the first power.",
+        "ta": "ஏழாம் அடுக்கை முதல் அடுக்கு வரை குறைக்கவும்.",
+        "math": [
+          "C_7=\\dfrac67\\dfrac45\\dfrac23 C_1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the first-power integral.",
+        "ta": "முதல் அடுக்குத் தொகையீட்டை மதிப்பிடுக.",
+        "math": [
+          "C_1=\\left[\\sin x\\right]_0^{\\pi/2}=1",
+          "I=\\boxed{\\dfrac{16}{35}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.6-q1-iii": {
+    "diagram": null,
+    "planEn": "«t=2x,\\quad dx=\\dfrac12\\,dt» doubles the angle and takes the upper bound to half pi. The differential gives a factor of one half outside the standard sine-power integral.",
+    "checkEn": "The sixth power reduces to zero. One factor of one half comes from the angle change, and the zeroth-power integral gives the interval length.",
+    "planTa": "«t=2x,\\quad dx=\\dfrac12\\,dt» என்ற பிரதியீடு கோணத்தை இரட்டிப்பாக்கி மேல் எல்லையைப் பையின் அரைப் பங்காக மாற்றுகிறது. வகையீட்டில் உள்ள அரைக் காரணி வழக்கமான சைன் அடுக்குத் தொகையீட்டிற்கு வெளியே வருகிறது.",
+    "checkTa": "ஆறாம் அடுக்கு பூச்சியம் வரை குறைகிறது. ஓர் அரைக் காரணி கோண மாற்றத்திலிருந்து வருகிறது. பூச்சிய அடுக்குத் தொகையீடு இடைவெளியின் நீளத்தைத் தருகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Change the angle and transform the bounds.",
+        "ta": "கோணத்தை மாற்றி எல்லைகளையும் மாற்றுக.",
+        "math": [
+          "t=2x,\\quad dx=\\dfrac12\\,dt",
+          "x=0\\Rightarrow t=0,\\quad x=\\dfrac\\pi4\\Rightarrow t=\\dfrac\\pi2",
+          "S_n=\\int_0^{\\pi/2}\\sin^n t\\,dt",
+          "I=\\dfrac12 S_6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the sine-power reduction.",
+        "ta": "சைன் அடுக்கின் குறைப்புச் சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "S_n=\\dfrac{n-1}{n}S_{n-2}\\quad(n\\ge 2)",
+          "S_6=\\dfrac56\\dfrac34\\dfrac12S_0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the last sine integral and multiply.",
+        "ta": "இறுதிச் சைன் தொகையீட்டை மதிப்பிட்டுப் பெருக்குக.",
+        "math": [
+          "S_0=\\int_0^{\\pi/2}1\\,dt=\\dfrac\\pi2",
+          "I=\\dfrac12\\cdot\\dfrac5{16}\\cdot\\dfrac\\pi2=\\boxed{\\dfrac{5\\pi}{64}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.6-q1-iv": {
+    "diagram": null,
+    "planEn": "«t=3x,\\quad dx=\\dfrac13\\,dt» takes the upper bound from one sixth of pi to half pi. The differential contributes one third. Apply the reduction twice to reach the first power.",
+    "checkEn": "The first-power sine integral is one. Multiply the two reduction factors and the one third from the differential.",
+    "planTa": "«t=3x,\\quad dx=\\dfrac13\\,dt» என்ற பிரதியீட்டால் மேல் எல்லை பையின் ஆறில் ஒரு பங்கிலிருந்து அரைப் பங்காகிறது. வகையீட்டிலிருந்து மூன்றில் ஒரு பங்கு கிடைக்கிறது. இருமுறை குறைத்தால் முதல் அடுக்கு கிடைக்கும்.",
+    "checkTa": "முதல் அடுக்குச் சைன் தொகையீடு 1. இரு குறைப்புக் காரணிகளையும் வகையீட்டிலிருந்து கிடைக்கும் மூன்றில் ஒரு பங்கையும் பெருக்குக.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Change the angle and transform the bounds.",
+        "ta": "கோணத்தை மாற்றி எல்லைகளையும் மாற்றுக.",
+        "math": [
+          "t=3x,\\quad dx=\\dfrac13\\,dt",
+          "x=0\\Rightarrow t=0,\\quad x=\\dfrac\\pi6\\Rightarrow t=\\dfrac\\pi2",
+          "S_n=\\int_0^{\\pi/2}\\sin^n t\\,dt",
+          "I=\\dfrac13 S_5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the sine-power reduction.",
+        "ta": "சைன் அடுக்கின் குறைப்புச் சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "S_n=\\dfrac{n-1}{n}S_{n-2}\\quad(n\\ge 2)",
+          "S_5=\\dfrac45\\dfrac23 S_1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the last sine integral and multiply.",
+        "ta": "இறுதிச் சைன் தொகையீட்டை மதிப்பிட்டுப் பெருக்குக.",
+        "math": [
+          "S_1=\\left[-\\cos t\\right]_0^{\\pi/2}=1",
+          "I=\\dfrac13\\cdot\\dfrac8{15}\\cdot 1=\\boxed{\\dfrac8{45}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.6-q1-v": {
+    "diagram": null,
+    "planEn": "«\\sin^2x\\cos^4x=\\cos^4x-\\cos^6x» expresses the product as a difference of two cosine powers. The cosine reduction links the sixth power directly to the fourth, so one integral supplies both terms.",
+    "checkEn": "The zeroth-power integral is half pi. After expressing both terms with the fourth-power integral, the remaining coefficient is one sixth.",
+    "planTa": "«\\sin^2x\\cos^4x=\\cos^4x-\\cos^6x» என்ற முற்றொருமை பெருக்கலை இரு கொசைன் அடுக்குகளின் வேறுபாடாக எழுதுகிறது. கொசைன் குறைப்புச் சூத்திரம் ஆறாம் அடுக்கை நான்காம் அடுக்குடன் நேரடியாக இணைக்கிறது. எனவே ஒரு தொகையீட்டைக் கொண்டு இரு உறுப்புகளையும் காணலாம்.",
+    "checkTa": "பூச்சிய அடுக்குத் தொகையீடு பையின் அரைப் பங்கு. இரு உறுப்புகளையும் நான்காம் அடுக்குத் தொகையீட்டைக் கொண்டு எழுதியபின் ஆறில் ஒரு பங்கு என்ற கெழு எஞ்சுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the identity for sine squared.",
+        "ta": "சைன் வர்க்க முற்றொருமையைப் பயன்படுத்துக.",
+        "math": [
+          "\\sin^2x\\cos^4x=\\cos^4x-\\cos^6x",
+          "C_n=\\int_0^{\\pi/2}\\cos^n x\\,dx",
+          "I=C_4-C_6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the sixth power in terms of the fourth.",
+        "ta": "ஆறாம் அடுக்கை நான்காம் அடுக்கைக் கொண்டு எழுதுக.",
+        "math": [
+          "C_n=\\dfrac{n-1}{n}C_{n-2}\\quad(n\\ge 2)",
+          "C_6=\\dfrac56 C_4",
+          "C_4=\\dfrac34\\dfrac12 C_0=\\dfrac{3\\pi}{16}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract and simplify.",
+        "ta": "கழித்துச் சுருக்குக.",
+        "math": [
+          "I=\\left(1-\\dfrac56\\right)\\dfrac{3\\pi}{16}=\\boxed{\\dfrac\\pi{32}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.6-q1-vi": {
+    "diagram": null,
+    "planEn": "«t=\\dfrac x4,\\quad dx=4\\,dt» takes two pi to half pi. Since the original angle is four times the new one, the differential contributes a factor of four outside the integral.",
+    "checkEn": "The standard seventh-power sine integral is sixteen over thirty-five. Multiplying by four accounts for the change in the angle variable.",
+    "planTa": "«t=\\dfrac x4,\\quad dx=4\\,dt» என்ற பிரதியீடு இரண்டு பையைப் பையின் அரைப் பங்காக மாற்றுகிறது. மூலக் கோணம் புதிய கோணத்தின் நான்கு மடங்கு. எனவே வகையீட்டிலிருந்து நான்கு என்ற காரணி தொகையீட்டிற்கு வெளியே வருகிறது.",
+    "checkTa": "வழக்கமான ஏழாம் அடுக்குச் சைன் தொகையீடு பதினாறை முப்பத்தைந்தால் வகுத்த மதிப்பு. கோண மாறியின் மாற்றத்தைக் கணக்கில் கொள்ள நான்கால் பெருக்குக.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Change the angle and transform the bounds.",
+        "ta": "கோணத்தை மாற்றி எல்லைகளையும் மாற்றுக.",
+        "math": [
+          "t=\\dfrac x4,\\quad dx=4\\,dt",
+          "x=0\\Rightarrow t=0,\\quad x=2\\pi\\Rightarrow t=\\dfrac\\pi2",
+          "S_n=\\int_0^{\\pi/2}\\sin^n t\\,dt",
+          "I=4S_7"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the sine-power reduction.",
+        "ta": "சைன் அடுக்கின் குறைப்புச் சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "S_n=\\dfrac{n-1}{n}S_{n-2}\\quad(n\\ge 2)",
+          "S_7=\\dfrac67\\dfrac45\\dfrac23 S_1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the last sine integral and multiply.",
+        "ta": "இறுதிச் சைன் தொகையீட்டை மதிப்பிட்டுப் பெருக்குக.",
+        "math": [
+          "S_1=\\left[-\\cos t\\right]_0^{\\pi/2}=1",
+          "I=4\\cdot\\dfrac{16}{35}\\cdot 1=\\boxed{\\dfrac{64}{35}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.6-q1-vii": {
+    "diagram": null,
+    "planEn": "Keep one sine factor for the differential in «u=\\cos\\theta,\\quad du=-\\sin\\theta\\,d\\theta». The two remaining sine factors form the square, which becomes one minus the square of the new variable.",
+    "checkEn": "The new bounds initially go from one to zero. The minus sign from the differential reverses them, giving a positive integral of the polynomial.",
+    "planTa": "«u=\\cos\\theta,\\quad du=-\\sin\\theta\\,d\\theta» என்ற பிரதியீட்டில் ஒரு சைன் காரணியை வகையீட்டிற்கு வைத்துக்கொள்க. எஞ்சிய இரு சைன் காரணிகள் சைன் வர்க்கமாகும். இது 1 கழித்தல் புதிய மாறியின் வர்க்கம் என மாறும்.",
+    "checkTa": "புதிய எல்லைகள் முதலில் 1-இலிருந்து பூச்சியம் வரை செல்கின்றன. வகையீட்டின் எதிர்மக் குறியால் அவற்றின் வரிசை மாறுகிறது. பல்லுறுப்புக்கோவையின் தொகையீடு நேர்மமாகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Save one sine factor and substitute cosine.",
+        "ta": "ஒரு சைன் காரணியை வைத்துக் கொசைனைப் பிரதியிடுக.",
+        "math": [
+          "u=\\cos\\theta,\\quad du=-\\sin\\theta\\,d\\theta",
+          "\\theta=0\\Rightarrow u=1,\\quad\\theta=\\dfrac\\pi2\\Rightarrow u=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Rewrite sine squared and reverse the bounds.",
+        "ta": "சைன் வர்க்கத்தை மாற்றி எல்லைகளின் வரிசையைத் திருப்புக.",
+        "math": [
+          "\\begin{aligned}I&=-\\int_1^0(1-u^2)u^5\\,du\\\\&=\\int_0^1(u^5-u^7)\\,du\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the polynomial and evaluate.",
+        "ta": "பல்லுறுப்புக்கோவையைத் தொகையிட்டு மதிப்பிடுக.",
+        "math": [
+          "F(u)=\\dfrac{u^6}6-\\dfrac{u^8}8",
+          "I=\\dfrac16-\\dfrac18=\\boxed{\\dfrac1{24}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.6-q1-viii": {
+    "diagram": null,
+    "planEn": "Both powers are nonnegative integers, so «\\int_0^1 x^m(1-x)^n\\,dx=\\dfrac{m!\\,n!}{(m+n+1)!}» applies. Integrating by parts transfers one degree at a time until the power of one minus x reaches zero.",
+    "checkEn": "As a separate check, expand the cube first. Integrating the resulting four terms over zero to one gives the same value.",
+    "planTa": "இரு அடுக்குகளும் குறையெண்ணல்லாத முழுக்கள். எனவே «\\int_0^1 x^m(1-x)^n\\,dx=\\dfrac{m!\\,n!}{(m+n+1)!}» பொருந்தும். பகுதித் தொகையிடலைப் பயன்படுத்தும்போது 1 கழித்தல் x என்பதன் அடுக்கு ஒவ்வொரு முறையும் ஒன்று குறைந்து பூச்சியத்தை அடையும்.",
+    "checkTa": "தனியாகச் சரிபார்க்க முதலில் முப்படியை விரிவாக்குக. கிடைக்கும் நான்கு உறுப்புகளையும் பூச்சியத்திலிருந்து 1 வரை தொகையிட்டால் அதே மதிப்பு கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Identify both powers in the reduction formula.",
+        "ta": "குறைப்புச் சூத்திரத்திற்கான இரு அடுக்குகளை அறிக.",
+        "math": [
+          "m=2,\\quad n=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the formula for complementary powers.",
+        "ta": "நிரப்புக் காரணிகளின் அடுக்குகளுக்கான சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\int_0^1 x^m(1-x)^n\\,dx=\\dfrac{m!\\,n!}{(m+n+1)!}",
+          "m+n+1=2+3+1=6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the factorials and simplify.",
+        "ta": "காரணியங்களைக் கணக்கிட்டுச் சுருக்குக.",
+        "math": [
+          "I=\\dfrac{2!\\,3!}{6!}=\\dfrac{12}{720}=\\boxed{\\dfrac1{60}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.7-q1-i": {
+    "diagram": null,
+    "planEn": "Use the linear change of variable to leave the exponential with coefficient one. The fifth power and the differential together give six factors of one third.",
+    "checkEn": "The transformed integrand is continuous at zero. Exponential decay dominates the fifth power at infinity, so the Gamma value applies to the convergent improper integral.",
+    "planTa": "அடுக்குக்குறியின் உள்ளீட்டுக் கெழு 1 ஆகும்படி நேரியல் மாறி மாற்றத்தைப் பயன்படுத்துக. ஐந்தாம் அடுக்கும் வகையீடும் சேர்ந்து மூன்றில் ஒன்றின் ஆறு காரணிகளைத் தருகின்றன.",
+    "checkTa": "மாற்றிய தொகையிடப்படும் சார்பு பூச்சியத்தில் தொடர்ச்சியானது. முடிவிலியில் அடுக்குக்குறிச் சரிவு ஐந்தாம் அடுக்கின் வளர்ச்சியைவிட வேகமானது. எனவே குவியும் தகாத் தொகையீட்டிற்கு காமா மதிப்பைப் பயன்படுத்தலாம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Rescale the exponent and transform the differential.",
+        "ta": "அடுக்குக்குறியின் உள்ளீட்டை அளவுமாற்றி வகையீட்டை மாற்றுக.",
+        "math": [
+          "t=3x,\\quad dx=\\dfrac{dt}{3}",
+          "I=\\dfrac{1}{3^6}\\int_0^\\infty t^5e^{-t}\\,dt"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the Gamma integral at the positive integer six.",
+        "ta": "நேர்ம முழு எண் 6-இல் காமா தொகையீட்டைப் பயன்படுத்துக.",
+        "math": [
+          "\\int_0^\\infty t^5e^{-t}\\,dt=\\Gamma(6)=5!=120"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide by the scale factor and simplify.",
+        "ta": "அளவுக் காரணியால் வகுத்து எளிமையாக்குக.",
+        "math": [
+          "I=\\dfrac{120}{729}=\\boxed{\\dfrac{40}{243}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.7-q1-ii": {
+    "diagram": null,
+    "planEn": "Write the reciprocal cosine power using secants. After one secant square goes into the differential, use the identity relating the remaining secant squares to tangent.",
+    "checkEn": "Although the original denominator tends to zero, the transformed polynomial times the decaying exponential has finite Gamma moments. This checks convergence at the upper end.",
+    "planTa": "கொசைனின் தலைகீழ் அடுக்கைச் சீகன்ட்டால் எழுதுக. ஒரு சீகன்ட் வர்க்கம் வகையீட்டில் சேர்ந்தபின் எஞ்சிய சீகன்ட் வர்க்கங்களை டேன்ஜென்ட்டுடன் தொடர்புபடுத்தும் முற்றொருமையைப் பயன்படுத்துக.",
+    "checkTa": "மூலப் பகுதி பூச்சியத்தை அணுகுகிறது. ஆனால் மாற்றிய பல்லுறுப்பைச் சரியும் அடுக்குச் சார்பால் பெருக்கும்போது முடிவுறு காமா மதிப்புகள் கிடைக்கின்றன. இதனால் மேல் முனையில் குவிதல் உறுதியாகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute tangent and retain one secant square for the differential.",
+        "ta": "டேன்ஜென்ட்டைப் பிரதியிட்டு ஒரு சீகன்ட் வர்க்கத்தை வகையீட்டிற்கு வைத்துக்கொள்ளவும்.",
+        "math": [
+          "t=\\tan x,\\quad dt=\\sec^2x\\,dx",
+          "\\sec^6x\\,dx=(1+t^2)^2\\,dt"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The upper bound tends to infinity. Expand the square.",
+        "ta": "மேல் எல்லை முடிவிலியை அணுகுகிறது. வர்க்கத்தை விரிவாக்குக.",
+        "math": [
+          "I=\\int_0^\\infty e^{-t}(1+2t^2+t^4)\\,dt"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the three Gamma moments and add.",
+        "ta": "மூன்று காமா மதிப்புகளைக் கணக்கிட்டுக் கூட்டுக.",
+        "math": [
+          "I=\\Gamma(1)+2\\Gamma(3)+\\Gamma(5)",
+          "I=0!+2\\cdot2!+4!=\\boxed{29}"
+        ]
+      }
+    ]
+  },
+  "g12-ch9-ex9.7-q2": {
+    "diagram": null,
+    "planEn": "The positive parameter makes the substitution increasing on the given interval and preserves the two limits. A factor from the cubic combines with the differential, and the square of the old variable supplies the new variable.",
+    "checkEn": "The positive root gives the stated integral when substituted back into the Gamma expression. A negative parameter would make the exponential increase instead of decay.",
+    "planTa": "நேர்ம அளபுருவால் கொடுக்கப்பட்ட இடைவெளியில் பிரதியீட்டுச் சார்பு ஏறுகிறது; இரு எல்லைகளும் மாறவில்லை. மூன்றாம் அடுக்கிலிருந்து ஒரு காரணி வகையீட்டுடன் சேர்கிறது. பழைய மாறியின் வர்க்கத்திலிருந்து புதிய மாறி கிடைக்கிறது.",
+    "checkTa": "நேர்ம வர்க்கமூலத்தை காமா கோவையில் மீண்டும் பிரதியிட்டால் கொடுக்கப்பட்ட தொகையீட்டு மதிப்பு கிடைக்கிறது. எதிர்ம அளபுருவிற்கு அடுக்குச் சார்பு சரிவதற்குப் பதிலாக வளரும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute the entire positive quadratic in the exponential.",
+        "ta": "அடுக்குக்குறியில் உள்ள நேர்ம இருபடிக் கோவை முழுவதையும் பிரதியிடுக.",
+        "math": [
+          "t=\\alpha x^2,\\quad dt=2\\alpha x\\,dx",
+          "x^3\\,dx=\\dfrac{t}{2\\alpha^2}\\,dt"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the Gamma integral and equate it to the given value.",
+        "ta": "காமா தொகையீட்டைப் பயன்படுத்திக் கொடுக்கப்பட்ட மதிப்புக்குச் சமப்படுத்துக.",
+        "math": [
+          "\\dfrac{1}{2\\alpha^2}\\int_0^\\infty te^{-t}\\,dt=32",
+          "\\Gamma(2)=1!,\\quad \\alpha^2=\\dfrac1{64}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Select the positive root and verify it.",
+        "ta": "நேர்ம வர்க்கமூலத்தைத் தேர்ந்தெடுத்துச் சரிபார்க்கவும்.",
+        "math": [
+          "\\boxed{\\alpha=\\dfrac18}",
+          "\\dfrac{1}{2(1/8)^2}=32"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.3-q1-i": {
+    "diagram": null,
+    "planEn": "Every non-vertical straight line has finite slope and an intercept on the vertical axis. The first derivative removes the intercept. The second derivative removes the slope.",
+    "checkEn": "A zero second derivative gives a constant first derivative, so integrating twice recovers a line with two arbitrary constants.",
+    "planTa": "நேர்க்குத்து அல்லாத ஒவ்வொரு நேர்க்கோட்டிற்கும் முடிவுறு சாய்வும் செங்குத்து அச்சில் ஒரு வெட்டுத்துண்டும் உண்டு. முதல் வகையீடு வெட்டுத்துண்டை நீக்குகிறது. இரண்டாவது வகையீடு சாய்வை நீக்குகிறது.",
+    "checkTa": "இரண்டாம் வகைக்கெழு பூச்சியம் என்றால் முதல் வகைக்கெழு மாறிலி. எனவே இருமுறை தொகையிட்டால் இரு ஏதேனும் மாறிலிகளைக் கொண்ட நேர்க்கோடு கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the line as a graph of y against x and differentiate once.",
+        "ta": "நேர்க்கோட்டை x-ஐச் சார்ந்த y-இன் வரைபடமாக எழுதி ஒருமுறை வகையிடுக.",
+        "math": [
+          "y=mx+c",
+          "\\dfrac{dy}{dx}=m"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the constant slope to eliminate it.",
+        "ta": "நிலையான சாய்வை நீக்க மீண்டும் வகையிடுக.",
+        "math": [
+          "\\dfrac{d^2y}{dx^2}=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.3-q1-ii": {
+    "diagram": null,
+    "planEn": "A non-horizontal line gives one x-value for each y-value. In this coordinate representation its slope is the change in x per unit change in y.",
+    "checkEn": "In particular, a vertical line has constant x, so both derivatives with respect to y vanish, as required.",
+    "planTa": "கிடைமட்டம் அல்லாத ஒரு நேர்க்கோட்டில் ஒவ்வொரு y மதிப்பிற்கும் ஓர் x மதிப்பு உண்டு. இவ்வடிவில் ஓர் அலகு y மாறுபாட்டிற்கான x மாறுபாடே சாய்வு.",
+    "checkTa": "குறிப்பாக, செங்குத்து நேர்க்கோட்டில் x மாறிலி. எனவே y-ஐப் பொறுத்த இரு வகைக்கெழுக்களும் பூச்சியம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use y as the independent variable and differentiate once.",
+        "ta": "y-ஐச் சாரா மாறியாகக் கொண்டு ஒருமுறை வகையிடுக.",
+        "math": [
+          "x=my+c",
+          "\\dfrac{dx}{dy}=m"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate again to eliminate the remaining constant.",
+        "ta": "எஞ்சிய மாறிலியை நீக்க மீண்டும் வகையிடுக.",
+        "math": [
+          "\\dfrac{d^2x}{dy^2}=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.3-q2": {
+    "diagram": null,
+    "planEn": "A straight line touches the circle when its shortest distance from the origin equals the radius. Use the point-to-line distance and replace the intercept by its value at a point on the graph.",
+    "checkEn": "A horizontal tangent has zero slope and its height has magnitude equal to the radius. The finite-slope equation reproduces this check. Vertical lines have no finite derivative of y with respect to x.",
+    "planTa": "ஆதியிலிருந்து ஒரு நேர்க்கோட்டிற்கான மிகக் குறைந்த தொலைவு ஆரத்திற்குச் சமமாக இருந்தால் அக்கோடு வட்டத்தைத் தொடும். புள்ளிக்கும் கோட்டிற்குமான தொலைவுச் சூத்திரத்தைப் பயன்படுத்தி, வரைபடப் புள்ளியிலிருந்து வெட்டுத்துண்டைக் கண்டறிக.",
+    "checkTa": "கிடைமட்டத் தொடுகோட்டின் சாய்வு பூச்சியம். அதன் உயரத்தின் தனிமதிப்பு ஆரம். முடிவுறு சாய்வுச் சமன்பாடு இதைத் தருகிறது. செங்குத்துக் கோடுகளில் x-ஐப் பொறுத்த y-இன் வகைக்கெழு முடிவுறு மதிப்பாக இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "For a finite slope, set the perpendicular distance from the centre to the tangent equal to the radius.",
+        "ta": "முடிவுறு சாய்விற்கு, மையத்திலிருந்து தொடுகோட்டிற்கான செங்குத்துத் தொலைவை ஆரத்திற்குச் சமமாக்குக.",
+        "math": [
+          "y=px+c,\\quad p=y'",
+          "\\dfrac{|c|}{\\sqrt{1+p^2}}=r"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute for the intercept and square.",
+        "ta": "வெட்டுத்துண்டிற்கான கோவையைப் பிரதியிட்டு வர்க்கப்படுத்துக.",
+        "math": [
+          "c=y-xp",
+          "(xy'-y)^2=r^2\\bigl(1+(y')^2\\bigr)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Include the vertical tangents separately.",
+        "ta": "செங்குத்துத் தொடுகோடுகளைத் தனியாகச் சேர்க்கவும்.",
+        "math": [
+          "x=\\pm r"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.3-q3": {
+    "diagram": null,
+    "planEn": "Since the circle passes through the origin, the radius is the absolute value of the centre’s x-coordinate. This leaves only one constant to eliminate.",
+    "checkEn": "The substitution avoids division by x. The graph equation applies at points where the circle branch is differentiable as y in terms of x.",
+    "planTa": "வட்டம் ஆதி வழியாகச் செல்வதால் மையத்தின் x-ஆயத்தொலைவின் தனிமதிப்பே ஆரம். எனவே நீக்குவதற்கு ஒரே ஒரு மாறிலியே உள்ளது.",
+    "checkTa": "பிரதியிடுவதால் x-ஆல் வகுக்கத் தேவையில்லை. x-ஐச் சார்ந்த y ஆக வட்டக் கிளை வகையிடத்தக்க புள்ளிகளில் வரைபடச் சமன்பாடு பொருந்தும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the circle with centre (a, 0) and radius equal to the distance to the origin.",
+        "ta": "மையம் (a, 0), ஆரம் ஆதிக்கான தொலைவு ஆகியவற்றைக் கொண்டு வட்டச் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "(x-a)^2+y^2=a^2,\\quad a\\ne0",
+          "x^2+y^2=2ax"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate once and substitute for the centre coordinate.",
+        "ta": "ஒருமுறை வகையிட்டு மைய ஆயத்தொலைவைப் பிரதியிடுக.",
+        "math": [
+          "a=x+yy'",
+          "x^2+2xyy'-y^2=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.3-q4": {
+    "diagram": null,
+    "planEn": "The latus rectum length fixes the positive parameter a. The two arbitrary vertex coordinates determine the translation. The direction can be either horizontal orientation.",
+    "checkEn": "Both printed keys give the right-opening equation. A horizontal reflection changes the sign of the first derivative and leaves the second derivative unchanged. This converts the right-opening equation into the left-opening equation.",
+    "planTa": "செவ்வகலத்தின் நீளம் மிகை அளவுரு a-ஐ நிர்ணயிக்கிறது. இடப்பெயர்ச்சியை இரு ஏதேனும் முனை ஆயத்தொலைவுகள் தீர்மானிக்கின்றன. கிடைமட்டத்தில் இரு திசைகளிலும் பரவளையம் திறக்கலாம்.",
+    "checkTa": "இரு அச்சு விடைக்குறிப்புகளும் வலப்புறம் திறக்கும் சமன்பாட்டைத் தருகின்றன. கிடைமட்ட எதிரொளிப்பில் முதல் வகைக்கெழுவின் குறி மாறும். இரண்டாம் வகைக்கெழு மாறாது. இதனால் வலப்புறச் சமன்பாட்டிலிருந்து இடப்புறச் சமன்பாடு கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let (h, k) be the vertex and let the sign indicate right or left opening.",
+        "ta": "முனை (h, k) என்க. குறி வலப்புறம் அல்லது இடப்புறம் திறப்பதைக் குறிக்கும்.",
+        "math": [
+          "(y-k)^2=4\\varepsilon a(x-h)",
+          "a>0,\\quad \\varepsilon\\in\\{1,-1\\}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate twice with respect to x on a differentiable graph branch.",
+        "ta": "வகையிடத்தக்க வரைபடக் கிளையில் x-ஐப் பொறுத்து இருமுறை வகையிடுக.",
+        "math": [
+          "(y-k)y'=2\\varepsilon a",
+          "(y')^2+(y-k)y''=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply the second relation by the first derivative and substitute. Read the right-opening and left-opening equations in order.",
+        "ta": "இரண்டாம் தொடர்பை முதல் வகைக்கெழுவால் பெருக்கிப் பிரதியிடுக. வலப்புறம், இடப்புறம் திறப்பவற்றின் சமன்பாடுகள் முறையே கிடைக்கின்றன.",
+        "math": [
+          "(y')^3+2\\varepsilon a y''=0",
+          "(y')^3+2ay''=0",
+          "(y')^3-2ay''=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.3-q5": {
+    "diagram": null,
+    "planEn": "The fixed vertex and axis leave just the quadratic coefficient free. Its sign chooses upward or downward opening.",
+    "checkEn": "At the vertex the equation still holds because the method never divides by x. Substituting the full quadratic family gives zero for either sign of the coefficient.",
+    "planTa": "முனையும் அச்சும் மாறாமல் இருப்பதால் இருபடி கெழு மட்டுமே ஏதேனும் மாறிலி. அதன் குறி மேல் அல்லது கீழ் திறப்பதைத் தீர்மானிக்கிறது.",
+    "checkTa": "x-ஆல் வகுக்காததால் முனையிலும் சமன்பாடு பொருந்துகிறது. முழு இருபடிக் குடும்பத்தையும் பிரதியிட்டால் கெழுவின் இரு குறிகளுக்கும் பூச்சியம் கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the family with the fixed vertex and differentiate.",
+        "ta": "மாறாத முனையைக் கொண்டு பரவளையக் குடும்பத்தை எழுதி வகையிடுக.",
+        "math": [
+          "y+1=Cx^2,\\quad C\\ne0",
+          "\\dfrac{d}{dx}x^2=2x",
+          "y'=2Cx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply the derivative by x and replace the quadratic term using the original equation.",
+        "ta": "வகைக்கெழுவை x-ஆல் பெருக்கி, மூலச் சமன்பாட்டைக் கொண்டு இருபடி உறுப்பைப் பிரதியிடுக.",
+        "math": [
+          "xy'-2y-2=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.3-q6": {
+    "diagram": null,
+    "planEn": "The squared semiaxis length is the reciprocal of its coefficient. The longer y-semiaxis therefore gives the smaller coefficient. Differentiating provides two equations for elimination.",
+    "checkEn": "Both coordinates depend on the ellipse constraints. Apply the derived equation on differentiable graph branches, and keep the original condition on the semiaxes when selecting the intended family.",
+    "planTa": "அரை அச்சு நீளத்தின் வர்க்கம் அதன் கெழுவின் தலைகீழி. எனவே நீண்ட y-அரை அச்சின் கெழு சிறியது. வகையிடுவதால் மாறிலிகளை நீக்க இரு சமன்பாடுகள் கிடைக்கின்றன.",
+    "checkTa": "இரு ஆயத்தொலைவுகளும் நீள்வட்ட நிபந்தனைகளுக்கு உட்பட்டவை. வகையிடத்தக்க வரைபடக் கிளைகளில் கிடைத்த சமன்பாட்டைப் பயன்படுத்துக. தேவையான குடும்பத்தைத் தேர்ந்தெடுக்க அரை அச்சுகளின் மூல நிபந்தனையைத் தக்கவைக்கவும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use an origin-centred ellipse with its larger semiaxis along the y-axis.",
+        "ta": "ஆதியை மையமாகவும் y-அச்சுத் திசையில் பெரிய அரை அச்சையும் கொண்ட நீள்வட்டத்தைப் பயன்படுத்துக.",
+        "math": [
+          "Ax^2+By^2=1,\\quad A>B>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate with respect to x twice. Apply the product rule to the product of y and its first derivative.",
+        "ta": "x-ஐப் பொறுத்து இருமுறை வகையிடுக. y மற்றும் அதன் முதல் வகைக்கெழுவின் பெருக்கற்பலனுக்கு பெருக்கல் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "Ax+Byy'=0",
+          "A+B\\bigl((y')^2+yy''\\bigr)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply the second relation by x, subtract the first, and cancel the positive coefficient B.",
+        "ta": "இரண்டாம் தொடர்பை x-ஆல் பெருக்கி முதலாவதைக் கழித்து, மிகைக் கெழு B-ஐ நீக்குக.",
+        "math": [
+          "x(y')^2+xyy''-yy'=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.3-q7": {
+    "diagram": null,
+    "planEn": "Each differentiation multiplies an exponential by the coefficient of x in its exponent. The two coefficients have equal squares.",
+    "checkEn": "Each exponential individually satisfies the same second-order equation. Any sum with constant coefficients satisfies it by linearity.",
+    "planTa": "ஒவ்வொரு வகையீடும் அடுக்குக்குறிச் சார்பை அதன் அடுக்கிலுள்ள x-இன் கெழுவால் பெருக்குகிறது. இரண்டு கெழுக்களின் வர்க்கங்களும் சமம்.",
+    "checkTa": "ஒவ்வோர் அடுக்குக்குறிச் சார்பும் அதே இரண்டாம் வரிசைச் சமன்பாட்டை நிறைவு செய்கிறது. நேரியல் தன்மையால் மாறிலிக் கெழுக்களுடன் அவற்றின் கூட்டலும் அதை நிறைவு செய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the two exponentials, keeping the sign of each exponent coefficient.",
+        "ta": "ஒவ்வொரு அடுக்கின் கெழுவின் குறியையும் தக்கவைத்து இரு அடுக்குக்குறிச் சார்புகளையும் வகையிடுக.",
+        "math": [
+          "y'=8Ae^{8x}-8Be^{-8x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate again and replace the common exponential combination with y.",
+        "ta": "மீண்டும் வகையிட்டு, பொதுவான அடுக்குக்குறிக் கோவைக்கு y-ஐப் பிரதியிடுக.",
+        "math": [
+          "8^2=(-8)^2=64",
+          "y''=64Ae^{8x}+64Be^{-8x}",
+          "y''-64y=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.3-q8": {
+    "diagram": null,
+    "planEn": "Separate the known quadratic term from the exponential family. Both exponentials return to their original form after two derivatives.",
+    "checkEn": "The product rule contributes two copies of the first derivative to the result. Keeping the product intact avoids a division by x.",
+    "planTa": "தெரிந்த இருபடி உறுப்பை அடுக்குக்குறிக் குடும்பத்திலிருந்து பிரிக்கவும். இரு அடுக்குக்குறிச் சார்புகளையும் இருமுறை வகையிடும்போது அவற்றின் மூல வடிவமே மீண்டும் கிடைக்கிறது.",
+    "checkTa": "பெருக்கல் விதியால் முதல் வகைக்கெழு இருமுறை முடிவில் வருகிறது. பெருக்கற்பலனை அப்படியே வைத்திருப்பதால் x-ஆல் வகுக்கத் தேவையில்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Group the terms that contain the arbitrary constants.",
+        "ta": "ஏதேனும் மாறிலிகளைக் கொண்ட உறுப்புகளை ஒரே குழுவாக எழுதுக.",
+        "math": [
+          "F=xy-x^2=ae^x+be^{-x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the product rule to obtain the first and second derivatives of the auxiliary function.",
+        "ta": "துணைச்சார்பின் முதல் மற்றும் இரண்டாம் வகைக்கெழுக்களைப் பெருக்கல் விதியால் காண்க.",
+        "math": [
+          "F'=y+xy'-2x",
+          "F''=2y'+xy''-2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare the second derivative of the exponential expression with the auxiliary function and substitute.",
+        "ta": "அடுக்குக்குறிக் கோவையின் இரண்டாம் வகைக்கெழுவைத் துணைச்சார்புடன் ஒப்பிட்டுப் பிரதியிடுக.",
+        "math": [
+          "F''=ae^x+be^{-x}=F",
+          "\\begin{aligned}xy''+2y'&+x^2\\\\&-xy-2=0\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.4-q1-i": {
+    "diagram": null,
+    "planEn": "A function solves the equation if its derivative makes both sides equal throughout its domain.",
+    "checkEn": "The comparison also holds at x equal to zero because the calculation uses multiplication by x.",
+    "planTa": "சார்பின் வரையறையகத்தில் அதன் வகைக்கெழுவைப் பிரதியிட்டால் இரு பக்கங்களும் சமமாக வேண்டும்.",
+    "checkTa": "x-ஆல் பெருக்கி ஒப்பிடுவதால் x பூச்சியமாகும்போதும் சமன்பாடு பொருந்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the given quadratic.",
+        "ta": "கொடுத்த இருபடிச் சார்பை வகையிடுக.",
+        "math": [
+          "y'=4x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate both sides. They are equal.",
+        "ta": "இரு பக்கங்களையும் கணக்கிடுக. அவை சமம்.",
+        "math": [
+          "xy'=4x^2",
+          "2y=2(2x^2)=4x^2"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.4-q1-ii": {
+    "diagram": null,
+    "planEn": "The equation tests whether the original function returns after two differentiations.",
+    "checkEn": "The decreasing exponential contributes a factor of minus one twice, so its original sign returns.",
+    "planTa": "இருமுறை வகையிட்ட பிறகு மூலச் சார்பு மீண்டும் கிடைக்கிறதா எனச் சமன்பாடு சோதிக்கிறது.",
+    "checkTa": "இறங்கும் அடுக்குக்குறிச் சார்பிற்கு எதிர் ஒன்று என்ற காரணி இருமுறை கிடைப்பதால் அதன் மூலக் குறி மீள்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate twice and track the negative exponent.",
+        "ta": "எதிர் அடுக்கின் குறியைக் கவனித்து இருமுறை வகையிடுக.",
+        "math": [
+          "y'=ae^x-be^{-x}",
+          "y''=ae^x+be^{-x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The second derivative is the original function. Subtract it.",
+        "ta": "இரண்டாம் வகைக்கெழு மூலச் சார்பே. அதைக் கழிக்கவும்.",
+        "math": [
+          "y''-y=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.4-q2-i": {
+    "diagram": null,
+    "planEn": "Differentiation introduces the same constant that appears in the exponent. The exponential factor stays positive.",
+    "checkEn": "At the resulting value, the first derivative is minus twice the function, so the two terms cancel.",
+    "planTa": "வகையிடும்போது அடுக்கிலுள்ள மாறிலியே காரணியாக வருகிறது. அடுக்குக்குறிக் காரணி எப்போதும் நேர்மம்.",
+    "checkTa": "கிடைத்த மதிப்பில் முதல் வகைக்கெழு சார்பின் எதிர்ம இருமடங்கு. ஆகவே இரு உறுப்புகளும் நீங்குகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the proposed exponential and substitute.",
+        "ta": "கொடுத்த அடுக்குக்குறிச் சார்பை வகையிட்டுப் பிரதியிடுக.",
+        "math": [
+          "y'=me^{mx}",
+          "(m+2)e^{mx}=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set the coefficient of the exponential equal to zero.",
+        "ta": "அடுக்குக்குறிச் சார்பின் கெழுவைப் பூச்சியமாக்குக.",
+        "math": [
+          "m=-2"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.4-q2-ii": {
+    "diagram": null,
+    "planEn": "All three terms have a common exponential factor. Its coefficient determines the possible parameter values.",
+    "checkEn": "Two and three add to five and multiply to six. Both values make the original differential expression zero.",
+    "planTa": "மூன்று உறுப்புகளுக்கும் அடுக்குக்குறிச் சார்பு பொதுக் காரணி. அதன் கெழு அளபுருவின் சாத்திய மதிப்புகளைத் தீர்மானிக்கிறது.",
+    "checkTa": "இரண்டும் மூன்றும் சேர்ந்து ஐந்து, பெருக்கினால் ஆறு. இரு மதிப்புகளும் மூல வகைக்கெழுக் கோவையைப் பூச்சியமாக்குகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Compute both required derivatives.",
+        "ta": "தேவையான இரு வகைக்கெழுக்களையும் காண்க.",
+        "math": [
+          "y'=me^{mx}",
+          "y''=m^2e^{mx}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Cancel the positive exponential. Factor the resulting quadratic.",
+        "ta": "நேர்ம அடுக்குக்குறிக் காரணியை நீக்கி எஞ்சிய இருபடிக் கோவையைக் காரணிப்படுத்துக.",
+        "math": [
+          "(m^2-5m+6)e^{mx}=0",
+          "(m-2)(m-3)=0",
+          "m=2,\\quad m=3"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.4-q3": {
+    "diagram": null,
+    "planEn": "Both printed keys follow the English wording, which specifies the y-coordinate. Translate this slope into a differential equation and use the point to determine the curve.",
+    "checkEn": "The positive branch gives y equal to five at x equal to two, and differentiating it recovers the stated slope for the ordinate reading. If the Tamil phrase is read as distance from the y-axis, the slope where x is positive is «\\frac{dy}{dx}=\\frac1{4x}» and the curve through the given point is «y=5+\\frac14\\ln\\!\\left(\\frac{x}{2}\\right)».",
+    "planTa": "ஆங்கில வினாவில் y-ஆயத்தொலைவு குறிப்பிடப்பட்டுள்ளது. தமிழ், ஆங்கில அச்சு விடைக்குறிப்புகள் இரண்டும் அதைப் பயன்படுத்துகின்றன. இந்தச் சாய்வை வகைக்கெழுச் சமன்பாடாக எழுதிக் கொடுத்த புள்ளியைப் பயன்படுத்துக.",
+    "checkTa": "நேர்மக் கிளையில் x இரண்டு எனில் y ஐந்து. அதை வகையிட்டால் y-ஆயத்தொலைவைப் பயன்படுத்திய சாய்வு மீண்டும் கிடைக்கும். தமிழ்ச் சொற்றொடரை y-அச்சிலிருந்து தொலைவு என்று பொருள் கொண்டால், x நேர்மமாக உள்ள இடைவெளியில் சாய்வு «\\frac{dy}{dx}=\\frac1{4x}». அப்போது கொடுத்த புள்ளி வழியாகச் செல்லும் வளைவரை «y=5+\\frac14\\ln\\!\\left(\\frac{x}{2}\\right)».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the ordinate reading supported by both printed keys. Separate the variables.",
+        "ta": "இரு அச்சு விடைக்குறிப்புகளின்படி y-ஆயத்தொலைவைப் பயன்படுத்தி மாறிகளைப் பிரிக்கவும்.",
+        "math": [
+          "\\frac{dy}{dx}=\\frac1{4y}",
+          "4y\\,dy=dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate and use the given point to find the constant.",
+        "ta": "தொகையிட்டு, கொடுத்த புள்ளியைக் கொண்டு மாறிலியைக் காண்க.",
+        "math": [
+          "2y^2=x+C",
+          "C=2(5)^2-2=48"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Keep the positive branch through the given point.",
+        "ta": "கொடுத்த புள்ளி வழியாகச் செல்லும் நேர்மக் கிளையைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "2y^2=x+48",
+          "y=\\sqrt{\\frac{x+48}{2}},\\quad x>-48"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.4-q4": {
+    "diagram": null,
+    "planEn": "The equation uses only the second derivative. Two differentiations remove the two affine terms.",
+    "checkEn": "The exponential factors multiply to one for every real x, which verifies the equation.",
+    "planTa": "சமன்பாட்டிற்கு இரண்டாம் வகைக்கெழு மட்டுமே தேவை. இருமுறை வகையிடும்போது நேரியல் உறுப்பும் மாறிலி உறுப்பும் நீங்கும்.",
+    "checkTa": "ஒவ்வொரு மெய் x-க்கும் அடுக்குக்குறிக் காரணிகளின் பெருக்கல் ஒன்று. ஆகவே சமன்பாடு நிறைவேறுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate twice. The affine terms disappear.",
+        "ta": "இருமுறை வகையிடுக. நேரியல் மற்றும் மாறிலி உறுப்புகள் நீங்கும்.",
+        "math": [
+          "y'=-e^{-x}+m",
+          "y''=e^{-x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the second derivative. Add the opposite exponents.",
+        "ta": "இரண்டாம் வகைக்கெழுவைப் பிரதியிட்டு எதிரெதிர் அடுக்குகளைக் கூட்டுக.",
+        "math": [
+          "e^x y''-1=e^xe^{-x}-1=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.4-q5": {
+    "diagram": null,
+    "planEn": "Multiplication by the powers of x in the equation reduces each reciprocal contribution to a multiple of b divided by x.",
+    "checkEn": "The two linear terms cancel. The coefficients of the reciprocal term are two, minus one and minus one. The calculation applies for nonzero x, as stated.",
+    "planTa": "சமன்பாட்டில் உள்ள x-இன் அடுக்குகளால் பெருக்கினால் ஒவ்வொரு தலைகீழி உறுப்பும் b-ஐ x-ஆல் வகுத்ததன் மடங்காகும்.",
+    "checkTa": "நேரியல் உறுப்புகள் இரண்டும் நீங்கும். தலைகீழி உறுப்பின் கெழுக்கள் இரண்டு, எதிர் ஒன்று, எதிர் ஒன்று. கொடுக்கப்பட்டபடி x பூச்சியமற்றபோது கணக்கீடு பொருந்தும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the power rule on the reciprocal term twice.",
+        "ta": "தலைகீழி உறுப்பிற்கு அடுக்கு விதியை இருமுறை பயன்படுத்துக.",
+        "math": [
+          "y'=a-\\frac{b}{x^2}",
+          "y''=\\frac{2b}{x^3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare the terms over the common denominator and cancel.",
+        "ta": "ஒரே பகுதிக்கு உறுப்புகளைக் கொண்டு வந்து நீக்குக.",
+        "math": [
+          "x^2y''=\\frac{2b}{x},\\quad xy'=ax-\\frac{b}{x}",
+          "x^2y''+xy'-y=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.4-q6": {
+    "diagram": null,
+    "planEn": "Each differentiation gives a factor of minus three, so the second derivative is minus three times the first.",
+    "checkEn": "If a is zero, the function is constant and both derivatives vanish. The substitution includes this case.",
+    "planTa": "ஒவ்வொரு வகையீட்டிலும் எதிர் மூன்று என்ற காரணி கிடைப்பதால் இரண்டாம் வகைக்கெழு முதல் வகைக்கெழுவின் எதிர் மூன்று மடங்காகும்.",
+    "checkTa": "a பூச்சியம் எனில் சார்பு மாறிலி. இரு வகைக்கெழுக்களும் பூச்சியம். இந்நிலையும் பிரதியீட்டில் அடங்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the exponential twice. The constant disappears.",
+        "ta": "அடுக்குக்குறிச் சார்பை இருமுறை வகையிடுக. மாறிலி உறுப்பு நீங்கும்.",
+        "math": [
+          "y'=-3ae^{-3x}",
+          "y''=9ae^{-3x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute both derivatives and cancel the equal terms.",
+        "ta": "இரு வகைக்கெழுக்களையும் பிரதியிட்டு எதிரெதிர் உறுப்புகளை நீக்குக.",
+        "math": [
+          "y''+3y'=9ae^{-3x}-9ae^{-3x}=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.4-q7": {
+    "diagram": null,
+    "planEn": "The original family has one positive parameter. One differentiation expresses it as the product of the ordinate and its derivative.",
+    "checkEn": "The relation holds on both differentiable graph branches. The vertex has a vertical tangent. To recover the original family, retain the requirement that the derivative product is positive.",
+    "planTa": "மூலக் குடும்பத்தில் ஒரு நேர்ம அளபுரு உள்ளது. ஒருமுறை வகையிட்டால் அது y மற்றும் அதன் வகைக்கெழுவின் பெருக்கலாகக் கிடைக்கும்.",
+    "checkTa": "வகையிடத்தக்க இரு வரைபடக் கிளைகளிலும் இத்தொடர்பு பொருந்தும். முனையில் தொடுகோடு செங்குத்தானது. மூலக் குடும்பத்தைப் பெற, வகைக்கெழுப் பெருக்கல் நேர்மம் என்ற நிபந்தனையைத் தக்கவைக்கவும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the family equation to express the parameter.",
+        "ta": "குடும்பச் சமன்பாட்டை வகையிட்டு அளபுருவுக்கான கோவையைக் காண்க.",
+        "math": [
+          "2yy'=2a,\\quad a=yy'>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Isolate the fractional power and cube both sides.",
+        "ta": "பின்ன அடுக்குள்ள உறுப்பைத் தனிமைப்படுத்தி இரு பக்கங்களையும் கனப்படுத்துக.",
+        "math": [
+          "y^2-2xa=2a^{5/3}",
+          "(y^2-2xa)^3=8a^5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Replace the parameter with the derivative product.",
+        "ta": "அளபுருவுக்குப் பதிலாக வகைக்கெழுப் பெருக்கலைப் பிரதியிடுக.",
+        "math": [
+          "(y^2-2xyy')^3=8(yy')^5"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-ex10.4-q8": {
+    "diagram": null,
+    "planEn": "The inner angle contributes one factor of b each time. The outer derivative brings cosine back with a negative sign.",
+    "checkEn": "The second derivative is minus b squared times the original function. If b is zero the original function is constant and the equation still holds.",
+    "planTa": "உட்கோணத்திலிருந்து ஒவ்வொரு முறையும் b காரணி கிடைக்கிறது. இரண்டாம் வகையீட்டில் கொசைன் எதிர்க்குறியுடன் மீண்டும் கிடைக்கிறது.",
+    "checkTa": "இரண்டாம் வகைக்கெழு மூலச் சார்பின் b-இன் வர்க்க மடங்கின் எதிர்மம். b பூச்சியம் எனில் மூலச் சார்பு மாறிலி. அப்போதும் சமன்பாடு பொருந்தும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the cosine twice using the chain rule.",
+        "ta": "சங்கிலி விதியைப் பயன்படுத்திக் கொசைனை இருமுறை வகையிடுக.",
+        "math": [
+          "y'=-ab\\sin(bx)",
+          "y''=-ab^2\\cos(bx)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the expression for the second derivative.",
+        "ta": "இரண்டாம் வகைக்கெழுவின் கோவையைப் பிரதியிடுக.",
+        "math": [
+          "y''+b^2y=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q1": {
+    "diagram": null,
+    "historical": {
+      "session": "June 2025",
+      "question": "29",
+      "marks": 2
+    },
+    "planEn": "Label the three coins so that any two patterns with different head positions are distinct. Each position has two equally likely results. For two heads, the only decision is which coin shows a tail.",
+    "checkEn": "All probability is accounted for: «\\dfrac{1+3+3+1}{8}=1».",
+    "planTa": "தலை விழும் இடங்கள் வேறுபட்டால் விளைவுகளும் வேறுபடும். அதனால் மூன்று நாணயங்களையும் தனித்தனியாகக் கருதுக. ஒவ்வொரு நாணயத்திற்கும் இரண்டு சமவாய்ப்பு விளைவுகள் உண்டு. இரண்டு தலைகள் கிடைக்க, பூ விழும் ஒரே நாணயத்தைத் தேர்ந்தெடுத்தால் போதும்.",
+    "checkTa": "எல்லா விளைவுகளுக்கும் உரிய நிகழ்தகவுகளின் கூடுதல் ஒன்று: «\\dfrac{1+3+3+1}{8}=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Choose x positions for heads out of three and divide by the number of equally likely outcomes.",
+        "ta": "மூன்று இடங்களில் தலை விழும் x இடங்களைத் தேர்ந்தெடுத்து, சமவாய்ப்புள்ள விளைவுகளின் மொத்த எண்ணிக்கையால் வகுக்கவும்.",
+        "math": [
+          "f(x)=\\dfrac{\\binom{3}{x}}{2^3},\\quad x=0,1,2,3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the mass function.",
+        "ta": "நிகழ்தகவு நிறைச் சார்பின் மதிப்புகளைக் காண்க.",
+        "math": [
+          "f(x)=\\begin{cases}\\frac18 & x=0,3\\\\\\frac38 & x=1,2\\\\0&x\\notin\\{0,1,2,3\\}\\end{cases}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q2-i": {
+    "diagram": null,
+    "planEn": "Distinct faces can have the same label. For a total of six, pair one with five in either order, or pair two threes. Multiply the numbers of faces for each ordered label pair and add those products.",
+    "checkEn": "The table counts every ordered outcome before division by 36: «1+4+10+12+9=6^2=36».",
+    "planTa": "வெவ்வேறு முகங்களில் ஒரே எண் இருக்கலாம். கூட்டுத்தொகை ஆறு கிடைக்க, ஒன்றும் ஐந்தும் எந்த வரிசையிலும் வரலாம் அல்லது இரு எண்களும் மூன்றாக இருக்கலாம். ஒவ்வொரு வரிசையுள்ள எண் இணைக்கும் முகங்களின் எண்ணிக்கைகளைப் பெருக்கி, அப்பெருக்கற்பலன்களைக் கூட்டுக.",
+    "checkTa": "36-ஆல் வகுக்கும் முன், அட்டவணை வரிசையுள்ள எல்லா விளைவுகளையும் கணக்கிடுகிறது: «1+4+10+12+9=6^2=36».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Record the number of faces of each label.",
+        "ta": "ஒவ்வொரு எண்ணையும் கொண்ட முகங்களின் எண்ணிக்கையை எழுதுக.",
+        "math": [
+          "m(1)=1,\\quad m(3)=2,\\quad m(5)=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Count ordered face pairs for each total.",
+        "ta": "ஒவ்வொரு கூட்டுத்தொகைக்கும் வரிசையுள்ள முக இணைகளை எண்ணுக.",
+        "math": [
+          "\\begin{aligned}n(2)&=1,\\quad n(4)=1\\cdot2+2\\cdot1=4\\\\n(6)&=1\\cdot3+2\\cdot2+3\\cdot1=10\\\\n(8)&=2\\cdot3+3\\cdot2=12\\\\n(10)&=3\\cdot3=9\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide the second row by 36 for the probability masses. The mass is zero elsewhere.",
+        "ta": "நிகழ்தகவு நிறைகளைப் பெற இரண்டாம் நிரையை 36-ஆல் வகுக்கவும். பிற மதிப்புகளில் நிறை பூச்சியம்.",
+        "math": [
+          "\\begin{array}{c|rrrrr}x&2&4&6&8&10\\\\\\hline 36f(x)&1&4&10&12&9\\end{array}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q2-ii": {
+    "diagram": null,
+    "planEn": "A cumulative probability includes the score at its upper bound. At six, add the masses of two, four and six. There are no further possible scores before eight, so the value stays constant throughout that interval.",
+    "checkEn": "The last jump is exactly the probability of scoring ten: «F(10)-F(10^-)=1-\\frac{27}{36}=\\frac{9}{36}».",
+    "planTa": "குவிவு நிகழ்தகவில் அதன் மேல் எல்லைக்கு உரிய மதிப்பும் அடங்கும். ஆறில், இரண்டு, நான்கு, ஆறு ஆகிய மதிப்புகளின் நிறைகளைக் கூட்டுக. எட்டு வரை வேறு சாத்தியமான மதிப்பு எதுவும் இல்லாததால், அந்த இடைவெளியில் குவிவு நிகழ்தகவு மாறாது.",
+    "checkTa": "இறுதித் தாவல், கூட்டுத்தொகை பத்து கிடைக்கும் நிகழ்தகவுக்குச் சமம்: «F(10)-F(10^-)=1-\\frac{27}{36}=\\frac{9}{36}».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Add the masses at scores no larger than the given value.",
+        "ta": "கொடுக்கப்பட்ட மதிப்பை மிகாத எண்களுக்கான நிகழ்தகவு நிறைகளைக் கூட்டுக.",
+        "math": [
+          "F(6)=\\dfrac{1+4+10}{36}=\\dfrac{15}{36}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the cumulative distribution on the intervals between scores.",
+        "ta": "கிடைக்கக்கூடிய கூட்டுத்தொகைகளுக்கு இடைப்பட்ட பகுதிகளில் குவிவு பரவல் சார்பை எழுதுக.",
+        "math": [
+          "F(x)=\\begin{cases}0 & x<2\\\\\\frac{1}{36}&2\\le x<4\\\\\\frac{5}{36}&4\\le x<6\\\\\\frac{15}{36}&6\\le x<8\\\\\\frac{27}{36}&8\\le x<10\\\\1&10\\le x\\end{cases}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q2-iii": {
+    "diagram": null,
+    "planEn": "The lower endpoint four is included. The strict upper bound excludes ten. A single pair of rolls gives only one total, so the three masses can be added.",
+    "checkEn": "The difference of the two left limits gives the same result: «F(10^-)-F(4^-)=\\dfrac{27-1}{36}=\\dfrac{13}{18}».",
+    "planTa": "கீழ் எல்லையான நான்கு சேர்க்கப்படுகிறது. கண்டிப்பான மேல் எல்லையால் பத்து விலக்கப்படுகிறது. இரு உருட்டல்களுக்கும் ஒரே ஒரு கூட்டுத்தொகை கிடைக்கும் என்பதால், மூன்று நிறைகளையும் கூட்டலாம்.",
+    "checkTa": "இரு இடப்புற எல்லைகளின் வித்தியாசமும் அதே விடையைத் தருகிறது: «F(10^-)-F(4^-)=\\dfrac{27-1}{36}=\\dfrac{13}{18}».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Include scores four, six and eight.",
+        "ta": "நான்கு, ஆறு, எட்டு ஆகிய மதிப்புகளைச் சேர்க்கவும்.",
+        "math": [
+          "P(4\\le X<10)=f(4)+f(6)+f(8)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add their masses and simplify.",
+        "ta": "அவற்றின் நிறைகளைக் கூட்டிச் சுருக்குக.",
+        "math": [
+          "\\dfrac{4+10+12}{36}=\\dfrac{26}{36}=\\boxed{\\dfrac{13}{18}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q2-iv": {
+    "diagram": null,
+    "planEn": "The equality sign includes six. Two and four lie below the bound. Add the probabilities for exactly six, exactly eight and exactly ten.",
+    "checkEn": "The omitted scores are two and four. Subtract their total probability from one: «1-F(6^-)=1-\\dfrac{1+4}{36}=\\dfrac{31}{36}».",
+    "planTa": "சமக் குறி இருப்பதால் ஆறும் அடங்கும். இரண்டு, நான்கு ஆகியவை கீழ் எல்லைக்குக் குறைவானவை. சரியாக ஆறு, எட்டு, பத்து கிடைக்கும் நிகழ்தகவுகளைக் கூட்டுக.",
+    "checkTa": "இரண்டு, நான்கு ஆகிய மதிப்புகள் மட்டும் விடுபடுகின்றன. அவற்றின் மொத்த நிகழ்தகவை ஒன்றிலிருந்து கழிக்கவும்: «1-F(6^-)=1-\\dfrac{1+4}{36}=\\dfrac{31}{36}».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Include scores six, eight and ten.",
+        "ta": "ஆறு, எட்டு, பத்து ஆகிய மதிப்புகளைச் சேர்க்கவும்.",
+        "math": [
+          "P(X\\ge6)=f(6)+f(8)+f(10)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add their probability masses.",
+        "ta": "அவற்றின் நிகழ்தகவு நிறைகளைக் கூட்டுக.",
+        "math": [
+          "\\dfrac{10+12+9}{36}=\\boxed{\\dfrac{31}{36}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q3": {
+    "diagram": null,
+    "planEn": "The textbook key assumes the four births are independent. Together with equal individual probabilities, this gives sixteen equally likely birth sequences. Equal individual probabilities alone do not determine how many girls a family has. For the cumulative function, each jump includes the mass at its left endpoint.",
+    "checkEn": "Under the independent model the masses sum to one: «\\dfrac{1+4+6+4+1}{16}=1».",
+    "planTa": "நான்கு பிறப்புகளும் ஒன்றையொன்று சாராதவை என்று பாடநூல் விடைக்குறிப்பு கருதுகிறது. தனித்தனி பிறப்புகளில் சம நிகழ்தகவும் இருப்பதால், பதினாறு சமவாய்ப்புள்ள பிறப்பு வரிசைகள் கிடைக்கும். ஒவ்வொரு பிறப்பிலும் சம நிகழ்தகவு என்பது மட்டும் மகள்களின் எண்ணிக்கைக்கான பரவலைத் தீர்மானிக்காது. குவிவு பரவல் சார்பின் ஒவ்வொரு படியிலும் இடது முனையின் நிறையும் அடங்கும்.",
+    "checkTa": "சார்பற்ற மாதிரியில் நிறைகளின் கூடுதல் ஒன்று: «\\dfrac{1+4+6+4+1}{16}=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the textbook’s independent-birth model with equal probabilities. Choose the positions of the girls.",
+        "ta": "ஆண், பெண் பிறப்புகளுக்குச் சம நிகழ்தகவுகள் கொண்ட பாடநூலின் சார்பற்ற மாதிரியைப் பயன்படுத்துக. மகள்களுக்கான இடங்களைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "f(x)=\\dfrac{\\binom{4}{x}}{2^4},\\quad x=0,1,2,3,4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide the second row by 16. The mass is zero outside the table.",
+        "ta": "இரண்டாம் நிரையை 16-ஆல் வகுக்கவும். அட்டவணையில் இல்லாத மதிப்புகளுக்கு நிறை பூச்சியம்.",
+        "math": [
+          "\\begin{array}{c|rrrrr}x&0&1&2&3&4\\\\\\hline 16f(x)&1&4&6&4&1\\end{array}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the masses at possible values up to and including x.",
+        "ta": "x உள்ளிட்ட, அதற்கு மிகாத சாத்தியமான மதிப்புகளுக்குரிய நிறைகளைக் கூட்டுக.",
+        "math": [
+          "F(x)=\\begin{cases}0&x<0\\\\\\frac{1}{16}&0\\le x<1\\\\\\frac{5}{16}&1\\le x<2\\\\\\frac{11}{16}&2\\le x<3\\\\\\frac{15}{16}&3\\le x<4\\\\1&4\\le x\\end{cases}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q4-i": {
+    "diagram": null,
+    "planEn": "Only zero, one and two can occur. Their probabilities share one denominator. Since they cover the whole sample space, choose the denominator equal to the sum of the numerators.",
+    "checkEn": "All three resulting masses are nonnegative and their sum is one: «\\dfrac18+\\dfrac28+\\dfrac58=1».",
+    "planTa": "பூச்சியம், ஒன்று, இரண்டு ஆகிய மதிப்புகள் மட்டுமே கிடைக்கும். அவற்றின் நிகழ்தகவுகளுக்கு ஒரே பகுதி உள்ளது. அந்த மூன்று மதிப்புகளும் எல்லா விளைவுகளையும் உள்ளடக்குவதால், தொகுதிகளின் கூடுதலே பொதுப்பகுதியாக இருக்க வேண்டும்.",
+    "checkTa": "கிடைத்த மூன்று நிறைகளும் எதிர்மமற்றவை. அவற்றின் கூடுதல் ஒன்று: «\\dfrac18+\\dfrac28+\\dfrac58=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the numerators at the three allowed values.",
+        "ta": "அனுமதிக்கப்பட்ட மூன்று மதிப்புகளுக்கும் தொகுதிகளைக் காண்க.",
+        "math": [
+          "0^2+1=1,\\quad 1^2+1=2,\\quad 2^2+1=5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set the sum of the three masses equal to one and solve.",
+        "ta": "மூன்று நிறைகளின் கூடுதலை ஒன்றுக்குச் சமப்படுத்தித் தீர்க்கவும்.",
+        "math": [
+          "\\dfrac{1+2+5}{k}=1\\;\\Longrightarrow\\;\\boxed{k=8}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q4-ii": {
+    "diagram": null,
+    "planEn": "The cumulative distribution is zero below zero. At each allowed value it includes the mass there as well as all the earlier masses. The cumulative probability becomes one when the last mass enters at two.",
+    "checkEn": "The last jump recovers the mass at two: «F(2)-F(2^-)=1-\\dfrac38=\\dfrac58».",
+    "planTa": "பூச்சியத்திற்குக் கீழே குவிவு நிகழ்தகவு பூச்சியம். அனுமதிக்கப்பட்ட ஒவ்வொரு மதிப்பிலும் அதற்குரிய நிறையோடு முந்தைய நிறைகளும் அடங்கும். இரண்டில் இறுதி நிறை சேர்ந்ததும் குவிவு நிகழ்தகவு ஒன்றாகிறது.",
+    "checkTa": "கடைசித் தாவல் இரண்டிற்குரிய நிறையைத் தருகிறது: «F(2)-F(2^-)=1-\\dfrac38=\\dfrac58».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the denominator found in part (i) to calculate the masses.",
+        "ta": "பகுதி (i)-இல் கிடைத்த பகுதியைப் பயன்படுத்தி நிறைகளைக் காண்க.",
+        "math": [
+          "f(0)=\\dfrac18,\\quad f(1)=\\dfrac28,\\quad f(2)=\\dfrac58"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the masses for scores at or below each value.",
+        "ta": "ஒவ்வொரு மதிப்பையும் மிகாத மதிப்புகளுக்குரிய நிறைகளைக் கூட்டுக.",
+        "math": [
+          "F(x)=\\begin{cases}0&x<0\\\\\\frac18&0\\le x<1\\\\\\frac38&1\\le x<2\\\\1&2\\le x\\end{cases}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q4-iii": {
+    "diagram": null,
+    "planEn": "The inequality includes its endpoint. Since the random variable only takes zero, one and two, the event excludes zero alone.",
+    "checkEn": "Removing the excluded probability gives the same result: «1-f(0)=1-\\dfrac18=\\dfrac78».",
+    "planTa": "சமனிலியில் எல்லை மதிப்பான ஒன்றும் அடங்கும். இச்சமவாய்ப்பு மாறி பூச்சியம், ஒன்று, இரண்டு ஆகிய மதிப்புகளை மட்டுமே பெறுவதால், பூச்சியம் மட்டும் விலக்கப்படுகிறது.",
+    "checkTa": "விலக்கப்பட்ட நிகழ்தகவைக் கழித்தாலும் அதே விடை கிடைக்கிறது: «1-f(0)=1-\\dfrac18=\\dfrac78».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Include the masses at one and two.",
+        "ta": "ஒன்று, இரண்டு ஆகியவற்றிற்குரிய நிறைகளைச் சேர்க்கவும்.",
+        "math": [
+          "P(X\\ge1)=f(1)+f(2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add and simplify.",
+        "ta": "கூட்டிச் சுருக்குக.",
+        "math": [
+          "\\dfrac28+\\dfrac58=\\boxed{\\dfrac78}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q7-i": {
+    "diagram": null,
+    "planEn": "The plateau immediately to the left counts smaller outcomes. The next plateau also counts the outcome at the jump point. Subtract the two values to find each individual probability.",
+    "checkEn": "The jumps sum to one, as required for a probability mass function: «\\dfrac{5+1+2+1+1}{10}=1».",
+    "planTa": "தாவலுக்கு உடனடியாக இடப்புறமுள்ள படி சிறிய மதிப்புகளின் நிகழ்தகவைக் கொண்டுள்ளது. அடுத்த படியில் தாவல் புள்ளிக்குரிய நிகழ்தகவும் அடங்கும். இரண்டு படிமதிப்புகளைக் கழித்து தனித்தனி நிகழ்தகவுகளைக் காண்க.",
+    "checkTa": "நிகழ்தகவு நிறைச் சார்பின் நிபந்தனைப்படி தாவல்களின் கூடுதல் ஒன்றாகிறது: «\\dfrac{5+1+2+1+1}{10}=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The mass at a point is the size of the jump at that point.",
+        "ta": "தாவல் புள்ளிக்குரிய நிறை அதன் குவிவுத் தாவலின் உயரத்திற்குச் சமம்.",
+        "math": [
+          "f(1)=\\dfrac35-\\dfrac12=\\dfrac1{10}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide the second row by ten for the masses. There is no mass at other values.",
+        "ta": "நிகழ்தகவு நிறைகளைப் பெற இரண்டாம் நிரையைப் பத்தால் வகுக்கவும். பிற மதிப்புகளுக்குரிய நிறை பூச்சியம்.",
+        "math": [
+          "\\begin{array}{c|rrrrr}x&0&1&2&3&4\\\\\\hline 10f(x)&5&1&2&1&1\\end{array}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q7-ii": {
+    "diagram": null,
+    "planEn": "The inequality is strict, so three is excluded. Read the step before the jump at three, which includes zero, one and two.",
+    "checkEn": "The masses for those three scores verify the result: «f(0)+f(1)+f(2)=\\dfrac12+\\dfrac1{10}+\\dfrac15=\\dfrac45».",
+    "planTa": "சமனிலி கண்டிப்பானதால் மூன்று விலக்கப்படுகிறது. எனவே பூச்சியம், ஒன்று, இரண்டு ஆகிய மதிப்புகளை உள்ளடக்கிய, மூன்றின் தாவலுக்கு முந்தைய படியைப் பயன்படுத்துக.",
+    "checkTa": "அந்த மூன்று மதிப்புகளின் நிறைகளும் விடையை உறுதிப்படுத்துகின்றன: «f(0)+f(1)+f(2)=\\dfrac12+\\dfrac1{10}+\\dfrac15=\\dfrac45».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the left limit because the endpoint is excluded.",
+        "ta": "எல்லை மதிப்பு விலக்கப்படுவதால் இடப்புற எல்லையைப் பயன்படுத்துக.",
+        "math": [
+          "P(X<3)=F(3^-)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Read the step immediately to the left of three.",
+        "ta": "மூன்றிற்கு உடனடியாக இடப்புறமுள்ள படிமதிப்பைப் படிக்கவும்.",
+        "math": [
+          "F(3^-)=\\boxed{\\dfrac45}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q7-iii": {
+    "diagram": null,
+    "planEn": "The requested event includes the jump at two. Its complement uses only the masses of zero and one, which are the cumulative value just left of two.",
+    "checkEn": "Adding the included masses checks the complement calculation: «f(2)+f(3)+f(4)=\\dfrac15+\\dfrac1{10}+\\dfrac1{10}=\\dfrac25».",
+    "planTa": "கேட்கப்பட்ட நிகழ்ச்சியில் இரண்டிற்குரிய தாவலும் அடங்கும். அதன் நிரப்பு நிகழ்ச்சியில் பூச்சியம், ஒன்று ஆகிய இரு நிறைகள் மட்டுமே அடங்கும். அவற்றின் கூடுதல் இரண்டிற்கு இடப்புறமுள்ள குவிவு மதிப்பாகும்.",
+    "checkTa": "அடங்கும் நிறைகளைக் கூட்டி நிரப்பு நிகழ்ச்சி கணக்கீட்டைச் சரிபார்க்கலாம்: «f(2)+f(3)+f(4)=\\dfrac15+\\dfrac1{10}+\\dfrac1{10}=\\dfrac25».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract the probability of being strictly below two.",
+        "ta": "இரண்டைவிடக் கண்டிப்பாகக் குறைவாக இருப்பதன் நிகழ்தகவை ஒன்றிலிருந்து கழிக்கவும்.",
+        "math": [
+          "P(X\\ge2)=1-F(2^-)=1-\\dfrac35"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Simplify the difference.",
+        "ta": "வித்தியாசத்தைச் சுருக்குக.",
+        "math": [
+          "\\boxed{\\dfrac25}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q5-i": {
+    "diagram": null,
+    "planEn": "A cumulative value includes the mass at the endpoint. Just to its left, that one mass is absent. The change at each jump therefore equals the probability at the jump point.",
+    "checkEn": "The successive changes account for the whole probability: «\\dfrac{15+20+25+25+15}{100}=1».",
+    "planTa": "குவிவு மதிப்பில் எல்லைப் புள்ளிக்குரிய நிறையும் அடங்கும். அதற்கு உடனடியாக இடப்புறத்தில் அந்த நிறை சேரவில்லை. எனவே ஒவ்வொரு தாவலின் உயரமும் அந்தப் புள்ளிக்குரிய நிகழ்தகவாகும்.",
+    "checkTa": "அடுத்தடுத்த தாவல்களின் கூடுதல் முழு நிகழ்தகவையும் தருகிறது: «\\dfrac{15+20+25+25+15}{100}=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "At each jump, subtract the value immediately to the left from the value at the point.",
+        "ta": "ஒவ்வொரு தாவல் புள்ளியிலும், அப்புள்ளியின் மதிப்பிலிருந்து அதற்கு உடனடியாக இடப்புறமுள்ள மதிப்பைக் கழிக்கவும்.",
+        "math": [
+          "f(1)=0.60-0.35=0.25"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide the second row by 100 for the masses. At other values the mass is zero.",
+        "ta": "நிகழ்தகவு நிறைகளைப் பெற இரண்டாம் நிரையை 100-ஆல் வகுக்கவும். பிற மதிப்புகளுக்குரிய நிறை பூச்சியம்.",
+        "math": [
+          "\\begin{array}{c|rrrrr}x&-1&0&1&2&3\\\\\\hline 100f(x)&15&20&25&25&15\\end{array}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q5-ii": {
+    "diagram": null,
+    "planEn": "The strict inequality excludes one. The cumulative value just before one therefore gives the probability of the smaller supported scores, negative one and zero.",
+    "checkEn": "Adding those two masses confirms the left-limit value: «f(-1)+f(0)=0.15+0.20=0.35».",
+    "planTa": "கண்டிப்பான சமனிலி ஒன்றை விலக்குகிறது. எனவே ஒன்றிற்கு உடனடியாக இடப்புறமுள்ள குவிவு மதிப்பு, அதற்குக் குறைந்த சாத்தியமான மதிப்புகளான எதிர் ஒன்று மற்றும் பூச்சியத்திற்குரிய நிகழ்தகவைக் கொடுக்கிறது.",
+    "checkTa": "அந்த இரு நிறைகளின் கூடுதல் இடப்புற எல்லை மதிப்பை உறுதிப்படுத்துகிறது: «f(-1)+f(0)=0.15+0.20=0.35».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the left limit because the endpoint is excluded.",
+        "ta": "எல்லை மதிப்பு விலக்கப்படுவதால் இடப்புற எல்லையைப் பயன்படுத்துக.",
+        "math": [
+          "P(X<1)=F(1^-)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Read the cumulative step immediately to the left of one.",
+        "ta": "ஒன்றிற்கு உடனடியாக இடப்புறமுள்ள குவிவுப் படிமதிப்பைப் படிக்கவும்.",
+        "math": [
+          "F(1^-)=\\boxed{0.35}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q5-iii": {
+    "diagram": null,
+    "planEn": "Two belongs to the required event. Its complement contains only scores strictly below two, so read the cumulative distribution just to the left of two.",
+    "checkEn": "The masses at two and three give the same probability: «f(2)+f(3)=0.25+0.15=0.40».",
+    "planTa": "இரண்டு கேட்ட நிகழ்ச்சியில் அடங்கும். அதன் நிரப்பு நிகழ்ச்சியில் இரண்டைவிடக் கண்டிப்பாகக் குறைந்த மதிப்புகள் மட்டுமே அடங்குவதால், இரண்டிற்கு உடனடியாக இடப்புறமுள்ள குவிவு மதிப்பைப் பயன்படுத்துக.",
+    "checkTa": "இரண்டு, மூன்று ஆகியவற்றின் நிறைகளின் கூடுதலும் அதே நிகழ்தகவைக் கொடுக்கிறது: «f(2)+f(3)=0.25+0.15=0.40».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract the cumulative probability just below two from one.",
+        "ta": "இரண்டிற்கு உடனடியாக இடப்புறமுள்ள குவிவு நிகழ்தகவை ஒன்றிலிருந்து கழிக்கவும்.",
+        "math": [
+          "P(X\\ge2)=1-F(2^-)=1-0.60"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the probability.",
+        "ta": "நிகழ்தகவை எழுதுக.",
+        "math": [
+          "\\boxed{0.40}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q6-i": {
+    "diagram": null,
+    "planEn": "A probability mass function must satisfy two constraints: every mass is nonnegative, and the sum is one. The sum condition yields two algebraic roots. The negative root makes both masses that are linear in the constant negative.",
+    "checkEn": "The chosen constant gives nonnegative masses with total one: «\\dfrac{1+2+3}{36}+\\dfrac{2+3}{6}=1».",
+    "planTa": "நிகழ்தகவு நிறைச் சார்பில் ஒவ்வொரு நிறையும் எதிர்மமற்றதாகவும், நிறைகளின் கூடுதல் ஒன்றாகவும் இருக்க வேண்டும். கூடுதல் நிபந்தனை இரண்டு இயற்கணித மூலங்களைத் தருகிறது. எதிர்ம மூலம் மாறிலியில் நேரியலாக உள்ள இரு நிறைகளையும் எதிர்மமாக்குகிறது.",
+    "checkTa": "தேர்ந்தெடுத்த மாறிலி எதிர்மமற்ற நிறைகளைத் தருகிறது. அவற்றின் கூடுதல் ஒன்று: «\\dfrac{1+2+3}{36}+\\dfrac{2+3}{6}=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Set the total of the five probabilities equal to one.",
+        "ta": "ஐந்து நிகழ்தகவுகளின் கூடுதலை ஒன்றுக்குச் சமப்படுத்துக.",
+        "math": [
+          "\\begin{aligned}k^2+2k^2+3k^2+2k+3k&=1\\\\6k^2+5k&=1\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Factor the quadratic to find both roots.",
+        "ta": "இருபடிச் சமன்பாட்டைக் காரணிப்படுத்தி இரு மூலங்களையும் காண்க.",
+        "math": [
+          "(6k-1)(k+1)=0\\;\\Longrightarrow\\;k\\in\\{\\tfrac16,-1\\}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Reject negative one because it gives a negative mass.",
+        "ta": "எதிர் ஒன்று எதிர்ம நிறையைத் தருவதால் அம்மதிப்பை விலக்குக.",
+        "math": [
+          "2(-1)=-2<0\\;\\Longrightarrow\\;\\boxed{k=\\dfrac16}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q6-ii": {
+    "diagram": null,
+    "planEn": "The lower bound includes two. The upper bound excludes five. Use the two quadratic weights at two and three and the linear weight at four.",
+    "checkEn": "Removing the only excluded masses, at one and five, gives the same result: «1-f(1)-f(5)=1-\\dfrac1{36}-\\dfrac12=\\dfrac{17}{36}».",
+    "planTa": "கீழ் எல்லை இரண்டை உள்ளடக்குகிறது. மேல் எல்லை ஐந்தை விலக்குகிறது. இரண்டு, மூன்று ஆகியவற்றின் இருபடி நிறைகளையும் நான்கின் நேரியல் நிறையையும் பயன்படுத்துக.",
+    "checkTa": "விலக்கப்பட்ட ஒன்று, ஐந்து ஆகிய இரு மதிப்புகளின் நிறைகளைக் கழித்தாலும் அதே விடை கிடைக்கும்: «1-f(1)-f(5)=1-\\dfrac1{36}-\\dfrac12=\\dfrac{17}{36}».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Add the masses for two, three and four.",
+        "ta": "இரண்டு, மூன்று, நான்கு ஆகியவற்றிற்குரிய நிறைகளைக் கூட்டுக.",
+        "math": [
+          "\\begin{aligned}P(2\\le X<5)&=2k^2+3k^2+2k\\\\&=5k^2+2k\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the constant from part (i) and simplify.",
+        "ta": "பகுதி (i)-இல் கிடைத்த மாறிலியைப் பிரதியிட்டுச் சுருக்குக.",
+        "math": [
+          "\\dfrac{5}{36}+\\dfrac{1}{3}=\\boxed{\\dfrac{17}{36}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.2-q6-iii": {
+    "diagram": null,
+    "planEn": "Three is excluded. The remaining two eligible scores have weights linear in the constant, while all three excluded scores have quadratic weights.",
+    "checkEn": "Subtracting the three excluded probabilities checks the result: «1-(k^2+2k^2+3k^2)=1-\\dfrac16=\\dfrac56».",
+    "planTa": "மூன்று விலக்கப்படுகிறது. அடங்கும் இரு மதிப்புகளும் மாறிலியில் நேரியல் நிறைகளைக் கொண்டுள்ளன. விலக்கப்பட்ட மூன்று மதிப்புகளும் இருபடி நிறைகளைக் கொண்டுள்ளன.",
+    "checkTa": "விலக்கப்பட்ட மூன்று நிகழ்தகவுகளையும் ஒன்றிலிருந்து கழித்து விடையைச் சரிபார்க்கலாம்: «1-(k^2+2k^2+3k^2)=1-\\dfrac16=\\dfrac56».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The strict inequality selects only four and five. Add those masses.",
+        "ta": "கண்டிப்பான சமனிலியின்படி நான்கும் ஐந்தும் மட்டுமே அடங்கும். அவற்றின் நிறைகளைக் கூட்டுக.",
+        "math": [
+          "P(3<X)=f(4)+f(5)=2k+3k=5k"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the constant from part (i).",
+        "ta": "பகுதி (i)-இல் கிடைத்த மாறிலியைப் பிரதியிடுக.",
+        "math": [
+          "5\\cdot\\dfrac16=\\boxed{\\dfrac56}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.3-q1": {
+    "diagram": null,
+    "planEn": "The exponential decays faster than the linear term grows. Thus the antiderivative tends to zero at infinity and is minus one quarter at zero, giving total mass k over four.",
+    "checkEn": "Multiply the unscaled integral by the selected constant. «4\\cdot\\dfrac14=1».",
+    "planTa": "நேரியல் உறுப்பு வளர்வதைவிட அடுக்குக்குறிச் சார்பு விரைவாகக் குறையும். எதிர்வகைக்கெழு முடிவிலியில் பூச்சியத்தை அணுகும். பூச்சியத்தில் அதன் மதிப்பு எதிர்மறையான கால் பங்கு. ஆகவே மொத்த நிறை மாறிலியின் கால் பங்கு.",
+    "checkTa": "சீராக்கப்படாத தொகையீட்டைத் தேர்ந்தெடுத்த மாறிலியால் பெருக்குக. «4\\cdot\\dfrac14=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Normalize the density on its positive support.",
+        "ta": "நேர்ம மதிப்புகளில் அடர்த்தியின் தொகையீட்டை ஒன்றுக்குச் சமப்படுத்துக.",
+        "math": [
+          "1=k\\int_0^\\infty x e^{-2x}\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use integration by parts and evaluate at both bounds.",
+        "ta": "பகுதித் தொகையீடு செய்து இரு எல்லைகளிலும் மதிப்பிடுக.",
+        "math": [
+          "\\int xe^{-2x}\\,dx=-\\dfrac{(2x+1)e^{-2x}}4+C",
+          "\\int_0^\\infty xe^{-2x}\\,dx=0-(-\\tfrac14)=\\tfrac14"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the factor that gives total mass one.",
+        "ta": "மொத்த நிறை ஒன்றாக அமையும் மாறிலியைக் காண்க.",
+        "math": [
+          "k=4"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.3-q4-i": {
+    "diagram": null,
+    "planEn": "The antiderivative is negative three times the exponential. Its limit at infinity is zero, and its value at zero is minus three.",
+    "checkEn": "The selected factor normalizes the integral. «3\\cdot\\dfrac13=1».",
+    "planTa": "எதிர்வகைக்கெழு அடுக்குக்குறிச் சார்பின் எதிர் மூன்று மடங்கு. முடிவிலியில் அதன் எல்லை பூச்சியம். பூச்சியத்தில் அதன் மதிப்பு எதிர் மூன்று.",
+    "checkTa": "தேர்ந்தெடுத்த மாறிலி தொகையீட்டைச் சீராக்குகிறது. «3\\cdot\\dfrac13=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Integrate the exponential density from zero to infinity and set its mass to one.",
+        "ta": "அடுக்குக்குறி அடர்த்தியைப் பூச்சியத்திலிருந்து முடிவிலி வரை தொகையிட்டு அதன் நிறையை ஒன்றுக்குச் சமப்படுத்துக.",
+        "math": [
+          "k\\int_0^\\infty e^{-x/3}\\,dx=3k=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve for the normalizing constant.",
+        "ta": "சீராக்கும் மாறிலியைக் காண்க.",
+        "math": [
+          "k=\\dfrac13"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.3-q4-ii": {
+    "diagram": null,
+    "planEn": "No mass lies below zero, so the cumulative probability starts at zero. For positive x the integral approaches one as x tends to infinity.",
+    "checkEn": "The distribution function starts at zero and increases to one. «F(0)=0,\\qquad\\lim_{x\\to\\infty}F(x)=1».",
+    "planTa": "பூச்சியத்திற்குக் கீழே நிறை கிடையாது; எனவே குவிவு நிகழ்தகவு பூச்சியத்தில் தொடங்குகிறது. நேர்ம x முடிவிலியை அணுகும்போது தொகையீடு ஒன்றை அணுகும்.",
+    "checkTa": "பரவல் சார்பு பூச்சியத்தில் தொடங்கி ஒன்றை நோக்கி அதிகரிக்கிறது. «F(0)=0,\\qquad\\lim_{x\\to\\infty}F(x)=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Integrate the normalized density from zero to x for positive x.",
+        "ta": "x நேர்மம் எனில் சீராக்கிய அடர்த்தியைப் பூச்சியத்திலிருந்து x வரை தொகையிடுக.",
+        "math": [
+          "\\int_0^x\\dfrac13e^{-t/3}dt=1-e^{-x/3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the distribution function on both intervals.",
+        "ta": "இரு இடைவெளிகளிலும் பரவல் சார்பை எழுதுக.",
+        "math": [
+          "F(x)=\\begin{cases}0&x\\le0\\\\1-e^{-x/3}&x>0\\end{cases}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.3-q4-iii": {
+    "diagram": null,
+    "planEn": "Including or excluding three makes no difference because its individual probability is zero. Substituting three in the exponential gives exponent minus one.",
+    "checkEn": "Substitute three in the exponent. «-\\dfrac33=-1».",
+    "planTa": "மூன்று என்ற தனி மதிப்பின் நிகழ்தகவு பூச்சியம். எனவே அதைச் சேர்த்தாலும் விலக்கினாலும் விடை மாறாது. மூன்றைப் பிரதியிட்டால் அடுக்குக்குறி எதிர் ஒன்று.",
+    "checkTa": "அடுக்குக்குறியில் மூன்றைப் பிரதியிடுக. «-\\dfrac33=-1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Evaluate the cumulative distribution at three.",
+        "ta": "குவிவு பரவல் சார்பில் 3-ஐப் பிரதியிடுக.",
+        "math": [
+          "P(X<3)=F(3)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the exact probability.",
+        "ta": "துல்லிய நிகழ்தகவை எழுதுக.",
+        "math": [
+          "1-e^{-1}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.3-q4-iv": {
+    "diagram": null,
+    "planEn": "The probability at exactly five is zero. The only part of the cumulative expression that remains after taking the complement is the positive exponential tail.",
+    "checkEn": "Use the exponent at five in the upper-tail expression. «1-(1-e^{-5/3})=e^{-5/3}».",
+    "planTa": "சரியாக 5-க்கான நிகழ்தகவு பூச்சியம். நிரப்பை எடுத்த பிறகு குவிவுக் கோவையில் எஞ்சுவது நேர்ம அடுக்குக்குறி வால்பகுதி.",
+    "checkTa": "மேல் வால்பகுதிக் கோவையில் ஐந்திற்கான அடுக்குக்குறியைப் பயன்படுத்துக. «1-(1-e^{-5/3})=e^{-5/3}».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract the cumulative probability at five from one.",
+        "ta": "5-இல் உள்ள குவிவு நிகழ்தகவை ஒன்றிலிருந்து கழிக்கவும்.",
+        "math": [
+          "P(5\\le X)=1-F(5)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the exact probability.",
+        "ta": "துல்லிய நிகழ்தகவை எழுதுக.",
+        "math": [
+          "e^{-5/3}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.3-q4-v": {
+    "diagram": null,
+    "planEn": "Since four is positive, the positive-x branch applies. The density integral from zero to four is the total mass up to four.",
+    "checkEn": "Its upper-tail complement is the exponential at four. «1-F(4)=e^{-4/3}».",
+    "planTa": "4 நேர்மம் என்பதால் நேர்ம x-க்கான கிளை பொருந்தும். பூச்சியத்திலிருந்து 4 வரையிலான அடர்த்தித் தொகையீடு 4 வரை சேர்ந்த மொத்த நிறை.",
+    "checkTa": "இதன் மேல் வால்பகுதி நிரப்பு, நான்கிற்கான அடுக்குக்குறிச் சார்பாகும். «1-F(4)=e^{-4/3}».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute four into the cumulative distribution.",
+        "ta": "குவிவு பரவல் சார்பில் 4-ஐப் பிரதியிடுக.",
+        "math": [
+          "P(X\\le4)=F(4)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the exact probability.",
+        "ta": "துல்லிய நிகழ்தகவை எழுதுக.",
+        "math": [
+          "1-e^{-4/3}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.3-q3-i": {
+    "diagram": null,
+    "planEn": "The density graph has a horizontal top. Its probability area over the whole support is the width, four hundred litres, times k.",
+    "checkEn": "Check that the full support has probability one. «\\dfrac{600-200}{400}=1».",
+    "planTa": "அடர்த்தி வரைபடத்தின் மேற்பக்கம் கிடைமட்டம். அது அமையும் இடைவெளி முழுவதற்குமான நிகழ்தகவுப் பரப்பு, 400 லிட்டர் அகலத்தையும் k-ஐயும் பெருக்கியது.",
+    "checkTa": "அடர்த்தி அமையும் இடைவெளி முழுவதற்குமான நிகழ்தகவு ஒன்று என்பதைச் சரிபார்க்கவும். «\\dfrac{600-200}{400}=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The constant density times the support length is one.",
+        "ta": "மாறிலி அடர்த்திக்கும் அது அமையும் இடைவெளியின் நீளத்திற்கும் உள்ள பெருக்கற்பலன் ஒன்று.",
+        "math": [
+          "\\int_{200}^{600} k\\,dx=400k=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve for the constant.",
+        "ta": "மாறிலியின் மதிப்பைக் காண்க.",
+        "math": [
+          "k=\\dfrac1{400}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.3-q3-ii": {
+    "diagram": null,
+    "planEn": "Below two hundred no probability has accumulated. Inside the interval the accumulated mass is the distance past two hundred divided by four hundred. At six hundred and beyond the total is one.",
+    "checkEn": "At both ends, the interior formula meets the adjacent constant value. «F(200)=0,\\qquad F(600)=1».",
+    "planTa": "200-க்கு கீழே நிகழ்தகவு சேரவில்லை. இடைவெளிக்குள் 200-க்கு மேலுள்ள தூரத்தை 400-ஆல் வகுத்தால் சேர்ந்த நிறை கிடைக்கும். 600-இலும் அதற்கு மேலும் மொத்தம் ஒன்று.",
+    "checkTa": "இரு முனைகளிலும் உள் சூத்திரமும் அதையொட்டிய மாறிலியும் ஒரே மதிப்பைத் தருகின்றன. «F(200)=0,\\qquad F(600)=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Integrate the constant density up to x within the support.",
+        "ta": "அடர்த்தி அமையும் இடைவெளியில் x வரை மாறிலி அடர்த்தியைத் தொகையிடுக.",
+        "math": [
+          "F(x)=\\int_{200}^x\\dfrac{dt}{400}\\quad(200\\le x\\le600)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the full distribution function.",
+        "ta": "முழுப் பரவல் சார்பை எழுதுக.",
+        "math": [
+          "F(x)=\\begin{cases}0&x<200\\\\\\tfrac{x-200}{400}&200\\le x\\le600\\\\1&600<x\\end{cases}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.3-q3-iii": {
+    "diagram": null,
+    "planEn": "The sales model is uniform across its support. The requested interval occupies exactly half of the total support length, so it receives half of the mass.",
+    "checkEn": "The requested interval occupies half the support. «\\dfrac{500-300}{600-200}=\\dfrac12».",
+    "planTa": "விற்பனை மாதிரியின் அடர்த்தி அதன் இடைவெளி முழுவதும் சீரானது. கேட்ட இடைவெளி மொத்த நீளத்தில் சரியாகப் பாதி; எனவே நிறையிலும் பாதி கிடைக்கும்.",
+    "checkTa": "கேட்ட இடைவெளி அடர்த்தி அமையும் இடைவெளியின் பாதியாகும். «\\dfrac{500-300}{600-200}=\\dfrac12».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Multiply the interval width by the density.",
+        "ta": "இடைவெளியின் அகலத்தை அடர்த்தியால் பெருக்குக.",
+        "math": [
+          "\\int_{300}^{500}\\dfrac{dx}{400}=\\dfrac{500-300}{400}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the probability.",
+        "ta": "நிகழ்தகவை எழுதுக.",
+        "math": [
+          "\\dfrac12"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.3-q6-i": {
+    "diagram": null,
+    "planEn": "The other pieces are constant. The cumulative function has no jump at zero or one, so there is no point mass there. The value assigned to a density at either endpoint can be changed without affecting probabilities.",
+    "checkEn": "The differentiated density accounts for all probability. «\\int_0^1(x+\\tfrac12)\\,dx=1».",
+    "planTa": "மற்ற கிளைகள் மாறிலிகள். பூச்சியத்திலும் ஒன்றிலும் குவிவு சார்பில் தாவல் இல்லாததால் அங்கு புள்ளி நிறை கிடையாது. எந்த ஓர் எல்லைப் புள்ளியிலும் அடர்த்தி மதிப்பை மாற்றினாலும் நிகழ்தகவுகள் மாறாது.",
+    "checkTa": "வகையீட்டில் கிடைத்த அடர்த்தி மொத்த நிகழ்தகவையும் தருகிறது. «\\int_0^1(x+\\tfrac12)\\,dx=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the cumulative distribution on its open intervals.",
+        "ta": "குவிவு பரவல் சார்பை அதன் திறந்த இடைவெளிகளில் வகையிடுக.",
+        "math": [
+          "\\dfrac d{dx}\\left(\\dfrac{x^2+x}2\\right)=x+\\dfrac12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the density on and off its support.",
+        "ta": "அடர்த்தியை அதன் இடைவெளிக்கு உள்ளும் வெளியிலும் எழுதுக.",
+        "math": [
+          "f(x)=\\begin{cases}x+1/2&0<x<1\\\\0&x\\notin(0,1)\\end{cases}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.3-q6-ii": {
+    "diagram": null,
+    "planEn": "Both bounds lie in the polynomial branch. The two point probabilities are zero, so the inclusive endpoints do not alter the calculation.",
+    "checkEn": "Integrating the density over the interval gives the same result. «\\int_{0.3}^{0.6}(x+\\tfrac12)\\,dx=\\dfrac{57}{200}».",
+    "planTa": "இரு எல்லைகளும் பல்லுறுப்புக்கோவைக் கிளையில் உள்ளன. இரு எல்லைப் புள்ளிகளின் நிகழ்தகவுகளும் பூச்சியம்; எனவே அவற்றைச் சேர்ப்பதால் கணக்கீடு மாறாது.",
+    "checkTa": "இடைவெளியில் அடர்த்தியைத் தொகையிட்டாலும் அதே விடை கிடைக்கும். «\\int_{0.3}^{0.6}(x+\\tfrac12)\\,dx=\\dfrac{57}{200}».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract the cumulative probability at 0.3 from that at 0.6.",
+        "ta": "0.6-இல் உள்ள குவிவு நிகழ்தகவிலிருந்து 0.3-இல் உள்ளதைக் கழிக்கவும்.",
+        "math": [
+          "\\begin{gathered}P(0.3\\le X\\le0.6)\\\\=F(0.6)-F(0.3)\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the cumulative values.",
+        "ta": "குவிவு மதிப்புகளைக் கழிக்கவும்.",
+        "math": [
+          "0.285=\\dfrac{57}{200}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.3-q2-i": {
+    "diagram": null,
+    "planEn": "Both bounds are below one, so the density is x throughout the interval. A continuous distribution assigns probability zero to a single endpoint.",
+    "checkEn": "The antiderivative evaluated at the two endpoints gives the same probability. «\\dfrac{(0.6)^2-(0.2)^2}{2}=0.16».",
+    "planTa": "இரு எல்லைகளும் ஒன்றுக்குக் கீழே இருப்பதால் இடைவெளி முழுவதும் அடர்த்தி x. தொடர்ச்சியான பரவலில் ஓர் எல்லைப் புள்ளியின் நிகழ்தகவு பூச்சியம்.",
+    "checkTa": "எதிர்வகைக்கெழுவை இரு எல்லைகளிலும் மதிப்பிட்டால் அதே நிகழ்தகவு கிடைக்கும். «\\dfrac{(0.6)^2-(0.2)^2}{2}=0.16».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Integrate the first density branch over the requested interval.",
+        "ta": "கேட்ட இடைவெளியில் அடர்த்தியின் முதல் கிளையைத் தொகையிடுக.",
+        "math": [
+          "P(0.2\\le X<0.6)=\\int_{0.2}^{0.6}x\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the probability.",
+        "ta": "நிகழ்தகவைக் காண்க.",
+        "math": [
+          "0.16=\\dfrac4{25}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.3-q2-ii": {
+    "diagram": null,
+    "planEn": "A primitive of the second branch is two x minus half x squared. Evaluate at the upper limit and subtract the value at the lower limit.",
+    "checkEn": "The antiderivative evaluated at the two endpoints gives the same probability. «\\left[2x-\\dfrac{x^2}{2}\\right]_{1.2}^{1.8}=0.30».",
+    "planTa": "இரண்டாம் கிளையின் எதிர்வகைக்கெழு 2x கழித்தல் x வர்க்கத்தின் பாதி. மேல் எல்லை மதிப்பிலிருந்து கீழ் எல்லை மதிப்பைக் கழிக்கவும்.",
+    "checkTa": "எதிர்வகைக்கெழுவை இரு எல்லைகளிலும் மதிப்பிட்டால் அதே நிகழ்தகவு கிடைக்கும். «\\left[2x-\\dfrac{x^2}{2}\\right]_{1.2}^{1.8}=0.30».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the descending branch because both limits are above one.",
+        "ta": "இரு எல்லைகளும் ஒன்றுக்கு மேல் இருப்பதால் இறங்கும் கிளையைப் பயன்படுத்துக.",
+        "math": [
+          "\\begin{gathered}P(1.2\\le X<1.8)\\\\=\\int_{1.2}^{1.8}(2-x)\\,dx\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the probability.",
+        "ta": "நிகழ்தகவைக் காண்க.",
+        "math": [
+          "0.30=\\dfrac3{10}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.3-q2-iii": {
+    "diagram": null,
+    "planEn": "These integrals cover the two sides of the density peak. Reflection about one makes the two contributions equal, each three eighths.",
+    "checkEn": "The two halves have equal area by reflection about one. «\\dfrac38+\\dfrac38=\\dfrac34».",
+    "planTa": "இரு தொகையீடுகளும் அடர்த்தியின் உச்சத்தின் இரு பக்கங்களை உள்ளடக்குகின்றன. ஒன்றைப் பொறுத்த பிரதிபலிப்பில் இரு பங்களிப்புகளும் சமம். ஒவ்வொன்றும் எட்டில் மூன்று பங்கு.",
+    "checkTa": "ஒன்றைப் பொறுத்த பிரதிபலிப்பால் இரு பகுதிகளின் பரப்புகளும் சமம். «\\dfrac38+\\dfrac38=\\dfrac34».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Split where the density changes at one.",
+        "ta": "அடர்த்தி மாறும் 1-இல் இடைவெளியைப் பிரிக்கவும்.",
+        "math": [
+          "I_1=\\int_{0.5}^1 x\\,dx",
+          "I_2=\\int_1^{1.5}(2-x)\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the two areas.",
+        "ta": "இரு பரப்புகளையும் கூட்டுக.",
+        "math": [
+          "I_1+I_2=\\dfrac34"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.3-q5-i": {
+    "diagram": null,
+    "planEn": "The distribution is zero below minus one and one from one onward. The two interior formulas meet at one half at zero, so the cumulative distribution is continuous.",
+    "checkEn": "Both interior formulas meet at one half. «F(0^-)=\\dfrac12=F(0)».",
+    "planTa": "எதிர் ஒன்றிற்குக் கீழே பரவல் மதிப்பு பூச்சியம். ஒன்று முதல் பரவல் மதிப்பு ஒன்று. உள் சூத்திரங்கள் பூச்சியத்தில் பாதி என்ற ஒரே மதிப்பைத் தருவதால் குவிவு பரவல் சார்பு தொடர்ச்சியானது.",
+    "checkTa": "இரு உள் சூத்திரங்களும் பாதி என்ற மதிப்பில் இணைகின்றன. «F(0^-)=\\dfrac12=F(0)».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Integrate the rising branch from minus one. For nonnegative x use one minus the remaining area under the descending branch.",
+        "ta": "எதிர் ஒன்றிலிருந்து ஏறும் கிளையைத் தொகையிடுக. குறையற்ற x-க்கு இறங்கும் கிளையின் எஞ்சிய பரப்பை ஒன்றிலிருந்து கழிக்கவும்.",
+        "math": [
+          "\\int_{-1}^x(t+1)dt=\\dfrac{(x+1)^2}2",
+          "\\int_x^1(1-t)dt=\\dfrac{(1-x)^2}2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Join the two expressions with the constant outside branches.",
+        "ta": "இரு கோவைகளையும் வெளிப்புற மாறிலிக் கிளைகளுடன் இணைக்கவும்.",
+        "math": [
+          "F(x)=\\begin{cases}0&x<-1\\\\\\tfrac{(x+1)^2}{2}&-1\\le x<0\\\\1-\\tfrac{(1-x)^2}{2}&0\\le x<1\\\\1&1\\le x\\end{cases}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.3-q5-ii": {
+    "diagram": null,
+    "planEn": "Each outer tail is a triangle with base and height one half, so each has mass one eighth. The central interval contains the remaining three quarters.",
+    "checkEn": "Removing the two outside triangles gives the same result. «1-\\dfrac18-\\dfrac18=\\dfrac34».",
+    "planTa": "இரு வெளிப்புற வால்பகுதிகளும் அடிப்பக்கமும் உயரமும் பாதி கொண்ட முக்கோணங்கள். ஒவ்வொன்றின் நிறை எட்டில் ஒரு பங்கு. நடு இடைவெளியின் நிறை நான்கில் மூன்று பங்கு.",
+    "checkTa": "இரு வெளிப்புற முக்கோணப் பரப்புகளைக் கழித்தாலும் அதே விடை கிடைக்கும். «1-\\dfrac18-\\dfrac18=\\dfrac34».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the difference of the cumulative probabilities at the two endpoints.",
+        "ta": "இரு எல்லைகளிலுள்ள குவிவு நிகழ்தகவுகளின் வேறுபாட்டைக் காண்க.",
+        "math": [
+          "\\begin{gathered}P(-0.5\\le X\\le0.5)\\\\=F(0.5)-F(-0.5)\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the two cumulative probabilities.",
+        "ta": "இரு குவிவு நிகழ்தகவுகளையும் கழிக்கவும்.",
+        "math": [
+          "\\dfrac34"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q1": {
+    "diagram": null,
+    "planEn": "Identify what the function takes as input and where its output belongs.",
+    "checkEn": "The input is an element of the Cartesian product. The output is a single element of S.",
+    "planTa": "சார்பின் உள்ளீடு எது, வெளியீடு எந்தக் கணத்தைச் சேர்ந்தது எனக் காண்க.",
+    "checkTa": "உள்ளீடு கார்ட்டீசியன் பெருக்கலின் ஓர் உறுப்பு. வெளியீடு S-இன் ஓர் உறுப்பு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Every ordered pair from S has exactly one result in S. Choose 2.",
+        "ta": "S-இன் ஒவ்வொரு வரிசைச் சோடிக்கும் S-இல் ஒரேயொரு பெறுபேறு உண்டு. தெரிவு 2.",
+        "math": [
+          "\\ast:S\\times S\\longrightarrow S"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q10": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2024",
+      "question": "12",
+      "marks": 1
+    },
+    "planEn": "Count the choices for each statement independently.",
+    "checkEn": "For each of the four assignments to two statements, the third statement contributes one true case and one false case.",
+    "planTa": "ஒவ்வொரு தனிக் கூற்றின் மெய்மதிப்புத் தேர்வுகளையும் தனித்தனியாக எண்ணுக.",
+    "checkTa": "முதல் இரு கூற்றுகளுக்கான நான்கு அமைப்புகளில் ஒவ்வொன்றுக்கும் மூன்றாம் கூற்றின் ஒரு மெய் நிலையும் ஒரு பொய் நிலையும் உண்டு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Each of the three simple statements has two possible truth values. Multiplying gives eight rows. Choose 2.",
+        "ta": "மூன்று தனிக் கூற்றுகளில் ஒவ்வொன்றுக்கும் இரு மெய்மதிப்புகள் உண்டு. பெருக்கினால் எட்டு நிரைகள் கிடைக்கும். தெரிவு 2.",
+        "math": [
+          "2\\cdot2\\cdot2=2^3=8"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q11": {
+    "diagram": null,
+    "historical": {
+      "session": "June 2025",
+      "question": "18",
+      "marks": 1
+    },
+    "planEn": "Negate the antecedent and consequent of the conditional, preserving their order.",
+    "checkEn": "The inverse is a structural transformation. Choice 1 has the same truth table here, but its operands are obtained by swapping the original parts.",
+    "planTa": "நிபந்தனைக் கூற்றின் கருதுகோளையும் முடிவுக்கூற்றையும் வரிசை மாறாமல் மறுக்கவும்.",
+    "checkTa": "எதிர்மறை கூற்றின் அமைப்பை மாற்றும் விதி இது. முதல் தெரிவுக்கு இங்கு அதே மெய்மை அட்டவணை கிடைத்தாலும், அதன் இரு பகுதிகள் மூலக் கூற்றின் பகுதிகளை இடமாற்றுவதால் கிடைக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply De Morgan’s laws to the two newly negated expressions. This produces the inverse in choice 4.",
+        "ta": "மறுக்கப்பட்ட இரு கோவைகளுக்கும் டி மார்கன் விதிகளைப் பயன்படுத்துக. இதனால் நான்காம் தெரிவிலுள்ள எதிர்மறைக் கூற்று கிடைக்கும்.",
+        "math": [
+          "\\neg(p\\lor q)\\to\\neg(p\\land q)",
+          "(\\neg p\\land\\neg q)\\to(\\neg p\\lor\\neg q)"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q12": {
+    "diagram": null,
+    "planEn": "Swap the antecedent and consequent and negate both.",
+    "checkEn": "The new consequent is true exactly when both p and q are false.",
+    "planTa": "கருதுகோளையும் முடிவுக்கூற்றையும் இடமாற்றி இரண்டையும் மறுக்கவும்.",
+    "checkTa": "p, q இரண்டும் பொய்யாக இருந்தால் மட்டுமே புதிய முடிவுக்கூற்று மெய்யாகும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The new antecedent is the negation of r. De Morgan’s law turns the new consequent into the conjunction of the negations of p and q. Choose 1.",
+        "ta": "புதிய கருதுகோள் r-இன் மறுப்பு. டி மார்கன் விதிப்படி புதிய முடிவுக்கூற்று p, q மறுப்புகளின் இணையல். தெரிவு 1.",
+        "math": [
+          "\\neg r\\to\\neg(p\\lor q)",
+          "\\neg r\\to(\\neg p\\land\\neg q)"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q13": {
+    "diagram": null,
+    "planEn": "Treat the rows with q true and those with q false separately.",
+    "checkEn": "The sole false row is the row with p false and q true.",
+    "planTa": "q மெய்யாக உள்ள நிரைகளையும் q பொய்யாக உள்ள நிரைகளையும் தனித்தனியாகப் பார்க்கவும்.",
+    "checkTa": "p பொய்யாகவும் q மெய்யாகவும் உள்ள ஒரே நிரையில் கோவை பொய்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "When q is true the formula has the value of p. When q is false the negated q makes the formula true. Choose 3.",
+        "ta": "q மெய் எனில் கோவையின் மெய்மதிப்பு p-இன் மெய்மதிப்பு. q பொய் எனில் அதன் மறுப்பு கோவையை மெய்யாக்கும். தெரிவு 3.",
+        "math": [
+          "\\begin{array}{cc|c}p&q&(p\\land q)\\lor\\neg q\\\\\\hline T&T&T\\\\T&F&T\\\\F&T&F\\\\F&F&T\\end{array}"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q14": {
+    "diagram": null,
+    "planEn": "Use De Morgan’s law and then count the true rows first.",
+    "checkEn": "Using the preceding truth table’s row order, the third row is the only true one.",
+    "planTa": "டி மார்கன் விதியைப் பயன்படுத்தி முதலில் மெய் நிரைகளை எண்ணுக.",
+    "checkTa": "முந்தைய மெய்மை அட்டவணையின் நிரை வரிசைப்படி மூன்றாம் நிரை மட்டுமே மெய்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The simplified conjunction succeeds only when p is false and q is true. Hence the remaining three rows are false. Choose 3.",
+        "ta": "p பொய், q மெய் எனில் மட்டுமே எளிமைப்படுத்திய இணையல் மெய். எஞ்சிய மூன்று நிரைகள் பொய். தெரிவு 3.",
+        "math": [
+          "\\neg(p\\lor\\neg q)\\equiv\\neg p\\land q",
+          "\\mathsf F,\\ \\mathsf F,\\ \\mathsf T,\\ \\mathsf F"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q15": {
+    "diagram": null,
+    "planEn": "Use the De Morgan laws to identify the questionable equivalence and test it on a mixed row.",
+    "checkEn": "The first two choices are De Morgan’s laws. The fourth gives double negation.",
+    "planTa": "ஐயமுள்ள சமானத்தைக் கண்டறிய டி மார்கன் விதிகளைப் பயன்படுத்தி, மாறுபட்ட மெய்மதிப்புகள் உள்ள நிரையில் அதைச் சோதிக்கவும்.",
+    "checkTa": "முதல் இரண்டு தெரிவுகள் டி மார்கன் விதிகள். நான்காம் தெரிவு இரட்டை மறுப்பு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "With p true and q false, the left side of choice 3 is false and its right side is true. Choose 3.",
+        "ta": "p மெய், q பொய் எனில் மூன்றாம் தெரிவின் இடப்புறம் பொய், வலப்புறம் மெய். தெரிவு 3.",
+        "math": [
+          "p=\\mathsf T,\\ q=\\mathsf F",
+          "\\neg(p\\lor q)=\\mathsf F",
+          "(\\neg p\\lor\\neg q)=\\mathsf T"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q16": {
+    "diagram": null,
+    "planEn": "Find the rows where the antecedent is true. An implication only fails on one of those rows.",
+    "checkEn": "The only false result is the implication from true to false.",
+    "planTa": "கருதுகோள் மெய்யாக உள்ள நிரைகளைக் காண்க. அவற்றில் ஒன்றில்தான் நிபந்தனைக் கூற்று பொய்யாக முடியும்.",
+    "checkTa": "மெய்யான கருதுகோளிலிருந்து பொய்யான முடிவு வரும் நிலையில்தான் பெறுபேறு பொய்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The antecedent is true only in the first row, where the consequent is false. The remaining implications are true. Choose 2.",
+        "ta": "முதல் நிரையில் மட்டுமே கருதுகோள் மெய். அந்நிரையில் முடிவுக்கூற்று பொய். மற்ற நிரைகளில் நிபந்தனைக் கூற்று மெய். தெரிவு 2.",
+        "math": [
+          "\\begin{array}{cc|c}p&q&(p\\land q)\\to\\neg p\\\\\\hline T&T&F\\\\T&F&T\\\\F&T&T\\\\F&F&T\\end{array}"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q17": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2026",
+      "question": "20",
+      "marks": 1
+    },
+    "planEn": "Exchange each conjunction and disjunction. Retain the variables, brackets and negation scopes.",
+    "checkEn": "Absorption makes choices 1 and 4 equivalent as truth functions. The direct dual must also exchange the two connectives in the bracketed operand.",
+    "planTa": "ஒவ்வொரு இணையல் மற்றும் பிரிப்பிணைவையும் ஒன்றுக்கொன்று மாற்றுக. மாறிகள், அடைப்புகள், மறுப்பின் வரம்பு ஆகியவற்றை அவ்வாறே வைத்திருக்கவும்.",
+    "checkTa": "உட்கவர்தல் விதிப்படி முதல், நான்காம் தெரிவுகளின் மெய்மதிப்புச் சார்புகள் சமானம். நேரடி இருமத்துக்கு அடைப்புக்குறிக்குள் உள்ள இரு இணைப்புகளும் மாற வேண்டும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The outer disjunction becomes a conjunction, and the connectives inside both operands change. Choice 4 is the direct structural dual.",
+        "ta": "வெளிப்புறப் பிரிப்பிணைவு இணையலாகிறது. அதன் இரு பகுதிகளிலும் உள்ள இணைப்புகள் மாறுகின்றன. நான்காம் தெரிவு நேரடியான அமைப்பு இருமம்.",
+        "math": [
+          "\\neg(p\\lor q)\\longmapsto\\neg(p\\land q)",
+          "p\\lor(p\\land\\neg r)\\longmapsto p\\land(p\\lor\\neg r)",
+          "\\neg(p\\land q)\\land\\bigl[p\\land(p\\lor\\neg r)\\bigr]"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q18": {
+    "diagram": null,
+    "planEn": "Distribute the outer conjunction across the disjunction.",
+    "checkEn": "When p is false, both the original and simplified forms are false. When p is true, both have the value of q.",
+    "planTa": "வெளிப்புற இணையலைப் பிரிப்பிணைவின் இரு பகுதிகளுக்கும் பரவல் விதிப்படி பகிர்க.",
+    "checkTa": "p பொய் எனில் மூலக் கோவையும் எளிய வடிவமும் பொய். p மெய் எனில் இரண்டும் q-இன் மெய்மதிப்பைப் பெறுகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The term containing p and its negation is always false. The other term survives. Choose 3.",
+        "ta": "p மற்றும் அதன் மறுப்பைக் கொண்ட பகுதி எப்போதும் பொய். மற்ற பகுதி எஞ்சும். தெரிவு 3.",
+        "math": [
+          "\\begin{aligned}p\\land(\\neg p\\lor q)&\\equiv(p\\land\\neg p)\\lor(p\\land q)\\\\&\\equiv p\\land q\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q19": {
+    "diagram": null,
+    "planEn": "Evaluate each addition, then require both equalities in a pair to hold.",
+    "checkEn": "Each row in the calculation shows the actual sums in the same order as the two equalities in the question.",
+    "planTa": "ஒவ்வொரு கூட்டலையும் கணக்கிடுக. ஓர் இணை மெய்யாக இரு சமன்பாடுகளும் மெய்யாக இருக்க வேண்டும்.",
+    "checkTa": "கூட்டல் கணக்கின் ஒவ்வொரு நிரையும் வினாவிலுள்ள இரு சமன்பாடுகளின் வரிசையிலேயே கூட்டுத்தொகைகளைக் காட்டுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The first equality fails in (a), and the second fails in (c). Both equalities hold in (b) and in (d). Choose 1.",
+        "ta": "(a)-இல் முதல் சமன்பாடும் (c)-இல் இரண்டாவது சமன்பாடும் பொய். (b), (d) ஆகிய இரண்டிலும் இரு சமன்பாடுகளும் மெய். தெரிவு 1.",
+        "math": [
+          "\\begin{array}{c|cc}(a)&4+2=6&6+3=9\\\\(b)&3+2=5&6+1=7\\\\(c)&4+5=9&1+2=3\\\\(d)&3+2=5&4+7=11\\end{array}",
+          "\\mathsf F,\\ \\mathsf T,\\ \\mathsf F,\\ \\mathsf T"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q2": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2025",
+      "question": "1",
+      "marks": 1
+    },
+    "planEn": "Test closure under subtraction. Both inputs must belong to the set under test.",
+    "checkEn": "The rationals, integers and reals are each closed under subtraction.",
+    "planTa": "கழித்தலின் கீழ் அடைவைச் சோதிக்கவும். இரு உள்ளீடுகளும் சோதிக்கும் கணத்தில் இருக்க வேண்டும்.",
+    "checkTa": "விகிதமுறு எண்கள், முழு எண்கள், மெய்யெண்கள் ஆகிய ஒவ்வொரு கணமும் கழித்தலின் கீழ் அடைவு பெறுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The difference of these natural numbers is a negative integer. Choose 3.",
+        "ta": "இந்த இயல் எண்களின் வேறுபாடு ஒரு குறை முழு எண். தெரிவு 3.",
+        "math": [
+          "2-5=-3\\notin\\mathbb N"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q20": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2026",
+      "question": "15",
+      "marks": 1
+    },
+    "planEn": "Look for a truth assignment that refutes one of the assertions.",
+    "checkEn": "The remaining assertions follow from double negation and the definitions of tautology and contradiction.",
+    "planTa": "கூற்றுகளில் ஒன்றைப் பொய்யாக்கும் மெய்மதிப்பு அமைப்பைக் காண்க.",
+    "checkTa": "மற்ற கூற்றுகள் இரட்டை மறுப்பு, மெய்மம், முரண்பாடு ஆகியவற்றின் வரையறைகளிலிருந்து கிடைக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "A biconditional fails when its two inputs have opposite truth values. This disproves choice 4.",
+        "ta": "இரு உள்ளீடுகளுக்கும் மாறுபட்ட மெய்மதிப்புகள் இருந்தால் இருநிபந்தனைக் கூற்று பொய்யாகும். இதனால் நான்காம் தெரிவு தவறு.",
+        "math": [
+          "\\mathsf T\\leftrightarrow\\mathsf F\\equiv\\mathsf F"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q3": {
+    "diagram": null,
+    "historical": {
+      "session": "May 2022",
+      "question": "17",
+      "marks": 1
+    },
+    "planEn": "Compare the outputs of multiplication, subtraction and division on natural inputs.",
+    "checkEn": "Closure is required for every ordered pair. A single valid counterexample defeats each rejected operation.",
+    "planTa": "இயல் எண் உள்ளீடுகளின் பெருக்கல், கழித்தல், வகுத்தல் ஆகியவற்றின் பெறுபேறுகளை ஒப்பிடுக.",
+    "checkTa": "ஒவ்வொரு வரிசைச் சோடிக்கும் அடைவு தேவை. நிராகரிக்கும் ஒவ்வொரு செயலிக்கும் ஓர் எதிர்சான்று போதும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The product stays in the natural numbers. A negative difference and a fractional quotient rule out the other operations. Choose 2.",
+        "ta": "பெருக்கற்பலன் இயல் எண்ணாகவே இருக்கும். குறை வேறுபாடும் பின்ன ஈவும் மற்ற செயலிகளுக்கு அடைவு இல்லை எனக் காட்டுகின்றன. தெரிவு 2.",
+        "math": [
+          "a,b\\in\\mathbb N\\implies ab\\in\\mathbb N",
+          "2-3=-1\\notin\\mathbb N,\\quad 1/2\\notin\\mathbb N"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q4": {
+    "diagram": null,
+    "planEn": "Test whether each rule always has a real output. Read the minimum of the one printed product as the minimum of its singleton set.",
+    "checkEn": "The maximum and first projection return real inputs. The singleton minimum returns its sole real element. A literal minimum operator on an unwrapped scalar requires this convention.",
+    "planTa": "ஒவ்வொரு விதியும் எப்போதும் மெய்யெண்ணைத் தருகிறதா எனச் சோதிக்கவும். அச்சிலுள்ள ஒரே பெருக்கற்பலனின் சிறுமத்தை அதன் ஒற்றை உறுப்பு கணத்தின் சிறுமமாக எடுத்துக்கொள்ளவும்.",
+    "checkTa": "பெருமமும் முதல் உறுப்பைத் தேர்ந்தெடுக்கும் விதியும் மெய் உள்ளீடுகளையே தருகின்றன. ஒற்றை உறுப்பு கணத்தின் சிறுமம் அதன் ஒரே மெய்யெண். தனி எண்ணின் மேல் சிறுமக் குறியீட்டைப் பயன்படுத்த இந்த மரபு தேவை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "A negative base with exponent one half has no real output. This gives the keyed choice 4.",
+        "ta": "குறை அடிமானத்திற்கு அரை அடுக்கைப் பயன்படுத்தினால் மெய்யெண் பெறுபேறு இல்லை. அச்சு விடை 4.",
+        "math": [
+          "(-1)^{1/2}\\notin\\mathbb R",
+          "\\min\\{ab\\}=ab"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q5": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2023",
+      "question": "10",
+      "marks": 1
+    },
+    "planEn": "Start with two integer inputs and test whether division by seven leaves an integer.",
+    "checkEn": "Dividing the product by seven preserves the positive rationals, the reals and the complex numbers.",
+    "planTa": "இரு முழு எண்களை உள்ளிட்டு, ஏழால் வகுத்தபின் ஒரு முழு எண் கிடைக்கிறதா எனச் சோதிக்கவும்.",
+    "checkTa": "பெருக்கற்பலனை ஏழால் வகுத்தால் மிகை விகிதமுறு எண்கள், மெய்யெண்கள், கலப்பெண்கள் ஆகிய ஒவ்வொரு கணத்துக்கும் அடைவு உண்டு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Taking both inputs equal to one gives a noninteger. Choose 2.",
+        "ta": "இரு உள்ளீடுகளும் ஒன்று எனில் கிடைக்கும் பெறுபேறு முழு எண் அன்று. தெரிவு 2.",
+        "math": [
+          "1\\ast1=\\frac{1\\cdot1}{7}=\\frac17\\notin\\mathbb Z"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q6": {
+    "diagram": null,
+    "planEn": "Compute the operation with five first, then apply the operation with three.",
+    "checkEn": "Substitution makes the inner value one. Combining three and one by the given rule yields seven.",
+    "planTa": "முதலில் ஐந்தைக் கொண்ட உள் செயலியைக் கணக்கிடுக. பின்னர் மூன்றைக் கொண்ட புறச் செயலியைக் கணக்கிடுக.",
+    "checkTa": "பிரதியிடும்போது உள் பெறுபேறு ஒன்று. கொடுக்கப்பட்ட விதியின்படி மூன்றையும் ஒன்றையும் சேர்த்தால் ஏழு கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The outer expression is linear in y. Set it equal to seven and solve. Choose 2.",
+        "ta": "புறக் கோவை y-இன் நேரியல் கோவை. அதை ஏழுக்குச் சமப்படுத்தித் தீர்க்கவும். தெரிவு 2.",
+        "math": [
+          "y\\odot5=y+5+5y=6y+5",
+          "\\begin{aligned}3\\odot(y\\odot5)&=3+4(6y+5)\\\\&=24y+23\\end{aligned}",
+          "24y+23=7\\ \\Longrightarrow\\ y=-\\frac23",
+          "6(-2/3)+5=1,\\quad 3+1+3\\cdot1=7"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q7": {
+    "diagram": null,
+    "planEn": "First exchange the two inputs. Then compare the two bracketings of three inputs.",
+    "checkEn": "Every sum of real squares is nonnegative, so the square root and each intermediate output are defined in the reals.",
+    "planTa": "முதலில் இரு உள்ளீடுகளின் இடத்தை மாற்றுக. பின் மூன்று உள்ளீடுகளின் இரு அடைப்பிடல்களையும் ஒப்பிடுக.",
+    "checkTa": "மெய்யெண்களின் வர்க்கங்களின் கூட்டுத்தொகை குறையற்றது. எனவே வர்க்கமூலமும் இடைநிலைப் பெறுபேறுகளும் மெய்யெண்கள்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Exchanging the inputs preserves the sum of squares. In either bracketing the square of the inner result is the inner sum of squares. Choose 3.",
+        "ta": "இடமாற்றம் வர்க்கங்களின் கூட்டுத்தொகையை மாற்றாது. இரண்டு அடைப்பிடல்களிலும் உள் பெறுபேற்றின் வர்க்கம் உள் வர்க்கங்களின் கூட்டுத்தொகையாகும். தெரிவு 3.",
+        "math": [
+          "\\sqrt{a^2+b^2}=\\sqrt{b^2+a^2}",
+          "\\begin{aligned}(a\\ast b)\\ast c&=\\sqrt{a^2+b^2+c^2}\\\\&=a\\ast(b\\ast c)\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q8": {
+    "diagram": null,
+    "planEn": "For the root statement, assume a fraction in lowest terms and derive a contradiction.",
+    "checkEn": "A sine value changes sign under input negation. A zero square matrix is singular. For a nonzero complex number the product with its conjugate is positive real.",
+    "planTa": "வர்க்கமூலம் பற்றி, மீச்சிறு வடிவப் பின்னமாகக் கொண்டு ஒரு முரண்பாட்டைப் பெறுக.",
+    "checkTa": "உள்ளீட்டின் குறியை மாற்றினால் சைன் மதிப்பின் குறி மாறும். பூச்சியச் சதுர அணி நேர்மாறற்றது. பூச்சியமற்ற கலப்பெண்ணும் அதன் இணையும் பெருக்கப்பட்டால் மிகை மெய்யெண் கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The squared equation forces five to divide the numerator and then the denominator. The root is irrational. Choose 4.",
+        "ta": "வர்க்கச் சமன்பாட்டிலிருந்து 5 தொகுதியையும் பின்னர் பகுதியையும் வகுக்கும். எனவே வர்க்கமூலம் விகிதமுறா எண். தெரிவு 4.",
+        "math": [
+          "\\sqrt5=\\frac mn\\ \\Longrightarrow\\ m^2=5n^2",
+          "\\begin{gathered}5\\mid m\\ \\Longrightarrow\\ m=5k\\\\n^2=5k^2\\ \\Longrightarrow\\ 5\\mid n\\end{gathered}"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-ex12.3-q9": {
+    "diagram": null,
+    "planEn": "An inclusive disjunction is false exactly when both component statements are false.",
+    "checkEn": "Choices 1 and 2 have a true location claim. Choice 4 has a true irrationality claim.",
+    "planTa": "இரு பகுதிகளும் பொய்யாக இருக்கும்போது மட்டுமே உள்ளடக்கும் பிரிப்பிணைவு பொய்யாகும்.",
+    "checkTa": "முதல் இரு தெரிவுகளில் இடம் பற்றிய கூற்று மெய். நான்காம் தெரிவில் விகிதமுறாமை பற்றிய கூற்று மெய்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Chennai is in India. The square root lies strictly between one and two. Only choice 3 pairs the false claim about China with the false claim about an integer.",
+        "ta": "சென்னை இந்தியாவில் உள்ளது. வர்க்கமூலம் ஒன்றுக்கும் இரண்டுக்கும் இடையில் உள்ளது. மூன்றாம் தெரிவில் மட்டுமே சீனா பற்றிய கூற்றும் முழு எண் பற்றிய கூற்றும் பொய்யாகின்றன.",
+        "math": [
+          "1<\\sqrt2<2",
+          "\\mathsf F\\lor\\mathsf F\\equiv\\mathsf F"
+        ]
+      }
+    ]
   }
 };
