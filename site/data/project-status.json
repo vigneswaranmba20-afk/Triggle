@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "vigneswaranmba20-afk/Triggle",
-  "sourceCommit": "216a9db24e62dd86ab517e16b53807312a078be1",
-  "updatedAt": "2026-12-11T06:31:08Z",
+  "sourceCommit": "71a3abfe3648104b8f377578e3483d066f644b1d",
+  "updatedAt": "2026-12-11T06:41:12Z",
   "inputHashes": {
     "docs/aegis/CURRICULUM_COMPLETION_LEDGER.json": "cb1807c4523884da77297a22e8669c297c9b2889e09a2895f7f33ba5240eed59",
     "docs/curriculum/audit-2026-11-10.json": "5103e989721ce2b66e5fff4360cb3ca953acee0ca9f7b0aaef52cad5e27b1fa5",
@@ -246,9 +246,9 @@
     "site/data/textbook-exercises/g9-socrates-ch1.js": "23d0f9a079650186dea978e29c43fe88eb3547ab81fd7a7b4229218f405fc360",
     "site/data/textbook-exercises/g9-socrates-ch2.js": "af414ce439569be4174711c7fc1773766ffefe8c4dc959d9a60c168ddcad663d",
     "site/data/textbook-exercises/g9-socrates-ch3.js": "30d28173c0b9fd95634fcf35dbbd88c1cba7632cee7187882cd8c95aa091fbf2",
-    "site/data/textbook-exercises/g9-socrates-ch4.js": "76ab8659ac4aa774371f6920a40eeb6785fba95b88c6f5070f8057a3915d5cb7",
-    "site/data/textbook-exercises/g9-socrates-ch5.js": "efb3b916b7d5ed1ff55b8ff512702d3e4936200b9e9c619b8a11f6697e997998",
-    "site/data/textbook-exercises/g9-socrates-ch6.js": "e550ec01cdcb4acf385b60643e84b8aa68736445b1b9a0d965b9fb70140c52db",
+    "site/data/textbook-exercises/g9-socrates-ch4.js": "3a6ea203a71af0a108099b2c5e2dea2ef7659cef97db071bc3d9f5207e947bfe",
+    "site/data/textbook-exercises/g9-socrates-ch5.js": "54b961634a269ecc4e69656c68905408c12436e83d47df4561447bb8fa6fcb1c",
+    "site/data/textbook-exercises/g9-socrates-ch6.js": "69981cb206e34eb1311366a8debb7df809aad08317fdc07a93f51117535c6be4",
     "site/data/textbook-exercises/g9-socrates-ch7.js": "4ac423339190a9966434c58e3a37f9951c7ea1f9d991c4c57f76c441fe0e8854",
     "site/data/textbook-exercises/g9-socrates-ch8.js": "aeec5c1d4e72764c87a721d1795b11be20627b02322b2307e06c7bdf575f5300",
     "site/data/textbook-exercises/g9-socrates-ch9.js": "0cb7b372ba2eba545fa319ea9e72a598311f10d5e82488affd5a06cccc55a4a0",

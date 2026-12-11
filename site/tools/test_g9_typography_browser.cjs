@@ -8,7 +8,11 @@ const {applyReviewedRealNumbers}=require('./test_g9_ch2_frontier.cjs');
 const {applyReviewedAlgebra}=require('./test_g9_tamil_working.cjs');
 const {applyStatisticsTables}=require('./test_g9_statistics_frontier.cjs');
 const {applyFrontierGraphs}=require('./test_g9_frontier_graphs.cjs');
-const records=applyFrontierGraphs(applyStatisticsTables(applyReviewedAlgebra(applyReviewedRealNumbers(load())))),widths=[320,360,393,430],samples=new Map(records.map(q=>[q.chapter,q.id]));
+const allRecords=applyFrontierGraphs(applyStatisticsTables(applyReviewedAlgebra(applyReviewedRealNumbers(load()))));
+const requestedIds=process.argv.find(arg=>arg.startsWith('--ids='))?.slice(6).split(',');
+const records=requestedIds?allRecords.filter(q=>requestedIds.includes(q.id)):allRecords;
+assert(records.length&&(!requestedIds||records.length===new Set(requestedIds).size),'No matching Grade 9 exercise records');
+const widths=[320,360,393,430],samples=new Map(records.map(q=>[q.chapter,q.id]));
 const normalize=s=>String(s??'').replace(/\s+/g,' ').trim();
 const plain=value=>Array.isArray(value)?value.map(plain).join(''):value?.fallback??value;
 const normalizeAnswer=value=>normalize(value).replace(/\[\[([^\[\]|]+)\|([^\[\]|]+)\]\]/g,'$1/$2');
@@ -124,7 +128,7 @@ async function inspect(page,q,lang){
 }
 (async()=>{
  const app=await server(),browser=await chromium.launch(launchOptions()),errors=[];
- const output=path.resolve('screenshots/g9-typography');await fs.mkdir(output,{recursive:true});
+ const output=path.resolve(requestedIds?'screenshots/g9-typography-targeted':'screenshots/g9-typography');await fs.mkdir(output,{recursive:true});
  try{
   const results=await Promise.all(widths.map(async width=>{
    const context=await browser.newContext({viewport:{width,height:852},isMobile:true,hasTouch:true,serviceWorkers:'block'}),page=await context.newPage();let formulas=0;

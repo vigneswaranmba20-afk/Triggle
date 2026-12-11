@@ -2,11 +2,13 @@
 
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
+const os = require('node:os');
 const path = require('node:path');
 const vm = require('node:vm');
 const { chromium, webkit } = require('playwright');
 const { server, launchOptions } = require('./dashboard_test_support.cjs');
 const { build } = require('./build_g9_socrates.cjs');
+const { buildStudentRelease } = require('./build_student_release.cjs');
 
 const site = path.resolve(__dirname,'..');
 const {chapters,rows} = build();
@@ -106,56 +108,61 @@ async function checkRoute(page,id,data,width) {
   }
 }
 
-async function checkPairs(page,base) {
+async function checkPairs(openPage,base) {
   for(const pair of pairs) for(const lang of ['en','ta']) {
     const label=pair.target+' '+lang;
-    await page.goto(baseRoute(base,pair.target,lang),{waitUntil:'domcontentloaded'});
-    await page.locator('.vp-toggle').waitFor();
-    const prompt=await page.locator('#questionText').innerHTML();
-    const answer=await page.locator('.final-answer-value').textContent();
-    await page.goto(baseRoute(base,pair.source,lang),{waitUntil:'domcontentloaded'});
-    await page.locator('#g10PracticeOpen').click();
-    await page.locator('#g10PracticePanel').waitFor();
-    assert.equal(new URL(page.url()).searchParams.get('practiceFrom'),pair.source,label);
-    assert.equal(await page.locator('#questionText').innerHTML(),prompt,label);
-    assert(!await page.locator('#stepsRegion').isVisible(),label);
-    assert.equal(await page.locator('#g10PracticeHints li').count(),0,label);
-    assert.equal(await page.locator('#inlineFigure').isVisible(),Boolean(pair.givenFigure),label);
-    if(pair.givenFigure) {
-      await page.locator('#inlineFigureOpen').click();
-      assert(!await page.locator('#diagramCompare').isVisible(),label);
-      await page.keyboard.press('Escape');
-      await page.waitForFunction(()=>document.activeElement?.id==='inlineFigureOpen');
-    }
-    for(const [index,hint] of pair.hints.entries()) {
-      await page.locator('#g10PracticeHint').click();
-      assert.equal(await page.locator('#g10PracticeHints li').nth(index).textContent(),hint[lang],label);
-    }
-    if(pair.response==='mcq') {
-      const choices=page.locator('.triggle-mcq-btn');
-      assert.equal(await choices.count(),4,label);
-      assert.equal(await page.locator('.triggle-mcq-feedback').textContent(),'',label);
-      await choices.nth(0).click();
-      await page.locator('.triggle-mcq-feedback.is-wrong').waitFor();
-      await choices.nth(1).click();
-      await page.locator('.triggle-mcq-feedback.is-correct').waitFor();
-    } else {
-      assert.equal(await page.locator('#g10PracticeStatus').textContent(),'',label);
-    }
-    await page.locator('#quickSolutionAction').click();
-    assert.equal(await page.locator('.final-answer-value').textContent(),answer,label);
-    await page.locator(lang==='en'?'#langTa':'#langEn').click();
-    assert.equal(await page.locator('#g10PracticeHints li').count(),pair.hints.length,label);
-    assert(await page.locator('#stepsRegion').isVisible(),label);
-    if(pair.response==='mcq') assert.equal(await page.locator('.triggle-mcq-btn').nth(1).getAttribute('aria-pressed'),'true',label);
-    await page.reload({waitUntil:'domcontentloaded'});
-    await page.locator('#g10PracticePanel').waitFor();
-    assert(!await page.locator('#stepsRegion').isVisible(),label);
-    assert.equal(await page.locator('#g10PracticeHints li').count(),0,label);
-    await page.locator('#g10PracticeReturn').click();
-    await page.waitForURL(url=>url.searchParams.get('question')===pair.source&&!url.searchParams.has('practiceFrom'));
-    await page.goBack();
-    await page.locator('#g10PracticePanel').waitFor();
+    const page=await openPage();
+    try {
+      await page.goto(baseRoute(base,pair.target,lang),{waitUntil:'domcontentloaded'});
+      await page.locator('.vp-toggle').waitFor();
+      const prompt=await page.locator('#questionText').innerHTML();
+      const answer=await page.locator('.final-answer-value').textContent();
+      await page.goto(baseRoute(base,pair.source,lang),{waitUntil:'domcontentloaded'});
+      await page.locator('#g10PracticeOpen').click();
+      await page.locator('#g10PracticePanel').waitFor();
+      assert.equal(new URL(page.url()).searchParams.get('practiceFrom'),pair.source,label);
+      assert.equal(await page.locator('#questionText').innerHTML(),prompt,label);
+      assert(!await page.locator('#stepsRegion').isVisible(),label);
+      assert.equal(await page.locator('#g10PracticeHints li').count(),0,label);
+      assert.equal(await page.locator('#inlineFigure').isVisible(),Boolean(pair.givenFigure),label);
+      if(pair.givenFigure) {
+        await page.locator('#inlineFigureOpen').click();
+        assert(!await page.locator('#diagramCompare').isVisible(),label);
+        await page.keyboard.press('Escape');
+        await page.waitForFunction(()=>document.activeElement?.id==='inlineFigureOpen');
+      }
+      for(const [index,hint] of pair.hints.entries()) {
+        await page.locator('#g10PracticeHint').click();
+        assert.equal(await page.locator('#g10PracticeHints li').nth(index).textContent(),hint[lang],label);
+      }
+      if(pair.response==='mcq') {
+        const choices=page.locator('.triggle-mcq-btn');
+        assert.equal(await choices.count(),4,label);
+        assert.equal(await page.locator('.triggle-mcq-feedback').textContent(),'',label);
+        await choices.nth(0).click();
+        await page.locator('.triggle-mcq-feedback.is-wrong').waitFor();
+        await choices.nth(1).click();
+        await page.locator('.triggle-mcq-feedback.is-correct').waitFor();
+      } else {
+        assert.equal(await page.locator('#g10PracticeStatus').textContent(),'',label);
+      }
+      await page.locator('#quickSolutionAction').click();
+      assert.equal(await page.locator('.final-answer-value').textContent(),answer,label);
+      await page.locator(lang==='en'?'#langTa':'#langEn').click();
+      assert.equal(await page.locator('#g10PracticeHints li').count(),pair.hints.length,label);
+      assert(await page.locator('#stepsRegion').isVisible(),label);
+      if(pair.response==='mcq') assert.equal(await page.locator('.triggle-mcq-btn').nth(1).getAttribute('aria-pressed'),'true',label);
+      await page.reload({waitUntil:'domcontentloaded'});
+      await page.locator('#g10PracticePanel').waitFor();
+      assert(!await page.locator('#stepsRegion').isVisible(),label);
+      assert.equal(await page.locator('#g10PracticeHints li').count(),0,label);
+      await page.locator('#g10PracticeReturn').click();
+      await page.waitForURL(url=>url.searchParams.get('question')===pair.source&&!url.searchParams.has('practiceFrom'));
+      await page.goBack();
+      await page.locator('#g10PracticePanel').waitFor();
+    } catch(error) {
+      throw new Error(label+': '+error.message,{cause:error});
+    } finally { await page.close(); }
   }
 }
 
@@ -182,11 +189,19 @@ async function offline(browser,base) {
 
 async function main() {
   verifyManifest();
-  const app=live?null:await server(staged||site);
-  const base=live||app.base+'/';
-  const browser=engine==='webkit'?await webkit.launch():await chromium.launch(launchOptions());
+  let temporary, app, browser;
   const failures=[], tested=[];
   try {
+    // WebKit exercises the same chapter-loaded package that students use.
+    // The authoring page eagerly loads both full curriculum banks.
+    if (engine==='webkit'&&!staged&&!live) {
+      temporary=fs.mkdtempSync(path.join(os.tmpdir(),'triggle-g9-webkit-'));
+      fs.cpSync(site,temporary,{recursive:true});
+      buildStudentRelease(temporary);
+    }
+    app=live?null:await server(staged||temporary||site);
+    const base=live||app.base+'/';
+    browser=engine==='webkit'?await webkit.launch():await chromium.launch(launchOptions());
     const options={viewport:{width:390,height:844},serviceWorkers:'block'};
     const openPage=async()=>{
       const page=await browser.newPage(options);
@@ -234,16 +249,16 @@ async function main() {
       }
     }
     await page.close();
-    if (!targeted) {
-      const practicePage=await openPage();
-      await checkPairs(practicePage,base).catch(error=>failures.push({phase:'practice',error:error.message}));
-      await practicePage.close();
-    }
+    if (!targeted) await checkPairs(openPage,base).catch(error=>failures.push({phase:'practice',error:error.message}));
     if(staged&&engine==='chromium') await offline(browser,base).catch(error=>failures.push({phase:'offline',error:error.message}));
     if(flag('report')) fs.writeFileSync(flag('report'),JSON.stringify({tested,failures},null,2)+'\n');
     for(const failure of failures) console.error(JSON.stringify(failure));
     assert.equal(failures.length,0);
     console.log('Grade 9 SOCRATES',engine,tested.length,'route/viewport checks,',targeted?0:pairs.length*2,'practice flows.');
-  } finally { await browser.close(); await app?.close(); }
+  } finally {
+    await browser?.close();
+    await app?.close();
+    if (temporary) fs.rmSync(temporary,{recursive:true,force:true});
+  }
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

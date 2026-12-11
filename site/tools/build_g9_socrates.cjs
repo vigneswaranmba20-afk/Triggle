@@ -224,6 +224,9 @@ function visualFor(item, source) {
   if (draw) return {classification:'V4',exam:null,detailed:null,missing:true};
   if (item.figureInSolution || item.graphSolution || exercise==='6.1'&&figure&&diagram?.kind!=='symbolic-x')
     return {classification:'V3',exam:1,detailed:'plan'};
+  if (item.kind==='textbook-example'&&figure&&
+      (diagram?.kind==='geometry'||/\b(?:given (?:figure|diagram)|in the figure|measures in the figure)\b/i.test(q.en)))
+    return {classification:'V3',exam:1,detailed:'plan'};
   if (figureSrc || source?.hasFigure && item.kind!=='textbook-example')
     return {classification:'V1',exam:null,detailed:null,given:true};
   if (item.kind==='textbook-example'&&figure)

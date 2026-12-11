@@ -580,7 +580,11 @@
    const remainingMath=window.TriggleG10RemainingMath?.getStep?.(current,index)||window.TriggleG10Ch2FractionMath?.getStep?.(current,index);
    if(remainingMath)s={...s,math:remainingMath};
   }
-  if(workingOverride)s={...s,...workingOverride};
+  if(workingOverride){
+   const reasonMath=grade===9&&workingOverride.reasonMath?{...s.reasonMath,...workingOverride.reasonMath}:null;
+   s={...s,...workingOverride};
+   if(reasonMath)s.reasonMath=reasonMath;
+  }
   const li=document.createElement('li');li.className='worked-step';
   const number=document.createElement('span');number.className='step-circle';number.textContent=index+1;
   const body=document.createElement('div');const reason=document.createElement('div');reason.className='step-reason';
