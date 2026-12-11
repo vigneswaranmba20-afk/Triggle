@@ -251,9 +251,12 @@ async function main() {
           for (const percent of [100,200]) {
             await settle(page,percent);
             const name=`${question} ${lang} ${width}×${height} ${percent}%`;
-            if(solutionOnly)assert(await page.locator('#inlineFigure').isHidden(),name+' figure only in dialog');
-            else count+=await verify(page.locator('#inlineFigureVisual'),question,panels,lang,percent,name+' inline');
-            const expand=page.locator(solutionOnly?'#figureBtn':'#inlineFigureOpen');
+            const solution=page.locator('#stepsList .g10-solution-figure');
+            const inSolution=await solution.isVisible();
+            if(solutionOnly||inSolution)assert(await page.locator('#inlineFigure').isHidden(),name+' no duplicate question figure');
+            if(inSolution) count+=await verify(solution,question,panels,lang,percent,name+' inline solution');
+            else if(!solutionOnly) count+=await verify(page.locator('#inlineFigureVisual'),question,panels,lang,percent,name+' inline question');
+            const expand=inSolution?solution.locator('.g10-solution-expand'):page.locator(solutionOnly?'#figureBtn':'#inlineFigureOpen');
             await expand.click();
             await settle(page,percent);
             const dialog=page.locator('#figureDialog');
@@ -278,7 +281,7 @@ async function main() {
               assert.deepEqual(reachable,{captionBelow:true,closeFits:true,headerStays:true,plotReachable:true},name+' viewer scroll');
             }
             await page.keyboard.press('Escape');
-            await page.waitForFunction(id=>document.activeElement?.id===id,solutionOnly?'figureBtn':'inlineFigureOpen');
+            await page.waitForFunction(button=>document.activeElement===button,await expand.elementHandle());
           }
         }
       }
@@ -290,8 +293,10 @@ async function main() {
       await page.evaluate(()=>document.body.style.setProperty('--ver-font','monospace'));
       await settle(page,150);
       const lang=await page.locator('html').getAttribute('lang');
-      if(solutionOnly)await page.locator('#figureBtn').click();
-      const figure=page.locator(solutionOnly?'#figureDialog .diagram-content':'#inlineFigureVisual');
+      const solution=page.locator('#stepsList .g10-solution-figure');
+      const inSolution=await solution.isVisible();
+      if(solutionOnly&&!inSolution)await page.locator('#figureBtn').click();
+      const figure=inSolution?solution:page.locator(solutionOnly?'#figureDialog .diagram-content':'#inlineFigureVisual');
       for (const percent of [100,200]) {
         await settle(page,percent);
         await verify(figure,question,panels,lang,percent,'Q'+question+' wide fallback font '+percent+'%');

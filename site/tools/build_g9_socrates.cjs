@@ -8,6 +8,8 @@ const path = require('node:path');
 const vm = require('node:vm');
 const { loadRuntime, hashRecord } = require('./curriculum_bulk.cjs');
 const prepare = require('../assets/student-records.js');
+const katex = require('../assets/vendor/katex/katex.min.js');
+const {authoredTamilWorking} = require('./g9_socrates_notation.cjs');
 const root = path.resolve(__dirname,'../..');
 const site = path.join(root,'site');
 const docs = 'docs/curriculum/grade-9/socrates/';
@@ -220,7 +222,7 @@ function visualFor(item, source) {
   if (given.has(id)) return {classification:'V1',exam:null,detailed:null,given:true};
   if (draw && figure) return {classification:'V4',exam:1,detailed:'plan'};
   if (draw) return {classification:'V4',exam:null,detailed:null,missing:true};
-  if (item.figureInSolution || item.graphSolution || /^6\.1$/.test(exercise)&&figure)
+  if (item.figureInSolution || item.graphSolution || exercise==='6.1'&&figure&&diagram?.kind!=='symbolic-x')
     return {classification:'V3',exam:1,detailed:'plan'};
   if (figureSrc || source?.hasFigure && item.kind!=='textbook-example')
     return {classification:'V1',exam:null,detailed:null,given:true};
@@ -251,7 +253,8 @@ function overlayFor(item, verify, visual, score) {
     ? [{indexes:working,marks:mcq ? 1 : 2,title:workTitle}]
     : [{indexes:working.slice(0,1),marks:1,title:bi('Set up','அமைத்தல்')},{indexes:working.slice(1),marks:2,title:workTitle}];
   if (!score) for (const stage of stages) delete stage.marks;
-  return {stages,details,...(verify?{verify}:{}),visual};
+  const workingNotation = authoredTamilWorking(item,katex);
+  return {stages,details,...(verify?{verify}:{}),...(workingNotation?{working:workingNotation}:{}),visual};
 }
 
 function build() {

@@ -64,7 +64,7 @@ async function checkRoute(page,id,data,width) {
       let answer;
       for(const name of ['exam','detailed']) {
         mode(name)?.click();
-        await new Promise(requestAnimationFrame);
+        if (data.visual[name]) await new Promise(requestAnimationFrame);
         const final = list.querySelector('.final-answer-value')?.textContent.trim();
         const art = list.querySelector('.g10-solution-figure');
         const graphic = art?.querySelector('svg,img,canvas,table');
@@ -187,10 +187,17 @@ async function main() {
   const browser=engine==='webkit'?await webkit.launch():await chromium.launch(launchOptions());
   const failures=[], tested=[];
   try {
-    const page=await browser.newPage({viewport:{width:390,height:844},serviceWorkers:'block'});
-    page.on('pageerror',error=>failures.push({error:error.message,url:page.url()}));
-    const selected=quick?representative:engine==='webkit'||live?[...chapters.values()].map(group=>Object.keys(group)[0]):null;
-    for(const width of (live||quick?[390]:widths)) {
+    const options={viewport:{width:390,height:844},serviceWorkers:'block'};
+    const openPage=async()=>{
+      const page=await browser.newPage(options);
+      page.setDefaultNavigationTimeout(60000);
+      page.on('pageerror',error=>failures.push({error:error.message,url:page.url()}));
+      return page;
+    };
+    const page=await openPage();
+    const targeted=flag('ids')?.split(',');
+    const selected=targeted||(quick?representative:engine==='webkit'||live?[...chapters.values()].map(group=>Object.keys(group)[0]):null);
+    for(const width of (live||quick||targeted?[390]:widths)) {
       await page.setViewportSize({width,height:844});
       for(const [,group] of chapters) {
         let opened=false;
@@ -214,7 +221,7 @@ async function main() {
         }
       }
     }
-    if (!live&&!quick) {
+    if (!live&&!quick&&!targeted) {
       await page.setViewportSize({width:320,height:844});
       for(const id of representative) {
         await page.goto(baseRoute(base,id),{waitUntil:'domcontentloaded'});
@@ -226,13 +233,17 @@ async function main() {
         } catch(error) { failures.push({id,width:320,textScale:2,error:error.message}); }
       }
     }
-    await page.setViewportSize({width:390,height:844});
-    await checkPairs(page,base).catch(error=>failures.push({phase:'practice',error:error.message}));
+    await page.close();
+    if (!targeted) {
+      const practicePage=await openPage();
+      await checkPairs(practicePage,base).catch(error=>failures.push({phase:'practice',error:error.message}));
+      await practicePage.close();
+    }
     if(staged&&engine==='chromium') await offline(browser,base).catch(error=>failures.push({phase:'offline',error:error.message}));
     if(flag('report')) fs.writeFileSync(flag('report'),JSON.stringify({tested,failures},null,2)+'\n');
     for(const failure of failures) console.error(JSON.stringify(failure));
     assert.equal(failures.length,0);
-    console.log('Grade 9 SOCRATES',engine,tested.length,'route/viewport checks,',pairs.length*2,'practice flows.');
+    console.log('Grade 9 SOCRATES',engine,tested.length,'route/viewport checks,',targeted?0:pairs.length*2,'practice flows.');
   } finally { await browser.close(); await app?.close(); }
 }
 main().catch(error=>{console.error(error);process.exitCode=1;});

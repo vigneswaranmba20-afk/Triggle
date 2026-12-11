@@ -585,7 +585,7 @@
   const number=document.createElement('span');number.className='step-circle';number.textContent=index+1;
   const body=document.createElement('div');const reason=document.createElement('div');reason.className='step-reason';
   if(s.reasonMath)reason.innerHTML=math(s.reasonMath[lang]||s[lang]||s.reasonMath.en);else reason.textContent=tr(s);
-  if(englishInTamilReader(tr(s)))reason.lang='en';
+  if(englishInTamilReader(tr(s))&&!(grade===9&&s.reasonMath?.ta))reason.lang='en';
   const equation=document.createElement('div');equation.className='step-equation';
   const fragments=String(s.eq||'').split(/\s+;\s+/);
   const stepMath=lang==='ta'&&s.mathTa?s.mathTa:s.math;
@@ -595,12 +595,12 @@
   body.append(reason,equation);li.append(number,body);return li;
  }
 
- function grade9ExampleStep(step,index){
+ function grade9ExampleStep(step,index,workingOverride){
   return buildStep({
    ...step,
    en:step.en.replace(/^(?:Quick Solution Plan:|Understand Deeply [—–-])\s*/, ''),
    ta:step.ta.replace(/^(?:விரைவுத் தீர்வு:|ஆழமாகப் புரிந்துகொள்ளுங்கள் [—–-])\s*/, '')
-  },index);
+  },index,workingOverride);
  }
 
  function appendFinalStep(steps,answerLanguageText=tr(lang==='ta'&&current.answerTa?current.answerTa:current.answer)){
@@ -1182,7 +1182,7 @@
     return image;
    }));
   }
-  copy.textContent=current.geometryConstruction?(lang==='ta'?'முடிக்கப்பட்ட வரைதல்':'Completed construction'):
+  copy.textContent=grade===9&&current.geometryConstruction?(lang==='ta'?'முடிக்கப்பட்ட வரைதல்':'Completed construction'):
    host.querySelector('[data-dg-caption]')?.dataset.dgCaption||graphic.caption;
   function markUnavailable(){
    figure.dataset.figureError='true';
@@ -1197,7 +1197,7 @@
   const figSpec=resolveFigureSpec(current);
   const graphic=lessonDiagram(context,78,solutionVisual);
   if(!graphic)return;
-  renderLessonDiagram($('diagramContent'),graphic,{solution:!!solutionVisual});
+  renderLessonDiagram($('diagramContent'),graphic,grade===9&&solutionVisual?{solution:true}:undefined);
   const coordinatePlot=$('diagramContent').querySelector('.diagramguard-coordinate');
   $('visualTitle').textContent=coordinatePlot?ui('diagram'):figSpec?graphic.caption:tr(current.title);
   const caption=$('coordinateFigureCaption');
