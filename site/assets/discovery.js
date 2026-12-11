@@ -137,12 +137,10 @@
     }
     const homeCopy = lang === 'ta' ? {
       papers: 'பொதுத் தேர்வு வினாத்தாள்கள்',
-      videos: 'காணொளிப் பாடங்களைப் பார்க்க',
       privacy: 'தனியுரிமை',
       details: 'செயலி விவரங்கள்',
     } : {
       papers: 'Public Exam Papers',
-      videos: 'Watch video lessons',
       privacy: 'Privacy',
       details: 'App details',
     };
@@ -175,7 +173,6 @@
         <footer class="home-copyright">
           <small>© 2026 VER labs</small>
           <div class="home-footer-links">
-            ${isAndroidApp ? '' : `<a href="./video-lessons/${lang === 'ta' ? '?lang=ta' : ''}">${homeCopy.videos}</a>`}
             ${showGrade12Search ? `<a href="./class-12/">${lang === 'ta' ? '12 ஆம் வகுப்புக் கணித அத்தியாயங்கள்' : 'Class 12 Mathematics chapters'}</a>` : ''}
             <button type="button" data-triggle-install hidden></button>
             <a href="./privacy.html">${homeCopy.privacy}</a>
