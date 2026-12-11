@@ -71,7 +71,7 @@ def check_changed_difficulty(page, url):
 
 
 def check_rank_video(browser, url):
-    """Check the new Chapter 1 entry in the same build that students receive."""
+    """Keep the video in its rank concept and off the Chapter 1 overview."""
     src = 'https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch1/PRISM_G12_Rank_and_Geometry.mp4'
     ctx = browser.new_context(is_mobile=True, has_touch=True, service_workers='block')
     page = ctx.new_page()
@@ -87,6 +87,17 @@ def check_rank_video(browser, url):
                     page.goto(f'{url}?lang={lang}#{route}')
                     expect(page.locator('main')).to_have_attribute('data-route', route)
                     expect(page.locator('html')).to_have_attribute('lang', lang)
+                    if route == 'chapter-1':
+                        expect(page.locator('[data-lesson="rank-geometry"]')).to_have_count(0)
+                        expect(page.locator('[data-prism="chapter-1"]')).to_have_count(0)
+                        expect(page.locator('video')).to_have_count(0)
+                        assert not requests, 'Chapter overview must not fetch the concept video'
+                        check(page)
+                        page.locator('.chapter-block a[href="#concepts-1"], .chapter-block a[href="#labs"]').tap()
+                        page.locator('a[href="#lab-7"]').tap()
+                        expect(page.locator('main')).to_have_attribute('data-route', 'lab-7')
+                        expect(page.locator('[data-prism="lab-7"] [data-lesson="rank-geometry"]')).to_be_visible()
+                        continue
                     panel = page.locator(f'[data-prism="{route}"]')
                     expect(panel).to_have_count(1)
                     button = panel.locator('[data-lesson="rank-geometry"]')
@@ -95,9 +106,7 @@ def check_rank_video(browser, url):
                     expect(button).to_contain_text('1:43')
                     expect(button).to_contain_text('English' if lang == 'en' else 'ஆங்கிலம்')
                     expect(panel.locator('video')).to_have_count(0)
-                    assert not requests, 'Opening a chapter or concept must not fetch video'
-                    if route == 'chapter-1':
-                        assert panel.evaluate('e => Boolean(e.compareDocumentPosition(document.querySelector(".chapter-block h2.section")) & Node.DOCUMENT_POSITION_FOLLOWING)')
+                    assert not requests, 'Opening the concept must not fetch video'
                     button.tap()
                     video = panel.locator('video')
                     expect(video).to_be_visible()
@@ -125,7 +134,7 @@ def check_rank_video(browser, url):
         expect(page.locator('[data-prism]')).to_have_count(0)
         assert page.evaluate('previousRankVideo.paused && !previousRankVideo.getAttribute("src")')
         assert not errors, errors
-        print('PASS Rank and Geometry: chapter/concept entry, bilingual mobile controls, no autoplay, close and navigation cleanup', flush=True)
+        print('PASS Rank and Geometry: concept-only placement, chapter navigation, bilingual mobile controls, no autoplay, close and navigation cleanup', flush=True)
     finally:
         ctx.close()
 
