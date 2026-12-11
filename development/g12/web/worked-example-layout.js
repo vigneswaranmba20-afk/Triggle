@@ -275,11 +275,11 @@ const workedExampleLayouts = new Map([
   ],
   [
     "AA^T = \\begin{bmatrix} \\cos^2\\theta + \\sin^2\\theta & \\cos\\theta\\sin\\theta - \\sin\\theta\\cos\\theta \\\\ \\sin\\theta\\cos\\theta - \\cos\\theta\\sin\\theta & \\sin^2\\theta + \\cos^2\\theta \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix} = I_2",
-    "\\small\\begin{gathered}AA^T =\\\\\\begin{bmatrix} \\substack{\\cos^2\\theta\\\\+\\sin^2\\theta} & \\substack{\\cos\\theta\\sin\\theta\\\\-\\sin\\theta\\cos\\theta} \\\\ \\substack{\\sin\\theta\\cos\\theta\\\\-\\cos\\theta\\sin\\theta} & \\substack{\\sin^2\\theta\\\\+\\cos^2\\theta} \\end{bmatrix}\\\\= \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}\\\\= I_2\\end{gathered}"
+    "\\begin{gathered}AA^T =\\\\\\begin{bmatrix} \\begin{gathered}\\cos^2\\theta\\\\+\\sin^2\\theta\\end{gathered} & \\begin{gathered}\\cos\\theta\\sin\\theta\\\\-\\sin\\theta\\cos\\theta\\end{gathered} \\\\ \\begin{gathered}\\sin\\theta\\cos\\theta\\\\-\\cos\\theta\\sin\\theta\\end{gathered} & \\begin{gathered}\\sin^2\\theta\\\\+\\cos^2\\theta\\end{gathered} \\end{bmatrix}\\\\= \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}\\\\= I_2\\end{gathered}"
   ],
   [
     "\\begin{bmatrix} 45+a^2 & 6b+6+6a & 12-3c+3a \\\\ 6b+6+6a & b^2+40 & 2b-2c+18 \\\\ 12-3c+3a & 2b-2c+18 & c^2+13 \\end{bmatrix} = \\begin{bmatrix} 49 & 0 & 0 \\\\ 0 & 49 & 0 \\\\ 0 & 0 & 49 \\end{bmatrix}",
-    "\\small\\begin{gathered}\\begin{bmatrix} 45+a^2 & \\substack{6b+6\\\\+6a} & \\substack{12-3c\\\\+3a} \\\\ \\substack{6b+6\\\\+6a} & b^2+40 & \\substack{2b-2c\\\\+18} \\\\ \\substack{12-3c\\\\+3a} & \\substack{2b-2c\\\\+18} & c^2+13 \\end{bmatrix}\\\\= \\begin{bmatrix} 49 & 0 & 0 \\\\ 0 & 49 & 0 \\\\ 0 & 0 & 49 \\end{bmatrix}\\end{gathered}"
+    "\\begin{gathered}\\begin{bmatrix} 45+a^2 & \\begin{gathered}6b+6\\\\+6a\\end{gathered} & \\begin{gathered}12-3c\\\\+3a\\end{gathered} \\\\ \\begin{gathered}6b+6\\\\+6a\\end{gathered} & b^2+40 & \\begin{gathered}2b-2c\\\\+18\\end{gathered} \\\\ \\begin{gathered}12-3c\\\\+3a\\end{gathered} & \\begin{gathered}2b-2c\\\\+18\\end{gathered} & c^2+13 \\end{bmatrix}\\\\= \\begin{bmatrix} 49 & 0 & 0 \\\\ 0 & 49 & 0 \\\\ 0 & 0 & 49 \\end{bmatrix}\\end{gathered}"
   ],
   [
     "\\begin{aligned} |z+3+4i| &\\le |z| + |3+4i| = 2 + 5 = 7 \\\\ |z+3+4i| &\\ge \\big||z| - |3+4i|\\big| = |2 - 5| = 3 \\end{aligned}",

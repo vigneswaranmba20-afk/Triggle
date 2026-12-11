@@ -178,6 +178,8 @@ const TRAILING_GLUE_RE=/^([.,;:!?)\]]+|-[\u0B80-\u0BFF]+[.,;:!?]?)/u;
 const DISPLAY_PUNCT_RE=/^([.,;:!?]+)(?=\s|$)/;
 const STANDALONE_MATH_RE=/^\s*«([^»]+)»\s*([.,;:!?]?)\s*$/;
 const CHAPTER9_MATH_ROUTE_RE=/^(?:(?:concept\/|practice\/)?g12-ch9-|practice\/9$)/;
+const CHAPTER1_MATRIX_ROUTE_RE=/^(?:(?:concept\/|practice\/)?g12-ch1-|practice\/1$|lab-[0-9]$)/;
+const MATRIX_ENV_RE=/^(?:[pbBvV]?matrix|array)$/;
 const INTEGRAL_TEX_RE=/\\(?:int|iint|iiint|iiiint|oint|oiint|oiiint|intop|smallint)(?![a-zA-Z])/;
 const REDUNDANT_ANSWER_EN=/^(?:the\s+)?(?:value|result|answer|simplified\s+value)(?:\s+is)?[:.]?$/i;
 const REDUNDANT_ANSWER_TA=/^(?:விடை|மதிப்பு|சுருக்கிய\s+மதிப்பு|பதில்)[:.]?$/u;
@@ -192,13 +194,88 @@ function isChapter9DisplayIntegral(tex,before,after,requested){
   return isChapter9Integral(tex) && (requested || /[:\n]\s*$/.test(before) ||
     (tex.includes('=') && DISPLAY_PUNCT_RE.test(after)));
 }
+function chapter1MatrixLayout(tex){
+  // Change presentation only. Track environments and groups so row spacing is
+  // applied to matrix rows, never to multiline cells or row-operation labels.
+  const environments=[],parts=[];
+  let depth=0,last=0;
+  const currentMatrix=()=>{
+    for(let i=environments.length-1;i>=0;i--){
+      if(environments[i].matrix)return environments[i];
+    }
+  };
+  const rowStart=(matrix,row)=>{
+    // KaTeX permits slightly short delimiters. Invisible end-row struts keep
+    // bracket tips beyond tall fractions and multiline entries.
+    const top=row.multiline?2.1:row.fraction?1.65:0;
+    const bottom=row.multiline?1.4:row.fraction?1:0;
+    return '\\,'+
+      (top&&matrix.rows[0]===row?'\\rule{0pt}{'+top+'em}':'')+
+      (bottom&&matrix.rows[matrix.rows.length-1]===row?'\\rule[-'+bottom+'em]{0pt}{'+bottom+'em}':'');
+  };
+  const tokens=/\\(begin|end)\{([^{}]+)\}|\\\\(?:\[[^\]]*\])?|\\(?:d?frac)\b|\\[{}]|[{}]/g;
+  for(const match of tex.matchAll(tokens)){
+    const [token,edge,name]=match;
+    parts.push(tex.slice(last,match.index));
+    last=match.index+token.length;
+    let replacement=token;
+    if(edge==='begin'){
+      const matrix=MATRIX_ENV_RE.test(name),parent=currentMatrix();
+      const multiline=Boolean(parent&&name==='gathered');
+      if(parent&&(matrix||multiline))parent.tall=true;
+      if(multiline)parent.rows[parent.rows.length-1].multiline=true;
+      const current={name,matrix,multiline,depth,header:name==='array',tall:false,rows:[{fraction:false}]};
+      environments.push(current);
+      if(matrix)replacement=()=>'{\\def\\arraystretch{1.2}'+token+(name==='array'?'':rowStart(current,current.rows[0]));
+      else if(multiline)replacement='{\\def\\arraystretch{1}'+token;
+    }else if(edge==='end'){
+      const current=environments.pop();
+      if(current?.matrix)replacement='\\,'+token+'}';
+      else if(current?.multiline)replacement=token+'}';
+    }else if(token==='{')depth++;
+    else if(token==='}'){
+      depth--;
+      const current=environments[environments.length-1];
+      if(current?.header&&depth===current.depth){
+        current.header=false;
+        replacement=()=>token+rowStart(current,current.rows[0]);
+      }
+    }else if(token.startsWith('\\\\')){
+      const current=environments[environments.length-1];
+      if(current?.matrix&&depth===current.depth){
+        // Resolve after reading the full matrix: tall entries need more room,
+        // while integer matrices should stay compact and easy to scan.
+        const row={fraction:false};current.rows.push(row);
+        replacement=()=> '\\,'+(token==='\\\\'?'\\\\['+(current.tall?'0.8':'0.3')+'em]':token)+rowStart(current,row);
+      }
+    }else if(token==='\\frac'||token==='\\dfrac'){
+      const matrix=currentMatrix();
+      if(matrix){
+        matrix.tall=true;
+        // Keep nested fractions and fractions in indices at their authored size.
+        if(depth===matrix.depth){
+          replacement='\\dfrac';
+          matrix.rows[matrix.rows.length-1].fraction=true;
+        }
+      }
+    }
+    parts.push(replacement);
+  }
+  parts.push(tex.slice(last));
+  return parts.map(part=>typeof part==='function'?part():part).join('');
+}
 function math(tex,display=true){
   const n=el(display?'div':'span','',display?'formula':'formula-inline');
   if(display && isChapter9Integral(tex))n.classList.add('integration-display');
   const source=localizeTex(tex);
   const layout=display&&workedExampleLayoutRoutes.has(root.dataset.route)&&workedExampleLayouts.get(source);
-  katex.render(layout||source,n,{displayMode:display,throwOnError:true,trust:false,strict:'ignore',output:'htmlAndMathml'});
-  if(layout)n.querySelector('annotation[encoding="application/x-tex"]').textContent=source;
+  let rendered=layout||source;
+  if(display&&CHAPTER1_MATRIX_ROUTE_RE.test(root.dataset.route)&&/\\begin\{(?:[pbBvV]?matrix|array)\}/.test(rendered)){
+    n.classList.add('matrix-formula');
+    rendered=chapter1MatrixLayout(rendered);
+  }
+  katex.render(rendered,n,{displayMode:display,throwOnError:true,trust:false,strict:'ignore',output:'htmlAndMathml'});
+  if(rendered!==source)n.querySelector('annotation[encoding="application/x-tex"]').textContent=source;
   queueFormulaLayout();
   return n;
 }
