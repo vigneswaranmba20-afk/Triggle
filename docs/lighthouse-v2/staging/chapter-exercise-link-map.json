@@ -1,0 +1,1449 @@
+{
+  "generatedAt": "2026-11-29T05:03:07.311Z",
+  "activated": false,
+  "chapters": {
+    "g9-ch1": {
+      "grade": 9,
+      "chapterId": "g9-ch1",
+      "chapterNumber": 1,
+      "chapterUrlEn": "https://samacheermaths.in/site/?class=9&chapter=g9-ch1",
+      "chapterUrlTa": "https://samacheermaths.in/site/?class=9&chapter=g9-ch1&lang=ta",
+      "exercises": [
+        {
+          "exercise": "1.1",
+          "isUnitExercise": false,
+          "questionCount": 30,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-1-set-language/exercise-1-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-1-set-language/exercise-1-1/",
+          "enRelFromSite": "./class-9/chapter-1-set-language/exercise-1-1/",
+          "taRelFromSite": "./ta/class-9/chapter-1-set-language/exercise-1-1/"
+        },
+        {
+          "exercise": "1.2",
+          "isUnitExercise": false,
+          "questionCount": 34,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-1-set-language/exercise-1-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-1-set-language/exercise-1-2/",
+          "enRelFromSite": "./class-9/chapter-1-set-language/exercise-1-2/",
+          "taRelFromSite": "./ta/class-9/chapter-1-set-language/exercise-1-2/"
+        },
+        {
+          "exercise": "1.3",
+          "isUnitExercise": false,
+          "questionCount": 7,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-1-set-language/exercise-1-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-1-set-language/exercise-1-3/",
+          "enRelFromSite": "./class-9/chapter-1-set-language/exercise-1-3/",
+          "taRelFromSite": "./ta/class-9/chapter-1-set-language/exercise-1-3/"
+        },
+        {
+          "exercise": "1.4",
+          "isUnitExercise": false,
+          "questionCount": 5,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-1-set-language/exercise-1-4/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-1-set-language/exercise-1-4/",
+          "enRelFromSite": "./class-9/chapter-1-set-language/exercise-1-4/",
+          "taRelFromSite": "./ta/class-9/chapter-1-set-language/exercise-1-4/"
+        },
+        {
+          "exercise": "1.5",
+          "isUnitExercise": false,
+          "questionCount": 11,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-1-set-language/exercise-1-5/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-1-set-language/exercise-1-5/",
+          "enRelFromSite": "./class-9/chapter-1-set-language/exercise-1-5/",
+          "taRelFromSite": "./ta/class-9/chapter-1-set-language/exercise-1-5/"
+        },
+        {
+          "exercise": "1.6",
+          "isUnitExercise": false,
+          "questionCount": 13,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-1-set-language/exercise-1-6/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-1-set-language/exercise-1-6/",
+          "enRelFromSite": "./class-9/chapter-1-set-language/exercise-1-6/",
+          "taRelFromSite": "./ta/class-9/chapter-1-set-language/exercise-1-6/"
+        },
+        {
+          "exercise": "1.7",
+          "isUnitExercise": false,
+          "questionCount": 20,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-1-set-language/exercise-1-7/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-1-set-language/exercise-1-7/",
+          "enRelFromSite": "./class-9/chapter-1-set-language/exercise-1-7/",
+          "taRelFromSite": "./ta/class-9/chapter-1-set-language/exercise-1-7/"
+        }
+      ]
+    },
+    "g9-ch2": {
+      "grade": 9,
+      "chapterId": "g9-ch2",
+      "chapterNumber": 2,
+      "chapterUrlEn": "https://samacheermaths.in/site/?class=9&chapter=g9-ch2",
+      "chapterUrlTa": "https://samacheermaths.in/site/?class=9&chapter=g9-ch2&lang=ta",
+      "exercises": [
+        {
+          "exercise": "2.1",
+          "isUnitExercise": false,
+          "questionCount": 5,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-2-real-numbers/exercise-2-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-2-real-numbers/exercise-2-1/",
+          "enRelFromSite": "./class-9/chapter-2-real-numbers/exercise-2-1/",
+          "taRelFromSite": "./ta/class-9/chapter-2-real-numbers/exercise-2-1/"
+        },
+        {
+          "exercise": "2.2",
+          "isUnitExercise": false,
+          "questionCount": 16,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-2-real-numbers/exercise-2-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-2-real-numbers/exercise-2-2/",
+          "enRelFromSite": "./class-9/chapter-2-real-numbers/exercise-2-2/",
+          "taRelFromSite": "./ta/class-9/chapter-2-real-numbers/exercise-2-2/"
+        },
+        {
+          "exercise": "2.3",
+          "isUnitExercise": false,
+          "questionCount": 7,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-2-real-numbers/exercise-2-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-2-real-numbers/exercise-2-3/",
+          "enRelFromSite": "./class-9/chapter-2-real-numbers/exercise-2-3/",
+          "taRelFromSite": "./ta/class-9/chapter-2-real-numbers/exercise-2-3/"
+        },
+        {
+          "exercise": "2.4",
+          "isUnitExercise": false,
+          "questionCount": 3,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-2-real-numbers/exercise-2-4/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-2-real-numbers/exercise-2-4/",
+          "enRelFromSite": "./class-9/chapter-2-real-numbers/exercise-2-4/",
+          "taRelFromSite": "./ta/class-9/chapter-2-real-numbers/exercise-2-4/"
+        },
+        {
+          "exercise": "2.5",
+          "isUnitExercise": false,
+          "questionCount": 19,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-2-real-numbers/exercise-2-5/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-2-real-numbers/exercise-2-5/",
+          "enRelFromSite": "./class-9/chapter-2-real-numbers/exercise-2-5/",
+          "taRelFromSite": "./ta/class-9/chapter-2-real-numbers/exercise-2-5/"
+        },
+        {
+          "exercise": "2.6",
+          "isUnitExercise": false,
+          "questionCount": 21,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-2-real-numbers/exercise-2-6/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-2-real-numbers/exercise-2-6/",
+          "enRelFromSite": "./class-9/chapter-2-real-numbers/exercise-2-6/",
+          "taRelFromSite": "./ta/class-9/chapter-2-real-numbers/exercise-2-6/"
+        },
+        {
+          "exercise": "2.7",
+          "isUnitExercise": false,
+          "questionCount": 11,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-2-real-numbers/exercise-2-7/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-2-real-numbers/exercise-2-7/",
+          "enRelFromSite": "./class-9/chapter-2-real-numbers/exercise-2-7/",
+          "taRelFromSite": "./ta/class-9/chapter-2-real-numbers/exercise-2-7/"
+        },
+        {
+          "exercise": "2.8",
+          "isUnitExercise": false,
+          "questionCount": 18,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-2-real-numbers/exercise-2-8/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-2-real-numbers/exercise-2-8/",
+          "enRelFromSite": "./class-9/chapter-2-real-numbers/exercise-2-8/",
+          "taRelFromSite": "./ta/class-9/chapter-2-real-numbers/exercise-2-8/"
+        },
+        {
+          "exercise": "2.9",
+          "isUnitExercise": false,
+          "questionCount": 20,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-2-real-numbers/exercise-2-9/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-2-real-numbers/exercise-2-9/",
+          "enRelFromSite": "./class-9/chapter-2-real-numbers/exercise-2-9/",
+          "taRelFromSite": "./ta/class-9/chapter-2-real-numbers/exercise-2-9/"
+        }
+      ]
+    },
+    "g9-ch3": {
+      "grade": 9,
+      "chapterId": "g9-ch3",
+      "chapterNumber": 3,
+      "chapterUrlEn": "https://samacheermaths.in/site/?class=9&chapter=g9-ch3",
+      "chapterUrlTa": "https://samacheermaths.in/site/?class=9&chapter=g9-ch3&lang=ta",
+      "exercises": [
+        {
+          "exercise": "3.1",
+          "isUnitExercise": false,
+          "questionCount": 34,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-3-algebra/exercise-3-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-3-algebra/exercise-3-1/",
+          "enRelFromSite": "./class-9/chapter-3-algebra/exercise-3-1/",
+          "taRelFromSite": "./ta/class-9/chapter-3-algebra/exercise-3-1/"
+        },
+        {
+          "exercise": "3.2",
+          "isUnitExercise": false,
+          "questionCount": 20,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-3-algebra/exercise-3-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-3-algebra/exercise-3-2/",
+          "enRelFromSite": "./class-9/chapter-3-algebra/exercise-3-2/",
+          "taRelFromSite": "./ta/class-9/chapter-3-algebra/exercise-3-2/"
+        },
+        {
+          "exercise": "3.3",
+          "isUnitExercise": false,
+          "questionCount": 15,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-3-algebra/exercise-3-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-3-algebra/exercise-3-3/",
+          "enRelFromSite": "./class-9/chapter-3-algebra/exercise-3-3/",
+          "taRelFromSite": "./ta/class-9/chapter-3-algebra/exercise-3-3/"
+        },
+        {
+          "exercise": "3.4",
+          "isUnitExercise": false,
+          "questionCount": 25,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-3-algebra/exercise-3-4/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-3-algebra/exercise-3-4/",
+          "enRelFromSite": "./class-9/chapter-3-algebra/exercise-3-4/",
+          "taRelFromSite": "./ta/class-9/chapter-3-algebra/exercise-3-4/"
+        },
+        {
+          "exercise": "3.5",
+          "isUnitExercise": false,
+          "questionCount": 15,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-3-algebra/exercise-3-5/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-3-algebra/exercise-3-5/",
+          "enRelFromSite": "./class-9/chapter-3-algebra/exercise-3-5/",
+          "taRelFromSite": "./ta/class-9/chapter-3-algebra/exercise-3-5/"
+        },
+        {
+          "exercise": "3.6",
+          "isUnitExercise": false,
+          "questionCount": 18,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-3-algebra/exercise-3-6/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-3-algebra/exercise-3-6/",
+          "enRelFromSite": "./class-9/chapter-3-algebra/exercise-3-6/",
+          "taRelFromSite": "./ta/class-9/chapter-3-algebra/exercise-3-6/"
+        },
+        {
+          "exercise": "3.7",
+          "isUnitExercise": false,
+          "questionCount": 12,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-3-algebra/exercise-3-7/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-3-algebra/exercise-3-7/",
+          "enRelFromSite": "./class-9/chapter-3-algebra/exercise-3-7/",
+          "taRelFromSite": "./ta/class-9/chapter-3-algebra/exercise-3-7/"
+        },
+        {
+          "exercise": "3.8",
+          "isUnitExercise": false,
+          "questionCount": 6,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-3-algebra/exercise-3-8/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-3-algebra/exercise-3-8/",
+          "enRelFromSite": "./class-9/chapter-3-algebra/exercise-3-8/",
+          "taRelFromSite": "./ta/class-9/chapter-3-algebra/exercise-3-8/"
+        },
+        {
+          "exercise": "3.9",
+          "isUnitExercise": false,
+          "questionCount": 14,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-3-algebra/exercise-3-9/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-3-algebra/exercise-3-9/",
+          "enRelFromSite": "./class-9/chapter-3-algebra/exercise-3-9/",
+          "taRelFromSite": "./ta/class-9/chapter-3-algebra/exercise-3-9/"
+        },
+        {
+          "exercise": "3.10",
+          "isUnitExercise": false,
+          "questionCount": 11,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-3-algebra/exercise-3-10/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-3-algebra/exercise-3-10/",
+          "enRelFromSite": "./class-9/chapter-3-algebra/exercise-3-10/",
+          "taRelFromSite": "./ta/class-9/chapter-3-algebra/exercise-3-10/"
+        },
+        {
+          "exercise": "3.11",
+          "isUnitExercise": false,
+          "questionCount": 6,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-3-algebra/exercise-3-11/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-3-algebra/exercise-3-11/",
+          "enRelFromSite": "./class-9/chapter-3-algebra/exercise-3-11/",
+          "taRelFromSite": "./ta/class-9/chapter-3-algebra/exercise-3-11/"
+        },
+        {
+          "exercise": "3.12",
+          "isUnitExercise": false,
+          "questionCount": 8,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-3-algebra/exercise-3-12/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-3-algebra/exercise-3-12/",
+          "enRelFromSite": "./class-9/chapter-3-algebra/exercise-3-12/",
+          "taRelFromSite": "./ta/class-9/chapter-3-algebra/exercise-3-12/"
+        },
+        {
+          "exercise": "3.13",
+          "isUnitExercise": false,
+          "questionCount": 5,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-3-algebra/exercise-3-13/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-3-algebra/exercise-3-13/",
+          "enRelFromSite": "./class-9/chapter-3-algebra/exercise-3-13/",
+          "taRelFromSite": "./ta/class-9/chapter-3-algebra/exercise-3-13/"
+        },
+        {
+          "exercise": "3.14",
+          "isUnitExercise": false,
+          "questionCount": 6,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-3-algebra/exercise-3-14/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-3-algebra/exercise-3-14/",
+          "enRelFromSite": "./class-9/chapter-3-algebra/exercise-3-14/",
+          "taRelFromSite": "./ta/class-9/chapter-3-algebra/exercise-3-14/"
+        },
+        {
+          "exercise": "3.15",
+          "isUnitExercise": false,
+          "questionCount": 29,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-3-algebra/exercise-3-15/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-3-algebra/exercise-3-15/",
+          "enRelFromSite": "./class-9/chapter-3-algebra/exercise-3-15/",
+          "taRelFromSite": "./ta/class-9/chapter-3-algebra/exercise-3-15/"
+        }
+      ]
+    },
+    "g9-ch4": {
+      "grade": 9,
+      "chapterId": "g9-ch4",
+      "chapterNumber": 4,
+      "chapterUrlEn": "https://samacheermaths.in/site/?class=9&chapter=g9-ch4",
+      "chapterUrlTa": "https://samacheermaths.in/site/?class=9&chapter=g9-ch4&lang=ta",
+      "exercises": [
+        {
+          "exercise": "4.1",
+          "isUnitExercise": false,
+          "questionCount": 12,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-4-geometry/exercise-4-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-4-geometry/exercise-4-1/",
+          "enRelFromSite": "./class-9/chapter-4-geometry/exercise-4-1/",
+          "taRelFromSite": "./ta/class-9/chapter-4-geometry/exercise-4-1/"
+        },
+        {
+          "exercise": "4.2",
+          "isUnitExercise": false,
+          "questionCount": 14,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-4-geometry/exercise-4-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-4-geometry/exercise-4-2/",
+          "enRelFromSite": "./class-9/chapter-4-geometry/exercise-4-2/",
+          "taRelFromSite": "./ta/class-9/chapter-4-geometry/exercise-4-2/"
+        },
+        {
+          "exercise": "4.3",
+          "isUnitExercise": false,
+          "questionCount": 12,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-4-geometry/exercise-4-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-4-geometry/exercise-4-3/",
+          "enRelFromSite": "./class-9/chapter-4-geometry/exercise-4-3/",
+          "taRelFromSite": "./ta/class-9/chapter-4-geometry/exercise-4-3/"
+        },
+        {
+          "exercise": "4.4",
+          "isUnitExercise": false,
+          "questionCount": 12,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-4-geometry/exercise-4-4/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-4-geometry/exercise-4-4/",
+          "enRelFromSite": "./class-9/chapter-4-geometry/exercise-4-4/",
+          "taRelFromSite": "./ta/class-9/chapter-4-geometry/exercise-4-4/"
+        },
+        {
+          "exercise": "4.5",
+          "isUnitExercise": false,
+          "questionCount": 8,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-4-geometry/exercise-4-5/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-4-geometry/exercise-4-5/",
+          "enRelFromSite": "./class-9/chapter-4-geometry/exercise-4-5/",
+          "taRelFromSite": "./ta/class-9/chapter-4-geometry/exercise-4-5/"
+        },
+        {
+          "exercise": "4.6",
+          "isUnitExercise": false,
+          "questionCount": 8,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-4-geometry/exercise-4-6/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-4-geometry/exercise-4-6/",
+          "enRelFromSite": "./class-9/chapter-4-geometry/exercise-4-6/",
+          "taRelFromSite": "./ta/class-9/chapter-4-geometry/exercise-4-6/"
+        },
+        {
+          "exercise": "4.7",
+          "isUnitExercise": false,
+          "questionCount": 20,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-4-geometry/exercise-4-7/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-4-geometry/exercise-4-7/",
+          "enRelFromSite": "./class-9/chapter-4-geometry/exercise-4-7/",
+          "taRelFromSite": "./ta/class-9/chapter-4-geometry/exercise-4-7/"
+        }
+      ]
+    },
+    "g9-ch5": {
+      "grade": 9,
+      "chapterId": "g9-ch5",
+      "chapterNumber": 5,
+      "chapterUrlEn": "https://samacheermaths.in/site/?class=9&chapter=g9-ch5",
+      "chapterUrlTa": "https://samacheermaths.in/site/?class=9&chapter=g9-ch5&lang=ta",
+      "exercises": [
+        {
+          "exercise": "5.1",
+          "isUnitExercise": false,
+          "questionCount": 4,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-5-coordinate-geometry/exercise-5-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-5-coordinate-geometry/exercise-5-1/",
+          "enRelFromSite": "./class-9/chapter-5-coordinate-geometry/exercise-5-1/",
+          "taRelFromSite": "./ta/class-9/chapter-5-coordinate-geometry/exercise-5-1/"
+        },
+        {
+          "exercise": "5.2",
+          "isUnitExercise": false,
+          "questionCount": 12,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-5-coordinate-geometry/exercise-5-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-5-coordinate-geometry/exercise-5-2/",
+          "enRelFromSite": "./class-9/chapter-5-coordinate-geometry/exercise-5-2/",
+          "taRelFromSite": "./ta/class-9/chapter-5-coordinate-geometry/exercise-5-2/"
+        },
+        {
+          "exercise": "5.3",
+          "isUnitExercise": false,
+          "questionCount": 8,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-5-coordinate-geometry/exercise-5-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-5-coordinate-geometry/exercise-5-3/",
+          "enRelFromSite": "./class-9/chapter-5-coordinate-geometry/exercise-5-3/",
+          "taRelFromSite": "./ta/class-9/chapter-5-coordinate-geometry/exercise-5-3/"
+        },
+        {
+          "exercise": "5.4",
+          "isUnitExercise": false,
+          "questionCount": 7,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-5-coordinate-geometry/exercise-5-4/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-5-coordinate-geometry/exercise-5-4/",
+          "enRelFromSite": "./class-9/chapter-5-coordinate-geometry/exercise-5-4/",
+          "taRelFromSite": "./ta/class-9/chapter-5-coordinate-geometry/exercise-5-4/"
+        },
+        {
+          "exercise": "5.5",
+          "isUnitExercise": false,
+          "questionCount": 7,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-5-coordinate-geometry/exercise-5-5/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-5-coordinate-geometry/exercise-5-5/",
+          "enRelFromSite": "./class-9/chapter-5-coordinate-geometry/exercise-5-5/",
+          "taRelFromSite": "./ta/class-9/chapter-5-coordinate-geometry/exercise-5-5/"
+        },
+        {
+          "exercise": "5.6",
+          "isUnitExercise": false,
+          "questionCount": 20,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-5-coordinate-geometry/exercise-5-6/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-5-coordinate-geometry/exercise-5-6/",
+          "enRelFromSite": "./class-9/chapter-5-coordinate-geometry/exercise-5-6/",
+          "taRelFromSite": "./ta/class-9/chapter-5-coordinate-geometry/exercise-5-6/"
+        }
+      ]
+    },
+    "g9-ch6": {
+      "grade": 9,
+      "chapterId": "g9-ch6",
+      "chapterNumber": 6,
+      "chapterUrlEn": "https://samacheermaths.in/site/?class=9&chapter=g9-ch6",
+      "chapterUrlTa": "https://samacheermaths.in/site/?class=9&chapter=g9-ch6&lang=ta",
+      "exercises": [
+        {
+          "exercise": "6.1",
+          "isUnitExercise": false,
+          "questionCount": 10,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-6-trigonometry/exercise-6-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-6-trigonometry/exercise-6-1/",
+          "enRelFromSite": "./class-9/chapter-6-trigonometry/exercise-6-1/",
+          "taRelFromSite": "./ta/class-9/chapter-6-trigonometry/exercise-6-1/"
+        },
+        {
+          "exercise": "6.2",
+          "isUnitExercise": false,
+          "questionCount": 9,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-6-trigonometry/exercise-6-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-6-trigonometry/exercise-6-2/",
+          "enRelFromSite": "./class-9/chapter-6-trigonometry/exercise-6-2/",
+          "taRelFromSite": "./ta/class-9/chapter-6-trigonometry/exercise-6-2/"
+        },
+        {
+          "exercise": "6.3",
+          "isUnitExercise": false,
+          "questionCount": 4,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-6-trigonometry/exercise-6-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-6-trigonometry/exercise-6-3/",
+          "enRelFromSite": "./class-9/chapter-6-trigonometry/exercise-6-3/",
+          "taRelFromSite": "./ta/class-9/chapter-6-trigonometry/exercise-6-3/"
+        },
+        {
+          "exercise": "6.4",
+          "isUnitExercise": false,
+          "questionCount": 16,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-6-trigonometry/exercise-6-4/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-6-trigonometry/exercise-6-4/",
+          "enRelFromSite": "./class-9/chapter-6-trigonometry/exercise-6-4/",
+          "taRelFromSite": "./ta/class-9/chapter-6-trigonometry/exercise-6-4/"
+        },
+        {
+          "exercise": "6.5",
+          "isUnitExercise": false,
+          "questionCount": 10,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-6-trigonometry/exercise-6-5/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-6-trigonometry/exercise-6-5/",
+          "enRelFromSite": "./class-9/chapter-6-trigonometry/exercise-6-5/",
+          "taRelFromSite": "./ta/class-9/chapter-6-trigonometry/exercise-6-5/"
+        }
+      ]
+    },
+    "g9-ch7": {
+      "grade": 9,
+      "chapterId": "g9-ch7",
+      "chapterNumber": 7,
+      "chapterUrlEn": "https://samacheermaths.in/site/?class=9&chapter=g9-ch7",
+      "chapterUrlTa": "https://samacheermaths.in/site/?class=9&chapter=g9-ch7&lang=ta",
+      "exercises": [
+        {
+          "exercise": "7.1",
+          "isUnitExercise": false,
+          "questionCount": 10,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-7-mensuration/exercise-7-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-7-mensuration/exercise-7-1/",
+          "enRelFromSite": "./class-9/chapter-7-mensuration/exercise-7-1/",
+          "taRelFromSite": "./ta/class-9/chapter-7-mensuration/exercise-7-1/"
+        },
+        {
+          "exercise": "7.2",
+          "isUnitExercise": false,
+          "questionCount": 7,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-7-mensuration/exercise-7-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-7-mensuration/exercise-7-2/",
+          "enRelFromSite": "./class-9/chapter-7-mensuration/exercise-7-2/",
+          "taRelFromSite": "./ta/class-9/chapter-7-mensuration/exercise-7-2/"
+        },
+        {
+          "exercise": "7.3",
+          "isUnitExercise": false,
+          "questionCount": 9,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-7-mensuration/exercise-7-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-7-mensuration/exercise-7-3/",
+          "enRelFromSite": "./class-9/chapter-7-mensuration/exercise-7-3/",
+          "taRelFromSite": "./ta/class-9/chapter-7-mensuration/exercise-7-3/"
+        },
+        {
+          "exercise": "7.4",
+          "isUnitExercise": false,
+          "questionCount": 10,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-7-mensuration/exercise-7-4/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-7-mensuration/exercise-7-4/",
+          "enRelFromSite": "./class-9/chapter-7-mensuration/exercise-7-4/",
+          "taRelFromSite": "./ta/class-9/chapter-7-mensuration/exercise-7-4/"
+        }
+      ]
+    },
+    "g9-ch8": {
+      "grade": 9,
+      "chapterId": "g9-ch8",
+      "chapterNumber": 8,
+      "chapterUrlEn": "https://samacheermaths.in/site/?class=9&chapter=g9-ch8",
+      "chapterUrlTa": "https://samacheermaths.in/site/?class=9&chapter=g9-ch8&lang=ta",
+      "exercises": [
+        {
+          "exercise": "8.1",
+          "isUnitExercise": false,
+          "questionCount": 8,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-8-statistics/exercise-8-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-8-statistics/exercise-8-1/",
+          "enRelFromSite": "./class-9/chapter-8-statistics/exercise-8-1/",
+          "taRelFromSite": "./ta/class-9/chapter-8-statistics/exercise-8-1/"
+        },
+        {
+          "exercise": "8.2",
+          "isUnitExercise": false,
+          "questionCount": 6,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-8-statistics/exercise-8-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-8-statistics/exercise-8-2/",
+          "enRelFromSite": "./class-9/chapter-8-statistics/exercise-8-2/",
+          "taRelFromSite": "./ta/class-9/chapter-8-statistics/exercise-8-2/"
+        },
+        {
+          "exercise": "8.3",
+          "isUnitExercise": false,
+          "questionCount": 6,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-8-statistics/exercise-8-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-8-statistics/exercise-8-3/",
+          "enRelFromSite": "./class-9/chapter-8-statistics/exercise-8-3/",
+          "taRelFromSite": "./ta/class-9/chapter-8-statistics/exercise-8-3/"
+        },
+        {
+          "exercise": "8.4",
+          "isUnitExercise": false,
+          "questionCount": 10,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-8-statistics/exercise-8-4/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-8-statistics/exercise-8-4/",
+          "enRelFromSite": "./class-9/chapter-8-statistics/exercise-8-4/",
+          "taRelFromSite": "./ta/class-9/chapter-8-statistics/exercise-8-4/"
+        }
+      ]
+    },
+    "g9-ch9": {
+      "grade": 9,
+      "chapterId": "g9-ch9",
+      "chapterNumber": 9,
+      "chapterUrlEn": "https://samacheermaths.in/site/?class=9&chapter=g9-ch9",
+      "chapterUrlTa": "https://samacheermaths.in/site/?class=9&chapter=g9-ch9&lang=ta",
+      "exercises": [
+        {
+          "exercise": "9.1",
+          "isUnitExercise": false,
+          "questionCount": 10,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-9-probability/exercise-9-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-9-probability/exercise-9-1/",
+          "enRelFromSite": "./class-9/chapter-9-probability/exercise-9-1/",
+          "taRelFromSite": "./ta/class-9/chapter-9-probability/exercise-9-1/"
+        },
+        {
+          "exercise": "9.2",
+          "isUnitExercise": false,
+          "questionCount": 5,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-9-probability/exercise-9-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-9-probability/exercise-9-2/",
+          "enRelFromSite": "./class-9/chapter-9-probability/exercise-9-2/",
+          "taRelFromSite": "./ta/class-9/chapter-9-probability/exercise-9-2/"
+        },
+        {
+          "exercise": "9.3",
+          "isUnitExercise": false,
+          "questionCount": 10,
+          "wave": 3,
+          "enUrl": "https://samacheermaths.in/site/class-9/chapter-9-probability/exercise-9-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-9/chapter-9-probability/exercise-9-3/",
+          "enRelFromSite": "./class-9/chapter-9-probability/exercise-9-3/",
+          "taRelFromSite": "./ta/class-9/chapter-9-probability/exercise-9-3/"
+        }
+      ]
+    },
+    "g10-ch1": {
+      "grade": 10,
+      "chapterId": "g10-ch1",
+      "chapterNumber": 1,
+      "chapterUrlEn": "https://samacheermaths.in/site/?class=10&chapter=g10-ch1",
+      "chapterUrlTa": "https://samacheermaths.in/site/?class=10&chapter=g10-ch1&lang=ta",
+      "exercises": [
+        {
+          "exercise": "1.1",
+          "isUnitExercise": false,
+          "questionCount": 12,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-1-relations-and-functions/exercise-1-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-1-relations-and-functions/exercise-1-1/",
+          "enRelFromSite": "./class-10/chapter-1-relations-and-functions/exercise-1-1/",
+          "taRelFromSite": "./ta/class-10/chapter-1-relations-and-functions/exercise-1-1/"
+        },
+        {
+          "exercise": "1.2",
+          "isUnitExercise": false,
+          "questionCount": 5,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-1-relations-and-functions/exercise-1-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-1-relations-and-functions/exercise-1-2/",
+          "enRelFromSite": "./class-10/chapter-1-relations-and-functions/exercise-1-2/",
+          "taRelFromSite": "./ta/class-10/chapter-1-relations-and-functions/exercise-1-2/"
+        },
+        {
+          "exercise": "1.3",
+          "isUnitExercise": false,
+          "questionCount": 10,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-1-relations-and-functions/exercise-1-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-1-relations-and-functions/exercise-1-3/",
+          "enRelFromSite": "./class-10/chapter-1-relations-and-functions/exercise-1-3/",
+          "taRelFromSite": "./ta/class-10/chapter-1-relations-and-functions/exercise-1-3/"
+        },
+        {
+          "exercise": "1.4",
+          "isUnitExercise": false,
+          "questionCount": 12,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-1-relations-and-functions/exercise-1-4/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-1-relations-and-functions/exercise-1-4/",
+          "enRelFromSite": "./class-10/chapter-1-relations-and-functions/exercise-1-4/",
+          "taRelFromSite": "./ta/class-10/chapter-1-relations-and-functions/exercise-1-4/"
+        },
+        {
+          "exercise": "1.5",
+          "isUnitExercise": false,
+          "questionCount": 10,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-1-relations-and-functions/exercise-1-5/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-1-relations-and-functions/exercise-1-5/",
+          "enRelFromSite": "./class-10/chapter-1-relations-and-functions/exercise-1-5/",
+          "taRelFromSite": "./ta/class-10/chapter-1-relations-and-functions/exercise-1-5/"
+        },
+        {
+          "exercise": "1.6",
+          "isUnitExercise": false,
+          "questionCount": 15,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-1-relations-and-functions/exercise-1-6/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-1-relations-and-functions/exercise-1-6/",
+          "enRelFromSite": "./class-10/chapter-1-relations-and-functions/exercise-1-6/",
+          "taRelFromSite": "./ta/class-10/chapter-1-relations-and-functions/exercise-1-6/"
+        },
+        {
+          "exercise": "1.unit",
+          "isUnitExercise": true,
+          "questionCount": 10,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-1-relations-and-functions/unit-exercise-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-1-relations-and-functions/unit-exercise-1/",
+          "enRelFromSite": "./class-10/chapter-1-relations-and-functions/unit-exercise-1/",
+          "taRelFromSite": "./ta/class-10/chapter-1-relations-and-functions/unit-exercise-1/"
+        }
+      ]
+    },
+    "g10-ch2": {
+      "grade": 10,
+      "chapterId": "g10-ch2",
+      "chapterNumber": 2,
+      "chapterUrlEn": "https://samacheermaths.in/site/?class=10&chapter=g10-ch2",
+      "chapterUrlTa": "https://samacheermaths.in/site/?class=10&chapter=g10-ch2&lang=ta",
+      "exercises": [
+        {
+          "exercise": "2.1",
+          "isUnitExercise": false,
+          "questionCount": 10,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-2-numbers-and-sequences/exercise-2-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-2-numbers-and-sequences/exercise-2-1/",
+          "enRelFromSite": "./class-10/chapter-2-numbers-and-sequences/exercise-2-1/",
+          "taRelFromSite": "./ta/class-10/chapter-2-numbers-and-sequences/exercise-2-1/"
+        },
+        {
+          "exercise": "2.2",
+          "isUnitExercise": false,
+          "questionCount": 9,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-2-numbers-and-sequences/exercise-2-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-2-numbers-and-sequences/exercise-2-2/",
+          "enRelFromSite": "./class-10/chapter-2-numbers-and-sequences/exercise-2-2/",
+          "taRelFromSite": "./ta/class-10/chapter-2-numbers-and-sequences/exercise-2-2/"
+        },
+        {
+          "exercise": "2.3",
+          "isUnitExercise": false,
+          "questionCount": 14,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-2-numbers-and-sequences/exercise-2-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-2-numbers-and-sequences/exercise-2-3/",
+          "enRelFromSite": "./class-10/chapter-2-numbers-and-sequences/exercise-2-3/",
+          "taRelFromSite": "./ta/class-10/chapter-2-numbers-and-sequences/exercise-2-3/"
+        },
+        {
+          "exercise": "2.4",
+          "isUnitExercise": false,
+          "questionCount": 11,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-2-numbers-and-sequences/exercise-2-4/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-2-numbers-and-sequences/exercise-2-4/",
+          "enRelFromSite": "./class-10/chapter-2-numbers-and-sequences/exercise-2-4/",
+          "taRelFromSite": "./ta/class-10/chapter-2-numbers-and-sequences/exercise-2-4/"
+        },
+        {
+          "exercise": "2.5",
+          "isUnitExercise": false,
+          "questionCount": 21,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-2-numbers-and-sequences/exercise-2-5/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-2-numbers-and-sequences/exercise-2-5/",
+          "enRelFromSite": "./class-10/chapter-2-numbers-and-sequences/exercise-2-5/",
+          "taRelFromSite": "./ta/class-10/chapter-2-numbers-and-sequences/exercise-2-5/"
+        },
+        {
+          "exercise": "2.6",
+          "isUnitExercise": false,
+          "questionCount": 13,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-2-numbers-and-sequences/exercise-2-6/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-2-numbers-and-sequences/exercise-2-6/",
+          "enRelFromSite": "./class-10/chapter-2-numbers-and-sequences/exercise-2-6/",
+          "taRelFromSite": "./ta/class-10/chapter-2-numbers-and-sequences/exercise-2-6/"
+        },
+        {
+          "exercise": "2.7",
+          "isUnitExercise": false,
+          "questionCount": 18,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-2-numbers-and-sequences/exercise-2-7/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-2-numbers-and-sequences/exercise-2-7/",
+          "enRelFromSite": "./class-10/chapter-2-numbers-and-sequences/exercise-2-7/",
+          "taRelFromSite": "./ta/class-10/chapter-2-numbers-and-sequences/exercise-2-7/"
+        },
+        {
+          "exercise": "2.8",
+          "isUnitExercise": false,
+          "questionCount": 12,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-2-numbers-and-sequences/exercise-2-8/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-2-numbers-and-sequences/exercise-2-8/",
+          "enRelFromSite": "./class-10/chapter-2-numbers-and-sequences/exercise-2-8/",
+          "taRelFromSite": "./ta/class-10/chapter-2-numbers-and-sequences/exercise-2-8/"
+        },
+        {
+          "exercise": "2.9",
+          "isUnitExercise": false,
+          "questionCount": 14,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-2-numbers-and-sequences/exercise-2-9/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-2-numbers-and-sequences/exercise-2-9/",
+          "enRelFromSite": "./class-10/chapter-2-numbers-and-sequences/exercise-2-9/",
+          "taRelFromSite": "./ta/class-10/chapter-2-numbers-and-sequences/exercise-2-9/"
+        },
+        {
+          "exercise": "2.10",
+          "isUnitExercise": false,
+          "questionCount": 15,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-2-numbers-and-sequences/exercise-2-10/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-2-numbers-and-sequences/exercise-2-10/",
+          "enRelFromSite": "./class-10/chapter-2-numbers-and-sequences/exercise-2-10/",
+          "taRelFromSite": "./ta/class-10/chapter-2-numbers-and-sequences/exercise-2-10/"
+        },
+        {
+          "exercise": "2.unit",
+          "isUnitExercise": true,
+          "questionCount": 12,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-2-numbers-and-sequences/unit-exercise-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-2-numbers-and-sequences/unit-exercise-2/",
+          "enRelFromSite": "./class-10/chapter-2-numbers-and-sequences/unit-exercise-2/",
+          "taRelFromSite": "./ta/class-10/chapter-2-numbers-and-sequences/unit-exercise-2/"
+        }
+      ]
+    },
+    "g10-ch3": {
+      "grade": 10,
+      "chapterId": "g10-ch3",
+      "chapterNumber": 3,
+      "chapterUrlEn": "https://samacheermaths.in/site/?class=10&chapter=g10-ch3",
+      "chapterUrlTa": "https://samacheermaths.in/site/?class=10&chapter=g10-ch3&lang=ta",
+      "exercises": [
+        {
+          "exercise": "3.1",
+          "isUnitExercise": false,
+          "questionCount": 9,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-1/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-1/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-1/"
+        },
+        {
+          "exercise": "3.2",
+          "isUnitExercise": false,
+          "questionCount": 10,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-2/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-2/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-2/"
+        },
+        {
+          "exercise": "3.3",
+          "isUnitExercise": false,
+          "questionCount": 9,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-3/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-3/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-3/"
+        },
+        {
+          "exercise": "3.4",
+          "isUnitExercise": false,
+          "questionCount": 8,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-4/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-4/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-4/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-4/"
+        },
+        {
+          "exercise": "3.5",
+          "isUnitExercise": false,
+          "questionCount": 11,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-5/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-5/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-5/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-5/"
+        },
+        {
+          "exercise": "3.6",
+          "isUnitExercise": false,
+          "questionCount": 11,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-6/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-6/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-6/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-6/"
+        },
+        {
+          "exercise": "3.7",
+          "isUnitExercise": false,
+          "questionCount": 7,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-7/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-7/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-7/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-7/"
+        },
+        {
+          "exercise": "3.8",
+          "isUnitExercise": false,
+          "questionCount": 8,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-8/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-8/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-8/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-8/"
+        },
+        {
+          "exercise": "3.9",
+          "isUnitExercise": false,
+          "questionCount": 8,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-9/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-9/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-9/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-9/"
+        },
+        {
+          "exercise": "3.10",
+          "isUnitExercise": false,
+          "questionCount": 6,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-10/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-10/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-10/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-10/"
+        },
+        {
+          "exercise": "3.11",
+          "isUnitExercise": false,
+          "questionCount": 7,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-11/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-11/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-11/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-11/"
+        },
+        {
+          "exercise": "3.12",
+          "isUnitExercise": false,
+          "questionCount": 9,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-12/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-12/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-12/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-12/"
+        },
+        {
+          "exercise": "3.13",
+          "isUnitExercise": false,
+          "questionCount": 10,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-13/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-13/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-13/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-13/"
+        },
+        {
+          "exercise": "3.14",
+          "isUnitExercise": false,
+          "questionCount": 13,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-14/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-14/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-14/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-14/"
+        },
+        {
+          "exercise": "3.15",
+          "isUnitExercise": false,
+          "questionCount": 12,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-15/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-15/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-15/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-15/"
+        },
+        {
+          "exercise": "3.16",
+          "isUnitExercise": false,
+          "questionCount": 13,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-16/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-16/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-16/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-16/"
+        },
+        {
+          "exercise": "3.17",
+          "isUnitExercise": false,
+          "questionCount": 12,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-17/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-17/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-17/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-17/"
+        },
+        {
+          "exercise": "3.18",
+          "isUnitExercise": false,
+          "questionCount": 11,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-18/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-18/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-18/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-18/"
+        },
+        {
+          "exercise": "3.19",
+          "isUnitExercise": false,
+          "questionCount": 19,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-19/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-19/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-19/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-19/"
+        },
+        {
+          "exercise": "3.20",
+          "isUnitExercise": false,
+          "questionCount": 19,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/exercise-3-20/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/exercise-3-20/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/exercise-3-20/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/exercise-3-20/"
+        },
+        {
+          "exercise": "3.unit",
+          "isUnitExercise": true,
+          "questionCount": 23,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-3-algebra/unit-exercise-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-3-algebra/unit-exercise-3/",
+          "enRelFromSite": "./class-10/chapter-3-algebra/unit-exercise-3/",
+          "taRelFromSite": "./ta/class-10/chapter-3-algebra/unit-exercise-3/"
+        }
+      ]
+    },
+    "g10-ch4": {
+      "grade": 10,
+      "chapterId": "g10-ch4",
+      "chapterNumber": 4,
+      "chapterUrlEn": "https://samacheermaths.in/site/?class=10&chapter=g10-ch4",
+      "chapterUrlTa": "https://samacheermaths.in/site/?class=10&chapter=g10-ch4&lang=ta",
+      "exercises": [
+        {
+          "exercise": "4.1",
+          "isUnitExercise": false,
+          "questionCount": 17,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-4-geometry/exercise-4-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-4-geometry/exercise-4-1/",
+          "enRelFromSite": "./class-10/chapter-4-geometry/exercise-4-1/",
+          "taRelFromSite": "./ta/class-10/chapter-4-geometry/exercise-4-1/"
+        },
+        {
+          "exercise": "4.2",
+          "isUnitExercise": false,
+          "questionCount": 19,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-4-geometry/exercise-4-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-4-geometry/exercise-4-2/",
+          "enRelFromSite": "./class-10/chapter-4-geometry/exercise-4-2/",
+          "taRelFromSite": "./ta/class-10/chapter-4-geometry/exercise-4-2/"
+        },
+        {
+          "exercise": "4.3",
+          "isUnitExercise": false,
+          "questionCount": 8,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-4-geometry/exercise-4-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-4-geometry/exercise-4-3/",
+          "enRelFromSite": "./class-10/chapter-4-geometry/exercise-4-3/",
+          "taRelFromSite": "./ta/class-10/chapter-4-geometry/exercise-4-3/"
+        },
+        {
+          "exercise": "4.4",
+          "isUnitExercise": false,
+          "questionCount": 16,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-4-geometry/exercise-4-4/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-4-geometry/exercise-4-4/",
+          "enRelFromSite": "./class-10/chapter-4-geometry/exercise-4-4/",
+          "taRelFromSite": "./ta/class-10/chapter-4-geometry/exercise-4-4/"
+        },
+        {
+          "exercise": "4.5",
+          "isUnitExercise": false,
+          "questionCount": 15,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-4-geometry/exercise-4-5/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-4-geometry/exercise-4-5/",
+          "enRelFromSite": "./class-10/chapter-4-geometry/exercise-4-5/",
+          "taRelFromSite": "./ta/class-10/chapter-4-geometry/exercise-4-5/"
+        },
+        {
+          "exercise": "4.unit",
+          "isUnitExercise": true,
+          "questionCount": 10,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-4-geometry/unit-exercise-4/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-4-geometry/unit-exercise-4/",
+          "enRelFromSite": "./class-10/chapter-4-geometry/unit-exercise-4/",
+          "taRelFromSite": "./ta/class-10/chapter-4-geometry/unit-exercise-4/"
+        }
+      ]
+    },
+    "g10-ch5": {
+      "grade": 10,
+      "chapterId": "g10-ch5",
+      "chapterNumber": 5,
+      "chapterUrlEn": "https://samacheermaths.in/site/?class=10&chapter=g10-ch5",
+      "chapterUrlTa": "https://samacheermaths.in/site/?class=10&chapter=g10-ch5&lang=ta",
+      "exercises": [
+        {
+          "exercise": "5.1",
+          "isUnitExercise": false,
+          "questionCount": 18,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-5-coordinate-geometry/exercise-5-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-5-coordinate-geometry/exercise-5-1/",
+          "enRelFromSite": "./class-10/chapter-5-coordinate-geometry/exercise-5-1/",
+          "taRelFromSite": "./ta/class-10/chapter-5-coordinate-geometry/exercise-5-1/"
+        },
+        {
+          "exercise": "5.2",
+          "isUnitExercise": false,
+          "questionCount": 17,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-5-coordinate-geometry/exercise-5-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-5-coordinate-geometry/exercise-5-2/",
+          "enRelFromSite": "./class-10/chapter-5-coordinate-geometry/exercise-5-2/",
+          "taRelFromSite": "./ta/class-10/chapter-5-coordinate-geometry/exercise-5-2/"
+        },
+        {
+          "exercise": "5.3",
+          "isUnitExercise": false,
+          "questionCount": 22,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-5-coordinate-geometry/exercise-5-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-5-coordinate-geometry/exercise-5-3/",
+          "enRelFromSite": "./class-10/chapter-5-coordinate-geometry/exercise-5-3/",
+          "taRelFromSite": "./ta/class-10/chapter-5-coordinate-geometry/exercise-5-3/"
+        },
+        {
+          "exercise": "5.4",
+          "isUnitExercise": false,
+          "questionCount": 15,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-5-coordinate-geometry/exercise-5-4/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-5-coordinate-geometry/exercise-5-4/",
+          "enRelFromSite": "./class-10/chapter-5-coordinate-geometry/exercise-5-4/",
+          "taRelFromSite": "./ta/class-10/chapter-5-coordinate-geometry/exercise-5-4/"
+        },
+        {
+          "exercise": "5.5",
+          "isUnitExercise": false,
+          "questionCount": 15,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-5-coordinate-geometry/exercise-5-5/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-5-coordinate-geometry/exercise-5-5/",
+          "enRelFromSite": "./class-10/chapter-5-coordinate-geometry/exercise-5-5/",
+          "taRelFromSite": "./ta/class-10/chapter-5-coordinate-geometry/exercise-5-5/"
+        },
+        {
+          "exercise": "5.unit",
+          "isUnitExercise": true,
+          "questionCount": 10,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-5-coordinate-geometry/unit-exercise-5/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-5-coordinate-geometry/unit-exercise-5/",
+          "enRelFromSite": "./class-10/chapter-5-coordinate-geometry/unit-exercise-5/",
+          "taRelFromSite": "./ta/class-10/chapter-5-coordinate-geometry/unit-exercise-5/"
+        }
+      ]
+    },
+    "g10-ch6": {
+      "grade": 10,
+      "chapterId": "g10-ch6",
+      "chapterNumber": 6,
+      "chapterUrlEn": "https://samacheermaths.in/site/?class=10&chapter=g10-ch6",
+      "chapterUrlTa": "https://samacheermaths.in/site/?class=10&chapter=g10-ch6&lang=ta",
+      "exercises": [
+        {
+          "exercise": "6.1",
+          "isUnitExercise": false,
+          "questionCount": 19,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-6-trigonometry/exercise-6-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-6-trigonometry/exercise-6-1/",
+          "enRelFromSite": "./class-10/chapter-6-trigonometry/exercise-6-1/",
+          "taRelFromSite": "./ta/class-10/chapter-6-trigonometry/exercise-6-1/"
+        },
+        {
+          "exercise": "6.2",
+          "isUnitExercise": false,
+          "questionCount": 7,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-6-trigonometry/exercise-6-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-6-trigonometry/exercise-6-2/",
+          "enRelFromSite": "./class-10/chapter-6-trigonometry/exercise-6-2/",
+          "taRelFromSite": "./ta/class-10/chapter-6-trigonometry/exercise-6-2/"
+        },
+        {
+          "exercise": "6.3",
+          "isUnitExercise": false,
+          "questionCount": 6,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-6-trigonometry/exercise-6-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-6-trigonometry/exercise-6-3/",
+          "enRelFromSite": "./class-10/chapter-6-trigonometry/exercise-6-3/",
+          "taRelFromSite": "./ta/class-10/chapter-6-trigonometry/exercise-6-3/"
+        },
+        {
+          "exercise": "6.4",
+          "isUnitExercise": false,
+          "questionCount": 9,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-6-trigonometry/exercise-6-4/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-6-trigonometry/exercise-6-4/",
+          "enRelFromSite": "./class-10/chapter-6-trigonometry/exercise-6-4/",
+          "taRelFromSite": "./ta/class-10/chapter-6-trigonometry/exercise-6-4/"
+        },
+        {
+          "exercise": "6.5",
+          "isUnitExercise": false,
+          "questionCount": 15,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-6-trigonometry/exercise-6-5/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-6-trigonometry/exercise-6-5/",
+          "enRelFromSite": "./class-10/chapter-6-trigonometry/exercise-6-5/",
+          "taRelFromSite": "./ta/class-10/chapter-6-trigonometry/exercise-6-5/"
+        },
+        {
+          "exercise": "6.unit",
+          "isUnitExercise": true,
+          "questionCount": 13,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-6-trigonometry/unit-exercise-6/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-6-trigonometry/unit-exercise-6/",
+          "enRelFromSite": "./class-10/chapter-6-trigonometry/unit-exercise-6/",
+          "taRelFromSite": "./ta/class-10/chapter-6-trigonometry/unit-exercise-6/"
+        }
+      ]
+    },
+    "g10-ch7": {
+      "grade": 10,
+      "chapterId": "g10-ch7",
+      "chapterNumber": 7,
+      "chapterUrlEn": "https://samacheermaths.in/site/?class=10&chapter=g10-ch7",
+      "chapterUrlTa": "https://samacheermaths.in/site/?class=10&chapter=g10-ch7&lang=ta",
+      "exercises": [
+        {
+          "exercise": "7.1",
+          "isUnitExercise": false,
+          "questionCount": 10,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-7-mensuration/exercise-7-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-7-mensuration/exercise-7-1/",
+          "enRelFromSite": "./class-10/chapter-7-mensuration/exercise-7-1/",
+          "taRelFromSite": "./ta/class-10/chapter-7-mensuration/exercise-7-1/"
+        },
+        {
+          "exercise": "7.2",
+          "isUnitExercise": false,
+          "questionCount": 10,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-7-mensuration/exercise-7-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-7-mensuration/exercise-7-2/",
+          "enRelFromSite": "./class-10/chapter-7-mensuration/exercise-7-2/",
+          "taRelFromSite": "./ta/class-10/chapter-7-mensuration/exercise-7-2/"
+        },
+        {
+          "exercise": "7.3",
+          "isUnitExercise": false,
+          "questionCount": 9,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-7-mensuration/exercise-7-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-7-mensuration/exercise-7-3/",
+          "enRelFromSite": "./class-10/chapter-7-mensuration/exercise-7-3/",
+          "taRelFromSite": "./ta/class-10/chapter-7-mensuration/exercise-7-3/"
+        },
+        {
+          "exercise": "7.4",
+          "isUnitExercise": false,
+          "questionCount": 8,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-7-mensuration/exercise-7-4/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-7-mensuration/exercise-7-4/",
+          "enRelFromSite": "./class-10/chapter-7-mensuration/exercise-7-4/",
+          "taRelFromSite": "./ta/class-10/chapter-7-mensuration/exercise-7-4/"
+        },
+        {
+          "exercise": "7.5",
+          "isUnitExercise": false,
+          "questionCount": 15,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-7-mensuration/exercise-7-5/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-7-mensuration/exercise-7-5/",
+          "enRelFromSite": "./class-10/chapter-7-mensuration/exercise-7-5/",
+          "taRelFromSite": "./ta/class-10/chapter-7-mensuration/exercise-7-5/"
+        },
+        {
+          "exercise": "7.unit",
+          "isUnitExercise": true,
+          "questionCount": 10,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-7-mensuration/unit-exercise-7/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-7-mensuration/unit-exercise-7/",
+          "enRelFromSite": "./class-10/chapter-7-mensuration/unit-exercise-7/",
+          "taRelFromSite": "./ta/class-10/chapter-7-mensuration/unit-exercise-7/"
+        }
+      ]
+    },
+    "g10-ch8": {
+      "grade": 10,
+      "chapterId": "g10-ch8",
+      "chapterNumber": 8,
+      "chapterUrlEn": "https://samacheermaths.in/site/?class=10&chapter=g10-ch8",
+      "chapterUrlTa": "https://samacheermaths.in/site/?class=10&chapter=g10-ch8&lang=ta",
+      "exercises": [
+        {
+          "exercise": "8.1",
+          "isUnitExercise": false,
+          "questionCount": 16,
+          "wave": 1,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-8-statistics-and-probability/exercise-8-1/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-8-statistics-and-probability/exercise-8-1/",
+          "enRelFromSite": "./class-10/chapter-8-statistics-and-probability/exercise-8-1/",
+          "taRelFromSite": "./ta/class-10/chapter-8-statistics-and-probability/exercise-8-1/"
+        },
+        {
+          "exercise": "8.2",
+          "isUnitExercise": false,
+          "questionCount": 8,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-8-statistics-and-probability/exercise-8-2/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-8-statistics-and-probability/exercise-8-2/",
+          "enRelFromSite": "./class-10/chapter-8-statistics-and-probability/exercise-8-2/",
+          "taRelFromSite": "./ta/class-10/chapter-8-statistics-and-probability/exercise-8-2/"
+        },
+        {
+          "exercise": "8.3",
+          "isUnitExercise": false,
+          "questionCount": 29,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-8-statistics-and-probability/exercise-8-3/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-8-statistics-and-probability/exercise-8-3/",
+          "enRelFromSite": "./class-10/chapter-8-statistics-and-probability/exercise-8-3/",
+          "taRelFromSite": "./ta/class-10/chapter-8-statistics-and-probability/exercise-8-3/"
+        },
+        {
+          "exercise": "8.4",
+          "isUnitExercise": false,
+          "questionCount": 14,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-8-statistics-and-probability/exercise-8-4/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-8-statistics-and-probability/exercise-8-4/",
+          "enRelFromSite": "./class-10/chapter-8-statistics-and-probability/exercise-8-4/",
+          "taRelFromSite": "./ta/class-10/chapter-8-statistics-and-probability/exercise-8-4/"
+        },
+        {
+          "exercise": "8.5",
+          "isUnitExercise": false,
+          "questionCount": 14,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-8-statistics-and-probability/exercise-8-5/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-8-statistics-and-probability/exercise-8-5/",
+          "enRelFromSite": "./class-10/chapter-8-statistics-and-probability/exercise-8-5/",
+          "taRelFromSite": "./ta/class-10/chapter-8-statistics-and-probability/exercise-8-5/"
+        },
+        {
+          "exercise": "8.unit",
+          "isUnitExercise": true,
+          "questionCount": 11,
+          "wave": 2,
+          "enUrl": "https://samacheermaths.in/site/class-10/chapter-8-statistics-and-probability/unit-exercise-8/",
+          "taUrl": "https://samacheermaths.in/site/ta/class-10/chapter-8-statistics-and-probability/unit-exercise-8/",
+          "enRelFromSite": "./class-10/chapter-8-statistics-and-probability/unit-exercise-8/",
+          "taRelFromSite": "./ta/class-10/chapter-8-statistics-and-probability/unit-exercise-8/"
+        }
+      ]
+    }
+  }
+}
