@@ -17,7 +17,7 @@ from edition2025.ch3_ex3_4 import SOURCE as EX34
 from edition2025.ch3_ex3_5 import SOURCE as EX35
 from edition2025.ch3_ex3_6 import SOURCE as EX36
 from edition2025.ch3_ex3_7 import SOURCE as EX37
-from test_browser import Silent
+from test_browser import Silent, open_detailed_solution
 
 _DATA_PREFIX = 'window.SocratesGrade12 = '
 _raw = (Path(__file__).resolve().parent / 'web' / 'socrates-ch6-data.js').read_text(encoding='utf-8')
@@ -45,11 +45,16 @@ def run(build):
                 page.locator('a[href="#ex-3.1"]').tap()
                 expect(page.locator('.exercise-grid a')).to_have_count(14)
                 page.locator('.exercise-grid a').first.tap()
-                page.locator('#deep summary').tap()
+                first = 'g12-ch3-ex3.1-q1'
+                expect(page.locator('main')).to_have_attribute('data-route', first)
+                solution = open_detailed_solution(page, first, SOCRATES_DATA)
                 for lang in ('en', 'ta'):
                     if lang == 'ta':
                         page.locator('#language').tap()
-                        expect(page.locator('#deep')).to_have_attribute('open', '')
+                        if first in SOCRATES_DATA:
+                            expect(solution).to_have_attribute('data-mode', 'detailed')
+                        else:
+                            expect(solution).to_have_attribute('open', '')
                     expect(page.locator('html')).to_have_attribute('lang', lang)
                     check_source(page, EX31, lang, width, overflows)
                     page.locator('.nav-top a').first.tap()
@@ -59,8 +64,8 @@ def run(build):
                     page.locator('.breadcrumb a[href="#ex-3.1"]').tap()
                     expect(page.locator('.exercise-grid a')).to_have_count(14)
                     page.locator('.exercise-grid a').first.tap()
-                    if page.locator('#deep').get_attribute('open') is None:
-                        page.locator('#deep summary').tap()
+                    expect(page.locator('main')).to_have_attribute('data-route', first)
+                    solution = open_detailed_solution(page, first, SOCRATES_DATA)
                 page.locator('.breadcrumb a[href="#chapter-3"]').tap()
                 page.locator('a[href="#ex-3.2"]').tap()
                 expect(page.locator('.exercise-grid a')).to_have_count(5)

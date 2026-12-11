@@ -26,7 +26,8 @@ def open_detailed_solution(page, rid, overlays):
     if rid not in overlays:
         expect(toggle).to_have_count(0)
         expect(deep).to_be_visible()
-        deep.evaluate('details => details.open = true')
+        if deep.get_attribute('open') is None:
+            deep.locator(':scope > summary').tap()
         expect(deep).to_have_attribute('open', '')
         return deep
 

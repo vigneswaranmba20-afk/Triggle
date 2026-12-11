@@ -14,7 +14,8 @@ from edition2025.ch4_ex4_3 import SOURCE as EX43
 from edition2025.ch4_ex4_4 import SOURCE as EX44
 from edition2025.ch4_ex4_5 import SOURCE as EX45
 from edition2025.ch4_ex4_6 import SOURCE as EX46
-from test_ch3_browser import Silent, check_source
+from test_browser import open_detailed_solution
+from test_ch3_browser import SOCRATES_DATA, Silent, check_source
 
 
 def run(build):
@@ -39,8 +40,7 @@ def run(build):
                     check_source(page,EX41,lang,width,overflows)
                     page.evaluate("location.hash = 'g12-ch4-ex4.1-q3'")
                     expect(page.locator('main')).to_have_attribute('data-route','g12-ch4-ex4.1-q3')
-                    if page.locator('#deep').get_attribute('open') is None:
-                        page.locator('#deep summary').tap()
+                    open_detailed_solution(page, 'g12-ch4-ex4.1-q3', SOCRATES_DATA)
                     graph=page.locator('.question-figure img')
                     expect(graph).to_be_visible()
                     page.wait_for_function("document.querySelector('.question-figure img').naturalWidth > 0")
