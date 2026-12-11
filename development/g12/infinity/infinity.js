@@ -217,13 +217,52 @@ window.InfinityReview = (() => {
   // These boundaries identify exact bilingual passages in the authored
   // lessons. The remaining lessons render their original content intact.
   const lessonSections = {
+    'g12-ch5-focus-and-directrix': {
+      reasoning: [
+        [['Focus, directrix and conic sections', 'குவியம், இயக்குவரை, கூம்பு வெட்டுமுகங்கள்']],
+        [['Identify a conic from its equation', 'சமன்பாட்டிலிருந்து கூம்பு வளைவரையை அறிதல்'],
+          ['With no «xy» term', '«xy» உறுப்பு இல்லாவிட்டால்']]
+      ]
+    },
+    'g12-ch5-circle-tangent-normal': {
+      reasoning: [
+        [['Centre, radius and tangent', 'மையம், ஆரம், தொடுகோடு']],
+        [['Trace a circle by angle', 'கோணத்தைக் கொண்டு வட்டத்தை வரைதல்'],
+          ['A circle with centre', 'மையம் «(h,k)»']]
+      ]
+    },
+    'g12-ch5-ellipse-hyperbola-parameters': {
+      reasoning: [
+        [['Parametric equations and tangents', 'அளபுருச் சமன்பாடுகளும் தொடுகோடுகளும்']],
+        [['Normals to ellipses and hyperbolas', 'நீள்வட்டம் மற்றும் அதிபரவளையத்திற்கான செங்கோடுகள்'],
+          ['The tangent formulas for the ellipse', 'நீள்வட்டம், அதிபரவளையம் ஆகியவற்றின் தொடுகோட்டுச் சூத்திரங்களிலிருந்து']]
+      ]
+    },
+    'g12-ch6-vector-projection': {
+      reasoning: [
+        [['Signed scalar and vector projections', 'குறியுடனான திசையிலி வீழலும் வெக்டர் வீழலும்']],
+        [['Cosine rule and work', 'கொசைன் விதியும் வேலையும்'],
+          ['Two direct applications of the dot product', 'புள்ளிப் பெருக்கலின் இரண்டு நேரடிப் பயன்பாடுகள்']]
+      ]
+    },
+    'g12-ch6-lines-planes-and-reflection': {
+      reasoning: [
+        [['Angles, distances and plane families', 'கோணங்கள், தொலைவுகள், தளக் குடும்பங்கள்']],
+        [['Forms of a line equation', 'கோட்டுச் சமன்பாட்டின் வடிவங்கள்'],
+          ['The three forms of a line', 'ஒரு கோட்டின் மூன்று வடிவங்களும்']],
+        [['Forms of a plane equation', 'தளச் சமன்பாட்டின் வடிவங்கள்'],
+          ['The plane through', '«\\mathbf a» வழியாகச் செல்லும் தளத்தில்']]
+      ]
+    },
     'g12-ch6-cross-and-triple-products': {
       reasoning: [
         [['Scalar triple product', 'திசையிலி முப்பெருக்கல்']],
         [['Vector triple product and Jacobi’s identity', 'வெக்டர் முப்பெருக்கலும் ஜக்கோபி முற்றொருமையும்'],
           ['Expanding the vector triple product', 'வெக்டர் முப்பெருக்கலைக் கூறுகளால்']],
         [['Lagrange’s identity', 'லாக்ராஞ்சி முற்றொருமை'],
-          ['For Lagrange’s identity', 'லாக்ராஞ்சி முற்றொருமைக்கு']]
+          ['For Lagrange’s identity', 'லாக்ராஞ்சி முற்றொருமைக்கு']],
+        [['Torque about a pivot', 'சுழல் மையத்தைப் பொறுத்த திருப்புத்திறன்'],
+          ['Torque uses the cross product', 'திருப்புத்திறனைக் காணக் குறுக்குப் பெருக்கல்']]
       ],
       application: [
         [['Volume from three edges', 'மூன்று விளிம்புகளிலிருந்து கனஅளவு'], null, [
@@ -231,6 +270,27 @@ window.InfinityReview = (() => {
           [['The parallelepiped volume', 'இணைகரத் திண்மத்தின் கனஅளவு'], ['Parallelepiped', 'இணைகரத் திண்மம்']],
           [['A tetrahedron', 'அதே விளிம்புகளைக் கொண்ட நான்முகியின்'], ['Tetrahedron', 'நான்முகி']]
         ]]
+      ]
+    },
+    'g12-ch7-secant-to-tangent': {
+      reasoning: [
+        [['Instantaneous rates and slopes', 'கணநேர வீதங்களும் சாய்வுகளும்']],
+        [['Tangents, normals and curve intersections', 'தொடுகோடுகள், செங்கோடுகள், வளைவரைகளின் வெட்டு'],
+          ['The tangent to', '«y=f(x)»-க்கு']]
+      ]
+    },
+    'g12-ch10-differential-equation-families': {
+      reasoning: [
+        [['Order, degree and formation', 'வரிசை, படி, உருவாக்குதல்']],
+        [['Ordinary and partial equations', 'சாதாரண மற்றும் பகுதி வகைக்கெழுச் சமன்பாடுகள்'],
+          ['An ordinary differential equation', 'ஒரு சாராமாறியைச் சார்ந்த']]
+      ]
+    },
+    'g12-ch11-random-variables-and-mass': {
+      reasoning: [
+        [['Mass and cumulative probability', 'நிறையும் குவிவு நிகழ்தகவும்']],
+        [['Discrete and continuous random variables', 'தனிநிலை மற்றும் தொடர் சமவாய்ப்பு மாறிகள்'],
+          ['A discrete random variable', 'தனிநிலை சமவாய்ப்பு மாறியின்']]
       ]
     },
     'g12-ch10-first-order-ode-methods': {

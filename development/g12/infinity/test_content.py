@@ -14,6 +14,7 @@ from audit_spectrum import audit
 from infinity import catalogue
 
 x, y, h = s.symbols("x y h", real=True)
+z_coord = s.Symbol("z", real=True)
 rat = s.Rational
 
 
@@ -134,6 +135,12 @@ def values():
         "g12-ch12-binary-operations-and-modular-arithmetic-mod-seven-mult-inverse": next(m for m in range(1, 7) if (3*m) % 7 == 1),
         "g12-ch12-binary-operations-and-modular-arithmetic-cayley-identity-formula": s.solve((x + k - 4) - x, k)[0],
         "g12-ch12-truth-tables-and-equivalence-biconditional-true-rows": sum(int(bool(p) == bool(q)) for p in range(2) for q in range(2)),
+        # --- SOCRATES XII: 2025 objective bridge checkpoints ---
+        "g12-ch5-ellipse-hyperbola-parameters-ellipse-normal-at-vertex":
+            s.diff(x**2/9 + y**2/4, y).subs(y, 2) * x - s.diff(x**2/9 + y**2/4, x).subs(x, 0) * (y - 2),
+        "g12-ch6-vector-projection-signed-work": s.Matrix([2, 5, 0]).dot(s.Matrix([3, -2, 0])),
+        "g12-ch6-lines-planes-and-reflection-parametric-plane-to-cartesian":
+            s.Matrix([1, 0, 1]).cross(s.Matrix([0, 1, 1])).dot(s.Matrix([1 - x, 2 - y, -z_coord])),
         # --- V1.2: 41 new scoped MCQs covering all 19 existing Ch 1 & Ch 2 routes ---
         "g12-lab-0-cofactor-sign": s.Matrix([[2, 5], [3, 7]]).cofactor(0, 1),
         "g12-lab-0-adjoint-det-order3": s.Integer(4)**(3 - 1),
@@ -190,11 +197,13 @@ def comparable(tex):
     tex = re.sub(r"\\(?:dfrac|tfrac|frac)(\{[^{}]+\}|[0-9])(\{[^{}]+\}|[0-9])",
                  lambda m: "(" + m[1].strip("{}") + "/" + m[2].strip("{}") + ")", tex)
     tex = re.sub(r"(?<=\d)\\pi", "*pi", tex).replace(r"\pi", "pi").replace(r"\infty", "oo").replace("^", "**")
-    tex = re.sub(r"(?<=\d)([xy])", r"*\1", tex)
-    assert re.fullmatch(r"[0-9xy=+*/(),.\-\s]+|[0-9=+*/(),.\-\s]*(?:pi|sqrt|oo)[0-9=+*/(),.\-\s]*", tex), tex
+    tex = re.sub(r"(?<=\d)([xyz])", r"*\1", tex)
+    assert re.fullmatch(r"[0-9xyz=+*/(),.\-\s]+|[0-9=+*/(),.\-\s]*(?:pi|sqrt|oo)[0-9=+*/(),.\-\s]*", tex), tex
     if "=" in tex:
         left, right = tex.split("=")
-        poly = s.Poly(s.sympify(left, locals={"x": x, "y": y}) - s.sympify(right, locals={"x": x, "y": y}), x, y)
+        coordinates = {"x": x, "y": y, "z": z_coord}
+        difference = s.sympify(left, locals=coordinates) - s.sympify(right, locals=coordinates)
+        poly = s.Poly(difference, x, y, z_coord)
         return poly.monic().as_expr()
     return s.sympify(tex, locals={"x": x, "y": y}, rational=True)
 

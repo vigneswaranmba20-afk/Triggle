@@ -2034,7 +2034,7 @@
         "g12-ch3-vieta-transformations-cubic-ap-middle-root",
         "g12-ch3-vieta-transformations-cubic-gp-middle-root"
       ],
-      "interactiveScene": null,
+      "interactiveScene": "shiftedRoots",
       "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
         "en": "ai_validated_human_review_pending",
@@ -2043,7 +2043,7 @@
       "math": {
         "prose": "independently_validated_v1_2",
         "checkpoints": "sympy_exact_checks",
-        "scene": null
+        "scene": "bounded_model_invariants_tested"
       },
       "independentReview": "ai_validated_human_review_pending",
       "production": false
@@ -2066,7 +2066,7 @@
         "g12-ch3-polynomial-intersections-line-circle-tangency-radius",
         "g12-ch3-polynomial-intersections-parabola-line-intersection-count"
       ],
-      "interactiveScene": null,
+      "interactiveScene": "intersection",
       "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
         "en": "ai_validated_human_review_pending",
@@ -2075,7 +2075,7 @@
       "math": {
         "prose": "independently_validated_v1_2",
         "checkpoints": "sympy_exact_checks",
-        "scene": null
+        "scene": "bounded_model_invariants_tested"
       },
       "independentReview": "ai_validated_human_review_pending",
       "production": false
@@ -2101,7 +2101,7 @@
         "g12-ch3-higher-degree-equations-coefficient-sum-root",
         "g12-ch3-higher-degree-equations-odd-even-coefficient-sum"
       ],
-      "interactiveScene": null,
+      "interactiveScene": "repeatedRoots",
       "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
         "en": "ai_validated_human_review_pending",
@@ -2110,7 +2110,7 @@
       "math": {
         "prose": "independently_validated_v1_2",
         "checkpoints": "sympy_exact_checks",
-        "scene": null
+        "scene": "bounded_model_invariants_tested"
       },
       "independentReview": "ai_validated_human_review_pending",
       "production": false
@@ -2203,7 +2203,7 @@
         "g12-ch4-inverse-trig-identities-arctan-sum-small-product",
         "g12-ch4-inverse-trig-identities-cos-of-arcsin"
       ],
-      "interactiveScene": null,
+      "interactiveScene": "principalIdentity",
       "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
         "en": "ai_validated_human_review_pending",
@@ -2212,7 +2212,7 @@
       "math": {
         "prose": "independently_validated_v1_2",
         "checkpoints": "sympy_exact_checks",
-        "scene": null
+        "scene": "bounded_model_invariants_tested"
       },
       "independentReview": "ai_validated_human_review_pending",
       "production": false
@@ -2235,7 +2235,7 @@
         "g12-ch5-circle-tangent-normal-circle-tangent-condition-c",
         "g12-ch5-circle-tangent-normal-circle-radius-general-form"
       ],
-      "interactiveScene": null,
+      "interactiveScene": "circleTangent",
       "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
         "en": "ai_validated_human_review_pending",
@@ -2244,7 +2244,7 @@
       "math": {
         "prose": "independently_validated_v1_2",
         "checkpoints": "sympy_exact_checks",
-        "scene": null
+        "scene": "bounded_model_invariants_tested"
       },
       "independentReview": "ai_validated_human_review_pending",
       "production": false
@@ -2299,6 +2299,7 @@
       "previewRoute": "#concept/g12-ch5-ellipse-hyperbola-parameters",
       "checkpointRoute": "#practice/g12-ch5-ellipse-hyperbola-parameters",
       "originalMcqs": [
+        "g12-ch5-ellipse-hyperbola-parameters-ellipse-normal-at-vertex",
         "g12-ch5-ellipse-hyperbola-parameters-ellipse-focal-distance",
         "g12-ch5-ellipse-hyperbola-parameters-hyperbola-eccentricity",
         "g12-ch5-ellipse-hyperbola-parameters-ellipse-tangent-condition"
@@ -2333,10 +2334,11 @@
       "checkpointRoute": "#practice/g12-ch6-vector-projection",
       "originalMcqs": [
         "g12-ch6-vector-projection-signed-component",
+        "g12-ch6-vector-projection-signed-work",
         "g12-ch6-vector-projection-orthogonal-parameter",
         "g12-ch6-vector-projection-scalar-projection-value"
       ],
-      "interactiveScene": "projection",
+      "interactiveScene": "spatialProjection",
       "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
         "en": "ai_validated_human_review_pending",
@@ -2371,7 +2373,7 @@
         "g12-ch6-cross-and-triple-products-parallelogram-area-cross",
         "g12-ch6-cross-and-triple-products-tetrahedron-volume-triple"
       ],
-      "interactiveScene": null,
+      "interactiveScene": "spatialProducts",
       "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
         "en": "ai_validated_human_review_pending",
@@ -2380,7 +2382,7 @@
       "math": {
         "prose": "independently_validated_v1_2",
         "checkpoints": "sympy_exact_checks",
-        "scene": null
+        "scene": "bounded_model_invariants_tested"
       },
       "independentReview": "ai_validated_human_review_pending",
       "production": false
@@ -2402,11 +2404,12 @@
       "previewRoute": "#concept/g12-ch6-lines-planes-and-reflection",
       "checkpointRoute": "#practice/g12-ch6-lines-planes-and-reflection",
       "originalMcqs": [
+        "g12-ch6-lines-planes-and-reflection-parametric-plane-to-cartesian",
         "g12-ch6-lines-planes-and-reflection-line-parallel-disjoint",
         "g12-ch6-lines-planes-and-reflection-parallel-planes-distance",
         "g12-ch6-lines-planes-and-reflection-line-plane-sine-angle"
       ],
-      "interactiveScene": null,
+      "interactiveScene": "spatialLines",
       "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
         "en": "ai_validated_human_review_pending",
@@ -2415,7 +2418,7 @@
       "math": {
         "prose": "independently_validated_v1_2",
         "checkpoints": "sympy_exact_checks",
-        "scene": null
+        "scene": "bounded_model_invariants_tested"
       },
       "independentReview": "ai_validated_human_review_pending",
       "production": false
@@ -2470,7 +2473,7 @@
         "g12-ch7-mean-value-theorem-rolle-stationary-point",
         "g12-ch7-mean-value-theorem-mvt-cubic-root"
       ],
-      "interactiveScene": null,
+      "interactiveScene": "meanValue",
       "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
         "en": "ai_validated_human_review_pending",
@@ -2479,7 +2482,7 @@
       "math": {
         "prose": "independently_validated_v1_2",
         "checkpoints": "sympy_exact_checks",
-        "scene": null
+        "scene": "bounded_model_invariants_tested"
       },
       "independentReview": "ai_validated_human_review_pending",
       "production": false
@@ -2503,7 +2506,7 @@
         "g12-ch7-series-and-indeterminate-forms-lhopital-exp-limit",
         "g12-ch7-series-and-indeterminate-forms-maclaurin-cubic-coeff"
       ],
-      "interactiveScene": null,
+      "interactiveScene": "maclaurin",
       "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
         "en": "ai_validated_human_review_pending",
@@ -2512,7 +2515,7 @@
       "math": {
         "prose": "independently_validated_v1_2",
         "checkpoints": "sympy_exact_checks",
-        "scene": null
+        "scene": "bounded_model_invariants_tested"
       },
       "independentReview": "ai_validated_human_review_pending",
       "production": false
@@ -2604,7 +2607,7 @@
         "g12-ch8-two-variable-limits-path-limit-slope-two",
         "g12-ch8-two-variable-limits-continuous-polynomial-limit"
       ],
-      "interactiveScene": null,
+      "interactiveScene": "spatialLimits",
       "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
         "en": "ai_validated_human_review_pending",
@@ -2613,7 +2616,7 @@
       "math": {
         "prose": "independently_validated_v1_2",
         "checkpoints": "sympy_exact_checks",
-        "scene": null
+        "scene": "bounded_model_invariants_tested"
       },
       "independentReview": "ai_validated_human_review_pending",
       "production": false
@@ -2739,7 +2742,7 @@
         "g12-ch9-improper-reduction-gamma-integrals-sine-reduction-i4",
         "g12-ch9-improper-reduction-gamma-integrals-improper-p-integral-value"
       ],
-      "interactiveScene": null,
+      "interactiveScene": "improperPower",
       "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
         "en": "ai_validated_human_review_pending",
@@ -2748,7 +2751,7 @@
       "math": {
         "prose": "independently_validated_v1_2",
         "checkpoints": "sympy_exact_checks",
-        "scene": null
+        "scene": "bounded_model_invariants_tested"
       },
       "independentReview": "ai_validated_human_review_pending",
       "production": false
@@ -2772,7 +2775,7 @@
         "g12-ch9-area-between-curves-and-volume-horizontal-slice-area",
         "g12-ch9-area-between-curves-and-volume-y-axis-disc-volume"
       ],
-      "interactiveScene": null,
+      "interactiveScene": "spatialVolume",
       "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
         "en": "ai_validated_human_review_pending",
@@ -2781,7 +2784,7 @@
       "math": {
         "prose": "independently_validated_v1_2",
         "checkpoints": "sympy_exact_checks",
-        "scene": null
+        "scene": "bounded_model_invariants_tested"
       },
       "independentReview": "ai_validated_human_review_pending",
       "production": false
@@ -2874,7 +2877,7 @@
         "g12-ch11-random-variables-and-mass-pmf-normalization-k",
         "g12-ch11-random-variables-and-mass-pmf-from-cdf-jump"
       ],
-      "interactiveScene": null,
+      "interactiveScene": "massExperiment",
       "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
         "en": "ai_validated_human_review_pending",
@@ -2883,7 +2886,7 @@
       "math": {
         "prose": "independently_validated_v1_2",
         "checkpoints": "sympy_exact_checks",
-        "scene": null
+        "scene": "bounded_model_invariants_tested"
       },
       "independentReview": "ai_validated_human_review_pending",
       "production": false
@@ -2906,7 +2909,7 @@
         "g12-ch11-density-and-cumulative-probability-pdf-normalization-constant",
         "g12-ch11-density-and-cumulative-probability-cdf-piecewise-continuity"
       ],
-      "interactiveScene": null,
+      "interactiveScene": "densityInterval",
       "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
         "en": "ai_validated_human_review_pending",
@@ -2915,7 +2918,7 @@
       "math": {
         "prose": "independently_validated_v1_2",
         "checkpoints": "sympy_exact_checks",
-        "scene": null
+        "scene": "bounded_model_invariants_tested"
       },
       "independentReview": "ai_validated_human_review_pending",
       "production": false
@@ -2938,7 +2941,7 @@
         "g12-ch11-expectation-and-variance-discrete-expected-value",
         "g12-ch11-expectation-and-variance-variance-from-moments"
       ],
-      "interactiveScene": null,
+      "interactiveScene": "probabilitySpread",
       "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
         "en": "ai_validated_human_review_pending",
@@ -2947,7 +2950,7 @@
       "math": {
         "prose": "independently_validated_v1_2",
         "checkpoints": "sympy_exact_checks",
-        "scene": null
+        "scene": "bounded_model_invariants_tested"
       },
       "independentReview": "ai_validated_human_review_pending",
       "production": false
@@ -3002,7 +3005,7 @@
         "g12-ch12-binary-operations-and-modular-arithmetic-mod-seven-mult-inverse",
         "g12-ch12-binary-operations-and-modular-arithmetic-cayley-identity-formula"
       ],
-      "interactiveScene": null,
+      "interactiveScene": "cayley",
       "accessibility": "keyboard, emulated touch, and automated axe audit checked; physical device and human screen-reader sign-off pending",
       "language": {
         "en": "ai_validated_human_review_pending",
@@ -3011,7 +3014,7 @@
       "math": {
         "prose": "independently_validated_v1_2",
         "checkpoints": "sympy_exact_checks",
-        "scene": null
+        "scene": "bounded_model_invariants_tested"
       },
       "independentReview": "ai_validated_human_review_pending",
       "production": false

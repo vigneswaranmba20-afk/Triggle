@@ -15,11 +15,11 @@
       "eligibleReaderQuestionRoutes": 131,
       "existingExamAndDetailedExerciseRoutesPreserved": 0,
       "existingExamAndDetailedExampleRoutesPreserved": 0,
-      "newExamModeRoutes": 61,
-      "newDetailedModeRoutes": 61,
+      "newExamModeRoutes": 66,
+      "newDetailedModeRoutes": 66,
       "existingCanonicalFigureRoutes": 0,
       "dataDrivenInlineFigureRoutes": 0,
-      "newIndependentPracticePairs": 3,
+      "newIndependentPracticePairs": 4,
       "explicitAssessmentHolds": {},
       "conceptLessonsInCatalogue": 1,
       "legacyConceptRoutesInCatalogue": 10,
@@ -29,7 +29,7 @@
       "originalConceptMCQsInCatalogue": 24,
       "existingExactWholeQuestionExamMatches": 27,
       "dataDrivenMarks": {
-        "suggestedTotal": 52,
+        "suggestedTotal": 57,
         "officialWholeQuestionTotalWithSuggestedSteps": 9
       },
       "completeIds": [],
@@ -230,14 +230,14 @@
         "g12-ch1-ex1.6-q2-iii",
         "g12-ch1-ex1.6-q3-i",
         "g12-ch1-ex1.6-q3-ii",
-        "g12-ch1-ex1.6-q3-iii"
-      ],
-      "routesWithoutOverlay": [
+        "g12-ch1-ex1.6-q3-iii",
         "g12-ch1-ex1.7-q1-i",
         "g12-ch1-ex1.7-q1-ii",
         "g12-ch1-ex1.7-q2-i",
         "g12-ch1-ex1.7-q2-ii",
-        "g12-ch1-ex1.7-q3",
+        "g12-ch1-ex1.7-q3"
+      ],
+      "routesWithoutOverlay": [
         "g12-ch1-ex1.8-q1",
         "g12-ch1-ex1.8-q10",
         "g12-ch1-ex1.8-q11",
@@ -316,7 +316,7 @@
       "newDetailedModeRoutes": 60,
       "existingCanonicalFigureRoutes": 15,
       "dataDrivenInlineFigureRoutes": 3,
-      "newIndependentPracticePairs": 3,
+      "newIndependentPracticePairs": 4,
       "explicitAssessmentHolds": {},
       "conceptLessonsInCatalogue": 1,
       "legacyConceptRoutesInCatalogue": 9,
@@ -647,7 +647,7 @@
       "newDetailedModeRoutes": 51,
       "existingCanonicalFigureRoutes": 2,
       "dataDrivenInlineFigureRoutes": 2,
-      "newIndependentPracticePairs": 3,
+      "newIndependentPracticePairs": 4,
       "explicitAssessmentHolds": {
         "g12-ch3-ex3.7-q6": [
           "en",
@@ -870,7 +870,7 @@
       "newDetailedModeRoutes": 80,
       "existingCanonicalFigureRoutes": 7,
       "dataDrivenInlineFigureRoutes": 4,
-      "newIndependentPracticePairs": 3,
+      "newIndependentPracticePairs": 4,
       "explicitAssessmentHolds": {
         "g12-ch4-ex4.5-q5": [
           "en",
@@ -1126,22 +1126,33 @@
       "eligibleReaderQuestionRoutes": 134,
       "existingExamAndDetailedExerciseRoutesPreserved": 0,
       "existingExamAndDetailedExampleRoutesPreserved": 0,
-      "newExamModeRoutes": 68,
-      "newDetailedModeRoutes": 68,
+      "newExamModeRoutes": 90,
+      "newDetailedModeRoutes": 90,
       "existingCanonicalFigureRoutes": 28,
       "dataDrivenInlineFigureRoutes": 3,
-      "newIndependentPracticePairs": 2,
-      "explicitAssessmentHolds": {},
+      "newIndependentPracticePairs": 4,
+      "explicitAssessmentHolds": {
+        "g12-ch5-ex5.6-q6": [
+          "en",
+          "ta"
+        ],
+        "g12-ch5-ex5.6-q14": [
+          "ta"
+        ],
+        "g12-ch5-ex5.6-q15": [
+          "ta"
+        ]
+      },
       "conceptLessonsInCatalogue": 3,
       "legacyConceptRoutesInCatalogue": 0,
       "textbookSectionsMapped": 6,
       "canonicalTextbookMCQs": 25,
       "canonicalTextbookMCQsHeld": 3,
-      "originalConceptMCQsInCatalogue": 9,
+      "originalConceptMCQsInCatalogue": 10,
       "existingExactWholeQuestionExamMatches": 24,
       "dataDrivenMarks": {
-        "suggestedTotal": 59,
-        "officialWholeQuestionTotalWithSuggestedSteps": 9
+        "suggestedTotal": 75,
+        "officialWholeQuestionTotalWithSuggestedSteps": 15
       },
       "completeIds": [],
       "needsRefinementIds": [
@@ -1351,16 +1362,12 @@
         "g12-ch5-ex5.5-q6",
         "g12-ch5-ex5.5-q7",
         "g12-ch5-ex5.5-q8",
-        "g12-ch5-ex5.5-q9"
-      ],
-      "routesWithoutOverlay": [
+        "g12-ch5-ex5.5-q9",
         "g12-ch5-ex5.6-q1",
         "g12-ch5-ex5.6-q10",
         "g12-ch5-ex5.6-q11",
         "g12-ch5-ex5.6-q12",
         "g12-ch5-ex5.6-q13",
-        "g12-ch5-ex5.6-q14",
-        "g12-ch5-ex5.6-q15",
         "g12-ch5-ex5.6-q16",
         "g12-ch5-ex5.6-q17",
         "g12-ch5-ex5.6-q18",
@@ -1375,10 +1382,14 @@
         "g12-ch5-ex5.6-q3",
         "g12-ch5-ex5.6-q4",
         "g12-ch5-ex5.6-q5",
-        "g12-ch5-ex5.6-q6",
         "g12-ch5-ex5.6-q7",
         "g12-ch5-ex5.6-q8",
-        "g12-ch5-ex5.6-q9",
+        "g12-ch5-ex5.6-q9"
+      ],
+      "routesWithoutOverlay": [
+        "g12-ch5-ex5.6-q14",
+        "g12-ch5-ex5.6-q15",
+        "g12-ch5-ex5.6-q6",
         "g12-ch5-example-5.1",
         "g12-ch5-example-5.10",
         "g12-ch5-example-5.11",
@@ -1433,18 +1444,18 @@
       "newDetailedModeRoutes": 0,
       "existingCanonicalFigureRoutes": 11,
       "dataDrivenInlineFigureRoutes": 25,
-      "newIndependentPracticePairs": 2,
+      "newIndependentPracticePairs": 4,
       "explicitAssessmentHolds": {},
       "conceptLessonsInCatalogue": 3,
       "legacyConceptRoutesInCatalogue": 0,
       "textbookSectionsMapped": 9,
       "canonicalTextbookMCQs": 25,
       "canonicalTextbookMCQsHeld": 3,
-      "originalConceptMCQsInCatalogue": 9,
+      "originalConceptMCQsInCatalogue": 11,
       "existingExactWholeQuestionExamMatches": 33,
       "dataDrivenMarks": {
-        "officialWholeQuestionTotalWithSuggestedSteps": 25,
         "suggestedTotal": 131,
+        "officialWholeQuestionTotalWithSuggestedSteps": 25,
         "officialStepAllocation": 1
       },
       "completeIds": [
@@ -1625,7 +1636,7 @@
       "newDetailedModeRoutes": 0,
       "existingCanonicalFigureRoutes": 94,
       "dataDrivenInlineFigureRoutes": 94,
-      "newIndependentPracticePairs": 2,
+      "newIndependentPracticePairs": 4,
       "explicitAssessmentHolds": {},
       "conceptLessonsInCatalogue": 4,
       "legacyConceptRoutesInCatalogue": 0,
@@ -1855,7 +1866,7 @@
       "newDetailedModeRoutes": 0,
       "existingCanonicalFigureRoutes": 14,
       "dataDrivenInlineFigureRoutes": 14,
-      "newIndependentPracticePairs": 2,
+      "newIndependentPracticePairs": 4,
       "explicitAssessmentHolds": {},
       "conceptLessonsInCatalogue": 3,
       "legacyConceptRoutesInCatalogue": 0,
@@ -2865,8 +2876,8 @@
       "originalConceptMCQsInCatalogue": 6,
       "existingExactWholeQuestionExamMatches": 17,
       "dataDrivenMarks": {
-        "suggestedTotal": 62,
-        "officialWholeQuestionTotalWithSuggestedSteps": 11
+        "officialWholeQuestionTotalWithSuggestedSteps": 11,
+        "suggestedTotal": 62
       },
       "completeIds": [],
       "needsRefinementIds": [

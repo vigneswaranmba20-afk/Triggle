@@ -268,7 +268,11 @@
           ]
         }
       ],
-      "sourceDiscrepancy": "The equations bound a rectangle, not a square. The English prompt asks for its inscribed circle centre. Tamil asks for a radius but gives ordered-pair options. Neither edition has a valid answer as printed."
+      "sourceDiscrepancy": "The equations bound a rectangle, not a square. The English prompt asks for its inscribed circle centre. Tamil asks for a radius but gives ordered-pair options. Neither edition has a valid answer as printed.",
+      "assessmentHold": [
+        "en",
+        "ta"
+      ]
     },
     "7": {
       "enPage": 216,
@@ -597,7 +601,10 @@
           ]
         }
       ],
-      "sourceDiscrepancy": "The Tamil prompt calls the displayed hyperbola an ellipse. The displayed minus sign determines the hyperbola."
+      "sourceDiscrepancy": "The Tamil prompt calls the displayed hyperbola an ellipse. The displayed minus sign determines the hyperbola.",
+      "assessmentHold": [
+        "ta"
+      ]
     },
     "15": {
       "enPage": 216,
@@ -639,7 +646,10 @@
           ]
         }
       ],
-      "sourceDiscrepancy": "The Tamil prompt asks for an ellipse. A general ellipse is not uniquely specified, while the listed options are circles and uniquely determine the intended circle."
+      "sourceDiscrepancy": "The Tamil prompt asks for an ellipse. A general ellipse is not uniquely specified, while the listed options are circles and uniquely determine the intended circle.",
+      "assessmentHold": [
+        "ta"
+      ]
     },
     "16": {
       "enPage": 217,

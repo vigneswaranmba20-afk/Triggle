@@ -16,7 +16,7 @@ grade,chapter,kind,total,exact,variantOnly,noVerifiedMatch,unresolved
 10,8,example,31,11,0,17,3
 10,8,exercise,92,28,0,54,10
 12,1,example,40,7,0,30,3
-12,1,exercise,91,19,0,69,3
+12,1,exercise,91,19,0,68,4
 12,2,example,36,5,0,28,3
 12,2,exercise,112,21,0,79,12
 12,3,example,31,5,0,17,9

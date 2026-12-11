@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "grade": 12,
+  "chapter": 1,
+  "exercise": "1.7",
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "sourceSha256": {
+    "en": "d930d0c7d4ca52ebdbceeeca3e2f11e372b0874024f69691b63a639d067feb3a",
+    "ta": "2aed3006325727da9cb9be4eaadb76d89586b71677200652c8c95b4ad66845e8"
+  },
+  "printedAnswerKeyPdfPage": {
+    "en": 291,
+    "ta": 319
+  },
+  "questions": {
+    "1-i": {
+      "enPage": 47,
+      "taPage": 53,
+      "prompt": [
+        {
+          "en": "Solve the following system of homogenous equations. (i)",
+          "ta": "பின்வரும் சமப்படித்தான நேரியச் சமன்பாட்டுத் தொகுப்பைத் தீர்க்கவும். (i)",
+          "math": [
+            "3x+2y+7z=0",
+            "4x-3y-2z=0",
+            "5x+9y+23z=0"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 47,
+      "taPage": 53,
+      "prompt": [
+        {
+          "en": "Solve the following system of homogenous equations. (ii)",
+          "ta": "பின்வரும் சமப்படித்தான நேரியச் சமன்பாட்டுத் தொகுப்பைத் தீர்க்கவும். (ii)",
+          "math": [
+            "2x+3y-z=0",
+            "x-y-2z=0",
+            "3x+y+3z=0"
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 47,
+      "taPage": 53,
+      "prompt": [
+        {
+          "en": "Determine the values of «\\lambda» for which the following system of equations",
+          "ta": "«\\lambda»-வின் எம்மதிப்பிற்கு",
+          "math": [
+            "x+y+3z=0",
+            "4x+3y+\\lambda z=0",
+            "2x+y+2z=0"
+          ]
+        },
+        {
+          "en": "has (i) a unique solution",
+          "ta": "என்ற தொகுப்பிற்கு (i) வெளிப்படைத் தீர்வு கிடைக்கும்",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "The printed Tamil prompt asks for a trivial solution. The English prompt and both answer keys give the condition for the trivial solution to be unique. The existing detailed solution distinguishes existence of the zero solution from uniqueness."
+    },
+    "2-ii": {
+      "enPage": 47,
+      "taPage": 53,
+      "prompt": [
+        {
+          "en": "Determine the values of «\\lambda» for which the following system of equations",
+          "ta": "«\\lambda»-வின் எம்மதிப்பிற்கு",
+          "math": [
+            "x+y+3z=0",
+            "4x+3y+\\lambda z=0",
+            "2x+y+2z=0"
+          ]
+        },
+        {
+          "en": "has (ii) a non-trivial solution.",
+          "ta": "என்ற தொகுப்பிற்கு (ii) வெளிப்படையற்ற தீர்வு கிடைக்கும்",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 47,
+      "taPage": 53,
+      "prompt": [
+        {
+          "en": "By using Gaussian elimination method, balance the chemical reaction equation: «\\mathrm{C_2H_6}+\\mathrm{O_2}\\longrightarrow\\mathrm{H_2O}+\\mathrm{CO_2}»",
+          "ta": "காஸ்ஸியன் நீக்கல் முறையைப் பயன்படுத்தி «\\mathrm{C_2H_6}+\\mathrm{O_2}\\longrightarrow\\mathrm{H_2O}+\\mathrm{CO_2}» என்ற வேதியியல் எதிர்வினைச் சமன்பாட்டை சமநிலைப்படுத்துக.",
+          "math": []
+        }
+      ]
+    }
+  }
+}

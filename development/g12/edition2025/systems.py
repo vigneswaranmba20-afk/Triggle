@@ -4,6 +4,7 @@ from trace_exact_rows import reduced_rows
 
 EX15 = textbook_source("g12-ch1-ex1-5-2025.json")
 EX16 = textbook_source("g12-ch1-ex1-6-2025.json")
+EX17 = textbook_source("g12-ch1-ex1-7-2025.json")
 
 SYSTEMS = [
 (5,'1-i',[[2,-2,3,2],[1,2,-1,3],[3,-1,2,1]],r'(x,y,z)=(-1,4,4)'),
@@ -71,8 +72,8 @@ def fixed(ex,key,rows,solution):
         block(*verdict,rf'\rho(A)={ra},\quad\rho([A\mid B])={rb}'),
     ]
     answer = block(*(verdict if not source else (reason,why)),solution)
-    if ex in (5, 6):
-        return textbook_item(EX15 if ex == 5 else EX16,key,quick,detail,answer)
+    if ex in (5, 6, 7):
+        return textbook_item({5:EX15,6:EX16,7:EX17}[ex],key,quick,detail,answer)
     return item(ex,key,ep,tp,prompt,quick,detail,answer)
 
 def parametric():
@@ -106,8 +107,8 @@ def parametric():
                 ("For λ=8, substituting (1,−4,1) gives zero in each equation. Scaling this vector gives further nonzero solutions.","λ=8 எனில் (1,−4,1) எனப் பிரதியிட்டால் மூன்று சமன்பாடுகளிலும் பூச்சியம் கிடைக்கிறது. இந்த வெக்டரைப் பூச்சியமற்ற எண்ணால் பெருக்கியும் தீர்வுகள் பெறலாம்.")]}
             deep.append(block(*branch[ex,key][i]))
             part_key=key+'-'+['i','ii','iii'][i]
-            if ex == 6:
-                yield textbook_item(EX16,part_key,details,deep,block("","",f))
+            if ex in (6, 7):
+                yield textbook_item(EX16 if ex == 6 else EX17,part_key,details,deep,block("","",f))
             else:
                 yield item(ex,part_key,*PAGES[ex],[block("For which parameter values does this system have "+en+"?","எந்த அளபுரு மதிப்புகளில் இத்தொகுப்பு "+ta+" அமையும்?",*eq)],details,deep,block("","",f))
 

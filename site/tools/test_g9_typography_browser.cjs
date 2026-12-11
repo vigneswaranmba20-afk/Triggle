@@ -144,7 +144,9 @@ async function inspect(page,q,lang){
     formulas+=await inspect(page,q,'ta');
     await page.evaluate(()=>document.querySelector('#langEn').click());
     if(++done%75===0)console.log('Progress '+width+'px: '+done+'/'+records.length+' questions in both languages');
-    if(width===393&&samples.get(q.chapter)===q.id){await page.locator('#lessonCard').screenshot({path:path.join(output,'chapter-'+q.chapter+'-393.png')});}
+    if(width===393&&samples.get(q.chapter)===q.id){
+     await page.locator('#lessonCard').screenshot({path:path.join(output,'chapter-'+q.chapter+'-393.png'),animations:'disabled'});
+    }
    }}finally{await context.close();}
    console.log('PASS '+width+'px: '+records.length+' questions, English/Tamil, '+formulas+' formula instances; source parity, complete steps, MathML, clipping and page overflow');
    return {width,questions:records.length,languages:['en','ta'],formulas};

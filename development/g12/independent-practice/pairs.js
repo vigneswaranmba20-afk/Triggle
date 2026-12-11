@@ -647,5 +647,341 @@ window.SocratesGrade12Practice = Object.freeze({
         "ta": "பிரதியிட்ட பின், முதல் மாறியின் ஒரே அடுக்கைத் தொகுதியிலும் பகுதியிலும் பொதுக்காரணியாக எடுங்கள். ஆதியிலிருந்து வேறான புள்ளிகளில் மட்டும் அதை நீக்குங்கள்."
       }
     ]
+  },
+  'g12-ch1-ex1.4-q1-i': {
+    "target": "g12-ch1-ex1.4-q1-ii",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        35,
+        43
+      ],
+      "ta": [
+        39,
+        47
+      ]
+    },
+    "check": {
+      "en": "Substitute your result into both printed equations. The first unknown must be nonzero.",
+      "ta": "விடையை அச்சிட்ட இரு சமன்பாடுகளிலும் பிரதியிடுங்கள். முதல் மாறி பூச்சியமல்லாமல் இருக்க வேண்டும்."
+    },
+    "hints": [
+      {
+        "en": "Treat the reciprocal of the first unknown as a new variable to make the system linear.",
+        "ta": "முதல் மாறியின் பெருக்கல் நேர்மாறைப் புதிய மாறியாகக் கொண்டு அமைப்பை நேரியதாக மாற்றுங்கள்."
+      },
+      {
+        "en": "Apply Cramer’s rule to the two linear equations. Recover the original variable by taking the reciprocal only after solving.",
+        "ta": "இரு நேரிய சமன்பாடுகளுக்கும் கிராமர் விதியைப் பயன்படுத்துங்கள். தீர்வு கண்ட பிறகு பெருக்கல் நேர்மாறு மூலம் மூல மாறியை மீட்டெடுங்கள்."
+      }
+    ]
+  },
+  'g12-ch2-ex2.4-q6-i': {
+    "target": "g12-ch2-ex2.4-q6-ii",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        65,
+        73
+      ],
+      "ta": [
+        71,
+        79
+      ]
+    },
+    "check": {
+      "en": "Your candidate has zero real part. Check the smaller positive exponents to confirm it is the first.",
+      "ta": "கிடைத்த அடுக்கின் மெய்ப்பகுதி பூச்சியம். அதற்கும் குறைவான மிகை அடுக்குகள் எதுவும் பொருந்தவில்லை என்று சரிபாருங்கள்."
+    },
+    "hints": [
+      {
+        "en": "Write the complex number in polar form and find its first-quadrant argument.",
+        "ta": "கலப்பெண்ணைத் துருவ வடிவில் எழுதி, முதல் கால்பகுதியிலுள்ள அதன் வீச்சுக் கோணத்தைக் காணுங்கள்."
+      },
+      {
+        "en": "Multiplying the argument by the exponent rotates the power. Find the first strictly positive exponent that lands on the imaginary axis.",
+        "ta": "வீச்சுக் கோணத்தை அடுக்கால் பெருக்கும்போது கலப்பெண்ணின் அடுக்கு சுழல்கிறது. கற்பனை அச்சில் அமையும் முதல் மிகை அடுக்கைக் காணுங்கள்."
+      }
+    ]
+  },
+  'g12-ch3-ex3.3-q2': {
+    "target": "g12-ch3-ex3.3-q3",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        117,
+        125
+      ],
+      "ta": [
+        127,
+        135
+      ]
+    },
+    "check": {
+      "en": "Check the ratios of successive roots and multiply the resulting factors to recover the original cubic.",
+      "ta": "அடுத்தடுத்த மூலங்களின் விகிதங்களைச் சரிபாருங்கள். காரணிகளைப் பெருக்கி மூல முப்படிக் கோவை கிடைக்கிறதா என்று பாருங்கள்."
+    },
+    "hints": [
+      {
+        "en": "Write three geometric-progression roots using a middle term and a nonzero common ratio.",
+        "ta": "நடுஉறுப்பையும் பூச்சியமற்ற பொது விகிதத்தையும் கொண்டு பெருக்குத்தொடரின் மூன்று மூலங்களை எழுதுங்கள்."
+      },
+      {
+        "en": "Use the constant term and leading coefficient to find the product of the roots. This determines the middle term. Factor out that root to find the others.",
+        "ta": "மாறிலி உறுப்பையும் முதன்மைக் கெழுவையும் கொண்டு மூலங்களின் பெருக்கலைக் காணுங்கள். அதிலிருந்து நடுஉறுப்பு கிடைக்கும். அதன் காரணியை நீக்கி மற்ற மூலங்களைக் காணுங்கள்."
+      }
+    ]
+  },
+  'g12-ch4-ex4.2-q4': {
+    "target": "g12-ch4-ex4.2-q5-i",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        142,
+        150
+      ],
+      "ta": [
+        157,
+        165
+      ]
+    },
+    "check": {
+      "en": "Check each individual angle by taking its cosine or sine before adding.",
+      "ta": "கூட்டுவதற்கு முன் ஒவ்வொரு கோணத்தின் கொசைன் அல்லது சைனைக் கணக்கிட்டு அக்கோணத்தைச் சரிபாருங்கள்."
+    },
+    "hints": [
+      {
+        "en": "Find each principal angle separately. Use the range of inverse cosine for one angle and the range of inverse sine for the other.",
+        "ta": "ஒவ்வொரு முதன்மைக் கோணத்தையும் தனித்தனியாகக் காணுங்கள். ஒன்றுக்கு நேர்மாறு கொசைனின் வீச்சகத்தையும் மற்றொன்றுக்கு நேர்மாறு சைனின் வீச்சகத்தையும் பயன்படுத்துங்கள்."
+      },
+      {
+        "en": "Double the inverse-cosine angle as written, then add the inverse-sine angle in radians.",
+        "ta": "கொடுக்கப்பட்டபடி நேர்மாறு கொசைன் கோணத்தை இரட்டிப்பாக்குங்கள். பின்னர் ஆரையனில் நேர்மாறு சைன் கோணத்தைக் கூட்டுங்கள்."
+      }
+    ]
+  },
+  'g12-ch5-ex5.2-q1-i': {
+    "target": "g12-ch5-ex5.2-q1-iii",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        196,
+        204
+      ],
+      "ta": [
+        214,
+        222
+      ]
+    },
+    "check": {
+      "en": "Substitute the vertex into your equation. Read back the focus from the signed shift along the axis.",
+      "ta": "முனையை உங்கள் சமன்பாட்டில் பிரதியிடுங்கள். அச்சு வழியிலான குறியுள்ள இடமாற்றத்திலிருந்து குவியத்தைக் காணுங்கள்."
+    },
+    "hints": [
+      {
+        "en": "The focus and vertex have the same vertical coordinate. Decide which way the parabola opens.",
+        "ta": "குவியத்திற்கும் முனைக்கும் ஒரே செங்குத்து ஆயம் உள்ளது. பரவளையம் எந்தத் திசையில் திறக்கிறது என்று முடிவு செய்யுங்கள்."
+      },
+      {
+        "en": "Start from the form for a horizontal parabola. Shift the origin to the given vertex and use the distance to the focus.",
+        "ta": "கிடைமட்டப் பரவளையத்தின் வடிவத்தில் தொடங்குங்கள். ஆதியைக் கொடுத்த முனைக்கு மாற்றி, குவியம் வரையிலான தொலைவைப் பயன்படுத்துங்கள்."
+      }
+    ]
+  },
+  'g12-ch5-ex5.2-q2-i': {
+    "target": "g12-ch5-ex5.2-q2-iv",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        196,
+        204
+      ],
+      "ta": [
+        214,
+        222
+      ]
+    },
+    "check": {
+      "en": "Use the axes you found to recompute both the distance between the foci and the latus rectum length.",
+      "ta": "கண்ட அச்சுகளைக் கொண்டு குவியங்களுக்கு இடையிலான தொலைவையும் குவிய நாணின் நீளத்தையும் மீண்டும் கணக்கிடுங்கள்."
+    },
+    "hints": [
+      {
+        "en": "Use half the distance between the foci for the focal distance from the centre. The larger denominator belongs under the vertical coordinate.",
+        "ta": "குவியங்களுக்கு இடையிலான தொலைவின் பாதியை மையத்திலிருந்து குவியத் தொலைவாக எடுங்கள். பெரிய பகுதி செங்குத்து ஆயத்தின் வர்க்கத்திற்குக் கீழே வரும்."
+      },
+      {
+        "en": "Write the latus rectum length in terms of both semiaxes. Use the difference of their squares to eliminate the smaller semiaxis.",
+        "ta": "குவிய நாணின் நீளத்தை இரு அரை அச்சுகளால் எழுதுங்கள். அவற்றின் வர்க்க வித்தியாசத்தைப் பயன்படுத்திச் சிறிய அரை அச்சை நீக்குங்கள்."
+      }
+    ]
+  },
+  'g12-ch6-ex6.2-q6': {
+    "target": "g12-ch6-ex6.2-q7",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        237,
+        245
+      ],
+      "ta": [
+        259,
+        267
+      ]
+    },
+    "check": {
+      "en": "Substitute the value back and confirm the determinant vanishes.",
+      "ta": "கிடைத்த மதிப்பை மீண்டும் பிரதியிட்டு அணிக்கோவை பூச்சியமாகிறதா என்று பாருங்கள்."
+    },
+    "hints": [
+      {
+        "en": "For three coplanar vectors the scalar triple product is zero. Substitute the two known components first.",
+        "ta": "மூன்று ஒருதள வெக்டர்களின் கலப்புப் பெருக்கல் பூச்சியம். முதலில் தெரிந்த இரு கூறுகளையும் பிரதியிடுங்கள்."
+      },
+      {
+        "en": "Use the two zero coordinates in the second vector to shorten the determinant expansion.",
+        "ta": "இரண்டாம் வெக்டரின் இரு பூச்சியக் கூறுகளைப் பயன்படுத்தி அணிக்கோவை விரிவைச் சுருக்குங்கள்."
+      }
+    ]
+  },
+  'g12-ch6-ex6.4-q1': {
+    "target": "g12-ch6-ex6.4-q2",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        249,
+        257
+      ],
+      "ta": [
+        272,
+        280
+      ]
+    },
+    "check": {
+      "en": "Your direction must be proportional to the printed line’s direction. The given point should be obtained at parameter zero.",
+      "ta": "உங்கள் திசை அச்சிட்ட கோட்டின் திசைக்கு விகிதத்திலிருக்க வேண்டும். துணையலகு பூச்சியமாகும்போது கொடுத்த புள்ளி கிடைக்க வேண்டும்."
+    },
+    "hints": [
+      {
+        "en": "Rewrite the last ratio so its numerator starts with the vertical coordinate. Keep track of the resulting change of sign.",
+        "ta": "கடைசி விகிதத்தின் தொகுதி செங்குத்து ஆயத்துடன் தொடங்கும்படி எழுதுங்கள். அதனால் வரும் குறி மாற்றத்தைக் கவனியுங்கள்."
+      },
+      {
+        "en": "Reuse the resulting direction for the parallel line. Replace the original point with the given point in the parametric form.",
+        "ta": "கிடைத்த திசையை இணைகோட்டிற்குப் பயன்படுத்துங்கள். துணையலகு வடிவில் மூலப் புள்ளிக்குப் பதிலாகக் கொடுத்த புள்ளியை இடுங்கள்."
+      }
+    ]
+  },
+  'g12-ch7-ex7.2-q2': {
+    "target": "g12-ch7-ex7.2-q3",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        14,
+        18
+      ],
+      "ta": [
+        15,
+        19
+      ]
+    },
+    "check": {
+      "en": "For each point, check both the curve equation and that the product of tangent and normal slopes equals negative one.",
+      "ta": "ஒவ்வொரு புள்ளிக்கும் வளைவின் சமன்பாடு பொருந்துகிறதா என்றும் தொடுகோடு, செங்குத்துக்கோடு சாய்வுகளின் பெருக்கல் குறை ஒன்றா என்றும் சரிபாருங்கள்."
+    },
+    "hints": [
+      {
+        "en": "Find the slope of the given straight line. A parallel normal has the same slope.",
+        "ta": "கொடுத்த நேர்க்கோட்டின் சாய்வைக் காணுங்கள். அதற்கு இணையான செங்குத்துக்கோட்டிற்கும் அதே சாய்வு உண்டு."
+      },
+      {
+        "en": "Use perpendicularity to get the tangent slope. Set the derivative equal to that slope and substitute each input into the curve.",
+        "ta": "செங்குத்துத் தன்மையைப் பயன்படுத்தித் தொடுகோட்டின் சாய்வைக் காணுங்கள். வகைக்கெழுவை அந்தச் சாய்விற்குச் சமப்படுத்தி, கிடைத்த ஒவ்வோர் உள்ளீட்டையும் வளைவின் சமன்பாட்டில் பிரதியிடுங்கள்."
+      }
+    ]
+  },
+  'g12-ch7-ex7.4-q2': {
+    "target": "g12-ch7-ex7.4-q3",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        25,
+        29
+      ],
+      "ta": [
+        26,
+        30
+      ]
+    },
+    "check": {
+      "en": "At the centre, your polynomial and its first two derivatives should match the corresponding values of the sine function.",
+      "ta": "மையத்தில் உங்கள் பல்லுறுப்புக்கோவையும் அதன் முதல் இரு வகைக்கெழுக்களும் சைன் சார்பின் அதற்குரிய மதிப்புகளுடன் பொருந்த வேண்டும்."
+    },
+    "hints": [
+      {
+        "en": "Use the centre given in the question. Evaluate the function and its first two derivatives there.",
+        "ta": "வினாவில் கொடுத்த மைய மதிப்பைப் பயன்படுத்துங்கள். அங்கு சார்பையும் அதன் முதல் இரு வகைக்கெழுக்களையும் கணக்கிடுங்கள்."
+      },
+      {
+        "en": "Use powers of the difference from the centre. Divide the second-derivative coefficient by two factorial.",
+        "ta": "மையத்திலிருந்து உள்ள வித்தியாசத்தின் அடுக்குகளைப் பயன்படுத்துங்கள். இரண்டாம் வகைக்கெழுக் கெழுவை இரண்டு காரணியால் வகுங்கள்."
+      }
+    ]
+  },
+  'g12-ch8-ex8.4-q1-i': {
+    "target": "g12-ch8-ex8.4-q1-ii",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        79,
+        83
+      ],
+      "ta": [
+        83,
+        87
+      ]
+    },
+    "check": {
+      "en": "Check each derivative against the slope when varying only its own coordinate near the given point.",
+      "ta": "கொடுத்த புள்ளியின் அருகில் அந்தந்த ஆயத்தை மட்டும் மாற்றும்போது கிடைக்கும் சாய்வுடன் ஒவ்வொரு வகைக்கெழுவையும் ஒப்பிடுங்கள்."
+    },
+    "hints": [
+      {
+        "en": "To find the first partial derivative, hold the second variable constant. Reverse the roles for the other derivative.",
+        "ta": "முதல் பகுதி வகைக்கெழுவுக்கு இரண்டாம் மாறியை மாறிலியாகக் கொள்ளுங்கள். மற்ற வகைக்கெழுவுக்கு மாறிகளின் பங்குகளை மாற்றுங்கள்."
+      },
+      {
+        "en": "Differentiate the terms separately. Substitute both coordinates only after obtaining the derivative expressions.",
+        "ta": "உறுப்புகளைத் தனித்தனியாக வகையிடுங்கள். வகைக்கெழுக் கோவைகள் கிடைத்த பின்பே இரு ஆயங்களையும் பிரதியிடுங்கள்."
+      }
+    ]
+  },
+  'g12-ch8-ex8.4-q5-i': {
+    "target": "g12-ch8-ex8.4-q5-ii",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        79,
+        83
+      ],
+      "ta": [
+        83,
+        87
+      ]
+    },
+    "check": {
+      "en": "The two mixed derivatives should be equal. Both pure second derivatives should be negative wherever the logarithm is defined.",
+      "ta": "இரு கலப்புப் பகுதி வகைக்கெழுக்களும் சமமாக இருக்க வேண்டும். மடக்கை வரையறுக்கப்படும் இடங்களில் ஒரே மாறியைப் பொறுத்த இரண்டாம் வகைக்கெழுக்கள் இரண்டும் குறையாக இருக்க வேண்டும்."
+    },
+    "hints": [
+      {
+        "en": "The logarithm is defined where its linear argument is positive. Use the chain rule for each first partial derivative.",
+        "ta": "மடக்கையின் நேரிய உள்ளீடு மிகையாக இருக்கும்போது அது வரையறுக்கப்படுகிறது. ஒவ்வொரு முதல் பகுதி வகைக்கெழுவுக்கும் சங்கிலி விதியைப் பயன்படுத்துங்கள்."
+      },
+      {
+        "en": "Differentiate each reciprocal again. For the mixed derivative, multiply by the coefficient of the other variable before applying the negative sign.",
+        "ta": "ஒவ்வொரு பெருக்கல் நேர்மாறையும் மீண்டும் வகையிடுங்கள். கலப்புப் பகுதி வகைக்கெழுவுக்கு மற்ற மாறியின் கெழுவால் பெருக்கி எதிர்க்குறியை இடுங்கள்."
+      }
+    ]
   }
 });

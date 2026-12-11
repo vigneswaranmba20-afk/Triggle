@@ -38832,5 +38832,646 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch5-ex5.6-q1": {
+    "diagram": null,
+    "planEn": "Intersect the circle family with the vertical coordinate axis and use the condition for one point of contact.",
+    "checkEn": "The two parameter values both give circles of positive radius. Substitution of either parameter gives a double root for the vertical-axis intersection.",
+    "planTa": "வட்டத் தொகுதியைச் செங்குத்து ஆய அச்சுடன் வெட்டச் செய்து ஒரே தொடுபுள்ளிக்கான நிபந்தனையைப் பயன்படுத்துக.",
+    "checkTa": "இரு துணையலகு மதிப்புகளும் நேர்ம ஆரமுள்ள வட்டங்களைத் தருகின்றன. அவற்றில் எதைப் பிரதியிட்டாலும் செங்குத்து அச்சுச் சந்திப்புச் சமன்பாட்டில் இரட்டை மூலம் கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Set the discriminant of the axis-intersection equation to zero. Choice 1.",
+        "ta": "அச்சுச் சந்திப்புச் சமன்பாட்டின் மூலப்பண்புகாட்டியைப் பூச்சியமாக்குக. விடை 1.",
+        "math": [
+          "\\Delta=(3\\lambda-6)^2-4(9-19\\lambda)",
+          "y^2+(3\\lambda-6)y+9-19\\lambda=0",
+          "\\lambda(9\\lambda+40)=0",
+          "\\lambda\\in\\left\\{0,-\\dfrac{40}9\\right\\}"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q10": {
+    "diagram": null,
+    "planEn": "The two hyperbolas are conjugate and place their foci on perpendicular coordinate axes.",
+    "checkEn": "Both focus pairs are the same distance from the origin. The four foci form a square with perpendicular diagonals of equal length.",
+    "planTa": "இரு அதிபரவளையங்களும் இணை அதிபரவளையங்கள். அவற்றின் குவியங்கள் ஒன்றுக்கொன்று செங்குத்தான ஆய அச்சுகளில் உள்ளன.",
+    "checkTa": "இரு குவியச் சோடிகளும் ஆதியிலிருந்து ஒரே தொலைவில் உள்ளன. நான்கு குவியங்களும் சம நீளமுள்ள செங்குத்து மூலைவிட்டங்களைக் கொண்ட சதுரத்தை அமைக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use half the product of the focal diagonals. Choice 2.",
+        "ta": "குவிய மூலைவிட்டங்களின் பெருக்கற்பலனில் பாதியைப் பயன்படுத்துக. விடை 2.",
+        "math": [
+          "d_1=d_2=2c",
+          "c^2=a^2+b^2",
+          "2(a^2+b^2)"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q11": {
+    "diagram": null,
+    "planEn": "Use the two latus rectum endpoints to obtain the two parabola normals.",
+    "checkEn": "The two normals are reflections of one another across the horizontal axis. At the given centre their absolute distance numerators are both two.",
+    "planTa": "பரவளையத்தின் இரு செங்கோடுகளைக் காணச் செவ்வகலத்தின் இரு முனைகளைப் பயன்படுத்துக.",
+    "checkTa": "இரு செங்கோடுகளும் கிடைமட்ட அச்சைப் பொறுத்து ஒன்றுக்கொன்று எதிரொளிப்புகள். கொடுத்த மையத்தில் செங்குத்துத் தொலைவின் இரு தொகுதிகளின் தனிமதிப்பும் இரண்டு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Square the perpendicular distance from the circle centre to either tangent. Choice 1.",
+        "ta": "வட்ட மையத்திலிருந்து எந்தத் தொடுகோட்டிற்கான செங்குத்துத் தொலைவையும் வர்க்கப்படுத்துக. விடை 1.",
+        "math": [
+          "x+y-3=0",
+          "x-y-3=0",
+          "r=\\frac{|3-2-3|}{\\sqrt2}=\\frac2{\\sqrt2}",
+          "r^2=2"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q12": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2024",
+      "question": "4",
+      "marks": 1
+    },
+    "planEn": "Match the slope of the parameterized parabola normal to the slope of the given line.",
+    "checkEn": "At parameter one the contact point is three, six. Its coordinates add to nine, and the tangent slope there is one.",
+    "planTa": "துணையலகு வடிவிலுள்ள பரவளையச் செங்கோட்டின் சாய்வை கொடுத்த கோட்டின் சாய்வுடன் பொருத்துக.",
+    "checkTa": "துணையலகு ஒன்று எனில் தொடுபுள்ளி மூன்று, ஆறு. அவற்றின் கூடுதல் ஒன்பது. அங்குத் தொடுகோட்டின் சாய்வு ஒன்று.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute the fixed parameter into the normal intercept. Choice 4.",
+        "ta": "கிடைத்த துணையலகைச் செங்கோட்டின் வெட்டுத்துண்டில் பிரதியிடுக. விடை 4.",
+        "math": [
+          "y=-tx+a(2t+t^3)",
+          "y=-x+3(2+1)",
+          "k=9"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q13": {
+    "diagram": null,
+    "planEn": "The circumscribing ellipse passes through all four corners of the original axis-parallel rectangle.",
+    "checkEn": "The larger squared semiaxis is sixteen and the smaller is twelve. Their difference is four, so the focal distance is two.",
+    "planTa": "சுற்றியுள்ள நீள்வட்டம் மூல ஆய அச்சு இணைச் செவ்வகத்தின் நான்கு மூலைகளின் வழியாகச் செல்கிறது.",
+    "checkTa": "பெரிய அரை அச்சின் வர்க்கம் பதினாறு; சிறிய அரை அச்சின் வர்க்கம் பன்னிரண்டு. வேறுபாடு நான்கு. எனவே குவியத் தொலைவு இரண்டு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use a corner and the given vertical point to obtain the two semiaxes. Choice 3.",
+        "ta": "ஒரு மூலையையும் கொடுத்த செங்குத்துப் புள்ளியையும் பயன்படுத்தி இரு அரை அச்சுகளைக் காண்க. விடை 3.",
+        "math": [
+          "\\dfrac9{h^2}+\\dfrac4{16}=1",
+          "h^2=12",
+          "e^2=1-\\frac{12}{16}=\\frac14",
+          "e=\\dfrac12"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q16": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2026",
+      "question": "5",
+      "marks": 1
+    },
+    "planEn": "Use the origin to identify the moving circle’s radius, then apply the centre distance for external tangency.",
+    "checkEn": "A centre height of one quarter gives centre distance five quarters. That is the sum of the unit radius and the smaller radius.",
+    "planTa": "நகரும் வட்டத்தின் ஆரத்தைக் காண ஆதியைப் பயன்படுத்துக. பின்னர் வெளித்தொடுகைக்கான மையத் தொலைவைப் பயன்படுத்துக.",
+    "checkTa": "மைய உயரம் நான்கில் ஒன்று எனில் மையத் தொலைவு நான்கில் ஐந்து. அது அலகு ஆரத்திற்கும் சிறிய ஆரத்திற்கும் உள்ள கூடுதல்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Solve the centre-distance equation with a nonnegative radius. Choice 4.",
+        "ta": "குறையற்ற ஆரத்தைக் கொண்டு மையத் தொலைவுச் சமன்பாட்டைத் தீர்க்கவும். விடை 4.",
+        "math": [
+          "1+(1-y)^2=(1+|y|)^2",
+          "1-2y=2|y|",
+          "r=\\dfrac14"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q17": {
+    "diagram": null,
+    "planEn": "Use the focal separation and eccentricity to find both semiaxes.",
+    "checkEn": "The quadrilateral splits into four congruent right triangles. Each has legs five and four, giving the same total area.",
+    "planTa": "குவிய இடைத்தொலைவும் மையத்தொலைத்தகவும் கொண்டு இரு அரை அச்சுகளைக் காண்க.",
+    "checkTa": "நாற்கரம் நான்கு சர்வசமச் செங்கோண முக்கோணங்களாகப் பிரிகிறது. ஒவ்வொன்றின் செங்குத்துப் பக்கங்களும் ஐந்து, நான்கு. அவற்றின் பரப்புகளின் கூடுதல் அதே விடையைத் தருகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The full axes are the perpendicular diagonals of the quadrilateral. Choice 4.",
+        "ta": "முழு அச்சுகளே நாற்கரத்தின் செங்குத்து மூலைவிட்டங்கள். விடை 4.",
+        "math": [
+          "d_1=10,\\quad d_2=8",
+          "a=\\dfrac{3}{3/5}=5",
+          "b=\\sqrt{25-9}=4"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q18": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2023",
+      "question": "20",
+      "marks": 1
+    },
+    "planEn": "Scale the ellipse to the unit circle and account for the resulting area scale.",
+    "checkEn": "Corners with horizontal magnitude a over root two and vertical magnitude b over root two lie on the ellipse. Their rectangle attains the bound.",
+    "planTa": "நீள்வட்டத்தை அலகு வட்டமாக அளவுமாற்றி, பரப்புக்கான அளவுமாற்றக் காரணியைக் கவனிக்கவும்.",
+    "checkTa": "கிடைமட்ட ஆயத்தின் தனிமதிப்பு a வகுத்தல் இரண்டின் வர்க்கமூலம், செங்குத்து ஆயத்தின் தனிமதிப்பு b வகுத்தல் இரண்டின் வர்க்கமூலம் கொண்ட மூலைகள் நீள்வட்டத்தில் உள்ளன. அவற்றின் செவ்வகம் பரப்பின் மேல் எல்லையை அடைகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The maximum scaled area has perpendicular diameters as diagonals. Choice 1.",
+        "ta": "அளவுமாற்றத்திற்குப் பின் பெரும் பரப்புள்ள செவ்வகத்தின் மூலைவிட்டங்கள் செங்குத்து விட்டங்கள். விடை 1.",
+        "math": [
+          "S\\leq ab\\cdot\\dfrac{2\\cdot2}{2}",
+          "\\left(\\pm\\frac a{\\sqrt2},\\ \\pm\\frac b{\\sqrt2}\\right)",
+          "2ab"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q19": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2025",
+      "question": "18",
+      "marks": 1
+    },
+    "planEn": "Place the foci on the horizontal axis and the minor-axis endpoint on the vertical axis.",
+    "checkEn": "If each equal leg of the right-angle construction is one, the semimajor axis has length root two. The eccentricity is therefore its reciprocal.",
+    "planTa": "குவியங்களைக் கிடைமட்ட அச்சிலும் அரைக்குற்றச்சின் முனையைச் செங்குத்து அச்சிலும் அமைக்கவும்.",
+    "checkTa": "செங்கோண அமைப்பின் இரு சமப் பக்கங்களும் ஒன்று எனில் அரை நெட்டச்சின் நீளம் இரண்டின் வர்க்கமூலம். எனவே மையத்தொலைத்தகவு அதன் தலைகீழி.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the perpendicular vectors to relate the focal distance and the minor semiaxis. Choice 1.",
+        "ta": "குவியத் தொலைவுக்கும் அரைக்குற்றச்சுக்கும் உள்ள உறவைக் காண செங்குத்து வெக்டர்களைப் பயன்படுத்துக. விடை 1.",
+        "math": [
+          "b^2-c^2=0",
+          "a^2=b^2+c^2=2c^2",
+          "(c,-b)\\cdot(-c,-b)=b^2-c^2",
+          "e=\\dfrac1{\\sqrt2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q2": {
+    "diagram": null,
+    "planEn": "Read the conjugate-axis length and the full distance between the foci in terms of the semiaxis and focal distance.",
+    "checkEn": "The ratio of focal distance to transverse semiaxis is greater than one, as required. The latus rectum determines the overall size.",
+    "planTa": "துணையச்சின் நீளத்தையும் குவியங்களுக்கிடையேயான முழுத் தொலைவையும் அரை அச்சு, குவியத்தொலைவு ஆகியவற்றால் எழுதுக.",
+    "checkTa": "குவியத்தொலைவுக்கும் குறுக்கரையச்சுக்கும் உள்ள விகிதம் ஒன்றை விடப் பெரியது. செவ்வகலம் முழு அதிபரவளையத்தின் அளவை நிர்ணயிக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the hyperbola relation to obtain the eccentricity. Choice 3.",
+        "ta": "அதிபரவளைய உறவைப் பயன்படுத்தி மையத்தொலைத்தகவைக் காண்க. விடை 3.",
+        "math": [
+          "c^2=a^2+b^2",
+          "a^2=\\dfrac34c^2",
+          "2b=c",
+          "e=\\dfrac2{\\sqrt3}"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q20": {
+    "diagram": null,
+    "planEn": "Collect the vertical terms and complete the square before reading the semiaxes.",
+    "checkEn": "The squared semiaxes differ by one quarter, so the focal distance is one half. The semimajor axis is three halves, giving the stated ratio.",
+    "planTa": "அரை அச்சுகளைக் காணும் முன் செங்குத்து உறுப்புகளைத் தொகுத்து வர்க்க நிறைவு செய்க.",
+    "checkTa": "அரை அச்சுகளின் வர்க்க வேறுபாடு நான்கில் ஒன்று. எனவே குவியத் தொலைவு அரை. அரை நெட்டச்சு மூன்று அரைகள் என்பதால் கூறிய விகிதம் கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the larger squared semiaxis in the eccentricity formula. Choice 2.",
+        "ta": "மையத்தொலைத்தகவுச் சூத்திரத்தில் பெரிய அரை அச்சின் வர்க்கத்தைப் பயன்படுத்துக. விடை 2.",
+        "math": [
+          "(x-3)^2+\\dfrac89\\left(y-\\dfrac92\\right)^2=2",
+          "a^2=\\dfrac94,\\quad b^2=2",
+          "e^2=1-\\frac{2}{9/4}=\\frac19",
+          "e=\\dfrac13"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q21": {
+    "diagram": null,
+    "planEn": "Express the condition for a tangent through the moving point as a quadratic in the tangent parameter.",
+    "checkEn": "The point with coordinates minus one and zero gives tangent parameters one and minus one, whose slopes are perpendicular. The quadratic discriminant is positive everywhere on the stated line.",
+    "planTa": "நகரும் புள்ளி வழியாகச் செல்லும் தொடுகோட்டின் நிபந்தனையைத் துணையலகின் இருபடிச் சமன்பாடாக எழுதுக.",
+    "checkTa": "எதிர்ம ஒன்று மற்றும் பூச்சியம் ஆயங்களைக் கொண்ட புள்ளி, ஒன்று மற்றும் எதிர்ம ஒன்று என்ற துணையலகுகளைத் தருகிறது. அவற்றின் சாய்வுகள் செங்குத்தானவை. கூறிய கோட்டில் எங்கும் இருபடிச் சமன்பாட்டின் மூலப்பண்புகாட்டி நேர்மம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Perpendicular tangent slopes give a parameter product of minus one. Choice 2.",
+        "ta": "செங்குத்துத் தொடுகோட்டுச் சாய்வுகளுக்கு துணையலகுகளின் பெருக்கற்பலன் எதிர்ம ஒன்று. விடை 2.",
+        "math": [
+          "ty=x+t^2",
+          "t^2-yt+x=0",
+          "x=t_1t_2=-1",
+          "y^2+4>0\\quad\\text{when }x=-1",
+          "x=-1"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q22": {
+    "diagram": null,
+    "planEn": "Tangency fixes the horizontal coordinate of the centre. Equate its two squared radius distances.",
+    "checkEn": "The resulting point is two units to the right of the centre. The known point is two units to its left.",
+    "planTa": "தொடுகை மையத்தின் கிடைமட்ட ஆயத்தை நிர்ணயிக்கிறது. இரண்டு ஆரத் தொலைவுகளின் வர்க்கங்களைச் சமமாக்குக.",
+    "checkTa": "கிடைத்த புள்ளி மையத்திலிருந்து வலப்புறம் இரண்டு அலகுகள் தொலைவில் உள்ளது. தெரிந்த புள்ளி இடப்புறம் இரண்டு அலகுகள் தொலைவில் உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Reflect the known point in the circle centre. Choice 3.",
+        "ta": "தெரிந்த புள்ளியை வட்ட மையத்தில் எதிரொளிக்கவும். விடை 3.",
+        "math": [
+          "4+(k+2)^2=k^2",
+          "k=-2,\\quad r=2",
+          "(5,-2)"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q23": {
+    "diagram": null,
+    "planEn": "Use the focus–directrix definition and read the fixed distance ratio.",
+    "checkEn": "Squaring the distance relation gives positive squared-coordinate terms with unequal coefficients, which also verifies the conic type.",
+    "planTa": "குவியம், இயக்குவரை வரையறையைப் பயன்படுத்தி மாறாத தொலைவு விகிதத்தைக் காண்க.",
+    "checkTa": "தொலைவு உறவை வர்க்கப்படுத்தினால் வெவ்வேறு நேர்மக் கெழுக்களைக் கொண்ட ஆய வர்க்க உறுப்புகள் கிடைக்கின்றன. இதுவும் வளைவரையின் வகையை உறுதிப்படுத்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "An eccentricity strictly between zero and one produces an ellipse. Choice 3.",
+        "ta": "பூச்சியத்திற்கும் ஒன்றுக்கும் இடைப்பட்ட மையத்தொலைத்தகவு நீள்வட்டத்தைத் தருகிறது. விடை 3.",
+        "math": [
+          "e=\\dfrac23,\\quad 0<e<1",
+          "\\frac59x^2+y^2=5"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q24": {
+    "diagram": null,
+    "planEn": "Normalize the hyperbola and apply the tangent condition for the given intercept.",
+    "checkEn": "The two slopes are opposites. Their product is minus four and their sum is zero, consistent with the given monic quadratic.",
+    "planTa": "அதிபரவளையத்தைத் திட்ட வடிவுக்கு மாற்றிக் கொடுத்த வெட்டுத்துண்டுக்குரிய தொடுகோட்டு நிபந்தனையைப் பயன்படுத்துக.",
+    "checkTa": "இரு சாய்வுகளும் ஒன்றுக்கொன்று எதிர்மங்கள். அவற்றின் பெருக்கற்பலன் எதிர்ம நான்கு, கூடுதல் பூச்சியம். இவை தலைமைக்கெழு ஒன்று கொண்ட கொடுத்த இருபடிக்கோவையுடன் பொருந்துகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the two slopes and use the sum of the quadratic roots. Choice 3.",
+        "ta": "இரு சாய்வுகளைக் கண்டு இருபடிச் சமன்பாட்டின் மூலக் கூடுதலைப் பயன்படுத்துக. விடை 3.",
+        "math": [
+          "\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1",
+          "20=9m^2-16",
+          "m=\\pm2",
+          "a+b=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q25": {
+    "diagram": null,
+    "planEn": "Find the centre from the linear coefficients and use it as the midpoint of the diameter.",
+    "checkEn": "The horizontal coordinates eleven and minus three average to four. The vertical coordinates are both two.",
+    "planTa": "நேரிய கெழுக்களிலிருந்து மையத்தைக் கண்டு அதை விட்டத்தின் நடுப்புள்ளியாகப் பயன்படுத்துக.",
+    "checkTa": "பதினொன்று, எதிர்ம மூன்று ஆகிய கிடைமட்ட ஆயங்களின் சராசரி நான்கு. இரு செங்குத்து ஆயங்களும் இரண்டு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Reflect the known endpoint through the centre. Choice 2.",
+        "ta": "தெரிந்த முனையை மையம் வழியாக எதிரொளிக்கவும். விடை 2.",
+        "math": [
+          "C=(4,2)",
+          "(2\\cdot4-11,\\ 2\\cdot2-2)=(-3,2)"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q3": {
+    "diagram": null,
+    "planEn": "Find the circle centre and radius. Compare the radius with the perpendicular distance to the given line.",
+    "checkEn": "At either limiting parameter the perpendicular distance equals the radius, so the two endpoints of the parameter interval are excluded.",
+    "planTa": "வட்ட மையத்தையும் ஆரத்தையும் காண்க. கொடுக்கப்பட்ட கோட்டுக்கான செங்குத்துத் தொலைவை ஆரத்துடன் ஒப்பிடுக.",
+    "checkTa": "அளபுருவின் இரு எல்லை மதிப்புகளிலும் செங்குத்துத் தொலைவு ஆரத்திற்குச் சமமாகும். எனவே அளபுரு இடைவெளியின் இரு முனைகளும் சேராது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "A secant needs a strictly smaller distance than the radius. Choice 4.",
+        "ta": "இரு புள்ளிகளில் வெட்டும் கோட்டின் தொலைவு ஆரத்தைவிடக் கண்டிப்பாகக் குறைவு. விடை 4.",
+        "math": [
+          "(x-2)^2+(y-4)^2=25",
+          "\\dfrac{|m+10|}{5}<5",
+          "3(2)-4(4)-m=-10-m",
+          "-35<m<15"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q4": {
+    "diagram": null,
+    "planEn": "The contact point places the centre directly above or below it. Equate its distances to the two given points.",
+    "checkEn": "The centre has horizontal coordinate one. Its distance to the contact point and to the other given point is five thirds.",
+    "planTa": "தொடுபுள்ளிக்கு நேரே மேலோ கீழோ மையம் அமையும். கொடுத்த இரு புள்ளிகளுக்கான மையத் தொலைவுகளைச் சமமாக்குக.",
+    "checkTa": "மையத்தின் கிடைமட்ட ஆயம் ஒன்று. தொடுபுள்ளிக்கும் கொடுத்த மற்றொரு புள்ளிக்கும் மையத்திலிருந்து உள்ள தொலைவு மூன்றில் ஐந்து.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Solve for the centre height and double the radius. Choice 3.",
+        "ta": "மைய உயரத்தைக் கண்டு ஆரத்தை இரட்டிப்பாக்குக. விடை 3.",
+        "math": [
+          "1+(3-k)^2=k^2",
+          "k=\\dfrac53",
+          "D=\\dfrac{10}{3}"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q5": {
+    "diagram": null,
+    "historical": {
+      "session": "June 2025",
+      "question": "5",
+      "marks": 1
+    },
+    "planEn": "Equal squared-variable coefficients make the given equation a circle.",
+    "checkEn": "The completed-square equation has centre with coordinates minus two and three. Its squared radius is ten.",
+    "planTa": "வர்க்க மாறிகளின் கெழுக்கள் சமமாக இருப்பதால் கொடுத்த சமன்பாடு ஒரு வட்டமாக அமைகிறது.",
+    "checkTa": "வர்க்க நிறைவு வடிவில் மைய ஆயங்கள் எதிர்ம இரண்டு மற்றும் மூன்று. ஆரத்தின் வர்க்கம் பத்து.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the coefficient, complete the squares, and take the positive radius. Choice 3.",
+        "ta": "கெழுவைக் கண்டு வர்க்க நிறைவு செய்து நேர்ம ஆரத்தைத் தேர்ந்தெடுக்கவும். விடை 3.",
+        "math": [
+          "x^2+y^2+4x-6y+3=0",
+          "(x+2)^2+(y-3)^2=10",
+          "r=\\sqrt{10}"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q7": {
+    "diagram": null,
+    "planEn": "Find the circle centre, then preserve the slope of the given line.",
+    "checkEn": "The resulting line has the same normal vector direction as the given parallel line. Its left side evaluates to three at the circle centre.",
+    "planTa": "வட்ட மையத்தைக் கண்டு கொடுக்கப்பட்ட நேர்க்கோட்டின் சாய்வையே பயன்படுத்துக.",
+    "checkTa": "கிடைத்த கோடும் கொடுத்த இணைகோடும் ஒரே செங்குத்து வெக்டர் திசையைக் கொண்டுள்ளன. வட்ட மையத்தைப் பிரதியிட்டால் இடப்பக்க மதிப்பு மூன்று.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The requested normal passes through the circle centre. Choice 1.",
+        "ta": "கேட்கப்பட்ட செங்கோடு வட்ட மையம் வழியாகச் செல்கிறது. விடை 1.",
+        "math": [
+          "C=(1,1)",
+          "(x-1)^2+(y-1)^2=1",
+          "x+2y=1+2(1)",
+          "x+2y=3"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q8": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2024",
+      "question": "3",
+      "marks": 1
+    },
+    "planEn": "Normalize the ellipse equation and read the horizontal semimajor axis.",
+    "checkEn": "The two distances are five each at the upper vertex, using the given foci and vertical semiaxis of four.",
+    "planTa": "நீள்வட்டச் சமன்பாட்டைத் திட்ட வடிவுக்கு மாற்றிக் கிடைமட்ட அரை நெட்டச்சைக் காண்க.",
+    "checkTa": "கொடுத்த குவியங்களையும் நான்கு நீளமுள்ள செங்குத்து அரை அச்சையும் பயன்படுத்தினால் மேல் முனையில் இரு குவியத் தொலைவுகளும் தலா ஐந்து.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The focal-distance sum is twice the semimajor axis. Choice 3.",
+        "ta": "குவியத் தொலைவுகளின் கூடுதல் அரை நெட்டச்சின் இருமடங்கு. விடை 3.",
+        "math": [
+          "\\dfrac{x^2}{25}+\\dfrac{y^2}{16}=1",
+          "a=5,\\quad c=3",
+          "PF_1+PF_2=10"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.6-q9": {
+    "diagram": null,
+    "planEn": "The two diameter lines meet at the centre. Find their intersection before using the given point.",
+    "checkEn": "The horizontal and vertical differences from the centre to the given point have magnitudes two and four, so their squared sum is twenty.",
+    "planTa": "இரு விட்டக் கோடுகளும் மையத்தில் சந்திக்கின்றன. கொடுத்த புள்ளியைப் பயன்படுத்தும் முன் அவற்றின் சந்திப்பைக் காண்க.",
+    "checkTa": "மையத்திற்கும் கொடுத்த புள்ளிக்கும் இடையேயான கிடைமட்ட, செங்குத்து வேறுபாடுகளின் தனிமதிப்புகள் இரண்டு, நான்கு. அவற்றின் வர்க்கங்களின் கூடுதல் இருபது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Measure the distance from the centre to the stated point. Choice 2.",
+        "ta": "மையத்திலிருந்து கொடுக்கப்பட்ட புள்ளிக்கான தொலைவைக் காண்க. விடை 2.",
+        "math": [
+          "C=(8,-2)",
+          "r^2=(6-8)^2+(2+2)^2=20",
+          "r=2\\sqrt5"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.7-q1-i": {
+    "diagram": null,
+    "planEn": "The right sides all vanish. A dependency between the coefficient rows therefore persists in the augmented matrix.",
+    "checkEn": "Every real parameter gives a solution. The third equation is satisfied because it is three times the first minus the second.",
+    "planTa": "அனைத்து வலப்பக்கங்களும் பூச்சியம். ஆகவே கெழு நிரைகளுக்கிடையிலான சார்பு விரிவுபடுத்தப்பட்ட அணியிலும் பொருந்துகிறது.",
+    "checkTa": "ஒவ்வொரு மெய் அளபுரு மதிப்பும் ஒரு தீர்வைத் தருகிறது. மூன்றாம் சமன்பாடு முதலாம் சமன்பாட்டின் மும்மடங்கிலிருந்து இரண்டாமதைக் கழித்தது என்பதால் அதுவும் நிறைவடைகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use a row dependency and a nonzero minor to determine the rank.",
+        "ta": "நிரைச் சார்பையும் பூச்சியமற்ற சிற்றணிக்கோவையையும் கொண்டு தரத்தைக் காண்க.",
+        "math": [
+          "\\begin{bmatrix}3&2&7\\\\4&-3&-2\\\\5&9&23\\end{bmatrix}",
+          "R_3=3R_1-R_2",
+          "\\begin{vmatrix}3&2\\\\4&-3\\end{vmatrix}=-17\\ne0",
+          "\\rho(A)=\\rho([A\\mid O])=2<3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Choose the free variable and eliminate the second unknown.",
+        "ta": "கட்டற்ற மாறியைத் தேர்ந்தெடுத்து இரண்டாம் மாறியை நீக்குக.",
+        "math": [
+          "z=t,\\quad t\\in\\mathbb R",
+          "3x+2y=-7t",
+          "4x-3y=2t",
+          "17x=-17t"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute back to obtain the entire solution family.",
+        "ta": "பின்னோக்கிப் பிரதியிட்டு முழுத் தீர்வுக் குடும்பத்தையும் பெறுக.",
+        "math": [
+          "(x,y,z)=(-t,-2t,t)"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.7-q1-ii": {
+    "diagram": null,
+    "planEn": "The zero vector always solves a homogeneous system. The determinant determines whether a second solution is possible.",
+    "checkEn": "There are three pivots for three unknowns. Hence the zero vector is the only solution.",
+    "planTa": "சமப்படித்தான தொகுப்பிற்கு பூச்சிய வெக்டர் எப்போதும் தீர்வு. வேறொரு தீர்வு சாத்தியமா என்பதை அணிக்கோவை தீர்மானிக்கிறது.",
+    "checkTa": "மூன்று மாறிகளுக்கு மூன்று முதன்மை உறுப்புகள் உள்ளன. எனவே பூச்சிய வெக்டரே ஒரே தீர்வு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Evaluate the coefficient determinant.",
+        "ta": "கெழு அணிக்கோவையைக் கணக்கிடுக.",
+        "math": [
+          "\\begin{bmatrix}2&3&-1\\\\1&-1&-2\\\\3&1&3\\end{bmatrix}",
+          "\\det A=-2-27-4=-33\\ne0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the nonzero determinant to obtain full rank.",
+        "ta": "பூச்சியமற்ற அணிக்கோவையால் முழுத் தரத்தை உறுதி செய்க.",
+        "math": [
+          "\\rho(A)=\\rho([A\\mid O])=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the unique solution of the homogeneous system.",
+        "ta": "சமப்படித்தான தொகுப்பின் ஒரே தீர்வை எழுதுக.",
+        "math": [
+          "(x,y,z)=(0,0,0)"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.7-q2-i": {
+    "diagram": null,
+    "planEn": "The zero vector solves the system for every parameter. The English question and both answer keys identify when this is the unique solution.",
+    "checkEn": "The coefficient matrix has full rank except at the determinant zero. This gives the unique-solution condition in the printed answers.",
+    "planTa": "எந்த அளபுரு மதிப்பிலும் பூச்சிய வெக்டர் தொகுப்பிற்குத் தீர்வாகும். ஆங்கில வினாவும் இரு விடைக்குறிப்புகளும் அது எப்போது ஒரே தீர்வாக அமைகிறது என்பதைக் குறிக்கின்றன.",
+    "checkTa": "அணிக்கோவை பூச்சியமாகும் மதிப்பைத் தவிர கெழு அணி முழுத் தரம் கொண்டது. இதுவே விடைக்குறிப்பில் உள்ள ஒரே தீர்வுக்கான நிபந்தனை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the determinant in terms of the parameter.",
+        "ta": "அளபுருவின் மூலம் அணிக்கோவையைக் காண்க.",
+        "math": [
+          "\\begin{bmatrix}1&1&3\\\\4&3&\\lambda\\\\2&1&2\\end{bmatrix}",
+          "\\det A=\\lambda-8"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find when the zero solution is unique.",
+        "ta": "பூச்சியத் தீர்வு எப்போது தனித்ததாக அமையும் என்பதைக் காண்க.",
+        "math": [
+          "\\lambda\\ne8",
+          "(x,y,z)=(0,0,0)"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.7-q2-ii": {
+    "diagram": null,
+    "planEn": "In a square homogeneous system a nonzero solution requires a singular coefficient matrix. Verify the determinant zero by producing a nonzero witness.",
+    "checkEn": "At eight the proposed witness makes all three original left sides zero. The nonzero minor also confirms a one-dimensional solution space.",
+    "planTa": "சதுரச் சமப்படித்தான தொகுப்பில் பூச்சியமற்ற தீர்வு இருக்கக் கெழு அணியின் அணிக்கோவை பூச்சியமாக வேண்டும். பூச்சியமற்ற ஒரு தீர்வைக் கொண்டு அந்த மதிப்பைச் சரிபார்க்கவும்.",
+    "checkTa": "எட்டில் காட்டிய தீர்வைப் பிரதியிட மூன்று மூல இடப்பக்கங்களும் பூச்சியமாகின்றன. பூச்சியமற்ற சிற்றணிக்கோவை தீர்வுவெளியின் பரிமாணம் ஒன்று என்பதையும் காட்டுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Set the determinant to zero for a non-trivial solution.",
+        "ta": "வெளிப்படையற்ற தீர்வுக்கு அணிக்கோவையைப் பூச்சியமாக்குக.",
+        "math": [
+          "\\begin{bmatrix}1&1&3\\\\4&3&\\lambda\\\\2&1&2\\end{bmatrix}",
+          "\\det A=\\lambda-8"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At the determinant zero, verify that two rows remain independent.",
+        "ta": "அணிக்கோவை பூச்சியமாகும் மதிப்பில் இரு நிரைகள் சார்பற்றவை என்பதை உறுதி செய்க.",
+        "math": [
+          "\\lambda=8",
+          "\\begin{vmatrix}1&1\\\\4&3\\end{vmatrix}=-1\\ne0",
+          "\\rho(A)=2<3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Exhibit a nonzero solution to confirm the parameter value.",
+        "ta": "அளபுரு மதிப்பை உறுதிப்படுத்த பூச்சியமற்ற ஒரு தீர்வைத் தருக.",
+        "math": [
+          "(x,y,z)=(1,-4,1)"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.7-q3": {
+    "diagram": null,
+    "planEn": "Assign one coefficient to each of the four printed compounds. Count carbon, hydrogen and oxygen separately.",
+    "checkEn": "Both sides then have four carbon atoms, twelve hydrogen atoms and fourteen oxygen atoms. The four coefficients have no common divisor greater than one.",
+    "planTa": "கொடுக்கப்பட்ட நான்கு சேர்மங்களுக்கும் ஒவ்வொரு குணகத்தை ஒதுக்குக. கார்பன், ஹைட்ரஜன், ஆக்சிஜன் அணுக்களைத் தனித்தனியே எண்ணுக.",
+    "checkTa": "இரு பக்கங்களிலும் நான்கு கார்பன், பன்னிரண்டு ஹைட்ரஜன், பதினான்கு ஆக்சிஜன் அணுக்கள் உள்ளன. நான்கு குணகங்களுக்கும் ஒன்றைவிடப் பெரிய பொதுவகுத்தி இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the conservation equations in the printed compound order.",
+        "ta": "கொடுத்த சேர்மங்களின் வரிசையில் அணுக்கள் சமமாகும் சமன்பாடுகளை எழுதுக.",
+        "math": [
+          "2a=d",
+          "6a=2c",
+          "2b=c+2d"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use Gaussian elimination to obtain an echelon system.",
+        "ta": "காஸ்ஸியன் நீக்கல் முறையில் ஏறுபடி வடிவத்தைக் காண்க.",
+        "math": [
+          "\\left[\\begin{array}{rrrr|r}2&0&0&-1&0\\\\6&0&-2&0&0\\\\0&2&-1&-2&0\\end{array}\\right]",
+          "\\begin{gathered}R_2\\leftarrow R_2-3R_1\\\\R_2\\leftrightarrow R_3\\end{gathered}",
+          "\\left[\\begin{array}{rrrr|r}2&0&0&-1&0\\\\0&2&-1&-2&0\\\\0&0&-2&3&0\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Express the coefficients and choose the smallest positive integer scale.",
+        "ta": "குணகங்களை எழுதி மிகச் சிறிய நேர்ம முழு எண் மடங்கைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "a=\\dfrac d2",
+          "c=\\dfrac{3d}{2}",
+          "b=\\dfrac{7d}{4}",
+          "d=4\\ \\Longrightarrow\\ (a,b,c,d)=(2,7,6,4)"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Write the balanced chemical equation.",
+        "ta": "சமநிலைப்படுத்திய வேதிச் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "2\\mathrm{C_2H_6}+7\\mathrm{O_2}\\longrightarrow6\\mathrm{H_2O}+4\\mathrm{CO_2}"
+        ]
+      }
+    ]
   }
 };

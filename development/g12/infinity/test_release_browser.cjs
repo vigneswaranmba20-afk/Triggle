@@ -300,12 +300,12 @@ async function check(base, engine) {
         }
       }
       if (!fusion.length) {
-        assert.equal(passages, 50, language + ' authored lesson passages');
+        assert.equal(passages, 68, language + ' authored lesson passages');
         assert.equal(workedSteps, 38, language + ' authored worked steps');
       }
       assert.equal(scenes, 34 - concepts.filter(entry => entry.scene && fusionRoutes.has(routeFor(entry))).length);
-      assert.equal(data.items.length, 143);
-      assert.equal(checked.size, 143);
+      assert.equal(data.items.length, 146);
+      assert.equal(checked.size, 146);
       const heldLinks = new Set();
       for (let chapter = 1; chapter <= 12; chapter++) {
         const practiceRoute = 'practice/' + chapter;
@@ -359,7 +359,7 @@ async function check(base, engine) {
         assert.equal(await page.locator('main video').count(), 0, route);
       }
       assert.deepEqual(errors, []);
-      console.log(`PASS ${engine.name()} ${language} · ${base.origin} · 12 chapter concept indexes, 53 concept routes, ${scenes} scenes, 143 MCQ answers, 12 full chapter banks, Exam and ${data.textbookHolds.length} held links`);
+      console.log(`PASS ${engine.name()} ${language} · ${base.origin} · 12 chapter concept indexes, 53 concept routes, ${scenes} scenes, 146 MCQ answers, 12 full chapter banks, Exam and ${data.textbookHolds.length} held links`);
       await page.close();
     }
   } finally {
