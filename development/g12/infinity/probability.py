@@ -10,8 +10,10 @@ MASS = lesson(
      "சமவாய்ப்பு மாறி ஒவ்வொரு விளைவுக்கும் ஓர் எண்ணை ஒதுக்குகிறது. ஓர் எண்ணின் நிகழ்தகவை அறிய அந்த எண்ணைத் தரும் எல்லா விளைவுகளின் நிகழ்தகவுகளையும் கூட்டுக."),
     [r"p(x)=P(X=x),\quad p(x)\ge 0,\quad \sum_x p(x)=1",
      r"F(t)=P(X\le t)=\sum_{x\le t}p(x)"],
-    ("The grouped events are mutually exclusive and exhaust the sample space. That is why their probabilities sum to one. The cumulative distribution is a right-continuous step function. Each jump equals the mass at that value.",
-     "தொகுக்கப்பட்ட நிகழ்ச்சிகள் ஒன்றையொன்று விலக்குகின்றன. அவை கூறுவெளி முழுவதையும் உள்ளடக்குகின்றன. அதனால் அவற்றின் நிகழ்தகவுகளின் கூடுதல் ஒன்று. திரள் பரவல் வலப்புறத் தொடர்ச்சியுள்ள படிச் சார்பு. ஒவ்வொரு தாவலின் உயரமும் அப்புள்ளியின் நிறை."),
+    ("The grouped events are mutually exclusive and exhaust the sample space. That is why their probabilities sum to one. The cumulative distribution is a right-continuous step function. Each jump equals the mass at that value."
+     r" A discrete random variable has a finite or countably infinite set of possible values. For example, the number of heads in two tosses can only be «0,1,2». A continuous random variable with a density assigns probabilities to intervals by integrating the density.",
+     "தொகுக்கப்பட்ட நிகழ்ச்சிகள் ஒன்றையொன்று விலக்குகின்றன. அவை கூறுவெளி முழுவதையும் உள்ளடக்குகின்றன. அதனால் அவற்றின் நிகழ்தகவுகளின் கூடுதல் ஒன்று. திரள் பரவல் வலப்புறத் தொடர்ச்சியுள்ள படிச் சார்பு. ஒவ்வொரு தாவலின் உயரமும் அப்புள்ளியின் நிறை."
+     r" தனிநிலை சமவாய்ப்பு மாறியின் சாத்தியமான மதிப்புகள் முடிவுறு அல்லது எண்ணத்தக்க முடிவிலி கணமாக அமையும். எடுத்துக்காட்டாக, இரு சுண்டல்களில் தலைகளின் எண்ணிக்கை «0,1,2» ஆகிய மதிப்புகளில் ஒன்றாக மட்டுமே இருக்கும். அடர்த்திச் சார்பு கொண்ட தொடர் சமவாய்ப்பு மாறியில் இடைவெளிகளின் நிகழ்தகவு அடர்த்தியைத் தொகையிடுவதால் கிடைக்கும்."),
     (r"For two independent fair tosses, the number of heads gives masses «\tfrac{1}{4},\tfrac{1}{2},\tfrac{1}{4}» at «0,1,2». Thus «F(1)=\tfrac{3}{4}» since it includes both 0 and 1.",
      r"ஒன்றையொன்று சாராத இரு சமவாய்ப்பு நாணயச் சுண்டல்களில் தலைகளின் எண்ணிக்கை «0,1,2»-க்கு நிறைகள் «\tfrac{1}{4},\tfrac{1}{2},\tfrac{1}{4}». எனவே 0, 1 இரண்டும் சேர்ந்து «F(1)=\tfrac{3}{4}»."),
     ("Several outcomes can give the same number. In the two-toss case, HT and TH both contribute to mass at 1 and must both be counted.",

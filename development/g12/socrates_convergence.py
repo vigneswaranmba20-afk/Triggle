@@ -66,6 +66,8 @@ def compile_candidate(saved, fresh, raw, rows, inputs, repo, allow_review=False,
               'review_required_formulas': pending, 'diagram_drafts': sorted(drafts),
               'independent_source_to_claim_mapping_review_required': True,
               'human_editorial_and_hosted_validation_required': True}
+    if 'assessmentHolds' in plan:
+        report['assessmentHolds'] = plan['assessmentHolds']
     return candidate, report, drafts
 
 

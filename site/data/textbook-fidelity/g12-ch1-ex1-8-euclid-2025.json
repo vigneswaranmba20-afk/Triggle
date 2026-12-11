@@ -8,7 +8,7 @@
   },
   "chapter": 1,
   "exercise": "1.8",
-  "sourceReview": "Partial exercise record. Q1 and Q22 compared with both question page images and the paired printed keys (EN printed 283/PDF 291, TA printed 311/PDF 319).",
+  "sourceReview": "All 25 stems and four printed choices compared with both registered 2025 Volume 1 question-page images and paired answer keys (EN printed 283/PDF 291, TA printed 311/PDF 319).",
   "questions": {
     "1": {
       "enPage": 48,
@@ -24,7 +24,946 @@
         "en": 2,
         "ta": 2
       },
-      "sourceDiscrepancy": "The printed premise is a conditional. Option 2 follows if the equality is intended as an identity in A. The equality for one fixed matrix does not determine its order."
+      "sourceDiscrepancy": "The printed premise is a conditional. Option 2 follows if the equality is intended as an identity in A. The equality for one fixed matrix does not determine its order.",
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "4"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "5"
+          ]
+        }
+      ],
+      "assessmentHold": [
+        "en",
+        "ta"
+      ]
+    },
+    "2": {
+      "enPage": 48,
+      "taPage": 53,
+      "prompt": [
+        {
+          "en": "If «A» is a «3\\times3» non-singular matrix such that «AA^T=A^TA» and «B=A^{-1}A^T», then «BB^T=»",
+          "ta": "«A» என்ற «3\\times3» பூச்சியமற்றக் கோவை அணிக்கு «AA^T=A^TA» மற்றும் «B=A^{-1}A^T» என்றவாறு இருப்பின், «BB^T=»",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "A"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "B"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "I_3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "B^T"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 3,
+        "ta": 3
+      }
+    },
+    "3": {
+      "enPage": 48,
+      "taPage": 53,
+      "prompt": [
+        {
+          "en": "If «A=\\begin{bmatrix}3&5\\\\1&2\\end{bmatrix}», «B=\\operatorname{adj} A» and «C=3A», then «\\frac{|\\operatorname{adj} B|}{|C|}=»",
+          "ta": "«A=\\begin{bmatrix}3&5\\\\1&2\\end{bmatrix}», «B=\\operatorname{adj} A» மற்றும் «C=3A» எனில், «\\frac{|\\operatorname{adj} B|}{|C|}=»",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\frac13"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\frac19"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\frac14"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 2,
+        "ta": 2
+      }
+    },
+    "4": {
+      "enPage": 48,
+      "taPage": 53,
+      "prompt": [
+        {
+          "en": "If «A\\begin{bmatrix}1&-2\\\\1&4\\end{bmatrix}=\\begin{bmatrix}6&0\\\\0&6\\end{bmatrix}», then «A=»",
+          "ta": "«A\\begin{bmatrix}1&-2\\\\1&4\\end{bmatrix}=\\begin{bmatrix}6&0\\\\0&6\\end{bmatrix}» எனில், «A=»",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}1&-2\\\\1&4\\end{bmatrix}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}1&2\\\\-1&4\\end{bmatrix}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}4&2\\\\-1&1\\end{bmatrix}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}4&-1\\\\2&1\\end{bmatrix}"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 3,
+        "ta": 3
+      }
+    },
+    "5": {
+      "enPage": 48,
+      "taPage": 54,
+      "prompt": [
+        {
+          "en": "If «A=\\begin{bmatrix}7&3\\\\4&2\\end{bmatrix}», then «9I_2-A=»",
+          "ta": "«A=\\begin{bmatrix}7&3\\\\4&2\\end{bmatrix}» எனில், «9I_2-A=»",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "A^{-1}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\frac{A^{-1}}{2}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "3A^{-1}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2A^{-1}"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 4,
+        "ta": 4
+      }
+    },
+    "6": {
+      "enPage": 48,
+      "taPage": 54,
+      "prompt": [
+        {
+          "en": "If «A=\\begin{bmatrix}2&0\\\\1&5\\end{bmatrix}» and «B=\\begin{bmatrix}1&4\\\\2&0\\end{bmatrix}» then «|\\operatorname{adj}(AB)|=»",
+          "ta": "«A=\\begin{bmatrix}2&0\\\\1&5\\end{bmatrix}» மற்றும் «B=\\begin{bmatrix}1&4\\\\2&0\\end{bmatrix}» எனில், «|\\operatorname{adj}(AB)|=»",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-40"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-80"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-60"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-20"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 2,
+        "ta": 2
+      }
+    },
+    "7": {
+      "enPage": 48,
+      "taPage": 54,
+      "prompt": [
+        {
+          "en": "If «P=\\begin{bmatrix}1&x&0\\\\1&3&0\\\\2&4&-2\\end{bmatrix}» is the adjoint of «3\\times3» matrix «A» and «|A|=4», then «x» is",
+          "ta": "«P=\\begin{bmatrix}1&x&0\\\\1&3&0\\\\2&4&-2\\end{bmatrix}» என்பது «3\\times3» வரிசையுடைய அணி «A»-ன் சேர்ப்பு அணி மற்றும் «|A|=4» எனில், «x» ஆனது",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "15"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "12"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "14"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "11"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 4,
+        "ta": 4
+      }
+    },
+    "8": {
+      "enPage": 48,
+      "taPage": 54,
+      "prompt": [
+        {
+          "en": "If «A=\\begin{bmatrix}3&1&-1\\\\2&-2&0\\\\1&2&-1\\end{bmatrix}» and «A^{-1}=\\begin{bmatrix}a_{11}&a_{12}&a_{13}\\\\a_{21}&a_{22}&a_{23}\\\\a_{31}&a_{32}&a_{33}\\end{bmatrix}» then the value of «a_{23}» is",
+          "ta": "«A=\\begin{bmatrix}3&1&-1\\\\2&-2&0\\\\1&2&-1\\end{bmatrix}» மற்றும் «A^{-1}=\\begin{bmatrix}a_{11}&a_{12}&a_{13}\\\\a_{21}&a_{22}&a_{23}\\\\a_{31}&a_{32}&a_{33}\\end{bmatrix}» எனில், «a_{23}»-ன் மதிப்பானது",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-1"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 4,
+        "ta": 4
+      }
+    },
+    "9": {
+      "enPage": 48,
+      "taPage": 54,
+      "prompt": [
+        {
+          "en": "If «A,B» and «C» are invertible matrices of some order, then which one of the following is not true?",
+          "ta": "«A,B» மற்றும் «C» என்பன நேர்மாறு காணத்தக்கவாறு ஏதேனுமொரு வரிசையில் இருப்பின் பின்வருவனவற்றில் எது உண்மையல்ல?",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\operatorname{adj} A=|A|A^{-1}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\operatorname{adj}(AB)=(\\operatorname{adj} A)(\\operatorname{adj} B)"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\det(A^{-1})=(\\det A)^{-1}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(ABC)^{-1}=C^{-1}B^{-1}A^{-1}"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 2,
+        "ta": 2
+      }
+    },
+    "10": {
+      "enPage": 48,
+      "taPage": 54,
+      "prompt": [
+        {
+          "en": "If «(AB)^{-1}=\\begin{bmatrix}12&-17\\\\-19&27\\end{bmatrix}» and «A^{-1}=\\begin{bmatrix}1&-1\\\\-2&3\\end{bmatrix}», then «B^{-1}=»",
+          "ta": "«(AB)^{-1}=\\begin{bmatrix}12&-17\\\\-19&27\\end{bmatrix}» மற்றும் «A^{-1}=\\begin{bmatrix}1&-1\\\\-2&3\\end{bmatrix}» எனில், «B^{-1}=»",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}2&-5\\\\-3&8\\end{bmatrix}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}8&5\\\\3&2\\end{bmatrix}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}3&1\\\\2&1\\end{bmatrix}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}8&-5\\\\-3&2\\end{bmatrix}"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 1,
+        "ta": 1
+      }
+    },
+    "11": {
+      "enPage": 49,
+      "taPage": 54,
+      "prompt": [
+        {
+          "en": "If «A^T A^{-1}» is symmetric, then «A^2=»",
+          "ta": "«A^T A^{-1}» ஆனது சமச்சீர் எனில், «A^2=»",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "A^{-1}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(A^T)^2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "A^T"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "(A^{-1})^2"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 2,
+        "ta": 2
+      }
+    },
+    "12": {
+      "enPage": 49,
+      "taPage": 54,
+      "prompt": [
+        {
+          "en": "If «A» is a non-singular matrix such that «A^{-1}=\\begin{bmatrix}5&3\\\\-2&-1\\end{bmatrix}», then «(A^T)^{-1}=»",
+          "ta": "«A» என்பது பூச்சியமற்றக் கோவை அணி மற்றும் «A^{-1}=\\begin{bmatrix}5&3\\\\-2&-1\\end{bmatrix}» எனில், «(A^T)^{-1}=»",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}-5&3\\\\2&1\\end{bmatrix}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}5&3\\\\-2&-1\\end{bmatrix}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}-1&-3\\\\2&5\\end{bmatrix}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}5&-2\\\\3&-1\\end{bmatrix}"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 4,
+        "ta": 4
+      }
+    },
+    "13": {
+      "enPage": 49,
+      "taPage": 54,
+      "prompt": [
+        {
+          "en": "If «A=\\begin{bmatrix}\\frac35&\\frac45\\\\x&\\frac35\\end{bmatrix}» and «A^T=A^{-1}», then the value of «x» is",
+          "ta": "«A=\\begin{bmatrix}\\frac35&\\frac45\\\\x&\\frac35\\end{bmatrix}» மற்றும் «A^T=A^{-1}» எனில், «x»-ன் மதிப்பு",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-\\frac45"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "-\\frac35"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\frac35"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\frac45"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 1,
+        "ta": 1
+      }
+    },
+    "14": {
+      "enPage": 49,
+      "taPage": 55,
+      "prompt": [
+        {
+          "en": "If «A=\\begin{bmatrix}1&\\tan\\frac{\\theta}{2}\\\\-\\tan\\frac{\\theta}{2}&1\\end{bmatrix}» and «AB=I_2», then «B=»",
+          "ta": "«A=\\begin{bmatrix}1&\\tan\\frac{\\theta}{2}\\\\-\\tan\\frac{\\theta}{2}&1\\end{bmatrix}» மற்றும் «AB=I_2» எனில், «B=»",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\cos^2(\\theta/2)A"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\cos^2(\\theta/2)A^T"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\cos^2(\\theta)I"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\sin^2(\\theta/2)A"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 2,
+        "ta": 2
+      }
+    },
+    "15": {
+      "enPage": 49,
+      "taPage": 55,
+      "prompt": [
+        {
+          "en": "If «A=\\begin{bmatrix}\\cos\\theta&\\sin\\theta\\\\-\\sin\\theta&\\cos\\theta\\end{bmatrix}» and «A(\\operatorname{adj} A)=\\begin{bmatrix}k&0\\\\0&k\\end{bmatrix}», then «k=»",
+          "ta": "«A=\\begin{bmatrix}\\cos\\theta&\\sin\\theta\\\\-\\sin\\theta&\\cos\\theta\\end{bmatrix}» மற்றும் «A(\\operatorname{adj} A)=\\begin{bmatrix}k&0\\\\0&k\\end{bmatrix}» எனில், «k=»",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "0"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\sin\\theta"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\cos\\theta"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 4,
+        "ta": 4
+      }
+    },
+    "16": {
+      "enPage": 49,
+      "taPage": 55,
+      "prompt": [
+        {
+          "en": "If «A=\\begin{bmatrix}2&3\\\\5&-2\\end{bmatrix}» be such that «\\lambda A^{-1}=A», then «\\lambda» is",
+          "ta": "«A=\\begin{bmatrix}2&3\\\\5&-2\\end{bmatrix}» மற்றும் «\\lambda A^{-1}=A» எனில், «\\lambda»-ன் மதிப்பு",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "17"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "14"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "19"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "21"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 3,
+        "ta": 3
+      }
+    },
+    "17": {
+      "enPage": 49,
+      "taPage": 55,
+      "prompt": [
+        {
+          "en": "If «\\operatorname{adj} A=\\begin{bmatrix}2&3\\\\4&-1\\end{bmatrix}» and «\\operatorname{adj} B=\\begin{bmatrix}1&-2\\\\-3&1\\end{bmatrix}» then «\\operatorname{adj}(AB)» is",
+          "ta": "«\\operatorname{adj} A=\\begin{bmatrix}2&3\\\\4&-1\\end{bmatrix}» மற்றும் «\\operatorname{adj} B=\\begin{bmatrix}1&-2\\\\-3&1\\end{bmatrix}» எனில், «\\operatorname{adj}(AB)» ஆனது",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}-7&-1\\\\7&-9\\end{bmatrix}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}-6&5\\\\-2&-10\\end{bmatrix}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}-7&7\\\\-1&-9\\end{bmatrix}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}-6&-2\\\\5&-10\\end{bmatrix}"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 2,
+        "ta": 2
+      }
+    },
+    "18": {
+      "enPage": 49,
+      "taPage": 55,
+      "prompt": [
+        {
+          "en": "The rank of the matrix «\\begin{bmatrix}1&2&3&4\\\\2&4&6&8\\\\-1&-2&-3&-4\\end{bmatrix}» is",
+          "ta": "«\\begin{bmatrix}1&2&3&4\\\\2&4&6&8\\\\-1&-2&-3&-4\\end{bmatrix}»-ன் அணித்தரம்",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "4"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "3"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 1,
+        "ta": 1
+      }
+    },
+    "19": {
+      "enPage": 49,
+      "taPage": 55,
+      "prompt": [
+        {
+          "en": "If «x^ay^b=e^m», «x^cy^d=e^n», «\\Delta_1=\\begin{vmatrix}m&b\\\\n&d\\end{vmatrix}», «\\Delta_2=\\begin{vmatrix}a&m\\\\c&n\\end{vmatrix}», «\\Delta_3=\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}», then the values of «x» and «y» are respectively,",
+          "ta": "«x^ay^b=e^m», «x^cy^d=e^n», «\\Delta_1=\\begin{vmatrix}m&b\\\\n&d\\end{vmatrix}», «\\Delta_2=\\begin{vmatrix}a&m\\\\c&n\\end{vmatrix}», «\\Delta_3=\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}» எனில், «x» மற்றும் «y»-ன் மதிப்புகள் முறையே,",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "e^{(\\Delta_2/\\Delta_1)},e^{(\\Delta_3/\\Delta_1)}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\log(\\Delta_1/\\Delta_3),\\log(\\Delta_2/\\Delta_3)"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\log(\\Delta_2/\\Delta_1),\\log(\\Delta_3/\\Delta_1)"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "e^{(\\Delta_1/\\Delta_3)},e^{(\\Delta_2/\\Delta_3)}"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 4,
+        "ta": 4
+      },
+      "sourceDiscrepancy": "The printed stem omits the assumptions of positive real bases and a nonzero coefficient determinant for the logarithmic Cramer solution. Both printed keys select option 4 and that is the listed formula in the positive-real nonsingular case. The stray closing parenthesis before the fourth printed expression is omitted in the typeset choices."
+    },
+    "20": {
+      "enPage": 50,
+      "taPage": 55,
+      "prompt": [
+        {
+          "en": "Which of the following is/are correct?",
+          "ta": "பின்வருபனவற்றுள் எவை/எவைகள் உண்மையானவை?",
+          "math": []
+        },
+        {
+          "en": "(i) Adjoint of a symmetric matrix is also a symmetric matrix.",
+          "ta": "(i) ஒரு சமச்சீர் அணியின் சேர்ப்பு அணி சமச்சீராக இருக்கும்.",
+          "math": []
+        },
+        {
+          "en": "(ii) Adjoint of a diagonal matrix is also a diagonal matrix.",
+          "ta": "(ii) ஒரு மூலைவிட்ட அணியின் சேர்ப்பு அணி மூலை விட்ட அணியாக இருக்கும்.",
+          "math": []
+        },
+        {
+          "en": "(iii) If «A» is a square matrix of order «n» and «\\lambda» is a scalar, then «\\operatorname{adj}(\\lambda A)=\\lambda^n \\operatorname{adj}(A)».",
+          "ta": "(iii) «A» என்பது «n» வரிசையுடைய ஒரு சதுர அணி மற்றும் «\\lambda» என்பது ஒரு திசையிலி எனில் «\\operatorname{adj}(\\lambda A)=\\lambda^n \\operatorname{adj}(A)».",
+          "math": []
+        },
+        {
+          "en": "(iv) «A(\\operatorname{adj} A)=(\\operatorname{adj} A)A=|A|I»",
+          "ta": "(iv) «A(\\operatorname{adj} A)=(\\operatorname{adj} A)A=|A|I»",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "Only (i)",
+          "ta": "(i) மட்டும்",
+          "math": []
+        },
+        {
+          "en": "(ii) and (iii)",
+          "ta": "(ii) மற்றும் (iii)",
+          "math": []
+        },
+        {
+          "en": "(iii) and (iv)",
+          "ta": "(iii) மற்றும் (iv)",
+          "math": []
+        },
+        {
+          "en": "(i), (ii) and (iv)",
+          "ta": "(i), (ii) மற்றும் (iv)",
+          "math": []
+        }
+      ],
+      "printedChoice": {
+        "en": 4,
+        "ta": 4
+      }
+    },
+    "21": {
+      "enPage": 50,
+      "taPage": 56,
+      "prompt": [
+        {
+          "en": "If «\\rho(A)=\\rho([A\\mid B])», then the system «AX=B» of linear equations is",
+          "ta": "«\\rho(A)=\\rho([A\\mid B])» எனில், «AX=B» என்ற நேரியச் சமன்பாடுகளின் தொகுப்பானது",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "consistent and has a unique solution",
+          "ta": "ஒருங்கமைவுடையது மற்றும் ஒரே ஒரு தீர்வு பெற்றிருக்கும்",
+          "math": []
+        },
+        {
+          "en": "consistent",
+          "ta": "ஒருங்கமைவுடையது",
+          "math": []
+        },
+        {
+          "en": "consistent and has infinitely many solution",
+          "ta": "ஒருங்கமைவுடையது மற்றும் எண்ணற்ற தீர்வுகள் பெற்றிருக்கும்",
+          "math": []
+        },
+        {
+          "en": "inconsistent",
+          "ta": "ஒருங்கமைவற்றது",
+          "math": []
+        }
+      ],
+      "printedChoice": {
+        "en": 2,
+        "ta": 2
+      }
     },
     "22": {
       "enPage": 50,
@@ -54,7 +993,172 @@
         "en": 4,
         "ta": 4
       },
-      "sourceDiscrepancy": "Both editions ask for one value and key only option 4. The stated equations admit both options 2 and 4 in the printed interval."
+      "sourceDiscrepancy": "Both editions ask for one value and key only option 4. The stated equations admit both options 2 and 4 in the printed interval.",
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\frac{2\\pi}3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\frac{3\\pi}4"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\frac{5\\pi}6"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\frac{\\pi}4"
+          ]
+        }
+      ]
+    },
+    "23": {
+      "enPage": 50,
+      "taPage": 56,
+      "prompt": [
+        {
+          "en": "The augmented matrix of a system of linear equations is «\\begin{bmatrix}1&2&7&3\\\\0&1&4&6\\\\0&0&\\lambda-7&\\mu+5\\end{bmatrix}». The system has infinitely many solutions if",
+          "ta": "ஒரு நேரியச் சமன்பாட்டுத் தொகுப்பின் விரிவுபடுத்தப்பட்ட அணியானது «\\begin{bmatrix}1&2&7&3\\\\0&1&4&6\\\\0&0&\\lambda-7&\\mu+5\\end{bmatrix}» மற்றும் தொகுப்பானது எண்ணற்ற தீர்வுகள் பெற்றிருக்கும் எனில்,",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\lambda=7,\\ \\mu\\ne-5"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\lambda=-7,\\ \\mu=5"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\lambda\\ne7,\\ \\mu\\ne-5"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\lambda=7,\\ \\mu=-5"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 4,
+        "ta": 4
+      }
+    },
+    "24": {
+      "enPage": 50,
+      "taPage": 56,
+      "prompt": [
+        {
+          "en": "Let «A=\\begin{bmatrix}2&-1&1\\\\-1&2&-1\\\\1&-1&2\\end{bmatrix}» and «4B=\\begin{bmatrix}3&1&-1\\\\1&3&x\\\\-1&1&3\\end{bmatrix}». If «B» is the inverse of «A», then the value of «x» is",
+          "ta": "«A=\\begin{bmatrix}2&-1&1\\\\-1&2&-1\\\\1&-1&2\\end{bmatrix}» மற்றும் «4B=\\begin{bmatrix}3&1&-1\\\\1&3&x\\\\-1&1&3\\end{bmatrix}» என்க. «A»-ன் நேர்மாறு «B» எனில், «x»-ன் மதிப்பு",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "2"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "4"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "3"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "1"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 4,
+        "ta": 4
+      }
+    },
+    "25": {
+      "enPage": 50,
+      "taPage": 56,
+      "prompt": [
+        {
+          "en": "If «A=\\begin{bmatrix}3&-3&4\\\\2&-3&4\\\\0&-1&1\\end{bmatrix}», then «\\operatorname{adj}(\\operatorname{adj} A)» is",
+          "ta": "«A=\\begin{bmatrix}3&-3&4\\\\2&-3&4\\\\0&-1&1\\end{bmatrix}», எனில் «\\operatorname{adj}(\\operatorname{adj} A)»-ன் மதிப்பு",
+          "math": []
+        }
+      ],
+      "options": [
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}3&-3&4\\\\2&-3&4\\\\0&-1&1\\end{bmatrix}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}6&-6&8\\\\4&-6&8\\\\0&-2&2\\end{bmatrix}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}-3&3&-4\\\\-2&3&-4\\\\0&1&-1\\end{bmatrix}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{bmatrix}3&-3&4\\\\0&-1&1\\\\2&-3&4\\end{bmatrix}"
+          ]
+        }
+      ],
+      "printedChoice": {
+        "en": 1,
+        "ta": 1
+      }
     }
   }
 }

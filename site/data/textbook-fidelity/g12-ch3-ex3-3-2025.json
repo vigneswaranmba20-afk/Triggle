@@ -70,11 +70,9 @@
       "taPage": 128,
       "prompt": [
         {
-          "en": "Solve the cubic equations : (i)",
-          "ta": "பின்வரும் முப்படி சமன்பாடுகளைத் தீர்க்க: (i)",
-          "math": [
-            "2x^3-9x^2+10x=3"
-          ]
+          "en": "Solve the cubic equations : (i) «2x^3-9x^2+10x=3»,",
+          "ta": "பின்வரும் முப்படி சமன்பாடுகளைத் தீர்க்க: (i) «2x^3-9x^2+10x=3»",
+          "math": []
         }
       ]
     },
@@ -83,11 +81,9 @@
       "taPage": 128,
       "prompt": [
         {
-          "en": "Solve the cubic equations : (ii)",
-          "ta": "பின்வரும் முப்படி சமன்பாடுகளைத் தீர்க்க: (ii)",
-          "math": [
-            "8x^3-2x^2-7x+3=0"
-          ]
+          "en": "Solve the cubic equations : (ii) «8x^3-2x^2-7x+3=0».",
+          "ta": "பின்வரும் முப்படி சமன்பாடுகளைத் தீர்க்க: (ii) «8x^3-2x^2-7x+3=0»",
+          "math": []
         }
       ]
     },

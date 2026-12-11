@@ -2,6 +2,7 @@
 
 const assert = require('node:assert/strict');
 const {chromium, webkit} = require('playwright');
+const mcqRegistry = require('../../../docs/infinity/mcq-coverage.json');
 const fusion = process.argv.includes('--fusion')
   ? require('../../../docs/curriculum/grade-12/prism-fusion/coverage.json').concepts.map(entry => ({
     ...entry, route: entry.id.startsWith('complex-lab-') ? entry.id : 'concept/' + entry.id
@@ -300,12 +301,12 @@ async function check(base, engine) {
         }
       }
       if (!fusion.length) {
-        assert.equal(passages, 50, language + ' authored lesson passages');
+        assert.equal(passages, 68, language + ' authored lesson passages');
         assert.equal(workedSteps, 38, language + ' authored worked steps');
       }
       assert.equal(scenes, 34 - concepts.filter(entry => entry.scene && fusionRoutes.has(routeFor(entry))).length);
-      assert.equal(data.items.length, 143);
-      assert.equal(checked.size, 143);
+      assert.equal(data.items.length, 146);
+      assert.equal(checked.size, 146);
       const heldLinks = new Set();
       for (let chapter = 1; chapter <= 12; chapter++) {
         const practiceRoute = 'practice/' + chapter;
@@ -348,7 +349,11 @@ async function check(base, engine) {
         assert.equal(await page.locator('.practice-review-item[data-result="unanswered"]').count(),
           chapter === 1 ? 3 : expected.length);
       }
-      assert.equal(data.textbookHolds.length, 30);
+      const expectedHolds = new Set(mcqRegistry.textbook
+        .filter(item => item.practiceDisposition !== 'eligible').map(item => item.id));
+      assert.equal(expectedHolds.size, mcqRegistry.textbookHeldFromScoring);
+      assert.deepEqual(new Set(data.textbookHolds), expectedHolds);
+      for (const key of [3, 10, 11, 18, 20]) assert(data.textbookHolds.includes(`g12-ch11-ex11.6-q${key}`));
       assert.deepEqual(heldLinks, new Set(data.textbookHolds));
       for (const {route, videoIds} of fusion) {
         await go(route);
@@ -358,7 +363,7 @@ async function check(base, engine) {
         assert.equal(await page.locator('main video').count(), 0, route);
       }
       assert.deepEqual(errors, []);
-      console.log(`PASS ${engine.name()} ${language} · ${base.origin} · 12 chapter concept indexes, 53 concept routes, ${scenes} scenes, 143 MCQ answers, 12 full chapter banks, Exam and 30 held links`);
+      console.log(`PASS ${engine.name()} ${language} · ${base.origin} · 12 chapter concept indexes, 53 concept routes, ${scenes} scenes, 146 MCQ answers, 12 full chapter banks, Exam and ${data.textbookHolds.length} held links`);
       await page.close();
     }
   } finally {

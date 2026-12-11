@@ -15,7 +15,7 @@
       "taPage": 233,
       "prompt": [
         {
-          "en": "A bridge has a parabolic arch that is 10 m high in the centre and 30 m wide at the bottom. Find the height of the arch 6 m from the centre, on either side.",
+          "en": "A bridge has a parabolic arch that is 10 m high in the centre and 30 m wide at the bottom. Find the height of the arch 6 m from the centre, on either sides.",
           "ta": "ஒரு பாலம் பரவளைய வளைவில் உள்ளது. மையத்தில் 10 மீ உயரமும், அடிப்பகுதியில் 30 மீ அகலமும் உள்ளது. மையத்திலிருந்து இருபுறமும் 6 மீ தூரத்தில் பாலத்தின் உயரத்தைக் காண்க.",
           "math": []
         }
@@ -26,7 +26,7 @@
       "taPage": 233,
       "prompt": [
         {
-          "en": "A tunnel through a mountain for a four-lane highway is to have an elliptical opening. The total width of the highway (not the opening) is to be 16 m, and the height at the edge of the road must be sufficient for a truck 4 m high to clear if the highest point of the opening is to be approximately 5 m. How wide must the opening be?",
+          "en": "A tunnel through a mountain for a four lane highway is to have an elliptical opening. The total width of the highway (not the opening) is to be 16 m, and the height at the edge of the road must be sufficient for a truck 4 m high to clear if the highest point of the opening is to be 5 m approximately. How wide must the opening be?",
           "ta": "ஒரு நான்கு வழிச்சாலைக்கான மலைவழியே செல்லும் சுரங்கப்பாதையின் முகப்பு ஒரு நீள்வட்ட வடிவமாக உள்ளது. நெடுஞ்சாலையின் மொத்த அகலம் (முகப்பு அல்ல) 16 மீ. சாலையின் விளிம்பில் சுரங்கப்பாதையின் உயரம், 4 மீ உயரமுள்ள சரக்கு வாகனம் செல்வதற்குத் தேவையான அளவிற்கும் முகப்பின் அதிகபட்ச உயரம் 5 மீ ஆகவும் இருக்க வேண்டுமெனில் சுரங்கப்பாதையின் திறப்பின் அகலம் என்னவாக இருக்க வேண்டும்?",
           "math": []
         }
@@ -38,8 +38,8 @@
       "taPage": 233,
       "prompt": [
         {
-          "en": "At a water fountain, water attains a maximum height of 4 m at a horizontal distance of 0.5 m from its origin. If the path of water is a parabola, find the height of water at a horizontal distance of 0.75 m from the point of origin.",
-          "ta": "ஒரு நீரூற்றில், ஆதியிலிருந்து 0.5 மீ கிடைமட்டத் தூரத்தில் நீரின் அதிகபட்ச உயரம் 4 மீ. நீரின் பாதை ஒரு பரவளையம் எனில் ஆதியிலிருந்து 0.75 மீ கிடைமட்டத் தூரத்தில் நீரின் உயரத்தைக் காண்க.",
+          "en": "At a water fountain, water attains a maximum height of 4 m at horizontal distance of 0.5 m from its origin. If the path of water is a parabola, find the height of water at a horizontal distance of 0.75 m from the point of origin.",
+          "ta": "ஒரு நீரூற்றில், ஆதியிலிருந்து 0.5 மீ கிடைமட்டத் தூரத்தில் நீரின் அதிகபட்ச உயரம் 4 மீ, நீரின் பாதை ஒரு பரவளையம் எனில் ஆதியிலிருந்து 0.75 மீ கிடைமட்டத் தூரத்தில் நீரின் உயரத்தைக் காண்க.",
           "math": []
         }
       ]
@@ -49,8 +49,8 @@
       "taPage": 233,
       "prompt": [
         {
-          "en": "An engineer designs a satellite dish with a parabolic cross section. The dish is 5 m wide at the opening, and the focus is placed 1.2 m from the vertex. (a) Position a coordinate system with the origin at the vertex and the «x»-axis on the parabola’s axis of symmetry and find an equation of the parabola.",
-          "ta": "பொறியாளர் ஒருவர் குறுக்கு வெட்டு பரவளையமாக உள்ள ஒரு துணைக்கோள் ஏற்பியை வடிவமைக்கின்றார். ஏற்பி அதன் மேல்பக்கத்தில் 5 மீ அகலமும், முனையிலிருந்து குவியம் 1.2 மீ தூரத்திலும் உள்ளது. (a) முனையை ஆதியாகவும், «x»-அச்சு பரவளையத்தின் சமச்சீர் அச்சாகவும் கொண்டு ஆய அச்சுகளைப் பொருத்திப் பரவளையத்தின் சமன்பாடு காண்க.",
+          "en": "An engineer designs a satellite dish with a parabolic cross section. The dish is 5 m wide at the opening, and the focus is placed 1.2 m from the vertex\n(a) Position a coordinate system with the origin at the vertex and the «x»-axis on the parabola’s axis of symmetry and find an equation of the parabola.",
+          "ta": "பொறியாளர் ஒருவர் குறுக்கு வெட்டு பரவளையமாக உள்ள ஒரு துணைக்கோள் ஏற்பியை வடிவமைக்கின்றார். ஏற்பி அதன் மேல்பக்கத்தில் 5 மீ அகலமும், முனையிலிருந்து குவியம் 1.2 மீ தூரத்திலும் உள்ளது. (a) முனையை ஆதியாகவும், «x»-அச்சு பரவளையத்தின் சமச்சீர் அச்சாகவும் கொண்டு ஆய அச்சுகளைப் பொருத்தி பரவளையத்தின் சமன்பாடு காண்க.",
           "math": []
         }
       ]
@@ -60,7 +60,7 @@
       "taPage": 233,
       "prompt": [
         {
-          "en": "An engineer designs a satellite dish with a parabolic cross section. The dish is 5 m wide at the opening, and the focus is placed 1.2 m from the vertex. (b) Find the depth of the satellite dish at the vertex.",
+          "en": "An engineer designs a satellite dish with a parabolic cross section. The dish is 5 m wide at the opening, and the focus is placed 1.2 m from the vertex\n(b) Find the depth of the satellite dish at the vertex.",
           "ta": "பொறியாளர் ஒருவர் குறுக்கு வெட்டு பரவளையமாக உள்ள ஒரு துணைக்கோள் ஏற்பியை வடிவமைக்கின்றார். ஏற்பி அதன் மேல்பக்கத்தில் 5 மீ அகலமும், முனையிலிருந்து குவியம் 1.2 மீ தூரத்திலும் உள்ளது. (b) முனையிலிருந்து செயற்கைக்கோள் ஏற்பியின் ஆழம் காண்க.",
           "math": []
         }
@@ -71,8 +71,8 @@
       "taPage": 233,
       "prompt": [
         {
-          "en": "Parabolic cables of a 60 m portion of the roadbed of a suspension bridge are positioned as shown below. Vertical cables are to be spaced every 6 m along this portion of the roadbed. Calculate the lengths of the first two of these vertical cables from the vertex.",
-          "ta": "ஒரு தொங்கு பாலத்தின் 60 மீ சாலைப்பகுதிக்கு பரவளைய கம்பி வடம் படத்தில் உள்ளவாறு பொருத்தப்பட்டுள்ளது. செங்குத்துக் கம்பி வடங்கள் சாலைப்பகுதியில் ஒவ்வொன்றுக்கும் 6 மீ இடைவெளி இருக்குமாறு அமைக்கப்பட்டுள்ளது. முனையிலிருந்து முதல் இரண்டு செங்குத்துக் கம்பி வடங்களுக்கான நீளத்தைக் காண்க.",
+          "en": "Parabolic cable of a 60 m portion of the roadbed of a suspension bridge are positioned as shown below. Vertical Cables are to be spaced every 6 m along this portion of the roadbed. Calculate the lengths of first two of these vertical cables from the vertex.",
+          "ta": "ஒரு தொங்கு பாலத்தின் 60 மீ சாலைப்பகுதிக்கு பரவளைய கம்பி வடம் படத்தில் உள்ளவாறு பொருத்தப்பட்டுள்ளது. செங்குத்துக் கம்பி வடங்கள் சாலைப்பகுதியில் ஒவ்வொன்றுக்கும் 6 மீ இடைவெளி இருக்குமாறு அமைக்கப்பட்டுள்ளது. முனையிலிருந்து முதல் இரண்டு செங்குத்து கம்பி வடங்களுக்கான நீளத்தைக் காண்க.",
           "math": []
         }
       ],
@@ -83,7 +83,7 @@
       "taPage": 234,
       "prompt": [
         {
-          "en": "The cross section of a nuclear cooling tower is in the shape of a hyperbola with equation «\\dfrac{x^2}{30^2}-\\dfrac{y^2}{44^2}=1». The tower is 150 m tall and the distance from the top of the tower to the centre of the hyperbola is half the distance from the base of the tower to the centre of the hyperbola. Find the diameter of the top and base of the tower.",
+          "en": "Cross section of a Nuclear cooling tower is in the shape of a hyperbola with equation «\\dfrac{x^2}{30^2}-\\dfrac{y^2}{44^2}=1». The tower is 150 m tall and the distance from the top of the tower to the centre of the hyperbola is half the distance from the base of the tower to the centre of the hyperbola. Find the diameter of the top and base of the tower.",
           "ta": "ஒரு அணு உலை குளிரூட்டும் தூணின் குறுக்கு வெட்டு அதிபரவளைய வடிவில் உள்ளது. மேலும் அதன் சமன்பாடு «\\dfrac{x^2}{30^2}-\\dfrac{y^2}{44^2}=1». தூண் 150 மீ உயரமுடையது. மேலும் அதிபரவளையத்தின் மையத்திலிருந்து தூணின் மேல்பகுதிக்கான தூரம் மையத்திலிருந்து அடிப்பகுதிக்கு உள்ள தூரத்தில் பாதியாக உள்ளது. தூணின் மேற்பகுதி மற்றும் அடிப்பகுதியின் விட்டங்களைக் காண்க.",
           "math": []
         }
@@ -96,7 +96,7 @@
       "taPage": 234,
       "prompt": [
         {
-          "en": "A rod of length 1.2 m moves with its ends always touching the coordinate axes. The locus of a point «P» on the rod, which is 0.3 m from the end in contact with the «x»-axis, is an ellipse. Find the eccentricity.",
+          "en": "A rod of length 1.2 m moves with its ends always touching the coordinate axes. The locus of a point «P» on the rod, which is 0.3 m from the end in contact with «x»-axis, is an ellipse. Find the eccentricity.",
           "ta": "1.2 மீ நீளமுள்ள தடி அதன் முனைகள் எப்போதும் ஆய அச்சுகளைத் தொட்டுச் செல்லுமாறு நகருகின்றது. தடியின் «x»-அச்சு முனையிலிருந்து 0.3 மீ தூரத்தில் உள்ள ஒரு புள்ளி «P»-ன் நியமப்பாதை ஒரு நீள்வட்டம் என நிறுவுக, மேலும் அதன் மையத்தொலைத்தகவும் காண்க.",
           "math": []
         }
@@ -109,7 +109,7 @@
       "prompt": [
         {
           "en": "Assume that water issuing from the end of a horizontal pipe, 7.5 m above the ground, describes a parabolic path. The vertex of the parabolic path is at the end of the pipe. At a position 2.5 m below the line of the pipe, the flow of water has curved outward 3 m beyond the vertical line through the end of the pipe. How far beyond this vertical line will the water strike the ground?",
-          "ta": "தரைமட்டத்திலிருந்து 7.5 மீ உயரத்தில் தரைக்கு இணையாகப் பொருத்தப்பட்ட ஒரு குழாயிலிருந்து வெளியேறும் நீர் தரையைத் தொடும் பாதை ஒரு பரவளையத்தை ஏற்படுத்துகிறது. மேலும் இந்தப் பரவளையப் பாதையின் முனை குழாயின் வாயில் அமைகிறது. குழாய் மட்டத்திற்கு 2.5 மீ கீழே நீரின் பாய்வானது குழாயின் முனை வழியாகச் செல்லும் நிலைகுத்துக் கோட்டிற்கு 3 மீ தூரத்தில் உள்ளது. எனில் குத்துக் கோட்டிலிருந்து எவ்வளவு தூரத்திற்கு அப்பால் நீரானது தரையில் விழும் என்பதைக் காண்க.",
+          "ta": "தரைமட்டத்திலிருந்து 7.5 மீ உயரத்தில் தரைக்கு இணையாகப் பொருத்தப்பட்ட ஒரு குழாயிலிருந்து வெளியேறும் நீர் தரையைத் தொடும் பாதை ஒரு பரவளையத்தை ஏற்படுத்துகிறது. மேலும் இந்தப் பரவளையப் பாதையின் முனை குழாயின் வாயில் அமைகிறது. குழாய் மட்டத்திற்கு 2.5 மீ கீழே நீரின் பாய்வானது குழாயின் முனை வழியாகச் செல்லும் நிலை குத்துக் கோட்டிற்கு 3 மீ தூரத்தில் உள்ளது. எனில் குத்துக் கோட்டிலிருந்து எவ்வளவு தூரத்திற்கு அப்பால் நீரானது தரையில் விழும் என்பதைக் காண்க.",
           "math": []
         }
       ]
@@ -123,7 +123,8 @@
           "ta": "ஒரு ராக்கெட் வெடியானது கொளுத்தும்போது அது ஒரு பரவளையப் பாதையில் செல்கிறது. அதன் உச்ச உயரம் 4 மீ-ஐ எட்டும்போது அது கொளுத்தப்பட்ட இடத்திலிருந்து கிடைமட்டத் தூரம் 6 மீ தொலைவிலுள்ளது. இறுதியாக கிடைமட்டமாக 12 மீ தொலைவில் தரையை வந்தடைகிறது. எனில் புறப்பட்ட இடத்தில் தரையுடன் ஏற்படுத்தப்படும் எறிகோணம் காண்க.",
           "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "Tamil explicitly gives horizontal distances. With the printed 12 m ground range, the parabolic vertex is 6 m horizontally from launch. The English “6 m away” is interpreted as this horizontal distance."
     },
     "10": {
       "enPage": 215,

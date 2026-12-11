@@ -1,0 +1,224 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 2,
+  "exercise": "2.7",
+  "sourceReview": "Both registered question page images and answer keys were checked. Q3(ii) prints the same unqualified inverse-tangent relation modulo 2π in both media. The canonical solution preserves the question, demonstrates its failure, and proves the general modulo-π relation when the ratios are defined. Q6 asks for a circle equation as a necessary implication. The argument in the original hypothesis restricts the actual set to a positive arc. The portrait on this page belongs to the following section.",
+  "questions": {
+    "1-i": {
+      "enPage": 83,
+      "taPage": 89,
+      "prompt": [
+        {
+          "en": "Write in polar form of the following complex numbers",
+          "ta": "கீழ்காணும் கலப்பெண்களின் துருவ வடிவினைக் காண்க.",
+          "math": [
+            "2+i2\\sqrt3"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 83,
+      "taPage": 89,
+      "prompt": [
+        {
+          "en": "Write in polar form of the following complex numbers",
+          "ta": "கீழ்காணும் கலப்பெண்களின் துருவ வடிவினைக் காண்க.",
+          "math": [
+            "3-i\\sqrt3"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 83,
+      "taPage": 89,
+      "prompt": [
+        {
+          "en": "Write in polar form of the following complex numbers",
+          "ta": "கீழ்காணும் கலப்பெண்களின் துருவ வடிவினைக் காண்க.",
+          "math": [
+            "-2-i2"
+          ]
+        }
+      ]
+    },
+    "1-iv": {
+      "enPage": 83,
+      "taPage": 89,
+      "prompt": [
+        {
+          "en": "Write in polar form of the following complex numbers",
+          "ta": "கீழ்காணும் கலப்பெண்களின் துருவ வடிவினைக் காண்க.",
+          "math": [
+            "\\frac{i-1}{\\cos\\frac\\pi3+i\\sin\\frac\\pi3}."
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 83,
+      "taPage": 89,
+      "prompt": [
+        {
+          "en": "Find the rectangular form of the complex numbers",
+          "ta": "பின்வருவனவற்றை செவ்வக வடிவில் எழுதுக.",
+          "math": [
+            "\\begin{gathered}\\left(\\cos\\frac\\pi6+i\\sin\\frac\\pi6\\right)\\\\\\cdot\\left(\\cos\\frac\\pi{12}+i\\sin\\frac\\pi{12}\\right)\\end{gathered}"
+          ]
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 83,
+      "taPage": 89,
+      "prompt": [
+        {
+          "en": "Find the rectangular form of the complex numbers",
+          "ta": "பின்வருவனவற்றை செவ்வக வடிவில் எழுதுக.",
+          "math": [
+            "\\frac{\\cos\\frac\\pi6-i\\sin\\frac\\pi6}{2\\left(\\cos\\frac\\pi3+i\\sin\\frac\\pi3\\right)}."
+          ]
+        }
+      ]
+    },
+    "3-i": {
+      "enPage": 83,
+      "taPage": 89,
+      "prompt": [
+        {
+          "en": "If",
+          "ta": "",
+          "math": [
+            "\\begin{gathered}(x_1+iy_1)(x_2+iy_2)(x_3+iy_3)\\\\\\cdots(x_n+iy_n)=a+ib\\end{gathered}"
+          ]
+        },
+        {
+          "en": "show that",
+          "ta": "எனில்,",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{gathered}(x_1^2+y_1^2)(x_2^2+y_2^2)(x_3^2+y_3^2)\\\\\\cdots(x_n^2+y_n^2)=a^2+b^2\\end{gathered}"
+          ]
+        }
+      ]
+    },
+    "3-ii": {
+      "enPage": 83,
+      "taPage": 89,
+      "prompt": [
+        {
+          "en": "If",
+          "ta": "",
+          "math": [
+            "\\begin{gathered}(x_1+iy_1)(x_2+iy_2)(x_3+iy_3)\\\\\\cdots(x_n+iy_n)=a+ib\\end{gathered}"
+          ]
+        },
+        {
+          "en": "show that",
+          "ta": "எனில்,",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{gathered}\\sum_{r=1}^{n}\\tan^{-1}\\left(\\frac{y_r}{x_r}\\right)\\\\=\\tan^{-1}\\left(\\frac ba\\right)+2k\\pi,\\quad k\\in\\mathbb{Z}.\\end{gathered}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "எனக்காட்டுக.",
+          "math": []
+        }
+      ],
+      "assessmentHold": [
+        "en",
+        "ta"
+      ],
+      "sourceDiscrepancy": "Both printed editions ask students to prove an unconditional congruence modulo 2π for principal inverse tangents. The exact (1+i)^3 counterexample gives a difference of π. The fallback proves the generally valid modulo-π relation and states a sufficient quadrant condition for the printed congruence."
+    },
+    "4": {
+      "enPage": 83,
+      "taPage": 89,
+      "prompt": [
+        {
+          "en": "If «\\frac{1+z}{1-z}=\\cos 2\\theta+i\\sin 2\\theta», show that «z=i\\tan\\theta».",
+          "ta": "«\\frac{1+z}{1-z}=\\cos 2\\theta+i\\sin 2\\theta», எனில், «z=i\\tan\\theta» என நிறுவுக.",
+          "math": []
+        }
+      ]
+    },
+    "5-i": {
+      "enPage": 83,
+      "taPage": 89,
+      "prompt": [
+        {
+          "en": "If",
+          "ta": "",
+          "math": [
+            "\\begin{gathered}\\cos\\alpha+\\cos\\beta+\\cos\\gamma\\\\=\\sin\\alpha+\\sin\\beta+\\sin\\gamma=0\\end{gathered}"
+          ]
+        },
+        {
+          "en": "show that",
+          "ta": "எனில்,",
+          "math": [
+            "\\begin{gathered}\\cos3\\alpha+\\cos3\\beta+\\cos3\\gamma\\\\=3\\cos(\\alpha+\\beta+\\gamma)\\end{gathered}"
+          ]
+        },
+        {
+          "en": "and",
+          "ta": "மற்றும்",
+          "math": []
+        }
+      ]
+    },
+    "5-ii": {
+      "enPage": 83,
+      "taPage": 89,
+      "prompt": [
+        {
+          "en": "If",
+          "ta": "",
+          "math": [
+            "\\begin{gathered}\\cos\\alpha+\\cos\\beta+\\cos\\gamma\\\\=\\sin\\alpha+\\sin\\beta+\\sin\\gamma=0\\end{gathered}"
+          ]
+        },
+        {
+          "en": "show that",
+          "ta": "எனில்,",
+          "math": [
+            "\\begin{gathered}\\sin3\\alpha+\\sin3\\beta+\\sin3\\gamma\\\\=3\\sin(\\alpha+\\beta+\\gamma).\\end{gathered}"
+          ]
+        },
+        {
+          "en": "",
+          "ta": "என நிறுவுக.",
+          "math": []
+        }
+      ]
+    },
+    "6": {
+      "enPage": 83,
+      "taPage": 89,
+      "prompt": [
+        {
+          "en": "If «z=x+iy» and «\\arg\\left(\\frac{z-i}{z+2}\\right)=\\frac\\pi4», show that «x^2+y^2+3x-3y+2=0».",
+          "ta": "«z=x+iy» மற்றும் «\\arg\\left(\\frac{z-i}{z+2}\\right)=\\frac\\pi4» எனில், «x^2+y^2+3x-3y+2=0» எனக்காட்டுக.",
+          "math": []
+        }
+      ]
+    }
+  }
+}

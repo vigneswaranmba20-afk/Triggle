@@ -8,18 +8,16 @@
   },
   "chapter": 11,
   "exercise": "11.4",
-  "sourceReview": "Checked English printed page 210 and Tamil printed page 222. In Question 1(iv) the page image confirms exponent −x/2, matching the normalized density and both answer keys.",
+  "sourceReview": "Visually compared the original 2025 Volume II English printed page 210 (PDF 214) and Tamil printed page 222 (PDF 226). Both Q1(iv) exponents are −x/2. Checked both keys on English printed page 261 (PDF 265) and Tamil printed page 278 (PDF 282).",
   "questions": {
     "1-i": {
       "enPage": 210,
       "taPage": 222,
       "prompt": [
         {
-          "en": "For the given probability mass function, find the mean and variance of X.",
-          "ta": "கொடுக்கப்பட்ட நிகழ்தகவு நிறைச் சார்பிற்கு X-இன் சராசரியையும் பரவற்படியையும் காண்க.",
-          "math": [
-            "f(x)=\\begin{cases}1/10&x=2,5\\\\1/5&x=0,1,3,4\\end{cases}"
-          ]
+          "en": "For the random variable «X» with the given probability mass function or probability density function as below, find the mean and variance. «f(x)=\\begin{cases}\\dfrac1{10}&x=2,5\\\\\\dfrac15&x=0,1,3,4\\end{cases}»",
+          "ta": "கீழ்க்காணும் ஒரு சமவாய்ப்பு மாறி «X»-ன் நிகழ்தகவு நிறை (அல்லது) அடர்த்திச் சார்புகளுக்கு சராசரி மற்றும் பரவற்படி காண்க: «f(x)=\\begin{cases}\\dfrac1{10}&x=2,5\\\\\\dfrac15&x=0,1,3,4\\end{cases}»",
+          "math": []
         }
       ]
     },
@@ -28,11 +26,9 @@
       "taPage": 222,
       "prompt": [
         {
-          "en": "For the given probability mass function, find the mean and variance of X.",
-          "ta": "கொடுக்கப்பட்ட நிகழ்தகவு நிறைச் சார்பிற்கு X-இன் சராசரியையும் பரவற்படியையும் காண்க.",
-          "math": [
-            "f(x)=(4-x)/6,\\quad x=1,2,3"
-          ]
+          "en": "For the random variable «X» with the given probability mass function or probability density function as below, find the mean and variance. «f(x)=\\begin{cases}\\dfrac{4-x}{6}&x=1,2,3\\end{cases}»",
+          "ta": "கீழ்க்காணும் ஒரு சமவாய்ப்பு மாறி «X»-ன் நிகழ்தகவு நிறை (அல்லது) அடர்த்திச் சார்புகளுக்கு சராசரி மற்றும் பரவற்படி காண்க: «f(x)=\\begin{cases}\\dfrac{4-x}{6}&x=1,2,3\\end{cases}»",
+          "math": []
         }
       ]
     },
@@ -41,34 +37,32 @@
       "taPage": 222,
       "prompt": [
         {
-          "en": "For the given probability density function, find the mean and variance of X.",
-          "ta": "கொடுக்கப்பட்ட நிகழ்தகவு அடர்த்திச் சார்பிற்கு X-இன் சராசரியையும் பரவற்படியையும் காண்க.",
-          "math": [
-            "f(x)=\\begin{cases}2(x-1)&1<x<2\\\\0&x\\notin(1,2)\\end{cases}"
-          ]
+          "en": "For the random variable «X» with the given probability mass function or probability density function as below, find the mean and variance. «f(x)=\\begin{cases}2(x-1)&1<x<2\\\\0&\\text{otherwise}\\end{cases}»",
+          "ta": "கீழ்க்காணும் ஒரு சமவாய்ப்பு மாறி «X»-ன் நிகழ்தகவு நிறை (அல்லது) அடர்த்திச் சார்புகளுக்கு சராசரி மற்றும் பரவற்படி காண்க: «f(x)=\\left\\{\\begin{aligned}2(x-1)\\,&1<x<2\\\\0\\,&\\begin{aligned}&\\text{பிற}\\\\&\\text{மதிப்புகளுக்கு}\\end{aligned}\\end{aligned}\\right.»",
+          "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "Both editions have the same support and probabilities. English prints “otherwise” and Tamil prints “பிற மதிப்புகளுக்கு” on the zero branch."
     },
     "1-iv": {
       "enPage": 210,
       "taPage": 222,
       "prompt": [
         {
-          "en": "For the given probability density function, find the mean and variance of X.",
-          "ta": "கொடுக்கப்பட்ட நிகழ்தகவு அடர்த்திச் சார்பிற்கு X-இன் சராசரியையும் பரவற்படியையும் காண்க.",
-          "math": [
-            "f(x)=\\begin{cases}\\tfrac12e^{-x/2}&x>0\\\\0&x\\le0\\end{cases}"
-          ]
+          "en": "For the random variable «X» with the given probability mass function or probability density function as below, find the mean and variance. «f(x)=\\begin{cases}\\dfrac12e^{-\\frac x2}&\\text{for }x>0\\\\0&\\text{otherwise}\\end{cases}»",
+          "ta": "கீழ்க்காணும் ஒரு சமவாய்ப்பு மாறி «X»-ன் நிகழ்தகவு நிறை (அல்லது) அடர்த்திச் சார்புகளுக்கு சராசரி மற்றும் பரவற்படி காண்க: «f(x)=\\left\\{\\begin{aligned}\\dfrac12e^{-\\frac x2},\\,&x>0\\\\0\\,&\\begin{aligned}&\\text{பிற}\\\\&\\text{மதிப்புகளுக்கு}\\end{aligned}\\end{aligned}\\right.»",
+          "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "Both editions have the same support and probabilities. English prints “otherwise” and Tamil prints “பிற மதிப்புகளுக்கு” on the zero branch. English also prints “for” before the positive branch condition where Tamil prints a comma."
     },
     "2": {
       "enPage": 210,
       "taPage": 222,
       "prompt": [
         {
-          "en": "Two balls are drawn successively without replacement from an urn of four red and three black balls. Let X be the number of red balls drawn. Find its probability mass function and mean.",
-          "ta": "நான்கு சிவப்புப் பந்துகளும் மூன்று கருப்புப் பந்துகளும் உள்ள கூடையிலிருந்து பதிலீடு செய்யாமல் அடுத்தடுத்து இரண்டு பந்துகள் எடுக்கப்படுகின்றன. எடுக்கப்படும் சிவப்புப் பந்துகளின் எண்ணிக்கை X. அதன் நிகழ்தகவு நிறைச் சார்பையும் சராசரியையும் காண்க.",
+          "en": "Two balls are drawn in succession without replacement from an urn containing four red balls and three black balls. Let «X» be the possible outcomes drawing red balls. Find the probability mass function and mean for «X».",
+          "ta": "நான்கு சிவப்பு பந்துகள் மற்றும் மூன்று கருப்பு பந்துகள் கொண்ட ஒரு கூடையிலிருந்து பதிலீடாக இடாது அடுத்தடுத்து இரு பந்துகள் வெளியில் எடுக்கப்படுகின்றன. சிவப்பு பந்து வெளியில் எடுக்கும் சாத்திய கூறுகளை «X» என்க. «X»-ன் நிகழ்தகவு நிறை சார்பையும் சராசரியையும் காண்க.",
           "math": []
         }
       ]
@@ -78,22 +72,20 @@
       "taPage": 222,
       "prompt": [
         {
-          "en": "The discrete random variable X has mean μ and variance σ². Given these two expectations, find μ and σ².",
-          "ta": "தனிநிலை சமவாய்ப்பு மாறி X-இன் சராசரி μ, பரவற்படி σ². கொடுக்கப்பட்ட இரு எதிர்பார்ப்பு மதிப்புகளிலிருந்து μ, σ² ஆகியவற்றைக் காண்க.",
-          "math": [
-            "E(X+3)=10",
-            "E((X+3)^2)=116"
-          ]
+          "en": "If «\\mu» and «\\sigma^2» are the mean and variance of the discrete random variable «X», and «E(X+3)=10» and «E(X+3)^2=116», find «\\mu» and «\\sigma^2».",
+          "ta": "«\\mu» மற்றும் «\\sigma^2» ஆகியவை முறையே தனிநிலை சமவாய்ப்பு மாறி «X»-ன் சராசரி மற்றும் பரவற்படி மற்றும் «E(X+3)=10» மற்றும் «E(X+3)^2=116», எனில் «\\mu» மற்றும் «\\sigma^2» காண்க.",
+          "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "Both editions print E(X+3)^2. Both keys interpret this as E[(X+3)^2]. Interpreting it as [E(X+3)]^2 would contradict 116 because E(X+3)=10."
     },
     "4": {
       "enPage": 210,
       "taPage": 222,
       "prompt": [
         {
-          "en": "Four fair coins are tossed once. Find the probability mass function, mean and variance of the number of heads.",
-          "ta": "நான்கு சீரான நாணயங்கள் ஒருமுறை சுண்டப்படுகின்றன. விழும் தலைகளின் எண்ணிக்கைக்குரிய நிகழ்தகவு நிறைச் சார்பு, சராசரி, பரவற்படி ஆகியவற்றைக் காண்க.",
+          "en": "Four fair coins are tossed once. Find the probability mass function, mean and variance for number of heads occurred.",
+          "ta": "நான்கு சீரான நாணயங்கள் ஒரு முறை சுண்டப்படுகின்றன. தலைகளின் எண்ணிக்கை நிகழ்விற்கு நிகழ்தகவு நிறை சார்பு, சராசரி, மற்றும் பரவற்படி காண்க.",
           "math": []
         }
       ]
@@ -103,39 +95,36 @@
       "taPage": 222,
       "prompt": [
         {
-          "en": "A commuter train arrives at a station on time every half hour. A student travels from home to the station each morning. Let X be the wait in minutes after arriving at the station. Use the given probability density to find and interpret its expected value.",
-          "ta": "பயணிகள் இரயில் ஒவ்வொரு அரை மணி நேரத்திற்கும் நிலையத்திற்குக் குறித்த நேரத்தில் வருகிறது. ஒரு மாணவர் தினமும் காலையில் வீட்டிலிருந்து நிலையத்திற்குச் செல்கிறார். நிலையத்தை அடைந்த பின் காத்திருக்கும் நேரம் நிமிடங்களில் X என்க. கொடுக்கப்பட்ட அடர்த்திச் சார்பிலிருந்து அதன் எதிர்பார்ப்பு மதிப்பைக் கணக்கிட்டு விளக்குக.",
-          "math": [
-            "f(x)=\\begin{cases}1/30&0<x<30\\\\0&x\\notin(0,30)\\end{cases}"
-          ]
+          "en": "A commuter train arrives punctually at a station every half hour. Each morning, a student leaves his house to the train station. Let «X» denote the amount of time, in minutes, that the student waits for the train from the time he reaches the train station. It is known that the pdf of «X» is «f(x)=\\begin{cases}\\dfrac1{30}&0<x<30\\\\0&\\text{elsewhere}\\end{cases}» Obtain and interpret the expected value of the random variable «X».",
+          "ta": "ஒரு பயணிகள் இரயில் ஒவ்வொரு அரை மணி நேரத்திற்கும் ஒரு நிலையத்திற்கு சரியான நேரத்தில் வந்து சேரும். ஒவ்வொரு நாள் காலையிலும், ஒரு மாணவர் தனது வீட்டிலிருந்து இரயில் நிலையத்திற்கு செல்கிறார். மாணவர் ரயில் நிலையத்தை அடையும் நேரத்திலிருந்து ரயிலுக்காக காத்திருக்கும் நேரத்தை «X» என நிமிடங்களில் குறிக்கலாம். «X»-ன் நிகழ்தகவு அடர்த்தி சார்பு «f(x)=\\left\\{\\begin{aligned}\\dfrac1{30}\\,&0<x<30\\\\0\\,&\\begin{aligned}&\\text{பிற}\\\\&\\text{மதிப்புகளுக்கு}\\end{aligned}\\end{aligned}\\right.» எனில் சமவாய்ப்பு மாறி «X»-ன் எதிர்பார்ப்பு மதிப்பை கணித்து விளக்குக.",
+          "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "Both editions have the same support and probabilities. English prints “elsewhere” and Tamil prints “பிற மதிப்புகளுக்கு” on the zero branch."
     },
     "6": {
       "enPage": 210,
       "taPage": 222,
       "prompt": [
         {
-          "en": "The time until failure of a computer component, in thousands of hours, has the density shown. Find its expected life.",
-          "ta": "கணினியில் பயன்படும் ஒரு மின்னணுச் சாதனம் பழுதடையும் வரை உள்ள நேரம் ஆயிரம் மணிநேர அலகில் தரப்பட்டுள்ளது. கொடுக்கப்பட்ட நிகழ்தகவு அடர்த்திச் சார்பிலிருந்து அதன் எதிர்பார்க்கப்படும் ஆயுட்காலத்தைக் காண்க.",
-          "math": [
-            "f(x)=\\begin{cases}3e^{-3x}&x>0\\\\0&x\\le0\\end{cases}"
-          ]
+          "en": "The time to failure in thousands of hours of an electronic equipment used in a manufactured computer has the density function «f(x)=\\begin{cases}3e^{-3x}&x>0\\\\0&\\text{elsewhere}\\end{cases}». Find the expected life of this electronic equipment.",
+          "ta": "கணினி தயாரிக்கப்படும்போது ஆயிரக்கணக்கான மணிநேரம் பயன்படுத்தப்படும் ஒரு மின்னணு சாதனமொன்றின் பழுதடையும் நேரத்தின் அடர்த்தி சார்பு «f(x)=\\left\\{\\begin{aligned}3e^{-3x}\\,&x>0\\\\0\\,&\\begin{aligned}&\\text{பிற}\\\\&\\text{மதிப்புகளுக்கு}\\end{aligned}\\end{aligned}\\right.». ஆகும். இம்மின்னணு சாதனத்தின் எதிர்பார்க்கப்படும் ஆயுட்காலத்தை காண்க.",
+          "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "Both editions have the same support and probabilities. English prints “elsewhere” and Tamil prints “பிற மதிப்புகளுக்கு” on the zero branch. The English wording directly specifies thousands of hours as the unit of the random variable. Both keys give 1/3 in the printed unit."
     },
     "7": {
       "enPage": 210,
       "taPage": 222,
       "prompt": [
         {
-          "en": "For the given probability density function, find the mean and variance of X.",
-          "ta": "கொடுக்கப்பட்ட நிகழ்தகவு அடர்த்திச் சார்பிற்கு X-இன் சராசரியையும் பரவற்படியையும் காண்க.",
-          "math": [
-            "f(x)=\\begin{cases}16xe^{-4x}&x>0\\\\0&x\\le0\\end{cases}"
-          ]
+          "en": "The probability density function of the random variable «X» is given by «f(x)=\\begin{cases}16xe^{-4x}&\\text{for }x>0\\\\0&\\text{for }x\\le0\\end{cases}» find the mean and variance of «X».",
+          "ta": "சமவாய்ப்பு மாறி «X»-ன் நிகழ்தகவு அடர்த்தி சார்பு «f(x)=\\begin{cases}16xe^{-4x},&x>0\\\\0,&x\\le0\\end{cases}» ஆகும். சமவாய்ப்பு மாறி «X»-ன் சராசரி மற்றும் பரவற்படி காண்க.",
+          "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "The two formulas have the same branches. English uses “for” before each condition and Tamil gives the conditions after commas."
     }
   }
 }

@@ -9,7 +9,7 @@ import shutil
 import tempfile
 import threading
 from http.server import ThreadingHTTPServer
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 from test_browser import Silent
 
 
@@ -40,8 +40,13 @@ def run(bundle):
             with sync_playwright() as pw:
                 browser=pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or None)
                 ctx=browser.new_context();p=ctx.new_page()
-                p.goto(f'http://127.0.0.1:{origin.server_port}/#g12-ch1-ex1.6-q3-iii')
-                p.locator('summary').click();p.locator('#language').click()
+                base=f'http://127.0.0.1:{origin.server_port}/'
+                fallback='g12-ch12-example-12.11'
+                overlay='g12-ch1-ex1.6-q3-iii'
+                p.goto(base+'#'+fallback)
+                p.locator('#language').click()
+                p.locator('#deep > summary').click()
+                expect(p.locator('#deep')).to_have_attribute('open', '')
                 p.wait_for_function('!!navigator.serviceWorker.controller')
                 p.evaluate("""async()=>{const c=await caches.open('unrelated-student-cache');await c.put('./sentinel',new Response('keep'));}""")
                 worker.write_text(current)
@@ -51,11 +56,19 @@ def run(bundle):
                 ctx.set_offline(True);p.reload();p.locator('#deep').wait_for()
                 assert p.locator('html').get_attribute('data-release')==revision
                 assert p.locator('#site-home svg').evaluate('e=>e.getBoundingClientRect().width')<=24
-                assert p.locator('html').get_attribute('lang')=='ta' and p.locator('details').get_attribute('open') is not None
+                expect(p.locator('html')).to_have_attribute('lang', 'ta')
+                expect(p.locator('main')).to_have_attribute('data-route', fallback)
+                expect(p.locator('#deep')).to_have_attribute('open', '')
+                expect(p.locator('.answer')).to_contain_text('(1), (2), (3), (5)')
+                p.goto(base+'#'+overlay)
+                p.reload()
+                expect(p.locator('main')).to_have_attribute('data-route', overlay)
+                p.locator('.vp-toggle [data-mode="detailed"]').click()
+                expect(p.locator('.vp-panel')).to_have_attribute('data-mode', 'detailed')
                 assert p.locator('.answer .katex').count()
                 browser.close()
         finally:origin.shutdown();origin.server_close()
-    print('PASS two service-worker revisions, unrelated cache preservation, installed manifest metadata, Tamil, open explanation and offline bookmark restoration.')
+    print('PASS service-worker migration, unrelated cache preservation, installed manifest metadata, and offline Tamil routes with open explanation and Detailed Mode.')
 
 
 if __name__=='__main__':

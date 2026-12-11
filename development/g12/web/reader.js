@@ -195,7 +195,10 @@ function isChapter9DisplayIntegral(tex,before,after,requested){
 function math(tex,display=true){
   const n=el(display?'div':'span','',display?'formula':'formula-inline');
   if(display && isChapter9Integral(tex))n.classList.add('integration-display');
-  katex.render(localizeTex(tex),n,{displayMode:display,throwOnError:true,trust:false,strict:'ignore',output:'htmlAndMathml'});
+  const source=localizeTex(tex);
+  const layout=display&&workedExampleLayoutRoutes.has(root.dataset.route)&&workedExampleLayouts.get(source);
+  katex.render(layout||source,n,{displayMode:display,throwOnError:true,trust:false,strict:'ignore',output:'htmlAndMathml'});
+  if(layout)n.querySelector('annotation[encoding="application/x-tex"]').textContent=source;
   queueFormulaLayout();
   return n;
 }
@@ -692,7 +695,8 @@ function answerOptions(q){
   const group=el('div','','options'),status=el('p');
   status.setAttribute('role','status');
   const correct=q.correctByLanguage?.[lang] ?? q.correct;
-  const sourceDependent=sourceDependentChoices.has(q.id) || (lang==='ta'&&tamilSourceDependentChoices.has(q.id));
+  const sourceDependent=q.assessmentHold?.includes(lang) || sourceDependentChoices.has(q.id) ||
+    (lang==='ta'&&tamilSourceDependentChoices.has(q.id));
   if(sourceDependent)status.textContent=T('See the solution for the conditions that affect the answer.','விடையைப் பாதிக்கும் நிபந்தனைகளைக் கீழுள்ள தீர்வில் காண்க.');
   else if(!correct.length)status.textContent=T('No printed choice is fully correct. See the solution below.','அச்சிட்ட விடைகளில் முழுமையாகச் சரியான விடை இல்லை. கீழுள்ள தீர்வைக் காண்க.');
   q.options.forEach((opt,i)=>{
@@ -853,6 +857,62 @@ function vectorProofPilot(q){
   }
   wrap.append(toggle,panel);root.append(wrap,answerSection(q.answer));show();
 }
+function practiceHref(id, source) {
+  const params = new URLSearchParams(location.search);
+  params.set('lang', lang);
+  if (source) params.set('practiceFrom', source);
+  else params.delete('practiceFrom');
+  return '?' + params.toString() + '#' + id;
+}
+
+function practiceLink(label, id, source, style='link next') {
+  const anchor = el('a', label, style);
+  anchor.href = practiceHref(id, source);
+  anchor.onclick = event => {
+    if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const destination = new URL(anchor.href);
+    destination.searchParams.delete('lang');
+    history.pushState(null, '', destination);
+    navigateReader();
+  };
+  return anchor;
+}
+
+function practiceEntry(q) {
+  const pair = window.SocratesGrade12Practice?.[q.id];
+  if (!pair) return;
+  root.append(practiceLink(T('Try a related question', 'தொடர்புடைய வினாவை முயலுங்கள்'), pair.target, q.id));
+}
+
+function showPracticeAttempt(q) {
+  const from = new URLSearchParams(location.search).get('practiceFrom');
+  const pair = window.SocratesGrade12Practice?.[from];
+  if (pair?.target !== q.id || pair.kind !== 'paper') return false;
+  root.dataset.practiceFrom = from;
+  const card = el('section', '', 'card independent-practice');
+  card.append(
+    el('h2', T('Try it on paper', 'தாளில் முயன்று பாருங்கள்')),
+    el('p', T('Work through the question before opening the worked answer.',
+      'தீர்வைத் திறக்கும் முன் வினாவைத் தாங்களே செய்து பாருங்கள்.'))
+  );
+  const hints = pair.hints.map((hint, index) => {
+    const disclosure = el('details');
+    disclosure.append(el('summary', T('Hint ', 'குறிப்பு ') + (index + 1)), el('p', hint[lang]));
+    return disclosure;
+  });
+  hints[1].hidden = true;
+  hints[0].addEventListener('toggle', () => { if (hints[0].open) hints[1].hidden = false; });
+  const answer = practiceLink(T('Compare your work with the solution', 'உங்கள் செய்முறையைத் தீர்வுடன் ஒப்பிடுங்கள்'), q.id);
+  const back = practiceLink(T('← Return to the learning question', '← கற்றல் வினாவுக்குத் திரும்புங்கள்'), from, undefined, 'link');
+  const actions = el('nav', '', 'nav');
+  actions.setAttribute('aria-label', T('Practice actions', 'பயிற்சி வழிசெலுத்தல்'));
+  actions.append(back, answer);
+  card.append(...hints, el('p', pair.check[lang], 'practice-self-check'), actions);
+  root.append(card);
+  return true;
+}
+
 function question(q,keepOpen=false){
   const ch=chapterOf(q),isEx=q.kind==='textbook-example';
   const items = questions.filter(x => x.exercise === q.exercise);
@@ -874,12 +934,18 @@ function question(q,keepOpen=false){
   const prompt=el('article','','card prompt');
   prompt.append(...q.prompt.map(block=>paragraph(block,{displayIntegrals:true})));
   root.append(prompt);
+  if(showPracticeAttempt(q))return;
   if(q.options)root.append(...answerOptions(q));
+  else if(q.assessmentHold?.includes(lang))root.append(el('p',T(
+    'This wording affects the answer. See the solution for the different interpretations.',
+    'வினாவின் சொற்றொடர் விடையைப் பாதிக்கிறது. வெவ்வேறு விளக்கங்களைக் கீழுள்ள தீர்வில் காண்க.'
+  ),'assessment-hold'));
   const examMetadata = window.TriggleEcho.render(q.id, 12, lang);
   if(examMetadata)root.append(examMetadata);
   if(q.id===vectorProofPilotId || window.SocratesGrade12?.[q.id]){
     if(q.id===vectorProofPilotId)vectorProofPilot(q);
     else renderSocratesQuestion(q,prompt);
+    practiceEntry(q);
     const printedPage=q.pages[lang],volume=q.volume??1,pdfPage=printedPage+(q.pdfOffset??8);
     const sourceLabel=T('2025 edition · English volume '+volume+' · p. ','2025 பதிப்பு · தமிழ் தொகுதி '+volume+' · ப. ');
     root.append(questionNav(q),el('p',sourceLabel+printedPage+' · PDF '+pdfPage,'meta'));
@@ -909,6 +975,7 @@ function question(q,keepOpen=false){
   if(ch===1)d.append(link(T('Look up a matrix symbol','அணிக் குறியீட்டின் பொருளைக் காண்க'),'lab-9'));
   if(ch===2)d.append(link(T('Look up a complex number symbol','கலப்பெண் குறியீட்டின் பொருளைக் காண்க'),'complex-glossary'));
   root.append(d);
+  practiceEntry(q);
   const printedPage=q.pages[lang],volume=q.volume??1,pdfPage=printedPage+(q.pdfOffset??8);
   const sourceLabel=T('2025 edition · English volume '+volume+' · p. ','2025 பதிப்பு · தமிழ் தொகுதி '+volume+' · ப. ');
   root.append(questionNav(q),el('p',sourceLabel+printedPage+' · PDF '+pdfPage,'meta'));
@@ -1287,7 +1354,7 @@ function complexGlossaryView(){
 function render(keepOpen=false){
   window.PrismLessons?.dispose();
   queueFormulaLayout(); // Coalesced after synchronous route/language rendering.
-  const id=special();root.dataset.route=id;delete root.dataset.study;root.replaceChildren();document.documentElement.lang=lang;document.body.lang=lang;
+  const id=special();root.dataset.route=id;delete root.dataset.study;delete root.dataset.practiceFrom;root.replaceChildren();document.documentElement.lang=lang;document.body.lang=lang;
   document.querySelector('.skip').textContent=T('Skip to content','உள்ளடக்கத்திற்குச் செல்க');
   document.querySelector('.brand').setAttribute('aria-label',T('Samacheer Maths, Class 12 chapters','Samacheer Maths, 12 ஆம் வகுப்பு அத்தியாயங்கள்'));
   const previewNote=document.getElementById('preview-note');if(previewNote)previewNote.textContent=T('Preview · Independent editorial review pending.','முன்னோட்டம் · ஆசிரியர் மதிப்பாய்வு நிலுவையில் உள்ளது.');const lockBtn=document.getElementById('lock-preview');if(lockBtn){const label=lockBtn.querySelector('span');if(label)label.textContent=T('Lock preview','முன்னோட்டத்தைப் பூட்டுக');lockBtn.setAttribute('aria-label',T('Lock preview and sign out','முன்னோட்டத்தைப் பூட்டி வெளியேறுக'));}language.textContent=T('தமிழ்','EN');language.lang=T('ta','en');const currentLanguage=document.getElementById('current-language');currentLanguage.textContent=T('EN','தமிழ்');currentLanguage.lang=lang;
@@ -1394,7 +1461,19 @@ language.onclick=()=>{
     if(question)window.scrollBy(0,question.getBoundingClientRect().top-top);
   }
 };
-window.addEventListener('hashchange',()=>{vectorProofMode='exam';render();root.focus({preventScroll:true});window.scrollTo(0,0);});
+function navigateReader(){
+  vectorProofMode='exam';
+  render();
+  root.focus({preventScroll:true});
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',navigateReader);
+window.addEventListener('popstate',()=>{
+  if(!window.SocratesGrade12Practice || special()!==root.dataset.route)return;
+  const from = new URLSearchParams(location.search).get('practiceFrom');
+  const practiceFrom = window.SocratesGrade12Practice[from]?.target === root.dataset.route ? from : undefined;
+  if(practiceFrom!==root.dataset.practiceFrom)navigateReader();
+});
 Promise.all(['questions.json','glossary.json','ch2_glossary.json'].map(p=>fetch(releaseAsset(p),{credentials:'same-origin'}).then(r=>{
   if(r.status===401){location.reload();return new Promise(()=>{});}
   if(!r.ok)throw Error(p);

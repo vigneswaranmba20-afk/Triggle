@@ -8,18 +8,21 @@
   },
   "chapter": 12,
   "exercise": "12.1",
-  "sourceReview": "Compared English printed pages 235–236 and Tamil printed pages 250–251. Images confirm the absolute value, radicals and matrix entries lost in plain-text extraction.",
+  "sourceReview": "Compared question and answer-key images in both 2025 editions. Printed line wraps and math typography are normalized for the reader. Q6 and Q7 use the verified grids, and Q8 and Q9 use one row per matrix expression to avoid clipping.",
   "questions": {
     "1-i": {
       "enPage": 235,
       "taPage": 250,
       "prompt": [
         {
-          "en": "Determine whether the rule is a binary operation on the given set.",
-          "ta": "கொடுக்கப்பட்ட கணத்தின் மீது இவ்விதி ஓர் ஈருறுப்புச் செயலியா எனத் தீர்மானிக்கவும்.",
-          "math": [
-            "a\\ast b=a|b|\\quad(a,b\\in\\mathbb R)"
-          ]
+          "en": "Determine whether «\\ast» is a binary operation on the sets given below.",
+          "ta": "கீழே கொடுக்கப்பட்டுள்ள கணங்களின் மீது வரையறுக்கப்பட்டிருக்கும் «\\ast» ஓர் ஈருறுப்புச் செயலியா எனத் தீர்மானிக்க.",
+          "math": []
+        },
+        {
+          "en": "«a\\ast b=a\\cdot|b|» on «\\mathbb R»",
+          "ta": "«\\mathbb R»-ன் மீது «a\\ast b=a\\cdot|b|»",
+          "math": []
         }
       ]
     },
@@ -28,25 +31,31 @@
       "taPage": 250,
       "prompt": [
         {
-          "en": "Determine whether the rule is a binary operation on the given set.",
-          "ta": "கொடுக்கப்பட்ட கணத்தின் மீது இவ்விதி ஓர் ஈருறுப்புச் செயலியா எனத் தீர்மானிக்கவும்.",
-          "math": [
-            "A=\\{1,2,3,4,5\\}",
-            "a\\ast b=\\min(a,b)\\quad(a,b\\in A)"
-          ]
+          "en": "Determine whether «\\ast» is a binary operation on the sets given below.",
+          "ta": "கீழே கொடுக்கப்பட்டுள்ள கணங்களின் மீது வரையறுக்கப்பட்டிருக்கும் «\\ast» ஓர் ஈருறுப்புச் செயலியா எனத் தீர்மானிக்க.",
+          "math": []
+        },
+        {
+          "en": "«a\\ast b=\\min(a,b)» on «A=\\{1,2,3,4,5\\}»",
+          "ta": "«A=\\{1,2,3,4,5\\}»-ன் மீது «a\\ast b=(a,b)»-ல் சிறியது,",
+          "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "The English operation uses min(a,b); the Tamil operation writes (a,b) followed by the words for the smaller entry. Both specify the same minimum on the given set."
     },
     "1-iii": {
       "enPage": 235,
       "taPage": 250,
       "prompt": [
         {
-          "en": "Determine whether the rule is a binary operation on the given set.",
-          "ta": "கொடுக்கப்பட்ட கணத்தின் மீது இவ்விதி ஓர் ஈருறுப்புச் செயலியா எனத் தீர்மானிக்கவும்.",
-          "math": [
-            "a\\ast b=a\\sqrt b\\quad(a,b\\in\\mathbb R)"
-          ]
+          "en": "Determine whether «\\ast» is a binary operation on the sets given below.",
+          "ta": "கீழே கொடுக்கப்பட்டுள்ள கணங்களின் மீது வரையறுக்கப்பட்டிருக்கும் «\\ast» ஓர் ஈருறுப்புச் செயலியா எனத் தீர்மானிக்க.",
+          "math": []
+        },
+        {
+          "en": "«(a\\ast b)=a\\sqrt b» is binary on «\\mathbb R».",
+          "ta": "«\\mathbb R»-ன் மீது «(a\\ast b)=a\\sqrt b»",
+          "math": []
         }
       ]
     },
@@ -55,11 +64,14 @@
       "taPage": 250,
       "prompt": [
         {
-          "en": "Is the following a binary operation on the integers?",
-          "ta": "பின்வரும் விதி முழு எண்களின் கணத்தின் மீது ஓர் ஈருறுப்புச் செயலியா?",
-          "math": [
-            "m\\ast n=m^n+n^m\\quad(m,n\\in\\mathbb Z)"
-          ]
+          "en": "On «\\mathbb Z», define «\\ast» by",
+          "ta": "«\\mathbb Z»-ன் மீது «\\ast» என்ற ஈருறுப்புச் செயலி பின்வருமாறு வரையறுக்கப்பட்டுள்ளது.",
+          "math": []
+        },
+        {
+          "en": "«(m\\ast n)=m^n+n^m» : «\\forall m,n\\in\\mathbb Z». Is «\\ast» binary on «\\mathbb Z»?",
+          "ta": "«(m\\ast n)=m^n+n^m» : «\\forall m,n\\in\\mathbb Z», «\\ast» ஆனது «\\mathbb Z»-ன் மீது அடைவுப் பண்பை பெற்றுள்ளதா?",
+          "math": []
         }
       ]
     },
@@ -68,12 +80,9 @@
       "taPage": 250,
       "prompt": [
         {
-          "en": "Decide whether this defines a binary operation on the reals. If so, evaluate the stated expression.",
-          "ta": "இது மெய்யெண்களின் கணத்தின் மீது ஓர் ஈருறுப்புச் செயலியா எனத் தீர்மானிக்கவும். அவ்வாறெனில் கொடுத்த கோவையின் மதிப்பைக் காண்க.",
-          "math": [
-            "a\\ast b=a+b+ab-7",
-            "3\\ast(-7/15)"
-          ]
+          "en": "Let «\\ast» be defined on «\\mathbb R» by «(a\\ast b)=a+b+ab-7». Is «\\ast» binary on «\\mathbb R»? If so, find «3\\ast\\left(-\\dfrac7{15}\\right)».",
+          "ta": "«\\mathbb R»-ன் மீது «\\ast» ஆனது «(a\\ast b)=a+b+ab-7» என வரையறுக்கப்பட்டால் «\\ast», «\\mathbb R»-ன் மீது அடைவு பெற்றுள்ளதா? அவ்வாறெனில், «3\\ast\\left(-\\dfrac7{15}\\right)» காண்க.",
+          "math": []
         }
       ]
     },
@@ -82,11 +91,9 @@
       "taPage": 250,
       "prompt": [
         {
-          "en": "Is ordinary multiplication a binary operation on this set?",
-          "ta": "வழக்கமான பெருக்கல் இக்கணத்தின் மீது ஓர் ஈருறுப்புச் செயலியா?",
-          "math": [
-            "A=\\{a+\\sqrt5\\,b:a,b\\in\\mathbb Z\\}"
-          ]
+          "en": "Let «A=\\{a+\\sqrt5\\,b:a,b\\in\\mathbb Z\\}». Check whether the usual multiplication is a binary operation on «A».",
+          "ta": "«A=\\{a+\\sqrt5\\,b:a,b\\in\\mathbb Z\\}» என்க. வழக்கமான பெருக்கல் «A»-ன் மீது ஓர் ஈருறுப்புச் செயல் ஆகுமா என பரிசோதிக்க.",
+          "math": []
         }
       ]
     },
@@ -95,34 +102,32 @@
       "taPage": 250,
       "prompt": [
         {
-          "en": "Does the following operation satisfy closure, commutativity and associativity?",
-          "ta": "பின்வரும் செயலி அடைவு, பரிமாற்று, சேர்ப்புப் பண்புகளை நிறைவு செய்கிறதா?",
-          "math": [
-            "a\\ast b=\\dfrac{a+b}2\\quad(a,b\\in\\mathbb Q)"
-          ]
+          "en": "Define an operation «\\ast» on «\\mathbb Q» as follows: «a\\ast b=\\left(\\dfrac{a+b}{2}\\right)»; «\\forall a,b\\in\\mathbb Q». Examine the closure, commutative, and associative properties satisfied by «\\ast» on «\\mathbb Q».",
+          "ta": "«\\ast» என்ற ஓர் ஈருறுப்புச் செயலி «\\mathbb Q»-ன் மீது பின்வருமாறு வரையறுக்கப்படுகிறது. இந்த «\\ast» ஆனது, அடைவுப் பண்பு, பரிமாற்றுப் பண்பு, சேர்ப்புப் பண்பு ஆகியவற்றை நிறைவு செய்கிறதா எனச் சோதிக்க «a\\ast b=\\left(\\dfrac{a+b}{2}\\right)»; «\\forall a,b\\in\\mathbb Q».",
+          "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "The English stem repeats the domain Q after the list of properties. The Tamil stem states Q in the common definition and does not repeat it in this subpart."
     },
     "5-ii": {
       "enPage": 235,
       "taPage": 250,
       "prompt": [
         {
-          "en": "Does the following operation have an identity element and inverses on the rationals?",
-          "ta": "விகிதமுறு எண்களின் கணத்தில் பின்வரும் செயலிக்குச் சமனி உறுப்பும் எதிர்மறை உறுப்புகளும் உள்ளனவா?",
-          "math": [
-            "a\\ast b=\\dfrac{a+b}2\\quad(a,b\\in\\mathbb Q)"
-          ]
+          "en": "Define an operation «\\ast» on «\\mathbb Q» as follows: «a\\ast b=\\left(\\dfrac{a+b}{2}\\right)»; «\\forall a,b\\in\\mathbb Q». Examine the existence of identity and the existence of inverse for the operation «\\ast» on «\\mathbb Q».",
+          "ta": "«\\ast» ஆனது, சமனிப் பண்பு மற்றும் எதிர்மறைப் பண்பு ஆகியவை, «\\mathbb Q»-ன் மீது உண்மையாகுமா எனச் சோதிக்க. «a\\ast b=\\left(\\dfrac{a+b}{2}\\right)»; «\\forall a,b\\in\\mathbb Q».",
+          "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "The English stem repeats the operation and domain Q in the second subpart. The Tamil subpart refers to the same operation and states Q once."
     },
     "6": {
       "enPage": 236,
       "taPage": 250,
       "prompt": [
         {
-          "en": "Fill in the operation table on A={a,b,c} so the operation is commutative.",
-          "ta": "A={a,b,c} என்ற கணத்தின் மீது செயலி பரிமாற்றுப் பண்பு பெறுமாறு அட்டவணையை நிரப்புக.",
+          "en": "Fill in the following table so that the binary operation «\\ast» on «A=\\{a,b,c\\}» is commutative.",
+          "ta": "«\\ast» என்ற ஈருறுப்புச் செயலி ஆனது «A=\\{a,b,c\\}» என்ற கணத்தின் மீது பரிமாற்று விதிக்கு கட்டுப்பட்டால் பின்வரும் பட்டியலைப் பூர்த்தி செய்க.",
           "math": [
             "\\begin{array}{c|ccc}\\ast&a&b&c\\\\\\hline a&b&&\\\\b&c&b&a\\\\c&a&&c\\end{array}"
           ]
@@ -134,27 +139,37 @@
       "taPage": 250,
       "prompt": [
         {
-          "en": "Determine whether the operation on A={a,b,c,d} is commutative and associative.",
-          "ta": "A={a,b,c,d} என்ற கணத்தின் மீதான செயலி பரிமாற்றுப் பண்பையும் சேர்ப்புப் பண்பையும் பெற்றுள்ளதா?",
+          "en": "Consider the binary operation «\\ast» defined on the set «A=\\{a,b,c,d\\}» by the following table:",
+          "ta": "«A=\\{a,b,c,d\\}» என்ற கணத்தின் மீது «\\ast» என்ற ஈருறுப்புச் செயலியை பின்வரும் பட்டியலுடன் கருதுக.",
           "math": [
             "\\begin{array}{c|cccc}\\ast&a&b&c&d\\\\\\hline a&a&c&b&d\\\\b&d&a&b&c\\\\c&c&d&a&a\\\\d&d&b&a&c\\end{array}"
           ]
+        },
+        {
+          "en": "Is it commutative and associative?",
+          "ta": "இது பரிமாற்றுப்பண்பு மற்றும் சேர்ப்புப் பண்புகளைப் பெற்றுள்ளதா?",
+          "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "The English answer wording is ambiguous. The Tamil answer and the operation table show that both properties fail."
     },
     "8-i": {
       "enPage": 236,
       "taPage": 251,
       "prompt": [
         {
-          "en": "For the three Boolean matrices of the same size, find the indicated result.",
-          "ta": "ஒரே அளவுள்ள மூன்று பூலியன் அணிகளுக்கு, குறிக்கப்பட்ட பெறுபேற்றைக் காண்க.",
+          "en": "Let",
+          "ta": "Let",
           "math": [
             "A=\\begin{pmatrix}1&0&1&0\\\\0&1&0&1\\\\1&0&0&1\\end{pmatrix}",
             "B=\\begin{pmatrix}0&1&0&1\\\\1&0&1&0\\\\1&0&0&1\\end{pmatrix}",
-            "C=\\begin{pmatrix}1&1&0&1\\\\0&1&1&0\\\\1&1&1&1\\end{pmatrix}",
-            "A\\lor B"
+            "C=\\begin{pmatrix}1&1&0&1\\\\0&1&1&0\\\\1&1&1&1\\end{pmatrix}"
           ]
+        },
+        {
+          "en": "be any three boolean matrices of the same type. Find «A\\lor B»",
+          "ta": "என்பவைகள்ஒரே மாதிரியான வகையினை உடைய ஏதேனும் மூன்று பூலியன் அணிகள் எனில், «A\\lor B» ஆகியவைகளைக் காண்க.",
+          "math": []
         }
       ]
     },
@@ -163,14 +178,18 @@
       "taPage": 251,
       "prompt": [
         {
-          "en": "For the three Boolean matrices of the same size, find the indicated result.",
-          "ta": "ஒரே அளவுள்ள மூன்று பூலியன் அணிகளுக்கு, குறிக்கப்பட்ட பெறுபேற்றைக் காண்க.",
+          "en": "Let",
+          "ta": "Let",
           "math": [
             "A=\\begin{pmatrix}1&0&1&0\\\\0&1&0&1\\\\1&0&0&1\\end{pmatrix}",
             "B=\\begin{pmatrix}0&1&0&1\\\\1&0&1&0\\\\1&0&0&1\\end{pmatrix}",
-            "C=\\begin{pmatrix}1&1&0&1\\\\0&1&1&0\\\\1&1&1&1\\end{pmatrix}",
-            "A\\land B"
+            "C=\\begin{pmatrix}1&1&0&1\\\\0&1&1&0\\\\1&1&1&1\\end{pmatrix}"
           ]
+        },
+        {
+          "en": "be any three boolean matrices of the same type. Find «A\\land B»",
+          "ta": "என்பவைகள்ஒரே மாதிரியான வகையினை உடைய ஏதேனும் மூன்று பூலியன் அணிகள் எனில், «A\\land B» ஆகியவைகளைக் காண்க.",
+          "math": []
         }
       ]
     },
@@ -179,14 +198,18 @@
       "taPage": 251,
       "prompt": [
         {
-          "en": "For the three Boolean matrices of the same size, find the indicated result.",
-          "ta": "ஒரே அளவுள்ள மூன்று பூலியன் அணிகளுக்கு, குறிக்கப்பட்ட பெறுபேற்றைக் காண்க.",
+          "en": "Let",
+          "ta": "Let",
           "math": [
             "A=\\begin{pmatrix}1&0&1&0\\\\0&1&0&1\\\\1&0&0&1\\end{pmatrix}",
             "B=\\begin{pmatrix}0&1&0&1\\\\1&0&1&0\\\\1&0&0&1\\end{pmatrix}",
-            "C=\\begin{pmatrix}1&1&0&1\\\\0&1&1&0\\\\1&1&1&1\\end{pmatrix}",
-            "(A\\lor B)\\land C"
+            "C=\\begin{pmatrix}1&1&0&1\\\\0&1&1&0\\\\1&1&1&1\\end{pmatrix}"
           ]
+        },
+        {
+          "en": "be any three boolean matrices of the same type. Find «(A\\lor B)\\land C»",
+          "ta": "என்பவைகள்ஒரே மாதிரியான வகையினை உடைய ஏதேனும் மூன்று பூலியன் அணிகள் எனில், «(A\\lor B)\\land C» ஆகியவைகளைக் காண்க.",
+          "math": []
         }
       ]
     },
@@ -195,14 +218,18 @@
       "taPage": 251,
       "prompt": [
         {
-          "en": "For the three Boolean matrices of the same size, find the indicated result.",
-          "ta": "ஒரே அளவுள்ள மூன்று பூலியன் அணிகளுக்கு, குறிக்கப்பட்ட பெறுபேற்றைக் காண்க.",
+          "en": "Let",
+          "ta": "Let",
           "math": [
             "A=\\begin{pmatrix}1&0&1&0\\\\0&1&0&1\\\\1&0&0&1\\end{pmatrix}",
             "B=\\begin{pmatrix}0&1&0&1\\\\1&0&1&0\\\\1&0&0&1\\end{pmatrix}",
-            "C=\\begin{pmatrix}1&1&0&1\\\\0&1&1&0\\\\1&1&1&1\\end{pmatrix}",
-            "(A\\land B)\\lor C"
+            "C=\\begin{pmatrix}1&1&0&1\\\\0&1&1&0\\\\1&1&1&1\\end{pmatrix}"
           ]
+        },
+        {
+          "en": "be any three boolean matrices of the same type. Find «(A\\land B)\\lor C»",
+          "ta": "என்பவைகள்ஒரே மாதிரியான வகையினை உடைய ஏதேனும் மூன்று பூலியன் அணிகள் எனில், «(A\\land B)\\lor C» ஆகியவைகளைக் காண்க.",
+          "math": []
         }
       ]
     },
@@ -211,54 +238,90 @@
       "taPage": 251,
       "prompt": [
         {
-          "en": "Determine whether M is closed under matrix multiplication. If so, check commutativity and associativity.",
-          "ta": "அணிப் பெருக்கலைப் பொறுத்து M அடைவு பெற்றுள்ளதா? அவ்வாறெனில் பரிமாற்று, சேர்ப்புப் பண்புகளைச் சோதிக்கவும்.",
-          "math": [
-            "M=\\left\\{\\begin{pmatrix}x&x\\\\x&x\\end{pmatrix}:x\\in\\mathbb R\\setminus\\{0\\}\\right\\}"
-          ]
+          "en": "Let «M=\\left\\{\\begin{pmatrix}x&x\\\\x&x\\end{pmatrix}:x\\in\\mathbb R\\setminus\\{0\\}\\right\\}» and let «\\ast» be the matrix multiplication. Determine whether «M» is closed under «\\ast». If so, examine the commutative and associative properties satisfied by «\\ast» on «M».",
+          "ta": "«M=\\left\\{\\begin{pmatrix}x&x\\\\x&x\\end{pmatrix}:x\\in\\mathbb R\\setminus\\{0\\}\\right\\}» என்க. «\\ast» என்பது அணிப் பெருக்கல் எனக் கொள்க. «\\ast» ஆனது «M»-ன் மீது அடைவு பெற்றுள்ளதா எனத் தீர்மானிக்க. அவ்வாறெனில், «\\ast» ஆனது «M»-ன் மீது பரிமாற்றுப் பண்பு, சேர்ப்புப் பண்புகளையும் நிறைவு செய்யுமா எனச் சோதிக்க.",
+          "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "Both printed answer keys omit Question 9; matrix multiplication supplies the stated conclusions."
     },
     "9-ii": {
       "enPage": 236,
       "taPage": 251,
       "prompt": [
         {
-          "en": "Determine whether M is closed under matrix multiplication. If so, check for an identity and inverses within M.",
-          "ta": "அணிப் பெருக்கலைப் பொறுத்து M அடைவு பெற்றுள்ளதா? அவ்வாறெனில் M-இல் சமனியும் எதிர்மறை உறுப்புகளும் உள்ளனவா எனச் சோதிக்கவும்.",
-          "math": [
-            "M=\\left\\{\\begin{pmatrix}x&x\\\\x&x\\end{pmatrix}:x\\in\\mathbb R\\setminus\\{0\\}\\right\\}"
-          ]
+          "en": "Let «M=\\left\\{\\begin{pmatrix}x&x\\\\x&x\\end{pmatrix}:x\\in\\mathbb R\\setminus\\{0\\}\\right\\}» and let «\\ast» be the matrix multiplication. Determine whether «M» is closed under «\\ast». If so, examine the existence of identity, existence of inverse properties for the operation «\\ast» on «M».",
+          "ta": "«M=\\left\\{\\begin{pmatrix}x&x\\\\x&x\\end{pmatrix}:x\\in\\mathbb R\\setminus\\{0\\}\\right\\}» என்க. «\\ast» என்பது அணிப் பெருக்கல் எனக் கொள்க. «\\ast» ஆனது «M»-ன் மீது அடைவு பெற்றுள்ளதா எனத் தீர்மானிக்க. அவ்வாறெனில், «M»-ன் மீது சமனிப்பண்பு மற்றும் எதிர்மறைப் பண்புகளை நிறைவு செய்யுமா எனவும் சோதிக்க.",
+          "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "Both printed answer keys omit Question 9; matrix multiplication supplies the stated conclusions. The English subpart repeats the operation symbol when listing the requested identity and inverse properties."
     },
     "10-i": {
       "enPage": 236,
       "taPage": 251,
       "prompt": [
         {
-          "en": "Is the operation binary on A? If so, check commutativity and associativity.",
-          "ta": "A-ன் மீது இது ஓர் ஈருறுப்புச் செயலியா? அவ்வாறெனில் பரிமாற்று, சேர்ப்புப் பண்புகளைச் சோதிக்கவும்.",
-          "math": [
-            "A=\\mathbb Q\\setminus\\{1\\}",
-            "x\\ast y=x+y-xy"
-          ]
+          "en": "Let «A» be «\\mathbb Q\\setminus\\{1\\}». Define «\\ast» on «A» by «x\\ast y=x+y-xy». Is «\\ast» binary on «A»? If so, examine the commutative and associative properties satisfied by «\\ast» on «A».",
+          "ta": "«A=\\mathbb Q\\setminus\\{1\\}» என்க. «A»-ன் மீது «\\ast» பின்வருமாறு வரையறுக்கப்படுகிறது. «x\\ast y=x+y-xy» எனில் «\\ast» ஆனது «A»-ன் மீது அடைவு பெற்றுள்ளதா? அவ்வாறெனில், «A»-ன் மீது «\\ast» ஆனது பரிமாற்று விதி மற்றும் சேர்ப்பு விதிகளை நிறைவு செய்யுமா எனச் சோதிக்க.",
+          "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "English states the set assignment in words and names A after the final clause. Tamil writes A=Q minus {1} as a single formula and names A before the properties."
     },
     "10-ii": {
       "enPage": 236,
       "taPage": 251,
       "prompt": [
         {
-          "en": "Is the operation binary on A? If so, check for an identity and inverses.",
-          "ta": "A-ன் மீது இது ஓர் ஈருறுப்புச் செயலியா? அவ்வாறெனில் சமனியும் எதிர்மறை உறுப்புகளும் உள்ளனவா எனச் சோதிக்கவும்.",
-          "math": [
-            "A=\\mathbb Q\\setminus\\{1\\}",
-            "x\\ast y=x+y-xy"
-          ]
+          "en": "Let «A» be «\\mathbb Q\\setminus\\{1\\}». Define «\\ast» on «A» by «x\\ast y=x+y-xy». Is «\\ast» binary on «A»? If so, examine the existence of identity, existence of inverse properties for the operation «\\ast» on «A».",
+          "ta": "«A=\\mathbb Q\\setminus\\{1\\}» என்க. «A»-ன் மீது «\\ast» பின்வருமாறு வரையறுக்கப்படுகிறது. «x\\ast y=x+y-xy» எனில் «\\ast» ஆனது «A»-ன் மீது அடைவு பெற்றுள்ளதா? அவ்வாறெனில், «A»-ன் மீது «\\ast» ஆனது சமனிப்பண்பு மற்றும் எதிர்மறைப் பண்புகளை நிறைவு செய்யுமா எனச் சோதிக்க.",
+          "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "English states the set assignment in words and names A after the final clause. Tamil writes A=Q minus {1} as a single formula and names A before the properties."
     }
+  },
+  "sourceVerification": {
+    "edition": "2025 revised",
+    "en": {
+      "sha256": "379e496ea7d093fe5cf8a9a3801128a5645344b1c431d6ed9665886751c48c75",
+      "questionPrintedPages": [
+        235,
+        236
+      ],
+      "questionPdfPages": [
+        239,
+        240
+      ],
+      "answerPrintedPages": [
+        262,
+        263
+      ],
+      "answerPdfPages": [
+        266,
+        267
+      ]
+    },
+    "ta": {
+      "sha256": "3b5769235e90e3176719d15110a9eabbccbcbd3ec23d66cd12068a4115f4ebea",
+      "questionPrintedPages": [
+        250,
+        251
+      ],
+      "questionPdfPages": [
+        254,
+        255
+      ],
+      "answerPrintedPages": [
+        278,
+        279
+      ],
+      "answerPdfPages": [
+        282,
+        283
+      ]
+    },
+    "tamilEditorial": "pending"
   }
 }

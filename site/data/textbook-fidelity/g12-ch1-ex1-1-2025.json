@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "grade": 12,
+  "chapter": 1,
+  "exercise": "1.1",
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "sourceSha256": {
+    "en": "d930d0c7d4ca52ebdbceeeca3e2f11e372b0874024f69691b63a639d067feb3a",
+    "ta": "2aed3006325727da9cb9be4eaadb76d89586b71677200652c8c95b4ad66845e8"
+  },
+  "printedAnswerKeyPdfPage": {
+    "en": 290,
+    "ta": 318
+  },
+  "questions": {
+    "1-i": {
+      "enPage": 15,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "Find the adjoint of the following: (i) «\\begin{bmatrix}-3 & 4 \\\\ 6 & 2\\end{bmatrix}»",
+          "ta": "பின்வரும் அணிகளுக்குச் சேர்ப்பு அணி காண்க: (i) «\\begin{bmatrix}-3 & 4 \\\\ 6 & 2\\end{bmatrix}»",
+          "math": []
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 15,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "Find the adjoint of the following: (ii) «\\begin{bmatrix}2 & 3 & 1 \\\\ 3 & 4 & 1 \\\\ 3 & 7 & 2\\end{bmatrix}»",
+          "ta": "பின்வரும் அணிகளுக்குச் சேர்ப்பு அணி காண்க: (ii) «\\begin{bmatrix}2 & 3 & 1 \\\\ 3 & 4 & 1 \\\\ 3 & 7 & 2\\end{bmatrix}»",
+          "math": []
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 15,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "Find the adjoint of the following: (iii) «\\frac{1}{3} \\begin{bmatrix}2 & 2 & 1 \\\\ -2 & 1 & 2 \\\\ 1 & -2 & 2\\end{bmatrix}»",
+          "ta": "பின்வரும் அணிகளுக்குச் சேர்ப்பு அணி காண்க: (iii) «\\frac{1}{3} \\begin{bmatrix}2 & 2 & 1 \\\\ -2 & 1 & 2 \\\\ 1 & -2 & 2\\end{bmatrix}»",
+          "math": []
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 15,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "Find the inverse (if it exists) of the following: (i) «\\begin{bmatrix}-2 & 4 \\\\ 1 & -3\\end{bmatrix}»",
+          "ta": "பின்வரும் அணிகளுக்கு நேர்மாறு (காண முடியுமெனில்) நேர்மாறு காண்க: (i) «\\begin{bmatrix}-2 & 4 \\\\ 1 & -3\\end{bmatrix}»",
+          "math": []
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 15,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "Find the inverse (if it exists) of the following: (ii) «\\begin{bmatrix}5 & 1 & 1 \\\\ 1 & 5 & 1 \\\\ 1 & 1 & 5\\end{bmatrix}»",
+          "ta": "பின்வரும் அணிகளுக்கு நேர்மாறு (காண முடியுமெனில்) நேர்மாறு காண்க: (ii) «\\begin{bmatrix}5 & 1 & 1 \\\\ 1 & 5 & 1 \\\\ 1 & 1 & 5\\end{bmatrix}»",
+          "math": []
+        }
+      ]
+    },
+    "2-iii": {
+      "enPage": 15,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "Find the inverse (if it exists) of the following: (iii) «\\begin{bmatrix}2 & 3 & 1 \\\\ 3 & 4 & 1 \\\\ 3 & 7 & 2\\end{bmatrix}»",
+          "ta": "பின்வரும் அணிகளுக்கு நேர்மாறு (காண முடியுமெனில்) நேர்மாறு காண்க: (iii) «\\begin{bmatrix}2 & 3 & 1 \\\\ 3 & 4 & 1 \\\\ 3 & 7 & 2\\end{bmatrix}»",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 15,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "If F(α) = «\\begin{bmatrix}\\cos \\alpha  & 0 & \\sin \\alpha  \\\\ 0 & 1 & 0 \\\\ -\\sin \\alpha  & 0 & \\cos \\alpha \\end{bmatrix}», show that [F(α)]⁻¹ = F(−α).",
+          "ta": "F(α) = «\\begin{bmatrix}\\cos \\alpha  & 0 & \\sin \\alpha  \\\\ 0 & 1 & 0 \\\\ -\\sin \\alpha  & 0 & \\cos \\alpha \\end{bmatrix}» எனில், [F(α)]⁻¹ = F(−α) எனக்காட்டுக.",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 15,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "If A = «\\begin{bmatrix}5 & 3 \\\\ -1 & -2\\end{bmatrix}», show that A² − 3A − 7I₂ = O₂. Hence find A⁻¹.",
+          "ta": "A = «\\begin{bmatrix}5 & 3 \\\\ -1 & -2\\end{bmatrix}» எனில், A² − 3A − 7I₂ = O₂ எனக்காட்டுக. இதன் மூலம் A⁻¹ காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "5": {
+      "enPage": 15,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "If A = «\\frac{1}{9}»«\\begin{bmatrix}-8 & 1 & 4 \\\\ 4 & 4 & 7 \\\\ 1 & -8 & 4\\end{bmatrix}», prove that A⁻¹ = Aᵀ.",
+          "ta": "A = «\\frac{1}{9}»«\\begin{bmatrix}-8 & 1 & 4 \\\\ 4 & 4 & 7 \\\\ 1 & -8 & 4\\end{bmatrix}» எனில், A⁻¹ = Aᵀ என நிறுவுக.",
+          "math": []
+        }
+      ]
+    },
+    "6": {
+      "enPage": 16,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "If A = «\\begin{bmatrix}8 & -4 \\\\ -5 & 3\\end{bmatrix}», verify that A(adj A) = (adj A)A = |A|I₂.",
+          "ta": "A = «\\begin{bmatrix}8 & -4 \\\\ -5 & 3\\end{bmatrix}» எனில் A(adj A) = (adj A)A = |A|I₂ என்பதைச் சரிபார்க்க.",
+          "math": []
+        }
+      ]
+    },
+    "7": {
+      "enPage": 16,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "If A = «\\begin{bmatrix}3 & 2 \\\\ 7 & 5\\end{bmatrix}» and B = «\\begin{bmatrix}-1 & -3 \\\\ 5 & 2\\end{bmatrix}», verify that (AB)⁻¹ = B⁻¹A⁻¹.",
+          "ta": "A = «\\begin{bmatrix}3 & 2 \\\\ 7 & 5\\end{bmatrix}» மற்றும் B = «\\begin{bmatrix}-1 & -3 \\\\ 5 & 2\\end{bmatrix}» எனில் (AB)⁻¹ = B⁻¹A⁻¹ என்பதைச் சரிபார்க்க.",
+          "math": []
+        }
+      ]
+    },
+    "8": {
+      "enPage": 16,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "If adj(A) = «\\begin{bmatrix}2 & -4 & 2 \\\\ -3 & 12 & -7 \\\\ -2 & 0 & 2\\end{bmatrix}», find A.",
+          "ta": "adj(A) = «\\begin{bmatrix}2 & -4 & 2 \\\\ -3 & 12 & -7 \\\\ -2 & 0 & 2\\end{bmatrix}» எனில் A-ஐ காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "9": {
+      "enPage": 16,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "If adj(A) = «\\begin{bmatrix}0 & -2 & 0 \\\\ 6 & 2 & -6 \\\\ -3 & 0 & 6\\end{bmatrix}», find A⁻¹.",
+          "ta": "adj(A) = «\\begin{bmatrix}0 & -2 & 0 \\\\ 6 & 2 & -6 \\\\ -3 & 0 & 6\\end{bmatrix}» எனில் A⁻¹-ஐ காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "10": {
+      "enPage": 16,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "Find adj(adj(A)) if adj A = «\\begin{bmatrix}1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ -1 & 0 & 1\\end{bmatrix}».",
+          "ta": "adj A = «\\begin{bmatrix}1 & 0 & 1 \\\\ 0 & 2 & 0 \\\\ -1 & 0 & 1\\end{bmatrix}» எனில் adj(adj(A))-ஐ காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "11": {
+      "enPage": 16,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "A = «\\begin{bmatrix}1 & \\tan x \\\\ -\\tan x & 1\\end{bmatrix}», show that AᵀA⁻¹ = «\\begin{bmatrix}\\cos 2x & -\\sin 2x \\\\ \\sin 2x & \\cos 2x\\end{bmatrix}».",
+          "ta": "A = «\\begin{bmatrix}1 & \\tan x \\\\ -\\tan x & 1\\end{bmatrix}» எனில் AᵀA⁻¹ = «\\begin{bmatrix}\\cos 2x & -\\sin 2x \\\\ \\sin 2x & \\cos 2x\\end{bmatrix}» எனக்காட்டுக.",
+          "math": []
+        }
+      ]
+    },
+    "12": {
+      "enPage": 16,
+      "taPage": 16,
+      "prompt": [
+        {
+          "en": "Find the matrix A for which A «\\begin{bmatrix}5 & 3 \\\\ -1 & -2\\end{bmatrix}» = «\\begin{bmatrix}14 & 7 \\\\ 7 & 7\\end{bmatrix}».",
+          "ta": "A «\\begin{bmatrix}5 & 3 \\\\ -1 & -2\\end{bmatrix}» = «\\begin{bmatrix}14 & 7 \\\\ 7 & 7\\end{bmatrix}» எனில் A-ஐ காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "13": {
+      "enPage": 16,
+      "taPage": 17,
+      "prompt": [
+        {
+          "en": "Given A = «\\begin{bmatrix}1 & -1 \\\\ 2 & 0\\end{bmatrix}», B = «\\begin{bmatrix}3 & -2 \\\\ 1 & 1\\end{bmatrix}» and C = «\\begin{bmatrix}1 & 1 \\\\ 2 & 2\\end{bmatrix}», find a matrix X such that AXB = C.",
+          "ta": "A = «\\begin{bmatrix}1 & -1 \\\\ 2 & 0\\end{bmatrix}», B = «\\begin{bmatrix}3 & -2 \\\\ 1 & 1\\end{bmatrix}», C = «\\begin{bmatrix}1 & 1 \\\\ 2 & 2\\end{bmatrix}» மற்றும் AXB = C எனில் X என்ற அணியைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "14": {
+      "enPage": 16,
+      "taPage": 17,
+      "prompt": [
+        {
+          "en": "If A = «\\begin{bmatrix}0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0\\end{bmatrix}», show that A⁻¹ = «\\frac{1}{2}» (A² − 3I).",
+          "ta": "A = «\\begin{bmatrix}0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0\\end{bmatrix}» எனில் A⁻¹ = «\\frac{1}{2}» (A² − 3I) எனக்காட்டுக.",
+          "math": []
+        }
+      ]
+    },
+    "15": {
+      "enPage": 16,
+      "taPage": 17,
+      "prompt": [
+        {
+          "en": "Decrypt the received encoded message «\\begin{bmatrix}2 & -3\\end{bmatrix}»«\\begin{bmatrix}20 & 4\\end{bmatrix}» with the encryption matrix «\\begin{bmatrix}-1 & -1 \\\\ 2 & 1\\end{bmatrix}» and the decryption matrix as its inverse, where the system of codes are described by the numbers 1-26 to the letters A–Z respectively, and the number 0 to a blank space.",
+          "ta": "«\\begin{bmatrix}-1 & -1 \\\\ 2 & 1\\end{bmatrix}» என்ற அணியை பிந்தையப் பெருக்கல் சங்கேத மொழியாக்க அணியாகக் கொண்டு «\\begin{bmatrix}2 & -3\\end{bmatrix}»«\\begin{bmatrix}20 & 4\\end{bmatrix}» என்று பெறப்பட்டச் செய்தியை «\\begin{bmatrix}-1 & -1 \\\\ 2 & 1\\end{bmatrix}»-ன் நேர்மாறு அணியின் பிந்தையப் பெருக்கற் சாவியாகக் கொண்டு சங்கேத மொழி மாற்றம் செய்க. இங்கு ஆங்கில எழுத்துகள் A–Z-க்கு முறையே எண்கள் 1-26ஐயும், காலியிடத்திற்கு எண் 0ஐயும் பொருத்தி சங்கேத மொழியாக்கம் மற்றும் மொழிமாற்றம் செய்க.",
+          "math": []
+        }
+      ],
+      "sourceNotationDifference": "Tamil prints the encryption matrix twice, before the encoded rows and again for the inverse-key instruction. English prints the same matrix once."
+    }
+  }
+}

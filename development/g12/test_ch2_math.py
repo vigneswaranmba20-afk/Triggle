@@ -27,7 +27,10 @@ def verify_inventory():
     assert len(expected_ids) == 112, len(expected_ids)
     assert set(ch2.keys()) == expected_ids, (expected_ids - set(ch2), set(ch2) - expected_ids)
     for qid, r in ch2.items():
-        assert r['prompt'] and all(b['en'].strip() and b['ta'].strip() for b in r['prompt']), qid
+        assert r['prompt'] and all(
+            b['en'].strip() or b['ta'].strip() or b['math'] for b in r['prompt']
+        ), qid
+        assert all(any(b[lang].strip() for b in r['prompt']) for lang in ('en','ta')), qid
         assert r['quick'] and all(b['en'].strip() and b['ta'].strip() for b in r['quick']), qid
         assert r['deep'] and all(b['en'].strip() and b['ta'].strip() for b in r['deep']), qid
         assert r['answer']['en'].strip() and r['answer']['ta'].strip() and r['answer']['math'], qid
@@ -322,6 +325,7 @@ def verify_ex2_9():
     # Independent SymPy verification of key MCQs
     q3 = item(9, "3")
     assert '«z, iz,»' in q3['prompt'][0]['en']
+    assert q3['assessmentHold'] == ['ta']
     assert '«z, iz,»' not in q3['prompt'][0]['ta'] and 'விடுபட்டுள்ளது' in q3['quick'][0]['ta']
     x, y = sp.symbols('x y', real=True)
     determinant = Matrix([[x, y], [-y, x]]).det()
@@ -350,7 +354,7 @@ def verify_ex2_9():
     assert expand((z1 + z2 + z3)**2 - 2*pairwise_products) == z1**2 + z2**2 + z3**2
     assert r'-2(z_1z_2+z_2z_3+z_3z_1)' in item(9, "13")['quick'][1]['math'][0]
     assert (2020 % 3, 4040 % 3) == (1, 2)
-    assert item(9, "21")['deep'][0]['math'] == [r'2020 \equiv 1 \pmod{3},\qquad 4040 \equiv 2 \pmod{3}']
+    assert item(9, "21")['deep'][0]['math'] == [r'2020 \equiv 1 \pmod{3}', r'4040 \equiv 2 \pmod{3}']
     assert simplify(om**2020 + om**4040 - (-1)) == 0  # Q21
     det23 = Matrix([[1, 1, 1], [1, -om**2 - 1, om**2], [1, om**2, om**7]]).det()
     assert simplify(det23 / 3 - (-sqrt(3) * I)) == 0  # Q23

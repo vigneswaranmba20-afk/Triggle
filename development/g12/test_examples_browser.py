@@ -8,7 +8,8 @@ import sys
 import threading
 
 from playwright.sync_api import expect, sync_playwright
-from test_browser import Silent
+from socrates_inventory import load_data
+from test_browser import Silent, open_detailed_solution
 
 
 def run(build: Path):
@@ -18,6 +19,7 @@ def run(build: Path):
     questions = json.loads((build / 'questions.json').read_text(encoding='utf-8'))
     examples = [q for q in questions if q.get('kind') == 'textbook-example' and q['chapter'] in (1, 2, 3, 4)]
     assert len(examples) == 136, len(examples)
+    overlays = load_data(build / 'socrates-ch6-data.js')
 
     errors, missing = [], []
     try:
@@ -44,14 +46,17 @@ def run(build: Path):
 
                     # Open first example and check EN + TA toggle, deep toggle, nav, breadcrumb
                     page.locator('.exercise-grid a').first.tap()
-                    expect(page.locator('main')).to_have_attribute('data-route', f'g12-ch{ch}-example-{ch}.1')
+                    route = f'g12-ch{ch}-example-{ch}.1'
+                    expect(page.locator('main')).to_have_attribute('data-route', route)
                     expect(page.locator('h1')).to_contain_text(f'Example {ch}.1')
-                    page.locator('#deep summary').tap()
-                    expect(page.locator('#deep')).to_have_attribute('open', '')
+                    solution = open_detailed_solution(page, route, overlays)
                     page.locator('#language').tap()
                     expect(page.locator('html')).to_have_attribute('lang', 'ta')
                     expect(page.locator('h1')).to_contain_text(f'எடுத்துக்காட்டு {ch}.1')
-                    expect(page.locator('#deep')).to_have_attribute('open', '')
+                    if route in overlays:
+                        expect(solution).to_have_attribute('data-mode', 'detailed')
+                    else:
+                        expect(solution).to_have_attribute('open', '')
                     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), f'TA overflow at ch{ch} ex1 ({width}px)'
                     page.locator('.nav-top a.next').tap()
                     expect(page.locator('main')).to_have_attribute('data-route', f'g12-ch{ch}-example-{ch}.2')
@@ -70,7 +75,7 @@ def run(build: Path):
                 for q in examples:
                     page.evaluate('(id) => location.hash = id', q['id'])
                     page.wait_for_function('(id) => document.querySelector("main").dataset.route === id', arg=q['id'])
-                    page.locator('#deep').evaluate('d => d.open = true')
+                    open_detailed_solution(page, q['id'], overlays)
                     assert page.locator('.katex-error').count() == 0, f'KaTeX error on {q["id"]} ({lang})'
                     assert page.locator('.answer').inner_text().strip(), f'Empty answer on {q["id"]} ({lang})'
                     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), f'Overflow on {q["id"]} ({lang})'

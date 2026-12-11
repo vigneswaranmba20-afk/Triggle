@@ -157,8 +157,8 @@ def check_rows():
         (6,'1-i'):[1,1,1],(6,'1-ii'):[(7-5*t)/10,(5*t-1)/10,t],(6,'1-iii'):None,(6,'1-iv'):[(2+u-t)/2,u,t],
         (7,'1-i'):[-t,-2*t,t],(7,'1-ii'):[0,0,0],(7,'3'):[2,7,6,4]}
     # Textual formulas shown to students are separately bound to these independent witnesses.
-    displayed=[r'(x,y,z)=(-1,4,4)',r'(x,y,z)=(3,1,2)',r'(a,b,c)=(2,1,6)',r'(x,y,z)=(30000,15000,20000)',r'(a,b,c)=(1,3,-10),\quad y(7)=49+21-10=60',
-               r'(x,y,z)=(1,1,1)',r'(x,y,z)=\left(\frac{7-5t}{10},\frac{5t-1}{10},t\right),\ t\in\mathbb R',r'0=1',r'(x,y,z)=\left(\frac{2+s-t}{2},s,t\right),\ s,t\in\mathbb R',
+    displayed=[r'(x,y,z)=(-1,4,4)',r'(x,y,z)=(3,1,2)',r'(a,b,c)=(2,1,6)',r'(x,y,z)=(30000,15000,20000)',r'\begin{gathered}(a,b,c)=(1,3,-10)\\y(7)=49+21-10=60\end{gathered}',
+               r'(x,y,z)=(1,1,1)',r'\begin{gathered}(x,y,z)=\left(\frac{7-5t}{10},\frac{5t-1}{10},t\right)\\t\in\mathbb R\end{gathered}',r'0=1',r'\begin{gathered}(x,y,z)=\left(\frac{2+s-t}{2},s,t\right)\\s,t\in\mathbb R\end{gathered}',
                r'(x,y,z)=(-t,-2t,t),\ t\in\mathbb R',r'(x,y,z)=(0,0,0)',r'2\mathrm{C_2H_6}+7\mathrm{O_2}\longrightarrow6\mathrm{H_2O}+4\mathrm{CO_2}']
     count=0
     printed=0
@@ -238,6 +238,11 @@ def check_mcq():
     for key,source in EX18['questions'].items():
         assert row(8,key)['prompt']==source['prompt']
         assert row(8,key)['pages']=={'en':source['enPage'],'ta':source['taPage']}
+        assert row(8,key)['options']==source['options']
+        assert row(8,key).get('assessmentHold')==source.get('assessmentHold')
+        assert source['printedChoice']['en']==source['printedChoice']['ta']
+    assert len(EX18['questions'])==25
+    assert row(8,'1')['assessmentHold']==['en','ta']
     # Invertible A commuting with its transpose implies (A^-1 A^T)(A(A^T)^-1)=I.
     P=s.MatrixSymbol('P',3,3);assert s.simplify(P**-1*P*P.T*(P.T)**-1)==s.Identity(3);option(2,'I_3')
     A3=M([[3,5],[1,2]]);assert adj(adj(A3)).det()/(3*A3).det()==s.Rational(1,9);option(3,r'\frac19')
@@ -262,12 +267,12 @@ def check_mcq():
     option_mat(17,M([[1,-2],[-3,1]])*M([[2,3],[4,-1]]))
     option(18,str(M([[1,2,3,4],[2,4,6,8],[-1,-2,-3,-4]]).rank()))
     m,n=s.symbols('m n');assert s.simplify(A*M([(m*d-b*n)/D,(a*n-m*c)/D])-M([m,n]))==s.zeros(2,1)
-    option(19,r'(e^{\Delta_1/\Delta_3},e^{\Delta_2/\Delta_3})')
+    option(19,r'e^{(\Delta_1/\Delta_3)},e^{(\Delta_2/\Delta_3)}')
     assert adj(M([[a,b],[b,c]])).is_symmetric() and adj(s.diag(a,b)).is_diagonal()
     assert adj(2*s.eye(2))!=4*s.eye(2) and s.simplify(A*adj(A)-D*s.eye(2))==s.zeros(2)
-    option(20,r'\mathrm{(i),(ii),(iv)}')
+    assert row(8,'20')['options'][3]['en']=='(i), (ii) and (iv)' and row(8,'20')['correct']==[4];passed_item(8,20)
     assert aa.rank()==aa.row_join(M([0,0])).rank()==2 and s.zeros(2).rank()==0
-    assert row(8,'21')['options'][1]['en']=='Consistent' and row(8,'21')['correct']==[2];passed_item(8,21)
+    assert row(8,'21')['options'][1]['en']=='consistent' and row(8,'21')['correct']==[2];passed_item(8,21)
     assert en(8,22)=='Options 2 and 4' and row(8,22)['answer']['ta']=='விடைகள் 2 மற்றும் 4'
     ss,cc=s.sin(z),s.cos(z)
     det=M([[1,ss,-cc],[cc,-1,1],[ss,1,-1]]).det()

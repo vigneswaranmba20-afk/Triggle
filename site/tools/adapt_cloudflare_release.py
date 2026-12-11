@@ -88,6 +88,9 @@ https://*.triggle-direct.pages.dev/*
 REPO_ROOT = Path(__file__).resolve().parents[2]
 G12_WORKER_SRC = REPO_ROOT / "development/g12/cloudflare_worker.js"
 G12_ROUTES_SRC = REPO_ROOT / "development/g12/cloudflare_routes.json"
+G12_SEARCH_PATHS = ["/site/class-12/"] + [
+    f"/site/class-12/chapter-{chapter}/" for chapter in range(1, 13)
+]
 
 def verify_maths_downloads(exam_dir):
     """Reject missing, unexpected, or altered files in the public PDF archive."""
@@ -198,13 +201,24 @@ def adapt(root):
     tree = ET.fromstring(sitemap)
     urls = [node.text for node in tree.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
     alternates = tree.findall(".//{http://www.w3.org/1999/xhtml}link")
-    assert len(urls) == 40 and len(set(urls)) == 40, "Unexpected sitemap coverage"
+    assert len(urls) == len(set(urls)), "Duplicate sitemap URLs"
     assert len(alternates) == 120, f"Expected 120 hreflang links in sitemap, got {len(alternates)}"
-    assert all(urlsplit(u).scheme == "https" and urlsplit(u).netloc == "samacheermaths.in"
-               and urlsplit(u).path == "/site/" for u in urls)
-    assert sum("lang=ta" in u for u in urls) == 20
-    assert sum("class=9" in u for u in urls) == 20
-    assert sum("class=10" in u for u in urls) == 18
+    parsed = [urlsplit(u) for u in urls]
+    assert all(u.scheme == "https" and u.netloc == "samacheermaths.in" and not u.fragment for u in parsed)
+    base = [u for u in parsed if u.path == "/site/"]
+    assert len(base) == 40, "Unexpected Grade 9/10 sitemap coverage"
+    assert sum("lang=ta" in u.query for u in base) == 20
+    assert sum("class=9" in u.query for u in base) == 20
+    assert sum("class=10" in u.query for u in base) == 18
+    g12_search = [u for u in parsed if u.path != "/site/"]
+    if g12_search:
+        assert {u.path for u in g12_search} == set(G12_SEARCH_PATHS) and all(not u.query for u in g12_search)
+        assert (site / "g12-preview/questions.json").is_file(), "Class 12 search pages require the student reader"
+        for u in g12_search:
+            file = root / u.path.lstrip("/") / "index.html"
+            text = file.read_text(encoding="utf-8")
+            assert text.count(MIRROR_META) == 1 and f'<link rel="canonical" href="{u.geturl()}">' in text
+            file.write_text(text.replace(MIRROR_META + "\n", ""), encoding="utf-8")
     robots_text = robots_path.read_text(encoding="utf-8") if robots_path.is_file() else ROBOTS_TXT
     assert "Sitemap: https://samacheermaths.in/sitemap.xml" in robots_text
     assert "Disallow: /*class=11" in robots_text and "Disallow: /*class=12" in robots_text

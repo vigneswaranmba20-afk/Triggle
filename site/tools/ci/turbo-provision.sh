@@ -34,6 +34,17 @@ if bounded 45 node site/tools/ci/turbo-provision.cjs check "$mode" &&
  exit 0
 fi
 echo "TURBO browser setup: full dependency installation fallback ($mode)"
+# Playwright installs these runtime libraries from Ubuntu. A failing Microsoft
+# feed on the disposable hosted runner must not block Ubuntu package metadata.
+if [[ "${RUNNER_ENVIRONMENT:-}" == github-hosted ]]; then
+ for source in /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/microsoft.list; do
+  if [[ -f "$source" ]] &&
+     grep -q 'https://packages.microsoft.com/ubuntu/' "$source" &&
+     ! grep -E 'https?://' "$source" | grep -vq 'https://packages.microsoft.com/ubuntu/'; then
+   bounded 15 sudo mv "$source" "$source.triggle-disabled"
+  fi
+ done
+fi
 if [[ "$mode" == webkit ]]; then
  for source in /etc/apt/sources.list /etc/apt/sources.list.d/ubuntu.sources /etc/apt/apt-mirrors.txt; do
   [ -f "$source" ] || continue

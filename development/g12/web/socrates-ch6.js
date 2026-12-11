@@ -112,12 +112,17 @@ function renderSocratesQuestion(q,prompt){
   const wrap=el('div','','vp-pilot sc6-pilot'),toggle=el('div','','vp-toggle'),panel=el('section','','card quick vp-panel');
   toggle.setAttribute('role','group');toggle.setAttribute('aria-label',T('Solution mode','தீர்வு முறை'));panel.id='vp-solution';
   const total=item.steps.reduce((sum,s)=>sum+s.m,0);
+  const markLabel=count=>count+' '+T(count===1?'mark':'marks',count===1?'மதிப்பெண்':'மதிப்பெண்கள்');
   const controls=['exam','detailed'].map(mode=>{const b=el('button',mode==='exam'?T('Exam Mode','தேர்வு முறை'):T('Detailed Mode','விரிவான முறை'));b.type='button';b.dataset.mode=mode;b.setAttribute('aria-controls',panel.id);b.onclick=()=>{vectorProofMode=mode;show();};toggle.append(b);return b;});
   if(placement?.prompt)prompt.append(renderSocratesFigure(q,item));
   const para=(en,ta)=>paragraph({en,ta,math:[]});
   function stage(name,step,number,exam,withFigure){
-    const block=el('section','','vp-stage');const head=el('div','','vp-stage-heading');const title=el('h3',number+'. '+name);head.append(title);
-    if(exam){const mark=el('span',T(step.m+' '+(step.m===1?'mark':'marks'),step.m+' '+(step.m===1?'மதிப்பெண்':'மதிப்பெண்கள்')),'vp-mark');mark.dataset.marks=String(step.m);head.append(mark);}
+    const block=el('section','','vp-stage');const head=el('div','','vp-stage-heading');const title=el('h3',number+'. ');
+    for(const [index,part] of name.split(/«([^»]+)»/).entries()){
+      title.append(index%2 ? math(part,false) : part);
+    }
+    head.append(title);
+    if(exam){const mark=el('span',markLabel(step.m),'vp-mark');mark.dataset.marks=String(step.m);head.append(mark);}
     block.dataset.solutionStep=String(number);
     block.append(head);
     if(withFigure)block.append(renderSocratesFigure(q,item));
@@ -150,7 +155,7 @@ function renderSocratesQuestion(q,prompt){
         note.append(el('p',T('Published March 2024 marking scheme · Q33 · page 4. Equivalent rigorous solutions may receive full credit.','வெளியிடப்பட்ட மார்ச் 2024 மதிப்பீட்டு வழிகாட்டி · வினா 33 · பக்கம் 4. சமமான சரியான முறைகளுக்கும் முழு மதிப்பெண் வழங்கலாம்.')));
         const a=el('a',T('View published marking key','வெளியிடப்பட்ட விடைக்குறிப்பு'));a.href=item.key.url;a.target='_blank';a.rel='noopener noreferrer';note.append(a);
       }else if(item.historical){
-        note.append(el('p',T(item.historical.session+' · '+item.historical.question+' · '+total+' marks in the exam. Step allocation is a suggested study guide, not a verified official key.','முந்தைய தேர்வில் '+total+' மதிப்பெண்கள். மேலுள்ள படிநிலை ஒதுக்கீடு பரிந்துரைக்கப்பட்ட கற்றல் வழிகாட்டி; சரிபார்க்கப்பட்ட அதிகாரப்பூர்வ விடைக்குறிப்பு அல்ல.')));
+        note.append(el('p',T(item.historical.session+' · '+item.historical.question+' · '+markLabel(total)+' in the exam. Step allocation is a suggested study guide, not a verified official key.','முந்தைய தேர்வில் '+markLabel(total)+'. மேலுள்ள படிநிலை ஒதுக்கீடு பரிந்துரைக்கப்பட்ட கற்றல் வழிகாட்டி; சரிபார்க்கப்பட்ட அதிகாரப்பூர்வ விடைக்குறிப்பு அல்ல.')));
       }else{
         note.append(el('p',T('Suggested practice marks and step allocation, not an official marking scheme or prediction.','பரிந்துரைக்கப்பட்ட பயிற்சி மதிப்பெண்களும் படிநிலை ஒதுக்கீடும்; அதிகாரப்பூர்வ மதிப்பீட்டு வழிகாட்டியோ கணிப்போ அல்ல.')));
       }

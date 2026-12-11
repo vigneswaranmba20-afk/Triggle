@@ -64,10 +64,12 @@ def make_plan(registry, rows, raw, chapter, kind, workers, exercise=None, pilot=
     for row in rows:
         require(row['id'] not in source, f"Duplicate canonical row: {row['id']}")
         source[row['id']] = row
-    selected = {rid: meta for rid, meta in registry.items()
-                if meta['chapter'] == chapter and meta['example'] == (kind == 'examples')
-                and (exercise is None or meta['exercise'] == exercise)
-                and rid not in existing and rid != pilot}
+    scoped = {rid: meta for rid, meta in registry.items()
+              if meta['chapter'] == chapter and meta['example'] == (kind == 'examples')
+              and (exercise is None or meta['exercise'] == exercise) and rid != pilot}
+    holds = {rid: meta['assessmentHold'] for rid, meta in scoped.items() if meta.get('assessmentHold')}
+    require(not (holds.keys() & existing.keys()), 'A held question already has a scored overlay')
+    selected = {rid: meta for rid, meta in scoped.items() if rid not in existing and rid not in holds}
     require(bool(selected), 'No unprocessed routes in requested scope')
     groups = {}
     weights = {}
@@ -88,12 +90,15 @@ def make_plan(registry, rows, raw, chapter, kind, workers, exercise=None, pilot=
     require(len(assigned) == len(set(assigned)) and set(assigned) == set(selected), 'Assignment coverage mismatch')
     total = sum(weights.values())
     peak = max(lane['estimated_units'] for lane in lanes)
-    return {'schema': SCHEMA, 'authority': 'authoring_plan_only', 'chapter': chapter, 'kind': kind,
+    plan = {'schema': SCHEMA, 'authority': 'authoring_plan_only', 'chapter': chapter, 'kind': kind,
             'exercise': exercise, 'workers': workers, 'routes': len(selected),
             'baseline_sha256': hashlib.sha256(raw.encode()).hexdigest(),
-            'source_sha256': fingerprint({rid: [selected[rid], source[rid]] for rid in sorted(selected)}),
+            'source_sha256': fingerprint({rid: [scoped[rid], source[rid]] for rid in sorted(selected.keys() | holds.keys())}),
             'serial_units': total, 'peak_lane_units': peak, 'idealized_ratio': round(total / peak, 3),
             'lanes': lanes}
+    if holds:
+        plan['assessmentHolds'] = holds
+    return plan
 
 
 def collect(plan, fragments, existing):

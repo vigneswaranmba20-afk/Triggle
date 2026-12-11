@@ -34,6 +34,7 @@ def ex(n, prompt, quick, deep, answer, **extra):
         quick=quick,
         deep=deep,
         answer=answer,
+        **(dict(assessmentHold=["en", "ta"]) if n in (20, 22) else {}),
         **extra,
     )
 

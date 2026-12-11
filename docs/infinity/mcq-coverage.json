@@ -4,13 +4,13 @@
   "rights": "Existing reader records reused. No new textbook transcription introduced.",
   "textbookCanonicalCount": 250,
   "textbookLanguageCount": 500,
-  "textbookScoredInReview": 220,
-  "textbookHeldFromScoring": 30,
+  "textbookScoredInReview": 217,
+  "textbookHeldFromScoring": 33,
   "textbookWithConceptAndDifficultyTags": 250,
-  "originalCount": 143,
-  "originalNewConceptCount": 102,
+  "originalCount": 146,
+  "originalNewConceptCount": 105,
   "originalLegacyRouteCount": 41,
-  "originalOptionCount": 572,
+  "originalOptionCount": 584,
   "chapterPracticeCount": 12,
   "objectiveExerciseKeyPdf": {
     "1.8": {
@@ -543,7 +543,7 @@
         "ta"
       ],
       "solutionRoute": "#g12-ch1-ex1.8-q19",
-      "practiceDisposition": "eligible"
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch1-ex1-8-euclid-2025.json"
     },
     {
       "id": "g12-ch1-ex1.8-q20",
@@ -5393,7 +5393,7 @@
         "ta"
       ],
       "solutionRoute": "#g12-ch11-ex11.6-q3",
-      "practiceDisposition": "eligible"
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch11-ex11-6-2025.json"
     },
     {
       "id": "g12-ch11-ex11.6-q4",
@@ -5593,7 +5593,7 @@
         "ta"
       ],
       "solutionRoute": "#g12-ch11-ex11.6-q11",
-      "practiceDisposition": "reviewed_unlisted_solution"
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch11-ex11-6-2025.json"
     },
     {
       "id": "g12-ch11-ex11.6-q12",
@@ -5818,7 +5818,7 @@
         "ta"
       ],
       "solutionRoute": "#g12-ch11-ex11.6-q20",
-      "practiceDisposition": "eligible"
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch11-ex11-6-2025.json"
     },
     {
       "id": "g12-ch12-ex12.3-q1",
@@ -6432,6 +6432,48 @@
       ],
       "mathCheck": "test_content.py",
       "correct": "g12-ch6-vector-projection-signed-component-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch5-ellipse-hyperbola-parameters-ellipse-normal-at-vertex",
+      "chapter": 5,
+      "concept": "g12-ch5-ellipse-hyperbola-parameters",
+      "difficulty": "standard",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch5-ellipse-hyperbola-parameters-ellipse-normal-at-vertex-3",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch6-vector-projection-signed-work",
+      "chapter": 6,
+      "concept": "g12-ch6-vector-projection",
+      "difficulty": "standard",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch6-vector-projection-signed-work-2",
+      "independentReview": "ai_validated_human_review_pending"
+    },
+    {
+      "id": "g12-ch6-lines-planes-and-reflection-parametric-plane-to-cartesian",
+      "chapter": 6,
+      "concept": "g12-ch6-lines-planes-and-reflection",
+      "difficulty": "standard",
+      "legacyRoute": false,
+      "languages": [
+        "en",
+        "ta"
+      ],
+      "mathCheck": "test_content.py",
+      "correct": "g12-ch6-lines-planes-and-reflection-parametric-plane-to-cartesian-4",
       "independentReview": "ai_validated_human_review_pending"
     },
     {

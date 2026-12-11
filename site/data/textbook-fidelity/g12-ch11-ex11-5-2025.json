@@ -8,25 +8,16 @@
   },
   "chapter": 11,
   "exercise": "11.5",
-  "sourceReview": "Compared English printed page 218 and Tamil printed pages 230–231. The Tamil duration wording in Question 6 differs from the English hours. The numerical probability and the binomial events are unchanged.",
+  "sourceReview": "Visually verified the 2025 Volume II English printed page 218 (PDF 222) and Tamil printed pages 230–231 (PDF 234–235). Q6 prints 600 hours in English and 600 மணித்துளிகள் in Tamil. Preserved the physical units in each medium and the stated probability 0.9. Q8’s printed condition leaves the parameter endpoints unspecified.",
   "questions": {
     "1-i": {
       "enPage": 218,
       "taPage": 230,
       "prompt": [
         {
-          "en": "Evaluate the binomial probability.",
-          "ta": "ஈருறுப்புப் பரவலின் நிகழ்தகவைக் கணக்கிடுக.",
-          "math": [
-            "X\\sim B(n,p),\\quad P(X=k)"
-          ]
-        },
-        {
-          "en": "Find the probability.",
-          "ta": "நிகழ்தகவைக் காண்க.",
-          "math": [
-            "n=6,\\;p=1/3,\\;k=3"
-          ]
+          "en": "Compute «P(X=k)» for the binomial distribution, «B(n,p)» where «n=6,\\ p=\\dfrac13,\\ k=3»",
+          "ta": "கீழ்க்காணும் ஈருறுப்பு பரவல் «B(n,p)»-க்காக «P(X=k)» என்பதைக் கணிக்க «n=6,\\ p=\\dfrac13,\\ k=3»",
+          "math": []
         }
       ]
     },
@@ -35,18 +26,9 @@
       "taPage": 230,
       "prompt": [
         {
-          "en": "Evaluate the binomial probability.",
-          "ta": "ஈருறுப்புப் பரவலின் நிகழ்தகவைக் கணக்கிடுக.",
-          "math": [
-            "X\\sim B(n,p),\\quad P(X=k)"
-          ]
-        },
-        {
-          "en": "Find the probability.",
-          "ta": "நிகழ்தகவைக் காண்க.",
-          "math": [
-            "n=10,\\;p=1/5,\\;k=4"
-          ]
+          "en": "Compute «P(X=k)» for the binomial distribution, «B(n,p)» where «n=10,\\ p=\\dfrac15,\\ k=4»",
+          "ta": "கீழ்க்காணும் ஈருறுப்பு பரவல் «B(n,p)»-க்காக «P(X=k)» என்பதைக் கணிக்க «n=10,\\ p=\\dfrac15,\\ k=4»",
+          "math": []
         }
       ]
     },
@@ -55,18 +37,9 @@
       "taPage": 230,
       "prompt": [
         {
-          "en": "Evaluate the binomial probability.",
-          "ta": "ஈருறுப்புப் பரவலின் நிகழ்தகவைக் கணக்கிடுக.",
-          "math": [
-            "X\\sim B(n,p),\\quad P(X=k)"
-          ]
-        },
-        {
-          "en": "Find the probability.",
-          "ta": "நிகழ்தகவைக் காண்க.",
-          "math": [
-            "n=9,\\;p=1/2,\\;k=7"
-          ]
+          "en": "Compute «P(X=k)» for the binomial distribution, «B(n,p)» where «n=9,\\ p=\\dfrac12,\\ k=7»",
+          "ta": "கீழ்க்காணும் ஈருறுப்பு பரவல் «B(n,p)»-க்காக «P(X=k)» என்பதைக் கணிக்க «n=9,\\ p=\\dfrac12,\\ k=7»",
+          "math": []
         }
       ]
     },
@@ -75,15 +48,8 @@
       "taPage": 230,
       "prompt": [
         {
-          "en": "Mr Q hits a target with probability one quarter per trial. He makes ten attempts.",
-          "ta": "திரு Q ஒவ்வொரு முயற்சியிலும் இலக்கைத் தாக்கும் நிகழ்தகவு கால் பங்கு. அவர் பத்து முறை முயல்கிறார்.",
-          "math": [
-            "p=1/4,\\quad n=10"
-          ]
-        },
-        {
-          "en": "Find the probability of exactly four hits.",
-          "ta": "சரியாக நான்கு முறை இலக்கைத் தாக்கும் நிகழ்தகவைக் காண்க.",
+          "en": "The probability that Mr.Q hits a target at any trial is «\\dfrac14». Suppose he tries at the target 10 times. Find the probability that he hits the target exactly 4 times",
+          "ta": "எந்த முயற்சியிலும் ஒரு இலக்கைத் திரு. Q தாக்க நிகழ்தகவு «\\dfrac14» ஆகும். பத்து முறை இலக்கை அவர் தாக்க முயற்சிக்கிறார் எனக் கொள்க. இலக்கைத் தாக்க சரியாக 4 முறைகள் ஆகியவற்றிற்கான நிகழ்தகவு காண்க.",
           "math": []
         }
       ]
@@ -93,15 +59,8 @@
       "taPage": 230,
       "prompt": [
         {
-          "en": "Mr Q hits a target with probability one quarter per trial. He makes ten attempts.",
-          "ta": "திரு Q ஒவ்வொரு முயற்சியிலும் இலக்கைத் தாக்கும் நிகழ்தகவு கால் பங்கு. அவர் பத்து முறை முயல்கிறார்.",
-          "math": [
-            "p=1/4,\\quad n=10"
-          ]
-        },
-        {
-          "en": "Find the probability of at least one hit.",
-          "ta": "குறைந்தபட்சம் ஒருமுறை இலக்கைத் தாக்கும் நிகழ்தகவைக் காண்க.",
+          "en": "The probability that Mr.Q hits a target at any trial is «\\dfrac14». Suppose he tries at the target 10 times. Find the probability that he hits the target at least one time.",
+          "ta": "எந்த முயற்சியிலும் ஒரு இலக்கைத் திரு. Q தாக்க நிகழ்தகவு «\\dfrac14» ஆகும். பத்து முறை இலக்கை அவர் தாக்க முயற்சிக்கிறார் எனக் கொள்க. இலக்கைத் தாக்க குறைந்தபட்சம் ஒரு முறை தாக்குவதற்கு ஆகியவற்றிற்கான நிகழ்தகவு காண்க.",
           "math": []
         }
       ]
@@ -111,13 +70,8 @@
       "taPage": 230,
       "prompt": [
         {
-          "en": "Use the binomial distribution to find the mean and variance of X.",
-          "ta": "ஈருறுப்புப் பரவலைப் பயன்படுத்தி X-இன் சராசரியையும் பரவற்படியையும் காண்க.",
-          "math": []
-        },
-        {
-          "en": "A fair coin is tossed 100 times. X counts heads.",
-          "ta": "ஒரு சீரான நாணயம் 100 முறை சுண்டப்படுகிறது. தலைகளின் எண்ணிக்கை X.",
+          "en": "Using binomial distribution find the mean and variance of «X» for the following experiments A fair coin is tossed 100 times, and «X» denote the number of heads.",
+          "ta": "கீழ்க்காணும் சோதனைகளில் ஈருறுப்பு பரவலைப் பயன்படுத்தி சமவாய்ப்பு மாறி «X»-ன் சராசரி மற்றும் பரவற்படி காண்க. 100 தடவை ஒரு சீரான நாணயம் சுண்டப்படுகிறது. தலைகளின் எண்ணிக்கையை «X» குறிக்கிறது.",
           "math": []
         }
       ]
@@ -127,13 +81,8 @@
       "taPage": 230,
       "prompt": [
         {
-          "en": "Use the binomial distribution to find the mean and variance of X.",
-          "ta": "ஈருறுப்புப் பரவலைப் பயன்படுத்தி X-இன் சராசரியையும் பரவற்படியையும் காண்க.",
-          "math": []
-        },
-        {
-          "en": "A fair die is rolled 240 times. X counts rolls showing four.",
-          "ta": "ஒரு சீரான பகடை 240 முறை உருட்டப்படுகிறது. 4 தோன்றும் முறைகளின் எண்ணிக்கை X.",
+          "en": "Using binomial distribution find the mean and variance of «X» for the following experiments A fair die is tossed 240 times, and «X» denote the number of times that four appeared.",
+          "ta": "கீழ்க்காணும் சோதனைகளில் ஈருறுப்பு பரவலைப் பயன்படுத்தி சமவாய்ப்பு மாறி «X»-ன் சராசரி மற்றும் பரவற்படி காண்க. 240 தடவை ஒரு சீரான பகடை சுண்டப்படுகிறது. எண் நான்கு தோன்றுவதற்கான எண்ணிக்கையை «X» குறிக்கிறது.",
           "math": []
         }
       ]
@@ -143,8 +92,8 @@
       "taPage": 230,
       "prompt": [
         {
-          "en": "A component survives an electrical test with probability three quarters. Find the probability that exactly three of the five tested components survive.",
-          "ta": "ஒரு சாதனம் மின்சோதனையைத் தாங்கும் நிகழ்தகவு முக்கால் பங்கு. சோதிக்கப்படும் ஐந்து சாதனங்களில் சரியாக மூன்று தாங்குவதன் நிகழ்தகவைக் காண்க.",
+          "en": "The probability that a certain kind of component will survive a electrical test is «\\dfrac34». Find the probability that exactly 3 of the 5 components tested survive.",
+          "ta": "ஒரு மின்சோதனையில் ஒரு குறிப்பிட்ட சாதனத்தின் தாங்கும் திறனுக்கான நிகழ்தகவு «\\dfrac34». சோதிக்கப்பட ஐந்தில் சரியாக மூன்று சாதனங்களின் தாங்கு திறனுக்கான நிகழ்தகவைக் கண்டறிக.",
           "math": []
         }
       ]
@@ -154,96 +103,68 @@
       "taPage": 230,
       "prompt": [
         {
-          "en": "A manufacturer reports that 5% of its devices are defective. An inspector randomly picks ten devices from a shipment.",
-          "ta": "உற்பத்தியாளர் தனது கருவிகளில் 5% பழுதானவை எனக் கூறுகிறார். ஒரு சரக்கிலிருந்து பரிசோதகர் பத்து கருவிகளைச் சமவாய்ப்பு முறையில் தேர்ந்தெடுக்கிறார்.",
-          "math": []
-        },
-        {
-          "en": "Find the probability of at least one defective device.",
-          "ta": "குறைந்தபட்சம் ஒரு கருவி பழுதானதாக இருப்பதன் நிகழ்தகவைக் காண்க.",
+          "en": "A retailer purchases a certain kind of electronic device from a manufacturer. The manufacturer indicates that the defective rate of the device is 5%. The inspector of the retailer randomly picks 10 items from a shipment. What is the probability that there will be at least one defective item",
+          "ta": "ஒரு உற்பத்தியாளரிடமிருந்து ஒரு குறிப்பிட்ட மின்வகைக் கருவியை ஒரு விற்பனையாளர் கொள்முதல் செய்கிறார். உற்பத்தியாளர் கருவியின் பழுதாகும் சதவீதம் 5% எனக் கூறுகிறார். கொள்முதல் செய்யப்பட்ட சரக்கிலிருந்து 10 பொருட்களை விற்பனையாளரின் பரிசோதகர் சமவாய்ப்பு முறையில் பரிசோதிக்கிறார். அவற்றுள் குறைந்தபட்சம் ஒரு பழுதான பொருள் நிகழ்தகவு காண்க.",
           "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "The printed question gives a defect rate and shipment sample. The textbook key uses the independent binomial model. An exact fixed-composition shipment model also needs the shipment size and number of defective devices."
     },
     "5-ii": {
       "enPage": 218,
       "taPage": 230,
       "prompt": [
         {
-          "en": "A manufacturer reports that 5% of its devices are defective. An inspector randomly picks ten devices from a shipment.",
-          "ta": "உற்பத்தியாளர் தனது கருவிகளில் 5% பழுதானவை எனக் கூறுகிறார். ஒரு சரக்கிலிருந்து பரிசோதகர் பத்து கருவிகளைச் சமவாய்ப்பு முறையில் தேர்ந்தெடுக்கிறார்.",
-          "math": []
-        },
-        {
-          "en": "Find the probability of exactly two defective devices.",
-          "ta": "சரியாக இரு கருவிகள் பழுதானவையாக இருப்பதன் நிகழ்தகவைக் காண்க.",
+          "en": "A retailer purchases a certain kind of electronic device from a manufacturer. The manufacturer indicates that the defective rate of the device is 5%. The inspector of the retailer randomly picks 10 items from a shipment. What is the probability that there will be exactly two defective items?",
+          "ta": "ஒரு உற்பத்தியாளரிடமிருந்து ஒரு குறிப்பிட்ட மின்வகைக் கருவியை ஒரு விற்பனையாளர் கொள்முதல் செய்கிறார். உற்பத்தியாளர் கருவியின் பழுதாகும் சதவீதம் 5% எனக் கூறுகிறார். கொள்முதல் செய்யப்பட்ட சரக்கிலிருந்து 10 பொருட்களை விற்பனையாளரின் பரிசோதகர் சமவாய்ப்பு முறையில் பரிசோதிக்கிறார். அவற்றுள் சரியாக இரு பொருட்கள் பழுதாக இருக்க நிகழ்தகவு காண்க.",
           "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "The printed question gives a defect rate and shipment sample. The textbook key uses the independent binomial model. An exact fixed-composition shipment model also needs the shipment size and number of defective devices."
     },
     "6-i": {
       "enPage": 218,
       "taPage": 230,
       "prompt": [
         {
-          "en": "A fluorescent light lasts at least 600 hours with probability 0.9. Take twelve such lights.",
-          "ta": "ஒரு பாதரச ஆவி விளக்கு குறைந்தபட்சம் 600 மணித்துளிகள் பயன்படும் நிகழ்தகவு 0.9. அத்தகைய பன்னிரண்டு விளக்குகளைக் கருதுக.",
-          "math": []
-        },
-        {
-          "en": "Find the probability that exactly ten lights meet the stated lifetime.",
-          "ta": "சரியாக பத்து விளக்குகள் கொடுத்த பயன்பாட்டுக் காலத்தை எட்டும் நிகழ்தகவைக் காண்க.",
+          "en": "If the probability that a fluorescent light has a useful life of at least 600 hours is 0.9, find the probabilities that among 12 such lights exactly 10 will have a useful life of at least 600 hours;",
+          "ta": "ஒரு பாதரச ஆவி விளக்கின் பயன்படும் காலம் குறைந்தபட்சம் 600 மணித்துளிகளுக்கான நிகழ்தகவு 0.9 எனில் அத்தகைய 12 விளக்குகளில் சரியாக 10 விளக்குகளின் பயன்படும் காலம் குறைந்தபட்சம் 600 மணித்துளிகளுக்கான நிகழ்தகவு; ஆகியவற்றைக் காண்க.",
           "math": []
         }
       ],
-      "sourceDiscrepancy": "English specifies a 600-hour threshold. Tamil uses 600 மணித்துளிகள். Each printed question gives probability 0.9 at its stated threshold; the requested binomial probabilities are identical."
+      "sourceDiscrepancy": "English prints 600 hours. Tamil prints 600 மணித்துளிகள் (minutes). Each language assigns the stated threshold probability 0.9."
     },
     "6-ii": {
       "enPage": 218,
       "taPage": 230,
       "prompt": [
         {
-          "en": "A fluorescent light lasts at least 600 hours with probability 0.9. Take twelve such lights.",
-          "ta": "ஒரு பாதரச ஆவி விளக்கு குறைந்தபட்சம் 600 மணித்துளிகள் பயன்படும் நிகழ்தகவு 0.9. அத்தகைய பன்னிரண்டு விளக்குகளைக் கருதுக.",
-          "math": []
-        },
-        {
-          "en": "Find the probability that at least eleven lights meet the stated lifetime.",
-          "ta": "குறைந்தபட்சம் பதினொரு விளக்குகள் கொடுத்த பயன்பாட்டுக் காலத்தை எட்டும் நிகழ்தகவைக் காண்க.",
+          "en": "If the probability that a fluorescent light has a useful life of at least 600 hours is 0.9, find the probabilities that among 12 such lights at least 11 will have a useful life of at least 600 hours;",
+          "ta": "ஒரு பாதரச ஆவி விளக்கின் பயன்படும் காலம் குறைந்தபட்சம் 600 மணித்துளிகளுக்கான நிகழ்தகவு 0.9 எனில் அத்தகைய 12 விளக்குகளில் குறைந்தபட்சம் 11 விளக்குகளின் பயன்படும் காலம் குறைந்தபட்சம் 600 மணித்துளிகளுக்கான நிகழ்தகவு ஆகியவற்றைக் காண்க.",
           "math": []
         }
       ],
-      "sourceDiscrepancy": "English specifies a 600-hour threshold. Tamil uses 600 மணித்துளிகள். Each printed question gives probability 0.9 at its stated threshold; the requested binomial probabilities are identical."
+      "sourceDiscrepancy": "English prints 600 hours. Tamil prints 600 மணித்துளிகள் (minutes). Each language assigns the stated threshold probability 0.9."
     },
     "6-iii": {
       "enPage": 218,
       "taPage": 230,
       "prompt": [
         {
-          "en": "A fluorescent light lasts at least 600 hours with probability 0.9. Take twelve such lights.",
-          "ta": "ஒரு பாதரச ஆவி விளக்கு குறைந்தபட்சம் 600 மணித்துளிகள் பயன்படும் நிகழ்தகவு 0.9. அத்தகைய பன்னிரண்டு விளக்குகளைக் கருதுக.",
-          "math": []
-        },
-        {
-          "en": "Find the probability that at least two lights fall short of the stated lifetime.",
-          "ta": "குறைந்தபட்சம் இரண்டு விளக்குகள் கொடுத்த பயன்பாட்டுக் காலத்தை எட்டாத நிகழ்தகவைக் காண்க.",
+          "en": "If the probability that a fluorescent light has a useful life of at least 600 hours is 0.9, find the probabilities that among 12 such lights at least 2 will not have a useful life of at least 600 hours.",
+          "ta": "ஒரு பாதரச ஆவி விளக்கின் பயன்படும் காலம் குறைந்தபட்சம் 600 மணித்துளிகளுக்கான நிகழ்தகவு 0.9 எனில் அத்தகைய 12 விளக்குகளில் குறைந்தபட்சம் 2 விளக்குகளின் பயன்படும் காலம் குறைந்தபட்சம் 600 மணித்துளிகள் கூட இல்லாததற்கான நிகழ்தகவு ஆகியவற்றைக் காண்க.",
           "math": []
         }
       ],
-      "sourceDiscrepancy": "English specifies a 600-hour threshold. Tamil uses 600 மணித்துளிகள். Each printed question gives probability 0.9 at its stated threshold; the requested binomial probabilities are identical."
+      "sourceDiscrepancy": "English prints 600 hours. Tamil prints 600 மணித்துளிகள் (minutes). Each language assigns the stated threshold probability 0.9."
     },
     "7-i": {
       "enPage": 218,
       "taPage": 231,
       "prompt": [
         {
-          "en": "A binomial random variable X has mean 6 and standard deviation 2.",
-          "ta": "ஓர் ஈருறுப்பு சமவாய்ப்பு மாறி X-இன் சராசரி 6; திட்ட விலக்கம் 2.",
-          "math": []
-        },
-        {
-          "en": "Find the probability mass function.",
-          "ta": "நிகழ்தகவு நிறைச் சார்பைக் காண்க.",
+          "en": "The mean and standard deviation of a binomial variate «X» are respectively 6 and 2. Find the probability mass function",
+          "ta": "ஓர் ஈருறுப்பு சமவாய்ப்பு மாறி «X»-ன் சராசரி மற்றும் திட்ட விலக்கம் முறையே 6 மற்றும் 2 ஆகும். நிகழ்தகவு நிறை சார்பு ஆகியவற்றைக் காண்க.",
           "math": []
         }
       ]
@@ -253,16 +174,9 @@
       "taPage": 231,
       "prompt": [
         {
-          "en": "A binomial random variable X has mean 6 and standard deviation 2.",
-          "ta": "ஓர் ஈருறுப்பு சமவாய்ப்பு மாறி X-இன் சராசரி 6; திட்ட விலக்கம் 2.",
+          "en": "The mean and standard deviation of a binomial variate «X» are respectively 6 and 2. Find «P(X=3)»",
+          "ta": "ஓர் ஈருறுப்பு சமவாய்ப்பு மாறி «X»-ன் சராசரி மற்றும் திட்ட விலக்கம் முறையே 6 மற்றும் 2 ஆகும். «P(X=3)» ஆகியவற்றைக் காண்க.",
           "math": []
-        },
-        {
-          "en": "Find the probability.",
-          "ta": "நிகழ்தகவைக் காண்க.",
-          "math": [
-            "P(X=3)"
-          ]
         }
       ]
     },
@@ -271,16 +185,9 @@
       "taPage": 231,
       "prompt": [
         {
-          "en": "A binomial random variable X has mean 6 and standard deviation 2.",
-          "ta": "ஓர் ஈருறுப்பு சமவாய்ப்பு மாறி X-இன் சராசரி 6; திட்ட விலக்கம் 2.",
+          "en": "The mean and standard deviation of a binomial variate «X» are respectively 6 and 2. Find «P(X\\ge2)».",
+          "ta": "ஓர் ஈருறுப்பு சமவாய்ப்பு மாறி «X»-ன் சராசரி மற்றும் திட்ட விலக்கம் முறையே 6 மற்றும் 2 ஆகும். «P(X\\ge2)» ஆகியவற்றைக் காண்க.",
           "math": []
-        },
-        {
-          "en": "Find the probability.",
-          "ta": "நிகழ்தகவைக் காண்க.",
-          "math": [
-            "P(X\\ge2)"
-          ]
         }
       ]
     },
@@ -289,22 +196,20 @@
       "taPage": 231,
       "prompt": [
         {
-          "en": "For the binomial variable described below, find the distribution, mean and standard deviation.",
-          "ta": "கீழே விவரிக்கப்பட்ட ஈருறுப்பு மாறியின் பரவல், சராசரி, திட்ட விலக்கம் ஆகியவற்றைக் காண்க.",
-          "math": [
-            "X\\sim B(6,p)",
-            "4P(X=4)=P(X=2)"
-          ]
+          "en": "If «X\\sim B(n,p)» such that «4P(X=4)=P(X=2)» and «n=6». Find the distribution, mean and standard deviation of «X».",
+          "ta": "«4P(X=4)=P(X=2)» மற்றும் «n=6» எனும்படி உள்ள «X\\sim B(n,p)»-ன் பரவல், சராசரி மற்றும் திட்டவிலக்கம் ஆகியவற்றைக் காண்க.",
+          "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "The last English phrase repeats X explicitly. Both keys use the nondegenerate solution p=1/3. If p=0 and p=1 are allowed, the two compared masses are both zero and those point-mass models also satisfy the equation."
     },
     "9": {
       "enPage": 218,
       "taPage": 231,
       "prompt": [
         {
-          "en": "In five independent binomial trials the probabilities of one success and two successes are 0.4096 and 0.2048, respectively. Find the mean and variance.",
-          "ta": "ஐந்து சார்பற்ற ஈருறுப்பு முயற்சிகளில் ஒரு வெற்றி மற்றும் இரு வெற்றிகளுக்கான நிகழ்தகவுகள் முறையே 0.4096, 0.2048. சராசரியையும் பரவற்படியையும் காண்க.",
+          "en": "In a binomial distribution consisting of 5 independent trials, the probability of 1 and 2 successes are 0.4096 and 0.2048 respectively. Find the mean and variance of the random variable.",
+          "ta": "5 சார்பற்ற சோதனைகளை உடைய ஒரு ஈருறுப்பு பரவலின் 1 மற்றும் 2 வெற்றிக்கான நிகழ்தகவுகள் முறையே 0.4096 மற்றும் 0.2048 ஆகும். ஈருப்பு பரவலின் சராசரி மற்றும் பரவற்படி காண்க.",
           "math": []
         }
       ]

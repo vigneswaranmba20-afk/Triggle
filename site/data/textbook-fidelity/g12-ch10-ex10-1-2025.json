@@ -15,8 +15,8 @@
       "taPage": 156,
       "prompt": [
         {
-          "en": "Determine the order and degree, if it exists, of the given differential equation.",
-          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "en": "For each of the following differential equations, determine its order, degree (if exists)",
+          "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகள் ஒவ்வொன்றின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
           "math": [
             "\\dfrac{dy}{dx}+xy=\\cot x"
           ]
@@ -28,8 +28,8 @@
       "taPage": 156,
       "prompt": [
         {
-          "en": "Determine the order and degree, if it exists, of the given differential equation.",
-          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "en": "For each of the following differential equations, determine its order, degree (if exists)",
+          "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகள் ஒவ்வொன்றின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
           "math": [
             "\\begin{aligned}\\left(\\dfrac{d^3y}{dx^3}\\right)^{2/3}{}&-3\\dfrac{d^2y}{dx^2}\\\\&+5\\dfrac{dy}{dx}+4=0\\end{aligned}"
           ]
@@ -41,8 +41,8 @@
       "taPage": 156,
       "prompt": [
         {
-          "en": "Determine the order and degree, if it exists, of the given differential equation.",
-          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "en": "For each of the following differential equations, determine its order, degree (if exists)",
+          "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகள் ஒவ்வொன்றின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
           "math": [
             "\\begin{aligned}\\left(\\dfrac{d^2y}{dx^2}\\right)^2+\\left(\\dfrac{dy}{dx}\\right)^2\\\\{}=x\\sin\\left(\\dfrac{d^2y}{dx^2}\\right)\\end{aligned}"
           ]
@@ -54,8 +54,8 @@
       "taPage": 156,
       "prompt": [
         {
-          "en": "Determine the order and degree, if it exists, of the given differential equation.",
-          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "en": "For each of the following differential equations, determine its order, degree (if exists)",
+          "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகள் ஒவ்வொன்றின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
           "math": [
             "\\sqrt{\\dfrac{dy}{dx}}-4\\dfrac{dy}{dx}-7x=0"
           ]
@@ -67,8 +67,8 @@
       "taPage": 156,
       "prompt": [
         {
-          "en": "Determine the order and degree, if it exists, of the given differential equation.",
-          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "en": "For each of the following differential equations, determine its order, degree (if exists)",
+          "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகள் ஒவ்வொன்றின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
           "math": [
             "y\\left(\\dfrac{dy}{dx}\\right)=\\dfrac{x}{\\dfrac{dy}{dx}+\\left(\\dfrac{dy}{dx}\\right)^3}"
           ]
@@ -80,8 +80,8 @@
       "taPage": 156,
       "prompt": [
         {
-          "en": "Determine the order and degree, if it exists, of the given differential equation.",
-          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "en": "For each of the following differential equations, determine its order, degree (if exists)",
+          "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகள் ஒவ்வொன்றின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
           "math": [
             "x^2\\dfrac{d^2y}{dx^2}+\\left[1+\\left(\\dfrac{dy}{dx}\\right)^2\\right]^{1/2}=0"
           ]
@@ -93,8 +93,8 @@
       "taPage": 156,
       "prompt": [
         {
-          "en": "Determine the order and degree, if it exists, of the given differential equation.",
-          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "en": "For each of the following differential equations, determine its order, degree (if exists)",
+          "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகள் ஒவ்வொன்றின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
           "math": [
             "\\left(\\dfrac{d^2y}{dx^2}\\right)^3=\\sqrt{1+\\dfrac{dy}{dx}}"
           ]
@@ -106,8 +106,8 @@
       "taPage": 156,
       "prompt": [
         {
-          "en": "Determine the order and degree, if it exists, of the given differential equation.",
-          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "en": "For each of the following differential equations, determine its order, degree (if exists)",
+          "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகள் ஒவ்வொன்றின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
           "math": [
             "\\dfrac{d^2y}{dx^2}=xy+\\cos\\left(\\dfrac{dy}{dx}\\right)"
           ]
@@ -119,8 +119,8 @@
       "taPage": 156,
       "prompt": [
         {
-          "en": "Determine the order and degree, if it exists, of the given differential equation.",
-          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "en": "For each of the following differential equations, determine its order, degree (if exists)",
+          "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகள் ஒவ்வொன்றின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
           "math": [
             "\\dfrac{d^2y}{dx^2}+5\\dfrac{dy}{dx}+\\int y\\,dx=x^3"
           ]
@@ -132,8 +132,8 @@
       "taPage": 156,
       "prompt": [
         {
-          "en": "Determine the order and degree, if it exists, of the given differential equation.",
-          "ta": "கொடுத்த வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
+          "en": "For each of the following differential equations, determine its order, degree (if exists)",
+          "ta": "பின்வரும் வகைக்கெழுச் சமன்பாடுகள் ஒவ்வொன்றின் வரிசை மற்றும் படி (இருக்குமானால்) ஆகியவற்றைத் தீர்மானிக்க.",
           "math": [
             "x=e^{xy(dy/dx)}"
           ]

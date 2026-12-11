@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "grade": 12,
+  "chapter": 1,
+  "exercise": "1.4",
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "sourceSha256": {
+    "en": "d930d0c7d4ca52ebdbceeeca3e2f11e372b0874024f69691b63a639d067feb3a",
+    "ta": "2aed3006325727da9cb9be4eaadb76d89586b71677200652c8c95b4ad66845e8"
+  },
+  "printedAnswerKeyPdfPage": {
+    "en": 290,
+    "ta": 318
+  },
+  "questions": {
+    "1-i": {
+      "enPage": 35,
+      "taPage": 39,
+      "prompt": [
+        {
+          "en": "Solve the following systems of linear equations by Cramer’s rule: (i) «5x-2y+16=0», «x+3y-7=0»",
+          "ta": "பின்வரும் நேரியச் சமன்பாடுகளின் தொகுப்பை கிராமரின் விதிப்படி தீர்க்க: (i) «5x-2y+16=0», «x+3y-7=0»",
+          "math": []
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 35,
+      "taPage": 39,
+      "prompt": [
+        {
+          "en": "Solve the following systems of linear equations by Cramer’s rule: (ii) «\\frac3x+2y=12», «\\frac2x+3y=13»",
+          "ta": "பின்வரும் நேரியச் சமன்பாடுகளின் தொகுப்பை கிராமரின் விதிப்படி தீர்க்க: (ii) «\\frac3x+2y=12», «\\frac2x+3y=13»",
+          "math": []
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 35,
+      "taPage": 39,
+      "prompt": [
+        {
+          "en": "Solve the following systems of linear equations by Cramer’s rule: (iii) «3x+3y-z=11», «2x-y+2z=9», «4x+3y+2z=25»",
+          "ta": "பின்வரும் நேரியச் சமன்பாடுகளின் தொகுப்பை கிராமரின் விதிப்படி தீர்க்க: (iii) «3x+3y-z=11», «2x-y+2z=9», «4x+3y+2z=25»",
+          "math": []
+        }
+      ]
+    },
+    "1-iv": {
+      "enPage": 35,
+      "taPage": 39,
+      "prompt": [
+        {
+          "en": "Solve the following systems of linear equations by Cramer’s rule: (iv) «\\frac3x-\\frac4y-\\frac2z-1=0», «\\frac1x+\\frac2y+\\frac1z-2=0», «\\frac2x-\\frac5y-\\frac4z+1=0»",
+          "ta": "பின்வரும் நேரியச் சமன்பாடுகளின் தொகுப்பை கிராமரின் விதிப்படி தீர்க்க: (iv) «\\frac3x-\\frac4y-\\frac2z-1=0», «\\frac1x+\\frac2y+\\frac1z-2=0», «\\frac2x-\\frac5y-\\frac4z+1=0»",
+          "math": []
+        }
+      ]
+    },
+    "2": {
+      "enPage": 35,
+      "taPage": 39,
+      "prompt": [
+        {
+          "en": "In a competitive examination, one mark is awarded for every correct answer while «\\frac{1}{4}» mark is deducted for every wrong answer. A student answered 100 questions and got 80 marks. How many questions did he answer correctly ? (Use Cramer’s rule to solve the problem).",
+          "ta": "ஒரு போட்டித் தேர்வில் ஒவ்வொரு சரியான விடைக்கும் ஒரு மதிப்பெண் வழங்கப்படுகிறது. ஒவ்வொரு தவறான விடைக்கும் «\\frac{1}{4}» மதிப்பெண் குறைக்கப்படுகிறது. ஒரு மாணவர் 100 கேள்விகளுக்குப் பதிலளித்து 80 மதிப்பெண்கள் பெறுகிறார் எனில் அவர் எத்தனை கேள்விகளுக்குச் சரியாக பதில் அளித்திருப்பார்? (கிராமரின் விதியைப் பயன்படுத்தி இக்கணக்கைத் தீர்க்கவும்).",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 35,
+      "taPage": 39,
+      "prompt": [
+        {
+          "en": "A chemist has one solution which is 50% acid and another solution which is 25% acid. How much each should be mixed to make 10 litres of a 40% acid solution ? (Use Cramer’s rule to solve the problem).",
+          "ta": "வேதியாளர் ஒருவரிடம் 50% அமிலத்தன்மை கொண்ட ஒரு கரைசலும் மற்றும் 25% அமிலத்தன்மை கொண்ட மற்றொரு கரைசலும் உள்ளது. அவர் 10 லிட்டர் கரைசலில் 40% அமிலத்தன்மை உள்ளவாறு ஒரு கரைசலை உருவாக்க இருவகைக் கரைசல்கள் ஒவ்வொன்றிலிருந்தும் எத்தனை லிட்டர் சேர்க்க வேண்டும்? (இக்கணக்கை கிராமரின் விதியைப் பயன்படுத்தித் தீர்க்க).",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 35,
+      "taPage": 39,
+      "prompt": [
+        {
+          "en": "A fish tank can be filled in 10 minutes using both pumps A and B simultaneously. However, pump B can pump water in or out at the same rate. If pump B is inadvertently run in reverse, then the tank will be filled in 30 minutes. How long would it take each pump to fill the tank by itself ? (Use Cramer’s rule to solve the problem).",
+          "ta": "ஒரு மீன் தொட்டியை பம்பு A மற்றும் பம்பு B என்பன ஒன்றாகச் சேர்ந்து 10 நிமிடங்களில் நீரை நிரப்பும். பம்பு B ஆனது நீரை உள்ளே அல்லது வெளியே ஒரே வேகத்தில் அனுப்ப இயலும். எதிர்பாராதவிதமாக பம்பு B ஆனது நீரை வெளியே அனுப்பினால் தொட்டி நிரம்ப 30 நிமிடங்கள் ஆகும் எனில் ஒவ்வொரு பம்பும் தொட்டியை தனித்தனியாக நிரப்ப எவ்வளவு காலம் எடுத்துக் கொள்ளும்? (கிராமரின் விதியைப் பயன்படுத்தி தீர்க்கவும்).",
+          "math": []
+        }
+      ]
+    },
+    "5": {
+      "enPage": 36,
+      "taPage": 39,
+      "prompt": [
+        {
+          "en": "A family of 3 people went out for dinner in a restaurant. The cost of two dosai, three idlies and two vadais is ₹ 150. The cost of the two dosai, two idlies and four vadais is ₹ 200. The cost of five dosai, four idlies and two vadais is ₹ 250. The family has ₹ 350 in hand and they ate 3 dosai and six idlies and six vadais. Will they be able to manage to pay the bill within the amount they had ?",
+          "ta": "ஒரு குடும்பத்திலுள்ள மூன்று நபர்கள் இரவு உணவு சாப்பிட ஓர் உணவகத்திற்குச் சென்றனர். இரு தோசைகள், மூன்று இட்லிகள் மற்றும் இரு வடைகளின் விலை ₹150. இரு தோசைகள், இரு இட்லிகள் மற்றும் நான்கு வடைகளின் விலை ₹200. ஐந்து தோசைகள், நான்கு இட்லிகள் மற்றும் இரண்டு வடைகளின் விலை ₹250. அக்குடும்பத்தினரிடம் ₹350 இருந்தது மற்றும் அவர்கள் மூன்று தோசைகள், ஆறு இட்லிகள் மற்றும் ஆறு வடைகள் சாப்பிட்டனர். அக்குடும்பத்தினர் சாப்பிட்ட செலவிற்கான தொகையை அவர்களிடமிருந்த பணத்தைக் கொண்டு செலுத்த முடியுமா? (உமது விடையை கிராமரின் விதிக்கொண்டு நிரூபி)",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "Printed Tamil explicitly asks for a proof using Cramer’s rule. Printed English asks for the comparison with the budget; both languages give the same prices, order and budget."
+    }
+  }
+}

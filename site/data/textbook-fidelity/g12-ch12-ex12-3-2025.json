@@ -8,15 +8,15 @@
   },
   "chapter": 12,
   "exercise": "12.3",
-  "sourceReview": "Compared English printed pages 249–251 and Tamil printed pages 265–268 and both key tables. Page images confirm the square-root operation in Question 7, the radicals in Questions 8–9 and the single negation in Question 17.",
+  "sourceReview": "Transcribed each question and choice from English printed pages 249–251 and Tamil printed pages 265–268. Compared both printed key tables. Page images confirm the square-root operation in Question 7, the radicals in Questions 8–9, and the single negations in Questions 15–17. Mathematical typesetting and whitespace are normalized for the reader.",
   "questions": {
     "1": {
       "enPage": 249,
       "taPage": 265,
       "prompt": [
         {
-          "en": "Which function type defines a binary operation on S?",
-          "ta": "S என்ற கணத்தின் மீது ஓர் ஈருறுப்புச் செயலியை வரையறுக்கும் சார்பு எது?",
+          "en": "A binary operation on a set «S» is a function from",
+          "ta": "ஓர் ஈருறுப்புச் செயலி «S» என்ற ஒரு கணத்தின் மீது ஒரு சார்பாக பின்வருவனவற்றிலிருந்து பெறப்படுகிறது",
           "math": []
         }
       ],
@@ -56,8 +56,8 @@
       "taPage": 265,
       "prompt": [
         {
-          "en": "On which set is subtraction not a binary operation?",
-          "ta": "எந்தக் கணத்தின் மீது கழித்தல் ஓர் ஈருறுப்புச் செயலி அல்ல?",
+          "en": "Subtraction is not a binary operation in",
+          "ta": "கழித்தலின் கீழ் பின்வரும் கணம் அடைவு பெறவில்லை.",
           "math": []
         }
       ],
@@ -97,8 +97,8 @@
       "taPage": 266,
       "prompt": [
         {
-          "en": "Which is a binary operation on the natural numbers?",
-          "ta": "இயல் எண்களின் கணத்தின் மீது எது ஓர் ஈருறுப்புச் செயலி?",
+          "en": "Which one of the following is a binary operation on «\\mathbb N»?",
+          "ta": "பின்வருபவைகளில் எது «\\mathbb N»-ன் மீது ஓர் ஈருறுப்புச் செயலி ஆகும்.",
           "math": []
         }
       ],
@@ -119,8 +119,8 @@
           "math": []
         },
         {
-          "en": "All of the above",
-          "ta": "மேலுள்ள அனைத்தும்",
+          "en": "All the above",
+          "ta": "அனைத்தும்",
           "math": []
         }
       ]
@@ -130,8 +130,8 @@
       "taPage": 266,
       "prompt": [
         {
-          "en": "Which rule does not define a binary operation on the reals?",
-          "ta": "மெய்யெண்களின் கணத்தின் மீது எவ்விதி ஓர் ஈருறுப்புச் செயலி அல்ல?",
+          "en": "In the set «\\mathbb R» of real numbers «\\ast» is defined as follows. Which one of the following is not a binary operation on «\\mathbb R»?",
+          "ta": "மெய் எண்களின் கணம் «\\mathbb R»-ன் மீது «\\ast» பின்வருமாறு வரையறுக்கப்படுகிறது. இதில் எது «\\mathbb R»-ன் மீது ஈருறுப்புச் செயலி அல்ல?",
           "math": []
         }
       ],
@@ -171,11 +171,9 @@
       "taPage": 266,
       "prompt": [
         {
-          "en": "On which set does this rule fail to define a binary operation?",
-          "ta": "எந்தக் கணத்தின் மீது இவ்விதி ஓர் ஈருறுப்புச் செயலியாகாது?",
-          "math": [
-            "a\\ast b=\\dfrac{ab}{7}"
-          ]
+          "en": "The operation «\\ast» defined by «a\\ast b=\\dfrac{ab}{7}» is not a binary operation on",
+          "ta": "«\\ast» என்ற ஈருறுப்புச் செயலி «a\\ast b=\\dfrac{ab}{7}» என வரையறுக்கப்படுகிறது. «\\ast» எதன் மீது ஈருறுப்புச் செயலி ஆகாது?",
+          "math": []
         }
       ],
       "options": [
@@ -207,19 +205,17 @@
             "\\mathbb C"
           ]
         }
-      ]
+      ],
+      "sourceNotationDifference": "The Tamil question prints the operation symbol again before asking which set fails closure. The English question prints the symbol as a separate token before the definition only."
     },
     "6": {
       "enPage": 249,
       "taPage": 266,
       "prompt": [
         {
-          "en": "The operation is defined on the rationals. Find y satisfying the given equation.",
-          "ta": "விகிதமுறு எண்களின் கணத்தின் மீது செயலி வரையறுக்கப்பட்டுள்ளது. கொடுக்கப்பட்ட சமன்பாட்டை நிறைவு செய்யும் y-ஐக் காண்க.",
-          "math": [
-            "a\\odot b=a+b+ab",
-            "3\\odot(y\\odot5)=7"
-          ]
+          "en": "In the set «\\mathbb Q» define «a\\odot b=a+b+ab». For what value of «y», «3\\odot(y\\odot5)=7»?",
+          "ta": "«\\mathbb Q» என்ற கணத்தில் «a\\odot b=a+b+ab» என வரையறு. பின்னர் «3\\odot(y\\odot5)=7» எனில் «y» இன் மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -258,65 +254,64 @@
       "taPage": 266,
       "prompt": [
         {
-          "en": "Which laws does the given operation satisfy on real numbers?",
-          "ta": "மெய்யெண்களின் கணத்தில் இச்செயலி எந்தப் பண்புகளை நிறைவு செய்கிறது?",
-          "math": [
-            "a\\ast b=\\sqrt{a^2+b^2}"
-          ]
+          "en": "If «a\\ast b=\\sqrt{a^2+b^2}» on the real numbers then «\\ast» is",
+          "ta": "«\\mathbb R»-ன் மீது «a\\ast b=\\sqrt{a^2+b^2}» எனில், «\\ast» ஆனது",
+          "math": []
         }
       ],
       "options": [
         {
-          "en": "Commutative but not associative.",
-          "ta": "பரிமாற்றுப் பண்பு உண்டு; சேர்ப்புப் பண்பு இல்லை.",
+          "en": "commutative but not associative",
+          "ta": "பரிமாற்று விதிக்கு கட்டுப்படும் ஆனால் சேர்ப்பு விதியை நிறைவு செய்யாது.",
           "math": []
         },
         {
-          "en": "Associative but not commutative.",
-          "ta": "சேர்ப்புப் பண்பு உண்டு; பரிமாற்றுப் பண்பு இல்லை.",
+          "en": "associative but not commutative",
+          "ta": "சேர்ப்பு விதிக்கு கட்டுப்படும் ஆனால் பரிமாற்று விதியை நிறைவு செய்யாது.",
           "math": []
         },
         {
-          "en": "Both commutative and associative.",
-          "ta": "பரிமாற்று, சேர்ப்புப் பண்புகள் இரண்டும் உண்டு.",
+          "en": "both commutative and associative",
+          "ta": "பரிமாற்று விதி மற்றும் சேர்ப்பு விதிகளை நிறைவு செய்யும்.",
           "math": []
         },
         {
-          "en": "Neither commutative nor associative.",
-          "ta": "பரிமாற்று, சேர்ப்புப் பண்புகள் இரண்டும் இல்லை.",
+          "en": "neither commutative nor associative",
+          "ta": "பரிமாற்று விதி மற்றும் சேர்ப்பு விதிகளை நிறைவு செய்யாது.",
           "math": []
         }
-      ]
+      ],
+      "sourceNotationDifference": "Tamil names the real domain with the real-set symbol. English spells out the real numbers."
     },
     "8": {
       "enPage": 250,
       "taPage": 266,
       "prompt": [
         {
-          "en": "Which of these statements is true?",
-          "ta": "இக்கூற்றுகளில் எது மெய்?",
+          "en": "Which one of the following statements has the truth value «T»?",
+          "ta": "பின்வரும் கூற்றுகளில் எது «T» மெய்மதிப்பை பெற்றிருக்கும்?",
           "math": []
         }
       ],
       "options": [
         {
-          "en": "«\\sin x» is even.",
+          "en": "«\\sin x» is an even function.",
           "ta": "«\\sin x» ஓர் இரட்டைச் சார்பு.",
           "math": []
         },
         {
-          "en": "Every square matrix is nonsingular.",
-          "ta": "ஒவ்வொரு சதுர அணியும் பூச்சியமற்ற கோவை அணி.",
+          "en": "Every square matrix is non-singular",
+          "ta": "ஒவ்வொரு சதுர அணியும் பூச்சியமற்ற கோவை அணி ஆகும்.",
           "math": []
         },
         {
-          "en": "The product of a complex number and its conjugate is purely imaginary.",
-          "ta": "ஒரு கலப்பெண்ணுக்கும் அதன் இணைக்கும் உள்ள பெருக்கற்பலன் முழுவதும் கற்பனை.",
+          "en": "The product of complex number and its conjugate is purely imaginary",
+          "ta": "ஒரு கலப்பெண் மற்றும் அதன் இணை எண்ணின் பெருக்கற்பலன் முற்றிலும் கற்பனை.",
           "math": []
         },
         {
-          "en": "«\\sqrt5» is irrational.",
-          "ta": "«\\sqrt5» ஒரு விகிதமுறா எண்.",
+          "en": "«\\sqrt5» is an irrational number",
+          "ta": "«\\sqrt5» ஒரு விகிதமுறா எண்",
           "math": []
         }
       ]
@@ -326,30 +321,30 @@
       "taPage": 266,
       "prompt": [
         {
-          "en": "Which statement is false?",
-          "ta": "எக்கூற்று பொய்?",
+          "en": "Which one of the following statements has truth value «F»?",
+          "ta": "பின்வருபவைகளில் எது மெய்மதிப்பு «F» ஐ பெற்றிருக்கும்?",
           "math": []
         }
       ],
       "options": [
         {
-          "en": "Chennai is in India or «\\sqrt2» is an integer.",
-          "ta": "சென்னை இந்தியாவில் உள்ளது அல்லது «\\sqrt2» ஒரு முழு எண்.",
+          "en": "Chennai is in India or «\\sqrt2» is an integer",
+          "ta": "சென்னை இந்தியாவில் உள்ளது அல்லது «\\sqrt2» ஒரு முழு எண்",
           "math": []
         },
         {
-          "en": "Chennai is in India or «\\sqrt2» is irrational.",
-          "ta": "சென்னை இந்தியாவில் உள்ளது அல்லது «\\sqrt2» ஒரு விகிதமுறா எண்.",
+          "en": "Chennai is in India or «\\sqrt2» is an irrational number",
+          "ta": "சென்னை இந்தியாவில் உள்ளது அல்லது «\\sqrt2» ஒரு விகிதமுறா எண்",
           "math": []
         },
         {
-          "en": "Chennai is in China or «\\sqrt2» is an integer.",
-          "ta": "சென்னை சீனாவில் உள்ளது அல்லது «\\sqrt2» ஒரு முழு எண்.",
+          "en": "Chennai is in China or «\\sqrt2» is an integer",
+          "ta": "சென்னை சீனாவில் உள்ளது அல்லது «\\sqrt2» ஒரு முழு எண்",
           "math": []
         },
         {
-          "en": "Chennai is in China or «\\sqrt2» is irrational.",
-          "ta": "சென்னை சீனாவில் உள்ளது அல்லது «\\sqrt2» ஒரு விகிதமுறா எண்.",
+          "en": "Chennai is in China or «\\sqrt2» is an irrational number",
+          "ta": "சென்னை சீனாவில் உள்ளது அல்லது «\\sqrt2» ஒரு விகிதமுறா எண்",
           "math": []
         }
       ]
@@ -359,8 +354,8 @@
       "taPage": 266,
       "prompt": [
         {
-          "en": "How many rows does a truth table for three simple statements have?",
-          "ta": "மூன்று தனிக் கூற்றுகளுக்கான மெய்மை அட்டவணையில் எத்தனை நிரைகள் உள்ளன?",
+          "en": "If a compound statement involves 3 simple statements, then the number of rows in the truth table is",
+          "ta": "ஒரு கூட்டுக் கூற்றில் 3 தனிக் கூற்றுகள் உட்படுத்தப்பட்டிருந்தால் அம்மெய்மை அட்டவணையின் நிரைகளின் எண்ணிக்கை",
           "math": []
         }
       ],
@@ -400,11 +395,9 @@
       "taPage": 266,
       "prompt": [
         {
-          "en": "Which is the inverse of the given conditional?",
-          "ta": "கொடுக்கப்பட்ட நிபந்தனைக் கூற்றின் எதிர்மறை எது?",
-          "math": [
-            "(p\\lor q)\\to(p\\land q)"
-          ]
+          "en": "Which one is the inverse of the statement «(p\\lor q)\\to(p\\land q)»?",
+          "ta": "«(p\\lor q)\\to(p\\land q)»-ன் எதிர்மறை கூற்று எது?",
+          "math": []
         }
       ],
       "options": [
@@ -443,11 +436,9 @@
       "taPage": 266,
       "prompt": [
         {
-          "en": "Which is the contrapositive of the given conditional?",
-          "ta": "கொடுக்கப்பட்ட நிபந்தனைக் கூற்றின் நேர்மாறு எது?",
-          "math": [
-            "(p\\lor q)\\to r"
-          ]
+          "en": "Which one is the contrapositive of the statement «(p\\lor q)\\to r»?",
+          "ta": "«(p\\lor q)\\to r»-ன் நேர்மாறுக் கூற்று எது?",
+          "math": []
         }
       ],
       "options": [
@@ -486,12 +477,16 @@
       "taPage": 267,
       "prompt": [
         {
-          "en": "Find the truth values in order for (a), (b), (c), (d).",
-          "ta": "(a), (b), (c), (d) ஆகியவற்றின் மெய்மதிப்புகளை வரிசையாகக் காண்க.",
+          "en": "The truth table for «(p\\land q)\\lor\\neg q» is given below",
+          "ta": "«(p\\land q)\\lor\\neg q»-ன் மெய்மை அட்டவணை கீழே தரப்பட்டுள்ளது.",
           "math": [
-            "S=(p\\land q)\\lor\\neg q",
-            "\\begin{array}{cc|c}p&q&S\\\\\\hline T&T&(a)\\\\T&F&(b)\\\\F&T&(c)\\\\F&F&(d)\\end{array}"
+            "\\begin{array}{cc|c}p&q&(p\\land q)\\lor(\\neg q)\\\\\\hline T&T&(a)\\\\T&F&(b)\\\\F&T&(c)\\\\F&F&(d)\\end{array}"
           ]
+        },
+        {
+          "en": "Which one of the following is true?",
+          "ta": "பின்வருபவைகளில் எது உண்மை?",
+          "math": []
         }
       ],
       "options": [
@@ -530,11 +525,9 @@
       "taPage": 267,
       "prompt": [
         {
-          "en": "How many entries are false in the last column of the truth table?",
-          "ta": "மெய்மை அட்டவணையின் இறுதி நிரலில் எத்தனை பொய் மதிப்புகள் உள்ளன?",
-          "math": [
-            "\\neg(p\\lor\\neg q)"
-          ]
+          "en": "In the last column of the truth table for «\\neg(p\\lor\\neg q)» the number of final outcomes of the truth value ‘«F»’ are",
+          "ta": "«\\neg(p\\lor\\neg q)»-ன் மெய்மை அட்டவணையில் கடைசி நிரலில் வரும் மெய் மதிப்பு ‘«F»’ விளைவுகளின் எண்ணிக்கை",
+          "math": []
         }
       ],
       "options": [
@@ -573,8 +566,8 @@
       "taPage": 267,
       "prompt": [
         {
-          "en": "Which proposed equivalence is incorrect for propositions p and q?",
-          "ta": "p, q என்ற கூற்றுகளுக்கு எந்தத் தர்க்கச் சமானம் பொருந்தாது?",
+          "en": "Which one of the following is incorrect? For any two propositions «p» and «q», we have",
+          "ta": "பின்வருபவைகளில் எது சரியல்ல? «p» மற்றும் «q» ஏதேனும் இரு கூற்றுகளுக்கு பின்வரும் தர்க்க சமானமானவைகள் பெறப்படுகிறது.",
           "math": []
         }
       ],
@@ -614,12 +607,16 @@
       "taPage": 267,
       "prompt": [
         {
-          "en": "Find the truth values in order for (a), (b), (c), (d).",
-          "ta": "(a), (b), (c), (d) ஆகியவற்றின் மெய்மதிப்புகளை வரிசையாகக் காண்க.",
+          "en": "",
+          "ta": "",
           "math": [
-            "S=(p\\land q)\\to\\neg p",
-            "\\begin{array}{cc|c}p&q&S\\\\\\hline T&T&(a)\\\\T&F&(b)\\\\F&T&(c)\\\\F&F&(d)\\end{array}"
+            "\\begin{array}{cc|c}p&q&(p\\land q)\\to\\neg p\\\\\\hline T&T&(a)\\\\T&F&(b)\\\\F&T&(c)\\\\F&F&(d)\\end{array}"
           ]
+        },
+        {
+          "en": "Which one of the following is correct for the truth value of «(p\\land q)\\to\\neg p»?",
+          "ta": "«(p\\land q)\\to\\neg p»-ன் மெய்மை அட்டவணைக்கு பின்வருபவைகளில் எது சரி?",
+          "math": []
         }
       ],
       "options": [
@@ -658,11 +655,9 @@
       "taPage": 267,
       "prompt": [
         {
-          "en": "What is the dual of the expression?",
-          "ta": "கோவையின் இருமை எது?",
-          "math": [
-            "\\neg(p\\lor q)\\lor\\bigl[p\\lor(p\\land\\neg r)\\bigr]"
-          ]
+          "en": "The dual of «\\neg(p\\lor q)\\lor[p\\lor(p\\land\\neg r)]» is",
+          "ta": "«\\neg(p\\lor q)\\lor[p\\lor(p\\land\\neg r)]»-ன் இருமம்",
+          "math": []
         }
       ],
       "options": [
@@ -701,32 +696,30 @@
       "taPage": 268,
       "prompt": [
         {
-          "en": "Which statement describes the compound proposition?",
-          "ta": "கூட்டுக் கூற்றை எக்கூற்று சரியாக விவரிக்கிறது?",
-          "math": [
-            "p\\land(\\neg p\\lor q)"
-          ]
+          "en": "The proposition «p\\land(\\neg p\\lor q)» is",
+          "ta": "«p\\land(\\neg p\\lor q)» என்ற கூற்று",
+          "math": []
         }
       ],
       "options": [
         {
-          "en": "A tautology.",
-          "ta": "ஒரு மெய்மம்.",
+          "en": "a tautology",
+          "ta": "ஒரு மெய்மம்",
           "math": []
         },
         {
-          "en": "A contradiction.",
-          "ta": "ஒரு முரண்பாடு.",
+          "en": "a contradiction",
+          "ta": "ஒரு முரண்பாடு",
           "math": []
         },
         {
-          "en": "Equivalent to «p\\land q».",
-          "ta": "«p\\land q»-க்குத் தர்க்கச் சமானமானது.",
+          "en": "logically equivalent to «p\\land q»",
+          "ta": "«p\\land q»-க்கு தர்க்க சமானமானவை",
           "math": []
         },
         {
-          "en": "Equivalent to «p\\lor q».",
-          "ta": "«p\\lor q»-க்குத் தர்க்கச் சமானமானது.",
+          "en": "logically equivalent to «p\\lor q»",
+          "ta": "«p\\lor q»-க்கு தர்க்க சமானமானவை",
           "math": []
         }
       ]
@@ -736,28 +729,28 @@
       "taPage": 268,
       "prompt": [
         {
-          "en": "Find the truth values in order for (a), (b), (c), (d).",
-          "ta": "(a), (b), (c), (d) ஆகியவற்றின் மெய்மதிப்புகளை வரிசையாகக் காண்க.",
+          "en": "Determine the truth value of each of the following statements:",
+          "ta": "பின்வரும் ஒவ்வொரு கூற்றிற்கும் அதன் மெய் மதிப்பை தீர்மானிக்க.",
           "math": []
         },
         {
-          "en": "(a) «4+2=5» and «6+3=9».",
-          "ta": "(a) «4+2=5» மற்றும் «6+3=9».",
+          "en": "(a) «4+2=5» and «6+3=9»",
+          "ta": "(a) «4+2=5» மற்றும் «6+3=9»",
           "math": []
         },
         {
-          "en": "(b) «3+2=5» and «6+1=7».",
-          "ta": "(b) «3+2=5» மற்றும் «6+1=7».",
+          "en": "(b) «3+2=5» and «6+1=7»",
+          "ta": "(b) «3+2=5» மற்றும் «6+1=7»",
           "math": []
         },
         {
-          "en": "(c) «4+5=9» and «1+2=4».",
-          "ta": "(c) «4+5=9» மற்றும் «1+2=4».",
+          "en": "(c) «4+5=9» and «1+2=4»",
+          "ta": "(c) «4+5=9» மற்றும் «1+2=4»",
           "math": []
         },
         {
-          "en": "(d) «3+2=5» and «4+7=11».",
-          "ta": "(d) «3+2=5» மற்றும் «4+7=11».",
+          "en": "(d) «3+2=5» and «4+7=11»",
+          "ta": "(d) «3+2=5» மற்றும் «4+7=11»",
           "math": []
         }
       ],
@@ -797,30 +790,30 @@
       "taPage": 268,
       "prompt": [
         {
-          "en": "Which of the following assertions is false?",
-          "ta": "பின்வரும் கூற்றுகளில் எது பொய்?",
+          "en": "Which one of the following is not true?",
+          "ta": "பின்வருபவைகளில் எது உண்மையல்ல?",
           "math": []
         }
       ],
       "options": [
         {
-          "en": "Negating a statement twice gives the original statement.",
-          "ta": "ஒரு கூற்றை இருமுறை மறுத்தால் மூலக் கூற்று கிடைக்கும்.",
+          "en": "Negation of a negation of a statement is the statement itself.",
+          "ta": "ஒரு கூற்றின் மறுப்பின் மறுப்பு அக்கூற்றேயாகும்.",
           "math": []
         },
         {
-          "en": "If the final column contains only T, the formula is a tautology.",
-          "ta": "இறுதி நிரலில் T மட்டும் இருந்தால் கோவை மெய்மம்.",
+          "en": "If the last column of the truth table contains only «T» then it is a tautology.",
+          "ta": "ஒரு மெய்மை அட்டவணையில் இறுதி நிரல் முழுவதும் «T» எனில் அது ஒரு மெய்மமாகும்.",
           "math": []
         },
         {
-          "en": "If the final column contains only F, the formula is a contradiction.",
-          "ta": "இறுதி நிரலில் F மட்டும் இருந்தால் கோவை முரண்பாடு.",
+          "en": "If the last column of its truth table contains only «F» then it is a contradiction",
+          "ta": "ஒரு மெய்மை அட்டவணையில் இறுதி நிரல் முழுவதும் «F» எனில் அது ஒரு முரண்பாடாகும்.",
           "math": []
         },
         {
-          "en": "For any statements p and q, «p\\leftrightarrow q» is a tautology.",
-          "ta": "எந்த p, q கூற்றுகளுக்கும் «p\\leftrightarrow q» ஒரு மெய்மம்.",
+          "en": "If «p» and «q» are any two statements then «p\\leftrightarrow q» is a tautology.",
+          "ta": "«p» மற்றும் «q» ஏதேனும் இரு கூற்றுகள் எனில் «p\\leftrightarrow q» என்பது ஒரு மெய்மமாகும்.",
           "math": []
         }
       ]

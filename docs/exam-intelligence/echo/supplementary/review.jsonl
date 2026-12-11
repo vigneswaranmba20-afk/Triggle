@@ -28,6 +28,7 @@
 {"question":"tn-dge-g12-2024-jul-supp-maths-q44-a","classification":"NO_MATCH","basis":"The identity and four given vectors were checked against the vector triple product section. No equivalent full worked example or exercise located."}
 {"question":"tn-dge-g12-2025-jun-supp-maths-q06","classification":"NO_MATCH","basis":"The four adjugate properties include a printed missing determinant operator. No matching MCQ identified."}
 {"question":"tn-dge-g12-2025-jun-supp-maths-q07","classification":"NO_MATCH","basis":"No equivalent cis(28π/5) MCQ with the four printed choices identified."}
+{"question":"tn-dge-g12-2025-jun-supp-maths-q17","classification":"VARIANT","basis":"English asks for variance in both sources. Tamil textbook PDF page 237 asks for the distribution (பரவல்). Tamil exam PDF page 6 asks for the variance (பரவற்படி).","item":"g12-ch11-ex11.6-q18"}
 {"question":"tn-dge-g12-2025-jun-supp-maths-q19","classification":"NO_MATCH","basis":"The identity-function differential appears as a rule. No equivalent worked example or MCQ identified."}
 {"question":"tn-dge-g12-2025-jun-supp-maths-q20","classification":"PARTIAL","basis":"The exam uses the differential equation of Example 10.1(iv) alone and provides choices. The example includes four other equations.","item":"g12-ch10-example-10.1"}
 {"question":"tn-dge-g12-2025-jun-supp-maths-q23","classification":"VARIANT","basis":"Both solve a quartic in x². Coefficients and roots differ.","item":"g12-ch3-example-3.16"}

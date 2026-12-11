@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "grade": 12,
+  "chapter": 1,
+  "exercise": "1.6",
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "sourceSha256": {
+    "en": "d930d0c7d4ca52ebdbceeeca3e2f11e372b0874024f69691b63a639d067feb3a",
+    "ta": "2aed3006325727da9cb9be4eaadb76d89586b71677200652c8c95b4ad66845e8"
+  },
+  "printedAnswerKeyPdfPage": {
+    "en": [
+      290,
+      291
+    ],
+    "ta": [
+      318,
+      319
+    ]
+  },
+  "questions": {
+    "1-i": {
+      "enPage": 42,
+      "taPage": 47,
+      "prompt": [
+        {
+          "en": "Test for consistency and if possible, solve the following systems of equations by rank method. (i)",
+          "ta": "பின்வரும் சமன்பாடுகளின் தொகுப்பு ஒருங்கமைவு உடையதா என்பதை ஆராய்க. ஒருங்கமைவு உடையதாயின் அவற்றைத் தீர்க்க. (i)",
+          "math": [
+            "x-y+2z=2",
+            "2x+y+4z=7",
+            "4x-y+z=4"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "The English prompt specifies the rank method. The printed Tamil prompt asks for consistency and solution where possible without explicitly naming the method. Both give the same equations."
+    },
+    "1-ii": {
+      "enPage": 42,
+      "taPage": 47,
+      "prompt": [
+        {
+          "en": "Test for consistency and if possible, solve the following systems of equations by rank method. (ii)",
+          "ta": "பின்வரும் சமன்பாடுகளின் தொகுப்பு ஒருங்கமைவு உடையதா என்பதை ஆராய்க. ஒருங்கமைவு உடையதாயின் அவற்றைத் தீர்க்க. (ii)",
+          "math": [
+            "3x+y+z=2",
+            "x-3y+2z=1",
+            "7x-y+4z=5"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "The English prompt specifies the rank method. The printed Tamil prompt asks for consistency and solution where possible without explicitly naming the method. Both give the same equations."
+    },
+    "1-iii": {
+      "enPage": 42,
+      "taPage": 47,
+      "prompt": [
+        {
+          "en": "Test for consistency and if possible, solve the following systems of equations by rank method. (iii)",
+          "ta": "பின்வரும் சமன்பாடுகளின் தொகுப்பு ஒருங்கமைவு உடையதா என்பதை ஆராய்க. ஒருங்கமைவு உடையதாயின் அவற்றைத் தீர்க்க. (iii)",
+          "math": [
+            "2x+2y+z=5",
+            "x-y+z=1",
+            "3x+y+2z=4"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "The English prompt specifies the rank method. The printed Tamil prompt asks for consistency and solution where possible without explicitly naming the method. Both give the same equations."
+    },
+    "1-iv": {
+      "enPage": 42,
+      "taPage": 47,
+      "prompt": [
+        {
+          "en": "Test for consistency and if possible, solve the following systems of equations by rank method. (iv)",
+          "ta": "பின்வரும் சமன்பாடுகளின் தொகுப்பு ஒருங்கமைவு உடையதா என்பதை ஆராய்க. ஒருங்கமைவு உடையதாயின் அவற்றைத் தீர்க்க. (iv)",
+          "math": [
+            "2x-y+z=2",
+            "6x-3y+3z=6",
+            "4x-2y+2z=4"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "The English prompt specifies the rank method. The printed Tamil prompt asks for consistency and solution where possible without explicitly naming the method. Both give the same equations."
+    },
+    "2-i": {
+      "enPage": 42,
+      "taPage": 47,
+      "prompt": [
+        {
+          "en": "Find the value of «k» for which the equations",
+          "ta": "«k»-ன் எம்மதிப்புகளுக்கு பின்வரும் சமன்பாட்டுத் தொகுப்பு",
+          "math": [
+            "kx-2y+z=1",
+            "x-2ky+z=-2",
+            "x-2y+kz=1"
+          ]
+        },
+        {
+          "en": "have (i) no solution",
+          "ta": "(i) யாதொரு தீர்வும் பெற்றிராது என்பதனை ஆராய்க.",
+          "math": []
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 42,
+      "taPage": 47,
+      "prompt": [
+        {
+          "en": "Find the value of «k» for which the equations",
+          "ta": "«k»-ன் எம்மதிப்புகளுக்கு பின்வரும் சமன்பாட்டுத் தொகுப்பு",
+          "math": [
+            "kx-2y+z=1",
+            "x-2ky+z=-2",
+            "x-2y+kz=1"
+          ]
+        },
+        {
+          "en": "have (ii) unique solution",
+          "ta": "(ii) ஒரே ஒரு தீர்வைப் பெற்றிருக்கும் என்பதனை ஆராய்க.",
+          "math": []
+        }
+      ]
+    },
+    "2-iii": {
+      "enPage": 42,
+      "taPage": 47,
+      "prompt": [
+        {
+          "en": "Find the value of «k» for which the equations",
+          "ta": "«k»-ன் எம்மதிப்புகளுக்கு பின்வரும் சமன்பாட்டுத் தொகுப்பு",
+          "math": [
+            "kx-2y+z=1",
+            "x-2ky+z=-2",
+            "x-2y+kz=1"
+          ]
+        },
+        {
+          "en": "have (iii) infinitely many solution",
+          "ta": "(iii) எண்ணிக்கையற்ற தீர்வுகளைப் பெற்றிருக்கும் என்பதனை ஆராய்க.",
+          "math": []
+        }
+      ]
+    },
+    "3-i": {
+      "enPage": 42,
+      "taPage": 47,
+      "prompt": [
+        {
+          "en": "Investigate the values of «\\lambda» and «\\mu» the system of linear equations",
+          "ta": "«\\lambda», «\\mu»-இன் எம்மதிப்புகளுக்கு",
+          "math": [
+            "2x+3y+5z=9",
+            "7x+3y-5z=8",
+            "2x+3y+\\lambda z=\\mu"
+          ]
+        },
+        {
+          "en": "have (i) no solution.",
+          "ta": "என்ற சமன்பாடுகளின் தொகுப்பானது (i) யாதொரு தீர்வும் பெற்றிராது என்பதனை ஆராய்க.",
+          "math": []
+        }
+      ]
+    },
+    "3-ii": {
+      "enPage": 42,
+      "taPage": 47,
+      "prompt": [
+        {
+          "en": "Investigate the values of «\\lambda» and «\\mu» the system of linear equations",
+          "ta": "«\\lambda», «\\mu»-இன் எம்மதிப்புகளுக்கு",
+          "math": [
+            "2x+3y+5z=9",
+            "7x+3y-5z=8",
+            "2x+3y+\\lambda z=\\mu"
+          ]
+        },
+        {
+          "en": "have (ii) a unique solution.",
+          "ta": "என்ற சமன்பாடுகளின் தொகுப்பானது (ii) ஒரே ஒரு தீர்வைப் பெற்றிருக்கும் என்பதனை ஆராய்க.",
+          "math": []
+        }
+      ]
+    },
+    "3-iii": {
+      "enPage": 42,
+      "taPage": 47,
+      "prompt": [
+        {
+          "en": "Investigate the values of «\\lambda» and «\\mu» the system of linear equations",
+          "ta": "«\\lambda», «\\mu»-இன் எம்மதிப்புகளுக்கு",
+          "math": [
+            "2x+3y+5z=9",
+            "7x+3y-5z=8",
+            "2x+3y+\\lambda z=\\mu"
+          ]
+        },
+        {
+          "en": "have (iii) an infinite number of solutions.",
+          "ta": "என்ற சமன்பாடுகளின் தொகுப்பானது (iii) எண்ணிக்கையற்ற தீர்வுகளைப் பெற்றிருக்கும் என்பதனை ஆராய்க.",
+          "math": []
+        }
+      ]
+    }
+  }
+}

@@ -17,7 +17,7 @@ from edition2025.ch3_ex3_4 import SOURCE as EX34
 from edition2025.ch3_ex3_5 import SOURCE as EX35
 from edition2025.ch3_ex3_6 import SOURCE as EX36
 from edition2025.ch3_ex3_7 import SOURCE as EX37
-from test_browser import Silent
+from test_browser import Silent, open_detailed_solution
 
 _DATA_PREFIX = 'window.SocratesGrade12 = '
 _raw = (Path(__file__).resolve().parent / 'web' / 'socrates-ch6-data.js').read_text(encoding='utf-8')
@@ -45,12 +45,19 @@ def run(build):
                 page.locator('a[href="#ex-3.1"]').tap()
                 expect(page.locator('.exercise-grid a')).to_have_count(14)
                 page.locator('.exercise-grid a').first.tap()
-                page.locator('#deep summary').tap()
+                first = 'g12-ch3-ex3.1-q1'
+                expect(page.locator('main')).to_have_attribute('data-route', first)
+                solution = open_detailed_solution(page, first, SOCRATES_DATA)
                 for lang in ('en', 'ta'):
                     if lang == 'ta':
                         page.locator('#language').tap()
-                        expect(page.locator('#deep')).to_have_attribute('open', '')
+                        if first in SOCRATES_DATA:
+                            expect(solution).to_have_attribute('data-mode', 'detailed')
+                        else:
+                            expect(solution).to_have_attribute('open', '')
                     expect(page.locator('html')).to_have_attribute('lang', lang)
+                    if first in SOCRATES_DATA:
+                        page.locator('.vp-toggle [data-mode="exam"]').tap()
                     check_source(page, EX31, lang, width, overflows)
                     page.locator('.nav-top a').first.tap()
                     expect(page.locator('main')).to_have_attribute('data-route', 'g12-ch3-ex3.1-q9')
@@ -59,8 +66,8 @@ def run(build):
                     page.locator('.breadcrumb a[href="#ex-3.1"]').tap()
                     expect(page.locator('.exercise-grid a')).to_have_count(14)
                     page.locator('.exercise-grid a').first.tap()
-                    if page.locator('#deep').get_attribute('open') is None:
-                        page.locator('#deep summary').tap()
+                    expect(page.locator('main')).to_have_attribute('data-route', first)
+                    solution = open_detailed_solution(page, first, SOCRATES_DATA)
                 page.locator('.breadcrumb a[href="#chapter-3"]').tap()
                 page.locator('a[href="#ex-3.2"]').tap()
                 expect(page.locator('.exercise-grid a')).to_have_count(5)
@@ -208,6 +215,9 @@ def check_source(page, source, lang, width, overflows):
                 page.locator('#deep summary').tap()
         expect(page.locator('.quick')).to_be_visible()
         expect(page.locator('.answer')).to_be_visible()
+        if lang in evidence.get('assessmentHold', []) and not evidence.get('options'):
+            expect(page.locator('.assessment-hold')).to_be_visible()
+            expect(page.locator('.vp-toggle')).to_have_count(0)
         expect(page.locator('.quick .katex')).not_to_have_count(0)
         expect(page.locator('.katex-error')).to_have_count(0)
         for step, block in zip(page.locator('.prompt > .step').all(), evidence['prompt'], strict=True):
@@ -238,9 +248,15 @@ def check_source(page, source, lang, width, overflows):
                 expect(page.locator('.options button:disabled')).to_have_count(4)
             if (source['exercise'] == '5.6' and key == '6') or (source['exercise'] == '6.10' and key in {'3','4'}):
                 expect(page.locator('.options button:disabled')).to_have_count(4)
-            if source['exercise'] == '5.6' and key == '14':
-                choices.nth(2).tap()
-                expect(choices.nth(2)).to_have_class('good')
+            held_in_language = lang in evidence.get('assessmentHold', [])
+            if held_in_language:
+                expect(choices).to_have_count(4)
+                for choice in choices.all():
+                    expect(choice).to_be_disabled()
+            if source['exercise'] == '5.6' and key in ('14', '15') and not held_in_language:
+                correct_choice = choices.nth({'14': 2, '15': 0}[key])
+                correct_choice.tap()
+                expect(correct_choice).to_have_class('good')
             if source['exercise'] == '4.6' and key == '10':
                 for index in (0, 3):
                     choices.nth(index).tap()

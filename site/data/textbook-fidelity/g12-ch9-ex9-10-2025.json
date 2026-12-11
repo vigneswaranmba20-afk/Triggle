@@ -15,11 +15,9 @@
       "taPage": 146,
       "prompt": [
         {
-          "en": "Find the value of the integral.",
-          "ta": "தொகையீட்டின் மதிப்பைக் காண்க.",
-          "math": [
-            "\\int_0^{2/3}\\dfrac{dx}{\\sqrt{4-9x^2}}"
-          ]
+          "en": "The value of «\\int_0^{2/3}\\dfrac{dx}{\\sqrt{4-9x^2}}» is",
+          "ta": "«\\int_0^{2/3}\\dfrac{dx}{\\sqrt{4-9x^2}}» இன் மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -58,11 +56,9 @@
       "taPage": 146,
       "prompt": [
         {
-          "en": "Find the value of the integral.",
-          "ta": "தொகையீட்டின் மதிப்பைக் காண்க.",
-          "math": [
-            "\\int_{-1}^{2}|x|\\,dx"
-          ]
+          "en": "The value of «\\int_{-1}^{2}|x|\\,dx» is",
+          "ta": "«\\int_{-1}^{2}|x|\\,dx» இன் மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -101,11 +97,9 @@
       "taPage": 147,
       "prompt": [
         {
-          "en": "Find the value of the integral for any «n\\in\\mathbb Z».",
-          "ta": "ஒவ்வொரு «n\\in\\mathbb Z»-க்கும் தொகையீட்டின் மதிப்பைக் காண்க.",
-          "math": [
-            "\\int_0^\\pi e^{\\cos^2 x}\\cos^3((2n+1)x)\\,dx"
-          ]
+          "en": "For any value of «n\\in\\mathbb Z», «\\int_0^\\pi e^{\\cos^2 x}\\cos^3\\left[(2n+1)x\\right]\\,dx» is",
+          "ta": "ஒவ்வொரு «n\\in\\mathbb Z»-க்கும் «\\int_0^\\pi e^{\\cos^2 x}\\cos^3\\left[(2n+1)x\\right]\\,dx» இன் மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -144,11 +138,9 @@
       "taPage": 147,
       "prompt": [
         {
-          "en": "Find the value of the integral.",
-          "ta": "தொகையீட்டின் மதிப்பைக் காண்க.",
-          "math": [
-            "\\int_{-\\pi/2}^{\\pi/2}\\sin^2x\\cos x\\,dx"
-          ]
+          "en": "The value of «\\int_{-\\pi/2}^{\\pi/2}\\sin^2x\\cos x\\,dx» is",
+          "ta": "«\\int_{-\\pi/2}^{\\pi/2}\\sin^2x\\cos x\\,dx» இன் மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -187,11 +179,9 @@
       "taPage": 147,
       "prompt": [
         {
-          "en": "Find the value of the integral.",
-          "ta": "தொகையீட்டின் மதிப்பைக் காண்க.",
-          "math": [
-            "\\begin{aligned}\\int_{-4}^{4}\\bigg[&\\tan^{-1}\\left(\\dfrac{x^2}{x^4+1}\\right)\\\\&+\\tan^{-1}\\left(\\dfrac{x^4+1}{x^2}\\right)\\bigg]dx\\end{aligned}"
-          ]
+          "en": "The value of «\\begin{aligned}\\int_{-4}^{4}\\bigg[&\\tan^{-1}\\left(\\dfrac{x^2}{x^4+1}\\right)\\\\&+\\tan^{-1}\\left(\\dfrac{x^4+1}{x^2}\\right)\\bigg]dx\\end{aligned}» is",
+          "ta": "«\\begin{aligned}\\int_{-4}^{4}\\bigg[&\\tan^{-1}\\left(\\dfrac{x^2}{x^4+1}\\right)\\\\&+\\tan^{-1}\\left(\\dfrac{x^4+1}{x^2}\\right)\\bigg]dx\\end{aligned}» இன் மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -230,11 +220,9 @@
       "taPage": 147,
       "prompt": [
         {
-          "en": "Find the value of the integral.",
-          "ta": "தொகையீட்டின் மதிப்பைக் காண்க.",
-          "math": [
-            "\\int_{-\\pi/4}^{\\pi/4}\\dfrac{2x^7-3x^5+7x^3-x+1}{\\cos^2 x}\\,dx"
-          ]
+          "en": "The value of «\\int_{-\\pi/4}^{\\pi/4}\\left(\\dfrac{2x^7-3x^5+7x^3-x+1}{\\cos^2 x}\\right)\\,dx» is",
+          "ta": "«\\int_{-\\pi/4}^{\\pi/4}\\left(\\dfrac{2x^7-3x^5+7x^3-x+1}{\\cos^2 x}\\right)\\,dx» இன் மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -273,11 +261,9 @@
       "taPage": 147,
       "prompt": [
         {
-          "en": "Find «df/dx» for the given function.",
-          "ta": "கொடுத்த சார்பிற்கு «df/dx» காண்க.",
-          "math": [
-            "f(x)=\\int_0^x t\\cos t\\,dt"
-          ]
+          "en": "If «f(x)=\\int_0^x t\\cos t\\,dt», then «\\dfrac{df}{dx}=»",
+          "ta": "«f(x)=\\int_0^x t\\cos t\\,dt», எனில் «\\dfrac{df}{dx}=»",
+          "math": []
         }
       ],
       "options": [
@@ -316,11 +302,9 @@
       "taPage": 147,
       "prompt": [
         {
-          "en": "Find the area between the parabola and its latus rectum.",
-          "ta": "பரவளையத்திற்கும் அதன் செவ்வகலத்திற்கும் இடையே பரப்பைக் காண்க.",
-          "math": [
-            "y^2=4x"
-          ]
+          "en": "The area between «y^2=4x» and its latus rectum is",
+          "ta": "«y^2=4x» என்ற பரவளையத்திற்கும் அதன் செவ்வகலத்திற்கும் இடையே பரப்பானது",
+          "math": []
         }
       ],
       "options": [
@@ -359,11 +343,9 @@
       "taPage": 147,
       "prompt": [
         {
-          "en": "Find the value of the integral.",
-          "ta": "தொகையீட்டின் மதிப்பைக் காண்க.",
-          "math": [
-            "\\int_0^1 x(1-x)^{99}\\,dx"
-          ]
+          "en": "The value of «\\int_0^1 x(1-x)^{99}\\,dx» is",
+          "ta": "«\\int_0^1 x(1-x)^{99}\\,dx» இன் மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -402,11 +384,9 @@
       "taPage": 147,
       "prompt": [
         {
-          "en": "Find the value of the integral.",
-          "ta": "தொகையீட்டின் மதிப்பைக் காண்க.",
-          "math": [
-            "\\int_0^\\pi\\dfrac{dx}{1+5^{\\cos x}}"
-          ]
+          "en": "The value of «\\int_0^\\pi\\dfrac{dx}{1+5^{\\cos x}}» is",
+          "ta": "«\\int_0^\\pi\\dfrac{dx}{1+5^{\\cos x}}» இன் மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -445,11 +425,9 @@
       "taPage": 147,
       "prompt": [
         {
-          "en": "Find «n» under the given condition.",
-          "ta": "கொடுத்த நிபந்தனைக்கு «n»-இன் மதிப்பைக் காண்க.",
-          "math": [
-            "\\dfrac{\\Gamma(n+2)}{\\Gamma(n)}=90"
-          ]
+          "en": "If «\\dfrac{\\Gamma(n+2)}{\\Gamma(n)}=90» then «n» is",
+          "ta": "«\\dfrac{\\Gamma(n+2)}{\\Gamma(n)}=90» எனில் «n» இன் மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -488,11 +466,9 @@
       "taPage": 147,
       "prompt": [
         {
-          "en": "Find the value of the integral.",
-          "ta": "தொகையீட்டின் மதிப்பைக் காண்க.",
-          "math": [
-            "\\int_0^{\\pi/6}\\cos^3(3x)\\,dx"
-          ]
+          "en": "The value of «\\int_0^{\\pi/6}\\cos^3(3x)\\,dx» is",
+          "ta": "«\\int_0^{\\pi/6}\\cos^3(3x)\\,dx» இன் மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -531,11 +507,9 @@
       "taPage": 147,
       "prompt": [
         {
-          "en": "Find the value of the integral.",
-          "ta": "தொகையீட்டின் மதிப்பைக் காண்க.",
-          "math": [
-            "\\int_0^\\pi \\sin^4 x\\,dx"
-          ]
+          "en": "The value of «\\int_0^\\pi \\sin^4 x\\,dx» is",
+          "ta": "«\\int_0^\\pi \\sin^4 x\\,dx» இன் மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -574,11 +548,9 @@
       "taPage": 148,
       "prompt": [
         {
-          "en": "Find the value of the integral.",
-          "ta": "தொகையீட்டின் மதிப்பைக் காண்க.",
-          "math": [
-            "\\int_0^\\infty e^{-3x}x^2\\,dx"
-          ]
+          "en": "The value of «\\int_0^\\infty e^{-3x}x^2\\,dx» is",
+          "ta": "«\\int_0^\\infty e^{-3x}x^2\\,dx» இன் மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -617,11 +589,9 @@
       "taPage": 148,
       "prompt": [
         {
-          "en": "Find «a» under the given condition.",
-          "ta": "கொடுத்த நிபந்தனைக்கு «a»-இன் மதிப்பைக் காண்க.",
-          "math": [
-            "\\int_0^a\\dfrac{dx}{4+x^2}=\\dfrac\\pi8"
-          ]
+          "en": "If «\\int_0^a\\dfrac{dx}{4+x^2}=\\dfrac\\pi8» then «a» is",
+          "ta": "«\\int_0^a\\dfrac{dx}{4+x^2}=\\dfrac\\pi8» எனில் «a» இன் மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -660,11 +630,9 @@
       "taPage": 148,
       "prompt": [
         {
-          "en": "Find the volume of the solid of revolution about the x-axis for the region bounded by the curve.",
-          "ta": "வளைவரையால் அடைபடும் அரங்கை x-அச்சைப் பொறுத்துச் சுழற்றுவதால் உருவாகும் திடப்பொருளின் கனஅளவைக் காண்க.",
-          "math": [
-            "y^2=x(a-x)"
-          ]
+          "en": "The volume of solid of revolution of the region bounded by «y^2=x(a-x)» about «x»-axis is",
+          "ta": "«y^2=x(a-x)» என்ற வளைவரையில் அடைபடும் அரங்கத்தின் பரப்பை «x»-அச்சைப் பொருத்து சுழற்றுவதால் உருவாகும் திடப்பொருளின் கன அளவு",
+          "math": []
         }
       ],
       "options": [
@@ -703,12 +671,9 @@
       "taPage": 148,
       "prompt": [
         {
-          "en": "Find one possible value of «a» for the given conditions.",
-          "ta": "கொடுத்த நிபந்தனைகளுக்கு «a» பெறக்கூடிய ஒரு மதிப்பைக் காண்க.",
-          "math": [
-            "f(x)=\\int_1^x\\dfrac{e^{\\sin u}}u\\,du,\\quad x>1",
-            "\\int_1^3\\dfrac{e^{\\sin(x^2)}}x\\,dx=\\dfrac12[f(a)-f(1)]"
-          ]
+          "en": "If «f(x)=\\int_1^x\\dfrac{e^{\\sin u}}u\\,du,\\quad x>1» and «\\int_1^3\\dfrac{e^{\\sin(x^2)}}x\\,dx=\\dfrac12[f(a)-f(1)]», then one of the possible value of «a» is",
+          "ta": "If «f(x)=\\int_1^x\\dfrac{e^{\\sin u}}u\\,du,\\quad x>1» மற்றும் «\\int_1^3\\dfrac{e^{\\sin(x^2)}}x\\,dx=\\dfrac12[f(a)-f(1)]» எனில் «a» பெறக்கூடிய ஒரு மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -748,11 +713,9 @@
       "taPage": 148,
       "prompt": [
         {
-          "en": "Find the value of the integral.",
-          "ta": "தொகையீட்டின் மதிப்பைக் காண்க.",
-          "math": [
-            "\\int_0^1(\\sin^{-1}x)^2\\,dx"
-          ]
+          "en": "The value of «\\int_0^1(\\sin^{-1}x)^2\\,dx» is",
+          "ta": "«\\int_0^1(\\sin^{-1}x)^2\\,dx» இன் மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -791,11 +754,9 @@
       "taPage": 148,
       "prompt": [
         {
-          "en": "Find the value of the integral.",
-          "ta": "தொகையீட்டின் மதிப்பைக் காண்க.",
-          "math": [
-            "\\int_0^a\\left(\\sqrt{a^2-x^2}\\right)^3dx"
-          ]
+          "en": "The value of «\\int_0^a\\left(\\sqrt{a^2-x^2}\\right)^3dx» is",
+          "ta": "«\\int_0^a\\left(\\sqrt{a^2-x^2}\\right)^3dx» இன் மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -834,11 +795,9 @@
       "taPage": 148,
       "prompt": [
         {
-          "en": "Find «f(1)» given the integral equation.",
-          "ta": "கொடுத்த தொகையீட்டுச் சமன்பாட்டிலிருந்து «f(1)»-இன் மதிப்பைக் காண்க.",
-          "math": [
-            "\\int_0^x f(t)\\,dt=x+\\int_x^1tf(t)\\,dt"
-          ]
+          "en": "If «\\int_0^x f(t)\\,dt=x+\\int_x^1tf(t)\\,dt», then the value of «f(1)» is",
+          "ta": "«\\int_0^x f(t)\\,dt=x+\\int_x^1tf(t)\\,dt» எனில் «f(1)» இன் மதிப்பு",
+          "math": []
         }
       ],
       "options": [
@@ -871,7 +830,11 @@
           ]
         }
       ],
-      "sourceDiscrepancy": "Differentiation forces f(x)=1/(1+x) under the standard continuous-function assumption, but substituting x=1 in the original equation requires an integral of 1, whereas this f integrates to ln 2. The printed key chooses 1/2 from the differentiated equation alone."
+      "sourceDiscrepancy": "Differentiation forces f(x)=1/(1+x) under the standard continuous-function assumption, but substituting x=1 in the original equation requires an integral of 1, whereas this f integrates to ln 2. The printed key chooses 1/2 from the differentiated equation alone.",
+      "assessmentHold": [
+        "en",
+        "ta"
+      ]
     }
   },
   "printedAnswerKey": [

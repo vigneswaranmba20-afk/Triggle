@@ -1,0 +1,163 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 2,
+  "exercise": "2.6",
+  "sourceReview": "Compared the two textbook exercise and key images. The original Q2 names a circle equation. Its reciprocal denominator excludes z=i; the canonical solution retains that restriction. Only Q3–Q5 have printed key entries. The coordinate diagrams farther down the same pages belong to the next lesson and are unrelated to the exercise.",
+  "questions": {
+    "1": {
+      "enPage": 75,
+      "taPage": 81,
+      "prompt": [
+        {
+          "en": "If «z=x+iy» is a complex number such that «\\left|\\frac{z-4i}{z+4i}\\right|=1»",
+          "ta": "«z=x+iy» என்ற ஏதேனும் ஒரு கலப்பெண் «\\left|\\frac{z-4i}{z+4i}\\right|=1» எனுமாறு அமைந்தால் «z»-ன் நியமப்பாதை",
+          "math": []
+        },
+        {
+          "en": "show that the locus of «z» is real axis.",
+          "ta": "மெய் அச்சு எனக் காட்டுக.",
+          "math": []
+        }
+      ]
+    },
+    "2": {
+      "enPage": 75,
+      "taPage": 81,
+      "prompt": [
+        {
+          "en": "If «z=x+iy» is a complex number such that «\\operatorname{Im}\\left(\\frac{2z+1}{iz+1}\\right)=0», show that the locus of «z» is",
+          "ta": "«z=x+iy» என்ற ஏதேனும் ஒரு கலப்பெண் «\\operatorname{Im}\\left(\\frac{2z+1}{iz+1}\\right)=0» எனுமாறு அமைந்தால் «z»-ன்",
+          "math": []
+        },
+        {
+          "en": "«2x^2+2y^2+x-2y=0».",
+          "ta": "நியமப்பாதை «2x^2+2y^2+x-2y=0» எனக்காட்டுக.",
+          "math": []
+        }
+      ]
+    },
+    "3-i": {
+      "enPage": 75,
+      "taPage": 81,
+      "prompt": [
+        {
+          "en": "Obtain the Cartesian form of the locus of «z=x+iy» in each of the following cases:",
+          "ta": "பின்வரும் சமன்பாடுகளில் «z=x+iy»-ன் நியமப்பாதையை கார்ட்டீசியன் வடிவில் காண்க.",
+          "math": [
+            "\\left[\\operatorname{Re}(iz)\\right]^2=3"
+          ]
+        }
+      ]
+    },
+    "3-ii": {
+      "enPage": 75,
+      "taPage": 81,
+      "prompt": [
+        {
+          "en": "Obtain the Cartesian form of the locus of «z=x+iy» in each of the following cases:",
+          "ta": "பின்வரும் சமன்பாடுகளில் «z=x+iy»-ன் நியமப்பாதையை கார்ட்டீசியன் வடிவில் காண்க.",
+          "math": [
+            "\\operatorname{Im}[(1-i)z+1]=0"
+          ]
+        }
+      ]
+    },
+    "3-iii": {
+      "enPage": 75,
+      "taPage": 81,
+      "prompt": [
+        {
+          "en": "Obtain the Cartesian form of the locus of «z=x+iy» in each of the following cases:",
+          "ta": "பின்வரும் சமன்பாடுகளில் «z=x+iy»-ன் நியமப்பாதையை கார்ட்டீசியன் வடிவில் காண்க.",
+          "math": [
+            "|z+i|=|z-1|"
+          ]
+        }
+      ]
+    },
+    "3-iv": {
+      "enPage": 75,
+      "taPage": 81,
+      "prompt": [
+        {
+          "en": "Obtain the Cartesian form of the locus of «z=x+iy» in each of the following cases:",
+          "ta": "பின்வரும் சமன்பாடுகளில் «z=x+iy»-ன் நியமப்பாதையை கார்ட்டீசியன் வடிவில் காண்க.",
+          "math": [
+            "\\bar z=z^{-1}."
+          ]
+        }
+      ]
+    },
+    "4-i": {
+      "enPage": 75,
+      "taPage": 81,
+      "prompt": [
+        {
+          "en": "Show that the following equations represent a circle, and, find its centre and radius.",
+          "ta": "பின்வரும் சமன்பாடுகள் வட்டத்தை குறிக்கிறது என காட்டுக. மேலும் இதன் மையம் மற்றும் ஆரத்தைக் காண்க.",
+          "math": [
+            "|z-2-i|=3"
+          ]
+        }
+      ]
+    },
+    "4-ii": {
+      "enPage": 75,
+      "taPage": 81,
+      "prompt": [
+        {
+          "en": "Show that the following equations represent a circle, and, find its centre and radius.",
+          "ta": "பின்வரும் சமன்பாடுகள் வட்டத்தை குறிக்கிறது என காட்டுக. மேலும் இதன் மையம் மற்றும் ஆரத்தைக் காண்க.",
+          "math": [
+            "|2z+2-4i|=2"
+          ]
+        }
+      ]
+    },
+    "4-iii": {
+      "enPage": 75,
+      "taPage": 81,
+      "prompt": [
+        {
+          "en": "Show that the following equations represent a circle, and, find its centre and radius.",
+          "ta": "பின்வரும் சமன்பாடுகள் வட்டத்தை குறிக்கிறது என காட்டுக. மேலும் இதன் மையம் மற்றும் ஆரத்தைக் காண்க.",
+          "math": [
+            "|3z-6+12i|=8."
+          ]
+        }
+      ]
+    },
+    "5-i": {
+      "enPage": 75,
+      "taPage": 81,
+      "prompt": [
+        {
+          "en": "Obtain the Cartesian equation for the locus of «z=x+iy» in each of the following cases:",
+          "ta": "பின்வரும் சமன்பாடுகளில் «z=x+iy»-ன் நியமப்பாதையை கார்ட்டீசியன் வடிவில் காண்க.",
+          "math": [
+            "|z-4|=16"
+          ]
+        }
+      ]
+    },
+    "5-ii": {
+      "enPage": 75,
+      "taPage": 81,
+      "prompt": [
+        {
+          "en": "Obtain the Cartesian equation for the locus of «z=x+iy» in each of the following cases:",
+          "ta": "பின்வரும் சமன்பாடுகளில் «z=x+iy»-ன் நியமப்பாதையை கார்ட்டீசியன் வடிவில் காண்க.",
+          "math": [
+            "|z-4|^2-|z-1|^2=16."
+          ]
+        }
+      ]
+    }
+  }
+}

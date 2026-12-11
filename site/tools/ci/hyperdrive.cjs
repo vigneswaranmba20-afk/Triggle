@@ -5,7 +5,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const {createHash} = require('node:crypto');
 const {spawnSync} = require('node:child_process');
-const {tasks, byId, digest, root} = require('./registry.cjs');
+const {tasks, byId, digest, root, socratesShards} = require('./registry.cjs');
 const {ancestor, classify, diff, difficultyEdits, git, isDifficultyEdit, questionId, resolveCommit, validSha} = require('./change-plan.cjs');
 const {discover, jobTimes} = require('./github-history.cjs');
 const {schedule, runner, maxLanes, validDuration} = require('./schedule.cjs');
@@ -13,8 +13,8 @@ const {schedule, runner, maxLanes, validDuration} = require('./schedule.cjs');
 const fixed = ['core', 'security', 'g12-preview'];
 const studentLane = 'g12-preview-student';
 const studentLane2 = 'g12-preview-student-2';
-const socratesLane = 'g12-preview-socrates';
-const extraPreviewLanes = [studentLane, studentLane2, socratesLane];
+const socratesLanes = new Map(socratesShards.map((id, index) => ['g12-preview-socrates-' + (index + 1), id]));
+const extraPreviewLanes = [studentLane, studentLane2, ...socratesLanes.keys()];
 const previewLanes = ['g12-preview', ...extraPreviewLanes];
 const studentCommands = require('./g12-inventory.cjs').student.map(command =>
   command.replaceAll('/tmp/samacheer-release', '"$G12_STAGE"').replaceAll('/tmp/g12-screenshots', '"$G12_SCREENSHOTS"'));
@@ -39,16 +39,16 @@ for (const id of [...studentCommands].sort((a,b) => studentWeight(b)-studentWeig
   studentLoads[index] += studentWeight(id);
 }
 function fixedLanes(strategy) {
-  return strategy === 'shadow' ? [...fixed, ...extraPreviewLanes] : fixed;
+  return strategy === socrates ? fixed : [...fixed, ...extraPreviewLanes];
 }
 function fixedTasks(selected, strategy, id) {
-  if (strategy === 'shadow' && previewLanes.includes(id)) {
+  if (socratesLanes.has(id)) return selected.filter(task => task.id === socratesLanes.get(id));
+  if (strategy !== socrates && previewLanes.includes(id)) {
     return selected.filter(task => {
-      if (task.group !== 'g12-preview') return false;
-      if (id === socratesLane) return task.id === 'socrates-preflight';
+      if (task.group !== 'g12-preview' || socratesShards.includes(task.id)) return false;
       if (id === studentLane) return studentPartitions[0].has(task.id);
       if (id === studentLane2) return studentPartitions[1].has(task.id);
-      return !studentIds.has(task.id) && task.id !== 'socrates-preflight';
+      return !studentIds.has(task.id);
     });
   }
   return selected.filter(task => task.group === id);
@@ -138,6 +138,7 @@ function selectedTasks(projection, strategy, shouldRender) {
   }
   const projected = new Set(projection.ids);
   return tasks.filter(task =>
+    task.id !== 'socrates-preflight' &&
     (!isTargeted(strategy) || projected.has(task.id) || task.group === 'security') &&
     (task.id !== render || shouldRender));
 }
@@ -150,7 +151,8 @@ function exclusionsFor(selected, projection, strategy, shouldRender) {
     return !projected.has(task.id) || !included.has(task.id);
   }).map(task => ({
     id: task.id,
-    reason: task.id === render && !shouldRender ? 'No TRACE factory input changed' :
+    reason: task.id === 'socrates-preflight' && strategy !== socrates ? 'All SOCRATES routes are executed by the full preflight shards' :
+      task.id === render && !shouldRender ? 'No TRACE factory input changed' :
       strategy === targeted ? 'Outside the audited Grade 12 difficulty scope' :
       strategy === textbook ? 'Outside the proved Grade 12 textbook formatting and shared dependency scope' :
       strategy === socrates ? 'Outside the audited SOCRATES data scope; unchanged from verified publication' : 'Outside projected domains only',
@@ -224,7 +226,7 @@ function verifyPlan(plan, ctx, {forceFull = false} = {}) {
   if (plan.strategy === textbook) {
     assert(canTextbook(ctx, plan.mode, plan.base, plan.fallback, plan.changes, forceFull), 'Textbook execution is ineligible');
     assert(validTextbookProof(plan.textbookProof, plan.changes), 'Missing or invalid textbook proof');
-    assert(plan.lanes.length <= fixed.length + 2, 'Too many textbook browser lanes');
+    assert(plan.lanes.length <= requiredFixed.length + 2, 'Too many textbook browser lanes');
   } else assert.equal(plan.textbookProof, null);
   const projection = classify(plan.changes, plan.base?.sha, plan.sha, plan.textbookProof);
   if (plan.strategy === textbook) assert.equal(projection.tier, 'Precision');
@@ -234,7 +236,7 @@ function verifyPlan(plan, ctx, {forceFull = false} = {}) {
   if (plan.strategy === targeted) {
     assert(canTarget(ctx, plan.mode, plan.base, plan.fallback, plan.changes, forceFull), 'Targeted execution is ineligible');
     assert.equal(projection.tier, 'Express');
-    assert(plan.lanes.length <= fixed.length + 2, 'Too many targeted browser lanes');
+    assert(plan.lanes.length <= requiredFixed.length + 2, 'Too many targeted browser lanes');
     assert(Array.isArray(plan.changedDifficultyIds) && plan.changedDifficultyIds.length > 0 &&
       plan.changedDifficultyIds.every(id => typeof id === 'string' && questionId.test(id)) &&
       new Set(plan.changedDifficultyIds).size === plan.changedDifficultyIds.length, 'Missing or invalid difficulty proof');

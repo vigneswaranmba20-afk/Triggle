@@ -8,7 +8,7 @@
   },
   "chapter": 5,
   "exercise": "5.4",
-  "sourceReview": "Compared both printed exercises. The algebraic proofs state the distinct-tangent and vertex conditions explicitly.",
+  "sourceReview": "Visually verified all eight tasks in the 2025 Volume I English exercise on printed pages 206–207 (PDF 214–215) and Tamil exercise on printed page 225 (PDF 233), with the keys on English printed page 289 (PDF 297) and Tamil printed page 317 (PDF 325). The printed equations and requests are preserved. The algebraic proofs identify the distinct-tangent and vertex conditions.",
   "questions": {
     "1": {
       "enPage": 206,
@@ -85,7 +85,8 @@
           "ta": "«y^2=4ax» என்ற பரவளையத்திற்கு «t_1» மற்றும் «t_2» ஆகிய புள்ளிகளில் அமையும் தொடுகோடுகள் «[at_1t_2,a(t_1+t_2)]» என்ற புள்ளியில் சந்திக்கின்றன என நிறுவுக.",
           "math": []
         }
-      ]
+      ],
+      "sourceNotationDifference": "The two tangent lines have a unique intersection when the parameters are distinct. Equal parameters give coincident lines, so the formula names a point on that line without making the intersection unique."
     },
     "8": {
       "enPage": 207,
@@ -96,7 +97,8 @@
           "ta": "«y^2=4ax» என்ற பரவளையத்திற்கு «t_1» என்ற புள்ளியில் வரையப்படும் செங்கோடு, பரவளையத்தை மீண்டும் «t_2» என்ற புள்ளியில் சந்திக்குமெனில், «t_2=-\\left(t_1+\\dfrac{2}{t_1}\\right)» என நிறுவுக.",
           "math": []
         }
-      ]
+      ],
+      "sourceNotationDifference": "The premise that the normal meets the parabola at a second point excludes the vertex parameter t₁=0. The vertex normal meets the parabola only at the vertex."
     }
   }
 }

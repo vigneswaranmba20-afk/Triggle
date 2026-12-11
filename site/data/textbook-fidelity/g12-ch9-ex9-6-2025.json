@@ -15,8 +15,8 @@
       "taPage": 125,
       "prompt": [
         {
-          "en": "Evaluate the following.",
-          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "en": "Evaluate the following:",
+          "ta": "பின்வருவனவற்றை மதிப்பிடுக :",
           "math": [
             "\\int_0^{\\pi/2}\\sin^{10}x\\,dx"
           ]
@@ -28,8 +28,8 @@
       "taPage": 125,
       "prompt": [
         {
-          "en": "Evaluate the following.",
-          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "en": "Evaluate the following:",
+          "ta": "பின்வருவனவற்றை மதிப்பிடுக :",
           "math": [
             "\\int_0^{\\pi/2}\\cos^7x\\,dx"
           ]
@@ -41,8 +41,8 @@
       "taPage": 125,
       "prompt": [
         {
-          "en": "Evaluate the following.",
-          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "en": "Evaluate the following:",
+          "ta": "பின்வருவனவற்றை மதிப்பிடுக :",
           "math": [
             "\\int_0^{\\pi/4}\\sin^6(2x)\\,dx"
           ]
@@ -54,8 +54,8 @@
       "taPage": 125,
       "prompt": [
         {
-          "en": "Evaluate the following.",
-          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "en": "Evaluate the following:",
+          "ta": "பின்வருவனவற்றை மதிப்பிடுக :",
           "math": [
             "\\int_0^{\\pi/6}\\sin^5(3x)\\,dx"
           ]
@@ -67,8 +67,8 @@
       "taPage": 125,
       "prompt": [
         {
-          "en": "Evaluate the following.",
-          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "en": "Evaluate the following:",
+          "ta": "பின்வருவனவற்றை மதிப்பிடுக :",
           "math": [
             "\\int_0^{\\pi/2}\\sin^2x\\cos^4x\\,dx"
           ]
@@ -80,8 +80,8 @@
       "taPage": 125,
       "prompt": [
         {
-          "en": "Evaluate the following.",
-          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "en": "Evaluate the following:",
+          "ta": "பின்வருவனவற்றை மதிப்பிடுக :",
           "math": [
             "\\int_0^{2\\pi}\\sin^7\\left(\\dfrac x4\\right)dx"
           ]
@@ -93,8 +93,8 @@
       "taPage": 125,
       "prompt": [
         {
-          "en": "Evaluate the following.",
-          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "en": "Evaluate the following:",
+          "ta": "பின்வருவனவற்றை மதிப்பிடுக :",
           "math": [
             "\\int_0^{\\pi/2}\\sin^3\\theta\\cos^5\\theta\\,d\\theta"
           ]
@@ -106,8 +106,8 @@
       "taPage": 125,
       "prompt": [
         {
-          "en": "Evaluate the following.",
-          "ta": "பின்வருவதை மதிப்பிடுக.",
+          "en": "Evaluate the following:",
+          "ta": "பின்வருவனவற்றை மதிப்பிடுக :",
           "math": [
             "\\int_0^1x^2(1-x)^3\\,dx"
           ]

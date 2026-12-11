@@ -28,11 +28,9 @@
       "taPage": 162,
       "prompt": [
         {
-          "en": "Find the domain of the following functions : (ii)",
-          "ta": "கீழ்க்காணும் சார்புகளின் சார்பகம் காண்க. (ii)",
-          "math": [
-            "\\dfrac12\\tan^{-1}(1-x^2)-\\dfrac\\pi4"
-          ]
+          "en": "Find the domain of the following functions : (ii) «\\dfrac12\\tan^{-1}(1-x^2)-\\dfrac\\pi4».",
+          "ta": "கீழ்க்காணும் சார்புகளின் சார்பகம் காண்க. (ii) «\\dfrac12\\tan^{-1}(1-x^2)-\\dfrac\\pi4».",
+          "math": []
         }
       ]
     },
@@ -54,11 +52,9 @@
       "taPage": 162,
       "prompt": [
         {
-          "en": "Find the value of (ii)",
-          "ta": "மதிப்பு காண்க (ii)",
-          "math": [
-            "\\tan^{-1}\\left(\\tan\\left(-\\dfrac\\pi6\\right)\\right)"
-          ]
+          "en": "Find the value of (ii) «\\tan^{-1}\\left(\\tan\\left(-\\dfrac\\pi6\\right)\\right)».",
+          "ta": "மதிப்பு காண்க (ii) «\\tan^{-1}\\left(\\tan\\left(-\\dfrac\\pi6\\right)\\right)».",
+          "math": []
         }
       ]
     },
@@ -93,11 +89,9 @@
       "taPage": 163,
       "prompt": [
         {
-          "en": "Find the value of (iii)",
-          "ta": "மதிப்பு காண்க (iii)",
-          "math": [
-            "\\tan\\left(\\tan^{-1}(-0.2021)\\right)"
-          ]
+          "en": "Find the value of (iii) «\\tan\\left(\\tan^{-1}(-0.2021)\\right)».",
+          "ta": "மதிப்பு காண்க (iii) «\\tan\\left(\\tan^{-1}(-0.2021)\\right)».",
+          "math": []
         }
       ]
     },
@@ -112,18 +106,17 @@
             "\\tan\\left(\\cos^{-1}\\left(\\dfrac12\\right)-\\sin^{-1}\\left(-\\dfrac12\\right)\\right)"
           ]
         }
-      ]
+      ],
+      "sourceDiscrepancy": "Both printed keys give infinity. The principal angles differ by pi/2, where tangent is undefined. The one-sided limits are positive infinity from the left and negative infinity from the right."
     },
     "4-ii": {
       "enPage": 148,
       "taPage": 163,
       "prompt": [
         {
-          "en": "Find the value of (ii)",
-          "ta": "மதிப்பு காண்க (ii)",
-          "math": [
-            "\\sin\\left(\\tan^{-1}\\left(\\dfrac12\\right)-\\cos^{-1}\\left(\\dfrac45\\right)\\right)"
-          ]
+          "en": "Find the value of (ii) «\\sin\\left(\\tan^{-1}\\left(\\dfrac12\\right)-\\cos^{-1}\\left(\\dfrac45\\right)\\right)».",
+          "ta": "மதிப்பு காண்க (ii) «\\sin\\left(\\tan^{-1}\\left(\\dfrac12\\right)-\\cos^{-1}\\left(\\dfrac45\\right)\\right)».",
+          "math": []
         }
       ]
     },
@@ -132,11 +125,9 @@
       "taPage": 163,
       "prompt": [
         {
-          "en": "Find the value of (iii)",
-          "ta": "மதிப்பு காண்க (iii)",
-          "math": [
-            "\\cos\\left(\\sin^{-1}\\left(\\dfrac45\\right)-\\tan^{-1}\\left(\\dfrac34\\right)\\right)"
-          ]
+          "en": "Find the value of (iii) «\\cos\\left(\\sin^{-1}\\left(\\dfrac45\\right)-\\tan^{-1}\\left(\\dfrac34\\right)\\right)».",
+          "ta": "மதிப்பு காண்க (iii) «\\cos\\left(\\sin^{-1}\\left(\\dfrac45\\right)-\\tan^{-1}\\left(\\dfrac34\\right)\\right)».",
+          "math": []
         }
       ]
     }

@@ -2,7 +2,7 @@
 
 const assert = require('node:assert/strict');
 const {test} = require('node:test');
-const {tasks, digest, scriptCommands} = require('./registry.cjs');
+const {tasks, digest, scriptCommands, socratesShards} = require('./registry.cjs');
 const {classify, diff, git, parseDiff} = require('./change-plan.cjs');
 const {createPlan, expectedJobs, selectBase, verifyEvidence, verifyPlan, verifyTargetedDiff} = require('./hyperdrive.cjs');
 const {schedule, runner, maxLanes} = require('./schedule.cjs');
@@ -11,6 +11,7 @@ const original = 'fbfd5ef162ddb82ae6a53ba9d4c821675ea19ba5';
 const sha = '1'.repeat(40);
 const ctx = {sha, runId: '42', attempt: 1, event: 'pull_request', repository: 'owner/repo'};
 const plan = createPlan(ctx, {baseline: null, reason: 'Missing trusted base', history: []});
+const independentlyStaged = id => id.startsWith('g12-preview-');
 
 function edit(file, overrides = {}) {
   return {status: 'M', paths: [file], fromMode: '100644', toMode: '100644', binary: false, ...overrides};
@@ -132,7 +133,8 @@ test('only existing Grade 12 labels can use targeted execution on a verified dif
     options.diffChanges, readDifficulty, () => true));
   assert.throws(() => verifyPlan(pilot, ctx, {forceFull: true}));
   const executed = pilot.lanes.flatMap(lane => lane.tests);
-  const expected = tasks.filter(task => task.group === 'security' || pilot.projection.ids.includes(task.id));
+  const expected = tasks.filter(task => task.id !== 'socrates-preflight' &&
+    (task.group === 'security' || pilot.projection.ids.includes(task.id)));
   assert.deepEqual([...executed].sort(), expected.map(task => task.id).sort());
   assert(executed.includes('pages-staged'));
   assert(pilot.lanes.some(lane => lane.setupClass === 'webkit'));
@@ -190,7 +192,7 @@ test('gate rejects skipped, failed, cancelled, incomplete, duplicate and stale e
   const records = plan.lanes.map(lane => ({
     version: 1, id: lane.id, sha, digest, runId: '42', attempt: 1,
     planHash: 'hash', runner, setupClass: lane.setupClass, setupMs: 1, testMs: 2,
-    ...(['g12-preview-student','g12-preview-student-2','g12-preview-socrates'].includes(lane.id) ? {preparation:{id:'g12-staged',outcome:'passed',ms:1}} : {}),
+    ...(independentlyStaged(lane.id) ? {preparation:{id:'g12-staged',outcome:'passed',ms:1}} : {}),
     results: lane.tests.map(id => ({id, outcome: 'passed', ms: 1})),
   }));
   verifyEvidence(plan, 'hash', records, results);
@@ -218,7 +220,39 @@ test('SOCRATES universal route registry and fail-closed data-only eligibility', 
   const originalData=dataDocument(originalText);
   const encode=value=>'window.SocratesGrade12 = '+JSON.stringify(value,null,2)+';\n';
   assert.equal(Object.keys(records).length,1563);
-  assert.equal(validKeys.size,1562);
+  const holds={
+    'g12-ch11-example-11.20':['en','ta'],
+    'g12-ch11-example-11.22':['en','ta'],
+    'g12-ch12-example-12.11':['en','ta'],
+    'g12-ch1-ex1.8-q1':['en','ta'],
+    'g12-ch2-ex2.7-q3-ii':['en','ta'],
+    'g12-ch2-ex2.8-q4-i':['en','ta'],
+    'g12-ch2-ex2.8-q4-ii':['en','ta'],
+    'g12-ch2-ex2.8-q4-iii':['en','ta'],
+    'g12-ch2-ex2.8-q4-iv':['en','ta'],
+    'g12-ch2-ex2.9-q3':['ta'],
+    'g12-ch3-ex3.7-q6':['en','ta'],
+    'g12-ch3-ex3.7-q7':['en','ta'],
+    'g12-ch3-ex3.7-q8':['en','ta'],
+    'g12-ch3-ex3.7-q9':['ta'],
+    'g12-ch4-ex4.5-q5':['en','ta'],
+    'g12-ch5-ex5.6-q6':['en','ta'],
+    'g12-ch5-ex5.6-q14':['ta'],
+    'g12-ch5-ex5.6-q15':['ta'],
+    'g12-ch9-ex9.10-q20':['en','ta'],
+    'g12-ch10-ex10.2-q2':['ta'],
+    'g12-ch11-ex11.6-q3':['ta'],
+    'g12-ch11-ex11.6-q10':['en','ta'],
+    'g12-ch11-ex11.6-q11':['en','ta'],
+    'g12-ch11-ex11.6-q18':['ta'],
+    'g12-ch11-ex11.6-q20':['en','ta'],
+    'g12-ch12-ex12.2-q3-iii':['en'],
+    'g12-ch12-ex12.2-q4-iii':['en','ta'],
+  };
+  assert.deepEqual(Object.fromEntries(Object.entries(records).filter(([,r])=>r.assessmentHold)
+    .map(([id,r])=>[id,r.assessmentHold])),holds);
+  assert.equal(validKeys.size,1562-Object.keys(holds).length);
+  for(const rid of Object.keys(holds))assert(!validKeys.has(rid));
   assert.equal(Object.values(records).filter(r=>r.example).length,467);
   assert.deepEqual([...new Set(Object.values(records).map(r=>r.chapter))].sort((a,b)=>a-b),Array.from({length:12},(_,i)=>i+1));
   assert.deepEqual([...groups['6.4']].sort(),['1','2','3','4','5-i','5-ii','5-iii','6','7','8','9'].map(k=>'g12-ch6-ex6.4-q'+k).sort());
@@ -275,6 +309,14 @@ test('SOCRATES universal route registry and fail-closed data-only eligibility', 
     // The reverse change is a deletion, which must still fail closed.
     assert.equal(createPlan(ctx,trusted,'web',{...opts,readSocrates:rev=>rev===base?encode(after):encode(before)}).strategy,'shadow');
   };
+  const integration=groups['9.10'];
+  assert.equal(integration.length,19);
+  addition(integration);
+  const integrationBase=without(originalData,integration);
+  const incompleteIntegration={...integrationBase,...Object.fromEntries(integration.slice(1).map(rid=>[rid,fixture(rid)]))};
+  assert.equal(createPlan(ctx,trusted,'web',{...opts,readSocrates:rev=>rev===base?encode(integrationBase):encode(incompleteIntegration)}).strategy,'shadow');
+  const held='g12-ch9-ex9.10-q20';
+  assert.throws(()=>dataDocument(encode({...originalData,[held]:fixture(held)})));
   for(let chapter=1;chapter<=12;chapter++){
     const candidates=Object.keys(groups).filter(g=>!g.startsWith('examples-')&&
       records[groups[g][0]].chapter===chapter&&groups[g].length<=MAX_CHANGED);
@@ -388,14 +430,15 @@ test('HYPERDRIVE V2 textbook proof recognizes isolated math layout and rejects s
     opts.diffChanges, undefined, () => true, undefined, readTextbook));
   assert.throws(() => verifyPlan(pilot, ctx, {forceFull:true}));
   const executed = pilot.lanes.flatMap(l => l.tests);
-  for (const task of tasks.filter(t => t.group === 'g12-preview' || t.group === 'security' || t.id === 'pages-staged' || t.domains.includes('shared'))) {
+  for (const task of tasks.filter(t => t.id !== 'socrates-preflight' &&
+    (t.group === 'g12-preview' || t.group === 'security' || t.id === 'pages-staged' || t.domains.includes('shared')))) {
     assert(executed.includes(task.id), 'Required textbook dependency '+task.id);
   }
   assert(executed.length < plan.lanes.flatMap(l => l.tests).length);
   assert.deepEqual(expectedJobs(pilot), expectedJobs(plan));
   const broken = structuredClone(pilot);
-  const g12 = broken.lanes.find(l => l.id === 'g12-preview');
-  g12.tests = g12.tests.filter(id => id !== 'socrates-preflight');
+  const shard = broken.lanes.find(lane => lane.tests.includes(socratesShards[0]));
+  shard.tests = [];
   assert.throws(() => verifyPlan(broken,ctx));
 
   const negative = [
@@ -470,16 +513,20 @@ test('TURBO full Grade 12 lanes require independent staging and exact student in
   const primary = plan.lanes.find(lane => lane.id === 'g12-preview');
   const student = plan.lanes.find(lane => lane.id === 'g12-preview-student');
   const second = plan.lanes.find(lane => lane.id === 'g12-preview-student-2');
-  const socrates = plan.lanes.find(lane => lane.id === 'g12-preview-socrates');
-  assert(primary && student && second && socrates);
+  const socrates = plan.lanes.filter(lane => lane.id.startsWith('g12-preview-socrates-'));
+  assert(primary && student && second);
   assert(primary.tests.includes('g12-staged'));
-  assert.deepEqual(socrates.tests, ['socrates-preflight']);
+  assert.deepEqual(socrates.map(lane => lane.tests), socratesShards.map(id => [id]));
+  for (const [index, id] of socratesShards.entries()) {
+    const task = tasks.find(task => task.id === id);
+    assert(task.command.endsWith('--shard ' + (index + 1) + '/' + socratesShards.length));
+  }
   assert(student.tests.length && second.tests.length);
   const ids = require('./g12-inventory.cjs').student.map(command =>
     command.replaceAll('/tmp/samacheer-release', '"$G12_STAGE"').replaceAll('/tmp/g12-screenshots', '"$G12_SCREENSHOTS"'));
   assert.deepEqual([...student.tests, ...second.tests].sort(), [...ids].sort());
-  assert.deepEqual([...primary.tests, ...student.tests, ...second.tests, ...socrates.tests].sort(),
-    tasks.filter(task => task.group === 'g12-preview').map(task => task.id).sort());
+  assert.deepEqual([...primary.tests, ...student.tests, ...second.tests, ...socrates.flatMap(lane => lane.tests)].sort(),
+    tasks.filter(task => task.group === 'g12-preview' && task.id !== 'socrates-preflight').map(task => task.id).sort());
   const swapped = structuredClone(plan);
   swapped.lanes.find(lane => lane.id === student.id).tests.push(
     swapped.lanes.find(lane => lane.id === primary.id).tests.pop());
@@ -487,11 +534,11 @@ test('TURBO full Grade 12 lanes require independent staging and exact student in
   const evidence = plan.lanes.map(lane => ({
     version:1, id:lane.id, sha, digest, runId:'42', attempt:1, planHash:'hash',
     runner, setupClass:lane.setupClass, setupMs:1, testMs:2,
-    ...(['g12-preview-student','g12-preview-student-2','g12-preview-socrates'].includes(lane.id) ? {preparation:{id:'g12-staged',outcome:'passed',ms:1}} : {}),
+    ...(independentlyStaged(lane.id) ? {preparation:{id:'g12-staged',outcome:'passed',ms:1}} : {}),
     results:lane.tests.map(id => ({id,outcome:'passed',ms:1})),
   }));
   verifyEvidence(plan, 'hash', evidence, expectedJobs(plan));
-  for (const id of [student.id, second.id, socrates.id]) {
+  for (const id of [student.id, second.id, ...socrates.map(lane => lane.id)]) {
     for (const invalid of [undefined, {id:'g12-staged',outcome:'failed',ms:1}, {id:'wrong',outcome:'passed',ms:1}]) {
       const broken = structuredClone(evidence);
       broken.find(record => record.id === id).preparation = invalid;
@@ -502,6 +549,6 @@ test('TURBO full Grade 12 lanes require independent staging and exact student in
   duplicate.lanes.find(lane => lane.id === second.id).tests.push(student.tests[0]);
   assert.throws(() => verifyPlan(duplicate, ctx));
   const missing = structuredClone(plan);
-  missing.lanes.find(lane => lane.id === socrates.id).tests = [];
+  missing.lanes.find(lane => lane.id === socrates[0].id).tests = [];
   assert.throws(() => verifyPlan(missing, ctx));
 });

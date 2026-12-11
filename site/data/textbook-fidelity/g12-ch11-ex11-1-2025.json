@@ -8,15 +8,15 @@
   },
   "chapter": 11,
   "exercise": "11.1",
-  "sourceReview": "Compared English printed page 184 and Tamil printed page 195. Item 2 uses the English definition of X to clarify the Tamil sentence.",
+  "sourceReview": "Compared the 2025 Volume II page images in English (printed 184, PDF 188) and Tamil (printed 195, PDF 199), normalizing spaces around symbols and line breaks. Both answer keys count the apples among the three fruits in Q2. The solution records the literal alternative reading of the Tamil wording.",
   "questions": {
     "1": {
       "enPage": 184,
       "taPage": 195,
       "prompt": [
         {
-          "en": "Let X count the tails when three fair coins are tossed together once. Find the values of X and the number of outcomes in each inverse image.",
-          "ta": "மூன்று சீரான நாணயங்களை ஒரே சமயத்தில் ஒருமுறை சுண்டும்போது விழும் பூக்களின் எண்ணிக்கை X. சமவாய்ப்பு மாறி X-இன் மதிப்புகளையும் ஒவ்வொரு நேர்மாறு பிம்பத்திலுள்ள விளைவுகளின் எண்ணிக்கையையும் காண்க.",
+          "en": "Suppose X is the number of tails occurred when three fair coins are tossed once simultaneously. Find the values of the random variable X and number of points in its inverse images.",
+          "ta": "X என்பது மூன்று சீரான நாணயங்களை ஒரே சமயத்தில் ஒரு முறைச் சுண்டும்போது விழும் பூக்களின் எண்ணிக்கை என்க. சமவாய்ப்பு மாறியான X-இன் மதிப்புகளையும் அதன் நேர்மாறு பிம்பங்களில் உள்ள புள்ளிகளின் எண்ணிக்கையையும் காண்க.",
           "math": []
         }
       ]
@@ -38,8 +38,8 @@
       "taPage": 195,
       "prompt": [
         {
-          "en": "Choose two balls at random from an urn with 6 red balls and 8 black balls. You win ₹15 for each red ball and lose ₹10 for each black ball. If X is the net amount won, find its values and the number of outcomes in each inverse image.",
-          "ta": "6 சிவப்புப் பந்துகளும் 8 கருப்புப் பந்துகளும் உள்ள கொள்கலனிலிருந்து இரண்டு பந்துகளைச் சீரான முறையில் தேர்ந்தெடுக்கவும். ஒவ்வொரு சிவப்புப் பந்திற்கும் ₹15 வெற்றி, ஒவ்வொரு கருப்புப் பந்திற்கும் ₹10 இழப்பு. நிகர வெற்றித் தொகை X எனில் அதன் மதிப்புகளையும் ஒவ்வொரு நேர்மாறு பிம்பத்திலுள்ள விளைவுகளின் எண்ணிக்கையையும் காண்க.",
+          "en": "Two balls are chosen randomly from an urn containing 6 red and 8 black balls. Suppose that we win ₹15 for each red ball selected and we lose ₹10 for each black ball selected. If X denotes the winning amount, find the values of X and number of points in its inverse images.",
+          "ta": "6 சிவப்பு மற்றும் 8 கருப்புப் பந்துகள் உள்ள ஒரு கொள்கலனிலிருந்து இரு பந்துகள் சீரான முறையில் தேர்ந்தெடுக்கப்படுகின்றன. அவ்வாறு தேர்ந்தெடுக்கப்படும் ஒவ்வொரு சிவப்புப் பந்திற்கும் ₹15 வெல்வதாகவும் தேர்ந்தெடுக்கப்படும் ஒவ்வொரு கருப்புப் பந்திற்கும் ₹10 தோற்பதாகவும் கொள்க. வெல்லும் தொகையை X குறிப்பதாகக் கொண்டால் X-இன் மதிப்புகளையும் மற்றும் அதன் நேர்மாறு பிம்பங்களில் புள்ளிகளின் எண்ணிக்கையையும் காண்க.",
           "math": []
         }
       ]
@@ -49,8 +49,8 @@
       "taPage": 195,
       "prompt": [
         {
-          "en": "A six-faced die is marked 2 on one face, 3 on two faces and 4 on its three remaining faces. Roll it twice. If X is the sum of both scores, find its values and the number of outcomes in each inverse image.",
-          "ta": "ஆறு முகப் பகடையின் ஒரு முகத்தில் 2, இரு முகங்களில் 3, மீதமுள்ள மூன்று முகங்களில் 4 குறிக்கப்பட்டுள்ளன. பகடையை இருமுறை உருட்டவும். இரு உருட்டல்களின் எண்களின் கூட்டுத்தொகை X எனில் அதன் மதிப்புகளையும் ஒவ்வொரு நேர்மாறு பிம்பத்திலுள்ள விளைவுகளின் எண்ணிக்கையையும் காண்க.",
+          "en": "A six sided die is marked ‘2’ on one face, ‘3’ on two of its faces, and ‘4’ on remaining three faces. The die is thrown twice. If X denotes the total score in two throws, find the values of the random variable and number of points in its inverse images.",
+          "ta": "ஆறு பக்க பகடை ஒன்றின் ஒரு பக்கத்தில் ‘2’ எனக் குறிக்கப்பட்டுள்ளது. அதன் இரண்டு பக்கங்களில் ‘3’ எனவும், மீதமுள்ள மூன்று பக்கங்களில் ‘4’ எனவும் உள்ளது. இருமுறை பகடை உருட்டப்படுகிறது. X என்பது இரு உருட்டல்களில் கிடைக்கும் எண்களின் கூட்டுத் தொகையை குறிக்கிறது எனில், X-இன் மதிப்புகளையும் அதன் நேர்மாறு பிம்பங்களில் புள்ளிகளின் எண்ணிக்கையையும் காண்க.",
           "math": []
         }
       ]

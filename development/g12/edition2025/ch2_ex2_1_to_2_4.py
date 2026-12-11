@@ -1,19 +1,33 @@
 """Chapter 2 Complex Numbers: Exercises 2.1 to 2.4 (2025 Tamil Nadu edition)."""
-from content import block as b, ch2_item as q, pair as p, textbook_item, textbook_source
+from content import block as b, pair as p, textbook_item, textbook_source
 
 
+EX21 = textbook_source('g12-ch2-ex2-1-2025.json')
 EX22 = textbook_source('g12-ch2-ex2-2-2025.json')
+EX23 = textbook_source('g12-ch2-ex2-3-2025.json')
+EX24 = textbook_source('g12-ch2-ex2-4-2025.json')
+
+
+def ex21(key, quick, deep, answer):
+    return textbook_item(EX21, key, quick, deep, answer)
 
 
 def ex22(key, quick, deep, answer, **extra):
     return textbook_item(EX22, key, quick, deep, answer, **extra)
 
 
+def ex23(key, quick, deep, answer):
+    return textbook_item(EX23, key, quick, deep, answer)
+
+
+def ex24(key, quick, deep, answer):
+    return textbook_item(EX24, key, quick, deep, answer)
+
+
 def records():
     return [
         # --- Exercise 2.1 (EN p.54, TA p.60) ---
-        q(1, "1", 54, 60,
-          [b("Simplify: «i^{1947} + i^{1950}»", "சுருக்குக: «i^{1947} + i^{1950}»")],
+        ex21("1",
           [
               b("Use the remainder of each exponent on division by 4, since «i^4=1».",
                 "«i^4=1» என்பதால் ஒவ்வொரு அடுக்கையும் 4-ஆல் வகுக்கும்போது கிடைக்கும் மீதியைப் பயன்படுத்துக.",
@@ -29,8 +43,7 @@ def records():
           ],
           b("The simplified value is", "சுருக்கிய மதிப்பு", r"-1 - i")),
 
-        q(1, "2", 54, 60,
-          [b("Simplify: «i^{1948} - i^{-1869}»", "சுருக்குக: «i^{1948} - i^{-1869}»")],
+        ex21("2",
           [
               b("Write each exponent as a multiple of 4 plus a remainder from 0 to 3.",
                 "ஒவ்வொரு அடுக்கையும் 4-ன் ஒரு மடங்குடன் 0 முதல் 3 வரையிலான மீதியைக் கூட்டி எழுதவும்.",
@@ -46,8 +59,7 @@ def records():
           ],
           b("The simplified value is", "சுருக்கிய மதிப்பு", r"1 + i")),
 
-        q(1, "3", 54, 60,
-          [b("Simplify: «\\sum_{n=1}^{12} i^n»", "சுருக்குக: «\\sum_{n=1}^{12} i^n»")],
+        ex21("3",
           [
               b("Group the 12 consecutive powers into three blocks of 4 consecutive powers.",
                 "12 தொடர்ச்சியான அடுக்குகளை 4-ன் மூன்று தொகுதிகளாகப் பிரிக்கவும்.",
@@ -64,8 +76,7 @@ def records():
           ],
           b("The sum is", "கூடுதல்", r"0")),
 
-        q(1, "4", 54, 60,
-          [b("Simplify: «i^{59} + \\dfrac{1}{i^{59}}»", "சுருக்குக: «i^{59} + \\dfrac{1}{i^{59}}»")],
+        ex21("4",
           [
               b("Reduce «i^{59}» using «59 = 4(14) + 3».", "«59 = 4(14) + 3» எனப் பிரித்து «i^{59}»-ஐக் காண்க.",
                 r"i^{59} = i^3 = -i"),
@@ -80,8 +91,7 @@ def records():
           ],
           b("The simplified value is", "சுருக்கிய மதிப்பு", r"0")),
 
-        q(1, "5", 54, 60,
-          [b("Simplify: «i \\, i^2 \\, i^3 \\cdots i^{2000}»", "சுருக்குக: «i \\, i^2 \\, i^3 \\cdots i^{2000}»")],
+        ex21("5",
           [
               b("Add the exponents using «1 + 2 + \\cdots + n = \\dfrac{n(n+1)}{2}».",
                 "அடுக்குகளைக் கூட்டவும்: «1 + 2 + \\cdots + n = \\dfrac{n(n+1)}{2}».",
@@ -98,8 +108,7 @@ def records():
           ],
           b("The product is", "பெருக்கற்பலன்", r"1")),
 
-        q(1, "6", 54, 60,
-          [b("Simplify: «\\sum_{n=1}^{10} i^{n+50}»", "சுருக்குக: «\\sum_{n=1}^{10} i^{n+50}»")],
+        ex21("6",
           [
               b("Factor out «i^{50}» and group the first 8 terms into two blocks of 4.",
                 "«i^{50}»-ஐப் பொதுவாக எடுத்து, முதல் 8 உறுப்புகளை 4-ன் இரு தொகுதிகளாகப் பிரிக்கவும்.",
@@ -265,9 +274,7 @@ def records():
           b("The real values are", "மெய் மதிப்புகள்", r"x = -1,\quad y = 1")),
 
         # --- Exercise 2.3 (EN p.60, TA p.66) ---
-        q(3, "1-i", 60, 66,
-          [b("If «z_1 = 1 - 3i», «z_2 = -4i», and «z_3 = 5», show that «(z_1 + z_2) + z_3 = z_1 + (z_2 + z_3)».",
-             "«z_1 = 1 - 3i», «z_2 = -4i», மற்றும் «z_3 = 5» எனில் «(z_1 + z_2) + z_3 = z_1 + (z_2 + z_3)» என நிறுவுக.")],
+        ex23("1-i",
           [
               b("Evaluate the left-hand side (LHS) and right-hand side (RHS) separately.",
                 "இடப்பக்கம் (LHS) மற்றும் வலப்பக்கம் (RHS) ஆகியவற்றைத் தனித்தனியே கணக்கிடுக.",
@@ -281,11 +288,9 @@ def records():
               b("Verification: both sides have real part «1 + 0 + 5 = 6» and imaginary part «-3 - 4 + 0 = -7».",
                 "சரிபார்ப்பு: இரு பக்கங்களிலும் மெய்ப்பகுதி «6», கற்பனைப் பகுதி «-7».")
           ],
-          b("Verified: both sides equal «6 - 7i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «6 - 7i»-க்குச் சமம்", r"(z_1+z_2)+z_3 = z_1+(z_2+z_3) = 6 - 7i")),
+          b("Verified: both sides equal «6 - 7i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «6 - 7i»-க்குச் சமம்", r"\begin{aligned}(z_1+z_2)+z_3&=z_1+(z_2+z_3)\\&=6 - 7i\end{aligned}")),
 
-        q(3, "1-ii", 60, 66,
-          [b("If «z_1 = 1 - 3i», «z_2 = -4i», and «z_3 = 5», show that «(z_1 z_2) z_3 = z_1 (z_2 z_3)».",
-             "«z_1 = 1 - 3i», «z_2 = -4i», மற்றும் «z_3 = 5» எனில் «(z_1 z_2) z_3 = z_1 (z_2 z_3)» என நிறுவுக.")],
+        ex23("1-ii",
           [
               b("Evaluate LHS and RHS separately.", "இடப்பக்கம் மற்றும் வலப்பக்கத்தைத் தனித்தனியே கணக்கிடுக.",
                 r"\begin{aligned} z_1 z_2 &= (1 - 3i)(-4i) = -4i + 12i^2 = -12 - 4i \\ (z_1 z_2) z_3 &= (-12 - 4i)(5) = -60 - 20i \end{aligned}"),
@@ -298,11 +303,9 @@ def records():
               b("Common mistake: sign error in «(-3i)(-4i) = +12i^2 = -12».",
                 "பொதுவான தவறு: «(-3i)(-4i) = +12i^2 = -12» என்பதில் குறித் தவறு செய்வது.")
           ],
-          b("Verified: both sides equal «-60 - 20i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «-60 - 20i»-க்குச் சமம்", r"(z_1 z_2)z_3 = z_1(z_2 z_3) = -60 - 20i")),
+          b("Verified: both sides equal «-60 - 20i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «-60 - 20i»-க்குச் சமம்", r"\begin{aligned}(z_1z_2)z_3&=z_1(z_2z_3)\\&=-60 - 20i\end{aligned}")),
 
-        q(3, "2-i", 60, 66,
-          [b("If «z_1 = 3», «z_2 = -7i», and «z_3 = 5 + 4i», show that «z_1(z_2 + z_3) = z_1 z_2 + z_1 z_3».",
-             "«z_1 = 3», «z_2 = -7i», மற்றும் «z_3 = 5 + 4i» எனில் «z_1(z_2 + z_3) = z_1 z_2 + z_1 z_3» என நிறுவுக.")],
+        ex23("2-i",
           [
               b("Compute LHS and RHS.", "இடப்பக்கம் மற்றும் வலப்பக்கத்தைக் கணக்கிடுக.",
                 r"\begin{aligned} \text{LHS} &= 3\bigl(-7i + (5 + 4i)\bigr) = 3(5 - 3i) = 15 - 9i \\ \text{RHS} &= 3(-7i) + 3(5 + 4i) = -21i + 15 + 12i = 15 - 9i \end{aligned}")
@@ -313,11 +316,9 @@ def records():
               b("Verification: both sides simplify to «15 - 9i».",
                 "சரிபார்ப்பு: இரு பக்கங்களும் «15 - 9i» எனச் சுருங்குகின்றன.")
           ],
-          b("Verified: both sides equal «15 - 9i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «15 - 9i»-க்குச் சமம்", r"z_1(z_2+z_3) = z_1 z_2 + z_1 z_3 = 15 - 9i")),
+          b("Verified: both sides equal «15 - 9i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «15 - 9i»-க்குச் சமம்", r"\begin{aligned}z_1(z_2+z_3)&=z_1z_2+z_1z_3\\&=15 - 9i\end{aligned}")),
 
-        q(3, "2-ii", 60, 66,
-          [b("If «z_1 = 3», «z_2 = -7i», and «z_3 = 5 + 4i», show that «(z_1 + z_2)z_3 = z_1 z_3 + z_2 z_3».",
-             "«z_1 = 3», «z_2 = -7i», மற்றும் «z_3 = 5 + 4i» எனில் «(z_1 + z_2)z_3 = z_1 z_3 + z_2 z_3» என நிறுவுக.")],
+        ex23("2-ii",
           [
               b("Compute LHS.", "இடப்பக்கத்தைக் கணக்கிடுக.",
                 r"\begin{aligned} \text{LHS} &= (3 - 7i)(5 + 4i) \\ &= 15 + 12i - 35i - 28i^2 = (15 + 28) - 23i = 43 - 23i \end{aligned}"),
@@ -330,11 +331,9 @@ def records():
               b("Verification: «15 + 28 = 43» and «12 - 35 = -23» on both sides.",
                 "சரிபார்ப்பு: இரு பக்கங்களிலும் «15 + 28 = 43» மற்றும் «12 - 35 = -23».")
           ],
-          b("Verified: both sides equal «43 - 23i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «43 - 23i»-க்குச் சமம்", r"(z_1+z_2)z_3 = z_1 z_3 + z_2 z_3 = 43 - 23i")),
+          b("Verified: both sides equal «43 - 23i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «43 - 23i»-க்குச் சமம்", r"\begin{aligned}(z_1+z_2)z_3&=z_1z_3+z_2z_3\\&=43 - 23i\end{aligned}")),
 
-        q(3, "3", 60, 66,
-          [b("If «z_1 = 2 + 5i», «z_2 = -3 - 4i», and «z_3 = 1 + i», find the additive and multiplicative inverse of «z_1, z_2,» and «z_3».",
-             "«z_1 = 2 + 5i», «z_2 = -3 - 4i», மற்றும் «z_3 = 1 + i» எனில் «z_1, z_2,» மற்றும் «z_3» ஆகியவற்றின் கூட்டல் மற்றும் பெருக்கல் நேர்மாறுகளைக் காண்க.")],
+        ex23("3",
           [
               b("The additive inverse of «z» is «-z», and for «z = x + iy \\neq 0» the multiplicative inverse is «z^{-1} = \\dfrac{x - iy}{x^2 + y^2}».",
                 "«z»-ன் கூட்டல் நேர்மாறு «-z»; மேலும் «z = x + iy \\neq 0»-ன் பெருக்கல் நேர்மாறு «z^{-1} = \\dfrac{x - iy}{x^2 + y^2}» ஆகும்.",
@@ -354,9 +353,7 @@ def records():
             r"-z_3=-1-i,\quad z_3^{-1}=\frac{1}{2}(1-i)")),
 
         # --- Exercise 2.4 (EN p.65, TA p.71) ---
-        q(4, "1-i", 65, 71,
-          [b("Write in the rectangular form: «\\overline{(5 + 9i) + (2 - 4i)}»",
-             "செவ்வக வடிவில் எழுதுக: «\\overline{(5 + 9i) + (2 - 4i)}»")],
+        ex24("1-i",
           [
               b("First add inside the conjugate bar, then take the conjugate.",
                 "முதலில் கூட்டலைச் செய்து, பின்னர் இணைக் கலப்பெண்ணைக் காண்க.",
@@ -370,9 +367,7 @@ def records():
           ],
           b("Rectangular form", "செவ்வக வடிவம்", r"7 - 5i")),
 
-        q(4, "1-ii", 65, 71,
-          [b("Write in the rectangular form: «\\dfrac{10 - 5i}{6 + 2i}»",
-             "செவ்வக வடிவில் எழுதுக: «\\dfrac{10 - 5i}{6 + 2i}»")],
+        ex24("1-ii",
           [
               b("Multiply numerator and denominator by the conjugate of the denominator, «6 - 2i».",
                 "தொகுதி மற்றும் பகுதியைப் பகுதியின் இணைக் கலப்பெண் «6 - 2i»-ஆல் பெருக்கவும்.",
@@ -386,9 +381,7 @@ def records():
           ],
           b("Rectangular form", "செவ்வக வடிவம்", r"\frac{5}{4}(1 - i)")),
 
-        q(4, "1-iii", 65, 71,
-          [b("Write in the rectangular form: «\\overline{3i} + \\dfrac{1}{2 - i}»",
-             "செவ்வக வடிவில் எழுதுக: «\\overline{3i} + \\dfrac{1}{2 - i}»")],
+        ex24("1-iii",
           [
               b("Take «\\overline{3i} = -3i» and rationalize «\\dfrac{1}{2-i}» using «2+i».",
                 "«\\overline{3i} = -3i» எனக் கொண்டு, «\\dfrac{1}{2-i}»-ன் தொகுதியையும் பகுதியையும் «2+i»-ஆல் பெருக்கவும்.",
@@ -402,9 +395,7 @@ def records():
           ],
           b("Rectangular form", "செவ்வக வடிவம்", r"\frac{2}{5} - \frac{14i}{5}")),
 
-        q(4, "2-i", 65, 71,
-          [b("If «z = x + iy», find «\\operatorname{Re}\\left(\\dfrac{1}{z}\\right)» in rectangular form.",
-             "«z = x + iy» எனில், «\\operatorname{Re}\\left(\\dfrac{1}{z}\\right)»-ன் செவ்வக வடிவினைக் காண்க.")],
+        ex24("2-i",
           [
               b("Write «\\dfrac{1}{z}» in rectangular form (assuming «z \\neq 0»).",
                 "«z \\neq 0» எனக் கொண்டு «\\dfrac{1}{z}»-ஐச் செவ்வக வடிவில் எழுதுக.",
@@ -420,9 +411,7 @@ def records():
           ],
           b("The real part for «z \\neq 0» is", "«z \\neq 0» எனில் மெய்ப்பகுதி", r"\frac{x}{x^2 + y^2}")),
 
-        q(4, "2-ii", 65, 71,
-          [b("If «z = x + iy», find «\\operatorname{Re}(i\\bar{z})» in rectangular form.",
-             "«z = x + iy» எனில், «\\operatorname{Re}(i\\bar{z})»-ன் செவ்வக வடிவினைக் காண்க.")],
+        ex24("2-ii",
           [
               b("Substitute «\\bar{z} = x - iy» and multiply by «i».",
                 "«\\bar{z} = x - iy» எனப் பிரதியிட்டு «i»-ஆல் பெருக்கவும்.",
@@ -438,9 +427,7 @@ def records():
           ],
           b("The real part is", "மெய்ப்பகுதி", r"y")),
 
-        q(4, "2-iii", 65, 71,
-          [b("If «z = x + iy», find «\\operatorname{Im}(3z + 4\\bar{z} - 4i)» in rectangular form.",
-             "«z = x + iy» எனில், «\\operatorname{Im}(3z + 4\\bar{z} - 4i)»-ன் செவ்வக வடிவினைக் காண்க.")],
+        ex24("2-iii",
           [
               b("Substitute «z = x + iy» and «\\bar{z} = x - iy».",
                 "«z = x + iy» மற்றும் «\\bar{z} = x - iy» எனப் பிரதியிடவும்.",
@@ -456,9 +443,7 @@ def records():
           ],
           b("The imaginary part is", "கற்பனைப் பகுதி", r"-y - 4")),
 
-        q(4, "3", 65, 71,
-          [b("If «z_1 = 2 - i» and «z_2 = -4 + 3i», find the inverse of «z_1 z_2» and «\\dfrac{z_1}{z_2}».",
-             "«z_1 = 2 - i» மற்றும் «z_2 = -4 + 3i» எனில் «z_1 z_2» மற்றும் «\\dfrac{z_1}{z_2}»-ன் நேர்மாறைக் காண்க.")],
+        ex24("3",
           [
               b("First compute «z_1 z_2» and find its multiplicative inverse.",
                 "முதலில் «z_1 z_2»-ஐக் கண்டு, அதன் பெருக்கல் நேர்மாறைக் காண்க.",
@@ -475,9 +460,7 @@ def records():
           ],
           b("The inverses are", "நேர்மாறுகள்", r"\frac{1}{25}(-1 - 2i),\quad \frac{1}{5}(-11 + 2i)")),
 
-        q(4, "4", 65, 71,
-          [b("The complex numbers «u, v,» and «w» are related by «\\dfrac{1}{u} = \\dfrac{1}{v} + \\dfrac{1}{w}». If «v = 3 - 4i» and «w = 4 + 3i», find «u» in rectangular form.",
-             "கலப்பெண்கள் «u, v,» மற்றும் «w» ஆகியவை «\\dfrac{1}{u} = \\dfrac{1}{v} + \\dfrac{1}{w}» என்றவாறு தொடர்புபடுத்தப்பட்டுள்ளது. «v = 3 - 4i» மற்றும் «w = 4 + 3i» எனில் «u»-ஐ செவ்வக வடிவில் எழுதுக.")],
+        ex24("4",
           [
               b("Compute «\\dfrac{1}{v}» and «\\dfrac{1}{w}» separately.",
                 "«\\dfrac{1}{v}» மற்றும் «\\dfrac{1}{w}»-ஐத் தனித்தனியே காண்க.",
@@ -493,9 +476,7 @@ def records():
           ],
           b("Rectangular form", "செவ்வக வடிவம்", r"\frac{1}{2}(7 - i)")),
 
-        q(4, "5-i", 65, 71,
-          [b("Prove that «z» is real if and only if «z = \\bar{z}».",
-             "நிறுவுக: «z» ஒரு மெய் எண் என இருந்தால், இருந்தால் மட்டுமே «z = \\bar{z}».")],
+        ex24("5-i",
           [
               b("Let «z = x + iy» with «x, y \\in \\mathbb{R}», so «\\bar{z} = x - iy».",
                 "«z = x + iy» («x, y \\in \\mathbb{R}») எனில் «\\bar{z} = x - iy» ஆகும்.",
@@ -509,9 +490,7 @@ def records():
           ],
           b("Proved: «z \\in \\mathbb{R} \\iff z = \\bar{z}»", "நிறுவப்பட்டது: «z \\in \\mathbb{R} \\iff z = \\bar{z}»", r"z \in \mathbb{R} \iff z = \bar{z}")),
 
-        q(4, "5-ii", 65, 71,
-          [b("Prove that «\\operatorname{Re}(z) = \\dfrac{z + \\bar{z}}{2}» and «\\operatorname{Im}(z) = \\dfrac{z - \\bar{z}}{2i}».",
-             "நிறுவுக: «\\operatorname{Re}(z) = \\dfrac{z + \\bar{z}}{2}» மற்றும் «\\operatorname{Im}(z) = \\dfrac{z - \\bar{z}}{2i}».")],
+        ex24("5-ii",
           [
               b("Let «z = x + iy» and «\\bar{z} = x - iy».", "«z = x + iy» மற்றும் «\\bar{z} = x - iy» என்க.",
                 r"\begin{aligned} \frac{z + \bar{z}}{2} &= \frac{(x + iy) + (x - iy)}{2} = \frac{2x}{2} = x = \operatorname{Re}(z) \\ \frac{z - \bar{z}}{2i} &= \frac{(x + iy) - (x - iy)}{2i} = \frac{2iy}{2i} = y = \operatorname{Im}(z) \end{aligned}")
@@ -524,9 +503,7 @@ def records():
           ],
           b("Proved both identities", "இரு பண்புகளும் நிறுவப்பட்டன", r"\operatorname{Re}(z)=\frac{z+\bar{z}}{2},\quad \operatorname{Im}(z)=\frac{z-\bar{z}}{2i}")),
 
-        q(4, "6-i", 65, 71,
-          [b("Find the least value of the positive integer «n» for which «(\\sqrt{3} + i)^n» is real.",
-             "«(\\sqrt{3} + i)^n» ஆனது «n»-ன் எந்த மீச்சிறு மிகை முழு எண் மதிப்புகளுக்கு மெய் எண்ணாக இருக்கும்?")],
+        ex24("6-i",
           [
               b("Write «\\sqrt{3} + i» in polar form and apply De Moivre's theorem.",
                 "«\\sqrt{3} + i»-ஐத் துருவ வடிவில் எழுதி டி மாய்வரின் தேற்றத்தைப் பயன்படுத்துக.",
@@ -545,9 +522,7 @@ def records():
           ],
           b("The least positive integer is", "மீச்சிறு மிகை முழு எண்", r"n = 6")),
 
-        q(4, "6-ii", 65, 71,
-          [b("Find the least value of the positive integer «n» for which «(\\sqrt{3} + i)^n» is purely imaginary.",
-             "«(\\sqrt{3} + i)^n» ஆனது «n»-ன் எந்த மீச்சிறு மிகை முழு எண் மதிப்புகளுக்கு முழுவதும் கற்பனை எண்ணாக இருக்கும்?")],
+        ex24("6-ii",
           [
               b("From «(\\sqrt{3} + i)^n = 2^n\\left(\\cos\\frac{n\\pi}{6} + i\\sin\\frac{n\\pi}{6}\\right)», set the real part to 0.",
                 "«(\\sqrt{3} + i)^n = 2^n\\left(\\cos\\frac{n\\pi}{6} + i\\sin\\frac{n\\pi}{6}\\right)»-ல் மெய்ப்பகுதியை 0 ஆக்குக.",
@@ -563,9 +538,7 @@ def records():
           ],
           b("The least positive integer is", "மீச்சிறு மிகை முழு எண்", r"n = 3")),
 
-        q(4, "7-i", 65, 71,
-          [b("Show that «(2 + i\\sqrt{3})^{10} - (2 - i\\sqrt{3})^{10}» is purely imaginary.",
-             "நிறுவுக: «(2 + i\\sqrt{3})^{10} - (2 - i\\sqrt{3})^{10}» என்பது முழுவதும் கற்பனை.")],
+        ex24("7-i",
           [
               b("Let «z = (2 + i\\sqrt{3})^{10} - (2 - i\\sqrt{3})^{10}» and take its conjugate using «\\overline{w^n} = (\\overline{w})^n».",
                 "«z = (2 + i\\sqrt{3})^{10} - (2 - i\\sqrt{3})^{10}» என்க. «\\overline{w^n} = (\\overline{w})^n» பண்பைப் பயன்படுத்தி «\\bar{z}» காண்க.",
@@ -583,9 +556,7 @@ def records():
           ],
           b("Shown: «\\bar{z} = -z», hence purely imaginary", "நிறுவப்பட்டது: «\\bar{z} = -z», எனவே முழுவதும் கற்பனை", r"\bar{z} = -z")),
 
-        q(4, "7-ii", 65, 71,
-          [b("Show that «\\left(\\dfrac{19 - 7i}{9 + i}\\right)^{12} + \\left(\\dfrac{20 - 5i}{7 - 6i}\\right)^{12}» is real.",
-             "நிறுவுக: «\\left(\\dfrac{19 - 7i}{9 + i}\\right)^{12} + \\left(\\dfrac{20 - 5i}{7 - 6i}\\right)^{12}» என்பது மெய் எண்.")],
+        ex24("7-ii",
           [
               b("Simplify each fraction inside the parentheses first.",
                 "முதலில் அடைப்புக்குறிக்குள் உள்ள இரு பின்னங்களையும் சுருக்கவும்.",

@@ -1,9 +1,8 @@
 """Exact answer oracles for the verified bilingual Exercise 3.1 pages."""
 from collections import Counter
-from itertools import combinations
 import re
 
-from sympy import I, Poly, Rational, expand, factor, gcd, simplify, sqrt, symbols
+from sympy import Poly, Rational, expand, factor, gcd, simplify, symbols
 
 from build import content
 from edition2025.ch3_ex3_1 import SOURCE
@@ -26,12 +25,9 @@ def verify():
                 assert not any(ord(c) < 32 for c in block[lang])
             english = Counter(re.findall(r'«([^»]+)»', block['en']))
             tamil = Counter(re.findall(r'«([^»]+)»', block['ta']))
+            assert english == tamil
             if key == '4' and block in source['prompt']:
-                assert source['sourceDiscrepancy']
                 assert english == {'3x^3-16x^2+23x-6=0': 1}
-                assert tamil == {'3x^3-16x^2+23x=0': 1}
-            else:
-                assert english == tamil
 
     def rendered(key, *tex):
         assert rows[key]['answer']['math'] == list(tex), key
@@ -63,11 +59,8 @@ def verify():
 
     cubic = Poly(3*x**3-16*x**2+23*x-6, x)
     assert cubic.all_roots() == [Rational(1, 3), 2, 3]
-    tamil_cubic = Poly(3*x**3-16*x**2+23*x, x)
-    tamil_roots = [0, (8+I*sqrt(5))/3, (8-I*sqrt(5))/3]
-    assert all(simplify(tamil_cubic.eval(root)) == 0 for root in tamil_roots)
-    assert all(simplify(first * second - 1) != 0 for first, second in combinations(tamil_roots, 2))
-    rendered('4', r'x=\dfrac13,\ 2,\ 3', r'x=0,\ \dfrac{8+i\sqrt5}{3},\ \dfrac{8-i\sqrt5}{3}')
+    assert cubic.eval(2) == 0 and Rational(1, 3) * 3 == 1
+    rendered('4', r'x=\dfrac13,\ 2,\ 3')
 
     lead, cubic_coefficient, quadratic_coefficient, *_ = Poly(2*x**4-8*x**3+6*x**2-3, x).all_coeffs()
     rendered('5', str((-cubic_coefficient/lead)**2 - 2*quadratic_coefficient/lead))

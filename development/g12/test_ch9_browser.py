@@ -15,10 +15,12 @@ from edition2025.ch9_ex9_4 import SOURCE as EX94
 from edition2025.ch9_ex9_5 import SOURCE as EX95
 from edition2025.ch9_ex9_6 import SOURCE as EX96
 from edition2025.ch9_ex9_7 import SOURCE as EX97
-from edition2025.ch9_ex9_8 import SOURCE as EX98
+from edition2025.ch9_ex9_8 import SOURCE as EX98, records as area_records
 from edition2025.ch9_ex9_9 import SOURCE as EX99
 from edition2025.ch9_ex9_10 import SOURCE as EX910
-from test_ch3_browser import Silent, check_source
+from test_ch3_browser import SOCRATES_DATA, Silent, check_source
+
+AREA_FIGURES = {row["key"]: row["figure"] for row in area_records() if "figure" in row}
 
 
 def check_integration_typography(page, width):
@@ -91,6 +93,19 @@ def run(build):
                         route=f'g12-ch9-ex{exercise}-q{key}'
                         page.evaluate('(route) => location.hash = route',route)
                         expect(page.locator('main')).to_have_attribute('data-route',route)
+                        if exercise == '9.8' and route in SOCRATES_DATA:
+                            source_figure = AREA_FIGURES[key]
+                            for mode in ('exam', 'detailed'):
+                                page.locator(f'.vp-toggle [data-mode="{mode}"]').tap()
+                                panel = page.locator('.vp-panel')
+                                expect(panel).to_have_attribute('data-mode', mode)
+                                figure = panel.locator('.socrates-figure[data-figure-source="textbook"] img')
+                                expect(figure).to_be_visible()
+                                expect(figure).to_have_attribute('alt', source_figure['alt'][language])
+                                assert figure.get_attribute('src').split('?')[0] == source_figure['src']
+                                assert figure.evaluate('img => img.decode().then(() => img.naturalWidth > 0)')
+                                assert figure.evaluate('img => img.getBoundingClientRect().right <= innerWidth + 1')
+                            continue
                         if exercise == '9.9':
                             expect(page.locator('.prompt .question-figure img')).to_be_visible()
                         elif page.locator('#deep').get_attribute('open') is None:

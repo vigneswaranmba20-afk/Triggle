@@ -8,6 +8,8 @@ import re
 import subprocess
 
 from build import HERE, REPO, content
+from edition2025.legacy import TEXTBOOK_EXERCISES
+from edition2025.ch2_ex2_5_to_2_7 import EX27
 from edition2025.ch3_ex3_1 import SOURCE as EX31
 from edition2025.ch3_ex3_7 import SOURCE as EX37
 from edition2025.ch4_ex4_6 import SOURCE as EX46
@@ -18,7 +20,13 @@ from edition2025.ch7_ex7_10 import SOURCE as EX710
 from edition2025.ch8_ex8_8 import SOURCE as EX88
 from edition2025.ch9_ex9_10 import SOURCE as EX910
 from edition2025.ch10_ex10_9 import SOURCE as EX109
+from edition2025.ch10_ex10_8 import SOURCE as EX108
+from edition2025.ch11_ex11_2 import SOURCE as EX112
+from edition2025.ch11_ex11_3 import SOURCE as EX113
+from edition2025.ch11_ex11_4 import SOURCE as EX114
+from edition2025.ch11_ex11_5 import SOURCE as EX115
 from edition2025.ch11_ex11_6 import SOURCE as EX116
+from edition2025.ch12_ex12_1 import SOURCE as EX121
 from edition2025.ch12_ex12_3 import SOURCE as EX123
 
 
@@ -142,8 +150,11 @@ def verify(source):
         assert q['prompt'] and q['quick'] and q['deep'] and q['answer']
         if q['exercise']=='1.8':assert len(q['options'])==4 and q['correct']
         for b in q['prompt']+q['quick']+q['deep']+[q['answer']]+q.get('options',[]):
-            assert bool(b['en'].strip()) == bool(b['ta'].strip()), q['id']
-            assert b['math'] or b['en'].strip(), q['id']
+            if bool(b['en'].strip()) != bool(b['ta'].strip()):
+                # The two editions place the words around the shared formula differently.
+                assert q['exercise'] == '2.7', q['id']
+                assert q['prompt'] == EX27['questions'][q['key']]['prompt'] and b in q['prompt'], q['id']
+            assert b['math'] or b['en'].strip() or b['ta'].strip(), q['id']
             if b['ta']:assert re.search('[\u0b80-\u0bff]',b['ta']) or b['ta']==b['en'],q['id']
             if Counter(re.findall('«([^»]+)»', b['en'])) != Counter(re.findall('«([^»]+)»', b['ta'])):
                 # The Chapter 2 legacy content uses separately authored prose.
@@ -152,10 +163,16 @@ def verify(source):
                 if q['chapter'] == 2:
                     inline_drift.add(q['id'])
                 else:
-                    source_differences = {'3.1': EX31, '3.7': EX37, '7.5': EX75, '8.8': EX88}
+                    source_differences = {
+                        '1.1': TEXTBOOK_EXERCISES[1], '1.3': TEXTBOOK_EXERCISES[3],
+                        '3.1': EX31, '3.7': EX37, '7.5': EX75, '8.8': EX88, '10.8': EX108,
+                        '11.2': EX112, '11.3': EX113, '11.4': EX114, '11.5': EX115, '11.6': EX116,
+                        '12.1': EX121, '12.3': EX123,
+                    }
                     assert q['exercise'] in source_differences, q['id']
                     evidence = source_differences[q['exercise']]['questions'][q['key']]
-                    assert evidence.get('sourceDiscrepancy') and b in evidence['prompt'], q['id']
+                    source_difference = evidence.get('sourceNotationDifference') or evidence.get('sourceDiscrepancy')
+                    assert source_difference and b in evidence['prompt'], q['id']
             blocks += 1
     print(f'REVIEW {len(inline_drift)} Chapter 2 items with different inline expressions.')
     print(f'PASS 92 exercises, 784 numbered questions, 250 MCQs in inventory. {len(rows)} authored terminal items across {len(grouped)} exercises; {blocks} bilingual blocks including shared formulas.')

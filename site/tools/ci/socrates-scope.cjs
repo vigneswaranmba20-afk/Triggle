@@ -15,7 +15,7 @@ const MAX_CHANGED = 80;
 const records = JSON.parse(execFileSync('python3',
   ['development/g12/socrates_inventory.py'],
   {cwd:root,encoding:'utf8',maxBuffer:8*1024*1024,timeout:30000}));
-const validKeys = new Set(Object.keys(records).filter(id=>id!==pilot));
+const validKeys = new Set(Object.keys(records).filter(id=>id!==pilot && !records[id].assessmentHold));
 const groups = {};
 for (const id of validKeys) {
   const r=records[id];
@@ -61,8 +61,8 @@ function dataDocument(text) {
       }
     }
   }
-  // All previously released exercise groups remain complete. New exercises
-  // must be submitted in full; examples may be authored in smaller batches.
+  // Each submitted exercise must cover its entire eligible group. Documented
+  // source assessment holds keep their canonical unscored working.
   for (const [group,ids] of Object.entries(groups)) {
     if(group.startsWith('examples-')) continue;
     const count=ids.filter(id=>Object.hasOwn(data,id)).length;

@@ -68,6 +68,8 @@ def inventory():
             "mcq": bool(row.get("options")),
             "exact": exact,
         }
+        if "assessmentHold" in row:
+            records[rid]["assessmentHold"] = row["assessmentHold"]
         if "figure" in row:
             figure = row["figure"]
             records[rid]["figure"] = {key: figure[key] for key in ("src", "placement") if key in figure}
