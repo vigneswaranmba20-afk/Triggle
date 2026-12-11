@@ -1196,8 +1196,10 @@
   caption.textContent=coordinatePlot?(coordinatePlot.dataset.dgCaption??graphic.caption):'';
   caption.hidden=!caption.textContent;
   // Keep the final answer available for comparison while viewing the figure.
-  $('diagramCompare').hidden=isG9GeometryExercise(current)||!!practice&&!practice.solution;
-  $('diagramCompareAnswer').innerHTML=practice&&!practice.solution?'':$('answerText').innerHTML;
+  const unrevealedPractice=practice&&!practice.solution;
+  $('diagramCompare').hidden=isG9GeometryExercise(current)||!!unrevealedPractice;
+  if(unrevealedPractice)$('diagramCompareAnswer').replaceChildren();
+  else $('diagramCompareAnswer').innerHTML=$('answerText').innerHTML;
   $('diagramCompareLabel').textContent=ui('finalAnswer');
   figureOpener=event?.currentTarget||document.activeElement;
   $('figureDialog').showModal();

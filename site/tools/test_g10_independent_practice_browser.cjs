@@ -230,7 +230,9 @@ async function main() {
   try {
     app = live ? null : await server(staged || root);
     const base = live || `${app.base}/`;
-    const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+    // The staged offline check below owns service worker assertions. Source-mode
+    // navigation need not populate the authoring server's large legacy cache.
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 }, serviceWorkers: live ? 'allow' : 'block' });
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     const representative = [pairs[0], pairs.find(pair => pair.givenFigure), pairs.at(-1)];
