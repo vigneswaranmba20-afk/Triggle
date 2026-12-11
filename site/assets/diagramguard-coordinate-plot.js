@@ -113,7 +113,9 @@
     const yMax = bounds?.yMax ?? ((axes ? Math.max(0,...ys) : Math.max(...ys))+(axes ? 1 : 0));
     const hasVerticalAxis=verticalAxis||xMin<0;
     const inset = rem*(projections ? 1.3 : 1.12);
-    const leftInset = config.leftInsetRem == null ? inset : rem*config.leftInsetRem;
+    const leftInset = config.solutionTicks && config.axisTicks?.y
+      ? Math.max(inset,rem*(config.leftInsetRem||0),rem*2)
+      : config.leftInsetRem == null ? inset : rem*config.leftInsetRem;
     const verticalInset = rem*1.45;
     const bottomInset = rem*(config.bottomInset ?? 1.45);
     const verticalRatio = config.heightRatio ?? (projections || quadrants ? 1 : axes ? .72 : .88);
@@ -237,10 +239,20 @@
       for (const [value,label=value] of values.map(tick=>[tick].flat())) {
         const anchor = horizontal ? toPlot(value,0) : toPlot(0,value);
         const [x,y] = anchor;
+        const tickId=axisName+'-tick-'+value;
         svg.append(line([x-Number(!horizontal)*3,y-Number(horizontal)*3],
-          [x+Number(!horizontal)*3,y+Number(horizontal)*3],{stroke:axis,'stroke-width':1}));
-        placements.push({label:text(axisName+'-tick-'+value,axis,'secondary',number(label)),anchor,
-          candidates:[.75,.95,1.15].map(offset=>horizontal?[0,offset*rem]:[-offset*rem,0])});
+          [x+Number(!horizontal)*3,y+Number(horizontal)*3],{stroke:axis,'stroke-width':1,
+            ...(config.solutionTicks?{'data-dg-obstacle':tickId+'-mark'}:{})}));
+        const candidates=[.75,.95,1.15].map(offset=>horizontal?[0,offset*rem]:[-offset*rem,0]);
+        if(config.solutionTicks){
+          const offsets=[1,1.35,1.65,2.05,2.5,3].flatMap(distance=>[distance,-distance]);
+          for(const offset of offsets)candidates.push(horizontal?[0,offset*rem]:[-offset*rem,0]);
+          if(!horizontal)candidates.push([leftInset/2-x,0]);
+          for(const offset of offsets)for(const shift of [-.35,.35,-.67,.67,-.95,.95]){
+            candidates.push(horizontal?[shift*rem,offset*rem]:[-offset*rem,shift*rem]);
+          }
+        }
+        placements.push({label:text(tickId,axis,'secondary',number(label)),anchor,candidates});
       }
     }
     if (projections) drawProjections(svg,points,toPlot,{width,yMin,yMax},edgeLabels,rem,placements,secondaryTicks,walk);
@@ -407,12 +419,12 @@
     }
   }
 
-  function mount(container,id,description,lang) {
+  function mount(container,id,description,lang,{solution = false} = {}) {
     const plan = typeof id==='string' ? plotsById.get(id) : id;
     if (!plan) return false;
     const font=getComputedStyle(container).getPropertyValue('--ver-font');
     const previous=mountedFigures.get(container);
-    if(previous?.plan===plan&&previous.description===description&&previous.lang===lang&&previous.font===font&&
+    if(previous?.plan===plan&&previous.description===description&&previous.lang===lang&&previous.font===font&&previous.solution===solution&&
        previous.figure===container.firstElementChild)return true;
     const figure = document.createElement('span');
     figure.className = 'diagramguard-figure';
@@ -487,9 +499,10 @@
         }
         figure.append(legend);
       }
-      layouts.push(guard.responsive(svg,(width,rem)=>draw(svg,plot,width,rem)));
+      const graph = solution&&plot.axisTicks ? {...plot,solutionTicks:true} : plot;
+      layouts.push(guard.responsive(svg,(width,rem)=>draw(svg,graph,width,rem)));
     }
-    mountedFigures.set(container,{plan,description,lang,font,figure,layouts});
+    mountedFigures.set(container,{plan,description,lang,font,solution,figure,layouts});
     return true;
   }
 

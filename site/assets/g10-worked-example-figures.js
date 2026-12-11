@@ -679,11 +679,15 @@
       const visual = window.TriggleG10WorkedExampleVisuals?.render(item.id,lang);
       return {html:visual?.html || '',caption:[visual?.caption,plot?.[lang] || plot?.en].filter(Boolean).join(' ')};
     }
+    return renderPanels(figure,lang);
+  }
+
+  function renderPanels(figure,lang) {
     const caption = figure[lang] || figure.en;
     const part = index => figure.parts ? ['(i)', '(ii)'][index] : '';
     const html = figure.panels.map((spec,index) => `<div class="diagram-wrap">${panel(spec,[part(index),caption].filter(Boolean).join(' '),lang,part(index))}</div>`).join('');
     return {html,caption};
   }
 
-  window.TriggleG10WorkedExampleFigures = Object.freeze({supports,render});
+  window.TriggleG10WorkedExampleFigures = Object.freeze({supports,render,renderPanels});
 })();

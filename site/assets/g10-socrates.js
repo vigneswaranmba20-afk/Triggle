@@ -24,7 +24,7 @@
     return window.TriggleNotation.render(notation);
   }
 
-  function mount({ record, region, list, lang, steps, buildStep, appendAnswer, onModeChange }) {
+  function mount({ record, region, list, lang, steps, buildStep, appendAnswer, onModeChange, visual, mountVisual }) {
     const ta = lang === 'ta';
     const t = (en, tamil) => ta ? tamil : en;
     const marks = count => count + ' ' + t(count === 1 ? 'mark' : 'marks', count === 1 ? 'மதிப்பெண்' : 'மதிப்பெண்கள்');
@@ -68,6 +68,8 @@
 
     function render() {
       const exam = mode === 'exam';
+      const placement = visual?.[mode];
+      let visualStage;
       controls.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.mode === mode)));
       heading.textContent = exam ? t('Exam-ready solution', 'தேர்வுக்கான தீர்வு') : t('Understand the solution', 'தீர்வைப் புரிந்துகொள்க');
       badge.hidden = !exam;
@@ -76,10 +78,12 @@
 
       const rows = document.createDocumentFragment();
       if (!exam) {
+        const understand = explanation(t('Understand', 'புரிந்துகொள்க'), record.understand, 'understand');
         rows.append(
-          explanation(t('Understand', 'புரிந்துகொள்க'), record.understand, 'understand'),
+          understand,
           explanation(t('Plan', 'திட்டமிடுக'), record.plan, 'plan')
         );
+        if (placement === 'understand') visualStage = understand;
       }
       record.stages.forEach((stage, stageIndex) => {
         const section = node('li', '', 'vp-stage');
@@ -108,6 +112,7 @@
           head.append(mark);
         }
         section.append(head, working);
+        if (placement === stageIndex + 1) visualStage = section;
         rows.append(section);
       });
       if (!exam) rows.append(explanation(t('Look back and verify', 'மீண்டும் பார்த்துச் சரிபார்க்க'), record.verify, 'verify'));
@@ -116,6 +121,7 @@
         ? t('The total comes from a verified exam appearance. The stage allocation is suggested.', 'மொத்த மதிப்பெண் சரிபார்க்கப்பட்ட தேர்வு வினாவிலிருந்து பெறப்பட்டது. படிநிலை ஒதுக்கீடு பரிந்துரைக்கப்பட்டது.')
         : t('Suggested practice marks and stage allocation.', 'பரிந்துரைக்கப்பட்ட பயிற்சி மதிப்பெண்களும் படிநிலை ஒதுக்கீடும்.'), 'vp-key-note'));
       list.replaceChildren(rows);
+      if (visualStage) mountVisual(visualStage);
     }
 
     render();

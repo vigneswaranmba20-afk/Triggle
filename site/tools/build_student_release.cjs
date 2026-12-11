@@ -87,7 +87,7 @@ const grade10Topics = {
 
 function supportScope(file) {
   const name = path.basename(file);
-  if (file === 'assets/g10-socrates.js') return 'g10';
+  if (/^assets\/g10-socrates(?:-visuals|-figure-models)?\.js$/.test(file)) return 'g10';
   const socratesChapter = /^data\/textbook-exercises\/g10-socrates-ch([1-8])\.js$/.exec(file);
   if (socratesChapter) return 'g10-ch' + socratesChapter[1];
   if (/^class-(?:9|10)\.js$/.test(name)) return 'g'+name.match(/\d+/)[0];
