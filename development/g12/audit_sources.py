@@ -155,7 +155,7 @@ def verify(source):
                 if q['chapter'] == 2:
                     inline_drift.add(q['id'])
                 else:
-                    source_differences = {'3.1': EX31, '3.7': EX37, '7.5': EX75, '8.8': EX88, '11.2': EX112, '11.3': EX113, '12.1': EX121}
+                    source_differences = {'3.1': EX31, '3.7': EX37, '7.5': EX75, '8.8': EX88, '11.2': EX112, '11.3': EX113, '12.1': EX121, '12.3': EX123}
                     assert q['exercise'] in source_differences, q['id']
                     evidence = source_differences[q['exercise']]['questions'][q['key']]
                     assert evidence.get('sourceDiscrepancy') and b in evidence['prompt'], q['id']
