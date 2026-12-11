@@ -9,6 +9,7 @@ import subprocess
 
 from build import HERE, REPO, content
 from edition2025.legacy import TEXTBOOK_EXERCISES
+from edition2025.ch2_ex2_5_to_2_7 import EX27
 from edition2025.ch3_ex3_1 import SOURCE as EX31
 from edition2025.ch3_ex3_7 import SOURCE as EX37
 from edition2025.ch4_ex4_6 import SOURCE as EX46
@@ -149,8 +150,11 @@ def verify(source):
         assert q['prompt'] and q['quick'] and q['deep'] and q['answer']
         if q['exercise']=='1.8':assert len(q['options'])==4 and q['correct']
         for b in q['prompt']+q['quick']+q['deep']+[q['answer']]+q.get('options',[]):
-            assert bool(b['en'].strip()) == bool(b['ta'].strip()), q['id']
-            assert b['math'] or b['en'].strip(), q['id']
+            if bool(b['en'].strip()) != bool(b['ta'].strip()):
+                # The two editions place the words around the shared formula differently.
+                assert q['exercise'] == '2.7', q['id']
+                assert q['prompt'] == EX27['questions'][q['key']]['prompt'] and b in q['prompt'], q['id']
+            assert b['math'] or b['en'].strip() or b['ta'].strip(), q['id']
             if b['ta']:assert re.search('[\u0b80-\u0bff]',b['ta']) or b['ta']==b['en'],q['id']
             if Counter(re.findall('«([^»]+)»', b['en'])) != Counter(re.findall('«([^»]+)»', b['ta'])):
                 # The Chapter 2 legacy content uses separately authored prose.
