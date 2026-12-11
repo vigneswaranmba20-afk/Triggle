@@ -101,10 +101,8 @@ async function main() {
     assert.deepEqual(await home.locator(':scope > *').evaluateAll(nodes=>nodes.map(node=>node.className)),
       ['discover-home-classes','home-exam-section','home-copyright']);
     assert.equal(await home.locator('.discover-home-recent,#discover-recent-title,.discover-resume-card,.discover-no-recent,.home-video-showcase').count(),0);
-    const videoLibrary = home.locator('footer a[href^="./video-lessons/"]');
-    const tamil = await page.locator('html').getAttribute('lang') === 'ta';
-    assert.equal(await videoLibrary.innerText(), tamil ? 'காணொளிப் பாடங்களைப் பார்க்க' : 'Watch video lessons');
-    assert.equal(await videoLibrary.getAttribute('href'), './video-lessons/' + (tamil ? '?lang=ta' : ''));
+    assert.equal(await home.locator('a[href*="video-lessons"]').count(), 0,
+      'The home page does not include a video lessons link');
     assert.equal(await home.locator('footer [data-triggle-about]').count(),1);
     assert.equal(await home.locator('.home-about,#home-about-title').count(),0);
     assert.equal(await home.locator('.discover-grade .home-atlas-number').count(),
