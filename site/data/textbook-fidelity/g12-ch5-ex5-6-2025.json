@@ -602,9 +602,10 @@
         }
       ],
       "sourceDiscrepancy": "The Tamil prompt calls the displayed hyperbola an ellipse. The displayed minus sign determines the hyperbola.",
-      "assessmentHold": [
-        "ta"
-      ]
+      "assessmentNote": {
+        "en": "",
+        "ta": "தொடுபுள்ளியைக் காண அச்சிட்ட சமன்பாட்டைப் பயன்படுத்துக. கழித்தல் குறியால் அது அதிபரவளையம்."
+      }
     },
     "15": {
       "enPage": 216,

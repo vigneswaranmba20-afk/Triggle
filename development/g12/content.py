@@ -57,6 +57,16 @@ def textbook_item(source, key, quick, deep, answer, **extra):
         if hold not in (['en'], ['ta'], ['en', 'ta']) or not isinstance(reason, str) or not reason.strip():
             raise ValueError(f'Invalid source assessment hold for exercise {exercise}, question {key}')
         extra['assessmentHold'] = hold
+    if row.get('assessmentOverlay'):
+        if len(row.get('assessmentHold', [])) != 1 or 'options' in row:
+            raise ValueError(f'A language-limited rubric needs one held language and a written answer: {exercise}, {key}')
+        extra['assessmentOverlay'] = True
+    if 'assessmentNote' in row:
+        note = row['assessmentNote']
+        if (not isinstance(note, dict) or set(note) != {'en', 'ta'}
+                or not all(isinstance(value, str) for value in note.values()) or not any(note.values())):
+            raise ValueError(f'Invalid assessment note: {exercise}, {key}')
+        extra['assessmentNote'] = note
     return dict(
         id=f'g12-ch{chapter}-ex{exercise}-q{key}', chapter=chapter, exercise=exercise, key=key,
         pages=pair(row['enPage'], row['taPage']), prompt=row['prompt'],

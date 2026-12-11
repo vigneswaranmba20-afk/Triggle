@@ -681,7 +681,6 @@ function questionNav(q,top=false){
 // Present their choices without marking a conditional answer as definitive.
 const sourceDependentChoices=new Set([
   'g12-ch1-ex1.8-q1',
-  'g12-ch3-ex3.7-q6',
   'g12-ch3-ex3.7-q7',
   'g12-ch6-ex6.10-q7',
   'g12-ch7-ex7.10-q5',
@@ -934,6 +933,7 @@ function question(q,keepOpen=false){
   prompt.append(...q.prompt.map(block=>paragraph(block,{displayIntegrals:true})));
   root.append(prompt);
   if(showPracticeAttempt(q))return;
+  if(q.assessmentNote?.[lang])root.append(el('p',q.assessmentNote[lang],'assessment-note'));
   if(q.options)root.append(...answerOptions(q));
   else if(q.assessmentHold?.includes(lang))root.append(el('p',T(
     'This wording affects the answer. See the solution for the different interpretations.',
@@ -941,7 +941,7 @@ function question(q,keepOpen=false){
   ),'assessment-hold'));
   const examMetadata = window.TriggleEcho.render(q.id, 12, lang);
   if(examMetadata)root.append(examMetadata);
-  if(q.id===vectorProofPilotId || window.SocratesGrade12?.[q.id]){
+  if(q.id===vectorProofPilotId || (window.SocratesGrade12?.[q.id] && !q.assessmentHold?.includes(lang))){
     if(q.id===vectorProofPilotId)vectorProofPilot(q);
     else renderSocratesQuestion(q,prompt);
     practiceEntry(q);

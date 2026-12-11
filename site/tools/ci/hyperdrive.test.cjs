@@ -231,13 +231,11 @@ test('SOCRATES universal route registry and fail-closed data-only eligibility', 
     'g12-ch2-ex2.8-q4-iii':['en','ta'],
     'g12-ch2-ex2.8-q4-iv':['en','ta'],
     'g12-ch2-ex2.9-q3':['ta'],
-    'g12-ch3-ex3.7-q6':['en','ta'],
     'g12-ch3-ex3.7-q7':['en','ta'],
     'g12-ch3-ex3.7-q8':['en','ta'],
     'g12-ch3-ex3.7-q9':['ta'],
     'g12-ch4-ex4.5-q5':['en','ta'],
     'g12-ch5-ex5.6-q6':['en','ta'],
-    'g12-ch5-ex5.6-q14':['ta'],
     'g12-ch5-ex5.6-q15':['ta'],
     'g12-ch9-ex9.10-q20':['en','ta'],
     'g12-ch10-ex10.2-q2':['ta'],
@@ -247,12 +245,15 @@ test('SOCRATES universal route registry and fail-closed data-only eligibility', 
     'g12-ch11-ex11.6-q18':['ta'],
     'g12-ch11-ex11.6-q20':['en','ta'],
     'g12-ch12-ex12.2-q3-iii':['en'],
-    'g12-ch12-ex12.2-q4-iii':['en','ta'],
   };
   assert.deepEqual(Object.fromEntries(Object.entries(records).filter(([,r])=>r.assessmentHold)
     .map(([id,r])=>[id,r.assessmentHold])),holds);
-  assert.equal(validKeys.size,1562-Object.keys(holds).length);
-  for(const rid of Object.keys(holds))assert(!validKeys.has(rid));
+  const languageLimitedRubrics = new Set(['g12-ch10-ex10.2-q2', 'g12-ch12-ex12.2-q3-iii']);
+  assert.equal(validKeys.size,1562-Object.keys(holds).length+languageLimitedRubrics.size);
+  for (const rid of Object.keys(holds)) {
+    assert.equal(validKeys.has(rid), languageLimitedRubrics.has(rid));
+    assert.equal(Boolean(records[rid].assessmentOverlay), languageLimitedRubrics.has(rid));
+  }
   assert.equal(Object.values(records).filter(r=>r.example).length,467);
   assert.deepEqual([...new Set(Object.values(records).map(r=>r.chapter))].sort((a,b)=>a-b),Array.from({length:12},(_,i)=>i+1));
   assert.deepEqual([...groups['6.4']].sort(),['1','2','3','4','5-i','5-ii','5-iii','6','7','8','9'].map(k=>'g12-ch6-ex6.4-q'+k).sort());

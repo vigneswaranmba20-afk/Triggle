@@ -70,6 +70,8 @@ def inventory():
         }
         if "assessmentHold" in row:
             records[rid]["assessmentHold"] = row["assessmentHold"]
+        if row.get("assessmentOverlay"):
+            records[rid]["assessmentOverlay"] = True
         if "figure" in row:
             figure = row["figure"]
             records[rid]["figure"] = {key: figure[key] for key in ("src", "placement") if key in figure}

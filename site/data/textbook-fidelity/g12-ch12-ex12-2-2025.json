@@ -214,7 +214,8 @@
       "sourceDiscrepancy": "English “It is not true that … or …” permits wide negation, giving false. Tamil explicitly negates only 5+5=9, giving true. Both answer keys use the narrow reading. Both readings are explained.",
       "assessmentHold": [
         "en"
-      ]
+      ],
+      "assessmentOverlay": true
     },
     "3-iv": {
       "enPage": 248,
@@ -284,10 +285,10 @@
         }
       ],
       "sourceDiscrepancy": "Both keys call this a proposition. As written, n is free and the value depends on n. Explicit universal closure gives a false proposition. The solution shows both interpretations.",
-      "assessmentHold": [
-        "en",
-        "ta"
-      ]
+      "assessmentNote": {
+        "en": "Classify the sentence as written, with n ranging over the natural numbers and no quantifier supplied.",
+        "ta": "இயல் எண்களில் மாறும் n-க்கு அளவிடல் குறியீடு தரப்படவில்லை. வாக்கியத்தை எழுதியவாறே வகைப்படுத்துக."
+      }
     },
     "4-iv": {
       "enPage": 248,

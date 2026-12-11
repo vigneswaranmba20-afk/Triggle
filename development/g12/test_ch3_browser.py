@@ -173,7 +173,7 @@ def check_source(page, source, lang, width, overflows):
             expect(page.locator('.vp-panel')).to_have_attribute('data-mode', 'exam')
             expect(page.locator('.vp-mark')).to_have_count(5)
             expect(page.locator('#deep')).to_have_count(0)
-        elif qid in SOCRATES_DATA:
+        elif qid in SOCRATES_DATA and lang not in evidence.get('assessmentHold', []):
             toggle = page.locator('.vp-toggle')
             panel = page.locator('.vp-panel')
             expect(toggle).to_be_visible()
@@ -274,6 +274,12 @@ def check_source(page, source, lang, width, overflows):
                 if key == '15' or (key == '18' and lang == 'ta'):
                     expect(page.locator('.options button:disabled')).to_have_count(4)
             if source['exercise'] == '3.7' and key == '1':
+                choices.nth(3).tap()
+                expect(choices.nth(3)).to_have_class('good')
+            if source['exercise'] == '3.7' and key == '6':
+                expect(page.locator('.assessment-note')).to_be_visible()
+                choices.nth(2).tap()
+                expect(choices.nth(2)).to_have_class('bad')
                 choices.nth(3).tap()
                 expect(choices.nth(3)).to_have_class('good')
         if qid in ('g12-ch4-ex4.5-q2-i', 'g12-ch4-ex4.5-q2-ii', 'g12-ch4-ex4.5-q2-iii'):

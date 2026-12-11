@@ -68,8 +68,9 @@ def make_plan(registry, rows, raw, chapter, kind, workers, exercise=None, pilot=
               if meta['chapter'] == chapter and meta['example'] == (kind == 'examples')
               and (exercise is None or meta['exercise'] == exercise) and rid != pilot}
     holds = {rid: meta['assessmentHold'] for rid, meta in scoped.items() if meta.get('assessmentHold')}
-    require(not (holds.keys() & existing.keys()), 'A held question already has a scored overlay')
-    selected = {rid: meta for rid, meta in scoped.items() if rid not in existing and rid not in holds}
+    excluded = {rid for rid in holds if not scoped[rid].get('assessmentOverlay')}
+    require(not (excluded & existing.keys()), 'A held question already has a scored overlay')
+    selected = {rid: meta for rid, meta in scoped.items() if rid not in existing and rid not in excluded}
     require(bool(selected), 'No unprocessed routes in requested scope')
     groups = {}
     weights = {}

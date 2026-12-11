@@ -48181,5 +48181,124 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch10-ex10.2-q2": {
+    "diagram": null,
+    "planEn": "Use the English statement relating the loss of volume to the surface area.",
+    "planTa": "கனஅளவு இழப்பை மேற்பரப்பளவுடன் இணைக்கும் ஆங்கில வினாவைப் பயன்படுத்துக.",
+    "checkEn": "For positive radius and a positive proportionality constant, the radius decreases at a constant rate.",
+    "checkTa": "ஆரமும் விகித மாறிலியும் நேர்மமாக இருக்கும்போது ஆரம் மாறாத வீதத்தில் குறைகிறது.",
+    "steps": [
+      {
+        "en": "Write the volume and area of a sphere and set up the evaporation law.",
+        "ta": "கோளத்தின் கனஅளவையும் மேற்பரப்பளவையும் எழுதி ஆவியாதல் உறவை அமைக்கவும்.",
+        "math": [
+          "V=\\dfrac43\\pi r^3,\\quad S=4\\pi r^2",
+          "\\dfrac{dV}{dt}=-kS,\\quad k>0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Differentiate the volume and cancel the common positive area factor.",
+        "ta": "கனஅளவை வகையிட்டு பொதுவான நேர்மப் பரப்புக் காரணியைச் சுருக்கவும்.",
+        "math": [
+          "4\\pi r^2\\dfrac{dr}{dt}=-k\\,4\\pi r^2",
+          "\\dfrac{dr}{dt}=-k\\quad(r>0)"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch12-ex12.2-q3-iii": {
+    "diagram": null,
+    "planEn": "Use the scope of negation in the Tamil sentence.",
+    "planTa": "தமிழ் வாக்கியத்தில் மறுப்பு எந்தக் கூற்றுக்குப் பொருந்துகிறது எனக் காண்க.",
+    "checkEn": "The first statement is false before negation. Earth being a planet is true.",
+    "checkTa": "மறுப்பதற்கு முன் முதல் கூற்று பொய். பூமி ஒரு கோள் என்பது மெய்.",
+    "steps": [
+      {
+        "en": "Assign the truth values to the two statements.",
+        "ta": "இரு கூற்றுகளுக்கும் மெய்மதிப்புகளை எழுதுக.",
+        "math": [
+          "5+5=10\\ne9",
+          "p=\\mathsf F,\\quad q=\\mathsf T"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Negate the first statement and evaluate the disjunction.",
+        "ta": "முதல் கூற்றை மட்டும் மறுத்து பிரிப்பிணைவின் மெய்மதிப்பைக் காண்க.",
+        "math": [
+          "(\\neg p)\\lor q=\\mathsf T\\lor\\mathsf T=\\mathsf T"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch12-ex12.2-q4-iii": {
+    "diagram": null,
+    "planEn": "Test two natural numbers from the stated domain.",
+    "planTa": "கொடுக்கப்பட்ட இயல் எண்கள் கணத்திலிருந்து இரு எண்களைச் சோதிக்கவும்.",
+    "checkEn": "A domain specifies possible values of the variable. A quantifier would make a new sentence with a definite truth value.",
+    "checkTa": "சார்பகம் மாறியின் சாத்தியமான மதிப்புகளைக் குறிக்கிறது. அளவிடல் குறியீட்டைச் சேர்த்தால் திட்டமான மெய்மதிப்புள்ள புதிய வாக்கியம் கிடைக்கும்.",
+    "steps": [
+      {
+        "en": "Show that the inequality is true for one allowed value and false for another.",
+        "ta": "அனுமதிக்கப்பட்ட ஒரு மதிப்பில் சமனிலி மெய்யாகவும் மற்றொன்றில் பொய்யாகவும் இருப்பதைக் காட்டுக.",
+        "math": [
+          "3^4=81\\le81",
+          "3^5=243>81"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Classify it as an open sentence because the variable is free.",
+        "ta": "மாறி கட்டற்றதாக இருப்பதால் இதைத் திறந்த வாக்கியமாக வகைப்படுத்துக.",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-ex3.7-q6": {
+    "diagram": null,
+    "planEn": "Factor out the zero root. Count the two roots of the quadratic with multiplicity.",
+    "planTa": "பூச்சிய மூலத்தைப் பிரிக்கவும். இருபடிச் சமன்பாட்டின் இரு மூலங்களையும் மடங்குடன் எண்ணுக.",
+    "checkEn": "At either equality case the quadratic root is repeated and nonzero, so the condition includes the boundary.",
+    "checkTa": "சமநிலை இரண்டிலும் இருபடி மூலம் பூச்சியமல்லாத இரட்டை மூலம். எனவே எல்லை மதிப்புகளும் அடங்கும்.",
+    "steps": [
+      {
+        "en": "Apply the discriminant test to the quadratic and choose option 4.",
+        "ta": "இருபடிக் கோவைக்குப் பண்புகாட்டிச் சோதனையைப் பயன்படுத்தி விடை 4-ஐத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "x(x^2-kx+9)=0",
+          "k^2-36\\ge0\\iff |k|\\ge6"
+        ],
+        "m": 1
+      }
+    ],
+    "historical": {
+      "session": "July 2026",
+      "question": "3",
+      "marks": 1
+    }
+  },
+  "g12-ch5-ex5.6-q14": {
+    "diagram": null,
+    "planEn": "Use the displayed equation and the slope of the given line.",
+    "planTa": "அச்சிட்ட சமன்பாட்டையும் கொடுக்கப்பட்ட கோட்டின் சாய்வையும் பயன்படுத்துக.",
+    "checkEn": "Only option 3 lies on the printed curve and has slope 2 there.",
+    "checkTa": "அச்சிட்ட வளைவரையின் மீது அமைந்து சாய்வு 2-ஐத் தருவது விடை 3 மட்டுமே.",
+    "steps": [
+      {
+        "en": "Differentiate the displayed equation, set the tangent slope to 2 and substitute.",
+        "ta": "அச்சிட்ட சமன்பாட்டை வகையிடுக. தொடுகோட்டுச் சாய்வை 2 எனக் கொண்டு பிரதியிடுக.",
+        "math": [
+          "\\dfrac{4x}{9y}=2\\implies y=\\dfrac{2x}{9}",
+          "\\dfrac{8x^2}{81}=1",
+          "\\left(\\dfrac{9}{2\\sqrt2},\\dfrac{1}{\\sqrt2}\\right)"
+        ],
+        "m": 1
+      }
+    ]
   }
 };

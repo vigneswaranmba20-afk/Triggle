@@ -36,6 +36,28 @@ export async function checkFinalStudyRoutes(page, origin) {
   assert.equal(await page.locator('.vp-toggle').count(), 0);
   await page.locator('#language').tap();
   assert.equal(await page.locator('.assessment-hold').count(), 0);
+  await page.locator('.vp-toggle [data-mode="exam"]').waitFor();
+  await open('g12-ch12-ex12.2-q3-iii', 'ta');
+  await page.locator('.vp-toggle [data-mode="exam"]').waitFor();
+  await page.locator('#language').tap();
+  assert(await page.locator('.assessment-hold').isVisible());
+  assert.equal(await page.locator('.vp-toggle').count(), 0);
+  for (const [route, language, correctIndex] of [
+    ['g12-ch3-ex3.7-q6', 'en', 3],
+    ['g12-ch3-ex3.7-q6', 'ta', 3],
+    ['g12-ch5-ex5.6-q14', 'ta', 2],
+  ]) {
+    await open(route, language);
+    await page.locator('.assessment-note').waitFor();
+    const choice = page.locator('.options button').nth(correctIndex);
+    await choice.tap();
+    assert.equal(await choice.getAttribute('class'), 'good');
+  }
+  for (const language of ['en', 'ta']) {
+    await open('g12-ch12-ex12.2-q4-iii', language);
+    await page.locator('.assessment-note').waitFor();
+    await page.locator('.vp-toggle [data-mode="exam"]').waitFor();
+  }
   await open('g12-ch12-ex12.3-q7');
   const correctChoice = page.locator('.options button').nth(2);
   await correctChoice.tap();
