@@ -24,6 +24,10 @@ ROUTES = (
     'g12-ch1-example-1.12',
     'g12-ch1-example-1.19',
     'g12-ch1-example-1.21',
+    'g12-ch1-ex1.1-q7',
+    'g12-ch1-ex1.1-q9',
+    'g12-ch1-ex1.8-q10',
+    'g12-ch1-ex1.1-q15',  # Three row vectors must still fit a narrow phone.
 )
 MATRIX_TEX = re.compile(r'\\begin\{(?:bmatrix|pmatrix|vmatrix|Bmatrix|Vmatrix|matrix|array)\}')
 
@@ -244,6 +248,7 @@ def run(build, screenshots=None):
                             settled(page)
                             result = page.evaluate(MATRIX_GEOMETRY)
                             assert_geometry(result, f'{route}/{lang}/{mode}/{width}px', sources[route])
+                            assert not result['scrolling'], f'{route}/{lang}/{mode}/{width}px: regression formulas must fit without scrolling'
                             measured += len(result['matrices'])
                             if screenshots and width == 390 and lang == 'en' and mode == 'exam':
                                 destination = Path(screenshots)

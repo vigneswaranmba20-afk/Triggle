@@ -184,6 +184,15 @@ const INTEGRAL_TEX_RE=/\\(?:int|iint|iiint|iiiint|oint|oiint|oiiint|intop|smalli
 const REDUNDANT_ANSWER_EN=/^(?:the\s+)?(?:value|result|answer|simplified\s+value)(?:\s+is)?[:.]?$/i;
 const REDUNDANT_ANSWER_TA=/^(?:விடை|மதிப்பு|சுருக்கிய\s+மதிப்பு|பதில்)[:.]?$/u;
 const normTex=s=>String(s||'').replace(/\s+/g,'');
+// Source-exact line breaks for the few Chapter 1 identities that exceed 320px.
+const chapter1MatrixLineBreaks=new Map([
+  [normTex(String.raw`(AB)^{-1} = B^{-1}A^{-1} = \begin{bmatrix}-\frac{11}{13} & \frac{5}{13} \\ -\frac{18}{13} & \frac{7}{13}\end{bmatrix}`),
+    String.raw`\begin{aligned}(AB)^{-1} &= B^{-1}A^{-1}\\ &= \begin{bmatrix}-\frac{11}{13} & \frac{5}{13} \\ -\frac{18}{13} & \frac{7}{13}\end{bmatrix}\end{aligned}`],
+  [normTex(String.raw`A^{-1} = (\operatorname{adj} A)/\lvert A\rvert = \pm \begin{bmatrix}0 & -\frac{1}{3} & 0 \\ 1 & \frac{1}{3} & -1 \\ -\frac{1}{2} & 0 & 1\end{bmatrix}`),
+    String.raw`\begin{aligned}A^{-1} &= (\operatorname{adj} A)/\lvert A\rvert\\ &= \pm \begin{bmatrix}0 & -\frac{1}{3} & 0 \\ 1 & \frac{1}{3} & -1 \\ -\frac{1}{2} & 0 & 1\end{bmatrix}\end{aligned}`],
+  [normTex(String.raw`B^{-1}=\begin{bmatrix}12&-17\\-19&27\end{bmatrix}\begin{bmatrix}3&1\\2&1\end{bmatrix}=\begin{bmatrix}2&-5\\-3&8\end{bmatrix}`),
+    String.raw`\begin{aligned}B^{-1}&=\begin{bmatrix}12&-17\\-19&27\end{bmatrix}\begin{bmatrix}3&1\\2&1\end{bmatrix}\\&=\begin{bmatrix}2&-5\\-3&8\end{bmatrix}\end{aligned}`]
+]);
 function isDisplayTex(tex){return DISPLAY_TEX_RE.test(tex);}
 function isChapter9Integral(tex){
   return CHAPTER9_MATH_ROUTE_RE.test(root.dataset.route) && INTEGRAL_TEX_RE.test(tex);
@@ -195,6 +204,7 @@ function isChapter9DisplayIntegral(tex,before,after,requested){
     (tex.includes('=') && DISPLAY_PUNCT_RE.test(after)));
 }
 function chapter1MatrixLayout(tex){
+  tex=chapter1MatrixLineBreaks.get(normTex(tex))||tex;
   // Change presentation only. Track environments and groups so row spacing is
   // applied to matrix rows, never to multiline cells or row-operation labels.
   const environments=[],parts=[];
@@ -209,7 +219,7 @@ function chapter1MatrixLayout(tex){
     // bracket tips beyond tall fractions and multiline entries.
     const top=row.multiline?2.1:row.fraction?1.65:0;
     const bottom=row.multiline?1.4:row.fraction?1:0;
-    return '\\,'+
+    return (matrix.rows.length>1||matrix.tall?'\\,':'')+
       (top&&matrix.rows[0]===row?'\\rule{0pt}{'+top+'em}':'')+
       (bottom&&matrix.rows[matrix.rows.length-1]===row?'\\rule[-'+bottom+'em]{0pt}{'+bottom+'em}':'');
   };
@@ -230,7 +240,7 @@ function chapter1MatrixLayout(tex){
       else if(multiline)replacement='{\\def\\arraystretch{1}'+token;
     }else if(edge==='end'){
       const current=environments.pop();
-      if(current?.matrix)replacement='\\,'+token+'}';
+      if(current?.matrix)replacement=(current.rows.length>1||current.tall?'\\,':'')+token+'}';
       else if(current?.multiline)replacement=token+'}';
     }else if(token==='{')depth++;
     else if(token==='}'){
