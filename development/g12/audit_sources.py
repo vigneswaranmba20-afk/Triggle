@@ -158,7 +158,8 @@ def verify(source):
                     source_differences = {'3.1': EX31, '3.7': EX37, '7.5': EX75, '8.8': EX88, '11.2': EX112, '11.3': EX113, '12.1': EX121, '12.3': EX123}
                     assert q['exercise'] in source_differences, q['id']
                     evidence = source_differences[q['exercise']]['questions'][q['key']]
-                    assert evidence.get('sourceDiscrepancy') and b in evidence['prompt'], q['id']
+                    source_difference = evidence.get('sourceNotationDifference') or evidence.get('sourceDiscrepancy')
+                    assert source_difference and b in evidence['prompt'], q['id']
             blocks += 1
     print(f'REVIEW {len(inline_drift)} Chapter 2 items with different inline expressions.')
     print(f'PASS 92 exercises, 784 numbered questions, 250 MCQs in inventory. {len(rows)} authored terminal items across {len(grouped)} exercises; {blocks} bilingual blocks including shared formulas.')

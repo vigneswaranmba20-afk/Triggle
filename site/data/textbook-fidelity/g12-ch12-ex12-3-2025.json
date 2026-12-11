@@ -206,7 +206,7 @@
           ]
         }
       ],
-      "sourceDiscrepancy": "The Tamil question prints the operation symbol again before asking which set fails closure. The English question prints the symbol as a separate token before the definition only."
+      "sourceNotationDifference": "The Tamil question prints the operation symbol again before asking which set fails closure. The English question prints the symbol as a separate token before the definition only."
     },
     "6": {
       "enPage": 249,
@@ -281,7 +281,7 @@
           "math": []
         }
       ],
-      "sourceDiscrepancy": "Tamil names the real domain with the real-set symbol. English spells out the real numbers."
+      "sourceNotationDifference": "Tamil names the real domain with the real-set symbol. English spells out the real numbers."
     },
     "8": {
       "enPage": 250,
