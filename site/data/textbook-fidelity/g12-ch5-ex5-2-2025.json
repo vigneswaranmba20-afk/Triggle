@@ -8,7 +8,7 @@
   },
   "chapter": 5,
   "exercise": "5.2",
-  "sourceReview": "Compared both exercise page pairs and retained the source statement where more than one conic is possible.",
+  "sourceReview": "Visually checked all 28 tasks in the 2025 Volume I English exercise on printed pages 196–197 (PDF 204–205) and Tamil exercise on printed pages 214–215 (PDF 222–223). Checked the corresponding answer tables on English printed pages 287–288 (PDF 295–296) and Tamil printed pages 315–317 (PDF 323–325). The prompts retain the printed data. The responses derive every conic permitted by the three nonunique stems.",
   "questions": {
     "1-i": {
       "enPage": 196,
@@ -31,7 +31,7 @@
           "math": []
         }
       ],
-      "sourceDiscrepancy": "The vertex is free to move along the symmetry axis. The printed key assumes vertex at the origin."
+      "sourceDiscrepancy": "Both printings specify only the symmetry axis and a point. Every vertical parabola through (2, −3) with vertex (0,k), k ≠ −3, is admissible. Both keys give the k=0 case."
     },
     "1-iii": {
       "enPage": 196,
@@ -54,7 +54,7 @@
           "math": []
         }
       ],
-      "sourceDiscrepancy": "Both opening directions satisfy the printed chord endpoints."
+      "sourceDiscrepancy": "Both printings give a vertical focal chord with midpoint (4,0) and length 16. Vertices at (0,0) and (8,0) give valid opposite openings. Both keys list the right-opening equation."
     },
     "2-i": {
       "enPage": 196,
@@ -132,7 +132,7 @@
           "math": []
         }
       ],
-      "sourceDiscrepancy": "The centre can lie anywhere on the x-axis subject to the through-point condition. The printed key uses the origin."
+      "sourceDiscrepancy": "Both printings give the through-point and an x-axis transverse axis of length eight. For centre (h,0), the valid domain is |5−h|>4. Both keys give the h=0 case."
     },
     "4-i": {
       "enPage": 197,
@@ -349,7 +349,8 @@
             "9x^2-y^2-36x-6y+18=0"
           ]
         }
-      ]
+      ],
+      "sourceNotationDifference": "Both answer tables omit the coordinate comma in the first focus. The printed equation gives foci (2+√10, −3) and (2−√10, −3)."
     }
   }
 }

@@ -57,7 +57,7 @@
           "en": "Examine for the rational roots of (ii)",
           "ta": "விகிதமுறு மூலங்கள் உள்ளதா என ஆராய்க. (ii)",
           "math": [
-            "x^8-3x+1=0"
+            "x^8-3x+1=0."
           ]
         }
       ]
@@ -83,7 +83,7 @@
           "en": "Solve :",
           "ta": "தீர்க்க :",
           "math": [
-            "\\begin{aligned}&2\\sqrt{\\dfrac{x}{a}}+3\\sqrt{\\dfrac{a}{x}}\\\\ &\\qquad=\\dfrac{b}{a}+\\dfrac{6a}{b}\\end{aligned}"
+            "\\begin{aligned}&2\\sqrt{\\dfrac{x}{a}}+3\\sqrt{\\dfrac{a}{x}}\\\\ &\\qquad=\\dfrac{b}{a}+\\dfrac{6a}{b}.\\end{aligned}"
           ]
         }
       ]

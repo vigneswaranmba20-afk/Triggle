@@ -56,6 +56,8 @@ def run(build):
                         else:
                             expect(solution).to_have_attribute('open', '')
                     expect(page.locator('html')).to_have_attribute('lang', lang)
+                    if first in SOCRATES_DATA:
+                        page.locator('.vp-toggle [data-mode="exam"]').tap()
                     check_source(page, EX31, lang, width, overflows)
                     page.locator('.nav-top a').first.tap()
                     expect(page.locator('main')).to_have_attribute('data-route', 'g12-ch3-ex3.1-q9')
@@ -213,6 +215,9 @@ def check_source(page, source, lang, width, overflows):
                 page.locator('#deep summary').tap()
         expect(page.locator('.quick')).to_be_visible()
         expect(page.locator('.answer')).to_be_visible()
+        if lang in evidence.get('assessmentHold', []) and not evidence.get('options'):
+            expect(page.locator('.assessment-hold')).to_be_visible()
+            expect(page.locator('.vp-toggle')).to_have_count(0)
         expect(page.locator('.quick .katex')).not_to_have_count(0)
         expect(page.locator('.katex-error')).to_have_count(0)
         for step, block in zip(page.locator('.prompt > .step').all(), evidence['prompt'], strict=True):

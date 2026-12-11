@@ -128,15 +128,18 @@ def run(build, shots):
             assert p.locator('a[href^="#ex-1."]').count() == 0
             p.locator('a[href="#ex-2.4"]').tap()
             assert p.locator('.breadcrumb').is_visible()
-            p.locator('a[href="#g12-ch2-ex2.4-q4"]').tap()
+            sample = 'g12-ch2-ex2.4-q4'
+            p.locator(f'a[href="#{sample}"]').tap()
             assert p.locator('.breadcrumb').is_visible()
-            expect(p.locator('main')).to_have_attribute('data-route', 'g12-ch2-ex2.4-q4')
+            expect(p.locator('main')).to_have_attribute('data-route', sample)
             expect(p.locator('.nav-top a')).to_have_count(2)
-            p.locator('summary').tap()
-            assert p.locator('#deep').get_attribute('open') is not None
+            solution = open_detailed_solution(p, sample, overlays)
             p.locator('#language').tap()
             assert p.locator('html').get_attribute('lang') == 'ta'
-            assert p.locator('#deep').get_attribute('open') is not None
+            if sample in overlays:
+                expect(solution).to_have_attribute('data-mode', 'detailed')
+            else:
+                expect(solution).to_have_attribute('open', '')
             p.locator('#language').tap()
 
             for lang in ['en', 'ta']:

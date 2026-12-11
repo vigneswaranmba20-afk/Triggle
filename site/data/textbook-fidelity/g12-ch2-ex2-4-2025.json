@@ -1,0 +1,219 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 2,
+  "exercise": "2.4",
+  "sourceReview": "Compared both exercise and key page images. Each labelled subpart repeats its printed shared instruction. English Q6 uses the printed terse stem and alternatives. Q2(i) implies a nonzero input through the reciprocal in both editions. Both keys agree where results are supplied (English p. 283 / PDF 291; Tamil p. 311 / PDF 319). Q5 and Q7 are proof tasks with no keyed answer. The exercise has no supplied or required figure.",
+  "questions": {
+    "1-i": {
+      "enPage": 65,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "Write the following in the rectangular form:",
+          "ta": "கீழ்காண்பவற்றை செவ்வக வடிவில் எழுதுக:",
+          "math": [
+            "\\overline{(5+9i)+(2-4i)}"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 65,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "Write the following in the rectangular form:",
+          "ta": "கீழ்காண்பவற்றை செவ்வக வடிவில் எழுதுக:",
+          "math": [
+            "\\frac{10-5i}{6+2i}"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 65,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "Write the following in the rectangular form:",
+          "ta": "கீழ்காண்பவற்றை செவ்வக வடிவில் எழுதுக:",
+          "math": [
+            "\\overline{3i}+\\frac{1}{2-i}"
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 65,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "If «z=x+iy», find the following in rectangular form.",
+          "ta": "«z=x+iy» எனில், கீழ்க்காண்பவைகளின் செவ்வக வடிவினைக் காண்க.",
+          "math": [
+            "\\operatorname{Re}\\left(\\frac{1}{z}\\right)"
+          ]
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 65,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "If «z=x+iy», find the following in rectangular form.",
+          "ta": "«z=x+iy» எனில், கீழ்க்காண்பவைகளின் செவ்வக வடிவினைக் காண்க.",
+          "math": [
+            "\\operatorname{Re}(i\\bar z)"
+          ]
+        }
+      ]
+    },
+    "2-iii": {
+      "enPage": 65,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "If «z=x+iy», find the following in rectangular form.",
+          "ta": "«z=x+iy» எனில், கீழ்க்காண்பவைகளின் செவ்வக வடிவினைக் காண்க.",
+          "math": [
+            "\\operatorname{Im}(3z+4\\bar z-4i)"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 65,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "If «z_1=2-i» and «z_2=-4+3i», find the inverse of «z_1z_2» and «\\frac{z_1}{z_2}».",
+          "ta": "«z_1=2-i» மற்றும் «z_2=-4+3i» எனில் «z_1z_2» மற்றும் «\\frac{z_1}{z_2}»-ன் நேர்மாறைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 65,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "The complex numbers «u», «v», and «w» are related by «\\frac{1}{u}=\\frac{1}{v}+\\frac{1}{w}».",
+          "ta": "கலப்பெண்கள் «u», «v», மற்றும் «w» ஆகியவை «\\frac{1}{u}=\\frac{1}{v}+\\frac{1}{w}» என்றவாறு தொடர்புபடுத்தப்பட்டுள்ளது.",
+          "math": []
+        },
+        {
+          "en": "If «v=3-4i» and «w=4+3i», find «u» in rectangular form.",
+          "ta": "«v=3-4i» மற்றும் «w=4+3i» எனில் «u»-ஐ செவ்வக வடிவில் எழுதுக.",
+          "math": []
+        }
+      ]
+    },
+    "5-i": {
+      "enPage": 65,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "Prove the following properties:",
+          "ta": "கீழ்க்காணும் பண்புகளை நிறுவுக :",
+          "math": []
+        },
+        {
+          "en": "«z» is real if and only if «z=\\bar z»",
+          "ta": "«z» ஒரு மெய் எண் என இருந்தால், இருந்தால் மட்டுமே «z=\\bar z»",
+          "math": []
+        }
+      ]
+    },
+    "5-ii": {
+      "enPage": 65,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "Prove the following properties:",
+          "ta": "கீழ்க்காணும் பண்புகளை நிறுவுக :",
+          "math": []
+        },
+        {
+          "en": "«\\operatorname{Re}(z)=\\frac{z+\\bar z}{2}» and «\\operatorname{Im}(z)=\\frac{z-\\bar z}{2i}»",
+          "ta": "«\\operatorname{Re}(z)=\\frac{z+\\bar z}{2}» மற்றும் «\\operatorname{Im}(z)=\\frac{z-\\bar z}{2i}»",
+          "math": []
+        }
+      ]
+    },
+    "6-i": {
+      "enPage": 65,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "Find the least value of the positive integer «n» for which «(\\sqrt{3}+i)^n»",
+          "ta": "«(\\sqrt{3}+i)^n» ஆனது «n»-ன் எந்த மீச்சிறு மிகை முழு எண் மதிப்புகளுக்கு",
+          "math": []
+        },
+        {
+          "en": "real",
+          "ta": "மெய்",
+          "math": []
+        }
+      ]
+    },
+    "6-ii": {
+      "enPage": 65,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "Find the least value of the positive integer «n» for which «(\\sqrt{3}+i)^n»",
+          "ta": "«(\\sqrt{3}+i)^n» ஆனது «n»-ன் எந்த மீச்சிறு மிகை முழு எண் மதிப்புகளுக்கு",
+          "math": []
+        },
+        {
+          "en": "purely imaginary.",
+          "ta": "முழுவதும் கற்பனை எண்களாக இருக்கும்?",
+          "math": []
+        }
+      ]
+    },
+    "7-i": {
+      "enPage": 65,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "Show that",
+          "ta": "பின்வருவனவற்றை நிறுவுக :",
+          "math": [
+            "(2+i\\sqrt{3})^{10}-(2-i\\sqrt{3})^{10}"
+          ]
+        },
+        {
+          "en": "is purely imaginary",
+          "ta": "என்பது முழுவதும் கற்பனை",
+          "math": []
+        }
+      ]
+    },
+    "7-ii": {
+      "enPage": 65,
+      "taPage": 71,
+      "prompt": [
+        {
+          "en": "Show that",
+          "ta": "பின்வருவனவற்றை நிறுவுக :",
+          "math": [
+            "\\left(\\frac{19-7i}{9+i}\\right)^{12}+\\left(\\frac{20-5i}{7-6i}\\right)^{12}"
+          ]
+        },
+        {
+          "en": "is real.",
+          "ta": "என்பது மெய் எண்.",
+          "math": []
+        }
+      ]
+    }
+  }
+}
