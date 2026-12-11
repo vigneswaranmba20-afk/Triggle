@@ -1,0 +1,77 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 2,
+  "exercise": "2.3",
+  "sourceReview": "Compared the two exercise page images and both answer keys. Each labelled subpart repeats its shared givens and instruction, then shows only its printed equation. Only Q3 has answers in the two keys (English p. 283 / PDF 291; Tamil p. 311 / PDF 319). Neither exercise page supplies or calls for a figure.",
+  "questions": {
+    "1-i": {
+      "enPage": 60,
+      "taPage": 66,
+      "prompt": [
+        {
+          "en": "If «z_1=1-3i», «z_2=-4i», and «z_3=5», show that",
+          "ta": "«z_1=1-3i», «z_2=-4i», மற்றும் «z_3=5» எனில் கீழ்க்காண்பவைகளை நிறுவுக.",
+          "math": [
+            "(z_1+z_2)+z_3=z_1+(z_2+z_3)"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 60,
+      "taPage": 66,
+      "prompt": [
+        {
+          "en": "If «z_1=1-3i», «z_2=-4i», and «z_3=5», show that",
+          "ta": "«z_1=1-3i», «z_2=-4i», மற்றும் «z_3=5» எனில் கீழ்க்காண்பவைகளை நிறுவுக.",
+          "math": [
+            "(z_1z_2)z_3=z_1(z_2z_3)."
+          ]
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 60,
+      "taPage": 66,
+      "prompt": [
+        {
+          "en": "If «z_1=3», «z_2=-7i», and «z_3=5+4i», show that",
+          "ta": "«z_1=3», «z_2=-7i», மற்றும் «z_3=5+4i» எனில் கீழ்க்காண்பவைகளை நிறுவுக.",
+          "math": [
+            "z_1(z_2+z_3)=z_1z_2+z_1z_3"
+          ]
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 60,
+      "taPage": 66,
+      "prompt": [
+        {
+          "en": "If «z_1=3», «z_2=-7i», and «z_3=5+4i», show that",
+          "ta": "«z_1=3», «z_2=-7i», மற்றும் «z_3=5+4i» எனில் கீழ்க்காண்பவைகளை நிறுவுக.",
+          "math": [
+            "(z_1+z_2)z_3=z_1z_3+z_2z_3."
+          ]
+        }
+      ]
+    },
+    "3": {
+      "enPage": 60,
+      "taPage": 66,
+      "prompt": [
+        {
+          "en": "If «z_1=2+5i», «z_2=-3-4i», and «z_3=1+i», find the additive and multiplicative inverse of «z_1», «z_2», and «z_3».",
+          "ta": "«z_1=2+5i», «z_2=-3-4i», மற்றும் «z_3=1+i» எனில் «z_1», «z_2», மற்றும் «z_3» ஆகியவற்றின் கூட்டல் மற்றும் பெருக்கல் நேர்மாறுகளைக் காண்க.",
+          "math": []
+        }
+      ]
+    }
+  }
+}

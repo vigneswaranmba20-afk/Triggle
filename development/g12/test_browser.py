@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 import threading
 from playwright.sync_api import expect, sync_playwright
+from socrates_hydra import overlay
 
 class Silent(SimpleHTTPRequestHandler):
     def log_message(self,*args):
@@ -17,6 +18,34 @@ def check(page):
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
     for node in page.locator('main .formula:visible').all():
         assert node.evaluate('e=>e.scrollWidth<=e.clientWidth+1 || (e.scrollWidth>e.clientWidth && getComputedStyle(e).overflowX==="auto")')
+
+
+def open_detailed_solution(page, rid, overlays):
+    deep = page.locator('#deep')
+    toggle = page.locator('.vp-toggle')
+    if rid not in overlays:
+        expect(toggle).to_have_count(0)
+        expect(deep).to_be_visible()
+        deep.evaluate('details => details.open = true')
+        expect(deep).to_have_attribute('open', '')
+        return deep
+
+    expect(deep).to_have_count(0)
+    panel = page.locator('.vp-panel')
+    expect(panel).to_be_visible()
+    exam = toggle.locator('[data-mode="exam"]')
+    detailed = toggle.locator('[data-mode="detailed"]')
+    exam.click()
+    expect(exam).to_have_attribute('aria-pressed', 'true')
+    expect(panel).to_have_attribute('data-mode', 'exam')
+    assert [int(m) for m in panel.locator('.vp-mark').evaluate_all('nodes => nodes.map(n => n.dataset.marks)')] == [
+        step['m'] for step in overlays[rid]['steps']
+    ], rid
+    detailed.click()
+    expect(detailed).to_have_attribute('aria-pressed', 'true')
+    expect(panel).to_have_attribute('data-mode', 'detailed')
+    expect(panel.locator('.vp-mark')).to_have_count(0)
+    return panel
 
 
 def check_changed_difficulty(page, url):
@@ -46,6 +75,7 @@ def run(build,shots):
     url=f'http://127.0.0.1:{server.server_port}/'
     shots.mkdir(parents=True,exist_ok=True)
     rows=[r for r in json.loads((build/'questions.json').read_text()) if r.get('chapter',1)==1 and r.get('kind')!='textbook-example']
+    overlays = overlay((build/'socrates-ch6-data.js').read_text(encoding='utf-8'))
     assert len(rows)==91,len(rows)
     try:
         with sync_playwright() as pw:
@@ -72,9 +102,10 @@ def run(build,shots):
                 if p.locator('html').get_attribute('lang')!=lang:p.locator('#language').tap()
                 for r in rows:
                     p.evaluate('(id)=>location.hash=id',r['id'])
-                    p.wait_for_function("document.querySelector('h1')?.textContent.endsWith("+json.dumps(r['key'].replace('-', '(')+(')' if '-' in r['key'] else ''))+") && !!document.querySelector('#deep')")
                     p.wait_for_function('(id)=>document.querySelector("main").dataset.route===id',arg=r['id'])
-                    p.locator('details').evaluate('d=>d.open=true')
+                    label = r['key'].replace('-', '(') + (')' if '-' in r['key'] else '')
+                    assert p.locator('h1').inner_text().endswith(label), r['id']
+                    open_detailed_solution(p, r['id'], overlays)
                     assert p.locator('.answer').inner_text().strip()
                     assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),r['id']
                 print('PASS 91 question/deep/answer routes',lang,flush=True)
@@ -137,10 +168,11 @@ def run(build,shots):
                     for id in ['home','g12-ch1-ex1.2-q3-iii','g12-ch1-ex1.6-q3-iii','g12-ch1-ex1.8-q22','lab-4','lab-5','lab-8']:
                         p.goto(url+'#'+id);p.wait_for_function('(id)=>document.querySelector("main").dataset.route===id',arg=id);p.locator('#main h1').wait_for();check(p)
                         if id.startswith('g12'):
-                            p.locator('details').evaluate('d=>d.open=true');check(p)
+                            solution = open_detailed_solution(p, id, overlays)
+                            check(p)
                         if (w,lang,id) in [(390,'en','g12-ch1-ex1.6-q3-iii'),(390,'ta','lab-8'),(1280,'en','g12-ch1-ex1.8-q22'),(390,'ta','g12-ch1-ex1.6-q3-iii')]:
                             if lang=='ta' and id.startswith('g12'):
-                                p.locator('#deep').evaluate('d=>d.scrollIntoView({block:"start"})')
+                                solution.evaluate('d=>d.scrollIntoView({block:"start"})')
                             else:p.evaluate('window.scrollTo(0,0)')
                             p.screenshot(path=shots/f'{lang}-{w}-{id}.png')
                 print('PASS viewport',w,h,flush=True)

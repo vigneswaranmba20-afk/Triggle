@@ -935,7 +935,7 @@ function question(q,keepOpen=false){
   else if(q.assessmentHold?.includes(lang))root.append(el('p',T(
     'This wording affects the answer. See the solution for the different interpretations.',
     'வினாவின் சொற்றொடர் விடையைப் பாதிக்கிறது. வெவ்வேறு விளக்கங்களைக் கீழுள்ள தீர்வில் காண்க.'
-  ),'meta assessment-hold'));
+  ),'assessment-hold'));
   const examMetadata = window.TriggleEcho.render(q.id, 12, lang);
   if(examMetadata)root.append(examMetadata);
   if(q.id===vectorProofPilotId || window.SocratesGrade12?.[q.id]){

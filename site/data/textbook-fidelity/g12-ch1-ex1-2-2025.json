@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "grade": 12,
+  "chapter": 1,
+  "exercise": "1.2",
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "sourceSha256": {
+    "en": "d930d0c7d4ca52ebdbceeeca3e2f11e372b0874024f69691b63a639d067feb3a",
+    "ta": "2aed3006325727da9cb9be4eaadb76d89586b71677200652c8c95b4ad66845e8"
+  },
+  "printedAnswerKeyPdfPage": {
+    "en": 290,
+    "ta": 318
+  },
+  "questions": {
+    "1-i": {
+      "enPage": 27,
+      "taPage": 29,
+      "prompt": [
+        {
+          "en": "Find the rank of the following matrices by minor method: (i) «\\begin{bmatrix}2 & -4 \\\\ -1 & 2\\end{bmatrix}»",
+          "ta": "பின்வரும் அணிகளுக்கு சிற்றணிக்கோவையை பயன்படுத்தி அணித்தரம் காண்க: (i) «\\begin{bmatrix}2 & -4 \\\\ -1 & 2\\end{bmatrix}»",
+          "math": []
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 27,
+      "taPage": 29,
+      "prompt": [
+        {
+          "en": "Find the rank of the following matrices by minor method: (ii) «\\begin{bmatrix}-1 & 3 \\\\ 4 & -7 \\\\ 3 & -4\\end{bmatrix}»",
+          "ta": "பின்வரும் அணிகளுக்கு சிற்றணிக்கோவையை பயன்படுத்தி அணித்தரம் காண்க: (ii) «\\begin{bmatrix}-1 & 3 \\\\ 4 & -7 \\\\ 3 & -4\\end{bmatrix}»",
+          "math": []
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 27,
+      "taPage": 29,
+      "prompt": [
+        {
+          "en": "Find the rank of the following matrices by minor method: (iii) «\\begin{bmatrix}1 & -2 & -1 & 0 \\\\ 3 & -6 & -3 & 1\\end{bmatrix}»",
+          "ta": "பின்வரும் அணிகளுக்கு சிற்றணிக்கோவையை பயன்படுத்தி அணித்தரம் காண்க: (iii) «\\begin{bmatrix}1 & -2 & -1 & 0 \\\\ 3 & -6 & -3 & 1\\end{bmatrix}»",
+          "math": []
+        }
+      ]
+    },
+    "1-iv": {
+      "enPage": 27,
+      "taPage": 29,
+      "prompt": [
+        {
+          "en": "Find the rank of the following matrices by minor method: (iv) «\\begin{bmatrix}1 & -2 & 3 \\\\ 2 & 4 & -6 \\\\ 5 & 1 & -1\\end{bmatrix}»",
+          "ta": "பின்வரும் அணிகளுக்கு சிற்றணிக்கோவையை பயன்படுத்தி அணித்தரம் காண்க: (iv) «\\begin{bmatrix}1 & -2 & 3 \\\\ 2 & 4 & -6 \\\\ 5 & 1 & -1\\end{bmatrix}»",
+          "math": []
+        }
+      ]
+    },
+    "1-v": {
+      "enPage": 27,
+      "taPage": 29,
+      "prompt": [
+        {
+          "en": "Find the rank of the following matrices by minor method: (v) «\\begin{bmatrix}0 & 1 & 2 & 1 \\\\ 0 & 2 & 4 & 3 \\\\ 8 & 1 & 0 & 2\\end{bmatrix}»",
+          "ta": "பின்வரும் அணிகளுக்கு சிற்றணிக்கோவையை பயன்படுத்தி அணித்தரம் காண்க: (v) «\\begin{bmatrix}0 & 1 & 2 & 1 \\\\ 0 & 2 & 4 & 3 \\\\ 8 & 1 & 0 & 2\\end{bmatrix}»",
+          "math": []
+        }
+      ]
+    },
+    "2-i": {
+      "enPage": 27,
+      "taPage": 29,
+      "prompt": [
+        {
+          "en": "Find the rank of the following matrices by row reduction method: (i) «\\begin{bmatrix}1 & 1 & 1 & 3 \\\\ 2 & -1 & 3 & 4 \\\\ 5 & -1 & 7 & 11\\end{bmatrix}»",
+          "ta": "பின்வரும் அணிகளுக்கு ஏறுபடி வடிவத்தைப் பயன்படுத்தி அணித்தரம் காண்க: (i) «\\begin{bmatrix}1 & 1 & 1 & 3 \\\\ 2 & -1 & 3 & 4 \\\\ 5 & -1 & 7 & 11\\end{bmatrix}»",
+          "math": []
+        }
+      ]
+    },
+    "2-ii": {
+      "enPage": 27,
+      "taPage": 29,
+      "prompt": [
+        {
+          "en": "Find the rank of the following matrices by row reduction method: (ii) «\\begin{bmatrix}1 & 2 & -1 \\\\ 3 & -1 & 2 \\\\ 1 & -2 & 3 \\\\ 1 & -1 & 1\\end{bmatrix}»",
+          "ta": "பின்வரும் அணிகளுக்கு ஏறுபடி வடிவத்தைப் பயன்படுத்தி அணித்தரம் காண்க: (ii) «\\begin{bmatrix}1 & 2 & -1 \\\\ 3 & -1 & 2 \\\\ 1 & -2 & 3 \\\\ 1 & -1 & 1\\end{bmatrix}»",
+          "math": []
+        }
+      ]
+    },
+    "2-iii": {
+      "enPage": 27,
+      "taPage": 29,
+      "prompt": [
+        {
+          "en": "Find the rank of the following matrices by row reduction method: (iii) «\\begin{bmatrix}3 & -8 & 5 & 2 \\\\ 2 & -5 & 1 & 4 \\\\ -1 & 2 & 3 & -2\\end{bmatrix}»",
+          "ta": "பின்வரும் அணிகளுக்கு ஏறுபடி வடிவத்தைப் பயன்படுத்தி அணித்தரம் காண்க: (iii) «\\begin{bmatrix}3 & -8 & 5 & 2 \\\\ 2 & -5 & 1 & 4 \\\\ -1 & 2 & 3 & -2\\end{bmatrix}»",
+          "math": []
+        }
+      ]
+    },
+    "3-i": {
+      "enPage": 27,
+      "taPage": 29,
+      "prompt": [
+        {
+          "en": "Find the inverse of each of the following by Gauss-Jordan method: (i) «\\begin{bmatrix}2 & -1 \\\\ 5 & -2\\end{bmatrix}»",
+          "ta": "பின்வரும் அணிகளுக்கு காஸ்–ஜோர்டன் நீக்கல் முறையைப் பயன்படுத்தி நேர்மாறு காண்க: (i) «\\begin{bmatrix}2 & -1 \\\\ 5 & -2\\end{bmatrix}»",
+          "math": []
+        }
+      ]
+    },
+    "3-ii": {
+      "enPage": 27,
+      "taPage": 29,
+      "prompt": [
+        {
+          "en": "Find the inverse of each of the following by Gauss-Jordan method: (ii) «\\begin{bmatrix}1 & -1 & 0 \\\\ 1 & 0 & -1 \\\\ 6 & -2 & -3\\end{bmatrix}»",
+          "ta": "பின்வரும் அணிகளுக்கு காஸ்–ஜோர்டன் நீக்கல் முறையைப் பயன்படுத்தி நேர்மாறு காண்க: (ii) «\\begin{bmatrix}1 & -1 & 0 \\\\ 1 & 0 & -1 \\\\ 6 & -2 & -3\\end{bmatrix}»",
+          "math": []
+        }
+      ]
+    },
+    "3-iii": {
+      "enPage": 27,
+      "taPage": 29,
+      "prompt": [
+        {
+          "en": "Find the inverse of each of the following by Gauss-Jordan method: (iii) «\\begin{bmatrix}1 & 2 & 3 \\\\ 2 & 5 & 3 \\\\ 1 & 0 & 8\\end{bmatrix}»",
+          "ta": "பின்வரும் அணிகளுக்கு காஸ்–ஜோர்டன் நீக்கல் முறையைப் பயன்படுத்தி நேர்மாறு காண்க: (iii) «\\begin{bmatrix}1 & 2 & 3 \\\\ 2 & 5 & 3 \\\\ 1 & 0 & 8\\end{bmatrix}»",
+          "math": []
+        }
+      ]
+    }
+  }
+}

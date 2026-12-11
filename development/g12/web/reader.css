@@ -271,7 +271,7 @@ main[data-route^="complex-lab-"] :is(.concept-rule,.lab-output) .formula .katex-
 .answer .formula,.answer .formula-inline{color:var(--text-correct)}
 .answer .formula{font-size:clamp(1.06rem,4.2vw,1.22rem);margin:.12rem 0}
 summary{color:var(--text-navigation);font-size:.92rem;font-weight:750;min-height:44px;display:flex;align-items:center}
-.meta,footer{font-size:.75rem;color:var(--text-secondary)}
+.meta,.assessment-hold,footer{font-size:.75rem;color:var(--text-secondary)}
 footer{border-top:1px solid var(--bond-border);margin-top:.85rem;padding-block:.75rem}
 
 /* MCQ options & feedback */

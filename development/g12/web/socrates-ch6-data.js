@@ -29240,5 +29240,3352 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch1-ex1.2-q1-i": {
+    "diagram": null,
+    "planEn": "The entry in the first row and column gives a nonzero minor of order one. The only order-two candidate is the whole matrix.",
+    "checkEn": "The first row is minus twice the second. Either row spans the row space, confirming one independent row.",
+    "planTa": "முதல் நிரையிலும் முதல் நிரலிலும் உள்ள உறுப்பு பூச்சியமற்ற முதல் வரிசைச் சிற்றணிக்கோவை. இரண்டாம் வரிசைக்கு முழு அணி மட்டுமே சாத்தியம்.",
+    "checkTa": "முதல் நிரை இரண்டாம் நிரையின் எதிர்ம இருமடங்கு. ஏதேனும் ஒரு நிரையே நிரைவெளியை உருவாக்குவதால் ஒரே ஒரு சார்பற்ற நிரை உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find a minor with a nonzero determinant.",
+        "ta": "பூச்சியமற்ற சிற்றணிக்கோவை ஒன்றைக் காண்க.",
+        "math": [
+          "M = \\begin{bmatrix}2\\end{bmatrix}",
+          "\\operatorname{det} M = 2",
+          "\\operatorname{rank} A \\ge  1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the largest possible minor order to conclude the rank.",
+        "ta": "மிகப்பெரிய சாத்தியமான சிற்றணிக்கோவை வரிசையால் அணித்தரத்தை முடிவு செய்க.",
+        "math": [
+          "\\det A=2(2)-(-4)(-1)=0",
+          "0",
+          "\\operatorname{rank} A < 2",
+          "\\operatorname{rank} A = 1"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.2-q1-ii": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2024",
+      "question": "27",
+      "marks": 2
+    },
+    "planEn": "Inspect the first two rows. Their order-two minor gives the largest possible rank because there are only two columns.",
+    "checkEn": "The bottom two rows also give a nonzero minor, so choosing a different pair of rows gives the same rank.",
+    "planTa": "முதல் இரு நிரைகளை நோக்குக. இரு நிரல்கள் மட்டுமே இருப்பதால் அவற்றின் இரண்டாம் வரிசைச் சிற்றணிக்கோவை மிகப்பெரிய சாத்தியமான தரத்தைத் தருகிறது.",
+    "checkTa": "கீழ் இரு நிரைகளும் பூச்சியமற்ற சிற்றணிக்கோவையைத் தருகின்றன. வேறு நிரை இணையைத் தேர்ந்தாலும் அதே தரம் கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find a minor with a nonzero determinant.",
+        "ta": "பூச்சியமற்ற சிற்றணிக்கோவை ஒன்றைக் காண்க.",
+        "math": [
+          "M = \\begin{bmatrix}-1 & 3 \\\\ 4 & -7\\end{bmatrix}",
+          "\\operatorname{det} M = -5",
+          "\\operatorname{rank} A \\ge  2",
+          "\\det M=(-1)(-7)-3(4)=-5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the largest possible minor order to conclude the rank.",
+        "ta": "மிகப்பெரிய சாத்தியமான சிற்றணிக்கோவை வரிசையால் அணித்தரத்தை முடிவு செய்க.",
+        "math": [
+          "\\operatorname{rank} A \\le  min(3, 2) = 2",
+          "\\operatorname{rank} A = 2"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.2-q1-iii": {
+    "diagram": null,
+    "planEn": "The first three columns of the second row are triple those of the first row. Using the fourth column gives a nonzero minor.",
+    "checkEn": "Subtract three times the first row from the second. The remaining fourth-column entry is one, so the rows are independent.",
+    "planTa": "இரண்டாம் நிரையின் முதல் மூன்று உறுப்புகள் முதல் நிரையின் உறுப்புகளின் மும்மடங்குகள். நான்காம் நிரலைப் பயன்படுத்தினால் பூச்சியமற்ற சிற்றணிக்கோவை கிடைக்கும்.",
+    "checkTa": "இரண்டாம் நிரையிலிருந்து முதல் நிரையின் மும்மடங்கைக் கழிக்கவும். நான்காம் நிரலில் ஒன்று எஞ்சுவதால் இரு நிரைகளும் சார்பற்றவை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find a minor with a nonzero determinant.",
+        "ta": "பூச்சியமற்ற சிற்றணிக்கோவை ஒன்றைக் காண்க.",
+        "math": [
+          "M = \\begin{bmatrix}1 & 0 \\\\ 3 & 1\\end{bmatrix}",
+          "\\operatorname{det} M = 1",
+          "\\operatorname{rank} A \\ge  2",
+          "\\det M=1(1)-0(3)=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the largest possible minor order to conclude the rank.",
+        "ta": "மிகப்பெரிய சாத்தியமான சிற்றணிக்கோவை வரிசையால் அணித்தரத்தை முடிவு செய்க.",
+        "math": [
+          "\\operatorname{rank} A \\le  min(2, 4) = 2",
+          "\\operatorname{rank} A = 2"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.2-q1-iv": {
+    "diagram": null,
+    "planEn": "The whole array is square. A nonzero determinant immediately gives the maximum rank.",
+    "checkEn": "Expanding down the first column also gives four. The matrix has three independent rows.",
+    "planTa": "முழு அணியும் சதுர அணி. பூச்சியமற்ற அணிக்கோவை நேரடியாக மிகப்பெரிய தரத்தைத் தருகிறது.",
+    "checkTa": "முதல் நிரல் வழியாக விரித்தாலும் நான்கு கிடைக்கிறது. அணிக்கு மூன்று சார்பற்ற நிரைகள் உள்ளன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find a minor with a nonzero determinant.",
+        "ta": "பூச்சியமற்ற சிற்றணிக்கோவை ஒன்றைக் காண்க.",
+        "math": [
+          "M = \\begin{bmatrix}1 & -2 & 3 \\\\ 2 & 4 & -6 \\\\ 5 & 1 & -1\\end{bmatrix}",
+          "\\operatorname{det} M = 4",
+          "\\operatorname{rank} A \\ge  3",
+          "\\det A=2+56-54=4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the largest possible minor order to conclude the rank.",
+        "ta": "மிகப்பெரிய சாத்தியமான சிற்றணிக்கோவை வரிசையால் அணித்தரத்தை முடிவு செய்க.",
+        "math": [
+          "\\operatorname{rank} A \\le  min(3, 3) = 3",
+          "\\operatorname{rank} A = 3"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.2-q1-v": {
+    "diagram": null,
+    "planEn": "Use the first, second and fourth columns. Expanding the resulting minor along its first column leaves one short product.",
+    "checkEn": "The second row minus twice the first has a nonzero fourth-column entry. The third row adds a pivot in the first column.",
+    "planTa": "முதல், இரண்டாம் மற்றும் நான்காம் நிரல்களைப் பயன்படுத்துக. கிடைத்த சிற்றணிக்கோவையை முதல் நிரல் வழியே விரித்தால் ஒரே ஒரு சிறிய பெருக்கல் எஞ்சும்.",
+    "checkTa": "இரண்டாம் நிரையிலிருந்து முதல் நிரையின் இருமடங்கைக் கழித்தால் நான்காம் நிரலில் பூச்சியமற்ற உறுப்பு கிடைக்கிறது. மூன்றாம் நிரை முதல் நிரலில் ஒரு முன்னுறுப்பைத் தருகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find a minor with a nonzero determinant.",
+        "ta": "பூச்சியமற்ற சிற்றணிக்கோவை ஒன்றைக் காண்க.",
+        "math": [
+          "M = \\begin{bmatrix}0 & 1 & 1 \\\\ 0 & 2 & 3 \\\\ 8 & 1 & 2\\end{bmatrix}",
+          "\\operatorname{det} M = 8",
+          "\\operatorname{rank} A \\ge  3",
+          "\\det M=8(3-2)=8"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the largest possible minor order to conclude the rank.",
+        "ta": "மிகப்பெரிய சாத்தியமான சிற்றணிக்கோவை வரிசையால் அணித்தரத்தை முடிவு செய்க.",
+        "math": [
+          "\\operatorname{rank} A \\le  min(3, 4) = 3",
+          "\\operatorname{rank} A = 3"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.2-q2-i": {
+    "diagram": null,
+    "planEn": "The first pivot is already one. After clearing its column, the two remaining rows are proportional.",
+    "checkEn": "The third original row equals the first plus twice the second. The first two rows are independent, so rank two is consistent.",
+    "planTa": "முதல் முன்னுறுப்பு ஏற்கெனவே ஒன்று. அதன் நிரலைத் துடைத்த பின் எஞ்சிய இரு நிரைகள் விகிதச் சமமாக உள்ளன.",
+    "checkTa": "மூன்றாம் மூல நிரை முதல் நிரையையும் இரண்டாம் நிரையின் இருமடங்கையும் கூட்டியதற்குச் சமம். முதல் இரு நிரைகள் சார்பற்றவை என்பதால் தரம் இரண்டு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the first pivot to clear entries below it.",
+        "ta": "முதல் முன்னுறுப்பின் கீழுள்ள உறுப்புகளை நீக்குக.",
+        "math": [
+          "\\begin{gathered}R_{2} \\to  R_{2} - (2)R_{1}\\\\\\begin{bmatrix}1 & 1 & 1 & 3 \\\\ 0 & -3 & 1 & -2 \\\\ 5 & -1 & 7 & 11\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{3} \\to  R_{3} - (5)R_{1}\\\\\\begin{bmatrix}1 & 1 & 1 & 3 \\\\ 0 & -3 & 1 & -2 \\\\ 0 & -6 & 2 & -4\\end{bmatrix}\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the remaining pivots to finish row reduction.",
+        "ta": "எஞ்சிய முன்னுறுப்புகளைக் கொண்டு நிரைக் குறைப்பை முடிக்கவும்.",
+        "math": [
+          "\\begin{gathered}R_{2} \\to  R_{2}/(-3)\\\\\\begin{bmatrix}1 & 1 & 1 & 3 \\\\ 0 & 1 & -\\frac{1}{3} & \\frac{2}{3} \\\\ 0 & -6 & 2 & -4\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{1} \\to  R_{1} - (1)R_{2}\\\\\\begin{bmatrix}1 & 0 & \\frac{4}{3} & \\frac{7}{3} \\\\ 0 & 1 & -\\frac{1}{3} & \\frac{2}{3} \\\\ 0 & -6 & 2 & -4\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{3} \\to  R_{3} - (-6)R_{2}\\\\\\begin{bmatrix}1 & 0 & \\frac{4}{3} & \\frac{7}{3} \\\\ 0 & 1 & -\\frac{1}{3} & \\frac{2}{3} \\\\ 0 & 0 & 0 & 0\\end{bmatrix}\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Count the nonzero rows of the reduced matrix.",
+        "ta": "சுருக்கிய அணியின் பூச்சியமற்ற நிரைகளை எண்ணுக.",
+        "math": [
+          "\\operatorname{RREF}(A) = \\begin{bmatrix}1 & 0 & \\frac{4}{3} & \\frac{7}{3} \\\\ 0 & 1 & -\\frac{1}{3} & \\frac{2}{3} \\\\ 0 & 0 & 0 & 0\\end{bmatrix}",
+          "\\text{nonzero rows} = 2",
+          "\\operatorname{rank} A = 2"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.2-q2-ii": {
+    "diagram": null,
+    "planEn": "Use row operations to clear in the first two pivot columns. A third pivot can then occur in the third column.",
+    "checkEn": "The first three original rows form a square matrix with nonzero determinant minus eight. Three is also the maximum because the matrix has three columns.",
+    "planTa": "முதல் இரு முன்னுறுப்பு நிரல்களில் உள்ள மற்ற உறுப்புகளை நிரைச் செயலிகளால் நீக்குக. மூன்றாம் முன்னுறுப்பு மூன்றாம் நிரலில் வரலாம்.",
+    "checkTa": "முதல் மூன்று மூல நிரைகள் எதிர்ம எட்டு அணிக்கோவை கொண்ட சதுர அணியை அமைக்கின்றன. அணிக்கு மூன்று நிரல்கள் என்பதால் மிகப்பெரிய தரமும் மூன்று.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the first pivot to clear entries below it.",
+        "ta": "முதல் முன்னுறுப்பின் கீழுள்ள உறுப்புகளை நீக்குக.",
+        "math": [
+          "\\begin{gathered}R_{2} \\to  R_{2} - (3)R_{1}\\\\\\begin{bmatrix}1 & 2 & -1 \\\\ 0 & -7 & 5 \\\\ 1 & -2 & 3 \\\\ 1 & -1 & 1\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{3} \\to  R_{3} - (1)R_{1}\\\\\\begin{bmatrix}1 & 2 & -1 \\\\ 0 & -7 & 5 \\\\ 0 & -4 & 4 \\\\ 1 & -1 & 1\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{4} \\to  R_{4} - (1)R_{1}\\\\\\begin{bmatrix}1 & 2 & -1 \\\\ 0 & -7 & 5 \\\\ 0 & -4 & 4 \\\\ 0 & -3 & 2\\end{bmatrix}\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the remaining pivots to finish row reduction.",
+        "ta": "எஞ்சிய முன்னுறுப்புகளைக் கொண்டு நிரைக் குறைப்பை முடிக்கவும்.",
+        "math": [
+          "\\begin{gathered}R_{2} \\to  R_{2}/(-7)\\\\\\begin{bmatrix}1 & 2 & -1 \\\\ 0 & 1 & -\\frac{5}{7} \\\\ 0 & -4 & 4 \\\\ 0 & -3 & 2\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{1} \\to  R_{1} - (2)R_{2}\\\\\\begin{bmatrix}1 & 0 & \\frac{3}{7} \\\\ 0 & 1 & -\\frac{5}{7} \\\\ 0 & -4 & 4 \\\\ 0 & -3 & 2\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{3} \\to  R_{3} - (-4)R_{2}\\\\\\begin{bmatrix}1 & 0 & \\frac{3}{7} \\\\ 0 & 1 & -\\frac{5}{7} \\\\ 0 & 0 & \\frac{8}{7} \\\\ 0 & -3 & 2\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{4} \\to  R_{4} - (-3)R_{2}\\\\\\begin{bmatrix}1 & 0 & \\frac{3}{7} \\\\ 0 & 1 & -\\frac{5}{7} \\\\ 0 & 0 & \\frac{8}{7} \\\\ 0 & 0 & -\\frac{1}{7}\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{3} \\to  R_{3}/(\\frac{8}{7})\\\\\\begin{bmatrix}1 & 0 & \\frac{3}{7} \\\\ 0 & 1 & -\\frac{5}{7} \\\\ 0 & 0 & 1 \\\\ 0 & 0 & -\\frac{1}{7}\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{1} \\to  R_{1} - (\\frac{3}{7})R_{3}\\\\\\begin{bmatrix}1 & 0 & 0 \\\\ 0 & 1 & -\\frac{5}{7} \\\\ 0 & 0 & 1 \\\\ 0 & 0 & -\\frac{1}{7}\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{2} \\to  R_{2} - (-\\frac{5}{7})R_{3}\\\\\\begin{bmatrix}1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & -\\frac{1}{7}\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{4} \\to  R_{4} - (-\\frac{1}{7})R_{3}\\\\\\begin{bmatrix}1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 0\\end{bmatrix}\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Count the nonzero rows of the reduced matrix.",
+        "ta": "சுருக்கிய அணியின் பூச்சியமற்ற நிரைகளை எண்ணுக.",
+        "math": [
+          "\\operatorname{RREF}(A) = \\begin{bmatrix}1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 0\\end{bmatrix}",
+          "\\text{nonzero rows} = 3",
+          "\\operatorname{rank} A = 3"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.2-q2-iii": {
+    "diagram": null,
+    "planEn": "After clearing the first two columns, the last row has a pivot in the fourth column. A leading entry may skip a column.",
+    "checkEn": "The first, second and fourth columns form a square submatrix with determinant four, confirming rank three.",
+    "planTa": "முதல் இரு நிரல்களைத் துடைத்த பின் கடைசி நிரையின் முன்னுறுப்பு நான்காம் நிரலில் அமையும். முன்னுறுப்பு ஒரு நிரலைத் தாண்டலாம்.",
+    "checkTa": "முதல், இரண்டாம் மற்றும் நான்காம் நிரல்கள் நான்கு அணிக்கோவை கொண்ட சதுரச் சிற்றணியை அமைக்கின்றன. இது தரம் மூன்று என்பதை உறுதி செய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the first pivot to clear entries below it.",
+        "ta": "முதல் முன்னுறுப்பின் கீழுள்ள உறுப்புகளை நீக்குக.",
+        "math": [
+          "\\begin{gathered}R_{1} \\to  R_{1}/(3)\\\\\\begin{bmatrix}1 & -\\frac{8}{3} & \\frac{5}{3} & \\frac{2}{3} \\\\ 2 & -5 & 1 & 4 \\\\ -1 & 2 & 3 & -2\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{2} \\to  R_{2} - (2)R_{1}\\\\\\begin{bmatrix}1 & -\\frac{8}{3} & \\frac{5}{3} & \\frac{2}{3} \\\\ 0 & \\frac{1}{3} & -\\frac{7}{3} & \\frac{8}{3} \\\\ -1 & 2 & 3 & -2\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{3} \\to  R_{3} - (-1)R_{1}\\\\\\begin{bmatrix}1 & -\\frac{8}{3} & \\frac{5}{3} & \\frac{2}{3} \\\\ 0 & \\frac{1}{3} & -\\frac{7}{3} & \\frac{8}{3} \\\\ 0 & -\\frac{2}{3} & \\frac{14}{3} & -\\frac{4}{3}\\end{bmatrix}\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the remaining pivots to finish row reduction.",
+        "ta": "எஞ்சிய முன்னுறுப்புகளைக் கொண்டு நிரைக் குறைப்பை முடிக்கவும்.",
+        "math": [
+          "\\begin{gathered}R_{2} \\to  R_{2}/(\\frac{1}{3})\\\\\\begin{bmatrix}1 & -\\frac{8}{3} & \\frac{5}{3} & \\frac{2}{3} \\\\ 0 & 1 & -7 & 8 \\\\ 0 & -\\frac{2}{3} & \\frac{14}{3} & -\\frac{4}{3}\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{1} \\to  R_{1} - (-\\frac{8}{3})R_{2}\\\\\\begin{bmatrix}1 & 0 & -17 & 22 \\\\ 0 & 1 & -7 & 8 \\\\ 0 & -\\frac{2}{3} & \\frac{14}{3} & -\\frac{4}{3}\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{3} \\to  R_{3} - (-\\frac{2}{3})R_{2}\\\\\\begin{bmatrix}1 & 0 & -17 & 22 \\\\ 0 & 1 & -7 & 8 \\\\ 0 & 0 & 0 & 4\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{3} \\to  R_{3}/(4)\\\\\\begin{bmatrix}1 & 0 & -17 & 22 \\\\ 0 & 1 & -7 & 8 \\\\ 0 & 0 & 0 & 1\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{1} \\to  R_{1} - (22)R_{3}\\\\\\begin{bmatrix}1 & 0 & -17 & 0 \\\\ 0 & 1 & -7 & 8 \\\\ 0 & 0 & 0 & 1\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_{2} \\to  R_{2} - (8)R_{3}\\\\\\begin{bmatrix}1 & 0 & -17 & 0 \\\\ 0 & 1 & -7 & 0 \\\\ 0 & 0 & 0 & 1\\end{bmatrix}\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Count the nonzero rows of the reduced matrix.",
+        "ta": "சுருக்கிய அணியின் பூச்சியமற்ற நிரைகளை எண்ணுக.",
+        "math": [
+          "\\operatorname{RREF}(A) = \\begin{bmatrix}1 & 0 & -17 & 0 \\\\ 0 & 1 & -7 & 0 \\\\ 0 & 0 & 0 & 1\\end{bmatrix}",
+          "\\text{nonzero rows} = 3",
+          "\\operatorname{rank} A = 3"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.2-q3-i": {
+    "diagram": null,
+    "planEn": "Attach the identity on the right. The first pivot is two and the second pivot is one half before scaling.",
+    "checkEn": "The determinant is one. Interchanging the diagonal entries and changing the other signs gives the same inverse.",
+    "planTa": "சமனி அணியை வலப்புறம் இணைக்கவும். முதல் முன்னுறுப்பு இரண்டு. அளவுமாற்றத்திற்கு முன் இரண்டாம் முன்னுறுப்பு ஓர் அரை.",
+    "checkTa": "அணிக்கோவை ஒன்று. மூலைவிட்ட உறுப்புகளை இடமாற்றி, மற்ற இரு உறுப்புகளின் குறிகளை மாற்றினாலும் அதே நேர்மாறு கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Attach the identity and clear below the first pivot.",
+        "ta": "சமனி அணியை இணைத்து முதல் முன்னுறுப்பின் கீழுள்ள உறுப்புகளை நீக்குக.",
+        "math": [
+          "[A | I] = \\left[\\begin{array}{cc|cc}2 & -1 & 1 & 0 \\\\ 5 & -2 & 0 & 1\\end{array}\\right]",
+          "\\begin{gathered}R_{1} \\to  R_{1}/(2)\\\\\\left[\\begin{array}{rr|rr}1 & -\\frac{1}{2} & \\frac{1}{2} & 0 \\\\ 5 & -2 & 0 & 1\\end{array}\\right]\\end{gathered}",
+          "\\begin{gathered}R_{2} \\to  R_{2} - (5)R_{1}\\\\\\left[\\begin{array}{rr|rr}1 & -\\frac{1}{2} & \\frac{1}{2} & 0 \\\\ 0 & \\frac{1}{2} & -\\frac{5}{2} & 1\\end{array}\\right]\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Reduce the left block to the identity.",
+        "ta": "இடப்புறத் தொகுதியைச் சமனி அணியாகச் சுருக்குக.",
+        "math": [
+          "\\begin{gathered}R_{2} \\to  R_{2}/(\\frac{1}{2})\\\\\\left[\\begin{array}{rr|rr}1 & -\\frac{1}{2} & \\frac{1}{2} & 0 \\\\ 0 & 1 & -5 & 2\\end{array}\\right]\\end{gathered}",
+          "\\begin{gathered}R_{1} \\to  R_{1} - (-\\frac{1}{2})R_{2}\\\\\\left[\\begin{array}{rr|rr}1 & 0 & -2 & 1 \\\\ 0 & 1 & -5 & 2\\end{array}\\right]\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Read the inverse from the right block.",
+        "ta": "வலப்புறத் தொகுதியிலிருந்து நேர்மாறு அணியை வாசிக்கவும்.",
+        "math": [
+          "A^{-1} = \\begin{bmatrix}-2 & 1 \\\\ -5 & 2\\end{bmatrix}"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.2-q3-ii": {
+    "diagram": null,
+    "planEn": "The three pivots are all one after elimination. Apply each subtraction to both parts of the augmented matrix.",
+    "checkEn": "The original first row subtracts the second inverse row from the first inverse row. The resulting row is the first row of the identity.",
+    "planTa": "நீக்கலுக்குப் பின் மூன்று முன்னுறுப்புகளும் ஒன்று. ஒவ்வொரு கழித்தலையும் விரிவுபடுத்தப்பட்ட அணியின் இரு பகுதிகளிலும் செய்க.",
+    "checkTa": "மூல அணியின் முதல் நிரையால் பெருக்கும்போது நேர்மாறு அணியின் முதல் நிரையிலிருந்து அதன் இரண்டாம் நிரை கழிக்கப்படுகிறது. கிடைப்பது சமனி அணியின் முதல் நிரை.",
+    "steps": [
+      {
+        "m": 2,
+        "en": "Attach the identity and clear below the first pivot.",
+        "ta": "சமனி அணியை இணைத்து முதல் முன்னுறுப்பின் கீழுள்ள உறுப்புகளை நீக்குக.",
+        "math": [
+          "[A | I] = \\left[\\begin{array}{ccc|ccc}1 & -1 & 0 & 1 & 0 & 0 \\\\ 1 & 0 & -1 & 0 & 1 & 0 \\\\ 6 & -2 & -3 & 0 & 0 & 1\\end{array}\\right]",
+          "\\begin{gathered}R_{2} \\to  R_{2} - (1)R_{1}\\\\\\left[\\begin{array}{rrr|rrr}1 & -1 & 0 & 1 & 0 & 0 \\\\ 0 & 1 & -1 & -1 & 1 & 0 \\\\ 6 & -2 & -3 & 0 & 0 & 1\\end{array}\\right]\\end{gathered}",
+          "\\begin{gathered}R_{3} \\to  R_{3} - (6)R_{1}\\\\\\left[\\begin{array}{rrr|rrr}1 & -1 & 0 & 1 & 0 & 0 \\\\ 0 & 1 & -1 & -1 & 1 & 0 \\\\ 0 & 4 & -3 & -6 & 0 & 1\\end{array}\\right]\\end{gathered}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Reduce the left block to the identity.",
+        "ta": "இடப்புறத் தொகுதியைச் சமனி அணியாகச் சுருக்குக.",
+        "math": [
+          "\\begin{gathered}R_{1} \\to  R_{1} - (-1)R_{2}\\\\\\left[\\begin{array}{rrr|rrr}1 & 0 & -1 & 0 & 1 & 0 \\\\ 0 & 1 & -1 & -1 & 1 & 0 \\\\ 0 & 4 & -3 & -6 & 0 & 1\\end{array}\\right]\\end{gathered}",
+          "\\begin{gathered}R_{3} \\to  R_{3} - (4)R_{2}\\\\\\left[\\begin{array}{rrr|rrr}1 & 0 & -1 & 0 & 1 & 0 \\\\ 0 & 1 & -1 & -1 & 1 & 0 \\\\ 0 & 0 & 1 & -2 & -4 & 1\\end{array}\\right]\\end{gathered}",
+          "\\begin{gathered}R_{1} \\to  R_{1} - (-1)R_{3}\\\\\\left[\\begin{array}{rrr|rrr}1 & 0 & 0 & -2 & -3 & 1 \\\\ 0 & 1 & -1 & -1 & 1 & 0 \\\\ 0 & 0 & 1 & -2 & -4 & 1\\end{array}\\right]\\end{gathered}",
+          "\\begin{gathered}R_{2} \\to  R_{2} - (-1)R_{3}\\\\\\left[\\begin{array}{rrr|rrr}1 & 0 & 0 & -2 & -3 & 1 \\\\ 0 & 1 & 0 & -3 & -3 & 1 \\\\ 0 & 0 & 1 & -2 & -4 & 1\\end{array}\\right]\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Read the inverse from the right block.",
+        "ta": "வலப்புறத் தொகுதியிலிருந்து நேர்மாறு அணியை வாசிக்கவும்.",
+        "math": [
+          "A^{-1} = \\begin{bmatrix}-2 & -3 & 1 \\\\ -3 & -3 & 1 \\\\ -2 & -4 & 1\\end{bmatrix}"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.2-q3-iii": {
+    "diagram": null,
+    "planEn": "The first two pivots are one. The final pivot is minus one before scaling, which changes the sign of the entire third row.",
+    "checkEn": "Multiply the original first row by the first inverse column. The three products sum to one. Checking the other columns gives the complete identity product.",
+    "planTa": "முதல் இரு முன்னுறுப்புகள் ஒன்று. அளவுமாற்றத்திற்கு முன் கடைசி முன்னுறுப்பு எதிர்ம ஒன்று என்பதால் மூன்றாம் நிரை முழுவதன் குறியும் மாறுகிறது.",
+    "checkTa": "மூல முதல் நிரையையும் நேர்மாறு அணியின் முதல் நிரலையும் பெருக்குக. மூன்று பெருக்கல் உறுப்புகளின் கூடுதல் ஒன்று. மற்ற நிரல்களையும் சரிபார்த்தால் முழுச் சமனி அணி கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 2,
+        "en": "Attach the identity and clear below the first pivot.",
+        "ta": "சமனி அணியை இணைத்து முதல் முன்னுறுப்பின் கீழுள்ள உறுப்புகளை நீக்குக.",
+        "math": [
+          "[A | I] = \\left[\\begin{array}{ccc|ccc}1 & 2 & 3 & 1 & 0 & 0 \\\\ 2 & 5 & 3 & 0 & 1 & 0 \\\\ 1 & 0 & 8 & 0 & 0 & 1\\end{array}\\right]",
+          "\\begin{gathered}R_{2} \\to  R_{2} - (2)R_{1}\\\\\\left[\\begin{array}{rrr|rrr}1 & 2 & 3 & 1 & 0 & 0 \\\\ 0 & 1 & -3 & -2 & 1 & 0 \\\\ 1 & 0 & 8 & 0 & 0 & 1\\end{array}\\right]\\end{gathered}",
+          "\\begin{gathered}R_{3} \\to  R_{3} - (1)R_{1}\\\\\\left[\\begin{array}{rrr|rrr}1 & 2 & 3 & 1 & 0 & 0 \\\\ 0 & 1 & -3 & -2 & 1 & 0 \\\\ 0 & -2 & 5 & -1 & 0 & 1\\end{array}\\right]\\end{gathered}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Reduce the left block to the identity.",
+        "ta": "இடப்புறத் தொகுதியைச் சமனி அணியாகச் சுருக்குக.",
+        "math": [
+          "\\begin{gathered}R_{1} \\to  R_{1} - (2)R_{2}\\\\\\left[\\begin{array}{rrr|rrr}1 & 0 & 9 & 5 & -2 & 0 \\\\ 0 & 1 & -3 & -2 & 1 & 0 \\\\ 0 & -2 & 5 & -1 & 0 & 1\\end{array}\\right]\\end{gathered}",
+          "\\begin{gathered}R_{3} \\to  R_{3} - (-2)R_{2}\\\\\\left[\\begin{array}{rrr|rrr}1 & 0 & 9 & 5 & -2 & 0 \\\\ 0 & 1 & -3 & -2 & 1 & 0 \\\\ 0 & 0 & -1 & -5 & 2 & 1\\end{array}\\right]\\end{gathered}",
+          "\\begin{gathered}R_{3} \\to  R_{3}/(-1)\\\\\\left[\\begin{array}{rrr|rrr}1 & 0 & 9 & 5 & -2 & 0 \\\\ 0 & 1 & -3 & -2 & 1 & 0 \\\\ 0 & 0 & 1 & 5 & -2 & -1\\end{array}\\right]\\end{gathered}",
+          "\\begin{gathered}R_{1} \\to  R_{1} - (9)R_{3}\\\\\\left[\\begin{array}{rrr|rrr}1 & 0 & 0 & -40 & 16 & 9 \\\\ 0 & 1 & -3 & -2 & 1 & 0 \\\\ 0 & 0 & 1 & 5 & -2 & -1\\end{array}\\right]\\end{gathered}",
+          "\\begin{gathered}R_{2} \\to  R_{2} - (-3)R_{3}\\\\\\left[\\begin{array}{rrr|rrr}1 & 0 & 0 & -40 & 16 & 9 \\\\ 0 & 1 & 0 & 13 & -5 & -3 \\\\ 0 & 0 & 1 & 5 & -2 & -1\\end{array}\\right]\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Read the inverse from the right block.",
+        "ta": "வலப்புறத் தொகுதியிலிருந்து நேர்மாறு அணியை வாசிக்கவும்.",
+        "math": [
+          "A^{-1} = \\begin{bmatrix}-40 & 16 & 9 \\\\ 13 & -5 & -3 \\\\ 5 & -2 & -1\\end{bmatrix}"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.3-q1-i": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2025",
+      "question": "31",
+      "marks": 3
+    },
+    "planEn": "Write both rows in the order of the two unknowns. The determinant is negative, so dividing the adjoint changes its signs.",
+    "checkEn": "The substituted values give minus two and minus three in the original order.",
+    "planTa": "இரு நிரைகளையும் தெரியாத இரு மாறிகளின் ஒரே வரிசையில் எழுதுக. அணிக்கோவை எதிர்மமாக இருப்பதால் சேர்ப்பு அணியை அதனால் வகுக்கும்போது குறிகள் மாறுகின்றன.",
+    "checkTa": "கிடைத்த மதிப்புகளைப் பிரதியிடும்போது மூல வரிசையில் எதிர்ம இரண்டும் எதிர்ம மூன்றும் கிடைக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the coefficient matrix and constant column.",
+        "ta": "கெழு அணியையும் மாறிலி நிரலையும் எழுதுக.",
+        "math": [
+          "AX = B",
+          "A = \\begin{bmatrix}2 & 5 \\\\ 1 & 2\\end{bmatrix}",
+          "B = \\begin{bmatrix}-2 \\\\ -3\\end{bmatrix}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the determinant and form the inverse from the adjoint.",
+        "ta": "அணிக்கோவையைக் கணக்கிட்டுச் சேர்ப்பு அணியிலிருந்து நேர்மாறு அணியை அமைக்கவும்.",
+        "math": [
+          "\\det A=2\\cdot2-5\\cdot1=-1",
+          "\\lvert A\\rvert  = -1",
+          "X = A^{-1}B",
+          "\\operatorname{adj} A = \\begin{bmatrix}2 & -5 \\\\ -1 & 2\\end{bmatrix}",
+          "A^{-1} = \\begin{bmatrix}-2 & 5 \\\\ 1 & -2\\end{bmatrix}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply by the constant column and read off the unknowns.",
+        "ta": "மாறிலி நிரலால் பெருக்கி மாறிகளின் மதிப்புகளைப் படிக்கவும்.",
+        "math": [
+          "(-2) \\times  (-2) + (5) \\times  (-3) = -11",
+          "(1) \\times  (-2) + (-2) \\times  (-3) = 4",
+          "x = -11, y = 4"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.3-q1-ii": {
+    "diagram": null,
+    "historical": {
+      "session": "June 2025",
+      "question": "31",
+      "marks": 3
+    },
+    "planEn": "The first equation gives a negative coefficient for the second unknown. Keep that sign while building the coefficient matrix.",
+    "checkEn": "The found values make the first equation eight and the second equation minus two.",
+    "planTa": "முதல் சமன்பாட்டில் இரண்டாவது மாறியின் கெழு எதிர்மம். கெழு அணியை அமைக்கும்போது அந்தக் குறியை வைத்துக்கொள்க.",
+    "checkTa": "கிடைத்த மதிப்புகள் முதல் சமன்பாட்டில் எட்டையும் இரண்டாம் சமன்பாட்டில் எதிர்ம இரண்டையும் தருகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the coefficient matrix and constant column.",
+        "ta": "கெழு அணியையும் மாறிலி நிரலையும் எழுதுக.",
+        "math": [
+          "AX = B",
+          "A = \\begin{bmatrix}2 & -1 \\\\ 3 & 2\\end{bmatrix}",
+          "B = \\begin{bmatrix}8 \\\\ -2\\end{bmatrix}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the determinant and form the inverse from the adjoint.",
+        "ta": "அணிக்கோவையைக் கணக்கிட்டுச் சேர்ப்பு அணியிலிருந்து நேர்மாறு அணியை அமைக்கவும்.",
+        "math": [
+          "\\det A=2\\cdot2-(-1)\\cdot3=7",
+          "\\lvert A\\rvert  = 7",
+          "X = A^{-1}B",
+          "\\operatorname{adj} A = \\begin{bmatrix}2 & 1 \\\\ -3 & 2\\end{bmatrix}",
+          "A^{-1} = \\begin{bmatrix}\\frac{2}{7} & \\frac{1}{7} \\\\ -\\frac{3}{7} & \\frac{2}{7}\\end{bmatrix}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply by the constant column and read off the unknowns.",
+        "ta": "மாறிலி நிரலால் பெருக்கி மாறிகளின் மதிப்புகளைப் படிக்கவும்.",
+        "math": [
+          "(\\frac{2}{7}) \\times  (8) + (\\frac{1}{7}) \\times  (-2) = 2",
+          "(-\\frac{3}{7}) \\times  (8) + (\\frac{2}{7}) \\times  (-2) = -4",
+          "x = 2, y = -4"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.3-q1-iii": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2024",
+      "question": "41A",
+      "marks": 5
+    },
+    "planEn": "Keep the coefficient signs by rows and preserve the negative final constant. Compute the determinant before taking the inverse.",
+    "checkEn": "The proposed values give nine, nine and minus one when put back into the three original equations.",
+    "planTa": "கெழுக்களின் குறிகளை நிரைவாரியாகப் பாதுகாத்து, கடைசி எதிர்ம மாறிலியை அப்படியே வைத்துக்கொள்க. நேர்மாறுக்கு முன் அணிக்கோவையைக் கணக்கிடுக.",
+    "checkTa": "கிடைத்த மதிப்புகளை மூல மூன்று சமன்பாடுகளிலும் பிரதியிட ஒன்பது, ஒன்பது, எதிர்ம ஒன்று கிடைக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the coefficient matrix and constant column.",
+        "ta": "கெழு அணியையும் மாறிலி நிரலையும் எழுதுக.",
+        "math": [
+          "AX = B",
+          "A = \\begin{bmatrix}2 & 3 & -1 \\\\ 1 & 1 & 1 \\\\ 3 & -1 & -1\\end{bmatrix}",
+          "B = \\begin{bmatrix}9 \\\\ 9 \\\\ -1\\end{bmatrix}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Verify that the coefficient matrix is invertible.",
+        "ta": "கெழு அணிக்கு நேர்மாறு இருப்பதை உறுதி செய்க.",
+        "math": [
+          "\\det A=2(0)+3(4)+(-1)(-4)=16",
+          "\\lvert A\\rvert  = 16",
+          "X = A^{-1}B"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Compute signed minors, transpose and divide by the determinant.",
+        "ta": "இணைக்காரணிகளைக் கணக்கிட்டு நிரை நிரல் மாற்றி, அணிக்கோவையால் வகுக்கவும்.",
+        "math": [
+          "C_{11} = (-1)^{1+1} \\times  (0) = 0",
+          "C_{12} = (-1)^{1+2} \\times  (-4) = 4",
+          "C_{13} = (-1)^{1+3} \\times  (-4) = -4",
+          "\\operatorname{adj} A = \\begin{bmatrix}0 & 4 & 4 \\\\ 4 & 1 & -3 \\\\ -4 & 11 & -1\\end{bmatrix}",
+          "A^{-1} = \\begin{bmatrix}0 & \\frac{1}{4} & \\frac{1}{4} \\\\ \\frac{1}{4} & \\frac{1}{16} & -\\frac{3}{16} \\\\ -\\frac{1}{4} & \\frac{11}{16} & -\\frac{1}{16}\\end{bmatrix}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply by the constant column and read off the unknowns.",
+        "ta": "மாறிலி நிரலால் பெருக்கி மாறிகளின் மதிப்புகளைப் படிக்கவும்.",
+        "math": [
+          "\\begin{gathered}(0) \\times  (9) + (\\frac{1}{4}) \\times  (9)\\\\ {}+(\\frac{1}{4}) \\times  (-1) = 2\\end{gathered}",
+          "\\begin{gathered}(\\frac{1}{4}) \\times  (9) + (\\frac{1}{16}) \\times  (9)\\\\ {}+(-\\frac{3}{16}) \\times  (-1) = 3\\end{gathered}",
+          "\\begin{gathered}(-\\frac{1}{4}) \\times  (9) + (\\frac{11}{16}) \\times  (9)\\\\ {}+(-\\frac{1}{16}) \\times  (-1) = 4\\end{gathered}",
+          "x = 2, y = 3, z = 4"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.3-q1-iv": {
+    "diagram": null,
+    "planEn": "Move the constants in the first two equations to the right before building the matrix system.",
+    "checkEn": "The negative value of the second unknown gives the original constants two, thirty-one and thirteen after substitution.",
+    "planTa": "அணிச் சமன்பாட்டை அமைப்பதற்கு முன் முதல் இரு சமன்பாடுகளின் மாறிலிகளை வலப்புறம் மாற்றுக.",
+    "checkTa": "இரண்டாம் மாறியின் எதிர்ம மதிப்பையும் சேர்த்துப் பிரதியிட, மூல மாறிலிகளான இரண்டு, முப்பத்தொன்று, பதின்மூன்று கிடைக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the coefficient matrix and constant column.",
+        "ta": "கெழு அணியையும் மாறிலி நிரலையும் எழுதுக.",
+        "math": [
+          "AX = B",
+          "A = \\begin{bmatrix}1 & 1 & 1 \\\\ 6 & -4 & 5 \\\\ 5 & 2 & 2\\end{bmatrix}",
+          "B = \\begin{bmatrix}2 \\\\ 31 \\\\ 13\\end{bmatrix}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Verify that the coefficient matrix is invertible.",
+        "ta": "கெழு அணிக்கு நேர்மாறு இருப்பதை உறுதி செய்க.",
+        "math": [
+          "\\det A=-18+13+32=27",
+          "\\lvert A\\rvert  = 27",
+          "X = A^{-1}B"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Compute signed minors, transpose and divide by the determinant.",
+        "ta": "இணைக்காரணிகளைக் கணக்கிட்டு நிரை நிரல் மாற்றி, அணிக்கோவையால் வகுக்கவும்.",
+        "math": [
+          "C_{11} = (-1)^{1+1} \\times  (-18) = -18",
+          "C_{12} = (-1)^{1+2} \\times  (-13) = 13",
+          "C_{13} = (-1)^{1+3} \\times  (32) = 32",
+          "\\operatorname{adj} A = \\begin{bmatrix}-18 & 0 & 9 \\\\ 13 & -3 & 1 \\\\ 32 & 3 & -10\\end{bmatrix}",
+          "A^{-1} = \\begin{bmatrix}-\\frac{2}{3} & 0 & \\frac{1}{3} \\\\ \\frac{13}{27} & -\\frac{1}{9} & \\frac{1}{27} \\\\ \\frac{32}{27} & \\frac{1}{9} & -\\frac{10}{27}\\end{bmatrix}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply by the constant column and read off the unknowns.",
+        "ta": "மாறிலி நிரலால் பெருக்கி மாறிகளின் மதிப்புகளைப் படிக்கவும்.",
+        "math": [
+          "\\begin{gathered}(-\\frac{2}{3}) \\times  (2) + (0) \\times  (31)\\\\ {}+(\\frac{1}{3}) \\times  (13) = 3\\end{gathered}",
+          "\\begin{gathered}(\\frac{13}{27}) \\times  (2) + (-\\frac{1}{9}) \\times  (31)\\\\ {}+(\\frac{1}{27}) \\times  (13) = -2\\end{gathered}",
+          "\\begin{gathered}(\\frac{32}{27}) \\times  (2) + (\\frac{1}{9}) \\times  (31)\\\\ {}+(-\\frac{10}{27}) \\times  (13) = 1\\end{gathered}",
+          "x = 3, y = -2, z = 1"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.3-q2": {
+    "diagram": null,
+    "planEn": "The second matrix is the coefficient matrix. Both orders of multiplication give four times the identity, so one quarter of the first matrix acts as its inverse.",
+    "checkEn": "Substituting the found values into all three equations gives the original constant column in its original order.",
+    "planTa": "இரண்டாம் அணியே கெழு அணி. இரு வரிசைப் பெருக்கல்களும் நான்கு மடங்கு சமனி அணியைத் தருகின்றன. எனவே முதல் அணியின் கால் மடங்கு அதன் நேர்மாறு.",
+    "checkTa": "கிடைத்த மதிப்புகளை மூன்று சமன்பாடுகளிலும் பிரதியிட்டால் கொடுத்த மாறிலி நிரல் அதே வரிசையில் கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Multiply the first matrix by the second.",
+        "ta": "முதல் அணியை இரண்டாம் அணியால் பெருக்குக.",
+        "math": [
+          "(AB)_{11}=-5+3+6=4",
+          "(AB)_{12}=-5+2+3=0",
+          "AB=4I_3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the reverse-order product independently.",
+        "ta": "எதிர் வரிசைப் பெருக்கலைத் தனியாகக் கணக்கிடுக.",
+        "math": [
+          "(BA)_{11}=-5+7+2=4",
+          "(BA)_{12}=1+1-2=0",
+          "BA=4I_3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the products to read the inverse of the coefficient matrix.",
+        "ta": "பெருக்கல் அணிகளைப் பயன்படுத்திக் கெழு அணியின் நேர்மாறு அணியைக் காண்க.",
+        "math": [
+          "B^{-1}=\\dfrac{A}{4}",
+          "X=B^{-1}\\begin{bmatrix}1\\\\7\\\\2\\end{bmatrix}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Multiply by the constants and state the solution.",
+        "ta": "மாறிலி நிரலால் பெருக்கித் தீர்வை எழுதுக.",
+        "math": [
+          "x = (-5+7+6)/4 = 2",
+          "y = (7+7-10)/4 = 1",
+          "z = (1-7+2)/4 = -1",
+          "(x,y,z)=(2,1,-1)"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.3-q3": {
+    "diagram": null,
+    "planEn": "The annual increment increases the monthly salary by the same amount each year. Count three and nine increments from the starting salary.",
+    "checkEn": "The recorded monthly salaries differ by three thousand six hundred rupees over six increments. That independently gives six hundred rupees per increment.",
+    "planTa": "ஆண்டு ஊதிய உயர்வு ஒவ்வோர் ஆண்டும் மாத ஊதியத்தை ஒரே அளவு அதிகரிக்கிறது. தொடக்க ஊதியத்திலிருந்து மூன்று மற்றும் ஒன்பது உயர்வுகளை எண்ணுக.",
+    "checkTa": "குறிப்பிட்ட இரு மாத ஊதியங்களுக்கும் இடையே ஆறு உயர்வுகள் உள்ளன. ஊதிய வேறுபாடு மூவாயிரத்து அறுநூறு ரூபாய். எனவே ஓர் உயர்வு அறுநூறு ரூபாய்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Model each recorded salary using the initial salary and yearly increment.",
+        "ta": "தொடக்க ஊதியம் மற்றும் ஆண்டு உயர்வைக் கொண்டு கொடுத்த மாத ஊதியங்களைச் சமன்பாடுகளாக எழுதுக.",
+        "math": [
+          "s + 3d = 19800",
+          "s + 9d = 23400"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set up the coefficient matrix and check its determinant.",
+        "ta": "கெழு அணியை அமைத்து அதன் அணிக்கோவையைச் சரிபார்க்கவும்.",
+        "math": [
+          "AX = B",
+          "A = \\begin{bmatrix}1 & 3 \\\\ 1 & 9\\end{bmatrix}",
+          "B = \\begin{bmatrix}19800 \\\\ 23400\\end{bmatrix}",
+          "\\lvert A\\rvert  = 6",
+          "X = A^{-1}B"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the inverse using the adjoint.",
+        "ta": "சேர்ப்பு அணியைப் பயன்படுத்தி நேர்மாறு காண்க.",
+        "math": [
+          "\\operatorname{adj} A = \\begin{bmatrix}9 & -3 \\\\ -1 & 1\\end{bmatrix}",
+          "A^{-1} = \\begin{bmatrix}\\frac{3}{2} & -\\frac{1}{2} \\\\ -\\frac{1}{6} & \\frac{1}{6}\\end{bmatrix}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Multiply and interpret the two amounts in rupees.",
+        "ta": "பெருக்கிக் கிடைத்த இரு அளவுகளையும் ரூபாயில் விளக்குக.",
+        "math": [
+          "\\begin{gathered}(\\frac{3}{2}) \\times  (19800)\\\\ {}+(-\\frac{1}{2}) \\times  (23400) = 18000\\end{gathered}",
+          "\\begin{gathered}(-\\frac{1}{6}) \\times  (19800)\\\\ {}+(\\frac{1}{6}) \\times  (23400) = 600\\end{gathered}",
+          "s=18{,}000,\\qquad d=600"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.3-q4": {
+    "diagram": null,
+    "planEn": "A team taking several days completes the reciprocal fraction of the job per day. Individual work rates add to form the two team rates.",
+    "checkEn": "The two individual rates reproduce one third of a job per day for the first team and one quarter per day for the second team.",
+    "planTa": "பல நாட்கள் எடுத்துக்கொள்ளும் குழு ஒரு நாளில் அந்த நாட்களின் தலைகீழ்ப் பின்னம் அளவு வேலை செய்கிறது. தனிநபர் வேலை வீதங்கள் கூடி குழு வேலை வீதங்களைத் தருகின்றன.",
+    "checkTa": "தனிநபர் வேலை வீதங்களைப் பயன்படுத்தினால் முதல் குழு நாளொன்றுக்கு மூன்றில் ஒரு பங்கையும் இரண்டாம் குழு நான்கில் ஒரு பங்கையும் செய்து முடிக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Express the two team work rates as fractions of one job per day.",
+        "ta": "இரு குழுக்களின் ஒரு நாள் வேலை வீதங்களை முழு வேலையின் பின்னங்களாக எழுதுக.",
+        "math": [
+          "4m + 4w = \\frac{1}{3}",
+          "2m + 5w = \\frac{1}{4}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Build the system and verify it has an invertible coefficient matrix.",
+        "ta": "சமன்பாட்டுத் தொகுப்பை அமைத்துக் கெழு அணிக்கு நேர்மாறு இருப்பதை உறுதி செய்க.",
+        "math": [
+          "AX = B",
+          "A = \\begin{bmatrix}4 & 4 \\\\ 2 & 5\\end{bmatrix}",
+          "B = \\begin{bmatrix}\\frac{1}{3} \\\\ \\frac{1}{4}\\end{bmatrix}",
+          "\\lvert A\\rvert  = 12",
+          "X = A^{-1}B"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the inverse matrix.",
+        "ta": "நேர்மாறு அணியைக் கணக்கிடுக.",
+        "math": [
+          "\\operatorname{adj} A = \\begin{bmatrix}5 & -4 \\\\ -2 & 4\\end{bmatrix}",
+          "A^{-1} = \\begin{bmatrix}\\frac{5}{12} & -\\frac{1}{3} \\\\ -\\frac{1}{6} & \\frac{1}{3}\\end{bmatrix}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Solve for the individual rates and take reciprocals to find the durations.",
+        "ta": "தனிநபர் வேலை வீதங்களைக் கண்டு தலைகீழிகளை எடுத்து நாட்களைக் கணக்கிடுக.",
+        "math": [
+          "(\\frac{5}{12}) \\times  (\\frac{1}{3}) + (-\\frac{1}{3}) \\times  (\\frac{1}{4}) = \\frac{1}{18}",
+          "(-\\frac{1}{6}) \\times  (\\frac{1}{3}) + (\\frac{1}{3}) \\times  (\\frac{1}{4}) = \\frac{1}{36}",
+          "m = \\frac{1}{18}",
+          "w = \\frac{1}{36}",
+          "\\text{one man: }\\frac{1}{m}=18\\text{ days}",
+          "\\text{one woman: }\\frac{1}{w}=36\\text{ days}"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.3-q5": {
+    "diagram": null,
+    "planEn": "Record sales as positive values and purchases as negative values. Keep the same commodity order in all three rows.",
+    "checkEn": "Using the three prices to recompute the transactions gives the recorded net earnings of all three people.",
+    "planTa": "விற்பனையை நேர்மமாகவும் வாங்குதலை எதிர்மமாகவும் எழுதுக. மூன்று நிரைகளிலும் பொருட்களின் வரிசையை ஒரே முறையில் வைத்துக்கொள்க.",
+    "checkTa": "மூன்று விலைகளையும் கொண்டு ஒவ்வொரு பரிவர்த்தனையையும் மீண்டும் கணக்கிட்டால் கொடுக்கப்பட்ட நிகர வருமானங்கள் மூன்றும் கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write one net earnings equation per person.",
+        "ta": "ஒவ்வொருவருக்கும் ஒரு நிகர வருமானச் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "P: 2x - 4y + 5z = 15000",
+          "Q: 3x + y - 2z = 1000",
+          "R: -x + 3y + z = 4000"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set up the coefficient matrix and check that it is invertible.",
+        "ta": "கெழு அணியை அமைத்து அதற்கு நேர்மாறு இருப்பதை உறுதி செய்க.",
+        "math": [
+          "AX = B",
+          "A = \\begin{bmatrix}2 & -4 & 5 \\\\ 3 & 1 & -2 \\\\ -1 & 3 & 1\\end{bmatrix}",
+          "B = \\begin{bmatrix}15000 \\\\ 1000 \\\\ 4000\\end{bmatrix}",
+          "\\lvert A\\rvert  = 68",
+          "X = A^{-1}B"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the signed cofactors and use the adjoint to obtain the inverse.",
+        "ta": "இணைக்காரணிகளைக் கணக்கிட்டுச் சேர்ப்பு அணி வழியாக நேர்மாறு அணியைப் பெறுக.",
+        "math": [
+          "C_{11} = (-1)^{1+1} \\times  (7) = 7",
+          "C_{12} = (-1)^{1+2} \\times  (1) = -1",
+          "C_{13} = (-1)^{1+3} \\times  (10) = 10",
+          "\\operatorname{adj} A = \\begin{bmatrix}7 & 19 & 3 \\\\ -1 & 7 & 19 \\\\ 10 & -2 & 14\\end{bmatrix}",
+          "A^{-1} = \\begin{bmatrix}\\frac{7}{68} & \\frac{19}{68} & \\frac{3}{68} \\\\ -\\frac{1}{68} & \\frac{7}{68} & \\frac{19}{68} \\\\ \\frac{5}{34} & -\\frac{1}{34} & \\frac{7}{34}\\end{bmatrix}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Multiply by the earnings column to obtain the three unit prices.",
+        "ta": "வருமான நிரலால் பெருக்கி மூன்று ஓரலகு விலைகளையும் பெறுக.",
+        "math": [
+          "\\begin{gathered}(\\frac{7}{68}) \\times  (15000) + (\\frac{19}{68}) \\times  (1000)\\\\ {}+(\\frac{3}{68}) \\times  (4000) = 2000\\end{gathered}",
+          "\\begin{gathered}(-\\frac{1}{68}) \\times  (15000) + (\\frac{7}{68}) \\times  (1000)\\\\ {}+(\\frac{19}{68}) \\times  (4000) = 1000\\end{gathered}",
+          "\\begin{gathered}(\\frac{5}{34}) \\times  (15000) + (-\\frac{1}{34}) \\times  (1000)\\\\ {}+(\\frac{7}{34}) \\times  (4000) = 3000\\end{gathered}",
+          "(x,y,z)=(2{,}000,1{,}000,3{,}000)"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.3-q1-i": {
+    "diagram": null,
+    "planEn": "Let L and R denote the left and right sides. The order of the three terms is the same on both sides. Only their grouping changes.",
+    "checkEn": "The real parts add to «1+0+5=6» and the imaginary coefficients add to «-3-4+0=-7» under either grouping.",
+    "planTa": "L, R முறையே இடப்பக்கத்தையும் வலப்பக்கத்தையும் குறிக்கட்டும். இரு பக்கங்களிலும் மூன்று உறுப்புகளின் வரிசை ஒன்றே. அவற்றைத் தொகுக்கும் முறை மட்டுமே மாறுகிறது.",
+    "checkTa": "இரு தொகுப்பு முறைகளிலும் மெய்ப்பகுதிகளைக் கூட்டினால் «1+0+5=6», கற்பனைப் பகுதிகளின் கெழுக்களைக் கூட்டினால் «-3-4+0=-7» கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "On the left, add the first two numbers and then the third.",
+        "ta": "இடப்பக்கத்தில் முதல் இரு எண்களைக் கூட்டிப் பின் மூன்றாம் எண்ணைக் கூட்டுக.",
+        "math": [
+          "z_1+z_2=(1-3i)-4i=1-7i",
+          "L=(1-7i)+5=6-7i"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "On the right, add the last two numbers first and compare the results.",
+        "ta": "வலப்பக்கத்தில் இறுதி இரு எண்களை முதலில் கூட்டி, இரு விடைகளையும் ஒப்பிடுக.",
+        "math": [
+          "z_2+z_3=-4i+5=5-4i",
+          "R=(1-3i)+(5-4i)=6-7i=L"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.3-q1-ii": {
+    "diagram": null,
+    "planEn": "Let L and R denote the left and right sides. Evaluate the product in parentheses first on each side.",
+    "checkEn": "The sign in the first product comes from «(-3i)(-4i)=12i^2=-12». Multiplying its real part by five agrees with the real part on the other side.",
+    "planTa": "L, R முறையே இடப்பக்கத்தையும் வலப்பக்கத்தையும் குறிக்கட்டும். ஒவ்வொரு பக்கத்திலும் அடைப்புக்குறிக்குள் உள்ள பெருக்கலை முதலில் செய்க.",
+    "checkTa": "முதல் பெருக்கற்பலனின் குறி «(-3i)(-4i)=12i^2=-12» என்பதிலிருந்து கிடைக்கிறது. அதன் மெய்ப்பகுதியை ஐந்தால் பெருக்கினால் மறுபக்கத்தின் மெய்ப்பகுதியே கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Multiply the first two numbers, then multiply their product by five.",
+        "ta": "முதல் இரு எண்களைப் பெருக்கி, அவற்றின் பெருக்கற்பலனை ஐந்தால் பெருக்குக.",
+        "math": [
+          "i^2=-1",
+          "z_1z_2=(1-3i)(-4i)",
+          "z_1z_2=-4i+12i^2=-12-4i",
+          "L=5(-12-4i)=-60-20i"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply the last two numbers first, then complete and compare the products.",
+        "ta": "இறுதி இரு எண்களை முதலில் பெருக்குக. பின்னர் இரு பக்கங்களின் பெருக்கற்பலன்களையும் ஒப்பிடுக.",
+        "math": [
+          "z_2z_3=(-4i)5=-20i",
+          "R=(1-3i)(-20i)",
+          "R=-20i+60i^2=-60-20i=L"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.3-q2-i": {
+    "diagram": null,
+    "planEn": "Let L and R denote the left and right sides. The left side takes the sum first. The right side scales the addends separately.",
+    "checkEn": "The imaginary coefficient gives the same arithmetic in both orders because «3(-7+4)=-21+12=-9». In each order only the term with real part five contributes to the real part.",
+    "planTa": "L, R முறையே இடப்பக்கத்தையும் வலப்பக்கத்தையும் குறிக்கட்டும். இடப்பக்கத்தில் முதலில் கூட்டுக. வலப்பக்கத்தில் கூட்டப்பட வேண்டிய எண்களைத் தனித்தனியே பெருக்குக.",
+    "checkTa": "«3(-7+4)=-21+12=-9» என்பதால் இரு முறைகளிலும் கற்பனைப் பகுதியின் கெழு ஒன்றே. இரு முறைகளிலும் மெய்ப்பகுதி ஐந்து கொண்ட உறுப்பு மட்டுமே மெய்ப்பகுதிக்குப் பங்களிக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Add the last two numbers before multiplying by three.",
+        "ta": "இறுதி இரு எண்களையும் கூட்டிப் பின் மூன்றால் பெருக்குக.",
+        "math": [
+          "z_2+z_3=-7i+(5+4i)=5-3i",
+          "L=3(5-3i)=15-9i"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply each addend by three, add the products and compare.",
+        "ta": "கூட்டப்பட வேண்டிய ஒவ்வோர் எண்ணையும் மூன்றால் பெருக்குக. பெருக்கற்பலன்களைக் கூட்டி ஒப்பிடுக.",
+        "math": [
+          "z_1z_2=-21i,\\quad z_1z_3=15+12i",
+          "R=-21i+(15+12i)=15-9i=L"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.3-q2-ii": {
+    "diagram": null,
+    "planEn": "Let L and R denote the left and right sides. On the left, expand the binomial product. On the right, multiply each term separately by the third number.",
+    "checkEn": "The real part comes from «3\\cdot5-(-7)\\cdot4=43» and the imaginary coefficient comes from «3\\cdot4+(-7)\\cdot5=-23». Collecting these parts checks the two products.",
+    "planTa": "L, R முறையே இடப்பக்கத்தையும் வலப்பக்கத்தையும் குறிக்கட்டும். இடப்பக்கத்தின் ஈருறுப்புப் பெருக்கலை விரிக்கவும். வலப்பக்கத்தில் ஒவ்வோர் உறுப்பையும் மூன்றாம் எண்ணால் தனித்தனியே பெருக்குக.",
+    "checkTa": "மெய்ப்பகுதி «3\\cdot5-(-7)\\cdot4=43» என்பதிலிருந்தும் கற்பனைப் பகுதியின் கெழு «3\\cdot4+(-7)\\cdot5=-23» என்பதிலிருந்தும் கிடைக்கின்றன. இப்பகுதிகளைத் தொகுத்துப் பெருக்கலைச் சரிபார்க்கலாம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Add the first two numbers and multiply the sum by the third.",
+        "ta": "முதல் இரு எண்களைக் கூட்டி, அந்தக் கூடுதலை மூன்றாம் எண்ணால் பெருக்குக.",
+        "math": [
+          "z_1+z_2=3-7i",
+          "L=(3-7i)(5+4i)",
+          "L=15+12i-35i-28i^2",
+          "L=15+28+(12-35)i=43-23i"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the two products on the right and add them to compare.",
+        "ta": "வலப்பக்கத்தின் இரு பெருக்கற்பலன்களைக் கண்டு, அவற்றின் கூடுதலை இடப்பக்கத்துடன் ஒப்பிடுக.",
+        "math": [
+          "z_1z_3=3(5+4i)=15+12i",
+          "z_2z_3=(-7i)(5+4i)=28-35i",
+          "R=(15+12i)+(28-35i)",
+          "R=43-23i=L"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.3-q3": {
+    "diagram": null,
+    "planEn": "An additive inverse reverses the signs of both components. For a nonzero complex number, multiply its reciprocal’s numerator and denominator by the conjugate to obtain a positive real denominator.",
+    "checkEn": "Adding each number to its negative gives zero. Multiplying each number by its stated reciprocal gives «\\frac{4+25}{29}=\\frac{9+16}{25}=\\frac{1+1}{2}=1».",
+    "planTa": "கூட்டல் நேர்மாறு இரு பகுதிகளின் குறிகளையும் மாற்றுகிறது. பூச்சியமற்ற கலப்பெண்ணின் தலைகீழியில், தொகுதியையும் பகுதியையும் இணைக் கலப்பெண்ணால் பெருக்கினால் மிகை மெய்யெண் பகுதி கிடைக்கும்.",
+    "checkTa": "ஒவ்வோர் எண்ணையும் அதன் எதிரெண்ணுடன் கூட்டினால் பூச்சியம். ஒவ்வோர் எண்ணையும் அதன் தலைகீழியால் பெருக்கினால் «\\frac{4+25}{29}=\\frac{9+16}{25}=\\frac{1+1}{2}=1» கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the two inverse rules and apply them to the first number.",
+        "ta": "இரு நேர்மாறு விதிகளையும் பயன்படுத்தி முதல் எண்ணின் நேர்மாறுகளைக் காண்க.",
+        "math": [
+          "z+(-z)=0",
+          "(x+iy)(x-iy)=x^2+y^2",
+          "x^2+y^2>0",
+          "(x+iy)^{-1}=\\frac{x-iy}{x^2+y^2}",
+          "-z_1=-2-5i",
+          "z_1^{-1}=\\frac{2-5i}{2^2+5^2}=\\frac{2-5i}{29}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the inverses of the second number, which has two negative components.",
+        "ta": "இரு பகுதிகளும் குறையாக உள்ள இரண்டாம் எண்ணின் நேர்மாறுகளைக் காண்க.",
+        "math": [
+          "-z_2=3+4i",
+          "z_2^{-1}=\\frac{-3+4i}{(-3)^2+(-4)^2}=\\frac{-3+4i}{25}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the inverses of the third number using its two unit components.",
+        "ta": "இரு பகுதிகளும் ஒன்று என்ற மதிப்புள்ள மூன்றாம் எண்ணின் நேர்மாறுகளைக் காண்க.",
+        "math": [
+          "-z_3=-1-i",
+          "z_3^{-1}=\\frac{1-i}{1^2+1^2}=\\frac{1-i}{2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.1-q1": {
+    "diagram": null,
+    "planEn": "Use the original side length as the unknown. Calculate the volume difference between the new cuboid and the original cube.",
+    "checkEn": "The original volume is eight cubic units. The new volume is sixty cubic units, so the increase is fifty-two cubic units.",
+    "planTa": "கனச் சதுரத்தின் பழைய பக்க நீளத்தை அறிய வேண்டிய மாறியாகக் கொள்க. புதிய கனச் செவ்வகத்தின் கொள்ளளவிலிருந்து பழைய கனச் சதுரத்தின் கொள்ளளவைக் கழிக்கவும்.",
+    "checkTa": "பழைய கொள்ளளவு எட்டு கன அலகுகள். புதிய கொள்ளளவு அறுபது கன அலகுகள். எனவே அதிகரிப்பு ஐம்பத்திரண்டு கன அலகுகள்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let x be the positive original side length. Model the increase in volume.",
+        "ta": "பழைய பக்கத்தின் நேர்ம நீளம் x என்க. கொள்ளளவு அதிகரிப்பைச் சமன்பாடாக எழுதுக.",
+        "math": [
+          "(x+1)(x+2)(x+3)-x^3=52"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Expand, simplify, and factor the quadratic equation.",
+        "ta": "விரித்து சுருக்கி, இருபடிச் சமன்பாட்டைக் காரணிப்படுத்துக.",
+        "math": [
+          "6x^2+11x-46=0",
+          "(x-2)(6x+23)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the positive root. Multiply the three new dimensions to find the volume in cubic units.",
+        "ta": "நேர்ம மூலத்தைப் பயன்படுத்துக. மூன்று புதிய பரிமாணங்களைப் பெருக்கிக் கொள்ளளவைக் கன அலகுகளில் காண்க.",
+        "math": [
+          "x=2>0",
+          "3\\cdot4\\cdot5=60"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.1-q10": {
+    "diagram": null,
+    "planEn": "Use the part remaining upright as the unknown height. The two lengths add to the original height.",
+    "checkEn": "The polynomial is continuous and strictly increasing over the possible heights. Its values at two and three have opposite signs, so exactly one height satisfies it.",
+    "planTa": "நிற்கும் பகுதியின் உயரத்தை அறிய வேண்டிய மாறியாகக் கொள்க. இரு பகுதிகளின் நீளங்களின் கூடுதல் மரத்தின் பழைய உயரமாகும்.",
+    "checkTa": "இயலக்கூடிய உயர இடைவெளியில் பல்லுறுப்புக்கோவை தொடர்ச்சியாகவும் கண்டிப்பாக அதிகரிப்பதாகவும் உள்ளது. இரண்டு மற்றும் மூன்றில் அதன் மதிப்புகள் எதிர்க்குறிகளைக் கொண்டுள்ளன. எனவே ஒரே ஓர் உயரம் மாதிரியை நிறைவு செய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let x be the standing height in metres. Express the length of the broken part.",
+        "ta": "நிற்கும் பகுதியின் உயரம் x மீட்டர் என்க. முறிந்த பகுதியின் நீளத்தை எழுதுக.",
+        "math": [
+          "12-x",
+          "0<x<12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the cube-root condition and cube both sides.",
+        "ta": "கனமூல நிபந்தனையைச் சமன்பாடாக எழுதி இருபுறத்தையும் கனப்படுத்துக.",
+        "math": [
+          "x=\\sqrt[3]{12-x}",
+          "x^3=12-x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Arrange the equation to give the required model.",
+        "ta": "உறுப்புகளை ஒழுங்குபடுத்தித் தேவையான கணித மாதிரியைப் பெறுக.",
+        "math": [
+          "x^3+x-12=0",
+          "0<x<12"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.1-q2-i": {
+    "diagram": null,
+    "planEn": "A linear factor vanishes at its associated root. Multiply one factor for each root, counting repetitions.",
+    "checkEn": "Each stated root makes the factored polynomial zero, with the stated multiplicity.",
+    "planTa": "ஒவ்வொரு நேரியல் காரணியும் அதற்குரிய மூலத்தில் பூச்சியமாகும். மீண்டும் வரும் மூலங்களையும் சேர்த்து, ஒவ்வொரு மூலத்திற்கும் ஒரு காரணியை எடுத்துப் பெருக்குக.",
+    "checkTa": "கொடுக்கப்பட்ட ஒவ்வொரு மூலமும் அதற்குரிய எண்ணிக்கையுடன் காரணிப்படுத்திய கோவையைப் பூச்சியமாக்குகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write one factor for each prescribed root.",
+        "ta": "கொடுத்த ஒவ்வொரு மூலத்திற்கும் ஒரு காரணியை எழுதுக.",
+        "math": [
+          "(x-1)(x-2)(x-3)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Expand the product to obtain the required cubic equation.",
+        "ta": "பெருக்கலை விரித்து தேவையான முப்படிச் சமன்பாட்டைப் பெறுக.",
+        "math": [
+          "x^3-6x^2+11x-6=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.1-q2-ii": {
+    "diagram": null,
+    "planEn": "A linear factor vanishes at its associated root. Multiply one factor for each root, counting repetitions.",
+    "checkEn": "Each stated root makes the factored polynomial zero, with the stated multiplicity.",
+    "planTa": "ஒவ்வொரு நேரியல் காரணியும் அதற்குரிய மூலத்தில் பூச்சியமாகும். மீண்டும் வரும் மூலங்களையும் சேர்த்து, ஒவ்வொரு மூலத்திற்கும் ஒரு காரணியை எடுத்துப் பெருக்குக.",
+    "checkTa": "கொடுக்கப்பட்ட ஒவ்வொரு மூலமும் அதற்குரிய எண்ணிக்கையுடன் காரணிப்படுத்திய கோவையைப் பூச்சியமாக்குகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Include the factor for the repeated root twice.",
+        "ta": "இரட்டை மூலத்திற்குரிய காரணியை இருமுறை சேர்க்கவும்.",
+        "math": [
+          "(x-1)^2(x+2)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Expand the product to obtain the required cubic equation.",
+        "ta": "பெருக்கலை விரித்து தேவையான முப்படிச் சமன்பாட்டைப் பெறுக.",
+        "math": [
+          "x^3-3x+2=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.1-q2-iii": {
+    "diagram": null,
+    "planEn": "A linear factor vanishes at its associated root. Multiply one factor for each root, counting repetitions.",
+    "checkEn": "Each stated root makes the factored polynomial zero, with the stated multiplicity.",
+    "planTa": "ஒவ்வொரு நேரியல் காரணியும் அதற்குரிய மூலத்தில் பூச்சியமாகும். மீண்டும் வரும் மூலங்களையும் சேர்த்து, ஒவ்வொரு மூலத்திற்கும் ஒரு காரணியை எடுத்துப் பெருக்குக.",
+    "checkTa": "கொடுக்கப்பட்ட ஒவ்வொரு மூலமும் அதற்குரிய எண்ணிக்கையுடன் காரணிப்படுத்திய கோவையைப் பூச்சியமாக்குகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Double the factor for the fractional root to clear its denominator.",
+        "ta": "பின்ன மூலத்திற்குரிய காரணியை இருமடங்காக்கி அதன் பகுதியை நீக்குக.",
+        "math": [
+          "(x-2)(2x-1)(x-1)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Expand the product to obtain the required cubic equation.",
+        "ta": "பெருக்கலை விரித்து தேவையான முப்படிச் சமன்பாட்டைப் பெறுக.",
+        "math": [
+          "2x^3-7x^2+7x-2=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.1-q3-i": {
+    "diagram": null,
+    "planEn": "The input to the old polynomial must be half the new root.",
+    "checkEn": "Substituting twice any old root into the new equation makes its argument in the original polynomial equal to that old root.",
+    "planTa": "புதிய மூலத்தின் பாதியைப் பழைய பல்லுறுப்புக்கோவையில் பிரதியிட வேண்டும்.",
+    "checkTa": "பழைய மூலம் ஒன்றின் இருமடங்கைப் புதிய சமன்பாட்டில் பிரதியிட்டால், பழைய பல்லுறுப்புக்கோவையின் உள்ளீடாக அந்தப் பழைய மூலமே கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Replace the old variable by half of x.",
+        "ta": "பழைய மாறிக்குப் பதிலாக x-இன் பாதியைப் பிரதியிடுக.",
+        "math": [
+          "\\begin{aligned} &\\left(\\dfrac{x}{2}\\right)^3+2\\left(\\dfrac{x}{2}\\right)^2 \\\\ &\\quad+3\\left(\\dfrac{x}{2}\\right)+4=0 \\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply the entire equation by eight and simplify.",
+        "ta": "முழுச் சமன்பாட்டையும் எட்டால் பெருக்கிச் சுருக்குக.",
+        "math": [
+          "x^3+4x^2+12x+32=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.1-q3-ii": {
+    "diagram": null,
+    "planEn": "Every original root is nonzero. A reciprocal of an original root is therefore defined.",
+    "checkEn": "The constant term of the new equation is one. Zero was excluded before multiplying by the cube of the variable and remains excluded.",
+    "planTa": "பழைய மூலங்கள் அனைத்தும் பூச்சியமற்றவை. எனவே ஒவ்வொரு பழைய மூலத்தின் தலைகீழியும் வரையறுக்கப்படுகிறது.",
+    "checkTa": "புதிய சமன்பாட்டின் மாறிலி உறுப்பு ஒன்று. மாறியின் கனத்தால் பெருக்கும் முன்னரே பூச்சியம் விலக்கப்பட்டது. புதிய சமன்பாட்டிலும் பூச்சியம் மூலமாகாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Evaluate the old polynomial at zero.",
+        "ta": "பூச்சியத்தில் பழைய பல்லுறுப்புக்கோவையின் மதிப்பைக் காண்க.",
+        "math": [
+          "P(0)=4\\ne0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the reciprocal of x into the original equation.",
+        "ta": "பழைய சமன்பாட்டில் x-இன் தலைகீழியைப் பிரதியிடுக.",
+        "math": [
+          "\\dfrac{1}{x^3}+\\dfrac{2}{x^2}+\\dfrac{3}{x}+4=0",
+          "x\\ne0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply by the cube of x and arrange the terms in descending powers.",
+        "ta": "x-இன் கனத்தால் பெருக்கி உறுப்புகளை இறங்குபடி வரிசையில் எழுதுக.",
+        "math": [
+          "4x^3+3x^2+2x+1=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.1-q3-iii": {
+    "diagram": null,
+    "planEn": "Substituting the negative of the new variable recovers the old root at every new zero.",
+    "checkEn": "Odd powers change sign. Even powers keep their sign. Multiplying both sides by negative one gives an equation with the same roots.",
+    "planTa": "புதிய மாறியின் எதிரெண்ணைப் பிரதியிடும்போது, ஒவ்வொரு புதிய மூலத்திலும் பழைய மூலம் மீண்டும் கிடைக்கும்.",
+    "checkTa": "ஒற்றைப்படி அடுக்குகளின் குறி மாறும். இரட்டைப்படி அடுக்குகளின் குறி மாறாது. இருபுறத்தையும் எதிர் ஒன்றால் பெருக்கினால் மூலங்கள் மாறாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute the negative of x into the original equation.",
+        "ta": "பழைய சமன்பாட்டில் x-இன் எதிரெண்ணைப் பிரதியிடுக.",
+        "math": [
+          "(-x)^3+2(-x)^2+3(-x)+4=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Simplify and multiply both sides by negative one.",
+        "ta": "சுருக்கி இருபுறத்தையும் எதிர் ஒன்றால் பெருக்குக.",
+        "math": [
+          "x^3-2x^2+3x-4=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.1-q4": {
+    "diagram": null,
+    "planEn": "The product of the roots of a cubic is the negative of the constant term divided by the leading coefficient. Use the given pair product to obtain the remaining root.",
+    "checkEn": "The two roots other than two have product one. Multiplying the three factors reproduces the given polynomial.",
+    "planTa": "முப்படிச் சமன்பாட்டின் மூலங்களின் பெருக்கல், மாறிலி உறுப்பின் எதிரெண்ணை முதன்மைக் கெழுவால் வகுத்துக் கிடைப்பதாகும். கொடுத்த இரு மூலங்களின் பெருக்கலைக் கொண்டு மூன்றாவது மூலத்தைக் காண்க.",
+    "checkTa": "இரண்டைத் தவிர மற்ற இரு மூலங்களின் பெருக்கல் ஒன்று. மூன்று காரணிகளையும் பெருக்கினால் கொடுத்த பல்லுறுப்புக்கோவை கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Calculate the product of all three roots. Use the given product of one to identify the third root.",
+        "ta": "மூன்று மூலங்களின் பெருக்கலைக் காண்க. கொடுத்த இரு மூலங்களின் பெருக்கல் ஒன்றைப் பயன்படுத்தி மூன்றாவது மூலத்தைக் காண்க.",
+        "math": [
+          "-\\dfrac{-6}{3}=2",
+          "x=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide out the factor for the third root.",
+        "ta": "மூன்றாவது மூலத்திற்குரிய காரணியால் வகுக்கவும்.",
+        "math": [
+          "\\begin{aligned} &3x^3-16x^2+23x-6 \\\\ &=(x-2)(3x^2-10x+3)\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Factor the quotient and write all three roots.",
+        "ta": "ஈவைக் காரணிப்படுத்தி மூன்று மூலங்களையும் எழுதுக.",
+        "math": [
+          "3x^2-10x+3=(3x-1)(x-3)",
+          "x=\\dfrac13,\\ 2,\\ 3"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.1-q5": {
+    "diagram": null,
+    "planEn": "Use the coefficients of the two highest powers below the leading term. They give the sum of the roots and the sum of the products of distinct pairs.",
+    "checkEn": "Squaring a sum counts each pair product twice. Subtract those products to leave the four squares.",
+    "planTa": "முதன்மை உறுப்பிற்கு அடுத்த இரு அடுக்குகளின் கெழுக்களைப் பயன்படுத்துக. அவை மூலங்களின் கூடுதலையும் வெவ்வேறு இரு மூலங்களின் பெருக்கல்களது கூடுதலையும் தருகின்றன.",
+    "checkTa": "மூலங்களின் கூடுதலை வர்க்கப்படுத்தும்போது ஒவ்வோர் இரு மூலப் பெருக்கலும் இருமுறை வரும். அவற்றைக் கழித்தால் நான்கு வர்க்கங்கள் மட்டும் இருக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the root sum and the sum of pair products from the coefficients.",
+        "ta": "மூலங்களின் கூடுதலையும் இரு மூலப் பெருக்கல்களின் கூடுதலையும் கெழுக்களிலிருந்து காண்க.",
+        "math": [
+          "S_1=-\\dfrac{-8}{2}=4",
+          "S_2=\\dfrac{6}{2}=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Square the root sum and subtract twice the sum of pair products.",
+        "ta": "மூலங்களின் கூடுதலை வர்க்கப்படுத்தி, இரு மூலப் பெருக்கல்களின் கூடுதலின் இருமடங்கைக் கழிக்கவும்.",
+        "math": [
+          "\\sum_{i=1}^{4}r_i^2=S_1^2-2S_2=10"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.1-q6": {
+    "diagram": null,
+    "planEn": "Express the ratio roots as multiples of the same number. Use the sum of all roots to express the third root in terms of that number.",
+    "checkEn": "The three proposed roots have the required ratio and reproduce the original polynomial when their factors are multiplied.",
+    "planTa": "விகிதத்தில் உள்ள இரு மூலங்களையும் ஒரே எண்ணின் மடங்குகளாக எழுதுக. எல்லா மூலங்களின் கூடுதலைக் கொண்டு மூன்றாவது மூலத்தை அந்த எண்ணின் வழியாக எழுதுக.",
+    "checkTa": "கிடைத்த மூன்று மூலங்கள் கொடுத்த விகிதத்தை நிறைவு செய்கின்றன. அவற்றின் காரணிகளைப் பெருக்கினால் பழைய பல்லுறுப்புக்கோவை கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let the ratio roots be three times t and twice t. Use the sum of roots to express the third.",
+        "ta": "விகிதத்தில் உள்ள மூலங்களை t-இன் மும்மடங்கு, இருமடங்கு என்க. மூலங்களின் கூடுதலைக் கொண்டு மூன்றாவது மூலத்தை எழுதுக.",
+        "math": [
+          "3t+2t+r=9",
+          "r=9-5t"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the sum of pair products to obtain a quadratic in t.",
+        "ta": "இரு மூலப் பெருக்கல்களின் கூடுதலைப் பயன்படுத்தி t-இல் ஓர் இருபடிச் சமன்பாட்டைப் பெறுக.",
+        "math": [
+          "6t^2+5t(9-5t)=14",
+          "19t^2-45t+14=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the product of the three roots to obtain a second equation in t.",
+        "ta": "மூன்று மூலங்களின் பெருக்கலைப் பயன்படுத்தி t-இல் மற்றொரு சமன்பாட்டைப் பெறுக.",
+        "math": [
+          "6t^2(9-5t)=-24",
+          "5t^3-9t^2-4=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Factor both equations. The only common value of t is two.",
+        "ta": "இரு சமன்பாடுகளையும் காரணிப்படுத்துக. இரண்டும் நிறைவேறும் ஒரே மதிப்பு இரண்டு.",
+        "math": [
+          "(t-2)(19t-7)=0",
+          "(t-2)(5t^2+t+2)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute two into the three expressions for the roots.",
+        "ta": "மூலங்களுக்கான மூன்று கோவைகளிலும் t-க்குப் பதிலாக இரண்டைப் பிரதியிடுக.",
+        "math": [
+          "x=-1,\\ 4,\\ 6"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.1-q7": {
+    "diagram": null,
+    "planEn": "Use the product of the roots as the common denominator. The cubic and the displayed sum require a nonzero leading coefficient and a nonzero constant term.",
+    "checkEn": "A zero constant term would give a zero root, leaving at least one original denominator zero.",
+    "planTa": "மூலங்களின் பெருக்கலைப் பொதுப் பகுதியாகப் பயன்படுத்துக. முப்படிச் சமன்பாட்டின் முதன்மைக் கெழுவும், கொடுத்த கூடுதல் வரையறுக்கப்பட மாறிலி உறுப்பும் பூச்சியமற்றவையாக வேண்டும்.",
+    "checkTa": "மாறிலி உறுப்பு பூச்சியமெனில் ஒரு மூலம் பூச்சியமாகும். அப்போது கொடுத்த பின்னங்களின் பகுதிகளில் குறைந்தது ஒன்று பூச்சியமாகும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Put the three fractions over the common denominator.",
+        "ta": "மூன்று பின்னங்களையும் ஒரே பகுதிக்கு மாற்றுக.",
+        "math": [
+          "\\sum\\dfrac{\\alpha}{\\beta\\gamma}=\\dfrac{\\alpha^2+\\beta^2+\\gamma^2}{\\alpha\\beta\\gamma}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the sum and pairwise products to compute the numerator. Use the constant term for the denominator.",
+        "ta": "மூலங்களின் கூடுதலையும் இரு மூலப் பெருக்கல்களின் கூடுதலையும் கொண்டு தொகுதியைக் காண்க. பகுதிக்கு மாறிலி உறுப்பைப் பயன்படுத்துக.",
+        "math": [
+          "\\alpha^2+\\beta^2+\\gamma^2=\\dfrac{b^2}{a^2}-\\dfrac{2c}{a}",
+          "\\alpha\\beta\\gamma=-\\dfrac da"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide and simplify in terms of the coefficients.",
+        "ta": "வகுத்து கெழுக்களின் வழியாகச் சுருக்குக.",
+        "math": [
+          "\\sum\\dfrac{\\alpha}{\\beta\\gamma}=\\dfrac{2ac-b^2}{ad}",
+          "a\\ne0,\\quad d\\ne0"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.1-q8": {
+    "diagram": null,
+    "planEn": "Use the cubic coefficient and constant term of the quartic to find the two prescribed new roots.",
+    "checkEn": "Each prescribed root makes one factor zero. The resulting quadratic has integer coefficients.",
+    "planTa": "நான்காம்படிச் சமன்பாட்டின் முப்படி உறுப்பின் கெழுவையும் மாறிலி உறுப்பையும் கொண்டு கேட்ட இரு புதிய மூலங்களைக் காண்க.",
+    "checkTa": "கேட்ட ஒவ்வொரு மூலமும் அதற்குரிய காரணியைப் பூச்சியமாக்குகிறது. கிடைத்த இருபடிச் சமன்பாட்டின் கெழுக்கள் முழு எண்கள்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the original root sum and product from the quartic coefficients.",
+        "ta": "நான்காம்படிச் சமன்பாட்டின் கெழுக்களிலிருந்து மூலங்களின் கூடுதலையும் பெருக்கலையும் காண்க.",
+        "math": [
+          "\\alpha+\\beta+\\gamma+\\delta=-\\dfrac52",
+          "\\alpha\\beta\\gamma\\delta=\\dfrac82=4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write a factor for each new root. Clear the denominator in the first factor.",
+        "ta": "ஒவ்வொரு புதிய மூலத்திற்கும் ஒரு காரணியை எழுதுக. முதல் காரணியின் பகுதியை நீக்குக.",
+        "math": [
+          "(2x+5)(x-4)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Expand to obtain the quadratic with integer coefficients.",
+        "ta": "விரித்து முழு எண் கெழுக்கள் கொண்ட இருபடிச் சமன்பாட்டைப் பெறுக.",
+        "math": [
+          "2x^2-3x-20=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.1-q9": {
+    "diagram": null,
+    "planEn": "Substitute a common root into both equations. Direct subtraction and a second elimination give the two formulas on their respective domains.",
+    "checkEn": "Distinct quadratics with a common root have different linear coefficients. If the constants differ, the common root is nonzero and both formulas apply. Identical equations share every root.",
+    "planTa": "பொது மூலத்தை இரு சமன்பாடுகளிலும் பிரதியிடுக. நேரடியாகக் கழித்தும் மற்றோர் உறுப்பை நீக்கியும், உரிய வரையறைப் பகுதிகளில் இரு கோவைகளையும் பெறலாம்.",
+    "checkTa": "பொது மூலம் கொண்ட வெவ்வேறு இருபடிச் சமன்பாடுகளின் நேரியல் கெழுக்கள் வேறுபடும். மாறிலி உறுப்புகள் வேறுபட்டால் பொது மூலம் பூச்சியமற்றது. அப்போது இரு கோவைகளும் பொருந்தும். சமன்பாடுகள் ஒன்றாக இருந்தால் அவற்றின் எல்லா மூலங்களும் பொதுவானவை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let r be the common root. Subtract the equations at r.",
+        "ta": "பொது மூலம் r என்க. r-இல் கிடைக்கும் இரு சமன்பாடுகளையும் கழிக்கவும்.",
+        "math": [
+          "(p^{\\prime}-p)r=q-q^{\\prime}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide by the difference of the linear coefficients when it is nonzero.",
+        "ta": "நேரியல் கெழுக்களின் வேறுபாடு பூச்சியமற்றபோது அதனால் வகுக்கவும்.",
+        "math": [
+          "r=\\dfrac{q-q^{\\prime}}{p^{\\prime}-p}",
+          "p^{\\prime}\\ne p"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply the first equality by the second constant and the second equality by the first constant, then subtract.",
+        "ta": "முதல் சமன்பாட்டை இரண்டாவது மாறிலியாலும் இரண்டாம் சமன்பாட்டை முதல் மாறிலியாலும் பெருக்கிக் கழிக்கவும்.",
+        "math": [
+          "r[(q^{\\prime}-q)r+pq^{\\prime}-p^{\\prime}q]=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "When the constants differ, the common root is nonzero. Divide and solve for r.",
+        "ta": "மாறிலிகள் வேறுபட்டால் பொது மூலம் பூச்சியமற்றது. வகுத்து r-இன் மதிப்பைக் காண்க.",
+        "math": [
+          "r=\\dfrac{pq^{\\prime}-p^{\\prime}q}{q-q^{\\prime}}",
+          "q\\ne q^{\\prime}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For distinct equations with equal constants, the first expression gives zero. For identical equations, either root is common.",
+        "ta": "மாறிலிகள் சமமான வெவ்வேறு சமன்பாடுகளுக்கு முதல் கோவை பூச்சியத்தைத் தருகிறது. சமன்பாடுகள் ஒன்றே எனில் இரு மூலங்களும் பொதுவானவை.",
+        "math": [
+          "p\\ne p^{\\prime},\\ q=q^{\\prime}\\ \\Longrightarrow\\ r=0",
+          "p=p^{\\prime},\\quad q=q^{\\prime}"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.2-q1": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2026",
+      "question": "33",
+      "marks": 3
+    },
+    "planEn": "Separate the parameter line at the zeros of the discriminant. Positive, zero, and negative discriminants give distinct real roots, a repeated real root, and a non-real pair, respectively.",
+    "checkEn": "At both endpoints the quadratic is a constant times a perfect square. When the parameter is four, the real part of the conjugate pair is nonzero.",
+    "planTa": "பண்புகாட்டி பூச்சியமாகும் மதிப்புகளில் அளவுருக் கோட்டைப் பிரிக்கவும். பண்புகாட்டி மிகை, பூச்சியம், குறை என்றால் முறையே வெவ்வேறு மெய் மூலங்கள், இரட்டை மெய் மூலம், மெய்யல்லாத இணை மூலங்கள் கிடைக்கும்.",
+    "checkTa": "இரு முனைகளிலும் இருபடிக் கோவை ஒரு முழு வர்க்கத்தின் மாறிலி மடங்காகும். அளவுரு நான்கு எனில் இணை மூலங்களின் மெய்ப்பகுதி பூச்சியமல்ல.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute the three coefficients and factor the discriminant.",
+        "ta": "மூன்று கெழுக்களையும் பிரதியிட்டுப் பண்புகாட்டியைக் காரணிப்படுத்துக.",
+        "math": [
+          "\\Delta=k^2-4(2)(k)=k(k-8)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Outside the endpoints the roots are real and distinct. At an endpoint the real root is repeated.",
+        "ta": "இரு முனைகளுக்கு வெளியே மூலங்கள் வெவ்வேறு மெய்யெண்கள். ஒரு முனையில் மெய் மூலம் இருமுறை வருகிறது.",
+        "math": [
+          "k<0\\ \\text{or}\\ k>8:\\ \\Delta>0",
+          "k=0\\ \\text{or}\\ k=8:\\ \\Delta=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Between the endpoints the factors have opposite signs. The roots form a non-real conjugate pair.",
+        "ta": "இரு முனைகளுக்கும் இடையில் காரணிகளின் குறிகள் எதிரெதிர். மூலங்கள் மெய்யல்லாத இணைக் கலப்பெண்கள்.",
+        "math": [
+          "0<k<8:\\ \\Delta<0"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.2-q2": {
+    "diagram": null,
+    "planEn": "Put the conjugate factors around their common real part. The cross terms cancel.",
+    "checkEn": "Substitute either root into the shifted square. It becomes negative three and cancels the added three.",
+    "planTa": "இணைக் காரணிகளை அவற்றின் பொது மெய்ப்பகுதியைக் கொண்டு எழுதுங்கள். குறுக்கு உறுப்புகள் ஒன்றையொன்று நீக்கும்.",
+    "checkTa": "இரு மூலங்களில் ஒன்றை மாற்றியமைத்த வர்க்கத்தில் பிரதியிடுங்கள். அது எதிர்ம மூன்றாகி, கூட்டிய மூன்றை நீக்குகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Rational coefficients are real, so include the complex conjugate as a root.",
+        "ta": "விகிதமுறு கெழுக்கள் மெய்யெண்கள். எனவே இணைக் கலப்பெண்ணையும் ஒரு மூலமாக எடுத்துக்கொள்ளுங்கள்.",
+        "math": [
+          "2+\\sqrt3\\,i,\\quad 2-\\sqrt3\\,i"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply the two factors. Two distinct roots require degree at least two.",
+        "ta": "இரு காரணிகளையும் பெருக்குக. இரு வெவ்வேறு மூலங்கள் இருப்பதால் படி குறைந்தது இரண்டு.",
+        "math": [
+          "(x-2)^2+3=x^2-4x+7",
+          "x^2-4x+7=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.2-q3": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2024",
+      "question": "39",
+      "marks": 3
+    },
+    "planEn": "Conjugation leaves the rational coefficients fixed, so the conjugate is also a root. Work with the shifted variable to cancel the imaginary terms.",
+    "checkEn": "For the given root, shifting by three leaves a purely imaginary value of magnitude two. Its square cancels the added four.",
+    "planTa": "இணை மாற்றத்தில் விகிதமுறு கெழுக்கள் மாறுவதில்லை. எனவே இணைக் கலப்பெண்ணும் ஒரு மூலம். கற்பனை உறுப்புகள் நீங்குமாறு மாறியை இடமாற்றுங்கள்.",
+    "checkTa": "கொடுத்த மூலத்திலிருந்து மூன்றைக் கழிக்க, அளவு இரண்டு உடைய தனிக் கற்பனை எண் கிடைக்கும். அதன் வர்க்கம் கூட்டிய நான்கை நீக்குகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the conjugate of the given non-real root.",
+        "ta": "கொடுக்கப்பட்ட மெய்யல்லாத மூலத்தின் இணைக் கலப்பெண்ணை எழுதுக.",
+        "math": [
+          "3+2i,\\quad 3-2i"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply the conjugate factors by a difference of squares.",
+        "ta": "இணைக் காரணிகளை இரு வர்க்கங்களின் வித்தியாசமாகப் பெருக்குக.",
+        "math": [
+          "(x-3-2i)(x-3+2i)=(x-3)^2+4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Expand the monic quadratic. Both distinct roots are compulsory, so its degree is minimal.",
+        "ta": "முதன்மைக் கெழு ஒன்றான இருபடிக் கோவையை விரிக்கவும். இரு வெவ்வேறு மூலங்களும் கட்டாயம் என்பதால் இதுவே குறைந்தபட்சப் படி.",
+        "math": [
+          "x^2-6x+13=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.2-q4": {
+    "diagram": null,
+    "planEn": "Squaring removes one layer of radicals. The second square gives a candidate polynomial. Use the independent conjugates to prove its minimum degree.",
+    "checkEn": "The two sign changes are independent because the square root of 3 is outside the field obtained by adjoining the square root of 5, as verified above.",
+    "planTa": "வர்க்கப்படுத்துவதால் முதல் அடுக்கு வர்க்கமூலங்கள் நீங்கும். இரண்டாம் வர்க்கம் ஒரு பல்லுறுப்புக்கோவையைத் தரும். தனித்தனியாகக் கிடைக்கும் இணை மூலங்களால் குறைந்தபட்சப் படியை நிரூபிக்கவும்.",
+    "checkTa": "மேலே சரிபார்த்தபடி, விகிதமுறு எண்களுடன் 5-ன் வர்க்கமூலத்தைச் சேர்த்துப் பெறும் களத்தில் 3-ன் வர்க்கமூலம் இல்லை. எனவே இரு குறி மாற்றங்களும் தனித்தனியாக நிகழலாம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Square and isolate the remaining radical.",
+        "ta": "வர்க்கப்படுத்தி மீதமுள்ள வர்க்கமூலத்தைத் தனிமைப்படுத்துக.",
+        "math": [
+          "x^2=8-2\\sqrt{15}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Square again and reduce to a rational quartic.",
+        "ta": "மீண்டும் வர்க்கப்படுத்தி விகிதமுறு கெழுக்களுடைய நான்படிச் சமன்பாட்டைப் பெறுக.",
+        "math": [
+          "(x^2-8)^2=60",
+          "x^4-16x^2+4=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Independent sign changes of the two radicals fix every rational coefficient. The original root therefore forces four distinct conjugates.",
+        "ta": "இரு வர்க்கமூலங்களின் தனித்தனிக் குறி மாற்றங்கள் விகிதமுறு கெழுக்களை மாற்றாது. எனவே கொடுத்த மூலத்தால் நான்கு வெவ்வேறு இணை மூலங்கள் கட்டாயமாகின்றன.",
+        "math": [
+          "\\sqrt5+\\sqrt3,\\quad \\sqrt5-\\sqrt3",
+          "-\\sqrt5+\\sqrt3,\\quad -\\sqrt5-\\sqrt3"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.2-q5": {
+    "diagram": null,
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 1,
+      "detailedStep": 1
+    },
+    "planEn": "The coordinates of an intersection solve both equations. Eliminating one coordinate converts the question to a bound on the number of real roots.",
+    "checkEn": "A repeated root gives a single point. The diagram shows a line for which the two points are distinct.",
+    "planTa": "வெட்டுப்புள்ளியின் ஆயங்கள் இரு சமன்பாடுகளையும் நிறைவு செய்யும். ஓர் ஆயத்தை நீக்கி மெய் மூலங்களின் எண்ணிக்கைக்கு எல்லை காணலாம்.",
+    "checkTa": "இரட்டை மூலம் ஒரே புள்ளியைத் தரும். இரு வெவ்வேறு வெட்டுப்புள்ளிகள் உள்ள ஒரு கோட்டை படம் காட்டுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Translate and rotate the axes to a standard parabola. Use a general linear equation so vertical lines are included.",
+        "ta": "பரவளையம் திட்ட வடிவில் அமைய அச்சுகளை இடம்பெயர்த்துச் சுழற்றுக. செங்குத்துக் கோடுகளும் சேருமாறு பொதுவான நேர்க்கோட்டுச் சமன்பாட்டைப் பயன்படுத்துக.",
+        "math": [
+          "y^2=4ax,\\qquad a>0",
+          "Ax+By+C=0,\\qquad(A,B)\\ne(0,0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Eliminate x using the parabola. The equation is quadratic when A is nonzero and linear when A is zero, since B is then nonzero.",
+        "ta": "பரவளையத்திலிருந்து x-ஐ நீக்குக. A பூச்சியமல்ல என்றால் சமன்பாடு இருபடி. A பூச்சியமெனில் B பூச்சியமல்ல என்பதால் சமன்பாடு நேரியல்.",
+        "math": [
+          "\\dfrac{A}{4a}y^2+By+C=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "There are at most two real y-values. Each one determines one x-value, giving at most two intersection points.",
+        "ta": "அதிகபட்சம் இரு மெய் y மதிப்புகள் கிடைக்கும். ஒவ்வொரு y மதிப்பும் ஒரே x மதிப்பைத் தருவதால் அதிகபட்சம் இரு வெட்டுப்புள்ளிகள் கிடைக்கும்.",
+        "math": [
+          "x=\\dfrac{y^2}{4a}"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.3-q1": {
+    "diagram": null,
+    "planEn": "Use the sum of the roots to determine the root outside the pair that cancels.",
+    "checkEn": "The opposite roots add to zero. All three linear factors multiply to the given cubic.",
+    "planTa": "மூலங்களின் கூடுதலைப் பயன்படுத்தி ஒன்றையொன்று நீக்கும் இரண்டைத் தவிர மூன்றாவது மூலத்தைக் காண்க.",
+    "checkTa": "எதிரெதிர் மூலங்களின் கூடுதல் பூச்சியம். மூன்று நேரியல் காரணிகளையும் பெருக்கினால் கொடுத்த முப்படிக் கோவை கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the sum of all three roots from the coefficients. The pair with sum zero leaves the third root.",
+        "ta": "கெழுக்களிலிருந்து மூன்று மூலங்களின் கூடுதலைக் காண்க. இரு மூலங்களின் கூடுதல் பூச்சியம் என்பதால் மூன்றாவது மூலம் கிடைக்கும்.",
+        "math": [
+          "-\\dfrac{-1}{2}=\\dfrac12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Remove the linear factor for that root and factor the remaining difference of squares.",
+        "ta": "அம்மூலத்திற்குரிய நேரியல் காரணியைப் பிரித்து, மீதமுள்ள இரு வர்க்கங்களின் வித்தியாசத்தைக் காரணிப்படுத்துக.",
+        "math": [
+          "(2x-1)(x^2-9)=0",
+          "(2x-1)(x-3)(x+3)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Read the root from each factor.",
+        "ta": "ஒவ்வொரு காரணியிலிருந்தும் அதற்குரிய மூலத்தைக் காண்க.",
+        "math": [
+          "x=-3,\\ \\dfrac12,\\ 3"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.3-q2": {
+    "diagram": null,
+    "planEn": "Represent the outer roots as one common difference on either side of the middle root. The coefficient relations give the sum and product.",
+    "checkEn": "The successive differences are equal. Reversing the sign of the common difference reverses the order of the same three roots.",
+    "planTa": "நடு மூலத்திலிருந்து ஒரு பொது வித்தியாசத்தை ஒருமுறை கழித்தும் ஒருமுறை கூட்டியும் முனை மூலங்களை எழுதுக. கெழுக்களின் தொடர்புகள் கூடுதலையும் பெருக்கலையும் தருகின்றன.",
+    "checkTa": "அடுத்தடுத்த இரு மூலங்களின் வித்தியாசம் சமம். பொது வித்தியாசத்தின் குறியை மாற்றினால் அதே மூன்று மூலங்கள் எதிர் வரிசையில் கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the roots in arithmetic progression and find the middle root from their sum.",
+        "ta": "மூலங்களைக் கூட்டுத் தொடராக எழுதி, அவற்றின் கூடுதலிலிருந்து நடு மூலத்தைக் காண்க.",
+        "math": [
+          "a-d,\\quad a,\\quad a+d",
+          "3a=4\\implies a=\\dfrac43"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the product of the roots to calculate the square of the common difference.",
+        "ta": "மூலங்களின் பெருக்கலைக் கொண்டு பொது வித்தியாசத்தின் வர்க்கத்தைக் காண்க.",
+        "math": [
+          "a(a^2-d^2)=\\dfrac{16}{9}",
+          "d^2=\\dfrac{16}{9}-\\dfrac43=\\dfrac49"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take the positive difference to list the roots in increasing order.",
+        "ta": "மூலங்களை ஏறுவரிசையில் எழுத நேர்மப் பொது வித்தியாசத்தை எடுத்துக்கொள்க.",
+        "math": [
+          "d=\\dfrac23",
+          "x=\\dfrac23,\\ \\dfrac43,\\ 2"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.3-q3": {
+    "diagram": null,
+    "planEn": "Write a geometric progression using its middle root and a nonzero common ratio. The sum of pair products is the middle root multiplied by the sum of the roots.",
+    "checkEn": "In increasing order each root is three times the previous one. Multiplying the factors reconstructs the original cubic.",
+    "planTa": "நடு மூலத்தையும் பூச்சியமற்ற பொது விகிதத்தையும் கொண்டு பெருக்குத்தொடரை எழுதுக. இரு மூலப் பெருக்கல்களின் கூடுதல், நடு மூலத்தையும் மூலங்களின் கூடுதலையும் பெருக்கக் கிடைக்கும்.",
+    "checkTa": "ஏறுவரிசையில் ஒவ்வொரு மூலமும் முந்தைய மூலத்தின் மும்மடங்கு. காரணிகளைப் பெருக்கினால் கொடுத்த முப்படிக் கோவை கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the root sum and pair-product sum to determine the middle root.",
+        "ta": "மூலங்களின் கூடுதலையும் இரு மூலப் பெருக்கல்களின் கூடுதலையும் கொண்டு நடு மூலத்தைக் காண்க.",
+        "math": [
+          "\\dfrac ar,\\quad a,\\quad ar\\qquad (r\\ne0)",
+          "S_1=\\dfrac ar+a+ar",
+          "S_2=\\dfrac{a^2}{r}+a^2+a^2r=aS_1",
+          "a\\cdot\\dfrac{26}{3}=\\dfrac{52}{3}\\implies a=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide by the factor corresponding to the middle root and factor the resulting quadratic.",
+        "ta": "நடு மூலத்திற்குரிய காரணியால் வகுத்து, கிடைக்கும் இருபடிக் கோவையைக் காரணிப்படுத்துக.",
+        "math": [
+          "(x-2)(3x^2-20x+12)=0",
+          "3x^2-20x+12=(x-6)(3x-2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Read and order the three roots.",
+        "ta": "மூன்று மூலங்களையும் கண்டு அவற்றை ஏறுவரிசையில் எழுதுக.",
+        "math": [
+          "x=\\dfrac23,\\ 2,\\ 6"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.3-q4": {
+    "diagram": null,
+    "planEn": "Let the sum of the other two roots be s. Their sum together with the specified root is three times s.",
+    "checkEn": "The quadratic factor has root sum one. The remaining root is two, so the stated relationship holds.",
+    "planTa": "மற்ற இரு மூலங்களின் கூடுதல் s என்க. அவற்றுடன் குறிப்பிடப்பட்ட மூலத்தைச் சேர்த்தால் s-இன் மும்மடங்கு கிடைக்கும்.",
+    "checkTa": "இருபடிக் காரணியின் இரு மூலங்களின் கூடுதல் ஒன்று. மூன்றாவது மூலம் இரண்டு என்பதால் கொடுத்த தொடர்பு நிறைவேறுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the sum of the roots to determine the root that is twice the sum of the other two.",
+        "ta": "மூலங்களின் கூடுதலைப் பயன்படுத்தி, மற்ற இரு மூலங்களின் கூடுதலின் இருமடங்கான மூலத்தைக் காண்க.",
+        "math": [
+          "s+2s=3",
+          "s=1,\\quad x=2s=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute two into the cubic to determine the parameter.",
+        "ta": "முப்படிச் சமன்பாட்டில் இரண்டைப் பிரதியிட்டு அளவுருவைக் காண்க.",
+        "math": [
+          "16-24+6+k=0",
+          "k=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the known linear factor to obtain the quadratic factor.",
+        "ta": "தெரிந்த நேரியல் காரணியைப் பயன்படுத்தி இருபடிக் காரணியைப் பெறுக.",
+        "math": [
+          "(x-2)(2x^2-2x-1)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Complete the square in the quadratic equation.",
+        "ta": "இருபடிச் சமன்பாட்டில் முழு வர்க்கத்தை உருவாக்குக.",
+        "math": [
+          "\\begin{aligned}2x^2-2x-1&=0\\\\ (2x-1)^2&=3\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use both square-root signs and list the parameter and all roots.",
+        "ta": "வர்க்கமூலத்தின் இரு குறிகளையும் எடுத்துக்கொண்டு அளவுருவையும் அனைத்து மூலங்களையும் எழுதுக.",
+        "math": [
+          "k=2,\\quad x=2,\\ \\dfrac{1\\pm\\sqrt3}{2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.3-q5": {
+    "diagram": null,
+    "planEn": "Use the real coefficients for the complex conjugate and the rational coefficients for the irrational conjugate. Their paired factors leave a quadratic to solve.",
+    "checkEn": "The three quadratic factors multiply back to the given polynomial. Their six zeros account for its degree.",
+    "planTa": "கலப்பெண் இணையைக் காண மெய்யெண் கெழுக்களையும் விகிதமுறா இணையைக் காண விகிதமுறு கெழுக்களையும் பயன்படுத்துக. சோடிக் காரணிகளைப் பிரித்த பிறகு ஓர் இருபடிச் சமன்பாடு மீதமாகும்.",
+    "checkTa": "மூன்று இருபடிக் காரணிகளையும் பெருக்கினால் கொடுத்த பல்லுறுப்புக்கோவை கிடைக்கும். அவற்றின் ஆறு பூச்சியமாக்கிகளும் அதன் படியுடன் பொருந்துகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The given polynomial has real coefficients. Take the conjugate of the given complex zero.",
+        "ta": "கொடுத்த பல்லுறுப்புக்கோவையின் கெழுக்கள் மெய்யெண்கள். கொடுத்த கலப்பெண் பூச்சியமாக்கிக்கு இணைக் கலப்பெண்ணை எடுக்கவும்.",
+        "math": [
+          "P(\\overline z)=\\overline{P(z)}",
+          "P(1+2i)=0\\implies P(1-2i)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Separate the rational and irrational parts. The rational coefficients A and B must both vanish because the square root of three is irrational.",
+        "ta": "விகிதமுறு பகுதியையும் விகிதமுறா பகுதியையும் பிரிக்கவும். மூன்றின் வர்க்கமூலம் விகிதமுறா எண் என்பதால் விகிதமுறு கெழுக்கள் A, B இரண்டும் பூச்சியமாக வேண்டும்.",
+        "math": [
+          "P(\\sqrt3)=A+B\\sqrt3=0",
+          "A=B=0",
+          "P(-\\sqrt3)=A-B\\sqrt3=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply each conjugate pair of factors.",
+        "ta": "இணைப் பூச்சியமாக்கிகளுக்குரிய காரணிகளைச் சோடியாகப் பெருக்குக.",
+        "math": [
+          "(x-1)^2+4=x^2-2x+5",
+          "(x-\\sqrt3)(x+\\sqrt3)=x^2-3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide the given polynomial by both quadratic factors to find the remaining factor.",
+        "ta": "கொடுத்த பல்லுறுப்புக்கோவையை இரு இருபடிக் காரணிகளாலும் வகுத்து மீதமுள்ள காரணியைக் காண்க.",
+        "math": [
+          "\\begin{aligned}P(x)&=(x^2-2x+5)(x^2-3)\\\\ &\\quad\\cdot(x^2-x-9)\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Complete the square in the remaining quadratic and list all six zeros.",
+        "ta": "மீதமுள்ள இருபடிக் கோவையில் முழு வர்க்கத்தை உருவாக்கி ஆறு பூச்சியமாக்கிகளையும் எழுதுக.",
+        "math": [
+          "x^2-x-9=0\\implies(2x-1)^2=37",
+          "1\\pm2i,\\quad\\pm\\sqrt3,\\quad\\dfrac{1\\pm\\sqrt{37}}2"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.3-q6-i": {
+    "diagram": null,
+    "planEn": "Move the constant to the left before applying the factor theorem. Test one as a possible rational root.",
+    "checkEn": "Each proposed root gives three when substituted into the left side of the printed equation.",
+    "planTa": "காரணித் தேற்றத்தைப் பயன்படுத்தும் முன் மாறிலியை இடப்புறம் கொண்டுவருக. ஒன்றை ஒரு விகிதமுறு மூலமாகச் சோதிக்கவும்.",
+    "checkTa": "கிடைத்த ஒவ்வொரு மூலத்தையும் அச்சிட்ட சமன்பாட்டின் இடப்புறத்தில் பிரதியிட்டால் மூன்று கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract three and evaluate the resulting cubic at one.",
+        "ta": "மூன்றைக் கழித்து, கிடைத்த முப்படிக் கோவையின் மதிப்பை ஒன்றில் காண்க.",
+        "math": [
+          "P(x)=2x^3-9x^2+10x-3",
+          "P(1)=2-9+10-3=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide by the factor for one and factor the resulting quadratic.",
+        "ta": "ஒன்றிற்குரிய காரணியால் வகுத்து, கிடைக்கும் இருபடிக் கோவையைக் காரணிப்படுத்துக.",
+        "math": [
+          "(x-1)(2x^2-7x+3)=0",
+          "2x^2-7x+3=(2x-1)(x-3)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set each linear factor equal to zero.",
+        "ta": "ஒவ்வொரு நேரியல் காரணியையும் பூச்சியத்திற்குச் சமமாக்குக.",
+        "math": [
+          "x=\\dfrac12,\\ 1,\\ 3"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.3-q6-ii": {
+    "diagram": null,
+    "planEn": "Test negative one as a possible rational root and reduce to a quadratic.",
+    "checkEn": "The quadratic factors supply the two additional roots. The three factors reconstruct the original cubic.",
+    "planTa": "எதிர் ஒன்றை ஒரு விகிதமுறு மூலமாகச் சோதித்து, இருபடிச் சமன்பாட்டைப் பெறுக.",
+    "checkTa": "இருபடிக் கோவையின் காரணிகளிலிருந்து மற்ற இரு மூலங்கள் கிடைக்கின்றன. மூன்று காரணிகளையும் பெருக்கினால் கொடுத்த முப்படிக் கோவை கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Evaluate the polynomial at negative one.",
+        "ta": "எதிர் ஒன்றில் பல்லுறுப்புக்கோவையின் மதிப்பைக் காண்க.",
+        "math": [
+          "P(-1)=-8-2+7+3=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Factor out the known root and split the linear term of the quadratic.",
+        "ta": "தெரிந்த மூலத்திற்குரிய காரணியைப் பிரித்து, இருபடிக் கோவையின் நேரியல் உறுப்பைப் பிரிக்கவும்.",
+        "math": [
+          "(x+1)(8x^2-10x+3)=0",
+          "8x^2-10x+3=(2x-1)(4x-3)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set each linear factor equal to zero.",
+        "ta": "ஒவ்வொரு நேரியல் காரணியையும் பூச்சியத்திற்குச் சமமாக்குக.",
+        "math": [
+          "x=-1,\\ \\dfrac12,\\ \\dfrac34"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.3-q7": {
+    "diagram": null,
+    "planEn": "The quartic is quadratic in the square of the unknown. Solve for that square first.",
+    "checkEn": "Both resulting squares are positive. Each therefore has a positive and a negative square root.",
+    "planTa": "நான்காம்படிச் சமன்பாடு மாறியின் வர்க்கத்தைப் பொறுத்து இருபடிச் சமன்பாடாகும். முதலில் அந்த வர்க்கத்திற்குத் தீர்வு காண்க.",
+    "checkTa": "கிடைத்த இரு வர்க்க மதிப்புகளும் நேர்மமானவை. எனவே ஒவ்வொன்றிற்கும் ஒரு நேர்ம வர்க்கமூலமும் ஓர் எதிர்ம வர்க்கமூலமும் உண்டு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute y for the square of x.",
+        "ta": "x-இன் வர்க்கத்திற்குப் பதிலாக y-ஐப் பிரதியிடுக.",
+        "math": [
+          "y=x^2",
+          "y^2-14y+45=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Factor the quadratic and determine the two values of y.",
+        "ta": "இருபடிச் சமன்பாட்டைக் காரணிப்படுத்தி y-இன் இரு மதிப்புகளைக் காண்க.",
+        "math": [
+          "(y-5)(y-9)=0",
+          "y=5,\\ 9"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Return to x and take both square-root signs for each value.",
+        "ta": "மீண்டும் x-ஐப் பிரதியிட்டு ஒவ்வொரு மதிப்புக்கும் வர்க்கமூலத்தின் இரு குறிகளையும் எடுத்துக்கொள்க.",
+        "math": [
+          "x=\\pm\\sqrt5,\\quad\\pm3"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.1-q1-i": {
+    "diagram": null,
+    "planEn": "Sine vanishes at integer multiples of pi. Apply both bounds of the interval to the integer index.",
+    "checkEn": "Both boundary angles are integer multiples of pi. Including each gives twenty-one values.",
+    "planTa": "பையின் முழு எண் மடங்குகளில் சைன் பூச்சியமாகும். இடைவெளியின் இரு எல்லைகளையும் முழு எண் சுட்டிக்குப் பயன்படுத்துக.",
+    "checkTa": "இரு எல்லைக் கோணங்களும் பையின் முழு எண் மடங்குகள். இரண்டையும் சேர்த்தால் இருபத்தொரு மதிப்புகள் கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Bound the integer index for the sine zeros.",
+        "ta": "சைனின் பூச்சியங்களுக்கான முழு எண் சுட்டியின் எல்லைகளைக் காண்க.",
+        "math": [
+          "x=k\\pi,\\quad k\\in\\mathbb Z",
+          "-10\\pi\\le k\\pi\\le10\\pi\\quad\\Longrightarrow\\quad-10\\le k\\le10"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Include both endpoints in the solution set.",
+        "ta": "தீர்வுக் கணத்தில் இரு எல்லைகளையும் சேர்க்கவும்.",
+        "math": [
+          "\\boxed{x=k\\pi,\\quad k\\in\\mathbb Z,\\quad -10\\le k\\le10}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.1-q1-ii": {
+    "diagram": null,
+    "planEn": "Sine takes its minimum at the bottom of the unit circle. Each full turn returns to the same point.",
+    "checkEn": "Three integer indices satisfy the bounds. The three angles are all inside the given interval and share the minimum sine value.",
+    "planTa": "அலகு வட்டத்தின் கீழ்முனையில் சைன் மீச்சிறு மதிப்பைப் பெறுகிறது. ஒவ்வொரு முழுச் சுற்றிலும் அதே புள்ளி மீண்டும் கிடைக்கிறது.",
+    "checkTa": "எல்லைகளுக்குள் மூன்று முழு எண் சுட்டிகள் உள்ளன. மூன்று கோணங்களும் கொடுத்த இடைவெளிக்குள் அமைகின்றன. அவற்றின் சைன் மதிப்பு மீச்சிறு மதிப்பாகும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the general minimum and restrict the index.",
+        "ta": "மீச்சிறு மதிப்பு கிடைக்கும் பொதுக் கோணத்தை எழுதி சுட்டியின் எல்லைகளைக் காண்க.",
+        "math": [
+          "x=-\\dfrac\\pi2+2k\\pi,\\quad k\\in\\mathbb Z",
+          "-\\dfrac54\\le k\\le\\dfrac74"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the angles at the three integer indices.",
+        "ta": "மூன்று முழு எண் சுட்டிகளிலும் கோணங்களைக் கணக்கிடுக.",
+        "math": [
+          "k\\in\\{-1,0,1\\}",
+          "\\boxed{x=-\\dfrac{5\\pi}{2},\\;-\\dfrac\\pi2,\\;\\dfrac{3\\pi}{2}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.1-q2-i": {
+    "diagram": null,
+    "planEn": "The vertical coefficient sets the amplitude and the magnitude of the inner coefficient sets the period.",
+    "checkEn": "Either sign of the coefficients gives the same amplitude and period. The printed keys put amplitude first. These labels follow the order requested by the question.",
+    "planTa": "செங்குத்துப் பெருக்கி வீச்சை நிர்ணயிக்கிறது. உட்கோணத்தின் பெருக்கியின் தனிமதிப்பு காலத்தை நிர்ணயிக்கிறது.",
+    "checkTa": "பெருக்கிகளின் குறியை மாற்றினாலும் வீச்சும் காலமும் மாறுவதில்லை. அச்சு விடைகளில் வீச்சு முதலில் உள்ளது. இங்கு வினாவின் வரிசைப்படி காலம் முதலில் தரப்பட்டுள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the coefficients of the sine function.",
+        "ta": "சைன் சார்பின் பெருக்கிகளைக் காண்க.",
+        "math": [
+          "A=1,\\quad B=7",
+          "T=\\dfrac{2\\pi}{|B|}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the period and amplitude in the requested order.",
+        "ta": "காலத்தையும் வீச்சையும் வினாவில் கேட்ட வரிசையில் எழுதுக.",
+        "math": [
+          "\\boxed{T=\\dfrac{2\\pi}{7},\\quad |A|=1}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.1-q2-ii": {
+    "diagram": null,
+    "planEn": "The vertical coefficient sets the amplitude and the magnitude of the inner coefficient sets the period.",
+    "checkEn": "Either sign of the coefficients gives the same amplitude and period. The printed keys put amplitude first. These labels follow the order requested by the question.",
+    "planTa": "செங்குத்துப் பெருக்கி வீச்சை நிர்ணயிக்கிறது. உட்கோணத்தின் பெருக்கியின் தனிமதிப்பு காலத்தை நிர்ணயிக்கிறது.",
+    "checkTa": "பெருக்கிகளின் குறியை மாற்றினாலும் வீச்சும் காலமும் மாறுவதில்லை. அச்சு விடைகளில் வீச்சு முதலில் உள்ளது. இங்கு வினாவின் வரிசைப்படி காலம் முதலில் தரப்பட்டுள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the coefficients of the sine function.",
+        "ta": "சைன் சார்பின் பெருக்கிகளைக் காண்க.",
+        "math": [
+          "A=-1,\\quad B=\\dfrac13",
+          "T=\\dfrac{2\\pi}{|B|}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the period and amplitude in the requested order.",
+        "ta": "காலத்தையும் வீச்சையும் வினாவில் கேட்ட வரிசையில் எழுதுக.",
+        "math": [
+          "\\boxed{T=6\\pi,\\quad |A|=1}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.1-q2-iii": {
+    "diagram": null,
+    "planEn": "The vertical coefficient sets the amplitude and the magnitude of the inner coefficient sets the period.",
+    "checkEn": "Either sign of the coefficients gives the same amplitude and period. The printed keys put amplitude first. These labels follow the order requested by the question.",
+    "planTa": "செங்குத்துப் பெருக்கி வீச்சை நிர்ணயிக்கிறது. உட்கோணத்தின் பெருக்கியின் தனிமதிப்பு காலத்தை நிர்ணயிக்கிறது.",
+    "checkTa": "பெருக்கிகளின் குறியை மாற்றினாலும் வீச்சும் காலமும் மாறுவதில்லை. அச்சு விடைகளில் வீச்சு முதலில் உள்ளது. இங்கு வினாவின் வரிசைப்படி காலம் முதலில் தரப்பட்டுள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the coefficients of the sine function.",
+        "ta": "சைன் சார்பின் பெருக்கிகளைக் காண்க.",
+        "math": [
+          "A=4,\\quad B=-2",
+          "T=\\dfrac{2\\pi}{|B|}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the period and amplitude in the requested order.",
+        "ta": "காலத்தையும் வீச்சையும் வினாவில் கேட்ட வரிசையில் எழுதுக.",
+        "math": [
+          "\\boxed{T=\\pi,\\quad |A|=4}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.1-q3": {
+    "diagram": null,
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 2,
+      "detailedStep": 2
+    },
+    "planEn": "The inner angle is one third of the horizontal coordinate. Scale a standard sine cycle horizontally by three and retain the same heights.",
+    "checkEn": "The first zero belongs to the interval. The last zero is its excluded right endpoint, so the graph shows it with an open circle.",
+    "planTa": "உட்கோணம் கிடைமட்ட ஆயத்தின் மூன்றில் ஒரு பங்கு. வழக்கமான சைன் சுற்றை கிடைமட்டத்தில் மூன்று மடங்கு நீட்டிக்கவும். உயரங்கள் மாறாது.",
+    "checkTa": "தொடக்கப் பூச்சியம் இடைவெளிக்குள் உள்ளது. கடைசிப் பூச்சியம் சேராத வலது முனை என்பதால் வரைபடத்தில் திறந்த வட்டமிடப்பட்டுள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the first three quarter-period coordinates.",
+        "ta": "சைன் சுற்றில் கால் கால இடைவெளியில் வரும் முதல் மூன்று புள்ளிகளைக் காண்க.",
+        "math": [
+          "t=\\dfrac x3,\\quad 0\\le t<2\\pi",
+          "(0,0),\\quad\\left(\\dfrac{3\\pi}{2},1\\right),\\quad(3\\pi,0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Plot the remaining coordinates and leave the right endpoint open.",
+        "ta": "மீதிப் புள்ளிகளைக் குறித்துப் பின் வலது முனையில் திறந்த வட்டமிடுக.",
+        "math": [
+          "\\left(\\dfrac{9\\pi}{2},-1\\right),\\quad(6\\pi,0)",
+          "\\boxed{0\\le x<6\\pi}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.1-q4-i": {
+    "diagram": null,
+    "planEn": "Use the supplement of the inside angle. Supplementary angles have the same sine.",
+    "checkEn": "The selected angle is within the principal inverse-sine interval and has the required sine.",
+    "planTa": "உள்ளீட்டுக் கோணத்தின் மிகைநிரப்புக் கோணத்தைப் பயன்படுத்துக. மிகைநிரப்புக் கோணங்களின் சைன் மதிப்புகள் சமம்.",
+    "checkTa": "தேர்ந்த கோணம் நேர்மாறு சைனின் முதன்மை மதிப்பு இடைவெளிக்குள் உள்ளது. அதன் சைன் வேண்டிய மதிப்பைக் கொண்டுள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the same sine at an angle in the principal interval.",
+        "ta": "முதன்மை மதிப்பு இடைவெளிக்குள் அதே சைன் மதிப்புடைய கோணத்தைக் காண்க.",
+        "math": [
+          "\\sin\\left(\\dfrac{2\\pi}{3}\\right)=\\sin\\left(\\dfrac\\pi3\\right)",
+          "\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Read the principal inverse-sine value.",
+        "ta": "நேர்மாறு சைனின் முதன்மை மதிப்பை எழுதுக.",
+        "math": [
+          "\\boxed{\\dfrac\\pi3}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.1-q4-ii": {
+    "diagram": null,
+    "planEn": "The inside angle is a half turn plus a quarter of pi. Its sine is the negative of the sine of that remaining angle.",
+    "checkEn": "The selected angle is within the principal inverse-sine interval and has the required sine.",
+    "planTa": "உள்ளீட்டுக் கோணம் ஓர் அரைச் சுற்றுடன் பையின் கால் பங்கைக் கூட்டிய கோணம். அதன் சைன், மீதிக் கோணத்தின் சைன் மதிப்பின் எதிரெண்.",
+    "checkTa": "தேர்ந்த கோணம் நேர்மாறு சைனின் முதன்மை மதிப்பு இடைவெளிக்குள் உள்ளது. அதன் சைன் வேண்டிய மதிப்பைக் கொண்டுள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the same sine at an angle in the principal interval.",
+        "ta": "முதன்மை மதிப்பு இடைவெளிக்குள் அதே சைன் மதிப்புடைய கோணத்தைக் காண்க.",
+        "math": [
+          "\\sin\\left(\\dfrac{5\\pi}{4}\\right)=\\sin\\left(-\\dfrac\\pi4\\right)",
+          "\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Read the principal inverse-sine value.",
+        "ta": "நேர்மாறு சைனின் முதன்மை மதிப்பை எழுதுக.",
+        "math": [
+          "\\boxed{-\\dfrac\\pi4}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.1-q5": {
+    "diagram": null,
+    "planEn": "Restrict the input to the inverse-sine domain. Compare the two function values at positive inputs, then use odd symmetry for negative inputs.",
+    "checkEn": "The inequality is strict at every positive input in the domain. Odd symmetry makes equality impossible at negative inputs as well. At zero the two values agree.",
+    "planTa": "உள்ளீட்டை நேர்மாறு சைனின் சார்பகத்திற்குள் கட்டுப்படுத்துக. மிகையெண் உள்ளீடுகளில் இரு சார்புகளின் மதிப்புகளை ஒப்பிட்டு, குறையெண் உள்ளீடுகளுக்கு ஒற்றைச் சார்புகளின் பண்பைப் பயன்படுத்துக.",
+    "checkTa": "சார்பகத்தில் உள்ள ஒவ்வொரு மிகையெண் உள்ளீட்டிற்கும் சமனின்மை கண்டிப்பானது. ஒற்றைச் சார்புகளின் பண்பால் குறையெண் உள்ளீடுகளிலும் சமம் கிடைக்காது. பூச்சியத்தில் இரு மதிப்புகளும் சமம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Establish the strict sine inequality.",
+        "ta": "சைனின் கண்டிப்பான சமனின்மையை நிறுவுக.",
+        "math": [
+          "x\\in[-1,1]",
+          "\\dfrac{d}{du}(u-\\sin u)=1-\\cos u",
+          "1-\\cos u>0\\quad\\left(0<u\\le\\dfrac\\pi2\\right)",
+          "\\sin u<u\\quad\\left(0<u\\le\\dfrac\\pi2\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare sine and its inverse at positive inputs.",
+        "ta": "மிகையெண் உள்ளீடுகளில் சைனையும் அதன் நேர்மாறையும் ஒப்பிடுக.",
+        "math": [
+          "0<x\\le1,\\quad t=\\sin^{-1}x",
+          "\\sin x<x=\\sin t<t=\\sin^{-1}x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use odd symmetry and evaluate at zero.",
+        "ta": "ஒற்றைச் சார்புகளின் பண்பைப் பயன்படுத்திப் பூச்சியத்தில் மதிப்பிடுக.",
+        "math": [
+          "\\sin 0=\\sin^{-1}0=0",
+          "\\boxed{x=0}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.1-q6-i": {
+    "diagram": null,
+    "planEn": "The denominator requires a nonzero input. Use the inverse-sine interval to bound the absolute value of the rational expression.",
+    "checkEn": "Both permitted inputs are nonzero. Each sends the argument to one of the included endpoints of the inverse-sine interval.",
+    "planTa": "பகுதி பூச்சியமற்ற உள்ளீட்டைக் கோருகிறது. விகிதக் கோவையின் தனிமதிப்பிற்கு நேர்மாறு சைனின் இடைவெளியால் எல்லை விதிக்கவும்.",
+    "checkTa": "இரு உள்ளீடுகளும் பூச்சியமற்றவை. ஒவ்வொன்றிலும் நேர்மாறு சைன் உள்ளீடு அதன் இடைவெளியின் சேர்த்துக்கொள்ளப்பட்ட ஒரு முனையைப் பெறுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the input and denominator restrictions.",
+        "ta": "உள்ளீடு மற்றும் பகுதி மீதான கட்டுப்பாடுகளைப் பயன்படுத்துக.",
+        "math": [
+          "x\\ne0,\\quad\\left|\\dfrac{x^2+1}{2x}\\right|\\le1",
+          "x^2+1\\le2|x|"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "A square can meet the bound only at zero.",
+        "ta": "வர்க்கம் பூச்சியத்தில் மட்டுமே எல்லையை நிறைவு செய்கிறது.",
+        "math": [
+          "(|x|-1)^2\\le0\\quad\\Longrightarrow\\quad|x|=1",
+          "\\boxed{\\{-1,1\\}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.1-q6-ii": {
+    "diagram": null,
+    "planEn": "Only the inner argument limits the input. The multiplier and constant outside the inverse sine affect its output.",
+    "checkEn": "The inner argument equals the left endpoint at zero and the right endpoint at one. The inverse sine includes both endpoints.",
+    "planTa": "உள்ளே உள்ள கோவை மட்டுமே உள்ளீட்டைக் கட்டுப்படுத்துகிறது. நேர்மாறு சைனுக்கு வெளியே உள்ள பெருக்கியும் மாறிலியும் வெளியீட்டை மாற்றுகின்றன.",
+    "checkTa": "பூச்சியத்தில் உட்கோவை இடது முனையையும் ஒன்றில் வலது முனையையும் அடைகிறது. நேர்மாறு சைன் இரு முனைகளையும் உள்ளடக்குகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Bound the inverse-sine argument.",
+        "ta": "நேர்மாறு சைன் உள்ளீட்டின் எல்லைகளைக் காண்க.",
+        "math": [
+          "-1\\le2x-1\\le1",
+          "0\\le2x\\le2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide by two and include the endpoints.",
+        "ta": "இரண்டால் வகுத்து இரு முனைகளையும் சேர்க்கவும்.",
+        "math": [
+          "0\\le x\\le1",
+          "\\boxed{[0,1]}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.1-q7": {
+    "diagram": null,
+    "planEn": "Use the sine addition formula for the two products. Then find an angle in the inverse-sine interval with that sine.",
+    "checkEn": "The supplement of the sum has the same sine. It lies within the principal interval.",
+    "planTa": "இரு பெருக்கல்களுக்குச் சைன் கூட்டல் சூத்திரத்தைப் பயன்படுத்துக. பின்னர் அதே சைன் மதிப்புடைய நேர்மாறு சைனின் முதன்மைக் கோணத்தைக் காண்க.",
+    "checkTa": "கூட்டுக் கோணத்தின் மிகைநிரப்புக் கோணத்திற்கும் அதே சைன் மதிப்பு உள்ளது. அது முதன்மை மதிப்பு இடைவெளிக்குள் உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Combine the two products using sine addition.",
+        "ta": "சைன் கூட்டல் சூத்திரத்தால் இரு பெருக்கல்களையும் இணைக்கவும்.",
+        "math": [
+          "\\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B",
+          "A+B=\\dfrac{5\\pi}{9}+\\dfrac\\pi9=\\dfrac{2\\pi}{3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the supplementary angle and take the principal value.",
+        "ta": "மிகைநிரப்புக் கோணத்தைப் பயன்படுத்தி முதன்மை மதிப்பைக் காண்க.",
+        "math": [
+          "\\sin\\dfrac{2\\pi}{3}=\\sin\\dfrac\\pi3",
+          "\\boxed{\\dfrac\\pi3}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.2-q1-i": {
+    "diagram": null,
+    "planEn": "Consecutive cosine zeros are one half turn apart. Use a single integer index to impose both endpoints.",
+    "checkEn": "The extreme permitted angles are negative and positive eleven halves of pi. The next zero on either side lies outside the given interval.",
+    "planTa": "அடுத்தடுத்த கொசைன் பூச்சியங்களுக்கு இடையில் அரைச் சுற்று உள்ளது. இரு முனைகளையும் ஒரே முழு எண் சுட்டெண் மூலம் பயன்படுத்துக.",
+    "checkTa": "பொருந்தும் கோணங்களின் இரு முனைகள் எதிர்ம மற்றும் நேர்ம பதினோரு அரைப் பைகள். இருபுறத்திலும் அடுத்த பூச்சியம் கொடுத்த இடைவெளிக்கு வெளியே உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the full set of cosine zeros.",
+        "ta": "கொசைனின் அனைத்துப் பூச்சியங்களையும் எழுதுக.",
+        "math": [
+          "x=\\frac\\pi2+k\\pi,\\quad k\\in\\mathbb Z"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide the given bounds by pi and solve for the integer index.",
+        "ta": "கொடுத்த எல்லைகளை பையால் வகுத்து முழு எண் சுட்டெண்ணைக் காண்க.",
+        "math": [
+          "-6\\le\\frac12+k\\le6",
+          "-\\frac{13}2\\le k\\le\\frac{11}2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Keep the twelve integer indices from minus six through five.",
+        "ta": "எதிர்ம ஆறு முதல் ஐந்து வரையிலான பன்னிரண்டு முழு எண் சுட்டெண்களை எடுத்துக்கொள்க.",
+        "math": [
+          "x=\\frac\\pi2+k\\pi,\\quad k=-6,-5,\\ldots,5"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.2-q1-ii": {
+    "diagram": null,
+    "planEn": "Begin at the angle pi. A full turn in either direction reaches another angle with the same cosine.",
+    "checkEn": "The six angles are symmetric about zero. Consecutive solutions differ by two pi.",
+    "planTa": "பை என்ற கோணத்தில் தொடங்குக. எந்தத் திசையிலும் ஒரு முழுச் சுற்றுச் சென்றால் அதே கொசைன் மதிப்புள்ள கோணம் கிடைக்கும்.",
+    "checkTa": "ஆறு கோணங்களும் பூச்சியத்தைப் பொறுத்துச் சமச்சீரானவை. அடுத்தடுத்த தீர்வுகளின் வேறுபாடு இரண்டு பை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write all odd multiples of pi.",
+        "ta": "பையின் அனைத்து ஒற்றைப்படை மடங்குகளையும் எழுதுக.",
+        "math": [
+          "x=(2k+1)\\pi,\\quad k\\in\\mathbb Z"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Determine the integer indices allowed by the interval.",
+        "ta": "இடைவெளி அனுமதிக்கும் முழு எண் சுட்டெண்களைக் காண்க.",
+        "math": [
+          "-5\\le2k+1\\le5",
+          "-3\\le k\\le2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "List the six angles.",
+        "ta": "ஆறு கோணங்களையும் பட்டியலிடுக.",
+        "math": [
+          "x=\\pm\\pi,\\quad\\pm3\\pi,\\quad\\pm5\\pi"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.2-q2": {
+    "diagram": null,
+    "planEn": "The inverse cosine selects the unique angle in its principal range having the specified cosine.",
+    "checkEn": "The common cosine is root three over two. Within the principal range, cosine reaches that value at one sixth of pi.",
+    "planTa": "கொடுக்கப்பட்ட கொசைன் மதிப்பு கொண்ட ஒரே கோணத்தை நேர்மாறு கொசைன் தன் முதன்மை வீச்சகத்திலிருந்து எடுக்கிறது.",
+    "checkTa": "இரு கோணங்களின் கொசைன் மதிப்பு மூன்றின் வர்க்கமூலம் வகுத்தல் இரண்டு. முதன்மை வீச்சகத்தில் பையின் ஆறில் ஒரு பங்கில் கொசைன் அம்மதிப்பை அடைகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use cosine’s evenness and identify the angle in the principal interval.",
+        "ta": "கொசைனின் இரட்டைத் தன்மையைப் பயன்படுத்தி முதன்மை இடைவெளிக்குள் உள்ள கோணத்தைக் காண்க.",
+        "math": [
+          "\\cos\\left(-\\frac\\pi6\\right)=\\cos\\frac\\pi6",
+          "-\\frac\\pi6\\notin[0,\\pi],\\quad\\frac\\pi6\\in[0,\\pi]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Return the positive principal angle.",
+        "ta": "நேர்ம முதன்மைக் கோணத்தை விடையாக எழுதுக.",
+        "math": [
+          "\\cos^{-1}\\!\\left[\\cos\\left(-\\frac\\pi6\\right)\\right]=\\frac\\pi6"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.2-q3": {
+    "diagram": null,
+    "planEn": "Reflect the principal angle about the middle of the inverse cosine range.",
+    "checkEn": "At input one, the identity pairs angles zero and pi. At input zero, both sides equal one half of pi.",
+    "planTa": "நேர்மாறு கொசைனின் வீச்சக நடுப்புள்ளியைப் பொறுத்து முதன்மைக் கோணத்தைப் பிரதிபலிக்கவும்.",
+    "checkTa": "உள்ளீடு ஒன்று எனில் முற்றொருமை பூச்சியம், பை ஆகிய கோணங்களை இணைக்கிறது. உள்ளீடு பூச்சியம் எனில் இரு பக்கங்களும் அரைப் பைக்குச் சமம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Name the principal angle and show that its supplement is also principal.",
+        "ta": "முதன்மைக் கோணத்தைக் குறிப்பிட்டு அதன் மிகைநிரப்புக் கோணமும் முதன்மை வீச்சகத்தில் இருப்பதைக் காட்டுக.",
+        "math": [
+          "\\theta=\\cos^{-1}x,\\quad -1\\le x\\le1",
+          "0\\le\\theta\\le\\pi\\;\\Rightarrow\\;0\\le\\pi-\\theta\\le\\pi"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take the cosine of the supplementary angle.",
+        "ta": "மிகைநிரப்புக் கோணத்தின் கொசைன் மதிப்பைக் காண்க.",
+        "math": [
+          "\\cos(\\pi-\\theta)=-\\cos\\theta=-x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use uniqueness on the principal interval to establish the identity.",
+        "ta": "முதன்மை இடைவெளியில் கோணம் தனித்தது என்பதைப் பயன்படுத்தி முற்றொருமையை நிறுவுக.",
+        "math": [
+          "\\cos^{-1}(-x)=\\pi-\\cos^{-1}x"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.2-q4": {
+    "diagram": null,
+    "planEn": "Use a standard cosine value in the interval from zero to pi.",
+    "checkEn": "The inverse cosine of a positive number is acute. An angle of sixty degrees has horizontal unit-circle coordinate one half.",
+    "planTa": "பூச்சியம் முதல் பை வரையிலான இடைவெளியில் ஒரு சிறப்புக் கொசைன் மதிப்பைப் பயன்படுத்துக.",
+    "checkTa": "நேர்ம எண்ணின் நேர்மாறு கொசைன் ஒரு குறுங்கோணம். அலகு வட்டத்தில் அறுபது பாகைக் கோணத்தின் கிடைமட்ட ஆயத்தொலைவு ஓர் அரை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Identify a standard angle and verify its principal range.",
+        "ta": "சிறப்புக் கோணத்தைக் கண்டறிந்து அது முதன்மை வீச்சகத்தில் உள்ளதா எனச் சரிபார்க்கவும்.",
+        "math": [
+          "\\cos\\frac\\pi3=\\frac12,\\quad\\frac\\pi3\\in[0,\\pi]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the corresponding inverse cosine.",
+        "ta": "அதற்குரிய நேர்மாறு கொசைன் மதிப்பை எழுதுக.",
+        "math": [
+          "\\cos^{-1}\\left(\\frac12\\right)=\\frac\\pi3"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.2-q5-i": {
+    "diagram": null,
+    "planEn": "The same positive input belongs to both inverse functions. Determine each angle before adding.",
+    "checkEn": "The two principal angles make a right angle. One more copy of the cosine angle adds sixty degrees to give one hundred fifty degrees.",
+    "planTa": "அதே நேர்ம உள்ளீடு இரு நேர்மாறு சார்புகளுக்கும் பொருந்தும். கூட்டுவதற்கு முன் ஒவ்வொரு கோணத்தையும் காண்க.",
+    "checkTa": "இரு முதன்மைக் கோணங்களும் சேர்ந்து ஒரு செங்கோணமாகும். மேலும் ஒரு கொசைன் கோணத்தைச் சேர்ப்பதால் அறுபது பாகை கூடி நூற்றைம்பது பாகை கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Evaluate the two inverse functions on their principal ranges.",
+        "ta": "இரு நேர்மாறு சார்புகளையும் அவற்றின் முதன்மை வீச்சகத்தில் மதிப்பிடுக.",
+        "math": [
+          "\\cos^{-1}\\left(\\frac12\\right)=\\frac\\pi3",
+          "\\sin^{-1}\\left(\\frac12\\right)=\\frac\\pi6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Double the inverse cosine and add the inverse sine.",
+        "ta": "நேர்மாறு கொசைனை இருமடங்காக்கி நேர்மாறு சைனைக் கூட்டுக.",
+        "math": [
+          "2\\cdot\\frac\\pi3+\\frac\\pi6=\\frac{5\\pi}6"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.2-q5-ii": {
+    "diagram": null,
+    "planEn": "Use the lower endpoint of the inverse sine range for the negative unit input.",
+    "checkEn": "The first angle is sixty degrees and the second is negative ninety degrees. Their sum is negative thirty degrees.",
+    "planTa": "எதிர்ம அலகு உள்ளீட்டுக்கு நேர்மாறு சைன் வீச்சகத்தின் கீழ் முனையைப் பயன்படுத்துக.",
+    "checkTa": "முதல் கோணம் அறுபது பாகை, இரண்டாவது எதிர்ம தொண்ணூறு பாகை. அவற்றின் கூடுதல் எதிர்ம முப்பது பாகை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the principal value of each inverse function.",
+        "ta": "ஒவ்வொரு நேர்மாறு சார்பின் முதன்மை மதிப்பையும் காண்க.",
+        "math": [
+          "\\cos^{-1}\\left(\\frac12\\right)=\\frac\\pi3",
+          "\\sin^{-1}(-1)=-\\frac\\pi2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Put both angle terms over a common denominator.",
+        "ta": "இரு கோண உறுப்புகளையும் ஒரே பகுதியில் எழுதிக் கூட்டுக.",
+        "math": [
+          "\\frac\\pi3-\\frac\\pi2=-\\frac\\pi6"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.2-q5-iii": {
+    "diagram": null,
+    "planEn": "Combine the two products into the cosine of a single angle before applying the inverse function.",
+    "checkEn": "Each given angle is positive and less than one quarter of pi. Their sum is therefore within the first quadrant.",
+    "planTa": "நேர்மாறு சார்பைப் பயன்படுத்தும் முன் இரு பெருக்கல்களையும் ஒரே கோணத்தின் கொசைனாகச் சேர்க்கவும்.",
+    "checkTa": "கொடுத்த ஒவ்வொரு கோணமும் நேர்மம், பையின் நான்கில் ஒரு பங்கை விடக் குறைவு. எனவே அவற்றின் கூடுதல் முதல் கால்பகுதியில் உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Recognize the cosine addition identity.",
+        "ta": "கொசைன் கூட்டல் முற்றொருமையை அடையாளம் காண்க.",
+        "math": [
+          "A=\\frac\\pi7,\\quad B=\\frac\\pi{17}",
+          "\\cos A\\cos B-\\sin A\\sin B=\\cos(A+B)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the two angles and verify the sum is in the principal range.",
+        "ta": "இரு கோணங்களையும் கூட்டி அந்தக் கூடுதல் முதன்மை வீச்சகத்தில் உள்ளதா எனச் சரிபார்க்கவும்.",
+        "math": [
+          "A+B=\\frac{24\\pi}{119}\\in[0,\\pi]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take the inverse cosine on that range.",
+        "ta": "அந்த வீச்சகத்தில் நேர்மாறு கொசைன் மதிப்பைக் காண்க.",
+        "math": [
+          "\\cos^{-1}\\bigl(\\cos(A+B)\\bigr)=\\frac{24\\pi}{119}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.2-q6-i": {
+    "diagram": null,
+    "planEn": "The two inverse functions must be defined at the same value of x. Set the absolute value of x as a separate variable.",
+    "checkEn": "At either outer endpoint, the sine argument is one and the cosine argument is minus one. Increasing the absolute value beyond five takes both arguments outside the real domains.",
+    "planTa": "x-இன் ஒரே மதிப்பில் இரு நேர்மாறு சார்புகளும் வரையறுக்கப்பட்டிருக்க வேண்டும். x-இன் தனிமதிப்பைத் தனி மாறியாகக் கொள்க.",
+    "checkTa": "இரு வெளி முனைகளிலும் சைன் உள்ளீடு ஒன்று, கொசைன் உள்ளீடு எதிர்ம ஒன்று. தனிமதிப்பு ஐந்தைத் தாண்டினால் இரு உள்ளீடுகளும் மெய் சார்பகங்களுக்கு வெளியே செல்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the inverse sine input bounds.",
+        "ta": "நேர்மாறு சைனின் உள்ளீட்டு எல்லைகளைப் பயன்படுத்துக.",
+        "math": [
+          "u=|x|,\\quad u\\ge0",
+          "-1\\le\\frac{u-2}{3}\\le1\\;\\Rightarrow\\;-1\\le u\\le5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the same input bounds to inverse cosine and solve.",
+        "ta": "அதே உள்ளீட்டு எல்லைகளை நேர்மாறு கொசைனுக்குப் பயன்படுத்தித் தீர்க்கவும்.",
+        "math": [
+          "-1\\le\\frac{1-u}{4}\\le1",
+          "-3\\le u\\le5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Intersect the restrictions and convert back from the absolute value.",
+        "ta": "கட்டுப்பாடுகளுக்குப் பொதுவான பகுதியைக் கண்டு, தனிமதிப்பிலிருந்து மீண்டும் x-ன் எல்லைகளைக் காண்க.",
+        "math": [
+          "0\\le u\\le5",
+          "-5\\le x\\le5"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.2-q6-ii": {
+    "diagram": null,
+    "planEn": "The expression defines a real sum wherever both terms are real.",
+    "checkEn": "At the left endpoint the two values are negative one half of pi and pi. At the right endpoint they are one half of pi and zero. Both sums are defined.",
+    "planTa": "இரு உறுப்புகளும் மெய் மதிப்புகளை எடுக்கும் இடங்களில் அவற்றின் கூடுதல் மெய்யெண்ணாக வரையறுக்கப்படுகிறது.",
+    "checkTa": "இடது முனையில் இரு மதிப்புகள் எதிர்ம அரைப் பை, பை. வலது முனையில் அவை அரைப் பை, பூச்சியம். இரு முனைகளிலும் கூடுதல் வரையறுக்கப்படுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the real input domain of each summand.",
+        "ta": "ஒவ்வொரு கூட்டல் உறுப்பின் மெய் உள்ளீட்டுச் சார்பகத்தையும் காண்க.",
+        "math": [
+          "\\operatorname{dom}(\\sin^{-1})=[-1,1]",
+          "\\operatorname{dom}(\\cos^{-1})=[-1,1]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take their intersection.",
+        "ta": "இரு சார்பகங்களுக்கும் பொதுவான பகுதியைக் காண்க.",
+        "math": [
+          "\\operatorname{dom}(g)=[-1,1]"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.2-q7": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2023",
+      "question": "33",
+      "marks": 3
+    },
+    "planEn": "The two given bounds lie in the inverse cosine principal range. Use the decreasing cosine on that whole range.",
+    "checkEn": "For an interior test, x equal to one sixth makes the cosine input minus one half. Its inverse cosine is two thirds of pi, which satisfies both strict bounds.",
+    "planTa": "கொடுத்த இரு எல்லைகளும் நேர்மாறு கொசைனின் முதன்மை வீச்சகத்தில் உள்ளன. அந்த முழு வீச்சகத்திலும் குறையும் கொசைனைப் பயன்படுத்துக.",
+    "checkTa": "உட்புறச் சோதனையாக x ஆறில் ஒன்று எனில் கொசைன் உள்ளீடு எதிர்ம அரை. அதன் நேர்மாறு கொசைன் பையின் மூன்றில் இரு பங்கு. அது இரு கடுமையான எல்லைகளையும் நிறைவு செய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Cosine is decreasing on the principal interval, so applying it reverses both comparisons.",
+        "ta": "முதன்மை இடைவெளியில் கொசைன் குறையும் சார்பு. எனவே கொசைனைப் பயன்படுத்தினால் இரு சமனின்மைக் குறிகளும் திசை மாறும்.",
+        "math": [
+          "\\cos\\pi<3x-1<\\cos\\frac\\pi2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the two cosine bounds and add one throughout.",
+        "ta": "இரு எல்லைக் கொசைன் மதிப்புகளைக் கண்டு, எல்லா உறுப்புகளுடனும் ஒன்றைக் கூட்டுக.",
+        "math": [
+          "-1<3x-1<0",
+          "0<3x<1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide by three, preserving both strict comparisons.",
+        "ta": "இரு கட்டுப்பாடுகளிலும் சமம் சேராமல் மூன்றால் வகுக்கவும்.",
+        "math": [
+          "0<x<\\frac13"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.2-q8-i": {
+    "diagram": null,
+    "planEn": "The same input occurs in both inverse functions. Use the complementary-angle identity.",
+    "checkEn": "On the unit circle, a cosine of four fifths gives an acute angle. The sine of its complement is also four fifths, so the two angles total one right angle.",
+    "planTa": "இரு நேர்மாறு சார்புகளிலும் ஒரே உள்ளீடு வருகிறது. குறைநிரப்புக் கோண முற்றொருமையைப் பயன்படுத்துக.",
+    "checkTa": "அலகு வட்டத்தில் ஐந்தில் நான்கு என்ற கொசைன் மதிப்பு ஒரு குறுங்கோணத்தைக் கொடுக்கும். அதன் குறைநிரப்புக் கோணத்தின் சைன் ஐந்தில் நான்கு. ஆகவே இரு கோணங்களின் கூடுதல் ஒரு செங்கோணம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Relate the two principal angles by complementation.",
+        "ta": "இரு முதன்மைக் கோணங்களையும் குறைநிரப்புக் கோண உறவால் இணைக்கவும்.",
+        "math": [
+          "\\theta=\\sin^{-1}\\left(\\frac45\\right)",
+          "\\cos^{-1}\\left(\\frac45\\right)=\\frac\\pi2-\\theta"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add them before taking the outer cosine.",
+        "ta": "வெளிக் கொசைனை எடுக்கும் முன் இரு கோணங்களையும் கூட்டுக.",
+        "math": [
+          "\\cos\\left(\\frac\\pi2-\\theta+\\theta\\right)=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.2-q8-ii": {
+    "diagram": null,
+    "planEn": "Cosine has the same value at an angle and at its difference from a full turn. Apply this to each inverse cosine separately.",
+    "checkEn": "The two reflected angles are one hundred twenty and one hundred thirty-five degrees. The sum is two hundred fifty-five degrees, or seventeen twelfths of pi.",
+    "planTa": "ஒரு கோணத்திலும் அதை ஒரு முழுச் சுற்றிலிருந்து கழித்துக் கிடைக்கும் கோணத்திலும் கொசைன் மதிப்பு ஒன்றே. ஒவ்வொரு நேர்மாறு கொசைனுக்கும் இதைத் தனித்தனியாகப் பயன்படுத்துக.",
+    "checkTa": "பிரதிபலித்த கோணங்கள் நூற்றிருபது, நூற்று முப்பத்தைந்து பாகைகள். அவற்றின் கூடுதல் இருநூற்று ஐம்பத்தைந்து பாகை, அதாவது பையின் பன்னிரண்டில் பதினேழு பங்கு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Reflect the first angle into the principal interval.",
+        "ta": "முதல் கோணத்தை முதன்மை இடைவெளிக்குள் பிரதிபலிக்கவும்.",
+        "math": [
+          "2\\pi-\\frac{4\\pi}3=\\frac{2\\pi}3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Reflect the second angle using the same full turn.",
+        "ta": "அதே முழுச் சுற்றைப் பயன்படுத்தி இரண்டாவது கோணத்தைப் பிரதிபலிக்கவும்.",
+        "math": [
+          "2\\pi-\\frac{5\\pi}4=\\frac{3\\pi}4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the two principal values.",
+        "ta": "இரு முதன்மை மதிப்புகளையும் கூட்டுக.",
+        "math": [
+          "\\frac{2\\pi}3+\\frac{3\\pi}4=\\frac{17\\pi}{12}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.3-q1-i": {
+    "diagram": null,
+    "planEn": "Inverse tangent accepts every real number. The square root supplies the condition on the input.",
+    "checkEn": "At either endpoint the square root is zero. Inverse tangent is defined there, so both endpoints are included.",
+    "planTa": "நேர்மாறு தொடுகோட்டுச் சார்பு எல்லா மெய்யெண்களையும் ஏற்கிறது. வர்க்கமூலமே உள்ளீட்டிற்கு நிபந்தனை விதிக்கிறது.",
+    "checkTa": "இரு முனைகளிலும் வர்க்கமூலம் பூச்சியம். பூச்சியத்தில் நேர்மாறு தொடுகோட்டுச் சார்பு வரையறுக்கப்பட்டுள்ளது. எனவே இரு முனைகளும் சேரும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Require a nonnegative radicand.",
+        "ta": "வர்க்கமூலத்தின் உட்கோவை குறையெண்ணல்ல என விதிக்கவும்.",
+        "math": [
+          "9-x^2\\ge0\\quad\\Longrightarrow\\quad x^2\\le9"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve the inequality and include both endpoints.",
+        "ta": "சமனின்மையைத் தீர்த்து இரு முனைகளையும் சேர்க்கவும்.",
+        "math": [
+          "-3\\le x\\le3",
+          "\\boxed{[-3,3]}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.3-q1-ii": {
+    "diagram": null,
+    "planEn": "The argument of inverse tangent is a polynomial. It is real at every real input.",
+    "checkEn": "The constant scaling and subtraction act on the output. The domain remains the whole real line.",
+    "planTa": "நேர்மாறு தொடுகோட்டுச் சார்பின் உள்ளீடு ஒரு பல்லுறுப்புக் கோவை. ஒவ்வொரு மெய்யெண் உள்ளீட்டிற்கும் அது மெய்யெண்ணாகும்.",
+    "checkTa": "மாறிலிப் பெருக்கலும் கழித்தலும் வெளியீட்டில் செயல்படுகின்றன. அனைத்து மெய்யெண்களும் சார்பகத்தில் அடங்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Check the inner polynomial and the inverse-tangent domain.",
+        "ta": "உட்பல்லுறுப்புக் கோவையையும் நேர்மாறு தொடுகோட்டுச் சார்பின் சார்பகத்தையும் சரிபார்க்கவும்.",
+        "math": [
+          "x\\in\\mathbb R\\quad\\Longrightarrow\\quad1-x^2\\in\\mathbb R"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the domain.",
+        "ta": "சார்பகத்தை எழுதுக.",
+        "math": [
+          "\\boxed{\\mathbb R}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.3-q2-i": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2024",
+      "question": "28",
+      "marks": 2
+    },
+    "planEn": "Tangent has period pi. Subtract one period to locate the angle in the principal inverse-tangent interval.",
+    "checkEn": "Both angles have tangent one. The reduced angle is inside the open principal interval.",
+    "planTa": "தொடுகோட்டுச் சார்பின் காலம் பை. நேர்மாறு தொடுகோட்டுச் சார்பின் முதன்மை இடைவெளியில் உள்ள கோணத்தைக் காண ஒரு காலத்தைக் கழிக்கவும்.",
+    "checkTa": "இரு கோணங்களுக்கும் தொடுகோட்டு மதிப்பு ஒன்று. குறைக்கப்பட்ட கோணம் முதன்மைத் திறந்த இடைவெளிக்குள் உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract one period from the inner angle.",
+        "ta": "உட்கோணத்திலிருந்து ஒரு காலத்தைக் கழிக்கவும்.",
+        "math": [
+          "\\dfrac{5\\pi}4-\\pi=\\dfrac\\pi4",
+          "\\tan\\dfrac{5\\pi}4=\\tan\\dfrac\\pi4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Choose the principal inverse-tangent value.",
+        "ta": "நேர்மாறு தொடுகோட்டுச் சார்பின் முதன்மை மதிப்பைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "-\\dfrac\\pi2<\\dfrac\\pi4<\\dfrac\\pi2",
+          "\\boxed{\\dfrac\\pi4}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.3-q2-ii": {
+    "diagram": null,
+    "planEn": "Compare the given angle with the two principal interval endpoints.",
+    "checkEn": "Tangent is strictly increasing and one-to-one on the principal interval. The inverse therefore returns the original angle.",
+    "planTa": "கொடுத்த கோணத்தை முதன்மை இடைவெளியின் இரு முனைகளுடன் ஒப்பிடுக.",
+    "checkTa": "முதன்மை இடைவெளியில் தொடுகோட்டுச் சார்பு கண்டிப்பாக அதிகரிக்கும் ஒன்றுக்கொன்று சார்பு. எனவே நேர்மாறு சார்பு கொடுத்த கோணத்தைத் திரும்பத் தருகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Verify that the angle is in the principal interval.",
+        "ta": "கோணம் முதன்மை இடைவெளிக்குள் உள்ளதைச் சரிபார்க்கவும்.",
+        "math": [
+          "-\\dfrac\\pi2<-\\dfrac\\pi6<\\dfrac\\pi2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the inverse on that interval.",
+        "ta": "அந்த இடைவெளியில் நேர்மாறு சார்பைப் பயன்படுத்துக.",
+        "math": [
+          "\\tan^{-1}\\left(\\tan\\left(-\\dfrac\\pi6\\right)\\right)=\\boxed{-\\dfrac\\pi6}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.3-q3-i": {
+    "diagram": null,
+    "planEn": "The inner inverse tangent accepts every real input and returns an angle where tangent is defined.",
+    "checkEn": "The original input is real. Applying tangent to the principal angle recovers this input.",
+    "planTa": "உள்ளே உள்ள நேர்மாறு தொடுகோட்டுச் சார்பு அனைத்து மெய் உள்ளீடுகளையும் ஏற்கிறது. அது தொடுகோட்டுச் சார்பு வரையறுக்கப்பட்ட கோணத்தைத் தருகிறது.",
+    "checkTa": "கொடுத்த உள்ளீடு ஒரு மெய்யெண். முதன்மைக் கோணத்தின் தொடுகோட்டு மதிப்பைக் காணும்போது அந்த உள்ளீடு மீண்டும் கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the composition identity for real inputs.",
+        "ta": "மெய் உள்ளீடுகளுக்கான தொகுப்புச் சார்பு முற்றொருமையைப் பயன்படுத்துக.",
+        "math": [
+          "\\tan(\\tan^{-1}u)=u\\quad(u\\in\\mathbb R)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the given real input.",
+        "ta": "கொடுத்த மெய் உள்ளீட்டைப் பிரதியிடுக.",
+        "math": [
+          "\\tan\\left(\\tan^{-1}\\left(\\dfrac{7\\pi}4\\right)\\right)=\\boxed{\\dfrac{7\\pi}4}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.3-q3-ii": {
+    "diagram": null,
+    "planEn": "The inner inverse tangent accepts every real input and returns an angle where tangent is defined.",
+    "checkEn": "The original input is real. Applying tangent to the principal angle recovers this input.",
+    "planTa": "உள்ளே உள்ள நேர்மாறு தொடுகோட்டுச் சார்பு அனைத்து மெய் உள்ளீடுகளையும் ஏற்கிறது. அது தொடுகோட்டுச் சார்பு வரையறுக்கப்பட்ட கோணத்தைத் தருகிறது.",
+    "checkTa": "கொடுத்த உள்ளீடு ஒரு மெய்யெண். முதன்மைக் கோணத்தின் தொடுகோட்டு மதிப்பைக் காணும்போது அந்த உள்ளீடு மீண்டும் கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the composition identity for real inputs.",
+        "ta": "மெய் உள்ளீடுகளுக்கான தொகுப்புச் சார்பு முற்றொருமையைப் பயன்படுத்துக.",
+        "math": [
+          "\\tan(\\tan^{-1}u)=u\\quad(u\\in\\mathbb R)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the given real input.",
+        "ta": "கொடுத்த மெய் உள்ளீட்டைப் பிரதியிடுக.",
+        "math": [
+          "\\tan\\left(\\tan^{-1}\\left(1947\\right)\\right)=\\boxed{1947}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.3-q3-iii": {
+    "diagram": null,
+    "planEn": "The inner inverse tangent accepts every real input and returns an angle where tangent is defined.",
+    "checkEn": "The original input is real. Applying tangent to the principal angle recovers this input.",
+    "planTa": "உள்ளே உள்ள நேர்மாறு தொடுகோட்டுச் சார்பு அனைத்து மெய் உள்ளீடுகளையும் ஏற்கிறது. அது தொடுகோட்டுச் சார்பு வரையறுக்கப்பட்ட கோணத்தைத் தருகிறது.",
+    "checkTa": "கொடுத்த உள்ளீடு ஒரு மெய்யெண். முதன்மைக் கோணத்தின் தொடுகோட்டு மதிப்பைக் காணும்போது அந்த உள்ளீடு மீண்டும் கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the composition identity for real inputs.",
+        "ta": "மெய் உள்ளீடுகளுக்கான தொகுப்புச் சார்பு முற்றொருமையைப் பயன்படுத்துக.",
+        "math": [
+          "\\tan(\\tan^{-1}u)=u\\quad(u\\in\\mathbb R)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the given real input.",
+        "ta": "கொடுத்த மெய் உள்ளீட்டைப் பிரதியிடுக.",
+        "math": [
+          "\\tan\\left(\\tan^{-1}\\left(-0.2021\\right)\\right)=\\boxed{-0.2021}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.3-q4-i": {
+    "diagram": null,
+    "planEn": "Find the principal inverse-cosine and inverse-sine angles, then test whether tangent is defined at their difference.",
+    "checkEn": "Both printed keys give infinity. Tangent grows to positive infinity from the left and falls to negative infinity from the right. The requested point value is undefined.",
+    "planTa": "நேர்மாறு கொசைன் மற்றும் நேர்மாறு சைனின் முதன்மைக் கோணங்களைக் காண்க. அவற்றின் வித்தியாசத்தில் தொடுகோட்டுச் சார்பு வரையறுக்கப்பட்டுள்ளதா எனச் சரிபார்க்கவும்.",
+    "checkTa": "இரு அச்சு விடைகளிலும் முடிவிலி தரப்பட்டுள்ளது. இடப்புறத்திலிருந்து தொடுகோட்டுச் சார்பு மிகை முடிவிலியையும், வலப்புறத்திலிருந்து குறை முடிவிலியையும் அணுகுகிறது. கேட்ட புள்ளி மதிப்பு வரையறுக்கப்படவில்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract the two principal angles.",
+        "ta": "இரு முதன்மைக் கோணங்களைக் கழிக்கவும்.",
+        "math": [
+          "\\cos^{-1}\\left(\\dfrac12\\right)=\\dfrac\\pi3",
+          "\\sin^{-1}\\left(-\\dfrac12\\right)=-\\dfrac\\pi6",
+          "\\dfrac\\pi3-\\left(-\\dfrac\\pi6\\right)=\\dfrac\\pi2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The cosine denominator is zero, so the tangent value is undefined.",
+        "ta": "கொசைன் பகுதி பூச்சியம் என்பதால் தொடுகோட்டு மதிப்பு வரையறுக்கப்படவில்லை.",
+        "math": [
+          "\\sin\\dfrac\\pi2=1,\\quad\\cos\\dfrac\\pi2=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.3-q4-ii": {
+    "diagram": null,
+    "planEn": "Both principal angles are acute. Use their defining ratios to obtain the positive sine and cosine values.",
+    "checkEn": "The difference of the two products is negative. Multiplying the numerator and denominator by the square root of five gives the rationalized form.",
+    "planTa": "இரு முதன்மைக் கோணங்களும் குறுங்கோணங்கள். அவற்றை வரையறுக்கும் விகிதங்களிலிருந்து மிகை சைன், கொசைன் மதிப்புகளைக் காண்க.",
+    "checkTa": "இரு பெருக்கற்பலன்களின் வித்தியாசம் குறையெண். தொகுதியையும் பகுதியையும் ஐந்தின் வர்க்கமூலத்தால் பெருக்கினால் விகிதமுறுப் பகுதி கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the positive ratios for the two principal angles.",
+        "ta": "இரு முதன்மைக் கோணங்களுக்கான மிகை விகிதங்களைக் காண்க.",
+        "math": [
+          "A=\\tan^{-1}\\left(\\dfrac12\\right),\\quad B=\\cos^{-1}\\left(\\dfrac45\\right)",
+          "\\sin A=\\dfrac1{\\sqrt5},\\quad\\cos A=\\dfrac2{\\sqrt5}",
+          "\\sin B=\\dfrac35,\\quad\\cos B=\\dfrac45"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the sine-difference identity.",
+        "ta": "சைன் வித்தியாச முற்றொருமையைப் பயன்படுத்துக.",
+        "math": [
+          "\\sin(A-B)=\\sin A\\cos B-\\cos A\\sin B",
+          "=\\dfrac{4}{5\\sqrt5}-\\dfrac{6}{5\\sqrt5}=-\\dfrac{2}{5\\sqrt5}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Rationalize the denominator.",
+        "ta": "பகுதியை விகிதமுறு எண்ணாக்குக.",
+        "math": [
+          "\\boxed{-\\dfrac{2\\sqrt5}{25}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch4-ex4.3-q4-iii": {
+    "diagram": null,
+    "planEn": "The two acute angles use the same side lengths with different opposite sides. Determine the sine and cosine of each one.",
+    "checkEn": "Cosine of a difference uses the sum of the two products. The equal products give the final fraction.",
+    "planTa": "இரு குறுங்கோணங்களுக்கும் ஒரே பக்க நீளங்கள் உள்ளன. அவற்றின் எதிர்ப்பக்கங்கள் வேறுபடுகின்றன. ஒவ்வொரு கோணத்தின் சைன், கொசைன் மதிப்புகளைக் காண்க.",
+    "checkTa": "கொசைன் வித்தியாச முற்றொருமை இரு பெருக்கற்பலன்களின் கூட்டலைப் பயன்படுத்துகிறது. சமமான பெருக்கற்பலன்களிலிருந்து இறுதிப் பின்னம் கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the positive ratios for each acute angle.",
+        "ta": "ஒவ்வொரு குறுங்கோணத்திற்கும் மிகை விகிதங்களைக் காண்க.",
+        "math": [
+          "A=\\sin^{-1}\\left(\\dfrac45\\right),\\quad B=\\tan^{-1}\\left(\\dfrac34\\right)",
+          "\\sin A=\\dfrac45,\\quad\\cos A=\\dfrac35",
+          "\\sin B=\\dfrac35,\\quad\\cos B=\\dfrac45"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute in the cosine-difference identity.",
+        "ta": "கொசைன் வித்தியாச முற்றொருமையில் பிரதியிடுக.",
+        "math": [
+          "\\cos(A-B)=\\cos A\\cos B+\\sin A\\sin B",
+          "=\\dfrac35\\cdot\\dfrac45+\\dfrac45\\cdot\\dfrac35"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the equal products.",
+        "ta": "சமமான பெருக்கற்பலன்களைக் கூட்டுக.",
+        "math": [
+          "\\dfrac{12}{25}+\\dfrac{12}{25}=\\boxed{\\dfrac{24}{25}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.1-q1": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2026",
+      "question": "25",
+      "marks": 2
+    },
+    "planEn": "A radius through a contact point is perpendicular to the tangent. Find the centres on the perpendicular through the origin.",
+    "checkEn": "Substituting the origin into both centre-radius equations verifies the contact point. «0^2+(0\\mp5)^2=25».",
+    "planTa": "தொடுபுள்ளி வழியே செல்லும் ஆரம் தொடுகோட்டுக்குச் செங்குத்தானது. ஆதிப்புள்ளி வழிச் செல்லும் செங்குத்துக் கோட்டில் மையங்களைக் காண்க.",
+    "checkTa": "ஆதிப்புள்ளியை இரு மையம்-ஆரச் சமன்பாடுகளிலும் பிரதியிட்டுத் தொடுபுள்ளியைச் சரிபார்க்கவும். «0^2+(0\\mp5)^2=25».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The radius at the contact point is vertical. Identify its two possible endpoints.",
+        "ta": "தொடுபுள்ளியிலுள்ள ஆரம் செங்குத்தாக அமையும். அதன் இரு சாத்திய முனைப்புள்ளிகளைக் காண்க.",
+        "math": [
+          "(h,k)\\in\\{(0,5),(0,-5)\\}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the standard equations and expand to obtain the two general equations.",
+        "ta": "திட்ட வடிவச் சமன்பாடுகளை எழுதி விரித்து, இரு பொது வடிவச் சமன்பாடுகளைக் காண்க.",
+        "math": [
+          "x^2+(y\\mp5)^2=25",
+          "x^2+y^2\\mp10y=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.1-q10": {
+    "diagram": null,
+    "planEn": "Evaluate the given polynomial at each point. Use the sign to compare squared distance from the centre with the squared radius.",
+    "checkEn": "Completing the squares confirms the squared radius and the meaning of the sign test. «F=\\left(x-\\frac52\\right)^2+(y+1)^2-\\frac{49}4».",
+    "planTa": "கொடுத்த கோவையை ஒவ்வொரு புள்ளியிலும் கணக்கிடுக. குறியைப் பயன்படுத்தி மையத்திலிருந்து தொலைவின் வர்க்கத்தையும் ஆரத்தின் வர்க்கத்தையும் ஒப்பிடுக.",
+    "checkTa": "முழு வர்க்கமாக்குதல் ஆரத்தின் வர்க்கத்தையும் குறிச் சோதனையின் பொருளையும் உறுதிப்படுத்துகிறது. «F=\\left(x-\\frac52\\right)^2+(y+1)^2-\\frac{49}4».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute the points into the circle polynomial.",
+        "ta": "வட்டக் கோவையில் புள்ளிகளைப் பிரதியிடுக.",
+        "math": [
+          "F(-2,1)=12",
+          "F(0,0)=-5",
+          "F(-4,-3)=34"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Positive values lie outside, negative values inside, and zero on the boundary. Classify the three values in order.",
+        "ta": "மிகை மதிப்பு வெளியேயும், குறை மதிப்பு உள்ளேயும், பூச்சியம் வட்டத்தின் மீதும் அமையும். மூன்று புள்ளிகளையும் வரிசையில் வகைப்படுத்துக.",
+        "math": [
+          "12>0,\\quad-5<0,\\quad34>0"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.1-q11-i": {
+    "diagram": null,
+    "planEn": "The equation is already in standard form. Inspect the two nonnegative squares and the right-hand side.",
+    "checkEn": "Substitute the centre in the original equation. «0^2+(-2+2)^2=0».",
+    "planTa": "சமன்பாடு ஏற்கெனவே திட்ட வடிவில் உள்ளது. இரு குறையற்ற வர்க்கங்களையும் வலப்பக்கத்தையும் கவனிக்கவும்.",
+    "checkTa": "மையத்தை மூலச் சமன்பாட்டில் பிரதியிடுக. «0^2+(-2+2)^2=0».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The right side of the standard equation is zero. The nonnegative radius is therefore zero.",
+        "ta": "திட்ட வடிவச் சமன்பாட்டின் வலப்பக்கம் பூச்சியம். எனவே குறையற்ற ஆரம் பூச்சியம்.",
+        "math": [
+          "r^2=0\\quad\\Longrightarrow\\quad r=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Both squares must vanish. The locus consists of the centre alone.",
+        "ta": "இரு வர்க்கங்களும் பூச்சியமாக வேண்டும். மையப் புள்ளி மட்டுமே நியமப்பாதையாகும்.",
+        "math": [
+          "x=0,\\qquad y=-2,\\qquad r=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.1-q11-ii": {
+    "diagram": null,
+    "planEn": "Group the coordinate terms, then complete each square. Read the centre and radius from standard form.",
+    "checkEn": "The two added squares and the moved constant give the required squared radius. «9+4-4=3^2».",
+    "planTa": "ஆய உறுப்புகளைத் தொகுத்து ஒவ்வொன்றையும் முழு வர்க்கமாக்குக. திட்ட வடிவத்திலிருந்து மையத்தையும் ஆரத்தையும் பெறுக.",
+    "checkTa": "கூட்டிய இரு வர்க்கங்களும் இடம் மாற்றிய மாறிலியும் ஆரத்தின் வர்க்கத்தைத் தருகின்றன. «9+4-4=3^2».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Complete the square in each coordinate.",
+        "ta": "ஒவ்வோர் ஆயத்திற்கும் முழு வர்க்கமாக்குக.",
+        "math": [
+          "(x+3)^2+(y-2)^2=9"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Read the centre from the shifts and take the nonnegative square root for the radius.",
+        "ta": "வர்க்கங்களின் மாற்றங்களிலிருந்து மையத்தைப் பெறுக. குறையற்ற வர்க்கமூலம் ஆரம்.",
+        "math": [
+          "(h,k)=(-3,2),\\quad r=3"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.1-q11-iii": {
+    "diagram": null,
+    "historical": {
+      "session": "June 2025",
+      "question": "25",
+      "marks": 2
+    },
+    "planEn": "Halve each linear coefficient and square the result. Add those constants to both sides.",
+    "checkEn": "The constant on the right equals the original moved constant plus the two completion terms. «3+\\frac14+1=\\frac{17}4».",
+    "planTa": "ஒவ்வொரு நேரியல் கெழுவையும் பாதியாக்கி வர்க்கப்படுத்துக. அந்த மாறிலிகளை இரு பக்கங்களிலும் கூட்டுக.",
+    "checkTa": "வலப்பக்கத்தில் இடம் மாற்றிய மாறிலியுடன் இரு முழு வர்க்க உறுப்புகளும் சேர்கின்றன. «3+\\frac14+1=\\frac{17}4».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Complete the squares using one quarter and one.",
+        "ta": "கால் பங்கையும் ஒன்றையும் கூட்டி முழு வர்க்கமாக்குக.",
+        "math": [
+          "\\left(x-\\frac12\\right)^2+(y+1)^2=\\frac{17}4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Read the centre and take the positive square root for the radius.",
+        "ta": "மையத்தைப் பெறுக. நேர்ம வர்க்கமூலத்தை ஆரமாக எடுக்கவும்.",
+        "math": [
+          "(h,k)=\\left(\\frac12,-1\\right),\\quad r=\\frac{\\sqrt{17}}2"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.1-q11-iv": {
+    "diagram": null,
+    "planEn": "Normalize the two squared coefficients to one before completing the squares.",
+    "checkEn": "Squaring the obtained radius returns the right side of the standard form. «\\left(\\frac32\\right)^2=\\frac94».",
+    "planTa": "முழு வர்க்கமாக்கும் முன் இரு வர்க்க உறுப்புகளின் கெழுக்களையும் ஒன்றாக மாற்றுக.",
+    "checkTa": "கிடைத்த ஆரத்தை வர்க்கப்படுத்தினால் திட்ட வடிவத்தின் வலப்பக்கம் கிடைக்கும். «\\left(\\frac32\\right)^2=\\frac94».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Divide by two, then complete each square.",
+        "ta": "இரண்டால் வகுத்த பின் ஒவ்வோர் ஆயத்தையும் முழு வர்க்கமாக்குக.",
+        "math": [
+          "x^2+y^2-3x+2y+1=0",
+          "\\left(x-\\frac32\\right)^2+(y+1)^2=\\frac94"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Read the centre and choose the nonnegative radius.",
+        "ta": "மையத்தைப் பெற்று, குறையற்ற ஆரத்தைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "(h,k)=\\left(\\frac32,-1\\right),\\quad r=\\frac32"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.1-q12": {
+    "diagram": null,
+    "planEn": "A circle has equal squared coordinate coefficients and no mixed coordinate term. Use those conditions to find both parameters.",
+    "checkEn": "The squared radius is positive, so the locus is a circle. «5^2=25».",
+    "planTa": "வட்டச் சமன்பாட்டில் ஆய வர்க்கங்களின் கெழுக்கள் சமம். கலப்பு ஆய உறுப்பு இல்லை. இந்நிபந்தனைகளால் இரு அளபுருக்களையும் காண்க.",
+    "checkTa": "ஆரத்தின் வர்க்கம் நேர்மம். எனவே நியமப்பாதை வட்டம். «5^2=25».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Match the squared coordinate coefficients and set the mixed coefficient to zero.",
+        "ta": "ஆய வர்க்கங்களின் கெழுக்களைச் சமப்படுத்தி கலப்பு உறுப்பின் கெழுவைப் பூச்சியமாக்குக.",
+        "math": [
+          "q=3,\\quad 3-p=0\\quad\\Longrightarrow\\quad p=q=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the parameters and divide the entire equation by three.",
+        "ta": "அளபுருக்களைப் பிரதியிட்டு முழுச் சமன்பாட்டையும் மூன்றால் வகுக்கவும்.",
+        "math": [
+          "x^2+y^2-2x=24"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Complete the square to read the centre and radius.",
+        "ta": "முழு வர்க்கமாக்கி மையத்தையும் ஆரத்தையும் கண்டறிக.",
+        "math": [
+          "(x-1)^2+y^2=25",
+          "(h,k)=(1,0),\\quad r=5"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.1-q2": {
+    "diagram": null,
+    "planEn": "The distance from the centre to a point on the circle is the radius. Use its square directly in the standard equation.",
+    "checkEn": "The vertical distance is seven units and the horizontal distance is one unit. «1^2+7^2=50».",
+    "planTa": "மையத்திலிருந்து வட்டத்தின் மீதுள்ள ஒரு புள்ளிக்கான தொலைவு ஆரம். அதன் வர்க்கத்தை நேரடியாகத் திட்ட வடிவத்தில் பயன்படுத்துக.",
+    "checkTa": "செங்குத்துத் தொலைவு ஏழு அலகுகள். கிடைமட்டத் தொலைவு ஓர் அலகு. «1^2+7^2=50».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Calculate the squared radius from the point and centre.",
+        "ta": "புள்ளியையும் மையத்தையும் பயன்படுத்தி ஆரத்தின் வர்க்கத்தைக் கணக்கிடுக.",
+        "math": [
+          "r^2=(3-2)^2+(6+1)^2=50"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the centre and squared radius into the standard circle equation.",
+        "ta": "வட்டத்தின் திட்ட வடிவத்தில் மையத்தையும் ஆரத்தின் வர்க்கத்தையும் பிரதியிடுக.",
+        "math": [
+          "(x-2)^2+(y+1)^2=50"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.1-q3": {
+    "diagram": null,
+    "planEn": "Tangency makes the two axis distances equal. Use the quadrant of the given point, then impose the distance to that point.",
+    "checkEn": "Check the smaller radius against the squared distance from its centre to the given point. «(2-4)^2+(2-2)^2=2^2».",
+    "planTa": "தொடுநிலையால் இரு அச்சுகளுக்கும் உள்ள தொலைவுகள் சமம். கொடுத்த புள்ளியின் காற்பகுதியைப் பயன்படுத்தி அதன் தொலைவையும் சமப்படுத்துக.",
+    "checkTa": "சிறிய ஆரத்துக்கு மையத்திலிருந்து கொடுத்த புள்ளிக்கான தொலைவின் வர்க்கத்தைச் சரிபார்க்கவும். «(2-4)^2+(2-2)^2=2^2».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Put the centre at distance r from both axes in the third quadrant.",
+        "ta": "மூன்றாம் காற்பகுதியில் இரு அச்சுகளிலிருந்தும் ஆரத் தொலைவில் மையத்தை அமைக்கவும்.",
+        "math": [
+          "(h,k)=(-r,-r),\\qquad r>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the given point into the distance condition and factor the quadratic.",
+        "ta": "தொலைவு நிபந்தனையில் கொடுத்த புள்ளியைப் பிரதியிட்டு இருபடிச் சமன்பாட்டைக் காரணிப்படுத்துக.",
+        "math": [
+          "(r-4)^2+(r-2)^2=r^2",
+          "r^2-12r+20=(r-2)(r-10)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Both roots are positive. Substitute them and expand the two circle equations.",
+        "ta": "இரு மூலங்களும் நேர்மம். அவற்றைப் பிரதியிட்டு இரு வட்டச் சமன்பாடுகளையும் விரிக்கவும்.",
+        "math": [
+          "x^2+y^2+4x+4y+4=0",
+          "x^2+y^2+20x+20y+100=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.1-q4": {
+    "diagram": null,
+    "planEn": "Find the common point of the two lines. Its distance from the stated centre determines the circle.",
+    "checkEn": "The derived point satisfies the first line equation. «3(5)-2(7)-1=0».",
+    "planTa": "இரு கோடுகளின் பொதுப் புள்ளியைக் காண்க. கொடுத்த மையத்திலிருந்து அப்புள்ளிக்கான தொலைவு வட்டத்தைத் தீர்மானிக்கிறது.",
+    "checkTa": "கிடைத்த புள்ளி முதல் கோட்டுச் சமன்பாட்டைப் பூர்த்தி செய்கிறது. «3(5)-2(7)-1=0».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Solve the two line equations to locate their intersection.",
+        "ta": "இரு கோட்டுச் சமன்பாடுகளையும் தீர்த்து அவற்றின் வெட்டுப்புள்ளியைக் காண்க.",
+        "math": [
+          "3x-2(27-4x)-1=0",
+          "(x,y)=(5,7)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the intersection and centre to find the radius and the circle equation.",
+        "ta": "வெட்டுப்புள்ளியையும் மையத்தையும் பயன்படுத்தி ஆரத்தையும் வட்டச் சமன்பாட்டையும் காண்க.",
+        "math": [
+          "r^2=(5-2)^2+(7-3)^2=25",
+          "(x-2)^2+(y-3)^2=25"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.1-q5": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2024",
+      "question": "26",
+      "marks": 2
+    },
+    "planEn": "The centre is the diameter midpoint. The radius is half the distance between the endpoints.",
+    "checkEn": "Check that the first diameter endpoint satisfies the general equation. «3^2+4^2-5(3)+3(4)-22=0».",
+    "planTa": "விட்டத்தின் நடுப்புள்ளி மையம். முனைப்புள்ளிகளுக்கிடையிலான தொலைவின் பாதி ஆரம்.",
+    "checkTa": "விட்டத்தின் முதல் முனைப்புள்ளி பொதுச் சமன்பாட்டைப் பூர்த்தி செய்கிறது எனச் சரிபார்க்கவும். «3^2+4^2-5(3)+3(4)-22=0».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Average the endpoint coordinates for the centre. Quarter the squared diameter length for the squared radius.",
+        "ta": "முனைப்புள்ளிகளின் ஆயங்களைச் சராசரியாக்கி மையத்தைக் காண்க. விட்ட நீளத்தின் வர்க்கத்தில் நான்கில் ஒரு பங்கு ஆரத்தின் வர்க்கம்.",
+        "math": [
+          "(h,k)=\\left(\\frac52,-\\frac32\\right)",
+          "r^2=\\frac{1^2+11^2}{4}=\\frac{61}{2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Insert the centre and radius and expand the equation.",
+        "ta": "மையத்தையும் ஆரத்தையும் பிரதியிட்டுச் சமன்பாட்டை விரிக்கவும்.",
+        "math": [
+          "x^2+y^2-5x+3y-22=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.1-q6": {
+    "diagram": null,
+    "planEn": "The centre lies on the perpendicular bisector of any chord. Use the horizontal chord, then impose the distance to the third point.",
+    "checkEn": "Check each of the given points against the final equation. «1^2+0^2=(-1)^2+0^2=0^2+1^2».",
+    "planTa": "எந்த நாணின் செங்குத்து இருசமவெட்டியிலும் மையம் அமையும். கிடைமட்ட நாணைப் பயன்படுத்தி மூன்றாம் புள்ளிக்கான தொலைவைச் சமப்படுத்துக.",
+    "checkTa": "மூன்று புள்ளிகளையும் இறுதிச் சமன்பாட்டில் சரிபார்க்கவும். «1^2+0^2=(-1)^2+0^2=0^2+1^2».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The symmetric points force the centre onto the vertical axis. Equate squared distances to (1, 0) and (0, 1).",
+        "ta": "சமச்சீர் புள்ளிகளால் மையம் செங்குத்து அச்சில் அமைகிறது. மையத்திலிருந்து (1, 0), (0, 1) ஆகியவற்றுக்கான தொலைவுகளின் வர்க்கங்களைச் சமப்படுத்துக.",
+        "math": [
+          "1+k^2=(1-k)^2\\quad\\Longrightarrow\\quad k=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The centre is the origin and the radius is one.",
+        "ta": "மையம் ஆதிப்புள்ளி. ஆரம் ஓர் அலகு.",
+        "math": [
+          "x^2+y^2=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.1-q7": {
+    "diagram": null,
+    "planEn": "Intersect the diameter lines to find the centre. Use the area to find the squared radius.",
+    "checkEn": "The centre satisfies both diameter equations. «3+2=5,\\qquad 3-2=1».",
+    "planTa": "விட்டக் கோடுகளின் வெட்டுப்புள்ளியை மையமாகக் காண்க. பரப்பைப் பயன்படுத்தி ஆரத்தின் வர்க்கத்தைக் காண்க.",
+    "checkTa": "மையம் இரண்டு விட்டக் கோட்டுச் சமன்பாடுகளையும் பூர்த்தி செய்கிறது. «3+2=5,\\qquad 3-2=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The centre is the common point of the two diameter lines. Add their equations and substitute.",
+        "ta": "இரு விட்டக் கோடுகளின் பொதுப் புள்ளி மையம். அவற்றின் சமன்பாடுகளைக் கூட்டிப் பிரதியிடுக.",
+        "math": [
+          "2x=6,\\quad x=3,\\quad y=2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the area to derive the squared radius, then write the equation.",
+        "ta": "பரப்பைப் பயன்படுத்தி ஆரத்தின் வர்க்கத்தைக் கண்டு சமன்பாட்டை எழுதுக.",
+        "math": [
+          "\\pi r^2=9\\pi\\quad\\Longrightarrow\\quad r^2=9",
+          "(x-3)^2+(y-2)^2=9"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.1-q8": {
+    "diagram": null,
+    "planEn": "A line is tangent if its perpendicular distance from the centre equals the circle radius. Write the line in general form to find this distance.",
+    "checkEn": "Either intercept gives a perpendicular distance of four units. «\\frac{12}3=4».",
+    "planTa": "மையத்திலிருந்து கோட்டுக்கான செங்குத்துத் தொலைவு ஆரத்திற்குச் சமமெனில் அது தொடுகோடு. இத்தொலைவைக் காண கோட்டைப் பொது வடிவத்தில் எழுதுக.",
+    "checkTa": "இரு வெட்டுத்துண்டுகளிலும் செங்குத்துத் தொலைவு நான்கு அலகுகள். «\\frac{12}3=4».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Translate tangency into distance from the origin to the line.",
+        "ta": "ஆதிப்புள்ளியிலிருந்து கோட்டுக்கான செங்குத்துத் தொலைவைப் பயன்படுத்தித் தொடுநிலையை எழுதுக.",
+        "math": [
+          "\\frac{|c|}{\\sqrt{(2\\sqrt2)^2+1}}=4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The distance denominator is three. The absolute value gives the two intercepts.",
+        "ta": "தொலைவுச் சூத்திரத்தின் வகுத்தல் எண் மூன்று. முழுமதிப்பு இரு வெட்டுத்துண்டுகளைத் தருகிறது.",
+        "math": [
+          "\\frac{|c|}3=4\\quad\\Longrightarrow\\quad c=\\pm12"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.1-q9": {
+    "diagram": null,
+    "planEn": "Find the centre by completing squares. Use the radius slope to find the normal and the perpendicular tangent.",
+    "checkEn": "The slopes confirm perpendicularity. «(-5)\\left(\\frac15\\right)=-1».",
+    "planTa": "முழு வர்க்கமாக்கி மையத்தைக் காண்க. ஆரத்தின் சாய்வைப் பயன்படுத்திச் செங்கோட்டையும் அதற்குச் செங்குத்தான தொடுகோட்டையும் காண்க.",
+    "checkTa": "சாய்வுகள் செங்குத்தான அமைப்பை உறுதிப்படுத்துகின்றன. «(-5)\\left(\\frac15\\right)=-1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Complete both squares and read the circle centre.",
+        "ta": "இரு ஆய உறுப்புகளையும் முழு வர்க்கமாக்கி வட்டத்தின் மையத்தைக் காண்க.",
+        "math": [
+          "(x-3)^2+(y+3)^2=26"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the normal slope through the centre and the contact point. Its negative reciprocal is the tangent slope.",
+        "ta": "மையத்தையும் தொடுபுள்ளியையும் இணைக்கும் செங்கோட்டின் சாய்வைக் காண்க. அதன் எதிர்மத் தலைகீழி தொடுகோட்டின் சாய்வு.",
+        "math": [
+          "m_{\\mathrm n}=-5,\\qquad m_{\\mathrm t}=\\frac15"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the contact point with each slope. Write the tangent first and the normal second.",
+        "ta": "ஒவ்வொரு சாய்வுடனும் தொடுபுள்ளியைப் பயன்படுத்துக. முதலில் தொடுகோட்டையும் அடுத்து செங்கோட்டையும் எழுதுக.",
+        "math": [
+          "x-5y+8=0",
+          "5x+y-12=0"
+        ]
+      }
+    ]
   }
 };

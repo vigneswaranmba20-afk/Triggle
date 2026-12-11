@@ -63,11 +63,9 @@
       "taPage": 151,
       "prompt": [
         {
-          "en": "Find the period and amplitude of (iii)",
-          "ta": "பின்வருவனவற்றின் காலம் மற்றும் வீச்சு காண்க. (iii)",
-          "math": [
-            "y=4\\sin(-2x)"
-          ]
+          "en": "Find the period and amplitude of (iii) «y=4\\sin(-2x)».",
+          "ta": "பின்வருவனவற்றின் காலம் மற்றும் வீச்சு காண்க. (iii) «y=4\\sin(-2x)».",
+          "math": []
         }
       ]
     },
@@ -100,11 +98,9 @@
       "taPage": 151,
       "prompt": [
         {
-          "en": "Find the value of (ii)",
-          "ta": "மதிப்பு காண்க (ii)",
-          "math": [
-            "\\sin^{-1}\\left(\\sin\\left(\\dfrac{5\\pi}{4}\\right)\\right)"
-          ]
+          "en": "Find the value of (ii) «\\sin^{-1}\\left(\\sin\\left(\\dfrac{5\\pi}{4}\\right)\\right)».",
+          "ta": "மதிப்பு காண்க (ii) «\\sin^{-1}\\left(\\sin\\left(\\dfrac{5\\pi}{4}\\right)\\right)».",
+          "math": []
         }
       ]
     },
@@ -137,11 +133,9 @@
       "taPage": 151,
       "prompt": [
         {
-          "en": "Find the domain of the following (ii)",
-          "ta": "பின்வருவனவற்றிற்கு சார்பகம் காண்க (ii)",
-          "math": [
-            "g(x)=2\\sin^{-1}(2x-1)-\\dfrac\\pi4"
-          ]
+          "en": "Find the domain of the following (ii) «g(x)=2\\sin^{-1}(2x-1)-\\dfrac\\pi4».",
+          "ta": "பின்வருவனவற்றிற்கு சார்பகம் காண்க (ii) «g(x)=2\\sin^{-1}(2x-1)-\\dfrac\\pi4».",
+          "math": []
         }
       ]
     },
@@ -150,11 +144,9 @@
       "taPage": 151,
       "prompt": [
         {
-          "en": "Find the value of",
-          "ta": "மதிப்பு காண்க",
-          "math": [
-            "\\sin^{-1}\\!\\left(\\begin{aligned}&\\sin\\dfrac{5\\pi}{9}\\cos\\dfrac\\pi9\\\\ &+\\cos\\dfrac{5\\pi}{9}\\sin\\dfrac\\pi9\\end{aligned}\\right)"
-          ]
+          "en": "Find the value of «\\sin^{-1}\\!\\left(\\begin{aligned}&\\sin\\dfrac{5\\pi}{9}\\cos\\dfrac\\pi9\\\\ &+\\cos\\dfrac{5\\pi}{9}\\sin\\dfrac\\pi9\\end{aligned}\\right)».",
+          "ta": "மதிப்பு காண்க «\\sin^{-1}\\!\\left(\\begin{aligned}&\\sin\\dfrac{5\\pi}{9}\\cos\\dfrac\\pi9\\\\ &+\\cos\\dfrac{5\\pi}{9}\\sin\\dfrac\\pi9\\end{aligned}\\right)».",
+          "math": []
         }
       ]
     }

@@ -8,7 +8,7 @@
   },
   "chapter": 5,
   "exercise": "5.1",
-  "sourceReview": "Compared English page 182 to Tamil pages 199–200. Preserved differences in phrasing about general and standard form.",
+  "sourceReview": "Visually verified all twelve numbered questions and four Q11 parts in the 2025 Volume I English printed page 182 (PDF 190) and Tamil printed pages 199–200 (PDF 207–208). The existing bilingual transcription preserves Q1–Q3 output wording and all printed mathematical data. Compared the keys on English printed page 287 (PDF 295) and Tamil printed page 315 (PDF 323).",
   "questions": {
     "1": {
       "enPage": 182,
@@ -19,7 +19,8 @@
           "ta": "ஆரம் 5 செ.மீ. அலகுகள் உடையதும், «x»-அச்சை ஆதிப்புள்ளியில் தொட்டுச் செல்வதுமான வட்டத்தின் சமன்பாட்டைத் தருவிக்க.",
           "math": []
         }
-      ]
+      ],
+      "sourceNotationDifference": "English asks for the equations of the circles in general form. Tamil uses singular wording for the circle equation and does not prescribe a form. The printed geometry permits two circles in both media."
     },
     "2": {
       "enPage": 182,
@@ -30,7 +31,8 @@
           "ta": "«(2,-1)» என்ற புள்ளியை மையமாகவும், «(3,6)» என்ற புள்ளி வழிச் செல்வதுமான வட்டத்தின் சமன்பாடு காண்க.",
           "math": []
         }
-      ]
+      ],
+      "sourceNotationDifference": "English explicitly asks for standard form. Tamil asks for the circle equation without prescribing its form."
     },
     "3": {
       "enPage": 182,
@@ -41,7 +43,8 @@
           "ta": "இரு அச்சுக்களையும் தொட்டுச் செல்வதும், «(-4,-2)» என்ற புள்ளி வழிச் செல்வதுமான வட்டத்தின் சமன்பாடு காண்க.",
           "math": []
         }
-      ]
+      ],
+      "sourceNotationDifference": "English explicitly asks for general form. Tamil asks for the circle equation without prescribing its form. The data determine two circles."
     },
     "4": {
       "enPage": 182,
@@ -131,7 +134,8 @@
             "x^2+(y+2)^2=0"
           ]
         }
-      ]
+      ],
+      "sourceNotationDifference": "Both printings give zero on the right-hand side. The locus is a single point, a degenerate circle of radius zero."
     },
     "11-ii": {
       "enPage": 182,

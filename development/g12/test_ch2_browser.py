@@ -7,6 +7,8 @@ import os
 from pathlib import Path
 import threading
 from playwright.sync_api import expect, sync_playwright
+from socrates_hydra import overlay
+from test_browser import open_detailed_solution
 
 
 class Silent(SimpleHTTPRequestHandler):
@@ -103,6 +105,7 @@ def run(build, shots):
     url = f'http://127.0.0.1:{server.server_port}/'
     shots.mkdir(parents=True, exist_ok=True)
     questions = json.loads((build / 'questions.json').read_text())
+    overlays = overlay((build / 'socrates-ch6-data.js').read_text(encoding='utf-8'))
     chapters = {q['chapter'] for q in questions}
     rows = [q for q in questions if q['chapter'] == 2 and q.get('kind') != 'textbook-example']
     assert len(rows) == 112, len(rows)
@@ -142,7 +145,7 @@ def run(build, shots):
                 for r in rows:
                     p.evaluate('(id) => location.hash = id', r['id'])
                     p.wait_for_function('(id) => document.querySelector("main").dataset.route === id', arg=r['id'])
-                    p.locator('#deep').evaluate('d => d.open = true')
+                    open_detailed_solution(p, r['id'], overlays)
                     assert p.locator('.answer').inner_text().strip(), r['id']
                     assert p.locator('.katex-error').count() == 0, r['id']
                     assert p.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (lang, r['id'])
@@ -190,7 +193,7 @@ def run(build, shots):
                         p.wait_for_function('(id) => document.querySelector("main").dataset.route === id', arg=rid)
                         p.locator('#main h1').wait_for()
                         if rid.startswith('g12'):
-                            p.locator('#deep').evaluate('d => d.open = true')
+                            open_detailed_solution(p, rid, overlays)
                         check_layout(p)
                         if (w, lang, rid) in [
                             (390, 'en', 'chapter-2'),
@@ -216,12 +219,21 @@ def run(build, shots):
                         p.goto(f'{url}?lang={lang}#{route}')
                         expect(p.locator('main')).to_have_attribute('data-route', route)
                         expect(p.locator('html')).to_have_attribute('lang', lang)
-                        control = p.locator('.solution-figure summary')
-                        expect(control).to_have_text('Figure' if lang == 'en' else 'படம்')
-                        plot = p.locator('.solution-figure img')
-                        expect(plot).to_be_hidden()
-                        control.focus()
-                        control.press('Enter')
+                        if route in overlays:
+                            panel = open_detailed_solution(p, route, overlays)
+                            step = overlays[route]['diagramPlacement']['detailedStep']
+                            figure = panel.locator(f'[data-solution-step="{step}"] .socrates-figure')
+                            control = figure.locator('.example-figure-open')
+                            expect(control).to_have_attribute('aria-label', 'Enlarge figure' if lang == 'en' else 'படத்தைப் பெரிதாக்கு')
+                            plot = figure.locator('img')
+                            control.press('Enter')
+                            expect(p.locator('.example-figure-dialog img')).to_be_visible()
+                        else:
+                            control = p.locator('.solution-figure summary')
+                            expect(control).to_have_text('Figure' if lang == 'en' else 'படம்')
+                            plot = p.locator('.solution-figure img')
+                            expect(plot).to_be_hidden()
+                            control.press('Enter')
                         expect(plot).to_be_visible()
                         assert plot.evaluate('img => img.complete && img.naturalWidth > 0')
                         assert endpoint in plot.get_attribute('alt')
@@ -230,8 +242,13 @@ def run(build, shots):
                         if w == 390:
                             p.evaluate('document.fonts.ready')
                             p.screenshot(path=shots / f'{lang}-{w}-{route}.png', full_page=True)
-                        control.press('Space')
-                        expect(plot).to_be_hidden()
+                        if route in overlays:
+                            p.keyboard.press('Escape')
+                            expect(p.locator('.example-figure-dialog')).to_have_count(0)
+                            expect(control).to_be_focused()
+                        else:
+                            control.press('Space')
+                            expect(plot).to_be_hidden()
                     route = 'g12-ch2-ex2.2-q3'
                     p.goto(f'{url}?lang={lang}#{route}')
                     expect(p.locator('main')).to_have_attribute('data-route', route)

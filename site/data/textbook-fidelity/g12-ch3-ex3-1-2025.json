@@ -8,7 +8,7 @@
     "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
     "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
   },
-  "sourceReview": "English and Tamil page images compared. Source spellings preserved, including the printed Tamil spelling in Q1. In Q4, English prints a constant term of −6. Tamil omits the constant term. Both answer keys give the roots of the English equation.",
+  "sourceReview": "English and Tamil 2025 page images compared. The printed Tamil spelling in Q1 is preserved. Both media print the constant term −6 in Q4 (English printed p. 106, PDF p. 114 and Tamil printed p. 115, PDF p. 123), and both answer keys list the same roots.",
   "questions": {
     "1": {
       "enPage": 106,
@@ -63,8 +63,8 @@
           "math": []
         },
         {
-          "en": "«2», «\\dfrac12», and «1».",
-          "ta": "«2», «\\dfrac12», மற்றும் «1»",
+          "en": "«2», «\\dfrac12» and «1».",
+          "ta": "«2», «\\dfrac12» மற்றும் «1»",
           "math": []
         }
       ]
@@ -120,11 +120,10 @@
     "4": {
       "enPage": 106,
       "taPage": 115,
-      "sourceDiscrepancy": "Tamil prints 3x^3-16x^2+23x=0. English prints 3x^3-16x^2+23x-6=0. The Tamil polynomial has no pair of roots with product 1. Both keys list the roots of the English equation.",
       "prompt": [
         {
           "en": "Solve the equation «3x^3-16x^2+23x-6=0» if the product of two roots is 1.",
-          "ta": "«3x^3-16x^2+23x=0» எனும் சமன்பாட்டின் இரு மூலங்களின் பெருக்கல் 1 எனில் சமன்பாட்டினைத் தீர்க்க.",
+          "ta": "«3x^3-16x^2+23x-6=0» எனும் சமன்பாட்டின் இரு மூலங்களின் பெருக்கல் 1 எனில் சமன்பாட்டினைத் தீர்க்க.",
           "math": []
         }
       ]

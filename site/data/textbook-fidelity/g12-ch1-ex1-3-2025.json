@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "grade": 12,
+  "chapter": 1,
+  "exercise": "1.3",
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "sourceSha256": {
+    "en": "d930d0c7d4ca52ebdbceeeca3e2f11e372b0874024f69691b63a639d067feb3a",
+    "ta": "2aed3006325727da9cb9be4eaadb76d89586b71677200652c8c95b4ad66845e8"
+  },
+  "printedAnswerKeyPdfPage": {
+    "en": 290,
+    "ta": 318
+  },
+  "questions": {
+    "1-i": {
+      "enPage": 33,
+      "taPage": 36,
+      "prompt": [
+        {
+          "en": "Solve the following system of linear equations by matrix inversion method: (i) «2x + 5y = -2», «x + 2y = -3»",
+          "ta": "பின்வரும் நேரியச் சமன்பாட்டுத் தொகுப்புகளை நேர்மாறு அணி காணல் முறையில் தீர்க்க: (i) «2x + 5y = -2», «x + 2y = -3»",
+          "math": []
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 33,
+      "taPage": 36,
+      "prompt": [
+        {
+          "en": "Solve the following system of linear equations by matrix inversion method: (ii) «2x - y = 8», «3x + 2y = -2»",
+          "ta": "பின்வரும் நேரியச் சமன்பாட்டுத் தொகுப்புகளை நேர்மாறு அணி காணல் முறையில் தீர்க்க: (ii) «2x - y = 8», «3x + 2y = -2»",
+          "math": []
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 33,
+      "taPage": 36,
+      "prompt": [
+        {
+          "en": "Solve the following system of linear equations by matrix inversion method: (iii) «2x + 3y - z = 9», «x + y + z = 9», «3x - y - z = -1»",
+          "ta": "பின்வரும் நேரியச் சமன்பாட்டுத் தொகுப்புகளை நேர்மாறு அணி காணல் முறையில் தீர்க்க: (iii) «2x + 3y - z = 9», «x + y + z = 9», «3x - y - z = -1»",
+          "math": []
+        }
+      ]
+    },
+    "1-iv": {
+      "enPage": 33,
+      "taPage": 36,
+      "prompt": [
+        {
+          "en": "Solve the following system of linear equations by matrix inversion method: (iv) «x + y + z - 2 = 0», «6x - 4y + 5z - 31 = 0», «5x + 2y + 2z = 13»",
+          "ta": "பின்வரும் நேரியச் சமன்பாட்டுத் தொகுப்புகளை நேர்மாறு அணி காணல் முறையில் தீர்க்க: (iv) «x + y + z - 2 = 0», «6x - 4y + 5z - 31 = 0», «5x + 2y + 2z = 13»",
+          "math": []
+        }
+      ]
+    },
+    "2": {
+      "enPage": 33,
+      "taPage": 36,
+      "prompt": [
+        {
+          "en": "If A = «\\begin{bmatrix}-5 & 1 & 3 \\\\ 7 & 1 & -5 \\\\ 1 & -1 & 1\\end{bmatrix}» and B = «\\begin{bmatrix}1 & 1 & 2 \\\\ 3 & 2 & 1 \\\\ 2 & 1 & 3\\end{bmatrix}», find the products AB and BA and hence solve the system of equations «x+y+2z=1», «3x+2y+z=7», «2x+y+3z=2».",
+          "ta": "A = «\\begin{bmatrix}-5 & 1 & 3 \\\\ 7 & 1 & -5 \\\\ 1 & -1 & 1\\end{bmatrix}» மற்றும் B = «\\begin{bmatrix}1 & 1 & 2 \\\\ 3 & 2 & 1 \\\\ 2 & 1 & 3\\end{bmatrix}» எனில் பெருக்கற்பலன் AB மற்றும் BA காண்க. இதன் மூலம் «x+y+2z=1», «3x+2y+z=7», «2x+y+3z=2» என்ற நேரியச் சமன்பாட்டுத் தொகுப்பைத் தீர்க்கவும்.",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 33,
+      "taPage": 36,
+      "prompt": [
+        {
+          "en": "A man is appointed in a job with a monthly salary of certain amount and a fixed amount of annual increment. If his salary was ₹ 19,800 per month at the end of the first month after 3 years of service and ₹ 23,400 per month at the end of the first month after 9 years of service, find his starting salary and his annual increment. (Use matrix inversion method to solve the problem.)",
+          "ta": "ஒருவர் ஒரு குறிப்பிட்ட மாத ஊதியத்தில் ஒரு பணியில் அமர்த்தப்படுகிறார். ஒவ்வொரு ஆண்டும் ஒரு நிலையான ஊதிய உயர்வு அவருக்கு வழங்கப்படுகிறது. 3 ஆண்டுகளுக்குப் பிறகு அவர் பெறும் ஊதியம் ₹19,800 மற்றும் 9 ஆண்டுகளுக்குப் பிறகு அவர் பெறும் ஊதியம் ₹23,400 எனில் அவருடைய ஆரம்ப ஊதியம் மற்றும் ஆண்டு உயர்வு எவ்வளவு என்பதைக் காண்க. (நேர்மாறு அணி காணல் முறையில் இக்கணக்கைத் தீர்க்க.)",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "The English text specifies the first month after each stated period of service. Tamil states the amounts after three and nine years. Both specify a fixed annual increment."
+    },
+    "4": {
+      "enPage": 33,
+      "taPage": 36,
+      "prompt": [
+        {
+          "en": "Four men and 4 women can finish a piece of work jointly in 3 days while 2 men and 5 women can finish the same work jointly in 4 days. Find the time taken by one man alone and that of one woman alone to finish the same work by using matrix inversion method.",
+          "ta": "4 ஆடவரும் 4 மகளிரும் சேர்ந்து ஒரு குறிப்பிட்ட வேலையை 3 நாட்களில் செய்து முடிப்பார்கள். அதே வேலையை 2 ஆடவரும் 5 மகளிரும் சேர்ந்து 4 நாட்களில் முடிப்பார்கள் எனில் அவ்வேலையை ஓர் ஆடவர் மற்றும் ஒரு மகளிர் தனித்தனியாக செய்து முடிப்பதற்கு எத்தனை நாட்களாகும்?",
+          "math": []
+        }
+      ],
+      "sourceDiscrepancy": "The English wording explicitly requests matrix inversion. This direction does not appear in the printed Tamil Q4. The data and requested durations agree."
+    },
+    "5": {
+      "enPage": 33,
+      "taPage": 36,
+      "prompt": [
+        {
+          "en": "The prices of three commodities A, B and C are ₹ x, y and z per units respectively. A person P purchases 4 units of B and sells two units of A and 5 units of C. Person Q purchases 2 units of C and sells 3 units of A and one unit of B. Person R purchases one unit of A and sells 3 unit of B and one unit of C. In the process, P, Q and R earn ₹ 15,000, ₹ 1,000 and ₹ 4,000 respectively. Find the prices per unit of A, B and C. (Use matrix inversion method to solve the problem.)",
+          "ta": "A, B மற்றும் C என்ற பொருட்களின் விலை ஓர் அலகிற்கு முறையே ₹ x, y மற்றும் z ஆகும். P என்பவர் B-ல் 4 அலகுகள் வாங்கி, A-ல் 2 அலகையும் C-ல் 5 அலகையும் விற்கிறார். Q என்பவர் C-ல் 2 அலகுகள் வாங்கி A-ல் 3 அலகுகள் மற்றும் B-ல் 1 அலகையும் விற்கிறார். R என்பவர் A-ல் 1 அலகை வாங்கி, B-ல் 3 அலகையும் C-ல் ஒரு அலகையும் விற்கிறார். இவ்வணிகத்தில் P, Q மற்றும் R முறையே ₹15,000, ₹1,000 மற்றும் ₹4,000 வருமானம் ஈட்டுகின்றனர் எனில் A, B மற்றும் C பொருட்களின் ஓரலகு விலை எவ்வளவு என்பதைக் காண்க. (நேர்மாறு அணி காணல் முறையில் இக்கணக்கைத் தீர்க்க.)",
+          "math": []
+        }
+      ]
+    }
+  }
+}

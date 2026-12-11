@@ -15,8 +15,8 @@
       "eligibleReaderQuestionRoutes": 131,
       "existingExamAndDetailedExerciseRoutesPreserved": 0,
       "existingExamAndDetailedExampleRoutesPreserved": 0,
-      "newExamModeRoutes": 19,
-      "newDetailedModeRoutes": 19,
+      "newExamModeRoutes": 38,
+      "newDetailedModeRoutes": 38,
       "existingCanonicalFigureRoutes": 0,
       "dataDrivenInlineFigureRoutes": 0,
       "newIndependentPracticePairs": 1,
@@ -29,8 +29,8 @@
       "originalConceptMCQsInCatalogue": 24,
       "existingExactWholeQuestionExamMatches": 27,
       "dataDrivenMarks": {
-        "suggestedTotal": 17,
-        "officialWholeQuestionTotalWithSuggestedSteps": 2
+        "officialWholeQuestionTotalWithSuggestedSteps": 6,
+        "suggestedTotal": 32
       },
       "completeIds": [],
       "needsRefinementIds": [
@@ -188,9 +188,7 @@
         "g12-ch1-ex1.1-q6",
         "g12-ch1-ex1.1-q7",
         "g12-ch1-ex1.1-q8",
-        "g12-ch1-ex1.1-q9"
-      ],
-      "routesWithoutOverlay": [
+        "g12-ch1-ex1.1-q9",
         "g12-ch1-ex1.2-q1-i",
         "g12-ch1-ex1.2-q1-ii",
         "g12-ch1-ex1.2-q1-iii",
@@ -209,7 +207,9 @@
         "g12-ch1-ex1.3-q2",
         "g12-ch1-ex1.3-q3",
         "g12-ch1-ex1.3-q4",
-        "g12-ch1-ex1.3-q5",
+        "g12-ch1-ex1.3-q5"
+      ],
+      "routesWithoutOverlay": [
         "g12-ch1-ex1.4-q1-i",
         "g12-ch1-ex1.4-q1-ii",
         "g12-ch1-ex1.4-q1-iii",
@@ -312,8 +312,8 @@
       "eligibleReaderQuestionRoutes": 148,
       "existingExamAndDetailedExerciseRoutesPreserved": 0,
       "existingExamAndDetailedExampleRoutesPreserved": 0,
-      "newExamModeRoutes": 15,
-      "newDetailedModeRoutes": 15,
+      "newExamModeRoutes": 20,
+      "newDetailedModeRoutes": 20,
       "existingCanonicalFigureRoutes": 15,
       "dataDrivenInlineFigureRoutes": 2,
       "newIndependentPracticePairs": 1,
@@ -326,7 +326,7 @@
       "originalConceptMCQsInCatalogue": 23,
       "existingExactWholeQuestionExamMatches": 30,
       "dataDrivenMarks": {
-        "suggestedTotal": 13,
+        "suggestedTotal": 18,
         "officialWholeQuestionTotalWithSuggestedSteps": 2
       },
       "completeIds": [],
@@ -498,14 +498,14 @@
         "g12-ch2-ex2.2-q1-vi",
         "g12-ch2-ex2.2-q2-i",
         "g12-ch2-ex2.2-q2-ii",
-        "g12-ch2-ex2.2-q3"
-      ],
-      "routesWithoutOverlay": [
+        "g12-ch2-ex2.2-q3",
         "g12-ch2-ex2.3-q1-i",
         "g12-ch2-ex2.3-q1-ii",
         "g12-ch2-ex2.3-q2-i",
         "g12-ch2-ex2.3-q2-ii",
-        "g12-ch2-ex2.3-q3",
+        "g12-ch2-ex2.3-q3"
+      ],
+      "routesWithoutOverlay": [
         "g12-ch2-ex2.4-q1-i",
         "g12-ch2-ex2.4-q1-ii",
         "g12-ch2-ex2.4-q1-iii",
@@ -643,10 +643,10 @@
       "eligibleReaderQuestionRoutes": 86,
       "existingExamAndDetailedExerciseRoutesPreserved": 0,
       "existingExamAndDetailedExampleRoutesPreserved": 0,
-      "newExamModeRoutes": 0,
-      "newDetailedModeRoutes": 0,
+      "newExamModeRoutes": 27,
+      "newDetailedModeRoutes": 27,
       "existingCanonicalFigureRoutes": 2,
-      "dataDrivenInlineFigureRoutes": 0,
+      "dataDrivenInlineFigureRoutes": 1,
       "newIndependentPracticePairs": 1,
       "explicitAssessmentHolds": {},
       "conceptLessonsInCatalogue": 4,
@@ -656,7 +656,10 @@
       "canonicalTextbookMCQsHeld": 7,
       "originalConceptMCQsInCatalogue": 12,
       "existingExactWholeQuestionExamMatches": 22,
-      "dataDrivenMarks": {},
+      "dataDrivenMarks": {
+        "suggestedTotal": 25,
+        "officialWholeQuestionTotalWithSuggestedSteps": 2
+      },
       "completeIds": [],
       "needsRefinementIds": [
         "g12-ch3-ex3.1-q1",
@@ -749,8 +752,7 @@
         "g12-ch3-ex3.7-q8": "no_unique_key",
         "g12-ch3-ex3.7-q9": "language_specific_key"
       },
-      "newRoutesEditorialPending": [],
-      "routesWithoutOverlay": [
+      "newRoutesEditorialPending": [
         "g12-ch3-ex3.1-q1",
         "g12-ch3-ex3.1-q10",
         "g12-ch3-ex3.1-q2-i",
@@ -777,7 +779,9 @@
         "g12-ch3-ex3.3-q5",
         "g12-ch3-ex3.3-q6-i",
         "g12-ch3-ex3.3-q6-ii",
-        "g12-ch3-ex3.3-q7",
+        "g12-ch3-ex3.3-q7"
+      ],
+      "routesWithoutOverlay": [
         "g12-ch3-ex3.4-q1-i",
         "g12-ch3-ex3.4-q1-ii",
         "g12-ch3-ex3.4-q2",
@@ -846,10 +850,10 @@
       "eligibleReaderQuestionRoutes": 110,
       "existingExamAndDetailedExerciseRoutesPreserved": 0,
       "existingExamAndDetailedExampleRoutesPreserved": 0,
-      "newExamModeRoutes": 0,
-      "newDetailedModeRoutes": 0,
+      "newExamModeRoutes": 35,
+      "newDetailedModeRoutes": 35,
       "existingCanonicalFigureRoutes": 7,
-      "dataDrivenInlineFigureRoutes": 0,
+      "dataDrivenInlineFigureRoutes": 1,
       "newIndependentPracticePairs": 1,
       "explicitAssessmentHolds": {},
       "conceptLessonsInCatalogue": 3,
@@ -859,7 +863,10 @@
       "canonicalTextbookMCQsHeld": 1,
       "originalConceptMCQsInCatalogue": 9,
       "existingExactWholeQuestionExamMatches": 13,
-      "dataDrivenMarks": {},
+      "dataDrivenMarks": {
+        "suggestedTotal": 33,
+        "officialWholeQuestionTotalWithSuggestedSteps": 2
+      },
       "completeIds": [],
       "needsRefinementIds": [
         "g12-ch4-ex4.1-q1-i",
@@ -976,8 +983,7 @@
       "sourceBlocked": {
         "g12-ch4-ex4.6-q10": "no_unique_key"
       },
-      "newRoutesEditorialPending": [],
-      "routesWithoutOverlay": [
+      "newRoutesEditorialPending": [
         "g12-ch4-ex4.1-q1-i",
         "g12-ch4-ex4.1-q1-ii",
         "g12-ch4-ex4.1-q2-i",
@@ -1012,7 +1018,9 @@
         "g12-ch4-ex4.3-q3-iii",
         "g12-ch4-ex4.3-q4-i",
         "g12-ch4-ex4.3-q4-ii",
-        "g12-ch4-ex4.3-q4-iii",
+        "g12-ch4-ex4.3-q4-iii"
+      ],
+      "routesWithoutOverlay": [
         "g12-ch4-ex4.4-q1-i",
         "g12-ch4-ex4.4-q1-ii",
         "g12-ch4-ex4.4-q1-iii",
@@ -1097,10 +1105,10 @@
       "eligibleReaderQuestionRoutes": 134,
       "existingExamAndDetailedExerciseRoutesPreserved": 0,
       "existingExamAndDetailedExampleRoutesPreserved": 0,
-      "newExamModeRoutes": 0,
-      "newDetailedModeRoutes": 0,
+      "newExamModeRoutes": 15,
+      "newDetailedModeRoutes": 15,
       "existingCanonicalFigureRoutes": 28,
-      "dataDrivenInlineFigureRoutes": 0,
+      "dataDrivenInlineFigureRoutes": 1,
       "newIndependentPracticePairs": 1,
       "explicitAssessmentHolds": {},
       "conceptLessonsInCatalogue": 3,
@@ -1110,7 +1118,10 @@
       "canonicalTextbookMCQsHeld": 3,
       "originalConceptMCQsInCatalogue": 9,
       "existingExactWholeQuestionExamMatches": 24,
-      "dataDrivenMarks": {},
+      "dataDrivenMarks": {
+        "suggestedTotal": 12,
+        "officialWholeQuestionTotalWithSuggestedSteps": 3
+      },
       "completeIds": [],
       "needsRefinementIds": [
         "g12-ch5-ex5.1-q1",
@@ -1251,8 +1262,7 @@
         "g12-ch5-ex5.6-q15": "site/data/textbook-fidelity/g12-ch5-ex5-6-2025.json",
         "g12-ch5-ex5.6-q6": "no_unique_key"
       },
-      "newRoutesEditorialPending": [],
-      "routesWithoutOverlay": [
+      "newRoutesEditorialPending": [
         "g12-ch5-ex5.1-q1",
         "g12-ch5-ex5.1-q10",
         "g12-ch5-ex5.1-q11-i",
@@ -1267,7 +1277,9 @@
         "g12-ch5-ex5.1-q6",
         "g12-ch5-ex5.1-q7",
         "g12-ch5-ex5.1-q8",
-        "g12-ch5-ex5.1-q9",
+        "g12-ch5-ex5.1-q9"
+      ],
+      "routesWithoutOverlay": [
         "g12-ch5-ex5.2-q1-i",
         "g12-ch5-ex5.2-q1-ii",
         "g12-ch5-ex5.2-q1-iii",
@@ -1410,8 +1422,8 @@
       "originalConceptMCQsInCatalogue": 9,
       "existingExactWholeQuestionExamMatches": 33,
       "dataDrivenMarks": {
-        "suggestedTotal": 131,
         "officialWholeQuestionTotalWithSuggestedSteps": 25,
+        "suggestedTotal": 131,
         "officialStepAllocation": 1
       },
       "completeIds": [
@@ -1602,8 +1614,8 @@
       "originalConceptMCQsInCatalogue": 12,
       "existingExactWholeQuestionExamMatches": 36,
       "dataDrivenMarks": {
-        "suggestedTotal": 168,
-        "officialWholeQuestionTotalWithSuggestedSteps": 29
+        "officialWholeQuestionTotalWithSuggestedSteps": 29,
+        "suggestedTotal": 168
       },
       "completeIds": [
         "g12-ch7-ex7.1-q1-i",
@@ -1986,8 +1998,8 @@
       "originalConceptMCQsInCatalogue": 12,
       "existingExactWholeQuestionExamMatches": 28,
       "dataDrivenMarks": {
-        "suggestedTotal": 123,
-        "officialWholeQuestionTotalWithSuggestedSteps": 20
+        "officialWholeQuestionTotalWithSuggestedSteps": 20,
+        "suggestedTotal": 123
       },
       "completeIds": [
         "g12-ch9-example-9.1",
@@ -2832,8 +2844,8 @@
       "originalConceptMCQsInCatalogue": 6,
       "existingExactWholeQuestionExamMatches": 17,
       "dataDrivenMarks": {
-        "officialWholeQuestionTotalWithSuggestedSteps": 11,
-        "suggestedTotal": 62
+        "suggestedTotal": 62,
+        "officialWholeQuestionTotalWithSuggestedSteps": 11
       },
       "completeIds": [],
       "needsRefinementIds": [

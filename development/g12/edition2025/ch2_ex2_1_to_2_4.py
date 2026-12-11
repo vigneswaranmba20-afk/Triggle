@@ -4,6 +4,7 @@ from content import block as b, ch2_item as q, pair as p, textbook_item, textboo
 
 EX21 = textbook_source('g12-ch2-ex2-1-2025.json')
 EX22 = textbook_source('g12-ch2-ex2-2-2025.json')
+EX23 = textbook_source('g12-ch2-ex2-3-2025.json')
 
 
 def ex21(key, quick, deep, answer):
@@ -12,6 +13,10 @@ def ex21(key, quick, deep, answer):
 
 def ex22(key, quick, deep, answer, **extra):
     return textbook_item(EX22, key, quick, deep, answer, **extra)
+
+
+def ex23(key, quick, deep, answer):
+    return textbook_item(EX23, key, quick, deep, answer)
 
 
 def records():
@@ -264,9 +269,7 @@ def records():
           b("The real values are", "மெய் மதிப்புகள்", r"x = -1,\quad y = 1")),
 
         # --- Exercise 2.3 (EN p.60, TA p.66) ---
-        q(3, "1-i", 60, 66,
-          [b("If «z_1 = 1 - 3i», «z_2 = -4i», and «z_3 = 5», show that «(z_1 + z_2) + z_3 = z_1 + (z_2 + z_3)».",
-             "«z_1 = 1 - 3i», «z_2 = -4i», மற்றும் «z_3 = 5» எனில் «(z_1 + z_2) + z_3 = z_1 + (z_2 + z_3)» என நிறுவுக.")],
+        ex23("1-i",
           [
               b("Evaluate the left-hand side (LHS) and right-hand side (RHS) separately.",
                 "இடப்பக்கம் (LHS) மற்றும் வலப்பக்கம் (RHS) ஆகியவற்றைத் தனித்தனியே கணக்கிடுக.",
@@ -280,11 +283,9 @@ def records():
               b("Verification: both sides have real part «1 + 0 + 5 = 6» and imaginary part «-3 - 4 + 0 = -7».",
                 "சரிபார்ப்பு: இரு பக்கங்களிலும் மெய்ப்பகுதி «6», கற்பனைப் பகுதி «-7».")
           ],
-          b("Verified: both sides equal «6 - 7i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «6 - 7i»-க்குச் சமம்", r"(z_1+z_2)+z_3 = z_1+(z_2+z_3) = 6 - 7i")),
+          b("Verified: both sides equal «6 - 7i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «6 - 7i»-க்குச் சமம்", r"\begin{aligned}(z_1+z_2)+z_3&=z_1+(z_2+z_3)\\&=6 - 7i\end{aligned}")),
 
-        q(3, "1-ii", 60, 66,
-          [b("If «z_1 = 1 - 3i», «z_2 = -4i», and «z_3 = 5», show that «(z_1 z_2) z_3 = z_1 (z_2 z_3)».",
-             "«z_1 = 1 - 3i», «z_2 = -4i», மற்றும் «z_3 = 5» எனில் «(z_1 z_2) z_3 = z_1 (z_2 z_3)» என நிறுவுக.")],
+        ex23("1-ii",
           [
               b("Evaluate LHS and RHS separately.", "இடப்பக்கம் மற்றும் வலப்பக்கத்தைத் தனித்தனியே கணக்கிடுக.",
                 r"\begin{aligned} z_1 z_2 &= (1 - 3i)(-4i) = -4i + 12i^2 = -12 - 4i \\ (z_1 z_2) z_3 &= (-12 - 4i)(5) = -60 - 20i \end{aligned}"),
@@ -297,11 +298,9 @@ def records():
               b("Common mistake: sign error in «(-3i)(-4i) = +12i^2 = -12».",
                 "பொதுவான தவறு: «(-3i)(-4i) = +12i^2 = -12» என்பதில் குறித் தவறு செய்வது.")
           ],
-          b("Verified: both sides equal «-60 - 20i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «-60 - 20i»-க்குச் சமம்", r"(z_1 z_2)z_3 = z_1(z_2 z_3) = -60 - 20i")),
+          b("Verified: both sides equal «-60 - 20i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «-60 - 20i»-க்குச் சமம்", r"\begin{aligned}(z_1z_2)z_3&=z_1(z_2z_3)\\&=-60 - 20i\end{aligned}")),
 
-        q(3, "2-i", 60, 66,
-          [b("If «z_1 = 3», «z_2 = -7i», and «z_3 = 5 + 4i», show that «z_1(z_2 + z_3) = z_1 z_2 + z_1 z_3».",
-             "«z_1 = 3», «z_2 = -7i», மற்றும் «z_3 = 5 + 4i» எனில் «z_1(z_2 + z_3) = z_1 z_2 + z_1 z_3» என நிறுவுக.")],
+        ex23("2-i",
           [
               b("Compute LHS and RHS.", "இடப்பக்கம் மற்றும் வலப்பக்கத்தைக் கணக்கிடுக.",
                 r"\begin{aligned} \text{LHS} &= 3\bigl(-7i + (5 + 4i)\bigr) = 3(5 - 3i) = 15 - 9i \\ \text{RHS} &= 3(-7i) + 3(5 + 4i) = -21i + 15 + 12i = 15 - 9i \end{aligned}")
@@ -312,11 +311,9 @@ def records():
               b("Verification: both sides simplify to «15 - 9i».",
                 "சரிபார்ப்பு: இரு பக்கங்களும் «15 - 9i» எனச் சுருங்குகின்றன.")
           ],
-          b("Verified: both sides equal «15 - 9i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «15 - 9i»-க்குச் சமம்", r"z_1(z_2+z_3) = z_1 z_2 + z_1 z_3 = 15 - 9i")),
+          b("Verified: both sides equal «15 - 9i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «15 - 9i»-க்குச் சமம்", r"\begin{aligned}z_1(z_2+z_3)&=z_1z_2+z_1z_3\\&=15 - 9i\end{aligned}")),
 
-        q(3, "2-ii", 60, 66,
-          [b("If «z_1 = 3», «z_2 = -7i», and «z_3 = 5 + 4i», show that «(z_1 + z_2)z_3 = z_1 z_3 + z_2 z_3».",
-             "«z_1 = 3», «z_2 = -7i», மற்றும் «z_3 = 5 + 4i» எனில் «(z_1 + z_2)z_3 = z_1 z_3 + z_2 z_3» என நிறுவுக.")],
+        ex23("2-ii",
           [
               b("Compute LHS.", "இடப்பக்கத்தைக் கணக்கிடுக.",
                 r"\begin{aligned} \text{LHS} &= (3 - 7i)(5 + 4i) \\ &= 15 + 12i - 35i - 28i^2 = (15 + 28) - 23i = 43 - 23i \end{aligned}"),
@@ -329,11 +326,9 @@ def records():
               b("Verification: «15 + 28 = 43» and «12 - 35 = -23» on both sides.",
                 "சரிபார்ப்பு: இரு பக்கங்களிலும் «15 + 28 = 43» மற்றும் «12 - 35 = -23».")
           ],
-          b("Verified: both sides equal «43 - 23i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «43 - 23i»-க்குச் சமம்", r"(z_1+z_2)z_3 = z_1 z_3 + z_2 z_3 = 43 - 23i")),
+          b("Verified: both sides equal «43 - 23i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «43 - 23i»-க்குச் சமம்", r"\begin{aligned}(z_1+z_2)z_3&=z_1z_3+z_2z_3\\&=43 - 23i\end{aligned}")),
 
-        q(3, "3", 60, 66,
-          [b("If «z_1 = 2 + 5i», «z_2 = -3 - 4i», and «z_3 = 1 + i», find the additive and multiplicative inverse of «z_1, z_2,» and «z_3».",
-             "«z_1 = 2 + 5i», «z_2 = -3 - 4i», மற்றும் «z_3 = 1 + i» எனில் «z_1, z_2,» மற்றும் «z_3» ஆகியவற்றின் கூட்டல் மற்றும் பெருக்கல் நேர்மாறுகளைக் காண்க.")],
+        ex23("3",
           [
               b("The additive inverse of «z» is «-z», and for «z = x + iy \\neq 0» the multiplicative inverse is «z^{-1} = \\dfrac{x - iy}{x^2 + y^2}».",
                 "«z»-ன் கூட்டல் நேர்மாறு «-z»; மேலும் «z = x + iy \\neq 0»-ன் பெருக்கல் நேர்மாறு «z^{-1} = \\dfrac{x - iy}{x^2 + y^2}» ஆகும்.",

@@ -6,14 +6,8 @@ from content import block,item,textbook_item,textbook_source
 
 HERE=Path(__file__).parent
 TRANSLATIONS=json.loads((HERE/'ta-working.json').read_text())
-EX11 = textbook_source('g12-ch1-ex1-1-2025.json')
+TEXTBOOK_EXERCISES = {ex: textbook_source(f'g12-ch1-ex1-{ex}-2025.json') for ex in (1, 2, 3)}
 TA_PROMPTS={
- (2,1):"சிற்றணிக்கோவை முறையில் இவ்வணியின் தரத்தைக் காண்க. @", (2,2):"நிரைச் சுருக்க முறையில் இவ்வணியின் தரத்தைக் காண்க. @", (2,3):"காஸ்–ஜோர்டான் முறையில் இவ்வணியின் நேர்மாற்றைக் காண்க. @",
- (3,1):"நேர்மாறு அணி முறையில் பின்வரும் சமன்பாடுகளைத் தீர்க்க. @",
- (3,2):"A = @, B = @ எனில் AB, BA காண்க. அதிலிருந்து x+y+2z=1, 3x+2y+z=7, 2x+y+3z=2 ஆகியவற்றைத் தீர்க்க.",
- (3,3):"ஒருவரின் மாதச் சம்பளம் ஒவ்வோர் ஆண்டும் ஒரே அளவு உயர்கிறது. 3 ஆண்டுகள் முடிந்து முதல் மாதத்தில் ₹19,800, 9 ஆண்டுகள் முடிந்து முதல் மாதத்தில் ₹23,400 பெறுகிறார். நேர்மாறு அணி முறையில் தொடக்க மாதச் சம்பளத்தையும் ஆண்டு உயர்வையும் காண்க.",
- (3,4):"4 ஆண்களும் 4 பெண்களும் ஒரு வேலையை 3 நாட்களில் முடிக்கின்றனர். 2 ஆண்களும் 5 பெண்களும் அதே வேலையை 4 நாட்களில் முடிக்கின்றனர். ஓர் ஆண் தனியாகவும் ஒரு பெண் தனியாகவும் எத்தனை நாட்களில் அவ்வேலையை முடிப்பர்? நேர்மாறு அணி முறையைப் பயன்படுத்துக.",
- (3,5):"A, B, C பொருள்களின் ஓரலகு விலைகள் x, y, z ரூபாய். P என்பவர் B இல் 4 அலகுகள் வாங்கி A இல் 2, C இல் 5 அலகுகள் விற்கிறார். Q என்பவர் C இல் 2 வாங்கி A இல் 3, B இல் 1 விற்கிறார். R என்பவர் A இல் 1 வாங்கி B இல் 3, C இல் 1 விற்கிறார். அவர்களின் நிகர வருவாய்கள் முறையே ₹15,000, ₹1,000, ₹4,000. நேர்மாறு அணி முறையில் ஓரலகு விலைகளைக் காண்க.",
  (4,1):"கிராமரின் விதிப்படி பின்வரும் சமன்பாடுகளைத் தீர்க்க. @",
  (4,2):"ஒரு போட்டித் தேர்வில் சரியான விடைக்கு ஒரு மதிப்பெண். தவறான விடைக்குக் கால் மதிப்பெண் கழிக்கப்படுகிறது. 100 வினாக்களுக்கு விடையளித்த மாணவர் 80 மதிப்பெண் பெற்றார். அவர் சரியாக விடையளித்த வினாக்களின் எண்ணிக்கையைக் கிராமரின் விதியால் காண்க.",
  (4,3):"50% அமிலக் கரைசலையும் 25% அமிலக் கரைசலையும் கலந்து 10 லிட்டர் 40% அமிலக் கரைசல் தயாரிக்க வேண்டும். ஒவ்வொன்றும் எத்தனை லிட்டர் வேண்டும்? கிராமரின் விதியைப் பயன்படுத்துக.",
@@ -48,6 +42,30 @@ def readable_11(key, tex):
     return r'\begin{gathered}' + wrapped + r'\end{gathered}'
 
 
+def readable_12(key, tex):
+    # Separate the row operation label from each resulting array on narrow displays.
+    operation, sep, state = tex.partition(': ')
+    if not sep or not state.startswith(r'\begin{bmatrix}'):
+        return tex
+    if key.startswith('3-'):
+        order = 2 if key == '3-i' else 3
+        columns = 'r' * order
+        array = rf'\left[\begin{{array}}{{{columns}|{columns}}}'
+        state = state.replace(r'\begin{bmatrix}', array).replace(r'\end{bmatrix}', r'\end{array}\right]')
+    return r'\begin{gathered}' + operation + r'\\' + state + r'\end{gathered}'
+
+
+def readable_13(tex):
+    # Retain the entire cofactor exponent and wrap long numeric dot products.
+    tex = re.sub(r'\^\((\d+\+\d+)\)', r'^{\1}', tex)
+    products = tex.count(r'\times')
+    salary_products = products == 2 and '19800' in tex and '23400' in tex
+    if tex.startswith('(') and (products == 3 or salary_products):
+        left, _, right = tex.rpartition(' + ')
+        return r'\begin{gathered}' + left + r'\\ {}+' + right + r'\end{gathered}'
+    return tex
+
+
 def records(repo):
     for ex in range(1,5):
         f=repo/(f'docs/curriculum/grade-12/batches/g12-ch1-ex1-{ex}.json' if ex<4 else 'docs/trace/candidates/g12-ex1-4/batch.json')
@@ -55,15 +73,11 @@ def records(repo):
         for r,link in zip(data['records'],data['mapping'],strict=True):
             assert link['recordId']==r['id']
             key=r['id'].split('-q')[1]; q=int(key.split('-')[0])
-            if ex != 1:
-                ep=link['printedPages'][0]; tp={2:29,3:36,4:39}[ex]
+            if ex == 4:
+                ep=link['printedPages'][0]; tp=39
                 chunks=r.get('questionMath',{}).get('en',[r['q']['en']])
                 tex=formulas(chunks)
-                if ex==3 and q==1 and not tex:
-                    tex=[r['q']['en'].split(') ',1)[1].replace('−','-').replace(', ',r',\quad ')]
                 en=''.join('«'+x['latex']+'»' if isinstance(x,dict) else x for x in chunks)
-                if ex==3 and q==1:
-                    en='Solve the following system using the matrix inversion method. «'+tex[0]+'»'
                 ta=TA_PROMPTS[(ex,q)]
                 # Some baseline questions split a product or system into several TeX runs.
                 if ta.count('@')==1 and len(tex)>1:
@@ -81,6 +95,10 @@ def records(repo):
                 expressions = formulas(step.get('math'))
                 if ex == 1:
                     expressions = [readable_11(key, tex) for tex in expressions]
+                elif ex == 2:
+                    expressions = [readable_12(key, tex) for tex in expressions]
+                elif ex == 3:
+                    expressions = [readable_13(tex) for tex in expressions]
                 deep.append(block(english,translation,*expressions))
             ansmath=formulas(r.get('answerMath'))
             if ex == 1:
@@ -95,7 +113,7 @@ def records(repo):
             # The short route retains a method, a computation and a check.
             indices=sorted({0,len(deep)//2,len(deep)-1})
             quick = [deep[i] for i in indices]
-            if ex == 1:
-                yield textbook_item(EX11, key, quick, deep, ans)
+            if ex in TEXTBOOK_EXERCISES:
+                yield textbook_item(TEXTBOOK_EXERCISES[ex], key, quick, deep, ans)
             else:
                 yield item(ex, key, ep, tp, [block(en, ta)], quick, deep, ans)
