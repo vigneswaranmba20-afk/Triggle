@@ -181,6 +181,10 @@ async function checkNavigation(page, base) {
   await page.locator('#next').click();
   assert.equal(await page.locator('#g10PracticePanel').isVisible(), false);
   assert.equal(new URL(page.url()).searchParams.has('practiceFrom'), false);
+}
+
+async function checkOrdinaryRoutes(page, base) {
+  const { source, target } = pairs[0];
   const unselected = 'c10-5-ex5-1-q2-i';
   for (const [id, forged] of [[unselected, source], ['c9-5-ex5-2-q3', source], [target, unselected]]) {
     await open(page, route(base, id, 'en', forged));
@@ -232,7 +236,8 @@ async function main() {
     const base = live || `${app.base}/`;
     // The staged offline check below owns service worker assertions. Source-mode
     // navigation need not populate the authoring server's large legacy cache.
-    const page = await browser.newPage({ viewport: { width: 390, height: 844 }, serviceWorkers: live ? 'allow' : 'block' });
+    const options = { viewport: { width: 390, height: 844 }, serviceWorkers: live ? 'allow' : 'block' };
+    const page = await browser.newPage(options);
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     const representative = [pairs[0], pairs.find(pair => pair.givenFigure), pairs.at(-1)];
@@ -242,12 +247,20 @@ async function main() {
     if (!live) {
       await page.setViewportSize({ width: 320, height: 780 });
       for (const pair of representative) for (const lang of ['en', 'ta']) await checkPair(page, base, pair, lang, true);
-      await page.setViewportSize({ width: 390, height: 844 });
     }
-    await checkNavigation(page, base);
+    await page.close();
+    const navigationPage = await browser.newPage(options);
+    navigationPage.on('pageerror', error => errors.push(error.message));
+    await checkNavigation(navigationPage, base);
+    await navigationPage.close();
+    const ordinaryPage = await browser.newPage(options);
+    ordinaryPage.on('pageerror', error => errors.push(error.message));
+    await checkOrdinaryRoutes(ordinaryPage, base);
     assert.deepEqual(errors, []);
-    if (staged && !usingWebKit) await checkOffline(browser, base);
-    console.log(`PASS Grade 10 independent practice (${usingWebKit ? 'WebKit' : 'Chromium'}, ${live ? 'live' : staged ? 'staged and offline' : 'source'}): bilingual pairs, hints, feedback, canonical solutions and navigation`);
+    const offline = staged && !usingWebKit;
+    if (offline) await checkOffline(browser, base);
+    const environment = live ? 'live' : offline ? 'staged and offline' : staged ? 'staged' : 'source';
+    console.log(`PASS Grade 10 independent practice (${usingWebKit ? 'WebKit' : 'Chromium'}, ${environment}): bilingual pairs, hints, feedback, canonical solutions and navigation`);
   } finally {
     await browser.close();
     await app?.close();
