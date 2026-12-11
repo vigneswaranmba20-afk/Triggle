@@ -219,6 +219,9 @@ test('SOCRATES universal route registry and fail-closed data-only eligibility', 
   const encode=value=>'window.SocratesGrade12 = '+JSON.stringify(value,null,2)+';\n';
   assert.equal(Object.keys(records).length,1563);
   const holds={
+    'g12-ch11-example-11.20':['en','ta'],
+    'g12-ch11-example-11.22':['en','ta'],
+    'g12-ch12-example-12.11':['en','ta'],
     'g12-ch1-ex1.8-q1':['en','ta'],
     'g12-ch2-ex2.7-q3-ii':['en','ta'],
     'g12-ch2-ex2.8-q4-i':['en','ta'],

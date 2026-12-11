@@ -1,6 +1,6 @@
 # SOCRATES XII · Final Convergence checkpoint
 
-**Partial draft.** The candidate adds 751 bilingual exercise overlays, including 542 in this continuation. Independent Tamil editorial approval, the remaining curriculum, and exact-commit release acceptance are pending.
+**Partial draft.** The candidate adds 996 bilingual overlays, including 751 exercise routes and 245 worked examples. Exact-commit validation and release acceptance are pending.
 
 The reconciled remote main was `73e29c371ef67020c7aa66bd5ac0bb89534b7ad1`. PRs #640 and #642–647 are merged. PR #641 was open, 83 commits behind main at intake, and had three review-only solutions. The three routes were recompiled from the pilot's existing authoring and checks against the canonical bank on current main. The stale PR was left open for provenance.
 
@@ -8,21 +8,21 @@ The reconciled remote main was `73e29c371ef67020c7aa66bd5ac0bb89534b7ad1`. PRs #
 
 | Chapter | Exercises | Worked examples | Existing exercise overlays preserved | Existing example overlays preserved | Candidate Exam and Detailed overlays | Routes without overlay |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 · Applications of Matrices and Determinants | 91 | 40 | 0 | 0 | 90 | 41 |
-| 2 · Complex Numbers | 112 | 36 | 0 | 0 | 106 | 42 |
-| 3 · Theory of Equations | 55 | 31 | 0 | 0 | 51 | 35 |
-| 4 · Inverse Trigonometric Functions | 81 | 29 | 0 | 0 | 80 | 30 |
-| 5 · Two Dimensional Analytical Geometry-II | 93 | 41 | 0 | 0 | 90 | 44 |
+| 1 · Applications of Matrices and Determinants | 91 | 40 | 0 | 0 | 130 | 1 |
+| 2 · Complex Numbers | 112 | 36 | 0 | 0 | 142 | 6 |
+| 3 · Theory of Equations | 55 | 31 | 0 | 0 | 82 | 4 |
+| 4 · Inverse Trigonometric Functions | 81 | 29 | 0 | 0 | 109 | 1 |
+| 5 · Two Dimensional Analytical Geometry-II | 93 | 41 | 0 | 0 | 131 | 3 |
 | 6 · Applications of Vector Algebra | 102 | 56 | 102 | 56 | 0 | 0 |
 | 7 · Applications of Differential Calculus | 125 | 72 | 125 | 72 | 0 | 0 |
 | 8 · Differentials and Partial Derivatives | 94 | 22 | 94 | 22 | 0 | 0 |
 | 9 · Applications of Integration | 75 | 69 | 0 | 69 | 74 | 1 |
-| 10 · Ordinary Differential Equations | 107 | 30 | 0 | 0 | 106 | 31 |
-| 11 · Probability Distributions | 86 | 22 | 0 | 0 | 81 | 27 |
-| 12 · Discrete Mathematics | 75 | 19 | 0 | 0 | 73 | 21 |
-| **Total** | **1,096** | **467** | **321** | **219** | **751** | **272** |
+| 10 · Ordinary Differential Equations | 107 | 30 | 0 | 0 | 136 | 1 |
+| 11 · Probability Distributions | 86 | 22 | 0 | 0 | 101 | 7 |
+| 12 · Discrete Mathematics | 75 | 19 | 0 | 0 | 91 | 3 |
+| **Total** | **1,096** | **467** | **321** | **219** | **996** | **27** |
 
-The 540 baseline routes include 539 unchanged data records and the original Exercise 6.1 Q9 pilot. The candidate has 1,291 routes with an overlay, including that pilot. The other 272 routes have canonical working and final answers. That count includes 248 worked examples, where the standing policy keeps new drafts private, and 24 exercise routes with documented scoring holds. All 1,072 eligible textbook exercise routes have bilingual overlays, including the existing baseline and original pilot.
+The 540 baseline routes include 539 unchanged data records and the original Exercise 6.1 Q9 pilot. The candidate has 1,536 routes with an overlay, including that pilot. The other 27 routes retain canonical working and final answers, with documented scoring holds on 24 exercises and three worked examples. All 1,072 eligible textbook exercise routes have bilingual overlays, including the existing baseline and original pilot.
 
 The inventory records 211 routes with canonical figures, 250 textbook MCQs with 33 held from mixed-language quiz scoring, and 298 exact whole-question ECHO mappings. The INFINITY register carries 34 authored lessons, 19 legacy concept routes, 80 mapped textbook sections, 11 introductory sections, and 143 authored conceptual MCQs. Exercises 9.8 and 9.9 retain their registered geometry. Exercise 2.2 places its two existing Argand plots at the plotting stage in both solution modes. [Exact route inventory](FINAL_CONVERGENCE_INVENTORY.json)
 
@@ -194,9 +194,13 @@ The assembly preserves every earlier overlay record and the standalone Exercise 
 
 Exercise 1.8 Q1 has no uniquely determined matrix order. Q22 keeps both mathematically valid choices. Exercise 2.7 Q3(ii) retains the printed modulo-two-pi assertion and shows its counterexample together with the valid modulo-pi result. Exercise 2.8 Q4 retains the four printed identities and explains the missing sign conditions. Exercise 2.9 Q3 keeps its verified English option. The Tamil question omits a vertex and remains unscored. Q8 checks the English minimum and Tamil maximum separately.
 
-The refreshed INFINITY bank scores 217 textbook items and keeps 33 out of mixed-language scoring. All 146 original conceptual MCQs remain available in the review build. The exercise candidate is staged for protected exact-commit validation and independent Tamil editorial review.
+The refreshed INFINITY bank scores 217 textbook items and keeps 33 out of mixed-language scoring. All 146 original conceptual MCQs remain available in the review build. The exercise candidate is staged for protected exact-commit validation.
 
-The remaining 248 canonical worked-example routes lack new student overlays. Their separate authoring and review remain governed by the repository’s private worked-example policy. Essential video topics are recorded in the existing backlog. [Essential PRISM backlog](FINAL_CONVERGENCE_PRISM_BACKLOG.md)
+The owner authorized this Grade 12 worked-example release batch and waived the separate Tamil editorial approval requirement on 11 December 2026. This waiver does not assert that editorial certification took place. The release still requires the exact source, mathematics, browser and deployment checks. Essential video topics are recorded in the existing backlog. [Essential PRISM backlog](FINAL_CONVERGENCE_PRISM_BACKLOG.md)
+
+## Worked-example coverage
+
+The batch accounts for all 248 worked examples previously missing overlays. It reuses 70 privately authored drafts and preserves the canonical bilingual steps, mathematics, diagrams and exact source anchors on 175 further routes. The remaining three examples retain the printed prompt and canonical worked solution with scoring held. Examples 11.20 and 11.22 depend on unstated sampling or guessing assumptions. Example 12.11 assigns a variable in Tamil that the English prompt leaves free.
 
 ## Access and release
 

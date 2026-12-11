@@ -195,7 +195,10 @@ function isChapter9DisplayIntegral(tex,before,after,requested){
 function math(tex,display=true){
   const n=el(display?'div':'span','',display?'formula':'formula-inline');
   if(display && isChapter9Integral(tex))n.classList.add('integration-display');
-  katex.render(localizeTex(tex),n,{displayMode:display,throwOnError:true,trust:false,strict:'ignore',output:'htmlAndMathml'});
+  const source=localizeTex(tex);
+  const layout=display&&workedExampleLayoutRoutes.has(root.dataset.route)&&workedExampleLayouts.get(source);
+  katex.render(layout||source,n,{displayMode:display,throwOnError:true,trust:false,strict:'ignore',output:'htmlAndMathml'});
+  if(layout)n.querySelector('annotation[encoding="application/x-tex"]').textContent=source;
   queueFormulaLayout();
   return n;
 }

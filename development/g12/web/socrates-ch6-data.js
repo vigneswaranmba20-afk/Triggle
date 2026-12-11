@@ -41222,5 +41222,6964 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch1-example-1.1": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "First compute the determinant «|A|» by expanding along the first row.",
+        "ta": "முதலில் முதல் நிரையின் வழியே விரித்து அணிக்கோவை «|A|»-ஐக் காண்க.",
+        "math": [
+          "|A| = \\begin{vmatrix} 8 & -6 & 2 \\\\ -6 & 7 & -4 \\\\ 2 & -4 & 3 \\end{vmatrix} = 8(21-16) + 6(-18+8) + 2(24-14) = 40 - 60 + 20 = 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Find the cofactor matrix and take its transpose to obtain «\\operatorname{adj} A».",
+        "ta": "இணைக்காரணி அணியின் நிரை நிரல் மாற்று அணி «\\operatorname{adj} A»-ஐக் காண்க.",
+        "math": [
+          "\\operatorname{adj} A = \\begin{bmatrix} (21-16) & -(-18+8) & (24-14) \\\\ -(-18+8) & (24-4) & -(-32+12) \\\\ (24-14) & -(-32+12) & (56-36) \\end{bmatrix}^T = \\begin{bmatrix} 5 & 10 & 10 \\\\ 10 & 20 & 20 \\\\ 10 & 20 & 20 \\end{bmatrix}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "The columns of the adjoint are «5v,10v,10v», where «v=(1,2,2)^T». Multiply «A» by this one vector.",
+        "ta": "«v=(1,2,2)^T» எனில் சேர்ப்பு அணியின் நிரல்கள் «5v,10v,10v». எனவே «Av»-ஐ மட்டும் கணக்கிடலாம்.",
+        "math": [
+          "Av=\\begin{bmatrix}8-12+4\\\\-6+14-8\\\\2-8+6\\end{bmatrix}=\\begin{bmatrix}0\\\\0\\\\0\\end{bmatrix}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Every column of the product is zero. Both matrices are symmetric, so transposing gives the reverse product.",
+        "ta": "பெருக்கல் அணியின் எல்லா நிரல்களும் பூச்சியம். இரண்டு அணிகளும் சமச்சீர் அணிகள் என்பதால் நிரைநிரல் மாற்றினால் எதிர்வரிசைப் பெருக்கல் கிடைக்கும்.",
+        "math": [
+          "A(\\operatorname{adj} A)=O_3,",
+          "(\\operatorname{adj} A)A=(A\\operatorname{adj} A)^T=O_3=|A|I_3"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch1-example-1.2": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Compute «\\operatorname{adj} A» by taking the transpose of the cofactor matrix of «A».",
+        "ta": "«A»-ன் இணைக்காரணி அணியின் நிரை நிரல் மாற்று அணி «\\operatorname{adj} A»-ஐக் காண்க.",
+        "math": [
+          "\\operatorname{adj} A = \\begin{bmatrix} +M_{11} & -M_{12} \\\\ -M_{21} & +M_{22} \\end{bmatrix}^T = \\begin{bmatrix} d & -c \\\\ -b & a \\end{bmatrix}^T = \\begin{bmatrix} d & -b \\\\ -c & a \\end{bmatrix}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Since «A» is non-singular, «|A| = ad - bc \\neq 0». Apply «A^{-1} = \\dfrac{1}{|A|}\\operatorname{adj} A».",
+        "ta": "«A» பூச்சியமற்ற கோவை அணி என்பதால் «|A| = ad - bc \\neq 0». எனவே «A^{-1} = \\dfrac{1}{|A|}\\operatorname{adj} A».",
+        "math": [
+          "A^{-1} = \\frac{1}{ad - bc}\\begin{bmatrix} d & -b \\\\ -c & a \\end{bmatrix}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.3": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «A» be the given matrix and evaluate «|A|» to confirm «A^{-1}» exists.",
+        "ta": "கொடுக்கப்பட்ட அணியை «A» என்க. «|A|» மதிப்பைக் கண்டு நேர்மாறு உள்ளதா எனச் சரிபார்க்க.",
+        "math": [
+          "|A| = \\begin{vmatrix} 2 & -1 & 3 \\\\ -5 & 3 & 1 \\\\ -3 & 2 & 3 \\end{vmatrix} = 2(9-2) + 1(-15+3) + 3(-10+9) = 14 - 12 - 3 = -1 \\neq 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Compute the cofactor matrix and transpose it to get «\\operatorname{adj} A».",
+        "ta": "இணைக்காரணி அணியைக் கண்டு அதன் நிரை நிரல் மாற்று «\\operatorname{adj} A» காண்க.",
+        "math": [
+          "\\operatorname{adj} A = \\begin{bmatrix} 7 & 12 & -1 \\\\ 9 & 15 & -1 \\\\ -10 & -17 & 1 \\end{bmatrix}^T = \\begin{bmatrix} 7 & 9 & -10 \\\\ 12 & 15 & -17 \\\\ -1 & -1 & 1 \\end{bmatrix}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Divide «\\operatorname{adj} A» by «|A| = -1».",
+        "ta": "«\\operatorname{adj} A»-ஐ «|A| = -1»-ஆல் வகுக்க.",
+        "math": [
+          "A^{-1} = \\frac{1}{-1}\\begin{bmatrix} 7 & 9 & -10 \\\\ 12 & 15 & -17 \\\\ -1 & -1 & 1 \\end{bmatrix} = \\begin{bmatrix} -7 & -9 & 10 \\\\ -12 & -15 & 17 \\\\ 1 & 1 & -1 \\end{bmatrix}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.4": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «A» have odd order «n = 2m + 1» where «m \\in \\{0, 1, 2, \\dots\\}». Since «A» is non-singular, «|A| \\neq 0».",
+        "ta": "«A»-ன் வரிசை ஒற்றை எண் «n = 2m + 1» («m = 0, 1, 2, \\dots») என்க. «A» பூச்சியமற்ற கோவை அணி என்பதால் «|A| \\neq 0».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Use the determinant identity «|\\operatorname{adj} A| = |A|^{n-1}».",
+        "ta": "«|\\operatorname{adj} A| = |A|^{n-1}» என்ற பண்பைப் பயன்படுத்துக.",
+        "math": [
+          "|\\operatorname{adj} A| = |A|^{(2m+1)-1} = |A|^{2m} = (|A|^m)^2 > 0"
+        ],
+        "m": 1
+      }
+    ],
+    "historical": {
+      "session": "March 2026",
+      "question": "21",
+      "marks": 2
+    }
+  },
+  "g12-ch1-example-1.5": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Compute «|\\operatorname{adj}(A)|» first.",
+        "ta": "முதலில் «|\\operatorname{adj}(A)|» மதிப்பைக் காண்க.",
+        "math": [
+          "|\\operatorname{adj}(A)| = \\begin{vmatrix} 7 & 7 & -7 \\\\ -1 & 11 & 7 \\\\ 11 & 5 & 7 \\end{vmatrix} = 7(77-35) - 7(-7-77) - 7(-5-121) = 294 + 588 + 882 = 1764 > 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Compute «\\operatorname{adj}(\\operatorname{adj} A)» and apply «A = \\pm \\dfrac{1}{\\sqrt{|\\operatorname{adj} A|}}\\operatorname{adj}(\\operatorname{adj} A)» with «\\sqrt{1764} = 42».",
+        "ta": "«\\operatorname{adj}(\\operatorname{adj} A)»-ஐக் கண்டு «A = \\pm \\dfrac{1}{\\sqrt{|\\operatorname{adj} A|}}\\operatorname{adj}(\\operatorname{adj} A)» சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "A = \\pm\\frac{1}{\\sqrt{1764}}\\begin{bmatrix} 42 & 84 & -126 \\\\ -84 & 126 & 42 \\\\ 126 & -42 & 84 \\end{bmatrix}^T = \\pm\\frac{1}{42}\\begin{bmatrix} 42 & -84 & 126 \\\\ 84 & 126 & -42 \\\\ -126 & 42 & 84 \\end{bmatrix} = \\pm\\begin{bmatrix} 1 & -2 & 3 \\\\ 2 & 3 & -1 \\\\ -3 & 1 & 2 \\end{bmatrix}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.6": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Compute «|\\operatorname{adj} A|».",
+        "ta": "«|\\operatorname{adj} A|» மதிப்பைக் காண்க.",
+        "math": [
+          "|\\operatorname{adj} A| = \\begin{vmatrix} -1 & 2 & 2 \\\\ 1 & 1 & 2 \\\\ 2 & 2 & 1 \\end{vmatrix} = -1(1-4) - 2(1-4) + 2(2-2) = 3 + 6 + 0 = 9"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Use the «3 \\times 3» identity «A^{-1} = \\pm \\dfrac{1}{\\sqrt{|\\operatorname{adj} A|}}\\operatorname{adj} A».",
+        "ta": "«A^{-1} = \\pm \\dfrac{1}{\\sqrt{|\\operatorname{adj} A|}}\\operatorname{adj} A» என்ற சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "A^{-1} = \\pm\\frac{1}{\\sqrt{9}}\\begin{bmatrix} -1 & 2 & 2 \\\\ 1 & 1 & 2 \\\\ 2 & 2 & 1 \\end{bmatrix} = \\pm\\frac{1}{3}\\begin{bmatrix} -1 & 2 & 2 \\\\ 1 & 1 & 2 \\\\ 2 & 2 & 1 \\end{bmatrix}"
+        ],
+        "m": 1
+      }
+    ],
+    "historical": {
+      "session": "March 2025",
+      "question": "21",
+      "marks": 2
+    }
+  },
+  "g12-ch1-example-1.7": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Since «A» is symmetric, «A^T = A».",
+        "ta": "«A» சமச்சீர் அணி என்பதால் «A^T = A» ஆகும்.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Apply the property «\\operatorname{adj}(A^T) = (\\operatorname{adj} A)^T».",
+        "ta": "«\\operatorname{adj}(A^T) = (\\operatorname{adj} A)^T» என்ற பண்பைப் பயன்படுத்துக.",
+        "math": [
+          "\\operatorname{adj}(A^T) = (\\operatorname{adj} A)^T \\implies \\operatorname{adj} A = (\\operatorname{adj} A)^T"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Since «(\\operatorname{adj} A)^T = \\operatorname{adj} A», «\\operatorname{adj} A» is symmetric.",
+        "ta": "«(\\operatorname{adj} A)^T = \\operatorname{adj} A» என்பதால் «\\operatorname{adj} A» சமச்சீர் அணி ஆகும்.",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.8": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Find «|A|» and «A^{-1}», then take its transpose «(A^{-1})^T».",
+        "ta": "«|A|» மற்றும் «A^{-1}» ஆகியவற்றைக் கண்டு, அதன் நிரை நிரல் மாற்று «(A^{-1})^T»-ஐப் பெறுக.",
+        "math": [
+          "|A| = 14 - 9 = 5, \\quad A^{-1} = \\frac{1}{5}\\begin{bmatrix} 7 & -9 \\\\ -1 & 2 \\end{bmatrix}, \\quad (A^{-1})^T = \\frac{1}{5}\\begin{bmatrix} 7 & -1 \\\\ -9 & 2 \\end{bmatrix}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Next find «A^T» and compute «(A^T)^{-1}».",
+        "ta": "அடுத்து «A^T» எழுதி அதன் நேர்மாறு «(A^T)^{-1}»-ஐக் காண்க.",
+        "math": [
+          "A^T = \\begin{bmatrix} 2 & 1 \\\\ 9 & 7 \\end{bmatrix}, \\quad |A^T| = 5, \\quad (A^T)^{-1} = \\frac{1}{5}\\begin{bmatrix} 7 & -1 \\\\ -9 & 2 \\end{bmatrix}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Both expressions yield the exact same matrix.",
+        "ta": "இரு வழிகளிலும் ஒரே அணி கிடைக்கிறது.",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.9": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Compute the product «AB» and then find «(AB)^{-1}».",
+        "ta": "«AB» பெருக்கலைக் கண்டு «(AB)^{-1}» காண்க.",
+        "math": [
+          "AB = \\begin{bmatrix} 0 & -3 \\\\ 1 & 4 \\end{bmatrix}\\begin{bmatrix} -2 & -3 \\\\ 0 & -1 \\end{bmatrix} = \\begin{bmatrix} 0 & 3 \\\\ -2 & -7 \\end{bmatrix}, \\quad (AB)^{-1} = \\frac{1}{6}\\begin{bmatrix} -7 & -3 \\\\ 2 & 0 \\end{bmatrix}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Find «A^{-1}» and «B^{-1}» separately, then multiply «B^{-1}A^{-1}».",
+        "ta": "«A^{-1}» மற்றும் «B^{-1}» தனித்தனியே கண்டு «B^{-1}A^{-1}»-ஐப் பெருக்குக.",
+        "math": [
+          "A^{-1} = \\frac{1}{3}\\begin{bmatrix} 4 & 3 \\\\ -1 & 0 \\end{bmatrix}, \\quad B^{-1} = \\frac{1}{2}\\begin{bmatrix} -1 & 3 \\\\ 0 & -2 \\end{bmatrix}, \\quad B^{-1}A^{-1} = \\frac{1}{6}\\begin{bmatrix} -7 & -3 \\\\ 2 & 0 \\end{bmatrix}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.10": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Compute «A^2» and substitute into «A^2 + xA + yI_2 = O_2».",
+        "ta": "«A^2»-ஐக் கண்டு «A^2 + xA + yI_2 = O_2» சமன்பாட்டில் பிரதியிடுக.",
+        "math": [
+          "A^2 = \\begin{bmatrix} 22 & 27 \\\\ 18 & 31 \\end{bmatrix}, \\quad \\begin{bmatrix} 22+4x+y & 27+3x \\\\ 18+2x & 31+5x+y \\end{bmatrix} = \\begin{bmatrix} 0 & 0 \\\\ 0 & 0 \\end{bmatrix}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Equate entries to zero: «27 + 3x = 0 \\implies x = -9», and «22 + 4(-9) + y = 0 \\implies y = 14».",
+        "ta": "ஒத்த உறுப்புகளைப் பூச்சியத்திற்குச் சமப்படுத்த «x = -9» மற்றும் «y = 14» எனக் கிடைக்கும்.",
+        "math": [
+          "A^2 - 9A + 14I_2 = O_2"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Post-multiply by «A^{-1}» to get «A - 9I_2 + 14A^{-1} = O_2», and solve for «A^{-1}».",
+        "ta": "«A^{-1}»-ஆல் பின்-பெருக்க «A - 9I_2 + 14A^{-1} = O_2» கிடைக்கும்; இதிலிருந்து «A^{-1}» காண்க.",
+        "math": [
+          "A^{-1} = \\frac{1}{14}(9I_2 - A) = \\frac{1}{14}\\begin{bmatrix} 5 & -3 \\\\ -2 & 4 \\end{bmatrix}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.11": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «A = \\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}». Write its transpose «A^T».",
+        "ta": "«A»-ன் நிரை நிரல் மாற்று அணி «A^T»-ஐ எழுதுக.",
+        "math": [
+          "A^T = \\begin{bmatrix} \\cos\\theta & \\sin\\theta \\\\ -\\sin\\theta & \\cos\\theta \\end{bmatrix}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Compute «AA^T» using «\\cos^2\\theta + \\sin^2\\theta = 1». Similarly «A^TA = I_2», so «AA^T = A^TA = I_2».",
+        "ta": "«\\cos^2\\theta + \\sin^2\\theta = 1» பயன்படுத்தி «AA^T» காண்க. இதேபோல் «A^TA = I_2» ஆகும்; எனவே «A» ஒரு செங்குத்து அணி.",
+        "math": [
+          "AA^T = \\begin{bmatrix} \\cos^2\\theta + \\sin^2\\theta & \\cos\\theta\\sin\\theta - \\sin\\theta\\cos\\theta \\\\ \\sin\\theta\\cos\\theta - \\cos\\theta\\sin\\theta & \\sin^2\\theta + \\cos^2\\theta \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix} = I_2"
+        ],
+        "m": 1
+      }
+    ],
+    "historical": {
+      "session": "July 2026",
+      "question": "21",
+      "marks": 2
+    }
+  },
+  "g12-ch1-example-1.12": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Since «A» is orthogonal, «AA^T = I_3», so «(7A)(7A)^T = 49I_3».",
+        "ta": "«A» செங்குத்து அணி என்பதால் «AA^T = I_3», எனவே «(7A)(7A)^T = 49I_3».",
+        "math": [
+          "\\begin{bmatrix} 45+a^2 & 6b+6+6a & 12-3c+3a \\\\ 6b+6+6a & b^2+40 & 2b-2c+18 \\\\ 12-3c+3a & 2b-2c+18 & c^2+13 \\end{bmatrix} = \\begin{bmatrix} 49 & 0 & 0 \\\\ 0 & 49 & 0 \\\\ 0 & 0 & 49 \\end{bmatrix}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "From the diagonal entries, «a^2 = 4, b^2 = 9, c^2 = 36». From the off-diagonal entries, «a + b = -1, a - c = -4, b - c = -9».",
+        "ta": "மூலைவிட்ட உறுப்புகளிலிருந்து «a^2 = 4, b^2 = 9, c^2 = 36» மற்றும் பிற உறுப்புகளிலிருந்து «a + b = -1, a - c = -4, b - c = -9» கிடைக்கின்றன.",
+        "math": [
+          "a = 2, \\quad b = -3, \\quad c = 6"
+        ],
+        "m": 1
+      },
+      {
+        "en": "For an orthogonal matrix, «A^{-1} = A^T».",
+        "ta": "செங்குத்து அணிக்கு «A^{-1} = A^T» ஆகும்.",
+        "math": [
+          "A^{-1} = A^T = \\frac{1}{7}\\begin{bmatrix} 6 & -3 & 2 \\\\ -3 & -2 & 6 \\\\ 2 & 6 & 3 \\end{bmatrix}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.13": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Eliminate the entries below the first pivot «3» using «R_2 \\to R_2 + 2R_1» and «R_3 \\to R_3 + R_1».",
+        "ta": "முதல் முதன்மை உறுப்பு «3»-க்குக் கீழே உள்ள உறுப்புகளைப் பூச்சியமாக்க «R_2 \\to R_2 + 2R_1» மற்றும் «R_3 \\to R_3 + R_1» செய்க.",
+        "math": [
+          "\\begin{bmatrix} 3 & -1 & 2 \\\\ -6 & 2 & 4 \\\\ -3 & 1 & 2 \\end{bmatrix} \\xrightarrow{\\substack{R_2 \\to R_2 + 2R_1 \\\\ R_3 \\to R_3 + R_1}} \\begin{bmatrix} 3 & -1 & 2 \\\\ 0 & 0 & 8 \\\\ 0 & 0 & 4 \\end{bmatrix}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Eliminate the entry below «8» using «R_3 \\to R_3 - \\frac{1}{2}R_2».",
+        "ta": "«8»-க்குக் கீழே உள்ள «4»-ஐப் பூச்சியமாக்க «R_3 \\to R_3 - \\frac{1}{2}R_2» செய்க.",
+        "math": [
+          "\\xrightarrow{R_3 \\to R_3 - \\frac{1}{2}R_2} \\begin{bmatrix} 3 & -1 & 2 \\\\ 0 & 0 & 8 \\\\ 0 & 0 & 0 \\end{bmatrix}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.14": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Interchange «R_1 \\leftrightarrow R_2» to place a non-zero pivot in position «(1,1)», then apply «R_3 \\to R_3 + 4R_1».",
+        "ta": "«(1,1)» இடத்தில் பூச்சியமற்ற உறுப்பைப் பெற «R_1 \\leftrightarrow R_2» செய்து, பின்னர் «R_3 \\to R_3 + 4R_1» செய்க.",
+        "math": [
+          "\\begin{bmatrix} 0 & 3 & 1 & 6 \\\\ -1 & 0 & 2 & 5 \\\\ 4 & 2 & 0 & 0 \\end{bmatrix} \\xrightarrow{R_1 \\leftrightarrow R_2} \\begin{bmatrix} -1 & 0 & 2 & 5 \\\\ 0 & 3 & 1 & 6 \\\\ 4 & 2 & 0 & 0 \\end{bmatrix} \\xrightarrow{R_3 \\to R_3 + 4R_1} \\begin{bmatrix} -1 & 0 & 2 & 5 \\\\ 0 & 3 & 1 & 6 \\\\ 0 & 2 & 8 & 20 \\end{bmatrix}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Apply «R_3 \\to R_3 - \\frac{2}{3}R_2» and scale «R_3 \\to 3R_3» to clear fractions.",
+        "ta": "«R_3 \\to R_3 - \\frac{2}{3}R_2» செய்து பின்னங்களை நீக்க «R_3 \\to 3R_3» செய்க.",
+        "math": [
+          "\\xrightarrow{R_3 \\to R_3 - \\frac{2}{3}R_2} \\begin{bmatrix} -1 & 0 & 2 & 5 \\\\ 0 & 3 & 1 & 6 \\\\ 0 & 0 & \\frac{22}{3} & 16 \\end{bmatrix} \\xrightarrow{R_3 \\to 3R_3} \\begin{bmatrix} -1 & 0 & 2 & 5 \\\\ 0 & 3 & 1 & 6 \\\\ 0 & 0 & 22 & 48 \\end{bmatrix}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.15": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "(i) Check the single third-order minor «|A|» first, then a second-order minor.",
+        "ta": "(i) முதலில் மூன்றாம் வரிசைச் சிற்றணிக்கோவை «|A|»-ஐயும், பின்னர் இரண்டாம் வரிசைச் சிற்றணிக்கோவையையும் சோதிக்க.",
+        "math": [
+          "|A| = 3(6-6) - 2(6-6) + 5(3-3) = 0 \\implies \\rho(A) < 3; \\quad \\begin{vmatrix} 3 & 2 \\\\ 1 & 1 \\end{vmatrix} = 1 \\neq 0 \\implies \\rho(A) = 2"
+        ],
+        "m": 1
+      },
+      {
+        "en": "(ii) The third row is «3R_1+2R_2», so the rank is at most 2. The following minor shows that two rows are independent.",
+        "ta": "(ii) மூன்றாம் நிரை «3R_1+2R_2» என்பதால் அணித்தரம் 2-ஐ விட அதிகமாகாது. கீழே உள்ள சிற்றணிக்கோவை இரு நிரைகள் சார்பற்றவை எனக் காட்டுகிறது.",
+        "math": [
+          "\\begin{vmatrix} 4 & 3 \\\\ -3 & -1 \\end{vmatrix} = -4 + 9 = 5 \\neq 0 \\implies \\rho(A) = 2"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.16": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "(i) All 3 rows are non-zero (and «|A| = 2 \\times 3 \\times 1 = 6 \\neq 0»), so «\\rho(A) = 3».",
+        "ta": "(i) மூன்று நிரைகளும் பூச்சியமற்றவை («|A| = 6 \\neq 0»), எனவே «\\rho(A) = 3».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "(ii) There are 2 non-zero rows and 1 zero row («\\begin{vmatrix} -2 & 2 \\\\ 0 & 5 \\end{vmatrix} = -10 \\neq 0»), so «\\rho(A) = 2».",
+        "ta": "(ii) 2 பூச்சியமற்ற நிரைகள் மட்டுமே உள்ளன («-10 \\neq 0»), எனவே «\\rho(A) = 2».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "(iii) There are 2 non-zero rows and 2 zero rows («\\begin{vmatrix} 6 & 0 \\\\ 0 & 2 \\end{vmatrix} = 12 \\neq 0»), so «\\rho(A) = 2».",
+        "ta": "(iii) 2 பூச்சியமற்ற நிரைகள் மட்டுமே உள்ளன («12 \\neq 0»), எனவே «\\rho(A) = 2».",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.17": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Apply «R_2 \\to R_2 - 2R_1» and «R_3 \\to R_3 - 3R_1», then «R_3 \\to R_3 - 2R_2».",
+        "ta": "«R_2 \\to R_2 - 2R_1», «R_3 \\to R_3 - 3R_1» மற்றும் «R_3 \\to R_3 - 2R_2» நிரைச் செயலிகளைப் பயன்படுத்துக.",
+        "math": [
+          "\\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 1 & 4 \\\\ 3 & 0 & 5 \\end{bmatrix} \\xrightarrow{\\substack{R_2 \\to R_2 - 2R_1 \\\\ R_3 \\to R_3 - 3R_1}} \\begin{bmatrix} 1 & 2 & 3 \\\\ 0 & -3 & -2 \\\\ 0 & -6 & -4 \\end{bmatrix} \\xrightarrow{R_3 \\to R_3 - 2R_2} \\begin{bmatrix} 1 & 2 & 3 \\\\ 0 & -3 & -2 \\\\ 0 & 0 & 0 \\end{bmatrix}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Count the non-zero rows in the row-echelon form: there are 2 non-zero rows.",
+        "ta": "நிரை-ஏறுபடி வடிவில் 2 பூச்சியமற்ற நிரைகள் உள்ளன.",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.18": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Scale «R_2 \\to 2R_2» to avoid fractions, then eliminate the first-column entries below «2».",
+        "ta": "பின்னங்களைத் தவிர்க்க «R_2 \\to 2R_2» செய்து முதல் நிரலின் கீழுள்ள உறுப்புகளைப் பூச்சியமாக்குக.",
+        "math": [
+          "\\begin{bmatrix} 2 & -2 & 4 & 3 \\\\ -3 & 4 & -2 & -1 \\\\ 6 & 2 & -1 & 7 \\end{bmatrix} \\xrightarrow{R_2 \\to 2R_2} \\begin{bmatrix} 2 & -2 & 4 & 3 \\\\ -6 & 8 & -4 & -2 \\\\ 6 & 2 & -1 & 7 \\end{bmatrix} \\xrightarrow{\\substack{R_2 \\to R_2 + 3R_1 \\\\ R_3 \\to R_3 - 3R_1}} \\begin{bmatrix} 2 & -2 & 4 & 3 \\\\ 0 & 2 & 8 & 7 \\\\ 0 & 8 & -13 & -2 \\end{bmatrix}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Eliminate «8» in «R_3» using «R_3 \\to R_3 - 4R_2», and simplify «R_3 \\to R_3 \\div (-15)».",
+        "ta": "«R_3 \\to R_3 - 4R_2» மற்றும் «R_3 \\to R_3 \\div (-15)» செய்க.",
+        "math": [
+          "\\xrightarrow{R_3 \\to R_3 - 4R_2} \\begin{bmatrix} 2 & -2 & 4 & 3 \\\\ 0 & 2 & 8 & 7 \\\\ 0 & 0 & -45 & -30 \\end{bmatrix} \\xrightarrow{R_3 \\to R_3 \\div (-15)} \\begin{bmatrix} 2 & -2 & 4 & 3 \\\\ 0 & 2 & 8 & 7 \\\\ 0 & 0 & 3 & 2 \\end{bmatrix}"
+        ],
+        "m": 2
+      }
+    ],
+    "historical": {
+      "session": "March 2026",
+      "question": "31",
+      "marks": 3
+    }
+  },
+  "g12-ch1-example-1.19": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Evaluate «|A|» to show «A» is non-singular.",
+        "ta": "«|A|» மதிப்பைக் கண்டு அணி பூச்சியமற்ற கோவை அணி எனக் காட்டுக.",
+        "math": [
+          "|A| = 3(0+2) - 1(2+5) + 4(4-0) = 6 - 7 + 16 = 15 \\neq 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Reduce column 1, then column 2, then column 3 using elementary row operations to obtain «I_3».",
+        "ta": "தொடக்கநிலை நிரை உருமாற்றங்கள் மூலம் படிப்படியாக «I_3»-ஆக மாற்றுக.",
+        "math": [
+          "\\begin{aligned} \\begin{bmatrix} 3 & 1 & 4 \\\\ 2 & 0 & -1 \\\\ 5 & 2 & 1 \\end{bmatrix} &\\xrightarrow{R_1 \\to \\frac{1}{3}R_1} \\begin{bmatrix} 1 & \\frac{1}{3} & \\frac{4}{3} \\\\ 2 & 0 & -1 \\\\ 5 & 2 & 1 \\end{bmatrix} \\xrightarrow{\\substack{R_2 \\to R_2 - 2R_1 \\\\ R_3 \\to R_3 - 5R_1}} \\begin{bmatrix} 1 & \\frac{1}{3} & \\frac{4}{3} \\\\ 0 & -\\frac{2}{3} & -\\frac{11}{3} \\\\ 0 & \\frac{1}{3} & -\\frac{17}{3} \\end{bmatrix} \\\\ &\\xrightarrow{R_2 \\to -\\frac{3}{2}R_2} \\begin{bmatrix} 1 & \\frac{1}{3} & \\frac{4}{3} \\\\ 0 & 1 & \\frac{11}{2} \\\\ 0 & \\frac{1}{3} & -\\frac{17}{3} \\end{bmatrix} \\xrightarrow{\\substack{R_1 \\to R_1 - \\frac{1}{3}R_2 \\\\ R_3 \\to R_3 - \\frac{1}{3}R_2}} \\begin{bmatrix} 1 & 0 & -\\frac{1}{2} \\\\ 0 & 1 & \\frac{11}{2} \\\\ 0 & 0 & -\\frac{15}{2} \\end{bmatrix} \\\\ &\\xrightarrow{R_3 \\to -\\frac{2}{15}R_3} \\begin{bmatrix} 1 & 0 & -\\frac{1}{2} \\\\ 0 & 1 & \\frac{11}{2} \\\\ 0 & 0 & 1 \\end{bmatrix} \\xrightarrow{\\substack{R_1 \\to R_1 + \\frac{1}{2}R_3 \\\\ R_2 \\to R_2 - \\frac{11}{2}R_3}} \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix} \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.20": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Form «[A \\mid I_2]» and swap «R_1 \\leftrightarrow R_2», then negate «R_1».",
+        "ta": "«[A \\mid I_2]» அமைத்து «R_1 \\leftrightarrow R_2» மற்றும் «R_1 \\to -R_1» செய்க.",
+        "math": [
+          "\\left[\\begin{array}{rr|rr} 0 & 5 & 1 & 0 \\\\ -1 & 6 & 0 & 1 \\end{array}\\right] \\xrightarrow{R_1 \\leftrightarrow R_2} \\left[\\begin{array}{rr|rr} -1 & 6 & 0 & 1 \\\\ 0 & 5 & 1 & 0 \\end{array}\\right] \\xrightarrow{R_1 \\to -R_1} \\left[\\begin{array}{rr|rr} 1 & -6 & 0 & -1 \\\\ 0 & 5 & 1 & 0 \\end{array}\\right]"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Scale «R_2 \\to \\frac{1}{5}R_2» and eliminate «-6» with «R_1 \\to R_1 + 6R_2».",
+        "ta": "«R_2 \\to \\frac{1}{5}R_2» மற்றும் «R_1 \\to R_1 + 6R_2» செய்க.",
+        "math": [
+          "\\xrightarrow{R_2 \\to \\frac{1}{5}R_2} \\left[\\begin{array}{rr|rr} 1 & -6 & 0 & -1 \\\\ 0 & 1 & \\frac{1}{5} & 0 \\end{array}\\right] \\xrightarrow{R_1 \\to R_1 + 6R_2} \\left[\\begin{array}{rr|rr} 1 & 0 & \\frac{6}{5} & -1 \\\\ 0 & 1 & \\frac{1}{5} & 0 \\end{array}\\right]"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.21": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Augment «A» with «I_3» and reduce column 1.",
+        "ta": "«[A \\mid I_3]» அமைத்து முதல் நிரலைச் சுருக்குக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|rrr} 2 & 1 & 1 & 1 & 0 & 0 \\\\ 3 & 2 & 1 & 0 & 1 & 0 \\\\ 2 & 1 & 2 & 0 & 0 & 1 \\end{array}\\right] \\xrightarrow{R_1 \\to \\frac{1}{2}R_1} \\left[\\begin{array}{rrr|rrr} 1 & \\frac{1}{2} & \\frac{1}{2} & \\frac{1}{2} & 0 & 0 \\\\ 3 & 2 & 1 & 0 & 1 & 0 \\\\ 2 & 1 & 2 & 0 & 0 & 1 \\end{array}\\right] \\xrightarrow{\\substack{R_2 \\to R_2 - 3R_1 \\\\ R_3 \\to R_3 - 2R_1}} \\left[\\begin{array}{rrr|rrr} 1 & \\frac{1}{2} & \\frac{1}{2} & \\frac{1}{2} & 0 & 0 \\\\ 0 & \\frac{1}{2} & -\\frac{1}{2} & -\\frac{3}{2} & 1 & 0 \\\\ 0 & 0 & 1 & -1 & 0 & 1 \\end{array}\\right]"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Complete the reduction of columns 2 and 3 to reach «[I_3 \\mid A^{-1}]».",
+        "ta": "இரண்டாம் மற்றும் மூன்றாம் நிரல்களைச் சுருக்கி «[I_3 \\mid A^{-1}]» பெறுக.",
+        "math": [
+          "\\xrightarrow{R_2 \\to 2R_2} \\left[\\begin{array}{rrr|rrr} 1 & \\frac{1}{2} & \\frac{1}{2} & \\frac{1}{2} & 0 & 0 \\\\ 0 & 1 & -1 & -3 & 2 & 0 \\\\ 0 & 0 & 1 & -1 & 0 & 1 \\end{array}\\right] \\xrightarrow{R_1 \\to R_1 - \\frac{1}{2}R_2} \\left[\\begin{array}{rrr|rrr} 1 & 0 & 1 & 2 & -1 & 0 \\\\ 0 & 1 & -1 & -3 & 2 & 0 \\\\ 0 & 0 & 1 & -1 & 0 & 1 \\end{array}\\right] \\xrightarrow{\\substack{R_1 \\to R_1 - R_3 \\\\ R_2 \\to R_2 + R_3}} \\left[\\begin{array}{rrr|rrr} 1 & 0 & 0 & 3 & -1 & -1 \\\\ 0 & 1 & 0 & -4 & 2 & 1 \\\\ 0 & 0 & 1 & -1 & 0 & 1 \\end{array}\\right]"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.22": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Write the system as «AX = B» and check «|A| \\neq 0».",
+        "ta": "சமன்பாடுகளை «AX = B» வடிவில் எழுதி «|A| \\neq 0» எனச் சரிபார்க்க.",
+        "math": [
+          "A = \\begin{bmatrix} 5 & 2 \\\\ 3 & 2 \\end{bmatrix}, \\; X = \\begin{bmatrix} x \\\\ y \\end{bmatrix}, \\; B = \\begin{bmatrix} 3 \\\\ 5 \\end{bmatrix}, \\quad |A| = 10 - 6 = 4 \\neq 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Find «A^{-1}» and compute «X = A^{-1}B».",
+        "ta": "«A^{-1}» கண்டு «X = A^{-1}B» கணக்கிடுக.",
+        "math": [
+          "\\begin{bmatrix} x \\\\ y \\end{bmatrix} = \\frac{1}{4}\\begin{bmatrix} 2 & -2 \\\\ -3 & 5 \\end{bmatrix}\\begin{bmatrix} 3 \\\\ 5 \\end{bmatrix} = \\frac{1}{4}\\begin{bmatrix} 6 - 10 \\\\ -9 + 25 \\end{bmatrix} = \\frac{1}{4}\\begin{bmatrix} -4 \\\\ 16 \\end{bmatrix} = \\begin{bmatrix} -1 \\\\ 4 \\end{bmatrix}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.23": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Write «AX = B» and compute «|A|».",
+        "ta": "«AX = B» வடிவில் எழுதி «|A|» காண்க.",
+        "math": [
+          "A = \\begin{bmatrix} 2 & 3 & 3 \\\\ 1 & -2 & 1 \\\\ 3 & -1 & -2 \\end{bmatrix}, \\; B = \\begin{bmatrix} 5 \\\\ -4 \\\\ 3 \\end{bmatrix}, \\quad |A| = 2(4+1) - 3(-2-3) + 3(-1+6) = 40 \\neq 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Find «A^{-1} = \\frac{1}{|A|}\\operatorname{adj} A» and compute «X = A^{-1}B».",
+        "ta": "«A^{-1}»-ஐக் கண்டு «X = A^{-1}B» கணக்கிடுக.",
+        "math": [
+          "A^{-1} = \\frac{1}{40}\\begin{bmatrix} 5 & 3 & 9 \\\\ 5 & -13 & 1 \\\\ 5 & 11 & -7 \\end{bmatrix}, \\quad \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} = \\frac{1}{40}\\begin{bmatrix} 5 & 3 & 9 \\\\ 5 & -13 & 1 \\\\ 5 & 11 & -7 \\end{bmatrix}\\begin{bmatrix} 5 \\\\ -4 \\\\ 3 \\end{bmatrix} = \\frac{1}{40}\\begin{bmatrix} 40 \\\\ 80 \\\\ -40 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 2 \\\\ -1 \\end{bmatrix}"
+        ],
+        "m": 4
+      }
+    ],
+    "historical": {
+      "session": "March 2026",
+      "question": "41A",
+      "marks": 5
+    }
+  },
+  "g12-ch1-example-1.24": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Multiply «AB» and «BA» to find the scalar multiple of «I_3».",
+        "ta": "«AB» மற்றும் «BA» ஆகிய பெருக்கல்களைக் காண்க.",
+        "math": [
+          "AB = \\begin{bmatrix} 8 & 0 & 0 \\\\ 0 & 8 & 0 \\\\ 0 & 0 & 8 \\end{bmatrix} = 8I_3, \\quad BA = \\begin{bmatrix} 8 & 0 & 0 \\\\ 0 & 8 & 0 \\\\ 0 & 0 & 8 \\end{bmatrix} = 8I_3"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Thus «B^{-1} = \\frac{1}{8}A». The given system is «BX = C» with «C = [4, 9, 1]^T».",
+        "ta": "எனவே «B^{-1} = \\frac{1}{8}A». கொடுக்கப்பட்ட தொகுப்பு «BX = C» ஆகும்.",
+        "math": [
+          "\\begin{bmatrix} x \\\\ y \\\\ z \\end{bmatrix} = B^{-1}\\begin{bmatrix} 4 \\\\ 9 \\\\ 1 \\end{bmatrix} = \\frac{1}{8}\\begin{bmatrix} -4 & 4 & 4 \\\\ -7 & 1 & 3 \\\\ 5 & -3 & -1 \\end{bmatrix}\\begin{bmatrix} 4 \\\\ 9 \\\\ 1 \\end{bmatrix} = \\frac{1}{8}\\begin{bmatrix} 24 \\\\ -16 \\\\ -8 \\end{bmatrix} = \\begin{bmatrix} 3 \\\\ -2 \\\\ -1 \\end{bmatrix}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.25": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Evaluate the coefficient determinant «\\Delta» and the three column-replaced determinants «\\Delta_1, \\Delta_2, \\Delta_3».",
+        "ta": "«\\Delta, \\Delta_1, \\Delta_2, \\Delta_3» ஆகிய அணிக்கோவைகளைக் காண்க.",
+        "math": [
+          "\\Delta = \\begin{vmatrix} 1 & -1 & 0 \\\\ 2 & 3 & 4 \\\\ 0 & 1 & 2 \\end{vmatrix} = 6 \\neq 0, \\quad \\Delta_1 = \\begin{vmatrix} 3 & -1 & 0 \\\\ 17 & 3 & 4 \\\\ 7 & 1 & 2 \\end{vmatrix} = 12, \\quad \\Delta_2 = \\begin{vmatrix} 1 & 3 & 0 \\\\ 2 & 17 & 4 \\\\ 0 & 7 & 2 \\end{vmatrix} = -6, \\quad \\Delta_3 = \\begin{vmatrix} 1 & -1 & 3 \\\\ 2 & 3 & 17 \\\\ 0 & 1 & 7 \\end{vmatrix} = 24"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Apply Cramer's rule «x_i = \\Delta_i / \\Delta».",
+        "ta": "கிராமரின் விதிப்படி «x_i = \\Delta_i / \\Delta» காண்க.",
+        "math": [
+          "x_1 = \\frac{12}{6} = 2, \\quad x_2 = \\frac{-6}{6} = -1, \\quad x_3 = \\frac{24}{6} = 4"
+        ],
+        "m": 4
+      }
+    ],
+    "historical": {
+      "session": "March 2025",
+      "question": "41A",
+      "marks": 5
+    }
+  },
+  "g12-ch1-example-1.26": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Substitute the three points into «y = ax^2 + bx + c» to form a linear system in «a, b, c».",
+        "ta": "மூன்று புள்ளிகளையும் «y = ax^2 + bx + c»-ல் பிரதியிட்டு «a, b, c»-க்கான சமன்பாடுகளைப் பெறுக.",
+        "math": [
+          "100a + 10b + c = 8, \\quad 400a + 20b + c = 16, \\quad 1600a + 40b + c = 22"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Compute «\\Delta, \\Delta_1, \\Delta_2, \\Delta_3» using Cramer's rule.",
+        "ta": "கிராமரின் விதிப்படி «\\Delta, \\Delta_1, \\Delta_2, \\Delta_3» கணக்கிடுக.",
+        "math": [
+          "\\begin{aligned} \\Delta &= \\begin{vmatrix} 100 & 10 & 1 \\\\ 400 & 20 & 1 \\\\ 1600 & 40 & 1 \\end{vmatrix} = -6000, \\quad \\Delta_1 = \\begin{vmatrix} 8 & 10 & 1 \\\\ 16 & 20 & 1 \\\\ 22 & 40 & 1 \\end{vmatrix} = 100 \\\\ \\Delta_2 &= \\begin{vmatrix} 100 & 8 & 1 \\\\ 400 & 16 & 1 \\\\ 1600 & 22 & 1 \\end{vmatrix} = -7800, \\quad \\Delta_3 = \\begin{vmatrix} 100 & 10 & 8 \\\\ 400 & 20 & 16 \\\\ 1600 & 40 & 22 \\end{vmatrix} = 20000 \\end{aligned}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Solve for «a, b, c» and evaluate «y» at «x = 70».",
+        "ta": "«a, b, c» மதிப்புகளைக் கண்டு «x = 70»-ல் «y» மதிப்பைக் கணக்கிடுக.",
+        "math": [
+          "a = -\\frac{1}{60},\\; b = \\frac{13}{10},\\; c = -\\frac{10}{3} \\implies y(70) = -\\frac{1}{60}(4900) + \\frac{13}{10}(70) - \\frac{10}{3} = 6\\text{ m}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.27": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Write the augmented matrix «[A \\mid B]», swap «R_1 \\leftrightarrow R_2», and reduce to row-echelon form.",
+        "ta": "விரிவுபடுத்தப்பட்ட அணி «[A \\mid B]»-ஐ ஏறுபடி வடிவத்திற்கு மாற்றுக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r} 4 & 3 & 6 & 25 \\\\ 1 & 5 & 7 & 13 \\\\ 2 & 9 & 1 & 1 \\end{array}\\right] \\xrightarrow{R_1 \\leftrightarrow R_2} \\left[\\begin{array}{rrr|r} 1 & 5 & 7 & 13 \\\\ 4 & 3 & 6 & 25 \\\\ 2 & 9 & 1 & 1 \\end{array}\\right] \\xrightarrow{\\substack{R_2 \\to R_2 - 4R_1 \\\\ R_3 \\to R_3 - 2R_1}} \\left[\\begin{array}{rrr|r} 1 & 5 & 7 & 13 \\\\ 0 & -17 & -22 & -27 \\\\ 0 & -1 & -13 & -25 \\end{array}\\right] \\xrightarrow{\\substack{R_2 \\to -R_2 \\\\ R_3 \\to -R_3}} \\left[\\begin{array}{rrr|r} 1 & 5 & 7 & 13 \\\\ 0 & 17 & 22 & 27 \\\\ 0 & 1 & 13 & 25 \\end{array}\\right] \\xrightarrow{R_3 \\to 17R_3 - R_2} \\left[\\begin{array}{rrr|r} 1 & 5 & 7 & 13 \\\\ 0 & 17 & 22 & 27 \\\\ 0 & 0 & 199 & 398 \\end{array}\\right]"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Apply back substitution from «199z = 398».",
+        "ta": "பின்-பிரதியிடல் மூலம் «z, y, x» மதிப்புகளைக் காண்க.",
+        "math": [
+          "z = \\frac{398}{199} = 2, \\quad y = \\frac{27 - 22(2)}{17} = -1, \\quad x = 13 - 5(-1) - 7(2) = 4"
+        ],
+        "m": 4
+      }
+    ],
+    "historical": {
+      "session": "June 2025",
+      "question": "41A",
+      "marks": 5
+    }
+  },
+  "g12-ch1-example-1.28": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Form the three linear equations from «v(3)=64, v(6)=133, v(9)=208».",
+        "ta": "«v(3)=64, v(6)=133, v(9)=208» என்பதிலிருந்து சமன்பாட்டுத் தொகுப்பை அமைக்க.",
+        "math": [
+          "9a + 3b + c = 64, \\quad 36a + 6b + c = 133, \\quad 81a + 9b + c = 208"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Reduce the augmented matrix to row-echelon form.",
+        "ta": "விரிவுபடுத்தப்பட்ட அணியை ஏறுபடி வடிவத்திற்கு மாற்றுக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r} 9 & 3 & 1 & 64 \\\\ 36 & 6 & 1 & 133 \\\\ 81 & 9 & 1 & 208 \\end{array}\\right] \\xrightarrow{\\substack{R_2 \\to R_2 - 4R_1 \\\\ R_3 \\to R_3 - 9R_1}} \\left[\\begin{array}{rrr|r} 9 & 3 & 1 & 64 \\\\ 0 & -6 & -3 & -123 \\\\ 0 & -18 & -8 & -368 \\end{array}\\right] \\xrightarrow{\\substack{R_2 \\to R_2 \\div (-3) \\\\ R_3 \\to R_3 \\div (-2)}} \\left[\\begin{array}{rrr|r} 9 & 3 & 1 & 64 \\\\ 0 & 2 & 1 & 41 \\\\ 0 & 9 & 4 & 184 \\end{array}\\right] \\xrightarrow{R_3 \\to 2R_3 - 9R_2} \\left[\\begin{array}{rrr|r} 9 & 3 & 1 & 64 \\\\ 0 & 2 & 1 & 41 \\\\ 0 & 0 & -1 & -1 \\end{array}\\right]"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Back-substitute to find «c = 1, b = 20, a = \\frac{1}{3}», then evaluate «v(15)».",
+        "ta": "பின்-பிரதியிடலால் «c = 1, b = 20, a = \\frac{1}{3}» பெற்று «v(15)» காண்க.",
+        "math": [
+          "v(t) = \\frac{1}{3}t^2 + 20t + 1 \\implies v(15) = \\frac{1}{3}(225) + 20(15) + 1 = 376"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.29": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Write «[A \\mid B]» (with «x - y + z = -1») and reduce to row-echelon form.",
+        "ta": "«[A \\mid B]» எழுதி நிரை-ஏறுபடி வடிவத்திற்கு மாற்றுக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r} 1 & 2 & -1 & 3 \\\\ 3 & -1 & 2 & 1 \\\\ 1 & -2 & 3 & 3 \\\\ 1 & -1 & 1 & -1 \\end{array}\\right] \\xrightarrow{\\substack{R_2 \\to R_2 - 3R_1 \\\\ R_3 \\to R_3 - R_1 \\\\ R_4 \\to R_4 - R_1}} \\left[\\begin{array}{rrr|r} 1 & 2 & -1 & 3 \\\\ 0 & -7 & 5 & -8 \\\\ 0 & -4 & 4 & 0 \\\\ 0 & -3 & 2 & -4 \\end{array}\\right] \\sim \\left[\\begin{array}{rrr|r} 1 & 2 & -1 & 3 \\\\ 0 & 7 & -5 & 8 \\\\ 0 & 0 & 1 & 4 \\\\ 0 & 0 & 0 & 0 \\end{array}\\right]"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Compare ranks: «\\rho(A) = \\rho([A \\mid B]) = 3» (equal to the number of unknowns), so the system is consistent with a unique solution.",
+        "ta": "«\\rho(A) = \\rho([A \\mid B]) = 3» (மாறிகளின் எண்ணிக்கைக்குச் சமம்); எனவே தொகுப்பு ஒருங்கமைவு உடையது மற்றும் ஒரேயொரு தீர்வு உண்டு.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Back-substitute: «z = 4», «7y - 20 = 8 \\implies y = 4», «x = 3 - 8 + 4 = -1».",
+        "ta": "பின்-பிரதியிடலால் «z = 4, y = 4, x = -1» கிடைக்கும்.",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.30": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Reduce «[A \\mid B]» to row-echelon form after swapping «R_1 \\leftrightarrow R_2».",
+        "ta": "«R_1 \\leftrightarrow R_2» செய்து «[A \\mid B]»-ஐ ஏறுபடி வடிவத்திற்கு மாற்றுக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r} 4 & -2 & 6 & 8 \\\\ 1 & 1 & -3 & -1 \\\\ 15 & -3 & 9 & 21 \\end{array}\\right] \\xrightarrow{R_1 \\leftrightarrow R_2} \\left[\\begin{array}{rrr|r} 1 & 1 & -3 & -1 \\\\ 4 & -2 & 6 & 8 \\\\ 15 & -3 & 9 & 21 \\end{array}\\right] \\sim \\left[\\begin{array}{rrr|r} 1 & 1 & -3 & -1 \\\\ 0 & 1 & -3 & -2 \\\\ 0 & 0 & 0 & 0 \\end{array}\\right]"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Since «\\rho(A) = \\rho([A \\mid B]) = 2 < 3», the system is consistent with infinitely many solutions (1-parameter family). Set «z = t \\in \\mathbb{R}».",
+        "ta": "«\\rho(A) = \\rho([A \\mid B]) = 2 < 3» என்பதால் எண்ணற்ற தீர்வுகள் உள்ளன. «z = t \\in \\mathbb{R}» என்க.",
+        "math": [
+          "y = 3t - 2, \\quad x = -1 - (3t - 2) + 3t = 1"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.31": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Reduce «[A \\mid B]» using «R_2 \\to R_2 - 2R_1» and «R_3 \\to R_3 - 3R_1».",
+        "ta": "«R_2 \\to R_2 - 2R_1» மற்றும் «R_3 \\to R_3 - 3R_1» மூலம் «[A \\mid B]»-ஐச் சுருக்குக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r} 1 & -1 & 1 & -9 \\\\ 2 & -2 & 2 & -18 \\\\ 3 & -3 & 3 & -27 \\end{array}\\right] \\xrightarrow{\\substack{R_2 \\to R_2 - 2R_1 \\\\ R_3 \\to R_3 - 3R_1}} \\left[\\begin{array}{rrr|r} 1 & -1 & 1 & -9 \\\\ 0 & 0 & 0 & 0 \\\\ 0 & 0 & 0 & 0 \\end{array}\\right]"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Here «\\rho(A) = \\rho([A \\mid B]) = 1 < 3». Let «y = s, z = t» («s, t \\in \\mathbb{R}») to get a 2-parameter family.",
+        "ta": "«\\rho(A) = \\rho([A \\mid B]) = 1 < 3». «y = s, z = t» («s, t \\in \\mathbb{R}») என எடுத்து இரு-அளபுருத் தீர்வு பெறுக.",
+        "math": [
+          "x = -9 + s - t"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.32": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Reduce the «4 \\times 4» augmented matrix «[A \\mid B]» to row-echelon form.",
+        "ta": "«[A \\mid B]»-ஐ நிரை-ஏறுபடி வடிவத்திற்கு மாற்றுக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r} 1 & -1 & 1 & -9 \\\\ 2 & -1 & 1 & 4 \\\\ 3 & -1 & 1 & 6 \\\\ 4 & -1 & 2 & 7 \\end{array}\\right] \\xrightarrow{\\substack{R_2 \\to R_2 - 2R_1 \\\\ R_3 \\to R_3 - 3R_1 \\\\ R_4 \\to R_4 - 4R_1}} \\left[\\begin{array}{rrr|r} 1 & -1 & 1 & -9 \\\\ 0 & 1 & -1 & 22 \\\\ 0 & 2 & -2 & 33 \\\\ 0 & 3 & -2 & 43 \\end{array}\\right] \\xrightarrow{\\substack{R_3 \\to R_3 - 2R_2 \\\\ R_4 \\to R_4 - 3R_2}} \\left[\\begin{array}{rrr|r} 1 & -1 & 1 & -9 \\\\ 0 & 1 & -1 & 22 \\\\ 0 & 0 & 0 & -11 \\\\ 0 & 0 & 1 & -23 \\end{array}\\right] \\xrightarrow{R_3 \\leftrightarrow R_4} \\left[\\begin{array}{rrr|r} 1 & -1 & 1 & -9 \\\\ 0 & 1 & -1 & 22 \\\\ 0 & 0 & 1 & -23 \\\\ 0 & 0 & 0 & -11 \\end{array}\\right]"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Compare ranks: «\\rho(A) = 3» while «\\rho([A \\mid B]) = 4».",
+        "ta": "«\\rho(A) = 3», ஆனால் «\\rho([A \\mid B]) = 4».",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.33": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Reduce «[A \\mid B]» to row-echelon form.",
+        "ta": "«[A \\mid B]»-ஐ ஏறுபடி வடிவத்திற்கு மாற்றுக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r} 1 & 1 & 1 & a \\\\ 1 & 2 & 3 & b \\\\ 3 & 5 & 7 & c \\end{array}\\right] \\xrightarrow{\\substack{R_2 \\to R_2 - R_1 \\\\ R_3 \\to R_3 - 3R_1}} \\left[\\begin{array}{rrr|r} 1 & 1 & 1 & a \\\\ 0 & 1 & 2 & b - a \\\\ 0 & 2 & 4 & c - 3a \\end{array}\\right] \\xrightarrow{R_3 \\to R_3 - 2R_2} \\left[\\begin{array}{rrr|r} 1 & 1 & 1 & a \\\\ 0 & 1 & 2 & b - a \\\\ 0 & 0 & 0 & c - 2b - a \\end{array}\\right]"
+        ],
+        "m": 1
+      },
+      {
+        "en": "For a one-parameter family, we need «\\rho(A) = \\rho([A \\mid B]) = 2», so the last entry must be zero.",
+        "ta": "ஒரு-அளபுருத் தீர்வுக்கு «\\rho(A) = \\rho([A \\mid B]) = 2» ஆக இருக்க வேண்டும்; எனவே கடைசி உறுப்பு 0 ஆகும்.",
+        "math": [
+          "c - 2b - a = 0 \\implies c = a + 2b"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.34": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Swap «R_2 \\leftrightarrow R_3» and reduce «[A \\mid B]» to row-echelon form.",
+        "ta": "«R_2 \\leftrightarrow R_3» செய்து «[A \\mid B]»-ஐ ஏறுபடி வடிவத்திற்கு மாற்றுக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r} 1 & 2 & 1 & 7 \\\\ 1 & 1 & \\lambda & \\mu \\\\ 1 & 3 & -5 & 5 \\end{array}\\right] \\xrightarrow{R_2 \\leftrightarrow R_3} \\left[\\begin{array}{rrr|r} 1 & 2 & 1 & 7 \\\\ 1 & 3 & -5 & 5 \\\\ 1 & 1 & \\lambda & \\mu \\end{array}\\right] \\xrightarrow{\\substack{R_2 \\to R_2 - R_1 \\\\ R_3 \\to R_3 - R_1}} \\left[\\begin{array}{rrr|r} 1 & 2 & 1 & 7 \\\\ 0 & 1 & -6 & -2 \\\\ 0 & -1 & \\lambda - 1 & \\mu - 7 \\end{array}\\right] \\xrightarrow{R_3 \\to R_3 + R_2} \\left[\\begin{array}{rrr|r} 1 & 2 & 1 & 7 \\\\ 0 & 1 & -6 & -2 \\\\ 0 & 0 & \\lambda - 7 & \\mu - 9 \\end{array}\\right]"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Classify the three cases by comparing «\\rho(A)» and «\\rho([A \\mid B])».",
+        "ta": "«\\rho(A)» மற்றும் «\\rho([A \\mid B])» மதிப்புகளை ஒப்பிட்டு மூன்று நிலைகளையும் கூறுக.",
+        "math": [
+          "\\begin{aligned} \\text{(i) } &\\lambda = 7,\\; \\mu \\neq 9 \\implies \\rho(A) = 2 \\neq 3 = \\rho([A \\mid B]) \\text{ (no solution)} \\\\ \\text{(ii) } &\\lambda \\neq 7,\\; \\mu \\in \\mathbb{R} \\implies \\rho(A) = \\rho([A \\mid B]) = 3 \\text{ (unique solution)} \\\\ \\text{(iii) } &\\lambda = 7,\\; \\mu = 9 \\implies \\rho(A) = \\rho([A \\mid B]) = 2 < 3 \\text{ (infinitely many solutions)} \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.35": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Reduce the homogeneous augmented matrix «[A \\mid O]» to row-echelon form.",
+        "ta": "சமப்படித்தான அணி «[A \\mid O]»-ஐ ஏறுபடி வடிவத்திற்கு மாற்றுக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r} 1 & 2 & 3 & 0 \\\\ 3 & 4 & 4 & 0 \\\\ 7 & 10 & 12 & 0 \\end{array}\\right] \\xrightarrow{\\substack{R_2 \\to R_2 - 3R_1 \\\\ R_3 \\to R_3 - 7R_1}} \\left[\\begin{array}{rrr|r} 1 & 2 & 3 & 0 \\\\ 0 & -2 & -5 & 0 \\\\ 0 & -4 & -9 & 0 \\end{array}\\right] \\sim \\left[\\begin{array}{rrr|r} 1 & 2 & 3 & 0 \\\\ 0 & 2 & 5 & 0 \\\\ 0 & 0 & 1 & 0 \\end{array}\\right]"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Since «\\rho(A) = \\rho([A \\mid O]) = 3» equals the number of unknowns, only the trivial solution exists.",
+        "ta": "«\\rho(A) = \\rho([A \\mid O]) = 3» என்பதால் வெளிப்படைத் தீர்வு மட்டுமே உள்ளது.",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.36": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Reduce «[A \\mid O]» to row-echelon form.",
+        "ta": "«[A \\mid O]»-ஐ ஏறுபடி வடிவத்திற்கு மாற்றுக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r} 1 & 3 & -2 & 0 \\\\ 2 & -1 & 4 & 0 \\\\ 1 & -11 & 14 & 0 \\end{array}\\right] \\xrightarrow{\\substack{R_2 \\to R_2 - 2R_1 \\\\ R_3 \\to R_3 - R_1}} \\left[\\begin{array}{rrr|r} 1 & 3 & -2 & 0 \\\\ 0 & -7 & 8 & 0 \\\\ 0 & -14 & 16 & 0 \\end{array}\\right] \\sim \\left[\\begin{array}{rrr|r} 1 & 3 & -2 & 0 \\\\ 0 & 7 & -8 & 0 \\\\ 0 & 0 & 0 & 0 \\end{array}\\right]"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Here «\\rho(A) = \\rho([A \\mid O]) = 2 < 3». Set «z = t \\in \\mathbb{R}» and back-substitute.",
+        "ta": "«\\rho(A) = 2 < 3». «z = t \\in \\mathbb{R}» எனக் கொண்டு பின்-பிரதியிடுக.",
+        "math": [
+          "7y - 8t = 0 \\implies y = \\frac{8t}{7}, \\quad x + 3\\left(\\frac{8t}{7}\\right) - 2t = 0 \\implies x = -\\frac{10t}{7}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.37": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Reduce the «4 \\times 4» matrix «[A \\mid O]» to row-echelon form.",
+        "ta": "«[A \\mid O]»-ஐ ஏறுபடி வடிவத்திற்கு மாற்றுக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r} 1 & 1 & -2 & 0 \\\\ 2 & -3 & 1 & 0 \\\\ 3 & -7 & 10 & 0 \\\\ 6 & -9 & 10 & 0 \\end{array}\\right] \\xrightarrow{\\substack{R_2 \\to R_2 - 2R_1 \\\\ R_3 \\to R_3 - 3R_1 \\\\ R_4 \\to R_4 - 6R_1}} \\left[\\begin{array}{rrr|r} 1 & 1 & -2 & 0 \\\\ 0 & -5 & 5 & 0 \\\\ 0 & -10 & 16 & 0 \\\\ 0 & -15 & 22 & 0 \\end{array}\\right] \\sim \\left[\\begin{array}{rrr|r} 1 & 1 & -2 & 0 \\\\ 0 & 1 & -1 & 0 \\\\ 0 & 0 & 1 & 0 \\\\ 0 & 0 & 0 & 0 \\end{array}\\right]"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Since «\\rho(A) = \\rho([A \\mid O]) = 3» equals the number of unknowns, the system has only the trivial solution.",
+        "ta": "«\\rho(A) = 3» (மாறிகளின் எண்ணிக்கைக்குச் சமம்) என்பதால் வெளிப்படைத் தீர்வு மட்டுமே உள்ளது.",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.38": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "For a non-trivial solution, the determinant of the coefficient matrix must be zero.",
+        "ta": "வெளிப்படையற்ற தீர்வுக்குக் குணக அணியின் அணிக்கோவை பூச்சியமாக இருக்க வேண்டும்.",
+        "math": [
+          "\\begin{vmatrix} 3\\lambda - 8 & 3 & 3 \\\\ 3 & 3\\lambda - 8 & 3 \\\\ 3 & 3 & 3\\lambda - 8 \\end{vmatrix} = 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Apply «R_1 \\to R_1 + R_2 + R_3», factor out «(3\\lambda - 2)», then apply «R_2 \\to R_2 - 3R_1, R_3 \\to R_3 - 3R_1».",
+        "ta": "«R_1 \\to R_1 + R_2 + R_3» செய்து «(3\\lambda - 2)»-ஐ வெளியே எடுத்து, பின்னர் «R_2 \\to R_2 - 3R_1, R_3 \\to R_3 - 3R_1» செய்க.",
+        "math": [
+          "(3\\lambda - 2)\\begin{vmatrix} 1 & 1 & 1 \\\\ 3 & 3\\lambda - 8 & 3 \\\\ 3 & 3 & 3\\lambda - 8 \\end{vmatrix} = (3\\lambda - 2)\\begin{vmatrix} 1 & 1 & 1 \\\\ 0 & 3\\lambda - 11 & 0 \\\\ 0 & 0 & 3\\lambda - 11 \\end{vmatrix} = (3\\lambda - 2)(3\\lambda - 11)^2 = 0"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.39": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «x_1 C_5H_8 + x_2 O_2 = x_3 CO_2 + x_4 H_2O» with positive integers «x_1, x_2, x_3, x_4». Equate C, H, and O atoms.",
+        "ta": "«x_1 C_5H_8 + x_2 O_2 = x_3 CO_2 + x_4 H_2O» எனக் கொண்டு C, H, O அணுக்களைச் சமப்படுத்துக.",
+        "math": [
+          "5x_1 - x_3 = 0, \\quad 4x_1 - x_4 = 0, \\quad 2x_2 - 2x_3 - x_4 = 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Reduce the augmented matrix «[A \\mid O]» to row-echelon form.",
+        "ta": "விரிவுபடுத்தப்பட்ட அணி «[A \\mid O]»-ஐ ஏறுபடி வடிவத்திற்கு மாற்றுக.",
+        "math": [
+          "\\left[\\begin{array}{rrrr|r} 5 & 0 & -1 & 0 & 0 \\\\ 4 & 0 & 0 & -1 & 0 \\\\ 0 & 2 & -2 & -1 & 0 \\end{array}\\right] \\xrightarrow{\\substack{R_1 \\leftrightarrow R_2 \\\\ R_2 \\leftrightarrow R_3}} \\left[\\begin{array}{rrrr|r} 4 & 0 & 0 & -1 & 0 \\\\ 0 & 2 & -2 & -1 & 0 \\\\ 5 & 0 & -1 & 0 & 0 \\end{array}\\right] \\xrightarrow{R_3 \\to 4R_3 - 5R_1} \\left[\\begin{array}{rrrr|r} 4 & 0 & 0 & -1 & 0 \\\\ 0 & 2 & -2 & -1 & 0 \\\\ 0 & 0 & -4 & 5 & 0 \\end{array}\\right]"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Set «x_4 = t \\neq 0» to get «x_3 = \\frac{5t}{4}, x_2 = \\frac{7t}{4}, x_1 = \\frac{t}{4}». Choosing «t = 4» gives the smallest positive integers.",
+        "ta": "«x_4 = t \\neq 0» எனில் «x_3 = \\frac{5t}{4}, x_2 = \\frac{7t}{4}, x_1 = \\frac{t}{4}». «t = 4» எனில் மிகச்சிறிய மிகை முழு எண்கள் கிடைக்கும்.",
+        "math": [
+          "x_1 = 1,\\; x_2 = 7,\\; x_3 = 5,\\; x_4 = 4"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch1-example-1.40": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Since the homogeneous system has a non-trivial solution, its coefficient determinant is zero. Apply «R_2 \\to R_2 - R_1» and «R_3 \\to R_3 - R_1».",
+        "ta": "வெளிப்படையற்ற தீர்வு உள்ளதால் அணிக்கோவை 0 ஆகும். «R_2 \\to R_2 - R_1» மற்றும் «R_3 \\to R_3 - R_1» செய்க.",
+        "math": [
+          "\\begin{vmatrix} p & b & c \\\\ a & q & c \\\\ a & b & r \\end{vmatrix} = 0 \\implies \\begin{vmatrix} p & b & c \\\\ -(p-a) & q-b & 0 \\\\ -(p-a) & 0 & r-c \\end{vmatrix} = 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Factor out «(p-a)(q-b)(r-c) \\neq 0» from the columns and expand along the first row.",
+        "ta": "நிரல்களிலிருந்து «(p-a)(q-b)(r-c) \\neq 0»-ஐ வெளியே எடுத்து முதல் நிரை வழியே விரிக்க.",
+        "math": [
+          "\\begin{vmatrix} \\frac{p}{p-a} & \\frac{b}{q-b} & \\frac{c}{r-c} \\\\ -1 & 1 & 0 \\\\ -1 & 0 & 1 \\end{vmatrix} = 0 \\implies \\frac{p}{p-a} + \\frac{b}{q-b} + \\frac{c}{r-c} = 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Rewrite «b = q - (q-b)» and «c = r - (r-c)».",
+        "ta": "«b = q - (q-b)» மற்றும் «c = r - (r-c)» என மாற்றி எழுதுக.",
+        "math": [
+          "\\frac{p}{p-a} + \\frac{q-(q-b)}{q-b} + \\frac{r-(r-c)}{r-c} = 0 \\implies \\frac{p}{p-a} + \\frac{q}{q-b} + \\frac{r}{r-c} = 2"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch2-example-2.1": {
+    "diagram": null,
+    "planEn": "Use the cycle of four powers of the imaginary unit. For the sum, cancel complete cycles. For the product, add the exponents.",
+    "checkEn": "Check the multiples of four used in the sum and the product. «100=4(25),\\quad 820=4(205)».",
+    "planTa": "கற்பனை அலகின் அடுக்குகள் நான்குக்கு ஒருமுறை மீண்டும் வருவதைப் பயன்படுத்துக. கூட்டலில் முழுச் சுற்றுகளை நீக்குக. பெருக்கலில் அடுக்குகளைக் கூட்டுக.",
+    "checkTa": "கூட்டலிலும் பெருக்கலிலும் பயன்படுத்திய நான்கின் மடங்குகளைச் சரிபார்க்கவும். «100=4(25),\\quad 820=4(205)».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "For part (i), divide the exponent by four and keep the remainder.",
+        "ta": "பகுதி (i)-ல் அடுக்கை நான்கால் வகுத்து மீதியை எடுத்துக்கொள்க.",
+        "math": [
+          "7=4+3",
+          "i^7=i^3=-i"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the same rule to part (ii). The remainder is one.",
+        "ta": "பகுதி (ii)-க்கும் இதே விதியைப் பயன்படுத்துக. மீதி ஒன்று.",
+        "math": [
+          "1729=4(432)+1",
+          "i^{1729}=i"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For part (iii), the negative exponent is a multiple of four. The other power has remainder two.",
+        "ta": "பகுதி (iii)-ல் எதிர்மறை அடுக்கு நான்கின் மடங்கு. மற்ற அடுக்கின் மீதி இரண்டு.",
+        "math": [
+          "-1924=4(-481)",
+          "2018=4(504)+2",
+          "i^{-1924}+i^{2018}=1-1=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For part (iv), the first 100 powers make 25 complete cycles, each with sum zero. Add the two powers left over.",
+        "ta": "பகுதி (iv)-ல் முதல் 100 அடுக்குகள் 25 முழுச் சுற்றுகளாக அமைகின்றன. ஒவ்வொன்றின் கூட்டுத்தொகை சுழி. எஞ்சிய இரு அடுக்குகளைக் கூட்டுக.",
+        "math": [
+          "i+i^2+i^3+i^4=i-1-i+1=0",
+          "\\sum_{n=1}^{102}i^n=i^{101}+i^{102}",
+          "i^{101}+i^{102}=-1+i"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For part (v), add all exponents from 1 through 40 and reduce the total modulo four.",
+        "ta": "பகுதி (v)-ல் 1 முதல் 40 வரையிலான அடுக்குகளைக் கூட்டி, கூடுதலை நான்கால் வகுத்து மீதியைக் காண்க.",
+        "math": [
+          "1+\\cdots+40=\\frac{40\\cdot41}{2}=820",
+          "i\\cdot i^2\\cdots i^{40}=i^{820}=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-example-2.2": {
+    "diagram": null,
+    "planEn": "Group the real and imaginary terms in each number. Compare the two pairs of coefficients and solve for the real unknowns.",
+    "checkEn": "Substitute both values into the original complex expressions. «z_1(2,1)=z_2(2,1)=2+3i».",
+    "planTa": "ஒவ்வொரு கலப்பெண்ணிலும் மெய் மற்றும் கற்பனை உறுப்புகளைத் தொகுக்கவும். அவற்றின் குணகங்களைத் தனித்தனியே ஒப்பிட்டு மெய் மாறிகளைக் காண்க.",
+    "checkTa": "இரு மதிப்புகளையும் கொடுத்த கலப்பெண் கோவைகளில் பிரதியிடுக. «z_1(2,1)=z_2(2,1)=2+3i».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Expand the two numbers and group the real and imaginary terms.",
+        "ta": "இரு கலப்பெண்களையும் விரித்து மெய் மற்றும் கற்பனை உறுப்புகளைத் தனித்தனியே எழுதுக.",
+        "math": [
+          "z_1=(2x+y-3)+i(x-y+2)",
+          "z_2=(x-y+1)+i(2y+1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Equate the real parts and the imaginary parts separately. Rearrange both equations.",
+        "ta": "மெய் பகுதிகளையும் கற்பனைப் பகுதிகளையும் தனித்தனியே சமப்படுத்தி, இரு சமன்பாடுகளையும் எளிமைப்படுத்துக.",
+        "math": [
+          "x+2y=4,\\qquad x-3y=-1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the second equation from the first. Substitute the resulting value of the second unknown into the first equation.",
+        "ta": "முதல் சமன்பாட்டிலிருந்து இரண்டாவது சமன்பாட்டைக் கழிக்கவும். கிடைத்த இரண்டாவது மாறியின் மதிப்பை முதல் சமன்பாட்டில் பிரதியிடுக.",
+        "math": [
+          "5y=5\\ \\Longrightarrow\\ y=1",
+          "x=4-2(1)=2"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-example-2.3": {
+    "diagram": null,
+    "planEn": "Multiply both parts of the quotient by the conjugate of the denominator. The new denominator is real.",
+    "checkEn": "Multiplying by the original denominator recovers the numerator. «(5-12i)z=3+4i».",
+    "planTa": "தொகுதியையும் பகுதியையும் பகுதியின் இணைக்கலப்பெண்ணால் பெருக்குக. கிடைக்கும் பகுதி ஒரு மெய்யெண்.",
+    "checkTa": "முதலில் கொடுக்கப்பட்ட பகுதியால் பெருக்கினால் தொகுதி மீண்டும் கிடைக்கும். «(5-12i)z=3+4i».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the denominator’s conjugate and evaluate the denominator product.",
+        "ta": "பகுதியின் இணைக்கலப்பெண்ணைப் பயன்படுத்தி, பகுதியிலுள்ள பெருக்கலைக் கணக்கிடுக.",
+        "math": [
+          "\\frac{3+4i}{5-12i}=\\frac{(3+4i)(5+12i)}{(5-12i)(5+12i)}",
+          "(5-12i)(5+12i)=5^2+12^2=169"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Expand the numerator using the square of the imaginary unit.",
+        "ta": "கற்பனை அலகின் வர்க்கத்தைப் பயன்படுத்தித் தொகுதியை விரிக்கவும்.",
+        "math": [
+          "(3+4i)(5+12i)=-33+56i"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Separate the real and imaginary terms. The imaginary part is the coefficient of the imaginary unit.",
+        "ta": "மெய் உறுப்பையும் கற்பனை உறுப்பையும் பிரிக்கவும். கற்பனை அலகின் குணகமே கற்பனைப் பகுதியாகும்.",
+        "math": [
+          "z=-\\frac{33}{169}+\\frac{56}{169}i",
+          "\\operatorname{Re}z=-\\frac{33}{169}",
+          "\\operatorname{Im}z=\\frac{56}{169}"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-example-2.4": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2024",
+      "question": "37",
+      "marks": 3
+    },
+    "planEn": "Find the first quotient using a conjugate. Take its reciprocal to obtain the second quotient, then subtract the cubes.",
+    "checkEn": "The two simplified quotients multiply to one. The final difference is purely imaginary. «i(-i)=1,\\quad \\operatorname{Re}(-2i)=0».",
+    "planTa": "இணைக்கலப்பெண்ணைப் பயன்படுத்தி முதல் பின்னத்தைக் காண்க. அதன் பெருக்கல் நேர்மாறைக் கொண்டு இரண்டாவது பின்னத்தைக் கண்டு, பின்னர் முப்படிகளைக் கழிக்கவும்.",
+    "checkTa": "சுருக்கிய இரு பின்னங்களின் பெருக்கற்பலன் ஒன்று. இறுதி வித்தியாசம் தூய கற்பனை எண்ணாகும். «i(-i)=1,\\quad \\operatorname{Re}(-2i)=0».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Multiply the first quotient’s numerator and denominator by the conjugate of its denominator.",
+        "ta": "முதல் பின்னத்தின் தொகுதியையும் பகுதியையும் பகுதியின் இணைக்கலப்பெண்ணால் பெருக்குக.",
+        "math": [
+          "\\frac{1+i}{1-i}=\\frac{(1+i)^2}{2}=\\frac{2i}{2}=i"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The second quotient is the reciprocal of the first, as both original numerator and denominator are nonzero.",
+        "ta": "முதலில் கொடுத்த தொகுதியும் பகுதியும் சுழி அல்ல. எனவே இரண்டாவது பின்னம் முதல் பின்னத்தின் பெருக்கல் நேர்மாறு.",
+        "math": [
+          "\\frac{1-i}{1+i}=\\frac1i=-i"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Cube the two values and subtract in the order given.",
+        "ta": "கிடைத்த இரண்டு மதிப்புகளையும் முப்படியாக்கிக் கொடுத்த வரிசையில் கழிக்கவும்.",
+        "math": [
+          "i^3-(-i)^3=-i-i=-2i"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-example-2.5": {
+    "diagram": null,
+    "planEn": "Identify the value that makes the fraction undefined. Cross-multiply, isolate the unknown and simplify the resulting quotient.",
+    "checkEn": "Substituting the answer gives a defined fraction equal to the original right-hand side. «\\frac{5+3i}{2-2i}=\\frac{1+4i}{2}».",
+    "planTa": "பின்னம் வரையறுக்கப்படாத மதிப்பைக் கண்டறிக. குறுக்குப் பெருக்கல் செய்து, மாறியைத் தனிமைப்படுத்திக் கிடைக்கும் பின்னத்தைச் சுருக்குக.",
+    "checkTa": "விடையைப் பிரதியிட்டால் வரையறுக்கப்பட்ட பின்னம் கிடைக்கிறது. அது கொடுத்த வலப்பக்கத்திற்குச் சமம். «\\frac{5+3i}{2-2i}=\\frac{1+4i}{2}».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The original denominator must be nonzero. Cross-multiply within that domain.",
+        "ta": "கொடுத்த பகுதி சுழியாக இருக்கக்கூடாது. அந்த வரையறைப் பகுதியில் குறுக்குப் பெருக்கல் செய்க.",
+        "math": [
+          "z\\ne5i",
+          "2(z+3)=(1+4i)(z-5i)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Expand, then collect the terms in the unknown on the left.",
+        "ta": "விரித்து, மாறியுள்ள உறுப்புகளை இடப்பக்கத்தில் சேர்க்கவும்.",
+        "math": [
+          "2z+6=(1+4i)z+20-5i",
+          "(1-4i)z=14-5i"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide by the nonzero coefficient and use its conjugate to make the denominator real.",
+        "ta": "சுழியற்ற குணகத்தால் வகுத்து, அதன் இணைக்கலப்பெண்ணைக் கொண்டு பகுதியை மெய்யெண்ணாக்குக.",
+        "math": [
+          "z=\\frac{(14-5i)(1+4i)}{(1-4i)(1+4i)}",
+          "z=\\frac{34+51i}{17}=2+3i"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-example-2.6": {
+    "diagram": null,
+    "planEn": "Substitute the two complex numbers. Use the conjugate of the denominator, then reduce the two fractions in the rectangular form.",
+    "checkEn": "Multiplying the quotient by the original denominator gives the original numerator. «(6+4i)\\left(\\frac5{26}-\\frac6{13}i\\right)=3-2i».",
+    "planTa": "கொடுத்த இரு கலப்பெண்களையும் பிரதியிடுக. பகுதியின் இணைக்கலப்பெண்ணைப் பயன்படுத்தி, செவ்வக வடிவிலுள்ள இரு பின்னங்களையும் சுருக்குக.",
+    "checkTa": "கிடைத்த விடையை முதலில் கொடுக்கப்பட்ட பகுதியால் பெருக்கினால் முதலில் கொடுக்கப்பட்ட தொகுதி கிடைக்கும். «(6+4i)\\left(\\frac5{26}-\\frac6{13}i\\right)=3-2i».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Multiply the numerator and the nonzero denominator by the conjugate of the denominator.",
+        "ta": "தொகுதியையும் சுழியற்ற பகுதியையும் பகுதியின் இணைக்கலப்பெண்ணால் பெருக்குக.",
+        "math": [
+          "\\frac{z_1}{z_2}=\\frac{(3-2i)(6-4i)}{(6+4i)(6-4i)}",
+          "(6+4i)(6-4i)=6^2+4^2=52"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Expand the numerator and reduce the two components separately.",
+        "ta": "தொகுதியை விரித்து, இரு பகுதிகளையும் தனித்தனியே சுருக்குக.",
+        "math": [
+          "(3-2i)(6-4i)=10-24i",
+          "\\frac{10-24i}{52}=\\frac5{26}-\\frac6{13}i"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-example-2.7": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "First expand «z» into «x+iy» form.",
+        "ta": "முதலில் «z»-ஐச் செவ்வக வடிவில் எழுதுக.",
+        "math": [
+          "z = (2+3i)(1-i) = (2+3) + (3-2)i = 5 + i"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Compute «z^{-1} = \\dfrac{1}{5+i}» by multiplying by «5-i».",
+        "ta": "«5-i»-ஆல் பெருக்கி «z^{-1} = \\dfrac{1}{5+i}» காண்க.",
+        "math": [
+          "z^{-1} = \\frac{5-i}{(5+i)(5-i)} = \\frac{5-i}{26} = \\frac{5}{26} - i\\frac{1}{26}"
+        ],
+        "m": 1
+      }
+    ],
+    "historical": {
+      "session": "July 2024",
+      "question": "21",
+      "marks": 2
+    }
+  },
+  "g12-ch2-example-2.8": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "(i) Let «z = (2+i\\sqrt{3})^{10} + (2-i\\sqrt{3})^{10}». Take the conjugate using «\\overline{z_1+z_2} = \\overline{z_1}+\\overline{z_2}» and «\\overline{w^n} = (\\overline{w})^n».",
+        "ta": "(i) «z»-ன் இணைக்கலப்பெண் «\\overline{z}» காண்க.",
+        "math": [
+          "\\overline{z} = \\overline{(2+i\\sqrt{3})^{10}} + \\overline{(2-i\\sqrt{3})^{10}} = (2-i\\sqrt{3})^{10} + (2+i\\sqrt{3})^{10} = z \\implies z \\text{ is real.}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "(ii) Simplify each fraction inside the 15th powers first.",
+        "ta": "(ii) முதலில் உள்ளே உள்ள பின்னங்களைச் சுருக்குக.",
+        "math": [
+          "\\frac{19+9i}{5-3i} = \\frac{(19+9i)(5+3i)}{34} = 2+3i, \\qquad \\frac{8+i}{1+2i} = \\frac{(8+i)(1-2i)}{5} = 2-3i"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Let «w = (2+3i)^{15} - (2-3i)^{15}» and show «\\overline{w} = -w».",
+        "ta": "«w = (2+3i)^{15} - (2-3i)^{15}» எனக் கொண்டு «\\overline{w} = -w» எனக் காட்டுக.",
+        "math": [
+          "\\overline{w} = (2-3i)^{15} - (2+3i)^{15} = -w \\implies w \\text{ is purely imaginary.}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch2-example-2.9": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Compute each individual modulus using «|x+iy| = \\sqrt{x^2+y^2}».",
+        "ta": "«|x+iy| = \\sqrt{x^2+y^2}» சூத்திரத்தால் தனித்தனி மட்டு மதிப்புகளைக் காண்க.",
+        "math": [
+          "|z_1| = \\sqrt{3^2+4^2} = 5, \\quad |z_2| = \\sqrt{5^2+(-12)^2} = 13, \\quad |z_3| = \\sqrt{6^2+8^2} = 10"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Compute the sums/differences first, then take their moduli.",
+        "ta": "கூடுதல் மற்றும் வித்தியாசங்களைக் கண்டு அவற்றின் மட்டு மதிப்புகளைக் காண்க.",
+        "math": [
+          "\\begin{aligned} |z_1+z_2| &= |8-8i| = \\sqrt{128} = 8\\sqrt{2} \\\\ |z_2-z_3| &= |-1-20i| = \\sqrt{401} \\\\ |z_1+z_3| &= |9+12i| = \\sqrt{225} = 15 \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch2-example-2.10": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Use «|z_1 z_2| = |z_1||z_2|», «|z_1/z_2| = |z_1|/|z_2|», and «|\\overline{z}| = |z|».",
+        "ta": "«|z_1 z_2| = |z_1||z_2|», «|z_1/z_2| = |z_1|/|z_2|», «|\\overline{z}| = |z|» பண்புகளைப் பயன்படுத்துக.",
+        "math": [
+          "\\begin{aligned} \\text{(i) } & \\frac{|2+i|}{|-1+2i|} = \\frac{\\sqrt{5}}{\\sqrt{5}} = 1 \\\\ \\text{(ii) } & |\\overline{1+i}|\\,|2+3i|\\,|4i-3| = \\sqrt{2}\\cdot\\sqrt{13}\\cdot 5 = 5\\sqrt{26} \\\\ \\text{(iii) } & \\frac{|i|\\,|2+i|^3}{|1+i|^2} = \\frac{1\\cdot (\\sqrt{5})^3}{(\\sqrt{2})^2} = \\frac{5\\sqrt{5}}{2} \\end{aligned}"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch2-example-2.11": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Compute the modulus (distance from the origin) of each point.",
+        "ta": "ஒவ்வொரு புள்ளிக்கும் ஆதிப்புள்ளியிலிருந்து உள்ள தொலைவைக் (மட்டு) காண்க.",
+        "math": [
+          "|i| = 1, \\qquad |-2+i| = \\sqrt{(-2)^2+1^2} = \\sqrt{5} \\approx 2.236, \\qquad |3| = 3"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Compare: «1 < \\sqrt{5} < 3», so «3» is farthest from the origin.",
+        "ta": "ஒப்பிடும்போது «1 < \\sqrt{5} < 3», எனவே «3» மிக அதிகத் தொலைவில் உள்ளது.",
+        "math": [],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch2-example-2.12": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Since «|z_k| = 1», we have «z_k\\overline{z_k} = 1 \\implies \\frac{1}{z_k} = \\overline{z_k}» for «k = 1, 2, 3».",
+        "ta": "«|z_k| = 1» என்பதால் «\\frac{1}{z_k} = \\overline{z_k}» ஆகும்.",
+        "math": [
+          "\\left|\\frac{1}{z_1}+\\frac{1}{z_2}+\\frac{1}{z_3}\\right| = |\\overline{z_1}+\\overline{z_2}+\\overline{z_3}| = |\\overline{z_1+z_2+z_3}| = |z_1+z_2+z_3| = 1"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch2-example-2.13": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Apply the triangle inequality «|z_1+z_2| \\le |z_1|+|z_2|» and reverse triangle inequality «||z_1|-|z_2|| \\le |z_1+z_2|» with «z_1 = z» and «z_2 = 3+4i».",
+        "ta": "முக்கோணச் சமனிலிகளை «z_1 = z», «z_2 = 3+4i» கொண்டு பயன்படுத்துக.",
+        "math": [
+          "|3+4i| = \\sqrt{3^2+4^2} = 5"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Compute the upper and lower bounds.",
+        "ta": "மேல் மற்றும் கீழ் வரம்புகளைக் காண்க.",
+        "math": [
+          "\\begin{aligned} |z+3+4i| &\\le |z| + |3+4i| = 2 + 5 = 7 \\\\ |z+3+4i| &\\ge \\big||z| - |3+4i|\\big| = |2 - 5| = 3 \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ],
+    "figureRequired": true,
+    "historical": {
+      "session": "March 2023",
+      "question": "21",
+      "marks": 2
+    }
+  },
+  "g12-ch2-example-2.14": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «z_1 = 1», «z_2 = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}», and «z_3 = -\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}». Compute the three side lengths.",
+        "ta": "«z_1, z_2, z_3» எனக் கொண்டு முக்கோணத்தின் மூன்று பக்க நீளங்களையும் காண்க.",
+        "math": [
+          "\\begin{aligned} |z_1 - z_2| &= \\left|\\frac{3}{2} - i\\frac{\\sqrt{3}}{2}\\right| = \\sqrt{\\frac{9}{4}+\\frac{3}{4}} = \\sqrt{3} \\\\ |z_2 - z_3| &= \\left|i\\sqrt{3}\\right| = \\sqrt{3} \\\\ |z_3 - z_1| &= \\left|-\\frac{3}{2} - i\\frac{\\sqrt{3}}{2}\\right| = \\sqrt{\\frac{9}{4}+\\frac{3}{4}} = \\sqrt{3} \\end{aligned}"
+        ],
+        "m": 2
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch2-example-2.15": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "From «|z_k| = r», we have «z_k \\overline{z_k} = r^2 \\implies z_k = \\dfrac{r^2}{\\overline{z_k}}» for «k=1,2,3».",
+        "ta": "«|z_k| = r» என்பதால் «z_k = \\dfrac{r^2}{\\overline{z_k}}» ஆகும்.",
+        "math": [
+          "z_1+z_2+z_3 = r^2\\left(\\frac{1}{\\overline{z_1}}+\\frac{1}{\\overline{z_2}}+\\frac{1}{\\overline{z_3}}\\right) = r^2\\,\\frac{\\overline{z_2 z_3 + z_3 z_1 + z_1 z_2}}{\\overline{z_1 z_2 z_3}}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Take moduli on both sides using «|\\overline{w}| = |w|» and «|z_1 z_2 z_3| = r^3».",
+        "ta": "இருபுறமும் மட்டு மதிப்பு எடுக்க.",
+        "math": [
+          "|z_1+z_2+z_3| = r^2\\,\\frac{|z_1 z_2 + z_2 z_3 + z_3 z_1|}{r^3} = \\frac{|z_1 z_2 + z_2 z_3 + z_3 z_1|}{r}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Since «z_1+z_2+z_3 \\neq 0», divide by «|z_1+z_2+z_3|» and multiply by «r».",
+        "ta": "«z_1+z_2+z_3 \\neq 0» என்பதால் குறுக்குப் பெருக்கல் செய்ய விடை கிடைக்கும்.",
+        "math": [
+          "\\left|\\frac{z_1 z_2 + z_2 z_3 + z_3 z_1}{z_1 + z_2 + z_3}\\right| = r"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch2-example-2.16": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Take moduli on both sides of «z^2 = \\overline{z}».",
+        "ta": "இருபுறமும் மட்டு எடுக்க.",
+        "math": [
+          "|z|^2 = |z| \\implies |z|(|z|-1) = 0 \\implies |z| = 0 \\text{ or } |z| = 1"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Case 1: «|z|=0 \\implies z = 0» (1 solution). Case 2: «|z|=1 \\implies z\\overline{z} = 1 \\implies \\overline{z} = \\frac{1}{z}».",
+        "ta": "நிலை 1: «z = 0» (1 தீர்வு). நிலை 2: «|z|=1 \\implies \\overline{z} = \\frac{1}{z}».",
+        "math": [
+          "z^2 = \\frac{1}{z} \\implies z^3 = 1 \\text{ (3 non-zero solutions: } 1, \\omega, \\omega^2\\text{)}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch2-example-2.17": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Compute «|6-8i| = \\sqrt{6^2 + (-8)^2} = 10».",
+        "ta": "«|6-8i| = \\sqrt{6^2 + (-8)^2} = 10» காண்க.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Write a root as «u+iv». Its square gives «u^2-v^2=6» and «2uv=-8». Its modulus gives «u^2+v^2=10». Adding and subtracting the first and last equations fixes the sizes of u and v; their signs must be opposite.",
+        "ta": "ஒரு வர்க்கமூலத்தை «u+iv» என்க. வர்க்கப்படுத்தினால் «u^2-v^2=6», «2uv=-8». கலப்பு எண்ணின் மட்டிலிருந்து «u^2+v^2=10». முதல் மற்றும் கடைசிச் சமன்பாடுகளைக் கூட்டியும் கழித்தும் u, v ஆகியவற்றின் அளவுகளைப் பெறலாம். அவற்றின் குறிகள் எதிரெதிராக இருக்க வேண்டும்.",
+        "math": [
+          "u^2=8,\\quad v^2=2,\\quad u+iv=\\pm(2\\sqrt{2}-i\\sqrt{2})"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch2-example-2.18": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Compute «iz» and «z+iz».",
+        "ta": "«iz» மற்றும் «z+iz» ஆகியவற்றைக் காண்க.",
+        "math": [
+          "z = 3+2i, \\quad iz = -2+3i, \\quad z+iz = 1+5i"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Let «A, B, C» represent «z, z+iz, iz» and compute the squared side lengths.",
+        "ta": "«A(z), B(z+iz), C(iz)» எனக் கொண்டு பக்க நீளங்களின் வர்க்கங்களைக் காண்க.",
+        "math": [
+          "\\begin{aligned} AB^2 &= |(z+iz)-z|^2 = |-2+3i|^2 = 13 \\\\ BC^2 &= |iz-(z+iz)|^2 = |-3-2i|^2 = 13 \\\\ CA^2 &= |z-iz|^2 = |5-i|^2 = 26 \\end{aligned}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Since «AB = BC» and «AB^2 + BC^2 = 13 + 13 = 26 = CA^2», «\\triangle ABC» is an isosceles right triangle.",
+        "ta": "«AB = BC» மற்றும் «AB^2 + BC^2 = CA^2» என்பதால் «\\triangle ABC» இருசமபக்கச் செங்கோண முக்கோணமாகும்.",
+        "math": [],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch2-example-2.19": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Factor out 3 inside the modulus to write it in standard circle form «|z - z_0| = r».",
+        "ta": "மட்டுக்குள்ளிருந்து 3-ஐ வெளியே எடுத்து «|z - z_0| = r» திட்ட வடிவில் எழுதுக.",
+        "math": [
+          "3\\left|z - \\frac{5-i}{3}\\right| = 4 \\implies \\left|z - \\left(\\frac{5}{3} - \\frac{i}{3}\\right)\\right| = \\frac{4}{3}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Read off the centre «z_0 = \\left(\\frac{5}{3}, -\\frac{1}{3}\\right)» and radius «r = \\frac{4}{3}».",
+        "ta": "இதிலிருந்து மையம் «\\left(\\frac{5}{3}, -\\frac{1}{3}\\right)» மற்றும் ஆரம் «\\frac{4}{3}» எனக் கிடைக்கிறது.",
+        "math": [],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch2-example-2.20": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Rewrite «|z + 2 - i| < 2» as «|z - (-2 + i)| < 2».",
+        "ta": "«|z + 2 - i| < 2»-ஐ «|z - (-2 + i)| < 2» என எழுதுக.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "This is the set of all points «z» whose distance from «z_0 = -2 + i» is strictly less than «r = 2», i.e., the interior of the circle with centre «(-2, 1)» and radius «2».",
+        "ta": "இது «z_0 = -2 + i» புள்ளியிலிருந்து 2 அலகுகளுக்குக் குறைவான தொலைவிலுள்ள புள்ளிகள், அதாவது மையம் «(-2, 1)», ஆரம் «2» கொண்ட வட்டத்தின் உட்பகுதியாகும்.",
+        "math": [],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch2-example-2.21": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Substitute «z = x + iy» and square both sides in each part.",
+        "ta": "«z = x + iy» எனப் பிரதியிட்டு இருபுறமும் வர்க்கப்படுத்தவும்.",
+        "math": [
+          "\\begin{aligned} \\text{(i) } & \\sqrt{x^2+y^2} = \\sqrt{x^2+(y-1)^2} \\implies x^2+y^2 = x^2+y^2-2y+1 \\implies 2y - 1 = 0 \\\\ \\text{(ii) } & |(2x-3) + i(2y-1)|^2 = 9 \\implies (2x-3)^2 + (2y-1)^2 = 9 \\implies 4x^2 + 4y^2 - 12x - 4y + 1 = 0 \\end{aligned}"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch2-example-2.22": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "All four numbers have modulus «r = \\sqrt{(\\pm\\sqrt{3})^2 + (\\pm 1)^2} = 2» and reference angle «\\alpha = \\tan^{-1}\\left|\\frac{y}{x}\\right| = \\tan^{-1}\\frac{1}{\\sqrt{3}} = \\frac{\\pi}{6}».",
+        "ta": "நான்கு எண்களுக்கும் மட்டு «r = 2» மற்றும் சார்புக் கோணம் «\\alpha = \\frac{\\pi}{6}» ஆகும்.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Determine the principal argument «\\theta \\in (-\\pi, \\pi]» by quadrant:",
+        "ta": "காற்பகுதியின் அடிப்படையில் முதன்மை வீச்சு «\\theta \\in (-\\pi, \\pi]» காண்க:",
+        "math": [
+          "\\begin{aligned} \\text{(i) Quadrant I: } & \\theta = \\alpha = \\frac{\\pi}{6} \\\\ \\text{(ii) Quadrant II: } & \\theta = \\pi - \\alpha = \\frac{5\\pi}{6} \\\\ \\text{(iii) Quadrant III: } & \\theta = \\alpha - \\pi = -\\frac{5\\pi}{6} \\\\ \\text{(iv) Quadrant IV: } & \\theta = -\\alpha = -\\frac{\\pi}{6} \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch2-example-2.23": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "(i) For «-1-i» (Quadrant III): «r = \\sqrt{1+1} = \\sqrt{2}», «\\alpha = \\frac{\\pi}{4}», so «\\theta = \\frac{\\pi}{4} - \\pi = -\\frac{3\\pi}{4}».",
+        "ta": "(i) «-1-i» (III காற்பகுதி): «r = \\sqrt{2}», «\\theta = -\\frac{3\\pi}{4}».",
+        "math": [
+          "-1 - i = \\sqrt{2}\\left(\\cos\\left(-\\frac{3\\pi}{4}\\right) + i\\sin\\left(-\\frac{3\\pi}{4}\\right)\\right) = \\sqrt{2}\\left(\\cos\\left(\\frac{3\\pi}{4}+2k\\pi\\right) - i\\sin\\left(\\frac{3\\pi}{4}+2k\\pi\\right)\\right),\\; k \\in \\mathbb{Z}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "(ii) For «1+i\\sqrt{3}» (Quadrant I): «r = \\sqrt{1+3} = 2», «\\theta = \\tan^{-1}(\\sqrt{3}) = \\frac{\\pi}{3}».",
+        "ta": "(ii) «1+i\\sqrt{3}» (I காற்பகுதி): «r = 2», «\\theta = \\frac{\\pi}{3}».",
+        "math": [
+          "1 + i\\sqrt{3} = 2\\left(\\cos\\left(\\frac{\\pi}{3}+2k\\pi\\right) + i\\sin\\left(\\frac{\\pi}{3}+2k\\pi\\right)\\right),\\; k \\in \\mathbb{Z}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch2-example-2.24": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Subtract the denominator’s argument from the numerator’s. Arguments are measured modulo «2\\pi», so choose the representative in «(-\\pi,\\pi]».",
+        "ta": "தொகுதியின் வீச்சிலிருந்து பகுதியின் வீச்சைக் கழிக்க. வீச்சுக் கோணங்கள் «2\\pi»-ன் மடங்குகளால் வேறுபடலாம். «(-\\pi,\\pi]» இடைவெளியில் உள்ள மதிப்பைத் தேர்ந்தெடுக்க.",
+        "math": [
+          "\\arg z = \\arg(-2) - \\arg(1+i\\sqrt{3}) = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Since «\\frac{2\\pi}{3} \\in (-\\pi, \\pi]», it is the principal argument «\\operatorname{Arg} z».",
+        "ta": "«\\frac{2\\pi}{3} \\in (-\\pi, \\pi]» என்பதால் இதுவே முதன்மை வீச்சு ஆகும்.",
+        "math": [],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch2-example-2.25": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Multiply moduli and add arguments.",
+        "ta": "மட்டுகளைப் பெருக்கி வீச்சுகளைக் கூட்டுக.",
+        "math": [
+          "\\left(\\frac{3}{2}\\cdot 6\\right)\\left(\\cos\\left(\\frac{\\pi}{3}+\\frac{5\\pi}{6}\\right) + i\\sin\\left(\\frac{\\pi}{3}+\\frac{5\\pi}{6}\\right)\\right) = 9\\left(\\cos\\frac{7\\pi}{6} + i\\sin\\frac{7\\pi}{6}\\right)"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Evaluate «\\cos(7\\pi/6) = -\\frac{\\sqrt{3}}{2}» and «\\sin(7\\pi/6) = -\\frac{1}{2}».",
+        "ta": "«\\cos(7\\pi/6) = -\\frac{\\sqrt{3}}{2}» மற்றும் «\\sin(7\\pi/6) = -\\frac{1}{2}» எனப் பிரதியிடுக.",
+        "math": [
+          "= 9\\left(-\\frac{\\sqrt{3}}{2} - \\frac{i}{2}\\right) = -\\frac{9\\sqrt{3}}{2} - \\frac{9}{2}i"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch2-example-2.26": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Divide moduli and subtract arguments.",
+        "ta": "மட்டுகளை வகுத்து வீச்சுகளைக் கழிக்க.",
+        "math": [
+          "\\frac{1}{2}\\left(\\cos\\left(\\frac{9\\pi}{4} - \\left(-\\frac{3\\pi}{2}\\right)\\right) + i\\sin\\left(\\frac{9\\pi}{4} - \\left(-\\frac{3\\pi}{2}\\right)\\right)\\right) = \\frac{1}{2}\\left(\\cos\\frac{15\\pi}{4} + i\\sin\\frac{15\\pi}{4}\\right)"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Reduce «\\frac{15\\pi}{4} = 4\\pi - \\frac{\\pi}{4}» and convert to rectangular form.",
+        "ta": "«\\frac{15\\pi}{4} = 4\\pi - \\frac{\\pi}{4}» எனச் சுருக்கிச் செவ்வக வடிவிற்கு மாற்றுக.",
+        "math": [
+          "= \\frac{1}{2}\\left(\\cos\\frac{\\pi}{4} - i\\sin\\frac{\\pi}{4}\\right) = \\frac{1}{2}\\left(\\frac{1}{\\sqrt{2}} - \\frac{i}{\\sqrt{2}}\\right) = \\frac{\\sqrt{2}}{4} - i\\frac{\\sqrt{2}}{4}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch2-example-2.27": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Rationalize «\\dfrac{z-1}{z+1}» by multiplying by the conjugate «(x+1)-iy».",
+        "ta": "«\\dfrac{z-1}{z+1}»-ஐ «(x+1)-iy»-ஆல் பெருக்கிச் சுருக்குக.",
+        "math": [
+          "\\frac{z-1}{z+1} = \\frac{[(x-1)+iy][(x+1)-iy]}{(x+1)^2+y^2} = \\frac{(x^2+y^2-1) + i(2y)}{(x+1)^2+y^2}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "An argument of «\\pi/2» puts the quotient on the positive imaginary axis. Its denominator is positive wherever the quotient is defined. Set the real numerator to zero and keep the positive imaginary numerator.",
+        "ta": "«\\pi/2» என்ற வீச்சுடைய எண் மிகைக் கற்பனை அச்சில் அமையும். ஈவு வரையறுக்கப்படும் இடங்களில் பகுதி மிகையாகும். ஆகவே மெய்ப்பகுதியின் தொகுதி பூச்சியம்; கற்பனைப் பகுதியின் தொகுதி மிகை.",
+        "math": [
+          "x^2+y^2-1=0,\\quad 2y>0\\quad\\Longrightarrow\\quad x^2+y^2=1,\\ y>0"
+        ],
+        "m": 4
+      }
+    ],
+    "historical": {
+      "session": "July 2024",
+      "question": "47A",
+      "marks": 5
+    }
+  },
+  "g12-ch2-example-2.28": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "By De Moivre's theorem, «z^n = \\cos n\\theta + i\\sin n\\theta» and «\\dfrac{1}{z^n} = z^{-n} = \\cos n\\theta - i\\sin n\\theta».",
+        "ta": "டி மாய்வர் தேற்றப்படி «z^n = \\cos n\\theta + i\\sin n\\theta» மற்றும் «z^{-n} = \\cos n\\theta - i\\sin n\\theta».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Add and subtract the two expressions.",
+        "ta": "இரு சமன்பாடுகளையும் கூட்டியும் கழித்தும் காண்க.",
+        "math": [
+          "\\begin{aligned} z^n + \\frac{1}{z^n} &= (\\cos n\\theta + i\\sin n\\theta) + (\\cos n\\theta - i\\sin n\\theta) = 2\\cos n\\theta \\\\ z^n - \\frac{1}{z^n} &= (\\cos n\\theta + i\\sin n\\theta) - (\\cos n\\theta - i\\sin n\\theta) = 2i\\sin n\\theta \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch2-example-2.29": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Factor out «i» so the base is in standard «\\cos\\theta + i\\sin\\theta» form.",
+        "ta": "«\\cos\\theta + i\\sin\\theta» வடிவிற்கு மாற்ற «i»-ஐ வெளியே எடுக்க.",
+        "math": [
+          "\\sin\\frac{\\pi}{6} + i\\cos\\frac{\\pi}{6} = i\\left(\\cos\\frac{\\pi}{6} - i\\sin\\frac{\\pi}{6}\\right)"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Raise to the 18th power and apply De Moivre's theorem.",
+        "ta": "18-ஆம் அடுக்கை எடுத்து டி மாய்வர் தேற்றத்தைப் பயன்படுத்துக.",
+        "math": [
+          "i^{18}\\left(\\cos\\frac{\\pi}{6} - i\\sin\\frac{\\pi}{6}\\right)^{18} = (-1)(\\cos 3\\pi - i\\sin 3\\pi) = -(-1 - 0) = 1"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch2-example-2.30": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «z = \\cos 2\\theta + i\\sin 2\\theta». Since «|z|=1», «\\overline{z} = \\frac{1}{z} = \\cos 2\\theta - i\\sin 2\\theta».",
+        "ta": "«z = \\cos 2\\theta + i\\sin 2\\theta» எனில் «\\overline{z} = \\frac{1}{z} = \\cos 2\\theta - i\\sin 2\\theta».",
+        "math": [
+          "\\frac{1 + z}{1 + \\frac{1}{z}} = \\frac{(1+z)z}{z+1} = z"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Cancellation requires «z \\ne -1», or «\\theta \\ne \\pi/2+k\\pi» for integer «k». Raise «z» to the 30th power by De Moivre's theorem.",
+        "ta": "சுருக்குவதற்கு «z \\ne -1» வேண்டும். அதாவது முழு எண் «k»-க்கு «\\theta \\ne \\pi/2+k\\pi». டி மாய்வர் தேற்றப்படி «z^{30}» காண்க.",
+        "math": [
+          "z^{30} = (\\cos 2\\theta + i\\sin 2\\theta)^{30} = \\cos 60\\theta + i\\sin 60\\theta"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch2-example-2.31": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "(i) Write «1+i = \\sqrt{2}\\left(\\cos\\frac{\\pi}{4}+i\\sin\\frac{\\pi}{4}\\right)» and raise to the 18th power.",
+        "ta": "(i) «1+i»-ஐத் துருவ வடிவில் எழுதி 18-ஆம் அடுக்கைக் காண்க.",
+        "math": [
+          "(1+i)^{18} = (\\sqrt{2})^{18}\\left(\\cos\\frac{18\\pi}{4} + i\\sin\\frac{18\\pi}{4}\\right) = 2^9\\left(\\cos\\frac{\\pi}{2} + i\\sin\\frac{\\pi}{2}\\right) = 512i"
+        ],
+        "m": 1
+      },
+      {
+        "en": "(ii) Write «-\\sqrt{3}+3i» (Quadrant II) in polar form with «r = 2\\sqrt{3}» and «\\theta = \\frac{2\\pi}{3}».",
+        "ta": "(ii) «-\\sqrt{3}+3i» (II காற்பகுதி) துருவ வடிவம் «r = 2\\sqrt{3}, \\theta = \\frac{2\\pi}{3}» எழுதி 31-ஆம் அடுக்கைக் காண்க.",
+        "math": [
+          "(-\\sqrt{3}+3i)^{31} = (2\\sqrt{3})^{31}\\left(\\cos\\frac{62\\pi}{3} + i\\sin\\frac{62\\pi}{3}\\right) = (2\\sqrt{3})^{31}\\left(\\cos\\frac{2\\pi}{3} + i\\sin\\frac{2\\pi}{3}\\right) = (2\\sqrt{3})^{31}\\left(-\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}\\right)"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch2-example-2.32": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Write «z^3 = 1 = \\cos(2k\\pi) + i\\sin(2k\\pi)» and take cube roots for «k = 0, 1, 2».",
+        "ta": "«z^3 = 1 = \\cos(2k\\pi) + i\\sin(2k\\pi)» என எழுதி «k = 0, 1, 2»-க்கு மூலங்களைக் காண்க.",
+        "math": [
+          "z = \\cos\\left(\\frac{2k\\pi}{3}\\right) + i\\sin\\left(\\frac{2k\\pi}{3}\\right) = e^{i\\frac{2k\\pi}{3}},\\quad k = 0, 1, 2"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Evaluate for «k = 0, 1, 2».",
+        "ta": "«k = 0, 1, 2» மதிப்புகளைப் பிரதியிடுக.",
+        "math": [
+          "\\begin{aligned} k=0: &\\; z = 1 \\\\ k=1: &\\; z = \\cos\\frac{2\\pi}{3} + i\\sin\\frac{2\\pi}{3} = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2} = \\omega \\\\ k=2: &\\; z = \\cos\\frac{4\\pi}{3} + i\\sin\\frac{4\\pi}{3} = -\\frac{1}{2} - i\\frac{\\sqrt{3}}{2} = \\omega^2 \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch2-example-2.33": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Write «z^4 = 1 = e^{i2k\\pi}» and take fourth roots for «k = 0, 1, 2, 3».",
+        "ta": "«z^4 = 1 = e^{i2k\\pi}» என எழுதி «k = 0, 1, 2, 3»-க்கு மூலங்களைக் காண்க.",
+        "math": [
+          "z = \\cos\\left(\\frac{2k\\pi}{4}\\right) + i\\sin\\left(\\frac{2k\\pi}{4}\\right) = e^{i\\frac{k\\pi}{2}},\\quad k = 0, 1, 2, 3"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Evaluate each root: «k=0 \\implies 1», «k=1 \\implies i», «k=2 \\implies -1», «k=3 \\implies -i».",
+        "ta": "«k=0,1,2,3» பிரதியிட «1, i, -1, -i» கிடைக்கின்றன.",
+        "math": [],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch2-example-2.34": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Rewrite as «z^3 = -8i = 8\\left(\\cos\\left(-\\frac{\\pi}{2}+2k\\pi\\right) + i\\sin\\left(-\\frac{\\pi}{2}+2k\\pi\\right)\\right)».",
+        "ta": "«z^3 = -8i»-ஐத் துருவ வடிவில் எழுதுக.",
+        "math": [
+          "z = \\sqrt[3]{8}\\left(\\cos\\left(\\frac{-\\pi+4k\\pi}{6}\\right) + i\\sin\\left(\\frac{-\\pi+4k\\pi}{6}\\right)\\right),\\quad k = 0, 1, 2"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Substitute «k = 0, 1, 2».",
+        "ta": "«k = 0, 1, 2» மதிப்புகளைப் பிரதியிடுக.",
+        "math": [
+          "\\begin{aligned} k=0: &\\; 2\\left(\\cos\\left(-\\frac{\\pi}{6}\\right)+i\\sin\\left(-\\frac{\\pi}{6}\\right)\\right) = \\sqrt{3} - i \\\\ k=1: &\\; 2\\left(\\cos\\frac{\\pi}{2}+i\\sin\\frac{\\pi}{2}\\right) = 2i \\\\ k=2: &\\; 2\\left(\\cos\\frac{7\\pi}{6}+i\\sin\\frac{7\\pi}{6}\\right) = -\\sqrt{3} - i \\end{aligned}"
+        ],
+        "m": 4
+      }
+    ],
+    "historical": {
+      "session": "March 2023",
+      "question": "41A",
+      "marks": 5
+    }
+  },
+  "g12-ch2-example-2.35": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Write «\\sqrt{3} + i = 2\\left(\\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}\\right)».",
+        "ta": "«\\sqrt{3} + i»-ஐத் துருவ வடிவில் எழுதுக.",
+        "math": [
+          "z = \\sqrt[3]{2}\\left(\\cos\\left(\\frac{\\frac{\\pi}{6}+2k\\pi}{3}\\right) + i\\sin\\left(\\frac{\\frac{\\pi}{6}+2k\\pi}{3}\\right)\\right) = 2^{1/3}\\left(\\cos\\left(\\frac{\\pi+12k\\pi}{18}\\right) + i\\sin\\left(\\frac{\\pi+12k\\pi}{18}\\right)\\right),\\; k=0,1,2"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Evaluate for «k = 0, 1, 2».",
+        "ta": "«k = 0, 1, 2»-க்கு மதிப்புகளை எழுதுக.",
+        "math": [
+          "\\begin{aligned} k=0: &\\; 2^{1/3}\\left(\\cos\\frac{\\pi}{18} + i\\sin\\frac{\\pi}{18}\\right) \\\\ k=1: &\\; 2^{1/3}\\left(\\cos\\frac{13\\pi}{18} + i\\sin\\frac{13\\pi}{18}\\right) \\\\ k=2: &\\; 2^{1/3}\\left(\\cos\\frac{25\\pi}{18} + i\\sin\\frac{25\\pi}{18}\\right) = 2^{1/3}\\left(-\\cos\\frac{7\\pi}{18} - i\\sin\\frac{7\\pi}{18}\\right) \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch2-example-2.36": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Since the triangle is equilateral and inscribed in «|z|=2», rotating «z_1» counterclockwise by «\\frac{2\\pi}{3}» and «\\frac{4\\pi}{3}» gives «z_2» and «z_3».",
+        "ta": "சமபக்க முக்கோணத்தின் உச்சிகள் ஆதியில் «\\frac{2\\pi}{3}» கோணத்தைப் பிரிப்பதால், «z_1»-ஐ «\\frac{2\\pi}{3}» மற்றும் «\\frac{4\\pi}{3}» கோணங்களில் சுழற்ற «z_2, z_3» கிடைக்கும்.",
+        "math": [
+          "\\begin{aligned} z_2 &= z_1 e^{i\\frac{2\\pi}{3}} = (1+i\\sqrt{3})\\left(-\\frac{1}{2}+i\\frac{\\sqrt{3}}{2}\\right) = -2 \\\\ z_3 &= z_2 e^{i\\frac{2\\pi}{3}} = -2\\left(-\\frac{1}{2}+i\\frac{\\sqrt{3}}{2}\\right) = 1 - i\\sqrt{3} \\end{aligned}"
+        ],
+        "m": 2
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch3-example-3.1": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "By Vieta's formulas, «\\alpha + \\beta = -\\dfrac{43}{17}» and «\\alpha\\beta = -\\dfrac{73}{17}».",
+        "ta": "வியட்டாவின் சூத்திரப்படி «\\alpha + \\beta = -\\dfrac{43}{17}» மற்றும் «\\alpha\\beta = -\\dfrac{73}{17}».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Compute the sum and product of the new roots «\\alpha+2» and «\\beta+2».",
+        "ta": "புதிய மூலங்களின் கூடுதல் மற்றும் பெருக்கற்பலனைக் காண்க.",
+        "math": [
+          "\\begin{aligned} S &= (\\alpha+2)+(\\beta+2) = -\\frac{43}{17} + 4 = \\frac{25}{17} \\\\ P &= (\\alpha+2)(\\beta+2) = \\alpha\\beta + 2(\\alpha+\\beta) + 4 = -\\frac{73}{17} + 2\\left(-\\frac{43}{17}\\right) + 4 = -\\frac{91}{17} \\end{aligned}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Form «x^2 - Sx + P = 0» and multiply by 17.",
+        "ta": "«x^2 - Sx + P = 0» அமைத்து 17-ஆல் பெருக்குக.",
+        "math": [
+          "x^2 - \\frac{25}{17}x - \\frac{91}{17} = 0 \\implies 17x^2 - 25x - 91 = 0"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.2": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "From the given equation, «\\alpha + \\beta = \\dfrac{7}{2}» and «\\alpha\\beta = \\dfrac{13}{2}».",
+        "ta": "கொடுக்கப்பட்ட சமன்பாட்டிலிருந்து «\\alpha + \\beta = \\dfrac{7}{2}» மற்றும் «\\alpha\\beta = \\dfrac{13}{2}».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Compute «\\alpha^2 + \\beta^2» and «\\alpha^2 \\beta^2». Form «x^2 - Sx + P = 0» and multiply by 4.",
+        "ta": "«\\alpha^2 + \\beta^2» மற்றும் «\\alpha^2 \\beta^2» ஆகியவற்றைக் காண்க. «x^2 - Sx + P = 0» அமைத்து 4-ஆல் பெருக்குக.",
+        "math": [
+          "\\begin{aligned} \\alpha^2 + \\beta^2 &= (\\alpha+\\beta)^2 - 2\\alpha\\beta = \\frac{49}{4} - 13 = -\\frac{3}{4} \\\\ \\alpha^2\\beta^2 &= (\\alpha\\beta)^2 = \\frac{169}{4} \\end{aligned}",
+          "x^2 + \\frac{3}{4}x + \\frac{169}{4} = 0 \\implies 4x^2 + 3x + 169 = 0"
+        ],
+        "m": 1
+      }
+    ],
+    "historical": {
+      "session": "March 2024",
+      "question": "22",
+      "marks": 2
+    }
+  },
+  "g12-ch3-example-3.3": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "By Vieta's formulas, «\\alpha + \\beta + \\gamma = -p» and «\\alpha\\beta\\gamma = -r» (assuming «r \\neq 0»).",
+        "ta": "வியட்டாவின் சூத்திரப்படி «\\alpha + \\beta + \\gamma = -p» மற்றும் «\\alpha\\beta\\gamma = -r» («r \\neq 0»).",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Combine over the common denominator «\\alpha\\beta\\gamma».",
+        "ta": "பொதுப் பகுதி «\\alpha\\beta\\gamma» கொண்டு கூட்டுக.",
+        "math": [
+          "\\sum \\frac{1}{\\beta\\gamma} = \\frac{1}{\\beta\\gamma} + \\frac{1}{\\gamma\\alpha} + \\frac{1}{\\alpha\\beta} = \\frac{\\alpha + \\beta + \\gamma}{\\alpha\\beta\\gamma} = \\frac{-p}{-r} = \\frac{p}{r}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.4": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «\\alpha, \\beta, \\gamma, \\delta» be the roots. By Vieta's formulas, «\\Sigma_1 = -\\dfrac{b}{a}» and «\\Sigma_2 = \\dfrac{c}{a}».",
+        "ta": "மூலங்கள் «\\alpha, \\beta, \\gamma, \\delta» எனில் «\\Sigma_1 = -\\dfrac{b}{a}» மற்றும் «\\Sigma_2 = \\dfrac{c}{a}».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Use the identity «(\\alpha+\\beta+\\gamma+\\delta)^2 = \\sum\\alpha^2 + 2\\sum\\alpha\\beta».",
+        "ta": "«(\\alpha+\\beta+\\gamma+\\delta)^2 = \\sum\\alpha^2 + 2\\sum\\alpha\\beta» முற்றொருமையைப் பயன்படுத்துக.",
+        "math": [
+          "\\alpha^2+\\beta^2+\\gamma^2+\\delta^2 = \\Sigma_1^2 - 2\\Sigma_2 = \\left(-\\frac{b}{a}\\right)^2 - 2\\left(\\frac{c}{a}\\right) = \\frac{b^2 - 2ac}{a^2}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.5": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Write the roots as «kp,kq,kr». Multiplying the three linear factors and comparing coefficients gives all three conditions.",
+        "ta": "மூலங்களை «kp,kq,kr» என எழுதுக. மூன்று நேரியல் காரணிகளையும் பெருக்கிக் கெழுக்களை ஒப்பிடுக.",
+        "math": [
+          "\\begin{aligned}a&=-k(p+q+r),\\\\b&=k^2(pq+qr+rp),\\\\c&=-k^3pqr.\\end{aligned}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Cube the first equality and use the last one. This gives the relation in the textbook without dividing by «p+q+r» or «pqr».",
+        "ta": "முதல் சமன்பாட்டை முப்படியாக்கிக் கடைசிச் சமன்பாட்டைப் பயன்படுத்துக. «p+q+r» அல்லது «pqr» ஆல் வகுக்கத் தேவையில்லை.",
+        "math": [
+          "pqr\\,a^3=c(p+q+r)^3"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.6": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «\\alpha, \\beta, \\gamma» be the roots, so «\\Sigma_1 = -a, \\Sigma_2 = b, \\Sigma_3 = -c».",
+        "ta": "«\\alpha, \\beta, \\gamma» மூலங்கள் எனில் «\\Sigma_1 = -a, \\Sigma_2 = b, \\Sigma_3 = -c».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Compute the symmetric sums of «\\alpha^2, \\beta^2, \\gamma^2».",
+        "ta": "«\\alpha^2, \\beta^2, \\gamma^2» ஆகியவற்றின் சமச்சீர் கூடுதல்களைக் காண்க.",
+        "math": [
+          "\\begin{aligned} \\Sigma_1' &= \\alpha^2+\\beta^2+\\gamma^2 = \\Sigma_1^2 - 2\\Sigma_2 = a^2 - 2b \\\\ \\Sigma_2' &= \\alpha^2\\beta^2+\\beta^2\\gamma^2+\\gamma^2\\alpha^2 = \\Sigma_2^2 - 2\\Sigma_3\\Sigma_1 = b^2 - 2ca \\\\ \\Sigma_3' &= \\alpha^2\\beta^2\\gamma^2 = c^2 \\end{aligned}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Form «x^3 - \\Sigma_1' x^2 + \\Sigma_2' x - \\Sigma_3' = 0».",
+        "ta": "தேவையான சமன்பாட்டை எழுதுக.",
+        "math": [
+          "x^3 - (a^2 - 2b)x^2 + (b^2 - 2ca)x - c^2 = 0"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.7": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Compute and factor the discriminant «\\Delta = b^2 - 4ac».",
+        "ta": "தன்மைக்காட்டி «\\Delta = b^2 - 4ac»-ஐக் கண்டு காரணிப்படுத்துக.",
+        "math": [
+          "\\Delta = (4p)^2 - 4(4)(p+2) = 16(p^2 - p - 2) = 16(p+1)(p-2)"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Determine the sign of «\\Delta» on each interval of «p».",
+        "ta": "«p»-ன் வெவ்வேறு இடைவெளிகளில் «\\Delta»-ன் குறியை ஆராய்க.",
+        "math": [
+          "\\begin{aligned} \\Delta < 0 &\\iff -1 < p < 2 \\quad \\text{(imaginary roots)} \\\\ \\Delta = 0 &\\iff p = -1 \\text{ or } p = 2 \\quad \\text{(real and equal roots)} \\\\ \\Delta > 0 &\\iff p < -1 \\text{ or } p > 2 \\quad \\text{(real and distinct roots)} \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.8": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Since coefficients are real, the complex conjugate «2 + \\sqrt{3}i» is also a root.",
+        "ta": "கெழுக்கள் மெய் என்பதால் இணைக்கலப்பெண் «2 + \\sqrt{3}i»-ம் ஒரு மூலமாகும்.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Compute the sum and product of the two roots.",
+        "ta": "மூலங்களின் கூடுதல் மற்றும் பெருக்கற்பலனைக் காண்க.",
+        "math": [
+          "S = (2-\\sqrt{3}i)+(2+\\sqrt{3}i) = 4, \\quad P = (2-\\sqrt{3}i)(2+\\sqrt{3}i) = 4 + 3 = 7"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Form the monic quadratic equation «x^2 - Sx + P = 0».",
+        "ta": "தலையொற்றை இருபடிச் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "x^2 - 4x + 7 = 0"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.9": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Since coefficients are rational, the surd conjugate «2 + \\sqrt{3}» is also a root.",
+        "ta": "கெழுக்கள் விகிதமுறு என்பதால் «2 + \\sqrt{3}»-ம் ஒரு மூலமாகும்.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Compute sum «S = 4» and product «P = (2-\\sqrt{3})(2+\\sqrt{3}) = 4 - 3 = 1».",
+        "ta": "கூடுதல் «S = 4», பெருக்கற்பலன் «P = 4 - 3 = 1».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Write «x^2 - Sx + P = 0».",
+        "ta": "சமன்பாட்டை எழுதுக.",
+        "math": [
+          "x^2 - 4x + 1 = 0"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.10": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Pair «x - \\sqrt{\\frac{\\sqrt{2}}{\\sqrt{3}}}» with «x + \\sqrt{\\frac{\\sqrt{2}}{\\sqrt{3}}}» to remove the outer radical.",
+        "ta": "வெளி வர்க்கமூலத்தை நீக்க «x + \\sqrt{\\frac{\\sqrt{2}}{\\sqrt{3}}}» காரணியுடன் பெருக்குக.",
+        "math": [
+          "\\left(x - \\sqrt{\\frac{\\sqrt{2}}{\\sqrt{3}}}\\right)\\left(x + \\sqrt{\\frac{\\sqrt{2}}{\\sqrt{3}}}\\right) = x^2 - \\frac{\\sqrt{2}}{\\sqrt{3}}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Pair with «x^2 + \\frac{\\sqrt{2}}{\\sqrt{3}}» to remove the inner radical, then clear denominators.",
+        "ta": "உள் வர்க்கமூலத்தை நீக்க «x^2 + \\frac{\\sqrt{2}}{\\sqrt{3}}» உடன் பெருக்கிப் பகுதியை நீக்குக.",
+        "math": [
+          "\\left(x^2 - \\frac{\\sqrt{2}}{\\sqrt{3}}\\right)\\left(x^2 + \\frac{\\sqrt{2}}{\\sqrt{3}}\\right) = x^4 - \\frac{2}{3} = 0 \\implies 3x^4 - 2 = 0"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.11": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Evaluate the discriminant «\\Delta = b^2 - 4ac».",
+        "ta": "தன்மைக்காட்டி «\\Delta = b^2 - 4ac» மதிப்பைக் காண்க.",
+        "math": [
+          "\\Delta = (-6)^2 - 4(2)(7) = 36 - 56 = -20 < 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Since «\\Delta < 0», the roots are non-real imaginary numbers, so no real «x» satisfies the equation.",
+        "ta": "«\\Delta < 0» என்பதால் மூலங்கள் மெய் எண்கள் அல்ல; எனவே மெய் தீர்வு இல்லை.",
+        "math": [],
+        "m": 1
+      }
+    ],
+    "historical": {
+      "session": "July 2024",
+      "question": "22",
+      "marks": 2
+    }
+  },
+  "g12-ch3-example-3.12": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Set the discriminant «\\Delta = b^2 - 4ac = 0».",
+        "ta": "சம மூலங்களுக்குத் தன்மைக்காட்டி «\\Delta = 0» என அமைக்க.",
+        "math": [
+          "4(k+2)^2 - 4(1)(9k) = 0 \\implies k^2 + 4k + 4 - 9k = 0 \\implies k^2 - 5k + 4 = 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Factor «(k-4)(k-1) = 0» to get «k = 4» or «k = 1».",
+        "ta": "«(k-4)(k-1) = 0» எனக் காரணிப்படுத்த «k = 4» அல்லது «k = 1» கிடைக்கும்.",
+        "math": [],
+        "m": 1
+      }
+    ],
+    "historical": {
+      "session": "March 2026",
+      "question": "23",
+      "marks": 2
+    }
+  },
+  "g12-ch3-example-3.13": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Compute the discriminant «\\Delta = b^2 - 4ac».",
+        "ta": "தன்மைக்காட்டி «\\Delta = b^2 - 4ac» காண்க.",
+        "math": [
+          "\\Delta = (-2p)^2 - 4(1)(p^2 - q^2 + 2qr - r^2) = 4p^2 - 4p^2 + 4(q^2 - 2qr + r^2) = 4(q-r)^2 = [2(q-r)]^2"
+        ],
+        "m": 1
+      },
+      {
+        "en": "The principal square root is «\\sqrt{\\Delta}=2|q-r|». The two signs in the quadratic formula give the rational roots «p+(q-r)» and «p-(q-r)».",
+        "ta": "முதன்மை வர்க்கமூலம் «\\sqrt{\\Delta}=2|q-r|». இருபடிச் சூத்திரத்தில் இரு குறிகளையும் பயன்படுத்தினால் «p+(q-r)», «p-(q-r)» என்ற விகிதமுறு மூலங்கள் கிடைக்கின்றன.",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.14": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Take the circle as «x^2 + y^2 = r^2» and the line as «y = mx + c».",
+        "ta": "வட்டத்தை «x^2 + y^2 = r^2» எனவும் கோட்டை «y = mx + c» எனவும் கொள்க.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Substitute «y = mx + c» into the circle equation.",
+        "ta": "«y = mx + c»-ஐ வட்டச் சமன்பாட்டில் பிரதியிடுக.",
+        "math": [
+          "x^2 + (mx+c)^2 - r^2 = 0 \\implies (1+m^2)x^2 + 2mcx + (c^2 - r^2) = 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Since «1+m^2 \\neq 0», this is a quadratic equation in «x» and can have at most two solutions (and each «x» gives a unique «y = mx+c»).",
+        "ta": "இது «x»-ல் ஒரு இருபடிச் சமன்பாடு என்பதால் அதிகபட்சம் இரண்டு தீர்வுகள் மட்டுமே இருக்கும்.",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.15": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Since coefficients are rational, the conjugates «2 - i» and «3 + \\sqrt{2}» are also roots.",
+        "ta": "கெழுக்கள் விகிதமுறு என்பதால் «2 - i» மற்றும் «3 + \\sqrt{2}» ஆகியவையும் மூலங்களாகும்.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Form the quadratic factors corresponding to each conjugate pair and multiply them.",
+        "ta": "இரு இணை மூலங்களின் இருபடி காரணிகளைப் பெருக்குக.",
+        "math": [
+          "(x^2 - 4x + 5)(x^2 - 6x + 7) = x^4 - 10x^3 + 36x^2 - 58x + 35"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Divide the 6th-degree polynomial by this quartic factor to get the remaining quadratic factor «x^2 - 3x - 4 = (x-4)(x+1)».",
+        "ta": "கொடுக்கப்பட்ட பல்லுறுப்புக்கோவையை இந்த 4-ஆம் படி காரணியால் வகுக்க «x^2 - 3x - 4 = 0» கிடைக்கும்; இதன் மூலங்கள் «4» மற்றும் «-1».",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.16": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Substitute «y = x^2» to obtain a quadratic equation in «y».",
+        "ta": "«y = x^2» எனப் பிரதியிட்டு இருபடிச் சமன்பாடாக மாற்றுக.",
+        "math": [
+          "y^2 - 9y + 20 = 0 \\implies (y-4)(y-5) = 0 \\implies y = 4 \\text{ or } y = 5"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Solve «x^2 = 4» and «x^2 = 5».",
+        "ta": "«x^2 = 4» மற்றும் «x^2 = 5»-ஐத் தீர்க்க.",
+        "math": [
+          "x = \\pm 2,\\; \\pm\\sqrt{5}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.17": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Sum of coefficients «1 - 3 - 33 + 35 = 0», so «x = 1» is a root and «(x-1)» is a factor.",
+        "ta": "கெழுக்களின் கூடுதல் «1 - 3 - 33 + 35 = 0» என்பதால் «x = 1» ஒரு மூலமாகும்.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Divide by «(x-1)» to get «x^2 - 2x - 35 = 0», and factor.",
+        "ta": "«(x-1)»-ஆல் வகுக்க «x^2 - 2x - 35 = 0» கிடைக்கிறது.",
+        "math": [
+          "(x-1)(x-7)(x+5) = 0 \\implies x = 1,\\; 7,\\; -5"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.18": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Compare sum of odd-power coefficients «2 + (-9) = -7» and even-power coefficients «11 + (-18) = -7». Since they are equal, «x = -1» is a root.",
+        "ta": "ஒற்றை அடுக்கு கெழுக்களின் கூடுதல் «2 - 9 = -7», இரட்டை அடுக்கு கெழுக்களின் கூடுதல் «11 - 18 = -7» சமம் என்பதால் «x = -1» ஒரு மூலமாகும்.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Divide by «(x+1)» to obtain «2x^2 + 9x - 18 = 0» and factor.",
+        "ta": "«(x+1)»-ஆல் வகுக்க «2x^2 + 9x - 18 = 0» கிடைக்கிறது.",
+        "math": [
+          "(x+1)(2x-3)(x+6) = 0 \\implies x = -6,\\; -1,\\; \\frac{3}{2}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.19": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let the roots in A.P. be «\\alpha - d, \\alpha, \\alpha + d».",
+        "ta": "மூலங்களை «\\alpha - d, \\alpha, \\alpha + d» என்க.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "From the sum of roots, «3\\alpha = -p \\implies \\alpha = -\\dfrac{p}{3}».",
+        "ta": "மூலங்களின் கூடுதலிலிருந்து «3\\alpha = -p \\implies \\alpha = -\\dfrac{p}{3}».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Since «\\alpha» is a root, substitute «x = -\\frac{p}{3}» into the cubic equation and multiply by 27.",
+        "ta": "«\\alpha = -\\frac{p}{3}» ஒரு மூலம் என்பதால் சமன்பாட்டில் பிரதியிட்டு 27-ஆல் பெருக்குக.",
+        "math": [
+          "\\left(-\\frac{p}{3}\\right)^3 + p\\left(-\\frac{p}{3}\\right)^2 + q\\left(-\\frac{p}{3}\\right) + r = 0 \\implies 9pq = 2p^3 + 27r"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.20": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let the roots in G.P. be «\\dfrac{\\alpha}{\\lambda}, \\alpha, \\alpha\\lambda».",
+        "ta": "மூலங்களை «\\dfrac{\\alpha}{\\lambda}, \\alpha, \\alpha\\lambda» என்க.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Write Vieta's relations «\\Sigma_1, \\Sigma_2, \\Sigma_3» and divide «\\Sigma_2» by «\\Sigma_1».",
+        "ta": "வியட்டாவின் சூத்திரங்களை எழுதி «\\Sigma_2 \\div \\Sigma_1» செய்க.",
+        "math": [
+          "\\Sigma_1 = \\alpha\\left(\\frac{1}{\\lambda}+1+\\lambda\\right) = -\\frac{b}{a}, \\quad \\Sigma_2 = \\alpha^2\\left(\\frac{1}{\\lambda}+1+\\lambda\\right) = \\frac{c}{a} \\implies \\alpha = -\\frac{c}{b}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Substitute «\\alpha = -\\frac{c}{b}» into «\\Sigma_3 = \\alpha^3 = -\\frac{d}{a}».",
+        "ta": "«\\alpha = -\\frac{c}{b}»-ஐ «\\alpha^3 = -\\frac{d}{a}»-ல் பிரதியிடுக.",
+        "math": [
+          "\\left(-\\frac{c}{b}\\right)^3 = -\\frac{d}{a} \\implies ac^3 = db^3"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.21": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "If the roots are in H.P., their reciprocals are in A.P. and satisfy the reciprocal-root equation formed by replacing «x» with «1/x».",
+        "ta": "மூலங்கள் H.P.-ல் இருந்தால் அவற்றின் தலைகீழிகள் A.P.-ல் இருக்கும்; «x \\to 1/x» என மாற்றப் புதிய சமன்பாடு கிடைக்கும்.",
+        "math": [
+          "rx^3 + qx^2 + px + 1 = 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "For this cubic, the middle A.P. root is «\\alpha = -\\dfrac{q}{3r}». Substitute «x = -\\dfrac{q}{3r}» into «rx^3+qx^2+px+1=0».",
+        "ta": "இதன் நடு மூலம் «\\alpha = -\\dfrac{q}{3r}»-ஐ இச்சமன்பாட்டில் பிரதியிடுக.",
+        "math": [
+          "r\\left(-\\frac{q}{3r}\\right)^3 + q\\left(-\\frac{q}{3r}\\right)^2 + p\\left(-\\frac{q}{3r}\\right) + 1 = 0 \\implies \\frac{2q^3}{27r^2} - \\frac{pq}{3r} + 1 = 0 \\implies 9pqr = 27r^2 + 2q^3"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.22": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let the roots be «a-d, a, a+d». Sum of roots gives «3a = 6 \\implies a = 2».",
+        "ta": "மூலங்களை «a-d, a, a+d» என்க. கூடுதல் «3a = 6 \\implies a = 2».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Product of roots gives «a(a^2 - d^2) = -24».",
+        "ta": "மூலங்களின் பெருக்கற்பலன் «a(a^2 - d^2) = -24».",
+        "math": [
+          "2(4 - d^2) = -24 \\implies 4 - d^2 = -12 \\implies d^2 = 16 \\implies d = \\pm 4"
+        ],
+        "m": 1
+      },
+      {
+        "en": "With «a = 2, d = \\pm 4», the roots are «-2, 2, 6».",
+        "ta": "«a = 2, d = \\pm 4» எனில் மூலங்கள் «-2, 2, 6».",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.23": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Pair factors with equal «x»-sum: «(x-2)(x-3)» and «(x-7)(x+2)» both have «x»-coefficient «-5».",
+        "ta": "«x»-ன் கெழு சமமாக இருக்குமாறு «(x-2)(x-3)» மற்றும் «(x-7)(x+2)» என இணைக்க.",
+        "math": [
+          "(x^2 - 5x + 6)(x^2 - 5x - 14) + 19 = 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Substitute «y = x^2 - 5x» and solve the quadratic in «y».",
+        "ta": "«y = x^2 - 5x» எனப் பிரதியிட்டுத் தீர்க்க.",
+        "math": [
+          "(y+6)(y-14) + 19 = 0 \\implies y^2 - 8y - 65 = 0 \\implies (y-13)(y+5) = 0 \\implies y = 13,\\; -5"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Solve «x^2 - 5x - 13 = 0» and «x^2 - 5x + 5 = 0».",
+        "ta": "இரு இருபடிச் சமன்பாடுகளையும் தீர்க்க.",
+        "math": [
+          "x = \\frac{5 \\pm \\sqrt{77}}{2}, \\qquad x = \\frac{5 \\pm \\sqrt{5}}{2}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.24": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Group «(2x-3)(3x-2)» and «(6x-1)(x-2)» so both quadratics start with «6x^2 - 13x».",
+        "ta": "«6x^2 - 13x» பொதுவாக வருமாறு «(2x-3)(3x-2)» மற்றும் «(6x-1)(x-2)» என இணைக்க.",
+        "math": [
+          "(6x^2 - 13x + 6)(6x^2 - 13x + 2) - 5 = 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Let «y = 6x^2 - 13x» and solve «(y+6)(y+2) - 5 = 0».",
+        "ta": "«y = 6x^2 - 13x» எனப் பிரதியிட்டுத் தீர்க்க.",
+        "math": [
+          "y^2 + 8y + 7 = 0 \\implies (y+1)(y+7) = 0 \\implies y = -1,\\; -7"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Solve «6x^2 - 13x + 1 = 0» and «6x^2 - 13x + 7 = 0».",
+        "ta": "«6x^2 - 13x + 1 = 0» மற்றும் «6x^2 - 13x + 7 = 0»-ஐத் தீர்க்க.",
+        "math": [
+          "6x^2 - 13x + 7 = 0 \\implies (x-1)(6x-7) = 0 \\implies x = 1,\\; \\frac{7}{6}; \\qquad 6x^2 - 13x + 1 = 0 \\implies x = \\frac{13 \\pm \\sqrt{145}}{12}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.25": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Test integer divisors of 20: «P(2) = 8 - 20 - 8 + 20 = 0», so «x = 2» is a root.",
+        "ta": "«P(2) = 0» என்பதால் «x = 2» ஒரு மூலமாகும்.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Divide by «(x-2)» to get «x^2 - 3x - 10 = 0» and factor.",
+        "ta": "«(x-2)»-ஆல் வகுக்க «x^2 - 3x - 10 = 0» கிடைக்கிறது.",
+        "math": [
+          "(x-2)(x+2)(x-5) = 0 \\implies x = 2,\\; -2,\\; 5"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.26": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "By the Rational Root Theorem, possible rational roots «p/q» have «p \\mid 3» and «q \\mid 2», giving «\\pm 1, \\pm\\frac{1}{2}, \\pm\\frac{3}{2}, \\pm 3».",
+        "ta": "விகிதமுறு மூலத் தேற்றப்படி சாத்தியமான விகிதமுறு மூலங்கள் «\\pm 1, \\pm\\frac{1}{2}, \\pm\\frac{3}{2}, \\pm 3».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Testing shows «x = -\\frac{3}{2}» is a root. Dividing by «2x+3» gives «x^2 + 1 = 0».",
+        "ta": "சோதிக்கையில் «x = -\\frac{3}{2}» ஒரு மூலம். «2x+3»-ஆல் வகுக்க «x^2 + 1 = 0» கிடைக்கிறது.",
+        "math": [
+          "(2x+3)(x^2+1) = 0 \\implies x = -\\frac{3}{2},\\; -i,\\; i"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.27": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Rewrite as «7x^3 - 43x^2 - 43x + 7 = 0». This is an odd-degree Type I reciprocal equation, so «x = -1» is a root.",
+        "ta": "«7x^3 - 43x^2 - 43x + 7 = 0» என்பது ஒற்றைப்படை முதல் வகைத் தலைகீழிச் சமன்பாடு; எனவே «x = -1» ஒரு மூலம்.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Divide by «(x+1)» to get «7x^2 - 50x + 7 = 0» and factor.",
+        "ta": "«(x+1)»-ஆல் வகுக்க «7x^2 - 50x + 7 = 0» கிடைக்கிறது.",
+        "math": [
+          "(x+1)(7x-1)(x-7) = 0 \\implies x = -1,\\; \\frac{1}{7},\\; 7"
+        ],
+        "m": 2
+      }
+    ],
+    "historical": {
+      "session": "March 2025",
+      "question": "33",
+      "marks": 3
+    }
+  },
+  "g12-ch3-example-3.28": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "This is an even-degree Type I reciprocal equation. Since «x = 0» is not a root, divide by «x^2» and group.",
+        "ta": "இது இரட்டைப்படை முதல் வகைத் தலைகீழிச் சமன்பாடு. «x^2»-ஆல் வகுத்துத் தொகுக்க.",
+        "math": [
+          "\\left(x^2 + \\frac{1}{x^2}\\right) - 10\\left(x + \\frac{1}{x}\\right) + 26 = 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Substitute «y = x + \\frac{1}{x}» (so «x^2 + \\frac{1}{x^2} = y^2 - 2») and solve for «y».",
+        "ta": "«y = x + \\frac{1}{x}» எனப் பிரதியிட்டு «y» காண்க.",
+        "math": [
+          "(y^2 - 2) - 10y + 26 = 0 \\implies y^2 - 10y + 24 = 0 \\implies (y-6)(y-4) = 0 \\implies y = 6,\\; 4"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Solve «x + \\frac{1}{x} = 6» and «x + \\frac{1}{x} = 4».",
+        "ta": "«x + \\frac{1}{x} = 6» மற்றும் «x + \\frac{1}{x} = 4» ஆகியவற்றைத் தீர்க்க.",
+        "math": [
+          "x^2 - 6x + 1 = 0 \\implies x = 3 \\pm 2\\sqrt{2}; \\qquad x^2 - 4x + 1 = 0 \\implies x = 2 \\pm \\sqrt{3}"
+        ],
+        "m": 3
+      }
+    ],
+    "historical": {
+      "session": "June 2025",
+      "question": "45A",
+      "marks": 5
+    }
+  },
+  "g12-ch3-example-3.29": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «y = \\cos x». Solve «2y^2 - 9y + 4 = 0».",
+        "ta": "«y = \\cos x» எனக் கொண்டு «2y^2 - 9y + 4 = 0»-ஐத் தீர்க்க.",
+        "math": [
+          "(2y-1)(y-4) = 0 \\implies \\cos x = 4 \\text{ or } \\cos x = \\frac{1}{2}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Since «|\\cos x| \\le 1», «\\cos x = 4» is impossible. Solve «\\cos x = \\frac{1}{2}».",
+        "ta": "«|\\cos x| \\le 1» என்பதால் «\\cos x = 4» சாத்தியமில்லை; «\\cos x = \\frac{1}{2}»-க்குத் தீர்வு காண்க.",
+        "math": [
+          "x = 2n\\pi \\pm \\frac{\\pi}{3},\\quad n \\in \\mathbb{Z}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.30": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Count sign changes in «P(x) = 9x^9 + 2x^5 - x^4 - 7x^2 + 2» (signs: «+, +, -, -, +»): 2 sign changes, so at most 2 positive real roots.",
+        "ta": "«P(x)»-ன் குறிகள் «+, +, -, -, +» என்பதால் 2 குறி மாற்றங்கள்; அதிகபட்சம் 2 மிகை மெய் மூலங்கள்.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Count sign changes in «P(-x) = -9x^9 - 2x^5 - x^4 - 7x^2 + 2» (signs: «-, -, -, -, +»): 1 sign change, so at most 1 negative real root.",
+        "ta": "«P(-x)»-ன் குறிகள் «-, -, -, -, +» என்பதால் 1 குறி மாற்றம்; அதிகபட்சம் 1 குறை மெய் மூலம்.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Since «P(0) = 2 \\neq 0», 0 is not a root. Total real roots «\\le 2 + 1 = 3», so out of 9 roots, at least «9 - 3 = 6» are imaginary.",
+        "ta": "0 மூலமல்ல என்பதால் மொத்த மெய் மூலங்கள் அதிகபட்சம் «2 + 1 = 3»; எனவே குறைந்தபட்சம் «9 - 3 = 6» கற்பனை மூலங்கள் உள்ளன.",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch3-example-3.31": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "(i) All powers are even and all coefficients are positive, so «P(x)» and «P(-x)» both have 0 sign changes and «P(0) = 2019 \\neq 0». Hence there are no real roots; all 2018 roots are imaginary.",
+        "ta": "(i) «P(x)» மற்றும் «P(-x)» ஆகிய இரண்டிலும் குறி மாற்றம் 0, மேலும் «P(0) \\neq 0». எனவே மெய் மூலங்கள் இல்லை; அனைத்து 2018 மூலங்களும் கற்பனை மூலங்கள்.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "(ii) «P(x)» («+, -, +, +, +») has 2 sign changes and «P(-x) = -x^5 - 19x^4 - 2x^3 + 5x^2 + 11» («-, -, -, +, +») has 1 sign change.",
+        "ta": "(ii) «P(x)»-ல் 2 குறி மாற்றங்களும், «P(-x)»-ல் 1 குறி மாற்றமும் உள்ளன.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "By Descartes' parity rule, there is 1 negative real root. For positive roots, «P(1) = 1 - 19 + 2 + 5 + 11 = 0», so 1 is a positive root; hence there are exactly 2 positive real roots and 2 imaginary roots.",
+        "ta": "டெகார்டேவின் சம-ஒற்றை விதிப்படி 1 குறை மெய் மூலம் உண்டு. மேலும் «P(1) = 0» என்பதால் 1 ஒரு மிகை மூலம்; எனவே சரியாக 2 மிகை மெய் மூலங்களும் 2 கற்பனை மூலங்களும் உள்ளன.",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch4-example-4.1": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «\\sin^{-1}\\left(-\\frac{1}{2}\\right) = y», so «\\sin y = -\\frac{1}{2}» with «y \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]».",
+        "ta": "«\\sin^{-1}\\left(-\\frac{1}{2}\\right) = y» என்க; «\\sin y = -\\frac{1}{2}» மற்றும் «y \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]».",
+        "math": [
+          "\\sin\\left(-\\frac{\\pi}{6}\\right) = -\\frac{1}{2} \\implies y = -\\frac{\\pi}{6} = -30^\\circ"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch4-example-4.2": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "The domain of «y = \\sin^{-1} x» is «[-1, 1]». Since «2 \\notin [-1, 1]», «\\sin^{-1}(2)» does not exist.",
+        "ta": "«y = \\sin^{-1} x»-ன் சார்பகம் «[-1, 1]». «2 \\notin [-1, 1]» என்பதால் «\\sin^{-1}(2)» வரையறுக்கப்படவில்லை.",
+        "math": [],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch4-example-4.3": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Use the principal range «\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]» of «\\sin^{-1}».",
+        "ta": "«\\sin^{-1}»-ன் முதன்மை வீச்சு «\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]»-ஐப் பயன்படுத்துக.",
+        "math": [
+          "\\begin{aligned} \\text{(i) } & \\sin^{-1}\\left(\\frac{1}{\\sqrt{2}}\\right) = \\frac{\\pi}{4} \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right] \\\\ \\text{(ii) } & \\sin^{-1}\\left(\\sin\\left(-\\frac{\\pi}{3}\\right)\\right) = -\\frac{\\pi}{3} \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right] \\\\ \\text{(iii) } & \\sin^{-1}\\left(\\sin\\frac{5\\pi}{6}\\right) = \\sin^{-1}\\left(\\sin\\left(\\pi-\\frac{\\pi}{6}\\right)\\right) = \\sin^{-1}\\left(\\sin\\frac{\\pi}{6}\\right) = \\frac{\\pi}{6} \\end{aligned}"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch4-example-4.4": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "The domain of «\\sin^{-1} u» is «-1 \\le u \\le 1», so require «-1 \\le 2 - 3x^2 \\le 1».",
+        "ta": "«\\sin^{-1} u»-ன் சார்பகம் «-1 \\le u \\le 1» என்பதால் «-1 \\le 2 - 3x^2 \\le 1».",
+        "math": [
+          "-3 \\le -3x^2 \\le -1 \\implies \\frac{1}{3} \\le x^2 \\le 1 \\implies \\frac{1}{\\sqrt{3}} \\le |x| \\le 1"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Write «|x| \\in \\left[\\frac{1}{\\sqrt{3}}, 1\\right]» as a union of two intervals.",
+        "ta": "«\\frac{1}{\\sqrt{3}} \\le |x| \\le 1»-ஐ இடைவெளிகளின் சேர்ப்பாக எழுதுக.",
+        "math": [
+          "x \\in \\left[-1, -\\frac{1}{\\sqrt{3}}\\right] \\cup \\left[\\frac{1}{\\sqrt{3}}, 1\\right]"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch4-example-4.5": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «\\cos^{-1}\\left(\\frac{\\sqrt{3}}{2}\\right) = y», so «\\cos y = \\frac{\\sqrt{3}}{2}» with «y \\in [0, \\pi]».",
+        "ta": "«\\cos^{-1}\\left(\\frac{\\sqrt{3}}{2}\\right) = y» என்க; «y \\in [0, \\pi]».",
+        "math": [
+          "\\cos\\frac{\\pi}{6} = \\frac{\\sqrt{3}}{2} \\implies y = \\frac{\\pi}{6}"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch4-example-4.6": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Use the principal range «[0, \\pi]» of «\\cos^{-1}».",
+        "ta": "«\\cos^{-1}»-ன் முதன்மை வீச்சு «[0, \\pi]»-ஐப் பயன்படுத்துக.",
+        "math": [
+          "\\begin{aligned} \\text{(i) } & \\cos^{-1}\\left(-\\frac{1}{\\sqrt{2}}\\right) = \\pi - \\frac{\\pi}{4} = \\frac{3\\pi}{4} \\in [0, \\pi] \\\\ \\text{(ii) } & \\cos^{-1}\\left(\\cos\\left(-\\frac{\\pi}{3}\\right)\\right) = \\cos^{-1}\\left(\\cos\\frac{\\pi}{3}\\right) = \\frac{\\pi}{3} \\in [0, \\pi] \\\\ \\text{(iii) } & \\cos^{-1}\\left(\\cos\\frac{7\\pi}{6}\\right) = \\cos^{-1}\\left(\\cos\\left(2\\pi - \\frac{5\\pi}{6}\\right)\\right) = \\cos^{-1}\\left(\\cos\\frac{5\\pi}{6}\\right) = \\frac{5\\pi}{6} \\end{aligned}"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch4-example-4.7": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "The domain of «\\cos^{-1} u» is «-1 \\le u \\le 1», so require «-1 \\le \\dfrac{2+\\sin x}{3} \\le 1».",
+        "ta": "«\\cos^{-1} u»-ன் சார்பகம் «-1 \\le u \\le 1» என்பதால்:",
+        "math": [
+          "-3 \\le 2 + \\sin x \\le 3 \\implies -5 \\le \\sin x \\le 1"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Since «-1 \\le \\sin x \\le 1» holds for every real number «x», the inequality «-5 \\le \\sin x \\le 1» is satisfied for all «x \\in \\mathbb{R}».",
+        "ta": "எல்லா மெய் எண் «x»-க்கும் «-1 \\le \\sin x \\le 1» என்பதால் «-5 \\le \\sin x \\le 1» என்பது அனைத்து «x \\in \\mathbb{R}»-க்கும் உண்மையாகும்.",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch4-example-4.8": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «\\tan^{-1}(\\sqrt{3}) = y», so «\\tan y = \\sqrt{3}» with «y \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)».",
+        "ta": "«\\tan^{-1}(\\sqrt{3}) = y» என்க; «y \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)».",
+        "math": [
+          "\\tan\\frac{\\pi}{3} = \\sqrt{3} \\implies y = \\frac{\\pi}{3}"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch4-example-4.9": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Use «\\tan^{-1} : \\mathbb{R} \\to \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)» and period «\\pi» of «\\tan».",
+        "ta": "«\\tan^{-1}»-ன் முதன்மை வீச்சு «\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)» மற்றும் «\\tan»-ன் கால அளவு «\\pi» பயன்படுத்துக.",
+        "math": [
+          "\\begin{aligned} \\text{(i) } & \\tan^{-1}(-\\sqrt{3}) = -\\frac{\\pi}{3} \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right) \\\\ \\text{(ii) } & \\tan\\frac{3\\pi}{5} = \\tan\\left(\\frac{3\\pi}{5}-\\pi\\right) = \\tan\\left(-\\frac{2\\pi}{5}\\right) \\implies \\tan^{-1}\\left(\\tan\\frac{3\\pi}{5}\\right) = -\\frac{2\\pi}{5} \\\\ \\text{(iii) } & \\tan(\\tan^{-1}(2019)) = 2019 \\quad (\\text{since } 2019 \\in \\mathbb{R}) \\end{aligned}"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch4-example-4.10": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Evaluate each principal value separately within its principal branch.",
+        "ta": "ஒவ்வொரு முதன்மை மதிப்பையும் தனித்தனியே காண்க.",
+        "math": [
+          "\\tan^{-1}(-1) = -\\frac{\\pi}{4}, \\quad \\cos^{-1}\\left(\\frac{1}{2}\\right) = \\frac{\\pi}{3}, \\quad \\sin^{-1}\\left(-\\frac{1}{2}\\right) = -\\frac{\\pi}{6}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Add the three angles.",
+        "ta": "மூன்று கோணங்களையும் கூட்டுக.",
+        "math": [
+          "-\\frac{\\pi}{4} + \\frac{\\pi}{3} - \\frac{\\pi}{6} = \\frac{-3\\pi + 4\\pi - 2\\pi}{12} = -\\frac{\\pi}{12}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch4-example-4.11": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «\\theta = \\sin^{-1} x», so «\\sin\\theta = x» and «\\theta \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)» (since «|x| < 1»).",
+        "ta": "«\\theta = \\sin^{-1} x» என்க; «-1 < x < 1» என்பதால் «\\theta \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "On «\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)», «\\cos\\theta > 0», so «\\cos\\theta = \\sqrt{1 - \\sin^2\\theta} = \\sqrt{1 - x^2}».",
+        "ta": "«\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)»-ல் «\\cos\\theta > 0» என்பதால் «\\cos\\theta = \\sqrt{1 - x^2}».",
+        "math": [
+          "\\tan(\\sin^{-1} x) = \\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta} = \\frac{x}{\\sqrt{1 - x^2}}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch4-example-4.12": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "(i) The principal range of «\\operatorname{cosec}^{-1}» is «\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right] \\setminus \\{0\\}». Since «\\operatorname{cosec}(-\\frac{\\pi}{2}) = -1», «\\operatorname{cosec}^{-1}(-1) = -\\frac{\\pi}{2}».",
+        "ta": "(i) «\\operatorname{cosec}^{-1}»-ன் முதன்மை வீச்சு «\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right] \\setminus \\{0\\}»; எனவே «\\operatorname{cosec}^{-1}(-1) = -\\frac{\\pi}{2}».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "(ii) The principal range of «\\sec^{-1}» is «[0, \\pi] \\setminus \\{\\frac{\\pi}{2}\\}». «\\sec y = -2 \\implies \\cos y = -\\frac{1}{2} \\implies y = \\frac{2\\pi}{3}».",
+        "ta": "(ii) «\\sec^{-1}»-ன் முதன்மை வீச்சு «[0, \\pi] \\setminus \\{\\frac{\\pi}{2}\\}»; «\\cos y = -\\frac{1}{2} \\implies y = \\frac{2\\pi}{3}».",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch4-example-4.13": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «\\theta = \\sec^{-1}\\left(-\\frac{2\\sqrt{3}}{3}\\right)» with «\\theta \\in [0, \\pi] \\setminus \\{\\frac{\\pi}{2}\\}».",
+        "ta": "«\\theta = \\sec^{-1}\\left(-\\frac{2\\sqrt{3}}{3}\\right)» என்க; «\\theta \\in [0, \\pi] \\setminus \\{\\frac{\\pi}{2}\\}».",
+        "math": [
+          "\\sec\\theta = -\\frac{2}{\\sqrt{3}} \\implies \\cos\\theta = -\\frac{\\sqrt{3}}{2} = \\cos\\left(\\pi - \\frac{\\pi}{6}\\right) = \\cos\\frac{5\\pi}{6} \\implies \\theta = \\frac{5\\pi}{6}"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch4-example-4.14": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Since «\\cot^{-1} x \\in (0, \\pi)» and «\\cot\\theta = \\frac{1}{7} > 0», «\\theta» is acute («\\theta \\in (0, \\frac{\\pi}{2})») with «\\tan\\theta = 7».",
+        "ta": "«\\cot\\theta = \\frac{1}{7} > 0» என்பதால் «\\theta» குறுங்கோணம் மற்றும் «\\tan\\theta = 7».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "In a right triangle with opposite «7» and adjacent «1», the hypotenuse is «\\sqrt{1^2+7^2} = \\sqrt{50} = 5\\sqrt{2}».",
+        "ta": "எதிர்ப்பக்கம் «7», அடுத்துள்ள பக்கம் «1» எனில் கர்ணம் «\\sqrt{50} = 5\\sqrt{2}».",
+        "math": [
+          "\\cos\\theta = \\frac{1}{5\\sqrt{2}}"
+        ],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch4-example-4.15": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «\\alpha = \\cot^{-1}\\left(\\frac{1}{\\sqrt{x^2-1}}\\right)», so «\\cot\\alpha = \\frac{1}{\\sqrt{x^2-1}} > 0» and «\\alpha \\in (0, \\frac{\\pi}{2})» is acute.",
+        "ta": "«\\alpha = \\cot^{-1}\\left(\\frac{1}{\\sqrt{x^2-1}}\\right)» என்க; «\\alpha» குறுங்கோணம்.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Construct a right triangle with adjacent «1» and opposite «\\sqrt{x^2-1}» (for «x > 1», hypotenuse «x»).",
+        "ta": "அடுத்துள்ள பக்கம் «1», எதிர்ப்பக்கம் «\\sqrt{x^2-1}» கொண்ட செங்கோண முக்கோணத்தில் கர்ணம் «|x|» ஆகும். «x > 1» எனில் இது «x» ஆகும்.",
+        "math": [
+          "\\sec\\alpha = \\frac{x}{1} = x \\implies \\alpha = \\sec^{-1} x \\quad (x > 1)"
+        ],
+        "m": 2
+      }
+    ],
+    "figureRequired": true,
+    "historical": {
+      "session": "March 2024",
+      "question": "31",
+      "marks": 3
+    }
+  },
+  "g12-ch4-example-4.16": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Use the identity «\\sin^{-1} x + \\cos^{-1} x = \\frac{\\pi}{2}» for «x \\in [-1, 1]».",
+        "ta": "«\\sin^{-1} x + \\cos^{-1} x = \\frac{\\pi}{2}» என்ற முற்றொருமையைப் பயன்படுத்துக.",
+        "math": [
+          "\\sin^{-1} x + 2\\cos^{-1} x = (\\sin^{-1} x + \\cos^{-1} x) + \\cos^{-1} x = \\frac{\\pi}{2} + \\cos^{-1} x"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Apply «0 \\le \\cos^{-1} x \\le \\pi» and add «\\frac{\\pi}{2}» throughout.",
+        "ta": "«0 \\le \\cos^{-1} x \\le \\pi» என்பதில் அனைத்துப் பக்கமும் «\\frac{\\pi}{2}» கூட்டுக.",
+        "math": [
+          "\\frac{\\pi}{2} \\le \\frac{\\pi}{2} + \\cos^{-1} x \\le \\frac{3\\pi}{2} \\implies \\frac{\\pi}{2} \\le \\sin^{-1} x + 2\\cos^{-1} x \\le \\frac{3\\pi}{2}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch4-example-4.17": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Fold each angle into the principal range of its inverse function.",
+        "ta": "ஒவ்வொரு கோணத்தையும் முதன்மை வீச்சிற்குள் கொண்டுவருக.",
+        "math": [
+          "\\begin{aligned} \\text{(i) } & \\cos\\frac{13\\pi}{3} = \\cos\\left(4\\pi+\\frac{\\pi}{3}\\right) = \\cos\\frac{\\pi}{3} \\implies \\cos^{-1}\\left(\\cos\\frac{13\\pi}{3}\\right) = \\frac{\\pi}{3} \\in [0,\\pi] \\\\ \\text{(ii) } & \\tan\\frac{3\\pi}{4} = \\tan\\left(\\pi-\\frac{\\pi}{4}\\right) = \\tan\\left(-\\frac{\\pi}{4}\\right) \\implies \\tan^{-1}\\left(\\tan\\frac{3\\pi}{4}\\right) = -\\frac{\\pi}{4} \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right) \\\\ \\text{(iii) } & \\sec\\frac{5\\pi}{3} = \\sec\\left(2\\pi-\\frac{\\pi}{3}\\right) = \\sec\\frac{\\pi}{3} \\implies \\sec^{-1}\\left(\\sec\\frac{5\\pi}{3}\\right) = \\frac{\\pi}{3} \\in [0,\\pi]\\setminus\\left\\{\\frac{\\pi}{2}\\right\\} \\\\ \\text{(iv) } & \\sin 10 = \\sin(3\\pi + (10-3\\pi)) = -\\sin(10-3\\pi) = \\sin(3\\pi-10) \\implies \\sin^{-1}[\\sin 10] = 3\\pi - 10 \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right] \\end{aligned}"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch4-example-4.18": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "(i) Substitute «\\sin^{-1}(-\\frac{1}{2}) = -\\frac{\\pi}{6}».",
+        "ta": "(i) «\\sin^{-1}(-\\frac{1}{2}) = -\\frac{\\pi}{6}» எனப் பிரதியிடுக.",
+        "math": [
+          "\\sin\\left[\\frac{\\pi}{3} - \\left(-\\frac{\\pi}{6}\\right)\\right] = \\sin\\left(\\frac{\\pi}{2}\\right) = 1"
+        ],
+        "m": 1
+      },
+      {
+        "en": "(ii) Let «\\theta = \\cos^{-1}\\left(\\frac{1}{8}\\right) \\in [0, \\pi]», so «\\cos\\theta = \\frac{1}{8}» and «\\frac{\\theta}{2} \\in [0, \\frac{\\pi}{2}]» («\\cos\\frac{\\theta}{2} > 0»).",
+        "ta": "(ii) «\\theta = \\cos^{-1}\\left(\\frac{1}{8}\\right)» எனக் கொண்டு «2\\cos^2\\frac{\\theta}{2} - 1 = \\cos\\theta» பயன்படுத்துக.",
+        "math": [
+          "2\\cos^2\\frac{\\theta}{2} - 1 = \\frac{1}{8} \\implies \\cos^2\\frac{\\theta}{2} = \\frac{9}{16} \\implies \\cos\\frac{\\theta}{2} = \\frac{3}{4}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "(iii) Set «t=2\\tan^{-1}a», so «-\\pi<t<\\pi». The two inputs are «\\sin t» and «\\cos t». The principal value of «\\cos^{-1}(\\cos t)» is «|t|».",
+        "ta": "(iii) «t=2\\tan^{-1}a» என்க. எனவே «-\\pi<t<\\pi». இரு உள்ளீடுகளும் «\\sin t», «\\cos t» ஆகும். «\\cos^{-1}(\\cos t)=|t|».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "For «-1\\le a\\le1», «\\sin^{-1}(\\sin t)=t». The angle inside the tangent is «(t+|t|)/2». It is zero for negative «a» and equals «t» for positive «a».",
+        "ta": "«-1\\le a\\le1» எனில் «\\sin^{-1}(\\sin t)=t». எனவே தொடுகோணச் சார்பின் கோணம் «(t+|t|)/2». «a» குறை எண் எனில் இது பூச்சியம்; மிகை எண் எனில் «t».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "For «a>1» the principal sine angle is «\\pi-t», giving a final angle of «\\pi/2». For «a<-1» it is «-\\pi-t», giving «-\\pi/2-t».",
+        "ta": "«a>1» எனில் முதன்மைக் கோணம் «\\pi-t» என்பதால் இறுதிக் கோணம் «\\pi/2». «a<-1» எனில் முதன்மைக் கோணம் «-\\pi-t» என்பதால் இறுதிக் கோணம் «-\\pi/2-t».",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch4-example-4.19": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «\\theta = \\cos^{-1} x \\in (0, \\pi) \\setminus \\{\\frac{\\pi}{2}\\}», so «\\cos\\theta = x» and «\\sin\\theta > 0».",
+        "ta": "«\\theta = \\cos^{-1} x» என்க; «\\theta \\in (0, \\pi)» என்பதால் «\\sin\\theta > 0».",
+        "math": [
+          "\\tan(\\cos^{-1} x) = \\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta} = \\frac{\\sqrt{1 - \\cos^2\\theta}}{\\cos\\theta} = \\frac{\\sqrt{1 - x^2}}{x}"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch4-example-4.20": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Convert «\\sec^{-1}\\left(\\frac{5}{4}\\right)» to «\\sin^{-1}».",
+        "ta": "«\\sec^{-1}\\left(\\frac{5}{4}\\right)»-ஐ «\\sin^{-1}» வடிவிற்கு மாற்றுக.",
+        "math": [
+          "\\sec\\theta = \\frac{5}{4} \\implies \\cos\\theta = \\frac{4}{5} \\implies \\sin\\theta = \\frac{3}{5} \\implies \\sec^{-1}\\left(\\frac{5}{4}\\right) = \\sin^{-1}\\left(\\frac{3}{5}\\right)"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Use «2\\sin^{-1} x = \\sin^{-1}(2x\\sqrt{1-x^2})» since «\\frac{3}{5} \\le \\frac{1}{\\sqrt{2}}».",
+        "ta": "«\\frac{3}{5} \\le \\frac{1}{\\sqrt{2}}» என்பதால் «2\\sin^{-1} x = \\sin^{-1}(2x\\sqrt{1-x^2})» பயன்படுத்துக.",
+        "math": [
+          "\\sin\\left[2\\sin^{-1}\\left(\\frac{3}{5}\\right)\\right] = \\sin\\left[\\sin^{-1}\\left(2\\cdot\\frac{3}{5}\\cdot\\frac{4}{5}\\right)\\right] = \\sin\\left(\\sin^{-1}\\frac{24}{25}\\right) = \\frac{24}{25}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch4-example-4.21": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "(i) Since «\\frac{1}{2}\\cdot\\frac{1}{3} = \\frac{1}{6} < 1», apply «\\tan^{-1} x + \\tan^{-1} y = \\tan^{-1}\\dfrac{x+y}{1-xy}».",
+        "ta": "(i) «xy = \\frac{1}{6} < 1» என்பதால் «\\tan^{-1} x + \\tan^{-1} y» சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\tan^{-1}\\frac{1}{2} + \\tan^{-1}\\frac{1}{3} = \\tan^{-1}\\left(\\frac{\\frac{1}{2}+\\frac{1}{3}}{1-\\frac{1}{6}}\\right) = \\tan^{-1}(1) = \\frac{\\pi}{4}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "(ii) Use «2\\tan^{-1} x = \\tan^{-1}\\dfrac{2x}{1-x^2}» («|x| < 1»), then add «\\tan^{-1}\\frac{1}{7}».",
+        "ta": "(ii) «2\\tan^{-1} x = \\tan^{-1}\\dfrac{2x}{1-x^2}» பயன்படுத்திப் பின்னர் «\\tan^{-1}\\frac{1}{7}» கூட்டுக.",
+        "math": [
+          "2\\tan^{-1}\\frac{1}{2} = \\tan^{-1}\\left(\\frac{1}{1-\\frac{1}{4}}\\right) = \\tan^{-1}\\frac{4}{3}; \\quad \\tan^{-1}\\frac{4}{3} + \\tan^{-1}\\frac{1}{7} = \\tan^{-1}\\left(\\frac{\\frac{4}{3}+\\frac{1}{7}}{1-\\frac{4}{21}}\\right) = \\tan^{-1}\\frac{31}{17}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch4-example-4.22": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «\\alpha = \\cos^{-1} x» and «\\beta = \\cos^{-1} y», so «\\alpha + \\beta = \\pi - \\cos^{-1} z».",
+        "ta": "«\\alpha = \\cos^{-1} x», «\\beta = \\cos^{-1} y» எனக் கொண்டு «\\alpha + \\beta = \\pi - \\cos^{-1} z» எழுதுக.",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Take cosine on both sides using «\\cos(\\pi - \\theta) = -\\cos\\theta».",
+        "ta": "இருபுறமும் கொசைன் எடுத்துச் சுருக்குக.",
+        "math": [
+          "\\cos(\\alpha+\\beta) = \\cos(\\pi - \\cos^{-1} z) \\implies xy - \\sqrt{1-x^2}\\sqrt{1-y^2} = -z"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Rearrange as «xy + z = \\sqrt{1-x^2}\\sqrt{1-y^2}» and square both sides.",
+        "ta": "«xy + z = \\sqrt{1-x^2}\\sqrt{1-y^2}» என மாற்றி இருபுறமும் வர்க்கப்படுத்துக.",
+        "math": [
+          "(xy+z)^2 = (1-x^2)(1-y^2) \\implies x^2y^2 + 2xyz + z^2 = 1 - x^2 - y^2 + x^2y^2 \\implies x^2 + y^2 + z^2 + 2xyz = 1"
+        ],
+        "m": 3
+      }
+    ],
+    "historical": {
+      "session": "March 2023",
+      "question": "43B",
+      "marks": 5
+    }
+  },
+  "g12-ch4-example-4.23": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Put «\\theta_k=\\tan^{-1}a_k». Consecutive terms differ by «d», so the tangent difference formula gives",
+        "ta": "«\\theta_k=\\tan^{-1}a_k» என்க. அடுத்தடுத்த உறுப்புகளின் வேறுபாடு «d». எனவே கோண வேறுபாட்டின் சூத்திரப்படி",
+        "math": [
+          "\\tan(\\theta_k-\\theta_{k-1})=\\frac{a_k-a_{k-1}}{1+a_{k-1}a_k}=\\frac{d}{1+a_{k-1}a_k}."
+        ],
+        "m": 1
+      },
+      {
+        "en": "Angles with the same tangent differ by an integer multiple of «\\pi». Adding from «k=2» to «n» cancels the intermediate angles.",
+        "ta": "ஒரே தொடுமதிப்புள்ள இரு கோணங்களின் வேறுபாடு «\\pi»-இன் முழு எண் மடங்கு. «k=2» முதல் «n» வரை கூட்டினால் இடையில் உள்ள கோணங்கள் நீங்கும்.",
+        "math": [
+          "\\sum_{k=2}^n\\tan^{-1}\\!\\left(\\frac{d}{1+a_{k-1}a_k}\\right)=\\theta_n-\\theta_1+j\\pi,\\quad j\\in\\mathbb Z."
+        ],
+        "m": 1
+      },
+      {
+        "en": "Taking the tangent removes «j\\pi». Apply the difference formula once more.",
+        "ta": "இருபுறமும் தொடுமதிப்பு எடுத்தால் «j\\pi» நீங்கும். கோண வேறுபாட்டுச் சூத்திரத்தை மீண்டும் பயன்படுத்துக.",
+        "math": [
+          "\\tan(\\theta_n-\\theta_1+j\\pi)=\\frac{a_n-a_1}{1+a_na_1}."
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch4-example-4.24": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Since «x > 0», «\\tan^{-1}\\left(\\frac{1-x}{1+x}\\right) = \\tan^{-1} 1 - \\tan^{-1} x = \\frac{\\pi}{4} - \\tan^{-1} x».",
+        "ta": "«x > 0» என்பதால் «\\tan^{-1}\\left(\\frac{1-x}{1+x}\\right) = \\frac{\\pi}{4} - \\tan^{-1} x».",
+        "math": [
+          "\\frac{\\pi}{4} - \\tan^{-1} x = \\frac{1}{2}\\tan^{-1} x \\implies \\frac{3}{2}\\tan^{-1} x = \\frac{\\pi}{4} \\implies \\tan^{-1} x = \\frac{\\pi}{6}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Take tangent on both sides.",
+        "ta": "இருபுறமும் டான் எடுக்க.",
+        "math": [
+          "x = \\tan\\frac{\\pi}{6} = \\frac{1}{\\sqrt{3}}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch4-example-4.25": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Note that «x \\in [-1, 1]». Add «\\sin^{-1} x» to both sides and use «\\sin^{-1} x + \\cos^{-1} x = \\frac{\\pi}{2}».",
+        "ta": "«x \\in [-1, 1]». இருபுறமும் «\\sin^{-1} x» கூட்டி «\\sin^{-1} x + \\cos^{-1} x = \\frac{\\pi}{2}» பயன்படுத்துக.",
+        "math": [
+          "2\\sin^{-1} x > \\frac{\\pi}{2} \\implies \\sin^{-1} x > \\frac{\\pi}{4}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Since «\\sin» is strictly increasing on «\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]» and «x \\le 1», we get «x > \\frac{1}{\\sqrt{2}}» and «x \\le 1».",
+        "ta": "«[-\\frac{\\pi}{2}, \\frac{\\pi}{2}]»-ல் «\\sin» கூடும் சார்பு என்பதால் «\\frac{1}{\\sqrt{2}} < x \\le 1».",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch4-example-4.26": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Let «\\theta = \\sin^{-1} x». Since «x \\neq 0», «\\theta \\in \\left[-\\frac{\\pi}{2}, 0\\right) \\cup \\left(0, \\frac{\\pi}{2}\\right]».",
+        "ta": "«\\theta = \\sin^{-1} x» என்க; «x \\neq 0» என்பதால் «\\theta \\in \\left[-\\frac{\\pi}{2}, 0\\right) \\cup \\left(0, \\frac{\\pi}{2}\\right]».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "On this interval, «\\cos\\theta \\ge 0», so «\\cos\\theta = \\sqrt{1 - \\sin^2\\theta} = \\sqrt{1 - x^2}».",
+        "ta": "இங்கு «\\cos\\theta \\ge 0» என்பதால் «\\cos\\theta = \\sqrt{1 - x^2}».",
+        "math": [
+          "\\cot(\\sin^{-1} x) = \\cot\\theta = \\frac{\\cos\\theta}{\\sin\\theta} = \\frac{\\sqrt{1 - x^2}}{x}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch4-example-4.27": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Since «(2x)(3x) = 6x^2 < 1», apply «\\tan^{-1} u + \\tan^{-1} v = \\tan^{-1}\\dfrac{u+v}{1-uv}».",
+        "ta": "«6x^2 < 1» என்பதால் «\\tan^{-1}» கூட்டல் சூத்திரத்தைப் பயன்படுத்துக.",
+        "math": [
+          "\\tan^{-1}\\left(\\frac{5x}{1-6x^2}\\right) = \\frac{\\pi}{4} \\implies \\frac{5x}{1-6x^2} = 1 \\implies 6x^2 + 5x - 1 = 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Factor «(6x-1)(x+1) = 0» to get «x = \\frac{1}{6}» or «x = -1».",
+        "ta": "«(6x-1)(x+1) = 0» என்பதால் «x = \\frac{1}{6}» அல்லது «x = -1».",
+        "math": [],
+        "m": 1
+      },
+      {
+        "en": "Reject «x = -1» because «6(-1)^2 = 6 \\not< 1» (and «\\tan^{-1}(-2)+\\tan^{-1}(-3) < 0 \\neq \\frac{\\pi}{4}»).",
+        "ta": "«x = -1»-க்கு «6x^2 = 6 \\not< 1» என்பதால் «x = \\frac{1}{6}» மட்டுமே தீர்வு.",
+        "math": [],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch4-example-4.28": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Combine the two «\\tan^{-1}» terms and equate the tangent to «\\tan\\frac{\\pi}{4} = 1».",
+        "ta": "இரு «\\tan^{-1}» உறுப்புகளையும் இணைத்து «\\tan\\frac{\\pi}{4} = 1»-க்குச் சமப்படுத்துக.",
+        "math": [
+          "\\frac{\\frac{x-1}{x-2} + \\frac{x+1}{x+2}}{1 - \\left(\\frac{x-1}{x-2}\\right)\\left(\\frac{x+1}{x+2}\\right)} = 1"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Simplify numerator and denominator (for «x \\neq \\pm 2»): «(x-1)(x+2) + (x+1)(x-2) = 2x^2 - 4» and «(x^2-4)-(x^2-1) = -3».",
+        "ta": "தொகுதி மற்றும் பகுதியைச் சுருக்குக («x \\neq \\pm 2»).",
+        "math": [
+          "\\frac{2x^2 - 4}{-3} = 1 \\implies 2x^2 - 4 = -3 \\implies x^2 = \\frac{1}{2} \\implies x = \\pm\\frac{1}{\\sqrt{2}}"
+        ],
+        "m": 4
+      }
+    ],
+    "historical": {
+      "session": "March 2024",
+      "question": "41B",
+      "marks": 5
+    }
+  },
+  "g12-ch4-example-4.29": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Simplify the LHS using «\\cos(\\sin^{-1} u) = \\sqrt{1-u^2}».",
+        "ta": "இடது பக்கத்தை «\\cos(\\sin^{-1} u) = \\sqrt{1-u^2}» கொண்டு சுருக்குக.",
+        "math": [
+          "\\cos\\left(\\sin^{-1}\\left(\\frac{x}{\\sqrt{1+x^2}}\\right)\\right) = \\sqrt{1 - \\frac{x^2}{1+x^2}} = \\frac{1}{\\sqrt{1+x^2}}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "On the RHS, let «\\theta = \\cot^{-1}\\left(\\frac{3}{4}\\right)» (acute, adjacent 3, opposite 4, hypotenuse 5), so «\\sin\\theta = \\frac{4}{5}».",
+        "ta": "வலது பக்கத்தில் «\\theta = \\cot^{-1}\\left(\\frac{3}{4}\\right)» எனில் «\\sin\\theta = \\frac{4}{5}».",
+        "math": [
+          "\\frac{1}{\\sqrt{1+x^2}} = \\frac{4}{5} \\implies \\sqrt{1+x^2} = \\frac{5}{4} \\implies 1 + x^2 = \\frac{25}{16} \\implies x^2 = \\frac{9}{16} \\implies x = \\pm\\frac{3}{4}"
+        ],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.1": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Substitute «(h, k) = (-3, -4)» and «r = 3» into «(x - h)^2 + (y - k)^2 = r^2» and expand.",
+        "ta": "«(x - h)^2 + (y - k)^2 = r^2»-இல் «(h, k) = (-3, -4)», «r = 3» எனப் பிரதியிட்டு விரிக்க.",
+        "math": [
+          "\\begin{aligned} (x + 3)^2 + (y + 4)^2 &= 3^2 \\\\ x^2 + 6x + 9 + y^2 + 8y + 16 &= 9 \\\\ x^2 + y^2 + 6x + 8y + 16 &= 0 \\end{aligned}"
+        ],
+        "m": 2
+      }
+    ],
+    "historical": {
+      "session": "March 2024",
+      "question": "26",
+      "marks": 2
+    }
+  },
+  "g12-ch5-example-5.2": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Any circle passing through the intersection of «x^2 + y^2 - 16 = 0» and «3x + y + 5 = 0» has the form «x^2 + y^2 - 16 + \\lambda(3x + y + 5) = 0».",
+        "ta": "இரு வடிவங்களின் வெட்டுப்புள்ளிகள் வழிச் செல்லும் வட்டம் «x^2 + y^2 - 16 + \\lambda(3x + y + 5) = 0» வடிவில் அமையும்.",
+        "math": [
+          "x^2 + y^2 + 3\\lambda x + \\lambda y + (5\\lambda - 16) = 0"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Its centre «\\left(-\\dfrac{3\\lambda}{2}, -\\dfrac{\\lambda}{2}\\right)» must lie on the diameter «3x + y + 5 = 0».",
+        "ta": "இதன் மையம் «\\left(-\\dfrac{3\\lambda}{2}, -\\dfrac{\\lambda}{2}\\right)» விட்டம் «3x + y + 5 = 0» மீது அமையும்.",
+        "math": [
+          "3\\left(-\\dfrac{3\\lambda}{2}\\right) + \\left(-\\dfrac{\\lambda}{2}\\right) + 5 = 0 \\implies -5\\lambda + 5 = 0 \\implies \\lambda = 1"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Substitute «\\lambda = 1» back into the family equation.",
+        "ta": "«\\lambda = 1» எனப் பிரதியிடுக.",
+        "math": [
+          "x^2 + y^2 + 3x + y - 11 = 0"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch5-example-5.3": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Read the centre of «x^2 + y^2 - 6x + 4y + c = 0» using «(-g, -f)».",
+        "ta": "«x^2 + y^2 - 6x + 4y + c = 0»-ன் மையம் «(-g, -f)»-ஐக் காண்க.",
+        "math": [
+          "2g = -6,\\; 2f = 4 \\implies \\text{Centre } C = (3, -2)"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Substitute «(3, -2)» into «x + y - 1 = 0» and check the radius condition «g^2 + f^2 - c > 0».",
+        "ta": "மையம் «(3, -2)»-ஐ «x + y - 1 = 0»-இல் பிரதியிட்டு ஆர நிபந்தனையைச் சரிபார்க்க.",
+        "math": [
+          "3 + (-2) - 1 = 0,\\qquad r^2 = 3^2 + (-2)^2 - c = 13 - c > 0 \\iff c < 13"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch5-example-5.4": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Apply the diameter form «(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0».",
+        "ta": "விட்ட வடிவச் சமன்பாடு «(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0»-ஐப் பயன்படுத்துக.",
+        "math": [
+          "\\begin{aligned} (x + 4)(x - 1) + (y + 2)(y - 1) &= 0 \\\\ x^2 + 3x - 4 + y^2 + y - 2 &= 0 \\\\ x^2 + y^2 + 3x + y - 6 &= 0 \\end{aligned}"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch5-example-5.5": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Evaluate «S_1 = x_1^2 + y_1^2 - 6x_1 - 8y_1 + 12» at «(x_1, y_1) = (2, 3)».",
+        "ta": "«(x_1, y_1) = (2, 3)» என «S_1 = x_1^2 + y_1^2 - 6x_1 - 8y_1 + 12»-இல் பிரதியிடுக.",
+        "math": [
+          "S_1 = 2^2 + 3^2 - 6(2) - 8(3) + 12 = 4 + 9 - 12 - 24 + 12 = -11 < 0"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch5-example-5.6": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Find the intercepts «A» (set «y = 0») and «B» (set «x = 0»).",
+        "ta": "«y = 0» என «A»-வையும் «x = 0» என «B»-யையும் காண்க.",
+        "math": [
+          "A = (4, 0),\\qquad B = (0, 3)"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Use the diameter form «(x - 4)(x - 0) + (y - 0)(y - 3) = 0».",
+        "ta": "விட்ட வடிவத்தில் பிரதியிடுக.",
+        "math": [
+          "x(x - 4) + y(y - 3) = 0 \\implies x^2 + y^2 - 4x - 3y = 0"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch5-example-5.7": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Find the perpendicular distance «d» from the centre «(2, 1)» to «3x + 4y + 10 = 0».",
+        "ta": "மையம் «(2, 1)»-லிருந்து «3x + 4y + 10 = 0»-க்கு உள்ள செங்குத்துத் தொலைவு «d» காண்க.",
+        "math": [
+          "d = \\dfrac{|3(2) + 4(1) + 10|}{\\sqrt{3^2 + 4^2}} = \\dfrac{20}{5} = 4"
+        ],
+        "m": 1
+      },
+      {
+        "en": "By the right triangle formed by radius «r», half-chord «3», and distance «d = 4», compute «r^2» and write the circle equation.",
+        "ta": "ஆரம் «r», அரை நாண் «3», தொலைவு «d = 4» ஆகியவற்றால் உருவாகும் செங்கோண முக்கோணத்திலிருந்து «r^2» காண்க.",
+        "math": [
+          "\\begin{aligned} r^2 &= 4^2 + 3^2 = 25 \\\\ (x - 2)^2 + (y - 1)^2 &= 25 \\\\ x^2 + y^2 - 4x - 2y - 20 &= 0 \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.8": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Since each circle has radius «3» and touches both axes, its centre is «(\\pm 3, \\pm 3)» in one of the four quadrants.",
+        "ta": "ஆரம் «3» கொண்டு இரு அச்சுகளையும் தொடுவதால் மையம் நான்கு காற்பகுதிகளில் «(\\pm 3, \\pm 3)» ஆக இருக்கும்.",
+        "math": [
+          "\\begin{aligned} (x \\mp 3)^2 + (y \\mp 3)^2 &= 3^2 \\\\ x^2 + y^2 \\pm 6x \\pm 6y + 9 &= 0 \\end{aligned}"
+        ],
+        "m": 2
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.9": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "For a circle, the coefficients of «x^2» and «y^2» must be equal, which determines «a».",
+        "ta": "வட்டச் சமன்பாட்டில் «x^2» மற்றும் «y^2»-ன் கெழுக்கள் சமம் என்பதால் «a»-வைக் காண்க.",
+        "math": [
+          "3 = a + 1 \\implies a = 2"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Substitute «a = 2», divide by «3» to put in standard general form, and extract centre and radius.",
+        "ta": "«a = 2» எனப் பிரதியிட்டு «3»-ஆல் வகுத்து மையம் மற்றும் ஆரம் காண்க.",
+        "math": [
+          "\\begin{aligned} 3x^2 + 3y^2 + 6x - 9y + 6 &= 0 \\\\ x^2 + y^2 + 2x - 3y + 2 &= 0 \\\\ \\text{Centre } = (-g, -f) = \\left(-1, \\dfrac{3}{2}\\right),\\qquad r &= \\sqrt{1 + \\dfrac{9}{4} - 2} = \\dfrac{\\sqrt{5}}{2} \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch5-example-5.10": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Substitute the three points into «x^2 + y^2 + 2gx + 2fy + c = 0» to form a linear system in «g, f, c».",
+        "ta": "மூன்று புள்ளிகளையும் «x^2 + y^2 + 2gx + 2fy + c = 0»-இல் பிரதியிட்டு சமன்பாடுகளை அமைக்க.",
+        "math": [
+          "\\begin{aligned} 2g + 2f + c &= -2 \\\\ 4g - 2f + c &= -5 \\\\ 6g + 4f + c &= -13 \\end{aligned}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Eliminate «c» by subtracting the second equation from the first and third, then solve for «g, f, c».",
+        "ta": "«c»-ஐ நீக்கி «g, f, c» மதிப்புகளைக் காண்க.",
+        "math": [
+          "\\begin{aligned} -2g + 4f &= 3 \\\\ 2g + 6f &= -8 \\end{aligned} \\implies 10f = -5 \\implies f = -\\dfrac{1}{2},\\; g = -\\dfrac{5}{2},\\; c = 4"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Substitute «g, f, c» back into the general circle equation.",
+        "ta": "«g, f, c» மதிப்புகளைப் பிரதியிடுக.",
+        "math": [
+          "x^2 + y^2 - 5x - y + 4 = 0"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch5-example-5.11": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Verify «(-3)^2 + 4^2 = 25» so «P» lies on the circle. Apply «xx_1 + yy_1 = a^2» for the tangent and «xy_1 - yx_1 = 0» for the normal.",
+        "ta": "«(-3)^2 + 4^2 = 25» என்பதால் «P» வட்டத்தின் மீது உள்ளது. தொடுகோடு «xx_1 + yy_1 = a^2» மற்றும் செங்கோடு «xy_1 - yx_1 = 0» சூத்திரங்களைப் பயன்படுத்துக.",
+        "math": [
+          "\\begin{aligned} \\text{Tangent: } & x(-3) + y(4) = 25 \\implies 3x - 4y + 25 = 0 \\\\ \\text{Normal: } & x(4) - y(-3) = 0 \\implies 4x + 3y = 0 \\end{aligned}"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch5-example-5.12": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Apply the tangency condition «c^2 = a^2(1 + m^2)» with «a^2 = 9» and «m = 4».",
+        "ta": "தொடுகோட்டு நிபந்தனை «c^2 = a^2(1 + m^2)»-இல் «a^2 = 9», «m = 4» எனப் பிரதியிடுக.",
+        "math": [
+          "c^2 = 9(1 + 4^2) = 9(17) \\implies c = \\pm 3\\sqrt{17}"
+        ],
+        "m": 2
+      }
+    ],
+    "historical": {
+      "session": "March 2025",
+      "question": "24",
+      "marks": 2
+    }
+  },
+  "g12-ch5-example-5.13": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Place the origin at the outer left edge of the first pillar along the water level («x»-axis). Each vent has radius «r = 10\\text{ m}».",
+        "ta": "முதல் தூணின் இடது வெளி விளிம்பை ஆதிப்புள்ளியாகவும் நீர்மட்டத்தை «x»-அச்சாகவும் கொள்க. ஒவ்வொரு போக்கின் ஆரமும் «r = 10\\text{ மீ}».",
+        "math": [
+          "\\begin{aligned} O_1 &= (2 + 10, 0) = (12, 0) \\\\ O_2 &= (2 + 20 + 2 + 10, 0) = (34, 0) \\end{aligned}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Write both upper semicircle equations («y > 0»):",
+        "ta": "இரு மேல் அரைவட்டச் சமன்பாடுகளையும் («y > 0») எழுதுக:",
+        "math": [
+          "\\begin{aligned} \\text{Vent 1: } & (x - 12)^2 + y^2 = 10^2 \\implies x^2 + y^2 - 24x + 44 = 0,\\; y > 0 \\\\ \\text{Vent 2: } & (x - 34)^2 + y^2 = 10^2 \\implies x^2 + y^2 - 68x + 1056 = 0,\\; y > 0 \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.14": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "The latus rectum is the focal chord perpendicular to the axis of symmetry, passing through the focus «(a, 0)».",
+        "ta": "செவ்வகலம் என்பது குவியம் «(a, 0)» வழியாகச் சென்று சமச்சீர் அச்சுக்குச் செங்குத்தாக உள்ள நாண் ஆகும்.",
+        "math": [
+          "x = a \\implies y^2 = 4a(a) = 4a^2 \\implies y = \\pm 2a"
+        ],
+        "m": 1
+      },
+      {
+        "en": "The endpoints are «L(a, 2a)» and «L^{\\prime}(a, -2a)», so the length is «2a - (-2a) = 4a».",
+        "ta": "முனைப்புள்ளிகள் «L(a, 2a)» மற்றும் «L^{\\prime}(a, -2a)»; எனவே நீளம் «4a».",
+        "math": [
+          "LL^{\\prime} = 2a - (-2a) = 4a"
+        ],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.15": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "For a horizontal major axis, substitute «x = ae» (the focus lies at «(ae, 0)» with «b^2 = a^2(1 - e^2)») into the ellipse equation.",
+        "ta": "நெட்டச்சு கிடைமட்டமாக இருந்தால், குவியம் «(ae, 0)»-இல் «x = ae» என நீள்வட்டச் சமன்பாட்டில் பிரதியிடுக.",
+        "math": [
+          "\\dfrac{a^2 e^2}{a^2} + \\dfrac{y^2}{b^2} = 1 \\implies \\dfrac{y^2}{b^2} = 1 - e^2 = \\dfrac{b^2}{a^2} \\implies y = \\pm\\dfrac{b^2}{a}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "The latus rectum joins «\\left(ae, \\dfrac{b^2}{a}\\right)» and «\\left(ae, -\\dfrac{b^2}{a}\\right)», giving total length «\\dfrac{2b^2}{a}».",
+        "ta": "செவ்வகல நீளம் இரு முனைகளுக்கும் இடையேயான தொலைவு «\\dfrac{2b^2}{a}» ஆகும்.",
+        "math": [
+          "LL^{\\prime} = \\dfrac{b^2}{a} - \\left(-\\dfrac{b^2}{a}\\right) = \\dfrac{2b^2}{a}"
+        ],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.16": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "The vertex is the midpoint between focus «(-\\sqrt{2}, 0)» and directrix foot «(\\sqrt{2}, 0)», so vertex is «(0, 0)» and the parabola opens left with «a = \\sqrt{2}».",
+        "ta": "முனை «(0, 0)», «a = \\sqrt{2}» மற்றும் பரவளையம் இடப்புறம் திறந்திருக்கும்.",
+        "math": [
+          "y^2 = -4ax = -4\\sqrt{2}x"
+        ],
+        "m": 2
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.17": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Both points share «y = -2», and the focus «(2, -2)» is «3» units to the left of vertex «(5, -2)», so the parabola opens left with «a = 3».",
+        "ta": "இரு புள்ளிகளுக்கும் «y = -2» சமம்; குவியம் முனைக்கு இடப்புறம் «3» அலகுகள் தொலைவில் உள்ளதால் «a = 3», இடப்புறம் திறந்த பரவளையம்.",
+        "math": [
+          "\\begin{aligned} (y + 2)^2 &= -4(3)(x - 5) \\\\ y^2 + 4y + 4 &= -12x + 60 \\\\ y^2 + 4y + 12x - 56 &= 0 \\end{aligned}"
+        ],
+        "m": 2
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.18": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "An axis parallel to the «y»-axis with vertex «(-1, -2)» gives «(x + 1)^2 = 4a(y + 2)». Substitute «(3, 6)» to find «a».",
+        "ta": "சமன்பாடு «(x + 1)^2 = 4a(y + 2)». இதில் «(3, 6)»-ஐப் பிரதியிட்டு «a» காண்க.",
+        "math": [
+          "(3 + 1)^2 = 4a(6 + 2) \\implies 16 = 32a \\implies a = \\dfrac{1}{2}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Substitute «4a = 2» and expand.",
+        "ta": "«4a = 2» எனப் பிரதியிட்டு விரிக்க.",
+        "math": [
+          "(x + 1)^2 = 2(y + 2) \\implies x^2 + 2x - 2y - 3 = 0"
+        ],
+        "m": 2
+      }
+    ],
+    "figureRequired": true,
+    "historical": {
+      "session": "March 2023",
+      "question": "31",
+      "marks": 3
+    }
+  },
+  "g12-ch5-example-5.19": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Complete the square in «x» to rewrite in standard form «(x - h)^2 = 4a(y - k)».",
+        "ta": "«x»-ல் முழு வர்க்கமாக்கித் திட்ட வடிவம் «(x - h)^2 = 4a(y - k)»-க்கு மாற்றுக.",
+        "math": [
+          "\\begin{aligned} x^2 - 4x &= 5y + 1 \\\\ x^2 - 4x + 4 &= 5y + 5 \\\\ (x - 2)^2 &= 5(y + 1) \\end{aligned}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Read «(h, k) = (2, -1)» and «4a = 5 \\implies a = \\dfrac{5}{4}» (opening upward).",
+        "ta": "«(h, k) = (2, -1)», «4a = 5 \\implies a = \\dfrac{5}{4}» (மேல்நோக்கித் திறந்தது).",
+        "math": [
+          "\\begin{aligned} \\text{Vertex} &= (2, -1) \\\\ \\text{Focus} &= (h, k + a) = \\left(2, -1 + \\dfrac{5}{4}\\right) = \\left(2, \\dfrac{1}{4}\\right) \\\\ \\text{Directrix: } y &= k - a = -1 - \\dfrac{5}{4} = -\\dfrac{9}{4} \\implies 4y + 9 = 0 \\\\ \\text{Latus rectum} &= 4a = 5 \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.20": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "The centre is «(0, 0)» and the major axis lies along the «x»-axis with «a = 3» and «c = 2».",
+        "ta": "மையம் «(0, 0)», நெட்டச்சு «x»-அச்சு; «a = 3», «c = 2».",
+        "math": [
+          "b^2 = a^2 - c^2 = 3^2 - 2^2 = 5 \\implies \\dfrac{x^2}{9} + \\dfrac{y^2}{5} = 1"
+        ],
+        "m": 2
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.21": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Use the focus-directrix definition «SP = e \\cdot PM» for a point «P(x, y)» on the ellipse.",
+        "ta": "நீள்வட்டத்தின் மீதான புள்ளி «P(x, y)»-க்கு «SP = e \\cdot PM» வரையறையைப் பயன்படுத்துக.",
+        "math": [
+          "\\begin{aligned} \\sqrt{(x - 2)^2 + (y - 3)^2} &= \\dfrac{1}{2}|x - 7| \\\\ 4\\bigl((x-2)^2 + (y-3)^2\\bigr) &= (x - 7)^2 \\\\ 3x^2 + 4y^2 - 2x - 24y + 3 &= 0 \\end{aligned}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Complete the squares to find «a» and «b», hence the lengths «2a» and «2b».",
+        "ta": "முழு வர்க்கமாக்கி «a, b» மதிப்புகளைக் கண்டு நெட்டச்சு «2a» மற்றும் குற்றச்சு «2b» காண்க.",
+        "math": [
+          "\\begin{aligned} 3\\left(x - \\dfrac{1}{3}\\right)^2 + 4(y - 3)^2 &= \\dfrac{100}{3} \\implies \\dfrac{\\left(x - \\frac{1}{3}\\right)^2}{\\frac{100}{9}} + \\dfrac{(y - 3)^2}{\\frac{25}{3}} = 1 \\\\ a = \\dfrac{10}{3},\\; b = \\dfrac{5}{\\sqrt{3}} &\\implies 2a = \\dfrac{20}{3},\\quad 2b = \\dfrac{10}{\\sqrt{3}} \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch5-example-5.22": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Complete the squares in «x» and «y» and divide by «144».",
+        "ta": "«x» மற்றும் «y»-ல் முழு வர்க்கமாக்கி «144»-ஆல் வகுக்க.",
+        "math": [
+          "\\begin{aligned} 4(x^2 + 10x + 25) + 36(y^2 - 8y + 16) &= -532 + 100 + 576 = 144 \\\\ \\dfrac{(x + 5)^2}{36} + \\dfrac{(y - 4)^2}{4} &= 1 \\end{aligned}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Here centre is «(-5, 4)», «a = 6», «b = 2» (major axis parallel to «x»-axis), and «c = \\sqrt{36 - 4} = 4\\sqrt{2}».",
+        "ta": "மையம் «(-5, 4)», «a = 6», «b = 2», «c = 4\\sqrt{2}».",
+        "math": [
+          "\\begin{aligned} \\text{Vertices: } & (-5 \\pm 6, 4) = (1, 4),\\; (-11, 4) \\\\ \\text{Foci: } & (-5 \\pm 4\\sqrt{2}, 4) \\\\ \\text{Major axis} &= 2a = 12,\\qquad \\text{Minor axis} = 2b = 4 \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch5-example-5.23": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Complete the squares in «x» and «y» and divide by «16».",
+        "ta": "«x, y»-இல் முழு வர்க்கமாக்கி «16»-ஆல் வகுக்க.",
+        "math": [
+          "4(x + 3)^2 + (y - 1)^2 = 16 \\implies \\dfrac{(x + 3)^2}{4} + \\dfrac{(y - 1)^2}{16} = 1"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Since «16 > 4», the major axis is vertical with «a = 4», «b = 2», and «c = \\sqrt{16 - 4} = 2\\sqrt{3}».",
+        "ta": "«16 > 4» என்பதால் நெட்டச்சு செங்குத்தாக அமையும்: «a = 4, b = 2, c = 2\\sqrt{3}».",
+        "math": [
+          "\\begin{aligned} \\text{Centre} &= (-3, 1) \\\\ \\text{Vertices} &= (-3, 1 \\pm 4) = (-3, 5),\\; (-3, -3) \\\\ \\text{Foci} &= (-3, 1 \\pm 2\\sqrt{3}) \\\\ \\text{Latus rectum} &= \\dfrac{2b^2}{a} = \\dfrac{2(4)}{4} = 2 \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.24": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Both vertices and foci lie on the «y»-axis symmetric about «(0, 0)», so the transverse axis is the «y»-axis with «a = 4», «c = 6».",
+        "ta": "குறுக்கச்சு «y»-அச்சு; «a = 4», «c = 6».",
+        "math": [
+          "b^2 = c^2 - a^2 = 36 - 16 = 20 \\implies \\dfrac{y^2}{16} - \\dfrac{x^2}{20} = 1"
+        ],
+        "m": 2
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.25": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Divide by «144» to get standard form «\\dfrac{x^2}{16} - \\dfrac{y^2}{9} = 1».",
+        "ta": "«144»-ஆல் வகுத்து திட்ட வடிவத்திற்கு மாற்றுக.",
+        "math": [
+          "\\dfrac{x^2}{16} - \\dfrac{y^2}{9} = 1 \\implies a = 4,\\; b = 3,\\; c = \\sqrt{16 + 9} = 5"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Since the «x^2» term is positive, the transverse axis is the «x»-axis.",
+        "ta": "«x^2» உறுப்பு நேர்மம் என்பதால் குறுக்கச்சு «x»-அச்சு ஆகும்.",
+        "math": [
+          "\\text{Vertices: } (\\pm 4, 0),\\qquad \\text{Foci: } (\\pm 5, 0)"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch5-example-5.26": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Complete the squares in «x» and «y» and divide by «275».",
+        "ta": "«x, y»-இல் முழு வர்க்கமாக்கி «275»-ஆல் வகுக்க.",
+        "math": [
+          "\\begin{aligned} 11(x^2 - 4x) - 25(y^2 - 2y) &= 256 \\\\ 11(x - 2)^2 - 25(y - 1)^2 &= 256 + 44 - 25 = 275 \\\\ \\dfrac{(x - 2)^2}{25} - \\dfrac{(y - 1)^2}{11} &= 1 \\end{aligned}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Read centre «(2, 1)», «a^2 = 25», «b^2 = 11», and compute «c» and «e».",
+        "ta": "மையம் «(2, 1)», «a^2 = 25, b^2 = 11»-லிருந்து «c» மற்றும் «e» காண்க.",
+        "math": [
+          "\\begin{aligned} c &= \\sqrt{25 + 11} = 6 \\\\ \\text{Foci: } & (2 \\pm 6, 1) = (8, 1),\\; (-4, 1) \\\\ e &= \\dfrac{c}{a} = \\dfrac{6}{5} \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.27": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "The length and width equal «2a = 36.18» and «2b = 9.12», so «a = 18.09» and «b = 4.56».",
+        "ta": "நீளம் «2a = 36.18», அகலம் «2b = 9.12» என்பதால் «a = 18.09», «b = 4.56».",
+        "math": [
+          "e = \\sqrt{1 - \\dfrac{b^2}{a^2}} = \\dfrac{\\sqrt{(18.09)^2 - (4.56)^2}}{18.09} \\approx 0.9677 \\approx 0.97"
+        ],
+        "m": 2
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.28": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Rewrite each in the form «Ax^2 + Cy^2 + Dx + Ey + F = 0» (here «B = 0») and compare «A» and «C».",
+        "ta": "ஒவ்வொன்றையும் «Ax^2 + Cy^2 + Dx + Ey + F = 0» வடிவில் எழுதி «A, C» குறிகளை ஒப்பிடுக.",
+        "math": [
+          "\\begin{aligned} \\text{(1) } & 4x^2 + 16y^2 - 64 = 0 \\quad (A=4, C=16,\\; A \\neq C,\\; AC > 0) \\implies \\text{Ellipse} \\\\ \\text{(2) } & x^2 + y^2 + 4x + y - 4 = 0 \\quad (A = C = 1,\\; r^2 > 0) \\implies \\text{Circle} \\\\ \\text{(3) } & x^2 - x - 2y - 3 = 0 \\quad (A=1, C=0) \\implies \\text{Parabola} \\\\ \\text{(4) } & 4x^2 - 9y^2 - 16x + 18y - 29 = 0 \\quad (AC = -36 < 0) \\implies \\text{Hyperbola} \\end{aligned}"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch5-example-5.29": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Complete the square to get «(x + 3)^2 = -4(y - 1)». Using «X = x + 3», «Y = y - 1», we have «X^2 = -4Y» and «(X_1, Y_1) = (4, -4)».",
+        "ta": "முழு வர்க்கமாக்கி «(x + 3)^2 = -4(y - 1)» பெறவும். «X = x + 3, Y = y - 1» எனில் «(X_1, Y_1) = (4, -4)».",
+        "math": [
+          "\\begin{aligned} \\text{Tangent: } & X X_1 = -2(Y + Y_1) \\implies 4(x + 3) = -2(y - 1 - 4) \\\\ & 2x + 6 = -y + 5 \\implies 2x + y + 1 = 0 \\end{aligned}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "The tangent has slope «-2», so the normal has perpendicular slope «\\dfrac{1}{2}» through «(1, -3)».",
+        "ta": "தொடுகோட்டின் சாய்வு «-2» என்பதால் செங்கோட்டின் சாய்வு «\\dfrac{1}{2}».",
+        "math": [
+          "\\text{Normal: } y + 3 = \\dfrac{1}{2}(x - 1) \\implies x - 2y - 7 = 0"
+        ],
+        "m": 2
+      }
+    ],
+    "historical": {
+      "session": "March 2024",
+      "question": "32",
+      "marks": 3
+    }
+  },
+  "g12-ch5-example-5.30": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Rewrite as «\\dfrac{x^2}{32} + \\dfrac{y^2}{8} = 1», so «a = 4\\sqrt{2}» and «b = 2\\sqrt{2}». At «\\theta = \\dfrac{\\pi}{4}», the point is «(a\\cos\\theta, b\\sin\\theta) = (4, 2)».",
+        "ta": "«\\dfrac{x^2}{32} + \\dfrac{y^2}{8} = 1» என்பதால் «a = 4\\sqrt{2}, b = 2\\sqrt{2}»; «\\theta = \\dfrac{\\pi}{4}»-இல் புள்ளி «(4, 2)».",
+        "math": [
+          "\\begin{aligned} \\text{Tangent: } & \\dfrac{x\\cos\\frac{\\pi}{4}}{4\\sqrt{2}} + \\dfrac{y\\sin\\frac{\\pi}{4}}{2\\sqrt{2}} = 1 \\implies \\dfrac{x}{8} + \\dfrac{y}{4} = 1 \\implies x + 2y - 8 = 0 \\\\ \\text{Normal: } & \\dfrac{4\\sqrt{2}\\,x}{\\cos\\frac{\\pi}{4}} - \\dfrac{2\\sqrt{2}\\,y}{\\sin\\frac{\\pi}{4}} = 32 - 8 \\implies 8x - 4y = 24 \\implies 2x - y - 6 = 0 \\end{aligned}"
+        ],
+        "m": 2
+      }
+    ]
+  },
+  "g12-ch5-example-5.31": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Centre the truck in the opening as shown, with the road midpoint at «(0, 0)». Then «a = 6» and «b = 3», so the arch satisfies «\\dfrac{x^2}{36} + \\dfrac{y^2}{9} = 1» («y \\ge 0»).",
+        "ta": "படத்தில் உள்ளபடி வாகனத்தை வளைவின் நடுவில் வைத்து, சாலையின் நடுப்புள்ளியை «(0, 0)» என்க. «a = 6, b = 3» என்பதால் «\\dfrac{x^2}{36} + \\dfrac{y^2}{9} = 1».",
+        "math": [
+          "\\text{At } x = 1.5 = \\dfrac{3}{2}:\\quad \\dfrac{(3/2)^2}{36} + \\dfrac{y^2}{9} = 1 \\implies y^2 = 9\\left(1 - \\dfrac{1}{16}\\right) = \\dfrac{135}{16}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Take the positive root and compare with the truck's height «2.7\\text{ m}».",
+        "ta": "நேர்ம வர்க்கமூலம் எடுத்து «2.7\\text{ மீ}» உடன் ஒப்பிடுக.",
+        "math": [
+          "y = \\dfrac{\\sqrt{135}}{4} \\approx \\dfrac{11.62}{4} \\approx 2.90\\text{ m} > 2.7\\text{ m}"
+        ],
+        "m": 4
+      }
+    ],
+    "figureRequired": true,
+    "historical": {
+      "session": "June 2025",
+      "question": "45B",
+      "marks": 5
+    }
+  },
+  "g12-ch5-example-5.32": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "With semi-major axis «a» and focal distance «c» from the centre, the aphelion is «a + c» and perihelion is «a - c».",
+        "ta": "பெருமத் தொலைவு «a + c» மற்றும் சிறுமத் தொலைவு «a - c» ஆகும்.",
+        "math": [
+          "\\begin{aligned} a + c &= 152 \\times 10^6 \\\\ a - c &= 94.5 \\times 10^6 \\\\ \\text{Subtracting: } 2c &= (152 - 94.5) \\times 10^6 = 57.5 \\times 10^6\\text{ km} = 575 \\times 10^5\\text{ km} \\end{aligned}"
+        ],
+        "m": 3
+      }
+    ],
+    "figureRequired": true,
+    "historical": {
+      "session": "March 2023",
+      "question": "32",
+      "marks": 3
+    }
+  },
+  "g12-ch5-example-5.33": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Take the highest point (vertex) as «(0, 0)» with the parabola opening downward: «x^2 = -4ay». The base endpoints are «(\\pm 20, -15)».",
+        "ta": "உச்சியை முனை «(0, 0)» ஆகவும் கீழ்நோக்கித் திறந்த பரவளையம் «x^2 = -4ay» எனவும் கொள்க. அடிப்புள்ளிகள் «(\\pm 20, -15)».",
+        "math": [
+          "20^2 = -4a(-15) \\implies 4a = \\dfrac{400}{15} = \\dfrac{80}{3} \\implies x^2 = -\\dfrac{80}{3}y \\implies 3x^2 = -80y"
+        ],
+        "m": 2
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.34": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Model the cross-section as «y^2 = 4ax» with «a = 2», giving «y^2 = 8x».",
+        "ta": "குறுக்குவெட்டுப் பரவளையம் «y^2 = 4ax»-இல் «a = 2» எனப் பிரதியிட «y^2 = 8x».",
+        "math": [
+          "x = 3 \\implies y^2 = 8(3) = 24 \\implies y = \\pm 2\\sqrt{6}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "The total width across the dish at «x = 3» is «2|y|».",
+        "ta": "«x = 3»-இல் மொத்த அகலம் «2|y|».",
+        "math": [
+          "\\text{Width} = 2(2\\sqrt{6}) = 4\\sqrt{6}\\text{ m}"
+        ],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.35": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Rewrite «y = \\dfrac{1}{32}x^2» in standard form «x^2 = 4ay».",
+        "ta": "சமன்பாட்டைத் திட்ட வடிவம் «x^2 = 4ay»-க்கு மாற்றுக.",
+        "math": [
+          "x^2 = 32y = 4(8)y \\implies a = 8"
+        ],
+        "m": 2
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.36": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Place the vertex at «(0, 0)» opening right: «y^2 = 4ax». At depth «30\\text{ cm}» and half-width «20\\text{ cm}», the point «(30, 20)» lies on the parabola.",
+        "ta": "முனை «(0, 0)», வலப்புறம் திறந்தது: «y^2 = 4ax». «(30, 20)» புள்ளியைப் பிரதியிடுக.",
+        "math": [
+          "20^2 = 4a(30) \\implies 4a = \\dfrac{400}{30} = \\dfrac{40}{3} \\implies y^2 = \\dfrac{40}{3}x"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Find the focal distance «a» for the bulb placement.",
+        "ta": "மின்விளக்கு வைக்க வேண்டிய குவியத் தொலைவு «a» காண்க.",
+        "math": [
+          "a = \\dfrac{1}{4}\\left(\\dfrac{40}{3}\\right) = \\dfrac{10}{3}\\text{ cm}"
+        ],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.37": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Find the right focus of the ellipse «\\dfrac{x^2}{16} + \\dfrac{y^2}{9} = 1».",
+        "ta": "நீள்வட்டத்தின் வலது குவியத்தைக் காண்க.",
+        "math": [
+          "a^2 = 16,\\; b^2 = 9 \\implies c = \\sqrt{16 - 9} = \\sqrt{7} \\implies \\text{Right focus } = (\\sqrt{7}, 0)"
+        ],
+        "m": 1
+      },
+      {
+        "en": "For the parabola with vertex «(0, 0)» opening right and focus «(\\sqrt{7}, 0)», we have «a_{\\text{par}} = \\sqrt{7}».",
+        "ta": "முனை «(0, 0)», குவியம் «(\\sqrt{7}, 0)» கொண்ட பரவளையத்திற்கு «a_{\\text{par}} = \\sqrt{7}».",
+        "math": [
+          "y^2 = 4\\sqrt{7}\\,x"
+        ],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.38": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "The length «2a = 34\\text{ m}» gives «a = 17\\text{ m}», and the ceiling height gives «b = 8\\text{ m}».",
+        "ta": "நீளம் «2a = 34\\text{ மீ} \\implies a = 17\\text{ மீ}» மற்றும் உயரம் «b = 8\\text{ மீ}».",
+        "math": [
+          "c = \\sqrt{a^2 - b^2} = \\sqrt{17^2 - 8^2} = \\sqrt{289 - 64} = \\sqrt{225} = 15\\text{ m}"
+        ],
+        "m": 2
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.39": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Read «a^2 = 484» and «b^2 = 64» from the ellipse equation and compute «c».",
+        "ta": "நீள்வட்டச் சமன்பாட்டிலிருந்து «a^2 = 484, b^2 = 64» என எடுத்து «c» காண்க.",
+        "math": [
+          "c^2 = a^2 - b^2 = 484 - 64 = 420 \\implies c = \\sqrt{420} \\approx 20.49\\text{ cm} \\approx 20.5\\text{ cm}"
+        ],
+        "m": 2
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.40": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "The foci are «A(0, 0)» and «B(0, 600)», so the centre is «(0, 300)» with «2c = 600 \\implies c = 300» and vertical transverse axis.",
+        "ta": "குவியங்கள் «A(0, 0)» மற்றும் «B(0, 600)» என்பதால் மையம் «(0, 300)», «c = 300».",
+        "math": [
+          "\\dfrac{(y - 300)^2}{a^2} - \\dfrac{x^2}{b^2} = 1"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Since «PA - PB = 200», we have «2a = 200 \\implies a = 100» (so «a^2 = 10000»), and «b^2 = c^2 - a^2».",
+        "ta": "«PA - PB = 200 = 2a \\implies a = 100», «b^2 = c^2 - a^2».",
+        "math": [
+          "b^2 = 300^2 - 100^2 = 90000 - 10000 = 80000 \\implies \\dfrac{(y - 300)^2}{10000} - \\dfrac{x^2}{80000} = 1"
+        ],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch5-example-5.41": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Find the distance between the two foci «F_1» and «F_2» to determine «c».",
+        "ta": "இரு குவியங்கள் «F_1, F_2» இடையேயான தொலைவிலிருந்து «c» காண்க.",
+        "math": [
+          "F_1 F_2 = 14 - 2 = 12\\text{ m} \\implies 2c = 12 \\implies c = 6"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Since the hyperbola's vertex «V_2» is «1\\text{ m}» below «F_1(0, 6)», we have «a = 6 - 1 = 5», and «b^2 = c^2 - a^2».",
+        "ta": "அதிபரவளைய முனை «V_2» என்பது «F_1(0, 6)»-க்கு «1\\text{ மீ}» கீழே உள்ளதால் «a = 6 - 1 = 5».",
+        "math": [
+          "b^2 = 6^2 - 5^2 = 36 - 25 = 11 \\implies \\dfrac{y^2}{25} - \\dfrac{x^2}{11} = 1"
+        ],
+        "m": 1
+      }
+    ],
+    "figureRequired": true
+  },
+  "g12-ch10-example-10.1": {
+    "diagram": null,
+    "planEn": "Find the highest derivative in each case. Read its degree only after writing the equation as a polynomial in derivatives.",
+    "checkEn": "The power on a lower-order derivative does not determine the degree. «\\operatorname{ord}\\bigl(y^{(4)}\\bigr)=4».",
+    "planTa": "ஒவ்வொரு சமன்பாட்டிலும் மிக உயர்ந்த வரிசை வகைக்கெழுவைக் காண்க. வகைக்கெழுக்களில் பல்லுறுப்புக்கோவையாக எழுதிய பிறகே அதன் படியைக் காண்க.",
+    "checkTa": "குறைந்த வரிசை வகைக்கெழுவின் அடுக்கு படியை நிர்ணயிப்பதில்லை. «\\operatorname{ord}\\bigl(y^{(4)}\\bigr)=4».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The first case has a first derivative of degree one.",
+        "ta": "முதல் சமன்பாட்டில் முதல் வரிசை வகைக்கெழு ஒன்றாம் படியில் உள்ளது.",
+        "math": [
+          "y'=x+y+5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The fourth derivative determines the order. Its cube determines the degree.",
+        "ta": "நான்காம் வரிசை வகைக்கெழு வரிசையைத் தருகிறது. அதன் மூன்றாம் அடுக்கு படியைத் தருகிறது.",
+        "math": [
+          "\\left(y^{(4)}\\right)^3+4(y')^7+6y=5\\cos 3x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The third equation includes the logarithm of the second derivative. Its degree is undefined.",
+        "ta": "மூன்றாம் சமன்பாட்டில் இரண்டாம் வரிசை வகைக்கெழுவின் மடக்கை உள்ளது. அதன் படி வரையறுக்கப்படவில்லை.",
+        "math": [
+          "y''+3(y')^2=x^2\\log(y''),\\quad y''>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Square the fourth equation to read the degree. Keep the original positive sign of the second derivative.",
+        "ta": "நான்காம் சமன்பாட்டை வர்க்கப்படுத்திப் படியைக் காண்க. இரண்டாம் வரிசை வகைக்கெழுவின் மூல மிகைக் குறியைப் பாதுகாக்கவும்.",
+        "math": [
+          "9(y'')^2=\\bigl(4+(y')^2\\bigr)^3",
+          "y''>0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the last equation along a differentiable graph. The first derivative appears to the first power.",
+        "ta": "கடைசிச் சமன்பாட்டை வகையிடத்தக்க வரைபடத்தில் எழுதுக. முதல் வகைக்கெழு ஒன்றாம் அடுக்கில் உள்ளது.",
+        "math": [
+          "y'+xy-\\cos x=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.2": {
+    "diagram": null,
+    "figureRequired": true,
+    "historical": {
+      "session": "March 2024",
+      "question": "24",
+      "marks": 2
+    },
+    "planEn": "Represent a nonvertical line by its constant slope. Eliminate that slope by differentiation.",
+    "checkEn": "Along the vertical line through the origin, both terms of the differential form vanish. «x=0,\\quad dx=0».",
+    "planTa": "செங்குத்தல்லாத கோட்டை அதன் மாறாத சாய்வால் குறிக்கவும். வகையிடுவதன் மூலம் சாய்வை நீக்கவும்.",
+    "checkTa": "ஆதிப்புள்ளி வழியே செல்லும் செங்குத்துக் கோட்டில் வகையீட்டு வடிவின் இரு உறுப்புகளும் பூச்சியமாகின்றன. «x=0,\\quad dx=0».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the equation of a line through the origin. Its derivative equals its slope.",
+        "ta": "ஆதிப்புள்ளி வழியாகச் செல்லும் கோட்டின் சமன்பாட்டை வகையிடுக. அதன் வகைக்கெழு சாய்வுக்குச் சமம்.",
+        "math": [
+          "y=mx,\\quad y'=m"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute for the slope and write the differential form, which also covers the vertical line.",
+        "ta": "சாய்வுக்குப் பிரதியிட்டு வகையீட்டு வடிவில் எழுதுக. இந்த வடிவம் செங்குத்துக் கோட்டிற்கும் பொருந்தும்.",
+        "math": [
+          "y=xy',\\quad x\\,dy-y\\,dx=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.3": {
+    "diagram": null,
+    "historical": {
+      "session": "June 2025",
+      "question": "28",
+      "marks": 2
+    },
+    "planEn": "Hold both parameters constant while differentiating. Compare the second derivative with the given function.",
+    "checkEn": "The two parameters correspond to the initial value and the initial slope. «y(0)=A,\\quad y'(0)=B».",
+    "planTa": "வகையிடும்போது இரு அளவுருக்களையும் மாறாமல் வைத்துக்கொள்ளவும். இரண்டாம் வகைக்கெழுவைக் கொடுத்த சார்புடன் ஒப்பிடவும்.",
+    "checkTa": "இரு அளவுருக்களும் தொடக்க மதிப்புக்கும் தொடக்கச் சாய்வுக்கும் உரியவை. «y(0)=A,\\quad y'(0)=B».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the sine and cosine terms once.",
+        "ta": "சைன், கொசைன் உறுப்புகளை ஒருமுறை வகையிடுக.",
+        "math": [
+          "y'=-A\\sin x+B\\cos x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate once more and substitute the original function to eliminate both parameters.",
+        "ta": "மீண்டும் வகையிட்டு மூலச் சார்பைப் பிரதியிட்டு இரு அளவுருக்களையும் நீக்குக.",
+        "math": [
+          "y''=-A\\cos x-B\\sin x",
+          "y''+y=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.4": {
+    "diagram": null,
+    "planEn": "Use the perpendicular bisector of the two distinct points to locate the centre. Keep the given point coordinates fixed while eliminating the height of the centre.",
+    "checkEn": "The elimination did not divide by the vertical coordinate or by the derivative. «x^2+y^2-a^2=2by».",
+    "planTa": "கொடுத்த இரு வெவ்வேறு புள்ளிகளின் மையக்குத்துக்கோட்டைப் பயன்படுத்தி மையத்தின் இடத்தைக் காண்க. மையத்தின் உயரத்தை நீக்கும்போது கொடுத்த புள்ளிகளின் ஆயங்களை மாறாமல் வைத்துக்கொள்ளவும்.",
+    "checkTa": "நீக்கும்போது செங்குத்து ஆயத்தாலோ வகைக்கெழுவாலோ வகுக்கவில்லை. «x^2+y^2-a^2=2by».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the circle whose centre lies on the vertical axis. Expand the square.",
+        "ta": "செங்குத்து அச்சில் மையம் கொண்ட வட்டத்தின் சமன்பாட்டை எழுதி வர்க்கத்தை விரியுங்கள்.",
+        "math": [
+          "x^2+(y-b)^2=a^2+b^2",
+          "x^2+y^2-a^2=2by"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate with the height of the centre fixed.",
+        "ta": "மையத்தின் உயரத்தை மாறிலியாகக் கொண்டு வகையிடுக.",
+        "math": [
+          "x+yy'=by'"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply the two equations so their terms containing the unknown height are equal. Subtract and simplify.",
+        "ta": "தெரியாத உயரமுள்ள உறுப்புகள் சமமாகுமாறு இரு சமன்பாடுகளையும் பெருக்குக. கழித்துச் சுருக்குக.",
+        "math": [
+          "(x^2+y^2-a^2)y'=2y(x+yy')",
+          "(x^2-y^2-a^2)y'-2xy=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.5": {
+    "diagram": null,
+    "planEn": "Differentiate the parabola with its parameter held fixed. Combine the resulting equality with the original equation.",
+    "checkEn": "The degenerate zero graph also satisfies the final equation. A nondegenerate branch has a vertical tangent at the vertex. «y\\equiv0».",
+    "planTa": "அளவுருவை மாறாமல் வைத்துப் பரவளையத்தை வகையிடுக. கிடைத்த சமன்பாட்டை மூலச் சமன்பாட்டுடன் சேர்த்துப் பயன்படுத்துக.",
+    "checkTa": "சிதைவுற்ற பூச்சிய வரைபடமும் இறுதிச் சமன்பாட்டை நிறைவு செய்கிறது. சிதைவுறாத கிளைக்கு முனையில் செங்குத்துத் தொடுகோடு உள்ளது. «y\\equiv0».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the square of the vertical coordinate using the chain rule.",
+        "ta": "செங்குத்து ஆயத்தின் வர்க்கத்தைச் சங்கிலி விதியால் வகையிடுக.",
+        "math": [
+          "2yy'=4a"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply the differentiated equation by the horizontal coordinate. Use the original equation to eliminate the parameter.",
+        "ta": "வகையிட்ட சமன்பாட்டைக் கிடைமட்ட ஆயத்தால் பெருக்குக. மூலச் சமன்பாட்டைப் பயன்படுத்தி அளவுருவை நீக்குக.",
+        "math": [
+          "2xyy'=y^2",
+          "2xy'-y=0\\quad (y\\ne0)"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.6": {
+    "diagram": null,
+    "planEn": "Write the standard ellipse with the major axis horizontal. Let two constants stand for the reciprocal squares of its semiaxes.",
+    "checkEn": "The derivation applies where the ellipse is a twice differentiable graph. The standard form has two positive semiaxes. «v>0».",
+    "planTa": "பேரச்சு கிடைமட்டமாக உள்ள நீள்வட்டத்தின் திட்டச் சமன்பாட்டை எழுதுக. இரு அரை அச்சுகளின் வர்க்கங்களின் பெருக்கல் நேர்மாறுகளை இரு மாறிலிகளாகக் கொள்க.",
+    "checkTa": "நீள்வட்டத்தை இருமுறை வகையிடத்தக்க வரைபடமாக எழுத முடியும் இடங்களில் இம்முறை பொருந்தும். திட்ட வடிவில் இரு அரை அச்சுகளும் மிகையானவை. «v>0».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Name the two constants. The horizontal semiaxis is longer.",
+        "ta": "இரு மாறிலிகளையும் குறிக்கவும். கிடைமட்ட அரை அச்சு அதிக நீளம் உடையது.",
+        "math": [
+          "ux^2+vy^2=1,\\quad u=\\frac1{a^2},\\quad v=\\frac1{b^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate twice and divide each resulting equation by two.",
+        "ta": "இருமுறை வகையிட்டு கிடைக்கும் ஒவ்வொரு சமன்பாட்டையும் இரண்டால் வகுக்கவும்.",
+        "math": [
+          "ux+vyy'=0",
+          "u+v\\bigl((y')^2+yy''\\bigr)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply the second equality by the horizontal coordinate and subtract the first. Divide by the positive reciprocal square.",
+        "ta": "இரண்டாம் சமன்பாட்டைக் கிடைமட்ட ஆயத்தால் பெருக்கி முதல் சமன்பாட்டைக் கழிக்கவும். மிகையான வர்க்க நேர்மாறால் வகுக்கவும்.",
+        "math": [
+          "xyy''+x(y')^2-yy'=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.7": {
+    "diagram": null,
+    "planEn": "Treat the radius as constant and use implicit differentiation on a regular arc of the circle.",
+    "checkEn": "The upper and lower branches have the required derivative on these intervals «y=\\pm\\sqrt{r^2-x^2}\\qquad (x^2<r^2)».",
+    "planTa": "ஆரத்தை மாறிலியாகக் கொண்டு, வட்டத்தின் வகையிடத்தக்க வளைவில் உட்படு வகையிடலைப் பயன்படுத்துக.",
+    "checkTa": "மேல் மற்றும் கீழ் கிளைகளுக்கு இவ்விடைவெளிகளில் தேவையான வகைக்கெழு கிடைக்கிறது «y=\\pm\\sqrt{r^2-x^2}\\qquad (x^2<r^2)».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate both squares with respect to x. The chain rule supplies the factor multiplying the derivative of y.",
+        "ta": "இரு வர்க்க உறுப்புகளையும் x-ஐப் பொறுத்து வகையிடுக. சங்கிலி விதி y-ன் வகைக்கெழுவைப் பெருக்கும் காரணியைத் தருகிறது.",
+        "math": [
+          "2x+2yy^{\\prime}=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "On a regular arc, y is nonzero. Divide to recover the differential equation.",
+        "ta": "வகையிடத்தக்க வளைவில் y பூச்சியமற்றது. வகுத்துக் கொடுக்கப்பட்ட வகைக்கெழுச் சமன்பாட்டைப் பெறுக.",
+        "math": [
+          "y^{\\prime}=-\\dfrac{x}{y}\\qquad (y\\ne0)"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.8": {
+    "diagram": null,
+    "planEn": "Hold the nonzero slope parameter fixed while differentiating. Substitute the derivative and the original function into the equation.",
+    "checkEn": "The original equation contains a reciprocal of the derivative. The assumption on the slope ensures that reciprocal is defined for every real x.",
+    "planTa": "பூச்சியமற்ற சாய்வு மாறிலியை மாறாமல் வைத்து வகையிடுக. வகைக்கெழுவையும் கொடுக்கப்பட்ட சார்பையும் சமன்பாட்டில் பிரதியிடுக.",
+    "checkTa": "மூலச் சமன்பாட்டில் வகைக்கெழுவின் தலைகீழி உள்ளது. சாய்வு பூச்சியமற்றது என்பதால் ஒவ்வொரு மெய் x-க்கும் அந்தத் தலைகீழி வரையறுக்கப்படுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The constant term differentiates to zero. The derivative equals the nonzero slope.",
+        "ta": "மாறிலி உறுப்பின் வகைக்கெழு பூச்சியம். சார்பின் வகைக்கெழு பூச்சியமற்ற சாய்வுக்குச் சமம்.",
+        "math": [
+          "y=mx+\\frac7m,\\qquad y'=m\\ne0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The terms cancel after substitution. The equation holds for each allowed slope.",
+        "ta": "பிரதியிடும்போது உறுப்புகள் நீங்குகின்றன. அனுமதிக்கப்பட்ட ஒவ்வொரு சாய்வுக்கும் சமன்பாடு நிறைவுறுகிறது.",
+        "math": [
+          "\\begin{aligned}xy'+\\frac7{y'}-y&=xm+\\frac7m-\\left(mx+\\frac7m\\right)\\\\&=0\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.9": {
+    "diagram": null,
+    "planEn": "Differentiate the polynomial and exponential portions, then group like contributions in the original residual.",
+    "checkEn": "The substitution holds for every real x and every constant C «y^{\\prime}+2xy-4x^3=0».",
+    "planTa": "பல்லுறுப்புக்கோவை மற்றும் அடுக்குக்குறிப் பகுதிகளை வகையிட்டு, கொடுக்கப்பட்ட சமன்பாட்டின் இடப்பக்கத்தில் ஒத்த உறுப்புகளைத் தொகுக்கவும்.",
+    "checkTa": "அனைத்து மெய் x மதிப்புகளுக்கும் எந்த மாறிலி C-க்கும் இப்பதிலீடு பொருந்துகிறது «y^{\\prime}+2xy-4x^3=0».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the chain rule to the exponential. The integration constant stays fixed.",
+        "ta": "அடுக்குக்குறிச் சார்புக்குச் சங்கிலி விதியைப் பயன்படுத்துக. தொகையீட்டு மாறிலி மாறாது.",
+        "math": [
+          "y^{\\prime}=4x-2xCe^{-x^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute into the residual. The polynomial contributions and the exponential contributions each cancel.",
+        "ta": "இடப்பக்கத்தில் பிரதியிடுக. பல்லுறுப்புக்கோவை உறுப்புகளும் அடுக்குக்குறி உறுப்புகளும் தனித்தனியே நீங்குகின்றன.",
+        "math": [
+          "4x+4x(x^2-1)-4x^3=0",
+          "-2xCe^{-x^2}+2xCe^{-x^2}=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.10": {
+    "diagram": null,
+    "planEn": "Work on the stated positive x domain. Multiplying the first derivative by x removes the factor from differentiating the logarithm.",
+    "checkEn": "The logarithm and all differentiation steps are valid throughout the stated domain «x>0».",
+    "planTa": "கொடுக்கப்பட்ட மிகை x சார்பகத்தில் செயல்படுக. முதல் வகைக்கெழுவை x-ஆல் பெருக்கினால் மடக்கையை வகையிட்டதால் வந்த காரணி நீங்கும்.",
+    "checkTa": "கொடுத்த சார்பகம் முழுவதிலும் மடக்கையும் வகையிடல் படிகளும் வரையறுக்கப்பட்டுள்ளன «x>0».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the trigonometric functions and simplify the product of x with the first derivative.",
+        "ta": "முக்கோணவியல் சார்புகளை வகையிட்டு x-உம் முதல் வகைக்கெழுவும் கொண்ட பெருக்கலைச் சுருக்குக.",
+        "math": [
+          "xy^{\\prime}=-a\\sin(\\log x)+b\\cos(\\log x)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate that product once more. The differentiated sine and cosine reproduce the negative of y after multiplication by x.",
+        "ta": "அப்பெருக்கலை மீண்டும் வகையிடுக. சைன், கொசைன் வகைக்கெழுக்களை x-ஆல் பெருக்கினால் y-ன் எதிர்மம் கிடைக்கிறது.",
+        "math": [
+          "x(xy^{\\prime})^{\\prime}=-y",
+          "x^2y^{\\prime\\prime}+xy^{\\prime}+y=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.11": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2026",
+      "question": "29",
+      "marks": 2
+    },
+    "planEn": "Both quadratic denominators are positive. Separate and retain the difference of inverse tangents to include every branch.",
+    "checkEn": "The inverse-tangent form keeps the branch that would be lost on dividing by the cosine of the constant «\\cos C=0\\;\\Longrightarrow\\;1+xy=0».",
+    "planTa": "இரு இருபடி பகுதிகளும் மிகையானவை. மாறிகளைப் பிரித்து, அனைத்துக் கிளைகளும் இடம்பெற நேர்மாறு டேன்ஜென்ட்களின் வேறுபாட்டைத் தக்கவைத்துக்கொள்ளவும்.",
+    "checkTa": "மாறிலியின் கொசைனால் வகுத்தால் விடுபடும் கிளையும் நேர்மாறு டேன்ஜென்ட் வடிவில் இடம்பெறுகிறது «\\cos C=0\\;\\Longrightarrow\\;1+xy=0».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Divide by both positive factors to put the variables on opposite sides.",
+        "ta": "இரு மிகைக் காரணிகளாலும் வகுத்து மாறிகளை வெவ்வேறு பக்கங்களில் பிரிக்கவும்.",
+        "math": [
+          "\\dfrac{dy}{1+y^2}=\\dfrac{dx}{1+x^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate. The inverse-tangent difference stays constant on each connected solution interval.",
+        "ta": "தொகையிடுக. ஒவ்வொரு இணைந்த தீர்வு இடைவெளியிலும் நேர்மாறு டேன்ஜென்ட்களின் வேறுபாடு மாறிலி.",
+        "math": [
+          "\\tan^{-1}y-\\tan^{-1}x=C",
+          "\\cos C\\,(y-x)=\\sin C\\,(1+xy)"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.12": {
+    "diagram": null,
+    "planEn": "Start on the interval containing the initial point. Use separation and apply the initial value to fix the constant.",
+    "checkEn": "At the starting point the positive cube root recovers the specified value «\\sqrt[3]{4(1+1^3)}=2».",
+    "planTa": "தொடக்கப் புள்ளி அமைந்த இடைவெளியில் தொடங்குக. மாறிகளைப் பிரித்து, தொடக்க மதிப்பால் மாறிலியை நிர்ணயிக்கவும்.",
+    "checkTa": "தொடக்கப் புள்ளியில் மிகை முப்படி மூலம் கொடுத்த மதிப்பைத் தருகிறது «\\sqrt[3]{4(1+1^3)}=2».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Near the initial point both divisors are positive. Separate the variables there.",
+        "ta": "தொடக்கப் புள்ளிக்கு அருகில் இரு வகுப்பிகளும் மிகையானவை. அங்கு மாறிகளைப் பிரிக்கவும்.",
+        "math": [
+          "\\dfrac{dy}{y}=\\dfrac{x^2}{1+x^3}\\,dx"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the derivative of the cubic denominator to integrate. Exponentiate the resulting equality.",
+        "ta": "முப்படி பகுதியின் வகைக்கெழுவைப் பயன்படுத்தித் தொகையிடுக. கிடைத்த சமன்பாட்டை அடுக்குக்குறி வடிவுக்கு மாற்றுக.",
+        "math": [
+          "\\log y-\\dfrac13\\log(1+x^3)=C_1",
+          "y^3=C(1+x^3)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the initial value. The positive solution continues throughout the interval containing x=1.",
+        "ta": "தொடக்க மதிப்பைப் பயன்படுத்துக. x=1 அமைந்த இடைவெளி முழுவதிலும் மிகைத் தீர்வு தொடர்கிறது.",
+        "math": [
+          "8=2C\\;\\Longrightarrow\\;C=4",
+          "y^3=4(1+x^3),\\qquad x>-1"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.13": {
+    "diagram": null,
+    "planEn": "Substitute the angle as a new variable. Check where its derivative is zero before dividing.",
+    "checkEn": "Implicit differentiation verifies the nonconstant-angle branch in the original equation «\\sec^2z\\,z^{\\prime}=1\\;\\Longrightarrow\\;y^{\\prime}=\\sin^2z».",
+    "planTa": "கோணத்திற்குப் புதிய மாறியைப் பிரதியிடுக. வகுப்பதற்கு முன் அதன் வகைக்கெழு பூச்சியமாகும் நிலையைச் சரிபார்க்கவும்.",
+    "checkTa": "உட்படு வகையிடல் மாறும் கோணக் கிளை கொடுத்த சமன்பாட்டை நிறைவு செய்வதைச் சரிபார்க்கிறது «\\sec^2z\\,z^{\\prime}=1\\;\\Longrightarrow\\;y^{\\prime}=\\sin^2z».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the chain rule to the new variable and simplify using the Pythagorean identity.",
+        "ta": "புதிய மாறிக்குச் சங்கிலி விதியைப் பயன்படுத்திப் பித்தாகரஸ் முற்றொருமையால் சுருக்குக.",
+        "math": [
+          "z=x-y+1,\\qquad z^{\\prime}=1-y^{\\prime}=\\cos^2z"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "First retain the constant-angle solutions. Each corresponding straight line has derivative one.",
+        "ta": "முதலில் மாறாக் கோணத் தீர்வுகளைத் தக்கவைக்கவும். அவற்றுக்குரிய ஒவ்வொரு நேர்க்கோட்டின் வகைக்கெழுவும் ஒன்று.",
+        "math": [
+          "z=\\left(k+\\dfrac12\\right)\\pi,\\qquad k\\in\\mathbb Z",
+          "y=x+1-\\left(k+\\dfrac12\\right)\\pi"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "On every other solution interval divide by the squared cosine, integrate and substitute back.",
+        "ta": "மற்ற ஒவ்வொரு தீர்வு இடைவெளியிலும் கொசைனின் வர்க்கத்தால் வகுத்துத் தொகையிட்டு மாறியை மீண்டும் பிரதியிடுக.",
+        "math": [
+          "\\sec^2z\\,dz=dx\\quad(\\cos z\\ne0)",
+          "\\tan(x-y+1)=x+C"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.14": {
+    "diagram": null,
+    "planEn": "Use the radicand as a new variable. Take its nonnegative square root when separating and integrating.",
+    "checkEn": "The radicand is strictly positive inside the interval. Its zero can occur only at the left endpoint «z^{\\prime}=4+2\\sqrt z\\ge4».",
+    "planTa": "வர்க்கமூலத்தின் உட்பகுதியைப் புதிய மாறியாக எடுத்துக்கொள்ளவும். மாறிகளைப் பிரித்துத் தொகையிடும்போது அதன் குறையற்ற வர்க்கமூலத்தையே பயன்படுத்துக.",
+    "checkTa": "இடைவெளியின் உட்பகுதியில் வர்க்கமூலத்தின் உட்பகுதி மிகையானது. இடது முனையில் மட்டுமே அது பூச்சியமாக முடியும் «z^{\\prime}=4+2\\sqrt z\\ge4».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the radicand and substitute the given derivative.",
+        "ta": "வர்க்கமூலத்தின் உட்பகுதியை வகையிட்டு, கொடுத்த வகைக்கெழுவைப் பிரதியிடுக.",
+        "math": [
+          "z=4x+2y-1,\\qquad z^{\\prime}=4+2\\sqrt z"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set u equal to the nonnegative square root. Separate and integrate the resulting rational expression.",
+        "ta": "u-ஐக் குறையற்ற வர்க்கமூலமாகக் கொள்க. மாறிகளைப் பிரித்துக் கிடைக்கும் விகிதமுறு கோவையைத் தொகையிடுக.",
+        "math": [
+          "u=\\sqrt z,\\qquad \\dfrac{dz}{4+2\\sqrt z}=\\dfrac{u}{u+2}\\,du",
+          "u-2\\log(u+2)=x+C"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the nonnegative square root of the original radicand to recover the solution in x and y.",
+        "ta": "கொடுத்த வர்க்கமூலத்தை மீண்டும் பிரதியிட்டு x மற்றும் y ஆகியவற்றின் தீர்வைப் பெறுக.",
+        "math": [
+          "\\sqrt{4x+2y-1}-2\\log\\!\\left(\\sqrt{4x+2y-1}+2\\right)=x+C"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.15": {
+    "diagram": null,
+    "planEn": "Use the difference between the independent variable and the unknown as a new variable. Find its derivative before separating.",
+    "checkEn": "Check separately the straight-line solution lost in separation. The original denominator there equals three. «y=x+2».",
+    "planTa": "சாரா மாறிக்கும் தெரியாத சார்புக்கும் இடையிலான வித்தியாசத்தைப் புதிய மாறியாகக் கொள்க. மாறிகளைப் பிரிப்பதற்கு முன் அதன் வகைக்கெழுவைக் காண்க.",
+    "checkTa": "மாறிகளைப் பிரிக்கும்போது விடுபட்ட நேர்க்கோட்டுத் தீர்வைத் தனியாகச் சரிபார்க்கவும். அங்கு மூலப் பகுதி மூன்றாகும். «y=x+2».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Differentiate the substitution. The denominator of the original equation must stay nonzero.",
+        "ta": "பதிலீட்டை வகையிடுக. மூலச் சமன்பாட்டின் பகுதி பூச்சியமல்லாமல் இருக்க வேண்டும்.",
+        "math": [
+          "u=x-y,\\quad u'=\\frac{u+2}{2u+7}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "On a nonconstant branch, separate the variables and split the rational expression.",
+        "ta": "மாறாத தீர்விலிருந்து வேறான கிளையில் மாறிகளைப் பிரித்துப் பின்னக் கோவையை இரு உறுப்புகளாக எழுதுக.",
+        "math": [
+          "\\frac{2u+7}{u+2}\\,du=dx",
+          "\\frac{2u+7}{u+2}=2+\\frac3{u+2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate and substitute the difference back.",
+        "ta": "தொகையிட்டு மாறிகளின் வித்தியாசத்தை மீண்டும் பிரதியிடுக.",
+        "math": [
+          "2(x-y)+3\\log|x-y+2|=x+C"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.16": {
+    "diagram": null,
+    "planEn": "Substitute the linear expression inside the square, then use the derivative of the substitution to separate.",
+    "checkEn": "Substitute the original linear expression back. Differentiation recovers the original equation. «u=3x+y+4».",
+    "planTa": "வர்க்கத்திற்குள்ள நேரிய கோவையைப் பதிலிடுக. பதிலீட்டின் வகைக்கெழுவைப் பயன்படுத்தி மாறிகளைப் பிரிக்கவும்.",
+    "checkTa": "மூல நேரிய கோவையை மீண்டும் பிரதியிடுக. வகையிட்டால் மூலச் சமன்பாடு மீண்டும் கிடைக்கும். «u=3x+y+4».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The derivative of the new variable is a positive quadratic.",
+        "ta": "புதிய மாறியின் வகைக்கெழு ஒரு மிகையான இருபடிக் கோவை.",
+        "math": [
+          "u=3x+y+4,\\quad u'=3+u^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Separate and apply the scaled inverse-tangent antiderivative.",
+        "ta": "மாறிகளைப் பிரித்து அளவாக்கப்பட்ட நேர்மாறு தொடுகோட்டின் எதிர்வகைக்கெழுவைப் பயன்படுத்துக.",
+        "math": [
+          "\\frac{du}{u^2+3}=dx",
+          "\\frac1{\\sqrt3}\\tan^{-1}\\!\\left(\\frac u{\\sqrt3}\\right)=x+C"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.17": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2025",
+      "question": "43B",
+      "marks": 5
+    },
+    "planEn": "Treat the square of the unknown as a new variable. This combines the product of the unknown and its derivative into one derivative.",
+    "checkEn": "Use a real graph branch on an interval where the independent variable is nonzero. «y^2\\ge0».",
+    "planTa": "தெரியாத சார்பின் வர்க்கத்தைப் புதிய மாறியாகக் கொள்க. அப்போது சார்பும் வகைக்கெழுவும் கொண்ட பெருக்கல் ஒரு வகைக்கெழுவாக அமையும்.",
+    "checkTa": "சாரா மாறி பூச்சியமல்லாத இடைவெளியில் மெய்யான வரைபடக் கிளையைப் பயன்படுத்துக. «y^2\\ge0».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute the new variable and obtain the linear equation away from the vertical axis.",
+        "ta": "புதிய மாறியைப் பிரதியிட்டு, செங்குத்து அச்சிலிருந்து விலகிய பகுதியில் நேரிய சமன்பாட்டைப் பெறுக.",
+        "math": [
+          "w=y^2,\\quad xw'-3w+x^2=0"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Multiply the linear equation by the integrating factor and identify the derivative of a product.",
+        "ta": "நேரிய சமன்பாட்டைத் தொகையீட்டுக் காரணியால் பெருக்கிப் பெருக்கற்பலனின் வகைக்கெழுவைக் காண்க.",
+        "math": [
+          "w'-\\frac3xw=-x",
+          "\\left(\\frac{w}{x^3}\\right)'=-\\frac1{x^2}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Integrate and return to the original variables.",
+        "ta": "தொகையிட்டு மூல மாறிகளுக்குத் திரும்புக.",
+        "math": [
+          "\\frac{w}{x^3}=\\frac1x+C",
+          "y^2-x^2=Cx^3"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.18": {
+    "diagram": null,
+    "planEn": "The starting point is on the positive side of the horizontal axis. Use the ratio of the unknown and the independent variable there.",
+    "checkEn": "The recovered function has the required starting value. «y(1)=0».",
+    "planTa": "தொடக்கப் புள்ளி கிடைமட்ட அச்சின் மிகைப் பகுதியில் உள்ளது. அங்கு தெரியாத சார்புக்கும் சாரா மாறிக்கும் உள்ள விகிதத்தைப் பயன்படுத்துக.",
+    "checkTa": "மீட்டெடுத்த சார்புக்குத் தேவையான தொடக்க மதிப்பு பொருந்துகிறது. «y(1)=0».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the product rule and simplify the radical on the positive interval.",
+        "ta": "பெருக்கல் விதியைப் பயன்படுத்தி மிகை இடைவெளியில் வர்க்கமூலத்தைச் சுருக்குக.",
+        "math": [
+          "y=xu,\\quad \\sqrt{x^2+y^2}=x\\sqrt{1+u^2}",
+          "\\frac{u'}{\\sqrt{1+u^2}}=\\frac1x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate and use the initial value to fix the constant.",
+        "ta": "தொகையிட்டு தொடக்க மதிப்பைப் பயன்படுத்தி மாறிலியைக் காண்க.",
+        "math": [
+          "\\operatorname{arsinh}(u)=\\log x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Recover the unknown from the defining ratio.",
+        "ta": "வரையறுத்த விகிதத்திலிருந்து தெரியாத சார்பை மீட்டெடுக்கவும்.",
+        "math": [
+          "u=\\frac{x-x^{-1}}2",
+          "y=\\frac{x^2-1}2"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.19": {
+    "diagram": null,
+    "planEn": "The coefficients are homogeneous. Write the unknown as the independent variable times a new ratio.",
+    "checkEn": "Away from the vertical axis, the argument of the final logarithm is strictly positive. «y^2+2xy+2x^2=(x+y)^2+x^2».",
+    "planTa": "கெழுக்கள் சமபடித்தானவை. தெரியாத சார்பை சாரா மாறிக்கும் புதிய விகிதத்திற்கும் உள்ள பெருக்கலாக எழுதுக.",
+    "checkTa": "செங்குத்து அச்சிலிருந்து விலகிய இடைவெளியில் இறுதி மடக்கையின் உள்ளீடு கண்டிப்பாக மிகையாகும். «y^2+2xy+2x^2=(x+y)^2+x^2».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute the ratio and use the product rule to separate.",
+        "ta": "விகிதத்தைப் பிரதியிட்டுப் பெருக்கல் விதியைப் பயன்படுத்தி மாறிகளைப் பிரிக்கவும்.",
+        "math": [
+          "y=xu,\\quad \\frac{u-1}{u^2+2u+2}\\,du=-\\frac{dx}{x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Complete the square and split the numerator about the centre of that square.",
+        "ta": "முழு வர்க்கமாக்கி, வர்க்கத்தின் மையத்திற்கு ஏற்றவாறு தொகுதியைப் பிரிக்கவும்.",
+        "math": [
+          "u^2+2u+2=(u+1)^2+1",
+          "u-1=(u+1)-2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate and combine the logarithms after substituting back.",
+        "ta": "தொகையிட்டுப் பதிலீட்டை மீட்ட பின் மடக்கைகளை இணைக்கவும்.",
+        "math": [
+          "\\tfrac12\\log\\bigl((u+1)^2+1\\bigr)-2\\tan^{-1}(u+1)",
+          "\\begin{aligned}&\\log(y^2+2xy+2x^2)\\\\ &\\quad-4\\tan^{-1}\\!\\left(\\frac{x+y}{x}\\right)=C\\end{aligned}"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.20": {
+    "diagram": null,
+    "planEn": "Substitute the ratio of the unknown to the independent variable on an interval away from the vertical axis.",
+    "checkEn": "Check the zero solution separately. A nonzero differentiable branch cannot have its ratio equal to one. «y\\equiv0».",
+    "planTa": "செங்குத்து அச்சிலிருந்து விலகிய இடைவெளியில் தெரியாத சார்புக்கும் சாரா மாறிக்கும் உள்ள விகிதத்தைப் பிரதியிடுக.",
+    "checkTa": "பூச்சியத் தீர்வைத் தனியாகச் சரிபார்க்கவும். பூச்சியமற்ற வகையிடத்தக்க கிளையின் விகிதம் ஒன்றாக இருக்க முடியாது. «y\\equiv0».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the product rule and rearrange the substituted equation.",
+        "ta": "பெருக்கல் விதியைப் பயன்படுத்திப் பிரதியிட்ட சமன்பாட்டை மாற்றி அமைக்கவும்.",
+        "math": [
+          "y=xu,\\quad u=x(u-1)u'"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Separate on a nonzero branch and integrate.",
+        "ta": "பூச்சியமற்ற கிளையில் மாறிகளைப் பிரித்துத் தொகையிடுக.",
+        "math": [
+          "\\left(1-\\frac1u\\right)du=\\frac{dx}{x}",
+          "u-\\log|u|=\\log|x|+C"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Combine the two logarithms and restore the original variables.",
+        "ta": "இரு மடக்கைகளையும் இணைத்து மூல மாறிகளை மீட்டெடுக்கவும்.",
+        "math": [
+          "\\log|y|=\\frac yx+C_1",
+          "y=k e^{y/x}"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.21": {
+    "diagram": null,
+    "planEn": "Look for an exact differential by differentiating the product of the unknown coordinate and the exponential.",
+    "checkEn": "Keep the vertical coordinate nonzero throughout the interval. «y\\ne0».",
+    "planTa": "தெரியாத ஆயத்தையும் அடுக்குச் சார்பையும் பெருக்கி வகையிடுவதன் மூலம் முழுமையான வகையீட்டைக் காண்க.",
+    "checkTa": "இடைவெளி முழுவதிலும் செங்குத்து ஆயம் பூச்சியமல்லாமல் இருக்க வேண்டும். «y\\ne0».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the quotient rule for the exponent and the product rule for the proposed potential.",
+        "ta": "அடுக்கிற்குப் பகுத்தல் விதியையும் முன்மொழியப்பட்ட சார்பிற்குப் பெருக்கல் விதியையும் பயன்படுத்துக.",
+        "math": [
+          "d(x/y)=\\frac{dx}{y}-\\frac{x\\,dy}{y^2}",
+          "d(2ye^{x/y})=2e^{x/y}dx+2e^{x/y}\\left(1-\\frac xy\\right)dy"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the remaining differential. The resulting potential is constant along a solution.",
+        "ta": "மீதமுள்ள வகையீட்டைச் சேர்க்கவும். கிடைக்கும் சார்பு தீர்வுப் பாதையில் மாறிலியாகும்.",
+        "math": [
+          "d\\bigl(x+2ye^{x/y}\\bigr)=0",
+          "x+2ye^{x/y}=C"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.22": {
+    "diagram": null,
+    "planEn": "Find an integrating factor that turns the left side into the derivative of a product.",
+    "checkEn": "The exponential factor never vanishes. Differentiating the result and adding twice the result gives the original right side.",
+    "planTa": "இடப்புறத்தை ஒரு பெருக்கற்பலனின் வகைக்கெழுவாக மாற்றும் தொகையீட்டுக் காரணியைக் காண்க.",
+    "checkTa": "தொகையீட்டுக் காரணி பூச்சியமாவதில்லை. பெறுபேற்றை வகையிட்டு அதனுடன் பெறுபேற்றின் இருமடங்கைக் கூட்டினால் மூல வலப்புறம் கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The coefficient of y is two. Its antiderivative gives the exponent of the integrating factor.",
+        "ta": "y-இன் கெழு இரண்டு. அதன் எதிர்வகைக்கெழு தொகையீட்டுக் காரணியின் அடுக்கைத் தருகிறது.",
+        "math": [
+          "\\mu(x)=\\exp\\!\\left(\\int 2\\,dx\\right)=e^{2x}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply by the factor and use the product rule. Integrate the resulting exponential.",
+        "ta": "காரணியால் பெருக்கிப் பெருக்கல் விதியைப் பயன்படுத்துக. கிடைக்கும் அடுக்குச் சார்பைத் தொகையிடுக.",
+        "math": [
+          "\\left(e^{2x}y\\right)'=e^{2x}e^{-x}=e^x",
+          "e^{2x}y=e^x+C"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide by the positive integrating factor to obtain the general solution.",
+        "ta": "மிகையான தொகையீட்டுக் காரணியால் வகுத்துப் பொதுத் தீர்வைப் பெறுக.",
+        "math": [
+          "y=e^{-x}+Ce^{-2x}"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.23": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2026",
+      "question": "46B",
+      "marks": 5
+    },
+    "planEn": "Write the equation as a linear equation in the dependent variable. Choose an interval where the coefficients are defined and the division is valid.",
+    "checkEn": "The undivided equation permits a differentiable extension through zero. Use the same constant on both sides to match the slopes. Zeros of the cosine remain outside the original domain. «y(0)=0,\\qquad y'(0)=C».",
+    "planTa": "சார்பு மாறியில் நேரியல் சமன்பாடாக எழுதுக. கெழுக்கள் வரையறுக்கப்பட்டு வகுத்தல் செல்லுபடியாகும் இடைவெளியைத் தேர்க.",
+    "checkTa": "வகுக்கப்படாத சமன்பாடு ஆதி வழியாக வகையிடத்தக்க நீட்டிப்பை அனுமதிக்கிறது. இருபுறமும் சரிவுகள் பொருந்த ஒரே மாறிலியைப் பயன்படுத்துக. கொசைன் பூச்சியமாகும் புள்ளிகள் மூலச் சமன்பாட்டின் வரையறைப் பகுதிக்கு வெளியே உள்ளன. «y(0)=0,\\qquad y'(0)=C».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Divide by the coefficient of the derivative. Use a regular interval with nonzero x and cosine.",
+        "ta": "வகைக்கெழுவின் கெழுவால் வகுக்கவும். சாரா மாறியும் அதன் கொசைனும் பூச்சியமற்ற இடைவெளியைப் பயன்படுத்துக.",
+        "math": [
+          "y'+\\left(\\tan x-\\frac1x\\right)y=x\\cos x"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Choose an integrating factor and multiply. The right-hand side becomes one.",
+        "ta": "ஒரு தொகையீட்டுக் காரணியைத் தேர்ந்து பெருக்குக. வலப்பக்கம் ஒன்றாகிறது.",
+        "math": [
+          "\\mu=\\frac1{x\\cos x},\\qquad \\frac{\\mu'}{\\mu}=\\tan x-\\frac1x",
+          "\\frac{d}{dx}\\left(\\frac{y}{x\\cos x}\\right)=1"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Integrate and recover the dependent variable.",
+        "ta": "தொகையிட்டு சார்பு மாறியைத் தனியாக எழுதுக.",
+        "math": [
+          "\\frac{y}{x\\cos x}=x+C",
+          "y=x(x+C)\\cos x"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.24": {
+    "diagram": null,
+    "planEn": "Work on an interval where the sine is nonzero. Use the coefficient of the dependent variable to find the integrating factor.",
+    "checkEn": "Differentiate the solution and divide by the squared sine to recover the equation. Its regular intervals are «x\\in(k\\pi,(k+1)\\pi),\\qquad k\\in\\mathbb Z».",
+    "planTa": "சைன் பூச்சியமற்ற இடைவெளியில் செயல்படுக. சார்பு மாறியின் கெழுவிலிருந்து தொகையீட்டுக் காரணியைக் காண்க.",
+    "checkTa": "தீர்வை வகையிட்டுச் சைனின் வர்க்கத்தால் வகுத்தால் மூலச் சமன்பாடு கிடைக்கும். அதன் முறையான இடைவெளிகள் «x\\in(k\\pi,(k+1)\\pi),\\qquad k\\in\\mathbb Z».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Integrate the coefficient of the dependent variable and exponentiate.",
+        "ta": "சார்பு மாறியின் கெழுவைத் தொகையிட்டு அடுக்குச் சார்பைப் பயன்படுத்துக.",
+        "math": [
+          "\\mu=e^{2\\log|\\sin x|}=\\sin^2x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply and use the product rule.",
+        "ta": "பெருக்கிப் பெருக்கல் விதியைப் பயன்படுத்துக.",
+        "math": [
+          "\\frac{d}{dx}\\bigl(y\\sin^2x\\bigr)=3x^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the polynomial and include an arbitrary constant.",
+        "ta": "பல்லுறுப்புக்கோவையைத் தொகையிட்டு ஒரு தன்னிச்சை மாறிலியைச் சேர்க்கவும்.",
+        "math": [
+          "y\\sin^2x=x^3+C"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.25": {
+    "diagram": null,
+    "planEn": "First solve on intervals where the coefficient of the derivative is nonzero. Then examine the excluded point in the original equation.",
+    "checkEn": "Only one constant gives a finite extension through the excluded point. For that solution the original equation fixes the value shown. «C=\\frac{11}{12},\\qquad y(-1)=\\frac13».",
+    "planTa": "வகைக்கெழுவின் கெழு பூச்சியமற்ற இடைவெளிகளில் முதலில் தீர்வு காண்க. பின்னர் விலக்கப்பட்ட புள்ளியை மூலச் சமன்பாட்டில் ஆராய்க.",
+    "checkTa": "ஒரே ஒரு மாறிலி மதிப்பில் விலக்கப்பட்ட புள்ளி வழியாக முடிவுறு நீட்டிப்பு கிடைக்கிறது. அத்தீர்வின் மதிப்பை மூலச் சமன்பாடு நிர்ணயிக்கிறது. «C=\\frac{11}{12},\\qquad y(-1)=\\frac13».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Divide by the leading coefficient and use the substitution given by that coefficient in the integrating-factor integral.",
+        "ta": "வகைக்கெழுவின் கெழுவால் வகுத்து, தொகையீட்டுக் காரணியைக் காண அந்தக் கெழுவையே பதிலீடாகப் பயன்படுத்துக.",
+        "math": [
+          "P=\\frac{6x^2}{1+x^3},\\qquad \\mu=(1+x^3)^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply by the integrating factor and expand the product on the right.",
+        "ta": "தொகையீட்டுக் காரணியால் பெருக்கி வலப்பக்கப் பெருக்கற்பலனை விரிக்கவும்.",
+        "math": [
+          "\\frac{d}{dx}\\bigl[y(1+x^3)^2\\bigr]=(1+x^2)(1+x^3)",
+          "(1+x^2)(1+x^3)=1+x^2+x^3+x^5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate the four terms.",
+        "ta": "நான்கு உறுப்புகளையும் தொகையிடுக.",
+        "math": [
+          "y(1+x^3)^2=F(x)+C",
+          "F(x)=x+\\frac{x^3}{3}+\\frac{x^4}{4}+\\frac{x^6}{6}"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.26": {
+    "diagram": null,
+    "planEn": "Treat the first variable as a function of the second. Solve the resulting linear equation away from zero and check the omitted line separately.",
+    "checkEn": "The original differential form also admits the horizontal line. Each displayed graph of x as a function of y extends through the origin. «y=0,\\qquad dy=0».",
+    "planTa": "முதல் மாறியை இரண்டாம் மாறியின் சார்பாகக் கொள்க. பூச்சியத்திலிருந்து விலகிய பகுதியில் நேரியல் சமன்பாட்டைத் தீர்த்து, விடுபட்ட நேர்க்கோட்டைத் தனியாகச் சரிபார்க்கவும்.",
+    "checkTa": "மூல வகைக்கெழுச் சமன்பாட்டிற்கு கிடைமட்ட நேர்க்கோடும் தீர்வாகும். y-இன் சார்பாக எழுதப்பட்ட ஒவ்வொரு x வரைபடத்தையும் ஆதி வழியாக நீட்டிக்கலாம். «y=0,\\qquad dy=0».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Divide by the coefficient of the differential of x to identify the linear equation in x.",
+        "ta": "x-இன் வகையீட்டுக் கூறின் கெழுவால் வகுத்து, x-இல் நேரியல் சமன்பாட்டைக் காண்க.",
+        "math": [
+          "\\frac{dx}{dy}-\\frac2y x=y^2e^{-y},\\qquad y\\ne0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply by the integrating factor and collect a product derivative.",
+        "ta": "தொகையீட்டுக் காரணியால் பெருக்கிப் பெருக்கற்பலனின் வகைக்கெழுவை எழுதுக.",
+        "math": [
+          "\\mu=\\frac1{y^2},\\qquad \\frac{d}{dy}\\left(\\frac{x}{y^2}\\right)=e^{-y}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate with respect to y, then multiply by its square.",
+        "ta": "y-ஐப் பொறுத்துத் தொகையிட்டு அதன் வர்க்கத்தால் பெருக்குக.",
+        "math": [
+          "\\frac{x}{y^2}=C-e^{-y}",
+          "x=y^2(C-e^{-y})"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.27": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2025",
+      "question": "46B",
+      "marks": 5
+    },
+    "planEn": "Use a positive initial population. Model the growth rate as proportional to the current population and determine the rate from the doubling time.",
+    "checkEn": "Substitution gives the required population. The time is about 79.25 years from the start. «x(t_3)=3x_0,\\qquad t_3\\approx79.25».",
+    "planTa": "மிகையான தொடக்க எண்ணிக்கையைக் கொள்க. வளர்ச்சி வீதம் அப்போதைய எண்ணிக்கைக்கு நேர்விகிதத்தில் உள்ளது. இருமடங்காகும் காலத்திலிருந்து வளர்ச்சி மாறிலியைக் காண்க.",
+    "checkTa": "பிரதியிட்டால் தேவையான எண்ணிக்கை கிடைக்கும். தொடக்கத்திலிருந்து சுமார் 79.25 ஆண்டுகள் ஆகும். «x(t_3)=3x_0,\\qquad t_3\\approx79.25».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Solve the proportional-growth equation with the given initial population.",
+        "ta": "தொடக்க எண்ணிக்கையைப் பயன்படுத்தி நேர்விகித வளர்ச்சிச் சமன்பாட்டைத் தீர்க்கவும்.",
+        "math": [
+          "x'=kx,\\qquad x(0)=x_0>0",
+          "x(t)=x_0e^{kt}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Substitute the doubling time and determine the growth constant.",
+        "ta": "இருமடங்காகும் காலத்தைப் பிரதியிட்டு வளர்ச்சி மாறிலியைக் காண்க.",
+        "math": [
+          "e^{50k}=2,\\qquad k=\\frac{\\log 2}{50}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Set the population to three times its initial value and solve for time in years.",
+        "ta": "எண்ணிக்கையைத் தொடக்க மதிப்பின் மும்மடங்காகக் கொண்டு, காலத்தை ஆண்டுகளில் காண்க.",
+        "math": [
+          "e^{kt_3}=3,\\qquad t_3=50\\frac{\\log 3}{\\log 2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.28": {
+    "diagram": null,
+    "planEn": "Use proportional decay with a positive decay constant. Convert the stated mass decrease into the remaining mass at two years.",
+    "checkEn": "The model time is in years from the initial measurement. The masses in the three checks are in milligrams. «A(0)=200,\\quad A(2)=150,\\quad A(t_h)=100».",
+    "planTa": "மிகையான சிதைவு மாறிலியுடன் நேர்விகிதச் சிதைவு மாதிரியைப் பயன்படுத்துக. கொடுக்கப்பட்ட நிறைக் குறைவிலிருந்து இரண்டு ஆண்டுகளுக்குப் பின் எஞ்சும் நிறையைக் காண்க.",
+    "checkTa": "மாதிரியில் காலம் தொடக்க அளவீட்டிலிருந்து ஆண்டுகளில் அளக்கப்படுகிறது. மூன்று சரிபார்ப்புகளிலும் நிறைகள் மில்லிகிராமில் உள்ளன. «A(0)=200,\\quad A(2)=150,\\quad A(t_h)=100».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Solve the decay equation using the initial mass.",
+        "ta": "தொடக்க நிறையைப் பயன்படுத்திச் சிதைவுச் சமன்பாட்டைத் தீர்க்கவும்.",
+        "math": [
+          "A'=-kA,\\qquad A(0)=200",
+          "A(t)=200e^{-kt}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the mass at two years to determine the decay multiplier.",
+        "ta": "இரண்டு ஆண்டுகளுக்குப் பின் உள்ள நிறையிலிருந்து சிதைவுப் பெருக்குக் காரணியைக் காண்க.",
+        "math": [
+          "A(2)=200-50=150",
+          "e^{-2k}=\\frac34,\\qquad A(t)=200\\left(\\frac34\\right)^{t/2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For the half-life, set the mass to 100 milligrams and take logarithms.",
+        "ta": "அரை ஆயுட்காலத்தைக் காண நிறையை 100 மி.கி. எனக் கொண்டு மடக்கை எடுக்கவும்.",
+        "math": [
+          "\\left(\\frac34\\right)^{t_h/2}=\\frac12",
+          "t_h=\\frac{2\\log 2}{\\log(4/3)}\\approx4.819"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.29": {
+    "diagram": null,
+    "planEn": "Take 8 p.m. as time zero. Apply Newton’s law to the temperature above the constant room temperature.",
+    "checkEn": "The model places the event about 2 hours 34 minutes before 8 p.m., around 5:26 p.m. The textbook gives about 5:30 p.m. «T(0)=70,\\qquad T(2)=60».",
+    "planTa": "இரவு 8 மணியை நேரத்தின் தொடக்கமாகக் கொள்க. மாறாத அறை வெப்பநிலையை விடக் கூடுதலான வெப்பநிலைக்கு நியூட்டனின் குளிர்விதியைப் பயன்படுத்துக.",
+    "checkTa": "மாதிரியின்படி, இரவு 8 மணிக்கு சுமார் 2 மணி 34 நிமிடம் முன்பு, அதாவது மாலை 5:26 மணியளவில் நிகழ்ந்தது. பாடநூல் சுமார் மாலை 5:30 மணி எனக் குறிப்பிடுகிறது. «T(0)=70,\\qquad T(2)=60».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the equation for the excess temperature and use the reading at 8 p.m.",
+        "ta": "கூடுதல் வெப்பநிலைக்கான சமன்பாட்டை எழுதி இரவு 8 மணியின் அளவீட்டைப் பயன்படுத்துக.",
+        "math": [
+          "U=T-50,\\qquad U'=kU",
+          "U(0)=20,\\qquad U(t)=20e^{kt}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the later reading to find the two-hour multiplier and the temperature function.",
+        "ta": "பிந்தைய அளவீட்டிலிருந்து இரண்டு மணி நேரப் பெருக்குக் காரணியையும் வெப்பநிலைச் சார்பையும் காண்க.",
+        "math": [
+          "U(2)=10,\\qquad e^{2k}=\\frac12",
+          "T(t)=50+20\\left(\\frac12\\right)^{t/2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the assumed temperature at death and solve for time measured from 8 p.m.",
+        "ta": "இறப்பின்போது இருந்ததாகக் கொண்ட வெப்பநிலையைப் பயன்படுத்தி, இரவு 8 மணியிலிருந்து கணக்கிடும் நேரத்தைக் காண்க.",
+        "math": [
+          "\\left(\\frac12\\right)^{t/2}=\\frac{98.6-50}{20}=2.43",
+          "t=2\\frac{\\log(2.43)}{\\log(0.5)}\\approx-2.56"
+        ]
+      }
+    ]
+  },
+  "g12-ch10-example-10.30": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Let x(t) be salt mass in grams and t elapsed minutes. The tank is well stirred, so the outflow concentration equals the concentration inside.",
+    "checkEn": "At time zero the mass is 100 grams. At large times the concentration tends to five grams per litre, the inlet concentration.",
+    "planTa": "x(t) உப்பின் அளவு கிராமிலும், t கடந்த நேரம் நிமிடத்திலும் என்க. தொட்டி சீராகக் கலக்கப்படுவதால் வெளியேறும் கரைசலின் செறிவு தொட்டிக்குள் உள்ள செறிவுக்குச் சமம்.",
+    "checkTa": "தொடக்க நேரத்தில் உப்பின் அளவு 100 கிராம். காலம் அதிகரிக்கும்போது செறிவு உள்வரும் கரைசலின் செறிவான லிட்டருக்கு ஐந்து கிராமை அணுகுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Equal flow rates keep the volume at 1000 litres. Convert each flow to salt mass per minute.",
+        "ta": "சமமான பாய்வு வீதங்களால் கன அளவு 1000 லிட்டராகவே இருக்கும். இரு பாய்வுகளையும் நிமிடத்திற்கான உப்பின் அளவாக மாற்றுக.",
+        "math": [
+          "R_{\\mathrm{in}}=10\\cdot5=50",
+          "R_{\\mathrm{out}}=10\\frac{x(t)}{1000}=\\frac{x(t)}{100}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the outgoing salt rate from the incoming rate.",
+        "ta": "உள்வரும் உப்பின் வீதத்திலிருந்து வெளியேறும் உப்பின் வீதத்தைக் கழிக்கவும்.",
+        "math": [
+          "\\frac{dx}{dt}+\\frac{x}{100}=50"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply by the integrating factor, then integrate the product derivative.",
+        "ta": "தொகையீட்டுக் காரணியால் பெருக்கிப் பெருக்கற்பலனின் வகைக்கெழுவைத் தொகையிடுக.",
+        "math": [
+          "\\left(e^{t/100}x\\right)'=50e^{t/100}",
+          "e^{t/100}x=5000e^{t/100}+C"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the initial salt mass of 100 grams to fix the integration constant.",
+        "ta": "தொடக்க உப்பின் அளவான 100 கிராமைப் பயன்படுத்தித் தொகையீட்டு மாறிலியைக் காண்க.",
+        "math": [
+          "100=5000+C\\ \\Longrightarrow\\ C=-4900"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The formula gives the salt mass in grams for nonnegative time.",
+        "ta": "குறையற்ற நேரங்களுக்கு இக்கோவை உப்பின் அளவைக் கிராமில் தருகிறது.",
+        "math": [
+          "x(t)=5000-4900e^{-t/100},\\qquad t\\ge0"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-example-11.1": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Keep the two coin positions separate. Count tails in each ordered outcome, then group the outcomes with equal counts.",
+    "checkEn": "The three inverse images together contain all four outcomes. «1+2+1=4».",
+    "planTa": "இரு நாணயங்களின் இடங்களைத் தனித்தனியாக வைத்துக்கொள்ளவும். ஒவ்வொரு வரிசை விளைவிலும் பூக்களை எண்ணி, சம எண்ணிக்கை கொண்ட விளைவுகளைத் தொகுக்கவும்.",
+    "checkTa": "மூன்று நேர்மாறு பிம்பங்களும் சேர்ந்து நான்கு விளைவுகளையும் உள்ளடக்குகின்றன. «1+2+1=4».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "List every ordered outcome for the two coins.",
+        "ta": "இரு நாணயங்களுக்கான எல்லா வரிசை விளைவுகளையும் பட்டியலிடுக.",
+        "math": [
+          "S=\\{HH,HT,TH,TT\\}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Count tails. The two outcomes with exactly one tail form the inverse image of one.",
+        "ta": "பூக்களை எண்ணுக. சரியாக ஒரு பூ உள்ள இரு விளைவுகளும் ஒன்றின் நேர்மாறு பிம்பத்தை அமைக்கின்றன.",
+        "math": [
+          "X(HH)=0,\\quad X(TT)=2",
+          "X(HT)=X(TH)=1",
+          "X^{-1}(\\{1\\})=\\{HT,TH\\}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "List the attainable counts and give the number of outcomes for each.",
+        "ta": "கிடைக்கக்கூடிய பூ எண்ணிக்கைகளைப் பட்டியலிட்டு, ஒவ்வொன்றுக்கும் உரிய விளைவுகளின் எண்ணிக்கையைக் காண்க.",
+        "math": [
+          "\\begin{array}{c|ccc}x&0&1&2\\\\\\hline |X^{-1}(\\{x\\})|&1&2&1\\end{array}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-example-11.2": {
+    "diagram": null,
+    "planEn": "Put the two dice in fixed positions. To count pairs giving a total, choose the first score and check that the required second score is between one and six.",
+    "checkEn": "Add the central count and twice the smaller counts to recover the sample space size. «6+2(1+2+3+4+5)=36».",
+    "planTa": "இரு பகடைகளையும் நிலையான வரிசையில் எடுத்துக்கொள்ளவும். ஒரு மொத்தத்தைத் தரும் இணைகளை எண்ண, முதல் மதிப்பைத் தேர்ந்தெடுத்து தேவையான இரண்டாம் மதிப்பு ஒன்று முதல் ஆறு வரை உள்ளதா எனச் சரிபார்க்கவும்.",
+    "checkTa": "நடுவிலுள்ள எண்ணிக்கையுடன் சிறிய எண்ணிக்கைகளின் இருமடங்கைக் கூட்டினால் கூறுவெளியின் அளவு மீண்டும் கிடைக்கும். «6+2(1+2+3+4+5)=36».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the sample space as a Cartesian product and list the attainable sums.",
+        "ta": "கூறுவெளியை கார்ட்டீசியன் பெருக்கலாக எழுதி கிடைக்கக்கூடிய கூட்டுத்தொகைகளைப் பட்டியலிடுக.",
+        "math": [
+          "S=\\{1,2,\\ldots,6\\}^{2}",
+          "X(i,j)=i+j,\\quad X(S)=\\{2,\\ldots,12\\}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Choose all ordered pairs whose sum is ten.",
+        "ta": "கூட்டுத்தொகை பத்து தரும் எல்லா வரிசை இணைகளையும் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "X^{-1}(\\{10\\})=\\{(4,6),(5,5),(6,4)\\}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For each attainable sum, count the eligible choices of the first score. The second score is then fixed.",
+        "ta": "கிடைக்கக்கூடிய ஒவ்வொரு கூட்டுத்தொகைக்கும் பொருந்தும் முதல் பகடை மதிப்புகளை எண்ணுக. இரண்டாம் பகடை மதிப்பு அதனால் நிர்ணயிக்கப்படுகிறது.",
+        "math": [
+          "N(s)=6-|s-7|,\\quad 2\\le s\\le12",
+          "\\begin{array}{c|rrrrrr}s&2&3&4&5&6&7\\\\\\hline N(s)&1&2&3&4&5&6\\end{array}",
+          "\\begin{array}{c|rrrrr}s&8&9&10&11&12\\\\\\hline N(s)&5&4&3&2&1\\end{array}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-example-11.3": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Treat the balls as distinct and the three-ball sample as unordered. Fix the red count and choose the remaining balls from the white ones.",
+    "checkEn": "There are three nonempty inverse images. Their sizes add up to all ten samples. «3+6+1=10».",
+    "planTa": "பந்துகளைத் தனித்தனியாகக் கருதி, மூன்று பந்துகளின் தேர்வுக்கு வரிசை இல்லை என எடுத்துக்கொள்ளவும். சிவப்புப் பந்துகளின் எண்ணிக்கையை நிர்ணயித்து எஞ்சியவற்றை வெள்ளைப் பந்துகளிலிருந்து தேர்ந்தெடுக்கவும்.",
+    "checkTa": "வெற்றல்லாத நேர்மாறு பிம்பங்கள் மூன்று. அவற்றின் அளவுகளின் கூடுதல் பத்து தேர்வுகளையும் உள்ளடக்குகிறது. «3+6+1=10».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Count all samples and find the three possible red counts. There are only two white balls.",
+        "ta": "மொத்தத் தேர்வுகளை எண்ணி மூன்று சாத்தியமான சிவப்பு எண்ணிக்கைகளைக் காண்க. வெள்ளைப் பந்துகள் இரண்டு மட்டுமே.",
+        "math": [
+          "|S|=\\binom53=10",
+          "X(S)=\\{1,2,3\\}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For each possible count, multiply the red selection count by the white selection count.",
+        "ta": "ஒவ்வொரு சாத்தியமான எண்ணிக்கைக்கும் சிவப்புத் தேர்வுகளின் எண்ணிக்கையையும் வெள்ளைத் தேர்வுகளின் எண்ணிக்கையையும் பெருக்குக.",
+        "math": [
+          "N(1)=\\binom31\\binom22=3",
+          "N(2)=\\binom32\\binom21=6",
+          "N(3)=\\binom33\\binom20=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-example-11.4": {
+    "diagram": null,
+    "historical": {
+      "session": "June 2025",
+      "question": "39",
+      "marks": 3
+    },
+    "planEn": "Treat the balls as distinct and count unordered pairs. First compute the net amount for each colour composition.",
+    "checkEn": "The three inverse images cover every unordered pair. «15+24+6=\\binom{10}{2}=45».",
+    "planTa": "பந்துகளைத் தனித்தனியாகக் கருதி வரிசையற்ற இணைகளை எண்ணுக. முதலில் ஒவ்வொரு நிற அமைப்பிற்கும் நிகரத் தொகையைக் கணக்கிடுக.",
+    "checkTa": "மூன்று நேர்மாறு பிம்பங்களும் எல்லா வரிசையற்ற இணைகளையும் உள்ளடக்குகின்றன. «15+24+6=\\binom{10}{2}=45».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Compute the net amount for two white balls, one of each colour, and two black balls.",
+        "ta": "இரு வெள்ளைப் பந்துகள், இரு நிறத்திலும் தலா ஒரு பந்து, இரு கருப்புப் பந்துகள் ஆகியவற்றுக்கான நிகரத் தொகையைக் கணக்கிடுக.",
+        "math": [
+          "2(-20)=-40",
+          "30-20=10",
+          "2(30)=60"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Count pairs with the same colour using combinations. Choose one ball from each colour for a mixed pair.",
+        "ta": "ஒரே நிறப் பந்துகளின் இணைகளைச் சேர்வுகளால் எண்ணுக. வெவ்வேறு நிற இணைக்கு ஒவ்வொரு நிறத்திலிருந்தும் ஒரு பந்தைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "\\binom62=15",
+          "6\\cdot4=24",
+          "\\binom42=6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Match each amount with its inverse-image count.",
+        "ta": "ஒவ்வொரு நிகரத் தொகைக்கும் அதன் நேர்மாறு பிம்பத்தில் உள்ள உறுப்புகளின் எண்ணிக்கையை எழுதுக.",
+        "math": [
+          "\\begin{array}{c|rrr}x&-40&10&60\\\\\\hline N(x)&15&24&6\\end{array}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-example-11.5": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Use independent tosses, as in the printed solution. Count the heads in each ordered outcome, then divide each count by four.",
+    "checkEn": "The three nonnegative probabilities account for every head count. «\\frac14+\\frac12+\\frac14=1».",
+    "planTa": "அச்சுத் தீர்வைப் போலச் சார்பற்ற சுண்டல்களைப் பயன்படுத்துக. ஒவ்வொரு வரிசை விளைவிலும் தலைகளை எண்ணி, ஒவ்வொரு தொகுப்பின் எண்ணிக்கையையும் நான்கால் வகுக்கவும்.",
+    "checkTa": "மூன்று குறையற்ற நிகழ்தகவுகளும் சாத்தியமான எல்லாத் தலை எண்ணிக்கைகளையும் உள்ளடக்குகின்றன. «\\frac14+\\frac12+\\frac14=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "List the four equally likely ordered outcomes and group them by the number of heads.",
+        "ta": "சமவாய்ப்புள்ள நான்கு வரிசை விளைவுகளைப் பட்டியலிட்டுத் தலைகளின் எண்ணிக்கைப்படி தொகுக்கவும்.",
+        "math": [
+          "S=\\{TT,TH,HT,HH\\}",
+          "\\begin{array}{c|ccc}x&0&1&2\\\\\\hline N(x)&1&2&1\\end{array}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide each count by the total number of equally likely outcomes.",
+        "ta": "ஒவ்வொரு எண்ணிக்கையையும் சமவாய்ப்பு விளைவுகளின் மொத்த எண்ணிக்கையால் வகுக்கவும்.",
+        "math": [
+          "f(0)=\\frac14,\\quad f(1)=\\frac24=\\frac12",
+          "f(2)=\\frac14"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-example-11.6": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Use the equally likely ordered outcomes of two independent fair dice. Group the pairs by how many dice show four.",
+    "checkEn": "The probabilities sum to one. «\\frac{25+10+1}{36}=1».",
+    "planTa": "இரு சார்பற்ற சீரான பகடைகளின் சமவாய்ப்புள்ள வரிசை விளைவுகளைப் பயன்படுத்துக. நான்கு காட்டும் பகடைகளின் எண்ணிக்கைப்படி இணைகளைத் தொகுக்கவும்.",
+    "checkTa": "நிகழ்தகவுகளின் கூடுதல் ஒன்று. «\\frac{25+10+1}{36}=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the sample space and list the possible counts of fours.",
+        "ta": "கூறுவெளியை எழுதி நான்கு கிடைக்கக்கூடிய எண்ணிக்கைகளைப் பட்டியலிடுக.",
+        "math": [
+          "S=\\{1,2,\\ldots,6\\}^{2},\\quad |S|=36",
+          "X(S)=\\{0,1,2\\}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Count pairs with no fours, exactly one four, and two fours in that order.",
+        "ta": "முறையே நான்குகள் இல்லாத, சரியாக ஒரு நான்கு உள்ள, இரண்டு நான்குகள் உள்ள இணைகளை எண்ணுக.",
+        "math": [
+          "N(0)=5\\cdot5=25",
+          "N(1)=2\\cdot5=10",
+          "N(2)=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide each count by thirty-six to obtain the probability mass function.",
+        "ta": "ஒவ்வொரு எண்ணிக்கையையும் முப்பத்தாறால் வகுத்து நிகழ்தகவு நிறைச் சார்பைப் பெறுக.",
+        "math": [
+          "\\begin{array}{c|ccc}x&0&1&2\\\\\\hline f(x)&\\frac{25}{36}&\\frac{10}{36}&\\frac1{36}\\end{array}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-example-11.7": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "For each cutoff, add the point masses at or below it. Use the resulting right-continuous distribution function for both events.",
+    "checkEn": "The jump at three recovers the mass printed at three. «F(3)-F(2)=\\frac5{12}».",
+    "planTa": "ஒவ்வொரு எல்லைக்கும் அவ்வெல்லை வரை உள்ள புள்ளி நிறைகளைக் கூட்டுக. இரண்டு நிகழ்வுகளுக்கும் கிடைக்கும் வலத்தொடர்ச்சியான பரவல் சார்பைப் பயன்படுத்துக.",
+    "checkTa": "மூன்றில் ஏற்படும் தாவல் மூன்றுக்கான அச்சிடப்பட்ட நிறையைத் தருகிறது. «F(3)-F(2)=\\frac5{12}».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Add the masses from left to right.",
+        "ta": "இடமிருந்து வலமாக நிறைகளைக் கூட்டுக.",
+        "math": [
+          "F(1)=\\frac1{12},\\quad F(2)=\\frac6{12}=\\frac12",
+          "F(3)=\\frac{11}{12},\\quad F(4)=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Keep each cumulative value constant until the next support point.",
+        "ta": "அடுத்த சாத்திய மதிப்பு வரை ஒவ்வொரு திரள் மதிப்பையும் மாறாமல் வைக்கவும்.",
+        "math": [
+          "F(x)=\\begin{cases}0&x<1\\\\ \\frac1{12}&1\\le x<2\\\\ \\frac12&2\\le x<3\\\\ \\frac{11}{12}&3\\le x<4\\\\ 1&x\\ge4\\end{cases}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the first event directly and use the complement for the second.",
+        "ta": "முதல் நிகழ்வை நேரடியாகவும் இரண்டாவது நிகழ்வை நிரப்பு நிகழ்வைக் கொண்டும் கணக்கிடுக.",
+        "math": [
+          "P(X\\le3)=F(3)=\\frac{11}{12}",
+          "P(X\\ge2)=1-F(1)=\\frac{11}{12}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-example-11.8": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Use independent throws of a fair die and count individual faces before combining scores.",
+    "checkEn": "The last distribution-function value is one. At a support point, the jump from the preceding step is its point mass.",
+    "planTa": "சமவாய்ப்புள்ள பகடையின் இரு வீச்சுகளையும் சார்பற்றவையாகக் கொண்டு, புள்ளிகளைச் சேர்ப்பதற்கு முன் தனித்தனி முகங்களை எண்ணுக.",
+    "checkTa": "பரவல் சார்பின் இறுதி மதிப்பு ஒன்று. சாத்தியமான ஒவ்வொரு மதிப்பிலும் முந்தைய படியிலிருந்து ஏற்படும் உயர்வு அப்புள்ளியின் நிகழ்தகவு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "There is one face labeled 1, two labeled 2 and three labeled 3. Count ordered face pairs for each possible total.",
+        "ta": "1 குறிக்கப்பட்ட முகம் ஒன்று, 2 குறிக்கப்பட்ட முகங்கள் இரண்டு, 3 குறிக்கப்பட்ட முகங்கள் மூன்று. ஒவ்வொரு கூட்டுப்புள்ளிக்கும் வரிசைச் சோடி முகங்களை எண்ணுக.",
+        "math": [
+          "\\begin{array}{c|ccccc}x&2&3&4&5&6\\\\\\hline n_x&1&4&10&12&9\\end{array}",
+          "n_4=1\\cdot3+2\\cdot2+3\\cdot1=10",
+          "6^2=36,\\qquad 1+4+10+12+9=36"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide each frequency by 36. These are the point masses.",
+        "ta": "ஒவ்வோர் எண்ணிக்கையையும் 36-ஆல் வகுத்தால் தனித்தனி மதிப்புகளின் நிகழ்தகவுகள் கிடைக்கும்.",
+        "math": [
+          "\\begin{array}{c|ccccc}x&2&3&4&5&6\\\\\\hline P(X=x)&\\frac1{36}&\\frac4{36}&\\frac{10}{36}&\\frac{12}{36}&\\frac9{36}\\end{array}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Add the masses up to and including each endpoint. The distribution function is constant between these endpoints.",
+        "ta": "ஒவ்வொரு எல்லை மதிப்பையும் சேர்த்து அதுவரையிலான நிகழ்தகவுகளைக் கூட்டுக. அந்த மதிப்புகளுக்கு இடையில் பரவல் சார்பு மாறாது.",
+        "math": [
+          "F(x)=\\begin{cases}0&x<2\\\\1/36&2\\le x<3\\\\5/36&3\\le x<4\\\\15/36&4\\le x<5\\\\27/36&5\\le x<6\\\\1&x\\ge6\\end{cases}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The interval begins with 3 and ends before 6, so count the totals 3, 4 and 5.",
+        "ta": "இடைவெளி 3-இல் தொடங்கி 6-க்கு முன் முடிகிறது. எனவே 3, 4, 5 கூட்டுப்புள்ளிகளைக் கணக்கிடுக.",
+        "math": [
+          "P(3\\le X<6)=\\frac{4+10+12}{36}=\\frac{13}{18}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The inclusive upper tail contains totals 4, 5 and 6.",
+        "ta": "4 மற்றும் அதற்கு மேற்பட்ட நிகழ்வில் 4, 5, 6 கூட்டுப்புள்ளிகள் அடங்கும்.",
+        "math": [
+          "P(X\\ge4)=\\frac{10+12+9}{36}=\\frac{31}{36}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-example-11.9": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Recover each point mass from the jump of the given distribution function. Use the left-hand limit at a strict cutoff.",
+    "checkEn": "The recovered masses account for the entire distribution. «.25+.35+.30+.10=1».",
+    "planTa": "கொடுக்கப்பட்ட பரவல் சார்பின் ஒவ்வொரு தாவலிலிருந்தும் புள்ளி நிறையைப் பெறுக. கண்டிப்பான சமனிலையின் எல்லையில் இடப்புற எல்லையைப் பயன்படுத்துக.",
+    "checkTa": "கண்டறிந்த நிறைகளின் கூட்டுத்தொகை முழுப் பரவலையும் உள்ளடக்குகிறது. «.25+.35+.30+.10=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract consecutive cumulative levels at the four jumps.",
+        "ta": "நான்கு தாவல்களிலும் அடுத்தடுத்த திரள் மட்டங்களின் வேறுபாட்டைக் கணக்கிடுக.",
+        "math": [
+          "P(X=-2)=.25,\\quad P(X=-1)=.60-.25=.35",
+          "P(X=0)=.90-.60=.30,\\quad P(X=1)=1-.90=.10"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Read the cumulative probability immediately below zero.",
+        "ta": "பூச்சியத்துக்கு உடனடியாக இடப்புறமுள்ள திரள் நிகழ்தகவைப் படிக்கவும்.",
+        "math": [
+          "P(X<0)=F(0^-)=.60"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For at least negative one, subtract the probability strictly below negative one from one.",
+        "ta": "குறைந்தது எதிர்மறை ஒன்று என்னும் நிகழ்வுக்கு, எதிர்மறை ஒன்றைவிடக் குறைவான நிகழ்தகவை ஒன்றிலிருந்து கழிக்கவும்.",
+        "math": [
+          "P(X\\ge-1)=1-F((-1)^-)=1-.25=.75"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-example-11.10": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2026",
+      "question": "46A",
+      "marks": 5
+    },
+    "planEn": "Use total probability to determine the common multiplier. For each event, select the integers that satisfy its exact inequalities and add their masses.",
+    "checkEn": "The complement gives the same result for the fourth event. «P(3<X)=1-P(X\\le3)=1-\\frac9{30}».",
+    "planTa": "மொத்த நிகழ்தகவைப் பயன்படுத்திப் பொதுப் பெருக்கியைத் தீர்மானிக்கவும். ஒவ்வொரு நிகழ்வின் சமனிலைகளையும் நிறைவு செய்யும் முழுக்களைத் தேர்ந்தெடுத்து அவற்றின் நிறைகளைக் கூட்டுக.",
+    "checkTa": "நிரப்பு நிகழ்வும் நான்காவது நிகழ்வுக்கு அதே விடையைத் தருகிறது. «P(3<X)=1-P(X\\le3)=1-\\frac9{30}».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Normalize the six masses to determine the multiplier.",
+        "ta": "ஆறு நிறைகளின் மொத்தத்தை ஒன்றாக்கிப் பெருக்கியைத் தீர்மானிக்கவும்.",
+        "math": [
+          "(1+2+6+5+6+10)k=1",
+          "k=\\frac1{30}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The first event contains three, four and five.",
+        "ta": "முதல் நிகழ்வில் மூன்று, நான்கு, ஐந்து ஆகியவை இடம்பெறுகின்றன.",
+        "math": [
+          "P(2<X<6)=\\frac{6+5+6}{30}=\\frac{17}{30}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The second event includes two and excludes five.",
+        "ta": "இரண்டாவது நிகழ்வில் இரண்டு சேரும். ஐந்து சேராது.",
+        "math": [
+          "P(2\\le X<5)=\\frac{2+6+5}{30}=\\frac{13}{30}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The third event includes one through four.",
+        "ta": "மூன்றாவது நிகழ்வில் ஒன்று முதல் நான்கு வரை இடம்பெறுகின்றன.",
+        "math": [
+          "P(X\\le4)=\\frac{1+2+6+5}{30}=\\frac7{15}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The fourth event contains four, five and six.",
+        "ta": "நான்காவது நிகழ்வில் நான்கு, ஐந்து, ஆறு ஆகியவை இடம்பெறுகின்றன.",
+        "math": [
+          "P(3<X)=\\frac{5+6+10}{30}=\\frac7{10}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-example-11.11": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Normalize the density on its support. Then integrate the density over the portion of each event inside the support.",
+    "checkEn": "The normalized density has total area one and single points have zero area. «\\int_1^4\\frac{x^2}{21}\\,dx=1».",
+    "planTa": "அடர்த்திச் சார்பின் சாத்திய இடைவெளியில் அதன் மொத்தத் தொகையீட்டை ஒன்றாக்குக. பிறகு ஒவ்வொரு நிகழ்வும் அந்த இடைவெளிக்குள் உள்ள பகுதிக்கு அடர்த்தியைத் தொகையிடுக.",
+    "checkTa": "அடர்த்திச் சார்பின் மொத்தப் பரப்பு ஒன்று. தனிப்புள்ளிகளின் பரப்பு பூச்சியம். «\\int_1^4\\frac{x^2}{21}\\,dx=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The total area on the interval from one to four is one.",
+        "ta": "ஒன்றிலிருந்து நான்கு வரையுள்ள இடைவெளியின் மொத்தப் பரப்பு ஒன்று.",
+        "math": [
+          "C\\int_1^4x^2\\,dx=21C=1",
+          "C=\\frac1{21}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Integrate from one and a half to three and a half for the first probability.",
+        "ta": "முதல் நிகழ்தகவுக்கு ஒன்றரையிலிருந்து மூன்றரை வரை தொகையிடுக.",
+        "math": [
+          "P(1.5<X<3.5)=\\int_{3/2}^{7/2}\\frac{x^2}{21}\\,dx",
+          "\\left[\\frac{x^3}{63}\\right]_{3/2}^{7/2}=\\frac{79}{126}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Intersect the two remaining events with the support and evaluate the areas.",
+        "ta": "மீதமுள்ள இரு நிகழ்வுகளும் சாத்திய இடைவெளியும் பொதுவாகக் கொண்டுள்ள பகுதிகளின் பரப்புகளைக் கணக்கிடுக.",
+        "math": [
+          "P(X\\le2)=\\int_1^2\\frac{x^2}{21}\\,dx=\\frac19",
+          "P(3<X)=\\int_3^4\\frac{x^2}{21}\\,dx=\\frac{37}{63}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-example-11.12": {
+    "diagram": null,
+    "figureRequired": true,
+    "planEn": "Accumulate the area under each linear piece of the density. Subtract two cumulative values to obtain the requested probability.",
+    "checkEn": "The two formulas for cumulative area agree at the join. «\\frac{(2-1)^2}{2}=1-\\frac{(3-2)^2}{2}=\\frac12».",
+    "planTa": "அடர்த்திச் சார்பின் ஒவ்வொரு நேர்கோட்டுப் பகுதியின் கீழுள்ள பரப்பைத் திரட்டுக. கேட்ட நிகழ்தகவைப் பெற இரு திரள் மதிப்புகளின் வேறுபாட்டைக் கணக்கிடுக.",
+    "checkTa": "இணைப்புப் புள்ளியில் திரள் பரப்புக்கான இரு வாய்ப்பாடுகளும் ஒரே மதிப்பைத் தருகின்றன. «\\frac{(2-1)^2}{2}=1-\\frac{(3-2)^2}{2}=\\frac12».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Integrate from one to the cutoff on the rising piece. On the falling piece it is simpler to subtract the remaining area from one.",
+        "ta": "ஏறும் பகுதியில் ஒன்றிலிருந்து எல்லை வரை தொகையிடுக. இறங்கும் பகுதியில் எஞ்சிய பரப்பை ஒன்றிலிருந்து கழிக்கவும்.",
+        "math": [
+          "\\int_1^x(t-1)\\,dt=\\frac{(x-1)^2}{2}",
+          "1-\\int_x^3(3-t)\\,dt=1-\\frac{(3-x)^2}{2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Join the cumulative pieces and use the endpoint values outside the support.",
+        "ta": "திரள் பகுதிகளை இணைக்கவும். சாத்திய இடைவெளிக்கு வெளியே முனைப்புள்ளி மதிப்புகளைப் பயன்படுத்துக.",
+        "math": [
+          "F(x)=\\begin{cases}0&x<1\\\\ \\frac{(x-1)^2}{2}&1\\le x<2\\\\ 1-\\frac{(3-x)^2}{2}&2\\le x<3\\\\ 1&x\\ge3\\end{cases}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the difference at two and a half and one and a half.",
+        "ta": "இரண்டரை, ஒன்றரை ஆகியவற்றுக்கான திரள் மதிப்புகளின் வேறுபாட்டைக் காண்க.",
+        "math": [
+          "P(1.5\\le X\\le2.5)=F(2.5)-F(1.5)",
+          "\\frac78-\\frac18=\\frac34"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-example-11.13": {
+    "diagram": null,
+    "planEn": "Differentiate the given cumulative distribution on its smooth intervals. Then use the cumulative difference for the probability.",
+    "checkEn": "Integrating the density over its support gives total probability one. «\\int_0^1 1\\,dx=1».",
+    "planTa": "கொடுக்கப்பட்ட திரள் பரவல் சார்பின் வகையிடத்தக்க இடைவெளிகளில் வகைக்கெழுவைக் காண்க. நிகழ்தகவுக்குத் திரள் மதிப்புகளின் வேறுபாட்டைப் பயன்படுத்துக.",
+    "checkTa": "சாத்திய இடைவெளி முழுவதிலும் அடர்த்தியைத் தொகையிட்டால் மொத்த நிகழ்தகவு ஒன்று கிடைக்கும். «\\int_0^1 1\\,dx=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The cumulative function rises with slope one on the unit interval and is constant outside it. The density can be assigned either neighboring value at a corner.",
+        "ta": "அலகு இடைவெளியில் திரள் சார்பின் சாய்வு ஒன்று. வெளியே அதன் மதிப்பு மாறாது. மூலைப்புள்ளியில் அருகிலுள்ள இரு மதிப்புகளில் ஒன்றை அடர்த்திக்கு அளிக்கலாம்.",
+        "math": [
+          "f(x)=\\begin{cases}1&0\\le x<1\\\\ 0&x\\notin[0,1)\\end{cases}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Both cutoffs lie where the cumulative function equals its argument.",
+        "ta": "இரு எல்லைகளிலும் திரள் சார்பின் மதிப்பு உள்ளீட்டின் மதிப்புக்குச் சமம்.",
+        "math": [
+          "P(0.2\\le X\\le0.7)=F(0.7)-F(0.2)",
+          "0.7-0.2=0.5"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-example-11.14": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2026",
+      "question": "45B",
+      "marks": 5
+    },
+    "planEn": "Use the area of the constant density on its four-unit support to find its height. Then use cumulative area for the three interval probabilities.",
+    "checkEn": "Direct integration confirms the middle interval probability. «\\int_2^4\\frac14\\,dx=\\frac12».",
+    "planTa": "நான்கு அலகு நீளமுள்ள சாத்திய இடைவெளியில் மாறா அடர்த்தியின் பரப்பைப் பயன்படுத்தி அதன் உயரத்தைக் காண்க. பின்னர் மூன்று இடைவெளி நிகழ்தகவுகளுக்கும் திரள் பரப்பைப் பயன்படுத்துக.",
+    "checkTa": "நேரடித் தொகையீடும் நடு இடைவெளியின் நிகழ்தகவை உறுதிப்படுத்துகிறது. «\\int_2^4\\frac14\\,dx=\\frac12».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Normalize the constant density over the interval from one to five.",
+        "ta": "ஒன்றிலிருந்து ஐந்து வரையுள்ள இடைவெளியில் மாறா அடர்த்தியின் மொத்தப் பரப்பை ஒன்றாக்குக.",
+        "math": [
+          "(5-1)k=1,\\quad k=\\frac14"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Accumulate area from one to the cutoff inside the support and use constant cumulative values elsewhere.",
+        "ta": "சாத்திய இடைவெளிக்குள் ஒன்றிலிருந்து எல்லை வரையுள்ள பரப்பைக் கூட்டுக. வெளியே திரள் மதிப்புகளை மாறாமல் வைக்கவும்.",
+        "math": [
+          "F(x)=\\begin{cases}0&x<1\\\\ \\frac{x-1}{4}&1\\le x<5\\\\ 1&x\\ge5\\end{cases}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Read the cumulative probability at three.",
+        "ta": "மூன்றில் உள்ள திரள் நிகழ்தகவைப் படிக்கவும்.",
+        "math": [
+          "P(X<3)=F(3)=\\frac{3-1}{4}=\\frac12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the cumulative difference between four and two.",
+        "ta": "நான்கு, இரண்டு ஆகியவற்றுக்கான திரள் மதிப்புகளின் வேறுபாட்டைப் பயன்படுத்துக.",
+        "math": [
+          "P(2<X<4)=F(4)-F(2)=\\frac12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the cumulative probability at three from one.",
+        "ta": "மூன்றில் உள்ள திரள் நிகழ்தகவை ஒன்றிலிருந்து கழிக்கவும்.",
+        "math": [
+          "P(3\\le X)=1-F(3)=\\frac12"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-example-11.15": {
+    "diagram": null,
+    "planEn": "Normalize over positive lifetimes, then use the cumulative distribution or its complement for each event.",
+    "checkEn": "The distribution function starts at zero, is continuous at zero and tends to one.",
+    "planTa": "மிகை ஆயுட்காலங்களில் அடர்த்தியின் மொத்தத்தை ஒன்றாக்குக. பின்னர் ஒவ்வொரு நிகழ்வுக்கும் பரவல் சார்பையோ அதன் நிரப்பையோ பயன்படுத்துக.",
+    "checkTa": "பரவல் சார்பு பூச்சியத்தில் தொடங்குகிறது, பூச்சியத்தில் தொடர்ச்சியாக உள்ளது, முடிவில் ஒன்றை அணுகுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The total area under the density equals one. Integrating the exponential determines the constant.",
+        "ta": "அடர்த்தி வளைகோட்டுக்குக் கீழுள்ள மொத்தப் பரப்பு ஒன்று. அடுக்குச் சார்பைத் தொகையிட்டு மாறிலியைக் காண்க.",
+        "math": [
+          "1=k\\int_0^\\infty e^{-2u}\\,du=\\frac{k}{2}",
+          "k=2,\\qquad 2\\cdot\\frac12=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Accumulate density from zero for positive x. No probability lies below zero.",
+        "ta": "மிகை x-க்கு பூச்சியத்திலிருந்து அடர்த்தியைத் தொகையிடுக. பூச்சியத்திற்குக் கீழே நிகழ்தகவு இல்லை.",
+        "math": [
+          "F(x)=\\begin{cases}0&x\\le0\\\\1-e^{-2x}&x>0\\end{cases}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The distribution is continuous. Evaluate the cumulative probability at two.",
+        "ta": "பரவல் தொடர்ச்சியானது. இரண்டில் திரள் நிகழ்தகவைக் கணக்கிடுக.",
+        "math": [
+          "P(X<2)=F(2)=1-e^{-4}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take the complement of the cumulative probability at four. A continuous variable has no probability mass at the endpoint.",
+        "ta": "நான்கில் திரள் நிகழ்தகவின் நிரப்பைக் காண்க. தொடர்ச்சியான சமவாய்ப்பு மாறிக்கு அந்த எல்லைப் புள்ளியில் நிகழ்தகவு இல்லை.",
+        "math": [
+          "P(X\\ge4)=1-F(4)=e^{-8}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "A single lifetime value has probability zero.",
+        "ta": "ஒரு தனி ஆயுட்கால மதிப்பின் நிகழ்தகவு பூச்சியம்.",
+        "math": [
+          "P(X=3)=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-example-11.16": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Set «\\sum f(x) = 1» and solve the quadratic for «c > 0».",
+        "ta": "«\\sum f(x) = 1» எனக் கொண்டு «c > 0» மதிப்பைக் காண்க.",
+        "math": [
+          "10c^2 + 3c - 1 = 0 \\implies (5c - 1)(2c + 1) = 0 \\implies c = \\dfrac{1}{5}\\quad (\\text{since } f(x) \\ge 0)"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Compute «E(X) = \\sum x f(x)» and «\\text{Var}(X) = E(X^2) - (E(X))^2».",
+        "ta": "«E(X) = \\sum x f(x)» மற்றும் «\\text{Var}(X) = E(X^2) - (E(X))^2» ஆகியவற்றைக் கணக்கிடுக.",
+        "math": [
+          "\\begin{aligned} E(X) &= 1\\left(\\dfrac{1}{25}\\right) + 2\\left(\\dfrac{2}{25}\\right) + 3\\left(\\dfrac{3}{25}\\right) + 4\\left(\\dfrac{4}{25}\\right) + 5\\left(\\dfrac{5}{25}\\right) + 6\\left(\\dfrac{10}{25}\\right) = \\dfrac{115}{25} = 4.6 \\\\ E(X^2) &= \\dfrac{1 + 8 + 27 + 64 + 125 + 360}{25} = \\dfrac{585}{25} = 23.4 \\\\ \\text{Var}(X) &= 23.4 - (4.6)^2 = 23.4 - 21.16 = 2.24 \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch11-example-11.17": {
+    "diagram": null,
+    "planEn": "Count unordered samples without replacement. Assign the net winnings to each sample type.",
+    "checkEn": "The mean is zero even though none of the three winnings is zero. In the second moment the squared loss contributes positively.",
+    "planTa": "மீண்டும் வைக்காமல் தேர்ந்தெடுக்கப்படும் வரிசையற்ற மாதிரிகளை எண்ணுக. ஒவ்வொரு வகை மாதிரிக்கும் நிகர வெற்றித் தொகையைக் காண்க.",
+    "checkTa": "மூன்று நிகரத் தொகைகளில் எதுவும் பூச்சியமில்லை என்றாலும் சராசரி பூச்சியம். வர்க்கங்களின் எதிர்பார்ப்பில் இழப்பின் வர்க்கம் மிகையாகப் பங்களிக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Two black balls win 40 rupees, a mixed pair wins 10 rupees and two white balls lose 20 rupees. There are 66 equally likely pairs.",
+        "ta": "இரு கருப்புப் பந்துகளுக்கு 40 ரூபாய் கிடைக்கும். கலப்புச் சோடிக்கு 10 ரூபாய் கிடைக்கும். இரு வெள்ளைப் பந்துகளுக்கு 20 ரூபாய் இழப்பு. 66 சோடிகளும் சமவாய்ப்புடையவை.",
+        "math": [
+          "\\binom{12}{2}=66",
+          "\\binom42=6,\\qquad 4\\cdot8=32,\\qquad\\binom82=28",
+          "\\begin{array}{c|ccc}x&40&10&-20\\\\\\hline P(X=x)&\\frac6{66}&\\frac{32}{66}&\\frac{28}{66}\\end{array}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply each net winning by its probability, then add.",
+        "ta": "ஒவ்வொரு நிகரத் தொகையையும் அதன் நிகழ்தகவால் பெருக்கிக் கூட்டுக.",
+        "math": [
+          "E(X)=\\frac{40(6)+10(32)-20(28)}{66}=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compute the second moment and subtract the square of the mean. Report variance in squared rupees.",
+        "ta": "நிகரத் தொகைகளின் வர்க்கங்களுக்கான எதிர்பார்ப்பைக் கணக்கிட்டு, சராசரியின் வர்க்கத்தைக் கழிக்கவும். பரவற்படியை ரூபாயின் வர்க்க அலகில் குறிப்பிடுக.",
+        "math": [
+          "E(X^2)=\\frac{40^2(6)+10^2(32)+20^2(28)}{66}",
+          "\\operatorname{Var}(X)=E(X^2)-(E(X))^2=\\frac{4000}{11}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-example-11.18": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "A probability density of this form requires «\\lambda>0». Compute «E(X) = \\int_0^{\\infty} x \\lambda e^{-\\lambda x}\\,dx» using the Gamma integral «\\int_0^{\\infty} x^n e^{-a x}\\,dx = \\frac{n!}{a^{n+1}}».",
+        "ta": "இச்சார்பு நிகழ்தகவு அடர்த்தியாக அமைய «\\lambda>0» தேவை. காமாத் தொகையிடல் «\\int_0^{\\infty} x^n e^{-a x}\\,dx = \\frac{n!}{a^{n+1}}» பயன்படுத்தி «E(X)»-ஐக் காண்க.",
+        "math": [
+          "E(X) = \\lambda \\int_0^{\\infty} x e^{-\\lambda x}\\,dx = \\lambda \\cdot \\dfrac{1!}{\\lambda^2} = \\dfrac{1}{\\lambda}"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Compute «E(X^2)» and «\\text{Var}(X) = E(X^2) - (E(X))^2».",
+        "ta": "«E(X^2)» மற்றும் «\\text{Var}(X) = E(X^2) - (E(X))^2»-ஐக் கணக்கிடுக.",
+        "math": [
+          "\\begin{aligned} E(X^2) &= \\lambda \\int_0^{\\infty} x^2 e^{-\\lambda x}\\,dx = \\lambda \\cdot \\dfrac{2!}{\\lambda^3} = \\dfrac{2}{\\lambda^2} \\\\ \\text{Var}(X) &= \\dfrac{2}{\\lambda^2} - \\left(\\dfrac{1}{\\lambda}\\right)^2 = \\dfrac{1}{\\lambda^2} \\end{aligned}"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch11-example-11.19": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "For (i), «n = 5» independent fair-coin tosses have «p = \\frac{1}{2}» and «q = 1 - p = \\frac{1}{2}».",
+        "ta": "(i)-இல் «n = 5» சார்பற்ற சுண்டல்களில் «p = \\frac{1}{2}», «q = \\frac{1}{2}».",
+        "math": [
+          "X \\sim B\\left(5, \\dfrac{1}{2}\\right),\\qquad f(x) = \\binom{5}{x}\\left(\\dfrac{1}{2}\\right)^5,\\quad x = 0, 1, 2, 3, 4, 5"
+        ],
+        "m": 1
+      },
+      {
+        "en": "For (ii), «n = 10» independent die rolls have «p = \\frac{1}{6}» and «q = \\frac{5}{6}».",
+        "ta": "(ii)-இல் «n = 10» சார்பற்ற உருட்டல்களில் «p = \\frac{1}{6}», «q = \\frac{5}{6}».",
+        "math": [
+          "X \\sim B\\left(10, \\dfrac{1}{6}\\right),\\qquad f(x) = \\binom{10}{x}\\left(\\dfrac{1}{6}\\right)^x\\left(\\dfrac{5}{6}\\right)^{10-x},\\quad x = 0, 1, \\dots, 10"
+        ],
+        "m": 1
+      }
+    ]
+  },
+  "g12-ch11-example-11.21": {
+    "diagram": null,
+    "planEn": "Use the given quantities and conditions in the working below.",
+    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
+    "checkEn": "Compare the result with the stated conditions and the final answer.",
+    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "steps": [
+      {
+        "en": "Recover «q, p, n» from «np = 2» and «npq = 1.5».",
+        "ta": "«np = 2» மற்றும் «npq = 1.5» ஆகியவற்றிலிருந்து «q, p, n» மதிப்புகளைக் காண்க.",
+        "math": [
+          "q = \\dfrac{npq}{np} = \\dfrac{1.5}{2} = \\dfrac{3}{4} \\implies p = 1 - \\dfrac{3}{4} = \\dfrac{1}{4},\\qquad n = \\dfrac{2}{1/4} = 8"
+        ],
+        "m": 1
+      },
+      {
+        "en": "Evaluate (i), (ii), and (iii) using «X \\sim B(8, \\frac{1}{4})».",
+        "ta": "«X \\sim B(8, \\frac{1}{4})» கொண்டு (i), (ii), (iii)-ஐக் கணக்கிடுக.",
+        "math": [
+          "\\begin{aligned} \\text{(i) } P(X = 0) &= \\binom{8}{0}\\left(\\dfrac{1}{4}\\right)^0\\left(\\dfrac{3}{4}\\right)^8 = \\left(\\dfrac{3}{4}\\right)^8 \\\\ \\text{(ii) } P(X = 1) &= \\binom{8}{1}\\left(\\dfrac{1}{4}\\right)^1\\left(\\dfrac{3}{4}\\right)^7 = 2\\left(\\dfrac{3}{4}\\right)^7 \\\\ \\text{(iii) } P(X \\ge 1) &= 1 - P(X = 0) = 1 - \\left(\\dfrac{3}{4}\\right)^8 \\end{aligned}"
+        ],
+        "m": 4
+      }
+    ],
+    "historical": {
+      "session": "July 2024",
+      "question": "45B",
+      "marks": 5
+    }
+  },
+  "g12-ch12-example-12.1": {
+    "diagram": null,
+    "planEn": "Start with arbitrary integers and use the closure of the usual operations.",
+    "checkEn": "The given rule already defines a binary operation on the integers.",
+    "planTa": "ஏதேனும் இரு முழு எண்களை எடுத்துக்கொண்டு வழக்கமான செயலிகளின் அடைவுப் பண்பைப் பயன்படுத்துக.",
+    "checkTa": "கொடுக்கப்பட்ட விதி ஏற்கெனவே முழு எண்களின் மீது ஓர் ஈருறுப்புச் செயலியை வரையறுக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Form the integer products and multiply them by integer coefficients.",
+        "ta": "முழு எண் பெருக்கற்பலன்களைக் கண்டு அவற்றை முழு எண் கெழுக்களால் பெருக்குக.",
+        "math": [
+          "a,b\\in\\mathbb Z\\ \\Longrightarrow\\ ab,b^2,3ab,5b^2\\in\\mathbb Z"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The sum and difference are integers. Each ordered pair gives a unique integer output.",
+        "ta": "கூட்டுத்தொகையும் வேறுபாடும் முழு எண்கள். ஒவ்வொரு வரிசைச் சோடிக்கும் ஒரேயொரு முழு எண் பெறுபேறு கிடைக்கும்.",
+        "math": [
+          "a\\ast b=(a+3ab)-5b^2\\in\\mathbb Z"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-example-12.2": {
+    "diagram": null,
+    "planEn": "Check the operation on arbitrary integer inputs, then find the identity and inverse.",
+    "checkEn": "All five properties hold for the usual addition on the integers.",
+    "planTa": "ஏதேனும் முழு எண் உள்ளீடுகளுக்கு செயலியைச் சோதித்து, சமனி மற்றும் எதிர்மறை உறுப்புகளைக் காண்க.",
+    "checkTa": "முழு எண்களின் வழக்கமான கூட்டல் ஐந்து பண்புகளையும் நிறைவு செய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The sum of two integers remains an integer.",
+        "ta": "இரு முழு எண்களின் கூட்டுத்தொகையும் முழு எண்.",
+        "math": [
+          "m,n\\in\\mathbb Z\\ \\Longrightarrow\\ m+n\\in\\mathbb Z"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Swapping the addends preserves their sum.",
+        "ta": "கூட்டப்படும் எண்களை இடமாற்றினாலும் கூட்டுத்தொகை மாறாது.",
+        "math": [
+          "m+n=n+m"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Regrouping three integer addends preserves their sum.",
+        "ta": "மூன்று முழு எண்களின் அடைப்பிடலை மாற்றினாலும் கூட்டுத்தொகை மாறாது.",
+        "math": [
+          "(m+n)+p=m+(n+p)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Zero leaves either addend unchanged. The identity equation also forces the identity to be zero.",
+        "ta": "பூச்சியத்தைக் கூட்டினால் முழு எண் மாறாது. சமனிச் சமன்பாட்டிலிருந்தும் சமனி பூச்சியம் எனக் கிடைக்கும்.",
+        "math": [
+          "m+e=m\\ \\Longrightarrow\\ e=0,\\qquad m+0=0+m=m"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Adding the opposite integer in either order gives the identity.",
+        "ta": "எதிர் எண்ணை எந்த வரிசையில் கூட்டினாலும் சமனி கிடைக்கும்.",
+        "math": [
+          "m+(-m)=(-m)+m=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-example-12.3": {
+    "diagram": null,
+    "planEn": "Use arbitrary integers for closure and counterexamples for the two order properties.",
+    "checkEn": "Only closure holds. Testing subtraction by zero on one side checks only that side.",
+    "planTa": "அடைவுக்கு ஏதேனும் முழு எண்களை எடுத்துக்கொள்ளவும். மற்ற இரு பண்புகளுக்கு எதிர்சான்றுகளைத் தேடுக.",
+    "checkTa": "அடைவு மட்டுமே உண்டு. ஒரு புறத்தில் மட்டும் பூச்சியத்தைக் கழிப்பது அந்தப் புறத்தையே சோதிக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The difference of two integers is an integer.",
+        "ta": "இரு முழு எண்களின் வேறுபாடு முழு எண்.",
+        "math": [
+          "m,n\\in\\mathbb Z\\ \\Longrightarrow\\ m-n\\in\\mathbb Z"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Interchanging four and five gives unequal differences.",
+        "ta": "நான்கு, ஐந்து ஆகியவற்றை இடமாற்றினால் வேறுபாடுகள் சமமாக இல்லை.",
+        "math": [
+          "4-5=-1\\ne 1=5-4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The two groupings of the same three operands give different values.",
+        "ta": "அதே மூன்று உள்ளீடுகளை இரு விதமாக அடைப்பிட்டால் வேறுபட்ட பெறுபேறுகள் கிடைக்கும்.",
+        "math": [
+          "(4-5)-7=-8,\\qquad 4-(5-7)=6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "A right identity must be zero. It fails as a left identity for one.",
+        "ta": "வலப்புறச் சமனி பூச்சியமாகவே இருக்க வேண்டும். ஒன்றுக்கு அது இடப்புறச் சமனியாகாது.",
+        "math": [
+          "m-e=m\\ \\Longrightarrow\\ e=0",
+          "0-1=-1\\ne 1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "A two-sided inverse would require a two-sided identity. No such identity exists.",
+        "ta": "இருபக்க எதிர்மறை உறுப்புக்கு இருபக்கச் சமனி தேவை. அத்தகைய சமனி இங்கு இல்லை.",
+        "math": [
+          "\\nexists e\\in\\mathbb Z\\ \\ \\forall m\\in\\mathbb Z:\\ m-e=e-m=m"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-example-12.4": {
+    "diagram": null,
+    "planEn": "Write each even input as twice an integer. Use the usual integer addition laws.",
+    "checkEn": "Every required operation and its result stay within the even integers.",
+    "planTa": "ஒவ்வோர் இரட்டை உள்ளீட்டையும் ஒரு முழு எண்ணின் இருமடங்காக எழுதுக. முழு எண் கூட்டல் விதிகளைப் பயன்படுத்துக.",
+    "checkTa": "தேவையான ஒவ்வொரு செயலியின் பெறுபேறும் இரட்டை முழு எண்களின் கணத்திலேயே உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The sum retains the factor two.",
+        "ta": "கூட்டுத்தொகைக்கு இரண்டு தொடர்ந்து ஒரு காரணியாக உள்ளது.",
+        "math": [
+          "2m+2n=2(m+n)\\in\\mathbb Z_e"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The order of addition of the integer factors has no effect.",
+        "ta": "முழு எண் காரணிகளைக் கூட்டும் வரிசை பெறுபேற்றை மாற்றாது.",
+        "math": [
+          "2(m+n)=2(n+m)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Both groupings give twice the same integer sum.",
+        "ta": "இரு அடைப்பிடல்களும் ஒரே முழு எண் கூட்டுத்தொகையின் இருமடங்கைத் தருகின்றன.",
+        "math": [
+          "(2m+2n)+2p=2(m+n+p)",
+          "2m+(2n+2p)=2(m+n+p)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Zero is even and adding it leaves every input unchanged.",
+        "ta": "பூச்சியம் ஓர் இரட்டை எண். அதைக் கூட்டினால் உள்ளீடு மாறாது.",
+        "math": [
+          "2\\cdot0=0,\\qquad 2k+0=2k"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The opposite of twice an integer is also even. Adding the two gives zero.",
+        "ta": "முழு எண்ணின் இருமடங்கின் எதிர் எண்ணும் இரட்டை எண். இரண்டையும் கூட்டினால் பூச்சியம்.",
+        "math": [
+          "-(2k)=2(-k),\\qquad 2k+(-2k)=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-example-12.5": {
+    "diagram": null,
+    "planEn": "Check closure before applying any further binary-operation properties.",
+    "checkEn": "The printed solution stops after the failure of closure.",
+    "planTa": "ஈருறுப்புச் செயலியின் மற்ற பண்புகளைப் பார்ப்பதற்கு முன் அடைவைச் சோதிக்கவும்.",
+    "checkTa": "அடைவு இல்லை என்பதைக் கண்டவுடன் அச்சுத் தீர்வு முடிகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The sum of two odd inputs is always even.",
+        "ta": "இரு ஒற்றை உள்ளீடுகளின் கூட்டுத்தொகை எப்போதும் இரட்டை எண்.",
+        "math": [
+          "(2m+1)+(2n+1)=2(m+n+1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The example gives an output outside the odd integers. Addition fails the binary-operation requirement on this set.",
+        "ta": "இந்த எடுத்துக்காட்டின் பெறுபேறு ஒற்றை முழு எண்களின் கணத்தில் இல்லை. இந்தக் கணத்தின் மீது கூட்டல் ஈருறுப்புச் செயலி ஆகாது.",
+        "math": [
+          "3,7\\in\\mathbb Z_o,\\qquad 3+7=10\\notin\\mathbb Z_o"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-example-12.6": {
+    "diagram": null,
+    "planEn": "Use the positive natural numbers. Prove closure for arbitrary inputs, then test each remaining property on concrete inputs.",
+    "checkEn": "The source also asks why there is no identity. Any right identity must give two when used as the exponent of two, so it must be one. A left input of one always gives one, which rules out a two-sided identity and hence inverses.",
+    "planTa": "மிகை இயல் எண்களை எடுத்துக்கொள்ளவும். ஏதேனும் உள்ளீடுகளுக்கு அடைவை நிறுவி, மற்ற இரு பண்புகளுக்கும் குறிப்பிட்ட உள்ளீடுகளைச் சோதிக்கவும்.",
+    "checkTa": "சமனி ஏன் இல்லை என்றும் பாடநூல் கேட்கிறது. இரண்டின் அடுக்காக உள்ள வலதுசார் சமனி இரண்டையே தர வேண்டும். எனவே அது ஒன்று மட்டுமே. இடப்புறத்தில் ஒன்றைப் பயன்படுத்தினால் பெறுபேறு எப்போதும் ஒன்று. அதனால் இருபக்கச் சமனியும் எதிர்மறை உறுப்புகளும் இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "A positive whole power of a positive integer is a product of natural numbers. Closure holds.",
+        "ta": "ஓர் இயல் எண்ணின் மிகை முழு அடுக்கு இயல் எண்களின் பெருக்கற்பலன். எனவே அடைவுப் பண்பு உண்டு.",
+        "math": [
+          "a,b\\in\\mathbb N\\ \\Longrightarrow\\ a^b\\in\\mathbb N"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Swapping two and three changes the result. The operation fails commutativity.",
+        "ta": "இரண்டு, மூன்று ஆகியவற்றை இடமாற்றினால் பெறுபேறு மாறுகிறது. செயலிக்குப் பரிமாற்றுப் பண்பு இல்லை.",
+        "math": [
+          "2\\ast3=2^3=8,\\quad3\\ast2=3^2=9"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Bracket two, three and four in each order. The unequal exponents give unequal powers of two. Associativity fails.",
+        "ta": "இரண்டு, மூன்று, நான்கு ஆகியவற்றை இரு விதமாக அடைப்பிடுக. அடுக்குகள் வேறுபடுவதால் இரண்டின் அடுக்கு மதிப்புகளும் வேறுபடுகின்றன. சேர்ப்புப் பண்பு இல்லை.",
+        "math": [
+          "2\\ast(3\\ast4)=2^{3^4}=2^{81}",
+          "(2\\ast3)\\ast4=(2^3)^4=2^{3\\cdot4}=2^{12}"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-example-12.7": {
+    "diagram": null,
+    "planEn": "Find the identity and use a factorization to test associativity and inverses.",
+    "checkEn": "The printed conclusion concerns the absence of an inverse for every integer. The factorization identifies all individual exceptions.",
+    "planTa": "சமனி உறுப்பைக் காண்க. சேர்ப்புப் பண்பையும் எதிர்மறை உறுப்புகளையும் சோதிக்க காரணிப்படுத்தலைப் பயன்படுத்துக.",
+    "checkTa": "எல்லா முழு எண்களுக்கும் எதிர்மறை இல்லை என்பதே அச்சுத் தீர்வின் முடிவு. எதிர்மறை உள்ள தனி உறுப்புகளை காரணிப்படுத்தல் முழுமையாகக் காட்டுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Each term is an integer for integer inputs.",
+        "ta": "முழு எண் உள்ளீடுகளுக்கு ஒவ்வோர் உறுப்பும் முழு எண்.",
+        "math": [
+          "m,n\\in\\mathbb Z\\ \\Longrightarrow\\ m+n-mn\\in\\mathbb Z"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Both the sum and the product are unchanged when the two inputs are exchanged.",
+        "ta": "இரு உள்ளீடுகளையும் இடமாற்றினாலும் கூட்டுத்தொகையும் பெருக்கற்பலனும் மாறாது.",
+        "math": [
+          "m+n-mn=n+m-nm"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the factorization to both groupings. The products of three factors agree, so the groupings agree.",
+        "ta": "இரு அடைப்பிடல்களுக்கும் காரணிப்படுத்தலைப் பயன்படுத்துக. மூன்று காரணிகளின் பெருக்கற்பலன்கள் சமம் என்பதால் அடைப்பிடல்களும் சமம்.",
+        "math": [
+          "1-(m\\ast n)=(1-m)(1-n)",
+          "1-((m\\ast n)\\ast p)=(1-m)(1-n)(1-p)",
+          "1-(m\\ast(n\\ast p))=(1-m)(1-n)(1-p)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Combining any input with zero leaves that input unchanged.",
+        "ta": "ஏதேனும் உள்ளீட்டுடன் பூச்சியத்தைச் செயல்படுத்தினால் அதே உள்ளீடு கிடைக்கும்.",
+        "math": [
+          "m\\ast0=m+0-m\\cdot0=m"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "To get the identity, two integer factors must multiply to one. They are either both one or both minus one. Only zero and two have inverses, and each is its own inverse.",
+        "ta": "சமனி கிடைக்க இரு முழு எண் காரணிகளின் பெருக்கற்பலன் ஒன்றாக வேண்டும். இரண்டும் ஒன்றாகவோ இரண்டும் குறை ஒன்றாகவோ இருக்கும். பூச்சியமும் இரண்டும் தமக்குத் தாமே எதிர்மறை உறுப்புகள்.",
+        "math": [
+          "m\\ast n=0\\ \\Longleftrightarrow\\ (1-m)(1-n)=1",
+          "0\\ast0=0,\\qquad 2\\ast2=2+2-4=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-example-12.8": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2023",
+      "question": "27",
+      "marks": 2
+    },
+    "planEn": "Compare entries in the same row and column positions.",
+    "checkEn": "The first column has unlike entries in each pair. The second column has ones in both input matrices.",
+    "planTa": "ஒரே நிரை மற்றும் நிரல் இடங்களிலுள்ள உறுப்புகளை ஒப்பிடுக.",
+    "checkTa": "முதல் நிரலின் ஒவ்வொரு சோடியிலும் உறுப்புகள் வேறுபடுகின்றன. இரண்டாம் நிரலில் இரு உள்ளீட்டு அணிகளிலும் ஒன்றுகள் உள்ளன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "For the join take the larger entry at every position.",
+        "ta": "இணைப்புக்கு ஒவ்வோர் இடத்திலும் பெரிய உறுப்பைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "A\\lor B=\\begin{bmatrix}1&1\\\\1&1\\end{bmatrix}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For the meet take the smaller entry at every position.",
+        "ta": "சந்திப்புக்கு ஒவ்வோர் இடத்திலும் சிறிய உறுப்பைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "A\\land B=\\begin{bmatrix}0&1\\\\0&1\\end{bmatrix}"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-example-12.9": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2026",
+      "question": "41A",
+      "marks": 5
+    },
+    "planEn": "Represent the five classes by their least nonnegative remainders. Enter the remainder of the ordinary sum in each cell.",
+    "checkEn": "Table symmetry checks commutativity. Equality of remainders for arbitrary triples proves associativity.",
+    "planTa": "ஐந்து வகுப்புகளையும் அவற்றின் மீச்சிறு குறையற்ற எச்சங்களால் குறிக்கவும். வழக்கமான கூட்டுத்தொகையின் எச்சத்தை ஒவ்வோர் அறையிலும் எழுதுக.",
+    "checkTa": "அட்டவணை சமச்சீரானது பரிமாற்றுப் பண்பைச் சரிபார்க்கிறது. ஏதேனும் மூன்று உள்ளீடுகளுக்கும் எச்சங்களின் சமத்துவம் சேர்ப்புப் பண்பை நிறுவுகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Every cell contains one of the five residue representatives.",
+        "ta": "ஒவ்வோர் அறையிலும் ஐந்து எச்சப் பிரதிநிதிகளில் ஒன்று உள்ளது.",
+        "math": [
+          "\\begin{array}{c|ccccc}+_5&0&1&2&3&4\\\\\\hline 0&0&1&2&3&4\\\\1&1&2&3&4&0\\\\2&2&3&4&0&1\\\\3&3&4&0&1&2\\\\4&4&0&1&2&3\\end{array}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The ordinary sum has the same remainder when the inputs are exchanged.",
+        "ta": "உள்ளீடுகளை இடமாற்றினாலும் வழக்கமான கூட்டுத்தொகையின் எச்சம் ஒன்றே.",
+        "math": [
+          "a+_5 b=b+_5 a"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Replacing an inner sum by its remainder changes the total by a multiple of five.",
+        "ta": "உள் கூட்டுத்தொகைக்குப் பதிலாக அதன் எச்சத்தைப் பயன்படுத்தினால் மொத்த வேறுபாடு ஐந்தின் மடங்கு.",
+        "math": [
+          "\\begin{aligned}(a+_5 b)+_5 c&\\equiv a+b+c\\pmod5\\\\a+_5(b+_5 c)&\\equiv a+b+c\\pmod5\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The row and column headed by zero reproduce the input headers.",
+        "ta": "பூச்சியத்தைத் தலைப்பாகக் கொண்ட நிரையும் நிரலும் உள்ளீட்டுத் தலைப்புகளை மீண்டும் தருகின்றன.",
+        "math": [
+          "a+_5 0=0+_5 a=a"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Zero pairs with itself. The pairs one and four, and two and three, each give zero modulo five.",
+        "ta": "பூச்சியம் தனக்குத்தானே எதிர்மறை. ஒன்று, நான்கு மற்றும் இரண்டு, மூன்று ஆகிய சோடிகள் மட்டு ஐந்தில் பூச்சியத்தைத் தருகின்றன.",
+        "math": [
+          "0+_5 0=0,\\qquad 1+_5 4=0,\\qquad 2+_5 3=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-example-12.10": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2024",
+      "question": "46B",
+      "marks": 5
+    },
+    "planEn": "For each pair, divide the product by eleven and enter its least nonnegative remainder. Verify the five properties from these values and the remainder rule.",
+    "checkEn": "For a second closure check, the five elements are the squares of one through five modulo eleven. The negatives of one through five give the other five nonzero input classes and give the same squares. A product of two such squares is again a square of a nonzero class.",
+    "planTa": "ஒவ்வொரு சோடியின் பெருக்கற்பலனையும் பதினொன்றால் வகுத்து மீச்சிறு குறையற்ற எச்சத்தை அட்டவணையில் எழுதுக. அட்டவணை மதிப்புகளையும் எச்ச விதியையும் கொண்டு ஐந்து பண்புகளையும் சரிபார்க்கவும்.",
+    "checkTa": "அடைவை வேறு முறையில் சரிபார்க்கலாம். ஒன்று முதல் ஐந்து வரையிலான எண்களின் வர்க்கங்களுக்கு மட்டு பதினொன்றில் கிடைக்கும் எச்சங்களே இவ்வைந்து உறுப்புகள். அவற்றின் எதிர் எண் உள்ளீடுகளும் அதே வர்க்க எச்சங்களைத் தருகின்றன. இவ்வகை இரு வர்க்கங்களின் பெருக்கற்பலனும் பூச்சியமற்ற ஓர் உறுப்பின் வர்க்கமே.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Each table cell contains exactly one member of A. This verifies closure.",
+        "ta": "அட்டவணையின் ஒவ்வோர் அறையிலும் A-இன் ஒரேயொரு உறுப்பு உள்ளது. இதனால் அடைவுப் பண்பு உறுதியாகிறது.",
+        "math": [
+          "\\begin{array}{c|ccccc}\\times_{11}&1&3&4&5&9\\\\\\hline 1&1&3&4&5&9\\\\3&3&9&1&4&5\\\\4&4&1&5&9&3\\\\5&5&4&9&3&1\\\\9&9&5&3&1&4\\end{array}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Swapping the factors leaves their product unchanged, so their remainders are equal. The table is symmetric.",
+        "ta": "காரணிகளை இடமாற்றினாலும் பெருக்கற்பலன் மாறாது. எனவே எச்சங்கள் சமம். அட்டவணை சமச்சீரானது.",
+        "math": [
+          "ab=ba\\ \\Longrightarrow\\ a\\times_{11}b=b\\times_{11}a"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Replacing an inner product by its remainder changes the full product by a multiple of eleven. Both bracketings therefore have the same remainder.",
+        "ta": "உள் பெருக்கற்பலனுக்குப் பதிலாக அதன் எச்சத்தைப் பயன்படுத்தினால் முழுப் பெருக்கற்பலனின் வேறுபாடு பதினொன்றின் மடங்கு. எனவே இரு அடைப்பிடல்களுக்கும் ஒரே எச்சம்.",
+        "math": [
+          "\\begin{aligned}(a\\times_{11}b)\\times_{11}c&\\equiv abc\\pmod{11}\\\\a\\times_{11}(b\\times_{11}c)&\\equiv abc\\pmod{11}\\end{aligned}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The row and column headed by one reproduce the input headers. One is the two-sided identity.",
+        "ta": "ஒன்றைத் தலைப்பாகக் கொண்ட நிரையும் நிரலும் உள்ளீட்டுத் தலைப்புகளை மீண்டும் தருகின்றன. ஒன்று இருபக்கச் சமனி.",
+        "math": [
+          "a\\times_{11}1=1\\times_{11}a=a\\qquad(a\\in A)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "One is its own inverse. The remaining inverse pairs are three with four and five with nine, in either order.",
+        "ta": "ஒன்று தனக்குத்தானே எதிர்மறை உறுப்பு. மற்ற எதிர்மறைச் சோடிகள் மூன்றும் நான்கும், ஐந்தும் ஒன்பதும் ஆகும். இரு வரிசைகளிலும் இவை பொருந்தும்.",
+        "math": [
+          "1\\cdot1=1,\\quad3\\cdot4=1+11",
+          "5\\cdot9=1+4\\cdot11"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-example-12.12": {
+    "diagram": null,
+    "planEn": "Substitute the meanings of p and q, keeping the scope of each connective.",
+    "checkEn": "The fourth expression negates only p. The disjunctions allow both components to be true.",
+    "planTa": "ஒவ்வொரு இணைப்பின் வரம்பையும் காத்து p, q ஆகியவற்றின் பொருளைப் பிரதியிடுக.",
+    "checkTa": "நான்காவது கோவையில் p மட்டுமே மறுக்கப்படுகிறது. பிரிப்புக் கூற்றின் இரு பகுதிகளும் மெய்யாக இருக்கலாம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "First, it is not cold. Second, it is cold and it is raining.",
+        "ta": "முதலாவது, குளிராக இல்லை. இரண்டாவது, குளிராக இருக்கிறது மற்றும் மழை பெய்கிறது.",
+        "math": [
+          "\\neg p,\\qquad p\\land q"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Third, it is cold or it is raining. Fourth, it is raining or it is not cold.",
+        "ta": "மூன்றாவது, குளிராக இருக்கிறது அல்லது மழை பெய்கிறது. நான்காவது, மழை பெய்கிறது அல்லது குளிராக இல்லை.",
+        "math": [
+          "p\\lor q,\\qquad q\\lor\\neg p"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-example-12.13": {
+    "diagram": null,
+    "planEn": "List distinct proposition variables in each formula. Each variable has two possible truth values.",
+    "checkEn": "The regrouped first expression in the printed solution has the same variables. The count includes all assignments before any formula evaluation.",
+    "planTa": "ஒவ்வொரு கோவையிலும் வெவ்வேறான கூற்று மாறிகளைப் பட்டியலிடுக. ஒவ்வொன்றுக்கும் இரு மெய்மதிப்புகள் உள்ளன.",
+    "checkTa": "அச்சுத் தீர்வில் முதலாம் கோவையின் அடைப்பிடல் மாறினாலும் அதே மாறிகள் உள்ளன. கோவையை மதிப்பிடுவதற்கு முன் எல்லா மெய்மதிப்பு அமைப்புகளும் எண்ணப்படுகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The first formula uses p, s and t. Count p once.",
+        "ta": "முதலாம் கோவையில் p, s, t ஆகியவை உள்ளன. p-ஐ ஒரு முறை மட்டும் எண்ணுக.",
+        "math": [
+          "\\{p,s,t\\}\\quad\\Longrightarrow\\quad 2^3=8"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The second formula uses p, q, r, s, t and v.",
+        "ta": "இரண்டாம் கோவையில் p, q, r, s, t, v ஆகியவை உள்ளன.",
+        "math": [
+          "\\{p,q,r,s,t,v\\}\\quad\\Longrightarrow\\quad 2^6=64"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-example-12.14": {
+    "diagram": null,
+    "planEn": "Evaluate the consequent first. Then use the two rows where the consequent is true.",
+    "checkEn": "The truth value is true on Monday and on any other day under this material-implication rule.",
+    "planTa": "முதலில் முடிவுக்கூற்றின் மெய்மதிப்பைக் காண்க. பிறகு அது மெய்யான இரு நிரைகளைப் பயன்படுத்துக.",
+    "checkTa": "பொருள் நிபந்தனை விதிப்படி திங்கட்கிழமையிலும் மற்ற நாள்களிலும் மெய்மதிப்பு மெய்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The addition is correct. The consequent is true.",
+        "ta": "கூட்டல் சரியானது. முடிவுக்கூற்று மெய்.",
+        "math": [
+          "4+4=8,\\qquad q=\\mathsf T"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "A true consequent makes the implication true for either truth value of the antecedent.",
+        "ta": "கருதுகோளின் மெய்மதிப்பு எதுவாயினும் மெய்யான முடிவுக்கூற்றால் நிபந்தனைக் கூற்று மெய்.",
+        "math": [
+          "\\begin{array}{cc|c}p&q&p\\to q\\\\\\hline T&T&T\\\\F&T&T\\end{array}"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-example-12.15": {
+    "diagram": null,
+    "planEn": "Begin with the conditional and track whether each transformation reverses or negates its two parts.",
+    "checkEn": "These transformations write new statements. They retain the textbook’s prime-number and place propositions as the inputs.",
+    "planTa": "மூல நிபந்தனைக் கூற்றிலிருந்து தொடங்குக. ஒவ்வொரு மாற்றத்திலும் இரு பகுதிகள் இடமாறுகின்றனவா அல்லது மறுக்கப்படுகின்றனவா எனக் கவனிக்கவும்.",
+    "checkTa": "இந்த மாற்றங்கள் புதிய கூற்றுகளை அமைக்கின்றன. பாடநூலிலுள்ள பகா எண்கள் மற்றும் இடம் பற்றிய கூற்றுகளே இவற்றின் உள்ளீடுகள்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Conditional. If there are infinitely many primes, Ooty is in Kerala. Converse. If Ooty is in Kerala, there are infinitely many primes.",
+        "ta": "நிபந்தனை. பகா எண்கள் எண்ணற்றவை எனில் ஊட்டி கேரளாவில் உள்ளது. மறுதலை. ஊட்டி கேரளாவில் உள்ளது எனில் பகா எண்கள் எண்ணற்றவை.",
+        "math": [
+          "p\\to q,\\qquad q\\to p"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Inverse. If the number of primes is finite, Ooty is outside Kerala.",
+        "ta": "எதிர்மறை. பகா எண்களின் எண்ணிக்கை முடிவுள்ளது எனில் ஊட்டி கேரளாவுக்கு வெளியே உள்ளது.",
+        "math": [
+          "\\neg p\\to\\neg q"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Contrapositive. If Ooty is outside Kerala, the number of primes is finite.",
+        "ta": "நேர்மாறு. ஊட்டி கேரளாவுக்கு வெளியே உள்ளது எனில் பகா எண்களின் எண்ணிக்கை முடிவுள்ளது.",
+        "math": [
+          "\\neg q\\to\\neg p"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-example-12.16": {
+    "diagram": null,
+    "planEn": "Read the barred disjunction as exclusive or. Evaluate its two occurrences separately.",
+    "checkEn": "Negating exactly one operand toggles exclusive or. The two intermediate columns are complements.",
+    "planTa": "மேற்கோடிட்ட பிரிப்பை விலக்கி வைத்தல் செயலியாக எடுத்துக்கொள்ளவும். அது இடம்பெறும் இரு கோவைகளையும் தனித்தனியாக மதிப்பிடுக.",
+    "checkTa": "ஒரே ஓர் உள்ளீட்டை மறுத்தால் விலக்கி வைத்தல் கோவையின் மெய்மதிப்பு மாறுகிறது. இரு இடைநிலை நிரல்களும் ஒன்றுக்கொன்று மறுப்புகள்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use r and s for the two exclusive disjunctions. Each is true exactly when its inputs differ.",
+        "ta": "விலக்கி வைத்தலின் இரு கோவைகளுக்கு r, s எனக் குறியிடுக. உள்ளீடுகள் வேறுபடும்போது மட்டுமே ஒவ்வொன்றும் மெய்.",
+        "math": [
+          "r=p\\bar{\\vee}q,\\qquad s=p\\bar{\\vee}\\neg q"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "In each row one of r and s is false, so the conjunction is always false.",
+        "ta": "ஒவ்வொரு நிரையிலும் r, s ஆகியவற்றில் ஒன்று பொய். எனவே அவற்றின் இணையல் எப்போதும் பொய்.",
+        "math": [
+          "\\begin{array}{ccc|ccc}p&q&\\neg q&r&s&r\\land s\\\\\\hline T&T&F&F&T&F\\\\T&F&T&T&F&F\\\\F&T&F&T&F&F\\\\F&F&T&F&T&F\\end{array}"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-example-12.17": {
+    "diagram": null,
+    "planEn": "List the four assignments and compute the implication and disjunction in separate columns.",
+    "checkEn": "The only false case has p true and q false.",
+    "planTa": "நான்கு மெய்மதிப்பு அமைப்புகளையும் எழுதுக. நிபந்தனையையும் பிரிப்பையும் தனித்தனி நிரல்களில் கணக்கிடுக.",
+    "checkTa": "p மெய்யாகவும் q பொய்யாகவும் உள்ள ஒரே நிலை பொய்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The second row is false on both sides. The other three rows are true on both sides.",
+        "ta": "இரண்டாம் நிரையில் இரு பக்கங்களும் பொய். மற்ற மூன்று நிரைகளில் இரு பக்கங்களும் மெய்.",
+        "math": [
+          "\\begin{array}{ccc|cc}p&q&\\neg p&p\\to q&\\neg p\\lor q\\\\\\hline T&T&F&T&T\\\\T&F&F&F&F\\\\F&T&T&T&T\\\\F&F&T&T&T\\end{array}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The two output columns coincide, which establishes the equivalence.",
+        "ta": "இரு பெறுபேற்று நிரல்களும் ஒன்றாக இருப்பதால் சமானம் நிறுவப்படுகிறது.",
+        "math": [
+          "p\\to q\\equiv\\neg p\\lor q"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-example-12.18": {
+    "diagram": null,
+    "planEn": "Evaluate both directions of implication. Compare their conjunction with the biconditional.",
+    "checkEn": "When the inputs differ, one implication has a true antecedent and a false consequent.",
+    "planTa": "இரு திசைகளிலும் நிபந்தனைக் கூற்றை மதிப்பிடுக. அவற்றின் இணையலை இருநிபந்தனைக் கூற்றுடன் ஒப்பிடுக.",
+    "checkTa": "உள்ளீடுகள் வேறுபடும்போது ஒரு நிபந்தனையின் கருதுகோள் மெய்யாகவும் முடிவுக்கூற்று பொய்யாகவும் இருக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Let r and s denote the two implications. Only the two matching input rows make both implications true.",
+        "ta": "இரு நிபந்தனைக் கூற்றுகளை r, s எனக் குறியிடுக. உள்ளீடுகளின் மெய்மதிப்புகள் ஒன்றாக உள்ள இரு நிரைகளில் மட்டுமே இரண்டும் மெய்.",
+        "math": [
+          "r=p\\to q,\\qquad s=q\\to p",
+          "\\begin{array}{cc|cccc}p&q&r&s&p\\leftrightarrow q&r\\land s\\\\\\hline T&T&T&T&T&T\\\\T&F&F&T&F&F\\\\F&T&T&F&F&F\\\\F&F&T&T&T&T\\end{array}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The last two columns match in each row.",
+        "ta": "கடைசி இரு நிரல்களும் ஒவ்வொரு நிரையிலும் பொருந்துகின்றன.",
+        "math": [
+          "p\\leftrightarrow q\\equiv(p\\to q)\\land(q\\to p)"
+        ]
+      }
+    ]
+  },
+  "g12-ch12-example-12.19": {
+    "diagram": null,
+    "planEn": "Use Examples 12.17 and 12.18 to replace each implication before distributing.",
+    "checkEn": "The remaining terms describe the two cases where the truth values agree. The proof above uses the requested equivalence laws.",
+    "planTa": "எடுத்துக்காட்டுகள் 12.17, 12.18 ஆகியவற்றைப் பயன்படுத்தி ஒவ்வொரு நிபந்தனைக் கூற்றையும் மாற்றி, பின்னர் பரவல் விதியைப் பயன்படுத்துக.",
+    "checkTa": "எஞ்சிய உறுப்புகள் மெய்மதிப்புகள் ஒன்றாக இருக்கும் இரு நிலைகளைக் குறிக்கின்றன. மேலுள்ள நிரூபணம் கேட்கப்பட்ட சமான விதிகளைப் பயன்படுத்துகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Replace the biconditional by both directions of implication. Then replace each implication by a disjunction.",
+        "ta": "இருநிபந்தனைக் கூற்றை இரு திசை நிபந்தனைகளால் மாற்றுக. பிறகு ஒவ்வொரு நிபந்தனையையும் பிரிப்பால் மாற்றுக.",
+        "math": [
+          "p\\leftrightarrow q\\equiv(p\\to q)\\land(q\\to p)",
+          "(p\\to q)\\land(q\\to p)\\equiv(\\neg p\\lor q)\\land(p\\lor\\neg q)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Distribution gives four conjunctions. A variable conjoined with its own negation gives false.",
+        "ta": "பரவல் விதியால் நான்கு இணையல்கள் கிடைக்கும். ஒரு மாறியும் அதன் மறுப்பும் சேர்ந்த இணையல் பொய்.",
+        "math": [
+          "\\begin{gathered}(\\neg p\\land p)\\lor(\\neg p\\land\\neg q)\\\\{}\\lor(q\\land p)\\lor(q\\land\\neg q)\\end{gathered}",
+          "\\neg p\\land p\\equiv q\\land\\neg q\\equiv\\mathsf F"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Remove the false terms and reorder the surviving conjunctions.",
+        "ta": "பொய்யான உறுப்புகளை நீக்கி எஞ்சிய இணையல்களின் வரிசையை மாற்றுக.",
+        "math": [
+          "p\\leftrightarrow q\\equiv(p\\land q)\\lor(\\neg p\\land\\neg q)"
+        ]
+      }
+    ]
   }
 };

@@ -117,7 +117,11 @@ function renderSocratesQuestion(q,prompt){
   if(placement?.prompt)prompt.append(renderSocratesFigure(q,item));
   const para=(en,ta)=>paragraph({en,ta,math:[]});
   function stage(name,step,number,exam,withFigure){
-    const block=el('section','','vp-stage');const head=el('div','','vp-stage-heading');const title=el('h3',number+'. '+name);head.append(title);
+    const block=el('section','','vp-stage');const head=el('div','','vp-stage-heading');const title=el('h3',number+'. ');
+    for(const [index,part] of name.split(/«([^»]+)»/).entries()){
+      title.append(index%2 ? math(part,false) : part);
+    }
+    head.append(title);
     if(exam){const mark=el('span',markLabel(step.m),'vp-mark');mark.dataset.marks=String(step.m);head.append(mark);}
     block.dataset.solutionStep=String(number);
     block.append(head);

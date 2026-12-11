@@ -198,7 +198,14 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
     assert int(panel.get_attribute("data-total")) == sum(marks)
     assert [int(m.get_attribute("data-marks")) for m in panel.locator(".vp-mark").all()] == marks
     for number, (stage, step) in enumerate(zip(panel.locator(".vp-stage").all(), item["steps"], strict=True), 1):
-        expect(stage.locator("h3")).to_have_text(f"{number}. {step[language]}")
+        heading = stage.locator("h3")
+        parts = re.split(r'«([^»]+)»', step[language])
+        if len(parts) == 1:
+            expect(heading).to_have_text(f"{number}. {step[language]}")
+        else:
+            prose = heading.evaluate('element => { const copy = element.cloneNode(true); copy.querySelectorAll(".katex").forEach(node => node.remove()); return copy.textContent; }')
+            assert prose == f"{number}. {''.join(parts[::2])}", (rid, number)
+            assert heading.locator('annotation[encoding="application/x-tex"]').all_text_contents() == page.evaluate('(forms)=>forms.map(localizeTex)', parts[1::2]), (rid, number)
         expected_tex = page.evaluate("(forms)=>forms.map(localizeTex)", step["math"])
         assert stage.locator(":scope > .formula annotation[encoding='application/x-tex']").all_text_contents() == expected_tex, (rid, number)
     if item.get("key"):

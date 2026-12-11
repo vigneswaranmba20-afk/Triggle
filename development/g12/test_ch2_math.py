@@ -27,7 +27,10 @@ def verify_inventory():
     assert len(expected_ids) == 112, len(expected_ids)
     assert set(ch2.keys()) == expected_ids, (expected_ids - set(ch2), set(ch2) - expected_ids)
     for qid, r in ch2.items():
-        assert r['prompt'] and all(b['en'].strip() and b['ta'].strip() for b in r['prompt']), qid
+        assert r['prompt'] and all(
+            b['en'].strip() or b['ta'].strip() or b['math'] for b in r['prompt']
+        ), qid
+        assert all(any(b[lang].strip() for b in r['prompt']) for lang in ('en','ta')), qid
         assert r['quick'] and all(b['en'].strip() and b['ta'].strip() for b in r['quick']), qid
         assert r['deep'] and all(b['en'].strip() and b['ta'].strip() for b in r['deep']), qid
         assert r['answer']['en'].strip() and r['answer']['ta'].strip() and r['answer']['math'], qid
