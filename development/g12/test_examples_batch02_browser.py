@@ -12,9 +12,9 @@ from test_browser import Silent
 from test_ch3_browser import SOCRATES_DATA, assert_socrates_paragraph
 
 
-def open_detailed(page, qid, language, *, touch=True):
+def open_detailed(page, qid, language, *, touch=True, held=False):
     """Exercise the reader expected by the authored route registry, not a DOM fallback."""
-    if qid not in SOCRATES_DATA:
+    if held or qid not in SOCRATES_DATA:
         expect(page.locator(".vp-toggle")).to_have_count(0)
         deep = page.locator("#deep")
         expect(deep).to_have_count(1)

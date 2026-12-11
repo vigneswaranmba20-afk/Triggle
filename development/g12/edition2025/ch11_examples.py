@@ -34,7 +34,6 @@ def ex(n, prompt, quick, deep, answer, **extra):
         quick=quick,
         deep=deep,
         answer=answer,
-        **(dict(assessmentHold=["en", "ta"]) if n in (20, 22) else {}),
         **extra,
     )
 
@@ -461,7 +460,8 @@ def records():
                  "பாடநூலின் கணக்கில் நான்கு விடைகளில் ஒன்று சரி. நான்கு தவறான விடைகளுடன் மேலும் ஒரு சரியான விடை எனக் கொண்டால் «p=1/5». அப்போது «P(X=7)=120(1/5)^7(4/5)^3» மற்றும் «P(X\\ge1)=1-(4/5)^{10}».")
            ],
            b("(i) «f(x) = \\binom{10}{x}\\left(\\frac{1}{4}\\right)^x\\left(\\frac{3}{4}\\right)^{10-x}»; (ii) «120\\left(\\frac{3^3}{4^{10}}\\right)»; (iii) «1 - \\left(\\frac{3}{4}\\right)^{10}».",
-             "(i) «f(x) = \\binom{10}{x}\\left(\\frac{1}{4}\\right)^x\\left(\\frac{3}{4}\\right)^{10-x}»; (ii) «120\\left(\\frac{3^3}{4^{10}}\\right)»; (iii) «1 - \\left(\\frac{3}{4}\\right)^{10}».")),
+             "(i) «f(x) = \\binom{10}{x}\\left(\\frac{1}{4}\\right)^x\\left(\\frac{3}{4}\\right)^{10-x}»; (ii) «120\\left(\\frac{3^3}{4^{10}}\\right)»; (iii) «1 - \\left(\\frac{3}{4}\\right)^{10}»."),
+           assessmentHold=["en"], assessmentOverlay=True),
 
         # Example 11.21
         ex(21,
@@ -495,9 +495,12 @@ def records():
                  r"\begin{aligned} \text{(i) } P(X = 2) &= \binom{6}{2}\left(\dfrac{1}{5}\right)^2\left(\dfrac{4}{5}\right)^4 = 15\left(\dfrac{4^4}{5^6}\right) \\ \text{(ii) } P(X \le 1) &= \left(\dfrac{4}{5}\right)^6 + 6\left(\dfrac{1}{5}\right)\left(\dfrac{4}{5}\right)^5 = \left(\dfrac{4}{5}\right)^5\left(\dfrac{4}{5} + \dfrac{6}{5}\right) = 2\left(\dfrac{4}{5}\right)^5 \\ \text{(iii) } P(X \ge 2) &= 1 - P(X \le 1) = 1 - 2\left(\dfrac{4}{5}\right)^5 \end{aligned}")
            ],
            [
+               b("The printed solution assumes independent selections. For example, if a batch has ten products, two of them defective, selecting six without replacement gives a different probability for selecting both defective products.",
+                 "அச்சிட்ட தீர்வு தேர்வுகள் சார்பற்றவை எனக் கருதுகிறது. எடுத்துக்காட்டாக, பத்துப் பொருட்களில் இரண்டு குறைபாடுள்ளவை எனில், மீண்டும் சேர்க்காமல் ஆறு பொருட்களைத் தேர்ந்தெடுக்கும்போது குறைபாடுள்ள இரண்டும் தேர்வாகும் நிகழ்தகவு வேறுபடும்.",
+                 r"\dfrac{\binom{2}{2}\binom{8}{4}}{\binom{10}{6}}=\dfrac13\ne\dfrac{3840}{15625}"),
                b("Notice how factoring out «\\left(\\frac{4}{5}\\right)^5» in (ii) simplifies «\\frac{4}{5} + \\frac{6}{5} = 2» cleanly.",
-                 "(ii)-இல் «\\left(\\frac{4}{5}\\right)^5»-ஐப் பொதுவாக எடுப்பதால் «\\frac{4}{5} + \\frac{6}{5} = 2» என எளிதாகச் சுருங்குகிறது.")
+                 "(ii)-இல் «\\left(\\frac{4}{5}\\right)^5»-ஐப் பொதுவாக எடுப்பதால் «\\frac{4}{5} + \\frac{6}{5} = 2» என எளிதாகச் சுருங்குகிறது."),
            ],
            b("(i) «15\\left(\\frac{4^4}{5^6}\\right)», (ii) «2\\left(\\frac{4}{5}\\right)^5», (iii) «1 - 2\\left(\\frac{4}{5}\\right)^5».",
-             "(i) «15\\left(\\frac{4^4}{5^6}\\right)», (ii) «2\\left(\\frac{4}{5}\\right)^5», (iii) «1 - 2\\left(\\frac{4}{5}\\right)^5».")),
+             "(i) «15\\left(\\frac{4^4}{5^6}\\right)», (ii) «2\\left(\\frac{4}{5}\\right)^5», (iii) «1 - 2\\left(\\frac{4}{5}\\right)^5»."), assessmentHold=["en", "ta"]),
     ]

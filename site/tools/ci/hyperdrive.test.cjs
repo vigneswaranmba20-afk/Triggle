@@ -221,9 +221,8 @@ test('SOCRATES universal route registry and fail-closed data-only eligibility', 
   const encode=value=>'window.SocratesGrade12 = '+JSON.stringify(value,null,2)+';\n';
   assert.equal(Object.keys(records).length,1563);
   const holds={
-    'g12-ch11-example-11.20':['en','ta'],
+    'g12-ch11-example-11.20':['en'],
     'g12-ch11-example-11.22':['en','ta'],
-    'g12-ch12-example-12.11':['en','ta'],
     'g12-ch1-ex1.8-q1':['en','ta'],
     'g12-ch2-ex2.7-q3-ii':['en','ta'],
     'g12-ch2-ex2.8-q4-i':['en','ta'],
@@ -248,7 +247,7 @@ test('SOCRATES universal route registry and fail-closed data-only eligibility', 
   };
   assert.deepEqual(Object.fromEntries(Object.entries(records).filter(([,r])=>r.assessmentHold)
     .map(([id,r])=>[id,r.assessmentHold])),holds);
-  const languageLimitedRubrics = new Set(['g12-ch10-ex10.2-q2', 'g12-ch12-ex12.2-q3-iii']);
+  const languageLimitedRubrics = new Set(['g12-ch10-ex10.2-q2', 'g12-ch11-example-11.20', 'g12-ch12-ex12.2-q3-iii']);
   assert.equal(validKeys.size,1562-Object.keys(holds).length+languageLimitedRubrics.size);
   for (const rid of Object.keys(holds)) {
     assert.equal(validKeys.has(rid), languageLimitedRubrics.has(rid));

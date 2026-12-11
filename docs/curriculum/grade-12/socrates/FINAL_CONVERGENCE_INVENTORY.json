@@ -2603,8 +2603,8 @@
       "eligibleReaderQuestionRoutes": 108,
       "existingExamAndDetailedExerciseRoutesPreserved": 0,
       "existingExamAndDetailedExampleRoutesPreserved": 0,
-      "newExamModeRoutes": 101,
-      "newDetailedModeRoutes": 101,
+      "newExamModeRoutes": 102,
+      "newDetailedModeRoutes": 102,
       "existingCanonicalFigureRoutes": 9,
       "dataDrivenInlineFigureRoutes": 9,
       "newIndependentPracticePairs": 4,
@@ -2628,8 +2628,7 @@
           "ta"
         ],
         "g12-ch11-example-11.20": [
-          "en",
-          "ta"
+          "en"
         ],
         "g12-ch11-example-11.22": [
           "en",
@@ -2644,7 +2643,7 @@
       "originalConceptMCQsInCatalogue": 12,
       "existingExactWholeQuestionExamMatches": 17,
       "dataDrivenMarks": {
-        "suggestedTotal": 89,
+        "suggestedTotal": 90,
         "officialWholeQuestionTotalWithSuggestedSteps": 12
       },
       "completeIds": [],
@@ -2758,7 +2757,7 @@
         "g12-ch11-ex11.6-q18": "site/data/textbook-fidelity/g12-ch11-ex11-6-2025.json",
         "g12-ch11-ex11.6-q20": "site/data/textbook-fidelity/g12-ch11-ex11-6-2025.json",
         "g12-ch11-ex11.6-q3": "site/data/textbook-fidelity/g12-ch11-ex11-6-2025.json",
-        "g12-ch11-example-11.20": "Source wording or printed answer affects scoring. See the canonical solution and reviewed exercise source fixture.",
+        "g12-ch11-example-11.20": "English distractor wording leaves the total choice count ambiguous. The Tamil prompt supports the four-choice calculation.",
         "g12-ch11-example-11.22": "Source wording or printed answer affects scoring. See the canonical solution and reviewed exercise source fixture."
       },
       "newRoutesEditorialPending": [
@@ -2855,6 +2854,7 @@
         "g12-ch11-example-11.18",
         "g12-ch11-example-11.19",
         "g12-ch11-example-11.2",
+        "g12-ch11-example-11.20",
         "g12-ch11-example-11.21",
         "g12-ch11-example-11.3",
         "g12-ch11-example-11.4",
@@ -2870,7 +2870,6 @@
         "g12-ch11-ex11.6-q18",
         "g12-ch11-ex11.6-q20",
         "g12-ch11-ex11.6-q3",
-        "g12-ch11-example-11.20",
         "g12-ch11-example-11.22"
       ]
     },
@@ -2881,18 +2880,14 @@
       "eligibleReaderQuestionRoutes": 94,
       "existingExamAndDetailedExerciseRoutesPreserved": 0,
       "existingExamAndDetailedExampleRoutesPreserved": 0,
-      "newExamModeRoutes": 93,
-      "newDetailedModeRoutes": 93,
+      "newExamModeRoutes": 94,
+      "newDetailedModeRoutes": 94,
       "existingCanonicalFigureRoutes": 0,
       "dataDrivenInlineFigureRoutes": 0,
       "newIndependentPracticePairs": 4,
       "explicitAssessmentHolds": {
         "g12-ch12-ex12.2-q3-iii": [
           "en"
-        ],
-        "g12-ch12-example-12.11": [
-          "en",
-          "ta"
         ]
       },
       "conceptLessonsInCatalogue": 2,
@@ -2903,7 +2898,7 @@
       "originalConceptMCQsInCatalogue": 6,
       "existingExactWholeQuestionExamMatches": 17,
       "dataDrivenMarks": {
-        "suggestedTotal": 81,
+        "suggestedTotal": 80,
         "officialWholeQuestionTotalWithSuggestedSteps": 14
       },
       "completeIds": [],
@@ -3002,8 +2997,7 @@
       "missingIds": [],
       "sourceBlocked": {
         "g12-ch12-ex12.2-q3-iii": "Open source and key ambiguity.",
-        "g12-ch12-ex12.2-q6-ii": "The printed key column differs; the draft verifies the original statement by enumeration.",
-        "g12-ch12-example-12.11": "Source wording or printed answer affects scoring. See the canonical solution and reviewed exercise source fixture."
+        "g12-ch12-ex12.2-q6-ii": "The printed key column differs; the draft verifies the original statement by enumeration."
       },
       "newRoutesEditorialPending": [
         "g12-ch12-ex12.1-q1-i",
@@ -3083,6 +3077,7 @@
         "g12-ch12-ex12.3-q9",
         "g12-ch12-example-12.1",
         "g12-ch12-example-12.10",
+        "g12-ch12-example-12.11",
         "g12-ch12-example-12.12",
         "g12-ch12-example-12.13",
         "g12-ch12-example-12.14",
@@ -3100,9 +3095,7 @@
         "g12-ch12-example-12.8",
         "g12-ch12-example-12.9"
       ],
-      "routesWithoutOverlay": [
-        "g12-ch12-example-12.11"
-      ]
+      "routesWithoutOverlay": []
     }
   ]
 }

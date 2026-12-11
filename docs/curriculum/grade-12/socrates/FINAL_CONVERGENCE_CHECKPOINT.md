@@ -202,6 +202,8 @@ The owner authorized this Grade 12 worked-example release batch and waived the s
 
 The batch accounts for all 248 worked examples previously missing overlays. It reuses 70 privately authored drafts and preserves the canonical bilingual steps, mathematics, diagrams and exact source anchors on 175 further routes. The remaining three examples retain the printed prompt and canonical worked solution with scoring held. Examples 11.20 and 11.22 depend on unstated sampling or guessing assumptions. Example 12.11 assigns a variable in Tamil that the English prompt leaves free.
 
+The subsequent [worked-example scoring audit](WORKED_EXAMPLE_SCORING_AUDIT.md) added Tamil suggested marks to 11.20 and bilingual suggested marks to 12.11. The English version of 11.20 and both versions of 11.22 retain their scoring holds.
+
 ## Access and release
 
 The existing live reader returned 200 with `X-G12-Access-Mode: PUBLIC` on the custom domain and the Cloudflare mirror. Anonymous Chromium journeys for Grades 9, 10 and 12 worked in English and Tamil on each host. The live reader currently returns `X-Robots-Tag: noindex, nofollow`. Its robots rules exclude the fragment reader and the live sitemap has 40 URLs for the existing indexable site. Cloudflare's baseline workflow verified deployment of the baseline SHA on both hosts. [Baseline quality workflow](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/48735809195) · [Baseline deployment workflow](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/48738100751) · [Live site](https://samacheermaths.in/site/)
