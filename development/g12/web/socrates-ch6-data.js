@@ -36504,5 +36504,2333 @@ window.SocratesGrade12 = {
         ]
       }
     ]
+  },
+  "g12-ch1-ex1.5-q1-i": {
+    "diagram": null,
+    "planEn": "The second equation supplies a unit first pivot. After swapping rows, use it to clear the first column below it.",
+    "checkEn": "Substituting the found values in the original rows gives two, three and one in order.",
+    "planTa": "இரண்டாம் சமன்பாடு முதல் நிரலில் ஒன்றை முதன்மை உறுப்பாகத் தருகிறது. நிரைகளை இடமாற்றிய பின் அதைப் பயன்படுத்திக் கீழுள்ள உறுப்புகளை நீக்குக.",
+    "checkTa": "கிடைத்த மதிப்புகளை மூல நிரைகளில் பிரதியிட்டால் முறையே இரண்டு, மூன்று, ஒன்று கிடைக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the augmented matrix for the system.",
+        "ta": "சமன்பாட்டுத் தொகுப்பின் விரிவுபடுத்தப்பட்ட அணியை எழுதுக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r}2&-2&3&2\\\\1&2&-1&3\\\\3&-1&2&1\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the first pivot to eliminate entries below it.",
+        "ta": "முதல் முதன்மை உறுப்புக்குக் கீழே உள்ள உறுப்புகளை நீக்குக.",
+        "math": [
+          "\\begin{gathered}R_1\\leftrightarrow R_2\\\\R_2\\leftarrow R_2-2R_1\\\\R_3\\leftarrow R_3-3R_1\\end{gathered}",
+          "\\left[\\begin{array}{rrr|r}1&2&-1&3\\\\0&-6&5&-4\\\\0&-7&5&-8\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the second pivot to clear the last row beneath it.",
+        "ta": "இரண்டாம் முதன்மை உறுப்புக்குக் கீழே உள்ள கடைசி நிரை உறுப்பை நீக்குக.",
+        "math": [
+          "\\begin{gathered}R_3\\leftarrow 6R_3\\\\R_3\\leftarrow R_3-7R_2\\end{gathered}",
+          "\\left[\\begin{array}{rrr|r}1&2&-1&3\\\\0&-6&5&-4\\\\0&0&-5&-20\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Start with the last row and back-substitute to find each unknown.",
+        "ta": "இறுதி நிரையிலிருந்து தொடங்கிப் பின்னோக்கிப் பிரதியிட்டு மாறிகளைக் காண்க.",
+        "math": [
+          "-5z=-20\\ \\Longrightarrow\\ z=4",
+          "y=\\dfrac{-4-5z}{-6}=4",
+          "x=3-2y+z=-1"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.5-q1-ii": {
+    "diagram": null,
+    "planEn": "The third original equation has first coefficient minus one. Swapping it into the top position keeps the first elimination integral.",
+    "checkEn": "Substituting into the third original equation gives minus three plus one plus four, which equals two.",
+    "planTa": "மூன்றாம் மூலச் சமன்பாட்டின் முதல் கெழு எதிர்ம ஒன்று. அதை முதல் நிரைக்கு மாற்றினால் தொடக்க நீக்கல் முழு எண்களிலேயே அமைகிறது.",
+    "checkTa": "மூன்றாம் மூலச் சமன்பாட்டில் பிரதியிட்டால் எதிர்ம மூன்று, ஒன்று மற்றும் நான்கு ஆகியவற்றின் கூடுதல் இரண்டு கிடைக்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the augmented matrix for the system.",
+        "ta": "சமன்பாட்டுத் தொகுப்பின் விரிவுபடுத்தப்பட்ட அணியை எழுதுக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r}2&4&6&22\\\\3&8&5&27\\\\-1&1&2&2\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the first pivot to eliminate entries below it.",
+        "ta": "முதல் முதன்மை உறுப்புக்குக் கீழே உள்ள உறுப்புகளை நீக்குக.",
+        "math": [
+          "\\begin{gathered}R_1\\leftrightarrow R_3\\\\R_2\\leftarrow R_2+3R_1\\\\R_3\\leftarrow R_3+2R_1\\end{gathered}",
+          "\\left[\\begin{array}{rrr|r}-1&1&2&2\\\\0&11&11&33\\\\0&6&10&26\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the second pivot to clear the last row beneath it.",
+        "ta": "இரண்டாம் முதன்மை உறுப்புக்குக் கீழே உள்ள கடைசி நிரை உறுப்பை நீக்குக.",
+        "math": [
+          "\\begin{gathered}R_2\\leftarrow \\frac{1}{11}R_2\\\\R_3\\leftarrow R_3-6R_2\\end{gathered}",
+          "\\left[\\begin{array}{rrr|r}-1&1&2&2\\\\0&1&1&3\\\\0&0&4&8\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Start with the last row and back-substitute to find each unknown.",
+        "ta": "இறுதி நிரையிலிருந்து தொடங்கிப் பின்னோக்கிப் பிரதியிட்டு மாறிகளைக் காண்க.",
+        "math": [
+          "4z=8\\ \\Longrightarrow\\ z=2",
+          "y=3-z=1",
+          "x=y+2z-2=3"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.5-q2": {
+    "diagram": null,
+    "planEn": "Set each divisor equal to zero to get the input for its remainder. The first divisor gives the negative input.",
+    "checkEn": "The reconstructed polynomial gives twenty-one, sixty-one and nine at the three divisor roots in the stated order.",
+    "planTa": "ஒவ்வொரு வகுப்பானையும் பூச்சியமாக்கினால் அதற்குரிய மீதியைத் தரும் உள்ளீடு கிடைக்கும். முதல் வகுப்பான் எதிர்ம உள்ளீட்டைத் தருகிறது.",
+    "checkTa": "கிடைத்த பல்லுறுப்புக்கோவையை வகுப்பான்களின் மூன்று பூச்சியங்களில் மதிப்பிட்டால் கொடுத்த வரிசையில் இருபத்தொன்று, அறுபத்தொன்று, ஒன்பது கிடைக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the augmented matrix for the system.",
+        "ta": "சமன்பாட்டுத் தொகுப்பின் விரிவுபடுத்தப்பட்ட அணியை எழுதுக.",
+        "math": [
+          "\\begin{gathered}f(-3)=21\\\\f(5)=61\\\\f(1)=9\\end{gathered}",
+          "\\left[\\begin{array}{rrr|r}9&-3&1&21\\\\25&5&1&61\\\\1&1&1&9\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the first pivot to eliminate entries below it.",
+        "ta": "முதல் முதன்மை உறுப்புக்குக் கீழே உள்ள உறுப்புகளை நீக்குக.",
+        "math": [
+          "\\begin{gathered}R_1\\leftrightarrow R_3\\\\R_2\\leftarrow R_2-25R_1\\\\R_3\\leftarrow R_3-9R_1\\end{gathered}",
+          "\\left[\\begin{array}{rrr|r}1&1&1&9\\\\0&-20&-24&-164\\\\0&-12&-8&-60\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the second pivot to clear the last row beneath it.",
+        "ta": "இரண்டாம் முதன்மை உறுப்புக்குக் கீழே உள்ள கடைசி நிரை உறுப்பை நீக்குக.",
+        "math": [
+          "\\begin{gathered}R_3\\leftarrow 5R_3\\\\R_3\\leftarrow R_3-3R_2\\end{gathered}",
+          "\\left[\\begin{array}{rrr|r}1&1&1&9\\\\0&-20&-24&-164\\\\0&0&32&192\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Start with the last row and back-substitute to find each unknown.",
+        "ta": "இறுதி நிரையிலிருந்து தொடங்கிப் பின்னோக்கிப் பிரதியிட்டு மாறிகளைக் காண்க.",
+        "math": [
+          "32c=192\\ \\Longrightarrow\\ c=6",
+          "b=\\dfrac{164-24c}{20}=1",
+          "a=9-b-c=2"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.5-q3": {
+    "diagram": null,
+    "planEn": "Use the three invested amounts in rupees as the unknowns. Multiply the two interest equations by one hundred to clear the percentage denominators.",
+    "checkEn": "The annual interests are eighteen hundred, twelve hundred and eighteen hundred rupees. They add to forty-eight hundred, and the third exceeds the second by six hundred.",
+    "planTa": "மூன்று முதலீட்டுத் தொகைகளையும் ரூபாயில் மாறிகளாகக் கொள்க. விழுக்காட்டுப் பகுதிகளை நீக்க வட்டிக்கான இரு சமன்பாடுகளையும் நூறால் பெருக்குக.",
+    "checkTa": "மூன்று ஆண்டு வட்டிகளும் முறையே ஆயிரத்து எண்ணூறு, ஆயிரத்து இருநூறு, ஆயிரத்து எண்ணூறு ரூபாய். அவற்றின் கூடுதல் நான்காயிரத்து எண்ணூறு. மூன்றாவது வட்டி இரண்டாவதைவிட அறுநூறு அதிகம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the augmented matrix for the system.",
+        "ta": "சமன்பாட்டுத் தொகுப்பின் விரிவுபடுத்தப்பட்ட அணியை எழுதுக.",
+        "math": [
+          "x+y+z=65{,}000",
+          "6x+8y+9z=480{,}000",
+          "9z-8y=60{,}000",
+          "\\left[\\begin{array}{rrr|r}1&1&1&65000\\\\6&8&9&480000\\\\0&-8&9&60000\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the first pivot to eliminate entries below it.",
+        "ta": "முதல் முதன்மை உறுப்புக்குக் கீழே உள்ள உறுப்புகளை நீக்குக.",
+        "math": [
+          "R_2\\leftarrow R_2-6R_1",
+          "\\left[\\begin{array}{rrr|r}1&1&1&65000\\\\0&2&3&90000\\\\0&-8&9&60000\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the second pivot to clear the last row beneath it.",
+        "ta": "இரண்டாம் முதன்மை உறுப்புக்குக் கீழே உள்ள கடைசி நிரை உறுப்பை நீக்குக.",
+        "math": [
+          "R_3\\leftarrow R_3+4R_2",
+          "\\left[\\begin{array}{rrr|r}1&1&1&65000\\\\0&2&3&90000\\\\0&0&21&420000\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Start with the last row and back-substitute to find each unknown.",
+        "ta": "இறுதி நிரையிலிருந்து தொடங்கிப் பின்னோக்கிப் பிரதியிட்டு மாறிகளைக் காண்க.",
+        "math": [
+          "z=\\dfrac{420{,}000}{21}=20{,}000",
+          "y=\\dfrac{90{,}000-3z}{2}=15{,}000",
+          "x=65{,}000-y-z=30{,}000"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.5-q4": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2023",
+      "question": "44A",
+      "marks": 5
+    },
+    "planEn": "For each point the first coefficient is the square of its horizontal coordinate. The second coefficient is the coordinate itself and keeps its sign.",
+    "checkEn": "At the friend’s horizontal coordinate the path has height sixty. The point lies on the reconstructed path, so he meets his friend.",
+    "planTa": "ஒவ்வொரு புள்ளிக்கும் முதல் கெழு அதன் கிடைமட்ட ஆயத்தொலைவின் வர்க்கம். இரண்டாம் கெழு அதே ஆயத்தொலைவு என்பதால் அதன் குறி மாறாது.",
+    "checkTa": "நண்பனின் கிடைமட்ட ஆயத்தொலைவில் பாதையின் உயரம் அறுபது. அப்புள்ளி கிடைத்த பாதையில் அமைவதால் சிறுவன் நண்பனைச் சந்திப்பான்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Turn the three points into an augmented system.",
+        "ta": "மூன்று புள்ளிகளையும் கொண்டு விரிவுபடுத்தப்பட்ட அணியை அமைக்கவும்.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r}36&-6&1&8\\\\4&-2&1&-12\\\\9&3&1&8\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Reduce to echelon form and obtain the constant term.",
+        "ta": "ஏறுபடி வடிவத்திற்குக் குறைத்து மாறிலி உறுப்பைக் காண்க.",
+        "math": [
+          "\\begin{gathered}R_1\\leftrightarrow R_2\\\\R_2\\leftarrow R_2-9R_1\\\\R_3\\leftarrow 4R_3\\\\R_3\\leftarrow R_3-9R_1\\end{gathered}",
+          "\\left[\\begin{array}{rrr|r}4&-2&1&-12\\\\0&12&-8&116\\\\0&30&-5&140\\end{array}\\right]",
+          "\\begin{gathered}R_2\\leftarrow \\frac{1}{4}R_2\\\\R_3\\leftarrow R_3-10R_2\\end{gathered}",
+          "\\left[\\begin{array}{rrr|r}4&-2&1&-12\\\\0&3&-2&29\\\\0&0&15&-150\\end{array}\\right]",
+          "15c=-150\\ \\Longrightarrow\\ c=-10"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute into the second row to find the linear coefficient.",
+        "ta": "இரண்டாம் நிரையில் பிரதியிட்டு நேரியல் கெழுவைக் காண்க.",
+        "math": [
+          "b=\\dfrac{29+2c}{3}=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute into the first row and write the path equation.",
+        "ta": "முதல் நிரையில் பிரதியிட்டுப் பாதைச் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "a=\\dfrac{-12+2b-c}{4}=1",
+          "y=x^2+3x-10"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Calculate the height at seven and decide whether he meets his friend.",
+        "ta": "ஏழில் உயரத்தைக் கணக்கிட்டுச் சிறுவன் நண்பனைச் சந்திப்பானா எனத் தீர்மானிக்கவும்.",
+        "math": [
+          "y(7)=49+21-10=60"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.6-q1-i": {
+    "diagram": null,
+    "planEn": "The first leading entry is already one. Use the second pivot after clearing the lower two entries in the first column.",
+    "checkEn": "All three coefficient columns have pivots. Substituting the proposed values gives the three original constants two, seven and four.",
+    "planTa": "முதல் முதன்மை உறுப்பு ஏற்கெனவே ஒன்று. முதல் நிரலின் கீழ் இரு உறுப்புகளை நீக்கிய பின் இரண்டாம் முதன்மை உறுப்பைப் பயன்படுத்துக.",
+    "checkTa": "கெழு அணியின் மூன்று நிரல்களிலும் முதன்மை உறுப்புகள் உள்ளன. கிடைத்த மதிப்புகளைப் பிரதியிட இரண்டு, ஏழு, நான்கு ஆகிய கொடுத்த மாறிலிகள் கிடைக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the augmented matrix.",
+        "ta": "விரிவுபடுத்தப்பட்ட அணியை எழுதுக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r}1&-1&2&2\\\\2&1&4&7\\\\4&-1&1&4\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Clear below the first and second pivots.",
+        "ta": "முதல், இரண்டாம் முதன்மை உறுப்புகளுக்குக் கீழே உள்ளவற்றை நீக்குக.",
+        "math": [
+          "\\begin{gathered}R_2\\leftarrow R_2-2R_1\\\\R_3\\leftarrow R_3-4R_1\\end{gathered}",
+          "R_3\\leftarrow R_3-R_2",
+          "\\left[\\begin{array}{rrr|r}1&-1&2&2\\\\0&3&0&3\\\\0&0&-7&-7\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare the coefficient and augmented ranks.",
+        "ta": "கெழு அணியின் தரத்தையும் விரிவுபடுத்தப்பட்ட அணியின் தரத்தையும் ஒப்பிடுக.",
+        "math": [
+          "\\rho(A)=\\rho([A\\mid B])=3"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Read the last two rows and substitute into the first.",
+        "ta": "இறுதி இரு நிரைகளின் மதிப்புகளை முதல் நிரையில் பிரதியிடுக.",
+        "math": [
+          "z=1,\\quad y=1,\\quad x=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.6-q1-ii": {
+    "diagram": null,
+    "planEn": "The second equation has a unit first pivot. After swapping it upward, elimination shows that the third row supplies no extra condition.",
+    "checkEn": "The third source equation equals twice the first plus the second, including the right-hand side. The parameter can be any real number.",
+    "planTa": "இரண்டாம் சமன்பாட்டின் முதல் முதன்மை உறுப்பு ஒன்று. அதை மேலே இடமாற்றிய பின் செய்யும் நீக்கல் மூன்றாம் நிரை கூடுதல் நிபந்தனை தரவில்லை என்பதைக் காட்டுகிறது.",
+    "checkTa": "மூன்றாம் மூல சமன்பாடு முதல் சமன்பாட்டின் இருமடங்கையும் இரண்டாம் சமன்பாட்டையும் கூட்டியதற்குச் சமம். இது வலப்புறத்துக்கும் பொருந்தும். அளபுரு எந்த மெய்யெண்ணாகவும் இருக்கலாம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the augmented matrix.",
+        "ta": "விரிவுபடுத்தப்பட்ட அணியை எழுதுக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r}3&1&1&2\\\\1&-3&2&1\\\\7&-1&4&5\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Eliminate below the pivots to show the zero row.",
+        "ta": "முதன்மை உறுப்புகளுக்குக் கீழே நீக்கி பூச்சிய நிரையைக் காட்டுக.",
+        "math": [
+          "R_1\\leftrightarrow R_2",
+          "\\begin{gathered}R_2\\leftarrow R_2-3R_1\\\\R_3\\leftarrow R_3-7R_1\\end{gathered}",
+          "R_3\\leftarrow R_3-2R_2",
+          "\\left[\\begin{array}{rrr|r}1&-3&2&1\\\\0&10&-5&-1\\\\0&0&0&0\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare the ranks and identify one free variable.",
+        "ta": "தரங்களை ஒப்பிட்டு ஒரு கட்டற்ற மாறியை அடையாளம் காண்க.",
+        "math": [
+          "\\rho(A)=\\rho([A\\mid B])=2<3"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Choose the free variable and express the other two in terms of it.",
+        "ta": "கட்டற்ற மாறியைத் தேர்ந்து மற்ற இரு மாறிகளையும் அதன் மூலம் எழுதுக.",
+        "math": [
+          "z=t,\\quad t\\in\\mathbb R",
+          "y=\\dfrac{5t-1}{10}",
+          "x=\\dfrac{7-5t}{10}"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.6-q1-iii": {
+    "diagram": null,
+    "planEn": "The third coefficient row is the sum of the first two. The right-hand side must have the same dependency for consistency.",
+    "checkEn": "The first two equations would require six on the right of the third equation. The given value is four, so the system is inconsistent.",
+    "planTa": "மூன்றாம் கெழு நிரை முதல் இரு நிரைகளின் கூடுதல். ஒருங்கமைவுக்காக வலப்புறத்திலும் அதே சார்பு இருக்க வேண்டும்.",
+    "checkTa": "முதல் இரு சமன்பாடுகளால் மூன்றாம் சமன்பாட்டின் வலப்புறம் ஆறு ஆக வேண்டும். கொடுத்த மதிப்பு நான்கு என்பதால் தொகுப்பு ஒருங்கமைவில்லாதது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the augmented matrix.",
+        "ta": "விரிவுபடுத்தப்பட்ட அணியை எழுதுக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r}2&2&1&5\\\\1&-1&1&1\\\\3&1&2&4\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Eliminate the last coefficient row and check that the first two are independent.",
+        "ta": "இறுதிக் கெழு நிரையை நீக்கி முதல் இரு நிரைகளும் சார்பற்றவை என்பதைச் சரிபார்க்கவும்.",
+        "math": [
+          "R_3\\leftarrow R_3-R_1-R_2",
+          "\\begin{vmatrix}2&2\\\\1&-1\\end{vmatrix}=-4\\ne0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare the ranks and read the contradictory equation.",
+        "ta": "தரங்களை ஒப்பிட்டு முரண்பட்ட சமன்பாட்டைப் படிக்கவும்.",
+        "math": [
+          "\\rho(A)=2,\\quad\\rho([A\\mid B])=3",
+          "0=-2"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.6-q1-iv": {
+    "diagram": null,
+    "planEn": "Each lower row is a multiple of the first row, including the right-hand side. One original equation remains after elimination.",
+    "checkEn": "Substituting into the first equation gives two for any two real parameter values. The other equations are satisfied because they are its multiples.",
+    "planTa": "வலப்பக்க உறுப்பையும் சேர்த்து கீழுள்ள ஒவ்வொரு நிரையும் முதல் நிரையின் மடங்கு. நீக்கலுக்குப் பின் ஒரே ஒரு மூல சமன்பாடு எஞ்சும்.",
+    "checkTa": "எந்த இரு மெய் அளபுரு மதிப்புகளையும் பிரதியிட்டால் முதல் சமன்பாட்டில் இரண்டு கிடைக்கிறது. மற்ற சமன்பாடுகளும் அதன் மடங்குகள் என்பதால் நிறைவடைகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the augmented matrix.",
+        "ta": "விரிவுபடுத்தப்பட்ட அணியை எழுதுக.",
+        "math": [
+          "\\left[\\begin{array}{rrr|r}2&-1&1&2\\\\6&-3&3&6\\\\4&-2&2&4\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the row multiples and compare the ranks.",
+        "ta": "நிரைகளின் மடங்குகளைக் கழித்துத் தரங்களை ஒப்பிடுக.",
+        "math": [
+          "\\begin{gathered}R_2\\leftarrow R_2-3R_1\\\\R_3\\leftarrow R_3-2R_1\\end{gathered}",
+          "\\left[\\begin{array}{rrr|r}2&-1&1&2\\\\0&0&0&0\\\\0&0&0&0\\end{array}\\right]",
+          "\\rho(A)=\\rho([A\\mid B])=1<3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Choose the two free variables and solve the remaining equation.",
+        "ta": "இரு கட்டற்ற மாறிகளைத் தேர்ந்தெடுத்து எஞ்சிய சமன்பாட்டைத் தீர்க்கவும்.",
+        "math": [
+          "y=s,\\quad z=t,\\quad s,t\\in\\mathbb R",
+          "x=\\dfrac{2+s-t}{2}"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.6-q2-i": {
+    "diagram": null,
+    "planEn": "The determinant isolates two exceptional parameter values. At one the coefficient rows agree, so compatibility depends on their constants.",
+    "checkEn": "At minus two, the third complete row is the negative of the first two added together. That singular case remains consistent.",
+    "planTa": "அணிக்கோவை இரு விதிவிலக்கான அளபுரு மதிப்புகளைத் தருகிறது. ஒன்றில் கெழு நிரைகள் சமம் என்பதால் ஒருங்கமைவு மாறிலிகளைப் பொறுத்தது.",
+    "checkTa": "எதிர்ம இரண்டில் முதல் இரு முழு நிரைகளின் கூடுதலின் எதிர்மமே மூன்றாம் நிரை. அந்தத் தரம் குறைந்த நிலையிலும் ஒருங்கமைவு உள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the parameter values at which the coefficient rank can fall.",
+        "ta": "கெழு அணியின் தரம் குறையக்கூடிய அளபுரு மதிப்புகளைக் காண்க.",
+        "math": [
+          "\\det A=-2(k-1)^2(k+2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At one, subtract the first equation from the second.",
+        "ta": "ஒன்றில் இரண்டாம் சமன்பாட்டிலிருந்து முதலாம் சமன்பாட்டைக் கழிக்கவும்.",
+        "math": [
+          "[A\\mid B]=\\left[\\begin{array}{rrr|r}1&-2&1&1\\\\1&-2&1&-2\\\\1&-2&1&1\\end{array}\\right]",
+          "0=-3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare the ranks and state the inconsistent case.",
+        "ta": "தரங்களை ஒப்பிட்டு ஒருங்கமைவில்லாத நிலையை எழுதுக.",
+        "math": [
+          "\\rho(A)=1,\\quad\\rho([A\\mid B])=2",
+          "k=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.6-q2-ii": {
+    "diagram": null,
+    "planEn": "The matrix is square with three unknowns. The determinant test establishes the full-rank case for every nonexceptional parameter.",
+    "checkEn": "At the two zeros the coefficient rank is below three. The corresponding systems therefore cannot have a unique solution.",
+    "planTa": "மூன்று மாறிகளைக் கொண்ட கெழு அணி சதுரமானது. விதிவிலக்கான மதிப்புகளைத் தவிர மற்ற எல்லா அளபுரு மதிப்புகளிலும் அணிக்கோவை முழுத் தரத்தை நிறுவுகிறது.",
+    "checkTa": "இரு பூச்சிய மதிப்புகளிலும் கெழு அணியின் தரம் மூன்றைவிடக் குறைவு. எனவே அந்தத் தொகுப்புகளுக்கு ஒரே ஒரு தீர்வு கிடைக்காது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Calculate and factor the determinant.",
+        "ta": "அணிக்கோவையைக் கணக்கிட்டுக் காரணிப்படுத்துக.",
+        "math": [
+          "\\det A=-2(k-1)^2(k+2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "A nonzero determinant gives three pivots for three unknowns.",
+        "ta": "பூச்சியமற்ற அணிக்கோவை மூன்று மாறிகளுக்கு மூன்று முதன்மை உறுப்புகளைத் தருகிறது.",
+        "math": [
+          "\\rho(A)=\\rho([A\\mid B])=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Exclude the two determinant zeros.",
+        "ta": "அணிக்கோவை பூச்சியமாகும் இரு மதிப்புகளை விலக்குக.",
+        "math": [
+          "k\\notin\\{1,-2\\}"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.6-q2-iii": {
+    "diagram": null,
+    "planEn": "Infinite solutions require a consistent singular system. At minus two check the complete rows so the constants are included in the dependency.",
+    "checkEn": "The first two coefficient rows are independent, leaving one free variable. At the other determinant zero the unequal constants cause a contradiction.",
+    "planTa": "எண்ணற்ற தீர்வுகளுக்கு தரம் குறைந்த ஒருங்கமைவுள்ள தொகுப்பு தேவை. எதிர்ம இரண்டில் முழு நிரைகளை ஒப்பிட்டு மாறிலிகளும் சார்பில் உள்ளதைச் சரிபார்க்கவும்.",
+    "checkTa": "முதல் இரு கெழு நிரைகள் சார்பற்றவை; ஒரு மாறி கட்டற்றதாக எஞ்சுகிறது. மற்ற பூச்சிய மதிப்பில் சமமற்ற மாறிலிகள் முரண்பாட்டைத் தருகின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the determinant zeros.",
+        "ta": "அணிக்கோவை பூச்சியமாகும் மதிப்புகளைக் காண்க.",
+        "math": [
+          "\\det A=-2(k-1)^2(k+2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "At minus two, check dependency and a nonzero minor.",
+        "ta": "எதிர்ம இரண்டில் நிரைச் சார்பையும் பூச்சியமற்ற சிற்றணிக்கோவையையும் சரிபார்க்கவும்.",
+        "math": [
+          "[A\\mid B]=\\left[\\begin{array}{rrr|r}-2&-2&1&1\\\\1&4&1&-2\\\\1&-2&-2&1\\end{array}\\right]",
+          "R_3=-R_1-R_2",
+          "\\begin{vmatrix}-2&-2\\\\1&4\\end{vmatrix}=-6\\ne0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use equal ranks below three to identify infinitely many solutions.",
+        "ta": "மூன்றைவிடக் குறைவான சமத் தரங்களால் எண்ணற்ற தீர்வுகள் அமையும் நிலையை அறிக.",
+        "math": [
+          "\\rho(A)=\\rho([A\\mid B])=2<3",
+          "k=-2"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.6-q3-i": {
+    "diagram": null,
+    "planEn": "The first and third equations differ only in the last coefficient and the constant. Subtract them before considering any division.",
+    "checkEn": "At lambda equal to five the first and third coefficient rows coincide. They cannot require different right-hand sides.",
+    "planTa": "முதல் மற்றும் மூன்றாம் சமன்பாடுகள் கடைசிக் கெழுவிலும் மாறிலியிலும் மட்டுமே வேறுபடுகின்றன. வகுப்பதற்கு முன் அவற்றைக் கழிக்கவும்.",
+    "checkTa": "லாம்டா ஐந்து எனில் முதல் மற்றும் மூன்றாம் கெழு நிரைகள் ஒன்றாகின்றன. அவற்றின் வலப்பக்கங்கள் வெவ்வேறாக இருக்க முடியாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract the first equation from the third.",
+        "ta": "மூன்றாம் சமன்பாட்டிலிருந்து முதலாம் சமன்பாட்டைக் கழிக்கவும்.",
+        "math": [
+          "R_3\\leftarrow R_3-R_1",
+          "(\\lambda-5)z=\\mu-9"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Make the left side zero while keeping a nonzero right side.",
+        "ta": "இடப்புறத்தைப் பூச்சியமாக்கி வலப்புறத்தைப் பூச்சியமற்றதாக வைத்துக்கொள்க.",
+        "math": [
+          "0=\\mu-9\\ne0",
+          "\\begin{vmatrix}2&3\\\\7&3\\end{vmatrix}=-15\\ne0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Compare the unequal ranks and state the parameter conditions.",
+        "ta": "சமமற்ற தரங்களை ஒப்பிட்டு அளபுரு நிபந்தனைகளை எழுதுக.",
+        "math": [
+          "\\rho(A)=2,\\quad\\rho([A\\mid B])=3",
+          "\\lambda=5,\\quad\\mu\\ne9"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.6-q3-ii": {
+    "diagram": null,
+    "planEn": "When the last coefficient after subtraction is nonzero, the last unknown is fixed. The first two rows then determine the first two unknowns.",
+    "checkEn": "The leading order-two minor is nonzero regardless of the parameter on the right. Hence the constant parameter can be any real number.",
+    "planTa": "கழித்த பின் கடைசிக் கெழு பூச்சியமற்றதாக இருந்தால் கடைசி மாறி தீர்மானிக்கப்படுகிறது. பிறகு முதல் இரு நிரைகளும் முதல் இரு மாறிகளைத் தீர்மானிக்கின்றன.",
+    "checkTa": "முதல் இரு நிரல், நிரைகளின் இரண்டாம் வரிசைச் சிற்றணிக்கோவை வலப்பக்க அளபுருவைப் பொறுத்ததல்ல; அது பூச்சியமற்றது. எனவே மாறிலி அளபுரு எந்த மெய்யெண்ணாகவும் இருக்கலாம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract the first equation from the third.",
+        "ta": "மூன்றாம் சமன்பாட்டிலிருந்து முதலாம் சமன்பாட்டைக் கழிக்கவும்.",
+        "math": [
+          "(\\lambda-5)z=\\mu-9"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the last pivot and verify the other two pivots.",
+        "ta": "கடைசி முதன்மை உறுப்பைக் கண்டு மற்ற இரு முதன்மை உறுப்புகளையும் உறுதி செய்க.",
+        "math": [
+          "z=\\dfrac{\\mu-9}{\\lambda-5}",
+          "\\begin{vmatrix}2&3\\\\7&3\\end{vmatrix}=-15\\ne0",
+          "\\rho(A)=\\rho([A\\mid B])=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State when the unique solution exists.",
+        "ta": "ஒரே ஒரு தீர்வு அமையும் நிலையை எழுதுக.",
+        "math": [
+          "\\lambda\\ne5,\\quad\\mu\\in\\mathbb R"
+        ]
+      }
+    ]
+  },
+  "g12-ch1-ex1.6-q3-iii": {
+    "diagram": null,
+    "planEn": "With a zero last coefficient, consistency requires a zero last constant as well. The top two rows then leave one free unknown.",
+    "checkEn": "For these parameter values the last equation repeats the first exactly. The first two coefficient rows remain independent.",
+    "planTa": "கடைசிக் கெழு பூச்சியமாக இருந்தால் ஒருங்கமைவுக்குக் கடைசி மாறிலியும் பூச்சியமாக வேண்டும். முதல் இரு நிரைகளால் ஒரு மாறி கட்டற்றதாக எஞ்சும்.",
+    "checkTa": "இந்த அளபுரு மதிப்புகளில் கடைசிச் சமன்பாடு முதலாம் சமன்பாட்டின் மறுபதிப்பு. முதல் இரு கெழு நிரைகள் தொடர்ந்து சார்பற்றவையாக உள்ளன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract the first equation from the third.",
+        "ta": "மூன்றாம் சமன்பாட்டிலிருந்து முதலாம் சமன்பாட்டைக் கழிக்கவும்.",
+        "math": [
+          "(\\lambda-5)z=\\mu-9"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Make the third row zero and retain two independent rows.",
+        "ta": "மூன்றாம் நிரையைப் பூச்சியமாக்கி இரு சார்பற்ற நிரைகளை வைத்துக்கொள்க.",
+        "math": [
+          "0=0",
+          "\\begin{vmatrix}2&3\\\\7&3\\end{vmatrix}=-15\\ne0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use equal ranks below three to conclude infinitely many solutions.",
+        "ta": "மூன்றைவிடக் குறைவான சமத் தரங்களால் எண்ணற்ற தீர்வுகள் உள்ளன என முடிவு செய்க.",
+        "math": [
+          "\\rho(A)=\\rho([A\\mid B])=2<3",
+          "\\lambda=5,\\quad\\mu=9"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.5-q1-i": {
+    "diagram": null,
+    "planEn": "With a nonzero denominator, the modulus of the quotient equals the quotient of the two moduli.",
+    "checkEn": "Rationalizing gives «\\frac{2i}{3+4i}=\\frac{8+6i}{25}». Taking the modulus directly gives «\\frac{\\sqrt{8^2+6^2}}{25}=\\frac{10}{25}=\\frac25».",
+    "planTa": "பகுதி பூச்சியமற்றதாக இருந்தால், ஈவின் மட்டு மதிப்பு தனித்தனி மட்டு மதிப்புகளின் ஈவுக்குச் சமம்.",
+    "checkTa": "பகுதியை மெய்யாக்கினால் «\\frac{2i}{3+4i}=\\frac{8+6i}{25}» கிடைக்கும். அதன் மட்டை நேரடியாகக் கண்டால் «\\frac{\\sqrt{8^2+6^2}}{25}=\\frac{10}{25}=\\frac25» கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the moduli of the numerator and denominator.",
+        "ta": "தொகுதி மற்றும் பகுதியின் மட்டு மதிப்புகளைக் காண்க.",
+        "math": [
+          "|2i|=2,\\quad |3+4i|=\\sqrt{3^2+4^2}=5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Divide by the nonzero denominator modulus.",
+        "ta": "பூச்சியமற்ற பகுதியின் மட்டு மதிப்பால் வகுக்கவும்.",
+        "math": [
+          "\\left|\\frac{2i}{3+4i}\\right|=\\frac{|2i|}{|3+4i|}=\\frac25"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.5-q1-ii": {
+    "diagram": null,
+    "planEn": "The denominators are conjugates. Their product gives a real common denominator, so the sum simplifies before the modulus is taken.",
+    "checkEn": "Multiplying the sum by its conjugate gives «(2-2i)(2+2i)=8». The modulus is the positive square root.",
+    "planTa": "இரு பகுதிகளும் ஒன்றுக்கொன்று இணைக் கலப்பெண்கள். அவற்றின் பெருக்கற்பலன் மெய்யெண் பொதுப்பகுதியைக் கொடுப்பதால், மட்டு காண்பதற்கு முன் கூடுதலைச் சுருக்கலாம்.",
+    "checkTa": "கூடுதலை அதன் இணைக் கலப்பெண்ணால் பெருக்கினால் «(2-2i)(2+2i)=8» கிடைக்கும். அதன் மிகை வர்க்கமூலம் மட்டு மதிப்பாகும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Combine both fractions over a real common denominator.",
+        "ta": "இரு பின்னங்களையும் மெய்யெண்ணாகிய பொதுப்பகுதியில் கூட்டுக.",
+        "math": [
+          "(1+i)(1-i)=2",
+          "\\begin{aligned}(2-i)(1-i)&=1-3i\\\\(1-2i)(1+i)&=3-i\\end{aligned}",
+          "\\frac{2-i}{1+i}+\\frac{1-2i}{1-i}=\\frac{4-4i}{2}=2-2i"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take the modulus of the resulting rectangular form.",
+        "ta": "கிடைத்த செவ்வக வடிவத்தின் மட்டு மதிப்பைக் காண்க.",
+        "math": [
+          "|2-2i|=\\sqrt{2^2+(-2)^2}=2\\sqrt2"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.5-q1-iii": {
+    "diagram": null,
+    "planEn": "A product’s modulus is the product of the factor moduli. Here the same factor occurs ten times.",
+    "checkEn": "Direct squaring gives «(1-i)^2=-2i», so the tenth power is «(-2i)^5=-32i». Its modulus is 32.",
+    "planTa": "பெருக்கற்பலனின் மட்டு என்பது காரணிகளின் மட்டுகளின் பெருக்கற்பலன். இங்கு ஒரே காரணி பத்து முறை வருகிறது.",
+    "checkTa": "நேரடியாக வர்க்கப்படுத்தினால் «(1-i)^2=-2i» கிடைக்கும். எனவே பத்தாம் அடுக்கு «(-2i)^5=-32i». அதன் மட்டு 32.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the modulus of the base from its two components.",
+        "ta": "அடிமானத்தின் இரு பகுதிகளிலிருந்து அதன் மட்டு மதிப்பைக் காண்க.",
+        "math": [
+          "|1-i|=\\sqrt{1^2+(-1)^2}=\\sqrt2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Raise the base modulus to the tenth power.",
+        "ta": "அடிமானத்தின் மட்டு மதிப்பைப் பத்தாம் அடுக்கிற்கு உயர்த்துக.",
+        "math": [
+          "|(1-i)^{10}|=(\\sqrt2)^{10}=2^5=32"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.5-q1-iv": {
+    "diagram": null,
+    "planEn": "The last two factors have the same squared modulus because their component magnitudes are three and four in opposite order.",
+    "checkEn": "Direct multiplication gives «(3-4i)(4-3i)=-25i» and then «2i(-25i)=50», a positive real number with modulus 50.",
+    "planTa": "இறுதி இரு காரணிகளிலும் பகுதிகளின் தனிமதிப்புகள் மூன்று, நான்கு என இடம் மாறியுள்ளன. அதனால் அவற்றின் மட்டு வர்க்கங்கள் சமம்.",
+    "checkTa": "நேரடியாகப் பெருக்கினால் முதலில் «(3-4i)(4-3i)=-25i», பின்னர் «2i(-25i)=50» கிடைக்கும். அந்த மிகை மெய்யெண்ணின் மட்டு 50.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the modulus of each factor.",
+        "ta": "ஒவ்வொரு காரணியின் மட்டு மதிப்பையும் காண்க.",
+        "math": [
+          "|2i|=2,\\quad |3-4i|=|4-3i|=5"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply the three moduli.",
+        "ta": "மூன்று மட்டு மதிப்புகளையும் பெருக்குக.",
+        "math": [
+          "|2i(3-4i)(4-3i)|=2\\cdot5\\cdot5=50"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.5-q10-i": {
+    "diagram": null,
+    "planEn": "The modulus gives the sum of the two component squares. Their difference is the given real part, and the imaginary coefficient determines how the signs pair.",
+    "checkEn": "Squaring directly gives «\\left(\\frac{3+i}{\\sqrt2}\\right)^2=\\frac{8+6i}{2}=4+3i». Reversing both component signs leaves the same square.",
+    "planTa": "மட்டு இரு பகுதிகளின் வர்க்கக் கூடுதலைத் தருகிறது. அவற்றின் வேறுபாடு கொடுக்கப்பட்ட மெய்ப்பகுதி; கற்பனைப் பகுதியின் கெழு எந்தக் குறிகள் இணைய வேண்டும் என்பதைத் தீர்மானிக்கிறது.",
+    "checkTa": "நேரடியாக வர்க்கப்படுத்தினால் «\\left(\\frac{3+i}{\\sqrt2}\\right)^2=\\frac{8+6i}{2}=4+3i» கிடைக்கும். இரு பகுதிகளின் குறிகளையும் மாற்றினாலும் வர்க்கம் மாறாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the root in rectangular form and compare the components after squaring.",
+        "ta": "மூலத்தைச் செவ்வக வடிவில் எழுதி வர்க்கப்படுத்திய பின் ஒத்த பகுதிகளை ஒப்பிடுக.",
+        "math": [
+          "w^2=4+3i",
+          "w=x+iy,\\quad w^2=(x^2-y^2)+2xyi",
+          "x^2-y^2=4,\\quad 2xy=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the modulus of the radicand and solve for the squared components.",
+        "ta": "வர்க்கமூலத்திற்குள் உள்ள எண்ணின் மட்டைப் பயன்படுத்திப் பகுதிகளின் வர்க்கங்களைக் காண்க.",
+        "math": [
+          "x^2+y^2=|4+3i|=5",
+          "x^2=\\frac92,\\quad y^2=\\frac12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Choose a positive real component and a positive imaginary coefficient, then include the opposite root.",
+        "ta": "மிகை மெய்ப்பகுதியையும் மிகை கற்பனைப் பகுதியின் கெழுவையும் தேர்ந்தெடுத்து எதிர்க்குறி கொண்ட மூலத்தையும் சேர்க்கவும்.",
+        "math": [
+          "x=\\frac3{\\sqrt2},\\quad y=\\frac1{\\sqrt2}",
+          "w=\\pm\\left(\\frac3{\\sqrt2}+\\frac{i}{\\sqrt2}\\right)"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.5-q10-ii": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2024",
+      "question": "35",
+      "marks": 3
+    },
+    "planEn": "The modulus gives the sum of the two component squares. Their difference is the given real part, and the imaginary coefficient determines how the signs pair.",
+    "checkEn": "Squaring directly gives «(\\sqrt2+2i\\sqrt2)^2=2+8i-8=-6+8i». Reversing both component signs leaves the same square.",
+    "planTa": "மட்டு இரு பகுதிகளின் வர்க்கக் கூடுதலைத் தருகிறது. அவற்றின் வேறுபாடு கொடுக்கப்பட்ட மெய்ப்பகுதி; கற்பனைப் பகுதியின் கெழு எந்தக் குறிகள் இணைய வேண்டும் என்பதைத் தீர்மானிக்கிறது.",
+    "checkTa": "நேரடியாக வர்க்கப்படுத்தினால் «(\\sqrt2+2i\\sqrt2)^2=2+8i-8=-6+8i» கிடைக்கும். இரு பகுதிகளின் குறிகளையும் மாற்றினாலும் வர்க்கம் மாறாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the root in rectangular form and compare the components after squaring.",
+        "ta": "மூலத்தைச் செவ்வக வடிவில் எழுதி வர்க்கப்படுத்திய பின் ஒத்த பகுதிகளை ஒப்பிடுக.",
+        "math": [
+          "w^2=-6+8i",
+          "w=x+iy,\\quad w^2=(x^2-y^2)+2xyi",
+          "x^2-y^2=-6,\\quad 2xy=8"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the modulus of the radicand and solve for the squared components.",
+        "ta": "வர்க்கமூலத்திற்குள் உள்ள எண்ணின் மட்டைப் பயன்படுத்திப் பகுதிகளின் வர்க்கங்களைக் காண்க.",
+        "math": [
+          "x^2+y^2=|-6+8i|=10",
+          "x^2=2,\\quad y^2=8"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Choose a positive real component and a positive imaginary coefficient, then include the opposite root.",
+        "ta": "மிகை மெய்ப்பகுதியையும் மிகை கற்பனைப் பகுதியின் கெழுவையும் தேர்ந்தெடுத்து எதிர்க்குறி கொண்ட மூலத்தையும் சேர்க்கவும்.",
+        "math": [
+          "x=\\sqrt2,\\quad y=2\\sqrt2",
+          "w=\\pm(\\sqrt2+2i\\sqrt2)"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.5-q10-iii": {
+    "diagram": null,
+    "planEn": "The modulus gives the sum of the two component squares. Their difference is the given real part, and the imaginary coefficient determines how the signs pair.",
+    "checkEn": "Squaring directly gives «(2-3i)^2=4-12i-9=-5-12i». Reversing both component signs leaves the same square.",
+    "planTa": "மட்டு இரு பகுதிகளின் வர்க்கக் கூடுதலைத் தருகிறது. அவற்றின் வேறுபாடு கொடுக்கப்பட்ட மெய்ப்பகுதி; கற்பனைப் பகுதியின் கெழு எந்தக் குறிகள் இணைய வேண்டும் என்பதைத் தீர்மானிக்கிறது.",
+    "checkTa": "நேரடியாக வர்க்கப்படுத்தினால் «(2-3i)^2=4-12i-9=-5-12i» கிடைக்கும். இரு பகுதிகளின் குறிகளையும் மாற்றினாலும் வர்க்கம் மாறாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the root in rectangular form and compare the components after squaring.",
+        "ta": "மூலத்தைச் செவ்வக வடிவில் எழுதி வர்க்கப்படுத்திய பின் ஒத்த பகுதிகளை ஒப்பிடுக.",
+        "math": [
+          "w^2=-5-12i",
+          "w=x+iy,\\quad w^2=(x^2-y^2)+2xyi",
+          "x^2-y^2=-5,\\quad 2xy=-12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the modulus of the radicand and solve for the squared components.",
+        "ta": "வர்க்கமூலத்திற்குள் உள்ள எண்ணின் மட்டைப் பயன்படுத்திப் பகுதிகளின் வர்க்கங்களைக் காண்க.",
+        "math": [
+          "x^2+y^2=|-5-12i|=13",
+          "x^2=4,\\quad y^2=9"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Choose a positive real component and a negative imaginary coefficient, then include the opposite root.",
+        "ta": "மிகை மெய்ப்பகுதியையும் குறை கற்பனைப் பகுதியின் கெழுவையும் தேர்ந்தெடுத்து எதிர்க்குறி கொண்ட மூலத்தையும் சேர்க்கவும்.",
+        "math": [
+          "x=2,\\quad y=-3",
+          "w=\\pm(2-3i)"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.5-q2": {
+    "diagram": null,
+    "planEn": "The given assumption makes the quotient’s denominator nonzero. The unit-modulus factors are also nonzero, so their product can clear the smaller denominators.",
+    "checkEn": "The admissible example «z_1=i,\\ z_2=-i\\Longrightarrow w=0» gives a real value and has denominator two.",
+    "planTa": "கொடுக்கப்பட்ட நிபந்தனையின்படி ஈவின் பகுதி பூச்சியமற்றது. மட்டு ஒன்று கொண்ட இரு எண்களும் பூச்சியமற்றதால், அவற்றின் பெருக்கற்பலனால் பெருக்கிப் பகுதிகளை நீக்கலாம்.",
+    "checkTa": "நிபந்தனைகளை நிறைவு செய்யும் எடுத்துக்காட்டு «z_1=i,\\ z_2=-i\\Longrightarrow w=0» ஒரு மெய் மதிப்பைக் கொடுக்கிறது. அதன் பகுதி இரண்டு.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the unit moduli to express the conjugates as reciprocals.",
+        "ta": "மட்டு ஒன்று என்பதைப் பயன்படுத்தி இணைக் கலப்பெண்களைத் தலைகீழிகளாக எழுதுக.",
+        "math": [
+          "w=\\frac{z_1+z_2}{1+z_1z_2}",
+          "z_j\\bar z_j=|z_j|^2=1\\quad(j=1,2)",
+          "\\bar z_j=\\frac1{z_j}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Conjugate the quotient, substitute and clear the smaller denominators.",
+        "ta": "ஈவின் இணைக் கலப்பெண்ணைக் கண்டு, பிரதியிட்டுப் பகுதிகளை நீக்குக.",
+        "math": [
+          "\\bar w=\\frac{\\bar z_1+\\bar z_2}{1+\\bar z_1\\bar z_2}",
+          "\\bar w=\\frac{1/z_1+1/z_2}{1+1/(z_1z_2)}",
+          "\\bar w=\\frac{z_2+z_1}{z_1z_2+1}=w"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Conclude that the quotient is real because it equals its conjugate.",
+        "ta": "ஈவு அதன் இணைக் கலப்பெண்ணுக்குச் சமம் என்பதால் அது மெய்யெண் என முடிவு செய்க.",
+        "math": [
+          "\\bar w=w\\Longrightarrow w\\in\\mathbb R"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.5-q3": {
+    "diagram": null,
+    "historical": {
+      "session": "May 2022",
+      "question": "33",
+      "marks": 3
+    },
+    "planEn": "Distance in the Argand plane is the modulus of the difference. Squaring nonnegative distances preserves their order.",
+    "checkEn": "The unsquared distances are «\\sqrt{125}=5\\sqrt5,\\quad \\sqrt{162}=9\\sqrt2». Comparing them gives the same nearest point.",
+    "planTa": "ஆர்கண்ட் தளத்தில் தொலைவு என்பது வேறுபாட்டின் மட்டு மதிப்பு. குறையற்ற தொலைவுகளை வர்க்கப்படுத்தினாலும் அவற்றின் வரிசை மாறாது.",
+    "checkTa": "தொலைவுகள் «\\sqrt{125}=5\\sqrt5,\\quad \\sqrt{162}=9\\sqrt2». இவற்றை ஒப்பிட்டாலும் அதே அருகிலுள்ள புள்ளி கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the squared distance from the first point to the target.",
+        "ta": "முதல் புள்ளியில் இருந்து கொடுக்கப்பட்ட புள்ளிக்கான தொலைவின் வர்க்கத்தைக் காண்க.",
+        "math": [
+          "(10-8i)-(1+i)=9-9i",
+          "|9-9i|^2=9^2+(-9)^2=162"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the squared distance from the second point to the target.",
+        "ta": "இரண்டாம் புள்ளியில் இருந்து கொடுக்கப்பட்ட புள்ளிக்கான தொலைவின் வர்க்கத்தைக் காண்க.",
+        "math": [
+          "(11+6i)-(1+i)=10+5i",
+          "|10+5i|^2=10^2+5^2=125"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Choose the point with the smaller squared distance.",
+        "ta": "சிறிய தொலைவு வர்க்கத்தைக் கொண்ட புள்ளியைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "125<162\\Longrightarrow \\sqrt{125}<\\sqrt{162}",
+          "11+6i"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.5-q4": {
+    "diagram": null,
+    "planEn": "The upper bound follows by adding the two lengths. For the lower bound, write the fixed number as the sum of the target expression and negative z.",
+    "checkEn": "Taking «z=\\pm\\frac{3}{10}w» makes the two vectors parallel or opposite. The two choices attain 13 and 7 respectively.",
+    "planTa": "இரு நீளங்களைக் கூட்டினால் மேல் எல்லை கிடைக்கும். கீழ் எல்லைக்கு, நிலையான எண்ணைத் தேவைப்படும் கோவையுடன் குறை z-ஐக் கூட்டியதாக எழுதுக.",
+    "checkTa": "«z=\\pm\\frac{3}{10}w» எனக் கொண்டால் இரு வெக்டர்களும் ஒரே திசையில் அல்லது எதிர்த்திசையில் அமையும். முறையே 13 மற்றும் 7 கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the modulus of the fixed complex number.",
+        "ta": "நிலையான கலப்பெண்ணின் மட்டு மதிப்பைக் காண்க.",
+        "math": [
+          "w=6-8i,\\quad |w|=\\sqrt{6^2+(-8)^2}=10"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the triangle and reverse triangle inequalities.",
+        "ta": "முக்கோணச் சமனிலியையும் அதன் மறுதிசைச் சமனிலியையும் பயன்படுத்துக.",
+        "math": [
+          "|z+w|\\le |z|+|w|=3+10=13",
+          "|z+w|\\ge |w|-|z|=10-3=7",
+          "7\\le|z+6-8i|\\le13"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.5-q5": {
+    "diagram": null,
+    "planEn": "Squaring preserves the unit modulus. The problem then asks for the distance from a point on the unit circle to the real point three.",
+    "checkEn": "Both endpoints occur. «z=\\pm1\\Longrightarrow |z^2-3|=2» and «z=\\pm i\\Longrightarrow |z^2-3|=4».",
+    "planTa": "வர்க்கப்படுத்தினாலும் மட்டு ஒன்றே. ஆகவே அலகு வட்டத்தின் ஒரு புள்ளிக்கும் மூன்று என்ற மெய்ப்புள்ளிக்கும் இடையிலான தொலைவைக் காண வேண்டும்.",
+    "checkTa": "இரு எல்லை மதிப்புகளும் கிடைக்கின்றன. «z=\\pm1\\Longrightarrow |z^2-3|=2» மற்றும் «z=\\pm i\\Longrightarrow |z^2-3|=4».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the modulus of the square from the unit modulus.",
+        "ta": "கொடுக்கப்பட்ட மட்டு ஒன்றைப் பயன்படுத்தி வர்க்கத்தின் மட்டைக் காண்க.",
+        "math": [
+          "|z^2|=|z|^2=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the upper and lower triangle bounds to the difference.",
+        "ta": "வேறுபாட்டிற்கு முக்கோணச் சமனிலியின் மேல் மற்றும் கீழ் எல்லைகளைப் பயன்படுத்துக.",
+        "math": [
+          "|z^2-3|\\le|z^2|+3=4",
+          "|z^2-3|\\ge 3-|z^2|=2",
+          "2\\le|z^2-3|\\le4"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.5-q6": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2025",
+      "question": "32",
+      "marks": 3
+    },
+    "planEn": "A number of modulus two can add at most two to the fixed length and can subtract at most two from it.",
+    "checkEn": "The choices «z=\\pm\\frac{w}{5}» both have modulus two and yield 12 and 8 respectively.",
+    "planTa": "மட்டு இரண்டு கொண்ட எண், நிலையான நீளத்தைக் கூடுதலாக இரண்டு அலகுகள் வரை அதிகரிக்கவோ குறைக்கவோ முடியும்.",
+    "checkTa": "«z=\\pm\\frac{w}{5}» ஆகிய இரு எண்களுக்கும் மட்டு இரண்டு. அவை முறையே 12 மற்றும் 8 ஆகியவற்றைக் கொடுக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Calculate the modulus of the fixed summand.",
+        "ta": "நிலையான கூட்டுறுப்பின் மட்டு மதிப்பைக் கணக்கிடுக.",
+        "math": [
+          "w=6+8i,\\quad |w|=\\sqrt{6^2+8^2}=10"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the triangle inequality to the sum.",
+        "ta": "கூடுதலுக்கு முக்கோணச் சமனிலியைப் பயன்படுத்துக.",
+        "math": [
+          "|z+w|\\le |z|+|w|=2+10=12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Apply the triangle inequality again to bound the sum from below.",
+        "ta": "கூடுதலின் கீழ் எல்லையைக் காண மீண்டும் முக்கோணச் சமனிலியைப் பயன்படுத்துக.",
+        "math": [
+          "w=(z+w)-z",
+          "10=|w|\\le |z+w|+2",
+          "8\\le |z+6+8i|\\le12"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.5-q7": {
+    "diagram": null,
+    "planEn": "Each product term is missing one of the three variables. Its coefficient is the squared modulus of that missing variable, which supplies both the variable and its conjugate.",
+    "checkEn": "Because all three numbers are nonzero, division gives «\\frac{P}{Q}=\\frac9{z_3}+\\frac4{z_2}+\\frac1{z_1}». Each quotient is the conjugate of its denominator, confirming the common factorization.",
+    "planTa": "ஒவ்வொரு பெருக்கல் உறுப்பிலும் மூன்று மாறிகளில் ஒன்று இல்லை. அந்த உறுப்பின் கெழு, விடுபட்ட மாறியின் மட்டு வர்க்கம். அது அந்த மாறியையும் அதன் இணைக் கலப்பெண்ணையும் தருகிறது.",
+    "checkTa": "மூன்று எண்களும் பூச்சியமற்றதால் வகுத்தால் «\\frac{P}{Q}=\\frac9{z_3}+\\frac4{z_2}+\\frac1{z_1}» கிடைக்கும். ஒவ்வோர் ஈவும் அதன் பகுதியின் இணைக் கலப்பெண். இது பொதுக் காரணியை உறுதிசெய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Identify each numerical coefficient as a squared modulus.",
+        "ta": "ஒவ்வொரு எண் கெழுவும் எந்த மட்டின் வர்க்கம் என்பதைக் கண்டறிக.",
+        "math": [
+          "Q=z_1z_2z_3",
+          "P=9z_1z_2+4z_1z_3+z_2z_3",
+          "z_1\\bar z_1=1,\\quad z_2\\bar z_2=4,\\quad z_3\\bar z_3=9"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Factor out the common product and collect the conjugates.",
+        "ta": "பொதுப் பெருக்கற்பலனை வெளியே எடுத்து இணைக் கலப்பெண்களைக் கூட்டுக.",
+        "math": [
+          "P=Q(\\bar z_1+\\bar z_2+\\bar z_3)",
+          "|\\bar z_1+\\bar z_2+\\bar z_3|=|z_1+z_2+z_3|=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take moduli of the factors and substitute the given values.",
+        "ta": "காரணிகளின் மட்டுகளைக் கண்டு கொடுக்கப்பட்ட மதிப்புகளைப் பிரதியிடுக.",
+        "math": [
+          "|P|=|Q|\\cdot1=1\\cdot2\\cdot3=6"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.5-q8": {
+    "diagram": null,
+    "figureRequired": true,
+    "diagramPlacement": {
+      "examStep": 1,
+      "detailedStep": 1
+    },
+    "planEn": "Multiplication by i makes a quarter-turn and preserves length. Hence the two sides from the common vertex are perpendicular and equal in length.",
+    "checkEn": "The third side has length «|z-iz|=|z|\\,|1-i|=\\sqrt2|z|», as expected for the hypotenuse. Using the two legs gives «\\frac12\\cdot10\\cdot10=50» square units.",
+    "planTa": "i-ஆல் பெருக்குவது கால் சுழற்சியை ஏற்படுத்தும்; நீளம் மாறாது. எனவே பொதுவான முனையிலிருந்து வரும் இரு பக்கங்களும் செங்குத்தாகவும் சம நீளமுடனும் அமையும்.",
+    "checkTa": "மூன்றாம் பக்கத்தின் நீளம் «|z-iz|=|z|\\,|1-i|=\\sqrt2|z|»; இது கர்ணத்திற்குப் பொருந்துகிறது. செங்குத்துப் பக்கங்களிலிருந்து «\\frac12\\cdot10\\cdot10=50» சதுர அலகுகள் கிடைக்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Find the two equal perpendicular sides at the vertex z plus iz.",
+        "ta": "z கூட்டல் iz என்ற முனையில் உள்ள சம நீளமுடைய இரு செங்குத்துப் பக்கங்களைக் காண்க.",
+        "math": [
+          "z-(z+iz)=-iz,\\quad iz-(z+iz)=-z",
+          "|-iz|=|-z|=|z|"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the right-triangle area and equate it to 50 square units.",
+        "ta": "செங்கோண முக்கோணத்தின் பரப்பை எழுதி 50 சதுர அலகுகளுக்குச் சமப்படுத்துக.",
+        "math": [
+          "A=\\frac12\\,|z|\\,|iz|=\\frac12|z|^2",
+          "\\frac12|z|^2=50\\Longrightarrow |z|^2=100"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take the nonnegative square root to find the modulus.",
+        "ta": "குறையற்ற வர்க்கமூலத்தை எடுத்து மட்டைக் காண்க.",
+        "math": [
+          "|z|=10"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.5-q9": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2026",
+      "question": "41B",
+      "marks": 5
+    },
+    "planEn": "Treat zero separately. For the other solutions, the modulus gives the required product of z and its conjugate. This makes the fourth-degree equation reversible for the listed candidates.",
+    "checkEn": "For one listed root «(1+i)^2=2i,\\quad (1+i)^3=-2+2i», which agrees with negative twice its conjugate. The general reverse step checks all four sign choices.",
+    "planTa": "பூச்சியத்தைத் தனியாகக் கருதுக. மற்ற தீர்வுகளுக்கு, z மற்றும் அதன் இணைக் கலப்பெண்ணின் பெருக்கற்பலனை மட்டு தருகிறது. எனவே பட்டியலிட்ட மூலங்களுக்கு நான்காம் படிச் சமன்பாட்டிலிருந்து மீண்டும் மூலச் சமன்பாட்டைப் பெறலாம்.",
+    "checkTa": "பட்டியலிட்ட ஒரு மூலத்திற்கு «(1+i)^2=2i,\\quad (1+i)^3=-2+2i»; இது அதன் இணைக் கலப்பெண்ணின் குறை இரண்டு மடங்குக்குச் சமம். பொதுவான மறுதிசைப் படி நான்கு குறித் தேர்வுகளையும் சரிபார்க்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Keep zero as a solution before using division.",
+        "ta": "வகுப்பதற்கு முன் பூச்சியத்தை ஒரு தீர்வாகச் சேர்க்கவும்.",
+        "math": [
+          "z=0\\Longrightarrow z^3+2\\bar z=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For nonzero z, take moduli and then multiply by z.",
+        "ta": "பூச்சியமற்ற z-க்கு மட்டுகளைக் கண்டு, பின்னர் z-ஆல் பெருக்குக.",
+        "math": [
+          "|z|^3=2|z|\\Longrightarrow |z|^2=2\\quad(z\\ne0)",
+          "z^4=-2z\\bar z=-4"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Factor the fourth-degree polynomial and find four distinct roots.",
+        "ta": "நான்காம் படிப் பல்லுறுப்புக் கோவையைக் காரணிப்படுத்தி நான்கு வெவ்வேறு மூலங்களைக் காண்க.",
+        "math": [
+          "z^4+4=(z^2-2z+2)(z^2+2z+2)",
+          "z=1\\pm i,\\quad z=-1\\pm i"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check every nonzero candidate in the original equation and count the solutions.",
+        "ta": "ஒவ்வொரு பூச்சியமற்ற மூலமும் மூலச் சமன்பாட்டை நிறைவு செய்வதைச் சரிபார்த்துத் தீர்வுகளை எண்ணுக.",
+        "math": [
+          "|z|^2=2,\\quad z^4=-4=-2z\\bar z",
+          "z^3=-2\\bar z\\quad(z\\ne0),\\qquad 1+4=5"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.6-q1": {
+    "diagram": null,
+    "historical": {
+      "session": "June 2025",
+      "question": "32",
+      "marks": 3
+    },
+    "planEn": "The distances to four i and negative four i must agree. Clearing the modulus is valid except at the excluded denominator zero.",
+    "checkEn": "The two fixed points lie equally far above and below the origin. The real axis is their perpendicular bisector.",
+    "planTa": "நான்கு i மற்றும் குறை நான்கு i ஆகிய புள்ளிகளுக்கான தொலைவுகள் சமமாக வேண்டும். பகுதி பூச்சியமாகும் புள்ளியைத் தவிர்த்து மட்டைப் பெருக்கலாம்.",
+    "checkTa": "இரு நிலையான புள்ளிகளும் ஆதிக்கு மேலும் கீழும் சம தொலைவில் உள்ளன. அவற்றை இணைக்கும் துண்டின் செங்குத்து இருசமவெட்டி மெய் அச்சாகும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Clear the positive denominator modulus on its domain.",
+        "ta": "வரையறைப் பகுதியில் மிகையான பகுதியின் மட்டால் பெருக்குக.",
+        "math": [
+          "z\\ne-4i",
+          "|z-4i|=|z+4i|"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Square the equal nonnegative distances and simplify.",
+        "ta": "சமமான குறையற்ற தொலைவுகளை வர்க்கப்படுத்திச் சுருக்குக.",
+        "math": [
+          "x^2+(y-4)^2=x^2+(y+4)^2",
+          "-16y=0\\Longrightarrow y=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Check that every point on the real axis satisfies the ratio.",
+        "ta": "மெய் அச்சின் ஒவ்வொரு புள்ளியும் கொடுக்கப்பட்ட ஈவை நிறைவு செய்கிறதா எனச் சரிபார்க்கவும்.",
+        "math": [
+          "y=0\\Longrightarrow |x-4i|=|x+4i|",
+          "|x+4i|^2=x^2+16>0"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.6-q2": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2024",
+      "question": "42B",
+      "marks": 5
+    },
+    "planEn": "The printed equation describes the circle. Rationalizing with a positive denominator makes the zero-imaginary condition equivalent to that equation wherever the original quotient is defined.",
+    "checkEn": "The pair zero, one satisfies the circle equation, but its denominator vanishes. The origin satisfies both the equation and the original quotient, which is one there.",
+    "planTa": "அச்சுச் சமன்பாடு வட்டத்தைக் குறிக்கிறது. மூல ஈவு வரையறுக்கப்படும் எல்லா இடங்களிலும், பூச்சியமற்ற மெய்யெண்ணைப் பகுதியாகப் பெறுவதால் கற்பனைப் பகுதி பூச்சியம் என்ற நிபந்தனையும் அச்சமன்பாடும் சமமாகின்றன.",
+    "checkTa": "பூச்சியம், ஒன்று என்ற புள்ளி வட்டச் சமன்பாட்டை நிறைவு செய்தாலும் அதன் பகுதி பூச்சியமாகிறது. ஆதிப் புள்ளி சமன்பாட்டையும் மூல ஈவையும் நிறைவு செய்கிறது; அங்கு ஈவு ஒன்று.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the numerator and denominator in rectangular form and record the excluded point.",
+        "ta": "தொகுதியையும் பகுதியையும் செவ்வக வடிவில் எழுதி நீக்க வேண்டிய புள்ளியைக் குறிக்கவும்.",
+        "math": [
+          "\\begin{aligned}2z+1&=(2x+1)+2iy\\\\iz+1&=(1-y)+ix\\end{aligned}",
+          "iz+1=0\\iff (x,y)=(0,1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Multiply by the conjugate to give a positive real denominator.",
+        "ta": "இணைக் கலப்பெண்ணால் பெருக்கிப் பகுதியை மிகை மெய்யெண்ணாக்குக.",
+        "math": [
+          "D=(1-y)^2+x^2>0",
+          "\\frac{2z+1}{iz+1}=\\frac{[(2x+1)+2iy][(1-y)-ix]}{D}"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Set the imaginary numerator to zero and simplify the equivalent equation.",
+        "ta": "தொகுதியின் கற்பனைப் பகுதியைப் பூச்சியமாக்கிச் சமன்பாட்டைச் சுருக்குக.",
+        "math": [
+          "\\operatorname{Im}\\left(\\frac{2z+1}{iz+1}\\right)=\\frac{2y(1-y)-x(2x+1)}{D}",
+          "2x^2+2y^2+x-2y=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Complete the squares and exclude the point where the original quotient is undefined.",
+        "ta": "முழு வர்க்கமாக்கி, மூல ஈவு வரையறுக்கப்படாத புள்ளியை நீக்குக.",
+        "math": [
+          "\\left(x+\\frac14\\right)^2+\\left(y-\\frac12\\right)^2=\\frac5{16}",
+          "(x,y)\\ne(0,1)"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.6-q3-i": {
+    "diagram": null,
+    "planEn": "The real part of iz is negative y. Its square is independent of the sign of y.",
+    "checkEn": "Both horizontal lines in «y^2=3\\iff y=\\pm\\sqrt3» work for every real x.",
+    "planTa": "iz-இன் மெய்ப்பகுதி குறை y. அதன் வர்க்கம் y-இன் குறியைச் சாராது.",
+    "checkTa": "«y^2=3\\iff y=\\pm\\sqrt3» என்ற இரு கிடைமட்டக் கோடுகளும் எல்லா மெய் x மதிப்புகளுக்கும் நிபந்தனையை நிறைவு செய்கின்றன.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Multiply z by i and identify the real component.",
+        "ta": "z-ஐ i-ஆல் பெருக்கி மெய்ப்பகுதியைக் கண்டறிக.",
+        "math": [
+          "iz=i(x+iy)=-y+ix"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Square the real component and write the Cartesian locus.",
+        "ta": "மெய்ப்பகுதியை வர்க்கப்படுத்திக் கார்ட்டீசியன் நியமப்பாதையை எழுதுக.",
+        "math": [
+          "[\\operatorname{Re}(iz)]^2=(-y)^2=y^2",
+          "y^2=3\\iff y=\\pm\\sqrt3"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.6-q3-ii": {
+    "diagram": null,
+    "planEn": "Adding one only changes the real component. The imaginary coefficient comes from multiplying the two complex factors.",
+    "checkEn": "On the line, taking x and y both equal to one gives «(1-i)(1+i)+1=3», a real number.",
+    "planTa": "ஒன்றைக் கூட்டினால் மெய்ப்பகுதி மட்டும் மாறும். இரு கலப்புக் காரணிகளைப் பெருக்குவதால் கற்பனைப் பகுதியின் கெழு கிடைக்கும்.",
+    "checkTa": "கோட்டின் மீது x மற்றும் y இரண்டையும் ஒன்று என எடுத்தால் «(1-i)(1+i)+1=3» என்ற மெய்யெண் கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Expand and collect the two rectangular components.",
+        "ta": "விரித்து இரு செவ்வகப் பகுதிகளையும் தனித்தனியே தொகுக்கவும்.",
+        "math": [
+          "(1-i)z+1=(1-i)(x+iy)+1",
+          "(1-i)z+1=(x+y+1)+i(y-x)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set the coefficient of i equal to zero.",
+        "ta": "i-இன் கெழுவைப் பூச்சியத்திற்குச் சமப்படுத்துக.",
+        "math": [
+          "y-x=0\\iff x-y=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.6-q3-iii": {
+    "diagram": null,
+    "planEn": "Both moduli are nonnegative, so squaring is reversible. The original condition describes points equidistant from negative i and one.",
+    "checkEn": "The origin lies on the line and gives «|i|=|-1|=1» in the original condition.",
+    "planTa": "இரு மட்டுகளும் குறையற்றவை என்பதால் வர்க்கச் சமன்பாட்டிலிருந்து மூலச் சமன்பாட்டைப் பெறலாம். மூல நிபந்தனை குறை i மற்றும் ஒன்று ஆகியவற்றிலிருந்து சம தொலைவிலுள்ள புள்ளிகளைக் குறிக்கிறது.",
+    "checkTa": "ஆதி கோட்டின் மீது உள்ளது. மூல நிபந்தனையில் அதனைப் பிரதியிட்டால் «|i|=|-1|=1» கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write and equate the squares of the two distances.",
+        "ta": "இரு தொலைவுகளின் வர்க்கங்களை எழுதி சமப்படுத்துக.",
+        "math": [
+          "x^2+(y+1)^2=(x-1)^2+y^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Cancel the common terms to find the perpendicular bisector.",
+        "ta": "பொது உறுப்புகளை நீக்கிச் செங்குத்து இருசமவெட்டியைக் காண்க.",
+        "math": [
+          "2y+1=-2x+1\\iff x+y=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.6-q3-iv": {
+    "diagram": null,
+    "planEn": "The reciprocal requires nonzero z. Every point on the resulting unit circle is nonzero, so division by z recovers the original identity.",
+    "checkEn": "The point i lies on that circle and satisfies «\\bar i=-i=\\frac1i».",
+    "planTa": "தலைகீழி வரையறுக்க z பூச்சியமற்றதாக வேண்டும். கிடைத்த அலகு வட்டத்தின் ஒவ்வொரு புள்ளியும் பூச்சியமற்றது; z-ஆல் வகுத்தால் மூல முற்றொருமை கிடைக்கும்.",
+    "checkTa": "i என்ற புள்ளி அலகு வட்டத்தின் மீது உள்ளது. அது «\\bar i=-i=\\frac1i» என்பதை நிறைவு செய்கிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the nonzero domain and multiply by z.",
+        "ta": "பூச்சியமற்ற வரையறைப் பகுதியில் z-ஆல் பெருக்குக.",
+        "math": [
+          "z\\ne0,\\quad \\bar z=\\frac1z",
+          "z\\bar z=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the product as a squared modulus in Cartesian form.",
+        "ta": "பெருக்கற்பலனை மட்டு வர்க்கமாகக் கார்ட்டீசியன் வடிவில் எழுதுக.",
+        "math": [
+          "x^2+y^2=|z|^2=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.6-q4-i": {
+    "diagram": null,
+    "planEn": "The form «|z-z_0|=r» describes a circle because every point has the same positive distance r from the fixed centre.",
+    "checkEn": "Move one radius horizontally to the right of the centre. The resulting point gives «|(5+i)-(2+i)|=3».",
+    "planTa": "«|z-z_0|=r» என்ற வடிவம் ஒரு வட்டத்தைக் குறிக்கிறது. ஒவ்வொரு புள்ளியும் நிலையான மையத்திலிருந்து ஒரே மிகைத் தொலைவு r-இல் உள்ளது.",
+    "checkTa": "மையத்திலிருந்து வலப்புறம் ஓர் ஆர அளவு நகர்க. கிடைக்கும் புள்ளியைப் பிரதியிட்டால் «|(5+i)-(2+i)|=3» கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Isolate a modulus with coefficient one on z.",
+        "ta": "z-இன் கெழு ஒன்று ஆகுமாறு மட்டு உறுப்பைத் தனிமைப்படுத்துக.",
+        "math": [
+          "|z-2-i|=|z-(2+i)|=3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Identify the fixed centre and positive radius from the distance equation.",
+        "ta": "தொலைவுச் சமன்பாட்டிலிருந்து நிலையான மையத்தையும் மிகை ஆரத்தையும் காண்க.",
+        "math": [
+          "(x-2)^2+(y-1)^2=9",
+          "z_0=2+i,\\quad r=3"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.6-q4-ii": {
+    "diagram": null,
+    "planEn": "The form «|z-z_0|=r» describes a circle because every point has the same positive distance r from the fixed centre.",
+    "checkEn": "Move one radius horizontally to the right of the centre. The resulting point gives «|2(2i)+2-4i|=2».",
+    "planTa": "«|z-z_0|=r» என்ற வடிவம் ஒரு வட்டத்தைக் குறிக்கிறது. ஒவ்வொரு புள்ளியும் நிலையான மையத்திலிருந்து ஒரே மிகைத் தொலைவு r-இல் உள்ளது.",
+    "checkTa": "மையத்திலிருந்து வலப்புறம் ஓர் ஆர அளவு நகர்க. கிடைக்கும் புள்ளியைப் பிரதியிட்டால் «|2(2i)+2-4i|=2» கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Isolate a modulus with coefficient one on z.",
+        "ta": "z-இன் கெழு ஒன்று ஆகுமாறு மட்டு உறுப்பைத் தனிமைப்படுத்துக.",
+        "math": [
+          "\\begin{gathered}2|z-(-1+2i)|=2\\\\|z-(-1+2i)|=1\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Identify the fixed centre and positive radius from the distance equation.",
+        "ta": "தொலைவுச் சமன்பாட்டிலிருந்து நிலையான மையத்தையும் மிகை ஆரத்தையும் காண்க.",
+        "math": [
+          "(x+1)^2+(y-2)^2=1",
+          "z_0=-1+2i,\\quad r=1"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.6-q4-iii": {
+    "diagram": null,
+    "planEn": "The form «|z-z_0|=r» describes a circle because every point has the same positive distance r from the fixed centre.",
+    "checkEn": "Move one radius horizontally to the right of the centre. The resulting point gives «\\left|3\\left(\\frac{14}3-4i\\right)-6+12i\\right|=8».",
+    "planTa": "«|z-z_0|=r» என்ற வடிவம் ஒரு வட்டத்தைக் குறிக்கிறது. ஒவ்வொரு புள்ளியும் நிலையான மையத்திலிருந்து ஒரே மிகைத் தொலைவு r-இல் உள்ளது.",
+    "checkTa": "மையத்திலிருந்து வலப்புறம் ஓர் ஆர அளவு நகர்க. கிடைக்கும் புள்ளியைப் பிரதியிட்டால் «\\left|3\\left(\\frac{14}3-4i\\right)-6+12i\\right|=8» கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Isolate a modulus with coefficient one on z.",
+        "ta": "z-இன் கெழு ஒன்று ஆகுமாறு மட்டு உறுப்பைத் தனிமைப்படுத்துக.",
+        "math": [
+          "\\begin{gathered}3|z-(2-4i)|=8\\\\|z-(2-4i)|=\\frac83\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Identify the fixed centre and positive radius from the distance equation.",
+        "ta": "தொலைவுச் சமன்பாட்டிலிருந்து நிலையான மையத்தையும் மிகை ஆரத்தையும் காண்க.",
+        "math": [
+          "(x-2)^2+(y+4)^2=\\frac{64}{9}",
+          "z_0=2-4i,\\quad r=\\frac83"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.6-q5-i": {
+    "diagram": null,
+    "planEn": "The modulus is a distance from the real point four. Squaring gives a circle of radius sixteen in Cartesian form.",
+    "checkEn": "At the rightmost point, «z=20\\Longrightarrow |20-4|=16». The expanded equation also vanishes there.",
+    "planTa": "மட்டு என்பது நான்கு என்ற மெய்ப்புள்ளியிலிருந்து அளக்கும் தொலைவு. வர்க்கப்படுத்தினால் ஆரம் பதினாறு கொண்ட வட்டத்தின் கார்ட்டீசியன் வடிவம் கிடைக்கும்.",
+    "checkTa": "வலக்கோடிப் புள்ளியில் «z=20\\Longrightarrow |20-4|=16». விரித்த சமன்பாடும் அங்கு பூச்சியமாகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute the rectangular form and square the two nonnegative sides.",
+        "ta": "செவ்வக வடிவத்தைப் பிரதியிட்டு இரு குறையற்ற பக்கங்களையும் வர்க்கப்படுத்துக.",
+        "math": [
+          "|z-4|=|(x-4)+iy|",
+          "(x-4)^2+y^2=16^2=256"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Expand the square and put all terms on one side.",
+        "ta": "வர்க்கத்தை விரித்து எல்லா உறுப்புகளையும் ஒரே பக்கத்தில் எழுதுக.",
+        "math": [
+          "x^2+y^2-8x-240=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch2-ex2.6-q5-ii": {
+    "diagram": null,
+    "planEn": "The same y squared appears in each squared distance and cancels. Factoring the difference of the remaining squares leaves a linear expression in x.",
+    "checkEn": "At y equal to zero, the x-coordinate of the vertical line gives «\\left(-\\frac16-4\\right)^2-\\left(-\\frac16-1\\right)^2=16». Any real y gives the same difference.",
+    "planTa": "இரு தொலைவு வர்க்கங்களிலும் ஒரே y வர்க்கம் இருப்பதால் அது நீங்குகிறது. எஞ்சிய வர்க்க வேறுபாட்டைக் காரணிப்படுத்தினால் x உள்ள நேரியல் கோவை கிடைக்கும்.",
+    "checkTa": "y பூச்சியமாக இருக்கும்போது செங்குத்துக் கோட்டின் x ஆயத்தொலைவு «\\left(-\\frac16-4\\right)^2-\\left(-\\frac16-1\\right)^2=16» என்பதைத் தருகிறது. எந்த மெய் y மதிப்பிற்கும் இதே வேறுபாடு கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write both squared distances in Cartesian form.",
+        "ta": "இரு தொலைவு வர்க்கங்களையும் கார்ட்டீசியன் வடிவில் எழுதுக.",
+        "math": [
+          "|z-4|^2=(x-4)^2+y^2",
+          "|z-1|^2=(x-1)^2+y^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Cancel the common squares and solve the linear equation.",
+        "ta": "பொது வர்க்க உறுப்புகளை நீக்கி நேரியல் சமன்பாட்டைத் தீர்க்கவும்.",
+        "math": [
+          "(x-4)^2-(x-1)^2=-3(2x-5)",
+          "-6x+15=16\\iff 6x+1=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.7-q1": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2024",
+      "question": "20",
+      "marks": 1
+    },
+    "planEn": "A zero gives a polynomial value of zero when substituted.",
+    "checkEn": "The cube of negative four cancels the constant sixty-four.",
+    "planTa": "பூச்சியமாக்கியைப் பிரதியிடும்போது பல்லுறுப்புக்கோவையின் மதிப்பு பூச்சியமாகும்.",
+    "checkTa": "எதிர் நான்கின் கனம் அறுபத்து நான்கு என்ற மாறிலி உறுப்பை நீக்குகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Negative four makes the polynomial zero. Choose option 4.",
+        "ta": "எதிர் நான்கைப் பிரதியிட்டால் பல்லுறுப்புக்கோவையின் மதிப்பு பூச்சியம். நான்காம் விடையைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "(-4)^3+64=-64+64=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.7-q10": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2023",
+      "question": "18",
+      "marks": 1
+    },
+    "planEn": "Use one summation index consistently, as in the Tamil edition. The English print puts j below the summation sign and uses r in the summand.",
+    "checkEn": "For positive n, one is the only distinct positive zero, and its multiplicity is n. When n is zero, the polynomial is the constant one and has zero roots.",
+    "planTa": "தமிழ்ப் பதிப்பில் உள்ளது போல ஒரே கூட்டல் சுட்டியைப் பயன்படுத்துக. ஆங்கில அச்சில் கூட்டல் குறிக்குக் கீழே j என்றும், கூட்டப்படும் உறுப்பில் r என்றும் உள்ளது.",
+    "checkTa": "மிகையான n-க்கு ஒன்று மட்டுமே வெவ்வேறான மிகையெண் பூச்சியமாக்கி. அதன் மடங்கு n. n பூச்சியமெனில் பல்லுறுப்புக்கோவை ஒன்று என்ற மாறிலி. அதற்குப் பூச்சியமாக்கிகள் இல்லை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the binomial theorem using consistent indexing. Counting multiplicity, choose option 2.",
+        "ta": "ஒரே சுட்டியைப் பயன்படுத்தி ஈருறுப்புத் தேற்றத்தைப் பயன்படுத்துக. மடங்குடன் எண்ணி இரண்டாம் விடையைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "\\sum_{r=0}^{n}\\binom nr(-1)^rx^r=(1-x)^n"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.7-q2": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2026",
+      "question": "5",
+      "marks": 1
+    },
+    "planEn": "Substitute the leading term of the nonconstant inner polynomial into the leading term of the outer polynomial.",
+    "checkEn": "The leading coefficients are nonzero. If the inner polynomial is constant, the composition is constant and may be the zero polynomial.",
+    "planTa": "மாறிலியல்லாத உள் பல்லுறுப்புக்கோவையின் தலைமையுறுப்பை வெளிப் பல்லுறுப்புக்கோவையின் தலைமையுறுப்பில் பிரதியிடுக.",
+    "checkTa": "தலைமைக் கெழுக்கள் பூச்சியமல்ல. உள் கோவை மாறிலியெனில் தொகுப்பும் மாறிலி. அது பூச்சியக் கோவையாகவும் இருக்கலாம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "For positive inner degree, composing the leading terms multiplies the degrees. Choose option 1.",
+        "ta": "உள் கோவையின் படி மிகையெண் எனில் தலைமையுறுப்புகளைத் தொகுக்கும்போது படிகள் பெருகுகின்றன. முதல் விடையைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "(x^n)^m=x^{mn}",
+          "\\deg(f\\circ g)=mn\\quad(n>0)"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.7-q3": {
+    "diagram": null,
+    "planEn": "Apply the fundamental theorem of algebra and count each repeated linear factor with its multiplicity.",
+    "checkEn": "Real numbers are also complex numbers. The total includes real and non-real roots.",
+    "planTa": "இயற்கணிதத்தின் அடிப்படைத் தேற்றத்தைப் பயன்படுத்தி மீண்டும் வரும் நேரியல் காரணிகளை மடங்குகளுடன் எண்ணுக.",
+    "checkTa": "மெய்யெண்களும் கலப்பெண்களே. மொத்தத்தில் மெய்யெண் மூலங்களும் மெய்யற்ற மூலங்களும் அடங்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "A polynomial of degree n has exactly n complex roots counted with multiplicity. Choose option 3.",
+        "ta": "n படியுள்ள பல்லுறுப்புக்கோவைக்கு மடங்குகளுடன் எண்ணும்போது சரியாக n கலப்பெண் மூலங்கள் உண்டு. மூன்றாம் விடையைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "P(x)=a\\prod_{j=1}^{n}(x-r_j),\\quad a\\ne0"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.7-q4": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2024",
+      "question": "16",
+      "marks": 1
+    },
+    "planEn": "Use a common denominator for the reciprocals. The numerator is the sum of pair products and the denominator is the product of the three roots.",
+    "checkEn": "When the constant term is zero, at least one root is zero and the reciprocal sum is undefined.",
+    "planTa": "பெருக்கல் தலைகீழிகளைப் பொதுப் பகுதிக்குக் கொண்டு வருக. தொகுதி இரு மூலப் பெருக்கல்களின் கூடுதல். பகுதி மூன்று மூலங்களின் பெருக்கல்.",
+    "checkTa": "மாறிலி உறுப்பு பூச்சியமெனில் குறைந்தது ஒரு மூலம் பூச்சியம். அப்போது பெருக்கல் தலைகீழிகளின் கூட்டல் வரையறுக்கப்படாது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Apply the coefficient relations when the constant term is nonzero. Choose option 1.",
+        "ta": "மாறிலி உறுப்பு பூச்சியமற்றபோது கெழுக்களின் தொடர்புகளைப் பயன்படுத்துக. முதல் விடையைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha=q",
+          "\\alpha\\beta\\gamma=-r\\ne0",
+          "\\dfrac1\\alpha+\\dfrac1\\beta+\\dfrac1\\gamma=-\\dfrac qr"
+        ]
+      }
+    ]
+  },
+  "g12-ch3-ex3.7-q5": {
+    "diagram": null,
+    "planEn": "The reduced denominator of a rational root must divide the leading coefficient, which is four in both printed editions.",
+    "checkEn": "The printed constant differs between editions. Each other choice passes the numerator and denominator tests in both media, so it remains a candidate under the theorem.",
+    "planTa": "சுருக்கிய விகிதமுறு மூலத்தின் பகுதி தலைமைக் கெழுவை வகுக்க வேண்டும். இரு அச்சுப் பதிப்புகளிலும் தலைமைக் கெழு நான்கு.",
+    "checkTa": "இரு அச்சுப் பதிப்புகளிலும் மாறிலி உறுப்பு வேறுபடுகிறது. மற்ற விடைகள் அனைத்தும் இரு மொழிகளிலும் தொகுதி, பகுதிக்கான வகுத்திச் சோதனைகளை நிறைவு செய்வதால் தேற்றத்தின்படி சாத்தியமானவை.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Five does not divide four. Thus four fifths is impossible in both editions. Choose option 3.",
+        "ta": "ஐந்து நான்கை வகுக்காது. எனவே ஐந்தில் நான்கு என்பது இரு பதிப்புகளிலும் சாத்தியமில்லை. மூன்றாம் விடையைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "\\dfrac45,\\qquad 5\\nmid4"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.4-q1": {
+    "diagram": null,
+    "planEn": "Write a line of finite slope through the given point. Tangency requires a repeated intersection root. Check the possible vertical line separately.",
+    "checkEn": "Both candidate lines pass through the given point. «5-3=\\frac{5+13}{9}=2».",
+    "planTa": "கொடுக்கப்பட்ட புள்ளி வழியே முடிவுறு சாய்வுள்ள ஒரு கோட்டை அமைக்கவும். தொடுகோட்டிற்கு இரட்டைச் சந்திப்பு மூலம் வேண்டும். செங்குத்துக் கோட்டைத் தனியே சரிபார்க்கவும்.",
+    "checkTa": "இரு தொடுகோடுகளும் கொடுக்கப்பட்ட புள்ளி வழியே செல்கின்றன. «5-3=\\frac{5+13}{9}=2».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the given point to express the line intercept in terms of its slope.",
+        "ta": "கொடுக்கப்பட்ட புள்ளியைப் பயன்படுத்தி சாய்வின் வழியே வெட்டுத்துண்டை எழுதுக.",
+        "math": [
+          "y=mx+c,\\quad c=2-5m"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set the discriminant to zero, substitute the intercept and factor.",
+        "ta": "மூலப்பண்புகாட்டியைப் பூச்சியமாக்கி வெட்டுத்துண்டைப் பிரதியிட்டுக் காரணிப்படுத்துக.",
+        "math": [
+          "c^2=7m^2+2",
+          "(2-5m)^2-7m^2-2=2(m-1)(9m-1)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "The two slopes give the two tangents. The vertical line through the point misses the ellipse.",
+        "ta": "இரு சாய்வுகளும் இரு தொடுகோடுகளைத் தருகின்றன. கொடுத்த புள்ளி வழியான செங்குத்துக் கோடு நீள்வட்டத்தைச் சந்திக்காது.",
+        "math": [
+          "y=x-3",
+          "x-9y+13=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.4-q2": {
+    "diagram": null,
+    "planEn": "Parallel lines have the given slope. Solve for the intercepts that give a repeated intersection root.",
+    "checkEn": "The contact point for the positive intercept satisfies the original hyperbola. «\\frac{(-5)^2}{16}-\\frac{(-6)^2}{64}=1».",
+    "planTa": "இணை கோடுகளின் சாய்வு கொடுக்கப்பட்ட கோட்டின் சாய்வுக்குச் சமம். இரட்டைச் சந்திப்பு மூலம் கிடைக்கும் வெட்டுத்துண்டுகளைக் காண்க.",
+    "checkTa": "நேர்ம வெட்டுத்துண்டுக்கான தொடுபுள்ளி மூல அதிபரவளையச் சமன்பாட்டைப் பூர்த்தி செய்கிறது. «\\frac{(-5)^2}{16}-\\frac{(-6)^2}{64}=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the slope of the given line.",
+        "ta": "கொடுக்கப்பட்ட கோட்டின் சாய்வைக் காண்க.",
+        "math": [
+          "m=\\frac{10}{3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set the discriminant to zero. The given slope leaves a nonzero quadratic leading coefficient.",
+        "ta": "மூலப்பண்புகாட்டியைப் பூச்சியமாக்குக. இந்தச் சாய்வுக்கு இருபடி உறுப்பின் கெழு பூச்சியமல்ல.",
+        "math": [
+          "c^2=16m^2-64",
+          "c^2=\\frac{1024}{9},\\quad c=\\pm\\frac{32}{3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Insert each intercept and clear denominators.",
+        "ta": "ஒவ்வொரு வெட்டுத்துண்டையும் பிரதியிட்டுப் பகுதிகளை நீக்குக.",
+        "math": [
+          "10x-3y+32=0",
+          "10x-3y-32=0"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.4-q3": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2026",
+      "question": "44A",
+      "marks": 5
+    },
+    "planEn": "Eliminate the vertical coordinate using the line. A repeated root proves tangency and gives the contact abscissa.",
+    "checkEn": "The contact point satisfies the ellipse equation. «(-3)^2+3(1)^2=12».",
+    "planTa": "கோட்டைப் பயன்படுத்திச் செங்குத்து ஆயத்தை நீக்குக. இரட்டை மூலம் தொடுநிலையை நிறுவி தொடுபுள்ளியின் கிடைமட்ட ஆயத்தைத் தருகிறது.",
+    "checkTa": "தொடுபுள்ளி நீள்வட்டச் சமன்பாட்டைப் பூர்த்தி செய்கிறது. «(-3)^2+3(1)^2=12».",
+    "steps": [
+      {
+        "m": 2,
+        "en": "Rearrange the line equation and substitute it into the ellipse.",
+        "ta": "கோட்டுச் சமன்பாட்டை மாற்றி நீள்வட்டத்தில் பிரதியிடுக.",
+        "math": [
+          "y=x+4",
+          "x^2+3(x+4)^2-12=0"
+        ]
+      },
+      {
+        "m": 2,
+        "en": "Factor to obtain one repeated root. This proves tangency.",
+        "ta": "காரணிப்படுத்தி ஒரு இரட்டை மூலத்தைப் பெறுக. இதனால் கோடு தொடுகோடு என நிறுவப்படுகிறது.",
+        "math": [
+          "4(x+3)^2=0",
+          "x=-3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the line equation to find the contact coordinates.",
+        "ta": "கோட்டுச் சமன்பாட்டைப் பயன்படுத்தித் தொடுபுள்ளியின் ஆயங்களைக் காண்க.",
+        "math": [
+          "(x,y)=(-3,1)"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.4-q4": {
+    "diagram": null,
+    "planEn": "Find the perpendicular slope and use the parabola tangent form. Check that substituting the line gives a repeated root.",
+    "checkEn": "Substitution gives a repeated root at the contact abscissa. «(x+4)^2-16x=(x-4)^2».",
+    "planTa": "செங்குத்துச் சாய்வைக் கண்டு பரவளையத் தொடுகோட்டின் வடிவத்தைப் பயன்படுத்துக. கோட்டைப் பிரதியிட்டால் இரட்டை மூலம் கிடைக்கிறதா எனச் சரிபார்க்கவும்.",
+    "checkTa": "பிரதியிடும்போது தொடுபுள்ளியின் கிடைமட்ட ஆயத்தில் இரட்டை மூலம் கிடைக்கிறது. «(x+4)^2-16x=(x-4)^2».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "The given slope is minus one. Its perpendicular slope is one.",
+        "ta": "கொடுக்கப்பட்ட சாய்வு எதிர்ம ஒன்று. அதற்குச் செங்குத்தான சாய்வு ஒன்று.",
+        "math": [
+          "m_{\\mathrm{line}}=-1,\\quad m_{\\mathrm{tan}}=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the parabola parameter four and slope one to write the tangent.",
+        "ta": "பரவளைய அளபுரு நான்கையும் சாய்வு ஒன்றையும் பயன்படுத்தித் தொடுகோட்டை எழுதுக.",
+        "math": [
+          "y=mx+\\frac{a}{m}=x+4"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.4-q5": {
+    "diagram": null,
+    "planEn": "Locate the point specified by the parameter, then use its parametric tangent equation.",
+    "checkEn": "Substitution gives the repeated contact abscissa. «(x+8)^2-32x=(x-8)^2».",
+    "planTa": "துணையலகிற்குரிய புள்ளியைக் கண்டு அதன் துணையலகுத் தொடுகோட்டுச் சமன்பாட்டைப் பயன்படுத்துக.",
+    "checkTa": "பிரதியிட்டால் தொடுபுள்ளியின் கிடைமட்ட ஆயம் இரட்டை மூலமாகக் கிடைக்கிறது. «(x+8)^2-32x=(x-8)^2».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Read the parabola parameter and find the point for the value two.",
+        "ta": "பரவளைய அளபுருவைக் கண்டு துணையலகு இரண்டிற்குரிய புள்ளியைப் பெறுக.",
+        "math": [
+          "a=2,\\quad (x,y)=(8,8)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the parametric tangent and substitute the parameter two.",
+        "ta": "துணையலகுத் தொடுகோட்டின் வடிவத்தை எழுதி துணையலகு இரண்டைப் பிரதியிடுக.",
+        "math": [
+          "ty=x+at^2",
+          "2y=x+8"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.4-q6": {
+    "diagram": null,
+    "planEn": "Normalize the hyperbola and evaluate the parameterization. At the contact point, use the tangent slope and its negative reciprocal.",
+    "checkEn": "The tangent and normal are perpendicular at their common point. «\\frac43\\left(-\\frac34\\right)=-1».",
+    "planTa": "அதிபரவளையத்தைத் திட்ட வடிவுக்கு மாற்றித் துணையலகு ஆயங்களைக் கணக்கிடுக. தொடுபுள்ளியில் தொடுகோட்டுச் சாய்வையும் அதன் எதிர்மத் தலைகீழியையும் பயன்படுத்துக.",
+    "checkTa": "தொடுகோடும் செங்கோடும் அவற்றின் பொதுப்புள்ளியில் செங்குத்தாகச் சந்திக்கின்றன. «\\frac43\\left(-\\frac34\\right)=-1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Normalize the equation and use the parameter to find the contact point.",
+        "ta": "சமன்பாட்டைத் திட்ட வடிவுக்கு மாற்றித் துணையலகில் தொடுபுள்ளியைக் காண்க.",
+        "math": [
+          "\\frac{x^2}{9}-\\frac{y^2}{12}=1",
+          "x=3\\sec\\theta,\\quad y=2\\sqrt3\\tan\\theta",
+          "(x,y)=(6,6)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate at the contact point and derive the normal slope.",
+        "ta": "தொடுபுள்ளியில் வகையீடு செய்து செங்கோட்டின் சாய்வைக் காண்க.",
+        "math": [
+          "24x=18y\\,\\frac{dy}{dx}",
+          "m_T=\\frac43,\\quad m_N=-\\frac34"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the contact point for both equations. Give tangent and normal in that order.",
+        "ta": "இரு சமன்பாடுகளுக்கும் தொடுபுள்ளியைப் பயன்படுத்துக. முறையே தொடுகோட்டையும் செங்கோட்டையும் எழுதுக.",
+        "math": [
+          "4x-3y=6",
+          "3x+4y=42"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.4-q7": {
+    "diagram": null,
+    "planEn": "Write the two parametric tangents with distinct parameters. Equal parameters give coincident lines and no unique intersection.",
+    "checkEn": "With scale one and parameters zero and two, the point with coordinates zero and two lies on the vertex tangent and also satisfies the second equation. «2(2)-0=2^2».",
+    "planTa": "வெவ்வேறு துணையலகுகளுக்கான இரு துணையலகுத் தொடுகோடுகளை எழுதுக. துணையலகுகள் சமமெனில் கோடுகள் ஒன்றாகும். தனித்த சந்திப்பு இல்லை.",
+    "checkTa": "பரவளைய அளபுரு ஒன்று என்றும் துணையலகுகள் பூச்சியம், இரண்டும் என்றும் கொள்க. பூச்சியம், இரண்டு என்ற ஆயங்களுள்ள புள்ளி முனைத் தொடுகோட்டிலும் இரண்டாம் தொடுகோட்டிலும் உள்ளது. «2(2)-0=2^2».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the tangent at each parameter. The form also holds at the vertex.",
+        "ta": "ஒவ்வொரு துணையலகிலும் தொடுகோட்டை எழுதுக. இந்த வடிவம் முனையிலும் பொருந்தும்.",
+        "math": [
+          "t_1y-x=at_1^2",
+          "t_2y-x=at_2^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract to eliminate the horizontal coordinate. Cancel the parameter difference, which is nonzero.",
+        "ta": "கிடைமட்ட ஆயத்தை நீக்கச் சமன்பாடுகளைக் கழிக்கவும். பூச்சியமற்ற துணையலகு வேறுபாட்டை நீக்கவும்.",
+        "math": [
+          "(t_1-t_2)y=a(t_1-t_2)(t_1+t_2)",
+          "y=a(t_1+t_2)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute into a tangent equation to get the horizontal coordinate of the intersection.",
+        "ta": "ஒரு தொடுகோட்டுச் சமன்பாட்டில் பிரதியிட்டுச் சந்திப்பின் கிடைமட்ட ஆயத்தைக் காண்க.",
+        "math": [
+          "x=at_1t_2"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.4-q8": {
+    "diagram": null,
+    "planEn": "Substitute a general parabola point into the normal at the first parameter. Remove the known root to find the second intersection.",
+    "checkEn": "For first parameter one, the remaining factor gives second parameter minus three. «t_1=1:\\quad t_2=-3».",
+    "planTa": "முதல் துணையலகின் செங்கோட்டில் பொதுவான பரவளையப் புள்ளியைப் பிரதியிடுக. தெரிந்த மூலத்தை நீக்கி இரண்டாம் சந்திப்பைக் காண்க.",
+    "checkTa": "முதல் துணையலகு ஒன்று எனில் எஞ்சிய காரணியிலிருந்து இரண்டாம் துணையலகு எதிர்ம மூன்று எனக் கிடைக்கிறது. «t_1=1:\\quad t_2=-3».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Write the normal equation and substitute the parametric coordinates.",
+        "ta": "செங்கோட்டுச் சமன்பாட்டை எழுதி துணையலகு ஆயங்களைப் பிரதியிடுக.",
+        "math": [
+          "y=-t_1x+a(2t_1+t_1^3)",
+          "t_1t^2+2t-2t_1-t_1^3=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Factor to remove the root for the known intersection.",
+        "ta": "தெரிந்த சந்திப்புக்குரிய மூலத்தை நீக்கக் காரணிப்படுத்துக.",
+        "math": [
+          "(t-t_1)(t_1t+t_1^2+2)=0"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "A second intersection excludes the vertex. Set the remaining factor to zero and solve for the distinct parameter.",
+        "ta": "இரண்டாம் சந்திப்பு இருப்பதால் முனை பொருந்தாது. எஞ்சிய காரணியைப் பூச்சியமாக்கி வேறான துணையலகைக் காண்க.",
+        "math": [
+          "t_2=-\\left(t_1+\\frac2{t_1}\\right)"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.5-q1": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2025",
+      "question": "44A",
+      "marks": 5
+    },
+    "planEn": "Put the road at «y=0», with «x=0» at the centre. The vertex is «(0,10)» and the arch reaches the road at «x=\\pm15».",
+    "checkEn": "The width at ground level is 30 m, so the points on the ground are each 15 m from the central axis. The equation uses «x^2» because points at equal distances on opposite sides have equal heights.",
+    "planTa": "சாலையை «y=0» என்றும் மையத்தில் «x=0» என்றும் கொள்க. முனை «(0,10)». வளைவு «x=\\pm15»-இல் சாலையைச் சந்திக்கிறது.",
+    "checkTa": "தரைமட்ட அகலம் 30 மீ. ஆகவே தரையைத் தொடும் இரு புள்ளிகளும் மைய அச்சிலிருந்து 15 மீ தூரத்தில் உள்ளன. எதிர்ப்புறங்களில் சம தொலைவிலுள்ள புள்ளிகளின் உயரங்கள் சமம் என்பதால் சமன்பாட்டில் «x^2» வருகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Locate the vertex and ground intersections.",
+        "ta": "முனையையும் தரையைச் சந்திக்கும் புள்ளிகளையும் குறிக்கவும்.",
+        "math": [
+          "(0,10),\\quad(-15,0),\\quad(15,0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the symmetric parabolic model.",
+        "ta": "சமச்சீரான பரவளையச் சமன்பாட்டை எழுதுக.",
+        "math": [
+          "y=10+kx^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the ground height to find the coefficient.",
+        "ta": "தரைமட்ட உயரத்தைப் பயன்படுத்திக் கெழுவைக் காண்க.",
+        "math": [
+          "0=10+225k",
+          "k=-\\dfrac2{45}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the two points six metres from the centre.",
+        "ta": "மையத்திலிருந்து ஆறு மீட்டர் தொலைவிலுள்ள இரு புள்ளிகளிலும் மதிப்பிடுக.",
+        "math": [
+          "y(\\pm6)=10-\\dfrac2{45}\\cdot36=\\dfrac{42}{5}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the common height in metres.",
+        "ta": "இருபுறத்திலும் கிடைக்கும் உயரத்தை மீட்டரில் எழுதுக.",
+        "math": [
+          "\\boxed{8.4\\,\\text{m}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.5-q10": {
+    "diagram": null,
+    "planEn": "Place «A=(-5,0)» and «B=(5,0)». For location «P», the difference «PB-PA» is 6. The focus distance from the centre is 5 and the half-difference is 3.",
+    "checkEn": "A fixed nonzero difference in distances to two foci defines a hyperbola. The equation of both branches comes from the absolute difference. Here «PB>PA», so the location is on the branch closer to «A», with «x\\leq-3» in the chosen coordinates.",
+    "planTa": "«A=(-5,0)», «B=(5,0)» என அமைக்கவும். «P» என்ற இடத்திற்கு «PB-PA» என்பது 6. மையத்திலிருந்து குவியத் தொலைவு 5, தொலைவுகளின் வித்தியாசத்தின் பாதி 3.",
+    "checkTa": "இரு குவியங்களுக்கான தொலைவுகளின் வித்தியாசம் ஒரு மாறாத, பூச்சியமற்ற மதிப்பாக இருந்தால் அதிபரவளையம் கிடைக்கும். வித்தியாசத்தின் தனிமதிப்பைப் பயன்படுத்தினால் இரு கிளைகளும் கிடைக்கும். இங்கு «PB>PA» என்பதால் «A»-க்கு அருகிலுள்ள «x\\leq-3» கிளை மட்டுமே பொருந்தும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Place the two foci and write the signed distance difference.",
+        "ta": "இரு குவியங்களையும் குறித்துக் குறியுடன் கூடிய தொலைவு வித்தியாசத்தை எழுதுக.",
+        "math": [
+          "A=(-5,0),\\quad B=(5,0)",
+          "r_A=PA,\\quad r_B=PB",
+          "r_B-r_A=6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the squared-distance difference to select the left branch.",
+        "ta": "தொலைவு வர்க்கங்களின் வித்தியாசத்தால் இடப்புறக் கிளையைத் தேர்ந்தெடுக்கவும்.",
+        "math": [
+          "r_B^2-r_A^2=-20x",
+          "6(r_A+r_B)=-20x",
+          "r_A+r_B\\ge10\\quad\\Longrightarrow\\quad x\\le-3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve for the distance to the nearer focus.",
+        "ta": "அருகிலுள்ள குவியத்திற்கான தொலைவைக் காண்க.",
+        "math": [
+          "r_A=-\\dfrac{5x}{3}-3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Square the distance and simplify the conic equation.",
+        "ta": "தொலைவை வர்க்கப்படுத்திக் கூம்பு வெட்டுச் சமன்பாட்டைச் சுருக்குக.",
+        "math": [
+          "(x+5)^2+y^2=\\left(-\\dfrac{5x}{3}-3\\right)^2",
+          "\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Verify the signed difference and state the locus.",
+        "ta": "குறியுடன் கூடிய தொலைவு வித்தியாசத்தைச் சரிபார்த்து நியமப்பாதையை எழுதுக.",
+        "math": [
+          "r_B=-\\dfrac{5x}{3}+3,\\quad r_B-r_A=6",
+          "\\boxed{\\dfrac{x^2}{9}-\\dfrac{y^2}{16}=1,\\quad x\\le-3}"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.5-q2": {
+    "diagram": null,
+    "planEn": "Let «a» be the half-width and use the nominal height of 5 m as the vertical semiaxis. The road edges lie at «x=\\pm8».",
+    "checkEn": "The opening gets higher at «x=8» as «a» increases. A wider opening clears the truck, but a width below «80/3» m is too narrow at the stated height. The printed 26.6 m is a low approximation. To the nearest centimetre, use 26.67 m.",
+    "planTa": "திறப்பின் அரை அகலத்தை «a» என்க. கொடுக்கப்பட்ட 5 மீ உயரத்தைச் செங்குத்து அரை அச்சாகக் கொள்க. சாலையின் விளிம்புகள் «x=\\pm8»-இல் உள்ளன.",
+    "checkTa": "«a» அதிகரிக்கும்போது «x=8»-இல் திறப்பின் உயரம் அதிகரிக்கும். அகலத்தை அதிகரித்தால் வாகனம் செல்ல முடியும். கொடுக்கப்பட்ட உயரத்திற்கு «80/3» மீட்டரைவிடக் குறைந்த அகலம் போதாது. நூலின் 26.6 மீ மதிப்பு குறைவான தோராயம். அருகிலுள்ள சென்டிமீட்டருக்குத் தோராயமாக 26.67 மீ எடுக்கவும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use an ellipse with the nominal vertical semiaxis.",
+        "ta": "கொடுக்கப்பட்ட செங்குத்து அரை அச்சைக் கொண்டு நீள்வட்டத்தை அமைக்கவும்.",
+        "math": [
+          "\\dfrac{x^2}{a^2}+\\dfrac{y^2}{25}=1",
+          "x_{\\mathrm{edge}}=\\pm8"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Set the lowest sufficient edge clearance to four metres.",
+        "ta": "சாலையின் விளிம்பில் குறைந்தபட்ச வாகன உயரத்தை நான்கு மீட்டராகக் கொள்க.",
+        "math": [
+          "\\dfrac{64}{a^2}+\\dfrac{16}{25}=1",
+          "\\dfrac{64}{a^2}=\\dfrac9{25},\\quad a=\\dfrac{40}{3}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Double the half-width to get the minimum opening.",
+        "ta": "அரை அகலத்தை இரட்டிப்பாக்கிக் குறைந்தபட்சத் திறப்பு அகலத்தைக் காண்க.",
+        "math": [
+          "\\boxed{2a=\\dfrac{80}{3}\\,\\text{m}}",
+          "\\dfrac{80}{3}\\,\\text{m}\\approx26.67\\,\\text{m}"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.5-q3": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2026",
+      "question": "46B",
+      "marks": 5
+    },
+    "planEn": "Use the origin «(0,0)» and the vertex «(0.5,4)».",
+    "checkEn": "The vertex is the highest point. At the requested location the water has moved a quarter metre horizontally from the vertex, making its height drop by one metre.",
+    "planTa": "ஆதி «(0,0)», முனை «(0.5,4)» ஆகியவற்றைப் பயன்படுத்துக.",
+    "checkTa": "முனையே மிக உயரமான புள்ளி. கேட்கப்பட்ட இடம் முனையிலிருந்து கிடைமட்டமாகக் கால் மீட்டர் தள்ளி உள்ளது. அந்தத் தொலைவில் நீரின் உயரம் ஒரு மீட்டர் குறைகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Locate the departure point and the vertex.",
+        "ta": "நீர் புறப்படும் புள்ளியையும் முனையையும் குறிக்கவும்.",
+        "math": [
+          "(0,0),\\quad\\left(\\dfrac12,4\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the vertex form of the parabola.",
+        "ta": "பரவளையத்தை முனை வடிவில் எழுதுக.",
+        "math": [
+          "y=4+k\\left(x-\\dfrac12\\right)^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the point of origin to find the coefficient.",
+        "ta": "ஆதிப் புள்ளியைப் பிரதியிட்டுக் கெழுவைக் காண்க.",
+        "math": [
+          "0=4+\\dfrac{k}{4}",
+          "k=-16"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the model at the requested distance.",
+        "ta": "கேட்கப்பட்ட தொலைவில் சமன்பாட்டின் மதிப்பைக் காண்க.",
+        "math": [
+          "y\\left(\\dfrac34\\right)=4-16\\left(\\dfrac14\\right)^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the height in metres.",
+        "ta": "உயரத்தை மீட்டரில் எழுதுக.",
+        "math": [
+          "\\boxed{3\\,\\text{m}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.5-q4-a": {
+    "diagram": null,
+    "planEn": "Put the vertex at the origin and take the positive «x»-axis towards the opening. The focus is «(1.2,0)».",
+    "checkEn": "In the standard horizontal parabola, «a» is the vertex-to-focus distance. The rim width fixes a later measurement and is not needed to find the curve equation.",
+    "planTa": "முனையை ஆதியாகக் கொள்க. திறப்பை நோக்கி நேர்ம «x»-அச்சை அமைக்கவும். குவியம் «(1.2,0)».",
+    "checkTa": "கிடைமட்டப் பரவளையத்தின் திட்ட வடிவில் «a» என்பது முனைக்கும் குவியத்திற்கும் இடையேயான தொலைவு. விளிம்பின் அகலம் ஆழத்தைக் கணக்கிட உதவும். வளைவரையின் சமன்பாட்டைக் காணக் குவியத் தொலைவு போதும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Set the vertex at the origin and turn the positive axis towards the opening.",
+        "ta": "முனையை ஆதியாகவும் திறப்பை நோக்கிய திசையை நேர்ம அச்சாகவும் கொள்க.",
+        "math": [
+          "F=\\left(\\dfrac65,0\\right),\\quad a=\\dfrac65"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the horizontal parabola equation.",
+        "ta": "கிடைமட்டப் பரவளையத்தின் சமன்பாட்டைப் பயன்படுத்துக.",
+        "math": [
+          "y^2=4ax",
+          "\\boxed{y^2=\\dfrac{24}{5}x}"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.5-q4-b": {
+    "diagram": null,
+    "planEn": "The rim is 5 m wide, so its vertical coordinates are «y=\\pm2.5». Substitute into the parabola from part (a).",
+    "checkEn": "The rim has the same «x»-coordinate above and below the symmetry axis. Its distance from the vertex along this axis is the depth.",
+    "planTa": "விளிம்பு 5 மீ அகலம் கொண்டது. அதன் செங்குத்து ஆயங்கள் «y=\\pm2.5». இவற்றைப் பகுதி (a)-இல் பெற்ற பரவளையச் சமன்பாட்டில் பிரதியிடுக.",
+    "checkTa": "சமச்சீர் அச்சுக்கு மேலும் கீழும் விளிம்பின் «x»-ஆயம் ஒன்றே. அச்சின் வழியாக முனையிலிருந்து விளிம்பு வரை உள்ள தொலைவே ஆழம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use half the opening width as the rim height.",
+        "ta": "திறப்பின் அரை அகலத்தை விளிம்பின் உயரமாகப் பயன்படுத்துக.",
+        "math": [
+          "y=\\pm\\dfrac52",
+          "\\left(\\dfrac52\\right)^2=\\dfrac{24}{5}x"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve for the axial depth.",
+        "ta": "சமச்சீர் அச்சின் வழியிலான ஆழத்தைக் காண்க.",
+        "math": [
+          "\\boxed{x=\\dfrac{125}{96}\\,\\text{m}}",
+          "x\\approx1.30\\,\\text{m}"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.5-q5": {
+    "diagram": null,
+    "figureRequired": true,
+    "diagramPlacement": {
+      "prompt": true
+    },
+    "planEn": "Measure height «y» above the road and horizontal distance «x» from the midpoint. The diagram gives «(0,3)» and «(30,16)».",
+    "checkEn": "The vertex cable is already 3 m long. The first two away from it are one and two intervals from the centre. Since the road is horizontal at height zero, each cable length equals the height of the parabola there.",
+    "planTa": "சாலைக்கு மேல் உள்ள உயரத்தை «y» என்றும் நடுப்புள்ளியிலிருந்து கிடைமட்டத் தூரத்தை «x» என்றும் கொள்க. படத்திலிருந்து «(0,3)», «(30,16)» கிடைக்கின்றன.",
+    "checkTa": "முனையிலுள்ள கம்பிவடத்தின் நீளம் 3 மீ. முனையை விட்டு முதல் இரு கம்பிவடங்களும் முறையே ஒன்று, இரண்டு இடைவெளிகளில் உள்ளன. சாலை உயரம் பூச்சியம் என்பதால் ஒவ்வொரு கம்பிவடத்தின் நீளமும் அந்த இடத்திலுள்ள பரவளையத்தின் உயரத்திற்குச் சமம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the vertex and one end height to obtain the cable equation.",
+        "ta": "முனையையும் ஒரு முனைப்பகுதி உயரத்தையும் கொண்டு கம்பிவடச் சமன்பாட்டைப் பெறுக.",
+        "math": [
+          "(0,3),\\quad(30,16)",
+          "y=3+kx^2",
+          "k=\\dfrac{16-3}{30^2}=\\dfrac{13}{900}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Find the cable heights at one and two intervals from the vertex.",
+        "ta": "முனையிலிருந்து ஒன்று, இரண்டு இடைவெளிகளில் கம்பிவட உயரங்களைக் காண்க.",
+        "math": [
+          "y(6)=3+\\dfrac{13}{900}(6)^2=\\dfrac{88}{25}",
+          "y(12)=3+\\dfrac{13}{900}(12)^2=\\dfrac{127}{25}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the two lengths in that order.",
+        "ta": "இரு நீளங்களையும் முறையே எழுதுக.",
+        "math": [
+          "\\boxed{3.52\\,\\text{m},\\quad5.08\\,\\text{m}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.5-q6": {
+    "diagram": null,
+    "figureRequired": true,
+    "diagramPlacement": {
+      "prompt": true
+    },
+    "planEn": "The centre is between the top and base. Their distance ratio is 1:2, so use «y=50» at the top and «y=-100» at the base.",
+    "checkEn": "At each height the sides occur at opposite horizontal coordinates, so the diameter is twice the positive horizontal coordinate. Substituting the base height gives about 148.98 m. Both printed keys give 148.91 m.",
+    "planTa": "மையம் மேல்பகுதிக்கும் அடிப்பகுதிக்கும் இடையில் உள்ளது. அவற்றின் தொலைவுகளின் விகிதம் 1:2. ஆகவே மேல்பகுதிக்கு «y=50», அடிப்பகுதிக்கு «y=-100» எனக் கொள்க.",
+    "checkTa": "ஒவ்வொரு உயரத்திலும் இரு பக்கங்களின் கிடைமட்ட ஆயங்கள் எதிர்க்குறிகளுடன் சம அளவு கொண்டவை. நேர்ம கிடைமட்ட ஆயத்தின் இரு மடங்கே விட்டம். அடிப்பகுதியின் உயரத்தைப் பிரதியிட்டால் சுமார் 148.98 மீ கிடைக்கும். இரு பாடநூல்களின் விடைக்குறிப்புகளிலும் 148.91 மீ என அச்சிடப்பட்டுள்ளது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the height ratio to locate the top and base.",
+        "ta": "உயரங்களின் விகிதத்தைப் பயன்படுத்தி மேற்பகுதியையும் அடிப்பகுதியையும் குறிக்கவும்.",
+        "math": [
+          "h+2h=150,\\quad h=50",
+          "y_{\\mathrm{top}}=50,\\quad y_{\\mathrm{base}}=-100"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Solve the hyperbola for twice the positive horizontal coordinate.",
+        "ta": "அதிபரவளையத்திலிருந்து நேர்ம கிடைமட்ட ஆயத்தின் இரு மடங்கைக் காண்க.",
+        "math": [
+          "\\dfrac{x^2}{900}=1+\\left(\\dfrac y{44}\\right)^2",
+          "D(y)=2|x|=60\\sqrt{1+\\left(\\dfrac y{44}\\right)^2}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Substitute the top and base heights to obtain their diameters.",
+        "ta": "மேல் மற்றும் அடிப்பகுதி உயரங்களைப் பிரதியிட்டு விட்டங்களைக் காண்க.",
+        "math": [
+          "D(50)=\\dfrac{30\\sqrt{1109}}{11}\\approx90.82\\,\\text{m}",
+          "D(-100)=\\dfrac{60\\sqrt{746}}{11}\\approx148.98\\,\\text{m}"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.5-q7": {
+    "diagram": null,
+    "historical": {
+      "session": "July 2026",
+      "question": "45A",
+      "marks": 5
+    },
+    "planEn": "Write the rod endpoints as «(u,0)» and «(0,v)». The point is one quarter of the way from the first endpoint to the second.",
+    "checkEn": "Every point on the ellipse can be obtained this way. For a point «(x,y)» on the ellipse, the endpoints «u=4x/3» and «v=4y» satisfy the rod length and recover that point at one quarter of the rod.",
+    "planTa": "தடியின் முனைகளை «(u,0)», «(0,v)» என எழுதுக. முதல் முனையிலிருந்து இரண்டாவது முனை நோக்கிய தூரத்தின் நான்கில் ஒரு பங்கில் புள்ளி உள்ளது.",
+    "checkTa": "நீள்வட்டத்தின் ஒவ்வொரு புள்ளியையும் இவ்வாறு பெறலாம். அதன் மீது «(x,y)» என்ற புள்ளிக்கு «u=4x/3», «v=4y» என்ற முனை ஆயங்கள் தடியின் நீள நிபந்தனையை நிறைவு செய்கின்றன. அவற்றைப் பயன்படுத்தினால் தடியின் நான்கில் ஒரு பங்கு தொலைவில் அப்புள்ளி கிடைக்கும்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Name the endpoints and use the fixed rod length.",
+        "ta": "முனைப்புள்ளிகளைக் குறித்துத் தடியின் நிலையான நீளத்தைப் பயன்படுத்துக.",
+        "math": [
+          "(u,0),\\quad(0,v)",
+          "u^2+v^2=\\left(\\dfrac65\\right)^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the point one quarter of the way along the rod.",
+        "ta": "தடியின் நான்கில் ஒரு பங்கு தொலைவிலுள்ள புள்ளியைப் பயன்படுத்துக.",
+        "math": [
+          "\\dfrac{0.3}{1.2}=\\dfrac14",
+          "x=\\dfrac34u,\\quad y=\\dfrac14v"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Eliminate the endpoints and identify the semiaxes.",
+        "ta": "முனைப்புள்ளிகளை நீக்கி நீள்வட்டத்தின் அரை அச்சுகளைக் காண்க.",
+        "math": [
+          "\\dfrac{x^2}{(9/10)^2}+\\dfrac{y^2}{(3/10)^2}=1",
+          "a=\\dfrac9{10},\\quad b=\\dfrac3{10}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Recover valid rod endpoints from any point on the ellipse.",
+        "ta": "நீள்வட்டத்தின் எந்தப் புள்ளியிலிருந்தும் பொருந்தும் தடி முனைகளைக் காண்க.",
+        "math": [
+          "u=\\dfrac{4x}{3},\\quad v=4y",
+          "u^2+v^2=\\left(\\dfrac65\\right)^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the ratio of the minor and major semiaxes to find eccentricity.",
+        "ta": "குற்றச்சு, நெட்டச்சு அரை அச்சுகளின் விகிதத்தால் மையத்தொலைத்தகவைக் காண்க.",
+        "math": [
+          "e=\\sqrt{1-\\left(\\dfrac13\\right)^2}",
+          "\\boxed{e=\\dfrac{2\\sqrt2}{3}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.5-q8": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2024",
+      "question": "44A",
+      "marks": 5
+    },
+    "planEn": "Take the pipe opening as the origin and take «y» positive downwards. Use the known point «(3,2.5)».",
+    "checkEn": "The ground is three times as far below the pipe as the first measured point. The height drop is proportional to the square of the horizontal distance, so the distance grows by the square root of three.",
+    "planTa": "குழாய் வாயை ஆதியாகக் கொள்க. கீழ்நோக்கிய திசையை நேர்ம «y» எனக் கொள்க. தெரிந்த புள்ளி «(3,2.5)»-ஐப் பயன்படுத்துக.",
+    "checkTa": "குழாயிலிருந்து தரை வரை உள்ள செங்குத்துத் தூரம் முதலில் அளந்த தூரத்தைவிட மூன்று மடங்கு. கீழிறங்கிய உயரம் கிடைமட்டத் தூரத்தின் வர்க்கத்திற்கு நேர்விகிதத்தில் உள்ளது. எனவே கிடைமட்டத் தூரம் மூன்றின் வர்க்கமூல மடங்காகிறது.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Choose the pipe opening as the vertex with downward height positive.",
+        "ta": "குழாய் வாயை முனையாகவும் கீழ்நோக்கிய உயரத்தை நேர்மமாகவும் கொள்க.",
+        "math": [
+          "(0,0),\\quad\\left(3,\\dfrac52\\right)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the vertical parabolic model.",
+        "ta": "செங்குத்துப் பரவளையச் சமன்பாட்டைப் பயன்படுத்துக.",
+        "math": [
+          "y=kx^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the measured position to find the coefficient.",
+        "ta": "அளந்த இடத்தைப் பயன்படுத்திக் கெழுவைக் காண்க.",
+        "math": [
+          "\\dfrac52=9k,\\quad k=\\dfrac5{18}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Use the ground level to form the distance equation.",
+        "ta": "தரைமட்டத்தைப் பயன்படுத்தித் தொலைவுச் சமன்பாட்டை அமைக்கவும்.",
+        "math": [
+          "\\dfrac{15}{2}=\\dfrac5{18}x^2",
+          "x^2=27"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Take the positive horizontal distance.",
+        "ta": "மிகை கிடைமட்டத் தொலைவை எடுக்கவும்.",
+        "math": [
+          "\\boxed{x=3\\sqrt3\\,\\text{m}}"
+        ]
+      }
+    ]
+  },
+  "g12-ch5-ex5.5-q9": {
+    "diagram": null,
+    "planEn": "The ground intersections are «x=0» and «x=12». Use the vertex «(6,4)» to find the scale.",
+    "checkEn": "The angle of projection is the angle the tangent at the starting point makes with the horizontal ground. Its tangent equals the curve slope there.",
+    "planTa": "பாதை தரையை «x=0», «x=12» ஆகிய இடங்களில் சந்திக்கிறது. அளவுக் காரணியைக் காண «(6,4)» என்ற முனையைப் பயன்படுத்துக.",
+    "checkTa": "எறிகோணம் என்பது தொடக்கப் புள்ளியில் பாதைக்கான தொடுகோடு கிடைமட்டத் தரையுடன் ஏற்படுத்தும் கோணம். அந்தக் கோணத்தின் டேன்ஜென்ட் அப்புள்ளியில் பாதையின் சாய்வுக்குச் சமம்.",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use the two ground intersections and the vertex.",
+        "ta": "தரையைச் சந்திக்கும் இரு புள்ளிகளையும் முனையையும் பயன்படுத்துக.",
+        "math": [
+          "y=kx(12-x)",
+          "4=36k,\\quad k=\\dfrac19"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Differentiate the path and evaluate the initial slope.",
+        "ta": "பாதையை வகையீடு செய்து தொடக்கச் சாய்வைக் காண்க.",
+        "math": [
+          "\\dfrac{dy}{dx}=\\dfrac{12-2x}{9}",
+          "\\left.\\dfrac{dy}{dx}\\right|_{x=0}=\\dfrac43"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Convert the slope to the launch angle.",
+        "ta": "சாய்விலிருந்து எறிகோணத்தைக் காண்க.",
+        "math": [
+          "\\boxed{\\theta=\\tan^{-1}\\left(\\dfrac43\\right)}"
+        ]
+      }
+    ]
   }
 };

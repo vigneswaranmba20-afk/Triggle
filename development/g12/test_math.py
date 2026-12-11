@@ -157,8 +157,8 @@ def check_rows():
         (6,'1-i'):[1,1,1],(6,'1-ii'):[(7-5*t)/10,(5*t-1)/10,t],(6,'1-iii'):None,(6,'1-iv'):[(2+u-t)/2,u,t],
         (7,'1-i'):[-t,-2*t,t],(7,'1-ii'):[0,0,0],(7,'3'):[2,7,6,4]}
     # Textual formulas shown to students are separately bound to these independent witnesses.
-    displayed=[r'(x,y,z)=(-1,4,4)',r'(x,y,z)=(3,1,2)',r'(a,b,c)=(2,1,6)',r'(x,y,z)=(30000,15000,20000)',r'(a,b,c)=(1,3,-10),\quad y(7)=49+21-10=60',
-               r'(x,y,z)=(1,1,1)',r'(x,y,z)=\left(\frac{7-5t}{10},\frac{5t-1}{10},t\right),\ t\in\mathbb R',r'0=1',r'(x,y,z)=\left(\frac{2+s-t}{2},s,t\right),\ s,t\in\mathbb R',
+    displayed=[r'(x,y,z)=(-1,4,4)',r'(x,y,z)=(3,1,2)',r'(a,b,c)=(2,1,6)',r'(x,y,z)=(30000,15000,20000)',r'\begin{gathered}(a,b,c)=(1,3,-10)\\y(7)=49+21-10=60\end{gathered}',
+               r'(x,y,z)=(1,1,1)',r'\begin{gathered}(x,y,z)=\left(\frac{7-5t}{10},\frac{5t-1}{10},t\right)\\t\in\mathbb R\end{gathered}',r'0=1',r'\begin{gathered}(x,y,z)=\left(\frac{2+s-t}{2},s,t\right)\\s,t\in\mathbb R\end{gathered}',
                r'(x,y,z)=(-t,-2t,t),\ t\in\mathbb R',r'(x,y,z)=(0,0,0)',r'2\mathrm{C_2H_6}+7\mathrm{O_2}\longrightarrow6\mathrm{H_2O}+4\mathrm{CO_2}']
     count=0
     printed=0

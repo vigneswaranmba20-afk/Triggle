@@ -1,17 +1,20 @@
 """Printed exercises 1.5–1.7; positive chemistry coefficients follow source order."""
-from content import block, item, matrix, number
+from content import block, item, matrix, number, textbook_item, textbook_source
 from trace_exact_rows import reduced_rows
+
+EX15 = textbook_source("g12-ch1-ex1-5-2025.json")
+EX16 = textbook_source("g12-ch1-ex1-6-2025.json")
 
 SYSTEMS = [
 (5,'1-i',[[2,-2,3,2],[1,2,-1,3],[3,-1,2,1]],r'(x,y,z)=(-1,4,4)'),
 (5,'1-ii',[[2,4,6,22],[3,8,5,27],[-1,1,2,2]],r'(x,y,z)=(3,1,2)'),
 (5,'2',[[9,-3,1,21],[25,5,1,61],[1,1,1,9]],r'(a,b,c)=(2,1,6)'),
 (5,'3',[[1,1,1,65000],[6,8,9,480000],[0,-8,9,60000]],r'(x,y,z)=(30000,15000,20000)'),
-(5,'4',[[36,-6,1,8],[4,-2,1,-12],[9,3,1,8]],r'(a,b,c)=(1,3,-10),\quad y(7)=49+21-10=60'),
+(5,'4',[[36,-6,1,8],[4,-2,1,-12],[9,3,1,8]],r'\begin{gathered}(a,b,c)=(1,3,-10)\\y(7)=49+21-10=60\end{gathered}'),
 (6,'1-i',[[1,-1,2,2],[2,1,4,7],[4,-1,1,4]],r'(x,y,z)=(1,1,1)'),
-(6,'1-ii',[[3,1,1,2],[1,-3,2,1],[7,-1,4,5]],r'(x,y,z)=\left(\frac{7-5t}{10},\frac{5t-1}{10},t\right),\ t\in\mathbb R'),
+(6,'1-ii',[[3,1,1,2],[1,-3,2,1],[7,-1,4,5]],r'\begin{gathered}(x,y,z)=\left(\frac{7-5t}{10},\frac{5t-1}{10},t\right)\\t\in\mathbb R\end{gathered}'),
 (6,'1-iii',[[2,2,1,5],[1,-1,1,1],[3,1,2,4]],r'0=1'),
-(6,'1-iv',[[2,-1,1,2],[6,-3,3,6],[4,-2,2,4]],r'(x,y,z)=\left(\frac{2+s-t}{2},s,t\right),\ s,t\in\mathbb R'),
+(6,'1-iv',[[2,-1,1,2],[6,-3,3,6],[4,-2,2,4]],r'\begin{gathered}(x,y,z)=\left(\frac{2+s-t}{2},s,t\right)\\s,t\in\mathbb R\end{gathered}'),
 (7,'1-i',[[3,2,7,0],[4,-3,-2,0],[5,9,23,0]],r'(x,y,z)=(-t,-2t,t),\ t\in\mathbb R'),
 (7,'1-ii',[[2,3,-1,0],[1,-1,-2,0],[3,1,3,0]],r'(x,y,z)=(0,0,0)'),
 (7,'3',[[2,0,0,-1,0],[6,0,-2,0,0],[0,2,-1,-2,0]],r'2\mathrm{C_2H_6}+7\mathrm{O_2}\longrightarrow6\mathrm{H_2O}+4\mathrm{CO_2}')]
@@ -61,7 +64,16 @@ def fixed(ex,key,rows,solution):
         else:line=rd+r"\leftarrow "+rd+("+" if k>0 else "-")+(number(abs(k)) if abs(k)!=1 else "")+rs
         detail.append(block("","",line,matrix(a,True)))
     detail.append(block("Count pivots in the coefficient columns, then in the full matrix. A free variable can take any real value.","முதலில் குணக நிரல்களின் முதன்மை உறுப்புகளையும் பிறகு விரிவுபடுத்தப்பட்ட அணியின் முதன்மை உறுப்புகளையும் எண்ணுக. கட்டற்ற மாறி எந்த மெய்யெண்ணாகவும் இருக்கலாம்."))
-    return item(ex,key,ep,tp,prompt,[block("Reduce the augmented matrix using reversible row operations.","மீளச் செய்யக்கூடிய நிரைச் செயலிகளால் விரிவுபடுத்தப்பட்ட அணியை எளிமையாக்குக.",matrix(rows,True),r'\sim '+matrix(red,True)),block(*verdict,rf'\rho(A)={ra},\quad\rho([A\mid B])={rb}')],detail,block(*(verdict if not source else (reason,why)),solution))
+    quick = [
+        block("Reduce the augmented matrix using reversible row operations.",
+              "மீளச் செய்யக்கூடிய நிரைச் செயலிகளால் விரிவுபடுத்தப்பட்ட அணியை எளிமையாக்குக.",
+              matrix(rows,True),r'\sim '+matrix(red,True)),
+        block(*verdict,rf'\rho(A)={ra},\quad\rho([A\mid B])={rb}'),
+    ]
+    answer = block(*(verdict if not source else (reason,why)),solution)
+    if ex in (5, 6):
+        return textbook_item(EX15 if ex == 5 else EX16,key,quick,detail,answer)
+    return item(ex,key,ep,tp,prompt,quick,detail,answer)
 
 def parametric():
     cases=[
@@ -93,7 +105,11 @@ def parametric():
                 ("The zero vector solves every homogeneous system. Here the English question asks when it is the only solution. The Tamil wording says trivial solution; the printed key likewise requires uniqueness.","பூச்சிய வெக்டர் எல்லாச் சமப்படித்தான தொகுப்புகளுக்கும் தீர்வே. தமிழ் நூலில் ‘வெளிப்படைத் தீர்வு’ என உள்ளது. ஆங்கில வினாவும் விடைக்குறிப்பும் பூச்சியத் தீர்வு மட்டுமே அமையும் நிலையைக் குறிக்கின்றன."),
                 ("For λ=8, substituting (1,−4,1) gives zero in each equation. Scaling this vector gives further nonzero solutions.","λ=8 எனில் (1,−4,1) எனப் பிரதியிட்டால் மூன்று சமன்பாடுகளிலும் பூச்சியம் கிடைக்கிறது. இந்த வெக்டரைப் பூச்சியமற்ற எண்ணால் பெருக்கியும் தீர்வுகள் பெறலாம்.")]}
             deep.append(block(*branch[ex,key][i]))
-            yield item(ex,key+'-'+['i','ii','iii'][i],*PAGES[ex],[block("For which parameter values does this system have "+en+"?","எந்த அளபுரு மதிப்புகளில் இத்தொகுப்பு "+ta+" அமையும்?",*eq)],details,deep,block("","",f))
+            part_key=key+'-'+['i','ii','iii'][i]
+            if ex == 6:
+                yield textbook_item(EX16,part_key,details,deep,block("","",f))
+            else:
+                yield item(ex,part_key,*PAGES[ex],[block("For which parameter values does this system have "+en+"?","எந்த அளபுரு மதிப்புகளில் இத்தொகுப்பு "+ta+" அமையும்?",*eq)],details,deep,block("","",f))
 
 def records():
     return sorted([fixed(*s) for s in SYSTEMS]+list(parametric()), key=lambda r:(r['exercise'],int(r['key'].split('-')[0]),r['key']))

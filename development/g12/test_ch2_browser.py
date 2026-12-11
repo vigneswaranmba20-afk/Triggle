@@ -224,8 +224,9 @@ def run(build, shots):
                         expect(p.locator('html')).to_have_attribute('lang', lang)
                         if route in overlays:
                             panel = open_detailed_solution(p, route, overlays)
-                            step = overlays[route]['diagramPlacement']['detailedStep']
-                            figure = panel.locator(f'[data-solution-step="{step}"] .socrates-figure')
+                            step = overlays[route].get('diagramPlacement', {}).get('detailedStep')
+                            stage = panel.locator(f'[data-solution-step="{step}"]') if step else panel.locator('[data-solution-stage="plan"]')
+                            figure = stage.locator('.socrates-figure')
                             control = figure.locator('.example-figure-open')
                             expect(control).to_have_attribute('aria-label', 'Enlarge figure' if lang == 'en' else 'படத்தைப் பெரிதாக்கு')
                             plot = figure.locator('img')

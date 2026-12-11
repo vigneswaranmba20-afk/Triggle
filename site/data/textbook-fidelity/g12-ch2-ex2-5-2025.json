@@ -1,0 +1,203 @@
+{
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "driveIds": {
+    "en": "1_auJ33Wb1pI2_DxahdqJ1poiRUh6hqvm",
+    "ta": "1fzvsKbCtL8QoqXO7bO-VzcPEez5L4Q2c"
+  },
+  "chapter": 2,
+  "exercise": "2.5",
+  "sourceReview": "Compared both exercise page images and keys. The printed images confirm |z|=2 in Q6 and that Q8 asks for |z| in both media. Q8 has no printed diagram; its existing reader schematic remains a worked-solution illustration. Both keys agree where answers are supplied (English p. 284 / PDF 292; Tamil p. 312 / PDF 320).",
+  "questions": {
+    "1-i": {
+      "enPage": 72,
+      "taPage": 78,
+      "prompt": [
+        {
+          "en": "Find the modulus of the following complex numbers",
+          "ta": "கீழ்க்காணும் கலப்பெண்களின் மட்டு மதிப்பினைக் காண்க.",
+          "math": [
+            "\\frac{2i}{3+4i}"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 72,
+      "taPage": 78,
+      "prompt": [
+        {
+          "en": "Find the modulus of the following complex numbers",
+          "ta": "கீழ்க்காணும் கலப்பெண்களின் மட்டு மதிப்பினைக் காண்க.",
+          "math": [
+            "\\frac{2-i}{1+i}+\\frac{1-2i}{1-i}"
+          ]
+        }
+      ]
+    },
+    "1-iii": {
+      "enPage": 72,
+      "taPage": 78,
+      "prompt": [
+        {
+          "en": "Find the modulus of the following complex numbers",
+          "ta": "கீழ்க்காணும் கலப்பெண்களின் மட்டு மதிப்பினைக் காண்க.",
+          "math": [
+            "(1-i)^{10}"
+          ]
+        }
+      ]
+    },
+    "1-iv": {
+      "enPage": 72,
+      "taPage": 78,
+      "prompt": [
+        {
+          "en": "Find the modulus of the following complex numbers",
+          "ta": "கீழ்க்காணும் கலப்பெண்களின் மட்டு மதிப்பினைக் காண்க.",
+          "math": [
+            "2i(3-4i)(4-3i)."
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 72,
+      "taPage": 78,
+      "prompt": [
+        {
+          "en": "For any two complex numbers «z_1» and «z_2», such that «|z_1|=|z_2|=1» and «z_1z_2\\ne-1», then show that",
+          "ta": "«z_1» மற்றும் «z_2» என்ற ஏதேனும் இரு கலப்பெண்களுக்கு «|z_1|=|z_2|=1» மற்றும் «z_1z_2\\ne-1» எனில்",
+          "math": []
+        },
+        {
+          "en": "«\\frac{z_1+z_2}{1+z_1z_2}» is a real number.",
+          "ta": "«\\frac{z_1+z_2}{1+z_1z_2}» ஓர் மெய் எண் எனக்காட்டுக.",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 72,
+      "taPage": 78,
+      "prompt": [
+        {
+          "en": "Which one of the points «10-8i», «11+6i» is closest to «1+i».",
+          "ta": "«10-8i», «11+6i» ஆகிய புள்ளிகளில் எப்புள்ளி «1+i»-க்கு மிக அருகாமையில் இருக்கும்?",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 72,
+      "taPage": 78,
+      "prompt": [
+        {
+          "en": "If «|z|=3», show that «7\\le|z+6-8i|\\le13».",
+          "ta": "«|z|=3» எனில் «7\\le|z+6-8i|\\le13» எனக்காட்டுக.",
+          "math": []
+        }
+      ]
+    },
+    "5": {
+      "enPage": 72,
+      "taPage": 78,
+      "prompt": [
+        {
+          "en": "If «|z|=1», show that «2\\le|z^2-3|\\le4».",
+          "ta": "«|z|=1» எனில், «2\\le|z^2-3|\\le4» எனக்காட்டுக.",
+          "math": []
+        }
+      ]
+    },
+    "6": {
+      "enPage": 72,
+      "taPage": 78,
+      "prompt": [
+        {
+          "en": "If «|z|=2», show that «8\\le|z+6+8i|\\le12».",
+          "ta": "«|z|=2» எனில், «8\\le|z+6+8i|\\le12» எனக்காட்டுக.",
+          "math": []
+        }
+      ]
+    },
+    "7": {
+      "enPage": 72,
+      "taPage": 78,
+      "prompt": [
+        {
+          "en": "If «z_1», «z_2», and «z_3» are three complex numbers such that «|z_1|=1», «|z_2|=2», «|z_3|=3» and",
+          "ta": "«z_1», «z_2», மற்றும் «z_3» என்ற மூன்று கலப்பெண்கள் «|z_1|=1», «|z_2|=2», «|z_3|=3», மற்றும்",
+          "math": []
+        },
+        {
+          "en": "«|z_1+z_2+z_3|=1», show that «|9z_1z_2+4z_1z_3+z_2z_3|=6».",
+          "ta": "«|z_1+z_2+z_3|=1» என்றவாறு உள்ளது எனில் «|9z_1z_2+4z_1z_3+z_2z_3|=6» என நிறுவுக.",
+          "math": []
+        }
+      ]
+    },
+    "8": {
+      "enPage": 72,
+      "taPage": 78,
+      "prompt": [
+        {
+          "en": "If the area of the triangle formed by the vertices «z», «iz», and «z+iz» is 50 square units, find the value of «|z|».",
+          "ta": "«z», «iz», மற்றும் «z+iz» ஆகியவற்றை முனைப்புள்ளிகளாகக் கொண்டு அமைக்கப்படும் முக்கோணத்தின் பரப்பு 50 சதுர அலகுகள் எனில், «|z|»-ன் மதிப்பினைக் காண்க.",
+          "math": []
+        }
+      ]
+    },
+    "9": {
+      "enPage": 72,
+      "taPage": 78,
+      "prompt": [
+        {
+          "en": "Show that the equation «z^3+2\\bar z=0» has five solutions.",
+          "ta": "«z^3+2\\bar z=0» என்ற சமன்பாட்டிற்கு ஐந்து தீர்வுகள் இருக்கும் என நிறுவுக.",
+          "math": []
+        }
+      ]
+    },
+    "10-i": {
+      "enPage": 72,
+      "taPage": 78,
+      "prompt": [
+        {
+          "en": "Find the square roots of",
+          "ta": "கீழ்க்காண்பவைகளின் வர்க்கமூலம் காண்க :",
+          "math": [
+            "4+3i"
+          ]
+        }
+      ]
+    },
+    "10-ii": {
+      "enPage": 72,
+      "taPage": 78,
+      "prompt": [
+        {
+          "en": "Find the square roots of",
+          "ta": "கீழ்க்காண்பவைகளின் வர்க்கமூலம் காண்க :",
+          "math": [
+            "-6+8i"
+          ]
+        }
+      ]
+    },
+    "10-iii": {
+      "enPage": 72,
+      "taPage": 78,
+      "prompt": [
+        {
+          "en": "Find the square roots of",
+          "ta": "கீழ்க்காண்பவைகளின் வர்க்கமூலம் காண்க :",
+          "math": [
+            "-5-12i."
+          ]
+        }
+      ]
+    }
+  }
+}

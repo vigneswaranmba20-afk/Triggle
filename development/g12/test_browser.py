@@ -89,10 +89,15 @@ def run(build,shots):
             expect(p.locator('main')).to_have_attribute('data-route', 'ex-1.6')
             entries = p.locator('.exercise-grid .link')
             assert entries.locator('.g12-question-icon[data-chapter="1"]').count() == entries.count()
-            p.locator('a[href="#g12-ch1-ex1.6-q2-ii"]').tap()
+            sample = 'g12-ch1-ex1.6-q2-ii'
+            p.locator(f'a[href="#{sample}"]').tap()
             assert p.locator('.question-heading .g12-difficulty[data-level="hard"]').inner_text() == 'Hard'
-            p.locator('summary').tap();assert p.locator('#deep').get_attribute('open') is not None
-            p.locator('#language').tap();assert p.locator('#deep').get_attribute('open') is not None
+            solution = open_detailed_solution(p, sample, overlays)
+            p.locator('#language').tap()
+            if sample in overlays:
+                expect(solution).to_have_attribute('data-mode', 'detailed')
+            else:
+                expect(solution).to_have_attribute('open', '')
             assert p.locator('html').get_attribute('lang')=='ta'
             assert p.locator('.question-heading .g12-difficulty[data-level="hard"]').inner_text() == 'கடினம்'
             p.locator('#language').tap()
@@ -186,14 +191,14 @@ def run(build,shots):
             assert feedback.evaluate("""e=>e.getAnimations({subtree:true}).length===0
                 && getComputedStyle(e,'::after').animationName==='none'""")
             held = [
-                'g12-ch1-ex1.8-q1', 'g12-ch3-ex3.7-q6', 'g12-ch3-ex3.7-q7',
+                'g12-ch1-ex1.8-q1', 'g12-ch3-ex3.7-q6', 'g12-ch3-ex3.7-q7', 'g12-ch3-ex3.7-q8',
                 'g12-ch6-ex6.10-q7', 'g12-ch7-ex7.10-q5', 'g12-ch8-ex8.8-q8',
                 'g12-ch11-ex11.6-q11',
             ]
             for lang in ['en', 'ta']:
                 if p.locator('html').get_attribute('lang') != lang:
                     p.locator('#language').tap()
-                tamil_holds = ['g12-ch2-ex2.9-q3', 'g12-ch8-ex8.8-q9']
+                tamil_holds = ['g12-ch2-ex2.9-q3', 'g12-ch3-ex3.7-q9', 'g12-ch8-ex8.8-q9']
                 for route in held + tamil_holds:
                     p.goto(url+'#'+route)
                     p.wait_for_function('(id)=>document.querySelector("main").dataset.route===id',arg=route)
@@ -201,7 +206,20 @@ def run(build,shots):
                     disabled = 0 if route in tamil_holds and lang == 'en' else 4
                     assert p.locator('.options button:disabled').count() == disabled, (route, lang)
                     assert p.locator('.answer').count() == 1, (route, lang)
-            p.set_viewport_size({'width':390,'height':844});p.goto(url+'#g12-ch1-ex1.6-q2-ii');p.locator('details').evaluate('d=>d.open=false');p.locator('summary').focus();p.keyboard.press('Enter');assert p.locator('details').get_attribute('open') is not None
+            p.set_viewport_size({'width':390,'height':844})
+            p.goto(url+'#'+sample)
+            if sample in overlays:
+                detailed = p.locator('.vp-toggle [data-mode="detailed"]')
+                detailed.focus()
+                p.keyboard.press('Enter')
+                expect(detailed).to_have_attribute('aria-pressed', 'true')
+                expect(p.locator('.vp-panel')).to_have_attribute('data-mode', 'detailed')
+            else:
+                solution = p.locator('#deep')
+                solution.evaluate('d=>d.open=false')
+                solution.locator(':scope > summary').focus()
+                p.keyboard.press('Enter')
+                expect(solution).to_have_attribute('open', '')
             p.locator('.nav a').last.click();p.go_back();assert p.url.endswith('q2-ii')
             p.add_style_tag(content='html{font-size:200%}');check(p)
             cdp=ctx.new_cdp_session(p);cdp.send('Emulation.setPageScaleFactor',{'pageScaleFactor':2})

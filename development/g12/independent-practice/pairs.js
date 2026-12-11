@@ -312,4 +312,340 @@ window.SocratesGrade12Practice = Object.freeze({
        ta:'ஒவ்வொரு நிரையிலும் அந்த இரு நிரல்களுக்கும் “அல்லது” செயலைச் செய்யுங்கள். அசல் இரண்டாம் கூற்று பொய்யானபோது என்ன நடக்கிறது என்று பாருங்கள்.' },
     ],
   },
+  'g12-ch1-ex1.3-q1-i': {
+    "target": "g12-ch1-ex1.3-q1-ii",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        33,
+        41
+      ],
+      "ta": [
+        36,
+        44
+      ]
+    },
+    "check": {
+      "en": "Substitute both values into each of the two original equations. Both equalities must hold.",
+      "ta": "இரு மதிப்புகளையும் கொடுக்கப்பட்ட இரு சமன்பாடுகளிலும் பிரதியிடுங்கள். இரண்டு சமன்களும் பொருந்த வேண்டும்."
+    },
+    "hints": [
+      {
+        "en": "Put the coefficients of the first equation in the first row and those of the second in the next row. Keep each negative sign.",
+        "ta": "முதல் சமன்பாட்டின் கெழுக்களை முதல் நிரையிலும், இரண்டாம் சமன்பாட்டின் கெழுக்களை அடுத்த நிரையிலும் எழுதுங்கள். எதிர்க்குறிகளைப் பாதுகாத்துக்கொள்ளுங்கள்."
+      },
+      {
+        "en": "Check that the determinant is nonzero. Form the inverse, then multiply it on the right by the column of constants.",
+        "ta": "அணிக்கோவை பூச்சியமல்ல என்று சரிபாருங்கள். நேர்மாறு அணியைக் கண்டு, அதன் வலப்புறம் மாறிலிகளின் நிரல் அணியால் பெருக்குங்கள்."
+      }
+    ]
+  },
+  'g12-ch1-ex1.4-q2': {
+    "target": "g12-ch1-ex1.4-q3",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        35,
+        43
+      ],
+      "ta": [
+        39,
+        47
+      ]
+    },
+    "check": {
+      "en": "Check that the volumes total ten litres and that the combined amount of pure acid is forty percent of that total.",
+      "ta": "கன அளவுகளின் கூட்டுத்தொகை பத்து லிட்டரா என்றும் தூய அமிலத்தின் அளவு அதில் நாற்பது சதவீதமா என்றும் சரிபாருங்கள்."
+    },
+    "hints": [
+      {
+        "en": "Let the unknowns be the two volumes in litres. One equation comes from the total volume.",
+        "ta": "இரு கரைசல்களின் லிட்டர் அளவுகளைத் தெரியாத மாறிகளாகக் கொள்ளுங்கள். மொத்தக் கன அளவிலிருந்து ஒரு சமன்பாடு கிடைக்கும்."
+      },
+      {
+        "en": "For the other equation, convert each percentage to a fraction and multiply it by the corresponding volume. Use the two coefficient columns to form Cramer’s determinants.",
+        "ta": "மற்ற சமன்பாட்டிற்கு ஒவ்வொரு சதவீதத்தையும் பின்னமாக மாற்றி அதற்குரிய கன அளவால் பெருக்குங்கள். இரு கெழு நிரல்களிலிருந்து கிராமர் அணிக்கோவைகளை அமைக்குங்கள்."
+      }
+    ]
+  },
+  'g12-ch2-ex2.4-q3': {
+    "target": "g12-ch2-ex2.4-q4",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        65,
+        73
+      ],
+      "ta": [
+        71,
+        79
+      ]
+    },
+    "check": {
+      "en": "Multiply your proposed result by the sum of the two reciprocals. The product should be one.",
+      "ta": "நீங்கள் கண்ட விடையை இரு பெருக்கல் நேர்மாறுகளின் கூட்டுத்தொகையால் பெருக்குங்கள். பெருக்கல் ஒன்று ஆக வேண்டும்."
+    },
+    "hints": [
+      {
+        "en": "To find either reciprocal, multiply its numerator and denominator by the conjugate of its denominator.",
+        "ta": "ஒவ்வொரு பெருக்கல் நேர்மாறையும் காண, அதன் தொகுதியையும் பகுதியையும் பகுதியின் இணை கலப்பெண்ணால் பெருக்குங்கள்."
+      },
+      {
+        "en": "Add the two rectangular forms, then take the reciprocal of that sum using the same method.",
+        "ta": "இரு செவ்வக வடிவங்களையும் கூட்டுங்கள். அதே முறையைப் பயன்படுத்திக் கூட்டுத்தொகையின் பெருக்கல் நேர்மாறைக் காணுங்கள்."
+      }
+    ]
+  },
+  'g12-ch2-ex2.4-q2-ii': {
+    "target": "g12-ch2-ex2.4-q2-iii",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        65,
+        73
+      ],
+      "ta": [
+        71,
+        79
+      ]
+    },
+    "check": {
+      "en": "After removing the imaginary unit, your answer should depend on the imaginary part of the input and the constant term only.",
+      "ta": "கற்பனை அலகை நீக்கிய பின், விடையில் உள்ளீட்டின் கற்பனைப் பகுதியும் மாறிலி உறுப்பும் மட்டுமே இருக்க வேண்டும்."
+    },
+    "hints": [
+      {
+        "en": "Write the given complex number and its conjugate separately. The real part stays the same and the imaginary part changes sign.",
+        "ta": "கொடுக்கப்பட்ட கலப்பெண்ணையும் அதன் இணை கலப்பெண்ணையும் தனித்தனியாக எழுதுங்கள். மெய்ப்பகுதி மாறாது. கற்பனைப் பகுதியின் குறி மாறும்."
+      },
+      {
+        "en": "Expand the expression and collect all terms containing the imaginary unit. Read off its coefficient.",
+        "ta": "கோவையை விரித்து, கற்பனை அலகு கொண்ட உறுப்புகளைச் சேருங்கள். அதன் கெழுவை எடுத்துக்கொள்ளுங்கள்."
+      }
+    ]
+  },
+  'g12-ch3-ex3.3-q6-i': {
+    "target": "g12-ch3-ex3.3-q6-ii",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        117,
+        125
+      ],
+      "ta": [
+        128,
+        136
+      ]
+    },
+    "check": {
+      "en": "Expand the three linear factors up to the leading coefficient and compare all coefficients with the original cubic.",
+      "ta": "முதன்மைக் கெழுவுடன் மூன்று நேரிய காரணிகளையும் பெருக்கி விரியுங்கள். எல்லாக் கெழுக்களையும் கொடுத்த முப்படிக் கோவையுடன் ஒப்பிடுங்கள்."
+    },
+    "hints": [
+      {
+        "en": "List possible rational roots by dividing signed factors of the constant term by positive factors of the leading coefficient.",
+        "ta": "மாறிலி உறுப்பின் காரணிகளுக்கு இரு குறிகளையும் இட்டு, அவற்றை முதன்மைக் கெழுவின் மிகைக் காரணிகளால் வகுத்து விகிதமுறு மூல வேட்புகளை எழுதுங்கள்."
+      },
+      {
+        "en": "Test convenient candidates first. After finding one root, divide out the corresponding linear factor and factor the resulting quadratic.",
+        "ta": "எளிய வேட்புகளை முதலில் பிரதியிடுங்கள். ஒரு மூலம் கிடைத்ததும் அதற்குரிய நேரிய காரணியால் வகுத்து, கிடைக்கும் இருபடிக் கோவையைக் காரணிப்படுத்துங்கள்."
+      }
+    ]
+  },
+  'g12-ch3-ex3.5-q5-i': {
+    "target": "g12-ch3-ex3.5-q7",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        124,
+        132
+      ],
+      "ta": [
+        135,
+        143
+      ]
+    },
+    "check": {
+      "en": "Your four roots should split into two pairs. Each pair multiplies to one.",
+      "ta": "நான்கு மூலங்களும் இரண்டு சோடிகளாக அமைய வேண்டும். ஒவ்வொரு சோடியின் பெருக்கலும் ஒன்று."
+    },
+    "hints": [
+      {
+        "en": "Read the coefficients in forward and reverse order. This symmetry pairs every nonzero root with its reciprocal.",
+        "ta": "கெழுக்களை முன்னும் பின்னும் வரிசையாக வாசியுங்கள். இந்தச் சமச்சீர் ஒவ்வொரு பூச்சியமற்ற மூலத்திற்கும் அதன் பெருக்கல் நேர்மாறைத் தருகிறது."
+      },
+      {
+        "en": "Take the reciprocal of the supplied root. Divide by the two known linear factors and solve the quadratic that remains.",
+        "ta": "கொடுத்த மூலத்தின் பெருக்கல் நேர்மாறைக் காணுங்கள். தெரிந்த இரு நேரிய காரணிகளால் வகுத்து, மீதமுள்ள இருபடிச் சமன்பாட்டைத் தீருங்கள்."
+      }
+    ]
+  },
+  'g12-ch4-ex4.2-q6-ii': {
+    "target": "g12-ch4-ex4.2-q6-i",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        143,
+        151
+      ],
+      "ta": [
+        157,
+        165
+      ]
+    },
+    "check": {
+      "en": "Your domain should be symmetric about zero. Substitute both endpoints and verify that neither inverse-function input lies outside its allowed interval.",
+      "ta": "சார்பகம் பூச்சியத்தைப் பொறுத்துச் சமச்சீராக இருக்க வேண்டும். இரு முனைகளையும் பிரதியிட்டு, எந்த நேர்மாறு சார்பின் உள்ளீடும் அதன் அனுமதிக்கப்பட்ட இடைவெளிக்கு வெளியே செல்லவில்லை என்று பாருங்கள்."
+    },
+    "hints": [
+      {
+        "en": "Each inverse function has a real value only when its input lies between negative one and one, including both endpoints.",
+        "ta": "ஒவ்வொரு நேர்மாறு சார்பிற்கும் உள்ளீடு குறை ஒன்று முதல் ஒன்று வரை இரு முனைகளையும் சேர்த்து இருந்தால் மட்டுமே மெய் மதிப்பு கிடைக்கும்."
+      },
+      {
+        "en": "Treat the absolute value as a single nonnegative quantity. Find the intersection of the two allowed ranges for this quantity, then convert back to the original variable.",
+        "ta": "தனி மதிப்பைப் பூச்சியத்திற்குக் குறையாத ஓர் அளவாகக் கொள்ளுங்கள். அதற்குரிய இரு அனுமதிக்கப்பட்ட இடைவெளிகளின் வெட்டைக் கண்டு, மீண்டும் மூல மாறிக்கு மாற்றுங்கள்."
+      }
+    ]
+  },
+  'g12-ch4-ex4.3-q4-ii': {
+    "target": "g12-ch4-ex4.3-q4-iii",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        148,
+        156
+      ],
+      "ta": [
+        163,
+        171
+      ]
+    },
+    "check": {
+      "en": "The cosine of the difference of these acute angles must be positive and no greater than one.",
+      "ta": "இந்தக் குறுங்கோணங்களின் வித்தியாசத்தின் கொசைன் மிகையாகவும் ஒன்றுக்கு மிகாமலும் இருக்க வேண்டும்."
+    },
+    "hints": [
+      {
+        "en": "Both principal angles in the expression are acute. Draw a right triangle for each given ratio.",
+        "ta": "கோவையிலுள்ள இரு முதன்மைக் கோணங்களும் குறுங்கோணங்கள். கொடுக்கப்பட்ட ஒவ்வொரு விகிதத்திற்கும் ஒரு செங்கோண முக்கோணத்தை வரையுங்கள்."
+      },
+      {
+        "en": "Find the missing side in each triangle. Use the cosine difference identity with the sine and cosine of both angles.",
+        "ta": "ஒவ்வொரு முக்கோணத்திலும் தெரியாத பக்கத்தைக் காணுங்கள். இரு கோணங்களின் சைன், கொசைன் மதிப்புகளைக் கொண்டு கொசைன் வித்தியாச முற்றொருமையைப் பயன்படுத்துங்கள்."
+      }
+    ]
+  },
+  'g12-ch5-ex5.3-q3': {
+    "target": "g12-ch5-ex5.3-q4",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        199,
+        207
+      ],
+      "ta": [
+        217,
+        225
+      ]
+    },
+    "check": {
+      "en": "A real circle must have a positive squared radius. Expand your standard equation and compare it with the printed one.",
+      "ta": "மெய் வட்டத்தின் ஆரத்தின் வர்க்கம் மிகையாக இருக்க வேண்டும். திட்டச் சமன்பாட்டை விரித்து அச்சிட்ட சமன்பாட்டுடன் ஒப்பிடுங்கள்."
+    },
+    "hints": [
+      {
+        "en": "Compare the coefficients of the squared terms. Check whether a mixed term is present.",
+        "ta": "வர்க்க உறுப்புகளின் கெழுக்களை ஒப்பிடுங்கள். கலப்பு உறுப்பு உள்ளதா என்று பாருங்கள்."
+      },
+      {
+        "en": "Group the terms in each variable. Complete both squares and read the centre and radius from the standard form.",
+        "ta": "ஒவ்வொரு மாறியின் உறுப்புகளையும் தொகுத்து, இரு தொகுதிகளையும் முழு வர்க்கங்களாக்குங்கள். திட்ட வடிவிலிருந்து மையத்தையும் ஆரத்தையும் காணுங்கள்."
+      }
+    ]
+  },
+  'g12-ch6-ex6.2-q2': {
+    "target": "g12-ch6-ex6.2-q3",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        237,
+        245
+      ],
+      "ta": [
+        258,
+        266
+      ]
+    },
+    "check": {
+      "en": "The two candidates should give opposite signed determinants with the same absolute value.",
+      "ta": "இரு மதிப்புகளுக்கும் அணிக்கோவைகள் எதிரெதிர் குறிகளைக் கொண்டிருக்க வேண்டும். அவற்றின் தனிமதிப்புகள் சமமாக இருக்க வேண்டும்."
+    },
+    "hints": [
+      {
+        "en": "Write the three edge vectors in a scalar triple product. Keep the unknown as a component of its original vector.",
+        "ta": "மூன்று விளிம்பு வெக்டர்களைக் கலப்புப் பெருக்கலாக எழுதுங்கள். தெரியாத அளவை அதன் மூல வெக்டரின் கூறாகவே வைத்துக்கொள்ளுங்கள்."
+      },
+      {
+        "en": "Expand the determinant. Volume is the absolute value of this determinant, so solve one equation for each sign.",
+        "ta": "அணிக்கோவையை விரியுங்கள். அதன் தனிமதிப்பே கன அளவு. ஆகவே இரு குறிகளுக்கும் தனித்தனியாகச் சமன்பாட்டைத் தீருங்கள்."
+      }
+    ]
+  },
+  'g12-ch7-ex7.3-q2-i': {
+    "target": "g12-ch7-ex7.3-q2-iii",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        21,
+        25
+      ],
+      "ta": [
+        22,
+        26
+      ]
+    },
+    "check": {
+      "en": "Your point must lie strictly between the endpoints. Substitution into the derivative should give zero.",
+      "ta": "உங்கள் புள்ளி இரு முனைகளுக்கும் இடையில் இருக்க வேண்டும். வகைக்கெழுவில் அதைப் பிரதியிட்டால் பூச்சியம் கிடைக்க வேண்டும்."
+    },
+    "hints": [
+      {
+        "en": "Check the function at the two endpoints. Rolle’s theorem requires continuity on the closed interval and differentiability in its interior.",
+        "ta": "இரு முனைகளிலும் சார்பின் மதிப்பைக் கணக்கிடுங்கள். ரோலின் தேற்றத்திற்கு மூடிய இடைவெளியில் தொடர்ச்சியும் அதன் உட்பகுதியில் வகைமையும் தேவை."
+      },
+      {
+        "en": "For a horizontal tangent, set the derivative to zero. Solve for the positive square root first, then square to recover the input.",
+        "ta": "கிடைமட்டத் தொடுகோட்டுக்காக வகைக்கெழுவைப் பூச்சியத்திற்குச் சமப்படுத்துங்கள். முதலில் மிகை வர்க்கமூலத்தைக் கண்டு, அதை வர்க்கப்படுத்தி உள்ளீட்டைக் காணுங்கள்."
+      }
+    ]
+  },
+  'g12-ch8-ex8.3-q5-i': {
+    "target": "g12-ch8-ex8.3-q5-ii",
+    "kind": "paper",
+    "pages": {
+      "en": [
+        73,
+        77
+      ],
+      "ta": [
+        77,
+        81
+      ]
+    },
+    "check": {
+      "en": "Try a positive path coefficient and its negative. Your two limiting values should have equal magnitudes and opposite signs.",
+      "ta": "பாதைக் கெழுவாக ஒரு மிகை எண்ணையும் அதன் எதிரெண்ணையும் எடுத்துக்கொள்ளுங்கள். இரு எல்லை மதிப்புகளும் சம தனிமதிப்புகளையும் எதிரெதிர் குறிகளையும் கொண்டிருக்க வேண்டும்."
+    },
+    "hints": [
+      {
+        "en": "Use the parabolic path to write the second variable as a constant multiple of the square of the first variable.",
+        "ta": "பரவளையப் பாதையைப் பயன்படுத்தி இரண்டாம் மாறியை முதல் மாறியின் வர்க்கத்தின் ஒரு மாறிலி மடங்காக எழுதுங்கள்."
+      },
+      {
+        "en": "After substitution, factor the same power of the first variable from numerator and denominator. Cancel only at points away from the origin.",
+        "ta": "பிரதியிட்ட பின், முதல் மாறியின் ஒரே அடுக்கைத் தொகுதியிலும் பகுதியிலும் பொதுக்காரணியாக எடுங்கள். ஆதியிலிருந்து வேறான புள்ளிகளில் மட்டும் அதை நீக்குங்கள்."
+      }
+    ]
+  }
 });

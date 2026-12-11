@@ -265,7 +265,11 @@
           ]
         }
       ],
-      "sourceDiscrepancy": "Key includes repeated roots at |k| = 6."
+      "sourceDiscrepancy": "Key includes repeated roots at |k| = 6.",
+      "assessmentHold": [
+        "en",
+        "ta"
+      ]
     },
     "7": {
       "enPage": 128,
@@ -307,7 +311,11 @@
           ]
         }
       ],
-      "sourceDiscrepancy": "Both books omit = 0. The solution states the interpretation explicitly."
+      "sourceDiscrepancy": "Both books omit = 0. The solution states the interpretation explicitly.",
+      "assessmentHold": [
+        "en",
+        "ta"
+      ]
     },
     "8": {
       "enPage": 128,
@@ -349,7 +357,11 @@
           ]
         }
       ],
-      "sourceDiscrepancy": "Choice 3 is necessary only. Neither edition offers a necessary and sufficient condition."
+      "sourceDiscrepancy": "Choice 3 is necessary only. Neither edition offers a necessary and sufficient condition.",
+      "assessmentHold": [
+        "en",
+        "ta"
+      ]
     },
     "9": {
       "enPage": 128,
@@ -383,7 +395,10 @@
           "math": []
         }
       ],
-      "sourceDiscrepancy": "Tamil option 1 says real where English says imaginary. Tamil has no correct printed choice."
+      "sourceDiscrepancy": "Tamil option 1 says real where English says imaginary. Tamil has no correct printed choice.",
+      "assessmentHold": [
+        "ta"
+      ]
     },
     "10": {
       "enPage": 128,

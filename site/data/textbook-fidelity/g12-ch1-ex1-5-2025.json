@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "grade": 12,
+  "chapter": 1,
+  "exercise": "1.5",
+  "edition": 2025,
+  "volume": 1,
+  "pdfOffset": 8,
+  "sourceSha256": {
+    "en": "d930d0c7d4ca52ebdbceeeca3e2f11e372b0874024f69691b63a639d067feb3a",
+    "ta": "2aed3006325727da9cb9be4eaadb76d89586b71677200652c8c95b4ad66845e8"
+  },
+  "printedAnswerKeyPdfPage": {
+    "en": 290,
+    "ta": 318
+  },
+  "questions": {
+    "1-i": {
+      "enPage": 37,
+      "taPage": 41,
+      "prompt": [
+        {
+          "en": "Solve the following systems of linear equations by Gaussian elimination method: (i)",
+          "ta": "பின்வரும் நேரியச் சமன்பாடுகளின் தொகுப்பை காஸ்ஸியன் நீக்கல் முறையில் தீர்க்கவும்: (i)",
+          "math": [
+            "2x-2y+3z=2",
+            "x+2y-z=3",
+            "3x-y+2z=1"
+          ]
+        }
+      ]
+    },
+    "1-ii": {
+      "enPage": 37,
+      "taPage": 41,
+      "prompt": [
+        {
+          "en": "Solve the following systems of linear equations by Gaussian elimination method: (ii)",
+          "ta": "பின்வரும் நேரியச் சமன்பாடுகளின் தொகுப்பை காஸ்ஸியன் நீக்கல் முறையில் தீர்க்கவும்: (ii)",
+          "math": [
+            "2x+4y+6z=22",
+            "3x+8y+5z=27",
+            "-x+y+2z=2"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "enPage": 37,
+      "taPage": 41,
+      "prompt": [
+        {
+          "en": "If «ax^2+bx+c» is divided by «x+3», «x-5», and «x-1», the remainders are 21, 61 and 9 respectively. Find a, b and c. (Use Gaussian elimination method.)",
+          "ta": "«ax^2+bx+c»-ஐ «x+3», «x-5», மற்றும் «x-1»-ஆல் வகுக்கும்போது மீதியானது முறையே 21, 61, மற்றும் 9 எனில் a, b மற்றும் c-ஐக் காண்க. (காஸ்ஸியன் நீக்கல் முறையை உபயோகிக்கவும்)",
+          "math": []
+        }
+      ]
+    },
+    "3": {
+      "enPage": 37,
+      "taPage": 41,
+      "prompt": [
+        {
+          "en": "An amount of ₹65,000 is invested in three bonds at the rates of 6%, 8% and 9% per annum respectively. The total annual income is ₹4,800. The income from the third bond is ₹600 more than that from the second bond. Determine the price of each bond. (Use Gaussian elimination method.)",
+          "ta": "ஒரு தொகை ₹65,000 ஆண்டிற்கு முறையே 6%, 8% மற்றும் 9% என்ற வட்டி வீதத்தில் மூன்று பத்திரங்களில் முதலீடு செய்யப்படுகிறது. மொத்த ஆண்டு வருமானம் ₹4,800. மூன்றாவது பத்திரத்தில் கிடைக்கும் வருமானமானது இரண்டாவது பத்திரத்தில் கிடைக்கும் வருமானத்தை விட ₹600 அதிகம் எனில் ஒவ்வொரு பத்திரத்திலும் முதலீடு செய்யப்பட்ட தொகையைக் காண்க. (காஸ் நீக்கல் முறையை பயன்படுத்துக).",
+          "math": []
+        }
+      ]
+    },
+    "4": {
+      "enPage": 37,
+      "taPage": 41,
+      "prompt": [
+        {
+          "en": "A boy is walking along the path «y=ax^2+bx+c» through the points «(-6,8)», «(-2,-12)», and «(3,8)». He wants to meet his friend at «P(7,60)». Will he meet his friend? (Use Gaussian elimination method.)",
+          "ta": "ஒரு சிறுவன் «y=ax^2+bx+c» என்ற பாதையில் «(-6,8)», «(-2,-12)», மற்றும் «(3,8)» எனும் புள்ளிகள் வழியாக செல்கிறான். «P(7,60)» என்ற புள்ளியில் உள்ள அவனுடைய நண்பனை சந்திக்க விரும்புகிறான். அவன் அவனுடைய நண்பனை சந்திப்பானா? (காஸ் நீக்கல் முறையை பயன்படுத்துக).",
+          "math": []
+        }
+      ]
+    }
+  }
+}

@@ -4,8 +4,8 @@
   "rights": "Existing reader records reused. No new textbook transcription introduced.",
   "textbookCanonicalCount": 250,
   "textbookLanguageCount": 500,
-  "textbookScoredInReview": 220,
-  "textbookHeldFromScoring": 30,
+  "textbookScoredInReview": 218,
+  "textbookHeldFromScoring": 32,
   "textbookWithConceptAndDifficultyTags": 250,
   "originalCount": 143,
   "originalNewConceptCount": 102,
@@ -5393,7 +5393,7 @@
         "ta"
       ],
       "solutionRoute": "#g12-ch11-ex11.6-q3",
-      "practiceDisposition": "eligible"
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch11-ex11-6-2025.json"
     },
     {
       "id": "g12-ch11-ex11.6-q4",
@@ -5593,7 +5593,7 @@
         "ta"
       ],
       "solutionRoute": "#g12-ch11-ex11.6-q11",
-      "practiceDisposition": "reviewed_unlisted_solution"
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch11-ex11-6-2025.json"
     },
     {
       "id": "g12-ch11-ex11.6-q12",
@@ -5818,7 +5818,7 @@
         "ta"
       ],
       "solutionRoute": "#g12-ch11-ex11.6-q20",
-      "practiceDisposition": "eligible"
+      "practiceDisposition": "site/data/textbook-fidelity/g12-ch11-ex11-6-2025.json"
     },
     {
       "id": "g12-ch12-ex12.3-q1",

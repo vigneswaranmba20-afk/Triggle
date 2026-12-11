@@ -174,9 +174,7 @@
 {"question":"tn-dge-g12-2022-may-maths-q39","page":96,"item":"g12-ch12-ex12.1-q3","pages":{"en":[239],"ta":[254]},"need":"compare bilingual givens, constraints, choices and complete requested result"}
 {"question":"tn-dge-g12-2022-may-maths-q40","page":96,"item":"g12-ch5-example-5.4","pages":{"en":[184],"ta":[201]},"need":"compare bilingual givens, constraints, choices and complete requested result"}
 {"question":"tn-dge-g12-2022-may-maths-q41-b","page":96,"item":"g12-ch7-example-7.60","pages":{"en":[47],"ta":[48]},"need":"verify full diagram and givens on both pages"}
-{"question":"tn-dge-g12-2022-may-maths-q42-a","page":97,"item":"g12-ch2-ex2.6-q3-iii","pages":{"en":[83],"ta":[89]},"need":"compare bilingual givens, constraints, choices and complete requested result"}
 {"question":"tn-dge-g12-2022-may-maths-q42-a","page":97,"item":"g12-ch2-ex2.9-q15","pages":{"en":[102],"ta":[108]},"need":"compare bilingual givens, constraints, choices and complete requested result"}
-{"question":"tn-dge-g12-2022-may-maths-q42-a","page":97,"item":"g12-ch2-ex2.6-q5-i","pages":{"en":[83],"ta":[89]},"need":"compare bilingual givens, constraints, choices and complete requested result"}
 {"question":"tn-dge-g12-2022-may-maths-q42-b","page":97,"item":"g12-ch9-example-9.26","pages":{"en":[114],"ta":[119]},"need":"compare bilingual givens, constraints, choices and complete requested result"}
 {"question":"tn-dge-g12-2022-may-maths-q43-a","page":97,"item":"g12-ch5-example-5.16","pages":{"en":[200],"ta":[218]},"need":"verify full diagram and givens on both pages"}
 {"question":"tn-dge-g12-2022-may-maths-q44-a","page":98,"item":"g12-ch5-example-5.32","pages":{"en":[217],"ta":[236]},"need":"verify full diagram and givens on both pages"}
@@ -274,6 +272,7 @@
 {"question":"tn-dge-g12-2025-mar-maths-q17","page":85,"item":"g12-ch9-ex9.9-q1","pages":{"en":[143],"ta":[150]},"need":"compare bilingual givens, constraints, choices and complete requested result"}
 {"question":"tn-dge-g12-2025-mar-maths-q19","page":85,"item":"g12-ch6-ex6.2-q2","pages":{"en":[245],"ta":[266]},"need":"compare bilingual givens, constraints, choices and complete requested result"}
 {"question":"tn-dge-g12-2025-mar-maths-q19","page":85,"item":"g12-ch6-ex6.2-q3","pages":{"en":[245],"ta":[266]},"need":"compare bilingual givens, constraints, choices and complete requested result"}
+{"question":"tn-dge-g12-2025-mar-maths-q19","page":85,"item":"g12-ch6-example-6.13","pages":{"en":[244],"ta":[265]},"need":"compare bilingual givens, constraints, choices and complete requested result"}
 {"question":"tn-dge-g12-2025-mar-maths-q22","page":86,"item":"g12-ch2-ex2.4-q2-ii","pages":{"en":[73],"ta":[79]},"need":"compare bilingual givens, constraints, choices and complete requested result"}
 {"question":"tn-dge-g12-2025-mar-maths-q22","page":86,"item":"g12-ch2-ex2.4-q2-iii","pages":{"en":[73],"ta":[79]},"need":"compare bilingual givens, constraints, choices and complete requested result"}
 {"question":"tn-dge-g12-2025-mar-maths-q23","page":86,"item":"g12-ch4-example-4.8","pages":{"en":[154],"ta":[169]},"need":"compare bilingual givens, constraints, choices and complete requested result"}
