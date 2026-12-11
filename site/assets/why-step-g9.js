@@ -87,7 +87,8 @@ function appendHint(item,hint,list,lang){
  if(!hint||!Number.isInteger(hint.step)||hint.step<0)return;
  const original=item.steps?.[hint.step];
  if(typeof original?.en!=='string'||typeof hint.expected!=='string'||!original.en.includes(hint.expected))return;
- const li=list[hint.step],body=li?.children[1];
+ const matching=[...list].find(row=>row.dataset.sourceStep===String(hint.step));
+ const li=matching||(list[0]?.dataset.sourceStep===undefined?list[hint.step]:null),body=li?.children[1];
  if(!body||(!original.why&&!item.id.startsWith('g9-ch4-ex')&&!body.querySelector('.step-equation'))||li.classList.contains('twd-worked-step'))return;
  const details=el('details','why-step-g9');
  details.dataset.question=item.id;details.dataset.step=String(hint.step+1);
@@ -104,4 +105,5 @@ function appendHint(item,hint,list,lang){
  details.addEventListener('toggle',()=>{if(details.open)window.TriggleNotation?.prepare?.(panel);});
 }
 window.addEventListener('triggle:lessonchange',render);
+window.addEventListener('triggle:solutionchange',render);
 })();

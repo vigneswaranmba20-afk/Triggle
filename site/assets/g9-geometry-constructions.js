@@ -72,7 +72,7 @@
     return {vertices,pairs,arcs,rays,centre,landing,radius};
   }
 
-  function mount(host,spec,steps,lang) {
+  function mount(host,spec,steps,lang,{completed=false}={}) {
     const {vertices,pairs,arcs,rays,centre,landing,radius} = model(spec);
     const ta = lang === 'ta';
     const all = [...vertices,centre,...landing];
@@ -158,7 +158,7 @@
     const count = document.createElement('span');
     controls.append(prev,document.createTextNode(' '),count,document.createTextNode(' '),next);
     host.replaceChildren(picture,instruction,controls);
-    let stage = 0;
+    let stage = completed ? steps.length - 1 : 0;
     function shapesFor(stage,zoom=1) {
       const [a,b,c] = vertices;
       let shapes = path([a,b]);
@@ -192,11 +192,12 @@
     project = p => add([160,104],scale([p[0]-pivot[0],pivot[1]-p[1]],zoom));
     function draw() {
       const shapes = shapesFor(stage,zoom);
-      picture.innerHTML='<svg viewBox="0 0 320 208" role="img" aria-labelledby="g9GeometryStageTitle" '+
+      picture.innerHTML='<svg viewBox="0 0 320 208" role="img" '+
         'style="display:block;width:100%;max-height:52vh" fill="none" stroke="#284671" stroke-width="1.8">'+
-        '<title id="g9GeometryStageTitle"></title><g font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">'+
+        '<title></title><g font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">'+
         '<style>text{fill:#263755;stroke:none;font-weight:600}</style>'+shapes+'</g></svg>';
       instruction.textContent=steps[stage][lang];
+      picture.firstElementChild.setAttribute('aria-label',instruction.textContent);
       picture.querySelector('title').textContent=instruction.textContent;
       count.textContent=(stage+1)+' / '+steps.length;
       prev.disabled=stage===0;

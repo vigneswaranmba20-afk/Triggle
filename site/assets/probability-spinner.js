@@ -18,7 +18,9 @@ const spinner=s=>{
   `<text x="${lbl[0].toFixed(1)}" y="${(lbl[1]+7).toFixed(1)}" font-size="22" text-anchor="middle" fill="#273751" font-weight="700">${esc(names[i])}</text>`;
  }
  const title=esc((s.ref||'Probability')+' — '+(s.title||'Eight-sector spinner'));
- return `<div class="diagram-wrap"><svg viewBox="0 0 400 270" role="img" aria-label="Spinner with eight equal sectors numbered one to eight" preserveAspectRatio="xMidYMid meet"><title>${title}</title>${paths}<circle cx="${cx}" cy="${cy}" r="7" fill="#6958a0"/><path d="M${cx} ${cy} L${cx+29} ${cy-27}" stroke="#d34876" stroke-width="6" stroke-linecap="round"/><text x="200" y="253" font-size="13" fill="#4c5f78" text-anchor="middle">All 8 outcomes equally likely</text></svg></div>`;
+ const description=s.lang==='ta'?'1 முதல் 8 வரை எண்களிட்ட எட்டு சம பகுதிகளைக் கொண்ட சுழலட்டை':'Spinner with eight equal sectors numbered one to eight';
+ const caption=s.lang==='ta'?'8 முடிவுகளும் சமவாய்ப்புடையவை':'All 8 outcomes equally likely';
+ return `<div class="diagram-wrap"><svg viewBox="0 0 400 270" role="img" aria-label="${description}" preserveAspectRatio="xMidYMid meet"><title>${title}</title>${paths}<circle cx="${cx}" cy="${cy}" r="7" fill="#6958a0"/><path d="M${cx} ${cy} L${cx+29} ${cy-27}" stroke="#d34876" stroke-width="6" stroke-linecap="round"/><text x="200" y="253" font-size="13" fill="#4c5f78" text-anchor="middle">${caption}</text></svg></div>`;
 };
 draw.drawClassic=s=>s?.demo?.kind==='unitcircle'&&s?.demo?.probabilitySpinner===true?spinner(s):old(s);
 })();

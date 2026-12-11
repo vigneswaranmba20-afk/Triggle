@@ -79,8 +79,8 @@
  let chapterOverview=url.searchParams.has('question')?null:chapterList().find(c=>c.id===url.searchParams.get('chapter'))||null;
  let homeView=!url.searchParams.has('class')&&!url.searchParams.has('question')&&!url.searchParams.has('chapter');
  let classIndex=!homeView&&!url.searchParams.has('question')&&!url.searchParams.has('chapter');
- const practicePair=sourceId=>grade===10?window.TriggleG10IndependentPractice?.[sourceId]:null;
- const practiceItem=id=>classes[10].items.find(item=>item.id===id&&item.q?.en&&item.q?.ta);
+ const practicePair=sourceId=>(grade===9?window.TriggleG9IndependentPractice:window.TriggleG10IndependentPractice)?.[sourceId];
+ const practiceItem=id=>classes[grade].items.find(item=>item.id===id&&item.q?.en&&item.q?.ta);
  const practiceFromRoute=params=>{
    const pair=practicePair(params.get('practiceFrom'));
    return pair?.target===params.get('question') && pair.target===current?.id && practiceItem(pair.source) ? pair : null;
@@ -595,6 +595,14 @@
   body.append(reason,equation);li.append(number,body);return li;
  }
 
+ function grade9ExampleStep(step,index){
+  return buildStep({
+   ...step,
+   en:step.en.replace(/^(?:Quick Solution Plan:|Understand Deeply [—–-])\s*/, ''),
+   ta:step.ta.replace(/^(?:விரைவுத் தீர்வு:|ஆழமாகப் புரிந்துகொள்ளுங்கள் [—–-])\s*/, '')
+  },index);
+ }
+
  function appendFinalStep(steps,answerLanguageText=tr(lang==='ta'&&current.answerTa?current.answerTa:current.answer)){
   // Show the answer once after all worked calculations, not in a separate card.
   const answer=$('answerText');
@@ -629,7 +637,7 @@
   $('questionText').classList.toggle('twd-question',!!authored);
   $('answerText').classList.toggle('twd-answer',!!authored);
   $('answerBox').hidden=true;
-  const grade9Example=isGrade9Example(current);
+  const grade9Example=isGrade9Example(current)&&!socratesRecord;
   const deep=$('workedExampleDeep');
   const detailRows=$('workedExampleDeepSteps');
   deep.hidden=!grade9Example;
@@ -672,11 +680,7 @@
   if(!grade9Example&&!socratesRecord)all.forEach((s,i)=>rows.append(buildStep(s,i)));
   if(grade9Example)all.forEach((step,index)=>{
    const deepStep=step.en.startsWith('Understand Deeply');
-   const learnerStep={...step,
-    en:step.en.replace(/^(?:Quick Solution Plan:|Understand Deeply [—–-])\s*/, ''),
-    ta:step.ta.replace(/^(?:விரைவுத் தீர்வு:|ஆழமாகப் புரிந்துகொள்ளுங்கள் [—–-])\s*/, '')
-   };
-   (deepStep?detailRows:rows).append(buildStep(learnerStep,index));
+   (deepStep?detailRows:rows).append(grade9ExampleStep(step,index));
   });
   const localizedAnswer=tr(lang==='ta'&&current.answerTa?current.answerTa:current.answer)||'';const parts=String(localizedAnswer).split(/\s+;\s+/);
   const grade9Answer=grade9Presentation(current)?.answerMath;
@@ -692,10 +696,11 @@
   $('stepCount').textContent=lang==='ta'?all.length+' படிகள்':all.length+' steps';
   $('lessonCard').classList.toggle('many-steps',all.length>3);
   if(socratesRecord){
-   const visual=window.TriggleG10SolutionVisuals?.lookup(current.id);
-   socrates.mount({record:socratesRecord,region:$('stepsRegion'),list:$('stepsList'),lang,steps:all,
+   const visual=grade===9?socratesRecord.visual:window.TriggleG10SolutionVisuals?.lookup(current.id);
+   socrates.mount({grade,record:socratesRecord,region:$('stepsRegion'),list:$('stepsList'),lang,steps:all,
     visual,mountVisual:stage=>mountSolutionVisual(stage,visual),
-    buildStep,appendAnswer:rows=>appendFinalStep(rows,socratesRecord.answerMath?answerMath?.fallback||localizedAnswer:localizedAnswer),onModeChange:()=>{
+    buildStep:isGrade9Example(current)?grade9ExampleStep:buildStep,
+    appendAnswer:rows=>appendFinalStep(rows,socratesRecord.answerMath?answerMath?.fallback||localizedAnswer:localizedAnswer),onModeChange:()=>{
      window.dispatchEvent(new CustomEvent('triggle:solutionchange',{detail:{item:current,lang,grade}}));
      lessonMathObserver?.disconnect();
      observeLessonMath();
@@ -759,6 +764,7 @@
  function isQuestionFigure(item){
   if(resolveFigureSpec(item))return !item.figureInSolution;
   if(isWorkedExample(item))return !!(window.TriggleG10WorkedExampleFigures?.supports(item)||window.TriggleG9WorkedExampleFigures?.supports(item));
+  if(item.classNum===9&&item.diagram?.kind==='real-number-arrows')return true;
   // The Figure button already opens a full Venn: no duplicate mini preview.
   if(window.TriggleSetVenn?.supports(item))return false;
   return !!(item.diagram && typeof item.diagram==='object' && /\b(diagram|figure|labelled|labeled)\b/i.test(item.q?.en||''));
@@ -794,7 +800,8 @@
  let renderedFigureItem, renderedFigureLanguage;
  function renderInlineFigure(){
    const figure=$('inlineFigure');
-   const show=isQuestionFigure(current)&&(!practice||practice.solution||practice.pair.givenFigure);
+   const visual=grade===9?window.TriggleG10Socrates?.recordFor(grade,current)?.visual:null;
+   const show=isQuestionFigure(current)&&(!visual?.detailed||visual.given)&&(!practice||practice.solution||practice.pair.givenFigure);
    figure.hidden=!show;
    if(!show)return;
    if(renderedFigureItem===current&&renderedFigureLanguage===lang)return;
@@ -804,7 +811,7 @@
     window.TriggleG9WorkedExampleFigures?.render({item:current,lang})||
     window.TriggleSetVenn?.render(current,lang)||window.TriggleSightlineExercises?.render({item:current,lang});
    const figSpec=resolveFigureSpec(current);
-   const svg=figSpec?textbookFigureImage(current,66):(generated?.html??window.TriggleDraw.drawClassic({demo:current.diagram,ref:questionLabel(current),title:tr(current.title)}));
+   const svg=figSpec?textbookFigureImage(current,66):(generated?.html??window.TriggleDraw.drawClassic({demo:current.diagram,ref:questionLabel(current),title:tr(current.title),lang}));
    mountFigure($('inlineFigureVisual'),svg,current);
    localizeInlineSvg($('inlineFigureVisual'),current);
    const d=current.diagram;
@@ -815,7 +822,7 @@
  }
  function practiceLink(link,item,label,pair){
    const href=new URL(location.pathname,location.href);
-   href.searchParams.set('class','10');
+   href.searchParams.set('class',String(grade));
    href.searchParams.set('question',item.id);
    href.searchParams.set('lang',lang);
    if(pair)href.searchParams.set('practiceFrom',pair.source);
@@ -1126,13 +1133,13 @@
    (window.TriggleG10WorkedExampleFigures?.render(context)||window.TriggleG9WorkedExampleFigures?.render(context)||
     window.TriggleSetVenn?.render(current,lang)||
     window.TriggleSightlineExercises?.render(context)||window.TriggleConcept?.render(context));
-  if(!graphic){let svg='';if(current.diagram&&typeof current.diagram==='object')svg=window.TriggleDraw.drawClassic({demo:current.diagram,ref:questionLabel(current),title:tr(current.title)});else svg=window.TriggleDraw.drawSimple(current.diagram||'identity');graphic={html:svg,caption:lang==='ta'?'படம் விளக்கத்திற்காக மட்டுமே; அளவுப்படி இல்லாமல் இருக்கலாம்.':'Original conceptual illustration; not necessarily drawn to scale.'}}
+  if(!graphic){let svg='';if(current.diagram&&typeof current.diagram==='object')svg=window.TriggleDraw.drawClassic({demo:current.diagram,ref:questionLabel(current),title:tr(current.title),lang});else svg=window.TriggleDraw.drawSimple(current.diagram||'identity');graphic={html:svg,caption:lang==='ta'?'படம் விளக்கத்திற்காக மட்டுமே; அளவுப்படி இல்லாமல் இருக்கலாம்.':'Original conceptual illustration; not necessarily drawn to scale.'}}
   return graphic;
  }
  function renderLessonDiagram(host,graphic,options){
   mountFigure(host,graphic.html,current,options);
   if(current.geometryConstruction) {
-   window.TriggleGeometryConstruction.mount(host,current.geometryConstruction,current.steps,lang);
+   window.TriggleGeometryConstruction.mount(host,current.geometryConstruction,current.steps,lang,{completed:!!options?.solution});
   }
   localizeInlineSvg(host,current);
  }
@@ -1175,7 +1182,8 @@
     return image;
    }));
   }
-  copy.textContent=host.querySelector('[data-dg-caption]')?.dataset.dgCaption||graphic.caption;
+  copy.textContent=current.geometryConstruction?(lang==='ta'?'முடிக்கப்பட்ட வரைதல்':'Completed construction'):
+   host.querySelector('[data-dg-caption]')?.dataset.dgCaption||graphic.caption;
   function markUnavailable(){
    figure.dataset.figureError='true';
    figure.hidden=true;
@@ -1189,7 +1197,7 @@
   const figSpec=resolveFigureSpec(current);
   const graphic=lessonDiagram(context,78,solutionVisual);
   if(!graphic)return;
-  renderLessonDiagram($('diagramContent'),graphic);
+  renderLessonDiagram($('diagramContent'),graphic,{solution:!!solutionVisual});
   const coordinatePlot=$('diagramContent').querySelector('.diagramguard-coordinate');
   $('visualTitle').textContent=coordinatePlot?ui('diagram'):figSpec?graphic.caption:tr(current.title);
   const caption=$('coordinateFigureCaption');
