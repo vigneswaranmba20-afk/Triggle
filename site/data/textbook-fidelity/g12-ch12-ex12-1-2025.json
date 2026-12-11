@@ -40,7 +40,8 @@
           "ta": "«A=\\{1,2,3,4,5\\}»-ன் மீது «a\\ast b=(a,b)»-ல் சிறியது,",
           "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "The English operation uses min(a,b); the Tamil operation writes (a,b) followed by the words for the smaller entry. Both specify the same minimum on the given set."
     },
     "1-iii": {
       "enPage": 235,
@@ -105,7 +106,8 @@
           "ta": "«\\ast» என்ற ஓர் ஈருறுப்புச் செயலி «\\mathbb Q»-ன் மீது பின்வருமாறு வரையறுக்கப்படுகிறது. இந்த «\\ast» ஆனது, அடைவுப் பண்பு, பரிமாற்றுப் பண்பு, சேர்ப்புப் பண்பு ஆகியவற்றை நிறைவு செய்கிறதா எனச் சோதிக்க «a\\ast b=\\left(\\dfrac{a+b}{2}\\right)»; «\\forall a,b\\in\\mathbb Q».",
           "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "The English stem repeats the domain Q after the list of properties. The Tamil stem states Q in the common definition and does not repeat it in this subpart."
     },
     "5-ii": {
       "enPage": 235,
@@ -116,7 +118,8 @@
           "ta": "«\\ast» ஆனது, சமனிப் பண்பு மற்றும் எதிர்மறைப் பண்பு ஆகியவை, «\\mathbb Q»-ன் மீது உண்மையாகுமா எனச் சோதிக்க. «a\\ast b=\\left(\\dfrac{a+b}{2}\\right)»; «\\forall a,b\\in\\mathbb Q».",
           "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "The English stem repeats the operation and domain Q in the second subpart. The Tamil subpart refers to the same operation and states Q once."
     },
     "6": {
       "enPage": 236,
@@ -164,15 +167,8 @@
           ]
         },
         {
-          "en": "be any three boolean matrices of the same type. Find",
-          "ta": "என்பவைகள்ஒரே மாதிரியான வகையினை உடைய ஏதேனும் மூன்று பூலியன் அணிகள் எனில்,",
-          "math": [
-            "A\\lor B"
-          ]
-        },
-        {
-          "en": "",
-          "ta": "ஆகியவைகளைக் காண்க.",
+          "en": "be any three boolean matrices of the same type. Find «A\\lor B»",
+          "ta": "என்பவைகள்ஒரே மாதிரியான வகையினை உடைய ஏதேனும் மூன்று பூலியன் அணிகள் எனில், «A\\lor B» ஆகியவைகளைக் காண்க.",
           "math": []
         }
       ]
@@ -191,15 +187,8 @@
           ]
         },
         {
-          "en": "be any three boolean matrices of the same type. Find",
-          "ta": "என்பவைகள்ஒரே மாதிரியான வகையினை உடைய ஏதேனும் மூன்று பூலியன் அணிகள் எனில்,",
-          "math": [
-            "A\\land B"
-          ]
-        },
-        {
-          "en": "",
-          "ta": "ஆகியவைகளைக் காண்க.",
+          "en": "be any three boolean matrices of the same type. Find «A\\land B»",
+          "ta": "என்பவைகள்ஒரே மாதிரியான வகையினை உடைய ஏதேனும் மூன்று பூலியன் அணிகள் எனில், «A\\land B» ஆகியவைகளைக் காண்க.",
           "math": []
         }
       ]
@@ -218,15 +207,8 @@
           ]
         },
         {
-          "en": "be any three boolean matrices of the same type. Find",
-          "ta": "என்பவைகள்ஒரே மாதிரியான வகையினை உடைய ஏதேனும் மூன்று பூலியன் அணிகள் எனில்,",
-          "math": [
-            "(A\\lor B)\\land C"
-          ]
-        },
-        {
-          "en": "",
-          "ta": "ஆகியவைகளைக் காண்க.",
+          "en": "be any three boolean matrices of the same type. Find «(A\\lor B)\\land C»",
+          "ta": "என்பவைகள்ஒரே மாதிரியான வகையினை உடைய ஏதேனும் மூன்று பூலியன் அணிகள் எனில், «(A\\lor B)\\land C» ஆகியவைகளைக் காண்க.",
           "math": []
         }
       ]
@@ -245,15 +227,8 @@
           ]
         },
         {
-          "en": "be any three boolean matrices of the same type. Find",
-          "ta": "என்பவைகள்ஒரே மாதிரியான வகையினை உடைய ஏதேனும் மூன்று பூலியன் அணிகள் எனில்,",
-          "math": [
-            "(A\\land B)\\lor C"
-          ]
-        },
-        {
-          "en": "",
-          "ta": "ஆகியவைகளைக் காண்க.",
+          "en": "be any three boolean matrices of the same type. Find «(A\\land B)\\lor C»",
+          "ta": "என்பவைகள்ஒரே மாதிரியான வகையினை உடைய ஏதேனும் மூன்று பூலியன் அணிகள் எனில், «(A\\land B)\\lor C» ஆகியவைகளைக் காண்க.",
           "math": []
         }
       ]
@@ -263,15 +238,8 @@
       "taPage": 251,
       "prompt": [
         {
-          "en": "Let",
-          "ta": "",
-          "math": [
-            "M=\\left\\{\\begin{pmatrix}x&x\\\\x&x\\end{pmatrix}:x\\in\\mathbb R\\setminus\\{0\\}\\right\\}"
-          ]
-        },
-        {
-          "en": "and let «\\ast» be the matrix multiplication. Determine whether «M» is closed under «\\ast». If so, examine the commutative and associative properties satisfied by «\\ast» on «M».",
-          "ta": "என்க. «\\ast» என்பது அணிப் பெருக்கல் எனக் கொள்க. «\\ast» ஆனது «M»-ன் மீது அடைவு பெற்றுள்ளதா எனத் தீர்மானிக்க. அவ்வாறெனில், «\\ast» ஆனது «M»-ன் மீது பரிமாற்றுப் பண்பு, சேர்ப்புப் பண்புகளையும் நிறைவு செய்யுமா எனச் சோதிக்க.",
+          "en": "Let «M=\\left\\{\\begin{pmatrix}x&x\\\\x&x\\end{pmatrix}:x\\in\\mathbb R\\setminus\\{0\\}\\right\\}» and let «\\ast» be the matrix multiplication. Determine whether «M» is closed under «\\ast». If so, examine the commutative and associative properties satisfied by «\\ast» on «M».",
+          "ta": "«M=\\left\\{\\begin{pmatrix}x&x\\\\x&x\\end{pmatrix}:x\\in\\mathbb R\\setminus\\{0\\}\\right\\}» என்க. «\\ast» என்பது அணிப் பெருக்கல் எனக் கொள்க. «\\ast» ஆனது «M»-ன் மீது அடைவு பெற்றுள்ளதா எனத் தீர்மானிக்க. அவ்வாறெனில், «\\ast» ஆனது «M»-ன் மீது பரிமாற்றுப் பண்பு, சேர்ப்புப் பண்புகளையும் நிறைவு செய்யுமா எனச் சோதிக்க.",
           "math": []
         }
       ],
@@ -282,19 +250,12 @@
       "taPage": 251,
       "prompt": [
         {
-          "en": "Let",
-          "ta": "",
-          "math": [
-            "M=\\left\\{\\begin{pmatrix}x&x\\\\x&x\\end{pmatrix}:x\\in\\mathbb R\\setminus\\{0\\}\\right\\}"
-          ]
-        },
-        {
-          "en": "and let «\\ast» be the matrix multiplication. Determine whether «M» is closed under «\\ast». If so, examine the existence of identity, existence of inverse properties for the operation «\\ast» on «M».",
-          "ta": "என்க. «\\ast» என்பது அணிப் பெருக்கல் எனக் கொள்க. «\\ast» ஆனது «M»-ன் மீது அடைவு பெற்றுள்ளதா எனத் தீர்மானிக்க. அவ்வாறெனில், «M»-ன் மீது சமனிப்பண்பு மற்றும் எதிர்மறைப் பண்புகளை நிறைவு செய்யுமா எனவும் சோதிக்க.",
+          "en": "Let «M=\\left\\{\\begin{pmatrix}x&x\\\\x&x\\end{pmatrix}:x\\in\\mathbb R\\setminus\\{0\\}\\right\\}» and let «\\ast» be the matrix multiplication. Determine whether «M» is closed under «\\ast». If so, examine the existence of identity, existence of inverse properties for the operation «\\ast» on «M».",
+          "ta": "«M=\\left\\{\\begin{pmatrix}x&x\\\\x&x\\end{pmatrix}:x\\in\\mathbb R\\setminus\\{0\\}\\right\\}» என்க. «\\ast» என்பது அணிப் பெருக்கல் எனக் கொள்க. «\\ast» ஆனது «M»-ன் மீது அடைவு பெற்றுள்ளதா எனத் தீர்மானிக்க. அவ்வாறெனில், «M»-ன் மீது சமனிப்பண்பு மற்றும் எதிர்மறைப் பண்புகளை நிறைவு செய்யுமா எனவும் சோதிக்க.",
           "math": []
         }
       ],
-      "sourceDiscrepancy": "Both printed answer keys omit Question 9; matrix multiplication supplies the stated conclusions."
+      "sourceDiscrepancy": "Both printed answer keys omit Question 9; matrix multiplication supplies the stated conclusions. The English subpart repeats the operation symbol when listing the requested identity and inverse properties."
     },
     "10-i": {
       "enPage": 236,
@@ -305,7 +266,8 @@
           "ta": "«A=\\mathbb Q\\setminus\\{1\\}» என்க. «A»-ன் மீது «\\ast» பின்வருமாறு வரையறுக்கப்படுகிறது. «x\\ast y=x+y-xy» எனில் «\\ast» ஆனது «A»-ன் மீது அடைவு பெற்றுள்ளதா? அவ்வாறெனில், «A»-ன் மீது «\\ast» ஆனது பரிமாற்று விதி மற்றும் சேர்ப்பு விதிகளை நிறைவு செய்யுமா எனச் சோதிக்க.",
           "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "English states the set assignment in words and names A after the final clause. Tamil writes A=Q minus {1} as a single formula and names A before the properties."
     },
     "10-ii": {
       "enPage": 236,
@@ -316,7 +278,8 @@
           "ta": "«A=\\mathbb Q\\setminus\\{1\\}» என்க. «A»-ன் மீது «\\ast» பின்வருமாறு வரையறுக்கப்படுகிறது. «x\\ast y=x+y-xy» எனில் «\\ast» ஆனது «A»-ன் மீது அடைவு பெற்றுள்ளதா? அவ்வாறெனில், «A»-ன் மீது «\\ast» ஆனது சமனிப்பண்பு மற்றும் எதிர்மறைப் பண்புகளை நிறைவு செய்யுமா எனச் சோதிக்க.",
           "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "English states the set assignment in words and names A after the final clause. Tamil writes A=Q minus {1} as a single formula and names A before the properties."
     }
   },
   "sourceVerification": {

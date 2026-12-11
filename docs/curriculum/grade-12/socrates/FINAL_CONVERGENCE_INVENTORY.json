@@ -1386,7 +1386,7 @@
       "newExamModeRoutes": 0,
       "newDetailedModeRoutes": 0,
       "existingCanonicalFigureRoutes": 11,
-      "dataDrivenInlineFigureRoutes": 14,
+      "dataDrivenInlineFigureRoutes": 25,
       "newIndependentPracticePairs": 0,
       "conceptLessonsInCatalogue": 3,
       "legacyConceptRoutesInCatalogue": 0,
@@ -1396,8 +1396,9 @@
       "originalConceptMCQsInCatalogue": 9,
       "existingExactWholeQuestionExamMatches": 33,
       "dataDrivenMarks": {
-        "officialWholeQuestionTotalWithSuggestedSteps": 26,
-        "suggestedTotal": 131
+        "suggestedTotal": 131,
+        "officialWholeQuestionTotalWithSuggestedSteps": 25,
+        "officialStepAllocation": 1
       },
       "completeIds": [
         "g12-ch6-ex6.1-q1",
@@ -1576,7 +1577,7 @@
       "newExamModeRoutes": 0,
       "newDetailedModeRoutes": 0,
       "existingCanonicalFigureRoutes": 94,
-      "dataDrivenInlineFigureRoutes": 0,
+      "dataDrivenInlineFigureRoutes": 94,
       "newIndependentPracticePairs": 0,
       "conceptLessonsInCatalogue": 4,
       "legacyConceptRoutesInCatalogue": 0,
@@ -1586,8 +1587,8 @@
       "originalConceptMCQsInCatalogue": 12,
       "existingExactWholeQuestionExamMatches": 36,
       "dataDrivenMarks": {
-        "officialWholeQuestionTotalWithSuggestedSteps": 29,
-        "suggestedTotal": 168
+        "suggestedTotal": 168,
+        "officialWholeQuestionTotalWithSuggestedSteps": 29
       },
       "completeIds": [
         "g12-ch7-ex7.1-q1-i",
@@ -1805,7 +1806,7 @@
       "newExamModeRoutes": 0,
       "newDetailedModeRoutes": 0,
       "existingCanonicalFigureRoutes": 14,
-      "dataDrivenInlineFigureRoutes": 0,
+      "dataDrivenInlineFigureRoutes": 14,
       "newIndependentPracticePairs": 0,
       "conceptLessonsInCatalogue": 3,
       "legacyConceptRoutesInCatalogue": 0,
@@ -1953,7 +1954,7 @@
       "newExamModeRoutes": 5,
       "newDetailedModeRoutes": 5,
       "existingCanonicalFigureRoutes": 29,
-      "dataDrivenInlineFigureRoutes": 0,
+      "dataDrivenInlineFigureRoutes": 25,
       "newIndependentPracticePairs": 0,
       "conceptLessonsInCatalogue": 4,
       "legacyConceptRoutesInCatalogue": 0,

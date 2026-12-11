@@ -19,6 +19,7 @@ from edition2025.ch8_ex8_8 import SOURCE as EX88
 from edition2025.ch9_ex9_10 import SOURCE as EX910
 from edition2025.ch10_ex10_9 import SOURCE as EX109
 from edition2025.ch11_ex11_6 import SOURCE as EX116
+from edition2025.ch12_ex12_1 import SOURCE as EX121
 from edition2025.ch12_ex12_3 import SOURCE as EX123
 
 
@@ -152,7 +153,7 @@ def verify(source):
                 if q['chapter'] == 2:
                     inline_drift.add(q['id'])
                 else:
-                    source_differences = {'3.1': EX31, '3.7': EX37, '7.5': EX75, '8.8': EX88}
+                    source_differences = {'3.1': EX31, '3.7': EX37, '7.5': EX75, '8.8': EX88, '12.1': EX121}
                     assert q['exercise'] in source_differences, q['id']
                     evidence = source_differences[q['exercise']]['questions'][q['key']]
                     assert evidence.get('sourceDiscrepancy') and b in evidence['prompt'], q['id']
