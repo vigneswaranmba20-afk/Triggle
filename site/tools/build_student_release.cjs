@@ -238,7 +238,7 @@ function bootSource(index) {
       const target=route.chapter||chapter(g,route.question);
       if(!target||target===current)return false;
       const next=new URL(location.href);
-      for(const key of ['class','chapter','question','browse','section','concept'])next.searchParams.delete(key);
+      for(const key of ['class','chapter','question','browse','section','concept','practiceFrom'])next.searchParams.delete(key);
       next.searchParams.set('class',g);
       for(const [key,value] of Object.entries(route))if(value!=null)next.searchParams.set(key,value);
       location.assign(next.href);

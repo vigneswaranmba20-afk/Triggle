@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "vigneswaranmba20-afk/Triggle",
-  "sourceCommit": "79c6e5635a919a2fb1b45f92495a48ac99b285a0",
-  "updatedAt": "2026-12-11T01:47:06Z",
+  "sourceCommit": "d03ccb0f1b4f1fe54c4ef9d9149352988248aecd",
+  "updatedAt": "2026-12-11T02:55:25Z",
   "inputHashes": {
     "docs/aegis/CURRICULUM_COMPLETION_LEDGER.json": "cb1807c4523884da77297a22e8669c297c9b2889e09a2895f7f33ba5240eed59",
     "docs/curriculum/audit-2026-11-10.json": "5103e989721ce2b66e5fff4360cb3ca953acee0ca9f7b0aaef52cad5e27b1fa5",
@@ -48,6 +48,7 @@
     "site/data/g10-frontier-numbers-hints.js": "59311a1ed2d8ef54adef25b909cdc7ac93b0067c9690cd155005d112ce6250e3",
     "site/data/g10-frontier-statistics-hints.js": "1bd6a532f539a3970a69b11697d98ecc57ea16beadeda4b6348db799ad8f0810",
     "site/data/g10-frontier-trig-hints.js": "5f81d0933cb81eea588b010e611e16e1c37f92bd04ccda33c66543eceb37f667",
+    "site/data/g10-independent-practice.js": "a229ce17b31b3edd50bcf651ec9b337a61e8cbeb035c7e31a8a80d41c53edc5d",
     "site/data/g10-relations-concepts.js": "ebf12612d7aaabff56a529b4866b707f69043abd8009c22350799162e74d04fa",
     "site/data/g9-algebra-chapter.js": "13b62ccfd65b6d0e48d1b2cb0e50dfd0220e5c0572e9a7a81a5cafd6749bbbb9",
     "site/data/g9-ch5-distance-concept.js": "a275ff38a7230ce3e3010cc2d2f66a0fe835435706e34a03094a6ce0e4b4ee12",
@@ -258,7 +259,7 @@
     "site/data/why-step-g9-ex3-2.js": "39cfd6e5f1706c837dcbf3db2b29ae591f4d1af74478ec4e67c1d8cc411d4060",
     "site/data/why-step-g9-frontier.js": "d598f9622e04022df11638a56ece19ad5136657d26f6f341356ddd7092ce6ce8",
     "site/data/why-step-g9.js": "7f16a53a2cca337a51795b5a1081bad57936cdd6f3fa256a4031fba5b9e47b49",
-    "site/index.html": "593fb573bca7fa22a112dca6ac33fec8ca7e467848fc1368341e76bce63696b4",
+    "site/index.html": "4617df16f47d76c4930b7f5ab2c8e6e40430fabfe1842bd49eb7eebc85cdca50",
     "site/tools/test_g9_geometry_completion.cjs": "78ecce98f7563f86369bfd1d1980e7b52a9d78e5c308bf7ed4f4a8a9bc758893",
     "site/tools/test_grade10_ch1_complete.cjs": "9026856132e6ec58a013b4ced02d0c4b1106375ec8f1484f3a9775b697a70028"
   },
