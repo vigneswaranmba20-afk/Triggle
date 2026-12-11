@@ -549,5 +549,4 @@ main :is(.formula.matrix-formula,.vp-stage .formula.matrix-formula){
   padding-block:.35rem;
 }
 main .matrix-formula .katex-display{padding-block:.2em}
-main .matrix-formula:not(.formula-scroll){overflow:visible}
 .example-figure-dialog .vp-figure{box-sizing:border-box;max-width:56rem}

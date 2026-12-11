@@ -219,6 +219,32 @@ def check_other_chapter(page, url):
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
 
 
+def check_text_enlargement(page, url, width):
+    """Keep a wide matrix contained even before the resize callback runs."""
+    for lang in ('en', 'ta'):
+        page.goto(f'{url}?lang={lang}#lab-9')
+        expect(page.locator('main')).to_have_attribute('data-route', 'lab-9')
+        expect(page.locator('html')).to_have_attribute('lang', lang)
+        # The AX=0 choice is the widest symbol-guide formula. It is also the
+        # persisted choice after the existing browser suite visits every chip.
+        page.locator('[data-lab-picker] .lab-chip').nth(5).click()
+        settled(page)
+        immediate_width = page.evaluate("""() => {
+          document.documentElement.style.fontSize='200%';
+          return document.documentElement.scrollWidth;
+        }""")
+        # Mobile innerWidth expands with an overflowing page, so compare with
+        # the configured viewport instead of that moving measurement.
+        assert immediate_width <= width + 1, (lang, width, 'immediate text enlargement', immediate_width)
+        settled(page)
+        assert page.evaluate('document.documentElement.scrollWidth') <= width + 1, (lang, width, 'settled text enlargement')
+        assert page.locator('.concept-rule .formula').evaluate_all(
+            "nodes=>nodes.every(e=>e.scrollWidth<=e.clientWidth+1||getComputedStyle(e).overflowX==='auto')"
+        ), (lang, width, 'uncontained enlarged formula')
+        page.evaluate("document.documentElement.style.fontSize=''")
+        settled(page)
+
+
 def run(build, screenshots=None):
     build = Path(build).resolve()
     questions = {q['id']: q for q in json.loads((build / 'questions.json').read_text())}
@@ -257,13 +283,15 @@ def run(build, screenshots=None):
                 if width == 320:
                     check_wide_matrix(page)
                     check_other_chapter(page, url)
+                if width < 800:
+                    check_text_enlargement(page, url, width)
                 context.close()
             browser.close()
     finally:
         server.shutdown()
         server.server_close()
     assert not errors, errors
-    print(f'PASS Chapter 1 matrix spacing: {measured} matrices; {len(ROUTES)} routes × 4 widths × EN/TA × Exam/Detailed; source annotations, brackets, row clearance, scrolling and Chapter 2 isolation.', flush=True)
+    print(f'PASS Chapter 1 matrix spacing: {measured} matrices; {len(ROUTES)} routes × 4 widths × EN/TA × Exam/Detailed; source annotations, brackets, row clearance, scrolling, immediate 200% text enlargement and Chapter 2 isolation.', flush=True)
 
 
 if __name__ == '__main__':
