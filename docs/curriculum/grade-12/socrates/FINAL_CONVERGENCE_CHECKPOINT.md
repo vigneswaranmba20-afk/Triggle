@@ -1,6 +1,6 @@
 # SOCRATES XII · Final Convergence checkpoint
 
-**Status — PARTIAL / BLOCKED FOR PUBLICATION.** The draft candidate covers 177 exercise routes, including 140 added in this continuation. Independent human Tamil editorial approval, the remaining curriculum, and exact-commit release acceptance are pending. This checkpoint does not certify full chapter completion.
+**Status — PARTIAL / BLOCKED FOR PUBLICATION.** The draft candidate covers 195 exercise routes, including 158 added in this continuation. Independent human Tamil editorial approval, the remaining curriculum, and exact-commit release acceptance are pending. This checkpoint does not certify full chapter completion.
 
 The reconciled remote main was `73e29c371ef67020c7aa66bd5ac0bb89534b7ad1`. PRs #640 and #642–647 are merged. PR #641 was open, 83 commits behind main at intake, and had three review-only solutions. The three routes were recompiled from the pilot's existing authoring and checks against the canonical bank on current main. The stale PR was left open for provenance.
 
@@ -18,11 +18,11 @@ The reconciled remote main was `73e29c371ef67020c7aa66bd5ac0bb89534b7ad1`. PRs #
 | 8 · Differentials and Partial Derivatives | 94 | 22 | 94 | 22 | 0 | 0 |
 | 9 · Applications of Integration | 75 | 69 | 0 | 69 | 49 | 26 |
 | 10 · Ordinary Differential Equations | 107 | 30 | 0 | 0 | 42 | 95 |
-| 11 · Probability Distributions | 86 | 22 | 0 | 0 | 48 | 60 |
+| 11 · Probability Distributions | 86 | 22 | 0 | 0 | 66 | 42 |
 | 12 · Discrete Mathematics | 75 | 19 | 0 | 0 | 38 | 56 |
-| **Total** | **1,096** | **467** | **321** | **219** | **177** | **846** |
+| **Total** | **1,096** | **467** | **321** | **219** | **195** | **828** |
 
-The 540 baseline routes include 539 unchanged data records plus the separate original Exercise 6.1 Q9 pilot. The candidate has 717 routes with an overlay, including that pilot. Routes without overlays have existing canonical working and final answers. The inventory lists exact route IDs, per-chapter figure, concept, MCQ and marking counts, and known source holds. It counts 211 routes with canonical figures, 250 textbook MCQs (30 held from scoring), and 299 exact whole-question ECHO mappings. The current INFINITY register has 34 authored lessons, 19 legacy concept routes, 80 mapped textbook sections, 11 introductory sections, and 143 authored conceptual MCQs. These are inventory counts. Three Exercise 9.8 solution diagrams retain their existing registered artwork and appear at the relevant stages. No new independent practice pairs, concept lessons, stand-alone figures, MCQs or ECHO matches are included in this checkpoint. [Exact route inventory](FINAL_CONVERGENCE_INVENTORY.json)
+The 540 baseline routes include 539 unchanged data records plus the separate original Exercise 6.1 Q9 pilot. The candidate has 735 routes with an overlay, including that pilot. Routes without overlays have existing canonical working and final answers. The inventory lists exact route IDs, per-chapter figure, concept, MCQ and marking counts, and known source holds. It counts 211 routes with canonical figures, 250 textbook MCQs (30 held from scoring), and 299 exact whole-question ECHO mappings. The current INFINITY register has 34 authored lessons, 19 legacy concept routes, 80 mapped textbook sections, 11 introductory sections, and 143 authored conceptual MCQs. These are inventory counts. Three Exercise 9.8 solution diagrams retain their existing registered artwork and appear at the relevant stages. No new independent practice pairs, concept lessons, stand-alone figures, MCQs or ECHO matches are included in this checkpoint. [Exact route inventory](FINAL_CONVERGENCE_INVENTORY.json)
 
 ## Sources and validation
 
@@ -46,6 +46,7 @@ The four private 2025 Drive PDFs were downloaded and matched all four byte SHA-2
 | 11.2 | 18 | 194/198 | 205–206/209–210 | 260–261/264–265 | 276–277/280–281 |
 | 11.3 | 16 | 202–203/206–207 | 214/218 | 261/265 | 277/281 |
 | 11.4 | 10 | 210/214 | 222/226 | 261/265 | 277/281 |
+| 11.5 | 18 | 218/222 | 230–231/234–235 | 262/266 | 278/282 |
 | 12.1 | 18 | 235–236/239–240 | 250–251/254–255 | 262–263/266–267 | 278–279/282–283 |
 | 12.3 | 20 | 249–251/253–255 | 265–268/269–272 | 264/268 | 280/284 |
 
@@ -53,13 +54,15 @@ The first 37 overlays use 115 formula fields. ATHENA accepted 111 exact claims. 
 
 The two changed ECHO fingerprints were rebound after verifying the original Directorate of Government Examinations files against the source SHA-256 digests and inspecting their bilingual PDF pages 82 and 89 alongside both Exercise 10.1 pages. March 2025 Q5 asks for the order and degree of the same radical equation as Q1(iv), through four choices. March 2026 Q29 asks for the order and degree of the same equation as Q1(vi). The verified classifications, Q numbers, mark totals and student-facing index were preserved.
 
-The continuation adds 548 formula fields and 369 accepted ATHENA claims. Structured checks cover 240 fields, with 308 fields retained for independent formula review under ATHENA's bounded input rules. Independent symbolic, numerical, exact-enumeration and truth-table checks supplement the structured claims. The integrated stages preserve all 576 earlier data-driven overlays plus the separate pilot. Reviewers can compare the other canonical fields and provenance through the route inventory.
+The continuation adds 610 formula fields and 458 accepted ATHENA claims. Structured checks cover 302 fields, with 308 fields retained for independent formula review under ATHENA's bounded input rules. Independent symbolic, numerical, exact-enumeration and truth-table checks supplement the structured claims. The integrated stages preserve all 576 earlier data-driven overlays plus the separate pilot. Reviewers can compare the other canonical fields and provenance through the route inventory.
 
-The new historical totals apply where ECHO binds the complete routed task. Exercise 9.5 Q1(i) retains March 2025 Q37's three marks. Exercise 9.6 Q1(i) retains March 2026 Q28's two marks and its separate March 2024 Q28 match. Exercise 9.8 Q7 retains the five-mark March 2025 Q42B match. Exercise 10.5 Q4(i) and Q4(viii) retain the whole-question totals of two and three marks. Exercise 11.2 Q1 retains June 2025 supplementary Q29's two marks. March 2024 Q39 is a separate three-mark match for the same book question. The March 2024 Q42(a) tasks retain the ECHO links to the first three parts of 11.2 Q2. The March 2023 Q42(b) tasks retain their ECHO links to the three parts of 11.3 Q3. Exercise 12.3 retains its verified one-mark whole-task links. Each marked stage allocation is suggested. The other routes use suggested practice totals.
+The new historical totals apply where ECHO binds the complete routed task. Exercise 9.5 Q1(i) retains March 2025 Q37's three marks. Exercise 9.6 Q1(i) retains March 2026 Q28's two marks and its separate March 2024 Q28 match. Exercise 9.8 Q7 retains the five-mark March 2025 Q42B match. Exercise 10.5 Q4(i) and Q4(viii) retain the whole-question totals of two and three marks. Exercise 11.2 Q1 retains June 2025 supplementary Q29's two marks. March 2024 Q39 is a separate three-mark match for the same book question. The March 2024 Q42(a) tasks retain the ECHO links to the first three parts of 11.2 Q2. The March 2023 Q42(b) tasks retain their ECHO links to the three parts of 11.3 Q3. Exercise 11.5 Q8 retains March 2026 Q38's three marks. Exercise 12.3 retains its verified one-mark whole-task links. Each marked stage allocation is suggested. The other routes use suggested practice totals.
 
 The full source audit checked the four registered PDFs, all 92 exercise headings, twelve objective-exercise answer keys, 1,096 ledger IDs and both PDF anchors. Six Exercise 12.1 routes use the existing source-audit mechanism for documented variations in the printed mathematical notation or repeated symbols. The remaining bilingual block and formula checks continue to apply. Q8 and Q9 group each language's prose around the same formulas without empty language blocks.
 
 Automated bilingual checks verify rendered text and math, mode parity, stage totals, final answers and route behavior. The candidate includes no independent human Tamil certification. The review copy uses the standard protected release process. The 9.1 pilot prior to its source wording correction passed original PROMETHEUS in 47.2 s. Subsequent local per-batch preflights include 44.8 s for 9.2, 50.0 s for 10.1, and 93.4 s for 11.1 with exact wording. These timings vary with concurrent browser load and exclude hosted CI. The five final CONVERGENCE assemblies took approximately 11.2 s in aggregate, excluding source retrieval, PDF inspection, authoring, and browser validation.
+
+The English and Tamil answer keys both give the canonical antiderivative for Exercise 10.5 Q4(vii). The Tamil page image confirms the negative sign on the power term and the positive sign before the integration constant.
 
 ## Source exceptions and next eligible batches
 
@@ -69,10 +72,10 @@ Automated bilingual checks verify rendered text and math, mode parity, stage tot
 - **11.1 Q2.** Preserve the textbook wording. Both keys classify the number of apples among all three-fruit draws. Under the literal all-apples reading there are four draws and every outcome has X = 3. The Detailed Mode explains both readings.
 - **10.3 Q4.** Both keys show right-opening parabolas. The printed question permits either orientation. The draft includes both differential equations and retains the keyed case.
 - **10.4 Q3.** The English statement and both keys use the ordinate. The Tamil axis-distance phrase also supports a literal alternative reading. The draft gives the keyed equation and explains the different local solution that this reading yields.
-- **10.5 Q4(vii).** The printed Tamil answer uses the opposite sign. Differentiation confirms the English key and the canonical antiderivative.
 - **11.2 Q3.** Both keys use independent births. The draft makes that assumption explicit before deriving the distribution.
 - **11.3 Q6.** The keys and canonical solution assign different density values at zero. The CDF has different left and right derivatives there. The pointwise conventions yield the same interval probabilities.
 - **11.4 Q3.** Both keys read the printed square as part of the expectation. The solution writes the second moment with explicit brackets.
+- **11.5 Q6 and Q8.** Q6 preserves 600 hours in the English question and 600 minutes in the Tamil question. Each edition gives the same probability at its respective threshold. Q8 derives the keyed nondegenerate binomial result and describes the two endpoint distributions allowed by the probability equality.
 - **12.1 Q7 and Q9.** The English Q7 key's wording is ambiguous. The Tamil key and direct table counterexamples show neither commutativity nor associativity. Both keys omit Q9(i–ii). The candidate verifies them by multiplying the matrices and preserving the nonzero inverse condition.
 - **12.2.** Nine private drafts cover Q1–Q2. Q3(iii) and Q4(iii) contain source or key ambiguities. Q6(ii) has a key heading discrepancy. Review these before the full exercise assembly.
 - **12.3 Q4, Q11 and Q17.** Q4 interprets the minimum of each displayed scalar as the minimum of a singleton. Q11 distinguishes the structural inverse from an equivalent converse. Q17 gives the formal dual by swapping the connectives. The solution distinguishes it from a distractor with the same truth function.

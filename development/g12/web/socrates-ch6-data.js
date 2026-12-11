@@ -22340,9 +22340,9 @@ window.SocratesGrade12 = {
   "g12-ch10-ex10.5-q4-vii": {
     "diagram": null,
     "planEn": "The derivative of the expression under the radical is minus twice x. This determines the sign of the antiderivative.",
-    "checkEn": "Differentiating the solution gives «\\left.y'\\right|_{x=3}=12», as required by the original equation. The Tamil key gives minus twelve at the same point. The English key agrees with the differentiation.",
+    "checkEn": "Differentiating the solution gives «\\left.y'\\right|_{x=3}=12», as required by the original equation. Both printed keys give the same antiderivative after multiplying the equation by three.",
     "planTa": "வர்க்கமூலத்தில் உள்ள கோவையின் வகைக்கெழு x-இன் எதிர்ம இருமடங்கு. இதுவே எதிர்வகைக்கெழுவின் குறியைத் தீர்மானிக்கிறது.",
-    "checkTa": "தீர்வை வகையிட்டால் மூலச் சமன்பாட்டின்படி «\\left.y'\\right|_{x=3}=12» கிடைக்கிறது. அதே புள்ளியில் தமிழ் விடைக்குறிப்பு எதிர் பன்னிரண்டைத் தருகிறது. ஆங்கில விடைக்குறிப்பு வகையீட்டுடன் ஒத்துள்ளது.",
+    "checkTa": "தீர்வை வகையிட்டால் மூலச் சமன்பாட்டின்படி «\\left.y'\\right|_{x=3}=12» கிடைக்கிறது. இரு அச்சு விடைக்குறிப்புகளும் இதே தீர்வை மூன்றால் பெருக்கி எழுதுகின்றன.",
     "steps": [
       {
         "m": 1,
@@ -23980,6 +23980,476 @@ window.SocratesGrade12 = {
         "math": [
           "1<\\sqrt2<2",
           "\\mathsf F\\lor\\mathsf F\\equiv\\mathsf F"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q5-i": {
+    "diagram": null,
+    "planEn": "Use the given defect probability as the common probability for independent picks in this model. If sampling from a finite shipment with an exactly fixed number of defects, the shipment size and defect count would instead be needed for an exact probability.",
+    "checkEn": "The event and its complement account for all outcomes. «P(X=0)+P(X\\ge1)=1».",
+    "planTa": "இம்மாதிரியில் சார்பற்ற தேர்வுகளுக்குப் பொது நிகழ்தகவாகக் கொடுத்த பழுது வீதத்தைப் பயன்படுத்துக. முடிவுறு சரக்கில் பழுதான கருவிகளின் எண்ணிக்கை முன்பே நிர்ணயிக்கப்பட்டிருந்தால், துல்லிய நிகழ்தகவுக்கு மொத்தக் கருவிகளின் எண்ணிக்கையும் பழுதானவற்றின் எண்ணிக்கையும் தேவை.",
+    "checkTa": "நிகழ்ச்சியும் அதன் நிரப்பும் எல்லா விளைவுகளையும் உள்ளடக்குகின்றன. «P(X=0)+P(X\\ge1)=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "In the binomial model, subtract the probability all ten devices work.",
+        "ta": "ஈருறுப்பு மாதிரியில் பத்து கருவிகளும் பழுதில்லாமல் இருக்கும் நிகழ்தகவை ஒன்றிலிருந்து கழிக்கவும்.",
+        "math": [
+          "P(X\\ge1)=1-(19/20)^{10}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the zero-count probability.",
+        "ta": "பூச்சிய எண்ணிக்கைக்கான நிகழ்தகவைக் கழிக்கவும்.",
+        "math": [
+          "1-(0.95)^{10}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q5-ii": {
+    "diagram": null,
+    "planEn": "Each of the forty-five choices of the two positions represents a distinct, equally likely pattern in the independent binomial model.",
+    "checkEn": "Check the number of positions for the two defective devices. «\\binom{10}2=45».",
+    "planTa": "சார்பற்ற ஈருறுப்பு மாதிரியில் இரு இடங்களுக்கான 45 தேர்வுகளும் வேறுபட்ட சமவாய்ப்பு அமைப்புகளைக் குறிக்கின்றன.",
+    "checkTa": "இரண்டு பழுதான கருவிகளுக்கான இடங்களின் எண்ணிக்கையைச் சரிபார்க்கவும். «\\binom{10}2=45».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Choose the two defective positions and use eight nondefective factors.",
+        "ta": "பழுதான இரு இடங்களைத் தேர்ந்தெடுத்து, பழுதில்லாத எட்டு காரணிகளைப் பயன்படுத்துக.",
+        "math": [
+          "P(X=2)=\\binom{10}2(0.05)^2(0.95)^8"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the probability of exactly two defective devices.",
+        "ta": "சரியாக இரண்டு கருவிகள் பழுதாக இருப்பதற்கான நிகழ்தகவைக் கணக்கிடுக.",
+        "math": [
+          "45(0.05)^2(0.95)^8"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q6-i": {
+    "diagram": null,
+    "planEn": "Use the probability at the threshold given in the chosen textbook language. Under independent lifetimes, choose the two lights below the threshold, and multiply the twelve individual factors.",
+    "checkEn": "Choosing the ten qualifying lights and choosing the other two are equivalent. «\\binom{12}{10}=\\binom{12}2=66».",
+    "planTa": "தேர்ந்தெடுத்த பாடநூல் மொழியில் கூறிய கால எல்லைக்குரிய நிகழ்தகவைப் பயன்படுத்துக. விளக்குகளின் பயன்பாட்டுக் காலங்கள் சார்பற்றவை எனில், எல்லையை எட்டாத இரு விளக்குகளைத் தேர்ந்தெடுத்துப் பன்னிரண்டு தனிக் காரணிகளைப் பெருக்கவும்.",
+    "checkTa": "கால எல்லையை எட்டும் பத்து விளக்குகளைத் தேர்வதும் எஞ்சிய இரண்டைத் தேர்வதும் சமம். «\\binom{12}{10}=\\binom{12}2=66».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Count ten lights meeting the stated lifetime and two falling short.",
+        "ta": "கொடுத்த பயன்பாட்டுக் காலத்தை எட்டும் பத்து விளக்குகளையும் எட்டாத இரு விளக்குகளையும் எண்ணுக.",
+        "math": [
+          "X\\sim B(12,0.9)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Choose the two lights that fall short and evaluate the probability.",
+        "ta": "கால எல்லையை எட்டாத இரண்டு விளக்குகளைத் தேர்ந்தெடுத்து நிகழ்தகவைக் கணக்கிடுக.",
+        "math": [
+          "P(X=10)=66(0.9)^{10}(0.1)^2"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q6-ii": {
+    "diagram": null,
+    "planEn": "For exactly eleven, any one of the twelve can be the one falling short. For exactly twelve there is just one pattern. Factor out the common eleven powers of 0.9.",
+    "checkEn": "The remaining coefficient includes the cases with one early failure and with no early failures. «12(0.1)+0.9=2.1».",
+    "planTa": "சரியாக பதினொன்று எனில் பன்னிரண்டில் எது வேண்டுமானாலும் கால எல்லையை எட்டாமல் போகலாம். சரியாக பன்னிரண்டு எனில் ஓர் அமைப்பு மட்டுமே. இரு உறுப்புகளிலும் பொதுவான 0.9-இன் பதினோராம் அடுக்கைக் காரணியாக வெளியே எடுக்கவும்.",
+    "checkTa": "எஞ்சிய கெழுவில் ஒரு விளக்கு எட்டாத நிலையும் அனைத்தும் எட்டும் நிலையும் அடங்குகின்றன. «12(0.1)+0.9=2.1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Add the probabilities of exactly eleven and exactly twelve qualifying lights.",
+        "ta": "கால எல்லையை எட்டும் விளக்குகள் சரியாக பதினொன்று, சரியாக பன்னிரண்டு ஆகிய இரு நிகழ்தகவுகளைக் கூட்டுக.",
+        "math": [
+          "\\begin{gathered}P(X\\ge11)\\\\=P(X=11)+P(X=12)\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Factor out the eleven powers common to both terms.",
+        "ta": "இரு உறுப்புகளுக்கும் பொதுவான பதினோராம் அடுக்கைக் காரணியாக வெளியே எடுக்கவும்.",
+        "math": [
+          "P(X\\ge11)=2.1(0.9)^{11}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q6-iii": {
+    "diagram": null,
+    "planEn": "Its complement consists of zero or one light falling short, corresponding to twelve or eleven qualifying. Subtract the upper tail already calculated.",
+    "checkEn": "The two events partition the possible counts. «P(X\\le10)+P(X\\ge11)=1».",
+    "planTa": "இதன் நிரப்பில் பூச்சியம் அல்லது ஒரு விளக்கு மட்டும் எட்டாமல் போகும். அதாவது பன்னிரண்டு அல்லது பதினொன்று எட்டும். ஏற்கெனவே கணக்கிட்ட மேல் வால்பகுதி நிகழ்தகவை ஒன்றிலிருந்து கழிக்கவும்.",
+    "checkTa": "இந்த இரு நிகழ்ச்சிகளும் சாத்தியமான எண்ணிக்கைகளைப் பிரிக்கின்றன. «P(X\\le10)+P(X\\ge11)=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "At least two lights falling short means at most ten meet the threshold.",
+        "ta": "குறைந்தபட்சம் இரு விளக்குகள் எட்டவில்லை என்றால் அதிகபட்சம் பத்து விளக்குகளே கால எல்லையை எட்டும்.",
+        "math": [
+          "12-X\\ge2\\iff X\\le10"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the probability that eleven or twelve reach the threshold.",
+        "ta": "பதினொன்று அல்லது பன்னிரண்டு விளக்குகள் கால எல்லையை எட்டுவதற்கான நிகழ்தகவைக் கழிக்கவும்.",
+        "math": [
+          "1-2.1(0.9)^{11}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q9": {
+    "diagram": null,
+    "planEn": "The binomial coefficient ratio is two. After cancellation there is one extra success factor and one fewer failure factor at two successes. Solve for p, then multiply by five for the mean and by the failure probability again for the variance.",
+    "checkEn": "The fitted probability reproduces both given masses. «P(X=1)=0.4096,\\qquad P(X=2)=0.2048».",
+    "planTa": "ஈருறுப்புக் கெழுக்களின் விகிதம் 2. பொதுக் காரணிகளை நீக்கினால் இரு வெற்றிகளில் ஒரு கூடுதல் வெற்றிக் காரணியும் ஒரு குறைவான தோல்விக் காரணியும் உள்ளன. p-ஐக் கண்டறிந்து ஐந்தால் பெருக்கிச் சராசரியைக் காண்க. மேலும் தோல்வி நிகழ்தகவால் பெருக்கிப் பரவற்படியைக் காண்க.",
+    "checkTa": "கண்டறிந்த நிகழ்தகவு கொடுக்கப்பட்ட இரு நிறைகளையும் தருகிறது. «P(X=1)=0.4096,\\qquad P(X=2)=0.2048».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Take the ratio of the two positive masses to cancel their shared factors.",
+        "ta": "இரு நேர்ம நிறைகளின் விகிதத்தை எடுத்து பொதுக் காரணிகளை நீக்குக.",
+        "math": [
+          "\\dfrac{P(X=2)}{P(X=1)}=\\dfrac{2p}{1-p}=\\dfrac12"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Recover the success probability and state the mean and variance.",
+        "ta": "வெற்றி நிகழ்தகவைக் கண்டறிந்து சராசரியையும் பரவற்படியையும் எழுதுக.",
+        "math": [
+          "\\mu=1,\\quad\\sigma^2=\\dfrac45"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q1-i": {
+    "diagram": null,
+    "planEn": "Three of the six trials are successes and the other three are failures. The binomial coefficient counts the choices of positions for the successes.",
+    "checkEn": "Check the number of choices for the success positions. «\\binom{6}{3}=20».",
+    "planTa": "ஆறு முயற்சிகளில் மூன்று வெற்றிகள். மற்ற மூன்று தோல்விகள். வெற்றிகளின் இடங்களைத் தேர்ந்தெடுக்கும் வழிகளை ஈருறுப்புக் கெழு எண்ணுகிறது.",
+    "checkTa": "வெற்றிக்கான இடங்களைத் தேர்ந்தெடுக்கும் வழிகளின் எண்ணிக்கையைச் சரிபார்க்கவும். «\\binom{6}{3}=20».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute n, p and k in the binomial formula.",
+        "ta": "n, p, k ஆகியவற்றை ஈருறுப்புச் சூத்திரத்தில் பிரதியிடுக.",
+        "math": [
+          "\\binom63(1/3)^3(2/3)^3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the binomial probability.",
+        "ta": "ஈருறுப்பு நிகழ்தகவைக் கணக்கிடுக.",
+        "math": [
+          "P(X=3)=\\dfrac{160}{729}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q1-ii": {
+    "diagram": null,
+    "planEn": "The failure probability is four fifths. The coefficient counts how many ordered patterns have exactly four successes, each with the same probability.",
+    "checkEn": "Check the number of choices for the success positions. «\\binom{10}{4}=210».",
+    "planTa": "தோல்வி நிகழ்தகவு ஐந்தில் நான்கு பங்கு. சரியாக நான்கு வெற்றிகளைக் கொண்ட வரிசை அமைப்புகளின் எண்ணிக்கையை ஈருறுப்புக் கெழு தருகிறது. ஒவ்வொரு அமைப்புக்கும் ஒரே நிகழ்தகவு.",
+    "checkTa": "வெற்றிக்கான இடங்களைத் தேர்ந்தெடுக்கும் வழிகளின் எண்ணிக்கையைச் சரிபார்க்கவும். «\\binom{10}{4}=210».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use four success factors and six failure factors.",
+        "ta": "நான்கு வெற்றிக் காரணிகளையும் ஆறு தோல்விக் காரணிகளையும் பயன்படுத்துக.",
+        "math": [
+          "\\binom{10}4(1/5)^4(4/5)^6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the binomial probability.",
+        "ta": "ஈருறுப்பு நிகழ்தகவைக் கணக்கிடுக.",
+        "math": [
+          "P(X=4)=\\dfrac{860160}{9765625}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q1-iii": {
+    "diagram": null,
+    "planEn": "Choose the seven success positions, or equivalently choose the two failure positions. Every ordered pattern of nine trials has probability one over two to the ninth.",
+    "checkEn": "Check the number of choices for the success positions. «\\binom{9}{7}=36».",
+    "planTa": "ஏழு வெற்றி இடங்களைத் தேர்ந்தெடுக்கலாம். அல்லது இரு தோல்வி இடங்களைத் தேர்ந்தெடுக்கலாம். ஒன்பது முயற்சிகளின் ஒவ்வொரு வரிசை அமைப்புக்கும் நிகழ்தகவு இரண்டின் ஒன்பதாம் அடுக்கின் தலைகீழி.",
+    "checkTa": "வெற்றிக்கான இடங்களைத் தேர்ந்தெடுக்கும் வழிகளின் எண்ணிக்கையைச் சரிபார்க்கவும். «\\binom{9}{7}=36».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Success and failure each have probability one half.",
+        "ta": "வெற்றி, தோல்வி இரண்டின் நிகழ்தகவும் தலா பாதி.",
+        "math": [
+          "P(X=7)=\\binom97(1/2)^9"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the binomial probability.",
+        "ta": "ஈருறுப்பு நிகழ்தகவைக் கணக்கிடுக.",
+        "math": [
+          "P(X=7)=\\dfrac9{128}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q2-i": {
+    "diagram": null,
+    "planEn": "The six missed attempts each contribute three quarters. Choose the four hit positions among the ten attempts, since their order is unspecified.",
+    "checkEn": "Check the number of choices for the success positions. «\\binom{10}{4}=210».",
+    "planTa": "தவறும் ஆறு முயற்சிகளிலும் தலா நான்கில் மூன்று பங்கு காரணியாக வருகிறது. வரிசை குறிப்பிடப்படாததால் பத்து முயற்சிகளில் தாக்கும் நான்கு இடங்களைத் தேர்ந்தெடுக்கவும்.",
+    "checkTa": "வெற்றிக்கான இடங்களைத் தேர்ந்தெடுக்கும் வழிகளின் எண்ணிக்கையைச் சரிபார்க்கவும். «\\binom{10}{4}=210».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "With independent attempts, count arrangements of four hits.",
+        "ta": "முயற்சிகள் சார்பற்றவை எனக் கொண்டு நான்கு தாக்குதல்கள் அமையும் வழிகளை எண்ணுக.",
+        "math": [
+          "X\\sim B(10,1/4)",
+          "P(X=4)=\\binom{10}4(1/4)^4(3/4)^6"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the binomial probability.",
+        "ta": "ஈருறுப்பு நிகழ்தகவைக் கணக்கிடுக.",
+        "math": [
+          "P(X=4)=\\dfrac{76545}{524288}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q2-ii": {
+    "diagram": null,
+    "planEn": "At least one hit includes all counts from one to ten. Its complement has only zero hits, so the ten independent misses give a single product.",
+    "checkEn": "The event and its complement account for all outcomes. «P(X=0)+P(X\\ge1)=1».",
+    "planTa": "குறைந்தபட்சம் ஒரு தாக்குதல் என்பது 1 முதல் 10 வரையிலான எல்லா எண்ணிக்கைகளையும் உள்ளடக்கும். அதன் நிரப்பு பூச்சியத் தாக்குதல் மட்டுமே. பத்து சார்பற்ற தவறுகளுக்கு ஒரு பெருக்கற்பலன் கிடைக்கும்.",
+    "checkTa": "நிகழ்ச்சியும் அதன் நிரப்பும் எல்லா விளைவுகளையும் உள்ளடக்குகின்றன. «P(X=0)+P(X\\ge1)=1».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract the probability of missing every attempt from one.",
+        "ta": "எல்லா முயற்சிகளிலும் தவறும் நிகழ்தகவை ஒன்றிலிருந்து கழிக்கவும்.",
+        "math": [
+          "P(X\\ge1)=1-P(X=0)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Subtract the zero-count probability.",
+        "ta": "பூச்சிய எண்ணிக்கைக்கான நிகழ்தகவைக் கழிக்கவும்.",
+        "math": [
+          "1-(3/4)^{10}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q4": {
+    "diagram": null,
+    "planEn": "Under the independent test model, any specified three survivors and two failures have the same probability. There are ten ways to choose which three survive.",
+    "checkEn": "Check the number of choices for the success positions. «\\binom{5}{3}=10».",
+    "planTa": "சார்பற்ற சோதனை மாதிரியில் குறிப்பிட்ட மூன்று சாதனங்கள் தாங்கவும் மற்ற இரண்டு தாங்காமல் போகவும் உள்ள நிகழ்தகவு ஒரே மதிப்பு. தாங்கும் மூன்றைத் தேர்ந்தெடுக்க பத்து வழிகள் உள்ளன.",
+    "checkTa": "வெற்றிக்கான இடங்களைத் தேர்ந்தெடுக்கும் வழிகளின் எண்ணிக்கையைச் சரிபார்க்கவும். «\\binom{5}{3}=10».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Use three survival factors and two failure factors.",
+        "ta": "தாங்கும் மூன்று காரணிகளையும் தாங்காத இரு காரணிகளையும் பயன்படுத்துக.",
+        "math": [
+          "P(X=3)=\\binom53(3/4)^3(1/4)^2"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the binomial probability.",
+        "ta": "ஈருறுப்பு நிகழ்தகவைக் கணக்கிடுக.",
+        "math": [
+          "P(X=3)=\\dfrac{270}{1024}=\\dfrac{135}{512}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q3-i": {
+    "diagram": null,
+    "planEn": "A head is a success on each independent toss. Each trial contributes mean one half and variance one quarter, which add across the hundred tosses.",
+    "checkEn": "The variance is the mean times the failure probability. «50\\cdot \\dfrac{1}{2}=25».",
+    "planTa": "ஒவ்வொரு சார்பற்ற சுண்டலிலும் தலை விழுவது வெற்றி. ஒவ்வொரு முயற்சியின் சராசரி பாதி. பரவற்படி கால் பங்கு. நூறு முயற்சிகளுக்கும் அவற்றைக் கூட்டவும்.",
+    "checkTa": "பரவற்படி என்பது சராசரிக்கும் தோல்வி நிகழ்தகவுக்கும் உள்ள பெருக்கற்பலன். «50\\cdot \\dfrac{1}{2}=25».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute the number of tosses and the probability of a head.",
+        "ta": "நூறு முயற்சிகளையும் பாதி வெற்றி நிகழ்தகவையும் சராசரி, பரவற்படி சூத்திரங்களில் பிரதியிடுக.",
+        "math": [
+          "\\mu=np=100\\cdot\\dfrac12=50",
+          "\\sigma^2=np(1-p)=100\\cdot\\dfrac12\\cdot\\dfrac12=25"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the mean and variance.",
+        "ta": "சராசரியையும் பரவற்படியையும் எழுதுக.",
+        "math": [
+          "\\mu=50,\\quad\\sigma^2=25"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q3-ii": {
+    "diagram": null,
+    "planEn": "For a fair die each face is equally likely. Multiply the success probability by the number of independent rolls to get the mean. Multiply by the failure probability as well for the variance.",
+    "checkEn": "The variance is the mean times the failure probability. «40\\cdot \\dfrac{5}{6}=\\dfrac{100}{3}».",
+    "planTa": "சீரான பகடையில் எல்லா முகங்களுக்கும் சம நிகழ்தகவு. வெற்றி நிகழ்தகவைச் சார்பற்ற உருட்டல்களின் எண்ணிக்கையால் பெருக்கினால் சராசரி. தோல்வி நிகழ்தகவாலும் பெருக்கினால் பரவற்படி.",
+    "checkTa": "பரவற்படி என்பது சராசரிக்கும் தோல்வி நிகழ்தகவுக்கும் உள்ள பெருக்கற்பலன். «40\\cdot \\dfrac{5}{6}=\\dfrac{100}{3}».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Treat a four as success and substitute the parameters for 240 rolls.",
+        "ta": "நான்கு வருவதை வெற்றியாகக் கொண்டு இருநூற்று நாற்பது முயற்சிகளுக்கு சராசரி, பரவற்படி சூத்திரங்களில் பிரதியிடுக.",
+        "math": [
+          "\\mu=np=240\\cdot\\dfrac16=40",
+          "\\sigma^2=npq=240\\cdot\\dfrac16\\cdot\\dfrac56=\\dfrac{100}3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the mean and variance.",
+        "ta": "சராசரியையும் பரவற்படியையும் எழுதுக.",
+        "math": [
+          "\\mu=40,\\quad\\sigma^2=\\dfrac{100}3"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q7-i": {
+    "diagram": null,
+    "planEn": "The square of the given standard deviation is four. Dividing by the nonzero mean cancels np and identifies the failure probability. Then solve the mean equation for n.",
+    "checkEn": "The fitted model recovers the given mean and variance. «18\\cdot\\dfrac13=6,\\quad18\\cdot\\dfrac13\\cdot\\dfrac23=4».",
+    "planTa": "கொடுத்த திட்ட விலக்கத்தின் வர்க்கம் 4. பூச்சியமற்ற சராசரியால் வகுக்கும்போது np நீங்கித் தோல்வி நிகழ்தகவு கிடைக்கிறது. பிறகு சராசரிச் சமன்பாட்டிலிருந்து n-ஐக் காண்க.",
+    "checkTa": "கண்டறிந்த மாதிரி கொடுக்கப்பட்ட சராசரியையும் பரவற்படியையும் தருகிறது. «18\\cdot\\dfrac13=6,\\quad18\\cdot\\dfrac13\\cdot\\dfrac23=4».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Square the standard deviation and divide the variance by the mean.",
+        "ta": "திட்ட விலக்கத்தை வர்க்கப்படுத்தி, பரவற்படியைச் சராசரியால் வகுக்கவும்.",
+        "math": [
+          "np=6,\\quad np(1-p)=4",
+          "1-p=2/3,\\quad p=1/3,\\quad n=18"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Write the probability mass function on its support.",
+        "ta": "அதன் இடைவெளியில் நிகழ்தகவு நிறைச் சார்பை எழுதுக.",
+        "math": [
+          "f(x)=\\binom{18}x(1/3)^x(2/3)^{18-x}",
+          "x=0,1,\\ldots,18"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q7-ii": {
+    "diagram": null,
+    "planEn": "Three independent successes contribute three factors of one third. The other fifteen trials contribute factors of two thirds. Choose which three positions hold the successes.",
+    "checkEn": "There are eight hundred and sixteen choices for the three positions. «\\binom{18}3=816».",
+    "planTa": "மூன்று சார்பற்ற வெற்றிகளில் தலா மூன்றில் ஒரு பங்கு காரணியாக வருகிறது. மற்ற பதினைந்து முயற்சிகளில் தலா மூன்றில் இரு பங்கு காரணியாக வருகிறது. மூன்று வெற்றிகள் அமையும் இடங்களைத் தேர்ந்தெடுக்கவும்.",
+    "checkTa": "மூன்று இடங்களைத் தேர்வு செய்ய எண்ணூற்றுப் பதினாறு வழிகள் உள்ளன. «\\binom{18}3=816».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Substitute three successes in the fitted probability mass function.",
+        "ta": "கண்டறிந்த நிகழ்தகவு நிறைச் சார்பில் மூன்று வெற்றிகளைப் பிரதியிடுக.",
+        "math": [
+          "X\\sim B(18,1/3)"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Select the three success positions and evaluate the probability.",
+        "ta": "மூன்று வெற்றிகள் அமையும் இடங்களைத் தேர்ந்தெடுத்து நிகழ்தகவைக் கணக்கிடுக.",
+        "math": [
+          "P(X=3)=816(1/3)^3(2/3)^{15}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q7-iii": {
+    "diagram": null,
+    "planEn": "The probability of one success is nine times that of zero successes. There are eighteen possible positions, and replacing one failure by a success multiplies each pattern by the ratio one half.",
+    "checkEn": "Count the eighteen positions for a single success and multiply by the success-to-failure ratio. «P(X=1)=9P(X=0)».",
+    "planTa": "ஒரு வெற்றியின் நிகழ்தகவு பூச்சிய வெற்றிகளின் நிகழ்தகவின் ஒன்பது மடங்கு. பதினெட்டு இடங்கள் சாத்தியம். ஒரு தோல்வியை வெற்றியாக மாற்றினால் ஒவ்வொரு அமைப்பின் நிகழ்தகவும் பாதியால் பெருக்கப்படும்.",
+    "checkTa": "ஒரு வெற்றிக்கான பதினெட்டு இடங்களை எண்ணி வெற்றி, தோல்வி நிகழ்தகவுகளின் விகிதத்தால் பெருக்குக. «P(X=1)=9P(X=0)».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Subtract the masses at zero and one from one.",
+        "ta": "பூச்சியம், 1 ஆகிய மதிப்புகளின் நிறைகளை ஒன்றிலிருந்து கழிக்கவும்.",
+        "math": [
+          "\\begin{gathered}P(X\\ge2)\\\\=1-P(X=0)-P(X=1)\\end{gathered}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "Evaluate the upper tail by the complement.",
+        "ta": "நிரப்பு நிகழ்ச்சியைப் பயன்படுத்தி மேல் வால்பகுதி நிகழ்தகவைக் கணக்கிடுக.",
+        "math": [
+          "P(X\\ge2)=1-10(2/3)^{18}"
+        ]
+      }
+    ]
+  },
+  "g12-ch11-ex11.5-q8": {
+    "diagram": null,
+    "historical": {
+      "session": "March 2026",
+      "question": "38",
+      "marks": 3
+    },
+    "planEn": "The two binomial coefficients are equal. For a probability strictly between zero and one, cancel the two positive common factors and take the positive square root. This yields the distribution used by the answer key. Verify the original equation separately at the two parameter endpoints.",
+    "checkEn": "Substitute the interior probability into the original equation. «4P(X=4)=P(X=2)».",
+    "planTa": "இரண்டு ஈருறுப்புக் கெழுக்களும் சமம். நிகழ்தகவு பூச்சியத்திற்கும் ஒன்றுக்கும் இடையில் இருந்தால் பொதுவான நேர்மக் காரணிகளை நீக்கி நேர்ம வர்க்கமூலத்தை எடுக்கவும். விடைக்குறிப்பு இந்தப் பரவலைப் பயன்படுத்துகிறது. இரண்டு எல்லை மதிப்புகளையும் மூலச் சமன்பாட்டில் தனியாகச் சரிபார்க்கவும்.",
+    "checkTa": "உள் நிகழ்தகவை மூலச் சமன்பாட்டில் பிரதியிட்டுச் சரிபார்க்கவும். «4P(X=4)=P(X=2)».",
+    "steps": [
+      {
+        "m": 1,
+        "en": "Expand the two masses. Their binomial coefficients are equal.",
+        "ta": "இரு நிகழ்தகவு நிறைகளையும் விரிவுபடுத்துக. அவற்றின் ஈருறுப்புக் கெழுக்கள் சமம்.",
+        "math": [
+          "4p^4(1-p)^2=p^2(1-p)^4"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "For an interior probability, cancel the positive powers and solve.",
+        "ta": "உள் நிகழ்தகவுக்கு நேர்ம அடுக்குக் காரணிகளை நீக்கித் தீர்க்கவும்.",
+        "math": [
+          "2p=1-p\\implies p=1/3"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "State the textbook distribution and its moments. Then check the endpoint models.",
+        "ta": "பாடநூல் பரவலையும் சராசரி, திட்ட விலக்கத்தையும் எழுதுக. பின் எல்லை மாதிரிகளைச் சரிபார்க்கவும்.",
+        "math": [
+          "p=\\dfrac13:\\quad X\\sim B(6,1/3)",
+          "\\mu=2,\\quad \\sigma=\\dfrac2{\\sqrt3}",
+          "\\begin{array}{c|ccc}p&X&\\mu&\\sigma\\\\\\hline 0&0&0&0\\\\1&6&6&0\\end{array}"
         ]
       }
     ]

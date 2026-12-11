@@ -171,8 +171,7 @@
             "\\dfrac{dy}{dx}-x\\sqrt{25-x^2}=0"
           ]
         }
-      ],
-      "sourceDiscrepancy": "The Tamil key prints 3y−(25−x²)^(3/2)=3C. Its derivative has the opposite sign from the ODE. The English key and direct integration give y=C−(25−x²)^(3/2)/3."
+      ]
     },
     "4-viii": {
       "enPage": 162,
