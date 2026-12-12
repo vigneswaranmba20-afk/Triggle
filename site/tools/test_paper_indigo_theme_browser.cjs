@@ -30,7 +30,7 @@ async function visit(page,url){
  const zenHeader=(await page.locator('body.chapter-overview-active').count())>0;
  assert.equal(browseInk,zenHeader?'rgb(31, 41, 35)':graphite,'Exercises control has dark text in classic and Zen headers');
  assert.equal(await page.locator('.appbar .basics-link').evaluate(el=>getComputedStyle(el).backgroundColor),white,'Home button is white');
- assert.equal(await page.locator('.appbar .lang-switch').evaluate(el=>getComputedStyle(el).backgroundColor),tint,'Language toggle has the warm neutral background');
+ assert.equal(await page.locator('.appbar .lang-switch').evaluate(el=>getComputedStyle(el).backgroundColor),zenHeader?'rgb(243, 241, 237)':tint,'Language toggle has the approved warm neutral background');
  assert.equal(await page.locator('.appbar .lang-switch button.active').evaluate(el=>getComputedStyle(el).backgroundColor),white,'Selected language has a white background');
 
  const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
@@ -74,7 +74,7 @@ async function main(){
    await visit(p,base+'?class=10&question=c10-1-ex1-1-q1-i');
    await p.locator('.lesson-card').waitFor({state:'visible'});
    assert.equal(await p.locator('.lesson-card').evaluate(el=>getComputedStyle(el).backgroundColor),white,'Class 10 exercise uses a white surface');
-   assert.equal(await p.locator('#next').evaluate(el=>getComputedStyle(el).backgroundColor),burgundy,'Exercise Next uses the shared navigation accent');
+   assert.equal(await p.locator('#next').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(55, 78, 60)','Zen exercise Next uses the shared forest navigation accent');
    assert(await p.locator('#questionText').innerText(),'Original mathematical question preserved');
    assert.deepEqual(errors,[],'No JS page exceptions at '+width+'px');
    await ctx.close();
