@@ -191,6 +191,9 @@ def main(url, screenshots, live_media):
                 for video in media:
                     page.evaluate("(route)=>location.hash=route", video["lessonRoute"])
                     target = page.locator(f'[data-lesson="{video["id"]}"]')
+                    expect(target).to_have_count(1)
+                    if video["id"].startswith("b01-"):
+                        expect(page.locator("[data-lesson]")).to_have_count(1)
                     if not target.is_visible():
                         page.locator(".prism-summary").click()
                     target.click()

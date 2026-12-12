@@ -1149,7 +1149,7 @@ function labs(index){
 
   const s=Labs[index];
   root.append(conceptHeading(1,'lab-'+index,s.title[lang],s.subtitle[lang]));
-  window.PrismLessons?.mount(root,'lab-'+index,lang);
+  window.PrismLessons?.mount(root,'lab-'+index,lang,window.PrismFusionMedia?.['lab-'+index]);
 
   const brief=el('section','','card concept-brief');
   const briefGrid=el('div','','concept-brief-grid');

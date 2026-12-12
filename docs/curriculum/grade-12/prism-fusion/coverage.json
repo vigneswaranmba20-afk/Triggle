@@ -583,7 +583,7 @@
       "objective": "Count real intersections by substitution",
       "prerequisite": "Polynomial arithmetic and the factor theorem",
       "examSkill": "Count real intersections by substitution",
-      "videoIds": [],
+      "videoIds": ["b01-02"],
       "diagram": "static reasoning or worked derivation",
       "remaining": [
         "Independent Tamil editorial review",
