@@ -2,14 +2,7 @@
    over the chapter-specific !important rules without changing other routes. */
 @layer textbook {
 .zen-reader {
-  --text-primary:#181b20;
-  --text-explanation:#404650;
-  --text-secondary:#525b62;
-  --text-navigation:#6e2933;
-  --text-correct:#166353;
-  --bond-border:#d7d4cc;
-  --bond-tint:#f3f0e9;
-  --paper:#f7f6f2;
+  --paper:var(--surface-page);
   --inset:clamp(.72rem,2.3vw,1.05rem);
   --copy:.95rem;
   --leading:1.64;
