@@ -56,6 +56,34 @@ def authored_formulas(value):
     return {re.sub(r'\s+', '', tex) for tex in found}
 
 
+@functools.lru_cache(maxsize=1)
+def single_line_matrix_cases():
+    """Read the two complete expressions from Python authoring, not JS layouts.
+
+    These exact route/expression pairs may scroll on a narrow screen so that
+    ordinary matrix entries keep one physical line. Other equations retain
+    their existing no-scrolling requirement.
+    """
+    from edition2025.ch1_examples import records
+
+    locations = {
+        'g12-ch1-example-1.11': (1, 2),
+        'g12-ch1-example-1.12': (0, 3),
+    }
+    cases = {}
+    for record in records():
+        if record['id'] not in locations:
+            continue
+        step, size = locations[record['id']]
+        source = record['quick'][step]['math'][0]
+        body = source.split(r'\begin{bmatrix}', 1)[1].split(r'\end{bmatrix}', 1)[0]
+        rows = [row.split('&') for row in body.split(r'\\')]
+        assert len(rows) == size and all(len(row) == size for row in rows), record['id']
+        cases[record['id']] = {'source': source, 'rows': size, 'columns': size}
+    assert set(cases) == set(locations), 'Missing authored matrix regression cases'
+    return cases
+
+
 MATRIX_GEOMETRY = r'''() => {
   const ctx = document.createElement('canvas').getContext('2d');
   const box = rect => ({left:rect.left,right:rect.right,top:rect.top,bottom:rect.bottom});
@@ -83,13 +111,23 @@ MATRIX_GEOMETRY = r'''() => {
         top:baseline-metrics.actualBoundingBoxAscent,
         bottom:baseline+metrics.actualBoundingBoxDescent
       } : box(rect);
-      result.push({...ink,size:parseFloat(style.fontSize),script:!!parent.closest('.msupsub')});
+      result.push({...ink,baseline,size:parseFloat(style.fontSize),script:!!parent.closest('.msupsub')});
     }
     for(const svg of element.querySelectorAll('svg')) {
       const rect=svg.getBoundingClientRect();
       if(rect.width&&rect.height)result.push({...box(rect),size:null,script:false});
     }
     return result;
+  }
+  function textLines(ink,fontSize) {
+    // Ignore superscripts/subscripts; all remaining glyphs of an ordinary
+    // entry must share one baseline. Measure painted text, not TeX commands
+    // or the number of outer table rows (which hid the four-line regression).
+    const baselines=ink.filter(g=>g.size&&!g.script&&Number.isFinite(g.baseline))
+      .map(g=>g.baseline).sort((a,b)=>a-b),lines=[];
+    for(const baseline of baselines)
+      if(!lines.length||baseline-lines[lines.length-1]>fontSize*.2)lines.push(baseline);
+    return lines.length;
   }
   const matrices=[],scrolling=[],annotations=[];
   for(const formula of document.querySelectorAll('main .formula, main .formula-inline')) {
@@ -100,6 +138,7 @@ MATRIX_GEOMETRY = r'''() => {
       scrolling.push({source:annotation,overflow:getComputedStyle(formula).overflowX,
         tabIndex:formula.tabIndex,role:formula.getAttribute('role'),label:formula.getAttribute('aria-label')});
     }
+    let matrixIndex=0;
     for(const table of formula.querySelectorAll('.katex-html .mtable')) {
       // A bracketed matrix is a table directly between an opening and closing
       // delimiter. Nested gathered cells and outer derivations are not matrices.
@@ -133,7 +172,9 @@ MATRIX_GEOMETRY = r'''() => {
       }
       const clipTop=clipping.length?Math.max(...clipping.map(r=>r.top)):-Infinity;
       const clipBottom=clipping.length?Math.min(...clipping.map(r=>r.bottom)):Infinity;
-      matrices.push({source:annotation,rows:rows.length,fontSize,
+      matrices.push({source:annotation,index:matrixIndex++,rows:rows.length,columns:columns.length,fontSize,
+        cellLines:cells.map(column=>column.map(cell=>textLines(glyphs(cell),fontSize))),
+        physicalRows:textLines(cells.flatMap(column=>column.flatMap(cell=>glyphs(cell))),fontSize),
         rowGaps:rows.slice(1).map((row,i)=>(row.top-rows[i].bottom)/fontSize),
         nestedMinimum:nestedSizes.length?Math.min(...nestedSizes):null,
         bracketed:!!left&&!!right,
@@ -179,6 +220,81 @@ def assert_geometry(result, label, sources):
     for formula in result['scrolling']:
         assert formula['overflow'] in ('auto', 'scroll'), f'{label}: uncontained wide formula'
         assert formula['tabIndex'] == 0 and formula['role'] == 'region' and formula['label'], f'{label}: inaccessible equation scrolling'
+
+
+def assert_single_line_matrix(result, route, label):
+    """The reported 2×2 and 3×3 matrices must look like two and three rows."""
+    case = single_line_matrix_cases().get(route)
+    if case is None:
+        return
+    matrices = [matrix for matrix in result['matrices']
+                if matrix['source'] == case['source'] and matrix['index'] == 0]
+    assert matrices, f'{label}: original matrix expression is missing'
+    for matrix in matrices:
+        assert (matrix['rows'], matrix['columns']) == (case['rows'], case['columns']), (
+            label, 'matrix dimensions changed', matrix)
+        assert matrix['physicalRows'] == case['rows'], (
+            label, 'matrix appears to have extra rows', matrix['physicalRows'], case['rows'])
+        assert all(lines == 1 for column in matrix['cellLines'] for lines in column), (
+            label, 'an ordinary matrix entry wraps across physical lines', matrix['cellLines'])
+
+
+def assert_scoped_matrix_scrolling(page, route, label, selector='main .formula:visible, main .formula-inline:visible'):
+    """Allow only the two exact authored matrices, with reachable final columns."""
+    case = single_line_matrix_cases().get(route)
+    formulas = page.locator(selector)
+    states = formulas.evaluate_all('''nodes => nodes.map(n => ({
+      source:n.querySelector('annotation[encoding="application/x-tex"]')?.textContent,
+      scrollWidth:n.scrollWidth,clientWidth:n.clientWidth,
+      overflow:getComputedStyle(n).overflowX,overscroll:getComputedStyle(n).overscrollBehaviorX,
+      tabIndex:n.tabIndex,role:n.getAttribute('role'),label:n.getAttribute('aria-label'),
+      left:n.getBoundingClientRect().left,right:n.getBoundingClientRect().right
+    }))''')
+    width = page.viewport_size['width']
+    for index, state in enumerate(states):
+        if state['scrollWidth'] <= state['clientWidth'] + 1:
+            continue
+        assert case is not None and state['source'] == case['source'], (
+            label, 'unexpected scrolling formula', state['source'])
+        assert width <= 360, (label, 'matrix should fit without scrolling on this wider screen')
+        assert state['overflow'] in ('auto', 'scroll') and state['overscroll'] == 'contain', (
+            label, 'matrix scrolling is not contained', state)
+        assert state['tabIndex'] == 0 and state['role'] == 'region' and state['label'], (
+            label, 'matrix scrolling is not labelled and keyboard focusable', state)
+        assert state['left'] >= -1 and state['right'] <= width + 1, (
+            label, 'scrollable matrix extends outside the viewport', state)
+        formula = formulas.nth(index)
+        formula.evaluate('n => {n.scrollLeft=0}')
+        formula.focus()
+        formula.press('ArrowRight')
+        page.wait_for_function('n => n.scrollLeft > 0', arg=formula.element_handle())
+        # Repeated real arrow keys reach the end; assigning scrollLeft to the
+        # maximum would fail to exercise keyboard accessibility.
+        for _ in range(int((state['scrollWidth'] - state['clientWidth']) / 20) + 3):
+            formula.press('ArrowRight')
+        page.wait_for_function('n => n.scrollWidth-n.clientWidth-n.scrollLeft <= 1',
+                               arg=formula.element_handle())
+        reached = formula.evaluate('''n => {
+          for(const table of n.querySelectorAll('.katex-html .mtable')) {
+            let group=table.parentElement;
+            while(group&&!group.classList.contains('minner')&&!group.classList.contains('mtable'))
+              group=group.parentElement;
+            if(!group?.classList.contains('minner'))continue;
+            const closing=[...group.children].find(e=>e.classList.contains('mclose'));
+            const columns=[...table.children].filter(e=>/^col-align-/.test(e.className));
+            if(!closing||!columns.length)continue;
+            const host=n.getBoundingClientRect(),column=columns.at(-1).getBoundingClientRect();
+            const bracket=closing.getBoundingClientRect(),left=host.left+n.clientLeft,right=left+n.clientWidth;
+            return {columnVisible:column.left>=left-1&&column.right<=right+1,
+              bracketVisible:bracket.left>=left-1&&bracket.right<=right+1,
+              documentWidth:document.documentElement.scrollWidth};
+          }
+          return null;
+        }''')
+        assert reached and reached['columnVisible'] and reached['bracketVisible'], (
+            label, 'last matrix column or closing bracket cannot be reached with the keyboard', reached)
+        assert reached['documentWidth'] <= width + 1, (label, 'scrolling caused page overflow')
+        formula.evaluate('n => {n.scrollLeft=0}')
 
 
 def check_wide_matrix(page):
@@ -273,8 +389,10 @@ def run(build, screenshots=None):
                             expect(page.locator('.vp-panel')).to_have_attribute('data-mode', mode)
                             settled(page)
                             result = page.evaluate(MATRIX_GEOMETRY)
-                            assert_geometry(result, f'{route}/{lang}/{mode}/{width}px', sources[route])
-                            assert not result['scrolling'], f'{route}/{lang}/{mode}/{width}px: regression formulas must fit without scrolling'
+                            label = f'{route}/{lang}/{mode}/{width}px'
+                            assert_geometry(result, label, sources[route])
+                            assert_single_line_matrix(result, route, label)
+                            assert_scoped_matrix_scrolling(page, route, label)
                             measured += len(result['matrices'])
                             if screenshots and width == 390 and lang == 'en' and mode == 'exam':
                                 destination = Path(screenshots)
@@ -291,7 +409,7 @@ def run(build, screenshots=None):
         server.shutdown()
         server.server_close()
     assert not errors, errors
-    print(f'PASS Chapter 1 matrix spacing: {measured} matrices; {len(ROUTES)} routes × 4 widths × EN/TA × Exam/Detailed; source annotations, brackets, row clearance, scrolling, immediate 200% text enlargement and Chapter 2 isolation.', flush=True)
+    print(f'PASS Chapter 1 matrix spacing: {measured} matrices; {len(ROUTES)} routes × 4 widths × EN/TA × Exam/Detailed; source annotations, brackets, row clearance, physical row counts, exact-formula keyboard scrolling, immediate 200% text enlargement and Chapter 2 isolation.', flush=True)
 
 
 if __name__ == '__main__':
