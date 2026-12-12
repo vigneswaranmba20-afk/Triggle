@@ -50,11 +50,13 @@ function answerKeyFor(paper, lang) {
 async function checkAnswerKey(scope, paper, lang) {
   const entry = answerKeyFor(paper, lang);
   const key = scope.locator('a[data-answer-key]');
-  const guide = scope.locator('a[data-answer-key-guide]');
-  const note = scope.locator('[data-answer-key-note]');
   assert.equal(await key.count(), Number(Boolean(entry)), `${paper.id} ${lang}: answer-key availability`);
-  assert.equal(await guide.count(), Number(Boolean(entry?.numberingGuide)), `${paper.id} ${lang}: guide availability`);
-  assert.equal(await note.count(), Number(Boolean(entry?.numberingGuide)), `${paper.id} ${lang}: numbering note availability`);
+  assert.equal(await scope.locator('[data-answer-key-guide], [data-answer-key-note], .ep-key-help, .ep-key-note').count(), 0,
+    `${paper.id} ${lang}: no booklet guide or explanatory block`);
+  assert.equal(await scope.locator('a[href*="g12-2026-mar-booklet-m.pdf"]').count(), 0,
+    `${paper.id} ${lang}: archived guide is not linked`);
+  assert.doesNotMatch(await scope.innerText(), /Booklet M guide|Independent numbering guide|M வகை எண் வழிகாட்டி|தனியாகத் தயாரிக்கப்பட்ட வழிகாட்டி/,
+    `${paper.id} ${lang}: removed guide copy must not appear`);
   if (!entry) return;
   assert.equal(await key.getAttribute('href'), entry.url, `${paper.id} ${lang}: matching source PDF`);
   assert.equal(await key.isVisible(), true, `${paper.id} ${lang}: answer-key link is visible`);
@@ -68,20 +70,15 @@ async function checkAnswerKey(scope, paper, lang) {
     assert.doesNotMatch(await key.innerText(), /Official|அதிகாரப்பூர்வம்/, `${paper.id}: mirror is not presented as government-hosted`);
     assert.match(await key.locator('.ep-card-key-meta').innerText(), lang === 'ta' ? /இணையக் காப்பக நகல்/ : /Mirror copy/);
   }
-  if (entry.numberingGuide) {
-    assert.equal(await guide.getAttribute('href'), entry.numberingGuide.url);
-    assert.equal(await guide.getAttribute('target'), '_blank');
-    assert.equal(await guide.getAttribute('download'), null, 'Guide must not replace the question-paper download');
-    assert.equal(await guide.locator('.ep-card-key-label').innerText(),
-      lang === 'ta' ? 'M வகை எண் வழிகாட்டி (ஆங்கிலம்)' : 'Booklet M guide (English)');
-    assert.equal(await guide.locator('.ep-card-key-meta').innerText(),
-      lang === 'ta' ? 'தனியாகத் தயாரிக்கப்பட்ட வழிகாட்டி' : 'Independent numbering guide');
-    assert.equal(await note.innerText(), entry.numberingGuide.note[lang]);
-    assert.equal(await key.getAttribute('aria-describedby'), await note.getAttribute('id'),
-      `${paper.id} ${lang}: the source key describes its numbering caveat accessibly`);
-    assert.equal(await guide.isVisible(), true);
-    assert.equal(await note.isVisible(), true);
-  }
+  const sourceLabel = entry.sourceType === 'public-mirror'
+    ? `${entry.publisher} · ${lang === 'ta' ? 'இணையக் காப்பக நகல்' : 'Mirror copy'}`
+    : entry.official ? `${lang === 'ta' ? 'அதிகாரப்பூர்வம்' : 'Official'} · ${entry.publisher}` : entry.publisher;
+  const meta = entry.bookletCodes
+    ? `${sourceLabel} · ${lang === 'ta' ? 'குறியீடுகள்' : 'Codes'} ${entry.bookletCodes.join('/')}` : sourceLabel;
+  assert.equal(await key.locator('.ep-card-key-meta').innerText(), meta,
+    `${paper.id} ${lang}: compact source and booklet-code attribution`);
+  assert((await key.getAttribute('aria-label')).includes(meta), `${paper.id} ${lang}: accessible source attribution`);
+  assert.equal(await key.getAttribute('aria-describedby'), null, `${paper.id} ${lang}: no removed guide description`);
 }
 
 async function checkPublic(base, browser) {
@@ -119,8 +116,8 @@ async function checkPublic(base, browser) {
     publicManifest.papers.map(paper => paper.year));
   assert.deepEqual(loaded, ['/exam-papers/g12/manifest.json'], 'Do not load paper or chapter packs on the landing page');
   const g12WithKeys = publicManifest.papers.filter(paper => paper.answerKey);
-  assert.equal(await page.locator('.ep-card a:not([download]):not([data-answer-key]):not([data-answer-key-guide])').count(), 0,
-    'Only PDF downloads, verified answer-key sources and independent numbering guides appear on paper cards');
+  assert.equal(await page.locator('.ep-card a:not([download]):not([data-answer-key])').count(), 0,
+    'Only PDF downloads and verified answer-key sources appear on paper cards');
   assert.equal(await page.locator('.ep-card a[data-answer-key]').count(), g12WithKeys.length,
     'Verified answer keys appear only on papers with verified sources');
   assert.deepEqual(await page.locator('.ep-card a[data-answer-key]').evaluateAll(links => links.map(link => link.href)),
@@ -228,7 +225,7 @@ async function checkPublic(base, browser) {
   await page.goto(route(base, { lang: 'ta' }));
   await page.locator('.ep-card').first().waitFor();
   assert.equal(await page.getByRole('link', { name: 'கடைசியாகப் பார்த்த வினாவைத் தொடரவும்' }).count(), 0);
-  assert.equal(await page.locator('.ep-card a:not([download]):not([data-answer-key]):not([data-answer-key-guide])').count(), 0);
+  assert.equal(await page.locator('.ep-card a:not([download]):not([data-answer-key])').count(), 0);
   assert.deepEqual(await page.locator('.ep-card a[data-answer-key]').evaluateAll(links => links.map(link => link.href)),
     g12WithKeys.map(paper => answerKeyFor(paper, 'ta').url));
   assert.equal(await page.locator('.ep-card > :not(h2, .ep-card-actions)').count(), 0);

@@ -124,16 +124,7 @@
           "sourceUrl": "https://www.padasalai.net/2026/04/12th-Public-Exam-March-2026-Official-Answer-Keys-Download.html",
           "sha256": "c358a5d0941d2d8407ae84891a0055964543bae3fc095b65be2f830860c410b8",
           "pageCount": 8,
-          "numberingGuide": {
-            "url": "./guides/g12-2026-mar-booklet-m.pdf",
-            "independent": true,
-            "language": "en",
-            "booklet": "M",
-            "note": {
-              "en": "For questions 1–20, use the booklet M numbering guide. Questions 21–47 match directly.",
-              "ta": "1–20 வினாக்களுக்கு M வகை வினாத்தாளின் எண் வழிகாட்டியைப் பயன்படுத்தவும். 21–47 வினாக்களின் எண்கள் நேரடியாகப் பொருந்தும்."
-            }
-          }
+          "bookletCodes": ["A", "B"]
         },
         "ta": {
           "official": true,
@@ -146,16 +137,7 @@
           "sourceUrl": "https://www.padasalai.net/2026/04/12th-Public-Exam-March-2026-Official-Answer-Keys-Download.html",
           "sha256": "003e39e972f4affe1e2b277d94ba2c44d31f9fadd83a67d73172ec12feaf4dbd",
           "pageCount": 8,
-          "numberingGuide": {
-            "url": "./guides/g12-2026-mar-booklet-m.pdf",
-            "independent": true,
-            "language": "en",
-            "booklet": "M",
-            "note": {
-              "en": "For questions 1–20, use the booklet M numbering guide. Questions 21–47 match directly.",
-              "ta": "1–20 வினாக்களுக்கு M வகை வினாத்தாளின் எண் வழிகாட்டியைப் பயன்படுத்தவும். 21–47 வினாக்களின் எண்கள் நேரடியாகப் பொருந்தும்."
-            }
-          }
+          "bookletCodes": ["A", "B"]
         }
       }
     },

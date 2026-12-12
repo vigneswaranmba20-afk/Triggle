@@ -95,17 +95,14 @@ function validateManifest(manifestPath, baseDir, expectedGrade, expectedYears) {
           assert.match(entry.sha256, /^[a-f0-9]{64}$/, `Retrieved PDF checksum required for ${p.id} (${medium})`);
           assert(Number.isInteger(entry.pageCount) && entry.pageCount > 0, `PDF page count required for ${p.id} (${medium})`);
         }
-        if (entry.numberingGuide) {
-          const guide = entry.numberingGuide;
-          assert.match(guide.url, /^\.\/guides\/[a-z0-9-]+\.pdf$/, `Local guide PDF required for ${p.id} (${medium})`);
-          assert.equal(guide.independent, true, `Numbering guide must be marked independent for ${p.id} (${medium})`);
-          assert(['en', 'ta'].includes(guide.language), `Guide language required for ${p.id} (${medium})`);
-          assert(typeof guide.booklet === 'string' && guide.booklet.trim(), `Guide booklet required for ${p.id} (${medium})`);
-          assert(typeof guide.note?.en === 'string' && guide.note.en.trim(), `English numbering note required for ${p.id} (${medium})`);
-          assert(/[\u0b80-\u0bff]/u.test(guide.note?.ta || ''), `Tamil numbering note required for ${p.id} (${medium})`);
-          const guidePath = path.resolve(G10_DIR, guide.url);
-          assert(fs.existsSync(guidePath), `Missing public guide PDF: ${guidePath}`);
-          assert.equal(fs.readFileSync(guidePath).subarray(0, 5).toString('ascii'), '%PDF-', `Invalid guide PDF for ${p.id} (${medium})`);
+        assert.equal(entry.numberingGuide, undefined, `Student-facing numbering guide removed for ${p.id} (${medium})`);
+        if (entry.bookletCodes !== undefined) {
+          assert(Array.isArray(entry.bookletCodes) && entry.bookletCodes.length > 0,
+            `Nonempty booklet code list required for ${p.id} (${medium})`);
+          assert(entry.bookletCodes.every(code => typeof code === 'string' && /^[A-Z]+$/.test(code)),
+            `Booklet codes must be uppercase source identifiers for ${p.id} (${medium})`);
+          assert.equal(new Set(entry.bookletCodes).size, entry.bookletCodes.length,
+            `Booklet codes must be unique for ${p.id} (${medium})`);
         }
       }
     }
@@ -133,9 +130,14 @@ const recoveredMarch = publicG12.papers.find(p => p.id === 'tn-dge-g12-2026-mar-
 assert.deepEqual(Object.keys(recoveredMarch.answerKey).sort(), ['en', 'ta']);
 for (const medium of ['en', 'ta']) {
   assert.equal(recoveredMarch.answerKey[medium].sourceType, 'public-mirror');
-  assert.equal(recoveredMarch.answerKey[medium].numberingGuide.booklet, 'M');
-  assert.equal(recoveredMarch.answerKey[medium].numberingGuide.url, './guides/g12-2026-mar-booklet-m.pdf');
+  assert.deepEqual(recoveredMarch.answerKey[medium].bookletCodes, ['A', 'B'],
+    'March marking schemes retain their original A/B source ordering');
 }
+assert.equal(fs.existsSync(path.join(G10_DIR, 'guides/g12-2026-mar-booklet-m.pdf')), false,
+  'The independent booklet M guide must not ship in the student release');
+const archivedGuide = path.join(REPO, 'docs/exam-intelligence/answer-keys/march-2026-booklet-m-reference.pdf');
+assert.equal(sha256(archivedGuide), '54d80be4f7527764d7cf3a2f742ee3b8f4e0731a4bb3a0fd2782de23f2482b7e',
+  'Preserve the independent guide unchanged in the provenance archive');
 const recoveredJuly = publicG12.papers.find(p => p.id === 'tn-dge-g12-2024-jul-supp-maths');
 assert.deepEqual(Object.keys(recoveredJuly.answerKey), ['ta'], 'July 2024 must not invent an English-medium key');
 assert.equal(recoveredJuly.answerKey.ta.sourceType, 'public-mirror');
