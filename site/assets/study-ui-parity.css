@@ -442,3 +442,20 @@ body.textbook-reader #lessonCard .figure-button {
   body.chapter-overview-active .brand-mobile b,
   body.textbook-reader .brand-mobile b {display:none;}
 }
+
+
+/* Grade 12-inspired example tiles: no competing explanation text on phone.
+ * The complete example title remains in the button's accessible name and
+ * is shown inside the destination question after selecting the tile. */
+@media(max-width:600px) {
+  body.chapter-overview-active #chapterOverview .hub-example-card {
+    min-height:100px;
+    grid-template-rows:auto auto;
+  }
+  body.chapter-overview-active #chapterOverview .hub-example-card .hub-question-title {
+    display:none;
+  }
+  body.chapter-overview-active #chapterOverview .hub-example-section-heading {
+    gap:5px 10px;
+  }
+}
