@@ -161,6 +161,8 @@ def check_fullscreen(page, figure, screenshot=None, history_check=False):
 def check_route(page, row, item, language, width, screenshots=None, *, representative=False, offline=False):
     from playwright.sync_api import expect
     from test_ch3_browser import assert_socrates_paragraph
+    from test_matrix_spacing import (MATRIX_GEOMETRY, assert_scoped_matrix_scrolling,
+                                     assert_single_line_matrix, single_line_matrix_cases)
 
     rid = row["id"]
     page.evaluate("(id) => location.hash = id", rid)
@@ -250,9 +252,12 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
                 check_fullscreen(page, figure, screenshots / f"{name}-fullscreen.png" if modal_shot else None,
                                  history_check=rid == "g12-ch6-example-6.11" and mode == "exam")
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (rid, language, width, mode)
-        overflow = page.locator(".formula:visible").evaluate_all(
-            "nodes=>nodes.filter(e=>e.scrollWidth>e.clientWidth+1).map(e=>e.textContent)")
-        assert not overflow, (rid, language, width, mode, overflow)
+        label = f"{rid}/{language}/{mode}/{width}px"
+        if rid in single_line_matrix_cases():
+            assert_single_line_matrix(page.evaluate(MATRIX_GEOMETRY), rid, label)
+        # The only allowed wide equations are the two source-exact Chapter 1
+        # matrices whose ordinary entries must remain on a single line.
+        assert_scoped_matrix_scrolling(page, rid, label, selector=".formula:visible")
     # Repeatedly changing language must not reset the selected study mode.
     page.locator("#language").tap()
     if held:
