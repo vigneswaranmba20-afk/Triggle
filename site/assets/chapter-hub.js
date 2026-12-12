@@ -740,13 +740,14 @@
       return !(stage.activity?.options&&stage.check)&&Array.isArray(choices)&&choices.length>0;
     });
     const exampleItems=showWorkedExamples?(orderedExamples?.length?orderedExamples:sets.examples):[];
-    const counts={concepts:stages.length,examples:exampleItems.length,exercises:sets.exercises.length,quizzes:inlineChecks||matrixConcepts?0:quizStages.length,activities:activityEntries.length};
+    const pool=grade===9 ? (orderedExercises||sets.exercises).map(q=>window.TriggleG9Test.question(q,lang)).filter(Boolean) : [];
+    const counts={concepts:stages.length,examples:exampleItems.length,exercises:sets.exercises.length,quizzes:grade===9?pool.length:inlineChecks||matrixConcepts?0:quizStages.length,activities:activityEntries.length};
     const symbols={concepts:'concept',examples:'solution',exercises:'exercises',quizzes:'check',activities:'explore'};
     const available={concepts:stages.length>0,examples:showWorkedExamples&&counts.examples>0,exercises:counts.exercises>0,quizzes:counts.quizzes>0,activities:counts.activities>0};
     const practice=sharedLayout?(ta?'பலவுள் தெரிவுப் பயிற்சி':'MCQ Practice'):t.quizzes;
     const labelFor=kind=>({concepts:t.concepts,examples:t.examples,exercises:t.exercises,quizzes:practice,activities:t.activities})[kind];
     const countFor=kind=>available[kind]?
-      counts[kind]+' '+(kind==='concepts'?t.available:kind==='examples'?t.worked:kind==='quizzes'?t.checks:t.questions):t.soon;
+      counts[kind]+' '+(kind==='concepts'?t.available:kind==='examples'?t.worked:kind==='quizzes'&&grade!==9?t.checks:t.questions):t.soon;
     const chapterNumber=(ta?'அத்தியாயம் ':'Chapter ')+chapter.number;
     const classLabel=ta?grade+' ஆம் வகுப்பு':'Class '+grade;
     const exerciseItems=orderedExercises?.length?orderedExercises:sets.exercises;
@@ -842,7 +843,7 @@
       menu.setAttribute('aria-label',t.navigation);
       const grid=document.createElement('div');grid.className='hub-section-grid';
       const cards=sharedLayout
-        ?(showWorkedExamples?['concepts','examples'].filter(kind=>available[kind]):['concepts','quizzes'].filter(kind=>available[kind]))
+        ?(showWorkedExamples?(grade===9?['concepts','examples','quizzes']:['concepts','examples']).filter(kind=>available[kind]):['concepts','quizzes'].filter(kind=>available[kind]))
         :kinds;
       cards.forEach(kind=>grid.append(makeSectionCard(kind)));
       if(cards.length){menu.append(grid);root.append(menu);}
@@ -855,7 +856,7 @@
           exerciseHeading.textContent=t.exercises+' · '+count;
           root.append(exerciseHeading,index);
         }
-        if(showWorkedExamples&&available.quizzes){
+        if(grade!==9&&showWorkedExamples&&available.quizzes){
           const practiceMenu=document.createElement('nav');practiceMenu.className='hub-section-menu';
           practiceMenu.setAttribute('aria-label',practice);
           const practiceGrid=document.createElement('div');practiceGrid.className='hub-section-grid';
@@ -952,6 +953,11 @@
       else info(t.noneExercises);
     }
     if(section==='quizzes'){
+      if(grade===9){
+        window.TriggleG9Test.mount(panel,pool,lang,chapter,()=>onSection(null));
+        if(!inlineChecks&&quizStages.length)info(t.quizIntro);
+        else return;
+      }
       if(!quizStages.length||inlineChecks){
         info(t.noQuiz);
       }else{

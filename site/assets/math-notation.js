@@ -150,13 +150,61 @@
     for(let i=tokens.length-1;i>=0;i--) s=s.replace('\uE000N'+i+'\uE001',tokens[i]);
     return s;
   }
+  // Re-typeset only overflowing displays, from their own authored TeX.
+  // Keep the original MathML tree (including its full source annotation).
+  function reflowGrade9(el) {
+    if(el.dataset.reflow || !el.closest('body.g9-math-first #lessonCard, .g9-test')) return;
+    const source=el.querySelector('annotation[encoding="application/x-tex"]')?.textContent;
+    const layer=el.querySelector('.katex-html');
+    if(!source || !layer || /\\begin\{(?!(?:aligned|gathered)\})/.test(source))return;
+    const aligned=source.match(/^\s*\\begin\{(?:aligned|gathered)\}([\s\S]+)\\end\{(?:aligned|gathered)\}\s*$/);
+    const lines=aligned ? aligned[1].split(/\\\\(?:\[[^\]]*\])?/).flatMap(row=>{
+      const cells=row.split('&'), pairs=[];
+      for(let i=0;i<cells.length;i+=2)pairs.push(cells.slice(i,i+2).join(' '));
+      return pairs;
+    }) : [source];
+    const result=document.createDocumentFragment();
+    for(let line of lines) {
+      if(!line.trim())continue;
+      // The surrounding final-answer card supplies the frame. Delimiter
+      // sizing can be dropped for lists without altering the delimiters.
+      if(/^\\boxed\{[^]*\}$/.test(line)&&!line.slice(1).includes('\\boxed'))line=line.slice(7,-1);
+      const rule=/^\s*\\hline/.test(line);
+      line=line.replace(/^\s*\\hline/,'')
+        .replace(/(\d{6})(?=\d{6,})/g,'$1\\allowbreak ')
+        .replace(/\\(?:left|right)\./g,'')
+        .replace(/\),(?=\()/g,'),\\allowbreak ')
+        .replace(/\)(?=\(|\\tan|\\left\()/g,')\\allowbreak ')
+        .replace(/,(?=\d+(?:,|\\\}))/g,',\\allowbreak ')
+        .replace('21+30+22+16+24+28+18+17','\\substack{21+30+22+16\\\\{}+24+28+18+17}')
+        .replace(/\\dfrac(?=\{\\cos .*\\operatorname\{cosec\})/g,'\\tfrac')
+        .replace(/\\(left|right)(?=\\[{}]|\(|\))/g,'')
+        .replace(/([,;])(?=\s|\\|[A-Za-z])/g,'$1\\allowbreak ')
+        .replace(/\\text\{([^{}]*)\}/g,(_,s)=>'\\text{'+s.replace(/\\allowbreak /g,'').replace(/ +/g,' }\\allowbreak \\text{')+'}');
+      const row=document.createElement('span');
+      row.className=rule?'math-line ruled':'math-line';
+      try {
+        row.innerHTML=window.katex.renderToString(line,{output:'html',displayMode:el.classList.contains('triggle-tex-display'),
+          trust:false,throwOnError:true,strict:'error',maxExpand:200,maxSize:20});
+      } catch {return;}
+      const html=row.querySelector('.katex-html');
+      if(!html)return;
+      row.replaceChildren(...html.childNodes);
+      result.append(row);
+    }
+    if(!result.childElementCount)return;
+    layer.replaceChildren(result);
+    el.dataset.reflow='true';
+  }
   function prepare(root=document) {
     const tamil=(root.closest?.('[lang]')?.lang||document.documentElement.lang)==='ta';
     const label=tamil?'உருட்டிப் பார்க்கக்கூடிய கணிதக் கோவை':'Scrollable mathematical expression';
     const tableLabel=tamil?'உருட்டிப் பார்க்கக்கூடிய அட்டவணை':'Scrollable table';
     const measurements=Array.from(root.querySelectorAll('.triggle-tex, .triggle-table-wrap'),
       el=>[el,el.scrollWidth>el.clientWidth+1]);
-    for(const [el,wide] of measurements){
+    for(const [el,wide] of measurements)if(wide)reflowGrade9(el);
+    for(const [el,wasWide] of measurements){
+      const wide=wasWide && (!el.dataset.reflow || el.scrollWidth>el.clientWidth+1);
       if(wide){
         const scrollLabel=el.classList.contains('triggle-table-wrap')?tableLabel:label;
         if(el.tabIndex!==0)el.tabIndex=0;

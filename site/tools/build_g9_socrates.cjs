@@ -235,7 +235,11 @@ function visualFor(item, source) {
   return {classification:'V0',exam:null,detailed:null};
 }
 
-function overlayFor(item, verify, visual, score) {
+// Each position in weights refers to an authored working step. A zero joins
+// that step to the next milestone. For multipart cards groups gives the
+// number of separate parts concluded at each step, in textbook order.
+const weights = require('./g9-practice-weights.json');
+function overlayFor(item, verify, visual, tasks) {
   const example = item.kind === 'textbook-example';
   const working = item.steps.map((_,i)=>i).filter(i=>!example||!item.steps[i].en.startsWith('Understand Deeply'));
   const deep = item.steps.map((_,i)=>i).filter(i=>!working.includes(i));
@@ -251,14 +255,42 @@ function overlayFor(item, verify, visual, score) {
       if (later.length) details.understand = later;
     }
   }
-  const mcq = choiceExercises.has(item.exercise) || Number.isInteger(item.correctIndex);
-  const workTitle = mcq ? bi('Choice and reason','தேர்வும் காரணமும்') : bi('Working and conclusion','கணக்கீடும் முடிவும்');
-  const stages = mcq || working.length < 3
-    ? [{indexes:working,marks:mcq ? 1 : 2,title:workTitle}]
-    : [{indexes:working.slice(0,1),marks:1,title:bi('Set up','அமைத்தல்')},{indexes:working.slice(1),marks:2,title:workTitle}];
-  if (!score) for (const stage of stages) delete stage.marks;
+  const mcq = choiceExercises.has(item.exercise);
+  const allocation = mcq ? '0'.repeat(working.length-1)+'1' : weights[item.id];
+  assert(allocation,item.id);
+  const groups = allocation.groups || allocation;
+  assert.equal(groups.length,working.length,item.id);
+  const partIds = tasks.map(task=>task.id.split('/').pop());
+  const roman = ['i','ii','iii','iv','v','vi','vii','viii','ix'];
+  const stages = [];
+  let pending=[], cursor=0;
+  for (const [position,index] of working.entries()) {
+    pending.push(index);
+    const count = Number(groups[position]);
+    if (!count) continue;
+    const parts = [];
+    if (allocation.parts) for(let j=0;j<count;j++,cursor++) {
+      const id = partIds.length>1 ? partIds[cursor] :
+        item.id==='c9-5-example-5-1' ? 'abcd'[cursor] : roman[cursor];
+      parts.push({id,marks:Number(allocation.parts[cursor])});
+    }
+    const marks = parts.length ? parts.reduce((sum,p)=>sum+p.marks,0) : count;
+    const title = mcq ? bi('Choice and reason','தேர்வும் காரணமும்') :
+      parts.length ? bi('Subparts','உட்பிரிவுகள்') :
+      item.geometryConstruction ? bi('Construction','வரைமுறை') :
+      !/[1-9]/.test(groups.slice(position+1)) ? bi('Working and conclusion','கணக்கீடும் முடிவும்') :
+      stages.length ? bi('Reasoning','காரணம்') : bi('Method','செய்முறை');
+    stages.push({indexes:pending,marks,title,...(parts.length?{parts}:{})});
+    pending=[];
+  }
+  assert(stages.length,item.id);
+  stages.at(-1).indexes.push(...pending);
+  if(allocation.parts) assert.equal(cursor,allocation.parts.length,item.id);
+  if(partIds.length>1) assert.equal(cursor,partIds.length,item.id);
+  if(visual.exam>stages.length) visual.exam=stages.length;
+  const rubric={origin:'suggested',scheme:'VER-9.1',total:stages.reduce((sum,s)=>sum+s.marks,0)};
   const workingNotation = authoredTamilWorking(item,katex);
-  return {stages,details,...(verify?{verify}:{}),...(workingNotation?{working:workingNotation}:{}),visual};
+  return {rubric,stages,details,...(verify?{verify}:{}),...(workingNotation?{working:workingNotation}:{}),visual};
 }
 
 function build() {
@@ -329,11 +361,19 @@ function build() {
     const status = diagnostic ? 'source-diagnostic' : !canonical ? 'other-route'
       : !bilingual ? 'bilingual-working-incomplete' : visual?.missing ? 'figure-pending'
       : reuse ? 'candidate' : 'route-source-math-review-pending';
-    const score = (inherited||candidate.has(item.id)) && item.id!=='g9-ch9-ex9.1-q10';
+    const score = status==='candidate';
     if (status==='candidate') {
       const records = chapters.get(+item.chapter)||{};
       const check = candidate.get(item.id) || exerciseCheck(item,tasks[0]);
-      records[item.id] = overlayFor(item,check,visual,score);
+      records[item.id] = overlayFor(item,check,visual,tasks);
+      if(choiceExercises.has(item.exercise)){
+        // Ex 6.5 stores the value, not the option number. Map those values in printed order.
+        const trig={'1':0,'2':1,'3':1,'4':2,'7':2,'8':0,'9':1,'10':1};
+        const index=item.correctIndex ?? (item.exercise==='6.5' ? trig[item.id.split('-q').pop()] :
+          Number(String(item.answer).match(/^\(([1-4])\)/)?.[1])-1);
+        assert([0,1,2,3].includes(index),item.id);
+        records[item.id].choice=index;
+      }
       chapters.set(+item.chapter,records);
     }
     rows.push({

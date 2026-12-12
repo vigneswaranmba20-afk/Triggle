@@ -189,6 +189,7 @@ async function offline(browser,base) {
 
 async function main() {
   verifyManifest();
+  require("./g9_assessment_checks.cjs").validate(chapters,rows);
   let temporary, app, browser;
   const failures=[], tested=[];
   try {
@@ -210,6 +211,7 @@ async function main() {
       return page;
     };
     const page=await openPage();
+    if(!live&&!quick&&!flag("ids")) await require("./g9_assessment_checks.cjs").tests(page,base,chapters);
     const targeted=flag('ids')?.split(',');
     const selected=targeted||(quick?representative:engine==='webkit'||live?[...chapters.values()].map(group=>Object.keys(group)[0]):null);
     for(const width of (live||quick||targeted?[390]:widths)) {

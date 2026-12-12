@@ -38,7 +38,12 @@
     const badgeLabel = grade === 9
       ? t('Suggested practice marks', 'பரிந்துரைக்கப்பட்ட பயிற்சி மதிப்பெண்கள்') + ' · ' + total
       : (record.historicalMarks ? '' : t('Suggested: ', 'பரிந்துரை: ')) + marks(total);
-    const badge = node('span', badgeLabel, 'vp-total');
+    const badge = grade===9 ? node('details','','vp-total') : node('span', badgeLabel, 'vp-total');
+    if(grade===9) {
+      badge.append(node('summary',badgeLabel),node('p',t(
+        'VER labs practice guidance only. These marks are not official or earned. Accept equivalent methods. Credit valid work after an arithmetic slip once, provided the remaining reasoning is still valid and equally demanding. Give result credit only for a correct conclusion.',
+        'VER labs பயிற்சி மதிப்பீடு. இது அதிகாரப்பூர்வ மதிப்பீட்டுத் திட்டம் அல்ல. இவை பெற்ற மதிப்பெண்கள் அல்ல. சமமான சரியான முறைகளை ஏற்கவும். ஒரு கணக்குப் பிழைக்காக மீண்டும் மதிப்பெண் குறைக்க வேண்டாம். பிந்தைய படிகள் சரியாகவும் அதே சிரமத்துடனும் இருந்தால் அவற்றுக்கு மதிப்பளிக்கவும். சரியான முடிவுக்கு மட்டுமே விடைக்கான மதிப்பெண் வழங்கவும்.')));
+    }
     panel.append(heading, badge);
     const controls = [
       ['exam', t('Exam Mode', 'தேர்வு முறை')],
@@ -97,7 +102,7 @@
       let visualStage;
       controls.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.mode === mode)));
       heading.textContent = exam ? t('Exam-ready solution', 'தேர்வுக்கான தீர்வு') : t('Understand the solution', 'தீர்வைப் புரிந்துகொள்க');
-      badge.hidden = !exam || !total;
+      badge.hidden = (!exam && grade!==9) || !total;
       list.dataset.mode = mode;
       if (total) list.dataset.total = String(total);
 
@@ -136,7 +141,14 @@
           mark.dataset.marks = String(stage.marks);
           head.append(mark);
         }
-        section.append(head, working);
+        section.append(head);
+        if(exam && grade===9 && stage.parts) {
+          const labels={mode:'முகடு',mean:'சராசரி',median:'இடைநிலை'};
+          section.append(node('div',stage.parts.map(p=>
+            '('+(ta ? labels[p.id] || p.id.replace('fig-','படம் ') : p.id)+') '+marks(p.marks)
+          ).join(' · '),'part-marks'));
+        }
+        section.append(working);
         if (placement === stageIndex + 1) visualStage = section;
         rows.append(section);
       });
