@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "vigneswaranmba20-afk/Triggle",
-  "sourceCommit": "9d5c0ffebaee8640d5cc95a5e95150f0acd088d6",
-  "updatedAt": "2026-12-12T16:58:10Z",
+  "sourceCommit": "3c516c0fdd675a16484e81541dc7e07fb4408903",
+  "updatedAt": "2026-12-13T01:10:40+05:30",
   "inputHashes": {
     "docs/aegis/CURRICULUM_COMPLETION_LEDGER.json": "cb1807c4523884da77297a22e8669c297c9b2889e09a2895f7f33ba5240eed59",
     "docs/curriculum/audit-2026-11-10.json": "5103e989721ce2b66e5fff4360cb3ca953acee0ca9f7b0aaef52cad5e27b1fa5",
@@ -33,10 +33,10 @@
     "site/data/curriculum.js": "e334b4200cc53d50422c65e17b3b6df49e019180da55eaccea6bfbc8b9410860",
     "site/data/frontier-exercise-hints.js": "9e6b985cdcffb3495aa5d7b8fa75cf0eb8a67a103f361f5b2c0526fe9c87d715",
     "site/data/frontier-figure-tamil.js": "ae11444cce463be7174869be1ec86ed380d178207d19af6125e3bf576bef3bd3",
-    "site/data/g10-ch2-concepts.js": "6c1f208e1f94ed07d213cf149fcce0da9c4f491ad23ee018dda9b617531d6f7e",
+    "site/data/g10-ch2-concepts.js": "bbef6909be49cddfdbd9cd7bc1e448aedd9d9e596b77e8d751b8598dd7db6467",
     "site/data/g10-ch2-teaching-bridges.js": "4a968e6a6b1eeb90908670f83b3407cc9217116425d55e7071325cf4992d6b7e",
     "site/data/g10-ch3-concepts.js": "eee37fc28e5782b8e74ade552f23a30e037a63a57b2444f042c00abe142241d5",
-    "site/data/g10-ch4-concepts.js": "20f6cf1bfb5ee0f0fb4a87da2daa6f973d8d8551e6ea7e01d0aee5aed847454f",
+    "site/data/g10-ch4-concepts.js": "de260d26efc797fa248e71e0f37c1677689af565aaffebd2681eaed08f0f5006",
     "site/data/g10-ch5-concepts.js": "b8687bd2369755dccfadf30f9bf8180b99d70a705fc39941a1548fed16fe97e4",
     "site/data/g10-ch6-concepts.js": "bfd7bb85a4607c4cb71467e006dc161b4679f9f6e081c5ce57176728583b74fd",
     "site/data/g10-ch7-concepts.js": "4329a68d5fb0ab09349cad1821301e6bce528270566ccfbbcf84111bdf2d549a",
@@ -269,7 +269,7 @@
     "site/data/why-step-g9-ex3-2.js": "39cfd6e5f1706c837dcbf3db2b29ae591f4d1af74478ec4e67c1d8cc411d4060",
     "site/data/why-step-g9-frontier.js": "d598f9622e04022df11638a56ece19ad5136657d26f6f341356ddd7092ce6ce8",
     "site/data/why-step-g9.js": "7f16a53a2cca337a51795b5a1081bad57936cdd6f3fa256a4031fba5b9e47b49",
-    "site/index.html": "272198a943af0b3d984d1f9d46e2dadb193cd26453a9e1b6e65413d36b3df8a9",
+    "site/index.html": "02196f63bb103592489128670378ab3ab96e691cc7f690e95260659e2bb3decb",
     "site/tools/test_g9_geometry_completion.cjs": "78ecce98f7563f86369bfd1d1980e7b52a9d78e5c308bf7ed4f4a8a9bc758893",
     "site/tools/test_grade10_ch1_complete.cjs": "9026856132e6ec58a013b4ced02d0c4b1106375ec8f1484f3a9775b697a70028"
   },

@@ -1,0 +1,7 @@
+# ATHENA checks
+
+From the repository root run `node site/tools/athena_guard.cjs`. Use --write only after inspecting a registry change. The guard reconstructs the 17 chapter sources, checks unique keys, lesson presence, selected answer structures, declared target IDs, English media metadata and inventory drift. It enumerates bounded slider combinations, renders the generated mathematics with KaTeX and checks numerical invariants.
+
+Build a staged copy with site/tools/build_student_release.cjs and serve its parent. Run `node site/tools/athena_browser.cjs http://localhost:3101/site/` and `node site/tools/athena_direct.cjs http://localhost:3101`. The first walks the menus, route state, visible placeholders, rendering errors, panel and document widths, and flagship response forms. The second checks bookmarks, language changes, controls and the distance video association. Run the normal npm and CI suites too.
+
+For semantic review, trace the definition of each variable through formula, picture, example and feedback. Check endpoints, signs, scale direction and denominator restrictions. Recompute answers independently. Compare Tamil terminology and instructional sequence with the English and prescribed editions. Inspect diagrams and reading order on phones. Record location, observed counterexample, severity and repair. Automation cannot establish fluency, complete mathematical correctness or student understanding.

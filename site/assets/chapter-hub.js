@@ -387,7 +387,8 @@
     const mensuration=stage?.id?.startsWith('g10-ch7-');
     const media=window.TriggleMediaLanguage?.lessonVideo(stage);
     if(!media?.src)return;
-    if(!mensuration&&!['g9-ch5-distance-formula','g10-ch2-ap-sum','g10-ch2-gp-sum','g10-ch3-discriminant','g10-ch4-bpt-thales','g10-ch5-area-triangle'].includes(stage?.id))return;
+    const prism=media.verified===true&&media.conceptId===stage.id&&media.title?.en?.trim()&&Number.isFinite(media.durationSeconds)&&media.durationSeconds>0;
+    if(!prism&&!mensuration&&!['g9-ch5-distance-formula','g10-ch2-ap-sum','g10-ch2-gp-sum','g10-ch3-discriminant','g10-ch4-bpt-thales','g10-ch5-area-triangle'].includes(stage?.id))return;
     let url;try{url=new URL(media.src,document.baseURI);}catch{return;}
     // Live media requires HTTPS. Permit same-origin loopback HTTP in local browser tests only.
     const loopback=location.origin===url.origin&&['localhost','127.0.0.1','[::1]'].includes(location.hostname);
@@ -414,7 +415,7 @@
        const thales=stage.id==='g10-ch4-bpt-thales';
        const area=stage.id==='g10-ch5-area-triangle';
        const distance=stage.id==='g9-ch5-distance-formula';
-       title.textContent=mensuration ? stage.title[lang] : distance
+       title.textContent=prism ? (media.title[lang]||media.title.en) : mensuration ? stage.title[lang] : distance
          ?(ta?'இரு புள்ளிகளுக்கு இடையேயான தொலைவு':'Why the distance formula works')
          :area
          ?(ta?'ஆயத்தொலைவுகள் மூலம் முக்கோணத்தின் பரப்பு':'Area of a triangle from coordinates')
@@ -430,6 +431,21 @@
       header.append(title,close);
       const video=document.createElement('video');video.controls=true;video.playsInline=true;
       video.preload='none';video.src=url.href;video.setAttribute('aria-label',title.textContent);
+      if(prism){
+        // Optional sidecars must share the approved media origin.
+        for(const [kind,suffix] of [['poster',/\.(webp|png|jpe?g)$/i],['captions',/\.vtt$/i]]){
+          if(!media[kind])continue;
+          let resource;
+          try{resource=new URL(media[kind],url);}catch{continue;}
+          if(resource.origin!==url.origin||!suffix.test(resource.pathname))continue;
+          if(kind==='poster')video.poster=resource.href;
+          else{
+            const track=document.createElement('track');
+            track.kind='captions';track.srclang='en';track.label='English';track.src=resource.href;
+            video.crossOrigin='anonymous';video.append(track);
+          }
+        }
+      }
       const error=document.createElement('p');error.className='sp2-concept-video-note';
       error.hidden=true;error.setAttribute('role','alert');
       error.textContent=ta?'தற்போது காணொளியை இயக்க முடியவில்லை. எழுத்து விளக்கம் தொடர்ந்து கிடைக்கும்.':'Video is temporarily unavailable. The written lesson still works.';
@@ -703,6 +719,7 @@
           whyButton.setAttribute('aria-expanded',String(!response.hidden));
         };
       }
+    window.Athena?.mount(panel,stage.id,lang);
       window.TriggleOrigami.legacyWorkspaces(panel,ta);
       window.TriggleNotation?.prepare?.(panel);
       update();
