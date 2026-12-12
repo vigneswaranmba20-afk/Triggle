@@ -119,10 +119,14 @@ assert.match(livingCss, /\.chapter-hub \.rnlab-pitfall summary\{[^}]*min-height:
 const bondCss = readSite('assets/bond-light.css');
 assert.match(bondCss, /\.page-status,\s*\.crumb-link span,\s*\.hub-section-arrow\s*\{\s*color:\s*var\(--bond-muted\)\s*;\s*\}/, 'AF01-04 muted WCAG AA override missing');
 
-assert.equal((html.match(/<span class="logo" aria-hidden="true">✳<\/span>/g) || []).length, 2,
-  'AF01-09 decorative brand glyphs must be aria-hidden');
-assert.equal((html.match(/<b lang="en" translate="no">Samacheermaths<\/b>/g) || []).length, 3,
-  'Use the Samacheermaths wordmark without a decorative dot');
+// The sidebar retains the text-safe decorative glyph, while the unified
+// Grade 9/10 mobile header now uses a purely decorative raster logo.
+assert.equal((html.match(/<span class="logo" aria-hidden="true">✳<\/span>/g) || []).length, 1,
+  'AF01-09 sidebar decorative glyph must remain aria-hidden');
+assert.match(html, /<div class="brand-mobile"><img class="logo-brand-image" src="\.\/icons\/icon-80\.png" width="40" height="40" alt=""><b lang="en" translate="no">Samacheer Maths<\/b><\/div>/,
+  'AF01-09 mobile image must have empty alt and adjacent readable wordmark');
+assert.equal((html.match(/<b lang="en" translate="no">Samacheermaths<\/b>/g) || []).length, 2,
+  'AF01-09 original sidebar and home wordmarks must remain intact');
 
 const ch5Concepts = readSite('assets/g10-ch5-concepts.js');
 assert.ok(!ch5Concepts.includes('உதாரணம் (2,4),(8,10) அளவில்'), 'AF01-06 stale Tamil reset chip string must be removed');
