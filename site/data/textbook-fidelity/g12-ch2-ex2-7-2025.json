@@ -8,7 +8,7 @@
   },
   "chapter": 2,
   "exercise": "2.7",
-  "sourceReview": "Both registered question page images and answer keys were checked. Q3(ii) prints the same unqualified inverse-tangent relation modulo 2π in both media. The canonical solution preserves the question, demonstrates its failure, and proves the general modulo-π relation when the ratios are defined. Q6 asks for a circle equation as a necessary implication. The argument in the original hypothesis restricts the actual set to a positive arc. The portrait on this page belongs to the following section.",
+  "sourceReview": "Both registered question page images and answer keys were checked. Q3(ii) prints the same unqualified inverse-tangent relation modulo 2π in both media. The canonical solution preserves the question, demonstrates its failure, and proves the general modulo-π relation when the ratios are defined. Q6 asks for a circle equation as a necessary implication. The argument in the original hypothesis restricts the actual set to a positive arc. The portrait on this page belongs to the following section. Rechecked both 2025 PDF page images on 2026-12-12 (EN printed 83/PDF 91; TA printed 89/PDF 97). Q3(i) and Q5(i) have documented standalone-sentence adaptations; printedPrompt retains their original split source blocks.",
   "questions": {
     "1-i": {
       "enPage": 83,
@@ -110,8 +110,35 @@
           "math": [
             "\\begin{gathered}(x_1^2+y_1^2)(x_2^2+y_2^2)(x_3^2+y_3^2)\\\\\\cdots(x_n^2+y_n^2)=a^2+b^2\\end{gathered}"
           ]
+        },
+        {
+          "en": "",
+          "ta": "எனக்காட்டுக.",
+          "math": []
         }
-      ]
+      ],
+      "printedPrompt": [
+        {
+          "en": "If",
+          "ta": "",
+          "math": [
+            "\\begin{gathered}(x_1+iy_1)(x_2+iy_2)(x_3+iy_3)\\\\\\cdots(x_n+iy_n)=a+ib\\end{gathered}"
+          ]
+        },
+        {
+          "en": "show that",
+          "ta": "எனில்,",
+          "math": []
+        },
+        {
+          "en": "",
+          "ta": "",
+          "math": [
+            "\\begin{gathered}(x_1^2+y_1^2)(x_2^2+y_2^2)(x_3^2+y_3^2)\\\\\\cdots(x_n^2+y_n^2)=a^2+b^2\\end{gathered}"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "The printed Tamil question shares its closing proof instruction after subpart (ii). The standalone subpart (i) repeats that same instruction; all mathematical statements are unchanged. printedPrompt preserves the original split source blocks."
     },
     "3-ii": {
       "enPage": 83,
@@ -178,11 +205,33 @@
           ]
         },
         {
+          "en": "",
+          "ta": "என நிறுவுக.",
+          "math": []
+        }
+      ],
+      "printedPrompt": [
+        {
+          "en": "If",
+          "ta": "",
+          "math": [
+            "\\begin{gathered}\\cos\\alpha+\\cos\\beta+\\cos\\gamma\\\\=\\sin\\alpha+\\sin\\beta+\\sin\\gamma=0\\end{gathered}"
+          ]
+        },
+        {
+          "en": "show that",
+          "ta": "எனில்,",
+          "math": [
+            "\\begin{gathered}\\cos3\\alpha+\\cos3\\beta+\\cos3\\gamma\\\\=3\\cos(\\alpha+\\beta+\\gamma)\\end{gathered}"
+          ]
+        },
+        {
           "en": "and",
           "ta": "மற்றும்",
           "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "The printed question joins (i) and (ii) with and / மற்றும் and places the Tamil proof instruction after (ii). The standalone (i) removes the dangling conjunction and repeats the same closing instruction; all mathematical statements are unchanged. printedPrompt preserves the original split source blocks."
     },
     "5-ii": {
       "enPage": 83,

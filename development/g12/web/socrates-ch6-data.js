@@ -45396,7 +45396,7 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "en": "Both vertices and foci lie on the «y»-axis symmetric about «(0, 0)», so the transverse axis is the «y»-axis with «a = 4», «c = 6».",
-        "ta": "குறுக்கச்சு «y»-அச்சு; «a = 4», «c = 6».",
+        "ta": "முனைகளும் குவியங்களும் «(0, 0)»-ஐப் பொறுத்து «y»-அச்சில் சமச்சீராக அமைந்துள்ளன. எனவே மையம் «(0, 0)»; குறுக்கச்சு «y»-அச்சு. மையத்திலிருந்து முனை வரை உள்ள தொலைவு «a = 4»; குவியம் வரை உள்ள தொலைவு «c = 6».",
         "math": [
           "b^2 = c^2 - a^2 = 36 - 16 = 20 \\implies \\dfrac{y^2}{16} - \\dfrac{x^2}{20} = 1"
         ],

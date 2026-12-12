@@ -8,7 +8,7 @@
   },
   "chapter": 4,
   "exercise": "4.5",
-  "sourceReview": "Compared both printed exercise pages. The English repeated (iii) label in question 2 is preserved.",
+  "sourceReview": "Rechecked both 2025 PDF page images on 2026-12-12 (EN printed 166/PDF 174; TA printed 183/PDF 191). Q2(i-iii) retain the original blocks in printedPrompt. Their displayed Tamil instructions clarify evaluation in terms of x, and Q2(ii) corrects the duplicated English (iii) label. These are documented editorial adaptations, not literal textbook transcriptions; mathematics, question IDs and page locators are unchanged.",
   "questions": {
     "1-i": {
       "enPage": 166,
@@ -53,17 +53,37 @@
       "prompt": [
         {
           "en": "Find the value of the expression in terms of «x», with the help of a reference triangle. (i)",
+          "ta": "முக்கோணத்தினை மேற்கோளாகக் கொண்டு, கொடுக்கப்பட்ட கோவையின் மதிப்பை «x»-ன் சார்பில் காண்க. (i)",
+          "math": [
+            "\\sin(\\cos^{-1}(1-x))"
+          ]
+        }
+      ],
+      "printedPrompt": [
+        {
+          "en": "Find the value of the expression in terms of «x», with the help of a reference triangle. (i)",
           "ta": "முக்கோணத்தினை மேற்கோளாகக் கொண்டு «x»-ன் மதிப்பு காண்க. (i)",
           "math": [
             "\\sin(\\cos^{-1}(1-x))"
           ]
         }
-      ]
+      ],
+      "sourceDiscrepancy": "The Tamil print says to find x, while the English instruction and all three expressions ask for the expression in terms of x. The displayed Tamil instruction is an editorial clarification, not a literal transcription. printedPrompt preserves the original wording and mathematics."
     },
     "2-ii": {
       "enPage": 166,
       "taPage": 183,
       "prompt": [
+        {
+          "en": "Find the value of the expression in terms of «x», with the help of a reference triangle. (ii)",
+          "ta": "முக்கோணத்தினை மேற்கோளாகக் கொண்டு, கொடுக்கப்பட்ட கோவையின் மதிப்பை «x»-ன் சார்பில் காண்க. (ii)",
+          "math": [
+            "\\cos(\\tan^{-1}(3x-1))"
+          ]
+        }
+      ],
+      "sourceDiscrepancy": "The Tamil print says to find x, while the English instruction and all three expressions ask for the expression in terms of x. The displayed Tamil instruction is an editorial clarification, not a literal transcription. printedPrompt preserves the original wording and mathematics. The English print labels the second expression (iii); the display uses (ii), matching the Tamil label and canonical subpart order. The original duplicated label is retained in printedPrompt.",
+      "printedPrompt": [
         {
           "en": "Find the value of the expression in terms of «x», with the help of a reference triangle. (iii)",
           "ta": "முக்கோணத்தினை மேற்கோளாகக் கொண்டு «x»-ன் மதிப்பு காண்க. (ii)",
@@ -71,8 +91,7 @@
             "\\cos(\\tan^{-1}(3x-1))"
           ]
         }
-      ],
-      "sourceDiscrepancy": "English prints (iii) twice. The second displayed expression is identified by its printed Tamil label (ii)."
+      ]
     },
     "2-iii": {
       "enPage": 166,
@@ -80,10 +99,18 @@
       "prompt": [
         {
           "en": "Find the value of the expression in terms of «x», with the help of a reference triangle. (iii) «\\tan\\left(\\sin^{-1}\\left(x+\\dfrac12\\right)\\right)».",
+          "ta": "முக்கோணத்தினை மேற்கோளாகக் கொண்டு, கொடுக்கப்பட்ட கோவையின் மதிப்பை «x»-ன் சார்பில் காண்க. (iii) «\\tan\\left(\\sin^{-1}\\left(x+\\dfrac12\\right)\\right)».",
+          "math": []
+        }
+      ],
+      "printedPrompt": [
+        {
+          "en": "Find the value of the expression in terms of «x», with the help of a reference triangle. (iii) «\\tan\\left(\\sin^{-1}\\left(x+\\dfrac12\\right)\\right)».",
           "ta": "முக்கோணத்தினை மேற்கோளாகக் கொண்டு «x»-ன் மதிப்பு காண்க. (iii) «\\tan\\left(\\sin^{-1}\\left(x+\\dfrac12\\right)\\right)».",
           "math": []
         }
-      ]
+      ],
+      "sourceDiscrepancy": "The Tamil print says to find x, while the English instruction and all three expressions ask for the expression in terms of x. The displayed Tamil instruction is an editorial clarification, not a literal transcription. printedPrompt preserves the original wording and mathematics."
     },
     "3-i": {
       "enPage": 166,

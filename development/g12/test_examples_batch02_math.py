@@ -5,6 +5,7 @@ import sympy as sp
 from sympy import Matrix as M, Rational as R, sqrt, pi, cos, sin, tan, log, exp, diff, limit, oo
 
 from edition2025 import ch5_examples, ch6_examples, ch7_examples, ch8_examples
+from socrates_inventory import load_data
 
 HERE = Path(__file__).resolve().parent
 
@@ -51,6 +52,21 @@ def verify_schema_and_assets():
     return by_id
 
 
+def verify_example_5_24_tamil_reasoning(by_id):
+    """Keep the repaired reasoning in both canonical and student-visible steps."""
+    qid = "g12-ch5-example-5.24"
+    row = by_id[qid]
+    quick = row["quick"][0]
+    for concept in ("முனைகளும்", "குவியங்களும்", "சமச்சீராக", "மையத்திலிருந்து",
+                    "«(0, 0)»", "«y»", "«a = 4»", "«c = 6»"):
+        assert concept in quick["ta"], f"{qid} missing Tamil explanation: {concept}"
+    guidance = load_data(HERE / "web/socrates-ch6-data.js")[qid]["steps"][0]
+    for field in ("en", "ta", "math"):
+        assert guidance[field] == quick[field], f"{qid} visible {field} differs from source"
+    assert guidance["m"] == 2
+    assert row["answer"]["math"] == [r"\dfrac{y^2}{16} - \dfrac{x^2}{20} = 1"]
+
+
 def verify_math():
     x, y, z, t, r, s, lam = sp.symbols("x y z t r s lam", real=True)
 
@@ -62,6 +78,10 @@ def verify_math():
     assert sp.expand(4*((x - 2)**2 + (y - 3)**2) - (x - 7)**2) == 3*x**2 + 4*y**2 - 2*x - 24*y + 3
     assert sp.expand(4*(x + 5)**2 + 36*(y - 4)**2 - 144) == 4*x**2 + 36*y**2 + 40*x - 288*y + 532
     assert sp.expand(11*(x - 2)**2 - 25*(y - 1)**2 - 275) == 11*x**2 - 25*y**2 - 44*x + 50*y - 256
+    # 5.24: the vertical hyperbola keeps its vertices and focal distance.
+    hyperbola = y**2 / 16 - x**2 / 20 - 1
+    assert hyperbola.subs({x: 0, y: 4}) == hyperbola.subs({x: 0, y: -4}) == 0
+    assert sqrt(16 + 20) == 6
     # 5.29: implicit derivative and the two lines through (1,-3).
     parabola = x**2 + 6*x + 4*y + 5
     point = {x: 1, y: -3}
@@ -122,6 +142,7 @@ def verify_math():
 
 
 if __name__ == "__main__":
-    verify_schema_and_assets()
+    by_id = verify_schema_and_assets()
+    verify_example_5_24_tamil_reasoning(by_id)
     verify_math()
     print("PASS 191/191 Grade 12 worked examples (Ch 5-8): schema, SVGs, provenance, difficulty, and SymPy checks.")
