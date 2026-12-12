@@ -14,6 +14,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    await page.setViewportSize({width,height:760});
    for(const id of ids){
     await page.goto(app.base+'/index.html?class=10&question='+id,{waitUntil:'domcontentloaded'});
+    if(!id.includes('-practice-')) await page.locator('.vp-toggle [data-mode=detailed]').click();
     const control=page.locator('#stepsList details.why-step-g10');
     await control.waitFor();
     assert.equal(await control.count(),1,'One optional control, not a button on every step: '+id);
@@ -49,6 +50,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    await page.setViewportSize({width,height:760});
    for(const [id,correct] of [['c10-2-ex2-2-q1',0],['c10-2-ex2-2-q3',1],['c10-2-ex2-2-q6',2],['c10-2-ex2-2-q8',2]]){
     await page.goto(app.base+'/index.html?class=10&question='+id);
+    if(!id.includes('-practice-')) await page.locator('.vp-toggle [data-mode=detailed]').click();
     await page.locator('#langEn').click();
     const details=page.locator('#stepsList details.why-step-g10');
     await details.waitFor({state:'attached'});
@@ -82,6 +84,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    }
   }
   await page.goto(app.base+'/index.html?class=10&question=c10-2-ex2-2-q8');
+  await page.locator('.vp-toggle [data-mode=detailed]').click();
   await page.locator('#langTa').click();
   const ta=page.locator('#stepsList details.why-step-g10');
   await ta.waitFor();
@@ -92,6 +95,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   assert.match(await ta.locator('.why-step-transfer-feedback').innerText(),/[\u0B80-\u0BFF]/,'Tamil feedback');
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Tamil opened quiz does not overflow');
   await page.goto(app.base+'/index.html?class=10&question=c10-6-6-1-3');
+  await page.locator('.vp-toggle [data-mode=detailed]').click();
   await page.locator('#stepsList .why-step-g10 summary').focus();
   await page.keyboard.press('ArrowRight');
   assert.ok(page.url().includes('question=c10-6-6-1-3'),'Keyboard arrows on focused summary must not navigate');
@@ -101,6 +105,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   await page.locator('#stepsList .why-step-g10 summary').click();
   assert.ok((await page.locator('#stepsList .why-step-panel p').innerText()).includes('பூஜ்ஜியமற்ற'));
   await page.goto(app.base+'/index.html?class=10&question=c10-8-ex8-1-q13');
+  await page.locator('.vp-toggle [data-mode=detailed]').click();
   assert.equal(await page.locator('#stepsList .why-step-g10').count(),1,'New sourced explanation covers previously unreviewed Statistics Q13');
   assert.equal(await page.locator('#stepsList .why-step-g10').getAttribute('data-step'),'1','Q13 midpoint explanation must attach to its first worked step');
   await page.goto(app.base+'/index.html?class=9&question=c9-2-2-1');

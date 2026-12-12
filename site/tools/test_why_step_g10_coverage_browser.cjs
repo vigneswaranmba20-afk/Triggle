@@ -12,6 +12,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   for(const width of [320,360,390,412,768]){
    await page.setViewportSize({width,height:844});
    await page.goto(route(question),{waitUntil:'domcontentloaded'});
+   await page.locator('.vp-toggle [data-mode=detailed]').click();
    const steps=page.locator('#stepsList li.worked-step:not(.final-answer-step)');
    assert.equal(await steps.count(),4,'Q4 retains all four textbook worked steps');
    const why=page.locator('#stepsList details.why-step-g10');
@@ -59,6 +60,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    await page.setViewportSize({width,height:844});
    for(const id of samples){
     await page.goto(route(id),{waitUntil:'domcontentloaded'});
+    await page.locator('.vp-toggle [data-mode=detailed]').click();
     const control=page.locator('#stepsList details.why-step-g10');
     assert.ok(await control.count()>0,'Every sampled Grade 10 question has a Why: '+id);
     await control.first().locator('summary').click();
@@ -70,6 +72,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    }
   }
   await page.goto(route(question));
+  await page.locator('.vp-toggle [data-mode=detailed]').click();
   await page.locator('#langTa').click();
   assert.equal(await page.locator('#stepsList .why-step-g10').count(),2);
   await page.locator('#stepsList .why-step-g10 summary').first().click();

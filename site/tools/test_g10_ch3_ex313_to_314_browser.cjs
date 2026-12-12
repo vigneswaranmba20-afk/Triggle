@@ -123,7 +123,7 @@ async function swipeUp(cdp,x,start,end){
     await page.locator('#stepsList .final-answer-step').waitFor({state:'visible'});
     const cdp=await context.newCDPSession(page);
     const dockTop=await page.locator('#questionNavDock').evaluate(el=>el.getBoundingClientRect().top);
-    await swipeUp(cdp,196,Math.round(dockTop-40),200);
+    await swipeUp(cdp,196,Math.min(page.viewportSize().height-40,Math.round(dockTop-40)),200);
     await page.waitForTimeout(180);
     assert(await page.evaluate(()=>document.scrollingElement.scrollTop)>20,'Android swipe scrolls document smoothly');
     await page.evaluate(()=>window.scrollTo({top:document.scrollingElement.scrollHeight,behavior:'instant'}));

@@ -41,6 +41,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    await page.setViewportSize({width,height:844});
    for(const [id] of cases){
     await page.goto(route(id),{waitUntil:'domcontentloaded'});
+    await page.locator('.vp-toggle [data-mode=detailed]').click();
     const control=page.locator('#stepsList details.why-step-g9');
     const summary=control.locator('summary');
     await control.waitFor({timeout:12000});
@@ -66,6 +67,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   // A relevant set-intersection question gets a conceptual Venn when authored.
   await page.setViewportSize({width:320,height:844});
   await page.goto(route('g9-ch1-ex1.1-q3-b-i'));
+  await page.locator('.vp-toggle [data-mode=detailed]').click();
   const first=page.locator('#stepsList details.why-step-g9');
   await first.locator('summary').focus();await page.keyboard.press('ArrowRight');
   assert.ok(page.url().includes('question=g9-ch1-ex1.1-q3-b-i'),'Arrow key on summary must not navigate away');
@@ -79,6 +81,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   assert((await explanation.locator('math mo').allTextContents()).includes('∈'),'Membership is semantic MathML in the Tamil explanation');
   assert.ok(await explanation.evaluate(el=>parseFloat(getComputedStyle(el).fontSize)>=16),'Tamil explanation uses reader prose scale');
   await page.goto(route('g9-ch7-ex7.1-q3'));
+  await page.locator('.vp-toggle [data-mode=detailed]').click();
   const altitude=page.locator('#stepsList details.why-step-g9');
   await altitude.locator('summary').click();
   const sketch=altitude.getByRole('img',{name:'Triangle with an altitude perpendicular to its base'});
@@ -87,6 +90,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   // Generic diagrams are optional: when present, they must be inline SVG and
   // remain hidden until the specific explanation is opened.
   await page.goto(route('c9-exercise-6-1-q1'));
+  await page.locator('.vp-toggle [data-mode=detailed]').click();
   const triangle=page.locator('#stepsList details.why-step-g9');
   if(await triangle.locator('figure').count()){
    assert.equal(await triangle.evaluate(el=>el.open),false);

@@ -88,6 +88,7 @@ async function checkQuestion(page, row, lang) {
             }
           }
           if(row===subset[0]) {
+            await page.locator('.vp-toggle [data-mode=detailed]').click();
             await page.locator('.why-step-g10 summary').first().tap();
             assert.ok(await page.locator('.why-step-panel').first().isVisible());
             if(row.textbookChoices) {

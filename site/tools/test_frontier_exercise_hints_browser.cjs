@@ -29,6 +29,7 @@ const route = (base, grade, id) => base + '/index.html?class=' + grade + '&quest
 
 async function inspectHint(page, grade, id, exercise, language) {
   await page.locator(language === 'en' ? '#langEn' : '#langTa').evaluate(button => button.click());
+  await page.locator('.vp-toggle [data-mode=detailed]').click();
   const summary = page.locator('#g9GeometryHint summary');
   const details = page.locator('#g9GeometryHint');
   assert(await summary.isVisible(), id + ' ' + language);

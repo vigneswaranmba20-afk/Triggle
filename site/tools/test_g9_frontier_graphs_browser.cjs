@@ -9,6 +9,7 @@ const route=id=>'?class=9&question='+id;
 async function checkGraph(page,record,lang) {
   assert(await page.locator('#inlineFigure').isHidden());
   assert.equal(await page.locator('#lessonCard .katex-error,#lessonCard [data-math-error=true]').count(),0);
+  await page.locator('.vp-toggle [data-mode=detailed]').click();
   const why=page.locator('#stepsList .why-step-g9 summary').last();
   await why.click();
   assert.match(await page.locator('.why-step-g9[open] .why-step-panel').innerText(),lang==='ta'?/\p{Script=Tamil}/u:/[a-z]{4}/i);

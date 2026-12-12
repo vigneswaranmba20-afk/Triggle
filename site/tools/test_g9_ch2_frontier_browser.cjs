@@ -21,6 +21,7 @@ async function reader(page,n,lang) {
     assert.match(await page.locator('.final-answer-value').innerText(),/விடை/);
     for (const reason of await page.locator('.step-reason').allTextContents()) assert.match(reason,/\p{Script=Tamil}/u);
   }
+  await page.locator('.vp-toggle [data-mode=detailed]').click();
   assert(await page.locator('#g9GeometryHint summary').isVisible());
   assert(await page.locator('#chapter8QuestionConcept').isVisible());
   await page.locator('.why-step-g9 summary').click();

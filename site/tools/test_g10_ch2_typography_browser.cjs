@@ -25,8 +25,10 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
       };
     });
     assert(state.scope,'Grade 10 Chapter 2 typography missing for '+id);
-    const expectedQuestion=Math.max(18,Math.min(22,16.8 + width * .004));
-    assert(Math.abs(state.questionSize-expectedQuestion)<.01&&state.reasonSize>=16&&state.equationSize>=17,'Readability regression '+JSON.stringify(state));
+    // Grade 12 reader.css prompt, explanation and stage formula scales.
+    const expectedQuestion=.95*16;
+    const expectedEquation=Math.max(.94*16,Math.min(1.13*16,width*.039));
+    assert(Math.abs(state.questionSize-expectedQuestion)<.01&&Math.abs(state.reasonSize-expectedQuestion)<.01&&Math.abs(state.equationSize-expectedEquation)<.01,'Readability regression '+JSON.stringify(state));
     assert(state.textFont.includes('system-ui')&&state.mathFont.includes('KaTeX_Main'),'Text and math faces missing '+JSON.stringify(state));
     assert(state.scroll<=state.viewport+1,'Horizontal page overflow '+JSON.stringify(state));
     assert(state.count>=2,'No full solution '+id);

@@ -25,7 +25,7 @@
     return window.TriggleNotation.render(notation);
   }
 
-  function mount({ grade = 10, record, region, list, lang, steps, buildStep, appendAnswer, onModeChange, visual, mountVisual }) {
+  function mount({ intro, grade = 10, record, region, list, lang, steps, buildStep, appendAnswer, onModeChange, visual, mountVisual }) {
     const ta = lang === 'ta';
     const t = (en, tamil) => ta ? tamil : en;
     const marks = count => count + ' ' + t(count === 1 ? 'mark' : 'marks', count === 1 ? 'மதிப்பெண்' : 'மதிப்பெண்கள்');
@@ -107,6 +107,7 @@
       if (total) list.dataset.total = String(total);
 
       const rows = document.createDocumentFragment();
+      if (intro) rows.append(intro.cloneNode(true));
       if (!exam) {
         const understand = detail(t('Understand', 'புரிந்துகொள்க'), 'understand', rows);
         const plan = detail(t('Plan', 'திட்டமிடுக'), 'plan', rows);

@@ -45,7 +45,7 @@ async function main(){
       solutionScrollHeight:s.scrollHeight,solutionClientHeight:s.clientHeight,
       docScroll:document.documentElement.scrollHeight,bodyScroll:document.body.scrollHeight,
       viewHeight:innerHeight,navPosition:getComputedStyle(nav).position,
-      navCols:getComputedStyle(nav).gridTemplateColumns.split(' ').length,
+      navCols:nav.querySelectorAll('.page-button').length,
       cardOverflow:getComputedStyle(r).overflowY};
    });
    assert.ok(metrics.scrollWidth<=metrics.viewport+1,'No page horizontal overflow: '+width);
@@ -53,7 +53,7 @@ async function main(){
    assert.equal(metrics.navCols,2,'Exactly two navigation columns: '+width);
    if(width<=800){
     assert.equal(metrics.solutionOverflowY,'visible','No independently scrolling worked steps: '+width);
-    assert.equal(metrics.navPosition,'fixed','Single persistent compact question navigation');
+    assert.equal(metrics.navPosition,'static','Lower navigation follows the answer in document flow');
     assert.ok(metrics.docScroll>metrics.viewHeight+100||metrics.bodyScroll>metrics.viewHeight+100,'Long question must scroll naturally: '+width+' '+JSON.stringify(metrics));
     await page.evaluate(()=>{document.querySelector('#stepsList').style.paddingBottom='1000px';window.scrollTo(0,950);});
     await page.waitForTimeout(60);
@@ -72,8 +72,13 @@ async function main(){
     await page.evaluate(()=>{document.querySelector('#stepsList').style.paddingBottom='';});
     assert.equal(await page.locator('.appbar').isVisible(),true);
     assert.equal(await page.locator('.status-row').isVisible(),true);
+    const top=await page.locator('#questionTopNav').boundingBox();
+    assert.ok(top.y+top.height<=(await page.locator('#questionText').boundingBox()).y);
+    await page.locator('#questionNavDock').scrollIntoViewIfNeeded();
     const nav=await page.locator('#questionNavDock').boundingBox();
-    assert.ok(nav.y+nav.height<=840+2||width===320&&nav.y+nav.height<=568+2);
+    const answer=await page.locator('.final-answer-step').boundingBox();
+    assert.ok(answer.y+answer.height<=nav.y,'Navigation does not obscure the final answer');
+    assert.ok(nav.y+nav.height<=metrics.viewHeight+2);
     if(width===390){
       await fs.mkdir(path.resolve(root,'..','screenshots'),{recursive:true});
       await page.evaluate(()=>window.scrollTo(0,0));

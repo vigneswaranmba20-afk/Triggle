@@ -149,6 +149,7 @@ async function navigateOffline(browser, base) {
     }
     await page.goto(base+link(9,'question',algebra));
     await ready(page);
+    await page.locator('#questionPicker').click();
     await page.locator('#browseBtn').click();
     await page.locator('#search').fill('Venn diagram');
     const found = page.locator('#exerciseList .exercise-question[data-question-id^="g9-ch1-"]').first();
@@ -240,6 +241,7 @@ async function navigateOffline(browser, base) {
     await page.goto(base+link(9,'question',algebra));
     await ready(page);
     await page.locator('#langEn').click();
+    await page.locator('#questionPicker').click();
     await page.locator('#browseBtn').click();
     await page.locator('#search').fill('Venn diagram');
     const target = page.locator('#exerciseList .exercise-question[data-question-id^="g9-ch1-"]').first();

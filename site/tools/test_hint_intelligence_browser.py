@@ -82,6 +82,8 @@ def main():
                 check_cases = CASES if width == 390 else CASES[:7]
                 for grade, qid in check_cases:
                     page.goto(f"{base}/index.html?class={grade}&question={qid}", wait_until="domcontentloaded")
+                    assert page.locator("#g9GeometryHint").is_hidden()
+                    page.locator(".vp-toggle [data-mode=detailed]").click()
                     page.wait_for_selector("#g9GeometryHint summary", state="visible", timeout=10000)
 
                     # Collapsed by default
@@ -122,6 +124,8 @@ def main():
 
                     # Confirm navigating via Next resets hint to collapsed and does not show stale hint
                     page.goto(f"{base}/index.html?class=10&question=c10-2-ex2-2-q1", wait_until="domcontentloaded")
+                    assert page.locator("#g9GeometryHint").is_hidden()
+                    page.locator(".vp-toggle [data-mode=detailed]").click()
                     page.wait_for_selector("#g9GeometryHint summary", state="visible", timeout=10000)
                     page.locator("#langEn").evaluate("b => b.click()")
                     page.locator("#g9GeometryHint summary").click()

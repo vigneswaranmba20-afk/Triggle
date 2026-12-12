@@ -8,6 +8,7 @@ const targets=Object.entries(loadHints().TriggleG9FrontierHints);
 const route=id=>'?class=9&question='+id;
 
 async function checkHint(page,id,hint,lang){
+  await page.locator('.vp-toggle [data-mode=detailed]').click();
   const details=page.locator('.why-step-g9[data-question="'+id+'"][data-step="'+(hint.step+1)+'"]');
   await details.locator('summary').click();
   const body=details.locator('.why-step-panel');
