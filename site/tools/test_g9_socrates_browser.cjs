@@ -202,11 +202,20 @@ async function main() {
     }
     app=live?null:await server(staged||temporary||site);
     const base=live||app.base+'/';
+    // Deterministic local-release test: the staged package already contains a
+    // verified sync manifest. Never depend on cross-origin production requests
+    // (especially WebKit CORS policy) while testing student UI locally.
+    const localSyncManifest=!live&&fs.existsSync(path.join(staged||temporary||site,'sync/manifest.json'))
+      ? new URL('sync/manifest.json',base).href : null;
     browser=engine==='webkit'?await webkit.launch():await chromium.launch(launchOptions());
     const options={viewport:{width:390,height:844},serviceWorkers:'block'};
     const openPage=async()=>{
       const page=await browser.newPage(options);
       page.setDefaultNavigationTimeout(60000);
+      if(localSyncManifest) await page.addInitScript(manifestUrl=>{
+        if(location.hostname==='127.0.0.1'||location.hostname==='localhost')
+          localStorage.setItem('samacheer.sync.testManifestUrl',manifestUrl);
+      },localSyncManifest);
       page.on('pageerror',error=>failures.push({error:error.message,url:page.url()}));
       return page;
     };
@@ -224,6 +233,9 @@ async function main() {
           if(!opened||live) {
             await page.goto(baseRoute(base,id),{waitUntil:'domcontentloaded'});
             await page.locator('.vp-toggle').waitFor();
+            if(localSyncManifest) assert.equal(
+              await page.evaluate(()=>window.SamacheerSync?.resolveManifestUrl()),
+              localSyncManifest,'Staged curriculum sync must stay on the tested local origin');
             opened=true;
           } else {
             await page.evaluate(url=>{
