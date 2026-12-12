@@ -111,6 +111,20 @@
         "examYearTags": [],
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
+      },
+      "answerKey": {
+        "en": {
+          "url": "https://drive.google.com/uc?export=download&id=1Dqkv0vdxx8cPaHxKdg2AtoVcvt0U2cvf",
+          "official": true,
+          "publisher": "DGE",
+          "verifiedAt": "2026-12-11"
+        },
+        "ta": {
+          "url": "https://drive.google.com/uc?export=download&id=1QA6f4dnLPoAJrdzh1EtHUlbjnqPhEjzq",
+          "official": true,
+          "publisher": "DGE",
+          "verifiedAt": "2026-12-11"
+        }
       }
     },
     {
@@ -188,6 +202,20 @@
         "examYearTags": [],
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
+      },
+      "answerKey": {
+        "en": {
+          "url": "https://drive.google.com/uc?export=download&id=1pM6ZnjogsQtpWMPR8oSufDOhZXmX7lAZ",
+          "official": false,
+          "publisher": "Sura Guides",
+          "verifiedAt": "2026-12-11"
+        },
+        "ta": {
+          "url": "https://drive.google.com/uc?export=download&id=1oEm9XWQ4YFw-NsR-RIIy3kN6Mo-mUtqC",
+          "official": false,
+          "publisher": "சுரா வழிகாட்டி",
+          "verifiedAt": "2026-12-11"
+        }
       }
     },
     {
@@ -263,6 +291,20 @@
         "examYearTags": [],
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
+      },
+      "answerKey": {
+        "en": {
+          "url": "https://padasalai.info/wp-content/uploads/2025/04/12th-Mathematics-EM-Official-Answer-Key-to-Public-Exam-March-2025-Question-Paper-English-Medium-PDF-Download.pdf",
+          "official": true,
+          "publisher": "DGE",
+          "verifiedAt": "2026-12-11"
+        },
+        "ta": {
+          "url": "https://padasalai.info/wp-content/uploads/2025/04/12th-Mathematics-TM-Official-Answer-Key-to-Public-Exam-March-2025-Question-Paper-Tamil-Medium-PDF-Download.pdf",
+          "official": true,
+          "publisher": "DGE",
+          "verifiedAt": "2026-12-11"
+        }
       }
     },
     {
@@ -416,6 +458,20 @@
         "examYearTags": [],
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
+      },
+      "answerKey": {
+        "en": {
+          "url": "https://padasalai.info/wp-content/uploads/2024/04/12th-Maths-Public-Exam-March-2024-Official-Answer-key-English-Medium-PDF-Download.pdf",
+          "official": true,
+          "publisher": "DGE",
+          "verifiedAt": "2026-12-11"
+        },
+        "ta": {
+          "url": "https://padasalai.info/wp-content/uploads/2024/04/12th-Maths-Public-Exam-March-2024-Official-Answer-key-Tamil-Medium-PDF-Download.pdf",
+          "official": true,
+          "publisher": "DGE",
+          "verifiedAt": "2026-12-11"
+        }
       }
     },
     {
@@ -569,6 +625,20 @@
         "examYearTags": [],
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
+      },
+      "answerKey": {
+        "en": {
+          "url": "https://padasalai.info/wp-content/uploads/2023/04/12th-Maths-EM-Official-Answer-Key-to-Public-Exam-March-2023-English-Medium.pdf",
+          "official": true,
+          "publisher": "DGE",
+          "verifiedAt": "2026-12-11"
+        },
+        "ta": {
+          "url": "https://padasalai.info/wp-content/uploads/2023/04/12th-Maths-TM-Official-Answer-Key-to-Public-Exam-March-2023-Tamil-Medium-PDF-Download.pdf",
+          "official": true,
+          "publisher": "DGE",
+          "verifiedAt": "2026-12-11"
+        }
       }
     },
     {
@@ -644,6 +714,20 @@
         "examYearTags": [],
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
+      },
+      "answerKey": {
+        "en": {
+          "url": "https://padasalai.info/wp-content/uploads/2022/05/12th-Maths-EM-Official-Answer-Keys-for-Public-Exam-May-2022-PDF-Download.pdf",
+          "official": true,
+          "publisher": "DGE",
+          "verifiedAt": "2026-12-11"
+        },
+        "ta": {
+          "url": "https://padasalai.info/wp-content/uploads/2022/05/12th-Maths-TM-Official-Answer-Keys-for-Public-Exam-May-2022-PDF-Download.pdf",
+          "official": true,
+          "publisher": "DGE",
+          "verifiedAt": "2026-12-11"
+        }
       }
     }
   ]

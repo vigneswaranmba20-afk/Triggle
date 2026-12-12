@@ -77,7 +77,13 @@ async function checkPublic(base, browser) {
   assert.deepEqual(await page.locator('.ep-card').evaluateAll(cards => cards.map(card => Number(card.dataset.year))),
     publicManifest.papers.map(paper => paper.year));
   assert.deepEqual(loaded, ['/exam-papers/g12/manifest.json'], 'Do not load paper or chapter packs on the landing page');
-  assert.equal(await page.locator('.ep-card a:not([download])').count(), 0, 'PDF is the only paper-card action');
+  const g12WithKeys = publicManifest.papers.filter(paper => paper.answerKey);
+  assert.equal(await page.locator('.ep-card a:not([download]):not([data-answer-key])').count(), 0,
+    'Only PDF download and verified answer-key links appear on paper cards');
+  assert.equal(await page.locator('.ep-card a[data-answer-key]').count(), g12WithKeys.length,
+    'Verified answer keys appear only on papers with verified sources');
+  assert.deepEqual(await page.locator('.ep-card a[data-answer-key]').evaluateAll(links => links.map(link => link.href)),
+    g12WithKeys.map(paper => paper.answerKey.en.url));
   assert.equal(await page.locator('.ep-card a[download]').count(), publicManifest.papers.length, 'Paper cards offer Mathematics-only PDF downloads');
   assert.equal(await page.locator('.ep-card > :not(h2, .ep-card-actions)').count(), 0);
 
@@ -176,7 +182,9 @@ async function checkPublic(base, browser) {
   await page.goto(route(base, { lang: 'ta' }));
   await page.locator('.ep-card').first().waitFor();
   assert.equal(await page.getByRole('link', { name: 'கடைசியாகப் பார்த்த வினாவைத் தொடரவும்' }).count(), 0);
-  assert.equal(await page.locator('.ep-card a:not([download])').count(), 0);
+  assert.equal(await page.locator('.ep-card a:not([download]):not([data-answer-key])').count(), 0);
+  assert.deepEqual(await page.locator('.ep-card a[data-answer-key]').evaluateAll(links => links.map(link => link.href)),
+    g12WithKeys.map(paper => paper.answerKey.ta.url));
   assert.equal(await page.locator('.ep-card > :not(h2, .ep-card-actions)').count(), 0);
   await page.goto(route(base, { lang: 'en' }));
   await page.locator('.ep-card').first().waitFor();

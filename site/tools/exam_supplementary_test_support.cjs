@@ -135,7 +135,7 @@ async function checkSupplementarySession(browser, grade) {
           assert.equal(digest(await fs.readFile(await saved.path())), paper.mathsOnlyPdf.sha256);
           assert.notEqual(paper.mathsOnlyPdf.sha256, mainPaper.mathsOnlyPdf.sha256);
         }
-        assert.equal(await card.locator('a:not([download])').count(), 0, 'Supplementary cards offer only PDF downloads');
+        assert.equal(await card.locator('a:not([download]):not([data-answer-key])').count(), 0, 'Supplementary cards offer only PDF downloads and verified answer keys');
         await page.goto(route({ lang, paper: session }));
         await page.locator(`.ep-question-link[data-exam-id="${id}"]`).click();
         await metadata.waitFor();
