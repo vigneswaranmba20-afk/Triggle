@@ -16,7 +16,7 @@ const cylinder = 'g10-ch7-cylinder-surface-area';
 const englishStream = /\/g10-ch7-cylinder-surface-area\/eb43f9ac[a-f0-9]{56}\.mp4$/;
 const media = /\.(?:mp4|webm|wav|mp3|aac)(?:$|\?)/i;
 const showcase = '[data-spotlight-showcase], .home-video-showcase, [data-video-library-link]';
-const sections = ['discover-home-classes', 'home-exam-section', 'home-copyright'];
+const sections = ['discover-home-classes', 'home-copyright'];
 
 async function run() {
   execFileSync(process.execPath, [path.join(__dirname, 'build_video_showcase_catalog.cjs'), '--check'], {stdio: 'inherit'});
@@ -54,17 +54,14 @@ async function run() {
       assert.equal(await page.locator('html').getAttribute('lang'), lang);
       await page.goBack();
       await page.locator('body:not(.ver-starting)').waitFor();
-      const links = page.locator('.home-exam-entry');
-      assert.equal(await links.count(), 2);
-      await links.last().click();
-      await page.locator('.ep-card').first().waitFor();
-      assert.equal(new URL(page.url()).searchParams.get('mode'), 'public');
-      assert.equal(await page.locator('html').getAttribute('lang'), lang);
-      await page.goBack();
-      await page.locator('body:not(.ver-starting)').waitFor();
-      await links.first().click();
-      await page.locator('.ep-card').first().waitFor();
-      assert.equal(new URL(page.url()).searchParams.get('class'), null);
+      assert.equal(await page.locator('.home-exam-section, [data-exam-papers-entry]').count(), 0);
+      for (const grade of [10, 12]) {
+        const query = new URLSearchParams({lang, ...(grade === 12 && {class: '12', mode: 'public'})});
+        await page.goto(srv.base + '/exam-papers/?' + query);
+        await page.locator('.ep-card').first().waitFor();
+        assert.equal(await page.locator('html').getAttribute('lang'), lang);
+        assert(await page.locator('.ep-card a[data-answer-key]').count() > 0);
+      }
 
       requests.length = 0;
       await page.goto(srv.base + '/?class=10&chapter=g10-ch7&section=concepts&concept=1&lang=' + lang);
