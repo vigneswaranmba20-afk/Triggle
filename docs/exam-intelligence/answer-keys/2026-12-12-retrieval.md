@@ -51,7 +51,7 @@ Visual inspection also resolved two extraction errors: the square root in Q30 an
 | 19 | 8 | 20 | c |
 | 20 | 12 | 5 | c |
 
-The separate one-page PDF repeats this reference table and clearly identifies it as an independently derived companion. Use the original scheme directly for Q21-47.
+The separate one-page PDF repeats this reference table and clearly identifies it as an independently derived companion. At the user's request, the guide link and explanation have been removed from the student interface. The PDF is preserved only in this provenance archive as `march-2026-booklet-m-reference.pdf`; it is not part of the public site. March key links retain a compact **Codes A/B** label identifying the original scheme's ordering. Use the original scheme directly for Q21-47.
 
 ## July 2024: matching evidence
 
