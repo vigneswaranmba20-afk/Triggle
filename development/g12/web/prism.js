@@ -59,7 +59,10 @@ window.PrismLessons = (() => {
     '022':["tan⁻¹ x","<path d=\"M10 26H86M10 58H86\" stroke-dasharray=\"3 3\"/><path d=\"M10 54C38 54 42 30 86 30\"/>","Understand open endpoints and asymptotes.","திறந்த முனைகளையும் தொலைத்தொடுகோடுகளையும் அறிக."],
     '023':["sec⁻¹ x","<path d=\"M10 42H86\" stroke-dasharray=\"3 3\"/><path d=\"M10 36Q29 30 33 18M61 66Q66 49 86 47\"/>","Compare the three reciprocal inverse functions.","மூன்று தலைகீழி நேர்மாறுகளை ஒப்பிடுக."],
     '024':["θ → α","<circle cx=\"46\" cy=\"41\" r=\"22\"/><path d=\"M18 41H74M46 15V67M46 41L26 30M46 41L66 30\"/>","Fold an angle into its principal range.","கோணத்தை முதன்மை வீச்சகத்திற்கு மாற்றுக."],
-    '025':["A + B","<path d=\"M17 58H73M17 58V18M17 58L57 30M36 58A19 19 0 0 0 31 44\"/>","Check the angle range before applying identities.","முற்றொருமைக்கு முன் கோண வீச்சகத்தைச் சரிபார்க்கவும்."]
+    '025':["A + B","<path d=\"M17 58H73M17 58V18M17 58L57 30M36 58A19 19 0 0 0 31 44\"/>","Check the angle range before applying identities.","முற்றொருமைக்கு முன் கோண வீச்சகத்தைச் சரிபார்க்கவும்."],
+    '026':["(x−h)²","<circle cx=\"41\" cy=\"39\" r=\"21\"/><path d=\"M41 39H55V23Z\"/><circle cx=\"41\" cy=\"39\" r=\"2\"/>","Build the circle from a radius and a right triangle.","ஆரத்திலிருந்தும் செங்கோண முக்கோணத்திலிருந்தும் வட்டத்தை உருவாக்குக."],
+    '027':["r² = g²+f²−c","<rect x=\"22\" y=\"24\" width=\"32\" height=\"32\"/><path d=\"M22 45H54M43 24V56\"/><circle cx=\"62\" cy=\"38\" r=\"12\"/>","Complete the square to reveal a hidden circle.","முழு வர்க்கமாக்கி மறைந்த வட்டத்தைக் காண்க."],
+    '028':["y² = 4ax","<path d=\"M26 18V62\" stroke-dasharray=\"3 3\"/><path d=\"M64 18Q8 40 64 62M26 28H49L45 40\"/><circle cx=\"45\" cy=\"40\" r=\"2\"/>","See why two equal distances create a parabola.","இரு சமத் தொலைவுகள் பரவளையத்தை உருவாக்குவதை அறிக."]
   };
   const completed = new Set();
   const completionKey = lesson => 'prism-finished-v1:' + lesson.id + ':' + lesson.src;

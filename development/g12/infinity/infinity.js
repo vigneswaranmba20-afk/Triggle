@@ -50,10 +50,17 @@ window.InfinityReview = (() => {
   }
 
   function journey(chapter) {
-    if (window.PrismFusion?.journey(chapter).length) return window.PrismFusion.journey(chapter);
-    return [...legacyConcepts, ...lessons].filter(entry => entry.chapter === chapter).map(entry => ({
+    const fusion = window.PrismFusion?.journey(chapter) ?? [];
+    const baseline = [...legacyConcepts, ...lessons].filter(entry => entry.chapter === chapter).map(entry => ({
       ...entry, route: conceptHash(entry.id)
     }));
+    if (chapter === 5 && fusion.length) {
+      const entries = [...fusion, ...baseline.filter(entry => !fusion.some(lesson => lesson.id === entry.id))];
+      const order = ["g12-ch5-circle-standard-equation","g12-ch5-circle-general-equation","g12-ch5-circle-tangent-normal","g12-ch5-parabola-focus-directrix","g12-ch5-focus-and-directrix","g12-ch5-ellipse-hyperbola-parameters"];
+      const byId = new Map(entries.map(entry => [entry.id, entry]));
+      return [...order.filter(id => byId.has(id)).map(id => byId.get(id)), ...entries.filter(entry => !order.includes(entry.id))];
+    }
+    return fusion.length ? fusion : baseline;
   }
 
   function chapterLinks(chapter) {

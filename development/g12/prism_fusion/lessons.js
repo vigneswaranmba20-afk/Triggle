@@ -552,6 +552,141 @@ window.PrismFusion = (() => {
     }
   ]);
 
+  // Chapter 5 partial PRISM release: preserve all existing Infinity lessons.
+  lessons.push(...[
+  {
+    "id": "g12-ch5-circle-standard-equation",
+    "chapter": 5,
+    "route": "concept/g12-ch5-circle-standard-equation",
+    "sections": [
+      "5.2"
+    ],
+    "title": {
+      "en": "A circle: discover its equation",
+      "ta": "வட்டம்: அதன் சமன்பாட்டைக் கண்டறிதல்"
+    },
+    "opening": {
+      "en": "A circle is the set of all points «P(x,y)» at a fixed positive distance «r» from a fixed centre «C(h,k)». The radius is a length, not a squared length. Imagine moving P while keeping the length CP unchanged.",
+      "ta": "நிலையான மையம் «C(h,k)»-இலிருந்து ஒரே நேர்மத் தொலைவு «r»-இல் உள்ள அனைத்துப் புள்ளிகள் «P(x,y)»-இன் கணமே வட்டம். ஆரம் ஒரு நீளம்; அதன் வர்க்கம் அன்று. CP-ன் நீளம் மாறாமல் P-ஐ நகர்த்துவதாகக் கற்பனை செய்க."
+    },
+    "rules": [
+      "CP=\\sqrt{(x-h)^2+(y-k)^2}",
+      "(x-h)^2+(y-k)^2=r^2,\\quad r>0",
+      "C=(0,0)\\implies x^2+y^2=r^2"
+    ],
+    "reason": {
+      "en": "Draw a horizontal segment from C to «(x,k)» and a vertical segment from there to P. Their lengths are «|x-h|» and «|y-k|». By Pythagoras, the square of CP equals the sum of the squares of these two lengths. Since «CP=r», we obtain the circle equation. Conversely, every point satisfying it has distance r from C. Changing h or k moves the centre; changing r changes the size.",
+      "ta": "C-இலிருந்து «(x,k)» வரை கிடைக்கோட்டையும், அங்கிருந்து P வரை செங்குத்துக் கோட்டையும் வரைக. அவற்றின் நீளங்கள் «|x-h|», «|y-k|». பிதாகரஸ் தேற்றப்படி CP-ன் வர்க்கம் இவ்விரு நீளங்களின் வர்க்கங்களின் கூடுதலுக்குச் சமம். «CP=r» என்பதால் வட்டச் சமன்பாடு கிடைக்கிறது. மறுதலையாக, சமன்பாட்டை நிறைவு செய்யும் ஒவ்வொரு புள்ளியும் C-இலிருந்து r தொலைவில் இருக்கும். h அல்லது k மாறினால் மையம் நகரும்; r மாறினால் அளவு மாறும்."
+    },
+    "example": {
+      "en": "Centre «(2,-1)», radius 5. Substitute «h=2,\\ k=-1,\\ r=5». Then «(x-2)^2+(y-(-1))^2=5^2». Simplify to «(x-2)^2+(y+1)^2=25». Verify: the point «(7,-1)» satisfies the equation because «5^2+0^2=25».",
+      "ta": "மையம் «(2,-1)», ஆரம் 5. «h=2,\\ k=-1,\\ r=5» எனப் பதிலிடுக. «(x-2)^2+(y-(-1))^2=5^2». சுருக்கினால் «(x-2)^2+(y+1)^2=25». சரிபார்ப்பு: «(7,-1)» என்ற புள்ளிக்கு «5^2+0^2=25» என்பதால் அது வட்டத்தில் உள்ளது."
+    },
+    "exam": {
+      "en": "Write the standard form first. Inside each bracket subtract the corresponding centre coordinate. The right-hand side is «r^2», not r. If an equation gives 25, the radius is 5.",
+      "ta": "முதலில் திட்ட வடிவத்தை எழுதுக. ஒவ்வொரு அடைப்புக்குறிக்குள்ளும் மையத்தின் தொடர்புடைய ஆயத்தொலைவைக் கழிக்கவும். வலப்புறம் «r^2» ஆகும்; r அன்று. வலப்புறம் 25 எனில் ஆரம் 5."
+    },
+    "check": {
+      "en": "Centre «(-1,2)», radius 4. Which equation is correct? A: «(x-1)^2+(y+2)^2=16». B: «(x+1)^2+(y-2)^2=16». C: «(x+1)^2+(y-2)^2=4». D: «x^2+y^2=16».",
+      "ta": "மையம் «(-1,2)», ஆரம் 4. சரியான சமன்பாடு எது? A: «(x-1)^2+(y+2)^2=16». B: «(x+1)^2+(y-2)^2=16». C: «(x+1)^2+(y-2)^2=4». D: «x^2+y^2=16»."
+    },
+    "answer": {
+      "en": "B. Subtract −1 to obtain x+1; subtract 2 to obtain y−2. The radius squared is «4^2=16».",
+      "ta": "B. −1-ஐக் கழித்தால் x+1; 2-ஐக் கழித்தால் y−2. ஆரத்தின் வர்க்கம் «4^2=16»."
+    },
+    "scene": "prismCircleStandard",
+    "practiceConcept": "g12-ch5-circle-tangent-normal"
+  },
+  {
+    "id": "g12-ch5-circle-general-equation",
+    "chapter": 5,
+    "route": "concept/g12-ch5-circle-general-equation",
+    "sections": [
+      "5.2"
+    ],
+    "title": {
+      "en": "A circle in disguise: completing the square",
+      "ta": "மறைந்திருக்கும் வட்டம்: முழு வர்க்கமாக்குதல்"
+    },
+    "opening": {
+      "en": "An expanded circle equation hides its centre and radius. Completing the square reveals them. First ensure the coefficients of «x^2» and «y^2» are equal and nonzero, and there is no xy term; divide by the common coefficient to make both equal to 1.",
+      "ta": "விரிக்கப்பட்ட வட்டச் சமன்பாட்டில் மையமும் ஆரமும் மறைந்திருக்கும். முழு வர்க்கமாக்குதல் அவற்றை வெளிப்படுத்தும். முதலில் «x^2», «y^2»-ன் கெழுக்கள் சமமாகவும் பூச்சியமற்றும் உள்ளனவா, xy உறுப்பு இல்லையா எனக் காண்க. பொதுக் கெழுவால் வகுத்து அவற்றை 1 ஆக்குக."
+    },
+    "rules": [
+      "x^2+2gx+y^2+2fy+c=0",
+      "(x+g)^2+(y+f)^2=g^2+f^2-c",
+      "C=(-g,-f),\\quad r=\\sqrt{g^2+f^2-c}\\quad\\text{if }g^2+f^2-c>0"
+    ],
+    "reason": {
+      "en": "Half the coefficient of x is g. Add «g^2» to make «x^2+2gx+g^2=(x+g)^2». Do the same for y with «f^2». Add both amounts to the right side too, to preserve equality. The new right side «s=g^2+f^2-c» is a squared distance. If s is positive, there is a real circle; if s is zero, only the centre satisfies the equation; if s is negative, no real point satisfies it.",
+      "ta": "x-ன் கெழுவின் பாதி g. «g^2»-ஐக் கூட்டினால் «x^2+2gx+g^2=(x+g)^2». y-க்கும் «f^2»-ஐக் கூட்டுக. சமநிலையைப் பாதுகாக்க இரண்டையும் வலப்புறத்திலும் கூட்டுக. புதிய வலப்புறம் «s=g^2+f^2-c» என்பது தொலைவின் வர்க்கம். s மிகை எனில் மெய் வட்டம்; பூச்சியம் எனில் மையம் மட்டுமே தீர்வு; குறை எனில் மெய்ப் புள்ளி இல்லை."
+    },
+    "example": {
+      "en": "Find the centre and radius of «x^2+y^2-6x+4y-12=0». Rearrange: «(x^2-6x)+(y^2+4y)=12». Half the linear coefficients gives −3 and 2; square them to get 9 and 4. Add both to each side: «(x-3)^2+(y+2)^2=12+9+4=25». Hence centre «(3,-2)» and radius 5.",
+      "ta": "«x^2+y^2-6x+4y-12=0»-ன் மையத்தையும் ஆரத்தையும் காண்க. «(x^2-6x)+(y^2+4y)=12» என மாற்றுக. நேரியல் கெழுக்களின் பாதிகள் −3, 2; அவற்றின் வர்க்கங்கள் 9, 4. இருபுறமும் கூட்டினால் «(x-3)^2+(y+2)^2=12+9+4=25». எனவே மையம் «(3,-2)», ஆரம் 5."
+    },
+    "exam": {
+      "en": "Read g and f as half the linear coefficients, not the full coefficients. Do not use the radius formula until the squared coefficients have been normalized. Check the sign of «g^2+f^2-c» before taking its square root.",
+      "ta": "g, f என்பவை நேரியல் கெழுக்களின் பாதிகள்; முழுக் கெழுக்கள் அல்ல. வர்க்க உறுப்புகளின் கெழுக்களை 1 ஆக்கிய பிறகே ஆரச் சூத்திரத்தைப் பயன்படுத்துக. வர்க்க மூலம் எடுப்பதற்கு முன் «g^2+f^2-c»-ன் குறியைச் சரிபார்க்கவும்."
+    },
+    "check": {
+      "en": "For «x^2+y^2+4x-6y-3=0», what are the centre and radius? A: «(2,-3),4». B: «(-2,3),16». C: «(-2,3),4». D: «(-4,6),4».",
+      "ta": "«x^2+y^2+4x-6y-3=0»-ன் மையமும் ஆரமும் எவை? A: «(2,-3),4». B: «(-2,3),16». C: «(-2,3),4». D: «(-4,6),4»."
+    },
+    "answer": {
+      "en": "C. «g=2,\\ f=-3,\\ c=-3». Centre «(-2,3)»; squared radius «4+9+3=16», hence radius 4.",
+      "ta": "C. «g=2,\\ f=-3,\\ c=-3». மையம் «(-2,3)»; ஆரத்தின் வர்க்கம் «4+9+3=16», எனவே ஆரம் 4."
+    },
+    "scene": "prismCircleGeneral",
+    "practiceConcept": "g12-ch5-circle-tangent-normal"
+  },
+  {
+    "id": "g12-ch5-parabola-focus-directrix",
+    "chapter": 5,
+    "route": "concept/g12-ch5-parabola-focus-directrix",
+    "sections": [
+      "5.3"
+    ],
+    "title": {
+      "en": "A parabola: the secret of two equal distances",
+      "ta": "பரவளையம்: இரு சமத் தொலைவுகளின் இரகசியம்"
+    },
+    "opening": {
+      "en": "A parabola is the set of points equally distant from a fixed point (focus) and a fixed line (directrix). Measure the distance to the line along a perpendicular. Start with «F(a,0)» and directrix «x=-a», where a is positive.",
+      "ta": "ஒரு நிலையான புள்ளி (குவியம்), ஒரு நிலையான கோடு (இயக்குவரை) ஆகியவற்றிலிருந்து சமத் தொலைவில் உள்ள புள்ளிகளின் கணம் பரவளையம். கோட்டிலிருந்து தொலைவைச் செங்குத்தாக அளக்கவும். a மிகை எனக் கொண்டு குவியம் «F(a,0)», இயக்குவரை «x=-a» என அமைக்கவும்."
+    },
+    "rules": [
+      "PF=\\sqrt{(x-a)^2+y^2}",
+      "PQ=|x+a|",
+      "PF=PQ\\implies y^2=4ax,\\quad a>0",
+      "V=(0,0),\\ F=(a,0)",
+      "L_1=(a,2a),\\quad L_2=(a,-2a)"
+    ],
+    "reason": {
+      "en": "Let «P(x,y)» be on the curve and «Q(-a,y)» its perpendicular foot on the directrix. Both distances are nonnegative. Square their equality to get «(x-a)^2+y^2=(x+a)^2». Expanding gives «x^2-2ax+a^2+y^2=x^2+2ax+a^2». Cancel identical terms and add 2ax to both sides: «y^2=4ax». The curve opens right; the x-axis is its symmetry axis. The chord through F perpendicular to the axis is the latus rectum. Setting x=a gives «y=\\pm2a», so its length is «4a».",
+      "ta": "வளைவரையில் «P(x,y)», இயக்குவரையில் அதன் செங்குத்து அடிப்புள்ளி «Q(-a,y)» என்க. இரு தொலைவுகளும் குறைவற்றவை. சமத்தை வர்க்கப்படுத்தினால் «(x-a)^2+y^2=(x+a)^2». விரித்தால் «x^2-2ax+a^2+y^2=x^2+2ax+a^2». சம உறுப்புகளை நீக்கி 2ax-ஐ இருபுறமும் கூட்டினால் «y^2=4ax». வளைவரை வலப்புறம் திறக்கும்; x-அச்சு அதன் சமச்சீர் அச்சு. குவியம் வழியாக அச்சுக்குச் செங்குத்தாகச் செல்லும் நாண் குவியநாண். x=a எனப் பதிலிட்டால் «y=\\pm2a»; அதன் நீளம் «4a»."
+    },
+    "example": {
+      "en": "For «y^2=12x», compare with «y^2=4ax». Then «a=12/4=3». Vertex «(0,0)», focus «(3,0)», directrix «x=-3», latus rectum endpoints «(3,6)» and «(3,-6)», length 12. Verify the endpoint «(3,6)»: its distance to F is 6 and its distance to x=−3 is also 6.",
+      "ta": "«y^2=12x»-ஐ «y^2=4ax»-உடன் ஒப்பிடுக. «a=12/4=3». உச்சி «(0,0)», குவியம் «(3,0)», இயக்குவரை «x=-3», குவியநாணின் முனைகள் «(3,6)», «(3,-6)», நீளம் 12. «(3,6)» முனையைச் சரிபார்க்கவும்: F-இலிருந்து தொலைவு 6; x=−3-இலிருந்தும் தொலைவு 6."
+    },
+    "exam": {
+      "en": "The coefficient 12 is 4a, not a. Identify the squared variable and sign before choosing the opening direction. This lesson covers the right-opening standard form; the existing focus-and-directrix concept treats the other directions.",
+      "ta": "12 என்ற கெழு 4a ஆகும்; a அன்று. திறக்கும் திசையைத் தேர்ந்தெடுக்கும் முன் வர்க்க உறுப்பையும் குறியையும் காண்க. இப்பாடம் வலப்புறம் திறக்கும் திட்ட வடிவத்தைக் குறிக்கிறது; மற்ற திசைகளை ஏற்கெனவே உள்ள குவியம், இயக்குவரை பாடத்தில் காணலாம்."
+    },
+    "check": {
+      "en": "For «y^2=20x», find focus, directrix and latus rectum length. A: «(5,0),\\ x=-5,\\ 20». B: «(20,0),\\ x=-20,\\ 5». C: «(0,5),\\ y=-5,\\ 20». D: «(-5,0),\\ x=5,\\ 20».",
+      "ta": "«y^2=20x»-ன் குவியம், இயக்குவரை, குவியநாணின் நீளம் காண்க. A: «(5,0),\\ x=-5,\\ 20». B: «(20,0),\\ x=-20,\\ 5». C: «(0,5),\\ y=-5,\\ 20». D: «(-5,0),\\ x=5,\\ 20»."
+    },
+    "answer": {
+      "en": "A. «4a=20» gives a=5. The focus is 5 units right of the vertex and the directrix 5 units left. The length is 20.",
+      "ta": "A. «4a=20» என்பதால் a=5. குவியம் உச்சிக்கு வலப்புறம் 5 அலகுகள்; இயக்குவரை இடப்புறம் 5 அலகுகள். நீளம் 20."
+    },
+    "scene": "prismParabola",
+    "practiceConcept": "g12-ch5-focus-and-directrix"
+  }
+]);
+
   const figures = {
     'complex-lab-5': ['locus', pair(
       'The circle is centred at (2, −1). The segment from the centre to (5, −1) is 3 units long.',

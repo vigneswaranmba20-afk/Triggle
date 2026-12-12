@@ -142,6 +142,27 @@ def main(url, screenshots, live_media):
                     page.go_back()
                     page.evaluate("location.hash='home'")
                     expect(page.locator("main")).to_have_attribute("data-route", "home")
+                # Chapter 5 is a partial Fusion journey: existing Infinity routes must remain accessible.
+                page.evaluate("location.hash='concepts-5'")
+                expect(page.locator("main")).to_have_attribute("data-route", "concepts-5")
+                for slug in ["g12-ch5-circle-standard-equation","g12-ch5-circle-general-equation","g12-ch5-circle-tangent-normal","g12-ch5-parabola-focus-directrix","g12-ch5-focus-and-directrix","g12-ch5-ellipse-hyperbola-parameters"]:
+                    expect(page.locator(f'ol.concept-index a[href="#concept/{slug}"]')).to_have_count(1)
+                for slug, video_id in [["g12-ch5-circle-standard-equation","026"],["g12-ch5-circle-general-equation","027"],["g12-ch5-parabola-focus-directrix","028"]]:
+                    page.evaluate("(route)=>location.hash=route", "concept/" + slug)
+                    expect(page.locator("main")).to_have_attribute("data-route", "concept/" + slug)
+                    expect(page.locator("main h1")).to_be_visible()
+                    expect(page.locator(f'[data-lesson="{video_id}"]')).to_be_visible()
+                    expect(page.locator("main video")).to_have_count(0)
+                    explorer = page.locator(".fusion-ch4-explorer")
+                    expect(explorer.locator("svg.infinity-graph")).to_be_visible()
+                    for slider in explorer.locator("input[type=range]").all():
+                        slider.focus()
+                        page.keyboard.press("Home")
+                        page.keyboard.press("End")
+                    assert page.locator(".katex-error").count() == 0, slug
+                    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), (width, lang, slug)
+                    if width in (320,390):
+                        explorer.screenshot(path=str(screenshots / f"{slug}-{lang}-{width}.png"))
                 page.reload()
                 expect(page.locator("html")).to_have_attribute("lang", lang)
             if width == 390:

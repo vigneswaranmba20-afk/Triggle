@@ -194,5 +194,29 @@ window.PrismFusionMedia = Object.freeze({
       "duration": "4:22",
       "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch4/PRISM_025_The_Hidden_Symphony_of_Inverse_Trigonometric_Identities_Portrait.mp4"
     }
+  ],
+  "concept/g12-ch5-circle-standard-equation": [
+    {
+      "id": "026",
+      "title": "The Hidden Equation of a Circle",
+      "duration": "2:44",
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch5/PRISM_026_The_Hidden_Equation_of_a_Circle_Portrait.mp4"
+    }
+  ],
+  "concept/g12-ch5-circle-general-equation": [
+    {
+      "id": "027",
+      "title": "The Circle in Disguise",
+      "duration": "3:16",
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch5/PRISM_027_The_Circle_in_Disguise_Portrait.mp4"
+    }
+  ],
+  "concept/g12-ch5-parabola-focus-directrix": [
+    {
+      "id": "028",
+      "title": "The Secret of the Parabola",
+      "duration": "3:26",
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch5/PRISM_028_The_Secret_of_the_Parabola_Portrait.mp4"
+    }
   ]
 });

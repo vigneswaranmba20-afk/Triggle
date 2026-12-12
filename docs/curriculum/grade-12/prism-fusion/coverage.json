@@ -1156,6 +1156,171 @@
         "test_browser.py",
         "../infinity/test_models.cjs"
       ]
+    },
+    {
+      "chapter": 5,
+      "id": "g12-ch5-circle-standard-equation",
+      "section": "5.2",
+      "sections": [
+        "5.2"
+      ],
+      "sectionStartPrintedPage": {
+        "en": 173,
+        "ta": 190
+      },
+      "sectionStartPdfPage": {
+        "en": 181,
+        "ta": 198
+      },
+      "sectionAnchors": [
+        {
+          "section": "5.2",
+          "printed": {
+            "en": 173,
+            "ta": 190
+          },
+          "pdf": {
+            "en": 181,
+            "ta": 198
+          }
+        }
+      ],
+      "baseline": {
+        "en": "new PRISM concept; existing Infinity routes preserved",
+        "ta": "new PRISM concept; existing Infinity routes preserved"
+      },
+      "objective": "A circle: discover its equation",
+      "prerequisite": "Coordinate plane and Pythagoras; square expansion",
+      "examSkill": "Construct and read standard circle equations",
+      "videoIds": [
+        "026"
+      ],
+      "diagram": "prismCircleStandard",
+      "remaining": [
+        "Direct source-page reconciliation against 2025 English and Tamil SCERT books",
+        "Independent Tamil editorial review",
+        "Public video playback and full narration alignment",
+        "Mobile and CI validation"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py",
+        "../infinity/test_models.cjs"
+      ]
+    },
+    {
+      "chapter": 5,
+      "id": "g12-ch5-circle-general-equation",
+      "section": "5.2",
+      "sections": [
+        "5.2"
+      ],
+      "sectionStartPrintedPage": {
+        "en": 173,
+        "ta": 190
+      },
+      "sectionStartPdfPage": {
+        "en": 181,
+        "ta": 198
+      },
+      "sectionAnchors": [
+        {
+          "section": "5.2",
+          "printed": {
+            "en": 173,
+            "ta": 190
+          },
+          "pdf": {
+            "en": 181,
+            "ta": 198
+          }
+        }
+      ],
+      "baseline": {
+        "en": "new PRISM concept; existing Infinity routes preserved",
+        "ta": "new PRISM concept; existing Infinity routes preserved"
+      },
+      "objective": "A circle in disguise: completing the square",
+      "prerequisite": "Coordinate plane and Pythagoras; square expansion",
+      "examSkill": "Complete the square; distinguish real, point and empty circles",
+      "videoIds": [
+        "027"
+      ],
+      "diagram": "prismCircleGeneral",
+      "remaining": [
+        "Direct source-page reconciliation against 2025 English and Tamil SCERT books",
+        "Independent Tamil editorial review",
+        "Public video playback and full narration alignment",
+        "Mobile and CI validation"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py",
+        "../infinity/test_models.cjs"
+      ]
+    },
+    {
+      "chapter": 5,
+      "id": "g12-ch5-parabola-focus-directrix",
+      "section": "5.3",
+      "sections": [
+        "5.3"
+      ],
+      "sectionStartPrintedPage": {
+        "en": 182,
+        "ta": 200
+      },
+      "sectionStartPdfPage": {
+        "en": 190,
+        "ta": 208
+      },
+      "sectionAnchors": [
+        {
+          "section": "5.3",
+          "printed": {
+            "en": 182,
+            "ta": 200
+          },
+          "pdf": {
+            "en": 190,
+            "ta": 208
+          }
+        }
+      ],
+      "baseline": {
+        "en": "new PRISM concept; existing Infinity routes preserved",
+        "ta": "new PRISM concept; existing Infinity routes preserved"
+      },
+      "objective": "A parabola: the secret of two equal distances",
+      "prerequisite": "Distance formula; perpendicular distance to a line",
+      "examSkill": "Derive right-opening parabola; identify focus, directrix and latus rectum",
+      "videoIds": [
+        "028"
+      ],
+      "diagram": "prismParabola",
+      "remaining": [
+        "Direct source-page reconciliation against 2025 English and Tamil SCERT books",
+        "Independent Tamil editorial review",
+        "Public video playback and full narration alignment",
+        "Mobile and CI validation"
+      ],
+      "previewStatus": {
+        "en": "authored",
+        "ta": "authored, editorial review pending"
+      },
+      "tests": [
+        "test_math.py",
+        "test_browser.py",
+        "../infinity/test_models.cjs"
+      ]
     }
   ]
 }
