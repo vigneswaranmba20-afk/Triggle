@@ -111,20 +111,6 @@
         "examYearTags": [],
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
-      },
-      "answerKey": {
-        "en": {
-          "url": "https://drive.google.com/uc?export=download&id=1Dqkv0vdxx8cPaHxKdg2AtoVcvt0U2cvf",
-          "official": true,
-          "publisher": "DGE",
-          "verifiedAt": "2026-12-11"
-        },
-        "ta": {
-          "url": "https://drive.google.com/uc?export=download&id=1QA6f4dnLPoAJrdzh1EtHUlbjnqPhEjzq",
-          "official": true,
-          "publisher": "DGE",
-          "verifiedAt": "2026-12-11"
-        }
       }
     },
     {
@@ -467,10 +453,10 @@
           "verifiedAt": "2026-12-11"
         },
         "ta": {
-          "url": "https://padasalai.info/wp-content/uploads/2024/04/12th-Maths-Public-Exam-March-2024-Official-Answer-key-Tamil-Medium-PDF-Download.pdf",
+          "url": "https://padasalai.info/wp-content/uploads/2024/04/12th-Maths-Public-Exam-March-2024-Official-Answer-Key-Tamil-Medium-PDF-Download.pdf",
           "official": true,
           "publisher": "DGE",
-          "verifiedAt": "2026-12-11"
+          "verifiedAt": "2026-12-12"
         }
       }
     },
