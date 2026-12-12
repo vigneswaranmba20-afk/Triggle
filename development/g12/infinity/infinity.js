@@ -483,6 +483,9 @@ window.InfinityReview = (() => {
     const rules = panel(T('Mathematical rule', 'கணித விதி'), ...lesson.rules.map(rule => math(rule)));
     rules.classList.add('study-rule');
     root.append(conceptHeading(chapter, lesson.id, lesson.title[lang]), introduction);
+    const mediaRoute = conceptHash(lesson.id);
+    const videos = window.PrismFusionMedia?.[mediaRoute];
+    if (videos) window.PrismLessons?.mount(root, mediaRoute, lang, videos);
     if (lesson.rules.length) root.append(rules);
     if (lesson.scene && window.InfinityModels) {
       const exploration = panel(T('Explore', 'ஆராய்க'));

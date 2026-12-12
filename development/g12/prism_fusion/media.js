@@ -194,5 +194,69 @@ window.PrismFusionMedia = Object.freeze({
       "duration": "4:22",
       "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch4/PRISM_025_The_Hidden_Symphony_of_Inverse_Trigonometric_Identities_Portrait.mp4"
     }
+  ],
+  "lab-1": [
+    {
+      "id": "b01-01",
+      "title": "Inverse transformations: undo a stretch",
+      "duration": "2:01",
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-batch-01/PRISM_G12_01_Inverse_Stretch.mp4"
+    }
+  ],
+  "concept/g12-ch3-polynomial-intersections": [
+    {
+      "id": "b01-02",
+      "title": "Polynomial intersections",
+      "duration": "1:47",
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-batch-01/PRISM_G12_02_Polynomial_Intersections.mp4"
+    }
+  ],
+  "concept/g12-ch5-focus-and-directrix": [
+    {
+      "id": "b01-03",
+      "title": "Focus and directrix",
+      "duration": "1:58",
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-batch-01/PRISM_G12_03_Focus_and_Directrix.mp4"
+    }
+  ],
+  "concept/g12-ch6-lines-planes-and-reflection": [
+    {
+      "id": "b01-04",
+      "title": "Skew lines in 3D",
+      "duration": "2:19",
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-batch-01/PRISM_G12_04_Skew_Lines.mp4"
+    }
+  ],
+  "concept/g12-ch7-secant-to-tangent": [
+    {
+      "id": "b01-05",
+      "title": "From secant to tangent",
+      "duration": "2:12",
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-batch-01/PRISM_G12_05_Secant_to_Tangent.mp4"
+    }
+  ],
+  "concept/g12-ch8-partial-derivative-slices": [
+    {
+      "id": "b01-06",
+      "title": "Partial derivative slices",
+      "duration": "2:05",
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-batch-01/PRISM_G12_06_Partial_Derivative_Slices.mp4"
+    }
+  ],
+  "concept/g12-ch9-area-between-curves-and-volume": [
+    {
+      "id": "b01-07",
+      "title": "Area and volume: the washer method",
+      "duration": "2:41",
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-batch-01/PRISM_G12_07_Integration_Washer_Method.mp4"
+    }
+  ],
+  "concept/g12-ch10-differential-equation-families": [
+    {
+      "id": "b01-08",
+      "title": "Differential equation families",
+      "duration": "2:06",
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-batch-01/PRISM_G12_08_Differential_Equation_Families.mp4"
+    }
   ]
 });
