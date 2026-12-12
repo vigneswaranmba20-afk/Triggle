@@ -128,7 +128,20 @@
         labels[index].setAttribute('x', anchor);
         labels[index].setAttribute('y', 97 + padding + ascent + row * rowHeight);
       }
-      svg.setAttribute('viewBox', `0 0 300 ${97 + padding + rightEdges.length * rowHeight}`);
+      // WebKit can report a slightly taller post-positioned minus-glyph box
+      // than the height calculated from the pre-positioned text. Reserve a
+      // real bottom inset rather than letting the last row touch the SVG edge.
+      // This protects every signed axis tick even at 200% text zoom.
+      const positionedBottom = Math.max(...labels.map(node=>{
+        const box=node.getBBox();
+        return box.y + box.height;
+      }));
+      const labelInset = Math.max(padding, 6 * unit);
+      const viewHeight = Math.max(
+        97 + padding + rightEdges.length * rowHeight + labelInset,
+        positionedBottom + labelInset
+      );
+      svg.setAttribute('viewBox', `0 0 300 ${viewHeight}`);
       paintData = () => {
         marks.replaceChildren();
         if (!model) return;

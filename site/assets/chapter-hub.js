@@ -824,6 +824,13 @@
       heading.classList.add('ver-chapter-heading');
       heading.insertAdjacentHTML('afterbegin','<span class="ver-emblem">'+emblem+'</span>');
     }
+    if(section==='examples'&&showWorkedExamples){
+      heading.classList.add('hub-example-section-heading');
+      const count=document.createElement('p');
+      count.className='hub-example-count';
+      count.textContent=exampleItems.length+' '+(ta?'எடுத்துக்காட்டுகள்':'examples');
+      heading.append(count);
+    }
     root.append(heading);
     if(!section){
       const makeSectionCard=kind=>{
@@ -923,19 +930,32 @@
       if(!exampleItems.length){
         info(t.noneWorked);
       }else{
-        const group=document.createElement('div');group.className='hub-question-group';
+        const group=document.createElement('div');group.className='hub-question-group hub-example-grid';
         const diffLabels=ta?{easy:'எளிது',medium:'நடுத்தரம்',difficult:'கடினம்'}:{easy:'Easy',medium:'Medium',difficult:'Difficult'};
         for(const item of exampleItems){
-          const button=document.createElement('button');button.type='button';button.className='hub-question';
+          const button=document.createElement('button');button.type='button';button.className='hub-question hub-example-card';
           button.dataset.questionId=item.id;
           const diff=window.TriggleDifficulty?.get?.(item);
-          const diffText=diff&&diffLabels[diff.level]?' · '+diffLabels[diff.level]:'';
+          const level=diff?.level==='hard'?'difficult':diff?.level;
+          const diffText=diffLabels[level]||'';
+          const icon=document.createElement('span');icon.className='hub-example-icon';
+          icon.setAttribute('aria-hidden','true');
+          icon.innerHTML=window.TriggleGlyph?.icon('solution')||'∠';
           const lbl=document.createElement('span');lbl.className='hub-question-label';
-          lbl.textContent=text(item.label)+diffText;
+          lbl.textContent=text(item.label);
           const ttl=document.createElement('span');ttl.className='hub-question-title';
           ttl.textContent=text(item.title);
           const arr=document.createElement('span');arr.className='hub-question-arrow';arr.textContent='›';arr.setAttribute('aria-hidden','true');
-          button.append(lbl,ttl,arr);
+          button.append(icon,lbl);
+          if(diffText){
+            const badge=document.createElement('span');badge.className='hub-example-difficulty is-'+level;
+            badge.textContent=diffText;
+            button.append(badge);
+          }
+          if(ttl.textContent)button.append(ttl);
+          button.append(arr);
+          button.setAttribute('aria-label',[text(item.label),diffText,ttl.textContent].filter(Boolean).join(' · '));
+          button.title=[text(item.label),ttl.textContent].filter(Boolean).join(' — ');
           button.addEventListener('click',()=>onQuestion(item));
           group.append(button);
         }

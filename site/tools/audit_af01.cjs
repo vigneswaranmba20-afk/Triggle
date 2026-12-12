@@ -155,8 +155,9 @@ function checkStaticControls() {
     af07AppGeometryGuardsAllHooks: /if\(!s\.math&&!isGeometryExercise\(current\)\)[\s\S]{0,120}TriggleG10RemainingMath\?\.getStep/.test(appJs) &&
       appJs.includes('!isGeometryExercise(current)&&window.TriggleG10RemainingMath?.getAnswer') &&
       appJs.includes('!isGeometryExercise(current)&&window.TriggleG10RemainingMath?.getQuestion'),
-    af09BrandDecorationsHidden: decorativeGlyphs.length === 2 &&
+    af09BrandDecorationsHidden: decorativeGlyphs.length === 1 &&
       /class="home-wordmark" aria-hidden="true"><img [^>]+alt="">/.test(html) &&
+      /<div class="brand-mobile"><img class="logo-brand-image" src="\.\/icons\/icon-80\.png" width="40" height="40" alt=""><b lang="en" translate="no">Samacheer Maths<\/b><\/div>/.test(html) &&
       !/<span class="gold">\.<\/span>/.test(html)
   };
   void class9Html;
