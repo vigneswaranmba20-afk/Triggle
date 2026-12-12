@@ -82,6 +82,7 @@
     const store=()=>{
       try {
         if(state)sessionStorage.setItem(storage,JSON.stringify(state));
+        else sessionStorage.removeItem(storage);
         sessionStorage.setItem(settingsKey,JSON.stringify(preferences));
       }catch{}
     };
