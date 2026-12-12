@@ -239,6 +239,25 @@ function visualFor(item, source) {
 // that step to the next milestone. For multipart cards groups gives the
 // number of separate parts concluded at each step, in textbook order.
 const weights = require('./g9-practice-weights.json');
+// Five of the worked solutions compress several milestones into two rows.
+// Keep the authored equations intact and explain how to divide the credit.
+const criteria = {
+  'c9-3-example-3-47': [
+    bi('Perimeter equation (1), length relation (1)', 'சுற்றளவுச் சமன்பாடு (1), நீளத்திற்கான தொடர்பு (1)'),
+    bi('Plot each line (1 + 1), read both dimensions at the intersection (1)', 'இரு நேர்கோடுகளை வரைதல் (1 + 1), வெட்டுப்புள்ளியில் இரு அளவுகளையும் காணுதல் (1)')],
+  'g9-ch3-ex3.12-q3': [
+    bi('One equation for each time period (1 + 1)', 'இரு காலங்களுக்கும் தலா ஒரு சமன்பாடு (1 + 1)'),
+    bi('Eliminate x (1), find each present age (1 + 1)', 'x ஐ நீக்குதல் (1), இருவரின் தற்போதைய வயதுகளைக் காணுதல் (1 + 1)')],
+  'c9-4-example-4-13': [
+    bi('Base and included angle (1), complete the triangle (1)', 'அடிப்பக்கமும் இடைப்பட்ட கோணமும் (1), முக்கோணத்தை நிறைவு செய்தல் (1)'),
+    bi('Two altitudes (1 + 1), locate H (1)', 'இரு குத்துக்கோடுகள் (1 + 1), H ஐக் குறித்தல் (1)')],
+  'c9-4-example-4-14': [
+    bi('Base (1), construct the triangle using both angles (1)', 'அடிப்பக்கம் (1), இரு கோணங்களால் முக்கோணம் வரைதல் (1)'),
+    bi('Perpendicular bisectors (1), centre S (1), circumcircle and radius (1)', 'செங்குத்து இருசமவெட்டிகள் (1), மையம் S (1), சுற்றுவட்டமும் ஆரமும் (1)')],
+  'c9-4-example-4-15': [
+    bi('Base and angle (1), locate C (1)', 'அடிப்பக்கமும் கோணமும் (1), C ஐக் குறித்தல் (1)'),
+    bi('Angle bisectors and centre I (1), perpendicular ID (1), incircle and radius (1)', 'கோண இருசமவெட்டிகளும் மையம் I உம் (1), செங்குத்து ID (1), உள்வட்டமும் ஆரமும் (1)')],
+};
 function overlayFor(item, verify, visual, tasks) {
   const example = item.kind === 'textbook-example';
   const working = item.steps.map((_,i)=>i).filter(i=>!example||!item.steps[i].en.startsWith('Understand Deeply'));
@@ -280,7 +299,7 @@ function overlayFor(item, verify, visual, tasks) {
       item.geometryConstruction ? bi('Construction','வரைமுறை') :
       !/[1-9]/.test(groups.slice(position+1)) ? bi('Working and conclusion','கணக்கீடும் முடிவும்') :
       stages.length ? bi('Reasoning','காரணம்') : bi('Method','செய்முறை');
-    stages.push({indexes:pending,marks,title,...(parts.length?{parts}:{})});
+    stages.push({indexes:pending,marks,title:criteria[item.id]?.[stages.length] || title,...(parts.length?{parts}:{})});
     pending=[];
   }
   assert(stages.length,item.id);

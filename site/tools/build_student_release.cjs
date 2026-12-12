@@ -98,7 +98,7 @@ function supportScope(file) {
   // These viewers capture their chapter's data as the script initializes.
   if (file.startsWith('assets/')) {
     if (/^g10-worked-example-(?:figures|visuals)\.js$/.test(name)) return 'g10';
-    if (/^g9-worked-example-figures\.js$/.test(name)) return 'g9';
+    if (name==='g9-test.js' || /^g9-worked-example-figures\.js$/.test(name)) return 'g9';
     if (/^real-numbers-(?:journey|foundations)\.js$/.test(name)) return 'g9-ch2';
     if (name === 'set-language-journey.js') return 'g9-ch1';
     if (!/^g(?:9|10)-(?:ch\d|algebra|geometry|mensuration|statistics|probability)/.test(name) &&

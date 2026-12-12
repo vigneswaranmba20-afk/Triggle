@@ -164,7 +164,23 @@
       return pairs;
     }) : [source];
     const result=document.createDocumentFragment();
-    for(let line of lines) {
+    // An authored space after a comma or semicolon separates results.
+    // Do not split inside a fraction, radical or text group.
+    const results=lines.flatMap(line=>{
+      if(!/[,;]\s*\\q?quad\b/.test(line))return [line];
+      const chunks=[];
+      let start=0, depth=0;
+      for(let i=0;i<line.length;i++){
+        if(line[i-1]!=='\\')depth+=line[i]==='{'?1:line[i]==='}'?-1:0;
+        if(depth || !/[,;]/.test(line[i]))continue;
+        const gap=line.slice(i+1).match(/^\s*\\q?quad\b\s*/);
+        if(!gap)continue;
+        chunks.push(line.slice(start,i+1));
+        start=i+1+gap[0].length;
+      }
+      return chunks.concat(line.slice(start));
+    });
+    for(let line of results) {
       if(!line.trim())continue;
       // The surrounding final-answer card supplies the frame. Delimiter
       // sizing can be dropped for lists without altering the delimiters.
