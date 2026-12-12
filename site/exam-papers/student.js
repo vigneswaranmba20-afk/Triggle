@@ -342,21 +342,31 @@ function answerKeyEntry(paper) {
   if (!keys || typeof keys !== 'object') return null;
   const medium = [lang, 'en', 'ta'].find(key => keys[key]);
   const entry = keys[medium];
-  if (!entry || typeof entry.url !== 'string' || !/^https:\/\//.test(entry.url) || !entry.publisher) return null;
+  const independent = entry?.unofficial === true && entry.official === false &&
+    /^\.\/answer-keys\/tn-g12-20\d{2}-[a-z0-9-]+-maths-answer-key-unofficial-(en|ta)\.pdf$/.test(entry.url || '');
+  if (!entry || typeof entry.url !== 'string' || !(independent || /^https:\/\//.test(entry.url)) || !entry.publisher) return null;
   return { ...entry, medium: entry.medium || medium };
 }
 
 function answerKeyLink(paper, compact = false) {
   const entry = answerKeyEntry(paper);
   if (!entry) return null;
+  const unofficial = entry.unofficial === true;
   const mirror = entry.sourceType === 'public-mirror';
   const source = mirror ? `${entry.publisher} · ${t.keyMirror}`
     : entry.official ? `${t.officialKey} · ${entry.publisher}` : entry.publisher;
   const meta = entry.bookletCodes?.length ? `${source} · ${t.keyBookletCodes(entry.bookletCodes.join('/'))}` : source;
-  const label = entry.medium !== lang ? `${t.answerKey} · ${t.keyLanguages[entry.medium]}` : t.answerKey;
+  const keyName = unofficial ? t.answerKeyUnofficial : t.answerKey;
+  const label = entry.medium !== lang ? `${keyName} · ${t.keyLanguages[entry.medium]}` : keyName;
   const action = external('', entry.url, compact ? 'ep-card-action ep-card-key' : 'ep-text-link ep-detail-key');
   action.dataset.answerKey = '';
   if (entry.official && !mirror) action.dataset.answerKeyOfficial = 'true';
+  if (unofficial) {
+    action.dataset.answerKeyUnofficial = 'true';
+    action.append(el('span', label, 'ep-card-key-label'));
+    action.setAttribute('aria-label', `${label} · ${paperLabel(paper)} (${t.newTab})`);
+    return action;
+  }
   action.append(el('span', label, 'ep-card-key-label'), el('span', meta, 'ep-card-key-meta'));
   action.setAttribute('aria-label', `${label} (${meta}) · ${paperLabel(paper)} (${t.newTab})`);
   return action;

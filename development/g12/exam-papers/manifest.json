@@ -397,6 +397,34 @@
         "pageCount": 12,
         "sha256": "5d13bb496b00b1969b04b2f2cf6ee97b7fd5b49cb88617b91c781aebf593db9a",
         "unmodifiedOriginalPages": true
+      },
+      "answerKey": {
+        "en": {
+          "official": false,
+          "unofficial": true,
+          "publisher": "VER labs",
+          "sourceType": "independent",
+          "verifiedAt": "2026-12-12",
+          "medium": "en",
+          "url": "./answer-keys/tn-g12-2025-jun-supp-maths-answer-key-unofficial-en.pdf",
+          "sha256": "ecf4c94cb5e95694be2e0e7d3c25bcf187b0a0cdb6edd3416109afbb53a95cda",
+          "fileSizeBytes": 263650,
+          "pageCount": 14,
+          "questionPaperSha256": "5d13bb496b00b1969b04b2f2cf6ee97b7fd5b49cb88617b91c781aebf593db9a"
+        },
+        "ta": {
+          "official": false,
+          "unofficial": true,
+          "publisher": "VER labs",
+          "sourceType": "independent",
+          "verifiedAt": "2026-12-12",
+          "medium": "ta",
+          "url": "./answer-keys/tn-g12-2025-jun-supp-maths-answer-key-unofficial-ta.pdf",
+          "sha256": "69271bad6036e0d3b5696282b2fd7e7e4be942f42a00ee3ca8caf6a064038a3e",
+          "fileSizeBytes": 492554,
+          "pageCount": 14,
+          "questionPaperSha256": "5d13bb496b00b1969b04b2f2cf6ee97b7fd5b49cb88617b91c781aebf593db9a"
+        }
       }
     },
     {

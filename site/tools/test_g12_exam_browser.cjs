@@ -61,10 +61,20 @@ async function checkAnswerKey(scope, paper, lang) {
   assert.equal(await key.getAttribute('href'), entry.url, `${paper.id} ${lang}: matching source PDF`);
   assert.equal(await key.isVisible(), true, `${paper.id} ${lang}: answer-key link is visible`);
   const medium = entry.medium || (paper.answerKey[lang] ? lang : paper.answerKey.en ? 'en' : 'ta');
-  const label = lang === 'ta' ? 'விடைக்குறிப்பு' : 'Answer key';
+  const label = entry.unofficial
+    ? (lang === 'ta' ? 'விடைக்குறிப்பு (அதிகாரப்பூர்வமற்றது)' : 'Answer key (Unofficial)')
+    : (lang === 'ta' ? 'விடைக்குறிப்பு' : 'Answer key');
   const mediumLabel = lang === 'ta' ? { en: 'ஆங்கிலம்', ta: 'தமிழ்' } : { en: 'English', ta: 'Tamil' };
   assert.equal(await key.locator('.ep-card-key-label').innerText(),
     medium === lang ? label : `${label} · ${mediumLabel[medium]}`, `${paper.id} ${lang}: truthful PDF language label`);
+  if (entry.unofficial) {
+    assert.equal(await key.getAttribute('data-answer-key-official'), null, `${paper.id}: independent key has no Official badge`);
+    assert.equal(await key.locator('.ep-card-key-meta').count(), 0, `${paper.id}: no extra description on the independent key`);
+    assert.equal(await key.getAttribute('target'), '_blank');
+    assert.equal(await key.getAttribute('download'), null);
+    assert((await key.getAttribute('aria-label')).startsWith(label), `${paper.id} ${lang}: accessible unofficial label`);
+    return;
+  }
   if (entry.sourceType === 'public-mirror') {
     assert.equal(await key.getAttribute('data-answer-key-official'), null, `${paper.id}: mirror has no Official badge`);
     assert.doesNotMatch(await key.innerText(), /Official|அதிகாரப்பூர்வம்/, `${paper.id}: mirror is not presented as government-hosted`);
@@ -121,7 +131,7 @@ async function checkPublic(base, browser) {
   assert.equal(await page.locator('.ep-card a[data-answer-key]').count(), g12WithKeys.length,
     'Verified answer keys appear only on papers with verified sources');
   assert.deepEqual(await page.locator('.ep-card a[data-answer-key]').evaluateAll(links => links.map(link => link.href)),
-    g12WithKeys.map(paper => answerKeyFor(paper, 'en').url));
+    g12WithKeys.map(paper => new URL(answerKeyFor(paper, 'en').url, page.url()).href));
   assert.equal(await page.locator('.ep-card a[download]').count(), publicManifest.papers.length, 'Paper cards offer Mathematics-only PDF downloads');
   assert.equal(await page.locator('.ep-card > :not(h2, .ep-card-actions)').count(), 0);
   for (const [index, paper] of publicManifest.papers.entries()) {
@@ -227,7 +237,7 @@ async function checkPublic(base, browser) {
   assert.equal(await page.getByRole('link', { name: 'கடைசியாகப் பார்த்த வினாவைத் தொடரவும்' }).count(), 0);
   assert.equal(await page.locator('.ep-card a:not([download]):not([data-answer-key])').count(), 0);
   assert.deepEqual(await page.locator('.ep-card a[data-answer-key]').evaluateAll(links => links.map(link => link.href)),
-    g12WithKeys.map(paper => answerKeyFor(paper, 'ta').url));
+    g12WithKeys.map(paper => new URL(answerKeyFor(paper, 'ta').url, page.url()).href));
   assert.equal(await page.locator('.ep-card > :not(h2, .ep-card-actions)').count(), 0);
   for (const [index, paper] of publicManifest.papers.entries()) {
     await checkAnswerKey(page.locator('.ep-card').nth(index), paper, 'ta');
