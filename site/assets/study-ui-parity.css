@@ -438,7 +438,7 @@ body.textbook-reader #lessonCard .figure-button {
     padding:13px;border-radius:13px;
   }
 }
-@media(max-width:355px) {
+@media(max-width:390px) {
   body.chapter-overview-active .brand-mobile b,
   body.textbook-reader .brand-mobile b {display:none;}
 }
