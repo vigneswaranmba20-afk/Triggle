@@ -236,7 +236,8 @@ async function checkChapterPayloads(page, url) {
 
         await page.goto(srv.origin + '/site/');
         await page.locator('body:not(.ver-starting)').waitFor();
-        await page.locator('a[data-exam-papers-entry]').click();
+        assert.equal(await page.locator('.home-exam-section, a[data-exam-papers-entry]').count(), 0);
+        await page.goto(url);
         await page.locator('.ep-card').first().waitFor();
         const g10WithKeys = manifest.papers.filter(paper => paper.answerKey);
         assert.equal(await page.locator('.ep-card a:not([download]):not([data-answer-key])').count(), 0,

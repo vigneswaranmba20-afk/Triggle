@@ -99,7 +99,7 @@ async function main() {
   async function checkMinimalHome(page) {
     const home = page.locator('.discover-home-minimal');
     assert.deepEqual(await home.locator(':scope > *').evaluateAll(nodes=>nodes.map(node=>node.className)),
-      ['discover-home-classes','home-exam-section','home-copyright']);
+      ['discover-home-classes','home-copyright']);
     assert.equal(await home.locator('.discover-home-recent,#discover-recent-title,.discover-resume-card,.discover-no-recent,.home-video-showcase').count(),0);
     assert.equal(await home.locator('a[href*="video-lessons"]').count(), 0,
       'The home page does not include a video lessons link');
@@ -107,8 +107,7 @@ async function main() {
     assert.equal(await home.locator('.home-about,#home-about-title').count(),0);
     assert.equal(await home.locator('.discover-grade .home-atlas-number').count(),
       await home.locator('.discover-grade').count());
-    assert.equal(await home.locator('.home-exam-entry .home-exam-paper-icon').count(),
-      await home.locator('.home-exam-entry').count());
+    assert.equal(await home.locator('.home-exam-section, a[href*="exam-papers"]').count(), 0);
   }
   async function openSidebar(page) {
     if (await page.locator('#sidebar').evaluate(el => el.inert)) await page.locator('#browseBtn').click();

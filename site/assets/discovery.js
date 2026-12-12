@@ -136,32 +136,12 @@
       return `<a class="g12-preview-entry g12-card-locked" href="${href}">${lockedInner}</a>`;
     }
     const homeCopy = lang === 'ta' ? {
-      papers: 'பொதுத் தேர்வு வினாத்தாள்கள்',
       privacy: 'தனியுரிமை',
       details: 'செயலி விவரங்கள்',
     } : {
-      papers: 'Public Exam Papers',
       privacy: 'Privacy',
       details: 'App details',
     };
-    function examPapersSection() {
-      if (isAndroidApp) return '';
-      const glyph = window.TriggleGlyph;
-      const destinations = (isPublic ? [10, 12] : [10]).map(grade => {
-        const query = grade === 12 ? '?class=12&amp;mode=public' + (lang === 'ta' ? '&amp;lang=ta' : '')
-          : lang === 'ta' ? '?lang=ta' : '';
-        return `<a class="home-exam-entry" href="./exam-papers/${query}" data-exam-papers-entry>
-          <span class="home-exam-entry-label"><span class="home-exam-paper-icon" aria-hidden="true">${glyph?.icon('papers') || '▤'}</span><span>${t.class} ${grade}</span></span>
-          <span class="home-exam-arrow" aria-hidden="true">${glyph?.icon('next') || '→'}</span>
-        </a>`;
-      }).join('');
-      return `<section class="home-exam-section" aria-labelledby="home-exam-title">
-        <div class="home-section-heading">
-          <h2 id="home-exam-title">${homeCopy.papers}</h2>
-        </div>
-        <div class="home-exam-destinations">${destinations}</div>
-      </section>`;
-    }
     let body='';
     if(mode==='home'){
       body=`<div class="discover-home-minimal">
@@ -169,7 +149,6 @@
           <h1 id="discover-classes-title">${escapeHtml(t.classes)}</h1>
           <div class="discover-grade-grid">${visibleGrades.map(gradeCard).join('')}${grade12Card()}</div>
         </section>
-        ${examPapersSection()}
         <footer class="home-copyright">
           <small>© 2026 VER labs</small>
           <div class="home-footer-links">
