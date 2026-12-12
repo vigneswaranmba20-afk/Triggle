@@ -337,6 +337,26 @@ function saveGrade12Progress() {
   try { localStorage.setItem(G12_PROGRESS, href(pathState())); } catch { /* URL remains shareable. */ }
 }
 
+function answerKeyEntry(paper) {
+  const keys = paper?.answerKey;
+  if (!keys || typeof keys !== 'object') return null;
+  const entry = keys[lang] || keys.en || keys.ta;
+  if (!entry || typeof entry.url !== 'string' || !/^https:\/\//.test(entry.url) || !entry.publisher) return null;
+  return entry;
+}
+
+function answerKeyLink(paper, compact = false) {
+  const entry = answerKeyEntry(paper);
+  if (!entry) return null;
+  const meta = entry.official ? `${t.officialKey} · ${entry.publisher}` : entry.publisher;
+  const action = external('', entry.url, compact ? 'ep-card-action ep-card-key' : 'ep-text-link ep-detail-key');
+  action.dataset.answerKey = '';
+  if (entry.official) action.dataset.answerKeyOfficial = 'true';
+  action.append(el('span', t.answerKey, 'ep-card-key-label'), el('span', meta, 'ep-card-key-meta'));
+  action.setAttribute('aria-label', `${t.answerKey} (${meta}) · ${paperLabel(paper)} (${t.newTab})`);
+  return action;
+}
+
 function paperCard(paper) {
   const card = el('li', null, 'ep-card');
   card.dataset.year = paper.year;
@@ -355,6 +375,8 @@ function paperCard(paper) {
   download.prepend(icon('download'));
   const actions = el('div', null, 'ep-card-actions');
   actions.append(download);
+  const keyLink = answerKeyLink(paper, true);
+  if (keyLink) actions.append(keyLink);
   card.append(heading, actions);
   return card;
 }
@@ -452,7 +474,11 @@ function paperPage(paper) {
   if (grade12 && paper.paperCode) {
     header.append(el('p', t.paperCode(paper.paperCode, paper.series), 'ep-muted'));
   }
-  header.append(el('p', t.mathsPages(pdf.pages(paper))), pdfLink(paper));
+  const detailActions = el('div', null, 'ep-detail-actions');
+  detailActions.append(pdfLink(paper));
+  const detailKey = answerKeyLink(paper);
+  if (detailKey) detailActions.append(detailKey);
+  header.append(el('p', t.mathsPages(pdf.pages(paper))), detailActions);
   if (grade12) {
     header.append(el('p', t.g12.online, 'ep-muted'), el('p', t.save, 'ep-download-help'));
   }

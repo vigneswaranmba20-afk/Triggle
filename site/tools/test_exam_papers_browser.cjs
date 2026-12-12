@@ -238,7 +238,15 @@ async function checkChapterPayloads(page, url) {
         await page.locator('body:not(.ver-starting)').waitFor();
         await page.locator('a[data-exam-papers-entry]').click();
         await page.locator('.ep-card').first().waitFor();
-        assert.equal(await page.locator('.ep-card a:not([download])').count(), 0, 'PDF is the only paper-card action');
+        const g10WithKeys = manifest.papers.filter(paper => paper.answerKey);
+        assert.equal(await page.locator('.ep-card a:not([download]):not([data-answer-key])').count(), 0,
+          'Only PDF download and verified answer-key links appear on paper cards');
+        assert.equal(await page.locator('.ep-card a[data-answer-key]').count(), g10WithKeys.length);
+        assert.deepEqual(await page.locator('.ep-card a[data-answer-key]').evaluateAll(links => links.map(link => link.href)),
+          g10WithKeys.map(paper => paper.answerKey.en.url));
+        assert.equal(await page.locator('.ep-card a[data-answer-key]').evaluateAll(
+          links => links.every(a => a.target === '_blank' && a.rel.includes('noopener') && a.rel.includes('noreferrer'))
+        ), true);
         assert.equal(await page.locator('#epHeading').innerText(), '10th Public Exam Papers');
         assert.equal(await page.locator('#epCrumbs').isVisible(), false);
         assert.equal(await page.getByText('Worked answers for every question', { exact: true }).count(), 0);
@@ -261,7 +269,9 @@ async function checkChapterPayloads(page, url) {
         assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
         assert.match(await page.locator('#epHeading').innerText(), /பொதுத் தேர்வு/);
         assert.match(await page.locator('.ep-card').first().innerText(), /மார்ச்\s+2026/);
-        assert.equal(await page.locator('.ep-card a:not([download])').count(), 0);
+        assert.equal(await page.locator('.ep-card a:not([download]):not([data-answer-key])').count(), 0);
+        assert.deepEqual(await page.locator('.ep-card a[data-answer-key]').evaluateAll(links => links.map(link => link.href)),
+          g10WithKeys.map(paper => paper.answerKey.ta.url));
         assert.equal(await page.locator('.ep-card > :not(h2, .ep-card-actions)').count(), 0);
         await visibleFits(page, width);
         if (width === 320) {

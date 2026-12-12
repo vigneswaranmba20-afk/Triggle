@@ -76,6 +76,18 @@ function validateManifest(manifestPath, baseDir, expectedGrade, expectedYears) {
     validatePdf(p, baseDir);
     if (expectedGrade === 10) assert.equal(p.legacyPdfName, pdfLinks.filename(p));
 
+    if (p.answerKey) {
+      for (const medium of ['en', 'ta']) {
+        const entry = p.answerKey[medium];
+        assert(entry && typeof entry === 'object', `Missing ${medium} answerKey on ${p.id}`);
+        assert.match(entry.url, /^https:\/\/(?:padasalai\.info\/.+\.pdf|drive\.google\.com\/uc\?export=download&id=[A-Za-z0-9_-]+)$/,
+          `Direct PDF URL required for ${p.id} (${medium})`);
+        assert.equal(typeof entry.official, 'boolean', `Boolean official flag required for ${p.id} (${medium})`);
+        assert(typeof entry.publisher === 'string' && entry.publisher.trim().length > 0, `Publisher required for ${p.id} (${medium})`);
+        assert.match(entry.verifiedAt, /^20\d{2}-\d{2}-\d{2}$/, `ISO verifiedAt date required for ${p.id} (${medium})`);
+      }
+    }
+
     assert.equal(p.intelligence.status, expectedGrade === 10
       ? 'published_source_index' : 'reserved_for_v1_1');
     assert.deepEqual(p.intelligence.questions, []);
@@ -93,6 +105,8 @@ const g12 = validateManifest(path.join(G12_DIR, 'manifest.json'), G12_DIR, 12, [
 
 const publicG12 = JSON.parse(fs.readFileSync(path.join(G10_DIR, 'g12/manifest.json'), 'utf8'));
 assert.deepEqual(publicG12.papers.map(p => p.id), g12.papers.map(p => p.id));
+assert.deepEqual(publicG12.papers.map(p => p.answerKey || null), g12.papers.map(p => p.answerKey || null),
+  'Public and development Grade 12 answerKey metadata must match');
 for (const paper of publicG12.papers) {
   validatePdf(paper, G10_DIR);
   const session = `${paper.year}-${paper.session.code.toLowerCase()}`;

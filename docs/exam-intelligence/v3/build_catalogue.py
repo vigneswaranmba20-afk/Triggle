@@ -440,9 +440,11 @@ def build(output, preview=False, check=False, clearance_path=None):
     for paper in manifest["papers"]:
         public_fields = ("id", "grade", "year", "session", "examination", "language", "pageRange",
                          "officialSource", "mathsOnlyPdf", "verification", "marks", "durationMinutes", "durationLabel")
+        answer_key = {"answerKey": paper["answerKey"]} if paper.get("answerKey") else {}
         if paper.get("pdfOnly"):
             projected.append({
                 **{key: paper[key] for key in public_fields},
+                **answer_key,
                 "paperCode": paper["subject"]["code"],
                 "pdfOnly": True,
                 "total": 0,
@@ -453,7 +455,7 @@ def build(output, preview=False, check=False, clearance_path=None):
         rows = questions_by_paper[paper["id"]]
         meta = paper_meta.get(paper["id"], {})
         extra = {k: v for k, v in meta.items() if v}
-        projected.append({**{key: paper[key] for key in public_fields}, **extra, **count(rows)})
+        projected.append({**{key: paper[key] for key in public_fields}, **answer_key, **extra, **count(rows)})
     for chapter in chapters:
         rows = [q for q in questions if q["chapter"] == chapter["id"]]
         chapter.update(count(rows))
