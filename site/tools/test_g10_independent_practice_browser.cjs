@@ -57,6 +57,17 @@ async function open(page, url) {
 function solution(page) {
   return page.evaluate(() => {
     const list = document.querySelector('#stepsList').cloneNode(true);
+    // Practice retains its original final-answer label. Check each label and
+    // icon explicitly, then compare every character of the shared working.
+    const reader = document.body.classList.contains('zen-reader');
+    const ta = document.documentElement.lang === 'ta';
+    const icon = list.querySelector('.final-answer-step .step-circle');
+    const label = list.querySelector('.final-answer-label');
+    const expected = reader ? (ta ? 'விடை' : 'Answer') : (ta ? 'இறுதி விடை' : 'Final answer');
+    if (icon.textContent !== (reader ? '✓' : '∴') || label.textContent !== expected)
+      throw Error('Unexpected answer presentation');
+    icon.remove();
+    label.remove();
     const figures = [...list.querySelectorAll('.g10-solution-figure')].map(node => node.dataset.figureRef);
     // Plot labels are laid out on animation frames. Compare the figure identity
     // and caption alongside the working, without snapshotting animation state.

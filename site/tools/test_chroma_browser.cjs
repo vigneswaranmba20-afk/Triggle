@@ -26,7 +26,11 @@ const screenshots = [
 ];
 
 function scan({ palette, studyPalette }) {
+  // The textbook reader uses Grade 12 navigation ink and treats
+  // an unmarked step's single source reason as its heading.
   const roles = [
+    ['accent', '.zen-reader .crumb-link'],
+    ['primary', '.zen-reader .unmarked-heading'],
     ['correct', '.math-answer, .final-answer-step .structured-equation, .final-answer-value'],
     ['primary', '#questionText, #questionTitle, .question-text, .step-equation, .structured-equation, .sp2-concept-heading, .sp2-nav-title, .hub-quiz-question h4, .hub-question-title, .discover-chapter strong, .chapter-hub h2, .discover-class-header h1'],
     ['explanation', '.step-reason, .sp2-stage-summary, .sp2-intro, .sp2-teach-text, .sp2-why, .hub-section-description'],
@@ -107,7 +111,11 @@ function scan({ palette, studyPalette }) {
       (el.closest('.lang-switch') && css.color === 'rgb(51, 51, 51)') ||
       (el.closest('.brand-mobile') && css.color === 'rgb(27, 37, 32)')
     );
-    if (!allowed.has(css.color) && !(isStudy && studyAllowed.has(css.color)) && !zenMatrixInk && !zenHeaderInk && !el.closest(domainText)) report('palette', key, data);
+    const badge = el.closest('.zen-reader #difficultyIndicator');
+    if (badge) {
+      const expected = { easy: 'rgb(40, 86, 56)', medium: 'rgb(107, 72, 19)', difficult: 'rgb(134, 46, 58)' };
+      if (css.color !== expected[badge.dataset.level]) report('palette', key, data);
+    } else if (!allowed.has(css.color) && !(isStudy && studyAllowed.has(css.color)) && !zenMatrixInk && !zenHeaderInk && !el.closest(domainText)) report('palette', key, data);
     if (target) {
       const [role, match] = target;
       const roleKey = role + ':' + selector(match);
@@ -343,6 +351,11 @@ async function main() {
       await page.locator(lang === 'en' ? '#langEn' : '#langTa').click();
       const inspect = async (route, width) => {
         await navigate(page, route);
+        // Reduced motion still creates short CSS transitions. Measure the
+        // destination palette after the old badge and workspace colours settle.
+        await page.evaluate(() => Promise.allSettled(document.getAnimations()
+          .filter(animation => animation instanceof CSSTransition)
+          .map(animation => animation.finished)));
         const summary = await page.evaluate(scan, { palette, studyPalette });
         totals.routes[lang]++;
         if (summary.overflow > 1) totals.overflow.push({ route, lang, width, pixels: summary.overflow });

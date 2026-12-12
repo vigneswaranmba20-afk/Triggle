@@ -990,12 +990,14 @@ async function main() {
     });
     await check('search retains existing questions and returns to full chapter navigation', async () => {
       const page = await visit(await context(1280), '/index.html?class=9&question=c9-exercise-6-1-q1');
+      await openSidebar(page);
       await page.locator('#search').fill('6.1');
       assert.ok(await page.locator('#exerciseList .exercise-question').count() > 0);
       const button = page.locator('#exerciseList .exercise-question').first();
       await button.click();
       assert.ok(new URL(page.url()).searchParams.get('question'));
       assert.equal(await page.locator('#lessonCard').isVisible(), true);
+      await openSidebar(page);
       await page.locator('#search').fill('');
       assert.equal(await page.locator('#exerciseList [data-chapter-id]').count(), 9);
     });

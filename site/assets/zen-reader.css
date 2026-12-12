@@ -26,6 +26,8 @@
 .zen-reader .lesson-container {width:min(calc(100% - 28px),820px)!important;padding-bottom:2rem!important}
 .zen-reader :is(.welcome,#gradeTotal,#questionTrack,.page-status,#questionPickerLabel,#questionPicker>[data-ver-icon]),
 .zen-reader:not(.drawer-open) #sidebar {display:none!important}
+.zen-reader #pathDialog.is-chapter-picker #browseBtn {display:none!important}
+.zen-reader #pathDialog:not(.is-chapter-picker) .dialog-header {grid-template-columns:minmax(0,1fr) auto auto!important}
 .zen-reader #browseBtn {display:inline-flex!important;width:44px!important;min-height:48px!important;padding:0!important;justify-content:center!important}
 .zen-reader #browseBtn :is([data-i18n],#browseChevron) {display:none!important}
 .zen-reader.drawer-open #sidebar {display:flex!important;position:fixed!important;inset:0 auto 0 0!important;z-index:100!important;width:min(90%,380px)!important}
@@ -88,7 +90,7 @@
   background:white!important;border:1px solid var(--bond-border)!important;border-radius:14px!important;
   padding:var(--inset)!important;margin:0!important;box-shadow:none!important;min-width:0!important;
 }
-.zen-reader :is(#lessonCard, #questionText, #stepsRegion, button, summary, [tabindex]) {scroll-margin-block-start:76px!important}
+.zen-reader #lessonCard :is(button, summary, [tabindex]) {scroll-margin-block-start:76px!important}
 .zen-reader #inlineFigure:not([hidden]) {background:white!important;border:1px solid var(--bond-border)!important;border-radius:14px!important;margin:.48rem auto!important}
 .zen-reader #questionText {border-inline-start:3px solid #b79253!important;color:var(--text-primary)!important;font-size:var(--copy)!important;line-height:var(--leading)!important;font-weight:550!important;letter-spacing:normal!important}
 .zen-reader .ver-question-tools {position:relative!important;display:flex!important;height:auto!important;flex-wrap:wrap!important;align-items:center!important;margin:.4rem 0!important;padding:0!important;background:none!important;min-height:0!important}
