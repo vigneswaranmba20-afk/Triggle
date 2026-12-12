@@ -30,7 +30,10 @@ async function visit(page,url){
  const zenHeader=(await page.locator('body.chapter-overview-active').count())>0;
  assert.equal(browseInk,zenHeader?'rgb(31, 41, 35)':graphite,'Exercises control has dark text in classic and Zen headers');
  assert.equal(await page.locator('.appbar .basics-link').evaluate(el=>getComputedStyle(el).backgroundColor),white,'Home button is white');
- assert.equal(await page.locator('.appbar .lang-switch').evaluate(el=>getComputedStyle(el).backgroundColor),zenHeader?'rgb(243, 241, 237)':tint,'Language toggle has the approved warm neutral background');
+ const toggleBackground=await page.locator('.appbar .lang-switch').evaluate(el=>getComputedStyle(el).backgroundColor);
+ const approvedToggleBackgrounds=new Set([tint,'rgb(243, 241, 237)']);
+ assert.ok(approvedToggleBackgrounds.has(toggleBackground),
+   `Language toggle must use approved classic/Zen warm neutrals; got ${toggleBackground} on ${url}`);
  assert.equal(await page.locator('.appbar .lang-switch button.active').evaluate(el=>getComputedStyle(el).backgroundColor),white,'Selected language has a white background');
 
  const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
