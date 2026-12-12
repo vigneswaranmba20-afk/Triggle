@@ -939,6 +939,17 @@
         }else{
           window.TriggleSetJourney?.mount(panel,chapter,lang,()=>onSection(null),initialConcept,opts.onConcept,{onQuestion,chapterQuestions:sets.exercises});
         }
+        if (sharedLayout) {
+          const crumbs=document.createElement('nav');
+          crumbs.className='concept-crumbs';
+          crumbs.setAttribute('aria-label',ta?'பாடப் பாதை':'Breadcrumb');
+          const separator=document.createElement('span');
+          separator.textContent='›';
+          separator.setAttribute('aria-hidden','true');
+          crumbs.append(mk(classLabel,onClass,'concept-class'),separator,
+            mk(chapterNumber,()=>onSection(null),'concept-chapter'));
+          panel.querySelector('.sp2-journey')?.prepend(crumbs);
+        }
         // Textbook Thinking Corners and Activities are a separate chapter destination,
         // not a repeated appendix on the Concepts page.
       }else{info(t.noneConcept);}

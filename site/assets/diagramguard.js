@@ -299,6 +299,76 @@
     }
     return placed;
   }
+  // Older lessons draw labels at fixed coordinates. Start each pass from those
+  // coordinates so changing a slider or rotating the phone never accumulates drift.
+  const adjusted=new WeakMap();
+  function settleLabels(svg) {
+    const boundary=figureBounds(svg);
+    if(!boundary||!svg.getClientRects().length)return;
+    const nodes=[...svg.querySelectorAll('text')].filter(node=>!node.closest('defs,clipPath,mask,marker,[data-dg-ignore]'));
+    if(!nodes.length)return;
+    for(const node of nodes){
+      const prior=adjusted.get(node);
+      if(prior&&node.getAttribute('transform')===prior.applied){
+        if(prior.original===null)node.removeAttribute('transform');
+        else node.setAttribute('transform',prior.original);
+      }
+      adjusted.delete(node);
+    }
+    const labels=nodes.map(labelBounds);
+    const shapes=[...obstacles(svg,true),...markers(svg,true).shapes];
+    for(const [i,origin] of labels.entries()){
+      if(!origin)continue;
+      const others=labels.filter((label,j)=>label&&j!==i);
+      if(!collisions(origin,boundary,shapes,others,1.2).length)continue;
+      // Search outward in screen space, reserving all neighbouring labels.
+      // Apply the smallest clear displacement in the label's local coordinates.
+      search:for(let r=2;r<=origin.fontPx*2.6;r+=2){
+        for(let k=0;k<16;k++){
+          const angle=k*Math.PI/8, dx=r*Math.cos(angle),dy=r*Math.sin(angle);
+          const quad=origin.quad.map(([x,y])=>[x+dx,y+dy]);
+          const trial={...origin,quad,box:sizes(quad)};
+          if(collisions(trial,boundary,shapes,others,1.2).length)continue;
+          const {a,b,c,d}=origin.matrix.inverse();
+          const node=nodes[i],original=node.getAttribute('transform');
+          const applied=(original||'')+' translate('+(a*dx+c*dy)+' '+(b*dx+d*dy)+')';
+          adjusted.set(node,{original,applied});
+          node.setAttribute('transform',applied);
+          labels[i]=trial;
+          break search;
+        }
+      }
+    }
+  }
+  let stopWatching;
+  function watchLesson(panel) {
+    stopWatching?.();
+    let frame=0;
+    const schedule=()=>{
+      if(frame)return;
+      frame=requestAnimationFrame(()=>{
+        frame=0;
+        if(!panel.isConnected)return stop();
+        mutations.disconnect();
+        for(const svg of panel.querySelectorAll('svg[viewBox]:not([data-dg-scene])')){
+          if(!svg.closest('.katex'))settleLabels(svg);
+        }
+        mutations.observe(panel,{subtree:true,childList:true,characterData:true,attributes:true,
+          attributeFilter:['x','y','cx','cy','r','d','points','transform','viewBox','visibility','hidden','x1','x2','y1','y2']});
+      });
+    };
+    const mutations=new MutationObserver(schedule),resize=new ResizeObserver(schedule);
+    function stop(){
+      mutations.disconnect();
+      resize.disconnect();
+      document.fonts.removeEventListener('loadingdone',schedule);
+      cancelAnimationFrame(frame);
+    }
+    stopWatching=stop;
+    resize.observe(panel);
+    document.fonts.addEventListener('loadingdone',schedule);
+    schedule();
+  }
   function canvasLabel(ctx,text,x,y) {
     const m=ctx.measureText(text), rect=ctx.canvas.getBoundingClientRect();
     const transform=ctx.getTransform(), sx=rect.width/ctx.canvas.width, sy=rect.height/ctx.canvas.height;
@@ -343,5 +413,5 @@
     });
     return (force=true)=>refresh(force);
   }
-  window.TriggleDiagramGuard=Object.freeze({audit,place,canvasLabel,horizontalClipping,responsive});
+  window.TriggleDiagramGuard=Object.freeze({audit,place,watchLesson,canvasLabel,horizontalClipping,responsive});
 })();

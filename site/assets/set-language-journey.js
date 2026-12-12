@@ -115,7 +115,7 @@
        root.querySelector('[data-footer-next]').textContent=active===book.stages.length-1?t.backConcepts+' →':t.nextIdea+' →';
        root.querySelector('[data-footer-next]').classList.toggle('is-return',active===book.stages.length-1);
        const topNext=root.querySelector('[data-top-next]');
-       topNext.textContent=root.querySelector('[data-footer-next]').textContent;
+       topNext.textContent=active===book.stages.length-1 ? root.querySelector('[data-footer-next]').textContent : (lang==='ta'?'அடுத்த கருத்து →':'Next concept →');
        topNext.classList.toggle('is-return',active===book.stages.length-1);
     }
     book.stages.forEach((stage,i)=>{

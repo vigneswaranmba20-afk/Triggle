@@ -350,12 +350,13 @@ function mount(stage,host,lang){
         <polygon points="86,20 38,118 134,118" fill="#F3EFE8" stroke="#6E2933" stroke-width="2"/>
         <line x1="86" y1="20" x2="86" y2="118" stroke="#1E5248" stroke-width="1.8" stroke-dasharray="4 3"/>
         <line x1="86" y1="118" x2="134" y2="118" stroke="#181B20" stroke-width="2"/>
-        <text x="74" y="76" font-size="11" font-weight="700" fill="#1E5248">h=${h}</text>
+        <path d="M42 73H82" stroke="#1E5248" fill="none"/>
+        <text x="39" y="77" text-anchor="end" font-size="11" font-weight="700" fill="#1E5248">h=${h}</text>
         <text x="110" y="136" font-size="11" font-weight="700" text-anchor="middle" fill="#181B20">r=${r}</text>
         <text x="122" y="68" font-size="11" font-weight="700" fill="#6E2933">l=${fmt(res.l,2)}</text>
         <path d="M222,26 L176,112 A92,92 0 0,0 268,112 Z" fill="#DCEEE8" stroke="#1E5248" stroke-width="2"/>
         <text x="222" y="84" font-size="11" font-weight="700" text-anchor="middle" fill="#1E5248">CSA = πrl</text>
-        <text x="222" y="136" font-size="10.5" text-anchor="middle" fill="#525B62">s = 2πr ≈ ${fmt(2*PI_22_7*r,1)}</text>
+        <text x="222" y="145" font-size="10.5" text-anchor="middle" fill="#525B62">s = 2πr ≈ ${fmt(2*PI_22_7*r,1)}</text>
       </svg>`;
       metrics.replaceChildren();
       makeMetrics(metrics,[
@@ -543,16 +544,19 @@ function mount(stage,host,lang){
         ?`<path d="M120,62 A40,40 0 0,1 200,62" fill="#F8E7E9" stroke="#6E2933" stroke-width="2"/>
           <rect x="120" y="62" width="80" height="62" fill="#DCEEE8" stroke="#1E5248" stroke-width="2"/>
           <line x1="120" y1="62" x2="200" y2="62" stroke="#6E2933" stroke-dasharray="4 3" stroke-width="1.6"/>
-          <text x="160" y="54" font-size="10" text-anchor="middle" fill="#6E2933">${ta?'மறைந்த இணைப்பு':'Hidden seam'}</text>`
+          <path d="M200 62 L230 91V130" stroke="#6E2933" fill="none"/>
+            <text x="160" y="147" font-size="10" text-anchor="middle" fill="#6E2933">${ta?'மறைந்த இணைப்பு':'Hidden seam'}</text>`
         :mode==='tent-cyl-cone'
           ?`<polygon points="160,18 112,68 208,68" fill="#F8E7E9" stroke="#6E2933" stroke-width="2"/>
             <rect x="112" y="68" width="96" height="56" fill="#DCEEE8" stroke="#1E5248" stroke-width="2"/>
             <line x1="112" y1="68" x2="208" y2="68" stroke="#6E2933" stroke-dasharray="4 3" stroke-width="1.6"/>
-            <text x="160" y="60" font-size="10" text-anchor="middle" fill="#6E2933">${ta?'மறைந்த இணைப்பு':'Hidden seam'}</text>`
+            <path d="M208 68 L230 91V130" stroke="#6E2933" fill="none"/>
+            <text x="160" y="147" font-size="10" text-anchor="middle" fill="#6E2933">${ta?'மறைந்த இணைப்பு':'Hidden seam'}</text>`
           :`<rect x="120" y="30" width="80" height="94" fill="#DCEEE8" stroke="#1E5248" stroke-width="2"/>
             <polygon points="120,30 200,30 160,124" fill="#FAF9F6" stroke="#6E2933" stroke-width="1.8" stroke-dasharray="4 3"/>
-            <text x="160" y="68" font-size="10" text-anchor="middle" fill="#6E2933">${ta?'உள் கூம்புச் சுவர்':'Exposed inner cone'}</text>`;
-      svgWrap.innerHTML=`<svg class="g10ch4-svg" viewBox="0 0 320 148" role="img" aria-label="${ta?'இணைந்த திண்மம்':'Combined solid'}">${fig}</svg>`;
+            <path d="M184 68 L230 91V130" stroke="#6E2933" fill="none"/>
+            <text x="160" y="147" font-size="10" text-anchor="middle" fill="#6E2933">${ta?'உள் கூம்புச் சுவர்':'Exposed inner cone'}</text>`;
+      svgWrap.innerHTML=`<svg class="g10ch4-svg" viewBox="0 0 320 158" role="img" aria-label="${ta?'இணைந்த திண்மம்':'Combined solid'}">${fig}</svg>`;
       metrics.replaceChildren();
       makeMetrics(metrics,[
         [ta?'புலப்படும் புறப்பரப்பு':'Exposed T.S.A.',`${fmt(res.tsa,1)} cm²`],
