@@ -50,6 +50,7 @@ async function checkReader(page, row, lang, section) {
   if (lang === 'ta') assert(state.reasons.every(reason => /\p{Script=Tamil}/u.test(reason)), row.id + ' Tamil reasoning');
   assert(await page.locator('.final-answer-step').isVisible());
   assert(await page.locator('#difficultyIndicator').isVisible());
+  await page.locator('.vp-toggle [data-mode=detailed]').click();
   assert(await page.locator('#g9GeometryHint summary').isVisible());
   assert(await page.locator('#chapter8QuestionConcept').isVisible());
   const why = page.locator('.why-step-g9 summary').first();

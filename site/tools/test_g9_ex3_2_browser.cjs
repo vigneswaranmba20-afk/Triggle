@@ -83,6 +83,7 @@ async function checkGeometry(page, id) {
         }
         if (record.id === 'g9-ch3-ex3.2-q2') {
           assert.ok(await prompt.locator('msqrt').count() > 0);
+          await page.locator('.vp-toggle [data-mode=detailed]').click();
           const why = page.locator('#stepsList details.why-step-g9');
           assert.equal(await why.evaluate(el => el.open), false);
           await why.locator('summary').click();

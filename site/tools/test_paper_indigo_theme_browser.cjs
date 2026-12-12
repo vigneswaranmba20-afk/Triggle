@@ -26,7 +26,9 @@ async function visit(page,url){
  const expectedPaper=await page.locator('.chapter-hub[data-study]').count()?'rgb(250, 249, 244)':paper;
  assert.deepEqual(l,{paper:expectedPaper,ink:graphite,accent:'#6E2933'},'Scoped student palette');
  assert.equal(await page.locator('.appbar').evaluate(el=>getComputedStyle(el).backgroundColor),white,'White app bar across all routes');
- const browseInk=await page.locator('.appbar .browse-button').evaluate(el=>getComputedStyle(el).color);
+ // The reader moves the same browse control into the question picker.
+ const reader=await page.locator('body.zen-reader').count();
+ const browseInk=await page.locator(reader?'#pathDialog .browse-button':'.appbar .browse-button').evaluate(el=>getComputedStyle(el).color);
  const zenHeader=(await page.locator('body.chapter-overview-active').count())>0;
  assert.equal(browseInk,zenHeader?'rgb(31, 41, 35)':graphite,'Exercises control has dark text in classic and Zen headers');
  assert.equal(await page.locator('.appbar .basics-link').evaluate(el=>getComputedStyle(el).backgroundColor),white,'Home button is white');
@@ -76,8 +78,10 @@ async function main(){
    if(width===390)await p.screenshot({path:path.join(out,'g10-relations-functions-exercise-index-light-390.png'),fullPage:false});
    await visit(p,base+'?class=10&question=c10-1-ex1-1-q1-i');
    await p.locator('.lesson-card').waitFor({state:'visible'});
-   assert.equal(await p.locator('.lesson-card').evaluate(el=>getComputedStyle(el).backgroundColor),white,'Class 10 exercise uses a white surface');
-   assert.equal(await p.locator('#next').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(55, 78, 60)','Zen exercise Next uses the shared forest navigation accent');
+   assert.equal(await p.locator('.lesson-card').evaluate(el=>getComputedStyle(el).backgroundColor),paper,'Reader paper surrounds separate question and solution cards');
+   for(const selector of ['#questionText','.vp-exam-heading','.vp-stage'])
+    assert.equal(await p.locator(selector).first().evaluate(el=>getComputedStyle(el).backgroundColor),white,selector+' uses a white surface');
+   assert.equal(await p.locator('#next').evaluate(el=>getComputedStyle(el).backgroundColor),graphite,'Exercise Next uses Grade 12 graphite');
    assert(await p.locator('#questionText').innerText(),'Original mathematical question preserved');
    assert.deepEqual(errors,[],'No JS page exceptions at '+width+'px');
    await ctx.close();

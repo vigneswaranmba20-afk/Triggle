@@ -165,6 +165,7 @@ function bootSource(index) {
   const keys=current?['common','lesson','g'+grade,current]:['common','directory'];
   const home=!params.has('class')&&!params.has('chapter')&&!params.has('question');
   const inputs=keys.map(key=>index.packs[key]);
+  if(current)inputs.push(index.readerStyle);
   const searched=new Set();
   const pending=new Map();
   const offlineAssets=new Set();
@@ -203,7 +204,7 @@ function bootSource(index) {
   }
   for(const href of navigator.onLine&&!home?inputs:[]){
     const preload=document.createElement('link');
-    preload.rel='preload';preload.as='script';preload.href=href;document.head.append(preload);
+    preload.rel='preload';preload.as=href===index.readerStyle?'style':'script';preload.href=href;document.head.append(preload);
   }
   window.TriggleStudentRelease={
     chapter:current,
@@ -250,7 +251,9 @@ function bootSource(index) {
     },
     start(){
       const read=src=>new Promise((resolve,reject)=>{
-        const script=document.createElement('script');script.src=src;
+        const css=src===index.readerStyle;
+        const script=document.createElement(css?'link':'script');
+        if(css){script.rel='stylesheet';script.href=src;}else script.src=src;
         if(home)script.fetchPriority='low';
         script.onload=resolve;script.onerror=reject;document.head.append(script);
       });
@@ -430,7 +433,11 @@ function buildStudentRelease(out, {androidRelease} = {}) {
     return './'+file;
   }
   const styles = [...html.matchAll(cssTag)].map(match => 'assets/'+match[1]);
-  const css = styles.map(read).join('\n');
+  // Keep reader-only rules out of the homepage download. Version and
+  // cache them alongside each visited chapter for offline direct links.
+  const readerFiles = new Set(['assets/g12-question-header.css','assets/zen-reader.css']);
+  const readerStyle = writeAsset('reader','css',styles.filter(file=>readerFiles.has(file)).map(read).join('\n'));
+  const css = styles.filter(file=>!readerFiles.has(file)).map(read).join('\n');
   assert(!/^\s*@import\b/m.test(css), 'CSS imports require separate files');
   const style = writeAsset('styles','css',css);
   const math = grade9Math(js.get(mathFile));
@@ -526,7 +533,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const grade12ChapterCount = grade12Chapters.length;
   const grade12SearchRoutes = grade12Search
     ? writeGrade12SearchPages(out, grade12Chapters, grade12SearchBank, publicUrl, escape, mirrorMeta) : [];
-  const index = {ids,first,chapters:chapterKeys,conceptCounts:counts(window),packs,search,
+  const index = {ids,first,chapters:chapterKeys,conceptCounts:counts(window),packs,search,readerStyle,
     ...(!androidRelease && {grade12Preview,grade12Mode,grade12ChapterCount,grade12Search})};
   const boot = bootSource(index);
   new vm.Script(boot,{filename:'student bootstrap'});
@@ -560,7 +567,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
     './icons/favicon.ico','./icons/icon-80.png', ...manifest.icons.map(icon=>icon.src)];
   const shell = [style,pwa,syncAsset,androidBridgeAsset,packs.common,packs.directory,
     './assets/vendor/katex/fonts/KaTeX_Main-Regular.woff2','./assets/vendor/noto-sans-tamil/tamil.woff2',...stylesAndIcons];
-  const chapterAssets = Object.fromEntries(chapterKeys.map(key=>[key,[packs.lesson,packs[key.split('-')[0]],packs[key]]]));
+  const chapterAssets = Object.fromEntries(chapterKeys.map(key=>[key,[readerStyle,packs.lesson,packs[key.split('-')[0]],packs[key]]]));
   const worker = fs.readFileSync(workerFile,'utf8');
   const webVersion = require('../../package.json').version;
   const versioned = androidRelease ? staged : staged.replace('<html lang="en">', '<html lang="en" data-web-version="'+webVersion+'">');

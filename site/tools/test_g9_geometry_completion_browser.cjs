@@ -46,6 +46,7 @@ async function read(page,row,lang,id) {
   assert(!state.overflow && !state.clipped,tag+' unclipped reader');
   if (lang==='ta') assert(state.reasons.every(text=>/\p{Script=Tamil}/u.test(text)),tag+' Tamil reasoning');
   assert(await page.locator('#difficultyIndicator').isVisible(),tag+' difficulty');
+  await page.locator('.vp-toggle [data-mode=detailed]').click();
   assert(await page.locator('#g9GeometryHint').isVisible(),tag+' hint');
   assert(await page.locator('#chapter8QuestionConcept').isVisible(),tag+' concept');
 }

@@ -24,7 +24,12 @@ async function inspect(page, row, data, width, checkModal, svgAssets) {
     check(new URL(location.href).searchParams.get('question')===row.id,'route identity');
     check(!!doc.querySelector('#lessonCard:not([hidden])'),'active lesson');
     if (!data) {
-      check(doc.querySelectorAll('.g10-socrates-chrome,.g10-solution-figure').length===0,'source diagnostic without solution overlay');
+      // Unmarked source diagnostics use the same mode control, with no
+      // suggested allocation, extra figures or fabricated stages.
+      check(doc.querySelectorAll('.vp-toggle button').length===2,'unmarked mode controls');
+      check(doc.querySelectorAll('.vp-total:not([hidden]),.vp-mark,.g10-solution-figure').length===0,'unmarked source diagnostic');
+      const source=window.TRIGGLE_CLASSES[10].items.find(item=>item.id===row.id);
+      check(list.querySelectorAll('[data-source-step]').length===source.steps.length,'all unmarked source steps');
       return result;
     }
     for (const lang of ['en','ta']) {

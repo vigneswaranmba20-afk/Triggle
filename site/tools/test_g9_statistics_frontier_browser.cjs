@@ -31,6 +31,7 @@ async function checkSolution(page,lang) {
     ['55.9','58.5','793/14 ≈ 56.64']);
   const worked=page.locator('#stepsList li.worked-step:not(.final-answer-step)');
   assert.equal(await worked.count(),8);
+  await page.locator('.vp-toggle [data-mode=detailed]').click();
   const lastHint=worked.last().locator('.why-step-g9 summary');
   await lastHint.click();
   assert.match(await worked.last().locator('.why-step-panel').innerText(),lang==='ta'?/இடைநிலை அளவை மதிப்பிடுகிறோம்/:/median estimate/);

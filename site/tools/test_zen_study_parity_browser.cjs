@@ -23,11 +23,61 @@ async function serve(){
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
   return {server,url:'http://127.0.0.1:'+server.address().port};
 }
+// The question reader shares textbook routes with practice, but only ordinary
+// visits expose the complete solution immediately. Check both navigation rows.
+async function checkReader(browser,url){
+  const page=await browser.newPage({serviceWorkers:'block'});
+  const errors=[];
+  page.on('pageerror',error=>errors.push(error.message));
+  try {
+    for(const [grade,id] of [[9,'c9-1-example-1-1'],[10,'c10-1-ex1-1-q1-i']]){
+      await page.goto(url+'/index.html?lang=en&class='+grade+'&question='+id);
+      const active=mode=>page.locator('.vp-toggle [data-mode='+mode+'][aria-pressed=true]');
+      await active('exam').waitFor();
+      assert.equal(await page.locator('#questionHead').innerText(),grade===9?'Example 1.1':'Question 1(i)');
+      assert(await page.locator('#questionTopPrevious').isDisabled());
+      assert(await page.locator('#previous').isDisabled());
+      for(const width of [320,360,390,412,768,1280]){
+        await page.setViewportSize({width,height:844});
+        for(const language of ['En','Ta']){
+          await page.locator('#lang'+language).click();
+          for(const mode of ['exam','detailed']){
+            await page.locator('.vp-toggle [data-mode='+mode+']').click();
+            assert(await active(mode).isVisible());
+            const layout=await page.evaluate(async()=>{
+              await document.fonts.ready;
+              const box=selector=>document.querySelector(selector).getBoundingClientRect();
+              return {
+                fits:document.documentElement.scrollWidth<=innerWidth+1,
+                top:box('#questionTopNav').bottom<=box('#questionText').top,
+                bottom:box('.final-answer-step').bottom<=box('#questionNavDock').top,
+                normalFlow:getComputedStyle(document.querySelector('#questionNavDock')).position==='static',
+                answers:document.querySelectorAll('.final-answer-step').length,
+                hints:document.querySelector('#g9GeometryHint').offsetHeight>0
+              };
+            });
+            assert.deepEqual(layout,{fits:true,top:true,bottom:true,normalFlow:true,answers:1,hints:grade===10&&mode==='detailed'},[id,width,language,mode].join(' '));
+          }
+        }
+      }
+      await page.locator('#questionTopNext').click();
+      assert.notEqual(new URL(page.url()).searchParams.get('question'),id);
+      assert(await active('detailed').isVisible());
+      await page.locator('#previous').click();
+      assert.equal(new URL(page.url()).searchParams.get('question'),id);
+      assert.equal(await page.locator('html').getAttribute('lang'),'ta');
+    }
+    assert.deepEqual(errors,[]);
+    console.log('PASS bilingual question reader, both modes and navigation at six widths');
+  }finally{await page.close();}
+}
+
 async function main(){
   const {server,url}=await serve();
   let browser;
   try{
     browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{}),args:['--no-sandbox']});
+    await checkReader(browser,url);
     for(const width of [320,390,412]){
       const context=await browser.newContext({viewport:{width,height:840},isMobile:true,hasTouch:true,serviceWorkers:'block'});
       try {

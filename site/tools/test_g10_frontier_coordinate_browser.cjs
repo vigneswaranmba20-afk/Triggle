@@ -12,6 +12,7 @@ async function exercise(page,row,lang){
   await page.locator(lang==='ta'?'#langTa':'#langEn').click();
   await page.evaluate(()=>document.fonts.ready);
   const answer=await page.locator('.final-answer-value').innerText();
+  await page.locator('.vp-toggle [data-mode=detailed]').click();
   const why=page.locator('.why-step-g10 summary').first();
   await why.click();
   assert.match(await page.locator('.why-step-g10[open] .why-step-panel').innerText(),lang==='ta'?/\p{Script=Tamil}/u:/[a-z]{4}/i);

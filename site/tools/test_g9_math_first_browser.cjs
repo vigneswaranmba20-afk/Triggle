@@ -59,6 +59,7 @@ async function sample(page, base, id, width) {
     return {
       overflow: document.documentElement.scrollWidth > innerWidth + 1,
       viewport: innerWidth,
+      expected: (document.documentElement.lang === 'ta' ? .94 : .95) * font('html'),
       question: font('#questionText'), reason: font('.step-reason'),
       answer: document.querySelectorAll('.final-answer-step').length,
       failures: document.querySelectorAll('[data-math-error]').length,
@@ -68,8 +69,8 @@ async function sample(page, base, id, width) {
   assert.equal(metrics.overflow, false, name + ' page width');
   assert.equal(metrics.viewport, width, name + ' mobile viewport width');
   assert.equal(metrics.failures, 0, name + ' renders');
-  assert(metrics.question >= 18 && metrics.question <= 22, name + ' responsive question size');
-  assert.equal(metrics.reason, 16, name + ' worked instruction size');
+  assert(Math.abs(metrics.question - metrics.expected) < .01, name + ' responsive question size');
+  assert(Math.abs(metrics.reason - metrics.expected) < .01, name + ' worked instruction size');
   assert.equal(metrics.answer, 1, name + ' visible final answer');
   for (const formula of metrics.details) {
     assert(formula.visible && formula.accessible, name + ' glyphs and MathML');
