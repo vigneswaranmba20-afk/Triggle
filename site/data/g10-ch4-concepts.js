@@ -21,12 +21,12 @@ window.TRIGGLE_G10_CH4_PATH={
         "ta": "இரு முக்கோணங்கள் சம கோணங்களையும் விகிதசமப் பக்கங்களையும் கொண்டிருந்தால் அவை வடிவொத்தவை ஆகும்; அளவு விகிதம் 1 எனில் அவை சர்வசம முக்கோணங்கள்."
       },
       "rule": {
-        "en": "△ABC ∼ △PQR means ∠A = ∠P, ∠B = ∠Q, ∠C = ∠R and AB/PQ = BC/QR = CA/RP = k",
-        "ta": "△ABC ∼ △PQR எனில் ∠A = ∠P, ∠B = ∠Q, ∠C = ∠R மற்றும் AB/PQ = BC/QR = CA/RP = k"
+        "en": "△ABC ∼ △PQR means ∠A = ∠P, ∠B = ∠Q, ∠C = ∠R and PQ/AB = QR/BC = RP/CA = k > 0",
+        "ta": "△ABC ∼ △PQR எனில் ∠A = ∠P, ∠B = ∠Q, ∠C = ∠R மற்றும் PQ/AB = QR/BC = RP/CA = k > 0"
       },
       "math": {
-        "latex": "\\begin{aligned}&\\triangle ABC\\sim\\triangle PQR\\\\&\\angle A=\\angle P,\\;\\angle B=\\angle Q,\\;\\angle C=\\angle R\\\\&\\dfrac{AB}{PQ}=\\dfrac{BC}{QR}=\\dfrac{CA}{RP}=k\\end{aligned}",
-        "fallback": "△ABC ∼ △PQR means corresponding angles are equal and AB/PQ = BC/QR = CA/RP = k"
+        "latex": "\\begin{aligned}&\\triangle ABC\\sim\\triangle PQR\\\\&\\angle A=\\angle P,\\;\\angle B=\\angle Q,\\;\\angle C=\\angle R\\\\&\\dfrac{PQ}{AB}=\\dfrac{QR}{BC}=\\dfrac{RP}{CA}=k>0\\end{aligned}",
+        "fallback": "△ABC ∼ △PQR means corresponding angles are equal and PQ/AB = QR/BC = RP/CA = k > 0"
       },
       "glanceVisual": "similarity-scale",
       "visual": { "kind": "ch4-lab", "id": "similarity-scale" },
@@ -147,8 +147,8 @@ window.TRIGGLE_G10_CH4_PATH={
         "ta": "சரியான விதிகள்: AA (= AAA), SAS (உள்ளடங்கிய கோணம்), SSS · தவறானது: SSA"
       },
       "math": {
-        "latex": "\\begin{aligned}\\text{AA: }&\\angle A=\\angle P,\\;\\angle B=\\angle Q\\\\\\text{SAS: }&\\angle A=\\angle P,\\;\\dfrac{AB}{PQ}=\\dfrac{AC}{PR}\\\\\\text{SSS: }&\\dfrac{AB}{PQ}=\\dfrac{BC}{QR}=\\dfrac{CA}{RP}\\end{aligned}",
-        "fallback": "AA: ∠A=∠P, ∠B=∠Q | SAS: ∠A=∠P and AB/PQ = AC/PR | SSS: AB/PQ = BC/QR = CA/RP"
+        "latex": "\\begin{aligned}\\text{AA: }&\\angle A=\\angle P,\\;\\angle B=\\angle Q\\\\\\text{SAS: }&\\angle A=\\angle P,\\;\\dfrac{PQ}{AB}=\\dfrac{PR}{AC}\\\\\\text{SSS: }&\\dfrac{PQ}{AB}=\\dfrac{QR}{BC}=\\dfrac{RP}{CA}\\end{aligned}",
+        "fallback": "AA: ∠A=∠P, ∠B=∠Q | SAS: ∠A=∠P and PQ/AB = PR/AC | SSS: PQ/AB = QR/BC = RP/CA"
       },
       "glanceVisual": "similarity-criteria",
       "visual": { "kind": "ch4-lab", "id": "similarity-criteria" },
@@ -270,8 +270,8 @@ window.TRIGGLE_G10_CH4_PATH={
         "ta": "சுற்றளவு விகிதம் = k, பரப்பளவு விகிதம் = k², செங்கோணக் குத்துயரம் ⇒ △ADB ∼ △BDC ∼ △ABC"
       },
       "math": {
-        "latex": "\\begin{aligned}\\dfrac{\\operatorname{Perim}(\\triangle ABC)}{\\operatorname{Perim}(\\triangle PQR)}&=\\dfrac{AB}{PQ}=k\\\\\\dfrac{\\operatorname{area}(\\triangle ABC)}{\\operatorname{area}(\\triangle PQR)}&=\\left(\\dfrac{AB}{PQ}\\right)^2=k^2\\end{aligned}",
-        "fallback": "Perimeter ratio = AB/PQ = k; Area ratio = (AB/PQ)² = k²"
+        "latex": "\\begin{aligned}\\dfrac{\\operatorname{Perim}(\\triangle PQR)}{\\operatorname{Perim}(\\triangle ABC)}&=\\dfrac{PQ}{AB}=k\\\\\\dfrac{\\operatorname{area}(\\triangle PQR)}{\\operatorname{area}(\\triangle ABC)}&=\\left(\\dfrac{PQ}{AB}\\right)^2=k^2\\end{aligned}",
+        "fallback": "Perimeter ratio = PQ/AB = k; Area ratio = (PQ/AB)² = k²"
       },
       "glanceVisual": "similarity-results",
       "visual": { "kind": "ch4-lab", "id": "similarity-results" },
@@ -282,7 +282,7 @@ window.TRIGGLE_G10_CH4_PATH={
         },
         "symbols": [
           {
-            "symbol": { "latex": "\\dfrac{\\operatorname{area}(\\triangle ABC)}{\\operatorname{area}(\\triangle PQR)}=\\dfrac{AB^2}{PQ^2}", "fallback": "area(△ABC)/area(△PQR) = AB²/PQ²" },
+            "symbol": { "latex": "\\dfrac{\\operatorname{area}(\\triangle PQR)}{\\operatorname{area}(\\triangle ABC)}=\\dfrac{PQ^2}{AB^2}", "fallback": "area(△PQR)/area(△ABC) = PQ²/AB²" },
             "en": "If sides double (k = 2), area becomes 2² = 4 times as large! Conversely, taking the square root of an area ratio gives the side ratio.",
             "ta": "பக்கங்கள் இரு மடங்கானால் (k = 2), பரப்பளவு 2² = 4 மடங்காகும்! பரப்பளவு விகிதத்தின் வர்க்கமூலம் எடுத்தால் பக்க விகிதம் கிடைக்கும்."
           },

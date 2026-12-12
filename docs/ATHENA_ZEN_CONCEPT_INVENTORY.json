@@ -1,0 +1,4204 @@
+[
+  {
+    "id": "set",
+    "grade": 9,
+    "chapter": "g9-ch1",
+    "section": "1.1–1.2",
+    "title": {
+      "en": "What makes a set?",
+      "ta": "கணம் என்றால் என்ன?"
+    },
+    "route": "/site/?class=9&chapter=g9-ch1&section=concepts&concept=0",
+    "source": "data/set-language-path.js",
+    "references": {
+      "en": 1,
+      "ta": 1
+    },
+    "renderer": "assets/set-language-journey.js",
+    "interaction": "membership",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch1-ex1.1-q1-i",
+      "g9-ch1-ex1.7-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "forms",
+    "grade": 9,
+    "chapter": "g9-ch1",
+    "section": "1.3",
+    "title": {
+      "en": "Three ways to describe one set",
+      "ta": "ஒரே கணம் — மூன்று முறைகள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch1&section=concepts&concept=1",
+    "source": "data/set-language-path.js",
+    "references": {
+      "en": 3,
+      "ta": 3
+    },
+    "renderer": "assets/set-language-journey.js",
+    "interaction": "forms",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch1-ex1.1-q4-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "types",
+    "grade": 9,
+    "chapter": "g9-ch1",
+    "section": "1.4",
+    "title": {
+      "en": "Types, subsets and cardinality",
+      "ta": "கண வகைகள், உட்கணம், ஆதி எண்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch1&section=concepts&concept=2",
+    "source": "data/set-language-path.js",
+    "references": {
+      "en": 6,
+      "ta": 6
+    },
+    "renderer": "assets/set-language-journey.js",
+    "interaction": "types",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch1-ex1.2-q1-i",
+      "g9-ch1-ex1.7-q2"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "operations",
+    "grade": 9,
+    "chapter": "g9-ch1",
+    "section": "1.5",
+    "title": {
+      "en": "Union, intersection and complement",
+      "ta": "சேர்ப்பு, வெட்டு, நிரப்புக் கணம்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch1&section=concepts&concept=3",
+    "source": "data/set-language-path.js",
+    "references": {
+      "en": 12,
+      "ta": 14
+    },
+    "renderer": "assets/set-language-journey.js",
+    "interaction": "venn",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch1-ex1.3-q1",
+      "g9-ch1-ex1.7-q3"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "properties",
+    "grade": 9,
+    "chapter": "g9-ch1",
+    "section": "1.6",
+    "title": {
+      "en": "Why set-operation rules work",
+      "ta": "கணச் செயல்களின் பண்புகள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch1&section=concepts&concept=4",
+    "source": "data/set-language-path.js",
+    "references": {
+      "en": 19,
+      "ta": 22
+    },
+    "renderer": "assets/set-language-journey.js",
+    "interaction": "properties",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch1-ex1.4-q1",
+      "g9-ch1-ex1.5-q2"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "demorgan",
+    "grade": 9,
+    "chapter": "g9-ch1",
+    "section": "1.7",
+    "title": {
+      "en": "De Morgan: change OR into AND",
+      "ta": "டி மார்கன் விதிகள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch1&section=concepts&concept=5",
+    "source": "data/set-language-path.js",
+    "references": {
+      "en": 24,
+      "ta": 26
+    },
+    "renderer": "assets/set-language-journey.js",
+    "interaction": "demorgan",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch1-ex1.5-q1",
+      "g9-ch1-ex1.7-q14"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "cardinality",
+    "grade": 9,
+    "chapter": "g9-ch1",
+    "section": "1.8",
+    "title": {
+      "en": "Counting without counting twice",
+      "ta": "இருமுறை எண்ணாமல் ஆதி எண் காண்போம்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch1&section=concepts&concept=6",
+    "source": "data/set-language-path.js",
+    "references": {
+      "en": 29,
+      "ta": 30
+    },
+    "renderer": "assets/set-language-journey.js",
+    "interaction": "count",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch1-ex1.6-q1",
+      "g9-ch1-ex1.7-q12"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "real1",
+    "grade": 9,
+    "chapter": "g9-ch2",
+    "section": "2.1–2.2",
+    "title": {
+      "en": "Rational numbers and number-line density",
+      "ta": "விகிதமுறு எண்களும் எண்கோட்டில் அடர்த்தியும்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch2&section=concepts&concept=0",
+    "source": "data/real-numbers/g9-ch2-concepts.js",
+    "references": {
+      "en": 41,
+      "ta": 43
+    },
+    "renderer": "assets/real-numbers-journey.js",
+    "interaction": "number line or experiment",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch2-ex1-q2"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": true
+  },
+  {
+    "id": "real2",
+    "grade": 9,
+    "chapter": "g9-ch2",
+    "section": "2.3",
+    "title": {
+      "en": "Irrational numbers and decimal expansions",
+      "ta": "விகிதமுறா எண்களும் தசம விரிவுகளும்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch2&section=concepts&concept=1",
+    "source": "data/real-numbers/g9-ch2-concepts.js",
+    "references": {
+      "en": 45,
+      "ta": 48
+    },
+    "renderer": "assets/real-numbers-journey.js",
+    "interaction": "number line or experiment",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch2-ex2-q2"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "real3",
+    "grade": 9,
+    "chapter": "g9-ch2",
+    "section": "2.4",
+    "title": {
+      "en": "Real-number line and successive magnification",
+      "ta": "மெய்யெண் கோடும் தொடர்ச்சியான பெரிதாக்கலும்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch2&section=concepts&concept=2",
+    "source": "data/real-numbers/g9-ch2-concepts.js",
+    "references": {
+      "en": 55,
+      "ta": 59
+    },
+    "renderer": "assets/real-numbers-journey.js",
+    "interaction": "number line or experiment",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch2-ex4-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "real4",
+    "grade": 9,
+    "chapter": "g9-ch2",
+    "section": "2.5",
+    "title": {
+      "en": "Radicals and fractional indices",
+      "ta": "மூலக்குறியீடுகளும் பின்ன அடுக்குகளும்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch2&section=concepts&concept=3",
+    "source": "data/real-numbers/g9-ch2-concepts.js",
+    "references": {
+      "en": 57,
+      "ta": 62
+    },
+    "renderer": "assets/real-numbers-journey.js",
+    "interaction": "number line or experiment",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch2-ex5-q1-iv"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "real5",
+    "grade": 9,
+    "chapter": "g9-ch2",
+    "section": "2.6",
+    "title": {
+      "en": "Surds and their operations",
+      "ta": "முறுடுகளும் அவற்றின் செயல்களும்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch2&section=concepts&concept=4",
+    "source": "data/real-numbers/g9-ch2-concepts.js",
+    "references": {
+      "en": 60,
+      "ta": 64
+    },
+    "renderer": "assets/real-numbers-journey.js",
+    "interaction": "number line or experiment",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch2-ex6-q1-iii"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "real6",
+    "grade": 9,
+    "chapter": "g9-ch2",
+    "section": "2.7",
+    "title": {
+      "en": "Rationalisation and conjugates",
+      "ta": "விகிதப்படுத்துதலும் இணை முறுடுகளும்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch2&section=concepts&concept=5",
+    "source": "data/real-numbers/g9-ch2-concepts.js",
+    "references": {
+      "en": 68,
+      "ta": 73
+    },
+    "renderer": "assets/real-numbers-journey.js",
+    "interaction": "number line or experiment",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch2-ex7-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "real7",
+    "grade": 9,
+    "chapter": "g9-ch2",
+    "section": "2.8",
+    "title": {
+      "en": "Scientific notation",
+      "ta": "அறிவியல் குறியீடு"
+    },
+    "route": "/site/?class=9&chapter=g9-ch2&section=concepts&concept=6",
+    "source": "data/real-numbers/g9-ch2-concepts.js",
+    "references": {
+      "en": 70,
+      "ta": 75
+    },
+    "renderer": "assets/real-numbers-journey.js",
+    "interaction": "number line or experiment",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch2-ex8-q1-iii"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "real8",
+    "grade": 9,
+    "chapter": "g9-ch2",
+    "section": "2.1–2.8",
+    "title": {
+      "en": "Chapter review: exactness and common errors",
+      "ta": "அத்தியாய மீள்பார்வை: துல்லியமும் பொதுப் பிழைகளும்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch2&section=concepts&concept=7",
+    "source": "data/real-numbers/g9-ch2-concepts.js",
+    "references": {
+      "en": null,
+      "ta": null
+    },
+    "renderer": "assets/real-numbers-journey.js",
+    "interaction": "number line or experiment",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch2-ex9-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch3-intro-expressions",
+    "grade": 9,
+    "chapter": "g9-ch3",
+    "section": "3.1",
+    "title": {
+      "en": "Variables, constants, terms and coefficients",
+      "ta": "மாறிகள், மாறிலிகள், உறுப்புகள் மற்றும் கெழுக்கள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch3&section=concepts&concept=0",
+    "source": "data/g9-algebra-chapter.js",
+    "references": {
+      "en": 78,
+      "ta": 85
+    },
+    "renderer": "assets/g9-algebra-concepts.js",
+    "interaction": "algebra exploration",
+    "practice": "transfer",
+    "exercises": [
+      "g9-ch3-ex3.1-q2-i",
+      "g9-ch3-ex3.1-q2-ii",
+      "g9-ch3-ex3.1-q2-v"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch3-what-is-polynomial",
+    "grade": 9,
+    "chapter": "g9-ch3",
+    "section": "3.2",
+    "title": {
+      "en": "Which expressions are polynomials?",
+      "ta": "எவை பல்லுறுப்புக் கோவைகள்?"
+    },
+    "route": "/site/?class=9&chapter=g9-ch3&section=concepts&concept=1",
+    "source": "data/g9-algebra-chapter.js",
+    "references": {
+      "en": 81,
+      "ta": 88
+    },
+    "renderer": "assets/g9-algebra-concepts.js",
+    "interaction": "algebra exploration",
+    "practice": "classification",
+    "exercises": [
+      "g9-ch3-ex3.1-q1-i",
+      "g9-ch3-ex3.1-q1-iii",
+      "g9-ch3-ex3.1-q1-vi"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch3-degree-standard-form",
+    "grade": 9,
+    "chapter": "g9-ch3",
+    "section": "3.2.1",
+    "title": {
+      "en": "Degree, types, standard form and operations",
+      "ta": "படி, வகைகள், திட்ட வடிவம் மற்றும் செயல்பாடுகள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch3&section=concepts&concept=2",
+    "source": "data/g9-algebra-chapter.js",
+    "references": {
+      "en": 85,
+      "ta": 91
+    },
+    "renderer": "assets/g9-algebra-concepts.js",
+    "interaction": "algebra exploration",
+    "practice": "transfer",
+    "exercises": [
+      "g9-ch3-ex3.1-q3-ii",
+      "g9-ch3-ex3.1-q4-i",
+      "g9-ch3-ex3.1-q5-i",
+      "g9-ch3-ex3.1-q12"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch3-zeros-roots",
+    "grade": 9,
+    "chapter": "g9-ch3",
+    "section": "3.2.2",
+    "title": {
+      "en": "Value, zeros and roots of a polynomial",
+      "ta": "பல்லுறுப்புக் கோவையின் மதிப்பு, பூச்சியங்கள் மற்றும் மூலங்கள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch3&section=concepts&concept=3",
+    "source": "data/g9-algebra-chapter.js",
+    "references": {
+      "en": 88,
+      "ta": 95
+    },
+    "renderer": "assets/g9-algebra-concepts.js",
+    "interaction": "algebra exploration",
+    "practice": "transfer",
+    "exercises": [
+      "g9-ch3-ex3.2-q1-i",
+      "g9-ch3-ex3.2-q3-ii",
+      "g9-ch3-ex3.2-q5-i",
+      "g9-ch3-ex3.2-q6-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch3-remainder-factor",
+    "grade": 9,
+    "chapter": "g9-ch3",
+    "section": "3.3",
+    "title": {
+      "en": "Remainder Theorem and Factor Theorem",
+      "ta": "மீதித் தேற்றம் மற்றும் காரணித் தேற்றம்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch3&section=concepts&concept=4",
+    "source": "data/g9-algebra-chapter.js",
+    "references": {
+      "en": 92,
+      "ta": 100
+    },
+    "renderer": "assets/g9-algebra-concepts.js",
+    "interaction": "algebra exploration",
+    "practice": "transfer",
+    "exercises": [
+      "g9-ch3-ex3.3-q2-i",
+      "g9-ch3-ex3.3-q4",
+      "g9-ch3-ex3.3-q5",
+      "g9-ch3-ex3.3-q7-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch3-algebraic-identities",
+    "grade": 9,
+    "chapter": "g9-ch3",
+    "section": "3.4",
+    "title": {
+      "en": "Algebraic Identities (squares, cubes & trinomials)",
+      "ta": "இயற்கணித முற்றொருமைகள் (வர்க்கம் மற்றும் கனம்)"
+    },
+    "route": "/site/?class=9&chapter=g9-ch3&section=concepts&concept=5",
+    "source": "data/g9-algebra-chapter.js",
+    "references": {
+      "en": 97,
+      "ta": 105
+    },
+    "renderer": "assets/g9-algebra-concepts.js",
+    "interaction": "algebra exploration",
+    "practice": "transfer",
+    "exercises": [
+      "g9-ch3-ex3.4-q1-i",
+      "g9-ch3-ex3.4-q4-i",
+      "g9-ch3-ex3.4-q9",
+      "g9-ch3-ex3.4-q13-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": true
+  },
+  {
+    "id": "g9-ch3-factorisation",
+    "grade": 9,
+    "chapter": "g9-ch3",
+    "section": "3.5",
+    "title": {
+      "en": "Factorisation (common factors, identities & trinomials)",
+      "ta": "காரணிப்படுத்துதல் (பொதுக் காரணி, முற்றொருமை, மூவுறுப்பு)"
+    },
+    "route": "/site/?class=9&chapter=g9-ch3&section=concepts&concept=6",
+    "source": "data/g9-algebra-chapter.js",
+    "references": {
+      "en": 102,
+      "ta": 110
+    },
+    "renderer": "assets/g9-algebra-concepts.js",
+    "interaction": "algebra exploration",
+    "practice": "transfer",
+    "exercises": [
+      "g9-ch3-ex3.5-q1-i",
+      "g9-ch3-ex3.5-q4-i",
+      "g9-ch3-ex3.6-q1-i",
+      "g9-ch3-ex3.6-q2-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch3-polynomial-division",
+    "grade": 9,
+    "chapter": "g9-ch3",
+    "section": "3.6",
+    "title": {
+      "en": "Division of polynomials & synthetic division",
+      "ta": "பல்லுறுப்புக் கோவைகளின் வகுத்தல் மற்றும் தொகுமுறை வகுத்தல்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch3&section=concepts&concept=7",
+    "source": "data/g9-algebra-chapter.js",
+    "references": {
+      "en": 108,
+      "ta": 116
+    },
+    "renderer": "assets/g9-algebra-concepts.js",
+    "interaction": "algebra exploration",
+    "practice": "transfer",
+    "exercises": [
+      "g9-ch3-ex3.7-q1-i",
+      "g9-ch3-ex3.7-q5-i",
+      "g9-ch3-ex3.8-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch3-gcd",
+    "grade": 9,
+    "chapter": "g9-ch3",
+    "section": "3.7",
+    "title": {
+      "en": "Greatest Common Divisor (GCD) of polynomials",
+      "ta": "பல்லுறுப்புக் கோவைகளின் மீப்பெரு பொது வகுத்தி (மீ.பொ.வ)"
+    },
+    "route": "/site/?class=9&chapter=g9-ch3&section=concepts&concept=8",
+    "source": "data/g9-algebra-chapter.js",
+    "references": {
+      "en": 114,
+      "ta": 123
+    },
+    "renderer": "assets/g9-algebra-concepts.js",
+    "interaction": "algebra exploration",
+    "practice": "transfer",
+    "exercises": [
+      "g9-ch3-ex3.9-q1-i",
+      "g9-ch3-ex3.9-q1-iv",
+      "g9-ch3-ex3.9-q2-iii",
+      "g9-ch3-ex3.9-q2-vi"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch3-linear-two-vars",
+    "grade": 9,
+    "chapter": "g9-ch3",
+    "section": "3.8",
+    "title": {
+      "en": "Linear equations in two variables & solving systems",
+      "ta": "இரு மாறிகளில் நேரிய சமன்பாடுகள் மற்றும் தீர்வு முறைகள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch3&section=concepts&concept=9",
+    "source": "data/g9-algebra-chapter.js",
+    "references": {
+      "en": 116,
+      "ta": 125
+    },
+    "renderer": "assets/g9-algebra-concepts.js",
+    "interaction": "algebra exploration",
+    "practice": "transfer",
+    "exercises": [
+      "g9-ch3-ex3.10-q2-i",
+      "g9-ch3-ex3.11-q1-i",
+      "g9-ch3-ex3.12-q1-i",
+      "g9-ch3-ex3.13-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch4-section-4.1",
+    "grade": 9,
+    "chapter": "g9-ch4",
+    "section": "4.1",
+    "title": {
+      "en": "Geometry starts with a question",
+      "ta": "வடிவியல் அறிமுகம்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch4&section=concepts&concept=0",
+    "source": "data/g9-geometry-concepts.js",
+    "references": {
+      "en": {
+        "printed": "138–139",
+        "pdf": "144–145"
+      },
+      "ta": {
+        "printed": "150",
+        "pdf": "156"
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "g9-ch4-ex4.7-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch4-section-4.2",
+    "grade": 9,
+    "chapter": "g9-ch4",
+    "section": "4.2",
+    "title": {
+      "en": "Angles, crossing lines and triangles",
+      "ta": "கோணங்களின் வகைகள், தொடர்புகள், முக்கோணங்கள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch4&section=concepts&concept=1",
+    "source": "data/g9-geometry-concepts.js",
+    "references": {
+      "en": {
+        "printed": "139–144",
+        "pdf": "145–150"
+      },
+      "ta": {
+        "printed": "150–155",
+        "pdf": "156–161"
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "g9-ch4-ex4.1-q2"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch4-section-4.3",
+    "grade": 9,
+    "chapter": "g9-ch4",
+    "section": "4.3",
+    "title": {
+      "en": "Quadrilaterals and their diagonals",
+      "ta": "நாற்கரங்களும் அவற்றின் மூலைவிட்டங்களும்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch4&section=concepts&concept=2",
+    "source": "data/g9-geometry-concepts.js",
+    "references": {
+      "en": {
+        "printed": "144–158",
+        "pdf": "150–164"
+      },
+      "ta": {
+        "printed": "155–169",
+        "pdf": "161–175"
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "g9-ch4-ex4.2-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch4-section-4.4",
+    "grade": 9,
+    "chapter": "g9-ch4",
+    "section": "4.4",
+    "title": {
+      "en": "Parts of a circle",
+      "ta": "வட்டத்தின் பகுதிகள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch4&section=concepts&concept=3",
+    "source": "data/g9-geometry-concepts.js",
+    "references": {
+      "en": {
+        "printed": "159–162",
+        "pdf": "165–168"
+      },
+      "ta": {
+        "printed": "170–174",
+        "pdf": "176–180"
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "g9-ch4-ex4.3-q3"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch4-section-4.5",
+    "grade": 9,
+    "chapter": "g9-ch4",
+    "section": "4.5",
+    "title": {
+      "en": "Chords, distances and angles",
+      "ta": "நாண்கள், தொலைவுகள், கோணங்கள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch4&section=concepts&concept=4",
+    "source": "data/g9-geometry-concepts.js",
+    "references": {
+      "en": {
+        "printed": "162–170",
+        "pdf": "168–176"
+      },
+      "ta": {
+        "printed": "174–181",
+        "pdf": "180–187"
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "g9-ch4-ex4.3-q4"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch4-section-4.6",
+    "grade": 9,
+    "chapter": "g9-ch4",
+    "section": "4.6",
+    "title": {
+      "en": "Cyclic quadrilaterals",
+      "ta": "வட்ட நாற்கரங்கள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch4&section=concepts&concept=5",
+    "source": "data/g9-geometry-concepts.js",
+    "references": {
+      "en": {
+        "printed": "170–173",
+        "pdf": "176–179"
+      },
+      "ta": {
+        "printed": "181–184",
+        "pdf": "187–190"
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "g9-ch4-ex4.4-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch4-section-4.7",
+    "grade": 9,
+    "chapter": "g9-ch4",
+    "section": "4.7",
+    "title": {
+      "en": "Construct four triangle centres",
+      "ta": "முக்கோணத்தின் நான்கு மையங்களை வரைதல்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch4&section=concepts&concept=6",
+    "source": "data/g9-geometry-concepts.js",
+    "references": {
+      "en": {
+        "printed": "174–180",
+        "pdf": "180–186"
+      },
+      "ta": {
+        "printed": "185–192",
+        "pdf": "191–198"
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "g9-ch4-ex4.5-q1",
+      "g9-ch4-ex4.6-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch5-section-5.1",
+    "grade": 9,
+    "chapter": "g9-ch5",
+    "section": "5.1",
+    "title": {
+      "en": "Mapping the plane",
+      "ta": "தளத்தினை வரைபடமாகக் குறித்தல்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch5&section=concepts&concept=1",
+    "source": "data/g9-coordinates-concepts.js",
+    "references": {
+      "en": {
+        "printed": "185–187",
+        "pdf": "191–193"
+      },
+      "ta": {
+        "printed": "197–199",
+        "pdf": "203–205"
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "g9-ch5-ex5.1-q2"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch5-section-5.2",
+    "grade": 9,
+    "chapter": "g9-ch5",
+    "section": "5.2",
+    "title": {
+      "en": "Setting up a coordinate system",
+      "ta": "ஆயத் தொலைவைக் கண்டறிதல்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch5&section=concepts&concept=2",
+    "source": "data/g9-coordinates-concepts.js",
+    "references": {
+      "en": {
+        "printed": "187–193",
+        "pdf": "193–199"
+      },
+      "ta": {
+        "printed": "200–206",
+        "pdf": "206–212"
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "g9-ch5-ex5.1-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch5-distance-formula",
+    "grade": 9,
+    "chapter": "g9-ch5",
+    "section": "5.3",
+    "title": {
+      "en": "Distance between two points",
+      "ta": "இரு புள்ளிகளுக்கு இடைப்பட்ட தொலைவு"
+    },
+    "route": "/site/?class=9&chapter=g9-ch5&section=concepts&concept=0",
+    "source": "data/g9-ch5-distance-concept.js",
+    "references": {
+      "en": "193–202",
+      "ta": "206–215"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "g9-distance-grid",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch5-ex5.2-q2"
+    ],
+    "video": {
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g9-ch5-distance-formula/8ada907f59bf11788bad196fc8e3ec876de4bc5d98caef53fa50368d78277323.mp4",
+      "durationSeconds": 75.6,
+      "language": "en",
+      "provider": "cloudflare-r2"
+    },
+    "translation": "en + ta, independent review pending",
+    "athena": true
+  },
+  {
+    "id": "g9-ch5-section-5.4",
+    "grade": 9,
+    "chapter": "g9-ch5",
+    "section": "5.4",
+    "title": {
+      "en": "Midpoint of a line segment",
+      "ta": "ஒரு கோட்டுத்துண்டின் நடுப்புள்ளி"
+    },
+    "route": "/site/?class=9&chapter=g9-ch5&section=concepts&concept=3",
+    "source": "data/g9-coordinates-concepts.js",
+    "references": {
+      "en": {
+        "printed": "203–208",
+        "pdf": "209–214"
+      },
+      "ta": {
+        "printed": "216–222",
+        "pdf": "222–228"
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "g9-ch5-ex5.3-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch5-section-5.5",
+    "grade": 9,
+    "chapter": "g9-ch5",
+    "section": "5.5",
+    "title": {
+      "en": "Trisecting a line segment",
+      "ta": "ஒரு கோட்டுத்துண்டை மூன்று சமக்கூறிடும் புள்ளிகள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch5&section=concepts&concept=4",
+    "source": "data/g9-coordinates-concepts.js",
+    "references": {
+      "en": {
+        "printed": "208–210",
+        "pdf": "214–216"
+      },
+      "ta": {
+        "printed": "222–224",
+        "pdf": "228–230"
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "g9-ch5-ex5.4-q4"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch5-section-5.6",
+    "grade": 9,
+    "chapter": "g9-ch5",
+    "section": "5.6",
+    "title": {
+      "en": "Section formula",
+      "ta": "பிரிவுச் சூத்திரம்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch5&section=concepts&concept=5",
+    "source": "data/g9-coordinates-concepts.js",
+    "references": {
+      "en": {
+        "printed": "210–214",
+        "pdf": "216–220"
+      },
+      "ta": {
+        "printed": "224–228",
+        "pdf": "230–234"
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "g9-ch5-ex5.4-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch5-section-5.7",
+    "grade": 9,
+    "chapter": "g9-ch5",
+    "section": "5.7",
+    "title": {
+      "en": "Coordinates of the centroid",
+      "ta": "நடுக்கோட்டு மையத்தின் ஆயத்தொலைவுகள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch5&section=concepts&concept=6",
+    "source": "data/g9-coordinates-concepts.js",
+    "references": {
+      "en": {
+        "printed": "214–217",
+        "pdf": "220–223"
+      },
+      "ta": {
+        "printed": "228–231",
+        "pdf": "234–237"
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "g9-ch5-ex5.5-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch6-section-6.1",
+    "grade": 9,
+    "chapter": "g9-ch6",
+    "section": "6.1",
+    "title": {
+      "en": "Introduction to trigonometric ratios",
+      "ta": "முக்கோணவியல் விகிதங்கள்: அறிமுகம்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch6&section=concepts&concept=0",
+    "source": "data/g9-trigonometry-concepts.js",
+    "references": {
+      "en": {
+        "printed": "222–227",
+        "pdf": "228–233"
+      },
+      "ta": {
+        "printed": "236–241",
+        "pdf": "242–247"
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "c9-exercise-6-1-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch6-section-6.2",
+    "grade": 9,
+    "chapter": "g9-ch6",
+    "section": "6.2",
+    "title": {
+      "en": "Trigonometric ratios of special angles",
+      "ta": "சில சிறப்புக் கோணங்களின் முக்கோணவியல் விகிதங்கள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch6&section=concepts&concept=1",
+    "source": "data/g9-trigonometry-concepts.js",
+    "references": {
+      "en": {
+        "printed": "228–232",
+        "pdf": "234–238"
+      },
+      "ta": {
+        "printed": "242–246",
+        "pdf": "248–252"
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "c9-exercise-6-2-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch6-section-6.3",
+    "grade": 9,
+    "chapter": "g9-ch6",
+    "section": "6.3",
+    "title": {
+      "en": "Complementary angle ratios",
+      "ta": "நிரப்புக் கோணங்களுக்கான முக்கோணவியல் விகிதங்கள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch6&section=concepts&concept=2",
+    "source": "data/g9-trigonometry-concepts.js",
+    "references": {
+      "en": {
+        "printed": "233–235",
+        "pdf": "239–241"
+      },
+      "ta": {
+        "printed": "247–250",
+        "pdf": "253–256"
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "c9-exercise-6-3-q-ii"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch6-section-6.4",
+    "grade": 9,
+    "chapter": "g9-ch6",
+    "section": "6.4",
+    "title": {
+      "en": "Using printed trigonometric tables",
+      "ta": "முக்கோணவியல் அட்டவணையைப் பயன்படுத்தும் முறை"
+    },
+    "route": "/site/?class=9&chapter=g9-ch6&section=concepts&concept=3",
+    "source": "data/g9-trigonometry-concepts.js",
+    "references": {
+      "en": {
+        "printed": "235–239, 242–247",
+        "pdf": "241–245, 248–253"
+      },
+      "ta": {
+        "printed": "250–253, 256–261",
+        "pdf": "256–259, 262–267"
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "c9-exercise-6-4-q1-ii"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch7-heron",
+    "grade": 9,
+    "chapter": "g9-ch7",
+    "section": "7.2",
+    "title": {
+      "en": "Heron’s formula: area from three sides",
+      "ta": "ஹெரான் சூத்திரம்: மூன்று பக்கங்களிலிருந்து பரப்பளவு"
+    },
+    "route": "/site/?class=9&chapter=g9-ch7&section=concepts&concept=0",
+    "source": "data/g9-mensuration-chapter.js",
+    "references": {
+      "en": 249,
+      "ta": 263
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "g9m-heron",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch7-ex7.1-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch7-quadrilateral",
+    "grade": 9,
+    "chapter": "g9-ch7",
+    "section": "7.3",
+    "title": {
+      "en": "A quadrilateral is two triangles",
+      "ta": "ஒரு நாற்கரம் — இரண்டு முக்கோணங்கள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch7&section=concepts&concept=1",
+    "source": "data/g9-mensuration-remaining.js",
+    "references": {
+      "en": 251,
+      "ta": 266
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "g9m-quadrilateral",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch7-ex7.1-q7"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch7-surface",
+    "grade": 9,
+    "chapter": "g9-ch7",
+    "section": "7.4",
+    "title": {
+      "en": "Surface area: wrapping a box",
+      "ta": "புறப்பரப்பு: பெட்டியின் முகங்களை அளப்போம்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch7&section=concepts&concept=2",
+    "source": "data/g9-mensuration-remaining.js",
+    "references": {
+      "en": 253,
+      "ta": 267
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "g9m-surface",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch7-ex7.2-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-ch7-volume",
+    "grade": 9,
+    "chapter": "g9-ch7",
+    "section": "7.5",
+    "title": {
+      "en": "Volume: filling a box with cubes",
+      "ta": "கனஅளவு: அலகுக் கனங்களால் பெட்டியை நிரப்புதல்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch7&section=concepts&concept=3",
+    "source": "data/g9-mensuration-remaining.js",
+    "references": {
+      "en": 258,
+      "ta": 273
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "g9m-volume",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch7-ex7.3-q1",
+      "g9-ch7-ex7.4-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-stats-introduction",
+    "grade": 9,
+    "chapter": "g9-ch8",
+    "section": "8.1",
+    "title": {
+      "en": "What data can tell us",
+      "ta": "அறிமுகம்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch8&section=concepts&concept=0",
+    "source": "data/g9-statistics-concepts.js",
+    "references": {
+      "en": "8.1",
+      "ta": "8.1"
+    },
+    "renderer": "assets/g9-statistics-concepts.js",
+    "interaction": "data views",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch8-ex8.3-q4"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-stats-collection",
+    "grade": 9,
+    "chapter": "g9-ch8",
+    "section": "8.2",
+    "title": {
+      "en": "Collecting and organising data",
+      "ta": "தரவுகளைத் திரட்டுதல்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch8&section=concepts&concept=1",
+    "source": "data/g9-statistics-concepts.js",
+    "references": {
+      "en": "8.2",
+      "ta": "8.2"
+    },
+    "renderer": "assets/g9-statistics-concepts.js",
+    "interaction": "data views",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch8-ex8.4-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-stats-centre",
+    "grade": 9,
+    "chapter": "g9-ch8",
+    "section": "8.3",
+    "title": {
+      "en": "Mean, median and mode",
+      "ta": "மையப்போக்கு அளவைகள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch8&section=concepts&concept=2",
+    "source": "data/g9-statistics-concepts.js",
+    "references": {
+      "en": "8.3",
+      "ta": "8.3"
+    },
+    "renderer": "assets/g9-statistics-concepts.js",
+    "interaction": "data views",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch8-ex8.4-q4"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-stats-mean",
+    "grade": 9,
+    "chapter": "g9-ch8",
+    "section": "8.4",
+    "title": {
+      "en": "Arithmetic mean",
+      "ta": "கூட்டுச் சராசரி"
+    },
+    "route": "/site/?class=9&chapter=g9-ch8&section=concepts&concept=3",
+    "source": "data/g9-statistics-concepts.js",
+    "references": {
+      "en": "8.4",
+      "ta": "8.4"
+    },
+    "renderer": "assets/g9-statistics-concepts.js",
+    "interaction": "data views",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch8-ex8.1-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-stats-median",
+    "grade": 9,
+    "chapter": "g9-ch8",
+    "section": "8.5",
+    "title": {
+      "en": "Median",
+      "ta": "இடைநிலை அளவு"
+    },
+    "route": "/site/?class=9&chapter=g9-ch8&section=concepts&concept=4",
+    "source": "data/g9-statistics-concepts.js",
+    "references": {
+      "en": "8.5",
+      "ta": "8.5"
+    },
+    "renderer": "assets/g9-statistics-concepts.js",
+    "interaction": "data views",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch8-ex8.2-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g9-stats-mode",
+    "grade": 9,
+    "chapter": "g9-ch8",
+    "section": "8.6",
+    "title": {
+      "en": "Mode",
+      "ta": "முகடு"
+    },
+    "route": "/site/?class=9&chapter=g9-ch8&section=concepts&concept=5",
+    "source": "data/g9-statistics-concepts.js",
+    "references": {
+      "en": "8.6",
+      "ta": "8.6"
+    },
+    "renderer": "assets/g9-statistics-concepts.js",
+    "interaction": "data views",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch8-ex8.3-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "probability-1",
+    "grade": 9,
+    "chapter": "g9-ch9",
+    "section": "9.1",
+    "title": {
+      "en": "Probability measures chance",
+      "ta": "நிகழ்தகவு அறிமுகம்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch9&section=concepts&concept=0",
+    "source": "data/g9-probability-chapter.js",
+    "references": {
+      "en": 291,
+      "ta": 307
+    },
+    "renderer": "assets/g9-probability-concepts.js",
+    "interaction": "probability simulation",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch9-ex9.1-q1",
+      "g9-ch9-ex9.1-q3"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "probability-2",
+    "grade": 9,
+    "chapter": "g9-ch9",
+    "section": "9.2",
+    "title": {
+      "en": "Trials, outcomes and sample spaces",
+      "ta": "அடிப்படைக் கருத்துகள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch9&section=concepts&concept=1",
+    "source": "data/g9-probability-chapter.js",
+    "references": {
+      "en": 292,
+      "ta": 309
+    },
+    "renderer": "assets/g9-probability-concepts.js",
+    "interaction": "probability simulation",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch9-ex9.1-q4",
+      "g9-ch9-ex9.1-q6"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "probability-3",
+    "grade": 9,
+    "chapter": "g9-ch9",
+    "section": "9.3",
+    "title": {
+      "en": "Classical probability",
+      "ta": "தொன்மை அணுகுமுறை"
+    },
+    "route": "/site/?class=9&chapter=g9-ch9&section=concepts&concept=2",
+    "source": "data/g9-probability-chapter.js",
+    "references": {
+      "en": 295,
+      "ta": 311
+    },
+    "renderer": "assets/g9-probability-concepts.js",
+    "interaction": "probability simulation",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch9-ex9.2-q1",
+      "g9-ch9-ex9.2-q2"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "probability-4",
+    "grade": 9,
+    "chapter": "g9-ch9",
+    "section": "9.4",
+    "title": {
+      "en": "Empirical probability",
+      "ta": "பட்டறி அணுகுமுறை"
+    },
+    "route": "/site/?class=9&chapter=g9-ch9&section=concepts&concept=3",
+    "source": "data/g9-probability-chapter.js",
+    "references": {
+      "en": 296,
+      "ta": 312
+    },
+    "renderer": "assets/g9-probability-concepts.js",
+    "interaction": "probability simulation",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch9-ex9.1-q7",
+      "g9-ch9-ex9.1-q8"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "probability-5",
+    "grade": 9,
+    "chapter": "g9-ch9",
+    "section": "9.5",
+    "title": {
+      "en": "Types of events",
+      "ta": "நிகழ்ச்சிகளின் வகைகள்"
+    },
+    "route": "/site/?class=9&chapter=g9-ch9&section=concepts&concept=4",
+    "source": "data/g9-probability-chapter.js",
+    "references": {
+      "en": 299,
+      "ta": 316
+    },
+    "renderer": "assets/g9-probability-concepts.js",
+    "interaction": "probability simulation",
+    "practice": "MCQ",
+    "exercises": [
+      "g9-ch9-ex9.2-q4",
+      "g9-ch9-ex9.2-q5"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch1-section-1",
+    "grade": 10,
+    "chapter": "g10-ch1",
+    "section": "1.1",
+    "title": {
+      "en": "Introduction",
+      "ta": "அறிமுகம்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch1&section=concepts&concept=0",
+    "source": "data/g10-relations-concepts.js",
+    "references": {
+      "en": {
+        "printed": 1,
+        "pdf": 7
+      },
+      "ta": {
+        "printed": 1,
+        "pdf": 7
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "c10-1-1-2-q5"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch1-section-2",
+    "grade": 10,
+    "chapter": "g10-ch1",
+    "section": "1.2",
+    "title": {
+      "en": "Ordered pair",
+      "ta": "வரிசைச் சோடி"
+    },
+    "route": "/site/?class=10&chapter=g10-ch1&section=concepts&concept=1",
+    "source": "data/g10-relations-concepts.js",
+    "references": {
+      "en": {
+        "printed": 2,
+        "pdf": 8
+      },
+      "ta": {
+        "printed": 2,
+        "pdf": 8
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "c10-1-1-6-q6"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch1-section-3",
+    "grade": 10,
+    "chapter": "g10-ch1",
+    "section": "1.3",
+    "title": {
+      "en": "Cartesian product",
+      "ta": "கார்டீசியன் பெருக்கல்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch1&section=concepts&concept=2",
+    "source": "data/g10-relations-concepts.js",
+    "references": {
+      "en": {
+        "printed": 2,
+        "pdf": 8
+      },
+      "ta": {
+        "printed": 2,
+        "pdf": 8
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "c10-1-ex1-1-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch1-section-4",
+    "grade": 10,
+    "chapter": "g10-ch1",
+    "section": "1.4",
+    "title": {
+      "en": "Relations",
+      "ta": "உறவுகள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch1&section=concepts&concept=3",
+    "source": "data/g10-relations-concepts.js",
+    "references": {
+      "en": {
+        "printed": 6,
+        "pdf": 12
+      },
+      "ta": {
+        "printed": 7,
+        "pdf": 13
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "c10-1-1-2-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch1-section-5",
+    "grade": 10,
+    "chapter": "g10-ch1",
+    "section": "1.5",
+    "title": {
+      "en": "Functions",
+      "ta": "சார்புகள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch1&section=concepts&concept=4",
+    "source": "data/g10-relations-concepts.js",
+    "references": {
+      "en": {
+        "printed": 10,
+        "pdf": 16
+      },
+      "ta": {
+        "printed": 11,
+        "pdf": 17
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "c10-1-1-3-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch1-section-6",
+    "grade": 10,
+    "chapter": "g10-ch1",
+    "section": "1.6",
+    "title": {
+      "en": "Representation of functions",
+      "ta": "சார்புகளைக் குறிக்கும் முறை"
+    },
+    "route": "/site/?class=10&chapter=g10-ch1&section=concepts&concept=5",
+    "source": "data/g10-relations-concepts.js",
+    "references": {
+      "en": {
+        "printed": 15,
+        "pdf": 21
+      },
+      "ta": {
+        "printed": 16,
+        "pdf": 22
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "c10-1-1-4-q2"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch1-section-7",
+    "grade": 10,
+    "chapter": "g10-ch1",
+    "section": "1.7",
+    "title": {
+      "en": "Types of functions",
+      "ta": "சார்புகளின் வகைகள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch1&section=concepts&concept=6",
+    "source": "data/g10-relations-concepts.js",
+    "references": {
+      "en": {
+        "printed": 17,
+        "pdf": 23
+      },
+      "ta": {
+        "printed": 18,
+        "pdf": 24
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "c10-1-1-4-q7"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch1-section-8",
+    "grade": 10,
+    "chapter": "g10-ch1",
+    "section": "1.8",
+    "title": {
+      "en": "Special cases of functions",
+      "ta": "சார்புகளின் சிறப்பு வகைகள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch1&section=concepts&concept=7",
+    "source": "data/g10-relations-concepts.js",
+    "references": {
+      "en": {
+        "printed": 22,
+        "pdf": 28
+      },
+      "ta": {
+        "printed": 24,
+        "pdf": 30
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "c10-1-1-6-q8"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch1-section-9",
+    "grade": 10,
+    "chapter": "g10-ch1",
+    "section": "1.9",
+    "title": {
+      "en": "Composition of functions",
+      "ta": "சார்புகளின் சேர்ப்பு"
+    },
+    "route": "/site/?class=10&chapter=g10-ch1&section=concepts&concept=8",
+    "source": "data/g10-relations-concepts.js",
+    "references": {
+      "en": {
+        "printed": 26,
+        "pdf": 32
+      },
+      "ta": {
+        "printed": 27,
+        "pdf": 33
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "c10-1-1-5-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch1-section-10",
+    "grade": 10,
+    "chapter": "g10-ch1",
+    "section": "1.10",
+    "title": {
+      "en": "Graphs of linear, quadratic, cubic and reciprocal functions",
+      "ta": "நேரிய, இருபடி, முப்படி மற்றும் தலைகீழ்ச் சார்புகளின் வரைபடங்கள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch1&section=concepts&concept=9",
+    "source": "data/g10-relations-concepts.js",
+    "references": {
+      "en": {
+        "printed": 29,
+        "pdf": 35
+      },
+      "ta": {
+        "printed": 30,
+        "pdf": 36
+      }
+    },
+    "renderer": "assets/g9-concept-lessons.js",
+    "interaction": "choice activity",
+    "practice": "choice with feedback",
+    "exercises": [
+      "c10-1-1-6-q14"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch2-division",
+    "grade": 10,
+    "chapter": "g10-ch2",
+    "section": "2.1–2.2",
+    "title": {
+      "en": "Division means groups and leftovers",
+      "ta": "வகுத்தல்: குழுக்களும் மீதியும்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch2&section=concepts&concept=0",
+    "source": "data/g10-ch2-concepts.js",
+    "references": {
+      "en": "37–39",
+      "ta": "38–40"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "groups",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-2-ex2-1-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch2-gcd",
+    "grade": 10,
+    "chapter": "g10-ch2",
+    "section": "2.3",
+    "title": {
+      "en": "Find the HCF without guessing",
+      "ta": "ஊகிக்காமல் மீ.பொ.வ காண்போம்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch2&section=concepts&concept=1",
+    "source": "data/g10-ch2-concepts.js",
+    "references": {
+      "en": "39–43",
+      "ta": "40–44"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "remainders",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-2-ex2-1-q6"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch2-bezout",
+    "grade": 10,
+    "chapter": "g10-ch2",
+    "section": "2.3",
+    "title": {
+      "en": "Why we work backwards",
+      "ta": "ஏன் பின்னோக்கிக் கணக்கிடுகிறோம்?"
+    },
+    "route": "/site/?class=10&chapter=g10-ch2&section=concepts&concept=2",
+    "source": "data/g10-ch2-concepts.js",
+    "references": {
+      "en": "40–43",
+      "ta": "41–44"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "bars",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-2-ex2-1-q8"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch2-primes",
+    "grade": 10,
+    "chapter": "g10-ch2",
+    "section": "2.4",
+    "title": {
+      "en": "Prime factors are number fingerprints",
+      "ta": "பகா காரணிகள் ஒரு எண்ணின் தனித்த அடையாளம்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch2&section=concepts&concept=3",
+    "source": "data/g10-ch2-concepts.js",
+    "references": {
+      "en": "43–46",
+      "ta": "44–47"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "factors",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-2-ex2-2-q6"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch2-modulo",
+    "grade": 10,
+    "chapter": "g10-ch2",
+    "section": "2.5",
+    "title": {
+      "en": "A clock is a number loop",
+      "ta": "கடிகாரம் ஒரு எண் சுழற்சி"
+    },
+    "route": "/site/?class=10&chapter=g10-ch2&section=concepts&concept=4",
+    "source": "data/g10-ch2-concepts.js",
+    "references": {
+      "en": "46–51",
+      "ta": "47–52"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "cycle",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-2-ex2-3-q5"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch2-congruence",
+    "grade": 10,
+    "chapter": "g10-ch2",
+    "section": "2.5",
+    "title": {
+      "en": "Same remainder means congruent",
+      "ta": "ஒரே மீதி என்றால் ஒருங்கிசைவு"
+    },
+    "route": "/site/?class=10&chapter=g10-ch2&section=concepts&concept=5",
+    "source": "data/g10-ch2-concepts.js",
+    "references": {
+      "en": "47–51",
+      "ta": "48–52"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "cycle",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-2-ex2-3-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch2-sequence",
+    "grade": 10,
+    "chapter": "g10-ch2",
+    "section": "2.6",
+    "title": {
+      "en": "A sequence is an ordered pattern",
+      "ta": "தொடர்வரிசை என்பது வரிசைப்படுத்தப்பட்ட அமைப்பு"
+    },
+    "route": "/site/?class=10&chapter=g10-ch2&section=concepts&concept=6",
+    "source": "data/g10-ch2-concepts.js",
+    "references": {
+      "en": "52–55",
+      "ta": "53–56"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "sequence",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-2-ex2-4-q2-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch2-recursive",
+    "grade": 10,
+    "chapter": "g10-ch2",
+    "section": "2.6",
+    "title": {
+      "en": "A rule can refer to earlier terms",
+      "ta": "முந்தைய உறுப்புகளைப் பயன்படுத்தும் விதி"
+    },
+    "route": "/site/?class=10&chapter=g10-ch2&section=concepts&concept=7",
+    "source": "data/g10-ch2-concepts.js",
+    "references": {
+      "en": "54–55",
+      "ta": "55–56"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "sequence",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-2-ex2-4-q6"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch2-ap",
+    "grade": 10,
+    "chapter": "g10-ch2",
+    "section": "2.7",
+    "title": {
+      "en": "Arithmetic progression: add the same difference",
+      "ta": "கூட்டுத்தொடர்: ஒரே வேறுபாட்டைக் கூட்டுதல்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch2&section=concepts&concept=8",
+    "source": "data/g10-ch2-concepts.js",
+    "references": {
+      "en": "56–62",
+      "ta": "57–63"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "sequence",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-2-ex2-5-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": true
+  },
+  {
+    "id": "g10-ch2-ap-nth",
+    "grade": 10,
+    "chapter": "g10-ch2",
+    "section": "2.7",
+    "title": {
+      "en": "Find any A.P. term without writing every term",
+      "ta": "எழுதாமலே n-ஆவது கூட்டுத்தொடர் உறுப்பைக் காண்க"
+    },
+    "route": "/site/?class=10&chapter=g10-ch2&section=concepts&concept=9",
+    "source": "data/g10-ch2-concepts.js",
+    "references": {
+      "en": "57–62",
+      "ta": "58–63"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "sequence",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-2-ex2-5-q4"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch2-ap-sum",
+    "grade": 10,
+    "chapter": "g10-ch2",
+    "section": "2.8",
+    "title": {
+      "en": "An A.P. sum pairs the first and last terms",
+      "ta": "கூட்டுத்தொடர் தொகை: முதல், கடைசி உறுப்புகளை இணைத்தல்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch2&section=concepts&concept=10",
+    "source": "data/g10-ch2-concepts.js",
+    "references": {
+      "en": "62–66",
+      "ta": "63–67"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "sequence",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-2-ex2-6-q1"
+    ],
+    "video": {
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch2-ap-sum/c3d7df0a9e29b4bb59932525bb4b25be0e84f3c00651ef7dc10feb8042ce4188.mp4",
+      "language": "en",
+      "durationSeconds": 106.69
+    },
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch2-gp",
+    "grade": 10,
+    "chapter": "g10-ch2",
+    "section": "2.9",
+    "title": {
+      "en": "Geometric progression: multiply by the same ratio",
+      "ta": "பெருக்குத்தொடர்: ஒரே விகிதத்தால் பெருக்குதல்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch2&section=concepts&concept=11",
+    "source": "data/g10-ch2-concepts.js",
+    "references": {
+      "en": "67–72",
+      "ta": "68–73"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "sequence",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-2-ex2-7-q2"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch2-gp-sum",
+    "grade": 10,
+    "chapter": "g10-ch2",
+    "section": "2.10",
+    "title": {
+      "en": "Geometric series: a shortcut for repeated growth",
+      "ta": "பெருக்குத்தொடர் தொகைக்கான சுருக்குவழி"
+    },
+    "route": "/site/?class=10&chapter=g10-ch2&section=concepts&concept=12",
+    "source": "data/g10-ch2-concepts.js",
+    "references": {
+      "en": "73–77",
+      "ta": "74–78"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "sequence",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-2-ex2-8-q1-i"
+    ],
+    "video": {
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch2-gp-sum/fa50e19cc4795e55839fedd37a9cb49bff499bbf05ad7ffc6d2772ef9f981977.mp4",
+      "language": "en",
+      "durationSeconds": 108.62
+    },
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch2-gp-infinite",
+    "grade": 10,
+    "chapter": "g10-ch2",
+    "section": "2.10",
+    "title": {
+      "en": "When an infinite sum can be finite",
+      "ta": "முடிவில்லாத தொகையும் முடிவுள்ள மதிப்பும்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch2&section=concepts&concept=13",
+    "source": "data/g10-ch2-concepts.js",
+    "references": {
+      "en": "75–77",
+      "ta": "76–78"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "fractions",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-2-ex2-8-q2"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch2-special",
+    "grade": 10,
+    "chapter": "g10-ch2",
+    "section": "2.11",
+    "title": {
+      "en": "Special series: numbers, squares or cubes?",
+      "ta": "சிறப்புத் தொடர்கள்: எண்கள், வர்க்கங்கள், கனங்கள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch2&section=concepts&concept=14",
+    "source": "data/g10-ch2-concepts.js",
+    "references": {
+      "en": "77–82",
+      "ta": "78–83"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "sequence",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-2-ex2-9-q1-v"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch3-linear-3vars",
+    "grade": 10,
+    "chapter": "g10-ch3",
+    "section": "3.1–3.2",
+    "title": {
+      "en": "Simultaneous linear equations in three variables",
+      "ta": "மூன்று மாறிகளில் அமைந்த நேரிய ஒருங்கமை சமன்பாடுகள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch3&section=concepts&concept=0",
+    "source": "data/g10-ch3-concepts.js",
+    "references": {
+      "en": "3.1–3.2",
+      "ta": "3.1–3.2"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "linear-3vars",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-3-ex3-1-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch3-poly-gcd",
+    "grade": 10,
+    "chapter": "g10-ch3",
+    "section": "3.3.1",
+    "title": {
+      "en": "Polynomial GCD by Euclid's division",
+      "ta": "யூக்ளிடின் வகுத்தல் முறையில் பல்லுறுப்புக் கோவைகளின் மீ.பெ.வ"
+    },
+    "route": "/site/?class=10&chapter=g10-ch3&section=concepts&concept=1",
+    "source": "data/g10-ch3-concepts.js",
+    "references": {
+      "en": "3.3.1",
+      "ta": "3.3.1"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "poly-gcd",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-3-ex3-2-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch3-poly-lcm-law",
+    "grade": 10,
+    "chapter": "g10-ch3",
+    "section": "3.3.2–3.3.3",
+    "title": {
+      "en": "LCM of polynomials and LCM × GCD = f(x) × g(x)",
+      "ta": "பல்லுறுப்புக் கோவைகளின் மீ.சி.ம மற்றும் மீ.சி.ம × மீ.பெ.வ தொடர்பு"
+    },
+    "route": "/site/?class=10&chapter=g10-ch3&section=concepts&concept=2",
+    "source": "data/g10-ch3-concepts.js",
+    "references": {
+      "en": "3.3.2–3.3.3",
+      "ta": "3.3.2–3.3.3"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "lcm-gcd",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-3-ex3-3-q2-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch3-rational-excluded",
+    "grade": 10,
+    "chapter": "g10-ch3",
+    "section": "3.4.1–3.4.2",
+    "title": {
+      "en": "Rational expressions: factor to reduce & excluded values",
+      "ta": "விகிதமுறு கோவைகளைச் சுருக்குதலும் விலக்கப்பட்ட மதிப்பும்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch3&section=concepts&concept=3",
+    "source": "data/g10-ch3-concepts.js",
+    "references": {
+      "en": "3.4.1–3.4.2",
+      "ta": "3.4.1–3.4.2"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "rational-excluded",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-3-ex3-4-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch3-rational-ops",
+    "grade": 10,
+    "chapter": "g10-ch3",
+    "section": "3.4.3",
+    "title": {
+      "en": "Operations on rational expressions (+, −, ×, ÷)",
+      "ta": "விகிதமுறு கோவைகள் மீதான செயல்கள் (+, −, ×, ÷)"
+    },
+    "route": "/site/?class=10&chapter=g10-ch3&section=concepts&concept=4",
+    "source": "data/g10-ch3-concepts.js",
+    "references": {
+      "en": "3.4.3",
+      "ta": "3.4.3"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "rational-ops",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-3-ex3-5-q1-i",
+      "c10-3-ex3-6-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch3-poly-sqrt",
+    "grade": 10,
+    "chapter": "g10-ch3",
+    "section": "3.5",
+    "title": {
+      "en": "Square root of polynomials: factoring & division",
+      "ta": "பல்லுறுப்புக் கோவையின் வர்க்கமூலம்: காரணி & வகுத்தல் முறை"
+    },
+    "route": "/site/?class=10&chapter=g10-ch3&section=concepts&concept=5",
+    "source": "data/g10-ch3-concepts.js",
+    "references": {
+      "en": "3.5",
+      "ta": "3.5"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "poly-sqrt",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-3-ex3-7-q1-i",
+      "c10-3-ex3-8-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch3-quad-form",
+    "grade": 10,
+    "chapter": "g10-ch3",
+    "section": "3.6.1–3.6.3",
+    "title": {
+      "en": "Zeroes, roots, and forming a quadratic equation",
+      "ta": "பூச்சியங்கள், மூலங்கள் மற்றும் இருபடிச் சமன்பாட்டை அமைத்தல்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch3&section=concepts&concept=6",
+    "source": "data/g10-ch3-concepts.js",
+    "references": {
+      "en": "3.6.1–3.6.3",
+      "ta": "3.6.1–3.6.3"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "quad-form",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-3-ex3-9-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch3-quad-solve",
+    "grade": 10,
+    "chapter": "g10-ch3",
+    "section": "3.6.4–3.6.5",
+    "title": {
+      "en": "Solving quadratic equations: three methods",
+      "ta": "இருபடிச் சமன்பாட்டைத் தீர்க்கும் மூன்று முறைகள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch3&section=concepts&concept=7",
+    "source": "data/g10-ch3-concepts.js",
+    "references": {
+      "en": "3.6.4–3.6.5",
+      "ta": "3.6.4–3.6.5"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "quad-solve",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-3-ex3-10-q1-i",
+      "c10-3-ex3-11-q1-i",
+      "c10-3-ex3-12-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch3-discriminant",
+    "grade": 10,
+    "chapter": "g10-ch3",
+    "section": "3.6.6",
+    "title": {
+      "en": "Nature of roots and the discriminant (Δ = b² − 4ac)",
+      "ta": "தன்மைக்காட்டி (Δ = b² − 4ac) மற்றும் மூலங்களின் தன்மை"
+    },
+    "route": "/site/?class=10&chapter=g10-ch3&section=concepts&concept=8",
+    "source": "data/g10-ch3-concepts.js",
+    "references": {
+      "en": "3.6.6",
+      "ta": "3.6.6"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "discriminant",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-3-ex3-13-q1-i"
+    ],
+    "video": {
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch3-discriminant/4c692aa75bad331a6d1f859f3c8be79da3d621af15259ac5e79ebadb79eef890.mp4",
+      "language": "en",
+      "durationSeconds": 152.44
+    },
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch3-roots-coeff",
+    "grade": 10,
+    "chapter": "g10-ch3",
+    "section": "3.6.7",
+    "title": {
+      "en": "Relation between roots and coefficients",
+      "ta": "மூலங்களுக்கும் கெழுக்களுக்கும் இடையேயுள்ள தொடர்பு"
+    },
+    "route": "/site/?class=10&chapter=g10-ch3&section=concepts&concept=9",
+    "source": "data/g10-ch3-concepts.js",
+    "references": {
+      "en": "3.6.7",
+      "ta": "3.6.7"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "roots-coeff",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-3-ex3-14-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch3-variations",
+    "grade": 10,
+    "chapter": "g10-ch3",
+    "section": "3.7",
+    "title": {
+      "en": "Graphs of direct and inverse variations",
+      "ta": "நேர் மற்றும் எதிர் மாறுபாடுகளின் வரைபடங்கள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch3&section=concepts&concept=10",
+    "source": "data/g10-ch3-concepts.js",
+    "references": {
+      "en": "3.7",
+      "ta": "3.7"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "variations",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-3-ex3-15-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch3-quad-graphs",
+    "grade": 10,
+    "chapter": "g10-ch3",
+    "section": "3.8",
+    "title": {
+      "en": "Quadratic graphs: parabolas & solving by intersection",
+      "ta": "இருபடிச் சமன்பாடுகளின் வரைபடங்கள்: பரவளையம் & வெட்டுக் கோடுகள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch3&section=concepts&concept=11",
+    "source": "data/g10-ch3-concepts.js",
+    "references": {
+      "en": "3.8",
+      "ta": "3.8"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "quad-graphs",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-3-ex3-16-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch3-matrix-types",
+    "grade": 10,
+    "chapter": "g10-ch3",
+    "section": "3.9.1–3.9.2",
+    "title": {
+      "en": "Order, elements, types & transpose of a matrix",
+      "ta": "அணியின் வரிசை, உறுப்புகள், வகைகள் மற்றும் நிரை நிரல் மாற்று அணி"
+    },
+    "route": "/site/?class=10&chapter=g10-ch3&section=concepts&concept=12",
+    "source": "data/g10-ch3-concepts.js",
+    "references": {
+      "en": "3.9.1–3.9.2",
+      "ta": "3.9.1–3.9.2"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "matrix-types",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-3-ex3-17-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch3-matrix-ops",
+    "grade": 10,
+    "chapter": "g10-ch3",
+    "section": "3.9.3",
+    "title": {
+      "en": "Operations on matrices (+, −, scalar & multiplication)",
+      "ta": "அணிகளின் மீதான செயல்கள் (+, −, திசையிலி & அணிப் பெருக்கல்)"
+    },
+    "route": "/site/?class=10&chapter=g10-ch3&section=concepts&concept=13",
+    "source": "data/g10-ch3-concepts.js",
+    "references": {
+      "en": "3.9.3",
+      "ta": "3.9.3"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "matrix-ops",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-3-ex3-18-q1-i",
+      "c10-3-ex3-19-q1-i",
+      "c10-3-ex3-20-q20"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch4-similarity-vs-congruence",
+    "grade": 10,
+    "chapter": "g10-ch4",
+    "section": "4.1–4.2.1",
+    "title": {
+      "en": "Similarity vs congruence & scale factor",
+      "ta": "வடிவொத்தவை vs சர்வசமம் மற்றும் அளவு விகிதம்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch4&section=concepts&concept=0",
+    "source": "data/g10-ch4-concepts.js",
+    "references": {
+      "en": "4.1–4.2.1",
+      "ta": "4.1–4.2.1"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "similarity-scale",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-4-ex4-1-q2",
+      "c10-4-ex4-1-q6"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": true
+  },
+  {
+    "id": "g10-ch4-similarity-criteria",
+    "grade": 10,
+    "chapter": "g10-ch4",
+    "section": "4.2.2",
+    "title": {
+      "en": "Similarity criteria: AA, SAS, SSS (and why SSA fails)",
+      "ta": "வடிவொத்த முக்கோண விதிகள்: AA, SAS, SSS (SSA ஏன் போதாது?)"
+    },
+    "route": "/site/?class=10&chapter=g10-ch4&section=concepts&concept=1",
+    "source": "data/g10-ch4-concepts.js",
+    "references": {
+      "en": "4.2.2",
+      "ta": "4.2.2"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "similarity-criteria",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-4-ex4-1-q1-i",
+      "c10-4-ex4-1-q1-ii",
+      "c10-4-ex4-1-q4"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch4-similarity-results",
+    "grade": 10,
+    "chapter": "g10-ch4",
+    "section": "4.2.2",
+    "title": {
+      "en": "Right-triangle altitude, perimeter & area-squared ratios",
+      "ta": "செங்கோணக் குத்துயரம், சுற்றளவு மற்றும் பரப்பளவு வர்க்க விகிதம்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch4&section=concepts&concept=2",
+    "source": "data/g10-ch4-concepts.js",
+    "references": {
+      "en": "4.2.2",
+      "ta": "4.2.2"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "similarity-results",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-4-ex4-1-q5",
+      "c10-4-ex4-1-q7-i",
+      "c10-4-ex4-1-q8"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch4-similar-construction",
+    "grade": 10,
+    "chapter": "g10-ch4",
+    "section": "4.2.3",
+    "title": {
+      "en": "Constructing a similar triangle (scale factor m/n)",
+      "ta": "வடிவொத்த முக்கோணம் வரைதல் (அளவுக் காரணி m/n)"
+    },
+    "route": "/site/?class=10&chapter=g10-ch4&section=concepts&concept=3",
+    "source": "data/g10-ch4-concepts.js",
+    "references": {
+      "en": "4.2.3",
+      "ta": "4.2.3"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "similar-construction",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-4-ex4-1-q10",
+      "c10-4-ex4-1-q12"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch4-bpt-thales",
+    "grade": 10,
+    "chapter": "g10-ch4",
+    "section": "4.3.1 · Theorem 1",
+    "title": {
+      "en": "Basic Proportionality Theorem (Thales Theorem)",
+      "ta": "அடிப்படை விகிதசமத் தேற்றம் (தேல்ஸ் தேற்றம்)"
+    },
+    "route": "/site/?class=10&chapter=g10-ch4&section=concepts&concept=4",
+    "source": "data/g10-ch4-concepts.js",
+    "references": {
+      "en": "4.3.1 · Theorem 1",
+      "ta": "4.3.1 · Theorem 1"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "bpt-thales",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-4-ex4-2-q1-i",
+      "c10-4-ex4-2-q2",
+      "c10-4-ex4-2-q5"
+    ],
+    "video": {
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch4-bpt-thales/2c07afb76d30e65c707b0df1e56a2aa99bbfc8d092efa949ec91d920d898f201.mp4",
+      "language": "en",
+      "durationSeconds": 99.85
+    },
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch4-converse-bpt",
+    "grade": 10,
+    "chapter": "g10-ch4",
+    "section": "4.3.1 · Theorem 2",
+    "title": {
+      "en": "Converse of Basic Proportionality Theorem",
+      "ta": "அடிப்படை விகிதசமத் தேற்றத்தின் மறுதலை"
+    },
+    "route": "/site/?class=10&chapter=g10-ch4&section=concepts&concept=5",
+    "source": "data/g10-ch4-concepts.js",
+    "references": {
+      "en": "4.3.1 · Theorem 2",
+      "ta": "4.3.1 · Theorem 2"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "converse-bpt",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-4-ex4-2-q3",
+      "c10-4-ex4-2-q6"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch4-angle-bisector",
+    "grade": 10,
+    "chapter": "g10-ch4",
+    "section": "4.3.1 · Theorem 3",
+    "title": {
+      "en": "Angle Bisector Theorem (Internal)",
+      "ta": "கோண இருசமவெட்டித் தேற்றம் (உட்புறம்)"
+    },
+    "route": "/site/?class=10&chapter=g10-ch4&section=concepts&concept=6",
+    "source": "data/g10-ch4-concepts.js",
+    "references": {
+      "en": "4.3.1 · Theorem 3",
+      "ta": "4.3.1 · Theorem 3"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "angle-bisector",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-4-ex4-2-q9",
+      "c10-4-ex4-2-q15"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch4-converse-abt",
+    "grade": 10,
+    "chapter": "g10-ch4",
+    "section": "4.3.1 · Theorem 4",
+    "title": {
+      "en": "Converse of Angle Bisector Theorem & triangle validity",
+      "ta": "கோண இருசமவெட்டித் தேற்றத்தின் மறுதலை"
+    },
+    "route": "/site/?class=10&chapter=g10-ch4&section=concepts&concept=7",
+    "source": "data/g10-ch4-concepts.js",
+    "references": {
+      "en": "4.3.1 · Theorem 4",
+      "ta": "4.3.1 · Theorem 4"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "converse-abt",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-4-ex4-2-q8-i",
+      "c10-4-ex4-2-q8-ii",
+      "c10-4-ex4-2-q10"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch4-triangle-construction",
+    "grade": 10,
+    "chapter": "g10-ch4",
+    "section": "4.3.2",
+    "title": {
+      "en": "Constructing a triangle from base, vertical angle & median / altitude / bisector",
+      "ta": "அடிப்பக்கம், உச்சிக்கோணம் மற்றும் நடுக்கோடு/குத்துயரம்/இருசமவெட்டி கொண்டு முக்கோணம் வரைதல்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch4&section=concepts&concept=8",
+    "source": "data/g10-ch4-concepts.js",
+    "references": {
+      "en": "4.3.2",
+      "ta": "4.3.2"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "triangle-construction",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-4-ex4-2-q11",
+      "c10-4-ex4-2-q13",
+      "c10-4-ex4-2-q15"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch4-pythagoras",
+    "grade": 10,
+    "chapter": "g10-ch4",
+    "section": "4.4 · Theorem 5",
+    "title": {
+      "en": "Pythagoras Theorem (Baudhayana) & Converse",
+      "ta": "பிதாகரஸ் தேற்றம் (பௌதாயனர் தேற்றம்) & மறுதலை"
+    },
+    "route": "/site/?class=10&chapter=g10-ch4&section=concepts&concept=9",
+    "source": "data/g10-ch4-concepts.js",
+    "references": {
+      "en": "4.4 · Theorem 5",
+      "ta": "4.4 · Theorem 5"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "pythagoras",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-4-ex4-3-q6"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch4-circles-tangents",
+    "grade": 10,
+    "chapter": "g10-ch4",
+    "section": "4.5 · Theorem 6",
+    "title": {
+      "en": "Circles, Tangents & Alternate Segment Theorem",
+      "ta": "வட்டங்கள், தொடுகோடுகள் & ஒன்றுவிட்ட துண்டுத் தேற்றம்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch4&section=concepts&concept=10",
+    "source": "data/g10-ch4-concepts.js",
+    "references": {
+      "en": "4.5 · Theorem 6",
+      "ta": "4.5 · Theorem 6"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "circles-tangents",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-4-ex4-4-q1",
+      "c10-4-ex4-4-q11"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch4-concurrency",
+    "grade": 10,
+    "chapter": "g10-ch4",
+    "section": "4.6",
+    "title": {
+      "en": "Concurrency Theorems: Ceva's & Menelaus's Theorems",
+      "ta": "ஒருங்கிசைவுத் தேற்றங்கள்: சீவாஸ் & மெனிலாஸ் தேற்றங்கள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch4&section=concepts&concept=11",
+    "source": "data/g10-ch4-concepts.js",
+    "references": {
+      "en": "4.6",
+      "ta": "4.6"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "concurrency",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-4-ex4-4-q9",
+      "c10-4-unit-q3"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch5-distance-midpoint-centroid",
+    "grade": 10,
+    "chapter": "g10-ch5",
+    "section": "5.1",
+    "title": {
+      "en": "Distance, section, midpoint & centroid recall",
+      "ta": "தொலைவு, பிரிவு, நடுப்புள்ளி மற்றும் நடுக்கோட்டு மையம்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch5&section=concepts&concept=0",
+    "source": "data/g10-ch5-concepts.js",
+    "references": {
+      "en": "203–204",
+      "ta": "210–211"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "distance-midpoint",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-5-5-practice-20",
+      "c10-5-ex5-1-q8"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch5-area-triangle",
+    "grade": 10,
+    "chapter": "g10-ch5",
+    "section": "5.2",
+    "title": {
+      "en": "Area of a triangle from coordinates",
+      "ta": "ஆயத்தொலைவுகளால் அமையும் முக்கோணத்தின் பரப்பு"
+    },
+    "route": "/site/?class=10&chapter=g10-ch5&section=concepts&concept=1",
+    "source": "data/g10-ch5-concepts.js",
+    "references": {
+      "en": "205–207",
+      "ta": "212–214"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "area-triangle",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-5-ex5-1-q1-i"
+    ],
+    "video": {
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch5-area-triangle/7b0eac211cb97175a46f335ad339a3fb91c7649124fd4021143cbc08b68575ec.mp4",
+      "language": "en",
+      "durationSeconds": 109.6
+    },
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch5-collinearity",
+    "grade": 10,
+    "chapter": "g10-ch5",
+    "section": "5.2.1",
+    "title": {
+      "en": "Collinearity of three points",
+      "ta": "மூன்று புள்ளிகள் ஒரே நேர்க்கோட்டில் அமைவதற்கான நிபந்தனை"
+    },
+    "route": "/site/?class=10&chapter=g10-ch5&section=concepts&concept=2",
+    "source": "data/g10-ch5-concepts.js",
+    "references": {
+      "en": "206–207",
+      "ta": "213–214"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "collinearity",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-5-ex5-1-q2-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch5-area-quadrilateral",
+    "grade": 10,
+    "chapter": "g10-ch5",
+    "section": "5.3",
+    "title": {
+      "en": "Area of a quadrilateral & vertex order",
+      "ta": "நாற்கரத்தின் பரப்பு மற்றும் முனை வரிசை"
+    },
+    "route": "/site/?class=10&chapter=g10-ch5&section=concepts&concept=3",
+    "source": "data/g10-ch5-concepts.js",
+    "references": {
+      "en": "207–211",
+      "ta": "214–218"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "area-quadrilateral",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-5-ex5-1-q5-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch5-inclination-slope",
+    "grade": 10,
+    "chapter": "g10-ch5",
+    "section": "5.4–5.4.1",
+    "title": {
+      "en": "Inclination of a line & slope m = tan θ",
+      "ta": "கோட்டின் சாய்வுக் கோணம் மற்றும் சாய்வு m = tan θ"
+    },
+    "route": "/site/?class=10&chapter=g10-ch5&section=concepts&concept=4",
+    "source": "data/g10-ch5-concepts.js",
+    "references": {
+      "en": "212–215",
+      "ta": "219–222"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "inclination-slope",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-5-ex5-2-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch5-parallel-perpendicular-slopes",
+    "grade": 10,
+    "chapter": "g10-ch5",
+    "section": "5.4.2–5.4.3",
+    "title": {
+      "en": "Slopes of parallel & perpendicular lines",
+      "ta": "இணை மற்றும் செங்குத்துக் கோடுகளின் சாய்வுகள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch5&section=concepts&concept=5",
+    "source": "data/g10-ch5-concepts.js",
+    "references": {
+      "en": "215–220",
+      "ta": "222–227"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "parallel-perp-slopes",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-5-ex5-2-q9-i",
+      "c10-5-ex5-2-q10"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch5-axes-and-parallel-lines",
+    "grade": 10,
+    "chapter": "g10-ch5",
+    "section": "5.5.1–5.5.3",
+    "title": {
+      "en": "Equations of axes & lines parallel to axes",
+      "ta": "ஆய அச்சுகள் மற்றும் அச்சுகளுக்கு இணையான கோடுகள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch5&section=concepts&concept=6",
+    "source": "data/g10-ch5-concepts.js",
+    "references": {
+      "en": "221–223",
+      "ta": "228–230"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "axes-parallel",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-5-ex5-3-q1-i",
+      "c10-5-ex5-3-q1-ii"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch5-slope-intercept-form",
+    "grade": 10,
+    "chapter": "g10-ch5",
+    "section": "5.5.4",
+    "title": {
+      "en": "Slope-intercept form y = mx + c",
+      "ta": "சாய்வு–வெட்டுத்துண்டு வடிவம் y = mx + c"
+    },
+    "route": "/site/?class=10&chapter=g10-ch5&section=concepts&concept=7",
+    "source": "data/g10-ch5-concepts.js",
+    "references": {
+      "en": "223–224",
+      "ta": "230–231"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "slope-intercept",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-5-ex5-3-q3"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch5-point-slope-and-two-point",
+    "grade": 10,
+    "chapter": "g10-ch5",
+    "section": "5.5.5–5.5.6",
+    "title": {
+      "en": "Point-slope & two-point forms",
+      "ta": "புள்ளி–சாய்வு மற்றும் இரு புள்ளி வடிவங்கள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch5&section=concepts&concept=8",
+    "source": "data/g10-ch5-concepts.js",
+    "references": {
+      "en": "224–226",
+      "ta": "231–233"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "point-slope",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-5-ex5-3-q7-i",
+      "c10-5-ex5-3-q10"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch5-intercept-form",
+    "grade": 10,
+    "chapter": "g10-ch5",
+    "section": "5.5.7",
+    "title": {
+      "en": "Intercept form x/a + y/b = 1",
+      "ta": "வெட்டுத்துண்டு வடிவம் x/a + y/b = 1"
+    },
+    "route": "/site/?class=10&chapter=g10-ch5&section=concepts&concept=9",
+    "source": "data/g10-ch5-concepts.js",
+    "references": {
+      "en": "226–229",
+      "ta": "233–236"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "intercept-form",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-5-ex5-3-q12-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch5-general-form",
+    "grade": 10,
+    "chapter": "g10-ch5",
+    "section": "5.6 & 5.6.3",
+    "title": {
+      "en": "General form ax + by + c = 0 (slope & intercepts)",
+      "ta": "நேர்க்கோட்டுச் சமன்பாட்டின் பொது வடிவம் ax + by + c = 0"
+    },
+    "route": "/site/?class=10&chapter=g10-ch5&section=concepts&concept=10",
+    "source": "data/g10-ch5-concepts.js",
+    "references": {
+      "en": "230–235",
+      "ta": "237–243"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "general-form",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-5-ex5-4-q1-i"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch5-parallel-perpendicular-general",
+    "grade": 10,
+    "chapter": "g10-ch5",
+    "section": "5.6.1–5.6.2",
+    "title": {
+      "en": "Parallel & perpendicular lines in general form",
+      "ta": "பொது வடிவில் இணை மற்றும் செங்குத்துக் கோடுகள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch5&section=concepts&concept=11",
+    "source": "data/g10-ch5-concepts.js",
+    "references": {
+      "en": "230–235",
+      "ta": "237–243"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "general-family",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-5-ex5-4-q5",
+      "c10-5-unit-q8"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch6-trig-ratios",
+    "grade": 10,
+    "chapter": "g10-ch6",
+    "section": "6.1",
+    "title": {
+      "en": "Six trigonometric ratios in a right triangle",
+      "ta": "செங்கோண முக்கோணத்தில் ஆறு முக்கோணவியல் விகிதங்கள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch6&section=concepts&concept=0",
+    "source": "data/g10-ch6-concepts.js",
+    "references": {
+      "en": "240",
+      "ta": "248"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "trig-ratios",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-6-ex6-5-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch6-quotient-reciprocal",
+    "grade": 10,
+    "chapter": "g10-ch6",
+    "section": "6.1",
+    "title": {
+      "en": "Quotient and reciprocal links between the six ratios",
+      "ta": "விகிதங்களுக்கு இடையேயான ஈவு மற்றும் தலைகீழ் தொடர்புகள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch6&section=concepts&concept=1",
+    "source": "data/g10-ch6-concepts.js",
+    "references": {
+      "en": "240",
+      "ta": "248"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "quotient-reciprocal",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-6-ex6-1-q1-i",
+      "c10-6-ex6-5-q2"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch6-complementary-angles",
+    "grade": 10,
+    "chapter": "g10-ch6",
+    "section": "6.1",
+    "title": {
+      "en": "Trigonometric ratios of complementary angles (90° − θ)",
+      "ta": "நிரப்புக் கோணங்களின் முக்கோணவியல் விகிதங்கள் (90° − θ)"
+    },
+    "route": "/site/?class=10&chapter=g10-ch6&section=concepts&concept=2",
+    "source": "data/g10-ch6-concepts.js",
+    "references": {
+      "en": "240–241",
+      "ta": "248–249"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "complementary-angles",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-6-ex6-5-q6"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch6-standard-angles",
+    "grade": 10,
+    "chapter": "g10-ch6",
+    "section": "6.1",
+    "title": {
+      "en": "Exact ratios for standard angles 0°, 30°, 45°, 60°, 90°",
+      "ta": "0°, 30°, 45°, 60°, 90° சிறப்புக் கோணங்களின் துல்லிய விகிதங்கள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch6&section=concepts&concept=3",
+    "source": "data/g10-ch6-concepts.js",
+    "references": {
+      "en": "241",
+      "ta": "249–250"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "standard-angles",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-6-ex6-5-q7",
+      "c10-6-ex6-2-q1"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch6-identity-sin-cos",
+    "grade": 10,
+    "chapter": "g10-ch6",
+    "section": "6.2",
+    "title": {
+      "en": "First fundamental identity: sin²θ + cos²θ = 1",
+      "ta": "முதல் அடிப்படை முற்றொருமை: sin²θ + cos²θ = 1"
+    },
+    "route": "/site/?class=10&chapter=g10-ch6&section=concepts&concept=4",
+    "source": "data/g10-ch6-concepts.js",
+    "references": {
+      "en": "242",
+      "ta": "250"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "identity-sin-cos",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-6-ex6-5-q3",
+      "c10-6-ex6-1-q2-ii"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch6-identity-sec-cosec",
+    "grade": 10,
+    "chapter": "g10-ch6",
+    "section": "6.2",
+    "title": {
+      "en": "Secant-tangent and cosecant-cotangent Pythagorean identities",
+      "ta": "sec²θ = 1 + tan²θ மற்றும் cosec²θ = 1 + cot²θ முற்றொருமைகள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch6&section=concepts&concept=5",
+    "source": "data/g10-ch6-concepts.js",
+    "references": {
+      "en": "242–243",
+      "ta": "250–251"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "identity-sec-cosec",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-6-ex6-1-q1-ii",
+      "c10-6-ex6-5-q4"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch6-proving-identities",
+    "grade": 10,
+    "chapter": "g10-ch6",
+    "section": "6.2",
+    "title": {
+      "en": "Toolkit for proving trigonometric identities",
+      "ta": "முக்கோணவியல் முற்றொருமைகளை நிரூபிப்பதற்கான வழிமுறைகள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch6&section=concepts&concept=6",
+    "source": "data/g10-ch6-concepts.js",
+    "references": {
+      "en": "243–244",
+      "ta": "251–252"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "proving-identities",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-6-ex6-1-q1-i",
+      "c10-6-ex6-1-q2-ii",
+      "c10-6-unit-q1-ii"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch6-angle-elevation",
+    "grade": 10,
+    "chapter": "g10-ch6",
+    "section": "6.3.1",
+    "title": {
+      "en": "Line of sight, clinometer and angle of elevation",
+      "ta": "பார்வைக்கோடு, சாய்வுமானி மற்றும் ஏற்றக்கோணம்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch6&section=concepts&concept=7",
+    "source": "data/g10-ch6-concepts.js",
+    "references": {
+      "en": "250–252",
+      "ta": "258–261"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "angle-elevation",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-6-ex6-2-q1",
+      "c10-6-ex6-2-q2",
+      "c10-6-ex6-2-q3"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch6-angle-depression",
+    "grade": 10,
+    "chapter": "g10-ch6",
+    "section": "6.3.2",
+    "title": {
+      "en": "Angle of depression and alternate interior angle equality",
+      "ta": "இறக்கக்கோணம் மற்றும் ஒன்றுவிட்ட உள்கோணங்களின் சமத்துவம்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch6&section=concepts&concept=8",
+    "source": "data/g10-ch6-concepts.js",
+    "references": {
+      "en": "258",
+      "ta": "266"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "angle-depression",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-6-ex6-3-q1",
+      "c10-6-ex6-3-q2",
+      "c10-6-ex6-3-q4"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch6-combined-elevation-depression",
+    "grade": 10,
+    "chapter": "g10-ch6",
+    "section": "6.3.3",
+    "title": {
+      "en": "Two-triangle heights and combined elevation & depression",
+      "ta": "இரு செங்கோண முக்கோணங்கள் — ஏற்றமும் இறக்கமும் இணைந்த கணக்குகள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch6&section=concepts&concept=9",
+    "source": "data/g10-ch6-concepts.js",
+    "references": {
+      "en": "262–263",
+      "ta": "269–270"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "combined-heights",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-6-ex6-4-q1",
+      "c10-6-ex6-4-q2",
+      "c10-6-ex6-4-q4"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch7-solids-and-units",
+    "grade": 10,
+    "chapter": "g10-ch7",
+    "section": "7.1",
+    "title": {
+      "en": "3D solids, surface area vs volume, and units",
+      "ta": "திண்ம உருவங்கள், புறப்பரப்பு, கன அளவு மற்றும் அலகுகள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch7&section=concepts&concept=0",
+    "source": "data/g10-ch7-concepts.js",
+    "references": {
+      "en": "269–271",
+      "ta": "277–279"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "solids-units",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-7-ex7-1-q1",
+      "c10-7-ex7-1-q8"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch7-cylinder-surface-area",
+    "grade": 10,
+    "chapter": "g10-ch7",
+    "section": "7.2.1–7.2.2",
+    "title": {
+      "en": "Right circular & hollow cylinder surface area",
+      "ta": "நேர் வட்ட உருளை மற்றும் உள்ளீடற்ற உருளையின் புறப்பரப்பு"
+    },
+    "route": "/site/?class=10&chapter=g10-ch7&section=concepts&concept=1",
+    "source": "data/g10-ch7-concepts.js",
+    "references": {
+      "en": "270–273",
+      "ta": "278–281"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "cylinder-sa",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-7-ex7-1-q1",
+      "c10-7-ex7-1-q2",
+      "c10-7-ex7-1-q3"
+    ],
+    "video": {
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch7-cylinder-surface-area/eb43f9acdb47ccec08209731a0fcdeb9936b0f3152a1618b5c87c77bf884e033.mp4",
+      "language": "en",
+      "durationSeconds": 45.42
+    },
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch7-cone-slant-surface",
+    "grade": 10,
+    "chapter": "g10-ch7",
+    "section": "7.2.3",
+    "title": {
+      "en": "Right circular cone: slant height and surface area",
+      "ta": "நேர் வட்டக் கூம்பு: சாயுயரம் மற்றும் புறப்பரப்பு"
+    },
+    "route": "/site/?class=10&chapter=g10-ch7&section=concepts&concept=2",
+    "source": "data/g10-ch7-concepts.js",
+    "references": {
+      "en": "273–276",
+      "ta": "281–284"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "cone-sa",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-7-ex7-1-q4",
+      "c10-7-ex7-1-q5",
+      "c10-7-ex7-1-q6"
+    ],
+    "video": {
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch7-cone-slant-surface/935196fd2e02b59b89e1547748c74069c67421f38ad5029444423449aca12b94.mp4",
+      "language": "en",
+      "durationSeconds": 57.25
+    },
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch7-sphere-hemisphere-surface",
+    "grade": 10,
+    "chapter": "g10-ch7",
+    "section": "7.2.4–7.2.6",
+    "title": {
+      "en": "Sphere, hemisphere, and hollow hemisphere surface area",
+      "ta": "கோளம், அரைக்கோளம் மற்றும் உள்ளீடற்ற அரைக்கோளத்தின் புறப்பரப்பு"
+    },
+    "route": "/site/?class=10&chapter=g10-ch7&section=concepts&concept=3",
+    "source": "data/g10-ch7-concepts.js",
+    "references": {
+      "en": "276–279",
+      "ta": "284–287"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "sphere-sa",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-7-ex7-1-q8",
+      "c10-7-ex7-1-q9"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch7-frustum-surface-volume",
+    "grade": 10,
+    "chapter": "g10-ch7",
+    "section": "7.2.7 & 7.3.8",
+    "title": {
+      "en": "Frustum of a cone: slant height, surface area, and volume",
+      "ta": "கூம்பின் இடைக்கண்டம்: சாயுயரம், புறப்பரப்பு மற்றும் கன அளவு"
+    },
+    "route": "/site/?class=10&chapter=g10-ch7&section=concepts&concept=4",
+    "source": "data/g10-ch7-concepts.js",
+    "references": {
+      "en": "280–281, 289–290",
+      "ta": "288–290, 297–298"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "frustum",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-7-ex7-1-q10",
+      "c10-7-ex7-2-q10"
+    ],
+    "video": {
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch7-frustum-surface-volume/aa962dce89b98e8511e315de01141d0f9145be62dd138fffa28be53e76a9ca76.mp4",
+      "language": "en",
+      "durationSeconds": 55.12
+    },
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch7-volumes-cylinder-cone",
+    "grade": 10,
+    "chapter": "g10-ch7",
+    "section": "7.3.1–7.3.3",
+    "title": {
+      "en": "Volumes of solid/hollow cylinders and cones, and scaling",
+      "ta": "திண்ம, உள்ளீடற்ற உருளை மற்றும் கூம்பின் கன அளவுகளும் அளவு மாற்றமும்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch7&section=concepts&concept=5",
+    "source": "data/g10-ch7-concepts.js",
+    "references": {
+      "en": "282–286",
+      "ta": "290–294"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "volume-cyl-cone",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-7-ex7-2-q1",
+      "c10-7-ex7-2-q3",
+      "c10-7-ex7-2-q5"
+    ],
+    "video": {
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch7-volumes-cylinder-cone/9c0c9f031fd045dc8cc9b8c11b48d19b68db5f4f2f4f0ab91531b826cd369081.mp4",
+      "language": "en",
+      "durationSeconds": 45.12
+    },
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch7-volumes-sphere-hemisphere",
+    "grade": 10,
+    "chapter": "g10-ch7",
+    "section": "7.3.4–7.3.7",
+    "title": {
+      "en": "Volumes of solid and hollow spheres and hemispheres",
+      "ta": "திண்ம, உள்ளீடற்ற கோளம் மற்றும் அரைக்கோளத்தின் கன அளவுகள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch7&section=concepts&concept=6",
+    "source": "data/g10-ch7-concepts.js",
+    "references": {
+      "en": "286–288",
+      "ta": "294–296"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "volume-sphere",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-7-ex7-2-q7",
+      "c10-7-ex7-2-q8",
+      "c10-7-ex7-2-q9"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch7-combined-solids",
+    "grade": 10,
+    "chapter": "g10-ch7",
+    "section": "7.4",
+    "title": {
+      "en": "Combined solids: exposed surfaces vs total volume",
+      "ta": "இணைந்த உருவங்கள்: புலப்படும் புறப்பரப்பு மற்றும் மொத்த கன அளவு"
+    },
+    "route": "/site/?class=10&chapter=g10-ch7&section=concepts&concept=7",
+    "source": "data/g10-ch7-concepts.js",
+    "references": {
+      "en": "290–294",
+      "ta": "299–302"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "combined-solids",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-7-ex7-3-q1",
+      "c10-7-ex7-3-q4",
+      "c10-7-ex7-3-q6"
+    ],
+    "video": {
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch7-combined-solids/982f3036f54994d84a02ddda8dce6531fe34130c00577d27a5401d18aa1b201d.mp4",
+      "language": "en",
+      "durationSeconds": 45.12
+    },
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch7-conversion-volume-conservation",
+    "grade": 10,
+    "chapter": "g10-ch7",
+    "section": "7.5",
+    "title": {
+      "en": "Conversion of solids and flow with volume conservation",
+      "ta": "கன அளவு மாறாமல் திண்ம உருமாற்றம் மற்றும் நீர்வரத்து"
+    },
+    "route": "/site/?class=10&chapter=g10-ch7&section=concepts&concept=8",
+    "source": "data/g10-ch7-concepts.js",
+    "references": {
+      "en": "295–297",
+      "ta": "303–305"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "volume-conservation",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-7-ex7-4-q1",
+      "c10-7-ex7-4-q2",
+      "c10-7-ex7-5-q12"
+    ],
+    "video": {
+      "src": "https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch7-conversion-volume-conservation/7fc65fdb191b0219f84c611501a1eadcfbc123ccc3922b6e7103450422b4941e.mp4",
+      "language": "en",
+      "durationSeconds": 47.04
+    },
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch8-mean",
+    "grade": 10,
+    "chapter": "g10-ch8",
+    "section": "8.1",
+    "title": {
+      "en": "Arithmetic mean and frequency",
+      "ta": "கூட்டுச் சராசரியும் நிகழ்வெண்ணும்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch8&section=concepts&concept=0",
+    "source": "data/g10-ch8-concepts.js",
+    "references": {
+      "en": "301–303",
+      "ta": "309–311"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "frequency",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-8-unit-q1",
+      "c10-8-ex8-1-q10"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch8-range",
+    "grade": 10,
+    "chapter": "g10-ch8",
+    "section": "8.2–8.2.1",
+    "title": {
+      "en": "Dispersion, range and coefficient of range",
+      "ta": "பரவல், வீச்சு மற்றும் வீச்சுக்கெழு"
+    },
+    "route": "/site/?class=10&chapter=g10-ch8&section=concepts&concept=1",
+    "source": "data/g10-ch8-concepts.js",
+    "references": {
+      "en": "303–304",
+      "ta": "311–312"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "spread",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-8-ex8-1-q1-i",
+      "c10-8-ex8-1-q3",
+      "c10-8-unit-q7"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch8-deviations",
+    "grade": 10,
+    "chapter": "g10-ch8",
+    "section": "8.2.2–8.2.3",
+    "title": {
+      "en": "Deviations and squared deviations",
+      "ta": "விலக்கங்களும் விலக்க வர்க்கங்களும்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch8&section=concepts&concept=2",
+    "source": "data/g10-ch8-concepts.js",
+    "references": {
+      "en": "304",
+      "ta": "313"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "spread",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-8-ex8-5-q3",
+      "c10-8-ex8-1-q4"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch8-variance",
+    "grade": 10,
+    "chapter": "g10-ch8",
+    "section": "8.2.4",
+    "title": {
+      "en": "Population variance",
+      "ta": "விலக்க வர்க்கச் சராசரி"
+    },
+    "route": "/site/?class=10&chapter=g10-ch8&section=concepts&concept=3",
+    "source": "data/g10-ch8-concepts.js",
+    "references": {
+      "en": "305",
+      "ta": "313"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "spread",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-8-ex8-5-q4",
+      "c10-8-unit-q3"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch8-standard-deviation",
+    "grade": 10,
+    "chapter": "g10-ch8",
+    "section": "8.2.5",
+    "title": {
+      "en": "Standard deviation and changes of scale",
+      "ta": "திட்ட விலக்கமும் அளவுமாற்றமும்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch8&section=concepts&concept=4",
+    "source": "data/g10-ch8-concepts.js",
+    "references": {
+      "en": "305–307",
+      "ta": "313–315"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "scale",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-8-ex8-1-q8",
+      "c10-8-ex8-1-q9",
+      "c10-8-unit-q4"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": true
+  },
+  {
+    "id": "g10-ch8-ungrouped-methods",
+    "grade": 10,
+    "chapter": "g10-ch8",
+    "section": "8.2.5",
+    "title": {
+      "en": "Standard deviation methods for ungrouped data",
+      "ta": "தொகுக்கப்படாத தரவுக்கான திட்ட விலக்க முறைகள்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch8&section=concepts&concept=5",
+    "source": "data/g10-ch8-concepts.js",
+    "references": {
+      "en": "305–309",
+      "ta": "313–317"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "scale",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-8-ex8-1-q7",
+      "c10-8-unit-q5"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch8-grouped-data",
+    "grade": 10,
+    "chapter": "g10-ch8",
+    "section": "8.2.5",
+    "title": {
+      "en": "Standard deviation of frequency distributions",
+      "ta": "நிகழ்வெண் பரவல்களின் திட்ட விலக்கம்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch8&section=concepts&concept=6",
+    "source": "data/g10-ch8-concepts.js",
+    "references": {
+      "en": "305–312",
+      "ta": "313–321"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "frequency",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-8-ex8-1-q11",
+      "c10-8-ex8-1-q12",
+      "c10-8-unit-q2"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch8-coefficient-of-variation",
+    "grade": 10,
+    "chapter": "g10-ch8",
+    "section": "8.3",
+    "title": {
+      "en": "Coefficient of variation and consistency",
+      "ta": "மாறுபாட்டுக் கெழுவும் நிலைத்தன்மையும்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch8&section=concepts&concept=7",
+    "source": "data/g10-ch8-concepts.js",
+    "references": {
+      "en": "314–316",
+      "ta": "323–325"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "cv",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-8-ex8-2-q7",
+      "c10-8-ex8-2-q8",
+      "c10-8-unit-q6"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch8-sample-space",
+    "grade": 10,
+    "chapter": "g10-ch8",
+    "section": "8.4",
+    "title": {
+      "en": "Random experiments and sample spaces",
+      "ta": "சமவாய்ப்புச் சோதனைகளும் கூறுவெளிகளும்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch8&section=concepts&concept=8",
+    "source": "data/g10-ch8-concepts.js",
+    "references": {
+      "en": "316–317",
+      "ta": "326–327"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "sample",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-8-ex8-3-q7-i",
+      "c10-8-unit-q8"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch8-tree-diagrams",
+    "grade": 10,
+    "chapter": "g10-ch8",
+    "section": "8.4.1",
+    "title": {
+      "en": "Tree diagrams and ordered outcomes",
+      "ta": "மர வரைபடங்களும் வரிசையான விளைவுகளும்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch8&section=concepts&concept=9",
+    "source": "data/g10-ch8-concepts.js",
+    "references": {
+      "en": "317–318",
+      "ta": "327–328"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "tree",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-8-ex8-3-q1",
+      "c10-8-ex8-3-q2"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch8-event-types",
+    "grade": 10,
+    "chapter": "g10-ch8",
+    "section": "8.4.1–8.4.2",
+    "title": {
+      "en": "Events and their relationships",
+      "ta": "நிகழ்ச்சிகளும் அவற்றின் தொடர்புகளும்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch8&section=concepts&concept=10",
+    "source": "data/g10-ch8-concepts.js",
+    "references": {
+      "en": "318–319",
+      "ta": "328–329"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "venn",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-8-ex8-4-q3",
+      "c10-8-ex8-4-q5"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch8-probability",
+    "grade": 10,
+    "chapter": "g10-ch8",
+    "section": "8.4.2",
+    "title": {
+      "en": "Probability of an event and its complement",
+      "ta": "ஒரு நிகழ்ச்சியின் நிகழ்தகவும் அதன் நிரப்பும்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch8&section=concepts&concept=11",
+    "source": "data/g10-ch8-concepts.js",
+    "references": {
+      "en": "319–322",
+      "ta": "329–334"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "sample",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-8-ex8-3-q9-iii",
+      "c10-8-ex8-4-q2-i",
+      "c10-8-unit-q9"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch8-event-algebra",
+    "grade": 10,
+    "chapter": "g10-ch8",
+    "section": "8.5",
+    "title": {
+      "en": "Union, intersection and “only”",
+      "ta": "சேர்ப்பு, வெட்டு மற்றும் “மட்டும்”"
+    },
+    "route": "/site/?class=10&chapter=g10-ch8&section=concepts&concept=12",
+    "source": "data/g10-ch8-concepts.js",
+    "references": {
+      "en": "323–324",
+      "ta": "336–337"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "venn",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-8-ex8-4-q2-iii",
+      "c10-8-ex8-4-q5"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch8-addition-two",
+    "grade": 10,
+    "chapter": "g10-ch8",
+    "section": "8.6",
+    "title": {
+      "en": "Addition theorem for two events",
+      "ta": "இரு நிகழ்ச்சிகளுக்கான கூட்டல் தேற்றம்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch8&section=concepts&concept=13",
+    "source": "data/g10-ch8-concepts.js",
+    "references": {
+      "en": "325–328",
+      "ta": "337–341"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "venn",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-8-ex8-4-q6",
+      "c10-8-ex8-4-q7",
+      "c10-8-unit-q11"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  },
+  {
+    "id": "g10-ch8-addition-three",
+    "grade": 10,
+    "chapter": "g10-ch8",
+    "section": "8.6",
+    "title": {
+      "en": "Addition theorem for three events",
+      "ta": "மூன்று நிகழ்ச்சிகளுக்கான கூட்டல் தேற்றம்"
+    },
+    "route": "/site/?class=10&chapter=g10-ch8&section=concepts&concept=14",
+    "source": "data/g10-ch8-concepts.js",
+    "references": {
+      "en": "325–329",
+      "ta": "337–342"
+    },
+    "renderer": "assets/chapter-hub.js",
+    "interaction": "three",
+    "practice": "MCQ",
+    "exercises": [
+      "c10-8-ex8-4-q11",
+      "c10-8-ex8-4-q12",
+      "c10-8-ex8-4-q13"
+    ],
+    "video": null,
+    "translation": "en + ta, independent review pending",
+    "athena": false
+  }
+]

@@ -353,6 +353,7 @@ function mount(container,chapter,language,onBack,initialConcept=null,onConcept=n
    panel.append(button);
   }
   bindFoundation(stage);renderDemo(i);update();
+    window.Athena?.mount(panel,stage.id,lang);
   if(focus){root.scrollIntoView({behavior:'auto',block:'start'});panel.querySelector('.sp2-concept-heading')?.focus({preventScroll:true});}
  }
  if(Number.isInteger(initialConcept)&&initialConcept>=0&&initialConcept<path.stages.length)

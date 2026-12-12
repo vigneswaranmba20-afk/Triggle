@@ -659,8 +659,8 @@ window.TRIGGLE_G10_CH2_PATH={
         "ta": "கூட்டுத்தொடர் வரிசையில் (A.P.) அடுத்த உறுப்பிலிருந்து முந்தைய உறுப்பைக் கழியுங்கள். கிடைக்கும் பொது வித்தியாசம் d எப்போதும் ஒன்றே. அது நேர்மமாகவோ, பூச்சியமாகவோ, எதிர்மமாகவோ இருக்கலாம். விதியில் a என்பது முதல் உறுப்பு."
       },
       "example": {
-        "en": "9, 13, 17, 21 has a common difference of 4. When the sum of 3 consecutive A.P. terms is given, choose them symmetrically as a − d, a, a + d (or a − 3d, a − d, a + d, a + 3d for 4 terms) so d cancels immediately.",
-        "ta": "9, 13, 17, 21-இல் பொதுவேறுபாடு 4. கூட்டுத்தொடரின் 3 அடுத்தடுத்த உறுப்புகளின் கூடுதல் தரப்பட்டால் அவற்றை a − d, a, a + d (4 உறுப்புகளுக்கு a − 3d, a − d, a + d, a + 3d) எனத் தேர்ந்தெடுத்தால் d உடனடியாக நீங்கும்."
+        "en": "From 9 to 21 we make three jumps of 4. For three terms centred on m, use m − d, m, m + d. For four, use m − 3h, m − h, m + h, m + 3h. Here h is half the common difference. The centre m is 15, while the first term a is 9.",
+        "ta": "9 இலிருந்து 21 ஐ அடைய மூன்று முறை 4 ஐக் கூட்டுகிறோம். மைய மதிப்பு m எனில் மூன்று உறுப்புகள் m − d, m, m + d. நான்கு உறுப்புகள் m − 3h, m − h, m + h, m + 3h. இங்கு h என்பது பொது வித்தியாசத்தில் பாதி. இந்த எடுத்துக்காட்டில் மைய மதிப்பு m என்பது 15. முதல் உறுப்பு a என்பது 9."
       },
       "rule": {
         "en": "a, a+d, a+2d, a+3d",
