@@ -235,7 +235,30 @@ function visualFor(item, source) {
   return {classification:'V0',exam:null,detailed:null};
 }
 
-function overlayFor(item, verify, visual, score) {
+// Each position in weights refers to an authored working step. A zero joins
+// that step to the next milestone. For multipart cards groups gives the
+// number of separate parts concluded at each step, in textbook order.
+const weights = require('./g9-practice-weights.json');
+// Five of the worked solutions compress several milestones into two rows.
+// Keep the authored equations intact and explain how to divide the credit.
+const criteria = {
+  'c9-3-example-3-47': [
+    bi('Perimeter equation (1), length relation (1)', 'சுற்றளவுச் சமன்பாடு (1), நீளத்திற்கான தொடர்பு (1)'),
+    bi('Plot each line (1 + 1), read both dimensions at the intersection (1)', 'இரு நேர்கோடுகளை வரைதல் (1 + 1), வெட்டுப்புள்ளியில் இரு அளவுகளையும் காணுதல் (1)')],
+  'g9-ch3-ex3.12-q3': [
+    bi('One equation for each time period (1 + 1)', 'இரு காலங்களுக்கும் தலா ஒரு சமன்பாடு (1 + 1)'),
+    bi('Eliminate x (1), find each present age (1 + 1)', 'x ஐ நீக்குதல் (1), இருவரின் தற்போதைய வயதுகளைக் காணுதல் (1 + 1)')],
+  'c9-4-example-4-13': [
+    bi('Base and included angle (1), complete the triangle (1)', 'அடிப்பக்கமும் இடைப்பட்ட கோணமும் (1), முக்கோணத்தை நிறைவு செய்தல் (1)'),
+    bi('Two altitudes (1 + 1), locate H (1)', 'இரு குத்துக்கோடுகள் (1 + 1), H ஐக் குறித்தல் (1)')],
+  'c9-4-example-4-14': [
+    bi('Base (1), construct the triangle using both angles (1)', 'அடிப்பக்கம் (1), இரு கோணங்களால் முக்கோணம் வரைதல் (1)'),
+    bi('Perpendicular bisectors (1), centre S (1), circumcircle and radius (1)', 'செங்குத்து இருசமவெட்டிகள் (1), மையம் S (1), சுற்றுவட்டமும் ஆரமும் (1)')],
+  'c9-4-example-4-15': [
+    bi('Base and angle (1), locate C (1)', 'அடிப்பக்கமும் கோணமும் (1), C ஐக் குறித்தல் (1)'),
+    bi('Angle bisectors and centre I (1), perpendicular ID (1), incircle and radius (1)', 'கோண இருசமவெட்டிகளும் மையம் I உம் (1), செங்குத்து ID (1), உள்வட்டமும் ஆரமும் (1)')],
+};
+function overlayFor(item, verify, visual, tasks) {
   const example = item.kind === 'textbook-example';
   const working = item.steps.map((_,i)=>i).filter(i=>!example||!item.steps[i].en.startsWith('Understand Deeply'));
   const deep = item.steps.map((_,i)=>i).filter(i=>!working.includes(i));
@@ -251,14 +274,42 @@ function overlayFor(item, verify, visual, score) {
       if (later.length) details.understand = later;
     }
   }
-  const mcq = choiceExercises.has(item.exercise) || Number.isInteger(item.correctIndex);
-  const workTitle = mcq ? bi('Choice and reason','தேர்வும் காரணமும்') : bi('Working and conclusion','கணக்கீடும் முடிவும்');
-  const stages = mcq || working.length < 3
-    ? [{indexes:working,marks:mcq ? 1 : 2,title:workTitle}]
-    : [{indexes:working.slice(0,1),marks:1,title:bi('Set up','அமைத்தல்')},{indexes:working.slice(1),marks:2,title:workTitle}];
-  if (!score) for (const stage of stages) delete stage.marks;
+  const mcq = choiceExercises.has(item.exercise);
+  const allocation = mcq ? '0'.repeat(working.length-1)+'1' : weights[item.id];
+  assert(allocation,item.id);
+  const groups = allocation.groups || allocation;
+  assert.equal(groups.length,working.length,item.id);
+  const partIds = tasks.map(task=>task.id.split('/').pop());
+  const roman = ['i','ii','iii','iv','v','vi','vii','viii','ix'];
+  const stages = [];
+  let pending=[], cursor=0;
+  for (const [position,index] of working.entries()) {
+    pending.push(index);
+    const count = Number(groups[position]);
+    if (!count) continue;
+    const parts = [];
+    if (allocation.parts) for(let j=0;j<count;j++,cursor++) {
+      const id = partIds.length>1 ? partIds[cursor] :
+        item.id==='c9-5-example-5-1' ? 'abcd'[cursor] : roman[cursor];
+      parts.push({id,marks:Number(allocation.parts[cursor])});
+    }
+    const marks = parts.length ? parts.reduce((sum,p)=>sum+p.marks,0) : count;
+    const title = mcq ? bi('Choice and reason','தேர்வும் காரணமும்') :
+      parts.length ? bi('Subparts','உட்பிரிவுகள்') :
+      item.geometryConstruction ? bi('Construction','வரைமுறை') :
+      !/[1-9]/.test(groups.slice(position+1)) ? bi('Working and conclusion','கணக்கீடும் முடிவும்') :
+      stages.length ? bi('Reasoning','காரணம்') : bi('Method','செய்முறை');
+    stages.push({indexes:pending,marks,title:criteria[item.id]?.[stages.length] || title,...(parts.length?{parts}:{})});
+    pending=[];
+  }
+  assert(stages.length,item.id);
+  stages.at(-1).indexes.push(...pending);
+  if(allocation.parts) assert.equal(cursor,allocation.parts.length,item.id);
+  if(partIds.length>1) assert.equal(cursor,partIds.length,item.id);
+  if(visual.exam>stages.length) visual.exam=stages.length;
+  const rubric={origin:'suggested',scheme:'VER-9.1',total:stages.reduce((sum,s)=>sum+s.marks,0)};
   const workingNotation = authoredTamilWorking(item,katex);
-  return {stages,details,...(verify?{verify}:{}),...(workingNotation?{working:workingNotation}:{}),visual};
+  return {rubric,stages,details,...(verify?{verify}:{}),...(workingNotation?{working:workingNotation}:{}),visual};
 }
 
 function build() {
@@ -329,11 +380,19 @@ function build() {
     const status = diagnostic ? 'source-diagnostic' : !canonical ? 'other-route'
       : !bilingual ? 'bilingual-working-incomplete' : visual?.missing ? 'figure-pending'
       : reuse ? 'candidate' : 'route-source-math-review-pending';
-    const score = (inherited||candidate.has(item.id)) && item.id!=='g9-ch9-ex9.1-q10';
+    const score = status==='candidate';
     if (status==='candidate') {
       const records = chapters.get(+item.chapter)||{};
       const check = candidate.get(item.id) || exerciseCheck(item,tasks[0]);
-      records[item.id] = overlayFor(item,check,visual,score);
+      records[item.id] = overlayFor(item,check,visual,tasks);
+      if(choiceExercises.has(item.exercise)){
+        // Ex 6.5 stores the value, not the option number. Map those values in printed order.
+        const trig={'1':0,'2':1,'3':1,'4':2,'7':2,'8':0,'9':1,'10':1};
+        const index=item.correctIndex ?? (item.exercise==='6.5' ? trig[item.id.split('-q').pop()] :
+          Number(String(item.answer).match(/^\(([1-4])\)/)?.[1])-1);
+        assert([0,1,2,3].includes(index),item.id);
+        records[item.id].choice=index;
+      }
       chapters.set(+item.chapter,records);
     }
     rows.push({

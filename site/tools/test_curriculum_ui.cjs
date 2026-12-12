@@ -464,9 +464,9 @@ async function main() {
     await check('Chapter menus show only real quiz destinations and report their counts',async()=>{
       const page=await visit(await context(390),'/index.html?class=9&chapter=g9-ch3');
       const quiz=page.locator('.hub-section-card[data-hub-section="quizzes"]');
-      assert.equal(await quiz.count(),0,'Algebra checks already live in Concepts');
+      assert.equal(await quiz.locator('.hub-section-count').innerText(),'27 questions');
       await page.keyboard.press('/');
-      assert.equal(await page.locator('.sidebar-chapter-sections [data-section="quizzes"]').count(),0);
+      assert.equal(await page.locator('.sidebar-chapter-sections [data-section="quizzes"]').count(),1);
       await page.keyboard.press('Escape');
       for(const [chapter,count] of [[2,15],[3,14],[4,12],[5,12],[6,10],[7,9]]){
         await gotoWithControls(page,url+'/index.html?class=10&chapter=g10-ch'+chapter);
@@ -566,7 +566,7 @@ async function main() {
         assert.equal(await page.getByRole('navigation',{name:'Chapter sections'}).filter({has:page.locator('.hub-section-grid')}).count(),1);
         assert.equal(await page.locator('.hub-section-card').count(),3);
         assert.equal(await page.locator('.hub-section-menu h3,.hub-question-breakdown,.hub-section-description').count(),0);
-        assert.deepEqual(await page.locator('.hub-section-count').allTextContents(),['7 concepts','35 examples','7 quick checks']);
+        assert.deepEqual(await page.locator('.hub-section-count').allTextContents(),['7 concepts','35 examples','19 questions']);
         const layout=await page.evaluate(()=>{
           const card=document.querySelector('.hub-section-card').getBoundingClientRect();
           const nav=document.querySelector('.class-dock');
@@ -613,7 +613,7 @@ async function main() {
       assert.equal(await page.locator('.crumb-link:visible').count(),0);
       assert.equal(await page.locator('.hub-intro').count(),0);
       assert.equal(await page.getByRole('navigation',{name:'அத்தியாயப் பகுதிகள்'}).filter({has:page.locator('.hub-section-grid')}).count(),1);
-      assert.deepEqual(await page.locator('.hub-section-count').allTextContents(),['7 கருத்துகள்','35 எடுத்துக்காட்டுகள்','7 சிறு வினாக்கள்']);
+      assert.deepEqual(await page.locator('.hub-section-count').allTextContents(),['7 கருத்துகள்','35 எடுத்துக்காட்டுகள்','19 வினாக்கள்']);
       assert.equal(await page.locator('.class-dock').isVisible(),false);
       await page.locator('.hub-exercise-link[data-exercise="1.1"]').click();
       assert.equal(new URL(page.url()).searchParams.get('question'),'g9-ch1-ex1.1-q1-i',
@@ -634,7 +634,7 @@ async function main() {
     }
      await check('Worked Examples restored and exercises retain complete solutions',async()=>{
        const page=await visit(await context(390),'/index.html?class=9&chapter=g9-ch6');
-       assert.equal(await page.locator('.hub-section-card').count(),2);
+       assert.equal(await page.locator('.hub-section-card').count(),3);
        assert.equal(await page.locator('[data-hub-section="examples"]').count(),1);
        await page.locator('.hub-exercise-link').first().click();
        assert.equal(new URL(page.url()).searchParams.has('question'),true);
@@ -643,19 +643,19 @@ async function main() {
        await page.goBack();
        assert.equal(new URL(page.url()).searchParams.has('section'),false);
        assert.equal(new URL(page.url()).searchParams.get('chapter'),'g9-ch6');
-       assert.equal(await page.locator('.hub-section-card').count(),2);
+       assert.equal(await page.locator('.hub-section-card').count(),3);
        await page.locator('.hub-back-class').click();
        assert.equal(await page.locator('.discover-chapter-grid [data-chapter]').count(),9);
      });
     for(const width of [320,390,1280]){
       await check('Direct section first, Trigonometry concepts, single Home and correct Back at '+width+'px', async()=>{
         const page=await visit(await context(width),'/index.html?class=9&chapter=g9-ch6');
-        assert.equal(await page.locator('.hub-section-card').count(),2);
+        assert.equal(await page.locator('.hub-section-card').count(),3);
         assert.equal(await page.locator('#homeBtn').count(),1);
         assert.equal(await page.locator('.hub-back-home').count(),0,'No duplicate Home inside chapter');
         assert.equal(await page.locator('.sidebar-foot a[href]').count(),0,'No second Home in sidebar footer');
-        assert.equal(await page.locator('.hub-section-card[data-hub-section="quizzes"]').count(),0,
-          'The Trigonometry checks are inside the concepts');
+        assert.equal(await page.locator('.hub-section-card[data-hub-section="quizzes"] .hub-section-count').innerText(),'8 questions',
+          'Only single-answer textbook items are counted. Concept checks remain inside Concepts.');
         await page.locator('.hub-section-card[data-hub-section="concepts"]').click();
         assert.equal(await page.locator('.hub-section-card').count(),0);
         assert.equal(await page.locator('#chapterOverviewTitle').innerText(),'Concepts');
@@ -667,7 +667,7 @@ async function main() {
         assert.equal(await page.locator('.hub-next-section').count(),0);
         await page.locator('.hub-back-menu').click();
         assert.equal(await page.locator('.hub-section-card[data-hub-section="examples"]').count(),1);
-        assert.equal(await page.locator('.hub-section-card').count(),2);
+        assert.equal(await page.locator('.hub-section-card').count(),3);
         await page.locator('.hub-back-class').click();
         assert.equal(await page.locator('.discover-chapter-grid [data-chapter]').count(),9);
         assert.equal(await page.locator('.discover-change').count(),0,'No duplicate Change class navigation');

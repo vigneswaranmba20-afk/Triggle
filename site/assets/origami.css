@@ -434,3 +434,93 @@ body:has(main[data-study]), .workspace:has(.chapter-hub[data-study]) {
   border-color: var(--study-divider);
 }
 .chapter-hub[data-study="chapter"] :is(.hub-resource-link, .hub-activity-link) { min-block-size: 44px; }
+
+/* Grade 9 assessment reader */
+.g9-test {
+  max-width: 42rem;
+  margin: auto;
+  scroll-margin-top: 6rem;
+  font-size: 1.06rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.g9-test[data-active] ~ * { display: none; }
+.g9-test h2 { font-size: 1.2rem; margin: .4rem 0; }
+.g9-test p { margin: .45rem 0; font-size: .97rem; }
+.g9-test progress { width: 100%; display: block; height: .6rem; accent-color: var(--study-forest); margin: 0 0 1rem; }
+.g9-test img { display: block; max-width: 100%; height: auto; margin: auto; }
+.g9-test button, .g9-test summary, .g9-test a {
+  font: inherit; font-size: 1rem; line-height: 1.45; cursor: pointer;
+  padding: .6rem; min-height: 44px; margin: .25rem 0; overflow-wrap: anywhere;
+}
+.g9-test button {
+  color: var(--study-ink); border: 1px solid var(--study-outline);
+  border-radius: 12px; background: white; max-width: 100%;
+}
+.g9-test button:disabled { opacity: .55; cursor: default; }
+.g9-test .primary { background: var(--study-forest); color: white; width: 100%; font-weight: 700; }
+.g9-test .options { margin: .8rem 0; }
+.g9-test .options button {
+  display: grid; grid-template-columns: 1.45em minmax(0,1fr); gap: .35em; text-align: start;
+  align-items: center; width: 100%; margin: .55rem 0; padding: .7rem .42rem;
+}
+.g9-test .options b { text-align: center; border-radius: 50%; background: var(--study-hint); }
+.g9-test button[aria-pressed=true] { background: var(--study-jade); box-shadow: inset 0 0 0 1px var(--study-forest); }
+.g9-test button[aria-pressed=true] b { background: var(--study-forest); color: white; }
+.g9-test .test-nav { display: flex; gap: .5rem; flex-wrap: wrap; }
+.g9-test .test-nav button { flex: 1 1 7rem; }
+.g9-test dialog { color: var(--study-ink); border: 0; border-radius: 16px; width: min(22rem,85vw); }
+.g9-test dialog::backdrop { background: #181b2099; }
+.g9-test .score {
+  display: grid; place-content: center; text-align: center; font-size: 1.3rem;
+  border-radius: 50%; width: 8em; max-width: 100%; aspect-ratio: 1; margin: 1rem auto;
+  background: radial-gradient(closest-side,white 82%,transparent 83%),
+    conic-gradient(#166353 var(--percent),var(--study-divider) 0);
+}
+.g9-test .right { color: #166353; }
+.g9-test .wrong { color: #b42318; }
+.g9-test .blank { color: #805400; }
+.g9-test details { border-top: 1px solid var(--study-divider); }
+.g9-test a { display: block; color: var(--study-forest); text-decoration: underline; }
+body.g9-math-first.textbook-reader #lessonCard #questionText { font-weight: 450 !important; line-height: 1.55; }
+body.g9-math-first .vp-toggle { padding: .16rem; margin-bottom: .45rem; }
+body.g9-math-first .vp-toggle button { min-height: 44px; padding: .3rem; }
+body.g9-math-first .vp-toggle button[aria-pressed=true] { background: #374e3c; }
+body.g9-math-first .vp-stage { padding: .55rem 0; }
+body.g9-math-first #lessonCard .g10-socrates .worked-step { padding: .2rem 0; }
+body.g9-math-first .vp-total, body.g9-math-first .vp-mark {
+  color: var(--text-primary); background: #dce6d6; overflow-wrap: anywhere; white-space: normal;
+}
+body.g9-math-first .vp-total { cursor: pointer; }
+body.g9-math-first .vp-total[open] { font-weight: 450; font-size: .9rem; line-height: 1.6; }
+body.g9-math-first .vp-total summary { padding: .3rem 0; font-weight: 700; }
+body.g9-math-first .part-marks { font-size: .85rem; color: var(--text-explanation); line-height: 1.6; }
+body.g9-math-first #questionNavDock { padding-block: 4px max(4px,env(safe-area-inset-bottom)); }
+body.g9-math-first #lessonCard { scroll-padding-bottom: 5rem; }
+body.g9-math-first #lessonCard :focus { scroll-margin-block: 6rem; }
+.g9-math-first [data-reflow] .math-line {
+  display: block;
+  white-space: normal;
+  line-height: 1.62;
+  text-align: start;
+}
+.g9-math-first [data-reflow] .math-line > .base { white-space: nowrap; }
+.g9-math-first [data-reflow] .katex-display > .katex { white-space: normal; }
+.g9-math-first #lessonCard .final-answer-step .final-answer-content { flex: 1; min-width: 0; }
+.g9-math-first #chapterOverview button.hub-section-card[data-hub-section=examples] { background: var(--study-jade); }
+.g9-math-first .math-line.ruled { border-top: 1px solid; }
+.g9-math-first #lessonCard .triggle-tex[data-reflow]:not(.triggle-tex-display) .katex { font-size: 1em; }
+.g9-math-first #chapterOverview button.hub-section-card[data-hub-section=examples] .hub-section-count {
+  color: var(--study-caption-jade);
+}
+/* Keep the answer column usable when the user doubles the text size. */
+@media (max-width: 420px) {
+  body.g9-math-first.textbook-reader #lessonCard .final-answer-step {
+    grid-template-columns: minmax(0,1fr) !important;
+    padding: 8px !important;
+  }
+  body.g9-math-first.textbook-reader #lessonCard .final-answer-step .step-circle { display: none; }
+  body.g9-math-first.textbook-reader #lessonCard .triggle-tex[data-reflow] .katex {
+    font-size: min(1em,1rem) !important;
+  }
+}

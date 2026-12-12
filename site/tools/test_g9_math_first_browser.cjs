@@ -227,8 +227,20 @@ async function navigation(page, base) {
 async function scrollFormula(page, base) {
   await load(page, base, coordinates);
   const formulas = page.locator(formulaSelector);
-  const index = await formulas.evaluateAll(items => items.findIndex(el => el.tabIndex === 0));
-  assert(index >= 0, 'Coordinate geometry has a genuinely wide expression at 320px');
+  assert(await formulas.evaluateAll(items=>items.every(el=>el.scrollWidth<=el.clientWidth+1)),
+    'Coordinate working must reflow without a sideways swipe');
+  // Exercise the keyboard, touch and rotation fallback on an irreducible
+  // matrix. Ordinary coordinate work no longer needs local scrolling.
+  const index = await formulas.evaluateAll(items => items.findIndex(el =>
+    el.classList.contains('triggle-tex-display') && el.clientWidth > 50));
+  assert(index >= 0);
+  await formulas.nth(index).evaluate(el=>{
+    const source=String.raw`\begin{pmatrix}101&102&103&104&105&106&107&108&109\\201&202&203&204&205&206&207&208&209\end{pmatrix}`;
+    el.innerHTML=window.katex.renderToString(source,{displayMode:true});
+    delete el.dataset.reflow;
+    window.TriggleNotation.prepare(document.getElementById('lessonCard'));
+  });
+  assert.equal(await formulas.nth(index).evaluate(el=>el.tabIndex),0);
   const formula = formulas.nth(index);
   await formula.focus();
   await page.keyboard.press('ArrowRight');

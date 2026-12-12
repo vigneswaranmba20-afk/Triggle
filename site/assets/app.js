@@ -421,11 +421,11 @@
      if(selected&&!query){
        const quick=document.createElement('div');quick.className='sidebar-chapter-sections';
        const sections=(grade===9||grade===10)&&visibleExamples.length?['concepts','examples','exercises']:['concepts','exercises'];
-       if(!window.TriggleChapterHub?.conceptChecksOnly?.(chapter.id))sections.push('quizzes');
+       if(grade===9||!window.TriggleChapterHub?.conceptChecksOnly?.(chapter.id))sections.push('quizzes');
        if(window.TRIGGLE_TEXTBOOK_TASKS?.[chapter.id]?.length)sections.push('activities');
        for(const key of sections){
          const direct=document.createElement('button');direct.type='button';direct.dataset.section=key;
-         direct.textContent=menuNames[key]+(grade9Journey&&key==='exercises'?' ('+practiceCount+')':'');
+         direct.textContent=grade===9&&key==='quizzes'?(lang==='ta'?'பலவுள் தெரிவுப் பயிற்சி':'MCQ Practice'):menuNames[key]+(grade9Journey&&key==='exercises'?' ('+practiceCount+')':'');
          direct.classList.toggle('active',chapterOverview?.id===chapter.id&&chapterSection===key);
          direct.addEventListener('click',()=>openChapterSection(key,chapter));
          quick.append(direct);
@@ -630,7 +630,16 @@
   if(!lesson.hidden)window.TriggleNotation?.prepare?.(lesson);
  };
  $('workedExampleDeep').addEventListener('toggle',prepareLessonMath);
- const lessonMathObserver=typeof ResizeObserver==='function'?new ResizeObserver(prepareLessonMath):null;
+ // A Grade 9 reflow may replace KaTeX glyph boxes. Defer those writes
+ // until after ResizeObserver delivery, especially on WebKit.
+ let mathFrame;
+ const lessonMathObserver=typeof ResizeObserver==='function'?new ResizeObserver(()=>{
+   if(grade!==9)return prepareLessonMath();
+   if(!mathFrame)mathFrame=requestAnimationFrame(()=>{
+     mathFrame=null;
+     if(grade===9)prepareLessonMath();
+   });
+ }):null;
  function renderSteps(authored){
   lessonMathObserver?.disconnect();
   const socrates = window.TriggleG10Socrates;
