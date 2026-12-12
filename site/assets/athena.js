@@ -93,18 +93,25 @@
     const box=document.createElement('section');
     box.className='athena';
     const [question,answer,trap,feedback,...hints]=model.test;
+    function control([name,min,max,value,step=1]){
+      if(id==='real1'){
+        const levels=Array.from({length:max},(_,i)=>'<option>'+(i+1)+'</option>');
+        return '<label>'+name+' <select>'+levels.join('')+'</select></label>';
+      }
+      return `<label>${name} <output></output><input type="range" min="${min}" max="${max}" step="${step}" value="${value}"></label>`;
+    }
     box.innerHTML=`<h5>${model.ask}</h5>
-      ${model.controls.map(([name,min,max,value,step=1])=>`<label>${name} <output></output><input type="range" min="${min}" max="${max}" step="${step}" value="${value}"></label>`).join('')}
+      ${model.controls.map(control).join('')}
       <div class="observation"></div>
       <details><summary>${t('Why does this work?','இது ஏன் சரி?')}</summary><p>${model.why}</p>${math(model.rule)}</details>
       <form><label>${question}<input type="text" required autocomplete="off"></label>
       <button>${t('Check','சரிபார்')}</button> <button type="button">${t('Hint','குறிப்பு')}</button>
       <div role="status"></div></form>`;
-    const ranges=[...box.querySelectorAll('[type=range]')];
+    const ranges=[...box.querySelectorAll('[type=range],select')];
     function update(){
       const [drawing,height,equation]=model.draw(...ranges.map(input=>{
-        input.previousElementSibling.value=input.value;
-        return input.valueAsNumber;
+        if(input.previousElementSibling)input.previousElementSibling.value=input.value;
+        return Number(input.value);
       }));
       box.querySelector('.observation').innerHTML=`<svg viewBox="0 0 280 ${height}" role="img" aria-label="${model.ask}">${drawing}</svg>${math(equation)}`;
     }

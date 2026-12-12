@@ -33,8 +33,12 @@ const answers={'9-2-0':'1/2','9-3-5':'28','9-5-0':'10','10-2-8':'5','10-4-0':'7'
        await page.evaluate(answer=>{
          const box=document.querySelector('.athena');
          box.querySelector('details').open=true;
-         for(const slider of box.querySelectorAll('[type=range]')){
-           for(const value of [slider.min,slider.max]){
+         for(const target of box.querySelectorAll('input,select,summary,button')){
+           if(target.offsetHeight<44||target.offsetWidth<44)throw Error('Small touch target '+target.outerHTML.slice(0,70));
+         }
+         for(const slider of box.querySelectorAll('[type=range],select')){
+           const ends=slider.options?[slider.options[0].value,slider.options[slider.length-1].value]:[slider.min,slider.max];
+           for(const value of ends){
              slider.value=value;slider.dispatchEvent(new Event('input'));
              if(!box.querySelector('.observation .katex')||/NaN|Infinity/.test(box.innerText))throw Error('bad rendering');
            }
