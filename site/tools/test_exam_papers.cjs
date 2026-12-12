@@ -82,8 +82,23 @@ function validateManifest(manifestPath, baseDir, expectedGrade, expectedYears) {
         `Answer keys must contain one or both supported media on ${p.id}`);
       for (const [medium, entry] of Object.entries(p.answerKey)) {
         assert(entry && typeof entry === 'object', `Missing ${medium} answerKey on ${p.id}`);
+        if (entry.unofficial === true) {
+          const keyName = `tn-g12-2025-jun-supp-maths-answer-key-unofficial-${medium}.pdf`;
+          assert.equal(p.id, 'tn-dge-g12-2025-jun-supp-maths', 'Only the June 2025 independent key is permitted');
+          assert.equal(entry.url, './answer-keys/' + keyName, `Local independent PDF required for ${p.id} (${medium})`);
+          assert.equal(entry.official, false, 'Independent key is never official');
+          assert.equal(entry.sourceType, 'independent');
+          assert.equal(entry.publisher, 'VER labs');
+          assert.equal(entry.questionPaperSha256, p.mathsOnlyPdf.sha256, 'Key is bound to the June 2025 paper PDF');
+          const keyFile = path.join(G10_DIR, 'answer-keys', keyName);
+          assert.equal(sha256(keyFile), entry.sha256, `Independent key checksum mismatch (${medium})`);
+          assert.equal(fs.statSync(keyFile).size, entry.fileSizeBytes);
+          assert.equal(fs.readFileSync(keyFile).subarray(0, 5).toString(), '%PDF-');
+          assert.equal(entry.pageCount, 14, 'Recorded page count');
+        } else {
         assert.match(entry.url, /^https:\/\/(?:padasalai\.info\/.+\.pdf|drive\.google\.com\/uc\?export=download&id=[A-Za-z0-9_-]+)$/,
           `Direct PDF URL required for ${p.id} (${medium})`);
+        }
         assert.equal(typeof entry.official, 'boolean', `Boolean official flag required for ${p.id} (${medium})`);
         assert(typeof entry.publisher === 'string' && entry.publisher.trim().length > 0, `Publisher required for ${p.id} (${medium})`);
         assert.match(entry.verifiedAt, /^20\d{2}-\d{2}-\d{2}$/, `ISO verifiedAt date required for ${p.id} (${medium})`);
@@ -141,8 +156,13 @@ assert.equal(sha256(archivedGuide), '54d80be4f7527764d7cf3a2f742ee3b8f4e0731a4bb
 const recoveredJuly = publicG12.papers.find(p => p.id === 'tn-dge-g12-2024-jul-supp-maths');
 assert.deepEqual(Object.keys(recoveredJuly.answerKey), ['ta'], 'July 2024 must not invent an English-medium key');
 assert.equal(recoveredJuly.answerKey.ta.sourceType, 'public-mirror');
-assert.equal(publicG12.papers.find(p => p.id === 'tn-dge-g12-2025-jun-supp-maths').answerKey, undefined,
-  'June 2025 must not expose an unverified answer key');
+const june2025 = publicG12.papers.find(p => p.id === 'tn-dge-g12-2025-jun-supp-maths');
+assert.deepEqual(Object.keys(june2025.answerKey).sort(), ['en', 'ta'], 'June 2025 independent key in both media');
+for (const medium of ['en', 'ta']) {
+  assert.equal(june2025.answerKey[medium].unofficial, true, 'June 2025 key is labelled unofficial');
+  assert.equal(june2025.answerKey[medium].official, false);
+}
+assert.equal(fs.readdirSync(path.join(G10_DIR, 'answer-keys')).length, 2, 'Only the two independent June 2025 PDFs ship in answer-keys');
 for (const paper of publicG12.papers) {
   validatePdf(paper, G10_DIR);
   const session = `${paper.year}-${paper.session.code.toLowerCase()}`;
