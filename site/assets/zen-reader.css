@@ -235,3 +235,16 @@ body:has(#chapterOverview[data-study="concepts"]:not([hidden]) [data-view="lesso
   }
 }
 }
+
+/* Keep the first activity in reach on short phones without shrinking text or controls. */
+@layer textbook {
+  @media (max-height:700px) {
+    #chapterOverview[data-study="concepts"]:has(.sp2-journey[data-view="lesson"]) {
+      padding-top:0!important;
+      .sp2-journey[data-view="lesson"] {
+        .concept-crumbs {margin-bottom:0}
+        .sp2-detail-navigation {row-gap:.28rem!important;margin-bottom:.4rem!important}
+      }
+    }
+  }
+}
