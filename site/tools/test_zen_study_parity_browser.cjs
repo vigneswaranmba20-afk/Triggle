@@ -61,7 +61,8 @@ async function main(){
         await open('/index.html?class=10&chapter=g10-ch2&section=examples');
         assert.ok(await page.locator('.hub-example-card').count()>2,'Grade 10 examples use shared cards');
         await withinViewport('Grade 10 examples '+width);
-        await open('/index.html?class=9&chapter=g9-ch2&section=quizzes');
+        await open('/index.html?class=9&chapter=g9-ch2&section=quizzes&lang=en');
+        assert.equal(await page.locator('html').getAttribute('lang'),'en','Exam assertions use English labels after the Tamil check');
         const matrix=page.locator('.g9-study-grid');
         await matrix.waitFor();
         assert.ok(await page.locator('.g9-test-available').innerText(),'available count is shown');
