@@ -80,6 +80,7 @@ async function tests(page,base,chapters){
   await page.locator('#langTa').click();
   await page.reload();
   assert((await box.innerText()).includes('3 / 10'),'Resume same question after Tamil switch and reload');
+  await page.locator('#langEn').click();
   await box.locator('.test-nav button').first().click();
   await box.locator('.test-nav button').first().click();
   assert.equal(await box.locator('.options button[aria-pressed=true] b').innerText(),'A');
@@ -108,7 +109,8 @@ async function tests(page,base,chapters){
     assert.equal(await box.locator('.score strong').innerText(),correct?'100%':'0%');
     assert.equal(await box.locator('.blank').first().innerText().then(t=>t.includes('0')),true);
   }
-  // New Learn mode gives feedback immediately while retaining canonical keys.
+  // New Learn mode gives feedback immediately in Tamil while retaining canonical keys.
+  await page.locator('#langTa').click();
   await box.getByRole('button',{name:'புதிய பயிற்சி'}).click();
   await box.locator('.g9-study-grid input[aria-label^="கற்றல் · 5"]').check({force:true});
   await box.locator('.g9-test-start').click();
