@@ -178,3 +178,49 @@
 @media(prefers-reduced-motion:reduce) {
   .hub-example-card,.g9-test .g9-study-choice {transition:none!important;}
 }
+
+/* Same one-line brand + Home + bilingual language switch as the Grade 12 reader.
+ * Chapter menu remains reachable via the visible Back to chapter link. */
+@media(max-width:800px) {
+  body.chapter-overview-active .appbar {
+    display:flex;align-items:center;justify-content:space-between;
+    flex-direction:row;min-height:64px;height:64px;
+    padding:6px 10px;gap:5px;
+    background:#fff;border-bottom:1px solid #dcded8;
+  }
+  body.chapter-overview-active .brand-mobile {
+    display:inline-flex;align-items:center;gap:7px;min-width:0;
+  }
+  body.chapter-overview-active .brand-mobile .logo-brand-image {
+    display:block;width:34px;height:34px;flex:none;border-radius:9px;
+  }
+  body.chapter-overview-active .brand-mobile b {
+    display:inline;font-size:clamp(12px,3.65vw,17px);
+    line-height:1.2;font-weight:760;letter-spacing:-.04em;
+    white-space:nowrap;color:#1b2520;
+  }
+  body.chapter-overview-active #browseBtn {display:none;}
+  body.chapter-overview-active .appbar-actions {
+    display:flex;align-items:center;gap:5px;flex:none;
+  }
+  body.chapter-overview-active #homeBtn {
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:39px;width:39px;height:44px;min-height:44px;
+    margin:0;padding:5px;border:1px solid #d9ddd7;border-radius:12px;
+    background:#fff;color:#1f2923;
+  }
+  body.chapter-overview-active #homeBtn .home-wordmark {display:none;}
+  body.chapter-overview-active #homeBtn .home-icon {display:inline-flex!important;}
+  body.chapter-overview-active #homeBtn [data-i18n="home"] {
+    position:absolute;width:1px;height:1px;margin:-1px;padding:0;
+    overflow:hidden;clip-path:inset(50%);white-space:nowrap;
+  }
+  body.chapter-overview-active .lang-switch {
+    display:flex;align-items:center;min-width:0;flex:none;
+    margin:0;padding:3px;gap:2px;border-radius:12px;background:#f3f1ed;
+  }
+  body.chapter-overview-active .lang-switch button {
+    min-height:40px;padding:6px 7px;
+    font-size:clamp(11px,3vw,14px);font-weight:730;color:#333;
+  }
+}
