@@ -459,3 +459,44 @@ body.textbook-reader #lessonCard .figure-button {
     gap:5px 10px;
   }
 }
+
+
+/* Grade 10 concept checks: same quiet Zen surfaces as the Grade 12 reader.
+ * Keep the existing instant-feedback and hint behaviour intact. */
+body.chapter-overview-active #chapterOverview .chapter-hub[data-grade="10"][data-hub-section="quizzes"] .hub-quiz-progress {
+  display:inline-flex;align-items:center;margin:0 0 12px;
+  padding:7px 11px;border-radius:999px;
+  background:#e5ede4;color:#355640;font-size:13px;font-weight:720;
+}
+body.chapter-overview-active #chapterOverview .chapter-hub[data-grade="10"][data-hub-section="quizzes"] .hub-quiz-question {
+  padding:14px;margin:0 0 12px;
+  border:1px solid var(--zen-border);border-radius:14px;
+  background:var(--zen-white);box-shadow:none;
+}
+body.chapter-overview-active #chapterOverview .chapter-hub[data-grade="10"][data-hub-section="quizzes"] .hub-quiz-question h4 {
+  margin:0 0 12px;color:var(--zen-ink);
+  font-size:clamp(15px,3.7vw,18px);font-weight:670;line-height:1.45;
+}
+body.chapter-overview-active #chapterOverview .chapter-hub[data-grade="10"][data-hub-section="quizzes"] .hub-quiz-answers {
+  display:grid;grid-template-columns:1fr;gap:7px;
+}
+body.chapter-overview-active #chapterOverview .chapter-hub[data-grade="10"][data-hub-section="quizzes"] .hub-quiz-answers button {
+  margin:0;min-height:46px;padding:10px 12px;
+  text-align:left;color:var(--zen-ink);font-size:clamp(13px,3.5vw,16px);
+  border:1px solid var(--zen-border);border-radius:11px;
+  background:#fcfbf8;
+}
+body.chapter-overview-active #chapterOverview .chapter-hub[data-grade="10"][data-hub-section="quizzes"] .hub-quiz-answers button[aria-pressed="true"] {
+  border-color:#799781;background:#e6f0e5;color:#284b33;
+}
+body.chapter-overview-active #chapterOverview .chapter-hub[data-grade="10"][data-hub-section="quizzes"] .hub-quiz-help {
+  margin:9px 0 0;padding-top:8px;
+  border-top:1px solid #ebe8e0;font-size:13px;color:var(--zen-muted);
+}
+body.chapter-overview-active #chapterOverview .chapter-hub[data-grade="10"][data-hub-section="quizzes"] .hub-quiz-help summary {
+  display:flex;align-items:center;min-height:40px;
+  font-size:14px;color:var(--zen-wine);font-weight:650;
+}
+body.chapter-overview-active #chapterOverview .chapter-hub[data-grade="10"][data-hub-section="quizzes"] .hub-quiz-feedback {
+  margin:8px 0 0;font-size:13px;line-height:1.45;
+}
