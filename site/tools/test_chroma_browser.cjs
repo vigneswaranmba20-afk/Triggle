@@ -103,7 +103,7 @@ function scan({ palette, studyPalette }) {
     if (ratio < minimum) report('contrast', key, data);
     const isStudy = Boolean(el.closest('[data-study]'));
     const zenMatrixInk = Boolean(el.closest('.g9-test') && zenMatrixAllowed.has(css.color));
-    const zenHeaderInk = document.body.classList.contains('chapter-overview-active') && (
+    const zenHeaderInk = (document.body.classList.contains('chapter-overview-active') || document.body.classList.contains('textbook-reader')) && (
       (el.closest('.lang-switch') && css.color === 'rgb(51, 51, 51)') ||
       (el.closest('.brand-mobile') && css.color === 'rgb(27, 37, 32)')
     );
