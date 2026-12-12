@@ -375,7 +375,10 @@ body.textbook-reader #lessonCard .answer-box {
 body.textbook-reader #lessonCard .math-answer {
   color:#176f54;
 }
-body.textbook-reader #lessonCard .page-button.next {
+/* The bottom Next button is in #questionNavDock, outside #lessonCard.
+ * Apply the same Grade 12-inspired forest accent to both navigation positions. */
+body.textbook-reader #lessonCard .page-button.next,
+body.textbook-reader #questionNavDock .page-button.next {
   background:var(--zen-forest);color:#fff;border-color:var(--zen-forest);
 }
 body.textbook-reader #lessonCard .figure-button {
