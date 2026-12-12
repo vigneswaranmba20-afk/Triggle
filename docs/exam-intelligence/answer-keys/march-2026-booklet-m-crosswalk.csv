@@ -1,0 +1,21 @@
+M,A,B,option,answer,reason
+1,14,6,a,I3,Orthogonal product B B^T from A A^T=A^T A
+2,15,12,d,consistent,Equal coefficient and augmented ranks
+3,20,10,d,1,Nonreal z with real z+1/z implies |z|=1
+4,9,8,a,1,Product of four roots of w^4=-1
+5,1,18,b,mn,Degree of composition of polynomials
+6,2,19,a,-pi+cot^-1(x),Principal inverse tangent when x<0
+7,16,14,b,0,Eccentricity of circle
+8,7,4,a,"[alpha,beta,gamma]=0",Scalar triple product for coplanar vectors
+9,6,15,d,"(2,4,7)",Midpoint of point and its plane reflection
+10,3,9,a,"(3,sqrt(5))","Closest point on x^2-y^2=4 to (6,0)"
+11,13,16,c,2,Interior zero of derivative of x^3-3x^2
+12,11,17,d,1/5,Relative error multiplier for fifth root
+13,18,7,a,u_xx+u_yy=0,Harmonic function definition
+14,10,2,a,x cos(x),Fundamental theorem of calculus
+15,19,13,a,9,Integral substitution u=x^2
+16,4,1,a,Parabola,Solution family (y+3)^2=C^2 x
+17,5,3,d or b,P=C exp(-kt) or P=C exp(kt),Both forms accepted explicitly by the scheme
+18,17,11,c,16 and 24,Uniform density 1/12 requires width 12
+19,8,20,c,"l/2, l^2/12","Mean and variance of uniform (0,l)"
+20,12,5,c,not(p and q) and [p and (p or not(r))],Boolean dual exchanges conjunction and disjunction

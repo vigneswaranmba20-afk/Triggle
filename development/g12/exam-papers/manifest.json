@@ -111,6 +111,52 @@
         "examYearTags": [],
         "marksFilterReady": false,
         "chapterFrequencyAnalysis": null
+      },
+      "answerKey": {
+        "en": {
+          "official": true,
+          "publisher": "DGE",
+          "sourceType": "public-mirror",
+          "verifiedAt": "2026-12-12",
+          "verificationMethod": "PDF header and question-content comparison; government-hosted original not located",
+          "medium": "en",
+          "url": "https://drive.google.com/uc?export=download&id=1Dqkv0vdxx8cPaHxKdg2AtoVcvt0U2cvf",
+          "sourceUrl": "https://www.padasalai.net/2026/04/12th-Public-Exam-March-2026-Official-Answer-Keys-Download.html",
+          "sha256": "c358a5d0941d2d8407ae84891a0055964543bae3fc095b65be2f830860c410b8",
+          "pageCount": 8,
+          "numberingGuide": {
+            "url": "./guides/g12-2026-mar-booklet-m.pdf",
+            "independent": true,
+            "language": "en",
+            "booklet": "M",
+            "note": {
+              "en": "For questions 1–20, use the booklet M numbering guide. Questions 21–47 match directly.",
+              "ta": "1–20 வினாக்களுக்கு M வகை வினாத்தாளின் எண் வழிகாட்டியைப் பயன்படுத்தவும். 21–47 வினாக்களின் எண்கள் நேரடியாகப் பொருந்தும்."
+            }
+          }
+        },
+        "ta": {
+          "official": true,
+          "publisher": "DGE",
+          "sourceType": "public-mirror",
+          "verifiedAt": "2026-12-12",
+          "verificationMethod": "PDF header and question-content comparison; government-hosted original not located",
+          "medium": "ta",
+          "url": "https://drive.google.com/uc?export=download&id=1QA6f4dnLPoAJrdzh1EtHUlbjnqPhEjzq",
+          "sourceUrl": "https://www.padasalai.net/2026/04/12th-Public-Exam-March-2026-Official-Answer-Keys-Download.html",
+          "sha256": "003e39e972f4affe1e2b277d94ba2c44d31f9fadd83a67d73172ec12feaf4dbd",
+          "pageCount": 8,
+          "numberingGuide": {
+            "url": "./guides/g12-2026-mar-booklet-m.pdf",
+            "independent": true,
+            "language": "en",
+            "booklet": "M",
+            "note": {
+              "en": "For questions 1–20, use the booklet M numbering guide. Questions 21–47 match directly.",
+              "ta": "1–20 வினாக்களுக்கு M வகை வினாத்தாளின் எண் வழிகாட்டியைப் பயன்படுத்தவும். 21–47 வினாக்களின் எண்கள் நேரடியாகப் பொருந்தும்."
+            }
+          }
+        }
       }
     },
     {
@@ -536,6 +582,20 @@
         "pageCount": 12,
         "sha256": "e1cdc301277bee6aeccdb462c9047fff14141ef311b62c5329f4646fcc36746d",
         "unmodifiedOriginalPages": true
+      },
+      "answerKey": {
+        "ta": {
+          "official": true,
+          "publisher": "DGE",
+          "sourceType": "public-mirror",
+          "verifiedAt": "2026-12-12",
+          "verificationMethod": "PDF header and question-content comparison; government-hosted original not located",
+          "medium": "ta",
+          "url": "https://drive.google.com/uc?export=download&id=1mvwtdwYRUu8EX0AlACo3VfQ9X5kZ490I",
+          "sourceUrl": "https://www.centumstudy.com/2024/07/12th-maths-supplementary-exam-official.html",
+          "sha256": "892355420599b34720437f376a14e6ded2fd9196fafb47c256460ff9f117ebe7",
+          "pageCount": 9
+        }
       }
     },
     {
