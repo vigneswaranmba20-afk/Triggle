@@ -489,12 +489,12 @@ body.g9-math-first .vp-toggle button[aria-pressed=true] { background: #374e3c; }
 body.g9-math-first .vp-stage { padding: .55rem 0; }
 body.g9-math-first #lessonCard .g10-socrates .worked-step { padding: .2rem 0; }
 body.g9-math-first .vp-total, body.g9-math-first .vp-mark {
-  color: #244b32; background: #dce6d6; overflow-wrap: anywhere; white-space: normal;
+  color: var(--text-primary); background: #dce6d6; overflow-wrap: anywhere; white-space: normal;
 }
 body.g9-math-first .vp-total { cursor: pointer; }
 body.g9-math-first .vp-total[open] { font-weight: 450; font-size: .9rem; line-height: 1.6; }
 body.g9-math-first .vp-total summary { padding: .3rem 0; font-weight: 700; }
-body.g9-math-first .part-marks { font-size: .85rem; color: #374e3c; line-height: 1.6; }
+body.g9-math-first .part-marks { font-size: .85rem; color: var(--text-explanation); line-height: 1.6; }
 body.g9-math-first #questionNavDock { padding-block: 4px max(4px,env(safe-area-inset-bottom)); }
 body.g9-math-first #lessonCard { scroll-padding-bottom: 5rem; }
 body.g9-math-first #lessonCard :focus { scroll-margin-block: 6rem; }
@@ -510,6 +510,9 @@ body.g9-math-first #lessonCard :focus { scroll-margin-block: 6rem; }
 .g9-math-first #chapterOverview button.hub-section-card[data-hub-section=examples] { background: var(--study-jade); }
 .g9-math-first .math-line.ruled { border-top: 1px solid; }
 .g9-math-first #lessonCard .triggle-tex[data-reflow]:not(.triggle-tex-display) .katex { font-size: 1em; }
+.g9-math-first #chapterOverview button.hub-section-card[data-hub-section=examples] .hub-section-count {
+  color: var(--study-caption-jade);
+}
 /* Keep the answer column usable when the user doubles the text size. */
 @media (max-width: 420px) {
   body.g9-math-first.textbook-reader #lessonCard .final-answer-step {
