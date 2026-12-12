@@ -1,4 +1,5 @@
 """Exact checks for inverse trigonometric identities and their branch restrictions."""
+import re
 from xml.etree import ElementTree
 
 from sympy import Interval, Rational, acos, asin, atan, cos, cot, expand, expand_trig, pi, reduce_inequalities, simplify, sin, solveset, sqrt, symbols, tan
@@ -28,6 +29,21 @@ def verify():
         assert row['prompt'] == source['prompt']
         assert row['pages'] == {'en':166,'ta':source['taPage']}
         assert row['answer']['math'] == answers[key]
+    # Correct the displayed instruction/labels without losing printed evidence.
+    for key in ('2-i', '2-ii', '2-iii'):
+        row, source = rows[key], SOURCE['questions'][key]
+        printed = source['printedPrompt']
+        label = '(' + key.split('-')[1] + ')'
+        for lang in ('en', 'ta'):
+            assert re.findall(r'\((?:i|ii|iii)\)', row['prompt'][0][lang]) == [label]
+            assert re.findall(r'«([^»]+)»', row['prompt'][0][lang]) == re.findall(
+                r'«([^»]+)»', printed[0][lang]
+            ), (key, lang)
+        assert 'கொடுக்கப்பட்ட கோவையின் மதிப்பை «x»-ன் சார்பில் காண்க.' in row['prompt'][0]['ta']
+        assert '«x»-ன் மதிப்பு காண்க.' in printed[0]['ta']
+        assert [block['math'] for block in row['prompt']] == [block['math'] for block in printed]
+        assert 'editorial clarification' in source['sourceDiscrepancy']
+    assert SOURCE['questions']['2-ii']['printedPrompt'][0]['en'].endswith('(iii)')
     assert asin(cos(pi)) == -pi/2
     assert atan(sin(-5*pi/2)) == -pi/4
     assert -pi/2 < 5-2*pi < 0 and sin(5-2*pi)==sin(5)

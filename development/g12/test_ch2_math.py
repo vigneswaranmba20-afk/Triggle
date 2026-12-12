@@ -6,6 +6,7 @@ import sympy as sp
 from sympy import I, Rational, sqrt, cos, sin, exp, pi, arg, re as Re, im as Im, conjugate as conj, Abs, simplify, expand, Matrix
 from build import content, HERE
 from edition2025.ch2_ex2_1_to_2_4 import EX22
+from edition2025.ch2_ex2_5_to_2_7 import EX27
 
 inv = json.loads((HERE / 'edition2025/ch2_inventory.json').read_text())
 ch2 = {r['id']: r for r in content() if r.get('chapter') == 2 and r.get('kind') != 'textbook-example'}
@@ -223,6 +224,21 @@ def verify_ex2_6():
 
 
 def verify_ex2_7():
+    # A split proof must remain a complete question in each language.
+    for key, closing in [('3-i', 'எனக்காட்டுக.'), ('5-i', 'என நிறுவுக.')]:
+        row = item(7, key)
+        source = EX27['questions'][key]
+        assert row['prompt'] == source['prompt']
+        assert row['prompt'][-1]['ta'] == closing
+        assert 'show that' in ' '.join(block['en'] for block in row['prompt'])
+        for lang, conjunction in [('en', 'and'), ('ta', 'மற்றும்')]:
+            prose = ' '.join(block[lang] for block in row['prompt']).strip()
+            assert not prose.endswith(conjunction), (key, lang)
+        assert [formula for block in row['prompt'] for formula in block['math']] == [
+            formula for block in source['printedPrompt'] for formula in block['math']
+        ], key
+        assert row['pages'] == {'en': 83, 'ta': 89}
+        assert source['sourceDiscrepancy']
     # Quadrant-specific principal argument checks
     polar_cases = [
         ("1-i", 2 + I * 2 * sqrt(3), 4, pi / 3),
