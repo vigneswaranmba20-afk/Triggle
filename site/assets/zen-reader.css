@@ -141,7 +141,6 @@
 /* The hub is also mounted on chapter and quiz routes. Keep their tokens intact. */
 @layer textbook {
 body:has(#chapterOverview[data-study="concepts"]:not([hidden])) {
-  background:var(--surface-page)!important;
   .appbar {display:flex!important;flex-wrap:wrap!important;gap:4px!important;padding:6px 10px!important;height:auto!important;background:white!important}
   .brand-mobile {flex:1 1 32px!important;min-width:32px!important}
   .appbar-actions {display:flex!important;gap:4px!important;margin:0!important;width:auto!important}
@@ -150,7 +149,7 @@ body:has(#chapterOverview[data-study="concepts"]:not([hidden])) {
 }
 #chapterOverview[data-study="concepts"] {
   --study-paper:var(--surface-page);--study-ink:var(--text-primary);
-  --study-forest:var(--text-navigation);--study-divider:var(--bond-border);
+  --athena-wine:var(--text-navigation);--study-divider:var(--bond-border);
   --study-caption:var(--text-secondary);--study-good:var(--text-correct);
   --study-good-bg:var(--surface-correct);--study-hint:var(--bond-tint);
   --copy:.95rem;--leading:1.64;
@@ -167,12 +166,12 @@ body:has(#chapterOverview[data-study="concepts"]:not([hidden])) {
   }
   :is(.sp2-nav-name,summary,h5) {font-weight:600!important}
   .rnlab-surd-equation > span {white-space:normal!important;overflow-wrap:anywhere!important}
-  :is(.sp2-nav button,.sp2-nav a,.sp2-formula,.sp2-recall,.athena) {
+  :is(.sp2-formula,.sp2-recall,.athena) {
     background:var(--surface-content)!important;border:1px solid var(--bond-border)!important;
     border-radius:12px!important;box-shadow:none!important;
   }
-  :is(.sp2-back-index,.sp2-footer-prev,.study-lesson-navigation button) {color:var(--text-navigation)!important}
-  :is(.sp2-footer-next,.athena button:first-of-type) {background:var(--text-primary)!important;color:white!important}
+  :is(.sp2-back-index,.sp2-footer-prev,.study-lesson-navigation button) {color:var(--athena-wine)!important}
+  .athena button:first-of-type {background:var(--text-primary)!important;color:white!important}
   :is(.sp2-nav-number,.sp2-lesson-note small,.rnlab-source-note) {color:var(--text-secondary)!important;font-size:.81rem!important}
   .athena {
     padding:clamp(.7rem,2vw,1rem);margin:0 0 1rem;border-top:3px solid var(--brand-gold)!important;
@@ -182,8 +181,8 @@ body:has(#chapterOverview[data-study="concepts"]:not([hidden])) {
     input {display:block;width:100%;min-width:0;box-sizing:border-box;accent-color:var(--text-correct);margin:0}
     input[type=range] {height:48px!important;min-height:48px!important}
     input[type=text],select,button {min-width:48px!important;border:1px solid var(--control-border);border-radius:9px;padding:.5rem;min-height:48px!important;font:inherit;margin:.4rem 0}
-    button {background:white;color:var(--text-navigation);cursor:pointer}
-    summary {color:var(--text-navigation);cursor:pointer;padding:.6rem 0;min-height:48px!important}
+    button {background:white;color:var(--athena-wine);cursor:pointer}
+    summary {color:var(--athena-wine);cursor:pointer;padding:.6rem 0;min-height:48px!important}
     svg {display:block;width:100%;max-width:340px;margin:.5rem auto;font:14px system-ui;fill:var(--text-primary)}
     .observation {overflow:auto}
     form {border-top:1px solid var(--bond-border);padding-top:.6rem}
