@@ -43,6 +43,47 @@ async function fits(page, label) {
   assert(sizes[0] <= sizes[1] + 1, `${label}: ${sizes.join(' > ')}`);
 }
 
+function answerKeyFor(paper, lang) {
+  return paper.answerKey?.[lang] || paper.answerKey?.en || paper.answerKey?.ta;
+}
+
+async function checkAnswerKey(scope, paper, lang) {
+  const entry = answerKeyFor(paper, lang);
+  const key = scope.locator('a[data-answer-key]');
+  const guide = scope.locator('a[data-answer-key-guide]');
+  const note = scope.locator('[data-answer-key-note]');
+  assert.equal(await key.count(), Number(Boolean(entry)), `${paper.id} ${lang}: answer-key availability`);
+  assert.equal(await guide.count(), Number(Boolean(entry?.numberingGuide)), `${paper.id} ${lang}: guide availability`);
+  assert.equal(await note.count(), Number(Boolean(entry?.numberingGuide)), `${paper.id} ${lang}: numbering note availability`);
+  if (!entry) return;
+  assert.equal(await key.getAttribute('href'), entry.url, `${paper.id} ${lang}: matching source PDF`);
+  assert.equal(await key.isVisible(), true, `${paper.id} ${lang}: answer-key link is visible`);
+  const medium = entry.medium || (paper.answerKey[lang] ? lang : paper.answerKey.en ? 'en' : 'ta');
+  const label = lang === 'ta' ? 'விடைக்குறிப்பு' : 'Answer key';
+  const mediumLabel = lang === 'ta' ? { en: 'ஆங்கிலம்', ta: 'தமிழ்' } : { en: 'English', ta: 'Tamil' };
+  assert.equal(await key.locator('.ep-card-key-label').innerText(),
+    medium === lang ? label : `${label} · ${mediumLabel[medium]}`, `${paper.id} ${lang}: truthful PDF language label`);
+  if (entry.sourceType === 'public-mirror') {
+    assert.equal(await key.getAttribute('data-answer-key-official'), null, `${paper.id}: mirror has no Official badge`);
+    assert.doesNotMatch(await key.innerText(), /Official|அதிகாரப்பூர்வம்/, `${paper.id}: mirror is not presented as government-hosted`);
+    assert.match(await key.locator('.ep-card-key-meta').innerText(), lang === 'ta' ? /இணையக் காப்பக நகல்/ : /Mirror copy/);
+  }
+  if (entry.numberingGuide) {
+    assert.equal(await guide.getAttribute('href'), entry.numberingGuide.url);
+    assert.equal(await guide.getAttribute('target'), '_blank');
+    assert.equal(await guide.getAttribute('download'), null, 'Guide must not replace the question-paper download');
+    assert.equal(await guide.locator('.ep-card-key-label').innerText(),
+      lang === 'ta' ? 'M வகை எண் வழிகாட்டி (ஆங்கிலம்)' : 'Booklet M guide (English)');
+    assert.equal(await guide.locator('.ep-card-key-meta').innerText(),
+      lang === 'ta' ? 'தனியாகத் தயாரிக்கப்பட்ட வழிகாட்டி' : 'Independent numbering guide');
+    assert.equal(await note.innerText(), entry.numberingGuide.note[lang]);
+    assert.equal(await key.getAttribute('aria-describedby'), await note.getAttribute('id'),
+      `${paper.id} ${lang}: the source key describes its numbering caveat accessibly`);
+    assert.equal(await guide.isVisible(), true);
+    assert.equal(await note.isVisible(), true);
+  }
+}
+
 async function checkPublic(base, browser) {
   const context = await browser.newContext();
   const page = await context.newPage();
@@ -78,14 +119,17 @@ async function checkPublic(base, browser) {
     publicManifest.papers.map(paper => paper.year));
   assert.deepEqual(loaded, ['/exam-papers/g12/manifest.json'], 'Do not load paper or chapter packs on the landing page');
   const g12WithKeys = publicManifest.papers.filter(paper => paper.answerKey);
-  assert.equal(await page.locator('.ep-card a:not([download]):not([data-answer-key])').count(), 0,
-    'Only PDF download and verified answer-key links appear on paper cards');
+  assert.equal(await page.locator('.ep-card a:not([download]):not([data-answer-key]):not([data-answer-key-guide])').count(), 0,
+    'Only PDF downloads, verified answer-key sources and independent numbering guides appear on paper cards');
   assert.equal(await page.locator('.ep-card a[data-answer-key]').count(), g12WithKeys.length,
     'Verified answer keys appear only on papers with verified sources');
   assert.deepEqual(await page.locator('.ep-card a[data-answer-key]').evaluateAll(links => links.map(link => link.href)),
-    g12WithKeys.map(paper => paper.answerKey.en.url));
+    g12WithKeys.map(paper => answerKeyFor(paper, 'en').url));
   assert.equal(await page.locator('.ep-card a[download]').count(), publicManifest.papers.length, 'Paper cards offer Mathematics-only PDF downloads');
   assert.equal(await page.locator('.ep-card > :not(h2, .ep-card-actions)').count(), 0);
+  for (const [index, paper] of publicManifest.papers.entries()) {
+    await checkAnswerKey(page.locator('.ep-card').nth(index), paper, 'en');
+  }
 
   const questionBundles = {};
   for (const paper of publicManifest.papers) {
@@ -99,6 +143,7 @@ async function checkPublic(base, browser) {
     await page.goto(route(base, { paper: session }));
     const downloadLink = page.locator('.ep-paper-detail a[download]');
     await downloadLink.waitFor();
+    await checkAnswerKey(page.locator('.ep-paper-detail'), localPaper, 'en');
     assert.equal(await downloadLink.getAttribute('href'), pdfLinks.href(localPaper));
     assert.equal(await downloadLink.getAttribute('download'), pdfLinks.filename(localPaper));
     const downloadReady = page.waitForEvent('download');
@@ -121,6 +166,7 @@ async function checkPublic(base, browser) {
     const localPaper = publicManifest.papers.find(row => row.id === paper.id);
     assert.equal(await page.locator('.ep-paper-detail[open]').count(), 0, 'Paper details collapsed by default');
     await page.locator('.ep-paper-detail summary').click();
+    await checkAnswerKey(page.locator('.ep-paper-detail'), localPaper, 'en');
     const downloadLink = page.locator('.ep-paper-detail a[download]');
     assert.equal(await downloadLink.getAttribute('href'), pdfLinks.href(localPaper));
     assert.equal(await downloadLink.getAttribute('download'), pdfLinks.filename(localPaper));
@@ -182,10 +228,21 @@ async function checkPublic(base, browser) {
   await page.goto(route(base, { lang: 'ta' }));
   await page.locator('.ep-card').first().waitFor();
   assert.equal(await page.getByRole('link', { name: 'கடைசியாகப் பார்த்த வினாவைத் தொடரவும்' }).count(), 0);
-  assert.equal(await page.locator('.ep-card a:not([download]):not([data-answer-key])').count(), 0);
+  assert.equal(await page.locator('.ep-card a:not([download]):not([data-answer-key]):not([data-answer-key-guide])').count(), 0);
   assert.deepEqual(await page.locator('.ep-card a[data-answer-key]').evaluateAll(links => links.map(link => link.href)),
-    g12WithKeys.map(paper => paper.answerKey.ta.url));
+    g12WithKeys.map(paper => answerKeyFor(paper, 'ta').url));
   assert.equal(await page.locator('.ep-card > :not(h2, .ep-card-actions)').count(), 0);
+  for (const [index, paper] of publicManifest.papers.entries()) {
+    await checkAnswerKey(page.locator('.ep-card').nth(index), paper, 'ta');
+  }
+  for (const session of ['2026-mar', '2025-jun-supp', '2024-jul-supp']) {
+    const paper = publicManifest.papers.find(row => row.id === `tn-dge-g12-${session}-maths`);
+    await page.goto(route(base, { lang: 'ta', paper: session }));
+    const details = page.locator('.ep-paper-detail');
+    await details.waitFor();
+    if (await details.getAttribute('open') === null) await details.locator('summary').click();
+    await checkAnswerKey(details, paper, 'ta');
+  }
   await page.goto(route(base, { lang: 'en' }));
   await page.locator('.ep-card').first().waitFor();
   assert.equal(await page.getByRole('link', { name: 'Resume last question' }).count(), 0);
@@ -207,6 +264,12 @@ async function checkPublic(base, browser) {
       await page.locator('.ep-card').first().waitFor();
       assert.equal(await page.locator('.discover-chapter, #epPathways').count(), 0);
       await fits(page, `chapters ${lang} ${width}`);
+      for (const id of ['tn-dge-g12-2026-mar-maths', 'tn-dge-g12-2024-jul-supp-maths', 'tn-dge-g12-2025-jun-supp-maths']) {
+        const index = publicManifest.papers.findIndex(paper => paper.id === id);
+        await checkAnswerKey(page.locator('.ep-card').nth(index), publicManifest.papers[index], lang);
+      }
+      await page.addStyleTag({ content: 'html { font-size: 200% !important; }' });
+      await fits(page, `answer-key cards ${lang} ${width} at 200%`);
       await page.goto(route(base, { lang, question: 'tn-dge-g12-2026-mar-maths-q41-a' }));
       await page.locator('#epSolution .katex').first().waitFor();
       await fits(page, `matrix ${lang} ${width}`);

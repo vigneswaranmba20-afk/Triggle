@@ -340,21 +340,41 @@ function saveGrade12Progress() {
 function answerKeyEntry(paper) {
   const keys = paper?.answerKey;
   if (!keys || typeof keys !== 'object') return null;
-  const entry = keys[lang] || keys.en || keys.ta;
+  const medium = [lang, 'en', 'ta'].find(key => keys[key]);
+  const entry = keys[medium];
   if (!entry || typeof entry.url !== 'string' || !/^https:\/\//.test(entry.url) || !entry.publisher) return null;
-  return entry;
+  return { ...entry, medium: entry.medium || medium };
 }
 
 function answerKeyLink(paper, compact = false) {
   const entry = answerKeyEntry(paper);
   if (!entry) return null;
-  const meta = entry.official ? `${t.officialKey} · ${entry.publisher}` : entry.publisher;
+  const mirror = entry.sourceType === 'public-mirror';
+  const meta = mirror ? `${entry.publisher} · ${t.keyMirror}`
+    : entry.official ? `${t.officialKey} · ${entry.publisher}` : entry.publisher;
+  const label = entry.medium !== lang ? `${t.answerKey} · ${t.keyLanguages[entry.medium]}` : t.answerKey;
   const action = external('', entry.url, compact ? 'ep-card-action ep-card-key' : 'ep-text-link ep-detail-key');
   action.dataset.answerKey = '';
-  if (entry.official) action.dataset.answerKeyOfficial = 'true';
-  action.append(el('span', t.answerKey, 'ep-card-key-label'), el('span', meta, 'ep-card-key-meta'));
-  action.setAttribute('aria-label', `${t.answerKey} (${meta}) · ${paperLabel(paper)} (${t.newTab})`);
+  if (entry.official && !mirror) action.dataset.answerKeyOfficial = 'true';
+  action.append(el('span', label, 'ep-card-key-label'), el('span', meta, 'ep-card-key-meta'));
+  action.setAttribute('aria-label', `${label} (${meta}) · ${paperLabel(paper)} (${t.newTab})`);
+  if (entry.numberingGuide) action.setAttribute('aria-describedby', `key-note-${paper.id}-${compact ? 'card' : 'detail'}`);
   return action;
+}
+
+function answerKeyGuide(paper, compact = false) {
+  const guide = answerKeyEntry(paper)?.numberingGuide;
+  if (!guide || !guide.independent || !/^\.\/guides\/[a-z0-9-]+\.pdf$/.test(guide.url)) return null;
+  const box = el('div', null, 'ep-key-help');
+  const action = external('', guide.url, compact ? 'ep-card-action ep-card-key' : 'ep-text-link ep-detail-key');
+  action.dataset.answerKeyGuide = '';
+  action.append(el('span', t.keyNumberingGuide, 'ep-card-key-label'), el('span', t.keyIndependent, 'ep-card-key-meta'));
+  action.setAttribute('aria-label', `${t.keyNumberingGuide} · ${t.keyIndependent} (${t.newTab})`);
+  const note = el('p', guide.note[lang] || guide.note.en, 'ep-key-note');
+  note.id = `key-note-${paper.id}-${compact ? 'card' : 'detail'}`;
+  note.dataset.answerKeyNote = '';
+  box.append(action, note);
+  return box;
 }
 
 function paperCard(paper) {
@@ -377,6 +397,8 @@ function paperCard(paper) {
   actions.append(download);
   const keyLink = answerKeyLink(paper, true);
   if (keyLink) actions.append(keyLink);
+  const guide = answerKeyGuide(paper, true);
+  if (guide) actions.append(guide);
   card.append(heading, actions);
   return card;
 }
@@ -478,6 +500,8 @@ function paperPage(paper) {
   detailActions.append(pdfLink(paper));
   const detailKey = answerKeyLink(paper);
   if (detailKey) detailActions.append(detailKey);
+  const detailGuide = answerKeyGuide(paper);
+  if (detailGuide) detailActions.append(detailGuide);
   header.append(el('p', t.mathsPages(pdf.pages(paper))), detailActions);
   if (grade12) {
     header.append(el('p', t.g12.online, 'ep-muted'), el('p', t.save, 'ep-download-help'));

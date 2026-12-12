@@ -77,14 +77,36 @@ function validateManifest(manifestPath, baseDir, expectedGrade, expectedYears) {
     if (expectedGrade === 10) assert.equal(p.legacyPdfName, pdfLinks.filename(p));
 
     if (p.answerKey) {
-      for (const medium of ['en', 'ta']) {
-        const entry = p.answerKey[medium];
+      const media = Object.keys(p.answerKey);
+      assert(media.length > 0 && media.every(medium => ['en', 'ta'].includes(medium)),
+        `Answer keys must contain one or both supported media on ${p.id}`);
+      for (const [medium, entry] of Object.entries(p.answerKey)) {
         assert(entry && typeof entry === 'object', `Missing ${medium} answerKey on ${p.id}`);
         assert.match(entry.url, /^https:\/\/(?:padasalai\.info\/.+\.pdf|drive\.google\.com\/uc\?export=download&id=[A-Za-z0-9_-]+)$/,
           `Direct PDF URL required for ${p.id} (${medium})`);
         assert.equal(typeof entry.official, 'boolean', `Boolean official flag required for ${p.id} (${medium})`);
         assert(typeof entry.publisher === 'string' && entry.publisher.trim().length > 0, `Publisher required for ${p.id} (${medium})`);
         assert.match(entry.verifiedAt, /^20\d{2}-\d{2}-\d{2}$/, `ISO verifiedAt date required for ${p.id} (${medium})`);
+        if (entry.medium !== undefined || media.length < 2 || entry.sourceType === 'public-mirror') {
+          assert.equal(entry.medium, medium, `Explicit matching medium required for ${p.id} (${medium})`);
+        }
+        if (entry.sourceType === 'public-mirror') {
+          assert.match(entry.sourceUrl, /^https:\/\/[^\s]+$/, `Public mirror source page required for ${p.id} (${medium})`);
+          assert.match(entry.sha256, /^[a-f0-9]{64}$/, `Retrieved PDF checksum required for ${p.id} (${medium})`);
+          assert(Number.isInteger(entry.pageCount) && entry.pageCount > 0, `PDF page count required for ${p.id} (${medium})`);
+        }
+        if (entry.numberingGuide) {
+          const guide = entry.numberingGuide;
+          assert.match(guide.url, /^\.\/guides\/[a-z0-9-]+\.pdf$/, `Local guide PDF required for ${p.id} (${medium})`);
+          assert.equal(guide.independent, true, `Numbering guide must be marked independent for ${p.id} (${medium})`);
+          assert(['en', 'ta'].includes(guide.language), `Guide language required for ${p.id} (${medium})`);
+          assert(typeof guide.booklet === 'string' && guide.booklet.trim(), `Guide booklet required for ${p.id} (${medium})`);
+          assert(typeof guide.note?.en === 'string' && guide.note.en.trim(), `English numbering note required for ${p.id} (${medium})`);
+          assert(/[\u0b80-\u0bff]/u.test(guide.note?.ta || ''), `Tamil numbering note required for ${p.id} (${medium})`);
+          const guidePath = path.resolve(G10_DIR, guide.url);
+          assert(fs.existsSync(guidePath), `Missing public guide PDF: ${guidePath}`);
+          assert.equal(fs.readFileSync(guidePath).subarray(0, 5).toString('ascii'), '%PDF-', `Invalid guide PDF for ${p.id} (${medium})`);
+        }
       }
     }
 
@@ -107,6 +129,18 @@ const publicG12 = JSON.parse(fs.readFileSync(path.join(G10_DIR, 'g12/manifest.js
 assert.deepEqual(publicG12.papers.map(p => p.id), g12.papers.map(p => p.id));
 assert.deepEqual(publicG12.papers.map(p => p.answerKey || null), g12.papers.map(p => p.answerKey || null),
   'Public and development Grade 12 answerKey metadata must match');
+const recoveredMarch = publicG12.papers.find(p => p.id === 'tn-dge-g12-2026-mar-maths');
+assert.deepEqual(Object.keys(recoveredMarch.answerKey).sort(), ['en', 'ta']);
+for (const medium of ['en', 'ta']) {
+  assert.equal(recoveredMarch.answerKey[medium].sourceType, 'public-mirror');
+  assert.equal(recoveredMarch.answerKey[medium].numberingGuide.booklet, 'M');
+  assert.equal(recoveredMarch.answerKey[medium].numberingGuide.url, './guides/g12-2026-mar-booklet-m.pdf');
+}
+const recoveredJuly = publicG12.papers.find(p => p.id === 'tn-dge-g12-2024-jul-supp-maths');
+assert.deepEqual(Object.keys(recoveredJuly.answerKey), ['ta'], 'July 2024 must not invent an English-medium key');
+assert.equal(recoveredJuly.answerKey.ta.sourceType, 'public-mirror');
+assert.equal(publicG12.papers.find(p => p.id === 'tn-dge-g12-2025-jun-supp-maths').answerKey, undefined,
+  'June 2025 must not expose an unverified answer key');
 for (const paper of publicG12.papers) {
   validatePdf(paper, G10_DIR);
   const session = `${paper.year}-${paper.session.code.toLowerCase()}`;
