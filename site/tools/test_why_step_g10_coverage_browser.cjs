@@ -60,7 +60,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    await page.setViewportSize({width,height:844});
    for(const id of samples){
     await page.goto(route(id),{waitUntil:'domcontentloaded'});
-    await page.locator('.vp-toggle [data-mode=detailed]').click();
+    if(!id.includes('-practice-')) await page.locator('.vp-toggle [data-mode=detailed]').click();
     const control=page.locator('#stepsList details.why-step-g10');
     assert.ok(await control.count()>0,'Every sampled Grade 10 question has a Why: '+id);
     await control.first().locator('summary').click();

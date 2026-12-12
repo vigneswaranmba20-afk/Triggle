@@ -110,7 +110,10 @@ async function main() {
     assert.equal(await home.locator('.home-exam-section, a[href*="exam-papers"]').count(), 0);
   }
   async function openSidebar(page) {
-    if (await page.locator('#sidebar').evaluate(el => el.inert)) await page.locator('#browseBtn').click();
+    if (await page.locator('#sidebar').evaluate(el => el.inert)) {
+      if (await page.locator('body.zen-reader').count()) await page.locator('#questionPicker').click();
+      await page.locator('#browseBtn').click();
+    }
   }
   async function selectChapter(page, id) {
     // Direct chapter taps now intentionally begin Exercise N.1.
@@ -143,7 +146,7 @@ async function main() {
         await nav.waitFor({state:'visible'});
         assert.equal(await page.locator('#allChaptersButton').isVisible(),false,'Chapter return is no longer duplicated in footer');
         assert.equal(await nav.locator('button:visible').count(),2,'Only Previous and Next remain');
-        assert.equal(await nav.evaluate(el=>getComputedStyle(el).position),'fixed','Small footer remains accessible');
+        assert.equal(await nav.evaluate(el=>getComputedStyle(el).position),'static','Bottom navigation follows the solution');
         assert.equal(await page.locator('.class-dock').isVisible(),false,'No redundant floating grade switcher');
         const prior=await page.evaluate(()=>document.documentElement.scrollHeight);
         assert.ok(prior>900,'Long question needs document scroll');
@@ -194,7 +197,7 @@ async function main() {
       assert.equal(await desktop.locator('body').evaluate(el=>el.classList.contains('textbook-reader')),true);
       assert.equal(await desktop.locator('#focusNavToggle').isVisible(),false);
       assert.notEqual(await desktop.locator('#questionNavDock').evaluate(el=>getComputedStyle(el).position),'fixed');
-      assert.ok((await desktop.locator('#questionNavDock button:visible').evaluateAll(nodes=>nodes.map(x=>parseFloat(getComputedStyle(x).fontSize)))).every(x=>Math.abs(x-16)<.25));
+      assert.ok((await desktop.locator('#questionNavDock button:visible').evaluateAll(nodes=>nodes.map(x=>parseFloat(getComputedStyle(x).fontSize)))).every(x=>Math.abs(x-.84*16)<.01));
     });
     for(const width of [320,390,1280]){
       await check('Home, class directory, chapter jump, browser Back and Tamil at '+width+'px', async()=>{
@@ -1234,7 +1237,7 @@ async function main() {
         });
         assert.ok(props.width<=props.screen+1);
         if(width<=800){
-          assert.equal(props.pos,'fixed','Compact mobile dock uses one row');
+          assert.equal(props.pos,'static','Compact mobile navigation stays in document flow');
           assert.equal(props.steps,'visible','Solution is part of the page flow');
           assert.equal(await page.locator('#crumb .crumb-link:visible').count(),3,'Class, chapter and exercise are visible on phones');
         }

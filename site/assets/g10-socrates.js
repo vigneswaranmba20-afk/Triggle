@@ -127,13 +127,19 @@
           if (!head.childElementCount) {
             const reason = row.querySelector('.step-reason');
             const title = node('h3', (stageIndex + 1) + '. ');
-            if (stage.title) title.append(stage.title[lang]);
+            if (record.unmarked) {
+              // The legacy reason can contain structured math. Keep it once
+              // inside its source row for notation, narration and hints.
+              title.className = 'unmarked-heading';
+              reason.before(title);
+              title.append(reason);
+            } else if (stage.title) title.append(stage.title[lang]);
             else {
               title.append(...Array.from(reason.childNodes, child => child.cloneNode(true)));
               if (reason.lang) title.lang = reason.lang;
               reason.hidden = true;
             }
-            head.append(title);
+            if (!record.unmarked) head.append(title);
           }
           working.append(row);
         });
@@ -142,7 +148,7 @@
           mark.dataset.marks = String(stage.marks);
           head.append(mark);
         }
-        section.append(head);
+        if (head.childElementCount) section.append(head);
         if(exam && grade===9 && stage.parts) {
           const labels={mode:'முகடு',mean:'சராசரி',median:'இடைநிலை'};
           section.append(node('div',stage.parts.map(p=>

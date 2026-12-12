@@ -31,12 +31,12 @@
 .zen-reader.drawer-open #sidebar {display:flex!important;position:fixed!important;inset:0 auto 0 0!important;z-index:100!important;width:min(90%,380px)!important}
 .zen-reader.drawer-open #closeSidebar {display:inline-flex!important}
 .zen-reader .appbar {
-  display:flex!important;position:sticky!important;top:0!important;
+  display:flex!important;flex-wrap:wrap!important;position:sticky!important;top:0!important;
   padding:.38rem max(14px,calc(50% - 410px))!important;gap:.35rem!important;
   background:white!important;height:auto!important;min-height:0!important;
   border-bottom:1px solid var(--bond-border)!important;box-shadow:none!important;
 }
-.zen-reader .brand-mobile {display:flex!important;flex:1!important;min-width:0!important;align-items:center!important;gap:.45rem!important}
+.zen-reader .brand-mobile {display:flex!important;flex:1 0 8rem!important;min-width:0!important;align-items:center!important;gap:.45rem!important}
 .zen-reader .brand-mobile img {width:34px!important;height:34px!important}
 .zen-reader .brand-mobile b {display:block!important;font:750 clamp(.84rem,3.5vw,1.02rem)/1.35 system-ui!important;letter-spacing:-.015em!important;color:var(--text-primary)!important;white-space:normal!important;overflow-wrap:anywhere!important}
 .zen-reader .appbar-actions {gap:.35rem!important}
@@ -70,30 +70,31 @@
 .zen-reader #itemPosition {font-size:.75rem!important;font-weight:400!important;color:var(--text-secondary)!important}
 .zen-reader :is(#questionTopNav,#questionNavDock) {
   position:static!important;display:flex!important;flex:1 0 100%!important;width:100%!important;
-  align-items:center!important;justify-content:space-between!important;gap:.45rem!important;
+  align-items:center!important;justify-content:space-between!important;flex-wrap:wrap!important;gap:.45rem!important;
   background:none!important;padding:0!important;margin:0 0 .5rem!important;
   border:0!important;box-shadow:none!important;transform:none!important;height:auto!important;
 }
 .zen-reader #questionNavDock {margin:1rem 0!important}
 .zen-reader .page-button {
-  display:inline-flex!important;width:auto!important;min-width:0!important;flex:0 1 auto!important;
+  display:inline-flex!important;width:auto!important;max-width:100%!important;min-width:min-content!important;flex:0 1 auto!important;
   min-height:48px!important;height:auto!important;padding:.52rem .82rem!important;
   border-radius:10px!important;border:1px solid var(--bond-border)!important;box-shadow:none!important;
   color:var(--text-navigation)!important;background:white!important;font-size:.84rem!important;font-weight:740!important;line-height:1.4!important;
 }
-.zen-reader .page-button.next {background:var(--text-primary)!important;color:white!important;border-color:var(--text-primary)!important}
+.zen-reader .page-button span {white-space:normal!important;overflow-wrap:anywhere!important;min-width:0!important}
+.zen-reader .page-button.next {margin-inline-start:auto!important;background:var(--text-primary)!important;color:white!important;border-color:var(--text-primary)!important}
 .zen-reader .page-button svg {width:1em!important;height:1em!important}
 .zen-reader #questionText,.zen-reader .vp-exam-heading,.zen-reader .final-answer-step {
   background:white!important;border:1px solid var(--bond-border)!important;border-radius:14px!important;
   padding:var(--inset)!important;margin:0!important;box-shadow:none!important;min-width:0!important;
 }
-.zen-reader :is(#lessonCard, #questionText, #stepsRegion, button, summary, [tabindex]) {scroll-margin-block-start:5rem!important}
+.zen-reader :is(#lessonCard, #questionText, #stepsRegion, button, summary, [tabindex]) {scroll-margin-block-start:76px!important}
 .zen-reader #inlineFigure:not([hidden]) {background:white!important;border:1px solid var(--bond-border)!important;border-radius:14px!important;margin:.48rem auto!important}
 .zen-reader #questionText {border-inline-start:3px solid #b79253!important;color:var(--text-primary)!important;font-size:var(--copy)!important;line-height:var(--leading)!important;font-weight:550!important;letter-spacing:normal!important}
-.zen-reader .ver-question-tools {margin:.4rem 0!important;padding:0!important;background:none!important;min-height:0!important}
+.zen-reader .ver-question-tools {position:relative!important;display:flex!important;height:auto!important;flex-wrap:wrap!important;align-items:center!important;margin:.4rem 0!important;padding:0!important;background:none!important;min-height:0!important}
 .zen-reader .ver-question-tools:not(:has(button:not([hidden]):not(#quickSolutionAction))) {margin:0!important;height:0!important}
 /* Retain the keyboard shortcut to the solution without a second visible CTA. */
-.zen-reader #quickSolutionAction:not(:focus) {position:absolute!important;clip-path:inset(50%)!important;pointer-events:none!important}
+.zen-reader #quickSolutionAction:not(:focus) {position:absolute!important;left:0!important;clip-path:inset(50%)!important;pointer-events:none!important}
 .zen-reader #quickSolutionAction:focus {position:relative!important;z-index:1!important;background:white!important}
 .zen-reader :is(#stepsRegion,#quickSteps,#stepsList) {
   display:block!important;padding:0!important;margin:0!important;background:none!important;
@@ -119,6 +120,8 @@
 .zen-reader .vp-mark {flex:none!important;max-width:42%!important;white-space:normal!important;overflow-wrap:anywhere!important}
 .zen-reader .vp-stage :is(.step-reason,p:not(.why-step-panel p)) {font-size:var(--copy)!important;font-weight:400!important;line-height:var(--leading)!important;color:var(--text-explanation)!important}
 .zen-reader .vp-stage .worked-step {margin:.55rem 0!important;padding:0!important;border:0!important}
+.zen-reader .vp-stage .unmarked-heading {margin:0!important}
+.zen-reader .vp-stage .unmarked-heading .step-reason {display:inline!important;font:inherit!important;color:inherit!important}
 .zen-reader .vp-stage .step-equation {font-size:clamp(.94rem,3.9vw,1.13rem)!important}
 .zen-reader .final-answer-step {margin:.48rem 0!important;background:#eff8f4!important;border:1px solid #bedfd2!important;border-inline-start-width:3px!important;grid-template-columns:1.22rem minmax(0,1fr)!important;gap:.4rem!important}
 .zen-reader .final-answer-step .step-circle {font:750 .85rem/1 system-ui!important;min-height:0!important;padding:0!important;align-self:start!important;display:grid!important;place-items:center!important;width:1.22rem!important;height:1.22rem!important;border-radius:50%!important;background:var(--text-correct)!important;color:white!important}
