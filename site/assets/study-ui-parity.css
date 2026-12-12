@@ -378,8 +378,14 @@ body.textbook-reader #lessonCard .math-answer {
 /* The bottom Next button is in #questionNavDock, outside #lessonCard.
  * Apply the same Grade 12-inspired forest accent to both navigation positions. */
 body.textbook-reader #lessonCard .page-button.next,
-body.textbook-reader #questionNavDock .page-button.next {
+body.textbook-reader #questionNavDock .page-button.next:not(:disabled),
+body.ver-glyph.textbook-reader #questionNavDock .page-button.next:not(:disabled) {
   background:var(--zen-forest);color:#fff;border-color:var(--zen-forest);
+}
+/* ver-glyph.css uses a highly specific dock rule; match it without !important.
+ * Keep disabled buttons in their existing neutral state. */
+body.ver-glyph.textbook-reader #questionNavDock .page-button.next:hover:not(:disabled) {
+  background:#294631;border-color:#294631;
 }
 body.textbook-reader #lessonCard .figure-button {
   border-color:var(--zen-border);background:#fff;color:var(--zen-wine);
