@@ -1,19 +1,19 @@
 ﻿grade,chapter,type,number,en_pdf_pages,ta_pdf_pages,header_check,statement_comparison,review_subject,scope,topic_id,candidate_record,en_printed_by_offset,en_volume,ta_printed_by_offset,ta_volume
-9,4,corollary,1,161,173,paired labels,unresolved,Area of triangles between parallels,check entire topic for coverage or omission,g9-ch4-section-4.3,,155,,167,
+9,4,corollary,1,161,173,paired labels,see chapter summary comparison in revision-audit.json,Area of triangles between parallels,check candidate record and its conditions,g9-ch4-section-4.3,g9-ch4-section-4.3-triangle-area,155,,167,
 9,4,corollary,2,161,173,paired labels,unresolved,Rectangle and parallelogram areas,check entire topic for coverage or omission,g9-ch4-section-4.3,,155,,167,
 9,4,theorem,1,159,170,paired labels,see scope in revision-audit.json,Opposite sides of a parallelogram,check candidate record and its conditions,g9-ch4-section-4.3,g9-ch4-section-4.3-opposite-sides,153,,164,
 9,4,theorem,2,159,171,paired labels,see scope in revision-audit.json,Congruence along a diagonal,check candidate record and its conditions,g9-ch4-section-4.3,g9-ch4-section-4.3-diagonal,153,,165,
 9,4,theorem,3,160,171,paired labels,see scope in revision-audit.json,Opposite angles of a parallelogram,check candidate record and its conditions,g9-ch4-section-4.3,g9-ch4-section-4.3-opposite-angles,154,,165,
 9,4,theorem,4,160,172,paired labels,see scope in revision-audit.json,Diagonals bisect one another,check candidate record and its conditions,g9-ch4-section-4.3,g9-ch4-section-4.3-midpoint,154,,166,
 9,4,theorem,5,161,173,paired labels,see scope in revision-audit.json,Equal-area parallelograms,check candidate record and its conditions,g9-ch4-section-4.3,g9-ch4-section-4.3-equal-areas,155,,167,
-9,4,theorem,6,168,180,paired labels,unresolved,Unique circumcircle,check entire topic for coverage or omission,g9-ch4-section-4.4,,162,,174,
+9,4,theorem,6,168,180,paired labels,see chapter summary comparison in revision-audit.json,Unique circumcircle,check candidate record and its conditions,g9-ch4-section-4.4,g9-ch4-section-4.4-circumcircle,162,,174,
 9,4,theorem,7,169,180 180,multiple occurrences,see scope in revision-audit.json,Perpendicular bisects chord,check candidate record and its conditions,g9-ch4-section-4.5,g9-ch4-section-4.5-r1,163,,174 174,
-9,4,theorem,8,170,182 183,multiple occurrences,unresolved,Central angles of equal chords,check entire topic for coverage or omission,g9-ch4-section-4.5,,164,,176 177,
-9,4,theorem,9,171,183 183 183,multiple occurrences,unresolved,Distances of equal chords,check candidate record and its conditions,g9-ch4-section-4.5,g9-ch4-section-4.5-r1,165,,177 177 177,
-9,4,theorem,10,173,184,paired labels,unresolved,Central and inscribed angles,check candidate record and its conditions,g9-ch4-section-4.5,g9-ch4-section-4.5-r1,167,,178,
-9,4,theorem,11,175,186,paired labels,unresolved,Angles in the same segment,check entire topic for coverage or omission,g9-ch4-section-4.5,,169,,180,
+9,4,theorem,8,170,182 183,multiple occurrences,see chapter summary comparison in revision-audit.json,Central angles of equal chords,check candidate record and its conditions,g9-ch4-section-4.5,g9-ch4-section-4.5-central,164,,176 177,
+9,4,theorem,9,171,183 183 183,multiple occurrences,see chapter summary comparison in revision-audit.json,Distances of equal chords,check candidate record and its conditions,g9-ch4-section-4.5,g9-ch4-section-4.5-distance,165,,177 177 177,
+9,4,theorem,10,173,184,paired labels,see chapter summary comparison in revision-audit.json,Central and inscribed angles,check candidate record and its conditions,g9-ch4-section-4.5,g9-ch4-section-4.5-arc,167,,178,
+9,4,theorem,11,175,186,paired labels,see chapter summary comparison in revision-audit.json,Angles in the same segment,check candidate record and its conditions,g9-ch4-section-4.5,g9-ch4-section-4.5-segment,169,,180,
 9,4,theorem,12,177,188 188,multiple occurrences,see scope in revision-audit.json,Opposite angles of a cyclic quadrilateral,check candidate record and its conditions,g9-ch4-section-4.6,g9-ch4-section-4.6-r1,171,,182 182,
-9,4,theorem,13,178,189,paired labels,unresolved,Exterior angle of a cyclic quadrilateral,check entire topic for coverage or omission,g9-ch4-section-4.6,,172,,183,
+9,4,theorem,13,178,189,paired labels,see chapter summary comparison in revision-audit.json,Exterior angle of a cyclic quadrilateral,check candidate record and its conditions,g9-ch4-section-4.6,g9-ch4-section-4.6-outside,172,,183,
 10,2,theorem,1,43,44,paired labels,unresolved,Division with remainder,check candidate record and its conditions,g10-ch2-division,g10-ch2-division-r1,37,,38,
 10,2,theorem,2,45,46,paired labels,unresolved,Common divisors from a remainder,check candidate record and its conditions,g10-ch2-gcd,g10-ch2-gcd-r1,39,,40,
 10,2,theorem,3,47,48,paired labels,see scope in revision-audit.json,Subtraction in the Euclidean algorithm,check candidate record and its conditions,g10-ch2-gcd,g10-ch2-gcd-subtract,41,,42,
@@ -188,7 +188,7 @@
 12,11,theorem,11.3,208,220,paired labels,unresolved,Mean of a transformed random variable,check entire topic for coverage or omission,g12-ch11-expectation-and-variance,,204,2,216,2
 12,12,definition,12.1,230,243,paired labels,unresolved,Binary operation,check candidate record and its conditions,g12-ch12-binary-operations-and-modular-arithmetic,g12-ch12-binary-operations-and-modular-arithmetic-r1,226,2,239,2
 12,12,definition,12.2,230,243,paired labels,unresolved,Algebraic structure,check entire topic for coverage or omission,g12-ch12-binary-operations-and-modular-arithmetic,,226,2,239,2
-12,12,definition,12.3,235,249,paired labels,unresolved,Boolean matrix,check entire topic for coverage or omission,g12-ch12-binary-operations-and-modular-arithmetic,,231,2,245,2
+12,12,definition,12.3,235,249,paired labels,see chapter summary comparison in revision-audit.json,Boolean matrix,check candidate record and its conditions,g12-ch12-binary-operations-and-modular-arithmetic,g12-ch12-binary-operations-and-modular-arithmetic-boolean,231,2,245,2
 12,12,definition,12.4,235,250,paired labels,unresolved,Join,check candidate record and its conditions,g12-ch12-binary-operations-and-modular-arithmetic,g12-ch12-binary-operations-and-modular-arithmetic-r3,231,2,246,2
 12,12,definition,12.5,236,250,paired labels,unresolved,Meet,check candidate record and its conditions,g12-ch12-binary-operations-and-modular-arithmetic,g12-ch12-binary-operations-and-modular-arithmetic-r4,232,2,246,2
 12,12,definition,12.6,237,252,paired labels,unresolved,Modular operations,check entire topic for coverage or omission,g12-ch12-binary-operations-and-modular-arithmetic,,233,2,248,2
@@ -201,10 +201,10 @@
 12,12,definition,12.13,244,259,paired labels,unresolved,Conditional,check candidate record and its conditions,g12-ch12-truth-tables-and-equivalence,g12-ch12-truth-tables-and-equivalence-r1,240,2,255,2
 12,12,definition,12.14,245,261,paired labels,unresolved,Biconditional,check candidate record and its conditions,g12-ch12-truth-tables-and-equivalence,g12-ch12-truth-tables-and-equivalence-r2,241,2,257,2
 12,12,definition,12.15,245,261,paired labels,unresolved,Exclusive or,check entire topic for coverage or omission,g12-ch12-truth-tables-and-equivalence,,241,2,257,2
-12,12,definition,12.16,246,262,paired labels,unresolved,Tautology,check entire topic for coverage or omission,g12-ch12-truth-tables-and-equivalence,,242,2,258,2
-12,12,definition,12.17,246,262,paired labels,unresolved,Contradiction,check entire topic for coverage or omission,g12-ch12-truth-tables-and-equivalence,,242,2,258,2
-12,12,definition,12.18,246,262,paired labels,unresolved,Contingency,check entire topic for coverage or omission,g12-ch12-truth-tables-and-equivalence,,242,2,258,2
+12,12,definition,12.16,246,262,paired labels,see chapter summary comparison in revision-audit.json,Tautology,check candidate record and its conditions,g12-ch12-truth-tables-and-equivalence,g12-ch12-truth-tables-and-equivalence-classify,242,2,258,2
+12,12,definition,12.17,246,262,paired labels,see chapter summary comparison in revision-audit.json,Contradiction,check candidate record and its conditions,g12-ch12-truth-tables-and-equivalence,g12-ch12-truth-tables-and-equivalence-classify,242,2,258,2
+12,12,definition,12.18,246,262,paired labels,see chapter summary comparison in revision-audit.json,Contingency,check candidate record and its conditions,g12-ch12-truth-tables-and-equivalence,g12-ch12-truth-tables-and-equivalence-classify,242,2,258,2
 12,12,definition,12.19,247,263,paired labels,unresolved,Duality,check entire topic for coverage or omission,g12-ch12-truth-tables-and-equivalence,,243,2,259,2
-12,12,definition,12.20,248,264,paired labels,unresolved,Logical equivalence,check entire topic for coverage or omission,g12-ch12-truth-tables-and-equivalence,,244,2,260,2
+12,12,definition,12.20,248,264,paired labels,see chapter summary comparison in revision-audit.json,Logical equivalence,check candidate record and its conditions,g12-ch12-truth-tables-and-equivalence,g12-ch12-truth-tables-and-equivalence-classify,244,2,260,2
 12,12,theorem,12.1,232,246 246,multiple occurrences,see scope in revision-audit.json,Uniqueness of identity,check candidate record and its conditions,g12-ch12-binary-operations-and-modular-arithmetic,g12-ch12-binary-operations-and-modular-arithmetic-unique-unit,228,2,242 242,2
 12,12,theorem,12.2,232,246,paired labels,see scope in revision-audit.json,Uniqueness of inverse with associativity,check candidate record and its conditions,g12-ch12-binary-operations-and-modular-arithmetic,g12-ch12-binary-operations-and-modular-arithmetic-unique-inverse,228,2,242,2

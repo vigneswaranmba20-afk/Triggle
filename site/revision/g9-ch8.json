@@ -66,6 +66,21 @@
       "conditions": null,
       "verification": "review-pending",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "interval",
+          "type": "formula",
+          "title": {
+            "en": "Class boundaries",
+            "ta": "வகுப்பு எல்லைகள்"
+          },
+          "tex": "x=\\frac{L+U}{2},\\qquad c=U-L",
+          "text": {
+            "en": "Use continuous classes. L and U are the lower and upper boundaries. Their midpoint x represents the class and c is its width.",
+            "ta": "தொடர் வகுப்பின் கீழ் எல்லை L, மேல் எல்லை U. வகுப்பைக் குறிக்கும் நடுப்புள்ளி x. வகுப்பு இடைவெளியின் அளவு c."
+          }
+        }
+      ],
       "application": {
         "answer": 9,
         "stem": {
@@ -168,6 +183,19 @@
             "en": "Choose a convenient origin a. Require a positive total frequency.",
             "ta": "வசதியான a ஐத் தேர்ந்தெடுக்கவும். மொத்த நிகழ்வெண் மிகையாக இருக்க வேண்டும்."
           }
+        },
+        {
+          "id": "step",
+          "type": "formula",
+          "title": {
+            "en": "Step-deviation mean",
+            "ta": "படிவிலக்க முறையில் கூட்டுச்சராசரி"
+          },
+          "tex": "d_i=\\frac{x_i-A}{c},\\quad \\bar x=A+c\\frac{\\sum f_id_i}{\\sum f_i}",
+          "text": {
+            "en": "For equal width c > 0, use midpoint xᵢ, frequency fᵢ and assumed mean A. The total frequency must be positive.",
+            "ta": "சம அகலம் c > 0 எனில் வகுப்பு நடுப்புள்ளி xᵢ, நிகழ்வெண் fᵢ, உத்தேச சராசரி A ஆகியவற்றைப் பயன்படுத்துக. மொத்த நிகழ்வெண் நேர்மமாக இருக்க வேண்டும்."
+          }
         }
       ],
       "application": {
@@ -217,6 +245,21 @@
       },
       "verification": "review-pending",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "grouped",
+          "type": "formula",
+          "title": {
+            "en": "Median of grouped data",
+            "ta": "வகைப்படுத்தப்பட்ட தரவுகளின் இடைநிலை"
+          },
+          "tex": "M=L+c\\frac{N/2-F}{f}",
+          "text": {
+            "en": "For N observations, use the first class whose cumulative frequency reaches or exceeds half the total. L is its lower boundary, c its width, f its positive frequency and F the cumulative count before it. Interpolate uniformly within the class.",
+            "ta": "மொத்தம் N மதிப்புகள் எனில் குவிவு நிகழ்வெண் மொத்தத்தின் பாதியை அடையும் அல்லது தாண்டும் முதல் வகுப்பைத் தேர்க. அதன் கீழ் எல்லை L, அகலம் c, நேர்ம நிகழ்வெண் f. அதற்கு முன் உள்ள குவிவு நிகழ்வெண் F. வகுப்பினுள் சீரான பரவலைக் கொண்டு மதிப்பிடுக."
+          }
+        }
+      ],
       "application": {
         "answer": 5,
         "trap": 6,
@@ -263,6 +306,21 @@
       "conditions": null,
       "verification": "review-pending",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "grouped",
+          "type": "formula",
+          "title": {
+            "en": "Mode of grouped data",
+            "ta": "வகைப்படுத்தப்பட்ட தரவுகளின் முகடு"
+          },
+          "tex": "Z=L+c\\frac{f-f_1}{2f-f_1-f_2}",
+          "text": {
+            "en": "For equal class widths c, choose a unique interior peak with frequency f. L is its lower boundary. Use the frequencies immediately before and after it for f₁ and f₂. A flat peak needs separate treatment.",
+            "ta": "வகுப்புகளின் அகலம் c சமமாக இருக்கட்டும். இருபுறமும் வகுப்புகள் உள்ள, ஒரே ஒரு மிக உயர்ந்த நிகழ்வெண் f கொண்ட வகுப்பின் கீழ் எல்லை L. முந்தைய, அடுத்த வகுப்புகளின் நிகழ்வெண்கள் முறையே f₁, f₂. உச்சியில் சம நிகழ்வெண்கள் இருந்தால் தனியே ஆராய்க."
+          }
+        }
+      ],
       "application": {
         "answer": 8,
         "stem": {

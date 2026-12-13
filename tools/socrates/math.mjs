@@ -215,3 +215,71 @@ assert.equal(product(1,2),0);
 assert.equal(product(2,1),0);
 assert.notEqual(product(product(1,1),2),product(1,product(1,2)));
 console.log('PASS 4950 subtraction cases, '+combinations+' congruence tuples, 144 parallelograms and nonassociative counterexample');
+
+// Cross-check the summary additions against independent finite computations.
+{
+ const series = require('../../site/revision/g10-ch2.json').topics.at(-1);
+ const stats = require('../../site/revision/g9-ch8.json').topics;
+ const rule = (list,topic,id)=>list.find(x=>x.id===topic).ideas.find(x=>x.id===id).tex;
+ assert.equal(rule(stats,'g9-stats-median','grouped'),String.raw`M=L+c\frac{N/2-F}{f}`);
+ assert.equal(rule(stats,'g9-stats-mode','grouped'),String.raw`Z=L+c\frac{f-f_1}{2f-f_1-f_2}`);
+ assert.equal(series.ideas.find(x=>x.id==='odds').tex,String.raw`\sum_{k=1}^n(2k-1)=n^2`);
+ for(let n=1;n<=100;n++){
+  const values=Array.from({length:n},(_,i)=>i+1);
+  assert.equal(sum(values.map(x=>2*x-1)),n*n);
+  const mean=sum(values)/n;
+  close(sqrt(sum(values.map(x=>(x-mean)**2))/n),sqrt((n*n-1)/12));
+ }
+ for(let a=1;a<=6;a++)for(let b=1;b<=6;b++)for(let f=Math.max(a,b)+1;f<=9;f++){
+  const N=a+f+b;
+  // Median bisects the area of the histogram. Modal interpolation is
+  // the meeting of opposite diagonals drawn from the two shoulder heights.
+  const median=10+10*(N/2-a)/f;
+  close(10*a+(median-10)*f,(20-median)*f+10*b);
+  const z=(f-a)/(2*f-a-b);
+  assert(z>0&&z<1);close(a+(f-a)*z,f+(b-f)*z);
+  const midpoints=[5,15,25],freq=[a,f,b];
+  const data=midpoints.flatMap((v,i)=>Array(freq[i]).fill(v));
+  close(sum(data)/N,15+10*sum(midpoints.map((m,i)=>freq[i]*(m-15)/10))/N);
+ }
+ for(let a=0;a<360;a+=5)for(let b=5;b<360;b+=5){
+  if(a===b||a===0)continue;
+  const angle=t=>t*PI/180;
+  const u=angle(a),v=angle(b);
+  // Endpoints at 0 and b, observer at a. Measure vectors from the observer.
+  const x=1-Math.cos(u),y=-Math.sin(u),s=Math.cos(v)-Math.cos(u),t=Math.sin(v)-Math.sin(u);
+  const inscribed=Math.atan2(abs(x*t-y*s),x*s+y*t);
+  close(2*inscribed,a<b?2*PI-v:v);
+  const chord=hypot(1-Math.cos(v),Math.sin(v));
+  close(sqrt(Math.max(0,1-(chord/2)**2)),hypot(1+Math.cos(v),Math.sin(v))/2);
+ }
+ for(const p of [true,false])for(const q of [true,false])for(const r of [true,false]){
+  assert.equal(p||!p,true);assert.equal(p&&!p,false);
+  assert.equal(p||p,p);assert.equal(p&&p,p);assert.equal(!!p,p);
+  assert.equal(p&&true,p);assert.equal(p||false,p);
+  assert.equal(p&&false,false);assert.equal(p||true,true);
+  assert.equal(p&&q,q&&p);assert.equal(p||q,q||p);
+  assert.equal((p&&q)&&r,p&&(q&&r));assert.equal((p||q)||r,p||(q||r));
+  assert.equal(p&&(q||r),(p&&q)||(p&&r));assert.equal(p||(q&&r),(p||q)&&(p||r));
+  assert.equal(p||(p&&q),p);assert.equal(p&&(p||q),p);
+ }
+ console.log('PASS grouped estimates, 100 odd sums and standard deviations, 4970 inscribed angles and 8 truth assignments');
+}
+
+// The CSV has four unquoted identifier fields before the quoted page lists
+// and prose. Only use this prefix to tie the extra evidence to a statement.
+{
+ const {readFileSync}=require('node:fs');
+ const support=readFileSync(new URL('../../docs/socrates/summary-support.csv',import.meta.url),'utf8').trimEnd().split(/\r?\n/).slice(1);
+ const distinctSupport=new Set();
+ for(const row of support){
+  const [grade,chapter,id,hash]=row.split(',',4);
+  const ch=audit.find(c=>c.grade===Number(grade)&&c.chapter===Number(chapter));
+  const record=ch?.entries.find(e=>e.id===id);
+  assert(record&&!record.comparison&&!distinctSupport.has(id),id);
+  assert.equal(reviewed[id].sha256,hash,id);
+  distinctSupport.add(id);
+ }
+ assert.equal(distinctSupport.size,163);
+ console.log('PASS summary evidence matches',distinctSupport.size,'additional statement fingerprints');
+}

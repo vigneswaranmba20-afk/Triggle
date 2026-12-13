@@ -208,6 +208,21 @@
       "conditions": null,
       "verification": "review-pending",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "initial",
+          "type": "formula",
+          "title": {
+            "en": "First n natural numbers",
+            "ta": "முதல் n இயல் எண்கள்"
+          },
+          "tex": "\\sigma=\\sqrt{\\frac{n^2-1}{12}}",
+          "text": {
+            "en": "Use the population standard deviation of 1 through n, each counted once. For n equal to one the spread is zero.",
+            "ta": "1 முதல் n வரை ஒவ்வோர் எண்ணையும் ஒருமுறை எடுத்துக் கொண்டு மொத்தத் தரவின் திட்டவிலக்கத்தைக் காண்க. ஒரே ஒரு மதிப்பு இருந்தால் திட்டவிலக்கம் பூச்சியம்."
+          }
+        }
+      ],
       "application": {
         "answer": 6,
         "stem": {
@@ -530,6 +545,21 @@
       "conditions": null,
       "verification": "review-pending",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "bounds",
+          "type": "rule",
+          "title": {
+            "en": "Sure and impossible events",
+            "ta": "உறுதியான நிகழ்ச்சியும் இயலாத நிகழ்ச்சியும்"
+          },
+          "tex": "P(S)=1,\\qquad P(\\varnothing)=0",
+          "text": {
+            "en": "Every outcome is in the sample space S. No outcome belongs to the empty event.",
+            "ta": "கூறுவெளி S இல் எல்லா விளைவுகளும் உள்ளன. வெற்று நிகழ்ச்சியில் எந்த விளைவும் இல்லை."
+          }
+        }
+      ],
       "application": {
         "answer": 80,
         "stem": {

@@ -8,16 +8,16 @@
 
 | Grade | Chapter revision routes tested / expected | Numbered sections mapped | Existing lesson routes integrated | New numerical applications | Linked or retained applications | Revision records |
 | --- | --- | --- | --- | --- | --- | --- |
-| 9 | 9 / 9 | 58 | 58 | 50 | 8 | 98 |
-| 10 | 8 / 8 | 56 | 97 | 97 | 0 | 114 |
-| 12 | 12 / 12 | 91 | 63 | 10 | 53 | 193 |
-| Total | 29 / 29 | 205 | 218 | 157 | 61 | 405 |
+| 9 | 9 / 9 | 58 | 58 | 50 | 8 | 109 |
+| 10 | 8 / 8 | 56 | 97 | 97 | 0 | 125 |
+| 12 | 12 / 12 | 91 | 63 | 10 | 53 | 201 |
+| Total | 29 / 29 | 205 | 218 | 157 | 61 | 435 |
 
 All three grade indexes passed English and Tamil navigation checks. All 218 inventoried routes have the shared learning architecture. Zero inventoried routes remain outside it. All 218 still carry a review flag for educational completeness. The number of missing microconcepts is undetermined.
 
 - [Lesson inventory](coverage.json) records stable routes, source modules, English and Tamil titles, existing teaching and check signals, applications, revision IDs and review status. Existing renderer fields are evidence of availability. A missing field does not prove a lesson lacks that material.
 - [Chapter audit](revision-audit.json) links the 2025 source hashes and opening pages to individual section candidates and chapter-specific uncertainties. There are 192 section numbers with native tags and 13 with supplemental cross-references. Ten of the latter are introductions. Matrix sections 1.3, 1.4 and 1.5 are linked to row operations, solution methods and consistency. Check the actual content before treating these mappings as complete.
-- The stored classification gives 303 formula records, 33 theorem records, 40 definition records, 26 rules and 3 tables. An aligned expression may contain several equations. **Zero records in any category carry full bilingual source and mathematical sign-off.** The 405 records passed link checks. Spot checks and bounded mathematical tests cover a subset of statements.
+- The stored classification gives 311 formula records, 40 theorem records, 47 definition records, 34 rules and 3 tables. An aligned expression may contain several equations. **Zero records in any category carry full bilingual source and mathematical sign-off.** The 435 records passed the registry link checks. Spot checks and bounded mathematical tests cover a subset of statements.
 - Runtime packs are emitted from the existing lesson sources plus original qualifications and summaries in [tools/socrates](../../tools/socrates). Revision and the lesson extension share these packs. The legacy renderers still own their original explanations and diagrams. No new official exercise transcriptions were introduced.
 
 ## What changed
@@ -97,7 +97,7 @@ Added 115 targeted wrong responses for a total of 157. Numerical checks require 
 
 ## Numbered theorem and definition review
 
-The [numbered review list](numbered-review.csv) locates 209 distinct grade, chapter, category and number combinations from the eight 2025 editions. It points to 91 candidate record links and 118 topics to inspect for omissions. A label can occur in a proof, a converse or more than one definition. Grade 12 Definition 7.8 occurs with two meanings on English Volume 2 PDF pages 38 and 44 and Tamil pages 39 and 45. Use both the page and the context. An item without a number does not appear in this list. The counts cannot establish how many additional records are needed.
+The [numbered review list](numbered-review.csv) locates 209 distinct grade, chapter, category and number combinations from the eight 2025 editions. 101 labels point to 87 distinct candidate records. The other 108 have topic links only. A label can occur in a proof, a converse or more than one definition. Grade 12 Definition 7.8 occurs with two meanings on English Volume 2 PDF pages 38 and 44 and Tamil pages 39 and 45. Use both the page and the context. An item without a number does not appear in this list. The counts cannot establish how many additional records are needed.
 
 Added 11 theorem entries. Grade 9 now separates five results about parallelograms. Grade 10 adds subtraction in the Euclidean algorithm, unique factorization and two congruence results. Grade 12 distinguishes uniqueness of a two-sided identity from uniqueness of an inverse. The proof of Theorem 12.2 regroups a product. The revision statement makes associativity explicit and the numerical suite includes a nonassociative counterexample.
 
@@ -109,9 +109,9 @@ Direct English and Tamil page comparisons first covered statements within 48 rec
 | 10 | 24 | 90 |
 | 12 | 76 | 117 |
 
-A further 77 comparisons bring the total to 125 records, including examples from every chapter. These cover statements within 81 formula, 25 theorem, 10 definition, 2 table and 7 rule records. **280 records lack item-specific comparisons.** All remain held for complete syllabus reconciliation and bilingual review. The mathematical test suite now includes 4,950 subtraction pairs, 36,300 congruence tuples and 144 parallelogram cases.
+A further 77 comparisons brought the subtotal to 125 records before the chapter-summary pass, including examples from every chapter. These cover statements within 81 formula, 25 theorem, 10 definition, 2 table and 7 rule records. At that point 280 records lacked item-specific comparisons. All remain held for complete syllabus reconciliation and bilingual review. The mathematical test suite now includes 4,950 subtraction pairs, 36,300 congruence tuples and 144 parallelogram cases.
 
-The [statement review](statement-review.json) identifies all 405 records by stable ID and a SHA-256 digest. For the 125 entries with source comparisons, see the reasoning under `comparison` in [the audit](revision-audit.json). For the other 280, the review contains a calculation, derivation, example or qualification. These are engineering notes on individual claims. They do not establish full worked-example correctness or pedagogical and Tamil review. The math test detects changes to the bilingual title, introduction, conditions, statement and translated expressions. Recheck the affected record against the matching edition and mathematical argument before updating a digest.
+The [statement review](statement-review.json) identifies all 435 records by stable ID and a SHA-256 digest. For the 155 entries with source comparisons, see the reasoning under `comparison` in [the audit](revision-audit.json). For the other 280, the review contains a calculation, derivation, example or qualification. These are engineering notes on individual claims. They do not establish full worked-example correctness or pedagogical and Tamil review. The math test detects changes to the bilingual title, introduction, conditions, statement and translated expressions. Recheck the affected record against the matching edition and mathematical argument before updating a digest.
 
 A second mathematical pass found that the Grade 10 triangle construction explanation generalized the 40° illustration to every angle. The revised English and Tamil lesson distinguishes major arcs, semicircles and minor arcs, with endpoints excluded. The interactive diagram varies the angle from 40° to 120°. The regression covers the vertex angle and both bisector angles at 1,547 combinations of angle and vertex position. The Grade 9 example now uses distinct numeric elements for equivalent sets. Grade 12 clarifies the gamma recurrence, interval ordering and the unique output of a binary operation.
 
@@ -120,6 +120,23 @@ The [run on a6274de8](https://github.com/vigneswaranmba20-afk/Triggle/actions/ru
 The [run on c917b2ea](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/49058971665) exposed an ambiguous range input in DiagramGuard. The angle is now a labelled menu of 17 values with localized arc names. The original range input still moves the vertex. The existing DiagramGuard test is unchanged. The unit suite also caught a stale curriculum hash. Regenerating the project snapshot changed only the geometry lesson hash, source commit and timestamp.
 
 The earlier candidate at 8c600105 passed a fresh 250-case local route sweep, navigation, history, text enlargement, staged Cloudflare browser checks and the independent practice test on both Chromium and WebKit. Its local performance samples added 46,261, 47,855 and 37,371 encoded bytes in grade order. Check the current head and CI separately before release.
+
+## Chapter-summary pass
+
+All 29 chapter summaries were inspected in both editions. The [chapter review](chapter-summary-review.csv) lists starting pages and the next reconciliation question for each chapter. These are questions to check, and some topics already have partial coverage.
+
+| Grade | Records | Individual statement comparisons | Additional summary support | Neither |
+| --- | --- | --- | --- | --- |
+| 9 | 109 | 36 | 33 | 40 |
+| 10 | 125 | 35 | 57 | 33 |
+| 12 | 201 | 84 | 73 | 44 |
+| Total | 435 | 155 | 163 | 117 |
+
+The revision reader gained 30 entries after inspection. Grade 9 covers grouped estimates, class intervals, triangle areas and six circle results. Grade 10 gained the sum of odd numbers, matrix types and operations, prism and shell measures, population spread for consecutive natural numbers starting at one, and certain and impossible events. Grade 12 gained a Boolean matrix definition, a chapter-specific modulus convention, truth-column classifications and logic laws. These additions have direct references to the two printed summaries. The 155 individual comparisons cover statements within 89 formula, 32 theorem, 17 definition, 15 rule and 2 table records. Combined cards can have other claims requiring further checks.
+
+[Summary support](summary-support.csv) identifies 163 additional records. Some pages state the same expression. Others only describe the underlying method or a special case. These are separate from the direct comparisons. The 117 records with neither kind of reference can be located by excluding the entries with a comparison and the IDs in the summary file. Every record still needs a final release decision. Outstanding examples include the full inverse-trigonometry property list, plane pencils and mixed-power integration reductions.
+
+Mathematical regressions now include grouped-data interpolation, 100 odd sums and population deviations, 4,970 inscribed angles and all eight assignments to three truth values. The [record test](../../tools/socrates/records.cjs) checks stable IDs, topic association, selector availability, accessible maths overflow and keyboard recall at the end of every sheet in both languages. The local unit and Cloudflare browser suites passed on a20344e6 before the 30 entries. Use the checks on the latest PR commit for the current release assessment.
 
 ## Candidate paths
 
@@ -147,6 +164,7 @@ python3 tools/socrates/source_pages.py "$TEXTBOOK_DIRECTORY"
 export SITE=http://localhost:3219/site/
 SWEEP=1 node tools/socrates/browser.cjs
 node tools/socrates/navigation.cjs
+node tools/socrates/records.cjs
 node tools/socrates/state.cjs
 node tools/socrates/return.cjs
 node tools/socrates/zoom.cjs

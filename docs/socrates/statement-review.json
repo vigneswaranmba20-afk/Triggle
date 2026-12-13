@@ -233,15 +233,36 @@
   "g9-ch4-section-4.3-equal-areas": {
     "sha256": "5ffb8cfa4bb82272ae18a871d73c48eba779d082ef09badaaec006f31dba1aac"
   },
+  "g9-ch4-section-4.3-triangle-area": {
+    "sha256": "174aa7ac26bdc11dcb76f25d612e9cfa6b0e10d044d37b1dd6b94d0bb3d7290b"
+  },
   "g9-ch4-section-4.4-r1": {
     "sha256": "f88ad73a43e754639e6fad185f967ebbd40f1c538abedec9f1732a284e06ebca",
     "reason": "A diameter consists of two collinear radii sharing the centre."
   },
+  "g9-ch4-section-4.4-circumcircle": {
+    "sha256": "8dd42188dec64a71b11b891fe07f232a159bd845c6c29cf69371c96cc3a7acb8"
+  },
   "g9-ch4-section-4.5-r1": {
     "sha256": "7d2ce87d2ef8178f90d1abda36399b7f1be45858b08c3ffe652172ae3be89fe2"
   },
+  "g9-ch4-section-4.5-central": {
+    "sha256": "b1c099870918c6d81e08385d67fba7daa98decc11e0d4059f2627ce5abd9128a"
+  },
+  "g9-ch4-section-4.5-distance": {
+    "sha256": "f5f785ecee9b7109f61940cbcdde7d9f929a6591f5ac128e2b053d3197229f1a"
+  },
+  "g9-ch4-section-4.5-arc": {
+    "sha256": "f1ca527269a7125d1e3b2b9e735c5c3446b61499f7caaa188cbe760971cbca67"
+  },
+  "g9-ch4-section-4.5-segment": {
+    "sha256": "229c0bf741ee1796a75babdd2f9621e8d5abd3790ceb02de285eaf77da515e45"
+  },
   "g9-ch4-section-4.6-r1": {
     "sha256": "70df2c3514bb55ae25a7b9111e64a3e1152c03efcb6dba838afa302ddd787a15"
+  },
+  "g9-ch4-section-4.6-outside": {
+    "sha256": "cb55ec245d3afdf4acbf9afe403887d950e0df7609481058a6469093be81fe31"
   },
   "g9-ch4-section-4.7-r1": {
     "sha256": "cac8b6f839056a64f418cdc33311413d5d48ad7087c2c1e107b5c64152537058",
@@ -328,6 +349,9 @@
     "sha256": "97e7271d722d911473798b4071455c84c0fc30f6dd9ed3483c0e09a8b5f141c5",
     "reason": "Classification depends on the observer. Reusing someone else’s recorded measurements makes them secondary to that user."
   },
+  "g9-stats-collection-interval": {
+    "sha256": "81d6b2df78bcaf5cc82f67a058990332383e63ed6141eda2c5f0f68ea37d798b"
+  },
   "g9-stats-centre-r1": {
     "sha256": "9e0de6a845b7dd75c4ad96ea1f18713948cd80f7e84491ff1f5ab90333aa25dd",
     "reason": "Mean balances the sum, median uses ordered middle positions and mode uses largest frequency. Even sample sizes require the conventional average of the middle pair."
@@ -340,12 +364,21 @@
     "sha256": "17639771780c755ce37e9a073d842544211bb4ed17984ae0f750937656724763",
     "reason": "Substitute dᵢ=xᵢ−a. The weighted sum loses a times the total frequency and adding a restores the mean."
   },
+  "g9-stats-mean-step": {
+    "sha256": "ee6aac3135cdb3e821e453fbdae2ce75bb1b8f782aa16afc88ef10b50309940c"
+  },
   "g9-stats-median-r1": {
     "sha256": "c85e9ce0ceca5e09c71066d96ee62ab131481f1193abc45fad58f45ba89af76b"
+  },
+  "g9-stats-median-grouped": {
+    "sha256": "598a6f7dbe19a7c800415282324224d04379a55c4a3a9238609d8c39e0ba6092"
   },
   "g9-stats-mode-r1": {
     "sha256": "70a75b77f1107de1a812bc5a7b47a963b6a606de1538ae704cd9e1d894e7cb7a",
     "reason": "A mode maximizes frequency. More than one value may attain the maximum and ordering categories is unnecessary."
+  },
+  "g9-stats-mode-grouped": {
+    "sha256": "87eafd7b63337ddc25931c2371cd5e53ee357690b896755b07f8e6b886b5b52d"
   },
   "probability-1-r1": {
     "sha256": "35efc24f2248bdffa1f524e4c22af4635720f297492043a23d4bd94b3a4417ee",
@@ -507,6 +540,9 @@
     "sha256": "98ad5aae6c7111079c96177559e99e50abd1ed7f168da80b541a4ec6c7ad9c78",
     "reason": "The squared triangular number vanishes at zero and its difference from the preceding square is n³."
   },
+  "g10-ch2-special-odds": {
+    "sha256": "b134b8ee3cd0fbeaaaf47d0764688634c979f6bf5aa39dd9354edcf468c4f28d"
+  },
   "g10-ch3-linear-3vars-r1": {
     "sha256": "e405441fe523feac4dd0402ac0bf7db6ad2b4301404174ae182fa6125bc1a979",
     "reason": "Elimination combines rows to remove a variable at each pivot. A consistent system needs three independent pivots to give a unique triple."
@@ -558,6 +594,21 @@
     "sha256": "3e99a2421d720b02a09b894dbddf47bb2e5543513f25de66a8aa4cf21b030b24",
     "reason": "Transposition sends entry ij to ji and exchanges the two dimensions."
   },
+  "g10-ch3-matrix-types-vectors": {
+    "sha256": "33df2010937fbd1de56c7b123089a3673bb0bb985e1898d35f17858a65d813b7"
+  },
+  "g10-ch3-matrix-types-square": {
+    "sha256": "4899504e3dc0a1a2627308b6440f09b80244bda6a1c750e9d73e02804d1b870f"
+  },
+  "g10-ch3-matrix-types-diagonal": {
+    "sha256": "da1dc86167b1b08e88e5ce8c804a275fce420b72c4e8e99a261daa70df491230"
+  },
+  "g10-ch3-matrix-types-triangular": {
+    "sha256": "bc46dd6de8e72fc7b991cdd5aa40b278a1ef61097bab38099bf4e76dbf9980e7"
+  },
+  "g10-ch3-matrix-types-equal": {
+    "sha256": "21eba2be4b9a6381c951a4fc3ae2eaffe39da54224c1e47cf7c4a0b14b9f8e83"
+  },
   "g10-ch3-matrix-ops-r1": {
     "sha256": "197d775d0880aa8aad3bc421385da58e7cfc7ca0e80bd7af7309b3731413bbd9",
     "reason": "Each product entry sums over the shared dimension. For two by two matrix units E12 and E21 their products in opposite orders are E11 and E22."
@@ -565,6 +616,9 @@
   "g10-ch3-matrix-ops-transpose": {
     "sha256": "48b34d6feca3c34ef3c430ddfd2643a46686b143fefc5a3db14b3129bc1e288c",
     "reason": "Entry ij of the transpose is the dot product of row j of A with column i of B, also entry ij of the reversed transposed product."
+  },
+  "g10-ch3-matrix-ops-scale": {
+    "sha256": "54570d179fb004c8ac7ab2de375d2efac05cd33dedd8377e0ff04e0aa51a7d62"
   },
   "g10-ch4-similarity-vs-congruence-r1": {
     "sha256": "6914b1ffafc939f2adee463f5ddb21c92d29a0a8ba0c03e2da0fa5f9deb5f8a0"
@@ -704,6 +758,9 @@
     "sha256": "1e810bc4d0b8edf5e4be8c08afaa1fc713fe7054eed65d47e366185dd28b9407",
     "reason": "Cube the metre-to-centimetre factor and use one litre per thousand cubic centimetres. The rational value for pi is approximate."
   },
+  "g10-ch7-solids-and-units-box": {
+    "sha256": "26173e7e93ac0a1fadaececa97b416c30e3ad98ff71e06da86cebf0b2b7c3074"
+  },
   "g10-ch7-cylinder-surface-area-r1": {
     "sha256": "26be424efbbb5fcf011b3ed7bf13b009f3e93f29e810becd403fa33c9acdc58d",
     "reason": "Unrolling each cylindrical wall gives circumference times height. Add two circular ends for a solid or two annuli for a hollow tube."
@@ -715,6 +772,9 @@
   "g10-ch7-sphere-hemisphere-surface-r1": {
     "sha256": "37fba0849a2c0eb89300a1ed9e3e1451472876d3e4b6085a7fdd7b468dfaaa28",
     "reason": "The sphere has the wrapping cylinder’s lateral area. Halve it for a hemisphere. For a hollow hemisphere add both curved areas and one annular rim."
+  },
+  "g10-ch7-sphere-hemisphere-surface-shell": {
+    "sha256": "045a46b2e63ba31967fb387f02675aa5b3c76e926a1cc75a39d8defa410aa22e"
   },
   "g10-ch7-frustum-surface-volume-r1": {
     "sha256": "4261927ede141a124ee19b88d3b2e1cb57dec5397dedcca11a67ef81bb9bef0e"
@@ -755,6 +815,9 @@
     "sha256": "76bbc33013af3a0c16d6a2c1e7d2c2b89d31a23504ff2736cba102fa6ac00011",
     "reason": "Translation cancels in deviations and scaling multiplies squared deviations by a². The nonnegative square root gives absolute scale."
   },
+  "g10-ch8-standard-deviation-initial": {
+    "sha256": "99bdabff8958266dfe3496e364fa4116f32dee5c6c7226d56278694d26be9719"
+  },
   "g10-ch8-ungrouped-methods-r1": {
     "sha256": "bc02f7bfa6967c8b6a0c8694a23a7220b61ed486f7baa5c658535faf5f19e5d9",
     "reason": "The step deviation is a translation followed by division by positive c. Recover standard deviation by multiplying the transformed population standard deviation by c."
@@ -786,6 +849,9 @@
   "g10-ch8-probability-r1": {
     "sha256": "2e5c842d1533efa65361a7bfd225ade7b36ba331ad2e4193c4a3f7dcc31be54d",
     "reason": "For a nonempty finite uniform space each elementary outcome has mass 1/n(S). The event and its complement partition total probability one."
+  },
+  "g10-ch8-probability-bounds": {
+    "sha256": "7f5003817b7d2e3ff6231a31ef081211a33629ac1ba62d592e6e2e03ba2dae01"
   },
   "g10-ch8-event-algebra-r1": {
     "sha256": "162895363b727d69a13ec45a9f2deb5bdc9aa2577290c0055728dda2c7056967",
@@ -1477,6 +1543,12 @@
   "g12-ch12-binary-operations-and-modular-arithmetic-unique-inverse": {
     "sha256": "9803e48f9766527c45b2e993f4c39cd0a7cbbcb9ad26474e88fa46be594f3fd4"
   },
+  "g12-ch12-binary-operations-and-modular-arithmetic-boolean": {
+    "sha256": "2f2b7eb0b21debbc897ceba7d0082c49e8013bcd435a963961a163e3b0aea648"
+  },
+  "g12-ch12-binary-operations-and-modular-arithmetic-remainder": {
+    "sha256": "8fae9e3ac3c61a107da6ca3c4721aa8370cf07e66e1f6e8b16527a5352f5c280"
+  },
   "g12-ch12-truth-tables-and-equivalence-r1": {
     "sha256": "4b146b0a80fc6ab20de4288e6d58018f8033460f65bae4c7708291d4900c4e48"
   },
@@ -1493,5 +1565,23 @@
   },
   "g12-ch12-truth-tables-and-equivalence-logic-table": {
     "sha256": "10a4b41ad05d6c77bb5f25f96627796b67dd525fb62834d1210cc91dd18a5270"
+  },
+  "g12-ch12-truth-tables-and-equivalence-classify": {
+    "sha256": "706c393b803a7d2bada408ff6ac700b61656e5975c0f9f24667821f8f5728e1f"
+  },
+  "g12-ch12-truth-tables-and-equivalence-repeat": {
+    "sha256": "b6845c053901d67d38c5bb422252ba8a4aac9a9f3765361a8fa05ff56f192f4a"
+  },
+  "g12-ch12-truth-tables-and-equivalence-constants": {
+    "sha256": "d00bb073169b27ef6f58ceaf8a4dba5c610ada30b91fe6956ed111aa196e601d"
+  },
+  "g12-ch12-truth-tables-and-equivalence-grouping": {
+    "sha256": "8133542c4192a949380799690ccd3fba3cd52479609c4a4f56d755d73fbf59e0"
+  },
+  "g12-ch12-truth-tables-and-equivalence-distribution": {
+    "sha256": "b25c39929835552af4974497c1a091670b2664796888e685a8bcc8fa01c031f5"
+  },
+  "g12-ch12-truth-tables-and-equivalence-absorption": {
+    "sha256": "e46c95a42f278234fc93e10dedfcb6cc00821ce39d8ca5ad38202ad4e907eedd"
   }
 }

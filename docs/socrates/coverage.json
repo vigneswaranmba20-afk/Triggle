@@ -1105,7 +1105,8 @@
       "g9-ch4-section-4.3-diagonal",
       "g9-ch4-section-4.3-opposite-angles",
       "g9-ch4-section-4.3-midpoint",
-      "g9-ch4-section-4.3-equal-areas"
+      "g9-ch4-section-4.3-equal-areas",
+      "g9-ch4-section-4.3-triangle-area"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -1149,7 +1150,8 @@
     "sourceSectionStatus": "mapped, review pending",
     "transfer": "authored",
     "revision": [
-      "g9-ch4-section-4.4-r1"
+      "g9-ch4-section-4.4-r1",
+      "g9-ch4-section-4.4-circumcircle"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -1193,7 +1195,11 @@
     "sourceSectionStatus": "mapped, review pending",
     "transfer": "authored",
     "revision": [
-      "g9-ch4-section-4.5-r1"
+      "g9-ch4-section-4.5-r1",
+      "g9-ch4-section-4.5-central",
+      "g9-ch4-section-4.5-distance",
+      "g9-ch4-section-4.5-arc",
+      "g9-ch4-section-4.5-segment"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -1237,7 +1243,8 @@
     "sourceSectionStatus": "mapped, review pending",
     "transfer": "authored",
     "revision": [
-      "g9-ch4-section-4.6-r1"
+      "g9-ch4-section-4.6-r1",
+      "g9-ch4-section-4.6-outside"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -1996,7 +2003,8 @@
     "sourceSectionStatus": "mapped, review pending",
     "transfer": "authored",
     "revision": [
-      "g9-stats-collection-r1"
+      "g9-stats-collection-r1",
+      "g9-stats-collection-interval"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -2073,7 +2081,8 @@
     "transfer": "authored",
     "revision": [
       "g9-stats-mean-r1",
-      "g9-stats-mean-assumed"
+      "g9-stats-mean-assumed",
+      "g9-stats-mean-step"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -2111,7 +2120,8 @@
     "sourceSectionStatus": "mapped, review pending",
     "transfer": "authored",
     "revision": [
-      "g9-stats-median-r1"
+      "g9-stats-median-r1",
+      "g9-stats-median-grouped"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -2149,7 +2159,8 @@
     "sourceSectionStatus": "mapped, review pending",
     "transfer": "authored",
     "revision": [
-      "g9-stats-mode-r1"
+      "g9-stats-mode-r1",
+      "g9-stats-mode-grouped"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -3369,7 +3380,8 @@
     "revision": [
       "g10-ch2-special-r1",
       "g10-ch2-special-r2",
-      "g10-ch2-special-r3"
+      "g10-ch2-special-r3",
+      "g10-ch2-special-odds"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -3867,7 +3879,12 @@
     "sourceSectionStatus": "mapped, review pending",
     "transfer": "authored",
     "revision": [
-      "g10-ch3-matrix-types-r1"
+      "g10-ch3-matrix-types-r1",
+      "g10-ch3-matrix-types-vectors",
+      "g10-ch3-matrix-types-square",
+      "g10-ch3-matrix-types-diagonal",
+      "g10-ch3-matrix-types-triangular",
+      "g10-ch3-matrix-types-equal"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -3906,7 +3923,8 @@
     "transfer": "authored",
     "revision": [
       "g10-ch3-matrix-ops-r1",
-      "g10-ch3-matrix-ops-transpose"
+      "g10-ch3-matrix-ops-transpose",
+      "g10-ch3-matrix-ops-scale"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -5247,7 +5265,8 @@
     "sourceSectionStatus": "mapped, review pending",
     "transfer": "authored",
     "revision": [
-      "g10-ch7-solids-and-units-r1"
+      "g10-ch7-solids-and-units-r1",
+      "g10-ch7-solids-and-units-box"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -5369,7 +5388,8 @@
     "sourceSectionStatus": "mapped, review pending",
     "transfer": "authored",
     "revision": [
-      "g10-ch7-sphere-hemisphere-surface-r1"
+      "g10-ch7-sphere-hemisphere-surface-r1",
+      "g10-ch7-sphere-hemisphere-surface-shell"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -5765,7 +5785,8 @@
     "sourceSectionStatus": "mapped, review pending",
     "transfer": "authored",
     "revision": [
-      "g10-ch8-standard-deviation-r1"
+      "g10-ch8-standard-deviation-r1",
+      "g10-ch8-standard-deviation-initial"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -6032,7 +6053,8 @@
     "sourceSectionStatus": "mapped, review pending",
     "transfer": "authored",
     "revision": [
-      "g10-ch8-probability-r1"
+      "g10-ch8-probability-r1",
+      "g10-ch8-probability-bounds"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -8308,7 +8330,9 @@
       "g12-ch12-binary-operations-and-modular-arithmetic-r5",
       "g12-ch12-binary-operations-and-modular-arithmetic-discrete",
       "g12-ch12-binary-operations-and-modular-arithmetic-unique-unit",
-      "g12-ch12-binary-operations-and-modular-arithmetic-unique-inverse"
+      "g12-ch12-binary-operations-and-modular-arithmetic-unique-inverse",
+      "g12-ch12-binary-operations-and-modular-arithmetic-boolean",
+      "g12-ch12-binary-operations-and-modular-arithmetic-remainder"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -8345,7 +8369,13 @@
       "g12-ch12-truth-tables-and-equivalence-r2",
       "g12-ch12-truth-tables-and-equivalence-r3",
       "g12-ch12-truth-tables-and-equivalence-r4",
-      "g12-ch12-truth-tables-and-equivalence-logic-table"
+      "g12-ch12-truth-tables-and-equivalence-logic-table",
+      "g12-ch12-truth-tables-and-equivalence-classify",
+      "g12-ch12-truth-tables-and-equivalence-repeat",
+      "g12-ch12-truth-tables-and-equivalence-constants",
+      "g12-ch12-truth-tables-and-equivalence-grouping",
+      "g12-ch12-truth-tables-and-equivalence-distribution",
+      "g12-ch12-truth-tables-and-equivalence-absorption"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",

@@ -72,6 +72,32 @@
             "en": "Assume an associative binary operation with two-sided identity e. If b and c are two-sided inverses of a, regrouping proves they are equal. Closure alone does not justify regrouping.",
             "ta": "இருமச் செயலிக்குச் சேர்ப்புப் பண்பும் இருபுறச் சமனி உறுப்பு e உம் உள்ளதாகக் கொள்க. a இன் இருபுற நேர்மாறுகள் b, c எனில் அடைப்புக்குறிகளை மாற்றி அவை சமம் எனக் காட்டலாம். அடைவுப் பண்பு மட்டும் இதற்குப் போதாது."
           }
+        },
+        {
+          "id": "boolean",
+          "type": "definition",
+          "title": {
+            "en": "Boolean matrix",
+            "ta": "பூலியன் அணி"
+          },
+          "tex": "a_{ij}\\in\\{0,1\\}\\quad(\\forall i,j)",
+          "text": {
+            "en": "Every entry must be zero or one. Rectangular matrices are allowed. Ordinary addition can take entries outside this set.",
+            "ta": "ஒவ்வோர் உறுப்பும் பூச்சியம் அல்லது ஒன்று ஆக வேண்டும். செவ்வக அணியும் அமையும். சாதாரணக் கூட்டலில் இக்கணத்திற்கு வெளியே மதிப்பு வரலாம்."
+          }
+        },
+        {
+          "id": "remainder",
+          "type": "rule",
+          "title": {
+            "en": "Least nonnegative remainder",
+            "ta": "மிகச் சிறிய குறையற்ற மீதி"
+          },
+          "tex": "a=mq+r,\\qquad 0\\le r<m",
+          "text": {
+            "en": "In this chapter use integer modulus m greater than one. For each integer a there is exactly one such remainder r with integer quotient q. Congruent integers can differ by any integer multiple of m.",
+            "ta": "இப்பாடத்தில் ஒன்றை விடப் பெரிய முழு எண் m ஐ மட்டு என எடுத்துக்கொள்க. ஒவ்வொரு முழு எண் a க்கும் முழு எண் ஈவு q உடன் இத்தகைய மீதி r ஒன்றே உண்டு. ஒருங்கிசைவு பெற்ற முழு எண்களின் வித்தியாசம் m இன் முழு எண் மடங்காகும்."
+          }
         }
       ],
       "entries": [
@@ -117,6 +143,84 @@
           "text": {
             "en": "1 means true and 0 means false. An implication fails only when its premise is true and its conclusion is false.",
             "ta": "1 மெய், 0 பொய். முன்னுரை மெய்யாகவும் முடிவுரை பொய்யாகவும் இருக்கும்போது மட்டும் உட்கிடை பொய்."
+          }
+        },
+        {
+          "id": "classify",
+          "type": "definition",
+          "title": {
+            "en": "Reading the final column",
+            "ta": "இறுதி நிரலைப் படித்தல்"
+          },
+          "tex": "p\\lor\\neg p\\equiv T,\\qquad p\\land\\neg p\\equiv F",
+          "text": {
+            "en": "All true gives a tautology, all false a contradiction. Both values in the column give a contingency. Two statements are equivalent when their columns match in every row.",
+            "ta": "அனைத்து வரிகளிலும் மெய் எனில் மெய்ம்மை, அனைத்திலும் பொய் எனில் முரண்பாடு. இரு மதிப்புகளும் வந்தால் கூற்றின் மெய்மதிப்பு சூழலைச் சாரும். ஒவ்வொரு வரியிலும் மெய்மதிப்புகள் ஒன்றாக இருந்தால் இரு கூற்றுகளும் சமானமானவை."
+          }
+        },
+        {
+          "id": "repeat",
+          "type": "rule",
+          "title": {
+            "en": "Repetition and double negation",
+            "ta": "மீளச் செய்தலும் இரட்டை மறுப்பும்"
+          },
+          "tex": "p\\lor p\\equiv p,\\quad p\\land p\\equiv p,\\quad\\neg\\neg p\\equiv p",
+          "text": {
+            "en": "Repeating a proposition under OR or AND preserves its value. Negating twice also restores it.",
+            "ta": "ஒரு கூற்றை அதனுடனேயே அல்லது, மற்றும் ஆகிய இணைப்புகளில் சேர்த்தாலும் அதன் மதிப்பு மாறாது. இருமுறை மறுத்தாலும் அதே மதிப்பு கிடைக்கும்."
+          }
+        },
+        {
+          "id": "constants",
+          "type": "rule",
+          "title": {
+            "en": "True and false",
+            "ta": "மெய்யும் பொய்யும்"
+          },
+          "tex": "\\begin{aligned}p\\land T&\\equiv p,&p\\lor F&\\equiv p\\\\p\\land F&\\equiv F,&p\\lor T&\\equiv T\\\\\\neg T&\\equiv F,&\\neg F&\\equiv T\\end{aligned}",
+          "text": {
+            "en": "One false input forces AND to be false. One true input forces inclusive OR to be true.",
+            "ta": "மற்றும் இணைப்பில் ஒரு கூற்று பொய்யானாலும் முடிவு பொய். அல்லது இணைப்பில் ஒரு கூற்று மெய்யானாலும் முடிவு மெய்."
+          }
+        },
+        {
+          "id": "grouping",
+          "type": "rule",
+          "title": {
+            "en": "Order and grouping",
+            "ta": "வரிசையும் தொகுத்தலும்"
+          },
+          "tex": "\\begin{aligned}p\\land q&\\equiv q\\land p\\\\p\\lor q&\\equiv q\\lor p\\\\(p\\land q)\\land r&\\equiv p\\land(q\\land r)\\\\(p\\lor q)\\lor r&\\equiv p\\lor(q\\lor r)\\end{aligned}",
+          "text": {
+            "en": "With just AND, every input must be true. With just inclusive OR, one true input suffices. Order and grouping do not affect these tests.",
+            "ta": "மற்றும் மட்டும் இருந்தால் அனைத்தும் மெய்யாக வேண்டும். அல்லது மட்டும் இருந்தால் ஒன்று மெய்யானாலே போதும். வரிசை அல்லது தொகுப்பை மாற்றினாலும் முடிவு மாறாது."
+          }
+        },
+        {
+          "id": "distribution",
+          "type": "rule",
+          "title": {
+            "en": "Distribution",
+            "ta": "பங்கீட்டு விதிகள்"
+          },
+          "tex": "\\begin{aligned}p\\land(q\\lor r)&\\equiv(p\\land q)\\lor(p\\land r)\\\\p\\lor(q\\land r)&\\equiv(p\\lor q)\\land(p\\lor r)\\end{aligned}",
+          "text": {
+            "en": "Apply the outside connective to each term inside the parentheses. The original inside connective links the two results.",
+            "ta": "அடைப்புக்குறிக்கு வெளியே உள்ள இணைப்பை உள்ளே உள்ள ஒவ்வொரு கூற்றுக்கும் பயன்படுத்துக. கிடைக்கும் இரண்டையும் முதலில் உள்ளே இருந்த இணைப்பால் சேர்க்கவும்."
+          }
+        },
+        {
+          "id": "absorption",
+          "type": "rule",
+          "title": {
+            "en": "Absorption",
+            "ta": "ஈர்ப்பு விதிகள்"
+          },
+          "tex": "p\\lor(p\\land q)\\equiv p,\\quad p\\land(p\\lor q)\\equiv p",
+          "text": {
+            "en": "Test both values of p. In each expression, changing q alone cannot change the result.",
+            "ta": "p இன் இரு மெய்மதிப்புகளையும் சோதிக்கவும். இரு கோவைகளிலும் q ஐ மட்டும் மாற்றினால் முடிவு மாறாது."
           }
         }
       ],

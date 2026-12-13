@@ -26,6 +26,21 @@
       "conditions": null,
       "verification": "review-pending",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "box",
+          "type": "formula",
+          "title": {
+            "en": "Cuboid and cube",
+            "ta": "கனச்செவ்வகமும் கனசதுரமும்"
+          },
+          "tex": "\\begin{aligned}S_l&=2h(l+b),& S&=2(lb+bh+hl)\\\\V&=lbh,& V_{a}&=a^3\\\\S_{l,a}&=4a^2,& S_a&=6a^2\\end{aligned}",
+          "text": {
+            "en": "With length l, breadth b and height h, the lateral area omits the two bases. For a cube take every edge equal to a. Use square units for areas and cubic units for volume.",
+            "ta": "நீளம் l, அகலம் b, உயரம் h. இரு அடிப்பரப்புகளையும் நீக்கினால் பக்கப் பரப்பளவு கிடைக்கும். கனசதுரத்தில் எல்லா விளிம்புகளின் நீளமும் a. பரப்பளவுக்குச் சதுர அலகும் கனஅளவுக்குக் கன அலகும் பயன்படுத்துக."
+          }
+        }
+      ],
       "application": {
         "answer": 750,
         "stem": {
@@ -176,6 +191,21 @@
       },
       "verification": "review-pending",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "shell",
+          "type": "formula",
+          "title": {
+            "en": "Hollow sphere",
+            "ta": "உள்ளீடற்ற கோளம்"
+          },
+          "tex": "S=4\\pi(R^2+r^2),\\qquad 0<r<R",
+          "text": {
+            "en": "R is the outside radius and r the inside radius of a spherical shell. Count both surfaces for the total. For outside paint, count only the outer sphere.",
+            "ta": "கோள ஓட்டின் வெளி ஆரம் R, உள் ஆரம் r. மொத்தப் பரப்பளவுக்கு இரு பரப்புகளையும் சேர்க்கவும். வெளிப்புறப் பூச்சுக்கு வெளிப்பரப்பை மட்டும் எடுக்கவும்."
+          }
+        }
+      ],
       "application": {
         "answer": 27,
         "stem": {

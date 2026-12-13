@@ -200,6 +200,19 @@
             "en": "Parallelograms on the same base between the same parallels have equal area. Multiply the base length b by the perpendicular height h, even when the sloping sides differ.",
             "ta": "ஒரே அடிப்பக்கத்தின் மீது ஒரே சோடி இணைகோடுகளுக்கு இடையே உள்ள இணைகரங்களின் பரப்பளவுகள் சமம். சாய்வுப் பக்கங்கள் வேறுபட்டாலும் அடிப்பக்க நீளம் b ஐச் செங்குத்து உயரம் h ஆல் பெருக்குக."
           }
+        },
+        {
+          "id": "triangle-area",
+          "type": "theorem",
+          "title": {
+            "en": "Equal triangle areas",
+            "ta": "சம பரப்புள்ள முக்கோணங்கள்"
+          },
+          "tex": "[ABC]=[ABD]=\\tfrac12 AB\\cdot h",
+          "text": {
+            "en": "With the same base AB and C, D on a line parallel to AB, both altitudes have length h. The shapes may differ.",
+            "ta": "ஒரே அடிப்பக்கம் AB. அதற்கு இணையான ஒரே கோட்டில் C, D இருப்பதால் இரு உயரங்களும் h. முக்கோணங்களின் வடிவம் வேறுபடலாம்."
+          }
         }
       ],
       "application": {
@@ -246,6 +259,21 @@
       "conditions": null,
       "verification": "review-pending",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "circumcircle",
+          "type": "theorem",
+          "title": {
+            "en": "One circumcircle",
+            "ta": "ஒரே சுற்றுவட்டம்"
+          },
+          "tex": "OA=OB=OC",
+          "text": {
+            "en": "Three noncollinear points A, B, C determine exactly one circle. The perpendicular bisectors of AB and BC meet at its centre O.",
+            "ta": "ஒரே கோட்டில் அமையாத A, B, C என்ற மூன்று புள்ளிகள் வழியே ஒரே ஒரு வட்டம் வரையலாம். AB, BC இன் செங்குத்து இருசமவெட்டிகள் சந்திக்கும் புள்ளி அதன் மையம் O."
+          }
+        }
+      ],
       "application": {
         "answer": 18,
         "stem": {
@@ -293,6 +321,60 @@
       },
       "verification": "review-pending",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "central",
+          "type": "theorem",
+          "title": {
+            "en": "Equal chords and central angles",
+            "ta": "சம நாண்களும் மையக் கோணங்களும்"
+          },
+          "tex": "AB=CD\\implies\\angle AOB=\\angle COD",
+          "text": {
+            "en": "For equal chords in one circle with centre O, compare the smaller central angles. The radii match in pairs. Diameters both give straight angles.",
+            "ta": "O மையமுள்ள ஒரே வட்டத்தில் சம நாண்கள் மையத்தில் ஏற்படுத்தும் சிறிய கோணங்களை ஒப்பிடுக. ஆரங்கள் சமம். விட்டங்கள் ஒவ்வொன்றுக்கும் மையக் கோணம் 180°."
+          }
+        },
+        {
+          "id": "distance",
+          "type": "theorem",
+          "title": {
+            "en": "Distances to equal chords",
+            "ta": "சம நாண்களுக்கு மையத்திலிருந்து உள்ள தொலைவுகள்"
+          },
+          "tex": "OM=ON=\\sqrt{r^2-(AB/2)^2}",
+          "text": {
+            "en": "For equal chords AB and CD of a circle with centre O and radius r, their midpoints M and N give the perpendicular distances from O.",
+            "ta": "O மையமும் r ஆரமும் கொண்ட வட்டத்தில் AB, CD சம நாண்கள். அவற்றின் நடுப்புள்ளிகள் M, N எனில் மையத்திலிருந்து நாண்களுக்கான செங்குத்துத் தொலைவுகள் OM, ON சமம்."
+          }
+        },
+        {
+          "id": "arc",
+          "type": "theorem",
+          "title": {
+            "en": "Central and inscribed angles",
+            "ta": "மையத்திலும் வட்டத்தின் மீதும் அமையும் கோணங்கள்"
+          },
+          "tex": "m(\\widehat{AB})=2\\angle APB",
+          "text": {
+            "en": "Take the arc from A to B that excludes P on the circle. Its central angle is twice the angle at P. Use the reflex angle for a major arc. A diameter gives a right angle at P.",
+            "ta": "வட்டத்தில் P இல்லாத AB வில்லைத் தேர்க. அவ்வில் மையத்தில் ஏற்படுத்தும் கோணம் P இல் ஏற்படுத்தும் கோணத்தின் இருமடங்கு. பெருவில்லுக்கு 180° ஐ விடப் பெரிய மையக் கோணத்தை எடுக்கவும். AB விட்டமெனில் P இல் செங்கோணம் கிடைக்கும்."
+          }
+        },
+        {
+          "id": "segment",
+          "type": "theorem",
+          "title": {
+            "en": "Same segment",
+            "ta": "ஒரே வட்டத்துண்டு"
+          },
+          "tex": "\\angle APB=\\angle AQB",
+          "text": {
+            "en": "Let P and Q lie on the same open arc between A and B. Both angles intercept the other arc.",
+            "ta": "A, B நீங்கலாக ஒரே AB வில்லில் P, Q இருக்கட்டும். இரு கோணங்களும் மற்ற வில்லால் தாங்கப்படுகின்றன."
+          }
+        }
+      ],
       "application": {
         "answer": 8,
         "stem": {
@@ -337,6 +419,21 @@
       "conditions": null,
       "verification": "review-pending",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "outside",
+          "type": "theorem",
+          "title": {
+            "en": "Exterior angle",
+            "ta": "வெளிக்கோணம்"
+          },
+          "tex": "\\angle DCE=\\angle DAB",
+          "text": {
+            "en": "Take cyclic ABCD in order and extend BC past C to E. The exterior angle at C equals the opposite interior angle at A.",
+            "ta": "வட்ட நாற்கரத்தின் வரிசையான உச்சிகள் A, B, C, D. BC ஐ C வழியே E வரை நீட்டுக. C இன் வெளிக்கோணம் எதிரேயுள்ள A இன் உட்கோணத்துக்குச் சமம்."
+          }
+        }
+      ],
       "application": {
         "answer": 68,
         "trap": 112,

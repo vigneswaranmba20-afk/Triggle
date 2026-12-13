@@ -597,6 +597,73 @@
       "conditions": null,
       "verification": "review-pending",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "vectors",
+          "type": "definition",
+          "title": {
+            "en": "Row and column matrices",
+            "ta": "நிரை அணியும் நிரல் அணியும்"
+          },
+          "tex": "\\begin{pmatrix}2&5\\end{pmatrix},\\quad\\begin{pmatrix}2\\\\5\\end{pmatrix}",
+          "text": {
+            "en": "A row matrix has just one row. A column matrix has just one column. A matrix with one entry is both.",
+            "ta": "நிரை அணியில் ஒரே ஒரு நிரையும் நிரல் அணியில் ஒரே ஒரு நிரலும் இருக்கும். ஒரே ஓர் உறுப்பு கொண்ட அணி இரு வகையிலும் அடங்கும்."
+          }
+        },
+        {
+          "id": "square",
+          "type": "definition",
+          "title": {
+            "en": "Square and zero matrices",
+            "ta": "சதுர அணியும் பூச்சிய அணியும்"
+          },
+          "tex": "\\begin{pmatrix}2&5\\\\1&0\\end{pmatrix},\\quad\\begin{pmatrix}0&0&0\\\\0&0&0\\end{pmatrix}",
+          "text": {
+            "en": "A square matrix has as many rows as columns. Every entry of a zero matrix is zero, whatever its shape.",
+            "ta": "சதுர அணியில் நிரைகளின் எண்ணிக்கையும் நிரல்களின் எண்ணிக்கையும் சமம். எந்த வரிசையிலும் எல்லா உறுப்புகளும் பூச்சியம் எனில் அது பூச்சிய அணி."
+          }
+        },
+        {
+          "id": "diagonal",
+          "type": "definition",
+          "title": {
+            "en": "Diagonal and scalar matrices",
+            "ta": "மூலைவிட்ட அணியும் திசையிலி அணியும்"
+          },
+          "tex": "\\begin{pmatrix}a&0\\\\0&b\\end{pmatrix},\\quad kI_2=\\begin{pmatrix}k&0\\\\0&k\\end{pmatrix}",
+          "text": {
+            "en": "A diagonal matrix is square with zeros off the main diagonal. If all diagonal entries are equal it is scalar. If all are one it is the identity.",
+            "ta": "சதுர அணியில் முதன்மை மூலைவிட்டத்திற்கு வெளியே எல்லா உறுப்புகளும் பூச்சியம் எனில் அது மூலைவிட்ட அணி. மூலைவிட்ட உறுப்புகளும் ஒன்றுக்கொன்று சமம் எனில் திசையிலி அணி. அவை அனைத்தும் ஒன்று எனில் சமனி அணி."
+          }
+        },
+        {
+          "id": "triangular",
+          "type": "definition",
+          "title": {
+            "en": "Triangular matrices",
+            "ta": "முக்கோண அணிகள்"
+          },
+          "tex": "L=\\begin{pmatrix}a&0\\\\b&c\\end{pmatrix},\\quad U=\\begin{pmatrix}a&b\\\\0&c\\end{pmatrix}",
+          "text": {
+            "en": "A lower triangular square matrix L has zeros above the main diagonal. An upper triangular matrix U has zeros below it. A diagonal matrix satisfies both tests.",
+            "ta": "கீழ் முக்கோணச் சதுர அணி L இல் முதன்மை மூலைவிட்டத்திற்கு மேலேயும் மேல் முக்கோண அணி U இல் அதற்குக் கீழேயும் எல்லா உறுப்புகளும் பூச்சியம். மூலைவிட்ட அணி இரண்டு வகையிலும் அடங்கும்."
+          }
+        },
+        {
+          "id": "equal",
+          "type": "definition",
+          "title": {
+            "en": "Matrix equality",
+            "ta": "அணிகளின் சமத்தன்மை"
+          },
+          "tex": "A=B\\iff a_{ij}=b_{ij}\\quad(\\forall i,j)",
+          "text": {
+            "en": "First require the same order. Then compare entries at every corresponding position, including zeros.",
+            "ta": "முதலில் அணிகளின் வரிசை சமமாக இருக்க வேண்டும். அடுத்து பூச்சியங்கள் உட்பட ஒத்த இடங்களில் உள்ள எல்லா உறுப்புகளையும் ஒப்பிடுக."
+          }
+        }
+      ],
       "application": {
         "answer": 5,
         "stem": {
@@ -659,6 +726,19 @@
           "text": {
             "en": "The columns of A must match the rows of B in number. Transposition reverses the order.",
             "ta": "A இன் நிரல்களின் எண்ணிக்கையும் B இன் நிரைகளின் எண்ணிக்கையும் சமம். நிரை நிரல் மாற்றில் வரிசை மாறும்."
+          }
+        },
+        {
+          "id": "scale",
+          "type": "rule",
+          "title": {
+            "en": "Entrywise operations",
+            "ta": "உறுப்பு வாரியான செயல்கள்"
+          },
+          "tex": "\\begin{aligned}(A\\pm B)_{ij}&=a_{ij}\\pm b_{ij}\\\\(kA)_{ij}&=k a_{ij}\\end{aligned}",
+          "text": {
+            "en": "Add or subtract matrices of the same order. Scaling multiplies every entry by the same number k. Taking k equal to negative one gives the additive inverse.",
+            "ta": "ஒரே வரிசையுள்ள அணிகளைக் கூட்டலாம் அல்லது கழிக்கலாம். திசையிலி k ஆல் ஒவ்வோர் உறுப்பையும் பெருக்குக. k இன் மதிப்பு −1 எனில் கூட்டல் நேர்மாறு கிடைக்கும்."
           }
         }
       ],

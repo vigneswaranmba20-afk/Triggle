@@ -1096,10 +1096,56 @@
         }
       },
       {
+        "id": "g9-ch4-section-4.3-triangle-area",
+        "topic": "g9-ch4-section-4.3",
+        "type": "theorem",
+        "record": "ideas/5",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 189,
+              "printed": 183
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 201,
+              "printed": 195
+            }
+          ],
+          "reason": "Both triangles have one half the product of the common base and distance between parallels.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
         "id": "g9-ch4-section-4.4-r1",
         "topic": "g9-ch4-section-4.4",
         "type": "formula",
         "record": "rules/0"
+      },
+      {
+        "id": "g9-ch4-section-4.4-circumcircle",
+        "topic": "g9-ch4-section-4.4",
+        "type": "theorem",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 189,
+              "printed": 183
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 201,
+              "printed": 195
+            }
+          ],
+          "reason": "The perpendicular bisectors are not parallel since the points are noncollinear. Their intersection is equidistant from all three points and every possible centre lies on both.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g9-ch4-section-4.5-r1",
@@ -1125,6 +1171,98 @@
         }
       },
       {
+        "id": "g9-ch4-section-4.5-central",
+        "topic": "g9-ch4-section-4.5",
+        "type": "theorem",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 189,
+              "printed": 183
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 201,
+              "printed": 195
+            }
+          ],
+          "reason": "Two pairs of radii and the equal chords give SSS congruence for the nondegenerate triangles. Equal diameters are a separate straight-angle case.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g9-ch4-section-4.5-distance",
+        "topic": "g9-ch4-section-4.5",
+        "type": "theorem",
+        "record": "ideas/1",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 189,
+              "printed": 183
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 201,
+              "printed": 195
+            }
+          ],
+          "reason": "For a non-diameter chord the half chord and the distance are legs of a right triangle with radius as hypotenuse. For a diameter the distance is zero.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g9-ch4-section-4.5-arc",
+        "topic": "g9-ch4-section-4.5",
+        "type": "theorem",
+        "record": "ideas/2",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 189,
+              "printed": 183
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 201,
+              "printed": 195
+            }
+          ],
+          "reason": "Join the centre to all three points. The isosceles base angles at the vertex contribute twice their sum or difference to the intercepted arc. The arc opposite the vertex can be major.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g9-ch4-section-4.5-segment",
+        "topic": "g9-ch4-section-4.5",
+        "type": "theorem",
+        "record": "ideas/3",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 189,
+              "printed": 183
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 201,
+              "printed": 195
+            }
+          ],
+          "reason": "Apply the central angle result twice to the same intercepted arc.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
         "id": "g9-ch4-section-4.6-r1",
         "topic": "g9-ch4-section-4.6",
         "type": "theorem",
@@ -1144,6 +1282,29 @@
             }
           ],
           "reason": "For a convex cyclic quadrilateral in boundary order, opposite inscribed angles intercept arcs totalling 360 degrees, so each opposite pair sums to 180 degrees.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g9-ch4-section-4.6-outside",
+        "topic": "g9-ch4-section-4.6",
+        "type": "theorem",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 189,
+              "printed": 183
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 201,
+              "printed": 195
+            }
+          ],
+          "reason": "Both angles are supplementary to the interior angle at C by the linear pair and the cyclic angle theorem respectively.",
           "status": "Bilingual page images compared for this statement only. Lesson review pending."
         }
       },
@@ -1727,6 +1888,29 @@
         "record": "intro"
       },
       {
+        "id": "g9-stats-collection-interval",
+        "topic": "g9-stats-collection",
+        "type": "formula",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 295,
+              "printed": 289
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 312,
+              "printed": 306
+            }
+          ],
+          "reason": "Average the boundaries to obtain a point equidistant from both. The length is upper minus lower.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
         "id": "g9-stats-centre-r1",
         "topic": "g9-stats-centre",
         "type": "definition",
@@ -1743,6 +1927,29 @@
         "topic": "g9-stats-mean",
         "type": "formula",
         "record": "ideas/0"
+      },
+      {
+        "id": "g9-stats-mean-step",
+        "topic": "g9-stats-mean",
+        "type": "formula",
+        "record": "ideas/1",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 295,
+              "printed": 289
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 312,
+              "printed": 306
+            }
+          ],
+          "reason": "Substitute the coded deviations into the weighted mean and cancel the common positive width.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g9-stats-median-r1",
@@ -1772,10 +1979,56 @@
         }
       },
       {
+        "id": "g9-stats-median-grouped",
+        "topic": "g9-stats-median",
+        "type": "formula",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 295,
+              "printed": 289
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 312,
+              "printed": 306
+            }
+          ],
+          "reason": "Linear interpolation inside the class uses the missing cumulative count divided by the class count. For frequencies 2, 5, 3 in consecutive width-ten classes from zero this gives 16.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
         "id": "g9-stats-mode-r1",
         "topic": "g9-stats-mode",
         "type": "definition",
         "record": "intro"
+      },
+      {
+        "id": "g9-stats-mode-grouped",
+        "topic": "g9-stats-mode",
+        "type": "formula",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 295,
+              "printed": 289
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 312,
+              "printed": 306
+            }
+          ],
+          "reason": "Use the ratio of the rise from the preceding class to the sum of rise and fall. For frequencies 2, 5, 3 with width ten starting at zero the estimate is 16. A plateau can make the formula indeterminate.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       }
     ],
     "status": "chapter opening checked, exhaustive item reconciliation pending",
@@ -2506,6 +2759,29 @@
         "topic": "g10-ch2-special",
         "type": "formula",
         "record": "rules/2"
+      },
+      {
+        "id": "g10-ch2-special-odds",
+        "topic": "g10-ch2-special",
+        "type": "formula",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 90,
+              "printed": 84
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 91,
+              "printed": 85
+            }
+          ],
+          "reason": "Sum the differences of consecutive squares from one to n. Intermediate squares cancel and zero contributes nothing.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       }
     ],
     "status": "chapter opening checked, exhaustive item reconciliation pending",
@@ -2770,6 +3046,121 @@
         "record": "rules/0"
       },
       {
+        "id": "g10-ch3-matrix-types-vectors",
+        "topic": "g10-ch3-matrix-types",
+        "type": "definition",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 165,
+              "printed": 159
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 169,
+              "printed": 163
+            }
+          ],
+          "reason": "The examples have orders one by two and two by one. One by one meets both tests.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g10-ch3-matrix-types-square",
+        "topic": "g10-ch3-matrix-types",
+        "type": "definition",
+        "record": "ideas/1",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 165,
+              "printed": 159
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 169,
+              "printed": 163
+            }
+          ],
+          "reason": "The first example has two rows and two columns. Each of the six entries in the rectangular example is zero.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g10-ch3-matrix-types-diagonal",
+        "topic": "g10-ch3-matrix-types",
+        "type": "definition",
+        "record": "ideas/2",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 165,
+              "printed": 159
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 169,
+              "printed": 163
+            }
+          ],
+          "reason": "Off-diagonal entries vanish. Setting a and b equal gives a scalar matrix. Taking both to be one gives the identity.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g10-ch3-matrix-types-triangular",
+        "topic": "g10-ch3-matrix-types",
+        "type": "definition",
+        "record": "ideas/3",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 165,
+              "printed": 159
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 169,
+              "printed": 163
+            }
+          ],
+          "reason": "The (1,2) entry vanishes in L and (2,1) in U. With b zero each example meets both criteria.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g10-ch3-matrix-types-equal",
+        "topic": "g10-ch3-matrix-types",
+        "type": "definition",
+        "record": "ideas/4",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 165,
+              "printed": 159
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 169,
+              "printed": 163
+            }
+          ],
+          "reason": "The same order ensures the same index set. Equality of each coordinate is necessary and sufficient for matrix equality.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
         "id": "g10-ch3-matrix-ops-r1",
         "topic": "g10-ch3-matrix-ops",
         "type": "formula",
@@ -2780,6 +3171,29 @@
         "topic": "g10-ch3-matrix-ops",
         "type": "rule",
         "record": "ideas/0"
+      },
+      {
+        "id": "g10-ch3-matrix-ops-scale",
+        "topic": "g10-ch3-matrix-ops",
+        "type": "rule",
+        "record": "ideas/1",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 166,
+              "printed": 160
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 170,
+              "printed": 164
+            }
+          ],
+          "reason": "Entrywise linear operations. Scaling by negative one and adding the original matrix cancels every entry.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       }
     ],
     "status": "chapter opening checked, exhaustive item reconciliation pending",
@@ -3694,6 +4108,29 @@
         "record": "rules/0"
       },
       {
+        "id": "g10-ch7-solids-and-units-box",
+        "topic": "g10-ch7-solids-and-units",
+        "type": "formula",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 305,
+              "printed": 299
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 313,
+              "printed": 307
+            }
+          ],
+          "reason": "Four walls give perimeter times height. Add two base rectangles for total area. Stack layers of base area lb to height h. Set all lengths equal for the cube.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
         "id": "g10-ch7-cylinder-surface-area-r1",
         "topic": "g10-ch7-cylinder-surface-area",
         "type": "formula",
@@ -3710,6 +4147,29 @@
         "topic": "g10-ch7-sphere-hemisphere-surface",
         "type": "formula",
         "record": "rules/0"
+      },
+      {
+        "id": "g10-ch7-sphere-hemisphere-surface-shell",
+        "topic": "g10-ch7-sphere-hemisphere-surface",
+        "type": "formula",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 306,
+              "printed": 300
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 314,
+              "printed": 308
+            }
+          ],
+          "reason": "A spherical shell has two boundary components, with respective areas four pi times each radius squared.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch7-frustum-surface-volume-r1",
@@ -3892,6 +4352,29 @@
         "record": "rules/0"
       },
       {
+        "id": "g10-ch8-standard-deviation-initial",
+        "topic": "g10-ch8-standard-deviation",
+        "type": "formula",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 338,
+              "printed": 332
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 351,
+              "printed": 345
+            }
+          ],
+          "reason": "Divide the sum of squares by n, subtract the square of (n+1)/2 and take the nonnegative square root.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
         "id": "g10-ch8-ungrouped-methods-r1",
         "topic": "g10-ch8-ungrouped-methods",
         "type": "formula",
@@ -3938,6 +4421,29 @@
         "topic": "g10-ch8-probability",
         "type": "formula",
         "record": "rules/0"
+      },
+      {
+        "id": "g10-ch8-probability-bounds",
+        "topic": "g10-ch8-probability",
+        "type": "rule",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 339,
+              "printed": 333
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 351,
+              "printed": 345
+            }
+          ],
+          "reason": "Normalization gives the first value. Subtract probability of S from itself for the empty event.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch8-event-algebra-r1",
@@ -7886,6 +8392,52 @@
         }
       },
       {
+        "id": "g12-ch12-binary-operations-and-modular-arithmetic-boolean",
+        "topic": "g12-ch12-binary-operations-and-modular-arithmetic",
+        "type": "definition",
+        "record": "ideas/3",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 256,
+              "printed": 252
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 272,
+              "printed": 268
+            }
+          ],
+          "reason": "The matrix alphabet consists of zero and one. Adding one to one over the integers leaves that alphabet.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g12-ch12-binary-operations-and-modular-arithmetic-remainder",
+        "topic": "g12-ch12-binary-operations-and-modular-arithmetic",
+        "type": "rule",
+        "record": "ideas/4",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 256,
+              "printed": 252
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 272,
+              "printed": 268
+            }
+          ],
+          "reason": "The division algorithm supplies existence. Two residues in this range differ in absolute value by less than the modulus. Only zero can be divisible by it.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
         "id": "g12-ch12-truth-tables-and-equivalence-r1",
         "topic": "g12-ch12-truth-tables-and-equivalence",
         "type": "rule",
@@ -7979,6 +8531,152 @@
             }
           ],
           "reason": "Compared Definitions 12.12–12.14 and the connective tables. In row order TT, TF, FT, FF the columns for AND, OR, implication and equivalence are 1000, 1110, 1011 and 1001 respectively.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g12-ch12-truth-tables-and-equivalence-classify",
+        "topic": "g12-ch12-truth-tables-and-equivalence",
+        "type": "definition",
+        "record": "ideas/1",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 256,
+              "printed": 252
+            },
+            {
+              "pdf": 257,
+              "printed": 253
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 273,
+              "printed": 269
+            }
+          ],
+          "reason": "For either input p, exactly one of p and its negation is true. Their disjunction is always true and their conjunction always false.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g12-ch12-truth-tables-and-equivalence-repeat",
+        "topic": "g12-ch12-truth-tables-and-equivalence",
+        "type": "rule",
+        "record": "ideas/2",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 257,
+              "printed": 253
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 273,
+              "printed": 269
+            },
+            {
+              "pdf": 274,
+              "printed": 270
+            }
+          ],
+          "reason": "Test both input values. AND and OR of identical inputs give that input, as does complementing twice.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g12-ch12-truth-tables-and-equivalence-constants",
+        "topic": "g12-ch12-truth-tables-and-equivalence",
+        "type": "rule",
+        "record": "ideas/3",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 257,
+              "printed": 253
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 274,
+              "printed": 270
+            }
+          ],
+          "reason": "Evaluate AND and OR against both truth constants. The annihilators and identities are exchanged.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g12-ch12-truth-tables-and-equivalence-grouping",
+        "topic": "g12-ch12-truth-tables-and-equivalence",
+        "type": "rule",
+        "record": "ideas/4",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 257,
+              "printed": 253
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 274,
+              "printed": 270
+            }
+          ],
+          "reason": "AND of three values needs three true inputs. OR needs at least one. Neither criterion depends on order or grouping.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g12-ch12-truth-tables-and-equivalence-distribution",
+        "topic": "g12-ch12-truth-tables-and-equivalence",
+        "type": "rule",
+        "record": "ideas/5",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 257,
+              "printed": 253
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 274,
+              "printed": 270
+            }
+          ],
+          "reason": "Split on p. Both sides in the first identity equal false or the disjunction. In the second they equal the conjunction or true.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g12-ch12-truth-tables-and-equivalence-absorption",
+        "topic": "g12-ch12-truth-tables-and-equivalence",
+        "type": "rule",
+        "record": "ideas/6",
+        "comparison": {
+          "section": "Chapter summary",
+          "en": [
+            {
+              "pdf": 257,
+              "printed": 253
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 274,
+              "printed": 270
+            }
+          ],
+          "reason": "Split on p. Both sides reduce to false when p is false and to true when p is true.",
           "status": "Bilingual page images compared for this statement only. Lesson review pending."
         }
       }

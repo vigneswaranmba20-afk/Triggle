@@ -734,6 +734,21 @@
       "conditions": null,
       "verification": "review-pending",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "odds",
+          "type": "formula",
+          "title": {
+            "en": "Sum of odd numbers",
+            "ta": "ஒற்றை எண்களின் கூடுதல்"
+          },
+          "tex": "\\sum_{k=1}^n(2k-1)=n^2",
+          "text": {
+            "en": "Start at one and take n consecutive positive odd numbers. Each new odd number is the difference of successive squares.",
+            "ta": "ஒன்றிலிருந்து தொடங்கி வரிசையாக n நேர்ம ஒற்றை எண்களை எடுக்கவும். ஒவ்வொரு எண்ணும் அடுத்தடுத்த இரு முழு எண்களின் வர்க்கங்களின் வித்தியாசம்."
+          }
+        }
+      ],
       "application": {
         "answer": 30,
         "stem": {

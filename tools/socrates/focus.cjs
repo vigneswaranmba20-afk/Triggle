@@ -102,4 +102,99 @@ add(ops,'unique-unit','Uniqueness of the identity','சமனி உறுப்
 add(ops,'unique-inverse','When is the inverse unique?','நேர்மாறு எப்போது தனித்தது?',t`\begin{aligned}b&=b*e=b*(a*c)\\&=(b*a)*c=e*c=c\end{aligned}`,
  'Assume an associative binary operation with two-sided identity e. If b and c are two-sided inverses of a, regrouping proves they are equal. Closure alone does not justify regrouping.',
  'இருமச் செயலிக்குச் சேர்ப்புப் பண்பும் இருபுறச் சமனி உறுப்பு e உம் உள்ளதாகக் கொள்க. a இன் இருபுற நேர்மாறுகள் b, c எனில் அடைப்புக்குறிகளை மாற்றி அவை சமம் எனக் காட்டலாம். அடைவுப் பண்பு மட்டும் இதற்குப் போதாது.','theorem');
+// Each entry is also included in the source and statement checks.
+const stat='g9-stats-';
+add(stat+'collection','interval','Class boundaries','வகுப்பு எல்லைகள்',t`x=\frac{L+U}{2},\qquad c=U-L`,
+ 'Use continuous classes. L and U are the lower and upper boundaries. Their midpoint x represents the class and c is its width.',
+ 'தொடர் வகுப்பின் கீழ் எல்லை L, மேல் எல்லை U. வகுப்பைக் குறிக்கும் நடுப்புள்ளி x. வகுப்பு இடைவெளியின் அளவு c.');
+add(stat+'mean','step','Step-deviation mean','படிவிலக்க முறையில் கூட்டுச்சராசரி',t`d_i=\frac{x_i-A}{c},\quad \bar x=A+c\frac{\sum f_id_i}{\sum f_i}`,
+ 'For equal width c > 0, use midpoint xᵢ, frequency fᵢ and assumed mean A. The total frequency must be positive.',
+ 'சம அகலம் c > 0 எனில் வகுப்பு நடுப்புள்ளி xᵢ, நிகழ்வெண் fᵢ, உத்தேச சராசரி A ஆகியவற்றைப் பயன்படுத்துக. மொத்த நிகழ்வெண் நேர்மமாக இருக்க வேண்டும்.');
+add(stat+'median','grouped','Median of grouped data','வகைப்படுத்தப்பட்ட தரவுகளின் இடைநிலை',t`M=L+c\frac{N/2-F}{f}`,
+ 'For N observations, use the first class whose cumulative frequency reaches or exceeds half the total. L is its lower boundary, c its width, f its positive frequency and F the cumulative count before it. Interpolate uniformly within the class.',
+ 'மொத்தம் N மதிப்புகள் எனில் குவிவு நிகழ்வெண் மொத்தத்தின் பாதியை அடையும் அல்லது தாண்டும் முதல் வகுப்பைத் தேர்க. அதன் கீழ் எல்லை L, அகலம் c, நேர்ம நிகழ்வெண் f. அதற்கு முன் உள்ள குவிவு நிகழ்வெண் F. வகுப்பினுள் சீரான பரவலைக் கொண்டு மதிப்பிடுக.');
+add(stat+'mode','grouped','Mode of grouped data','வகைப்படுத்தப்பட்ட தரவுகளின் முகடு',t`Z=L+c\frac{f-f_1}{2f-f_1-f_2}`,
+ 'For equal class widths c, choose a unique interior peak with frequency f. L is its lower boundary. Use the frequencies immediately before and after it for f₁ and f₂. A flat peak needs separate treatment.',
+ 'வகுப்புகளின் அகலம் c சமமாக இருக்கட்டும். இருபுறமும் வகுப்புகள் உள்ள, ஒரே ஒரு மிக உயர்ந்த நிகழ்வெண் f கொண்ட வகுப்பின் கீழ் எல்லை L. முந்தைய, அடுத்த வகுப்புகளின் நிகழ்வெண்கள் முறையே f₁, f₂. உச்சியில் சம நிகழ்வெண்கள் இருந்தால் தனியே ஆராய்க.');
+const geo='g9-ch4-section-4.';
+add(geo+'3','triangle-area','Equal triangle areas','சம பரப்புள்ள முக்கோணங்கள்',t`[ABC]=[ABD]=\tfrac12 AB\cdot h`,
+ 'With the same base AB and C, D on a line parallel to AB, both altitudes have length h. The shapes may differ.',
+ 'ஒரே அடிப்பக்கம் AB. அதற்கு இணையான ஒரே கோட்டில் C, D இருப்பதால் இரு உயரங்களும் h. முக்கோணங்களின் வடிவம் வேறுபடலாம்.','theorem');
+add(geo+'4','circumcircle','One circumcircle','ஒரே சுற்றுவட்டம்',t`OA=OB=OC`,
+ 'Three noncollinear points A, B, C determine exactly one circle. The perpendicular bisectors of AB and BC meet at its centre O.',
+ 'ஒரே கோட்டில் அமையாத A, B, C என்ற மூன்று புள்ளிகள் வழியே ஒரே ஒரு வட்டம் வரையலாம். AB, BC இன் செங்குத்து இருசமவெட்டிகள் சந்திக்கும் புள்ளி அதன் மையம் O.','theorem');
+add(geo+'5','central','Equal chords and central angles','சம நாண்களும் மையக் கோணங்களும்',t`AB=CD\implies\angle AOB=\angle COD`,
+ 'For equal chords in one circle with centre O, compare the smaller central angles. The radii match in pairs. Diameters both give straight angles.',
+ 'O மையமுள்ள ஒரே வட்டத்தில் சம நாண்கள் மையத்தில் ஏற்படுத்தும் சிறிய கோணங்களை ஒப்பிடுக. ஆரங்கள் சமம். விட்டங்கள் ஒவ்வொன்றுக்கும் மையக் கோணம் 180°.','theorem');
+add(geo+'5','distance','Distances to equal chords','சம நாண்களுக்கு மையத்திலிருந்து உள்ள தொலைவுகள்',t`OM=ON=\sqrt{r^2-(AB/2)^2}`,
+ 'For equal chords AB and CD of a circle with centre O and radius r, their midpoints M and N give the perpendicular distances from O.',
+ 'O மையமும் r ஆரமும் கொண்ட வட்டத்தில் AB, CD சம நாண்கள். அவற்றின் நடுப்புள்ளிகள் M, N எனில் மையத்திலிருந்து நாண்களுக்கான செங்குத்துத் தொலைவுகள் OM, ON சமம்.','theorem');
+add(geo+'5','arc','Central and inscribed angles','மையத்திலும் வட்டத்தின் மீதும் அமையும் கோணங்கள்',t`m(\widehat{AB})=2\angle APB`,
+ 'Take the arc from A to B that excludes P on the circle. Its central angle is twice the angle at P. Use the reflex angle for a major arc. A diameter gives a right angle at P.',
+ 'வட்டத்தில் P இல்லாத AB வில்லைத் தேர்க. அவ்வில் மையத்தில் ஏற்படுத்தும் கோணம் P இல் ஏற்படுத்தும் கோணத்தின் இருமடங்கு. பெருவில்லுக்கு 180° ஐ விடப் பெரிய மையக் கோணத்தை எடுக்கவும். AB விட்டமெனில் P இல் செங்கோணம் கிடைக்கும்.','theorem');
+add(geo+'5','segment','Same segment','ஒரே வட்டத்துண்டு',t`\angle APB=\angle AQB`,
+ 'Let P and Q lie on the same open arc between A and B. Both angles intercept the other arc.',
+ 'A, B நீங்கலாக ஒரே AB வில்லில் P, Q இருக்கட்டும். இரு கோணங்களும் மற்ற வில்லால் தாங்கப்படுகின்றன.','theorem');
+add(geo+'6','outside','Exterior angle','வெளிக்கோணம்',t`\angle DCE=\angle DAB`,
+ 'Take cyclic ABCD in order and extend BC past C to E. The exterior angle at C equals the opposite interior angle at A.',
+ 'வட்ட நாற்கரத்தின் வரிசையான உச்சிகள் A, B, C, D. BC ஐ C வழியே E வரை நீட்டுக. C இன் வெளிக்கோணம் எதிரேயுள்ள A இன் உட்கோணத்துக்குச் சமம்.','theorem');
+add('g10-ch2-special','odds','Sum of odd numbers','ஒற்றை எண்களின் கூடுதல்',t`\sum_{k=1}^n(2k-1)=n^2`,
+ 'Start at one and take n consecutive positive odd numbers. Each new odd number is the difference of successive squares.',
+ 'ஒன்றிலிருந்து தொடங்கி வரிசையாக n நேர்ம ஒற்றை எண்களை எடுக்கவும். ஒவ்வொரு எண்ணும் அடுத்தடுத்த இரு முழு எண்களின் வர்க்கங்களின் வித்தியாசம்.');
+const kinds='g10-ch3-matrix-types';
+add(kinds,'vectors','Row and column matrices','நிரை அணியும் நிரல் அணியும்',t`\begin{pmatrix}2&5\end{pmatrix},\quad\begin{pmatrix}2\\5\end{pmatrix}`,
+ 'A row matrix has just one row. A column matrix has just one column. A matrix with one entry is both.',
+ 'நிரை அணியில் ஒரே ஒரு நிரையும் நிரல் அணியில் ஒரே ஒரு நிரலும் இருக்கும். ஒரே ஓர் உறுப்பு கொண்ட அணி இரு வகையிலும் அடங்கும்.','definition');
+add(kinds,'square','Square and zero matrices','சதுர அணியும் பூச்சிய அணியும்',t`\begin{pmatrix}2&5\\1&0\end{pmatrix},\quad\begin{pmatrix}0&0&0\\0&0&0\end{pmatrix}`,
+ 'A square matrix has as many rows as columns. Every entry of a zero matrix is zero, whatever its shape.',
+ 'சதுர அணியில் நிரைகளின் எண்ணிக்கையும் நிரல்களின் எண்ணிக்கையும் சமம். எந்த வரிசையிலும் எல்லா உறுப்புகளும் பூச்சியம் எனில் அது பூச்சிய அணி.','definition');
+add(kinds,'diagonal','Diagonal and scalar matrices','மூலைவிட்ட அணியும் திசையிலி அணியும்',t`\begin{pmatrix}a&0\\0&b\end{pmatrix},\quad kI_2=\begin{pmatrix}k&0\\0&k\end{pmatrix}`,
+ 'A diagonal matrix is square with zeros off the main diagonal. If all diagonal entries are equal it is scalar. If all are one it is the identity.',
+ 'சதுர அணியில் முதன்மை மூலைவிட்டத்திற்கு வெளியே எல்லா உறுப்புகளும் பூச்சியம் எனில் அது மூலைவிட்ட அணி. மூலைவிட்ட உறுப்புகளும் ஒன்றுக்கொன்று சமம் எனில் திசையிலி அணி. அவை அனைத்தும் ஒன்று எனில் சமனி அணி.','definition');
+add(kinds,'triangular','Triangular matrices','முக்கோண அணிகள்',t`L=\begin{pmatrix}a&0\\b&c\end{pmatrix},\quad U=\begin{pmatrix}a&b\\0&c\end{pmatrix}`,
+ 'A lower triangular square matrix L has zeros above the main diagonal. An upper triangular matrix U has zeros below it. A diagonal matrix satisfies both tests.',
+ 'கீழ் முக்கோணச் சதுர அணி L இல் முதன்மை மூலைவிட்டத்திற்கு மேலேயும் மேல் முக்கோண அணி U இல் அதற்குக் கீழேயும் எல்லா உறுப்புகளும் பூச்சியம். மூலைவிட்ட அணி இரண்டு வகையிலும் அடங்கும்.','definition');
+add(kinds,'equal','Matrix equality','அணிகளின் சமத்தன்மை',t`A=B\iff a_{ij}=b_{ij}\quad(\forall i,j)`,
+ 'First require the same order. Then compare entries at every corresponding position, including zeros.',
+ 'முதலில் அணிகளின் வரிசை சமமாக இருக்க வேண்டும். அடுத்து பூச்சியங்கள் உட்பட ஒத்த இடங்களில் உள்ள எல்லா உறுப்புகளையும் ஒப்பிடுக.','definition');
+add('g10-ch3-matrix-ops','scale','Entrywise operations','உறுப்பு வாரியான செயல்கள்',t`\begin{aligned}(A\pm B)_{ij}&=a_{ij}\pm b_{ij}\\(kA)_{ij}&=k a_{ij}\end{aligned}`,
+ 'Add or subtract matrices of the same order. Scaling multiplies every entry by the same number k. Taking k equal to negative one gives the additive inverse.',
+ 'ஒரே வரிசையுள்ள அணிகளைக் கூட்டலாம் அல்லது கழிக்கலாம். திசையிலி k ஆல் ஒவ்வோர் உறுப்பையும் பெருக்குக. k இன் மதிப்பு −1 எனில் கூட்டல் நேர்மாறு கிடைக்கும்.','rule');
+add('g10-ch7-solids-and-units','box','Cuboid and cube','கனச்செவ்வகமும் கனசதுரமும்',t`\begin{aligned}S_l&=2h(l+b),& S&=2(lb+bh+hl)\\V&=lbh,& V_{a}&=a^3\\S_{l,a}&=4a^2,& S_a&=6a^2\end{aligned}`,
+ 'With length l, breadth b and height h, the lateral area omits the two bases. For a cube take every edge equal to a. Use square units for areas and cubic units for volume.',
+ 'நீளம் l, அகலம் b, உயரம் h. இரு அடிப்பரப்புகளையும் நீக்கினால் பக்கப் பரப்பளவு கிடைக்கும். கனசதுரத்தில் எல்லா விளிம்புகளின் நீளமும் a. பரப்பளவுக்குச் சதுர அலகும் கனஅளவுக்குக் கன அலகும் பயன்படுத்துக.');
+add('g10-ch7-sphere-hemisphere-surface','shell','Hollow sphere','உள்ளீடற்ற கோளம்',t`S=4\pi(R^2+r^2),\qquad 0<r<R`,
+ 'R is the outside radius and r the inside radius of a spherical shell. Count both surfaces for the total. For outside paint, count only the outer sphere.',
+ 'கோள ஓட்டின் வெளி ஆரம் R, உள் ஆரம் r. மொத்தப் பரப்பளவுக்கு இரு பரப்புகளையும் சேர்க்கவும். வெளிப்புறப் பூச்சுக்கு வெளிப்பரப்பை மட்டும் எடுக்கவும்.');
+add('g10-ch8-standard-deviation','initial','First n natural numbers','முதல் n இயல் எண்கள்',t`\sigma=\sqrt{\frac{n^2-1}{12}}`,
+ 'Use the population standard deviation of 1 through n, each counted once. For n equal to one the spread is zero.',
+ '1 முதல் n வரை ஒவ்வோர் எண்ணையும் ஒருமுறை எடுத்துக் கொண்டு மொத்தத் தரவின் திட்டவிலக்கத்தைக் காண்க. ஒரே ஒரு மதிப்பு இருந்தால் திட்டவிலக்கம் பூச்சியம்.');
+add('g10-ch8-probability','bounds','Sure and impossible events','உறுதியான நிகழ்ச்சியும் இயலாத நிகழ்ச்சியும்',t`P(S)=1,\qquad P(\varnothing)=0`,
+ 'Every outcome is in the sample space S. No outcome belongs to the empty event.',
+ 'கூறுவெளி S இல் எல்லா விளைவுகளும் உள்ளன. வெற்று நிகழ்ச்சியில் எந்த விளைவும் இல்லை.','rule');
+add(ops,'boolean','Boolean matrix','பூலியன் அணி',t`a_{ij}\in\{0,1\}\quad(\forall i,j)`,
+ 'Every entry must be zero or one. Rectangular matrices are allowed. Ordinary addition can take entries outside this set.',
+ 'ஒவ்வோர் உறுப்பும் பூச்சியம் அல்லது ஒன்று ஆக வேண்டும். செவ்வக அணியும் அமையும். சாதாரணக் கூட்டலில் இக்கணத்திற்கு வெளியே மதிப்பு வரலாம்.','definition');
+add(ops,'remainder','Least nonnegative remainder','மிகச் சிறிய குறையற்ற மீதி',t`a=mq+r,\qquad 0\le r<m`,
+ 'In this chapter use integer modulus m greater than one. For each integer a there is exactly one such remainder r with integer quotient q. Congruent integers can differ by any integer multiple of m.',
+ 'இப்பாடத்தில் ஒன்றை விடப் பெரிய முழு எண் m ஐ மட்டு என எடுத்துக்கொள்க. ஒவ்வொரு முழு எண் a க்கும் முழு எண் ஈவு q உடன் இத்தகைய மீதி r ஒன்றே உண்டு. ஒருங்கிசைவு பெற்ற முழு எண்களின் வித்தியாசம் m இன் முழு எண் மடங்காகும்.','rule');
+const logic='g12-ch12-truth-tables-and-equivalence';
+add(logic,'classify','Reading the final column','இறுதி நிரலைப் படித்தல்',t`p\lor\neg p\equiv T,\qquad p\land\neg p\equiv F`,
+ 'All true gives a tautology, all false a contradiction. Both values in the column give a contingency. Two statements are equivalent when their columns match in every row.',
+ 'அனைத்து வரிகளிலும் மெய் எனில் மெய்ம்மை, அனைத்திலும் பொய் எனில் முரண்பாடு. இரு மதிப்புகளும் வந்தால் கூற்றின் மெய்மதிப்பு சூழலைச் சாரும். ஒவ்வொரு வரியிலும் மெய்மதிப்புகள் ஒன்றாக இருந்தால் இரு கூற்றுகளும் சமானமானவை.','definition');
+add(logic,'repeat','Repetition and double negation','மீளச் செய்தலும் இரட்டை மறுப்பும்',t`p\lor p\equiv p,\quad p\land p\equiv p,\quad\neg\neg p\equiv p`,
+ 'Repeating a proposition under OR or AND preserves its value. Negating twice also restores it.',
+ 'ஒரு கூற்றை அதனுடனேயே அல்லது, மற்றும் ஆகிய இணைப்புகளில் சேர்த்தாலும் அதன் மதிப்பு மாறாது. இருமுறை மறுத்தாலும் அதே மதிப்பு கிடைக்கும்.','rule');
+add(logic,'constants','True and false','மெய்யும் பொய்யும்',t`\begin{aligned}p\land T&\equiv p,&p\lor F&\equiv p\\p\land F&\equiv F,&p\lor T&\equiv T\\\neg T&\equiv F,&\neg F&\equiv T\end{aligned}`,
+ 'One false input forces AND to be false. One true input forces inclusive OR to be true.',
+ 'மற்றும் இணைப்பில் ஒரு கூற்று பொய்யானாலும் முடிவு பொய். அல்லது இணைப்பில் ஒரு கூற்று மெய்யானாலும் முடிவு மெய்.','rule');
+add(logic,'grouping','Order and grouping','வரிசையும் தொகுத்தலும்',t`\begin{aligned}p\land q&\equiv q\land p\\p\lor q&\equiv q\lor p\\(p\land q)\land r&\equiv p\land(q\land r)\\(p\lor q)\lor r&\equiv p\lor(q\lor r)\end{aligned}`,
+ 'With just AND, every input must be true. With just inclusive OR, one true input suffices. Order and grouping do not affect these tests.',
+ 'மற்றும் மட்டும் இருந்தால் அனைத்தும் மெய்யாக வேண்டும். அல்லது மட்டும் இருந்தால் ஒன்று மெய்யானாலே போதும். வரிசை அல்லது தொகுப்பை மாற்றினாலும் முடிவு மாறாது.','rule');
+add(logic,'distribution','Distribution','பங்கீட்டு விதிகள்',t`\begin{aligned}p\land(q\lor r)&\equiv(p\land q)\lor(p\land r)\\p\lor(q\land r)&\equiv(p\lor q)\land(p\lor r)\end{aligned}`,
+ 'Apply the outside connective to each term inside the parentheses. The original inside connective links the two results.',
+ 'அடைப்புக்குறிக்கு வெளியே உள்ள இணைப்பை உள்ளே உள்ள ஒவ்வொரு கூற்றுக்கும் பயன்படுத்துக. கிடைக்கும் இரண்டையும் முதலில் உள்ளே இருந்த இணைப்பால் சேர்க்கவும்.','rule');
+add(logic,'absorption','Absorption','ஈர்ப்பு விதிகள்',t`p\lor(p\land q)\equiv p,\quad p\land(p\lor q)\equiv p`,
+ 'Test both values of p. In each expression, changing q alone cannot change the result.',
+ 'p இன் இரு மெய்மதிப்புகளையும் சோதிக்கவும். இரு கோவைகளிலும் q ஐ மட்டும் மாற்றினால் முடிவு மாறாது.','rule');
 module.exports=notes;
