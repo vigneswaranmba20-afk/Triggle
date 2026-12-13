@@ -1,0 +1,4918 @@
+[
+  {
+    "key": "g9-ch1",
+    "grade": 9,
+    "chapter": 1,
+    "books": {
+      "en": {
+        "volume": null,
+        "sha256": "e6890ec79f4ad09c42f4829f0a14f4fbc3c6814887c4ba14f2b3fa559638c037",
+        "printedStart": 1,
+        "pdfStart": 7
+      },
+      "ta": {
+        "volume": null,
+        "sha256": "f1ca8c449f3af848edd7ef844f47ebcf4b7f0c8ef2cb4a8a1ded32687c2e1303",
+        "printedStart": 1,
+        "pdfStart": 7
+      }
+    },
+    "topics": 7,
+    "entries": [
+      {
+        "id": "set-r1",
+        "topic": "set",
+        "type": "definition",
+        "record": "rules/0"
+      },
+      {
+        "id": "forms-r1",
+        "topic": "forms",
+        "type": "definition",
+        "record": "rules/0"
+      },
+      {
+        "id": "types-r1",
+        "topic": "types",
+        "type": "definition",
+        "record": "rules/0"
+      },
+      {
+        "id": "types-r2",
+        "topic": "types",
+        "type": "definition",
+        "record": "rules/1"
+      },
+      {
+        "id": "types-r3",
+        "topic": "types",
+        "type": "definition",
+        "record": "rules/2"
+      },
+      {
+        "id": "types-r4",
+        "topic": "types",
+        "type": "definition",
+        "record": "rules/3"
+      },
+      {
+        "id": "types-empty",
+        "topic": "types",
+        "type": "definition",
+        "record": "ideas/0"
+      },
+      {
+        "id": "types-singleton",
+        "topic": "types",
+        "type": "definition",
+        "record": "ideas/1"
+      },
+      {
+        "id": "types-finite",
+        "topic": "types",
+        "type": "definition",
+        "record": "ideas/2"
+      },
+      {
+        "id": "types-equal",
+        "topic": "types",
+        "type": "definition",
+        "record": "ideas/3"
+      },
+      {
+        "id": "operations-r1",
+        "topic": "operations",
+        "type": "definition",
+        "record": "rules/0"
+      },
+      {
+        "id": "operations-r2",
+        "topic": "operations",
+        "type": "definition",
+        "record": "rules/1"
+      },
+      {
+        "id": "operations-r3",
+        "topic": "operations",
+        "type": "definition",
+        "record": "rules/2"
+      },
+      {
+        "id": "properties-r1",
+        "topic": "properties",
+        "type": "rule",
+        "record": "rules/0"
+      },
+      {
+        "id": "properties-r2",
+        "topic": "properties",
+        "type": "rule",
+        "record": "rules/1"
+      },
+      {
+        "id": "properties-r3",
+        "topic": "properties",
+        "type": "rule",
+        "record": "rules/2"
+      },
+      {
+        "id": "properties-r4",
+        "topic": "properties",
+        "type": "rule",
+        "record": "rules/3"
+      },
+      {
+        "id": "properties-absorption",
+        "topic": "properties",
+        "type": "rule",
+        "record": "ideas/0"
+      },
+      {
+        "id": "properties-identity",
+        "topic": "properties",
+        "type": "rule",
+        "record": "ideas/1"
+      },
+      {
+        "id": "demorgan-r1",
+        "topic": "demorgan",
+        "type": "theorem",
+        "record": "rules/0"
+      },
+      {
+        "id": "demorgan-r2",
+        "topic": "demorgan",
+        "type": "theorem",
+        "record": "rules/1"
+      },
+      {
+        "id": "cardinality-r1",
+        "topic": "cardinality",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "cardinality-r2",
+        "topic": "cardinality",
+        "type": "formula",
+        "record": "rules/1"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "1.1",
+        "candidates": [
+          "set"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "1.2",
+        "candidates": [
+          "set"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "1.3",
+        "candidates": [
+          "forms"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "1.4",
+        "candidates": [
+          "types"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "1.5",
+        "candidates": [
+          "operations"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "1.6",
+        "candidates": [
+          "properties"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "1.7",
+        "candidates": [
+          "demorgan"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "1.8",
+        "candidates": [
+          "cardinality"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Check every named set class, properties including associativity, and Venn region conventions against sections 1.4–1.8.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g9-ch2",
+    "grade": 9,
+    "chapter": 2,
+    "books": {
+      "en": {
+        "volume": null,
+        "sha256": "e6890ec79f4ad09c42f4829f0a14f4fbc3c6814887c4ba14f2b3fa559638c037",
+        "printedStart": 41,
+        "pdfStart": 47
+      },
+      "ta": {
+        "volume": null,
+        "sha256": "f1ca8c449f3af848edd7ef844f47ebcf4b7f0c8ef2cb4a8a1ded32687c2e1303",
+        "printedStart": 43,
+        "pdfStart": 49
+      }
+    },
+    "topics": 8,
+    "entries": [
+      {
+        "id": "real1-r1",
+        "topic": "real1",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "real2-r1",
+        "topic": "real2",
+        "type": "definition",
+        "record": "rules/0"
+      },
+      {
+        "id": "real3-r1",
+        "topic": "real3",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "real4-r1",
+        "topic": "real4",
+        "type": "rule",
+        "record": "rules/0"
+      },
+      {
+        "id": "real4-r2",
+        "topic": "real4",
+        "type": "rule",
+        "record": "rules/1"
+      },
+      {
+        "id": "real4-indices",
+        "topic": "real4",
+        "type": "rule",
+        "record": "ideas/0"
+      },
+      {
+        "id": "real5-r1",
+        "topic": "real5",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "real6-r1",
+        "topic": "real6",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "real7-r1",
+        "topic": "real7",
+        "type": "rule",
+        "record": "rules/0"
+      },
+      {
+        "id": "real8-r1",
+        "topic": "real8",
+        "type": "formula",
+        "record": "rules/0"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "2.1",
+        "candidates": [
+          "real1",
+          "real8"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.2",
+        "candidates": [
+          "real1",
+          "real8"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.3",
+        "candidates": [
+          "real2",
+          "real8"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.4",
+        "candidates": [
+          "real3",
+          "real8"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.5",
+        "candidates": [
+          "real4",
+          "real8"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.6",
+        "candidates": [
+          "real5",
+          "real8"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.7",
+        "candidates": [
+          "real6",
+          "real8"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.8",
+        "candidates": [
+          "real7",
+          "real8"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Check decimal expansions and surd classifications, including non-terminating rational decimals and the radical domain.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g9-ch3",
+    "grade": 9,
+    "chapter": 3,
+    "books": {
+      "en": {
+        "volume": null,
+        "sha256": "e6890ec79f4ad09c42f4829f0a14f4fbc3c6814887c4ba14f2b3fa559638c037",
+        "printedStart": 78,
+        "pdfStart": 84
+      },
+      "ta": {
+        "volume": null,
+        "sha256": "f1ca8c449f3af848edd7ef844f47ebcf4b7f0c8ef2cb4a8a1ded32687c2e1303",
+        "printedStart": 84,
+        "pdfStart": 90
+      }
+    },
+    "topics": 10,
+    "entries": [
+      {
+        "id": "g9-ch3-intro-expressions-r1",
+        "topic": "g9-ch3-intro-expressions",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch3-what-is-polynomial-r1",
+        "topic": "g9-ch3-what-is-polynomial",
+        "type": "definition",
+        "record": "intro"
+      },
+      {
+        "id": "g9-ch3-degree-standard-form-r1",
+        "topic": "g9-ch3-degree-standard-form",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch3-zeros-roots-r1",
+        "topic": "g9-ch3-zeros-roots",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch3-remainder-factor-r1",
+        "topic": "g9-ch3-remainder-factor",
+        "type": "theorem",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch3-algebraic-identities-r1",
+        "topic": "g9-ch3-algebraic-identities",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch3-algebraic-identities-r2",
+        "topic": "g9-ch3-algebraic-identities",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g9-ch3-algebraic-identities-r3",
+        "topic": "g9-ch3-algebraic-identities",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g9-ch3-algebraic-identities-r4",
+        "topic": "g9-ch3-algebraic-identities",
+        "type": "formula",
+        "record": "rules/3"
+      },
+      {
+        "id": "g9-ch3-algebraic-identities-squares",
+        "topic": "g9-ch3-algebraic-identities",
+        "type": "formula",
+        "record": "ideas/0"
+      },
+      {
+        "id": "g9-ch3-factorisation-r1",
+        "topic": "g9-ch3-factorisation",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch3-polynomial-division-r1",
+        "topic": "g9-ch3-polynomial-division",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch3-gcd-r1",
+        "topic": "g9-ch3-gcd",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch3-linear-two-vars-r1",
+        "topic": "g9-ch3-linear-two-vars",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch3-linear-two-vars-r2",
+        "topic": "g9-ch3-linear-two-vars",
+        "type": "formula",
+        "record": "rules/1"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "3.1",
+        "candidates": [
+          "g9-ch3-intro-expressions"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.2",
+        "candidates": [
+          "g9-ch3-what-is-polynomial",
+          "g9-ch3-degree-standard-form",
+          "g9-ch3-zeros-roots"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.3",
+        "candidates": [
+          "g9-ch3-remainder-factor"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.4",
+        "candidates": [
+          "g9-ch3-algebraic-identities"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.5",
+        "candidates": [
+          "g9-ch3-factorisation"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.6",
+        "candidates": [
+          "g9-ch3-polynomial-division"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.7",
+        "candidates": [
+          "g9-ch3-gcd"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.8",
+        "candidates": [
+          "g9-ch3-linear-two-vars"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Reconcile the full identity list and zero-polynomial convention, and the exceptional linear-system cases.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g9-ch4",
+    "grade": 9,
+    "chapter": 4,
+    "books": {
+      "en": {
+        "volume": null,
+        "sha256": "e6890ec79f4ad09c42f4829f0a14f4fbc3c6814887c4ba14f2b3fa559638c037",
+        "printedStart": 138,
+        "pdfStart": 144
+      },
+      "ta": {
+        "volume": null,
+        "sha256": "f1ca8c449f3af848edd7ef844f47ebcf4b7f0c8ef2cb4a8a1ded32687c2e1303",
+        "printedStart": 149,
+        "pdfStart": 155
+      }
+    },
+    "topics": 7,
+    "entries": [
+      {
+        "id": "g9-ch4-section-4.1-r1",
+        "topic": "g9-ch4-section-4.1",
+        "type": "definition",
+        "record": "intro"
+      },
+      {
+        "id": "g9-ch4-section-4.1-line",
+        "topic": "g9-ch4-section-4.1",
+        "type": "rule",
+        "record": "ideas/0"
+      },
+      {
+        "id": "g9-ch4-section-4.2-r1",
+        "topic": "g9-ch4-section-4.2",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch4-section-4.2-r2",
+        "topic": "g9-ch4-section-4.2",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g9-ch4-section-4.3-r1",
+        "topic": "g9-ch4-section-4.3",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch4-section-4.4-r1",
+        "topic": "g9-ch4-section-4.4",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch4-section-4.5-r1",
+        "topic": "g9-ch4-section-4.5",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch4-section-4.6-r1",
+        "topic": "g9-ch4-section-4.6",
+        "type": "theorem",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch4-section-4.7-r1",
+        "topic": "g9-ch4-section-4.7",
+        "type": "definition",
+        "record": "intro"
+      },
+      {
+        "id": "g9-ch4-section-4.7-median",
+        "topic": "g9-ch4-section-4.7",
+        "type": "theorem",
+        "record": "ideas/0"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "4.1",
+        "candidates": [
+          "g9-ch4-section-4.1"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.2",
+        "candidates": [
+          "g9-ch4-section-4.2"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.3",
+        "candidates": [
+          "g9-ch4-section-4.3"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.4",
+        "candidates": [
+          "g9-ch4-section-4.4"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.5",
+        "candidates": [
+          "g9-ch4-section-4.5"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.6",
+        "candidates": [
+          "g9-ch4-section-4.6"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.7",
+        "candidates": [
+          "g9-ch4-section-4.7"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Check circle theorem hypotheses, converses and all four triangle centre constructions.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g9-ch5",
+    "grade": 9,
+    "chapter": 5,
+    "books": {
+      "en": {
+        "volume": null,
+        "sha256": "e6890ec79f4ad09c42f4829f0a14f4fbc3c6814887c4ba14f2b3fa559638c037",
+        "printedStart": 185,
+        "pdfStart": 191
+      },
+      "ta": {
+        "volume": null,
+        "sha256": "f1ca8c449f3af848edd7ef844f47ebcf4b7f0c8ef2cb4a8a1ded32687c2e1303",
+        "printedStart": 197,
+        "pdfStart": 203
+      }
+    },
+    "topics": 7,
+    "entries": [
+      {
+        "id": "g9-ch5-section-5.1-r1",
+        "topic": "g9-ch5-section-5.1",
+        "type": "definition",
+        "record": "intro"
+      },
+      {
+        "id": "g9-ch5-section-5.2-r1",
+        "topic": "g9-ch5-section-5.2",
+        "type": "definition",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch5-distance-formula-r1",
+        "topic": "g9-ch5-distance-formula",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch5-section-5.4-r1",
+        "topic": "g9-ch5-section-5.4",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch5-section-5.5-r1",
+        "topic": "g9-ch5-section-5.5",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch5-section-5.5-r2",
+        "topic": "g9-ch5-section-5.5",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g9-ch5-section-5.6-r1",
+        "topic": "g9-ch5-section-5.6",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch5-section-5.7-r1",
+        "topic": "g9-ch5-section-5.7",
+        "type": "formula",
+        "record": "rules/0"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "5.1",
+        "candidates": [
+          "g9-ch5-section-5.1"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "5.2",
+        "candidates": [
+          "g9-ch5-section-5.2"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "5.3",
+        "candidates": [
+          "g9-ch5-distance-formula"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "5.4",
+        "candidates": [
+          "g9-ch5-section-5.4"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "5.5",
+        "candidates": [
+          "g9-ch5-section-5.5"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "5.6",
+        "candidates": [
+          "g9-ch5-section-5.6"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "5.7",
+        "candidates": [
+          "g9-ch5-section-5.7"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Confirm coordinate orientation and ordered section ratios in each medium.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g9-ch6",
+    "grade": 9,
+    "chapter": 6,
+    "books": {
+      "en": {
+        "volume": null,
+        "sha256": "e6890ec79f4ad09c42f4829f0a14f4fbc3c6814887c4ba14f2b3fa559638c037",
+        "printedStart": 222,
+        "pdfStart": 228
+      },
+      "ta": {
+        "volume": null,
+        "sha256": "f1ca8c449f3af848edd7ef844f47ebcf4b7f0c8ef2cb4a8a1ded32687c2e1303",
+        "printedStart": 236,
+        "pdfStart": 242
+      }
+    },
+    "topics": 4,
+    "entries": [
+      {
+        "id": "g9-ch6-section-6.1-r1",
+        "topic": "g9-ch6-section-6.1",
+        "type": "definition",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch6-section-6.2-r1",
+        "topic": "g9-ch6-section-6.2",
+        "type": "table",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch6-section-6.3-r1",
+        "topic": "g9-ch6-section-6.3",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch6-section-6.3-r2",
+        "topic": "g9-ch6-section-6.3",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g9-ch6-section-6.3-r3",
+        "topic": "g9-ch6-section-6.3",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g9-ch6-section-6.4-r1",
+        "topic": "g9-ch6-section-6.4",
+        "type": "formula",
+        "record": "rules/0"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "6.1",
+        "candidates": [
+          "g9-ch6-section-6.1"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "6.2",
+        "candidates": [
+          "g9-ch6-section-6.2"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "6.3",
+        "candidates": [
+          "g9-ch6-section-6.3"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "6.4",
+        "candidates": [
+          "g9-ch6-section-6.4"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Compare the printed table lookup method, including minute conversion, against 6.4.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g9-ch7",
+    "grade": 9,
+    "chapter": 7,
+    "books": {
+      "en": {
+        "volume": null,
+        "sha256": "e6890ec79f4ad09c42f4829f0a14f4fbc3c6814887c4ba14f2b3fa559638c037",
+        "printedStart": 248,
+        "pdfStart": 254
+      },
+      "ta": {
+        "volume": null,
+        "sha256": "f1ca8c449f3af848edd7ef844f47ebcf4b7f0c8ef2cb4a8a1ded32687c2e1303",
+        "printedStart": 262,
+        "pdfStart": 268
+      }
+    },
+    "topics": 4,
+    "entries": [
+      {
+        "id": "g9-ch7-heron-r1",
+        "topic": "g9-ch7-heron",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch7-quadrilateral-r1",
+        "topic": "g9-ch7-quadrilateral",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch7-surface-r1",
+        "topic": "g9-ch7-surface",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-ch7-volume-r1",
+        "topic": "g9-ch7-volume",
+        "type": "formula",
+        "record": "rules/0"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "7.1",
+        "candidates": [],
+        "editorialLinks": [
+          "g9-ch7-heron"
+        ],
+        "status": "introductory context mapped"
+      },
+      {
+        "id": "7.2",
+        "candidates": [
+          "g9-ch7-heron"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "7.3",
+        "candidates": [
+          "g9-ch7-quadrilateral"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "7.4",
+        "candidates": [
+          "g9-ch7-surface"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "7.5",
+        "candidates": [
+          "g9-ch7-volume"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Review the opening recall material in 7.1 and which diagonals yield two interior triangles in 7.3.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g9-ch8",
+    "grade": 9,
+    "chapter": 8,
+    "books": {
+      "en": {
+        "volume": null,
+        "sha256": "e6890ec79f4ad09c42f4829f0a14f4fbc3c6814887c4ba14f2b3fa559638c037",
+        "printedStart": 266,
+        "pdfStart": 272
+      },
+      "ta": {
+        "volume": null,
+        "sha256": "f1ca8c449f3af848edd7ef844f47ebcf4b7f0c8ef2cb4a8a1ded32687c2e1303",
+        "printedStart": 281,
+        "pdfStart": 287
+      }
+    },
+    "topics": 6,
+    "entries": [
+      {
+        "id": "g9-stats-introduction-r1",
+        "topic": "g9-stats-introduction",
+        "type": "definition",
+        "record": "intro"
+      },
+      {
+        "id": "g9-stats-collection-r1",
+        "topic": "g9-stats-collection",
+        "type": "definition",
+        "record": "intro"
+      },
+      {
+        "id": "g9-stats-centre-r1",
+        "topic": "g9-stats-centre",
+        "type": "definition",
+        "record": "intro"
+      },
+      {
+        "id": "g9-stats-mean-r1",
+        "topic": "g9-stats-mean",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-stats-mean-assumed",
+        "topic": "g9-stats-mean",
+        "type": "formula",
+        "record": "ideas/0"
+      },
+      {
+        "id": "g9-stats-median-r1",
+        "topic": "g9-stats-median",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g9-stats-mode-r1",
+        "topic": "g9-stats-mode",
+        "type": "definition",
+        "record": "intro"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "8.1",
+        "candidates": [
+          "g9-stats-introduction"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "8.2",
+        "candidates": [
+          "g9-stats-collection"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "8.3",
+        "candidates": [
+          "g9-stats-centre"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "8.4",
+        "candidates": [
+          "g9-stats-mean"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "8.5",
+        "candidates": [
+          "g9-stats-median"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "8.6",
+        "candidates": [
+          "g9-stats-mode"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Reconcile grouped data, tie conventions for mode, and sorted positions for even sample counts.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g9-ch9",
+    "grade": 9,
+    "chapter": 9,
+    "books": {
+      "en": {
+        "volume": null,
+        "sha256": "e6890ec79f4ad09c42f4829f0a14f4fbc3c6814887c4ba14f2b3fa559638c037",
+        "printedStart": 291,
+        "pdfStart": 297
+      },
+      "ta": {
+        "volume": null,
+        "sha256": "f1ca8c449f3af848edd7ef844f47ebcf4b7f0c8ef2cb4a8a1ded32687c2e1303",
+        "printedStart": 307,
+        "pdfStart": 313
+      }
+    },
+    "topics": 5,
+    "entries": [
+      {
+        "id": "probability-1-r1",
+        "topic": "probability-1",
+        "type": "definition",
+        "record": "rules/0"
+      },
+      {
+        "id": "probability-2-r1",
+        "topic": "probability-2",
+        "type": "definition",
+        "record": "rules/0"
+      },
+      {
+        "id": "probability-3-r1",
+        "topic": "probability-3",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "probability-4-r1",
+        "topic": "probability-4",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "probability-5-r1",
+        "topic": "probability-5",
+        "type": "formula",
+        "record": "rules/0"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "9.1",
+        "candidates": [
+          "probability-1"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "9.2",
+        "candidates": [
+          "probability-2"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "9.3",
+        "candidates": [
+          "probability-3"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "9.4",
+        "candidates": [
+          "probability-4"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "9.5",
+        "candidates": [
+          "probability-5"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Compare definitions of event types and conditional assumptions about equal likelihood.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g10-ch1",
+    "grade": 10,
+    "chapter": 1,
+    "books": {
+      "en": {
+        "volume": null,
+        "sha256": "602eb88de6fc05200199bcb4c31e7b8a02175513c6ac2594e49b479cc6aec09d",
+        "printedStart": 1,
+        "pdfStart": 7
+      },
+      "ta": {
+        "volume": null,
+        "sha256": "6c6629e39b3ba5c7fccf43c320dc54eec56f7aed393895409eaaad1a7907b22f",
+        "printedStart": 1,
+        "pdfStart": 7
+      }
+    },
+    "topics": 10,
+    "entries": [
+      {
+        "id": "g10-ch1-section-1-r1",
+        "topic": "g10-ch1-section-1",
+        "type": "definition",
+        "record": "intro"
+      },
+      {
+        "id": "g10-ch1-section-2-r1",
+        "topic": "g10-ch1-section-2",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch1-section-3-r1",
+        "topic": "g10-ch1-section-3",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch1-section-3-r2",
+        "topic": "g10-ch1-section-3",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g10-ch1-section-4-r1",
+        "topic": "g10-ch1-section-4",
+        "type": "definition",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch1-section-5-r1",
+        "topic": "g10-ch1-section-5",
+        "type": "definition",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch1-section-6-r1",
+        "topic": "g10-ch1-section-6",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch1-section-7-r1",
+        "topic": "g10-ch1-section-7",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch1-section-7-onto",
+        "topic": "g10-ch1-section-7",
+        "type": "definition",
+        "record": "ideas/0"
+      },
+      {
+        "id": "g10-ch1-section-8-r1",
+        "topic": "g10-ch1-section-8",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch1-section-9-r1",
+        "topic": "g10-ch1-section-9",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch1-section-10-r1",
+        "topic": "g10-ch1-section-10",
+        "type": "formula",
+        "record": "rules/0"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "1.1",
+        "candidates": [
+          "g10-ch1-section-1"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "1.2",
+        "candidates": [
+          "g10-ch1-section-2"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "1.3",
+        "candidates": [
+          "g10-ch1-section-3"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "1.4",
+        "candidates": [
+          "g10-ch1-section-4"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "1.5",
+        "candidates": [
+          "g10-ch1-section-5"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "1.6",
+        "candidates": [
+          "g10-ch1-section-6"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "1.7",
+        "candidates": [
+          "g10-ch1-section-7"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "1.8",
+        "candidates": [
+          "g10-ch1-section-8"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "1.9",
+        "candidates": [
+          "g10-ch1-section-9"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "1.10",
+        "candidates": [
+          "g10-ch1-section-10"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Check coverage of special functions and all prescribed graph families, including restrictions.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g10-ch2",
+    "grade": 10,
+    "chapter": 2,
+    "books": {
+      "en": {
+        "volume": null,
+        "sha256": "602eb88de6fc05200199bcb4c31e7b8a02175513c6ac2594e49b479cc6aec09d",
+        "printedStart": 36,
+        "pdfStart": 42
+      },
+      "ta": {
+        "volume": null,
+        "sha256": "6c6629e39b3ba5c7fccf43c320dc54eec56f7aed393895409eaaad1a7907b22f",
+        "printedStart": 37,
+        "pdfStart": 43
+      }
+    },
+    "topics": 15,
+    "entries": [
+      {
+        "id": "g10-ch2-division-r1",
+        "topic": "g10-ch2-division",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch2-gcd-r1",
+        "topic": "g10-ch2-gcd",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch2-bezout-r1",
+        "topic": "g10-ch2-bezout",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch2-primes-r1",
+        "topic": "g10-ch2-primes",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch2-primes-r2",
+        "topic": "g10-ch2-primes",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g10-ch2-primes-lcm",
+        "topic": "g10-ch2-primes",
+        "type": "theorem",
+        "record": "ideas/0"
+      },
+      {
+        "id": "g10-ch2-modulo-r1",
+        "topic": "g10-ch2-modulo",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch2-congruence-r1",
+        "topic": "g10-ch2-congruence",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch2-sequence-r1",
+        "topic": "g10-ch2-sequence",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch2-recursive-r1",
+        "topic": "g10-ch2-recursive",
+        "type": "rule",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch2-ap-r1",
+        "topic": "g10-ch2-ap",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch2-ap-nth-r1",
+        "topic": "g10-ch2-ap-nth",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch2-ap-sum-r1",
+        "topic": "g10-ch2-ap-sum",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch2-ap-sum-r2",
+        "topic": "g10-ch2-ap-sum",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g10-ch2-gp-r1",
+        "topic": "g10-ch2-gp",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch2-gp-sum-r1",
+        "topic": "g10-ch2-gp-sum",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch2-gp-sum-r2",
+        "topic": "g10-ch2-gp-sum",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g10-ch2-gp-infinite-r1",
+        "topic": "g10-ch2-gp-infinite",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch2-special-r1",
+        "topic": "g10-ch2-special",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch2-special-r2",
+        "topic": "g10-ch2-special",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g10-ch2-special-r3",
+        "topic": "g10-ch2-special",
+        "type": "formula",
+        "record": "rules/2"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "2.1",
+        "candidates": [
+          "g10-ch2-division"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.2",
+        "candidates": [
+          "g10-ch2-division"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.3",
+        "candidates": [
+          "g10-ch2-gcd",
+          "g10-ch2-bezout"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.4",
+        "candidates": [
+          "g10-ch2-primes"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.5",
+        "candidates": [
+          "g10-ch2-modulo",
+          "g10-ch2-congruence"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.6",
+        "candidates": [
+          "g10-ch2-sequence",
+          "g10-ch2-recursive"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.7",
+        "candidates": [
+          "g10-ch2-ap",
+          "g10-ch2-ap-nth"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.8",
+        "candidates": [
+          "g10-ch2-ap-sum"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.9",
+        "candidates": [
+          "g10-ch2-gp"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.10",
+        "candidates": [
+          "g10-ch2-gp-sum",
+          "g10-ch2-gp-infinite"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.11",
+        "candidates": [
+          "g10-ch2-special"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Reconcile prime factorisation, congruence properties and all special series conventions.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g10-ch3",
+    "grade": 10,
+    "chapter": 3,
+    "books": {
+      "en": {
+        "volume": null,
+        "sha256": "602eb88de6fc05200199bcb4c31e7b8a02175513c6ac2594e49b479cc6aec09d",
+        "printedStart": 85,
+        "pdfStart": 91
+      },
+      "ta": {
+        "volume": null,
+        "sha256": "6c6629e39b3ba5c7fccf43c320dc54eec56f7aed393895409eaaad1a7907b22f",
+        "printedStart": 86,
+        "pdfStart": 92
+      }
+    },
+    "topics": 14,
+    "entries": [
+      {
+        "id": "g10-ch3-linear-3vars-r1",
+        "topic": "g10-ch3-linear-3vars",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch3-poly-gcd-r1",
+        "topic": "g10-ch3-poly-gcd",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch3-poly-lcm-law-r1",
+        "topic": "g10-ch3-poly-lcm-law",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch3-rational-excluded-r1",
+        "topic": "g10-ch3-rational-excluded",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch3-rational-ops-r1",
+        "topic": "g10-ch3-rational-ops",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch3-poly-sqrt-r1",
+        "topic": "g10-ch3-poly-sqrt",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch3-quad-form-r1",
+        "topic": "g10-ch3-quad-form",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch3-quad-solve-r1",
+        "topic": "g10-ch3-quad-solve",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch3-discriminant-r1",
+        "topic": "g10-ch3-discriminant",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch3-roots-coeff-r1",
+        "topic": "g10-ch3-roots-coeff",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch3-variations-r1",
+        "topic": "g10-ch3-variations",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch3-quad-graphs-r1",
+        "topic": "g10-ch3-quad-graphs",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch3-matrix-types-r1",
+        "topic": "g10-ch3-matrix-types",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch3-matrix-ops-r1",
+        "topic": "g10-ch3-matrix-ops",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch3-matrix-ops-transpose",
+        "topic": "g10-ch3-matrix-ops",
+        "type": "rule",
+        "record": "ideas/0"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "3.1",
+        "candidates": [
+          "g10-ch3-linear-3vars"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.2",
+        "candidates": [
+          "g10-ch3-linear-3vars"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.3",
+        "candidates": [
+          "g10-ch3-poly-gcd",
+          "g10-ch3-poly-lcm-law"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.4",
+        "candidates": [
+          "g10-ch3-rational-excluded",
+          "g10-ch3-rational-ops"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.5",
+        "candidates": [
+          "g10-ch3-poly-sqrt"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.6",
+        "candidates": [
+          "g10-ch3-quad-form",
+          "g10-ch3-quad-solve",
+          "g10-ch3-discriminant",
+          "g10-ch3-roots-coeff"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.7",
+        "candidates": [
+          "g10-ch3-variations"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.8",
+        "candidates": [
+          "g10-ch3-quad-graphs"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.9",
+        "candidates": [
+          "g10-ch3-matrix-types",
+          "g10-ch3-matrix-ops"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Check polynomial normalisation, branches of square roots, exceptional quadratic cases and matrix operations.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g10-ch4",
+    "grade": 10,
+    "chapter": 4,
+    "books": {
+      "en": {
+        "volume": null,
+        "sha256": "602eb88de6fc05200199bcb4c31e7b8a02175513c6ac2594e49b479cc6aec09d",
+        "printedStart": 161,
+        "pdfStart": 167
+      },
+      "ta": {
+        "volume": null,
+        "sha256": "6c6629e39b3ba5c7fccf43c320dc54eec56f7aed393895409eaaad1a7907b22f",
+        "printedStart": 165,
+        "pdfStart": 171
+      }
+    },
+    "topics": 12,
+    "entries": [
+      {
+        "id": "g10-ch4-similarity-vs-congruence-r1",
+        "topic": "g10-ch4-similarity-vs-congruence",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch4-similarity-criteria-r1",
+        "topic": "g10-ch4-similarity-criteria",
+        "type": "rule",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch4-similarity-results-r1",
+        "topic": "g10-ch4-similarity-results",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch4-similar-construction-r1",
+        "topic": "g10-ch4-similar-construction",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch4-bpt-thales-r1",
+        "topic": "g10-ch4-bpt-thales",
+        "type": "theorem",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch4-converse-bpt-r1",
+        "topic": "g10-ch4-converse-bpt",
+        "type": "theorem",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch4-angle-bisector-r1",
+        "topic": "g10-ch4-angle-bisector",
+        "type": "theorem",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch4-converse-abt-r1",
+        "topic": "g10-ch4-converse-abt",
+        "type": "theorem",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch4-triangle-construction-r1",
+        "topic": "g10-ch4-triangle-construction",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch4-pythagoras-r1",
+        "topic": "g10-ch4-pythagoras",
+        "type": "theorem",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch4-circles-tangents-r1",
+        "topic": "g10-ch4-circles-tangents",
+        "type": "theorem",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch4-circles-tangents-radius",
+        "topic": "g10-ch4-circles-tangents",
+        "type": "formula",
+        "record": "ideas/0"
+      },
+      {
+        "id": "g10-ch4-concurrency-r1",
+        "topic": "g10-ch4-concurrency",
+        "type": "theorem",
+        "record": "rules/0"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "4.1",
+        "candidates": [
+          "g10-ch4-similarity-vs-congruence"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.2",
+        "candidates": [
+          "g10-ch4-similarity-vs-congruence",
+          "g10-ch4-similarity-criteria",
+          "g10-ch4-similarity-results",
+          "g10-ch4-similar-construction"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.3",
+        "candidates": [
+          "g10-ch4-bpt-thales",
+          "g10-ch4-converse-bpt",
+          "g10-ch4-angle-bisector",
+          "g10-ch4-converse-abt",
+          "g10-ch4-triangle-construction"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.4",
+        "candidates": [
+          "g10-ch4-pythagoras"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.5",
+        "candidates": [
+          "g10-ch4-circles-tangents"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.6",
+        "candidates": [
+          "g10-ch4-concurrency"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Review similarity constructions, tangent configurations, converse statements and signed versus unsigned ratios.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g10-ch5",
+    "grade": 10,
+    "chapter": 5,
+    "books": {
+      "en": {
+        "volume": null,
+        "sha256": "602eb88de6fc05200199bcb4c31e7b8a02175513c6ac2594e49b479cc6aec09d",
+        "printedStart": 203,
+        "pdfStart": 209
+      },
+      "ta": {
+        "volume": null,
+        "sha256": "6c6629e39b3ba5c7fccf43c320dc54eec56f7aed393895409eaaad1a7907b22f",
+        "printedStart": 210,
+        "pdfStart": 216
+      }
+    },
+    "topics": 12,
+    "entries": [
+      {
+        "id": "g10-ch5-distance-midpoint-centroid-r1",
+        "topic": "g10-ch5-distance-midpoint-centroid",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch5-area-triangle-r1",
+        "topic": "g10-ch5-area-triangle",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch5-collinearity-r1",
+        "topic": "g10-ch5-collinearity",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch5-area-quadrilateral-r1",
+        "topic": "g10-ch5-area-quadrilateral",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch5-inclination-slope-r1",
+        "topic": "g10-ch5-inclination-slope",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch5-parallel-perpendicular-slopes-r1",
+        "topic": "g10-ch5-parallel-perpendicular-slopes",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch5-axes-and-parallel-lines-r1",
+        "topic": "g10-ch5-axes-and-parallel-lines",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch5-slope-intercept-form-r1",
+        "topic": "g10-ch5-slope-intercept-form",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch5-point-slope-and-two-point-r1",
+        "topic": "g10-ch5-point-slope-and-two-point",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch5-point-slope-and-two-point-two-points",
+        "topic": "g10-ch5-point-slope-and-two-point",
+        "type": "formula",
+        "record": "ideas/0"
+      },
+      {
+        "id": "g10-ch5-intercept-form-r1",
+        "topic": "g10-ch5-intercept-form",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch5-general-form-r1",
+        "topic": "g10-ch5-general-form",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch5-general-form-r2",
+        "topic": "g10-ch5-general-form",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g10-ch5-parallel-perpendicular-general-r1",
+        "topic": "g10-ch5-parallel-perpendicular-general",
+        "type": "formula",
+        "record": "rules/0"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "5.1",
+        "candidates": [
+          "g10-ch5-distance-midpoint-centroid"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "5.2",
+        "candidates": [
+          "g10-ch5-area-triangle",
+          "g10-ch5-collinearity"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "5.3",
+        "candidates": [
+          "g10-ch5-area-quadrilateral"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "5.4",
+        "candidates": [
+          "g10-ch5-inclination-slope",
+          "g10-ch5-parallel-perpendicular-slopes"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "5.5",
+        "candidates": [
+          "g10-ch5-axes-and-parallel-lines",
+          "g10-ch5-slope-intercept-form",
+          "g10-ch5-point-slope-and-two-point",
+          "g10-ch5-intercept-form"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "5.6",
+        "candidates": [
+          "g10-ch5-general-form",
+          "g10-ch5-parallel-perpendicular-general"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Check excluded slopes and intercepts, horizontal or vertical lines and polygon vertex order.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g10-ch6",
+    "grade": 10,
+    "chapter": 6,
+    "books": {
+      "en": {
+        "volume": null,
+        "sha256": "602eb88de6fc05200199bcb4c31e7b8a02175513c6ac2594e49b479cc6aec09d",
+        "printedStart": 239,
+        "pdfStart": 245
+      },
+      "ta": {
+        "volume": null,
+        "sha256": "6c6629e39b3ba5c7fccf43c320dc54eec56f7aed393895409eaaad1a7907b22f",
+        "printedStart": 247,
+        "pdfStart": 253
+      }
+    },
+    "topics": 10,
+    "entries": [
+      {
+        "id": "g10-ch6-trig-ratios-r1",
+        "topic": "g10-ch6-trig-ratios",
+        "type": "definition",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch6-quotient-reciprocal-r1",
+        "topic": "g10-ch6-quotient-reciprocal",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch6-complementary-angles-r1",
+        "topic": "g10-ch6-complementary-angles",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch6-standard-angles-r1",
+        "topic": "g10-ch6-standard-angles",
+        "type": "table",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch6-identity-sin-cos-r1",
+        "topic": "g10-ch6-identity-sin-cos",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch6-identity-sec-cosec-r1",
+        "topic": "g10-ch6-identity-sec-cosec",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch6-proving-identities-r1",
+        "topic": "g10-ch6-proving-identities",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch6-angle-elevation-r1",
+        "topic": "g10-ch6-angle-elevation",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch6-angle-depression-r1",
+        "topic": "g10-ch6-angle-depression",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch6-combined-elevation-depression-r1",
+        "topic": "g10-ch6-combined-elevation-depression",
+        "type": "formula",
+        "record": "rules/0"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "6.1",
+        "candidates": [
+          "g10-ch6-trig-ratios",
+          "g10-ch6-quotient-reciprocal",
+          "g10-ch6-complementary-angles",
+          "g10-ch6-standard-angles"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "6.2",
+        "candidates": [
+          "g10-ch6-identity-sin-cos",
+          "g10-ch6-identity-sec-cosec",
+          "g10-ch6-proving-identities"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "6.3",
+        "candidates": [
+          "g10-ch6-angle-elevation",
+          "g10-ch6-angle-depression",
+          "g10-ch6-combined-elevation-depression"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Compare the angle table and observer-height sign conventions in both media.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g10-ch7",
+    "grade": 10,
+    "chapter": 7,
+    "books": {
+      "en": {
+        "volume": null,
+        "sha256": "602eb88de6fc05200199bcb4c31e7b8a02175513c6ac2594e49b479cc6aec09d",
+        "printedStart": 269,
+        "pdfStart": 275
+      },
+      "ta": {
+        "volume": null,
+        "sha256": "6c6629e39b3ba5c7fccf43c320dc54eec56f7aed393895409eaaad1a7907b22f",
+        "printedStart": 277,
+        "pdfStart": 283
+      }
+    },
+    "topics": 9,
+    "entries": [
+      {
+        "id": "g10-ch7-solids-and-units-r1",
+        "topic": "g10-ch7-solids-and-units",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch7-cylinder-surface-area-r1",
+        "topic": "g10-ch7-cylinder-surface-area",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch7-cone-slant-surface-r1",
+        "topic": "g10-ch7-cone-slant-surface",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch7-sphere-hemisphere-surface-r1",
+        "topic": "g10-ch7-sphere-hemisphere-surface",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch7-frustum-surface-volume-r1",
+        "topic": "g10-ch7-frustum-surface-volume",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch7-volumes-cylinder-cone-r1",
+        "topic": "g10-ch7-volumes-cylinder-cone",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch7-volumes-sphere-hemisphere-r1",
+        "topic": "g10-ch7-volumes-sphere-hemisphere",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch7-combined-solids-r1",
+        "topic": "g10-ch7-combined-solids",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch7-conversion-volume-conservation-r1",
+        "topic": "g10-ch7-conversion-volume-conservation",
+        "type": "formula",
+        "record": "rules/0"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "7.1",
+        "candidates": [
+          "g10-ch7-solids-and-units"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "7.2",
+        "candidates": [
+          "g10-ch7-cylinder-surface-area",
+          "g10-ch7-cone-slant-surface",
+          "g10-ch7-sphere-hemisphere-surface",
+          "g10-ch7-frustum-surface-volume"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "7.3",
+        "candidates": [
+          "g10-ch7-frustum-surface-volume",
+          "g10-ch7-volumes-cylinder-cone",
+          "g10-ch7-volumes-sphere-hemisphere"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "7.4",
+        "candidates": [
+          "g10-ch7-combined-solids"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "7.5",
+        "candidates": [
+          "g10-ch7-conversion-volume-conservation"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Reconcile solid and hollow surfaces, open ends and volume-conservation conditions.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g10-ch8",
+    "grade": 10,
+    "chapter": 8,
+    "books": {
+      "en": {
+        "volume": null,
+        "sha256": "602eb88de6fc05200199bcb4c31e7b8a02175513c6ac2594e49b479cc6aec09d",
+        "printedStart": 301,
+        "pdfStart": 307
+      },
+      "ta": {
+        "volume": null,
+        "sha256": "6c6629e39b3ba5c7fccf43c320dc54eec56f7aed393895409eaaad1a7907b22f",
+        "printedStart": 309,
+        "pdfStart": 315
+      }
+    },
+    "topics": 15,
+    "entries": [
+      {
+        "id": "g10-ch8-mean-r1",
+        "topic": "g10-ch8-mean",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch8-range-r1",
+        "topic": "g10-ch8-range",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch8-deviations-r1",
+        "topic": "g10-ch8-deviations",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch8-variance-r1",
+        "topic": "g10-ch8-variance",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch8-standard-deviation-r1",
+        "topic": "g10-ch8-standard-deviation",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch8-ungrouped-methods-r1",
+        "topic": "g10-ch8-ungrouped-methods",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch8-grouped-data-r1",
+        "topic": "g10-ch8-grouped-data",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch8-coefficient-of-variation-r1",
+        "topic": "g10-ch8-coefficient-of-variation",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch8-sample-space-r1",
+        "topic": "g10-ch8-sample-space",
+        "type": "definition",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch8-tree-diagrams-r1",
+        "topic": "g10-ch8-tree-diagrams",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch8-event-types-r1",
+        "topic": "g10-ch8-event-types",
+        "type": "definition",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch8-event-types-r2",
+        "topic": "g10-ch8-event-types",
+        "type": "definition",
+        "record": "rules/1"
+      },
+      {
+        "id": "g10-ch8-probability-r1",
+        "topic": "g10-ch8-probability",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch8-event-algebra-r1",
+        "topic": "g10-ch8-event-algebra",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch8-addition-two-r1",
+        "topic": "g10-ch8-addition-two",
+        "type": "theorem",
+        "record": "rules/0"
+      },
+      {
+        "id": "g10-ch8-addition-three-r1",
+        "topic": "g10-ch8-addition-three",
+        "type": "theorem",
+        "record": "rules/0"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "8.1",
+        "candidates": [
+          "g10-ch8-mean"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "8.2",
+        "candidates": [
+          "g10-ch8-range",
+          "g10-ch8-deviations",
+          "g10-ch8-variance",
+          "g10-ch8-standard-deviation",
+          "g10-ch8-ungrouped-methods",
+          "g10-ch8-grouped-data"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "8.3",
+        "candidates": [
+          "g10-ch8-coefficient-of-variation"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "8.4",
+        "candidates": [
+          "g10-ch8-sample-space",
+          "g10-ch8-tree-diagrams",
+          "g10-ch8-event-types",
+          "g10-ch8-probability"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "8.5",
+        "candidates": [
+          "g10-ch8-event-algebra"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "8.6",
+        "candidates": [
+          "g10-ch8-addition-two",
+          "g10-ch8-addition-three"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Review population weights, nonzero means and sample-space assumptions for addition laws.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g12-ch1",
+    "grade": 12,
+    "chapter": 1,
+    "books": {
+      "en": {
+        "volume": 1,
+        "sha256": "d930d0c7d4ca52ebdbceeeca3e2f11e372b0874024f69691b63a639d067feb3a",
+        "printedStart": 1,
+        "pdfStart": 9
+      },
+      "ta": {
+        "volume": 1,
+        "sha256": "2aed3006325727da9cb9be4eaadb76d89586b71677200652c8c95b4ad66845e8",
+        "printedStart": 1,
+        "pdfStart": 9
+      }
+    },
+    "topics": 11,
+    "entries": [
+      {
+        "id": "lab-0-r1",
+        "topic": "lab-0",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "lab-0-r2",
+        "topic": "lab-0",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "lab-0-matrix",
+        "topic": "lab-0",
+        "type": "definition",
+        "record": "ideas/0"
+      },
+      {
+        "id": "lab-1-r1",
+        "topic": "lab-1",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "lab-1-r2",
+        "topic": "lab-1",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "lab-1-adjugate",
+        "topic": "lab-1",
+        "type": "theorem",
+        "record": "ideas/0"
+      },
+      {
+        "id": "lab-2-r1",
+        "topic": "lab-2",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "lab-3-r1",
+        "topic": "lab-3",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "lab-4-r1",
+        "topic": "lab-4",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "lab-5-r1",
+        "topic": "lab-5",
+        "type": "rule",
+        "record": "rules/0"
+      },
+      {
+        "id": "lab-6-r1",
+        "topic": "lab-6",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "lab-7-r1",
+        "topic": "lab-7",
+        "type": "rule",
+        "record": "rules/0"
+      },
+      {
+        "id": "lab-7-r2",
+        "topic": "lab-7",
+        "type": "rule",
+        "record": "rules/1"
+      },
+      {
+        "id": "lab-7-homogeneous-system",
+        "topic": "lab-7",
+        "type": "theorem",
+        "record": "ideas/0"
+      },
+      {
+        "id": "lab-8-r1",
+        "topic": "lab-8",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "lab-9-r1",
+        "topic": "lab-9",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch1-determinant-area-r1",
+        "topic": "g12-ch1-determinant-area",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch1-determinant-area-r2",
+        "topic": "g12-ch1-determinant-area",
+        "type": "formula",
+        "record": "rules/1"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "1.1",
+        "candidates": [],
+        "editorialLinks": [
+          "lab-0",
+          "lab-7"
+        ],
+        "status": "introductory context mapped"
+      },
+      {
+        "id": "1.2",
+        "candidates": [
+          "g12-ch1-determinant-area"
+        ],
+        "editorialLinks": [
+          "lab-0",
+          "lab-1",
+          "lab-2",
+          "lab-9"
+        ],
+        "status": "source tag only"
+      },
+      {
+        "id": "1.3",
+        "candidates": [],
+        "editorialLinks": [
+          "lab-5",
+          "lab-6"
+        ],
+        "status": "section linked by topic"
+      },
+      {
+        "id": "1.4",
+        "candidates": [],
+        "editorialLinks": [
+          "lab-1",
+          "lab-5",
+          "lab-7"
+        ],
+        "status": "section linked by topic"
+      },
+      {
+        "id": "1.5",
+        "candidates": [],
+        "editorialLinks": [
+          "lab-7",
+          "lab-8"
+        ],
+        "status": "section linked by topic"
+      }
+    ],
+    "coverageGaps": [
+      "Ten matrix labs lack native section tags. Reconcile applications with 1.4 and homogeneous systems in 1.5.2.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g12-ch2",
+    "grade": 12,
+    "chapter": 2,
+    "books": {
+      "en": {
+        "volume": 1,
+        "sha256": "d930d0c7d4ca52ebdbceeeca3e2f11e372b0874024f69691b63a639d067feb3a",
+        "printedStart": 52,
+        "pdfStart": 60
+      },
+      "ta": {
+        "volume": 1,
+        "sha256": "2aed3006325727da9cb9be4eaadb76d89586b71677200652c8c95b4ad66845e8",
+        "printedStart": 58,
+        "pdfStart": 66
+      }
+    },
+    "topics": 12,
+    "entries": [
+      {
+        "id": "complex-lab-0-r1",
+        "topic": "complex-lab-0",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch2-non-real-quadratics-r1",
+        "topic": "g12-ch2-non-real-quadratics",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "complex-lab-1-r1",
+        "topic": "complex-lab-1",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "complex-lab-1-r2",
+        "topic": "complex-lab-1",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "complex-lab-2-r1",
+        "topic": "complex-lab-2",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "complex-lab-3-r1",
+        "topic": "complex-lab-3",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "complex-lab-3-r2",
+        "topic": "complex-lab-3",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "complex-lab-3-r3",
+        "topic": "complex-lab-3",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "complex-lab-4-r1",
+        "topic": "complex-lab-4",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "complex-lab-4-r2",
+        "topic": "complex-lab-4",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch2-square-roots-r1",
+        "topic": "g12-ch2-square-roots",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch2-square-roots-r2",
+        "topic": "g12-ch2-square-roots",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "complex-lab-5-r1",
+        "topic": "complex-lab-5",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "complex-lab-5-r2",
+        "topic": "complex-lab-5",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "complex-lab-6-r1",
+        "topic": "complex-lab-6",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "complex-lab-6-r2",
+        "topic": "complex-lab-6",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "complex-lab-7-r1",
+        "topic": "complex-lab-7",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "complex-lab-7-r2",
+        "topic": "complex-lab-7",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "complex-lab-7-r3",
+        "topic": "complex-lab-7",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch2-complex-rotation-r1",
+        "topic": "g12-ch2-complex-rotation",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch2-complex-rotation-r2",
+        "topic": "g12-ch2-complex-rotation",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "complex-lab-8-r1",
+        "topic": "complex-lab-8",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "complex-lab-8-r2",
+        "topic": "complex-lab-8",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "complex-lab-8-r3",
+        "topic": "complex-lab-8",
+        "type": "formula",
+        "record": "rules/2"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "2.1",
+        "candidates": [
+          "complex-lab-0",
+          "g12-ch2-non-real-quadratics"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.2",
+        "candidates": [
+          "complex-lab-1"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.3",
+        "candidates": [
+          "complex-lab-2"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.4",
+        "candidates": [
+          "complex-lab-3"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.5",
+        "candidates": [
+          "complex-lab-4",
+          "g12-ch2-square-roots"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.6",
+        "candidates": [
+          "complex-lab-5"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.7",
+        "candidates": [
+          "complex-lab-6",
+          "complex-lab-7",
+          "g12-ch2-complex-rotation"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "2.8",
+        "candidates": [
+          "complex-lab-8"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Confirm argument conventions on the negative real axis and all geometric locus cases.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g12-ch3",
+    "grade": 12,
+    "chapter": 3,
+    "books": {
+      "en": {
+        "volume": 1,
+        "sha256": "d930d0c7d4ca52ebdbceeeca3e2f11e372b0874024f69691b63a639d067feb3a",
+        "printedStart": 97,
+        "pdfStart": 105
+      },
+      "ta": {
+        "volume": 1,
+        "sha256": "2aed3006325727da9cb9be4eaadb76d89586b71677200652c8c95b4ad66845e8",
+        "printedStart": 103,
+        "pdfStart": 111
+      }
+    },
+    "topics": 9,
+    "entries": [
+      {
+        "id": "g12-ch3-polynomial-roots-r1",
+        "topic": "g12-ch3-polynomial-roots",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch3-polynomial-roots-r2",
+        "topic": "g12-ch3-polynomial-roots",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch3-vieta-transformations-r1",
+        "topic": "g12-ch3-vieta-transformations",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch3-vieta-transformations-r2",
+        "topic": "g12-ch3-vieta-transformations",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch3-vieta-transformations-r3",
+        "topic": "g12-ch3-vieta-transformations",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch3-vieta-transformations-r4",
+        "topic": "g12-ch3-vieta-transformations",
+        "type": "formula",
+        "record": "rules/3"
+      },
+      {
+        "id": "g12-ch3-conjugate-roots-r1",
+        "topic": "g12-ch3-conjugate-roots",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch3-conjugate-roots-r2",
+        "topic": "g12-ch3-conjugate-roots",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch3-polynomial-intersections-r1",
+        "topic": "g12-ch3-polynomial-intersections",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch3-polynomial-intersections-r2",
+        "topic": "g12-ch3-polynomial-intersections",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch3-higher-degree-equations-r1",
+        "topic": "g12-ch3-higher-degree-equations",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch3-higher-degree-equations-r2",
+        "topic": "g12-ch3-higher-degree-equations",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch3-transform-roots-r1",
+        "topic": "g12-ch3-transform-roots",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch3-transform-roots-r2",
+        "topic": "g12-ch3-transform-roots",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch3-transform-roots-r3",
+        "topic": "g12-ch3-transform-roots",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch3-reciprocal-equations-r1",
+        "topic": "g12-ch3-reciprocal-equations",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch3-reciprocal-equations-r2",
+        "topic": "g12-ch3-reciprocal-equations",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch3-reciprocal-equations-r3",
+        "topic": "g12-ch3-reciprocal-equations",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch3-nonpolynomial-equations-r1",
+        "topic": "g12-ch3-nonpolynomial-equations",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch3-descartes-signs-r1",
+        "topic": "g12-ch3-descartes-signs",
+        "type": "rule",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch3-descartes-signs-r2",
+        "topic": "g12-ch3-descartes-signs",
+        "type": "rule",
+        "record": "rules/1"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "3.1",
+        "candidates": [
+          "g12-ch3-polynomial-roots"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.2",
+        "candidates": [
+          "g12-ch3-polynomial-roots"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.3",
+        "candidates": [
+          "g12-ch3-vieta-transformations",
+          "g12-ch3-transform-roots"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.4",
+        "candidates": [
+          "g12-ch3-conjugate-roots"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.5",
+        "candidates": [
+          "g12-ch3-polynomial-intersections"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.6",
+        "candidates": [
+          "g12-ch3-higher-degree-equations"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.7",
+        "candidates": [
+          "g12-ch3-higher-degree-equations"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.8",
+        "candidates": [
+          "g12-ch3-higher-degree-equations",
+          "g12-ch3-transform-roots",
+          "g12-ch3-reciprocal-equations",
+          "g12-ch3-nonpolynomial-equations"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "3.9",
+        "candidates": [
+          "g12-ch3-descartes-signs"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Check higher-degree root formulas, transformation exceptions and zero coefficients in sign changes.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g12-ch4",
+    "grade": 12,
+    "chapter": 4,
+    "books": {
+      "en": {
+        "volume": 1,
+        "sha256": "d930d0c7d4ca52ebdbceeeca3e2f11e372b0874024f69691b63a639d067feb3a",
+        "printedStart": 129,
+        "pdfStart": 137
+      },
+      "ta": {
+        "volume": 1,
+        "sha256": "2aed3006325727da9cb9be4eaadb76d89586b71677200652c8c95b4ad66845e8",
+        "printedStart": 142,
+        "pdfStart": 150
+      }
+    },
+    "topics": 6,
+    "entries": [
+      {
+        "id": "g12-ch4-principal-inverse-branches-r1",
+        "topic": "g12-ch4-principal-inverse-branches",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch4-principal-inverse-branches-r2",
+        "topic": "g12-ch4-principal-inverse-branches",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch4-principal-inverse-branches-r3",
+        "topic": "g12-ch4-principal-inverse-branches",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch4-inverse-cosine-r1",
+        "topic": "g12-ch4-inverse-cosine",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch4-inverse-cosine-r2",
+        "topic": "g12-ch4-inverse-cosine",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch4-inverse-cosine-r3",
+        "topic": "g12-ch4-inverse-cosine",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch4-inverse-tangent-r1",
+        "topic": "g12-ch4-inverse-tangent",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch4-inverse-tangent-r2",
+        "topic": "g12-ch4-inverse-tangent",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch4-inverse-tangent-r3",
+        "topic": "g12-ch4-inverse-tangent",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch4-reciprocal-trig-inverses-r1",
+        "topic": "g12-ch4-reciprocal-trig-inverses",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch4-reciprocal-trig-inverses-r2",
+        "topic": "g12-ch4-reciprocal-trig-inverses",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch4-reciprocal-trig-inverses-r3",
+        "topic": "g12-ch4-reciprocal-trig-inverses",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch4-reciprocal-trig-inverses-r4",
+        "topic": "g12-ch4-reciprocal-trig-inverses",
+        "type": "formula",
+        "record": "rules/3"
+      },
+      {
+        "id": "g12-ch4-reciprocal-trig-inverses-r5",
+        "topic": "g12-ch4-reciprocal-trig-inverses",
+        "type": "formula",
+        "record": "rules/4"
+      },
+      {
+        "id": "g12-ch4-reciprocal-trig-inverses-r6",
+        "topic": "g12-ch4-reciprocal-trig-inverses",
+        "type": "formula",
+        "record": "rules/5"
+      },
+      {
+        "id": "g12-ch4-angle-folding-r1",
+        "topic": "g12-ch4-angle-folding",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch4-angle-folding-r2",
+        "topic": "g12-ch4-angle-folding",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch4-angle-folding-r3",
+        "topic": "g12-ch4-angle-folding",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch4-inverse-trig-identities-r1",
+        "topic": "g12-ch4-inverse-trig-identities",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch4-inverse-trig-identities-r2",
+        "topic": "g12-ch4-inverse-trig-identities",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch4-inverse-trig-identities-r3",
+        "topic": "g12-ch4-inverse-trig-identities",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch4-inverse-trig-identities-r4",
+        "topic": "g12-ch4-inverse-trig-identities",
+        "type": "formula",
+        "record": "rules/3"
+      },
+      {
+        "id": "g12-ch4-inverse-trig-identities-r5",
+        "topic": "g12-ch4-inverse-trig-identities",
+        "type": "formula",
+        "record": "rules/4"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "4.1",
+        "candidates": [
+          "g12-ch4-principal-inverse-branches"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.2",
+        "candidates": [
+          "g12-ch4-principal-inverse-branches"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.3",
+        "candidates": [
+          "g12-ch4-principal-inverse-branches"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.4",
+        "candidates": [
+          "g12-ch4-inverse-cosine"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.5",
+        "candidates": [
+          "g12-ch4-inverse-tangent"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.6",
+        "candidates": [
+          "g12-ch4-reciprocal-trig-inverses"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.7",
+        "candidates": [
+          "g12-ch4-reciprocal-trig-inverses"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.8",
+        "candidates": [
+          "g12-ch4-reciprocal-trig-inverses"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.9",
+        "candidates": [
+          "g12-ch4-angle-folding"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "4.10",
+        "candidates": [
+          "g12-ch4-inverse-trig-identities"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Check all six inverse branches and quadrant restrictions on addition formulas.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g12-ch5",
+    "grade": 12,
+    "chapter": 5,
+    "books": {
+      "en": {
+        "volume": 1,
+        "sha256": "d930d0c7d4ca52ebdbceeeca3e2f11e372b0874024f69691b63a639d067feb3a",
+        "printedStart": 172,
+        "pdfStart": 180
+      },
+      "ta": {
+        "volume": 1,
+        "sha256": "2aed3006325727da9cb9be4eaadb76d89586b71677200652c8c95b4ad66845e8",
+        "printedStart": 189,
+        "pdfStart": 197
+      }
+    },
+    "topics": 3,
+    "entries": [
+      {
+        "id": "g12-ch5-circle-tangent-normal-r1",
+        "topic": "g12-ch5-circle-tangent-normal",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch5-circle-tangent-normal-r2",
+        "topic": "g12-ch5-circle-tangent-normal",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch5-circle-tangent-normal-r3",
+        "topic": "g12-ch5-circle-tangent-normal",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch5-focus-and-directrix-r1",
+        "topic": "g12-ch5-focus-and-directrix",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch5-focus-and-directrix-r2",
+        "topic": "g12-ch5-focus-and-directrix",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch5-ellipse-hyperbola-parameters-r1",
+        "topic": "g12-ch5-ellipse-hyperbola-parameters",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch5-ellipse-hyperbola-parameters-r2",
+        "topic": "g12-ch5-ellipse-hyperbola-parameters",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch5-ellipse-hyperbola-parameters-r3",
+        "topic": "g12-ch5-ellipse-hyperbola-parameters",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch5-ellipse-hyperbola-parameters-r4",
+        "topic": "g12-ch5-ellipse-hyperbola-parameters",
+        "type": "formula",
+        "record": "rules/3"
+      },
+      {
+        "id": "g12-ch5-ellipse-hyperbola-parameters-r5",
+        "topic": "g12-ch5-ellipse-hyperbola-parameters",
+        "type": "formula",
+        "record": "rules/4"
+      },
+      {
+        "id": "g12-ch5-ellipse-hyperbola-parameters-r6",
+        "topic": "g12-ch5-ellipse-hyperbola-parameters",
+        "type": "formula",
+        "record": "rules/5"
+      },
+      {
+        "id": "g12-ch5-ellipse-hyperbola-parameters-r7",
+        "topic": "g12-ch5-ellipse-hyperbola-parameters",
+        "type": "formula",
+        "record": "rules/6"
+      },
+      {
+        "id": "g12-ch5-ellipse-hyperbola-parameters-parametric",
+        "topic": "g12-ch5-ellipse-hyperbola-parameters",
+        "type": "formula",
+        "record": "ideas/0"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "5.1",
+        "candidates": [],
+        "editorialLinks": [
+          "g12-ch5-circle-tangent-normal"
+        ],
+        "status": "introductory context mapped"
+      },
+      {
+        "id": "5.2",
+        "candidates": [
+          "g12-ch5-circle-tangent-normal"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "5.3",
+        "candidates": [
+          "g12-ch5-focus-and-directrix",
+          "g12-ch5-ellipse-hyperbola-parameters"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "5.4",
+        "candidates": [
+          "g12-ch5-focus-and-directrix"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "5.5",
+        "candidates": [
+          "g12-ch5-ellipse-hyperbola-parameters"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "5.6",
+        "candidates": [
+          "g12-ch5-ellipse-hyperbola-parameters"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "5.7",
+        "candidates": [
+          "g12-ch5-ellipse-hyperbola-parameters"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Check 5.1 recall, normal and tangent exceptional directions and all conic orientations.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g12-ch6",
+    "grade": 12,
+    "chapter": 6,
+    "books": {
+      "en": {
+        "volume": 1,
+        "sha256": "d930d0c7d4ca52ebdbceeeca3e2f11e372b0874024f69691b63a639d067feb3a",
+        "printedStart": 221,
+        "pdfStart": 229
+      },
+      "ta": {
+        "volume": 1,
+        "sha256": "2aed3006325727da9cb9be4eaadb76d89586b71677200652c8c95b4ad66845e8",
+        "printedStart": 241,
+        "pdfStart": 249
+      }
+    },
+    "topics": 3,
+    "entries": [
+      {
+        "id": "g12-ch6-vector-projection-r1",
+        "topic": "g12-ch6-vector-projection",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch6-vector-projection-r2",
+        "topic": "g12-ch6-vector-projection",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch6-vector-projection-vector",
+        "topic": "g12-ch6-vector-projection",
+        "type": "definition",
+        "record": "ideas/0"
+      },
+      {
+        "id": "g12-ch6-cross-and-triple-products-r1",
+        "topic": "g12-ch6-cross-and-triple-products",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch6-cross-and-triple-products-r2",
+        "topic": "g12-ch6-cross-and-triple-products",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch6-cross-and-triple-products-r3",
+        "topic": "g12-ch6-cross-and-triple-products",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch6-cross-and-triple-products-jacobi",
+        "topic": "g12-ch6-cross-and-triple-products",
+        "type": "theorem",
+        "record": "ideas/0"
+      },
+      {
+        "id": "g12-ch6-cross-and-triple-products-lagrange",
+        "topic": "g12-ch6-cross-and-triple-products",
+        "type": "theorem",
+        "record": "ideas/1"
+      },
+      {
+        "id": "g12-ch6-lines-planes-and-reflection-r1",
+        "topic": "g12-ch6-lines-planes-and-reflection",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch6-lines-planes-and-reflection-r2",
+        "topic": "g12-ch6-lines-planes-and-reflection",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch6-lines-planes-and-reflection-r3",
+        "topic": "g12-ch6-lines-planes-and-reflection",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch6-lines-planes-and-reflection-r4",
+        "topic": "g12-ch6-lines-planes-and-reflection",
+        "type": "formula",
+        "record": "rules/3"
+      },
+      {
+        "id": "g12-ch6-lines-planes-and-reflection-r5",
+        "topic": "g12-ch6-lines-planes-and-reflection",
+        "type": "formula",
+        "record": "rules/4"
+      },
+      {
+        "id": "g12-ch6-lines-planes-and-reflection-r6",
+        "topic": "g12-ch6-lines-planes-and-reflection",
+        "type": "formula",
+        "record": "rules/5"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "6.1",
+        "candidates": [],
+        "editorialLinks": [
+          "g12-ch6-vector-projection"
+        ],
+        "status": "introductory context mapped"
+      },
+      {
+        "id": "6.2",
+        "candidates": [
+          "g12-ch6-vector-projection"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "6.3",
+        "candidates": [
+          "g12-ch6-vector-projection",
+          "g12-ch6-cross-and-triple-products"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "6.4",
+        "candidates": [
+          "g12-ch6-cross-and-triple-products"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "6.5",
+        "candidates": [
+          "g12-ch6-cross-and-triple-products"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "6.6",
+        "candidates": [
+          "g12-ch6-cross-and-triple-products"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "6.7",
+        "candidates": [
+          "g12-ch6-lines-planes-and-reflection"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "6.8",
+        "candidates": [
+          "g12-ch6-lines-planes-and-reflection"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "6.9",
+        "candidates": [
+          "g12-ch6-lines-planes-and-reflection"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "6.10",
+        "candidates": [
+          "g12-ch6-lines-planes-and-reflection"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Compare 6.1 recall, triple products, parallel lines, plane images and intersections.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g12-ch7",
+    "grade": 12,
+    "chapter": 7,
+    "books": {
+      "en": {
+        "volume": 2,
+        "sha256": "379e496ea7d093fe5cf8a9a3801128a5645344b1c431d6ed9665886751c48c75",
+        "printedStart": 1,
+        "pdfStart": 5
+      },
+      "ta": {
+        "volume": 2,
+        "sha256": "3b5769235e90e3176719d15110a9eabbccbcbd3ec23d66cd12068a4115f4ebea",
+        "printedStart": 1,
+        "pdfStart": 5
+      }
+    },
+    "topics": 4,
+    "entries": [
+      {
+        "id": "g12-ch7-secant-to-tangent-r1",
+        "topic": "g12-ch7-secant-to-tangent",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch7-secant-to-tangent-r2",
+        "topic": "g12-ch7-secant-to-tangent",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch7-secant-to-tangent-r3",
+        "topic": "g12-ch7-secant-to-tangent",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch7-secant-to-tangent-r4",
+        "topic": "g12-ch7-secant-to-tangent",
+        "type": "formula",
+        "record": "rules/3"
+      },
+      {
+        "id": "g12-ch7-secant-to-tangent-r5",
+        "topic": "g12-ch7-secant-to-tangent",
+        "type": "formula",
+        "record": "rules/4"
+      },
+      {
+        "id": "g12-ch7-secant-to-tangent-r6",
+        "topic": "g12-ch7-secant-to-tangent",
+        "type": "formula",
+        "record": "rules/5"
+      },
+      {
+        "id": "g12-ch7-secant-to-tangent-r7",
+        "topic": "g12-ch7-secant-to-tangent",
+        "type": "formula",
+        "record": "rules/6"
+      },
+      {
+        "id": "g12-ch7-mean-value-theorem-r1",
+        "topic": "g12-ch7-mean-value-theorem",
+        "type": "theorem",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch7-mean-value-theorem-rolle",
+        "topic": "g12-ch7-mean-value-theorem",
+        "type": "theorem",
+        "record": "ideas/0"
+      },
+      {
+        "id": "g12-ch7-series-and-indeterminate-forms-r1",
+        "topic": "g12-ch7-series-and-indeterminate-forms",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch7-series-and-indeterminate-forms-r2",
+        "topic": "g12-ch7-series-and-indeterminate-forms",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch7-series-and-indeterminate-forms-lhopital",
+        "topic": "g12-ch7-series-and-indeterminate-forms",
+        "type": "rule",
+        "record": "ideas/0"
+      },
+      {
+        "id": "g12-ch7-extrema-and-curve-sketching-r1",
+        "topic": "g12-ch7-extrema-and-curve-sketching",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch7-extrema-and-curve-sketching-r2",
+        "topic": "g12-ch7-extrema-and-curve-sketching",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch7-extrema-and-curve-sketching-r3",
+        "topic": "g12-ch7-extrema-and-curve-sketching",
+        "type": "formula",
+        "record": "rules/2"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "7.1",
+        "candidates": [],
+        "editorialLinks": [
+          "g12-ch7-secant-to-tangent"
+        ],
+        "status": "introductory context mapped"
+      },
+      {
+        "id": "7.2",
+        "candidates": [
+          "g12-ch7-secant-to-tangent"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "7.3",
+        "candidates": [
+          "g12-ch7-mean-value-theorem"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "7.4",
+        "candidates": [
+          "g12-ch7-series-and-indeterminate-forms"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "7.5",
+        "candidates": [
+          "g12-ch7-series-and-indeterminate-forms"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "7.6",
+        "candidates": [
+          "g12-ch7-extrema-and-curve-sketching"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "7.7",
+        "candidates": [
+          "g12-ch7-extrema-and-curve-sketching"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "7.8",
+        "candidates": [
+          "g12-ch7-extrema-and-curve-sketching"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "7.9",
+        "candidates": [
+          "g12-ch7-extrema-and-curve-sketching"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "7.10",
+        "candidates": [
+          "g12-ch7-extrema-and-curve-sketching"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Check 7.1 recall, sufficient hypotheses for expansions and limits, and all curve-sketch cases.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g12-ch8",
+    "grade": 12,
+    "chapter": 8,
+    "books": {
+      "en": {
+        "volume": 2,
+        "sha256": "379e496ea7d093fe5cf8a9a3801128a5645344b1c431d6ed9665886751c48c75",
+        "printedStart": 58,
+        "pdfStart": 62
+      },
+      "ta": {
+        "volume": 2,
+        "sha256": "3b5769235e90e3176719d15110a9eabbccbcbd3ec23d66cd12068a4115f4ebea",
+        "printedStart": 61,
+        "pdfStart": 65
+      }
+    },
+    "topics": 3,
+    "entries": [
+      {
+        "id": "g12-ch8-differentials-and-linearization-r1",
+        "topic": "g12-ch8-differentials-and-linearization",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch8-differentials-and-linearization-r2",
+        "topic": "g12-ch8-differentials-and-linearization",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch8-differentials-and-linearization-r3",
+        "topic": "g12-ch8-differentials-and-linearization",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch8-differentials-and-linearization-r4",
+        "topic": "g12-ch8-differentials-and-linearization",
+        "type": "formula",
+        "record": "rules/3"
+      },
+      {
+        "id": "g12-ch8-two-variable-limits-r1",
+        "topic": "g12-ch8-two-variable-limits",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch8-two-variable-limits-r2",
+        "topic": "g12-ch8-two-variable-limits",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch8-partial-derivative-slices-r1",
+        "topic": "g12-ch8-partial-derivative-slices",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch8-partial-derivative-slices-r2",
+        "topic": "g12-ch8-partial-derivative-slices",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch8-partial-derivative-slices-r3",
+        "topic": "g12-ch8-partial-derivative-slices",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch8-partial-derivative-slices-r4",
+        "topic": "g12-ch8-partial-derivative-slices",
+        "type": "formula",
+        "record": "rules/3"
+      },
+      {
+        "id": "g12-ch8-partial-derivative-slices-r5",
+        "topic": "g12-ch8-partial-derivative-slices",
+        "type": "formula",
+        "record": "rules/4"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "8.1",
+        "candidates": [],
+        "editorialLinks": [
+          "g12-ch8-differentials-and-linearization"
+        ],
+        "status": "introductory context mapped"
+      },
+      {
+        "id": "8.2",
+        "candidates": [
+          "g12-ch8-differentials-and-linearization"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "8.3",
+        "candidates": [
+          "g12-ch8-partial-derivative-slices"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "8.4",
+        "candidates": [
+          "g12-ch8-two-variable-limits"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "8.5",
+        "candidates": [
+          "g12-ch8-partial-derivative-slices"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "8.6",
+        "candidates": [
+          "g12-ch8-differentials-and-linearization",
+          "g12-ch8-partial-derivative-slices"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Check 8.1 recall, mixed partial hypotheses and the implicit form of Euler’s theorem.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g12-ch9",
+    "grade": 12,
+    "chapter": 9,
+    "books": {
+      "en": {
+        "volume": 2,
+        "sha256": "379e496ea7d093fe5cf8a9a3801128a5645344b1c431d6ed9665886751c48c75",
+        "printedStart": 90,
+        "pdfStart": 94
+      },
+      "ta": {
+        "volume": 2,
+        "sha256": "3b5769235e90e3176719d15110a9eabbccbcbd3ec23d66cd12068a4115f4ebea",
+        "printedStart": 94,
+        "pdfStart": 98
+      }
+    },
+    "topics": 4,
+    "entries": [
+      {
+        "id": "g12-ch9-rectangles-to-integral-r1",
+        "topic": "g12-ch9-rectangles-to-integral",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch9-rectangles-to-integral-r2",
+        "topic": "g12-ch9-rectangles-to-integral",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch9-signed-area-and-definite-integral-r1",
+        "topic": "g12-ch9-signed-area-and-definite-integral",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch9-signed-area-and-definite-integral-r2",
+        "topic": "g12-ch9-signed-area-and-definite-integral",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch9-signed-area-and-definite-integral-r3",
+        "topic": "g12-ch9-signed-area-and-definite-integral",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch9-signed-area-and-definite-integral-r4",
+        "topic": "g12-ch9-signed-area-and-definite-integral",
+        "type": "formula",
+        "record": "rules/3"
+      },
+      {
+        "id": "g12-ch9-signed-area-and-definite-integral-r5",
+        "topic": "g12-ch9-signed-area-and-definite-integral",
+        "type": "formula",
+        "record": "rules/4"
+      },
+      {
+        "id": "g12-ch9-signed-area-and-definite-integral-r6",
+        "topic": "g12-ch9-signed-area-and-definite-integral",
+        "type": "formula",
+        "record": "rules/5"
+      },
+      {
+        "id": "g12-ch9-signed-area-and-definite-integral-r7",
+        "topic": "g12-ch9-signed-area-and-definite-integral",
+        "type": "formula",
+        "record": "rules/6"
+      },
+      {
+        "id": "g12-ch9-signed-area-and-definite-integral-r8",
+        "topic": "g12-ch9-signed-area-and-definite-integral",
+        "type": "formula",
+        "record": "rules/7"
+      },
+      {
+        "id": "g12-ch9-signed-area-and-definite-integral-bernoulli",
+        "topic": "g12-ch9-signed-area-and-definite-integral",
+        "type": "formula",
+        "record": "ideas/0"
+      },
+      {
+        "id": "g12-ch9-improper-reduction-gamma-integrals-r1",
+        "topic": "g12-ch9-improper-reduction-gamma-integrals",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch9-improper-reduction-gamma-integrals-r2",
+        "topic": "g12-ch9-improper-reduction-gamma-integrals",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch9-improper-reduction-gamma-integrals-r3",
+        "topic": "g12-ch9-improper-reduction-gamma-integrals",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch9-improper-reduction-gamma-integrals-r4",
+        "topic": "g12-ch9-improper-reduction-gamma-integrals",
+        "type": "formula",
+        "record": "rules/3"
+      },
+      {
+        "id": "g12-ch9-improper-reduction-gamma-integrals-r5",
+        "topic": "g12-ch9-improper-reduction-gamma-integrals",
+        "type": "formula",
+        "record": "rules/4"
+      },
+      {
+        "id": "g12-ch9-area-between-curves-and-volume-r1",
+        "topic": "g12-ch9-area-between-curves-and-volume",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch9-area-between-curves-and-volume-r2",
+        "topic": "g12-ch9-area-between-curves-and-volume",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch9-area-between-curves-and-volume-r3",
+        "topic": "g12-ch9-area-between-curves-and-volume",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch9-area-between-curves-and-volume-r4",
+        "topic": "g12-ch9-area-between-curves-and-volume",
+        "type": "formula",
+        "record": "rules/3"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "9.1",
+        "candidates": [],
+        "editorialLinks": [
+          "g12-ch9-rectangles-to-integral"
+        ],
+        "status": "introductory context mapped"
+      },
+      {
+        "id": "9.2",
+        "candidates": [
+          "g12-ch9-rectangles-to-integral",
+          "g12-ch9-signed-area-and-definite-integral"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "9.3",
+        "candidates": [
+          "g12-ch9-signed-area-and-definite-integral"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "9.4",
+        "candidates": [
+          "g12-ch9-improper-reduction-gamma-integrals"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "9.5",
+        "candidates": [
+          "g12-ch9-improper-reduction-gamma-integrals"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "9.6",
+        "candidates": [
+          "g12-ch9-improper-reduction-gamma-integrals"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "9.7",
+        "candidates": [
+          "g12-ch9-improper-reduction-gamma-integrals"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "9.8",
+        "candidates": [
+          "g12-ch9-signed-area-and-definite-integral",
+          "g12-ch9-area-between-curves-and-volume"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "9.9",
+        "candidates": [
+          "g12-ch9-area-between-curves-and-volume"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Review 9.1 recall, the general versus terminating Bernoulli formula, convergence and reduction base cases.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g12-ch10",
+    "grade": 12,
+    "chapter": 10,
+    "books": {
+      "en": {
+        "volume": 2,
+        "sha256": "379e496ea7d093fe5cf8a9a3801128a5645344b1c431d6ed9665886751c48c75",
+        "printedStart": 144,
+        "pdfStart": 148
+      },
+      "ta": {
+        "volume": 2,
+        "sha256": "3b5769235e90e3176719d15110a9eabbccbcbd3ec23d66cd12068a4115f4ebea",
+        "printedStart": 151,
+        "pdfStart": 155
+      }
+    },
+    "topics": 2,
+    "entries": [
+      {
+        "id": "g12-ch10-differential-equation-families-r1",
+        "topic": "g12-ch10-differential-equation-families",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch10-differential-equation-families-r2",
+        "topic": "g12-ch10-differential-equation-families",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch10-first-order-ode-methods-r1",
+        "topic": "g12-ch10-first-order-ode-methods",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch10-first-order-ode-methods-r2",
+        "topic": "g12-ch10-first-order-ode-methods",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch10-first-order-ode-methods-r3",
+        "topic": "g12-ch10-first-order-ode-methods",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch10-first-order-ode-methods-r4",
+        "topic": "g12-ch10-first-order-ode-methods",
+        "type": "formula",
+        "record": "rules/3"
+      },
+      {
+        "id": "g12-ch10-first-order-ode-methods-r5",
+        "topic": "g12-ch10-first-order-ode-methods",
+        "type": "formula",
+        "record": "rules/4"
+      },
+      {
+        "id": "g12-ch10-first-order-ode-methods-r6",
+        "topic": "g12-ch10-first-order-ode-methods",
+        "type": "formula",
+        "record": "rules/5"
+      },
+      {
+        "id": "g12-ch10-first-order-ode-methods-homogeneous",
+        "topic": "g12-ch10-first-order-ode-methods",
+        "type": "rule",
+        "record": "ideas/0"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "10.1",
+        "candidates": [],
+        "editorialLinks": [
+          "g12-ch10-differential-equation-families"
+        ],
+        "status": "introductory context mapped"
+      },
+      {
+        "id": "10.2",
+        "candidates": [
+          "g12-ch10-differential-equation-families"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "10.3",
+        "candidates": [
+          "g12-ch10-differential-equation-families"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "10.4",
+        "candidates": [
+          "g12-ch10-differential-equation-families"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "10.5",
+        "candidates": [
+          "g12-ch10-differential-equation-families"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "10.6",
+        "candidates": [
+          "g12-ch10-first-order-ode-methods"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "10.7",
+        "candidates": [
+          "g12-ch10-first-order-ode-methods"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "10.8",
+        "candidates": [
+          "g12-ch10-first-order-ode-methods"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Check 10.1 recall, solution families, equilibrium cases and physical domains in applications.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g12-ch11",
+    "grade": 12,
+    "chapter": 11,
+    "books": {
+      "en": {
+        "volume": 2,
+        "sha256": "379e496ea7d093fe5cf8a9a3801128a5645344b1c431d6ed9665886751c48c75",
+        "printedStart": 179,
+        "pdfStart": 183
+      },
+      "ta": {
+        "volume": 2,
+        "sha256": "3b5769235e90e3176719d15110a9eabbccbcbd3ec23d66cd12068a4115f4ebea",
+        "printedStart": 190,
+        "pdfStart": 194
+      }
+    },
+    "topics": 4,
+    "entries": [
+      {
+        "id": "g12-ch11-random-variables-and-mass-r1",
+        "topic": "g12-ch11-random-variables-and-mass",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch11-random-variables-and-mass-r2",
+        "topic": "g12-ch11-random-variables-and-mass",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch11-density-and-cumulative-probability-r1",
+        "topic": "g12-ch11-density-and-cumulative-probability",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch11-density-and-cumulative-probability-r2",
+        "topic": "g12-ch11-density-and-cumulative-probability",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch11-density-and-cumulative-probability-r3",
+        "topic": "g12-ch11-density-and-cumulative-probability",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch11-expectation-and-variance-r1",
+        "topic": "g12-ch11-expectation-and-variance",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch11-expectation-and-variance-r2",
+        "topic": "g12-ch11-expectation-and-variance",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch11-expectation-and-variance-r3",
+        "topic": "g12-ch11-expectation-and-variance",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch11-expectation-and-variance-density-mean",
+        "topic": "g12-ch11-expectation-and-variance",
+        "type": "formula",
+        "record": "ideas/0"
+      },
+      {
+        "id": "g12-ch11-bernoulli-and-binomial-r1",
+        "topic": "g12-ch11-bernoulli-and-binomial",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch11-bernoulli-and-binomial-r2",
+        "topic": "g12-ch11-bernoulli-and-binomial",
+        "type": "formula",
+        "record": "rules/1"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "11.1",
+        "candidates": [],
+        "editorialLinks": [
+          "g12-ch11-random-variables-and-mass"
+        ],
+        "status": "introductory context mapped"
+      },
+      {
+        "id": "11.2",
+        "candidates": [
+          "g12-ch11-random-variables-and-mass"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "11.3",
+        "candidates": [
+          "g12-ch11-random-variables-and-mass"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "11.4",
+        "candidates": [
+          "g12-ch11-density-and-cumulative-probability"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "11.5",
+        "candidates": [
+          "g12-ch11-expectation-and-variance"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "11.6",
+        "candidates": [
+          "g12-ch11-bernoulli-and-binomial"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Check 11.1 recall, density endpoints and the conditions for binomial sampling.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  },
+  {
+    "key": "g12-ch12",
+    "grade": 12,
+    "chapter": 12,
+    "books": {
+      "en": {
+        "volume": 2,
+        "sha256": "379e496ea7d093fe5cf8a9a3801128a5645344b1c431d6ed9665886751c48c75",
+        "printedStart": 224,
+        "pdfStart": 228
+      },
+      "ta": {
+        "volume": 2,
+        "sha256": "3b5769235e90e3176719d15110a9eabbccbcbd3ec23d66cd12068a4115f4ebea",
+        "printedStart": 237,
+        "pdfStart": 241
+      }
+    },
+    "topics": 2,
+    "entries": [
+      {
+        "id": "g12-ch12-binary-operations-and-modular-arithmetic-r1",
+        "topic": "g12-ch12-binary-operations-and-modular-arithmetic",
+        "type": "formula",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch12-binary-operations-and-modular-arithmetic-r2",
+        "topic": "g12-ch12-binary-operations-and-modular-arithmetic",
+        "type": "formula",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch12-binary-operations-and-modular-arithmetic-r3",
+        "topic": "g12-ch12-binary-operations-and-modular-arithmetic",
+        "type": "formula",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch12-binary-operations-and-modular-arithmetic-r4",
+        "topic": "g12-ch12-binary-operations-and-modular-arithmetic",
+        "type": "formula",
+        "record": "rules/3"
+      },
+      {
+        "id": "g12-ch12-binary-operations-and-modular-arithmetic-r5",
+        "topic": "g12-ch12-binary-operations-and-modular-arithmetic",
+        "type": "formula",
+        "record": "rules/4"
+      },
+      {
+        "id": "g12-ch12-binary-operations-and-modular-arithmetic-discrete",
+        "topic": "g12-ch12-binary-operations-and-modular-arithmetic",
+        "type": "definition",
+        "record": "ideas/0"
+      },
+      {
+        "id": "g12-ch12-truth-tables-and-equivalence-r1",
+        "topic": "g12-ch12-truth-tables-and-equivalence",
+        "type": "rule",
+        "record": "rules/0"
+      },
+      {
+        "id": "g12-ch12-truth-tables-and-equivalence-r2",
+        "topic": "g12-ch12-truth-tables-and-equivalence",
+        "type": "rule",
+        "record": "rules/1"
+      },
+      {
+        "id": "g12-ch12-truth-tables-and-equivalence-r3",
+        "topic": "g12-ch12-truth-tables-and-equivalence",
+        "type": "rule",
+        "record": "rules/2"
+      },
+      {
+        "id": "g12-ch12-truth-tables-and-equivalence-r4",
+        "topic": "g12-ch12-truth-tables-and-equivalence",
+        "type": "rule",
+        "record": "rules/3"
+      },
+      {
+        "id": "g12-ch12-truth-tables-and-equivalence-logic-table",
+        "topic": "g12-ch12-truth-tables-and-equivalence",
+        "type": "table",
+        "record": "ideas/0"
+      }
+    ],
+    "status": "chapter opening checked, exhaustive item reconciliation pending",
+    "verifiedEntries": 0,
+    "sections": [
+      {
+        "id": "12.1",
+        "candidates": [],
+        "editorialLinks": [
+          "g12-ch12-binary-operations-and-modular-arithmetic"
+        ],
+        "status": "introductory context mapped"
+      },
+      {
+        "id": "12.2",
+        "candidates": [
+          "g12-ch12-binary-operations-and-modular-arithmetic"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      },
+      {
+        "id": "12.3",
+        "candidates": [
+          "g12-ch12-truth-tables-and-equivalence"
+        ],
+        "editorialLinks": [],
+        "status": "source tag only"
+      }
+    ],
+    "coverageGaps": [
+      "Review 12.1 recall, closure and identity tests, duality and every required truth table.",
+      "Source headings do not certify every item. Complete bilingual verification remains open."
+    ]
+  }
+]

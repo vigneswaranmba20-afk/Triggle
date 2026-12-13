@@ -1,0 +1,88 @@
+{
+  "grade": 12,
+  "chapter": 10,
+  "title": {
+    "en": "Ordinary Differential Equations",
+    "ta": "சாதாரண வகைக்கெழுச் சமன்பாடுகள்"
+  },
+  "topics": [
+    {
+      "id": "g12-ch10-differential-equation-families",
+      "route": "#concept/g12-ch10-differential-equation-families",
+      "title": {
+        "en": "A differential equation describes a family",
+        "ta": "வகைக்கெழுச் சமன்பாடு வளைவரைக் குடும்பத்தை விளக்குகிறது"
+      },
+      "section": "10.2, 10.3, 10.4, 10.5",
+      "source": "development/g12/infinity/calculus.py",
+      "type": "formula",
+      "intro": {
+        "en": "A differential equation relates an unknown function to its rates of change. The general solution may describe many curves. An initial value can select one curve.",
+        "ta": "வகைக்கெழுச் சமன்பாடு தெரியாத சார்பையும் அதன் மாற்ற வீதங்களையும் தொடர்புபடுத்துகிறது. பொதுத்தீர்வு பல வளைவரைகளைக் குறிக்கலாம். தொடக்க மதிப்பு ஒரு வளைவரையைத் தேர்ந்தெடுக்க உதவும்."
+      },
+      "rules": [
+        "y'=2x\\implies y=x^2+C",
+        "y(0)=c\\implies C=c"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch10-differential-equation-families-r1",
+        "g12-ch10-differential-equation-families-r2"
+      ]
+    },
+    {
+      "id": "g12-ch10-first-order-ode-methods",
+      "route": "#concept/g12-ch10-first-order-ode-methods",
+      "title": {
+        "en": "First-order ODE methods, equilibria and applications",
+        "ta": "முதல் வரிசை வகைக்கெழுச் சமன்பாட்டு முறைகள், சமநிலைத் தீர்வுகள், பயன்பாடுகள்"
+      },
+      "section": "10.6, 10.7, 10.8",
+      "source": "development/g12/infinity/calculus.py",
+      "type": "formula",
+      "intro": {
+        "en": "Match the method to the equation: separate variables (after recording constant equilibrium solutions), substitute y = vx for homogeneous equations, or use an integrating factor for linear equations—then apply them to growth, decay, Newton cooling, and tank mixtures.",
+        "ta": "சமன்பாட்டின் அமைப்பிற்கு ஏற்ப முறையைத் தேர்ந்தெடுக்கவும்: மாறிலி சமநிலைத் தீர்வுகளைப் பதிந்த பின் மாறிகளைப் பிரித்தல், சமபடித்தான சமன்பாட்டிற்கு y = vx பதிலீடு, நேரியல் சமன்பாட்டிற்குத் தொகையீட்டுக் காரணி—பின்னர் வளர்ச்சி, சிதைவு, நியூட்டன் குளிர்தல், கலவை மாதிரிகளில் பயன்படுத்துக."
+      },
+      "rules": [
+        "y'=g(x)h(y):\\quad h(c)=0",
+        "\\int\\dfrac{dy}{h(y)}=\\int g(x)\\,dx+C,\\quad h(y)\\ne0",
+        "y'+P(x)y=Q(x),\\quad \\mu=e^{\\int P(x)\\,dx}",
+        "y=\\frac1\\mu\\left(\\int \\mu Q\\,dx+C\\right)",
+        "\\dfrac{dT}{dt}=-k(T-T_m)",
+        "\\dfrac{dx}{dt}=r_1 c_1-r_2\\dfrac{x}{V(t)}"
+      ],
+      "conditions": {
+        "en": "Keep equilibrium solutions before dividing. Use continuous coefficients on the chosen interval and positive volume in a mixing model.",
+        "ta": "வகுக்கும் முன் சமநிலைத் தீர்வுகளைக் குறிக்கவும். தேர்ந்த இடைவெளியில் தொடர்ச்சியான கெழுக்களையும் கலவை மாதிரியில் மிகை கனஅளவையும் கொள்க."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "homogeneous",
+          "type": "rule",
+          "title": {
+            "en": "Homogeneous substitution",
+            "ta": "ஒருபடித்தான சமன்பாட்டில் பிரதியிடல்"
+          },
+          "tex": "y'=F(y/x),\\quad y=vx\\implies xv'=F(v)-v",
+          "text": {
+            "en": "Work where x is nonzero. Check constant v solutions before dividing by the difference.",
+            "ta": "x பூச்சியம் இல்லாத இடைவெளியைப் பயன்படுத்துக. வித்தியாசத்தால் வகுக்கும் முன் v மாறிலியாக உள்ள தீர்வுகளைச் சரிபார்க்கவும்."
+          }
+        }
+      ],
+      "entries": [
+        "g12-ch10-first-order-ode-methods-r1",
+        "g12-ch10-first-order-ode-methods-r2",
+        "g12-ch10-first-order-ode-methods-r3",
+        "g12-ch10-first-order-ode-methods-r4",
+        "g12-ch10-first-order-ode-methods-r5",
+        "g12-ch10-first-order-ode-methods-r6"
+      ]
+    }
+  ]
+}

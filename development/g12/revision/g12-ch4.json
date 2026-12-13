@@ -1,0 +1,241 @@
+{
+  "grade": 12,
+  "chapter": 4,
+  "title": {
+    "en": "Inverse Trigonometric Functions",
+    "ta": "நேர்மாறு முக்கோணவியல் சார்புகள்"
+  },
+  "topics": [
+    {
+      "id": "g12-ch4-principal-inverse-branches",
+      "route": "#concept/g12-ch4-principal-inverse-branches",
+      "title": {
+        "en": "Reverse sine: one value, one angle",
+        "ta": "நேர்மாறு சைன்: ஒரு மதிப்பு, ஒரு கோணம்"
+      },
+      "section": "4.1, 4.2, 4.3",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "Sine takes an angle and gives a number. Inverse sine reverses the journey: from a number to an angle. Many angles share the same sine, so we select one interval on which sine takes each value only once. The resulting angle is the principal value.",
+        "ta": "சைன் ஒரு கோணத்திலிருந்து ஓர் எண்ணைத் தருகிறது. நேர்மாறு சைன் எண்ணிலிருந்து கோணத்தைக் காண்கிறது. பல கோணங்களுக்கு ஒரே சைன் மதிப்பு வருவதால், ஒவ்வொரு மதிப்பையும் ஒருமுறை மட்டும் எடுக்கும் ஓர் இடைவெளியைத் தேர்ந்தெடுக்கிறோம். கிடைக்கும் கோணம் முதன்மை மதிப்பு."
+      },
+      "rules": [
+        "\\sin^{-1}x:\\ [-1,1]\\to[-\\tfrac{\\pi}{2},\\tfrac{\\pi}{2}]",
+        "\\sin(\\sin^{-1}x)=x,\\quad |x|\\le1",
+        "\\sin^{-1}(-x)=-\\sin^{-1}x"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch4-principal-inverse-branches-r1",
+        "g12-ch4-principal-inverse-branches-r2",
+        "g12-ch4-principal-inverse-branches-r3"
+      ]
+    },
+    {
+      "id": "g12-ch4-inverse-cosine",
+      "route": "#concept/g12-ch4-inverse-cosine",
+      "title": {
+        "en": "Inverse cosine: from value to angle",
+        "ta": "நேர்மாறு கொசைன்: மதிப்பிலிருந்து கோணம்"
+      },
+      "section": "4.4",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "Cosine measures the horizontal coordinate on the unit circle. A negative cosine gives a principal angle between «\\pi/2» and «\\pi». Inverse cosine never returns a negative angle.",
+        "ta": "அலகு வட்டத்தில் கொசைன் கிடை ஆயத்தைக் குறிக்கிறது. கொசைன் குறை எனில் முதன்மைக் கோணம் «\\pi/2»-க்கும் «\\pi»-க்கும் இடையில் இருக்கும். நேர்மாறு கொசைன் குறைக் கோணத்தைத் தராது."
+      },
+      "rules": [
+        "\\cos^{-1}x:\\ [-1,1]\\to[0,\\pi]",
+        "\\cos^{-1}(-x)=\\pi-\\cos^{-1}x",
+        "\\cos^{-1}0=\\tfrac{\\pi}{2}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 120,
+        "stem": {
+          "en": "In degrees find the principal angle with cosine −0.5.",
+          "ta": "கொசைன் −0.5 எனில் முதன்மைக் கோணம் எத்தனை பாகை?"
+        },
+        "clue": {
+          "en": "«0^\\circ\\le\\theta\\le180^\\circ»",
+          "ta": "«0^\\circ\\le\\theta\\le180^\\circ»"
+        },
+        "solution": {
+          "en": "«180^\\circ-60^\\circ=120^\\circ»",
+          "ta": "«180^\\circ-60^\\circ=120^\\circ»"
+        }
+      },
+      "entries": [
+        "g12-ch4-inverse-cosine-r1",
+        "g12-ch4-inverse-cosine-r2",
+        "g12-ch4-inverse-cosine-r3"
+      ]
+    },
+    {
+      "id": "g12-ch4-inverse-tangent",
+      "route": "#concept/g12-ch4-inverse-tangent",
+      "title": {
+        "en": "Inverse tangent: every real input",
+        "ta": "நேர்மாறு டேன்ஜென்ட்: அனைத்து மெய் உள்ளீடுகள்"
+      },
+      "section": "4.5",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "Tangent is the slope associated with an angle: «\\tan\\theta=\\sin\\theta/\\cos\\theta» when cosine is nonzero. Inverse tangent asks which principal angle gives that slope. Even a huge slope gives an angle smaller than «\\pi/2».",
+        "ta": "கொசைன் பூச்சியமல்லாதபோது «\\tan\\theta=\\sin\\theta/\\cos\\theta» என்பது கோணத்தின் சாய்வு. அந்தச் சாய்வைத் தரும் முதன்மைக் கோணத்தை நேர்மாறு டேன்ஜென்ட் காண்கிறது. மிகப் பெரிய சாய்வுக்கும் «\\pi/2»-ஐ விடச் சிறிய கோணமே கிடைக்கும்."
+      },
+      "rules": [
+        "\\tan^{-1}:\\mathbb R\\to(-\\tfrac{\\pi}{2},\\tfrac{\\pi}{2})",
+        "\\tan^{-1}(-x)=-\\tan^{-1}x",
+        "\\tan^{-1}1=\\tfrac{\\pi}{4}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": -45,
+        "stem": {
+          "en": "In degrees find the principal angle with tangent −1.",
+          "ta": "டேன்ஜன்ட் −1 எனில் முதன்மைக் கோணம் எத்தனை பாகை?"
+        },
+        "clue": {
+          "en": "«-90^\\circ<\\theta<90^\\circ»",
+          "ta": "«-90^\\circ<\\theta<90^\\circ»"
+        },
+        "solution": {
+          "en": "«\\tan^{-1}(-1)=-45^\\circ»",
+          "ta": "«\\tan^{-1}(-1)=-45^\\circ»"
+        }
+      },
+      "entries": [
+        "g12-ch4-inverse-tangent-r1",
+        "g12-ch4-inverse-tangent-r2",
+        "g12-ch4-inverse-tangent-r3"
+      ]
+    },
+    {
+      "id": "g12-ch4-reciprocal-trig-inverses",
+      "route": "#concept/g12-ch4-reciprocal-trig-inverses",
+      "title": {
+        "en": "Three more inverses: cosecant, secant and cotangent",
+        "ta": "மேலும் மூன்று நேர்மாறுகள்: கொசீகண்ட், சீகண்ட், கோடேன்ஜென்ட்"
+      },
+      "section": "4.6, 4.7, 4.8",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "Cosecant, secant and cotangent come from reciprocals of sine, cosine and tangent where defined. Their inverse functions return angles. First check whether the given trigonometric value is possible.",
+        "ta": "வரையறுக்கப்பட்ட இடங்களில் சைன், கொசைன், டேன்ஜென்ட் ஆகியவற்றின் தலைகீழிகள் கொசீகண்ட், சீகண்ட், கோடேன்ஜென்ட். அவற்றின் நேர்மாறுகள் கோணங்களைத் தரும். கொடுக்கப்பட்ட மதிப்பு சாத்தியமா என முதலில் சரிபார்க்கவும்."
+      },
+      "rules": [
+        "\\csc^{-1}x=\\sin^{-1}(1/x),\\quad |x|\\ge1",
+        "\\csc^{-1}x\\in[-\\pi/2,\\pi/2]\\setminus\\{0\\}",
+        "\\sec^{-1}x=\\cos^{-1}(1/x),\\quad |x|\\ge1",
+        "\\sec^{-1}x\\in[0,\\pi]\\setminus\\{\\pi/2\\}",
+        "\\cot^{-1}:\\mathbb R\\to(0,\\pi)",
+        "\\cot^{-1}x=\\pi/2-\\tan^{-1}x"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch4-reciprocal-trig-inverses-r1",
+        "g12-ch4-reciprocal-trig-inverses-r2",
+        "g12-ch4-reciprocal-trig-inverses-r3",
+        "g12-ch4-reciprocal-trig-inverses-r4",
+        "g12-ch4-reciprocal-trig-inverses-r5",
+        "g12-ch4-reciprocal-trig-inverses-r6"
+      ]
+    },
+    {
+      "id": "g12-ch4-angle-folding",
+      "route": "#concept/g12-ch4-angle-folding",
+      "title": {
+        "en": "Angle folding: find the principal value",
+        "ta": "கோண மடிப்பு: முதன்மை மதிப்பைக் காண்க"
+      },
+      "section": "4.9",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "An inverse function returns the chosen principal angle, not necessarily the angle supplied originally. Outside the chosen interval, find the angle inside it with the same trigonometric value.",
+        "ta": "நேர்மாறு சார்பு முதலில் கொடுத்த கோணத்தையே எப்போதும் தருவதில்லை; தேர்ந்தெடுக்கப்பட்ட முதன்மைக் கோணத்தையே தரும். முதன்மை இடைவெளிக்கு வெளியே உள்ள கோணத்திற்கு அதே முக்கோணவியல் மதிப்புடைய உள்கோணத்தைக் காண வேண்டும்."
+      },
+      "rules": [
+        "\\sin^{-1}(\\sin\\theta)=\\theta,\\quad |\\theta|\\le\\frac\\pi2",
+        "\\cos^{-1}(\\cos\\theta)=\\theta,\\quad0\\le\\theta\\le\\pi",
+        "\\tan^{-1}(\\tan\\theta)=\\theta,\\quad|\\theta|<\\frac\\pi2"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 30,
+        "stem": {
+          "en": "Evaluate «\\sin^{-1}(\\sin150^\\circ)» in degrees.",
+          "ta": "«\\sin^{-1}(\\sin150^\\circ)» எத்தனை பாகை?"
+        },
+        "clue": {
+          "en": "«\\sin150^\\circ=\\sin(180^\\circ-150^\\circ)»",
+          "ta": "«\\sin150^\\circ=\\sin(180^\\circ-150^\\circ)»"
+        },
+        "solution": {
+          "en": "«\\sin^{-1}(\\sin30^\\circ)=30^\\circ»",
+          "ta": "«\\sin^{-1}(\\sin30^\\circ)=30^\\circ»"
+        },
+        "trap": 150,
+        "feedback": {
+          "en": "The principal inverse sine is between −90° and 90°. Use the supplementary angle.",
+          "ta": "தலைகீழ் சைனின் முதன்மை மதிப்பு −90° முதல் 90° வரை. மிகை நிரப்புக் கோணத்தைப் பயன்படுத்துக."
+        }
+      },
+      "entries": [
+        "g12-ch4-angle-folding-r1",
+        "g12-ch4-angle-folding-r2",
+        "g12-ch4-angle-folding-r3"
+      ]
+    },
+    {
+      "id": "g12-ch4-inverse-trig-identities",
+      "route": "#concept/g12-ch4-inverse-trig-identities",
+      "title": {
+        "en": "Inverse identities: check the branch before simplifying",
+        "ta": "நேர்மாறு முற்றொருமைகள்: சுருக்கும் முன் கிளையைச் சரிபார்க்கவும்"
+      },
+      "section": "4.10",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "Identities connect inverse functions. A trigonometric equation identifies the sine, cosine or tangent of an angle; the principal range identifies the angle itself. This matters when adding two inverse tangents.",
+        "ta": "முற்றொருமைகள் நேர்மாறு சார்புகளைத் தொடர்புபடுத்துகின்றன. முக்கோணவியல் சமன்பாடு கோணத்தின் சைன், கொசைன் அல்லது டேன்ஜென்ட்டைத் தரும்; முதன்மை வீச்சகம் சரியான கோணத்தைத் தெரிவு செய்கிறது. இரு நேர்மாறு டேன்ஜென்ட்களைக் கூட்டும்போது இது முக்கியம்."
+      },
+      "rules": [
+        "\\sin^{-1}x+\\cos^{-1}x=\\tfrac{\\pi}{2}",
+        "-1\\le x\\le1",
+        "\\tan^{-1}x+\\cot^{-1}x=\\tfrac{\\pi}{2}",
+        "\\sec^{-1}x+\\csc^{-1}x=\\tfrac{\\pi}{2},\\quad |x|\\ge1",
+        "\\tan(A+B)=\\dfrac{\\tan A+\\tan B}{1-\\tan A\\tan B}"
+      ],
+      "conditions": {
+        "en": "In the tangent sum both tangents must exist and the denominator must be nonzero. Choose the principal branch for inverse values.",
+        "ta": "டேன்ஜன்ட் கூட்டல் விதிக்கு இரு மதிப்புகளும் வரையறுக்கப்பட வேண்டும். பகுதி பூச்சியமற்றதாக இருக்க வேண்டும். நேர்மாறுக்கு முதன்மை மதிப்பை எடுக்கவும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch4-inverse-trig-identities-r1",
+        "g12-ch4-inverse-trig-identities-r2",
+        "g12-ch4-inverse-trig-identities-r3",
+        "g12-ch4-inverse-trig-identities-r4",
+        "g12-ch4-inverse-trig-identities-r5"
+      ]
+    }
+  ]
+}

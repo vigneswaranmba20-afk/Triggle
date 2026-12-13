@@ -697,6 +697,11 @@ function home(){
       chHub.append(chapterHubCard(ch.padStart(2,'0'),'chapter-'+ch,EQUATION_ICON,title[lang],meta));
     }
   }
+  if(window.InfinityReview){
+    const index=el('a',T('Formulas & Revision →','சூத்திரங்களும் மீள்பார்வையும் →'),'revision-entry');
+    index.href='./revision/index.html?grade=12&lang='+lang;
+    root.append(index);
+  }
   root.append(chHub);
 }
 
@@ -1127,6 +1132,11 @@ function conceptHeading(chapter,id,title,subtitle='',workshop=false){
   header.append(controls,el('h1',title));
   if(subtitle)header.append(el('p',subtitle,'concept-subtitle'));
   if(position)header.append(conceptNavigation(chapter,id,'top',workshop));
+  if(position&&!workshop&&window.TriggleStudy){
+    queueMicrotask(()=>{
+      if(header.isConnected)window.TriggleStudy.lesson(root,header,'g12-ch'+chapter,position-1,lang==='ta');
+    });
+  }
   return header;
 }
 
@@ -1555,6 +1565,7 @@ function navigateReader(){
 }
 window.addEventListener('hashchange',navigateReader);
 window.addEventListener('popstate',()=>{
+  if(window.TriggleStudy?.restore())return;
   if(!window.SocratesGrade12Practice || special()!==root.dataset.route)return;
   const from = new URLSearchParams(location.search).get('practiceFrom');
   const practiceFrom = window.SocratesGrade12Practice[from]?.target === root.dataset.route ? from : undefined;

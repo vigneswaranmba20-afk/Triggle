@@ -1,0 +1,629 @@
+{
+  "grade": 10,
+  "chapter": 8,
+  "title": {
+    "en": "Statistics and Probability",
+    "ta": "புள்ளியியலும் நிகழ்தகவும்"
+  },
+  "topics": [
+    {
+      "id": "g10-ch8-mean",
+      "route": "?class=10&chapter=g10-ch8&section=concepts&concept=0",
+      "title": {
+        "en": "Arithmetic mean and frequency",
+        "ta": "கூட்டுச் சராசரியும் நிகழ்வெண்ணும்"
+      },
+      "section": "8.1",
+      "source": "site/data/g10-ch8-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "The mean is the value each observation would have if the total were shared equally.",
+        "ta": "மொத்தத்தைச் சமமாகப் பகிர்ந்தால் ஒவ்வொரு தரவுக்கும் கிடைக்கும் மதிப்பே சராசரி."
+      },
+      "rules": [
+        "\\bar x=\\dfrac{\\sum x_i}{n},\\qquad\\bar x=\\dfrac{\\sum f_ix_i}{N}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 7,
+        "stem": {
+          "en": "Two pupils scored 5 each and one scored 11. Find their mean.",
+          "ta": "இருவர் தலா 5, ஒருவர் 11 மதிப்பெண்கள் பெற்றனர். சராசரி என்ன?"
+        },
+        "clue": {
+          "en": "«N=2+1»",
+          "ta": "«N=2+1»"
+        },
+        "solution": {
+          "en": "«\\bar x=\\frac{2(5)+11}{3}=7»",
+          "ta": "«\\bar x=\\frac{2(5)+11}{3}=7»"
+        }
+      },
+      "entries": [
+        "g10-ch8-mean-r1"
+      ]
+    },
+    {
+      "id": "g10-ch8-range",
+      "route": "?class=10&chapter=g10-ch8&section=concepts&concept=1",
+      "title": {
+        "en": "Dispersion, range and coefficient of range",
+        "ta": "பரவல், வீச்சு மற்றும் வீச்சுக்கெழு"
+      },
+      "section": "8.2–8.2.1",
+      "source": "site/data/g10-ch8-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Two data sets can have the same mean and very different spread. Range compares the two extremes.",
+        "ta": "இரு தரவுத் தொகுப்புகளுக்கு ஒரே சராசரி இருந்தாலும் அவற்றின் பரவல் வேறுபடலாம். வீச்சு இரு எல்லை மதிப்புகளையும் ஒப்பிடுகிறது."
+      },
+      "rules": [
+        "L-S,\\qquad\\dfrac{L-S}{L+S}"
+      ],
+      "conditions": {
+        "en": "L is the largest and S the smallest observation. The coefficient requires L + S ≠ 0.",
+        "ta": "L மிகப்பெரிய மதிப்பு, S மிகச்சிறிய மதிப்பு. கெழுவுக்கு L + S ≠ 0 தேவை."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 15,
+        "stem": {
+          "en": "The warmest day was 12°C and coldest −3°C. Find the range in °C.",
+          "ta": "அதிக வெப்பநிலை 12°C, குறைந்தது −3°C. வீச்சு எத்தனை °C?"
+        },
+        "clue": {
+          "en": "«R=L-S»",
+          "ta": "«R=L-S»"
+        },
+        "solution": {
+          "en": "«R=12-(-3)=15»",
+          "ta": "«R=12-(-3)=15»"
+        }
+      },
+      "entries": [
+        "g10-ch8-range-r1"
+      ]
+    },
+    {
+      "id": "g10-ch8-deviations",
+      "route": "?class=10&chapter=g10-ch8&section=concepts&concept=2",
+      "title": {
+        "en": "Deviations and squared deviations",
+        "ta": "விலக்கங்களும் விலக்க வர்க்கங்களும்"
+      },
+      "section": "8.2.2–8.2.3",
+      "source": "site/data/g10-ch8-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Deviations tell how far above or below the mean each observation lies.",
+        "ta": "ஒவ்வொரு மதிப்பும் சராசரிக்கு எவ்வளவு மேலே அல்லது கீழே உள்ளது என்பதை விலக்கம் காட்டுகிறது."
+      },
+      "rules": [
+        "d_i=x_i-\\bar x,\\qquad\\sum d_i=0,\\qquad d_i^2\\ge0"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": -2,
+        "stem": {
+          "en": "Three deviations from the mean are −3, 5 and d. Find d.",
+          "ta": "சராசரியிலிருந்து மூன்று விலக்கங்கள் −3, 5, d. d என்ன?"
+        },
+        "clue": {
+          "en": "«\\sum d_i=0»",
+          "ta": "«\\sum d_i=0»"
+        },
+        "solution": {
+          "en": "«d=3-5=-2»",
+          "ta": "«d=3-5=-2»"
+        }
+      },
+      "entries": [
+        "g10-ch8-deviations-r1"
+      ]
+    },
+    {
+      "id": "g10-ch8-variance",
+      "route": "?class=10&chapter=g10-ch8&section=concepts&concept=3",
+      "title": {
+        "en": "Population variance",
+        "ta": "விலக்க வர்க்கச் சராசரி"
+      },
+      "section": "8.2.4",
+      "source": "site/data/g10-ch8-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Variance is the average of the squared distances from the mean.",
+        "ta": "சராசரியிலிருந்து உள்ள விலக்கங்களின் வர்க்கச் சராசரியே விலக்க வர்க்கச் சராசரி."
+      },
+      "rules": [
+        "\\sigma^2=\\dfrac{\\sum(x_i-\\bar x)^2}{n}=\\dfrac{\\sum x_i^2}{n}-\\bar x^2"
+      ],
+      "conditions": {
+        "en": "Use all n observations in the population, n > 0. Variance has squared units.",
+        "ta": "தொகுதியின் அனைத்து n தரவுகளையும் பயன்படுத்துக, n > 0. விலக்க வர்க்கச் சராசரி சதுர அலகில் அமையும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 4,
+        "stem": {
+          "en": "Find the population variance of 3 and 7.",
+          "ta": "3, 7 ஆகிய இரு தரவுகளின் தொகுதி விலக்க வர்க்கச் சராசரி என்ன?"
+        },
+        "clue": {
+          "en": "«\\bar x=5»",
+          "ta": "«\\bar x=5»"
+        },
+        "solution": {
+          "en": "«\\sigma^2=\\frac{(-2)^2+2^2}2=4»",
+          "ta": "«\\sigma^2=\\frac{(-2)^2+2^2}2=4»"
+        },
+        "trap": 2,
+        "feedback": {
+          "en": "Two measures the typical distance here. Variance averages squared deviations.",
+          "ta": "இரண்டு என்பது இங்கு திட்டவிலக்கம். விலக்கங்களின் வர்க்கங்களின் சராசரியே விலக்க வர்க்கச் சராசரி."
+        }
+      },
+      "entries": [
+        "g10-ch8-variance-r1"
+      ]
+    },
+    {
+      "id": "g10-ch8-standard-deviation",
+      "route": "?class=10&chapter=g10-ch8&section=concepts&concept=4",
+      "title": {
+        "en": "Standard deviation and changes of scale",
+        "ta": "திட்ட விலக்கமும் அளவுமாற்றமும்"
+      },
+      "section": "8.2.5",
+      "source": "site/data/g10-ch8-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Standard deviation expresses spread in the same units as the data.",
+        "ta": "திட்ட விலக்கம் பரவலைத் தரவின் அலகிலேயே அளக்கிறது."
+      },
+      "rules": [
+        "\\sigma=\\sqrt{\\sigma^2},\\qquad y=ax+b\\implies \\sigma_y=\\lvert a\\rvert\\sigma_x"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 6,
+        "stem": {
+          "en": "Each reading is doubled and then increased by 5. The original standard deviation was 3. Find the new one.",
+          "ta": "ஒவ்வொரு மதிப்பையும் இரட்டிப்பாக்கி 5 கூட்டுகிறோம். பழைய திட்ட விலக்கம் 3. புதியது என்ன?"
+        },
+        "clue": {
+          "en": "«\\sigma(aX+b)=|a|\\sigma(X)»",
+          "ta": "«\\sigma(aX+b)=|a|\\sigma(X)»"
+        },
+        "solution": {
+          "en": "«2\\cdot3=6»",
+          "ta": "«2\\cdot3=6»"
+        }
+      },
+      "entries": [
+        "g10-ch8-standard-deviation-r1"
+      ]
+    },
+    {
+      "id": "g10-ch8-ungrouped-methods",
+      "route": "?class=10&chapter=g10-ch8&section=concepts&concept=5",
+      "title": {
+        "en": "Standard deviation methods for ungrouped data",
+        "ta": "தொகுக்கப்படாத தரவுக்கான திட்ட விலக்க முறைகள்"
+      },
+      "section": "8.2.5",
+      "source": "site/data/g10-ch8-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "All four methods measure the same spread. Choose convenient numbers before doing the arithmetic.",
+        "ta": "நான்கு முறைகளும் ஒரே பரவலை அளக்கின்றன. கணக்கிற்கு எளிதான மதிப்புகளைத் தேர்ந்தெடுக்கவும்."
+      },
+      "rules": [
+        "d_i=\\dfrac{x_i-a}{c},\\qquad\\sigma=c\\sqrt{\\dfrac{\\sum d_i^2}{n}-\\left(\\dfrac{\\sum d_i}{n}\\right)^2}"
+      ],
+      "conditions": {
+        "en": "Use positive step size c and at least one observation.",
+        "ta": "படி அளவு c மிகை எண்ணாக இருக்க வேண்டும். குறைந்தது ஒரு தரவு தேவை."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 3,
+        "stem": {
+          "en": "«n=4,\\quad\\sum x_i=0,\\quad\\sum x_i^2=36»  Find «\\sigma».",
+          "ta": "«n=4,\\quad\\sum x_i=0,\\quad\\sum x_i^2=36»  «\\sigma» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«\\sigma^2=\\frac{\\sum x_i^2}{n}-\\bar x^2»",
+          "ta": "«\\sigma^2=\\frac{\\sum x_i^2}{n}-\\bar x^2»"
+        },
+        "solution": {
+          "en": "«\\sigma=\\sqrt{36/4}=3»",
+          "ta": "«\\sigma=\\sqrt{36/4}=3»"
+        }
+      },
+      "entries": [
+        "g10-ch8-ungrouped-methods-r1"
+      ]
+    },
+    {
+      "id": "g10-ch8-grouped-data",
+      "route": "?class=10&chapter=g10-ch8&section=concepts&concept=6",
+      "title": {
+        "en": "Standard deviation of frequency distributions",
+        "ta": "நிகழ்வெண் பரவல்களின் திட்ட விலக்கம்"
+      },
+      "section": "8.2.5",
+      "source": "site/data/g10-ch8-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "A frequency says how many times a value contributes. Every deviation and squared deviation must carry that weight.",
+        "ta": "ஒரு மதிப்பு எத்தனை முறை இடம்பெறுகிறது என்பதை நிகழ்வெண் காட்டும். விலக்கத்தையும் விலக்க வர்க்கத்தையும் அந்த நிகழ்வெண்ணால் பெருக்க வேண்டும்."
+      },
+      "rules": [
+        "\\begin{aligned}d_i&=\\dfrac{x_i-a}{c}\\\\\\sigma&=c\\sqrt{\\dfrac{\\sum f_id_i^2}{N}-\\left(\\dfrac{\\sum f_id_i}{N}\\right)^2}\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Use positive step size c and at least one observation.",
+        "ta": "படி அளவு c மிகை எண்ணாக இருக்க வேண்டும். குறைந்தது ஒரு தரவு தேவை."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 2,
+        "stem": {
+          "en": "Scores 4 and 8 each occur five times. Find the population standard deviation.",
+          "ta": "4, 8 ஆகிய மதிப்பெண்கள் தலா ஐந்து முறை வருகின்றன. தொகுதித் திட்ட விலக்கம் என்ன?"
+        },
+        "clue": {
+          "en": "«\\bar x=6,\\quad N=10»",
+          "ta": "«\\bar x=6,\\quad N=10»"
+        },
+        "solution": {
+          "en": "«\\sigma=\\sqrt{\\frac{5(4)+5(4)}{10}}=2»",
+          "ta": "«\\sigma=\\sqrt{\\frac{5(4)+5(4)}{10}}=2»"
+        }
+      },
+      "entries": [
+        "g10-ch8-grouped-data-r1"
+      ]
+    },
+    {
+      "id": "g10-ch8-coefficient-of-variation",
+      "route": "?class=10&chapter=g10-ch8&section=concepts&concept=7",
+      "title": {
+        "en": "Coefficient of variation and consistency",
+        "ta": "மாறுபாட்டுக் கெழுவும் நிலைத்தன்மையும்"
+      },
+      "section": "8.3",
+      "source": "site/data/g10-ch8-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Compare standard deviations relative to their means when the data have different scales.",
+        "ta": "வெவ்வேறு அளவுகளிலுள்ள தரவுகளை ஒப்பிட, திட்ட விலக்கங்களை அவற்றின் சராசரியுடன் ஒப்பிட்டுப் பாருங்கள்."
+      },
+      "rules": [
+        "\\mathrm{CV}=\\dfrac{\\sigma}{\\bar x}\\times100\\%"
+      ],
+      "conditions": {
+        "en": "Compare relative spread for positive means. A zero mean makes this coefficient undefined.",
+        "ta": "மிகை சராசரிகளுக்கு ஒப்பீட்டுச் சிதறலை ஒப்பிடுக. சராசரி பூச்சியமெனில் கெழு வரையறுக்கப்படவில்லை."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 20,
+        "stem": {
+          "en": "Mean 40, standard deviation 8. Find the coefficient of variation in percent.",
+          "ta": "சராசரி 40, திட்ட விலக்கம் 8. மாறுபாட்டுக் கெழு எத்தனை சதவீதம்?"
+        },
+        "clue": {
+          "en": "«CV=\\frac{\\sigma}{\\bar x}\\cdot100»",
+          "ta": "«CV=\\frac{\\sigma}{\\bar x}\\cdot100»"
+        },
+        "solution": {
+          "en": "«\\frac8{40}\\cdot100=20»",
+          "ta": "«\\frac8{40}\\cdot100=20»"
+        }
+      },
+      "entries": [
+        "g10-ch8-coefficient-of-variation-r1"
+      ]
+    },
+    {
+      "id": "g10-ch8-sample-space",
+      "route": "?class=10&chapter=g10-ch8&section=concepts&concept=8",
+      "title": {
+        "en": "Random experiments and sample spaces",
+        "ta": "சமவாய்ப்புச் சோதனைகளும் கூறுவெளிகளும்"
+      },
+      "section": "8.4",
+      "source": "site/data/g10-ch8-concepts.js",
+      "type": "definition",
+      "intro": {
+        "en": "You can list what may happen in a random experiment before you know which outcome will occur.",
+        "ta": "சமவாய்ப்புச் சோதனையில் எந்த விளைவு வரும் என்பது தெரியாவிட்டாலும், சாத்தியமான விளைவுகளை முன்பே பட்டியலிடலாம்."
+      },
+      "rules": [
+        "\\omega\\in S"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 3,
+        "stem": {
+          "en": "A standard die shows an odd number. How many faces qualify?",
+          "ta": "ஒரு சாதாரணப் பகடையில் ஒற்றை எண் வர எத்தனை முகங்கள் சாதகம்?"
+        },
+        "clue": {
+          "en": "«S=\\{1,2,3,4,5,6\\}»",
+          "ta": "«S=\\{1,2,3,4,5,6\\}»"
+        },
+        "solution": {
+          "en": "«n(\\{1,3,5\\})=3»",
+          "ta": "«n(\\{1,3,5\\})=3»"
+        }
+      },
+      "entries": [
+        "g10-ch8-sample-space-r1"
+      ]
+    },
+    {
+      "id": "g10-ch8-tree-diagrams",
+      "route": "?class=10&chapter=g10-ch8&section=concepts&concept=9",
+      "title": {
+        "en": "Tree diagrams and ordered outcomes",
+        "ta": "மர வரைபடங்களும் வரிசையான விளைவுகளும்"
+      },
+      "section": "8.4.1",
+      "source": "site/data/g10-ch8-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "A branch records one result at one stage. Read the entire path to obtain one outcome.",
+        "ta": "ஒரு கிளை ஒரு நிலையின் விளைவைக் காட்டும். ஒரு முழுப் பாதையைப் படித்தால் ஒரு முழு விளைவு கிடைக்கும்."
+      },
+      "rules": [
+        "S=\\{HH,HT,TH,TT\\},\\qquad n(S)=2\\times2=4"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 6,
+        "stem": {
+          "en": "Choose a captain then a deputy from three pupils. Nobody holds both roles. Count the assignments.",
+          "ta": "மூவரில் தலைவரையும் பின் துணைத் தலைவரையும் தேர்க. ஒருவருக்கு ஒரு பதவி மட்டும். எத்தனை வழிகள்?"
+        },
+        "clue": {
+          "en": "«3\\cdot(3-1)»",
+          "ta": "«3\\cdot(3-1)»"
+        },
+        "solution": {
+          "en": "«3\\cdot2=6»",
+          "ta": "«3\\cdot2=6»"
+        }
+      },
+      "entries": [
+        "g10-ch8-tree-diagrams-r1"
+      ]
+    },
+    {
+      "id": "g10-ch8-event-types",
+      "route": "?class=10&chapter=g10-ch8&section=concepts&concept=10",
+      "title": {
+        "en": "Events and their relationships",
+        "ta": "நிகழ்ச்சிகளும் அவற்றின் தொடர்புகளும்"
+      },
+      "section": "8.4.1–8.4.2",
+      "source": "site/data/g10-ch8-concepts.js",
+      "type": "definition",
+      "intro": {
+        "en": "An event collects every outcome that meets a condition.",
+        "ta": "ஒரு நிபந்தனையை நிறைவேற்றும் எல்லா விளைவுகளும் சேர்ந்ததே ஒரு நிகழ்ச்சி."
+      },
+      "rules": [
+        "A\\cap B=\\varnothing",
+        "A\\cup B=S"
+      ],
+      "conditions": {
+        "en": "The first equality tests mutual exclusion. The second tests whether the events cover the sample space. Together they give complementary events.",
+        "ta": "முதல் சமன்பாடு ஒன்றையொன்று விலக்கும் நிகழ்ச்சிகளுக்கும் இரண்டாவது கூறுவெளி முழுவதையும் உள்ளடக்கும் நிகழ்ச்சிகளுக்கும் உரியது. இரண்டும் அமைந்தால் நிரப்பு நிகழ்ச்சிகள்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 0,
+        "stem": {
+          "en": "On one die roll how many outcomes are both even and odd?",
+          "ta": "ஒரு பகடை வீச்சில் இரட்டையாகவும் ஒற்றையாகவும் உள்ள விளைவுகள் எத்தனை?"
+        },
+        "clue": {
+          "en": "«A\\cap B=\\varnothing»",
+          "ta": "«A\\cap B=\\varnothing»"
+        },
+        "solution": {
+          "en": "«n(\\varnothing)=0»",
+          "ta": "«n(\\varnothing)=0»"
+        }
+      },
+      "entries": [
+        "g10-ch8-event-types-r1",
+        "g10-ch8-event-types-r2"
+      ]
+    },
+    {
+      "id": "g10-ch8-probability",
+      "route": "?class=10&chapter=g10-ch8&section=concepts&concept=11",
+      "title": {
+        "en": "Probability of an event and its complement",
+        "ta": "ஒரு நிகழ்ச்சியின் நிகழ்தகவும் அதன் நிரப்பும்"
+      },
+      "section": "8.4.2",
+      "source": "site/data/g10-ch8-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "When all outcomes are equally likely, divide the favourable count by the total count.",
+        "ta": "எல்லா விளைவுகளும் சமவாய்ப்புடையவை எனில், சாதகமான விளைவுகளின் எண்ணிக்கையை மொத்த எண்ணிக்கையால் வகுக்கவும்."
+      },
+      "rules": [
+        "\\begin{aligned}P(A)&=\\dfrac{n(A)}{n(S)},\\qquad 0\\le P(A)\\le1\\\\P(\\overline A)&=1-P(A)\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 80,
+        "stem": {
+          "en": "One of five equally likely prizes is a book. Find the percentage chance of a different prize.",
+          "ta": "சமவாய்ப்புள்ள ஐந்து பரிசுகளில் ஒன்று புத்தகம். வேறு பரிசு கிடைக்கும் சதவீதம் என்ன?"
+        },
+        "clue": {
+          "en": "«P(B')=1-P(B)»",
+          "ta": "«P(B')=1-P(B)»"
+        },
+        "solution": {
+          "en": "«100(1-\\frac15)=80»",
+          "ta": "«100(1-\\frac15)=80»"
+        }
+      },
+      "entries": [
+        "g10-ch8-probability-r1"
+      ]
+    },
+    {
+      "id": "g10-ch8-event-algebra",
+      "route": "?class=10&chapter=g10-ch8&section=concepts&concept=12",
+      "title": {
+        "en": "Union, intersection and “only”",
+        "ta": "சேர்ப்பு, வெட்டு மற்றும் “மட்டும்”"
+      },
+      "section": "8.5",
+      "source": "site/data/g10-ch8-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Separate the sample space into only A, both, only B, and neither.",
+        "ta": "கூறுவெளியை A மட்டும், இரண்டும், B மட்டும், இரண்டும் இல்லை என நான்கு பகுதிகளாகப் பிரிக்கவும்."
+      },
+      "rules": [
+        "\\begin{aligned}P(A\\cap\\overline B)&=P(A)-P(A\\cap B)\\\\P(\\overline A\\cap B)&=P(B)-P(A\\cap B)\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 25,
+        "stem": {
+          "en": "40% play chess and 15% play both chess and tennis. What percentage play chess but not tennis?",
+          "ta": "40% சதுரங்கமும் 15% சதுரங்கம், டென்னிஸ் இரண்டும் விளையாடுகின்றனர். சதுரங்கம் விளையாடி டென்னிஸ் விளையாடாதோர் சதவீதம் என்ன?"
+        },
+        "clue": {
+          "en": "«P(C\\setminus T)=P(C)-P(C\\cap T)»",
+          "ta": "«P(C\\setminus T)=P(C)-P(C\\cap T)»"
+        },
+        "solution": {
+          "en": "«40-15=25»",
+          "ta": "«40-15=25»"
+        }
+      },
+      "entries": [
+        "g10-ch8-event-algebra-r1"
+      ]
+    },
+    {
+      "id": "g10-ch8-addition-two",
+      "route": "?class=10&chapter=g10-ch8&section=concepts&concept=13",
+      "title": {
+        "en": "Addition theorem for two events",
+        "ta": "இரு நிகழ்ச்சிகளுக்கான கூட்டல் தேற்றம்"
+      },
+      "section": "8.6",
+      "source": "site/data/g10-ch8-concepts.js",
+      "type": "theorem",
+      "intro": {
+        "en": "To find the probability of “A or B”, add the individual probabilities and subtract the shared part once.",
+        "ta": "“A அல்லது B” நிகழ்வதற்கான நிகழ்தகவைக் காண இரு நிகழ்தகவுகளையும் கூட்டிப் பொதுப் பகுதியை ஒருமுறை கழிக்கவும்."
+      },
+      "rules": [
+        "P(A\\cup B)=P(A)+P(B)-P(A\\cap B)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 60,
+        "trap": 70,
+        "stem": {
+          "en": "40% travel by bus, 30% by train and 10% use both. What percentage use at least one?",
+          "ta": "40% பேருந்திலும் 30% தொடர்வண்டியிலும் செல்கின்றனர். 10% இரண்டையும் பயன்படுத்துகின்றனர். குறைந்தது ஒன்றைப் பயன்படுத்துவோர் சதவீதம் என்ன?"
+        },
+        "hint": {
+          "en": "How often is each traveller counted?",
+          "ta": "ஒவ்வொருவரும் எத்தனை முறை எண்ணப்பட்டனர்?"
+        },
+        "clue": {
+          "en": "The two groups share 10%.",
+          "ta": "இரு குழுக்களுக்கும் பொதுவானவர்கள் 10%."
+        },
+        "feedback": {
+          "en": "70 counts each person who uses both twice.",
+          "ta": "70 இல் இரண்டையும் பயன்படுத்துவோர் இருமுறை எண்ணப்பட்டனர்."
+        },
+        "solution": {
+          "en": "Subtract the overlap once. «40+30-10=60».",
+          "ta": "பொதுப் பகுதியை ஒருமுறை கழிக்க «40+30-10=60»."
+        }
+      },
+      "entries": [
+        "g10-ch8-addition-two-r1"
+      ]
+    },
+    {
+      "id": "g10-ch8-addition-three",
+      "route": "?class=10&chapter=g10-ch8&section=concepts&concept=14",
+      "title": {
+        "en": "Addition theorem for three events",
+        "ta": "மூன்று நிகழ்ச்சிகளுக்கான கூட்டல் தேற்றம்"
+      },
+      "section": "8.6",
+      "source": "site/data/g10-ch8-concepts.js",
+      "type": "theorem",
+      "intro": {
+        "en": "Add the three individual probabilities, subtract the three pairwise overlaps, and add the triple overlap back.",
+        "ta": "மூன்று நிகழ்தகவுகளைக் கூட்டுக. இரண்டிரண்டு நிகழ்ச்சிகளின் மூன்று வெட்டுகளைக் கழிக்கவும். மூன்றுக்கும் பொதுவான வெட்டை மீண்டும் கூட்டுக."
+      },
+      "rules": [
+        "\\begin{aligned}P(A\\cup B\\cup C)&=P(A)+P(B)+P(C)\\\\&\\quad-P(A\\cap B)-P(A\\cap C)-P(B\\cap C)\\\\&\\quad+P(A\\cap B\\cap C)\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 46,
+        "stem": {
+          "en": "Three clubs each have 20 members. Each pair shares 5, including one member in all three. How many different members are there?",
+          "ta": "மூன்று மன்றங்களில் தலா 20 பேர். ஒவ்வோர் இரு மன்றங்களுக்கும் பொதுவான 5 பேரில் ஒருவர் மூன்றிலும் உள்ளார். மொத்தம் எத்தனை வெவ்வேறு உறுப்பினர்கள்?"
+        },
+        "clue": {
+          "en": "«3(20)-3(5)+1»",
+          "ta": "«3(20)-3(5)+1»"
+        },
+        "solution": {
+          "en": "«60-15+1=46»",
+          "ta": "«60-15+1=46»"
+        }
+      },
+      "entries": [
+        "g10-ch8-addition-three-r1"
+      ]
+    }
+  ]
+}

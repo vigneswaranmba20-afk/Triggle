@@ -1,0 +1,337 @@
+{
+  "grade": 9,
+  "chapter": 4,
+  "title": {
+    "en": "Geometry",
+    "ta": "வடிவியல்"
+  },
+  "topics": [
+    {
+      "id": "g9-ch4-section-4.1",
+      "route": "?class=9&chapter=g9-ch4&section=concepts&concept=0",
+      "title": {
+        "en": "Geometry starts with a question",
+        "ta": "வடிவியல் அறிமுகம்"
+      },
+      "section": "4.1",
+      "source": "site/data/g9-geometry-concepts.js",
+      "type": "definition",
+      "intro": {
+        "en": "Geometry helps us draw, compare and measure shapes. An angle measures a turn between two rays. The rays share a vertex. Read ∠AOB as “angle AOB”. The middle letter O names its vertex.",
+        "ta": "வடிவங்களை வரையவும், ஒப்பிடவும், அளக்கவும் வடிவியல் உதவுகிறது. இரு கதிர்களுக்கு இடையே உள்ள திருப்பத்தின் அளவே கோணம். கதிர்களின் பொதுவான தொடக்கப்புள்ளி கோணத்தின் முனை. ∠AOB என்பதை “கோணம் AOB” என்று படி. நடுவிலுள்ள O அதன் முனையைக் குறிக்கிறது."
+      },
+      "rules": [],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "line",
+          "type": "rule",
+          "title": {
+            "en": "Linear pair",
+            "ta": "நேரிய இணை"
+          },
+          "tex": "\\alpha+\\beta=180^\\circ",
+          "text": {
+            "en": "The two adjacent angles have their other arms on opposite rays.",
+            "ta": "அடுத்தடுத்த இரு கோணங்களின் பொது அல்லாத கரங்கள் எதிர்க்கதிர்கள்."
+          }
+        }
+      ],
+      "application": {
+        "answer": 90,
+        "stem": {
+          "en": "A door turns through a quarter revolution. How many degrees?",
+          "ta": "கதவு கால் சுற்று சுழல்கிறது. எத்தனை பாகை?"
+        },
+        "clue": {
+          "en": "«4\\theta=360^\\circ»",
+          "ta": "«4\\theta=360^\\circ»"
+        },
+        "solution": {
+          "en": "«\\theta=\\frac{360^\\circ}{4}=90^\\circ»",
+          "ta": "«\\theta=\\frac{360^\\circ}{4}=90^\\circ»"
+        }
+      },
+      "entries": [
+        "g9-ch4-section-4.1-r1"
+      ]
+    },
+    {
+      "id": "g9-ch4-section-4.2",
+      "route": "?class=9&chapter=g9-ch4&section=concepts&concept=1",
+      "title": {
+        "en": "Angles, crossing lines and triangles",
+        "ta": "கோணங்களின் வகைகள், தொடர்புகள், முக்கோணங்கள்"
+      },
+      "section": "4.2",
+      "source": "site/data/g9-geometry-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "The two angles beside a straight line form a linear pair and add to 180°. When lines cross, both angles opposite each other complete the same straight angle with a shared neighbour. This makes the vertically opposite angles equal.",
+        "ta": "ஒரே நேர்க்கோட்டின் மீது அடுத்தடுத்து அமையும் நேரிய கோணச் சோடியின் கூடுதல் 180°. இரு கோடுகள் வெட்டும்போது, எதிரெதிராக உள்ள இரு கோணங்களும் ஒரே அடுத்த கோணத்துடன் சேர்ந்து 180° தருகின்றன. எனவே குத்தெதிர்க் கோணங்கள் சமம்."
+      },
+      "rules": [
+        "\\angle A+\\angle B+\\angle C=180^\\circ",
+        "\\angle_{\\rm ext}=\\angle A+\\angle B"
+      ],
+      "conditions": {
+        "en": "The exterior angle at C equals the sum of the two remote interior angles.",
+        "ta": "C இல் வெளிக்கோணம், அதற்கு அடுத்திராத இரு உட்கோணங்களின் கூடுதலுக்குச் சமம்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 115,
+        "stem": {
+          "en": "A triangle has angles 50° and 65°. Find the exterior angle at the third vertex in degrees.",
+          "ta": "முக்கோணத்தின் இரு கோணங்கள் 50°, 65°. மூன்றாம் உச்சியின் வெளிக்கோணம் எத்தனை பாகை?"
+        },
+        "clue": {
+          "en": "«\\theta=180^\\circ-C»",
+          "ta": "«\\theta=180^\\circ-C»"
+        },
+        "solution": {
+          "en": "«\\theta=50^\\circ+65^\\circ=115^\\circ»",
+          "ta": "«\\theta=50^\\circ+65^\\circ=115^\\circ»"
+        }
+      },
+      "entries": [
+        "g9-ch4-section-4.2-r1",
+        "g9-ch4-section-4.2-r2"
+      ]
+    },
+    {
+      "id": "g9-ch4-section-4.3",
+      "route": "?class=9&chapter=g9-ch4&section=concepts&concept=2",
+      "title": {
+        "en": "Quadrilaterals and their diagonals",
+        "ta": "நாற்கரங்களும் அவற்றின் மூலைவிட்டங்களும்"
+      },
+      "section": "4.3",
+      "source": "site/data/g9-geometry-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "A quadrilateral is a polygon with four sides. A diagonal joins two vertices that are not neighbours. In a parallelogram, both pairs of opposite sides are parallel. Its diagonals meet at the midpoint of each diagonal.",
+        "ta": "நான்கு பக்கங்கள் கொண்ட பலகோணம் நாற்கரம். அடுத்தடுத்து அமையாத இரு முனைகளை இணைக்கும் கோட்டுத்துண்டு மூலைவிட்டம். இணைகரத்தின் இரு சோடி எதிர்ப்பக்கங்களும் இணையானவை. அதன் மூலைவிட்டங்கள் இரண்டின் நடுப்புள்ளியும் அவை சந்திக்கும் ஒரே புள்ளியாகும்."
+      },
+      "rules": [
+        "\\angle A+\\angle B+\\angle C+\\angle D=360^\\circ"
+      ],
+      "conditions": {
+        "en": "In a parallelogram the diagonals bisect each other. In a rectangle they are also equal, and in a rhombus they are perpendicular.",
+        "ta": "இணைகரத்தில் மூலைவிட்டங்கள் ஒன்றையொன்று இருசமக்கூறிடும். செவ்வகத்தில் அவை சமம். சாய்சதுரத்தில் அவை செங்குத்து."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 7,
+        "stem": {
+          "en": "A parallelogram frame has a 14 cm diagonal. How far in cm is its intersection with the other diagonal from its end?",
+          "ta": "இணைகரத்தின் மூலைவிட்டம் 14 செமீ. அதன் முனையிலிருந்து மூலைவிட்டங்கள் சந்திக்கும் புள்ளி வரை எத்தனை செமீ?"
+        },
+        "clue": {
+          "en": "«AO=OC»",
+          "ta": "«AO=OC»"
+        },
+        "solution": {
+          "en": "«AO=14\\div2=7»",
+          "ta": "«AO=14\\div2=7»"
+        }
+      },
+      "entries": [
+        "g9-ch4-section-4.3-r1"
+      ]
+    },
+    {
+      "id": "g9-ch4-section-4.4",
+      "route": "?class=9&chapter=g9-ch4&section=concepts&concept=3",
+      "title": {
+        "en": "Parts of a circle",
+        "ta": "வட்டத்தின் பகுதிகள்"
+      },
+      "section": "4.4",
+      "source": "site/data/g9-geometry-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Every point of a circle sits at the same distance from its centre O. That distance is the radius. A chord is straight and joins two points on the circle. An arc follows the circular boundary between those points.",
+        "ta": "வட்டத்தின் மேல் உள்ள எல்லாப் புள்ளிகளும் அதன் மையம் O-விலிருந்து சம தொலைவில் உள்ளன. அந்தத் தொலைவு ஆரம். வட்டத்தின் மேல் உள்ள இரு புள்ளிகளை இணைக்கும் நேர்க்கோட்டுத் துண்டு நாண். அந்த இரு புள்ளிகளுக்கிடையில் வட்டத்தின் எல்லை வழியாகச் செல்லும் வளைவு வட்டவில்."
+      },
+      "rules": [
+        "d=2r"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 18,
+        "stem": {
+          "en": "A wheel has radius 9 cm. Find the longest chord in cm.",
+          "ta": "சக்கரத்தின் ஆரம் 9 செமீ. மிக நீண்ட நாணின் நீளம் எத்தனை செமீ?"
+        },
+        "clue": {
+          "en": "«d=2r»",
+          "ta": "«d=2r»"
+        },
+        "solution": {
+          "en": "«2\\cdot9=18»",
+          "ta": "«2\\cdot9=18»"
+        }
+      },
+      "entries": [
+        "g9-ch4-section-4.4-r1"
+      ]
+    },
+    {
+      "id": "g9-ch4-section-4.5",
+      "route": "?class=9&chapter=g9-ch4&section=concepts&concept=4",
+      "title": {
+        "en": "Chords, distances and angles",
+        "ta": "நாண்கள், தொலைவுகள், கோணங்கள்"
+      },
+      "section": "4.5",
+      "source": "site/data/g9-geometry-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Draw OM from the centre O perpendicular to chord AB. Its foot M bisects AB: right triangles OMA and OMB have equal hypotenuses (radii) and a common leg OM. The perpendicular distance OM controls the chord length.",
+        "ta": "வட்ட மையம் O-விலிருந்து நாண் AB-க்குச் செங்குத்தாக OM-ஐ வரை. அது நாணைச் சந்திக்கும் புள்ளி M, நாணின் நடுப்புள்ளி. OMA, OMB ஆகிய செங்கோண முக்கோணங்களின் கர்ணங்கள் ஆரங்கள் என்பதால் சமம்; OM பொதுப்பக்கம். மையத்துக்கும் நாணுக்கும் இடையிலான செங்குத்துத் தொலைவு OM, நாணின் நீளத்தை நிர்ணயிக்கிறது."
+      },
+      "rules": [
+        "OM\\perp AB\\implies AM=MB"
+      ],
+      "conditions": {
+        "en": "Equal chords of a circle are equidistant from its centre. The angle at the centre is twice the angle on the remaining arc standing on the same arc.",
+        "ta": "ஒரே வட்டத்தின் சம நாண்கள் மையத்திலிருந்து சமதொலைவில் உள்ளன. ஒரே வில் மையத்தில் தாங்கும் கோணம், மீதி வில்லில் தாங்கும் கோணத்தின் இரு மடங்கு."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 8,
+        "stem": {
+          "en": "A chord is 3 cm from the centre of a circle of radius 5 cm. Find the chord length in cm.",
+          "ta": "5 செமீ ஆரமுள்ள வட்டத்தில் நாணின் மையத்தொலைவு 3 செமீ. நாணின் நீளம் எத்தனை செமீ?"
+        },
+        "clue": {
+          "en": "«(L/2)^2+3^2=5^2»",
+          "ta": "«(L/2)^2+3^2=5^2»"
+        },
+        "solution": {
+          "en": "«L=2\\sqrt{25-9}=8»",
+          "ta": "«L=2\\sqrt{25-9}=8»"
+        },
+        "trap": 4,
+        "feedback": {
+          "en": "The perpendicular bisects the chord. The right triangle gives only half its length.",
+          "ta": "செங்குத்துக் கோடு நாணை இருசமமாகப் பிரிக்கிறது. செங்கோண முக்கோணம் தருவது பாதி நீளம் மட்டுமே."
+        }
+      },
+      "entries": [
+        "g9-ch4-section-4.5-r1"
+      ]
+    },
+    {
+      "id": "g9-ch4-section-4.6",
+      "route": "?class=9&chapter=g9-ch4&section=concepts&concept=5",
+      "title": {
+        "en": "Cyclic quadrilaterals",
+        "ta": "வட்ட நாற்கரங்கள்"
+      },
+      "section": "4.6",
+      "source": "site/data/g9-geometry-concepts.js",
+      "type": "theorem",
+      "intro": {
+        "en": "A quadrilateral is cyclic when all four vertices lie on one circle. The arcs intercepted by opposite angles together make the whole circle. The vertex angles measure half their intercepted arcs, so opposite angles add to 180°.",
+        "ta": "ஒரு நாற்கரத்தின் நான்கு முனைகளும் ஒரே வட்டத்தின் மேல் அமைந்தால் அது வட்ட நாற்கரம். எதிர்க்கோணங்கள் தாங்கும் வில்கள் சேர்ந்து முழு வட்டத்தை உருவாக்குகின்றன. ஒவ்வொரு பரிதிக் கோணமும் அது தாங்கும் வில்லுக்கு உரிய மையக் கோணத்தின் பாதி. ஆகவே எதிர்க்கோணங்களின் கூடுதல் 180°."
+      },
+      "rules": [
+        "\\angle A+\\angle C=\\angle B+\\angle D=180^\\circ"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 68,
+        "trap": 112,
+        "stem": {
+          "en": "Four stakes lie on a circle. One interior angle is 112°. Find the opposite angle in degrees.",
+          "ta": "வட்டத்தில் நான்கு கம்பங்கள் உள்ளன. அவை அமைக்கும் நாற்கரத்தின் ஓர் உட்கோணம் 112°. எதிர்க்கோணம் எத்தனை பாகை?"
+        },
+        "hint": {
+          "en": "Use the cyclic quadrilateral condition.",
+          "ta": "வட்டநாற்கரத்தின் பண்பைப் பயன்படுத்துக."
+        },
+        "clue": {
+          "en": "The two angles together form a straight angle in measure.",
+          "ta": "இரு கோணங்களின் கூடுதல் நேர்க்கோணத்தின் அளவு."
+        },
+        "feedback": {
+          "en": "Equal opposite angles are not guaranteed here.",
+          "ta": "இங்கு எதிர்க்கோணங்கள் சமமாக இருக்க வேண்டியதில்லை."
+        },
+        "solution": {
+          "en": "The opposite angles sum to 180°, so «180-112=68».",
+          "ta": "எதிர்க்கோணங்களின் கூடுதல் 180°. எனவே «180-112=68»."
+        }
+      },
+      "entries": [
+        "g9-ch4-section-4.6-r1"
+      ]
+    },
+    {
+      "id": "g9-ch4-section-4.7",
+      "route": "?class=9&chapter=g9-ch4&section=concepts&concept=6",
+      "title": {
+        "en": "Construct four triangle centres",
+        "ta": "முக்கோணத்தின் நான்கு மையங்களை வரைதல்"
+      },
+      "section": "4.7",
+      "source": "site/data/g9-geometry-concepts.js",
+      "type": "definition",
+      "intro": {
+        "en": "Two lines of the same construction type locate each centre. A third line of that type passes through the same point and checks the construction. A dashed line in the diagram shows a check or guide.",
+        "ta": "ஒரே முறையில் வரையப்படும் இரு கோடுகள் சந்திக்கும் இடமே அதற்குரிய மையம். அதே முறையில் வரையும் மூன்றாவது கோடும் அந்தப் புள்ளி வழியாகச் செல்லும். அதைக் கொண்டு வரைந்ததைச் சரிபார்க்கலாம். படத்தில் இடைவெளியிட்ட கோடுகள் வழிகாட்டுகின்றன அல்லது வரைதலைச் சரிபார்க்க உதவுகின்றன."
+      },
+      "rules": [],
+      "conditions": {
+        "en": "Medians meet at the centroid, perpendicular bisectors at the circumcentre, angle bisectors at the incentre and altitudes at the orthocentre.",
+        "ta": "நடுக்கோடுகள் நடுக்கோட்டு மையத்திலும், செங்குத்து இருசமவெட்டிகள் சுற்றுவட்ட மையத்திலும், கோண இருசமவெட்டிகள் உள்வட்ட மையத்திலும், குத்துக்கோடுகள் செங்கோட்டு மையத்திலும் சந்திக்கும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "median",
+          "type": "theorem",
+          "title": {
+            "en": "Centroid on a median",
+            "ta": "நடுக்கோட்டில் நடுக்கோட்டு மையம்"
+          },
+          "tex": "AG:GM=2:1",
+          "text": {
+            "en": "M is the midpoint of BC. The three medians meet at G, nearer M than A.",
+            "ta": "M என்பது BC இன் நடுப்புள்ளி. மூன்று நடுக்கோடுகளும் சந்திக்கும் G ஆனது A ஐ விட M க்கு அருகில் உள்ளது."
+          }
+        }
+      ],
+      "application": {
+        "answer": 4,
+        "stem": {
+          "en": "The centroid lies 8 cm from a vertex along a median. Find the remaining part in cm.",
+          "ta": "நடுக்கோட்டில் உச்சியிலிருந்து நடுக்கோட்டு மையம் வரை 8 செமீ. மீதிப் பகுதி எத்தனை செமீ?"
+        },
+        "clue": {
+          "en": "«AG:GM=2:1»",
+          "ta": "«AG:GM=2:1»"
+        },
+        "solution": {
+          "en": "«GM=8\\div2=4»",
+          "ta": "«GM=8\\div2=4»"
+        }
+      },
+      "entries": [
+        "g9-ch4-section-4.7-r1"
+      ]
+    }
+  ]
+}

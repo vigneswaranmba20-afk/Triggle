@@ -1,0 +1,30 @@
+.revision-entry,.study-tools a{color:#145d47;font-weight:650;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;overflow-wrap:anywhere}
+.revision-entry:hover,.study-tools a:hover{text-decoration:underline}
+.study-tools,.study-experiment{max-width:100%;min-width:0;font-size:1rem;line-height:1.6;color:#20362e;overflow-wrap:anywhere}
+.study-tools p,.study-experiment p{margin:.55rem 0}
+.study-tools .study-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#e8f1eb;padding:4px;border-radius:12px;margin:.6rem 0}
+.study-tools button,.study-experiment button{font:inherit;line-height:1.4;min-height:44px;max-width:100%;border:1px solid #adc9b9;background:#fff;color:#13553e;border-radius:9px;padding:.45rem .75rem;cursor:pointer}
+.study-tabs button{border:0;font-weight:650;background:transparent}
+.study-tools button[aria-selected=true],.study-experiment button[aria-pressed=true]{background:#13553e;color:white}
+.study-tools :focus-visible,.study-experiment :focus-visible,.revision-entry:focus-visible{outline:3px solid #a85c09;outline-offset:2px}
+.study-tools .study-lead{padding:.35rem 0 .5rem;border-bottom:1px solid #d9e5dc}
+.study-tools .study-lead a{font-size:.9rem}
+.study-tools .study-equation,.study-experiment .study-equation{max-width:100%;padding:.4rem 0;overflow:auto}
+.study-equation .katex-display{margin:.25em 0;width:max-content;min-width:100%}
+.study-experiment .study-prompt{font-weight:650;color:#164f3c}
+.study-experiment label{display:block;margin:.45rem 0}
+.study-experiment input[type=range]{display:block;width:100%;min-height:44px;accent-color:#11644c}
+.study-experiment svg{width:100%;max-width:340px;display:block;margin:auto}
+.study-experiment .study-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:.55rem 0}
+.study-experiment .study-observation{border-left:3px solid #72a985;padding-left:.7rem}
+.study-experiment[hidden],.study-tools [hidden],.study-away{display:none!important}
+.study-experiment{margin-bottom:1rem}
+.study-experiment .study-return{display:block;margin:1rem 0}
+.study-tools summary,.study-experiment summary{cursor:pointer;min-height:44px;padding:.55rem 0;color:#14553f;font-weight:600}
+.study-apply{margin-block:1rem;padding-block:.75rem;border-block:1px solid #d6e4d9}
+.study-apply input{width:8rem;max-width:100%;min-height:44px;border:1px solid #748e80;border-radius:.5rem;font:inherit;padding:.5rem}
+.study-apply .study-equation{padding:0}
+.study-apply button{min-width:44px}
+.study-apply .study-actions button:has(.study-equation){overflow:auto}
+.study-lead .study-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.2rem}
+.study-lead section{scroll-margin-top:5rem}

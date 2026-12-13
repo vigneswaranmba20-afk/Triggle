@@ -1,0 +1,144 @@
+{
+  "grade": 12,
+  "chapter": 6,
+  "title": {
+    "en": "Applications of Vector Algebra",
+    "ta": "வெக்டர் இயற்கணிதத்தின் பயன்பாடுகள்"
+  },
+  "topics": [
+    {
+      "id": "g12-ch6-vector-projection",
+      "route": "#concept/g12-ch6-vector-projection",
+      "title": {
+        "en": "Use the dot product to read a projection",
+        "ta": "புள்ளிப் பெருக்கலால் வெக்டர் வீழலை அறிதல்"
+      },
+      "section": "6.2, 6.3",
+      "source": "development/g12/infinity/geometry.py",
+      "type": "formula",
+      "intro": {
+        "en": "A projection is the component of one vector along another direction. A negative component points opposite to that direction.",
+        "ta": "வீழல் என்பது ஒரு வெக்டரின் மற்றொரு திசையிலான கூறு. குறைக் கூறு அத்திசைக்கு எதிராக அமையும்."
+      },
+      "rules": [
+        "\\mathbf u\\cdot\\mathbf v=|\\mathbf u|\\,|\\mathbf v|\\cos\\theta",
+        "\\operatorname{proj}_{\\mathbf v}\\mathbf u=\\dfrac{\\mathbf u\\cdot\\mathbf v}{\\mathbf v\\cdot\\mathbf v}\\,\\mathbf v,\\quad\\mathbf v\\ne\\mathbf 0"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "vector",
+          "type": "definition",
+          "title": {
+            "en": "Displacement vector",
+            "ta": "இடப்பெயர்ச்சி வெக்டர்"
+          },
+          "tex": "\\overrightarrow{AB}=\\mathbf b-\\mathbf a",
+          "text": {
+            "en": "Subtract the starting position from the ending position. A nonzero vector has magnitude and direction. The zero vector has no unique direction.",
+            "ta": "இறுதி நிலை வெக்டரிலிருந்து தொடக்க நிலை வெக்டரைக் கழிக்கவும். பூச்சியமற்ற வெக்டருக்கு எண்மதிப்பும் திசையும் உண்டு. பூச்சிய வெக்டருக்குத் தனித்த திசை இல்லை."
+          }
+        }
+      ],
+      "entries": [
+        "g12-ch6-vector-projection-r1",
+        "g12-ch6-vector-projection-r2"
+      ]
+    },
+    {
+      "id": "g12-ch6-cross-and-triple-products",
+      "route": "#concept/g12-ch6-cross-and-triple-products",
+      "title": {
+        "en": "Area, volume and order in vector products",
+        "ta": "வெக்டர் பெருக்கலில் பரப்பு, கனஅளவு, வரிசை"
+      },
+      "section": "6.3, 6.4, 6.5, 6.6",
+      "source": "development/g12/infinity/geometry.py",
+      "type": "formula",
+      "intro": {
+        "en": "The cross product gives an oriented normal to a parallelogram. Dotting that normal with a third edge converts base area and signed height into signed volume.",
+        "ta": "குறுக்குப் பெருக்கல் இணைகரத்திற்குத் திசையுள்ள செங்குத்து வெக்டரைத் தருகிறது. மூன்றாவது விளிம்புடன் இதன் புள்ளிப் பெருக்கல் அடிப்பரப்பையும் குறியுடனான உயரத்தையும் கொண்டு குறியுடனான கனஅளவைத் தருகிறது."
+      },
+      "rules": [
+        "|\\mathbf a\\times\\mathbf b|=|\\mathbf a|\\,|\\mathbf b|\\sin\\theta",
+        "V=|\\mathbf a\\cdot(\\mathbf b\\times\\mathbf c)|",
+        "\\mathbf a\\times(\\mathbf b\\times\\mathbf c)=\\mathbf b(\\mathbf a\\cdot\\mathbf c)-\\mathbf c(\\mathbf a\\cdot\\mathbf b)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "jacobi",
+          "type": "theorem",
+          "title": {
+            "en": "Jacobi identity",
+            "ta": "ஜாகோபி முற்றொருமை"
+          },
+          "tex": "\\begin{aligned}&\\mathbf a\\times(\\mathbf b\\times\\mathbf c)\\\\+{}&\\mathbf b\\times(\\mathbf c\\times\\mathbf a)\\\\+{}&\\mathbf c\\times(\\mathbf a\\times\\mathbf b)=\\mathbf0\\end{aligned}",
+          "text": {
+            "en": "Cycle three vectors in space. Keep the inner cross product grouped.",
+            "ta": "வெளியில் மூன்று வெக்டர்களைச் சுழல் வரிசையில் எழுதுக. உள் குறுக்குப் பெருக்கலின் அடைப்புக்குறியை மாற்றாதீர்."
+          }
+        },
+        {
+          "id": "lagrange",
+          "type": "theorem",
+          "title": {
+            "en": "Lagrange identity",
+            "ta": "லாக்ராஞ்ச் முற்றொருமை"
+          },
+          "tex": "|\\mathbf a\\times\\mathbf b|^2=|\\mathbf a|^2|\\mathbf b|^2-(\\mathbf a\\cdot\\mathbf b)^2",
+          "text": {
+            "en": "In three dimensions this gives the square of the parallelogram area, even for parallel sides.",
+            "ta": "முப்பரிமாணத்தில் இது இணைகரத்தின் பரப்பளவின் வர்க்கம். இணை வெக்டர்களுக்கு மதிப்பு பூச்சியம்."
+          }
+        }
+      ],
+      "entries": [
+        "g12-ch6-cross-and-triple-products-r1",
+        "g12-ch6-cross-and-triple-products-r2",
+        "g12-ch6-cross-and-triple-products-r3"
+      ]
+    },
+    {
+      "id": "g12-ch6-lines-planes-and-reflection",
+      "route": "#concept/g12-ch6-lines-planes-and-reflection",
+      "title": {
+        "en": "Lines, skew distances, planes and reflection",
+        "ta": "கோடுகள், வெட்டாக்கோட்டுத் தொலைவு, தளங்கள், எதிரொளிப்பு"
+      },
+      "section": "6.7, 6.8, 6.9, 6.10",
+      "source": "development/g12/infinity/geometry.py",
+      "type": "formula",
+      "intro": {
+        "en": "Every 3D line is specified by a point and direction (or two points), and every plane by a point and normal (or three non-collinear points or intercepts). Dot and cross products compute angles, skew-line distances, plane families, and mirror reflections.",
+        "ta": "முப்பரிமாணக் கோடு ஒரு புள்ளி மற்றும் திசை வெக்டரால் (அல்லது இரு புள்ளிகளால்) வரையறுக்கப்படுகிறது. தளம் ஒரு புள்ளி மற்றும் செங்குத்து வெக்டரால் (அல்லது ஒரு கோட்டில் அமையாத மூன்று புள்ளிகள் அல்லது வெட்டுத்துண்டுகளால்) வரையறுக்கப்படுகிறது. புள்ளி மற்றும் குறுக்குப் பெருக்கல்களால் கோணங்கள், வெட்டாக்கோட்டுத் தொலைவுகள், தளக் குடும்பங்கள், எதிரொளிப்புகள் காணலாம்."
+      },
+      "rules": [
+        "\\mathbf r=\\mathbf a+t\\mathbf b,\\qquad d_2=\\dfrac{|(\\mathbf c-\\mathbf a)\\times\\mathbf b|}{|\\mathbf b|}",
+        "d_1=\\dfrac{|(\\mathbf c-\\mathbf a)\\cdot(\\mathbf b\\times\\mathbf d)|}{|\\mathbf b\\times\\mathbf d|}",
+        "\\dfrac{x}{a}+\\dfrac{y}{b}+\\dfrac{z}{c}=1,\\qquad d_P=\\dfrac{|\\mathbf r_0\\cdot\\mathbf n-d|}{|\\mathbf n|}",
+        "\\sin\\theta=\\dfrac{|\\mathbf v\\cdot\\mathbf n|}{|\\mathbf v|\\,|\\mathbf n|}",
+        "\\alpha(\\mathbf r\\cdot\\mathbf n_1-d_1)+\\beta(\\mathbf r\\cdot\\mathbf n_2-d_2)=0",
+        "\\mathbf p'=\\mathbf p-2\\dfrac{\\mathbf n\\cdot\\mathbf p-d}{\\mathbf n\\cdot\\mathbf n}\\mathbf n"
+      ],
+      "conditions": {
+        "en": "Direction and normal vectors must be nonzero. For nonparallel lines use the scalar triple product. For parallel lines use the cross product distance. Intercepts in denominators must be nonzero.",
+        "ta": "திசை மற்றும் செங்குத்து வெக்டர்கள் பூச்சியமற்றவை. இணையற்ற கோடுகளுக்கு ஸ்கேலர் முப்பெருக்கலையும் இணைகோடுகளுக்கு வெக்டர் பெருக்கல் தொலைவையும் பயன்படுத்துக. பகுதியிலுள்ள வெட்டுத்துண்டுகள் பூச்சியமற்றவை."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch6-lines-planes-and-reflection-r1",
+        "g12-ch6-lines-planes-and-reflection-r2",
+        "g12-ch6-lines-planes-and-reflection-r3",
+        "g12-ch6-lines-planes-and-reflection-r4",
+        "g12-ch6-lines-planes-and-reflection-r5",
+        "g12-ch6-lines-planes-and-reflection-r6"
+      ]
+    }
+  ]
+}

@@ -29,7 +29,9 @@ self.addEventListener('fetch',e=>{
       const cached=await cache.match(url.href);
       if(cached)return cached;
     }
-    const hit=await cache.match(e.request);
+    if(url.pathname===scope.pathname+'revision/')url.pathname+='index.html';
+    if(url.pathname===scope.pathname+'revision/index.html')url.search='';
+    const hit=await cache.match(url.href);
     return hit||fetch(e.request);
   })());
 });

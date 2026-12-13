@@ -1,0 +1,336 @@
+{
+  "grade": 9,
+  "chapter": 3,
+  "title": {
+    "en": "Algebra",
+    "ta": "இயற்கணிதம்"
+  },
+  "topics": [
+    {
+      "id": "g9-ch3-intro-expressions",
+      "route": "?class=9&chapter=g9-ch3&section=concepts&concept=0",
+      "title": {
+        "en": "Variables, constants, terms and coefficients",
+        "ta": "மாறிகள், மாறிலிகள், உறுப்புகள் மற்றும் கெழுக்கள்"
+      },
+      "section": "3.1",
+      "source": "site/data/g9-algebra-chapter.js",
+      "type": "formula",
+      "intro": {
+        "en": "A variable (like x, y, z) represents an unknown or changing number; a constant (like 5, −9, π) has a fixed value.",
+        "ta": "மாறி (x, y, z) என்பது மாறும் மதிப்பைக் குறிக்கும்; மாறிலி (5, −9, π) என்பது நிலையான மதிப்பைக் கொண்டது."
+      },
+      "rules": [
+        "4x^2 - 7x + 5 = (4)\\cdot x^2 + (-7)\\cdot x + 5"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g9-ch3-intro-expressions-r1"
+      ]
+    },
+    {
+      "id": "g9-ch3-what-is-polynomial",
+      "route": "?class=9&chapter=g9-ch3&section=concepts&concept=1",
+      "title": {
+        "en": "Which expressions are polynomials?",
+        "ta": "எவை பல்லுறுப்புக் கோவைகள்?"
+      },
+      "section": "3.2",
+      "source": "site/data/g9-algebra-chapter.js",
+      "type": "definition",
+      "intro": {
+        "en": "A polynomial is a finite sum of terms with non-negative integer powers of the variable.",
+        "ta": "மாறியின் அடுக்குகள் குறையற்ற முழுக்களாக உள்ள முடிவுறு உறுப்புகளின் கூடுதல் பல்லுறுப்புக் கோவையாகும்."
+      },
+      "rules": [],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 2,
+        "stem": {
+          "en": "Count the polynomials among «x^{-1}, x^2, 7, \\sqrt{x}».",
+          "ta": "«x^{-1}, x^2, 7, \\sqrt{x}» இல் எத்தனை பல்லுறுப்புக் கோவைகள்?"
+        },
+        "clue": {
+          "en": "«7=7x^0,\\quad\\sqrt x=x^{1/2}»",
+          "ta": "«7=7x^0,\\quad\\sqrt x=x^{1/2}»"
+        },
+        "solution": {
+          "en": "«\\{x^2,7\\}\\implies n=2»",
+          "ta": "«\\{x^2,7\\}\\implies n=2»"
+        },
+        "trap": 1,
+        "feedback": {
+          "en": "A nonzero constant is itself a polynomial of degree zero.",
+          "ta": "பூச்சியமற்ற ஒரு மாறிலியும் பூச்சியப் படிப் பல்லுறுப்புக்கோவை."
+        }
+      },
+      "entries": [
+        "g9-ch3-what-is-polynomial-r1"
+      ]
+    },
+    {
+      "id": "g9-ch3-degree-standard-form",
+      "route": "?class=9&chapter=g9-ch3&section=concepts&concept=2",
+      "title": {
+        "en": "Degree, types, standard form and operations",
+        "ta": "படி, வகைகள், திட்ட வடிவம் மற்றும் செயல்பாடுகள்"
+      },
+      "section": "3.2.1",
+      "source": "site/data/g9-algebra-chapter.js",
+      "type": "formula",
+      "intro": {
+        "en": "By degree: 0 (nonzero constant), 1 (linear), 2 (quadratic), 3 (cubic).",
+        "ta": "படியின் அடிப்படையில்: 0 (பூச்சியமற்ற மாறிலி), 1 (ஒருபடி), 2 (இருபடி), 3 (முப்படி)."
+      },
+      "rules": [
+        "p(x) = a_n x^n + a_{n-1} x^{n-1} + \\dots + a_1 x + a_0 \\quad (a_n \\ne 0)"
+      ],
+      "conditions": {
+        "en": "The leading coefficient is nonzero. The zero polynomial has no defined degree here.",
+        "ta": "தலைமைக்கெழு பூச்சியமற்றது. பூச்சியப் பல்லுறுப்புக் கோவைக்குப் படி வரையறுக்கப்படவில்லை."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g9-ch3-degree-standard-form-r1"
+      ]
+    },
+    {
+      "id": "g9-ch3-zeros-roots",
+      "route": "?class=9&chapter=g9-ch3&section=concepts&concept=3",
+      "title": {
+        "en": "Value, zeros and roots of a polynomial",
+        "ta": "பல்லுறுப்புக் கோவையின் மதிப்பு, பூச்சியங்கள் மற்றும் மூலங்கள்"
+      },
+      "section": "3.2.2",
+      "source": "site/data/g9-algebra-chapter.js",
+      "type": "formula",
+      "intro": {
+        "en": "A zero of a polynomial p(x) need not be 0 itself — it is any input value a that makes the output p(a) = 0.",
+        "ta": "பூச்சியம் என்பது 0 ஆகவே இருக்க வேண்டியதில்லை; p(a) = 0 எனத் தரும் எந்த மெய்யெண் a-வும் பூச்சியமே."
+      },
+      "rules": [
+        "p(a) = 0 \\iff a \\text{ is a zero of } p(x) \\iff a \\text{ is a root of } p(x) = 0"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "rulesTa": [
+        "p(a) = 0 \\iff a \\text{ என்பது இதன் பூச்சியம் } p(x) \\iff a \\text{ என்பது இதன் மூலம் } p(x) = 0"
+      ],
+      "entries": [
+        "g9-ch3-zeros-roots-r1"
+      ]
+    },
+    {
+      "id": "g9-ch3-remainder-factor",
+      "route": "?class=9&chapter=g9-ch3&section=concepts&concept=4",
+      "title": {
+        "en": "Remainder Theorem and Factor Theorem",
+        "ta": "மீதித் தேற்றம் மற்றும் காரணித் தேற்றம்"
+      },
+      "section": "3.3",
+      "source": "site/data/g9-algebra-chapter.js",
+      "type": "theorem",
+      "intro": {
+        "en": "Remainder Theorem works for any polynomial p(x) of degree ≥ 1 and any linear divisor (x − a) or (ax + b).",
+        "ta": "படி ≥ 1 கொண்ட எந்தப் பல்லுறுப்புக் கோவைக்கும் மீதித் தேற்றம் பொருந்தும்."
+      },
+      "rules": [
+        "\\begin{aligned}p(x) \\div (x - a) &\\implies \\text{Remainder} = p(a) \\\\ p(a) = 0 &\\iff (x - a) \\text{ is a factor of } p(x)\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 3,
+        "trap": 0,
+        "stem": {
+          "en": "A machine outputs «x^2-1». Find the remainder on division by «x-2».",
+          "ta": "ஓர் இயந்திரத்தின் வெளியீடு «x^2-1». இதை «x-2» ஆல் வகுக்க மீதி என்ன?"
+        },
+        "hint": {
+          "en": "Look for the input that makes the divisor zero.",
+          "ta": "வகுக்கும் கோவையைப் பூச்சியமாக்கும் உள்ளீடு எது?"
+        },
+        "clue": {
+          "en": "Evaluate the output at 2.",
+          "ta": "2 இல் வெளியீட்டைக் காண்க."
+        },
+        "feedback": {
+          "en": "A linear divisor need not be a factor.",
+          "ta": "நேரியல் வகுத்தி எப்போதும் காரணியாக இருக்க வேண்டியதில்லை."
+        },
+        "solution": {
+          "en": "«2^2-1=3». The remainder is 3, so this is not a factor.",
+          "ta": "«2^2-1=3». மீதி 3 என்பதால் இது காரணி இல்லை."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}p(x) \\div (x - a) &\\implies \\text{மீதி} = p(a) \\\\ p(a) = 0 &\\iff (x - a) \\text{ என்பது இதன் காரணி } p(x)\\end{aligned}"
+      ],
+      "entries": [
+        "g9-ch3-remainder-factor-r1"
+      ]
+    },
+    {
+      "id": "g9-ch3-algebraic-identities",
+      "route": "?class=9&chapter=g9-ch3&section=concepts&concept=5",
+      "title": {
+        "en": "Algebraic Identities (squares, cubes & trinomials)",
+        "ta": "இயற்கணித முற்றொருமைகள் (வர்க்கம் மற்றும் கனம்)"
+      },
+      "section": "3.4",
+      "source": "site/data/g9-algebra-chapter.js",
+      "type": "formula",
+      "intro": {
+        "en": "Never forget the cross terms: (a + b)² ≠ a² + b² and (a + b)³ ≠ a³ + b³.",
+        "ta": "நடு உறுப்புகளை மறக்காதீர்கள்: (a + b)² ≠ a² + b², (a + b)³ ≠ a³ + b³."
+      },
+      "rules": [
+        "\\begin{aligned}(a+b+c)^2 &= a^2+b^2+c^2+2(ab+bc+ca) \\\\ (a+b)^3 &= a^3+b^3+3ab(a+b) \\\\ a^3+b^3+c^3-3abc &= (a+b+c)(a^2+b^2+c^2-ab-bc-ca)\\end{aligned}",
+        "(a\\pm b)^2=a^2\\pm2ab+b^2",
+        "a^2-b^2=(a-b)(a+b)",
+        "a^3\\pm b^3=(a\\pm b)(a^2\\mp ab+b^2)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "squares",
+          "type": "formula",
+          "title": {
+            "en": "Square identities",
+            "ta": "வர்க்க முற்றொருமைகள்"
+          },
+          "tex": "\\begin{aligned}(a\\pm b)^2&=a^2\\pm2ab+b^2\\\\a^2-b^2&=(a+b)(a-b)\\end{aligned}",
+          "text": {
+            "en": "In a square, count the two cross products. In a difference of squares they cancel.",
+            "ta": "வர்க்கத்தில் இரண்டு குறுக்குப் பெருக்கற்பலன்களையும் சேர்க்கவும். வர்க்கங்களின் வித்தியாசத்தில் அவை நீங்கும்."
+          }
+        }
+      ],
+      "entries": [
+        "g9-ch3-algebraic-identities-r1",
+        "g9-ch3-algebraic-identities-r2",
+        "g9-ch3-algebraic-identities-r3",
+        "g9-ch3-algebraic-identities-r4"
+      ]
+    },
+    {
+      "id": "g9-ch3-factorisation",
+      "route": "?class=9&chapter=g9-ch3&section=concepts&concept=6",
+      "title": {
+        "en": "Factorisation (common factors, identities & trinomials)",
+        "ta": "காரணிப்படுத்துதல் (பொதுக் காரணி, முற்றொருமை, மூவுறுப்பு)"
+      },
+      "section": "3.5",
+      "source": "site/data/g9-algebra-chapter.js",
+      "type": "formula",
+      "intro": {
+        "en": "Check every factorisation by multiplying the factors back together (expansion check).",
+        "ta": "காரணிப்படுத்திய பின் காரணிகளை மீண்டும் பெருக்கி அசல் கோவை வருகிறதா எனச் சரிபார்க்கவும்."
+      },
+      "rules": [
+        "(kx+m)(lx+n)=klx^2+(kn+ml)x+mn"
+      ],
+      "conditions": {
+        "en": "For splitting the middle term, the two parts must sum to b and have product ac. A real quadratic need not have real linear factors.",
+        "ta": "நடு உறுப்பைப் பிரிக்கத் தேர்ந்தெடுக்கும் எண்களின் கூடுதல் b, பெருக்கற்பலன் ac. எல்லா இருபடிக் கோவைகளுக்கும் மெய் நேரியல் காரணிகள் இருப்பதில்லை."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g9-ch3-factorisation-r1"
+      ]
+    },
+    {
+      "id": "g9-ch3-polynomial-division",
+      "route": "?class=9&chapter=g9-ch3&section=concepts&concept=7",
+      "title": {
+        "en": "Division of polynomials & synthetic division",
+        "ta": "பல்லுறுப்புக் கோவைகளின் வகுத்தல் மற்றும் தொகுமுறை வகுத்தல்"
+      },
+      "section": "3.6",
+      "source": "site/data/g9-algebra-chapter.js",
+      "type": "formula",
+      "intro": {
+        "en": "Always verify division with the Division Algorithm: multiply Divisor × Quotient + Remainder and check it equals the Dividend.",
+        "ta": "வகுத்தலை எப்போதும் (வகுத்தி × ஈவு + மீதி = வகுபடும் கோவை) எனச் சரிபார்க்கவும்."
+      },
+      "rules": [
+        "p(x) = d(x)\\,q(x) + r(x) \\quad (r(x)=0 \\text{ or } \\deg r < \\deg d)"
+      ],
+      "conditions": {
+        "en": "The divisor cannot be the zero polynomial.",
+        "ta": "வகுக்கும் கோவை பூச்சியப் பல்லுறுப்புக் கோவையாக இருக்கக் கூடாது."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "rulesTa": [
+        "p(x) = d(x)\\,q(x) + r(x) \\quad (r(x)=0 \\text{ அல்லது } \\deg r < \\deg d)"
+      ],
+      "entries": [
+        "g9-ch3-polynomial-division-r1"
+      ]
+    },
+    {
+      "id": "g9-ch3-gcd",
+      "route": "?class=9&chapter=g9-ch3&section=concepts&concept=8",
+      "title": {
+        "en": "Greatest Common Divisor (GCD) of polynomials",
+        "ta": "பல்லுறுப்புக் கோவைகளின் மீப்பெரு பொது வகுத்தி (மீ.பொ.வ)"
+      },
+      "section": "3.7",
+      "source": "site/data/g9-algebra-chapter.js",
+      "type": "formula",
+      "intro": {
+        "en": "Always factorise completely before picking common factors.",
+        "ta": "பொதுக் காரணிகளைத் தேர்ந்தெடுக்கும் முன் முழுமையாகக் காரணிப்படுத்தவும்."
+      },
+      "rules": [
+        "\\gcd(a^m, a^n) = a^{\\min(m,n)}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g9-ch3-gcd-r1"
+      ]
+    },
+    {
+      "id": "g9-ch3-linear-two-vars",
+      "route": "?class=9&chapter=g9-ch3&section=concepts&concept=9",
+      "title": {
+        "en": "Linear equations in two variables & solving systems",
+        "ta": "இரு மாறிகளில் நேரிய சமன்பாடுகள் மற்றும் தீர்வு முறைகள்"
+      },
+      "section": "3.8",
+      "source": "site/data/g9-algebra-chapter.js",
+      "type": "formula",
+      "intro": {
+        "en": "A single linear equation in two variables (like 2x − y = 6) has infinitely many solutions.",
+        "ta": "இரு மாறிகளில் அமைந்த ஒரு நேரிய சமன்பாட்டிற்கு எண்ணற்ற தீர்வுகள் உண்டு."
+      },
+      "rules": [
+        "\\begin{aligned}D&=a_1b_2-a_2b_1\\\\D_x&=b_1c_2-b_2c_1\\\\D_y&=c_1a_2-c_2a_1\\end{aligned}",
+        "x=\\frac{D_x}{D},\\quad y=\\frac{D_y}{D},\\quad D\\ne0"
+      ],
+      "conditions": {
+        "en": "For two lines in the form ax + by + c = 0, division by D requires D ≠ 0.",
+        "ta": "ax + by + c = 0 வடிவிலுள்ள இரு கோடுகளுக்கு D ≠ 0 எனில் மட்டுமே D ஆல் வகுக்கலாம்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g9-ch3-linear-two-vars-r1",
+        "g9-ch3-linear-two-vars-r2"
+      ]
+    }
+  ]
+}

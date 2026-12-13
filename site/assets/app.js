@@ -181,6 +181,10 @@
  const labelForGroup=(e)=>e.endsWith('.examples')?(lang==='ta'?'எடுத்துக்காட்டுகள்':'Worked examples'):(e.includes('practice')?ui('practice')+' '+e.split('.')[0]:(e.endsWith('.unit')?ui('unitExercise')+' '+e.split('.')[0]:(lang==='ta'?'பயிற்சி ':'Exercise ')+e));
  function updateUrl(replace=false){
   const u=new URL(location.href);
+  if(!replace||!chapterOverview||!Number.isInteger(conceptIndex)){
+    u.searchParams.delete('explore');
+    if(u.hash.startsWith('#idea-'))u.hash='';
+  }
   ['class','chapter','question','browse','section','concept','practiceFrom'].forEach(k=>u.searchParams.delete(k));
   if(!homeView){
     u.searchParams.set('class',String(grade));
@@ -429,6 +433,13 @@
          direct.classList.toggle('active',chapterOverview?.id===chapter.id&&chapterSection===key);
          direct.addEventListener('click',()=>openChapterSection(key,chapter));
          quick.append(direct);
+         if(key==='concepts'&&[9,10].includes(grade)){
+           const revision=document.createElement('a');
+           revision.className='revision-entry';
+           revision.href='./revision/index.html?grade='+grade+'&chapter='+chapter.number+'&lang='+lang;
+           revision.textContent=lang==='ta'?'சூத்திரங்களும் மீள்பார்வையும்':'Formulas & Revision';
+           quick.append(revision);
+         }
        }
        section.append(quick);
      }
@@ -1331,7 +1342,7 @@
   if(e.target.matches('input,textarea,select,button')||e.target.closest('.triggle-tex,.triggle-table-wrap')||$('figureDialog').open||chapterOverview||drawerOpen||e.altKey||e.metaKey||e.ctrlKey)return;
   if(e.key==='ArrowRight'){e.preventDefault();navMove(1)}else if(e.key==='ArrowLeft'){e.preventDefault();navMove(-1)}
  });
- window.addEventListener('popstate',()=>{let p=new URL(location.href).searchParams;if(androidRelease?.isExcludedRoute(new URL(location.href))){history.replaceState(null,'',androidRelease.homeUrl(new URL(location.href),location.href));p=new URL(location.href).searchParams;}else if(restrictedRoute(p)){history.replaceState(null,'',location.pathname);p=new URL(location.href).searchParams;}const g=Number(p.get('class'));grade=publicGrade(g)&&classes[g]?g:9;current=classes[grade].items.find(x=>x.id===p.get('question'))||classes[grade].items.find(x=>x.id===lastByGrade[grade])||classes[grade].items[0];homeView=!p.has('class')&&!p.has('chapter')&&!p.has('question');classIndex=!homeView&&!p.has('chapter')&&!p.has('question');chapterOverview=p.has('question')?null:chapterList().find(c=>c.id===p.get('chapter'))||null;chapterSection=chapterOverview&&validSections.has(p.get('section'))?p.get('section'):null;conceptIndex=chapterSection==='concepts'&&/^\d+$/.test(p.get('concept')||'')?Number(p.get('concept')):null;
+ window.addEventListener('popstate',()=>{if(window.TriggleStudy?.restore())return;let p=new URL(location.href).searchParams;if(androidRelease?.isExcludedRoute(new URL(location.href))){history.replaceState(null,'',androidRelease.homeUrl(new URL(location.href),location.href));p=new URL(location.href).searchParams;}else if(restrictedRoute(p)){history.replaceState(null,'',location.pathname);p=new URL(location.href).searchParams;}const g=Number(p.get('class'));grade=publicGrade(g)&&classes[g]?g:9;current=classes[grade].items.find(x=>x.id===p.get('question'))||classes[grade].items.find(x=>x.id===lastByGrade[grade])||classes[grade].items[0];homeView=!p.has('class')&&!p.has('chapter')&&!p.has('question');classIndex=!homeView&&!p.has('chapter')&&!p.has('question');chapterOverview=p.has('question')?null:chapterList().find(c=>c.id===p.get('chapter'))||null;chapterSection=chapterOverview&&validSections.has(p.get('section'))?p.get('section'):null;conceptIndex=chapterSection==='concepts'&&/^\d+$/.test(p.get('concept')||'')?Number(p.get('concept')):null;
   practice=openPractice(practiceFromRoute(p));
   $('search').value='';render();closeDrawer();resetScroll()});
  mobile.addEventListener('change',syncDrawer);remember();updateUrl(true);render();

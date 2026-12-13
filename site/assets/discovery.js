@@ -168,6 +168,7 @@
         '<div id="discover-class-options" class="discover-class-options" role="group" aria-label="'+escapeHtml(t.chooseClass)+'" hidden>'+
         visibleGrades.map(option=>'<button type="button" class="discover-class-option'+(option.grade===g.grade?' is-current':'')+'" data-grade="'+option.grade+'" aria-pressed="'+(option.grade===g.grade)+'">'+escapeHtml(t.class)+' '+option.grade+'</button>').join('')+
         (showGrade12Directory?'<button type="button" class="discover-class-option" data-g12-directory aria-pressed="false">'+escapeHtml(t.class)+' 12</button>':'')+'</div>'+
+        '<a class="revision-entry" href="./revision/index.html?grade='+g.grade+'&amp;lang='+lang+'">'+(lang==='ta'?'சூத்திரங்களும் மீள்பார்வையும்':'Formulas &amp; Revision')+' →</a>'+
         '<section class="discover-directory-list" aria-label="'+escapeHtml(t.allChapters)+'">'+
         '<div class="discover-chapter-grid" data-chapter-grid>'+g.chapters.map(c=>chapterCard({grade:g.grade,chapter:c})).join('')+'</div></section></div>';
     }

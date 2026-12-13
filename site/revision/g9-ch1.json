@@ -1,0 +1,430 @@
+{
+  "grade": 9,
+  "chapter": 1,
+  "title": {
+    "en": "Set Language",
+    "ta": "கண மொழி"
+  },
+  "topics": [
+    {
+      "id": "set",
+      "route": "?class=9&chapter=g9-ch1&section=concepts&concept=0",
+      "title": {
+        "en": "What makes a set?",
+        "ta": "கணம் என்றால் என்ன?"
+      },
+      "section": "1.1–1.2",
+      "source": "site/data/set-language-path.js",
+      "type": "definition",
+      "intro": {
+        "en": "A set is a collection with a clear rule that decides whether each object belongs.",
+        "ta": "ஒவ்வொரு பொருளும் உறுப்பா இல்லையா என்பதைத் தெளிவாக முடிவு செய்யக்கூடிய தொகுப்பே கணம்."
+      },
+      "rules": [
+        "A=\\{2,4,6\\},\\quad 4\\in A,\\;5\\notin A"
+      ],
+      "conditions": {
+        "en": "∈ means “is an element of”. A clear rule decides membership.",
+        "ta": "∈ என்பது “உறுப்பாக உள்ளது” எனப் பொருள்படும். தெளிவான விதியால் உறுப்பைத் தீர்மானிக்கலாம்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 4,
+        "stem": {
+          "en": "How many months have exactly 30 days?",
+          "ta": "சரியாக 30 நாள்கள் உள்ள மாதங்கள் எத்தனை?"
+        },
+        "clue": {
+          "en": "«A=\\{m:d(m)=30\\}»",
+          "ta": "«A=\\{m:d(m)=30\\}»"
+        },
+        "solution": {
+          "en": "«A=\\{4,6,9,11\\},\\quad n(A)=4»",
+          "ta": "«A=\\{4,6,9,11\\},\\quad n(A)=4»"
+        },
+        "hint": {
+          "en": "Use month numbers. Exclude months with 31 days.",
+          "ta": "மாத எண்களைப் பயன்படுத்துக. 31 நாள்கள் உள்ள மாதங்களை நீக்குக."
+        }
+      },
+      "entries": [
+        "set-r1"
+      ]
+    },
+    {
+      "id": "forms",
+      "route": "?class=9&chapter=g9-ch1&section=concepts&concept=1",
+      "title": {
+        "en": "Three ways to describe one set",
+        "ta": "ஒரே கணம் — மூன்று முறைகள்"
+      },
+      "section": "1.3",
+      "source": "site/data/set-language-path.js",
+      "type": "definition",
+      "intro": {
+        "en": "Descriptive, roster and set-builder forms can name the same collection.",
+        "ta": "விவரித்தல், பட்டியல், கணக்கட்டமைப்பு ஆகிய முறைகளால் ஒரே கணத்தைக் குறிப்பிடலாம்."
+      },
+      "rules": [
+        "E=\\{2,4,6,8\\}=\\{2k:k\\in\\{1,2,3,4\\}\\}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 3,
+        "stem": {
+          "en": "How many positive multiples of 4 are below 16?",
+          "ta": "16 ஐ விடக் குறைவான 4 இன் மிகை மடங்குகள் எத்தனை?"
+        },
+        "clue": {
+          "en": "«0<4k<16,\\ k\\in\\mathbb Z»",
+          "ta": "«0<4k<16,\\ k\\in\\mathbb Z»"
+        },
+        "solution": {
+          "en": "«\\{4,8,12\\}\\implies n=3»",
+          "ta": "«\\{4,8,12\\}\\implies n=3»"
+        },
+        "trap": 4,
+        "feedback": {
+          "en": "16 is a multiple, but the upper bound is strict.",
+          "ta": "16 ஒரு மடங்கு. ஆனால் 16 ஐ விடச் சிறிய எண்கள் மட்டுமே வேண்டும்."
+        }
+      },
+      "entries": [
+        "forms-r1"
+      ]
+    },
+    {
+      "id": "types",
+      "route": "?class=9&chapter=g9-ch1&section=concepts&concept=2",
+      "title": {
+        "en": "Types, subsets and cardinality",
+        "ta": "கண வகைகள், உட்கணம், ஆதி எண்"
+      },
+      "section": "1.4",
+      "source": "site/data/set-language-path.js",
+      "type": "definition",
+      "intro": {
+        "en": "A subset contains only members of the original set. Each member can be included or left out, giving two choices per member. The power set contains all subsets.",
+        "ta": "ஓர் உட்கணத்தின் உறுப்புகள் அனைத்தும் மூலக் கணத்தில் இருக்கும். ஒவ்வோர் உறுப்பையும் சேர்க்கலாம் அல்லது விடலாம். அனைத்துப் உட்கணங்களும் சேர்ந்ததே அடுக்குக் கணம்."
+      },
+      "rules": [
+        "n(\\varnothing)=0,\\quad n(\\{0\\})=1",
+        "A\\subseteq B\\iff(\\forall x\\in A,\\ x\\in B)",
+        "A\\subsetneq B\\iff A\\subseteq B,\\ A\\ne B",
+        "n(\\mathcal P(A))=2^{n(A)}"
+      ],
+      "conditions": {
+        "en": "For a finite set A, n(A) counts distinct members. Exclude A itself for proper subsets.",
+        "ta": "முடிவுறு கணம் A இன் ஆதி எண் n(A) என்பது வெவ்வேறு உறுப்புகளின் எண்ணிக்கை. தகு உட்கணங்களை எண்ணும்போது A ஐ நீக்குக."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "empty",
+          "title": {
+            "en": "Empty set",
+            "ta": "வெற்றுக் கணம்"
+          },
+          "text": {
+            "en": "No members. Its cardinality is zero, so it is finite.",
+            "ta": "உறுப்புகளே இல்லை. ஆதி எண் பூச்சியம். ஆகவே இது முடிவுறு கணம்."
+          },
+          "tex": "\\varnothing=\\{\\},\\quad n(\\varnothing)=0",
+          "explore": true,
+          "type": "definition"
+        },
+        {
+          "id": "singleton",
+          "title": {
+            "en": "Singleton",
+            "ta": "ஓருறுப்புக் கணம்"
+          },
+          "text": {
+            "en": "Exactly one distinct member. Even zero can be that member. This set is finite too.",
+            "ta": "ஒரே ஓர் உறுப்பு உண்டு. அது பூச்சியமாகவும் இருக்கலாம். இதுவும் முடிவுறு கணமே."
+          },
+          "tex": "\\{0\\}\\ne\\varnothing,\\quad n(\\{0\\})=1",
+          "explore": true,
+          "type": "definition"
+        },
+        {
+          "id": "finite",
+          "title": {
+            "en": "Finite and infinite",
+            "ta": "முடிவுறு, முடிவிலாக் கணங்கள்"
+          },
+          "text": {
+            "en": "Counting a finite set ends. The positive integers continue without a last member. The dots mean the list continues.",
+            "ta": "முடிவுறு கணத்தில் உறுப்புகளை எண்ணி முடிக்கலாம். மிகை முழு எண்களுக்குக் கடைசி எண் இல்லை. புள்ளிகள் பட்டியல் தொடர்வதைக் காட்டுகின்றன."
+          },
+          "tex": "\\{1,2,3,\\ldots\\}",
+          "type": "definition"
+        },
+        {
+          "id": "equal",
+          "title": {
+            "en": "Equal and equivalent",
+            "ta": "சம கணங்களும் சமான கணங்களும்"
+          },
+          "text": {
+            "en": "Equal sets have exactly the same members. Equivalent finite sets have the same count, even if the members differ.",
+            "ta": "சம கணங்களில் உறுப்புகள் ஒரேவையாக இருக்கும். சமான முடிவுறு கணங்களின் ஆதி எண்கள் சமம். உறுப்புகள் வேறுபடலாம்."
+          },
+          "tex": "\\{1,2\\}\\ne\\{a,b\\},\\quad n(\\{1,2\\})=n(\\{a,b\\})",
+          "type": "definition"
+        }
+      ],
+      "application": {
+        "answer": 1,
+        "trap": 3,
+        "stem": {
+          "en": "How many distinct digits does the lock code 555 use?",
+          "ta": "555 என்ற பூட்டுக் குறியீட்டில் எத்தனை வெவ்வேறு இலக்கங்கள் உள்ளன?"
+        },
+        "hint": {
+          "en": "Separate positions from values.",
+          "ta": "இடங்களையும் மதிப்புகளையும் வேறுபடுத்துக."
+        },
+        "clue": {
+          "en": "Write one copy of each digit you see.",
+          "ta": "ஒவ்வொரு இலக்கத்தையும் ஒருமுறை மட்டும் எழுதுக."
+        },
+        "feedback": {
+          "en": "Three counts the positions, including repeats.",
+          "ta": "மூன்று என்பது மீண்டும் வரும் இலக்கம் உட்பட இடங்களின் எண்ணிக்கை."
+        },
+        "solution": {
+          "en": "Every position uses 5, so the set is {5}. Its cardinality is 1.",
+          "ta": "எல்லா இடங்களிலும் 5 உள்ளது. கணம் {5}. ஆதி எண் 1."
+        }
+      },
+      "entries": [
+        "types-r1",
+        "types-r2",
+        "types-r3",
+        "types-r4"
+      ]
+    },
+    {
+      "id": "operations",
+      "route": "?class=9&chapter=g9-ch1&section=concepts&concept=3",
+      "title": {
+        "en": "Union, intersection and complement",
+        "ta": "சேர்ப்பு, வெட்டு, நிரப்புக் கணம்"
+      },
+      "section": "1.5",
+      "source": "site/data/set-language-path.js",
+      "type": "definition",
+      "intro": {
+        "en": "A ∪ B keeps every member in either set. A ∩ B keeps only common members. A − B keeps members only in A.",
+        "ta": "A ∪ B என்பது இரண்டில் ஏதாவது ஒன்றில் உள்ள உறுப்புகள். A ∩ B என்பது பொதுவான உறுப்புகள். A − B என்பது A-இல் மட்டும் உள்ள உறுப்புகள்."
+      },
+      "rules": [
+        "A\\cup B=\\{x:x\\in A\\lor x\\in B\\}",
+        "A\\cap B=\\{x:x\\in A\\land x\\in B\\}",
+        "A'=U\\setminus A,\\quad A\\setminus B=A\\cap B'"
+      ],
+      "conditions": {
+        "en": "U is the universal set. Read ∨ as inclusive OR and ∧ as AND.",
+        "ta": "U அனைத்துக் கணம். ∨ என்பது இரண்டும் உட்பட “அல்லது”, ∧ என்பது “மற்றும்”."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 2,
+        "stem": {
+          "en": "How many digits occur in both 403 and 630?",
+          "ta": "403, 630 ஆகிய இரண்டிலும் உள்ள பொதுவான இலக்கங்கள் எத்தனை?"
+        },
+        "clue": {
+          "en": "«\\{4,0,3\\}\\cap\\{6,3,0\\}»",
+          "ta": "«\\{4,0,3\\}\\cap\\{6,3,0\\}»"
+        },
+        "solution": {
+          "en": "«n(\\{0,3\\})=2»",
+          "ta": "«n(\\{0,3\\})=2»"
+        },
+        "trap": 4,
+        "feedback": {
+          "en": "Four counts the union. Keep only digits appearing in both numbers.",
+          "ta": "நான்கு என்பது சேர்ப்பின் எண்ணிக்கை. இரு எண்களிலும் உள்ள இலக்கங்களை மட்டும் எடுக்கவும்."
+        }
+      },
+      "entries": [
+        "operations-r1",
+        "operations-r2",
+        "operations-r3"
+      ]
+    },
+    {
+      "id": "properties",
+      "route": "?class=9&chapter=g9-ch1&section=concepts&concept=4",
+      "title": {
+        "en": "Why set-operation rules work",
+        "ta": "கணச் செயல்களின் பண்புகள்"
+      },
+      "section": "1.6",
+      "source": "site/data/set-language-path.js",
+      "type": "rule",
+      "intro": {
+        "en": "Commutative changes the order and associative changes the grouping. Both work for union and intersection. The distributive laws connect the two operations. A union or intersection with the same set changes nothing. The empty set is the identity for union, and the universal set is the identity for intersection.",
+        "ta": "பரிமாற்றுப் பண்பில் வரிசை மாறும். சேர்ப்புப் பண்பில் தொகுக்கும் முறை மாறும். இவ்விரு பண்புகளும் சேர்ப்புக்கும் வெட்டுக்கும் பொருந்தும். பங்கீட்டுப் பண்பு இரு செயல்களையும் இணைக்கிறது. ஒரு கணத்தையே அதனுடன் சேர்த்தாலும் வெட்டினாலும் அதே கணம் கிடைக்கும். சேர்ப்பின் சமனி வெற்றுக்கணம். வெட்டின் சமனி அனைத்துக் கணம்."
+      },
+      "rules": [
+        "A\\cup B=B\\cup A,\\quad A\\cap B=B\\cap A",
+        "A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)",
+        "A\\cup(B\\cap C)=(A\\cup B)\\cap(A\\cup C)",
+        "A\\cap A'=\\varnothing,\\quad A\\cup A'=U,\\quad (A')'=A"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "absorption",
+          "type": "rule",
+          "title": {
+            "en": "Absorption",
+            "ta": "ஈர்ப்புப் பண்பு"
+          },
+          "tex": "A\\cap(A\\cup B)=A,\\quad A\\cup(A\\cap B)=A",
+          "text": {
+            "en": "Everything in A is already in the union. The intersection can add nothing to A.",
+            "ta": "A இன் ஒவ்வோர் உறுப்பும் சேர்ப்பில் உண்டு. வெட்டு A க்குப் புதிய உறுப்புகளைச் சேர்க்காது."
+          }
+        },
+        {
+          "id": "identity",
+          "type": "rule",
+          "title": {
+            "en": "Identity laws",
+            "ta": "சமனி விதிகள்"
+          },
+          "tex": "A\\cup\\varnothing=A,\\qquad A\\cap U=A",
+          "text": {
+            "en": "U contains every member of A. The empty set supplies none.",
+            "ta": "U இல் A இன் எல்லா உறுப்புகளும் உள்ளன. வெற்றுக் கணத்தில் உறுப்புகள் இல்லை."
+          }
+        }
+      ],
+      "application": {
+        "answer": 5,
+        "stem": {
+          "en": "A has 5 members. How many survive intersecting A with the union of A and B?",
+          "ta": "A இல் 5 உறுப்புகள். A ஐ A மற்றும் B இன் சேர்ப்புடன் வெட்டினால் எத்தனை உறுப்புகள் இருக்கும்?"
+        },
+        "clue": {
+          "en": "«A\\subseteq A\\cup B»",
+          "ta": "«A\\subseteq A\\cup B»"
+        },
+        "solution": {
+          "en": "«n(A\\cap(A\\cup B))=n(A)=5»",
+          "ta": "«n(A\\cap(A\\cup B))=n(A)=5»"
+        }
+      },
+      "entries": [
+        "properties-r1",
+        "properties-r2",
+        "properties-r3",
+        "properties-r4"
+      ]
+    },
+    {
+      "id": "demorgan",
+      "route": "?class=9&chapter=g9-ch1&section=concepts&concept=5",
+      "title": {
+        "en": "De Morgan: change OR into AND",
+        "ta": "டி மார்கன் விதிகள்"
+      },
+      "section": "1.7",
+      "source": "site/data/set-language-path.js",
+      "type": "theorem",
+      "intro": {
+        "en": "When a whole union is complemented, union becomes intersection of complements. When a whole intersection is complemented, intersection becomes union of complements.",
+        "ta": "முழுச் சேர்ப்பின் நிரப்புக் கணம் என்பது நிரப்புக் கணங்களின் வெட்டு; முழு வெட்டின் நிரப்புக் கணம் என்பது நிரப்புக் கணங்களின் சேர்ப்பு."
+      },
+      "rules": [
+        "(A\\cup B)'=A'\\cap B'",
+        "(A\\cap B)'=A'\\cup B'"
+      ],
+      "conditions": {
+        "en": "Take every complement relative to the same universal set.",
+        "ta": "அனைத்து நிரப்புக் கணங்களுக்கும் ஒரே அனைத்துக் கணத்தைப் பயன்படுத்துக."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 2,
+        "stem": {
+          "en": "Tickets 1 to 6. Evens or multiples of 3 win. How many lose?",
+          "ta": "1 முதல் 6 வரை சீட்டுகள். இரட்டை எண்கள் அல்லது 3 இன் மடங்குகள் வெல்லும். தோற்பவை எத்தனை?"
+        },
+        "clue": {
+          "en": "«(A\\cup B)'=A'\\cap B'»",
+          "ta": "«(A\\cup B)'=A'\\cap B'»"
+        },
+        "solution": {
+          "en": "«\\{1,3,5\\}\\cap\\{1,2,4,5\\}=\\{1,5\\},\\quad n=2»",
+          "ta": "«\\{1,3,5\\}\\cap\\{1,2,4,5\\}=\\{1,5\\},\\quad n=2»"
+        }
+      },
+      "entries": [
+        "demorgan-r1",
+        "demorgan-r2"
+      ]
+    },
+    {
+      "id": "cardinality",
+      "route": "?class=9&chapter=g9-ch1&section=concepts&concept=6",
+      "title": {
+        "en": "Counting without counting twice",
+        "ta": "இருமுறை எண்ணாமல் ஆதி எண் காண்போம்"
+      },
+      "section": "1.8",
+      "source": "site/data/set-language-path.js",
+      "type": "formula",
+      "intro": {
+        "en": "Adding n(A)+n(B) counts students in both groups twice. Subtract their overlap exactly once.",
+        "ta": "n(A)+n(B) எனக் கூட்டும்போது இரு குழுக்களிலும் உள்ளவர்கள் இருமுறை எண்ணப்படுவார்கள். பொதுவான எண்ணிக்கையை ஒருமுறை கழிக்க வேண்டும்."
+      },
+      "rules": [
+        "n(A\\cup B)=n(A)+n(B)-n(A\\cap B)",
+        "\\begin{aligned}n(A\\cup B\\cup C)&=n(A)+n(B)+n(C)\\\\&-n(A\\cap B)-n(B\\cap C)\\\\&-n(C\\cap A)+n(A\\cap B\\cap C)\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Use finite sets. Subtract each pairwise overlap once.",
+        "ta": "முடிவுறு கணங்களுக்குப் பொருந்தும். ஒவ்வொரு இரு கணங்களின் வெட்டையும் ஒருமுறை கழிக்கவும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 7,
+        "stem": {
+          "en": "Of 20 readers, 13 read fiction and 14 read poetry. Everyone reads at least one. How many read both?",
+          "ta": "20 பேரில் 13 பேர் கதை, 14 பேர் கவிதை படிக்கின்றனர். அனைவரும் குறைந்தது ஒன்றைப் படித்தால் இரண்டும் படிப்போர் எத்தனை?"
+        },
+        "clue": {
+          "en": "«n(A\\cap B)=n(A)+n(B)-n(A\\cup B)»",
+          "ta": "«n(A\\cap B)=n(A)+n(B)-n(A\\cup B)»"
+        },
+        "solution": {
+          "en": "«13+14-20=7»",
+          "ta": "«13+14-20=7»"
+        },
+        "trap": 27,
+        "feedback": {
+          "en": "27 counts each reader of both genres twice. Compare that with the number of readers.",
+          "ta": "27 இல் இரு வகைகளையும் படிப்பவர்கள் இருமுறை எண்ணப்பட்டுள்ளனர். மொத்த வாசகர் எண்ணிக்கையுடன் ஒப்பிடுக."
+        }
+      },
+      "entries": [
+        "cardinality-r1",
+        "cardinality-r2"
+      ]
+    }
+  ]
+}

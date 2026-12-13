@@ -1,0 +1,546 @@
+{
+  "grade": 10,
+  "chapter": 5,
+  "title": {
+    "en": "Coordinate Geometry",
+    "ta": "ஆயத்தொலை வடிவியல்"
+  },
+  "topics": [
+    {
+      "id": "g10-ch5-distance-midpoint-centroid",
+      "route": "?class=10&chapter=g10-ch5&section=concepts&concept=0",
+      "title": {
+        "en": "Distance, section, midpoint & centroid recall",
+        "ta": "தொலைவு, பிரிவு, நடுப்புள்ளி மற்றும் நடுக்கோட்டு மையம்"
+      },
+      "section": "5.1",
+      "source": "site/data/g10-ch5-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Every coordinate formula measures gaps or weighted averages along the x-axis and y-axis independently before combining them.",
+        "ta": "ஆயத்தொலை வடிவியலின் அனைத்து சூத்திரங்களும் x-அச்சு மற்றும் y-அச்சு இடைவெளிகளைத் தனித்தனியாகக் கணக்கிட்டு இணைக்கின்றன."
+      },
+      "rules": [
+        "\\begin{aligned}AB&=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\\\M&=\\left(\\dfrac{x_1+x_2}{2},\\;\\dfrac{y_1+y_2}{2}\\right)\\\\G&=\\left(\\dfrac{x_1+x_2+x_3}{3},\\;\\dfrac{y_1+y_2+y_3}{3}\\right)\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 6,
+        "stem": {
+          "en": "Two stations are at (1, 0) and (11, 0). Find the x-coordinate halfway.",
+          "ta": "(1, 0), (11, 0) ஆகிய நிலையங்களின் நடுப்புள்ளியின் x ஆயம் என்ன?"
+        },
+        "clue": {
+          "en": "«2x=1+11»",
+          "ta": "«2x=1+11»"
+        },
+        "solution": {
+          "en": "«x=12\\div2=6»",
+          "ta": "«x=12\\div2=6»"
+        }
+      },
+      "entries": [
+        "g10-ch5-distance-midpoint-centroid-r1"
+      ]
+    },
+    {
+      "id": "g10-ch5-area-triangle",
+      "route": "?class=10&chapter=g10-ch5&section=concepts&concept=1",
+      "title": {
+        "en": "Area of a triangle from coordinates",
+        "ta": "ஆயத்தொலைவுகளால் அமையும் முக்கோணத்தின் பரப்பு"
+      },
+      "section": "5.2",
+      "source": "site/data/g10-ch5-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "You can find the exact area of any triangle directly from its three (x, y) pairs using two-column cross-products, without measuring a height.",
+        "ta": "உயரத்தை அளக்காமலேயே முக்கோணத்தின் மூன்று புள்ளிகளின் (x, y) ஆயத்தொலைவுகளைக் குறுக்குப் பெருக்கல் செய்து நேரடியாகப் பரப்பளவைக் காணலாம்."
+      },
+      "rules": [
+        "\\begin{aligned}\\text{Area}&=\\dfrac{1}{2}\\big|x_1(y_2-y_3)+x_2(y_3-y_1)\\\\&\\qquad+x_3(y_1-y_2)\\big|\\\\&=\\dfrac{1}{2}\\big|(x_1y_2+x_2y_3+x_3y_1)\\\\&\\qquad-(x_2y_1+x_3y_2+x_1y_3)\\big|\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 12,
+        "stem": {
+          "en": "Find the area enclosed by the axes and the line joining (6, 0) and (0, 4).",
+          "ta": "(6, 0), (0, 4) ஐ இணைக்கும் கோடும் அச்சுகளும் அடைக்கும் பரப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«A=\\frac12bh»",
+          "ta": "«A=\\frac12bh»"
+        },
+        "solution": {
+          "en": "«A=\\frac12(6)(4)=12»",
+          "ta": "«A=\\frac12(6)(4)=12»"
+        },
+        "trap": 24,
+        "feedback": {
+          "en": "That is the bounding rectangle. The diagonal splits it in half.",
+          "ta": "இது செவ்வகத்தின் பரப்பு. மூலைவிட்டம் அதைச் சமமாகப் பிரிக்கிறது."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}\\text{ பரப்பளவு }&=\\dfrac{1}{2}\\big|x_1(y_2-y_3)+x_2(y_3-y_1)\\\\&\\qquad+x_3(y_1-y_2)\\big|\\\\&=\\dfrac{1}{2}\\big|(x_1y_2+x_2y_3+x_3y_1)\\\\&\\qquad-(x_2y_1+x_3y_2+x_1y_3)\\big|\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch5-area-triangle-r1"
+      ]
+    },
+    {
+      "id": "g10-ch5-collinearity",
+      "route": "?class=10&chapter=g10-ch5&section=concepts&concept=2",
+      "title": {
+        "en": "Collinearity of three points",
+        "ta": "மூன்று புள்ளிகள் ஒரே நேர்க்கோட்டில் அமைவதற்கான நிபந்தனை"
+      },
+      "section": "5.2.1",
+      "source": "site/data/g10-ch5-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Three points lie on one straight line if and only if the triangle between them flattens completely to zero area.",
+        "ta": "மூன்று புள்ளிகளால் உருவாக்கப்படும் முக்கோணத்தின் பரப்பளவு பூச்சியமாக இருந்தால், இருந்தால் மட்டுமே அவை ஒரே நேர்க்கோட்டில் அமையும்."
+      },
+      "rules": [
+        "\\begin{aligned}&\\operatorname{Area}(\\triangle ABC)=0\\\\&\\iff x_1y_2+x_2y_3+x_3y_1\\\\&\\qquad=x_2y_1+x_3y_2+x_1y_3\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 7,
+        "stem": {
+          "en": "Find k if (0, 1), (1, 3) and (3, k) lie on one line.",
+          "ta": "(0, 1), (1, 3), (3, k) ஒரே கோட்டில் அமைய k என்ன?"
+        },
+        "clue": {
+          "en": "«\\frac{k-1}3=\\frac{3-1}1»",
+          "ta": "«\\frac{k-1}3=\\frac{3-1}1»"
+        },
+        "solution": {
+          "en": "«k=1+3\\cdot2=7»",
+          "ta": "«k=1+3\\cdot2=7»"
+        }
+      },
+      "entries": [
+        "g10-ch5-collinearity-r1"
+      ]
+    },
+    {
+      "id": "g10-ch5-area-quadrilateral",
+      "route": "?class=10&chapter=g10-ch5&section=concepts&concept=3",
+      "title": {
+        "en": "Area of a quadrilateral & vertex order",
+        "ta": "நாற்கரத்தின் பரப்பு மற்றும் முனை வரிசை"
+      },
+      "section": "5.3",
+      "source": "site/data/g10-ch5-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Splitting any quadrilateral along a diagonal into two triangles yields one four-vertex shoelace formula—provided the vertices are walked in boundary order.",
+        "ta": "நாற்கரத்தை ஒரு மூலைவிட்டம் வழியே இரு முக்கோணங்களாகப் பிரித்தால் 4-முனைக் குறுக்குப் பெருக்கல் சூத்திரம் கிடைக்கும்; ஆனால் முனைகள் எல்லை வரிசையில் இருக்க வேண்டும்."
+      },
+      "rules": [
+        "\\begin{aligned}\\text{Area}&=\\dfrac{1}{2}\\big|(x_1y_2+x_2y_3\\\\&\\qquad+x_3y_4+x_4y_1)\\\\&\\quad-(x_2y_1+x_3y_2\\\\&\\qquad+x_4y_3+x_1y_4)\\big|\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "List consecutive vertices around a simple quadrilateral. Take the absolute value only after summing.",
+        "ta": "தன்னைத்தானே வெட்டாத நாற்கரத்தின் உச்சிகளைச் சுற்று வரிசையில் எழுதுக. கூட்டிய பின்பே தனிமதிப்பு காண்க."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 10,
+        "stem": {
+          "en": "Find the area within (0, 0), (5, 0), (6, 2), (1, 2) in that order.",
+          "ta": "(0, 0), (5, 0), (6, 2), (1, 2) என்ற வரிசையில் அமையும் நாற்கரத்தின் பரப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«A=\\frac12|5\\cdot2+6\\cdot2-2\\cdot1|»",
+          "ta": "«A=\\frac12|5\\cdot2+6\\cdot2-2\\cdot1|»"
+        },
+        "solution": {
+          "en": "«A=\\frac12|22-2|=10»",
+          "ta": "«A=\\frac12|22-2|=10»"
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}\\text{ பரப்பளவு }&=\\dfrac{1}{2}\\big|(x_1y_2+x_2y_3\\\\&\\qquad+x_3y_4+x_4y_1)\\\\&\\quad-(x_2y_1+x_3y_2\\\\&\\qquad+x_4y_3+x_1y_4)\\big|\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch5-area-quadrilateral-r1"
+      ]
+    },
+    {
+      "id": "g10-ch5-inclination-slope",
+      "route": "?class=10&chapter=g10-ch5&section=concepts&concept=4",
+      "title": {
+        "en": "Inclination and slope",
+        "ta": "சாய்வுக் கோணமும் சாய்வும்"
+      },
+      "section": "5.4–5.4.1",
+      "source": "site/data/g10-ch5-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "The slope m = tan θ = (y₂ − y₁)/(x₂ − x₁) measures both how steep a line climbs and which way it tilts relative to the positive x-axis.",
+        "ta": "சாய்வு m = tan θ = (y₂ − y₁)/(x₂ − x₁) என்பது ஒரு கோடு எவ்வளவு செங்குத்தாக எந்தத் திசையில் சாய்ந்துள்ளது என்பதை அளவிடும்."
+      },
+      "rules": [
+        "\\begin{aligned}m&=\\tan\\theta\\quad(0^\\circ\\le\\theta<180^\\circ,\\;\\theta\\neq 90^\\circ)\\\\m&=\\dfrac{y_2-y_1}{x_2-x_1}\\quad(x_1\\neq x_2)\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "For a vertical line the slope is undefined. Two identical points do not determine a line.",
+        "ta": "செங்குத்துக் கோட்டின் சாய்வு வரையறுக்கப்படவில்லை. ஒரே புள்ளியை இருமுறை எடுத்தால் கோட்டைத் தீர்மானிக்க இயலாது."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": -2,
+        "trap": 2,
+        "stem": {
+          "en": "A path falls 6 m over 3 m to the right. Find its slope.",
+          "ta": "வலப்புறம் 3 மீ நகரும்போது பாதை 6 மீ இறங்குகிறது. சாய்வு என்ன?"
+        },
+        "hint": {
+          "en": "Keep the direction of vertical change.",
+          "ta": "செங்குத்து மாற்றத்தின் திசையைக் கவனிக்கவும்."
+        },
+        "clue": {
+          "en": "The rise is negative.",
+          "ta": "உயர மாற்றம் குறை எண்."
+        },
+        "feedback": {
+          "en": "A positive slope would rise to the right.",
+          "ta": "மிகைச் சாய்வு வலப்புறம் ஏறும்."
+        },
+        "solution": {
+          "en": "Slope is «\\frac{-6}{3}=-2».",
+          "ta": "சாய்வு «\\frac{-6}{3}=-2»."
+        }
+      },
+      "entries": [
+        "g10-ch5-inclination-slope-r1"
+      ]
+    },
+    {
+      "id": "g10-ch5-parallel-perpendicular-slopes",
+      "route": "?class=10&chapter=g10-ch5&section=concepts&concept=5",
+      "title": {
+        "en": "Slopes of parallel & perpendicular lines",
+        "ta": "இணை மற்றும் செங்குத்துக் கோடுகளின் சாய்வுகள்"
+      },
+      "section": "5.4.2–5.4.3",
+      "source": "site/data/g10-ch5-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Non-vertical parallel lines share the exact same slope (m₁ = m₂), while non-vertical perpendicular lines have negative-reciprocal slopes multiplying to −1 (m₁m₂ = −1).",
+        "ta": "இரு இணைக்கோடுகளின் சாய்வுகள் சமம் (m₁ = m₂); இரு செங்குத்துக் கோடுகளின் சாய்வுகளின் பெருக்கற்பலன் −1 (m₁m₂ = −1) ஆகும்."
+      },
+      "rules": [
+        "\\begin{aligned}\\text{Parallel: }&m_1=m_2\\\\\\text{Perpendicular: }&m_1\\cdot m_2=-1\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Slope products apply to finite slopes only. A horizontal and a vertical line are perpendicular.",
+        "ta": "வரையறுக்கப்பட்ட சாய்வுகளுக்கு மட்டுமே பெருக்கல் விதி பொருந்தும். கிடைக்கோடும் செங்குத்துக் கோடும் ஒன்றுக்கொன்று செங்குத்து."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": -2,
+        "stem": {
+          "en": "«L_1\\perp L_2,\\quad m_1=\\frac12»  Find «m_2».",
+          "ta": "«L_1\\perp L_2,\\quad m_1=\\frac12»  «m_2» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«m_1m_2=-1»",
+          "ta": "«m_1m_2=-1»"
+        },
+        "solution": {
+          "en": "«m_2=-1\\div\\frac12=-2»",
+          "ta": "«m_2=-1\\div\\frac12=-2»"
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}\\text{ இணை }&m_1=m_2\\\\\\text{ செங்குத்து }&m_1\\cdot m_2=-1\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch5-parallel-perpendicular-slopes-r1"
+      ]
+    },
+    {
+      "id": "g10-ch5-axes-and-parallel-lines",
+      "route": "?class=10&chapter=g10-ch5&section=concepts&concept=6",
+      "title": {
+        "en": "Equations of axes & lines parallel to axes",
+        "ta": "ஆய அச்சுகள் மற்றும் அச்சுகளுக்கு இணையான கோடுகள்"
+      },
+      "section": "5.5.1–5.5.3",
+      "source": "site/data/g10-ch5-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Every point on a horizontal line shares the same height y = b (parallel to the X-axis), while every point on a vertical line shares the same x-position x = c (parallel to the Y-axis).",
+        "ta": "X-அச்சுக்கு இணையான கிடைமட்டக் கோட்டில் அனைத்துப் புள்ளிகளின் y-அச்சும் சமம் (y = b); Y-அச்சுக்கு இணையான செங்குத்துக் கோட்டில் x-அச்சும் சமம் (x = c)."
+      },
+      "rules": [
+        "\\begin{aligned}\\parallel X\\text{-axis: }&y=b\\;(X\\text{-axis: }y=0)\\\\\\parallel Y\\text{-axis: }&x=c\\;(Y\\text{-axis: }x=0)\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": -3,
+        "stem": {
+          "en": "A vertical path passes through (−3, 8). Find x where it crosses the horizontal axis.",
+          "ta": "(−3, 8) வழிச் செங்குத்துக் கோடு கிடை அச்சை வெட்டும் புள்ளியின் x ஆயம் என்ன?"
+        },
+        "clue": {
+          "en": "«x=c»",
+          "ta": "«x=c»"
+        },
+        "solution": {
+          "en": "«(-3,8)\\longrightarrow(-3,0)»",
+          "ta": "«(-3,8)\\longrightarrow(-3,0)»"
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}\\parallel X\\text{ அச்சு }&y=b\\;(X\\text{ அச்சு }y=0)\\\\\\parallel Y\\text{ அச்சு }&x=c\\;(Y\\text{ அச்சு }x=0)\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch5-axes-and-parallel-lines-r1"
+      ]
+    },
+    {
+      "id": "g10-ch5-slope-intercept-form",
+      "route": "?class=10&chapter=g10-ch5&section=concepts&concept=7",
+      "title": {
+        "en": "Slope and vertical intercept",
+        "ta": "சாய்வும் செங்குத்து அச்சு வெட்டுத்துண்டும்"
+      },
+      "section": "5.5.4",
+      "source": "site/data/g10-ch5-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "A slanted line with slope m that crosses the Y-axis at height c obeys y = mx + c: start at (0, c) and change y by m for every 1-unit step in x.",
+        "ta": "சாய்வு m மற்றும் y-வெட்டுத்துண்டு c கொண்ட நேர்க்கோட்டின் சமன்பாடு y = mx + c; இது (0, c) புள்ளியில் தொடங்கி x-இன் ஒவ்வொரு அலகிற்கும் m அளவு மாறும்."
+      },
+      "rules": [
+        "\\begin{aligned}y&=mx+c\\\\(\\text{slope }m,&\\;y\\text{-intercept }(0,c))\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 7,
+        "stem": {
+          "en": "«y=3x+c,\\quad (x,y)=(-1,4)»  Find «c».",
+          "ta": "«y=3x+c,\\quad (x,y)=(-1,4)»  «c» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«4=-3+c»",
+          "ta": "«4=-3+c»"
+        },
+        "solution": {
+          "en": "«c=4+3=7»",
+          "ta": "«c=4+3=7»"
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}y&=mx+c\\\\(\\text{ சாய்வு }m,&\\;y\\text{ வெட்டுத்துண்டு }(0,c))\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch5-slope-intercept-form-r1"
+      ]
+    },
+    {
+      "id": "g10-ch5-point-slope-and-two-point",
+      "route": "?class=10&chapter=g10-ch5&section=concepts&concept=8",
+      "title": {
+        "en": "Point-slope & two-point forms",
+        "ta": "புள்ளி–சாய்வு மற்றும் இரு புள்ளி வடிவங்கள்"
+      },
+      "section": "5.5.5–5.5.6",
+      "source": "site/data/g10-ch5-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "If you know one point (x₁, y₁) and slope m—or two points (x₁, y₁) and (x₂, y₂)—the line equation states that any point P(x, y) makes that exact same slope.",
+        "ta": "ஒரு புள்ளி (x₁, y₁) மற்றும் சாய்வு m—அல்லது இரு புள்ளிகள்—தெரிந்தால், P(x, y) உடன் அமையும் சாய்வும் சமம் என்பதே சமன்பாடாகும்."
+      },
+      "rules": [
+        "\\begin{aligned}y-y_1&=m(x-x_1)\\\\\\dfrac{y-y_1}{y_2-y_1}&=\\dfrac{x-x_1}{x_2-x_1}\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "For a vertical line use x = x₁. Do not divide by zero.",
+        "ta": "செங்குத்துக் கோட்டிற்கு x = x₁. பூச்சியத்தால் வகுக்கக் கூடாது."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "two-points",
+          "type": "formula",
+          "title": {
+            "en": "Line through two distinct points",
+            "ta": "இரு வெவ்வேறு புள்ளிகள் வழிச் செல்லும் நேர்க்கோடு"
+          },
+          "tex": "(y-y_1)(x_2-x_1)=(x-x_1)(y_2-y_1)",
+          "text": {
+            "en": "No division is needed. This includes horizontal and vertical lines.",
+            "ta": "வகுக்கத் தேவையில்லை. கிடைமட்ட, செங்குத்து நேர்க்கோடுகளுக்கும் இது பொருந்தும்."
+          }
+        }
+      ],
+      "application": {
+        "answer": 11,
+        "stem": {
+          "en": "«y-3=2(x-1),\\quad x=5»  Find «y».",
+          "ta": "«y-3=2(x-1),\\quad x=5»  «y» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«y-3=2(5-1)»",
+          "ta": "«y-3=2(5-1)»"
+        },
+        "solution": {
+          "en": "«y=3+8=11»",
+          "ta": "«y=3+8=11»"
+        }
+      },
+      "entries": [
+        "g10-ch5-point-slope-and-two-point-r1"
+      ]
+    },
+    {
+      "id": "g10-ch5-intercept-form",
+      "route": "?class=10&chapter=g10-ch5&section=concepts&concept=9",
+      "title": {
+        "en": "Intercept form",
+        "ta": "வெட்டுத்துண்டு வடிவம்"
+      },
+      "section": "5.5.7",
+      "source": "site/data/g10-ch5-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "When a line meets the X-axis at (a, 0) and the Y-axis at (0, b), its equation divides x by a and y by b to sum to 1.",
+        "ta": "ஒரு கோடு X-அச்சை (a, 0)-இலும் Y-அச்சை (0, b)-இலும் வெட்டினால், அதன் சமன்பாடு x/a + y/b = 1 ஆகும்."
+      },
+      "rules": [
+        "\\dfrac{x}{a}+\\dfrac{y}{b}=1\\quad(a,b\\neq 0)"
+      ],
+      "conditions": {
+        "en": "Both intercepts must be finite and nonzero.",
+        "ta": "இரு வெட்டுத்துண்டுகளும் முடிவுறு பூச்சியமற்ற மதிப்புகளாக இருக்க வேண்டும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 3,
+        "stem": {
+          "en": "«\\frac x6+\\frac y4=1,\\quad y=2»  Find «x».",
+          "ta": "«\\frac x6+\\frac y4=1,\\quad y=2»  «x» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«\\frac x6=1-\\frac24»",
+          "ta": "«\\frac x6=1-\\frac24»"
+        },
+        "solution": {
+          "en": "«x=6\\cdot\\frac12=3»",
+          "ta": "«x=6\\cdot\\frac12=3»"
+        }
+      },
+      "entries": [
+        "g10-ch5-intercept-form-r1"
+      ]
+    },
+    {
+      "id": "g10-ch5-general-form",
+      "route": "?class=10&chapter=g10-ch5&section=concepts&concept=10",
+      "title": {
+        "en": "General form ax + by + c = 0 (slope & intercepts)",
+        "ta": "நேர்க்கோட்டுச் சமன்பாட்டின் பொது வடிவம் ax + by + c = 0"
+      },
+      "section": "5.6 & 5.6.3",
+      "source": "site/data/g10-ch5-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Every straight line—slanted, horizontal, or vertical—fits the single equation ax + by + c = 0, whose slope is m = −a/b (when b ≠ 0).",
+        "ta": "எந்தவொரு நேர்க்கோட்டையும் ax + by + c = 0 என்ற பொது வடிவத்தில் எழுதலாம்; இதன் சாய்வு m = −a/b (b ≠ 0) ஆகும்."
+      },
+      "rules": [
+        "\\begin{aligned}ax+by+c&=0\\quad(b\\neq 0)\\\\\\implies m=-\\dfrac{a}{b},&\\quad y\\text{-intercept}=-\\dfrac{c}{b}\\end{aligned}",
+        "b=0,\\ a\\ne0:\\quad x=-\\frac ca"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 4,
+        "stem": {
+          "en": "«3x-2y+2=0,\\quad x=2»  Find «y».",
+          "ta": "«3x-2y+2=0,\\quad x=2»  «y» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«2y=3x+2»",
+          "ta": "«2y=3x+2»"
+        },
+        "solution": {
+          "en": "«y=\\frac{6+2}2=4»",
+          "ta": "«y=\\frac{6+2}2=4»"
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}ax+by+c&=0\\quad(b\\neq 0)\\\\\\implies m=-\\dfrac{a}{b},&\\quad y\\text{ வெட்டுத்துண்டு }=-\\dfrac{c}{b}\\end{aligned}",
+        "b=0,\\ a\\ne0:\\quad x=-\\frac ca"
+      ],
+      "entries": [
+        "g10-ch5-general-form-r1",
+        "g10-ch5-general-form-r2"
+      ]
+    },
+    {
+      "id": "g10-ch5-parallel-perpendicular-general",
+      "route": "?class=10&chapter=g10-ch5&section=concepts&concept=11",
+      "title": {
+        "en": "Parallel & perpendicular lines in general form",
+        "ta": "பொது வடிவில் இணை மற்றும் செங்குத்துக் கோடுகள்"
+      },
+      "section": "5.6.1–5.6.2",
+      "source": "site/data/g10-ch5-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Any line parallel to ax + by + c = 0 keeps ax + by + k = 0, while any perpendicular line swaps a and b and flips the middle sign to bx − ay + k = 0.",
+        "ta": "ax + by + c = 0-க்கு இணையான கோடு ax + by + k = 0 ஆகவும், செங்குத்தான கோடு bx − ay + k = 0 ஆகவும் அமையும்."
+      },
+      "rules": [
+        "\\begin{aligned}\\parallel\\;\\text{to }ax+by+c=0:&\\;ax+by+k=0\\\\\\perp\\;\\text{to }ax+by+c=0:&\\;bx-ay+k=0\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": -5,
+        "stem": {
+          "en": "«2x+y+c=0,\\quad (x,y)=(1,3)»  Find «c».",
+          "ta": "«2x+y+c=0,\\quad (x,y)=(1,3)»  «c» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«2+3+c=0»",
+          "ta": "«2+3+c=0»"
+        },
+        "solution": {
+          "en": "«c=-(2+3)=-5»",
+          "ta": "«c=-(2+3)=-5»"
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}\\parallel\\;\\text{ க்கு }ax+by+c=0:&\\;ax+by+k=0\\\\\\perp\\;\\text{ க்கு }ax+by+c=0:&\\;bx-ay+k=0\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch5-parallel-perpendicular-general-r1"
+      ]
+    }
+  ]
+}

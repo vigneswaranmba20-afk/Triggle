@@ -73,7 +73,9 @@ window.InfinityReview = (() => {
     conceptsTile.classList.add('study-concepts');
     if (examplesTile) examplesTile.classList.add('study-examples');
     practiceTile.classList.add('study-practice');
-    paths.append(conceptsTile, ...(examplesTile ? [examplesTile] : []), practiceTile);
+    const revisionTile=hubTile('',BOOK_ICON,T('Formulas & Revision','சூத்திரங்களும் மீள்பார்வையும்'),T('Memory Test','நினைவுச் சோதனை'));
+    revisionTile.href='./revision/index.html?grade=12&chapter='+chapter+'&lang='+lang;
+    paths.append(conceptsTile,revisionTile, ...(examplesTile ? [examplesTile] : []), practiceTile);
     section.querySelector('.section-links')?.remove();
     section.querySelector('h2.section').before(paths);
   }
@@ -489,6 +491,7 @@ window.InfinityReview = (() => {
     if (lesson.rules.length) root.append(rules);
     if (lesson.scene && window.InfinityModels) {
       const exploration = panel(T('Explore', 'ஆராய்க'));
+      exploration.dataset.studyScene='true';
       root.append(exploration);
       mountScene(exploration, lesson.scene);
     }

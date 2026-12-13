@@ -500,7 +500,12 @@
           answers.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
           const good=i===stage.correct;
           window.TriggleFeedback.evaluate(button,feedback,good);
-          if(good){feedback.textContent=t.correct;done.add(stage.id);save(done);updateProgress();}
+          if(good){feedback.innerHTML=htmlMath(t.correct+' '+pick(stage.why,lang));done.add(stage.id);save(done);updateProgress();}
+          else if(stage.id==='types'){
+            feedback.textContent=i===0
+              ?(lang==='ta'?'a இருமுறை எழுதப்பட்டாலும் ஒரே உறுப்புதான்.':'The two copies of a count as a single member.')
+              :(lang==='ta'?'a மட்டுமல்ல, b என்பதும் வேறு ஓர் உறுப்பு.':'The letter b is also present and differs from a.');
+          }
           else{wrongAttempts++;const guidance=' '+pick(wrongAttempts===1?stage.hint:stage.why,lang);
             feedback.innerHTML=htmlMath(t.retry+guidance);}
         });

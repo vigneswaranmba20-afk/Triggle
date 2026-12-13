@@ -1,0 +1,271 @@
+{
+  "grade": 9,
+  "chapter": 8,
+  "title": {
+    "en": "Statistics",
+    "ta": "புள்ளியியல்"
+  },
+  "topics": [
+    {
+      "id": "g9-stats-introduction",
+      "route": "?class=9&chapter=g9-ch8&section=concepts&concept=0",
+      "title": {
+        "en": "What data can tell us",
+        "ta": "அறிமுகம்"
+      },
+      "section": "8.1",
+      "source": "site/data/g9-statistics-concepts.js",
+      "type": "definition",
+      "intro": {
+        "en": "Data are recorded observations. A numerical (quantitative) observation counts or measures something. A categorical (qualitative) observation names a group or quality.",
+        "ta": "பதிவு செய்த விவரங்களே தரவுகள். எண்ணுவதாலோ அளப்பதாலோ கிடைப்பவை எண் சார்ந்த தரவுகள். ஒரு வகையை அல்லது பண்பைக் குறிப்பவை தரம் சார்ந்த தரவுகள்."
+      },
+      "rules": [],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 2,
+        "stem": {
+          "en": "Red, blue, red. How many different categories are recorded?",
+          "ta": "சிவப்பு, நீலம், சிவப்பு. எத்தனை வெவ்வேறு வகைகள்?"
+        },
+        "clue": {
+          "en": "«R,B,R»",
+          "ta": "«R,B,R»"
+        },
+        "solution": {
+          "en": "«n(\\{R,B\\})=2»",
+          "ta": "«n(\\{R,B\\})=2»"
+        }
+      },
+      "entries": [
+        "g9-stats-introduction-r1"
+      ]
+    },
+    {
+      "id": "g9-stats-collection",
+      "route": "?class=9&chapter=g9-ch8&section=concepts&concept=1",
+      "title": {
+        "en": "Collecting and organising data",
+        "ta": "தரவுகளைத் திரட்டுதல்"
+      },
+      "section": "8.2",
+      "source": "site/data/g9-statistics-concepts.js",
+      "type": "definition",
+      "intro": {
+        "en": "Primary data come from your own observations, interviews or experiments. Secondary data were collected by someone else, such as times you read from a published travel report.",
+        "ta": "நீயே கவனித்தோ, நேர்காணல் செய்தோ, சோதனை செய்தோ பெறுபவை முதல்நிலைத் தரவுகள். வேறொருவர் திரட்டிய தரவுகள் இரண்டாம் நிலைத் தரவுகள். வெளியான பயண அறிக்கையிலிருந்து எடுக்கும் பயண நேரங்கள் இதற்கு ஓர் உதாரணம்."
+      },
+      "rules": [],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 9,
+        "stem": {
+          "en": "A tally shows frequencies 2, 3 and 4. Find the total sample size.",
+          "ta": "நிகழ்வெண்கள் 2, 3, 4. மொத்தத் தரவுகளின் எண்ணிக்கை என்ன?"
+        },
+        "clue": {
+          "en": "«N=\\sum f_i»",
+          "ta": "«N=\\sum f_i»"
+        },
+        "solution": {
+          "en": "«N=2+3+4=9»",
+          "ta": "«N=2+3+4=9»"
+        }
+      },
+      "entries": [
+        "g9-stats-collection-r1"
+      ]
+    },
+    {
+      "id": "g9-stats-centre",
+      "route": "?class=9&chapter=g9-ch8&section=concepts&concept=2",
+      "title": {
+        "en": "Mean, median and mode",
+        "ta": "மையப்போக்கு அளவைகள்"
+      },
+      "section": "8.3",
+      "source": "site/data/g9-statistics-concepts.js",
+      "type": "definition",
+      "intro": {
+        "en": "A measure of central tendency describes a typical value with one number. The mean is the total shared equally. The median is the middle of the ordered readings. The mode is the most frequent reading.",
+        "ta": "மையப்போக்கு அளவை தரவுகளைப் பிரதிநிதித்துவப்படுத்தும் ஒரு மதிப்பைத் தருகிறது. மொத்தத்தைச் சமமாகப் பகிர்ந்தால் சராசரி கிடைக்கும். வரிசைப்படுத்திய தரவுகளின் நடுவில் இருப்பது இடைநிலை அளவு. அதிக முறை வரும் மதிப்பு முகடு."
+      },
+      "rules": [],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 6,
+        "stem": {
+          "en": "For 4, 6 and 8, which number is both mean and median?",
+          "ta": "4, 6, 8 இல் சராசரியும் இடைநிலை அளவும் ஆன எண் எது?"
+        },
+        "clue": {
+          "en": "«\\bar x=\\frac{4+6+8}3»",
+          "ta": "«\\bar x=\\frac{4+6+8}3»"
+        },
+        "solution": {
+          "en": "«\\bar x=6=x_2»",
+          "ta": "«\\bar x=6=x_2»"
+        }
+      },
+      "entries": [
+        "g9-stats-centre-r1"
+      ]
+    },
+    {
+      "id": "g9-stats-mean",
+      "route": "?class=9&chapter=g9-ch8&section=concepts&concept=3",
+      "title": {
+        "en": "Arithmetic mean",
+        "ta": "கூட்டுச் சராசரி"
+      },
+      "section": "8.4",
+      "source": "site/data/g9-statistics-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Read x̄ as “x bar”. It names the arithmetic mean. The symbol ∑ means add the terms that follow. Each xᵢ is a reading, with i marking its position. The number n counts the readings.",
+        "ta": "x̄ என்பதை எக்ஸ் பார் என்று படிக்கலாம். இது கூட்டுச் சராசரியைக் குறிக்கிறது. ∑ என்பது அடுத்து வரும் உறுப்புகளைக் கூட்டச் சொல்கிறது. xᵢ என்பது i-ஆவது மதிப்பு. n என்பது மதிப்புகளின் எண்ணிக்கை."
+      },
+      "rules": [
+        "\\bar x=\\frac{\\sum x_i}{n},\\quad \\bar x_f=\\frac{\\sum f_ix_i}{\\sum f_i}"
+      ],
+      "conditions": {
+        "en": "Use at least one observation. Frequency counts sum to the sample size.",
+        "ta": "குறைந்தது ஒரு தரவு வேண்டும். நிகழ்வெண்களின் கூடுதல் தரவுகளின் எண்ணிக்கைக்குச் சமம்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "assumed",
+          "type": "formula",
+          "title": {
+            "en": "Assumed mean",
+            "ta": "உத்தேச சராசரி"
+          },
+          "tex": "d_i=x_i-a,\\quad \\bar x=a+\\frac{\\sum f_i d_i}{\\sum f_i}",
+          "text": {
+            "en": "Choose a convenient origin a. Require a positive total frequency.",
+            "ta": "வசதியான a ஐத் தேர்ந்தெடுக்கவும். மொத்த நிகழ்வெண் மிகையாக இருக்க வேண்டும்."
+          }
+        }
+      ],
+      "application": {
+        "answer": 14,
+        "stem": {
+          "en": "Three bags average 10 kg. Two weigh 7 and 9 kg. Find the third mass in kg.",
+          "ta": "மூன்று பைகளின் சராசரி நிறை 10 கிகி. இரண்டின் நிறைகள் 7, 9 கிகி. மூன்றாவது எத்தனை கிகி?"
+        },
+        "clue": {
+          "en": "«7+9+x=3\\cdot10»",
+          "ta": "«7+9+x=3\\cdot10»"
+        },
+        "solution": {
+          "en": "«x=30-16=14»",
+          "ta": "«x=30-16=14»"
+        },
+        "trap": 10,
+        "feedback": {
+          "en": "The average is for all three bags. Find their total before subtracting the two known masses.",
+          "ta": "சராசரி மூன்று பைகளுக்கானது. மொத்தம் கண்டபின் தெரிந்த இரு நிறைகளைக் கழிக்கவும்."
+        }
+      },
+      "entries": [
+        "g9-stats-mean-r1"
+      ]
+    },
+    {
+      "id": "g9-stats-median",
+      "route": "?class=9&chapter=g9-ch8&section=concepts&concept=4",
+      "title": {
+        "en": "Median",
+        "ta": "இடைநிலை அளவு"
+      },
+      "section": "8.5",
+      "source": "site/data/g9-statistics-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Sort the observations in increasing order. Keep duplicates because each observation takes one position. In the formulas, n is the number of observations, p is the single middle position, and p₁ and p₂ are the two middle positions when there are an even number of readings.",
+        "ta": "மதிப்புகளை ஏறுவரிசையில் எழுது. ஒரு மதிப்பு பல முறை வந்தால் அதனை ஒவ்வொரு முறையும் எழுது. ஒவ்வொரு பதிவும் ஓர் இடத்தைப் பெறும். வாய்ப்பாடுகளில் n என்பது பதிவுகளின் எண்ணிக்கை. ஒற்றைப்படை எண்ணிக்கையில் p என்பது நடு இடம். இரட்டைப்படை எண்ணிக்கையில் p₁, p₂ ஆகியவை இரு நடு இடங்கள்."
+      },
+      "rules": [
+        "M=\\begin{cases}x_{k+1}& n=2k+1\\\\\\frac{x_k+x_{k+1}}2&n=2k\\end{cases}"
+      ],
+      "conditions": {
+        "en": "Order all n observations first, counting repeats. Positions start at 1.",
+        "ta": "மீளும் மதிப்புகளையும் சேர்த்து n தரவுகளை ஏறுவரிசைப்படுத்துக. இடங்கள் 1 இல் தொடங்கும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 5,
+        "trap": 6,
+        "stem": {
+          "en": "A race records 9, 2, 6 and 4 minutes. Find the median time.",
+          "ta": "ஓட்ட நேரங்கள் 9, 2, 6, 4 நிமிடங்கள். இடைநிலை நேரம் என்ன?"
+        },
+        "hint": {
+          "en": "Sort the times.",
+          "ta": "நேரங்களை வரிசைப்படுத்துக."
+        },
+        "clue": {
+          "en": "The sample size is even.",
+          "ta": "தரவுகளின் எண்ணிக்கை இரட்டைப்படை."
+        },
+        "feedback": {
+          "en": "6 is just the upper middle time.",
+          "ta": "6 என்பது நடுவிலுள்ள இரண்டில் பெரியது மட்டும்."
+        },
+        "solution": {
+          "en": "In 2, 4, 6, 9 the middle pair averages to 5 minutes.",
+          "ta": "2, 4, 6, 9 இல் நடுவிலுள்ள இரண்டின் சராசரி 5 நிமிடங்கள்."
+        }
+      },
+      "entries": [
+        "g9-stats-median-r1"
+      ]
+    },
+    {
+      "id": "g9-stats-mode",
+      "route": "?class=9&chapter=g9-ch8&section=concepts&concept=5",
+      "title": {
+        "en": "Mode",
+        "ta": "முகடு"
+      },
+      "section": "8.6",
+      "source": "site/data/g9-statistics-concepts.js",
+      "type": "definition",
+      "intro": {
+        "en": "Frequency means the number of times a value occurs. A mode is the value that occurs most often. It can describe numerical readings or categories, such as a popular library genre.",
+        "ta": "ஒரு மதிப்பு எத்தனை முறை வருகிறது என்பது அதன் நிகழ்வெண். அதிக முறை வரும் மதிப்பு முகடு. எண் மதிப்புகளுக்கும் நூலகப் புத்தக வகை போன்ற வகைகளுக்கும் முகட்டைக் காணலாம்."
+      },
+      "rules": [],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 8,
+        "stem": {
+          "en": "Shoe sizes sold are 7, 8, 8, 9, 8, 7. Which size sold most?",
+          "ta": "விற்ற காலணி அளவுகள் 7, 8, 8, 9, 8, 7. அதிகம் விற்ற அளவு எது?"
+        },
+        "clue": {
+          "en": "«f_7=2,\\quad f_9=1»",
+          "ta": "«f_7=2,\\quad f_9=1»"
+        },
+        "solution": {
+          "en": "«f_8=3>2>1\\implies M_o=8»",
+          "ta": "«f_8=3>2>1\\implies M_o=8»"
+        }
+      },
+      "entries": [
+        "g9-stats-mode-r1"
+      ]
+    }
+  ]
+}

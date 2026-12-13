@@ -1,0 +1,438 @@
+{
+  "grade": 10,
+  "chapter": 6,
+  "title": {
+    "en": "Trigonometry",
+    "ta": "முக்கோணவியல்"
+  },
+  "topics": [
+    {
+      "id": "g10-ch6-trig-ratios",
+      "route": "?class=10&chapter=g10-ch6&section=concepts&concept=0",
+      "title": {
+        "en": "Six trigonometric ratios in a right triangle",
+        "ta": "செங்கோண முக்கோணத்தில் ஆறு முக்கோணவியல் விகிதங்கள்"
+      },
+      "section": "6.1",
+      "source": "site/data/g10-ch6-concepts.js",
+      "type": "definition",
+      "intro": {
+        "en": "In any right triangle, the six trigonometric ratios compare pairs of sides relative to acute angle θ and stay identical whenever θ stays fixed, no matter how large or small the triangle is drawn.",
+        "ta": "எந்தவொரு செங்கோண முக்கோணத்திலும் குறுங்கோணம் θ-வைப் பொறுத்து பக்கங்களின் விகிதங்கள் முக்கோணத்தின் அளவைச் சார்ந்து மாறாமல் ஒரே மதிப்பைப் பெறுகின்றன."
+      },
+      "rules": [
+        "\\begin{aligned}\n\\sin\\theta&=\\frac{O}{H},&\\cos\\theta&=\\frac{A}{H}\\\\\n\\tan\\theta&=\\frac{O}{A},&\\cot\\theta&=\\frac{A}{O}\\\\\n\\sec\\theta&=\\frac{H}{A},&\\operatorname{cosec}\\theta&=\\frac{H}{O}\n\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "For an acute angle θ, O and A are the opposite and adjacent legs. H is the hypotenuse, opposite the right angle.",
+        "ta": "குறுங்கோணம் θ க்கு O எதிர்ப்பக்கம், A அடுத்த பக்கம். செங்கோணத்திற்கு எதிரான கர்ணம் H."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 8,
+        "trap": 10,
+        "stem": {
+          "en": "A 10 m ladder reaches 6 m up a wall. How far in metres is its foot from the wall?",
+          "ta": "10 மீ ஏணி சுவரில் 6 மீ உயரத்தை எட்டுகிறது. அடிப்பகுதி சுவரிலிருந்து எத்தனை மீட்டர் தொலைவில் உள்ளது?"
+        },
+        "hint": {
+          "en": "Locate the hypotenuse.",
+          "ta": "கர்ணத்தைக் கண்டறிக."
+        },
+        "clue": {
+          "en": "Subtract the squared height from the squared ladder length.",
+          "ta": "ஏணி நீளத்தின் வர்க்கத்திலிருந்து உயரத்தின் வர்க்கத்தைக் கழிக்கவும்."
+        },
+        "feedback": {
+          "en": "10 m is the hypotenuse, the longest side.",
+          "ta": "10 மீ என்பது மிக நீண்ட பக்கமான கர்ணம்."
+        },
+        "solution": {
+          "en": "The horizontal distance is «\\sqrt{10^2-6^2}=8» m.",
+          "ta": "கிடைமட்டத் தொலைவு «\\sqrt{10^2-6^2}=8» மீ."
+        }
+      },
+      "entries": [
+        "g10-ch6-trig-ratios-r1"
+      ]
+    },
+    {
+      "id": "g10-ch6-quotient-reciprocal",
+      "route": "?class=10&chapter=g10-ch6&section=concepts&concept=1",
+      "title": {
+        "en": "Quotient and reciprocal links between the six ratios",
+        "ta": "விகிதங்களுக்கு இடையேயான ஈவு மற்றும் தலைகீழ் தொடர்புகள்"
+      },
+      "section": "6.1",
+      "source": "site/data/g10-ch6-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Once you know sin θ and cos θ, you get all remaining four ratios automatically by dividing or flipping them.",
+        "ta": "sin θ மற்றும் cos θ தெரிந்தாலே வகுத்தல் மற்றும் தலைகீழ் மூலம் மற்ற நான்கு விகிதங்களையும் உடனே பெறலாம்."
+      },
+      "rules": [
+        "\\begin{aligned}&\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta},\\quad \\cot\\theta=\\dfrac{\\cos\\theta}{\\sin\\theta}\\\\&\\operatorname{cosec}\\theta=\\dfrac{1}{\\sin\\theta},\\quad \\sec\\theta=\\dfrac{1}{\\cos\\theta}\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Every ratio used must be defined. Never cancel a factor that can be zero without checking that case.",
+        "ta": "பயன்படுத்தும் எல்லா விகிதங்களும் வரையறுக்கப்பட்டிருக்க வேண்டும். பூச்சியமாகக்கூடிய காரணியை நீக்குமுன் அந்நிலையைத் தனியே சோதிக்கவும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 2,
+        "stem": {
+          "en": "«\\cos A=\\frac12»  Find «\\sec A».",
+          "ta": "«\\cos A=\\frac12»  «\\sec A» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«\\sec A=\\frac1{\\cos A}»",
+          "ta": "«\\sec A=\\frac1{\\cos A}»"
+        },
+        "solution": {
+          "en": "«\\sec A=1\\div\\frac12=2»",
+          "ta": "«\\sec A=1\\div\\frac12=2»"
+        }
+      },
+      "entries": [
+        "g10-ch6-quotient-reciprocal-r1"
+      ]
+    },
+    {
+      "id": "g10-ch6-complementary-angles",
+      "route": "?class=10&chapter=g10-ch6&section=concepts&concept=2",
+      "title": {
+        "en": "Trigonometric ratios of complementary angles (90° − θ)",
+        "ta": "நிரப்புக் கோணங்களின் முக்கோணவியல் விகிதங்கள் (90° − θ)"
+      },
+      "section": "6.1",
+      "source": "site/data/g10-ch6-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "In a right triangle, the two acute angles add up to 90°, so switching from θ to 90° − θ simply swaps 'opposite' and 'adjacent' and pairs each ratio with its 'co-' partner.",
+        "ta": "செங்கோண முக்கோணத்தில் இரு குறுங்கோணங்களின் கூடுதல் 90°; எனவே θ-விலிருந்து (90° − θ)-க்கு மாறும்போது எதிர்ப்பக்கமும் அடுத்துள்ள பக்கமும் இடமாறுகின்றன."
+      },
+      "rules": [
+        "\\begin{aligned}&\\sin(90^\\circ-\\theta)=\\cos\\theta\\\\&\\cos(90^\\circ-\\theta)=\\sin\\theta\\\\&\\tan(90^\\circ-\\theta)=\\cot\\theta\\\\&\\cot(90^\\circ-\\theta)=\\tan\\theta\\\\&\\sec(90^\\circ-\\theta)=\\operatorname{cosec}\\theta\\\\&\\operatorname{cosec}(90^\\circ-\\theta)=\\sec\\theta\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Every ratio used must be defined. Never cancel a factor that can be zero without checking that case.",
+        "ta": "பயன்படுத்தும் எல்லா விகிதங்களும் வரையறுக்கப்பட்டிருக்க வேண்டும். பூச்சியமாகக்கூடிய காரணியை நீக்குமுன் அந்நிலையைத் தனியே சோதிக்கவும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 28,
+        "stem": {
+          "en": "«0<x<90,\\quad\\tan x^\\circ=\\cot62^\\circ»  Find «x».",
+          "ta": "«0<x<90,\\quad\\tan x^\\circ=\\cot62^\\circ»  «x» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«\\tan x^\\circ=\\tan(90^\\circ-62^\\circ)»",
+          "ta": "«\\tan x^\\circ=\\tan(90^\\circ-62^\\circ)»"
+        },
+        "solution": {
+          "en": "«x=90-62=28»",
+          "ta": "«x=90-62=28»"
+        }
+      },
+      "entries": [
+        "g10-ch6-complementary-angles-r1"
+      ]
+    },
+    {
+      "id": "g10-ch6-standard-angles",
+      "route": "?class=10&chapter=g10-ch6&section=concepts&concept=3",
+      "title": {
+        "en": "Exact ratios for standard angles 0°, 30°, 45°, 60°, 90°",
+        "ta": "0°, 30°, 45°, 60°, 90° சிறப்புக் கோணங்களின் துல்லிய விகிதங்கள்"
+      },
+      "section": "6.1",
+      "source": "site/data/g10-ch6-concepts.js",
+      "type": "table",
+      "intro": {
+        "en": "Splitting a square in half gives 45° exact ratios, splitting an equilateral triangle in half gives 30° and 60° exact ratios, and flattening to 0° or 90° explains zeros and undefined values.",
+        "ta": "சதுரத்தை மடக்கினால் 45° விகிதங்களும், சமபக்க முக்கோணத்தைப் பிரித்தால் 30°, 60° விகிதங்களும், 0°/90° எல்லைகளில் 0 மற்றும் வரையறுக்கப்படாத மதிப்புகளும் கிடைக்கின்றன."
+      },
+      "rules": [
+        "\\begin{array}{c|ccccc}\n\\theta &0^\\circ&30^\\circ&45^\\circ&60^\\circ&90^\\circ\\\\\\hline\n\\sin &0&\\frac12&\\frac1{\\sqrt2}&\\frac{\\sqrt3}2&1\\\\\n\\cos &1&\\frac{\\sqrt3}2&\\frac1{\\sqrt2}&\\frac12&0\\\\\n\\tan &0&\\frac1{\\sqrt3}&1&\\sqrt3&-\\\\\n\\cot &-&\\sqrt3&1&\\frac1{\\sqrt3}&0\\\\\n\\sec &1&\\frac2{\\sqrt3}&\\sqrt2&2&-\\\\\n\\operatorname{cosec}&-&2&\\sqrt2&\\frac2{\\sqrt3}&1\n\\end{array}"
+      ],
+      "conditions": {
+        "en": "A dash marks an undefined ratio. Its denominator is zero.",
+        "ta": "கோடிட்ட இடத்தில் பகுதி பூச்சியம் என்பதால் விகிதம் வரையறுக்கப்படவில்லை."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 3,
+        "stem": {
+          "en": "«y=2\\sin30^\\circ+\\sec60^\\circ»  Find «y».",
+          "ta": "«y=2\\sin30^\\circ+\\sec60^\\circ»  «y» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«\\sin30^\\circ=\\cos60^\\circ=\\frac12»",
+          "ta": "«\\sin30^\\circ=\\cos60^\\circ=\\frac12»"
+        },
+        "solution": {
+          "en": "«y=2\\cdot\\frac12+2=3»",
+          "ta": "«y=2\\cdot\\frac12+2=3»"
+        }
+      },
+      "entries": [
+        "g10-ch6-standard-angles-r1"
+      ]
+    },
+    {
+      "id": "g10-ch6-identity-sin-cos",
+      "route": "?class=10&chapter=g10-ch6&section=concepts&concept=4",
+      "title": {
+        "en": "First Pythagorean identity",
+        "ta": "முதல் அடிப்படை முற்றொருமை"
+      },
+      "section": "6.2",
+      "source": "site/data/g10-ch6-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Dividing Pythagoras's equation Opp² + Adj² = Hyp² by Hyp² locks the sum of the squares of sine and cosine at 1 for every angle θ.",
+        "ta": "பிதாகரஸ் தேற்றம் Opp² + Adj² = Hyp²-ஐ Hyp²-ஆல் வகுத்தால், எந்தக் கோணம் θ-விற்கும் sin²θ + cos²θ எப்போதும் 1 ஆகும்."
+      },
+      "rules": [
+        "\\begin{aligned}&\\sin^2\\theta+\\cos^2\\theta=1\\\\&\\sin^2\\theta=1-\\cos^2\\theta,\\\\&\\cos^2\\theta=1-\\sin^2\\theta\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 16,
+        "stem": {
+          "en": "«\\sin A=\\frac35»  Find «25\\cos^2 A».",
+          "ta": "«\\sin A=\\frac35»  «25\\cos^2 A» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«\\cos^2 A=1-\\sin^2 A»",
+          "ta": "«\\cos^2 A=1-\\sin^2 A»"
+        },
+        "solution": {
+          "en": "«25-9=16»",
+          "ta": "«25-9=16»"
+        }
+      },
+      "entries": [
+        "g10-ch6-identity-sin-cos-r1"
+      ]
+    },
+    {
+      "id": "g10-ch6-identity-sec-cosec",
+      "route": "?class=10&chapter=g10-ch6&section=concepts&concept=5",
+      "title": {
+        "en": "Secant-tangent and cosecant-cotangent Pythagorean identities",
+        "ta": "sec²θ = 1 + tan²θ மற்றும் cosec²θ = 1 + cot²θ முற்றொருமைகள்"
+      },
+      "section": "6.2",
+      "source": "site/data/g10-ch6-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Dividing Pythagoras's equation by the other two leg squares (Adj² and Opp²) creates the second and third fundamental identities.",
+        "ta": "பிதாகரஸ் தேற்றத்தை மற்ற இரு பக்க வர்க்கங்களான OM² மற்றும் MP²-ஆல் வகுக்கும்போது 1 + tan²θ = sec²θ மற்றும் 1 + cot²θ = cosec²θ கிடைக்கின்றன."
+      },
+      "rules": [
+        "\\begin{aligned}&1+\\tan^2\\theta=\\sec^2\\theta\\\\&\\quad\\iff \\sec^2\\theta-\\tan^2\\theta=1\\\\&1+\\cot^2\\theta=\\operatorname{cosec}^2\\theta\\\\&\\quad\\iff \\operatorname{cosec}^2\\theta-\\cot^2\\theta=1\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Every ratio used must be defined. Never cancel a factor that can be zero without checking that case.",
+        "ta": "பயன்படுத்தும் எல்லா விகிதங்களும் வரையறுக்கப்பட்டிருக்க வேண்டும். பூச்சியமாகக்கூடிய காரணியை நீக்குமுன் அந்நிலையைத் தனியே சோதிக்கவும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 10,
+        "stem": {
+          "en": "«\\tan A=3»  Find «\\sec^2 A».",
+          "ta": "«\\tan A=3»  «\\sec^2 A» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«\\sec^2A=1+\\tan^2A»",
+          "ta": "«\\sec^2A=1+\\tan^2A»"
+        },
+        "solution": {
+          "en": "«1+3^2=10»",
+          "ta": "«1+3^2=10»"
+        },
+        "trap": 9,
+        "feedback": {
+          "en": "That is the square of the tangent. The secant identity includes one more unit.",
+          "ta": "இது டேன்ஜென்டின் வர்க்கம். சீகன்ட் முற்றொருமையில் மேலும் ஓர் அலகு சேரும்."
+        }
+      },
+      "entries": [
+        "g10-ch6-identity-sec-cosec-r1"
+      ]
+    },
+    {
+      "id": "g10-ch6-proving-identities",
+      "route": "?class=10&chapter=g10-ch6&section=concepts&concept=6",
+      "title": {
+        "en": "Toolkit for proving trigonometric identities",
+        "ta": "முக்கோணவியல் முற்றொருமைகளை நிரூபிப்பதற்கான வழிமுறைகள்"
+      },
+      "section": "6.2",
+      "source": "site/data/g10-ch6-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "To prove LHS = RHS, transform only the more complex side step by step—switching to sin/cos, factoring powers, or multiplying by a conjugate—until it matches the target side.",
+        "ta": "இடது பக்கம் = வலது பக்கம் என நிரூபிக்க, சிக்கலான பக்கத்தை மட்டும் sin/cos மாற்றம், காரணிப்படுத்தல் அல்லது இணை எண்ணால் பெருக்கி எளிய பக்கத்திற்குச் சமமாக்கவும்."
+      },
+      "rules": [
+        "\\begin{aligned}&\\dfrac{\\cos\\theta}{1+\\sin\\theta}=\\dfrac{\\cos\\theta(1-\\sin\\theta)}{1-\\sin^2\\theta}\\\\&=\\dfrac{\\cos\\theta(1-\\sin\\theta)}{\\cos^2\\theta}=\\sec\\theta-\\tan\\theta\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Every ratio used must be defined. Never cancel a factor that can be zero without checking that case.",
+        "ta": "பயன்படுத்தும் எல்லா விகிதங்களும் வரையறுக்கப்பட்டிருக்க வேண்டும். பூச்சியமாகக்கூடிய காரணியை நீக்குமுன் அந்நிலையைத் தனியே சோதிக்கவும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 1,
+        "stem": {
+          "en": "«\\sin A\\cos A\\ne0»  Find «\\tan A\\cot A».",
+          "ta": "«\\sin A\\cos A\\ne0»  «\\tan A\\cot A» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«\\cot A=\\frac1{\\tan A}»",
+          "ta": "«\\cot A=\\frac1{\\tan A}»"
+        },
+        "solution": {
+          "en": "«\\frac{\\tan A}{\\tan A}=1»",
+          "ta": "«\\frac{\\tan A}{\\tan A}=1»"
+        }
+      },
+      "entries": [
+        "g10-ch6-proving-identities-r1"
+      ]
+    },
+    {
+      "id": "g10-ch6-angle-elevation",
+      "route": "?class=10&chapter=g10-ch6&section=concepts&concept=7",
+      "title": {
+        "en": "Line of sight, clinometer and angle of elevation",
+        "ta": "பார்வைக்கோடு, சாய்வுமானி மற்றும் ஏற்றக்கோணம்"
+      },
+      "section": "6.3.1",
+      "source": "site/data/g10-ch6-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "The line of sight makes the elevation angle θ with the horizontal. Let H be the target height above ground, e the observer’s eye height and d the horizontal distance. At a fixed height, moving closer increases θ.",
+        "ta": "பார்வைக்கோட்டிற்கும் கிடைநிலைக் கோட்டிற்கும் இடையே உள்ள ஏற்றக்கோணம் θ. தரையிலிருந்து பொருளின் உயரம் H, கண் மட்ட உயரம் e, கிடைமட்டத் தொலைவு d. உயரம் மாறாதபோது அருகே சென்றால் θ அதிகரிக்கும்."
+      },
+      "rules": [
+        "\\tan\\theta=\\dfrac{H-e}{d}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 20,
+        "stem": {
+          "en": "From level ground 20 m from a tower, the elevation to its top is 45°. Find the height in metres.",
+          "ta": "சமதரையில் கோபுரத்திலிருந்து 20 மீ தொலைவில் உச்சியின் ஏற்றக்கோணம் 45°. உயரம் எத்தனை மீட்டர்?"
+        },
+        "clue": {
+          "en": "«\\frac h{20}=\\tan45^\\circ»",
+          "ta": "«\\frac h{20}=\\tan45^\\circ»"
+        },
+        "solution": {
+          "en": "«h=20\\cdot1=20»",
+          "ta": "«h=20\\cdot1=20»"
+        }
+      },
+      "entries": [
+        "g10-ch6-angle-elevation-r1"
+      ]
+    },
+    {
+      "id": "g10-ch6-angle-depression",
+      "route": "?class=10&chapter=g10-ch6&section=concepts&concept=8",
+      "title": {
+        "en": "Angle of depression and alternate interior angle equality",
+        "ta": "இறக்கக்கோணம் மற்றும் ஒன்றுவிட்ட உள்கோணங்களின் சமத்துவம்"
+      },
+      "section": "6.3.2",
+      "source": "site/data/g10-ch6-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Looking downward from an elevated point creates the angle of depression below the top horizontal—which equals the ground-level angle of elevation inside your right triangle by alternate interior angles.",
+        "ta": "உயரமான இடத்திலிருந்து கீழே பார்க்கும்போது மேல் கிடைநிலைக் கோட்டுடன் அமையும் இறக்கக்கோணம், ஒன்றுவிட்ட உள்கோண விதியால் கீழே முக்கோணத்திற்குள் உள்ள ஏற்றக்கோணத்திற்குச் சமம்."
+      },
+      "rules": [
+        "\\begin{aligned}&CX\\parallel AB\\;(\\text{both horizontal})\\\\&\\implies\\angle XCA=\\angle CAB=\\theta\\\\&\\tan\\theta=\\dfrac{\\text{Height}}{\\text{Horizontal distance}}\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 32,
+        "stem": {
+          "en": "A lookout sees a boat at a depression of 32°. Find the angle of elevation in degrees from the boat.",
+          "ta": "கண்காணிப்பிடத்திலிருந்து படகின் இறக்கக்கோணம் 32°. படகிலிருந்து ஏற்றக்கோணம் எத்தனை பாகை?"
+        },
+        "clue": {
+          "en": "«l_1\\parallel l_2»",
+          "ta": "«l_1\\parallel l_2»"
+        },
+        "solution": {
+          "en": "«\\theta_{\\rm up}=\\theta_{\\rm down}=32^\\circ»",
+          "ta": "«\\theta_{\\rm up}=\\theta_{\\rm down}=32^\\circ»"
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}&CX\\parallel AB\\;(\\text{ இரண்டும் கிடைமட்டம் })\\\\&\\implies\\angle XCA=\\angle CAB=\\theta\\\\&\\tan\\theta=\\dfrac{\\text{ உயரம் }}{\\text{ கிடைமட்டத் தொலைவு }}\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch6-angle-depression-r1"
+      ]
+    },
+    {
+      "id": "g10-ch6-combined-elevation-depression",
+      "route": "?class=10&chapter=g10-ch6&section=concepts&concept=9",
+      "title": {
+        "en": "Two-triangle heights and combined elevation & depression",
+        "ta": "இரு செங்கோண முக்கோணங்கள் — ஏற்றமும் இறக்கமும் இணைந்த கணக்குகள்"
+      },
+      "section": "6.3.3",
+      "source": "site/data/g10-ch6-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "When a problem views both the top and foot of an object—or views two positions from one tower—two right triangles share a common horizontal (or vertical) leg that links both equations.",
+        "ta": "ஒரு பொருளின் உச்சியையும் அடியையும் (அல்லது இரு பொருள்களை) பார்க்கும்போது உருவாகும் இரு செங்கோண முக்கோணங்களை அவற்றின் பொதுவான கிடைமட்ட அல்லது செங்குத்துப் பக்கம் இணைக்கிறது."
+      },
+      "rules": [
+        "\\begin{aligned}&x=h\\cot\\beta\\quad(\\text{depression }\\beta\\text{ to base})\\\\&H_{\\text{total}}=h+x\\tan\\alpha=h\\left(1+\\dfrac{\\tan\\alpha}{\\tan\\beta}\\right)\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 24,
+        "stem": {
+          "en": "From 12 m up one tower, a second tower’s foot and top are seen at depression and elevation 45° each. On level ground find its height in metres.",
+          "ta": "12 மீ உயரத்திலிருந்து மற்றொரு கோபுரத்தின் அடி மற்றும் உச்சியின் இறக்க, ஏற்றக் கோணங்கள் தலா 45°. சமதரையில் அதன் உயரம் எத்தனை மீட்டர்?"
+        },
+        "clue": {
+          "en": "«d=12\\cot45^\\circ»",
+          "ta": "«d=12\\cot45^\\circ»"
+        },
+        "solution": {
+          "en": "«H=12+12\\tan45^\\circ=24»",
+          "ta": "«H=12+12\\tan45^\\circ=24»"
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}&x=h\\cot\\beta\\quad(\\text{ இறக்கக் கோணம் }\\beta\\text{ அடிக்கு })\\\\&H_{\\text{ மொத்தம் }}=h+x\\tan\\alpha=h\\left(1+\\dfrac{\\tan\\alpha}{\\tan\\beta}\\right)\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch6-combined-elevation-depression-r1"
+      ]
+    }
+  ]
+}

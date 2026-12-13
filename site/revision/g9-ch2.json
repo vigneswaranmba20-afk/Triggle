@@ -1,0 +1,369 @@
+{
+  "grade": 9,
+  "chapter": 2,
+  "title": {
+    "en": "Real Numbers",
+    "ta": "மெய்யெண்கள்"
+  },
+  "topics": [
+    {
+      "id": "real1",
+      "route": "?class=9&chapter=g9-ch2&section=concepts&concept=0",
+      "title": {
+        "en": "Rational numbers and number-line density",
+        "ta": "விகிதமுறு எண்களும் எண்கோட்டில் அடர்த்தியும்"
+      },
+      "section": "2.1–2.2",
+      "source": "site/data/real-numbers/g9-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Between any two unequal rational numbers there are infinitely many rational numbers.",
+        "ta": "இரு வெவ்வேறு விகிதமுறு எண்களுக்கிடையே எண்ணற்ற விகிதமுறு எண்கள் உள்ளன."
+      },
+      "rules": [
+        "a<\\frac{a+b}2<b\\quad(a,b\\in\\mathbb Q,\\ a<b)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 7,
+        "trap": 14,
+        "stem": {
+          "en": "A marker sits halfway from −3 to 17. Where is it?",
+          "ta": "−3 இலிருந்து 17 வரை உள்ள இடைவெளியின் நடுவில் எந்த எண் உள்ளது?"
+        },
+        "hint": {
+          "en": "The gaps on either side must match.",
+          "ta": "இருபுறத் தொலைவுகளும் சமம்."
+        },
+        "clue": {
+          "en": "The full distance is 20. Start at −3.",
+          "ta": "மொத்தத் தொலைவு 20. −3 இலிருந்து தொடங்குக."
+        },
+        "feedback": {
+          "en": "14 is the sum of the endpoints. The midpoint needs their average.",
+          "ta": "14 என்பது முனைகளின் கூடுதல். சராசரி தேவை."
+        },
+        "solution": {
+          "en": "Move 10 units right from −3 to reach 7. Both gaps are 10.",
+          "ta": "−3 இலிருந்து வலப்புறமாக 10 அலகு நகர்ந்தால் 7. இருபுறமும் தொலைவு 10."
+        }
+      },
+      "entries": [
+        "real1-r1"
+      ]
+    },
+    {
+      "id": "real2",
+      "route": "?class=9&chapter=g9-ch2&section=concepts&concept=1",
+      "title": {
+        "en": "Irrational numbers and decimal expansions",
+        "ta": "விகிதமுறா எண்களும் தசம விரிவுகளும்"
+      },
+      "section": "2.3",
+      "source": "site/data/real-numbers/g9-ch2-concepts.js",
+      "type": "definition",
+      "intro": {
+        "en": "Terminating or recurring decimals are rational; nonterminating, nonrecurring decimals are irrational.",
+        "ta": "முடிவுறும் அல்லது மீளும் தசமங்கள் விகிதமுறு; முடிவுறாமலும் மீளாமலும் உள்ளவை விகிதமுறா."
+      },
+      "rules": [
+        "\\gcd(p,q)=1,\\quad q=2^m5^n,\\quad m,n\\in\\mathbb Z_{\\ge0}"
+      ],
+      "conditions": {
+        "en": "For a fraction in lowest terms with positive denominator q, precisely these denominators give terminating decimals.",
+        "ta": "முழுவதும் சுருக்கிய பின்னத்தில் மிகை பகுதி q இவ்வடிவில் இருந்தால் மட்டுமே தசமம் முடிவுறும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 3,
+        "stem": {
+          "en": "How many decimal places are needed to write one eighth exactly?",
+          "ta": "எட்டில் ஒரு பங்கைத் துல்லியமாக எழுத எத்தனை தசம இடங்கள் வேண்டும்?"
+        },
+        "clue": {
+          "en": "«8=2^3»",
+          "ta": "«8=2^3»"
+        },
+        "solution": {
+          "en": "«\\frac18=\\frac{125}{1000}=0.125\\implies 3»",
+          "ta": "«\\frac18=\\frac{125}{1000}=0.125\\implies 3»"
+        },
+        "trap": 8,
+        "feedback": {
+          "en": "The denominator counts parts. Count digits after the decimal point instead.",
+          "ta": "பகுதி சம பங்குகளைக் குறிக்கிறது. தசமப் புள்ளிக்குப் பின் உள்ள இலக்கங்களை எண்ணுக."
+        }
+      },
+      "entries": [
+        "real2-r1"
+      ]
+    },
+    {
+      "id": "real3",
+      "route": "?class=9&chapter=g9-ch2&section=concepts&concept=2",
+      "title": {
+        "en": "Real-number line and successive magnification",
+        "ta": "மெய்யெண் கோடும் தொடர்ச்சியான பெரிதாக்கலும்"
+      },
+      "section": "2.4",
+      "source": "site/data/real-numbers/g9-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Every real number has a place on the line, and successive decimal refinement locates it.",
+        "ta": "ஒவ்வொரு மெய்யெண்ணுக்கும் எண்கோட்டில் இடம் உண்டு; தசம இடங்களைப் பெரிதாக்கி அதைக் குறிக்கலாம்."
+      },
+      "rules": [
+        "10^{-k}\\div10=10^{-(k+1)}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 7,
+        "stem": {
+          "en": "From 2.31, how many steps of 0.001 reach 2.317?",
+          "ta": "2.31 இலிருந்து 2.317 ஐ அடைய 0.001 அளவுள்ள எத்தனை படிகள் தேவை?"
+        },
+        "clue": {
+          "en": "«2.310+0.001n=2.317»",
+          "ta": "«2.310+0.001n=2.317»"
+        },
+        "solution": {
+          "en": "«n=\\frac{0.007}{0.001}=7»",
+          "ta": "«n=\\frac{0.007}{0.001}=7»"
+        }
+      },
+      "entries": [
+        "real3-r1"
+      ]
+    },
+    {
+      "id": "real4",
+      "route": "?class=9&chapter=g9-ch2&section=concepts&concept=3",
+      "title": {
+        "en": "Radicals and fractional indices",
+        "ta": "மூலக்குறியீடுகளும் பின்ன அடுக்குகளும்"
+      },
+      "section": "2.5",
+      "source": "site/data/real-numbers/g9-ch2-concepts.js",
+      "type": "rule",
+      "intro": {
+        "en": "Taking an nth root corresponds to exponent [[1|n]], and reciprocal powers use negative exponents.",
+        "ta": "n-ஆம் மூலத்தை எடுப்பது [[1|n]] அடுக்கிற்கு சமம்; தலைகீழ் எண்களுக்கு எதிர்மறை அடுக்குகள் பயன்படும்."
+      },
+      "rules": [
+        "a^{m/n}=(\\sqrt[n]a)^m,\\quad a>0,\\ n\\in\\mathbb N^+",
+        "a^{-k}=\\frac1{a^k},\\quad a\\ne0,\\ k\\in\\mathbb Z"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "indices",
+          "type": "rule",
+          "title": {
+            "en": "Laws of indices",
+            "ta": "அடுக்குகளின் விதிகள்"
+          },
+          "tex": "\\begin{aligned}a^ma^n&=a^{m+n}\\\\a^m/a^n&=a^{m-n}\\\\(a^m)^n&=a^{mn}\\end{aligned}",
+          "text": {
+            "en": "These hold for positive bases and rational exponents.",
+            "ta": "மிகை அடிமானம் மற்றும் விகிதமுறு அடுக்குகளுக்கு இவை பொருந்தும்."
+          }
+        }
+      ],
+      "application": {
+        "answer": 4,
+        "stem": {
+          "en": "A cube has volume 64 cm³. Find its edge in cm.",
+          "ta": "கனசதுரத்தின் கனஅளவு 64 கன செமீ. விளிம்பு எத்தனை செமீ?"
+        },
+        "clue": {
+          "en": "«s^3=64»",
+          "ta": "«s^3=64»"
+        },
+        "solution": {
+          "en": "«s=\\sqrt[3]{64}=4»",
+          "ta": "«s=\\sqrt[3]{64}=4»"
+        }
+      },
+      "entries": [
+        "real4-r1",
+        "real4-r2"
+      ]
+    },
+    {
+      "id": "real5",
+      "route": "?class=9&chapter=g9-ch2&section=concepts&concept=4",
+      "title": {
+        "en": "Surds and their operations",
+        "ta": "முறுடுகளும் அவற்றின் செயல்களும்"
+      },
+      "section": "2.6",
+      "source": "site/data/real-numbers/g9-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Surds are irrational roots of rational quantities; combine like radical terms only after simplifying.",
+        "ta": "முறுடுகள் விகிதமுறு எண்களின் விகிதமுறா மூலங்கள்; ஒரே முறுடுகளை மட்டும் கெழுக்களால் சேர்க்கவும்."
+      },
+      "rules": [
+        "a\\sqrt m+b\\sqrt m=(a+b)\\sqrt m,\\quad m\\ge0"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 5,
+        "stem": {
+          "en": "Two lengths are «\\sqrt8» and «\\sqrt{18}». Find the coefficient of «\\sqrt2» in their sum.",
+          "ta": "«\\sqrt8», «\\sqrt{18}» ஆகிய நீளங்களின் கூடுதலில் «\\sqrt2» இன் கெழு என்ன?"
+        },
+        "clue": {
+          "en": "«8=4\\cdot2,\\quad18=9\\cdot2»",
+          "ta": "«8=4\\cdot2,\\quad18=9\\cdot2»"
+        },
+        "solution": {
+          "en": "«2\\sqrt2+3\\sqrt2=5\\sqrt2»",
+          "ta": "«2\\sqrt2+3\\sqrt2=5\\sqrt2»"
+        }
+      },
+      "entries": [
+        "real5-r1"
+      ]
+    },
+    {
+      "id": "real6",
+      "route": "?class=9&chapter=g9-ch2&section=concepts&concept=5",
+      "title": {
+        "en": "Rationalisation and conjugates",
+        "ta": "விகிதப்படுத்துதலும் இணை முறுடுகளும்"
+      },
+      "section": "2.7",
+      "source": "site/data/real-numbers/g9-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Rationalising means removing the square root from the bottom of a fraction. Multiply the top and bottom by the same nonzero factor.",
+        "ta": "விகிதப்படுத்துதல் என்பது பின்னத்தின் கீழ்ப்பகுதியில் உள்ள வர்க்கமூலத்தை நீக்குதல். தொகுதியையும் பகுதியையும் ஒரே பூச்சியமற்ற காரணியால் பெருக்க வேண்டும்."
+      },
+      "rules": [
+        "\\frac1{a+\\sqrt b}=\\frac{a-\\sqrt b}{a^2-b},\\quad b\\ge0,\\ a^2\\ne b"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 7,
+        "stem": {
+          "en": "A rectangle has lengths «3+\\sqrt2» and «3-\\sqrt2». Find its area.",
+          "ta": "செவ்வகப் பக்கங்கள் «3+\\sqrt2», «3-\\sqrt2». பரப்பளவு என்ன?"
+        },
+        "clue": {
+          "en": "«(a+b)(a-b)=a^2-b^2»",
+          "ta": "«(a+b)(a-b)=a^2-b^2»"
+        },
+        "solution": {
+          "en": "«3^2-(\\sqrt2)^2=9-2=7»",
+          "ta": "«3^2-(\\sqrt2)^2=9-2=7»"
+        },
+        "trap": 11,
+        "feedback": {
+          "en": "The cross terms cancel and the product of the two radical terms is negative.",
+          "ta": "குறுக்குப் பெருக்கற்பலன்கள் நீங்கும். இரு மூலச் சொற்களின் பெருக்கற்பலன் குறை எண்."
+        }
+      },
+      "entries": [
+        "real6-r1"
+      ]
+    },
+    {
+      "id": "real7",
+      "route": "?class=9&chapter=g9-ch2&section=concepts&concept=6",
+      "title": {
+        "en": "Scientific notation",
+        "ta": "அறிவியல் குறியீடு"
+      },
+      "section": "2.8",
+      "source": "site/data/real-numbers/g9-ch2-concepts.js",
+      "type": "rule",
+      "intro": {
+        "en": "Scientific notation writes nonzero values as a×10ⁿ where 1≤|a|<10.",
+        "ta": "பூச்சியமற்ற எண்ணை 1≤|a|<10 ஆகுமாறு a×10ⁿ வடிவில் எழுதுவதே அறிவியல் குறியீடு."
+      },
+      "rules": [
+        "x=a\\,10^n,\\quad 1\\le|a|<10,\\ n\\in\\mathbb Z"
+      ],
+      "conditions": {
+        "en": "For nonzero numbers, move the decimal point until only one nonzero digit lies to its left.",
+        "ta": "பூச்சியமற்ற எண்ணுக்கு, இடப்புறம் ஒரே ஒரு பூச்சியமற்ற இலக்கம் இருக்குமாறு தசமப் புள்ளியை நகர்த்துக."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": -5,
+        "stem": {
+          "en": "Find the power of ten in scientific notation for 0.000032 m.",
+          "ta": "0.000032 மீ இன் அறிவியல் குறியீட்டில் 10 இன் அடுக்கு என்ன?"
+        },
+        "clue": {
+          "en": "«3.2\\times10^n»",
+          "ta": "«3.2\\times10^n»"
+        },
+        "solution": {
+          "en": "«3.2\\times10^{-5}=0.000032»",
+          "ta": "«3.2\\times10^{-5}=0.000032»"
+        },
+        "trap": 5,
+        "feedback": {
+          "en": "For a number between 0 and 1 the exponent in scientific notation is negative.",
+          "ta": "0 க்கும் 1 க்கும் இடையிலுள்ள எண்ணின் அறிவியல் குறியீட்டில் அடுக்கு குறை எண்."
+        }
+      },
+      "entries": [
+        "real7-r1"
+      ]
+    },
+    {
+      "id": "real8",
+      "route": "?class=9&chapter=g9-ch2&section=concepts&concept=7",
+      "title": {
+        "en": "Chapter review: exactness and common errors",
+        "ta": "அத்தியாய மீள்பார்வை: துல்லியமும் பொதுப் பிழைகளும்"
+      },
+      "section": "2.1–2.8",
+      "source": "site/data/real-numbers/g9-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Do not confuse approximations with exact irrational values, or the principal root with both algebraic roots.",
+        "ta": "தோராய மதிப்பைச் சரியான விகிதமுறா மதிப்பாகக் கொள்ளக்கூடாது; முக்கிய வர்க்கமூலத்தையும் இரு தீர்வுகளையும் குழப்பக்கூடாது."
+      },
+      "rules": [
+        "\\sqrt{a^2}=|a|\\quad(a\\in\\mathbb R)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 6,
+        "stem": {
+          "en": "A coordinate changes by −6. Find the distance travelled along the axis without reversing.",
+          "ta": "திசை மாறாமல் அச்சில் நகரும்போது ஆயம் −6 அளவு மாறுகிறது. தொலைவு என்ன?"
+        },
+        "clue": {
+          "en": "«d=\\sqrt{(\\Delta x)^2}»",
+          "ta": "«d=\\sqrt{(\\Delta x)^2}»"
+        },
+        "solution": {
+          "en": "«\\sqrt{(-6)^2}=|-6|=6»",
+          "ta": "«\\sqrt{(-6)^2}=|-6|=6»"
+        }
+      },
+      "entries": [
+        "real8-r1"
+      ]
+    }
+  ]
+}

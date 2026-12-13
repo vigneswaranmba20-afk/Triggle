@@ -1,0 +1,339 @@
+{
+  "grade": 12,
+  "chapter": 1,
+  "title": {
+    "en": "Applications of Matrices and Determinants",
+    "ta": "அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்"
+  },
+  "topics": [
+    {
+      "id": "lab-0",
+      "route": "#lab-0",
+      "title": {
+        "en": "Rows, columns and cofactors",
+        "ta": "நிரைகள், நிரல்கள், இணைக்காரணிகள்"
+      },
+      "source": "development/g12/web/labs.js",
+      "type": "formula",
+      "intro": {
+        "en": "Entry aᵢⱼ lies in row i and column j. Delete that row and column, then take the determinant of the remaining submatrix to get the minor Mᵢⱼ. Multiply it by (−1)ⁱ⁺ʲ to get the cofactor Cᵢⱼ.",
+        "ta": "உறுப்பு aᵢⱼ என்பது i-ஆம் நிரையிலும் j-ஆம் நிரலிலும் அமையும். அந்த நிரையையும் நிரலையும் நீக்கி, எஞ்சிய அணியின் அணிக்கோவையைக் கண்டால் சிற்றணிக்கோவை Mᵢⱼ கிடைக்கும். அதை (−1)ⁱ⁺ʲ-ஆல் பெருக்கினால் இணைக்காரணி Cᵢⱼ கிடைக்கும்."
+      },
+      "rules": [
+        "\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=ad-bc",
+        "\\begin{aligned}C_{ij} &= (-1)^{i+j} M_{ij}\\\\\\operatorname{adj}(A) &= [C_{ij}]^T\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "matrix",
+          "type": "definition",
+          "title": {
+            "en": "Matrix and order",
+            "ta": "அணியும் அதன் வரிசையும்"
+          },
+          "tex": "A=[a_{ij}]_{m\\times n},\\quad 1\\le i\\le m,\\ 1\\le j\\le n",
+          "text": {
+            "en": "A matrix arranges entries in a rectangle. Count rows first and columns second. A row of coefficients can represent one equation.",
+            "ta": "அணி என்பது உறுப்புகளின் செவ்வக அமைப்பு. முதலில் நிரைகளையும் அடுத்து நிரல்களையும் எண்ணுக. ஒரு நிரையில் ஒரு சமன்பாட்டின் கெழுக்களை எழுதலாம்."
+          }
+        }
+      ],
+      "entries": [
+        "lab-0-r1",
+        "lab-0-r2"
+      ]
+    },
+    {
+      "id": "lab-1",
+      "route": "#lab-1",
+      "title": {
+        "en": "Can an inverse undo a stretch?",
+        "ta": "நீட்சியை நேர்மாறு மீட்டெடுக்குமா?"
+      },
+      "source": "development/g12/web/labs.js",
+      "type": "formula",
+      "intro": {
+        "en": "Matrix A stretches the vertical coordinate by h. Its inverse A⁻¹ exists only when every output point can be traced back uniquely.",
+        "ta": "அணி A செங்குத்து ஆயத்தை h மடங்கு ஆக்குகிறது. ஒவ்வொரு வெளியீட்டுப் புள்ளியையும் தனித்து மீட்க முடிந்தால் மட்டுமே A⁻¹ இருக்கும்."
+      },
+      "rules": [
+        "A^{-1} = \\dfrac{1}{|A|}\\operatorname{adj}(A), \\qquad |A| \\neq 0",
+        "A=\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix},\\quad A^{-1}=\\dfrac1{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}\\quad(ad\\ne bc)"
+      ],
+      "conditions": {
+        "en": "A square matrix is singular exactly when its determinant is zero. It then has no inverse.",
+        "ta": "சதுர அணியின் அணிக்கோவை பூச்சியமெனில் மட்டுமே அது வழு அணி. அதற்கு நேர்மாறு இல்லை."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "adjugate",
+          "type": "theorem",
+          "title": {
+            "en": "Adjoint identity",
+            "ta": "சேர்ப்பு அணி முற்றொருமை"
+          },
+          "tex": "A\\operatorname{adj} A=(\\det A)I=\\operatorname{adj} A\\cdot A",
+          "text": {
+            "en": "For every square matrix, including a singular one. Only divide by a nonzero determinant.",
+            "ta": "தனிவழு அணி உட்பட எல்லாச் சதுர அணிகளுக்கும் பொருந்தும். அணிக்கோவை பூச்சியமில்லை எனில் மட்டுமே அதனால் வகுக்கவும்."
+          }
+        }
+      ],
+      "entries": [
+        "lab-1-r1",
+        "lab-1-r2"
+      ]
+    },
+    {
+      "id": "lab-2",
+      "route": "#lab-2",
+      "title": {
+        "en": "Order of multiplication",
+        "ta": "அணிப் பெருக்கலின் வரிசை"
+      },
+      "source": "development/g12/web/labs.js",
+      "type": "formula",
+      "intro": {
+        "en": "Multiplying two matrices pairs each row of the left matrix with each column of the right matrix, so swapping the factors changes the pairings.",
+        "ta": "இடது அணியின் நிரையையும் வலது அணியின் நிரலையும் பெருக்கி அணிப் பெருக்கல் செய்யப்படுகிறது; வரிசையை மாற்றினால் இணையும் உறுப்புகள் மாறும்."
+      },
+      "rules": [
+        "\\begin{aligned}AB &\\neq BA\\;(\\text{in general})\\\\(AB)^{-1} &= B^{-1}A^{-1}\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "For the inverse product law, A and B must be invertible square matrices of the same order.",
+        "ta": "நேர்மாறு விதிக்கு A, B ஒரே வரிசையுள்ள நேர்மாறு கொண்ட சதுர அணிகளாக இருக்க வேண்டும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "rulesTa": [
+        "\\begin{aligned}AB &\\neq BA\\;(\\text{ பொதுவாக })\\\\(AB)^{-1} &= B^{-1}A^{-1}\\end{aligned}"
+      ],
+      "entries": [
+        "lab-2-r1"
+      ]
+    },
+    {
+      "id": "lab-3",
+      "route": "#lab-3",
+      "title": {
+        "en": "Turn a point or its axes",
+        "ta": "புள்ளியைச் சுழற்றுவதா, அச்சுகளைச் சுழற்றுவதா?"
+      },
+      "source": "development/g12/web/labs.js",
+      "type": "formula",
+      "intro": {
+        "en": "Keeping the axes fixed while rotating P = (2, 0) counterclockwise by 90° gives (0, 2); keeping P fixed while rotating the axes by 90° gives (0, −2).",
+        "ta": "அச்சுகளை நிலையாக வைத்து P = (2, 0)-ஐ எதிர்க்கடிகாரத் திசையில் 90° சுழற்றினால் (0, 2) கிடைக்கும். புள்ளியை நிலையாக வைத்து அச்சுகளை அதே திசையில் 90° சுழற்றினால் புதிய ஆயம் (0, −2)."
+      },
+      "rules": [
+        "\\begin{aligned}R(\\theta) &= \\begin{bmatrix}\\cos\\theta & -\\sin\\theta\\\\\\sin\\theta & \\cos\\theta\\end{bmatrix}\\\\R(-\\theta) &= R(\\theta)^T\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "lab-3-r1"
+      ]
+    },
+    {
+      "id": "lab-4",
+      "route": "#lab-4",
+      "title": {
+        "en": "Encode and recover two letters",
+        "ta": "இரு எழுத்துகளைக் குறியாக்கி மீட்டல்"
+      },
+      "source": "development/g12/web/labs.js",
+      "type": "formula",
+      "intro": {
+        "en": "Map A = 1, …, Z = 26 and write each letter pair as a row matrix P. Multiply on the right by K to encode and by K⁻¹ to decode.",
+        "ta": "A = 1, …, Z = 26 என அமைத்து ஒவ்வொரு எழுத்துச் சோடியையும் நிரை அணி P ஆக எழுதுக. வலப்புறம் K ஆல் பெருக்கிக் குறியாக்கி, K⁻¹ ஆல் மீட்க."
+      },
+      "rules": [
+        "\\begin{aligned}C &= PK\\\\CK^{-1} &= P(KK^{-1}) = P\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "The key K must be invertible. Keep letter pairs as rows throughout.",
+        "ta": "குறியீட்டு அணி K க்கு நேர்மாறு வேண்டும். எழுத்துச் சோடிகளை நிரைகளாகவே வைத்திருக்கவும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "lab-4-r1"
+      ]
+    },
+    {
+      "id": "lab-5",
+      "route": "#lab-5",
+      "title": {
+        "en": "Elementary row operations",
+        "ta": "தொடக்கநிலை நிரைச் செயலிகள்"
+      },
+      "source": "development/g12/web/labs.js",
+      "type": "rule",
+      "intro": {
+        "en": "Three legal row moves reshape a matrix without losing information: swap two rows, multiply a row by a nonzero number, or add a multiple of another row.",
+        "ta": "தகவல் மாறாமல் அணியை எளிமையாக்க மூன்று செயலிகள் உள்ளன: இரு நிரைகளை இடமாற்றுதல், பூச்சியமற்ற எண்ணால் பெருக்குதல், மற்றொரு நிரையின் மடங்கைக் கூட்டுதல்."
+      },
+      "rules": [
+        "\\begin{aligned}&R_i \\leftrightarrow R_j\\;(i\\ne j)\\\\&R_i \\rightarrow kR_i\\;(k\\ne 0)\\\\&R_i \\rightarrow R_i + kR_j\\;(i\\ne j,\\;k\\ne0)\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "lab-5-r1"
+      ]
+    },
+    {
+      "id": "lab-6",
+      "route": "#lab-6",
+      "title": {
+        "en": "Count independent rows",
+        "ta": "சார்பற்ற நிரைகளை எண்ணுதல்"
+      },
+      "source": "development/g12/web/labs.js",
+      "type": "formula",
+      "intro": {
+        "en": "Reduce A to row-echelon form. Each nonzero row contributes one pivot (its first nonzero entry), and the pivot count is the rank ρ(A).",
+        "ta": "அணி A ஐ நிரை-படி வடிவிற்குச் சுருக்குக. ஒவ்வொரு பூச்சியமற்ற நிரையின் முதல் பூச்சியமற்ற உறுப்பே முதன்மை உறுப்பு; அவற்றின் எண்ணிக்கை தரம் ρ(A)."
+      },
+      "rules": [
+        "\\rho(A) = \\text{number of nonzero rows in row-echelon form}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "rulesTa": [
+        "\\rho(A) = \\text{ படிக்கட்டு வடிவில் பூச்சியமற்ற நிரைகளின் எண்ணிக்கை }"
+      ],
+      "entries": [
+        "lab-6-r1"
+      ]
+    },
+    {
+      "id": "lab-7",
+      "route": "#lab-7",
+      "title": {
+        "en": "One, none or infinitely many?",
+        "ta": "ஒரு தீர்வா, தீர்வில்லையா, எண்ணற்ற தீர்வுகளா?"
+      },
+      "source": "development/g12/web/labs.js",
+      "type": "rule",
+      "intro": {
+        "en": "Compare the coefficient rank ρ(A) with the augmented rank ρ([A | B]) to classify every linear system immediately.",
+        "ta": "குணக அணியின் தரம் ρ(A) மற்றும் விரிவுபடுத்தப்பட்ட அணியின் தரம் ρ([A | B]) ஆகியவற்றை ஒப்பிட்டு தீர்வின் வகையை அறியலாம்."
+      },
+      "rules": [
+        "\\begin{aligned}\\rho(A) = \\rho([A \\mid B]) &= n \\Rightarrow \\text{unique}\\\\\\rho(A) = \\rho([A \\mid B]) &< n \\Rightarrow \\text{infinite}\\\\\\rho(A)&<\\rho([A\\mid B])\\Rightarrow\\text{no solution}\\end{aligned}",
+        "AX=B,\\quad |A|\\ne0\\implies x_i=\\frac{|A_i|}{|A|}"
+      ],
+      "conditions": {
+        "en": "n counts unknowns. For Cramer’s rule A is square and Aᵢ replaces column i by B.",
+        "ta": "n என்பது தெரியாத மாறிகளின் எண்ணிக்கை. கிராமர் விதியில் A சதுர அணி. i ஆம் நிரலுக்குப் பதில் B ஐ அமைத்தால் Aᵢ கிடைக்கும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "homogeneous-system",
+          "type": "theorem",
+          "title": {
+            "en": "Homogeneous linear systems",
+            "ta": "ஒருபடித்தான நேரியச் சமன்பாட்டுத் தொகுப்பு"
+          },
+          "tex": "AX=0,\\quad \\rho(A)<n\\iff\\exists X\\ne0:\\ AX=0",
+          "text": {
+            "en": "For n unknowns over the reals, zero always solves the system. A free variable gives infinitely many solutions.",
+            "ta": "n மெய் மாறிகளுக்கு பூச்சியத் தீர்வு எப்போதும் உண்டு. கட்டற்ற மாறி இருந்தால் முடிவிலாத் தீர்வுகள் உண்டு."
+          }
+        }
+      ],
+      "rulesTa": [
+        "\\begin{aligned}\\rho(A) = \\rho([A \\mid B]) &= n \\Rightarrow \\text{ ஒரே தீர்வு }\\\\\\rho(A) = \\rho([A \\mid B]) &< n \\Rightarrow \\text{ முடிவிலாத் தீர்வுகள் }\\\\\\rho(A)&<\\rho([A\\mid B])\\Rightarrow\\text{ தீர்வு இல்லை }\\end{aligned}",
+        "AX=B,\\quad |A|\\ne0\\implies x_i=\\frac{|A_i|}{|A|}"
+      ],
+      "entries": [
+        "lab-7-r1",
+        "lab-7-r2"
+      ]
+    },
+    {
+      "id": "lab-8",
+      "route": "#lab-8",
+      "title": {
+        "en": "When a parameter changes the rank",
+        "ta": "அளபுரு மாறும்போது தரம்"
+      },
+      "source": "development/g12/web/labs.js",
+      "type": "formula",
+      "intro": {
+        "en": "In Exercise 1.6 Q3 the first two nonzero rows give two independent pivots. The last row (λ − 5)z = μ − 9 determines whether the system gains a third pivot or has a contradiction.",
+        "ta": "பயிற்சி 1.6 வினா 3-இல் முதல் இரு பூச்சியமற்ற நிரைகள் இரு சார்பற்ற முதன்மை உறுப்புகளைத் தருகின்றன. இறுதி நிரை (λ − 5)z = μ − 9 மூன்றாம் முதன்மை உறுப்பு கிடைக்குமா, முரண்பாடு தோன்றுமா என்பதைத் தீர்மானிக்கிறது."
+      },
+      "rules": [
+        "(\\lambda - 5)z = \\mu - 9"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "lab-8-r1"
+      ]
+    },
+    {
+      "id": "lab-9",
+      "route": "#lab-9",
+      "title": {
+        "en": "Read matrix notation",
+        "ta": "அணிக் குறியீடுகளைப் படித்தல்"
+      },
+      "source": "development/g12/web/labs.js",
+      "type": "formula",
+      "intro": {
+        "en": "Matrix symbols compress entire operations into short notation. Inspecting each symbol on the same matrix A makes their differences unmistakable.",
+        "ta": "அணிக் குறியீடுகள் முழுச் செயல்முறைகளையும் சுருக்கமாகக் காட்டுகின்றன. ஒரே அணி A இல் ஒவ்வொரு குறியீட்டையும் ஒப்பிட்டுப் பார்த்தால் வேறுபாடு தெளிவாகும்."
+      },
+      "rules": [
+        "\\begin{aligned}&A^T, \\quad |A|, \\quad \\operatorname{adj} A\\\\&I_2, \\quad A^{-1} = \\dfrac{1}{|A|}\\operatorname{adj} A\\\\&\\quad |A|\\ne0\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "lab-9-r1"
+      ]
+    },
+    {
+      "id": "g12-ch1-determinant-area",
+      "route": "#concept/g12-ch1-determinant-area",
+      "title": {
+        "en": "A determinant measures signed area",
+        "ta": "அணிக்கோவை குறியுடனான பரப்பளவை அளக்கிறது"
+      },
+      "section": "1.2",
+      "source": "development/g12/infinity/algebra.py",
+      "type": "formula",
+      "intro": {
+        "en": "The two columns of a planar matrix tell you where the two unit directions land. Together they form the sides of the transformed unit square, whose area is S.",
+        "ta": "தள அணியின் இரண்டு நிரல்களும் அலகுத் திசை வெக்டர்கள் எங்கு செல்கின்றன என்பதைக் காட்டுகின்றன. அவையே உருமாறிய அலகுச் சதுரத்தின் பக்கங்கள். அதன் பரப்பு S."
+      },
+      "rules": [
+        "A=\\begin{bmatrix}a&\\tfrac{1}{2}\\\\0&2\\end{bmatrix}",
+        "\\det A=2a,\\quad S=|2a|"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch1-determinant-area-r1",
+        "g12-ch1-determinant-area-r2"
+      ]
+    }
+  ]
+}

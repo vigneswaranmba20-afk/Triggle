@@ -1,0 +1,142 @@
+{
+  "grade": 12,
+  "chapter": 11,
+  "title": {
+    "en": "Probability Distributions",
+    "ta": "நிகழ்தகவு பரவல்கள்"
+  },
+  "topics": [
+    {
+      "id": "g12-ch11-random-variables-and-mass",
+      "route": "#concept/g12-ch11-random-variables-and-mass",
+      "title": {
+        "en": "Turn outcomes into a mass function",
+        "ta": "விளைவுகளை நிகழ்தகவு நிறைச் சார்பாக மாற்றுதல்"
+      },
+      "section": "11.2, 11.3",
+      "source": "development/g12/infinity/probability.py",
+      "type": "formula",
+      "intro": {
+        "en": "A random variable assigns a number to each outcome. To find the probability of a number, group all the outcomes that give that number and add their probabilities.",
+        "ta": "சமவாய்ப்பு மாறி ஒவ்வொரு விளைவுக்கும் ஓர் எண்ணை ஒதுக்குகிறது. ஓர் எண்ணின் நிகழ்தகவை அறிய அந்த எண்ணைத் தரும் எல்லா விளைவுகளின் நிகழ்தகவுகளையும் கூட்டுக."
+      },
+      "rules": [
+        "p(x)=P(X=x),\\quad p(x)\\ge 0,\\quad \\sum_x p(x)=1",
+        "F(t)=P(X\\le t)=\\sum_{x\\le t}p(x)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch11-random-variables-and-mass-r1",
+        "g12-ch11-random-variables-and-mass-r2"
+      ]
+    },
+    {
+      "id": "g12-ch11-density-and-cumulative-probability",
+      "route": "#concept/g12-ch11-density-and-cumulative-probability",
+      "title": {
+        "en": "Density, piecewise CDF conversion and interval probability",
+        "ta": "அடர்த்தி, துண்டுவாரித் திரள் பரவல் மாற்றம், இடைவெளி நிகழ்தகவு"
+      },
+      "section": "11.4",
+      "source": "development/g12/infinity/probability.py",
+      "type": "formula",
+      "intro": {
+        "en": "A probability density spreads total area 1 over intervals. Integrating piecewise from −∞ to x turns a PDF into a continuous CDF, and differentiating each smooth piece recovers the PDF.",
+        "ta": "நிகழ்தகவு அடர்த்தி மொத்தப் பரப்பு 1-ஐ இடைவெளிகளில் பரப்புகிறது. −∞ முதல் x வரை துண்டுவாரியாகத் தொகையிட்டால் அடர்த்திச் சார்பு தொடர்ச்சியான திரள் பரவல் சார்பாக மாறும்; ஒவ்வொரு துண்டையும் வகையிட்டால் மீண்டும் அடர்த்திச் சார்பு கிடைக்கும்."
+      },
+      "rules": [
+        "f(x)\\ge 0,\\qquad \\int_{-\\infty}^{\\infty}f(x)\\,dx=1",
+        "P(a<X\\le b)=F(b)-F(a)",
+        "F(x)=\\int_{-\\infty}^x f(t)\\,dt,\\qquad f(x)=F'(x)"
+      ],
+      "conditions": {
+        "en": "The density equals the derivative of the cumulative distribution at continuity points of the density.",
+        "ta": "அடர்த்திச் சார்பு தொடர்ச்சியாக உள்ள புள்ளிகளில் பரவல் சார்பின் வகைக்கெழு அடர்த்திக்குச் சமம்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch11-density-and-cumulative-probability-r1",
+        "g12-ch11-density-and-cumulative-probability-r2",
+        "g12-ch11-density-and-cumulative-probability-r3"
+      ]
+    },
+    {
+      "id": "g12-ch11-expectation-and-variance",
+      "route": "#concept/g12-ch11-expectation-and-variance",
+      "title": {
+        "en": "Weighted centre and spread",
+        "ta": "எடையிட்ட மையமும் சிதறலும்"
+      },
+      "section": "11.5",
+      "source": "development/g12/infinity/probability.py",
+      "type": "formula",
+      "intro": {
+        "en": "Expectation is the probability-weighted centre. Variance measures the average squared distance from that centre. Standard deviation puts the spread back into the original units.",
+        "ta": "எதிர்பார்ப்பு என்பது நிகழ்தகவை எடையாகக் கொண்ட மையம். பரவற்படி அந்த மையத்திலிருந்து உள்ள தொலைவுகளின் வர்க்கச் சராசரி. திட்ட விலக்கம் அதே தொடக்க அலகில் சிதறலைக் கொடுக்கும்."
+      },
+      "rules": [
+        "\\mu=E[X]=\\sum_x x\\,p(x)",
+        "\\operatorname{Var}(X)=E[X^2]-\\mu^2",
+        "\\operatorname{Var}(aX+b)=a^2\\operatorname{Var}(X)"
+      ],
+      "conditions": {
+        "en": "Assume a finite second moment for variance. The sum is for a discrete variable.",
+        "ta": "விலக்க வர்க்கச் சராசரிக்கு இரண்டாம் திருப்புத்திறன் முடிவுற வேண்டும். கூடுதல் தனிநிலை மாறிக்குரியது."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "density-mean",
+          "type": "formula",
+          "title": {
+            "en": "Mean from a density",
+            "ta": "அடர்த்தியிலிருந்து சராசரி"
+          },
+          "tex": "E[X]=\\int_{-\\infty}^{\\infty}xf(x)\\,dx",
+          "text": {
+            "en": "For a continuous random variable require a finite absolute first moment.",
+            "ta": "தொடர்நிலைச் சமவாய்ப்பு மாறிக்கு அதன் தனிமதிப்பின் எதிர்பார்ப்பு முடிவுற வேண்டும்."
+          }
+        }
+      ],
+      "entries": [
+        "g12-ch11-expectation-and-variance-r1",
+        "g12-ch11-expectation-and-variance-r2",
+        "g12-ch11-expectation-and-variance-r3"
+      ]
+    },
+    {
+      "id": "g12-ch11-bernoulli-and-binomial",
+      "route": "#concept/g12-ch11-bernoulli-and-binomial",
+      "title": {
+        "en": "Bernoulli trials, binomial distribution and observed frequencies",
+        "ta": "பெர்னூலி முயற்சிகள், ஈருறுப்புப் பரவல், உற்றுநோக்கிய நிகழ்வெண்கள்"
+      },
+      "section": "11.6",
+      "source": "development/g12/infinity/probability.py",
+      "type": "formula",
+      "intro": {
+        "en": "A Bernoulli variable is 1 on success and 0 on failure. Repeating n independent trials with fixed probability p gives a binomial distribution whose theoretical probabilities closely track observed frequencies over many repeated experiments.",
+        "ta": "பெர்னூலி மாறி வெற்றியில் 1, தோல்வியில் 0. ஒரே வெற்றி நிகழ்தகவு p கொண்ட n சார்பற்ற முயற்சிகள் ஈருறுப்புப் பரவலைத் தரும்; பலமுறை சோதனை செய்யும்போது உற்றுநோக்கிய நிகழ்வெண்கள் கோட்பாட்டு நிகழ்தகவுகளை நெருங்கும்."
+      },
+      "rules": [
+        "P(X=k)=\\binom{n}{k}p^k(1-p)^{n-k}",
+        "E[X]=np,\\qquad \\operatorname{Var}(X)=np(1-p)"
+      ],
+      "conditions": {
+        "en": "Use n independent trials with the same success probability p, 0 ≤ p ≤ 1. Count k successes, 0 ≤ k ≤ n.",
+        "ta": "வெற்றி நிகழ்தகவு p மாறாத n சார்பற்ற முயற்சிகள், 0 ≤ p ≤ 1. வெற்றிகளின் எண்ணிக்கை k, 0 ≤ k ≤ n."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch11-bernoulli-and-binomial-r1",
+        "g12-ch11-bernoulli-and-binomial-r2"
+      ]
+    }
+  ]
+}

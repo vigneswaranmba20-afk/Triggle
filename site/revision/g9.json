@@ -1,0 +1,65 @@
+[
+  {
+    "chapter": 1,
+    "title": {
+      "en": "Set Language",
+      "ta": "கண மொழி"
+    }
+  },
+  {
+    "chapter": 2,
+    "title": {
+      "en": "Real Numbers",
+      "ta": "மெய்யெண்கள்"
+    }
+  },
+  {
+    "chapter": 3,
+    "title": {
+      "en": "Algebra",
+      "ta": "இயற்கணிதம்"
+    }
+  },
+  {
+    "chapter": 4,
+    "title": {
+      "en": "Geometry",
+      "ta": "வடிவியல்"
+    }
+  },
+  {
+    "chapter": 5,
+    "title": {
+      "en": "Coordinate Geometry",
+      "ta": "ஆயத்தொலை வடிவியல்"
+    }
+  },
+  {
+    "chapter": 6,
+    "title": {
+      "en": "Trigonometry",
+      "ta": "முக்கோணவியல்"
+    }
+  },
+  {
+    "chapter": 7,
+    "title": {
+      "en": "Mensuration",
+      "ta": "அளவியல்"
+    }
+  },
+  {
+    "chapter": 8,
+    "title": {
+      "en": "Statistics",
+      "ta": "புள்ளியியல்"
+    }
+  },
+  {
+    "chapter": 9,
+    "title": {
+      "en": "Probability",
+      "ta": "நிகழ்தகவு"
+    }
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "grade": 12,
+  "chapter": 12,
+  "title": {
+    "en": "Discrete Mathematics",
+    "ta": "தனிநிலைக் கணிதம்"
+  },
+  "topics": [
+    {
+      "id": "g12-ch12-binary-operations-and-modular-arithmetic",
+      "route": "#concept/g12-ch12-binary-operations-and-modular-arithmetic",
+      "title": {
+        "en": "Binary operations, Cayley tables and Boolean matrices",
+        "ta": "ஈருறுப்புச் செயலிகள், செயல் அட்டவணைகள், பூலியன் அணிகள்"
+      },
+      "section": "12.2",
+      "source": "development/g12/infinity/probability.py",
+      "type": "formula",
+      "intro": {
+        "en": "A binary operation returns an element of the same set for every ordered pair. On a finite set, its Cayley operation table lets you verify closure, commutativity, identity, and inverses directly, alongside modular arithmetic and Boolean matrices.",
+        "ta": "ஒரு கணத்தின் ஒவ்வொரு வரிசைச் சோடிக்கும் அதே கணத்தின் ஓர் உறுப்பை ஈருறுப்புச் செயலி தருகிறது. முடிவுறு கணத்தின் செயல் அட்டவணையில் அடைவு, பரிமாற்று, சமனி, எதிருறுப்புப் பண்புகளை நேரடியாகச் சரிபார்க்கலாம்; மட்டு எண்கணிதமும் பூலியன் அணிகளும் முக்கியச் சான்றுகள்."
+      },
+      "rules": [
+        "*:S\\times S\\to S,\\qquad (a*b)*c=a*(b*c)",
+        "a*e=e*a=a,\\qquad a*a^{-1}=a^{-1}*a=e",
+        "(A\\vee B)_{ij}=\\max(a_{ij},b_{ij})",
+        "(A\\wedge B)_{ij}=\\min(a_{ij},b_{ij})",
+        "a\\equiv b\\pmod m\\iff m\\mid(a-b),\\quad m\\in\\mathbb Z_{>0}"
+      ],
+      "conditions": {
+        "en": "Closure alone defines a binary operation on S. Associativity, an identity and inverses are separate tests. Boolean matrices must have equal dimensions for entrywise operations.",
+        "ta": "S இல் இருமச் செயலிக்கு அடைவுப் பண்பு வேண்டும். சேர்ப்புப் பண்பு, சமனி, நேர்மாறு ஆகியவற்றைத் தனித்தனியே சோதிக்கவும். உறுப்பு வாரியான செயல்களுக்கு பூலியன் அணிகளின் வரிசை சமமாக வேண்டும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "discrete",
+          "type": "definition",
+          "title": {
+            "en": "Discrete and continuous values",
+            "ta": "தனிநிலை மற்றும் தொடர்நிலை மதிப்புகள்"
+          },
+          "tex": "0,1,2,\\ldots\\qquad [0,1]",
+          "text": {
+            "en": "A count of objects takes separate whole-number values. A position on a unit segment can take any real value from zero to one.",
+            "ta": "பொருள்களின் எண்ணிக்கை தனித்த முழு எண் மதிப்புகளைக் கொள்ளும். ஓரலகு நீளக் கோட்டுத்துண்டில் நிலை பூச்சியம் முதல் ஒன்று வரையுள்ள எந்த மெய்யெண்ணாகவும் இருக்கலாம்."
+          }
+        }
+      ],
+      "entries": [
+        "g12-ch12-binary-operations-and-modular-arithmetic-r1",
+        "g12-ch12-binary-operations-and-modular-arithmetic-r2",
+        "g12-ch12-binary-operations-and-modular-arithmetic-r3",
+        "g12-ch12-binary-operations-and-modular-arithmetic-r4",
+        "g12-ch12-binary-operations-and-modular-arithmetic-r5"
+      ]
+    },
+    {
+      "id": "g12-ch12-truth-tables-and-equivalence",
+      "route": "#concept/g12-ch12-truth-tables-and-equivalence",
+      "title": {
+        "en": "Connectives, truth tables, equivalence and duality",
+        "ta": "தர்க்க இணைப்புகள், மெய்மை அட்டவணைகள், சமானம், இருமை"
+      },
+      "section": "12.3",
+      "source": "development/g12/infinity/probability.py",
+      "type": "rule",
+      "intro": {
+        "en": "Every compound proposition combines atomic truth values using five standard connectives: negation, conjunction, disjunction, conditional, and biconditional. Equal truth-table columns establish logical equivalence, and duality pairs laws automatically.",
+        "ta": "ஒவ்வொரு கூட்டுக் கூற்றும் மறுப்பு, இணைப்பு, பிரிப்பு, நிபந்தனை, இரு நிபந்தனை ஆகிய ஐந்து தர்க்க இணைப்புகளால் மெய்மை மதிப்புகளை இணைக்கிறது. சமமான மெய்மை நிரல்கள் தர்க்கச் சமானத்தை உறுதிசெய்கின்றன; இருமைக் கொள்கை விதிகளை இணையாகத் தருகிறது."
+      },
+      "rules": [
+        "(p\\to q)\\equiv(\\neg p\\lor q)",
+        "(p\\leftrightarrow q)\\equiv((p\\to q)\\land(q\\to p))",
+        "\\neg(p\\land q)\\equiv(\\neg p\\lor\\neg q)",
+        "\\neg(p\\lor q)\\equiv(\\neg p\\land\\neg q)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "logic-table",
+          "type": "table",
+          "title": {
+            "en": "Truth values",
+            "ta": "மெய்மை மதிப்புகள்"
+          },
+          "tex": "\\begin{array}{cc|cccc}p&q&p\\land q&p\\lor q&p\\to q&p\\leftrightarrow q\\\\\\hline1&1&1&1&1&1\\\\1&0&0&1&0&0\\\\0&1&0&1&1&0\\\\0&0&0&0&1&1\\end{array}",
+          "text": {
+            "en": "1 means true and 0 means false. An implication fails only when its premise is true and its conclusion is false.",
+            "ta": "1 மெய், 0 பொய். முன்னுரை மெய்யாகவும் முடிவுரை பொய்யாகவும் இருக்கும்போது மட்டும் உட்கிடை பொய்."
+          }
+        }
+      ],
+      "entries": [
+        "g12-ch12-truth-tables-and-equivalence-r1",
+        "g12-ch12-truth-tables-and-equivalence-r2",
+        "g12-ch12-truth-tables-and-equivalence-r3",
+        "g12-ch12-truth-tables-and-equivalence-r4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "grade": 10,
+  "chapter": 7,
+  "title": {
+    "en": "Mensuration",
+    "ta": "அளவியல்"
+  },
+  "topics": [
+    {
+      "id": "g10-ch7-solids-and-units",
+      "route": "?class=10&chapter=g10-ch7&section=concepts&concept=0",
+      "title": {
+        "en": "3D solids, surface area vs volume, and units",
+        "ta": "திண்ம உருவங்கள், புறப்பரப்பு, கன அளவு மற்றும் அலகுகள்"
+      },
+      "section": "7.1",
+      "source": "site/data/g10-ch7-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Surface area measures the outer skin of a 3D solid in square units (cm², m²), while volume measures the space inside it in cubic units (cm³, m³) or capacity in litres.",
+        "ta": "புறப்பரப்பு என்பது ஒரு திண்மத்தின் வெளிப்பக்கப் பரப்பை சதுர அலகுகளில் (செ.மீ², மீ²) அளக்கிறது; கன அளவு என்பது அது ஆக்கிரமிக்கும் வெளியை கன அலகுகளில் (செ.மீ³, மீ³) அல்லது லிட்டரில் அளக்கிறது."
+      },
+      "rules": [
+        "\\begin{aligned}&1\\text{ L}=1000\\text{ cm}^3\\\\&1\\text{ m}^3=1000\\text{ L}=10^6\\text{ cm}^3\\\\&\\pi\\approx\\dfrac{22}{7}\\text{ (default)}\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 750,
+        "stem": {
+          "en": "How many litres fill 0.75 cubic metre?",
+          "ta": "0.75 கன மீட்டரில் எத்தனை லிட்டர் அடங்கும்?"
+        },
+        "clue": {
+          "en": "«1\\,\\mathrm{m}^3=1000\\,\\mathrm{L}»",
+          "ta": "«1\\,\\mathrm{m}^3=1000\\,\\mathrm{L}»"
+        },
+        "solution": {
+          "en": "«0.75\\cdot1000=750»",
+          "ta": "«0.75\\cdot1000=750»"
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}&1\\text{ L}=1000\\text{ cm}^3\\\\&1\\text{ m}^3=1000\\text{ L}=10^6\\text{ cm}^3\\\\&\\pi\\approx\\dfrac{22}{7}\\text{ (தோராயம்) }\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch7-solids-and-units-r1"
+      ]
+    },
+    {
+      "id": "g10-ch7-cylinder-surface-area",
+      "route": "?class=10&chapter=g10-ch7&section=concepts&concept=1",
+      "title": {
+        "en": "Right circular & hollow cylinder surface area",
+        "ta": "நேர் வட்ட உருளை மற்றும் உள்ளீடற்ற உருளையின் புறப்பரப்பு"
+      },
+      "section": "7.2.1–7.2.2",
+      "source": "site/data/g10-ch7-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Unrolling a cylinder's curved wall gives a rectangle of width 2πr and height h. Adding the two circular lids gives T.S.A.; for a hollow pipe, both outer and inner walls plus two rings count.",
+        "ta": "உருளையின் வளைபரப்பை விரித்தால் 2πr நீளமும் h அகலமும் கொண்ட செவ்வகம் கிடைக்கும். உள்ளீடற்ற உருளையில் வெளி, உள் வளைபரப்புகளுடன் இரு வட்ட வளையப் பரப்புகளும் சேரும்."
+      },
+      "rules": [
+        "\\begin{aligned}&\\text{Solid: CSA}=2\\pi rh\\\\&\\text{TSA}=2\\pi r(h+r)\\\\&\\text{Hollow: CSA}=2\\pi(R+r)h\\\\&\\text{TSA}=2\\pi(R+r)(R-r+h)\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Use consistent lengths, with R ≥ r for outer and inner radii. Surface area uses square units and volume uses cubic units.",
+        "ta": "அனைத்து நீளங்களுக்கும் ஒரே அலகு. வெளி ஆரம் R ≥ உள் ஆரம் r. புறப்பரப்பு சதுர அலகிலும் கனஅளவு கன அலகிலும் அமையும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 30,
+        "stem": {
+          "en": "A label covers the curved surface of a cylinder of radius 3 and height 5. Find the coefficient of π in its area.",
+          "ta": "ஆரம் 3, உயரம் 5 உள்ள உருளையின் வளைபரப்பைச் சுற்றும் தாளின் பரப்பில் π இன் கெழு என்ன?"
+        },
+        "clue": {
+          "en": "«A=2\\pi rh»",
+          "ta": "«A=2\\pi rh»"
+        },
+        "solution": {
+          "en": "«A=2\\pi(3)(5)=30\\pi»",
+          "ta": "«A=2\\pi(3)(5)=30\\pi»"
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}&\\text{ திண்மம் – வளைபரப்பு }=2\\pi rh\\\\&\\text{ மொத்தப் புறப்பரப்பு }=2\\pi r(h+r)\\\\&\\text{ உள்ளீடற்றது – வளைபரப்பு }=2\\pi(R+r)h\\\\&\\text{ மொத்தப் புறப்பரப்பு }=2\\pi(R+r)(R-r+h)\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch7-cylinder-surface-area-r1"
+      ]
+    },
+    {
+      "id": "g10-ch7-cone-slant-surface",
+      "route": "?class=10&chapter=g10-ch7&section=concepts&concept=2",
+      "title": {
+        "en": "Right circular cone: slant height and surface area",
+        "ta": "நேர் வட்டக் கூம்பு: சாயுயரம் மற்றும் புறப்பரப்பு"
+      },
+      "section": "7.2.3",
+      "source": "site/data/g10-ch7-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Inside every right circular cone sits a right triangle with legs r and h and hypotenuse l (slant height). Unrolling the cone's curved surface gives a circular sector of radius l and arc length 2πr.",
+        "ta": "ஒவ்வொரு நேர் வட்டக் கூம்பினுள்ளும் r, h பக்கங்களும் l சாயுயரத்தைக் கர்ணமாகவும் கொண்ட செங்கோண முக்கோணம் உள்ளது. கூம்பின் வளைபரப்பை விரித்தால் l ஆரமும் 2πr வில் நீளமும் கொண்ட வட்டக்கோணப் பகுதி கிடைக்கும்."
+      },
+      "rules": [
+        "\\begin{aligned}&l=\\sqrt{h^2+r^2}\\\\&\\text{CSA}=\\pi rl,\\quad \\text{TSA}=\\pi r(l+r)\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Use consistent lengths, with R ≥ r for outer and inner radii. Surface area uses square units and volume uses cubic units.",
+        "ta": "அனைத்து நீளங்களுக்கும் ஒரே அலகு. வெளி ஆரம் R ≥ உள் ஆரம் r. புறப்பரப்பு சதுர அலகிலும் கனஅளவு கன அலகிலும் அமையும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 17,
+        "stem": {
+          "en": "A right cone has radius 8 and height 15. Find its slant height.",
+          "ta": "நேர்க்கூம்பின் ஆரம் 8, உயரம் 15. சாயுயரம் என்ன?"
+        },
+        "clue": {
+          "en": "«l^2=r^2+h^2»",
+          "ta": "«l^2=r^2+h^2»"
+        },
+        "solution": {
+          "en": "«l=\\sqrt{64+225}=17»",
+          "ta": "«l=\\sqrt{64+225}=17»"
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}&l=\\sqrt{h^2+r^2}\\\\&\\text{ வளைபரப்பு }=\\pi rl,\\quad \\text{ மொத்தப் புறப்பரப்பு }=\\pi r(l+r)\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch7-cone-slant-surface-r1"
+      ]
+    },
+    {
+      "id": "g10-ch7-sphere-hemisphere-surface",
+      "route": "?class=10&chapter=g10-ch7&section=concepts&concept=3",
+      "title": {
+        "en": "Sphere, hemisphere, and hollow hemisphere surface area",
+        "ta": "கோளம், அரைக்கோளம் மற்றும் உள்ளீடற்ற அரைக்கோளத்தின் புறப்பரப்பு"
+      },
+      "section": "7.2.4–7.2.6",
+      "source": "site/data/g10-ch7-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Archimedes showed a sphere's surface equals the curved wall of a cylinder wrapping around it (4πr²). Cutting through a great circle gives a hemisphere whose flat circular face adds πr² to T.S.A.",
+        "ta": "கோளத்தின் புறப்பரப்பு அதனைச் சுற்றியுள்ள h = 2r உயர உருளையின் வளைபரப்புக்குச் (4πr²) சமம் என ஆர்க்கிமெடிஸ் நிறுவினார். அரைக்கோளத்தில் வளைபரப்பு 2πr² உடன் அடிப்பரப்பு πr² சேர்ந்து மொத்தப் புறப்பரப்பு 3πr² ஆகிறது."
+      },
+      "rules": [
+        "\\begin{aligned}&\\text{Sphere: }4\\pi r^2\\\\&\\text{Hemi: CSA}=2\\pi r^2,\\;\\text{TSA}=3\\pi r^2\\\\&\\text{Hollow: CSA}=2\\pi(R^2+r^2)\\\\&\\text{TSA}=\\pi(3R^2+r^2)\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Use consistent lengths, with R ≥ r for outer and inner radii. Surface area uses square units and volume uses cubic units.",
+        "ta": "அனைத்து நீளங்களுக்கும் ஒரே அலகு. வெளி ஆரம் R ≥ உள் ஆரம் r. புறப்பரப்பு சதுர அலகிலும் கனஅளவு கன அலகிலும் அமையும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 27,
+        "stem": {
+          "en": "A solid hemisphere of radius 3 is painted all over including the base. Find the coefficient of π in the painted area.",
+          "ta": "ஆரம் 3 உடைய திண்ம அரைக்கோளத்தின் அடிப்பகுதி உட்பட முழுப் பரப்பில் வண்ணம் பூசப்படுகிறது. பரப்பில் π இன் கெழு என்ன?"
+        },
+        "clue": {
+          "en": "«A=2\\pi r^2+\\pi r^2»",
+          "ta": "«A=2\\pi r^2+\\pi r^2»"
+        },
+        "solution": {
+          "en": "«A=3\\pi\\cdot9=27\\pi»",
+          "ta": "«A=3\\pi\\cdot9=27\\pi»"
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}&\\text{ கோளம் }4\\pi r^2\\\\&\\text{ அரைக்கோள வளைபரப்பு }=2\\pi r^2,\\;\\text{ மொத்தப் புறப்பரப்பு }=3\\pi r^2\\\\&\\text{ உள்ளீடற்றது – வளைபரப்பு }=2\\pi(R^2+r^2)\\\\&\\text{ மொத்தப் புறப்பரப்பு }=\\pi(3R^2+r^2)\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch7-sphere-hemisphere-surface-r1"
+      ]
+    },
+    {
+      "id": "g10-ch7-frustum-surface-volume",
+      "route": "?class=10&chapter=g10-ch7&section=concepts&concept=4",
+      "title": {
+        "en": "Frustum of a cone: slant height, surface area, and volume",
+        "ta": "கூம்பின் இடைக்கண்டம்: சாயுயரம், புறப்பரப்பு மற்றும் கன அளவு"
+      },
+      "section": "7.2.7 & 7.3.8",
+      "source": "site/data/g10-ch7-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Slicing the top off a cone parallel to its base leaves a frustum (bucket shape) with two radii R > r. Its slant height uses (R − r), while its surface area and volume blend both ends symmetrically.",
+        "ta": "கூம்பின் அடிப்பகுதிக்கு இணையாக ஒரு தளம் வெட்டும்போது கிடைக்கும் வாளி போன்ற பகுதியே இடைக்கண்டம் (R > r). சாயுயரத்தில் (R − r) வரும்; வளைபரப்பும் கன அளவும் R, r இரண்டையும் சமச்சீராகக் கொண்டிருக்கும்."
+      },
+      "rules": [
+        "\\begin{aligned}&l=\\sqrt{h^2+(R-r)^2}\\\\&\\text{CSA}=\\pi(R+r)l\\\\&\\text{TSA}=\\pi(R+r)l+\\pi R^2+\\pi r^2\\\\&V=\\dfrac{\\pi h}{3}(R^2+Rr+r^2)\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Use consistent lengths, with R ≥ r for outer and inner radii. Surface area uses square units and volume uses cubic units.",
+        "ta": "அனைத்து நீளங்களுக்கும் ஒரே அலகு. வெளி ஆரம் R ≥ உள் ஆரம் r. புறப்பரப்பு சதுர அலகிலும் கனஅளவு கன அலகிலும் அமையும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 5,
+        "stem": {
+          "en": "A right circular frustum has radii 6 and 3 and height 4. Find its slant height.",
+          "ta": "கூம்பின் இடைக்கண்ட ஆரங்கள் 6, 3 மற்றும் உயரம் 4. சாயுயரம் என்ன?"
+        },
+        "clue": {
+          "en": "«l^2=h^2+(R-r)^2»",
+          "ta": "«l^2=h^2+(R-r)^2»"
+        },
+        "solution": {
+          "en": "«l=\\sqrt{16+9}=5»",
+          "ta": "«l=\\sqrt{16+9}=5»"
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}&l=\\sqrt{h^2+(R-r)^2}\\\\&\\text{ வளைபரப்பு }=\\pi(R+r)l\\\\&\\text{ மொத்தப் புறப்பரப்பு }=\\pi(R+r)l+\\pi R^2+\\pi r^2\\\\&V=\\dfrac{\\pi h}{3}(R^2+Rr+r^2)\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch7-frustum-surface-volume-r1"
+      ]
+    },
+    {
+      "id": "g10-ch7-volumes-cylinder-cone",
+      "route": "?class=10&chapter=g10-ch7&section=concepts&concept=5",
+      "title": {
+        "en": "Volumes of solid/hollow cylinders and cones, and scaling",
+        "ta": "திண்ம, உள்ளீடற்ற உருளை மற்றும் கூம்பின் கன அளவுகளும் அளவு மாற்றமும்"
+      },
+      "section": "7.3.1–7.3.3",
+      "source": "site/data/g10-ch7-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "A cylinder's volume is Base Area × Height (πr²h), and a cone of the same base and height holds exactly one-third of that cylinder. Doubling radius quadruples volume (2² = 4×), while doubling height only doubles it.",
+        "ta": "உருளையின் கன அளவு = அடிப்பரப்பு × உயரம் (πr²h); சம ஆரமும் உயரமும் கொண்ட கூம்பின் கன அளவு உருளையில் சரியாக மூன்றில் ஒரு பங்காகும். ஆரத்தை இரு மடங்காக்கினால் கன அளவு 4 மடங்காகும்."
+      },
+      "rules": [
+        "\\begin{aligned}&V_{\\text{cyl}}=\\pi r^2 h,\\quad V_{\\text{hollow cyl}}=\\pi(R^2-r^2)h\\\\&V_{\\text{cone}}=\\dfrac{1}{3}\\pi r^2 h\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Use consistent lengths, with R ≥ r for outer and inner radii. Surface area uses square units and volume uses cubic units.",
+        "ta": "அனைத்து நீளங்களுக்கும் ஒரே அலகு. வெளி ஆரம் R ≥ உள் ஆரம் r. புறப்பரப்பு சதுர அலகிலும் கனஅளவு கன அலகிலும் அமையும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 4,
+        "trap": 2,
+        "stem": {
+          "en": "Double a cylindrical tank’s radius, keeping height fixed. By what factor does capacity change?",
+          "ta": "உருளைத் தொட்டியின் உயரத்தை மாற்றாமல் ஆரத்தை இரட்டிப்பாக்குகிறோம். கொள்ளளவு எத்தனை மடங்காகும்?"
+        },
+        "hint": {
+          "en": "Compare the base areas.",
+          "ta": "அடிப்பரப்புகளை ஒப்பிடுக."
+        },
+        "clue": {
+          "en": "Radius appears squared in volume.",
+          "ta": "கனஅளவில் ஆரத்தின் வர்க்கம் உள்ளது."
+        },
+        "feedback": {
+          "en": "Two is the length factor. The base grows in two dimensions.",
+          "ta": "இரண்டு என்பது நீளக் காரணி. அடிப்பரப்பில் இரு பரிமாணங்கள் உள்ளன."
+        },
+        "solution": {
+          "en": "«\\pi(2r)^2h=4\\pi r^2h». Capacity becomes four times as large.",
+          "ta": "«\\pi(2r)^2h=4\\pi r^2h». கொள்ளளவு நான்கு மடங்காகும்."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}&V_{\\text{ உருளை }}=\\pi r^2 h,\\quad V_{\\text{ உள்ளீடற்ற உருளை }}=\\pi(R^2-r^2)h\\\\&V_{\\text{ கூம்பு }}=\\dfrac{1}{3}\\pi r^2 h\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch7-volumes-cylinder-cone-r1"
+      ]
+    },
+    {
+      "id": "g10-ch7-volumes-sphere-hemisphere",
+      "route": "?class=10&chapter=g10-ch7&section=concepts&concept=6",
+      "title": {
+        "en": "Volumes of solid and hollow spheres and hemispheres",
+        "ta": "திண்ம, உள்ளீடற்ற கோளம் மற்றும் அரைக்கோளத்தின் கன அளவுகள்"
+      },
+      "section": "7.3.4–7.3.7",
+      "source": "site/data/g10-ch7-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Two cones of radius r and height 2r fill one sphere of radius r, giving V = (4/3)πr³. Halving gives a hemisphere (2/3)πr³, and hollow shells subtract r³ from R³.",
+        "ta": "r ஆரமும் 2r உயரமும் கொண்ட இரு கூம்புகள் r ஆரமுள்ள ஒரு கோளத்தை நிரப்புவதால் கோளத்தின் கன அளவு (4/3)πr³ ஆகும். அரைக்கோளத்தில் இது பாதி (2/3)πr³; உள்ளீடற்ற ஓடுகளில் R³ − r³ பயன்படும்."
+      },
+      "rules": [
+        "\\begin{aligned}&V_{\\text{sphere}}=\\dfrac{4}{3}\\pi r^3\\\\&V_{\\text{hollow sph}}=\\dfrac{4}{3}\\pi(R^3-r^3)\\\\&V_{\\text{hemi}}=\\dfrac{2}{3}\\pi r^3\\\\&V_{\\text{hollow hemi}}=\\dfrac{2}{3}\\pi(R^3-r^3)\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Use consistent lengths, with R ≥ r for outer and inner radii. Surface area uses square units and volume uses cubic units.",
+        "ta": "அனைத்து நீளங்களுக்கும் ஒரே அலகு. வெளி ஆரம் R ≥ உள் ஆரம் r. புறப்பரப்பு சதுர அலகிலும் கனஅளவு கன அலகிலும் அமையும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 8,
+        "stem": {
+          "en": "A ball’s radius doubles. By what factor does its volume grow?",
+          "ta": "பந்தின் ஆரம் இரட்டிப்பானால் கனஅளவு எத்தனை மடங்காகும்?"
+        },
+        "clue": {
+          "en": "«V\\propto r^3»",
+          "ta": "«V\\propto r^3»"
+        },
+        "solution": {
+          "en": "«\\frac{(2r)^3}{r^3}=8»",
+          "ta": "«\\frac{(2r)^3}{r^3}=8»"
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}&V_{\\text{ கோளம் }}=\\dfrac{4}{3}\\pi r^3\\\\&V_{\\text{ உள்ளீடற்ற கோளம் }}=\\dfrac{4}{3}\\pi(R^3-r^3)\\\\&V_{\\text{ அரைக்கோளம் }}=\\dfrac{2}{3}\\pi r^3\\\\&V_{\\text{ உள்ளீடற்ற அரைக்கோளம் }}=\\dfrac{2}{3}\\pi(R^3-r^3)\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch7-volumes-sphere-hemisphere-r1"
+      ]
+    },
+    {
+      "id": "g10-ch7-combined-solids",
+      "route": "?class=10&chapter=g10-ch7&section=concepts&concept=7",
+      "title": {
+        "en": "Combined solids: exposed surfaces vs total volume",
+        "ta": "இணைந்த உருவங்கள்: புலப்படும் புறப்பரப்பு மற்றும் மொத்த கன அளவு"
+      },
+      "section": "7.4",
+      "source": "site/data/g10-ch7-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "When solids are joined together, volumes simply add (or subtract if carved out), but surface area counts ONLY the outer faces visible to your eyes—never the hidden glued bases.",
+        "ta": "திண்மங்களை இணைக்கும்போது அவற்றின் கன அளவுகள் கூடுகின்றன (குழிவு எனில் கழிக்கப்படும்). ஆனால் புறப்பரப்பு என்பது வெளியே கண்ணுக்குப் புலப்படும் பரப்புகளின் கூடுதல் மட்டுமே—மறைந்த அடிப்பரப்புகளைச் சேர்க்கக் கூடாது."
+      },
+      "rules": [
+        "\\begin{aligned}&\\text{TSA}=\\sum(\\text{Exposed faces})\\\\&V_{\\text{joined}}=V_1+V_2\\\\&V_{\\text{carved}}=V_{\\text{outer}}-V_{\\text{cavity}}\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Use consistent lengths, with R ≥ r for outer and inner radii. Surface area uses square units and volume uses cubic units.",
+        "ta": "அனைத்து நீளங்களுக்கும் ஒரே அலகு. வெளி ஆரம் R ≥ உள் ஆரம் r. புறப்பரப்பு சதுர அலகிலும் கனஅளவு கன அலகிலும் அமையும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 10,
+        "stem": {
+          "en": "Join two unit cubes face to face. Find their total exposed area.",
+          "ta": "இரு அலகுக் கனசதுரங்களை முகத்தோடு முகம் சேர்த்தால் வெளியே தெரியும் மொத்தப் பரப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«A=2(6)-2(1)»",
+          "ta": "«A=2(6)-2(1)»"
+        },
+        "solution": {
+          "en": "«12-2=10»",
+          "ta": "«12-2=10»"
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}&\\text{ மொத்தப் புறப்பரப்பு }=\\sum(\\text{ வெளிப்புற முகங்களின் பரப்பு })\\\\&V_{\\text{ இணைத்த பின் }}=V_1+V_2\\\\&V_{\\text{ செதுக்கியபின் }}=V_{\\text{ வெளி }}-V_{\\text{ உட்குழி }}\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch7-combined-solids-r1"
+      ]
+    },
+    {
+      "id": "g10-ch7-conversion-volume-conservation",
+      "route": "?class=10&chapter=g10-ch7&section=concepts&concept=8",
+      "title": {
+        "en": "Conversion of solids and flow with volume conservation",
+        "ta": "கன அளவு மாறாமல் திண்ம உருமாற்றம் மற்றும் நீர்வரத்து"
+      },
+      "section": "7.5",
+      "source": "site/data/g10-ch7-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "When metal is melted and recast or liquid is poured without spilling, shape and surface area change, but total volume stays constant: V_before = V_after.",
+        "ta": "உலோகத்தை உருக்கி மற்றொரு உருவமாக மாற்றும்போதும், நீரைச் சிந்தாமல் ஊற்றும்போதும் வடிவமும் புறப்பரப்பும் மாறினாலும் மொத்தக் கன அளவு மாறாது: V_முன்பு = V_பின்பு."
+      },
+      "rules": [
+        "\\begin{aligned}&V_{\\text{before}}=V_{\\text{after}}\\\\&n\\cdot V_{\\text{small}}=V_{\\text{large}}\\\\&V_{\\text{flow}}=(\\pi r^2)\\cdot v\\cdot t\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Use consistent lengths, with R ≥ r for outer and inner radii. Surface area uses square units and volume uses cubic units.",
+        "ta": "அனைத்து நீளங்களுக்கும் ஒரே அலகு. வெளி ஆரம் R ≥ உள் ஆரம் r. புறப்பரப்பு சதுர அலகிலும் கனஅளவு கன அலகிலும் அமையும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 27,
+        "stem": {
+          "en": "A cube of side 6 is recast into cubes of side 2 without loss. How many?",
+          "ta": "பக்கம் 6 உள்ள கனசதுரத்தை இழப்பின்றி உருக்கிப் பக்கம் 2 உள்ள எத்தனை கனசதுரங்கள் செய்யலாம்?"
+        },
+        "clue": {
+          "en": "«n\\cdot2^3=6^3»",
+          "ta": "«n\\cdot2^3=6^3»"
+        },
+        "solution": {
+          "en": "«n=3^3=27»",
+          "ta": "«n=3^3=27»"
+        },
+        "trap": 3,
+        "feedback": {
+          "en": "Three fit along one edge. Count layers in all three dimensions.",
+          "ta": "ஓர் விளிம்பில் மூன்று பொருந்தும். மூன்று பரிமாணங்களிலும் அடுக்குகளை எண்ணுக."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}&V_{\\text{ முன் }}=V_{\\text{ பின் }}\\\\&n\\cdot V_{\\text{ சிறியது }}=V_{\\text{ பெரியது }}\\\\&V_{\\text{ ஓட்டம் }}=(\\pi r^2)\\cdot v\\cdot t\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch7-conversion-volume-conservation-r1"
+      ]
+    }
+  ]
+}

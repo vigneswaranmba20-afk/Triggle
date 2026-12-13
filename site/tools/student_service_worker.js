@@ -252,6 +252,15 @@ self.addEventListener('fetch', event => {
       request.headers.has('range') || ['video', 'audio'].includes(request.destination)) return;
   const address = new URL(request.url);
   if (address.pathname.includes('/g12-preview') || address.pathname.includes('/__auth')) return;
+  const plain = address.origin + address.pathname;
+  if(plain===url('./revision/')){
+    event.respondWith(cache().then(async current=>await current.match(plain)||await current.match(url('./revision/index.html'))||fetchAsset(plain,current,request)));
+    return;
+  }
+  if(release.revisionAssets?.some(asset=>url(asset)===plain)){
+    event.respondWith(cache().then(async current=>await current.match(plain)||fetchAsset(plain,current,request)));
+    return;
+  }
   if (request.mode === 'navigate' && [scope, shell].includes(address.origin + address.pathname)) {
     event.respondWith(navigation(address));
     return;

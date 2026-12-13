@@ -60,6 +60,8 @@
       panel.prepend(controls);
       window.TriggleDiagramGuard?.watchLesson(panel);
       if (heading) navigation.before(heading);
+      const key = new URL(location.href).searchParams.get('chapter');
+      window.TriggleStudy?.lesson(panel,controls,key,index,ta);
     };
   }
 
