@@ -1268,5 +1268,185 @@
     "status": "repaired",
     "reason": "Expanded the two-by-two minor and kept the zero root of multiplicity three.",
     "sha256": "575e0bacd0544275d7bf91df1596b536711b49ef5d50aeba5f2fe37e73653755"
+  },
+  "g12-ch2-example-2.1": {
+    "status": "compliant",
+    "reason": "Verified the five cycles including the negative exponent, two-term remainder and exponent sum 820.",
+    "sha256": "b5eae98dd812455fc69f928a7eb8ff049bcffd69bc04c08126afc873c5d81cb4"
+  },
+  "g12-ch2-example-2.2": {
+    "status": "compliant",
+    "reason": "Subtracting the component equations gives y=1 then x=2.",
+    "sha256": "eb9ee7d9c0c58f7d0ce8adc511442e0aae6cea44205957f2f363fd3eb14c9d40"
+  },
+  "g12-ch2-example-2.3": {
+    "status": "compliant",
+    "reason": "Conjugate multiplication gives −33+56i over 169.",
+    "sha256": "fe2d79093fea89cd29caf99cdb1445abbe38cb083a89754492e5dc71c950aac5"
+  },
+  "g12-ch2-example-2.4": {
+    "status": "compliant",
+    "reason": "The reciprocal pair i and −i gives the ordered cube difference −2i.",
+    "sha256": "b32842ad4d5a8578a28863c6065b2cacc0250e11edc6b6b6ba811ef8b10a8e90"
+  },
+  "g12-ch2-example-2.5": {
+    "status": "compliant",
+    "reason": "The excluded value 5i is avoided by the solution 2+3i.",
+    "sha256": "4ad0bfc9372c070bae309c06924ab94314b0bfa9226c05b700b4b259bddf017e"
+  },
+  "g12-ch2-example-2.6": {
+    "status": "compliant",
+    "reason": "Conjugate multiplication produces 10−24i over 52 with both components reduced.",
+    "sha256": "680395caa9b623f0f6577ee5340d2ec0b977b1692b3067ce957a7d5bf8593e7c"
+  },
+  "g12-ch2-example-2.7": {
+    "status": "repaired",
+    "reason": "Established the nonzero norm 26 and checked multiplication by the inverse.",
+    "sha256": "3f7f26ce7a20de7cd22f6daf38c746c9cf0a603da1c12f64a3c0f4f1ac198e9e"
+  },
+  "g12-ch2-example-2.8": {
+    "status": "repaired",
+    "reason": "Replaced English-only conclusions with real and imaginary component tests and expanded both conjugate products.",
+    "sha256": "0a162d9dc9918ba95b2a46f17dd711b64fcbe7345e83b6f3176ea59786cfd758"
+  },
+  "g12-ch2-example-2.9": {
+    "status": "repaired",
+    "reason": "Checked the three distances and the scaled sum of the first and third points.",
+    "sha256": "79ca529f384682fcecb5ee7bbc87e78527e1d091ff9d554fd586e3676c4ee615"
+  },
+  "g12-ch2-example-2.10": {
+    "status": "repaired",
+    "reason": "Verified positive divisor moduli and the product norm 650.",
+    "sha256": "90a4d0873b1141c64c28e3ab14fae4c75c4ac7c2b258ee8244ef8c076d1b7e95"
+  },
+  "g12-ch2-example-2.11": {
+    "status": "repaired",
+    "reason": "Compared squared distances one, five and nine.",
+    "sha256": "60337b5588c48924458c305cde04997e7f4751ba1f71bffcceedc0691f45a470"
+  },
+  "g12-ch2-example-2.12": {
+    "status": "repaired",
+    "reason": "Added the unit product identity and the reflection interpretation of conjugation.",
+    "sha256": "cf518ae22a3132ed4e7a9b70d2c83da017248d030f36bd19fa165718ff086eb3"
+  },
+  "g12-ch2-example-2.13": {
+    "status": "repaired",
+    "reason": "Verified both bounds by parallel and antiparallel choices.",
+    "sha256": "6efe3cb9e4c8cb3d1f8bd2d3f0143db10f9cc372aeedf52149a74d882631ebec"
+  },
+  "g12-ch2-example-2.14": {
+    "status": "repaired",
+    "reason": "Identified each vertex and checked all three positive side lengths.",
+    "sha256": "3c3a97e798aa2b5110a14a46eb69819a30c544f76f002cb9b69e42faeed7d56e"
+  },
+  "g12-ch2-example-2.15": {
+    "status": "repaired",
+    "reason": "Explained the positive common radius and cancellation of squared factors.",
+    "sha256": "37bc1556b831474d72e95a4586290a4078716a79ba2a4fa3404b011adafbb60c"
+  },
+  "g12-ch2-example-2.16": {
+    "status": "repaired",
+    "reason": "Separated zero and factored the cubic for all three remaining roots.",
+    "sha256": "bd99696db30dd74a3618fc4909e86fe5a4fda3b0693221ce2cde759de3623cd6"
+  },
+  "g12-ch2-example-2.17": {
+    "status": "repaired",
+    "reason": "Derived the squared components and constrained their signs by the product.",
+    "sha256": "0264c2f659507cbd85ca694d31cac51bc151d6907c6db898bfc95cb58e1b7003"
+  },
+  "g12-ch2-example-2.18": {
+    "status": "repaired",
+    "reason": "Identified the plot axes and proved the right angle at B by the converse theorem.",
+    "sha256": "92c063da7ca591a19bfcad608e47f6e0734c4a3b3b7c1e6b0abf5c50f375ab81"
+  },
+  "g12-ch2-example-2.19": {
+    "status": "repaired",
+    "reason": "Checked the centre and radius with a point on the horizontal diameter.",
+    "sha256": "ab4eee1f87d9f11b4907a5a9e7410e4b58263c67998834b0dce064eee335e058"
+  },
+  "g12-ch2-example-2.20": {
+    "status": "repaired",
+    "reason": "Gave the open disc inequality and checked the excluded boundary point i.",
+    "sha256": "ab9af04452afcb48feebd7425914594185b34880d28ea6b2b5f4791a15906d48"
+  },
+  "g12-ch2-example-2.21": {
+    "status": "repaired",
+    "reason": "Justified squaring and expanded the Cartesian terms for both loci.",
+    "sha256": "e433c6b9725c3513f13e7920f26c4340992f021f4c1b3529e6152f5d372dca3e"
+  },
+  "g12-ch2-example-2.22": {
+    "status": "repaired",
+    "reason": "Derived the reference angle and compared conjugate quadrants in both languages.",
+    "sha256": "37efd88cad73b0926609f3c3a58d77558e9cc31a1405021b843a74350d949950"
+  },
+  "g12-ch2-example-2.23": {
+    "status": "repaired",
+    "reason": "Supplied the reference angles for quadrants III and I with periodic directions.",
+    "sha256": "2b585a684351e1913d931b6992cab9c433e1642ec63486a5544c8f6a7484f262"
+  },
+  "g12-ch2-example-2.24": {
+    "status": "repaired",
+    "reason": "Confirmed the principal argument by rationalising to the second quadrant.",
+    "sha256": "42c65d5a8ae64855dbe6bc51a88699ae046f89cfeaa089d94c7c205dc6bb2146"
+  },
+  "g12-ch2-example-2.25": {
+    "status": "repaired",
+    "reason": "Verified modulus nine and both negative signs for the angle 7π/6.",
+    "sha256": "6f03c9ff802edfef97531a5a3373db3ca5f472e92e7aa891eec7c6fd44609131"
+  },
+  "g12-ch2-example-2.26": {
+    "status": "repaired",
+    "reason": "Checked the negative denominator angle and squared modulus one quarter.",
+    "sha256": "16a977517f74ec93f1d0685210baf3eaf25d370bf5cc3de0892ddb888e74edae"
+  },
+  "g12-ch2-example-2.27": {
+    "status": "repaired",
+    "reason": "Distinguished the pole from the zero quotient and checked the upper arc.",
+    "sha256": "9f99f3e87988126e8142ea910e9f5bcf37e6b663740c4043280be692660ff009"
+  },
+  "g12-ch2-example-2.28": {
+    "status": "repaired",
+    "reason": "Checked nonzero integer powers and conjugate sum and difference properties.",
+    "sha256": "774e97dcdf0e69afe8dcb16d28da922841bb20e3626f974180238fa5ed848080"
+  },
+  "g12-ch2-example-2.29": {
+    "status": "repaired",
+    "reason": "Confirmed the eighteenth power by counting three full turns.",
+    "sha256": "cc12a52c74b631bfc710e6d84babfb59fcd96ab1d86eff8643d70eef2a58360a"
+  },
+  "g12-ch2-example-2.30": {
+    "status": "repaired",
+    "reason": "Checked the unit modulus after cancellation away from the excluded angles.",
+    "sha256": "996e05602ed4ca757988085108660eeeed4e9728dc575814052ce2ec4a02a098"
+  },
+  "g12-ch2-example-2.31": {
+    "status": "repaired",
+    "reason": "Derived the two initial radii and angles and counted full rotations.",
+    "sha256": "e1f9a0d2d4b391d3388548b75420d3f3cb8f4cf84934dde4066362eaa408f13e"
+  },
+  "g12-ch2-example-2.32": {
+    "status": "repaired",
+    "reason": "Justified the three distinct directions and the repeated fourth index.",
+    "sha256": "d2d09cc096def9bbf304a5d37db217a0dc57cbde643c1d978e812d99f82a08e1"
+  },
+  "g12-ch2-example-2.33": {
+    "status": "repaired",
+    "reason": "Checked fourth powers by repeated squaring of the four quarter-turn roots.",
+    "sha256": "073cffdda39e79e35dce26e4205c35815f6985b341c34604038b9864399894d8"
+  },
+  "g12-ch2-example-2.34": {
+    "status": "repaired",
+    "reason": "Established the polar target −8i and checked all three tripled angles.",
+    "sha256": "390617d9dcc6fb66f447302245a7cb968b6b2fa1464bf1025abb4aa94e3bd2fd"
+  },
+  "g12-ch2-example-2.35": {
+    "status": "repaired",
+    "reason": "Derived the radius and angle and checked spacing of the three cube roots.",
+    "sha256": "04442ace0e7feb710ffa35917d59fea037f5463dae5230253ffcdab9b6b27c96"
+  },
+  "g12-ch2-example-2.36": {
+    "status": "repaired",
+    "reason": "Explained the equal central angles and checked closure on the circle of radius two.",
+    "sha256": "1bd7de5c89c9bed4a178b1e99265c6210c5cb0a9e61dc51843745c4724dd64b2"
   }
 }

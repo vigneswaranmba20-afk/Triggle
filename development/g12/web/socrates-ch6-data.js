@@ -42567,10 +42567,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.7": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Find the product first. Its squared modulus is positive, so the reciprocal exists.",
+    "planTa": "முதலில் பெருக்கற்பலனைக் காண்க. அதன் மட்டு மதிப்பின் வர்க்கம் நேர்மம் என்பதால் தலைகீழி உண்டு.",
+    "checkEn": "Multiplying the proposed reciprocal by the product gives «(25+1)/26=1».",
+    "checkTa": "தலைகீழியைப் பெருக்கற்பலனால் பெருக்கினால் «(25+1)/26=1» கிடைக்கிறது.",
     "steps": [
       {
         "en": "First expand «z» into «x+iy» form.",
@@ -42581,9 +42581,10 @@ window.SocratesGrade12 = {
         "m": 1
       },
       {
-        "en": "Compute «z^{-1} = \\dfrac{1}{5+i}» by multiplying by «5-i».",
-        "ta": "«5-i»-ஆல் பெருக்கி «z^{-1} = \\dfrac{1}{5+i}» காண்க.",
+        "en": "Multiply numerator and denominator by the conjugate to make the denominator real.",
+        "ta": "பகுதியை மெய்யெண்ணாக்கத் தொகுதியையும் பகுதியையும் இணைக் கலப்பெண்ணால் பெருக்குக.",
         "math": [
+          "|5+i|^2=5^2+1=26\\ne0",
           "z^{-1} = \\frac{5-i}{(5+i)(5-i)} = \\frac{5-i}{26} = \\frac{5}{26} - i\\frac{1}{26}"
         ],
         "m": 1
@@ -42597,16 +42598,18 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.8": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Conjugation interchanges the two powers in each pair. Look for a sum that stays fixed and a difference that changes sign.",
+    "planTa": "இணை காணும்போது ஒவ்வொரு சோடியிலும் அடுக்குகளின் இடம் மாறும். கூடுதல் மாறாததையும் வித்தியாசத்தின் குறி மாறுவதையும் கவனிக்க.",
+    "checkEn": "The sum has imaginary part zero. The difference has real part zero.",
+    "checkTa": "கூடுதலின் கற்பனைப் பகுதியும் வித்தியாசத்தின் மெய்ப்பகுதியும் பூச்சியம்.",
     "steps": [
       {
-        "en": "(i) Let «z = (2+i\\sqrt{3})^{10} + (2-i\\sqrt{3})^{10}». Take the conjugate using «\\overline{z_1+z_2} = \\overline{z_1}+\\overline{z_2}» and «\\overline{w^n} = (\\overline{w})^n».",
-        "ta": "(i) «z»-ன் இணைக்கலப்பெண் «\\overline{z}» காண்க.",
+        "en": "Let z be the sum in (i). Conjugating a sum or a power conjugates each term or base.",
+        "ta": "(i) இல் உள்ள கூடுதலை z என்க. கூடுதலின் இணை என்பது இணைகளின் கூடுதல். அடுக்கின் இணையைக் காண அடியின் இணைக்கு அதே அடுக்கை இடுக.",
         "math": [
-          "\\overline{z} = \\overline{(2+i\\sqrt{3})^{10}} + \\overline{(2-i\\sqrt{3})^{10}} = (2-i\\sqrt{3})^{10} + (2+i\\sqrt{3})^{10} = z \\implies z \\text{ is real.}"
+          "u=2+i\\sqrt3,\\quad z=u^{10}+\\bar u^{10}",
+          "\\bar z=\\bar u^{10}+u^{10}=z",
+          "\\operatorname{Im}z=0"
         ],
         "m": 1
       },
@@ -42614,7 +42617,8 @@ window.SocratesGrade12 = {
         "en": "(ii) Simplify each fraction inside the 15th powers first.",
         "ta": "(ii) முதலில் உள்ளே உள்ள பின்னங்களைச் சுருக்குக.",
         "math": [
-          "\\frac{19+9i}{5-3i} = \\frac{(19+9i)(5+3i)}{34} = 2+3i, \\qquad \\frac{8+i}{1+2i} = \\frac{(8+i)(1-2i)}{5} = 2-3i"
+          "\\frac{(19+9i)(5+3i)}{25+9}=\\frac{68+102i}{34}=2+3i",
+          "\\frac{(8+i)(1-2i)}{1+4}=\\frac{10-15i}{5}=2-3i"
         ],
         "m": 1
       },
@@ -42622,7 +42626,8 @@ window.SocratesGrade12 = {
         "en": "Let «w = (2+3i)^{15} - (2-3i)^{15}» and show «\\overline{w} = -w».",
         "ta": "«w = (2+3i)^{15} - (2-3i)^{15}» எனக் கொண்டு «\\overline{w} = -w» எனக் காட்டுக.",
         "math": [
-          "\\overline{w} = (2-3i)^{15} - (2+3i)^{15} = -w \\implies w \\text{ is purely imaginary.}"
+          "\\bar w=(2-3i)^{15}-(2+3i)^{15}=-w",
+          "2\\operatorname{Re}w=w+\\bar w=0"
         ],
         "m": 1
       }
@@ -42630,10 +42635,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.9": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Add or subtract coordinates before measuring the distance from the origin.",
+    "planTa": "ஆதியிலிருந்து தொலைவை அளக்கும் முன் ஆயங்களைக் கூட்டுக அல்லது கழிக்க.",
+    "checkEn": "The third number is twice the first, so the modulus of their sum must be «3(5)=15».",
+    "checkTa": "மூன்றாம் எண் முதல் எண்ணின் இருமடங்கு. எனவே அவற்றின் கூடுதலின் மட்டு மதிப்பு «3(5)=15».",
     "steps": [
       {
         "en": "Compute each individual modulus using «|x+iy| = \\sqrt{x^2+y^2}».",
@@ -42655,10 +42660,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.10": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Take moduli before multiplying. The two divisors have positive moduli «\\sqrt5» and «2».",
+    "planTa": "பெருக்கும் முன் மட்டு மதிப்புகளைக் காண்க. இரு வகுப்பெண்களின் மட்டு மதிப்புகள் «\\sqrt5», «2» ஆகிய நேர்ம எண்கள்.",
+    "checkEn": "In part (ii), square the answer to recover «2\\cdot13\\cdot25=650».",
+    "checkTa": "பகுதி (ii) இல் விடையை வர்க்கப்படுத்தினால் «2\\cdot13\\cdot25=650» கிடைக்க வேண்டும்.",
     "steps": [
       {
         "en": "Use «|z_1 z_2| = |z_1||z_2|», «|z_1/z_2| = |z_1|/|z_2|», and «|\\overline{z}| = |z|».",
@@ -42672,10 +42677,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.11": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The farthest point has the greatest modulus. Squared distances give the same order.",
+    "planTa": "மிகத் தொலைவிலுள்ள புள்ளியின் மட்டு மதிப்பு மிகப்பெரியது. தொலைவுகளின் வர்க்கங்களுக்கும் அதே வரிசை அமையும்.",
+    "checkEn": "The squared distances are «1,5,9». The last is greatest.",
+    "checkTa": "தொலைவுகளின் வர்க்கங்கள் «1,5,9». கடைசி மதிப்பே மிகப்பெரியது.",
     "steps": [
       {
         "en": "Compute the modulus (distance from the origin) of each point.",
@@ -42696,15 +42701,16 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.12": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "All three numbers are nonzero. Replace their reciprocals by conjugates so the given sum appears.",
+    "planTa": "மூன்று எண்களும் பூச்சியமற்றவை. கொடுத்த கூடுதல் கிடைக்க அவற்றின் தலைகீழிகளுக்குப் பதிலாக இணைகளை எழுதுக.",
+    "checkEn": "Reflection in the real axis preserves the distance of the sum from the origin.",
+    "checkTa": "மெய்யச்சில் எதிரொளித்தாலும் கூடுதலுக்குரிய புள்ளியின் ஆதியிலிருந்தான தொலைவு மாறாது.",
     "steps": [
       {
         "en": "Since «|z_k| = 1», we have «z_k\\overline{z_k} = 1 \\implies \\frac{1}{z_k} = \\overline{z_k}» for «k = 1, 2, 3».",
         "ta": "«|z_k| = 1» என்பதால் «\\frac{1}{z_k} = \\overline{z_k}» ஆகும்.",
         "math": [
+          "z_k\\bar z_k=|z_k|^2=1\\Rightarrow 1/z_k=\\bar z_k",
           "\\left|\\frac{1}{z_1}+\\frac{1}{z_2}+\\frac{1}{z_3}\\right| = |\\overline{z_1}+\\overline{z_2}+\\overline{z_3}| = |\\overline{z_1+z_2+z_3}| = |z_1+z_2+z_3| = 1"
         ],
         "m": 2
@@ -42713,10 +42719,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.13": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The two lengths are fixed. Use their sum and absolute difference to bound the resultant length.",
+    "planTa": "இரு நீளங்களும் நிலையானவை. அவற்றின் கூடுதலும் வித்தியாசத்தின் தனிமதிப்பும் தொகுபயனின் நீளத்திற்கு எல்லைகள் தரும்.",
+    "checkEn": "Taking «z=\\pm 2(3+4i)/5» gives lengths seven and three respectively.",
+    "checkTa": "«z=\\pm 2(3+4i)/5» என எடுத்தால் முறையே ஏழு, மூன்று ஆகிய நீளங்கள் கிடைக்கும்.",
     "steps": [
       {
         "en": "Apply the triangle inequality «|z_1+z_2| \\le |z_1|+|z_2|» and reverse triangle inequality «||z_1|-|z_2|| \\le |z_1+z_2|» with «z_1 = z» and «z_2 = 3+4i».",
@@ -42744,15 +42750,16 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.14": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Name the points in the order given. Each side length is the modulus of the difference of its endpoints.",
+    "planTa": "கொடுத்த வரிசையில் புள்ளிகளுக்குப் பெயரிடுக. முனைப்புள்ளிகளின் கலப்பெண்களை ஒவ்வொரு பக்கத்திற்கும் கழித்து மட்டு மதிப்பைக் காண்க.",
+    "checkEn": "All three squared lengths are three. The sides are equal and nonzero.",
+    "checkTa": "மூன்று பக்க நீளங்களின் வர்க்கங்களும் மூன்று. எனவே பக்கங்கள் சமமானவை, பூச்சியமற்றவை.",
     "steps": [
       {
         "en": "Let «z_1 = 1», «z_2 = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}», and «z_3 = -\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}». Compute the three side lengths.",
         "ta": "«z_1, z_2, z_3» எனக் கொண்டு முக்கோணத்தின் மூன்று பக்க நீளங்களையும் காண்க.",
         "math": [
+          "z_1=1,\\quad z_2=\\tfrac{-1+i\\sqrt3}2,\\quad z_3=\\bar z_2",
           "\\begin{aligned} |z_1 - z_2| &= \\left|\\frac{3}{2} - i\\frac{\\sqrt{3}}{2}\\right| = \\sqrt{\\frac{9}{4}+\\frac{3}{4}} = \\sqrt{3} \\\\ |z_2 - z_3| &= \\left|i\\sqrt{3}\\right| = \\sqrt{3} \\\\ |z_3 - z_1| &= \\left|-\\frac{3}{2} - i\\frac{\\sqrt{3}}{2}\\right| = \\sqrt{\\frac{9}{4}+\\frac{3}{4}} = \\sqrt{3} \\end{aligned}"
         ],
         "m": 2
@@ -42762,15 +42769,16 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.15": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Positive common modulus permits division by each conjugate. A common denominator produces the pairwise products.",
+    "planTa": "பொதுவான மட்டு மதிப்பு நேர்மம் என்பதால் ஒவ்வோர் இணையாலும் வகுக்கலாம். பொதுப்பகுதி அமைத்தால் இரண்டிரண்டு எண்களின் பெருக்கற்பலன்கள் கிடைக்கும்.",
+    "checkEn": "The product has modulus «r^3». Cancelling «r^2» leaves one factor of «r».",
+    "checkTa": "பெருக்கற்பலனின் மட்டு «r^3». «r^2» ஐ நீக்கினால் «r» என்ற ஒரு காரணி எஞ்சும்.",
     "steps": [
       {
         "en": "From «|z_k| = r», we have «z_k \\overline{z_k} = r^2 \\implies z_k = \\dfrac{r^2}{\\overline{z_k}}» for «k=1,2,3».",
         "ta": "«|z_k| = r» என்பதால் «z_k = \\dfrac{r^2}{\\overline{z_k}}» ஆகும்.",
         "math": [
+          "z_k\\bar z_k=r^2>0\\Rightarrow z_k=r^2/\\bar z_k",
           "z_1+z_2+z_3 = r^2\\left(\\frac{1}{\\overline{z_1}}+\\frac{1}{\\overline{z_2}}+\\frac{1}{\\overline{z_3}}\\right) = r^2\\,\\frac{\\overline{z_2 z_3 + z_3 z_1 + z_1 z_2}}{\\overline{z_1 z_2 z_3}}"
         ],
         "m": 1
@@ -42795,16 +42803,17 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.16": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Separate zero before dividing. For unit modulus the conjugate is the reciprocal.",
+    "planTa": "வகுக்கும் முன் பூச்சியத்தைத் தனியாக ஆராய்க. மட்டு மதிப்பு ஒன்று எனில் இணையே தலைகீழியாகும்.",
+    "checkEn": "Zero satisfies the equation directly. Each cube root of unity has «z^2=1/z=\\bar z».",
+    "checkTa": "பூச்சியம் சமன்பாட்டை நிறைவு செய்கிறது. ஒன்றின் ஒவ்வொரு முப்படி மூலத்திற்கும் «z^2=1/z=\\bar z».",
     "steps": [
       {
         "en": "Take moduli on both sides of «z^2 = \\overline{z}».",
         "ta": "இருபுறமும் மட்டு எடுக்க.",
         "math": [
-          "|z|^2 = |z| \\implies |z|(|z|-1) = 0 \\implies |z| = 0 \\text{ or } |z| = 1"
+          "|z|^2=|z|\\Rightarrow |z|(|z|-1)=0",
+          "|z|\\in\\{0,1\\}"
         ],
         "m": 1
       },
@@ -42812,7 +42821,9 @@ window.SocratesGrade12 = {
         "en": "Case 1: «|z|=0 \\implies z = 0» (1 solution). Case 2: «|z|=1 \\implies z\\overline{z} = 1 \\implies \\overline{z} = \\frac{1}{z}».",
         "ta": "நிலை 1: «z = 0» (1 தீர்வு). நிலை 2: «|z|=1 \\implies \\overline{z} = \\frac{1}{z}».",
         "math": [
-          "z^2 = \\frac{1}{z} \\implies z^3 = 1 \\text{ (3 non-zero solutions: } 1, \\omega, \\omega^2\\text{)}"
+          "|z|=1\\Rightarrow z^2=\\bar z=1/z",
+          "z^3=1\\Rightarrow (z-1)(z^2+z+1)=0",
+          "z=1,\\quad z=\\frac{-1\\pm i\\sqrt3}2"
         ],
         "m": 1
       }
@@ -42820,10 +42831,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.17": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Equate the real and imaginary parts of the square. The modulus supplies a second equation in the squares.",
+    "planTa": "வர்க்கத்தின் மெய் மற்றும் கற்பனைப் பகுதிகளை ஒப்பிடுக. மட்டு மதிப்பிலிருந்து வர்க்கங்கள் கொண்ட இன்னொரு சமன்பாடு கிடைக்கும்.",
+    "checkEn": "Both opposite roots square to «8-2-8i=6-8i».",
+    "checkTa": "எதிரெதிர் குறியுள்ள இரு மூலங்களையும் வர்க்கப்படுத்த «8-2-8i=6-8i» கிடைக்கும்.",
     "steps": [
       {
         "en": "Compute «|6-8i| = \\sqrt{6^2 + (-8)^2} = 10».",
@@ -42835,6 +42846,8 @@ window.SocratesGrade12 = {
         "en": "Write a root as «u+iv». Its square gives «u^2-v^2=6» and «2uv=-8». Its modulus gives «u^2+v^2=10». Adding and subtracting the first and last equations fixes the sizes of u and v; their signs must be opposite.",
         "ta": "ஒரு வர்க்கமூலத்தை «u+iv» என்க. வர்க்கப்படுத்தினால் «u^2-v^2=6», «2uv=-8». கலப்பு எண்ணின் மட்டிலிருந்து «u^2+v^2=10». முதல் மற்றும் கடைசிச் சமன்பாடுகளைக் கூட்டியும் கழித்தும் u, v ஆகியவற்றின் அளவுகளைப் பெறலாம். அவற்றின் குறிகள் எதிரெதிராக இருக்க வேண்டும்.",
         "math": [
+          "2u^2=10+6=16,\\quad 2v^2=10-6=4",
+          "uv=-4\\Rightarrow v=-4/u",
           "u^2=8,\\quad v^2=2,\\quad u+iv=\\pm(2\\sqrt{2}-i\\sqrt{2})"
         ],
         "m": 1
@@ -42843,10 +42856,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.18": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Plot the real part horizontally and the imaginary part vertically with equal unit lengths. Compare squared distances.",
+    "planTa": "சம அலகு நீளத்துடன் கிடைமட்டமாக மெய்ப்பகுதியையும் செங்குத்தாகக் கற்பனைப் பகுதியையும் குறித்து தொலைவுகளின் வர்க்கங்களை ஒப்பிடுக.",
+    "checkEn": "By the converse of Pythagoras, the right angle is at B opposite the longest side CA.",
+    "checkTa": "பிதாகரஸ் தேற்றத்தின் மறுதலையால் மிக நீளமான CA பக்கத்திற்கு எதிரே B இல் செங்கோணம் அமையும்.",
     "steps": [
       {
         "en": "Compute «iz» and «z+iz».",
@@ -42875,10 +42888,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.19": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Divide by three so that the coefficient of z inside the distance is one.",
+    "planTa": "தொலைவுக் கோவையில் z இன் கெழு ஒன்று ஆகுமாறு மூன்றால் வகுக்க.",
+    "checkEn": "At «z=3-i/3» the original modulus is four. This point is «4/3» units right of the centre.",
+    "checkTa": "«z=3-i/3» எனில் மூல மட்டு மதிப்பு நான்கு. இப்புள்ளி மையத்திற்கு வலப்புறம் «4/3» அலகுகள் தொலைவில் உள்ளது.",
     "steps": [
       {
         "en": "Factor out 3 inside the modulus to write it in standard circle form «|z - z_0| = r».",
@@ -42899,10 +42912,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.20": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Write the expression as the distance to a fixed point. The strict inequality omits the boundary.",
+    "planTa": "நிலையான புள்ளியிலிருந்து உள்ள தொலைவாக எழுதுக. கண்டிப்பான சமனிலியால் எல்லை வட்டம் சேராது.",
+    "checkEn": "The centre has distance zero. The point «i» has distance two and is excluded.",
+    "checkTa": "மையத்தின் தொலைவு பூச்சியம். «i» என்ற புள்ளியின் தொலைவு இரண்டு என்பதால் அது சேராது.",
     "steps": [
       {
         "en": "Rewrite «|z + 2 - i| < 2» as «|z - (-2 + i)| < 2».",
@@ -42913,7 +42926,9 @@ window.SocratesGrade12 = {
       {
         "en": "This is the set of all points «z» whose distance from «z_0 = -2 + i» is strictly less than «r = 2», i.e., the interior of the circle with centre «(-2, 1)» and radius «2».",
         "ta": "இது «z_0 = -2 + i» புள்ளியிலிருந்து 2 அலகுகளுக்குக் குறைவான தொலைவிலுள்ள புள்ளிகள், அதாவது மையம் «(-2, 1)», ஆரம் «2» கொண்ட வட்டத்தின் உட்பகுதியாகும்.",
-        "math": [],
+        "math": [
+          "z=x+iy,\\quad (x+2)^2+(y-1)^2<4"
+        ],
         "m": 1
       }
     ],
@@ -42921,16 +42936,20 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.21": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Both sides are nonnegative distances or positive constants. Squaring therefore preserves the solution set.",
+    "planTa": "இருபுறமும் குறையற்ற தொலைவுகள் அல்லது நேர்ம மாறிலிகள் உள்ளன. எனவே வர்க்கப்படுத்தினாலும் தீர்வுக்கணம் மாறாது.",
+    "checkEn": "In (i), the midpoint «i/2» is on the line. In (ii), «z=i/2» gives modulus three.",
+    "checkTa": "(i) இல் நடுப்புள்ளி «i/2» கோட்டில் உள்ளது. (ii) இல் «z=i/2» எனில் மட்டு மதிப்பு மூன்று.",
     "steps": [
       {
         "en": "Substitute «z = x + iy» and square both sides in each part.",
         "ta": "«z = x + iy» எனப் பிரதியிட்டு இருபுறமும் வர்க்கப்படுத்தவும்.",
         "math": [
-          "\\begin{aligned} \\text{(i) } & \\sqrt{x^2+y^2} = \\sqrt{x^2+(y-1)^2} \\implies x^2+y^2 = x^2+y^2-2y+1 \\implies 2y - 1 = 0 \\\\ \\text{(ii) } & |(2x-3) + i(2y-1)|^2 = 9 \\implies (2x-3)^2 + (2y-1)^2 = 9 \\implies 4x^2 + 4y^2 - 12x - 4y + 1 = 0 \\end{aligned}"
+          "\\text{(i)}\\quad x^2+y^2=x^2+(y-1)^2",
+          "0=-2y+1\\Rightarrow 2y-1=0",
+          "\\text{(ii)}\\quad (2x-3)^2+(2y-1)^2=9",
+          "4x^2-12x+9+4y^2-4y+1=9",
+          "4x^2+4y^2-12x-4y+1=0"
         ],
         "m": 2
       }
@@ -42938,22 +42957,25 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.22": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Compute one length and one reference angle. Use the signs of both coordinates to select the quadrant.",
+    "planTa": "ஒரு நீளத்தையும் ஒரு சார்புக் கோணத்தையும் கணக்கிடுக. இரு ஆயங்களின் குறிகளால் காற்பகுதியைத் தேர்ந்தெடுக்க.",
+    "checkEn": "Conjugate points have opposite angles here. Pair (i) with (iv) and (ii) with (iii).",
+    "checkTa": "இங்கு இணைப் புள்ளிகளின் கோணங்கள் எதிரெதிர் குறிகளைக் கொண்டவை. (i), (iv) ஐயும் (ii), (iii) ஐயும் இணைத்துப் பார்க்க.",
     "steps": [
       {
         "en": "All four numbers have modulus «r = \\sqrt{(\\pm\\sqrt{3})^2 + (\\pm 1)^2} = 2» and reference angle «\\alpha = \\tan^{-1}\\left|\\frac{y}{x}\\right| = \\tan^{-1}\\frac{1}{\\sqrt{3}} = \\frac{\\pi}{6}».",
         "ta": "நான்கு எண்களுக்கும் மட்டு «r = 2» மற்றும் சார்புக் கோணம் «\\alpha = \\frac{\\pi}{6}» ஆகும்.",
-        "math": [],
+        "math": [
+          "r=\\sqrt{3+1}=2,\\quad\\tan\\alpha=|y/x|=1/\\sqrt3",
+          "0<\\alpha<\\pi/2\\Rightarrow\\alpha=\\pi/6"
+        ],
         "m": 1
       },
       {
         "en": "Determine the principal argument «\\theta \\in (-\\pi, \\pi]» by quadrant:",
         "ta": "காற்பகுதியின் அடிப்படையில் முதன்மை வீச்சு «\\theta \\in (-\\pi, \\pi]» காண்க:",
         "math": [
-          "\\begin{aligned} \\text{(i) Quadrant I: } & \\theta = \\alpha = \\frac{\\pi}{6} \\\\ \\text{(ii) Quadrant II: } & \\theta = \\pi - \\alpha = \\frac{5\\pi}{6} \\\\ \\text{(iii) Quadrant III: } & \\theta = \\alpha - \\pi = -\\frac{5\\pi}{6} \\\\ \\text{(iv) Quadrant IV: } & \\theta = -\\alpha = -\\frac{\\pi}{6} \\end{aligned}"
+          "\\begin{aligned} \\text{(i) I: } & \\theta = \\alpha = \\frac{\\pi}{6} \\\\ \\text{(ii) II: } & \\theta = \\pi - \\alpha = \\frac{5\\pi}{6} \\\\ \\text{(iii) III: } & \\theta = \\alpha - \\pi = -\\frac{5\\pi}{6} \\\\ \\text{(iv) IV: } & \\theta = -\\alpha = -\\frac{\\pi}{6} \\end{aligned}"
         ],
         "m": 1
       }
@@ -42962,15 +42984,16 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.23": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the modulus for the radius. A full turn leaves the point unchanged, so add integer multiples of «2\\pi».",
+    "planTa": "மட்டு மதிப்பை ஆரமாக எடுக்க. முழுச் சுற்றில் புள்ளி மாறாது என்பதால் «2\\pi» இன் முழு எண் மடங்குகளைக் கூட்டுக.",
+    "checkEn": "The first direction gives two negative coordinates. The second gives two positive coordinates.",
+    "checkTa": "முதல் திசையில் இரு ஆயங்களும் எதிர்மம். இரண்டாம் திசையில் இரு ஆயங்களும் நேர்மம்.",
     "steps": [
       {
         "en": "(i) For «-1-i» (Quadrant III): «r = \\sqrt{1+1} = \\sqrt{2}», «\\alpha = \\frac{\\pi}{4}», so «\\theta = \\frac{\\pi}{4} - \\pi = -\\frac{3\\pi}{4}».",
         "ta": "(i) «-1-i» (III காற்பகுதி): «r = \\sqrt{2}», «\\theta = -\\frac{3\\pi}{4}».",
         "math": [
+          "r=\\sqrt{1+1},\\quad \\theta=\\pi/4-\\pi",
           "-1 - i = \\sqrt{2}\\left(\\cos\\left(-\\frac{3\\pi}{4}\\right) + i\\sin\\left(-\\frac{3\\pi}{4}\\right)\\right) = \\sqrt{2}\\left(\\cos\\left(\\frac{3\\pi}{4}+2k\\pi\\right) - i\\sin\\left(\\frac{3\\pi}{4}+2k\\pi\\right)\\right),\\; k \\in \\mathbb{Z}"
         ],
         "m": 1
@@ -42979,6 +43002,7 @@ window.SocratesGrade12 = {
         "en": "(ii) For «1+i\\sqrt{3}» (Quadrant I): «r = \\sqrt{1+3} = 2», «\\theta = \\tan^{-1}(\\sqrt{3}) = \\frac{\\pi}{3}».",
         "ta": "(ii) «1+i\\sqrt{3}» (I காற்பகுதி): «r = 2», «\\theta = \\frac{\\pi}{3}».",
         "math": [
+          "r=\\sqrt{1+3},\\quad \\theta=\\arctan\\sqrt3",
           "1 + i\\sqrt{3} = 2\\left(\\cos\\left(\\frac{\\pi}{3}+2k\\pi\\right) + i\\sin\\left(\\frac{\\pi}{3}+2k\\pi\\right)\\right),\\; k \\in \\mathbb{Z}"
         ],
         "m": 1
@@ -42987,15 +43011,16 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.24": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The numerator lies on the negative real axis. The denominator lies in quadrant I and has modulus two.",
+    "planTa": "தொகுதி எதிர்ம மெய்யச்சில் உள்ளது. பகுதி முதல் காற்பகுதியில் உள்ளது. அதன் மட்டு மதிப்பு இரண்டு.",
+    "checkEn": "Rationalising gives «(-1+i\\sqrt3)/2», a unit point in quadrant II.",
+    "checkTa": "பகுதியை மெய்யெண்ணாக்க «(-1+i\\sqrt3)/2» கிடைக்கும். இது இரண்டாம் காற்பகுதியில் அலகு வட்டத்தில் உள்ளது.",
     "steps": [
       {
         "en": "Subtract the denominator’s argument from the numerator’s. Arguments are measured modulo «2\\pi», so choose the representative in «(-\\pi,\\pi]».",
         "ta": "தொகுதியின் வீச்சிலிருந்து பகுதியின் வீச்சைக் கழிக்க. வீச்சுக் கோணங்கள் «2\\pi»-ன் மடங்குகளால் வேறுபடலாம். «(-\\pi,\\pi]» இடைவெளியில் உள்ள மதிப்பைத் தேர்ந்தெடுக்க.",
         "math": [
+          "\\operatorname{Arg}(-2)=\\pi,\\quad\\arctan\\sqrt3=\\pi/3",
           "\\arg z = \\arg(-2) - \\arg(1+i\\sqrt{3}) = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}"
         ],
         "m": 1
@@ -43011,10 +43036,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.25": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Multiplication combines rotations. Add the two angles using sixths of «\\pi».",
+    "planTa": "பெருக்கும்போது சுழற்சிகள் இணைகின்றன. «\\pi/6» இன் மடங்குகளாக இரு கோணங்களையும் கூட்டுக.",
+    "checkEn": "The product has modulus nine and lies in quadrant III, so both components are negative.",
+    "checkTa": "பெருக்கற்பலனின் மட்டு மதிப்பு ஒன்பது. மூன்றாம் காற்பகுதி என்பதால் இரு கூறுகளும் எதிர்மம்.",
     "steps": [
       {
         "en": "Multiply moduli and add arguments.",
@@ -43036,10 +43061,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.26": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The divisor has modulus four. Its negative angle must be subtracted with its sign.",
+    "planTa": "வகுப்பெண்ணின் மட்டு மதிப்பு நான்கு. அதன் எதிர்மக் கோணத்தைக் குறியுடன் கழிக்க.",
+    "checkEn": "The squared components add to «1/8+1/8=1/4», as required for modulus one half.",
+    "checkTa": "கூறுகளின் வர்க்கங்களின் கூடுதல் «1/8+1/8=1/4». எனவே மட்டு மதிப்பு அரை.",
     "steps": [
       {
         "en": "Divide moduli and subtract arguments.",
@@ -43061,10 +43086,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.27": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Exclude «z=-1» where the quotient fails and «z=1» where its argument fails.",
+    "planTa": "«z=-1» இல் ஈவும் «z=1» இல் அதன் வீச்சும் வரையறுக்கப்படாததால் இரண்டையும் நீக்குக.",
+    "checkEn": "The upper semicircle contains «i», giving quotient «i». The lower semicircle would give the wrong sign.",
+    "checkTa": "மேல் அரைவட்டத்தில் உள்ள «i» க்கு ஈவு «i». கீழ் அரைவட்டத்தில் குறி மாறிவிடும்.",
     "steps": [
       {
         "en": "Rationalize «\\dfrac{z-1}{z+1}» by multiplying by the conjugate «(x+1)-iy».",
@@ -43091,10 +43116,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.28": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Since «\\lvert z\\rvert=1», all integer powers are nonzero and reciprocation reverses the angle.",
+    "planTa": "«\\lvert z\\rvert=1» என்பதால் முழு எண் அடுக்குகள் பூச்சியமற்றவை. தலைகீழி எடுக்கும்போது கோணத்தின் குறி மாறும்.",
+    "checkEn": "The sum is real. The difference has zero real part, as expected for conjugates.",
+    "checkTa": "இணை எண்களின் கூடுதல் மெய்யெண். அவற்றின் வித்தியாசத்தின் மெய்ப்பகுதி பூச்சியம்.",
     "steps": [
       {
         "en": "By De Moivre's theorem, «z^n = \\cos n\\theta + i\\sin n\\theta» and «\\dfrac{1}{z^n} = z^{-n} = \\cos n\\theta - i\\sin n\\theta».",
@@ -43114,10 +43139,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.29": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The sine comes first. Extract the imaginary unit to place cosine first before applying De Moivre’s theorem.",
+    "planTa": "சைன் முதலில் உள்ளது. கற்பனை அலகை வெளியே எடுத்துக் கொசைனை முதலில் எழுதி டி மாய்வர் தேற்றத்தைப் பயன்படுத்துக.",
+    "checkEn": "The original angle is «\\pi/3». Its eighteenth multiple is «6\\pi», three complete turns.",
+    "checkTa": "தொடக்கக் கோணம் «\\pi/3». அதன் பதினெட்டு மடங்கு «6\\pi», அதாவது மூன்று முழுச் சுற்றுகள்.",
     "steps": [
       {
         "en": "Factor out «i» so the base is in standard «\\cos\\theta + i\\sin\\theta» form.",
@@ -43139,10 +43164,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.30": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The denominator is the conjugate of the numerator. Check where both vanish before cancelling.",
+    "planTa": "பகுதி தொகுதியின் இணைக் கலப்பெண். சுருக்கும் முன் இரண்டும் எங்கு பூச்சியமாகும் எனக் காண்க.",
+    "checkEn": "Where defined, the quotient has modulus one, so its thirtieth power also has modulus one.",
+    "checkTa": "வரையறுக்கப்பட்ட இடங்களில் ஈவின் மட்டு மதிப்பு ஒன்று. எனவே அதன் முப்பதாம் அடுக்கின் மட்டு மதிப்பும் ஒன்று.",
     "steps": [
       {
         "en": "Let «z = \\cos 2\\theta + i\\sin 2\\theta». Since «|z|=1», «\\overline{z} = \\frac{1}{z} = \\cos 2\\theta - i\\sin 2\\theta».",
@@ -43164,15 +43189,16 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.31": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Raise the radius to the given power and multiply the angle by the exponent. Remove whole turns.",
+    "planTa": "ஆரத்தைக் கொடுத்த அடுக்கிற்கு உயர்த்தி, கோணத்தை அடுக்கால் பெருக்குக. முழுச் சுற்றுகளை நீக்குக.",
+    "checkEn": "The first angle loses two full turns. The second loses ten, returning to its starting direction.",
+    "checkTa": "முதல் கோணத்தில் இரு முழுச் சுற்றுகள் நீங்கும். இரண்டாவதில் பத்து முழுச் சுற்றுகள் நீங்கி தொடக்கத் திசை கிடைக்கும்.",
     "steps": [
       {
         "en": "(i) Write «1+i = \\sqrt{2}\\left(\\cos\\frac{\\pi}{4}+i\\sin\\frac{\\pi}{4}\\right)» and raise to the 18th power.",
         "ta": "(i) «1+i»-ஐத் துருவ வடிவில் எழுதி 18-ஆம் அடுக்கைக் காண்க.",
         "math": [
+          "r=\\sqrt{1+1},\\quad \\theta=\\arctan 1=\\pi/4",
           "(1+i)^{18} = (\\sqrt{2})^{18}\\left(\\cos\\frac{18\\pi}{4} + i\\sin\\frac{18\\pi}{4}\\right) = 2^9\\left(\\cos\\frac{\\pi}{2} + i\\sin\\frac{\\pi}{2}\\right) = 512i"
         ],
         "m": 1
@@ -43181,6 +43207,7 @@ window.SocratesGrade12 = {
         "en": "(ii) Write «-\\sqrt{3}+3i» (Quadrant II) in polar form with «r = 2\\sqrt{3}» and «\\theta = \\frac{2\\pi}{3}».",
         "ta": "(ii) «-\\sqrt{3}+3i» (II காற்பகுதி) துருவ வடிவம் «r = 2\\sqrt{3}, \\theta = \\frac{2\\pi}{3}» எழுதி 31-ஆம் அடுக்கைக் காண்க.",
         "math": [
+          "r=\\sqrt{3+9},\\quad\\theta=\\pi-\\arctan\\sqrt3",
           "(-\\sqrt{3}+3i)^{31} = (2\\sqrt{3})^{31}\\left(\\cos\\frac{62\\pi}{3} + i\\sin\\frac{62\\pi}{3}\\right) = (2\\sqrt{3})^{31}\\left(\\cos\\frac{2\\pi}{3} + i\\sin\\frac{2\\pi}{3}\\right) = (2\\sqrt{3})^{31}\\left(-\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}\\right)"
         ],
         "m": 1
@@ -43189,10 +43216,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.32": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Cubing triples an angle. Divide every whole turn by three to obtain directions one third of a turn apart.",
+    "planTa": "முப்படி எடுக்கும்போது கோணம் மும்மடங்காகும். முழுச் சுற்றுகளை மூன்றால் வகுத்தால் மூன்றில் ஒரு சுற்று இடைவெளியுள்ள திசைகள் கிடைக்கும்.",
+    "checkEn": "The next index «k=3» gives a full turn and repeats the first root.",
+    "checkTa": "அடுத்த குறியீடு «k=3» ஒரு முழுச் சுற்றைத் தருவதால் முதல் மூலமே மீண்டும் கிடைக்கும்.",
     "steps": [
       {
         "en": "Write «z^3 = 1 = \\cos(2k\\pi) + i\\sin(2k\\pi)» and take cube roots for «k = 0, 1, 2».",
@@ -43215,10 +43242,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.33": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "A fourth power multiplies angles by four. Divide full turns by four to get successive right angles.",
+    "planTa": "நான்காம் அடுக்கில் கோணம் நான்கு மடங்காகும். முழுச் சுற்றுகளை நான்கால் வகுக்க அடுத்தடுத்த செங்கோணங்கள் கிடைக்கும்.",
+    "checkEn": "Squaring the four numbers gives «1,-1,1,-1». Squaring again gives one each time.",
+    "checkTa": "நான்கு எண்களையும் வர்க்கப்படுத்த «1,-1,1,-1» கிடைக்கும். மீண்டும் வர்க்கப்படுத்த ஒவ்வொன்றும் ஒன்று ஆகும்.",
     "steps": [
       {
         "en": "Write «z^4 = 1 = e^{i2k\\pi}» and take fourth roots for «k = 0, 1, 2, 3».",
@@ -43239,15 +43266,16 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.34": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The target lies on the negative imaginary axis. Divide its possible angles by three and take the cube root of its modulus.",
+    "planTa": "இலக்கு எதிர்ம கற்பனை அச்சில் உள்ளது. அதன் கோணங்களை மூன்றால் வகுத்து மட்டு மதிப்பின் முப்படி மூலத்தைக் காண்க.",
+    "checkEn": "Each radius cubes to eight. Tripling each angle gives «-\\pi/2» up to full turns.",
+    "checkTa": "ஒவ்வோர் ஆரத்தின் முப்படியும் எட்டு. கோணங்களை மும்மடங்காக்கி முழுச் சுற்றுகளை நீக்கினால் «-\\pi/2» கிடைக்கும்.",
     "steps": [
       {
         "en": "Rewrite as «z^3 = -8i = 8\\left(\\cos\\left(-\\frac{\\pi}{2}+2k\\pi\\right) + i\\sin\\left(-\\frac{\\pi}{2}+2k\\pi\\right)\\right)».",
         "ta": "«z^3 = -8i»-ஐத் துருவ வடிவில் எழுதுக.",
         "math": [
+          "z^3=-8i=8e^{i(-\\pi/2+2k\\pi)}",
           "z = \\sqrt[3]{8}\\left(\\cos\\left(\\frac{-\\pi+4k\\pi}{6}\\right) + i\\sin\\left(\\frac{-\\pi+4k\\pi}{6}\\right)\\right),\\quad k = 0, 1, 2"
         ],
         "m": 1
@@ -43269,15 +43297,16 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.35": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The point is in quadrant I. Divide its argument plus each complete turn by three.",
+    "planTa": "புள்ளி முதல் காற்பகுதியில் உள்ளது. அதன் வீச்சுடன் முழுச் சுற்றுகளைக் கூட்டி மூன்றால் வகுக்க.",
+    "checkEn": "Adjacent angles differ by «2\\pi/3». A fourth index would repeat the first direction.",
+    "checkTa": "அடுத்தடுத்த கோணங்களின் வித்தியாசம் «2\\pi/3». நான்காவது கோணம் முதல் திசையையே தரும்.",
     "steps": [
       {
         "en": "Write «\\sqrt{3} + i = 2\\left(\\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}\\right)».",
         "ta": "«\\sqrt{3} + i»-ஐத் துருவ வடிவில் எழுதுக.",
         "math": [
+          "r=\\sqrt{3+1}=2,\\quad \\theta=\\arctan(1/\\sqrt3)=\\pi/6",
           "z = \\sqrt[3]{2}\\left(\\cos\\left(\\frac{\\frac{\\pi}{6}+2k\\pi}{3}\\right) + i\\sin\\left(\\frac{\\frac{\\pi}{6}+2k\\pi}{3}\\right)\\right) = 2^{1/3}\\left(\\cos\\left(\\frac{\\pi+12k\\pi}{18}\\right) + i\\sin\\left(\\frac{\\pi+12k\\pi}{18}\\right)\\right),\\; k=0,1,2"
         ],
         "m": 1
@@ -43294,10 +43323,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.36": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Equal chords subtend equal central angles. Divide a full turn equally among the three sides.",
+    "planTa": "சம நாண்கள் மையத்தில் சம கோணங்களைத் தாங்கும். முழுச் சுற்றை மூன்று பக்கங்களுக்கும் சமமாகப் பிரிக்க.",
+    "checkEn": "Both new points have modulus two. One further rotation returns to the given vertex.",
+    "checkTa": "புதிய இரு புள்ளிகளின் மட்டு மதிப்பும் இரண்டு. மேலும் ஒரு சுழற்சி கொடுத்த உச்சியைத் தரும்.",
     "steps": [
       {
         "en": "Since the triangle is equilateral and inscribed in «|z|=2», rotating «z_1» counterclockwise by «\\frac{2\\pi}{3}» and «\\frac{4\\pi}{3}» gives «z_2» and «z_3».",

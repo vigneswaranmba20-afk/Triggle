@@ -4735,42 +4735,42 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,2,g12-ch2-ex2.9-q7,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,repaired,Constructed the boundary point on the ray from the origin through 2−i.,
 12,2,g12-ch2-ex2.9-q8,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,repaired,"Verified both endpoints, English minimum 1 and Tamil maximum 3, preserving the documented key discrepancy.",work-numbers|final-numbers
 12,2,g12-ch2-ex2.9-q9,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,compliant,The cancellation at unit modulus explicitly excludes −1.,
-12,2,g12-ch2-example-2.1,en,example,1,61,5,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.10,en,example,1,76,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-example-2.11,en,example,1,77,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.12,en,example,1,77,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.13,en,example,1,77,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.14,en,example,1,78,1,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.15,en,example,1,78,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.16,en,example,1,79,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.17,en,example,1,80,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.18,en,example,1,81,3,geometric hypotheses,1,blocked,Reasoning and translation review open,work-inline|work-numbers
-12,2,g12-ch2-example-2.19,en,example,1,82,2,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.2,en,example,1,66,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-example-2.20,en,example,1,82,2,geometric hypotheses,1,blocked,Reasoning and translation review open,work-inline|work-numbers
-12,2,g12-ch2-example-2.21,en,example,1,82,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.22,en,example,1,86,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.23,en,example,1,87,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline|final-numbers|final-inline
-12,2,g12-ch2-example-2.24,en,example,1,88,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline|work-numbers
-12,2,g12-ch2-example-2.25,en,example,1,89,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.26,en,example,1,90,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-example-2.27,en,example,1,90,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.28,en,example,1,92,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.29,en,example,1,92,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-example-2.3,en,example,1,70,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.30,en,example,1,92,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.31,en,example,1,93,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.32,en,example,1,97,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-example-2.33,en,example,1,97,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-inline|final-numbers|final-inline
-12,2,g12-ch2-example-2.34,en,example,1,98,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.35,en,example,1,99,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.36,en,example,1,99,1,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.4,en,example,1,71,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-example-2.5,en,example,1,71,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.6,en,example,1,71,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-example-2.7,en,example,1,72,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline|work-numbers
-12,2,g12-ch2-example-2.8,en,example,1,72,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.9,en,example,1,76,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
+12,2,g12-ch2-example-2.1,en,example,1,61,5,"givens, intermediate work and conclusion",1,compliant,"Verified the five cycles including the negative exponent, two-term remainder and exponent sum 820.",work-numbers|work-inline
+12,2,g12-ch2-example-2.10,en,example,1,76,1,"givens, intermediate work and conclusion",1,repaired,Verified positive divisor moduli and the product norm 650.,
+12,2,g12-ch2-example-2.11,en,example,1,77,2,"givens, intermediate work and conclusion",1,repaired,"Compared squared distances one, five and nine.",work-numbers|work-inline
+12,2,g12-ch2-example-2.12,en,example,1,77,1,"givens, intermediate work and conclusion",1,repaired,Added the unit product identity and the reflection interpretation of conjugation.,work-numbers|work-inline
+12,2,g12-ch2-example-2.13,en,example,1,77,2,"givens, intermediate work and conclusion",1,repaired,Verified both bounds by parallel and antiparallel choices.,work-numbers|work-inline
+12,2,g12-ch2-example-2.14,en,example,1,78,1,geometric hypotheses,1,repaired,Identified each vertex and checked all three positive side lengths.,work-numbers|work-inline
+12,2,g12-ch2-example-2.15,en,example,1,78,3,"givens, intermediate work and conclusion",1,repaired,Explained the positive common radius and cancellation of squared factors.,work-numbers|work-inline
+12,2,g12-ch2-example-2.16,en,example,1,79,2,equivalence and substitution,1,repaired,Separated zero and factored the cubic for all three remaining roots.,work-numbers|work-inline
+12,2,g12-ch2-example-2.17,en,example,1,80,2,factorization and root checks,1,repaired,Derived the squared components and constrained their signs by the product.,work-numbers|work-inline
+12,2,g12-ch2-example-2.18,en,example,1,81,3,geometric hypotheses,1,repaired,Identified the plot axes and proved the right angle at B by the converse theorem.,work-inline|work-numbers
+12,2,g12-ch2-example-2.19,en,example,1,82,2,geometric hypotheses,1,repaired,Checked the centre and radius with a point on the horizontal diameter.,work-numbers|work-inline
+12,2,g12-ch2-example-2.2,en,example,1,66,3,"givens, intermediate work and conclusion",1,compliant,Subtracting the component equations gives y=1 then x=2.,work-inline
+12,2,g12-ch2-example-2.20,en,example,1,82,2,geometric hypotheses,1,repaired,Gave the open disc inequality and checked the excluded boundary point i.,work-inline|work-numbers
+12,2,g12-ch2-example-2.21,en,example,1,82,1,"givens, intermediate work and conclusion",1,repaired,Justified squaring and expanded the Cartesian terms for both loci.,work-numbers|work-inline
+12,2,g12-ch2-example-2.22,en,example,1,86,2,"givens, intermediate work and conclusion",1,repaired,Derived the reference angle and compared conjugate quadrants in both languages.,work-numbers|work-inline
+12,2,g12-ch2-example-2.23,en,example,1,87,2,"givens, intermediate work and conclusion",1,repaired,Supplied the reference angles for quadrants III and I with periodic directions.,work-numbers|work-inline|final-numbers|final-inline
+12,2,g12-ch2-example-2.24,en,example,1,88,2,"givens, intermediate work and conclusion",1,repaired,Confirmed the principal argument by rationalising to the second quadrant.,work-inline|work-numbers
+12,2,g12-ch2-example-2.25,en,example,1,89,2,angle range and denominators,1,repaired,Verified modulus nine and both negative signs for the angle 7π/6.,guidance-numbers|guidance-inline|work-numbers|work-inline
+12,2,g12-ch2-example-2.26,en,example,1,90,2,angle range and denominators,1,repaired,Checked the negative denominator angle and squared modulus one quarter.,
+12,2,g12-ch2-example-2.27,en,example,1,90,2,"givens, intermediate work and conclusion",1,repaired,Distinguished the pole from the zero quotient and checked the upper arc.,work-numbers|work-inline
+12,2,g12-ch2-example-2.28,en,example,1,92,2,angle range and denominators,1,repaired,Checked nonzero integer powers and conjugate sum and difference properties.,work-numbers|work-inline
+12,2,g12-ch2-example-2.29,en,example,1,92,2,angle range and denominators,1,repaired,Confirmed the eighteenth power by counting three full turns.,work-inline
+12,2,g12-ch2-example-2.3,en,example,1,70,3,"givens, intermediate work and conclusion",1,compliant,Conjugate multiplication gives −33+56i over 169.,work-numbers|work-inline
+12,2,g12-ch2-example-2.30,en,example,1,92,2,angle range and denominators,1,repaired,Checked the unit modulus after cancellation away from the excluded angles.,work-numbers|work-inline
+12,2,g12-ch2-example-2.31,en,example,1,93,2,"givens, intermediate work and conclusion",1,repaired,Derived the two initial radii and angles and counted full rotations.,work-numbers|work-inline
+12,2,g12-ch2-example-2.32,en,example,1,97,2,factorization and root checks,1,repaired,Justified the three distinct directions and the repeated fourth index.,
+12,2,g12-ch2-example-2.33,en,example,1,97,2,factorization and root checks,1,repaired,Checked fourth powers by repeated squaring of the four quarter-turn roots.,work-inline|final-numbers|final-inline
+12,2,g12-ch2-example-2.34,en,example,1,98,2,equivalence and substitution,1,repaired,Established the polar target −8i and checked all three tripled angles.,work-numbers|work-inline
+12,2,g12-ch2-example-2.35,en,example,1,99,2,factorization and root checks,1,repaired,Derived the radius and angle and checked spacing of the three cube roots.,work-numbers|work-inline
+12,2,g12-ch2-example-2.36,en,example,1,99,1,geometric hypotheses,1,repaired,Explained the equal central angles and checked closure on the circle of radius two.,work-numbers|work-inline
+12,2,g12-ch2-example-2.4,en,example,1,71,3,"givens, intermediate work and conclusion",1,compliant,The reciprocal pair i and −i gives the ordered cube difference −2i.,
+12,2,g12-ch2-example-2.5,en,example,1,71,3,"givens, intermediate work and conclusion",1,compliant,The excluded value 5i is avoided by the solution 2+3i.,work-numbers|work-inline
+12,2,g12-ch2-example-2.6,en,example,1,71,2,"givens, intermediate work and conclusion",1,compliant,Conjugate multiplication produces 10−24i over 52 with both components reduced.,
+12,2,g12-ch2-example-2.7,en,example,1,72,2,"givens, intermediate work and conclusion",1,repaired,Established the nonzero norm 26 and checked multiplication by the inverse.,work-inline|work-numbers
+12,2,g12-ch2-example-2.8,en,example,1,72,3,"givens, intermediate work and conclusion",1,repaired,Replaced English-only conclusions with real and imaginary component tests and expanded both conjugate products.,work-numbers|work-inline
+12,2,g12-ch2-example-2.9,en,example,1,76,2,"givens, intermediate work and conclusion",1,repaired,Checked the three distances and the scaled sum of the first and third points.,work-inline
 12,2,g12-ch2-ex2.1-q1,ta,exercise,1,68,2,"givens, intermediate work and conclusion",1,repaired,Remainders 3 and 2 give −i−1 by the fourth-power cycle.,
 12,2,g12-ch2-ex2.1-q2,ta,exercise,1,68,2,"givens, intermediate work and conclusion",1,repaired,Negative exponent −1869 equals 4(−468)+3. Subtracting −i gives 1+i.,work-numbers|work-inline
 12,2,g12-ch2-ex2.1-q3,ta,exercise,1,68,2,"givens, intermediate work and conclusion",1,compliant,Three groups of four each have zero sum.,work-numbers|work-inline
@@ -4883,42 +4883,42 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,2,g12-ch2-ex2.9-q7,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,repaired,Constructed the boundary point on the ray from the origin through 2−i.,
 12,2,g12-ch2-ex2.9-q8,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,repaired,"Verified both endpoints, English minimum 1 and Tamil maximum 3, preserving the documented key discrepancy.",work-numbers|final-numbers
 12,2,g12-ch2-ex2.9-q9,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,compliant,The cancellation at unit modulus explicitly excludes −1.,
-12,2,g12-ch2-example-2.1,ta,example,1,67,5,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.10,ta,example,1,82,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-example-2.11,ta,example,1,83,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.12,ta,example,1,83,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.13,ta,example,1,83,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.14,ta,example,1,84,1,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.15,ta,example,1,84,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.16,ta,example,1,85,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.17,ta,example,1,86,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.18,ta,example,1,87,3,geometric hypotheses,1,blocked,Reasoning and translation review open,work-inline|work-numbers
-12,2,g12-ch2-example-2.19,ta,example,1,88,2,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.2,ta,example,1,72,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-example-2.20,ta,example,1,88,2,geometric hypotheses,1,blocked,Reasoning and translation review open,work-inline|work-numbers
-12,2,g12-ch2-example-2.21,ta,example,1,88,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.22,ta,example,1,92,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.23,ta,example,1,93,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline|final-numbers|final-inline
-12,2,g12-ch2-example-2.24,ta,example,1,94,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline|work-numbers
-12,2,g12-ch2-example-2.25,ta,example,1,95,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.26,ta,example,1,96,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-example-2.27,ta,example,1,96,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.28,ta,example,1,98,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.29,ta,example,1,98,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-example-2.3,ta,example,1,76,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.30,ta,example,1,98,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.31,ta,example,1,99,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.32,ta,example,1,103,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-example-2.33,ta,example,1,103,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-inline|final-numbers|final-inline
-12,2,g12-ch2-example-2.34,ta,example,1,104,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.35,ta,example,1,105,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.36,ta,example,1,105,1,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.4,ta,example,1,77,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-example-2.5,ta,example,1,77,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.6,ta,example,1,77,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-example-2.7,ta,example,1,78,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline|work-numbers
-12,2,g12-ch2-example-2.8,ta,example,1,78,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-example-2.9,ta,example,1,82,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
+12,2,g12-ch2-example-2.1,ta,example,1,67,5,"givens, intermediate work and conclusion",1,compliant,"Verified the five cycles including the negative exponent, two-term remainder and exponent sum 820.",work-numbers|work-inline
+12,2,g12-ch2-example-2.10,ta,example,1,82,1,"givens, intermediate work and conclusion",1,repaired,Verified positive divisor moduli and the product norm 650.,
+12,2,g12-ch2-example-2.11,ta,example,1,83,2,"givens, intermediate work and conclusion",1,repaired,"Compared squared distances one, five and nine.",work-numbers|work-inline
+12,2,g12-ch2-example-2.12,ta,example,1,83,1,"givens, intermediate work and conclusion",1,repaired,Added the unit product identity and the reflection interpretation of conjugation.,work-numbers|work-inline
+12,2,g12-ch2-example-2.13,ta,example,1,83,2,"givens, intermediate work and conclusion",1,repaired,Verified both bounds by parallel and antiparallel choices.,work-numbers|work-inline
+12,2,g12-ch2-example-2.14,ta,example,1,84,1,geometric hypotheses,1,repaired,Identified each vertex and checked all three positive side lengths.,work-numbers|work-inline
+12,2,g12-ch2-example-2.15,ta,example,1,84,3,"givens, intermediate work and conclusion",1,repaired,Explained the positive common radius and cancellation of squared factors.,work-numbers|work-inline
+12,2,g12-ch2-example-2.16,ta,example,1,85,2,equivalence and substitution,1,repaired,Separated zero and factored the cubic for all three remaining roots.,work-numbers|work-inline
+12,2,g12-ch2-example-2.17,ta,example,1,86,2,factorization and root checks,1,repaired,Derived the squared components and constrained their signs by the product.,work-numbers|work-inline
+12,2,g12-ch2-example-2.18,ta,example,1,87,3,geometric hypotheses,1,repaired,Identified the plot axes and proved the right angle at B by the converse theorem.,work-inline|work-numbers
+12,2,g12-ch2-example-2.19,ta,example,1,88,2,geometric hypotheses,1,repaired,Checked the centre and radius with a point on the horizontal diameter.,work-numbers|work-inline
+12,2,g12-ch2-example-2.2,ta,example,1,72,3,"givens, intermediate work and conclusion",1,compliant,Subtracting the component equations gives y=1 then x=2.,work-inline
+12,2,g12-ch2-example-2.20,ta,example,1,88,2,geometric hypotheses,1,repaired,Gave the open disc inequality and checked the excluded boundary point i.,work-inline|work-numbers
+12,2,g12-ch2-example-2.21,ta,example,1,88,1,"givens, intermediate work and conclusion",1,repaired,Justified squaring and expanded the Cartesian terms for both loci.,work-numbers|work-inline
+12,2,g12-ch2-example-2.22,ta,example,1,92,2,"givens, intermediate work and conclusion",1,repaired,Derived the reference angle and compared conjugate quadrants in both languages.,work-numbers|work-inline
+12,2,g12-ch2-example-2.23,ta,example,1,93,2,"givens, intermediate work and conclusion",1,repaired,Supplied the reference angles for quadrants III and I with periodic directions.,work-numbers|work-inline|final-numbers|final-inline
+12,2,g12-ch2-example-2.24,ta,example,1,94,2,"givens, intermediate work and conclusion",1,repaired,Confirmed the principal argument by rationalising to the second quadrant.,work-inline|work-numbers
+12,2,g12-ch2-example-2.25,ta,example,1,95,2,angle range and denominators,1,repaired,Verified modulus nine and both negative signs for the angle 7π/6.,guidance-numbers|guidance-inline|work-numbers|work-inline
+12,2,g12-ch2-example-2.26,ta,example,1,96,2,angle range and denominators,1,repaired,Checked the negative denominator angle and squared modulus one quarter.,
+12,2,g12-ch2-example-2.27,ta,example,1,96,2,"givens, intermediate work and conclusion",1,repaired,Distinguished the pole from the zero quotient and checked the upper arc.,work-numbers|work-inline
+12,2,g12-ch2-example-2.28,ta,example,1,98,2,angle range and denominators,1,repaired,Checked nonzero integer powers and conjugate sum and difference properties.,work-numbers|work-inline
+12,2,g12-ch2-example-2.29,ta,example,1,98,2,angle range and denominators,1,repaired,Confirmed the eighteenth power by counting three full turns.,work-inline
+12,2,g12-ch2-example-2.3,ta,example,1,76,3,"givens, intermediate work and conclusion",1,compliant,Conjugate multiplication gives −33+56i over 169.,work-numbers|work-inline
+12,2,g12-ch2-example-2.30,ta,example,1,98,2,angle range and denominators,1,repaired,Checked the unit modulus after cancellation away from the excluded angles.,work-numbers|work-inline
+12,2,g12-ch2-example-2.31,ta,example,1,99,2,"givens, intermediate work and conclusion",1,repaired,Derived the two initial radii and angles and counted full rotations.,work-numbers|work-inline
+12,2,g12-ch2-example-2.32,ta,example,1,103,2,factorization and root checks,1,repaired,Justified the three distinct directions and the repeated fourth index.,
+12,2,g12-ch2-example-2.33,ta,example,1,103,2,factorization and root checks,1,repaired,Checked fourth powers by repeated squaring of the four quarter-turn roots.,work-inline|final-numbers|final-inline
+12,2,g12-ch2-example-2.34,ta,example,1,104,2,equivalence and substitution,1,repaired,Established the polar target −8i and checked all three tripled angles.,work-numbers|work-inline
+12,2,g12-ch2-example-2.35,ta,example,1,105,2,factorization and root checks,1,repaired,Derived the radius and angle and checked spacing of the three cube roots.,work-numbers|work-inline
+12,2,g12-ch2-example-2.36,ta,example,1,105,1,geometric hypotheses,1,repaired,Explained the equal central angles and checked closure on the circle of radius two.,work-numbers|work-inline
+12,2,g12-ch2-example-2.4,ta,example,1,77,3,"givens, intermediate work and conclusion",1,compliant,The reciprocal pair i and −i gives the ordered cube difference −2i.,
+12,2,g12-ch2-example-2.5,ta,example,1,77,3,"givens, intermediate work and conclusion",1,compliant,The excluded value 5i is avoided by the solution 2+3i.,work-numbers|work-inline
+12,2,g12-ch2-example-2.6,ta,example,1,77,2,"givens, intermediate work and conclusion",1,compliant,Conjugate multiplication produces 10−24i over 52 with both components reduced.,
+12,2,g12-ch2-example-2.7,ta,example,1,78,2,"givens, intermediate work and conclusion",1,repaired,Established the nonzero norm 26 and checked multiplication by the inverse.,work-inline|work-numbers
+12,2,g12-ch2-example-2.8,ta,example,1,78,3,"givens, intermediate work and conclusion",1,repaired,Replaced English-only conclusions with real and imaginary component tests and expanded both conjugate products.,work-numbers|work-inline
+12,2,g12-ch2-example-2.9,ta,example,1,82,2,"givens, intermediate work and conclusion",1,repaired,Checked the three distances and the scaled sum of the first and third points.,work-inline
 12,3,g12-ch3-ex3.1-q1,en,exercise,1,114,3,dimensions and units,1,blocked,Reasoning and translation review open,
 12,3,g12-ch3-ex3.1-q10,en,exercise,1,115,3,factorization and root checks,1,blocked,Reasoning and translation review open,
 12,3,g12-ch3-ex3.1-q2-i,en,exercise,1,114,2,factorization and root checks,1,blocked,Reasoning and translation review open,
