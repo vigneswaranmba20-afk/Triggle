@@ -2,10 +2,16 @@ const PREFIX='samacheer-g12-preview-'+self.registration.scope+'-';
 const CACHE=PREFIX+'__REV__';
 const FILES=__FILES__;
 const REV=CACHE.slice(PREFIX.length);
+const revisionEntry=new URL('./revision/',self.registration.scope);
+const revisionLegacy=new URL('./revision/index.html',self.registration.scope);
+function precacheUrl(path){
+  const target=new URL(path,self.registration.scope);
+  return target.href===revisionLegacy.href?revisionEntry:target;
+}
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
   // Ignore stale HTTP-cache entries while installing the complete revision.
-  await cache.addAll(FILES.map(path=>new Request(new URL(path,self.registration.scope),{cache:'reload'})));
+  await cache.addAll(FILES.map(path=>new Request(precacheUrl(path),{cache:'reload'})));
   await self.skipWaiting();
 })()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
@@ -22,6 +28,17 @@ self.addEventListener('fetch',e=>{
       try{const fresh=await fetch(e.request,{cache:'no-cache'});if(fresh.ok||fresh.status<500)return fresh;}catch{}
       return await cache.match('./')||Response.error();
     }
+    // Pages clean URLs can turn index.html into a followed redirect. Never
+    // replay that cached response to a navigation (redirect mode is manual).
+    if(e.request.mode==='navigate'&&[revisionEntry.pathname,revisionLegacy.pathname].includes(url.pathname)){
+      if(url.pathname===revisionLegacy.pathname){
+        const target=new URL(revisionEntry);target.search=url.search;
+        return Response.redirect(target.href,302);
+      }
+      const saved=await cache.match(revisionEntry.href);
+      if(saved&&saved.ok&&!saved.redirected)return saved;
+      return fetch(e.request);
+    }
     // Serve a versioned URL from this cache ONLY when it belongs to this revision.
     // Unknown/new revisions must reach the network, not a previous release's asset.
     if(url.search==='?v='+REV){
@@ -29,8 +46,6 @@ self.addEventListener('fetch',e=>{
       const cached=await cache.match(url.href);
       if(cached)return cached;
     }
-    if(url.pathname===scope.pathname+'revision/')url.pathname+='index.html';
-    if(url.pathname===scope.pathname+'revision/index.html')url.search='';
     const hit=await cache.match(url.href);
     return hit||fetch(e.request);
   })());
