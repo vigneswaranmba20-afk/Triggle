@@ -167,7 +167,7 @@
   "g12-ch1-ex1.1-q12": {
     "status": "repaired",
     "reason": "Detailed matrix proof or calculation",
-    "sha256": "f5a6be4cf511be34fba50fe411c990edd4a4f2c4beab33e06f27cf56ef2a8ebc"
+    "sha256": "6848e7eb562f67f5d8ef47b78c487500a67506b1b8869829c65f58e6f7920741"
   },
   "g12-ch1-ex1.1-q13": {
     "status": "repaired",
@@ -182,7 +182,7 @@
   "g12-ch1-ex1.1-q15": {
     "status": "repaired",
     "reason": "Detailed matrix proof or calculation",
-    "sha256": "2972acf97e18e82af36066b8280ad2fc02933ca9d70741eb7738f0e79d825e84"
+    "sha256": "c5249de0d4ed5441637584e5742ed3225057380bee3e2aa97b829c9fbdd68b72"
   },
   "g12-ch1-ex1.3-q1-i": {
     "status": "repaired",
@@ -237,7 +237,7 @@
   "g12-ch1-ex1.8-q4": {
     "status": "repaired",
     "reason": "Intermediate matrix derivation",
-    "sha256": "0816d0c8b87abe05c0704bb0063af9dfbc1b1d071af7fada7dd466e206ace398"
+    "sha256": "aa630260722fdeab9c68f8e941c9087cb4712ffaa8e287b85e8560c3583abfba"
   },
   "g12-ch1-ex1.8-q5": {
     "status": "repaired",
@@ -252,7 +252,7 @@
   "g12-ch1-ex1.8-q10": {
     "status": "repaired",
     "reason": "Intermediate matrix derivation",
-    "sha256": "096431da4ddaafdb3f9993601c28a37f8ab1742f29c401aceb42ace43ce2115c"
+    "sha256": "411ecee05d41caf9657078cf26bba4845487c4cb69988d86252779109270ffe6"
   },
   "g12-ch1-ex1.8-q11": {
     "status": "repaired",
@@ -277,12 +277,12 @@
   "g12-ch1-ex1.8-q16": {
     "status": "repaired",
     "reason": "Intermediate matrix derivation",
-    "sha256": "bbcac3ca12d472dc0298a90310383b99192ccb3e4dab7b13737009db839c9028"
+    "sha256": "2e7edda932c8bdcc8e7ff7fd2d25b33565465c1bcb94a2bb074ee93b17586c41"
   },
   "g12-ch1-ex1.8-q17": {
     "status": "repaired",
     "reason": "Intermediate matrix derivation",
-    "sha256": "805c217f18dc9a5dadced18f92f182a1d7a1940a2f61dc2c63f4fef2173e855c"
+    "sha256": "86bf10503e035fe89344b5178dd0153464ac2ead290335ebd273f88ea7a3080d"
   },
   "g12-ch1-ex1.8-q18": {
     "status": "compliant",

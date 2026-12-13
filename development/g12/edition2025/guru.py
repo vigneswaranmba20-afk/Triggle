@@ -281,7 +281,7 @@ def methods():
                       "சேர்ப்புப் பண்பால் B-யும் அதன் நேர்மாறும் அடுத்தடுத்து வருகின்றன. பெருக்குவதற்கு முன் ஏழில் ஒரு பங்கை வெளியே எடுக்க.",
                       r'A=AI_2=A(BB^{-1})=(AB)B^{-1}=CB^{-1}'),
                 multiply('A',[[14,7],[7,7]],[[2,3],[-1,-5]],r'\dfrac17','='+matrix([[3,1],[1,-2]])),
-                multiply('AB',[[3,1],[1,-2]],b,result='=C')]],
+                multiply('AB',[[3,1],[1,-2]],b,result='=C',indexed=True)]],
         '13': [[*inverse('A',[[1,-1],[2,0]]), *inverse('B',[[3,-2],[1,1]]),
                 block("Cancel A on the left and B on the right. The same operations on C fix the order of the product.",
                       "இடப்புறம் A-ஐயும் வலப்புறம் B-ஐயும் நீக்குக. C-க்கும் இதே செயல்களைச் செய்யும்போது பெருக்கல் வரிசை கிடைக்கிறது.",
@@ -294,8 +294,8 @@ def methods():
                 block("Each encoded row is a message row multiplied by A. Multiplying on the right by its inverse restores the original row.",
                       "ஒவ்வொரு செய்தி நிரையையும் வலப்புறம் A-ஆல் பெருக்கிக் குறியிட்டுள்ளனர். வலப்புறம் அதன் நேர்மாற்றால் பெருக்கினால் மூல நிரை கிடைக்கும்.",
                       r'(RA)A^{-1}=R(AA^{-1})=R'),
-                multiply(r'[2,-3]A^{-1}',[[2,-3]],cipher),
-                multiply(r'[20,4]A^{-1}',[[20,4]],cipher),
+                multiply(r'[2,-3]A^{-1}',[[2,-3]],cipher,indexed=True),
+                multiply(r'[20,4]A^{-1}',[[20,4]],cipher,indexed=True),
                 block("Read the numbers in row order. Each gives the position of a letter in the English alphabet.",
                       "நிரை வரிசையில் எண்களைப் படிக்க. ஒவ்வோர் எண்ணும் ஆங்கில அகரவரிசையில் ஓர் எழுத்தின் இடத்தைக் குறிக்கிறது.",
                       r'8\to H,\quad 5\to E,\quad 12\to L,\quad 16\to P',r'\mathrm{HELP}')]],
@@ -428,7 +428,7 @@ def extra_steps():
         block("The unknown is on the left. Multiply on the right by the inverse of the given factor. Check the result in the original order.",
               "தெரியாத அணி இடப்புறம் உள்ளது. கொடுத்த காரணியின் நேர்மாற்றால் வலப்புறம் பெருக்குக. மூல வரிசையில் விடையைச் சரிபார்க்க.",
               r'A=6I_2M^{-1}=6\left(\dfrac16\right)'+matrix([[4,2],[-1,1]])),
-        multiply('AM',[[4,2],[-1,1]],[[1,-2],[1,4]],result='=6I_2')]}
+        multiply('AM',[[4,2],[-1,1]],[[1,-2],[1,4]],result='=6I_2',indexed=True)]}
     extra['ex1.8-q5']={1:[block(
         "Subtract matching entries. To compare the result with the choices, calculate the inverse and look for a common factor.",
         "ஒத்த இடங்களிலுள்ள உறுப்புகளைக் கழிக்க. விடைகளை ஒப்பிட நேர்மாற்றைக் கணக்கிட்டுப் பொதுக் காரணியைக் காண்க.",
@@ -439,17 +439,17 @@ def extra_steps():
         "இரண்டாவதாகக் கொடுத்த அணியை M என்க. M-இன் நேர்மாறு A ஆகும். முதலில் கொடுத்த பெருக்கற்பலனில் நேர்மாறுகள் எதிர் வரிசையில் உள்ளன.",
         r'M=A^{-1},\quad M^{-1}=A',r'(AB)^{-1}A=B^{-1}(A^{-1}A)=B^{-1}'),
         *inverse('M',[[1,-1],[-2,3]]),
-        multiply(r'B^{-1}=(AB)^{-1}A',[[12,-17],[-19,27]],[[3,1],[2,1]])]}
+        multiply(r'B^{-1}=(AB)^{-1}A',[[12,-17],[-19,27]],[[3,1],[2,1]],indexed=True)]}
     extra['ex1.8-q16']={1:[block(
         "The nonzero determinant ensures the inverse exists. Multiply both sides on the right by A to isolate the scalar times the identity.",
         "அணிக்கோவை பூச்சியமற்றதால் நேர்மாறு உண்டு. மாறிலியையும் அலகணியையும் ஒரு பக்கம் பெற இருபுறமும் வலப்புறம் A-ஆல் பெருக்குக.",
         r'\det A=2(-2)-3(5)=-19\ne0',r'\lambda(A^{-1}A)=A^2'),
-        multiply('A^2',[[2,3],[5,-2]],[[2,3],[5,-2]])]}
+        multiply('A^2',[[2,3],[5,-2]],[[2,3],[5,-2]],indexed=True)]}
     extra['ex1.8-q17']={1:[block(
         "The adjoint of a product reverses the order. Use the given adjoint of B on the left, then the adjoint of A.",
         "பெருக்கற்பலனின் சேர்ப்பு அணியில் வரிசை மாறும். இடப்புறம் B-இன் சேர்ப்பு அணியையும் வலப்புறம் A-இன் சேர்ப்பு அணியையும் பயன்படுத்துக.",
         r'\operatorname{adj}(AB)=\operatorname{adj}(B)\operatorname{adj}(A)'),
-        multiply(r'\operatorname{adj}(AB)',[[1,-2],[-3,1]],[[2,3],[4,-1]])]}
+        multiply(r'\operatorname{adj}(AB)',[[1,-2],[-3,1]],[[2,3],[4,-1]],indexed=True)]}
     coeff = [[2,-1,1],[-1,2,-1],[1,-1,2]]
     extra['ex1.8-q24']={1:[block(
         "The inverse condition gives four times the identity. Entry (1, 3) must vanish. Use it to find x, then check all entries.",
