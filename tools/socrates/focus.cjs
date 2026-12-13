@@ -67,4 +67,39 @@ add('g12-ch12-binary-operations-and-modular-arithmetic','discrete','Discrete and
  'A count of objects takes separate whole-number values. A position on a unit segment can take any real value from zero to one.','பொருள்களின் எண்ணிக்கை தனித்த முழு எண் மதிப்புகளைக் கொள்ளும். ஓரலகு நீளக் கோட்டுத்துண்டில் நிலை பூச்சியம் முதல் ஒன்று வரையுள்ள எந்த மெய்யெண்ணாகவும் இருக்கலாம்.','definition');
 add('complex-lab-8','unity','Roots of unity','ஒன்றின் படிமூலங்கள்',t`\begin{aligned}w_k&=\operatorname{cis}(2k\pi/n)\\ w_k^n&=1,\quad k=0,\ldots,n-1\end{aligned}`,
  'For a positive integer n these n points divide the unit circle equally. The first is 1. Taking k = n returns to 1.','மிகை முழு எண் n எனில் இந்த n புள்ளிகள் அலகு வட்டத்தைச் சமமாகப் பிரிக்கின்றன. முதல் புள்ளி 1. மீண்டும் k = n என வைத்தால் 1 கிடைக்கும்.');
+const para='g9-ch4-section-4.3';
+add(para,'opposite-sides','Opposite sides','எதிர்ப்பக்கங்கள்',t`AB=CD,\qquad BC=DA`,
+ 'Name the vertices of parallelogram ABCD in order. Opposite sides have equal lengths. Adjacent sides can differ.',
+ 'ABCD என்ற இணைகரத்தின் முனைகளை வரிசையாகக் குறிக்கவும். எதிர்ப்பக்கங்களின் நீளங்கள் சமம். அடுத்தடுத்த பக்கங்களின் நீளங்கள் வேறுபடலாம்.','theorem');
+add(para,'diagonal','One diagonal','ஒரு மூலைவிட்டம்',t`\triangle ABC\cong\triangle CDA`,
+ 'In parallelogram ABCD, diagonal AC is common to the triangles. The parallel sides give two pairs of equal alternate interior angles.',
+ 'ABCD என்ற இணைகரத்தில் AC என்ற மூலைவிட்டம் இரு முக்கோணங்களுக்கும் பொதுவானது. இணைப்பக்கங்களால் இரு சோடி ஒன்றுவிட்ட உட்கோணங்கள் சமமாகின்றன.','theorem');
+add(para,'opposite-angles','Opposite angles','எதிர்க்கோணங்கள்',t`\angle A=\angle C,\qquad \angle B=\angle D`,
+ 'In parallelogram ABCD, opposite angles are equal. Adjacent angles add to 180°.',
+ 'ABCD என்ற இணைகரத்தில் எதிர்க்கோணங்கள் சமம். அடுத்தடுத்த இரு கோணங்களின் கூடுதல் 180°.','theorem');
+add(para,'midpoint','Intersection of the diagonals','மூலைவிட்டங்களின் வெட்டுப்புள்ளி',t`AO=OC,\qquad BO=OD`,
+ 'In parallelogram ABCD, AC and BD meet at O. Each diagonal bisects the other. This does not make their lengths equal.',
+ 'ABCD என்ற இணைகரத்தில் AC, BD ஆகியவை O இல் வெட்டுகின்றன. மூலைவிட்டங்கள் ஒன்றையொன்று இரு சமக்கூறிடும். அவற்றின் நீளங்கள் சமமாக இருக்க வேண்டியதில்லை.','theorem');
+add(para,'equal-areas','Same base and parallels','ஒரே அடிப்பக்கமும் ஒரே சோடி இணைகோடுகளும்',t`A_1=A_2=bh`,
+ 'Parallelograms on the same base between the same parallels have equal area. Multiply the base length b by the perpendicular height h, even when the sloping sides differ.',
+ 'ஒரே அடிப்பக்கத்தின் மீது ஒரே சோடி இணைகோடுகளுக்கு இடையே உள்ள இணைகரங்களின் பரப்பளவுகள் சமம். சாய்வுப் பக்கங்கள் வேறுபட்டாலும் அடிப்பக்க நீளம் b ஐச் செங்குத்து உயரம் h ஆல் பெருக்குக.','theorem');
+add('g10-ch2-gcd','subtract','Subtract and repeat','கழித்து மீண்டும் கணக்கிடுதல்',t`\gcd(a,b)=\gcd(a-b,b)`,
+ 'For positive integers a > b, every common divisor divides their difference. Adding b back shows the converse.',
+ 'a > b என்ற மிகை முழு எண்களின் ஒவ்வொரு பொது வகுத்தியும் அவற்றின் வித்தியாசத்தை வகுக்கும். மீண்டும் b ஐக் கூட்டினால் மறுதலையும் கிடைக்கும்.','theorem');
+add('g10-ch2-primes','unique-product','Unique prime factorisation','பகாக் காரணிகளின் தனித்தன்மை',t`n=p_1p_2\cdots p_k,\quad k\ge 1`,
+ 'Every integer n greater than 1 has a unique list of prime factors up to order, counting repeated factors. A prime has just one factor in this list.',
+ '1 ஐ விடப் பெரிய ஒவ்வொரு முழு எண்ணையும் பகா எண்களின் பெருக்கற்பலனாக ஒரே விதத்தில் எழுதலாம். வரிசை மட்டும் மாறலாம். மீண்டும் வரும் காரணிகளையும் எண்ணுக. ஒரு பகா எண்ணுக்குப் பட்டியலில் அந்த எண் மட்டுமே இருக்கும்.','theorem');
+add('g10-ch2-congruence','combine','Combine congruences','மட்டு ஒருங்கிசைவுகளை இணைத்தல்',t`\begin{aligned}a+c&\equiv b+d\pmod m\\a-c&\equiv b-d\pmod m\\ac&\equiv bd\pmod m\end{aligned}`,
+ 'Use integers and one positive modulus m. If a and b have the same remainder, and c and d have the same remainder, you may add, subtract or multiply the pairs.',
+ 'முழு எண்களை ஒரே மிகை முழு எண் m ஆல் வகுக்கவும். a, b ஆகியவற்றின் மீதிகள் சமமாகவும் c, d ஆகியவற்றின் மீதிகள் சமமாகவும் இருந்தால் சோடிகளைக் கூட்டலாம், கழிக்கலாம் அல்லது பெருக்கலாம்.','theorem');
+add('g10-ch2-congruence','shift','Add or multiply by the same integer','ஒரே முழு எண்ணைக் கூட்டுதல் அல்லது அதனால் பெருக்குதல்',t`\begin{aligned}a+c&\equiv b+c\pmod m\\ac&\equiv bc\pmod m\end{aligned}`,
+ 'If integers a and b are congruent modulo a positive integer m, these statements hold for any integer c. Cancellation needs a separate check.',
+ 'a, b என்ற முழு எண்கள் மட்டு m இல் ஒருங்கிசைவானவை என்க. m ஒரு மிகை முழு எண் எனில் எந்த முழு எண் c க்கும் இவை பொருந்தும். பொதுக் காரணியை நீக்கும் முன் அது செல்லுமா எனச் சரிபார்க்கவும்.','theorem');
+const ops='g12-ch12-binary-operations-and-modular-arithmetic';
+add(ops,'unique-unit','Uniqueness of the identity','சமனி உறுப்பின் தனித்தன்மை',t`e=e*f=f`,
+ 'If e and f are both two-sided identities for the same binary operation, evaluating their product in two ways shows they coincide.',
+ 'ஒரே இருமச் செயலிக்கு e, f இரண்டும் இருபுறச் சமனி உறுப்புகள் எனில் அவற்றின் பெருக்கற்பலனை இரு வழிகளில் காணும்போது அவை சமம் என அறியலாம்.','theorem');
+add(ops,'unique-inverse','When is the inverse unique?','நேர்மாறு எப்போது தனித்தது?',t`\begin{aligned}b&=b*e=b*(a*c)\\&=(b*a)*c=e*c=c\end{aligned}`,
+ 'Assume an associative binary operation with two-sided identity e. If b and c are two-sided inverses of a, regrouping proves they are equal. Closure alone does not justify regrouping.',
+ 'இருமச் செயலிக்குச் சேர்ப்புப் பண்பும் இருபுறச் சமனி உறுப்பு e உம் உள்ளதாகக் கொள்க. a இன் இருபுற நேர்மாறுகள் b, c எனில் அடைப்புக்குறிகளை மாற்றி அவை சமம் எனக் காட்டலாம். அடைவுப் பண்பு மட்டும் இதற்குப் போதாது.','theorem');
 module.exports=notes;

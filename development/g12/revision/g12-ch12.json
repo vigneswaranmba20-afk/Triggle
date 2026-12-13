@@ -46,6 +46,32 @@
             "en": "A count of objects takes separate whole-number values. A position on a unit segment can take any real value from zero to one.",
             "ta": "பொருள்களின் எண்ணிக்கை தனித்த முழு எண் மதிப்புகளைக் கொள்ளும். ஓரலகு நீளக் கோட்டுத்துண்டில் நிலை பூச்சியம் முதல் ஒன்று வரையுள்ள எந்த மெய்யெண்ணாகவும் இருக்கலாம்."
           }
+        },
+        {
+          "id": "unique-unit",
+          "type": "theorem",
+          "title": {
+            "en": "Uniqueness of the identity",
+            "ta": "சமனி உறுப்பின் தனித்தன்மை"
+          },
+          "tex": "e=e*f=f",
+          "text": {
+            "en": "If e and f are both two-sided identities for the same binary operation, evaluating their product in two ways shows they coincide.",
+            "ta": "ஒரே இருமச் செயலிக்கு e, f இரண்டும் இருபுறச் சமனி உறுப்புகள் எனில் அவற்றின் பெருக்கற்பலனை இரு வழிகளில் காணும்போது அவை சமம் என அறியலாம்."
+          }
+        },
+        {
+          "id": "unique-inverse",
+          "type": "theorem",
+          "title": {
+            "en": "When is the inverse unique?",
+            "ta": "நேர்மாறு எப்போது தனித்தது?"
+          },
+          "tex": "\\begin{aligned}b&=b*e=b*(a*c)\\\\&=(b*a)*c=e*c=c\\end{aligned}",
+          "text": {
+            "en": "Assume an associative binary operation with two-sided identity e. If b and c are two-sided inverses of a, regrouping proves they are equal. Closure alone does not justify regrouping.",
+            "ta": "இருமச் செயலிக்குச் சேர்ப்புப் பண்பும் இருபுறச் சமனி உறுப்பு e உம் உள்ளதாகக் கொள்க. a இன் இருபுற நேர்மாறுகள் b, c எனில் அடைப்புக்குறிகளை மாற்றி அவை சமம் எனக் காட்டலாம். அடைவுப் பண்பு மட்டும் இதற்குப் போதாது."
+          }
         }
       ],
       "entries": [

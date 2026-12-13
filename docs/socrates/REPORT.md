@@ -8,16 +8,16 @@
 
 | Grade | Chapter revision routes tested / expected | Numbered sections mapped | Existing lesson routes integrated | New numerical applications | Linked or retained applications | Revision records |
 | --- | --- | --- | --- | --- | --- | --- |
-| 9 | 9 / 9 | 58 | 58 | 50 | 8 | 93 |
-| 10 | 8 / 8 | 56 | 97 | 97 | 0 | 110 |
-| 12 | 12 / 12 | 91 | 63 | 10 | 53 | 191 |
-| Total | 29 / 29 | 205 | 218 | 157 | 61 | 394 |
+| 9 | 9 / 9 | 58 | 58 | 50 | 8 | 98 |
+| 10 | 8 / 8 | 56 | 97 | 97 | 0 | 114 |
+| 12 | 12 / 12 | 91 | 63 | 10 | 53 | 193 |
+| Total | 29 / 29 | 205 | 218 | 157 | 61 | 405 |
 
 All three grade indexes passed English and Tamil navigation checks. All 218 inventoried routes have the shared learning architecture. Zero inventoried routes remain outside it. All 218 still carry a review flag for educational completeness. The number of missing microconcepts is undetermined.
 
 - [Lesson inventory](coverage.json) records stable routes, source modules, English and Tamil titles, existing teaching and check signals, applications, revision IDs and review status. Existing renderer fields are evidence of availability. A missing field does not prove a lesson lacks that material.
 - [Chapter audit](revision-audit.json) links the 2025 source hashes and opening pages to individual section candidates and chapter-specific uncertainties. There are 192 section numbers with native tags and 13 with supplemental cross-references. Ten of the latter are introductions. Matrix sections 1.3, 1.4 and 1.5 are linked to row operations, solution methods and consistency. Check the actual content before treating these mappings as complete.
-- The stored classification gives 303 formula records, 22 theorem records, 40 definition records, 26 rules and 3 tables. An aligned expression may contain several equations. **Zero records in any category carry full bilingual source and mathematical sign-off.** The 394 records passed link checks. Spot checks and bounded mathematical tests cover a subset of statements.
+- The stored classification gives 303 formula records, 33 theorem records, 40 definition records, 26 rules and 3 tables. An aligned expression may contain several equations. **Zero records in any category carry full bilingual source and mathematical sign-off.** The 405 records passed link checks. Spot checks and bounded mathematical tests cover a subset of statements.
 - Runtime packs are emitted from the existing lesson sources plus original qualifications and summaries in [tools/socrates](../../tools/socrates). Revision and the lesson extension share these packs. The legacy renderers still own their original explanations and diagrams. No new official exercise transcriptions were introduced.
 
 ## What changed
@@ -83,7 +83,7 @@ I compared the 22 statements below with page images in both languages and record
 | 10 | 6 | Side ratios, complementary angles, all 30 standard-angle cells and trigonometric identities |
 | 12 | 6 | Polar form, principal interval, powers, root index range and roots of unity |
 
-The comparisons cover 9 definitions, 10 formulas, one rule, one theorem and one table. **372 additional revision entries lack this item-specific evidence.** Some statements were already present elsewhere in a chapter. Six more revision entries now give the proper subset example, disjoint sets, symmetric difference, associativity, De Morgan’s laws for differences and roots of unity. The strict subset sign follows the book. Negative signed zero on the imaginary axis input now yields the same principal argument π for a negative real number as positive zero does. Root indices outside the positive integers are rejected. The numerical suite also tested 89 acute angles and the spacing of the first 36 sets of roots of unity.
+The comparisons cover 9 definitions, 10 formulas, one rule, one theorem and one table. At that point 372 entries lacked item-specific evidence. See the later theorem checks below. Some statements were already present elsewhere in a chapter. Six more revision entries now give the proper subset example, disjoint sets, symmetric difference, associativity, De Morgan’s laws for differences and roots of unity. The strict subset sign follows the book. Negative signed zero on the imaginary axis input now yields the same principal argument π for a negative real number as positive zero does. Root indices outside the positive integers are rejected. The numerical suite also tested 89 acute angles and the spacing of the first 36 sets of roots of unity.
 
 The separate Grade 9 Probability and Grade 10 Relations tests passed. Dots in 17 lesson IDs exposed a CSS selector error in the new keyboard test. The corrected exact ID match also checks uniqueness. All 73 cases in the seven affected chapters and all eight Grade 9 Set Language cases passed the repeat tests. The local Grade 10 independent practice suite reported different scroll accessibility attributes for a Tamil prompt on direct and in-app navigation. The test was retained for a repeat run.
 
@@ -94,6 +94,24 @@ The [third CI run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/
 The independent practice failure reproduced twice in local Chromium. The full lesson had 335 pixels available for a Tamil coordinate expression, versus 344 in practice. The original keyboard scrolling logic correctly found overflow in only one view. The practice prompt now uses the lesson width and insets. Both layouts measured 335 pixels with the same accessible scrolling attributes. Full regression results are tracked separately.
 
 Added 115 targeted wrong responses for a total of 157. Numerical checks require a distinct finite wrong value and both languages for its feedback. Browser checks now enter each targeted value followed by the correct answer, inspect the localized response and exercise the three help controls. These explanations target likely reasoning. They cannot infer a student's actual reasoning from a number.
+
+## Numbered theorem and definition review
+
+The [numbered review list](numbered-review.csv) locates 209 distinct grade, chapter, category and number combinations from the eight 2025 editions. It points to 91 candidate record links and 118 topics to inspect for omissions. A label can occur in a proof, a converse or more than one definition. Grade 12 Definition 7.8 occurs with two meanings on English Volume 2 PDF pages 38 and 44 and Tamil pages 39 and 45. Use both the page and the context. An item without a number does not appear in this list. The counts cannot establish how many additional records are needed.
+
+Added 11 theorem entries. Grade 9 now separates five results about parallelograms. Grade 10 adds subtraction in the Euclidean algorithm, unique factorization and two congruence results. Grade 12 distinguishes uniqueness of a two-sided identity from uniqueness of an inverse. The proof of Theorem 12.2 regroups a product. The revision statement makes associativity explicit and the numerical suite includes a nonassociative counterexample.
+
+Direct English and Tamil page comparisons now cover statements within 48 records, including those 11 additions. The other 15 new comparisons cover chord bisection, cyclic quadrilaterals, six geometry theorems, parallel and skew distances, plane reflection, Rolle’s theorem, the mean value theorem, associativity and two-sided identities and inverses. The audit specifies where only one direction or one part of a combined record was checked.
+
+| Grade | Records with a compared statement | Records without an item comparison |
+| --- | ---: | ---: |
+| 9 | 17 | 81 |
+| 10 | 16 | 98 |
+| 12 | 15 | 178 |
+
+This is statement evidence within 16 formula, 21 theorem, 9 definition, 1 table and 1 rule records. **357 records lack item-specific comparisons.** All remain held for complete syllabus reconciliation and bilingual review. The mathematical test suite now includes 4,950 subtraction pairs, 36,300 congruence tuples and 144 parallelogram cases.
+
+The earlier candidate at 8c600105 passed a fresh 250-case local route sweep, navigation, history, text enlargement, staged Cloudflare browser checks and the independent practice test on both Chromium and WebKit. Its local performance samples added 46,261, 47,855 and 37,371 encoded bytes in grade order. Check the current head and CI separately before release.
 
 ## Candidate paths
 

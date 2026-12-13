@@ -930,6 +930,121 @@
         "record": "rules/0"
       },
       {
+        "id": "g9-ch4-section-4.3-opposite-sides",
+        "topic": "g9-ch4-section-4.3",
+        "type": "theorem",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "4.3 Theorem 1",
+          "en": [
+            {
+              "pdf": 159,
+              "printed": 153
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 170,
+              "printed": 164
+            }
+          ],
+          "reason": "Parallel sides give equal alternate angles. ASA across diagonal AC matches AB with CD and BC with DA.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g9-ch4-section-4.3-diagonal",
+        "topic": "g9-ch4-section-4.3",
+        "type": "theorem",
+        "record": "ideas/1",
+        "comparison": {
+          "section": "4.3 Theorem 2",
+          "en": [
+            {
+              "pdf": 159,
+              "printed": 153
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 171,
+              "printed": 165
+            }
+          ],
+          "reason": "The endpoint angles on the shared diagonal agree in reverse order by parallelism. ASA gives ABC congruent to CDA.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g9-ch4-section-4.3-opposite-angles",
+        "topic": "g9-ch4-section-4.3",
+        "type": "theorem",
+        "record": "ideas/2",
+        "comparison": {
+          "section": "4.3 Theorem 3",
+          "en": [
+            {
+              "pdf": 160,
+              "printed": 154
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 171,
+              "printed": 165
+            }
+          ],
+          "reason": "Adjacent angles have sum 180 degrees by parallelism, so angles opposite each other are supplements of the same angle.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g9-ch4-section-4.3-midpoint",
+        "topic": "g9-ch4-section-4.3",
+        "type": "theorem",
+        "record": "ideas/3",
+        "comparison": {
+          "section": "4.3 Theorem 4",
+          "en": [
+            {
+              "pdf": 160,
+              "printed": 154
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 172,
+              "printed": 166
+            }
+          ],
+          "reason": "Take vertices 0, u, u+v and v for noncollinear u and v. Both diagonal midpoints are (u+v)/2.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g9-ch4-section-4.3-equal-areas",
+        "topic": "g9-ch4-section-4.3",
+        "type": "theorem",
+        "record": "ideas/4",
+        "comparison": {
+          "section": "4.3 Theorem 5",
+          "en": [
+            {
+              "pdf": 161,
+              "printed": 155
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 173,
+              "printed": 167
+            }
+          ],
+          "reason": "With a common horizontal base and parallel opposite edge, each horizontal section has constant length b over the same height h.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
         "id": "g9-ch4-section-4.4-r1",
         "topic": "g9-ch4-section-4.4",
         "type": "formula",
@@ -939,13 +1054,47 @@
         "id": "g9-ch4-section-4.5-r1",
         "topic": "g9-ch4-section-4.5",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 7",
+          "en": [
+            {
+              "pdf": 169,
+              "printed": 163
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 180,
+              "printed": 174
+            }
+          ],
+          "reason": "Only the perpendicular from the centre to a chord. M must be the foot on AB. The right triangles have equal radii and share OM, giving AM = MB.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g9-ch4-section-4.6-r1",
         "topic": "g9-ch4-section-4.6",
         "type": "theorem",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 12",
+          "en": [
+            {
+              "pdf": 177,
+              "printed": 171
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 188,
+              "printed": 182
+            }
+          ],
+          "reason": "For a convex cyclic quadrilateral in boundary order, opposite inscribed angles intercept arcs totalling 360 degrees, so each opposite pair sums to 180 degrees.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g9-ch4-section-4.7-r1",
@@ -1962,6 +2111,29 @@
         "record": "rules/0"
       },
       {
+        "id": "g10-ch2-gcd-subtract",
+        "topic": "g10-ch2-gcd",
+        "type": "theorem",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Chapter 2 Theorem 3",
+          "en": [
+            {
+              "pdf": 47,
+              "printed": 41
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 48,
+              "printed": 42
+            }
+          ],
+          "reason": "The sets of common positive divisors agree by subtracting and then adding b. Their maxima coincide.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
         "id": "g10-ch2-bezout-r1",
         "topic": "g10-ch2-bezout",
         "type": "formula",
@@ -1986,6 +2158,29 @@
         "record": "ideas/0"
       },
       {
+        "id": "g10-ch2-primes-unique-product",
+        "topic": "g10-ch2-primes",
+        "type": "theorem",
+        "record": "ideas/1",
+        "comparison": {
+          "section": "Chapter 2 Theorem 4",
+          "en": [
+            {
+              "pdf": 50,
+              "printed": 44
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 50,
+              "printed": 44
+            }
+          ],
+          "reason": "Induct by splitting composites into smaller factors. Euclid’s lemma matches each prime in one factorization to an equal prime in the other. Cancel until none remain.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
         "id": "g10-ch2-modulo-r1",
         "topic": "g10-ch2-modulo",
         "type": "formula",
@@ -1996,6 +2191,52 @@
         "topic": "g10-ch2-congruence",
         "type": "formula",
         "record": "rules/0"
+      },
+      {
+        "id": "g10-ch2-congruence-combine",
+        "topic": "g10-ch2-congruence",
+        "type": "theorem",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Chapter 2 Theorem 5",
+          "en": [
+            {
+              "pdf": 54,
+              "printed": 48
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 55,
+              "printed": 49
+            }
+          ],
+          "reason": "The new differences are sums and differences of multiples of m. For multiplication use ac-bd = c(a-b)+b(c-d).",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g10-ch2-congruence-shift",
+        "topic": "g10-ch2-congruence",
+        "type": "theorem",
+        "record": "ideas/1",
+        "comparison": {
+          "section": "Chapter 2 Theorem 6",
+          "en": [
+            {
+              "pdf": 54,
+              "printed": 48
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 55,
+              "printed": 49
+            }
+          ],
+          "reason": "The differences are a-b and c(a-b), both divisible by m even for negative c. Multiplication by 2 modulo 4 cannot distinguish 0 from 2.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch2-sequence-r1",
@@ -2504,25 +2745,93 @@
         "id": "g10-ch4-bpt-thales-r1",
         "topic": "g10-ch4-bpt-thales",
         "type": "theorem",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 1",
+          "en": [
+            {
+              "pdf": 178,
+              "printed": 172
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 183,
+              "printed": 177
+            }
+          ],
+          "reason": "For interior D and E, parallelism gives similar triangles ADE and ABC. Write AD/AB = AE/AC = k with 0 < k < 1. The three displayed ratios are k/(1-k), 1/k and 1/(1-k). Check Tamil label order separately.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch4-converse-bpt-r1",
         "topic": "g10-ch4-converse-bpt",
         "type": "theorem",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 2",
+          "en": [
+            {
+              "pdf": 179,
+              "printed": 173
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 185,
+              "printed": 179
+            }
+          ],
+          "reason": "For interior D and E, equal partition ratios give AD/AB = AE/AC. With angle A common, similarity yields equal corresponding angles and parallel lines. Check Tamil label order separately.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch4-angle-bisector-r1",
         "topic": "g10-ch4-angle-bisector",
         "type": "theorem",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 3",
+          "en": [
+            {
+              "pdf": 180,
+              "printed": 174
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 186,
+              "printed": 180
+            }
+          ],
+          "reason": "For the internal bisector, the two triangle areas are in ratio BD/DC by the shared altitude, and AB/AC by the shared AD and equal included angles.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch4-converse-abt-r1",
         "topic": "g10-ch4-converse-abt",
         "type": "theorem",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 4",
+          "en": [
+            {
+              "pdf": 181,
+              "printed": 175
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 187,
+              "printed": 181
+            }
+          ],
+          "reason": "The actual internal bisector gives this same positive ratio. There is a unique such dividing point on the open segment BC, giving the converse.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch4-triangle-construction-r1",
@@ -2534,13 +2843,47 @@
         "id": "g10-ch4-pythagoras-r1",
         "topic": "g10-ch4-pythagoras",
         "type": "theorem",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 5",
+          "en": [
+            {
+              "pdf": 190,
+              "printed": 184
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 196,
+              "printed": 190
+            }
+          ],
+          "reason": "Compared the forward direction only. The edition uses a different right-angle vertex. With legs a,b and hypotenuse c, projecting the legs onto c gives projections a²/c and b²/c summing to c. The reverse direction requires a separate check.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch4-circles-tangents-r1",
         "topic": "g10-ch4-circles-tangents",
         "type": "theorem",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 6",
+          "en": [
+            {
+              "pdf": 196,
+              "printed": 190
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 203,
+              "printed": 197
+            }
+          ],
+          "reason": "Compared the alternate-segment line only. In the printed figure PB is tangent at P and the inscribed angle PSQ subtends chord PQ on the corresponding side. The first line uses separate diagram labels.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch4-circles-tangents-radius",
@@ -4867,13 +5210,47 @@
         "id": "g12-ch6-lines-planes-and-reflection-r1",
         "topic": "g12-ch6-lines-planes-and-reflection",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "6.7.6 Theorem 6.13",
+          "en": [
+            {
+              "pdf": 259,
+              "printed": 251
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 282,
+              "printed": 274
+            }
+          ],
+          "reason": "For parallel lines the parallelogram area divided by the length of a nonzero direction gives their separation. Adding a multiple of that direction leaves the cross product unchanged.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch6-lines-planes-and-reflection-r2",
         "topic": "g12-ch6-lines-planes-and-reflection",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "6.7.6 Theorem 6.14",
+          "en": [
+            {
+              "pdf": 259,
+              "printed": 251
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 283,
+              "printed": 275
+            }
+          ],
+          "reason": "For skew lines the absolute scalar projection of their displacement onto a common unit normal gives the distance. The cross product must be nonzero.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch6-lines-planes-and-reflection-r3",
@@ -4897,7 +5274,24 @@
         "id": "g12-ch6-lines-planes-and-reflection-r6",
         "topic": "g12-ch6-lines-planes-and-reflection",
         "type": "formula",
-        "record": "rules/5"
+        "record": "rules/5",
+        "comparison": {
+          "section": "6.9.1",
+          "en": [
+            {
+              "pdf": 282,
+              "printed": 274
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 308,
+              "printed": 300
+            }
+          ],
+          "reason": "Compared the vector reflection formula only. The displacement is parallel to the nonzero normal, the midpoint satisfies the plane equation and a second reflection restores the point. See the independent witness. Do not infer the component expansion from this check.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       }
     ],
     "status": "chapter opening checked, exhaustive item reconciliation pending",
@@ -5096,13 +5490,47 @@
         "id": "g12-ch7-mean-value-theorem-r1",
         "topic": "g12-ch7-mean-value-theorem",
         "type": "theorem",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 7.3",
+          "en": [
+            {
+              "pdf": 22,
+              "printed": 18
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 23,
+              "printed": 19
+            }
+          ],
+          "reason": "Subtract the secant line from the function. The difference meets the stated Rolle hypotheses, so its derivative vanishes at an interior point. The strict interval condition keeps the denominator nonzero.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch7-mean-value-theorem-rolle",
         "topic": "g12-ch7-mean-value-theorem",
         "type": "theorem",
-        "record": "ideas/0"
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Theorem 7.2",
+          "en": [
+            {
+              "pdf": 19,
+              "printed": 15
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 20,
+              "printed": 16
+            }
+          ],
+          "reason": "For a < b, continuity on the closed interval guarantees extrema. If endpoint values coincide, a nonconstant function has an interior extremum and differentiability gives zero derivative there. Constants satisfy the result too.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch7-series-and-indeterminate-forms-r1",
@@ -6071,13 +6499,47 @@
         "id": "g12-ch12-binary-operations-and-modular-arithmetic-r1",
         "topic": "g12-ch12-binary-operations-and-modular-arithmetic",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "12.2.2",
+          "en": [
+            {
+              "pdf": 232,
+              "printed": 228
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 245,
+              "printed": 241
+            }
+          ],
+          "reason": "Compared associativity only. Verified both parenthesizations of addition modulo 3 on all 27 triples. Closure and associativity are distinct properties.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch12-binary-operations-and-modular-arithmetic-r2",
         "topic": "g12-ch12-binary-operations-and-modular-arithmetic",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "12.2.2",
+          "en": [
+            {
+              "pdf": 232,
+              "printed": 228
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 245,
+              "printed": 241
+            }
+          ],
+          "reason": "Compared two-sided identity and inverse definitions. Addition modulo 3 has identity 0 and respective inverses 0, 2 and 1, tested on both sides. Do not infer uniqueness from closure.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch12-binary-operations-and-modular-arithmetic-r3",
@@ -6102,6 +6564,52 @@
         "topic": "g12-ch12-binary-operations-and-modular-arithmetic",
         "type": "definition",
         "record": "ideas/0"
+      },
+      {
+        "id": "g12-ch12-binary-operations-and-modular-arithmetic-unique-unit",
+        "topic": "g12-ch12-binary-operations-and-modular-arithmetic",
+        "type": "theorem",
+        "record": "ideas/1",
+        "comparison": {
+          "section": "12.2.2 Theorem 12.1",
+          "en": [
+            {
+              "pdf": 232,
+              "printed": 228
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 246,
+              "printed": 242
+            }
+          ],
+          "reason": "Apply the right identity f to e, then the left identity e to f. No associativity needed.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "g12-ch12-binary-operations-and-modular-arithmetic-unique-inverse",
+        "topic": "g12-ch12-binary-operations-and-modular-arithmetic",
+        "type": "theorem",
+        "record": "ideas/2",
+        "comparison": {
+          "section": "12.2.2 Theorem 12.2",
+          "en": [
+            {
+              "pdf": 232,
+              "printed": 228
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 246,
+              "printed": 242
+            }
+          ],
+          "reason": "The published proof uses reassociation. The statement here supplies that hypothesis. Without it, take a unit e and distinct a,b with every product of two nonunits equal to e. Then both a and b invert a.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch12-truth-tables-and-equivalence-r1",

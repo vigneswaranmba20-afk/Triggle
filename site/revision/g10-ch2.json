@@ -73,6 +73,21 @@
       "conditions": null,
       "verification": "review-pending",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "subtract",
+          "type": "theorem",
+          "title": {
+            "en": "Subtract and repeat",
+            "ta": "கழித்து மீண்டும் கணக்கிடுதல்"
+          },
+          "tex": "\\gcd(a,b)=\\gcd(a-b,b)",
+          "text": {
+            "en": "For positive integers a > b, every common divisor divides their difference. Adding b back shows the converse.",
+            "ta": "a > b என்ற மிகை முழு எண்களின் ஒவ்வொரு பொது வகுத்தியும் அவற்றின் வித்தியாசத்தை வகுக்கும். மீண்டும் b ஐக் கூட்டினால் மறுதலையும் கிடைக்கும்."
+          }
+        }
+      ],
       "application": {
         "answer": 6,
         "stem": {
@@ -178,6 +193,19 @@
             "en": "For two positive integers, each prime contributes its smaller and larger exponents.",
             "ta": "இரு மிகை முழுக்களுக்கு ஒவ்வொரு பகா எண்ணின் சிறிய மற்றும் பெரிய அடுக்குகள் முறையே பயன்படுகின்றன."
           }
+        },
+        {
+          "id": "unique-product",
+          "type": "theorem",
+          "title": {
+            "en": "Unique prime factorisation",
+            "ta": "பகாக் காரணிகளின் தனித்தன்மை"
+          },
+          "tex": "n=p_1p_2\\cdots p_k,\\quad k\\ge 1",
+          "text": {
+            "en": "Every integer n greater than 1 has a unique list of prime factors up to order, counting repeated factors. A prime has just one factor in this list.",
+            "ta": "1 ஐ விடப் பெரிய ஒவ்வொரு முழு எண்ணையும் பகா எண்களின் பெருக்கற்பலனாக ஒரே விதத்தில் எழுதலாம். வரிசை மட்டும் மாறலாம். மீண்டும் வரும் காரணிகளையும் எண்ணுக. ஒரு பகா எண்ணுக்குப் பட்டியலில் அந்த எண் மட்டுமே இருக்கும்."
+          }
         }
       ],
       "application": {
@@ -269,6 +297,34 @@
       "conditions": null,
       "verification": "review-pending",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "combine",
+          "type": "theorem",
+          "title": {
+            "en": "Combine congruences",
+            "ta": "மட்டு ஒருங்கிசைவுகளை இணைத்தல்"
+          },
+          "tex": "\\begin{aligned}a+c&\\equiv b+d\\pmod m\\\\a-c&\\equiv b-d\\pmod m\\\\ac&\\equiv bd\\pmod m\\end{aligned}",
+          "text": {
+            "en": "Use integers and one positive modulus m. If a and b have the same remainder, and c and d have the same remainder, you may add, subtract or multiply the pairs.",
+            "ta": "முழு எண்களை ஒரே மிகை முழு எண் m ஆல் வகுக்கவும். a, b ஆகியவற்றின் மீதிகள் சமமாகவும் c, d ஆகியவற்றின் மீதிகள் சமமாகவும் இருந்தால் சோடிகளைக் கூட்டலாம், கழிக்கலாம் அல்லது பெருக்கலாம்."
+          }
+        },
+        {
+          "id": "shift",
+          "type": "theorem",
+          "title": {
+            "en": "Add or multiply by the same integer",
+            "ta": "ஒரே முழு எண்ணைக் கூட்டுதல் அல்லது அதனால் பெருக்குதல்"
+          },
+          "tex": "\\begin{aligned}a+c&\\equiv b+c\\pmod m\\\\ac&\\equiv bc\\pmod m\\end{aligned}",
+          "text": {
+            "en": "If integers a and b are congruent modulo a positive integer m, these statements hold for any integer c. Cancellation needs a separate check.",
+            "ta": "a, b என்ற முழு எண்கள் மட்டு m இல் ஒருங்கிசைவானவை என்க. m ஒரு மிகை முழு எண் எனில் எந்த முழு எண் c க்கும் இவை பொருந்தும். பொதுக் காரணியை நீக்கும் முன் அது செல்லுமா எனச் சரிபார்க்கவும்."
+          }
+        }
+      ],
       "application": {
         "answer": 4,
         "stem": {

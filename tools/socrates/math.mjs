@@ -176,3 +176,31 @@ for(let a=0;a<16;a++)for(let b=0;b<16;b++)for(let c=0;c<16;c++){
  assert.equal(count(a|b|c),count(a)+count(b)+count(c)-count(a&b)-count(a&c)-count(b&c)+count(a&b&c));
 }
 console.log('PASS angle tables, calculus and geometry witnesses, 729 vector triples, 4096 set triples');
+// Exercise the extra theorem hypotheses and a counterexample to dropping one.
+for(let a=2;a<=100;a++)for(let b=1;b<a;b++)assert.equal(gcd(a,b),gcd(a-b,b));
+let combinations=0;
+for(let m=1;m<=12;m++)for(let a=-5;a<=5;a++)for(let c=-5;c<=5;c++){
+ for(let i=-2;i<=2;i++)for(let j=-2;j<=2;j++){
+  const b=a+i*m,d=c+j*m;
+  for(const v of [a+c-b-d,a-c-b+d,a*c-b*d,a+c-(b+c),a*c-b*c])assert(v%m===0);
+  combinations++;
+ }
+}
+for(let x=-4;x<=4;x++)for(let y=1;y<=4;y++)for(let base=1;base<=4;base++){
+ // A=(0,0), B=(base,0), C=(x+base,y), D=(x,y).
+ const C=[x+base,y],D=[x,y],B=[base,0];
+ assert.deepEqual(C.map(v=>v/2),D.map((v,i)=>(v+B[i])/2));
+ assert.equal(hypot(C[0]-B[0],C[1]),hypot(...D));
+ assert.equal(C[0]*D[1]-C[1]*D[0],base*y);
+}
+// Two-sided unit 0. Nonunits have multiple inverses when reassociation fails.
+const product=(a,b)=>a&&b?0:a+b;
+for(const a of [0,1,2]){
+ assert.equal(product(0,a),a);
+ assert.equal(product(a,0),a);
+}
+assert.equal(product(1,1),0);
+assert.equal(product(1,2),0);
+assert.equal(product(2,1),0);
+assert.notEqual(product(product(1,1),2),product(1,product(1,2)));
+console.log('PASS 4950 subtraction cases, '+combinations+' congruence tuples, 144 parallelograms and nonassociative counterexample');

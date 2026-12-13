@@ -1100,7 +1100,12 @@
     "sourceSectionStatus": "mapped, review pending",
     "transfer": "authored",
     "revision": [
-      "g9-ch4-section-4.3-r1"
+      "g9-ch4-section-4.3-r1",
+      "g9-ch4-section-4.3-opposite-sides",
+      "g9-ch4-section-4.3-diagonal",
+      "g9-ch4-section-4.3-opposite-angles",
+      "g9-ch4-section-4.3-midpoint",
+      "g9-ch4-section-4.3-equal-areas"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -2852,7 +2857,8 @@
     "sourceSectionStatus": "mapped, review pending",
     "transfer": "authored",
     "revision": [
-      "g10-ch2-gcd-r1"
+      "g10-ch2-gcd-r1",
+      "g10-ch2-gcd-subtract"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -2930,7 +2936,8 @@
     "revision": [
       "g10-ch2-primes-r1",
       "g10-ch2-primes-r2",
-      "g10-ch2-primes-lcm"
+      "g10-ch2-primes-lcm",
+      "g10-ch2-primes-unique-product"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -3006,7 +3013,9 @@
     "sourceSectionStatus": "mapped, review pending",
     "transfer": "authored",
     "revision": [
-      "g10-ch2-congruence-r1"
+      "g10-ch2-congruence-r1",
+      "g10-ch2-congruence-combine",
+      "g10-ch2-congruence-shift"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -8297,7 +8306,9 @@
       "g12-ch12-binary-operations-and-modular-arithmetic-r3",
       "g12-ch12-binary-operations-and-modular-arithmetic-r4",
       "g12-ch12-binary-operations-and-modular-arithmetic-r5",
-      "g12-ch12-binary-operations-and-modular-arithmetic-discrete"
+      "g12-ch12-binary-operations-and-modular-arithmetic-discrete",
+      "g12-ch12-binary-operations-and-modular-arithmetic-unique-unit",
+      "g12-ch12-binary-operations-and-modular-arithmetic-unique-inverse"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
