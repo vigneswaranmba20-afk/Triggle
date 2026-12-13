@@ -36,7 +36,11 @@ Disallow: /*question=g12-
 Sitemap: https://samacheermaths.in/sitemap.xml
 Sitemap: https://samacheermaths.in/site/sitemap.xml
 """
-CLOUDFLARE_HEADERS = """https://triggle-direct.pages.dev/*
+CLOUDFLARE_HEADERS = """/site/release.json
+  Cache-Control: no-store
+  CDN-Cache-Control: no-store
+
+https://triggle-direct.pages.dev/*
   X-Robots-Tag: noindex, nofollow
 
 https://*.triggle-direct.pages.dev/*
@@ -229,13 +233,46 @@ def adapt(root):
     assert new != old
     head = head.replace(f'data-student-release="{old}"', f'data-student-release="{new}"', 1)
     worker = worker.replace(f'"version":"{old}"', f'"version":"{new}",{entry}', 1)
+    # Rebind hashes after host-specific transformations, before publishing.
+    metadata_path = site / "release.json"
+    metadata = json.loads(metadata_path.read_text())
+    assert metadata["version"] == old and metadata["worker"] == hashlib.sha256(worker_path.read_bytes()).hexdigest()
+    sheet = site / "revision/index.html"
+    sheet.write_text(sheet.read_text().replace(f'data-release="{old}"', f'data-release="{new}"'))
+    config = re.search(r"^const release = (.+);$", worker, re.M)
+    release = json.loads(config.group(1))
+    hashes = release["integrity"]
+    del hashes["./index.html"]
+    hashes["./"] = hashlib.sha256((head + sep + body).encode()).hexdigest()
+    hashes["./revision/"] = hashlib.sha256(sheet.read_bytes()).hexdigest()
+    hashes["./manifest.webmanifest"] = hashlib.sha256(manifest_text.encode()).hexdigest()
+    worker = worker[:config.start(1)] + json.dumps(release, separators=(",", ":")) + worker[config.end(1):]
+    metadata.update(target="cloudflare", version=new, shell=hashes["./"], worker=hashlib.sha256(worker.encode()).hexdigest())
+    senior = site / "g12-preview"
+    if (senior / "questions.json").exists():
+        metadata["grade12"] = re.search(r'data-release="([0-9a-f]{16})"', (senior / "index.html").read_text())[1]
+        metadata["grade12Worker"] = hashlib.sha256((senior / "sw.js").read_bytes()).hexdigest()
+    metadata_path.write_text(json.dumps(metadata, separators=(",", ":")) + "\n")
+    # Explicit stable routes only. The senior access worker and sync channel
+    # retain their own policies. Never make a stable filename immutable.
+    headers = CLOUDFLARE_HEADERS
+    for route in ("/", "/index.html", "/site/", "/site/index.html", "/site/service-worker.js",
+                  "/site/manifest.webmanifest", "/site/revision/*", "/site/assets/vendor/*",
+                  "/site/assets/socrates-study.css", "/site/icons/*", "/site/exam-papers/",
+                  *(f"/site/exam-papers/{file.name}" for file in sorted((site / "exam-papers").iterdir())
+                    if file.suffix in (".js", ".css", ".json"))):
+        headers += f"\n{route}\n  Cache-Control: no-cache, must-revalidate\n  CDN-Cache-Control: no-store\n"
+    for asset in sorted(hashes):
+        if re.fullmatch(r"\./assets/student-[a-z0-9-]+\.[a-f0-9]{16}\.(?:js|css|json)", asset):
+            assert hashes[asset].startswith(asset.split(".")[-2])
+            headers += f"\n/site/{asset[2:]}\n  Cache-Control: public, max-age=31536000, immutable\n"
     root_path.write_text(root_html, encoding="utf-8")
     html_path.write_text(head + sep + body, encoding="utf-8")
     manifest_path.write_text(manifest_text, encoding="utf-8")
     sitemap_path.write_text(sitemap, encoding="utf-8")
     root_sitemap_path.write_text(sitemap, encoding="utf-8")
     robots_path.write_text(robots_text, encoding="utf-8")
-    headers_path.write_text(CLOUDFLARE_HEADERS, encoding="utf-8")
+    headers_path.write_text(headers, encoding="utf-8")
     worker_path.write_text(worker, encoding="utf-8")
     # Install the server-side Grade 12 authentication worker and route scope.
     assert G12_WORKER_SRC.is_file() and G12_ROUTES_SRC.is_file(), "Missing Grade 12 Cloudflare worker sources"

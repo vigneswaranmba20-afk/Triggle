@@ -1,5 +1,6 @@
 'use strict';
 
+const hash = data => require('node:crypto').createHash('sha256').update(data).digest('hex');
 const assert = require('node:assert/strict');
 const {execFileSync} = require('node:child_process');
 const fs = require('node:fs/promises');
@@ -36,7 +37,7 @@ function makeVersionedVariant(html, worker, fromVer, toVer) {
   return {
     version: toVer,
     html: html.replaceAll(fromVer, toVer),
-    worker: worker.replaceAll(fromVer, toVer),
+    worker: worker.replaceAll(fromVer, toVer).replace(hash(html), hash(html.replaceAll(fromVer, toVer))),
   };
 }
 
@@ -48,20 +49,22 @@ async function createMultiReleaseServer(legacyRoot, currentRoot) {
   const v2 = makeVersionedVariant(newHtml, newWorker, v1.version, '2222222222222222');
   // Delay the first activation request and nearby duplicates. The tabs must
   // continue coordinating after the original dialog-close and idle events.
-  const activation = 'event.waitUntil(self.skipWaiting());';
+  const activation = 'pending ||= coordinate().finally(() => { pending = null; });';
   assert(v2.worker.includes(activation));
   v2.worker = v2.worker.replace(activation, `
     self.testActivationReadyAt ??= Date.now() + 1500;
-    if (Date.now() >= self.testActivationReadyAt) ${activation}
+    if (Date.now() < self.testActivationReadyAt) return;
+    ${activation}
   `);
   const v3 = makeVersionedVariant(newHtml, newWorker, v1.version, '3333333333333333');
   const v4 = makeVersionedVariant(newHtml, newWorker, v1.version, '4444444444444444');
   const broken = makeVersionedVariant(newHtml, newWorker, v1.version, 'bbbbbbbbbbbbbbbb');
   const brokenWorker = broken.worker.replace(v1.shell[0], './assets/interrupted-download.css');
 
+  let fault;
   let active = 'legacy'; // 'legacy' | 'v1' | 'v2' | 'v3' | 'v4' | 'mismatched' | 'interrupted'
   const types = {
-    '.html': 'text/html', '.js': 'application/javascript', '.json': 'application/json',
+    '.html': 'text/html', '.mjs': 'application/javascript', '.js': 'application/javascript', '.json': 'application/json',
     '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp',
     '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json',
     '.xml': 'application/xml',
@@ -70,6 +73,22 @@ async function createMultiReleaseServer(legacyRoot, currentRoot) {
   const server = http.createServer(async (req, res) => {
     const {pathname, search} = new URL(req.url, 'http://localhost');
     res.setHeader('Cache-Control', 'no-cache');
+    if (pathname === '/site/revision/index.html') {
+      res.writeHead(308, {Location:'/site/revision/' + search}).end();
+      return;
+    }
+    if (pathname === '/site/' && Number.isInteger(fault)) {
+      res.writeHead(fault, {'Content-Type':'text/plain'}).end('unavailable');
+      return;
+    }
+    if (pathname === '/site/release.json' && fault === 'metadata') {
+      res.writeHead(200, {'Content-Type':'application/json'}).end('{"version":"wrong"}');
+      return;
+    }
+    if (pathname.endsWith(v1.shell[1].slice(1)) && fault === 'html') {
+      res.writeHead(200, {'Content-Type':'text/html'}).end('<p>CDN fallback</p>');
+      return;
+    }
     if (pathname === '/site/index.html') {
       res.writeHead(308, {Location: '/site/' + search}).end();
       return;
@@ -80,6 +99,15 @@ async function createMultiReleaseServer(legacyRoot, currentRoot) {
     }
     if (pathname === '/site/assets/interrupted-download.css') {
       res.writeHead(500).end('Simulated interrupted download');
+      return;
+    }
+    if (pathname === '/site/release.json' && active !== 'legacy') {
+      const candidate = {v1:{version:v1.version,worker:newWorker}, v2, v3, v4, mismatched:v2,
+        interrupted:{version:broken.version,worker:brokenWorker}}[active];
+      res.writeHead(200, {'Content-Type': types['.json']}).end(JSON.stringify({
+        target:'cloudflare', version:candidate.version, worker:hash(candidate.worker),
+        shell:JSON.parse(candidate.worker.match(/^const release = (.+);$/m)[1]).integrity['./'],
+      }));
       return;
     }
     if (pathname === '/site/service-worker.js') {
@@ -105,7 +133,7 @@ async function createMultiReleaseServer(legacyRoot, currentRoot) {
       return;
     }
     const rootDir = active === 'legacy' ? legacyRoot : currentRoot;
-    const file = path.resolve(rootDir, '.' + pathname);
+    const file = path.resolve(rootDir, '.' + pathname + (pathname.endsWith('/') ? 'index.html' : ''));
     try {
       assert(file.startsWith(rootDir + path.sep));
       const body = await fs.readFile(file);
@@ -119,6 +147,7 @@ async function createMultiReleaseServer(legacyRoot, currentRoot) {
   return {
     base: `http://127.0.0.1:${server.address().port}/site/`,
     versions: {v1: v1.version, v2: v2.version, v3: v3.version, v4: v4.version},
+    fail(value) { fault = value; },
     setMode(next) { active = next; },
     close: () => new Promise(resolve => server.close(resolve)),
   };
@@ -213,8 +242,9 @@ async function run() {
     // 3. Verify interrupted download & mismatched release version are rejected atomically
     await page.goto(host.base);
     await ready(page);
-    for (const badMode of ['interrupted', 'mismatched']) {
-      host.setMode(badMode);
+    for (const [mode, fault] of [['interrupted'], ['mismatched'], ['v2','metadata'], ['v2','html']]) {
+      host.setMode(mode);
+      host.fail(fault);
       await page.evaluate(async () => {
         const reg = await navigator.serviceWorker.ready;
         await reg.update().catch(() => {});
@@ -234,7 +264,33 @@ async function run() {
       assert.deepEqual(state.keys, ['triggle-lightspeed-' + host.versions.v1]);
       assert.equal(state.waiting, false);
     }
+    host.fail(null);
+    host.setMode('v1');
+    const probe = await context.newPage();
+    for (const status of [401,403,404,503]) {
+      host.fail(status);
+      const response = await probe.goto(host.base);
+      assert.equal(response.status(), status === 503 ? 200 : status);
+      if (status === 503) assert.equal(await probe.getAttribute('html','data-student-release'), host.versions.v1);
+    }
+    host.fail(null);
+    await probe.close();
+    console.log('PASS FRESH: invalid metadata, HTML-as-JS, explicit 401/403/404 and coherent 503 fallback');
     console.log('PASS Phoenix 2: Interrupted download and mismatched shell/SW release rejected atomically without mixing versions');
+
+    // An unfinished MCQ and a memory test must outlive another tab's activation request.
+    const study = await context.newPage();
+    await study.goto(host.base + '?class=9&lang=ta&question=g9-ch2-ex9-q20');
+    const answer = study.locator('.triggle-mcq-btn').first();
+    await answer.click();
+    const sheet = await context.newPage();
+    await sheet.goto(host.base + 'revision/index.html?grade=9&chapter=1&lang=ta#set');
+    await sheet.locator('.modes button').nth(1).click();
+    await sheet.locator('article [aria-expanded]').first().click();
+    await sheet.locator('.recall button').nth(1).click();
+    const rating = () => sheet.evaluate(() => JSON.parse(sessionStorage.getItem('revision-v1:g9-ch1')).set);
+    assert.equal(await rating(), 'recall');
+    const initial = await study.evaluate(() => performance.timeOrigin);
 
     // 4. Active interaction deferral + Multi-tab coordination
     const tab2 = await context.newPage();
@@ -255,7 +311,15 @@ async function run() {
       await reg.update();
     });
     await pollUntil(() => page.evaluate(async () => Boolean((await navigator.serviceWorker.ready).waiting)), 15000, 'v2 waiting while Tab 2 has open diagram');
-    await delay(500);
+    await delay(3200);
+    await page.evaluate(async () => (await navigator.serviceWorker.ready).waiting.postMessage({type:'triggle-skip-waiting'}));
+    await delay(300);
+    assert.equal(await study.evaluate(() => performance.timeOrigin), initial);
+    assert.equal(await answer.getAttribute('aria-pressed'), 'true');
+    assert.equal(await rating(), 'recall');
+    assert.equal(new URL(sheet.url()).hash, '#set');
+    await study.close();
+    await sheet.close();
     assert.equal(tab1Loads, 0, 'Tab 1 must not reload while Tab 2 is busy');
     assert.equal(tab2Loads, 0, 'Tab 2 must not be interrupted while diagram dialog is open');
 

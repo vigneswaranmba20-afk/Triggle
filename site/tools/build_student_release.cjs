@@ -574,20 +574,44 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const shell = [style,pwa,syncAsset,androidBridgeAsset,packs.common,packs.directory,
     './assets/vendor/katex/fonts/KaTeX_Main-Regular.woff2','./assets/vendor/noto-sans-tamil/tamil.woff2',...stylesAndIcons];
   const chapterAssets = Object.fromEntries(chapterKeys.map(key=>[key,[readerStyle,packs.lesson,packs[key.split('-')[0]],packs[key]]]));
-  const worker = fs.readFileSync(workerFile,'utf8');
+  const worker = fs.readFileSync(workerFile,'utf8')
+    .replace('/* FRESH_WORKER */', () => read('tools/fresh_worker.js'));
   const webVersion = require('../../package.json').version;
-  const versioned = androidRelease ? staged : staged.replace('<html lang="en">', '<html lang="en" data-web-version="'+webVersion+'">');
+  const versioned = androidRelease ? staged : staged.replace('<html lang="en">', '<html lang="en" data-fresh="1" data-web-version="'+webVersion+'">');
   const examAssets = androidRelease ? '' : ['index.html', 'student.js', 'student.css', 'student-copy.js']
     .map(examRevision).join('');
   const revisionAssets=fs.readdirSync(path.join(source,'revision')).sort().map(name=>'./revision/'+name);
   // Revision pages link the original stylesheet, not the hashed reader bundle.
-  revisionAssets.push('./assets/socrates-study.css');
+  revisionAssets.push('./assets/socrates-study.css','./assets/vendor/katex/katex.min.js','./assets/vendor/katex/katex.min.css');
+  const sheetScript = read('revision/revision.js') + '\n' +
+    read('tools/fresh_client.js').replace("/* FRESH_SCRIPT */ ''", "'../service-worker.js'");
   const revisionStamp=revisionAssets.map(file=>digest(fs.readFileSync(path.join(source,file)))).join('');
-  const stamp = digest(revisionStamp+versioned+assets.join('')+worker+examAssets+[...stylesAndIcons,...media].map(file=>digest(
+  const stamp = digest(sheetScript+revisionStamp+versioned+assets.join('')+worker+examAssets+[...stylesAndIcons,...media].map(file=>digest(
     fs.readFileSync(path.join(source,file.split('?')[0])))).join(''));
   fs.writeFileSync(path.join(out,'index.html'),versioned.replace('<html lang="en"','<html lang="en" data-student-release="'+stamp+'"'));
-  const workerConfig = {version:stamp, shell, revisionAssets, immutable:[...assets,...stylesAndIcons], media, chapters:chapterAssets, fonts, ids};
-  fs.writeFileSync(path.join(out,'service-worker.js'),worker.replace('/* STUDENT_RELEASE */ null',()=>json(workerConfig)));
+  const sha256 = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
+  if (!androidRelease) {
+    fs.writeFileSync(path.join(out,'revision/revision.js'),sheetScript);
+    fs.writeFileSync(path.join(out,'revision/index.html'),
+      read('revision/index.html').replace('<html lang="en">','<html lang="en" data-release="'+stamp+'">'));
+  }
+  const integrity = {};
+  for (const file of new Set(['./index.html',...assets,...stylesAndIcons,...media,...revisionAssets])) {
+    const bare = file.split('?')[0];
+    const key = file === './revision/index.html' ? './revision/' : file;
+    const stagedPath = path.join(out,bare);
+    integrity[key] = sha256(fs.readFileSync(fs.existsSync(stagedPath) ? stagedPath : path.join(source,bare)));
+  }
+  const workerConfig = {version:stamp, shell, revisionAssets, immutable:[...assets,...stylesAndIcons], media, chapters:chapterAssets, fonts, ids, integrity};
+  const script = worker.replace('/* STUDENT_RELEASE */ null',()=>json(workerConfig));
+  fs.writeFileSync(path.join(out,'service-worker.js'),script);
+  if (!androidRelease) {
+    // The Pages quality job checks HEAD against GITHUB_SHA before staging.
+    const commit = /^[0-9a-f]{40}$/.test(process.env.GITHUB_SHA) ? process.env.GITHUB_SHA : null;
+    fs.writeFileSync(path.join(out,'release.json'),json({
+      target:'pages', commit, version:stamp, worker:sha256(script), shell:integrity['./index.html'],
+    })+'\n');
+  }
   for (const legacy of ['matrix-pilot.html','grades-legacy.html','class9-classic.html','playground.html']) {
     const filePath = path.join(out, legacy);
     if (!fs.existsSync(filePath)) continue;

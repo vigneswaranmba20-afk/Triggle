@@ -1584,4 +1584,4 @@ Promise.all(['questions.json','glossary.json','ch2_glossary.json'].map(p=>fetch(
     }
   }
   return r.json();
-}))).then(([q,g,cg])=>{questions=q;glossary=g;ch2Glossary=cg;render();if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>{/* Online lessons remain usable if offline setup is unavailable. */});}).catch(()=>{root.textContent=T('Could not load chapter data. Reload to retry.','அத்தியாயத் தரவைத் திறக்க இயலவில்லை. மீண்டும் ஏற்றுக.');});
+}))).then(([q,g,cg])=>{questions=q;glossary=g;ch2Glossary=cg;render();}).catch(()=>{root.textContent=T('Could not load chapter data. Reload to retry.','அத்தியாயத் தரவைத் திறக்க இயலவில்லை. மீண்டும் ஏற்றுக.');});
