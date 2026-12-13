@@ -550,3 +550,19 @@ main :is(.formula.matrix-formula,.vp-stage .formula.matrix-formula){
 }
 main .matrix-formula .katex-display{padding-block:.2em}
 .example-figure-dialog .vp-figure{box-sizing:border-box;max-width:56rem}
+
+/* Keep enlarged concept text within the reader. KaTeX bases stay intact
+   and single wide terms retain the reader's keyboard scroll treatment. */
+.infinity-panel .math-unit,
+.infinity-panel .math-unit :is(.formula-inline,.katex,.katex-html) {white-space:normal}
+.infinity-panel .math-unit .formula-inline.formula-scroll {margin-inline:0}
+main[data-route] :is(.infinity-panel,.fusion-powers,.fusion-diagram,.infinity-parameter,.study-worked-steps)
+  :is(h2,h3,h4,p,button,label,figcaption,summary,li,.infinity-parameter > span) {
+  overflow-wrap:anywhere;
+  min-inline-size:0;
+}
+.infinity-spatial-inputs,.infinity-spatial-inputs > label {
+  min-inline-size:0;
+  grid-template-columns:minmax(0,1fr);
+}
+.infinity-spatial-inputs select {min-inline-size:0;max-inline-size:100%}

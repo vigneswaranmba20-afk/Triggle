@@ -1,0 +1,773 @@
+{
+  "grade": 10,
+  "chapter": 3,
+  "title": {
+    "en": "Algebra",
+    "ta": "இயற்கணிதம்"
+  },
+  "topics": [
+    {
+      "id": "g10-ch3-linear-3vars",
+      "route": "?class=10&chapter=g10-ch3&section=concepts&concept=0",
+      "title": {
+        "en": "Simultaneous linear equations in three variables",
+        "ta": "மூன்று மாறிகளில் அமைந்த நேரிய ஒருங்கமை சமன்பாடுகள்"
+      },
+      "section": "3.1–3.2",
+      "source": "site/data/g10-ch3-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Each linear equation ax + by + cz + d = 0 represents a flat plane in 3D space; x, y, z are unknown numbers and a, b, c are their coefficients (not all zero). To solve three equations together, eliminate the same variable from two different pairs so you get a clean two-variable system.",
+        "ta": "ax + by + cz + d = 0 என்ற ஒவ்வொரு சமன்பாடும் முப்பரிமாண வெளியில் ஒரு தளத்தைக் குறிக்கும்; x, y, z என்பன மாறிகள், a, b, c என்பன அவற்றின் கெழுக்கள். மூன்று சமன்பாடுகளைத் தீர்க்க, இரு வேறு இணைகளிலிருந்து ஒரே மாறியை நீக்கி இரு மாறிச் சமன்பாடுகளாக மாற்ற வேண்டும்."
+      },
+      "rules": [
+        "\\begin{aligned}&ax+by+cz+d=0\\\\&3\\text{ vars}\\xrightarrow{\\text{drop }1}2\\text{ vars}\\xrightarrow{\\text{drop }1}1\\text{ var}\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 9,
+        "stem": {
+          "en": "«x+y=4,\\ y+z=6,\\ z+x=8»  Find «x+y+z».",
+          "ta": "«x+y=4,\\ y+z=6,\\ z+x=8»  «x+y+z» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«2(x+y+z)=18»",
+          "ta": "«2(x+y+z)=18»"
+        },
+        "solution": {
+          "en": "«18\\div2=9»",
+          "ta": "«18\\div2=9»"
+        },
+        "trap": 18,
+        "feedback": {
+          "en": "Each variable appears twice in the sum of the equations.",
+          "ta": "சமன்பாடுகளைக் கூட்டினால் ஒவ்வொரு மாறியும் இருமுறை வரும்."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}&ax+by+cz+d=0\\\\&3\\text{ மாறிகள் }\\xrightarrow{\\text{ நீக்குக }1}2\\text{ மாறிகள் }\\xrightarrow{\\text{ நீக்குக }1}1\\text{ மாறி }\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch3-linear-3vars-r1"
+      ]
+    },
+    {
+      "id": "g10-ch3-poly-gcd",
+      "route": "?class=10&chapter=g10-ch3&section=concepts&concept=1",
+      "title": {
+        "en": "Polynomial GCD by Euclid's division",
+        "ta": "யூக்ளிடின் வகுத்தல் முறையில் பல்லுறுப்புக் கோவைகளின் மீ.பெ.வ"
+      },
+      "section": "3.3.1",
+      "source": "site/data/g10-ch3-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Just like integers, the Greatest Common Divisor (GCD / HCF) of two polynomials f(x) and g(x) is the highest-degree polynomial dividing both with zero remainder. Keep dividing the divisor by the non-zero remainder until the remainder becomes 0.",
+        "ta": "முழு எண்களைப் போலவே, f(x) மற்றும் g(x) ஆகிய இரு பல்லுறுப்புக் கோவைகளின் மீப்பெரு பொது வகுத்தி (மீ.பெ.வ / மீ.பொ.வ) என்பது இரண்டையும் மீதியின்றி வகுக்கும் மிக உயர்ந்த படியுள்ள கோவையாகும். மீதி 0 ஆகும் வரை வகுத்தியை மீதியால் தொடர்ந்து வகுக்கவும்."
+      },
+      "rules": [
+        "\\begin{aligned}f(x)&=g(x)q(x)+r(x)\\\\r(x)&=0\\text{ or }\\deg r(x)<\\deg g(x)\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "The divisor polynomial must be nonzero. The remainder may be zero.",
+        "ta": "வகுக்கும் பல்லுறுப்புக்கோவை பூச்சியமாக இருக்கக் கூடாது. மீதி பூச்சியமாக இருக்கலாம்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 3,
+        "stem": {
+          "en": "«d(x)=\\gcd(x^2-1,x+1)»  Find «d(2)».",
+          "ta": "«d(x)=\\gcd(x^2-1,x+1)»  «d(2)» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«x^2-1=(x-1)(x+1)»",
+          "ta": "«x^2-1=(x-1)(x+1)»"
+        },
+        "solution": {
+          "en": "«d(2)=2+1=3»",
+          "ta": "«d(2)=2+1=3»"
+        },
+        "trap": 1,
+        "feedback": {
+          "en": "Factor the difference of squares. The second polynomial divides the first exactly.",
+          "ta": "வர்க்கங்களின் வித்தியாசத்தைக் காரணிப்படுத்துக. இரண்டாம் கோவை முதலாம் கோவையை மீதியின்றி வகுக்கும்."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}f(x)&=g(x)q(x)+r(x)\\\\r(x)&=0\\text{ அல்லது }\\deg r(x)<\\deg g(x)\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch3-poly-gcd-r1"
+      ]
+    },
+    {
+      "id": "g10-ch3-poly-lcm-law",
+      "route": "?class=10&chapter=g10-ch3&section=concepts&concept=2",
+      "title": {
+        "en": "LCM of polynomials and LCM × GCD = f(x) × g(x)",
+        "ta": "பல்லுறுப்புக் கோவைகளின் மீ.சி.ம மற்றும் மீ.சி.ம × மீ.பெ.வ தொடர்பு"
+      },
+      "section": "3.3.2–3.3.3",
+      "source": "site/data/g10-ch3-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Factor both polynomials completely into numbers and irreducible algebraic factors. The GCD takes the smallest exponent of factors common to both, while the LCM takes the largest exponent of every factor that appears in either polynomial.",
+        "ta": "இரு பல்லுறுப்புக் கோவைகளையும் எண் மற்றும் எளிய இயற்கணிதக் காரணிகளாகப் பிரிக்கவும். மீ.பெ.வ இரு கோவைகளிலும் உள்ள பொதுக் காரணிகளின் குறைந்த அடுக்கையும், மீ.சி.ம தோன்றும் அனைத்துக் காரணிகளின் உயர்ந்த அடுக்கையும் எடுத்துக்கொள்ளும்."
+      },
+      "rules": [
+        "\\begin{aligned}&\\operatorname{LCM}(f,g)\\times\\operatorname{GCD}(f,g)\\\\&=f(x)\\cdot g(x)\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "For nonzero polynomials use the same factors, including signs and constants, on both sides. Making both the GCD and LCM monic can change the product.",
+        "ta": "பூச்சியமற்ற பல்லுறுப்புக்கோவைகளுக்கு இருபுறமும் குறிகள், மாறிலிகள் உட்பட ஒரே காரணிகளைப் பயன்படுத்துக. மீ.பொ.வ., மீ.பொ.ம. இரண்டிலும் தலைமைக்கெழுவை 1 ஆக மாற்றினால் பெருக்கற்பலன் மாறலாம்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 6,
+        "stem": {
+          "en": "«p(x)=\\operatorname{lcm}(x,x+1)»  Find «p(2)».",
+          "ta": "«p(x)=\\operatorname{lcm}(x,x+1)»  «p(2)» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«\\gcd(x,x+1)=1»",
+          "ta": "«\\gcd(x,x+1)=1»"
+        },
+        "solution": {
+          "en": "«p(2)=2\\cdot3=6»",
+          "ta": "«p(2)=2\\cdot3=6»"
+        },
+        "trap": 3,
+        "feedback": {
+          "en": "The multiple needs both distinct linear factors.",
+          "ta": "பொது மடங்கில் இரு வெவ்வேறு நேரியல் காரணிகளும் வேண்டும்."
+        }
+      },
+      "entries": [
+        "g10-ch3-poly-lcm-law-r1"
+      ]
+    },
+    {
+      "id": "g10-ch3-rational-excluded",
+      "route": "?class=10&chapter=g10-ch3&section=concepts&concept=3",
+      "title": {
+        "en": "Rational expressions: factor to reduce & excluded values",
+        "ta": "விகிதமுறு கோவைகளைச் சுருக்குதலும் விலக்கப்பட்ட மதிப்பும்"
+      },
+      "section": "3.4.1–3.4.2",
+      "source": "site/data/g10-ch3-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "A rational expression is a ratio p(x)/q(x) of two polynomials where q(x) ≠ 0. Only common multiplicative factors can be cancelled (never individual added terms!). In lowest form, any value of x making the denominator zero makes the expression undefined and is called an excluded value.",
+        "ta": "p(x), q(x) என்பன பல்லுறுப்புக் கோவைகள் மற்றும் q(x) ≠ 0 எனில், p(x)/q(x) ஒரு விகிதமுறு கோவை ஆகும். பொதுப் பெருக்கல் காரணிகளை மட்டுமே நீக்கலாம் (கூட்டப்படும் உறுப்புகளை அல்ல!). சுருக்கிய எளிய வடிவில் பகுதியை 0 ஆக்கும் மதிப்பு விலக்கப்பட்ட மதிப்பு எனப்படும்."
+      },
+      "rules": [
+        "\\frac{p(x)}{q(x)},\\quad q(x)\\ne0"
+      ],
+      "conditions": {
+        "en": "Record the zeros of the original denominator before cancelling. The reduced formula alone may admit extra inputs.",
+        "ta": "நீக்குவதற்கு முன் மூலப் பகுதியின் பூச்சியங்களைக் குறிக்கவும். சுருக்கிய வடிவத்தில் மட்டும் கூடுதல் உள்ளீடுகள் அனுமதிக்கப்படலாம்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 2,
+        "stem": {
+          "en": "How many real inputs make the original expression «\\frac{x-2}{x^2-4}» undefined?",
+          "ta": "மூலக் கோவை «\\frac{x-2}{x^2-4}» எத்தனை மெய் உள்ளீடுகளுக்கு வரையறுக்கப்படவில்லை?"
+        },
+        "clue": {
+          "en": "«x^2-4=(x-2)(x+2)»",
+          "ta": "«x^2-4=(x-2)(x+2)»"
+        },
+        "solution": {
+          "en": "«x\\in\\{-2,2\\}\\implies n=2»",
+          "ta": "«x\\in\\{-2,2\\}\\implies n=2»"
+        },
+        "trap": 1,
+        "feedback": {
+          "en": "Check both roots of the original denominator before cancelling any factor.",
+          "ta": "காரணியை நீக்கும் முன் முதல் பகுதியின் இரு மூலங்களையும் சரிபார்க்கவும்."
+        }
+      },
+      "entries": [
+        "g10-ch3-rational-excluded-r1"
+      ]
+    },
+    {
+      "id": "g10-ch3-rational-ops",
+      "route": "?class=10&chapter=g10-ch3&section=concepts&concept=4",
+      "title": {
+        "en": "Operations on rational expressions (+, −, ×, ÷)",
+        "ta": "விகிதமுறு கோவைகள் மீதான செயல்கள் (+, −, ×, ÷)"
+      },
+      "section": "3.4.3",
+      "source": "site/data/g10-ch3-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Algebraic fractions follow the exact same arithmetic rules as numerical fractions. For multiplication and division, factor every polynomial first (flipping the second fraction when dividing). For addition and subtraction, find a common LCM denominator and put brackets around any subtracted numerator.",
+        "ta": "விகிதமுறு எண்களின் விதிகளே இயற்கணிதப் பின்னங்களுக்கும் பொருந்தும். பெருக்கல் மற்றும் வகுத்தலில் முதலில் எல்லாக் கோவைகளையும் காரணிப்படுத்தவும் (வகுத்தலில் இரண்டாவது பின்னத்தைத் தலைகீழாக மாற்றவும்). கூட்டல், கழித்தலில் பொதுப் பகுதி (மீ.சி.ம) அமைத்து கழிக்கப்படும் தொகுதியை அடைப்புக்குறிக்குள் எழுதவும்."
+      },
+      "rules": [
+        "\\begin{aligned}\\dfrac{p}{q}\\div\\dfrac{r}{s}&=\\dfrac{p}{q}\\times\\dfrac{s}{r}\\\\\\dfrac{a}{m}-\\dfrac{b-c}{m}&=\\dfrac{a-(b-c)}{m}\\\\&=\\dfrac{a-b+c}{m}\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Every denominator and any fraction used as a divisor must be nonzero.",
+        "ta": "எல்லாப் பகுதிகளும் வகுக்கும் பின்னமும் பூச்சியமற்றவையாக இருக்க வேண்டும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 4,
+        "stem": {
+          "en": "«f(x)=\\frac{x}{x+1}\\div\\frac1{x+1}»  Find «f(4)».",
+          "ta": "«f(x)=\\frac{x}{x+1}\\div\\frac1{x+1}»  «f(4)» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«f(x)=\\frac{x}{x+1}(x+1)»",
+          "ta": "«f(x)=\\frac{x}{x+1}(x+1)»"
+        },
+        "solution": {
+          "en": "«f(x)=x,\\ x\\ne-1\\implies f(4)=4»",
+          "ta": "«f(x)=x,\\ x\\ne-1\\implies f(4)=4»"
+        },
+        "trap": 0.8,
+        "feedback": {
+          "en": "That is the first fraction alone. Multiply it by the reciprocal of the second.",
+          "ta": "அது முதல் பின்னம் மட்டுமே. இரண்டாம் பின்னத்தின் தலைகீழியால் பெருக்குக."
+        }
+      },
+      "entries": [
+        "g10-ch3-rational-ops-r1"
+      ]
+    },
+    {
+      "id": "g10-ch3-poly-sqrt",
+      "route": "?class=10&chapter=g10-ch3&section=concepts&concept=5",
+      "title": {
+        "en": "Square root of polynomials: factoring & division",
+        "ta": "பல்லுறுப்புக் கோவையின் வர்க்கமூலம்: காரணி & வகுத்தல் முறை"
+      },
+      "section": "3.5",
+      "source": "site/data/g10-ch3-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Finding √p(x) asks for a polynomial q(x) whose square equals p(x); absolute-value bars |q(x)| show the non-negative square root. When p(x) is already factored, take square roots of coefficients and halve every exponent. For expanded polynomials, sort terms in descending powers and use long division.",
+        "ta": "√p(x) என்பது எந்தக் கோவையை வர்க்கப்படுத்தினால் p(x) கிடைக்குமோ அந்தக் கோவை; அதன் மிகை மதிப்பை |q(x)| எனக் குறிப்போம். காரணிப்படுத்தப்பட்ட கோவையில் எண்களின் வர்க்கமூலத்தையும் காரணிகளின் அடுக்குகளில் பாதியையும் எடுக்கவும்; விரித்த கோவைகளில் இறங்கு வரிசையில் வகுத்தல் முறையைப் பயன்படுத்தவும்."
+      },
+      "rules": [
+        "\\sqrt{\\bigl(q(x)\\bigr)^2}=\\left|q(x)\\right|"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 5,
+        "stem": {
+          "en": "«x=-3»  Find «\\sqrt{(x-2)^2}».",
+          "ta": "«x=-3»  «\\sqrt{(x-2)^2}» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«|x-2|»",
+          "ta": "«|x-2|»"
+        },
+        "solution": {
+          "en": "«|-3-2|=5»",
+          "ta": "«|-3-2|=5»"
+        },
+        "trap": -5,
+        "feedback": {
+          "en": "The principal square root is nonnegative. Take the absolute value.",
+          "ta": "முதன்மை வர்க்கமூலம் குறை எண் ஆகாது. தனிமதிப்பைப் பயன்படுத்துக."
+        }
+      },
+      "entries": [
+        "g10-ch3-poly-sqrt-r1"
+      ]
+    },
+    {
+      "id": "g10-ch3-quad-form",
+      "route": "?class=10&chapter=g10-ch3&section=concepts&concept=6",
+      "title": {
+        "en": "Zeroes, roots, and forming a quadratic equation",
+        "ta": "பூச்சியங்கள், மூலங்கள் மற்றும் இருபடிச் சமன்பாட்டை அமைத்தல்"
+      },
+      "section": "3.6.1–3.6.3",
+      "source": "site/data/g10-ch3-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "A number α is a zero of polynomial p(x) = ax² + bx + c (a ≠ 0) and a root of ax² + bx + c = 0 if substituting x = α gives 0. The Greek letters α (alpha) and β (beta) name the two roots. Expanding (x − α)(x − β) = 0 produces the standard construction template with a minus sign before the sum of roots.",
+        "ta": "p(x) = ax² + bx + c (a ≠ 0) கோவையை பூச்சியமாக்கும் α என்ற எண் அதன் பூச்சியம் எனவும், ax² + bx + c = 0 சமன்பாட்டின் மூலம் எனவும் அழைக்கப்படுகிறது. α, β என்பன இரு மூலங்கள். (x − α)(x − β) = 0 என்பதை விரிக்கும்போது மூலங்களின் கூடுதலுக்கு முன் கழித்தல் குறி வருகிறது."
+      },
+      "rules": [
+        "\\begin{aligned}x^2-(\\alpha+\\beta)x+\\alpha\\beta&=0\\\\\\alpha+\\beta=-\\dfrac{b}{a},\\quad\\alpha\\beta&=\\dfrac{c}{a}\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Use a nonzero leading coefficient a and count a repeated root twice.",
+        "ta": "தலைமைக்கெழு a பூச்சியமாக இருக்கக் கூடாது. சமமான இரு மூலங்களையும் தனித்தனியாக எண்ணுக."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": -7,
+        "stem": {
+          "en": "«x^2+bx+12=(x-3)(x-4)»  Find «b».",
+          "ta": "«x^2+bx+12=(x-3)(x-4)»  «b» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«b=-(\\alpha+\\beta)»",
+          "ta": "«b=-(\\alpha+\\beta)»"
+        },
+        "solution": {
+          "en": "«b=-(3+4)=-7»",
+          "ta": "«b=-(3+4)=-7»"
+        },
+        "trap": 7,
+        "feedback": {
+          "en": "Both constant terms are negative. Keep their signs in the cross products.",
+          "ta": "இரு மாறிலி உறுப்புகளும் எதிர் எண்கள். குறுக்குப் பெருக்கலில் குறிகளைக் கவனிக்கவும்."
+        }
+      },
+      "entries": [
+        "g10-ch3-quad-form-r1"
+      ]
+    },
+    {
+      "id": "g10-ch3-quad-solve",
+      "route": "?class=10&chapter=g10-ch3&section=concepts&concept=7",
+      "title": {
+        "en": "Solving quadratic equations: three methods",
+        "ta": "இருபடிச் சமன்பாட்டைத் தீர்க்கும் மூன்று முறைகள்"
+      },
+      "section": "3.6.4–3.6.5",
+      "source": "site/data/g10-ch3-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Every quadratic equation can be solved by three connected methods: (1) Factorization when rational factors split easily, (2) Completing the Square by dividing by a and adding (b/2a)² to both sides to form a literal geometric square, and (3) the Quadratic Formula, which applies completing the square once and for all.",
+        "ta": "ஒவ்வொரு இருபடிச் சமன்பாட்டையும் மூன்று தொடர்புடைய முறைகளில் தீர்க்கலாம்: (1) எளிதில் பிரியுமெனில் காரணிப்படுத்தல், (2) a-ஆல் வகுத்து இருபுறமும் (b/2a)² கூட்டிக் கட்டமைக்கும் வர்க்கப் பூர்த்தி முறை, (3) எல்லா சமன்பாடுகளுக்கும் பொருந்தும் இருபடிச் சமன்பாட்டுச் சூத்திரம்."
+      },
+      "rules": [
+        "\\begin{aligned}&ax^2+bx+c=0\\quad(a\\neq 0)\\\\&x=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "a ≠ 0. For real roots the discriminant must be nonnegative.",
+        "ta": "a ≠ 0. மெய் மூலங்களுக்குப் பிரித்தறிகாட்டி குறையற்றதாக இருக்க வேண்டும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 5,
+        "stem": {
+          "en": "A rectangle has area 35 m² and length 2 m more than width. Find its width in metres.",
+          "ta": "செவ்வகப் பரப்பு 35 சதுர மீ. நீளம் அகலத்தை விட 2 மீ அதிகம். அகலம் எத்தனை மீட்டர்?"
+        },
+        "clue": {
+          "en": "«x(x+2)=35»",
+          "ta": "«x(x+2)=35»"
+        },
+        "solution": {
+          "en": "«(x+7)(x-5)=0,\\ x>0\\implies x=5»",
+          "ta": "«(x+7)(x-5)=0,\\ x>0\\implies x=5»"
+        },
+        "trap": 7,
+        "feedback": {
+          "en": "That is the longer side. The width is the shorter side.",
+          "ta": "அது நீளமான பக்கம். அகலம் குறைவான பக்கம்."
+        }
+      },
+      "entries": [
+        "g10-ch3-quad-solve-r1"
+      ]
+    },
+    {
+      "id": "g10-ch3-discriminant",
+      "route": "?class=10&chapter=g10-ch3&section=concepts&concept=8",
+      "title": {
+        "en": "Discriminant and the nature of roots",
+        "ta": "பிரித்தறிகாட்டியும் மூலங்களின் தன்மையும்"
+      },
+      "section": "3.6.6",
+      "source": "site/data/g10-ch3-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Inside the quadratic formula sits √(b² − 4ac). Because that part alone decides whether the square root exists as two numbers, collapses to zero, or cannot be taken over real numbers, the Greek letter Δ (Delta = b² − 4ac) is called the discriminant.",
+        "ta": "இருபடிச் சூத்திரத்தில் உள்ள √(b² − 4ac) பகுதியே மூலங்களின் வகையைத் தீர்மானிப்பதால், Δ = b² − 4ac (டெல்டா) என்பது 'தன்மைக்காட்டி' எனப்படுகிறது. √Δ மிகை எனில் இரு வெவ்வேறு மெய் மூலங்கள், 0 எனில் சம மூலங்கள், குறை எனில் மெய் மூலங்கள் இல்லை."
+      },
+      "rules": [
+        "\\Delta=b^2-4ac\\;\\begin{cases}>0&\\text{real, unequal}\\\\=0&\\text{real, equal}\\\\<0&\\text{no real roots}\\end{cases}"
+      ],
+      "conditions": {
+        "en": "Use real coefficients with a ≠ 0.",
+        "ta": "மெய் கெழுக்களைக் கொள்க, a ≠ 0."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 1,
+        "trap": 2,
+        "stem": {
+          "en": "How many distinct times does the graph «y=(x-3)^2» touch the x-axis?",
+          "ta": "«y=(x-3)^2» வரைபடம் x அச்சை எத்தனை வெவ்வேறு புள்ளிகளில் தொடும்?"
+        },
+        "hint": {
+          "en": "At the axis the output is zero.",
+          "ta": "அச்சில் வெளியீடு பூச்சியம்."
+        },
+        "clue": {
+          "en": "A square vanishes only when its base vanishes.",
+          "ta": "வர்க்கம் பூச்சியமாக அடிமானம் பூச்சியமாக வேண்டும்."
+        },
+        "feedback": {
+          "en": "A repeated root gives just one contact point.",
+          "ta": "சம மூலங்களுக்கு ஒரே தொடுபுள்ளி."
+        },
+        "solution": {
+          "en": "Only «x=3» works. The two equal roots share one point.",
+          "ta": "«x=3» மட்டுமே பொருந்தும். இரு சம மூலங்களுக்கும் ஒரே புள்ளி."
+        }
+      },
+      "rulesTa": [
+        "\\Delta=b^2-4ac\\;\\begin{cases}>0&\\text{ வெவ்வேறு மெய் மூலங்கள் }\\\\=0&\\text{ சம மெய் மூலங்கள் }\\\\<0&\\text{ மெய் மூலங்கள் இல்லை }\\end{cases}"
+      ],
+      "entries": [
+        "g10-ch3-discriminant-r1"
+      ]
+    },
+    {
+      "id": "g10-ch3-roots-coeff",
+      "route": "?class=10&chapter=g10-ch3&section=concepts&concept=9",
+      "title": {
+        "en": "Relation between roots and coefficients",
+        "ta": "மூலங்களுக்கும் கெழுக்களுக்கும் இடையேயுள்ள தொடர்பு"
+      },
+      "section": "3.6.7",
+      "source": "site/data/g10-ch3-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Even when the roots α and β are messy irrational numbers, you never have to compute them one by one to evaluate symmetric expressions like α² + β² or 1/α + 1/β. Rewrite every expression purely in terms of α + β and αβ, which you read straight from the coefficients.",
+        "ta": "மூலங்கள் α, β ஆகியவை சிக்கலான விகிதமுறா எண்களாக இருந்தாலும், α² + β², 1/α + 1/β போன்ற சமச்சீர் கோவைகளின் மதிப்பு காண மூலங்களைத் தனித்தனியாகக் கண்டுபிடிக்கத் தேவையில்லை. கெழுக்களிலிருந்து நேரடியாகக் கிடைக்கும் α + β, αβ ஆகியவற்றின் மூலம் மட்டும் மாற்றினால் போதும்."
+      },
+      "rules": [
+        "\\begin{aligned}\\alpha^2+\\beta^2&=(\\alpha+\\beta)^2-2\\alpha\\beta\\\\(\\alpha-\\beta)^2&=(\\alpha+\\beta)^2-4\\alpha\\beta\\\\\\alpha^3+\\beta^3&=(\\alpha+\\beta)^3-3\\alpha\\beta(\\alpha+\\beta)\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 13,
+        "stem": {
+          "en": "«\\alpha+\\beta=5,\\ \\alpha\\beta=6»  Find «\\alpha^2+\\beta^2».",
+          "ta": "«\\alpha+\\beta=5,\\ \\alpha\\beta=6»  «\\alpha^2+\\beta^2» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«(\\alpha+\\beta)^2-2\\alpha\\beta»",
+          "ta": "«(\\alpha+\\beta)^2-2\\alpha\\beta»"
+        },
+        "solution": {
+          "en": "«25-12=13»",
+          "ta": "«25-12=13»"
+        },
+        "trap": 25,
+        "feedback": {
+          "en": "The square of the sum includes twice the product.",
+          "ta": "கூடுதலின் வர்க்கத்தில் பெருக்கற்பலனின் இருமடங்கும் அடங்கும்."
+        }
+      },
+      "entries": [
+        "g10-ch3-roots-coeff-r1"
+      ]
+    },
+    {
+      "id": "g10-ch3-variations",
+      "route": "?class=10&chapter=g10-ch3&section=concepts&concept=10",
+      "title": {
+        "en": "Graphs of direct and inverse variations",
+        "ta": "நேர் மற்றும் எதிர் மாறுபாடுகளின் வரைபடங்கள்"
+      },
+      "section": "3.7",
+      "source": "site/data/g10-ch3-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Two quantities x and y stand in direct variation when scaling x scales y by the same factor, keeping the ratio y/x = k constant (a straight line through (0, 0)). They stand in inverse variation when doubling x halves y, keeping the product xy = k constant (a smooth curve approaching both axes).",
+        "ta": "x அதிகரிக்கும்போது y-உம் அதே விகிதத்தில் அதிகரித்தால் (y/x = k மாறிலி, ஆதிப்புள்ளி வழியே செல்லும் நேர்க்கோடு) அது நேர் மாறுபாடு. x இருமடங்காகும்போது y பாதியாகக் குறைந்தால் (பெருக்கற்பலன் xy = k மாறிலி, வளைவரை) அது எதிர் மாறுபாடு."
+      },
+      "rules": [
+        "\\begin{aligned}\\text{Direct: }y&=kx\\;\\left(\\dfrac{y}{x}=k\\right)\\\\\\text{Inverse: }xy&=k\\;\\left(y=\\dfrac{k}{x}\\right)\\quad(k>0)\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Use x ≠ 0 for the ratio and for inverse variation. The direct relation y = kx also includes the origin.",
+        "ta": "விகிதத்திற்கும் எதிர் விகிதத்திற்கும் x ≠ 0 என்க. நேர் விகிதத் தொடர்பான y = kx ஆதிப்புள்ளியையும் உள்ளடக்கும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 2,
+        "stem": {
+          "en": "Six taps fill a tank in 4 hours. How many hours with 12 identical taps at the same individual rates?",
+          "ta": "6 ஒரேவகைக் குழாய்கள் தொட்டியை 4 மணி நேரத்தில் நிரப்பும். அதே வீதத்தில் 12 குழாய்களுக்கு எத்தனை மணி நேரம்?"
+        },
+        "clue": {
+          "en": "«6\\cdot4=12t»",
+          "ta": "«6\\cdot4=12t»"
+        },
+        "solution": {
+          "en": "«t=\\frac{24}{12}=2»",
+          "ta": "«t=\\frac{24}{12}=2»"
+        },
+        "trap": 8,
+        "feedback": {
+          "en": "More taps increase the flow. The time must decrease.",
+          "ta": "குழாய்கள் அதிகரித்தால் நீர் வரத்து கூடும். நேரம் குறைய வேண்டும்."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}\\text{ நேர் }y&=kx\\;\\left(\\dfrac{y}{x}=k\\right)\\\\\\text{ எதிர் }xy&=k\\;\\left(y=\\dfrac{k}{x}\\right)\\quad(k>0)\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch3-variations-r1"
+      ]
+    },
+    {
+      "id": "g10-ch3-quad-graphs",
+      "route": "?class=10&chapter=g10-ch3&section=concepts&concept=11",
+      "title": {
+        "en": "Quadratic graphs: parabolas & solving by intersection",
+        "ta": "இருபடிச் சமன்பாடுகளின் வரைபடங்கள்: பரவளையம் & வெட்டுக் கோடுகள்"
+      },
+      "section": "3.8",
+      "source": "site/data/g10-ch3-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "The graph of y = ax² + bx + c is a U-shaped curve called a parabola (opening upward if a > 0, downward if a < 0; larger |a| makes it narrower). To solve a second quadratic equation using a parabola you already drew, subtract the target equation from your parabola's y-equation to find a straight line y = mx + c, then read the x-coordinates where the line crosses the parabola.",
+        "ta": "y = ax² + bx + c-இன் வரைபடம் 'பரவளையம்' எனும் வளைவரையாகும் (a > 0 மேல்நோக்கியும், a < 0 கீழ்நோக்கியும் திறந்திருக்கும்). ஒரு பரவளையத்தைப் பயன்படுத்தி மற்றொரு இருபடிச் சமன்பாட்டைத் தீர்க்க, பரவளையச் சமன்பாட்டிலிருந்து தீர்க்க வேண்டிய சமன்பாட்டைக் கழித்தால் கிடைக்கும் நேர்க்கோட்டை வரைந்து, அவை வெட்டும் புள்ளிகளின் x-அச்சுத் தொலைவுகளைத் தீர்வாக எழுத வேண்டும்."
+      },
+      "rules": [
+        "\\begin{aligned}y&=x^2\\quad\\text{and}\\quad x^2-x-2=0\\\\\\text{Line: }y&=x^2-(x^2-x-2)=x+2\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 3,
+        "stem": {
+          "en": "«y=(x-3)^2+1,\\ y=1»  Find «x».",
+          "ta": "«y=(x-3)^2+1,\\ y=1»  «x» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«(x-3)^2=0»",
+          "ta": "«(x-3)^2=0»"
+        },
+        "solution": {
+          "en": "«x-3=0\\implies x=3»",
+          "ta": "«x-3=0\\implies x=3»"
+        },
+        "trap": 1,
+        "feedback": {
+          "en": "That is the height of the vertex. Find the input where the squared term vanishes.",
+          "ta": "அது உச்சியின் உயரம். வர்க்க உறுப்பு பூச்சியமாகும் உள்ளீட்டைக் காண்க."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}y&=x^2\\quad\\text{ மற்றும் }\\quad x^2-x-2=0\\\\\\text{ நேர்க்கோடு }y&=x^2-(x^2-x-2)=x+2\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch3-quad-graphs-r1"
+      ]
+    },
+    {
+      "id": "g10-ch3-matrix-types",
+      "route": "?class=10&chapter=g10-ch3&section=concepts&concept=12",
+      "title": {
+        "en": "Order, elements, types & transpose of a matrix",
+        "ta": "அணியின் வரிசை, உறுப்புகள், வகைகள் மற்றும் நிரை நிரல் மாற்று அணி"
+      },
+      "section": "3.9.1–3.9.2",
+      "source": "site/data/g10-ch3-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "A matrix is a rectangular array of numbers arranged in horizontal rows and vertical columns. Always state rows first and columns second: m × n (read 'm by n' or 'm cross n'), and entry aᵢⱼ lives in row i, column j. Transposing A (written Aᵀ) turns every row into a column.",
+        "ta": "அணி என்பது எண்களைக் கிடைமட்ட நிரைகளிலும் செங்குத்து நிரல்களிலும் அமைத்த செவ்வக அடுக்கு ஆகும். எப்போதும் முதலில் நிரைகள் (rows), இரண்டாவதாக நிரல்கள் (columns) என m × n வரிசையாக எழுத வேண்டும். aᵢⱼ என்பது i-ஆவது நிரை, j-ஆவது நிரலில் உள்ள உறுப்பு. Aᵀ என்பது நிரைகளை நிரல்களாக மாற்றிக் கிடைக்கும் அணி."
+      },
+      "rules": [
+        "\\begin{aligned}\\text{Order}&=\\text{rows}\\times\\text{cols}=m\\times n\\\\A\\;(m\\times n)&\\xrightarrow{\\text{transpose}}A^T\\;(n\\times m)\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "vectors",
+          "type": "definition",
+          "title": {
+            "en": "Row and column matrices",
+            "ta": "நிரை அணியும் நிரல் அணியும்"
+          },
+          "tex": "\\begin{pmatrix}2&5\\end{pmatrix},\\quad\\begin{pmatrix}2\\\\5\\end{pmatrix}",
+          "text": {
+            "en": "A row matrix has just one row. A column matrix has just one column. A matrix with one entry is both.",
+            "ta": "நிரை அணியில் ஒரே ஒரு நிரையும் நிரல் அணியில் ஒரே ஒரு நிரலும் இருக்கும். ஒரே ஓர் உறுப்பு கொண்ட அணி இரு வகையிலும் அடங்கும்."
+          }
+        },
+        {
+          "id": "square",
+          "type": "definition",
+          "title": {
+            "en": "Square and zero matrices",
+            "ta": "சதுர அணியும் பூச்சிய அணியும்"
+          },
+          "tex": "\\begin{pmatrix}2&5\\\\1&0\\end{pmatrix},\\quad\\begin{pmatrix}0&0&0\\\\0&0&0\\end{pmatrix}",
+          "text": {
+            "en": "A square matrix has as many rows as columns. Every entry of a zero matrix is zero, whatever its shape.",
+            "ta": "சதுர அணியில் நிரைகளின் எண்ணிக்கையும் நிரல்களின் எண்ணிக்கையும் சமம். எந்த வரிசையிலும் எல்லா உறுப்புகளும் பூச்சியம் எனில் அது பூச்சிய அணி."
+          }
+        },
+        {
+          "id": "diagonal",
+          "type": "definition",
+          "title": {
+            "en": "Diagonal and scalar matrices",
+            "ta": "மூலைவிட்ட அணியும் திசையிலி அணியும்"
+          },
+          "tex": "\\begin{pmatrix}a&0\\\\0&b\\end{pmatrix},\\quad kI_2=\\begin{pmatrix}k&0\\\\0&k\\end{pmatrix}",
+          "text": {
+            "en": "A diagonal matrix is square with zeros off the main diagonal. If all diagonal entries are equal it is scalar. If all are one it is the identity.",
+            "ta": "சதுர அணியில் முதன்மை மூலைவிட்டத்திற்கு வெளியே எல்லா உறுப்புகளும் பூச்சியம் எனில் அது மூலைவிட்ட அணி. மூலைவிட்ட உறுப்புகளும் ஒன்றுக்கொன்று சமம் எனில் திசையிலி அணி. அவை அனைத்தும் ஒன்று எனில் சமனி அணி."
+          }
+        },
+        {
+          "id": "triangular",
+          "type": "definition",
+          "title": {
+            "en": "Triangular matrices",
+            "ta": "முக்கோண அணிகள்"
+          },
+          "tex": "L=\\begin{pmatrix}a&0\\\\b&c\\end{pmatrix},\\quad U=\\begin{pmatrix}a&b\\\\0&c\\end{pmatrix}",
+          "text": {
+            "en": "A lower triangular square matrix L has zeros above the main diagonal. An upper triangular matrix U has zeros below it. A diagonal matrix satisfies both tests.",
+            "ta": "கீழ் முக்கோணச் சதுர அணி L இல் முதன்மை மூலைவிட்டத்திற்கு மேலேயும் மேல் முக்கோண அணி U இல் அதற்குக் கீழேயும் எல்லா உறுப்புகளும் பூச்சியம். மூலைவிட்ட அணி இரண்டு வகையிலும் அடங்கும்."
+          }
+        },
+        {
+          "id": "equal",
+          "type": "definition",
+          "title": {
+            "en": "Matrix equality",
+            "ta": "அணிகளின் சமத்தன்மை"
+          },
+          "tex": "A=B\\iff a_{ij}=b_{ij}\\quad(\\forall i,j)",
+          "text": {
+            "en": "First require the same order. Then compare entries at every corresponding position, including zeros.",
+            "ta": "முதலில் அணிகளின் வரிசை சமமாக இருக்க வேண்டும். அடுத்து பூச்சியங்கள் உட்பட ஒத்த இடங்களில் உள்ள எல்லா உறுப்புகளையும் ஒப்பிடுக."
+          }
+        }
+      ],
+      "application": {
+        "answer": 5,
+        "stem": {
+          "en": "A table has 2 rows and 5 columns. How many rows after transposition?",
+          "ta": "அட்டவணையில் 2 நிரைகள், 5 நிரல்கள். நிரை நிரல் மாற்றத்திற்குப் பின் எத்தனை நிரைகள்?"
+        },
+        "clue": {
+          "en": "«(m,n)\\mapsto(n,m)»",
+          "ta": "«(m,n)\\mapsto(n,m)»"
+        },
+        "solution": {
+          "en": "«(2,5)\\mapsto(5,2)»",
+          "ta": "«(2,5)\\mapsto(5,2)»"
+        },
+        "trap": 2,
+        "feedback": {
+          "en": "Transposition turns the old columns into rows.",
+          "ta": "நிரை நிரல் மாற்றத்தில் பழைய நிரல்கள் நிரைகளாகும்."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}\\text{ வரிசை }&=\\text{ நிரைகள் }\\times\\text{ நிரல்கள் }=m\\times n\\\\A\\;(m\\times n)&\\xrightarrow{\\text{ நிரை நிரல் மாற்றம் }}A^T\\;(n\\times m)\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch3-matrix-types-r1"
+      ]
+    },
+    {
+      "id": "g10-ch3-matrix-ops",
+      "route": "?class=10&chapter=g10-ch3&section=concepts&concept=13",
+      "title": {
+        "en": "Operations on matrices (+, −, scalar & multiplication)",
+        "ta": "அணிகளின் மீதான செயல்கள் (+, −, திசையிலி & அணிப் பெருக்கல்)"
+      },
+      "section": "3.9.3",
+      "source": "site/data/g10-ch3-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Adding, subtracting, or scalar-multiplying matrices works element by element and requires identical order. Matrix multiplication AB is completely different: it is defined ONLY when columns of A equal rows of B, multiplying each row of A across each column of B.",
+        "ta": "அணிகளைக் கூட்டவோ கழிக்கவோ ஒரே வரிசை இருக்க வேண்டும் (ஒத்த உறுப்புகளைக் கூட்ட/கழிக்கவும்). ஆனால் அணிப் பெருக்கல் AB சாத்தியமாக, A-இன் நிரல்களின் எண்ணிக்கையும் B-இன் நிரைகளின் எண்ணிக்கையும் சமமாக இருக்க வேண்டும்; A-இன் நிரையை B-இன் நிரலால் பெருக்கிக் கூட்ட வேண்டும்."
+      },
+      "rules": [
+        "\\begin{aligned}A_{m\\times n}\\cdot B_{n\\times p}&=(AB)_{m\\times p}\\\\AB&\\neq BA\\text{ in general}\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Add matrices of the same order. In a product the first column count must equal the second row count.",
+        "ta": "ஒரே வரிசையுடைய அணிகளைக் கூட்டலாம். பெருக்கலில் முதல் அணியின் நிரல்களின் எண்ணிக்கையும் இரண்டாம் அணியின் நிரைகளின் எண்ணிக்கையும் சமமாக வேண்டும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "transpose",
+          "type": "rule",
+          "title": {
+            "en": "Transpose of a product",
+            "ta": "பெருக்கற்பலனின் நிரை நிரல் மாற்று"
+          },
+          "tex": "(AB)^T=B^TA^T",
+          "text": {
+            "en": "The columns of A must match the rows of B in number. Transposition reverses the order.",
+            "ta": "A இன் நிரல்களின் எண்ணிக்கையும் B இன் நிரைகளின் எண்ணிக்கையும் சமம். நிரை நிரல் மாற்றில் வரிசை மாறும்."
+          }
+        },
+        {
+          "id": "scale",
+          "type": "rule",
+          "title": {
+            "en": "Entrywise operations",
+            "ta": "உறுப்பு வாரியான செயல்கள்"
+          },
+          "tex": "\\begin{aligned}(A\\pm B)_{ij}&=a_{ij}\\pm b_{ij}\\\\(kA)_{ij}&=k a_{ij}\\end{aligned}",
+          "text": {
+            "en": "Add or subtract matrices of the same order. Scaling multiplies every entry by the same number k. Taking k equal to negative one gives the additive inverse.",
+            "ta": "ஒரே வரிசையுள்ள அணிகளைக் கூட்டலாம் அல்லது கழிக்கலாம். திசையிலி k ஆல் ஒவ்வோர் உறுப்பையும் பெருக்குக. k இன் மதிப்பு −1 எனில் கூட்டல் நேர்மாறு கிடைக்கும்."
+          }
+        }
+      ],
+      "application": {
+        "answer": 11,
+        "stem": {
+          "en": "«A=(1\\ 2),\\quad B=(3\\ 4)^T»  Find «(AB)_{11}».",
+          "ta": "«A=(1\\ 2),\\quad B=(3\\ 4)^T»  «(AB)_{11}» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«\\sum_{k=1}^2 a_{1k}b_{k1}»",
+          "ta": "«\\sum_{k=1}^2 a_{1k}b_{k1}»"
+        },
+        "solution": {
+          "en": "«1\\cdot3+2\\cdot4=11»",
+          "ta": "«1\\cdot3+2\\cdot4=11»"
+        },
+        "trap": 3,
+        "feedback": {
+          "en": "That is the first product. Include the other pair of entries too.",
+          "ta": "அது முதல் பெருக்கற்பலன். மற்ற இணையின் பெருக்கற்பலனையும் சேர்க்கவும்."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}A_{m\\times n}\\cdot B_{n\\times p}&=(AB)_{m\\times p}\\\\AB&\\neq BA\\text{ பொதுவாக }\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch3-matrix-ops-r1"
+      ]
+    }
+  ]
+}

@@ -28,7 +28,7 @@ CIRCLE = lesson(
      "வட்டத்தின் ஒவ்வொரு புள்ளியும் மையத்திலிருந்து சம தொலைவில் உள்ளது. ஒரு புள்ளியில் செங்குத்துக்கோடு ஆரத்தின் திசையிலும் தொடுகோடு அதற்குச் செங்குத்தாகவும் அமையும்."),
     [r"(x-h)^2+(y-k)^2=r^2,\quad r>0",
      r"(u-h)(x-u)+(v-k)(y-v)=0",
-     r"y=mx+c,\ x^2+y^2=a^2\implies c^2=a^2(1+m^2)"],
+     r"d=\dfrac{|c|}{\sqrt{1+m^2}},\quad d=a>0\iff c^2=a^2(1+m^2),\ a>0"],
     ("The equation on top is the squared distance from the centre «(h,k)». In the tangent equation, the displacement from the contact point «(u,v)» is perpendicular to the radius «(u-h,v-k)» because their dot product is zero. For a line «y=mx+c» to touch «x^2+y^2=a^2», its perpendicular distance from the origin must equal «a», giving «c^2=a^2(1+m^2)»."
      r" A circle with centre «(h,k)» and radius «r» can also be traced by the angle «t»: «(x,y)=(h+r\cos t,k+r\sin t)», where «0\le t<2\pi». Squaring and adding the displacements from the centre recovers «r^2».",
      "முதல் சமன்பாடு «(h,k)» மையத்திலிருந்து உள்ள தொலைவின் வர்க்கம். தொடுபுள்ளி «(u,v)»-இலிருந்து இடப்பெயர்ச்சி வெக்டரும் ஆர வெக்டர் «(u-h,v-k)»-உம் செங்குத்தானவை. அவற்றின் புள்ளிப் பெருக்கல் பூச்சியம் என்பதே தொடுகோட்டுச் சமன்பாடு. «y=mx+c» என்ற கோடு «x^2+y^2=a^2»-ஐத் தொட வேண்டுமெனில் ஆதியிலிருந்து செங்குத்துத் தொலைவு «a» ஆக இருக்க வேண்டும்; அதனால் «c^2=a^2(1+m^2)»."

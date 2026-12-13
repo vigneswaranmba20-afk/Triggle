@@ -1,0 +1,163 @@
+{
+  "grade": 12,
+  "chapter": 9,
+  "title": {
+    "en": "Applications of Integration",
+    "ta": "தொகை நுண்கணிதத்தின் பயன்பாடுகள்"
+  },
+  "topics": [
+    {
+      "id": "g12-ch9-rectangles-to-integral",
+      "route": "#concept/g12-ch9-rectangles-to-integral",
+      "title": {
+        "en": "From rectangles to a definite integral",
+        "ta": "செவ்வகங்களிலிருந்து வரையறுத்தத் தொகைக்கு"
+      },
+      "section": "9.2",
+      "source": "development/g12/infinity/calculus.py",
+      "type": "formula",
+      "intro": {
+        "en": "If a curved boundary makes the area hard to calculate directly, divide the interval into thin strips. A rectangle gives an estimate for each strip. A finer partition gives a better estimate in this model.",
+        "ta": "வளைந்த எல்லையால் பரப்பை நேரடியாகக் கணக்கிடுவது கடினமெனில் இடைவெளியை மெல்லிய துண்டுகளாகப் பிரிக்கவும். ஒவ்வொரு துண்டுக்கும் ஒரு செவ்வகம் தோராய மதிப்பைத் தருகிறது. இம்மாதிரியில் இன்னும் நுணுக்கமாகப் பிரித்தால் சிறந்த தோராயம் கிடைக்கும்."
+      },
+      "rules": [
+        "\\Delta x=\\dfrac{b-a}{n}",
+        "L_n=\\sum_{i=0}^{n-1} f(a+i\\Delta x)\\Delta x"
+      ],
+      "conditions": {
+        "en": "n is a positive integer. For a continuous function the left sums approach the integral as n increases without bound.",
+        "ta": "n மிகை முழு எண். தொடர்ச்சியான சார்புக்கு n முடிவின்றி அதிகரிக்கும்போது இடப்புறக் கூடுதல்கள் தொகையீட்டை அணுகும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch9-rectangles-to-integral-r1",
+        "g12-ch9-rectangles-to-integral-r2"
+      ]
+    },
+    {
+      "id": "g12-ch9-signed-area-and-definite-integral",
+      "route": "#concept/g12-ch9-signed-area-and-definite-integral",
+      "title": {
+        "en": "Separate signed accumulation from area",
+        "ta": "குறியுடனான திரட்சியையும் பரப்பளவையும் வேறுபடுத்துதல்"
+      },
+      "section": "9.2, 9.3, 9.8",
+      "source": "development/g12/infinity/calculus.py",
+      "type": "formula",
+      "intro": {
+        "en": "A definite integral accumulates signed heights times widths. A region below the horizontal axis contributes negatively to that total, even though its geometric area is positive.",
+        "ta": "வரையறுத்தத் தொகை குறியுடனான உயரம் × அகலம் ஆகியவற்றைச் சேர்க்கிறது. கிடை அச்சிற்குக் கீழுள்ள பகுதி அந்தக் கூடுதலில் குறையாக வரும். அதன் வடிவியல் பரப்பு மிகையாகவே இருக்கும்."
+      },
+      "rules": [
+        "\\int_a^b f(x)\\,dx=F(b)-F(a),\\quad F'=f",
+        "A=\\int_a^b |f(x)|\\,dx\\quad (a\\le b)",
+        "\\int x^p\\,dx=\\frac{x^{p+1}}{p+1}+C,\\quad x>0,\\ p\\ne-1",
+        "\\int\\frac1x\\,dx=\\ln|x|+C,\\quad x\\ne0",
+        "\\int e^x\\,dx=e^x+C",
+        "\\int\\sin x\\,dx=-\\cos x+C",
+        "\\int\\cos x\\,dx=\\sin x+C",
+        "\\int u\\,dv=uv-\\int v\\,du"
+      ],
+      "conditions": {
+        "en": "For continuous f, reversing bounds reverses the sign. Use absolute values before integrating for geometric area. C is arbitrary on each interval of definition. Trigonometric arguments are in radians.",
+        "ta": "தொடர்ச்சியான f க்கு எல்லைகளை மாற்றினால் குறி மாறும். வடிவியல் பரப்பிற்குத் தொகையிடும் முன் தனிமதிப்பை எடுக்கவும். வரையறுக்கப்பட்ட ஒவ்வோர் இடைவெளியிலும் C ஒரு மாறிலி. கோணங்கள் ரேடியனில் அமையும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "bernoulli",
+          "type": "formula",
+          "title": {
+            "en": "Bernoulli’s formula",
+            "ta": "பெர்னூலியின் சூத்திரம்"
+          },
+          "tex": "\\int u v_0\\,dx=\\sum_{j=0}^n(-1)^ju^{(j)}v_{j+1}+C",
+          "text": {
+            "en": "For a polynomial u of degree n and continuous v₀. Integrate successively so that the derivative of each next v is the preceding v.",
+            "ta": "u என்பது n படிப் பல்லுறுப்புக்கோவை, v₀ தொடர்ச்சியானது. ஒவ்வொரு அடுத்த v இன் வகைக்கெழுவும் முந்தைய v ஆகுமாறு தொடர்ந்து தொகையிடுக."
+          }
+        }
+      ],
+      "entries": [
+        "g12-ch9-signed-area-and-definite-integral-r1",
+        "g12-ch9-signed-area-and-definite-integral-r2",
+        "g12-ch9-signed-area-and-definite-integral-r3",
+        "g12-ch9-signed-area-and-definite-integral-r4",
+        "g12-ch9-signed-area-and-definite-integral-r5",
+        "g12-ch9-signed-area-and-definite-integral-r6",
+        "g12-ch9-signed-area-and-definite-integral-r7",
+        "g12-ch9-signed-area-and-definite-integral-r8"
+      ]
+    },
+    {
+      "id": "g12-ch9-improper-reduction-gamma-integrals",
+      "route": "#concept/g12-ch9-improper-reduction-gamma-integrals",
+      "title": {
+        "en": "Reduction recurrences, gamma integrals and convergence",
+        "ta": "குறைப்புச் சூத்திரங்கள், காமா தொகைகள், ஒருங்கல் நிபந்தனைகள்"
+      },
+      "section": "9.4, 9.5, 9.6, 9.7",
+      "source": "development/g12/infinity/calculus.py",
+      "type": "formula",
+      "intro": {
+        "en": "Bernoulli’s formula and reduction recurrences step down high powers into base integrals, while improper integrals require an explicit limit check so you know whether the integral converges or diverges.",
+        "ta": "பெர்னூலி சூத்திரமும் குறைப்புச் சூத்திரங்களும் உயர்ந்த அடுக்குகளை எளிய தொகைகளாகக் குறைக்கின்றன; முறையற்ற தொகைகள் ஒருங்குகின்றனவா அல்லது விரிகின்றனவா என்பதை அறியத் தெளிவான எல்லைச் சோதனை அவசியம்."
+      },
+      "rules": [
+        "I_n=\\int_0^{\\pi/2}\\sin^n x\\,dx=\\dfrac{n-1}{n}I_{n-2}\\ (n\\ge 2)",
+        "\\int_0^\\infty x^n e^{-ax}\\,dx=\\dfrac{n!}{a^{n+1}}\\ (a>0)",
+        "\\Gamma(s)=\\int_0^\\infty t^{s-1}e^{-t}\\,dt\\ (s>0)",
+        "\\Gamma(s+1)=s\\Gamma(s)",
+        "\\int_1^\\infty\\dfrac{dx}{x^p}\\ (p>1),\\qquad \\int_0^1\\dfrac{dx}{x^p}\\ (p<1)"
+      ],
+      "conditions": {
+        "en": "Use nonnegative integers for n in the factorial formula. Use s > 0 in the gamma recurrence. Check convergence separately at each improper endpoint.",
+        "ta": "காரணிய விதியில் n குறையற்ற முழு எண். காமா சார்பின் மீள்விதிக்கு s > 0 என்க. ஒவ்வொரு முறையற்ற முனையிலும் ஒருங்குதலைத் தனியே சோதிக்கவும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch9-improper-reduction-gamma-integrals-r1",
+        "g12-ch9-improper-reduction-gamma-integrals-r2",
+        "g12-ch9-improper-reduction-gamma-integrals-r3",
+        "g12-ch9-improper-reduction-gamma-integrals-r4",
+        "g12-ch9-improper-reduction-gamma-integrals-r5"
+      ]
+    },
+    {
+      "id": "g12-ch9-area-between-curves-and-volume",
+      "route": "#concept/g12-ch9-area-between-curves-and-volume",
+      "title": {
+        "en": "Vertical or horizontal slices for area and volume",
+        "ta": "பரப்பு மற்றும் கனஅளவுக்குச் செங்குத்து மற்றும் கிடைத் துண்டுகள்"
+      },
+      "section": "9.8, 9.9",
+      "source": "development/g12/infinity/calculus.py",
+      "type": "formula",
+      "intro": {
+        "en": "Match your slice direction to the geometry: use vertical strips (top minus bottom) in dx when curves are functions of x, or horizontal strips (right minus left) in dy when boundaries are cleaner in y—and split wherever curves cross.",
+        "ta": "வடிவியலுக்கு ஏற்ப துண்டின் திசையைத் தேர்ந்தெடுக்கவும்: வளைவரைகள் x-ன் சார்புகளாக இருந்தால் dx-இல் செங்குத்துப் பட்டை (மேல் − கீழ்), y-இல் எளிமையாக இருந்தால் dy-இல் கிடைப் பட்டை (வலது − இடது) பயன்படுத்துக; வளைவரைகள் வெட்டும் புள்ளிகளில் இடைவெளியைப் பிரிக்கவும்."
+      },
+      "rules": [
+        "A=\\int_a^b (f_2(x)-f_1(x))\\,dx",
+        "A=\\int_c^d (g_2(y)-g_1(y))\\,dy",
+        "V_x=\\pi\\int_a^b \\left(R(x)^2-r(x)^2\\right)\\,dx",
+        "V_y=\\pi\\int_c^d \\left(R(y)^2-r(y)^2\\right)\\,dy"
+      ],
+      "conditions": {
+        "en": "Subtract lower from upper or left from right. Split where order changes. Use outer radius R ≥ inner radius r ≥ 0. Area uses square units and volume cubic units.",
+        "ta": "மேலிருந்து கீழையும் வலமிருந்து இடத்தையும் கழிக்கவும். வரிசை மாறும் இடத்தில் பிரிக்கவும். வெளி ஆரம் R ≥ உள் ஆரம் r ≥ 0. பரப்பு சதுர அலகு, கனஅளவு கன அலகு."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch9-area-between-curves-and-volume-r1",
+        "g12-ch9-area-between-curves-and-volume-r2",
+        "g12-ch9-area-between-curves-and-volume-r3",
+        "g12-ch9-area-between-curves-and-volume-r4"
+      ]
+    }
+  ]
+}

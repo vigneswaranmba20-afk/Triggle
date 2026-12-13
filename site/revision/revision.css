@@ -1,0 +1,29 @@
+@font-face{font-family:Tamil;src:url(../assets/vendor/noto-sans-tamil/tamil.woff2) format('woff2');font-display:swap}
+:root{font:100%/1.58 system-ui,Tamil,sans-serif;color:#192e28;background:#fafbf7;--green:#125842;--line:#d5e2da}
+*{box-sizing:border-box}
+body{max-width:48rem;margin:auto;padding:0 clamp(.85rem,3vw,1.65rem) 5rem}
+header,nav,.modes,.recall{display:flex;align-items:center;gap:.4rem .9rem;flex-wrap:wrap}
+header{justify-content:space-between;padding:.7rem 0;border-bottom:1px solid var(--line);margin-bottom:.6rem}
+header a{font-size:1.1rem;font-weight:750;text-decoration:none}
+h1,h2{line-height:1.38;overflow-wrap:anywhere}
+h1{font-size:clamp(1.35rem,4vw,1.85rem);margin:.6rem 0 1rem}
+h2{margin:0 0 .5rem;font-size:1.08rem;color:var(--green)}
+p{margin:.4rem 0}
+button,select,a{color:var(--green);font:inherit;cursor:pointer;text-underline-offset:.22em;min-height:44px;display:inline-flex;align-items:center;max-width:100%}
+button,select{background:white;padding:.55rem .75rem;border-radius:.55rem;border:1px solid #9bb5a9;font-weight:600}
+button[aria-pressed=true]{color:white;background:var(--green);border-color:var(--green)}
+select{display:block;margin:.75rem 0;width:100%;text-overflow:ellipsis}
+.modes{gap:.3rem;font-size:.93rem}
+.modes button{flex:1 1 7rem;justify-content:center;align-self:stretch}
+:focus-visible{outline:3px solid #a85c09;outline-offset:2px}
+article{border-bottom:1px solid var(--line);padding:1.25rem 0 .8rem;scroll-margin-top:1rem}
+article:target{border-top:3px solid var(--green)}
+article>a,article div>a{font-size:.93rem}
+.math{font-size:1.04rem;max-width:100%;overflow:auto;padding:.45rem .1rem}
+.katex-display{margin:.25rem 0;text-align:left}
+.katex-display>.katex{text-align:left}
+.katex .text .mord{font-family:system-ui,Tamil,sans-serif}
+.condition{padding-left:.7rem;border-left:3px solid #76aa86}
+.directory a{display:flex;width:100%;gap:.85rem;text-decoration:none;border-top:1px solid var(--line);padding:.75rem 0;font-weight:600}
+.directory a:hover{text-decoration:underline}
+[hidden]{display:none!important}

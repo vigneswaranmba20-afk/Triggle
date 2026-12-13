@@ -1,0 +1,386 @@
+{
+  "grade": 12,
+  "chapter": 2,
+  "title": {
+    "en": "Complex Numbers",
+    "ta": "கலப்பு எண்கள்"
+  },
+  "topics": [
+    {
+      "id": "complex-lab-0",
+      "route": "#complex-lab-0",
+      "title": {
+        "en": "Powers of i",
+        "ta": "i-ன் அடுக்குகள்"
+      },
+      "section": "2.1",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "What number can have square −1? We extend the real numbers by introducing the imaginary unit i, defined by that square.",
+        "ta": "எந்த எண்ணின் வர்க்கம் −1 ஆகும்? அந்த வர்க்கத்தைக் கொண்ட கற்பனை அலகு i-ஐ அறிமுகப்படுத்தி மெய்யெண்களை விரிவுபடுத்துகிறோம்."
+      },
+      "rules": [
+        "i^2=-1,\\quad i^3=-i,\\quad i^4=1"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "complex-lab-0-r1"
+      ]
+    },
+    {
+      "id": "g12-ch2-non-real-quadratics",
+      "route": "#concept/g12-ch2-non-real-quadratics",
+      "title": {
+        "en": "When a quadratic has non-real roots",
+        "ta": "இருபடிச் சமன்பாட்டின் மெய்யற்ற மூலங்கள்"
+      },
+      "section": "2.1",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "A real graph can stay above the horizontal axis even when its quadratic has two roots in the complex plane.",
+        "ta": "மெய் வரைபடம் கிடை அச்சுக்கு மேலேயே இருந்தாலும் அதன் இருபடிக்குக் கலப்புத் தளத்தில் இரண்டு மூலங்கள் இருக்கலாம்."
+      },
+      "rules": [
+        "x^2+bx+c=0\\implies (x+\\tfrac b2)^2=\\tfrac{b^2}{4}-c"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 2,
+        "stem": {
+          "en": "How many distinct non-real roots has «x^2+4x+5=0»?",
+          "ta": "«x^2+4x+5=0» இன் வெவ்வேறு மெய்யற்ற மூலங்கள் எத்தனை?"
+        },
+        "clue": {
+          "en": "«(x+2)^2=-1»",
+          "ta": "«(x+2)^2=-1»"
+        },
+        "solution": {
+          "en": "«x=-2\\pm i\\implies n=2»",
+          "ta": "«x=-2\\pm i\\implies n=2»"
+        },
+        "trap": 0,
+        "feedback": {
+          "en": "A negative discriminant rules out real roots. The question asks for non-real roots.",
+          "ta": "எதிர் மதிப்புள்ள பிரித்தறிகாட்டி மெய் மூலங்களை விலக்குகிறது. கேட்பது மெய்யற்ற மூலங்கள்."
+        }
+      },
+      "entries": [
+        "g12-ch2-non-real-quadratics-r1"
+      ]
+    },
+    {
+      "id": "complex-lab-1",
+      "route": "#complex-lab-1",
+      "title": {
+        "en": "Coordinates and vector addition",
+        "ta": "ஆயங்களும் வெக்டர் கூட்டலும்"
+      },
+      "section": "2.2",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "Read a complex number as two real coordinates. Its real part is horizontal and its imaginary part is vertical.",
+        "ta": "கலப்பெண்ணை இரண்டு மெய் ஆயங்களாகப் படிக்கலாம். மெய்ப்பகுதி கிடை ஆயம், கற்பனைப் பகுதி செங்குத்து ஆயம்."
+      },
+      "rules": [
+        "z=x+iy\\longleftrightarrow (x,y)",
+        "(x+iy)\\pm(u+iv)=(x\\pm u)+i(y\\pm v)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "complex-lab-1-r1",
+        "complex-lab-1-r2"
+      ]
+    },
+    {
+      "id": "complex-lab-2",
+      "route": "#complex-lab-2",
+      "title": {
+        "en": "Complex arithmetic and identities",
+        "ta": "கலப்பெண் செயல்களும் சமனி உறுப்புகளும்"
+      },
+      "section": "2.3",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "Distribute products as in real algebra, then simplify each pair of imaginary units.",
+        "ta": "மெய்யெண் இயற்கணிதத்தைப் போலப் பெருக்கலைப் பகிர்ந்து, ஒவ்வொரு கற்பனை அலகுச் சோடியையும் சுருக்குக."
+      },
+      "rules": [
+        "(a+bi)(c+di)=(ac-bd)+(ad+bc)i"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "complex-lab-2-r1"
+      ]
+    },
+    {
+      "id": "complex-lab-3",
+      "route": "#complex-lab-3",
+      "title": {
+        "en": "Conjugates and division",
+        "ta": "இணைக் கலப்பெண்களும் வகுத்தலும்"
+      },
+      "section": "2.4",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "Reflect a point across the real axis. The horizontal coordinate stays fixed and the vertical coordinate changes sign.",
+        "ta": "மெய் அச்சைப் பொறுத்துப் புள்ளியைப் பிரதிபலிக்கவும். கிடை ஆயம் மாறாது. செங்குத்து ஆயத்தின் குறி மாறும்."
+      },
+      "rules": [
+        "z=a+bi,\\quad \\bar z=a-bi",
+        "z\\bar z=a^2+b^2",
+        "\\dfrac{w}{z}=\\dfrac{w\\bar z}{z\\bar z}\\quad(z\\ne0)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "complex-lab-3-r1",
+        "complex-lab-3-r2",
+        "complex-lab-3-r3"
+      ]
+    },
+    {
+      "id": "complex-lab-4",
+      "route": "#complex-lab-4",
+      "title": {
+        "en": "Modulus and triangle bounds",
+        "ta": "மட்டு மதிப்பும் முக்கோண வரம்புகளும்"
+      },
+      "section": "2.5.1",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "The modulus measures distance from the origin. Its value depends on both coordinates and is never negative.",
+        "ta": "மட்டு மதிப்பு ஆதியிலிருந்து உள்ள தொலைவு. இரு ஆயங்களையும் சார்ந்த இது குறை எண்ணாக இருப்பதில்லை."
+      },
+      "rules": [
+        "|a+bi|=\\sqrt{a^2+b^2}",
+        "\\big||z|-|w|\\big|\\le |z+w|\\le |z|+|w|"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "complex-lab-4-r1",
+        "complex-lab-4-r2"
+      ]
+    },
+    {
+      "id": "g12-ch2-square-roots",
+      "route": "#concept/g12-ch2-square-roots",
+      "title": {
+        "en": "Square roots of a complex number",
+        "ta": "கலப்பெண்ணின் வர்க்க மூலங்கள்"
+      },
+      "section": "2.5.2",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "Squaring a complex number gives two real equations. Use them to find both coordinates of a square root.",
+        "ta": "கலப்பெண்ணை வர்க்கப்படுத்தினால் இரண்டு மெய் சமன்பாடுகள் கிடைக்கும். அவற்றைக் கொண்டு வர்க்க மூலத்தின் இரு ஆயங்களையும் காணலாம்."
+      },
+      "rules": [
+        "(u+iv)^2=a+bi\\implies u^2-v^2=a",
+        "2uv=b,\\quad u^2+v^2=|a+bi|"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 4,
+        "stem": {
+          "en": "«z^2=3+4i»  Find «|z|^2-1».",
+          "ta": "«z^2=3+4i»  «|z|^2-1» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«|z|^2=|z^2|»",
+          "ta": "«|z|^2=|z^2|»"
+        },
+        "solution": {
+          "en": "«\\sqrt{3^2+4^2}-1=4»",
+          "ta": "«\\sqrt{3^2+4^2}-1=4»"
+        },
+        "trap": 5,
+        "feedback": {
+          "en": "That is the squared modulus. The requested expression still has a subtraction.",
+          "ta": "அது மட்டின் வர்க்கம். கேட்கப்பட்ட கோவையில் மேலும் கழிக்க வேண்டும்."
+        }
+      },
+      "entries": [
+        "g12-ch2-square-roots-r1",
+        "g12-ch2-square-roots-r2"
+      ]
+    },
+    {
+      "id": "complex-lab-5",
+      "route": "#complex-lab-5",
+      "title": {
+        "en": "Distance and loci",
+        "ta": "தொலைவும் நியமப்பாதையும்"
+      },
+      "section": "2.6",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "A locus is the set of all points that meet a condition. Translate a modulus into a distance before deciding what the locus looks like.",
+        "ta": "ஒரு நிபந்தனையை நிறைவு செய்யும் அனைத்துப் புள்ளிகளின் தொகுப்பே நியமப்பாதை. அதன் வடிவத்தை அறிய முதலில் மட்டு மதிப்பைத் தொலைவாகப் படிக்கவும்."
+      },
+      "rules": [
+        "|z-(a+ib)|^2=(x-a)^2+(y-b)^2",
+        "|z-z_0|=r\\quad(r>0)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "complex-lab-5-r1",
+        "complex-lab-5-r2"
+      ]
+    },
+    {
+      "id": "complex-lab-6",
+      "route": "#complex-lab-6",
+      "title": {
+        "en": "Polar form and principal argument",
+        "ta": "துருவ வடிவமும் முதன்மை வீச்சும்"
+      },
+      "section": "2.7.1",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "Polar coordinates describe a nonzero point by its distance from the origin and its signed angle from the positive real axis.",
+        "ta": "பூச்சியமற்ற புள்ளியைத் துருவ ஆயங்களில் ஆதியிலிருந்து உள்ள தொலைவும் மிகை மெய் அச்சிலிருந்து அளக்கும் குறியுடனான கோணமும் குறிக்கின்றன."
+      },
+      "rules": [
+        "z=r(\\cos\\theta+i\\sin\\theta),\\quad r=|z|>0",
+        "-\\pi<\\operatorname{Arg}z\\le\\pi"
+      ],
+      "conditions": {
+        "en": "At zero the modulus is zero and the argument is undefined. On the negative real axis choose π, excluding −π.",
+        "ta": "பூச்சியத்தில் மட்டு மதிப்பு பூச்சியம். வீச்சு வரையறுக்கப்படவில்லை. எதிர் மெய் அச்சில் முதன்மை வீச்சு π. இங்கு −π ஐத் தேர்ந்தெடுக்கக் கூடாது."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "complex-lab-6-r1",
+        "complex-lab-6-r2"
+      ]
+    },
+    {
+      "id": "complex-lab-7",
+      "route": "#complex-lab-7",
+      "title": {
+        "en": "Products and quotients in polar form",
+        "ta": "துருவ வடிவத்தில் பெருக்கலும் வகுத்தலும்"
+      },
+      "section": "2.7.2",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "When magnitudes and angles are given, polar form lets you multiply or divide without expanding rectangular coordinates.",
+        "ta": "மட்டும் கோணமும் கொடுக்கப்பட்டால் செவ்வக ஆயங்களை விரிக்காமலேயே துருவ வடிவத்தில் பெருக்கவும் வகுக்கவும் முடியும்."
+      },
+      "rules": [
+        "\\operatorname{cis}\\theta=\\cos\\theta+i\\sin\\theta=e^{i\\theta}",
+        "z_1z_2=r_1r_2\\operatorname{cis}(\\theta_1+\\theta_2)",
+        "\\dfrac{z_1}{z_2}=\\dfrac{r_1}{r_2}\\operatorname{cis}(\\theta_1-\\theta_2)"
+      ],
+      "conditions": {
+        "en": "Use nonzero numbers for their arguments. A divisor must be nonzero. Reduce the angle to the principal interval when required.",
+        "ta": "வீச்சுக்கு பூச்சியமற்ற எண்களைப் பயன்படுத்துக. வகுக்கும் எண் பூச்சியமாக இருக்கக் கூடாது. தேவையெனில் கோணத்தை முதன்மை இடைவெளிக்குள் கொண்டுவருக."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "complex-lab-7-r1",
+        "complex-lab-7-r2",
+        "complex-lab-7-r3"
+      ]
+    },
+    {
+      "id": "g12-ch2-complex-rotation",
+      "route": "#concept/g12-ch2-complex-rotation",
+      "title": {
+        "en": "Predict a rotation and scaling",
+        "ta": "சுழற்சியையும் அளவு மாற்றத்தையும் கணித்தல்"
+      },
+      "section": "2.7",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "Multiplication by a fixed nonzero complex number scales each distance from the origin and turns each nonzero point by the same angle.",
+        "ta": "ஒரு மாறாத பூச்சியமற்ற கலப்பெண்ணால் பெருக்கினால் ஆதியிலிருந்து ஒவ்வொரு தொலைவும் ஒரே விகிதத்தில் மாறும். ஒவ்வொரு பூச்சியமற்ற புள்ளியும் ஒரே கோணத்தில் சுழலும்."
+      },
+      "rules": [
+        "i(x+iy)=-y+ix",
+        "(x,y)\\xrightarrow{\\times i}(-y,x)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch2-complex-rotation-r1",
+        "g12-ch2-complex-rotation-r2"
+      ]
+    },
+    {
+      "id": "complex-lab-8",
+      "route": "#complex-lab-8",
+      "title": {
+        "en": "De Moivre and all the roots",
+        "ta": "டி மாய்வர் தேற்றமும் அனைத்து மூலங்களும்"
+      },
+      "section": "2.8",
+      "source": "development/g12/prism_fusion/lessons.js",
+      "type": "formula",
+      "intro": {
+        "en": "Powers multiply an angle. To undo a power, first list the angles that differ by complete turns, then divide those angles.",
+        "ta": "அடுக்கெடுக்கும்போது கோணம் பெருகும். படி மூலம் காண முதலில் முழுச் சுற்றுகளால் மாறும் கோணங்களை எடுத்துப் பிறகு அவற்றை வகுக்கவும்."
+      },
+      "rules": [
+        "(r\\operatorname{cis}\\theta)^n=r^n\\operatorname{cis}(n\\theta)",
+        "w_k=r^{1/n}\\operatorname{cis}\\!\\left(\\dfrac{\\theta+2k\\pi}{n}\\right)",
+        "k=0,1,\\ldots,n-1"
+      ],
+      "conditions": {
+        "en": "For a nonzero base the power rule holds for any integer n. For nth roots, n is a positive integer. A nonzero number has n distinct roots. Zero has one distinct root.",
+        "ta": "பூச்சியமற்ற அடிமானத்திற்கு n எந்த முழு எண்ணாக இருந்தாலும் அடுக்கு விதி பொருந்தும். n ஆம் மூலங்களுக்கு n மிகை முழு எண். பூச்சியமற்ற எண்ணுக்கு n வெவ்வேறு மூலங்கள் உண்டு. பூச்சியத்திற்கு ஒரே தனித்த மூலம்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "unity",
+          "type": "formula",
+          "title": {
+            "en": "Roots of unity",
+            "ta": "ஒன்றின் படிமூலங்கள்"
+          },
+          "tex": "\\begin{aligned}w_k&=\\operatorname{cis}(2k\\pi/n)\\\\ w_k^n&=1,\\quad k=0,\\ldots,n-1\\end{aligned}",
+          "text": {
+            "en": "For a positive integer n these n points divide the unit circle equally. The first is 1. Taking k = n returns to 1.",
+            "ta": "மிகை முழு எண் n எனில் இந்த n புள்ளிகள் அலகு வட்டத்தைச் சமமாகப் பிரிக்கின்றன. முதல் புள்ளி 1. மீண்டும் k = n என வைத்தால் 1 கிடைக்கும்."
+          }
+        }
+      ],
+      "entries": [
+        "complex-lab-8-r1",
+        "complex-lab-8-r2",
+        "complex-lab-8-r3"
+      ]
+    }
+  ]
+}

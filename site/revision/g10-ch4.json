@@ -1,0 +1,587 @@
+{
+  "grade": 10,
+  "chapter": 4,
+  "title": {
+    "en": "Geometry",
+    "ta": "வடிவியல்"
+  },
+  "topics": [
+    {
+      "id": "g10-ch4-similarity-vs-congruence",
+      "route": "?class=10&chapter=g10-ch4&section=concepts&concept=0",
+      "title": {
+        "en": "Similarity vs congruence & scale factor",
+        "ta": "வடிவொத்தவை vs சர்வசமம் மற்றும் அளவு விகிதம்"
+      },
+      "section": "4.1–4.2.1",
+      "source": "site/data/g10-ch4-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Two triangles are similar when they have the exact same shape—equal angles and proportional sides—while congruent triangles are the special case where the scale factor is 1.",
+        "ta": "இரு முக்கோணங்கள் சம கோணங்களையும் விகிதசமப் பக்கங்களையும் கொண்டிருந்தால் அவை வடிவொத்தவை ஆகும்; அளவு விகிதம் 1 எனில் அவை சர்வசம முக்கோணங்கள்."
+      },
+      "rules": [
+        "\\begin{aligned}&\\triangle ABC\\sim\\triangle PQR\\\\&\\angle A=\\angle P,\\;\\angle B=\\angle Q,\\;\\angle C=\\angle R\\\\&\\dfrac{PQ}{AB}=\\dfrac{QR}{BC}=\\dfrac{RP}{CA}=k>0\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 15,
+        "stem": {
+          "en": "A 3 cm map line represents 9 km. How many km does 5 cm represent?",
+          "ta": "வரைபடத்தில் 3 செமீ என்பது 9 கிமீ. 5 செமீ எத்தனை கிமீ?"
+        },
+        "clue": {
+          "en": "«\\frac x5=\\frac93»",
+          "ta": "«\\frac x5=\\frac93»"
+        },
+        "solution": {
+          "en": "«x=5\\cdot3=15»",
+          "ta": "«x=5\\cdot3=15»"
+        },
+        "trap": 3,
+        "feedback": {
+          "en": "That is the distance per centimetre. Scale it to five centimetres.",
+          "ta": "அது ஒரு சென்டிமீட்டருக்கான தொலைவு. ஐந்து சென்டிமீட்டருக்குக் கணக்கிடுக."
+        }
+      },
+      "entries": [
+        "g10-ch4-similarity-vs-congruence-r1"
+      ]
+    },
+    {
+      "id": "g10-ch4-similarity-criteria",
+      "route": "?class=10&chapter=g10-ch4&section=concepts&concept=1",
+      "title": {
+        "en": "Similarity criteria: AA, SAS, SSS (and why SSA fails)",
+        "ta": "வடிவொத்த முக்கோண விதிகள்: AA, SAS, SSS (SSA ஏன் போதாது?)"
+      },
+      "section": "4.2.2",
+      "source": "site/data/g10-ch4-concepts.js",
+      "type": "rule",
+      "intro": {
+        "en": "You only need two matching angles (AA), an included angle between two proportional sides (SAS), or three proportional sides (SSS) to guarantee two triangles are similar.",
+        "ta": "இரு கோணங்கள் சமம் (AA), ஓர் உள்ளடங்கிய கோணமும் அதைச் சுற்றியுள்ள பக்கங்களின் விகிதமும் சமம் (SAS), அல்லது மூன்று பக்க விகிதங்கள் சமம் (SSS) எனில் முக்கோணங்கள் வடிவொத்தவை."
+      },
+      "rules": [
+        "\\begin{aligned}\\text{AA: }&\\angle A=\\angle P,\\;\\angle B=\\angle Q\\\\\\text{SAS: }&\\angle A=\\angle P,\\;\\dfrac{PQ}{AB}=\\dfrac{PR}{AC}\\\\\\text{SSS: }&\\dfrac{PQ}{AB}=\\dfrac{QR}{BC}=\\dfrac{RP}{CA}\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 65,
+        "stem": {
+          "en": "Two similar triangles each have angles 45° and 70°. Find the remaining angle in degrees.",
+          "ta": "ஒத்த முக்கோணங்களில் இரு கோணங்கள் 45°, 70°. மீதிக் கோணம் எத்தனை பாகை?"
+        },
+        "clue": {
+          "en": "«45+70+x=180»",
+          "ta": "«45+70+x=180»"
+        },
+        "solution": {
+          "en": "«x=180-115=65»",
+          "ta": "«x=180-115=65»"
+        },
+        "trap": 115,
+        "feedback": {
+          "en": "The two known angles make this total. Complete a straight angle.",
+          "ta": "அது தெரிந்த இரு கோணங்களின் கூடுதல். நேர்கோணமாக இன்னும் எவ்வளவு தேவை?"
+        }
+      },
+      "entries": [
+        "g10-ch4-similarity-criteria-r1"
+      ]
+    },
+    {
+      "id": "g10-ch4-similarity-results",
+      "route": "?class=10&chapter=g10-ch4&section=concepts&concept=2",
+      "title": {
+        "en": "Right-triangle altitude, perimeter & area-squared ratios",
+        "ta": "செங்கோணக் குத்துயரம், சுற்றளவு மற்றும் பரப்பளவு வர்க்க விகிதம்"
+      },
+      "section": "4.2.2",
+      "source": "site/data/g10-ch4-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Scaling a triangle by k multiplies its sides, altitudes, and perimeter by k, but multiplies its area by k²—and a right-triangle altitude splits one right triangle into two smaller similar ones.",
+        "ta": "ஒரு முக்கோணத்தின் பக்கங்களை k மடங்கு மாற்றினால் சுற்றளவும் குத்துயரமும் k மடங்காகும், ஆனால் பரப்பளவு k² மடங்காகும்; செங்கோண உச்சியின் குத்துக்கோடு இரு சிறிய வடிவொத்த முக்கோணங்களை உருவாக்கும்."
+      },
+      "rules": [
+        "\\begin{aligned}\\dfrac{\\operatorname{Perim}(\\triangle PQR)}{\\operatorname{Perim}(\\triangle ABC)}&=\\dfrac{PQ}{AB}=k\\\\\\dfrac{\\operatorname{area}(\\triangle PQR)}{\\operatorname{area}(\\triangle ABC)}&=\\left(\\dfrac{PQ}{AB}\\right)^2=k^2\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 9,
+        "trap": 3,
+        "stem": {
+          "en": "A photograph is enlarged to triple its width and height. By what factor does its area grow?",
+          "ta": "படத்தின் அகலமும் உயரமும் மூன்று மடங்காக்கப்படுகின்றன. பரப்பளவு எத்தனை மடங்காகும்?"
+        },
+        "hint": {
+          "en": "Area uses two dimensions.",
+          "ta": "பரப்பளவுக்கு இரு பரிமாணங்கள்."
+        },
+        "clue": {
+          "en": "Each dimension has scale factor 3.",
+          "ta": "ஒவ்வொரு பரிமாணமும் 3 மடங்கு."
+        },
+        "feedback": {
+          "en": "Three scales a length only.",
+          "ta": "மூன்று என்பது நீளத்தின் மாற்றம் மட்டும்."
+        },
+        "solution": {
+          "en": "Multiplying the two scale factors gives «3^2=9».",
+          "ta": "இரு காரணிகளின் பெருக்கல் «3^2=9»."
+        }
+      },
+      "entries": [
+        "g10-ch4-similarity-results-r1"
+      ]
+    },
+    {
+      "id": "g10-ch4-similar-construction",
+      "route": "?class=10&chapter=g10-ch4&section=concepts&concept=3",
+      "title": {
+        "en": "Constructing a similar triangle (scale factor m/n)",
+        "ta": "வடிவொத்த முக்கோணம் வரைதல் (அளவுக் காரணி m/n)"
+      },
+      "section": "4.2.3",
+      "source": "site/data/g10-ch4-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Marking equal steps along an acute ray lets us divide or extend a triangle's base in any ratio m/n using parallel lines—shrinking inside when m < n and enlarging outside when m > n.",
+        "ta": "குறுங்கோணக் கதிரில் சம பாகங்களைக் குறித்து இணைகோடுகள் வரைவதன் மூலம், m < n எனில் உள்ளேயும் m > n எனில் வெளியேயும் m/n விகிதத்தில் வடிவொத்த முக்கோணத்தை வரையலாம்."
+      },
+      "rules": [
+        "\\begin{aligned}\\dfrac{QR'}{QR}&=\\dfrac{QQ_m}{QQ_n}=\\dfrac{m}{n}\\\\m<n:\\;&\\text{inside }\\triangle PQR\\\\m>n:\\;&\\text{beyond }R\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 6,
+        "stem": {
+          "en": "«\\frac{QR'}{QR}=\\frac34,\\ QR=8»  Find «QR'».",
+          "ta": "«\\frac{QR'}{QR}=\\frac34,\\ QR=8»  «QR'» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«4QR'=24»",
+          "ta": "«4QR'=24»"
+        },
+        "solution": {
+          "en": "«QR'=6»",
+          "ta": "«QR'=6»"
+        },
+        "trap": 2,
+        "feedback": {
+          "en": "That is one quarter. The new side contains three such parts.",
+          "ta": "அது கால் பங்கு. புதிய பக்கத்தில் அத்தகைய மூன்று பங்குகள் உள்ளன."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}\\dfrac{QR'}{QR}&=\\dfrac{QQ_m}{QQ_n}=\\dfrac{m}{n}\\\\m<n:\\;&\\text{ உள்ளே }\\triangle PQR\\\\m>n:\\;&\\text{ அப்பால் }R\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch4-similar-construction-r1"
+      ]
+    },
+    {
+      "id": "g10-ch4-bpt-thales",
+      "route": "?class=10&chapter=g10-ch4&section=concepts&concept=4",
+      "title": {
+        "en": "Basic Proportionality Theorem (Thales Theorem)",
+        "ta": "அடிப்படை விகிதசமத் தேற்றம் (தேல்ஸ் தேற்றம்)"
+      },
+      "section": "4.3.1 · Theorem 1",
+      "source": "site/data/g10-ch4-concepts.js",
+      "type": "theorem",
+      "intro": {
+        "en": "A straight line drawn parallel to one side of a triangle intersecting the other two sides always divides those two sides in the exact same ratio.",
+        "ta": "ஒரு முக்கோணத்தின் ஒரு பக்கத்திற்கு இணையாகவும் மற்ற இரு பக்கங்களை வெட்டுமாறும் வரையப்படும் நேர்க்கோடு அவ்விரண்டு பக்கங்களையும் சம விகிதத்தில் பிரிக்கிறது."
+      },
+      "rules": [
+        "\\begin{aligned}&DE\\parallel BC\\text{ in }\\triangle ABC\\\\&\\dfrac{AD}{DB}=\\dfrac{AE}{EC},\\quad\\dfrac{AB}{AD}=\\dfrac{AC}{AE}\\\\&\\dfrac{AB}{DB}=\\dfrac{AC}{EC}\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 6,
+        "stem": {
+          "en": "«D\\in AB,E\\in AC, DE\\parallel BC,\\ AD=2,DB=3,AE=4»  Find «EC».",
+          "ta": "«D\\in AB,E\\in AC, DE\\parallel BC,\\ AD=2,DB=3,AE=4»  «EC» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«\\frac{AD}{DB}=\\frac{AE}{EC}»",
+          "ta": "«\\frac{AD}{DB}=\\frac{AE}{EC}»"
+        },
+        "solution": {
+          "en": "«EC=\\frac{4\\cdot3}2=6»",
+          "ta": "«EC=\\frac{4\\cdot3}2=6»"
+        },
+        "trap": 10,
+        "feedback": {
+          "en": "That gives the whole of AC. Remove the known part AE.",
+          "ta": "அது முழு AC இன் நீளம். தெரிந்த பகுதி AE ஐக் கழிக்கவும்."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}&DE\\parallel BC\\text{ இல் }\\triangle ABC\\\\&\\dfrac{AD}{DB}=\\dfrac{AE}{EC},\\quad\\dfrac{AB}{AD}=\\dfrac{AC}{AE}\\\\&\\dfrac{AB}{DB}=\\dfrac{AC}{EC}\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch4-bpt-thales-r1"
+      ]
+    },
+    {
+      "id": "g10-ch4-converse-bpt",
+      "route": "?class=10&chapter=g10-ch4&section=concepts&concept=5",
+      "title": {
+        "en": "Converse of Basic Proportionality Theorem",
+        "ta": "அடிப்படை விகிதசமத் தேற்றத்தின் மறுதலை"
+      },
+      "section": "4.3.1 · Theorem 2",
+      "source": "site/data/g10-ch4-concepts.js",
+      "type": "theorem",
+      "intro": {
+        "en": "If a straight line divides any two sides of a triangle in the same ratio, then that line is guaranteed to be parallel to the third side.",
+        "ta": "ஒரு நேர்க்கோடு முக்கோணத்தின் ஏதேனும் இரு பக்கங்களைச் சம விகிதத்தில் பிரித்தால், அந்நேர்க்கோடு மூன்றாவது பக்கத்திற்கு இணையாக இருக்கும்."
+      },
+      "rules": [
+        "\\begin{aligned}&\\dfrac{AD}{DB}=\\dfrac{AE}{EC}\\;(D\\text{ on }AB,\\;E\\text{ on }AC)\\\\&\\implies DE\\parallel BC\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 10,
+        "stem": {
+          "en": "D and E lie inside AB and AC of triangle ABC. AD : DB = 2 : 5 and AE = 4. Find EC for DE parallel to BC.",
+          "ta": "ABC முக்கோணத்தில் AB, AC பக்கங்களில் முறையே D, E உள்ளன. AD : DB = 2 : 5, AE = 4. DE, BC இணையாக EC என்ன?"
+        },
+        "clue": {
+          "en": "«2:5=4:EC»",
+          "ta": "«2:5=4:EC»"
+        },
+        "solution": {
+          "en": "«EC=4\\cdot5\\div2=10»",
+          "ta": "«EC=4\\cdot5\\div2=10»"
+        },
+        "trap": 5,
+        "feedback": {
+          "en": "AE is twice the first ratio term. Scale the second term equally.",
+          "ta": "AE முதல் விகித உறுப்பின் இருமடங்கு. இரண்டாம் உறுப்பையும் அதே அளவு பெருக்குக."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}&\\dfrac{AD}{DB}=\\dfrac{AE}{EC}\\;(D\\text{ மீது }AB,\\;E\\text{ மீது }AC)\\\\&\\implies DE\\parallel BC\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch4-converse-bpt-r1"
+      ]
+    },
+    {
+      "id": "g10-ch4-angle-bisector",
+      "route": "?class=10&chapter=g10-ch4&section=concepts&concept=6",
+      "title": {
+        "en": "Angle Bisector Theorem (Internal)",
+        "ta": "கோண இருசமவெட்டித் தேற்றம் (உட்புறம்)"
+      },
+      "section": "4.3.1 · Theorem 3",
+      "source": "site/data/g10-ch4-concepts.js",
+      "type": "theorem",
+      "intro": {
+        "en": "The internal bisector of an angle of a triangle splits the opposite side in the exact ratio of the two sides forming that angle.",
+        "ta": "ஒரு முக்கோணத்தின் கோணத்தின் உட்புற இருசமவெட்டியானது அக்கோணத்தின் எதிர்ப் பக்கத்தை உட்புறமாக அக்கோணத்தை அடக்கிய பக்கங்களின் விகிதத்தில் பிரிக்கும்."
+      },
+      "rules": [
+        "\\angle BAD=\\angle DAC \\implies \\dfrac{AB}{AC}=\\dfrac{BD}{DC}"
+      ],
+      "conditions": {
+        "en": "D lies strictly between B and C. Use the internal bisector at A.",
+        "ta": "D என்பது B, C ஆகியவற்றுக்கு இடைப்பட்ட புள்ளி. A இல் உள்ள உட்கோண இருசமவெட்டியைப் பயன்படுத்துக."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 4,
+        "stem": {
+          "en": "«D\\in BC,\\ \\angle BAD=\\angle DAC,\\ AB=6,AC=9,DC=6»  Find «BD».",
+          "ta": "«D\\in BC,\\ \\angle BAD=\\angle DAC,\\ AB=6,AC=9,DC=6»  «BD» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«\\frac{BD}{DC}=\\frac{AB}{AC}»",
+          "ta": "«\\frac{BD}{DC}=\\frac{AB}{AC}»"
+        },
+        "solution": {
+          "en": "«BD=6\\cdot\\frac69=4»",
+          "ta": "«BD=6\\cdot\\frac69=4»"
+        },
+        "trap": 9,
+        "feedback": {
+          "en": "AB is shorter than AC. The corresponding segment BD must be shorter than DC.",
+          "ta": "AB என்பது AC ஐ விடச் சிறியது. அதற்குரிய BD யும் DC ஐ விடச் சிறியதாக வேண்டும்."
+        }
+      },
+      "entries": [
+        "g10-ch4-angle-bisector-r1"
+      ]
+    },
+    {
+      "id": "g10-ch4-converse-abt",
+      "route": "?class=10&chapter=g10-ch4&section=concepts&concept=7",
+      "title": {
+        "en": "Converse of Angle Bisector Theorem & triangle validity",
+        "ta": "கோண இருசமவெட்டித் தேற்றத்தின் மறுதலை"
+      },
+      "section": "4.3.1 · Theorem 4",
+      "source": "site/data/g10-ch4-concepts.js",
+      "type": "theorem",
+      "intro": {
+        "en": "If a segment from a vertex divides the opposite side in the ratio of the other two sides—and the three lengths actually form a triangle—then that segment bisects the vertex angle.",
+        "ta": "ஒரு முக்கோணத்தின் உச்சியிலிருந்து எதிர்ப்பக்கத்தை மற்ற இரு பக்கங்களின் விகிதத்தில் பிரிக்கும் கோடு, அம்முக்கோணம் அமையுமானால், உச்சிக்கோணத்தை இருசமக்கூறிடும்."
+      },
+      "rules": [
+        "\\begin{aligned}&\\triangle ABC\\text{ valid and }\\dfrac{AB}{AC}=\\dfrac{BD}{DC}\\\\&\\implies\\angle BAD=\\angle DAC\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "D must lie between B and C on the opposite side.",
+        "ta": "எதிர்ப்பக்கத்தில் B, C ஆகியவற்றுக்கு இடையே D இருக்க வேண்டும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 35,
+        "stem": {
+          "en": "In triangle ABC, D is on BC and BD : DC = AB : AC. If A is 70°, find BAD in degrees.",
+          "ta": "ABC முக்கோணத்தில் D என்பது BC மீது உள்ளது. BD : DC = AB : AC. A கோணம் 70° எனில் BAD எத்தனை பாகை?"
+        },
+        "clue": {
+          "en": "«\\angle BAD=\\angle DAC»",
+          "ta": "«\\angle BAD=\\angle DAC»"
+        },
+        "solution": {
+          "en": "«\\angle BAD=70^\\circ\\div2=35^\\circ»",
+          "ta": "«\\angle BAD=70^\\circ\\div2=35^\\circ»"
+        },
+        "trap": 70,
+        "feedback": {
+          "en": "The proportional split makes AD an angle bisector. BAD is one of the two equal angles.",
+          "ta": "விகிதங்கள் சமமாதலால் AD கோண இருசமவெட்டி. இரு சம கோணங்களில் ஒன்று BAD."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}&\\triangle ABC\\text{ அமையும், மேலும் }\\dfrac{AB}{AC}=\\dfrac{BD}{DC}\\\\&\\implies\\angle BAD=\\angle DAC\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch4-converse-abt-r1"
+      ]
+    },
+    {
+      "id": "g10-ch4-triangle-construction",
+      "route": "?class=10&chapter=g10-ch4&section=concepts&concept=8",
+      "title": {
+        "en": "Constructing a triangle from base, vertical angle & median / altitude / bisector",
+        "ta": "அடிப்பக்கம், உச்சிக்கோணம் மற்றும் நடுக்கோடு/குத்துயரம்/இருசமவெட்டி கொண்டு முக்கோணம் வரைதல்"
+      },
+      "section": "4.3.2",
+      "source": "site/data/g10-ch4-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Fix base QR. For an acute angle at P use the major arc, for a right angle a semicircle and for an obtuse angle the minor arc. Exclude Q and R. Keep only points satisfying the second condition.",
+        "ta": "அடிப்பக்கம் QR. P இல் குறுங்கோணம் எனில் பெரிய வில், செங்கோணம் எனில் அரைவட்டம், விரிகோணம் எனில் சிறிய வில் எடுத்துக்கொள்க. Q, R நீங்கலாக இரண்டாம் நிபந்தனையையும் நிறைவு செய்யும் புள்ளிகளைத் தேர்ந்தெடுக்கவும்."
+      },
+      "rules": [
+        "\\angle QPR=\\theta,\\quad 0^\\circ<\\theta<180^\\circ"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 5,
+        "stem": {
+          "en": "A triangle is constructed on a diameter of 10 cm with its third vertex on the circle. Find the median to the diameter in cm.",
+          "ta": "10 செமீ விட்டத்தின் மீதும் வட்டத்தில் மூன்றாம் உச்சியுடனும் முக்கோணம் வரைக. விட்டத்திற்கான நடுக்கோடு எத்தனை செமீ?"
+        },
+        "clue": {
+          "en": "«m=r»",
+          "ta": "«m=r»"
+        },
+        "solution": {
+          "en": "«r=10\\div2=5»",
+          "ta": "«r=10\\div2=5»"
+        },
+        "trap": 10,
+        "feedback": {
+          "en": "The median ends at the centre of the circle. It spans one radius.",
+          "ta": "நடுக்கோடு வட்ட மையத்தில் முடிகிறது. அதன் நீளம் ஓர் ஆரம்."
+        }
+      },
+      "entries": [
+        "g10-ch4-triangle-construction-r1"
+      ]
+    },
+    {
+      "id": "g10-ch4-pythagoras",
+      "route": "?class=10&chapter=g10-ch4&section=concepts&concept=9",
+      "title": {
+        "en": "Pythagoras Theorem (Baudhayana) & Converse",
+        "ta": "பிதாகரஸ் தேற்றம் (பௌதாயனர் தேற்றம்) & மறுதலை"
+      },
+      "section": "4.4 · Theorem 5",
+      "source": "site/data/g10-ch4-concepts.js",
+      "type": "theorem",
+      "intro": {
+        "en": "In any right-angled triangle, the square built on the hypotenuse has the exact same area as the two squares built on the other two sides combined.",
+        "ta": "ஒரு செங்கோண முக்கோணத்தில் கர்ணத்தின் வர்க்கம் மற்ற இரு பக்கங்களின் வர்க்கங்களின் கூடுதலுக்குச் சமம்."
+      },
+      "rules": [
+        "\\begin{aligned}&\\angle C=90^\\circ\\iff a^2+b^2=c^2\\\\&(c\\text{ is hypotenuse opposite }90^\\circ)\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 13,
+        "stem": {
+          "en": "«\\angle C=90^\\circ,AC=5,BC=12»  Find «AB».",
+          "ta": "«\\angle C=90^\\circ,AC=5,BC=12»  «AB» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«AB^2=5^2+12^2»",
+          "ta": "«AB^2=5^2+12^2»"
+        },
+        "solution": {
+          "en": "«AB=\\sqrt{169}=13»",
+          "ta": "«AB=\\sqrt{169}=13»"
+        },
+        "trap": 17,
+        "feedback": {
+          "en": "Adding the legs gives a path around the corner. Use their squares for the direct distance.",
+          "ta": "பக்கங்களைக் கூட்டினால் மூலை வழியாகச் செல்லும் தூரம் கிடைக்கும். நேரடித் தொலைவுக்கு வர்க்கங்களைப் பயன்படுத்துக."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}&\\angle C=90^\\circ\\iff a^2+b^2=c^2\\\\&(c\\text{ கர்ணம், எதிர்க்கோணம் }90^\\circ)\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch4-pythagoras-r1"
+      ]
+    },
+    {
+      "id": "g10-ch4-circles-tangents",
+      "route": "?class=10&chapter=g10-ch4&section=concepts&concept=10",
+      "title": {
+        "en": "Circles, Tangents & Alternate Segment Theorem",
+        "ta": "வட்டங்கள், தொடுகோடுகள் & ஒன்றுவிட்ட துண்டுத் தேற்றம்"
+      },
+      "section": "4.5 · Theorem 6",
+      "source": "site/data/g10-ch4-concepts.js",
+      "type": "theorem",
+      "intro": {
+        "en": "A tangent touches a circle at one point perpendicular to the radius, and the angle between a tangent and a chord equals the inscribed angle in the opposite segment.",
+        "ta": "தொடுகோடு வட்டத்தை ஒரே புள்ளியில் ஆரத்திற்குச் செங்குத்தாகத் தொடும்; தொடுகோட்டிற்கும் நாணுக்கும் இடையேயான கோணம் ஒன்றுவிட்ட வட்டத்துண்டுக் கோணத்திற்குச் சமம்."
+      },
+      "rules": [
+        "\\begin{aligned}&OT\\perp PT,\\qquad PA=PB\\\\&\\angle QPB=\\angle PSQ\\;\\text{(Alternate Segment)}\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "radius",
+          "type": "formula",
+          "title": {
+            "en": "Right triangle at contact",
+            "ta": "தொடுபுள்ளியில் செங்கோண முக்கோணம்"
+          },
+          "tex": "PT=\\sqrt{OP^2-r^2}",
+          "text": {
+            "en": "P lies outside the circle of centre O and radius r. The radius OT is perpendicular to the tangent PT.",
+            "ta": "மையம் O, ஆரம் r உள்ள வட்டத்திற்கு வெளியே P உள்ளது. OT என்ற ஆரம் PT என்ற தொடுகோட்டிற்குச் செங்குத்து."
+          }
+        }
+      ],
+      "application": {
+        "answer": 12,
+        "stem": {
+          "en": "The centre of a circle of radius 5 cm is 13 cm from P. Find the tangent length from P in cm.",
+          "ta": "5 செமீ ஆர வட்டத்தின் மையத்திலிருந்து P இன் தொலைவு 13 செமீ. P இலிருந்து தொடுகோட்டுத் துண்டின் நீளம் எத்தனை செமீ?"
+        },
+        "clue": {
+          "en": "«OT\\perp PT»",
+          "ta": "«OT\\perp PT»"
+        },
+        "solution": {
+          "en": "«PT=\\sqrt{13^2-5^2}=12»",
+          "ta": "«PT=\\sqrt{13^2-5^2}=12»"
+        },
+        "trap": 8,
+        "feedback": {
+          "en": "The radius meets the tangent at a right angle. Subtract squares of lengths.",
+          "ta": "தொடுபுள்ளியில் ஆரமும் தொடுகோடும் செங்குத்து. நீளங்களின் வர்க்கங்களைக் கழிக்கவும்."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}&OT\\perp PT,\\qquad PA=PB\\\\&\\angle QPB=\\angle PSQ\\;\\text{ (மாற்றுத் துண்டு) }\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch4-circles-tangents-r1"
+      ]
+    },
+    {
+      "id": "g10-ch4-concurrency",
+      "route": "?class=10&chapter=g10-ch4&section=concepts&concept=11",
+      "title": {
+        "en": "Concurrency Theorems: Ceva's & Menelaus's Theorems",
+        "ta": "ஒருங்கிசைவுத் தேற்றங்கள்: சீவாஸ் & மெனிலாஸ் தேற்றங்கள்"
+      },
+      "section": "4.6",
+      "source": "site/data/g10-ch4-concepts.js",
+      "type": "theorem",
+      "intro": {
+        "en": "Three cevians from a triangle's vertices meet at one point exactly when the product of their three side-division ratios equals 1, while three points on the sides lie on one straight line when the directed ratio product equals −1.",
+        "ta": "முக்கோணத்தின் மூன்று சீவியன்கள் ஒரே புள்ளியில் சந்திக்க அவற்றின் பக்கப் பிரிவு விகிதங்களின் பெருக்கற்பலன் 1 ஆக இருக்க வேண்டும்; மூன்று புள்ளிகள் ஒரே கோட்டில் அமைய திசை விகிதப் பெருக்கல் −1 ஆக இருக்க வேண்டும்."
+      },
+      "rules": [
+        "\\begin{aligned}\\text{Ceva: }&\\dfrac{BD}{DC}\\cdot\\dfrac{CE}{EA}\\cdot\\dfrac{AF}{FB}=1\\\\\\text{Menelaus: }&\\dfrac{BP}{PC}\\cdot\\dfrac{CQ}{QA}\\cdot\\dfrac{AR}{RB}=-1\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Use interior division points for Ceva and directed ratios for Menelaus. The three points are collinear. Ceva tests concurrence of the three lines from the vertices.",
+        "ta": "சீவா தேற்றத்தில் பக்கங்களின் உட்பிரிவுப் புள்ளிகளை எடுக்கவும். மெனலாஸ் தேற்றத்தில் திசையுள்ள விகிதங்களைப் பயன்படுத்துக. மூன்று புள்ளிகளும் ஒருகோட்டில் அமையும். சீவா தேற்றம் உச்சிகளிலிருந்து செல்லும் கோடுகள் ஒருபுள்ளியில் சந்திப்பதைச் சோதிக்கிறது."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 6,
+        "stem": {
+          "en": "Two ratios in Ceva’s product are one half and one third. Find the third ratio for concurrence.",
+          "ta": "சீவா பெருக்கலில் இரு விகிதங்கள் அரை மற்றும் மூன்றில் ஒன்று. கோடுகள் ஒருபுள்ளியில் சந்திக்க மூன்றாம் விகிதம் என்ன?"
+        },
+        "clue": {
+          "en": "«\\frac12\\cdot\\frac13 x=1»",
+          "ta": "«\\frac12\\cdot\\frac13 x=1»"
+        },
+        "solution": {
+          "en": "«x=2\\cdot3=6»",
+          "ta": "«x=2\\cdot3=6»"
+        },
+        "trap": 5,
+        "feedback": {
+          "en": "The three ratios must multiply to one. Use the reciprocal of the first two multiplied together.",
+          "ta": "மூன்று விகிதங்களின் பெருக்கற்பலன் ஒன்று. முதல் இரண்டின் பெருக்கற்பலனுக்குத் தலைகீழி காண்க."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}\\text{ சீவா }&\\dfrac{BD}{DC}\\cdot\\dfrac{CE}{EA}\\cdot\\dfrac{AF}{FB}=1\\\\\\text{ மெனலாஸ் }&\\dfrac{BP}{PC}\\cdot\\dfrac{CQ}{QA}\\cdot\\dfrac{AR}{RB}=-1\\end{aligned}"
+      ],
+      "entries": [
+        "g10-ch4-concurrency-r1"
+      ]
+    }
+  ]
+}

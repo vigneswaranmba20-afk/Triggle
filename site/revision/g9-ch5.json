@@ -1,0 +1,325 @@
+{
+  "grade": 9,
+  "chapter": 5,
+  "title": {
+    "en": "Coordinate Geometry",
+    "ta": "ஆயத்தொலை வடிவியல்"
+  },
+  "topics": [
+    {
+      "id": "g9-ch5-section-5.1",
+      "route": "?class=9&chapter=g9-ch5&section=concepts&concept=1",
+      "title": {
+        "en": "Mapping the plane",
+        "ta": "தளத்தினை வரைபடமாகக் குறித்தல்"
+      },
+      "section": "5.1",
+      "source": "site/data/g9-coordinates-concepts.js",
+      "type": "definition",
+      "intro": {
+        "en": "Start at the marked junction O and count along the grid. A number line needs one number to locate a point. A flat map needs two directions from the same starting point. For this map read east first, then north.",
+        "ta": "குறிக்கப்பட்டுள்ள O என்ற சந்திப்பிலிருந்து கட்டங்களை எண்ணுங்கள். ஓர் எண்ணுக்கோட்டில் புள்ளியைக் குறிக்க ஓர் எண் போதும். தள வரைபடத்தில் ஒரே தொடக்க இடத்திலிருந்து இரண்டு திசைகளில் எவ்வளவு நகர வேண்டும் என்று சொல்ல வேண்டும். இந்த வரைபடத்தில் முதலில் கிழக்கிலும் பிறகு வடக்கிலும் எண்ணுங்கள்."
+      },
+      "rules": [],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 5,
+        "stem": {
+          "en": "Start at the origin. Move 7 east and 2 west. Find x.",
+          "ta": "ஆதியிலிருந்து கிழக்கே 7, மேற்கே 2 நகர்க. x என்ன?"
+        },
+        "clue": {
+          "en": "«\\Delta x=+7-2»",
+          "ta": "«\\Delta x=+7-2»"
+        },
+        "solution": {
+          "en": "«0+7-2=5»",
+          "ta": "«0+7-2=5»"
+        },
+        "trap": 9,
+        "feedback": {
+          "en": "That counts all steps. West reverses part of the eastward movement.",
+          "ta": "அது மொத்த அடிகள். மேற்கு நோக்கிய நகர்வு கிழக்கு நோக்கிய நகர்வின் ஒரு பகுதியைக் குறைக்கும்."
+        }
+      },
+      "entries": [
+        "g9-ch5-section-5.1-r1"
+      ]
+    },
+    {
+      "id": "g9-ch5-section-5.2",
+      "route": "?class=9&chapter=g9-ch5&section=concepts&concept=2",
+      "title": {
+        "en": "Setting up a coordinate system",
+        "ta": "ஆயத் தொலைவைக் கண்டறிதல்"
+      },
+      "section": "5.2",
+      "source": "site/data/g9-coordinates-concepts.js",
+      "type": "definition",
+      "intro": {
+        "en": "On the Cartesian plane, two perpendicular number lines meet at the origin O(0, 0). In (x, y), x is the abscissa on the horizontal x-axis and y is the ordinate on the vertical y-axis. Right and up are positive. Left and down are negative.",
+        "ta": "கார்ட்டீசியன் தளத்தில் ஒன்றுக்கொன்று செங்குத்தான இரண்டு எண்ணுக்கோடுகள் ஆதிப்புள்ளி O(0, 0)-இல் சந்திக்கின்றன. (x, y) என்ற வரிசைச்சோடியில் x என்பது கிடை அச்சுத் தொலைவு, y என்பது செங்குத்து அச்சுத் தொலைவு. வலப்புறமும் மேல்புறமும் மிகைத் திசைகள். இடப்புறமும் கீழ்ப்புறமும் குறைத் திசைகள்."
+      },
+      "rules": [
+        "O=(0,0),\\quad P=(x,y)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 3,
+        "stem": {
+          "en": "In which numbered quadrant is a point west and south of the origin?",
+          "ta": "ஆதிக்கு மேற்கிலும் தெற்கிலும் உள்ள புள்ளி எத்தனையாவது கால்பகுதியில் உள்ளது?"
+        },
+        "clue": {
+          "en": "«x<0,\\ y<0»",
+          "ta": "«x<0,\\ y<0»"
+        },
+        "solution": {
+          "en": "«(-,-)\\longrightarrow\\mathrm{III}=3»",
+          "ta": "«(-,-)\\longrightarrow\\mathrm{III}=3»"
+        },
+        "trap": 2,
+        "feedback": {
+          "en": "West gives negative x. South also makes y negative.",
+          "ta": "மேற்கில் x எதிர் எண். தெற்கில் y உம் எதிர் எண்."
+        }
+      },
+      "entries": [
+        "g9-ch5-section-5.2-r1"
+      ]
+    },
+    {
+      "id": "g9-ch5-distance-formula",
+      "route": "?class=9&chapter=g9-ch5&section=concepts&concept=0",
+      "title": {
+        "en": "Distance between two points",
+        "ta": "இரு புள்ளிகளுக்கு இடைப்பட்ட தொலைவு"
+      },
+      "section": "5.3",
+      "source": "site/data/g9-ch5-distance-concept.js",
+      "type": "formula",
+      "intro": {
+        "en": "A straight line is the shortest path between two points on the plane. Moving across and then up forms a right triangle. The direct distance is its hypotenuse.",
+        "ta": "ஒரு தளத்தில் இரு புள்ளிகளுக்கு இடையேயான மிகக் குறுகிய பாதை அவற்றை இணைக்கும் நேர்க்கோடு. கிடைமட்டமாகவும் பின்னர் செங்குத்தாகவும் நகரும்போது ஒரு செங்கோண முக்கோணம் உருவாகிறது. நேர்க்கோட்டுத் தொலைவே அதன் கர்ணம்."
+      },
+      "rules": [
+        "d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 5,
+        "trap": 7,
+        "stem": {
+          "en": "Two lamps on a grid differ by 3 m east and 4 m north. Find the straight cable length in metres.",
+          "ta": "இரு விளக்குகளின் இடமாற்றம் கிழக்கே 3 மீ, வடக்கே 4 மீ. நேராக இணைக்கும் கம்பியின் நீளம் எத்தனை மீட்டர்?"
+        },
+        "hint": {
+          "en": "Compare a direct route with a route along the grid.",
+          "ta": "நேர்ப்பாதையையும் கட்ட வழியையும் ஒப்பிடுக."
+        },
+        "clue": {
+          "en": "The two displacements meet at a right angle.",
+          "ta": "இரு இடமாற்றங்களும் செங்குத்தானவை."
+        },
+        "feedback": {
+          "en": "7 m follows the two legs instead of the diagonal.",
+          "ta": "7 மீ என்பது இரு பக்கங்களின் கூடுதல். மூலைவிட்டம் தேவை."
+        },
+        "solution": {
+          "en": "By Pythagoras the length is «\\sqrt{3^2+4^2}=5» m.",
+          "ta": "பிதாகரஸ் தேற்றப்படி நீளம் «\\sqrt{3^2+4^2}=5» மீ."
+        }
+      },
+      "entries": [
+        "g9-ch5-distance-formula-r1"
+      ]
+    },
+    {
+      "id": "g9-ch5-section-5.4",
+      "route": "?class=9&chapter=g9-ch5&section=concepts&concept=3",
+      "title": {
+        "en": "Midpoint of a line segment",
+        "ta": "ஒரு கோட்டுத்துண்டின் நடுப்புள்ளி"
+      },
+      "section": "5.4",
+      "source": "site/data/g9-coordinates-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "M is the midpoint of segment AB. From A, it takes half the horizontal change and half the vertical change to reach M. This is the same as averaging the two x-coordinates and averaging the two y-coordinates. The subscripts 1 and 2 name endpoints A and B.",
+        "ta": "AB கோட்டுத்துண்டின் நடுப்புள்ளி M. A-இலிருந்து M-ஐ அடையக் கிடைத் திசை மாற்றத்திலும் செங்குத்துத் திசை மாற்றத்திலும் பாதி நகர வேண்டும். அதாவது, இரண்டு x ஆயத்தொலைவுகளின் சராசரியையும் இரண்டு y ஆயத்தொலைவுகளின் சராசரியையும் காண வேண்டும். கீழ்க்குறிகள் 1, 2 முறையே A, B முனைப்புள்ளிகளைக் குறிக்கின்றன."
+      },
+      "rules": [
+        "M=\\left(\\frac{x_1+x_2}2,\\frac{y_1+y_2}2\\right)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 10,
+        "stem": {
+          "en": "A bridge starts at x = −2 and has midpoint x = 4. Find the other end’s x.",
+          "ta": "பாலத்தின் தொடக்கம் x = −2, நடுப்புள்ளி x = 4. மறுமுனையின் x என்ன?"
+        },
+        "clue": {
+          "en": "«\\frac{-2+x}2=4»",
+          "ta": "«\\frac{-2+x}2=4»"
+        },
+        "solution": {
+          "en": "«x=8+2=10»",
+          "ta": "«x=8+2=10»"
+        },
+        "trap": 6,
+        "feedback": {
+          "en": "That is half the length. Start at the midpoint and travel that far again.",
+          "ta": "அது நீளத்தின் பாதி. நடுப்புள்ளியிலிருந்து அதே தொலைவு மீண்டும் செல்க."
+        }
+      },
+      "entries": [
+        "g9-ch5-section-5.4-r1"
+      ]
+    },
+    {
+      "id": "g9-ch5-section-5.5",
+      "route": "?class=9&chapter=g9-ch5&section=concepts&concept=4",
+      "title": {
+        "en": "Trisecting a line segment",
+        "ta": "ஒரு கோட்டுத்துண்டை மூன்று சமக்கூறிடும் புள்ளிகள்"
+      },
+      "section": "5.5",
+      "source": "site/data/g9-coordinates-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "From A toward B, P marks one third of the way and Q marks two thirds. Take that fraction of both the horizontal and vertical changes from A to B. The three segments AP, PQ and QB then have equal lengths.",
+        "ta": "A-இலிருந்து B நோக்கிச் செல்லும்போது மூன்றில் ஒரு பங்கில் P-யும் மூன்றில் இரண்டு பங்கில் Q-வும் அமையும். A-க்கும் B-க்கும் இடையிலான கிடை மற்றும் செங்குத்து மாற்றங்கள் இரண்டுக்கும் அந்தப் பின்னத்தைப் பயன்படுத்துங்கள். அப்போது AP, PQ, QB ஆகிய மூன்று கோட்டுத்துண்டுகளும் சம நீளமுடையவை."
+      },
+      "rules": [
+        "P=\\left(\\frac{2x_1+x_2}3,\\frac{2y_1+y_2}3\\right)",
+        "Q=\\left(\\frac{x_1+2x_2}3,\\frac{y_1+2y_2}3\\right)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 9,
+        "stem": {
+          "en": "From x = 1 to x = 13, find x at the second trisection point.",
+          "ta": "x = 1 இலிருந்து x = 13 வரை முக்கூறிடும் இரண்டாம் புள்ளியின் x என்ன?"
+        },
+        "clue": {
+          "en": "«x=1+\\frac23(13-1)»",
+          "ta": "«x=1+\\frac23(13-1)»"
+        },
+        "solution": {
+          "en": "«x=1+8=9»",
+          "ta": "«x=1+8=9»"
+        },
+        "trap": 5,
+        "feedback": {
+          "en": "That is the first trisection point. Travel another equal step.",
+          "ta": "இது முதல் முப்பிரிவுப் புள்ளி. அதே தொலைவு மேலும் செல்லவும்."
+        }
+      },
+      "entries": [
+        "g9-ch5-section-5.5-r1",
+        "g9-ch5-section-5.5-r2"
+      ]
+    },
+    {
+      "id": "g9-ch5-section-5.6",
+      "route": "?class=9&chapter=g9-ch5&section=concepts&concept=5",
+      "title": {
+        "en": "Section formula",
+        "ta": "பிரிவுச் சூத்திரம்"
+      },
+      "section": "5.6",
+      "source": "site/data/g9-coordinates-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "For P inside AB, AP : PB = m : n means the whole segment has m + n equal parts, and AP takes m of them. Move that fraction of the way from A to B along each axis. In the formula the subscripts 1 and 2 refer to A and B, and m and n are positive.",
+        "ta": "AB-இன் உட்புறத்தில் P அமையும்போது AP : PB = m : n எனில், AB-ஐ m + n சமப் பகுதிகளாகப் பிரிக்கலாம். அவற்றில் m பகுதிகள் AP-க்கு உரியவை. அதே பின்னத்தைக் கிடை மற்றும் செங்குத்து மாற்றங்களுக்கும் பயன்படுத்துங்கள். சூத்திரத்தில் கீழ்க்குறிகள் 1, 2 முறையே A, B-ஐக் குறிக்கின்றன. m, n இரண்டும் மிகை எண்கள்."
+      },
+      "rules": [
+        "P=\\left(\\frac{nx_1+mx_2}{m+n},\\frac{ny_1+my_2}{m+n}\\right)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 6,
+        "stem": {
+          "en": "A stop divides a route from x = 0 to 15 in ratio 2 : 3. Find its x.",
+          "ta": "x = 0 முதல் 15 வரையான வழியை ஒரு நிறுத்தம் 2 : 3 எனப் பிரிக்கிறது. அதன் x என்ன?"
+        },
+        "clue": {
+          "en": "«x=15\\cdot\\frac2{2+3}»",
+          "ta": "«x=15\\cdot\\frac2{2+3}»"
+        },
+        "solution": {
+          "en": "«x=15\\cdot\\frac25=6»",
+          "ta": "«x=15\\cdot\\frac25=6»"
+        },
+        "trap": 9,
+        "feedback": {
+          "en": "That is the longer part. Start at zero and travel the first two parts.",
+          "ta": "அது நீளமான பகுதி. பூச்சியத்திலிருந்து முதல் இரண்டு பங்குகள் செல்க."
+        }
+      },
+      "entries": [
+        "g9-ch5-section-5.6-r1"
+      ]
+    },
+    {
+      "id": "g9-ch5-section-5.7",
+      "route": "?class=9&chapter=g9-ch5&section=concepts&concept=6",
+      "title": {
+        "en": "Coordinates of the centroid",
+        "ta": "நடுக்கோட்டு மையத்தின் ஆயத்தொலைவுகள்"
+      },
+      "section": "5.7",
+      "source": "site/data/g9-coordinates-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "A median joins a vertex to the midpoint of the opposite side. The three medians meet at the centroid G. Average the three x-coordinates and the three y-coordinates separately. The subscripts 1, 2 and 3 refer to the three vertices.",
+        "ta": "ஓர் உச்சியையும் அதன் எதிர்ப்பக்கத்தின் நடுப்புள்ளியையும் இணைப்பது நடுக்கோடு. மூன்று நடுக்கோடுகளும் நடுக்கோட்டு மையம் G-இல் சந்திக்கின்றன. மூன்று x ஆயத்தொலைவுகளின் சராசரியையும் மூன்று y ஆயத்தொலைவுகளின் சராசரியையும் தனித்தனியே காணுங்கள். கீழ்க்குறிகள் 1, 2, 3 மூன்று உச்சிகளைக் குறிக்கின்றன."
+      },
+      "rules": [
+        "G=\\left(\\frac{x_1+x_2+x_3}3,\\frac{y_1+y_2+y_3}3\\right)"
+      ],
+      "conditions": {
+        "en": "The centroid divides each median in the ratio 2 : 1 measured from its vertex.",
+        "ta": "நடுக்கோட்டு மையம் ஒவ்வொரு நடுக்கோட்டையும் உச்சியிலிருந்து 2 : 1 என்ற விகிதத்தில் பிரிக்கிறது."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 4,
+        "stem": {
+          "en": "The three vertices of a triangular tile have x values −2, 5 and 9. Find the centroid’s x.",
+          "ta": "முக்கோண ஓட்டின் உச்சிகளின் x மதிப்புகள் −2, 5, 9. நடுக்கோட்டு மையத்தின் x என்ன?"
+        },
+        "clue": {
+          "en": "«3x_G=x_1+x_2+x_3»",
+          "ta": "«3x_G=x_1+x_2+x_3»"
+        },
+        "solution": {
+          "en": "«x_G=\\frac{-2+5+9}3=4»",
+          "ta": "«x_G=\\frac{-2+5+9}3=4»"
+        },
+        "trap": 12,
+        "feedback": {
+          "en": "That is the sum. The centroid uses the average of three coordinates.",
+          "ta": "அது கூடுதல். நடுக்கோட்டு மையத்திற்கு மூன்று ஆயங்களின் சராசரியைப் பயன்படுத்துக."
+        }
+      },
+      "entries": [
+        "g9-ch5-section-5.7-r1"
+      ]
+    }
+  ]
+}

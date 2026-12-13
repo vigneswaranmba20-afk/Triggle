@@ -1,0 +1,779 @@
+{
+  "grade": 10,
+  "chapter": 2,
+  "title": {
+    "en": "Numbers and Sequences",
+    "ta": "எண்களும் தொடர்வரிசைகளும்"
+  },
+  "topics": [
+    {
+      "id": "g10-ch2-division",
+      "route": "?class=10&chapter=g10-ch2&section=concepts&concept=0",
+      "title": {
+        "en": "Division means groups and leftovers",
+        "ta": "வகுத்தல்: குழுக்களும் மீதியும்"
+      },
+      "section": "2.1–2.2",
+      "source": "site/data/g10-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Ancient counting marks recorded one object at a time. Grouping the marks shows how division works. Divide 34 objects into groups of 5. There are six complete groups and four left over. A remainder of 5 would make one more group.",
+        "ta": "பழங்காலத்தில் ஒவ்வொரு பொருளுக்கும் ஒரு கீறல் இட்டு எண்ணிக்கையைக் குறித்தனர். இந்தக் குறிகளைக் குழுக்களாகப் பிரிப்பது வகுத்தலை விளக்குகிறது. 34 பொருள்களை 5 வீதம் பிரித்தால் 6 முழுக் குழுக்களும் 4 மீதியும் கிடைக்கும். மீதி 5 என்றால் இன்னொரு முழுக் குழுவை அமைக்கலாம்."
+      },
+      "rules": [
+        "a=bq+r,\\quad b>0,\\quad 0\\le r<b"
+      ],
+      "conditions": {
+        "en": "a and b are integers. The quotient q and remainder r are unique when b is positive.",
+        "ta": "a, b முழுக்கள். b மிகை எனில் ஈவு q, மீதி r ஆகியவை தனித்தவை."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 5,
+        "stem": {
+          "en": "After packing 53 pencils into full boxes of 8, how many remain?",
+          "ta": "53 பென்சில்களைப் பெட்டிக்கு 8 வீதம் நிரப்பியபின் மீதம் எத்தனை?"
+        },
+        "clue": {
+          "en": "«53=8q+r,\\ 0\\le r<8»",
+          "ta": "«53=8q+r,\\ 0\\le r<8»"
+        },
+        "solution": {
+          "en": "«53=8\\cdot6+5»",
+          "ta": "«53=8\\cdot6+5»"
+        },
+        "trap": 6,
+        "feedback": {
+          "en": "That counts full boxes. Remove the packed pencils from the total.",
+          "ta": "அது நிரம்பிய பெட்டிகளின் எண்ணிக்கை. பெட்டிகளில் உள்ள பென்சில்களை மொத்தத்திலிருந்து கழிக்கவும்."
+        }
+      },
+      "entries": [
+        "g10-ch2-division-r1"
+      ]
+    },
+    {
+      "id": "g10-ch2-gcd",
+      "route": "?class=10&chapter=g10-ch2&section=concepts&concept=1",
+      "title": {
+        "en": "Find the HCF without guessing",
+        "ta": "ஊகிக்காமல் மீ.பொ.வ காண்போம்"
+      },
+      "section": "2.3",
+      "source": "site/data/g10-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Each common factor of the dividend and divisor also divides the remainder. Conversely, each common factor of the divisor and remainder divides the dividend. That is why replacing the pair leaves the HCF unchanged.",
+        "ta": "வகுபடும் எண்ணையும் வகுக்கும் எண்ணையும் வகுக்கும் பொதுக் காரணி மீதியையும் வகுக்கும். அதேபோல் வகுக்கும் எண்ணையும் மீதியையும் வகுக்கும் பொதுக் காரணி வகுபடும் எண்ணையும் வகுக்கும். எனவே ஒவ்வொரு படியிலும் மீ.பொ.வ மாறாது."
+      },
+      "rules": [
+        "\\gcd(a,b)=\\gcd(b,r),\\quad a=bq+r"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "subtract",
+          "type": "theorem",
+          "title": {
+            "en": "Subtract and repeat",
+            "ta": "கழித்து மீண்டும் கணக்கிடுதல்"
+          },
+          "tex": "\\gcd(a,b)=\\gcd(a-b,b)",
+          "text": {
+            "en": "For positive integers a > b, every common divisor divides their difference. Adding b back shows the converse.",
+            "ta": "a > b என்ற மிகை முழு எண்களின் ஒவ்வொரு பொது வகுத்தியும் அவற்றின் வித்தியாசத்தை வகுக்கும். மீண்டும் b ஐக் கூட்டினால் மறுதலையும் கிடைக்கும்."
+          }
+        }
+      ],
+      "application": {
+        "answer": 6,
+        "stem": {
+          "en": "Cut 42 m and 30 m ropes into equal pieces without waste. Find the greatest possible piece length in metres.",
+          "ta": "42 மீ, 30 மீ கயிறுகளை மீதியின்றிச் சமமாக வெட்ட வேண்டும். மிகப்பெரிய துண்டின் நீளம் எத்தனை மீட்டர்?"
+        },
+        "clue": {
+          "en": "«\\gcd(42,30)=\\gcd(30,12)»",
+          "ta": "«\\gcd(42,30)=\\gcd(30,12)»"
+        },
+        "solution": {
+          "en": "«\\gcd(12,6)=6»",
+          "ta": "«\\gcd(12,6)=6»"
+        },
+        "trap": 12,
+        "feedback": {
+          "en": "The difference must also divide both rope lengths to be a common measure.",
+          "ta": "வித்தியாசம் பொதுவான அளவாக இருக்க இரு கயிறுகளின் நீளங்களையும் மீதியின்றி வகுக்க வேண்டும்."
+        }
+      },
+      "entries": [
+        "g10-ch2-gcd-r1"
+      ]
+    },
+    {
+      "id": "g10-ch2-bezout",
+      "route": "?class=10&chapter=g10-ch2&section=concepts&concept=2",
+      "title": {
+        "en": "Why we work backwards",
+        "ta": "ஏன் பின்னோக்கிக் கணக்கிடுகிறோம்?"
+      },
+      "section": "2.3",
+      "source": "site/data/g10-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "The goal is to build the HCF using just the two original numbers. For small numbers, spot an easy subtraction first. For harder ones, work backwards through the divisions.",
+        "ta": "இரண்டு தொடக்க எண்களை மட்டும் பயன்படுத்தி மீ.பொ.வ-ஐ எழுதுவதே நோக்கம். சிறிய எண்களில் கழித்தலைக் கவனியுங்கள்; பெரிய எண்களில் வகுத்தலிலிருந்து பின்னோக்கிச் செல்லுங்கள்."
+      },
+      "rules": [
+        "\\gcd(a,b)=ax+by,\\quad x,y\\in\\mathbb Z"
+      ],
+      "conditions": {
+        "en": "For positive integers a and b, work backwards through the divisions to find one pair of integer coefficients.",
+        "ta": "a, b மிகை முழுக்கள் எனில் வகுத்தல் படிகளைப் பின்னோக்கிப் பயன்படுத்தி முழு எண் கெழுக்களைக் காண்க."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": -6,
+        "stem": {
+          "en": "«15x+7\\cdot13=\\gcd(15,7)»  Find «x».",
+          "ta": "«15x+7\\cdot13=\\gcd(15,7)»  «x» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«\\gcd(15,7)=1»",
+          "ta": "«\\gcd(15,7)=1»"
+        },
+        "solution": {
+          "en": "«x=\\frac{1-91}{15}=-6»",
+          "ta": "«x=\\frac{1-91}{15}=-6»"
+        },
+        "trap": 6,
+        "feedback": {
+          "en": "The known term already exceeds the GCD. The missing term must reduce it.",
+          "ta": "தெரிந்த உறுப்பு ஏற்கெனவே மீ.பொ.வ. ஐ விடப் பெரியது. மற்ற உறுப்பு அதைக் குறைக்க வேண்டும்."
+        }
+      },
+      "entries": [
+        "g10-ch2-bezout-r1"
+      ]
+    },
+    {
+      "id": "g10-ch2-primes",
+      "route": "?class=10&chapter=g10-ch2&section=concepts&concept=3",
+      "title": {
+        "en": "Prime factors are number fingerprints",
+        "ta": "பகா காரணிகள் ஒரு எண்ணின் தனித்த அடையாளம்"
+      },
+      "section": "2.4",
+      "source": "site/data/g10-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "A prime has exactly two positive divisors, 1 and itself. Every whole number greater than 1 has the same prime factors, including repeats, however you break it up. In 2² the small 2 counts two factors of 2.",
+        "ta": "பகா எண்ணுக்கு 1 மற்றும் அந்த எண் ஆகிய இரண்டு நேர்ம வகுத்திகள் மட்டுமே உண்டு. 1-ஐ விடப் பெரிய முழு எண்ணை எவ்வாறு பிரித்தாலும், மீண்டும் வரும் காரணிகள் உட்பட ஒரே பகா காரணிகள் கிடைக்கும். 2² என்பது 2 என்ற காரணி இருமுறை வருவதைக் குறிக்கும்."
+      },
+      "rules": [
+        "\\begin{aligned}\\gcd(12,18)&=6\\\\\\operatorname{lcm}(12,18)&=36\\end{aligned}",
+        "\\gcd(a,b)\\operatorname{lcm}(a,b)=ab,\\quad a,b\\in\\mathbb Z_{>0}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "lcm",
+          "type": "theorem",
+          "title": {
+            "en": "Common factors and multiples",
+            "ta": "பொதுக் காரணிகளும் மடங்குகளும்"
+          },
+          "tex": "\\gcd(a,b)\\operatorname{lcm}(a,b)=ab",
+          "text": {
+            "en": "For two positive integers, each prime contributes its smaller and larger exponents.",
+            "ta": "இரு மிகை முழுக்களுக்கு ஒவ்வொரு பகா எண்ணின் சிறிய மற்றும் பெரிய அடுக்குகள் முறையே பயன்படுகின்றன."
+          }
+        },
+        {
+          "id": "unique-product",
+          "type": "theorem",
+          "title": {
+            "en": "Unique prime factorisation",
+            "ta": "பகாக் காரணிகளின் தனித்தன்மை"
+          },
+          "tex": "n=p_1p_2\\cdots p_k,\\quad k\\ge 1",
+          "text": {
+            "en": "Every integer n greater than 1 has a unique list of prime factors up to order, counting repeated factors. A prime has just one factor in this list.",
+            "ta": "1 ஐ விடப் பெரிய ஒவ்வொரு முழு எண்ணையும் பகா எண்களின் பெருக்கற்பலனாக ஒரே விதத்தில் எழுதலாம். வரிசை மட்டும் மாறலாம். மீண்டும் வரும் காரணிகளையும் எண்ணுக. ஒரு பகா எண்ணுக்குப் பட்டியலில் அந்த எண் மட்டுமே இருக்கும்."
+          }
+        }
+      ],
+      "application": {
+        "answer": 36,
+        "stem": {
+          "en": "Bells ring every 12 and 18 minutes. After ringing together, when in minutes do they next coincide?",
+          "ta": "12, 18 நிமிடங்களுக்கு ஒருமுறை ஒலிக்கும் இரு மணிகள் இப்போது சேர்ந்து ஒலிக்கின்றன. மீண்டும் எத்தனை நிமிடங்களில் சேர்ந்து ஒலிக்கும்?"
+        },
+        "clue": {
+          "en": "«\\operatorname{lcm}(12,18)»",
+          "ta": "«\\operatorname{lcm}(12,18)»"
+        },
+        "solution": {
+          "en": "«2^2\\cdot3^2=36»",
+          "ta": "«2^2\\cdot3^2=36»"
+        },
+        "trap": 6,
+        "feedback": {
+          "en": "A common factor is too short for either bell. Look for a common multiple.",
+          "ta": "பொதுக் காரணி இரு மணிகளின் இடைவெளியையும் விடச் சிறியது. பொது மடங்கைக் காண்க."
+        }
+      },
+      "entries": [
+        "g10-ch2-primes-r1",
+        "g10-ch2-primes-r2"
+      ]
+    },
+    {
+      "id": "g10-ch2-modulo",
+      "route": "?class=10&chapter=g10-ch2&section=concepts&concept=4",
+      "title": {
+        "en": "A clock is a number loop",
+        "ta": "கடிகாரம் ஒரு எண் சுழற்சி"
+      },
+      "section": "2.5",
+      "source": "site/data/g10-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Modulo gives the remainder after division. A week repeats every seven days. Start on Tuesday at day zero, skip whole weeks and move forward by the leftover days.",
+        "ta": "மட்டு கணக்கில் வகுத்தலின் மீதியைக் காண்கிறோம். ஏழு நாட்களுக்கு ஒரு முறை வாரம் திரும்புகிறது. செவ்வாயை நாள் பூச்சியமாகக் கொண்டு முழு வாரங்களைத் தவிர்த்து மீதமுள்ள நாட்கள் முன்னேறுங்கள்."
+      },
+      "rules": [
+        "45\\bmod 7=3"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 2,
+        "stem": {
+          "en": "On a 12-hour clock, what hour is 17 hours after 9?",
+          "ta": "12 மணி கடிகாரத்தில் 9 மணியிலிருந்து 17 மணி நேரம் கழித்து என்ன மணி?"
+        },
+        "clue": {
+          "en": "«9+17=26»",
+          "ta": "«9+17=26»"
+        },
+        "solution": {
+          "en": "«26=2\\cdot12+2»",
+          "ta": "«26=2\\cdot12+2»"
+        },
+        "trap": 5,
+        "feedback": {
+          "en": "That is the extra time beyond a full cycle. Advance from the starting hour.",
+          "ta": "அது ஒரு முழுச் சுற்றுக்குப் பின் மீதமுள்ள நேரம். தொடக்க மணியிலிருந்து முன்னேறுக."
+        }
+      },
+      "entries": [
+        "g10-ch2-modulo-r1"
+      ]
+    },
+    {
+      "id": "g10-ch2-congruence",
+      "route": "?class=10&chapter=g10-ch2&section=concepts&concept=5",
+      "title": {
+        "en": "Same remainder means congruent",
+        "ta": "ஒரே மீதி என்றால் ஒருங்கிசைவு"
+      },
+      "section": "2.5",
+      "source": "site/data/g10-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "The modulus m is a positive whole number. Two integers are congruent modulo m if they leave the same remainder on division by m. The symbol ≡ marks this relationship. Their difference is a multiple of m.",
+        "ta": "மட்டு m என்பது ஒரு நேர்ம முழு எண். இரு முழு எண்களை m-ஆல் வகுக்கும்போது ஒரே மீதி கிடைத்தால், அவை மட்டு m-இல் ஒருங்கிசைவானவை. ≡ என்பது இதன் குறி. அவற்றின் வித்தியாசம் m-இன் மடங்கு."
+      },
+      "rules": [
+        "a\\equiv b\\pmod m\\iff m\\mid(a-b),\\quad m\\in\\mathbb Z_{>0}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "combine",
+          "type": "theorem",
+          "title": {
+            "en": "Combine congruences",
+            "ta": "மட்டு ஒருங்கிசைவுகளை இணைத்தல்"
+          },
+          "tex": "\\begin{aligned}a+c&\\equiv b+d\\pmod m\\\\a-c&\\equiv b-d\\pmod m\\\\ac&\\equiv bd\\pmod m\\end{aligned}",
+          "text": {
+            "en": "Use integers and one positive modulus m. If a and b have the same remainder, and c and d have the same remainder, you may add, subtract or multiply the pairs.",
+            "ta": "முழு எண்களை ஒரே மிகை முழு எண் m ஆல் வகுக்கவும். a, b ஆகியவற்றின் மீதிகள் சமமாகவும் c, d ஆகியவற்றின் மீதிகள் சமமாகவும் இருந்தால் சோடிகளைக் கூட்டலாம், கழிக்கலாம் அல்லது பெருக்கலாம்."
+          }
+        },
+        {
+          "id": "shift",
+          "type": "theorem",
+          "title": {
+            "en": "Add or multiply by the same integer",
+            "ta": "ஒரே முழு எண்ணைக் கூட்டுதல் அல்லது அதனால் பெருக்குதல்"
+          },
+          "tex": "\\begin{aligned}a+c&\\equiv b+c\\pmod m\\\\ac&\\equiv bc\\pmod m\\end{aligned}",
+          "text": {
+            "en": "If integers a and b are congruent modulo a positive integer m, these statements hold for any integer c. Cancellation needs a separate check.",
+            "ta": "a, b என்ற முழு எண்கள் மட்டு m இல் ஒருங்கிசைவானவை என்க. m ஒரு மிகை முழு எண் எனில் எந்த முழு எண் c க்கும் இவை பொருந்தும். பொதுக் காரணியை நீக்கும் முன் அது செல்லுமா எனச் சரிபார்க்கவும்."
+          }
+        }
+      ],
+      "application": {
+        "answer": 4,
+        "stem": {
+          "en": "«32\\equiv x\\pmod7,\\quad 0\\le x<7»  Find «x».",
+          "ta": "«32\\equiv x\\pmod7,\\quad 0\\le x<7»  «x» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«7\\mid(32-x)»",
+          "ta": "«7\\mid(32-x)»"
+        },
+        "solution": {
+          "en": "«32-4\\cdot7=4»",
+          "ta": "«32-4\\cdot7=4»"
+        },
+        "trap": 28,
+        "feedback": {
+          "en": "That is a multiple of seven. Find what remains after subtracting it.",
+          "ta": "அது ஏழின் மடங்கு. அதைக் கழித்த பின் மீதியைக் காண்க."
+        }
+      },
+      "entries": [
+        "g10-ch2-congruence-r1"
+      ]
+    },
+    {
+      "id": "g10-ch2-sequence",
+      "route": "?class=10&chapter=g10-ch2&section=concepts&concept=6",
+      "title": {
+        "en": "A sequence is an ordered pattern",
+        "ta": "தொடர்வரிசை என்பது வரிசைப்படுத்தப்பட்ட அமைப்பு"
+      },
+      "section": "2.6",
+      "source": "site/data/g10-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "A sequence lists numbers in order. Each number is a term; n counts its position starting at 1. A formula finds a term without listing every earlier term.",
+        "ta": "வரிசை என்பது ஒழுங்காக அமைந்த எண்களின் பட்டியல். ஒவ்வொரு எண்ணும் ஓர் உறுப்பு. n என்பது 1-இல் தொடங்கும் இட எண். ஒரு சூத்திரம் முந்தைய எல்லா உறுப்புகளையும் எழுதாமல் தேவையான உறுப்பைக் காண உதவும்."
+      },
+      "rules": [
+        "a_n=3n-1"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 17,
+        "stem": {
+          "en": "«a_n=n^2+1»  Find «a_4».",
+          "ta": "«a_n=n^2+1»  «a_4» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«n=4»",
+          "ta": "«n=4»"
+        },
+        "solution": {
+          "en": "«4^2+1=17»",
+          "ta": "«4^2+1=17»"
+        },
+        "trap": 16,
+        "feedback": {
+          "en": "After squaring the index there is still a constant term.",
+          "ta": "வரிசை எண்ணை வர்க்கமாக்கிய பிறகு மாறிலி உறுப்பையும் சேர்க்கவும்."
+        }
+      },
+      "entries": [
+        "g10-ch2-sequence-r1"
+      ]
+    },
+    {
+      "id": "g10-ch2-recursive",
+      "route": "?class=10&chapter=g10-ch2&section=concepts&concept=7",
+      "title": {
+        "en": "A rule can refer to earlier terms",
+        "ta": "முந்தைய உறுப்புகளைப் பயன்படுத்தும் விதி"
+      },
+      "section": "2.6",
+      "source": "site/data/g10-ch2-concepts.js",
+      "type": "rule",
+      "intro": {
+        "en": "Recursive means 'use earlier terms'. First state a₁ = 1 and a₂ = 1. From the third term on, add the previous two. Without the starting terms, the rule alone cannot determine the sequence.",
+        "ta": "மீள்வரையறை விதி என்பது முந்தைய உறுப்புகளைப் பயன்படுத்துவது. முதலில் a₁ = 1, a₂ = 1 என்று தர வேண்டும். மூன்றாவது உறுப்பிலிருந்து முந்தைய இரண்டு உறுப்புகளைக் கூட்டவும். தொடக்க உறுப்புகள் இல்லாமல் வரிசையைத் தீர்மானிக்க முடியாது."
+      },
+      "rules": [
+        "\\begin{aligned}a_1&=1,\\quad a_2=1\\\\a_n&=a_{n-1}+a_{n-2},\\quad n\\ge 3\\end{aligned}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 13,
+        "stem": {
+          "en": "«a_1=4,\\ a_{n+1}=2a_n-1»  Find «a_3».",
+          "ta": "«a_1=4,\\ a_{n+1}=2a_n-1»  «a_3» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«a_2=2\\cdot4-1»",
+          "ta": "«a_2=2\\cdot4-1»"
+        },
+        "solution": {
+          "en": "«a_3=2\\cdot7-1=13»",
+          "ta": "«a_3=2\\cdot7-1=13»"
+        },
+        "trap": 7,
+        "feedback": {
+          "en": "That is the second term. Apply the same step once more.",
+          "ta": "அது இரண்டாம் உறுப்பு. அதே செயலை மீண்டும் ஒருமுறை செய்க."
+        }
+      },
+      "entries": [
+        "g10-ch2-recursive-r1"
+      ]
+    },
+    {
+      "id": "g10-ch2-ap",
+      "route": "?class=10&chapter=g10-ch2&section=concepts&concept=8",
+      "title": {
+        "en": "Arithmetic progression: add the same difference",
+        "ta": "கூட்டுத்தொடர்: ஒரே வேறுபாட்டைக் கூட்டுதல்"
+      },
+      "section": "2.7",
+      "source": "site/data/g10-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "In an arithmetic progression (A.P.), subtract the previous term from the next term. The result is always the same common difference d, which can be positive, zero or negative. In the formula, a is the first term.",
+        "ta": "கூட்டுத்தொடர் வரிசையில் (A.P.) அடுத்த உறுப்பிலிருந்து முந்தைய உறுப்பைக் கழியுங்கள். கிடைக்கும் பொது வித்தியாசம் d எப்போதும் ஒன்றே. அது நேர்மமாகவோ, பூச்சியமாகவோ, எதிர்மமாகவோ இருக்கலாம். விதியில் a என்பது முதல் உறுப்பு."
+      },
+      "rules": [
+        "a,\\ a+d,\\ a+2d,\\ a+3d"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": -4,
+        "stem": {
+          "en": "A tank holds 30, 26, 22 litres at consecutive readings. Find the signed common difference.",
+          "ta": "தொடர் அளவீடுகளில் தொட்டியில் 30, 26, 22 லிட்டர் உள்ளன. பொது வித்தியாசம் என்ன?"
+        },
+        "clue": {
+          "en": "«d=a_2-a_1»",
+          "ta": "«d=a_2-a_1»"
+        },
+        "solution": {
+          "en": "«26-30=-4»",
+          "ta": "«26-30=-4»"
+        },
+        "trap": 4,
+        "feedback": {
+          "en": "The tank is losing water. Subtract the earlier reading from the later one.",
+          "ta": "நீரின் அளவு குறைகிறது. பிந்தைய அளவிலிருந்து முந்தைய அளவைக் கழிக்கவும்."
+        }
+      },
+      "entries": [
+        "g10-ch2-ap-r1"
+      ]
+    },
+    {
+      "id": "g10-ch2-ap-nth",
+      "route": "?class=10&chapter=g10-ch2&section=concepts&concept=9",
+      "title": {
+        "en": "Find any A.P. term without writing every term",
+        "ta": "எழுதாமலே n-ஆவது கூட்டுத்தொடர் உறுப்பைக் காண்க"
+      },
+      "section": "2.7",
+      "source": "site/data/g10-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "The first term is a, d is the common difference and n is the position. Count from the first term: reaching position n takes one fewer jump than its position number.",
+        "ta": "முதல் உறுப்பு a, பொது வித்தியாசம் d, இடம் n. முதல் உறுப்பிலிருந்து எண்ணும்போது n-ஆவது இடத்தை அடைய அதன் இட எண்ணை விட ஒரு படி குறைவாகத் தேவை."
+      },
+      "rules": [
+        "a_n=a+(n-1)d"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 26,
+        "trap": 28,
+        "stem": {
+          "en": "A hall starts with 12 seats in row 1 and adds 2 per row. How many in row 8?",
+          "ta": "முதல் வரிசையில் 12 இருக்கைகள். அடுத்தடுத்த வரிசைகளில் 2 கூடுகின்றன. 8 ஆம் வரிசையில் எத்தனை?"
+        },
+        "hint": {
+          "en": "Count changes between rows.",
+          "ta": "வரிசைகளுக்கு இடையேயான மாற்றங்களை எண்ணுக."
+        },
+        "clue": {
+          "en": "Use the gap between 1 and 8.",
+          "ta": "1 முதல் 8 வரை உள்ள இடைவெளியைக் காண்க."
+        },
+        "feedback": {
+          "en": "Eight increases would reach row 9.",
+          "ta": "எட்டு அதிகரிப்புகள் 9 ஆம் வரிசைக்குக் கொண்டுசெல்லும்."
+        },
+        "solution": {
+          "en": "Seven increases give «12+7\\cdot2=26».",
+          "ta": "ஏழு அதிகரிப்புகள். «12+7\\cdot2=26»."
+        }
+      },
+      "entries": [
+        "g10-ch2-ap-nth-r1"
+      ]
+    },
+    {
+      "id": "g10-ch2-ap-sum",
+      "route": "?class=10&chapter=g10-ch2&section=concepts&concept=10",
+      "title": {
+        "en": "An A.P. sum pairs the first and last terms",
+        "ta": "கூட்டுத்தொடர் தொகை: முதல், கடைசி உறுப்புகளை இணைத்தல்"
+      },
+      "section": "2.8",
+      "source": "site/data/g10-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Pair terms from opposite ends: each pair has the same sum. This is why the formula uses n divided by 2.",
+        "ta": "முதல், கடைசி உறுப்புகளை இணைத்தால் ஒவ்வொரு ஜோடியின் கூட்டுத்தொகையும் ஒன்றே. அதனால் சூத்திரத்தில் n/2 வருகிறது."
+      },
+      "rules": [
+        "S_n=\\frac n2(a+l)",
+        "S_n=\\frac n2[2a+(n-1)d]"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 55,
+        "stem": {
+          "en": "Save ₹1 on day one and ₹1 more each successive day. How many rupees after ten days?",
+          "ta": "முதல் நாள் ₹1, தினமும் முந்தைய நாளைவிட ₹1 கூடுதலாகச் சேமித்தால் பத்து நாள்களில் மொத்தம் எத்தனை ரூபாய்?"
+        },
+        "clue": {
+          "en": "«S_{10}=\\frac{10}2(1+10)»",
+          "ta": "«S_{10}=\\frac{10}2(1+10)»"
+        },
+        "solution": {
+          "en": "«5\\cdot11=55»",
+          "ta": "«5\\cdot11=55»"
+        },
+        "trap": 10,
+        "feedback": {
+          "en": "That is the last deposit. Include all earlier deposits.",
+          "ta": "அது கடைசி நாள் சேமிப்பு. முந்தைய நாட்களின் சேமிப்பையும் சேர்க்கவும்."
+        }
+      },
+      "entries": [
+        "g10-ch2-ap-sum-r1",
+        "g10-ch2-ap-sum-r2"
+      ]
+    },
+    {
+      "id": "g10-ch2-gp",
+      "route": "?class=10&chapter=g10-ch2&section=concepts&concept=11",
+      "title": {
+        "en": "Geometric progression: multiply by the same ratio",
+        "ta": "பெருக்குத்தொடர்: ஒரே விகிதத்தால் பெருக்குதல்"
+      },
+      "section": "2.9",
+      "source": "site/data/g10-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "A G.P. multiplies each term by the same nonzero common ratio r to reach the next. An A.P. adds the same difference. In the formula, a is the first term, n is the position, and the exponent counts the multiplications from the first term.",
+        "ta": "பெருக்குத்தொடர் வரிசையில் (G.P.) அடுத்த உறுப்பைப் பெற அதே பூச்சியமல்லாத பொது விகிதம் r-ஆல் பெருக்குகிறோம். கூட்டுத்தொடர் வரிசையில் ஒரே வித்தியாசத்தைக் கூட்டுகிறோம். விதியில் a முதல் உறுப்பு, n இடம். முதல் உறுப்பிலிருந்து எத்தனை முறை பெருக்குகிறோம் என்பதை அடுக்கு குறிக்கிறது."
+      },
+      "rules": [
+        "a_n=ar^{n-1}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 24,
+        "stem": {
+          "en": "A pattern starts with 3 tiles and doubles each stage. How many at stage 4?",
+          "ta": "முதல் நிலையில் 3 ஓடுகள். ஒவ்வொரு நிலையிலும் இரட்டிப்பானால் நான்காம் நிலையில் எத்தனை?"
+        },
+        "clue": {
+          "en": "«a_4=ar^3»",
+          "ta": "«a_4=ar^3»"
+        },
+        "solution": {
+          "en": "«3\\cdot2^3=24»",
+          "ta": "«3\\cdot2^3=24»"
+        },
+        "trap": 48,
+        "feedback": {
+          "en": "Stage one already has three tiles. Count the doublings between stages.",
+          "ta": "முதல் நிலையில் ஏற்கெனவே மூன்று ஓடுகள் உள்ளன. நிலைகளுக்கிடையில் எத்தனை முறை இரட்டிப்பாகிறது என எண்ணுக."
+        }
+      },
+      "entries": [
+        "g10-ch2-gp-r1"
+      ]
+    },
+    {
+      "id": "g10-ch2-gp-sum",
+      "route": "?class=10&chapter=g10-ch2&section=concepts&concept=12",
+      "title": {
+        "en": "Geometric series: a shortcut for repeated growth",
+        "ta": "பெருக்குத்தொடர் தொகைக்கான சுருக்குவழி"
+      },
+      "section": "2.10",
+      "source": "site/data/g10-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Call the geometric sum S, multiply it by the common ratio r, then subtract. The middle terms cancel; the visual shows why using 1 + 2 + 4 + 8.",
+        "ta": "பெருக்குத் தொடரின் கூட்டுத்தொகையை S என எழுதி, பொது விகிதம் r-ஆல் பெருக்கி, பிறகு கழித்தால் நடுவிலுள்ள உறுப்புகள் நீங்கும். 1 + 2 + 4 + 8 மூலம் இதைக் காணலாம்."
+      },
+      "rules": [
+        "S_n=\\frac{a(1-r^n)}{1-r}\\quad(r\\ne1)",
+        "S_n=na\\quad(r=1)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 15,
+        "stem": {
+          "en": "A tree has 1, 2, 4 and 8 nodes on successive levels. How many in total?",
+          "ta": "மர வடிவில் அடுத்தடுத்த நிலைகளில் 1, 2, 4, 8 கணுக்கள். மொத்தம் எத்தனை?"
+        },
+        "clue": {
+          "en": "«S_4=\\frac{2^4-1}{2-1}»",
+          "ta": "«S_4=\\frac{2^4-1}{2-1}»"
+        },
+        "solution": {
+          "en": "«16-1=15»",
+          "ta": "«16-1=15»"
+        },
+        "trap": 8,
+        "feedback": {
+          "en": "The final level contributes eight. Include the root and intermediate levels.",
+          "ta": "இறுதி நிலையில் எட்டு உள்ளன. வேரையும் இடைநிலைகளையும் சேர்க்கவும்."
+        }
+      },
+      "entries": [
+        "g10-ch2-gp-sum-r1",
+        "g10-ch2-gp-sum-r2"
+      ]
+    },
+    {
+      "id": "g10-ch2-gp-infinite",
+      "route": "?class=10&chapter=g10-ch2&section=concepts&concept=13",
+      "title": {
+        "en": "When an infinite sum can be finite",
+        "ta": "முடிவில்லாத தொகையும் முடிவுள்ள மதிப்பும்"
+      },
+      "section": "2.10",
+      "source": "site/data/g10-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "The infinite G.P. has a finite sum only when |r| < 1, meaning −1 < r < 1. A negative ratio makes signs alternate while the term sizes shrink. If |r| ≥ 1, the infinite-sum shortcut is invalid.",
+        "ta": "முடிவிலி பெருக்குத் தொடருக்கு |r| < 1 (அதாவது −1 < r < 1) எனில் மட்டுமே முடிவுள்ள கூட்டுத்தொகை உண்டு. எதிர்மறை விகிதத்தில் உறுப்புகளின் குறியீடு மாறி, அளவில் குறையும். |r| ≥ 1 எனில் இந்தச் சூத்திரம் பொருந்தாது."
+      },
+      "rules": [
+        "S_{\\infty}=\\frac a{1-r},\\quad |r|<1"
+      ],
+      "conditions": {
+        "en": "For a nonzero first term the infinite series converges exactly when the absolute value of r is below one.",
+        "ta": "முதல் உறுப்பு பூச்சியமற்றபோது r இன் தனிமதிப்பு ஒன்றைவிடக் குறைவாக இருந்தால் மட்டுமே முடிவிலித் தொடர் ஒருங்கும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 20,
+        "stem": {
+          "en": "A robot moves 10 m, then 5 m, and continues halving each move. Find the limiting distance in metres.",
+          "ta": "இயந்திரம் 10 மீ, 5 மீ என ஒவ்வொரு முறையும் பாதி நகர்கிறது. மொத்தத் தொலைவின் எல்லை எத்தனை மீட்டர்?"
+        },
+        "clue": {
+          "en": "«r=\\frac12»",
+          "ta": "«r=\\frac12»"
+        },
+        "solution": {
+          "en": "«S_\\infty=\\frac{10}{1-1/2}=20»",
+          "ta": "«S_\\infty=\\frac{10}{1-1/2}=20»"
+        },
+        "trap": 15,
+        "feedback": {
+          "en": "Those are only the first two moves. Further positive steps remain.",
+          "ta": "அவை முதல் இரண்டு நகர்வுகள் மட்டுமே. மேலும் மிகைத் தொலைவுகள் உள்ளன."
+        }
+      },
+      "entries": [
+        "g10-ch2-gp-infinite-r1"
+      ]
+    },
+    {
+      "id": "g10-ch2-special",
+      "route": "?class=10&chapter=g10-ch2&section=concepts&concept=14",
+      "title": {
+        "en": "Special series: numbers, squares or cubes?",
+        "ta": "சிறப்புத் தொடர்கள்: எண்கள், வர்க்கங்கள், கனங்கள்"
+      },
+      "section": "2.11",
+      "source": "site/data/g10-ch2-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "The first n natural numbers form an A.P. Their sum, Tₙ, is n times the average of the first and last terms, 1 and n.",
+        "ta": "முதல் n இயல் எண்கள் ஒரு கூட்டுத்தொடர் வரிசை. முதல் உறுப்பு 1, கடைசி உறுப்பு n. அவற்றின் சராசரியை n-ஆல் பெருக்கினால் கூடுதல் Tₙ கிடைக்கும்."
+      },
+      "rules": [
+        "\\sum_{k=1}^n k=\\frac{n(n+1)}2",
+        "\\sum_{k=1}^n k^2=\\frac{n(n+1)(2n+1)}6",
+        "\\sum_{k=1}^n k^3=\\left(\\frac{n(n+1)}2\\right)^2"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "odds",
+          "type": "formula",
+          "title": {
+            "en": "Sum of odd numbers",
+            "ta": "ஒற்றை எண்களின் கூடுதல்"
+          },
+          "tex": "\\sum_{k=1}^n(2k-1)=n^2",
+          "text": {
+            "en": "Start at one and take n consecutive positive odd numbers. Each new odd number is the difference of successive squares.",
+            "ta": "ஒன்றிலிருந்து தொடங்கி வரிசையாக n நேர்ம ஒற்றை எண்களை எடுக்கவும். ஒவ்வொரு எண்ணும் அடுத்தடுத்த இரு முழு எண்களின் வர்க்கங்களின் வித்தியாசம்."
+          }
+        }
+      ],
+      "application": {
+        "answer": 30,
+        "stem": {
+          "en": "«S=\\sum_{k=1}^4 k^2»  Find «S».",
+          "ta": "«S=\\sum_{k=1}^4 k^2»  «S» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«S=1+4+9+16»",
+          "ta": "«S=1+4+9+16»"
+        },
+        "solution": {
+          "en": "«S=5+25=30»",
+          "ta": "«S=5+25=30»"
+        },
+        "trap": 100,
+        "feedback": {
+          "en": "Square each term before adding. Squaring the whole sum introduces cross terms.",
+          "ta": "ஒவ்வோர் உறுப்பையும் வர்க்கமாக்கிப் பின் கூட்டுக. மொத்தத்தை வர்க்கமாக்கினால் குறுக்குப் பெருக்கல்களும் வரும்."
+        }
+      },
+      "entries": [
+        "g10-ch2-special-r1",
+        "g10-ch2-special-r2",
+        "g10-ch2-special-r3"
+      ]
+    }
+  ]
+}

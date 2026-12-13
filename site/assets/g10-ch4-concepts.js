@@ -692,43 +692,53 @@
   /* 9. Triangle Construction (Vertical angle arc + Median / Altitude / Bisector) */
   function labTriangleConstruction(host,ta){
     const copy=ta?{
-      title:'பெரிய வட்டவில்லில் P-ஐ நகர்த்தி ∠QPR = 40° மாறாமல் இருப்பதைப் பாருங்கள்',
+      title:'P ஐ நகர்த்தும்போது உச்சிக்கோணம் மாறுகிறதா?',
       tabs:['நடுக்கோடு (PG)','குத்துயரம் (PM)','கோண இருசமவெட்டி (ID)'],
-      slider:'வில்லின் மீது P-யின் கோண நிலை',
-      notes:[
-        'நடுக்கோடு PG: அடிப்பக்க நடுப்புள்ளி G-யிலிருந்து நிலையான ஆர வட்டம் மேல் வில்லை P-இல் வெட்டுகிறது; ∠P = 40° மாறாது!',
-        'குத்துயரம் PM: QR-க்கு h உயரத்தில் வரையப்பட்ட இணைக்கோடு மேல் வில்லை P-இல் வெட்டுகிறது; ∠P = 40° மாறாது!',
-        'இருசமவெட்டி PD: கீழ் வில்லின் நடுப்புள்ளி I-யையும் D-யையும் இணைத்து நீட்டினால் மேல் வில்லை P-இல் வெட்டும்; ∠QPD = ∠DPR = 20°!'
-      ]
+      slider:'வில்லில் P இன் நிலை',angle:'கோணம் θ (°)',
+      arcs:['பெரிய வில்','அரைவட்டம்','சிறிய வில்'],
+      notes:['G ஐ மையமாகவும் PG ஐ ஆரமாகவும் கொண்ட வட்டத்தில் P அமையும்.',
+        'P வழியாக QR க்கு இணையாக வரையும் கோட்டின் உயரம் PM.',
+        'கீழ்வில்லின் நடுப்புள்ளி I என்பதால் ∠QPD = ∠DPR = θ/2.']
     }:{
-      title:'Slide P along the circumcircle arc — ∠QPR stays 40° while the second locus pins P!',
+      title:'Move P along the arc. Does the angle at P change?',
       tabs:['Median PG','Altitude PM','Angle Bisector ID'],
-      slider:'Move P along major arc',
-      notes:[
-        'Median locus: a circle centred at base midpoint G of radius PG cuts the major arc at P, keeping ∠QPR = 40°!',
-        'Altitude locus: a parallel line at height h above QR cuts the major arc at P, keeping ∠QPR = 40°!',
-        'Angle Bisector locus: connecting lower minor-arc midpoint I through D always hits P with ∠QPD = ∠DPR = 20°!'
-      ]
+      slider:'Position of P on the arc',angle:'Angle θ (°)',
+      arcs:['Major arc','Semicircle','Minor arc'],
+      notes:['P lies on the circle with centre G and radius PG, the median length.',
+        'The line through P parallel to QR has height PM.',
+        'I is the midpoint of the lower arc, so ∠QPD = ∠DPR = θ/2.']
     };
     host.append(el('h5','g10ch4-lab-title',copy.title));
-    let mode=0,phiDeg=-52;
-    const Q=[102,126],R=[218,126],theta=40;
-    const arc=mathAPI.circumcircleArc(Q,R,theta);
+    let mode=0,phiDeg=-52,theta=40;
+    const Q=[102,126],R=[218,126];
     const tabs=makeTabs(copy.tabs,0,i=>{mode=i;tabs.sync(i);paint();},copy.title);
-    const svg=svgEl('svg',{viewBox:'-12 -54 344 260',class:'g10ch4-svg',role:'img','aria-label':copy.title});
+    const svg=svgEl('svg',{viewBox:'-12 -54 344 300',class:'g10ch4-svg',role:'img','aria-label':copy.title});
     const metrics=el('div','g10ch4-metrics');
     const slider=makeSlider(copy.slider,-135,-45,1,phiDeg,v=>{phiDeg=v;paint();});
+    // Even at 120 degrees the upper arc extends 60 degrees either side of its midpoint.
+    const angleRow=el('label','g10ch4-slider-row',copy.angle);
+    const angle=el('select','g10ch4-vertex-angle');
+    for(let value=40;value<=120;value+=5){
+      const arcName=copy.arcs[value<90?0:value===90?1:2];
+      const option=el('option','',value+'° · '+arcName);
+      option.value=String(value);
+      angle.append(option);
+    }
+    angle.value=String(theta);
+    angle.addEventListener('change',()=>{theta=Number(angle.value);paint();});
+    angleRow.append(angle);
     const note=el('p','g10ch4-status is-match');note.setAttribute('aria-live','polite');
-    host.append(tabs.bar,svg,metrics,slider.row,note);
+    host.append(tabs.bar,svg,metrics,slider.row,angleRow,note);
 
     function paint(){
       svg.replaceChildren();
+      const arc=mathAPI.circumcircleArc(Q,R,theta);
       const rad=phiDeg*Math.PI/180;
       const P=[arc.O[0]+arc.R*Math.cos(rad),arc.O[1]+arc.R*Math.sin(rad)];
       const angP=angleDeg(P,Q,R);
       const G=arc.mid,I=arc.I;
-      // Tangent QX below QR at 40 deg
-      const qx=[Q[0]+95*Math.cos(40*Math.PI/180),Q[1]+95*Math.sin(40*Math.PI/180)];
+      // Tangent QX below QR
+      const qx=[Q[0]+95*Math.cos(theta*Math.PI/180),Q[1]+95*Math.sin(theta*Math.PI/180)];
       svg.append(
         svgEl('circle',{cx:arc.O[0],cy:arc.O[1],r:arc.R,fill:'none',stroke:'#D7D4CC','stroke-width':'1.5'}),
         svgEl('line',{x1:Q[0],y1:Q[1],x2:qx[0],y2:qx[1],stroke:'#8A6728','stroke-width':'1.4','stroke-dasharray':'4 3'}),
@@ -763,16 +773,16 @@
       svg.append(
         svgEl('circle',{cx:arc.O[0],cy:arc.O[1],r:2.8,fill:'#181B20'}),
         svgEl('circle',{cx:P[0],cy:P[1],r:5,fill:'#6E2933',stroke:'#fff','stroke-width':'1.5'}),
-        svgEl('text',{x:arc.O[0]+5,y:arc.O[1]+4,'font-size':'10',fill:'#525B62'},'O'),
+        svgEl('text',{x:arc.O[0]+8,y:arc.O[1]-4,'font-size':'10',fill:'#525B62'},'O'),
         svgEl('text',{x:P[0]-4,y:P[1]-8,'font-size':'11','font-weight':'700',fill:'#6E2933'},'P'),
         svgEl('text',{x:Q[0]-13,y:Q[1]+4,'font-size':'11','font-weight':'700'},'Q'),
         svgEl('text',{x:R[0]+5,y:R[1]+4,'font-size':'11','font-weight':'700'},'R'),
         svgEl('text',{x:qx[0]+2,y:qx[1]+3,'font-size':'10',fill:'#8A6728'},'X')
       );
       metrics.innerHTML=`
-        <div class="g10ch4-metric"><span>Vertical angle ∠QPR</span><strong>${fmt(angP,1)}° (locked!)</strong></div>
-        <div class="g10ch4-metric"><span>Tangent angle ∠RQX</span><strong>40.0°</strong></div>`;
-      note.textContent=copy.notes[mode];
+        <div class="g10ch4-metric"><span>${ta?"உச்சிக்கோணம்":"Vertex angle"} ∠QPR</span><strong>${angP.toFixed(1)}°</strong></div>
+        <div class="g10ch4-metric"><span>${ta?"தொடுகோட்டுக் கோணம்":"Tangent angle"} ∠RQX</span><strong>${theta.toFixed(1)}°</strong></div>`;
+      note.textContent=copy.arcs[theta<90?0:theta===90?1:2]+'. '+copy.notes[mode];
     }
     paint();
   }

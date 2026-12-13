@@ -869,7 +869,17 @@
       const cards=sharedLayout
         ?(showWorkedExamples?(grade===9?['concepts','examples','quizzes']:['concepts','examples']).filter(kind=>available[kind]):['concepts','quizzes'].filter(kind=>available[kind]))
         :kinds;
-      cards.forEach(kind=>grid.append(makeSectionCard(kind)));
+      cards.forEach(kind=>{
+        grid.append(makeSectionCard(kind));
+        if(sharedLayout&&kind==='concepts'){
+          const revision=document.createElement('a');
+          revision.href='./revision/index.html?grade='+grade+'&chapter='+chapter.number+'&lang='+lang;
+          revision.className='hub-revision-link revision-entry';
+          revision.innerHTML='<span class="hub-section-icon" aria-hidden="true">'+(window.TriggleGlyph?.icon('solution')||'')+'</span><strong>'+
+            (ta?'சூத்திரங்களும் மீள்பார்வையும்':'Formulas &amp; Revision')+'</strong>';
+          grid.append(revision);
+        }
+      });
       if(cards.length){menu.append(grid);root.append(menu);}
       if(sharedLayout){
         const index=exerciseGrid();

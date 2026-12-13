@@ -231,6 +231,14 @@ async function run(){
       await page.locator('.g10ch4-tab').nth(2).click();
       assert.match(await page.locator('.g10ch4-metrics').innerText(),/40\.0°/);
 
+      const angleInput=page.locator('.g10ch4-lab .g10ch4-vertex-angle');
+      for(const [value,arcName] of [[90,'Semicircle'],[120,'Minor arc'],[40,'Major arc']]){
+        await angleInput.selectOption(String(value));
+        const readings=await page.locator('.g10ch4-metrics strong').allTextContents();
+        assert.deepEqual(readings,[value+'.0°',value+'.0°']);
+        assert((await page.locator('.g10ch4-status').innerText()).includes(arcName));
+      }
+
       // 10: Pythagoras -> Area Layout B + Converse
       await page.goto(base+'/index.html?class=10&chapter=g10-ch4&section=concepts&concept=9',{waitUntil:'load'});
       await page.locator('.g10ch4-tab').nth(1).click();

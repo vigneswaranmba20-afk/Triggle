@@ -1,0 +1,166 @@
+{
+  "grade": 12,
+  "chapter": 7,
+  "title": {
+    "en": "Applications of Differential Calculus",
+    "ta": "வகை நுண்கணிதத்தின் பயன்பாடுகள்"
+  },
+  "topics": [
+    {
+      "id": "g12-ch7-secant-to-tangent",
+      "route": "#concept/g12-ch7-secant-to-tangent",
+      "title": {
+        "en": "From average rate to instantaneous rate",
+        "ta": "சராசரி வீதத்திலிருந்து கணநேர வீதத்திற்கு"
+      },
+      "section": "7.2",
+      "source": "development/g12/infinity/calculus.py",
+      "type": "formula",
+      "intro": {
+        "en": "A secant uses two points to estimate slope over a stretch. To measure slope at just one point, keep one point fixed and move the second toward it.",
+        "ta": "வெட்டுக்கோடு இரண்டு புள்ளிகளைக் கொண்டு ஓர் இடைவெளியின் சாய்வைக் கணக்கிடுகிறது. ஒரு புள்ளியில் மட்டும் சாய்வு காண, அதனை நிலையாக வைத்து மற்ற புள்ளியை அதை நோக்கி நகர்த்துக."
+      },
+      "rules": [
+        "f'(a)=\\lim_{h\\to 0}\\dfrac{f(a+h)-f(a)}{h}",
+        "y-f(a)=f'(a)(x-a)",
+        "(uv)'=u'v+uv',\\quad (f\\circ g)'=(f'\\circ g)g'",
+        "\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2},\\quad v\\ne0",
+        "(x^n)'=nx^{n-1}\\quad(x>0)",
+        "(\\sin x)'=\\cos x,\\quad(\\cos x)'=-\\sin x",
+        "(e^x)'=e^x,\\quad(\\ln x)'=\\frac1x\\ (x>0)"
+      ],
+      "conditions": {
+        "en": "A finite derivative needs the same finite slope limit from both sides at an interior point.",
+        "ta": "உட்புள்ளியில் இருபுறச் சாய்வு எல்லைகளும் ஒரே மெய் மதிப்பாக இருந்தால் மட்டுமே வகைக்கெழு உண்டு."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch7-secant-to-tangent-r1",
+        "g12-ch7-secant-to-tangent-r2",
+        "g12-ch7-secant-to-tangent-r3",
+        "g12-ch7-secant-to-tangent-r4",
+        "g12-ch7-secant-to-tangent-r5",
+        "g12-ch7-secant-to-tangent-r6",
+        "g12-ch7-secant-to-tangent-r7"
+      ]
+    },
+    {
+      "id": "g12-ch7-mean-value-theorem",
+      "route": "#concept/g12-ch7-mean-value-theorem",
+      "title": {
+        "en": "When a tangent matches the average slope",
+        "ta": "தொடுகோட்டுச் சாய்வு சராசரிச் சாய்வுக்குச் சமமாகும் போது"
+      },
+      "section": "7.3",
+      "source": "development/g12/infinity/calculus.py",
+      "type": "theorem",
+      "intro": {
+        "en": "On a smooth trip from one endpoint to another, a tangent somewhere in between has the same slope as the chord. The theorem tells you when that must happen.",
+        "ta": "இரு முனைகளுக்கு இடையிலான மிருதுவான வளைவரையில் ஓர் உட்புள்ளியின் தொடுகோட்டுச் சாய்வு முனைகளை இணைக்கும் கோட்டின் சாய்வுக்குச் சமமாகும். அது எப்போது உறுதியாக நிகழும் என்பதைத் தேற்றம் கூறுகிறது."
+      },
+      "rules": [
+        "f'(c)=\\dfrac{f(b)-f(a)}{b-a},\\quad a<c<b"
+      ],
+      "conditions": {
+        "en": "For a < b require continuity on [a,b] and differentiability on (a,b). Equal endpoint values give Rolle’s theorem.",
+        "ta": "a < b எனில் [a,b] இல் தொடர்ச்சியும் (a,b) இல் வகையிடத்தக்க தன்மையும் தேவை. முனை மதிப்புகள் சமமெனில் ரோலின் தேற்றம் கிடைக்கும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "rolle",
+          "type": "theorem",
+          "title": {
+            "en": "Rolle’s theorem",
+            "ta": "ரோலின் தேற்றம்"
+          },
+          "tex": "f(a)=f(b)\\implies f'(c)=0,\\quad a<c<b",
+          "text": {
+            "en": "Require continuity on the closed interval and differentiability in its interior, with a less than b. At least one such c exists.",
+            "ta": "a என்பது b ஐ விடச் சிறியது. மூடிய இடைவெளியில் தொடர்ச்சியும் அதன் உட்பகுதியில் வகையிடத்தக்க தன்மையும் தேவை. இத்தகைய c குறைந்தது ஒன்று உண்டு."
+          }
+        }
+      ],
+      "entries": [
+        "g12-ch7-mean-value-theorem-r1"
+      ]
+    },
+    {
+      "id": "g12-ch7-series-and-indeterminate-forms",
+      "route": "#concept/g12-ch7-series-and-indeterminate-forms",
+      "title": {
+        "en": "Use local expansions and limits carefully",
+        "ta": "தொடர் விரிவுகளையும் எல்லைகளையும் கவனமாகப் பயன்படுத்துதல்"
+      },
+      "section": "7.4, 7.5",
+      "source": "development/g12/infinity/calculus.py",
+      "type": "formula",
+      "intro": {
+        "en": "A series near a point matches successive derivatives there. For many limits, the first nonzero terms are enough to compare how quickly numerator and denominator approach zero.",
+        "ta": "ஒரு புள்ளிக்கு அருகிலுள்ள தொடர் அப்புள்ளியில் அடுத்தடுத்த வகைக்கெழுக்களைப் பொருத்துகிறது. பல எல்லைகளில் முதல் பூச்சியமற்ற உறுப்புகளே தொகுதியும் பகுதியும் எவ்வளவு விரைவாகப் பூச்சியத்தை அணுகுகின்றன என்பதை ஒப்பிடப் போதும்."
+      },
+      "rules": [
+        "f(a+h)\\approx f(a)+f'(a)h+\\dfrac{1}{2}f''(a)h^2",
+        "\\sin x=x-\\dfrac{x^3}{3!}+O(x^5)\\quad (x\\to 0)"
+      ],
+      "conditions": {
+        "en": "Use the quadratic approximation near a for a twice continuously differentiable function. Angles are in radians.",
+        "ta": "இருமுறை வகையிடப்பட்டும் தொடர்ச்சியுள்ள சார்புக்கு a இன் அருகில் இருபடித் தோராயத்தைப் பயன்படுத்துக. கோணங்கள் ரேடியனில்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "lhopital",
+          "type": "rule",
+          "title": {
+            "en": "L’Hôpital’s rule",
+            "ta": "லோபிதால் விதி"
+          },
+          "tex": "\\lim_{x\\to a}\\frac{f(x)}{g(x)}=\\lim_{x\\to a}\\frac{f'(x)}{g'(x)}",
+          "text": {
+            "en": "For 0/0 or infinity over infinity, require differentiability near a except possibly at a, a nonzero denominator derivative there and existence of the limit on the right.",
+            "ta": "பூச்சியம் வகு பூச்சியம் அல்லது முடிவிலி வகு முடிவிலி வடிவங்களில் a நீங்கலாக அருகில் வகையிட இயல வேண்டும். பகுதியின் வகைக்கெழு பூச்சியமாகக் கூடாது. வலப்புற எல்லை இருக்க வேண்டும்."
+          }
+        }
+      ],
+      "entries": [
+        "g12-ch7-series-and-indeterminate-forms-r1",
+        "g12-ch7-series-and-indeterminate-forms-r2"
+      ]
+    },
+    {
+      "id": "g12-ch7-extrema-and-curve-sketching",
+      "route": "#concept/g12-ch7-extrema-and-curve-sketching",
+      "title": {
+        "en": "Extrema, asymptotes and complete curve sketching",
+        "ta": "உச்ச மதிப்புகள், தொலைத்தொடுகோடுகள், முழுமையான வளைவரை வரைதல்"
+      },
+      "section": "7.6, 7.7, 7.8, 7.9, 7.10",
+      "source": "development/g12/infinity/calculus.py",
+      "type": "formula",
+      "intro": {
+        "en": "Derivative and second-derivative sign charts reveal turning points, concavity, and inflections; combining them with domain, intercepts, symmetry, and vertical, horizontal, or oblique asymptotes produces a complete, verified curve sketch.",
+        "ta": "முதல் மற்றும் இரண்டாம் வகைக்கெழுக் குறி அட்டவணைகள் திரும்பும் புள்ளிகள், குழிவு, வளைவு மாற்றப் புள்ளிகளைக் காட்டும்; இவற்றோடு சார்பகம், வெட்டுப்புள்ளிகள், சமச்சீர், செங்குத்து–கிடை–சாய்வுத் தொலைத்தொடுகோடுகளை இணைத்தால் முழுமையான வளைவரை கிடைக்கும்."
+      },
+      "rules": [
+        "f'(c)=0:\\quad f''(c)>0\\ (\\smile),\\qquad f''(c)<0\\ (\\frown)",
+        "y=mx+c:\\quad m=\\lim_{x\\to\\pm\\infty}\\dfrac{f(x)}{x}",
+        "c=\\lim_{x\\to\\pm\\infty}(f(x)-mx)"
+      ],
+      "conditions": {
+        "en": "A zero second derivative is inconclusive. Test endpoints separately. For an asymptote use finite limits taken in the same direction.",
+        "ta": "இரண்டாம் வகைக்கெழு பூச்சியமெனில் முடிவு செய்ய இயலாது. முனைகளைத் தனியே சோதிக்கவும். அணுகுகோட்டிற்கு ஒரே திசையில் முடிவுறு எல்லைகளைக் காண்க."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch7-extrema-and-curve-sketching-r1",
+        "g12-ch7-extrema-and-curve-sketching-r2",
+        "g12-ch7-extrema-and-curve-sketching-r3"
+      ]
+    }
+  ]
+}

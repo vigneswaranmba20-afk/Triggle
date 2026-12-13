@@ -1,0 +1,208 @@
+{
+  "grade": 9,
+  "chapter": 7,
+  "title": {
+    "en": "Mensuration",
+    "ta": "அளவியல்"
+  },
+  "topics": [
+    {
+      "id": "g9-ch7-heron",
+      "route": "?class=9&chapter=g9-ch7&section=concepts&concept=0",
+      "title": {
+        "en": "Heron’s formula: area from three sides",
+        "ta": "ஹெரான் சூத்திரம்: மூன்று பக்கங்களிலிருந்து பரப்பளவு"
+      },
+      "section": "7.2",
+      "source": "site/data/g9-mensuration-chapter.js",
+      "type": "formula",
+      "intro": {
+        "en": "A fence measures the length around a garden. Its area measures the ground inside. To find the area of a triangle from three sides, start by finding half its perimeter.",
+        "ta": "தோட்டத்தைச் சுற்றி வேலி அமைக்கச் சுற்றளவு தேவை. வேலிக்குள் எவ்வளவு இடம் உள்ளது என்பதைப் பரப்பளவு காட்டும். மூன்று பக்கங்களைக் கொண்டு முக்கோணத்தின் பரப்பளவைக் காண முதலில் சுற்றளவின் பாதியைக் கணக்கிடுங்கள்."
+      },
+      "rules": [
+        "\\begin{aligned}s&=\\dfrac{a+b+c}{2}\\\\ A&=\\sqrt{s(s-a)(s-b)(s-c)}\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Use positive side lengths. Each pair must sum to more than the third. Area is in square units.",
+        "ta": "பக்க அளவுகள் மிகை. எந்த இரு பக்கங்களின் கூடுதலும் மூன்றாம் பக்கத்தை விட அதிகம். பரப்பளவு சதுர அலகுகளில் அமையும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 12,
+        "trap": 8,
+        "stem": {
+          "en": "A triangular flag has sides 5, 5 and 6 cm. Find its area in square centimetres.",
+          "ta": "முக்கோணக் கொடியின் பக்கங்கள் 5, 5, 6 செமீ. பரப்பளவு எத்தனை சதுர செமீ?"
+        },
+        "hint": {
+          "en": "Start from the semiperimeter.",
+          "ta": "அரைச்சுற்றளவிலிருந்து தொடங்குக."
+        },
+        "clue": {
+          "en": "The four factors under the root are 8, 3, 3 and 2.",
+          "ta": "வர்க்கமூலத்தின் உள்ளே 8, 3, 3, 2 ஆகிய காரணிகள் உள்ளன."
+        },
+        "feedback": {
+          "en": "8 is the semiperimeter, a length. Area requires another step.",
+          "ta": "8 என்பது அரைச்சுற்றளவு. பரப்பளவுக்கு அடுத்த படி தேவை."
+        },
+        "solution": {
+          "en": "Heron’s formula gives «\\sqrt{8\\cdot3\\cdot3\\cdot2}=12» square centimetres.",
+          "ta": "ஹெரான் சூத்திரப்படி «\\sqrt{8\\cdot3\\cdot3\\cdot2}=12» சதுர செமீ."
+        }
+      },
+      "entries": [
+        "g9-ch7-heron-r1"
+      ]
+    },
+    {
+      "id": "g9-ch7-quadrilateral",
+      "route": "?class=9&chapter=g9-ch7&section=concepts&concept=1",
+      "title": {
+        "en": "A quadrilateral is two triangles",
+        "ta": "ஒரு நாற்கரம் — இரண்டு முக்கோணங்கள்"
+      },
+      "section": "7.3",
+      "source": "site/data/g9-mensuration-remaining.js",
+      "type": "formula",
+      "intro": {
+        "en": "Draw a diagonal that lies inside the four-sided field. It makes two triangles, so the whole area is the sum of their areas.",
+        "ta": "நாற்கரத்தின் உள்ளே அமையும் ஒரு மூலைவிட்டத்தை வரையவும். அது இரண்டு முக்கோணங்களாகப் பிரியும். மொத்தப் பரப்பளவு அவற்றின் பரப்பளவுகளின் கூடுதலாகும்."
+      },
+      "rules": [
+        "A_{\\text{quadrilateral}}=A_{\\triangle ABC}+A_{\\triangle ACD}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 35,
+        "stem": {
+          "en": "A 10 m diagonal splits a field into triangles of heights 3 m and 4 m. Find the total area in m².",
+          "ta": "10 மீ மூலைவிட்டம் நிலத்தை 3 மீ, 4 மீ உயர முக்கோணங்களாகப் பிரிக்கிறது. மொத்தப் பரப்பு எத்தனை சதுர மீ?"
+        },
+        "clue": {
+          "en": "«A=\\frac12d(h_1+h_2)»",
+          "ta": "«A=\\frac12d(h_1+h_2)»"
+        },
+        "solution": {
+          "en": "«A=5(3+4)=35»",
+          "ta": "«A=5(3+4)=35»"
+        },
+        "trap": 70,
+        "feedback": {
+          "en": "Each triangle occupies half of its matching rectangle.",
+          "ta": "ஒவ்வொரு முக்கோணமும் அதற்குரிய செவ்வகத்தின் பாதி இடத்தை அடைக்கிறது."
+        }
+      },
+      "rulesTa": [
+        "A_{\\text{நாற்கரம்}}=A_{\\triangle ABC}+A_{\\triangle ACD}"
+      ],
+      "entries": [
+        "g9-ch7-quadrilateral-r1"
+      ]
+    },
+    {
+      "id": "g9-ch7-surface",
+      "route": "?class=9&chapter=g9-ch7&section=concepts&concept=2",
+      "title": {
+        "en": "Surface area: wrapping a box",
+        "ta": "புறப்பரப்பு: பெட்டியின் முகங்களை அளப்போம்"
+      },
+      "section": "7.4",
+      "source": "site/data/g9-mensuration-remaining.js",
+      "type": "formula",
+      "intro": {
+        "en": "Imagine unfolding a box. Total Surface Area (TSA) counts all six faces. Lateral Surface Area (LSA) counts its four side walls without the top or bottom.",
+        "ta": "ஒரு பெட்டியை விரித்துப் பாருங்கள். மொத்தப் புறப்பரப்பு (TSA) ஆறு முகங்களையும் உள்ளடக்கும். பக்கப்பரப்பு (LSA) மேல், அடிமுகங்களைத் தவிர்த்து நான்கு பக்க முகங்களைக் கொண்டது."
+      },
+      "rules": [
+        "\\begin{aligned}\\mathrm{TSA}_{\\text{cuboid}}&=2(lb+bh+lh)\\\\\\mathrm{LSA}_{\\text{cuboid}}&=2h(l+b)\\\\\\mathrm{TSA}_{\\text{cube}}&=6a^{2}\\\\\\mathrm{LSA}_{\\text{cube}}&=4a^{2}\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Use one length unit throughout. Surface area is measured in square units.",
+        "ta": "அனைத்து நீளங்களுக்கும் ஒரே அலகைப் பயன்படுத்துக. புறப்பரப்பு சதுர அலகுகளில் அமையும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 45,
+        "stem": {
+          "en": "A cubical box of side 3 cm has no lid. Find the outer area in cm², ignoring thickness.",
+          "ta": "மூடியில்லாத கனசதுரப் பெட்டியின் பக்கம் 3 செமீ. தடிமனைப் புறக்கணித்தால் வெளிப்பரப்பு எத்தனை சதுர செமீ?"
+        },
+        "clue": {
+          "en": "«A=5s^2»",
+          "ta": "«A=5s^2»"
+        },
+        "solution": {
+          "en": "«A=5\\cdot9=45»",
+          "ta": "«A=5\\cdot9=45»"
+        },
+        "trap": 54,
+        "feedback": {
+          "en": "Six faces would make a closed cube. Exclude the missing lid.",
+          "ta": "ஆறு முகங்கள் மூடிய கனச்சதுரத்துக்கு உரியவை. மூடியின் பரப்பை நீக்குக."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}\\mathrm{TSA}_{\\text{கனசெவ்வகம்}}&=2(lb+bh+lh)\\\\\\mathrm{LSA}_{\\text{கனசெவ்வகம்}}&=2h(l+b)\\\\\\mathrm{TSA}_{\\text{கனசதுரம்}}&=6a^{2}\\\\\\mathrm{LSA}_{\\text{கனசதுரம்}}&=4a^{2}\\end{aligned}"
+      ],
+      "entries": [
+        "g9-ch7-surface-r1"
+      ]
+    },
+    {
+      "id": "g9-ch7-volume",
+      "route": "?class=9&chapter=g9-ch7&section=concepts&concept=3",
+      "title": {
+        "en": "Volume: filling a box with cubes",
+        "ta": "கனஅளவு: அலகுக் கனங்களால் பெட்டியை நிரப்புதல்"
+      },
+      "section": "7.5",
+      "source": "site/data/g9-mensuration-remaining.js",
+      "type": "formula",
+      "intro": {
+        "en": "Volume measures the space inside a 3-D solid. A 1 cm by 1 cm by 1 cm cube occupies one cubic centimetre. Count the cubes in one layer, then the layers.",
+        "ta": "கனஅளவு என்பது ஒரு முப்பரிமாண திண்மம் அடைக்கும் இடத்தின் அளவு. 1 செ.மீ. பக்கம் கொண்ட ஒரு அலகுக் கனத்தின் கனஅளவு 1 கன செ.மீ. முதலில் ஒரு அடுக்கிலுள்ள கனங்களை எண்ணி, பிறகு அடுக்குகளைக் கணக்கிடுக."
+      },
+      "rules": [
+        "\\begin{aligned}V_{\\text{cuboid}}&=l\\times b\\times h\\\\V_{\\text{cube}}&=a^{3}\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "Volume is measured in cubic units.",
+        "ta": "கனஅளவு கன அலகுகளில் அமையும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 24,
+        "stem": {
+          "en": "How many unit cubes fill a 2 by 3 by 4 box?",
+          "ta": "2, 3, 4 அலகு அளவுள்ள பெட்டியை எத்தனை அலகுக் கனசதுரங்கள் நிரப்பும்?"
+        },
+        "clue": {
+          "en": "«V=lbh»",
+          "ta": "«V=lbh»"
+        },
+        "solution": {
+          "en": "«2\\cdot3\\cdot4=24»",
+          "ta": "«2\\cdot3\\cdot4=24»"
+        },
+        "trap": 9,
+        "feedback": {
+          "en": "Count cubes in each layer and multiply by the number of layers.",
+          "ta": "ஓர் அடுக்கில் உள்ள கனசதுரங்களை எண்ணி அடுக்குகளின் எண்ணிக்கையால் பெருக்குக."
+        }
+      },
+      "rulesTa": [
+        "\\begin{aligned}V_{\\text{கனசெவ்வகம்}}&=l\\times b\\times h\\\\V_{\\text{கனசதுரம்}}&=a^{3}\\end{aligned}"
+      ],
+      "entries": [
+        "g9-ch7-volume-r1"
+      ]
+    }
+  ]
+}

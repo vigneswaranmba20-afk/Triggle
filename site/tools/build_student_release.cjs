@@ -435,7 +435,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const styles = [...html.matchAll(cssTag)].map(match => 'assets/'+match[1]);
   // Keep reader-only rules out of the homepage download. Version and
   // cache them alongside each visited chapter for offline direct links.
-  const readerFiles = new Set(['assets/g12-question-header.css','assets/zen-reader.css']);
+  const readerFiles = new Set(['assets/g12-question-header.css','assets/zen-reader.css','assets/socrates-study.css']);
   const readerStyle = writeAsset('reader','css',styles.filter(file=>readerFiles.has(file)).map(read).join('\n'));
   const css = styles.filter(file=>!readerFiles.has(file)).map(read).join('\n');
   assert(!/^\s*@import\b/m.test(css), 'CSS imports require separate files');
@@ -573,10 +573,12 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const versioned = androidRelease ? staged : staged.replace('<html lang="en">', '<html lang="en" data-web-version="'+webVersion+'">');
   const examAssets = androidRelease ? '' : ['index.html', 'student.js', 'student.css', 'student-copy.js']
     .map(examRevision).join('');
-  const stamp = digest(versioned+assets.join('')+worker+examAssets+[...stylesAndIcons,...media].map(file=>digest(
+  const revisionAssets=fs.readdirSync(path.join(source,'revision')).sort().map(name=>'./revision/'+name);
+  const revisionStamp=revisionAssets.map(file=>digest(fs.readFileSync(path.join(source,file)))).join('');
+  const stamp = digest(revisionStamp+versioned+assets.join('')+worker+examAssets+[...stylesAndIcons,...media].map(file=>digest(
     fs.readFileSync(path.join(source,file.split('?')[0])))).join(''));
   fs.writeFileSync(path.join(out,'index.html'),versioned.replace('<html lang="en"','<html lang="en" data-student-release="'+stamp+'"'));
-  const workerConfig = {version:stamp, shell, immutable:[...assets,...stylesAndIcons], media, chapters:chapterAssets, fonts, ids};
+  const workerConfig = {version:stamp, shell, revisionAssets, immutable:[...assets,...stylesAndIcons], media, chapters:chapterAssets, fonts, ids};
   fs.writeFileSync(path.join(out,'service-worker.js'),worker.replace('/* STUDENT_RELEASE */ null',()=>json(workerConfig)));
   for (const legacy of ['matrix-pilot.html','grades-legacy.html','class9-classic.html','playground.html']) {
     const filePath = path.join(out, legacy);

@@ -1,0 +1,86 @@
+[
+  {
+    "chapter": 1,
+    "title": {
+      "en": "Applications of Matrices and Determinants",
+      "ta": "அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்"
+    }
+  },
+  {
+    "chapter": 2,
+    "title": {
+      "en": "Complex Numbers",
+      "ta": "கலப்பு எண்கள்"
+    }
+  },
+  {
+    "chapter": 3,
+    "title": {
+      "en": "Theory of Equations",
+      "ta": "சமன்பாட்டியல்"
+    }
+  },
+  {
+    "chapter": 4,
+    "title": {
+      "en": "Inverse Trigonometric Functions",
+      "ta": "நேர்மாறு முக்கோணவியல் சார்புகள்"
+    }
+  },
+  {
+    "chapter": 5,
+    "title": {
+      "en": "Two Dimensional Analytical Geometry-II",
+      "ta": "இரு பரிமாண பகுமுறை வடிவியல் – II"
+    }
+  },
+  {
+    "chapter": 6,
+    "title": {
+      "en": "Applications of Vector Algebra",
+      "ta": "வெக்டர் இயற்கணிதத்தின் பயன்பாடுகள்"
+    }
+  },
+  {
+    "chapter": 7,
+    "title": {
+      "en": "Applications of Differential Calculus",
+      "ta": "வகை நுண்கணிதத்தின் பயன்பாடுகள்"
+    }
+  },
+  {
+    "chapter": 8,
+    "title": {
+      "en": "Differentials and Partial Derivatives",
+      "ta": "வகையீடுகள் மற்றும் பகுதி வகைக்கெழுக்கள்"
+    }
+  },
+  {
+    "chapter": 9,
+    "title": {
+      "en": "Applications of Integration",
+      "ta": "தொகை நுண்கணிதத்தின் பயன்பாடுகள்"
+    }
+  },
+  {
+    "chapter": 10,
+    "title": {
+      "en": "Ordinary Differential Equations",
+      "ta": "சாதாரண வகைக்கெழுச் சமன்பாடுகள்"
+    }
+  },
+  {
+    "chapter": 11,
+    "title": {
+      "en": "Probability Distributions",
+      "ta": "நிகழ்தகவு பரவல்கள்"
+    }
+  },
+  {
+    "chapter": 12,
+    "title": {
+      "en": "Discrete Mathematics",
+      "ta": "தனிநிலைக் கணிதம்"
+    }
+  }
+]

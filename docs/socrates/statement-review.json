@@ -1,0 +1,1587 @@
+{
+  "set-r1": {
+    "sha256": "f9664d1916659ae5d24cb0378aed80a6977f7e5762857b6ca2013d40a7190180",
+    "reason": "4 is on the list and 5 is absent. Membership follows by checking the three elements."
+  },
+  "forms-r1": {
+    "sha256": "22559ac94af4535956232674012606d6e78965246a3caaf7ab6bcdf3d6a3741c",
+    "reason": "Substituting k=1,2,3,4 gives the four listed even numbers without repetition."
+  },
+  "types-r1": {
+    "sha256": "b5d5457a383edeae546549a6a737838695f64337510fd2cd4b9e7bc9e8bcf1e6"
+  },
+  "types-r2": {
+    "sha256": "ebd7515743ed3e327f9cdc9f9944b22f24b6b070242ceaf91b46f3832e2a0470",
+    "reason": "The quantified condition requires membership in B for every member of A. It permits equality and is vacuously true for empty A."
+  },
+  "types-r3": {
+    "sha256": "d04f707bae91e98bcd1e27c3c7f0d3e1840d91a483fffa8d4d04145c051c1ec5"
+  },
+  "types-r4": {
+    "sha256": "7422bef0d0dd4b2be7611ce1c7e7d49a7226ecc03cc0de59215c3e3cb703a63b"
+  },
+  "types-empty": {
+    "sha256": "8913f2507238a3739052e966615b055498ab669e7943edde05d0032e97c3e07b"
+  },
+  "types-singleton": {
+    "sha256": "77a30e898ac24f10de17565913a72e432522c8bb1618ee0eaf54e1a489bad5b7"
+  },
+  "types-finite": {
+    "sha256": "508d6ea5ed0d8794f86f18191d099168824348067c0fa183f3a4a851954df63c"
+  },
+  "types-equal": {
+    "sha256": "08612186d20de6514707e52de478a7e05db353ffd7572166aceef5bcdbde41d1",
+    "reason": "The two sets have no common elements and each has cardinality two. The inequality now uses four explicit numbers."
+  },
+  "types-proper": {
+    "sha256": "a0ec4c517425142ad3ed678153ff64c7ecedb93934c2b14d6c229a1c800cf69e"
+  },
+  "types-disjoint": {
+    "sha256": "a014aae0770f99f0b43de38be2d516dd074d200e2b19f8d3a79be793ca3a614f"
+  },
+  "operations-r1": {
+    "sha256": "1836e7c100d74dba5827cd5fec7e254921e357a3e8e6a8a223b244568b976d05",
+    "reason": "OR includes the shared region as well as points belonging to only one set."
+  },
+  "operations-r2": {
+    "sha256": "12f32b822f26cd5eb5c62031d14963280c10b484a27bd310edd2edbf86d8422b",
+    "reason": "AND selects just the common region."
+  },
+  "operations-r3": {
+    "sha256": "1f6b0db2388c97b4c4c6360ba5646305baca40386d3c810415f528ab586e4450",
+    "reason": "In U, membership in the difference requires membership in A and nonmembership in B. That last condition is membership in the complement of B."
+  },
+  "operations-symmetric-difference": {
+    "sha256": "e5db84bffa8a2cd7141dae87548f341330a1b2054f5e3fbeedbf52d1768821ca"
+  },
+  "properties-r1": {
+    "sha256": "63825655c26939844dab64dc7f9a6bab0fcbbb3583d9b7f68b5de5318f394f46",
+    "reason": "Swapping two Boolean inputs changes neither OR nor AND."
+  },
+  "properties-r2": {
+    "sha256": "1e04f49fa3e532479a154a52fe226584c3b86d9ba4a6ade28e1be4a65dbc50d4",
+    "reason": "For an element outside A both sides are false, and for an element in A both reduce to membership in B or C."
+  },
+  "properties-r3": {
+    "sha256": "99b48241b0a078c634ad15e87c97e58df77776011bb44bfb96f542221e0b824f",
+    "reason": "Inside A both sides hold, and outside A both require membership in B and C."
+  },
+  "properties-r4": {
+    "sha256": "f5d928cc62190f2d736c5778a4476ceb7748f472ca434162893548afc42e906b",
+    "reason": "No element is both in and outside A. Every member of U is in exactly one part, and negating membership twice restores A."
+  },
+  "properties-absorption": {
+    "sha256": "c68b5419afd6823db63edbadf6014e4ab65e26c94c0879fefb12176b2e223285",
+    "reason": "The larger union contains A and the smaller intersection lies inside A. Intersecting or uniting as indicated therefore returns A."
+  },
+  "properties-identity": {
+    "sha256": "a5b330337fb8bafd3df577be56e661d4e1d3e3b7980133c8df72d508ef5af3c6",
+    "reason": "Adding no elements or restricting to the entire universe does not change a set."
+  },
+  "properties-associative": {
+    "sha256": "c6cb2b501600f90d938572730780d64e11a85b25db577933fd6b790c1150bc49"
+  },
+  "demorgan-r1": {
+    "sha256": "9403125db602437afac5c4ea2becfeabaafc5234576610d893b8a5e2f225ea2e",
+    "reason": "Being outside the union requires being outside each set."
+  },
+  "demorgan-r2": {
+    "sha256": "8fff5192eae37b8ce7c7f6b580ecd596aba224fcb0011cef5995516f12fe6a9f",
+    "reason": "Being outside the intersection requires being outside at least one set."
+  },
+  "demorgan-difference": {
+    "sha256": "e6d1765185f1f6cb3c919f4125c6fc47cf2ecfc472b9b35af13dbfa92f716c57"
+  },
+  "cardinality-r1": {
+    "sha256": "f69657ffe477d3fcf1181f3af7acbbd473db183d17d99450ff3e22790056a379",
+    "reason": "For finite sets each element in both is counted twice by addition. Subtracting the intersection leaves one count."
+  },
+  "cardinality-r2": {
+    "sha256": "71dca4a6abfabd8d03df328d207c854f2b83a6b7599d13600c9b9d728326c721",
+    "reason": "An element in k of the three sets contributes k−C(k,2)+C(k,3), which is 0,1,1,1 for k=0,1,2,3."
+  },
+  "real1-r1": {
+    "sha256": "93fb236fb4c7499d4810a643b80580575fed5b61b5de0142b9e42f564326f9f0",
+    "reason": "Both gaps equal (b−a)/2>0. Rational numbers are closed under addition and division by two."
+  },
+  "real2-r1": {
+    "sha256": "218f4b91424660a0a3b9179fbe1a6abf6094a0599f09c749c59d284be52d3443",
+    "reason": "A reduced positive denominator divides some power of 10 exactly when it has no prime factors other than 2 and 5. Choose exponent max(m,n)."
+  },
+  "real3-r1": {
+    "sha256": "62c233762e5d625de6538c103e752d5088a9b9b2007c647167f49792788f82a8",
+    "reason": "Dividing by ten subtracts one from the exponent, so −k becomes −(k+1)."
+  },
+  "real4-r1": {
+    "sha256": "e48e03bcd039f808b4d8d431c0c40c104fa634343ca1c3c040c66e92a47464fd"
+  },
+  "real4-r2": {
+    "sha256": "6809b466bfc46d57543fbff6af8d4c99e3a4b22de584fda5f68ee2854d849abf",
+    "reason": "Multiplying the two powers yields the zeroth power. A nonzero base is essential."
+  },
+  "real4-indices": {
+    "sha256": "c53dab3bbc3cb65e71920458e5d69069721a351c0f7585ee352cf29eb2310bbb",
+    "reason": "For a positive base write each rational power as exp(exponent × log(base)). Multiplication, division and composition give the stated exponent operations."
+  },
+  "real5-r1": {
+    "sha256": "380a4089c4c937df3517dc092590a78b6b036cb2d29c49580d6ece23b820b8ca",
+    "reason": "Factor out the common real square root by distributivity."
+  },
+  "real6-r1": {
+    "sha256": "1a1367a0e20cfb1819e2d8e7afecf5ef95199775bd1578467479af008d0d0eab",
+    "reason": "Multiplication by the conjugate gives the denominator a²−b. Its nonzero condition excludes zeros in either factor."
+  },
+  "real7-r1": {
+    "sha256": "3bb3e95eae6597e989fd795782ccc2d1ba9d0409e64f53923a624d85c1a38e65",
+    "reason": "Take n=floor(log10 |x|) for nonzero x. Then 1≤|x/10ⁿ|<10, including for negative x."
+  },
+  "real8-r1": {
+    "sha256": "68a18f313f00ba5b64d809723967d6f330ee3370b91191ed7dc7813fc451aaec",
+    "reason": "The nonnegative number |a| squares to a² and hence is the principal square root."
+  },
+  "g9-ch3-intro-expressions-r1": {
+    "sha256": "1c2856fba694a4b4996a5fc8741342260bfd87cbb4ddeba8675ae9cfaf6bd810",
+    "reason": "Expanding the signed coefficients reproduces the polynomial term by term. In particular the linear coefficient is negative."
+  },
+  "g9-ch3-what-is-polynomial-r1": {
+    "sha256": "7ba010b025c9f8cbd62c5cfa4f2f910248c68fd0343f8a58ae08945d5fd03f8a",
+    "reason": "Constant terms have exponent zero. Negative or nonintegral powers of the variable do not occur in a polynomial in that variable."
+  },
+  "g9-ch3-degree-standard-form-r1": {
+    "sha256": "7460812fef198adbeb821e6ab7143f58b2c9f27c2ca0ffc6c59a4720b3a65097",
+    "reason": "The largest exponent with nonzero coefficient gives the degree. For a constant retain only a₀. The zero polynomial is excluded."
+  },
+  "g9-ch3-zeros-roots-r1": {
+    "sha256": "674f267d134ad5f91fbe673182e876020893f79881702cb63d5d7540bd6b65b2",
+    "reason": "By definition a root of p(x)=0 is an input where evaluation gives zero."
+  },
+  "g9-ch3-remainder-factor-r1": {
+    "sha256": "cae088b0085eaca0f93fe13ade22bb3bde9833e06f3f1cb2bc5bd159836f2282",
+    "reason": "Divide by x−a over the coefficient field. Substitution of a leaves the constant remainder, which vanishes precisely for divisibility."
+  },
+  "g9-ch3-algebraic-identities-r1": {
+    "sha256": "701930c44a14fa30462632ecdf87c7847506c7ca504976ff8853017803d35e52",
+    "reason": "Expansion pairs all mixed products in the square. The cube has mixed terms 3a²b and 3ab². In the final product all two-variable cross terms cancel, leaving the three cubes and −3abc."
+  },
+  "g9-ch3-algebraic-identities-r2": {
+    "sha256": "85ab8d2565b7281d37eb953bd0c20195a3a3732ca5d3b408845819c51b67353c",
+    "reason": "Multiplying the two equal binomials gives two equal mixed products of the chosen sign."
+  },
+  "g9-ch3-algebraic-identities-r3": {
+    "sha256": "2cf3312e404c1425284488a4fb9cb2b802861501c1d86ca94f54776ee60da822",
+    "reason": "The two mixed terms cancel and the final term is negative b²."
+  },
+  "g9-ch3-algebraic-identities-r4": {
+    "sha256": "e940e8bec156176e0e7bdf7992afa8e0b1dcaeff0e0f6f3adaa7e13d1e2e50bc",
+    "reason": "Multiply each linear factor into the paired quadratic. The mixed terms cancel for either choice of sign."
+  },
+  "g9-ch3-algebraic-identities-squares": {
+    "sha256": "53453b96954dddfadcf82bdb1e33c942b3cf6353b2560640779702c13ee6d94f",
+    "reason": "Expanding each product gives the signed middle terms in the squares and cancellation in the difference."
+  },
+  "g9-ch3-factorisation-r1": {
+    "sha256": "e1e42935e11292a16b1152f3d22cf94a231a8f37fe54b113bbb0e3c6837d1aad"
+  },
+  "g9-ch3-polynomial-division-r1": {
+    "sha256": "b74e10405ac855f378ad4989bfcb1a6da6d21a0cfe91f9a41211da2169db9e67",
+    "reason": "Over a field subtract leading multiples of the nonzero divisor until the remainder vanishes or has smaller degree. Uniqueness follows by subtracting two decompositions."
+  },
+  "g9-ch3-gcd-r1": {
+    "sha256": "c4cf26092c3020d94acfdf60bff815bf49dae737aff21e88910c684238ac1808",
+    "reason": "For positive integral base the lower power divides the higher, so the lower is the gcd. For monomials use the normalized common factor."
+  },
+  "g9-ch3-linear-two-vars-r1": {
+    "sha256": "927f64e17759f1e5b61e87faf8cf369edb554f8f86a4ed9f6c5798c775f9f2cf",
+    "reason": "Put −c₁ and −c₂ on the right. Replacing the first or second coefficient column gives respectively b₁c₂−b₂c₁ and c₁a₂−c₂a₁."
+  },
+  "g9-ch3-linear-two-vars-r2": {
+    "sha256": "6f9f21b572830c86c9691c142086b169b6cd752357ca6058414abc750fc23623",
+    "reason": "Eliminating y and x respectively gives Dx and Dy as numerator determinants. Divide by the nonzero coefficient determinant."
+  },
+  "g9-ch4-section-4.1-r1": {
+    "sha256": "30ca22ca4fedd3cb0aa8993f56f925e2461d29e9c3c6cdd7171c8b813cfd50ec",
+    "reason": "The two rays OA and OB have shared endpoint O, the middle letter in the angle name."
+  },
+  "g9-ch4-section-4.1-line": {
+    "sha256": "ed6c9ad48574d06374e0140b66c83626cdab1e92f45d23091e161157b89d9cb7",
+    "reason": "The adjacent turns form a straight angle because the outer arms point in opposite directions."
+  },
+  "g9-ch4-section-4.2-r1": {
+    "sha256": "233da5f8eb3c54803ba5bcf2f69d59d1a61cf5fc7251bd6c2d340e9776e5f670",
+    "reason": "A parallel through a triangle vertex transfers the other two interior angles by alternate angles and completes a straight angle."
+  },
+  "g9-ch4-section-4.2-r2": {
+    "sha256": "cb6f596dd43155c3adc99d499a3e4aec56d431f7f8408a56b0ef244716ddd974",
+    "reason": "Subtract the interior angle at C from 180 degrees using the triangle angle sum."
+  },
+  "g9-ch4-section-4.3-r1": {
+    "sha256": "69d5da21cd4057f90b9c9f755e68709cc0bcd780661e02fe233fc0a3854b7bff",
+    "reason": "An internal diagonal of a simple quadrilateral forms two triangles with a combined angle sum of 360 degrees."
+  },
+  "g9-ch4-section-4.3-opposite-sides": {
+    "sha256": "7790be43cd2f03acd84ed081a1399f02c4bd9abfca0a3127ef44273a39211525"
+  },
+  "g9-ch4-section-4.3-diagonal": {
+    "sha256": "87ad8d66880a58c0be3a58a1fd10626a758427d44bbc49c65ed606fd0362f670"
+  },
+  "g9-ch4-section-4.3-opposite-angles": {
+    "sha256": "f2020783100dbf4068c20ff1c87fdf283097f38c184619152469a914261f8c84"
+  },
+  "g9-ch4-section-4.3-midpoint": {
+    "sha256": "3f674e4ed3f67e530b7d99769f232f2b491ca2dcfe2a212ad731155010639ae2"
+  },
+  "g9-ch4-section-4.3-equal-areas": {
+    "sha256": "5ffb8cfa4bb82272ae18a871d73c48eba779d082ef09badaaec006f31dba1aac"
+  },
+  "g9-ch4-section-4.3-triangle-area": {
+    "sha256": "174aa7ac26bdc11dcb76f25d612e9cfa6b0e10d044d37b1dd6b94d0bb3d7290b"
+  },
+  "g9-ch4-section-4.4-r1": {
+    "sha256": "f88ad73a43e754639e6fad185f967ebbd40f1c538abedec9f1732a284e06ebca",
+    "reason": "A diameter consists of two collinear radii sharing the centre."
+  },
+  "g9-ch4-section-4.4-circumcircle": {
+    "sha256": "8dd42188dec64a71b11b891fe07f232a159bd845c6c29cf69371c96cc3a7acb8"
+  },
+  "g9-ch4-section-4.5-r1": {
+    "sha256": "7d2ce87d2ef8178f90d1abda36399b7f1be45858b08c3ffe652172ae3be89fe2"
+  },
+  "g9-ch4-section-4.5-central": {
+    "sha256": "b1c099870918c6d81e08385d67fba7daa98decc11e0d4059f2627ce5abd9128a"
+  },
+  "g9-ch4-section-4.5-distance": {
+    "sha256": "f5f785ecee9b7109f61940cbcdde7d9f929a6591f5ac128e2b053d3197229f1a"
+  },
+  "g9-ch4-section-4.5-arc": {
+    "sha256": "f1ca527269a7125d1e3b2b9e735c5c3446b61499f7caaa188cbe760971cbca67"
+  },
+  "g9-ch4-section-4.5-segment": {
+    "sha256": "229c0bf741ee1796a75babdd2f9621e8d5abd3790ceb02de285eaf77da515e45"
+  },
+  "g9-ch4-section-4.6-r1": {
+    "sha256": "70df2c3514bb55ae25a7b9111e64a3e1152c03efcb6dba838afa302ddd787a15"
+  },
+  "g9-ch4-section-4.6-outside": {
+    "sha256": "cb55ec245d3afdf4acbf9afe403887d950e0df7609481058a6469093be81fe31"
+  },
+  "g9-ch4-section-4.7-r1": {
+    "sha256": "cac8b6f839056a64f418cdc33311413d5d48ad7087c2c1e107b5c64152537058",
+    "reason": "For nondegenerate triangles, equidistance from vertices or sides gives concurrence of perpendicular or internal angle bisectors. Median concurrence follows by averaging coordinates. For altitudes two orthogonality equations imply the third by subtraction."
+  },
+  "g9-ch4-section-4.7-median": {
+    "sha256": "b01208b5fd598752b1872b660a5b4f22150d983546ac21d9bcfb60fcb64e4e37",
+    "reason": "With M the midpoint of BC, the centroid is A+(2/3)(M−A). This makes the distance ratio 2 to 1."
+  },
+  "g9-ch5-section-5.1-r1": {
+    "sha256": "7b6ae30ddb94a575741010bcd0712e5edf81c5f3a676dfda0c58ce5bb53ca236",
+    "reason": "One real number locates a point on a calibrated line. The map fixes the order and directions of its two coordinates."
+  },
+  "g9-ch5-section-5.2-r1": {
+    "sha256": "b061e610eb7e4fee74b7a689cd3b7963da7b12ff4eacca7b1958219b77fddb14",
+    "reason": "The two coordinate axes intersect at the point with both coordinates zero. Ordered pairs give horizontal then vertical displacement."
+  },
+  "g9-ch5-distance-formula-r1": {
+    "sha256": "b378d13ea0f0e303cf390a90c4d57acf5d5a443db7dd97cf4db80a6f96a75450",
+    "reason": "Apply Pythagoras to the two perpendicular displacements on equally scaled Cartesian axes. Reversing endpoints does not change the result."
+  },
+  "g9-ch5-section-5.4-r1": {
+    "sha256": "6e8966876ae7fe21c06b33c72c5bf7e09a09ab551b9aab7a678373ef9b152166",
+    "reason": "Averaging coordinates gives equal and opposite vectors from the midpoint to the endpoints."
+  },
+  "g9-ch5-section-5.5-r1": {
+    "sha256": "cfdf55d79bd1d687fbcc698d318424dc7203b32ce172f8d3db3f715ef5d6de01",
+    "reason": "Add one third of the displacement from the first point to the second."
+  },
+  "g9-ch5-section-5.5-r2": {
+    "sha256": "74961f1bef9f78fa15ac316f9df53884702a7171f9b0268d6ff86e33ce7ad9d0",
+    "reason": "Add two thirds of the displacement from the first point to the second."
+  },
+  "g9-ch5-section-5.6-r1": {
+    "sha256": "4b6813ad1a89d40202bc35d782c55fe69cdf8da327c1e31df3aa5912adc2b768"
+  },
+  "g9-ch5-section-5.7-r1": {
+    "sha256": "a90c3f2cd3d740c32d12e22937381cd5896b83eb297ed0082fc2ccc49439c162",
+    "reason": "Two thirds of the way from any vertex toward the opposite midpoint gives the same arithmetic mean of the three position vectors."
+  },
+  "g9-ch6-section-6.1-r1": {
+    "sha256": "91cf62009f68cec63b8bf1a44e08555a35550d536d7454eb160f2e1b83bdfa34",
+    "reason": "For an acute angle the two legs are positive. Divide sine by cosine for tangent, then invert the three ratios to obtain the reciprocals."
+  },
+  "g9-ch6-section-6.2-r1": {
+    "sha256": "45ad30160d51313d2ca81e6241df52fd4b1430e0966b9df0af503b15a62e12e6",
+    "reason": "Use half an equilateral triangle and a right isosceles triangle for interior columns. At the endpoints use unit circle coordinates. Entries with a zero denominator are marked by dashes."
+  },
+  "g9-ch6-section-6.3-r1": {
+    "sha256": "1c24de54801c3a6a1133918c36b124f1183571265bdfd8519aae25605ca38ca3"
+  },
+  "g9-ch6-section-6.3-r2": {
+    "sha256": "deb0bab159cb6e83f24572b88ef4ead82b42f9cc703d1de2861032666345514e",
+    "reason": "For complementary acute angles, the opposite and adjacent legs exchange roles, so the tangent of the complement is adjacent divided by opposite."
+  },
+  "g9-ch6-section-6.3-r3": {
+    "sha256": "25d89060305b5c5acebefce9c3575aa2e0d96e6eb45a251fbd12b54c482d9612",
+    "reason": "The hypotenuse stays fixed and the adjacent side of the complement is the original opposite side. Its reciprocal cosine equals the original cosecant."
+  },
+  "g9-ch6-section-6.4-r1": {
+    "sha256": "6630ee0d32fc557631b642e39d523440a1e569e28ce826c0d6d596eb2a2e46e3",
+    "reason": "The sexagesimal definitions give 60 arcminutes per degree and 60 arcseconds per arcminute, or 3600 arcseconds per degree."
+  },
+  "g9-ch7-heron-r1": {
+    "sha256": "33c5af080d5a9c2039c97859e85e9c7bc85f636fc825577788ca9c54ef78f0bd"
+  },
+  "g9-ch7-quadrilateral-r1": {
+    "sha256": "f5b93eeaf3875b646919c2a5a662c2e6374496af7e0a93dfddaba330b130b991",
+    "reason": "An internal diagonal AC partitions the simple field into triangles ABC and ACD with disjoint interiors. The shared edge contributes zero area."
+  },
+  "g9-ch7-surface-r1": {
+    "sha256": "ff9830fc96912fbff88cd699aec4712a7884f9ed1ec6b588af8b937012a28da1",
+    "reason": "Sum the pairs of congruent rectangular faces. Omit both bases for lateral area and set all three lengths equal for the cube."
+  },
+  "g9-ch7-volume-r1": {
+    "sha256": "4f0b512ba439662478518e12bdea4c1b2bd0f4b5101ade344902869624e39d56",
+    "reason": "Each layer has base area lb. Multiplication by height gives volume, with three equal dimensions in the cube case."
+  },
+  "g9-stats-introduction-r1": {
+    "sha256": "c1448a2f6d80c90f8cc16f99d95ffcda49df52a86f7dab312f461b8cd0bad9c7",
+    "reason": "Counts and measurements have numerical meaning. A group label, even one coded by a number, is categorical."
+  },
+  "g9-stats-collection-r1": {
+    "sha256": "97e7271d722d911473798b4071455c84c0fc30f6dd9ed3483c0e09a8b5f141c5",
+    "reason": "Classification depends on the observer. Reusing someone else’s recorded measurements makes them secondary to that user."
+  },
+  "g9-stats-collection-interval": {
+    "sha256": "81d6b2df78bcaf5cc82f67a058990332383e63ed6141eda2c5f0f68ea37d798b"
+  },
+  "g9-stats-centre-r1": {
+    "sha256": "9e0de6a845b7dd75c4ad96ea1f18713948cd80f7e84491ff1f5ab90333aa25dd",
+    "reason": "Mean balances the sum, median uses ordered middle positions and mode uses largest frequency. Even sample sizes require the conventional average of the middle pair."
+  },
+  "g9-stats-mean-r1": {
+    "sha256": "e64a3daa50ea922737a8a42ae9a4d6f57b6a06cb85c3ffc97f501c61bc6d0670",
+    "reason": "Expanding each positive integer frequency into individual observations produces the weighted numerator and total count."
+  },
+  "g9-stats-mean-assumed": {
+    "sha256": "17639771780c755ce37e9a073d842544211bb4ed17984ae0f750937656724763",
+    "reason": "Substitute dᵢ=xᵢ−a. The weighted sum loses a times the total frequency and adding a restores the mean."
+  },
+  "g9-stats-mean-step": {
+    "sha256": "ee6aac3135cdb3e821e453fbdae2ce75bb1b8f782aa16afc88ef10b50309940c"
+  },
+  "g9-stats-median-r1": {
+    "sha256": "c85e9ce0ceca5e09c71066d96ee62ab131481f1193abc45fad58f45ba89af76b"
+  },
+  "g9-stats-median-grouped": {
+    "sha256": "598a6f7dbe19a7c800415282324224d04379a55c4a3a9238609d8c39e0ba6092"
+  },
+  "g9-stats-mode-r1": {
+    "sha256": "70a75b77f1107de1a812bc5a7b47a963b6a606de1538ae704cd9e1d894e7cb7a",
+    "reason": "A mode maximizes frequency. More than one value may attain the maximum and ordering categories is unnecessary."
+  },
+  "g9-stats-mode-grouped": {
+    "sha256": "87eafd7b63337ddc25931c2371cd5e53ee357690b896755b07f8e6b886b5b52d"
+  },
+  "probability-1-r1": {
+    "sha256": "35efc24f2248bdffa1f524e4c22af4635720f297492043a23d4bd94b3a4417ee",
+    "reason": "Nonnegativity applies to the event and its complement. Their probabilities sum to one."
+  },
+  "probability-2-r1": {
+    "sha256": "ed6b4a37334f67e08f7e43458203085ebb26d08dbfd3ed822c97ce041f83e640",
+    "reason": "Each ordered pair of two possible flashes gives one of four listed outcomes. Counting outcomes alone does not show equal probability."
+  },
+  "probability-3-r1": {
+    "sha256": "5cdbd436e8207e47c775f303e37bcbfaa69d475e750af71f10d90de1dc2ecb6b",
+    "reason": "In a nonempty finite uniform space each singleton has mass 1/n(S). Summing over the event gives the ratio."
+  },
+  "probability-4-r1": {
+    "sha256": "57ede75516dce0020edda2cebb8382ae45f94de81ce9e0457ca75f268c01650c",
+    "reason": "The observed frequency is r of n>0, so lies between zero and one. Interpreting it as an estimate assumes relevant comparable trials."
+  },
+  "probability-5-r1": {
+    "sha256": "3f7a192d9d68a8085baa277356bfc18b76b2abde55323e48842c782909057a4c"
+  },
+  "g10-ch1-section-1-r1": {
+    "sha256": "40f17ece2b2dd578612e3deaafc73d459066e7ceab322bc4a98a2cfdd6101de8",
+    "reason": "An ordered pair fixes which position holds the pupil and which the club. A relation may link one pupil with several clubs."
+  },
+  "g10-ch1-section-2-r1": {
+    "sha256": "798f8d1a9c218dd5a9a7c7b0e162cf9db6f21f9b989262c2f4f397c1d6c4d734",
+    "reason": "Equality must preserve both coordinate projections. Conversely two matching coordinates specify the same ordered pair."
+  },
+  "g10-ch1-section-3-r1": {
+    "sha256": "60f0c140a279ad73eb58a8b09ea0a1ea3eb3b54910e1c7d3eb7259d181ce3edc",
+    "reason": "Choosing one element of each set in order defines the product, which is empty if either set is empty."
+  },
+  "g10-ch1-section-3-r2": {
+    "sha256": "4c0349cc240261a54e04a1022b9de43dd8b60b26343294c7e4bfe64fc854ea9a"
+  },
+  "g10-ch1-section-4-r1": {
+    "sha256": "9597224c0f0687974a79d61ccad6e31982eebd19a09b45908e1d05a6fb047295",
+    "reason": "For finite sets there are n(A)n(B) possible pairs. Inclusion or exclusion of each pair independently defines a relation."
+  },
+  "g10-ch1-section-5-r1": {
+    "sha256": "14042eb58c26b2e523a6855d2f97c879f73452d77dfc85170464fdb9477188c1",
+    "reason": "A function assigns each member of the domain a unique element of the codomain. Outputs need not be distinct."
+  },
+  "g10-ch1-section-6-r1": {
+    "sha256": "cd922c7bfc22a83c94c77a15643d838371a47d94b8b8eb2c68d0ed9dfa64ef3b",
+    "reason": "The graph collects each input once with its uniquely determined value. Domain projection recovers the input set."
+  },
+  "g10-ch1-section-7-r1": {
+    "sha256": "e1787bcc4ec2901206472d99fb1fdc5d83145b40940efd6f01a85839590da2a7",
+    "reason": "Contraposition gives the equivalent requirement that distinct inputs have distinct outputs."
+  },
+  "g10-ch1-section-7-onto": {
+    "sha256": "f4e1bc617bb6ed0bf907db057c9bd97e3de6963e560979bf7329076e9c077278",
+    "reason": "The image is contained in B. Equality means every element of B has at least one preimage."
+  },
+  "g10-ch1-section-8-r1": {
+    "sha256": "252f7d0e9bbcbe696f3e3cd8782ddce4786bd5524a8e1c5ad5d9c8fde842b2c8",
+    "reason": "The identity sends each input to itself. The constant rule has one fixed output in the codomain for any input."
+  },
+  "g10-ch1-section-9-r1": {
+    "sha256": "6eebebf9ffc11ced20162307cc6dc2a22fe882505b5b31c654211d8fc91d74cc",
+    "reason": "Evaluate f first. Its image must lie in the domain of g for the formula to define a function on the entire initial domain."
+  },
+  "g10-ch1-section-10-r1": {
+    "sha256": "c9f038052ee5be32e92fa547b6e583a787ec38a99a15c6a0e3499c283cdcafc7",
+    "reason": "Substitution of −x checks the parity of square, cube and reciprocal. The reciprocal excludes zero. The affine graph has slope m and vertical intercept c."
+  },
+  "g10-ch2-division-r1": {
+    "sha256": "f95c7fdf50778ca372d3e1da2114f30b81ea61e9721abe2168b9474b6b343503"
+  },
+  "g10-ch2-gcd-r1": {
+    "sha256": "208005ced20b3d7c2fa67891c81b166978847552b4284e7b403212c1b1f495fb"
+  },
+  "g10-ch2-gcd-subtract": {
+    "sha256": "e112a96b9a65fd07e4d3dfcfeb6003176f2f9695e8829db0261894d362aee8cd"
+  },
+  "g10-ch2-bezout-r1": {
+    "sha256": "e72466ca02acbcb086f4421edf70613d57fd6e303f5f5e250ec681db36224811",
+    "reason": "The Euclidean algorithm terminates on positive integers. Back substitution expresses its last nonzero remainder as an integer combination."
+  },
+  "g10-ch2-primes-r1": {
+    "sha256": "c27aa95e5b7dd108d9e6ab6808c25c88a9916eba9837462ae2498bad47434f17",
+    "reason": "12=2²×3 and 18=2×3². Minimum prime exponents yield 6 and maximum exponents yield 36."
+  },
+  "g10-ch2-primes-r2": {
+    "sha256": "5e1b4948e94544df71eaf28577ed3da964fa71d1367ae8bd280ce7808922ebe2",
+    "reason": "For positive integers the minimum and maximum of each exponent pair sum to its original total, so multiplication gives ab."
+  },
+  "g10-ch2-primes-lcm": {
+    "sha256": "0acd76d0edaf29ef27cc9444715e7079ecd7b3ff972c3aaac4aea8fd10a43475",
+    "reason": "For each prime the smaller exponent belongs to the gcd and the larger to the lcm. The result uses positive integers."
+  },
+  "g10-ch2-primes-unique-product": {
+    "sha256": "570012e3dfb1fdb296b413cd78cbf3ce66966a4ed6edfd67191daaea0004f7c9"
+  },
+  "g10-ch2-modulo-r1": {
+    "sha256": "1000e4735a7441b5424a021957591a48493d14ebf12e9edc1d6d394c36fd9f72",
+    "reason": "45=7×6+3 and the remainder is between zero inclusive and seven exclusive."
+  },
+  "g10-ch2-congruence-r1": {
+    "sha256": "52c9f06e46f73352bf8f1894c08d5ef5aa4cd4cac0378db0807f5f28b93a230f",
+    "reason": "Equal remainders imply a difference divisible by m. Conversely adding a multiple of positive m preserves the remainder."
+  },
+  "g10-ch2-congruence-combine": {
+    "sha256": "2e36ae404de224a788f2ea5e91f2cdb8ed6d1ae4246439333441a4db296043ac"
+  },
+  "g10-ch2-congruence-shift": {
+    "sha256": "14a86995635ac1eadc0e08751b237a422f8e755c0c6a31fc5bc6bef8cb53c27d"
+  },
+  "g10-ch2-sequence-r1": {
+    "sha256": "b36977b64373b1be985e96997e796f43aefb622c3a4b469be86c0735fb40af6e",
+    "reason": "For positive indices starting at one this example gives 2,5,8,11 with constant difference three."
+  },
+  "g10-ch2-recursive-r1": {
+    "sha256": "a98b193d066bf21bbfa548fa63e656d43abfea43dacf47743aaa0a1d2624001a",
+    "reason": "The two initial values determine the entire recurrence beginning 1,1,2,3,5."
+  },
+  "g10-ch2-ap-r1": {
+    "sha256": "cd02759798da347e0647f4b51675ba4c0e15f8433b2f7fc218d53f6b58df82af",
+    "reason": "The difference of each pair of successive terms is d."
+  },
+  "g10-ch2-ap-nth-r1": {
+    "sha256": "3f79244daa84ce2d41d2ff8f0201f6e9676c91f281e85fe2d02f0c8f4fe7692f",
+    "reason": "Getting to position n from the first term takes n−1 additions of d."
+  },
+  "g10-ch2-ap-sum-r1": {
+    "sha256": "2cdff7e2b874a94e16dba99edf51127f6c8180c230a0810c72d8538fa1c4aab1",
+    "reason": "Add the list to its reversal. Every column sums to first plus last and the combined total is twice the sum."
+  },
+  "g10-ch2-ap-sum-r2": {
+    "sha256": "ca626421143742e5c02a3d22ab8bb7ea890943babe5209b73f4b8337f6c2d68e",
+    "reason": "Replace the last term in the paired sum by a+(n−1)d."
+  },
+  "g10-ch2-gp-r1": {
+    "sha256": "74efd756f3161978d6fa3c2289e9bf38e18ada89b9e5621a184bdd6fe3a26419",
+    "reason": "There are n−1 multiplications by r. Read the first term directly as a, including when r is zero."
+  },
+  "g10-ch2-gp-sum-r1": {
+    "sha256": "a5f62e8e874c7944b6c098c2abfd2bd54feb58223b7d4b2b93ef2b61187138e4",
+    "reason": "Subtract the sum multiplied by r from the sum. The intermediate terms cancel and r≠1 permits division."
+  },
+  "g10-ch2-gp-sum-r2": {
+    "sha256": "705b79f81b51d8873399474241f27a0808a071ea9a64a2881a3344dd3ea1b2d9",
+    "reason": "With unit ratio all n terms equal the first."
+  },
+  "g10-ch2-gp-infinite-r1": {
+    "sha256": "cf6b22408572703f1a21a032bcbff98a912669ea495e658e01eafaad4449db9a",
+    "reason": "For absolute ratio less than one the nth power tends to zero. With nonzero first term and larger absolute ratio the terms fail to tend to zero, including the boundary."
+  },
+  "g10-ch2-special-r1": {
+    "sha256": "b8d3afcc0b5908d3de1aadd8560f2646ff4b7fac8b07559e7f8dcc64e2f13970",
+    "reason": "The sum and its reversal give n pairs each equal to n+1."
+  },
+  "g10-ch2-special-r2": {
+    "sha256": "556bb827fe01b754d197952bf80bbd2faa3213eca366f4c27a8cf708a105c4a7",
+    "reason": "The cubic polynomial on the right vanishes at zero and its consecutive difference at n is n²."
+  },
+  "g10-ch2-special-r3": {
+    "sha256": "98ad5aae6c7111079c96177559e99e50abd1ed7f168da80b541a4ec6c7ad9c78",
+    "reason": "The squared triangular number vanishes at zero and its difference from the preceding square is n³."
+  },
+  "g10-ch2-special-odds": {
+    "sha256": "b134b8ee3cd0fbeaaaf47d0764688634c979f6bf5aa39dd9354edcf468c4f28d"
+  },
+  "g10-ch3-linear-3vars-r1": {
+    "sha256": "e405441fe523feac4dd0402ac0bf7db6ad2b4301404174ae182fa6125bc1a979",
+    "reason": "Elimination combines rows to remove a variable at each pivot. A consistent system needs three independent pivots to give a unique triple."
+  },
+  "g10-ch3-poly-gcd-r1": {
+    "sha256": "be04d97e9a8ec1dc6977e7f7a191aa5d7f2caf59ae16ce0f8acc91478f07c66a",
+    "reason": "Cancel the leading term using the nonzero divisor and repeat over a field. Each nonzero remainder step lowers the degree."
+  },
+  "g10-ch3-poly-lcm-law-r1": {
+    "sha256": "8771233e1ee1cb0a1d18e23df9abf0b11014d805200af056d14bb2f13e843c16",
+    "reason": "For each irreducible factor minimum and maximum exponents add to their total. Units must be matched to get equality and not just proportionality."
+  },
+  "g10-ch3-rational-excluded-r1": {
+    "sha256": "bd5ad0cfc4da7b72feda403de61267258975995357a4bc5892e2e9dd281cca33",
+    "reason": "A rational expression is defined precisely where its original denominator is nonzero, even after cancelling a common factor."
+  },
+  "g10-ch3-rational-ops-r1": {
+    "sha256": "4fe9b9af85fc868b792567efa7d70a5d8d0d8d62e3e9b6a46cbdb7369c04721c",
+    "reason": "Invert the nonzero divisor with original denominators also nonzero. Distribute the subtraction sign across both numerator terms in the second example."
+  },
+  "g10-ch3-poly-sqrt-r1": {
+    "sha256": "7d8e885bf0ac48f887b180ca74326070cb6c0691174f51bf970469dfcb3b90ca",
+    "reason": "For real values the square root must be nonnegative. Both signs of q therefore give the absolute value."
+  },
+  "g10-ch3-quad-form-r1": {
+    "sha256": "11c83401581b7f456ea66854e485b93a777b3dc8818e932ac87e4399652b674d",
+    "reason": "Divide the quadratic by a≠0 and compare the coefficients with the expansion of the two root factors."
+  },
+  "g10-ch3-quad-solve-r1": {
+    "sha256": "d517536cd814a45984a312f6e8e764ef567c366541bfc6e037ccd3edecd965ad"
+  },
+  "g10-ch3-discriminant-r1": {
+    "sha256": "60c82cd24b417060a3742fbfbbc29b396b7137b7ae6bb3dd8a6366a98ba00229",
+    "reason": "Completing the square gives (2ax+b)² equal to the discriminant. Its sign distinguishes two, one or zero distinct real roots."
+  },
+  "g10-ch3-roots-coeff-r1": {
+    "sha256": "695f25dd292a376da91af54621f77d81e7143959effa837f1e0b5acb4b7f8f89",
+    "reason": "Expand the square and cube of the root sum. Removing the indicated multiples of the product cancels the unwanted mixed terms."
+  },
+  "g10-ch3-variations-r1": {
+    "sha256": "4dd73de174d12eeb676914dd9efe7c828cfbc0309c674523ace09a1c88ded90c",
+    "reason": "For nonzero x division gives the direct ratio or the inverse product form. Direct proportionality extends to x=0."
+  },
+  "g10-ch3-quad-graphs-r1": {
+    "sha256": "186fcc5314dabe8cda07d09087e0f376c8e80a3968e8744af03bea05b182bdff",
+    "reason": "Subtracting the original polynomial from the parabola gives the line x+2. Its intersections with the parabola occur at −1 and 2."
+  },
+  "g10-ch3-matrix-types-r1": {
+    "sha256": "3e99a2421d720b02a09b894dbddf47bb2e5543513f25de66a8aa4cf21b030b24",
+    "reason": "Transposition sends entry ij to ji and exchanges the two dimensions."
+  },
+  "g10-ch3-matrix-types-vectors": {
+    "sha256": "33df2010937fbd1de56c7b123089a3673bb0bb985e1898d35f17858a65d813b7"
+  },
+  "g10-ch3-matrix-types-square": {
+    "sha256": "4899504e3dc0a1a2627308b6440f09b80244bda6a1c750e9d73e02804d1b870f"
+  },
+  "g10-ch3-matrix-types-diagonal": {
+    "sha256": "da1dc86167b1b08e88e5ce8c804a275fce420b72c4e8e99a261daa70df491230"
+  },
+  "g10-ch3-matrix-types-triangular": {
+    "sha256": "bc46dd6de8e72fc7b991cdd5aa40b278a1ef61097bab38099bf4e76dbf9980e7"
+  },
+  "g10-ch3-matrix-types-equal": {
+    "sha256": "21eba2be4b9a6381c951a4fc3ae2eaffe39da54224c1e47cf7c4a0b14b9f8e83"
+  },
+  "g10-ch3-matrix-ops-r1": {
+    "sha256": "197d775d0880aa8aad3bc421385da58e7cfc7ca0e80bd7af7309b3731413bbd9",
+    "reason": "Each product entry sums over the shared dimension. For two by two matrix units E12 and E21 their products in opposite orders are E11 and E22."
+  },
+  "g10-ch3-matrix-ops-transpose": {
+    "sha256": "48b34d6feca3c34ef3c430ddfd2643a46686b143fefc5a3db14b3129bc1e288c",
+    "reason": "Entry ij of the transpose is the dot product of row j of A with column i of B, also entry ij of the reversed transposed product."
+  },
+  "g10-ch3-matrix-ops-scale": {
+    "sha256": "54570d179fb004c8ac7ab2de375d2efac05cd33dedd8377e0ff04e0aa51a7d62"
+  },
+  "g10-ch4-similarity-vs-congruence-r1": {
+    "sha256": "6914b1ffafc939f2adee463f5ddb21c92d29a0a8ba0c03e2da0fa5f9deb5f8a0"
+  },
+  "g10-ch4-similarity-criteria-r1": {
+    "sha256": "121a94189b7051118e97533e5f2ae18b6ae66748cc7e228d0864200629d4fb73",
+    "reason": "AA fixes the third angle. Scaling one triangle to match a corresponding side reduces the included-angle or three-side criteria to congruence."
+  },
+  "g10-ch4-similarity-results-r1": {
+    "sha256": "772616201b92fd9782bc043d95cc3eda6003837e12fed8371c28df4443465efc",
+    "reason": "Every corresponding length scales by k. This multiplies perimeter by k, and both base and height by k so area by k²."
+  },
+  "g10-ch4-similar-construction-r1": {
+    "sha256": "9406b3195d7826df4341984106e315dea50429f62a91b34b9b60cbf3b1260a42",
+    "reason": "Parallel lines give similar triangles with scale m/n for positive integers. A factor below one shortens the base and a factor above one extends it."
+  },
+  "g10-ch4-bpt-thales-r1": {
+    "sha256": "40a045b620c4e454c732ffeb9f57d3aca479bf6bffb177b01a3adbbab2953145"
+  },
+  "g10-ch4-converse-bpt-r1": {
+    "sha256": "89b6e05a5c40348fb53f2e454dd449043726d17d7438471c5b3ce17098370356"
+  },
+  "g10-ch4-angle-bisector-r1": {
+    "sha256": "843f48c9796218b2fa57af3dfa7a9722d3c97267a114371c3a7027af3978b39c"
+  },
+  "g10-ch4-converse-abt-r1": {
+    "sha256": "a10f25563aa6da6dae3495510656e1a6e0acdae4ac3bf7b9e4f870c7c145e43a"
+  },
+  "g10-ch4-triangle-construction-r1": {
+    "sha256": "113b240a59d868f68719e3f91c16722637ac16b6367849af0575b33ca3fd97ab",
+    "reason": "The intercepted arc measures twice the vertex angle. At 40°, 90° and 120° the locus is respectively a major arc, semicircle and minor arc. The separate regression verifies all 1,547 control states."
+  },
+  "g10-ch4-pythagoras-r1": {
+    "sha256": "5b003ddaecb7660e99ef0f522a49358eb7a8cb5a0411783c72e0de4660a74b2c"
+  },
+  "g10-ch4-circles-tangents-r1": {
+    "sha256": "9fe3ca74bef9080e368277d0fad072d87aea1f7d97f061d7ca1b68126910060e"
+  },
+  "g10-ch4-circles-tangents-radius": {
+    "sha256": "6d97521dc125c7f12ea92f9cd2fc252f330837e38ec965bb43d309b99e90b488",
+    "reason": "At external P the radius to the contact point is perpendicular to PT. Pythagoras and the nonnegative length give the root."
+  },
+  "g10-ch4-concurrency-r1": {
+    "sha256": "5e8603c5ccddc73089d70d57ec1106f998c9e8ae5b0c887117bcefa081ec6588",
+    "reason": "For interior side divisions, area ratios telescope to one for concurrent cevians. Conversely two determine the third division uniquely. With collinear points directed distances to the transversal telescope with one minus sign, giving Menelaus."
+  },
+  "g10-ch5-distance-midpoint-centroid-r1": {
+    "sha256": "91b3d7041c2960e15df910b188052afd9db358e4a619abd85d1de3c85848b388",
+    "reason": "Distances follow from squared displacement. Midpoints average endpoints. The common point two thirds down all medians is the arithmetic mean of the vertices."
+  },
+  "g10-ch5-area-triangle-r1": {
+    "sha256": "33a01028e344afeba50ebcbdb7d02a6bb76b4a6409e5bbe9e03f622b5dc4bac7",
+    "reason": "Expand the determinant of vectors AB and AC, take absolute value and divide by two. Collecting forward and backward products gives both expressions."
+  },
+  "g10-ch5-collinearity-r1": {
+    "sha256": "8032acddeddd5199c675093be9c895d3a53f9628deba1c239e06fb190ce85b3c",
+    "reason": "The triangle determinant vanishes exactly when forward and backward cyclic sums agree. A zero determinant means dependence of the displacement vectors."
+  },
+  "g10-ch5-area-quadrilateral-r1": {
+    "sha256": "d93daab15b84ab8aacb125ccc856a857d7ae3be52960bb5311db1799b902b9aa",
+    "reason": "Summing oriented determinants along a simple boundary cancels the diagonal. Taking absolute value after summing handles either travel direction."
+  },
+  "g10-ch5-inclination-slope-r1": {
+    "sha256": "53773bf03e8251ebfac43a24ebdb916419cb717b59d1d0570b0e6dae29b6d5a5",
+    "reason": "For nonvertical lines rise over run equals the tangent of inclination. Distinct points with zero run give no finite slope."
+  },
+  "g10-ch5-parallel-perpendicular-slopes-r1": {
+    "sha256": "d7f2eac5bff093b43da65fe17736932d44fb9d5789f8c16d99daaa9aa10095a4",
+    "reason": "Equal finite slopes give a common direction. Direction vectors (1,m₁) and (1,m₂) have zero dot product precisely for product −1. Treat verticals separately."
+  },
+  "g10-ch5-axes-and-parallel-lines-r1": {
+    "sha256": "6e0a659ccfa4f3520ce703a218a641f1c8d8ab946863eb6a0766bfdc8a843ca8",
+    "reason": "Horizontal motion keeps y fixed and vertical motion keeps x fixed. Substituting zero gives the corresponding axes."
+  },
+  "g10-ch5-slope-intercept-form-r1": {
+    "sha256": "a8595044302c06acaf3c3b16135eddb78c33dc3173042dc2acd126b928310fa6",
+    "reason": "The graph goes through (0,c) and increasing x by one increases y by m."
+  },
+  "g10-ch5-point-slope-and-two-point-r1": {
+    "sha256": "8d05797ad27428059b03c2cf6dba9d06c1246dde57b9730b4192f56140f2df79",
+    "reason": "Use the displacement from the first point. Divide by coordinate differences only if neither is zero."
+  },
+  "g10-ch5-point-slope-and-two-point-two-points": {
+    "sha256": "fdbdbd8449576e9d83e48435ee2d3f1d8986ba774964460c9a2ee70b1e6fe6ad",
+    "reason": "The cross product of the two displacement vectors vanishes precisely on the line through the distinct given points. Vertical lines are included."
+  },
+  "g10-ch5-intercept-form-r1": {
+    "sha256": "f4e305354b73bbac15116ce35f95da49191fc301b192c3850adac7b6761a2472",
+    "reason": "The equation is linear and contains (a,0) and (0,b). Both intercepts must be nonzero."
+  },
+  "g10-ch5-general-form-r1": {
+    "sha256": "d6c538b5dcefb3781ebd1157d20a68be6998f3b27ad3325e3b483c6202c0a257",
+    "reason": "Solving for y with b nonzero gives the slope and constant term directly."
+  },
+  "g10-ch5-general-form-r2": {
+    "sha256": "a537c782ad8e92aeefeff62d56f93c66ff70c7716466251e174855f7e9e55fc9"
+  },
+  "g10-ch5-parallel-perpendicular-general-r1": {
+    "sha256": "72be159e7a53abc4bad1ff53dcbd15f51c10f531a21d656b5ca3fd2ef3943fdc",
+    "reason": "The original normal is (a,b)≠(0,0). Its dot product with (b,−a) vanishes. Vary the constant for each family, excluding coincidence when parallel lines must be distinct."
+  },
+  "g10-ch6-trig-ratios-r1": {
+    "sha256": "e8a72a5aaf86049758b2053e08670f3e752de64a818903f7a187e625532d76a3"
+  },
+  "g10-ch6-quotient-reciprocal-r1": {
+    "sha256": "e0d05e3e00e176d56834bca12286aef7c940cdb23aaa985e6f7ccf9b7607be2f"
+  },
+  "g10-ch6-complementary-angles-r1": {
+    "sha256": "6cf7f227296d7aa063dc209c247a9fcb51539f2555f524aee722fc56e44df128"
+  },
+  "g10-ch6-standard-angles-r1": {
+    "sha256": "3324783077ee897f10d3ff5d5ddaa886534bab3d3ec5523f700f5f07ef993e6a"
+  },
+  "g10-ch6-identity-sin-cos-r1": {
+    "sha256": "ff9c35d0b5cee1876c8887a491f4c51b5fc38aa5e53ca68f1119e0621737bd39"
+  },
+  "g10-ch6-identity-sec-cosec-r1": {
+    "sha256": "cfbb50ce29bc5aa62847b0d8a524c5f2f062c5c697746868ca37799a821c5044"
+  },
+  "g10-ch6-proving-identities-r1": {
+    "sha256": "1c5ae768fd972c7c14b93e419d92b234ee3f2da965ff1a9ea88fae097e046238",
+    "reason": "For nonzero cosine the conjugate factor is nonzero. Multiply through and use the Pythagorean identity before dividing by cosine."
+  },
+  "g10-ch6-angle-elevation-r1": {
+    "sha256": "e3f34e946c34ecec976f3331889ddb2b1c7b07ab9ce84877528107cff7b664c7",
+    "reason": "The vertical difference above eye level is H−e. For positive horizontal distance divide this by d."
+  },
+  "g10-ch6-angle-depression-r1": {
+    "sha256": "12b5225e4bbe5a67efa7c9d5ae50be9d2205803e4b358d07166646e1a5384c7b",
+    "reason": "The sight line cuts parallel horizontals. Alternate interior angles agree and the tangent is rise divided by run."
+  },
+  "g10-ch6-combined-elevation-depression-r1": {
+    "sha256": "bb21e008b8126f47049fad3bfafc675eb2d9c49073807d38eb055114a364df18",
+    "reason": "For positive depression the run is h divided by its tangent. Add the rise from the observer to the observer height, assuming a common vertical target."
+  },
+  "g10-ch7-solids-and-units-r1": {
+    "sha256": "1e810bc4d0b8edf5e4be8c08afaa1fc713fe7054eed65d47e366185dd28b9407",
+    "reason": "Cube the metre-to-centimetre factor and use one litre per thousand cubic centimetres. The rational value for pi is approximate."
+  },
+  "g10-ch7-solids-and-units-box": {
+    "sha256": "26173e7e93ac0a1fadaececa97b416c30e3ad98ff71e06da86cebf0b2b7c3074"
+  },
+  "g10-ch7-cylinder-surface-area-r1": {
+    "sha256": "26be424efbbb5fcf011b3ed7bf13b009f3e93f29e810becd403fa33c9acdc58d",
+    "reason": "Unrolling each cylindrical wall gives circumference times height. Add two circular ends for a solid or two annuli for a hollow tube."
+  },
+  "g10-ch7-cone-slant-surface-r1": {
+    "sha256": "5ee5754498cad874e74c1174163698ec9a4435ebb8333b6d7cb2835cccbdd3e9",
+    "reason": "Pythagoras gives slant length for a right circular cone. Its sector has radius l and arc length 2πr. Add the base for total area."
+  },
+  "g10-ch7-sphere-hemisphere-surface-r1": {
+    "sha256": "37fba0849a2c0eb89300a1ed9e3e1451472876d3e4b6085a7fdd7b468dfaaa28",
+    "reason": "The sphere has the wrapping cylinder’s lateral area. Halve it for a hemisphere. For a hollow hemisphere add both curved areas and one annular rim."
+  },
+  "g10-ch7-sphere-hemisphere-surface-shell": {
+    "sha256": "045a46b2e63ba31967fb387f02675aa5b3c76e926a1cc75a39d8defa410aa22e"
+  },
+  "g10-ch7-frustum-surface-volume-r1": {
+    "sha256": "4261927ede141a124ee19b88d3b2e1cb57dec5397dedcca11a67ef81bb9bef0e"
+  },
+  "g10-ch7-volumes-cylinder-cone-r1": {
+    "sha256": "1d67e31a59fb470d53da8cef3cf15bacea26a17f982a7dd2a16b2f0a209e732b",
+    "reason": "Multiply circular or annular area by height for cylinders. For a cone the squared linear cross-section scale averages to one third."
+  },
+  "g10-ch7-volumes-sphere-hemisphere-r1": {
+    "sha256": "28f489ce29d49c37a26eef0e88702d61bd8747dab4184e23a796753bef226b72",
+    "reason": "Integrating circular slices of area π(r²−x²) from −r to r gives the sphere formula. Halve by symmetry and subtract the inner volume as needed."
+  },
+  "g10-ch7-combined-solids-r1": {
+    "sha256": "3365210d0fb9a502005182cfa7936a374bc55162f18d32d15dc296530756ec46",
+    "reason": "Joined pieces must have disjoint interiors. Count only exposed faces. For a fully contained cavity subtract the removed volume."
+  },
+  "g10-ch7-conversion-volume-conservation-r1": {
+    "sha256": "029e0a0312e4363d4f77ec91cb245bad09555c6b6e53534204e5b309faaa8ee5",
+    "reason": "Assume no loss or density change in recasting. A full circular pipe with uniform mean speed moves a cylinder of length vt in time t."
+  },
+  "g10-ch8-mean-r1": {
+    "sha256": "036b054e5b5453f7cadd67b45e35efa4abec2880072adfd4ff17d9fe750a9361",
+    "reason": "Replicating each observation according to its frequency gives total count N and the same mean as the ungrouped list. Use nonempty data."
+  },
+  "g10-ch8-range-r1": {
+    "sha256": "fea8006676c363e3288c42a8ae71a62331d400160984de58ed8c3ce76db293dc",
+    "reason": "Extreme observations give the range. Normalization by their sum requires the sum to be nonzero."
+  },
+  "g10-ch8-deviations-r1": {
+    "sha256": "bf27b058ec5d326f30b8a828e73aaadd49b11e43ab202997bd9009704bc2cb28",
+    "reason": "Subtracting n copies of the mean from the sum gives zero. Every real squared deviation is nonnegative."
+  },
+  "g10-ch8-variance-r1": {
+    "sha256": "d50cac44dcf51347b644eede7a9d5931586992cd60ae9b74bf5637f884337933",
+    "reason": "Expanding the square and substituting the population mean eliminates the mixed term and gives the second moment minus the squared mean."
+  },
+  "g10-ch8-standard-deviation-r1": {
+    "sha256": "76bbc33013af3a0c16d6a2c1e7d2c2b89d31a23504ff2736cba102fa6ac00011",
+    "reason": "Translation cancels in deviations and scaling multiplies squared deviations by a². The nonnegative square root gives absolute scale."
+  },
+  "g10-ch8-standard-deviation-initial": {
+    "sha256": "99bdabff8958266dfe3496e364fa4116f32dee5c6c7226d56278694d26be9719"
+  },
+  "g10-ch8-ungrouped-methods-r1": {
+    "sha256": "bc02f7bfa6967c8b6a0c8694a23a7220b61ed486f7baa5c658535faf5f19e5d9",
+    "reason": "The step deviation is a translation followed by division by positive c. Recover standard deviation by multiplying the transformed population standard deviation by c."
+  },
+  "g10-ch8-grouped-data-r1": {
+    "sha256": "7f280b6d4affd72074cb1faa18509e26e659dee0fbf7c8e1fbc1e99e626235bf",
+    "reason": "Repeat each step deviation according to frequency and use positive total N and positive step c. Class midpoints give a grouped approximation for raw intervals."
+  },
+  "g10-ch8-coefficient-of-variation-r1": {
+    "sha256": "9a1de25ea1fc2b6a44de32aca10fe6b7b9a31fcd42a33fb946e3c04ea20e5b13",
+    "reason": "For positive mean the standard deviation divided by the mean is dimensionless. Multiply by one hundred to express as a percentage."
+  },
+  "g10-ch8-sample-space-r1": {
+    "sha256": "d12cd2e849483bcb884a1a9872a47afc886097b71ca2cc27ac544702ce9609ec",
+    "reason": "An elementary outcome is one member of the sample space. Events are subsets."
+  },
+  "g10-ch8-tree-diagrams-r1": {
+    "sha256": "6d61339eea86ac0c0c7f22b6a20ffba744b5305634f784157b107a8a65b6ad3c",
+    "reason": "Two ordered binary choices give four pairs. The mixed sequences differ in order."
+  },
+  "g10-ch8-event-types-r1": {
+    "sha256": "f28c8afd083497b0ad7d6e23d0031ec695f737e74177628d02f84ebe4202c512",
+    "reason": "Mutual exclusion excludes every common outcome and is equivalent to empty intersection."
+  },
+  "g10-ch8-event-types-r2": {
+    "sha256": "f7617cab7fc63e7dfd9a7781c0fa516baa122cd05a8413cf08182ef510ac9573",
+    "reason": "Coverage of S means each outcome lies in at least one event. Combining this with disjointness yields complementary events."
+  },
+  "g10-ch8-probability-r1": {
+    "sha256": "2e5c842d1533efa65361a7bfd225ade7b36ba331ad2e4193c4a3f7dcc31be54d",
+    "reason": "For a nonempty finite uniform space each elementary outcome has mass 1/n(S). The event and its complement partition total probability one."
+  },
+  "g10-ch8-probability-bounds": {
+    "sha256": "7f5003817b7d2e3ff6231a31ef081211a33629ac1ba62d592e6e2e03ba2dae01"
+  },
+  "g10-ch8-event-algebra-r1": {
+    "sha256": "162895363b727d69a13ec45a9f2deb5bdc9aa2577290c0055728dda2c7056967",
+    "reason": "Split each event into the intersection and its disjoint remainder. Subtract the common probability once from each."
+  },
+  "g10-ch8-addition-two-r1": {
+    "sha256": "d619f2284b9ef3b3e71413e239d930b6dd52a98c69f53f2369b444085ac281bf"
+  },
+  "g10-ch8-addition-three-r1": {
+    "sha256": "f31714c0ba067feecb339007690935c9ffa96a3c441ff563ed7c407d6a379484",
+    "reason": "An outcome in one, two or three events has combined indicator weight 1, 2−1 or 3−3+1. Taking expectations gives the formula."
+  },
+  "lab-0-r1": {
+    "sha256": "57caa88367d8a9ca9068967f0eb3909c1c8782a9874703c400e97cb6196438c4",
+    "reason": "Cofactor expansion along the first row gives the main diagonal product minus the other diagonal product."
+  },
+  "lab-0-r2": {
+    "sha256": "17d6271ba9c0d40a42ca2c556eec62c949dc848b2bd9287897c4054d3f74f529"
+  },
+  "lab-0-matrix": {
+    "sha256": "b7ef0fe648e267fa75d2525a61883755df1fd8a5cd7b72f45dfaf194cc043b1f",
+    "reason": "The first subscript selects one of m rows and the second one of n columns. The array contains mn positions."
+  },
+  "lab-1-r1": {
+    "sha256": "3ced5a79b31a35c86623b35fb9856dc0c88b00119950d0d501f734d7c1814a50"
+  },
+  "lab-1-r2": {
+    "sha256": "17ce062cceaf0387e05ffbb87686d256067d535a75a803f3890c652498306d3b"
+  },
+  "lab-1-adjugate": {
+    "sha256": "4652a50f99abacac746abdad5ec9b5fda3c80691b2232687d3d6fd011161517c"
+  },
+  "lab-2-r1": {
+    "sha256": "6015b8d1379410c8963c6102729c36b65a70e34760d16aa47cc22f91f9390a37",
+    "reason": "Multiply the proposed inverse on each side of AB. Adjacent inverse factors cancel. The two matrix units E12 and E21 show that products need not commute."
+  },
+  "lab-3-r1": {
+    "sha256": "3a9a9c7e599a2c0e592350799637e85cfa9fddc63c347e64c1d3f2f551c5a13f",
+    "reason": "The columns are the rotated coordinate unit vectors. Cosine is even and sine odd, so reversing the angle gives the transpose."
+  },
+  "lab-4-r1": {
+    "sha256": "022ec35bf7c022505564f28ba361a67e577a86450425aebf5c27918d461056f7",
+    "reason": "Right multiplication by the inverse cancels the right key by associativity. Letter pairs must retain row orientation and the key must be invertible in the chosen arithmetic."
+  },
+  "lab-5-r1": {
+    "sha256": "29006011a5e28e7fc7671a63ffe6d08db1936b792f0e9a034941cce2f92da4d3",
+    "reason": "Swapping twice, multiplying by the reciprocal, or subtracting the same multiple undoes each elementary operation. Row addition needs distinct rows."
+  },
+  "lab-6-r1": {
+    "sha256": "c7ff1952029a36fdd3724979f5b431906408d6279a453363574b7808cc1a1479"
+  },
+  "lab-7-r1": {
+    "sha256": "a2d0ccfaf5de1955e34d7f31b51599f79acf0e35bd868b972e6892c681168a31"
+  },
+  "lab-7-r2": {
+    "sha256": "3c2ac3d28541a6b611c15855668399c5a7cb9013ad2e91b380356c1e1725a40f",
+    "reason": "Substitute B as a linear combination of the columns in the replaced determinant. All terms with repeated columns vanish, leaving xᵢ times the nonzero determinant."
+  },
+  "lab-7-homogeneous-system": {
+    "sha256": "7210c6435ac45e07f27bfde674e05565ed0ac5810d71fbe1bca229eccba69131",
+    "reason": "Rank plus nullity equals the number of columns. A nonzero homogeneous solution exists exactly when the nullity is positive."
+  },
+  "lab-8-r1": {
+    "sha256": "1c95ec62fafd79eef5a9ada94cc373386faf3669be91b584c1278a4152b71d09",
+    "reason": "For the displayed reduced row, λ≠5 gives one value of z. For λ=5 there is a contradiction unless μ=9, when z is free given the first two pivots. Verify row reduction against the original exercise separately."
+  },
+  "lab-9-r1": {
+    "sha256": "6e611eeaa6209d3ec40e1f2db2f75607bc5b1f5c601f7a12d81f12ffc6a5495d",
+    "reason": "For a square matrix the cofactor expansion gives A adj(A)=det(A)I in both product orders. Division requires nonzero determinant."
+  },
+  "g12-ch1-determinant-area-r1": {
+    "sha256": "8e9f36185415d60e3571bda3f9b4b85c695c6d35a1c42f786e1fedc309a314cc",
+    "reason": "This triangular example sends the two standard basis vectors to (a,0) and (1/2,2). The image collapses to a line at a=0."
+  },
+  "g12-ch1-determinant-area-r2": {
+    "sha256": "a3720c8adb3b95601a4cc8be4c4c445a63150dc573bbdcc9566efd55033b10e8",
+    "reason": "The triangular determinant is the product of the diagonal entries. Taking its magnitude gives the image area of the unit square even if orientation reverses."
+  },
+  "complex-lab-0-r1": {
+    "sha256": "8e3de87f892421cfa7e90c359a8e9a5178b4102b87e2240c565927f0333725d2",
+    "reason": "Start with the defining square of i and multiply by i twice for the next powers."
+  },
+  "g12-ch2-non-real-quadratics-r1": {
+    "sha256": "85c4bedb4e4c581e25b403a92fcab5556b40018d01e32b1b8bc8ad89cd4a0566",
+    "reason": "Add b²/4 to both sides after moving the constant to complete a perfect square."
+  },
+  "complex-lab-1-r1": {
+    "sha256": "2443f616e92978df96c61a46c6e47a3c4f8333720104d0692c7c6819efeeb128"
+  },
+  "complex-lab-1-r2": {
+    "sha256": "8a859c984365b2cf98688caffcae18c53a22d2f00d51f86f6b7c07a3b3f7d72d",
+    "reason": "Combine corresponding real and imaginary parts. For subtraction the minus sign affects both components."
+  },
+  "complex-lab-2-r1": {
+    "sha256": "dbc24cf7c0c8fd13a8d986460b7bcce43aaad1dba190748e571bd034e037263a",
+    "reason": "Expand the four products and use i²=−1 on the last term."
+  },
+  "complex-lab-3-r1": {
+    "sha256": "07b7ebfc237eb2922a570a80b0c6868cd3f44f95d625112f57189c85b8cac946"
+  },
+  "complex-lab-3-r2": {
+    "sha256": "982cc9b1ec5225348def3c5723901342f172a8e652186b586cf80297b3b1cfcc",
+    "reason": "Conjugation changes the sign of the imaginary part. Multiplication cancels both mixed terms."
+  },
+  "complex-lab-3-r3": {
+    "sha256": "be994615852732a1373689432527769d422d1971aefe2ac0ac9262e9423c4f30",
+    "reason": "For z nonzero multiply by its conjugate in numerator and denominator. The denominator becomes the strictly positive squared modulus."
+  },
+  "complex-lab-4-r1": {
+    "sha256": "6c3b1299b59296c0d5038151b95093e01a927a00b7bf227d19bb52d4f953c4d2"
+  },
+  "complex-lab-4-r2": {
+    "sha256": "b31c19cc3405621582e70b512b33a7b16322d9898d46b39607df0957a6b1cb1b",
+    "reason": "For the upper bound expand the squared modulus and bound the real cross term by the product of moduli. Apply that bound to z=(z+w)−w and interchange z and w for the lower bound."
+  },
+  "g12-ch2-square-roots-r1": {
+    "sha256": "742ac8527bf06bbaefabc8dffda39d471650829b6825c22b080af18890cc0a85",
+    "reason": "Expand the square using i²=−1. Compare real parts."
+  },
+  "g12-ch2-square-roots-r2": {
+    "sha256": "80cb861948ff9097bd7f63be86703a6955c02ff7c84f3d7588c853ea856dd41c",
+    "reason": "The imaginary coefficient of the square is twice the product. The modulus of the square equals the squared modulus of the root."
+  },
+  "complex-lab-5-r1": {
+    "sha256": "c476a1a595eb7fa730c67f4fc74cac08659e0ca41479cbc56166f0f20a659beb",
+    "reason": "Subtract real and imaginary coordinates separately and take the sum of their squared differences."
+  },
+  "complex-lab-5-r2": {
+    "sha256": "3e9ed84a48769ed668ee8a2b96c53c960da030d4a3784567a494963aaa389666"
+  },
+  "complex-lab-6-r1": {
+    "sha256": "52ba3e58e257ae8bac5de4a5f942b3d711a79842bfc9642e0486d1fbb27f477f"
+  },
+  "complex-lab-6-r2": {
+    "sha256": "9e3240ee9e089669b47c270c0d8958bf816770f01033cb407c847ec3be3c1286"
+  },
+  "complex-lab-7-r1": {
+    "sha256": "0eceadc1ad758d32c6d62c1f3e9f672cfab747c5bcc0632be5ad1d9b521a4ab3",
+    "reason": "The even and odd terms of the complex exponential series yield cosine and i times sine respectively for a real angle in radians."
+  },
+  "complex-lab-7-r2": {
+    "sha256": "ac2cd643f0098c846f7e88e8937101deec67833c93423d9b9d2e702b6e9c8bc8",
+    "reason": "Multiply the polar factors and use the sine and cosine addition identities. Arguments are defined for nonzero factors modulo a full turn."
+  },
+  "complex-lab-7-r3": {
+    "sha256": "1474e8325ca50c593a2788a4ce5b71e8fe273cb28977f87fd5494d5234bce7af",
+    "reason": "For nonzero denominator multiply by the conjugate phase and divide the radii. The phase difference may require principal-value adjustment."
+  },
+  "g12-ch2-complex-rotation-r1": {
+    "sha256": "c5f19918f92037022c26d0be646c9d0999efc6b2ce47b1f36c6cb8adb8b332ad",
+    "reason": "Multiplying both terms by i gives ix+i²y. Replacing i² by −1 gives real part −y."
+  },
+  "g12-ch2-complex-rotation-r2": {
+    "sha256": "ae780b0ea2fd4a927b6fc43d0f1ac25fe494b10ac932f9223b86fa50693f2e38",
+    "reason": "The basis vectors map to (0,1) and (−1,0), respectively. This is a positive quarter turn."
+  },
+  "complex-lab-8-r1": {
+    "sha256": "2283bee0454d8d8fed48a8c3018c1dc6360e28ff6d4c48092aea369511cbdc91"
+  },
+  "complex-lab-8-r2": {
+    "sha256": "c15e4204377480f49c89c36c838bd8a2330a83198092aa37ec8b82e31cfaf937"
+  },
+  "complex-lab-8-r3": {
+    "sha256": "f8699c905d29359018fb2c63c4e16fbf125c08b880b52f187327fed3334a0367"
+  },
+  "complex-lab-8-unity": {
+    "sha256": "2aef5940720d41d0ff5d93aecd0fe51b9a0d2167de7777c41ac48d16a81a9a56"
+  },
+  "g12-ch3-polynomial-roots-r1": {
+    "sha256": "622d2de4d374f32d0740e2754ee48f0121af809d2e0ce03520aaf7e12b0ff5d0",
+    "reason": "A linear divisor leaves the constant P(r) by substitution. Zero remainder is equivalent to divisibility."
+  },
+  "g12-ch3-polynomial-roots-r2": {
+    "sha256": "2809bd220dda90d889b4cbe024472d767936a6b72ca9dfa822ed586bd8edc012",
+    "reason": "For a nonzero polynomial remove all possible factors x−r. The remaining polynomial is nonzero at r. A root has multiplicity at least one."
+  },
+  "g12-ch3-vieta-transformations-r1": {
+    "sha256": "8d52ab0353226e9039b3c2ea8addf4e00078bfa7b3a30973553b93aa85c2597a",
+    "reason": "The leading coefficient is a and the factors supply both roots over the complex numbers, counted with multiplicity."
+  },
+  "g12-ch3-vieta-transformations-r2": {
+    "sha256": "4ff43e26301048c2b54bbc741b8b612036559aeddb10ea7ee48162da10411f64",
+    "reason": "Comparing the linear and constant terms of the factored quadratic with its expanded form gives the sum and product."
+  },
+  "g12-ch3-vieta-transformations-r3": {
+    "sha256": "3036c80edf4a1b1ee2ed79e3f60fd7cdfa0c0ed5d3615ab408f2efc7a39bed86",
+    "reason": "A nonzero coefficient of the third power makes the displayed polynomial cubic."
+  },
+  "g12-ch3-vieta-transformations-r4": {
+    "sha256": "937f9c56e34cb53a03cf8456ca1b175ba0186717ea9d4ee48e3edc1b4849a9ac",
+    "reason": "Expanding the three root factors gives the alternating elementary symmetric coefficients after division by the leading coefficient."
+  },
+  "g12-ch3-conjugate-roots-r1": {
+    "sha256": "07f20ab0c6a8aa3bc1818c04b1814197465c302c143fbc8144269b54eef69a3e"
+  },
+  "g12-ch3-conjugate-roots-r2": {
+    "sha256": "f76934751d726325f03c775220d01dcbe84c43ce062d9d7b042e6effb0e24372",
+    "reason": "Treat the two conjugate factors as a difference of squares. Subtraction of (iv)² produces a positive v² term."
+  },
+  "g12-ch3-polynomial-intersections-r1": {
+    "sha256": "2de473555fe752b41011fb9509440fd21e8b80328ec26706032fd94e67ed6a10",
+    "reason": "The first equation is the squared distance condition for a circle centred at the origin with positive radius. The second is a nonvertical line."
+  },
+  "g12-ch3-polynomial-intersections-r2": {
+    "sha256": "64f47baa28377a60c05e0df7c60baaa75e40bd459b9d6e6b25fcd67f7962da96",
+    "reason": "Substitution of mx+b for y gives coefficients 1+m², 2mb and b²−R² in descending powers."
+  },
+  "g12-ch3-higher-degree-equations-r1": {
+    "sha256": "6ff193a6c8e527519f37124703d592ef2759e0fda6a0348012da48730d5a50dc",
+    "reason": "At one every power is one. At minus one powers alternate by the parity of the degree, including gaps."
+  },
+  "g12-ch3-higher-degree-equations-r2": {
+    "sha256": "cfff67433b6c9368730af9362fd16a1e84973e19cd27affd5b26017da3a5755d",
+    "reason": "Replace x² by u and x⁴ by u². When recovering real x discard negative u and count zero only once for distinct values."
+  },
+  "g12-ch3-transform-roots-r1": {
+    "sha256": "397922b866f32b71832eac65c17a2788f2468786222ba28585b8f2f573f27e72",
+    "reason": "A nonzero scale makes this affine transformation invertible."
+  },
+  "g12-ch3-transform-roots-r2": {
+    "sha256": "3d834d8e180b79bccb9eba0442c1caee88353987ba19074e3c1202362238f6d6",
+    "reason": "Invert the preceding transformation and substitute for x. No roots are lost when the scale is nonzero."
+  },
+  "g12-ch3-transform-roots-r3": {
+    "sha256": "788b69fd843f046b56658c66345ed166b55fafca5046d34ca923a5779299b818",
+    "reason": "Substitute x=1/y and clear the denominator by multiplying by the nth power for degree n. A zero original root has no reciprocal."
+  },
+  "g12-ch3-reciprocal-equations-r1": {
+    "sha256": "13e1832a3ba25df8b3f439fe79c8560d283ad70e38228e3690c64a0a47e2075c"
+  },
+  "g12-ch3-reciprocal-equations-r2": {
+    "sha256": "1f63b01e901d9fe87b4c35dc1b1329b3049e585a4350b4fbeb71aa398ebcd82f"
+  },
+  "g12-ch3-reciprocal-equations-r3": {
+    "sha256": "8e7613308dd706792573015ef33df107ab682e74206122878a14b2f2dc7bcd9d",
+    "reason": "For t=x+1/x multiply by nonzero x and bring the terms to one side. The resulting quadratic cannot have zero as a root."
+  },
+  "g12-ch3-nonpolynomial-equations-r1": {
+    "sha256": "5ef8aec0b2539db4c6a7f339f09a9a2a79ad99118224915aa20a9d8c6f4fae54",
+    "reason": "A principal real square root is nonnegative. If A=B² and B≥0, the square root is |B|=B, proving the converse and excluding extraneous roots."
+  },
+  "g12-ch3-descartes-signs-r1": {
+    "sha256": "67f46e8ab3c93fa11e40f296830a63c17440e44cc9a96c07b1fb65640ef8c96b"
+  },
+  "g12-ch3-descartes-signs-r2": {
+    "sha256": "f990b9e4b34a20b6941b746ad436cfab123a9da442873933b15cb2da040b375e",
+    "reason": "A negative real root corresponds to a positive root of P(−x) with unchanged multiplicity. Apply Descartes’ sign rule there with zero coefficients omitted."
+  },
+  "g12-ch4-principal-inverse-branches-r1": {
+    "sha256": "9fb22a925bfedbc3bcba32a78e581afa52e872150909f7ec80ec891e5426db6f"
+  },
+  "g12-ch4-principal-inverse-branches-r2": {
+    "sha256": "312e1198ed2eef0f0b83c726dcf95e22181cd00999ab0b474fe7908163b48ae2",
+    "reason": "On the principal interval the inverse sine is the unique angle with the specified sine. The real domain includes both endpoints."
+  },
+  "g12-ch4-principal-inverse-branches-r3": {
+    "sha256": "d965058a7fa50b4fcec4987786af929e3924c028d28ada0599507ebca7658a53",
+    "reason": "Negation preserves the inverse sine range and sine is odd, for inputs from −1 through 1."
+  },
+  "g12-ch4-inverse-cosine-r1": {
+    "sha256": "dc040988a239300e7437b436b88ca1321c11674cc5579132fa4f15175ae6d725"
+  },
+  "g12-ch4-inverse-cosine-r2": {
+    "sha256": "6f613d63d05a34443ca3699a96d034573d23c78aacdb1ec67bcf268e08f6c0ba",
+    "reason": "If the principal angle is t then π−t remains in the principal interval and has cosine −x. This requires |x|≤1."
+  },
+  "g12-ch4-inverse-cosine-r3": {
+    "sha256": "adcc1c8ce43ed8902edf4d427efdffdfc37fcec2db770530ee71df1704ee73dd",
+    "reason": "The unique angle with cosine zero between zero and pi is pi over two."
+  },
+  "g12-ch4-inverse-tangent-r1": {
+    "sha256": "7df89538a307ab5367f753c5c988572ec038c9d2fc2ab1ba3a3064a3f6b57e30"
+  },
+  "g12-ch4-inverse-tangent-r2": {
+    "sha256": "8b67ee10f853edd9d59aded40f5ae01c63fcc4cfa475a1203384e5647db73ef4",
+    "reason": "The open principal tangent interval is symmetric about zero. Negating an angle negates its tangent."
+  },
+  "g12-ch4-inverse-tangent-r3": {
+    "sha256": "a68d72f8465e5f193087ba17cac3071d0bc0db9a75e4c28b3cc739f30dc412c1",
+    "reason": "The tangent of pi over four is one and this angle belongs to the principal interval."
+  },
+  "g12-ch4-reciprocal-trig-inverses-r1": {
+    "sha256": "9e36b369870fc446b02e21a30ac3c6b859aff8e9ee2cd20181199460daca1e56",
+    "reason": "The reciprocal converts cosecant to sine. The magnitude restriction keeps the reciprocal inside the sine domain and away from zero."
+  },
+  "g12-ch4-reciprocal-trig-inverses-r2": {
+    "sha256": "b5b0ad0d29c3827988ca5b91df700da5fed4213551e88dabc8651681765e037f"
+  },
+  "g12-ch4-reciprocal-trig-inverses-r3": {
+    "sha256": "4b3584910cc4333abe12ea77fa20657ac1da0ae3f096ad7509f9fd497f958584",
+    "reason": "On the indicated principal secant branch take cosine equal to the reciprocal. The magnitude restriction allows both endpoints and excludes a zero input."
+  },
+  "g12-ch4-reciprocal-trig-inverses-r4": {
+    "sha256": "6e1c69c5f93bac6df0bf4d44fe56abd4e9cf4158eaacffa9279cee32997737cf"
+  },
+  "g12-ch4-reciprocal-trig-inverses-r5": {
+    "sha256": "0ba72e588402614fd834fc62da49781901a32f0991aeb9a392e63252c3a7075e"
+  },
+  "g12-ch4-reciprocal-trig-inverses-r6": {
+    "sha256": "05007afc248a660262516da593804acef4afe61377dcc880b730a1c31774255c",
+    "reason": "Subtract the principal arctangent from pi over two. The result lies strictly between zero and pi and has cotangent x."
+  },
+  "g12-ch4-angle-folding-r1": {
+    "sha256": "b56128e77fe5f3eb9030c0b58679c19d79b209057b03db84d9fbd6e770a9a166",
+    "reason": "Within the closed principal sine interval the sine function is one-to-one, so inversion recovers the original angle."
+  },
+  "g12-ch4-angle-folding-r2": {
+    "sha256": "366d13b2d6c9a32f9775c6eb0822ea141d725628a2b0b2be4d3a3d763b634bf6",
+    "reason": "Cosine decreases strictly on its closed principal interval, so inversion there recovers the original angle."
+  },
+  "g12-ch4-angle-folding-r3": {
+    "sha256": "2e49d3fd4a62cb99085507e0d0d52f8054a45202777fb0d76f89ed5d8f7a3778",
+    "reason": "Tangent increases strictly on the open principal interval. Both endpoints are excluded."
+  },
+  "g12-ch4-inverse-trig-identities-r1": {
+    "sha256": "fb9f8c5030f23edd3dc8e9ab081b895141704298c271d35f78dab5a10dc8833c"
+  },
+  "g12-ch4-inverse-trig-identities-r2": {
+    "sha256": "40cc0e1e8577ff03823231551c767cbf0e4b1db0337f421db1cc5b68ccaf9981"
+  },
+  "g12-ch4-inverse-trig-identities-r3": {
+    "sha256": "3f67954ac75b653493df330b47f61aac99a978f4af3c7206d47568ab000a48dc"
+  },
+  "g12-ch4-inverse-trig-identities-r4": {
+    "sha256": "410a2df4dac6dea1ae2f81c073e868de890050370872b4c734f42fa5e90653f2"
+  },
+  "g12-ch4-inverse-trig-identities-r5": {
+    "sha256": "d397764e661227e0f03126571e9851ae7884fc6a66fd94f1fb19896f2c41c787",
+    "reason": "Expand sine and cosine of the sum, then divide their ratio by the product of the two cosines. Require those cosines and the sum cosine to be nonzero."
+  },
+  "g12-ch5-circle-tangent-normal-r1": {
+    "sha256": "c6a27556f33e6fdf9546bfe562d94a8e544faaffa27b638680e1c22957d335c0"
+  },
+  "g12-ch5-circle-tangent-normal-r2": {
+    "sha256": "2452bba157409ff5773b0eb35d0e9c039995f4fe68ba6f5109631e61755cbde8",
+    "reason": "The tangent direction is perpendicular to the nonzero radius vector from (h,k) to the point of contact, giving zero dot product."
+  },
+  "g12-ch5-circle-tangent-normal-r3": {
+    "sha256": "1914e7475554766535e1249ae69de401ff8327b008c5324f18f2f77afc057138",
+    "reason": "The line has normal (m,−1). Divide its absolute constant term by the normal length and set equal to the positive radius. Both sides are nonnegative before squaring."
+  },
+  "g12-ch5-focus-and-directrix-r1": {
+    "sha256": "fb227f29211c4cea8dfeb4d2ecd0ca9bb9a51b5b84d1f35a07f5898bb761283b"
+  },
+  "g12-ch5-focus-and-directrix-r2": {
+    "sha256": "5079b86df44efda9db01131dc9d3009b3f7a5a3e6b565b8e8a478c7f27e05f38",
+    "reason": "Equate distance to focus (a,0) and distance to directrix x=−a, then expand and cancel to obtain the right-opening parabola."
+  },
+  "g12-ch5-ellipse-hyperbola-parameters-r1": {
+    "sha256": "1354e294c4684da45265378e593ef6eef1c8136e60b66809b21adf5c725632b6",
+    "reason": "For horizontal major axis and positive semiaxes a≥b, the focus-to-minor-vertex distance is a, so c²+b²=a²."
+  },
+  "g12-ch5-ellipse-hyperbola-parameters-r2": {
+    "sha256": "87869055b78b8ceb11fefb4e39d6b5d577cc0be513570f20519d40e0ea0eeed0",
+    "reason": "With foci at ±c on the horizontal axis, squaring the fixed distance difference 2a gives the transverse denominator a² and the second denominator c²−a²."
+  },
+  "g12-ch5-ellipse-hyperbola-parameters-r3": {
+    "sha256": "1d0ddabfe0e7b3963a7b4ac444f9477e1eee87202e7d5d3264d60a4fb81b40b9",
+    "reason": "At (at²,2at) substitute the parametric tangent to get a repeated intersection at x=at². For finite nonzero slope m=1/t the intercept is a/m. At t=0 the tangent is vertical."
+  },
+  "g12-ch5-ellipse-hyperbola-parameters-r4": {
+    "sha256": "a56a53acb7b9afef9a3707c59b68ef2fd771dc37d338431f561ee82fd61f59ee"
+  },
+  "g12-ch5-ellipse-hyperbola-parameters-r5": {
+    "sha256": "7b8ab5943915cdf46636466f1d244595bc22a6d60dafc862cd01cc01131034b4",
+    "reason": "Take the gradient of the quadratic form at the specified point and dot it with the displacement. Using the conic equation produces the displayed tangent, with the sign selected for that conic."
+  },
+  "g12-ch5-ellipse-hyperbola-parameters-r6": {
+    "sha256": "f550318b5dc62a1d34d7a60ef4e3c3c4b84383d62e59ec5ba5ffc5e1bed06419",
+    "reason": "Substitute the line into the ellipse and require zero discriminant. Dividing by positive factors gives the intercept condition."
+  },
+  "g12-ch5-ellipse-hyperbola-parameters-r7": {
+    "sha256": "c3d2fcd09bf779b40e333fceeeb90fce9613e9c9ce38efe8538d231d03e63334",
+    "reason": "The same substitution into the hyperbola yields the difference of squared terms. Strict inequality excludes the asymptotes which have no finite contact point."
+  },
+  "g12-ch5-ellipse-hyperbola-parameters-parametric": {
+    "sha256": "c49385348255e2023f675d2c96d4708dba3bafcbf2543196b26f21c564431190",
+    "reason": "Substitution yields the parabola identity, the circular sine-cosine identity and the secant-tangent identity. For the hyperbola require nonzero cosine."
+  },
+  "g12-ch6-vector-projection-r1": {
+    "sha256": "05ed36e879ecafe5292378d72f58da039ff5055e77247cefe9ddcc27b72eed64",
+    "reason": "For nonzero vectors the angle formula follows by expanding squared distance and comparing with the cosine rule. The angle of a zero vector is undefined."
+  },
+  "g12-ch6-vector-projection-r2": {
+    "sha256": "54325ec34d4abdc9ba96cdd2cf3d1af8ac2c79176f2c5b5841f025ae94dbf4c4",
+    "reason": "The proposed projection lies along v. Subtracting it from u gives a vector with zero dot product with v, which determines the coefficient uniquely."
+  },
+  "g12-ch6-vector-projection-vector": {
+    "sha256": "281fc49e69d9a3e2404edb5e3ebef525350c907dceeef444231d12295cd018aa",
+    "reason": "Add the vector from A to B to the position vector of A to obtain the position vector of B."
+  },
+  "g12-ch6-cross-and-triple-products-r1": {
+    "sha256": "04c767b93b7936f06a9b9f45b225681251c53a3506ba4b1edd41f8a114dc5990",
+    "reason": "The cross product norm is the parallelogram area, equal to base times perpendicular height. Use nonzero vectors when defining the angle."
+  },
+  "g12-ch6-cross-and-triple-products-r2": {
+    "sha256": "f02f4e5d06a7f1715f08df6aae9e0a73c49f0f931a3c5b8d477cd759afbb3eaf",
+    "reason": "The cross product gives the oriented base area vector. Taking the absolute scalar product with the third vector gives base area times unsigned height."
+  },
+  "g12-ch6-cross-and-triple-products-r3": {
+    "sha256": "4c07d928c2c10c80c941f33c66e54dc3f6c0a5c9e0242512876ee46ccab0ab82"
+  },
+  "g12-ch6-cross-and-triple-products-jacobi": {
+    "sha256": "a579001f61a1a43483969615d8342912b3584ef709fb99715e3096c8c0697760"
+  },
+  "g12-ch6-cross-and-triple-products-lagrange": {
+    "sha256": "fda64892d0592a31dce2bea67fba5be94ca32c728ecb82fb123f9641136e6179"
+  },
+  "g12-ch6-lines-planes-and-reflection-r1": {
+    "sha256": "ca2adf77c15a3f6094ee6d2bec79c9d6ef5ad130b068c37c2639c4f3597bf88e"
+  },
+  "g12-ch6-lines-planes-and-reflection-r2": {
+    "sha256": "b9e30e40bbc240941625c6dfe8ea4ebd8e444e8353ad4eef542bba56613a53c6"
+  },
+  "g12-ch6-lines-planes-and-reflection-r3": {
+    "sha256": "f853569f7bad3efdbe0d500a004dbdf23dee7b8e03ebd760e7bdf566a4a47aac",
+    "reason": "Substitute each nonzero axis intercept into the plane equation. The absolute normal component of the displacement to any plane point gives the distance formula."
+  },
+  "g12-ch6-lines-planes-and-reflection-r4": {
+    "sha256": "1441f8747bf7c931f92784b8a74e0da40000896f53c0e3fa2c8e116be54ce2c2",
+    "reason": "The acute line-plane angle is complementary to the acute angle with the normal. Absolute value removes direction choice for nonzero vectors."
+  },
+  "g12-ch6-lines-planes-and-reflection-r5": {
+    "sha256": "ee3c27adf5f966deb99aad3d16f5777f2679cff0d1668b7516d593d9a3990478"
+  },
+  "g12-ch6-lines-planes-and-reflection-r6": {
+    "sha256": "f71422db8092935748b94b12be61884f03502eb3ea4bb8a349e9486aba576b03"
+  },
+  "g12-ch7-secant-to-tangent-r1": {
+    "sha256": "4d50b5a16c58d17c09899d60dea5e3ee43483c4dc1b44b5dd6903b0d475104a5",
+    "reason": "The secant slope approaches the derivative when the finite two-sided limit exists at the interior point. Use h nonzero in the quotient."
+  },
+  "g12-ch7-secant-to-tangent-r2": {
+    "sha256": "4b6a4f9b398877a38ed17080fdef108fc3b9c53382d16ed2c593b60fb9ed6f88"
+  },
+  "g12-ch7-secant-to-tangent-r3": {
+    "sha256": "a5d13d4919b6456d65faf022840faacaf89824b85b2e258f76bbf5ebf009e14c",
+    "reason": "Add and subtract a mixed product in the difference quotient for the product rule. Composing first-order increments multiplies their linear coefficients for the chain rule."
+  },
+  "g12-ch7-secant-to-tangent-r4": {
+    "sha256": "e042359f9845c5a2adfc6fff56a1f19a5ee71ec38ad0b2eb0304b757c99d420a",
+    "reason": "Differentiate the identity (u/v)v=u and solve for the derivative. The denominator must stay nonzero near the point."
+  },
+  "g12-ch7-secant-to-tangent-r5": {
+    "sha256": "5c107b300afbc8086c1b044188aa1344ba871977be6fbcee9008e7dc6d071a23",
+    "reason": "For positive x write xⁿ=exp(n log x) and apply the chain rule."
+  },
+  "g12-ch7-secant-to-tangent-r6": {
+    "sha256": "a6c4c5d7969c1b099a9a822b775981d2edf0cdcc0a3ac741b0fbdc2f8f0dcf02",
+    "reason": "In radians expand the angle sums in the difference quotients and use sin(h)/h→1 and (cos(h)−1)/h→0."
+  },
+  "g12-ch7-secant-to-tangent-r7": {
+    "sha256": "4d3ce1731ff5a1399f03f351c6cdbc83a42733b15023c1e259c980ff2606bbad",
+    "reason": "The exponential has derivative itself. Differentiate exp(log x)=x for positive x to get the reciprocal derivative."
+  },
+  "g12-ch7-mean-value-theorem-r1": {
+    "sha256": "bafddb09e160fd46fc16260a430b30ea22ede35c2dd24ee48ec614d614b4851a"
+  },
+  "g12-ch7-mean-value-theorem-rolle": {
+    "sha256": "b0811f1c025038863d66dc2dbec9aea25f1525bb864f39a32368c81e1effbb23"
+  },
+  "g12-ch7-series-and-indeterminate-forms-r1": {
+    "sha256": "4a3f68393380d990adbfad318e270509db30b875158646e29c56213afcf8598d"
+  },
+  "g12-ch7-series-and-indeterminate-forms-r2": {
+    "sha256": "c9091af95a77c16b369644eab1449248a06c410d46becb4df301d18aa5f3c248",
+    "reason": "At zero the even Taylor terms of sine vanish. The fifth derivative is bounded near zero, giving the stated remainder through degree four."
+  },
+  "g12-ch7-series-and-indeterminate-forms-lhopital": {
+    "sha256": "a76244fbc4bd8e28de707dd036cbfcd1d6bfe0b5ab4b2b0871821375584314c2",
+    "reason": "Apply the mean value theorem for ratios in the stated indeterminate forms on a punctured interval. The denominator derivative cannot vanish there and its derivative ratio must have a limit."
+  },
+  "g12-ch7-extrema-and-curve-sketching-r1": {
+    "sha256": "1b9d7652ca86414339b1a91274694b10e7189ea916248c3fdee16dd7950b7d5c"
+  },
+  "g12-ch7-extrema-and-curve-sketching-r2": {
+    "sha256": "92af7df046af9d67c3f336d9db647066b33ff3a4ea691d1e7f1353afccc588d3",
+    "reason": "If f(x)−mx−c tends to zero, dividing the identity by x shows that the slope limit is m. A slope limit alone does not establish an asymptote."
+  },
+  "g12-ch7-extrema-and-curve-sketching-r3": {
+    "sha256": "ff87b4e429259fd7c187b5525b69e5805aafeca07e0c00cad49497c307b43211",
+    "reason": "The intercept is the finite limit of the residual after subtracting mx. Taking both limits in the same direction gives the required vanishing error."
+  },
+  "g12-ch8-differentials-and-linearization-r1": {
+    "sha256": "66f5bfdeaabd10d50aa7c95e7fc199ae4eb7baf56c01c59cfff1cc4856c3ea59"
+  },
+  "g12-ch8-differentials-and-linearization-r2": {
+    "sha256": "008fab6703a968b1577c8692bf834c103aa609ac524fd86b455f101cd1b7ac5b"
+  },
+  "g12-ch8-differentials-and-linearization-r3": {
+    "sha256": "20fbc4137573733191ffc88d5b0a268e93d21f54230a3d8b3e27792261175ec7"
+  },
+  "g12-ch8-differentials-and-linearization-r4": {
+    "sha256": "e65c12867cd8ab0233385e7b0f2448d75919443a943343a6a4e6d5e285fac37a",
+    "reason": "The differential is the linear part of the change at a differentiable point, with the partials as coefficients."
+  },
+  "g12-ch8-two-variable-limits-r1": {
+    "sha256": "64bab2334e8726c27537beea417f748d508ea8017f4dcbc13d01bb335bec1b4b"
+  },
+  "g12-ch8-two-variable-limits-r2": {
+    "sha256": "7286a2194f9222e5b109cce2e6687b6da574bce12cfdc502eef9eb7a7aa835b1",
+    "reason": "Expand the nonnegative square (|x|−|y|)² and rearrange."
+  },
+  "g12-ch8-partial-derivative-slices-r1": {
+    "sha256": "111a86de73c863a0afe61e561bda8c2449ced02f2711c3a7689bbdbef9184ed7"
+  },
+  "g12-ch8-partial-derivative-slices-r2": {
+    "sha256": "c727208644e9a576a8d68ce6b79cf01696737951e8979dd30fa13fb207b95b72"
+  },
+  "g12-ch8-partial-derivative-slices-r3": {
+    "sha256": "6f0347f6e85724e59385c32c4db8e1c730066e6f21efc759c7045b285954a944",
+    "reason": "Along a differentiable implicit branch F(x,y)=0 the derivative is Fₓ+Fᵧy′=0. Solve at a point where Fᵧ is nonzero."
+  },
+  "g12-ch8-partial-derivative-slices-r4": {
+    "sha256": "796227223ed2dbe98f73efb029141c1b1b786dd4f09776f6d44808c15e6c2b0a"
+  },
+  "g12-ch8-partial-derivative-slices-r5": {
+    "sha256": "26932089329ccb8cadb7b847d00be825fbe73407d78538bcb7e4eeab2058828b",
+    "reason": "Apply Euler’s identity to homogeneous f and the chain rule to each derivative of g(u). Divide by g′(u) only where it is nonzero."
+  },
+  "g12-ch9-rectangles-to-integral-r1": {
+    "sha256": "b65bb5f40e29161678f1b66b02bc1e2419ef8d47eea44ad006532e269d7b2729",
+    "reason": "Dividing the directed interval length by the positive integer n gives the uniform step."
+  },
+  "g12-ch9-rectangles-to-integral-r2": {
+    "sha256": "7e2b5bb77be6995f2e255dbc54fa6553d2a65bcf7980bb69bab05e8314905b90",
+    "reason": "The n left sample positions run from a through b−Δx. Sum each value times the common width. Continuity suffices for convergence."
+  },
+  "g12-ch9-signed-area-and-definite-integral-r1": {
+    "sha256": "2ef1476c349456e8300acad59e98d3e8b25b7bae87e4a00db96738867dfa5555"
+  },
+  "g12-ch9-signed-area-and-definite-integral-r2": {
+    "sha256": "997818f0d78dfd64cd9ef43f007f0058ee4cd010b46f119e5d41e353b6f46798",
+    "reason": "Absolute values make each strip nonnegative. For continuous functions an equivalent calculation splits at sign changes and takes each area positively."
+  },
+  "g12-ch9-signed-area-and-definite-integral-r3": {
+    "sha256": "64ad47915fbc6df9d1897bcecaa4b4ebb2ad9380428c410adef04383fc7ccad3",
+    "reason": "Differentiate the proposed primitive using the power rule. The restriction p≠−1 keeps the division valid and positive x permits arbitrary real powers."
+  },
+  "g12-ch9-signed-area-and-definite-integral-r4": {
+    "sha256": "d8fdf5feb494ed3edaf00ab786ae085c21a1c05e9a854e9f8d796514ef340e1b",
+    "reason": "Differentiate log x for positive inputs and log(−x) for negative inputs. Constants can differ between the two intervals."
+  },
+  "g12-ch9-signed-area-and-definite-integral-r5": {
+    "sha256": "55488276d3b325eba198081adad0c8f29a633ee6c25296da994ef52b2cef47fb",
+    "reason": "The derivative of the exponential equals the integrand. The derivative of an arbitrary constant vanishes."
+  },
+  "g12-ch9-signed-area-and-definite-integral-r6": {
+    "sha256": "9550c91c725439b3a1fc715471896622a6062f635ce92967633e99274c3e039b",
+    "reason": "The negative cosine derivative is sine for radian arguments."
+  },
+  "g12-ch9-signed-area-and-definite-integral-r7": {
+    "sha256": "58c3cecbaf2fe20a47dcf2f7a48917e99c7741ff05b21cb859d157accc8c6f02",
+    "reason": "The sine derivative equals cosine for radian arguments."
+  },
+  "g12-ch9-signed-area-and-definite-integral-r8": {
+    "sha256": "bd131c71b0b17819903bc32d35d458ac39d1d2e16d533697b026d9c10e9c2fbc",
+    "reason": "Integrate the product derivative and move the second term across. Interpret indefinite primitives up to an additive constant."
+  },
+  "g12-ch9-signed-area-and-definite-integral-bernoulli": {
+    "sha256": "6f4e512b149f509da707c1deb88f74411d7b916fda10a81944f6bb64252a3189",
+    "reason": "Differentiate the alternating sum termwise. Adjacent terms cancel, the first term remains and the final derivative of order n+1 vanishes for a polynomial of degree n."
+  },
+  "g12-ch9-improper-reduction-gamma-integrals-r1": {
+    "sha256": "7a6f5bd49cf8927e970dc0d8655dac0ef8f089d42b142662741b4e725f6a44ed"
+  },
+  "g12-ch9-improper-reduction-gamma-integrals-r2": {
+    "sha256": "586fc81c7f80623bee94c561d29d513181e81a12c45509f7a8b28f05cce387d8",
+    "reason": "The zero-power integral is 1/a. Integration by parts reduces each positive integer power by one with multiplier n/a. The exponential suppresses the boundary term for a>0."
+  },
+  "g12-ch9-improper-reduction-gamma-integrals-r3": {
+    "sha256": "ac055e0e9555ca1a720a4963107fb9a5b3da2cfc516681a0c5b95e32ead4d70c"
+  },
+  "g12-ch9-improper-reduction-gamma-integrals-r4": {
+    "sha256": "4e5ad41ce7661990c5c1a0184edb1ecb5773d8f4c244d217a6e3a537ffae9ba6",
+    "reason": "For s>0 integrate by parts with x to the power s and the decaying exponential. Boundary terms vanish at zero and infinity."
+  },
+  "g12-ch9-improper-reduction-gamma-integrals-r5": {
+    "sha256": "c3bf21eb520180be265b5b41da7aeb7de207212fe000debef8d6315259ceb0fe",
+    "reason": "Evaluate the power primitive at the two endpoints separately. At exponent one the logarithm diverges, and elsewhere the sign of 1−p determines the stated convergence ranges."
+  },
+  "g12-ch9-area-between-curves-and-volume-r1": {
+    "sha256": "22c90abc67993b5a534fd09d72420595a6b98c4757e5119e588582a137cb822a",
+    "reason": "Vertical strips have nonnegative upper-minus-lower height and width dx. Split intervals at any change of ordering."
+  },
+  "g12-ch9-area-between-curves-and-volume-r2": {
+    "sha256": "326ce07182277eeae9059912dc88817dba5fc4e1f74b8bd50e938eb0f9983f37",
+    "reason": "Horizontal strips have nonnegative right-minus-left width and height dy. Split at any change of ordering."
+  },
+  "g12-ch9-area-between-curves-and-volume-r3": {
+    "sha256": "3820d996002076605ca5654d6d3c1679c814103051ee38ddccbd94ce0b698928",
+    "reason": "Each section perpendicular to the x-axis is an annulus of area π(R²−r²). Use nonnegative radii and allow inner radius zero."
+  },
+  "g12-ch9-area-between-curves-and-volume-r4": {
+    "sha256": "233dad9b4d9f7f73bb374b639ea9967ed292fbe9cfe4c69815879eaa5b98dd34",
+    "reason": "For the y-axis integrate the same nonnegative annular area using thickness dy."
+  },
+  "g12-ch10-differential-equation-families-r1": {
+    "sha256": "229b906d77d49152c9c5c70f05248abe855b341356ae2fe065687a81b93f92ab"
+  },
+  "g12-ch10-differential-equation-families-r2": {
+    "sha256": "1e91e7c74d7570abe966e7d8233e8078f13bfc1cba76d4075150adcf37ff4761"
+  },
+  "g12-ch10-first-order-ode-methods-r1": {
+    "sha256": "8dbacb420916d71b792f15c64e12311f99cc133893dfa70b98dfef1d4f77bf94",
+    "reason": "The constant function y=c has zero derivative and satisfies the equation whenever h(c)=0 and the right side is defined."
+  },
+  "g12-ch10-first-order-ode-methods-r2": {
+    "sha256": "02664e18abfa4514c721c765af99a476e4b28343d9b39d19efcc5b2f21ae9fa3",
+    "reason": "On a branch with h(y) nonzero divide by h(y) and integrate. Differentiation recovers the equation. Preserve the separate constant branches."
+  },
+  "g12-ch10-first-order-ode-methods-r3": {
+    "sha256": "6c8167ee9a9ec99982125373f14d9009e632813ed64eebf892b6f59fba40213b",
+    "reason": "The multiplier has derivative P times itself. The left side after multiplication is the derivative of the product of multiplier and solution."
+  },
+  "g12-ch10-first-order-ode-methods-r4": {
+    "sha256": "430ab260bb5a46b9aa12b0600712080f471b20e35621a1ee4eab1a5c767412fe"
+  },
+  "g12-ch10-first-order-ode-methods-r5": {
+    "sha256": "8262301ec5958f63dcb458332c74658aa415d546431da009841776950ff0c8fa",
+    "reason": "With constant ambient temperature and positive k, the difference follows exponential decay. The derivative changes sign when the body is cooler than its surroundings."
+  },
+  "g12-ch10-first-order-ode-methods-r6": {
+    "sha256": "529a49f9526c050a8f50d41c0ea2fced7dbc1f52b8c6a8c692586a1d406afba3",
+    "reason": "Solute rate equals inflow concentration times inflow rate minus outflow rate times the well-mixed concentration x/V. Volume must remain positive and units consistent."
+  },
+  "g12-ch10-first-order-ode-methods-homogeneous": {
+    "sha256": "7586c7ea6c12701e6576668dd810c46b089741d6c7cab80cef4a22c1d9802a29"
+  },
+  "g12-ch11-random-variables-and-mass-r1": {
+    "sha256": "ec72977a6473cb4c9ee5d492ee6b17c350cd89e40c943e29e98972a7e20e0444"
+  },
+  "g12-ch11-random-variables-and-mass-r2": {
+    "sha256": "d0faa20c387f2eed1d7f7e39440e3b1dd2f4ebd3b1979b3cb0edc172fd64622c"
+  },
+  "g12-ch11-density-and-cumulative-probability-r1": {
+    "sha256": "72d00ff8cbbc3ce66219c4f42a3457f0c62bf3f39a1ded6252b8acaa38ff976a"
+  },
+  "g12-ch11-density-and-cumulative-probability-r2": {
+    "sha256": "c6eec5eb07ad7cb9f507c44c9e00c22218f464ed62793cd621b1e3aebc647cd8",
+    "reason": "For a≤b the event X≤b is the disjoint union of X≤a and a<X≤b. Subtract the first probability."
+  },
+  "g12-ch11-density-and-cumulative-probability-r3": {
+    "sha256": "4445c58acfc4170c3d3add9bb88171ec4e2e1ef420a680e2f3394cb50c851217"
+  },
+  "g12-ch11-expectation-and-variance-r1": {
+    "sha256": "0bdf1e24e2f23736962b4b1425235d4b31bf96507cd237694b9933eab13d18e4"
+  },
+  "g12-ch11-expectation-and-variance-r2": {
+    "sha256": "5ebba2b5694fd4bcd941c19c039bf8f092daca27baf5f6b8f6561976e2110e75"
+  },
+  "g12-ch11-expectation-and-variance-r3": {
+    "sha256": "499293f425cebaebf4cc91e8f9105e3cf7bd97861a4d4a3df27f0fc9501b8104",
+    "reason": "Subtracting the transformed mean removes the additive constant. Squared deviations scale by a², giving the identity for finite variance."
+  },
+  "g12-ch11-expectation-and-variance-density-mean": {
+    "sha256": "a798f9cbc96d30d26134be7c7d6ae85e1b81985f10dd2a850db240269d1a300d",
+    "reason": "For a continuous distribution with density, weight each real value by that density and integrate. A finite expectation requires absolute integrability of the weighted value."
+  },
+  "g12-ch11-bernoulli-and-binomial-r1": {
+    "sha256": "92f085a13d2c0060180bfcfb300e686927aa51786638c201e34982d9d6e1d39b"
+  },
+  "g12-ch11-bernoulli-and-binomial-r2": {
+    "sha256": "478e5ab86b5a915c210a0cbbb535c3268cf2aed428a09d983f8d7816a95632c0"
+  },
+  "g12-ch12-binary-operations-and-modular-arithmetic-r1": {
+    "sha256": "aa9523b5bf79d0e55a68183bf3c537ad7d894f76ec9bbaf1e57b451856c3bce6"
+  },
+  "g12-ch12-binary-operations-and-modular-arithmetic-r2": {
+    "sha256": "906a916204289c968a914f869e4bbe12e0080d46b21a403590db2bb04d7784d7"
+  },
+  "g12-ch12-binary-operations-and-modular-arithmetic-r3": {
+    "sha256": "b86fe80093dbe9e1a4d88312ac2fe9dc01a8c3a973a3b6836cfc6b9d2e5aa0fe"
+  },
+  "g12-ch12-binary-operations-and-modular-arithmetic-r4": {
+    "sha256": "e02fa824909abd96d85fdf1783cb80b8c33f74360289fda2b5fd589bfb3ee0bf"
+  },
+  "g12-ch12-binary-operations-and-modular-arithmetic-r5": {
+    "sha256": "6fa90aa7dfd12043e5cacf5501140fa635ee3d0b4dfdf925cc14adb4e030c58a",
+    "reason": "For integer inputs and positive modulus the difference is an integer multiple of the modulus exactly when the remainders agree."
+  },
+  "g12-ch12-binary-operations-and-modular-arithmetic-discrete": {
+    "sha256": "2a47c66cc876029222ff667005e2f4079b2b8d49cd1914f8ea8c19f80c130704",
+    "reason": "Whole-number counts are separated by unit gaps. Between two distinct real positions on the unit interval there is another position, their midpoint."
+  },
+  "g12-ch12-binary-operations-and-modular-arithmetic-unique-unit": {
+    "sha256": "10ea0d342b7f3cfa6bbab9fc29492578f9f67fb26daf8ce58f9e7e1d0a95a751"
+  },
+  "g12-ch12-binary-operations-and-modular-arithmetic-unique-inverse": {
+    "sha256": "9803e48f9766527c45b2e993f4c39cd0a7cbbcb9ad26474e88fa46be594f3fd4"
+  },
+  "g12-ch12-binary-operations-and-modular-arithmetic-boolean": {
+    "sha256": "2f2b7eb0b21debbc897ceba7d0082c49e8013bcd435a963961a163e3b0aea648"
+  },
+  "g12-ch12-binary-operations-and-modular-arithmetic-remainder": {
+    "sha256": "8fae9e3ac3c61a107da6ca3c4721aa8370cf07e66e1f6e8b16527a5352f5c280"
+  },
+  "g12-ch12-truth-tables-and-equivalence-r1": {
+    "sha256": "4b146b0a80fc6ab20de4288e6d58018f8033460f65bae4c7708291d4900c4e48"
+  },
+  "g12-ch12-truth-tables-and-equivalence-r2": {
+    "sha256": "5d16b69ff984328544fdb6d17c77cfe446cac085585014766fb37a980e99ed2a"
+  },
+  "g12-ch12-truth-tables-and-equivalence-r3": {
+    "sha256": "36a6950367488c685d7d0b30d5e401e87a5fbe72691bb1361951909b8f69459f",
+    "reason": "The negation of a conjunction holds exactly when at least one statement fails. Truth values in TT, TF, FT, FF order are F,T,T,T."
+  },
+  "g12-ch12-truth-tables-and-equivalence-r4": {
+    "sha256": "4a5c14bf25926666d0863de23d61cc1741f0d27309961160c51ab6a6f73f5d03",
+    "reason": "The negation of a disjunction holds exactly when both statements fail. Truth values in TT, TF, FT, FF order are F,F,F,T."
+  },
+  "g12-ch12-truth-tables-and-equivalence-logic-table": {
+    "sha256": "10a4b41ad05d6c77bb5f25f96627796b67dd525fb62834d1210cc91dd18a5270"
+  },
+  "g12-ch12-truth-tables-and-equivalence-classify": {
+    "sha256": "706c393b803a7d2bada408ff6ac700b61656e5975c0f9f24667821f8f5728e1f"
+  },
+  "g12-ch12-truth-tables-and-equivalence-repeat": {
+    "sha256": "b6845c053901d67d38c5bb422252ba8a4aac9a9f3765361a8fa05ff56f192f4a"
+  },
+  "g12-ch12-truth-tables-and-equivalence-constants": {
+    "sha256": "d00bb073169b27ef6f58ceaf8a4dba5c610ada30b91fe6956ed111aa196e601d"
+  },
+  "g12-ch12-truth-tables-and-equivalence-grouping": {
+    "sha256": "8133542c4192a949380799690ccd3fba3cd52479609c4a4f56d755d73fbf59e0"
+  },
+  "g12-ch12-truth-tables-and-equivalence-distribution": {
+    "sha256": "b25c39929835552af4974497c1a091670b2664796888e685a8bcc8fa01c031f5"
+  },
+  "g12-ch12-truth-tables-and-equivalence-absorption": {
+    "sha256": "e46c95a42f278234fc93e10dedfcb6cc00821ce39d8ca5ad38202ad4e907eedd"
+  }
+}

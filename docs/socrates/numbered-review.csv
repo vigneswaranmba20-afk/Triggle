@@ -1,0 +1,210 @@
+﻿grade,chapter,type,number,en_pdf_pages,ta_pdf_pages,header_check,statement_comparison,review_subject,scope,topic_id,candidate_record,en_printed_by_offset,en_volume,ta_printed_by_offset,ta_volume
+9,4,corollary,1,161,173,paired labels,see chapter summary comparison in revision-audit.json,Area of triangles between parallels,check candidate record and its conditions,g9-ch4-section-4.3,g9-ch4-section-4.3-triangle-area,155,,167,
+9,4,corollary,2,161,173,paired labels,unresolved,Rectangle and parallelogram areas,check entire topic for coverage or omission,g9-ch4-section-4.3,,155,,167,
+9,4,theorem,1,159,170,paired labels,see scope in revision-audit.json,Opposite sides of a parallelogram,check candidate record and its conditions,g9-ch4-section-4.3,g9-ch4-section-4.3-opposite-sides,153,,164,
+9,4,theorem,2,159,171,paired labels,see scope in revision-audit.json,Congruence along a diagonal,check candidate record and its conditions,g9-ch4-section-4.3,g9-ch4-section-4.3-diagonal,153,,165,
+9,4,theorem,3,160,171,paired labels,see scope in revision-audit.json,Opposite angles of a parallelogram,check candidate record and its conditions,g9-ch4-section-4.3,g9-ch4-section-4.3-opposite-angles,154,,165,
+9,4,theorem,4,160,172,paired labels,see scope in revision-audit.json,Diagonals bisect one another,check candidate record and its conditions,g9-ch4-section-4.3,g9-ch4-section-4.3-midpoint,154,,166,
+9,4,theorem,5,161,173,paired labels,see scope in revision-audit.json,Equal-area parallelograms,check candidate record and its conditions,g9-ch4-section-4.3,g9-ch4-section-4.3-equal-areas,155,,167,
+9,4,theorem,6,168,180,paired labels,see chapter summary comparison in revision-audit.json,Unique circumcircle,check candidate record and its conditions,g9-ch4-section-4.4,g9-ch4-section-4.4-circumcircle,162,,174,
+9,4,theorem,7,169,180 180,multiple occurrences,see scope in revision-audit.json,Perpendicular bisects chord,check candidate record and its conditions,g9-ch4-section-4.5,g9-ch4-section-4.5-r1,163,,174 174,
+9,4,theorem,8,170,182 183,multiple occurrences,see chapter summary comparison in revision-audit.json,Central angles of equal chords,check candidate record and its conditions,g9-ch4-section-4.5,g9-ch4-section-4.5-central,164,,176 177,
+9,4,theorem,9,171,183 183 183,multiple occurrences,see chapter summary comparison in revision-audit.json,Distances of equal chords,check candidate record and its conditions,g9-ch4-section-4.5,g9-ch4-section-4.5-distance,165,,177 177 177,
+9,4,theorem,10,173,184,paired labels,see chapter summary comparison in revision-audit.json,Central and inscribed angles,check candidate record and its conditions,g9-ch4-section-4.5,g9-ch4-section-4.5-arc,167,,178,
+9,4,theorem,11,175,186,paired labels,see chapter summary comparison in revision-audit.json,Angles in the same segment,check candidate record and its conditions,g9-ch4-section-4.5,g9-ch4-section-4.5-segment,169,,180,
+9,4,theorem,12,177,188 188,multiple occurrences,see scope in revision-audit.json,Opposite angles of a cyclic quadrilateral,check candidate record and its conditions,g9-ch4-section-4.6,g9-ch4-section-4.6-r1,171,,182 182,
+9,4,theorem,13,178,189,paired labels,see chapter summary comparison in revision-audit.json,Exterior angle of a cyclic quadrilateral,check candidate record and its conditions,g9-ch4-section-4.6,g9-ch4-section-4.6-outside,172,,183,
+10,2,theorem,1,43,44,paired labels,unresolved,Division with remainder,check candidate record and its conditions,g10-ch2-division,g10-ch2-division-r1,37,,38,
+10,2,theorem,2,45,46,paired labels,unresolved,Common divisors from a remainder,check candidate record and its conditions,g10-ch2-gcd,g10-ch2-gcd-r1,39,,40,
+10,2,theorem,3,47,48,paired labels,see scope in revision-audit.json,Subtraction in the Euclidean algorithm,check candidate record and its conditions,g10-ch2-gcd,g10-ch2-gcd-subtract,41,,42,
+10,2,theorem,4,50,50,paired labels,see scope in revision-audit.json,Unique prime factorization,check candidate record and its conditions,g10-ch2-primes,g10-ch2-primes-unique-product,44,,44,
+10,2,theorem,5,54,55,paired labels,see scope in revision-audit.json,Combining two congruences,check candidate record and its conditions,g10-ch2-congruence,g10-ch2-congruence-combine,48,,49,
+10,2,theorem,6,54,55,paired labels,see scope in revision-audit.json,Scaling and shifting a congruence,check candidate record and its conditions,g10-ch2-congruence,g10-ch2-congruence-shift,48,,49,
+10,4,definition,1,171,175,paired labels,unresolved,Similar triangles,check candidate record and its conditions,g10-ch4-similarity-vs-congruence,g10-ch4-similarity-vs-congruence-r1,165,,169,
+10,4,definition,2,171,175,paired labels,unresolved,Equiangular triangles,check entire topic for coverage or omission,g10-ch4-similarity-criteria,,165,,169,
+10,4,theorem,1,178,183,paired labels,see scope in revision-audit.json,Basic proportionality,check candidate record and its conditions,g10-ch4-bpt-thales,g10-ch4-bpt-thales-r1,172,,177,
+10,4,theorem,2,179,185,paired labels,see scope in revision-audit.json,Converse of basic proportionality,check candidate record and its conditions,g10-ch4-converse-bpt,g10-ch4-converse-bpt-r1,173,,179,
+10,4,theorem,3,180,186,paired labels,see scope in revision-audit.json,Internal angle bisector,check candidate record and its conditions,g10-ch4-angle-bisector,g10-ch4-angle-bisector-r1,174,,180,
+10,4,theorem,4,181,187,paired labels,see scope in revision-audit.json,Converse of angle bisector,check candidate record and its conditions,g10-ch4-converse-abt,g10-ch4-converse-abt-r1,175,,181,
+10,4,theorem,5,190,196,paired labels,see scope in revision-audit.json,Pythagoras,check candidate record and its conditions,g10-ch4-pythagoras,g10-ch4-pythagoras-r1,184,,190,
+10,4,theorem,6,196,203,paired labels,see scope in revision-audit.json,Alternate segment,check candidate record and its conditions,g10-ch4-circles-tangents,g10-ch4-circles-tangents-r1,190,,197,
+10,8,theorem,1,330,342,English counterpart located by statement text,unresolved,Probabilities of only A and only B,check entire topic for coverage or omission,g10-ch8-event-algebra,,324,,336,
+12,1,definition,1.1,10,11,paired labels,unresolved,Cofactor matrix,check candidate record and its conditions,lab-0,lab-0-r2,2,1,3,1
+12,1,definition,1.2,12,12,paired labels,unresolved,Matrix inverse,check candidate record and its conditions,lab-1,lab-1-r1,4,1,4,1
+12,1,definition,1.3,20,20,paired labels,unresolved,Orthogonal matrix,check entire topic for coverage or omission,lab-9,,12,1,12,1
+12,1,definition,1.4,25,25,paired labels,unresolved,Matrix equivalence,check entire topic for coverage or omission,lab-5,,17,1,17,1
+12,1,definition,1.5,25,26,paired labels,unresolved,Row echelon form,check entire topic for coverage or omission,lab-5,,17,1,18,1
+12,1,definition,1.6,27,29,paired labels,unresolved,Rank using minors,check entire topic for coverage or omission,lab-6,,19,1,21,1
+12,1,definition,1.7,30,32,paired labels,unresolved,Elementary matrix,check entire topic for coverage or omission,lab-5,,22,1,24,1
+12,1,definition,1.8,39,42,paired labels,unresolved,Consistency of linear equations,check candidate record and its conditions,lab-7,lab-7-r1,31,1,34,1
+12,1,theorem,1.1,11,11 13,multiple occurrences,unresolved,Adjugate identity,check candidate record and its conditions,lab-1,lab-1-adjugate,3,1,3 5,1
+12,1,theorem,1.2,12,12,paired labels,unresolved,Uniqueness of inverse,check entire topic for coverage or omission,lab-1,,4,1,4,1
+12,1,theorem,1.3,13,13,paired labels,unresolved,Invertibility and determinant,check candidate record and its conditions,lab-1,lab-1-r1,5,1,5,1
+12,1,theorem,1.4,14,14,paired labels,unresolved,Inverse with transpose and scalar,check entire topic for coverage or omission,lab-1,,6,1,6,1
+12,1,theorem,1.5,14,14,paired labels,unresolved,Left cancellation,check entire topic for coverage or omission,lab-2,,6,1,6,1
+12,1,theorem,1.6,15,15,paired labels,unresolved,Right cancellation,check entire topic for coverage or omission,lab-2,,7,1,7,1
+12,1,theorem,1.7,15,15,paired labels,unresolved,Order reversal on inversion,check entire topic for coverage or omission,lab-2,,7,1,7,1
+12,1,theorem,1.8,15,15,paired labels,unresolved,Double inverse,check entire topic for coverage or omission,lab-1,,7,1,7,1
+12,1,theorem,1.9,16,16,paired labels,unresolved,Adjugate and inverse,check entire topic for coverage or omission,lab-1,,8,1,8,1
+12,1,theorem,1.10,18,18,paired labels,unresolved,Adjugate of product,check entire topic for coverage or omission,lab-1,,10,1,10,1
+12,1,theorem,1.11,29,31,paired labels,unresolved,Rank in echelon form,check candidate record and its conditions,lab-6,lab-6-r1,21,1,23,1
+12,1,theorem,1.12,30,31,paired labels,unresolved,Rank under reduction,check candidate record and its conditions,lab-6,lab-6-r1,22,1,23,1
+12,1,theorem,1.13,32,34,paired labels,unresolved,Row reduction to identity,check entire topic for coverage or omission,lab-5,,24,1,26,1
+12,1,theorem,1.14,46,50,paired labels,unresolved,Rank criterion for consistency,check candidate record and its conditions,lab-7,lab-7-r1,38,1,42,1
+12,2,definition,2.1,63,69,paired labels,unresolved,Rectangular form,check candidate record and its conditions,complex-lab-1,complex-lab-1-r1,55,1,61,1
+12,2,definition,2.2,63,69,paired labels,unresolved,Equality of complex numbers,check entire topic for coverage or omission,complex-lab-1,,55,1,61,1
+12,2,definition,2.3,68,74,paired labels,unresolved,Complex conjugate,check candidate record and its conditions,complex-lab-3,complex-lab-3-r1,60,1,66,1
+12,2,definition,2.4,74,80,paired labels,unresolved,Modulus,check candidate record and its conditions,complex-lab-4,complex-lab-4-r1,66,1,72,1
+12,2,definition,2.5,81,87,paired labels,unresolved,Circle as a locus,check candidate record and its conditions,complex-lab-5,complex-lab-5-r2,73,1,79,1
+12,2,definition,2.6,84,90,paired labels,unresolved,Polar form,check candidate record and its conditions,complex-lab-6,complex-lab-6-r1,76,1,82,1
+12,3,definition,3.1,128,139,paired labels,unresolved,Reciprocal polynomial,check entire topic for coverage or omission,g12-ch3-reciprocal-equations,,120,1,131,1
+12,3,definition,3.2,133,144,paired labels,unresolved,Coefficient sign changes,check entire topic for coverage or omission,g12-ch3-descartes-signs,,125,1,136,1
+12,3,theorem,3.1,110,118,paired labels,unresolved,Fundamental theorem of algebra,check entire topic for coverage or omission,g12-ch3-polynomial-roots,,102,1,110,1
+12,3,theorem,3.2,115,123,paired labels,unresolved,Complex conjugate roots,check candidate record and its conditions,g12-ch3-conjugate-roots,g12-ch3-conjugate-roots-r1,107,1,115,1
+12,3,theorem,3.3,117,126 126,multiple occurrences,unresolved,Conjugate surds in a quadratic,check entire topic for coverage or omission,g12-ch3-conjugate-roots,,109,1,118 118,1
+12,3,theorem,3.4,118,127,paired labels,unresolved,Surd conjugates,check entire topic for coverage or omission,g12-ch3-conjugate-roots,,110,1,119,1
+12,3,theorem,3.5,127,138,paired labels,unresolved,Rational root theorem,check entire topic for coverage or omission,g12-ch3-higher-degree-equations,,119,1,130,1
+12,3,theorem,3.6,129,139,paired labels,unresolved,Reciprocal coefficient test,check entire topic for coverage or omission,g12-ch3-reciprocal-equations,,121,1,131,1
+12,3,theorem,3.7,133,144,paired labels,unresolved,Descartes rule,check candidate record and its conditions,g12-ch3-descartes-signs,g12-ch3-descartes-signs-r1,125,1,136,1
+12,4,definition,4.1,138,151,paired labels,unresolved,Periodicity,check entire topic for coverage or omission,g12-ch4-angle-folding,,130,1,143,1
+12,4,definition,4.2,139,152,paired labels,unresolved,Even and odd functions,check entire topic for coverage or omission,g12-ch4-angle-folding,,131,1,144,1
+12,4,definition,4.3,142,156,paired labels,unresolved,Principal arcsine,check candidate record and its conditions,g12-ch4-principal-inverse-branches,g12-ch4-principal-inverse-branches-r1,134,1,148,1
+12,4,definition,4.4,148,162,paired labels,unresolved,Principal arccosine,check candidate record and its conditions,g12-ch4-inverse-cosine,g12-ch4-inverse-cosine-r1,140,1,154,1
+12,4,definition,4.5,153,167,paired labels,unresolved,Principal arctangent,check candidate record and its conditions,g12-ch4-inverse-tangent,g12-ch4-inverse-tangent-r1,145,1,159,1
+12,4,definition,4.6,157,172,paired labels,unresolved,Principal inverse cosecant,check candidate record and its conditions,g12-ch4-reciprocal-trig-inverses,g12-ch4-reciprocal-trig-inverses-r2,149,1,164,1
+12,4,definition,4.7,158,174,paired labels,unresolved,Principal inverse secant,check candidate record and its conditions,g12-ch4-reciprocal-trig-inverses,g12-ch4-reciprocal-trig-inverses-r4,150,1,166,1
+12,4,definition,4.8,160,176,paired labels,unresolved,Principal inverse cotangent,check candidate record and its conditions,g12-ch4-reciprocal-trig-inverses,g12-ch4-reciprocal-trig-inverses-r5,152,1,168,1
+12,5,definition,5.1,181,199,paired labels,unresolved,Circle as a locus,check candidate record and its conditions,g12-ch5-circle-tangent-normal,g12-ch5-circle-tangent-normal-r1,173,1,191,1
+12,5,definition,5.2,190,208,paired labels,unresolved,Focus and directrix,check candidate record and its conditions,g12-ch5-focus-and-directrix,g12-ch5-focus-and-directrix-r1,182,1,200,1
+12,5,definition,5.3,192,210,paired labels,unresolved,Parabola terminology,check entire topic for coverage or omission,g12-ch5-focus-and-directrix,,184,1,202,1
+12,5,definition,5.4,194,212,paired labels,unresolved,Ellipse terminology,check entire topic for coverage or omission,g12-ch5-ellipse-hyperbola-parameters,,186,1,204,1
+12,5,definition,5.5,198,216,paired labels,unresolved,Hyperbola terminology,check entire topic for coverage or omission,g12-ch5-ellipse-hyperbola-parameters,,190,1,208,1
+12,5,theorem,5.1,183 183,200 201,multiple occurrences,unresolved,Family through two circle intersections,check entire topic for coverage or omission,g12-ch5-circle-tangent-normal,,175 175,1,192 193,1
+12,5,theorem,5.2,184 184,201 201,multiple occurrences,unresolved,Circle on a diameter,check entire topic for coverage or omission,g12-ch5-circle-tangent-normal,,176 176,1,193 193,1
+12,5,theorem,5.3,184,202,paired labels,unresolved,Point position relative to circle,check entire topic for coverage or omission,g12-ch5-circle-tangent-normal,,176,1,194,1
+12,5,theorem,5.4,189,206,paired labels,unresolved,Tangents from an external point,check entire topic for coverage or omission,g12-ch5-circle-tangent-normal,,181,1,198,1
+12,5,theorem,5.5,196,214,paired labels,unresolved,Ellipse focal distance sum,check entire topic for coverage or omission,g12-ch5-ellipse-hyperbola-parameters,,188,1,206,1
+12,5,theorem,5.6,210,229,paired labels,unresolved,Number of parabola normals,check entire topic for coverage or omission,g12-ch5-ellipse-hyperbola-parameters,,202,1,221,1
+12,6,definition,6.1,232,252,paired labels,unresolved,Scalar product in components,check entire topic for coverage or omission,g12-ch6-vector-projection,,224,1,244,1
+12,6,definition,6.2,237,257,paired labels,unresolved,Work,check entire topic for coverage or omission,g12-ch6-vector-projection,,229,1,249,1
+12,6,definition,6.3,238,258,paired labels,unresolved,Moment of force,check entire topic for coverage or omission,g12-ch6-cross-and-triple-products,,230,1,250,1
+12,6,definition,6.4,239,260,paired labels,unresolved,Scalar triple product,check candidate record and its conditions,g12-ch6-cross-and-triple-products,g12-ch6-cross-and-triple-products-r2,231,1,252,1
+12,6,definition,6.5,246,267,paired labels,unresolved,Vector triple product,check candidate record and its conditions,g12-ch6-cross-and-triple-products,g12-ch6-cross-and-triple-products-r3,238,1,259,1
+12,6,definition,6.6,258,282,paired labels,unresolved,Coplanar lines,check entire topic for coverage or omission,g12-ch6-lines-planes-and-reflection,,250,1,274,1
+12,6,definition,6.7,258,282,paired labels,unresolved,Skew lines,check entire topic for coverage or omission,g12-ch6-lines-planes-and-reflection,,250,1,274,1
+12,6,definition,6.8,263,287,paired labels,unresolved,Normal to a plane,check entire topic for coverage or omission,g12-ch6-lines-planes-and-reflection,,255,1,279,1
+12,6,theorem,6.1,240,261,paired labels,unresolved,Triple product determinant,check entire topic for coverage or omission,g12-ch6-cross-and-triple-products,,232,1,253,1
+12,6,theorem,6.2,240,261 261,multiple occurrences,unresolved,Cyclic scalar triple product,check entire topic for coverage or omission,g12-ch6-cross-and-triple-products,,232,1,253 253,1
+12,6,theorem,6.3,242,262,paired labels,unresolved,Linearity of scalar triple product,check entire topic for coverage or omission,g12-ch6-cross-and-triple-products,,234,1,254,1
+12,6,theorem,6.4,242,263,paired labels,unresolved,Zero triple product,check entire topic for coverage or omission,g12-ch6-cross-and-triple-products,,234,1,255,1
+12,6,theorem,6.5,242,264,paired labels,unresolved,Coplanarity,check entire topic for coverage or omission,g12-ch6-cross-and-triple-products,,234,1,256,1
+12,6,theorem,6.6,243,264 266,multiple occurrences,unresolved,Transformation of triple product,check entire topic for coverage or omission,g12-ch6-cross-and-triple-products,,235,1,256 258,1
+12,6,theorem,6.7,246,267,paired labels,unresolved,Vector triple product properties,check entire topic for coverage or omission,g12-ch6-cross-and-triple-products,,238,1,259,1
+12,6,theorem,6.8,246,268,paired labels,unresolved,Vector triple product expansion,check candidate record and its conditions,g12-ch6-cross-and-triple-products,g12-ch6-cross-and-triple-products-r3,238,1,260,1
+12,6,theorem,6.9,247,269,paired labels,unresolved,Jacobi identity,check candidate record and its conditions,g12-ch6-cross-and-triple-products,g12-ch6-cross-and-triple-products-jacobi,239,1,261,1
+12,6,theorem,6.10,248,269,paired labels,unresolved,Lagrange identity,check candidate record and its conditions,g12-ch6-cross-and-triple-products,g12-ch6-cross-and-triple-products-lagrange,240,1,261,1
+12,6,theorem,6.11,251,273,paired labels,unresolved,Line through a point,check candidate record and its conditions,g12-ch6-lines-planes-and-reflection,g12-ch6-lines-planes-and-reflection-r1,243,1,265,1
+12,6,theorem,6.12,252 252,274,multiple occurrences,unresolved,Parametric line,check candidate record and its conditions,g12-ch6-lines-planes-and-reflection,g12-ch6-lines-planes-and-reflection-r1,244 244,1,266,1
+12,6,theorem,6.13,259,282,paired labels,see scope in revision-audit.json,Distance of parallel lines,check candidate record and its conditions,g12-ch6-lines-planes-and-reflection,g12-ch6-lines-planes-and-reflection-r1,251,1,274,1
+12,6,theorem,6.14,259,283,paired labels,see scope in revision-audit.json,Distance of skew lines,check candidate record and its conditions,g12-ch6-lines-planes-and-reflection,g12-ch6-lines-planes-and-reflection-r2,251,1,275,1
+12,6,theorem,6.15,263,288,paired labels,unresolved,Normal form of plane,check entire topic for coverage or omission,g12-ch6-lines-planes-and-reflection,,255,1,280,1
+12,6,theorem,6.16,265,290,paired labels,unresolved,Cartesian plane equation,check entire topic for coverage or omission,g12-ch6-lines-planes-and-reflection,,257,1,282,1
+12,6,theorem,6.17,268,292,paired labels,unresolved,Plane through three points,check entire topic for coverage or omission,g12-ch6-lines-planes-and-reflection,,260,1,284,1
+12,6,theorem,6.18,274,300,paired labels,unresolved,Interplanar angle,check entire topic for coverage or omission,g12-ch6-lines-planes-and-reflection,,266,1,292,1
+12,6,theorem,6.19,274,300,paired labels,unresolved,Angle from Cartesian coefficients,check entire topic for coverage or omission,g12-ch6-lines-planes-and-reflection,,266,1,292,1
+12,6,theorem,6.20,276,303,paired labels,unresolved,Point to plane distance,check entire topic for coverage or omission,g12-ch6-lines-planes-and-reflection,,268,1,295,1
+12,6,theorem,6.21,278,305,paired labels,unresolved,Parallel plane distance,check entire topic for coverage or omission,g12-ch6-lines-planes-and-reflection,,270,1,297,1
+12,6,theorem,6.22,280,306,paired labels,unresolved,Pencil of planes,check candidate record and its conditions,g12-ch6-lines-planes-and-reflection,g12-ch6-lines-planes-and-reflection-r5,272,1,298,1
+12,6,theorem,6.23,282,309,paired labels,unresolved,Line-plane intersection,check entire topic for coverage or omission,g12-ch6-lines-planes-and-reflection,,274,1,301,1
+12,7,definition,7.1,13,13,paired labels,unresolved,Tangent,check candidate record and its conditions,g12-ch7-secant-to-tangent,g12-ch7-secant-to-tangent-r2,9,2,9,2
+12,7,definition,7.2,13,13,paired labels,unresolved,Normal,check entire topic for coverage or omission,g12-ch7-secant-to-tangent,,9,2,9,2
+12,7,definition,7.3,15,15,paired labels,unresolved,Angle between curves,check entire topic for coverage or omission,g12-ch7-secant-to-tangent,,11,2,11,2
+12,7,definition,7.4,36,37,paired labels,unresolved,Increasing function,check entire topic for coverage or omission,g12-ch7-extrema-and-curve-sketching,,32,2,33,2
+12,7,definition,7.5,36,37,paired labels,unresolved,Decreasing function,check entire topic for coverage or omission,g12-ch7-extrema-and-curve-sketching,,32,2,33,2
+12,7,definition,7.6,37,38,paired labels,unresolved,Stationary point,check entire topic for coverage or omission,g12-ch7-extrema-and-curve-sketching,,33,2,34,2
+12,7,definition,7.7,37,38,paired labels,unresolved,Critical point,check entire topic for coverage or omission,g12-ch7-extrema-and-curve-sketching,,33,2,34,2
+12,7,definition,7.8,38 44,39 45,multiple occurrences,unresolved,Extrema and concavity share this number,check entire topic for coverage or omission,g12-ch7-extrema-and-curve-sketching,,34 40,2,35 41,2
+12,7,definition,7.9,45,46,paired labels,unresolved,Inflection point,check entire topic for coverage or omission,g12-ch7-extrema-and-curve-sketching,,41,2,42,2
+12,7,theorem,7.1,19,20,paired labels,unresolved,Intermediate value theorem,check entire topic for coverage or omission,g12-ch7-mean-value-theorem,,15,2,16,2
+12,7,theorem,7.2,19,20,paired labels,see scope in revision-audit.json,Rolle theorem,check candidate record and its conditions,g12-ch7-mean-value-theorem,g12-ch7-mean-value-theorem-rolle,15,2,16,2
+12,7,theorem,7.3,22,23,paired labels,see scope in revision-audit.json,Mean value theorem,check candidate record and its conditions,g12-ch7-mean-value-theorem,g12-ch7-mean-value-theorem-r1,18,2,19,2
+12,7,theorem,7.4,23,24,paired labels,unresolved,Monotonicity from derivative,check entire topic for coverage or omission,g12-ch7-extrema-and-curve-sketching,,19,2,20,2
+12,7,theorem,7.5,26,27,paired labels,unresolved,Taylor series,check candidate record and its conditions,g12-ch7-series-and-indeterminate-forms,g12-ch7-series-and-indeterminate-forms-r1,22,2,23,2
+12,7,theorem,7.6,33,34,paired labels,unresolved,Composition of a limit with a continuous function,check entire topic for coverage or omission,g12-ch7-series-and-indeterminate-forms,,29,2,30,2
+12,7,theorem,7.7,36,37,paired labels,unresolved,Derivative sign and variation,check entire topic for coverage or omission,g12-ch7-extrema-and-curve-sketching,,32,2,33,2
+12,7,theorem,7.8,39,39,paired labels,unresolved,Extreme value theorem,check entire topic for coverage or omission,g12-ch7-extrema-and-curve-sketching,,35,2,35,2
+12,7,theorem,7.9,40,41,paired labels,unresolved,Fermat condition,check entire topic for coverage or omission,g12-ch7-extrema-and-curve-sketching,,36,2,37,2
+12,7,theorem,7.10,40,41,paired labels,unresolved,First derivative test,check entire topic for coverage or omission,g12-ch7-extrema-and-curve-sketching,,36,2,37,2
+12,7,theorem,7.11,44,46,paired labels,unresolved,Concavity test,check entire topic for coverage or omission,g12-ch7-extrema-and-curve-sketching,,40,2,42,2
+12,7,theorem,7.12,45,46,paired labels,unresolved,Inflection test,check entire topic for coverage or omission,g12-ch7-extrema-and-curve-sketching,,41,2,42,2
+12,7,theorem,7.13,46,48,paired labels,unresolved,Second derivative test,check candidate record and its conditions,g12-ch7-extrema-and-curve-sketching,g12-ch7-extrema-and-curve-sketching-r1,42,2,44,2
+12,8,definition,8.1,64,68,paired labels,unresolved,Linear approximation,check candidate record and its conditions,g12-ch8-differentials-and-linearization,g12-ch8-differentials-and-linearization-r1,60,2,64,2
+12,8,definition,8.2,66,69,paired labels,unresolved,Absolute error,check entire topic for coverage or omission,g12-ch8-differentials-and-linearization,,62,2,65,2
+12,8,definition,8.3,67,70,paired labels,unresolved,Relative error,check entire topic for coverage or omission,g12-ch8-differentials-and-linearization,,63,2,66,2
+12,8,definition,8.4,69,72,paired labels,unresolved,Differential,check candidate record and its conditions,g12-ch8-differentials-and-linearization,g12-ch8-differentials-and-linearization-r2,65,2,68,2
+12,8,definition,8.5,73,77,paired labels,unresolved,Limit of one variable,check entire topic for coverage or omission,g12-ch8-two-variable-limits,,69,2,73,2
+12,8,definition,8.6,74,78,paired labels,unresolved,Limit of two variables,check entire topic for coverage or omission,g12-ch8-two-variable-limits,,70,2,74,2
+12,8,definition,8.7,75,79,paired labels,unresolved,Continuity,check entire topic for coverage or omission,g12-ch8-two-variable-limits,,71,2,75,2
+12,8,definition,8.8,78,82,paired labels,unresolved,Partial derivatives,check entire topic for coverage or omission,g12-ch8-partial-derivative-slices,,74,2,78,2
+12,8,definition,8.9,82,86,paired labels,unresolved,Harmonic functions,check entire topic for coverage or omission,g12-ch8-partial-derivative-slices,,78,2,82,2
+12,8,definition,8.10,84,88,paired labels,unresolved,Two-variable linearization,check candidate record and its conditions,g12-ch8-differentials-and-linearization,g12-ch8-differentials-and-linearization-r3,80,2,84,2
+12,8,definition,8.11,84,88,paired labels,unresolved,Three-variable linearization,check entire topic for coverage or omission,g12-ch8-differentials-and-linearization,,80,2,84,2
+12,8,definition,8.12,88,92,paired labels,unresolved,Homogeneous function,check candidate record and its conditions,g12-ch8-partial-derivative-slices,g12-ch8-partial-derivative-slices-r4,84,2,88,2
+12,8,theorem,8.1,82,86,paired labels,unresolved,Clairaut theorem,check entire topic for coverage or omission,g12-ch8-partial-derivative-slices,,78,2,82,2
+12,8,theorem,8.2,86,90,paired labels,unresolved,Chain rule with one parameter,check candidate record and its conditions,g12-ch8-partial-derivative-slices,g12-ch8-partial-derivative-slices-r1,82,2,86,2
+12,8,theorem,8.3,87,91,paired labels,unresolved,Chain rule with two parameters,check candidate record and its conditions,g12-ch8-partial-derivative-slices,g12-ch8-partial-derivative-slices-r2,83,2,87,2
+12,8,theorem,8.4,89,93,paired labels,unresolved,Euler theorem,check candidate record and its conditions,g12-ch8-partial-derivative-slices,g12-ch8-partial-derivative-slices-r4,85,2,89,2
+12,9,definition,9.1,125,130,paired labels,unresolved,Gamma integral,check candidate record and its conditions,g12-ch9-improper-reduction-gamma-integrals,g12-ch9-improper-reduction-gamma-integrals-r3,121,2,126,2
+12,9,theorem,9.1,102,107,paired labels,unresolved,Derivative of accumulation,check entire topic for coverage or omission,g12-ch9-signed-area-and-definite-integral,,98,2,103,2
+12,9,theorem,9.2,102,107,paired labels,unresolved,Evaluation by antiderivative,check candidate record and its conditions,g12-ch9-signed-area-and-definite-integral,g12-ch9-signed-area-and-definite-integral-r1,98,2,103,2
+12,10,definition,10.1,149,157,paired labels,unresolved,Differential equation,check entire topic for coverage or omission,g12-ch10-differential-equation-families,,145,2,153,2
+12,10,definition,10.2,150,157,paired labels,unresolved,Order,check entire topic for coverage or omission,g12-ch10-differential-equation-families,,146,2,153,2
+12,10,definition,10.3,150,157,paired labels,unresolved,Degree,check entire topic for coverage or omission,g12-ch10-differential-equation-families,,146,2,153,2
+12,10,definition,10.4,153,160,paired labels,unresolved,Ordinary equation,check entire topic for coverage or omission,g12-ch10-differential-equation-families,,149,2,156,2
+12,10,definition,10.5,153,160,paired labels,unresolved,Partial equation,check entire topic for coverage or omission,g12-ch10-differential-equation-families,,149,2,156,2
+12,10,definition,10.6,153,161,paired labels,unresolved,Linear equation,check entire topic for coverage or omission,g12-ch10-first-order-ode-methods,,149,2,157,2
+12,10,definition,10.7,154,161,paired labels,unresolved,Nonlinear equation,check entire topic for coverage or omission,g12-ch10-differential-equation-families,,150,2,157,2
+12,10,definition,10.8,154,162,paired labels,unresolved,Homogeneous linear equation,check entire topic for coverage or omission,g12-ch10-first-order-ode-methods,,150,2,158,2
+12,10,definition,10.9,159,167,paired labels,unresolved,Solution,check entire topic for coverage or omission,g12-ch10-differential-equation-families,,155,2,163,2
+12,10,definition,10.10,159,167,paired labels,unresolved,General solution,check candidate record and its conditions,g12-ch10-differential-equation-families,g12-ch10-differential-equation-families-r1,155,2,163,2
+12,10,definition,10.11,159,167,paired labels,unresolved,Particular solution,check candidate record and its conditions,g12-ch10-differential-equation-families,g12-ch10-differential-equation-families-r2,155,2,163,2
+12,10,definition,10.12,166,175,paired labels,unresolved,Homogeneous function,check entire topic for coverage or omission,g12-ch10-first-order-ode-methods,,162,2,171,2
+12,10,definition,10.13,166,175,paired labels,unresolved,Homogeneous differential equation,check candidate record and its conditions,g12-ch10-first-order-ode-methods,g12-ch10-first-order-ode-methods-homogeneous,162,2,171,2
+12,10,theorem,10.1,167,176,paired labels,unresolved,Homogeneous equation reduction,check candidate record and its conditions,g12-ch10-first-order-ode-methods,g12-ch10-first-order-ode-methods-homogeneous,163,2,172,2
+12,11,definition,11.1,184,195,paired labels,unresolved,Random variable,check entire topic for coverage or omission,g12-ch11-random-variables-and-mass,,180,2,191,2
+12,11,definition,11.2,188,200,paired labels,unresolved,Discrete variable,check entire topic for coverage or omission,g12-ch11-random-variables-and-mass,,184,2,196,2
+12,11,definition,11.3,189,200,paired labels,unresolved,Mass function,check candidate record and its conditions,g12-ch11-random-variables-and-mass,g12-ch11-random-variables-and-mass-r1,185,2,196,2
+12,11,definition,11.4,191,203,paired labels,unresolved,Discrete cumulative distribution,check candidate record and its conditions,g12-ch11-random-variables-and-mass,g12-ch11-random-variables-and-mass-r2,187,2,199,2
+12,11,definition,11.5,199,211,paired labels,unresolved,Continuous variable,check entire topic for coverage or omission,g12-ch11-density-and-cumulative-probability,,195,2,207,2
+12,11,definition,11.6,199,211,paired labels,unresolved,Density,check candidate record and its conditions,g12-ch11-density-and-cumulative-probability,g12-ch11-density-and-cumulative-probability-r1,195,2,207,2
+12,11,definition,11.7,200,211,paired labels,unresolved,Continuous cumulative distribution,check candidate record and its conditions,g12-ch11-density-and-cumulative-probability,g12-ch11-density-and-cumulative-probability-r3,196,2,207,2
+12,11,definition,11.8,208,220,paired labels,unresolved,Mean,check candidate record and its conditions,g12-ch11-expectation-and-variance,g12-ch11-expectation-and-variance-r1,204,2,216,2
+12,11,definition,11.9,209,221,paired labels,unresolved,Variance,check candidate record and its conditions,g12-ch11-expectation-and-variance,g12-ch11-expectation-and-variance-r2,205,2,217,2
+12,11,definition,11.10,216,228,paired labels,unresolved,Bernoulli distribution,check entire topic for coverage or omission,g12-ch11-bernoulli-and-binomial,,212,2,224,2
+12,11,definition,11.11,218,230,paired labels,unresolved,Binomial random variable,check entire topic for coverage or omission,g12-ch11-bernoulli-and-binomial,,214,2,226,2
+12,11,definition,11.12,218,230,paired labels,unresolved,Binomial distribution,check candidate record and its conditions,g12-ch11-bernoulli-and-binomial,g12-ch11-bernoulli-and-binomial-r1,214,2,226,2
+12,11,theorem,11.1,189,200,paired labels,unresolved,Mass function conditions,check candidate record and its conditions,g12-ch11-random-variables-and-mass,g12-ch11-random-variables-and-mass-r1,185,2,196,2
+12,11,theorem,11.2,199,211,paired labels,unresolved,Density function conditions,check candidate record and its conditions,g12-ch11-density-and-cumulative-probability,g12-ch11-density-and-cumulative-probability-r1,195,2,207,2
+12,11,theorem,11.3,208,220,paired labels,unresolved,Mean of a transformed random variable,check entire topic for coverage or omission,g12-ch11-expectation-and-variance,,204,2,216,2
+12,12,definition,12.1,230,243,paired labels,unresolved,Binary operation,check candidate record and its conditions,g12-ch12-binary-operations-and-modular-arithmetic,g12-ch12-binary-operations-and-modular-arithmetic-r1,226,2,239,2
+12,12,definition,12.2,230,243,paired labels,unresolved,Algebraic structure,check entire topic for coverage or omission,g12-ch12-binary-operations-and-modular-arithmetic,,226,2,239,2
+12,12,definition,12.3,235,249,paired labels,see chapter summary comparison in revision-audit.json,Boolean matrix,check candidate record and its conditions,g12-ch12-binary-operations-and-modular-arithmetic,g12-ch12-binary-operations-and-modular-arithmetic-boolean,231,2,245,2
+12,12,definition,12.4,235,250,paired labels,unresolved,Join,check candidate record and its conditions,g12-ch12-binary-operations-and-modular-arithmetic,g12-ch12-binary-operations-and-modular-arithmetic-r3,231,2,246,2
+12,12,definition,12.5,236,250,paired labels,unresolved,Meet,check candidate record and its conditions,g12-ch12-binary-operations-and-modular-arithmetic,g12-ch12-binary-operations-and-modular-arithmetic-r4,232,2,246,2
+12,12,definition,12.6,237,252,paired labels,unresolved,Modular operations,check entire topic for coverage or omission,g12-ch12-binary-operations-and-modular-arithmetic,,233,2,248,2
+12,12,definition,12.7,241,256,paired labels,unresolved,Proposition,check entire topic for coverage or omission,g12-ch12-truth-tables-and-equivalence,,237,2,252,2
+12,12,definition,12.8,242,257,paired labels,unresolved,Simple and compound statements,check entire topic for coverage or omission,g12-ch12-truth-tables-and-equivalence,,238,2,253,2
+12,12,definition,12.9,242,257,paired labels,unresolved,Connectives,check entire topic for coverage or omission,g12-ch12-truth-tables-and-equivalence,,238,2,253,2
+12,12,definition,12.10,243,258,paired labels,unresolved,Statement formula,check entire topic for coverage or omission,g12-ch12-truth-tables-and-equivalence,,239,2,254,2
+12,12,definition,12.11,243,258,paired labels,unresolved,Truth table,check candidate record and its conditions,g12-ch12-truth-tables-and-equivalence,g12-ch12-truth-tables-and-equivalence-logic-table,239,2,254,2
+12,12,definition,12.12,243,258,paired labels,unresolved,Negation and logical operations,check candidate record and its conditions,g12-ch12-truth-tables-and-equivalence,g12-ch12-truth-tables-and-equivalence-logic-table,239,2,254,2
+12,12,definition,12.13,244,259,paired labels,unresolved,Conditional,check candidate record and its conditions,g12-ch12-truth-tables-and-equivalence,g12-ch12-truth-tables-and-equivalence-r1,240,2,255,2
+12,12,definition,12.14,245,261,paired labels,unresolved,Biconditional,check candidate record and its conditions,g12-ch12-truth-tables-and-equivalence,g12-ch12-truth-tables-and-equivalence-r2,241,2,257,2
+12,12,definition,12.15,245,261,paired labels,unresolved,Exclusive or,check entire topic for coverage or omission,g12-ch12-truth-tables-and-equivalence,,241,2,257,2
+12,12,definition,12.16,246,262,paired labels,see chapter summary comparison in revision-audit.json,Tautology,check candidate record and its conditions,g12-ch12-truth-tables-and-equivalence,g12-ch12-truth-tables-and-equivalence-classify,242,2,258,2
+12,12,definition,12.17,246,262,paired labels,see chapter summary comparison in revision-audit.json,Contradiction,check candidate record and its conditions,g12-ch12-truth-tables-and-equivalence,g12-ch12-truth-tables-and-equivalence-classify,242,2,258,2
+12,12,definition,12.18,246,262,paired labels,see chapter summary comparison in revision-audit.json,Contingency,check candidate record and its conditions,g12-ch12-truth-tables-and-equivalence,g12-ch12-truth-tables-and-equivalence-classify,242,2,258,2
+12,12,definition,12.19,247,263,paired labels,unresolved,Duality,check entire topic for coverage or omission,g12-ch12-truth-tables-and-equivalence,,243,2,259,2
+12,12,definition,12.20,248,264,paired labels,see chapter summary comparison in revision-audit.json,Logical equivalence,check candidate record and its conditions,g12-ch12-truth-tables-and-equivalence,g12-ch12-truth-tables-and-equivalence-classify,244,2,260,2
+12,12,theorem,12.1,232,246 246,multiple occurrences,see scope in revision-audit.json,Uniqueness of identity,check candidate record and its conditions,g12-ch12-binary-operations-and-modular-arithmetic,g12-ch12-binary-operations-and-modular-arithmetic-unique-unit,228,2,242 242,2
+12,12,theorem,12.2,232,246,paired labels,see scope in revision-audit.json,Uniqueness of inverse with associativity,check candidate record and its conditions,g12-ch12-binary-operations-and-modular-arithmetic,g12-ch12-binary-operations-and-modular-arithmetic-unique-inverse,228,2,242,2

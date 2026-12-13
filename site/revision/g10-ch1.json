@@ -1,0 +1,475 @@
+{
+  "grade": 10,
+  "chapter": 1,
+  "title": {
+    "en": "Relations and Functions",
+    "ta": "உறவுகளும் சார்புகளும்"
+  },
+  "topics": [
+    {
+      "id": "g10-ch1-section-1",
+      "route": "?class=10&chapter=g10-ch1&section=concepts&concept=0",
+      "title": {
+        "en": "Introduction",
+        "ta": "அறிமுகம்"
+      },
+      "section": "1.1",
+      "source": "site/data/g10-relations-concepts.js",
+      "type": "definition",
+      "intro": {
+        "en": "Read each pair as (pupil, club). The first entry tells you whose clubs to look for.",
+        "ta": "ஒவ்வொரு சோடியையும் (மாணவர், மன்றம்) எனப் படிக்கவும். முதல் உறுப்பு யாருடைய மன்றங்களைப் பார்க்க வேண்டும் எனக் காட்டுகிறது."
+      },
+      "rules": [],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 2,
+        "stem": {
+          "en": "Two friends each join one club. How many person–club pairs are recorded?",
+          "ta": "இரு நண்பர்கள் தலா ஒரு மன்றத்தில் சேர்கின்றனர். எத்தனை நபர்–மன்றச் சோடிகள்?"
+        },
+        "clue": {
+          "en": "«(p_i,c_i)»",
+          "ta": "«(p_i,c_i)»"
+        },
+        "solution": {
+          "en": "«n(\\{(p_1,c_1),(p_2,c_2)\\})=2»",
+          "ta": "«n(\\{(p_1,c_1),(p_2,c_2)\\})=2»"
+        },
+        "trap": 4,
+        "feedback": {
+          "en": "Count actual memberships. Each friend supplies one pair.",
+          "ta": "உண்மையில் சேர்ந்த விவரங்களை எண்ணுக. ஒவ்வொரு நண்பருக்கும் ஓர் இணை உண்டு."
+        }
+      },
+      "entries": [
+        "g10-ch1-section-1-r1"
+      ]
+    },
+    {
+      "id": "g10-ch1-section-2",
+      "route": "?class=10&chapter=g10-ch1&section=concepts&concept=1",
+      "title": {
+        "en": "Ordered pair",
+        "ta": "வரிசைச் சோடி"
+      },
+      "section": "1.2",
+      "source": "site/data/g10-relations-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Two ordered pairs are equal when their first entries match and their second entries match.",
+        "ta": "இரு வரிசைச் சோடிகளின் முதல் உறுப்புகள் சமமாகவும் இரண்டாம் உறுப்புகள் சமமாகவும் இருந்தால் அச்சோடிகள் சமம்."
+      },
+      "rules": [
+        "(a,b)=(c,d)\\iff a=c\\land b=d"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 5,
+        "stem": {
+          "en": "«(x+2,4)=(7,4)»  Find «x».",
+          "ta": "«(x+2,4)=(7,4)»  «x» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«x+2=7»",
+          "ta": "«x+2=7»"
+        },
+        "solution": {
+          "en": "«x=7-2=5»",
+          "ta": "«x=7-2=5»"
+        },
+        "trap": 7,
+        "feedback": {
+          "en": "The first coordinate includes an extra two. Undo that addition.",
+          "ta": "முதல் ஆயத்தில் இரண்டு கூட்டப்பட்டுள்ளது. அதைக் கழிக்கவும்."
+        }
+      },
+      "entries": [
+        "g10-ch1-section-2-r1"
+      ]
+    },
+    {
+      "id": "g10-ch1-section-3",
+      "route": "?class=10&chapter=g10-ch1&section=concepts&concept=2",
+      "title": {
+        "en": "Cartesian product",
+        "ta": "கார்டீசியன் பெருக்கல்"
+      },
+      "section": "1.3",
+      "source": "site/data/g10-relations-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "For finite sets, multiply the two set sizes to count the pairs.",
+        "ta": "முடிவுறு கணங்களில் சோடிகளின் எண்ணிக்கை காண இரு கணங்களின் உறுப்புகளின் எண்ணிக்கைகளைப் பெருக்கவும்."
+      },
+      "rules": [
+        "A\\times B=\\{(a,b):a\\in A,b\\in B\\}",
+        "n(A\\times B)=n(A)n(B)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 12,
+        "trap": 7,
+        "stem": {
+          "en": "A ticket combines one of 3 routes with one of 4 times. How many tickets are possible?",
+          "ta": "மூன்று வழிகளில் ஒன்றையும் நான்கு நேரங்களில் ஒன்றையும் தேர்ந்து பயணச்சீட்டு பெறலாம். எத்தனை வகைச் சீட்டுகள் உள்ளன?"
+        },
+        "hint": {
+          "en": "Each route allows every time.",
+          "ta": "ஒவ்வொரு வழிக்கும் எல்லா நேரங்களும் உண்டு."
+        },
+        "clue": {
+          "en": "Count ordered pairs of route and time.",
+          "ta": "வழி, நேரம் என்ற வரிசைச் சோடிகளை எண்ணுக."
+        },
+        "feedback": {
+          "en": "Adding counts a single choice from one list. A ticket needs both.",
+          "ta": "கூட்டினால் ஒரு பட்டியலிலிருந்து ஒரு தேர்வே கிடைக்கும். இரண்டும் தேவை."
+        },
+        "solution": {
+          "en": "Four choices for each of three routes give «3\\times4=12».",
+          "ta": "மூன்று வழிகளிலும் தலா நான்கு தேர்வுகள். «3\\times4=12»."
+        }
+      },
+      "entries": [
+        "g10-ch1-section-3-r1",
+        "g10-ch1-section-3-r2"
+      ]
+    },
+    {
+      "id": "g10-ch1-section-4",
+      "route": "?class=10&chapter=g10-ch1&section=concepts&concept=3",
+      "title": {
+        "en": "Relations",
+        "ta": "உறவுகள்"
+      },
+      "section": "1.4",
+      "source": "site/data/g10-relations-concepts.js",
+      "type": "definition",
+      "intro": {
+        "en": "A relation is a subset of the Cartesian product. Its domain collects the first entries and its range collects the second entries actually used.",
+        "ta": "உறவு என்பது கார்டீசியன் பெருக்கலின் உட்கணம். உறவில் இடம்பெறும் முதல் உறுப்புகளின் கணம் சார்பகம். இரண்டாம் உறுப்புகளின் கணம் வீச்சகம்."
+      },
+      "rules": [
+        "R\\subseteq A\\times B,\\quad 2^{n(A)n(B)}"
+      ],
+      "conditions": {
+        "en": "For finite sets the second expression counts all relations from A to B, including the empty relation.",
+        "ta": "முடிவுறு கணங்களுக்கு இரண்டாம் கோவை வெற்று உறவு உட்பட A இலிருந்து B க்கு உள்ள உறவுகளின் எண்ணிக்கை."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 2,
+        "stem": {
+          "en": "Find the domain size of «\\{(1,2),(1,3),(4,2)\\}».",
+          "ta": "«\\{(1,2),(1,3),(4,2)\\}» இன் சார்பகத்தில் எத்தனை உறுப்புகள்?"
+        },
+        "clue": {
+          "en": "«(x,y)\\mapsto x»",
+          "ta": "«(x,y)\\mapsto x»"
+        },
+        "solution": {
+          "en": "«n(\\{1,4\\})=2»",
+          "ta": "«n(\\{1,4\\})=2»"
+        },
+        "trap": 3,
+        "feedback": {
+          "en": "The first coordinate 1 occurs twice. List each input once.",
+          "ta": "முதல் ஆயம் 1 இருமுறை வருகிறது. ஒவ்வோர் உள்ளீட்டையும் ஒருமுறை எழுதுக."
+        }
+      },
+      "entries": [
+        "g10-ch1-section-4-r1"
+      ]
+    },
+    {
+      "id": "g10-ch1-section-5",
+      "route": "?class=10&chapter=g10-ch1&section=concepts&concept=4",
+      "title": {
+        "en": "Functions",
+        "ta": "சார்புகள்"
+      },
+      "section": "1.5",
+      "source": "site/data/g10-relations-concepts.js",
+      "type": "definition",
+      "intro": {
+        "en": "Check every input in A. Each needs exactly one arrow leaving it. A member of B may receive several arrows or none.",
+        "ta": "A-இன் ஒவ்வோர் உறுப்பிலிருந்தும் ஒரே ஓர் அம்பு புறப்பட வேண்டும். B-இன் ஓர் உறுப்பைப் பல அம்புகள் அடையலாம் அல்லது எந்த அம்பும் அடையாமல் இருக்கலாம்."
+      },
+      "rules": [
+        "f:A\\to B,\\quad x\\mapsto f(x)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 4,
+        "stem": {
+          "en": "A function has two inputs and two possible outputs per input. How many functions can be made?",
+          "ta": "இரு உள்ளீடுகள். ஒவ்வொன்றுக்கும் இரு வெளியீடுகளில் ஒன்றைத் தேர்ந்தெடுக்கலாம். எத்தனை சார்புகள் அமையும்?"
+        },
+        "clue": {
+          "en": "«f(a),f(b)\\in\\{0,1\\}»",
+          "ta": "«f(a),f(b)\\in\\{0,1\\}»"
+        },
+        "solution": {
+          "en": "«2\\cdot2=4»",
+          "ta": "«2\\cdot2=4»"
+        },
+        "trap": 2,
+        "feedback": {
+          "en": "Each input has two choices. Pair every first choice with each second choice.",
+          "ta": "ஒவ்வோர் உள்ளீட்டிற்கும் இரண்டு வாய்ப்புகள். முதல் தேர்வு ஒவ்வொன்றுடனும் இரண்டாம் தேர்வுகளை இணைக்கவும்."
+        }
+      },
+      "entries": [
+        "g10-ch1-section-5-r1"
+      ]
+    },
+    {
+      "id": "g10-ch1-section-6",
+      "route": "?class=10&chapter=g10-ch1&section=concepts&concept=5",
+      "title": {
+        "en": "Representation of functions",
+        "ta": "சார்புகளைக் குறிக்கும் முறை"
+      },
+      "section": "1.6",
+      "source": "site/data/g10-relations-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "The rule, ordered pairs, arrows, table and graph all preserve the same input–output matches.",
+        "ta": "விதி, வரிசைச் சோடிகள், அம்புக்குறிப் படம், அட்டவணை, வரைபடம் ஆகிய அனைத்திலும் உள்ளீடும் அதற்குரிய வெளியீடும் மாறுவதில்லை."
+      },
+      "rules": [
+        "\\{(x,f(x)):x\\in A\\}"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 9,
+        "stem": {
+          "en": "A graph passes through (3, 9). What is the table entry for input 3?",
+          "ta": "சார்பின் வரைபடத்தில் (3, 9) உள்ளது. அட்டவணையில் உள்ளீடு 3 இன் வெளியீடு என்ன?"
+        },
+        "clue": {
+          "en": "«(x,f(x))»",
+          "ta": "«(x,f(x))»"
+        },
+        "solution": {
+          "en": "«(3,f(3))=(3,9)\\implies f(3)=9»",
+          "ta": "«(3,f(3))=(3,9)\\implies f(3)=9»"
+        },
+        "trap": 3,
+        "feedback": {
+          "en": "Three is the input. Read the second coordinate for the output.",
+          "ta": "மூன்று உள்ளீடு. வெளியீட்டிற்கு இரண்டாம் ஆயத்தைப் பார்க்கவும்."
+        }
+      },
+      "entries": [
+        "g10-ch1-section-6-r1"
+      ]
+    },
+    {
+      "id": "g10-ch1-section-7",
+      "route": "?class=10&chapter=g10-ch1&section=concepts&concept=6",
+      "title": {
+        "en": "Types of functions",
+        "ta": "சார்புகளின் வகைகள்"
+      },
+      "section": "1.7",
+      "source": "site/data/g10-relations-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "On a function graph, a horizontal line that hits two points reveals two inputs with the same output. Such a function is many-one.",
+        "ta": "ஒரு சார்பின் வரைபடத்தைக் கிடைமட்டக் கோடு இரு புள்ளிகளில் சந்தித்தால் இரு உள்ளீடுகளுக்கும் ஒரே வெளியீடு உள்ளது. அது பலவற்றிற்கு ஒன்றான சார்பு."
+      },
+      "rules": [
+        "f(x_1)=f(x_2)\\implies x_1=x_2"
+      ],
+      "conditions": {
+        "en": "This implication tests one-to-one functions. Onto means every element of the codomain occurs as an output. Both properties give a bijection.",
+        "ta": "இது ஒன்றுக்கொன்று சார்புக்கான நிபந்தனை. துணைச் சார்பகத்தின் ஒவ்வொரு உறுப்பும் மதிப்பாக அமைந்தால் அது மேல் சார்பு. இரண்டும் அமைந்தால் இருபுறச் சார்பு."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "onto",
+          "type": "definition",
+          "title": {
+            "en": "Onto function",
+            "ta": "மேற்கோர்பு சார்பு"
+          },
+          "tex": "f(A)=B",
+          "text": {
+            "en": "For a function from A to B, every element of B must have a preimage. Two inputs may share an image.",
+            "ta": "A இலிருந்து B க்குச் செல்லும் சார்பில் B இன் ஒவ்வோர் உறுப்புக்கும் முன்பிம்பம் வேண்டும். இரு உறுப்புகளுக்கு ஒரே பிம்பம் இருக்கலாம்."
+          }
+        }
+      ],
+      "application": {
+        "answer": 3,
+        "stem": {
+          "en": "At least how many outputs must be available for a one-to-one map of three inputs?",
+          "ta": "மூன்று உள்ளீடுகளின் ஒன்றுக்கொன்று சார்புக்குக் குறைந்தது எத்தனை வெளியீடுகள் தேவை?"
+        },
+        "clue": {
+          "en": "«x\\ne y\\implies f(x)\\ne f(y)»",
+          "ta": "«x\\ne y\\implies f(x)\\ne f(y)»"
+        },
+        "solution": {
+          "en": "«n(f(A))=n(A)=3»",
+          "ta": "«n(f(A))=n(A)=3»"
+        },
+        "trap": 2,
+        "feedback": {
+          "en": "With only two outputs, two of the three inputs must share an image.",
+          "ta": "இரண்டு வெளியீடுகள் மட்டுமே எனில் மூன்று உள்ளீடுகளில் இரண்டிற்கு ஒரே பிம்பம் கிடைக்கும்."
+        }
+      },
+      "entries": [
+        "g10-ch1-section-7-r1"
+      ]
+    },
+    {
+      "id": "g10-ch1-section-8",
+      "route": "?class=10&chapter=g10-ch1&section=concepts&concept=7",
+      "title": {
+        "en": "Special cases of functions",
+        "ta": "சார்புகளின் சிறப்பு வகைகள்"
+      },
+      "section": "1.8",
+      "source": "site/data/g10-relations-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Both rules are real-valued because every output is a real number. A real-valued function can also have other rules.",
+        "ta": "இரு விதிகளிலும் எல்லா வெளியீடுகளும் மெய்யெண்கள். எனவே இவை மெய் மதிப்புச் சார்புகள். வேறு விதிகளும் மெய் மதிப்புச் சார்புகளைத் தரலாம்."
+      },
+      "rules": [
+        "I_A(x)=x,\\quad f(x)=c"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": -6,
+        "stem": {
+          "en": "«I(x)=x,\\ f(x)=-6»  Find «I(f(5))».",
+          "ta": "«I(x)=x,\\ f(x)=-6»  «I(f(5))» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«f(5)=-6»",
+          "ta": "«f(5)=-6»"
+        },
+        "solution": {
+          "en": "«I(-6)=-6»",
+          "ta": "«I(-6)=-6»"
+        },
+        "trap": 5,
+        "feedback": {
+          "en": "The identity keeps the value it receives. First evaluate the inner function.",
+          "ta": "சமனிச் சார்பு பெற்ற மதிப்பை மாற்றாது. முதலில் உள்ளிருக்கும் சார்பின் மதிப்பைக் காண்க."
+        }
+      },
+      "entries": [
+        "g10-ch1-section-8-r1"
+      ]
+    },
+    {
+      "id": "g10-ch1-section-9",
+      "route": "?class=10&chapter=g10-ch1&section=concepts&concept=8",
+      "title": {
+        "en": "Composition of functions",
+        "ta": "சார்புகளின் சேர்ப்பு"
+      },
+      "section": "1.9",
+      "source": "site/data/g10-relations-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Apply the right-hand function first. Its outputs must be allowed inputs for the next function. Changing the order can change the result.",
+        "ta": "முதலில் வலப்புறச் சார்பைப் பயன்படுத்தவும். அதன் வெளியீடுகள் அடுத்த சார்பின் சார்பகத்தில் இருக்க வேண்டும். வரிசை மாறினால் விடையும் மாறலாம்."
+      },
+      "rules": [
+        "(g\\circ f)(x)=g(f(x))"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 11,
+        "stem": {
+          "en": "«f(x)=2x,\\ g(x)=x+3»  Find «(g\\circ f)(4)».",
+          "ta": "«f(x)=2x,\\ g(x)=x+3»  «(g\\circ f)(4)» இன் மதிப்பு என்ன?"
+        },
+        "clue": {
+          "en": "«g(f(4))»",
+          "ta": "«g(f(4))»"
+        },
+        "solution": {
+          "en": "«g(8)=8+3=11»",
+          "ta": "«g(8)=8+3=11»"
+        },
+        "trap": 14,
+        "feedback": {
+          "en": "This applies g first. In g composed with f, evaluate f at the input first.",
+          "ta": "இது முதலில் g ஐப் பயன்படுத்துகிறது. இங்கு முதலில் உள்ளீட்டுக்கு f இன் மதிப்பு காண்க."
+        }
+      },
+      "entries": [
+        "g10-ch1-section-9-r1"
+      ]
+    },
+    {
+      "id": "g10-ch1-section-10",
+      "route": "?class=10&chapter=g10-ch1&section=concepts&concept=9",
+      "title": {
+        "en": "Graphs of linear, quadratic, cubic and reciprocal functions",
+        "ta": "நேரிய, இருபடி, முப்படி மற்றும் தலைகீழ்ச் சார்புகளின் வரைபடங்கள்"
+      },
+      "section": "1.10",
+      "source": "site/data/g10-relations-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "Use the vertical line test on any graph. A vertical line meeting the graph twice gives one input two outputs.",
+        "ta": "வரைபடத்தில் குத்துக்கோட்டுச் சோதனையைப் பயன்படுத்தவும். ஒரு குத்துக்கோடு வரைபடத்தை இருமுறை சந்தித்தால் ஒரே உள்ளீட்டுக்கு இரு வெளியீடுகள் கிடைக்கின்றன."
+      },
+      "rules": [
+        "y=mx+c,\\ y=x^2,\\ y=x^3,\\ y=\\frac1x\\ (x\\ne0)"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 2,
+        "stem": {
+          "en": "How many times does the line y = 4 meet the graph of «y=x^2»?",
+          "ta": "«y=x^2» வரைபடத்தை y = 4 எத்தனை புள்ளிகளில் வெட்டும்?"
+        },
+        "clue": {
+          "en": "«x^2=4»",
+          "ta": "«x^2=4»"
+        },
+        "solution": {
+          "en": "«x=\\pm2\\implies n=2»",
+          "ta": "«x=\\pm2\\implies n=2»"
+        },
+        "trap": 1,
+        "feedback": {
+          "en": "Opposite nonzero inputs have the same square. Check both branches.",
+          "ta": "குறி மட்டும் மாறிய இரு பூச்சியமற்ற எண்களின் வர்க்கம் சமம். இரு கிளைகளையும் பார்க்கவும்."
+        }
+      },
+      "entries": [
+        "g10-ch1-section-10-r1"
+      ]
+    }
+  ]
+}

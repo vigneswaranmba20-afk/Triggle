@@ -1,0 +1,200 @@
+{
+  "grade": 9,
+  "chapter": 6,
+  "title": {
+    "en": "Trigonometry",
+    "ta": "முக்கோணவியல்"
+  },
+  "topics": [
+    {
+      "id": "g9-ch6-section-6.1",
+      "route": "?class=9&chapter=g9-ch6&section=concepts&concept=0",
+      "title": {
+        "en": "Introduction to trigonometric ratios",
+        "ta": "முக்கோணவியல் விகிதங்கள்: அறிமுகம்"
+      },
+      "section": "6.1",
+      "source": "site/data/g9-trigonometry-concepts.js",
+      "type": "definition",
+      "intro": {
+        "en": "The hypotenuse is always across from the right angle. Opposite and adjacent describe the two shorter sides relative to the chosen acute angle. A ratio divides one length by another.",
+        "ta": "கர்ணம் எப்போதும் செங்கோணத்திற்கு எதிரே இருக்கும். தேர்ந்தெடுத்த குறுங்கோணத்தைப் பொறுத்து மற்ற இரு பக்கங்களின் பெயர்கள் எதிர்ப்பக்கம், அடுத்துள்ள பக்கம் என அமையும். ஒரு நீளத்தை மற்றொரு நீளத்தால் வகுத்தால் விகிதம் கிடைக்கும்."
+      },
+      "rules": [
+        "\\begin{aligned}\n\\sin\\theta&=\\frac{O}{H},&\\cos\\theta&=\\frac{A}{H}\\\\\n\\tan\\theta&=\\frac{O}{A},&\\cot\\theta&=\\frac{A}{O}\\\\\n\\sec\\theta&=\\frac{H}{A},&\\operatorname{cosec}\\theta&=\\frac{H}{O}\n\\end{aligned}"
+      ],
+      "conditions": {
+        "en": "For an acute angle θ, O and A are the opposite and adjacent legs. H is the hypotenuse, opposite the right angle.",
+        "ta": "குறுங்கோணம் θ க்கு O எதிர்ப்பக்கம், A அடுத்த பக்கம். செங்கோணத்திற்கு எதிரான கர்ணம் H."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 3,
+        "stem": {
+          "en": "A slope rises 12 m over 4 m horizontally. Find the tangent of its inclination.",
+          "ta": "4 மீ கிடைத்தொலைவில் 12 மீ உயர்கிறது. சாய்வுக் கோணத்தின் டேன்ஜன்ட் என்ன?"
+        },
+        "clue": {
+          "en": "«\\tan\\theta=\\frac OA»",
+          "ta": "«\\tan\\theta=\\frac OA»"
+        },
+        "solution": {
+          "en": "«\\tan\\theta=\\frac{12}{4}=3»",
+          "ta": "«\\tan\\theta=\\frac{12}{4}=3»"
+        },
+        "trap": 0.333,
+        "feedback": {
+          "en": "Check the order of the two legs. Rise belongs in the numerator.",
+          "ta": "பக்கங்களின் வரிசையைப் பார்க்கவும். உயரம் தொகுதியில் வரும்."
+        }
+      },
+      "entries": [
+        "g9-ch6-section-6.1-r1"
+      ]
+    },
+    {
+      "id": "g9-ch6-section-6.2",
+      "route": "?class=9&chapter=g9-ch6&section=concepts&concept=1",
+      "title": {
+        "en": "Trigonometric ratios of special angles",
+        "ta": "சில சிறப்புக் கோணங்களின் முக்கோணவியல் விகிதங்கள்"
+      },
+      "section": "6.2",
+      "source": "site/data/g9-trigonometry-concepts.js",
+      "type": "table",
+      "intro": {
+        "en": "For a circle of radius 1 centred at O, P is the point where the selected ray meets the circle. The horizontal coordinate x gives cosine and the vertical coordinate y gives sine. The right triangle may collapse at an endpoint, but the coordinates still make sense.",
+        "ta": "O-வை மையமாகக் கொண்ட ஓரலகு வட்டத்தில், தேர்ந்தெடுத்த கதிர் வட்டத்தைச் சந்திக்கும் புள்ளி P. கிடைமட்ட ஆயத்தொலைவு x என்பது cos மதிப்பு. செங்குத்து ஆயத்தொலைவு y என்பது sin மதிப்பு. 0°, 90° ஆகிய கோணங்களில் முக்கோணம் உருவாகாவிட்டாலும், ஆயத்தொலைவுகளுக்குப் பொருள் உண்டு."
+      },
+      "rules": [
+        "\\begin{array}{c|ccccc}\n\\theta &0^\\circ&30^\\circ&45^\\circ&60^\\circ&90^\\circ\\\\\\hline\n\\sin &0&\\frac12&\\frac1{\\sqrt2}&\\frac{\\sqrt3}2&1\\\\\n\\cos &1&\\frac{\\sqrt3}2&\\frac1{\\sqrt2}&\\frac12&0\\\\\n\\tan &0&\\frac1{\\sqrt3}&1&\\sqrt3&-\\\\\n\\cot &-&\\sqrt3&1&\\frac1{\\sqrt3}&0\\\\\n\\sec &1&\\frac2{\\sqrt3}&\\sqrt2&2&-\\\\\n\\operatorname{cosec}&-&2&\\sqrt2&\\frac2{\\sqrt3}&1\n\\end{array}"
+      ],
+      "conditions": {
+        "en": "A dash marks an undefined ratio. Its denominator is zero.",
+        "ta": "கோடிட்ட இடத்தில் பகுதி பூச்சியம் என்பதால் விகிதம் வரையறுக்கப்படவில்லை."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 6,
+        "trap": 12,
+        "stem": {
+          "en": "A 12 m ramp makes 30° with level ground. How many metres does it rise?",
+          "ta": "12 மீ நீளச் சாய்வுப்பாதை தரையுடன் 30° கோணம் அமைக்கிறது. உயரம் எத்தனை மீட்டர்?"
+        },
+        "hint": {
+          "en": "Which side is opposite the given angle?",
+          "ta": "கொடுத்த கோணத்தின் எதிர்ப்பக்கம் எது?"
+        },
+        "clue": {
+          "en": "Use the sine of 30°.",
+          "ta": "30° இன் சைன் மதிப்பைப் பயன்படுத்துக."
+        },
+        "feedback": {
+          "en": "12 m is the sloping length.",
+          "ta": "12 மீ என்பது சாய்வு நீளம்."
+        },
+        "solution": {
+          "en": "The rise is «12\\sin30^\\circ=6» m.",
+          "ta": "உயரம் «12\\sin30^\\circ=6» மீ."
+        }
+      },
+      "entries": [
+        "g9-ch6-section-6.2-r1"
+      ]
+    },
+    {
+      "id": "g9-ch6-section-6.3",
+      "route": "?class=9&chapter=g9-ch6&section=concepts&concept=2",
+      "title": {
+        "en": "Complementary angle ratios",
+        "ta": "நிரப்புக் கோணங்களுக்கான முக்கோணவியல் விகிதங்கள்"
+      },
+      "section": "6.3",
+      "source": "site/data/g9-trigonometry-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "The angles α (alpha) and β (beta) add to 90°, so each is the complement of the other. A side that is opposite α is adjacent to β. Look for ratios that divide the same two lengths in the same order.",
+        "ta": "α (ஆல்பா), β (பீட்டா) கோணங்களின் கூட்டுத்தொகை 90°. எனவே அவை ஒன்றுக்கொன்று நிரப்புக் கோணங்கள். α-க்கு எதிர்ப்பக்கமாக இருப்பது β-க்கு அடுத்துள்ள பக்கம். ஒரே இரு நீளங்களை ஒரே வரிசையில் வகுக்கும் விகிதங்களைக் கண்டறியுங்கள்."
+      },
+      "rules": [
+        "\\sin(90^\\circ-\\theta)=\\cos\\theta",
+        "\\tan(90^\\circ-\\theta)=\\cot\\theta",
+        "\\sec(90^\\circ-\\theta)=\\operatorname{cosec}\\theta"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 53,
+        "stem": {
+          "en": "For acute x, «\\sin x=\\cos37^\\circ». Find x in degrees.",
+          "ta": "குறுங்கோணம் x க்கு «\\sin x=\\cos37^\\circ». x எத்தனை பாகை?"
+        },
+        "clue": {
+          "en": "«\\sin x=\\cos(90^\\circ-x)»",
+          "ta": "«\\sin x=\\cos(90^\\circ-x)»"
+        },
+        "solution": {
+          "en": "«x=90^\\circ-37^\\circ=53^\\circ»",
+          "ta": "«x=90^\\circ-37^\\circ=53^\\circ»"
+        },
+        "trap": 37,
+        "feedback": {
+          "en": "Sine and cosine agree at complementary angles. The two angles add to a right angle.",
+          "ta": "நிரப்புக் கோணங்களின் சைன், கோசைன் மதிப்புகள் சமம். கோணங்களின் கூடுதல் ஒரு செங்கோணம்."
+        }
+      },
+      "entries": [
+        "g9-ch6-section-6.3-r1",
+        "g9-ch6-section-6.3-r2",
+        "g9-ch6-section-6.3-r3"
+      ]
+    },
+    {
+      "id": "g9-ch6-section-6.4",
+      "route": "?class=9&chapter=g9-ch6&section=concepts&concept=3",
+      "title": {
+        "en": "Using printed trigonometric tables",
+        "ta": "முக்கோணவியல் அட்டவணையைப் பயன்படுத்தும் முறை"
+      },
+      "section": "6.4",
+      "source": "site/data/g9-trigonometry-concepts.js",
+      "type": "formula",
+      "intro": {
+        "en": "The symbol ° marks degrees, ′ marks minutes of angle, and ″ marks seconds of angle. Find the degree row and the largest printed minute column that does not exceed the given minutes. Use the remaining minutes to read the mean difference. The table gives approximate values to four decimal places.",
+        "ta": "° என்பது பாகையையும், ′ என்பது கோண நிமிடத்தையும், ″ என்பது கோண நொடியையும் குறிக்கும். முதலில் பாகைக்குரிய வரிசையைப் பாருங்கள். கொடுத்த நிமிடத்தைவிட அதிகமாகாத மிகப்பெரிய நிமிட நிரலைத் தேர்ந்தெடுங்கள். மீதமுள்ள நிமிடத்திற்குப் பொது வித்தியாசத்தைப் படியுங்கள். அட்டவணை நான்கு தசம இடங்களுக்குத் தோராய மதிப்பைத் தருகிறது."
+      },
+      "rules": [
+        "1^\\circ=60',\\quad 1'=60''"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "application": {
+        "answer": 150,
+        "stem": {
+          "en": "How many minutes of angle are in 2°30′?",
+          "ta": "2°30′ இல் எத்தனை கோண நிமிடங்கள்?"
+        },
+        "clue": {
+          "en": "«1^\\circ=60'»",
+          "ta": "«1^\\circ=60'»"
+        },
+        "solution": {
+          "en": "«2\\cdot60+30=150»",
+          "ta": "«2\\cdot60+30=150»"
+        },
+        "trap": 230,
+        "feedback": {
+          "en": "A degree contains sixty minutes of angle.",
+          "ta": "ஒரு பாகையில் அறுபது கோண நிமிடங்கள் உள்ளன."
+        }
+      },
+      "entries": [
+        "g9-ch6-section-6.4-r1"
+      ]
+    }
+  ]
+}

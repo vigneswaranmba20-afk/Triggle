@@ -199,6 +199,16 @@
   accent-color:var(--bond-burgundy,#6E2933);
   cursor:pointer;
 }
+.g10ch4-vertex-angle{
+  min-height:44px;
+  max-width:100%;
+  padding:4px 8px;
+  font:inherit;
+  color:inherit;
+  border:1px solid currentColor;
+  background:var(--bond-paper,#fff);
+  border-radius:8px;
+}
 .g10ch4-slider-val{
   min-width:42px;
   text-align:right;

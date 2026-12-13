@@ -1,0 +1,121 @@
+{
+  "grade": 12,
+  "chapter": 5,
+  "title": {
+    "en": "Two Dimensional Analytical Geometry-II",
+    "ta": "இரு பரிமாண பகுமுறை வடிவியல் – II"
+  },
+  "topics": [
+    {
+      "id": "g12-ch5-circle-tangent-normal",
+      "route": "#concept/g12-ch5-circle-tangent-normal",
+      "title": {
+        "en": "Locate a circle and find its tangent",
+        "ta": "வட்டத்தையும் அதன் தொடுகோட்டையும் கண்டறிதல்"
+      },
+      "section": "5.2",
+      "source": "development/g12/infinity/geometry.py",
+      "type": "formula",
+      "intro": {
+        "en": "Every circle point is the same distance from its centre. The normal at a point follows its radius, and the tangent is perpendicular to that radius.",
+        "ta": "வட்டத்தின் ஒவ்வொரு புள்ளியும் மையத்திலிருந்து சம தொலைவில் உள்ளது. ஒரு புள்ளியில் செங்குத்துக்கோடு ஆரத்தின் திசையிலும் தொடுகோடு அதற்குச் செங்குத்தாகவும் அமையும்."
+      },
+      "rules": [
+        "(x-h)^2+(y-k)^2=r^2,\\quad r>0",
+        "(u-h)(x-u)+(v-k)(y-v)=0",
+        "d=\\dfrac{|c|}{\\sqrt{1+m^2}},\\quad d=a>0\\iff c^2=a^2(1+m^2),\\ a>0"
+      ],
+      "conditions": {
+        "en": "The contact point (u,v) lies on the circle. A line y = mx + c touches a circle of radius a centred at the origin exactly when its distance d from the origin is a.",
+        "ta": "தொடுபுள்ளி (u,v) வட்டத்தில் அமையும். ஆதியை மையமாகவும் a ஐ ஆரமாகவும் கொண்ட வட்டத்திற்கு y = mx + c தொடுகோடாக அமைய ஆதியிலிருந்து அதன் தொலைவு d = a ஆக வேண்டும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch5-circle-tangent-normal-r1",
+        "g12-ch5-circle-tangent-normal-r2",
+        "g12-ch5-circle-tangent-normal-r3"
+      ]
+    },
+    {
+      "id": "g12-ch5-focus-and-directrix",
+      "route": "#concept/g12-ch5-focus-and-directrix",
+      "title": {
+        "en": "Build a conic by measuring distances",
+        "ta": "தொலைவுகளின் விகிதத்தால் கூம்பு வளைவரையை அமைத்தல்"
+      },
+      "section": "5.3, 5.4",
+      "source": "development/g12/infinity/geometry.py",
+      "type": "formula",
+      "intro": {
+        "en": "A conic can be described by a fixed point, the focus, and a fixed line, the directrix. Move a point so the ratio of its distances to them stays fixed. That ratio is its eccentricity.",
+        "ta": "குவியம் என்ற நிலையான புள்ளியையும் இயக்குவரை என்ற நிலையான கோட்டையும் கொண்டு கூம்பு வளைவரையை விளக்கலாம். அவற்றிலிருந்து ஒரு புள்ளியின் தொலைவுகளின் விகிதம் மாறாமல் நகர்த்துக. அவ்விகிதமே மையத்தொலைத் தகவு."
+      },
+      "rules": [
+        "PF=e\\,\\operatorname{dist}(P,L)",
+        "e=1:\\ y^2=4ax,\\quad a>0"
+      ],
+      "conditions": null,
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch5-focus-and-directrix-r1",
+        "g12-ch5-focus-and-directrix-r2"
+      ]
+    },
+    {
+      "id": "g12-ch5-ellipse-hyperbola-parameters",
+      "route": "#concept/g12-ch5-ellipse-hyperbola-parameters",
+      "title": {
+        "en": "Axes, tangents, normals and real-life conics",
+        "ta": "கூம்பு வளைவரைகளின் அச்சுகள், தொடுகோடுகள், செங்குத்துக்கோடுகள், பயன்பாடுகள்"
+      },
+      "section": "5.3, 5.5, 5.6, 5.7",
+      "source": "development/g12/infinity/geometry.py",
+      "type": "formula",
+      "intro": {
+        "en": "Conics unify ellipses, parabolas, and hyperbolas through eccentricity, parametric coordinates, tangency conditions, and reflective geometry used in bridges, mirrors, whispering galleries, and cooling towers.",
+        "ta": "மையத்தொலைத் தகவு, அளபுரு ஆயத்தொலைகள், தொடுகோட்டு நிபந்தனைகள், பாலங்கள், ஆடிகள், எதிரொலி அரங்குகள், குளிரூட்டும் கோபுரங்கள் ஆகியவற்றில் பயன்படும் எதிரொளிப்புப் பண்புகள் மூலம் கூம்பு வளைவரைகள் ஒன்றிணைகின்றன."
+      },
+      "rules": [
+        "\\dfrac{x^2}{a^2}+\\dfrac{y^2}{b^2}=1\\quad (c^2=a^2-b^2)",
+        "\\dfrac{x^2}{a^2}-\\dfrac{y^2}{b^2}=1\\quad (c^2=a^2+b^2)",
+        "y^2=4ax:\\quad yt=x+at^2,\\quad c=\\dfrac{a}{m}\\ (m\\ne 0)",
+        "y+tx=2at+at^3",
+        "\\dfrac{xx_0}{a^2}\\pm\\dfrac{yy_0}{b^2}=1",
+        "c^2=a^2m^2+b^2",
+        "c^2=a^2m^2-b^2,\\qquad a^2m^2>b^2"
+      ],
+      "conditions": {
+        "en": "Use a,b > 0 and a ≥ b for the horizontal ellipse. In the tangent conditions c is the intercept of y = mx + c, distinct from the focal distance. The point (x₀,y₀) must lie on the conic.",
+        "ta": "கிடை நீள்வட்டத்திற்கு a,b > 0, a ≥ b. தொடுகோட்டு நிபந்தனைகளில் c என்பது y = mx + c இன் வெட்டுத்துண்டு. அது குவியத் தொலைவு அல்ல. (x₀,y₀) கூம்பு வளைவில் அமைய வேண்டும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "ideas": [
+        {
+          "id": "parametric",
+          "type": "formula",
+          "title": {
+            "en": "Parametric forms",
+            "ta": "துணையலகு வடிவங்கள்"
+          },
+          "tex": "\\begin{aligned}P&=(at^2,2at)\\\\E&=(a\\cos t,b\\sin t)\\\\H&=(a\\sec t,b\\tan t)\\end{aligned}",
+          "text": {
+            "en": "For the displayed horizontal parabola, ellipse and hyperbola respectively. Use positive a and b. Exclude zeros of cosine for H.",
+            "ta": "முறையே இங்குள்ள கிடை அச்சுப் பரவளையம், நீள்வட்டம், அதிபரவளையம். a, b மிகை. H இல் கோசைன் பூச்சியமாகக் கூடாது."
+          }
+        }
+      ],
+      "entries": [
+        "g12-ch5-ellipse-hyperbola-parameters-r1",
+        "g12-ch5-ellipse-hyperbola-parameters-r2",
+        "g12-ch5-ellipse-hyperbola-parameters-r3",
+        "g12-ch5-ellipse-hyperbola-parameters-r4",
+        "g12-ch5-ellipse-hyperbola-parameters-r5",
+        "g12-ch5-ellipse-hyperbola-parameters-r6",
+        "g12-ch5-ellipse-hyperbola-parameters-r7"
+      ]
+    }
+  ]
+}

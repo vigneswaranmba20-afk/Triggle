@@ -1,0 +1,47 @@
+.revision-entry,.study-tools a{color:#166353;font-weight:650;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;overflow-wrap:anywhere}
+.revision-entry:hover,.study-tools a:hover{text-decoration:underline}
+.study-tools,.study-experiment{max-width:100%;min-width:0;font-size:1rem;line-height:1.6;color:#181b20;overflow-wrap:anywhere}
+.study-tools p,.study-experiment p{margin:.55rem 0}
+.study-tools .study-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#e8f1eb;padding:4px;border-radius:12px;margin:.6rem 0}
+.study-tools button,.study-experiment button{font:inherit;line-height:1.4;min-height:44px;max-width:100%;border:1px solid #64776b;background:#fff;color:#166353;border-radius:9px;padding:.45rem .75rem;cursor:pointer}
+.study-tabs button{border:0;font-weight:650;background:transparent}
+.study-tools button[aria-selected=true],.study-experiment button[aria-pressed=true]{background:#166353;color:white}
+.study-tools :focus-visible,.study-experiment :focus-visible,.revision-entry:focus-visible{outline:3px solid #a85c09;outline-offset:2px}
+.study-tools .study-lead{padding:.35rem 0 .5rem;border-bottom:1px solid #d9e5dc}
+.study-tools .study-lead a{font-size:.9rem}
+.study-tools .study-equation,.study-experiment .study-equation{max-width:100%;padding:.4rem 0;overflow:auto;contain:paint;isolation:isolate}
+.study-equation .katex-display{margin:.25em 0;width:max-content;min-width:100%}
+.study-experiment .study-prompt{font-weight:650;color:#166353}
+.study-experiment label{display:block;margin:.45rem 0}
+.study-experiment input[type=range]{display:block;width:100%;min-height:44px;accent-color:#166353}
+.study-experiment svg{width:100%;max-width:340px;display:block;margin:auto}
+.study-experiment .study-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:.55rem 0}
+.study-experiment .study-observation{border-left:3px solid #72a985;padding-left:.7rem}
+.study-experiment[hidden],.study-tools [hidden],.study-away{display:none!important}
+.study-experiment{margin-bottom:1rem}
+.study-experiment .study-return{display:block;margin:1rem 0}
+.study-apply .study-help{display:block;text-align:start;background:transparent;border:0;padding:.55rem 0;font-weight:600}
+.study-help::before{content:"▸ ";speak:never}
+.study-help[aria-expanded=true]::before{content:"▾ "}
+.study-apply p[hidden]{display:none!important}
+.study-apply{margin-block:1rem;padding-block:.75rem;border-block:1px solid #d6e4d9}
+.study-apply input{width:8rem;max-width:100%;min-height:44px;border:1px solid #64776b;border-radius:.5rem;font:inherit;padding:.5rem}
+.study-apply .study-equation{padding:0}
+.study-apply button{min-width:44px}
+.study-apply .study-actions button:has(.study-equation){overflow:auto}
+.study-lead .study-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.2rem}
+.study-lead section{scroll-margin-top:5rem}
+.study-tools[data-topic="g10-ch2-special"] .study-tabs{margin:0;padding:0}
+/* Keep the exponent classification and first example together on short phones. */
+@media(max-width:355px){
+  .study-tools[data-topic="g9-ch3-what-is-polynomial"] .study-tabs{margin:0;padding:0}
+  .sp2-panel:has(.study-tools[data-topic="g9-ch3-what-is-polynomial"]) .g9a-rule{margin-bottom:4px}
+  .sp2-panel:has(.study-tools[data-topic="g9-ch3-what-is-polynomial"]) .g9a-stage{margin-top:4px;padding-block:4px}
+  .sp2-panel:has(.study-tools[data-topic="g9-ch3-what-is-polynomial"]){
+    & .g9a-powers{margin-block:2px;gap:3px}
+    & .g9a-chip{padding-block:3px}
+    & .g9a-expression .triggle-tex-display{margin:0;padding-block:2px}
+    & .g9a-expression .katex-display{margin:0}
+    & .g9a-option{min-height:44px}
+  }
+}

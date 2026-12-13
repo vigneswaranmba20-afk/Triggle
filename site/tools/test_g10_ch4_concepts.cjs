@@ -160,6 +160,21 @@ for(const phi of [-135,-100,-72,-45]){
   close(ang,40,1e-6);
 }
 
+// Traverse the full rendered domain, including the transition through a diameter.
+for(let theta=40;theta<=120;theta+=5){
+  const q=[102,126],r=[218,126];
+  const {O,R,I}=labs.math.circumcircleArc(q,r,theta);
+  assert.equal(Math.sign(O[1]-q[1]),Math.sign(theta-90));
+  for(let phi=-135;phi<=-45;phi++){
+    const p=[O[0]+R*Math.cos(phi*Math.PI/180),O[1]+R*Math.sin(phi*Math.PI/180)];
+    assert(p[1]<q[1] && I[1]>q[1]);
+    const direction=([x,y])=>Math.atan2(y-p[1],x-p[0])*180/Math.PI;
+    close(direction(q)-direction(r),theta,1e-6);
+    close(direction(q)-direction(I),theta/2,1e-6);
+    close(direction(I)-direction(r),theta/2,1e-6);
+  }
+}
+
 // 10. Pythagoras & Converse + ladder check
 assert.equal(labs.math.pythagorasCheck(3,4,5).kind,'right');
 assert.equal(labs.math.pythagorasCheck(3,4,4.2).kind,'acute');

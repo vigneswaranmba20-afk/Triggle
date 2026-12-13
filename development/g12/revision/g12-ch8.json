@@ -1,0 +1,107 @@
+{
+  "grade": 12,
+  "chapter": 8,
+  "title": {
+    "en": "Differentials and Partial Derivatives",
+    "ta": "வகையீடுகள் மற்றும் பகுதி வகைக்கெழுக்கள்"
+  },
+  "topics": [
+    {
+      "id": "g12-ch8-differentials-and-linearization",
+      "route": "#concept/g12-ch8-differentials-and-linearization",
+      "title": {
+        "en": "Linearization, tangent planes and approximation error",
+        "ta": "நேரியல் தோராயம், தொடுதளம், தோராயப் பிழை"
+      },
+      "section": "8.2, 8.6",
+      "source": "development/g12/infinity/calculus.py",
+      "type": "formula",
+      "intro": {
+        "en": "Near a point, a smooth curve behaves like its tangent line and a smooth surface behaves like its tangent plane. The differential predicts the linear change; subtracting it from the exact change reveals the curvature error.",
+        "ta": "ஒரு புள்ளிக்கு அருகில் மிருதுவான வளைவரை அதன் தொடுகோட்டைப் போலவும் மேற்பரப்பு அதன் தொடுதளத்தைப் போலவும் செயல்படும். வகையீடு நேரியல் மாற்றத்தைக் கணிக்கும்; துல்லிய மாற்றத்திலிருந்து அதைக் கழித்தால் வளைவுப் பிழை தெரியும்."
+      },
+      "rules": [
+        "L(x)=f(a)+f'(a)(x-a)",
+        "dy=f'(a)\\,dx,\\qquad \\Delta y=f(a+dx)-f(a)",
+        "L(x,y)=f(a,b)+f_x(a,b)(x-a)+f_y(a,b)(y-b)",
+        "df=f_x\\,dx+f_y\\,dy"
+      ],
+      "conditions": {
+        "en": "Assume differentiability at the base point and use small increments for approximation.",
+        "ta": "அடிப்புள்ளியில் வகையிடத்தக்க தன்மை தேவை. தோராயத்திற்குச் சிறு மாற்றங்களைப் பயன்படுத்துக."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch8-differentials-and-linearization-r1",
+        "g12-ch8-differentials-and-linearization-r2",
+        "g12-ch8-differentials-and-linearization-r3",
+        "g12-ch8-differentials-and-linearization-r4"
+      ]
+    },
+    {
+      "id": "g12-ch8-two-variable-limits",
+      "route": "#concept/g12-ch8-two-variable-limits",
+      "title": {
+        "en": "Approach a point along more than one path",
+        "ta": "ஒரு புள்ளியைப் பல பாதைகளில் அணுகுதல்"
+      },
+      "section": "8.4",
+      "source": "development/g12/infinity/calculus.py",
+      "type": "formula",
+      "intro": {
+        "en": "A two-variable limit must give the same result no matter how the input pair approaches the point. A pair of paths can disprove a limit. A bound that works for all paths can establish one.",
+        "ta": "உள்ளீட்டுச் சோடி எவ்வழியில் புள்ளியை அணுகினாலும் இருமாறி எல்லை ஒரே மதிப்பாக இருக்க வேண்டும். இரு பாதைகளால் எல்லை இல்லை என நிறுவலாம். எல்லாப் பாதைகளுக்கும் பொருந்தும் வரம்பால் எல்லை உண்டு என நிறுவலாம்."
+      },
+      "rules": [
+        "g(x,y)=\\dfrac{xy}{x^2+y^2}",
+        "|xy|\\le\\dfrac{1}{2}(x^2+y^2)"
+      ],
+      "conditions": {
+        "en": "The quotient excludes the origin. Distinct limits along two paths rule out a limit.",
+        "ta": "ஈவில் ஆதிப்புள்ளி விலக்கப்படும். இரு பாதைகளில் எல்லைகள் வேறுபட்டால் எல்லை இல்லை."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch8-two-variable-limits-r1",
+        "g12-ch8-two-variable-limits-r2"
+      ]
+    },
+    {
+      "id": "g12-ch8-partial-derivative-slices",
+      "route": "#concept/g12-ch8-partial-derivative-slices",
+      "title": {
+        "en": "Partial derivatives, multivariable chain rule and Euler’s theorem",
+        "ta": "பகுதி வகைக்கெழுக்கள், பலமாறிச் சங்கிலி விதி, ஆய்லர் தேற்றம்"
+      },
+      "section": "8.3, 8.5, 8.6",
+      "source": "development/g12/infinity/calculus.py",
+      "type": "formula",
+      "intro": {
+        "en": "Freezing one coordinate turns a surface into a slice whose slope is a partial derivative. When both coordinates move along a parameter path or under homogeneous scaling, the chain rule and Euler’s theorem combine those slices.",
+        "ta": "ஒரு ஆயத்தொலையை நிலைநிறுத்தினால் மேற்பரப்பு ஒரு வெட்டு வளைவரையாகி அதன் சாய்வு பகுதி வகைக்கெழுவாகும். இரு ஆயத்தொலைகளும் அளபுருப் பாதையில் மாறும்போது அல்லது சமபடித்தான அளவு மாற்றத்தில் சங்கிலி விதியும் ஆய்லர் தேற்றமும் அவ்வெட்டுகளை இணைக்கின்றன."
+      },
+      "rules": [
+        "\\dfrac{dw}{dt}=w_x\\dfrac{dx}{dt}+w_y\\dfrac{dy}{dt}",
+        "\\dfrac{\\partial w}{\\partial u}=w_x\\dfrac{\\partial x}{\\partial u}+w_y\\dfrac{\\partial y}{\\partial u}",
+        "\\dfrac{dy}{dx}=-\\dfrac{F_x}{F_y}\\ (F_y\\ne 0)",
+        "f(tx,ty)=t^k f(x,y)\\implies x f_x+y f_y=k f",
+        "f=g(u),\\ g'(u)\\ne0\\implies x u_x+y u_y=k\\,\\dfrac{g(u)}{g'(u)}"
+      ],
+      "conditions": {
+        "en": "Apply Euler’s rule to a differentiable homogeneous function of degree k. In the implicit formula Fᵧ must be nonzero.",
+        "ta": "படி k உடைய வகையிடத்தக்க சமபடித்தான சார்புக்கு ஆய்லர் விதியைப் பயன்படுத்துக. மறைமுக வகையிடலில் Fᵧ பூச்சியமற்றதாக வேண்டும்."
+      },
+      "verification": "review-pending",
+      "applicable": true,
+      "entries": [
+        "g12-ch8-partial-derivative-slices-r1",
+        "g12-ch8-partial-derivative-slices-r2",
+        "g12-ch8-partial-derivative-slices-r3",
+        "g12-ch8-partial-derivative-slices-r4",
+        "g12-ch8-partial-derivative-slices-r5"
+      ]
+    }
+  ]
+}
