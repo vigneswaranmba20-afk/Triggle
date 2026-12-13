@@ -86,21 +86,33 @@ async function concept(p,r){
     if(r.transfer==='authored'||r.transfer==='linked'){
       const box=p.locator('.study-apply');
       assert.equal(await box.count(),1);
-      assert.equal(await box.locator('details').count(),3);
-      await box.locator('details').evaluateAll(ds=>ds.forEach(d=>d.open=true));
+      const steps=await box.locator('button.study-help').all();
+      assert.equal(steps.length,3);
+      assert.equal(await box.locator('[aria-live="polite"][aria-atomic="true"]').count(),1);
+      if(r.grade===10&&r.chapter===1){
+        assert.equal(await p.locator('[data-panel] [role=status]').count(),1);
+        assert.equal(await box.locator('[role=status]').count(),0);
+      }
+      for(const toggle of steps){
+        const body=p.locator('#'+await toggle.getAttribute('aria-controls'));
+        assert(await body.isHidden());
+        await toggle.press('Enter');
+        assert.equal(await toggle.getAttribute('aria-expanded'),'true');
+        assert(await body.isVisible()&&(await body.innerText()).trim());
+      }
       await check(p,lang+' hints');
       if(r.transfer==='authored'){
         const a=require('./applications.cjs')[r.id];
         for(const value of [a.trap??(a.answer+1),a.answer]){
           await box.locator('input').fill(String(value));
-          await box.locator('button').first().click();
-          if(value===a.trap)assert((await box.locator('[role=status]').textContent()).includes(a.feedback[lang].split('«')[0]));
-          assert.equal(await box.locator('[role=status] strong').textContent(),value!==a.answer?(lang==='en'?'Check your reasoning':'காரணத்தைச் சரிபார்க்கவும்'):(lang==='en'?'Correct':'சரி'));
+          await box.locator('form button').first().click();
+          if(value===a.trap)assert((await box.locator('[aria-live="polite"][aria-atomic="true"]').textContent()).includes(a.feedback[lang].split('«')[0]));
+          assert.equal(await box.locator('[aria-live="polite"][aria-atomic="true"] strong').textContent(),value!==a.answer?(lang==='en'?'Check your reasoning':'காரணத்தைச் சரிபார்க்கவும்'):(lang==='en'?'Correct':'சரி'));
         }
       }else{
-        for(const b of await box.locator('button').all()){
+        for(const b of await box.locator('form button').all()){
           await b.click();
-          assert((await box.locator('[role=status]').textContent()).trim());
+          assert((await box.locator('[aria-live="polite"][aria-atomic="true"]').textContent()).trim());
         }
       }
     }

@@ -296,7 +296,10 @@
       "rules": [
         "\\gcd(a^m, a^n) = a^{\\min(m,n)}"
       ],
-      "conditions": null,
+      "conditions": {
+        "en": "Use nonnegative integer exponents on the same factor. For a numerical base take a positive integer.",
+        "ta": "ஒரே காரணிக்கு எதிர்க்குறியற்ற முழு எண் அடுக்குகளைப் பயன்படுத்துக. எண் அடிமானமாக இருந்தால் மிகை முழு எண்ணை எடுத்துக்கொள்க."
+      },
       "verification": "review-pending",
       "applicable": true,
       "entries": [

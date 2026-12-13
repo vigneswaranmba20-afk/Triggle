@@ -275,7 +275,10 @@
       "rules": [
         "\\angle BAD=\\angle DAC \\implies \\dfrac{AB}{AC}=\\dfrac{BD}{DC}"
       ],
-      "conditions": null,
+      "conditions": {
+        "en": "D lies strictly between B and C. Use the internal bisector at A.",
+        "ta": "D என்பது B, C ஆகியவற்றுக்கு இடைப்பட்ட புள்ளி. A இல் உள்ள உட்கோண இருசமவெட்டியைப் பயன்படுத்துக."
+      },
       "verification": "review-pending",
       "applicable": true,
       "application": {
@@ -314,7 +317,10 @@
       "rules": [
         "\\begin{aligned}&\\triangle ABC\\text{ valid and }\\dfrac{AB}{AC}=\\dfrac{BD}{DC}\\\\&\\implies\\angle BAD=\\angle DAC\\end{aligned}"
       ],
-      "conditions": null,
+      "conditions": {
+        "en": "D must lie between B and C on the opposite side.",
+        "ta": "எதிர்ப்பக்கத்தில் B, C ஆகியவற்றுக்கு இடையே D இருக்க வேண்டும்."
+      },
       "verification": "review-pending",
       "applicable": true,
       "application": {

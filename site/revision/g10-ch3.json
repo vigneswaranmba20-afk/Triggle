@@ -65,7 +65,10 @@
       "rules": [
         "\\begin{aligned}f(x)&=g(x)q(x)+r(x)\\\\r(x)&=0\\text{ or }\\deg r(x)<\\deg g(x)\\end{aligned}"
       ],
-      "conditions": null,
+      "conditions": {
+        "en": "The divisor polynomial must be nonzero. The remainder may be zero.",
+        "ta": "வகுக்கும் பல்லுறுப்புக்கோவை பூச்சியமாக இருக்கக் கூடாது. மீதி பூச்சியமாக இருக்கலாம்."
+      },
       "verification": "review-pending",
       "applicable": true,
       "application": {
@@ -107,7 +110,10 @@
       "rules": [
         "\\begin{aligned}&\\operatorname{LCM}(f,g)\\times\\operatorname{GCD}(f,g)\\\\&=f(x)\\cdot g(x)\\end{aligned}"
       ],
-      "conditions": null,
+      "conditions": {
+        "en": "For nonzero polynomials use the same factors, including signs and constants, on both sides. Making both the GCD and LCM monic can change the product.",
+        "ta": "பூச்சியமற்ற பல்லுறுப்புக்கோவைகளுக்கு இருபுறமும் குறிகள், மாறிலிகள் உட்பட ஒரே காரணிகளைப் பயன்படுத்துக. மீ.பொ.வ., மீ.பொ.ம. இரண்டிலும் தலைமைக்கெழுவை 1 ஆக மாற்றினால் பெருக்கற்பலன் மாறலாம்."
+      },
       "verification": "review-pending",
       "applicable": true,
       "application": {
@@ -279,7 +285,10 @@
       "rules": [
         "\\begin{aligned}x^2-(\\alpha+\\beta)x+\\alpha\\beta&=0\\\\\\alpha+\\beta=-\\dfrac{b}{a},\\quad\\alpha\\beta&=\\dfrac{c}{a}\\end{aligned}"
       ],
-      "conditions": null,
+      "conditions": {
+        "en": "Use a nonzero leading coefficient a and count a repeated root twice.",
+        "ta": "தலைமைக்கெழு a பூச்சியமாக இருக்கக் கூடாது. சமமான இரு மூலங்களையும் தனித்தனியாக எண்ணுக."
+      },
       "verification": "review-pending",
       "applicable": true,
       "application": {
@@ -453,7 +462,10 @@
       "rules": [
         "\\begin{aligned}\\text{Direct: }y&=kx\\;\\left(\\dfrac{y}{x}=k\\right)\\\\\\text{Inverse: }xy&=k\\;\\left(y=\\dfrac{k}{x}\\right)\\quad(k>0)\\end{aligned}"
       ],
-      "conditions": null,
+      "conditions": {
+        "en": "Use x ≠ 0 for the ratio and for inverse variation. The direct relation y = kx also includes the origin.",
+        "ta": "விகிதத்திற்கும் எதிர் விகிதத்திற்கும் x ≠ 0 என்க. நேர் விகிதத் தொடர்பான y = kx ஆதிப்புள்ளியையும் உள்ளடக்கும்."
+      },
       "verification": "review-pending",
       "applicable": true,
       "application": {

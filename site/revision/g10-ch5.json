@@ -374,8 +374,8 @@
         "\\begin{aligned}y-y_1&=m(x-x_1)\\\\\\dfrac{y-y_1}{y_2-y_1}&=\\dfrac{x-x_1}{x_2-x_1}\\end{aligned}"
       ],
       "conditions": {
-        "en": "For a vertical line use x = x₁. Do not divide by zero.",
-        "ta": "செங்குத்துக் கோட்டிற்கு x = x₁. பூச்சியத்தால் வகுக்கக் கூடாது."
+        "en": "For distinct points use x = x₁ on a vertical line and y = y₁ on a horizontal line. The ratio form needs both coordinate differences to be nonzero.",
+        "ta": "வெவ்வேறு இரு புள்ளிகளுக்குச் செங்குத்துக் கோடு எனில் x = x₁, கிடைமட்டக் கோடு எனில் y = y₁. விகித வடிவில் இரு ஆய வேறுபாடுகளும் பூச்சியமற்றவையாக இருக்க வேண்டும்."
       },
       "verification": "review-pending",
       "applicable": true,

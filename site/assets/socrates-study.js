@@ -34,7 +34,10 @@
     attempts.set(id,saved);
     section.append(el('h3','',t('Try a new situation','புதிய சூழலில் முயல்க')),prose(item.stem[lang]));
     const feedback=el('div','study-observation');
-    feedback.setAttribute('role','status');
+    // Leave the host lesson's status region responsible for its own check.
+    feedback.setAttribute('aria-live','polite');
+    feedback.setAttribute('aria-atomic','true');
+    if(!panel.querySelector('[role=status]'))feedback.setAttribute('role','status');
     const form=el('form','study-actions');
     function evaluate(value){
       const option=item.options?.find(o=>o.id===value);
@@ -65,12 +68,23 @@
     if(saved.value!==undefined)evaluate(saved.value);
     section.append(form,feedback);
     const steps=[
-      [t('Hint','குறிப்பு'),item.hint||topic.conditions||topic.intro],
+      [t('Application hint','பயன்பாட்டுக் குறிப்பு'),item.hint||topic.conditions||topic.intro],
       [t('A closer look','மேலும் ஒரு குறிப்பு'),item.clue||topic.conditions||topic.intro],
       [t('Worked explanation','விளக்கத்துடன் தீர்வு'),item.solution]
     ];
-    for(const [label,copy] of steps){
-      const help=el('details');help.append(el('summary','',label),prose(copy[lang]));section.append(help);
+    // Keep the lesson's own expandable proof separate from application help.
+    for(const [i,[label,copy]] of steps.entries()){
+      const toggle=el('button','study-help',label),body=prose(copy[lang]);
+      body.id='study-help-'+id+'-'+i;
+      toggle.type='button';
+      toggle.setAttribute('aria-controls',body.id);
+      const display=open=>{
+        body.hidden=!open;
+        toggle.setAttribute('aria-expanded',String(open));
+      };
+      display(false);
+      toggle.onclick=()=>display(body.hidden);
+      section.append(toggle,body);
     }
     const bottom=panel.querySelector('.concept-nav-bottom');
     if(bottom)bottom.before(section);else panel.append(section);
@@ -90,7 +104,7 @@
       const topic=topics[index];
       if(!topic)return;
       const id=topic.id;
-      const native=panel.querySelector('.study-legacy-scene,.g9a-lab,.statistics-studio,.probability-demo,.sp2-demo,.lab,.fusion-ch4-explorer,[data-study-scene],.athena');
+      const native=panel.querySelector('.study-legacy-scene,.g9a-lab,.statistics-studio,.probability-lesson,.sp2-demo,.lab,.fusion-ch4-explorer,[data-study-scene],.athena');
       const custom=id==='types'||grade===12&&[2,3].includes(chapter);
       const lead=el('div','study-lead');
       lead.id='idea-'+id;
@@ -134,10 +148,11 @@
       const bottom=panel.querySelector('.concept-nav-bottom');
       if(bottom)bottom.before(link);else panel.append(link);
       link.className='revision-entry';
-      // The statistics studio already opens with the concept definition.
-      // Put the summary beside the result so the controls stay in reach.
-      const statsResult=panel.querySelector('[data-stats-result]');
-      if(statsResult)statsResult.after(lead);
+      // These studios open with the definition. Keep each summary beside its
+      // worked result so controls and the first representation stay together.
+      const result=panel.querySelector('[data-stats-result],.probability-result');
+      if(result)result.after(lead);
+      else if(id==='g9-ch3-what-is-polynomial'&&native)native.after(lead);
       else if(lead.childElementCount)tools.append(lead);
       if(!native&&!custom)return;
       tools.dataset.topic=id;

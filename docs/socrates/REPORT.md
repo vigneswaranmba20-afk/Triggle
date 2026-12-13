@@ -2,7 +2,7 @@
 
 ## Release decision
 
-**Draft, release held.** [PR 668](https://github.com/vigneswaranmba20-afk/Triggle/pull/668) implements the candidate on top of `61ad1ba6`. Its implementation commit is [7bad0045](https://github.com/vigneswaranmba20-afk/Triggle/commit/7bad0045cedc00ff097e05b84fd620762d2df955). The repository browser gate and [risk-based CI](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/49051438779) were running at the time of this snapshot. Item-level reconciliation with both prescribed editions is incomplete. No merge, Cloudflare production deployment, live revision URL or live commit validation is claimed. The existing Grade 12 release settings and content holds remain in place.
+**Draft, release held.** [PR 668](https://github.com/vigneswaranmba20-afk/Triggle/pull/668) implements the candidate on top of `61ad1ba6`. Its implementation commit is [7bad0045](https://github.com/vigneswaranmba20-afk/Triggle/commit/7bad0045cedc00ff097e05b84fd620762d2df955). The first two CI runs identified regressions. See the [current checks](https://github.com/vigneswaranmba20-afk/Triggle/pull/668/checks) for the latest commit. The full local repository browser gate was still running at this snapshot. Item-level reconciliation with both prescribed editions is incomplete. No merge, Cloudflare production deployment, live revision URL or live commit validation is claimed. The existing Grade 12 release settings and content holds remain in place.
 
 ## Engineering coverage
 
@@ -59,6 +59,17 @@ The first [quality run](https://github.com/vigneswaranmba20-afk/Triggle/actions/
 - A retained lesson hidden behind an exercise could consume browser Back. The study handler now checks the lesson is displayed. The new targeted regression covers exercise-to-lesson returns in both languages.
 - The standalone Infinity review uses a different topic sequence. Revision now follows the Fusion reader and stays out of the standalone build. The two builds produced identical question payloads.
 - Larger text exposed inline-math, Tamil wrapping and spatial input issues. The 390-pixel matrix test was reproduced locally and the targeted layout retest passed. The extended 320-pixel check at 200% text passed all 63 Grade 12 lessons in both languages. The three pilot topics and their chapter and directory routes passed a repeat sweep after these repairs.
+
+## Second regression pass
+
+The [second quality run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/49052470647) on `62e461d1` found four more browser regressions. Its Grade 10 Chapter 2 and Cloudflare preflight workflows passed. These changes need confirmation on the new head.
+
+- Grade 9 Probability retains its whole experiment when switching tabs. The first representation stays next to its prompt on narrow screens. The polynomial pilot received a similar layout repair and its separate regression test passed.
+- Grade 10 Relations had two status regions in one panel. The transfer check now announces changes via an atomic polite live region while keeping the original status region unique.
+- The three application hints no longer collide with the lesson’s own expandable proof. Each has a distinct button with keyboard operation, expanded state and a reference to the controlled text. The new sweep tests all three controls.
+- The original contrast scan passed the ratio checks but found text outside the approved palette. Lesson colors now use the approved primary and green inks.
+- The mathematical review added qualifications on common factors, nonzero divisors, quadratic roots, direct and inverse variation, angle bisectors and the two-point line equation. The regenerated packs passed the catalogue and mathematical checks.
+- The 58-scenario curriculum UI suite passed locally. A later 250-case sweep and a separate focused run each hit a 6.5-second timeout under concurrent test load. The affected lessons were Grade 10 probability addition and Grade 9 probability introduction. A state check using a newer selector against the older build also timed out. The updated build passed the state check, including 63 graph states. The all-route repeat was still in progress at the time of this commit.
 
 ## Candidate paths
 

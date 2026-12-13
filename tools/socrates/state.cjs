@@ -31,8 +31,8 @@ function route(id,params=''){
   await act('Reset');assert.match(await obs.innerText(),/Singleton/);
   await tabs.first().click();
   const apply=p.locator('.study-apply'),input=apply.locator('input');
-  await input.fill('');await apply.locator('button').click();assert.equal(await apply.locator('[role=status]').textContent(),'');
-  await input.fill('0');await apply.locator('button').click();assert.match(await apply.innerText(),/digit 5 is present/);
+  await input.fill('');await apply.locator('form button').click();assert.equal(await apply.locator('[aria-live="polite"][aria-atomic="true"]').textContent(),'');
+  await input.fill('0');await apply.locator('form button').click();assert.match(await apply.innerText(),/digit 5 is present/);
   await tabs.last().click();await tabs.first().click();
   assert.equal(await input.inputValue(),'0');
   const slider=p.locator('.study-model input[type=range]');

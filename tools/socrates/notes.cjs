@@ -12,6 +12,7 @@ const notes={
 1:['For a fraction in lowest terms with positive denominator q, precisely these denominators give terminating decimals.','முழுவதும் சுருக்கிய பின்னத்தில் மிகை பகுதி q இவ்வடிவில் இருந்தால் மட்டுமே தசமம் முடிவுறும்.'],
 6:['For nonzero numbers, move the decimal point until only one nonzero digit lies to its left.','பூச்சியமற்ற எண்ணுக்கு, இடப்புறம் ஒரே ஒரு பூச்சியமற்ற இலக்கம் இருக்குமாறு தசமப் புள்ளியை நகர்த்துக.']},
 'g9-ch3':{
+8:['Use nonnegative integer exponents on the same factor. For a numerical base take a positive integer.','ஒரே காரணிக்கு எதிர்க்குறியற்ற முழு எண் அடுக்குகளைப் பயன்படுத்துக. எண் அடிமானமாக இருந்தால் மிகை முழு எண்ணை எடுத்துக்கொள்க.'],
 2:['The leading coefficient is nonzero. The zero polynomial has no defined degree here.','தலைமைக்கெழு பூச்சியமற்றது. பூச்சியப் பல்லுறுப்புக் கோவைக்குப் படி வரையறுக்கப்படவில்லை.'],
 6:['For splitting the middle term, the two parts must sum to b and have product ac. A real quadratic need not have real linear factors.','நடு உறுப்பைப் பிரிக்கத் தேர்ந்தெடுக்கும் எண்களின் கூடுதல் b, பெருக்கற்பலன் ac. எல்லா இருபடிக் கோவைகளுக்கும் மெய் நேரியல் காரணிகள் இருப்பதில்லை.'],
 7:['The divisor cannot be the zero polynomial.','வகுக்கும் கோவை பூச்சியப் பல்லுறுப்புக் கோவையாக இருக்கக் கூடாது.'],
@@ -41,17 +42,24 @@ const notes={
 2:['For positive integers a and b, work backwards through the divisions to find one pair of integer coefficients.','a, b மிகை முழுக்கள் எனில் வகுத்தல் படிகளைப் பின்னோக்கிப் பயன்படுத்தி முழு எண் கெழுக்களைக் காண்க.'],
 13:['For a nonzero first term the infinite series converges exactly when the absolute value of r is below one.','முதல் உறுப்பு பூச்சியமற்றபோது r இன் தனிமதிப்பு ஒன்றைவிடக் குறைவாக இருந்தால் மட்டுமே முடிவிலித் தொடர் ஒருங்கும்.']},
 'g10-ch3':{
+1:['The divisor polynomial must be nonzero. The remainder may be zero.','வகுக்கும் பல்லுறுப்புக்கோவை பூச்சியமாக இருக்கக் கூடாது. மீதி பூச்சியமாக இருக்கலாம்.'],
+2:['For nonzero polynomials use the same factors, including signs and constants, on both sides. Making both the GCD and LCM monic can change the product.','பூச்சியமற்ற பல்லுறுப்புக்கோவைகளுக்கு இருபுறமும் குறிகள், மாறிலிகள் உட்பட ஒரே காரணிகளைப் பயன்படுத்துக. மீ.பொ.வ., மீ.பொ.ம. இரண்டிலும் தலைமைக்கெழுவை 1 ஆக மாற்றினால் பெருக்கற்பலன் மாறலாம்.'],
+6:['Use a nonzero leading coefficient a and count a repeated root twice.','தலைமைக்கெழு a பூச்சியமாக இருக்கக் கூடாது. சமமான இரு மூலங்களையும் தனித்தனியாக எண்ணுக.'],
+10:['Use x ≠ 0 for the ratio and for inverse variation. The direct relation y = kx also includes the origin.','விகிதத்திற்கும் எதிர் விகிதத்திற்கும் x ≠ 0 என்க. நேர் விகிதத் தொடர்பான y = kx ஆதிப்புள்ளியையும் உள்ளடக்கும்.'],
 3:['Record the zeros of the original denominator before cancelling. The reduced formula alone may admit extra inputs.','நீக்குவதற்கு முன் மூலப் பகுதியின் பூச்சியங்களைக் குறிக்கவும். சுருக்கிய வடிவத்தில் மட்டும் கூடுதல் உள்ளீடுகள் அனுமதிக்கப்படலாம்.'],
 4:['Every denominator and any fraction used as a divisor must be nonzero.','எல்லாப் பகுதிகளும் வகுக்கும் பின்னமும் பூச்சியமற்றவையாக இருக்க வேண்டும்.'],
 7:['a ≠ 0. For real roots the discriminant must be nonnegative.','a ≠ 0. மெய் மூலங்களுக்குப் பிரித்தறிகாட்டி குறையற்றதாக இருக்க வேண்டும்.'],
 8:['Use real coefficients with a ≠ 0.','மெய் கெழுக்களைக் கொள்க, a ≠ 0.'],
 13:['Add matrices of the same order. In a product the first column count must equal the second row count.','ஒரே வரிசையுடைய அணிகளைக் கூட்டலாம். பெருக்கலில் முதல் அணியின் நிரல்களின் எண்ணிக்கையும் இரண்டாம் அணியின் நிரைகளின் எண்ணிக்கையும் சமமாக வேண்டும்.']},
-'g10-ch4':{11:['Use directed ratios for Menelaus. The three points are collinear. Ceva tests concurrence of the three lines from the vertices.','மெனலாஸ் தேற்றத்தில் திசையுள்ள விகிதங்களைப் பயன்படுத்துக. மூன்று புள்ளிகளும் ஒருகோட்டில் அமையும். சீவா தேற்றம் உச்சிகளிலிருந்து செல்லும் கோடுகள் ஒருபுள்ளியில் சந்திப்பதைச் சோதிக்கிறது.']},
+'g10-ch4':{
+6:['D lies strictly between B and C. Use the internal bisector at A.','D என்பது B, C ஆகியவற்றுக்கு இடைப்பட்ட புள்ளி. A இல் உள்ள உட்கோண இருசமவெட்டியைப் பயன்படுத்துக.'],
+7:['D must lie between B and C on the opposite side.','எதிர்ப்பக்கத்தில் B, C ஆகியவற்றுக்கு இடையே D இருக்க வேண்டும்.'],
+11:['Use directed ratios for Menelaus. The three points are collinear. Ceva tests concurrence of the three lines from the vertices.','மெனலாஸ் தேற்றத்தில் திசையுள்ள விகிதங்களைப் பயன்படுத்துக. மூன்று புள்ளிகளும் ஒருகோட்டில் அமையும். சீவா தேற்றம் உச்சிகளிலிருந்து செல்லும் கோடுகள் ஒருபுள்ளியில் சந்திப்பதைச் சோதிக்கிறது.']},
 'g10-ch5':{
 3:['List consecutive vertices around a simple quadrilateral. Take the absolute value only after summing.','தன்னைத்தானே வெட்டாத நாற்கரத்தின் உச்சிகளைச் சுற்று வரிசையில் எழுதுக. கூட்டிய பின்பே தனிமதிப்பு காண்க.'],
 4:['For a vertical line the slope is undefined. Two identical points do not determine a line.','செங்குத்துக் கோட்டின் சாய்வு வரையறுக்கப்படவில்லை. ஒரே புள்ளியை இருமுறை எடுத்தால் கோட்டைத் தீர்மானிக்க இயலாது.'],
 5:['Slope products apply to finite slopes only. A horizontal and a vertical line are perpendicular.','வரையறுக்கப்பட்ட சாய்வுகளுக்கு மட்டுமே பெருக்கல் விதி பொருந்தும். கிடைக்கோடும் செங்குத்துக் கோடும் ஒன்றுக்கொன்று செங்குத்து.'],
-8:['For a vertical line use x = x₁. Do not divide by zero.','செங்குத்துக் கோட்டிற்கு x = x₁. பூச்சியத்தால் வகுக்கக் கூடாது.'],
+8:['For distinct points use x = x₁ on a vertical line and y = y₁ on a horizontal line. The ratio form needs both coordinate differences to be nonzero.','வெவ்வேறு இரு புள்ளிகளுக்குச் செங்குத்துக் கோடு எனில் x = x₁, கிடைமட்டக் கோடு எனில் y = y₁. விகித வடிவில் இரு ஆய வேறுபாடுகளும் பூச்சியமற்றவையாக இருக்க வேண்டும்.'],
 9:['Both intercepts must be finite and nonzero.','இரு வெட்டுத்துண்டுகளும் முடிவுறு பூச்சியமற்ற மதிப்புகளாக இருக்க வேண்டும்.']},
 'g10-ch8':{
 1:['L is the largest and S the smallest observation. The coefficient requires L + S ≠ 0.','L மிகப்பெரிய மதிப்பு, S மிகச்சிறிய மதிப்பு. கெழுவுக்கு L + S ≠ 0 தேவை.'],
