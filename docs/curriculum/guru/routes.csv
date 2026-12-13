@@ -1,5 +1,5 @@
 grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,signals
-9,1,c9-1-1-practice-1,en,practice,,,2,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay
+9,1,c9-1-1-practice-1,en,practice,,,2,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay
 9,1,c9-1-example-1-1,en,example,,9,5,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,1,c9-1-example-1-10,en,example,,19,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,1,c9-1-example-1-11,en,example,,20,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
@@ -133,12 +133,12 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,1,g9-ch1-ex1.6-q5,en,exercise,,41,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,1,g9-ch1-ex1.6-q6,en,exercise,,41,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,1,g9-ch1-ex1.6-q7,en,exercise,,41,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-9,1,g9-ch1-ex1.6-q8,en,exercise,,41,2,"givens, intermediate work and conclusion",1,blocked,Inclusion–exclusion gives 550 owners of A or B in a survey of 500.,no-overlay|source-diagnostic
+9,1,g9-ch1-ex1.6-q8,en,exercise,,41,2,"givens, intermediate work and conclusion",1,excluded,Inclusion–exclusion gives 550 owners of A or B in a survey of 500.,no-overlay|source-diagnostic
 9,1,g9-ch1-ex1.6-q9,en,exercise,,41|42,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,1,g9-ch1-ex1.7-q1,en,mcq,,42,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,1,g9-ch1-ex1.7-q10,en,mcq,,43,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,1,g9-ch1-ex1.7-q11,en,mcq,,43,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-9,1,g9-ch1-ex1.7-q12,en,mcq,,43,2,"givens, intermediate work and conclusion",1,blocked,Both printings leave the overlap underdetermined. The existing diagnostic gives the possible overlap of 5–20.,no-overlay|source-diagnostic|work-numbers
+9,1,g9-ch1-ex1.7-q12,en,mcq,,43,2,"givens, intermediate work and conclusion",1,excluded,Both printings leave the overlap underdetermined. The existing diagnostic gives the possible overlap of 5–20.,no-overlay|source-diagnostic|work-numbers
 9,1,g9-ch1-ex1.7-q13,en,mcq,,43,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,1,g9-ch1-ex1.7-q14,en,mcq,,43,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,1,g9-ch1-ex1.7-q15,en,mcq,,43,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
@@ -155,7 +155,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,1,g9-ch1-ex1.7-q7,en,mcq,,43,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,1,g9-ch1-ex1.7-q8,en,mcq,,43,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,1,g9-ch1-ex1.7-q9,en,mcq,,43,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-9,1,c9-1-1-practice-1,ta,practice,,,2,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
+9,1,c9-1-1-practice-1,ta,practice,,,2,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
 9,1,c9-1-example-1-1,ta,example,,9,5,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,1,c9-1-example-1-10,ta,example,,21,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,1,c9-1-example-1-11,ta,example,,22,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
@@ -289,12 +289,12 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,1,g9-ch1-ex1.6-q5,ta,exercise,,44,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,1,g9-ch1-ex1.6-q6,ta,exercise,,44,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,1,g9-ch1-ex1.6-q7,ta,exercise,,44,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-9,1,g9-ch1-ex1.6-q8,ta,exercise,,44,2,"givens, intermediate work and conclusion",1,blocked,Inclusion–exclusion gives 550 owners of A or B in a survey of 500.,no-overlay|source-diagnostic
+9,1,g9-ch1-ex1.6-q8,ta,exercise,,44,2,"givens, intermediate work and conclusion",1,excluded,Inclusion–exclusion gives 550 owners of A or B in a survey of 500.,no-overlay|source-diagnostic
 9,1,g9-ch1-ex1.6-q9,ta,exercise,,44,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,1,g9-ch1-ex1.7-q1,ta,mcq,,45,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,choices-latin
 9,1,g9-ch1-ex1.7-q10,ta,mcq,,46,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,1,g9-ch1-ex1.7-q11,ta,mcq,,46,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,choices-latin
-9,1,g9-ch1-ex1.7-q12,ta,mcq,,46,2,"givens, intermediate work and conclusion",1,blocked,Both printings leave the overlap underdetermined. The existing diagnostic gives the possible overlap of 5–20.,no-overlay|source-diagnostic|work-numbers
+9,1,g9-ch1-ex1.7-q12,ta,mcq,,46,2,"givens, intermediate work and conclusion",1,excluded,Both printings leave the overlap underdetermined. The existing diagnostic gives the possible overlap of 5–20.,no-overlay|source-diagnostic|work-numbers
 9,1,g9-ch1-ex1.7-q13,ta,mcq,,46,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,1,g9-ch1-ex1.7-q14,ta,mcq,,46,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,1,g9-ch1-ex1.7-q15,ta,mcq,,46,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
@@ -311,7 +311,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,1,g9-ch1-ex1.7-q7,ta,mcq,,45,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,choices-latin
 9,1,g9-ch1-ex1.7-q8,ta,mcq,,46,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,choices-latin
 9,1,g9-ch1-ex1.7-q9,ta,mcq,,46,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-9,2,c9-2-2-practice-2,en,practice,,,2,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay
+9,2,c9-2-2-practice-2,en,practice,,,2,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay
 9,2,c9-2-example-2-1,en,example,,50,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,2,c9-2-example-2-10,en,example,,59,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,2,c9-2-example-2-11,en,example,,60,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
@@ -463,7 +463,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,2,g9-ch2-ex9-q7,en,mcq,,81,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,2,g9-ch2-ex9-q8,en,mcq,,81,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,2,g9-ch2-ex9-q9,en,mcq,,81,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-9,2,c9-2-2-practice-2,ta,practice,,,2,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
+9,2,c9-2-2-practice-2,ta,practice,,,2,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
 9,2,c9-2-example-2-1,ta,example,,52,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,2,c9-2-example-2-10,ta,example,,62,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,2,c9-2-example-2-11,ta,example,,63,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
@@ -615,8 +615,8 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,2,g9-ch2-ex9-q7,ta,mcq,,86,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,choices-latin
 9,2,g9-ch2-ex9-q8,ta,mcq,,86,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,choices-latin|work-numbers
 9,2,g9-ch2-ex9-q9,ta,mcq,,86,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,choices-latin|work-numbers
-9,3,c9-3-3-practice-3,en,practice,,,2,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay
-9,3,c9-3-3-practice-4,en,practice,,,2,equivalence and substitution,1,blocked,Unmapped source,no-locator|no-overlay|work-numbers
+9,3,c9-3-3-practice-3,en,practice,,,2,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay
+9,3,c9-3-3-practice-4,en,practice,,,2,equivalence and substitution,1,excluded,Unmapped source,no-locator|no-overlay|work-numbers
 9,3,c9-3-example-3-1,en,example,,89,3,factorization and root checks,1,blocked,Reasoning and translation review open,
 9,3,c9-3-example-3-10,en,example,,97,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers
 9,3,c9-3-example-3-11,en,example,,99,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
@@ -764,7 +764,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,3,g9-ch3-ex3.15-q25,en,mcq,,141,1,equivalence and substitution,1,blocked,Reasoning and translation review open,
 9,3,g9-ch3-ex3.15-q26,en,mcq,,142,1,equivalence and substitution,1,blocked,Reasoning and translation review open,
 9,3,g9-ch3-ex3.15-q27,en,mcq,,142,1,equivalence and substitution,1,blocked,Reasoning and translation review open,
-9,3,g9-ch3-ex3.15-q28,en,mcq,,142,2,"givens, intermediate work and conclusion",1,blocked,"Neither source says the primes are distinct. Repeating the same prime gives that prime as the GCD, including the other listed value 2.",no-overlay|source-diagnostic
+9,3,g9-ch3-ex3.15-q28,en,mcq,,142,2,"givens, intermediate work and conclusion",1,excluded,"Neither source says the primes are distinct. Repeating the same prime gives that prime as the GCD, including the other listed value 2.",no-overlay|source-diagnostic
 9,3,g9-ch3-ex3.15-q29,en,mcq,,142,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,3,g9-ch3-ex3.15-q3,en,mcq,,140,1,factorization and root checks,1,blocked,Reasoning and translation review open,
 9,3,g9-ch3-ex3.15-q4,en,mcq,,140,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
@@ -772,7 +772,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,3,g9-ch3-ex3.15-q6,en,mcq,,140,1,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers
 9,3,g9-ch3-ex3.15-q7,en,mcq,,140,1,factorization and root checks,1,blocked,Reasoning and translation review open,
 9,3,g9-ch3-ex3.15-q8,en,mcq,,140,1,factorization and root checks,1,blocked,Reasoning and translation review open,
-9,3,g9-ch3-ex3.15-q9,en,mcq,,140,2,"givens, intermediate work and conclusion",1,blocked,"By the remainder theorem, p(a)=0 makes x−a both a divisor and a factor. Each is a printed option in both editions.",no-overlay|source-diagnostic
+9,3,g9-ch3-ex3.15-q9,en,mcq,,140,2,"givens, intermediate work and conclusion",1,excluded,"By the remainder theorem, p(a)=0 makes x−a both a divisor and a factor. Each is a printed option in both editions.",no-overlay|source-diagnostic
 9,3,g9-ch3-ex3.2-q1-i,en,exercise,,97,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers
 9,3,g9-ch3-ex3.2-q1-ii,en,exercise,,97,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers
 9,3,g9-ch3-ex3.2-q1-iii,en,exercise,,97,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers
@@ -898,8 +898,8 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,3,g9-ch3-ex3.9-q2-iv,en,exercise,,121,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,3,g9-ch3-ex3.9-q2-v,en,exercise,,121,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,3,g9-ch3-ex3.9-q2-vi,en,exercise,,121,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-9,3,c9-3-3-practice-3,ta,practice,,,2,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
-9,3,c9-3-3-practice-4,ta,practice,,,2,equivalence and substitution,1,blocked,Unmapped source,no-locator|no-overlay|work-numbers|final-unpaired
+9,3,c9-3-3-practice-3,ta,practice,,,2,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
+9,3,c9-3-3-practice-4,ta,practice,,,2,equivalence and substitution,1,excluded,Unmapped source,no-locator|no-overlay|work-numbers|final-unpaired
 9,3,c9-3-example-3-1,ta,example,,95,3,factorization and root checks,1,blocked,Reasoning and translation review open,
 9,3,c9-3-example-3-10,ta,example,,104,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers
 9,3,c9-3-example-3-11,ta,example,,106,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
@@ -1047,7 +1047,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,3,g9-ch3-ex3.15-q25,ta,mcq,,152,1,equivalence and substitution,1,blocked,Reasoning and translation review open,
 9,3,g9-ch3-ex3.15-q26,ta,mcq,,152,1,equivalence and substitution,1,blocked,Reasoning and translation review open,
 9,3,g9-ch3-ex3.15-q27,ta,mcq,,152,1,equivalence and substitution,1,blocked,Reasoning and translation review open,
-9,3,g9-ch3-ex3.15-q28,ta,mcq,,152,2,"givens, intermediate work and conclusion",1,blocked,"Neither source says the primes are distinct. Repeating the same prime gives that prime as the GCD, including the other listed value 2.",no-overlay|source-diagnostic
+9,3,g9-ch3-ex3.15-q28,ta,mcq,,152,2,"givens, intermediate work and conclusion",1,excluded,"Neither source says the primes are distinct. Repeating the same prime gives that prime as the GCD, including the other listed value 2.",no-overlay|source-diagnostic
 9,3,g9-ch3-ex3.15-q29,ta,mcq,,152,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,3,g9-ch3-ex3.15-q3,ta,mcq,,150,1,factorization and root checks,1,blocked,Reasoning and translation review open,
 9,3,g9-ch3-ex3.15-q4,ta,mcq,,150,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
@@ -1055,7 +1055,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,3,g9-ch3-ex3.15-q6,ta,mcq,,151,1,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers
 9,3,g9-ch3-ex3.15-q7,ta,mcq,,151,1,factorization and root checks,1,blocked,Reasoning and translation review open,
 9,3,g9-ch3-ex3.15-q8,ta,mcq,,151,1,factorization and root checks,1,blocked,Reasoning and translation review open,
-9,3,g9-ch3-ex3.15-q9,ta,mcq,,151,2,"givens, intermediate work and conclusion",1,blocked,"By the remainder theorem, p(a)=0 makes x−a both a divisor and a factor. Each is a printed option in both editions.",no-overlay|source-diagnostic
+9,3,g9-ch3-ex3.15-q9,ta,mcq,,151,2,"givens, intermediate work and conclusion",1,excluded,"By the remainder theorem, p(a)=0 makes x−a both a divisor and a factor. Each is a printed option in both editions.",no-overlay|source-diagnostic
 9,3,g9-ch3-ex3.2-q1-i,ta,exercise,,105,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers
 9,3,g9-ch3-ex3.2-q1-ii,ta,exercise,,105,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers
 9,3,g9-ch3-ex3.2-q1-iii,ta,exercise,,105,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers
@@ -1181,7 +1181,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,3,g9-ch3-ex3.9-q2-iv,ta,exercise,,130,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,3,g9-ch3-ex3.9-q2-v,ta,exercise,,130,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,3,g9-ch3-ex3.9-q2-vi,ta,exercise,,130,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-9,4,c9-4-4-practice-5,en,practice,,,2,geometric hypotheses,1,blocked,Unmapped source,no-locator|no-overlay
+9,4,c9-4-4-practice-5,en,practice,,,2,geometric hypotheses,1,excluded,Unmapped source,no-locator|no-overlay
 9,4,c9-4-example-4-1,en,example,,161,3,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
 9,4,c9-4-example-4-10,en,example,,177,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,4,c9-4-example-4-11,en,example,,178,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
@@ -1215,7 +1215,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,4,g9-ch4-ex4.2-q2,en,exercise,,163,4,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
 9,4,g9-ch4-ex4.2-q3,en,exercise,,163,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,4,g9-ch4-ex4.2-q4,en,exercise,,163,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-9,4,g9-ch4-ex4.2-q5,en,exercise,,163,3,geometric hypotheses,1,blocked,The printed theorem omits the distinct-intersection condition. The existing diagnostic gives the rhombus counterexample.,no-overlay|source-diagnostic
+9,4,g9-ch4-ex4.2-q5,en,exercise,,163,3,geometric hypotheses,1,excluded,The printed theorem omits the distinct-intersection condition. The existing diagnostic gives the rhombus counterexample.,no-overlay|source-diagnostic
 9,4,g9-ch4-ex4.2-q6,en,exercise,,163,4,geometric hypotheses,1,blocked,Reasoning and translation review open,prompt-numbers|work-numbers|final-numbers
 9,4,g9-ch4-ex4.2-q7-i,en,exercise,,163,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
 9,4,g9-ch4-ex4.2-q7-ii,en,exercise,,163,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
@@ -1227,7 +1227,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,4,g9-ch4-ex4.3-q2,en,exercise,,175,3,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
 9,4,g9-ch4-ex4.3-q3,en,exercise,,175,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
 9,4,g9-ch4-ex4.3-q4,en,exercise,,175,4,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
-9,4,g9-ch4-ex4.3-q5,en,exercise,,176,2,geometric hypotheses,1,blocked,The printed problem omits the side-of-centre condition. The worked record preserves both 2 cm and 14 cm.,no-overlay|source-diagnostic
+9,4,g9-ch4-ex4.3-q5,en,exercise,,176,2,geometric hypotheses,1,excluded,The printed problem omits the side-of-centre condition. The worked record preserves both 2 cm and 14 cm.,no-overlay|source-diagnostic
 9,4,g9-ch4-ex4.3-q6,en,exercise,,176,4,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
 9,4,g9-ch4-ex4.3-q7-i,en,exercise,,176,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,4,g9-ch4-ex4.3-q7-ii,en,exercise,,176,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
@@ -1261,7 +1261,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,4,g9-ch4-ex4.6-q4,en,exercise,,186,5,geometric hypotheses,1,blocked,Reasoning and translation review open,
 9,4,g9-ch4-ex4.6-q5,en,exercise,,186,5,geometric hypotheses,1,blocked,Reasoning and translation review open,
 9,4,g9-ch4-ex4.6-q6,en,exercise,,187,5,geometric hypotheses,1,blocked,Reasoning and translation review open,
-9,4,g9-ch4-ex4.6-q7,en,exercise,,187,5,geometric hypotheses,1,blocked,Both books print △ABC = 40°. The existing working explains its angle interpretation.,no-overlay|source-diagnostic
+9,4,g9-ch4-ex4.6-q7,en,exercise,,187,5,geometric hypotheses,1,excluded,Both books print △ABC = 40°. The existing working explains its angle interpretation.,no-overlay|source-diagnostic
 9,4,g9-ch4-ex4.6-q8,en,exercise,,187,5,geometric hypotheses,1,blocked,Reasoning and translation review open,
 9,4,g9-ch4-ex4.7-q1,en,mcq,,187,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
 9,4,g9-ch4-ex4.7-q10,en,mcq,,188,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
@@ -1283,7 +1283,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,4,g9-ch4-ex4.7-q7,en,mcq,,188,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,4,g9-ch4-ex4.7-q8,en,mcq,,188,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
 9,4,g9-ch4-ex4.7-q9,en,mcq,,188,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-9,4,c9-4-4-practice-5,ta,practice,,,2,geometric hypotheses,1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
+9,4,c9-4-4-practice-5,ta,practice,,,2,geometric hypotheses,1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
 9,4,c9-4-example-4-1,ta,example,,173,3,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
 9,4,c9-4-example-4-10,ta,example,,189,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,4,c9-4-example-4-11,ta,example,,190,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
@@ -1317,7 +1317,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,4,g9-ch4-ex4.2-q2,ta,exercise,,175,4,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
 9,4,g9-ch4-ex4.2-q3,ta,exercise,,175,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,4,g9-ch4-ex4.2-q4,ta,exercise,,175,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-9,4,g9-ch4-ex4.2-q5,ta,exercise,,175,3,geometric hypotheses,1,blocked,The printed theorem omits the distinct-intersection condition. The existing diagnostic gives the rhombus counterexample.,no-overlay|source-diagnostic
+9,4,g9-ch4-ex4.2-q5,ta,exercise,,175,3,geometric hypotheses,1,excluded,The printed theorem omits the distinct-intersection condition. The existing diagnostic gives the rhombus counterexample.,no-overlay|source-diagnostic
 9,4,g9-ch4-ex4.2-q6,ta,exercise,,175,4,geometric hypotheses,1,blocked,Reasoning and translation review open,prompt-numbers|work-numbers|final-numbers
 9,4,g9-ch4-ex4.2-q7-i,ta,exercise,,175,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
 9,4,g9-ch4-ex4.2-q7-ii,ta,exercise,,175,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
@@ -1329,7 +1329,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,4,g9-ch4-ex4.3-q2,ta,exercise,,186,3,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
 9,4,g9-ch4-ex4.3-q3,ta,exercise,,187,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
 9,4,g9-ch4-ex4.3-q4,ta,exercise,,187,4,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
-9,4,g9-ch4-ex4.3-q5,ta,exercise,,187,2,geometric hypotheses,1,blocked,The printed problem omits the side-of-centre condition. The worked record preserves both 2 cm and 14 cm.,no-overlay|source-diagnostic
+9,4,g9-ch4-ex4.3-q5,ta,exercise,,187,2,geometric hypotheses,1,excluded,The printed problem omits the side-of-centre condition. The worked record preserves both 2 cm and 14 cm.,no-overlay|source-diagnostic
 9,4,g9-ch4-ex4.3-q6,ta,exercise,,187,4,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
 9,4,g9-ch4-ex4.3-q7-i,ta,exercise,,187,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,4,g9-ch4-ex4.3-q7-ii,ta,exercise,,187,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
@@ -1363,7 +1363,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,4,g9-ch4-ex4.6-q4,ta,exercise,,198,5,geometric hypotheses,1,blocked,Reasoning and translation review open,
 9,4,g9-ch4-ex4.6-q5,ta,exercise,,199,5,geometric hypotheses,1,blocked,Reasoning and translation review open,
 9,4,g9-ch4-ex4.6-q6,ta,exercise,,199,5,geometric hypotheses,1,blocked,Reasoning and translation review open,
-9,4,g9-ch4-ex4.6-q7,ta,exercise,,199,5,geometric hypotheses,1,blocked,Both books print △ABC = 40°. The existing working explains its angle interpretation.,no-overlay|source-diagnostic
+9,4,g9-ch4-ex4.6-q7,ta,exercise,,199,5,geometric hypotheses,1,excluded,Both books print △ABC = 40°. The existing working explains its angle interpretation.,no-overlay|source-diagnostic
 9,4,g9-ch4-ex4.6-q8,ta,exercise,,199,5,geometric hypotheses,1,blocked,Reasoning and translation review open,
 9,4,g9-ch4-ex4.7-q1,ta,mcq,,199,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
 9,4,g9-ch4-ex4.7-q10,ta,mcq,,200,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
@@ -1385,7 +1385,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,4,g9-ch4-ex4.7-q7,ta,mcq,,199,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,choices-latin
 9,4,g9-ch4-ex4.7-q8,ta,mcq,,200,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
 9,4,g9-ch4-ex4.7-q9,ta,mcq,,200,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-9,5,c9-5-5-practice-6,en,practice,,,2,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay
+9,5,c9-5-5-practice-6,en,practice,,,2,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay
 9,5,c9-5-example-5-1,en,example,,197,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,5,c9-5-example-5-10,en,example,,207,3,coordinates and scale,1,blocked,Reasoning and translation review open,work-numbers
 9,5,c9-5-example-5-11,en,example,,208,3,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
@@ -1465,7 +1465,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,5,g9-ch5-ex5.6-q7,en,mcq,,224,1,coordinates and scale,1,blocked,Reasoning and translation review open,
 9,5,g9-ch5-ex5.6-q8,en,mcq,,224,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,5,g9-ch5-ex5.6-q9,en,mcq,,224,1,coordinates and scale,1,blocked,Reasoning and translation review open,
-9,5,c9-5-5-practice-6,ta,practice,,,2,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
+9,5,c9-5-5-practice-6,ta,practice,,,2,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
 9,5,c9-5-example-5-1,ta,example,,209,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,5,c9-5-example-5-10,ta,example,,220,3,coordinates and scale,1,blocked,Reasoning and translation review open,work-numbers
 9,5,c9-5-example-5-11,ta,example,,221,3,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
@@ -1567,7 +1567,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,6,c9-exercise-6-1-q3,en,exercise,,233,4,geometric hypotheses,1,blocked,Reasoning and translation review open,
 9,6,c9-exercise-6-1-q4,en,exercise,,233,5,angle range and denominators,1,blocked,Reasoning and translation review open,
 9,6,c9-exercise-6-1-q5,en,exercise,,233,5,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
-9,6,c9-exercise-6-1-q6,en,exercise,,233,5,angle range and denominators,1,blocked,"Neither edition restricts the sign of b. For a = 3, b = −4 and acute θ with sin θ = 3/5, b sin θ = −12/5 while a cos θ = 12/5.",no-overlay|source-diagnostic
+9,6,c9-exercise-6-1-q6,en,exercise,,233,5,angle range and denominators,1,excluded,"Neither edition restricts the sign of b. For a = 3, b = −4 and acute θ with sin θ = 3/5, b sin θ = −12/5 while a cos θ = 12/5.",no-overlay|source-diagnostic
 9,6,c9-exercise-6-1-q7,en,exercise,,233,5,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
 9,6,c9-exercise-6-1-q8,en,exercise,,233,5,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
 9,6,c9-exercise-6-1-q9,en,exercise,,233,6,geometric hypotheses,1,blocked,Reasoning and translation review open,
@@ -1605,8 +1605,8 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,6,c9-exercise-6-5-q2,en,mcq,,245,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
 9,6,c9-exercise-6-5-q3,en,mcq,,245,3,angle range and denominators,1,blocked,Reasoning and translation review open,
 9,6,c9-exercise-6-5-q4,en,mcq,,245,5,angle range and denominators,1,blocked,Reasoning and translation review open,
-9,6,c9-exercise-6-5-q5,en,mcq,,246,3,angle range and denominators,1,blocked,Both 30° and 60° satisfy the printed equation 2 sin(2θ) = √3. Both are listed choices.,no-overlay|source-diagnostic|work-numbers
-9,6,c9-exercise-6-5-q6,en,mcq,,246,2,angle range and denominators,1,blocked,Both books give 3 sin(70°) sec(20°) + 2 sin(49°) sec(51°). It is about 5.3985 and none of the printed choices is exact.,no-overlay|source-diagnostic
+9,6,c9-exercise-6-5-q5,en,mcq,,246,3,angle range and denominators,1,excluded,Both 30° and 60° satisfy the printed equation 2 sin(2θ) = √3. Both are listed choices.,no-overlay|source-diagnostic|work-numbers
+9,6,c9-exercise-6-5-q6,en,mcq,,246,2,angle range and denominators,1,excluded,Both books give 3 sin(70°) sec(20°) + 2 sin(49°) sec(51°). It is about 5.3985 and none of the printed choices is exact.,no-overlay|source-diagnostic
 9,6,c9-exercise-6-5-q7,en,mcq,,246,3,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
 9,6,c9-exercise-6-5-q8,en,mcq,,246,3,angle range and denominators,1,blocked,Reasoning and translation review open,
 9,6,c9-exercise-6-5-q9,en,mcq,,246,5,angle range and denominators,1,blocked,Reasoning and translation review open,
@@ -1632,7 +1632,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,6,c9-exercise-6-1-q3,ta,exercise,,247,4,geometric hypotheses,1,blocked,Reasoning and translation review open,final-unpaired
 9,6,c9-exercise-6-1-q4,ta,exercise,,247,5,angle range and denominators,1,blocked,Reasoning and translation review open,final-unpaired
 9,6,c9-exercise-6-1-q5,ta,exercise,,247,5,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|final-unpaired
-9,6,c9-exercise-6-1-q6,ta,exercise,,247,5,angle range and denominators,1,blocked,"Neither edition restricts the sign of b. For a = 3, b = −4 and acute θ with sin θ = 3/5, b sin θ = −12/5 while a cos θ = 12/5.",no-overlay|source-diagnostic
+9,6,c9-exercise-6-1-q6,ta,exercise,,247,5,angle range and denominators,1,excluded,"Neither edition restricts the sign of b. For a = 3, b = −4 and acute θ with sin θ = 3/5, b sin θ = −12/5 while a cos θ = 12/5.",no-overlay|source-diagnostic
 9,6,c9-exercise-6-1-q7,ta,exercise,,247,5,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|final-unpaired
 9,6,c9-exercise-6-1-q8,ta,exercise,,248,5,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|final-unpaired
 9,6,c9-exercise-6-1-q9,ta,exercise,,248,6,geometric hypotheses,1,blocked,Reasoning and translation review open,final-unpaired
@@ -1670,12 +1670,12 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,6,c9-exercise-6-5-q2,ta,mcq,,260,3,geometric hypotheses,1,blocked,Reasoning and translation review open,final-unpaired
 9,6,c9-exercise-6-5-q3,ta,mcq,,260,3,angle range and denominators,1,blocked,Reasoning and translation review open,final-unpaired
 9,6,c9-exercise-6-5-q4,ta,mcq,,260,5,angle range and denominators,1,blocked,Reasoning and translation review open,final-unpaired
-9,6,c9-exercise-6-5-q5,ta,mcq,,260,3,angle range and denominators,1,blocked,Both 30° and 60° satisfy the printed equation 2 sin(2θ) = √3. Both are listed choices.,no-overlay|source-diagnostic|work-numbers
-9,6,c9-exercise-6-5-q6,ta,mcq,,260,2,angle range and denominators,1,blocked,Both books give 3 sin(70°) sec(20°) + 2 sin(49°) sec(51°). It is about 5.3985 and none of the printed choices is exact.,no-overlay|source-diagnostic
+9,6,c9-exercise-6-5-q5,ta,mcq,,260,3,angle range and denominators,1,excluded,Both 30° and 60° satisfy the printed equation 2 sin(2θ) = √3. Both are listed choices.,no-overlay|source-diagnostic|work-numbers
+9,6,c9-exercise-6-5-q6,ta,mcq,,260,2,angle range and denominators,1,excluded,Both books give 3 sin(70°) sec(20°) + 2 sin(49°) sec(51°). It is about 5.3985 and none of the printed choices is exact.,no-overlay|source-diagnostic
 9,6,c9-exercise-6-5-q7,ta,mcq,,260,3,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|final-unpaired
 9,6,c9-exercise-6-5-q8,ta,mcq,,260,3,angle range and denominators,1,blocked,Reasoning and translation review open,final-unpaired
 9,6,c9-exercise-6-5-q9,ta,mcq,,260,5,angle range and denominators,1,blocked,Reasoning and translation review open,final-unpaired
-9,7,c9-7-7-practice-7,en,practice,,,2,dimensions and units,1,blocked,Unmapped source,no-locator|no-overlay
+9,7,c9-7-7-practice-7,en,practice,,,2,dimensions and units,1,excluded,Unmapped source,no-locator|no-overlay
 9,7,c9-7-example-7-1,en,example,,255,4,dimensions and units,1,blocked,Reasoning and translation review open,prompt-numbers|work-numbers|final-numbers
 9,7,c9-7-example-7-10,en,example,,265,4,dimensions and units,1,blocked,Reasoning and translation review open,prompt-numbers|work-numbers
 9,7,c9-7-example-7-11,en,example,,266,3,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
@@ -1724,10 +1724,10 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,7,g9-ch7-ex7.4-q4,en,mcq,,269,3,dimensions and units,1,blocked,Reasoning and translation review open,
 9,7,g9-ch7-ex7.4-q5,en,mcq,,270,3,dimensions and units,1,blocked,Reasoning and translation review open,
 9,7,g9-ch7-ex7.4-q6,en,mcq,,270,3,dimensions and units,1,blocked,Reasoning and translation review open,
-9,7,g9-ch7-ex7.4-q7,en,mcq,,270,4,dimensions and units,1,blocked,Both editions ask for the area ratio and list 4:9 and 16:36. Both answer appendices choose 4:9. The question does not ask for simplest form.,no-overlay|source-diagnostic
+9,7,g9-ch7-ex7.4-q7,en,mcq,,270,4,dimensions and units,1,excluded,Both editions ask for the area ratio and list 4:9 and 16:36. Both answer appendices choose 4:9. The question does not ask for simplest form.,no-overlay|source-diagnostic
 9,7,g9-ch7-ex7.4-q8,en,mcq,,270,3,dimensions and units,1,blocked,Reasoning and translation review open,
 9,7,g9-ch7-ex7.4-q9,en,mcq,,270,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-9,7,c9-7-7-practice-7,ta,practice,,,2,dimensions and units,1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
+9,7,c9-7-7-practice-7,ta,practice,,,2,dimensions and units,1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
 9,7,c9-7-example-7-1,ta,example,,269,4,dimensions and units,1,blocked,Reasoning and translation review open,prompt-numbers|work-numbers|final-numbers
 9,7,c9-7-example-7-10,ta,example,,280,4,dimensions and units,1,blocked,Reasoning and translation review open,prompt-numbers|work-numbers
 9,7,c9-7-example-7-11,ta,example,,281,3,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
@@ -1776,10 +1776,10 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,7,g9-ch7-ex7.4-q4,ta,mcq,,284,3,dimensions and units,1,blocked,Reasoning and translation review open,final-unpaired
 9,7,g9-ch7-ex7.4-q5,ta,mcq,,285,3,dimensions and units,1,blocked,Reasoning and translation review open,final-unpaired
 9,7,g9-ch7-ex7.4-q6,ta,mcq,,285,3,dimensions and units,1,blocked,Reasoning and translation review open,final-unpaired
-9,7,g9-ch7-ex7.4-q7,ta,mcq,,285,4,dimensions and units,1,blocked,Both editions ask for the area ratio and list 4:9 and 16:36. Both answer appendices choose 4:9. The question does not ask for simplest form.,no-overlay|source-diagnostic
+9,7,g9-ch7-ex7.4-q7,ta,mcq,,285,4,dimensions and units,1,excluded,Both editions ask for the area ratio and list 4:9 and 16:36. Both answer appendices choose 4:9. The question does not ask for simplest form.,no-overlay|source-diagnostic
 9,7,g9-ch7-ex7.4-q8,ta,mcq,,285,3,dimensions and units,1,blocked,Reasoning and translation review open,final-unpaired
 9,7,g9-ch7-ex7.4-q9,ta,mcq,,285,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-9,8,c9-8-8-practice-8,en,practice,,,2,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay
+9,8,c9-8-8-practice-8,en,practice,,,2,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay
 9,8,c9-8-example-8-1,en,example,,279,4,dimensions and units,1,blocked,Reasoning and translation review open,work-numbers
 9,8,c9-8-example-8-10,en,example,,286,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,8,c9-8-example-8-11,en,example,,287,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
@@ -1828,7 +1828,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,8,g9-ch8-ex8.4-q7,en,mcq,,294,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,8,g9-ch8-ex8.4-q8,en,mcq,,294,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,8,g9-ch8-ex8.4-q9,en,mcq,,294,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-9,8,c9-8-8-practice-8,ta,practice,,,2,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
+9,8,c9-8-8-practice-8,ta,practice,,,2,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
 9,8,c9-8-example-8-1,ta,example,,295,4,dimensions and units,1,blocked,Reasoning and translation review open,work-numbers
 9,8,c9-8-example-8-10,ta,example,,302,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,8,c9-8-example-8-11,ta,example,,303,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
@@ -1877,7 +1877,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,8,g9-ch8-ex8.4-q7,ta,mcq,,311,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|final-unpaired
 9,8,g9-ch8-ex8.4-q8,ta,mcq,,311,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,final-unpaired
 9,8,g9-ch8-ex8.4-q9,ta,mcq,,311,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|final-unpaired
-9,9,c9-9-9-practice-9,en,practice,,,3,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay
+9,9,c9-9-9-practice-9,en,practice,,,3,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay
 9,9,c9-9-example-9-1,en,example,,303,3,sample space and normalization,1,blocked,Reasoning and translation review open,work-numbers
 9,9,c9-9-example-9-2,en,example,,303,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,9,c9-9-example-9-3,en,example,,303,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
@@ -1908,7 +1908,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 9,9,g9-ch9-ex9.3-q7,en,mcq,,308,3,sample space and normalization,1,blocked,Reasoning and translation review open,
 9,9,g9-ch9-ex9.3-q8,en,mcq,,309,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 9,9,g9-ch9-ex9.3-q9,en,mcq,,309,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-9,9,c9-9-9-practice-9,ta,practice,,,3,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
+9,9,c9-9-9-practice-9,ta,practice,,,3,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
 9,9,c9-9-example-9-1,ta,example,,320,3,sample space and normalization,1,blocked,Reasoning and translation review open,work-numbers
 9,9,c9-9-example-9-2,ta,example,,320,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 9,9,c9-9-example-9-3,ta,example,,320,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
@@ -2135,7 +2135,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,1,c10-1-example-1-7,ta,example,,19,5,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 10,1,c10-1-example-1-8,ta,example,,20,5,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 10,1,c10-1-example-1-9,ta,example,,20,5,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-10,2,c10-2-2-practice-19,en,practice,,,2,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay
+10,2,c10-2-2-practice-19,en,practice,,,2,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay
 10,2,c10-2-ex2-1-q1,en,exercise,,48|49,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,guidance-numbers
 10,2,c10-2-ex2-1-q10,en,exercise,,48|49,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,2,c10-2-ex2-1-q2,en,exercise,,48|49,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,guidance-numbers|work-numbers
@@ -2344,7 +2344,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,2,c10-2-unit-q7,en,exercise,,89,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|final-numbers
 10,2,c10-2-unit-q8,en,exercise,,89,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-numbers|work-numbers|final-numbers
 10,2,c10-2-unit-q9,en,exercise,,89,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-10,2,c10-2-2-practice-19,ta,practice,,,2,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
+10,2,c10-2-2-practice-19,ta,practice,,,2,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
 10,2,c10-2-ex2-1-q1,ta,exercise,,49,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,guidance-numbers
 10,2,c10-2-ex2-1-q10,ta,exercise,,49,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,2,c10-2-ex2-1-q2,ta,exercise,,49,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,guidance-numbers|work-numbers
@@ -2553,7 +2553,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,2,c10-2-unit-q7,ta,exercise,,89|90,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|final-numbers
 10,2,c10-2-unit-q8,ta,exercise,,89|90,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-numbers|work-numbers|final-numbers
 10,2,c10-2-unit-q9,ta,exercise,,89|90,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-10,3,c10-3-3-practice-18,en,practice,,,3,equivalence and substitution,1,blocked,Unmapped source,no-locator|no-overlay
+10,3,c10-3-3-practice-18,en,practice,,,3,equivalence and substitution,1,excluded,Unmapped source,no-locator|no-overlay
 10,3,c10-3-ex3-1-q1-i,en,exercise,,98|99,5,equivalence and substitution,1,blocked,Reasoning and translation review open,prompt-numbers
 10,3,c10-3-ex3-1-q1-ii,en,exercise,,98|99,6,equivalence and substitution,1,blocked,Reasoning and translation review open,guidance-numbers|prompt-numbers
 10,3,c10-3-ex3-1-q1-iii,en,exercise,,98|99,6,equivalence and substitution,1,blocked,Reasoning and translation review open,prompt-numbers|work-numbers
@@ -2687,7 +2687,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,3,c10-3-ex3-2-q2-vi,en,exercise,,102|103,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 10,3,c10-3-ex3-20-q1,en,mcq,,160|161|162,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
 10,3,c10-3-ex3-20-q10,en,mcq,,160|161|162,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-10,3,c10-3-ex3-20-q11,en,mcq,,160|161|162,3,factorization and root checks,1,blocked,The Tamil prompt reverses the English squared-roots premise. The keyed geometric progression does not follow from the Tamil premise.,no-overlay|source-diagnostic|work-numbers
+10,3,c10-3-ex3-20-q11,en,mcq,,160|161|162,3,factorization and root checks,1,excluded,The Tamil prompt reverses the English squared-roots premise. The keyed geometric progression does not follow from the Tamil premise.,no-overlay|source-diagnostic|work-numbers
 10,3,c10-3-ex3-20-q12,en,mcq,,160|161|162,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
 10,3,c10-3-ex3-20-q13,en,mcq,,160|161|162,2,factorization and root checks,1,blocked,Reasoning and translation review open,
 10,3,c10-3-ex3-20-q14,en,mcq,,160|161|162,2,"order, signs and products",1,blocked,Reasoning and translation review open,
@@ -2863,7 +2863,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,3,c10-3-example-3-73,en,example,,159,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-numbers|work-numbers
 10,3,c10-3-example-3-8,en,example,,97,4,equivalence and substitution,1,blocked,Reasoning and translation review open,
 10,3,c10-3-example-3-9,en,example,,98,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-10,3,c10-3-3-practice-18,ta,practice,,,3,equivalence and substitution,1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
+10,3,c10-3-3-practice-18,ta,practice,,,3,equivalence and substitution,1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
 10,3,c10-3-ex3-1-q1-i,ta,exercise,,100,5,equivalence and substitution,1,blocked,Reasoning and translation review open,prompt-numbers|final-unpaired
 10,3,c10-3-ex3-1-q1-ii,ta,exercise,,100,6,equivalence and substitution,1,blocked,Reasoning and translation review open,guidance-numbers|prompt-numbers
 10,3,c10-3-ex3-1-q1-iii,ta,exercise,,100,6,equivalence and substitution,1,blocked,Reasoning and translation review open,prompt-numbers|work-numbers
@@ -2997,7 +2997,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,3,c10-3-ex3-2-q2-vi,ta,exercise,,104,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 10,3,c10-3-ex3-20-q1,ta,mcq,,164|165|166,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
 10,3,c10-3-ex3-20-q10,ta,mcq,,164|165|166,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-10,3,c10-3-ex3-20-q11,ta,mcq,,164|165|166,3,factorization and root checks,1,blocked,The Tamil prompt reverses the English squared-roots premise. The keyed geometric progression does not follow from the Tamil premise.,no-overlay|source-diagnostic|work-numbers
+10,3,c10-3-ex3-20-q11,ta,mcq,,164|165|166,3,factorization and root checks,1,excluded,The Tamil prompt reverses the English squared-roots premise. The keyed geometric progression does not follow from the Tamil premise.,no-overlay|source-diagnostic|work-numbers
 10,3,c10-3-ex3-20-q12,ta,mcq,,164|165|166,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
 10,3,c10-3-ex3-20-q13,ta,mcq,,164|165|166,2,factorization and root checks,1,blocked,Reasoning and translation review open,
 10,3,c10-3-ex3-20-q14,ta,mcq,,164|165|166,2,"order, signs and products",1,blocked,Reasoning and translation review open,
@@ -3206,7 +3206,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,4,c10-4-ex4-2-q5,en,exercise,,187|188|189,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
 10,4,c10-4-ex4-2-q6,en,exercise,,187|188|189,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,4,c10-4-ex4-2-q7,en,exercise,,187|188|189,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-10,4,c10-4-ex4-2-q8-i,en,exercise,,187|188|189,4,"givens, intermediate work and conclusion",1,blocked,AB + BD + DC = AC in both editions. The existing student card explains the collinearity and is retained for bookmarks and progress.,no-overlay|source-diagnostic|work-numbers
+10,4,c10-4-ex4-2-q8-i,en,exercise,,187|188|189,4,"givens, intermediate work and conclusion",1,excluded,AB + BD + DC = AC in both editions. The existing student card explains the collinearity and is retained for bookmarks and progress.,no-overlay|source-diagnostic|work-numbers
 10,4,c10-4-ex4-2-q8-ii,en,exercise,,187|188|189,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,4,c10-4-ex4-2-q9,en,exercise,,187|188|189,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,4,c10-4-ex4-3-q1,en,exercise,,193|194,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
@@ -3284,13 +3284,13 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,4,c10-4-example-4-9,en,example,,173,6,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 10,4,c10-4-unit-q1-i,en,exercise,,206|207,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,4,c10-4-unit-q1-ii,en,exercise,,206|207,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-10,4,c10-4-unit-q10,en,exercise,,206|207,3,geometric hypotheses,1,blocked,"Neither edition links F to D and E. The appendix value 6 would follow from Ceva if all three points were internal and CD, AE and BF were concurrent.",no-overlay|source-diagnostic
+10,4,c10-4-unit-q10,en,exercise,,206|207,3,geometric hypotheses,1,excluded,"Neither edition links F to D and E. The appendix value 6 would follow from Ceva if all three points were internal and CD, AE and BF were concurrent.",no-overlay|source-diagnostic
 10,4,c10-4-unit-q2,en,exercise,,206|207,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,4,c10-4-unit-q3,en,exercise,,206|207,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
 10,4,c10-4-unit-q4,en,exercise,,206|207,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
 10,4,c10-4-unit-q5,en,exercise,,206|207,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-numbers
-10,4,c10-4-unit-q6-i,en,exercise,,206|207,3,"givens, intermediate work and conclusion",1,blocked,"Both editions omit the required order of E and D. With E on the C side of D, the ax term in the formula for b² has the opposite sign.",no-overlay|source-diagnostic
-10,4,c10-4-unit-q6-ii,en,exercise,,206|207,3,"givens, intermediate work and conclusion",1,blocked,"Both editions omit the required order of E and D. With E on the C side of D, the ax term in the formula for c² has the opposite sign.",no-overlay|source-diagnostic
+10,4,c10-4-unit-q6-i,en,exercise,,206|207,3,"givens, intermediate work and conclusion",1,excluded,"Both editions omit the required order of E and D. With E on the C side of D, the ax term in the formula for b² has the opposite sign.",no-overlay|source-diagnostic
+10,4,c10-4-unit-q6-ii,en,exercise,,206|207,3,"givens, intermediate work and conclusion",1,excluded,"Both editions omit the required order of E and D. With E on the C side of D, the ax term in the formula for c² has the opposite sign.",no-overlay|source-diagnostic
 10,4,c10-4-unit-q6-iii,en,exercise,,206|207,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 10,4,c10-4-unit-q7,en,exercise,,206|207,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,4,c10-4-unit-q8,en,exercise,,206|207,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
@@ -3328,7 +3328,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,4,c10-4-ex4-2-q5,ta,exercise,,193|194|195,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
 10,4,c10-4-ex4-2-q6,ta,exercise,,193|194|195,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,4,c10-4-ex4-2-q7,ta,exercise,,193|194|195,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-10,4,c10-4-ex4-2-q8-i,ta,exercise,,193|194|195,4,"givens, intermediate work and conclusion",1,blocked,AB + BD + DC = AC in both editions. The existing student card explains the collinearity and is retained for bookmarks and progress.,no-overlay|source-diagnostic|work-numbers
+10,4,c10-4-ex4-2-q8-i,ta,exercise,,193|194|195,4,"givens, intermediate work and conclusion",1,excluded,AB + BD + DC = AC in both editions. The existing student card explains the collinearity and is retained for bookmarks and progress.,no-overlay|source-diagnostic|work-numbers
 10,4,c10-4-ex4-2-q8-ii,ta,exercise,,193|194|195,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,4,c10-4-ex4-2-q9,ta,exercise,,193|194|195,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,4,c10-4-ex4-3-q1,ta,exercise,,199|200,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
@@ -3406,18 +3406,18 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,4,c10-4-example-4-9,ta,example,,178,6,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 10,4,c10-4-unit-q1-i,ta,exercise,,213|214,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,4,c10-4-unit-q1-ii,ta,exercise,,213|214,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-10,4,c10-4-unit-q10,ta,exercise,,213|214,3,geometric hypotheses,1,blocked,"Neither edition links F to D and E. The appendix value 6 would follow from Ceva if all three points were internal and CD, AE and BF were concurrent.",no-overlay|source-diagnostic
+10,4,c10-4-unit-q10,ta,exercise,,213|214,3,geometric hypotheses,1,excluded,"Neither edition links F to D and E. The appendix value 6 would follow from Ceva if all three points were internal and CD, AE and BF were concurrent.",no-overlay|source-diagnostic
 10,4,c10-4-unit-q2,ta,exercise,,213|214,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,4,c10-4-unit-q3,ta,exercise,,213|214,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
 10,4,c10-4-unit-q4,ta,exercise,,213|214,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
 10,4,c10-4-unit-q5,ta,exercise,,213|214,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-numbers
-10,4,c10-4-unit-q6-i,ta,exercise,,213|214,3,"givens, intermediate work and conclusion",1,blocked,"Both editions omit the required order of E and D. With E on the C side of D, the ax term in the formula for b² has the opposite sign.",no-overlay|source-diagnostic
-10,4,c10-4-unit-q6-ii,ta,exercise,,213|214,3,"givens, intermediate work and conclusion",1,blocked,"Both editions omit the required order of E and D. With E on the C side of D, the ax term in the formula for c² has the opposite sign.",no-overlay|source-diagnostic
+10,4,c10-4-unit-q6-i,ta,exercise,,213|214,3,"givens, intermediate work and conclusion",1,excluded,"Both editions omit the required order of E and D. With E on the C side of D, the ax term in the formula for b² has the opposite sign.",no-overlay|source-diagnostic
+10,4,c10-4-unit-q6-ii,ta,exercise,,213|214,3,"givens, intermediate work and conclusion",1,excluded,"Both editions omit the required order of E and D. With E on the C side of D, the ax term in the formula for c² has the opposite sign.",no-overlay|source-diagnostic
 10,4,c10-4-unit-q6-iii,ta,exercise,,213|214,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 10,4,c10-4-unit-q7,ta,exercise,,213|214,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,4,c10-4-unit-q8,ta,exercise,,213|214,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,4,c10-4-unit-q9,ta,exercise,,213|214,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-10,5,c10-5-5-practice-20,en,practice,,,2,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay
+10,5,c10-5-5-practice-20,en,practice,,,2,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay
 10,5,c10-5-ex5-1-q1-i,en,exercise,,217|218,4,geometric hypotheses,1,blocked,Reasoning and translation review open,guidance-numbers|work-numbers
 10,5,c10-5-ex5-1-q1-ii,en,exercise,,217|218,4,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
 10,5,c10-5-ex5-1-q10,en,exercise,,217|218,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
@@ -3552,7 +3552,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,5,c10-5-unit-q7,en,exercise,,243,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-numbers|work-numbers
 10,5,c10-5-unit-q8,en,exercise,,243,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 10,5,c10-5-unit-q9,en,exercise,,243,2,equivalence and substitution,1,blocked,Reasoning and translation review open,guidance-numbers|work-numbers
-10,5,c10-5-5-practice-20,ta,practice,,,2,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
+10,5,c10-5-5-practice-20,ta,practice,,,2,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
 10,5,c10-5-ex5-1-q1-i,ta,exercise,,220,4,geometric hypotheses,1,blocked,Reasoning and translation review open,guidance-numbers|work-numbers
 10,5,c10-5-ex5-1-q1-ii,ta,exercise,,220,4,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
 10,5,c10-5-ex5-1-q10,ta,exercise,,220,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
@@ -3687,23 +3687,23 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,5,c10-5-unit-q7,ta,exercise,,249|250,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-numbers|work-numbers
 10,5,c10-5-unit-q8,ta,exercise,,249|250,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 10,5,c10-5-unit-q9,ta,exercise,,249|250,2,equivalence and substitution,1,blocked,Reasoning and translation review open,guidance-numbers|work-numbers
-10,6,c10-6-6-1-1,en,exercise,,,3,angle range and denominators,1,blocked,Unmapped source,no-locator|no-overlay
-10,6,c10-6-6-1-2,en,exercise,,,3,angle range and denominators,1,blocked,Unmapped source,no-locator|no-overlay|final-numbers
-10,6,c10-6-6-1-3,en,exercise,,,3,angle range and denominators,1,blocked,Unmapped source,no-locator|no-overlay
-10,6,c10-6-6-2-4,en,exercise,,,3,geometric hypotheses,1,blocked,Unmapped source,no-locator|no-overlay
-10,6,c10-6-6-2-5,en,exercise,,,3,geometric hypotheses,1,blocked,Unmapped source,no-locator|no-overlay
-10,6,c10-6-6-2-6,en,exercise,,,3,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay
-10,6,c10-6-6-3-7,en,exercise,,,3,geometric hypotheses,1,blocked,Unmapped source,no-locator|no-overlay
-10,6,c10-6-6-3-8,en,exercise,,,3,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay
-10,6,c10-6-6-3-9,en,exercise,,,3,geometric hypotheses,1,blocked,Unmapped source,no-locator|no-overlay
-10,6,c10-6-6-4-10,en,exercise,,,3,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay
-10,6,c10-6-6-4-11,en,exercise,,,3,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay
-10,6,c10-6-6-4-12,en,exercise,,,3,geometric hypotheses,1,blocked,Unmapped source,no-locator|no-overlay
-10,6,c10-6-6-5-13,en,exercise,,,3,angle range and denominators,1,blocked,Unmapped source,no-locator|no-overlay
-10,6,c10-6-6-5-14,en,exercise,,,3,angle range and denominators,1,blocked,Unmapped source,no-locator|no-overlay
-10,6,c10-6-6-5-15,en,exercise,,,3,angle range and denominators,1,blocked,Unmapped source,no-locator|no-overlay
-10,6,c10-6-6-5-16,en,exercise,,,3,angle range and denominators,1,blocked,Unmapped source,no-locator|no-overlay
-10,6,c10-6-6-unit-17,en,exercise,,,3,angle range and denominators,1,blocked,Unmapped source,no-locator|no-overlay
+10,6,c10-6-6-1-1,en,exercise,,,3,angle range and denominators,1,excluded,Unmapped source,no-locator|no-overlay
+10,6,c10-6-6-1-2,en,exercise,,,3,angle range and denominators,1,excluded,Unmapped source,no-locator|no-overlay|final-numbers
+10,6,c10-6-6-1-3,en,exercise,,,3,angle range and denominators,1,excluded,Unmapped source,no-locator|no-overlay
+10,6,c10-6-6-2-4,en,exercise,,,3,geometric hypotheses,1,excluded,Unmapped source,no-locator|no-overlay
+10,6,c10-6-6-2-5,en,exercise,,,3,geometric hypotheses,1,excluded,Unmapped source,no-locator|no-overlay
+10,6,c10-6-6-2-6,en,exercise,,,3,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay
+10,6,c10-6-6-3-7,en,exercise,,,3,geometric hypotheses,1,excluded,Unmapped source,no-locator|no-overlay
+10,6,c10-6-6-3-8,en,exercise,,,3,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay
+10,6,c10-6-6-3-9,en,exercise,,,3,geometric hypotheses,1,excluded,Unmapped source,no-locator|no-overlay
+10,6,c10-6-6-4-10,en,exercise,,,3,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay
+10,6,c10-6-6-4-11,en,exercise,,,3,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay
+10,6,c10-6-6-4-12,en,exercise,,,3,geometric hypotheses,1,excluded,Unmapped source,no-locator|no-overlay
+10,6,c10-6-6-5-13,en,exercise,,,3,angle range and denominators,1,excluded,Unmapped source,no-locator|no-overlay
+10,6,c10-6-6-5-14,en,exercise,,,3,angle range and denominators,1,excluded,Unmapped source,no-locator|no-overlay
+10,6,c10-6-6-5-15,en,exercise,,,3,angle range and denominators,1,excluded,Unmapped source,no-locator|no-overlay
+10,6,c10-6-6-5-16,en,exercise,,,3,angle range and denominators,1,excluded,Unmapped source,no-locator|no-overlay
+10,6,c10-6-6-unit-17,en,exercise,,,3,angle range and denominators,1,excluded,Unmapped source,no-locator|no-overlay
 10,6,c10-6-ex6-1-q1-i,en,exercise,,255|256,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|final-numbers
 10,6,c10-6-ex6-1-q1-ii,en,exercise,,255|256,2,angle range and denominators,1,blocked,Reasoning and translation review open,guidance-numbers|work-numbers|final-numbers
 10,6,c10-6-ex6-1-q10,en,exercise,,255|256,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
@@ -3717,8 +3717,8 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,6,c10-6-ex6-1-q5-ii,en,exercise,,255|256,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|final-numbers
 10,6,c10-6-ex6-1-q6-i,en,exercise,,255|256,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
 10,6,c10-6-ex6-1-q6-ii,en,exercise,,255|256,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
-10,6,c10-6-ex6-1-q7-i,en,exercise,,255|256,2,angle range and denominators,1,blocked,Reasoning and translation review open,no-overlay|source-diagnostic|work-numbers
-10,6,c10-6-ex6-1-q7-ii,en,exercise,,255|256,2,angle range and denominators,1,blocked,Reasoning and translation review open,no-overlay|source-diagnostic|work-numbers
+10,6,c10-6-ex6-1-q7-i,en,exercise,,255|256,2,angle range and denominators,1,excluded,Reasoning and translation review open,no-overlay|source-diagnostic|work-numbers
+10,6,c10-6-ex6-1-q7-ii,en,exercise,,255|256,2,angle range and denominators,1,excluded,Reasoning and translation review open,no-overlay|source-diagnostic|work-numbers
 10,6,c10-6-ex6-1-q8-i,en,exercise,,255|256,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
 10,6,c10-6-ex6-1-q8-ii,en,exercise,,255|256,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
 10,6,c10-6-ex6-1-q9-i,en,exercise,,255|256,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
@@ -3806,23 +3806,23 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,6,c10-6-unit-q7-iv,en,exercise,,273,2,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
 10,6,c10-6-unit-q8,en,exercise,,273,2,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
 10,6,c10-6-unit-q9,en,exercise,,273,2,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
-10,6,c10-6-6-1-1,ta,exercise,,,3,angle range and denominators,1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
-10,6,c10-6-6-1-2,ta,exercise,,,3,angle range and denominators,1,blocked,Unmapped source,no-locator|no-overlay|final-numbers
-10,6,c10-6-6-1-3,ta,exercise,,,3,angle range and denominators,1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
-10,6,c10-6-6-2-4,ta,exercise,,,3,geometric hypotheses,1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
-10,6,c10-6-6-2-5,ta,exercise,,,3,geometric hypotheses,1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
-10,6,c10-6-6-2-6,ta,exercise,,,3,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
-10,6,c10-6-6-3-7,ta,exercise,,,3,geometric hypotheses,1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
-10,6,c10-6-6-3-8,ta,exercise,,,3,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
-10,6,c10-6-6-3-9,ta,exercise,,,3,geometric hypotheses,1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
-10,6,c10-6-6-4-10,ta,exercise,,,3,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
-10,6,c10-6-6-4-11,ta,exercise,,,3,"givens, intermediate work and conclusion",1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
-10,6,c10-6-6-4-12,ta,exercise,,,3,geometric hypotheses,1,blocked,Unmapped source,no-locator|no-overlay
-10,6,c10-6-6-5-13,ta,exercise,,,3,angle range and denominators,1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
-10,6,c10-6-6-5-14,ta,exercise,,,3,angle range and denominators,1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
-10,6,c10-6-6-5-15,ta,exercise,,,3,angle range and denominators,1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
-10,6,c10-6-6-5-16,ta,exercise,,,3,angle range and denominators,1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
-10,6,c10-6-6-unit-17,ta,exercise,,,3,angle range and denominators,1,blocked,Unmapped source,no-locator|no-overlay|final-unpaired
+10,6,c10-6-6-1-1,ta,exercise,,,3,angle range and denominators,1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
+10,6,c10-6-6-1-2,ta,exercise,,,3,angle range and denominators,1,excluded,Unmapped source,no-locator|no-overlay|final-numbers
+10,6,c10-6-6-1-3,ta,exercise,,,3,angle range and denominators,1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
+10,6,c10-6-6-2-4,ta,exercise,,,3,geometric hypotheses,1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
+10,6,c10-6-6-2-5,ta,exercise,,,3,geometric hypotheses,1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
+10,6,c10-6-6-2-6,ta,exercise,,,3,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
+10,6,c10-6-6-3-7,ta,exercise,,,3,geometric hypotheses,1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
+10,6,c10-6-6-3-8,ta,exercise,,,3,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
+10,6,c10-6-6-3-9,ta,exercise,,,3,geometric hypotheses,1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
+10,6,c10-6-6-4-10,ta,exercise,,,3,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
+10,6,c10-6-6-4-11,ta,exercise,,,3,"givens, intermediate work and conclusion",1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
+10,6,c10-6-6-4-12,ta,exercise,,,3,geometric hypotheses,1,excluded,Unmapped source,no-locator|no-overlay
+10,6,c10-6-6-5-13,ta,exercise,,,3,angle range and denominators,1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
+10,6,c10-6-6-5-14,ta,exercise,,,3,angle range and denominators,1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
+10,6,c10-6-6-5-15,ta,exercise,,,3,angle range and denominators,1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
+10,6,c10-6-6-5-16,ta,exercise,,,3,angle range and denominators,1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
+10,6,c10-6-6-unit-17,ta,exercise,,,3,angle range and denominators,1,excluded,Unmapped source,no-locator|no-overlay|final-unpaired
 10,6,c10-6-ex6-1-q1-i,ta,exercise,,262,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|final-numbers
 10,6,c10-6-ex6-1-q1-ii,ta,exercise,,262,2,angle range and denominators,1,blocked,Reasoning and translation review open,guidance-numbers|work-numbers|final-numbers
 10,6,c10-6-ex6-1-q10,ta,exercise,,262,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
@@ -3836,8 +3836,8 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,6,c10-6-ex6-1-q5-ii,ta,exercise,,262,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|final-numbers
 10,6,c10-6-ex6-1-q6-i,ta,exercise,,262,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
 10,6,c10-6-ex6-1-q6-ii,ta,exercise,,262,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
-10,6,c10-6-ex6-1-q7-i,ta,exercise,,262,2,angle range and denominators,1,blocked,Reasoning and translation review open,no-overlay|source-diagnostic|work-numbers
-10,6,c10-6-ex6-1-q7-ii,ta,exercise,,262,2,angle range and denominators,1,blocked,Reasoning and translation review open,no-overlay|source-diagnostic|work-numbers
+10,6,c10-6-ex6-1-q7-i,ta,exercise,,262,2,angle range and denominators,1,excluded,Reasoning and translation review open,no-overlay|source-diagnostic|work-numbers
+10,6,c10-6-ex6-1-q7-ii,ta,exercise,,262,2,angle range and denominators,1,excluded,Reasoning and translation review open,no-overlay|source-diagnostic|work-numbers
 10,6,c10-6-ex6-1-q8-i,ta,exercise,,262,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
 10,6,c10-6-ex6-1-q8-ii,ta,exercise,,262,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
 10,6,c10-6-ex6-1-q9-i,ta,exercise,,262,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
@@ -4122,7 +4122,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,8,c10-8-ex8-1-q2,en,exercise,,319|320,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 10,8,c10-8-ex8-1-q3,en,exercise,,319|320,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-numbers|work-numbers
 10,8,c10-8-ex8-1-q4,en,exercise,,319|320,6,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-10,8,c10-8-ex8-1-q5,en,exercise,,319|320,6,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,no-overlay|source-diagnostic|prompt-numbers|work-numbers
+10,8,c10-8-ex8-1-q5,en,exercise,,319|320,6,"givens, intermediate work and conclusion",1,excluded,Reasoning and translation review open,no-overlay|source-diagnostic|prompt-numbers|work-numbers
 10,8,c10-8-ex8-1-q6,en,exercise,,319|320,6,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-numbers|work-numbers|final-numbers
 10,8,c10-8-ex8-1-q7,en,exercise,,319|320,6,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 10,8,c10-8-ex8-1-q8,en,exercise,,319|320,5,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
@@ -4164,7 +4164,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,8,c10-8-ex8-3-q9-ii,en,exercise,,328|329,3,sample space and normalization,1,blocked,Reasoning and translation review open,work-numbers
 10,8,c10-8-ex8-3-q9-iii,en,exercise,,328|329,2,sample space and normalization,1,blocked,Reasoning and translation review open,work-numbers
 10,8,c10-8-ex8-3-q9-iv,en,exercise,,328|329,3,sample space and normalization,1,blocked,Reasoning and translation review open,
-10,8,c10-8-ex8-4-q1,en,exercise,,335,2,"givens, intermediate work and conclusion",1,blocked,"BILINGUAL_SOURCE_MATH_CONTRADICTION: Both English and Tamil 2025 editions print P(A)=2/3, P(B)=2/5, P(A∪B)=1/3, violating P(A∪B) >= P(A).",no-overlay|source-diagnostic
+10,8,c10-8-ex8-4-q1,en,exercise,,335,2,"givens, intermediate work and conclusion",1,excluded,"BILINGUAL_SOURCE_MATH_CONTRADICTION: Both English and Tamil 2025 editions print P(A)=2/3, P(B)=2/5, P(A∪B)=1/3, violating P(A∪B) >= P(A).",no-overlay|source-diagnostic
 10,8,c10-8-ex8-4-q10,en,exercise,,335,3,sample space and normalization,1,blocked,Reasoning and translation review open,guidance-numbers
 10,8,c10-8-ex8-4-q11,en,exercise,,335,3,sample space and normalization,1,blocked,Reasoning and translation review open,
 10,8,c10-8-ex8-4-q12,en,exercise,,335,4,sample space and normalization,1,blocked,Reasoning and translation review open,
@@ -4181,7 +4181,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,8,c10-8-ex8-4-q9,en,exercise,,335,3,sample space and normalization,1,blocked,Reasoning and translation review open,guidance-numbers
 10,8,c10-8-ex8-5-q1,en,mcq,,336|337,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,8,c10-8-ex8-5-q10,en,mcq,,336|337,2,sample space and normalization,1,blocked,Reasoning and translation review open,
-10,8,c10-8-ex8-5-q11,en,mcq,,336|337,2,sample space and normalization,1,blocked,The question omits the number of pages. The English and Tamil keys disagree. See the Chapter 8 release report.,no-overlay|source-diagnostic
+10,8,c10-8-ex8-5-q11,en,mcq,,336|337,2,sample space and normalization,1,excluded,The question omits the number of pages. The English and Tamil keys disagree. See the Chapter 8 release report.,no-overlay|source-diagnostic
 10,8,c10-8-ex8-5-q12,en,mcq,,336|337,2,sample space and normalization,1,blocked,Reasoning and translation review open,
 10,8,c10-8-ex8-5-q13,en,mcq,,336|337,2,sample space and normalization,1,blocked,Reasoning and translation review open,guidance-numbers
 10,8,c10-8-ex8-5-q14,en,mcq,,336|337,2,sample space and normalization,1,blocked,Reasoning and translation review open,guidance-numbers
@@ -4247,7 +4247,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,8,c10-8-ex8-1-q2,ta,exercise,,330,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 10,8,c10-8-ex8-1-q3,ta,exercise,,330,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-numbers|work-numbers
 10,8,c10-8-ex8-1-q4,ta,exercise,,330,6,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-10,8,c10-8-ex8-1-q5,ta,exercise,,330,6,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,no-overlay|source-diagnostic|prompt-numbers|work-numbers
+10,8,c10-8-ex8-1-q5,ta,exercise,,330,6,"givens, intermediate work and conclusion",1,excluded,Reasoning and translation review open,no-overlay|source-diagnostic|prompt-numbers|work-numbers
 10,8,c10-8-ex8-1-q6,ta,exercise,,330,6,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-numbers|work-numbers|final-numbers
 10,8,c10-8-ex8-1-q7,ta,exercise,,330,6,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 10,8,c10-8-ex8-1-q8,ta,exercise,,330,5,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
@@ -4289,7 +4289,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,8,c10-8-ex8-3-q9-ii,ta,exercise,,340,3,sample space and normalization,1,blocked,Reasoning and translation review open,work-numbers
 10,8,c10-8-ex8-3-q9-iii,ta,exercise,,340,2,sample space and normalization,1,blocked,Reasoning and translation review open,work-numbers
 10,8,c10-8-ex8-3-q9-iv,ta,exercise,,340,3,sample space and normalization,1,blocked,Reasoning and translation review open,
-10,8,c10-8-ex8-4-q1,ta,exercise,,347,2,"givens, intermediate work and conclusion",1,blocked,"BILINGUAL_SOURCE_MATH_CONTRADICTION: Both English and Tamil 2025 editions print P(A)=2/3, P(B)=2/5, P(A∪B)=1/3, violating P(A∪B) >= P(A).",no-overlay|source-diagnostic
+10,8,c10-8-ex8-4-q1,ta,exercise,,347,2,"givens, intermediate work and conclusion",1,excluded,"BILINGUAL_SOURCE_MATH_CONTRADICTION: Both English and Tamil 2025 editions print P(A)=2/3, P(B)=2/5, P(A∪B)=1/3, violating P(A∪B) >= P(A).",no-overlay|source-diagnostic
 10,8,c10-8-ex8-4-q10,ta,exercise,,347,3,sample space and normalization,1,blocked,Reasoning and translation review open,guidance-numbers
 10,8,c10-8-ex8-4-q11,ta,exercise,,347,3,sample space and normalization,1,blocked,Reasoning and translation review open,
 10,8,c10-8-ex8-4-q12,ta,exercise,,347,4,sample space and normalization,1,blocked,Reasoning and translation review open,
@@ -4306,7 +4306,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,8,c10-8-ex8-4-q9,ta,exercise,,347,3,sample space and normalization,1,blocked,Reasoning and translation review open,guidance-numbers
 10,8,c10-8-ex8-5-q1,ta,mcq,,348|349,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,8,c10-8-ex8-5-q10,ta,mcq,,348|349,2,sample space and normalization,1,blocked,Reasoning and translation review open,
-10,8,c10-8-ex8-5-q11,ta,mcq,,348|349,2,sample space and normalization,1,blocked,The question omits the number of pages. The English and Tamil keys disagree. See the Chapter 8 release report.,no-overlay|source-diagnostic
+10,8,c10-8-ex8-5-q11,ta,mcq,,348|349,2,sample space and normalization,1,excluded,The question omits the number of pages. The English and Tamil keys disagree. See the Chapter 8 release report.,no-overlay|source-diagnostic
 10,8,c10-8-ex8-5-q12,ta,mcq,,348|349,2,sample space and normalization,1,blocked,Reasoning and translation review open,
 10,8,c10-8-ex8-5-q13,ta,mcq,,348|349,2,sample space and normalization,1,blocked,Reasoning and translation review open,guidance-numbers
 10,8,c10-8-ex8-5-q14,ta,mcq,,348|349,2,sample space and normalization,1,blocked,Reasoning and translation review open,guidance-numbers
@@ -4427,31 +4427,31 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.7-q2-i,en,exercise,1,55,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
 12,1,g12-ch1-ex1.7-q2-ii,en,exercise,1,55,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
 12,1,g12-ch1-ex1.7-q3,en,exercise,1,55,4,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.8-q1,en,mcq,1,56,1,"order, signs and products",1,blocked,Source assessment hold,assessment-hold|no-overlay|work-numbers
+12,1,g12-ch1-ex1.8-q1,en,mcq,1,56,1,"order, signs and products",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|work-numbers
 12,1,g12-ch1-ex1.8-q10,en,mcq,1,56,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q11,en,mcq,1,57,1,"givens, intermediate work and conclusion",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q12,en,mcq,1,57,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q13,en,mcq,1,57,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q14,en,mcq,1,57,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
-12,1,g12-ch1-ex1.8-q15,en,mcq,1,57,1,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers
+12,1,g12-ch1-ex1.8-q15,en,mcq,1,57,1,"order, signs and products",1,compliant,The negative off-diagonal product gives cos² + sin² = 1.,work-numbers
 12,1,g12-ch1-ex1.8-q16,en,mcq,1,57,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q17,en,mcq,1,57,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q18,en,mcq,1,57,1,"order, signs and products",1,compliant,Rows 2 and 3 are multiples of nonzero row 1. Rank 1.,work-numbers
-12,1,g12-ch1-ex1.8-q19,en,mcq,1,57,1,"order, signs and products",1,blocked,Reasoning and translation review open,
+12,1,g12-ch1-ex1.8-q19,en,mcq,1,57,1,"order, signs and products",1,repaired,Check positive bases and nonzero ad−bc before applying Cramer’s rule and exponentiating.,
 12,1,g12-ch1-ex1.8-q2,en,mcq,1,56,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
-12,1,g12-ch1-ex1.8-q20,en,mcq,1,58,1,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers
+12,1,g12-ch1-ex1.8-q20,en,mcq,1,58,1,"order, signs and products",1,compliant,Each cofactor scales with n−1 factors. Only (iii) fails.,work-numbers
 12,1,g12-ch1-ex1.8-q21,en,mcq,1,58,1,equivalence and substitution,1,compliant,Equal coefficient and augmented ranks establish consistency only.,
-12,1,g12-ch1-ex1.8-q22,en,mcq,1,58,1,equivalence and substitution,1,blocked,Reasoning and translation review open,
+12,1,g12-ch1-ex1.8-q22,en,mcq,1,58,1,equivalence and substitution,1,repaired,"Evaluate the difference of squares over 2θ in [0,2π]. Options 2 and 4 both qualify.",
 12,1,g12-ch1-ex1.8-q23,en,mcq,1,58,1,"order, signs and products",1,compliant,A free third variable needs both λ−7 and μ+5 to vanish.,work-numbers
 12,1,g12-ch1-ex1.8-q24,en,mcq,1,58,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
-12,1,g12-ch1-ex1.8-q25,en,mcq,1,58,1,"order, signs and products",1,blocked,Reasoning and translation review open,
+12,1,g12-ch1-ex1.8-q25,en,mcq,1,58,1,"order, signs and products",1,compliant,"R1−R2 gives (1,0,0) and determinant 1. Double adjoint returns A. Checked the adjoint independently.",
 12,1,g12-ch1-ex1.8-q3,en,mcq,1,56,1,"order, signs and products",1,compliant,Order two adjoint preserves determinant 1. Row scaling gives 9. Choice 2.,work-numbers
 12,1,g12-ch1-ex1.8-q4,en,mcq,1,56,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
 12,1,g12-ch1-ex1.8-q5,en,mcq,1,56,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
-12,1,g12-ch1-ex1.8-q6,en,mcq,1,56,1,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers
-12,1,g12-ch1-ex1.8-q7,en,mcq,1,56,1,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers
+12,1,g12-ch1-ex1.8-q6,en,mcq,1,56,1,"order, signs and products",1,compliant,For order two the determinant of the adjoint equals the original determinant. The product is 10 × (−8).,work-numbers
+12,1,g12-ch1-ex1.8-q7,en,mcq,1,56,1,"order, signs and products",1,repaired,Expand the positive C33 minor and solve −2(3−x)=16 for x=11.,work-numbers
 12,1,g12-ch1-ex1.8-q8,en,mcq,1,56,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
-12,1,g12-ch1-ex1.8-q9,en,mcq,1,56,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
+12,1,g12-ch1-ex1.8-q9,en,mcq,1,56,1,"givens, intermediate work and conclusion",1,repaired,Invertible adjoints UV and VU have different entries −2 and −1.,
 12,1,g12-ch1-example-1.1,en,example,1,11,4,"order, signs and products",1,repaired,Intermediate matrix derivation,work-inline
 12,1,g12-ch1-example-1.10,en,example,1,19,3,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,1,g12-ch1-example-1.11,en,example,1,21,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-inline|work-numbers
@@ -4558,31 +4558,31 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.7-q2-i,ta,exercise,1,61,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
 12,1,g12-ch1-ex1.7-q2-ii,ta,exercise,1,61,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
 12,1,g12-ch1-ex1.7-q3,ta,exercise,1,61,4,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.8-q1,ta,mcq,1,61,1,"order, signs and products",1,blocked,Source assessment hold,assessment-hold|no-overlay|work-numbers
+12,1,g12-ch1-ex1.8-q1,ta,mcq,1,61,1,"order, signs and products",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|work-numbers
 12,1,g12-ch1-ex1.8-q10,ta,mcq,1,62,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q11,ta,mcq,1,62,1,"givens, intermediate work and conclusion",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q12,ta,mcq,1,62,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q13,ta,mcq,1,62,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q14,ta,mcq,1,63,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
-12,1,g12-ch1-ex1.8-q15,ta,mcq,1,63,1,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers
+12,1,g12-ch1-ex1.8-q15,ta,mcq,1,63,1,"order, signs and products",1,compliant,The negative off-diagonal product gives cos² + sin² = 1.,work-numbers
 12,1,g12-ch1-ex1.8-q16,ta,mcq,1,63,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q17,ta,mcq,1,63,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q18,ta,mcq,1,63,1,"order, signs and products",1,compliant,Rows 2 and 3 are multiples of nonzero row 1. Rank 1.,work-numbers
-12,1,g12-ch1-ex1.8-q19,ta,mcq,1,63,1,"order, signs and products",1,blocked,Reasoning and translation review open,
+12,1,g12-ch1-ex1.8-q19,ta,mcq,1,63,1,"order, signs and products",1,repaired,Check positive bases and nonzero ad−bc before applying Cramer’s rule and exponentiating.,
 12,1,g12-ch1-ex1.8-q2,ta,mcq,1,61,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
-12,1,g12-ch1-ex1.8-q20,ta,mcq,1,63,1,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers
+12,1,g12-ch1-ex1.8-q20,ta,mcq,1,63,1,"order, signs and products",1,compliant,Each cofactor scales with n−1 factors. Only (iii) fails.,work-numbers
 12,1,g12-ch1-ex1.8-q21,ta,mcq,1,64,1,equivalence and substitution,1,compliant,Equal coefficient and augmented ranks establish consistency only.,
-12,1,g12-ch1-ex1.8-q22,ta,mcq,1,64,1,equivalence and substitution,1,blocked,Reasoning and translation review open,
+12,1,g12-ch1-ex1.8-q22,ta,mcq,1,64,1,equivalence and substitution,1,repaired,"Evaluate the difference of squares over 2θ in [0,2π]. Options 2 and 4 both qualify.",
 12,1,g12-ch1-ex1.8-q23,ta,mcq,1,64,1,"order, signs and products",1,compliant,A free third variable needs both λ−7 and μ+5 to vanish.,work-numbers
 12,1,g12-ch1-ex1.8-q24,ta,mcq,1,64,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
-12,1,g12-ch1-ex1.8-q25,ta,mcq,1,64,1,"order, signs and products",1,blocked,Reasoning and translation review open,
+12,1,g12-ch1-ex1.8-q25,ta,mcq,1,64,1,"order, signs and products",1,compliant,"R1−R2 gives (1,0,0) and determinant 1. Double adjoint returns A. Checked the adjoint independently.",
 12,1,g12-ch1-ex1.8-q3,ta,mcq,1,61,1,"order, signs and products",1,compliant,Order two adjoint preserves determinant 1. Row scaling gives 9. Choice 2.,work-numbers
 12,1,g12-ch1-ex1.8-q4,ta,mcq,1,61,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
 12,1,g12-ch1-ex1.8-q5,ta,mcq,1,62,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
-12,1,g12-ch1-ex1.8-q6,ta,mcq,1,62,1,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers
-12,1,g12-ch1-ex1.8-q7,ta,mcq,1,62,1,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers
+12,1,g12-ch1-ex1.8-q6,ta,mcq,1,62,1,"order, signs and products",1,compliant,For order two the determinant of the adjoint equals the original determinant. The product is 10 × (−8).,work-numbers
+12,1,g12-ch1-ex1.8-q7,ta,mcq,1,62,1,"order, signs and products",1,repaired,Expand the positive C33 minor and solve −2(3−x)=16 for x=11.,work-numbers
 12,1,g12-ch1-ex1.8-q8,ta,mcq,1,62,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
-12,1,g12-ch1-ex1.8-q9,ta,mcq,1,62,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
+12,1,g12-ch1-ex1.8-q9,ta,mcq,1,62,1,"givens, intermediate work and conclusion",1,repaired,Invertible adjoints UV and VU have different entries −2 and −1.,
 12,1,g12-ch1-example-1.1,ta,example,1,11,4,"order, signs and products",1,repaired,Intermediate matrix derivation,work-inline
 12,1,g12-ch1-example-1.10,ta,example,1,19,3,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,1,g12-ch1-example-1.11,ta,example,1,21,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-inline|work-numbers
@@ -4690,7 +4690,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,2,g12-ch2-ex2.7-q2-i,en,exercise,1,91,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,2,g12-ch2-ex2.7-q2-ii,en,exercise,1,91,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,2,g12-ch2-ex2.7-q3-i,en,exercise,1,91,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-unpaired|final-numbers|final-inline
-12,2,g12-ch2-ex2.7-q3-ii,en,exercise,1,91,5,"givens, intermediate work and conclusion",1,blocked,Source assessment hold,assessment-hold|no-overlay|prompt-unpaired
+12,2,g12-ch2-ex2.7-q3-ii,en,exercise,1,91,5,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|prompt-unpaired
 12,2,g12-ch2-ex2.7-q4,en,exercise,1,91,3,angle range and denominators,1,blocked,Reasoning and translation review open,
 12,2,g12-ch2-ex2.7-q5-i,en,exercise,1,91,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-unpaired|final-numbers|final-inline
 12,2,g12-ch2-ex2.7-q5-ii,en,exercise,1,91,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-unpaired|final-numbers|final-inline
@@ -4698,10 +4698,10 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,2,g12-ch2-ex2.8-q1,en,exercise,1,100,3,factorization and root checks,1,blocked,Reasoning and translation review open,
 12,2,g12-ch2-ex2.8-q2,en,exercise,1,100,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,2,g12-ch2-ex2.8-q3,en,exercise,1,100,3,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.8-q4-i,en,exercise,1,100,2,angle range and denominators,1,blocked,Source assessment hold,assessment-hold|no-overlay
-12,2,g12-ch2-ex2.8-q4-ii,en,exercise,1,100,2,angle range and denominators,1,blocked,Source assessment hold,assessment-hold|no-overlay
-12,2,g12-ch2-ex2.8-q4-iii,en,exercise,1,100,2,angle range and denominators,1,blocked,Source assessment hold,assessment-hold|no-overlay
-12,2,g12-ch2-ex2.8-q4-iv,en,exercise,1,100,2,angle range and denominators,1,blocked,Source assessment hold,assessment-hold|no-overlay
+12,2,g12-ch2-ex2.8-q4-i,en,exercise,1,100,2,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
+12,2,g12-ch2-ex2.8-q4-ii,en,exercise,1,100,2,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
+12,2,g12-ch2-ex2.8-q4-iii,en,exercise,1,100,2,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
+12,2,g12-ch2-ex2.8-q4-iv,en,exercise,1,100,2,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
 12,2,g12-ch2-ex2.8-q5,en,exercise,1,100,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline
 12,2,g12-ch2-ex2.8-q6,en,exercise,1,100,4,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline|final-numbers|final-inline
 12,2,g12-ch2-ex2.8-q7,en,exercise,1,100,3,angle range and denominators,1,blocked,Reasoning and translation review open,
@@ -4728,7 +4728,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,2,g12-ch2-ex2.9-q23,en,mcq,1,102,1,"order, signs and products",1,blocked,Reasoning and translation review open,
 12,2,g12-ch2-ex2.9-q24,en,mcq,1,102,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,2,g12-ch2-ex2.9-q25,en,mcq,1,103,1,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers
-12,2,g12-ch2-ex2.9-q3,en,mcq,1,101,2,geometric hypotheses,1,blocked,"EN lists z, iz and z+iz. TA omits z.",no-overlay|prompt-inline|final-numbers
+12,2,g12-ch2-ex2.9-q3,en,mcq,1,101,2,geometric hypotheses,1,excluded,"EN lists z, iz and z+iz. TA omits z.",no-overlay|prompt-inline|final-numbers
 12,2,g12-ch2-ex2.9-q4,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,2,g12-ch2-ex2.9-q5,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,2,g12-ch2-ex2.9-q6,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
@@ -4838,7 +4838,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,2,g12-ch2-ex2.7-q2-i,ta,exercise,1,97,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,2,g12-ch2-ex2.7-q2-ii,ta,exercise,1,97,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,2,g12-ch2-ex2.7-q3-i,ta,exercise,1,97,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-unpaired|final-numbers|final-inline
-12,2,g12-ch2-ex2.7-q3-ii,ta,exercise,1,97,5,"givens, intermediate work and conclusion",1,blocked,Source assessment hold,assessment-hold|no-overlay|prompt-unpaired
+12,2,g12-ch2-ex2.7-q3-ii,ta,exercise,1,97,5,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|prompt-unpaired
 12,2,g12-ch2-ex2.7-q4,ta,exercise,1,97,3,angle range and denominators,1,blocked,Reasoning and translation review open,
 12,2,g12-ch2-ex2.7-q5-i,ta,exercise,1,97,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-unpaired|final-numbers|final-inline
 12,2,g12-ch2-ex2.7-q5-ii,ta,exercise,1,97,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-unpaired|final-numbers|final-inline
@@ -4846,10 +4846,10 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,2,g12-ch2-ex2.8-q1,ta,exercise,1,106,3,factorization and root checks,1,blocked,Reasoning and translation review open,
 12,2,g12-ch2-ex2.8-q2,ta,exercise,1,106,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,2,g12-ch2-ex2.8-q3,ta,exercise,1,106,3,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.8-q4-i,ta,exercise,1,106,2,angle range and denominators,1,blocked,Source assessment hold,assessment-hold|no-overlay
-12,2,g12-ch2-ex2.8-q4-ii,ta,exercise,1,106,2,angle range and denominators,1,blocked,Source assessment hold,assessment-hold|no-overlay
-12,2,g12-ch2-ex2.8-q4-iii,ta,exercise,1,106,2,angle range and denominators,1,blocked,Source assessment hold,assessment-hold|no-overlay
-12,2,g12-ch2-ex2.8-q4-iv,ta,exercise,1,106,2,angle range and denominators,1,blocked,Source assessment hold,assessment-hold|no-overlay
+12,2,g12-ch2-ex2.8-q4-i,ta,exercise,1,106,2,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
+12,2,g12-ch2-ex2.8-q4-ii,ta,exercise,1,106,2,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
+12,2,g12-ch2-ex2.8-q4-iii,ta,exercise,1,106,2,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
+12,2,g12-ch2-ex2.8-q4-iv,ta,exercise,1,106,2,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
 12,2,g12-ch2-ex2.8-q5,ta,exercise,1,106,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline
 12,2,g12-ch2-ex2.8-q6,ta,exercise,1,106,4,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline|final-numbers|final-inline
 12,2,g12-ch2-ex2.8-q7,ta,exercise,1,106,3,angle range and denominators,1,blocked,Reasoning and translation review open,
@@ -4876,7 +4876,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,2,g12-ch2-ex2.9-q23,ta,mcq,1,108,1,"order, signs and products",1,blocked,Reasoning and translation review open,
 12,2,g12-ch2-ex2.9-q24,ta,mcq,1,109,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,2,g12-ch2-ex2.9-q25,ta,mcq,1,109,1,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers
-12,2,g12-ch2-ex2.9-q3,ta,mcq,1,107,2,geometric hypotheses,1,blocked,"EN lists z, iz and z+iz. TA omits z.",assessment-hold|no-overlay|prompt-inline|final-numbers
+12,2,g12-ch2-ex2.9-q3,ta,mcq,1,107,2,geometric hypotheses,1,excluded,"EN lists z, iz and z+iz. TA omits z.",assessment-hold|no-overlay|prompt-inline|final-numbers
 12,2,g12-ch2-ex2.9-q4,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,2,g12-ch2-ex2.9-q5,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,2,g12-ch2-ex2.9-q6,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
@@ -4971,9 +4971,9 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,3,g12-ch3-ex3.7-q4,en,mcq,1,135,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 12,3,g12-ch3-ex3.7-q5,en,mcq,1,135,1,factorization and root checks,1,blocked,Reasoning and translation review open,prompt-inline|work-numbers
 12,3,g12-ch3-ex3.7-q6,en,mcq,1,136,1,factorization and root checks,1,blocked,Reasoning and translation review open,prompt-inline
-12,3,g12-ch3-ex3.7-q7,en,mcq,1,136,1,angle range and denominators,1,blocked,Source assessment hold,assessment-hold|no-overlay
-12,3,g12-ch3-ex3.7-q8,en,mcq,1,136,1,"givens, intermediate work and conclusion",1,blocked,Source assessment hold,assessment-hold|no-overlay
-12,3,g12-ch3-ex3.7-q9,en,mcq,1,136,1,factorization and root checks,1,blocked,Reasoning and translation review open,no-overlay
+12,3,g12-ch3-ex3.7-q7,en,mcq,1,136,1,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
+12,3,g12-ch3-ex3.7-q8,en,mcq,1,136,1,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
+12,3,g12-ch3-ex3.7-q9,en,mcq,1,136,1,factorization and root checks,1,excluded,Source assessment hold in ta,no-overlay
 12,3,g12-ch3-example-3.1,en,example,1,109,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,3,g12-ch3-example-3.10,en,example,1,118,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,3,g12-ch3-example-3.11,en,example,1,119,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline|final-inline
@@ -5057,9 +5057,9 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,3,g12-ch3-ex3.7-q4,ta,mcq,1,148,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 12,3,g12-ch3-ex3.7-q5,ta,mcq,1,148,1,factorization and root checks,1,blocked,Reasoning and translation review open,prompt-inline|work-numbers
 12,3,g12-ch3-ex3.7-q6,ta,mcq,1,148,1,factorization and root checks,1,blocked,Reasoning and translation review open,prompt-inline
-12,3,g12-ch3-ex3.7-q7,ta,mcq,1,148,1,angle range and denominators,1,blocked,Source assessment hold,assessment-hold|no-overlay
-12,3,g12-ch3-ex3.7-q8,ta,mcq,1,148,1,"givens, intermediate work and conclusion",1,blocked,Source assessment hold,assessment-hold|no-overlay
-12,3,g12-ch3-ex3.7-q9,ta,mcq,1,148,1,factorization and root checks,1,blocked,Source assessment hold,assessment-hold|no-overlay
+12,3,g12-ch3-ex3.7-q7,ta,mcq,1,148,1,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
+12,3,g12-ch3-ex3.7-q8,ta,mcq,1,148,1,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
+12,3,g12-ch3-ex3.7-q9,ta,mcq,1,148,1,factorization and root checks,1,excluded,Source assessment hold in ta,assessment-hold|no-overlay
 12,3,g12-ch3-example-3.1,ta,example,1,116,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,3,g12-ch3-example-3.10,ta,example,1,127,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,3,g12-ch3-example-3.11,ta,example,1,128,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline|final-inline
@@ -5144,7 +5144,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,4,g12-ch4-ex4.5-q3-iii,en,exercise,1,174,3,angle range and denominators,1,blocked,Reasoning and translation review open,
 12,4,g12-ch4-ex4.5-q4-i,en,exercise,1,174,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,4,g12-ch4-ex4.5-q4-ii,en,exercise,1,174,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q5,en,exercise,1,174,1,angle range and denominators,1,blocked,Source assessment hold,assessment-hold|no-overlay
+12,4,g12-ch4-ex4.5-q5,en,exercise,1,174,1,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
 12,4,g12-ch4-ex4.5-q6,en,exercise,1,174,5,angle range and denominators,1,blocked,Reasoning and translation review open,
 12,4,g12-ch4-ex4.5-q7,en,exercise,1,174,3,angle range and denominators,1,blocked,Reasoning and translation review open,
 12,4,g12-ch4-ex4.5-q8,en,exercise,1,174,3,angle range and denominators,1,blocked,Reasoning and translation review open,
@@ -5254,7 +5254,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,4,g12-ch4-ex4.5-q3-iii,ta,exercise,1,191,3,angle range and denominators,1,blocked,Reasoning and translation review open,
 12,4,g12-ch4-ex4.5-q4-i,ta,exercise,1,191,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,4,g12-ch4-ex4.5-q4-ii,ta,exercise,1,191,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q5,ta,exercise,1,191,1,angle range and denominators,1,blocked,Source assessment hold,assessment-hold|no-overlay
+12,4,g12-ch4-ex4.5-q5,ta,exercise,1,191,1,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
 12,4,g12-ch4-ex4.5-q6,ta,exercise,1,191,5,angle range and denominators,1,blocked,Reasoning and translation review open,
 12,4,g12-ch4-ex4.5-q7,ta,exercise,1,191,3,angle range and denominators,1,blocked,Reasoning and translation review open,
 12,4,g12-ch4-ex4.5-q8,ta,exercise,1,191,3,angle range and denominators,1,blocked,Reasoning and translation review open,
@@ -5385,7 +5385,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,5,g12-ch5-ex5.6-q12,en,mcq,1,224,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.6-q13,en,mcq,1,224,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.6-q14,en,mcq,1,224,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,5,g12-ch5-ex5.6-q15,en,mcq,1,224,1,geometric hypotheses,1,blocked,Reasoning and translation review open,no-overlay
+12,5,g12-ch5-ex5.6-q15,en,mcq,1,224,1,geometric hypotheses,1,excluded,Source assessment hold in ta,no-overlay
 12,5,g12-ch5-ex5.6-q16,en,mcq,1,225,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.6-q17,en,mcq,1,225,1,dimensions and units,1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.6-q18,en,mcq,1,225,1,dimensions and units,1,blocked,Reasoning and translation review open,work-numbers
@@ -5400,7 +5400,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,5,g12-ch5-ex5.6-q3,en,mcq,1,223,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.6-q4,en,mcq,1,223,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.6-q5,en,mcq,1,223,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,5,g12-ch5-ex5.6-q6,en,mcq,1,223,1,geometric hypotheses,1,blocked,Source assessment hold,assessment-hold|no-overlay
+12,5,g12-ch5-ex5.6-q6,en,mcq,1,223,1,geometric hypotheses,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
 12,5,g12-ch5-ex5.6-q7,en,mcq,1,224,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.6-q8,en,mcq,1,224,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.6-q9,en,mcq,1,224,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
@@ -5519,7 +5519,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,5,g12-ch5-ex5.6-q12,ta,mcq,1,243,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.6-q13,ta,mcq,1,244,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.6-q14,ta,mcq,1,244,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,5,g12-ch5-ex5.6-q15,ta,mcq,1,244,1,geometric hypotheses,1,blocked,Source assessment hold,assessment-hold|no-overlay
+12,5,g12-ch5-ex5.6-q15,ta,mcq,1,244,1,geometric hypotheses,1,excluded,Source assessment hold in ta,assessment-hold|no-overlay
 12,5,g12-ch5-ex5.6-q16,ta,mcq,1,244,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.6-q17,ta,mcq,1,244,1,dimensions and units,1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.6-q18,ta,mcq,1,244,1,dimensions and units,1,blocked,Reasoning and translation review open,work-numbers
@@ -5534,7 +5534,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,5,g12-ch5-ex5.6-q3,ta,mcq,1,243,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.6-q4,ta,mcq,1,243,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.6-q5,ta,mcq,1,243,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,5,g12-ch5-ex5.6-q6,ta,mcq,1,243,1,geometric hypotheses,1,blocked,Source assessment hold,assessment-hold|no-overlay
+12,5,g12-ch5-ex5.6-q6,ta,mcq,1,243,1,geometric hypotheses,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
 12,5,g12-ch5-ex5.6-q7,ta,mcq,1,243,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.6-q8,ta,mcq,1,243,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.6-q9,ta,mcq,1,243,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
@@ -6536,7 +6536,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,9,g12-ch9-ex9.10-q18,en,mcq,2,145,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
 12,9,g12-ch9-ex9.10-q19,en,mcq,2,145,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 12,9,g12-ch9-ex9.10-q2,en,mcq,2,144,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-12,9,g12-ch9-ex9.10-q20,en,mcq,2,145,1,"givens, intermediate work and conclusion",1,blocked,Source assessment hold,assessment-hold|no-overlay|work-numbers|final-numbers
+12,9,g12-ch9-ex9.10-q20,en,mcq,2,145,1,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|work-numbers|final-numbers
 12,9,g12-ch9-ex9.10-q3,en,mcq,2,144,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
 12,9,g12-ch9-ex9.10-q4,en,mcq,2,144,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
 12,9,g12-ch9-ex9.10-q5,en,mcq,2,144,1,angle range and denominators,1,blocked,Reasoning and translation review open,
@@ -6680,7 +6680,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,9,g12-ch9-ex9.10-q18,ta,mcq,2,152,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
 12,9,g12-ch9-ex9.10-q19,ta,mcq,2,152,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 12,9,g12-ch9-ex9.10-q2,ta,mcq,2,150,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-12,9,g12-ch9-ex9.10-q20,ta,mcq,2,152,1,"givens, intermediate work and conclusion",1,blocked,Source assessment hold,assessment-hold|no-overlay|work-numbers|final-numbers
+12,9,g12-ch9-ex9.10-q20,ta,mcq,2,152,1,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|work-numbers|final-numbers
 12,9,g12-ch9-ex9.10-q3,ta,mcq,2,151,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
 12,9,g12-ch9-ex9.10-q4,ta,mcq,2,151,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers
 12,9,g12-ch9-ex9.10-q5,ta,mcq,2,151,1,angle range and denominators,1,blocked,Reasoning and translation review open,
@@ -6823,7 +6823,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,10,g12-ch10-ex10.2-q1-ii,en,exercise,2,155,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
 12,10,g12-ch10-ex10.2-q1-iii,en,exercise,2,155,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
 12,10,g12-ch10-ex10.2-q1-iv,en,exercise,2,156,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,10,g12-ch10-ex10.2-q2,en,exercise,2,156,2,dimensions and units,1,blocked,Reasoning and translation review open,
+12,10,g12-ch10-ex10.2-q2,en,exercise,2,156,2,dimensions and units,1,excluded,Source assessment hold in ta,
 12,10,g12-ch10-ex10.3-q1-i,en,exercise,2,158,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
 12,10,g12-ch10-ex10.3-q1-ii,en,exercise,2,158,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
 12,10,g12-ch10-ex10.3-q2,en,exercise,2,158,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
@@ -6960,7 +6960,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,10,g12-ch10-ex10.2-q1-ii,ta,exercise,2,163,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
 12,10,g12-ch10-ex10.2-q1-iii,ta,exercise,2,163,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
 12,10,g12-ch10-ex10.2-q1-iv,ta,exercise,2,163,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,10,g12-ch10-ex10.2-q2,ta,exercise,2,163,2,dimensions and units,1,blocked,Source assessment hold,assessment-hold
+12,10,g12-ch10-ex10.2-q2,ta,exercise,2,163,2,dimensions and units,1,excluded,Source assessment hold in ta,assessment-hold
 12,10,g12-ch10-ex10.3-q1-i,ta,exercise,2,166,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
 12,10,g12-ch10-ex10.3-q1-ii,ta,exercise,2,166,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
 12,10,g12-ch10-ex10.3-q2,ta,exercise,2,166,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
@@ -7150,19 +7150,19 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,11,g12-ch11-ex11.5-q8,en,exercise,2,222,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-inline|work-numbers
 12,11,g12-ch11-ex11.5-q9,en,exercise,2,222,2,sample space and normalization,1,blocked,Reasoning and translation review open,guidance-numbers|work-numbers
 12,11,g12-ch11-ex11.6-q1,en,mcq,2,222,1,sample space and normalization,1,blocked,Reasoning and translation review open,
-12,11,g12-ch11-ex11.6-q10,en,mcq,2,224,1,sample space and normalization,1,blocked,Source assessment hold,assessment-hold|no-overlay|work-numbers
-12,11,g12-ch11-ex11.6-q11,en,mcq,2,224,1,"givens, intermediate work and conclusion",1,blocked,Source assessment hold,assessment-hold|no-overlay|work-numbers
+12,11,g12-ch11-ex11.6-q10,en,mcq,2,224,1,sample space and normalization,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|work-numbers
+12,11,g12-ch11-ex11.6-q11,en,mcq,2,224,1,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|work-numbers
 12,11,g12-ch11-ex11.6-q12,en,mcq,2,224,1,sample space and normalization,1,blocked,Reasoning and translation review open,
 12,11,g12-ch11-ex11.6-q13,en,mcq,2,224,1,sample space and normalization,1,blocked,Reasoning and translation review open,
 12,11,g12-ch11-ex11.6-q14,en,mcq,2,224,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 12,11,g12-ch11-ex11.6-q15,en,mcq,2,224,1,sample space and normalization,1,blocked,Reasoning and translation review open,
 12,11,g12-ch11-ex11.6-q16,en,mcq,2,224,1,sample space and normalization,1,blocked,Reasoning and translation review open,
 12,11,g12-ch11-ex11.6-q17,en,mcq,2,224,1,sample space and normalization,1,blocked,Reasoning and translation review open,work-numbers
-12,11,g12-ch11-ex11.6-q18,en,mcq,2,225,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,no-overlay|work-numbers|final-numbers
+12,11,g12-ch11-ex11.6-q18,en,mcq,2,225,1,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in ta,no-overlay|work-numbers|final-numbers
 12,11,g12-ch11-ex11.6-q19,en,mcq,2,225,1,sample space and normalization,1,blocked,Reasoning and translation review open,prompt-numbers
 12,11,g12-ch11-ex11.6-q2,en,mcq,2,223,1,sample space and normalization,1,blocked,Reasoning and translation review open,
-12,11,g12-ch11-ex11.6-q20,en,mcq,2,225,1,sample space and normalization,1,blocked,Source assessment hold,assessment-hold|no-overlay
-12,11,g12-ch11-ex11.6-q3,en,mcq,2,223,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,no-overlay|work-numbers
+12,11,g12-ch11-ex11.6-q20,en,mcq,2,225,1,sample space and normalization,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
+12,11,g12-ch11-ex11.6-q3,en,mcq,2,223,1,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in ta,no-overlay|work-numbers
 12,11,g12-ch11-ex11.6-q4,en,mcq,2,223,1,sample space and normalization,1,blocked,Reasoning and translation review open,
 12,11,g12-ch11-ex11.6-q5,en,mcq,2,223,1,sample space and normalization,1,blocked,Reasoning and translation review open,work-numbers
 12,11,g12-ch11-ex11.6-q6,en,mcq,2,223,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
@@ -7181,9 +7181,9 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,11,g12-ch11-example-11.18,en,example,2,213,2,sample space and normalization,1,blocked,Reasoning and translation review open,prompt-inline|work-numbers|work-inline
 12,11,g12-ch11-example-11.19,en,example,2,219,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,11,g12-ch11-example-11.2,en,example,2,185,3,sample space and normalization,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,11,g12-ch11-example-11.20,en,example,2,219,3,sample space and normalization,1,blocked,Source assessment hold,assessment-hold
+12,11,g12-ch11-example-11.20,en,example,2,219,3,sample space and normalization,1,excluded,Source assessment hold in en,assessment-hold
 12,11,g12-ch11-example-11.21,en,example,2,220,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,11,g12-ch11-example-11.22,en,example,2,221,2,sample space and normalization,1,blocked,Source assessment hold,assessment-hold|no-overlay|work-numbers|work-inline
+12,11,g12-ch11-example-11.22,en,example,2,221,2,sample space and normalization,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|work-numbers|work-inline
 12,11,g12-ch11-example-11.3,en,example,2,186,2,sample space and normalization,1,blocked,Reasoning and translation review open,work-numbers
 12,11,g12-ch11-example-11.4,en,example,2,187,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,11,g12-ch11-example-11.5,en,example,2,189,2,sample space and normalization,1,blocked,Reasoning and translation review open,work-numbers|work-inline
@@ -7258,19 +7258,19 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,11,g12-ch11-ex11.5-q8,ta,exercise,2,235,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-inline|work-numbers
 12,11,g12-ch11-ex11.5-q9,ta,exercise,2,235,2,sample space and normalization,1,blocked,Reasoning and translation review open,guidance-numbers|work-numbers
 12,11,g12-ch11-ex11.6-q1,ta,mcq,2,235,1,sample space and normalization,1,blocked,Reasoning and translation review open,
-12,11,g12-ch11-ex11.6-q10,ta,mcq,2,236,1,sample space and normalization,1,blocked,Source assessment hold,assessment-hold|no-overlay|work-numbers
-12,11,g12-ch11-ex11.6-q11,ta,mcq,2,236,1,"givens, intermediate work and conclusion",1,blocked,Source assessment hold,assessment-hold|no-overlay|work-numbers
+12,11,g12-ch11-ex11.6-q10,ta,mcq,2,236,1,sample space and normalization,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|work-numbers
+12,11,g12-ch11-ex11.6-q11,ta,mcq,2,236,1,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|work-numbers
 12,11,g12-ch11-ex11.6-q12,ta,mcq,2,236,1,sample space and normalization,1,blocked,Reasoning and translation review open,
 12,11,g12-ch11-ex11.6-q13,ta,mcq,2,237,1,sample space and normalization,1,blocked,Reasoning and translation review open,
 12,11,g12-ch11-ex11.6-q14,ta,mcq,2,237,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 12,11,g12-ch11-ex11.6-q15,ta,mcq,2,237,1,sample space and normalization,1,blocked,Reasoning and translation review open,
 12,11,g12-ch11-ex11.6-q16,ta,mcq,2,237,1,sample space and normalization,1,blocked,Reasoning and translation review open,
 12,11,g12-ch11-ex11.6-q17,ta,mcq,2,237,1,sample space and normalization,1,blocked,Reasoning and translation review open,work-numbers
-12,11,g12-ch11-ex11.6-q18,ta,mcq,2,237,1,"givens, intermediate work and conclusion",1,blocked,Source assessment hold,assessment-hold|no-overlay|work-numbers|final-numbers
+12,11,g12-ch11-ex11.6-q18,ta,mcq,2,237,1,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in ta,assessment-hold|no-overlay|work-numbers|final-numbers
 12,11,g12-ch11-ex11.6-q19,ta,mcq,2,237,1,sample space and normalization,1,blocked,Reasoning and translation review open,prompt-numbers
 12,11,g12-ch11-ex11.6-q2,ta,mcq,2,235,1,sample space and normalization,1,blocked,Reasoning and translation review open,
-12,11,g12-ch11-ex11.6-q20,ta,mcq,2,237,1,sample space and normalization,1,blocked,Source assessment hold,assessment-hold|no-overlay
-12,11,g12-ch11-ex11.6-q3,ta,mcq,2,235,1,"givens, intermediate work and conclusion",1,blocked,Source assessment hold,assessment-hold|no-overlay|work-numbers
+12,11,g12-ch11-ex11.6-q20,ta,mcq,2,237,1,sample space and normalization,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
+12,11,g12-ch11-ex11.6-q3,ta,mcq,2,235,1,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in ta,assessment-hold|no-overlay|work-numbers
 12,11,g12-ch11-ex11.6-q4,ta,mcq,2,235,1,sample space and normalization,1,blocked,Reasoning and translation review open,
 12,11,g12-ch11-ex11.6-q5,ta,mcq,2,235,1,sample space and normalization,1,blocked,Reasoning and translation review open,work-numbers
 12,11,g12-ch11-ex11.6-q6,ta,mcq,2,236,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
@@ -7289,9 +7289,9 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,11,g12-ch11-example-11.18,ta,example,2,225,2,sample space and normalization,1,blocked,Reasoning and translation review open,prompt-inline|work-numbers|work-inline
 12,11,g12-ch11-example-11.19,ta,example,2,231,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,11,g12-ch11-example-11.2,ta,example,2,196,3,sample space and normalization,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,11,g12-ch11-example-11.20,ta,example,2,232,3,sample space and normalization,1,blocked,Reasoning and translation review open,
+12,11,g12-ch11-example-11.20,ta,example,2,232,3,sample space and normalization,1,excluded,Source assessment hold in en,
 12,11,g12-ch11-example-11.21,ta,example,2,232,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,11,g12-ch11-example-11.22,ta,example,2,233,2,sample space and normalization,1,blocked,Source assessment hold,assessment-hold|no-overlay|work-numbers|work-inline
+12,11,g12-ch11-example-11.22,ta,example,2,233,2,sample space and normalization,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|work-numbers|work-inline
 12,11,g12-ch11-example-11.3,ta,example,2,197,2,sample space and normalization,1,blocked,Reasoning and translation review open,work-numbers
 12,11,g12-ch11-example-11.4,ta,example,2,198,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,11,g12-ch11-example-11.5,ta,example,2,201,2,sample space and normalization,1,blocked,Reasoning and translation review open,work-numbers|work-inline
@@ -7334,7 +7334,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,12,g12-ch12-ex12.2-q2-iv,en,exercise,2,252,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,12,g12-ch12-ex12.2-q3-i,en,exercise,2,252,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,12,g12-ch12-ex12.2-q3-ii,en,exercise,2,252,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,12,g12-ch12-ex12.2-q3-iii,en,exercise,2,252,2,"givens, intermediate work and conclusion",1,blocked,Source assessment hold,assessment-hold
+12,12,g12-ch12-ex12.2-q3-iii,en,exercise,2,252,2,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in en,assessment-hold
 12,12,g12-ch12-ex12.2-q3-iv,en,exercise,2,252,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 12,12,g12-ch12-ex12.2-q4-i,en,exercise,2,252,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,12,g12-ch12-ex12.2-q4-ii,en,exercise,2,252,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
@@ -7428,7 +7428,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,12,g12-ch12-ex12.2-q2-iv,ta,exercise,2,268,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,12,g12-ch12-ex12.2-q3-i,ta,exercise,2,269,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,12,g12-ch12-ex12.2-q3-ii,ta,exercise,2,269,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,12,g12-ch12-ex12.2-q3-iii,ta,exercise,2,269,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
+12,12,g12-ch12-ex12.2-q3-iii,ta,exercise,2,269,2,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in en,
 12,12,g12-ch12-ex12.2-q3-iv,ta,exercise,2,269,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
 12,12,g12-ch12-ex12.2-q4-i,ta,exercise,2,269,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,12,g12-ch12-ex12.2-q4-ii,ta,exercise,2,269,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,

@@ -32,6 +32,8 @@ const inline = s => (s.match(/«[^»]+»/g)||[]).sort().join('|');
 const tamil = /[\u0b80-\u0bff]/;
 // A review applies only to the exact bilingual question and overlay inspected.
 const reviews = require('../../docs/curriculum/guru/reviews.json');
+const excluded = new Set(require('../../docs/curriculum/guru/excluded.json'));
+assert.equal(excluded.size,73);
 const inventory = [], totals = new Map(), ids = new Set(), seen = new Set();
 let formulas = 0;
 function validate(step) {
@@ -67,6 +69,7 @@ for(const grade of [9,10,12]){
     const changed = !!(q.walkthroughs || additions.length);
     const digest = createHash('sha256').update(JSON.stringify([q,item])).digest('hex');
     const review = reviews[id];
+    if(excluded.has(id)) assert(!review && !changed,'Excluded route modified or reviewed '+id);
     if(review) assert.equal(digest,review.sha256, 'Review has expired for '+id);
     if(changed) assert.equal(review?.status,'repaired', 'Unreviewed derivation for '+id);
     const example = q.kind==='textbook-example';
@@ -106,7 +109,7 @@ for(const grade of [9,10,12]){
           if(/\b(?:TODO|FIXME|TBD)\b/.test(copy)) flags.add(field+'-placeholder');
         }
       }
-      const status = review?.status||'blocked';
+      const status = excluded.has(id)?'excluded':review?.status||'blocked';
       const focus = [
         [/matrix|adjoint|cofactor|transpose/i,'order, signs and products'],
         [/probability|random variable|sample space/i,'sample space and normalization'],
@@ -121,13 +124,13 @@ for(const grade of [9,10,12]){
         [/graph|axis/i,'coordinates and scale'],
       ].find(([pattern])=>pattern.test(fields.prompt.map(p=>p?.en).join(' ')))?.[1] || 'givens, intermediate work and conclusion';
       const reason = review?.reason || diagnostic || (id==='g12-ch2-ex2.9-q3'?'EN lists z, iz and z+iz. TA omits z.':
-        flags.has('assessment-hold')?'Source assessment hold':
+        q.assessmentHold?.length?'Source assessment hold in '+q.assessmentHold.join('/'):
         !pages.length?'Unmapped source':
         'Reasoning and translation review open');
       inventory.push({grade,chapter,id,lang,type,volume,pdf:pages.join('|'),baseSteps:steps.length,focus,
         methods:q.walkthroughs?.length||1,status,reason,signals:[...flags].join('|')});
       const k=[grade,chapter,lang].join('/');
-      if(!totals.has(k))totals.set(k,{grade,chapter,lang,routes:0,examples:0,overlays:0,repaired:0,compliant:0,blocked:0,holds:0,unmapped:0});
+      if(!totals.has(k))totals.set(k,{grade,chapter,lang,routes:0,examples:0,overlays:0,repaired:0,compliant:0,blocked:0,excluded:0,holds:0,unmapped:0});
       const t=totals.get(k);
       t.routes++; t.examples+=+example; t.overlays+=+!!item; t[status]++;
       t.holds+=+flags.has('assessment-hold'); t.unmapped+=+flags.has('no-locator');
@@ -137,6 +140,7 @@ for(const grade of [9,10,12]){
 }
 const order = (a,b)=>a.grade-b.grade||a.chapter-b.chapter||a.lang.localeCompare(b.lang)||(a.id||'').localeCompare(b.id||'');
 for(const id of Object.keys(reviews)) assert(ids.has(id),'Review route removed '+id);
+for(const id of excluded) assert(ids.has(id),'Excluded route removed '+id);
 const missing = tasks.filter(t=>!t.applicationCards.some(id=>ids.has(id)));
 write('routes',inventory.sort(order));
 write('chapters',[...totals.values()].sort(order));

@@ -447,4 +447,34 @@ def extra_steps():
                   'AX=B,\\quad B='+matrix(transpose([constants])))],
             2: inverse('A', coefficients),
             (3 if len(coefficients) == 2 else 4): [multiply('X=A^{-1}B',adj,transpose([constants]),rf'\dfrac1{{{det}}}')]}
+    extra['ex1.8-q7']={1:[block(
+        "Only the bottom entry of column three contributes. Delete its row and column. The signed minor multiplies that entry. The given determinant must be squared because the order is three.",
+        "மூன்றாம் நிரலின் கடைசி உறுப்பு மட்டுமே பூச்சியமற்றது. அதன் நிரையையும் நிரலையும் நீக்கிக் கிடைக்கும் சிற்றணிக்கோவையை உரிய குறியுடன் அந்த உறுப்பால் பெருக்குக. அணி மூன்றாம் வரிசை என்பதால் கொடுத்த அணிக்கோவையின் வர்க்கத்தை எடுக்க வேண்டும்.",
+        r'C_{33}=(-1)^{3+3}\begin{vmatrix}1&x\\1&3\end{vmatrix}=3-x',
+        r'|P|=(-2)C_{33}=|A|^{3-1}=4^2',r'3-x=-8,\quad x=3+8=11')]}
+    u,v=[[1,-1],[0,1]],[[1,0],[0,2]]
+    extra['ex1.8-q9']={1:[
+        block("The inverse reverses the order, so the adjoints occur in reverse order too. To disprove the printed order, take two invertible matrices with determinants one and two.",
+              "நேர்மாற்றில் வரிசை மாறுவதால் சேர்ப்பு அணிகளின் வரிசையும் மாறும். அச்சிட்ட வரிசை எப்போதும் பொருந்தாது எனக் காட்ட அணிக்கோவைகள் ஒன்று, இரண்டு என உள்ள இரு நேர்மாறு காணத்தக்க அணிகளை எடுத்துக்கொள்க.",
+              r'\operatorname{adj}(AB)=|AB|(AB)^{-1}',
+              r'=|B|B^{-1}|A|A^{-1}',
+              'A='+matrix([[1,1],[0,1]]), 'B='+matrix([[2,0],[0,1]])),
+        block("For order two, interchange the diagonal entries and negate the other two. Compare the upper right entries of the two products.",
+              "இரண்டாம் வரிசையில் முதன்மை மூலைவிட்ட உறுப்புகளை இடமாற்றி மற்ற இரு உறுப்புகளின் குறிகளை மாற்றுக. இரு பெருக்கற்பலன்களின் மேல் வலது உறுப்புகளை ஒப்பிடுக.",
+              r'U=\operatorname{adj}A='+matrix(u),r'V=\operatorname{adj}B='+matrix(v)),
+        multiply('UV',u,v),multiply('VU',v,u)]}
+    extra['ex1.8-q19']={1:[block(
+        "For positive x and y, write the logarithms as two unknowns. Cramer's rule needs a nonzero coefficient determinant. Replacing the first column by the constants gives the numerator for u and replacing the second gives the numerator for v.",
+        "x, y நேர்மமானால் அவற்றின் இயல் மடக்கைகளை இரு மாறிகளாகக் கொள்க. கிராமர் விதிக்குக் கெழு அணிக்கோவை பூச்சியமற்று இருக்க வேண்டும். மாறிலிகளை முதல் நிரலுக்குப் பதிலிட்டால் u-க்கான தொகுதியும் இரண்டாம் நிரலுக்குப் பதிலிட்டால் v-க்கான தொகுதியும் கிடைக்கும்.",
+        r'u=\ln x,\quad v=\ln y',r'au+bv=m,\quad cu+dv=n',
+        r'\Delta_3=ad-bc\ne0',r'\Delta_1=md-bn,\quad\Delta_2=an-mc',
+        r'u=\frac{md-bn}{ad-bc},\quad v=\frac{an-mc}{ad-bc}')]}
+    extra['ex1.8-q22']={1:[block(
+        "An invertible coefficient matrix would give only the zero solution. For a nonzero solution its determinant must vanish. Expand along the first row with alternating signs.",
+        "கெழு அணிக்கு நேர்மாறு இருந்தால் பூச்சியத் தீர்வு மட்டுமே கிடைக்கும். பூச்சியமற்ற தீர்வுக்கு அதன் அணிக்கோவை பூச்சியமாக வேண்டும். முதல் நிரை வழியாக மாறி வரும் குறிகளுடன் விரிக்க.",
+        r's=\sin\theta,\quad c=\cos\theta',
+        r'\det A=\begin{vmatrix}1&s&-c\\c&-1&1\\s&1&-1\end{vmatrix}',
+        r'=1(1-1)-s(-c-s)-c(c+s)',r'=s(c+s)-c(c+s)=(s-c)(s+c)',
+        r'\sin^2\theta-\cos^2\theta=-\cos(2\theta)',
+        r'0\le2\theta\le2\pi,\quad 2\theta=\frac\pi2,\frac{3\pi}2')]}
     return {prefix+key: value for key,value in extra.items()}

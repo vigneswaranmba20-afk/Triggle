@@ -348,5 +348,45 @@
     "status": "repaired",
     "reason": "Intermediate matrix derivation",
     "sha256": "d3057233d50f35b80ebc350cdff9f6c120786b31094db394fcd7c2934d5e84ae"
+  },
+  "g12-ch1-ex1.8-q6": {
+    "status": "compliant",
+    "reason": "For order two the determinant of the adjoint equals the original determinant. The product is 10 × (−8).",
+    "sha256": "1e3774f6f531c8ea27979f1467dbd6257199f56f2f8c7e80593806e41e60a7f1"
+  },
+  "g12-ch1-ex1.8-q7": {
+    "status": "repaired",
+    "reason": "Expand the positive C33 minor and solve −2(3−x)=16 for x=11.",
+    "sha256": "fa30cd9776becfd3299803c505c50afc27a80ec5ebcc6e3bd5a8f773dfec0d7a"
+  },
+  "g12-ch1-ex1.8-q9": {
+    "status": "repaired",
+    "reason": "Invertible adjoints UV and VU have different entries −2 and −1.",
+    "sha256": "44fb2e37ae234d43895af6fbc8369c7636eb3746de86d2b477f74364d5cf8596"
+  },
+  "g12-ch1-ex1.8-q15": {
+    "status": "compliant",
+    "reason": "The negative off-diagonal product gives cos² + sin² = 1.",
+    "sha256": "294d228ab612b62adb54c7e79a264a924be004e1b84549046ad0f29b9198efe8"
+  },
+  "g12-ch1-ex1.8-q19": {
+    "status": "repaired",
+    "reason": "Check positive bases and nonzero ad−bc before applying Cramer’s rule and exponentiating.",
+    "sha256": "69fdf2fd6d66e443a62e6dc794208187a115ccc99a85b5cd77e68a4fcfbf628f"
+  },
+  "g12-ch1-ex1.8-q20": {
+    "status": "compliant",
+    "reason": "Each cofactor scales with n−1 factors. Only (iii) fails.",
+    "sha256": "7b046c209d450b1fef4eee86065b8929660320b6343814868d21811eb528b7a3"
+  },
+  "g12-ch1-ex1.8-q22": {
+    "status": "repaired",
+    "reason": "Evaluate the difference of squares over 2θ in [0,2π]. Options 2 and 4 both qualify.",
+    "sha256": "7493a8b8d45711f71856d239ce9e33444eb179e41da31d7dd11b13958ecc7ff1"
+  },
+  "g12-ch1-ex1.8-q25": {
+    "status": "compliant",
+    "reason": "R1−R2 gives (1,0,0) and determinant 1. Double adjoint returns A. Checked the adjoint independently.",
+    "sha256": "c6e87c97be744fd23e751d8aecfeed459b445c68b1d9930a25470e1682b2d708"
   }
 }
