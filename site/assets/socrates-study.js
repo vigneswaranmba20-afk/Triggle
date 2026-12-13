@@ -32,9 +32,14 @@
       if(controller.signal.aborted)return;
       if(tools.isConnected)fit(panel);else controller.abort();
     };
+    // Fitting math can resize the observed panel. Defer writes until
+    // WebKit has delivered all observations for the current frame.
+    const scheduleFit=()=>{
+      if(!frame)frame=requestAnimationFrame(()=>{frame=0;update()});
+    };
     resize=new ResizeObserver(()=>{
       const key=panel.clientWidth+'-'+getComputedStyle(document.documentElement).fontSize;
-      if(last!==key){last=key;update()}
+      if(last!==key){last=key;scheduleFit()}
     });
     resize.observe(panel);
     const textScale=new MutationObserver(update);
@@ -48,12 +53,10 @@
     for(const event of ['click','input','change']){
       panel.addEventListener(event,e=>{
         // Help opens and measures its own panel synchronously.
-        if(frame||e.target.closest?.('.study-help'))return;
-        frame=requestAnimationFrame(()=>{frame=0;update()});
+        if(!e.target.closest?.('.study-help'))scheduleFit();
       },{signal:controller.signal});
     }
-    // ResizeObserver runs before the first paint. Subsequent font loads
-    // are covered by loadingdone, without a second forced layout.
+    scheduleFit();
   }
   const el=(tag,cls,text)=>{
     const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n;
@@ -500,7 +503,14 @@
       const columns=[4,2,1].find(count=>count*widest+(count-1)*gap<=width)||1;
       group.style.gridTemplateColumns='repeat('+columns+',minmax(0,1fr))';
     };
-    if(typeof ResizeObserver==='function')new ResizeObserver(fit).observe(group);
+    // Changing column count also changes the height reported by WebKit.
+    if(typeof ResizeObserver==='function'){
+      const observer=new ResizeObserver(()=>{
+        if(!group.isConnected){observer.disconnect();return}
+        if(group.clientWidth!==previous)requestAnimationFrame(fit);
+      });
+      observer.observe(group);
+    }
     requestAnimationFrame(()=>{
       fit();
       document.fonts?.ready.then(()=>{previous=undefined;fit();});
