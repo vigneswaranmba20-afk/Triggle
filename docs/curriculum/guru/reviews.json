@@ -1,0 +1,352 @@
+{
+  "g9-ch2-ex2-q1-i": {
+    "status": "repaired",
+    "reason": "Decimal quotient digits and repeating or terminating remainder",
+    "sha256": "5976543b022ff94febe125db910d6f4b2a61443bdd06fa546d06a0d10425106b"
+  },
+  "g9-ch2-ex2-q1-ii": {
+    "status": "repaired",
+    "reason": "Decimal quotient digits and repeating or terminating remainder",
+    "sha256": "081f1dbec26a575220413488e35c099074253bd55a90a62f72734098e65b8861"
+  },
+  "g9-ch2-ex2-q1-iii": {
+    "status": "repaired",
+    "reason": "Decimal quotient digits and repeating or terminating remainder",
+    "sha256": "76e1c9f8b2a3660ff389a0b0ce125e75241dd394c200c962a537a8142f21a742"
+  },
+  "g9-ch2-ex2-q1-iv": {
+    "status": "repaired",
+    "reason": "Decimal quotient digits and repeating or terminating remainder",
+    "sha256": "f34a97fc12b8f85b9a8e9c7eedce3c05ca03c70c8b52cb636baabee29da92db3"
+  },
+  "g9-ch2-ex2-q2": {
+    "status": "repaired",
+    "reason": "Decimal quotient digits and repeating or terminating remainder",
+    "sha256": "862f6e99ab752e58183cd14e623784277e2d93de30110f1b46538abaf8e80037"
+  },
+  "c10-3-ex3-17-q4": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "6bf85ce9f8411969634c06e923ac0d1f21ef65980c660b6bf0212ee15f7507fe"
+  },
+  "c10-3-ex3-19-q4": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "5db283d48bea2b0eea1653fbc9048741cdd85d178f4f94b7bdb152224194fb48"
+  },
+  "c10-3-ex3-19-q6": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "7d8b47669eed1f89d62c41ae356bad7c5b07fcbe17026079651d880cbf63d7b6"
+  },
+  "c10-3-ex3-19-q5": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "bf24ae4fb994630b34e06781203fb6339e361ce5a3d362c55e46cf85d3816a90"
+  },
+  "c10-3-ex3-19-q7-i": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "a864f460ad7ed1c23a1e94073d73178f43d73197385e5a0fd6ec218c213967f8"
+  },
+  "c10-3-ex3-19-q7-ii": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "af97f6928573a536e14b10c526a0ff593567dea5773fbae6a8dfc1dbde41427e"
+  },
+  "c10-3-ex3-19-q7-iii": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "bc2c36f8d32a62f9b754030fa240aaee0b4a1944f2fdc6946e8598a1ddbdfe75"
+  },
+  "c10-3-ex3-19-q8": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "363b592ac835acd4ceba4bb967e8ca0a215292f10a4255466ca49e0e051a028f"
+  },
+  "c10-3-ex3-19-q9": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "f86d01da3a20ef27268438e26e6b0a11af7536b49438fc9fff9a9281c4036b6f"
+  },
+  "c10-3-ex3-19-q10": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "262401f5fa63313e49e421f026fe199cfbc54edd7ebc19bed750879302356650"
+  },
+  "c10-3-ex3-19-q11": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "60a8d81c6df53b0ac70dda26becb3baf2f179f5ad68c6151ea0a18f6c93b54d7"
+  },
+  "c10-3-ex3-19-q12": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "6e0128dedd0c2a20736722922b18b315e0d0bac7fd57e40ab3a29df81af6bc8c"
+  },
+  "c10-3-ex3-19-q13": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "34e452147673d348071f62441175a963e7adb45e952d0f329dcc648533698640"
+  },
+  "g12-ch1-ex1.1-q1-i": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "2d7c0c46a50e99e9634a2d1248c262feed8a85af25734e4bb061ef0dfab40431"
+  },
+  "g12-ch1-ex1.1-q1-ii": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "d65f43d78a37d50c61708243b7a90070f4d36dbeff514a1d18874bdb82105de4"
+  },
+  "g12-ch1-ex1.1-q1-iii": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "cd3008a0cc6412869e78598305b20240edc0ccb44702969f26250577a6a19b49"
+  },
+  "g12-ch1-ex1.1-q2-i": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "19926aa863915ebb016e9479cb2520e9c8803e882decd59d9900acaf6cfcb77a"
+  },
+  "g12-ch1-ex1.1-q2-ii": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "507956ac78d239721a3ee6af0dba4db3dbdb9a71b2b063f9e853028f0a1ae7f0"
+  },
+  "g12-ch1-ex1.1-q2-iii": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "f9cc8727e1d970bc194e674325fa566962eacbed8a2a3cbff73f820eff03899b"
+  },
+  "g12-ch1-ex1.1-q3": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "06f64fc8cb00e0cd4cec0566a7b49e4f79dd350278396077a2aed75e56b8b37a"
+  },
+  "g12-ch1-ex1.1-q4": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "541ab9cf5799ea08d0a031daae986b979c9152b2532dfc1b5f30acc23af37ed1"
+  },
+  "g12-ch1-ex1.1-q5": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "9cd865f036deb4067ad6e1ff3f63af7bde6b98cc836727f7d7a6cbddba1175db"
+  },
+  "g12-ch1-ex1.1-q6": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "34eebbd2330a413bdea4e8e50a611e2f94f2967b012918b22129d59c11f071dd"
+  },
+  "g12-ch1-ex1.1-q7": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "67aefffc7d1310bdf25a68c953bf499ae3135c88ee1c9b44699858a6d6459d25"
+  },
+  "g12-ch1-ex1.1-q8": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "1e43b89a8d9cbc82f71a6cd7188f9ef337f26fb96e952ec8d21c9c3560ecbaad"
+  },
+  "g12-ch1-ex1.1-q9": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "2bd19053c27b6ddaaff977add2f028adebb6074585ac5f55b06778ae0adce63a"
+  },
+  "g12-ch1-ex1.1-q10": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "a7fa1f641716b64872b01cb5e44a31dcadc7fbfc4687c01cc572cc4b0af664f9"
+  },
+  "g12-ch1-ex1.1-q11": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "e0867d2a94b533f369da09291069363af2c53ddf1b72dffcf1b40b740eb2d590"
+  },
+  "g12-ch1-ex1.1-q12": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "f5a6be4cf511be34fba50fe411c990edd4a4f2c4beab33e06f27cf56ef2a8ebc"
+  },
+  "g12-ch1-ex1.1-q13": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "3d4fce465e949aafa7f69dc68583c7dc5a60eaa7730e38975048c4920b48b917"
+  },
+  "g12-ch1-ex1.1-q14": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "cda167e09505e92eab30feb6e7867bc93959e43a09262aa26dd85ef7b5a267a0"
+  },
+  "g12-ch1-ex1.1-q15": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "2972acf97e18e82af36066b8280ad2fc02933ca9d70741eb7738f0e79d825e84"
+  },
+  "g12-ch1-ex1.3-q1-i": {
+    "status": "repaired",
+    "reason": "Coefficient matrices and ordered products",
+    "sha256": "a8dac313aff3ec3f56d998ebdccee4589faab51c69f7fe78dbc4a63ae4d78f23"
+  },
+  "g12-ch1-ex1.3-q1-ii": {
+    "status": "repaired",
+    "reason": "Coefficient matrices and ordered products",
+    "sha256": "fdbe75eb76d656c6365140011e922570e862273ce354d8d12a2062f725a00e86"
+  },
+  "g12-ch1-ex1.3-q1-iii": {
+    "status": "repaired",
+    "reason": "Coefficient matrices and ordered products",
+    "sha256": "bafb56adc66c8565863588073c089d6f4dbc29f37354475007043d80d240bed9"
+  },
+  "g12-ch1-ex1.3-q1-iv": {
+    "status": "repaired",
+    "reason": "Coefficient matrices and ordered products",
+    "sha256": "ee5aa20c2b7915239034989b23399f5ce487c60c6a00df48eb3f143669c9a4d9"
+  },
+  "g12-ch1-ex1.3-q2": {
+    "status": "repaired",
+    "reason": "Coefficient matrices and ordered products",
+    "sha256": "9277f8087ada13501d07c7e2a9f9439b203587d8a314fd880cd7d5da52406f65"
+  },
+  "g12-ch1-ex1.3-q3": {
+    "status": "repaired",
+    "reason": "Coefficient matrices and ordered products",
+    "sha256": "7e1fcc1c90729906ef2c24f2f9c071649663a1e112fd99cf665db0877d9aab22"
+  },
+  "g12-ch1-ex1.3-q4": {
+    "status": "repaired",
+    "reason": "Coefficient matrices and ordered products",
+    "sha256": "f8443635f691b7a365fd23591468b3a476601ea25da2a5fe9ad9742c4061380b"
+  },
+  "g12-ch1-ex1.3-q5": {
+    "status": "repaired",
+    "reason": "Coefficient matrices and ordered products",
+    "sha256": "169575708e7f0c3ff4c052a1fe45f40543cb2ed9240a1ed5bdae4a3e92923514"
+  },
+  "g12-ch1-ex1.8-q2": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "0f1d4b326ec4bd114f095bc17a446f676b73d64d5ca95a63172d78938ed5af3b"
+  },
+  "g12-ch1-ex1.8-q3": {
+    "status": "compliant",
+    "reason": "Order two adjoint preserves determinant 1. Row scaling gives 9. Choice 2.",
+    "sha256": "2f942c9e96d54d9d468a76faaf549b5630a8a924ccf2979e12a1b2c13c7e8fa2"
+  },
+  "g12-ch1-ex1.8-q4": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "0816d0c8b87abe05c0704bb0063af9dfbc1b1d071af7fada7dd466e206ace398"
+  },
+  "g12-ch1-ex1.8-q5": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "c3dbe2016de9230bfed652553a1cdb226cabb1ce7d8f3cf5ff6bafcaf1e96300"
+  },
+  "g12-ch1-ex1.8-q8": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "716f13831e699fd639966a40d50aa486e951c259d34e62e917d304ecf25ebaf0"
+  },
+  "g12-ch1-ex1.8-q10": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "096431da4ddaafdb3f9993601c28a37f8ab1742f29c401aceb42ace43ce2115c"
+  },
+  "g12-ch1-ex1.8-q11": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "c8fce42b697bf201e19c928725818b11f6b9135b3aea2e7e830136d6e660427a"
+  },
+  "g12-ch1-ex1.8-q12": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "700ede857b97435e0a96ce29dfdb5e71ed8078d10b810358433f6b385dcc9b3c"
+  },
+  "g12-ch1-ex1.8-q13": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "f1d52acf6786bbd0c4b1d4190b66ac2e4076bfce97f81011e559387709dd1363"
+  },
+  "g12-ch1-ex1.8-q14": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "cedb625f4e5ac3ea9fac040ca2b98f421670b7974675fb90d6c0a8f738100dd5"
+  },
+  "g12-ch1-ex1.8-q16": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "bbcac3ca12d472dc0298a90310383b99192ccb3e4dab7b13737009db839c9028"
+  },
+  "g12-ch1-ex1.8-q17": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "805c217f18dc9a5dadced18f92f182a1d7a1940a2f61dc2c63f4fef2173e855c"
+  },
+  "g12-ch1-ex1.8-q18": {
+    "status": "compliant",
+    "reason": "Rows 2 and 3 are multiples of nonzero row 1. Rank 1.",
+    "sha256": "f8642190dfd8df2d62913272dfb206a4f23c77367483689fcc0116f8a4bd6352"
+  },
+  "g12-ch1-ex1.8-q21": {
+    "status": "compliant",
+    "reason": "Equal coefficient and augmented ranks establish consistency only.",
+    "sha256": "870bca6282fb29eac970809e11f4ee69776452374bd1a5fbd6ee4780b1c6ff46"
+  },
+  "g12-ch1-ex1.8-q23": {
+    "status": "compliant",
+    "reason": "A free third variable needs both λ−7 and μ+5 to vanish.",
+    "sha256": "b0439f2ea541fc36d251b09c1cd94b3e2791194fa22b6a23bc5f64b0d043d344"
+  },
+  "g12-ch1-ex1.8-q24": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "3619a79c1c305a34ef6b8f3bee1eba14b8d0816afb16a52ec559bdc68719a49d"
+  },
+  "g12-ch1-example-1.1": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "a4cf7284f8f44b7c7176a16c108ef7fa917c8942fab5e7e835f179c258ff7d88"
+  },
+  "g12-ch1-example-1.2": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "015998e5771f3f61fee1ba1414e2fe197eb0f633622950c6b1fd4c8184efe4e7"
+  },
+  "g12-ch1-example-1.3": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "c9505a56f4507ad019fb0ceb79660de163d50043499a380f447bb9233825a5b4"
+  },
+  "g12-ch1-example-1.5": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "21892525136c08e5d8d8d4e334a2aeb78fb9e1de75e810448c782d922d5d75c1"
+  },
+  "g12-ch1-example-1.7": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "ad4ea4a8040514a125029c442c5036a7e05350f0e18f92212100cb3b26890199"
+  },
+  "g12-ch1-example-1.8": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "2fdc5bb945e009dbd8fd465a238df0ff8bb78622eddf32d1fea3df1f7a37acff"
+  },
+  "g12-ch1-example-1.11": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "267eb3894875bca907d472e6f0ae4ec545ed2569af649a05107b11633a20c8c2"
+  },
+  "g12-ch1-example-1.12": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "b2b162770d8ad3e3e8ebdf90313af5890772bc21ee81894fbda0c4f968911d14"
+  },
+  "g12-ch1-example-1.24": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "d3057233d50f35b80ebc350cdff9f6c120786b31094db394fcd7c2934d5e84ae"
+  }
+}

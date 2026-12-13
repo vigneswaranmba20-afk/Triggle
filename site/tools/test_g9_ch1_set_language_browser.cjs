@@ -37,7 +37,7 @@ async function checkReader(page, row, lang, section) {
   });
   assert.equal(normalize(state.prompt), normalize(row.textbookPrompt[lang]), row.id + ' source ' + lang);
   const options=row.sourceStatus ? [] : row.textbookChoices||[];
-  assert.deepEqual(state.choices.map(normalize),options.map(choice=>normalize(choice[lang])),row.id+' choice fidelity');
+  assert.deepEqual(state.choices.map(normalize),options.map((choice,i)=>'('+(i+1)+')'+normalize(choice[lang])),row.id+' choice fidelity');
   if (options.length) {
     const buttons=page.locator('.triggle-mcq-btn');
     await buttons.nth((row.correctIndex+1)%4).click();

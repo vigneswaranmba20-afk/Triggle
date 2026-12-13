@@ -234,6 +234,7 @@
       const group=el('div','','options');
       group.setAttribute('role','group');
       group.setAttribute('aria-label',t('Choose one','ஒன்றைத் தேர்ந்தெடு'));
+      window.TriggleStudy?.fitChoices?.(group);
       q.options.forEach((option,index)=>{
         const optionButton=button('',()=>{
           answers[i]=index;
@@ -241,7 +242,7 @@
           box.querySelector('.options [aria-pressed="true"]')?.focus({preventScroll:true});
         });
         optionButton.setAttribute('aria-pressed',String(answers[i]===index));
-        optionButton.append(el('b','ABCD'[index]),math(option));
+        optionButton.append(el('b','('+(index+1)+')'),math(window.TriggleStudy?.choiceBody?.(option,index)??option));
         group.append(optionButton);
       });
       box.append(group);

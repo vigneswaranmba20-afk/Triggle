@@ -75,6 +75,19 @@
       return item;
     }
 
+    function sourceRow(index, exam) {
+      const row=buildStep(steps[index],index,record.working?.[index]);
+      const derivation=!exam && record.derivations?.[index];
+      if(derivation){
+        const equation=row.querySelector('.step-equation');
+        if(derivation[lang])equation.before(node('p',derivation[lang]));
+        const calculations=node('div','','structured-equation');
+        calculations.innerHTML=window.TriggleNotation.render(derivation.math);
+        equation.before(calculations);
+      }
+      return row;
+    }
+
     function detail(title, key, rows) {
       const indexes = record.details?.[key];
       const copy = record[key];
@@ -85,7 +98,7 @@
       if (indexes?.length) {
         const working = node('ol', '', 'g10-socrates-working');
         for (const index of indexes) {
-          const row = buildStep(steps[index], index, record.working?.[index]);
+          const row = sourceRow(index, false);
           row.dataset.sourceStep = String(index);
           working.append(row);
         }
@@ -122,7 +135,7 @@
         const head = node('div', '', 'vp-stage-heading');
         const working = node('ol', '', 'g10-socrates-working');
         indexes.forEach(index => {
-          const row = buildStep(steps[index], index, record.working?.[index]);
+          const row = sourceRow(index, exam);
           row.dataset.sourceStep = String(index);
           if (!head.childElementCount) {
             const reason = row.querySelector('.step-reason');

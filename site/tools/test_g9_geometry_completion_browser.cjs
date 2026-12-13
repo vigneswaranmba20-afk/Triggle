@@ -40,7 +40,7 @@ async function read(page,row,lang,id) {
   });
   const tag = id+' '+lang;
   assert.equal(normalize(state.prompt),normalize(row.textbookPrompt[lang]),tag+' source question');
-  assert.deepEqual(state.choices.map(normalize),(row.textbookChoices||[]).map(choice=>normalize(choice[lang])),tag+' source choices');
+  assert.deepEqual(state.choices.map(normalize),(row.textbookChoices||[]).map((choice,i)=>'('+(i+1)+')'+normalize(choice[lang])),tag+' source choices');
   assert(state.final && state.reasons.length,tag+' worked answer');
   assert.equal(state.errors,0,tag+' valid KaTeX');
   assert(!state.overflow && !state.clipped,tag+' unclipped reader');

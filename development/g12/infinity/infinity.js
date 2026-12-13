@@ -905,7 +905,7 @@ window.InfinityReview = (() => {
     fieldset.append(legend);
     const stem = el('div', '', 'practice-stem');
     stem.id = 'stem-' + item.id;
-    stem.append(...[item.stem].flat().map(block => paragraph(block, {displayIntegrals: true})));
+    stem.append(...[item.stem].flat().map(block => paragraph(block, {displayIntegrals: true,route:item.id})));
     fieldset.setAttribute('aria-describedby', stem.id);
     fieldset.append(stem);
     if (item.figure) {
@@ -942,14 +942,15 @@ window.InfinityReview = (() => {
       // A textbook option can contain a display equation or prose blocks.
       if (item.origin === 'textbook') {
         rendered.classList.add('option-content');
-        label.append(radio, el('span', String(i + 1)), rendered);
+        label.append(radio, el('span', '(' + (i + 1) + ')'), rendered);
       } else {
         content.append(rendered);
-        label.append(radio, el('span', String.fromCharCode(65 + i)), content);
+        label.append(radio, el('span', '(' + (i + 1) + ')'), content);
       }
       options.append(label);
     });
     fieldset.append(options);
+    window.TriggleStudy?.fitChoices?.(options);
     const section = panel('', fieldset);
     section.classList.add('practice-question');
     section.dataset.questionId = item.id;

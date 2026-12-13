@@ -309,7 +309,43 @@ function overlayFor(item, verify, visual, tasks) {
   if(visual.exam>stages.length) visual.exam=stages.length;
   const rubric={origin:'suggested',scheme:'VER-9.1',total:stages.reduce((sum,s)=>sum+s.marks,0)};
   const workingNotation = authoredTamilWorking(item,katex);
-  return {rubric,stages,details,...(verify?{verify}:{}),...(workingNotation?{working:workingNotation}:{}),visual};
+  const derivations=decimalWorking(item.id);
+  return {rubric,stages,details,...(derivations?{derivations}:{}),...(verify?{verify}:{}),...(workingNotation?{working:workingNotation}:{}),visual};
+}
+
+// Exercise 2.2, EN PDF 57 and TA PDF 61. Each quotient digit is
+// determined by ten times the previous remainder, including leading zeros.
+function decimalWorking(id) {
+  const input={
+    'g9-ch2-ex2-q1-i':[2,7], 'g9-ch2-ex2-q1-ii':[-58,11],
+    'g9-ch2-ex2-q1-iii':[22,3], 'g9-ch2-ex2-q1-iv':[327,200],
+    'g9-ch2-ex2-q2':[1,13]
+  }[id];
+  if(!input)return;
+  const [n,d]=input;
+  const steps=[];
+  const formula=(latex,fallback)=>steps.push({latex,fallback,display:true});
+  if(n<0)formula('-5\\dfrac3{11}=-\\dfrac{5\\cdot11+3}{11}=-\\dfrac{58}{11}','−5 3/11 = −(5 × 11 + 3)/11 = −58/11');
+  let r=Math.abs(n)%d;
+  const whole=Math.floor(Math.abs(n)/d);
+  formula(Math.abs(n)+'='+d+'\\cdot '+whole+'+'+r,Math.abs(n)+' = '+d+' × '+whole+' + '+r);
+  const seen=new Set();
+  let digits='';
+  while(r&&!seen.has(r)){
+    seen.add(r);
+    const value=10*r, digit=Math.floor(value/d);
+    r=value%d;
+    digits+=digit;
+    formula(value+'='+d+'\\cdot '+digit+'+'+r,value+' = '+d+' × '+digit+' + '+r);
+  }
+  const prefix=(n<0?'-':'')+whole+'.';
+  formula('\\dfrac{'+n+'}{'+d+'}='+prefix+(r?'\\overline{'+digits+'}':digits),
+    n+'/'+d+' = '+prefix+digits+(r?digits+'…':''));
+  return {0:{
+    ...bi('Divide the magnitude first. Multiply each remainder by ten. The next quotient digit follows the multiplication sign. '+(r?'The first remainder returns, so the digits under the bar repeat.':'A zero remainder ends the decimal.')+(n<0?' Restore the negative sign.':''),
+      'முதலில் தனிமதிப்பை வகுக்க. ஒவ்வொரு மீதியையும் பத்தால் பெருக்குக. பெருக்கல் குறிக்கு அடுத்த எண் ஈவின் அடுத்த இலக்கம். '+(r?'முதல் மீதி மீண்டும் வருவதால் கோடிட்ட இலக்கங்கள் சுழற்சியாகத் தொடரும்.':'மீதி பூச்சியம் என்பதால் தசம விரிவு முடிவுறும்.')+(n<0?' இறுதியில் குறைக் குறியை இடுக.':'')),
+    math:steps
+  }};
 }
 
 function build() {

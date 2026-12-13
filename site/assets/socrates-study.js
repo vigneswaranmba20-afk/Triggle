@@ -474,5 +474,37 @@
       current.restore();
     }).catch(error=>{packs.delete(key);console.warn('Study extension unavailable',error)});
   }
-  window.TriggleStudy={lesson,restore:()=>current?.restore()};
+  // Some legacy choices already contain a printed prefix. Only remove a
+  // matching positional label, never a number inside structured mathematics.
+  function choiceBody(value,index){
+    const labels=[String(index+1),'ABCD'[index],'அஆஇஈ'[index]];
+    const first=Array.isArray(value)?value[0]:value;
+    if(typeof first!=='string')return value;
+    const match=first.match(/^\s*\((.)\)\s+/u);
+    if(!match||!labels.includes(match[1]))return value;
+    const rest=first.slice(match[0].length);
+    return Array.isArray(value)?[rest,...value.slice(1)]:rest||value;
+  }
+  function fitChoices(group){
+    group.classList.add('textbook-options');
+    let previous;
+    const fit=()=>{
+      if(!group.isConnected||!group.clientWidth||group.children.length!==4)return;
+      const width=group.clientWidth;
+      if(previous===width)return;
+      previous=width;
+      group.classList.add('measuring-choices');
+      const widest=Math.max(...Array.from(group.children,node=>node.getBoundingClientRect().width));
+      group.classList.remove('measuring-choices');
+      const gap=parseFloat(getComputedStyle(group).columnGap)||0;
+      const columns=[4,2,1].find(count=>count*widest+(count-1)*gap<=width)||1;
+      group.style.gridTemplateColumns='repeat('+columns+',minmax(0,1fr))';
+    };
+    if(typeof ResizeObserver==='function')new ResizeObserver(fit).observe(group);
+    requestAnimationFrame(()=>{
+      fit();
+      document.fonts?.ready.then(()=>{previous=undefined;fit();});
+    });
+  }
+  window.TriggleStudy={lesson,choiceBody,fitChoices,restore:()=>current?.restore()};
 })();
