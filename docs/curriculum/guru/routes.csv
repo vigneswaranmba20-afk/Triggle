@@ -4453,45 +4453,45 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.8-q8,en,mcq,1,56,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
 12,1,g12-ch1-ex1.8-q9,en,mcq,1,56,1,"givens, intermediate work and conclusion",1,repaired,Invertible adjoints UV and VU have different entries −2 and −1.,
 12,1,g12-ch1-example-1.1,en,example,1,11,4,"order, signs and products",1,repaired,Intermediate matrix derivation,work-inline
-12,1,g12-ch1-example-1.10,en,example,1,19,3,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
+12,1,g12-ch1-example-1.10,en,example,1,19,3,"order, signs and products",1,repaired,"Compute A², solve entries for −9 and 14, verify the other entries and establish determinant 14 before cancellation.",work-numbers|work-inline
 12,1,g12-ch1-example-1.11,en,example,1,21,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-inline|work-numbers
 12,1,g12-ch1-example-1.12,en,example,1,21,3,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline
-12,1,g12-ch1-example-1.13,en,example,1,27,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.14,en,example,1,27,2,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-example-1.15,en,example,1,28,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-inline
-12,1,g12-ch1-example-1.16,en,example,1,29,3,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.17,en,example,1,30,2,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-example-1.18,en,example,1,30,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.19,en,example,1,33,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-inline|work-numbers
+12,1,g12-ch1-example-1.13,en,example,1,27,2,"order, signs and products",1,compliant,The second and third rows reduce to multiples of the third basis vector. The last multiplier is 1/2.,work-numbers|work-inline
+12,1,g12-ch1-example-1.14,en,example,1,27,2,"order, signs and products",1,compliant,"The row swap gives pivot −1. Clearing the fractional final row produces (0,0,22,48).",
+12,1,g12-ch1-example-1.15,en,example,1,28,2,"order, signs and products",1,compliant,Part i has vanishing determinant and minor 1. In part ii row three is 3R1+2R2 with independent first two rows.,work-inline
+12,1,g12-ch1-example-1.16,en,example,1,29,3,"order, signs and products",1,repaired,"Count leading columns and show the same minors 6, −10 and 12 in both languages.",work-numbers|work-inline
+12,1,g12-ch1-example-1.17,en,example,1,30,2,"order, signs and products",1,compliant,"After clearing the first pivot, the third row is twice the second, yielding rank two.",
+12,1,g12-ch1-example-1.18,en,example,1,30,2,"order, signs and products",1,compliant,"Scaling and elimination leave last row (0,0,3,2) and three pivots.",work-numbers|work-inline
+12,1,g12-ch1-example-1.19,en,example,1,33,2,"order, signs and products",1,compliant,"Determinant 15 agrees with pivots 3, −2/3 and −15/2. Reduction yields the identity.",work-inline|work-numbers
 12,1,g12-ch1-example-1.2,en,example,1,13,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline
-12,1,g12-ch1-example-1.20,en,example,1,34,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.21,en,example,1,34,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.22,en,example,1,39,2,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-example-1.23,en,example,1,39,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
+12,1,g12-ch1-example-1.20,en,example,1,34,2,"order, signs and products",1,repaired,"The same row operations on both blocks produce right block rows (6/5,−1) and (1/5,0).",work-numbers|work-inline
+12,1,g12-ch1-example-1.21,en,example,1,34,2,"order, signs and products",1,repaired,Reducing the square left block gives the inverse by the same sequence of operations on the identity.,work-numbers|work-inline
+12,1,g12-ch1-example-1.22,en,example,1,39,2,"order, signs and products",1,repaired,"The signed cofactors give determinant 4 and the scaled product yields (−1,4).",
+12,1,g12-ch1-example-1.23,en,example,1,39,2,"order, signs and products",1,repaired,"All nine cofactors and transpose give the adjoint. The unscaled column product (40,80,−40) divides by 40.",work-numbers|work-inline
 12,1,g12-ch1-example-1.24,en,example,1,40,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline
-12,1,g12-ch1-example-1.25,en,example,1,42,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline|work-numbers
-12,1,g12-ch1-example-1.26,en,example,1,42,3,equivalence and substitution,1,blocked,Reasoning and translation review open,prompt-inline
-12,1,g12-ch1-example-1.27,en,example,1,44,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.28,en,example,1,44,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-example-1.29,en,example,1,46,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
+12,1,g12-ch1-example-1.25,en,example,1,42,2,equivalence and substitution,1,repaired,"Column replacements give 12,−6,24 with coefficient determinant 6.",work-inline|work-numbers
+12,1,g12-ch1-example-1.26,en,example,1,42,3,equivalence and substitution,1,repaired,"Use ordered columns for a,b,c and signed minors. The three determinant ratios give a height of six metres at x=70.",prompt-inline
+12,1,g12-ch1-example-1.27,en,example,1,44,2,equivalence and substitution,1,compliant,"Final pivot 199 gives z=2, then y=−1 and x=4.",work-numbers|work-inline
+12,1,g12-ch1-example-1.28,en,example,1,44,3,"givens, intermediate work and conclusion",1,repaired,"Recover c=1, b=20, a=1/3 from the last row upwards. The time 15 is in range and gives 376.",
+12,1,g12-ch1-example-1.29,en,example,1,46,3,equivalence and substitution,1,repaired,"The bottom two rows both force z=4. Show elimination and back substitution for y=4, x=−1.",work-numbers|work-inline
 12,1,g12-ch1-example-1.3,en,example,1,13,3,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline
-12,1,g12-ch1-example-1.30,en,example,1,47,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.31,en,example,1,48,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.32,en,example,1,48,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.33,en,example,1,49,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers
-12,1,g12-ch1-example-1.34,en,example,1,49,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.35,en,example,1,52,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-example-1.36,en,example,1,52,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline
-12,1,g12-ch1-example-1.37,en,example,1,53,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.38,en,example,1,53,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-example-1.39,en,example,1,54,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.4,en,example,1,17,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-inline
-12,1,g12-ch1-example-1.40,en,example,1,55,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers
+12,1,g12-ch1-example-1.30,en,example,1,47,2,equivalence and substitution,1,repaired,"After the swap, the reduced third row is three times the second. The free parameter gives x=1 and y=3t−2.",work-numbers|work-inline
+12,1,g12-ch1-example-1.31,en,example,1,48,2,equivalence and substitution,1,compliant,"All coefficient and constant rows are proportional, so y and z can be chosen freely.",work-numbers|work-inline
+12,1,g12-ch1-example-1.32,en,example,1,48,2,equivalence and substitution,1,repaired,The last row would require zero to equal −11. The augmented rank exceeds the coefficient rank.,work-numbers|work-inline
+12,1,g12-ch1-example-1.33,en,example,1,49,2,equivalence and substitution,1,compliant,The last augmented entry c−2b−a must vanish while the first two pivots stay nonzero.,work-numbers
+12,1,g12-ch1-example-1.34,en,example,1,49,2,equivalence and substitution,1,compliant,"The last equation is (λ−7)z=μ−9. Reviewed the unique, inconsistent and one-parameter cases.",work-numbers|work-inline
+12,1,g12-ch1-example-1.35,en,example,1,52,2,equivalence and substitution,1,repaired,Subtracting twice the second reduced row leaves pivot one and forces the trivial solution.,
+12,1,g12-ch1-example-1.36,en,example,1,52,2,equivalence and substitution,1,repaired,Elimination makes the final row zero. Back substitution gives y=8t/7 and x=−10t/7.,work-inline
+12,1,g12-ch1-example-1.37,en,example,1,53,2,equivalence and substitution,1,repaired,"After normalizing the second pivot, the two remaining equations both force z=0.",work-numbers|work-inline
+12,1,g12-ch1-example-1.38,en,example,1,53,2,equivalence and substitution,1,repaired,Factor the row sum without losing the zero factor. The roots are 2/3 and 11/3.,
+12,1,g12-ch1-example-1.39,en,example,1,54,3,equivalence and substitution,1,compliant,"The atom ratios require a positive multiple of four for the last variable. Minimal coefficients are 1,7,5,4.",work-numbers|work-inline
+12,1,g12-ch1-example-1.4,en,example,1,17,2,"order, signs and products",1,compliant,"For odd order, the determinant exponent is even and the base is nonzero, including order one.",work-inline
+12,1,g12-ch1-example-1.40,en,example,1,55,3,equivalence and substitution,1,compliant,All three column factors are nonzero by hypothesis. Expanding and rewriting the two numerators yields the sum 2.,work-numbers
 12,1,g12-ch1-example-1.5,en,example,1,17,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline|final-inline
-12,1,g12-ch1-example-1.6,en,example,1,17,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
+12,1,g12-ch1-example-1.6,en,example,1,17,2,"order, signs and products",1,repaired,Order three permits both roots ±3. The order-two minors are invariant under simultaneous negation.,work-numbers|work-inline
 12,1,g12-ch1-example-1.7,en,example,1,18,3,"givens, intermediate work and conclusion",1,repaired,Intermediate matrix derivation,work-inline
 12,1,g12-ch1-example-1.8,en,example,1,18,3,"order, signs and products",1,repaired,Intermediate matrix derivation,work-inline
-12,1,g12-ch1-example-1.9,en,example,1,19,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
+12,1,g12-ch1-example-1.9,en,example,1,19,2,"order, signs and products",1,repaired,Expand both products in the correct order. The individual determinants are 3 and 2 and the product determinant is 6.,work-numbers|work-inline
 12,1,g12-ch1-ex1.1-q1-i,ta,exercise,1,24,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
 12,1,g12-ch1-ex1.1-q1-ii,ta,exercise,1,24,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
 12,1,g12-ch1-ex1.1-q1-iii,ta,exercise,1,24,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
@@ -4584,45 +4584,45 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.8-q8,ta,mcq,1,62,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
 12,1,g12-ch1-ex1.8-q9,ta,mcq,1,62,1,"givens, intermediate work and conclusion",1,repaired,Invertible adjoints UV and VU have different entries −2 and −1.,
 12,1,g12-ch1-example-1.1,ta,example,1,11,4,"order, signs and products",1,repaired,Intermediate matrix derivation,work-inline
-12,1,g12-ch1-example-1.10,ta,example,1,19,3,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
+12,1,g12-ch1-example-1.10,ta,example,1,19,3,"order, signs and products",1,repaired,"Compute A², solve entries for −9 and 14, verify the other entries and establish determinant 14 before cancellation.",work-numbers|work-inline
 12,1,g12-ch1-example-1.11,ta,example,1,21,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-inline|work-numbers
 12,1,g12-ch1-example-1.12,ta,example,1,21,3,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline
-12,1,g12-ch1-example-1.13,ta,example,1,28,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.14,ta,example,1,28,2,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-example-1.15,ta,example,1,29,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-inline
-12,1,g12-ch1-example-1.16,ta,example,1,30,3,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.17,ta,example,1,31,2,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-example-1.18,ta,example,1,32,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.19,ta,example,1,35,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-inline|work-numbers
+12,1,g12-ch1-example-1.13,ta,example,1,28,2,"order, signs and products",1,compliant,The second and third rows reduce to multiples of the third basis vector. The last multiplier is 1/2.,work-numbers|work-inline
+12,1,g12-ch1-example-1.14,ta,example,1,28,2,"order, signs and products",1,compliant,"The row swap gives pivot −1. Clearing the fractional final row produces (0,0,22,48).",
+12,1,g12-ch1-example-1.15,ta,example,1,29,2,"order, signs and products",1,compliant,Part i has vanishing determinant and minor 1. In part ii row three is 3R1+2R2 with independent first two rows.,work-inline
+12,1,g12-ch1-example-1.16,ta,example,1,30,3,"order, signs and products",1,repaired,"Count leading columns and show the same minors 6, −10 and 12 in both languages.",work-numbers|work-inline
+12,1,g12-ch1-example-1.17,ta,example,1,31,2,"order, signs and products",1,compliant,"After clearing the first pivot, the third row is twice the second, yielding rank two.",
+12,1,g12-ch1-example-1.18,ta,example,1,32,2,"order, signs and products",1,compliant,"Scaling and elimination leave last row (0,0,3,2) and three pivots.",work-numbers|work-inline
+12,1,g12-ch1-example-1.19,ta,example,1,35,2,"order, signs and products",1,compliant,"Determinant 15 agrees with pivots 3, −2/3 and −15/2. Reduction yields the identity.",work-inline|work-numbers
 12,1,g12-ch1-example-1.2,ta,example,1,13,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline
-12,1,g12-ch1-example-1.20,ta,example,1,36,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.21,ta,example,1,37,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.22,ta,example,1,42,2,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-example-1.23,ta,example,1,42,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
+12,1,g12-ch1-example-1.20,ta,example,1,36,2,"order, signs and products",1,repaired,"The same row operations on both blocks produce right block rows (6/5,−1) and (1/5,0).",work-numbers|work-inline
+12,1,g12-ch1-example-1.21,ta,example,1,37,2,"order, signs and products",1,repaired,Reducing the square left block gives the inverse by the same sequence of operations on the identity.,work-numbers|work-inline
+12,1,g12-ch1-example-1.22,ta,example,1,42,2,"order, signs and products",1,repaired,"The signed cofactors give determinant 4 and the scaled product yields (−1,4).",
+12,1,g12-ch1-example-1.23,ta,example,1,42,2,"order, signs and products",1,repaired,"All nine cofactors and transpose give the adjoint. The unscaled column product (40,80,−40) divides by 40.",work-numbers|work-inline
 12,1,g12-ch1-example-1.24,ta,example,1,43,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline
-12,1,g12-ch1-example-1.25,ta,example,1,45,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline|work-numbers
-12,1,g12-ch1-example-1.26,ta,example,1,46,3,equivalence and substitution,1,blocked,Reasoning and translation review open,prompt-inline
-12,1,g12-ch1-example-1.27,ta,example,1,48,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.28,ta,example,1,48,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-example-1.29,ta,example,1,50,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
+12,1,g12-ch1-example-1.25,ta,example,1,45,2,equivalence and substitution,1,repaired,"Column replacements give 12,−6,24 with coefficient determinant 6.",work-inline|work-numbers
+12,1,g12-ch1-example-1.26,ta,example,1,46,3,equivalence and substitution,1,repaired,"Use ordered columns for a,b,c and signed minors. The three determinant ratios give a height of six metres at x=70.",prompt-inline
+12,1,g12-ch1-example-1.27,ta,example,1,48,2,equivalence and substitution,1,compliant,"Final pivot 199 gives z=2, then y=−1 and x=4.",work-numbers|work-inline
+12,1,g12-ch1-example-1.28,ta,example,1,48,3,"givens, intermediate work and conclusion",1,repaired,"Recover c=1, b=20, a=1/3 from the last row upwards. The time 15 is in range and gives 376.",
+12,1,g12-ch1-example-1.29,ta,example,1,50,3,equivalence and substitution,1,repaired,"The bottom two rows both force z=4. Show elimination and back substitution for y=4, x=−1.",work-numbers|work-inline
 12,1,g12-ch1-example-1.3,ta,example,1,13,3,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline
-12,1,g12-ch1-example-1.30,ta,example,1,51,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.31,ta,example,1,52,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.32,ta,example,1,53,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.33,ta,example,1,54,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers
-12,1,g12-ch1-example-1.34,ta,example,1,54,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.35,ta,example,1,57,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-example-1.36,ta,example,1,57,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline
-12,1,g12-ch1-example-1.37,ta,example,1,58,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.38,ta,example,1,58,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-example-1.39,ta,example,1,59,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,1,g12-ch1-example-1.4,ta,example,1,17,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-inline
-12,1,g12-ch1-example-1.40,ta,example,1,60,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers
+12,1,g12-ch1-example-1.30,ta,example,1,51,2,equivalence and substitution,1,repaired,"After the swap, the reduced third row is three times the second. The free parameter gives x=1 and y=3t−2.",work-numbers|work-inline
+12,1,g12-ch1-example-1.31,ta,example,1,52,2,equivalence and substitution,1,compliant,"All coefficient and constant rows are proportional, so y and z can be chosen freely.",work-numbers|work-inline
+12,1,g12-ch1-example-1.32,ta,example,1,53,2,equivalence and substitution,1,repaired,The last row would require zero to equal −11. The augmented rank exceeds the coefficient rank.,work-numbers|work-inline
+12,1,g12-ch1-example-1.33,ta,example,1,54,2,equivalence and substitution,1,compliant,The last augmented entry c−2b−a must vanish while the first two pivots stay nonzero.,work-numbers
+12,1,g12-ch1-example-1.34,ta,example,1,54,2,equivalence and substitution,1,compliant,"The last equation is (λ−7)z=μ−9. Reviewed the unique, inconsistent and one-parameter cases.",work-numbers|work-inline
+12,1,g12-ch1-example-1.35,ta,example,1,57,2,equivalence and substitution,1,repaired,Subtracting twice the second reduced row leaves pivot one and forces the trivial solution.,
+12,1,g12-ch1-example-1.36,ta,example,1,57,2,equivalence and substitution,1,repaired,Elimination makes the final row zero. Back substitution gives y=8t/7 and x=−10t/7.,work-inline
+12,1,g12-ch1-example-1.37,ta,example,1,58,2,equivalence and substitution,1,repaired,"After normalizing the second pivot, the two remaining equations both force z=0.",work-numbers|work-inline
+12,1,g12-ch1-example-1.38,ta,example,1,58,2,equivalence and substitution,1,repaired,Factor the row sum without losing the zero factor. The roots are 2/3 and 11/3.,
+12,1,g12-ch1-example-1.39,ta,example,1,59,3,equivalence and substitution,1,compliant,"The atom ratios require a positive multiple of four for the last variable. Minimal coefficients are 1,7,5,4.",work-numbers|work-inline
+12,1,g12-ch1-example-1.4,ta,example,1,17,2,"order, signs and products",1,compliant,"For odd order, the determinant exponent is even and the base is nonzero, including order one.",work-inline
+12,1,g12-ch1-example-1.40,ta,example,1,60,3,equivalence and substitution,1,compliant,All three column factors are nonzero by hypothesis. Expanding and rewriting the two numerators yields the sum 2.,work-numbers
 12,1,g12-ch1-example-1.5,ta,example,1,17,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline|final-inline
-12,1,g12-ch1-example-1.6,ta,example,1,18,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
+12,1,g12-ch1-example-1.6,ta,example,1,18,2,"order, signs and products",1,repaired,Order three permits both roots ±3. The order-two minors are invariant under simultaneous negation.,work-numbers|work-inline
 12,1,g12-ch1-example-1.7,ta,example,1,18,3,"givens, intermediate work and conclusion",1,repaired,Intermediate matrix derivation,work-inline
 12,1,g12-ch1-example-1.8,ta,example,1,18,3,"order, signs and products",1,repaired,Intermediate matrix derivation,work-inline
-12,1,g12-ch1-example-1.9,ta,example,1,19,2,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers|work-inline
+12,1,g12-ch1-example-1.9,ta,example,1,19,2,"order, signs and products",1,repaired,Expand both products in the correct order. The individual determinants are 3 and 2 and the product determinant is 6.,work-numbers|work-inline
 12,2,g12-ch2-ex2.1-q1,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,2,g12-ch2-ex2.1-q2,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,2,g12-ch2-ex2.1-q3,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline

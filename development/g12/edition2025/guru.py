@@ -358,7 +358,12 @@ def cramer_steps(a, constants, names):
                 "முதல் நிரை வழியே விரிக்க. முதல் நிரையையும் j-ஆம் நிரலையும் நீக்கி ஒவ்வொரு சிற்றணிக்கோவையையும் காண்க. உரிய உறுப்பால் +, −, + குறிகளுடன் பெருக்குக.",
                 *lines)]
         else:
-            stages[index+1] = [{'math':lines}]
+            column = ('first', 'second', 'third')[index-1]
+            ordinal = ('முதல்', 'இரண்டாம்', 'மூன்றாம்')[index-1]
+            stages[index+1] = [block(
+                f"Replace the {column} column by the constants. The minor obtained by deleting that column stays unchanged.",
+                f"{ordinal} நிரலில் மாறிலிகளை இடுக. அந்த நிரலை நீக்கிக் கிடைக்கும் சிற்றணிக்கோவையின் மதிப்பு மாறாது.",
+                *lines)]
     stages[5] = [block(
         "The coefficient determinant is nonzero. Cramer's rule gives each unknown by dividing its replacement determinant by this value.",
         "கெழு அணிக்கோவை பூச்சியமற்றது. கிராமர் விதிப்படி ஒவ்வொரு மாறிக்குமான மாற்று அணிக்கோவையை இம்மதிப்பால் வகுத்தால் அந்த மாறியின் மதிப்பு கிடைக்கும்.",
@@ -558,4 +563,115 @@ def extra_steps():
     extra['ex1.4-q1-iii'] = cramer_steps([[3,3,-1],[2,-1,2],[4,3,2]], [11,9,25], 'xyz')
     extra['ex1.4-q1-iv'] = cramer_steps([[3,-4,-2],[1,2,1],[2,-5,-4]], [1,2,-1], 'xyz')
     extra['ex1.4-q5'] = cramer_steps([[2,3,2],[2,2,4],[5,4,2]], [150,200,250], 'div')
+    extra['example-1.6']={2:[block(
+        "For a square matrix of order three, the determinant of its adjoint is the square of its determinant. Both roots are nonzero, so the inverse exists. Negating the matrix leaves each order-two minor unchanged, so the adjoint cannot determine the sign.",
+        "மூன்றாம் வரிசைச் சதுர அணியின் சேர்ப்பு அணிக்கோவை, மூல அணிக்கோவையின் வர்க்கம். இரு மூலங்களும் பூச்சியமற்றவை என்பதால் நேர்மாறு உண்டு. அணியின் எல்லா உறுப்புகளின் குறிகளையும் மாற்றினாலும் இரண்டாம் வரிசைச் சிற்றணிக்கோவைகள் மாறா. எனவே சேர்ப்பு அணியால் குறியைத் தீர்மானிக்க இயலாது.",
+        r'|A|^{3-1}=|\operatorname{adj}A|=9',
+        r'|A|=\pm3\ne0',r'A^{-1}=\frac{\operatorname{adj}A}{|A|}')]}
+    a,b = [[0,-3],[1,4]],[[-2,-3],[0,-1]]
+    extra['example-1.9']={
+        1:[multiply('AB',a,b,indexed=True),*inverse('(AB)',[[0,3],[-2,-7]])],
+        2:[*inverse('A',a),*inverse('B',b),
+           multiply(r'B^{-1}A^{-1}',[[-1,3],[0,-2]],[[4,3],[-1,0]],r'\frac16')]}
+    a = [[4,3],[2,5]]
+    extra['example-1.10']={
+        1:[multiply('A^2',a,a)],
+        3:[block(
+            "The remaining two entries also vanish. Check that this square matrix has nonzero determinant before multiplying on the right by its inverse. Use associativity to cancel the rightmost pair.",
+            "எஞ்சிய இரு உறுப்புகளும் பூச்சியமாகின்றன. வலப்புறம் நேர்மாறு அணியால் பெருக்கும் முன் இச்சதுர அணியின் அணிக்கோவை பூச்சியமற்றதா எனச் சரிபார்க்க. சேர்ப்புப் பண்பால் வலப்புற இணையைச் சமனி அணியாக்குக.",
+            r'18+2(-9)=0,\quad31+5(-9)+14=0',
+            r'|A|=4(5)-3(2)=14\ne0',
+            r'A^2A^{-1}=A(AA^{-1})=AI_2=A',
+            r'14A^{-1}=9I_2-A',
+            r'=9\begin{bmatrix}1&0\\0&1\end{bmatrix}-'+matrix(a))]}
+    extra['example-1.16']={
+        1:[block("In echelon form each nonzero row has a different leading column. Count these rows to get the rank. Here all three diagonal entries are nonzero.",
+                 "ஏறுபடி வடிவில் ஒவ்வொரு பூச்சியமற்ற நிரையின் முன்னுறுப்பும் வெவ்வேறு நிரலில் இருக்கும். இந்நிரைகளின் எண்ணிக்கையே அணித்தரம். இங்கு மூன்று மூலைவிட்ட உறுப்புகளும் பூச்சியமற்றவை.",
+                 r'|A|=2\cdot3\cdot1=6\ne0')],
+        2:[block("The last row is zero. The first two columns give a nonzero minor in the two remaining rows.",
+                 "கடைசி நிரை பூச்சிய நிரை. எஞ்சிய இரு நிரைகளின் முதல் இரு நிரல்களால் பூச்சியமற்ற சிற்றணிக்கோவை கிடைக்கிறது.",
+                 r'\begin{vmatrix}-2&2\\0&5\end{vmatrix}=(-2)5-2(0)=-10')],
+        3:[block("The last two rows vanish. The leading entries in columns one and two give a nonzero minor.",
+                 "கடைசி இரு நிரைகளும் பூச்சிய நிரைகள். முதல் இரு நிரல்களின் முன்னுறுப்புகளைக் கொண்டு பூச்சியமற்ற சிற்றணிக்கோவை கிடைக்கிறது.",
+                 r'\begin{vmatrix}6&0\\0&2\end{vmatrix}=6(2)-0(0)=12')]}
+    for order in (2,3):
+        extra[f'example-1.{18+order}']={1:[block(
+            "Perform the same row operations on both halves. If their combined effect is E, the left half becomes the identity and the right half becomes E. Thus E is the inverse of the square matrix.",
+            "இரு பகுதிகளிலும் ஒரே நிரைச் செயல்களைச் செய்க. இச்செயல்களின் கூட்டு விளைவை E என்க. இடப்பகுதி சமனி அணியாகும்போது வலப்பகுதி E ஆகும். எனவே E என்பது இச்சதுர அணியின் நேர்மாறு.",
+            rf'[A\mid I_{order}]\longrightarrow [EA\mid EI_{order}]',
+            rf'EA=I_{order}\ \Longrightarrow\ E=A^{{-1}}')]}
+    extra['example-1.22']={2:[
+        *inverse('A',[[5,2],[3,2]]),
+        multiply('X',[[2,-2],[-3,5]],[[3],[5]],r'\frac14')]}
+    extra['example-1.23']={2:[
+        *inverse('A',[[2,3,3],[1,-2,1],[3,-1,-2]]),
+        multiply('X',[[5,3,9],[5,-13,1],[5,11,-7]],[[5],[-4],[3]],r'\frac1{40}')]}
+    for key, stage, coefficients, rhs in (
+        ('example-1.25',1,[[1,-1,0],[2,3,4],[0,1,2]],[3,17,7]),
+        ('example-1.26',2,[[100,10,1],[400,20,1],[1600,40,1]],[8,16,22]),
+    ):
+        work = cramer_steps(coefficients,rhs,'123')
+        extra[key] = {stage: [block(
+            "Keep the coefficient columns in the order of the unknowns. For each numerator replace just the corresponding column by the constants.",
+            "மாறிகளின் வரிசையிலேயே கெழு நிரல்களை அமைக்க. ஒவ்வொரு தொகுதிக்கும் அதற்குரிய நிரலை மட்டும் மாறிலிகளால் மாற்றுக.",
+            'B='+matrix([[v] for v in rhs])),
+            *(work[i][0] for i in range(1,5))], stage+1: work[5]}
+    extra['example-1.26'][3].append(block(
+        "The columns correspond to the quadratic, linear and constant terms in that order. Divide before evaluating the height at the boundary.",
+        "நிரல்கள் முறையே இருபடி உறுப்பு, ஒருபடி உறுப்பு, மாறிலிக்கு உரியவை. எல்லைக்கோட்டில் உயரம் காணும் முன் விகிதங்களைக் கணக்கிடுக.",
+        r'a=\frac{100}{-6000}=-\frac1{60}',
+        r'b=\frac{-7800}{-6000}=\frac{13}{10}',
+        r'c=\frac{20000}{-6000}=-\frac{10}{3}'))
+    extra['example-1.10'][2]=[block(
+        "Use the upper right entry first because it contains only x. Then use the upper left entry for y.",
+        "மேல் வலது உறுப்பில் x மட்டுமே இருப்பதால் அதை முதலில் பயன்படுத்துக. பின் மேல் இடது உறுப்பிலிருந்து y காண்க.",
+        r'27+3x=0\ \Longrightarrow\ x=-27/3=-9',
+        r'22+4(-9)+y=0\ \Longrightarrow\ y=36-22=14')]
+    extra['example-1.28']={3:[block(
+        "Start with the last row and substitute upwards. The requested time lies inside the model’s interval.",
+        "கடைசி நிரையிலிருந்து தொடங்கி மேலுள்ள நிரைகளில் பதிலிடுக. கேட்ட நேரம் கொடுத்த கால இடைவெளிக்குள் உள்ளது.",
+        r'-c=-1\ \Longrightarrow\ c=1',
+        r'2b+c=41,\quad b=(41-1)/2=20',
+        r'9a=64-3(20)-1=3,\quad a=1/3',
+        r'0\le15\le100')]}
+    extra['example-1.29']={
+        2:[block("After clearing column one, reverse the sign of row two. Eliminate y from the last two rows. Both impose the same value of z, so the fourth row becomes zero.",
+                 "முதல் நிரலைச் சுருக்கிய பின் இரண்டாம் நிரையின் குறிகளை மாற்றுக. கடைசி இரு நிரைகளிலிருந்து y-ஐ நீக்குக. இரண்டும் z-க்கு ஒரே மதிப்பைத் தருவதால் நான்காம் நிரை பூச்சிய நிரையாகிறது.",
+                 r'R_2\leftarrow -R_2=(0,7,-5,8)',
+                 r'7R_3+4R_2=(0,0,8,32)',
+                 r'7R_4+3R_2=(0,0,-1,-4)',
+                 r'8z=32,\quad -z=-4,\quad z=4')],
+        3:[block("Use the second pivot to find y, then the first for x.",
+                 "இரண்டாம் முன்னுறுப்பைக் கொண்டு y-ஐயும் பின் முதல் முன்னுறுப்பைக் கொண்டு x-ஐயும் காண்க.",
+                 r'7y=8+5(4)=28,\quad y=4',r'x=3-2(4)+4=-1')]}
+    extra['example-1.30']={2:[block(
+        "After the swap, clear the first column. The reduced third row is three times the second, so only two pivots remain.",
+        "நிரைகளை இடமாற்றிய பின் முதல் நிரலைச் சுருக்குக. கிடைக்கும் மூன்றாம் நிரை இரண்டாம் நிரையின் மும்மடங்கு. எனவே இரண்டு முன்னுறுப்புகள் மட்டுமே உள்ளன.",
+        r'R_2\leftarrow R_2-4R_1=(0,-6,18,12)',
+        r'R_3\leftarrow R_3-15R_1=(0,-18,54,36)',
+        r'R_3\leftarrow R_3-3R_2=(0,0,0,0)',
+        r'R_2\leftarrow R_2/(-6)=(0,1,-3,-2)')]}
+    extra['example-1.32']={2:[block(
+        "The last pivot is in the constants column alone. Its equation is impossible for any values of the unknowns.",
+        "கடைசி முன்னுறுப்பு மாறிலி நிரலில் மட்டுமே உள்ளது. மாறிகளின் எந்த மதிப்புக்கும் இந்தச் சமன்பாடு பொருந்தாது.",
+        r'0x+0y+0z=-11\ \Longrightarrow\ 0=-11')]}
+    for n,last in ((35,1),(36,0)):
+        extra[f'example-1.{n}']={2:[block(
+            "After clearing column one, subtract twice row two from row three. Then negate row two. The new third entry determines whether z is free.",
+            "முதல் நிரலைச் சுருக்கிய பின் மூன்றாம் நிரையிலிருந்து இரண்டாம் நிரையின் இருமடங்கைக் கழிக்க. பின் இரண்டாம் நிரையின் குறிகளை மாற்றுக. புதிய மூன்றாம் நிரையின் மூன்றாம் உறுப்பு z கட்டற்றதா என்பதைத் தீர்மானிக்கும்.",
+            r'R_3\leftarrow R_3-2R_2',
+            r'-9-2(-5)=1' if last else r'16-2(8)=0',
+            rf'R_3=(0,0,{last},0),\quad R_2\leftarrow -R_2')]}
+    extra['example-1.37']={2:[block(
+        "Normalize the second pivot after clearing column one. Clear column two below it. The last two rows then give the same restriction on z.",
+        "முதல் நிரலைச் சுருக்கிய பின் இரண்டாம் முன்னுறுப்பை ஒன்றாக்குக. அதன் கீழுள்ள உறுப்புகளைப் பூச்சியமாக்குக. இப்போது கடைசி இரு நிரைகளும் z-க்கு ஒரே நிபந்தனையைத் தருகின்றன.",
+        r'R_2\leftarrow R_2/(-5)=(0,1,-1,0)',
+        r'R_3+10R_2=(0,0,6,0)',
+        r'R_4+15R_2=(0,0,7,0)',
+        r'6z=7z=0\ \Longrightarrow\ z=0')]}
+    extra['example-1.38']={2:[block(
+        "The first row after addition has three equal entries. Factor this common value out without dividing by it, since it might be zero. A zero determinant leaves a free variable in this homogeneous system.",
+        "கூட்டிய பின் முதல் நிரையின் மூன்று உறுப்புகளும் சமம். பொதுக் காரணி பூச்சியமாகவும் இருக்கலாம் என்பதால் அதனால் வகுக்காமல் வெளியே எடுக்க. இச்சமப்படித்தான தொகுப்பில் அணிக்கோவை பூச்சியமானால் கட்டற்ற மாறி உண்டு.",
+        r'(3\lambda-8)+3+3=3\lambda-2',
+        r'(3\lambda-8)-3=3\lambda-11')]}
     return {prefix+key: value for key,value in extra.items()}

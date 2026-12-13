@@ -122,3 +122,26 @@ class TeacherFixtures(unittest.TestCase):
                 guru.inverse('X',bad)
         with self.assertRaises(ValueError):
             guru.multiply('XY',[[1,2]],[[1]])
+
+    def test_cramer_minors(self):
+        for a, rhs, solution in (
+            ([[3,3,-1],[2,-1,2],[4,3,2]], [11,9,25], [2,3,4]),
+            ([[3,-4,-2],[1,2,1],[2,-5,-4]], [1,2,-1], [1,'1/3','1/3']),
+            ([[2,3,2],[2,2,4],[5,4,2]], [150,200,250], [30,10,30]),
+            ([[1,-1,0],[2,3,4],[0,1,2]], [3,17,7], [2,-1,4]),
+            ([[100,10,1],[400,20,1],[1600,40,1]], [8,16,22], ['-1/60','13/10','-10/3']),
+        ):
+            work = guru.cramer_steps(a, rhs, '123')
+            self.assertEqual(Matrix(a)*Matrix(solution), Matrix(rhs))
+            for index in range(4):
+                m = Matrix(a)
+                if index:
+                    m[:, index-1] = Matrix(rhs)
+                lines = work[index+1][0]['math']
+                self.assertTrue(lines[0].endswith(tex(m).replace('bmatrix','vmatrix')))
+                for j in range(3):
+                    self.assertEqual(int(lines[2*j+1].split('=')[-1]), m.minor(0,j))
+                    self.assertEqual(int(lines[2*j+2].split('=')[-1]), m[0,j]*m.cofactor(0,j))
+            self.assertIn(rf'\Delta={Matrix(a).det()}\ne0', work[5][0]['math'])
+        with self.assertRaises(ValueError):
+            guru.cramer_steps([[1,2,3]]*3, [1,2,3], '123')

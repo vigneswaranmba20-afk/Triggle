@@ -457,12 +457,12 @@
   "g12-ch1-ex1.4-q1-iii": {
     "status": "repaired",
     "reason": "Signed minors for all four determinants yield −22, −44, −66 and −88.",
-    "sha256": "0283eb040c97bbbe4d1907e2e87d145e39b0686bcea79d092b3cbd82256e16da"
+    "sha256": "f87aa414e49eb855a04cea2f99a27b86ab87bd03cb0f8adf81902607ef8587ba"
   },
   "g12-ch1-ex1.4-q1-iv": {
     "status": "repaired",
     "reason": "Signed expansions give −15, −15, −5 and −5. Inverting the three nonzero ratios gives (1,3,3).",
-    "sha256": "969936be38eda35ec7c1b32ad2d691cd9f42a6194698b861b3443b8f69900dfa"
+    "sha256": "6bf472b43d5eb688a525412be7bed4ca3176e25846b6f95601a486f715779953"
   },
   "g12-ch1-ex1.4-q2": {
     "status": "compliant",
@@ -482,7 +482,7 @@
   "g12-ch1-ex1.4-q5": {
     "status": "repaired",
     "reason": "Expand the price determinants before division by 20. The bill is ₹330 with ₹20 left.",
-    "sha256": "45880e54f2c4b0f60cad44630c411b8eb5a63dd9ed30ed50db5d8fc52300d59e"
+    "sha256": "fd3ced31504c75875c2ecb852bd6d0bd15ac7c5838aea97de0464344be946983"
   },
   "g12-ch1-ex1.5-q1-i": {
     "status": "compliant",
@@ -583,5 +583,160 @@
     "status": "compliant",
     "reason": "Carbon, hydrogen and oxygen equations reduce to the primitive integer ratio 2,7,6,4.",
     "sha256": "48260fb6bc8a26e100ee1d42881d91eda2639a316715374805727bb146e77c1e"
+  },
+  "g12-ch1-example-1.4": {
+    "status": "compliant",
+    "reason": "For odd order, the determinant exponent is even and the base is nonzero, including order one.",
+    "sha256": "11004bc4678f1e79c986924e3d074047510d9a15fbba1065582af94bdeb8831e"
+  },
+  "g12-ch1-example-1.6": {
+    "status": "repaired",
+    "reason": "Order three permits both roots ±3. The order-two minors are invariant under simultaneous negation.",
+    "sha256": "d7b347b79494c7b14b2baf58b7261405fb280490a3ceea7368511c411cabc831"
+  },
+  "g12-ch1-example-1.9": {
+    "status": "repaired",
+    "reason": "Expand both products in the correct order. The individual determinants are 3 and 2 and the product determinant is 6.",
+    "sha256": "be4fb09f218b4ca1b48ecdd2616da1a184c07f5a9c65b79db352e076fcb537e5"
+  },
+  "g12-ch1-example-1.10": {
+    "status": "repaired",
+    "reason": "Compute A², solve entries for −9 and 14, verify the other entries and establish determinant 14 before cancellation.",
+    "sha256": "22268086b11ffaf9738c2e0c3aa5d66c6262024e2e54a8a18d7c3e825bd2ef4f"
+  },
+  "g12-ch1-example-1.13": {
+    "status": "compliant",
+    "reason": "The second and third rows reduce to multiples of the third basis vector. The last multiplier is 1/2.",
+    "sha256": "0136f3a425b9174d4d6f36ddb9484579c65dba51134d69438194a557cffc66e5"
+  },
+  "g12-ch1-example-1.14": {
+    "status": "compliant",
+    "reason": "The row swap gives pivot −1. Clearing the fractional final row produces (0,0,22,48).",
+    "sha256": "324cfd79cf3f94dd4189ec1f76737a83b6400f80b50ae631c9ef98617612ea3d"
+  },
+  "g12-ch1-example-1.15": {
+    "status": "compliant",
+    "reason": "Part i has vanishing determinant and minor 1. In part ii row three is 3R1+2R2 with independent first two rows.",
+    "sha256": "cb656fedb6a0e9cb74657cfbff92ec31e88b25390c780ceeb1fec41083478814"
+  },
+  "g12-ch1-example-1.16": {
+    "status": "repaired",
+    "reason": "Count leading columns and show the same minors 6, −10 and 12 in both languages.",
+    "sha256": "5304fe528fde6d6631dbd1362dd4f251672d664296c2f5c071a85d2bc09be868"
+  },
+  "g12-ch1-example-1.17": {
+    "status": "compliant",
+    "reason": "After clearing the first pivot, the third row is twice the second, yielding rank two.",
+    "sha256": "3ee00dc90d411d8e39aa027c0e9c40bed067ee892e7e51e32e654bebf53b9bca"
+  },
+  "g12-ch1-example-1.18": {
+    "status": "compliant",
+    "reason": "Scaling and elimination leave last row (0,0,3,2) and three pivots.",
+    "sha256": "cd702a70e48bae47cd64862c0f2b5697085ff1ed70c2db2632eb395ee7f042bf"
+  },
+  "g12-ch1-example-1.19": {
+    "status": "compliant",
+    "reason": "Determinant 15 agrees with pivots 3, −2/3 and −15/2. Reduction yields the identity.",
+    "sha256": "0a615f0df1017fa22bad136623b8bae47832dd1ff1e1ec162a5ec876e040117a"
+  },
+  "g12-ch1-example-1.20": {
+    "status": "repaired",
+    "reason": "The same row operations on both blocks produce right block rows (6/5,−1) and (1/5,0).",
+    "sha256": "faca0a226a5f4d4a9aac6f813dd71c8aaa489894bf03504dffcec57553311bf7"
+  },
+  "g12-ch1-example-1.21": {
+    "status": "repaired",
+    "reason": "Reducing the square left block gives the inverse by the same sequence of operations on the identity.",
+    "sha256": "018dc77291211a27a50d20845e53eb30155fd90da5828ee4d327229181cace0f"
+  },
+  "g12-ch1-example-1.22": {
+    "status": "repaired",
+    "reason": "The signed cofactors give determinant 4 and the scaled product yields (−1,4).",
+    "sha256": "e6f50dcad79572d3448e13126b04c1e208f2054ddcbb0a61de72bf037157368e"
+  },
+  "g12-ch1-example-1.23": {
+    "status": "repaired",
+    "reason": "All nine cofactors and transpose give the adjoint. The unscaled column product (40,80,−40) divides by 40.",
+    "sha256": "d79311f052050e5800cab0f410d0089ad1c9b14c0541f7cc30d0cda25b61d613"
+  },
+  "g12-ch1-example-1.25": {
+    "status": "repaired",
+    "reason": "Column replacements give 12,−6,24 with coefficient determinant 6.",
+    "sha256": "9f900e5f5ef735b86d3e37eaf96749d986d823b0c1031b343fb0274938eea6ce"
+  },
+  "g12-ch1-example-1.26": {
+    "status": "repaired",
+    "reason": "Use ordered columns for a,b,c and signed minors. The three determinant ratios give a height of six metres at x=70.",
+    "sha256": "54ab877e63e69a928a370aa5f3728235d6f7e1a20208e53c9513e03001b721f6"
+  },
+  "g12-ch1-example-1.27": {
+    "status": "compliant",
+    "reason": "Final pivot 199 gives z=2, then y=−1 and x=4.",
+    "sha256": "94eda440849a9a333fa1e9ae1c1955250ae27d89edefce3c64bca7c84c5646f4"
+  },
+  "g12-ch1-example-1.28": {
+    "status": "repaired",
+    "reason": "Recover c=1, b=20, a=1/3 from the last row upwards. The time 15 is in range and gives 376.",
+    "sha256": "4128ff6e8b57809472fc7dacd223fd49922c60ff0e91a303a4d916ca5b0106ea"
+  },
+  "g12-ch1-example-1.29": {
+    "status": "repaired",
+    "reason": "The bottom two rows both force z=4. Show elimination and back substitution for y=4, x=−1.",
+    "sha256": "dd89cc40696d2ce4bba79a191b4e1d313311ef56227c754cd7c6e06f0612f9bf"
+  },
+  "g12-ch1-example-1.30": {
+    "status": "repaired",
+    "reason": "After the swap, the reduced third row is three times the second. The free parameter gives x=1 and y=3t−2.",
+    "sha256": "27cdebb8f8c20a6f56d8aab87b53407ff5215759779202f2757a76e10470161e"
+  },
+  "g12-ch1-example-1.31": {
+    "status": "compliant",
+    "reason": "All coefficient and constant rows are proportional, so y and z can be chosen freely.",
+    "sha256": "2c69747366a607b75b1c4cb74560d0b4ca7dab28dd578a7f9273a59074bafe42"
+  },
+  "g12-ch1-example-1.32": {
+    "status": "repaired",
+    "reason": "The last row would require zero to equal −11. The augmented rank exceeds the coefficient rank.",
+    "sha256": "99958efd1d1f158e983444e5efc05108d7a4f7611ab86de7bba9076597b1e570"
+  },
+  "g12-ch1-example-1.33": {
+    "status": "compliant",
+    "reason": "The last augmented entry c−2b−a must vanish while the first two pivots stay nonzero.",
+    "sha256": "29826da102eb873a12d26a107b9d0a7fea99609cf3b206cffc6e6b861c2d059b"
+  },
+  "g12-ch1-example-1.34": {
+    "status": "compliant",
+    "reason": "The last equation is (λ−7)z=μ−9. Reviewed the unique, inconsistent and one-parameter cases.",
+    "sha256": "913a2db0cb69c6e38da1a9fc04ea0f16a6d0218eb32c99d723f55c26d48f9f30"
+  },
+  "g12-ch1-example-1.35": {
+    "status": "repaired",
+    "reason": "Subtracting twice the second reduced row leaves pivot one and forces the trivial solution.",
+    "sha256": "8b0b7dc10c01daab4cac2b6dbdcd3cfa1f107b331caa36c06b6d3b58f6daf09e"
+  },
+  "g12-ch1-example-1.36": {
+    "status": "repaired",
+    "reason": "Elimination makes the final row zero. Back substitution gives y=8t/7 and x=−10t/7.",
+    "sha256": "b3d2f5aa785f8107c7880593ba7872c5508a7b2e2313f47f22b0891d6abe3b7d"
+  },
+  "g12-ch1-example-1.37": {
+    "status": "repaired",
+    "reason": "After normalizing the second pivot, the two remaining equations both force z=0.",
+    "sha256": "8b645a73c4a87f608db11ff1a1f99d43a2847d24c5cae965aa00a2a990e87e75"
+  },
+  "g12-ch1-example-1.38": {
+    "status": "repaired",
+    "reason": "Factor the row sum without losing the zero factor. The roots are 2/3 and 11/3.",
+    "sha256": "56fcca0b6b93bfd84551700862f0799dfbeca86e88b60d829fe93b3a55d3a529"
+  },
+  "g12-ch1-example-1.39": {
+    "status": "compliant",
+    "reason": "The atom ratios require a positive multiple of four for the last variable. Minimal coefficients are 1,7,5,4.",
+    "sha256": "26ee156bf7483f38340ab78cc0933c3b5c624caf052c8ad9232457ff67ce0ce2"
+  },
+  "g12-ch1-example-1.40": {
+    "status": "compliant",
+    "reason": "All three column factors are nonzero by hypothesis. Expanding and rewriting the two numerators yields the sum 2.",
+    "sha256": "607a2f3df6dfa9ed3386641450d9b4789db8ea5f3b53382bd0236927179c4680"
   }
 }
