@@ -11,6 +11,9 @@ const entry = url(release.entry || './index.html');
 const immutable = new Set(release.immutable.map(url));
 const media = new Set(release.media.map(url));
 const shellAssets = release.shell.map(url);
+const revisionEntry = url('./revision/');
+const revisionLegacy = url('./revision/index.html');
+const revisionAssets = new Set((release.revisionAssets || []).map(url));
 const chapters = Object.keys(release.chapters);
 const fonts = release.fonts.map(url);
 const cache = () => caches.open(cacheName);
@@ -126,6 +129,11 @@ async function carryForward(current) {
     for (const entry of await prior.keys()) {
       const address = new URL(entry.url);
       if (!address.href.startsWith(scope)) continue;
+      // Migrate visited revision resources to the current release. The
+      // canonical document is fetched directly, not via a followed redirect.
+      const plain = address.origin + address.pathname;
+      if (plain === revisionEntry || plain === revisionLegacy) supporting.add(revisionEntry);
+      else if (revisionAssets.has(plain)) supporting.add(plain);
       // Refresh visited public exam resources from the new release.
       if (address.href === examRoot || isExamPack(address) ||
           examAssetPaths.has(address.origin + address.pathname) || grade10ExamAssetPaths.has(address.href)) {
@@ -253,11 +261,21 @@ self.addEventListener('fetch', event => {
   const address = new URL(request.url);
   if (address.pathname.includes('/g12-preview') || address.pathname.includes('/__auth')) return;
   const plain = address.origin + address.pathname;
-  if(plain===url('./revision/')){
-    event.respondWith(cache().then(async current=>await current.match(plain)||await current.match(url('./revision/index.html'))||fetchAsset(plain,current,request)));
+  if (request.mode === 'navigate' && (plain === revisionEntry || plain === revisionLegacy)) {
+    if (plain === revisionLegacy) {
+      const target = new URL(revisionEntry);
+      target.search = address.search;
+      event.respondWith(Response.redirect(target.href, 302));
+    } else {
+      event.respondWith(cache().then(async current => {
+        const saved = await current.match(revisionEntry);
+        if (saved && saved.ok && !saved.redirected) return saved;
+        return fetchAsset(revisionEntry, current, request);
+      }));
+    }
     return;
   }
-  if(release.revisionAssets?.some(asset=>url(asset)===plain)){
+  if(revisionAssets.has(plain)){
     event.respondWith(cache().then(async current=>await current.match(plain)||fetchAsset(plain,current,request)));
     return;
   }
