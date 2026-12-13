@@ -511,7 +511,9 @@
       });
       observer.observe(group);
     }
-    requestAnimationFrame(()=>{
+    // Measure as soon as navigation has attached the prompt. Both direct
+    // and practice entry must present the same grid before the first paint.
+    queueMicrotask(()=>{
       fit();
       document.fonts?.ready.then(()=>{previous=undefined;fit();});
     });
