@@ -41,7 +41,7 @@
     node.className = 'g12-question-icon';
     node.dataset.chapter = shape ? chapter : 'mixed';
     node.setAttribute('aria-hidden', 'true');
-    node.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" ' +
+    node.innerHTML = window.TriggleGlyph?.chapter('g12-ch' + chapter) || '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" ' +
       'stroke-linecap="round" stroke-linejoin="round" focusable="false">' + (shape || mixed) + '</svg>';
     return node;
   }

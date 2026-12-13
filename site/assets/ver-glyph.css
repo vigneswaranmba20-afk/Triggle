@@ -96,7 +96,7 @@ html[lang="ta"] .ver-loading [lang="en"] { display: none; }
   border-radius: var(--ver-radius);
 }
 
-.ver-emblem .ver-icon { --ver-icon: 1.625rem; }
+.ver-glyph .ver-emblem .ver-icon { inline-size:100%; block-size:100%; stroke-width:1.8; }
 .ver-emblem:empty { display: none; }
 
 .ver-glyph :is(.appbar, .sidebar, #pathDialog, #figureDialog, #visualLessonDialog) {

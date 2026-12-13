@@ -566,3 +566,7 @@ main[data-route] :is(.infinity-panel,.fusion-powers,.fusion-diagram,.infinity-pa
   grid-template-columns:minmax(0,1fr);
 }
 .infinity-spatial-inputs select {min-inline-size:0;max-inline-size:100%}
+
+/* Keep the original tile border and include its two pixels in the paint grid. */
+.chapter-hub-card .hub-tile-icon .ver-icon { width:100%; height:100% }
+.chapter-title :is(.matrix-mark,.complex-mark) .ver-icon { width:calc(100% + 2px); height:calc(100% + 2px); max-width:none }
