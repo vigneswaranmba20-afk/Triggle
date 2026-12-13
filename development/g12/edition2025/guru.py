@@ -333,6 +333,39 @@ alternative_plans = {
 }
 
 
+def cramer_steps(a, constants, names):
+    """Expand the four determinants in the order used by the reader."""
+    square(a)
+    stages = {}
+    for index, symbol in enumerate(['', *names]):
+        rows = [[constants[i] if j+1 == index else x for j, x in enumerate(row)]
+                for i, row in enumerate(a)]
+        label = r'\Delta' + ('_'+symbol if symbol else '')
+        lines = [label+'='+matrix(rows).replace('bmatrix', 'vmatrix')]
+        terms = []
+        for j, x in enumerate(rows[0]):
+            (p, q), (r, s) = [row[:j]+row[j+1:] for row in rows[1:]]
+            minor = p*s-q*r
+            lines.append(rf'M_{{1{j+1}}}={factor(p)}\cdot {factor(s)}-{factor(q)}\cdot {factor(r)}={minor}')
+            terms.append((-1)**j*x*minor)
+            lines.append(rf'(-1)^{{1+{j+1}}}{factor(x)}\cdot {factor(minor)}={terms[-1]}')
+        if index == 0:
+            det = sum(terms)
+            if not det:
+                raise ValueError('Singular Cramer system')
+            stages[1] = [block(
+                "Expand along row one. Delete row one and column j to get each minor. Multiply by the corresponding entry with signs +, −, +.",
+                "முதல் நிரை வழியே விரிக்க. முதல் நிரையையும் j-ஆம் நிரலையும் நீக்கி ஒவ்வொரு சிற்றணிக்கோவையையும் காண்க. உரிய உறுப்பால் +, −, + குறிகளுடன் பெருக்குக.",
+                *lines)]
+        else:
+            stages[index+1] = [{'math':lines}]
+    stages[5] = [block(
+        "The coefficient determinant is nonzero. Cramer's rule gives each unknown by dividing its replacement determinant by this value.",
+        "கெழு அணிக்கோவை பூச்சியமற்றது. கிராமர் விதிப்படி ஒவ்வொரு மாறிக்குமான மாற்று அணிக்கோவையை இம்மதிப்பால் வகுத்தால் அந்த மாறியின் மதிப்பு கிடைக்கும்.",
+        rf'\Delta={det}\ne0')]
+    return stages
+
+
 def extra_steps():
     """Insert a derivation immediately before its corresponding scored step."""
     symbolic = block("Transposition moves row i into column i. In a product the factors reverse because the entry in position (i, j) becomes the entry in position (j, i).",
@@ -477,4 +510,52 @@ def extra_steps():
         r'=1(1-1)-s(-c-s)-c(c+s)',r'=s(c+s)-c(c+s)=(s-c)(s+c)',
         r'\sin^2\theta-\cos^2\theta=-\cos(2\theta)',
         r'0\le2\theta\le2\pi,\quad 2\theta=\frac\pi2,\frac{3\pi}2')]}
+    extra['ex1.2-q1-iv']={1:[block(
+        "Expand the first row with signs +, −, +. For each entry delete its row and column, then subtract the diagonal products in the remaining square.",
+        "முதல் நிரையை +, −, + குறிகளுடன் விரிக்க. ஒவ்வோர் உறுப்புக்கும் அதன் நிரையையும் நிரலையும் நீக்கி, எஞ்சும் அணியின் மூலைவிட்டப் பெருக்கற்பலன்களின் வித்தியாசத்தைக் காண்க.",
+        r'C_{11}=4(-1)-(-6)(1)=2',
+        r'C_{12}=-[2(-1)-(-6)(5)]=-28',
+        r'C_{13}=2(1)-4(5)=-18',
+        r'\det M=1(2)+(-2)(-28)+3(-18)',r'=2+56-54=4\ne0')]}
+    extra['ex1.2-q1-v']={1:[block(
+        "Use columns one, two and four. In the first column only the last entry contributes. Delete row three and column one of this submatrix. The sign is positive.",
+        "ஒன்று, இரண்டு, நான்காம் நிரல்களைத் தேர்ந்தெடுக்க. முதல் நிரலில் இறுதி உறுப்பு மட்டுமே பூச்சியமற்றது. இத்துணை அணியின் மூன்றாம் நிரையையும் முதல் நிரலையும் நீக்குக. குறி நேர்மம்.",
+        r'\det M=8(-1)^{3+1}\begin{vmatrix}1&1\\2&3\end{vmatrix}',
+        r'=8(1\cdot3-1\cdot2)=8\ne0')]}
+    for part in ('i','ii','iii'):
+        extra['ex1.6-q2-'+part]={1:[block(
+            "Expand the coefficient determinant along row one. Delete each entry’s row and column to form its minor. The middle sign reverses the negative coefficient. Factor the cubic to find both possible losses of rank.",
+            "கெழு அணிக்கோவையை முதல் நிரை வழியே விரிக்க. ஒவ்வோர் உறுப்பின் நிரையையும் நிரலையும் நீக்கி அதன் சிற்றணிக்கோவையைக் காண்க. நடு உறுப்பின் எதிர்மக் குறி விரிவில் நேர்மமாகிறது. தரம் குறையக்கூடிய இரு மதிப்புகளைக் காண முப்படிக் கோவையைக் காரணிப்படுத்துக.",
+            r'\det A=\begin{vmatrix}k&-2&1\\1&-2k&1\\1&-2&k\end{vmatrix}',
+            r'=k(-2k^2+2)+2(k-1)+(-2+2k)',
+            r'=-2(k^3-3k+2)',r'=-2[k(k^2-1)-2(k-1)]',
+            r'=-2(k-1)(k^2+k-2)',r'=-2(k-1)^2(k+2)')]}
+    for part in ('i','ii'):
+        extra['ex1.7-q2-'+part]={1:[block(
+            "Delete row one and each column in turn. Multiply the three minors by the corresponding entries with alternating signs. A nonzero determinant gives three pivots, so no variable is free in the homogeneous system.",
+            "முதல் நிரையையும் ஒவ்வொரு நிரலையும் முறையே நீக்குக. மூன்று சிற்றணிக்கோவைகளையும் உரிய உறுப்புகளால் மாறி வரும் குறிகளுடன் பெருக்குக. அணிக்கோவை பூச்சியமற்றால் மூன்று முன்னணி உறுப்புகள் கிடைக்கும். எனவே சமப்படித்தான தொகுப்பில் கட்டற்ற மாறி இல்லை.",
+            r'M_{11}=3(2)-\lambda(1)=6-\lambda',
+            r'M_{12}=4(2)-\lambda(2)=8-2\lambda',
+            r'M_{13}=4(1)-3(2)=-2',
+            r'\det A=M_{11}-M_{12}+3M_{13}',
+            r'=6-\lambda-8+2\lambda-6=\lambda-8')]}
+    extra['ex1.6-q1-iii']={3:[block(
+        "The third left side is the sum of the first two, but the constants differ. Dividing the contradictory row by −2 gives the same contradiction in normalized form.",
+        "மூன்றாம் சமன்பாட்டின் இடப்பக்கம் முதல் இரண்டின் இடப்பக்கங்களின் கூட்டுத்தொகை. ஆனால் மாறிலிகள் பொருந்தவில்லை. முரண்பாட்டைக் காட்டும் நிரையை −2 ஆல் வகுத்தாலும் அதே முரண்பாடே கிடைக்கும்.",
+        r'0=4-5-1=-2',r'\frac{0}{-2}=\frac{-2}{-2}\ \Longrightarrow\ 0=1')]}
+    extra['ex1.7-q1-i']={2:[block(
+        "Multiply the first reduced equation by three and the second by two. Adding cancels y. Use the first equation again to recover y.",
+        "சுருக்கிய முதல் சமன்பாட்டை மூன்றாலும் இரண்டாவதை இரண்டாலும் பெருக்குக. கூட்டினால் y நீங்கும். முதல் சமன்பாட்டில் மீண்டும் பதிலிட்டு y காண்க.",
+        r'9x+6y=-21t,\quad 8x-6y=4t',
+        r'17x=-17t\ \Longrightarrow\ x=-t',r'2y=-7t-3(-t)=-4t,\quad y=-2t')]}
+    extra['ex1.7-q1-ii']={1:[block(
+        "Expand along the first row with alternating signs. Delete that row and the chosen column for each minor. Keep the negative third entry when multiplying.",
+        "முதல் நிரை வழியாக மாறி வரும் குறிகளுடன் விரிக்க. ஒவ்வொரு சிற்றணிக்கோவைக்கும் அந்த நிரையையும் தேர்ந்த நிரலையும் நீக்குக. பெருக்கும்போது மூன்றாம் உறுப்பின் எதிர்மக் குறியைத் தக்கவைக்க.",
+        r'M_{11}=(-1)3-(-2)1=-1',
+        r'M_{12}=1(3)-(-2)3=9',
+        r'M_{13}=1(1)-(-1)3=4',
+        r'\det A=2(-1)-3(9)+(-1)4=-33')]}
+    extra['ex1.4-q1-iii'] = cramer_steps([[3,3,-1],[2,-1,2],[4,3,2]], [11,9,25], 'xyz')
+    extra['ex1.4-q1-iv'] = cramer_steps([[3,-4,-2],[1,2,1],[2,-5,-4]], [1,2,-1], 'xyz')
+    extra['ex1.4-q5'] = cramer_steps([[2,3,2],[2,2,4],[5,4,2]], [150,200,250], 'div')
     return {prefix+key: value for key,value in extra.items()}

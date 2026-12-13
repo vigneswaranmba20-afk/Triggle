@@ -4380,17 +4380,17 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.1-q7,en,exercise,1,24,3,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
 12,1,g12-ch1-ex1.1-q8,en,exercise,1,24,3,"order, signs and products",2,repaired,Detailed matrix proof or calculation,work-numbers
 12,1,g12-ch1-ex1.1-q9,en,exercise,1,24,2,"order, signs and products",2,repaired,Detailed matrix proof or calculation,work-numbers
-12,1,g12-ch1-ex1.2-q1-i,en,exercise,1,35,2,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q1-ii,en,exercise,1,35,2,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q1-iii,en,exercise,1,35,2,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q1-iv,en,exercise,1,35,2,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q1-v,en,exercise,1,35,2,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q2-i,en,exercise,1,35,3,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q2-ii,en,exercise,1,35,3,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q2-iii,en,exercise,1,35,3,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q3-i,en,exercise,1,35,3,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q3-ii,en,exercise,1,35,3,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q3-iii,en,exercise,1,35,3,"order, signs and products",1,blocked,Reasoning and translation review open,
+12,1,g12-ch1-ex1.2-q1-i,en,exercise,1,35,2,"order, signs and products",1,compliant,Entry 2 gives rank at least one. The only order-two determinant vanishes.,
+12,1,g12-ch1-ex1.2-q1-ii,en,exercise,1,35,2,"order, signs and products",1,compliant,First two rows give minor −5. Two columns bound rank above by two.,
+12,1,g12-ch1-ex1.2-q1-iii,en,exercise,1,35,2,"order, signs and products",1,compliant,First and fourth columns give minor 1. Two rows bound rank by two.,
+12,1,g12-ch1-ex1.2-q1-iv,en,exercise,1,35,2,"order, signs and products",1,repaired,"First-row cofactors 2, −28, −18 give determinant 4 and full rank.",
+12,1,g12-ch1-ex1.2-q1-v,en,exercise,1,35,2,"order, signs and products",1,repaired,"Columns 1, 2 and 4 yield the positive expansion 8(3−2). Three rows bound the rank.",
+12,1,g12-ch1-ex1.2-q2-i,en,exercise,1,35,3,"order, signs and products",1,compliant,After the first pivot the last row is twice the second. Two pivots remain.,
+12,1,g12-ch1-ex1.2-q2-ii,en,exercise,1,35,3,"order, signs and products",1,compliant,Elimination gives three pivots and one zero row in the four-row matrix.,
+12,1,g12-ch1-ex1.2-q2-iii,en,exercise,1,35,3,"order, signs and products",1,compliant,Division by 3 and subsequent elimination preserve three independent rows.,
+12,1,g12-ch1-ex1.2-q3-i,en,exercise,1,35,3,"order, signs and products",1,compliant,"Gauss–Jordan reduction on both blocks gives inverse rows (−2,1) and (−5,2).",
+12,1,g12-ch1-ex1.2-q3-ii,en,exercise,1,35,3,"order, signs and products",1,compliant,"Carried the operations through the appended identity. Inverse first column (−2,−3,−2).",
+12,1,g12-ch1-ex1.2-q3-iii,en,exercise,1,35,3,"order, signs and products",1,compliant,"Both augmented blocks reduced together. Inverse first row (−40,16,9).",
 12,1,g12-ch1-ex1.3-q1-i,en,exercise,1,41,3,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
 12,1,g12-ch1-ex1.3-q1-ii,en,exercise,1,41,3,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
 12,1,g12-ch1-ex1.3-q1-iii,en,exercise,1,41,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
@@ -4399,34 +4399,34 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.3-q3,en,exercise,1,41,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
 12,1,g12-ch1-ex1.3-q4,en,exercise,1,41,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,prompt-numbers|work-numbers
 12,1,g12-ch1-ex1.3-q5,en,exercise,1,41,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,prompt-numbers|work-numbers
-12,1,g12-ch1-ex1.4-q1-i,en,exercise,1,43,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.4-q1-ii,en,exercise,1,43,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.4-q1-iii,en,exercise,1,43,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.4-q1-iv,en,exercise,1,43,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.4-q2,en,exercise,1,43,4,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers
-12,1,g12-ch1-ex1.4-q3,en,exercise,1,43,4,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.4-q4,en,exercise,1,43,4,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.4-q5,en,exercise,1,44,5,angle range and denominators,1,blocked,Reasoning and translation review open,prompt-numbers
-12,1,g12-ch1-ex1.5-q1-i,en,exercise,1,45,4,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.5-q1-ii,en,exercise,1,45,4,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.5-q2,en,exercise,1,45,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.5-q3,en,exercise,1,45,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.5-q4,en,exercise,1,45,5,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.6-q1-i,en,exercise,1,50,4,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.6-q1-ii,en,exercise,1,50,4,equivalence and substitution,1,blocked,Reasoning and translation review open,final-numbers
-12,1,g12-ch1-ex1.6-q1-iii,en,exercise,1,50,3,equivalence and substitution,1,blocked,Reasoning and translation review open,final-numbers
-12,1,g12-ch1-ex1.6-q1-iv,en,exercise,1,50,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.6-q2-i,en,exercise,1,50,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers
-12,1,g12-ch1-ex1.6-q2-ii,en,exercise,1,50,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.6-q2-iii,en,exercise,1,50,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.6-q3-i,en,exercise,1,50,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.6-q3-ii,en,exercise,1,50,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.6-q3-iii,en,exercise,1,50,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.7-q1-i,en,exercise,1,55,3,equivalence and substitution,1,blocked,Reasoning and translation review open,final-numbers
-12,1,g12-ch1-ex1.7-q1-ii,en,exercise,1,55,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.7-q2-i,en,exercise,1,55,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.7-q2-ii,en,exercise,1,55,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.7-q3,en,exercise,1,55,4,equivalence and substitution,1,blocked,Reasoning and translation review open,
+12,1,g12-ch1-ex1.4-q1-i,en,exercise,1,43,3,equivalence and substitution,1,compliant,Moving constants yields −16 and 7. Divide −34 and 51 by 17.,
+12,1,g12-ch1-ex1.4-q1-ii,en,exercise,1,43,3,equivalence and substitution,1,compliant,With x nonzero the reciprocal is 10/5. Recover x=1/2 and y=3.,
+12,1,g12-ch1-ex1.4-q1-iii,en,exercise,1,43,5,equivalence and substitution,1,repaired,"Signed minors for all four determinants yield −22, −44, −66 and −88.",
+12,1,g12-ch1-ex1.4-q1-iv,en,exercise,1,43,5,equivalence and substitution,1,repaired,"Signed expansions give −15, −15, −5 and −5. Inverting the three nonzero ratios gives (1,3,3).",
+12,1,g12-ch1-ex1.4-q2,en,exercise,1,43,4,equivalence and substitution,1,compliant,84 correct plus 16 wrong totals 100. Deducting a quarter per error gives 80.,work-numbers
+12,1,g12-ch1-ex1.4-q3,en,exercise,1,43,4,equivalence and substitution,1,compliant,6 L at 50% and 4 L at 25% supply 4 L acid in 10 L.,
+12,1,g12-ch1-ex1.4-q4,en,exercise,1,43,4,angle range and denominators,1,compliant,Rates add for filling and subtract for draining. Reciprocals yield 15 and 30 minutes.,
+12,1,g12-ch1-ex1.4-q5,en,exercise,1,44,5,angle range and denominators,1,repaired,Expand the price determinants before division by 20. The bill is ₹330 with ₹20 left.,prompt-numbers
+12,1,g12-ch1-ex1.5-q1-i,en,exercise,1,45,4,equivalence and substitution,1,compliant,"Swap rows to start with pivot one. Back substitution gives (−1,4,4).",
+12,1,g12-ch1-ex1.5-q1-ii,en,exercise,1,45,4,equivalence and substitution,1,compliant,"Using the last row first yields pivot −1. The solution (3,1,2) gives 22,27,2.",
+12,1,g12-ch1-ex1.5-q2,en,exercise,1,45,4,"givens, intermediate work and conclusion",1,compliant,"Remainder arguments −3,5,1 lead to coefficients (2,1,6).",
+12,1,g12-ch1-ex1.5-q3,en,exercise,1,45,4,"givens, intermediate work and conclusion",1,compliant,"Percent rates are scaled by 100. The investments total ₹65,000 with ₹4,800 interest and ₹600 difference.",
+12,1,g12-ch1-ex1.5-q4,en,exercise,1,45,5,"givens, intermediate work and conclusion",1,compliant,Three point substitutions give x²+3x−10. At x=7 the value is 60.,
+12,1,g12-ch1-ex1.6-q1-i,en,exercise,1,50,4,equivalence and substitution,1,compliant,Final pivot −7 gives z=1 and back substitution gives y=x=1.,
+12,1,g12-ch1-ex1.6-q1-ii,en,exercise,1,50,4,equivalence and substitution,1,compliant,Two independent equations leave z free. Substituting z=t gives the displayed affine family.,final-numbers
+12,1,g12-ch1-ex1.6-q1-iii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"The last row gives 0=−2, equivalent after normalization to the reported 0=1.",final-numbers
+12,1,g12-ch1-ex1.6-q1-iv,en,exercise,1,50,3,equivalence and substitution,1,compliant,Dependent rows are three and two times the first. Set y=s and z=t.,
+12,1,g12-ch1-ex1.6-q2-i,en,exercise,1,50,3,equivalence and substitution,1,repaired,Factor the determinant. At k=1 identical left sides give incompatible constants.,work-numbers
+12,1,g12-ch1-ex1.6-q2-ii,en,exercise,1,50,3,equivalence and substitution,1,repaired,Full rank holds outside the two roots 1 and −2 of the factored cubic.,
+12,1,g12-ch1-ex1.6-q2-iii,en,exercise,1,50,3,equivalence and substitution,1,repaired,At k=−2 the third augmented row is minus the sum of the others. Minor −6 proves rank two.,
+12,1,g12-ch1-ex1.6-q3-i,en,exercise,1,50,3,equivalence and substitution,1,compliant,Subtract row one from row three. At λ=5 and μ unequal to 9 the ranks differ.,
+12,1,g12-ch1-ex1.6-q3-ii,en,exercise,1,50,3,equivalence and substitution,1,compliant,Leading minor −15 and final pivot λ−5 give full rank for λ unequal to 5.,
+12,1,g12-ch1-ex1.6-q3-iii,en,exercise,1,50,3,equivalence and substitution,1,compliant,When λ=5 and μ=9 the repeated row leaves rank two and one free variable.,
+12,1,g12-ch1-ex1.7-q1-i,en,exercise,1,55,3,equivalence and substitution,1,repaired,Row three equals three times row one minus row two. Eliminate y to get x=−t and recover y=−2t.,final-numbers
+12,1,g12-ch1-ex1.7-q1-ii,en,exercise,1,55,3,equivalence and substitution,1,repaired,"First-row minors −1,9,4 give determinant −33 and only the zero solution.",
+12,1,g12-ch1-ex1.7-q2-i,en,exercise,1,55,2,equivalence and substitution,1,repaired,Signed expansion gives λ−8. Nonzero determinant forces the unique zero solution.,
+12,1,g12-ch1-ex1.7-q2-ii,en,exercise,1,55,3,equivalence and substitution,1,repaired,"At λ=8 the minor −1 gives rank two and (1,−4,1) solves every equation.",
+12,1,g12-ch1-ex1.7-q3,en,exercise,1,55,4,equivalence and substitution,1,compliant,"Carbon, hydrogen and oxygen equations reduce to the primitive integer ratio 2,7,6,4.",
 12,1,g12-ch1-ex1.8-q1,en,mcq,1,56,1,"order, signs and products",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|work-numbers
 12,1,g12-ch1-ex1.8-q10,en,mcq,1,56,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q11,en,mcq,1,57,1,"givens, intermediate work and conclusion",1,repaired,Intermediate matrix derivation,
@@ -4511,17 +4511,17 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.1-q7,ta,exercise,1,24,3,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
 12,1,g12-ch1-ex1.1-q8,ta,exercise,1,24,3,"order, signs and products",2,repaired,Detailed matrix proof or calculation,work-numbers
 12,1,g12-ch1-ex1.1-q9,ta,exercise,1,24,2,"order, signs and products",2,repaired,Detailed matrix proof or calculation,work-numbers
-12,1,g12-ch1-ex1.2-q1-i,ta,exercise,1,37,2,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q1-ii,ta,exercise,1,37,2,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q1-iii,ta,exercise,1,37,2,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q1-iv,ta,exercise,1,37,2,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q1-v,ta,exercise,1,37,2,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q2-i,ta,exercise,1,37,3,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q2-ii,ta,exercise,1,37,3,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q2-iii,ta,exercise,1,37,3,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q3-i,ta,exercise,1,37,3,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q3-ii,ta,exercise,1,37,3,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.2-q3-iii,ta,exercise,1,37,3,"order, signs and products",1,blocked,Reasoning and translation review open,
+12,1,g12-ch1-ex1.2-q1-i,ta,exercise,1,37,2,"order, signs and products",1,compliant,Entry 2 gives rank at least one. The only order-two determinant vanishes.,
+12,1,g12-ch1-ex1.2-q1-ii,ta,exercise,1,37,2,"order, signs and products",1,compliant,First two rows give minor −5. Two columns bound rank above by two.,
+12,1,g12-ch1-ex1.2-q1-iii,ta,exercise,1,37,2,"order, signs and products",1,compliant,First and fourth columns give minor 1. Two rows bound rank by two.,
+12,1,g12-ch1-ex1.2-q1-iv,ta,exercise,1,37,2,"order, signs and products",1,repaired,"First-row cofactors 2, −28, −18 give determinant 4 and full rank.",
+12,1,g12-ch1-ex1.2-q1-v,ta,exercise,1,37,2,"order, signs and products",1,repaired,"Columns 1, 2 and 4 yield the positive expansion 8(3−2). Three rows bound the rank.",
+12,1,g12-ch1-ex1.2-q2-i,ta,exercise,1,37,3,"order, signs and products",1,compliant,After the first pivot the last row is twice the second. Two pivots remain.,
+12,1,g12-ch1-ex1.2-q2-ii,ta,exercise,1,37,3,"order, signs and products",1,compliant,Elimination gives three pivots and one zero row in the four-row matrix.,
+12,1,g12-ch1-ex1.2-q2-iii,ta,exercise,1,37,3,"order, signs and products",1,compliant,Division by 3 and subsequent elimination preserve three independent rows.,
+12,1,g12-ch1-ex1.2-q3-i,ta,exercise,1,37,3,"order, signs and products",1,compliant,"Gauss–Jordan reduction on both blocks gives inverse rows (−2,1) and (−5,2).",
+12,1,g12-ch1-ex1.2-q3-ii,ta,exercise,1,37,3,"order, signs and products",1,compliant,"Carried the operations through the appended identity. Inverse first column (−2,−3,−2).",
+12,1,g12-ch1-ex1.2-q3-iii,ta,exercise,1,37,3,"order, signs and products",1,compliant,"Both augmented blocks reduced together. Inverse first row (−40,16,9).",
 12,1,g12-ch1-ex1.3-q1-i,ta,exercise,1,44,3,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
 12,1,g12-ch1-ex1.3-q1-ii,ta,exercise,1,44,3,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
 12,1,g12-ch1-ex1.3-q1-iii,ta,exercise,1,44,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
@@ -4530,34 +4530,34 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.3-q3,ta,exercise,1,44,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
 12,1,g12-ch1-ex1.3-q4,ta,exercise,1,44,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,prompt-numbers|work-numbers
 12,1,g12-ch1-ex1.3-q5,ta,exercise,1,44,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,prompt-numbers|work-numbers
-12,1,g12-ch1-ex1.4-q1-i,ta,exercise,1,47,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.4-q1-ii,ta,exercise,1,47,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.4-q1-iii,ta,exercise,1,47,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.4-q1-iv,ta,exercise,1,47,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.4-q2,ta,exercise,1,47,4,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers
-12,1,g12-ch1-ex1.4-q3,ta,exercise,1,47,4,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.4-q4,ta,exercise,1,47,4,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.4-q5,ta,exercise,1,47,5,angle range and denominators,1,blocked,Reasoning and translation review open,prompt-numbers
-12,1,g12-ch1-ex1.5-q1-i,ta,exercise,1,49,4,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.5-q1-ii,ta,exercise,1,49,4,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.5-q2,ta,exercise,1,49,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.5-q3,ta,exercise,1,49,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.5-q4,ta,exercise,1,49,5,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.6-q1-i,ta,exercise,1,55,4,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.6-q1-ii,ta,exercise,1,55,4,equivalence and substitution,1,blocked,Reasoning and translation review open,final-numbers
-12,1,g12-ch1-ex1.6-q1-iii,ta,exercise,1,55,3,equivalence and substitution,1,blocked,Reasoning and translation review open,final-numbers
-12,1,g12-ch1-ex1.6-q1-iv,ta,exercise,1,55,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.6-q2-i,ta,exercise,1,55,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers
-12,1,g12-ch1-ex1.6-q2-ii,ta,exercise,1,55,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.6-q2-iii,ta,exercise,1,55,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.6-q3-i,ta,exercise,1,55,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.6-q3-ii,ta,exercise,1,55,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.6-q3-iii,ta,exercise,1,55,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.7-q1-i,ta,exercise,1,61,3,equivalence and substitution,1,blocked,Reasoning and translation review open,final-numbers
-12,1,g12-ch1-ex1.7-q1-ii,ta,exercise,1,61,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.7-q2-i,ta,exercise,1,61,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.7-q2-ii,ta,exercise,1,61,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.7-q3,ta,exercise,1,61,4,equivalence and substitution,1,blocked,Reasoning and translation review open,
+12,1,g12-ch1-ex1.4-q1-i,ta,exercise,1,47,3,equivalence and substitution,1,compliant,Moving constants yields −16 and 7. Divide −34 and 51 by 17.,
+12,1,g12-ch1-ex1.4-q1-ii,ta,exercise,1,47,3,equivalence and substitution,1,compliant,With x nonzero the reciprocal is 10/5. Recover x=1/2 and y=3.,
+12,1,g12-ch1-ex1.4-q1-iii,ta,exercise,1,47,5,equivalence and substitution,1,repaired,"Signed minors for all four determinants yield −22, −44, −66 and −88.",
+12,1,g12-ch1-ex1.4-q1-iv,ta,exercise,1,47,5,equivalence and substitution,1,repaired,"Signed expansions give −15, −15, −5 and −5. Inverting the three nonzero ratios gives (1,3,3).",
+12,1,g12-ch1-ex1.4-q2,ta,exercise,1,47,4,equivalence and substitution,1,compliant,84 correct plus 16 wrong totals 100. Deducting a quarter per error gives 80.,work-numbers
+12,1,g12-ch1-ex1.4-q3,ta,exercise,1,47,4,equivalence and substitution,1,compliant,6 L at 50% and 4 L at 25% supply 4 L acid in 10 L.,
+12,1,g12-ch1-ex1.4-q4,ta,exercise,1,47,4,angle range and denominators,1,compliant,Rates add for filling and subtract for draining. Reciprocals yield 15 and 30 minutes.,
+12,1,g12-ch1-ex1.4-q5,ta,exercise,1,47,5,angle range and denominators,1,repaired,Expand the price determinants before division by 20. The bill is ₹330 with ₹20 left.,prompt-numbers
+12,1,g12-ch1-ex1.5-q1-i,ta,exercise,1,49,4,equivalence and substitution,1,compliant,"Swap rows to start with pivot one. Back substitution gives (−1,4,4).",
+12,1,g12-ch1-ex1.5-q1-ii,ta,exercise,1,49,4,equivalence and substitution,1,compliant,"Using the last row first yields pivot −1. The solution (3,1,2) gives 22,27,2.",
+12,1,g12-ch1-ex1.5-q2,ta,exercise,1,49,4,"givens, intermediate work and conclusion",1,compliant,"Remainder arguments −3,5,1 lead to coefficients (2,1,6).",
+12,1,g12-ch1-ex1.5-q3,ta,exercise,1,49,4,"givens, intermediate work and conclusion",1,compliant,"Percent rates are scaled by 100. The investments total ₹65,000 with ₹4,800 interest and ₹600 difference.",
+12,1,g12-ch1-ex1.5-q4,ta,exercise,1,49,5,"givens, intermediate work and conclusion",1,compliant,Three point substitutions give x²+3x−10. At x=7 the value is 60.,
+12,1,g12-ch1-ex1.6-q1-i,ta,exercise,1,55,4,equivalence and substitution,1,compliant,Final pivot −7 gives z=1 and back substitution gives y=x=1.,
+12,1,g12-ch1-ex1.6-q1-ii,ta,exercise,1,55,4,equivalence and substitution,1,compliant,Two independent equations leave z free. Substituting z=t gives the displayed affine family.,final-numbers
+12,1,g12-ch1-ex1.6-q1-iii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"The last row gives 0=−2, equivalent after normalization to the reported 0=1.",final-numbers
+12,1,g12-ch1-ex1.6-q1-iv,ta,exercise,1,55,3,equivalence and substitution,1,compliant,Dependent rows are three and two times the first. Set y=s and z=t.,
+12,1,g12-ch1-ex1.6-q2-i,ta,exercise,1,55,3,equivalence and substitution,1,repaired,Factor the determinant. At k=1 identical left sides give incompatible constants.,work-numbers
+12,1,g12-ch1-ex1.6-q2-ii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,Full rank holds outside the two roots 1 and −2 of the factored cubic.,
+12,1,g12-ch1-ex1.6-q2-iii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,At k=−2 the third augmented row is minus the sum of the others. Minor −6 proves rank two.,
+12,1,g12-ch1-ex1.6-q3-i,ta,exercise,1,55,3,equivalence and substitution,1,compliant,Subtract row one from row three. At λ=5 and μ unequal to 9 the ranks differ.,
+12,1,g12-ch1-ex1.6-q3-ii,ta,exercise,1,55,3,equivalence and substitution,1,compliant,Leading minor −15 and final pivot λ−5 give full rank for λ unequal to 5.,
+12,1,g12-ch1-ex1.6-q3-iii,ta,exercise,1,55,3,equivalence and substitution,1,compliant,When λ=5 and μ=9 the repeated row leaves rank two and one free variable.,
+12,1,g12-ch1-ex1.7-q1-i,ta,exercise,1,61,3,equivalence and substitution,1,repaired,Row three equals three times row one minus row two. Eliminate y to get x=−t and recover y=−2t.,final-numbers
+12,1,g12-ch1-ex1.7-q1-ii,ta,exercise,1,61,3,equivalence and substitution,1,repaired,"First-row minors −1,9,4 give determinant −33 and only the zero solution.",
+12,1,g12-ch1-ex1.7-q2-i,ta,exercise,1,61,2,equivalence and substitution,1,repaired,Signed expansion gives λ−8. Nonzero determinant forces the unique zero solution.,
+12,1,g12-ch1-ex1.7-q2-ii,ta,exercise,1,61,3,equivalence and substitution,1,repaired,"At λ=8 the minor −1 gives rank two and (1,−4,1) solves every equation.",
+12,1,g12-ch1-ex1.7-q3,ta,exercise,1,61,4,equivalence and substitution,1,compliant,"Carbon, hydrogen and oxygen equations reduce to the primitive integer ratio 2,7,6,4.",
 12,1,g12-ch1-ex1.8-q1,ta,mcq,1,61,1,"order, signs and products",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|work-numbers
 12,1,g12-ch1-ex1.8-q10,ta,mcq,1,62,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q11,ta,mcq,1,62,1,"givens, intermediate work and conclusion",1,repaired,Intermediate matrix derivation,
