@@ -408,7 +408,15 @@ main[data-route^="practice/"] {
 .infinity-spatial-inputs .infinity-parameter input, .infinity-spatial-camera input { min-height: 44px; }
 .infinity-spatial-values { padding: .55rem .65rem; border-inline-start: 3px solid #5b368d; background: #f5f2fc; }
 .infinity-spatial-details > summary { min-height: 44px; align-content: center; font-weight: 650; }
-.infinity-revision > summary { min-height: 44px; align-content: center; font-weight: 700; }
+/* Keep the toggle above invisible KaTeX spacing boxes from the open answer. */
+.infinity-revision { isolation: isolate; }
+.infinity-revision > summary {
+  position: relative;
+  z-index: 1;
+  min-height: 44px;
+  align-content: center;
+  font-weight: 700;
+}
 .infinity-revision-method { display: grid; gap: .2rem; }
 .infinity-revision-method dt { font-weight: 700; }
 .infinity-revision-method dd { margin: 0 0 .35rem; }
