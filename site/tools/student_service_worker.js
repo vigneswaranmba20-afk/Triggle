@@ -132,7 +132,11 @@ async function carryForward(current) {
       // Migrate visited revision resources to the current release. The
       // canonical document is fetched directly, not via a followed redirect.
       const plain = address.origin + address.pathname;
-      if (plain === revisionEntry || plain === revisionLegacy) supporting.add(revisionEntry);
+      if (plain === revisionEntry || plain === revisionLegacy) {
+        supporting.add(revisionEntry);
+        // An upgraded notebook needs scripts the old document never visited.
+        for (const asset of revisionAssets) if (asset.endsWith('.js')) supporting.add(asset);
+      }
       else if (revisionAssets.has(plain)) supporting.add(plain);
       // Refresh visited public exam resources from the new release.
       if (address.href === examRoot || isExamPack(address) ||

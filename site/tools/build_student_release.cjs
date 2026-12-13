@@ -581,7 +581,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
     .map(examRevision).join('');
   const revisionAssets=fs.readdirSync(path.join(source,'revision')).sort().map(name=>'./revision/'+name);
   // Revision pages link the original stylesheet, not the hashed reader bundle.
-  revisionAssets.push('./assets/socrates-study.css');
+  revisionAssets.push('./assets/socrates-study.css', './assets/ver-glyph.js');
   const revisionStamp=revisionAssets.map(file=>digest(fs.readFileSync(path.join(source,file)))).join('');
   const stamp = digest(revisionStamp+versioned+assets.join('')+worker+examAssets+[...stylesAndIcons,...media].map(file=>digest(
     fs.readFileSync(path.join(source,file.split('?')[0])))).join(''));

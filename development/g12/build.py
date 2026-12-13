@@ -110,10 +110,10 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
     if prism_fusion_review or socrates:
         revision = out / 'revision'
         shutil.copytree(HERE / 'revision', revision, dirs_exist_ok=True)
-        for name in ['revision.css', 'index.html', 'revision.js', 'explore.mjs', 'flow.js']:
+        for name in ['revision.css', 'index.html', 'revision.js', 'notebook.js', 'explore.mjs', 'flow.js']:
             source = site / 'revision' / name
             text = source.read_text(encoding='utf-8').replace('../assets/vendor/katex/', '../vendor/katex/').replace('../assets/vendor/noto-sans-tamil/', '../')
-            text = text.replace('../assets/socrates-study.css', '../socrates-study.css').replace('../icons/icon-192-v2.png', '../icon-192.png')
+            text = text.replace('../assets/ver-glyph.js', '../ver-glyph.js').replace('../assets/socrates-study.css', '../socrates-study.css').replace('../icons/icon-192-v2.png', '../icon-192.png')
             (revision / name).write_text(text, encoding='utf-8')
         for name in ['socrates-study.css', 'socrates-study.js']:
             shutil.copyfile(assets / name, out / name)
