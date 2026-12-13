@@ -1,4 +1,4 @@
-// Open checks from the chapter review. These identify review scope, not a
+// Questions from the initial review. These identify review scope, not a
 // claim that every listed fact is absent or that this is a full syllabus.
 const pages=require('./section-pages.json');
 const checks={
@@ -60,6 +60,6 @@ function audit(grade,chapter,topics){
      headingPdfPage:{en:page.en[i-1],ta:page.ta[i-1]},
      status:candidates.length?'source tag only':i===1?'introductory context mapped':'section linked by topic'});
  }
- return {sections,coverageGaps:[checks[grade][chapter-1],'Source headings do not certify every item. Complete bilingual verification remains open.']};
+ return {sections,reviewPrompt:checks[grade][chapter-1]};
 }
 module.exports=audit;

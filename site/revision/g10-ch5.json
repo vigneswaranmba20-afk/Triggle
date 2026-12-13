@@ -24,8 +24,24 @@
         "\\begin{aligned}AB&=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\\\M&=\\left(\\dfrac{x_1+x_2}{2},\\;\\dfrac{y_1+y_2}{2}\\right)\\\\G&=\\left(\\dfrac{x_1+x_2+x_3}{3},\\;\\dfrac{y_1+y_2+y_3}{3}\\right)\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "ratio",
+          "type": "formula",
+          "title": {
+            "en": "Internal section",
+            "ta": "உட்புறப் பிரிவு"
+          },
+          "tex": "P=\\left(\\frac{nx_1+mx_2}{m+n},\\frac{ny_1+my_2}{m+n}\\right)",
+          "text": {
+            "en": "For AP to PB equal to m to n, both positive, weight B by m. Equal weights give the midpoint.",
+            "ta": "AP மற்றும் PB இன் விகிதம் m க்கு n எனில் இரண்டும் மிகை. B இன் ஆயங்களுக்கு m ஐ எடையாக இடுக. சம எடைகள் நடுப்புள்ளியைத் தரும்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 6,
         "stem": {
@@ -68,7 +84,7 @@
         "\\begin{aligned}\\text{Area}&=\\dfrac{1}{2}\\big|x_1(y_2-y_3)+x_2(y_3-y_1)\\\\&\\qquad+x_3(y_1-y_2)\\big|\\\\&=\\dfrac{1}{2}\\big|(x_1y_2+x_2y_3+x_3y_1)\\\\&\\qquad-(x_2y_1+x_3y_2+x_1y_3)\\big|\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 12,
@@ -114,8 +130,11 @@
       "rules": [
         "\\begin{aligned}&\\operatorname{Area}(\\triangle ABC)=0\\\\&\\iff x_1y_2+x_2y_3+x_3y_1\\\\&\\qquad=x_2y_1+x_3y_2+x_1y_3\\end{aligned}"
       ],
-      "conditions": null,
-      "verification": "review-pending",
+      "conditions": {
+        "en": "The determinant also vanishes for coincident inputs. Two distinct points are needed to specify a unique line. Vertical lines need no slope calculation.",
+        "ta": "புள்ளிகள் ஒன்றினாலும் அணிக்கோவை பூச்சியம். ஒரே கோட்டை நிர்ணயிக்க இரு வெவ்வேறு புள்ளிகள் தேவை. செங்குத்துக் கோட்டிற்குச் சாய்வைக் கணக்கிட வேண்டியதில்லை."
+      },
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 7,
@@ -162,7 +181,7 @@
         "en": "List consecutive vertices around a simple quadrilateral. Take the absolute value only after summing.",
         "ta": "தன்னைத்தானே வெட்டாத நாற்கரத்தின் உச்சிகளைச் சுற்று வரிசையில் எழுதுக. கூட்டிய பின்பே தனிமதிப்பு காண்க."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 10,
@@ -212,7 +231,7 @@
         "en": "For a vertical line the slope is undefined. Two identical points do not determine a line.",
         "ta": "செங்குத்துக் கோட்டின் சாய்வு வரையறுக்கப்படவில்லை. ஒரே புள்ளியை இருமுறை எடுத்தால் கோட்டைத் தீர்மானிக்க இயலாது."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": -2,
@@ -263,7 +282,7 @@
         "en": "Slope products apply to finite slopes only. A horizontal and a vertical line are perpendicular.",
         "ta": "வரையறுக்கப்பட்ட சாய்வுகளுக்கு மட்டுமே பெருக்கல் விதி பொருந்தும். கிடைக்கோடும் செங்குத்துக் கோடும் ஒன்றுக்கொன்று செங்குத்து."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": -2,
@@ -310,7 +329,7 @@
         "\\begin{aligned}\\parallel X\\text{-axis: }&y=b\\;(X\\text{-axis: }y=0)\\\\\\parallel Y\\text{-axis: }&x=c\\;(Y\\text{-axis: }x=0)\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": -3,
@@ -357,7 +376,7 @@
         "\\begin{aligned}y&=mx+c\\\\(\\text{slope }m,&\\;y\\text{-intercept }(0,c))\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 7,
@@ -407,7 +426,7 @@
         "en": "For distinct points use x = x₁ on a vertical line and y = y₁ on a horizontal line. The ratio form needs both coordinate differences to be nonzero.",
         "ta": "வெவ்வேறு இரு புள்ளிகளுக்குச் செங்குத்துக் கோடு எனில் x = x₁, கிடைமட்டக் கோடு எனில் y = y₁. விகித வடிவில் இரு ஆய வேறுபாடுகளும் பூச்சியமற்றவையாக இருக்க வேண்டும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -469,7 +488,7 @@
         "en": "Both intercepts must be finite and nonzero.",
         "ta": "இரு வெட்டுத்துண்டுகளும் முடிவுறு பூச்சியமற்ற மதிப்புகளாக இருக்க வேண்டும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 3,
@@ -514,8 +533,24 @@
         "b=0,\\ a\\ne0:\\quad x=-\\frac ca"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "exception",
+          "type": "rule",
+          "title": {
+            "en": "Intercept exceptions",
+            "ta": "வெட்டுத்துண்டின் சிறப்பு நிலைகள்"
+          },
+          "tex": "x_0=-\\dfrac{c}{a}\\ (a\\ne0),\\qquad y_0=-\\dfrac{c}{b}\\ (b\\ne0)",
+          "text": {
+            "en": "The coefficients a,b cannot both vanish for a line. A parallel equation using the same coefficients and constant gives the same line. A line through the origin cannot use two nonzero intercepts.",
+            "ta": "கோட்டிற்கு a,b இரண்டும் ஒரே நேரத்தில் பூச்சியமாகாது. இணைக்கோட்டுச் சமன்பாட்டில் கெழுக்களும் மாறிலியும் மாறாவிடில் அதே கோடு கிடைக்கும். ஆதிவழிக் கோட்டிற்கு இரு பூச்சியமற்ற வெட்டுத்துண்டுகளைப் பயன்படுத்த இயலாது."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 4,
         "stem": {
@@ -563,7 +598,7 @@
         "\\begin{aligned}\\parallel\\;\\text{to }ax+by+c=0:&\\;ax+by+k=0\\\\\\perp\\;\\text{to }ax+by+c=0:&\\;bx-ay+k=0\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": -5,

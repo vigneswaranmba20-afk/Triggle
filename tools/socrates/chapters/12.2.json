@@ -1,0 +1,559 @@
+{
+  "evidence": {
+    "complex-lab-0-r1": {
+      "pages": {
+        "en": [
+          61,
+          62
+        ],
+        "ta": [
+          67,
+          68
+        ]
+      },
+      "basis": "text",
+      "argument": "Start with the defining square of i and multiply by i twice for the next powers."
+    },
+    "g12-ch2-non-real-quadratics-r1": {
+      "pages": {
+        "en": [
+          60,
+          61
+        ],
+        "ta": [
+          66,
+          67
+        ]
+      },
+      "basis": "application",
+      "argument": "Add b²/4 to both sides after moving the constant to complete a perfect square."
+    },
+    "complex-lab-1-r1": {
+      "pages": {
+        "en": [
+          63
+        ],
+        "ta": [
+          69
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared rectangular form with real coefficients. Equality of complex numbers fixes both coordinates because the real and imaginary units are independent over the reals."
+    },
+    "complex-lab-1-r2": {
+      "pages": {
+        "en": [
+          64
+        ],
+        "ta": [
+          70
+        ]
+      },
+      "basis": "text",
+      "argument": "Combine corresponding real and imaginary parts. For subtraction the minus sign affects both components."
+    },
+    "complex-lab-2-r1": {
+      "pages": {
+        "en": [
+          64,
+          65
+        ],
+        "ta": [
+          70,
+          71
+        ]
+      },
+      "basis": "text",
+      "argument": "Expand the four products and use i²=−1 on the last term."
+    },
+    "complex-lab-3-r1": {
+      "pages": {
+        "en": [
+          68
+        ],
+        "ta": [
+          74
+        ]
+      },
+      "basis": "text",
+      "argument": "Conjugation fixes the real coordinate and changes the sign of the imaginary coordinate. Applying it twice gives the original number."
+    },
+    "complex-lab-3-r2": {
+      "pages": {
+        "en": [
+          69
+        ],
+        "ta": [
+          75
+        ]
+      },
+      "basis": "text",
+      "argument": "Conjugation changes the sign of the imaginary part. Multiplication cancels both mixed terms."
+    },
+    "complex-lab-3-r3": {
+      "pages": {
+        "en": [
+          68,
+          69
+        ],
+        "ta": [
+          74,
+          75
+        ]
+      },
+      "basis": "text",
+      "argument": "For z nonzero multiply by its conjugate in numerator and denominator. The denominator becomes the strictly positive squared modulus."
+    },
+    "complex-lab-4-r1": {
+      "pages": {
+        "en": [
+          74
+        ],
+        "ta": [
+          80
+        ]
+      },
+      "basis": "text",
+      "argument": "The modulus is the nonnegative Euclidean length of the coordinate vector. The right triangle formula also gives zero at the origin."
+    },
+    "complex-lab-4-r2": {
+      "pages": {
+        "en": [
+          74,
+          75
+        ],
+        "ta": [
+          80,
+          81
+        ]
+      },
+      "basis": "text",
+      "argument": "For the upper bound expand the squared modulus and bound the real cross term by the product of moduli. Apply that bound to z=(z+w)−w and interchange z and w for the lower bound."
+    },
+    "g12-ch2-square-roots-r1": {
+      "pages": {
+        "en": [
+          79
+        ],
+        "ta": [
+          85
+        ]
+      },
+      "basis": "text",
+      "argument": "Expand the square using i²=−1. Compare real parts."
+    },
+    "g12-ch2-square-roots-r2": {
+      "pages": {
+        "en": [
+          79
+        ],
+        "ta": [
+          85
+        ]
+      },
+      "basis": "text",
+      "argument": "The imaginary coefficient of the square is twice the product. The modulus of the square equals the squared modulus of the root."
+    },
+    "complex-lab-5-r1": {
+      "pages": {
+        "en": [
+          81
+        ],
+        "ta": [
+          87
+        ]
+      },
+      "basis": "text",
+      "argument": "Subtract real and imaginary coordinates separately and take the sum of their squared differences."
+    },
+    "complex-lab-5-r2": {
+      "pages": {
+        "en": [
+          81
+        ],
+        "ta": [
+          87
+        ]
+      },
+      "basis": "text",
+      "argument": "Subtracting a fixed complex centre translates it to zero. A fixed positive modulus of the difference gives exactly the circle."
+    },
+    "complex-lab-6-r1": {
+      "pages": {
+        "en": [
+          84
+        ],
+        "ta": [
+          90
+        ]
+      },
+      "basis": "text",
+      "argument": "The coordinates are the radius times cosine and sine. At the origin the angle is undetermined."
+    },
+    "complex-lab-6-r2": {
+      "pages": {
+        "en": [
+          84
+        ],
+        "ta": [
+          90
+        ]
+      },
+      "basis": "text",
+      "argument": "A single turn includes π and excludes −π. Both describe the same negative real ray."
+    },
+    "complex-lab-7-r1": {
+      "pages": {
+        "en": [
+          85
+        ],
+        "ta": [
+          91
+        ]
+      },
+      "basis": "text",
+      "argument": "The even and odd terms of the complex exponential series yield cosine and i times sine respectively for a real angle in radians."
+    },
+    "complex-lab-7-r2": {
+      "pages": {
+        "en": [
+          88
+        ],
+        "ta": [
+          94
+        ]
+      },
+      "basis": "text",
+      "argument": "Multiply the polar factors and use the sine and cosine addition identities. Arguments are defined for nonzero factors modulo a full turn."
+    },
+    "complex-lab-7-r3": {
+      "pages": {
+        "en": [
+          88
+        ],
+        "ta": [
+          94
+        ]
+      },
+      "basis": "text",
+      "argument": "For nonzero denominator multiply by the conjugate phase and divide the radii. The phase difference may require principal-value adjustment."
+    },
+    "g12-ch2-complex-rotation-r1": {
+      "pages": {
+        "en": [
+          81
+        ],
+        "ta": [
+          87
+        ]
+      },
+      "basis": "text",
+      "argument": "Multiplying both terms by i gives ix+i²y. Replacing i² by −1 gives real part −y."
+    },
+    "g12-ch2-complex-rotation-r2": {
+      "pages": {
+        "en": [
+          81,
+          88
+        ],
+        "ta": [
+          87,
+          94
+        ]
+      },
+      "basis": "application",
+      "argument": "The basis vectors map to (0,1) and (−1,0), respectively. This is a positive quarter turn."
+    },
+    "complex-lab-8-r1": {
+      "pages": {
+        "en": [
+          91
+        ],
+        "ta": [
+          97
+        ]
+      },
+      "basis": "text",
+      "argument": "Multiply moduli and add angles. Taking reciprocals extends the power rule to negative integers for nonzero bases."
+    },
+    "complex-lab-8-r2": {
+      "pages": {
+        "en": [
+          94,
+          95
+        ],
+        "ta": [
+          100,
+          101
+        ]
+      },
+      "basis": "text",
+      "argument": "Raising each root to the nth power restores the radius and the argument modulo a whole turn."
+    },
+    "complex-lab-8-r3": {
+      "pages": {
+        "en": [
+          94,
+          95
+        ],
+        "ta": [
+          100,
+          101
+        ]
+      },
+      "basis": "text",
+      "argument": "A second index gives the same root only when the difference is a multiple of n, for nonzero input."
+    },
+    "complex-lab-8-unity": {
+      "pages": {
+        "en": [
+          95
+        ],
+        "ta": [
+          101
+        ]
+      },
+      "basis": "text",
+      "argument": "Set the modulus to one and the argument to zero. The step is one nth of a full turn."
+    },
+    "complex-lab-1-equal": {
+      "pages": {
+        "en": [
+          63
+        ],
+        "ta": [
+          69
+        ]
+      },
+      "basis": "text",
+      "argument": "Equality of ordered pairs is componentwise."
+    },
+    "complex-lab-2-field": {
+      "pages": {
+        "en": [
+          66,
+          67,
+          68
+        ],
+        "ta": [
+          72,
+          73,
+          74
+        ]
+      },
+      "basis": "text",
+      "argument": "Expand into real components and use the real field laws. The inverse product reduces to one."
+    },
+    "complex-lab-3-laws": {
+      "pages": {
+        "en": [
+          69,
+          70
+        ],
+        "ta": [
+          75,
+          76
+        ]
+      },
+      "basis": "text",
+      "argument": "Replace i by −i and expand both sides."
+    },
+    "complex-lab-4-norm": {
+      "pages": {
+        "en": [
+          74,
+          75
+        ],
+        "ta": [
+          80,
+          81
+        ]
+      },
+      "basis": "text",
+      "argument": "Square lengths and use conjugation. The dot product reaches the product of lengths at angle zero."
+    },
+    "g12-ch2-square-roots-signs": {
+      "pages": {
+        "en": [
+          79,
+          80
+        ],
+        "ta": [
+          85,
+          86
+        ]
+      },
+      "basis": "text",
+      "argument": "Add and subtract the component equations and impose 2uv=b."
+    },
+    "complex-lab-5-bisect": {
+      "pages": {
+        "en": [
+          81,
+          82
+        ],
+        "ta": [
+          87,
+          88
+        ]
+      },
+      "basis": "application",
+      "argument": "Square the distances. Quadratic terms cancel, leaving a line normal to b−a through the midpoint."
+    },
+    "complex-lab-8-rational": {
+      "pages": {
+        "en": [
+          95
+        ],
+        "ta": [
+          101
+        ]
+      },
+      "basis": "text",
+      "argument": "Raising to q recovers the pth power. Coprimality makes residues distinct."
+    },
+    "complex-lab-8-sum": {
+      "pages": {
+        "en": [
+          96,
+          97
+        ],
+        "ta": [
+          102,
+          103
+        ]
+      },
+      "basis": "text",
+      "argument": "Multiply by 1−ω and telescope. For n=1 the sum would be one."
+    }
+  },
+  "add": {
+    "complex-lab-1": [
+      {
+        "id": "equal",
+        "type": "definition",
+        "title": {
+          "en": "Equal complex numbers",
+          "ta": "சமமான கலப்பெண்கள்"
+        },
+        "tex": "x+iy=u+iv\\iff x=u,\\ y=v",
+        "text": {
+          "en": "Compare real coordinates separately. The number is real if y vanishes and lies on the imaginary axis if x vanishes. Zero lies on both axes.",
+          "ta": "மெய்யெண் ஆயங்களைத் தனித்தனியாக ஒப்பிடுக. y பூச்சியமானால் மெய்யெண். x பூச்சியமானால் கற்பனை அச்சில் அமையும். பூச்சியம் இரு அச்சுகளிலும் உள்ளது."
+        }
+      }
+    ],
+    "complex-lab-2": [
+      {
+        "id": "field",
+        "type": "rule",
+        "title": {
+          "en": "Identities and inverses",
+          "ta": "சமனி மற்றும் நேர்மாறு உறுப்புகள்"
+        },
+        "tex": "\\begin{aligned}z+0&=z,\\quad 1z=z\\\\z^{-1}&=\\dfrac{\\bar z}{\\lvert z\\rvert^2}\\quad(z\\ne0)\\end{aligned}",
+        "text": {
+          "en": "Addition and multiplication commute and associate. Multiplication distributes over addition. The additive inverse is −z even at zero.",
+          "ta": "கூட்டல், பெருக்கலுக்கு பரிமாற்று மற்றும் சேர்ப்புப் பண்புகள் உண்டு. கூட்டலின் மீது பெருக்கல் பங்கிடும். பூச்சியம் உட்பட ஒவ்வொரு z க்கும் கூட்டல் நேர்மாறு −z."
+        }
+      }
+    ],
+    "complex-lab-3": [
+      {
+        "id": "laws",
+        "type": "rule",
+        "title": {
+          "en": "Reflection and components",
+          "ta": "எதிரொளிப்பும் பகுதிகளும்"
+        },
+        "tex": "\\begin{aligned}\\overline{\\bar z}&=z,\\quad\\overline{zw}=\\bar z\\bar w\\\\\\overline{z\\pm w}&=\\bar z\\pm\\bar w\\\\2\\Re z&=z+\\bar z\\\\2i\\Im z&=z-\\bar z\\end{aligned}",
+        "text": {
+          "en": "Reflection across the real axis changes the sign of the imaginary coordinate. Conjugation also respects division by a nonzero number.",
+          "ta": "மெய் அச்சைப் பொறுத்த எதிரொளிப்பில் கற்பனைப் பகுதியின் குறி மாறும். பூச்சியமற்ற எண்ணால் வகுக்கும்போதும் இணை காணும் விதி பொருந்தும்."
+        }
+      }
+    ],
+    "complex-lab-4": [
+      {
+        "id": "norm",
+        "type": "rule",
+        "title": {
+          "en": "Length laws",
+          "ta": "மட்டின் பண்புகள்"
+        },
+        "tex": "\\begin{aligned}\\lvert zw\\rvert&=\\lvert z\\rvert\\lvert w\\rvert\\\\\\lvert \\dfrac{z}{w}\\rvert&=\\dfrac{\\lvert z\\rvert}{\\lvert w\\rvert}\\quad(w\\ne0)\\\\\\lvert\\bar z\\rvert&=\\lvert z\\rvert\\ge\\lvert\\Re z\\rvert,\\lvert\\Im z\\rvert\\end{aligned}",
+        "text": {
+          "en": "Only zero has zero modulus. The upper triangle bound is attained when the nonzero vectors point the same way or one is zero.",
+          "ta": "பூச்சியத்தின் மட்டு மட்டுமே பூச்சியம். இரு பூச்சியமற்ற வெக்டர்களும் ஒரே திசையில் இருந்தாலோ ஒன்று பூச்சியமானாலோ கூட்டலுக்கான மேல் வரம்பில் சமம் கிடைக்கும்."
+        }
+      }
+    ],
+    "g12-ch2-square-roots": [
+      {
+        "id": "signs",
+        "type": "formula",
+        "title": {
+          "en": "Choosing the signs",
+          "ta": "குறிகளைத் தேர்ந்தெடுத்தல்"
+        },
+        "tex": "u^2=\\dfrac{r+a}{2},\\quad v^2=\\dfrac{r-a}{2}",
+        "text": {
+          "en": "For r the modulus, take like signs when b is positive and unlike signs when negative. On the real axis one component vanishes. Zero has only one square root.",
+          "ta": "r என்பது மட்டு. b மிகையெனில் ஒரே குறிகளையும் குறையெனில் எதிர்க்குறிகளையும் எடுக்கவும். மெய் அச்சில் ஒரு பகுதி பூச்சியம். பூச்சியத்திற்கு ஒரே வர்க்கமூலம் உண்டு."
+        }
+      }
+    ],
+    "complex-lab-5": [
+      {
+        "id": "bisect",
+        "type": "rule",
+        "title": {
+          "en": "Equidistant points",
+          "ta": "சமதொலைவிலுள்ள புள்ளிகள்"
+        },
+        "tex": "\\lvert z-a\\rvert=\\lvert z-b\\rvert",
+        "text": {
+          "en": "For distinct points a and b this is the perpendicular bisector. If they coincide every point qualifies.",
+          "ta": "வெவ்வேறு a, b புள்ளிகளை இணைக்கும் கோட்டுத்துண்டின் செங்குத்து இருசமவெட்டி கிடைக்கும். இரண்டும் ஒன்றெனில் எல்லாப் புள்ளிகளும் அமையும்."
+        }
+      }
+    ],
+    "complex-lab-8": [
+      {
+        "id": "rational",
+        "type": "theorem",
+        "title": {
+          "en": "Rational powers",
+          "ta": "விகிதமுறு அடுக்குகள்"
+        },
+        "tex": "\\operatorname{cis}\\!\\left(\\tfrac pq(\\theta+2k\\pi)\\right)",
+        "text": {
+          "en": "For a unit complex number and reduced «\\dfrac{p}{q}» with q positive, use k from zero to q−1 for all values. A single angle gives only one branch.",
+          "ta": "மட்டு ஒன்று எனில் சுருக்கிய «\\dfrac{p}{q}» இல் q மிகையாக இருக்கட்டும். எல்லா மதிப்புகளுக்கும் k ஐ 0 முதல் q−1 வரை எடுக்கவும். ஒரே கோணம் ஒரு மதிப்பை மட்டுமே தரும்."
+        }
+      },
+      {
+        "id": "sum",
+        "type": "rule",
+        "title": {
+          "en": "Sum of roots of unity",
+          "ta": "ஒன்றின் படிமூலங்களின் கூடுதல்"
+        },
+        "tex": "1+\\omega+\\cdots+\\omega^{n-1}=0",
+        "text": {
+          "en": "Take n greater than one and ω with angle «\\dfrac{2\\pi}{n}» and modulus one. Their points are equally spaced on the unit circle.",
+          "ta": "n ஒன்றைவிடப் பெரியதாக இருக்கட்டும். ω இன் வீச்சு «\\dfrac{2\\pi}{n}», மட்டு ஒன்று. படிமூலங்கள் அலகு வட்டத்தில் சம இடைவெளியில் அமையும்."
+        }
+      }
+    ]
+  },
+  "notes": {},
+  "numbered": {
+    "d2": "complex-lab-1-equal",
+    "d1": "complex-lab-1-r1",
+    "d3": "complex-lab-3-r1",
+    "d4": "complex-lab-4-r1",
+    "d5": "complex-lab-5-r2",
+    "d6": "complex-lab-6-r1"
+  }
+}

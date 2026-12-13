@@ -25,8 +25,66 @@
         "y(0)=c\\implies C=c"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "equation",
+          "type": "definition",
+          "title": {
+            "en": "Ordinary and partial differential equations",
+            "ta": "சாதாரண மற்றும் பகுதி வகைக்கெழுச் சமன்பாடுகள்"
+          },
+          "tex": "",
+          "text": {
+            "en": "A differential equation relates an unknown function and its derivatives. Ordinary derivatives in one independent variable give an ODE. Partial derivatives of a function of several variables give a PDE.",
+            "ta": "தெரியாத சார்பையும் அதன் வகைக்கெழுக்களையும் தொடர்புபடுத்துவது வகைக்கெழுச் சமன்பாடு. ஒரு சாரா மாறியில் சாதாரண வகைக்கெழுக்கள் இருந்தால் சாதாரணச் சமன்பாடு. பல மாறிச் சார்பில் பகுதி வகைக்கெழுக்கள் இருந்தால் பகுதி வகைக்கெழுச் சமன்பாடு."
+          },
+          "supplement": true
+        },
+        {
+          "id": "degree",
+          "type": "definition",
+          "title": {
+            "en": "Order and degree",
+            "ta": "வரிசையும் படியும்"
+          },
+          "tex": "(y'')^3+(y')^5=x",
+          "text": {
+            "en": "Order is the highest derivative order, here two. For polynomial dependence on derivatives the power of that highest derivative gives degree, here three. A term sin(y′) can make degree undefined.",
+            "ta": "மிக உயர்ந்த வகைக்கெழுவின் வரிசை இங்கு இரண்டு. வகைக்கெழுக்களில் பல்லுறுப்புக்கோவையாக இருந்தால் உயர்ந்த வரிசை வகைக்கெழுவின் அடுக்கு படி ஆகும். இங்கு மூன்று. sin(y′) போன்ற உறுப்பால் படி வரையறுக்க இயலாமல் போகலாம்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "linear",
+          "type": "definition",
+          "title": {
+            "en": "Linear, nonlinear and homogeneous",
+            "ta": "நேரியல், நேரியலற்ற மற்றும் ஒருபடித்தான சமன்பாடுகள்"
+          },
+          "tex": "\\sum_{j=0}^n a_j(x)y^{(j)}=g(x)",
+          "text": {
+            "en": "Linear terms have coefficients independent of y and its derivatives. The linear equation is homogeneous if g vanishes identically. A product yy′ makes an equation nonlinear.",
+            "ta": "நேரியல் சமன்பாட்டில் கெழுக்கள் y மற்றும் அதன் வகைக்கெழுக்களைச் சாராது. g எங்கும் பூச்சியமெனில் நேரியல் சமன்பாடு ஒருபடித்தானது. yy′ என்ற பெருக்கல் நேரியலற்றது."
+          },
+          "supplement": true
+        },
+        {
+          "id": "formation",
+          "type": "rule",
+          "title": {
+            "en": "Form and verify a solution",
+            "ta": "சமன்பாடு அமைத்தலும் தீர்வைச் சரிபார்த்தலும்"
+          },
+          "tex": "y=Ax+B\\Rightarrow y''=0",
+          "text": {
+            "en": "Differentiate and eliminate independent arbitrary constants to form the equation. A solution has the required derivatives and satisfies it throughout an interval. Check the original conditions too.",
+            "ta": "வகையிட்டு சார்பற்ற தன்னிச்சை மாறிலிகளை நீக்கிச் சமன்பாட்டை அமைக்கவும். தீர்வுக்குத் தேவையான வகைக்கெழுக்கள் இருந்து இடைவெளி முழுவதும் சமன்பாட்டை நிறைவு செய்ய வேண்டும். தொடக்க நிபந்தனைகளையும் சோதிக்கவும்."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g12-ch10-differential-equation-families-r1",
         "g12-ch10-differential-equation-families-r2"
@@ -58,7 +116,7 @@
         "en": "Keep equilibrium solutions before dividing. Use continuous coefficients on the chosen interval and positive volume in a mixing model.",
         "ta": "வகுக்கும் முன் சமநிலைத் தீர்வுகளைக் குறிக்கவும். தேர்ந்த இடைவெளியில் தொடர்ச்சியான கெழுக்களையும் கலவை மாதிரியில் மிகை கனஅளவையும் கொள்க."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -73,6 +131,62 @@
             "en": "Work where x is nonzero. Check constant v solutions before dividing by the difference.",
             "ta": "x பூச்சியம் இல்லாத இடைவெளியைப் பயன்படுத்துக. வித்தியாசத்தால் வகுக்கும் முன் v மாறிலியாக உள்ள தீர்வுகளைச் சரிபார்க்கவும்."
           }
+        },
+        {
+          "id": "substitution",
+          "type": "rule",
+          "title": {
+            "en": "Linear substitution",
+            "ta": "நேரியல் பிரதியீடு"
+          },
+          "tex": "y'=F(ax+by+c)\\Rightarrow u'=a+bF(u)",
+          "text": {
+            "en": "Set u = ax+by+c with b nonzero. Separate only after checking constant solutions of the transformed equation. Then solve for y.",
+            "ta": "b பூச்சியமல்ல எனில் u = ax+by+c என்க. மாற்றிய சமன்பாட்டின் மாறிலித் தீர்வுகளைச் சோதித்த பிறகே பிரிக்கவும். பின்னர் y ஐக் காண்க."
+          },
+          "supplement": true
+        },
+        {
+          "id": "scale",
+          "type": "definition",
+          "title": {
+            "en": "Homogeneity under scaling",
+            "ta": "அளவு மாற்றத்தில் சமபடித்தன்மை"
+          },
+          "tex": "H(tx,ty)=t^n H(x,y)",
+          "text": {
+            "en": "Use admissible scales. A quotient of equal-degree homogeneous functions with nonzero denominator has degree zero. This leads to a ratio substitution on x ≠ 0. Check straight lines with F(v) = v before division.",
+            "ta": "அனுமதிக்கப்பட்ட அளவுகளில் ஒரே படியுள்ள சமபடித்தான சார்புகளின் ஈவு பூச்சியப் படி உடையது. பகுதி பூச்சியமல்ல. x ≠ 0 எனில் விகிதத்தைப் பிரதியிடுக. வகுக்கும் முன் F(v) = v தரும் நேர்க்கோடுகளைச் சோதிக்கவும்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "growth",
+          "type": "formula",
+          "title": {
+            "en": "Growth and radioactive decay",
+            "ta": "வளர்ச்சியும் கதிரியக்கச் சிதைவும்"
+          },
+          "tex": "N'=kN,\\quad N=N_0e^{kt}",
+          "text": {
+            "en": "Assume constant proportional rate and positive initial amount. Positive k gives doubling time «\\dfrac{\\ln 2}{k}». Negative k gives half-life −«\\dfrac{\\ln 2}{k}». At zero rate the amount stays fixed.",
+            "ta": "விகித மாறிலி நிலையானது, தொடக்க அளவு மிகை. k மிகையெனில் இரட்டிப்பு நேரம் «\\dfrac{\\ln 2}{k}». குறையெனில் அரை ஆயுள் −«\\dfrac{\\ln 2}{k}». பூச்சிய வீதத்தில் அளவு மாறாது."
+          },
+          "supplement": true
+        },
+        {
+          "id": "reverse",
+          "type": "formula",
+          "title": {
+            "en": "When x depends on y",
+            "ta": "x சார்பு மாறியாக இருக்கும்போது"
+          },
+          "tex": "\\begin{aligned}\\dfrac{dx}{dy}+P(y)x&=Q(y)\\\\M&=e^{\\int P(y)\\,dy}\\\\Mx&=\\int M Q(y)\\,dy+C\\end{aligned}",
+          "text": {
+            "en": "Use an interval of continuous coefficients. If switching from «\\dfrac{dy}{dx}» to its reciprocal, first check that the derivative is nonzero and check any lost constant solutions.",
+            "ta": "கெழுக்கள் தொடரும் இடைவெளியைப் பயன்படுத்துக. «\\dfrac{dy}{dx}» இன் தலைகீழை எடுக்கும் முன் வகைக்கெழு பூச்சியமல்ல என்பதை உறுதி செய்து விடுபடும் மாறிலித் தீர்வுகளையும் சோதிக்கவும்."
+          },
+          "supplement": true
         }
       ],
       "entries": [

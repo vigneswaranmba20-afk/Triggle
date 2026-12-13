@@ -25,8 +25,38 @@
         "F(t)=P(X\\le t)=\\sum_{x\\le t}p(x)"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "variable",
+          "type": "definition",
+          "title": {
+            "en": "Random variable and discrete support",
+            "ta": "சமவாய்ப்பு மாறியும் தனிநிலை மதிப்புகளும்"
+          },
+          "tex": "X:\\Omega\\to\\mathbb R",
+          "text": {
+            "en": "Assign one number to each outcome. A discrete variable has finite or countably many possible values. Several outcomes may share a value, so add their probabilities.",
+            "ta": "ஒவ்வொரு விளைவுக்கும் ஓர் எண்ணை ஒதுக்குக. தனிநிலைச் சமவாய்ப்பு மாறிக்கு முடிவுறு அல்லது எண்ணத்தக்க மதிப்புகள் உண்டு. ஒரே மதிப்பைத் தரும் விளைவுகளின் நிகழ்தகவுகளைக் கூட்டுக."
+          },
+          "supplement": true
+        },
+        {
+          "id": "jump",
+          "type": "rule",
+          "title": {
+            "en": "Mass from a jump",
+            "ta": "குவிவுப் பரவலின் தாவலிலிருந்து நிறை"
+          },
+          "tex": "p(t)=F(t)-F(t^-)",
+          "text": {
+            "en": "Subtract the left limit. A distribution function is nondecreasing and right continuous with limiting values zero and one at the two infinities.",
+            "ta": "இடப்பக்க எல்லையைக் கழிக்கவும். குவிவுப் பரவல் சார்பு இறங்காது. வலப்புறத் தொடர்ச்சி உடையது. குறை மற்றும் மிகை முடிவிலிகளில் எல்லைகள் முறையே பூச்சியம், ஒன்று."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g12-ch11-random-variables-and-mass-r1",
         "g12-ch11-random-variables-and-mass-r2"
@@ -55,8 +85,24 @@
         "en": "Use a ≤ b for interval probabilities. The density equals the derivative of the cumulative distribution at continuity points of the density.",
         "ta": "இடைவெளி நிகழ்தகவுக்கு a ≤ b என்க. அடர்த்திச் சார்பு தொடர்ச்சியாக உள்ள புள்ளிகளில் பரவல் சார்பின் வகைக்கெழு அடர்த்திக்குச் சமம்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "continuous",
+          "type": "definition",
+          "title": {
+            "en": "Continuous variable with density",
+            "ta": "அடர்த்தியுள்ள தொடர்ச்சியான சமவாய்ப்பு மாறி"
+          },
+          "tex": "P(X=t)=0",
+          "text": {
+            "en": "With a density, probability is area over a set. Single points have no area. A density can exceed one, as for a uniform density of two on [0,½]. Recover it by differentiating the CDF where the density is continuous.",
+            "ta": "அடர்த்தி இருந்தால் நிகழ்தகவு பரப்பாகும். தனிப்புள்ளிக்குப் பரப்பில்லை. [0,½] இல் சீரான அடர்த்தி இரண்டு ஆகலாம். அடர்த்தி தொடரும் இடங்களில் குவிவுப் பரவல் சார்பை வகையிட்டு அதைப் பெறலாம்."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g12-ch11-density-and-cumulative-probability-r1",
         "g12-ch11-density-and-cumulative-probability-r2",
@@ -86,7 +132,7 @@
         "en": "Assume a finite second moment for variance. The sum is for a discrete variable.",
         "ta": "விலக்க வர்க்கச் சராசரிக்கு இரண்டாம் திருப்புத்திறன் முடிவுற வேண்டும். கூடுதல் தனிநிலை மாறிக்குரியது."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -101,6 +147,20 @@
             "en": "For a continuous random variable require a finite absolute first moment.",
             "ta": "தொடர்நிலைச் சமவாய்ப்பு மாறிக்கு அதன் தனிமதிப்பின் எதிர்பார்ப்பு முடிவுற வேண்டும்."
           }
+        },
+        {
+          "id": "transform",
+          "type": "theorem",
+          "title": {
+            "en": "Expectation of a function",
+            "ta": "சார்பின் கணித எதிர்பார்ப்பு"
+          },
+          "tex": "\\begin{aligned}E[g(X)]&=\\sum_x g(x)p(x)\\\\ E[aX+b]&=aE[X]+b\\\\\\sigma&=\\sqrt{E[(X-\\mu)^2]}\\end{aligned}",
+          "text": {
+            "en": "For a density replace the sum by the integral of g times the density. Require absolute integrability for finite expectation and a finite second moment for standard deviation.",
+            "ta": "அடர்த்தி இருப்பின் g மற்றும் அடர்த்தியின் பெருக்கலைத் தொகையிடுக. முடிவுறு எதிர்பார்ப்புக்குத் தனிமதிப்பின் எதிர்பார்ப்பும் திட்டவிலக்கத்துக்கு இரண்டாம் தருணமும் முடிவுற வேண்டும்."
+          },
+          "supplement": true
         }
       ],
       "entries": [
@@ -131,8 +191,38 @@
         "en": "Use n independent trials with the same success probability p, 0 ≤ p ≤ 1. Count k successes, 0 ≤ k ≤ n.",
         "ta": "வெற்றி நிகழ்தகவு p மாறாத n சார்பற்ற முயற்சிகள், 0 ≤ p ≤ 1. வெற்றிகளின் எண்ணிக்கை k, 0 ≤ k ≤ n."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "bernoulli",
+          "type": "definition",
+          "title": {
+            "en": "One point, two points and Bernoulli",
+            "ta": "ஒரு புள்ளி, இரு புள்ளி மற்றும் பெர்னோலி பரவல்கள்"
+          },
+          "tex": "P(B=1)=p,\\quad P(B=0)=1-p",
+          "text": {
+            "en": "One success indicator has mean p and variance p(1−p). For values a,b use a+(b−a)B. A fixed value has variance zero.",
+            "ta": "ஒரு வெற்றிக் குறிகாட்டியின் சராசரி p, பரவற்படி p(1−p). a,b மதிப்புகளுக்கு a+(b−a)B ஐப் பயன்படுத்துக. ஒரே நிலையான மதிப்பின் பரவற்படி பூச்சியம்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "count",
+          "type": "definition",
+          "title": {
+            "en": "Binomial count",
+            "ta": "ஈருறுப்பு வெற்றி எண்ணிக்கை"
+          },
+          "tex": "X=B_1+\\cdots+B_n",
+          "text": {
+            "en": "Count successes in a fixed number of independent trials with the same probability p. At p = 0 or 1 the count is fixed. Sampling without replacement generally changes the probabilities.",
+            "ta": "ஒரே வெற்றி நிகழ்தகவு p கொண்ட குறிப்பிட்ட எண்ணிக்கையான சார்பற்ற முயற்சிகளில் வெற்றிகளை எண்ணுக. p = 0 அல்லது 1 எனில் எண்ணிக்கை மாறாது. மீண்டும் வைக்காமல் எடுத்தால் பொதுவாக நிகழ்தகவுகள் மாறும்."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g12-ch11-bernoulli-and-binomial-r1",
         "g12-ch11-bernoulli-and-binomial-r2"

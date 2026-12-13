@@ -445,8 +445,8 @@ window.TRIGGLE_G10_CH3_PATH={
       },
       "visual": { "kind": "ch3-lab", "id": "poly-sqrt" },
       "idea": {
-        "en": "Finding √p(x) asks for a polynomial q(x) whose square equals p(x); absolute-value bars |q(x)| show the non-negative square root. When p(x) is already factored, take square roots of coefficients and halve every exponent. For expanded polynomials, sort terms in descending powers and use long division.",
-        "ta": "√p(x) என்பது எந்தக் கோவையை வர்க்கப்படுத்தினால் p(x) கிடைக்குமோ அந்தக் கோவை; அதன் மிகை மதிப்பை |q(x)| எனக் குறிப்போம். காரணிப்படுத்தப்பட்ட கோவையில் எண்களின் வர்க்கமூலத்தையும் காரணிகளின் அடுக்குகளில் பாதியையும் எடுக்கவும்; விரித்த கோவைகளில் இறங்கு வரிசையில் வகுத்தல் முறையைப் பயன்படுத்தவும்."
+        "en": "A nonzero real polynomial is a polynomial square when its leading coefficient is positive and each irreducible factor occurs an even number of times. Halve those exponents and take the square root of the coefficient. If p = q² then both q and −q square to p. The nonnegative square root at x is |q(x)|. Zero has just one square root.",
+        "ta": "பூச்சியமற்ற மெய்க் கெழுப் பல்லுறுப்புக்கோவையின் தலைமைக்கெழு மிகையாகவும் ஒவ்வொரு பிரிக்க இயலாத காரணியின் அடுக்கும் இரட்டையாகவும் இருந்தால் அது முழு வர்க்கம். அடுக்குகளைப் பாதியாக்கிக் கெழுவின் வர்க்கமூலத்தை எடுக்கவும். p = q² எனில் q, −q இரண்டின் வர்க்கமும் p. x இல் குறையற்ற வர்க்கமூலம் |q(x)|. பூச்சியத்திற்கு ஒரே வர்க்கமூலம்."
       },
       "example": {
         "en": "By factoring, √[16(x − 2)⁴(x + 1)²] = |4(x − 2)²(x + 1)|. By division on 9x⁴ − 12x³ + 10x² − 4x + 1: first root term is 3x²; doubling 3x² gives trial divisor 6x² to find −2x; doubling 3x² − 2x gives 6x² − 4x to find +1, leaving remainder 0 and answer |3x² − 2x + 1|.",
@@ -785,8 +785,8 @@ window.TRIGGLE_G10_CH3_PATH={
       },
       "visual": { "kind": "ch3-lab", "id": "roots-coeff" },
       "idea": {
-        "en": "Even when the roots α and β are messy irrational numbers, you never have to compute them one by one to evaluate symmetric expressions like α² + β² or 1/α + 1/β. Rewrite every expression purely in terms of α + β and αβ, which you read straight from the coefficients.",
-        "ta": "மூலங்கள் α, β ஆகியவை சிக்கலான விகிதமுறா எண்களாக இருந்தாலும், α² + β², 1/α + 1/β போன்ற சமச்சீர் கோவைகளின் மதிப்பு காண மூலங்களைத் தனித்தனியாகக் கண்டுபிடிக்கத் தேவையில்லை. கெழுக்களிலிருந்து நேரடியாகக் கிடைக்கும் α + β, αβ ஆகியவற்றின் மூலம் மட்டும் மாற்றினால் போதும்."
+        "en": "Even when the roots α and β are messy irrational numbers, you never have to compute them one by one to evaluate symmetric expressions like α² + β² or 1/α + 1/β. Rewrite every expression purely in terms of α + β and αβ, which you read straight from the coefficients. For reciprocals require αβ ≠ 0, equivalently c ≠ 0.",
+        "ta": "மூலங்கள் α, β ஆகியவை சிக்கலான விகிதமுறா எண்களாக இருந்தாலும், α² + β², 1/α + 1/β போன்ற சமச்சீர் கோவைகளின் மதிப்பு காண மூலங்களைத் தனித்தனியாகக் கண்டுபிடிக்கத் தேவையில்லை. கெழுக்களிலிருந்து நேரடியாகக் கிடைக்கும் α + β, αβ ஆகியவற்றின் மூலம் மட்டும் மாற்றினால் போதும். தலைகீழிகளுக்கு αβ ≠ 0, அதாவது c ≠ 0 தேவை."
       },
       "example": {
         "en": "For x² − 5x + 6 = 0, read α + β = 5 and αβ = 6 immediately. Then α² + β² = 5² − 2(6) = 13, and 1/α + 1/β = (α + β)/(αβ) = 5/6 (matching individual roots 3 and 2: 3² + 2² = 13 and 1/3 + 1/2 = 5/6).",
@@ -953,8 +953,8 @@ window.TRIGGLE_G10_CH3_PATH={
       },
       "visual": { "kind": "ch3-lab", "id": "quad-graphs" },
       "idea": {
-        "en": "The graph of y = ax² + bx + c is a U-shaped curve called a parabola (opening upward if a > 0, downward if a < 0; larger |a| makes it narrower). To solve a second quadratic equation using a parabola you already drew, subtract the target equation from your parabola's y-equation to find a straight line y = mx + c, then read the x-coordinates where the line crosses the parabola.",
-        "ta": "y = ax² + bx + c-இன் வரைபடம் 'பரவளையம்' எனும் வளைவரையாகும் (a > 0 மேல்நோக்கியும், a < 0 கீழ்நோக்கியும் திறந்திருக்கும்). ஒரு பரவளையத்தைப் பயன்படுத்தி மற்றொரு இருபடிச் சமன்பாட்டைத் தீர்க்க, பரவளையச் சமன்பாட்டிலிருந்து தீர்க்க வேண்டிய சமன்பாட்டைக் கழித்தால் கிடைக்கும் நேர்க்கோட்டை வரைந்து, அவை வெட்டும் புள்ளிகளின் x-அச்சுத் தொலைவுகளைத் தீர்வாக எழுத வேண்டும்."
+        "en": "For a ≠ 0 the parabola y = ax² + bx + c opens up for positive a and down for negative a. Before subtracting another quadratic equation, multiply that equation by a nonzero constant so its x² coefficient matches a. The squared terms now cancel. Draw the resulting line. The x-coordinates of the intersections, including a single point of tangency, solve the target equation.",
+        "ta": "a ≠ 0 எனில் y = ax² + bx + c என்ற பரவளையம் a மிகையானால் மேல்நோக்கியும் குறையானால் கீழ்நோக்கியும் திறக்கும். மற்ற இருபடிச் சமன்பாட்டின் x² கெழு a ஆகுமாறு அதை ஒரு பூச்சியமற்ற மாறிலியால் பெருக்கிய பின்னரே கழிக்கவும். இருபடி உறுப்புகள் நீங்கும். கிடைக்கும் நேர்க்கோட்டை வரைக. வெட்டுப்புள்ளிகளின் x ஆயங்களே தீர்வுகள். ஒரே தொடுபுள்ளி இருந்தால் அதன் x ஆயமே இரட்டை மூலம்."
       },
       "example": {
         "en": "To solve x² − x − 2 = 0 from the graph of y = x², subtract: y = x² − (x² − x − 2) = x + 2. The line y = x + 2 cuts the parabola y = x² at (−1, 1) and (2, 4). Dropping perpendiculars down to the x-axis reads the roots x = −1 and x = 2 (never the y-values 1 and 4!).",

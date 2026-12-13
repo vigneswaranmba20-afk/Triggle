@@ -1,0 +1,305 @@
+{
+  "evidence": {
+    "g9-stats-introduction-r1": {
+      "pages": {
+        "en": [
+          272,
+          273
+        ],
+        "ta": [
+          287,
+          288
+        ]
+      },
+      "basis": "text",
+      "argument": "Counts and measurements have numerical meaning. A group label, even one coded by a number, is categorical."
+    },
+    "g9-stats-collection-r1": {
+      "pages": {
+        "en": [
+          273
+        ],
+        "ta": [
+          288
+        ]
+      },
+      "basis": "text",
+      "argument": "Classification depends on the observer. Reusing someone else’s recorded measurements makes them secondary to that user."
+    },
+    "g9-stats-collection-interval": {
+      "pages": {
+        "en": [
+          274,
+          279,
+          288
+        ],
+        "ta": [
+          289,
+          295,
+          305
+        ]
+      },
+      "basis": "text",
+      "argument": "Average the boundaries to obtain a point equidistant from both. The length is upper minus lower."
+    },
+    "g9-stats-centre-r1": {
+      "pages": {
+        "en": [
+          275
+        ],
+        "ta": [
+          290,
+          291
+        ]
+      },
+      "basis": "text",
+      "argument": "Mean balances the sum, median uses ordered middle positions and mode uses largest frequency. Even sample sizes require the conventional average of the middle pair."
+    },
+    "g9-stats-mean-r1": {
+      "pages": {
+        "en": [
+          276,
+          279
+        ],
+        "ta": [
+          292,
+          295
+        ]
+      },
+      "basis": "text",
+      "argument": "Expanding each positive integer frequency into individual observations produces the weighted numerator and total count."
+    },
+    "g9-stats-mean-assumed": {
+      "pages": {
+        "en": [
+          277,
+          280
+        ],
+        "ta": [
+          293,
+          296
+        ]
+      },
+      "basis": "text",
+      "argument": "Substitute dᵢ=xᵢ−a. The weighted sum loses a times the total frequency and adding a restores the mean."
+    },
+    "g9-stats-mean-step": {
+      "pages": {
+        "en": [
+          280,
+          281
+        ],
+        "ta": [
+          296,
+          297
+        ]
+      },
+      "basis": "text",
+      "argument": "Substitute the coded deviations into the weighted mean and cancel the common positive width."
+    },
+    "g9-stats-median-r1": {
+      "pages": {
+        "en": [
+          285
+        ],
+        "ta": [
+          301,
+          302
+        ]
+      },
+      "basis": "text",
+      "argument": "Checked both odd and even positions in sorted data. Substituting n=2k+1 or 2k gives the stated indices. Observations must be nonempty and repeated values count separately."
+    },
+    "g9-stats-median-grouped": {
+      "pages": {
+        "en": [
+          287,
+          288
+        ],
+        "ta": [
+          304,
+          305
+        ]
+      },
+      "basis": "text",
+      "argument": "Linear interpolation inside the class uses the missing cumulative count divided by the class count. For frequencies 2, 5, 3 in consecutive width-ten classes from zero this gives 16."
+    },
+    "g9-stats-mode-r1": {
+      "pages": {
+        "en": [
+          290,
+          291
+        ],
+        "ta": [
+          308,
+          309
+        ]
+      },
+      "basis": "text",
+      "argument": "A mode maximizes frequency. More than one value may attain the maximum and ordering categories is unnecessary."
+    },
+    "g9-stats-mode-grouped": {
+      "pages": {
+        "en": [
+          292
+        ],
+        "ta": [
+          309,
+          310
+        ]
+      },
+      "basis": "text",
+      "argument": "Use the ratio of the rise from the preceding class to the sum of rise and fall. For frequencies 2, 5, 3 with width ten starting at zero the estimate is 16. A plateau can make the formula indeterminate."
+    },
+    "g9-stats-collection-tally": {
+      "pages": {
+        "en": [
+          274,
+          275,
+          287,
+          288
+        ],
+        "ta": [
+          289,
+          290,
+          304,
+          305
+        ]
+      },
+      "basis": "text",
+      "argument": "The halfway boundary separates consecutive rounded readings without a gap. Running totals recover each frequency by subtraction."
+    },
+    "g9-stats-mean-check": {
+      "pages": {
+        "en": [
+          282,
+          283
+        ],
+        "ta": [
+          298,
+          300
+        ]
+      },
+      "basis": "text",
+      "argument": "Expanding the sum subtracts n copies of the mean. Replacing one value changes the numerator by exactly the correction."
+    },
+    "g9-stats-median-positions": {
+      "pages": {
+        "en": [
+          287,
+          288
+        ],
+        "ta": [
+          304,
+          305
+        ]
+      },
+      "basis": "text",
+      "argument": "Sorted list 2,2,2,5,9,9 straddles two values at its centre."
+    },
+    "g9-stats-mode-ties": {
+      "pages": {
+        "en": [
+          291,
+          292
+        ],
+        "ta": [
+          308,
+          309
+        ]
+      },
+      "basis": "text",
+      "argument": "For 1,1,5,5,7 the peak counts belong to 1 and 5. Their average 3 does not occur."
+    },
+    "g9-stats-mode-empirical": {
+      "pages": {
+        "en": [
+          292,
+          293
+        ],
+        "ta": [
+          310
+        ]
+      },
+      "basis": "text",
+      "argument": "For 1,1,1,1,96 the mean is 20 and median and mode are one. The estimate is −37, ruling out a universal identity."
+    }
+  },
+  "add": {
+    "g9-stats-collection": [
+      {
+        "id": "tally",
+        "type": "rule",
+        "title": {
+          "en": "Tally and cumulative frequency",
+          "ta": "நேர்க்கோட்டுக் குறியும் குவிவு நிகழ்வெண்ணும்"
+        },
+        "tex": "F_j=f_1+\\cdots+f_j",
+        "text": {
+          "en": "Assign each observation once, using nonoverlapping classes. For readings to the nearest unit, classes 10–19 and 20–29 meet at boundary 19.5. Add counts in order. The last cumulative count is the total.",
+          "ta": "ஒவ்வொரு தரவையும் ஒரே பிரிவில் ஒருமுறை பதிவு செய்க. அலகளவுக்கு முழுமையாக்கிய தரவுகளில் 10–19, 20–29 பிரிவுகளின் பொது எல்லை 19.5. நிகழ்வெண்களை வரிசையாகக் கூட்டுக. கடைசிக் குவிவு நிகழ்வெண் மொத்தம் ஆகும்."
+        }
+      }
+    ],
+    "g9-stats-mean": [
+      {
+        "id": "check",
+        "type": "rule",
+        "title": {
+          "en": "Checking and correcting a mean",
+          "ta": "சராசரியைச் சோதித்தலும் திருத்துதலும்"
+        },
+        "tex": "\\sum(x_i-\\bar x)=0",
+        "text": {
+          "en": "To replace one incorrect reading subtract it from the old total, add the corrected reading, then divide by the unchanged positive count. Grouped calculations with midpoints are estimates.",
+          "ta": "பிழையான மதிப்பைப் பழைய கூடுதலிலிருந்து கழித்துச் சரியான மதிப்பைக் கூட்டி மாறாத மிகை எண்ணிக்கையால் வகுக்கவும். நடுமதிப்புகள் மூலமான தொகுக்கப்பட்ட கணக்கீடு தோராயம்."
+        }
+      }
+    ],
+    "g9-stats-median": [
+      {
+        "id": "positions",
+        "type": "rule",
+        "title": {
+          "en": "Reading positions from frequencies",
+          "ta": "நிகழ்வெண்களால் இடங்களைக் காணுதல்"
+        },
+        "tex": "",
+        "text": {
+          "en": "For an even total of six, find positions three and four separately in the cumulative counts. With values 2,5,9 and counts 3,1,2 the median is 3.5. This uses exact values, unlike class interpolation.",
+          "ta": "மொத்தம் ஆறு எனில் மூன்று, நான்காம் இடங்களைக் குவிவு நிகழ்வெண்ணில் தனியே காண்க. 2,5,9 இன் நிகழ்வெண்கள் 3,1,2 எனில் இடைநிலை அளவு 3.5. இங்கு பிரிவு இடைக்கணிப்பு தேவையில்லை."
+        }
+      }
+    ],
+    "g9-stats-mode": [
+      {
+        "id": "ties",
+        "type": "rule",
+        "title": {
+          "en": "Ties for highest frequency",
+          "ta": "அதிக நிகழ்வெண்ணில் சமநிலை"
+        },
+        "tex": "",
+        "text": {
+          "en": "Two distinct values sharing the highest frequency above the others give two modes. Three or more give multiple modes. With all counts equal there is no unique peak. Never average tied values to obtain a mode.",
+          "ta": "மற்றவற்றைவிட உயர்ந்த ஒரே நிகழ்வெண் இரு மதிப்புகளுக்கு இருந்தால் இரு முகடுகள். மூன்று அல்லது அதற்கு மேல் எனில் பல முகடுகள். எல்லா நிகழ்வெண்களும் சமமெனில் தனித்த உச்சி இல்லை. சமநிலையிலுள்ள மதிப்புகளின் சராசரியை முகடாக எடுக்காதீர்."
+        }
+      },
+      {
+        "id": "empirical",
+        "type": "rule",
+        "title": {
+          "en": "Empirical relationship",
+          "ta": "அனுபவ அடிப்படையிலான தொடர்பு"
+        },
+        "tex": "Z\\approx3M-2\\bar x",
+        "text": {
+          "en": "For a moderately skewed distribution with one clear peak, use this estimate for mode Z from median M and mean. It can fail badly for strongly skewed data. Prefer actual counts when available.",
+          "ta": "ஒரு தெளிவான உச்சியும் மிதமான சாய்வும் இருந்தால் இடைநிலை அளவு M, சராசரி மூலம் முகடு Z ஐத் தோராயமாகக் காணலாம். அதிகச் சாய்வில் பெரும் பிழை ஏற்படலாம். நிகழ்வெண் தெரிந்தால் அதையே பயன்படுத்துக."
+        }
+      }
+    ]
+  },
+  "notes": {},
+  "numbered": {}
+}

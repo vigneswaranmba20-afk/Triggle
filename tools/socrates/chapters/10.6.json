@@ -1,0 +1,212 @@
+{
+  "evidence": {
+    "g10-ch6-trig-ratios-r1": {
+      "pages": {
+        "en": [
+          246
+        ],
+        "ta": [
+          254
+        ]
+      },
+      "basis": "text",
+      "argument": "For an acute angle, scaling all sides by a positive factor cancels in each of the six ratios."
+    },
+    "g10-ch6-quotient-reciprocal-r1": {
+      "pages": {
+        "en": [
+          246
+        ],
+        "ta": [
+          254
+        ]
+      },
+      "basis": "text",
+      "argument": "Dividing sine by cosine cancels the hypotenuse. Inverting the two ratios gives cosecant and secant, where defined."
+    },
+    "g10-ch6-complementary-angles-r1": {
+      "pages": {
+        "en": [
+          246
+        ],
+        "ta": [
+          254
+        ]
+      },
+      "basis": "text",
+      "argument": "Exchanging the acute angles swaps the two legs and keeps the hypotenuse fixed."
+    },
+    "g10-ch6-standard-angles-r1": {
+      "pages": {
+        "en": [
+          247
+        ],
+        "ta": [
+          255,
+          256
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared values by function name, including the four undefined cases. Direct numerical checks cover all 30 cells."
+    },
+    "g10-ch6-identity-sin-cos-r1": {
+      "pages": {
+        "en": [
+          248,
+          249
+        ],
+        "ta": [
+          256,
+          257
+        ]
+      },
+      "basis": "text",
+      "argument": "Divide the Pythagorean identity by the squared hypotenuse."
+    },
+    "g10-ch6-identity-sec-cosec-r1": {
+      "pages": {
+        "en": [
+          249
+        ],
+        "ta": [
+          257
+        ]
+      },
+      "basis": "text",
+      "argument": "Divide the sum of the squares of sine and cosine by the corresponding nonzero squared denominator."
+    },
+    "g10-ch6-proving-identities-r1": {
+      "pages": {
+        "en": [
+          249,
+          251,
+          256
+        ],
+        "ta": [
+          257,
+          259,
+          264
+        ]
+      },
+      "basis": "application",
+      "argument": "For nonzero cosine the conjugate factor is nonzero. Multiply through and use the Pythagorean identity before dividing by cosine."
+    },
+    "g10-ch6-angle-elevation-r1": {
+      "pages": {
+        "en": [
+          257,
+          258,
+          259
+        ],
+        "ta": [
+          265,
+          266,
+          267
+        ]
+      },
+      "basis": "application",
+      "argument": "The vertical difference above eye level is H−e. For positive horizontal distance divide this by d."
+    },
+    "g10-ch6-angle-depression-r1": {
+      "pages": {
+        "en": [
+          257,
+          265
+        ],
+        "ta": [
+          265,
+          273
+        ]
+      },
+      "basis": "text",
+      "argument": "The sight line cuts parallel horizontals. Alternate interior angles agree and the tangent is rise divided by run."
+    },
+    "g10-ch6-combined-elevation-depression-r1": {
+      "pages": {
+        "en": [
+          268,
+          269
+        ],
+        "ta": [
+          276,
+          277
+        ]
+      },
+      "basis": "application",
+      "argument": "For positive depression the run is h divided by its tangent. Add the rise from the observer to the observer height, assuming a common vertical target."
+    },
+    "g10-ch6-angle-elevation-sight": {
+      "pages": {
+        "en": [
+          257,
+          258
+        ],
+        "ta": [
+          265,
+          266
+        ]
+      },
+      "basis": "text",
+      "argument": "A horizontal through the eye forms the adjacent side of the right triangle. Measuring from vertical would give the complement."
+    },
+    "g10-ch6-combined-elevation-depression-positions": {
+      "pages": {
+        "en": [
+          260,
+          261,
+          266
+        ],
+        "ta": [
+          268,
+          269,
+          274
+        ]
+      },
+      "basis": "text",
+      "argument": "Use signed coordinates along the ground line and take the absolute separation."
+    }
+  },
+  "add": {
+    "g10-ch6-angle-elevation": [
+      {
+        "id": "sight",
+        "type": "definition",
+        "title": {
+          "en": "Sight line and horizontal",
+          "ta": "பார்வைக் கோடும் கிடைமட்டமும்"
+        },
+        "tex": "",
+        "text": {
+          "en": "The straight line from eye to target is the sight line. Measure from the eye-level horizontal. Looking up gives elevation and looking down gives depression. A clinometer measures this angle. Use the vertical difference between the two points.",
+          "ta": "கண்ணிலிருந்து இலக்கு வரையுள்ள நேர்க்கோடே பார்வைக் கோடு. கண்மட்டக் கிடைக்கோட்டிலிருந்து அளக்கவும். மேலே பார்த்தால் ஏற்றக்கோணம், கீழே பார்த்தால் இறக்கக்கோணம். சாய்வுமானியால் கோணத்தை அளக்கலாம். இரு புள்ளிகளின் உயர வித்தியாசத்தைப் பயன்படுத்துக."
+        }
+      }
+    ],
+    "g10-ch6-combined-elevation-depression": [
+      {
+        "id": "positions",
+        "type": "rule",
+        "title": {
+          "en": "Two observing positions",
+          "ta": "இரு பார்வை நிலைகள்"
+        },
+        "tex": "d_i=h\\cot\\theta_i",
+        "text": {
+          "en": "For the same positive rise and two acute angles on one straight ground line through the foot, subtract distances in magnitude on the same side and add them on opposite sides.",
+          "ta": "ஒரே மிகை உயரத்திற்கும் இரு குறுங்கோணங்களுக்கும் அடிப்புள்ளி வழியே ஒரே தரைக்கோட்டில் நோக்குக. ஒரே பக்கத்தில் தொலைவுகளின் வித்தியாசத்தையும் எதிர்ப்பக்கங்களில் கூடுதலையும் எடுக்கவும்."
+        }
+      }
+    ]
+  },
+  "notes": {
+    "g10-ch6-angle-elevation": {
+      "en": "Use d > 0 on level ground. For elevation the target is above eye level. At equal heights the angle is zero.",
+      "ta": "சமதரையில் d > 0. ஏற்றக்கோணத்திற்கு இலக்கு கண்மட்டத்துக்கு மேலே உள்ளது. சம உயரத்தில் கோணம் பூச்சியம்."
+    },
+    "g10-ch6-combined-elevation-depression": {
+      "en": "Here h is eye level above the base. The top must be above the eye and the base below it. Both angles are acute and the object is vertical.",
+      "ta": "இங்கு h என்பது அடியிலிருந்து கண்மட்ட உயரம். உச்சி கண்ணுக்கு மேலேயும் அடி கீழேயும் இருக்க வேண்டும். இரண்டும் குறுங்கோணங்கள். பொருள் செங்குத்தானது."
+    }
+  },
+  "numbered": {}
+}

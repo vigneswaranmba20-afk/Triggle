@@ -1,0 +1,328 @@
+{
+  "evidence": {
+    "g10-ch4-similarity-vs-congruence-r1": {
+      "pages": {
+        "en": [
+          169,
+          171
+        ],
+        "ta": [
+          173,
+          175
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared proportional corresponding sides and equality of corresponding angles in Definitions 1 and 2. The vertex order fixes the pairs of sides. A dilation after a rigid motion preserves angles."
+    },
+    "g10-ch4-similarity-criteria-r1": {
+      "pages": {
+        "en": [
+          169,
+          170
+        ],
+        "ta": [
+          174,
+          175
+        ]
+      },
+      "basis": "text",
+      "argument": "AA fixes the third angle. Scaling one triangle to match a corresponding side reduces the included-angle or three-side criteria to congruence."
+    },
+    "g10-ch4-similarity-results-r1": {
+      "pages": {
+        "en": [
+          171,
+          173,
+          174,
+          190
+        ],
+        "ta": [
+          175,
+          177,
+          178,
+          196
+        ]
+      },
+      "basis": "text",
+      "argument": "Every corresponding length scales by k. This multiplies perimeter by k, and both base and height by k so area by k²."
+    },
+    "g10-ch4-similar-construction-r1": {
+      "pages": {
+        "en": [
+          175,
+          176,
+          177
+        ],
+        "ta": [
+          179,
+          180,
+          181
+        ]
+      },
+      "basis": "text",
+      "argument": "Parallel lines give similar triangles with scale m/n for positive integers. A factor below one shortens the base and a factor above one extends it."
+    },
+    "g10-ch4-bpt-thales-r1": {
+      "pages": {
+        "en": [
+          178
+        ],
+        "ta": [
+          183
+        ]
+      },
+      "basis": "text",
+      "argument": "For interior D and E, parallelism gives similar triangles ADE and ABC. Write AD/AB = AE/AC = k with 0 < k < 1. The three displayed ratios are k/(1-k), 1/k and 1/(1-k). Check Tamil label order separately."
+    },
+    "g10-ch4-converse-bpt-r1": {
+      "pages": {
+        "en": [
+          179
+        ],
+        "ta": [
+          185
+        ]
+      },
+      "basis": "text",
+      "argument": "For interior D and E, equal partition ratios give AD/AB = AE/AC. With angle A common, similarity yields equal corresponding angles and parallel lines. Check Tamil label order separately."
+    },
+    "g10-ch4-angle-bisector-r1": {
+      "pages": {
+        "en": [
+          180
+        ],
+        "ta": [
+          186
+        ]
+      },
+      "basis": "text",
+      "argument": "For the internal bisector, the two triangle areas are in ratio BD/DC by the shared altitude, and AB/AC by the shared AD and equal included angles."
+    },
+    "g10-ch4-converse-abt-r1": {
+      "pages": {
+        "en": [
+          181
+        ],
+        "ta": [
+          187
+        ]
+      },
+      "basis": "text",
+      "argument": "The actual internal bisector gives this same positive ratio. There is a unique such dividing point on the open segment BC, giving the converse."
+    },
+    "g10-ch4-triangle-construction-r1": {
+      "pages": {
+        "en": [
+          184,
+          185,
+          186,
+          187
+        ],
+        "ta": [
+          190,
+          191,
+          192,
+          193
+        ]
+      },
+      "basis": "text",
+      "argument": "The intercepted arc measures twice the vertex angle. At 40°, 90° and 120° the locus is respectively a major arc, semicircle and minor arc. The separate regression verifies all 1,547 control states."
+    },
+    "g10-ch4-pythagoras-r1": {
+      "pages": {
+        "en": [
+          190
+        ],
+        "ta": [
+          196
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared the forward direction only. The edition uses a different right-angle vertex. With legs a,b and hypotenuse c, projecting the legs onto c gives projections a²/c and b²/c summing to c. The reverse direction requires a separate check."
+    },
+    "g10-ch4-circles-tangents-r1": {
+      "pages": {
+        "en": [
+          196
+        ],
+        "ta": [
+          203
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared the alternate-segment line only. In the printed figure PB is tangent at P and the inscribed angle PSQ subtends chord PQ on the corresponding side. The first line uses separate diagram labels."
+    },
+    "g10-ch4-circles-tangents-radius": {
+      "pages": {
+        "en": [
+          195,
+          196,
+          197
+        ],
+        "ta": [
+          201,
+          202,
+          203
+        ]
+      },
+      "basis": "application",
+      "argument": "At external P the radius to the contact point is perpendicular to PT. Pythagoras and the nonnegative length give the root."
+    },
+    "g10-ch4-concurrency-r1": {
+      "pages": {
+        "en": [
+          201,
+          202,
+          203
+        ],
+        "ta": [
+          208,
+          209,
+          210
+        ]
+      },
+      "basis": "text",
+      "argument": "For interior side divisions, area ratios telescope to one for concurrent cevians. Conversely two determine the third division uniquely. With collinear points directed distances to the transversal telescope with one minus sign, giving Menelaus."
+    },
+    "g10-ch4-similarity-vs-congruence-equiangular": {
+      "pages": {
+        "en": [
+          171
+        ],
+        "ta": [
+          175
+        ]
+      },
+      "basis": "text",
+      "argument": "Subtract the two common angles from 180 degrees. Two scaled 3-4-5 triangles are a scalene example."
+    },
+    "g10-ch4-triangle-construction-loci": {
+      "pages": {
+        "en": [
+          184,
+          185,
+          186,
+          187
+        ],
+        "ta": [
+          190,
+          191,
+          192,
+          193
+        ]
+      },
+      "basis": "text",
+      "argument": "A median ends at the midpoint, perpendicular distance to the base is constant on a parallel, and equal inscribed angles intercept equal arcs."
+    },
+    "g10-ch4-circles-tangents-tangents": {
+      "pages": {
+        "en": [
+          194,
+          195,
+          199,
+          200,
+          201
+        ],
+        "ta": [
+          200,
+          201,
+          202,
+          205,
+          206,
+          207
+        ]
+      },
+      "basis": "text",
+      "argument": "The diameter subtends a right angle at either intersection. Both right triangles have the same hypotenuse and radius, giving equal tangents."
+    },
+    "g10-ch4-circles-tangents-common": {
+      "pages": {
+        "en": [
+          195,
+          196
+        ],
+        "ta": [
+          202
+        ]
+      },
+      "basis": "text",
+      "argument": "The centres and contact are collinear for touching circles. Project the centre segment along either direct tangent to get squared length d²−(R−r)²."
+    }
+  },
+  "add": {
+    "g10-ch4-similarity-vs-congruence": [
+      {
+        "id": "equiangular",
+        "type": "definition",
+        "title": {
+          "en": "Equiangular triangles",
+          "ta": "சமகோண முக்கோணங்கள்"
+        },
+        "tex": "",
+        "text": {
+          "en": "Each angle in one triangle equals the corresponding angle in the other. The three angles within one triangle can differ. Two corresponding matches force the third.",
+          "ta": "ஒரு முக்கோணத்தின் ஒவ்வொரு கோணமும் மற்றதன் ஒத்த கோணத்துக்குச் சமம். ஒரே முக்கோணத்தின் மூன்று கோணங்களும் வேறுபடலாம். இரண்டு ஒத்த கோணங்கள் சமமானால் மூன்றாவதும் சமம்."
+        }
+      }
+    ],
+    "g10-ch4-triangle-construction": [
+      {
+        "id": "loci",
+        "type": "rule",
+        "title": {
+          "en": "Locating a vertex",
+          "ta": "உச்சியைக் கண்டறிதல்"
+        },
+        "tex": "",
+        "text": {
+          "en": "Intersect the correct angle arc with a circle centred at the base midpoint for a given median, or a parallel line at the given altitude. For a bisector extend it to the midpoint of the opposite arc. Check its length inside the triangle. Reject endpoints and impossible intersections.",
+          "ta": "நடுக்கோடு கொடுத்தால் அடிப்பக்க நடுப்புள்ளியை மையமாகக் கொண்ட வட்டத்துடனும் உயரம் கொடுத்தால் அவ்வுயரத்தில் உள்ள இணைக்கோட்டுடனும் உரிய வில்லை வெட்டுக. கோண இருசமவெட்டியை எதிர்வில்லின் நடுப்புள்ளி வரை நீட்டுக. முக்கோணத்தினுள் அதன் நீளத்தைச் சோதிக்கவும். முனைகளை நீக்குக. பொருந்தும் வெட்டுப்புள்ளி இல்லாமலும் இருக்கலாம்."
+        }
+      }
+    ],
+    "g10-ch4-circles-tangents": [
+      {
+        "id": "tangents",
+        "type": "rule",
+        "title": {
+          "en": "Secants and constructing tangents",
+          "ta": "வெட்டுக்கோடும் தொடுகோடு வரைதலும்"
+        },
+        "tex": "",
+        "text": {
+          "en": "A secant meets the circle twice, a tangent once. From inside there is no tangent, from the circle one and from outside two. For exterior P intersect the circle with the circle on diameter OP. Join P to both contacts.",
+          "ta": "வெட்டுக்கோடு வட்டத்தை இருமுறையும் தொடுகோடு ஒருமுறையும் சந்திக்கும். உட்புள்ளியிலிருந்து தொடுகோடு இல்லை. வட்டத்தின் மீதிருந்து ஒன்று, வெளியிலிருந்து இரண்டு. வெளிப்புள்ளி P எனில் OP ஐ விட்டமாகக் கொண்ட வட்டத்தால் வெட்டி இரு தொடுபுள்ளிகளையும் P உடன் இணைக்கவும்."
+        }
+      },
+      {
+        "id": "common",
+        "type": "rule",
+        "title": {
+          "en": "Touching circles and direct common tangents",
+          "ta": "தொடுவட்டங்களும் நேர்ப் பொதுத் தொடுகோடுகளும்"
+        },
+        "tex": "d\\in\\{R+r,R-r\\}",
+        "text": {
+          "en": "For positive radii R ≥ r, external contact uses the sum, internal contact the difference with R > r. Two distinct direct common tangents have equal segments between contacts. Their centres lie on the same side of each tangent.",
+          "ta": "மிகை ஆரங்கள் R ≥ r எனில் வெளித்தொடலுக்கு ஆரங்களின் கூடுதல், உட்தொடலுக்கு R > r எனும்போது வித்தியாசம் மையத்தொலைவாகும். இரு வெவ்வேறு நேர்ப் பொதுத் தொடுகோடுகளில் தொடுபுள்ளிகளுக்கு இடைப்பட்ட நீளங்கள் சமம். மையங்கள் ஒவ்வொரு கோட்டுக்கும் ஒரே பக்கம் அமையும்."
+        }
+      }
+    ]
+  },
+  "notes": {
+    "g10-ch4-bpt-thales": {
+      "en": "Use interior points D on AB and E on AC in a nondegenerate triangle. The line through them is distinct from BC.",
+      "ta": "சிதையாத முக்கோணத்தில் AB இன் உட்புள்ளி D, AC இன் உட்புள்ளி E என்க. DE என்பது BC இலிருந்து வேறான கோடு."
+    }
+  },
+  "numbered": {
+    "d2": "g10-ch4-similarity-vs-congruence-equiangular",
+    "d1": "g10-ch4-similarity-vs-congruence-r1",
+    "t1": "g10-ch4-bpt-thales-r1",
+    "t2": "g10-ch4-converse-bpt-r1",
+    "t3": "g10-ch4-angle-bisector-r1",
+    "t4": "g10-ch4-converse-abt-r1",
+    "t5": "g10-ch4-pythagoras-r1",
+    "t6": "g10-ch4-circles-tangents-r1"
+  }
+}

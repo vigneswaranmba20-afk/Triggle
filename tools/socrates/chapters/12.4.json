@@ -1,0 +1,524 @@
+{
+  "evidence": {
+    "g12-ch4-principal-inverse-branches-r1": {
+      "pages": {
+        "en": [
+          142
+        ],
+        "ta": [
+          156
+        ]
+      },
+      "basis": "text",
+      "argument": "Sine is strictly increasing on the closed principal interval and takes values −1 and 1 at the endpoints. Both endpoints are included."
+    },
+    "g12-ch4-principal-inverse-branches-r2": {
+      "pages": {
+        "en": [
+          143,
+          163
+        ],
+        "ta": [
+          156,
+          179
+        ]
+      },
+      "basis": "text",
+      "argument": "On the principal interval the inverse sine is the unique angle with the specified sine. The real domain includes both endpoints."
+    },
+    "g12-ch4-principal-inverse-branches-r3": {
+      "pages": {
+        "en": [
+          164
+        ],
+        "ta": [
+          180
+        ]
+      },
+      "basis": "text",
+      "argument": "Negation preserves the inverse sine range and sine is odd, for inputs from −1 through 1."
+    },
+    "g12-ch4-inverse-cosine-r1": {
+      "pages": {
+        "en": [
+          148
+        ],
+        "ta": [
+          162
+        ]
+      },
+      "basis": "text",
+      "argument": "Cosine decreases from 1 to −1 over the closed interval from 0 to π. Both ends are included."
+    },
+    "g12-ch4-inverse-cosine-r2": {
+      "pages": {
+        "en": [
+          164,
+          165
+        ],
+        "ta": [
+          180,
+          181
+        ]
+      },
+      "basis": "text",
+      "argument": "If the principal angle is t then π−t remains in the principal interval and has cosine −x. This requires |x|≤1."
+    },
+    "g12-ch4-inverse-cosine-r3": {
+      "pages": {
+        "en": [
+          148,
+          149
+        ],
+        "ta": [
+          162,
+          163
+        ]
+      },
+      "basis": "application",
+      "argument": "The unique angle with cosine zero between zero and pi is pi over two."
+    },
+    "g12-ch4-inverse-tangent-r1": {
+      "pages": {
+        "en": [
+          153
+        ],
+        "ta": [
+          167
+        ]
+      },
+      "basis": "text",
+      "argument": "Tangent is increasing from negative to positive infinity on the open principal interval. Its vertical asymptotes are excluded."
+    },
+    "g12-ch4-inverse-tangent-r2": {
+      "pages": {
+        "en": [
+          164
+        ],
+        "ta": [
+          180
+        ]
+      },
+      "basis": "text",
+      "argument": "The open principal tangent interval is symmetric about zero. Negating an angle negates its tangent."
+    },
+    "g12-ch4-inverse-tangent-r3": {
+      "pages": {
+        "en": [
+          153,
+          154
+        ],
+        "ta": [
+          167,
+          168
+        ]
+      },
+      "basis": "application",
+      "argument": "The tangent of pi over four is one and this angle belongs to the principal interval."
+    },
+    "g12-ch4-reciprocal-trig-inverses-r1": {
+      "pages": {
+        "en": [
+          165
+        ],
+        "ta": [
+          181
+        ]
+      },
+      "basis": "text",
+      "argument": "The reciprocal converts cosecant to sine. The magnitude restriction keeps the reciprocal inside the sine domain and away from zero."
+    },
+    "g12-ch4-reciprocal-trig-inverses-r2": {
+      "pages": {
+        "en": [
+          157
+        ],
+        "ta": [
+          172
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared the range of inverse cosecant. Taking arcsine of 1/x for |x|≥1 reaches both endpoints of the stated interval but never zero."
+    },
+    "g12-ch4-reciprocal-trig-inverses-r3": {
+      "pages": {
+        "en": [
+          165
+        ],
+        "ta": [
+          181
+        ]
+      },
+      "basis": "text",
+      "argument": "On the indicated principal secant branch take cosine equal to the reciprocal. The magnitude restriction allows both endpoints and excludes a zero input."
+    },
+    "g12-ch4-reciprocal-trig-inverses-r4": {
+      "pages": {
+        "en": [
+          158
+        ],
+        "ta": [
+          174
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared the range of inverse secant. Taking arccosine of 1/x for |x|≥1 reaches 0 and π and excludes π/2."
+    },
+    "g12-ch4-reciprocal-trig-inverses-r5": {
+      "pages": {
+        "en": [
+          160
+        ],
+        "ta": [
+          176
+        ]
+      },
+      "basis": "text",
+      "argument": "The book selects the decreasing cotangent branch between 0 and π. Both endpoints are excluded. In particular zero maps to π/2."
+    },
+    "g12-ch4-reciprocal-trig-inverses-r6": {
+      "pages": {
+        "en": [
+          165
+        ],
+        "ta": [
+          181
+        ]
+      },
+      "basis": "text",
+      "argument": "Subtract the principal arctangent from pi over two. The result lies strictly between zero and pi and has cotangent x."
+    },
+    "g12-ch4-angle-folding-r1": {
+      "pages": {
+        "en": [
+          163
+        ],
+        "ta": [
+          179
+        ]
+      },
+      "basis": "text",
+      "argument": "Within the closed principal sine interval the sine function is one-to-one, so inversion recovers the original angle."
+    },
+    "g12-ch4-angle-folding-r2": {
+      "pages": {
+        "en": [
+          163
+        ],
+        "ta": [
+          179
+        ]
+      },
+      "basis": "text",
+      "argument": "Cosine decreases strictly on its closed principal interval, so inversion there recovers the original angle."
+    },
+    "g12-ch4-angle-folding-r3": {
+      "pages": {
+        "en": [
+          163
+        ],
+        "ta": [
+          179
+        ]
+      },
+      "basis": "text",
+      "argument": "Tangent increases strictly on the open principal interval. Both endpoints are excluded."
+    },
+    "g12-ch4-inverse-trig-identities-r1": {
+      "pages": {
+        "en": [
+          165
+        ],
+        "ta": [
+          181
+        ]
+      },
+      "basis": "text",
+      "argument": "The real domain is [−1,1]. If θ is the principal arcsine, then π/2−θ belongs to [0,π] and its cosine equals x. The next line gives the domain."
+    },
+    "g12-ch4-inverse-trig-identities-r2": {
+      "pages": {
+        "en": [
+          165
+        ],
+        "ta": [
+          181
+        ]
+      },
+      "basis": "text",
+      "argument": "Checked the closed domain [−1,1] of the preceding arcsine plus arccosine identity."
+    },
+    "g12-ch4-inverse-trig-identities-r3": {
+      "pages": {
+        "en": [
+          165
+        ],
+        "ta": [
+          181
+        ]
+      },
+      "basis": "text",
+      "argument": "Arctangent has values strictly between −π/2 and π/2. Its complement belongs to (0,π) and has cotangent x for every real x."
+    },
+    "g12-ch4-inverse-trig-identities-r4": {
+      "pages": {
+        "en": [
+          165
+        ],
+        "ta": [
+          181
+        ]
+      },
+      "basis": "text",
+      "argument": "For |x|≥1 use the sine and cosine inverse identity on 1/x. Endpoints x=±1 are allowed."
+    },
+    "g12-ch4-inverse-trig-identities-r5": {
+      "pages": {
+        "en": [
+          166
+        ],
+        "ta": [
+          182
+        ]
+      },
+      "basis": "text",
+      "argument": "Expand sine and cosine of the sum, then divide their ratio by the product of the two cosines. Require those cosines and the sum cosine to be nonzero."
+    },
+    "g12-ch4-principal-inverse-branches-period": {
+      "pages": {
+        "en": [
+          138,
+          139,
+          140
+        ],
+        "ta": [
+          151,
+          152,
+          153
+        ]
+      },
+      "basis": "text",
+      "argument": "The phase changes by a full turn and extrema are opposite. A constant has no least positive period."
+    },
+    "g12-ch4-principal-inverse-branches-parity": {
+      "pages": {
+        "en": [
+          139
+        ],
+        "ta": [
+          152
+        ]
+      },
+      "basis": "text",
+      "argument": "Reflect the point (x,f(x)) across the vertical axis or through the origin."
+    },
+    "g12-ch4-principal-inverse-branches-reflect": {
+      "pages": {
+        "en": [
+          140,
+          141
+        ],
+        "ta": [
+          153,
+          154
+        ]
+      },
+      "basis": "text",
+      "argument": "A repeated output would give two outputs at one reflected input."
+    },
+    "g12-ch4-reciprocal-trig-inverses-negatives": {
+      "pages": {
+        "en": [
+          164,
+          165
+        ],
+        "ta": [
+          180,
+          181
+        ]
+      },
+      "basis": "text",
+      "argument": "Reflect the angle inside each chosen range and evaluate the direct function."
+    },
+    "g12-ch4-inverse-trig-identities-sums": {
+      "pages": {
+        "en": [
+          166,
+          167
+        ],
+        "ta": [
+          182,
+          183
+        ]
+      },
+      "basis": "text",
+      "argument": "The sign of cos S is that of 1−xy because both individual cosines are positive."
+    },
+    "g12-ch4-inverse-trig-identities-sincos": {
+      "pages": {
+        "en": [
+          166,
+          167
+        ],
+        "ta": [
+          182,
+          183
+        ]
+      },
+      "basis": "text",
+      "argument": "Principal arcsines have nonnegative cosine and principal arccosines have nonnegative sine. Expand each angle sum."
+    },
+    "g12-ch4-inverse-trig-identities-double": {
+      "pages": {
+        "en": [
+          166,
+          167
+        ],
+        "ta": [
+          182,
+          183,
+          184
+        ]
+      },
+      "basis": "text",
+      "argument": "Require the doubled angle to lie in the output interval. For the last identity cosine is strictly positive."
+    },
+    "g12-ch4-inverse-trig-identities-triple": {
+      "pages": {
+        "en": [
+          167,
+          168
+        ],
+        "ta": [
+          184,
+          185
+        ]
+      },
+      "basis": "text",
+      "argument": "Triple the principal input angle and impose the same principal interval before applying the inverse."
+    }
+  },
+  "add": {
+    "g12-ch4-principal-inverse-branches": [
+      {
+        "id": "period",
+        "type": "definition",
+        "title": {
+          "en": "Period and amplitude",
+          "ta": "காலமும் வீச்சும்"
+        },
+        "tex": "f(x+T)=f(x),\\quad T>0",
+        "text": {
+          "en": "The domain must repeat too. The smallest positive period, when it exists, is fundamental. For A sin(bx) with Ab nonzero the amplitude is the magnitude of A and the period is 2π divided by the magnitude of b.",
+          "ta": "சார்பகமும் மீள வேண்டும். மிகச்சிறிய மிகைக் காலம் இருந்தால் அதுவே அடிப்படைக் காலம். Ab பூச்சியமல்ல எனில் A sin(bx) இன் வீச்சு A இன் தனிமதிப்பு. காலம் 2π ஐ b இன் தனிமதிப்பால் வகுத்த மதிப்பு."
+        }
+      },
+      {
+        "id": "parity",
+        "type": "definition",
+        "title": {
+          "en": "Even and odd functions",
+          "ta": "இரட்டை மற்றும் ஒற்றைச் சார்புகள்"
+        },
+        "tex": "f(-x)=f(x),\\qquad  f(-x)=-f(x)",
+        "text": {
+          "en": "On a domain symmetric about zero, the first rule gives y-axis symmetry as for cosine. The second gives origin symmetry as for sine.",
+          "ta": "பூச்சியத்தைப் பொறுத்துச் சமச்சீரான சார்பகத்தில் முதல் விதி கொசைன் போல y அச்சுச் சமச்சீரையும் இரண்டாவது சைன் போல ஆதிப்புள்ளிச் சமச்சீரையும் தரும்."
+        }
+      },
+      {
+        "id": "reflect",
+        "type": "rule",
+        "title": {
+          "en": "Graph of an inverse",
+          "ta": "நேர்மாறு சார்பின் வரைபடம்"
+        },
+        "tex": "(u,v)\\mapsto(v,u)",
+        "text": {
+          "en": "Restrict to a one-to-one branch and use its image as codomain. Reflect in y = x. Domain and range exchange places.",
+          "ta": "ஒன்றுக்கொன்று சார்பாகக் கட்டுப்படுத்தி அதன் வீச்சகத்தைத் துணைச் சார்பகமாக எடுக்கவும். y = x இல் எதிரொளித்தால் சார்பகமும் வீச்சகமும் இடம் மாறும்."
+        }
+      }
+    ],
+    "g12-ch4-reciprocal-trig-inverses": [
+      {
+        "id": "negatives",
+        "type": "rule",
+        "title": {
+          "en": "Negative inputs",
+          "ta": "குறை உள்ளீடுகள்"
+        },
+        "tex": "\\begin{aligned}\\csc^{-1}(-x)&=-\\csc^{-1}x\\\\\\sec^{-1}(-x)&=\\pi-\\sec^{-1}x\\\\\\cot^{-1}(-x)&=\\pi-\\cot^{-1}x\\end{aligned}",
+        "text": {
+          "en": "The first two require absolute value at least one. The cotangent relation holds for every real x, including zero.",
+          "ta": "முதல் இரண்டிற்கும் தனிமதிப்பு குறைந்தது ஒன்று. மூன்றாவது பூச்சியம் உட்பட எல்லா மெய்யெண்களுக்கும் பொருந்தும்."
+        }
+      }
+    ],
+    "g12-ch4-inverse-trig-identities": [
+      {
+        "id": "sums",
+        "type": "formula",
+        "title": {
+          "en": "Adding inverse tangents",
+          "ta": "நேர்மாறு டான்ஜெண்டுகளைக் கூட்டுதல்"
+        },
+        "tex": "S=\\tan^{-1}x+\\tan^{-1}y,\\quad t=\\frac{x+y}{1-xy}",
+        "text": {
+          "en": "For xy below one take arctan t. Above one add π for positive x or subtract π for negative x. At equality skip t and take «\\dfrac{\\pi}{2}» with the sign of x. Negate y for subtraction.",
+          "ta": "xy ஒன்றைவிடச் சிறியதெனில் t இன் நேர்மாறு டான்ஜெண்டை எடுக்கவும். பெரியதெனில் x மிகையானால் π கூட்டுக, குறையானால் π கழிக்கவும். சமமெனில் t கணக்கிடாமல் x இன் குறியுடன் «\\dfrac{\\pi}{2}» எடுக்கவும். கழித்தலுக்கு y இன் குறியை மாற்றுக."
+        }
+      },
+      {
+        "id": "sincos",
+        "type": "formula",
+        "title": {
+          "en": "Sums and double angles",
+          "ta": "கூட்டலும் இரட்டைக் கோணங்களும்"
+        },
+        "tex": "\\begin{aligned}h(x)&=\\sqrt{1-x^2}\\\\\\sin(A\\pm B)&=xh(y)\\pm yh(x)\\\\\\cos(C\\pm D)&=xy\\mp h(x)h(y)\\end{aligned}",
+        "text": {
+          "en": "Take A, B as arcsines of x, y and C, D as arccosines, with both inputs in [−1,1]. Apply the inverse directly only for a result in its principal angle range. Set y = x to double.",
+          "ta": "[−1,1] இல் உள்ள x, y இன் நேர்மாறு சைன்களை A, B என்றும் நேர்மாறு கொசைன்களை C, D என்றும் கொள்க. கிடைக்கும் கோணம் முதன்மை வீச்சகத்தில் இருந்தால் மட்டுமே நேர்மாறை நேரடியாகப் பயன்படுத்துக. இரட்டிப்புக்கு y = x என்க."
+        }
+      },
+      {
+        "id": "double",
+        "type": "formula",
+        "title": {
+          "en": "Doubling and changing branches",
+          "ta": "இரட்டிப்பும் கிளை மாற்றமும்"
+        },
+        "tex": "\\begin{aligned}2\\arctan x&=\\arcsin\\frac{2x}{1+x^2}\\quad(\\lvert x\\rvert\\le1)\\\\&=\\arccos\\frac{1-x^2}{1+x^2}\\quad(0\\le x\\le1)\\\\\\arcsin t&=\\arctan\\frac{t}{\\sqrt{1-t^2}}\\quad(\\lvert t\\rvert<1)\\end{aligned}",
+        "text": {
+          "en": "The arccosine form also works above one. For negative x it returns the opposite sign. Doubling arcsine inside arcsine requires absolute input at most «\\dfrac{1}{\\sqrt{2}}». Doubling arccosine inside arcsine requires input from «\\dfrac{1}{\\sqrt{2}}» to 1.",
+          "ta": "ஒன்றைவிடப் பெரிய x க்கும் நேர்மாறு கொசைன் வடிவம் சரி. குறை x க்கு எதிர்க்குறி கிடைக்கும். இரட்டைக் கோணத்தின் சைனிலிருந்து நேர்மாறு சைனால் மீட்க முதற்கோணம் நேர்மாறு சைன் எனில் உள்ளீட்டின் தனிமதிப்பு «\\dfrac{1}{\\sqrt{2}}» வரை. நேர்மாறு கொசைன் எனில் உள்ளீடு «\\dfrac{1}{\\sqrt{2}}» முதல் 1 வரை."
+        }
+      },
+      {
+        "id": "triple",
+        "type": "formula",
+        "title": {
+          "en": "Triple angles",
+          "ta": "மும்மடங்குக் கோணங்கள்"
+        },
+        "tex": "\\begin{aligned}3\\arcsin x&=\\arcsin(3x-4x^3)\\\\3\\arccos x&=\\arccos(4x^3-3x)\\end{aligned}",
+        "text": {
+          "en": "For the first line use −½ ≤ x ≤ ½. For the second use ½ ≤ x ≤ 1. Outside these ranges the inverse folds the angle.",
+          "ta": "முதல் வரிக்கு −½ ≤ x ≤ ½. இரண்டாம் வரிக்கு ½ ≤ x ≤ 1. இதற்கு வெளியே நேர்மாறு முதன்மை வீச்சகக் கோணத்தைத் தரும்."
+        }
+      }
+    ]
+  },
+  "notes": {},
+  "numbered": {
+    "d1": "g12-ch4-principal-inverse-branches-period",
+    "d2": "g12-ch4-principal-inverse-branches-parity",
+    "d3": "g12-ch4-principal-inverse-branches-r1",
+    "d4": "g12-ch4-inverse-cosine-r1",
+    "d5": "g12-ch4-inverse-tangent-r1",
+    "d6": "g12-ch4-reciprocal-trig-inverses-r2",
+    "d7": "g12-ch4-reciprocal-trig-inverses-r4",
+    "d8": "g12-ch4-reciprocal-trig-inverses-r5"
+  }
+}

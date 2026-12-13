@@ -1,0 +1,260 @@
+{
+  "evidence": {
+    "g10-ch5-distance-midpoint-centroid-r1": {
+      "pages": {
+        "en": [
+          210,
+          211
+        ],
+        "ta": [
+          217,
+          218
+        ]
+      },
+      "basis": "text",
+      "argument": "Distances follow from squared displacement. Midpoints average endpoints. The common point two thirds down all medians is the arithmetic mean of the vertices."
+    },
+    "g10-ch5-area-triangle-r1": {
+      "pages": {
+        "en": [
+          211,
+          212
+        ],
+        "ta": [
+          218,
+          219
+        ]
+      },
+      "basis": "text",
+      "argument": "Expand the determinant of vectors AB and AC, take absolute value and divide by two. Collecting forward and backward products gives both expressions."
+    },
+    "g10-ch5-collinearity-r1": {
+      "pages": {
+        "en": [
+          213
+        ],
+        "ta": [
+          219
+        ]
+      },
+      "basis": "text",
+      "argument": "The triangle determinant vanishes exactly when forward and backward cyclic sums agree. A zero determinant means dependence of the displacement vectors."
+    },
+    "g10-ch5-area-quadrilateral-r1": {
+      "pages": {
+        "en": [
+          213,
+          214
+        ],
+        "ta": [
+          219,
+          220
+        ]
+      },
+      "basis": "text",
+      "argument": "Summing oriented determinants along a simple boundary cancels the diagonal. Taking absolute value after summing handles either travel direction."
+    },
+    "g10-ch5-inclination-slope-r1": {
+      "pages": {
+        "en": [
+          218,
+          219
+        ],
+        "ta": [
+          225,
+          226
+        ]
+      },
+      "basis": "text",
+      "argument": "For nonvertical lines rise over run equals the tangent of inclination. Distinct points with zero run give no finite slope."
+    },
+    "g10-ch5-parallel-perpendicular-slopes-r1": {
+      "pages": {
+        "en": [
+          221,
+          222
+        ],
+        "ta": [
+          228,
+          229
+        ]
+      },
+      "basis": "text",
+      "argument": "Equal finite slopes give a common direction. Direction vectors (1,m₁) and (1,m₂) have zero dot product precisely for product −1. Treat verticals separately."
+    },
+    "g10-ch5-axes-and-parallel-lines-r1": {
+      "pages": {
+        "en": [
+          227,
+          228
+        ],
+        "ta": [
+          234,
+          235
+        ]
+      },
+      "basis": "text",
+      "argument": "Horizontal motion keeps y fixed and vertical motion keeps x fixed. Substituting zero gives the corresponding axes."
+    },
+    "g10-ch5-slope-intercept-form-r1": {
+      "pages": {
+        "en": [
+          228
+        ],
+        "ta": [
+          235
+        ]
+      },
+      "basis": "text",
+      "argument": "The graph goes through (0,c) and increasing x by one increases y by m."
+    },
+    "g10-ch5-point-slope-and-two-point-r1": {
+      "pages": {
+        "en": [
+          229,
+          230
+        ],
+        "ta": [
+          236,
+          237
+        ]
+      },
+      "basis": "text",
+      "argument": "Use the displacement from the first point. Divide by coordinate differences only if neither is zero."
+    },
+    "g10-ch5-point-slope-and-two-point-two-points": {
+      "pages": {
+        "en": [
+          230
+        ],
+        "ta": [
+          237
+        ]
+      },
+      "basis": "application",
+      "argument": "The cross product of the two displacement vectors vanishes precisely on the line through the distinct given points. Vertical lines are included."
+    },
+    "g10-ch5-intercept-form-r1": {
+      "pages": {
+        "en": [
+          231
+        ],
+        "ta": [
+          238
+        ]
+      },
+      "basis": "text",
+      "argument": "The equation is linear and contains (a,0) and (0,b). Both intercepts must be nonzero."
+    },
+    "g10-ch5-general-form-r1": {
+      "pages": {
+        "en": [
+          236,
+          237
+        ],
+        "ta": [
+          243,
+          245
+        ]
+      },
+      "basis": "text",
+      "argument": "Solving for y with b nonzero gives the slope and constant term directly."
+    },
+    "g10-ch5-general-form-r2": {
+      "pages": {
+        "en": [
+          236
+        ],
+        "ta": [
+          243
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared the general line equation and requirement that a,b are not both zero. The special case is derived. Set b=0 and divide by nonzero a to obtain the displayed vertical line."
+    },
+    "g10-ch5-parallel-perpendicular-general-r1": {
+      "pages": {
+        "en": [
+          236,
+          237
+        ],
+        "ta": [
+          244,
+          245
+        ]
+      },
+      "basis": "text",
+      "argument": "The original normal is (a,b)≠(0,0). Its dot product with (b,−a) vanishes. Vary the constant for each family, excluding coincidence when parallel lines must be distinct."
+    },
+    "g10-ch5-distance-midpoint-centroid-ratio": {
+      "pages": {
+        "en": [
+          210
+        ],
+        "ta": [
+          217
+        ]
+      },
+      "basis": "text",
+      "argument": "Add m/(m+n) of the displacement AB to A. Interchanging endpoints also requires reversing the ratio."
+    },
+    "g10-ch5-general-form-exception": {
+      "pages": {
+        "en": [
+          227,
+          228,
+          236,
+          237
+        ],
+        "ta": [
+          234,
+          235,
+          243,
+          244,
+          245
+        ]
+      },
+      "basis": "text",
+      "argument": "Set the other coordinate equal to zero. If a=b=0 the equation describes everything or nothing."
+    }
+  },
+  "add": {
+    "g10-ch5-distance-midpoint-centroid": [
+      {
+        "id": "ratio",
+        "type": "formula",
+        "title": {
+          "en": "Internal section",
+          "ta": "உட்புறப் பிரிவு"
+        },
+        "tex": "P=\\left(\\frac{nx_1+mx_2}{m+n},\\frac{ny_1+my_2}{m+n}\\right)",
+        "text": {
+          "en": "For AP to PB equal to m to n, both positive, weight B by m. Equal weights give the midpoint.",
+          "ta": "AP மற்றும் PB இன் விகிதம் m க்கு n எனில் இரண்டும் மிகை. B இன் ஆயங்களுக்கு m ஐ எடையாக இடுக. சம எடைகள் நடுப்புள்ளியைத் தரும்."
+        }
+      }
+    ],
+    "g10-ch5-general-form": [
+      {
+        "id": "exception",
+        "type": "rule",
+        "title": {
+          "en": "Intercept exceptions",
+          "ta": "வெட்டுத்துண்டின் சிறப்பு நிலைகள்"
+        },
+        "tex": "x_0=-\\dfrac{c}{a}\\ (a\\ne0),\\qquad y_0=-\\dfrac{c}{b}\\ (b\\ne0)",
+        "text": {
+          "en": "The coefficients a,b cannot both vanish for a line. A parallel equation using the same coefficients and constant gives the same line. A line through the origin cannot use two nonzero intercepts.",
+          "ta": "கோட்டிற்கு a,b இரண்டும் ஒரே நேரத்தில் பூச்சியமாகாது. இணைக்கோட்டுச் சமன்பாட்டில் கெழுக்களும் மாறிலியும் மாறாவிடில் அதே கோடு கிடைக்கும். ஆதிவழிக் கோட்டிற்கு இரு பூச்சியமற்ற வெட்டுத்துண்டுகளைப் பயன்படுத்த இயலாது."
+        }
+      }
+    ]
+  },
+  "notes": {
+    "g10-ch5-collinearity": {
+      "en": "The determinant also vanishes for coincident inputs. Two distinct points are needed to specify a unique line. Vertical lines need no slope calculation.",
+      "ta": "புள்ளிகள் ஒன்றினாலும் அணிக்கோவை பூச்சியம். ஒரே கோட்டை நிர்ணயிக்க இரு வெவ்வேறு புள்ளிகள் தேவை. செங்குத்துக் கோட்டிற்குச் சாய்வைக் கணக்கிட வேண்டியதில்லை."
+    }
+  },
+  "numbered": {}
+}

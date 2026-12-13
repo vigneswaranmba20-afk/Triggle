@@ -1,0 +1,364 @@
+{
+  "evidence": {
+    "g12-ch10-differential-equation-families-r1": {
+      "pages": {
+        "en": [
+          159
+        ],
+        "ta": [
+          167
+        ]
+      },
+      "basis": "application",
+      "argument": "An original first-order example of the definition. Differentiating x²+C returns 2x and the general family on an interval has one arbitrary constant."
+    },
+    "g12-ch10-differential-equation-families-r2": {
+      "pages": {
+        "en": [
+          159
+        ],
+        "ta": [
+          167
+        ]
+      },
+      "basis": "application",
+      "argument": "An example of particular solution. Substitution of the initial value at zero into x²+C fixes the constant to c."
+    },
+    "g12-ch10-first-order-ode-methods-r1": {
+      "pages": {
+        "en": [
+          162,
+          163
+        ],
+        "ta": [
+          170,
+          171
+        ]
+      },
+      "basis": "application",
+      "argument": "The constant function y=c has zero derivative and satisfies the equation whenever h(c)=0 and the right side is defined."
+    },
+    "g12-ch10-first-order-ode-methods-r2": {
+      "pages": {
+        "en": [
+          162
+        ],
+        "ta": [
+          170
+        ]
+      },
+      "basis": "text",
+      "argument": "On a branch with h(y) nonzero divide by h(y) and integrate. Differentiation recovers the equation. Preserve the separate constant branches."
+    },
+    "g12-ch10-first-order-ode-methods-r3": {
+      "pages": {
+        "en": [
+          170
+        ],
+        "ta": [
+          179
+        ]
+      },
+      "basis": "text",
+      "argument": "The multiplier has derivative P times itself. The left side after multiplication is the derivative of the product of multiplier and solution."
+    },
+    "g12-ch10-first-order-ode-methods-r4": {
+      "pages": {
+        "en": [
+          170
+        ],
+        "ta": [
+          179,
+          180
+        ]
+      },
+      "basis": "text",
+      "argument": "With continuous coefficients, μ is the positive exponential of an antiderivative of P. The product derivative (μy)′ equals μQ. Integrate including the arbitrary constant then divide by μ."
+    },
+    "g12-ch10-first-order-ode-methods-r5": {
+      "pages": {
+        "en": [
+          176
+        ],
+        "ta": [
+          186
+        ]
+      },
+      "basis": "text",
+      "argument": "The book allows a signed proportionality constant. Taking it as −k with k positive gives thermal relaxation and the equilibrium T = ambient temperature."
+    },
+    "g12-ch10-first-order-ode-methods-r6": {
+      "pages": {
+        "en": [
+          177,
+          178
+        ],
+        "ta": [
+          187,
+          188
+        ]
+      },
+      "basis": "text",
+      "argument": "Solute rate equals inflow concentration times inflow rate minus outflow rate times the well-mixed concentration x/V. Volume must remain positive and units consistent."
+    },
+    "g12-ch10-first-order-ode-methods-homogeneous": {
+      "pages": {
+        "en": [
+          166,
+          167
+        ],
+        "ta": [
+          175,
+          176
+        ]
+      },
+      "basis": "text",
+      "argument": "For x≠0, y=vx gives y′=v+xv′. This yields the displayed separable equation. Check F(v)=v for constant ratios before dividing."
+    },
+    "g12-ch10-differential-equation-families-equation": {
+      "pages": {
+        "en": [
+          149,
+          153
+        ],
+        "ta": [
+          157,
+          160
+        ]
+      },
+      "basis": "text",
+      "argument": "Count independent variables, not the number of derivatives."
+    },
+    "g12-ch10-differential-equation-families-degree": {
+      "pages": {
+        "en": [
+          150,
+          151
+        ],
+        "ta": [
+          157,
+          158
+        ]
+      },
+      "basis": "text",
+      "argument": "The fifth power belongs to a lower derivative and cannot determine the degree."
+    },
+    "g12-ch10-differential-equation-families-linear": {
+      "pages": {
+        "en": [
+          153,
+          154
+        ],
+        "ta": [
+          161,
+          162
+        ]
+      },
+      "basis": "text",
+      "argument": "Superposition of solutions holds for the homogeneous linear case. A product produces extra cross terms."
+    },
+    "g12-ch10-differential-equation-families-formation": {
+      "pages": {
+        "en": [
+          155,
+          156,
+          157,
+          159
+        ],
+        "ta": [
+          162,
+          164,
+          165,
+          167
+        ]
+      },
+      "basis": "text",
+      "argument": "Twice differentiating eliminates both constants. Integrating twice recovers the family."
+    },
+    "g12-ch10-first-order-ode-methods-substitution": {
+      "pages": {
+        "en": [
+          163,
+          164
+        ],
+        "ta": [
+          172,
+          173
+        ]
+      },
+      "basis": "text",
+      "argument": "Differentiate the substitution and substitute back. Division by the right side can lose its zeros."
+    },
+    "g12-ch10-first-order-ode-methods-scale": {
+      "pages": {
+        "en": [
+          166,
+          167
+        ],
+        "ta": [
+          175,
+          176
+        ]
+      },
+      "basis": "text",
+      "argument": "Common powers cancel. In y=vx a constant v gives y′=v."
+    },
+    "g12-ch10-first-order-ode-methods-growth": {
+      "pages": {
+        "en": [
+          174,
+          175,
+          176
+        ],
+        "ta": [
+          184,
+          185,
+          186
+        ]
+      },
+      "basis": "text",
+      "argument": "Divide by the initial amount and solve for a ratio of two or one half."
+    },
+    "g12-ch10-first-order-ode-methods-reverse": {
+      "pages": {
+        "en": [
+          171,
+          173
+        ],
+        "ta": [
+          180,
+          182
+        ]
+      },
+      "basis": "text",
+      "argument": "Differentiate the product Mx with respect to y. The extra term is MPx."
+    }
+  },
+  "add": {
+    "g12-ch10-differential-equation-families": [
+      {
+        "id": "equation",
+        "type": "definition",
+        "title": {
+          "en": "Ordinary and partial differential equations",
+          "ta": "சாதாரண மற்றும் பகுதி வகைக்கெழுச் சமன்பாடுகள்"
+        },
+        "tex": "",
+        "text": {
+          "en": "A differential equation relates an unknown function and its derivatives. Ordinary derivatives in one independent variable give an ODE. Partial derivatives of a function of several variables give a PDE.",
+          "ta": "தெரியாத சார்பையும் அதன் வகைக்கெழுக்களையும் தொடர்புபடுத்துவது வகைக்கெழுச் சமன்பாடு. ஒரு சாரா மாறியில் சாதாரண வகைக்கெழுக்கள் இருந்தால் சாதாரணச் சமன்பாடு. பல மாறிச் சார்பில் பகுதி வகைக்கெழுக்கள் இருந்தால் பகுதி வகைக்கெழுச் சமன்பாடு."
+        }
+      },
+      {
+        "id": "degree",
+        "type": "definition",
+        "title": {
+          "en": "Order and degree",
+          "ta": "வரிசையும் படியும்"
+        },
+        "tex": "(y'')^3+(y')^5=x",
+        "text": {
+          "en": "Order is the highest derivative order, here two. For polynomial dependence on derivatives the power of that highest derivative gives degree, here three. A term sin(y′) can make degree undefined.",
+          "ta": "மிக உயர்ந்த வகைக்கெழுவின் வரிசை இங்கு இரண்டு. வகைக்கெழுக்களில் பல்லுறுப்புக்கோவையாக இருந்தால் உயர்ந்த வரிசை வகைக்கெழுவின் அடுக்கு படி ஆகும். இங்கு மூன்று. sin(y′) போன்ற உறுப்பால் படி வரையறுக்க இயலாமல் போகலாம்."
+        }
+      },
+      {
+        "id": "linear",
+        "type": "definition",
+        "title": {
+          "en": "Linear, nonlinear and homogeneous",
+          "ta": "நேரியல், நேரியலற்ற மற்றும் ஒருபடித்தான சமன்பாடுகள்"
+        },
+        "tex": "\\sum_{j=0}^n a_j(x)y^{(j)}=g(x)",
+        "text": {
+          "en": "Linear terms have coefficients independent of y and its derivatives. The linear equation is homogeneous if g vanishes identically. A product yy′ makes an equation nonlinear.",
+          "ta": "நேரியல் சமன்பாட்டில் கெழுக்கள் y மற்றும் அதன் வகைக்கெழுக்களைச் சாராது. g எங்கும் பூச்சியமெனில் நேரியல் சமன்பாடு ஒருபடித்தானது. yy′ என்ற பெருக்கல் நேரியலற்றது."
+        }
+      },
+      {
+        "id": "formation",
+        "type": "rule",
+        "title": {
+          "en": "Form and verify a solution",
+          "ta": "சமன்பாடு அமைத்தலும் தீர்வைச் சரிபார்த்தலும்"
+        },
+        "tex": "y=Ax+B\\Rightarrow y''=0",
+        "text": {
+          "en": "Differentiate and eliminate independent arbitrary constants to form the equation. A solution has the required derivatives and satisfies it throughout an interval. Check the original conditions too.",
+          "ta": "வகையிட்டு சார்பற்ற தன்னிச்சை மாறிலிகளை நீக்கிச் சமன்பாட்டை அமைக்கவும். தீர்வுக்குத் தேவையான வகைக்கெழுக்கள் இருந்து இடைவெளி முழுவதும் சமன்பாட்டை நிறைவு செய்ய வேண்டும். தொடக்க நிபந்தனைகளையும் சோதிக்கவும்."
+        }
+      }
+    ],
+    "g12-ch10-first-order-ode-methods": [
+      {
+        "id": "substitution",
+        "type": "rule",
+        "title": {
+          "en": "Linear substitution",
+          "ta": "நேரியல் பிரதியீடு"
+        },
+        "tex": "y'=F(ax+by+c)\\Rightarrow u'=a+bF(u)",
+        "text": {
+          "en": "Set u = ax+by+c with b nonzero. Separate only after checking constant solutions of the transformed equation. Then solve for y.",
+          "ta": "b பூச்சியமல்ல எனில் u = ax+by+c என்க. மாற்றிய சமன்பாட்டின் மாறிலித் தீர்வுகளைச் சோதித்த பிறகே பிரிக்கவும். பின்னர் y ஐக் காண்க."
+        }
+      },
+      {
+        "id": "scale",
+        "type": "definition",
+        "title": {
+          "en": "Homogeneity under scaling",
+          "ta": "அளவு மாற்றத்தில் சமபடித்தன்மை"
+        },
+        "tex": "H(tx,ty)=t^n H(x,y)",
+        "text": {
+          "en": "Use admissible scales. A quotient of equal-degree homogeneous functions with nonzero denominator has degree zero. This leads to a ratio substitution on x ≠ 0. Check straight lines with F(v) = v before division.",
+          "ta": "அனுமதிக்கப்பட்ட அளவுகளில் ஒரே படியுள்ள சமபடித்தான சார்புகளின் ஈவு பூச்சியப் படி உடையது. பகுதி பூச்சியமல்ல. x ≠ 0 எனில் விகிதத்தைப் பிரதியிடுக. வகுக்கும் முன் F(v) = v தரும் நேர்க்கோடுகளைச் சோதிக்கவும்."
+        }
+      },
+      {
+        "id": "growth",
+        "type": "formula",
+        "title": {
+          "en": "Growth and radioactive decay",
+          "ta": "வளர்ச்சியும் கதிரியக்கச் சிதைவும்"
+        },
+        "tex": "N'=kN,\\quad N=N_0e^{kt}",
+        "text": {
+          "en": "Assume constant proportional rate and positive initial amount. Positive k gives doubling time «\\dfrac{\\ln 2}{k}». Negative k gives half-life −«\\dfrac{\\ln 2}{k}». At zero rate the amount stays fixed.",
+          "ta": "விகித மாறிலி நிலையானது, தொடக்க அளவு மிகை. k மிகையெனில் இரட்டிப்பு நேரம் «\\dfrac{\\ln 2}{k}». குறையெனில் அரை ஆயுள் −«\\dfrac{\\ln 2}{k}». பூச்சிய வீதத்தில் அளவு மாறாது."
+        }
+      },
+      {
+        "id": "reverse",
+        "type": "formula",
+        "title": {
+          "en": "When x depends on y",
+          "ta": "x சார்பு மாறியாக இருக்கும்போது"
+        },
+        "tex": "\\begin{aligned}\\dfrac{dx}{dy}+P(y)x&=Q(y)\\\\M&=e^{\\int P(y)\\,dy}\\\\Mx&=\\int M Q(y)\\,dy+C\\end{aligned}",
+        "text": {
+          "en": "Use an interval of continuous coefficients. If switching from «\\dfrac{dy}{dx}» to its reciprocal, first check that the derivative is nonzero and check any lost constant solutions.",
+          "ta": "கெழுக்கள் தொடரும் இடைவெளியைப் பயன்படுத்துக. «\\dfrac{dy}{dx}» இன் தலைகீழை எடுக்கும் முன் வகைக்கெழு பூச்சியமல்ல என்பதை உறுதி செய்து விடுபடும் மாறிலித் தீர்வுகளையும் சோதிக்கவும்."
+        }
+      }
+    ]
+  },
+  "notes": {},
+  "numbered": {
+    "d1": "g12-ch10-differential-equation-families-equation",
+    "d2": "g12-ch10-differential-equation-families-degree",
+    "d3": "g12-ch10-differential-equation-families-degree",
+    "d4": "g12-ch10-differential-equation-families-equation",
+    "d5": "g12-ch10-differential-equation-families-equation",
+    "d6": "g12-ch10-differential-equation-families-linear",
+    "d7": "g12-ch10-differential-equation-families-linear",
+    "d8": "g12-ch10-differential-equation-families-linear",
+    "d9": "g12-ch10-differential-equation-families-formation",
+    "d12": "g12-ch10-first-order-ode-methods-scale",
+    "d10": "g12-ch10-differential-equation-families-r1",
+    "d11": "g12-ch10-differential-equation-families-r2",
+    "d13": "g12-ch10-first-order-ode-methods-homogeneous",
+    "t1": "g12-ch10-first-order-ode-methods-homogeneous"
+  }
+}

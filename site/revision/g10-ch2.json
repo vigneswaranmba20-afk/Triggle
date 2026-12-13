@@ -27,7 +27,7 @@
         "en": "a and b are integers. The quotient q and remainder r are unique when b is positive.",
         "ta": "a, b முழுக்கள். b மிகை எனில் ஈவு q, மீதி r ஆகியவை தனித்தவை."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 5,
@@ -71,7 +71,7 @@
         "\\gcd(a,b)=\\gcd(b,r),\\quad a=bq+r"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -86,6 +86,20 @@
             "en": "For positive integers a > b, every common divisor divides their difference. Adding b back shows the converse.",
             "ta": "a > b என்ற மிகை முழு எண்களின் ஒவ்வொரு பொது வகுத்தியும் அவற்றின் வித்தியாசத்தை வகுக்கும். மீண்டும் b ஐக் கூட்டினால் மறுதலையும் கிடைக்கும்."
           }
+        },
+        {
+          "id": "three",
+          "type": "rule",
+          "title": {
+            "en": "HCF of three numbers",
+            "ta": "மூன்று எண்களின் மீப்பெரு பொது வகுத்தி"
+          },
+          "tex": "\\gcd(a,b,c)=\\gcd(\\gcd(a,b),c)",
+          "text": {
+            "en": "For positive integers combine the first two, then the third. Use the same method for more inputs.",
+            "ta": "மிகை முழு எண்களில் முதலில் இரண்டின் மீப்பெரு பொது வகுத்தியைக் கண்டு பிறகு மூன்றாவதுடன் சேர்த்துக் காண்க. மேலும் எண்களுக்கும் இதைத் தொடரலாம்."
+          },
+          "supplement": true
         }
       ],
       "application": {
@@ -133,7 +147,7 @@
         "en": "For positive integers a and b, work backwards through the divisions to find one pair of integer coefficients.",
         "ta": "a, b மிகை முழுக்கள் எனில் வகுத்தல் படிகளைப் பின்னோக்கிப் பயன்படுத்தி முழு எண் கெழுக்களைக் காண்க."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": -6,
@@ -178,7 +192,7 @@
         "\\gcd(a,b)\\operatorname{lcm}(a,b)=ab,\\quad a,b\\in\\mathbb Z_{>0}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -251,7 +265,7 @@
         "45\\bmod 7=3"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 2,
@@ -295,7 +309,7 @@
         "a\\equiv b\\pmod m\\iff m\\mid(a-b),\\quad m\\in\\mathbb Z_{>0}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -323,6 +337,20 @@
             "en": "If integers a and b are congruent modulo a positive integer m, these statements hold for any integer c. Cancellation needs a separate check.",
             "ta": "a, b என்ற முழு எண்கள் மட்டு m இல் ஒருங்கிசைவானவை என்க. m ஒரு மிகை முழு எண் எனில் எந்த முழு எண் c க்கும் இவை பொருந்தும். பொதுக் காரணியை நீக்கும் முன் அது செல்லுமா எனச் சரிபார்க்கவும்."
           }
+        },
+        {
+          "id": "cancellation",
+          "type": "rule",
+          "title": {
+            "en": "When cancellation fails",
+            "ta": "நீக்கல் தவறும் நிலை"
+          },
+          "tex": "2\\cdot1\\equiv2\\cdot4\\pmod6,\\qquad1\\not\\equiv4\\pmod6",
+          "text": {
+            "en": "A common factor coprime to the modulus can always be cancelled. Congruence is reflexive, symmetric and transitive for a fixed positive modulus.",
+            "ta": "மட்டுடன் சார்பகாவான பொதுக் காரணியை நீக்கலாம். நிலையான மிகை மட்டில் ஒருங்கிசைவுக்குத் தற்சார்பு, சமச்சீர், கடப்புப் பண்புகள் உண்டு."
+          },
+          "supplement": true
         }
       ],
       "application": {
@@ -367,7 +395,7 @@
         "a_n=3n-1"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 17,
@@ -411,7 +439,7 @@
         "\\begin{aligned}a_1&=1,\\quad a_2=1\\\\a_n&=a_{n-1}+a_{n-2},\\quad n\\ge 3\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 13,
@@ -455,7 +483,7 @@
         "a,\\ a+d,\\ a+2d,\\ a+3d"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": -4,
@@ -499,8 +527,24 @@
         "a_n=a+(n-1)d"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "length",
+          "type": "formula",
+          "title": {
+            "en": "Counting terms in a finite A.P.",
+            "ta": "முடிவுறு கூட்டுத்தொடர் வரிசையின் உறுப்பெண்ணிக்கை"
+          },
+          "tex": "n=1+\\dfrac{l-a}{d},\\qquad d\\ne0",
+          "text": {
+            "en": "The proposed last term l is reached only if n is a positive integer. If d = 0 all terms equal a and endpoints alone cannot give the count. Adding a constant preserves d. Scaling multiplies d by the same factor.",
+            "ta": "n மிகை முழு எண் எனில் மட்டுமே கடைசி உறுப்பு l ஐ அடையலாம். d = 0 எனில் எல்லா உறுப்புகளும் a. முனைகளால் மட்டும் எண்ணிக்கை தெரியாது. மாறிலியைக் கூட்டினால் d மாறாது. பெருக்கினால் d உம் அதே மடங்காகும்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 26,
         "trap": 28,
@@ -548,8 +592,24 @@
         "S_n=\\frac n2[2a+(n-1)d]"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "recover",
+          "type": "rule",
+          "title": {
+            "en": "A term from partial sums",
+            "ta": "பகுதிக் கூடுதல்களிலிருந்து உறுப்பு"
+          },
+          "tex": "a_n=S_n-S_{n-1},\\qquad S_0=0",
+          "text": {
+            "en": "A sequence gives ordered terms, while its series adds them. Subtract successive sums to recover any term, even the first.",
+            "ta": "தொடர்வரிசை வரிசைப்படுத்திய உறுப்புகளைத் தரும். தொடர் அவற்றைக் கூட்டும். அடுத்தடுத்த கூடுதல்களைக் கழித்து முதல் உறுப்பு உட்பட எந்த உறுப்பையும் பெறலாம்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 55,
         "stem": {
@@ -593,7 +653,7 @@
         "a_n=ar^{n-1}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 24,
@@ -638,7 +698,7 @@
         "S_n=na\\quad(r=1)"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 15,
@@ -686,7 +746,7 @@
         "en": "For a nonzero first term the infinite series converges exactly when the absolute value of r is below one.",
         "ta": "முதல் உறுப்பு பூச்சியமற்றபோது r இன் தனிமதிப்பு ஒன்றைவிடக் குறைவாக இருந்தால் மட்டுமே முடிவிலித் தொடர் ஒருங்கும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 20,
@@ -732,7 +792,7 @@
         "\\sum_{k=1}^n k^3=\\left(\\frac{n(n+1)}2\\right)^2"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {

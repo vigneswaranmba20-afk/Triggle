@@ -1,0 +1,528 @@
+{
+  "evidence": {
+    "g9-ch4-section-4.1-r1": {
+      "pages": {
+        "en": [
+          144,
+          145
+        ],
+        "ta": [
+          156,
+          157
+        ]
+      },
+      "basis": "text",
+      "argument": "The two rays OA and OB have shared endpoint O, the middle letter in the angle name."
+    },
+    "g9-ch4-section-4.1-line": {
+      "pages": {
+        "en": [
+          146
+        ],
+        "ta": [
+          157
+        ]
+      },
+      "basis": "text",
+      "argument": "The adjacent turns form a straight angle because the outer arms point in opposite directions."
+    },
+    "g9-ch4-section-4.2-r1": {
+      "pages": {
+        "en": [
+          148
+        ],
+        "ta": [
+          159
+        ]
+      },
+      "basis": "text",
+      "argument": "A parallel through a triangle vertex transfers the other two interior angles by alternate angles and completes a straight angle."
+    },
+    "g9-ch4-section-4.2-r2": {
+      "pages": {
+        "en": [
+          148
+        ],
+        "ta": [
+          159
+        ]
+      },
+      "basis": "text",
+      "argument": "Subtract the interior angle at C from 180 degrees using the triangle angle sum."
+    },
+    "g9-ch4-section-4.3-r1": {
+      "pages": {
+        "en": [
+          150,
+          151
+        ],
+        "ta": [
+          161,
+          162
+        ]
+      },
+      "basis": "text",
+      "argument": "An internal diagonal of a simple quadrilateral forms two triangles with a combined angle sum of 360 degrees."
+    },
+    "g9-ch4-section-4.3-opposite-sides": {
+      "pages": {
+        "en": [
+          159
+        ],
+        "ta": [
+          170
+        ]
+      },
+      "basis": "text",
+      "argument": "Parallel sides give equal alternate angles. ASA across diagonal AC matches AB with CD and BC with DA."
+    },
+    "g9-ch4-section-4.3-diagonal": {
+      "pages": {
+        "en": [
+          159
+        ],
+        "ta": [
+          171
+        ]
+      },
+      "basis": "text",
+      "argument": "The endpoint angles on the shared diagonal agree in reverse order by parallelism. ASA gives ABC congruent to CDA."
+    },
+    "g9-ch4-section-4.3-opposite-angles": {
+      "pages": {
+        "en": [
+          160
+        ],
+        "ta": [
+          171
+        ]
+      },
+      "basis": "text",
+      "argument": "Adjacent angles have sum 180 degrees by parallelism, so angles opposite each other are supplements of the same angle."
+    },
+    "g9-ch4-section-4.3-midpoint": {
+      "pages": {
+        "en": [
+          160
+        ],
+        "ta": [
+          172
+        ]
+      },
+      "basis": "text",
+      "argument": "Take vertices 0, u, u+v and v for noncollinear u and v. Both diagonal midpoints are (u+v)/2."
+    },
+    "g9-ch4-section-4.3-equal-areas": {
+      "pages": {
+        "en": [
+          161
+        ],
+        "ta": [
+          173
+        ]
+      },
+      "basis": "text",
+      "argument": "A rectangle is a parallelogram. A shared base and the same pair of parallels fix both the base length and the perpendicular distance, so both areas equal bh."
+    },
+    "g9-ch4-section-4.3-triangle-area": {
+      "pages": {
+        "en": [
+          161
+        ],
+        "ta": [
+          173
+        ]
+      },
+      "basis": "text",
+      "argument": "Both triangles have one half the product of the common base and distance between parallels."
+    },
+    "g9-ch4-section-4.4-r1": {
+      "pages": {
+        "en": [
+          165,
+          166
+        ],
+        "ta": [
+          176,
+          177
+        ]
+      },
+      "basis": "text",
+      "argument": "A diameter consists of two collinear radii sharing the centre."
+    },
+    "g9-ch4-section-4.4-circumcircle": {
+      "pages": {
+        "en": [
+          168
+        ],
+        "ta": [
+          179,
+          180
+        ]
+      },
+      "basis": "text",
+      "argument": "The perpendicular bisectors are not parallel since the points are noncollinear. Their intersection is equidistant from all three points and every possible centre lies on both."
+    },
+    "g9-ch4-section-4.5-r1": {
+      "pages": {
+        "en": [
+          169
+        ],
+        "ta": [
+          180
+        ]
+      },
+      "basis": "text",
+      "argument": "Only the perpendicular from the centre to a chord. M must be the foot on AB. The right triangles have equal radii and share OM, giving AM = MB."
+    },
+    "g9-ch4-section-4.5-central": {
+      "pages": {
+        "en": [
+          170
+        ],
+        "ta": [
+          182,
+          183
+        ]
+      },
+      "basis": "text",
+      "argument": "Two pairs of radii and the equal chords give SSS congruence for the nondegenerate triangles. Equal diameters are a separate straight-angle case."
+    },
+    "g9-ch4-section-4.5-distance": {
+      "pages": {
+        "en": [
+          171,
+          172
+        ],
+        "ta": [
+          183
+        ]
+      },
+      "basis": "text",
+      "argument": "For a non-diameter chord the half chord and the distance are legs of a right triangle with radius as hypotenuse. For a diameter the distance is zero."
+    },
+    "g9-ch4-section-4.5-arc": {
+      "pages": {
+        "en": [
+          173,
+          174
+        ],
+        "ta": [
+          184,
+          185
+        ]
+      },
+      "basis": "text",
+      "argument": "Join the centre to all three points. The isosceles base angles at the vertex contribute twice their sum or difference to the intercepted arc. The arc opposite the vertex can be major."
+    },
+    "g9-ch4-section-4.5-segment": {
+      "pages": {
+        "en": [
+          175
+        ],
+        "ta": [
+          186
+        ]
+      },
+      "basis": "text",
+      "argument": "Apply the central angle result twice to the same intercepted arc."
+    },
+    "g9-ch4-section-4.6-r1": {
+      "pages": {
+        "en": [
+          177
+        ],
+        "ta": [
+          188
+        ]
+      },
+      "basis": "text",
+      "argument": "For a convex cyclic quadrilateral in boundary order, opposite inscribed angles intercept arcs totalling 360 degrees, so each opposite pair sums to 180 degrees."
+    },
+    "g9-ch4-section-4.6-outside": {
+      "pages": {
+        "en": [
+          178
+        ],
+        "ta": [
+          189
+        ]
+      },
+      "basis": "text",
+      "argument": "Both angles are supplementary to the interior angle at C by the linear pair and the cyclic angle theorem respectively."
+    },
+    "g9-ch4-section-4.7-r1": {
+      "pages": {
+        "en": [
+          180,
+          181,
+          183,
+          185
+        ],
+        "ta": [
+          192,
+          193,
+          195,
+          197
+        ]
+      },
+      "basis": "text",
+      "argument": "For nondegenerate triangles, equidistance from vertices or sides gives concurrence of perpendicular or internal angle bisectors. Median concurrence follows by averaging coordinates. For altitudes two orthogonality equations imply the third by subtraction."
+    },
+    "g9-ch4-section-4.7-median": {
+      "pages": {
+        "en": [
+          181
+        ],
+        "ta": [
+          193
+        ]
+      },
+      "basis": "text",
+      "argument": "With M the midpoint of BC, the centroid is A+(2/3)(M−A). This makes the distance ratio 2 to 1."
+    },
+    "g9-ch4-section-4.2-parallel": {
+      "pages": {
+        "en": [
+          145,
+          146,
+          147
+        ],
+        "ta": [
+          156,
+          157,
+          158
+        ]
+      },
+      "basis": "text",
+      "argument": "Use one parallel through the second intersection. Equality of the specified angle forces the second line to be that parallel."
+    },
+    "g9-ch4-section-4.2-congruence": {
+      "pages": {
+        "en": [
+          148,
+          149
+        ],
+        "ta": [
+          159,
+          160
+        ]
+      },
+      "basis": "text",
+      "argument": "The remaining angle is determined by 180°. In the right case the missing leg follows by Pythagoras."
+    },
+    "g9-ch4-section-4.3-families": {
+      "pages": {
+        "en": [
+          151,
+          152,
+          153,
+          156,
+          157
+        ],
+        "ta": [
+          162,
+          163,
+          164,
+          167,
+          168
+        ]
+      },
+      "basis": "text",
+      "argument": "Use triangle congruence for the rectangle diagonals and the perpendicular bisector property for the rhombus. A nonsquare rectangle refutes the converse to square implies rectangle."
+    },
+    "g9-ch4-section-4.4-sector": {
+      "pages": {
+        "en": [
+          165,
+          166,
+          167
+        ],
+        "ta": [
+          176,
+          177,
+          178
+        ]
+      },
+      "basis": "text",
+      "argument": "The chord length is bounded by the sum of two radii, with equality only through the centre."
+    },
+    "g9-ch4-section-4.5-converses": {
+      "pages": {
+        "en": [
+          169,
+          170,
+          171,
+          172
+        ],
+        "ta": [
+          180,
+          181,
+          182,
+          183
+        ]
+      },
+      "basis": "text",
+      "argument": "The centre is equidistant from both endpoints. For a diameter its midpoint is the centre, so those two points cannot define a line. SAS or equal half-chords prove the remaining converses."
+    },
+    "g9-ch4-section-4.6-cyclic": {
+      "pages": {
+        "en": [
+          177
+        ],
+        "ta": [
+          188
+        ]
+      },
+      "basis": "text",
+      "argument": "The fourth vertex lies on the opposite arc seeing the shared diagonal at the supplementary angle. An oblique parallelogram fails the opposite-angle test."
+    },
+    "g9-ch4-section-4.7-centres": {
+      "pages": {
+        "en": [
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186
+        ],
+        "ta": [
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198
+        ]
+      },
+      "basis": "text",
+      "argument": "Perpendicular bisectors enforce equal vertex distances. Angle bisectors enforce equal perpendicular distances to sides. A right triangle has orthocentre at its right-angle vertex."
+    }
+  },
+  "add": {
+    "g9-ch4-section-4.2": [
+      {
+        "id": "parallel",
+        "type": "rule",
+        "title": {
+          "en": "Angles and a transversal",
+          "ta": "கோணங்களும் குறுக்குவெட்டியும்"
+        },
+        "tex": "",
+        "text": {
+          "en": "Complementary angles total 90°, supplementary angles 180°. A transversal cuts lines at distinct points. For parallel lines corresponding and alternate interior angles match, while same-side interior angles are supplementary. Each test also detects parallelism.",
+          "ta": "நிரப்புக் கோணங்களின் கூடுதல் 90°, மிகைநிரப்புக் கோணங்களின் கூடுதல் 180°. குறுக்குவெட்டி வெவ்வேறு புள்ளிகளில் கோடுகளை வெட்டும். இணைக்கோடுகளில் ஒத்த கோணங்களும் ஒன்றுவிட்ட உட்கோணங்களும் சமம். ஒரே பக்க உட்கோணங்களின் கூடுதல் 180°. மறுதலைகளும் பொருந்தும்."
+        }
+      },
+      {
+        "id": "congruence",
+        "type": "rule",
+        "title": {
+          "en": "Congruence tests",
+          "ta": "சர்வசமச் சோதனைகள்"
+        },
+        "tex": "",
+        "text": {
+          "en": "Match corresponding vertices. Three sides, two sides and their included angle, or two angles and a corresponding side fix a triangle up to congruence. In right triangles use the hypotenuse and a matching leg. Angles alone allow scaling.",
+          "ta": "ஒத்த முனைகளைப் பொருத்துக. மூன்று பக்கங்கள், இரு பக்கங்களும் இடைக்கோணமும் அல்லது இரு கோணங்களும் ஓர் ஒத்த பக்கமும் சர்வசமத்தை உறுதிசெய்யும். செங்கோண முக்கோணங்களுக்கு கர்ணமும் ஓர் ஒத்த பக்கமும் போதும். கோணங்கள் மட்டும் அளவை நிர்ணயிக்காது."
+        }
+      }
+    ],
+    "g9-ch4-section-4.3": [
+      {
+        "id": "families",
+        "type": "definition",
+        "title": {
+          "en": "Quadrilateral families",
+          "ta": "நாற்கர வகைகள்"
+        },
+        "tex": "",
+        "text": {
+          "en": "A trapezium needs at least one parallel opposite pair. Equal legs give the isosceles case. A kite has two pairs of equal adjacent sides. A rectangle has four right angles. A rhombus has four equal sides. A square has both properties. Rectangle diagonals are equal and rhombus diagonals are perpendicular.",
+          "ta": "சரிவகத்திற்குக் குறைந்தது ஒரு சோடி எதிர்ப்பக்கங்கள் இணை. பக்கவாட்டுப் பக்கங்கள் சமமெனில் இருசமபக்கச் சரிவகம். பட்டத்திற்கு இரு சோடி சம அடுத்தடுத்த பக்கங்கள் உண்டு. செவ்வகத்தில் நான்கு செங்கோணங்கள். சாய்சதுரத்தில் நான்கு சம பக்கங்கள். சதுரத்திற்கு இரண்டும் உண்டு. செவ்வக மூலைவிட்டங்கள் சமம். சாய்சதுர மூலைவிட்டங்கள் செங்குத்து."
+        }
+      }
+    ],
+    "g9-ch4-section-4.4": [
+      {
+        "id": "sector",
+        "type": "definition",
+        "title": {
+          "en": "Diameter, sector and segment",
+          "ta": "விட்டம், வட்டக்கோணப்பகுதி மற்றும் வட்டத்துண்டு"
+        },
+        "tex": "",
+        "text": {
+          "en": "A diameter is the longest chord and passes through the centre. Two radii and an arc enclose a sector. A chord and an arc enclose a segment. The shorter arc is minor and the longer major. A diameter separates semicircles.",
+          "ta": "மையம் வழிச் செல்லும் மிக நீண்ட நாண் விட்டம். இரு ஆரங்களும் ஒரு வில்லும் வட்டக்கோணப்பகுதியை அடைக்கும். நாணும் வில்லும் வட்டத்துண்டை அடைக்கும். சிறிய வில் சிறுவில், பெரிய வில் பெருவில். விட்டம் இரு அரைவட்டங்களாகப் பிரிக்கும்."
+        }
+      }
+    ],
+    "g9-ch4-section-4.5": [
+      {
+        "id": "converses",
+        "type": "theorem",
+        "title": {
+          "en": "Converse chord tests",
+          "ta": "நாண் தேற்றங்களின் மறுதலைகள்"
+        },
+        "tex": "",
+        "text": {
+          "en": "Join the centre to the midpoint of a chord other than a diameter. The joining line is perpendicular to the chord. In one circle either equal smaller central angles or equal distances from the centre imply equal chords.",
+          "ta": "விட்டமல்லாத நாணின் நடுப்புள்ளியை மையத்துடன் இணைத்தால் அக்கோடு நாணுக்குச் செங்குத்து. ஒரே வட்டத்தில் சமமான சிறிய மையக்கோணங்கள் அல்லது மையத்திலிருந்து சமமான தொலைவுகள் சம நாண்களைத் தரும்."
+        }
+      }
+    ],
+    "g9-ch4-section-4.6": [
+      {
+        "id": "cyclic",
+        "type": "theorem",
+        "title": {
+          "en": "Converse cyclic test",
+          "ta": "வட்ட நாற்கரச் சோதனையின் மறுதலை"
+        },
+        "tex": "",
+        "text": {
+          "en": "A convex quadrilateral with one pair of supplementary opposite angles is cyclic. Supplementary adjacent angles alone do not suffice.",
+          "ta": "குவிவு நாற்கரத்தில் ஒரு சோடி எதிர்க்கோணங்களின் கூடுதல் 180° எனில் அது வட்ட நாற்கரம். அடுத்தடுத்த கோணங்களின் கூடுதல் மட்டும் 180° ஆனால் போதாது."
+        }
+      }
+    ],
+    "g9-ch4-section-4.7": [
+      {
+        "id": "centres",
+        "type": "rule",
+        "title": {
+          "en": "Four centres and their constructions",
+          "ta": "நான்கு மையங்களும் அவற்றின் வரைவுகளும்"
+        },
+        "tex": "",
+        "text": {
+          "en": "Intersect medians for the centroid, altitudes for the orthocentre, perpendicular bisectors for the circumcentre and internal angle bisectors for the incentre. Extend sides for altitudes if needed. For the incircle drop a perpendicular to a side for the radius. For the circumcircle use a vertex.",
+          "ta": "நடுக்கோடுகளால் நடுக்கோட்டு மையம், குத்துக்கோடுகளால் குத்துக்கோட்டு மையம், செங்குத்து இருசமவெட்டிகளால் சுற்றுவட்ட மையம், உட்கோண இருசமவெட்டிகளால் உள்வட்ட மையம் கிடைக்கும். தேவைப்பட்டால் பக்கங்களை நீட்டுக. உள்வட்ட ஆரத்திற்கு மையத்திலிருந்து பக்கத்திற்குச் செங்குத்தும் சுற்றுவட்ட ஆரத்திற்கு முனையுடன் இணைக்கும் கோட்டுத்துண்டும் வரைக."
+        }
+      }
+    ]
+  },
+  "notes": {},
+  "numbered": {
+    "c2": "g9-ch4-section-4.3-equal-areas",
+    "c1": "g9-ch4-section-4.3-triangle-area",
+    "t1": "g9-ch4-section-4.3-opposite-sides",
+    "t2": "g9-ch4-section-4.3-diagonal",
+    "t3": "g9-ch4-section-4.3-opposite-angles",
+    "t4": "g9-ch4-section-4.3-midpoint",
+    "t5": "g9-ch4-section-4.3-equal-areas",
+    "t6": "g9-ch4-section-4.4-circumcircle",
+    "t7": "g9-ch4-section-4.5-r1",
+    "t8": "g9-ch4-section-4.5-central",
+    "t9": "g9-ch4-section-4.5-distance",
+    "t10": "g9-ch4-section-4.5-arc",
+    "t11": "g9-ch4-section-4.5-segment",
+    "t12": "g9-ch4-section-4.6-r1",
+    "t13": "g9-ch4-section-4.6-outside"
+  }
+}

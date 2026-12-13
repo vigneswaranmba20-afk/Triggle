@@ -24,7 +24,7 @@
         "\\bar x=\\dfrac{\\sum x_i}{n},\\qquad\\bar x=\\dfrac{\\sum f_ix_i}{N}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 7,
@@ -71,7 +71,7 @@
         "en": "L is the largest and S the smallest observation. The coefficient requires L + S ≠ 0.",
         "ta": "L மிகப்பெரிய மதிப்பு, S மிகச்சிறிய மதிப்பு. கெழுவுக்கு L + S ≠ 0 தேவை."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 15,
@@ -115,7 +115,7 @@
         "d_i=x_i-\\bar x,\\qquad\\sum d_i=0,\\qquad d_i^2\\ge0"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": -2,
@@ -162,7 +162,7 @@
         "en": "Use all n observations in the population, n > 0. Variance has squared units.",
         "ta": "தொகுதியின் அனைத்து n தரவுகளையும் பயன்படுத்துக, n > 0. விலக்க வர்க்கச் சராசரி சதுர அலகில் அமையும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 4,
@@ -206,7 +206,7 @@
         "\\sigma=\\sqrt{\\sigma^2},\\qquad y=ax+b\\implies \\sigma_y=\\lvert a\\rvert\\sigma_x"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -268,7 +268,7 @@
         "en": "Use positive step size c and at least one observation.",
         "ta": "படி அளவு c மிகை எண்ணாக இருக்க வேண்டும். குறைந்தது ஒரு தரவு தேவை."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 3,
@@ -315,8 +315,24 @@
         "en": "Use positive step size c and at least one observation.",
         "ta": "படி அளவு c மிகை எண்ணாக இருக்க வேண்டும். குறைந்தது ஒரு தரவு தேவை."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "methods",
+          "type": "formula",
+          "title": {
+            "en": "Direct and assumed-mean methods",
+            "ta": "நேரடி மற்றும் ஊகச் சராசரி முறைகள்"
+          },
+          "tex": "\\begin{aligned}N&=\\sum f_i,\\quad u_i=x_i-A\\\\\\bar x&=A+\\dfrac{\\sum f_i u_i}{N}\\\\\\sigma^2&=\\dfrac{\\sum f_i u_i^2}{N}-(\\bar x-A)^2\\end{aligned}",
+          "text": {
+            "en": "Set A = 0 for the direct calculation. Each observation has unit weight in a raw list. Use nonnegative frequencies with N positive. Class midpoints estimate grouped results when individual values are unknown.",
+            "ta": "நேரடி முறையில் A = 0 என்க. பட்டியலில் ஒவ்வொரு தரவுக்கும் எடை ஒன்று. நிகழ்வெண்கள் குறையற்றவை, N மிகை. தனி மதிப்புகள் தெரியாதபோது பிரிவு நடுமதிப்புகள் தோராய விடையைத் தரும்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 2,
         "stem": {
@@ -362,7 +378,7 @@
         "en": "Compare relative spread for positive means. A zero mean makes this coefficient undefined.",
         "ta": "மிகை சராசரிகளுக்கு ஒப்பீட்டுச் சிதறலை ஒப்பிடுக. சராசரி பூச்சியமெனில் கெழு வரையறுக்கப்படவில்லை."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 20,
@@ -406,7 +422,7 @@
         "\\omega\\in S"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 3,
@@ -450,7 +466,7 @@
         "S=\\{HH,HT,TH,TT\\},\\qquad n(S)=2\\times2=4"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 6,
@@ -498,8 +514,24 @@
         "en": "The first equality tests mutual exclusion. The second tests whether the events cover the sample space. Together they give complementary events.",
         "ta": "முதல் சமன்பாடு ஒன்றையொன்று விலக்கும் நிகழ்ச்சிகளுக்கும் இரண்டாவது கூறுவெளி முழுவதையும் உள்ளடக்கும் நிகழ்ச்சிகளுக்கும் உரியது. இரண்டும் அமைந்தால் நிரப்பு நிகழ்ச்சிகள்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "trials",
+          "type": "definition",
+          "title": {
+            "en": "Trial, outcome and event",
+            "ta": "முயற்சி, விளைவு மற்றும் நிகழ்ச்சி"
+          },
+          "tex": "A\\subseteq S",
+          "text": {
+            "en": "One performance is a trial. A single result is an outcome. An event collects outcomes and can contain one or many. Equally likely means equal probabilities. Count paths only when their probabilities match.",
+            "ta": "ஒருமுறை சோதனை செய்வது முயற்சி. தனி முடிவு விளைவு. ஒன்று அல்லது பல விளைவுகளை நிகழ்ச்சியில் சேர்க்கலாம். சமவாய்ப்பு என்றால் சம நிகழ்தகவு. பாதைகளின் நிகழ்தகவுகள் சமமெனில் மட்டுமே எண்ணிக்கையின் விகிதத்தை எடுக்கவும்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 0,
         "stem": {
@@ -543,7 +575,7 @@
         "\\begin{aligned}P(A)&=\\dfrac{n(A)}{n(S)},\\qquad 0\\le P(A)\\le1\\\\P(\\overline A)&=1-P(A)\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -602,7 +634,7 @@
         "\\begin{aligned}P(A\\cap\\overline B)&=P(A)-P(A\\cap B)\\\\P(\\overline A\\cap B)&=P(B)-P(A\\cap B)\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 25,
@@ -646,8 +678,24 @@
         "P(A\\cup B)=P(A)+P(B)-P(A\\cap B)"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "exclusive",
+          "type": "rule",
+          "title": {
+            "en": "Disjoint addition and neither event",
+            "ta": "ஒன்றையொன்று விலக்கும் நிகழ்ச்சிகளும் இரண்டும் நிகழாத நிலையும்"
+          },
+          "tex": "P(\\overline{A\\cup B})=1-P(A)-P(B)+P(A\\cap B)",
+          "text": {
+            "en": "For mutually exclusive events the intersection term vanishes. For exhaustive events the left side vanishes. These are separate tests.",
+            "ta": "ஒன்றையொன்று விலக்கினால் வெட்டின் நிகழ்தகவு பூச்சியம். எல்லா விளைவுகளையும் உள்ளடக்கினால் இடப்பக்கம் பூச்சியம். இவை தனித்தனிச் சோதனைகள்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 60,
         "trap": 70,
@@ -694,7 +742,7 @@
         "\\begin{aligned}P(A\\cup B\\cup C)&=P(A)+P(B)+P(C)\\\\&\\quad-P(A\\cap B)-P(A\\cap C)-P(B\\cap C)\\\\&\\quad+P(A\\cap B\\cap C)\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 46,

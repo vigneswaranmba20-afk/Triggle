@@ -106,7 +106,7 @@ for(const ch of audit){
    assert(ids.length,section.id);
    for(const id of ids)assert(data.topics.some(t=>t.id===id),id);
  }
- for(const {topic,id,record,comparison} of ch.entries){
+ for(const {topic,id,record,comparison,sourceReview} of ch.entries){
    assert(!refs.has(id),id);refs.add(id);
    const t=data.topics.find(x=>x.id===topic);
    const field=record.split('/').reduce((v,k)=>v[k],t);
@@ -117,6 +117,28 @@ for(const ch of audit){
    const sha256=createHash('sha256').update(JSON.stringify([t.title,t.intro,t.conditions,field,translated])).digest('hex');
    assert.equal(reviewed[id]?.sha256,sha256,'Repeat statement review for '+id);
    assert(comparison?.reason || reviewed[id]?.reason,'Missing reasoning for '+id);
+   assert.equal(sourceReview.edition,2025,id);
+   assert.equal(reviewed[id].reason,sourceReview.argument,id);
+   assert.equal(reviewed[id].sourceSha256,createHash('sha256')
+     .update(JSON.stringify([ch.books,sourceReview])).digest('hex'),'Repeat page review for '+id);
+   for(const lang of ['en','ta']){
+     const b=ch.books[lang],loc=sourceReview[lang];
+     assert(loc.length && loc.every(p=>Number.isInteger(p.pdf)&&p.printed>0&&
+       p.pdf-p.printed===b.pdfStart-b.printedStart),id+' '+lang);
+   }
+   if(field.supplement){
+     assert.equal(reviewed[id].cohort,'addition',id);
+     if(field.tex) require('katex').renderToString(field.tex,{strict:'error'});
+     for(const v of [field.title,field.text]){
+       for(const lang of ['en','ta']){
+         const parts=v[lang].split(/[«»]/);
+         assert.equal(parts.length%2,1,id);
+         for(let j=1;j<parts.length;j+=2)require('katex').renderToString(parts[j],{strict:'error'});
+       }
+       assert(v.en.trim()&&/\p{Script=Tamil}/u.test(v.ta),id);
+       assert(!v.en.includes('[[')&&!v.ta.includes('[['),id);
+     }
+   }
    assert(inventory.find(x=>x.id===topic).revision.includes(id));
    assert.equal(t.rules.length,(t.rulesTa||t.rules).length);
  }

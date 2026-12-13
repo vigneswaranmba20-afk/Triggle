@@ -24,7 +24,7 @@
         "i^2=-1,\\quad i^3=-i,\\quad i^4=1"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "entries": [
         "complex-lab-0-r1"
@@ -48,7 +48,7 @@
         "x^2+bx+c=0\\implies (x+\\tfrac b2)^2=\\tfrac{b^2}{4}-c"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 2,
@@ -93,8 +93,24 @@
         "(x+iy)\\pm(u+iv)=(x\\pm u)+i(y\\pm v)"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "equal",
+          "type": "definition",
+          "title": {
+            "en": "Equal complex numbers",
+            "ta": "சமமான கலப்பெண்கள்"
+          },
+          "tex": "x+iy=u+iv\\iff x=u,\\ y=v",
+          "text": {
+            "en": "Compare real coordinates separately. The number is real if y vanishes and lies on the imaginary axis if x vanishes. Zero lies on both axes.",
+            "ta": "மெய்யெண் ஆயங்களைத் தனித்தனியாக ஒப்பிடுக. y பூச்சியமானால் மெய்யெண். x பூச்சியமானால் கற்பனை அச்சில் அமையும். பூச்சியம் இரு அச்சுகளிலும் உள்ளது."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "complex-lab-1-r1",
         "complex-lab-1-r2"
@@ -118,8 +134,24 @@
         "(a+bi)(c+di)=(ac-bd)+(ad+bc)i"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "field",
+          "type": "rule",
+          "title": {
+            "en": "Identities and inverses",
+            "ta": "சமனி மற்றும் நேர்மாறு உறுப்புகள்"
+          },
+          "tex": "\\begin{aligned}z+0&=z,\\quad 1z=z\\\\z^{-1}&=\\dfrac{\\bar z}{\\lvert z\\rvert^2}\\quad(z\\ne0)\\end{aligned}",
+          "text": {
+            "en": "Addition and multiplication commute and associate. Multiplication distributes over addition. The additive inverse is −z even at zero.",
+            "ta": "கூட்டல், பெருக்கலுக்கு பரிமாற்று மற்றும் சேர்ப்புப் பண்புகள் உண்டு. கூட்டலின் மீது பெருக்கல் பங்கிடும். பூச்சியம் உட்பட ஒவ்வொரு z க்கும் கூட்டல் நேர்மாறு −z."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "complex-lab-2-r1"
       ]
@@ -144,8 +176,24 @@
         "\\dfrac{w}{z}=\\dfrac{w\\bar z}{z\\bar z}\\quad(z\\ne0)"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "laws",
+          "type": "rule",
+          "title": {
+            "en": "Reflection and components",
+            "ta": "எதிரொளிப்பும் பகுதிகளும்"
+          },
+          "tex": "\\begin{aligned}\\overline{\\bar z}&=z,\\quad\\overline{zw}=\\bar z\\bar w\\\\\\overline{z\\pm w}&=\\bar z\\pm\\bar w\\\\2\\Re z&=z+\\bar z\\\\2i\\Im z&=z-\\bar z\\end{aligned}",
+          "text": {
+            "en": "Reflection across the real axis changes the sign of the imaginary coordinate. Conjugation also respects division by a nonzero number.",
+            "ta": "மெய் அச்சைப் பொறுத்த எதிரொளிப்பில் கற்பனைப் பகுதியின் குறி மாறும். பூச்சியமற்ற எண்ணால் வகுக்கும்போதும் இணை காணும் விதி பொருந்தும்."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "complex-lab-3-r1",
         "complex-lab-3-r2",
@@ -171,8 +219,24 @@
         "\\big||z|-|w|\\big|\\le |z+w|\\le |z|+|w|"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "norm",
+          "type": "rule",
+          "title": {
+            "en": "Length laws",
+            "ta": "மட்டின் பண்புகள்"
+          },
+          "tex": "\\begin{aligned}\\lvert zw\\rvert&=\\lvert z\\rvert\\lvert w\\rvert\\\\\\lvert \\dfrac{z}{w}\\rvert&=\\dfrac{\\lvert z\\rvert}{\\lvert w\\rvert}\\quad(w\\ne0)\\\\\\lvert\\bar z\\rvert&=\\lvert z\\rvert\\ge\\lvert\\Re z\\rvert,\\lvert\\Im z\\rvert\\end{aligned}",
+          "text": {
+            "en": "Only zero has zero modulus. The upper triangle bound is attained when the nonzero vectors point the same way or one is zero.",
+            "ta": "பூச்சியத்தின் மட்டு மட்டுமே பூச்சியம். இரு பூச்சியமற்ற வெக்டர்களும் ஒரே திசையில் இருந்தாலோ ஒன்று பூச்சியமானாலோ கூட்டலுக்கான மேல் வரம்பில் சமம் கிடைக்கும்."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "complex-lab-4-r1",
         "complex-lab-4-r2"
@@ -197,8 +261,24 @@
         "2uv=b,\\quad u^2+v^2=|a+bi|"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "signs",
+          "type": "formula",
+          "title": {
+            "en": "Choosing the signs",
+            "ta": "குறிகளைத் தேர்ந்தெடுத்தல்"
+          },
+          "tex": "u^2=\\dfrac{r+a}{2},\\quad v^2=\\dfrac{r-a}{2}",
+          "text": {
+            "en": "For r the modulus, take like signs when b is positive and unlike signs when negative. On the real axis one component vanishes. Zero has only one square root.",
+            "ta": "r என்பது மட்டு. b மிகையெனில் ஒரே குறிகளையும் குறையெனில் எதிர்க்குறிகளையும் எடுக்கவும். மெய் அச்சில் ஒரு பகுதி பூச்சியம். பூச்சியத்திற்கு ஒரே வர்க்கமூலம் உண்டு."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 4,
         "stem": {
@@ -243,8 +323,24 @@
         "|z-z_0|=r\\quad(r>0)"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "bisect",
+          "type": "rule",
+          "title": {
+            "en": "Equidistant points",
+            "ta": "சமதொலைவிலுள்ள புள்ளிகள்"
+          },
+          "tex": "\\lvert z-a\\rvert=\\lvert z-b\\rvert",
+          "text": {
+            "en": "For distinct points a and b this is the perpendicular bisector. If they coincide every point qualifies.",
+            "ta": "வெவ்வேறு a, b புள்ளிகளை இணைக்கும் கோட்டுத்துண்டின் செங்குத்து இருசமவெட்டி கிடைக்கும். இரண்டும் ஒன்றெனில் எல்லாப் புள்ளிகளும் அமையும்."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "complex-lab-5-r1",
         "complex-lab-5-r2"
@@ -272,7 +368,7 @@
         "en": "At zero the modulus is zero and the argument is undefined. On the negative real axis choose π, excluding −π.",
         "ta": "பூச்சியத்தில் மட்டு மதிப்பு பூச்சியம். வீச்சு வரையறுக்கப்படவில்லை. எதிர் மெய் அச்சில் முதன்மை வீச்சு π. இங்கு −π ஐத் தேர்ந்தெடுக்கக் கூடாது."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "entries": [
         "complex-lab-6-r1",
@@ -302,7 +398,7 @@
         "en": "Use nonzero numbers for their arguments. A divisor must be nonzero. Reduce the angle to the principal interval when required.",
         "ta": "வீச்சுக்கு பூச்சியமற்ற எண்களைப் பயன்படுத்துக. வகுக்கும் எண் பூச்சியமாக இருக்கக் கூடாது. தேவையெனில் கோணத்தை முதன்மை இடைவெளிக்குள் கொண்டுவருக."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "entries": [
         "complex-lab-7-r1",
@@ -329,7 +425,7 @@
         "(x,y)\\xrightarrow{\\times i}(-y,x)"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "entries": [
         "g12-ch2-complex-rotation-r1",
@@ -359,7 +455,7 @@
         "en": "For a nonzero base the power rule holds for any integer n. For nth roots, n is a positive integer. A nonzero number has n distinct roots. Zero has one distinct root.",
         "ta": "பூச்சியமற்ற அடிமானத்திற்கு n எந்த முழு எண்ணாக இருந்தாலும் அடுக்கு விதி பொருந்தும். n ஆம் மூலங்களுக்கு n மிகை முழு எண். பூச்சியமற்ற எண்ணுக்கு n வெவ்வேறு மூலங்கள் உண்டு. பூச்சியத்திற்கு ஒரே தனித்த மூலம்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -374,6 +470,34 @@
             "en": "For a positive integer n these n points divide the unit circle equally. The first is 1. Taking k = n returns to 1.",
             "ta": "மிகை முழு எண் n எனில் இந்த n புள்ளிகள் அலகு வட்டத்தைச் சமமாகப் பிரிக்கின்றன. முதல் புள்ளி 1. மீண்டும் k = n என வைத்தால் 1 கிடைக்கும்."
           }
+        },
+        {
+          "id": "rational",
+          "type": "theorem",
+          "title": {
+            "en": "Rational powers",
+            "ta": "விகிதமுறு அடுக்குகள்"
+          },
+          "tex": "\\operatorname{cis}\\!\\left(\\tfrac pq(\\theta+2k\\pi)\\right)",
+          "text": {
+            "en": "For a unit complex number and reduced «\\dfrac{p}{q}» with q positive, use k from zero to q−1 for all values. A single angle gives only one branch.",
+            "ta": "மட்டு ஒன்று எனில் சுருக்கிய «\\dfrac{p}{q}» இல் q மிகையாக இருக்கட்டும். எல்லா மதிப்புகளுக்கும் k ஐ 0 முதல் q−1 வரை எடுக்கவும். ஒரே கோணம் ஒரு மதிப்பை மட்டுமே தரும்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "sum",
+          "type": "rule",
+          "title": {
+            "en": "Sum of roots of unity",
+            "ta": "ஒன்றின் படிமூலங்களின் கூடுதல்"
+          },
+          "tex": "1+\\omega+\\cdots+\\omega^{n-1}=0",
+          "text": {
+            "en": "Take n greater than one and ω with angle «\\dfrac{2\\pi}{n}» and modulus one. Their points are equally spaced on the unit circle.",
+            "ta": "n ஒன்றைவிடப் பெரியதாக இருக்கட்டும். ω இன் வீச்சு «\\dfrac{2\\pi}{n}», மட்டு ஒன்று. படிமூலங்கள் அலகு வட்டத்தில் சம இடைவெளியில் அமையும்."
+          },
+          "supplement": true
         }
       ],
       "entries": [

@@ -24,7 +24,7 @@
         "0 \\le P(E) \\le 1"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 100,
@@ -71,8 +71,24 @@
         "en": "Here R means red and B blue. Record both flashes in order. An event is a subset of the sample space.",
         "ta": "R சிவப்பு, B நீலம். இரு ஒளிகளையும் வரிசையாக எழுதுக. நிகழ்ச்சி என்பது கூறுவெளியின் உட்கணம்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "trial",
+          "type": "definition",
+          "title": {
+            "en": "One trial and its result",
+            "ta": "ஒரு முயற்சியும் அதன் விளைவும்"
+          },
+          "tex": "",
+          "text": {
+            "en": "Perform the experiment once for a trial. The observed result is an outcome. List all possible outcomes in the sample space. For two successive draws specify whether the first item is replaced before assuming the same chances.",
+            "ta": "ஒருமுறை சோதனை செய்வது ஒரு முயற்சி. கிடைக்கும் முடிவு விளைவு. சாத்தியமான எல்லா விளைவுகளையும் கூறுவெளியில் பட்டியலிடுக. இருமுறை எடுக்கும்போது ஒரே வாய்ப்பெனக் கொள்வதற்கு முன் முதலில் எடுத்ததைத் திரும்ப வைக்கிறோமா எனக் குறிப்பிடுக."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 12,
         "stem": {
@@ -118,7 +134,7 @@
         "en": "The sample space must be finite, nonempty and have equally likely outcomes.",
         "ta": "கூறுவெளி முடிவுறு வெற்றற்ற கணமாகவும் விளைவுகள் சமவாய்ப்புள்ளவையாகவும் இருக்க வேண்டும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 25,
@@ -165,7 +181,7 @@
         "en": "r occurrences in n trials, n > 0. This observed proportion estimates probability.",
         "ta": "n முயற்சிகளில் r முறை நிகழ்ந்துள்ளது, n > 0. இந்த விகிதம் நிகழ்தகவின் மதிப்பீடு."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 60,
@@ -209,8 +225,24 @@
         "P(E)+P(E')=1"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "complement",
+          "type": "definition",
+          "title": {
+            "en": "Exclusive, exhaustive and complementary",
+            "ta": "விலக்கும், நிறைவு செய்யும் மற்றும் நிரப்பு நிகழ்ச்சிகள்"
+          },
+          "tex": "A\\cap B=\\varnothing,\\qquad A\\cup B=S",
+          "text": {
+            "en": "The first test means the events cannot occur together. The second means they cover every outcome. Both are needed for complements. On a fair die, odd and below four each have probability ½ but overlap at 1 and 3.",
+            "ta": "முதல் நிபந்தனை இரண்டும் ஒரே நேரத்தில் நிகழாது என்கிறது. இரண்டாவது எல்லா விளைவுகளையும் உள்ளடக்கும். நிரப்பு நிகழ்ச்சிகளுக்கு இரண்டும் தேவை. சீரான பகடையில் ஒற்றை எண், நான்கிற்குக் குறைவான எண் ஆகியவற்றின் நிகழ்தகவு தலா ½. ஆனால் 1, 3 இரண்டிற்கும் பொது."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 75,
         "trap": 25,

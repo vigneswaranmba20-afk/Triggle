@@ -387,12 +387,12 @@
         ],
         deepDive: {
           en: [
-            'Remainder Theorem works for any polynomial p(x) of degree ≥ 1 and any linear divisor (x − a) or (ax + b).',
+            'For a polynomial p(x) and a linear divisor ux + v with u ≠ 0, the remainder is p(−v/u). For x − a this is p(a).',
             'Factor Theorem is the special case where the remainder is 0: p(a) = 0 ⇔ (x − a) is a factor.',
             'Quick shortcut: (x − 1) is a factor iff the sum of all coefficients is 0; (x + 1) is a factor iff sum of even-power coefficients equals sum of odd-power coefficients.'
           ],
           ta: [
-            'படி ≥ 1 கொண்ட எந்தப் பல்லுறுப்புக் கோவைக்கும் மீதித் தேற்றம் பொருந்தும்.',
+            'பல்லுறுப்புக்கோவை p(x) ஐ ux + v ஆல் வகுக்கும்போது u ≠ 0 எனில் மீதி p(−v/u). x − a ஆல் வகுத்தால் மீதி p(a).',
             'மீதி 0 ஆகும் சிறப்பு நிலையே காரணித் தேற்றம்: p(a) = 0 ⇔ (x − a) ஒரு காரணி.',
             'குறுக்குவழி: அனைத்துக் கெழுக்களின் கூடுதல் 0 எனில் (x − 1) காரணி; இரட்டைப் படை மற்றும் ஒற்றைப் படை அடுக்குகளின் கெழுக்களின் கூடுதல் சமமெனில் (x + 1) காரணி.'
           ]
@@ -478,12 +478,12 @@
         ],
         deepDive: {
           en: [
-            'Never forget the cross terms: (a + b)² ≠ a² + b² and (a + b)³ ≠ a³ + b³.',
+            'Include the cross terms. The square adds 2ab to a² + b². The cube adds 3ab(a + b) to a³ + b³. That last term vanishes even for nonzero a and b if a = −b.',
             'For (a − b)³, keep the signs straight: a³ − 3a²b + 3ab² − b³ = a³ − b³ − 3ab(a − b).',
             'When a + b + c = 0, the right-hand side of a³ + b³ + c³ − 3abc = (a+b+c)(...) becomes 0, giving a³ + b³ + c³ = 3abc.'
           ],
           ta: [
-            'நடு உறுப்புகளை மறக்காதீர்கள்: (a + b)² ≠ a² + b², (a + b)³ ≠ a³ + b³.',
+            'குறுக்கு உறுப்புகளைச் சேர்க்கவும். வர்க்கத்தில் a² + b² உடன் 2ab ஐயும் கனத்தில் a³ + b³ உடன் 3ab(a + b) ஐயும் கூட்டுக. a = −b எனில் இரண்டும் பூச்சியமற்றவையாக இருந்தாலும் கடைசி உறுப்பு பூச்சியமாகும்.',
             '(a − b)³ = a³ − 3a²b + 3ab² − b³ = a³ − b³ − 3ab(a − b).',
             'a + b + c = 0 எனும்போது a³ + b³ + c³ = 3abc என்பது நேரடியாகக் கிடைக்கும்.'
           ]

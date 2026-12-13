@@ -1,0 +1,298 @@
+{
+  "evidence": {
+    "g10-ch1-section-1-r1": {
+      "pages": {
+        "en": [
+          7,
+          8,
+          13
+        ],
+        "ta": [
+          7,
+          8,
+          14
+        ]
+      },
+      "basis": "application",
+      "argument": "An ordered pair fixes which position holds the pupil and which the club. A relation may link one pupil with several clubs."
+    },
+    "g10-ch1-section-2-r1": {
+      "pages": {
+        "en": [
+          8
+        ],
+        "ta": [
+          8
+        ]
+      },
+      "basis": "text",
+      "argument": "Equality must preserve both coordinate projections. Conversely two matching coordinates specify the same ordered pair."
+    },
+    "g10-ch1-section-3-r1": {
+      "pages": {
+        "en": [
+          8,
+          9
+        ],
+        "ta": [
+          8,
+          9
+        ]
+      },
+      "basis": "text",
+      "argument": "Choosing one element of each set in order defines the product, which is empty if either set is empty."
+    },
+    "g10-ch1-section-3-r2": {
+      "pages": {
+        "en": [
+          9
+        ],
+        "ta": [
+          9
+        ]
+      },
+      "basis": "text",
+      "argument": "For finite sets, pair each first coordinate with each second one exactly once. If either set is empty there are zero pairs."
+    },
+    "g10-ch1-section-4-r1": {
+      "pages": {
+        "en": [
+          12,
+          13,
+          14
+        ],
+        "ta": [
+          13,
+          14,
+          15
+        ]
+      },
+      "basis": "text",
+      "argument": "For finite sets there are n(A)n(B) possible pairs. Inclusion or exclusion of each pair independently defines a relation."
+    },
+    "g10-ch1-section-5-r1": {
+      "pages": {
+        "en": [
+          16,
+          17
+        ],
+        "ta": [
+          17,
+          18
+        ]
+      },
+      "basis": "text",
+      "argument": "A function assigns each member of the domain a unique element of the codomain. Outputs need not be distinct."
+    },
+    "g10-ch1-section-6-r1": {
+      "pages": {
+        "en": [
+          21,
+          22
+        ],
+        "ta": [
+          22,
+          23
+        ]
+      },
+      "basis": "text",
+      "argument": "The graph collects each input once with its uniquely determined value. Domain projection recovers the input set."
+    },
+    "g10-ch1-section-7-r1": {
+      "pages": {
+        "en": [
+          23,
+          26
+        ],
+        "ta": [
+          24,
+          27
+        ]
+      },
+      "basis": "text",
+      "argument": "Contraposition gives the equivalent requirement that distinct inputs have distinct outputs."
+    },
+    "g10-ch1-section-7-onto": {
+      "pages": {
+        "en": [
+          24
+        ],
+        "ta": [
+          25
+        ]
+      },
+      "basis": "text",
+      "argument": "The image is contained in B. Equality means every element of B has at least one preimage."
+    },
+    "g10-ch1-section-8-r1": {
+      "pages": {
+        "en": [
+          28,
+          29
+        ],
+        "ta": [
+          30
+        ]
+      },
+      "basis": "text",
+      "argument": "The identity sends each input to itself. The constant rule has one fixed output in the codomain for any input."
+    },
+    "g10-ch1-section-9-r1": {
+      "pages": {
+        "en": [
+          32,
+          33
+        ],
+        "ta": [
+          33,
+          34
+        ]
+      },
+      "basis": "text",
+      "argument": "Evaluate f first. Its image must lie in the domain of g for the formula to define a function on the entire initial domain."
+    },
+    "g10-ch1-section-10-r1": {
+      "pages": {
+        "en": [
+          35,
+          36,
+          37
+        ],
+        "ta": [
+          36,
+          37,
+          38
+        ]
+      },
+      "basis": "text",
+      "argument": "Substitution of −x checks the parity of square, cube and reciprocal. The reciprocal excludes zero. The affine graph has slope m and vertical intercept c."
+    },
+    "g10-ch1-section-3-distribute": {
+      "pages": {
+        "en": [
+          10,
+          11
+        ],
+        "ta": [
+          10,
+          11
+        ]
+      },
+      "basis": "text",
+      "argument": "Test first and second coordinate membership separately."
+    },
+    "g10-ch1-section-7-into": {
+      "pages": {
+        "en": [
+          23,
+          24,
+          25,
+          26
+        ],
+        "ta": [
+          24,
+          25,
+          26,
+          27
+        ]
+      },
+      "basis": "text",
+      "argument": "Opposite unit inputs both produce one. Negative outputs are impossible and every nonnegative output has a square root."
+    },
+    "g10-ch1-section-9-order": {
+      "pages": {
+        "en": [
+          33,
+          34
+        ],
+        "ta": [
+          34,
+          35,
+          36
+        ]
+      },
+      "basis": "text",
+      "argument": "Both groupings evaluate to h(g(f(x))). The stated functions give different answers under reversal."
+    },
+    "g10-ch1-section-10-graphs": {
+      "pages": {
+        "en": [
+          35,
+          36,
+          37
+        ],
+        "ta": [
+          36,
+          37,
+          38
+        ]
+      },
+      "basis": "text",
+      "argument": "Solve for a preimage by square root, cube root, linear rearrangement or reciprocal. Signs constrain the square and modulus."
+    }
+  },
+  "add": {
+    "g10-ch1-section-3": [
+      {
+        "id": "distribute",
+        "type": "rule",
+        "title": {
+          "en": "Cartesian product distributes",
+          "ta": "கார்ட்டீசியன் பெருக்கலின் பங்கீட்டுப் பண்பு"
+        },
+        "tex": "A\\times(B\\cup C)=(A\\times B)\\cup(A\\times C)",
+        "text": {
+          "en": "The same rule holds for intersection and difference. A product with an empty factor is empty. Exchanging factors generally changes ordered pairs.",
+          "ta": "வெட்டு, வித்தியாசத்திற்கும் இதே விதி பொருந்தும். ஒரு காரணி வெற்றுக்கணமெனில் பெருக்கல் வெற்றுக்கணம். காரணிகளை மாற்றினால் பொதுவாக வரிசைச் சோடிகள் மாறும்."
+        }
+      }
+    ],
+    "g10-ch1-section-7": [
+      {
+        "id": "into",
+        "type": "definition",
+        "title": {
+          "en": "Into and many-one",
+          "ta": "உட்சார்பும் பலவற்றிற்கு ஒன்றான சார்பும்"
+        },
+        "tex": "f(A)\\subsetneq B,\\qquad x\\ne y,\\ f(x)=f(y)",
+        "text": {
+          "en": "The first test detects an unused output in the codomain. The second detects a repeated output. Squaring real inputs is many-one and into the reals. Changing the codomain to the nonnegative reals makes it onto.",
+          "ta": "முதல் சோதனை துணைச் சார்பகத்தில் உருப்பெறாத உறுப்பையும் இரண்டாவது ஒரே உருவமுள்ள இரு உள்ளீடுகளையும் காட்டும். மெய்யெண்களின் வர்க்கச்சார்பு பலவற்றிற்கு ஒன்றான உட்சார்பு. துணைச் சார்பகத்தைக் குறையற்ற மெய்யெண்களாக மாற்றினால் மேல்சார்பு."
+        }
+      }
+    ],
+    "g10-ch1-section-9": [
+      {
+        "id": "order",
+        "type": "rule",
+        "title": {
+          "en": "Grouping compositions",
+          "ta": "சார்புகளின் சேர்ப்பு விதி"
+        },
+        "tex": "h\\circ(g\\circ f)=(h\\circ g)\\circ f",
+        "text": {
+          "en": "Require compatible domains. Grouping preserves the result. Order matters. Adding one then doubling zero gives two, but doubling first gives one.",
+          "ta": "சார்பகங்கள் பொருந்த வேண்டும். தொகுக்கும் முறையால் விடை மாறாது. வரிசை முக்கியம். பூச்சியத்துடன் ஒன்றைக் கூட்டி இரட்டிப்பாக்கினால் இரண்டு. முதலில் இரட்டிப்பாக்கினால் ஒன்று."
+        }
+      }
+    ],
+    "g10-ch1-section-10": [
+      {
+        "id": "graphs",
+        "type": "formula",
+        "title": {
+          "en": "Graph domains and ranges",
+          "ta": "வரைபடங்களின் சார்பகமும் வீச்சகமும்"
+        },
+        "tex": "\\lvert x\\rvert=\\begin{cases}x&x\\ge0\\\\-x&x<0\\end{cases}",
+        "text": {
+          "en": "On real inputs absolute value and squaring have range [0,∞). Cubing and a line of nonzero slope cover all real values. A constant has one output. For «\\dfrac{1}{x}» both domain and range exclude zero.",
+          "ta": "மெய் உள்ளீடுகளுக்கு மட்டு மற்றும் வர்க்கச் சார்பின் வீச்சகம் [0,∞). கனச்சார்பும் பூச்சியமற்ற சாய்வுள்ள கோடும் எல்லா மெய்மதிப்புகளையும் தரும். மாறிலிக்கு ஒரே மதிப்பு. «\\dfrac{1}{x}» இன் சார்பகத்திலும் வீச்சகத்திலும் பூச்சியம் இல்லை."
+        }
+      }
+    ]
+  },
+  "notes": {},
+  "numbered": {}
+}

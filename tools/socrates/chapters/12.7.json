@@ -1,0 +1,553 @@
+{
+  "evidence": {
+    "g12-ch7-secant-to-tangent-r1": {
+      "pages": {
+        "en": [
+          6,
+          7
+        ],
+        "ta": [
+          6,
+          7
+        ]
+      },
+      "basis": "text",
+      "argument": "The secant slope approaches the derivative when the finite two-sided limit exists at the interior point. Use h nonzero in the quotient."
+    },
+    "g12-ch7-secant-to-tangent-r2": {
+      "pages": {
+        "en": [
+          13
+        ],
+        "ta": [
+          13
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared the geometric tangent definition. The equation uses point-slope form with a finite derivative at the point. It does not require the tangent to meet the entire curve only once."
+    },
+    "g12-ch7-secant-to-tangent-r3": {
+      "pages": {
+        "en": [
+          60,
+          71
+        ],
+        "ta": [
+          63,
+          74
+        ]
+      },
+      "basis": "text",
+      "argument": "Add and subtract a mixed product in the difference quotient for the product rule. Composing first-order increments multiplies their linear coefficients for the chain rule."
+    },
+    "g12-ch7-secant-to-tangent-r4": {
+      "pages": {
+        "en": [
+          70,
+          71
+        ],
+        "ta": [
+          73,
+          74
+        ]
+      },
+      "basis": "text",
+      "argument": "Differentiate the identity (u/v)v=u and solve for the derivative. The denominator must stay nonzero near the point."
+    },
+    "g12-ch7-secant-to-tangent-r5": {
+      "pages": {
+        "en": [
+          70
+        ],
+        "ta": [
+          73
+        ]
+      },
+      "basis": "text",
+      "argument": "For positive x write xⁿ=exp(n log x) and apply the chain rule."
+    },
+    "g12-ch7-secant-to-tangent-r6": {
+      "pages": {
+        "en": [
+          31,
+          70,
+          71
+        ],
+        "ta": [
+          32,
+          73,
+          74
+        ]
+      },
+      "basis": "text",
+      "argument": "In radians expand the angle sums in the difference quotients and use sin(h)/h→1 and (cos(h)−1)/h→0."
+    },
+    "g12-ch7-secant-to-tangent-r7": {
+      "pages": {
+        "en": [
+          70,
+          71
+        ],
+        "ta": [
+          73,
+          74
+        ]
+      },
+      "basis": "text",
+      "argument": "The exponential has derivative itself. Differentiate exp(log x)=x for positive x to get the reciprocal derivative."
+    },
+    "g12-ch7-mean-value-theorem-r1": {
+      "pages": {
+        "en": [
+          22
+        ],
+        "ta": [
+          23
+        ]
+      },
+      "basis": "text",
+      "argument": "Subtract the secant line from the function. The difference meets the stated Rolle hypotheses, so its derivative vanishes at an interior point. The strict interval condition keeps the denominator nonzero."
+    },
+    "g12-ch7-mean-value-theorem-rolle": {
+      "pages": {
+        "en": [
+          19
+        ],
+        "ta": [
+          20
+        ]
+      },
+      "basis": "text",
+      "argument": "For a < b, continuity on the closed interval guarantees extrema. If endpoint values coincide, a nonconstant function has an interior extremum and differentiability gives zero derivative there. Constants satisfy the result too."
+    },
+    "g12-ch7-series-and-indeterminate-forms-r1": {
+      "pages": {
+        "en": [
+          26
+        ],
+        "ta": [
+          27
+        ]
+      },
+      "basis": "text",
+      "argument": "Checked coefficients through degree two only. The local quadratic approximation holds for C² functions. Smoothness alone does not justify equality to an infinite Taylor series, as the smooth extension of exp(−1/x²) by zero shows."
+    },
+    "g12-ch7-series-and-indeterminate-forms-r2": {
+      "pages": {
+        "en": [
+          26,
+          28,
+          60
+        ],
+        "ta": [
+          27,
+          29,
+          63
+        ]
+      },
+      "basis": "application",
+      "argument": "At zero the even Taylor terms of sine vanish. The fifth derivative is bounded near zero, giving the stated remainder through degree four."
+    },
+    "g12-ch7-series-and-indeterminate-forms-lhopital": {
+      "pages": {
+        "en": [
+          30
+        ],
+        "ta": [
+          31
+        ]
+      },
+      "basis": "text",
+      "argument": "Apply the mean value theorem for ratios in the stated indeterminate forms on a punctured interval. The denominator derivative cannot vanish there and its derivative ratio must have a limit."
+    },
+    "g12-ch7-extrema-and-curve-sketching-r1": {
+      "pages": {
+        "en": [
+          46
+        ],
+        "ta": [
+          48
+        ]
+      },
+      "basis": "text",
+      "argument": "At a stationary point with the stated differentiability, positive second derivative gives a local minimum and negative gives a local maximum. Zero is inconclusive, as x⁴ and −x⁴ show."
+    },
+    "g12-ch7-extrema-and-curve-sketching-r2": {
+      "pages": {
+        "en": [
+          52,
+          53
+        ],
+        "ta": [
+          55,
+          56
+        ]
+      },
+      "basis": "application",
+      "argument": "If f(x)−mx−c tends to zero, dividing the identity by x shows that the slope limit is m. A slope limit alone does not establish an asymptote."
+    },
+    "g12-ch7-extrema-and-curve-sketching-r3": {
+      "pages": {
+        "en": [
+          52,
+          53
+        ],
+        "ta": [
+          55,
+          56
+        ]
+      },
+      "basis": "application",
+      "argument": "The intercept is the finite limit of the residual after subtracting mx. Taking both limits in the same direction gives the required vanishing error."
+    },
+    "g12-ch7-secant-to-tangent-rates": {
+      "pages": {
+        "en": [
+          7,
+          10
+        ],
+        "ta": [
+          7,
+          10
+        ]
+      },
+      "basis": "text",
+      "argument": "Apply the chain rule to four thirds πr³."
+    },
+    "g12-ch7-secant-to-tangent-normal": {
+      "pages": {
+        "en": [
+          13,
+          15
+        ],
+        "ta": [
+          13,
+          15
+        ]
+      },
+      "basis": "text",
+      "argument": "The normal has tangent direction as its coefficient vector. Use the tangent difference formula."
+    },
+    "g12-ch7-mean-value-theorem-intermediate": {
+      "pages": {
+        "en": [
+          19
+        ],
+        "ta": [
+          20
+        ]
+      },
+      "basis": "text",
+      "argument": "Apply continuity to f minus the target. A cubic with three crossings shows why the count is unrestricted."
+    },
+    "g12-ch7-series-and-indeterminate-forms-series": {
+      "pages": {
+        "en": [
+          26,
+          27
+        ],
+        "ta": [
+          27,
+          28
+        ]
+      },
+      "basis": "text",
+      "argument": "Subtract the polynomial and pass to the limit. The smooth extension by zero of exp(−1/x²) has vanishing derivatives at zero but is positive away from zero."
+    },
+    "g12-ch7-series-and-indeterminate-forms-composition": {
+      "pages": {
+        "en": [
+          32,
+          33,
+          34
+        ],
+        "ta": [
+          33,
+          34,
+          35
+        ]
+      },
+      "basis": "text",
+      "argument": "Use the continuous exponential on the logarithm of the power. Zero and negative bases need separate treatment."
+    },
+    "g12-ch7-extrema-and-curve-sketching-variation": {
+      "pages": {
+        "en": [
+          23,
+          36,
+          37
+        ],
+        "ta": [
+          24,
+          37,
+          38
+        ]
+      },
+      "basis": "text",
+      "argument": "Apply the mean value theorem between each pair. A positive derivative is sufficient but not necessary."
+    },
+    "g12-ch7-extrema-and-curve-sketching-critical": {
+      "pages": {
+        "en": [
+          37,
+          40
+        ],
+        "ta": [
+          38,
+          41
+        ]
+      },
+      "basis": "text",
+      "argument": "One-sided difference quotients at an extremum have opposite weak signs. A common limit has to be zero."
+    },
+    "g12-ch7-extrema-and-curve-sketching-extrema": {
+      "pages": {
+        "en": [
+          38,
+          39,
+          40,
+          48
+        ],
+        "ta": [
+          39,
+          40,
+          41,
+          50
+        ]
+      },
+      "basis": "text",
+      "argument": "Use compactness for attainment and monotonicity on each side for the local sign test."
+    },
+    "g12-ch7-extrema-and-curve-sketching-concavity": {
+      "pages": {
+        "en": [
+          44,
+          45
+        ],
+        "ta": [
+          45,
+          46
+        ]
+      },
+      "basis": "text",
+      "argument": "Apply monotonicity to the derivative. The second derivative 12x² never changes sign."
+    },
+    "g12-ch7-extrema-and-curve-sketching-sketch": {
+      "pages": {
+        "en": [
+          51,
+          52,
+          53,
+          54
+        ],
+        "ta": [
+          54,
+          55,
+          56
+        ]
+      },
+      "basis": "text",
+      "argument": "Invariance of the equation preserves the locus. A removable hole with finite limit does not give a vertical asymptote."
+    },
+    "g12-ch7-series-and-indeterminate-forms-remainder": {
+      "pages": {
+        "en": [
+          22,
+          26,
+          27
+        ],
+        "ta": [
+          23,
+          27,
+          28
+        ]
+      },
+      "basis": "application",
+      "argument": "Subtract the Taylor polynomial and a multiple of (t−a) to power n+1 chosen to cancel the remainder at x. Repeated Rolle applications give the formula."
+    }
+  },
+  "add": {
+    "g12-ch7-secant-to-tangent": [
+      {
+        "id": "rates",
+        "type": "rule",
+        "title": {
+          "en": "Related rates",
+          "ta": "சார்ந்த வீதங்கள்"
+        },
+        "tex": "\\frac{dV}{dt}=4\\pi r^2\\frac{dr}{dt}",
+        "text": {
+          "en": "For a changing sphere differentiate the volume relation in time before inserting the instantaneous radius. A negative rate means shrinking.",
+          "ta": "மாறும் கோளத்தின் கனஅளவுச் சமன்பாட்டைக் காலத்தைப் பொறுத்து வகையிட்ட பின் அந்த நேர ஆரத்தைப் பிரதியிடுக. குறை வீதம் சுருங்குவதைக் குறிக்கும்."
+        }
+      },
+      {
+        "id": "normal",
+        "type": "definition",
+        "title": {
+          "en": "Normal and angle between curves",
+          "ta": "செங்கோடும் வளைவரைகளின் இடைக்கோணமும்"
+        },
+        "tex": "\\begin{aligned}x-a+m(y-f(a))&=0\\\\\\tan\\theta&=\\left\\lvert\\frac{m_2-m_1}{1+m_1m_2}\\right\\rvert\\end{aligned}",
+        "text": {
+          "en": "The normal is perpendicular to the tangent of slope m. When m is zero the normal is vertical. Compare finite tangent slopes at a shared point for the smaller angle. A zero denominator means a right angle.",
+          "ta": "சாய்வு m உள்ள தொடுகோட்டிற்குச் செங்கோடு செங்குத்து. m பூச்சியமெனில் செங்கோடு y அச்சுக்கு இணை. பொதுப்புள்ளியில் முடிவுறு சாய்வுகளைக் கொண்டு சிறிய கோணத்தைக் காண்க. பகுதி பூச்சியமெனில் செங்கோணம்."
+        }
+      }
+    ],
+    "g12-ch7-mean-value-theorem": [
+      {
+        "id": "intermediate",
+        "type": "theorem",
+        "title": {
+          "en": "Intermediate value theorem",
+          "ta": "இடைமதிப்புத் தேற்றம்"
+        },
+        "tex": "",
+        "text": {
+          "en": "A continuous function on [a,b] takes every value strictly between its endpoint values somewhere inside. Opposite signs guarantee at least one zero. Uniqueness needs more information.",
+          "ta": "[a,b] இல் தொடர்ச்சியான சார்பு முனை மதிப்புகளுக்கு இடைப்பட்ட ஒவ்வொரு மதிப்பையும் உட்பகுதியில் அடையும். எதிர்க்குறிகள் குறைந்தது ஒரு பூச்சியத்தை உறுதி செய்யும். தனித்தன்மைக்குக் கூடுதல் தகவல் தேவை."
+        }
+      }
+    ],
+    "g12-ch7-series-and-indeterminate-forms": [
+      {
+        "id": "series",
+        "type": "theorem",
+        "title": {
+          "en": "Taylor and Maclaurin series",
+          "ta": "டெய்லர் மற்றும் மெக்லாரின் தொடர்கள்"
+        },
+        "tex": "f(x)=\\sum_{k=0}^{\\infty}\\frac{f^{(k)}(a)}{k!}(x-a)^k",
+        "text": {
+          "en": "For a smooth function assert equality where the Taylor remainder tends to zero. Smoothness alone is insufficient. Centre at zero for Maclaurin.",
+          "ta": "எல்லா வரிசை வகைக்கெழுக்களும் இருந்து மீதி பூச்சியத்தை அணுகும் இடத்தில் சமம் பொருந்தும். வகைக்கெழுக்கள் இருப்பது மட்டும் போதாது. மையம் பூச்சியமெனில் மெக்லாரின் தொடர்."
+        }
+      },
+      {
+        "id": "composition",
+        "type": "theorem",
+        "title": {
+          "en": "Limits through continuous functions",
+          "ta": "தொடர்ச்சியான சார்பின் வழியே எல்லை"
+        },
+        "tex": "u\\to L\\implies g(u)\\to g(L)",
+        "text": {
+          "en": "Require g continuous at L and inputs in its domain. For indeterminate powers with positive base use u = exponent times log of base and g = exp. Rewrite products or differences before using a quotient rule for limits.",
+          "ta": "L இல் g தொடர்ச்சியாகவும் உள்ளீடுகள் சார்பகத்திலும் வேண்டும். மிகை அடிமானமுள்ள தேரப்பெறா அடுக்கிற்கு u என்பது அடுக்கையும் அடிமானத்தின் இயல் மடக்கையையும் பெருக்கிய மதிப்பு. g என்பது அடுக்குக்குறிச் சார்பு. பெருக்கல் அல்லது கழித்தலை ஈவாக மாற்றிய பின் எல்லை விதியைப் பயன்படுத்துக."
+        }
+      },
+      {
+        "id": "remainder",
+        "type": "formula",
+        "title": {
+          "en": "Finite Taylor remainder",
+          "ta": "முடிவுறு டெய்லர் விரிவின் மீதி"
+        },
+        "tex": "R_n(x)=\\frac{f^{(n+1)}(\\xi)}{(n+1)!}(x-a)^{n+1}",
+        "text": {
+          "en": "With n+1 continuous derivatives between distinct a and x including the endpoints, ξ lies strictly between them. Bound the derivative there to estimate the error.",
+          "ta": "வெவ்வேறான a, x இடையே முனைகள் உட்பட n+1 தொடர்ச்சியான வகைக்கெழுக்கள் இருந்தால் ξ இரண்டிற்கும் கண்டிப்பாக இடையில் அமையும். வகைக்கெழுவுக்கு வரம்பிட்டு பிழையை மதிப்பிடுக."
+        }
+      }
+    ],
+    "g12-ch7-extrema-and-curve-sketching": [
+      {
+        "id": "variation",
+        "type": "theorem",
+        "title": {
+          "en": "Increasing and decreasing",
+          "ta": "ஏறுதல் மற்றும் இறங்குதல்"
+        },
+        "tex": "\\begin{aligned}f^\\prime\\ge0,\\ x<y&\\Rightarrow f(x)\\le f(y)\\\\f^\\prime\\le0,\\ x<y&\\Rightarrow f(x)\\ge f(y)\\end{aligned}",
+        "text": {
+          "en": "For a continuous function on an interval differentiable inside, nonnegative derivative gives the first order and nonpositive the second. Strict derivative signs suffice for strict order. The cube increases strictly even with zero slope at zero.",
+          "ta": "இடைவெளியில் தொடர்ச்சியும் உள்ளே வகையிடத்தக்க தன்மையும் தேவை. வகைக்கெழு குறையற்றதெனில் முதல் வரிசை, மிகையற்றதெனில் இரண்டாவது. கண்டிப்பான குறி கண்டிப்பான வரிசையைத் தரும். கனச்சார்பு பூச்சியத்தில் சாய்வு பூச்சியமானாலும் கண்டிப்பாக ஏறும்."
+        }
+      },
+      {
+        "id": "critical",
+        "type": "definition",
+        "title": {
+          "en": "Critical and stationary points",
+          "ta": "நிலைப்புள்ளியும் தேக்கநிலைப் புள்ளியும்"
+        },
+        "tex": "",
+        "text": {
+          "en": "Stationary points have zero derivative. Critical points also include domain points where the derivative fails to exist. At a differentiable interior extremum the derivative must vanish. A corner like absolute value at zero can still be a minimum.",
+          "ta": "தேக்கநிலைப் புள்ளியில் வகைக்கெழு பூச்சியம். வகைக்கெழு இல்லாத சார்பகப் புள்ளிகளையும் சோதிக்கவும். வகையிடத்தக்க உட்புற அறுதிப்புள்ளியில் வகைக்கெழு பூச்சியமாக வேண்டும். தனிமதிப்புச் சார்பின் கூர்முனையான பூச்சியத்திலும் சிறுமம் உண்டு."
+        }
+      },
+      {
+        "id": "extrema",
+        "type": "theorem",
+        "title": {
+          "en": "Local and absolute extrema",
+          "ta": "இடம்சார்ந்த மற்றும் முழுமையான அறுதிமதிப்புகள்"
+        },
+        "tex": "",
+        "text": {
+          "en": "A local extremum compares nearby values. For a continuous function on a closed bounded interval both absolute extrema exist. Compare critical and endpoint values. At a continuous interior point a derivative change from positive to negative gives a local maximum and the reverse gives a minimum.",
+          "ta": "இடம்சார்ந்த அறுதிமதிப்புக்கு அருகிலுள்ள மதிப்புகளை ஒப்பிடுக. மூடிய வரம்புடைய இடைவெளியில் தொடர்ச்சியான சார்புக்கு இரு முழுமையான அறுதிமதிப்புகளும் உண்டு. முனைகளையும் முக்கியப் புள்ளிகளையும் ஒப்பிடுக. தொடர்ச்சியான உட்புள்ளியில் வகைக்கெழு மிகையிலிருந்து குறைக்கு மாறினால் பெருமம், எதிர்மாற்றத்தில் சிறுமம்."
+        }
+      },
+      {
+        "id": "concavity",
+        "type": "definition",
+        "title": {
+          "en": "Concavity and inflection",
+          "ta": "குழிவும் வளைவு மாற்றமும்"
+        },
+        "tex": "f''>0:\\ \\cup,\\qquad f''<0:\\ \\cap",
+        "text": {
+          "en": "Increasing slopes give upward concavity and decreasing slopes downward. Inflection requires a change of concavity at a continuous point. If the second derivative exists there it is zero. The fourth power at zero shows the converse fails.",
+          "ta": "சாய்வு ஏறினால் மேல்நோக்கிய குழிவு, இறங்கினால் கீழ்நோக்கிய குழிவு. தொடர்ச்சியான புள்ளியில் குழிவு மாறினால்தான் வளைவு மாற்றம். அங்கு இரண்டாம் வகைக்கெழு இருந்தால் பூச்சியம். நான்காம் அடுக்குச் சார்பு பூச்சியத்தில் மறுதலை தவறு எனக் காட்டும்."
+        }
+      },
+      {
+        "id": "sketch",
+        "type": "rule",
+        "title": {
+          "en": "Symmetry and asymptotes",
+          "ta": "சமச்சீரும் தொலைத் தொடுகோடுகளும்"
+        },
+        "tex": "",
+        "text": {
+          "en": "Test reflection in each axis by changing one coordinate sign and origin symmetry by changing both. An infinite one-sided limit gives a vertical asymptote. A finite limit at either infinity gives a horizontal one. Check each branch separately.",
+          "ta": "ஒவ்வோர் அச்சுச் சமச்சீருக்கும் ஓர் ஆயத்தின் குறியையும் ஆதிச் சமச்சீருக்கு இரண்டின் குறிகளையும் மாற்றிச் சோதிக்கவும். ஒருபக்க எல்லை முடிவிலியெனில் செங்குத்துத் தொலைத் தொடுகோடு. முடிவிலியில் எல்லை முடிவுறுமெனில் கிடைமட்டத் தொலைத் தொடுகோடு. ஒவ்வொரு கிளையையும் தனியே சோதிக்கவும்."
+        }
+      }
+    ]
+  },
+  "notes": {
+    "g12-ch7-secant-to-tangent": {
+      "en": "Use differentiable factors, radians for trigonometric derivatives and the outer derivative at the inner value in a composition.",
+      "ta": "காரணிகள் வகையிடத்தக்கவையாகவும் கோணங்கள் ரேடியனிலும் இருக்க வேண்டும். தொகுப்பில் உள் சார்பின் மதிப்பில் வெளிச்சார்பின் வகைக்கெழுவைக் காண்க."
+    }
+  },
+  "numbered": {
+    "d2": "g12-ch7-secant-to-tangent-normal",
+    "d3": "g12-ch7-secant-to-tangent-normal",
+    "d4": "g12-ch7-extrema-and-curve-sketching-variation",
+    "d5": "g12-ch7-extrema-and-curve-sketching-variation",
+    "d6": "g12-ch7-extrema-and-curve-sketching-critical",
+    "d7": "g12-ch7-extrema-and-curve-sketching-critical",
+    "d8": "g12-ch7-extrema-and-curve-sketching-extrema",
+    "d8b": "g12-ch7-extrema-and-curve-sketching-concavity",
+    "d9": "g12-ch7-extrema-and-curve-sketching-concavity",
+    "t1": "g12-ch7-mean-value-theorem-intermediate",
+    "t4": "g12-ch7-extrema-and-curve-sketching-variation",
+    "t5": "g12-ch7-series-and-indeterminate-forms-series",
+    "t6": "g12-ch7-series-and-indeterminate-forms-composition",
+    "t7": "g12-ch7-extrema-and-curve-sketching-variation",
+    "t8": "g12-ch7-extrema-and-curve-sketching-extrema",
+    "t9": "g12-ch7-extrema-and-curve-sketching-critical",
+    "t10": "g12-ch7-extrema-and-curve-sketching-extrema",
+    "t11": "g12-ch7-extrema-and-curve-sketching-concavity",
+    "t12": "g12-ch7-extrema-and-curve-sketching-concavity",
+    "d1": "g12-ch7-secant-to-tangent-r2",
+    "t2": "g12-ch7-mean-value-theorem-rolle",
+    "t3": "g12-ch7-mean-value-theorem-r1",
+    "t13": "g12-ch7-extrema-and-curve-sketching-r1"
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "evidence": {
+    "g10-ch8-mean-r1": {
+      "pages": {
+        "en": [
+          308,
+          309,
+          317
+        ],
+        "ta": [
+          316,
+          317,
+          326
+        ]
+      },
+      "basis": "text",
+      "argument": "Replicating each observation according to its frequency gives total count N and the same mean as the ungrouped list. Use nonempty data."
+    },
+    "g10-ch8-range-r1": {
+      "pages": {
+        "en": [
+          310
+        ],
+        "ta": [
+          318
+        ]
+      },
+      "basis": "text",
+      "argument": "Extreme observations give the range. Normalization by their sum requires the sum to be nonzero."
+    },
+    "g10-ch8-deviations-r1": {
+      "pages": {
+        "en": [
+          310,
+          311
+        ],
+        "ta": [
+          319
+        ]
+      },
+      "basis": "text",
+      "argument": "Subtracting n copies of the mean from the sum gives zero. Every real squared deviation is nonnegative."
+    },
+    "g10-ch8-variance-r1": {
+      "pages": {
+        "en": [
+          311,
+          312
+        ],
+        "ta": [
+          320,
+          321
+        ]
+      },
+      "basis": "text",
+      "argument": "Expanding the square and substituting the population mean eliminates the mixed term and gives the second moment minus the squared mean."
+    },
+    "g10-ch8-standard-deviation-r1": {
+      "pages": {
+        "en": [
+          311,
+          315,
+          316
+        ],
+        "ta": [
+          320,
+          324,
+          325
+        ]
+      },
+      "basis": "text",
+      "argument": "Translation cancels in deviations and scaling multiplies squared deviations by a². The nonnegative square root gives absolute scale."
+    },
+    "g10-ch8-standard-deviation-initial": {
+      "pages": {
+        "en": [
+          316
+        ],
+        "ta": [
+          325
+        ]
+      },
+      "basis": "text",
+      "argument": "Divide the sum of squares by n, subtract the square of (n+1)/2 and take the nonnegative square root."
+    },
+    "g10-ch8-ungrouped-methods-r1": {
+      "pages": {
+        "en": [
+          313,
+          314,
+          315
+        ],
+        "ta": [
+          322,
+          323,
+          324
+        ]
+      },
+      "basis": "text",
+      "argument": "The step deviation is a translation followed by division by positive c. Recover standard deviation by multiplying the transformed population standard deviation by c."
+    },
+    "g10-ch8-grouped-data-r1": {
+      "pages": {
+        "en": [
+          317,
+          318
+        ],
+        "ta": [
+          326,
+          327
+        ]
+      },
+      "basis": "text",
+      "argument": "Repeat each step deviation according to frequency and use positive total N and positive step c. Class midpoints give a grouped approximation for raw intervals."
+    },
+    "g10-ch8-coefficient-of-variation-r1": {
+      "pages": {
+        "en": [
+          320,
+          321
+        ],
+        "ta": [
+          329,
+          330
+        ]
+      },
+      "basis": "text",
+      "argument": "For positive mean the standard deviation divided by the mean is dimensionless. Multiply by one hundred to express as a percentage."
+    },
+    "g10-ch8-sample-space-r1": {
+      "pages": {
+        "en": [
+          322,
+          323
+        ],
+        "ta": [
+          332,
+          333
+        ]
+      },
+      "basis": "text",
+      "argument": "An elementary outcome is one member of the sample space. Events are subsets."
+    },
+    "g10-ch8-tree-diagrams-r1": {
+      "pages": {
+        "en": [
+          323
+        ],
+        "ta": [
+          333
+        ]
+      },
+      "basis": "text",
+      "argument": "Two ordered binary choices give four pairs. The mixed sequences differ in order."
+    },
+    "g10-ch8-event-types-r1": {
+      "pages": {
+        "en": [
+          324,
+          329
+        ],
+        "ta": [
+          334,
+          342
+        ]
+      },
+      "basis": "text",
+      "argument": "Mutual exclusion excludes every common outcome and is equivalent to empty intersection."
+    },
+    "g10-ch8-event-types-r2": {
+      "pages": {
+        "en": [
+          324,
+          325,
+          329
+        ],
+        "ta": [
+          334,
+          335,
+          342
+        ]
+      },
+      "basis": "text",
+      "argument": "Coverage of S means each outcome lies in at least one event. Combining this with disjointness yields complementary events."
+    },
+    "g10-ch8-probability-r1": {
+      "pages": {
+        "en": [
+          325
+        ],
+        "ta": [
+          335,
+          336
+        ]
+      },
+      "basis": "text",
+      "argument": "For a nonempty finite uniform space each elementary outcome has mass 1/n(S). The event and its complement partition total probability one."
+    },
+    "g10-ch8-probability-bounds": {
+      "pages": {
+        "en": [
+          324,
+          325
+        ],
+        "ta": [
+          334,
+          335
+        ]
+      },
+      "basis": "text",
+      "argument": "Normalization gives the first value. Subtract probability of S from itself for the empty event."
+    },
+    "g10-ch8-event-algebra-r1": {
+      "pages": {
+        "en": [
+          330
+        ],
+        "ta": [
+          342,
+          343
+        ]
+      },
+      "basis": "text",
+      "argument": "Split each event into the intersection and its disjoint remainder. Subtract the common probability once from each."
+    },
+    "g10-ch8-addition-two-r1": {
+      "pages": {
+        "en": [
+          331
+        ],
+        "ta": [
+          343
+        ]
+      },
+      "basis": "text",
+      "argument": "Adding two probabilities counts their intersection twice. Subtract it once. No independence is needed."
+    },
+    "g10-ch8-addition-three-r1": {
+      "pages": {
+        "en": [
+          331,
+          332
+        ],
+        "ta": [
+          343,
+          344
+        ]
+      },
+      "basis": "text",
+      "argument": "An outcome in one, two or three events has combined indicator weight 1, 2−1 or 3−3+1. Taking expectations gives the formula."
+    },
+    "g10-ch8-grouped-data-methods": {
+      "pages": {
+        "en": [
+          309,
+          313,
+          317,
+          318
+        ],
+        "ta": [
+          317,
+          322,
+          326,
+          327
+        ]
+      },
+      "basis": "text",
+      "argument": "Expand the square of u minus its weighted mean. The assumed origin cancels exactly."
+    },
+    "g10-ch8-event-types-trials": {
+      "pages": {
+        "en": [
+          323,
+          324,
+          325
+        ],
+        "ta": [
+          333,
+          334,
+          335
+        ]
+      },
+      "basis": "text",
+      "argument": "A biased coin has two possible outcomes but a head need not have probability one half."
+    },
+    "g10-ch8-addition-two-exclusive": {
+      "pages": {
+        "en": [
+          330,
+          331
+        ],
+        "ta": [
+          342,
+          343
+        ]
+      },
+      "basis": "text",
+      "argument": "Subtract the union from one. Overlapping sets can cover the entire space."
+    }
+  },
+  "add": {
+    "g10-ch8-grouped-data": [
+      {
+        "id": "methods",
+        "type": "formula",
+        "title": {
+          "en": "Direct and assumed-mean methods",
+          "ta": "நேரடி மற்றும் ஊகச் சராசரி முறைகள்"
+        },
+        "tex": "\\begin{aligned}N&=\\sum f_i,\\quad u_i=x_i-A\\\\\\bar x&=A+\\dfrac{\\sum f_i u_i}{N}\\\\\\sigma^2&=\\dfrac{\\sum f_i u_i^2}{N}-(\\bar x-A)^2\\end{aligned}",
+        "text": {
+          "en": "Set A = 0 for the direct calculation. Each observation has unit weight in a raw list. Use nonnegative frequencies with N positive. Class midpoints estimate grouped results when individual values are unknown.",
+          "ta": "நேரடி முறையில் A = 0 என்க. பட்டியலில் ஒவ்வொரு தரவுக்கும் எடை ஒன்று. நிகழ்வெண்கள் குறையற்றவை, N மிகை. தனி மதிப்புகள் தெரியாதபோது பிரிவு நடுமதிப்புகள் தோராய விடையைத் தரும்."
+        }
+      }
+    ],
+    "g10-ch8-event-types": [
+      {
+        "id": "trials",
+        "type": "definition",
+        "title": {
+          "en": "Trial, outcome and event",
+          "ta": "முயற்சி, விளைவு மற்றும் நிகழ்ச்சி"
+        },
+        "tex": "A\\subseteq S",
+        "text": {
+          "en": "One performance is a trial. A single result is an outcome. An event collects outcomes and can contain one or many. Equally likely means equal probabilities. Count paths only when their probabilities match.",
+          "ta": "ஒருமுறை சோதனை செய்வது முயற்சி. தனி முடிவு விளைவு. ஒன்று அல்லது பல விளைவுகளை நிகழ்ச்சியில் சேர்க்கலாம். சமவாய்ப்பு என்றால் சம நிகழ்தகவு. பாதைகளின் நிகழ்தகவுகள் சமமெனில் மட்டுமே எண்ணிக்கையின் விகிதத்தை எடுக்கவும்."
+        }
+      }
+    ],
+    "g10-ch8-addition-two": [
+      {
+        "id": "exclusive",
+        "type": "rule",
+        "title": {
+          "en": "Disjoint addition and neither event",
+          "ta": "ஒன்றையொன்று விலக்கும் நிகழ்ச்சிகளும் இரண்டும் நிகழாத நிலையும்"
+        },
+        "tex": "P(\\overline{A\\cup B})=1-P(A)-P(B)+P(A\\cap B)",
+        "text": {
+          "en": "For mutually exclusive events the intersection term vanishes. For exhaustive events the left side vanishes. These are separate tests.",
+          "ta": "ஒன்றையொன்று விலக்கினால் வெட்டின் நிகழ்தகவு பூச்சியம். எல்லா விளைவுகளையும் உள்ளடக்கினால் இடப்பக்கம் பூச்சியம். இவை தனித்தனிச் சோதனைகள்."
+        }
+      }
+    ]
+  },
+  "notes": {},
+  "numbered": {
+    "t1": "g10-ch8-event-algebra-r1"
+  }
+}

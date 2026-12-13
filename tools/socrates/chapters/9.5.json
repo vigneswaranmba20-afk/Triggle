@@ -1,0 +1,241 @@
+{
+  "evidence": {
+    "g9-ch5-section-5.1-r1": {
+      "pages": {
+        "en": [
+          191,
+          192
+        ],
+        "ta": [
+          203,
+          204
+        ]
+      },
+      "basis": "application",
+      "argument": "One real number locates a point on a calibrated line. The map fixes the order and directions of its two coordinates."
+    },
+    "g9-ch5-section-5.2-r1": {
+      "pages": {
+        "en": [
+          193,
+          195,
+          196
+        ],
+        "ta": [
+          206,
+          207,
+          208
+        ]
+      },
+      "basis": "text",
+      "argument": "The two coordinate axes intersect at the point with both coordinates zero. Ordered pairs give horizontal then vertical displacement."
+    },
+    "g9-ch5-distance-formula-r1": {
+      "pages": {
+        "en": [
+          202,
+          203
+        ],
+        "ta": [
+          215,
+          216
+        ]
+      },
+      "basis": "text",
+      "argument": "Apply Pythagoras to the two perpendicular displacements on equally scaled Cartesian axes. Reversing endpoints does not change the result."
+    },
+    "g9-ch5-section-5.4-r1": {
+      "pages": {
+        "en": [
+          209,
+          210
+        ],
+        "ta": [
+          222,
+          223
+        ]
+      },
+      "basis": "text",
+      "argument": "Averaging coordinates gives equal and opposite vectors from the midpoint to the endpoints."
+    },
+    "g9-ch5-section-5.5-r1": {
+      "pages": {
+        "en": [
+          214,
+          215
+        ],
+        "ta": [
+          228,
+          229
+        ]
+      },
+      "basis": "text",
+      "argument": "Add one third of the displacement from the first point to the second."
+    },
+    "g9-ch5-section-5.5-r2": {
+      "pages": {
+        "en": [
+          214,
+          215
+        ],
+        "ta": [
+          228,
+          229
+        ]
+      },
+      "basis": "text",
+      "argument": "Add two thirds of the displacement from the first point to the second."
+    },
+    "g9-ch5-section-5.6-r1": {
+      "pages": {
+        "en": [
+          217
+        ],
+        "ta": [
+          231
+        ]
+      },
+      "basis": "text",
+      "argument": "Internal division AP:PB = m:n with positive m,n. Travelling m/(m+n) of vector AB gives the weights in the record. The larger weight goes on the opposite endpoint."
+    },
+    "g9-ch5-section-5.7-r1": {
+      "pages": {
+        "en": [
+          221,
+          222
+        ],
+        "ta": [
+          235,
+          236
+        ]
+      },
+      "basis": "text",
+      "argument": "Two thirds of the way from any vertex toward the opposite midpoint gives the same arithmetic mean of the three position vectors."
+    },
+    "g9-ch5-section-5.2-quadrants": {
+      "pages": {
+        "en": [
+          195,
+          196
+        ],
+        "ta": [
+          207,
+          208
+        ]
+      },
+      "basis": "text",
+      "argument": "Signs follow the positive rightward and upward directions."
+    },
+    "g9-ch5-distance-formula-axes": {
+      "pages": {
+        "en": [
+          201,
+          202,
+          203,
+          204
+        ],
+        "ta": [
+          214,
+          215,
+          216,
+          217
+        ]
+      },
+      "basis": "text",
+      "argument": "Drop perpendiculars. The direct route is no longer than the broken one, with equality only in order."
+    },
+    "g9-ch5-section-5.7-medial": {
+      "pages": {
+        "en": [
+          222
+        ],
+        "ta": [
+          236
+        ]
+      },
+      "basis": "text",
+      "argument": "Each vertex coordinate enters two midpoints with weight one half."
+    },
+    "g9-ch5-section-5.7-euler": {
+      "pages": {
+        "en": [
+          222,
+          223
+        ],
+        "ta": [
+          236,
+          237
+        ]
+      },
+      "basis": "text",
+      "argument": "With the circumcentre as origin the vertex sum is the orthocentre because equal vertex norms make each altitude perpendicular to its opposite side. The centroid is one third of that sum."
+    }
+  },
+  "add": {
+    "g9-ch5-section-5.2": [
+      {
+        "id": "quadrants",
+        "type": "definition",
+        "title": {
+          "en": "Quadrants and axes",
+          "ta": "கால்பகுதிகளும் அச்சுகளும்"
+        },
+        "tex": "(+,+),\\ (-,+),\\ (-,-),\\ (+,-)",
+        "text": {
+          "en": "Read x first, then y. From the upper right count quadrants anticlockwise. A zero coordinate puts the point on an axis, outside all four quadrants.",
+          "ta": "முதலில் x, பிறகு y ஐப் படிக்கவும். மேல் வலப்புறத்திலிருந்து கடிகார எதிர்த்திசையில் கால்பகுதிகளை எண்ணுக. ஓர் ஆயம் பூச்சியமெனில் புள்ளி அச்சில் அமையும். எந்தக் கால்பகுதியிலும் இல்லை."
+        }
+      }
+    ],
+    "g9-ch5-distance-formula": [
+      {
+        "id": "axes",
+        "type": "formula",
+        "title": {
+          "en": "Distances and equality",
+          "ta": "தொலைவுகளும் சமநிலையும்"
+        },
+        "tex": "OP=\\sqrt{x^2+y^2},\\qquad AB+BC\\ge AC",
+        "text": {
+          "en": "From (x,y) the distances to the x-axis and y-axis are respectively the magnitudes of y and x. Distance is symmetric and vanishes only at coincidence. Equality in the displayed bound puts B on segment AC.",
+          "ta": "(x,y) இலிருந்து x, y அச்சுகளுக்கான தொலைவுகள் முறையே y, x இன் தனிமதிப்புகள். முனைகளை மாற்றினாலும் தொலைவு மாறாது. புள்ளிகள் ஒன்றினால் மட்டுமே பூச்சியம். காட்டிய சமநிலையில் B என்பது AC கோட்டுத்துண்டில் இருக்கும்."
+        }
+      }
+    ],
+    "g9-ch5-section-5.7": [
+      {
+        "id": "medial",
+        "type": "theorem",
+        "title": {
+          "en": "Triangle of midpoints",
+          "ta": "நடுப்புள்ளிகளால் உருவாகும் முக்கோணம்"
+        },
+        "tex": "\\frac{M_{AB}+M_{BC}+M_{CA}}3=\\frac{A+B+C}3",
+        "text": {
+          "en": "Average the midpoint coordinates component by component. The new triangle and the original have the same centroid.",
+          "ta": "நடுப்புள்ளி ஆயங்களுக்குத் தனித்தனியே சராசரி காண்க. புதிய முக்கோணத்திற்கும் மூல முக்கோணத்திற்கும் நடுக்கோட்டு மையம் ஒன்றே."
+        }
+      },
+      {
+        "id": "euler",
+        "type": "theorem",
+        "title": {
+          "en": "Euler line",
+          "ta": "ஆய்லர் கோடு"
+        },
+        "tex": "HG:GS=2:1",
+        "text": {
+          "en": "In a nonequilateral triangle the orthocentre H, centroid G and circumcentre S are collinear in that order. For an equilateral triangle they coincide and do not specify a unique line.",
+          "ta": "சமபக்கமல்லாத முக்கோணத்தில் குத்துக்கோட்டு மையம் H, நடுக்கோட்டு மையம் G, சுற்றுவட்ட மையம் S வரிசையாக ஒரே கோட்டில் அமையும். சமபக்க முக்கோணத்தில் மூன்றும் ஒன்றுவதால் ஒரே கோடு தீர்மானிக்கப்படாது."
+        }
+      }
+    ]
+  },
+  "notes": {
+    "g9-ch5-section-5.6": {
+      "en": "For internal division AP to PB equal to m to n, both weights are positive. Swap the weights when reversing the endpoints.",
+      "ta": "உட்புறப் பிரிவில் AP, PB இன் விகிதம் m க்கு n. இரு எடைகளும் மிகை. முனைகளை மாற்றும்போது எடைகளையும் இடமாற்றுக."
+    }
+  },
+  "numbered": {}
+}

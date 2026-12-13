@@ -24,7 +24,7 @@
         "a<\\frac{a+b}2<b\\quad(a,b\\in\\mathbb Q,\\ a<b)"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 7,
@@ -75,8 +75,38 @@
         "en": "For a fraction in lowest terms with positive denominator q, precisely these denominators give terminating decimals.",
         "ta": "முழுவதும் சுருக்கிய பின்னத்தில் மிகை பகுதி q இவ்வடிவில் இருந்தால் மட்டுமே தசமம் முடிவுறும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "period",
+          "type": "rule",
+          "title": {
+            "en": "Period of a decimal",
+            "ta": "தசமத்தின் காலமுறைமை"
+          },
+          "tex": "x=0.1\\overline{27}\\Rightarrow1000x-10x=126",
+          "text": {
+            "en": "The shortest repeating block here has length two. First shift past the nonrepeating part, then by a full period. Subtraction removes the infinite tail. A terminating decimal uses a power of ten as denominator.",
+            "ta": "இங்கு மீளும் மிகச்சிறிய தொகுதியின் நீளம் இரண்டு. முதலில் மீளாத பகுதியையும் பிறகு ஒரு முழுக் காலத்தையும் கடக்கத் தசமப் புள்ளியை நகர்த்துக. கழித்தால் முடிவற்ற வால் நீங்கும். முடிவுறு தசமத்திற்குப் பத்தின் அடுக்கைப் பகுதியாக்குக."
+          },
+          "supplement": true
+        },
+        {
+          "id": "irrational",
+          "type": "rule",
+          "title": {
+            "en": "Arithmetic with irrationals",
+            "ta": "விகிதமுறா எண்களின் செயல்கள்"
+          },
+          "tex": "",
+          "text": {
+            "en": "Adding a rational to an irrational gives an irrational. Multiplication by a rational does too unless the multiplier is zero. Two irrationals can have a rational product, as when √2 is squared.",
+            "ta": "விகிதமுறா எண்ணுடன் விகிதமுறு எண்ணைக் கூட்டினால் விகிதமுறா எண் கிடைக்கும். பூச்சியமற்ற விகிதமுறு எண்ணால் பெருக்கினாலும் அவ்வாறே. இரண்டு விகிதமுறா எண்களின் பெருக்கல் விகிதமுறு எண்ணாகலாம். √2 இன் வர்க்கம் ஓர் எடுத்துக்காட்டு."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 3,
         "stem": {
@@ -119,7 +149,7 @@
         "10^{-k}\\div10=10^{-(k+1)}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 7,
@@ -156,15 +186,15 @@
       "source": "site/data/real-numbers/g9-ch2-concepts.js",
       "type": "rule",
       "intro": {
-        "en": "Taking an nth root corresponds to exponent [[1|n]], and reciprocal powers use negative exponents.",
-        "ta": "n-ஆம் மூலத்தை எடுப்பது [[1|n]] அடுக்கிற்கு சமம்; தலைகீழ் எண்களுக்கு எதிர்மறை அடுக்குகள் பயன்படும்."
+        "en": "Taking an nth root corresponds to exponent «\\frac{1}{n}», and reciprocal powers use negative exponents.",
+        "ta": "n-ஆம் மூலத்தை எடுப்பது «\\frac{1}{n}» அடுக்கிற்கு சமம்; தலைகீழ் எண்களுக்கு எதிர்மறை அடுக்குகள் பயன்படும்."
       },
       "rules": [
-        "a^{m/n}=(\\sqrt[n]a)^m,\\quad a>0,\\ n\\in\\mathbb N^+",
+        "a^{\\frac{m}{n}}=(\\sqrt[n]a)^m,\\quad a>0,\\ n\\in\\mathbb N^+",
         "a^{-k}=\\frac1{a^k},\\quad a\\ne0,\\ k\\in\\mathbb Z"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -174,11 +204,25 @@
             "en": "Laws of indices",
             "ta": "அடுக்குகளின் விதிகள்"
           },
-          "tex": "\\begin{aligned}a^ma^n&=a^{m+n}\\\\a^m/a^n&=a^{m-n}\\\\(a^m)^n&=a^{mn}\\end{aligned}",
+          "tex": "\\begin{aligned}a^ma^n&=a^{m+n}\\\\\\dfrac{a^m}{a^n}&=a^{m-n}\\\\(a^m)^n&=a^{mn}\\end{aligned}",
           "text": {
             "en": "These hold for positive bases and rational exponents.",
             "ta": "மிகை அடிமானம் மற்றும் விகிதமுறு அடுக்குகளுக்கு இவை பொருந்தும்."
           }
+        },
+        {
+          "id": "domain",
+          "type": "rule",
+          "title": {
+            "en": "Real radicals",
+            "ta": "மெய்யெண் மூலங்கள்"
+          },
+          "tex": "\\begin{aligned}(\\sqrt[n]a)^n&=a=\\sqrt[n]{a^n}\\\\\\sqrt[n]{ab}&=\\sqrt[n]a\\sqrt[n]b\\\\\\sqrt[m]{\\sqrt[n]a}&=\\sqrt[mn]a=\\sqrt[n]{\\sqrt[m]a}\\\\\\sqrt[n]{\\dfrac{a}{b}}&=\\dfrac{\\sqrt[n]a}{\\sqrt[n]b}\\end{aligned}",
+          "text": {
+            "en": "Use positive integers m, n and nonnegative a, b. Division needs b positive. Nested root indices multiply. A negative real input has no real even root. An odd root preserves its sign.",
+            "ta": "m, n மிகை முழு எண்கள். a, b குறையற்றவை. வகுத்தலுக்கு b மிகை. அடுக்கு மூலங்களின் வரிசைகளைப் பெருக்குக. குறை மெய்யெண்ணுக்கு இரட்டைப் படி மெய்மூலம் இல்லை. ஒற்றைப் படி மூலம் குறியைப் பாதுகாக்கும்."
+          },
+          "supplement": true
         }
       ],
       "application": {
@@ -224,8 +268,24 @@
         "a\\sqrt m+b\\sqrt m=(a+b)\\sqrt m,\\quad m\\ge0"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "forms",
+          "type": "definition",
+          "title": {
+            "en": "Order and kinds of surds",
+            "ta": "முறுடின் வரிசையும் வகைகளும்"
+          },
+          "tex": "\\sqrt{12}=2\\sqrt3,\\quad \\sqrt[3]{8}=2",
+          "text": {
+            "en": "The order is the root index. With positive rational radicand the root must be irrational to be a surd. In simplest form coefficient one gives a pure surd. A nonzero rational factor other than one gives a mixed surd. Like surds share the same simplified radical. A binomial surd adds or subtracts two terms, either two surds or one surd and one rational number.",
+            "ta": "மூலத்தின் குறியெண்ணே வரிசை. மிகை விகிதமுறு எண்ணின் மூலம் விகிதமுறா எண்ணாக இருந்தால்தான் முறுடு. எளிய வடிவில் கெழு ஒன்று எனில் முழுமையான முறுடு. பூச்சியமும் ஒன்றும் அல்லாத விகிதமுறு காரணி இருந்தால் கலப்பு முறுடு. ஒத்த முறுடுகளின் எளிய மூலப்பகுதி ஒன்றே. இரு முறுடுகள் அல்லது ஒரு முறுடும் ஒரு விகிதமுறு எண்ணும் சேர்ந்த கூட்டல் அல்லது கழித்தல் வடிவம் ஈருறுப்பு முறுடு."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 5,
         "stem": {
@@ -268,7 +328,7 @@
         "\\frac1{a+\\sqrt b}=\\frac{a-\\sqrt b}{a^2-b},\\quad b\\ge0,\\ a^2\\ne b"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 7,
@@ -315,8 +375,24 @@
         "en": "For nonzero numbers, move the decimal point until only one nonzero digit lies to its left.",
         "ta": "பூச்சியமற்ற எண்ணுக்கு, இடப்புறம் ஒரே ஒரு பூச்சியமற்ற இலக்கம் இருக்குமாறு தசமப் புள்ளியை நகர்த்துக."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "calculate",
+          "type": "rule",
+          "title": {
+            "en": "Scientific notation in calculations",
+            "ta": "அறிவியல் குறியீட்டுக் கணக்குகள்"
+          },
+          "tex": "(a10^m)(b10^n)=ab10^{m+n}",
+          "text": {
+            "en": "Divide nonzero coefficients and subtract exponents for division. Match exponents before adding. Renormalise the result unless it is zero.",
+            "ta": "வகுக்கும்போது பூச்சியமற்ற கெழுக்களை வகுத்து அடுக்குகளைக் கழிக்கவும். கூட்டுமுன் அடுக்குகளைச் சமமாக்குக. விடை பூச்சியமல்ல எனில் மீண்டும் அறிவியல் குறியீட்டில் அமைக்கவும்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": -5,
         "stem": {
@@ -359,7 +435,7 @@
         "\\sqrt{a^2}=|a|\\quad(a\\in\\mathbb R)"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 6,
