@@ -1,37 +1,75 @@
-.revision-entry,.study-tools a{color:#166353;font-weight:650;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;overflow-wrap:anywhere}
-.revision-entry:hover,.study-tools a:hover{text-decoration:underline}
-.study-tools,.study-experiment{max-width:100%;min-width:0;font-size:1rem;line-height:1.6;color:#181b20;overflow-wrap:anywhere}
-.study-tools p,.study-experiment p{margin:.55rem 0}
-.study-tools .study-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#e8f1eb;padding:4px;border-radius:12px;margin:.6rem 0}
-.study-tools button,.study-experiment button{font:inherit;line-height:1.4;min-height:44px;max-width:100%;border:1px solid #64776b;background:#fff;color:#166353;border-radius:9px;padding:.45rem .75rem;cursor:pointer}
-.study-tabs button{border:0;font-weight:650;background:transparent}
-.study-tools button[aria-selected=true],.study-experiment button[aria-pressed=true]{background:#166353;color:white}
-.study-lead :focus-visible,.study-tools :focus-visible,.study-experiment :focus-visible,.revision-entry:focus-visible{outline:3px solid #a85c09;outline-offset:2px}
-.study-tools .study-lead{padding:.35rem 0 .5rem;border-bottom:1px solid #d9e5dc}
-.study-tools .study-lead a{font-size:.9rem}
-.study-lead{max-width:100%;min-width:0;overflow-wrap:anywhere}
-.study-lead .study-equation,.study-tools .study-equation,.study-experiment .study-equation{max-width:100%;padding:.4rem 0;overflow:auto;contain:paint;isolation:isolate}
-.study-equation .katex-display{margin:.25em 0;width:max-content;min-width:100%}
-.study-experiment .study-prompt{font-weight:650;color:#166353}
-.study-experiment label{display:block;margin:.45rem 0}
-.study-experiment input[type=range]{display:block;width:100%;min-height:44px;accent-color:#166353}
-.study-experiment svg{width:100%;max-width:340px;display:block;margin:auto}
-.study-experiment .study-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:.55rem 0}
-.study-experiment .study-observation{border-left:3px solid #72a985;padding-left:.7rem}
-.study-experiment[hidden],.study-tools [hidden],.study-away{display:none!important}
-.study-experiment{margin-bottom:1rem}
-.study-experiment .study-return{display:block;margin:1rem 0}
-.study-apply .study-help{display:block;text-align:start;background:transparent;border:0;padding:.55rem 0;font-weight:600}
-.study-help::before{content:"▸ ";speak:never}
-.study-help[aria-expanded=true]::before{content:"▾ "}
-.study-apply p[hidden]{display:none!important}
-.study-apply{margin-block:1rem;padding-block:.75rem;border-block:1px solid #d6e4d9}
-.study-apply input{width:8rem;max-width:100%;min-height:44px;border:1px solid #64776b;border-radius:.5rem;font:inherit;padding:.5rem}
-.study-apply .study-equation{padding:0}
-.study-apply button{min-width:44px}
-.study-apply .study-actions button:has(.study-equation){overflow:auto}
+/* Only concept and revision surfaces inherit the reference reader roles. */
+:is(#chapterOverview[data-study="concepts"],[data-study="manuscript"],[data-study="index"]) {
+  --study-ink:var(--text-primary); --study-forest:var(--text-primary);
+  --study-paper:var(--surface-page); --study-caption:var(--text-secondary);
+  --study-caption-jade:var(--text-secondary); --study-jade:var(--bond-tint);
+  --study-hint:var(--bond-tint); --study-divider:var(--bond-border); --study-outline:var(--control-border);
+}
+body:has(main[data-study="manuscript"]),body:has(main[data-study="index"]),body:has(.chapter-hub[data-study="concepts"]),.workspace:has(.chapter-hub[data-study="concepts"]) {background:var(--surface-page)}
+.revision-entry,.study-tools a,.study-lead a{color:var(--text-primary);font-weight:650;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;overflow-wrap:anywhere}
+.revision-entry:hover,.study-lead a:hover{text-decoration:underline}
+.study-tools,.study-experiment,.study-lead{max-width:100%;min-width:0;font-size:.95rem;line-height:1.64;color:var(--text-primary);overflow-wrap:anywhere}
+:is(.study-tools,.study-experiment,.study-lead):lang(ta){font-size:.94rem;line-height:1.76}
+:is(.study-tools,.study-experiment,.study-lead) p,main[data-study="manuscript"] .infinity-panel .prose{color:var(--text-explanation);margin:.5rem 0;font-size:.95rem}
+:is(.study-tools,.study-experiment,.study-lead) p:lang(ta),main[data-study="manuscript"] .infinity-panel .prose:lang(ta){font-size:.94rem}
+.study-section{display:block;margin-top:.28rem;color:var(--text-secondary);font-size:.82rem;font-weight:500}
+.study-position{display:flex;gap:2px;height:3px;margin:.4rem auto .2rem;width:100%;flex-basis:100%;grid-column:1/-1}
+.study-position i{flex:1;background:var(--bond-border);border-radius:2px}
+.study-position .past{background:var(--text-secondary)}
+.study-position .here{background:var(--brand-gold);outline:1px solid var(--brand-gold)}
+.study-position.long{background:var(--bond-border)}
+.study-position.long i{flex:none;background:var(--brand-gold)}
+.study-tabs,.modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.3rem;background:var(--bond-tint);border:1px solid var(--bond-border);padding:.3rem;border-radius:13px;margin:.5rem 0;scroll-margin-top:5rem}
+.study-tools button,.study-experiment button{font:inherit;font-size:.88rem;font-weight:650;line-height:1.4;min-height:46px;min-width:0;max-width:100%;border:1px solid var(--control-border);background:white;color:var(--text-primary);border-radius:9px;padding:.4rem .65rem;cursor:pointer;white-space:normal;overflow-wrap:anywhere}
+.study-tabs button,.study-help-row button{display:flex;align-items:center;justify-content:center;gap:.36rem;flex-wrap:wrap;padding:.36rem .2rem}
+.study-tabs button{border:0;background:transparent;font-weight:750}
+.study-tools button[aria-selected=true],.study-experiment button[aria-pressed=true],.study-help-row button[aria-expanded=true],.study-apply button:not([type]){background:var(--text-primary);color:white;border-color:var(--text-primary)}
+.study-tools button[aria-selected=true] svg,.study-help[aria-expanded=true] svg{color:var(--brand-gold-light,#e0be84)}
+:is(.study-tabs,.study-help-row) button .ver-icon{width:18px;height:18px;margin:0;stroke-width:1.8;flex:none}
+.study-lead :focus-visible,.study-tools :focus-visible,.study-experiment :focus-visible,.revision-entry:focus-visible{outline:3px solid var(--text-navigation);outline-offset:2px}
+.study-lead a{font-size:.9rem}
 .study-lead .study-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.2rem}
 .study-lead section{scroll-margin-top:5rem}
+.study-experiment{margin-bottom:1rem}
+.study-experiment .study-prompt{font-weight:650;color:var(--text-primary)}
+.study-experiment label{display:block;margin:.3rem 0}
+.study-model>.study-actions>label:has(input[type=range]){display:grid;grid-template-columns:minmax(0,1fr) minmax(40%,1fr);align-items:center;gap:.65rem;margin:0;font-weight:600}
+.study-model>.study-actions>label:lang(ta){line-height:1.65}
+.study-experiment input[type=range],main[data-study="manuscript"] input[type=range],#chapterOverview[data-study="concepts"] input[type=range]{min-width:0;max-width:100%;min-height:44px;accent-color:var(--text-primary)}
+.study-model>.study-actions input[type=range]{width:100%;margin:0}
+.study-model>.study-observation>svg{width:100%;max-width:340px;display:block;margin:auto}
+.study-experiment .study-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin:.55rem 0}
+.study-observation:not(:empty){border-inline-start:3px solid var(--brand-gold);padding:.35rem .7rem;margin-block:.55rem;background:white}
+.study-experiment[hidden],.study-tools [hidden],.study-away,.study-apply [hidden]{display:none!important}
+.study-experiment .study-return{display:block;margin:1rem 0}
+.study-apply{margin-block:1rem;padding-block:.75rem;border-block:1px solid var(--bond-border);container-type:inline-size}
+.study-apply h3{font-size:1.02rem;line-height:1.4;margin:.4rem 0}
+.study-apply input{width:8rem;max-width:100%;min-height:46px;border:1px solid var(--control-border);border-radius:.5rem;font:inherit;padding:.5rem}
+.study-apply .study-options,.study-help-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:.45rem;margin:.7rem 0}
+.study-apply .study-options button{padding:.4rem;font-size:1rem}
+.study-apply .study-options button[aria-pressed=true]{box-shadow:inset 0 0 0 1px currentColor}
+.study-apply [data-result=correct]{color:var(--text-correct);background:var(--surface-correct);border-color:currentColor}
+.study-apply [data-result=incorrect]{color:var(--text-incorrect);background:var(--surface-incorrect);border-color:currentColor}
+.study-help-row{grid-template-columns:repeat(auto-fit,minmax(min(100%,5.3rem),1fr));gap:.35rem}
+.study-help-row .study-help{min-height:48px;font-size:.84rem}
+.study-help-panel p{padding:.6rem .75rem;background:white;border-inline-start:3px solid var(--brand-gold)}
+@container (max-width:23rem){.study-help-row .study-help .ver-icon{display:none}}
+@container (max-width:15rem){.study-apply .study-options{grid-template-columns:minmax(0,1fr)}}
+
+/* KaTeX emits indivisible bases at legal operator boundaries. Let its visual
+   layer flow there, retaining the original TeX annotation and MathML. */
+:is(.study-equation,#sheet .math,main[data-study=manuscript] .formula,.infinity-option .formula){
+  max-width:100%;min-width:0;overflow:visible;padding:.15em 0;text-align:center;
+}
+:is(.study-equation,#sheet .math,main[data-study=manuscript] .formula,.infinity-option .formula) .katex-display{margin:0;padding-block:.1em;white-space:normal}
+:is(.study-equation,#sheet .math,main[data-study=manuscript] .formula,.infinity-option .formula) .katex-display>.katex{white-space:normal;text-align:center;font-size:1.06em}
+:is(.study-equation,#sheet .math,main[data-study=manuscript] .formula,.infinity-option .formula) .katex-display>.katex>.katex-html{white-space:normal;line-height:1.65;display:block;padding-block:.3em .76em}
+:is(.study-equation,#sheet .math,main[data-study=manuscript] .formula,.infinity-option .formula) .katex-display .base{overflow-wrap:normal}
+:is(.study-equation,#sheet .math,main[data-study=manuscript] .formula).wide-math{overflow:auto}
+.study-options .study-equation{width:100%;padding:0}
+.study-options .katex-display>.katex{padding-block:0}
+.study-options .study-equation .katex-display{padding-block:0}
+.study-options .katex-display>.katex>.katex-html{display:block;padding-block:.3em .76em}
 .study-tools[data-topic="g10-ch2-special"] .study-tabs{margin:0;padding:0}
 /* Keep the exponent classification and first example together on short phones. */
 @media(max-width:355px){
@@ -46,3 +84,41 @@
     & .g9a-option{min-height:44px}
   }
 }
+.math-line{display:block;white-space:normal;overflow-wrap:normal;line-height:1.8;padding-block:.2em}
+.math-line .text{white-space:normal}
+.math-line .text .mord{white-space:normal;overflow-wrap:normal}
+:is(.math,.formula,.study-equation).wide-math .katex-display>.katex{text-align:left}
+
+.study-rule-card,main[data-study="manuscript"] .concept-rule,.study-product{
+  margin:.65rem 0;padding:.65rem clamp(.5rem,2vw,1rem);min-width:0;
+  background:white;border:1px solid var(--bond-border);border-inline-start:3px solid var(--brand-gold);border-radius:14px;
+  color:var(--text-primary);font-size:.95rem;
+}
+.study-rule-card>strong,.study-product strong,.study-parts dt{font-size:.84rem;font-weight:700}
+.study-parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,7rem),1fr));gap:.4rem;margin:.3rem 0}
+.study-parts div{padding:.45rem .15rem .12rem;text-align:center;background:var(--bond-tint);border-radius:8px;min-width:0}
+.study-parts dd{margin:0}
+.study-sample,.study-contrast{border-block-start:1px solid var(--bond-border);margin-top:.45rem;padding-top:.35rem}
+.study-contrast>div{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem}
+.study-contrast .study-equation{flex:1 1 10rem}
+.study-contrast strong{font-size:.83rem;color:var(--text-incorrect)}
+.study-contrast div+div strong{color:var(--text-correct)}
+.study-contrast p{font-size:.9rem}
+.study-determinant{overflow-wrap:anywhere;flex-wrap:wrap;display:flex;gap:.55rem;align-items:center;font-weight:700}
+.study-determinant svg{width:32px;height:32px;background:var(--text-primary);color:var(--brand-gold-light);border-radius:8px;flex:none}
+main[data-study="manuscript"] .infinity-panel summary{color:var(--text-primary);min-height:44px;align-content:center;font-weight:700}
+main[data-study="manuscript"] .infinity-panel:has(>details){padding:.35rem 0;border:0}
+main[data-study="manuscript"] .infinity-panel>details{margin:0;padding:.4rem .8rem}
+main[data-study="manuscript"] .concept-nav-bottom .link.next{background:var(--text-primary);color:white}
+main[data-study="manuscript"] .prism-primary{background:var(--text-primary);color:white}
+main[data-study="manuscript"] .prism-primary .prism-step{color:var(--brand-gold-light)}
+.study-factors{border-bottom:1px solid var(--bond-border);padding-bottom:1rem}
+.study-factors h3{margin-bottom:0;font-size:1.02rem}
+.study-factors .study-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr));gap:.15rem 1rem}
+.study-factors label{display:grid;font-weight:650;margin:0}
+.study-factors input{width:100%;margin:0}
+.study-product>.study-equation:first-child{font-size:1.05rem}
+
+#chapterOverview[data-study=concepts] .sp2-panel .study-lead p{font-size:.95rem;line-height:1.64}
+#chapterOverview[data-study=concepts] .sp2-panel .study-lead p:lang(ta){font-size:.94rem;line-height:1.76}
+.study-position+.sp2-concept-heading{grid-column:1/-1}

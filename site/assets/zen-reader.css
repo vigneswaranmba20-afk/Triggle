@@ -178,7 +178,7 @@ body:has(#chapterOverview[data-study="concepts"]:not([hidden])) {
     h5 {font-size:1rem!important;line-height:1.55!important;margin:0 0 .65rem!important}
     label {display:block;color:var(--text-primary);font-size:.91rem}
     output {float:right;font-weight:650;color:var(--text-correct)}
-    input {display:block;width:100%;min-width:0;box-sizing:border-box;accent-color:var(--text-correct);margin:0}
+    input {display:block;width:100%;min-width:0;box-sizing:border-box;accent-color:var(--text-primary);margin:0}
     input[type=range] {height:48px!important;min-height:48px!important}
     input[type=text],select,button {min-width:48px!important;border:1px solid var(--control-border);border-radius:9px;padding:.5rem;min-height:48px!important;font:inherit;margin:.4rem 0}
     button {background:white;color:var(--athena-wine);cursor:pointer}

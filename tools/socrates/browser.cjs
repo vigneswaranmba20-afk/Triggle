@@ -3,7 +3,7 @@ const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
 const rows=require('../../docs/socrates/coverage.json');
 const root=process.env.SITE||'http://localhost:3211/site/';
-const widths=[320,360,375,390,412,430,768,1280];
+const widths=[320,360,375,390,412,414,430,768,1280];
 const viewport=width=>({width,height:width>430?900:820});
 const base=g=>root+(g===12?'g12-preview/':'');
 const rev=(g,n)=>base(g)+'revision/index.html?grade='+g+(n?'&chapter='+n:'');

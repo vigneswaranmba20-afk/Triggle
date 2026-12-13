@@ -23,7 +23,7 @@ const publicUrl = 'https://samacheermaths.in/site/';
 const mirrorMeta = '<meta name="robots" content="noindex,follow" data-github-pages-mirror>';
 const lessonScripts = new Set([
   'diagrams.js', 'probability-spinner.js', 'real-number-line.js', 'concept-figures.js',
-  'katex.min.js', 'math-notation.js', 'phase2-lab.js', 'textbook-activities.js',
+  'katex.min.js', 'flow.js', 'math-notation.js', 'phase2-lab.js', 'textbook-activities.js',
   'living-concepts.js', 'set-venn-figures.js', 'diagramguard.js',
   'worked-example-display.js', 'quiet-reader.js', 'visual-lessons.js',
   'frontier-figure-tamil.js', 'frontier-exercise-hints.js', 'textbook-tamil-formula-labels.js',

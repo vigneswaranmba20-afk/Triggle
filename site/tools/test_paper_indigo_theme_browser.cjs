@@ -23,7 +23,7 @@ async function visit(page,url){
    el.addEventListener('error',()=>reject(Error('Theme stylesheet did not load')),{once:true});
  }));
  const l=await label(page);
- const expectedPaper=await page.locator('.chapter-hub[data-study]').count()?'rgb(250, 249, 244)':paper;
+ const expectedPaper=await page.locator('.chapter-hub[data-study=concepts]').count()?paper:await page.locator('.chapter-hub[data-study]').count()?'rgb(250, 249, 244)':paper;
  assert.deepEqual(l,{paper:expectedPaper,ink:graphite,accent:'#6E2933'},'Scoped student palette');
  assert.equal(await page.locator('.appbar').evaluate(el=>getComputedStyle(el).backgroundColor),white,'White app bar across all routes');
  // The reader moves the same browse control into the question picker.
@@ -57,19 +57,19 @@ async function main(){
    await p.locator('.sp2-nav-button').first().waitFor({state:'visible'});
    assert.equal(await p.locator('.sp2-nav-button').first().evaluate(el=>getComputedStyle(el).backgroundColor),'rgba(0, 0, 0, 0)','Set Language ordered list uses an open paper surface');
    await p.locator('.sp2-nav-button').first().click();
-   assert.equal(await p.locator('.sp2-footer-next').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(55, 78, 60)','Set Language Next uses forest');
+   assert.equal(await p.locator('.sp2-footer-next').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(24, 27, 32)','Set Language Next uses charcoal');
    await visit(p,base+'?class=9&chapter=g9-ch2&section=concepts');
    const index=p.locator('.sp2-index-view'),buttons=index.locator('.sp2-nav-button');
    assert.equal(await buttons.count(),8,'All Real Numbers ideas retained');
    assert.equal(await buttons.first().evaluate(el=>getComputedStyle(el).backgroundColor),'rgba(0, 0, 0, 0)','Real Numbers ordered list uses an open paper surface');
    await buttons.first().click();
    assert.equal(await p.locator('.sp2-demo').count(),1,'Mathematical demo stays intact');
-   assert.equal(await p.locator('.sp2-footer-next').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(55, 78, 60)','Real Numbers Next uses forest');
+   assert.equal(await p.locator('.sp2-footer-next').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(24, 27, 32)','Real Numbers Next uses charcoal');
    assert.equal(await p.locator('.sp2-footer-next').evaluate(el=>getComputedStyle(el).color),white,'Next label stays readable');
    assert.equal(await p.locator('.sp2-demo').evaluate(el=>getComputedStyle(el).backgroundColor),'rgba(122, 140, 167, 0.055)','Grade 9 demo uses Mensuration-inspired soft-tinted learning surface');
    await p.locator('#langTa').click();
    assert(await p.locator('.sp2-concept-heading').innerText().then(t=>/[\u0B80-\u0BFF]/.test(t)),'Tamil math lesson stays visible');
-   assert.equal(await p.locator('.sp2-footer-next').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(55, 78, 60)','Tamil Next uses the same forest color');
+   assert.equal(await p.locator('.sp2-footer-next').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(24, 27, 32)','Tamil Next uses the same charcoal color');
    if(width===390)await p.screenshot({path:path.join(out,'g9-real-numbers-tamil-390.png'),fullPage:false});
    await visit(p,base+'?class=10&chapter=g10-ch1&section=exercises');
    await p.locator('.hub-exercise-link').first().waitFor({state:'visible'});
