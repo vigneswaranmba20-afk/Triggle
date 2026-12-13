@@ -66,6 +66,13 @@ body:has(main[data-study="manuscript"]),body:has(main[data-study="index"]),body:
 :is(.study-equation,#sheet .math,main[data-study=manuscript] .formula,.infinity-option .formula) .katex-display>.katex>.katex-html{white-space:normal;line-height:1.65;display:block;padding-block:.3em .76em}
 :is(.study-equation,#sheet .math,main[data-study=manuscript] .formula,.infinity-option .formula) .katex-display .base{overflow-wrap:normal}
 :is(.study-equation,#sheet .math,main[data-study=manuscript] .formula).wide-math{overflow:auto}
+/* Keep indivisible rule arrays contained synchronously, including the
+   frame before ResizeObserver can update the keyboard affordance. */
+main[data-study=manuscript] .concept-rule .formula{overflow:auto!important}
+/* Tall fraction struts can extend below the last line of an answer.
+   Add space inside the visual math layer, retaining the full hit area. */
+.options button .step .formula .katex-display>.katex>.katex-html{padding-block-end:.48em}
+.infinity-option .option-content:has(.formula-inline){padding-block:.18em .56em}
 .study-options .study-equation{width:100%;padding:0}
 .study-options .katex-display>.katex{padding-block:0}
 .study-options .study-equation .katex-display{padding-block:0}

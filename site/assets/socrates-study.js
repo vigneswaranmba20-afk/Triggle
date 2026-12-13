@@ -281,8 +281,10 @@
       if(heading&&topic.section){
         // Reference metadata is adjacent to the focusable primary heading.
         const title=el('div','study-title');
+        const focused=document.activeElement===heading;
         heading.before(title);
         title.append(heading,el('small','study-section',t('Textbook § ','பாடநூல் § ')+topic.section));
+        if(focused)heading.focus({preventScroll:true});
       }
       const native=panel.querySelector('.study-legacy-scene,.g9a-lab,.statistics-studio,.probability-lesson,.sp2-demo,.lab,.fusion-ch4-explorer,[data-study-scene],.athena');
       const custom=id==='types'||grade===12&&[2,3].includes(chapter);
