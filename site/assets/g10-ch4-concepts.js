@@ -716,9 +716,19 @@
     const metrics=el('div','g10ch4-metrics');
     const slider=makeSlider(copy.slider,-135,-45,1,phiDeg,v=>{phiDeg=v;paint();});
     // Even at 120 degrees the upper arc extends 60 degrees either side of its midpoint.
-    const angle=makeSlider(copy.angle,40,120,5,theta,v=>{theta=v;paint();});
+    const angleRow=el('label','g10ch4-slider-row',copy.angle);
+    const angle=el('select','g10ch4-vertex-angle');
+    for(let value=40;value<=120;value+=5){
+      const arcName=copy.arcs[value<90?0:value===90?1:2];
+      const option=el('option','',value+'° · '+arcName);
+      option.value=String(value);
+      angle.append(option);
+    }
+    angle.value=String(theta);
+    angle.addEventListener('change',()=>{theta=Number(angle.value);paint();});
+    angleRow.append(angle);
     const note=el('p','g10ch4-status is-match');note.setAttribute('aria-live','polite');
-    host.append(tabs.bar,svg,metrics,slider.row,angle.row,note);
+    host.append(tabs.bar,svg,metrics,slider.row,angleRow,note);
 
     function paint(){
       svg.replaceChildren();

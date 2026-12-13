@@ -231,9 +231,9 @@ async function run(){
       await page.locator('.g10ch4-tab').nth(2).click();
       assert.match(await page.locator('.g10ch4-metrics').innerText(),/40\.0°/);
 
-      const angleInput=page.locator('.g10ch4-lab .g10ch4-slider').nth(1);
+      const angleInput=page.locator('.g10ch4-lab .g10ch4-vertex-angle');
       for(const [value,arcName] of [[90,'Semicircle'],[120,'Minor arc'],[40,'Major arc']]){
-        await angleInput.fill(String(value));
+        await angleInput.selectOption(String(value));
         const readings=await page.locator('.g10ch4-metrics strong').allTextContents();
         assert.deepEqual(readings,[value+'.0°',value+'.0°']);
         assert((await page.locator('.g10ch4-status').innerText()).includes(arcName));

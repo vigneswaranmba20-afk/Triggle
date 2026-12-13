@@ -1,6 +1,7 @@
 // Independent models for the authored numerical tasks, in chapter journey order.
 // null marks a lesson with its own existing question bank.
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import {createRequire} from 'node:module';
 import {polar, roots} from '../../site/revision/explore.mjs';
 const require=createRequire(import.meta.url);
@@ -93,6 +94,7 @@ console.log('PASS',checked.size,'authored answers, distinct error cases and bili
 
 // Check canonical IDs from both directions. A missing link is a hard failure.
 const audit=require('../../docs/socrates/revision-audit.json');
+const reviewed=require('../../docs/socrates/statement-review.json');
 const refs=new Set();
 for(const ch of audit){
  const file=(ch.grade===12?'../../development/g12':'../../site')+'/revision/'+ch.key+'.json';
@@ -104,14 +106,23 @@ for(const ch of audit){
    assert(ids.length,section.id);
    for(const id of ids)assert(data.topics.some(t=>t.id===id),id);
  }
- for(const {topic,id,record} of ch.entries){
+ for(const {topic,id,record,comparison} of ch.entries){
    assert(!refs.has(id),id);refs.add(id);
    const t=data.topics.find(x=>x.id===topic);
-   assert(record.split('/').reduce((v,k)=>v[k],t),id);
+   const field=record.split('/').reduce((v,k)=>v[k],t);
+   assert(field,id);
+   // A change to either wording, the provisos or the expression invalidates the old note.
+   const [,index]=record.split('/');
+   const translated=record.startsWith('rules/')?t.rulesTa?.[index]:undefined;
+   const sha256=createHash('sha256').update(JSON.stringify([t.title,t.intro,t.conditions,field,translated])).digest('hex');
+   assert.equal(reviewed[id]?.sha256,sha256,'Repeat statement review for '+id);
+   assert(comparison?.reason || reviewed[id]?.reason,'Missing reasoning for '+id);
    assert(inventory.find(x=>x.id===topic).revision.includes(id));
    assert.equal(t.rules.length,(t.rulesTa||t.rules).length);
  }
 }
+assert.deepEqual(new Set(Object.keys(reviewed)),refs);
+console.log('PASS',refs.size,'statement review fingerprints in both languages');
 assert.deepEqual(new Set(inventory.flatMap(x=>x.revision)),refs);
 console.log('PASS',refs.size,'registry references and',audit.flatMap(x=>x.sections).length,'section links');
 
