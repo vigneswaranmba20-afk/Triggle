@@ -251,8 +251,12 @@ async function verifyUpdate(root, base, browser, release) {
     await page.locator('#markDone').evaluate(el=>el.click());
     const priorStamp = previous ? null : release.version;
     const stamp = previous ? release.version : release.version.replace(/^./,v=>v==='f'?'e':'f');
-    const validWorker = priorStamp ? worker.replaceAll(priorStamp,stamp) : worker;
+    const sha = bytes => require('node:crypto').createHash('sha256').update(bytes).digest('hex');
     const nextHTML = priorStamp ? html.replaceAll(priorStamp,stamp) : html;
+    const validWorker = priorStamp ? worker.replaceAll(priorStamp,stamp).replace(sha(html),sha(nextHTML)) : worker;
+    await fs.writeFile(path.join(root,'release.json'), JSON.stringify({
+      target:'pages', version:stamp, worker:sha(validWorker), shell:sha(nextHTML),
+    }));
     await fs.writeFile(path.join(root,'index.html'),nextHTML);
     if (priorStamp) {
       await fs.writeFile(path.join(root,'service-worker.js'),validWorker.replace(release.shell[0],'./assets/missing-atomic-install.css'));

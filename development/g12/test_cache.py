@@ -73,6 +73,13 @@ def run(bundle):
                     }""")
                 worker.write_text(current)
                 p.evaluate('async()=>{const r=await navigator.serviceWorker.ready;await r.update();}')
+                p.wait_for_function("async()=>!!(await navigator.serviceWorker.ready).waiting")
+                expect(p.locator('#deep')).to_have_attribute('open', '')
+                expect(p.locator('main')).to_have_attribute('data-route', fallback)
+                # A Detailed lesson is not a reload boundary. Exit first.
+                p.goto(base+'#home')
+                p.wait_for_function("performance.getEntriesByType('navigation')[0].type === 'reload'")
+                p.goto(base+'#'+fallback)
                 p.evaluate("""async()=>{const deadline=Date.now()+15000;while(Date.now()<deadline){const keys=await caches.keys();if(navigator.serviceWorker.controller&&keys.filter(k=>k.startsWith('samacheer-g12-preview-')).length===1&&!keys.some(k=>k.endsWith('old-test-revision')))return;await new Promise(r=>setTimeout(r,50));}throw new Error('Timed out waiting for SW cache migration');}""")
                 assert p.evaluate("async()=>(await (await caches.open('unrelated-student-cache')).match('./sentinel')).text()")=='keep'
                 ctx.set_offline(True);p.reload();p.locator('#deep').wait_for()

@@ -143,12 +143,19 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
         (ep_out/'exam-papers.css').write_text(ep_css, encoding='utf-8')
         shutil.copyfile(site/'exam-papers/exam-papers.js', ep_out/'exam-papers.js')
     (out/'questions.json').write_text(json.dumps(rows,ensure_ascii=False,separators=(',',':')))
+    client = (site/'tools/fresh_client.js').read_text()
+    for name, script in [('reader.js', './sw.js'), ('revision/revision.js', '../sw.js')]:
+        bundle = out/name
+        if bundle.is_file():
+            with bundle.open('a', encoding='utf-8') as stream:
+                stream.write("\n" + client.replace("/* FRESH_SCRIPT */ ''", repr(script)))
     files=sorted(p for p in out.rglob('*') if p.is_file() and not p.name.startswith('.') and p.name!='sw.js')
     precache_files=[p for p in files if p.suffix.lower()!='.pdf']
     digest=hashlib.sha256()
     for p in files:
         digest.update(str(p.relative_to(out)).encode()+b'\0'+p.read_bytes())
     template=(HERE/'service-worker.template').read_text()
+    template=template.replace('/* FRESH_WORKER */', (site/'tools/fresh_worker.js').read_text())
     digest.update(template.encode())
     revision=digest.hexdigest()[:16]
     # A refreshed document must never load the previous worker's unversioned assets.
@@ -156,7 +163,12 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
     html=entry.read_text(encoding='utf-8').replace('<html lang="en">',f'<html lang="en" data-release="{revision}">',1)
     html=re.sub(r'((?:src|href)=")([^"#?]+\.(?:css|js|png|webmanifest))"',lambda m: f'{m[1]}{m[2]}?v={revision}"',html)
     entry.write_text(html,encoding='utf-8')
-    sw=template.replace('__REV__',revision).replace('__FILES__',json.dumps(['./']+['./'+p.relative_to(out).as_posix() for p in precache_files]))
+    sheet = out/'revision/index.html'
+    if sheet.is_file():
+        sheet.write_text(sheet.read_text().replace('<html lang="en">', f'<html lang="en" data-release="{revision}">', 1))
+    hashes = {'./' + p.relative_to(out).as_posix().removesuffix('index.html'):
+              hashlib.sha256(p.read_bytes()).hexdigest() for p in precache_files}
+    sw=template.replace('__REV__',revision).replace('__FILES__',json.dumps(hashes))
     (out/'sw.js').write_text(sw)
     return sum(p.stat().st_size for p in files)
 if __name__=='__main__':
