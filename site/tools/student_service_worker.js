@@ -17,7 +17,10 @@ const revisionAssets = new Set((release.revisionAssets || []).map(url));
 const chapters = Object.keys(release.chapters);
 const fonts = release.fonts.map(url);
 const cache = () => caches.open(cacheName);
-const legacy = name => name.startsWith('triggle-') && !name.startsWith(prefix);
+const legacy = name => /^triggle-(source-|g9-|g10-)/.test(name);
+const owned = name => legacy(name) || /^triggle-lightspeed-([a-f0-9]{16}|previous)$/.test(name);
+/* FRESH_WORKER */
+const fresh = freshWorker(release.version, release.integrity, false);
 const examRoot = url('./exam-papers/');
 const examAssetPaths = new Set([
   './exam-papers/student.css', './exam-papers/student.js',
@@ -60,16 +63,16 @@ function isExamPack(address) {
 }
 
 async function examResource(request, key) {
-  const current = await cache();
+  const current = await cache().catch(() => null);
   try {
     // Public locators are revalidated online and reused only if offline.
-    const response = await fetch(request);
-    if (response.ok && !response.redirected && response.type !== 'opaque') {
+    const response = await fetch(request, {cache: 'no-cache'});
+    if (response.status === 200 && !response.redirected && response.type !== 'opaque') {
       try { await current.put(key, response.clone()); } catch {}
     }
     return response;
   } catch {
-    return await current.match(key) || Response.error();
+    return await current?.match(key) || Response.error();
   }
 }
 
@@ -91,7 +94,9 @@ function canonical(address) {
 }
 
 async function fetchAsset(address, current, request = address) {
-  const response = await fetch(request);
+  const response = fresh.identity.has(address)
+    ? await fresh.download(address)
+    : await fetch(request, {cache:'no-cache', redirect:'error'});
   if (response.status === 200 && !response.redirected) {
     // Storage quota or browser eviction must never prevent online learning.
     try { await current.put(address, response.clone()); } catch {}
@@ -121,11 +126,24 @@ async function carryForward(current) {
   const visited = new Set();
   const supporting = new Set();
   const legacyFigures = new Map();
-  let brokenShell = false;
+  let legacyHome = false;
+  // A revision bookmark can be the first visit, with no controlling worker yet.
+  for (const client of await self.clients.matchAll({type:'window', includeUncontrolled:true})) {
+    const address = new URL(client.url);
+    if (![revisionEntry, revisionLegacy].includes(address.origin + address.pathname)) continue;
+    const grade = address.searchParams.get('grade');
+    const chapter = address.searchParams.get('chapter');
+    const pack = revisionEntry + 'g' + grade + (chapter ? '-ch' + chapter : '') + '.json';
+    if (revisionAssets.has(pack)) supporting.add(pack);
+    supporting.add(revisionEntry);
+  }
   for (const name of await caches.keys()) {
-    if (name === cacheName || (!legacy(name) && !name.startsWith(prefix))) continue;
+    if (name === cacheName || !owned(name)) continue;
     const prior = await caches.open(name);
-    if (entry !== shell && (await prior.match(shell))?.redirected) brokenShell = true;
+    // Pre-Launchguard builds cannot answer a probe. Limit that exception to
+    // a bare home URL and an identified pre-FRESH shell.
+    const saved = await prior.match(shell);
+    if (saved && !(await saved.text()).includes('data-fresh=')) legacyHome = true;
     for (const entry of await prior.keys()) {
       const address = new URL(entry.url);
       if (!address.href.startsWith(scope)) continue;
@@ -167,65 +185,45 @@ async function carryForward(current) {
     if (visited.has(owner)) supporting.add(file);
   }
   // Revalidate visited releases' dependencies against the current files.
-  await saveInBatches(current, [...required, ...supporting]);
+  if (supporting.has(revisionEntry)) {
+    for (const file of revisionAssets) if (/\.(css|m?js)$/.test(file)) supporting.add(file);
+    for (const file of fonts) supporting.add(file);
+  }
+  required.push(...supporting);
+  await saveInBatches(current, required);
   if (!(await Promise.all(required.map(file => current.match(file)))).every(Boolean)) {
     throw Error('Triggle could not migrate previously opened chapters');
   }
-  return brokenShell;
+  return legacyHome;
 }
 
-function fetchShell() {
-  // A followed redirect cannot be replayed to a browser navigation in manual
-  // redirect mode. Fetch the host's direct entry even for legacy deep links.
-  return fetch(entry, {cache:'reload', redirect:'error'});
-}
-
-async function matchesRelease(response) {
-  return response.ok && !response.redirected &&
-    (await response.clone().text()).includes('data-student-release="' + release.version + '"');
-}
-
-async function canActivateNow() {
-  const windows = await self.clients.matchAll({type: 'window', includeUncontrolled: true});
-  if (!windows.length) return true;
-  const responses = await Promise.all(windows.map(client => new Promise(resolve => {
-    const channel = new MessageChannel();
-    const timer = setTimeout(() => {
-      channel.port1.close();
-      resolve({legacy: true});
-    }, 250);
-    channel.port1.onmessage = event => {
-      clearTimeout(timer);
-      channel.port1.close();
-      resolve(event.data || {busy: false});
-    };
-    try {
-      client.postMessage({type: 'triggle-update-ready', version: release.version}, [channel.port2]);
-    } catch {
-      clearTimeout(timer);
-      resolve({legacy: true});
-    }
-  })));
-  return responses.every(res => res.legacy || !res.busy);
+async function verifyMetadata() {
+  const address = url('./release.json');
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 10000);
+  try {
+    const response = await fetch(address, {cache:'no-store', redirect:'error', signal:controller.signal});
+    if (response.status !== 200 || response.url !== address ||
+        !/^application\/json\b/i.test(response.headers.get('Content-Type'))) throw Error('Invalid release metadata');
+    const record = await response.json();
+    if (record.version !== release.version || record.shell !== fresh.identity.get(entry) ||
+        record.target !== (entry === shell ? 'pages' : 'cloudflare') ||
+        !/^[0-9a-f]{64}$/.test(record.worker)) throw Error('Mismatched release metadata');
+  } finally { clearTimeout(timer); }
 }
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
+    await verifyMetadata();
+    const existed = await caches.has(cacheName);
     const current = await cache();
     try {
-      const response = await fetchShell();
-      if (!await matchesRelease(response)) {
-        throw Error('Triggle release shell mismatch');
-      }
-      // Cache.addAll is atomic. A partial shell never becomes an active worker.
-      await current.addAll(shellAssets);
-      await current.put(shell, response);
-      // Migrate previously opened chapters before taking over so offline lessons
-      // remain available, then activate immediately unless a Launchguard client is busy.
-      await carryForward(current);
-      if (await canActivateNow()) await self.skipWaiting();
+      await current.put(shell, await fresh.download(entry));
+      await fresh.stage(current, shellAssets);
+      const legacyHome = await carryForward(current);
+      await fresh.coordinate(legacyHome);
     } catch (error) {
-      await caches.delete(cacheName);
+      if (!existed) await caches.delete(cacheName);
       throw error;
     }
   })());
@@ -233,25 +231,17 @@ self.addEventListener('install', event => {
 
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
-    const others = (await caches.keys()).filter(name => name !== cacheName && (legacy(name) || name.startsWith(prefix)));
-    await Promise.all(others.map(name => caches.delete(name)));
     await self.clients.claim();
+    const others = (await caches.keys()).filter(name => name !== cacheName && owned(name));
+    await Promise.all(others.map(name => caches.delete(name)));
   })());
 });
 
-async function navigation(address) {
+function navigation(address) {
   if (entry !== shell && address.origin + address.pathname === shell) {
     return Response.redirect(entry + address.search, 308);
   }
-  const current = await cache();
-  const saved = await current.match(shell);
-  if (saved && !saved.redirected) return saved;
-  // Browser storage can evict this cache. The normal online visit can recover.
-  const response = await fetchShell();
-  if (await matchesRelease(response)) {
-    try { await current.put(shell, response.clone()); } catch {}
-  }
-  return response;
+  return fresh.navigate(cache(), entry, shell);
 }
 
 self.addEventListener('fetch', event => {
@@ -267,16 +257,12 @@ self.addEventListener('fetch', event => {
       target.search = address.search;
       event.respondWith(Response.redirect(target.href, 302));
     } else {
-      event.respondWith(cache().then(async current => {
-        const saved = await current.match(revisionEntry);
-        if (saved && saved.ok && !saved.redirected) return saved;
-        return fetchAsset(revisionEntry, current, request);
-      }));
+      event.respondWith(fresh.navigate(cache(), revisionEntry));
     }
     return;
   }
-  if(revisionAssets.has(plain)){
-    event.respondWith(cache().then(async current=>await current.match(plain)||fetchAsset(plain,current,request)));
+  if(revisionAssets.has(plain) && plain !== revisionLegacy && !address.search){
+    event.respondWith(fresh.asset(cache(), plain));
     return;
   }
   if (request.mode === 'navigate' && [scope, shell].includes(address.origin + address.pathname)) {
@@ -302,24 +288,16 @@ self.addEventListener('fetch', event => {
         if (isGrade10Exam(view) || (examAssetPaths.has(asset) && isPublicExam(view))) return examResource(request, asset);
       }
       if (!key) return fetch(request);
-      const current = await cache();
-      return await current.match(key) || fetchAsset(key, current, request);
+      return fresh.asset(cache(), key);
     })());
     return;
   }
   if (!key) return;
-  event.respondWith((async () => {
-    const current = await cache();
-    return await current.match(key) || fetchAsset(key, current, request);
-  })());
+  event.respondWith(fresh.asset(cache(), key));
 });
 
 self.addEventListener('message', event => {
   const data = event.data;
-  if (data?.type === 'triggle-skip-waiting' && event.source?.url.startsWith(scope)) {
-    event.waitUntil(self.skipWaiting());
-    return;
-  }
   if (data?.type !== 'triggle-save-offline' || data.version !== release.version ||
       !event.source?.url.startsWith(scope)) return;
   event.waitUntil((async () => {

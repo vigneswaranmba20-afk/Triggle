@@ -270,6 +270,9 @@
   const INTERACTION_COOLDOWN_MS = 2500;
   let hasController = Boolean(worker.controller);
   let reloading = false;
+  let reloadPending = false;
+  let retries = 0;
+  let checking = false;
   let lastUpdateCheck = 0;
   let lastInteractionAt = 0;
   let idleTimer;
@@ -291,6 +294,7 @@
     }
     if (document.querySelector('#chapterOverview:not([hidden])[data-hub-section="quizzes"]')) return true;
     const inLesson = !document.body.classList.contains('home-active') && !document.body.classList.contains('discovery-active');
+    if (inLesson && document.querySelector('.triggle-mcq-btn[aria-pressed="true"], #stepsList[data-mode="detailed"], #lessonCard details[open], #chapterOverview:not([hidden]) .hub-quiz-question')) return true;
     if (inLesson && Date.now() - lastInteractionAt < INTERACTION_COOLDOWN_MS) return true;
     return false;
   }
@@ -303,6 +307,7 @@
   }
 
   async function tryCoordinateActivation() {
+    if (reloadPending) return reloadForUpdate();
     if (coordinatingActivation) return;
     coordinatingActivation = true;
     try {
@@ -311,7 +316,7 @@
       if (!waiting) return;
       // A peer may report busy while it is closing a dialog or finishing its
       // interaction cooldown. Recheck until the waiting worker can take over.
-      if (!activationRetry) {
+      if (!activationRetry && retries++ < 6) {
         activationRetry = setTimeout(() => {
           activationRetry = undefined;
           tryCoordinateActivation();
@@ -339,6 +344,7 @@
   }
 
   function markInteraction() {
+    retries = 0;
     lastInteractionAt = Date.now();
     clearTimeout(idleTimer);
     idleTimer = setTimeout(tryCoordinateActivation, INTERACTION_COOLDOWN_MS + 100);
@@ -373,7 +379,7 @@
 
   worker.addEventListener('message', event => {
     if (event.data?.type === 'triggle-update-ready' && event.ports?.[0]) {
-      event.ports[0].postMessage({busy: isBusy(), version: currentVersion});
+      event.ports[0].postMessage({busy: isBusy(), version: currentVersion, fresh:true});
     }
   });
 
@@ -398,6 +404,11 @@
   }
 
   function reloadForUpdate() {
+    if (isBusy() || !navigator.onLine) {
+      reloadPending = true;
+      return;
+    }
+    reloadPending = false;
     if (!canReloadForUpdate()) return;
     reloading = true;
     location.reload();
@@ -425,11 +436,12 @@
   }
 
   function checkForUpdates(registration, force = false) {
-    if (!registration || !navigator.onLine) return;
+    if (!registration || !navigator.onLine || checking) return;
     const now = Date.now();
     if (!force && now - lastUpdateCheck < 30000) return;
     lastUpdateCheck = now;
-    registration.update().catch(() => {});
+    checking = true;
+    registration.update().catch(() => {}).finally(() => { checking = false; });
   }
 
   function register() {
@@ -439,7 +451,17 @@
     }
     if (!registrationPromise) {
       lastUpdateCheck = Date.now();
-      registrationPromise = worker.register('./service-worker.js', {updateViaCache: 'none'}).then(registration => {
+      // register() can resolve an unchanged registration without fetching its script.
+      registrationPromise = (async () => {
+        if (worker.controller) {
+          const existing = await worker.getRegistration('./service-worker.js');
+          if (existing?.updateViaCache === 'none' && existing.active?.scriptURL === new URL('./service-worker.js', location.href).href) {
+            if (!existing.installing) checkForUpdates(existing, true);
+            return existing;
+          }
+        }
+        return worker.register('./service-worker.js', {updateViaCache: 'none'});
+      })().then(registration => {
         watchRegistration(registration);
         if (release) return worker.ready.then(() => release.saveOffline());
       }).catch(() => {
@@ -456,9 +478,17 @@
       }).catch(() => {});
     }
   });
-  window.addEventListener('online', () => {
-    worker.getRegistration('./service-worker.js').then(reg => checkForUpdates(reg, true)).catch(() => {});
-  });
+  function resumeUpdates() {
+    if (reloadPending) return reloadForUpdate();
+    retries = 0;
+    worker.getRegistration('./service-worker.js').then(reg => {
+      if (!reg) return register();
+      checkForUpdates(reg, true);
+      activateWaiting(reg);
+    }).catch(() => {});
+  }
+  window.addEventListener('online', resumeUpdates);
+  window.addEventListener('pageshow', event => { if (event.persisted) resumeUpdates(); });
 
   worker.addEventListener('controllerchange', () => {
     if (hasController) {
