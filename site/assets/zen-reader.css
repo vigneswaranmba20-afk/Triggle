@@ -190,3 +190,61 @@ body:has(#chapterOverview[data-study="concepts"]:not([hidden])) {
   }
 }
 }
+
+/* Grade 12 concept heading hierarchy, only while a 9/10 lesson is open. */
+@layer textbook {
+body:has(#chapterOverview[data-study="concepts"]:not([hidden]) [data-view="lesson"]) {
+  #browseBtn {display:none!important}
+  .brand-mobile {display:flex!important;align-items:center;gap:7px!important}
+  .brand-mobile b {display:block!important;white-space:normal!important;overflow-wrap:anywhere;font:750 clamp(.81rem,3.65vw,1rem)/1.2 system-ui!important;letter-spacing:-.03em!important}
+  .brand-mobile img {width:32px!important;height:32px!important}
+  .appbar {padding:.4rem max(10px,calc(50% - 410px))!important}
+}
+#chapterOverview[data-study="concepts"] {
+  &:has(.sp2-journey[data-view="lesson"]) {padding-inline:0!important;background:transparent!important}
+  .concept-crumbs {display:none}
+  .sp2-journey[data-view="lesson"] {
+    max-inline-size:820px!important;margin-inline:auto!important;padding:0!important;
+    .concept-crumbs {display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;margin-bottom:.52rem}
+    .concept-crumbs button {
+      background:none!important;border:0!important;box-shadow:none!important;padding:0!important;
+      min-height:44px!important;width:auto!important;text-decoration:underline;text-underline-offset:3px;
+      color:var(--athena-wine)!important;font:650 .83rem/1.35 system-ui,"Triggle Noto Sans Tamil",sans-serif!important;
+    }
+    .sp2-detail-navigation {
+      display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;
+      gap:.68rem .5rem!important;align-items:center!important;margin:0 0 1.1rem!important;
+    }
+    .sp2-concept-heading {
+      grid-column:1/-1;min-width:0;margin:0!important;padding:0!important;
+      h4 {font-size:clamp(1.17rem,4.6vw,1.4rem)!important;font-weight:750!important;
+        line-height:1.38!important;letter-spacing:-.02em!important;margin:0!important}
+    }
+    .study-lesson-count {font-size:.8rem!important;font-weight:650!important;color:var(--text-secondary)!important}
+    .study-lesson-navigation {display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem!important;margin:0!important}
+    .sp2-detail-navigation button {
+      display:flex!important;align-items:center;justify-content:center;
+      min-height:48px!important;min-width:0!important;max-inline-size:100%!important;
+      padding:.45rem .24rem!important;border:1px solid var(--bond-border)!important;border-radius:10px!important;
+      color:var(--study-forest)!important;background:transparent!important;
+      font:700 .85rem/1.4 system-ui,"Triggle Noto Sans Tamil",sans-serif!important;
+      text-align:center!important;white-space:normal!important;overflow-wrap:anywhere!important;
+    }
+    .sp2-detail-navigation .sp2-back-index {justify-self:start;width:auto!important;font-size:.96rem!important;padding-inline:.8rem!important}
+    .study-lesson-navigation button:disabled {opacity:1!important;color:var(--text-secondary)!important;background:var(--bond-tint)!important}
+  }
+}
+}
+
+/* Keep the first activity in reach on short phones without shrinking text or controls. */
+@layer textbook {
+  @media (max-height:700px) {
+    #chapterOverview[data-study="concepts"]:has(.sp2-journey[data-view="lesson"]) {
+      padding-top:0!important;
+      .sp2-journey[data-view="lesson"] {
+        .concept-crumbs {margin-bottom:0}
+        .sp2-detail-navigation {row-gap:.28rem!important;margin-bottom:.4rem!important}
+      }
+    }
+  }
+}

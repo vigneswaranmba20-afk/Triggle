@@ -65,7 +65,7 @@ function mount(container,chapter,language,onBack,initialConcept=null,onConcept=n
   next.textContent=active===path.stages.length-1?backLabel+' →':t.nextIdea+' →';
   next.classList.toggle('is-return',active===path.stages.length-1);
   const topNext=root.querySelector('[data-top-next]');
-  topNext.textContent=next.textContent;
+  topNext.textContent=active===path.stages.length-1 ? next.textContent : (lang==='ta'?'அடுத்த கருத்து →':'Next concept →');
   topNext.classList.toggle('is-return',active===path.stages.length-1);
  }
  function showIndex(focus=false,notify=true){
@@ -352,8 +352,9 @@ function mount(container,chapter,language,onBack,initialConcept=null,onConcept=n
    button.addEventListener('click',()=>onQuestion(related));
    panel.append(button);
   }
-  bindFoundation(stage);renderDemo(i);update();
-    window.Athena?.mount(panel,stage.id,lang);
+  bindFoundation(stage);renderDemo(i);
+  window.Athena?.mount(panel,stage.id,lang);
+  update();
   if(focus){root.scrollIntoView({behavior:'auto',block:'start'});panel.querySelector('.sp2-concept-heading')?.focus({preventScroll:true});}
  }
  if(Number.isInteger(initialConcept)&&initialConcept>=0&&initialConcept<path.stages.length)

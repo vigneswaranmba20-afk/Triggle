@@ -32,6 +32,8 @@
   function lessonNavigation(root, ta, previous) {
     const controls = root.querySelector('.sp2-detail-navigation');
     const next = controls.querySelector('[data-top-next]');
+    const panel = root.querySelector('[data-panel]');
+    controls.querySelector('[data-back-index]').textContent = ta ? '← எல்லாக் கருத்துகளும்' : '← All concepts';
     const position = document.createElement('span');
     position.className = 'study-lesson-count';
     controls.append(position);
@@ -41,13 +43,23 @@
     const back = document.createElement('button');
     back.type = 'button';
     back.className = 'study-top-previous';
-    back.textContent = ta ? '← முந்தையது' : '← Previous';
+    back.textContent = ta ? '← முந்தைய கருத்து' : '← Previous concept';
     back.onclick = previous;
     navigation.append(back, next);
     controls.append(navigation);
     return (index, total) => {
       back.disabled = index <= 0;
-      position.textContent = index < 0 ? '' : (index + 1) + ' / ' + total;
+      position.textContent = index < 0 ? '' : ta
+        ? 'கருத்து ' + (index + 1) + ' / ' + total
+        : 'Concept ' + (index + 1) + ' of ' + total;
+      // The journey replaces the panel on each lesson. Reuse the bound
+      // controls and the renderer's focusable title, including its maths.
+      if (index < 0 || panel.contains(controls)) return;
+      const heading = panel.querySelector('.sp2-concept-heading');
+      controls.querySelector('.sp2-concept-heading')?.remove();
+      panel.prepend(controls);
+      window.TriggleDiagramGuard?.watchLesson(panel);
+      if (heading) navigation.before(heading);
     };
   }
 

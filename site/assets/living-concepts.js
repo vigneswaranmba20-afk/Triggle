@@ -27,7 +27,7 @@
       svg.setAttribute('aria-hidden','true');
       svg.innerHTML='<ellipse class="lc-boundary" cx="132" cy="107" rx="113" ry="92"/>'+
         '<text class="lc-set-label" x="28" y="32">A</text>'+
-        [[2,90,65],[4,176,65],[6,90,147],[8,176,147]].map(a=>
+        [[2,91,69],[4,173,69],[6,91,145],[8,173,145]].map(a=>
           '<g data-lc-member="'+a[0]+'"><circle cx="'+a[1]+'" cy="'+a[2]+'" r="25" class="lc-node"/>'+
           '<text x="'+a[1]+'" y="'+(a[2]+7)+'" class="lc-number">'+a[0]+'</text></g>'
         ).join('')+
@@ -44,6 +44,7 @@
         wrap.querySelectorAll('[data-lc-member]').forEach(item=>{
           item.classList.toggle('lc-selected',Number(item.dataset.lcMember)===n);
         });
+        svg.setAttribute('viewBox',belongs?'-33 0 330 214':'0 0 330 214');
         wrap.querySelector('[data-lc-outsider]').setAttribute('visibility',belongs?'hidden':'visible');
         wrap.querySelector('[data-lc-out-number]').textContent=String(n);
         feedback.innerHTML=math({latex:String(n)+(belongs?'\\in A':'\\notin A'),fallback:String(n)+(belongs?' ∈ A':' ∉ A')});

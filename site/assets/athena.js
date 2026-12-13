@@ -74,7 +74,7 @@
         ask:t('Both groups average 10. Which spreads farther from 10?','இரு குழுக்களின் சராசரியும் 10. எதில் மதிப்புகள் 10 இலிருந்து அதிகம் விலகுகின்றன?'),
         controls:[[t('Gap from 10 in B','B இல் 10 இலிருந்து இடைவெளி'),1,5,4]],
         draw(d) {
-          const row=(y,r,name)=>`<g transform="translate(0 ${y})">`+line(14)+label(9,9,name)+[10-r,10,10+r].map(x=>dot(140+22*(x-10),14)+label(140+22*(x-10),35,x)).join('')+'</g>';
+          const row=(y,r,name)=>`<g transform="translate(0 ${y})">`+'<path d="M26 14h238" stroke="currentColor"/>'+label(11,19,name)+[10-r,10,10+r].map(x=>dot(140+22*(x-10),14)+label(140+22*(x-10),35,x)).join('')+'</g>';
           return [row(5,1,'A')+row(52,d,'B'),95,tex`B:\quad \sigma=\sqrt{\frac{${d*d}+0+${d*d}}{3}}`];
         },
         why:t('Add the values and divide by their count to get the mean. In B the two outer deviations from 10 cancel. Square each deviation before averaging so both count. This average is the variance. Its square root, standard deviation σ, restores the original units. Here all three values form the population.',

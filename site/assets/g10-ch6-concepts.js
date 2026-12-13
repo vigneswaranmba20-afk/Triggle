@@ -113,13 +113,13 @@ function renderGlance(stage,host,lang){
       <text x="192" y="62" font-size="11" font-weight="700" fill="#8C3B2B">sin θ</text>
       <text x="72" y="86" font-size="11" fill="#181B20">θ</text>
     </svg>`,
-    'complementary-angles':`<svg class="g10ch4-glance-svg" viewBox="0 0 260 112" aria-hidden="true">
+    'complementary-angles':`<svg class="g10ch4-glance-svg" viewBox="0 -20 260 132" aria-hidden="true">
       <path d="M40,94 A90,90 0 0,1 220,94" fill="none" stroke="#B8B2A6" stroke-width="1.6"/>
       <rect x="130" y="34" width="66" height="60" fill="#F3EFE8" stroke="#1E5248" stroke-width="1.8"/>
       <line x1="130" y1="94" x2="196" y2="34" stroke="#6E2933" stroke-width="2.2"/>
       <text x="148" y="88" font-size="10.5" font-weight="700" fill="#6E2933">θ</text>
       <text x="133" y="66" font-size="10" fill="#1E5248" transform="rotate(-90 133 66)">sin θ</text>
-      <text x="163" y="29" font-size="10" text-anchor="middle" fill="#1E5248">cos(90°−θ)=sin θ</text>
+      <text x="130" y="-6" font-size="10" text-anchor="middle" fill="#1E5248">cos(90°−θ)=sin θ</text>
       <text x="163" y="107" font-size="10" text-anchor="middle" fill="#6E2933">OP = RQ</text>
     </svg>`,
     'standard-angles':`<svg class="g10ch4-glance-svg" viewBox="0 0 260 132" aria-hidden="true">
@@ -506,7 +506,7 @@ function mount(stage,host,lang){
         <polygon points="${xO},${yM} ${xO+base},${yM} ${xO+base},${yM-rise}" fill="#F3EFE8" stroke="#6E2933" stroke-width="2.2"/>
         <text x="${xO+base/2}" y="${yM+16}" font-size="11" font-weight="700" text-anchor="middle" fill="#1E5248">${mode==='sec'?'Adj/Adj = 1':`cot ${theta}° ≈ ${fmt(idn.cot,2)}`}</text>
         <text x="${xO+base+8}" y="${yM-rise/2}" font-size="11" font-weight="700" fill="#8C3B2B">${mode==='sec'?`tan ${theta}° ≈ ${fmt(idn.t,2)}`:'Opp/Opp = 1'}</text>
-        <text x="${xO+base/2-26}" y="${yM-rise/2-8}" font-size="11" font-weight="700" fill="#6E2933">${mode==='sec'?`sec ${theta}° ≈ ${fmt(idn.sec,2)}`:`cosec ${theta}° ≈ ${fmt(idn.csc,2)}`}</text>
+        <text x="${xO+base/2}" y="${yM-rise/2-10}" text-anchor="middle" transform="rotate(${-Math.atan2(rise,base)*180/Math.PI} ${xO+base/2} ${yM-rise/2-10})" font-size="11" font-weight="700" fill="#6E2933">${mode==='sec'?`sec ${theta}° ≈ ${fmt(idn.sec,2)}`:`cosec ${theta}° ≈ ${fmt(idn.csc,2)}`}</text>
       </svg>`;
       readout.innerHTML=mode==='sec'
         ?tex(`\\begin{aligned}&1+\\tan^2 ${theta}^\\circ=\\sec^2 ${theta}^\\circ\\approx ${fmt(idn.id2Left,3)}\\end{aligned}`,true)

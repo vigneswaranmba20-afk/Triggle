@@ -9,8 +9,8 @@
   const guide = '#68788c';
   const wash = '#e6f1ff';
 
-  function figure(description, draw) {
-    return lang => `<svg viewBox="0 0 320 192" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${at(description, lang)}"><title>${at(description, lang)}</title>${draw(lang)}</svg>`;
+  function figure(description, draw, viewBox = "0 0 320 192") {
+    return lang => `<svg viewBox="${viewBox}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${at(description, lang)}"><title>${at(description, lang)}</title>${draw(lang)}</svg>`;
   }
 
   const point = (x, y) => [x, y];
@@ -84,12 +84,12 @@
           spot('A', onCircle(180), -14, 4) + spot('B', onCircle(0), 14, 4),
         chord: line(a, b, accent) + spot('A', a, -13) + spot('B', b, 13),
         arc: path(topArc, 'none', accent) + spot('A', a, -13) + spot('B', b, 13),
-        segment: path(`${topArc} Z`, '#ffe9cf', accent) + label(at(pair('segment', 'வட்டத்துண்டு'), lang), 160, 48),
+        segment: path(`${topArc} Z`, '#ffe9cf', accent) + label(at(pair('segment', 'வட்டத்துண்டு'), lang), 160, 7),
         sector: path(`M ${center.join(' ')} L ${a.join(' ')} ${arc} Z`, '#ffe9cf', accent) +
-          label(at(pair('sector', 'வட்டக்கோணப் பகுதி'), lang), 160, 52),
+          label(at(pair('sector', 'வட்டக்கோணப் பகுதி'), lang), 160, 7),
       };
       return circle(center, radius) + pieces[part] + spot('O', center, 0, 20);
-    });
+    }, ['sector','segment'].includes(part) ? '0 -16 320 208' : undefined);
   }
 
   function chordDistance(radiusUnits, distance, description) {
