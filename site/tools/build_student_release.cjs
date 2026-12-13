@@ -206,7 +206,13 @@ function bootSource(index) {
     const preload=document.createElement('link');
     preload.rel='preload';preload.as=href===index.readerStyle?'style':'script';preload.href=href;document.head.append(preload);
   }
+  // Fetch the selected lesson alongside its scripts. Never delay the native
+  // chapter or request a pack for the directory, a question or an exercise.
+  const studyPack=current&&params.get('chapter')===current&&!params.has('question')&&
+    params.get('section')==='concepts'&&params.has('concept')&&typeof fetch==='function'
+    ?fetch('./revision/'+current+'.json').then(r=>r.ok?r.json():null).catch(()=>null):null;
   window.TriggleStudentRelease={
+    studyPack,
     chapter:current,
     saveOffline,
     rememberOfflineAssets(files){

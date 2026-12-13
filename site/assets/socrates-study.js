@@ -1,6 +1,25 @@
 (() => {
   'use strict';
   const packs=new Map();
+  function loadPack(key){
+    return fetch('./revision/'+key+'.json').then(r=>{
+      if(!r.ok)throw Error(r.status);return r.json();
+    });
+  }
+  // A direct link should paint the complete first lesson. Start the one
+  // selected pack while the reader loads, leaving Explore lazy. A failed
+  // speculative fetch can be retried by the normal lesson path.
+  const release=window.TriggleStudentRelease;
+  if(release?.studyPack)packs.set(release.chapter,release.studyPack);
+  if(!release&&typeof location!=='undefined'){
+    const hash=location.hash||'';
+    const number=/^#complex-lab-\d+$/.test(hash)?2:/^#lab-\d+$/.test(hash)?1:
+      /^#concept\/g12-ch([1-9]|1[0-2])-/.exec(hash)?.[1];
+    if(number){
+      const key='g12-ch'+number;
+      packs.set(key,loadPack(key).catch(()=>null));
+    }
+  }
   let sequence=0,current,resize,toggles;
   function layout(panel,tools){
     resize?.disconnect();
@@ -8,7 +27,7 @@
     const controller=toggles=new AbortController();
     const {fit}=window.TriggleMathFlow;
     if(!tools.isConnected)return;
-    let last;
+    let last,frame;
     const update=()=>{
       if(controller.signal.aborted)return;
       if(tools.isConnected)fit(panel);else controller.abort();
@@ -27,10 +46,14 @@
     document.fonts.addEventListener('loadingdone',update,{signal:controller.signal});
     panel.addEventListener('toggle',update,{capture:true,signal:controller.signal});
     for(const event of ['click','input','change']){
-      panel.addEventListener(event,()=>requestAnimationFrame(update),{signal:controller.signal});
+      panel.addEventListener(event,e=>{
+        // Help opens and measures its own panel synchronously.
+        if(frame||e.target.closest?.('.study-help'))return;
+        frame=requestAnimationFrame(()=>{frame=0;update()});
+      },{signal:controller.signal});
     }
-    update();
-    document.fonts.ready.then(update);
+    // ResizeObserver runs before the first paint. Subsequent font loads
+    // are covered by loadingdone, without a second forced layout.
   }
   const el=(tag,cls,text)=>{
     const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n;
@@ -237,11 +260,17 @@
       });
       function show(active){
         controls.forEach(({toggle,body},i)=>{
-          body.hidden=active!==i;
-          toggle.setAttribute('aria-expanded',String(!body.hidden));
+          const expanded=i===active;
+          if(body.hidden===expanded)body.hidden=!expanded;
+          if(toggle.getAttribute('aria-expanded')!==String(expanded)){
+            toggle.setAttribute('aria-expanded',String(expanded));
+          }
         });
         openHelp={id,lang,active};
-        if(active>=0)window.TriggleMathFlow.fit(region);
+        // A short hint has no display equation. Avoid forcing layout for
+        // it or measuring the other two responses while they are hidden.
+        const opened=controls[active]?.body;
+        if(opened?.querySelector('.study-equation'))window.TriggleMathFlow.fit(opened);
       }
       show(openHelp?.id===id&&openHelp.lang===lang?openHelp.active:-1);
       section.append(row,region);
@@ -256,10 +285,10 @@
     const t=(en,tamil)=>ta?tamil:en,lang=t('en','ta');
     const tools=el('section','study-tools');
     header.after(tools);
-    if(!packs.has(key))packs.set(key,fetch('./revision/'+key+'.json').then(r=>{
-      if(!r.ok)throw Error(r.status);return r.json();
-    }));
-    packs.get(key).then(({grade,chapter,topics})=>{
+    if(!packs.has(key))packs.set(key,loadPack(key));
+    const data=packs.get(key).then(value=>value||loadPack(key));
+    packs.set(key,data);
+    data.then(({grade,chapter,topics})=>{
       if(!tools.isConnected||sequence!==token)return;
       const topic=topics[index];
       if(!topic)return;
@@ -360,8 +389,7 @@
       if(result)result.after(lead);
       else if(native&&(id==='g9-ch3-what-is-polynomial'||id==='g10-ch2-special'))native.after(lead);
       else if(lead.childElementCount)tools.append(lead);
-      layout(panel,tools);
-      if(!native&&!custom)return;
+      if(!native&&!custom)return layout(panel,tools);
       tools.dataset.topic=id;
       const tabs=el('div','study-tabs'),lab=el('section','study-experiment');
       tabs.setAttribute('role','tablist');
@@ -440,6 +468,7 @@
         }
         return true;
       }};
+      layout(panel,tools);
       current.restore();
     }).catch(error=>{packs.delete(key);console.warn('Study extension unavailable',error)});
   }
