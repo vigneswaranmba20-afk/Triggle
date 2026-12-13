@@ -31,7 +31,7 @@
         "en": "A binary operation assigns exactly one element of S to each ordered pair in S × S. Associativity, an identity and inverses are separate tests. Boolean matrices must have equal dimensions for entrywise operations.",
         "ta": "S × S இல் உள்ள ஒவ்வொரு வரிசைச் சோடிக்கும் S இல் ஒரே ஓர் உறுப்பை இருமச் செயலி ஒதுக்குகிறது. சேர்ப்புப் பண்பு, சமனி, நேர்மாறு ஆகியவற்றைத் தனித்தனியே சோதிக்கவும். உறுப்பு வாரியான செயல்களுக்கு பூலியன் அணிகளின் வரிசை சமமாக வேண்டும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -98,6 +98,48 @@
             "en": "In this chapter use integer modulus m greater than one. For each integer a there is exactly one such remainder r with integer quotient q. Congruent integers can differ by any integer multiple of m.",
             "ta": "இப்பாடத்தில் ஒன்றை விடப் பெரிய முழு எண் m ஐ மட்டு என எடுத்துக்கொள்க. ஒவ்வொரு முழு எண் a க்கும் முழு எண் ஈவு q உடன் இத்தகைய மீதி r ஒன்றே உண்டு. ஒருங்கிசைவு பெற்ற முழு எண்களின் வித்தியாசம் m இன் முழு எண் மடங்காகும்."
           }
+        },
+        {
+          "id": "structure",
+          "type": "definition",
+          "title": {
+            "en": "Algebraic structure and operation table",
+            "ta": "இயற்கணித அமைப்பும் செயலி அட்டவணையும்"
+          },
+          "tex": "(S,*),\\quad a*b=b*a",
+          "text": {
+            "en": "A nonempty set with a binary operation forms an algebraic structure. Each ordered pair must have one output in the set. With matching row and column order, diagonal symmetry tests commutativity. Associativity needs triples.",
+            "ta": "வெற்றற்ற கணமும் ஓர் ஈருறுப்புச் செயலியும் இயற்கணித அமைப்பைத் தரும். ஒவ்வொரு வரிசைச் சோடிக்கும் கணத்திலேயே ஒரே மதிப்பு தேவை. நிரை, நிரல் வரிசை ஒன்றெனில் மூலைவிட்டச் சமச்சீர் பரிமாற்றுப் பண்பைக் காட்டும். சேர்ப்புப் பண்புக்கு மூன்று உறுப்புகளைச் சோதிக்கவும்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "modulo",
+          "type": "definition",
+          "title": {
+            "en": "Modular operations",
+            "ta": "மட்டு செயலிகள்"
+          },
+          "tex": "a+_n b=(a+b)\\bmod n,\\quad a\\times_n b=ab\\bmod n",
+          "text": {
+            "en": "For n ≥ 2 take representatives from 0 to n−1. Reduce the sum or product. A multiplicative inverse exists exactly for residues coprime to n. For example 2 has no inverse modulo 6.",
+            "ta": "n ≥ 2 எனில் 0 முதல் n−1 வரை பிரதிநிதிகளை எடுக்கவும். கூட்டல் அல்லது பெருக்கலின் மீதியைக் காண்க. n உடன் சார்பகா எண்ணுக்கே பெருக்கல் நேர்மாறு உண்டு. மட்டு 6 இல் 2 க்கு இல்லை."
+          },
+          "supplement": true
+        },
+        {
+          "id": "join-meet",
+          "type": "rule",
+          "title": {
+            "en": "Identities for join and meet",
+            "ta": "இணைப்பு, சந்திப்பின் சமனிகள்"
+          },
+          "tex": "A\\vee O=A,\\qquad A\\wedge J=A",
+          "text": {
+            "en": "Use the same dimensions throughout, O all zeros and J all ones. Only O can have a join inverse and only J a meet inverse.",
+            "ta": "ஒரே வரிசையில் O முழுவதும் பூச்சியமும் J முழுவதும் ஒன்றும் கொண்ட அணிகள். இணைப்பில் O க்கும் சந்திப்பில் J க்கும் மட்டுமே நேர்மாறு உண்டு."
+          },
+          "supplement": true
         }
       ],
       "entries": [
@@ -129,7 +171,7 @@
         "\\neg(p\\lor q)\\equiv(\\neg p\\land\\neg q)"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -222,6 +264,62 @@
             "en": "Test both values of p. In each expression, changing q alone cannot change the result.",
             "ta": "p இன் இரு மெய்மதிப்புகளையும் சோதிக்கவும். இரு கோவைகளிலும் q ஐ மட்டும் மாற்றினால் முடிவு மாறாது."
           }
+        },
+        {
+          "id": "proposition",
+          "type": "definition",
+          "title": {
+            "en": "Statements and formulas",
+            "ta": "கூற்றுகளும் கூற்றுக் கோவைகளும்"
+          },
+          "tex": "\\neg p,\\quad p\\land q,\\quad p\\lor q",
+          "text": {
+            "en": "A proposition has a definite truth value. A question or open sentence such as x > 2 has no fixed truth value without more information. Combine simple propositions with connectives. Negation reverses truth, AND requires both, inclusive OR at least one.",
+            "ta": "கூற்றுக்கு உறுதியான மெய்மை மதிப்பு உண்டு. வினாவுக்கும் x > 2 போன்ற திறந்த வாக்கியத்துக்கும் தனியே மெய்மை மதிப்பு இல்லை. எளிய கூற்றுகளை இணைப்பான்களால் இணைக்கவும். மறுப்பு மெய்மையை மாற்றும். மற்றும் என்பதற்கு இரண்டும், அல்லது என்பதற்குக் குறைந்தது ஒன்றும் மெய்யாக வேண்டும்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "related",
+          "type": "rule",
+          "title": {
+            "en": "Converse, inverse and contrapositive",
+            "ta": "மறுதலை, எதிர்மறை மற்றும் எதிர்மறை மறுதலை"
+          },
+          "tex": "p\\to q\\equiv\\neg q\\to\\neg p",
+          "text": {
+            "en": "The converse q → p and inverse ¬p → ¬q agree with each other. Neither follows in general from the original implication.",
+            "ta": "மறுதலை q → p மற்றும் எதிர்மறை ¬p → ¬q ஒன்றுக்கொன்று சமானம். பொதுவாக மூலக் கூற்றிலிருந்து இவற்றைப் பெற இயலாது."
+          },
+          "supplement": true
+        },
+        {
+          "id": "xor",
+          "type": "definition",
+          "title": {
+            "en": "Exclusive or",
+            "ta": "விலக்கும் அல்லது"
+          },
+          "tex": "p\\oplus q\\equiv(p\\lor q)\\land\\neg(p\\land q)",
+          "text": {
+            "en": "Exactly one statement must be true. Both true gives false, unlike inclusive OR.",
+            "ta": "ஒரே ஒரு கூற்று மட்டும் மெய்யாக வேண்டும். இரண்டும் மெய்யெனில் இங்கு பொய். உள்ளடக்கிய அல்லது என்பதில் மெய்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "dual",
+          "type": "definition",
+          "title": {
+            "en": "Duality and equivalence",
+            "ta": "இருமையும் தர்க்கச் சமானமும்"
+          },
+          "tex": "\\neg(p\\lor F)\\ \\mapsto\\ \\neg(p\\land T)",
+          "text": {
+            "en": "Equivalent formulas agree in every truth-table row. To form a dual exchange AND with OR and true with false, keeping negations and variables. Dualising both sides preserves an equivalence. A formula and its dual can differ.",
+            "ta": "சமானக் கோவைகளின் ஒவ்வொரு மெய்மை அட்டவணை வரியும் ஒத்துப்போகும். இருமைக்கு மற்றும், அல்லது ஆகியவற்றையும் மெய், பொய் ஆகியவற்றையும் இடமாற்றுக. மறுப்பையும் மாறிகளையும் மாற்ற வேண்டாம். இருபுறத்தையும் மாற்றினால் சமானம் நிலைக்கும். கோவையும் அதன் இருமையும் வேறுபடலாம்."
+          },
+          "supplement": true
         }
       ],
       "entries": [

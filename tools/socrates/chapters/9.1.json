@@ -1,0 +1,480 @@
+{
+  "evidence": {
+    "set-r1": {
+      "pages": {
+        "en": [
+          8
+        ],
+        "ta": [
+          8
+        ]
+      },
+      "basis": "text",
+      "argument": "4 is on the list and 5 is absent. Membership follows by checking the three elements."
+    },
+    "forms-r1": {
+      "pages": {
+        "en": [
+          9,
+          10
+        ],
+        "ta": [
+          9,
+          10
+        ]
+      },
+      "basis": "text",
+      "argument": "Substituting k=1,2,3,4 gives the four listed even numbers without repetition."
+    },
+    "types-r1": {
+      "pages": {
+        "en": [
+          12
+        ],
+        "ta": [
+          13
+        ]
+      },
+      "basis": "text",
+      "argument": "The empty roster has size zero. A roster containing zero has size one."
+    },
+    "types-r2": {
+      "pages": {
+        "en": [
+          15
+        ],
+        "ta": [
+          15,
+          16
+        ]
+      },
+      "basis": "text",
+      "argument": "The quantified condition requires membership in B for every member of A. It permits equality and is vacuously true for empty A."
+    },
+    "types-r3": {
+      "pages": {
+        "en": [
+          16
+        ],
+        "ta": [
+          17
+        ]
+      },
+      "basis": "text",
+      "argument": "Proper inclusion requires inclusion and inequality. The book uses the strict subset symbol."
+    },
+    "types-r4": {
+      "pages": {
+        "en": [
+          17
+        ],
+        "ta": [
+          18
+        ]
+      },
+      "basis": "text",
+      "argument": "For a finite set, two independent inclusion choices per element give the power-set count. Witness enumerates sets of sizes 0 through 8."
+    },
+    "types-empty": {
+      "pages": {
+        "en": [
+          12
+        ],
+        "ta": [
+          13
+        ]
+      },
+      "basis": "text",
+      "argument": "Zero elements give a finite count."
+    },
+    "types-singleton": {
+      "pages": {
+        "en": [
+          12
+        ],
+        "ta": [
+          13
+        ]
+      },
+      "basis": "text",
+      "argument": "One distinct member gives size one, including the case where the member is zero."
+    },
+    "types-finite": {
+      "pages": {
+        "en": [
+          12,
+          13
+        ],
+        "ta": [
+          13
+        ]
+      },
+      "basis": "text",
+      "argument": "A putative last positive integer n is followed by n + 1."
+    },
+    "types-equal": {
+      "pages": {
+        "en": [
+          13,
+          14
+        ],
+        "ta": [
+          14,
+          15
+        ]
+      },
+      "basis": "text",
+      "argument": "The two sets have no common elements and each has cardinality two. The inequality now uses four explicit numbers."
+    },
+    "types-proper": {
+      "pages": {
+        "en": [
+          16
+        ],
+        "ta": [
+          17
+        ]
+      },
+      "basis": "text",
+      "argument": "No element can violate inclusion for an empty set. The displayed singleton has one extra member."
+    },
+    "types-disjoint": {
+      "pages": {
+        "en": [
+          16
+        ],
+        "ta": [
+          17
+        ]
+      },
+      "basis": "text",
+      "argument": "Empty intersection is equivalent to no shared member."
+    },
+    "operations-r1": {
+      "pages": {
+        "en": [
+          19
+        ],
+        "ta": [
+          21
+        ]
+      },
+      "basis": "text",
+      "argument": "OR includes the shared region as well as points belonging to only one set."
+    },
+    "operations-r2": {
+      "pages": {
+        "en": [
+          20
+        ],
+        "ta": [
+          22
+        ]
+      },
+      "basis": "text",
+      "argument": "AND selects just the common region."
+    },
+    "operations-r3": {
+      "pages": {
+        "en": [
+          19,
+          22
+        ],
+        "ta": [
+          21,
+          24
+        ]
+      },
+      "basis": "text",
+      "argument": "In U, membership in the difference requires membership in A and nonmembership in B. That last condition is membership in the complement of B."
+    },
+    "operations-symmetric-difference": {
+      "pages": {
+        "en": [
+          22
+        ],
+        "ta": [
+          24
+        ]
+      },
+      "basis": "text",
+      "argument": "A member survives exactly when its two membership bits differ."
+    },
+    "properties-r1": {
+      "pages": {
+        "en": [
+          26
+        ],
+        "ta": [
+          28
+        ]
+      },
+      "basis": "text",
+      "argument": "Swapping two Boolean inputs changes neither OR nor AND."
+    },
+    "properties-r2": {
+      "pages": {
+        "en": [
+          28,
+          29
+        ],
+        "ta": [
+          31
+        ]
+      },
+      "basis": "text",
+      "argument": "For an element outside A both sides are false, and for an element in A both reduce to membership in B or C."
+    },
+    "properties-r3": {
+      "pages": {
+        "en": [
+          28,
+          29
+        ],
+        "ta": [
+          31
+        ]
+      },
+      "basis": "text",
+      "argument": "Inside A both sides hold, and outside A both require membership in B and C."
+    },
+    "properties-r4": {
+      "pages": {
+        "en": [
+          19,
+          25,
+          26
+        ],
+        "ta": [
+          21,
+          27,
+          28
+        ]
+      },
+      "basis": "text",
+      "argument": "No element is both in and outside A. Every member of U is in exactly one part, and negating membership twice restores A."
+    },
+    "properties-absorption": {
+      "pages": {
+        "en": [
+          25,
+          26
+        ],
+        "ta": [
+          27,
+          28
+        ]
+      },
+      "basis": "application",
+      "argument": "The larger union contains A and the smaller intersection lies inside A. Intersecting or uniting as indicated therefore returns A."
+    },
+    "properties-identity": {
+      "pages": {
+        "en": [
+          26
+        ],
+        "ta": [
+          28
+        ]
+      },
+      "basis": "text",
+      "argument": "Adding no elements or restricting to the entire universe does not change a set."
+    },
+    "properties-associative": {
+      "pages": {
+        "en": [
+          27
+        ],
+        "ta": [
+          29
+        ]
+      },
+      "basis": "text",
+      "argument": "Union needs any of the three membership bits and intersection needs all three, independently of grouping."
+    },
+    "demorgan-r1": {
+      "pages": {
+        "en": [
+          32
+        ],
+        "ta": [
+          34
+        ]
+      },
+      "basis": "text",
+      "argument": "Being outside the union requires being outside each set."
+    },
+    "demorgan-r2": {
+      "pages": {
+        "en": [
+          32
+        ],
+        "ta": [
+          34
+        ]
+      },
+      "basis": "text",
+      "argument": "Being outside the intersection requires being outside at least one set."
+    },
+    "demorgan-difference": {
+      "pages": {
+        "en": [
+          30
+        ],
+        "ta": [
+          32
+        ]
+      },
+      "basis": "text",
+      "argument": "Intersecting A with the complement of a union requires neither membership. For an intersection it excludes only double membership."
+    },
+    "cardinality-r1": {
+      "pages": {
+        "en": [
+          35,
+          36
+        ],
+        "ta": [
+          36,
+          37
+        ]
+      },
+      "basis": "text",
+      "argument": "For finite sets each element in both is counted twice by addition. Subtracting the intersection leaves one count."
+    },
+    "cardinality-r2": {
+      "pages": {
+        "en": [
+          37,
+          38
+        ],
+        "ta": [
+          39,
+          40
+        ]
+      },
+      "basis": "text",
+      "argument": "An element in k of the three sets contributes k−C(k,2)+C(k,3), which is 0,1,1,1 for k=0,1,2,3."
+    },
+    "types-overlap": {
+      "pages": {
+        "en": [
+          14,
+          16,
+          17
+        ],
+        "ta": [
+          15,
+          17,
+          18
+        ]
+      },
+      "basis": "text",
+      "argument": "A witness in both sets suffices. Equality of nonempty sets also supplies one."
+    },
+    "types-count": {
+      "pages": {
+        "en": [
+          17
+        ],
+        "ta": [
+          18
+        ]
+      },
+      "basis": "text",
+      "argument": "Two choices per element give 2ⁿ. For n=0 subtracting one gives zero."
+    },
+    "properties-repeat": {
+      "pages": {
+        "en": [
+          25,
+          26
+        ],
+        "ta": [
+          27,
+          28
+        ]
+      },
+      "basis": "text",
+      "argument": "Apply OR and AND to two identical bits, to true and to false."
+    },
+    "cardinality-regions": {
+      "pages": {
+        "en": [
+          36,
+          37,
+          38
+        ],
+        "ta": [
+          37,
+          39,
+          40
+        ]
+      },
+      "basis": "text",
+      "argument": "The central region is subtracted twice after inclusion once, so restore it once."
+    }
+  },
+  "add": {
+    "types": [
+      {
+        "id": "overlap",
+        "type": "definition",
+        "title": {
+          "en": "Universe and overlapping sets",
+          "ta": "அனைத்துக் கணமும் வெட்டும் கணங்களும்"
+        },
+        "tex": "A,B\\subseteq U,\\qquad A\\cap B\\ne\\varnothing",
+        "text": {
+          "en": "The universal set contains every object under consideration. Overlap means at least one shared member, even if one set contains the other. Two empty sets do not overlap.",
+          "ta": "ஆய்விலுள்ள அனைத்துப் பொருள்களும் அனைத்துக் கணத்தில் இருக்கும். குறைந்தது ஒரு பொது உறுப்பு இருந்தால் வெட்டும் கணங்கள். ஒன்று மற்றதன் உட்கணமாகவும் இருக்கலாம். இரு வெற்றுக்கணங்கள் வெட்டாது."
+        }
+      },
+      {
+        "id": "count",
+        "type": "formula",
+        "title": {
+          "en": "Counting proper subsets",
+          "ta": "தகு உட்கணங்களின் எண்ணிக்கை"
+        },
+        "tex": "2^n-1",
+        "text": {
+          "en": "For n distinct elements choose whether to include each, then exclude the whole set. The empty set has one subset and no proper subset.",
+          "ta": "n வெவ்வேறு உறுப்புகளில் ஒவ்வொன்றையும் சேர்ப்பதா எனத் தேர்வு செய்து முழுக் கணத்தை மட்டும் நீக்குக. வெற்றுக்கணத்திற்கு ஓர் உட்கணம் உண்டு. தகு உட்கணம் இல்லை."
+        }
+      }
+    ],
+    "properties": [
+      {
+        "id": "repeat",
+        "type": "rule",
+        "title": {
+          "en": "Repeated and extreme sets",
+          "ta": "மீளும் கணங்களும் எல்லை நிலைகளும்"
+        },
+        "tex": "\\begin{aligned}A\\cup A=A\\cap A&=A\\\\A\\cup U&=U\\\\A\\cap\\varnothing&=\\varnothing\\end{aligned}",
+        "text": {
+          "en": "Listing a member twice never changes membership. Everything in the universe belongs to the second result. Nothing belongs to the third.",
+          "ta": "உறுப்பை இருமுறை எழுதுவதால் உறுப்புநிலை மாறாது. இரண்டாம் விடையில் அனைத்துக் கணத்தின் எல்லா உறுப்புகளும் உள்ளன. மூன்றாவதில் உறுப்பே இல்லை."
+        }
+      }
+    ],
+    "cardinality": [
+      {
+        "id": "regions",
+        "type": "rule",
+        "title": {
+          "en": "Filling a Venn diagram",
+          "ta": "வென்படத்தை நிரப்புதல்"
+        },
+        "tex": "n(A\\setminus(B\\cup C))=n(A)-n(A\\cap B)-n(A\\cap C)+n(A\\cap B\\cap C)",
+        "text": {
+          "en": "For three finite sets fill the central region first. Pair counts already include the centre. Place objects outside the union but inside the rectangle if they belong to none.",
+          "ta": "மூன்று முடிவுறு கணங்களுக்கு நடுப்பகுதியை முதலில் நிரப்புக. இரு கணங்களின் வெட்டு எண்ணிக்கையில் மையமும் அடங்கும். எதிலும் இல்லாதவற்றைச் சேர்ப்புக்கு வெளியே செவ்வகத்தினுள் இடுக."
+        }
+      }
+    ]
+  },
+  "notes": {},
+  "numbered": {}
+}

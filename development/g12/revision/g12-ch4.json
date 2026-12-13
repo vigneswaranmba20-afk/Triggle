@@ -26,8 +26,52 @@
         "\\sin^{-1}(-x)=-\\sin^{-1}x"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "period",
+          "type": "definition",
+          "title": {
+            "en": "Period and amplitude",
+            "ta": "காலமும் வீச்சும்"
+          },
+          "tex": "f(x+T)=f(x),\\quad T>0",
+          "text": {
+            "en": "The domain must repeat too. The smallest positive period, when it exists, is fundamental. For A sin(bx) with Ab nonzero the amplitude is the magnitude of A and the period is 2π divided by the magnitude of b.",
+            "ta": "சார்பகமும் மீள வேண்டும். மிகச்சிறிய மிகைக் காலம் இருந்தால் அதுவே அடிப்படைக் காலம். Ab பூச்சியமல்ல எனில் A sin(bx) இன் வீச்சு A இன் தனிமதிப்பு. காலம் 2π ஐ b இன் தனிமதிப்பால் வகுத்த மதிப்பு."
+          },
+          "supplement": true
+        },
+        {
+          "id": "parity",
+          "type": "definition",
+          "title": {
+            "en": "Even and odd functions",
+            "ta": "இரட்டை மற்றும் ஒற்றைச் சார்புகள்"
+          },
+          "tex": "f(-x)=f(x),\\qquad  f(-x)=-f(x)",
+          "text": {
+            "en": "On a domain symmetric about zero, the first rule gives y-axis symmetry as for cosine. The second gives origin symmetry as for sine.",
+            "ta": "பூச்சியத்தைப் பொறுத்துச் சமச்சீரான சார்பகத்தில் முதல் விதி கொசைன் போல y அச்சுச் சமச்சீரையும் இரண்டாவது சைன் போல ஆதிப்புள்ளிச் சமச்சீரையும் தரும்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "reflect",
+          "type": "rule",
+          "title": {
+            "en": "Graph of an inverse",
+            "ta": "நேர்மாறு சார்பின் வரைபடம்"
+          },
+          "tex": "(u,v)\\mapsto(v,u)",
+          "text": {
+            "en": "Restrict to a one-to-one branch and use its image as codomain. Reflect in y = x. Domain and range exchange places.",
+            "ta": "ஒன்றுக்கொன்று சார்பாகக் கட்டுப்படுத்தி அதன் வீச்சகத்தைத் துணைச் சார்பகமாக எடுக்கவும். y = x இல் எதிரொளித்தால் சார்பகமும் வீச்சகமும் இடம் மாறும்."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g12-ch4-principal-inverse-branches-r1",
         "g12-ch4-principal-inverse-branches-r2",
@@ -54,7 +98,7 @@
         "\\cos^{-1}0=\\tfrac{\\pi}{2}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 120,
@@ -102,7 +146,7 @@
         "\\tan^{-1}1=\\tfrac{\\pi}{4}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": -45,
@@ -153,8 +197,24 @@
         "\\cot^{-1}x=\\pi/2-\\tan^{-1}x"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "negatives",
+          "type": "rule",
+          "title": {
+            "en": "Negative inputs",
+            "ta": "குறை உள்ளீடுகள்"
+          },
+          "tex": "\\begin{aligned}\\csc^{-1}(-x)&=-\\csc^{-1}x\\\\\\sec^{-1}(-x)&=\\pi-\\sec^{-1}x\\\\\\cot^{-1}(-x)&=\\pi-\\cot^{-1}x\\end{aligned}",
+          "text": {
+            "en": "The first two require absolute value at least one. The cotangent relation holds for every real x, including zero.",
+            "ta": "முதல் இரண்டிற்கும் தனிமதிப்பு குறைந்தது ஒன்று. மூன்றாவது பூச்சியம் உட்பட எல்லா மெய்யெண்களுக்கும் பொருந்தும்."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g12-ch4-reciprocal-trig-inverses-r1",
         "g12-ch4-reciprocal-trig-inverses-r2",
@@ -184,7 +244,7 @@
         "\\tan^{-1}(\\tan\\theta)=\\theta,\\quad|\\theta|<\\frac\\pi2"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 30,
@@ -237,8 +297,66 @@
         "en": "In the tangent sum both tangents must exist and the denominator must be nonzero. Choose the principal branch for inverse values.",
         "ta": "டேன்ஜன்ட் கூட்டல் விதிக்கு இரு மதிப்புகளும் வரையறுக்கப்பட வேண்டும். பகுதி பூச்சியமற்றதாக இருக்க வேண்டும். நேர்மாறுக்கு முதன்மை மதிப்பை எடுக்கவும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "sums",
+          "type": "formula",
+          "title": {
+            "en": "Adding inverse tangents",
+            "ta": "நேர்மாறு டான்ஜெண்டுகளைக் கூட்டுதல்"
+          },
+          "tex": "S=\\tan^{-1}x+\\tan^{-1}y,\\quad t=\\frac{x+y}{1-xy}",
+          "text": {
+            "en": "For xy below one take arctan t. Above one add π for positive x or subtract π for negative x. At equality skip t and take «\\dfrac{\\pi}{2}» with the sign of x. Negate y for subtraction.",
+            "ta": "xy ஒன்றைவிடச் சிறியதெனில் t இன் நேர்மாறு டான்ஜெண்டை எடுக்கவும். பெரியதெனில் x மிகையானால் π கூட்டுக, குறையானால் π கழிக்கவும். சமமெனில் t கணக்கிடாமல் x இன் குறியுடன் «\\dfrac{\\pi}{2}» எடுக்கவும். கழித்தலுக்கு y இன் குறியை மாற்றுக."
+          },
+          "supplement": true
+        },
+        {
+          "id": "sincos",
+          "type": "formula",
+          "title": {
+            "en": "Sums and double angles",
+            "ta": "கூட்டலும் இரட்டைக் கோணங்களும்"
+          },
+          "tex": "\\begin{aligned}h(x)&=\\sqrt{1-x^2}\\\\\\sin(A\\pm B)&=xh(y)\\pm yh(x)\\\\\\cos(C\\pm D)&=xy\\mp h(x)h(y)\\end{aligned}",
+          "text": {
+            "en": "Take A, B as arcsines of x, y and C, D as arccosines, with both inputs in [−1,1]. Apply the inverse directly only for a result in its principal angle range. Set y = x to double.",
+            "ta": "[−1,1] இல் உள்ள x, y இன் நேர்மாறு சைன்களை A, B என்றும் நேர்மாறு கொசைன்களை C, D என்றும் கொள்க. கிடைக்கும் கோணம் முதன்மை வீச்சகத்தில் இருந்தால் மட்டுமே நேர்மாறை நேரடியாகப் பயன்படுத்துக. இரட்டிப்புக்கு y = x என்க."
+          },
+          "supplement": true
+        },
+        {
+          "id": "double",
+          "type": "formula",
+          "title": {
+            "en": "Doubling and changing branches",
+            "ta": "இரட்டிப்பும் கிளை மாற்றமும்"
+          },
+          "tex": "\\begin{aligned}2\\arctan x&=\\arcsin\\frac{2x}{1+x^2}\\quad(\\lvert x\\rvert\\le1)\\\\&=\\arccos\\frac{1-x^2}{1+x^2}\\quad(0\\le x\\le1)\\\\\\arcsin t&=\\arctan\\frac{t}{\\sqrt{1-t^2}}\\quad(\\lvert t\\rvert<1)\\end{aligned}",
+          "text": {
+            "en": "The arccosine form also works above one. For negative x it returns the opposite sign. Doubling arcsine inside arcsine requires absolute input at most «\\dfrac{1}{\\sqrt{2}}». Doubling arccosine inside arcsine requires input from «\\dfrac{1}{\\sqrt{2}}» to 1.",
+            "ta": "ஒன்றைவிடப் பெரிய x க்கும் நேர்மாறு கொசைன் வடிவம் சரி. குறை x க்கு எதிர்க்குறி கிடைக்கும். இரட்டைக் கோணத்தின் சைனிலிருந்து நேர்மாறு சைனால் மீட்க முதற்கோணம் நேர்மாறு சைன் எனில் உள்ளீட்டின் தனிமதிப்பு «\\dfrac{1}{\\sqrt{2}}» வரை. நேர்மாறு கொசைன் எனில் உள்ளீடு «\\dfrac{1}{\\sqrt{2}}» முதல் 1 வரை."
+          },
+          "supplement": true
+        },
+        {
+          "id": "triple",
+          "type": "formula",
+          "title": {
+            "en": "Triple angles",
+            "ta": "மும்மடங்குக் கோணங்கள்"
+          },
+          "tex": "\\begin{aligned}3\\arcsin x&=\\arcsin(3x-4x^3)\\\\3\\arccos x&=\\arccos(4x^3-3x)\\end{aligned}",
+          "text": {
+            "en": "For the first line use −½ ≤ x ≤ ½. For the second use ½ ≤ x ≤ 1. Outside these ranges the inverse folds the angle.",
+            "ta": "முதல் வரிக்கு −½ ≤ x ≤ ½. இரண்டாம் வரிக்கு ½ ≤ x ≤ 1. இதற்கு வெளியே நேர்மாறு முதன்மை வீச்சகக் கோணத்தைத் தரும்."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g12-ch4-inverse-trig-identities-r1",
         "g12-ch4-inverse-trig-identities-r2",

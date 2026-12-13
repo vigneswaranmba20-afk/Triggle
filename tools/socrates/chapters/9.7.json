@@ -1,0 +1,136 @@
+{
+  "evidence": {
+    "g9-ch7-heron-r1": {
+      "pages": {
+        "en": [
+          255
+        ],
+        "ta": [
+          269
+        ]
+      },
+      "basis": "text",
+      "argument": "The area follows by squaring half the product of two sides and the sine of their included angle and substituting the cosine rule. Positive sides and strict triangle inequalities apply. Units are squared."
+    },
+    "g9-ch7-quadrilateral-r1": {
+      "pages": {
+        "en": [
+          257,
+          258
+        ],
+        "ta": [
+          272,
+          273
+        ]
+      },
+      "basis": "text",
+      "argument": "An internal diagonal AC partitions the simple field into triangles ABC and ACD with disjoint interiors. The shared edge contributes zero area."
+    },
+    "g9-ch7-surface-r1": {
+      "pages": {
+        "en": [
+          259,
+          260,
+          261,
+          262
+        ],
+        "ta": [
+          274,
+          275,
+          276,
+          277
+        ]
+      },
+      "basis": "text",
+      "argument": "Sum the pairs of congruent rectangular faces. Omit both bases for lateral area and set all three lengths equal for the cube."
+    },
+    "g9-ch7-volume-r1": {
+      "pages": {
+        "en": [
+          264,
+          265,
+          266,
+          267
+        ],
+        "ta": [
+          279,
+          280,
+          281,
+          282
+        ]
+      },
+      "basis": "text",
+      "argument": "Each layer has base area lb. Multiplication by height gives volume, with three equal dimensions in the cube case."
+    },
+    "g9-ch7-heron-base": {
+      "pages": {
+        "en": [
+          255,
+          257,
+          258
+        ],
+        "ta": [
+          269,
+          272
+        ]
+      },
+      "basis": "text",
+      "argument": "Two copies of a triangle make a parallelogram. Interior decomposition gives two disjoint interiors."
+    },
+    "g9-ch7-volume-capacity": {
+      "pages": {
+        "en": [
+          264,
+          266,
+          267
+        ],
+        "ta": [
+          279,
+          281,
+          282
+        ]
+      },
+      "basis": "text",
+      "argument": "One metre is 100 centimetres. Cube the conversion and divide millilitres by 1000."
+    }
+  },
+  "add": {
+    "g9-ch7-heron": [
+      {
+        "id": "base",
+        "type": "formula",
+        "title": {
+          "en": "Triangle and field area",
+          "ta": "முக்கோணமும் வயலின் பரப்பும்"
+        },
+        "tex": "A=\\dfrac{bh}{2}",
+        "text": {
+          "en": "Use perpendicular height h to the line containing the base b, even when the foot falls outside. For a field split along an interior diagonal, use it as the shared base and add the two perpendicular heights before halving the product.",
+          "ta": "அடி b அமைந்த கோட்டிற்குச் செங்குத்தான உயரம் h ஐ எடுக்கவும். செங்குத்தின் அடி வெளியிலும் இருக்கலாம். வயலின் உள் மூலைவிட்டத்தைப் பொது அடியாகக் கொண்டு இரு உயரங்களின் கூடுதலால் பெருக்கிப் பாதியை எடுக்கவும்."
+        }
+      }
+    ],
+    "g9-ch7-volume": [
+      {
+        "id": "capacity",
+        "type": "formula",
+        "title": {
+          "en": "Capacity and scaling",
+          "ta": "கொள்ளளவும் அளவு மாற்றமும்"
+        },
+        "tex": "1\\,\\mathrm{cm}^3=1\\,\\mathrm{mL},\\quad1\\,\\mathrm{m}^3=1000\\,\\mathrm{L}",
+        "text": {
+          "en": "Use inner dimensions for capacity. Scaling all lengths by a positive k multiplies surface area by k² and volume by k³. Doubling every edge gives eight times the volume.",
+          "ta": "கொள்ளளவுக்கு உள் அளவுகளை எடுக்கவும். அனைத்து நீளங்களையும் மிகை k ஆல் பெருக்கினால் புறப்பரப்பு k² மடங்கும் கனஅளவு k³ மடங்கும் ஆகும். எல்லா விளிம்புகளையும் இரட்டிப்பாக்கினால் கனஅளவு எட்டு மடங்காகும்."
+        }
+      }
+    ]
+  },
+  "notes": {
+    "g9-ch7-quadrilateral": {
+      "en": "Use AC only if it lies inside the simple quadrilateral except at its endpoints. Either diagonal works for a convex shape. For a concave one use the interior diagonal and relabel the two triangles.",
+      "ta": "முனைகள் தவிர AC எளிய நாற்கரத்தின் உள்ளே இருந்தாலே இவ்விதியைப் பயன்படுத்துக. குவிவு நாற்கரத்திற்கு எந்த மூலைவிட்டமும் பொருந்தும். குழிவு நாற்கரத்திற்கு உள் மூலைவிட்டத்தைத் தேர்ந்து முக்கோணங்களின் பெயர்களை மாற்றுக."
+    }
+  },
+  "numbered": {}
+}

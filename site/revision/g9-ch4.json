@@ -22,7 +22,7 @@
       },
       "rules": [],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -85,8 +85,38 @@
         "en": "The exterior angle at C equals the sum of the two remote interior angles.",
         "ta": "C இல் வெளிக்கோணம், அதற்கு அடுத்திராத இரு உட்கோணங்களின் கூடுதலுக்குச் சமம்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "parallel",
+          "type": "rule",
+          "title": {
+            "en": "Angles and a transversal",
+            "ta": "கோணங்களும் குறுக்குவெட்டியும்"
+          },
+          "tex": "",
+          "text": {
+            "en": "Complementary angles total 90°, supplementary angles 180°. A transversal cuts lines at distinct points. For parallel lines corresponding and alternate interior angles match, while same-side interior angles are supplementary. Each test also detects parallelism.",
+            "ta": "நிரப்புக் கோணங்களின் கூடுதல் 90°, மிகைநிரப்புக் கோணங்களின் கூடுதல் 180°. குறுக்குவெட்டி வெவ்வேறு புள்ளிகளில் கோடுகளை வெட்டும். இணைக்கோடுகளில் ஒத்த கோணங்களும் ஒன்றுவிட்ட உட்கோணங்களும் சமம். ஒரே பக்க உட்கோணங்களின் கூடுதல் 180°. மறுதலைகளும் பொருந்தும்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "congruence",
+          "type": "rule",
+          "title": {
+            "en": "Congruence tests",
+            "ta": "சர்வசமச் சோதனைகள்"
+          },
+          "tex": "",
+          "text": {
+            "en": "Match corresponding vertices. Three sides, two sides and their included angle, or two angles and a corresponding side fix a triangle up to congruence. In right triangles use the hypotenuse and a matching leg. Angles alone allow scaling.",
+            "ta": "ஒத்த முனைகளைப் பொருத்துக. மூன்று பக்கங்கள், இரு பக்கங்களும் இடைக்கோணமும் அல்லது இரு கோணங்களும் ஓர் ஒத்த பக்கமும் சர்வசமத்தை உறுதிசெய்யும். செங்கோண முக்கோணங்களுக்கு கர்ணமும் ஓர் ஒத்த பக்கமும் போதும். கோணங்கள் மட்டும் அளவை நிர்ணயிக்காது."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 115,
         "stem": {
@@ -133,7 +163,7 @@
         "en": "In a parallelogram the diagonals bisect each other. In a rectangle they are also equal, and in a rhombus they are perpendicular.",
         "ta": "இணைகரத்தில் மூலைவிட்டங்கள் ஒன்றையொன்று இருசமக்கூறிடும். செவ்வகத்தில் அவை சமம். சாய்சதுரத்தில் அவை செங்குத்து."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -197,8 +227,8 @@
           },
           "tex": "A_1=A_2=bh",
           "text": {
-            "en": "Parallelograms on the same base between the same parallels have equal area. Multiply the base length b by the perpendicular height h, even when the sloping sides differ.",
-            "ta": "ஒரே அடிப்பக்கத்தின் மீது ஒரே சோடி இணைகோடுகளுக்கு இடையே உள்ள இணைகரங்களின் பரப்பளவுகள் சமம். சாய்வுப் பக்கங்கள் வேறுபட்டாலும் அடிப்பக்க நீளம் b ஐச் செங்குத்து உயரம் h ஆல் பெருக்குக."
+            "en": "Parallelograms on the same base between the same parallels have equal area. A rectangle on this base between these parallels also has area bh because its side perpendicular to the base is the same height h.",
+            "ta": "ஒரே அடிப்பக்கத்தின் மீது ஒரே சோடி இணைகோடுகளுக்கு இடையே உள்ள இணைகரங்களின் பரப்பளவுகள் சமம். அதே அடிப்பக்கத்தில் அதே இணைகோடுகளுக்கு இடையே உள்ள செவ்வகத்திற்கும் செங்குத்து உயரம் h என்பதால் அதன் பரப்பும் bh."
           }
         },
         {
@@ -213,6 +243,20 @@
             "en": "With the same base AB and C, D on a line parallel to AB, both altitudes have length h. The shapes may differ.",
             "ta": "ஒரே அடிப்பக்கம் AB. அதற்கு இணையான ஒரே கோட்டில் C, D இருப்பதால் இரு உயரங்களும் h. முக்கோணங்களின் வடிவம் வேறுபடலாம்."
           }
+        },
+        {
+          "id": "families",
+          "type": "definition",
+          "title": {
+            "en": "Quadrilateral families",
+            "ta": "நாற்கர வகைகள்"
+          },
+          "tex": "",
+          "text": {
+            "en": "A trapezium needs at least one parallel opposite pair. Equal legs give the isosceles case. A kite has two pairs of equal adjacent sides. A rectangle has four right angles. A rhombus has four equal sides. A square has both properties. Rectangle diagonals are equal and rhombus diagonals are perpendicular.",
+            "ta": "சரிவகத்திற்குக் குறைந்தது ஒரு சோடி எதிர்ப்பக்கங்கள் இணை. பக்கவாட்டுப் பக்கங்கள் சமமெனில் இருசமபக்கச் சரிவகம். பட்டத்திற்கு இரு சோடி சம அடுத்தடுத்த பக்கங்கள் உண்டு. செவ்வகத்தில் நான்கு செங்கோணங்கள். சாய்சதுரத்தில் நான்கு சம பக்கங்கள். சதுரத்திற்கு இரண்டும் உண்டு. செவ்வக மூலைவிட்டங்கள் சமம். சாய்சதுர மூலைவிட்டங்கள் செங்குத்து."
+          },
+          "supplement": true
         }
       ],
       "application": {
@@ -257,7 +301,7 @@
         "d=2r"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -272,6 +316,20 @@
             "en": "Three noncollinear points A, B, C determine exactly one circle. The perpendicular bisectors of AB and BC meet at its centre O.",
             "ta": "ஒரே கோட்டில் அமையாத A, B, C என்ற மூன்று புள்ளிகள் வழியே ஒரே ஒரு வட்டம் வரையலாம். AB, BC இன் செங்குத்து இருசமவெட்டிகள் சந்திக்கும் புள்ளி அதன் மையம் O."
           }
+        },
+        {
+          "id": "sector",
+          "type": "definition",
+          "title": {
+            "en": "Diameter, sector and segment",
+            "ta": "விட்டம், வட்டக்கோணப்பகுதி மற்றும் வட்டத்துண்டு"
+          },
+          "tex": "",
+          "text": {
+            "en": "A diameter is the longest chord and passes through the centre. Two radii and an arc enclose a sector. A chord and an arc enclose a segment. The shorter arc is minor and the longer major. A diameter separates semicircles.",
+            "ta": "மையம் வழிச் செல்லும் மிக நீண்ட நாண் விட்டம். இரு ஆரங்களும் ஒரு வில்லும் வட்டக்கோணப்பகுதியை அடைக்கும். நாணும் வில்லும் வட்டத்துண்டை அடைக்கும். சிறிய வில் சிறுவில், பெரிய வில் பெருவில். விட்டம் இரு அரைவட்டங்களாகப் பிரிக்கும்."
+          },
+          "supplement": true
         }
       ],
       "application": {
@@ -319,7 +377,7 @@
         "en": "Equal chords of a circle are equidistant from its centre. The angle at the centre is twice the angle on the remaining arc standing on the same arc.",
         "ta": "ஒரே வட்டத்தின் சம நாண்கள் மையத்திலிருந்து சமதொலைவில் உள்ளன. ஒரே வில் மையத்தில் தாங்கும் கோணம், மீதி வில்லில் தாங்கும் கோணத்தின் இரு மடங்கு."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -373,6 +431,20 @@
             "en": "Let P and Q lie on the same open arc between A and B. Both angles intercept the other arc.",
             "ta": "A, B நீங்கலாக ஒரே AB வில்லில் P, Q இருக்கட்டும். இரு கோணங்களும் மற்ற வில்லால் தாங்கப்படுகின்றன."
           }
+        },
+        {
+          "id": "converses",
+          "type": "theorem",
+          "title": {
+            "en": "Converse chord tests",
+            "ta": "நாண் தேற்றங்களின் மறுதலைகள்"
+          },
+          "tex": "",
+          "text": {
+            "en": "Join the centre to the midpoint of a chord other than a diameter. The joining line is perpendicular to the chord. In one circle either equal smaller central angles or equal distances from the centre imply equal chords.",
+            "ta": "விட்டமல்லாத நாணின் நடுப்புள்ளியை மையத்துடன் இணைத்தால் அக்கோடு நாணுக்குச் செங்குத்து. ஒரே வட்டத்தில் சமமான சிறிய மையக்கோணங்கள் அல்லது மையத்திலிருந்து சமமான தொலைவுகள் சம நாண்களைத் தரும்."
+          },
+          "supplement": true
         }
       ],
       "application": {
@@ -417,7 +489,7 @@
         "\\angle A+\\angle C=\\angle B+\\angle D=180^\\circ"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -432,6 +504,20 @@
             "en": "Take cyclic ABCD in order and extend BC past C to E. The exterior angle at C equals the opposite interior angle at A.",
             "ta": "வட்ட நாற்கரத்தின் வரிசையான உச்சிகள் A, B, C, D. BC ஐ C வழியே E வரை நீட்டுக. C இன் வெளிக்கோணம் எதிரேயுள்ள A இன் உட்கோணத்துக்குச் சமம்."
           }
+        },
+        {
+          "id": "cyclic",
+          "type": "theorem",
+          "title": {
+            "en": "Converse cyclic test",
+            "ta": "வட்ட நாற்கரச் சோதனையின் மறுதலை"
+          },
+          "tex": "",
+          "text": {
+            "en": "A convex quadrilateral with one pair of supplementary opposite angles is cyclic. Supplementary adjacent angles alone do not suffice.",
+            "ta": "குவிவு நாற்கரத்தில் ஒரு சோடி எதிர்க்கோணங்களின் கூடுதல் 180° எனில் அது வட்ட நாற்கரம். அடுத்தடுத்த கோணங்களின் கூடுதல் மட்டும் 180° ஆனால் போதாது."
+          },
+          "supplement": true
         }
       ],
       "application": {
@@ -481,7 +567,7 @@
         "en": "Medians meet at the centroid, perpendicular bisectors at the circumcentre, angle bisectors at the incentre and altitudes at the orthocentre.",
         "ta": "நடுக்கோடுகள் நடுக்கோட்டு மையத்திலும், செங்குத்து இருசமவெட்டிகள் சுற்றுவட்ட மையத்திலும், கோண இருசமவெட்டிகள் உள்வட்ட மையத்திலும், குத்துக்கோடுகள் செங்கோட்டு மையத்திலும் சந்திக்கும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -496,6 +582,20 @@
             "en": "M is the midpoint of BC. The three medians meet at G, nearer M than A.",
             "ta": "M என்பது BC இன் நடுப்புள்ளி. மூன்று நடுக்கோடுகளும் சந்திக்கும் G ஆனது A ஐ விட M க்கு அருகில் உள்ளது."
           }
+        },
+        {
+          "id": "centres",
+          "type": "rule",
+          "title": {
+            "en": "Four centres and their constructions",
+            "ta": "நான்கு மையங்களும் அவற்றின் வரைவுகளும்"
+          },
+          "tex": "",
+          "text": {
+            "en": "Intersect medians for the centroid, altitudes for the orthocentre, perpendicular bisectors for the circumcentre and internal angle bisectors for the incentre. Extend sides for altitudes if needed. For the incircle drop a perpendicular to a side for the radius. For the circumcircle use a vertex.",
+            "ta": "நடுக்கோடுகளால் நடுக்கோட்டு மையம், குத்துக்கோடுகளால் குத்துக்கோட்டு மையம், செங்குத்து இருசமவெட்டிகளால் சுற்றுவட்ட மையம், உட்கோண இருசமவெட்டிகளால் உள்வட்ட மையம் கிடைக்கும். தேவைப்பட்டால் பக்கங்களை நீட்டுக. உள்வட்ட ஆரத்திற்கு மையத்திலிருந்து பக்கத்திற்குச் செங்குத்தும் சுற்றுவட்ட ஆரத்திற்கு முனையுடன் இணைக்கும் கோட்டுத்துண்டும் வரைக."
+          },
+          "supplement": true
         }
       ],
       "application": {

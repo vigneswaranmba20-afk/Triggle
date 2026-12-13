@@ -25,8 +25,24 @@
         "P(x)=(x-r)^m Q(x),\\quad Q(r)\\ne0"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "fta",
+          "type": "theorem",
+          "title": {
+            "en": "Fundamental theorem of algebra",
+            "ta": "அடிப்படை இயற்கணிதத் தேற்றம்"
+          },
+          "tex": "P(x)=a_n\\prod_{j=1}^{n}(x-r_j)",
+          "text": {
+            "en": "Every complex polynomial of positive degree n has n complex roots counting repetitions. The leading coefficient is nonzero. A nonzero constant has no root.",
+            "ta": "மிகைப் படி n உடைய கலப்பெண் கெழுப் பல்லுறுப்புக்கோவைக்கு மடங்குகளுடன் n கலப்பெண் மூலங்கள் உண்டு. தலைமைக்கெழு பூச்சியமன்று. பூச்சியமற்ற மாறிலிக்கு மூலம் இல்லை."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g12-ch3-polynomial-roots-r1",
         "g12-ch3-polynomial-roots-r2"
@@ -56,8 +72,24 @@
         "en": "For a quadratic a ≠ 0. Count repeated roots with multiplicity.",
         "ta": "இருபடிச் சமன்பாட்டில் a ≠ 0. சம மூலங்களை அவற்றின் மடங்குடன் எண்ணுக."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "general",
+          "type": "formula",
+          "title": {
+            "en": "Vieta for degree n",
+            "ta": "படி n க்கான வியட்டா விதி"
+          },
+          "tex": "e_k=(-1)^k \\dfrac{a_{n-k}}{a_n}",
+          "text": {
+            "en": "Sum all products of k different root positions, counting repeated roots in their own positions. For k = n this is the product of all roots.",
+            "ta": "வெவ்வேறு k இடங்களிலுள்ள மூலங்களின் எல்லாப் பெருக்கல்களையும் கூட்டுக. மீளும் மூலங்களின் இடங்களையும் தனியே எண்ணுக. k = n எனில் எல்லா மூலங்களின் பெருக்கல் கிடைக்கும்."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g12-ch3-vieta-transformations-r1",
         "g12-ch3-vieta-transformations-r2",
@@ -84,8 +116,38 @@
         "(x-u-iv)(x-u+iv)=(x-u)^2+v^2"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "surd",
+          "type": "theorem",
+          "title": {
+            "en": "Conjugate surds",
+            "ta": "இணை முருடுகள்"
+          },
+          "tex": "P(p+\\sqrt q)=0\\Rightarrow P(p-\\sqrt q)=0",
+          "text": {
+            "en": "Use rational coefficients, rational p and positive rational q with irrational square root. In a quadratic these are both roots. A cube root need not pair this way.",
+            "ta": "கெழுக்களும் p, q உம் விகிதமுறு எண்கள். q மிகை, அதன் வர்க்கமூலம் விகிதமுறா எண். இருபடியில் இவையே இரு மூலங்கள். கனமூலத்திற்கு இவ்விதி பொதுவாகப் பொருந்தாது."
+          },
+          "supplement": true
+        },
+        {
+          "id": "candidates",
+          "type": "theorem",
+          "title": {
+            "en": "Rational root candidates",
+            "ta": "விகிதமுறு மூலத் தேற்றம்"
+          },
+          "tex": "P(\\dfrac{p}{q})=0\\Rightarrow p\\mid a_0,\\ q\\mid a_n",
+          "text": {
+            "en": "Use integer coefficients and a reduced nonzero fraction with positive denominator. Remove zero roots first. Test each candidate by substitution.",
+            "ta": "முழு எண் கெழுக்களும் மிகைப் பகுதியுள்ள சுருக்கிய பூச்சியமற்ற பின்னமும் தேவை. பூச்சிய மூலங்களை முதலில் நீக்குக. ஒவ்வொரு வாய்ப்பையும் பிரதியிட்டுச் சோதிக்கவும்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": -3,
         "stem": {
@@ -134,7 +196,7 @@
         "(1+m^2)x^2+2mbx+b^2-R^2=0"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "entries": [
         "g12-ch3-polynomial-intersections-r1",
@@ -160,8 +222,24 @@
         "x^4+bx^2+c=0\\implies u^2+bu+c=0,\\quad u=x^2"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "progress",
+          "type": "rule",
+          "title": {
+            "en": "Three roots in progression",
+            "ta": "தொடர்முறையில் மூன்று மூலங்கள்"
+          },
+          "tex": "u-d,u,u+d,\\qquad  \\dfrac{u}{r},u,ur",
+          "text": {
+            "en": "For arithmetic progression find the middle root from the sum. For geometric progression with nonzero ratio use the product, then check all coefficients.",
+            "ta": "கூட்டுத்தொடர் எனில் கூட்டலால் நடு மூலத்தைக் காண்க. பூச்சியமற்ற விகிதமுள்ள பெருக்குத்தொடர் எனில் பெருக்கலைப் பயன்படுத்தி அனைத்துக் கெழுக்களையும் சரிபார்க்கவும்."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g12-ch3-higher-degree-equations-r1",
         "g12-ch3-higher-degree-equations-r2"
@@ -187,7 +265,7 @@
         "y^nP\\!\\left(\\dfrac{1}{y}\\right)=0\\quad(y\\ne0)"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 7,
@@ -235,8 +313,24 @@
         "x^2-tx+1=0"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "reversal",
+          "type": "definition",
+          "title": {
+            "en": "Reciprocal equation and coefficient test",
+            "ta": "தலைகீழ் சமன்பாடும் கெழுச் சோதனையும்"
+          },
+          "tex": "x^nP(\\dfrac{1}{x})=sP(x)\\iff a_{n-j}=sa_j",
+          "text": {
+            "en": "Use one sign s = ±1 for every pair. For negative sign 1 is a root. At odd degree the positive sign gives root −1. Roots 2, 2, ½ pair as values but fail the test because multiplicities differ.",
+            "ta": "எல்லா இணைகளுக்கும் ஒரே குறி s = ±1 தேவை. குறைக் குறிக்கு 1 மூலம். ஒற்றைப்படியில் மிகைக் குறிக்கு −1 மூலம். 2, 2, ½ என்பவற்றில் மடங்குகள் வேறுபடுவதால் சோதனை தவறும்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 7,
         "stem": {
@@ -281,7 +375,7 @@
         "\\sqrt{A(x)}=B(x)\\iff A(x)=B(x)^2,\\quad B(x)\\ge0"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 1,
@@ -329,8 +423,24 @@
         "en": "For a nonzero real polynomial omit zero coefficients before counting changes of sign. Count roots with multiplicities.",
         "ta": "பூச்சியமற்ற மெய்ப் பல்லுறுப்புக் கோவையில் குறி மாற்றங்களை எண்ணுமுன் பூச்சியக் கெழுக்களை நீக்குக. மூலங்களை மடங்குடன் எண்ணுக."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "variation",
+          "type": "definition",
+          "title": {
+            "en": "Counting sign changes",
+            "ta": "குறி மாற்றங்களை எண்ணுதல்"
+          },
+          "tex": "+,\\ 0,\\ -,\\ -,\\ +\\ \\longrightarrow\\ 2",
+          "text": {
+            "en": "List real coefficients in descending powers. Skip zeros and count switches between successive remaining signs. Factor off zero roots separately.",
+            "ta": "இறங்குபடி வரிசையில் மெய்யெண் கெழுக்களை எழுதுக. பூச்சியங்களைத் தவிர்த்து அடுத்தடுத்த குறி மாற்றங்களை எண்ணுக. பூச்சிய மூலங்களைத் தனியே பிரிக்கவும்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 2,
         "stem": {

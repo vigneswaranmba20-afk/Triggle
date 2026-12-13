@@ -24,7 +24,7 @@
         "\\begin{aligned}C_{ij} &= (-1)^{i+j} M_{ij}\\\\\\operatorname{adj}(A) &= [C_{ij}]^T\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -67,7 +67,7 @@
         "en": "A square matrix is singular exactly when its determinant is zero. It then has no inverse.",
         "ta": "சதுர அணியின் அணிக்கோவை பூச்சியமெனில் மட்டுமே அது வழு அணி. அதற்கு நேர்மாறு இல்லை."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -82,6 +82,48 @@
             "en": "For every square matrix, including a singular one. Only divide by a nonzero determinant.",
             "ta": "தனிவழு அணி உட்பட எல்லாச் சதுர அணிகளுக்கும் பொருந்தும். அணிக்கோவை பூச்சியமில்லை எனில் மட்டுமே அதனால் வகுக்கவும்."
           }
+        },
+        {
+          "id": "unique",
+          "type": "theorem",
+          "title": {
+            "en": "Uniqueness of the inverse",
+            "ta": "நேர்மாறின் தனித்தன்மை"
+          },
+          "tex": "B=B(AC)=(BA)C=C",
+          "text": {
+            "en": "If B and C both undo the same square matrix A on both sides, they coincide.",
+            "ta": "சதுர அணி A இன் இருபுற நேர்மாறுகளாக B, C இருந்தால் அவை சமம்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "laws",
+          "type": "theorem",
+          "title": {
+            "en": "Inverse laws",
+            "ta": "நேர்மாறு அணிகளின் பண்புகள்"
+          },
+          "tex": "\\begin{aligned}\\det(A^{-1})&=\\dfrac{1}{\\det A}\\\\(A^T)^{-1}&=(A^{-1})^T\\\\(kA)^{-1}&=k^{-1}A^{-1}\\\\(A^{-1})^{-1}&=A\\end{aligned}",
+          "text": {
+            "en": "Use an invertible square matrix A and a nonzero scalar k. For a singular matrix the inverse is undefined.",
+            "ta": "நேர்மாறு உள்ள சதுர அணி A மற்றும் பூச்சியமற்ற திசையிலி k ஆகியவற்றுக்கு இவை பொருந்தும். வழு அணிக்கு நேர்மாறு இல்லை."
+          },
+          "supplement": true
+        },
+        {
+          "id": "adj-properties",
+          "type": "theorem",
+          "title": {
+            "en": "Powers and products of adjugates",
+            "ta": "சேர்ப்பு அணியின் அடுக்குகளும் பெருக்கலும்"
+          },
+          "tex": "\\begin{aligned}D&=\\det A,\\quad J=\\operatorname{adj} A\\\\J^{-1}&=\\operatorname{adj}(A^{-1})=\\dfrac{A}{D}\\\\\\det J&=D^{n-1}\\\\\\operatorname{adj}J&=D^{n-2}A\\\\\\det(\\operatorname{adj}J)&=D^{(n-1)^2}\\\\\\operatorname{adj}(kA)&=k^{n-1}J\\\\\\operatorname{adj}(A^T)&=J^T\\\\\\operatorname{adj}(AB)&=(\\operatorname{adj} B)J\\end{aligned}",
+          "text": {
+            "en": "Take invertible A and B of order n and nonzero k. Recovering the determinant magnitude by a square root of det J is the order-three case. Its sign needs separate information.",
+            "ta": "ஒரே வரிசை n உடைய நேர்மாறு உள்ள A, B அணிகளையும் பூச்சியமற்ற k ஐயும் எடுக்கவும். மூன்றாம் வரிசையில்தான் J இன் அணிக்கோவையின் வர்க்கமூலம் D இன் தனிமதிப்பைத் தரும். குறியைத் தனியே அறிய வேண்டும்."
+          },
+          "supplement": true
         }
       ],
       "entries": [
@@ -109,8 +151,24 @@
         "en": "For the inverse product law, A and B must be invertible square matrices of the same order.",
         "ta": "நேர்மாறு விதிக்கு A, B ஒரே வரிசையுள்ள நேர்மாறு கொண்ட சதுர அணிகளாக இருக்க வேண்டும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "cancel",
+          "type": "theorem",
+          "title": {
+            "en": "Left and right cancellation",
+            "ta": "இடது மற்றும் வலது நீக்கல் விதிகள்"
+          },
+          "tex": "\\begin{aligned}AB=AC&\\Rightarrow B=C\\\\BA=CA&\\Rightarrow B=C\\end{aligned}",
+          "text": {
+            "en": "For square matrices of the same order cancel an invertible A on its own side. The zero matrix would erase every difference.",
+            "ta": "ஒரே வரிசையுள்ள சதுர அணிகளில் A க்கு நேர்மாறு இருந்தால் அது உள்ள பக்கத்திலேயே நீக்குக. பூச்சிய அணியால் பெருக்கினால் வேறுபாடு மறைந்துவிடும்."
+          },
+          "supplement": true
+        }
+      ],
       "rulesTa": [
         "\\begin{aligned}AB &\\neq BA\\;(\\text{ பொதுவாக })\\\\(AB)^{-1} &= B^{-1}A^{-1}\\end{aligned}"
       ],
@@ -135,8 +193,24 @@
         "\\begin{aligned}R(\\theta) &= \\begin{bmatrix}\\cos\\theta & -\\sin\\theta\\\\\\sin\\theta & \\cos\\theta\\end{bmatrix}\\\\R(-\\theta) &= R(\\theta)^T\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "orthogonal",
+          "type": "definition",
+          "title": {
+            "en": "Orthogonal matrix",
+            "ta": "செங்குத்து அணி"
+          },
+          "tex": "AA^T=A^TA=I\\iff A^{-1}=A^T",
+          "text": {
+            "en": "For real square matrices this preserves lengths. A rotation of the axes uses the inverse rotation on the coordinates.",
+            "ta": "மெய்யெண் சதுர அணிக்கு இப்பண்பு நீளங்களைப் பாதுகாக்கும். அச்சுகளைச் சுழற்றும்போது ஆயங்களுக்கு எதிர்த்திசைச் சுழற்சியைப் பயன்படுத்துக."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "lab-3-r1"
       ]
@@ -161,7 +235,7 @@
         "en": "The key K must be invertible. Keep letter pairs as rows throughout.",
         "ta": "குறியீட்டு அணி K க்கு நேர்மாறு வேண்டும். எழுத்துச் சோடிகளை நிரைகளாகவே வைத்திருக்கவும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "entries": [
         "lab-4-r1"
@@ -184,8 +258,52 @@
         "\\begin{aligned}&R_i \\leftrightarrow R_j\\;(i\\ne j)\\\\&R_i \\rightarrow kR_i\\;(k\\ne 0)\\\\&R_i \\rightarrow R_i + kR_j\\;(i\\ne j,\\;k\\ne0)\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "equivalent",
+          "type": "definition",
+          "title": {
+            "en": "Equivalent matrices",
+            "ta": "சமான அணிகள்"
+          },
+          "tex": "A\\sim B",
+          "text": {
+            "en": "One matrix can be obtained from the other of the same order by elementary row or column operations. For a linear system operate on whole augmented rows to retain the same unknowns.",
+            "ta": "ஒரே வரிசையுள்ள இரு அணிகளில் ஒன்றிலிருந்து மற்றொன்றைத் தொடக்கநிலை நிரை அல்லது நிரல் செயலிகளால் பெறலாம். சமன்பாடுகளில் மாறிகள் மாறாதிருக்க விரிவுபடுத்திய அணியின் முழு நிரையிலும் செயல்படுக."
+          },
+          "supplement": true
+        },
+        {
+          "id": "elementary",
+          "type": "definition",
+          "title": {
+            "en": "Elementary matrix",
+            "ta": "தொடக்கநிலை அணி"
+          },
+          "tex": "E=R(I),\\qquad EA=R(A)",
+          "text": {
+            "en": "Apply one elementary row operation R to the identity of matching row count. Left multiplication now performs the same operation.",
+            "ta": "நிரை எண்ணிக்கைக்கேற்ற சமனி அணியில் ஒரே ஒரு தொடக்கநிலை நிரைச் செயலி R ஐச் செய்க. கிடைத்த அணியால் இடப்புறம் பெருக்கினால் அதே செயல் நடைபெறும்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "reduce",
+          "type": "theorem",
+          "title": {
+            "en": "Recover the inverse by reduction",
+            "ta": "நிரைச் சுருக்கத்தால் நேர்மாறு"
+          },
+          "tex": "[A\\mid I]\\longrightarrow[I\\mid A^{-1}]",
+          "text": {
+            "en": "Reduce both halves by the same row operations. The left half reaches identity exactly when A is square and invertible.",
+            "ta": "இரு பகுதிகளிலும் ஒரே நிரைச் செயலிகளைச் செய்க. A நேர்மாறு கொண்ட சதுர அணியாக இருந்தால் மட்டுமே இடப்பகுதி சமனி அணியாகும்."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "lab-5-r1"
       ]
@@ -207,8 +325,38 @@
         "\\rho(A) = \\text{number of nonzero rows in row-echelon form}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "echelon",
+          "type": "definition",
+          "title": {
+            "en": "Row-echelon form",
+            "ta": "நிரை ஏறுபடி வடிவம்"
+          },
+          "tex": "\\begin{pmatrix}2&1&0\\\\0&0&3\\\\0&0&0\\end{pmatrix}",
+          "text": {
+            "en": "Zero rows come last. Successive leading nonzero entries move right, with zeros below each. They need not equal one.",
+            "ta": "பூச்சிய நிரைகள் அடியில் அமையும். அடுத்தடுத்த நிரைகளின் முதல் பூச்சியமற்ற உறுப்புகள் வலப்புறம் நகரும். அவற்றுக்குக் கீழே பூச்சியங்களே இருக்கும். அவை ஒன்று ஆக வேண்டியதில்லை."
+          },
+          "supplement": true
+        },
+        {
+          "id": "minor",
+          "type": "definition",
+          "title": {
+            "en": "Rank by minors",
+            "ta": "சிற்றணிக்கோவைகளால் தரம்"
+          },
+          "tex": "0\\le\\rho(A)\\le\\min(m,n)",
+          "text": {
+            "en": "Rank is the largest order of a nonzero minor in an m by n matrix. The zero matrix has rank zero.",
+            "ta": "m நிரைகளும் n நிரல்களும் உள்ள அணியில் பூச்சியமற்ற சிற்றணிக்கோவைகளின் உச்ச வரிசையே தரம். பூச்சிய அணியின் தரம் பூச்சியம்."
+          },
+          "supplement": true
+        }
+      ],
       "rulesTa": [
         "\\rho(A) = \\text{ படிக்கட்டு வடிவில் பூச்சியமற்ற நிரைகளின் எண்ணிக்கை }"
       ],
@@ -237,7 +385,7 @@
         "en": "n counts unknowns. For Cramer’s rule A is square and Aᵢ replaces column i by B.",
         "ta": "n என்பது தெரியாத மாறிகளின் எண்ணிக்கை. கிராமர் விதியில் A சதுர அணி. i ஆம் நிரலுக்குப் பதில் B ஐ அமைத்தால் Aᵢ கிடைக்கும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -252,6 +400,20 @@
             "en": "For n unknowns over the reals, zero always solves the system. A free variable gives infinitely many solutions.",
             "ta": "n மெய் மாறிகளுக்கு பூச்சியத் தீர்வு எப்போதும் உண்டு. கட்டற்ற மாறி இருந்தால் முடிவிலாத் தீர்வுகள் உண்டு."
           }
+        },
+        {
+          "id": "consistent",
+          "type": "definition",
+          "title": {
+            "en": "Consistency and solution methods",
+            "ta": "ஒருங்கமைவும் தீர்வு முறைகளும்"
+          },
+          "tex": "AX=B,\\quad\\det A\\ne0\\Rightarrow X=A^{-1}B",
+          "text": {
+            "en": "Consistency means at least one solution. For an invertible square system use the inverse. In elimination reduce the augmented rows and substitute backwards, checking for contradictions and free variables.",
+            "ta": "குறைந்தது ஒரு தீர்வு இருந்தால் ஒருங்கமைவு உண்டு. நேர்மாறு உள்ள சதுர அணிக்கு நேர்மாறு முறையைப் பயன்படுத்துக. நீக்கல் முறையில் விரிவுபடுத்திய அணியைச் சுருக்கி முரண்பாடு, கட்டற்ற மாறிகள் ஆகியவற்றை ஆராய்ந்து பின்னோக்கிப் பிரதியிடுக."
+          },
+          "supplement": true
         }
       ],
       "rulesTa": [
@@ -279,8 +441,11 @@
       "rules": [
         "(\\lambda - 5)z = \\mu - 9"
       ],
-      "conditions": null,
-      "verification": "review-pending",
+      "conditions": {
+        "en": "Subtract the first equation of Exercise 1.6 Q3 from the third. At λ = 5 the last row is consistent only for μ = 9. Then z is free.",
+        "ta": "பயிற்சி 1.6 வினா 3 இல் மூன்றாம் சமன்பாட்டிலிருந்து முதலாம் சமன்பாட்டைக் கழிக்கவும். λ = 5 எனில் μ = 9 ஆக இருந்தால் மட்டுமே ஒருங்கமைவு உண்டு. அப்போது z எந்த மெய்யெண்ணாகவும் இருக்கலாம்."
+      },
+      "verification": "source-reviewed",
       "applicable": true,
       "entries": [
         "lab-8-r1"
@@ -303,7 +468,7 @@
         "\\begin{aligned}&A^T, \\quad |A|, \\quad \\operatorname{adj} A\\\\&I_2, \\quad A^{-1} = \\dfrac{1}{|A|}\\operatorname{adj} A\\\\&\\quad |A|\\ne0\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "entries": [
         "lab-9-r1"
@@ -328,7 +493,7 @@
         "\\det A=2a,\\quad S=|2a|"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "entries": [
         "g12-ch1-determinant-area-r1",

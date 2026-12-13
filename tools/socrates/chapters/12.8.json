@@ -1,0 +1,333 @@
+{
+  "evidence": {
+    "g12-ch8-differentials-and-linearization-r1": {
+      "pages": {
+        "en": [
+          64
+        ],
+        "ta": [
+          68
+        ]
+      },
+      "basis": "text",
+      "argument": "For differentiability at an interior point a, the linear approximation has the value and slope of the function there."
+    },
+    "g12-ch8-differentials-and-linearization-r2": {
+      "pages": {
+        "en": [
+          69
+        ],
+        "ta": [
+          72
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared dy with the actual increment for dx=Δx. For the square function the difference is dx²."
+    },
+    "g12-ch8-differentials-and-linearization-r3": {
+      "pages": {
+        "en": [
+          84
+        ],
+        "ta": [
+          88
+        ]
+      },
+      "basis": "text",
+      "argument": "The linear approximation uses both partials at the point. Differentiability ensures a first-order remainder negligible relative to the displacement length."
+    },
+    "g12-ch8-differentials-and-linearization-r4": {
+      "pages": {
+        "en": [
+          84,
+          85
+        ],
+        "ta": [
+          88,
+          89
+        ]
+      },
+      "basis": "text",
+      "argument": "The differential is the linear part of the change at a differentiable point, with the partials as coefficients."
+    },
+    "g12-ch8-two-variable-limits-r1": {
+      "pages": {
+        "en": [
+          76
+        ],
+        "ta": [
+          80
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared the quotient away from the origin. The book separately sets the value there to zero. On the diagonal the quotient is 1/2 and on the horizontal axis it is zero, so no extension makes it continuous."
+    },
+    "g12-ch8-two-variable-limits-r2": {
+      "pages": {
+        "en": [
+          76
+        ],
+        "ta": [
+          80
+        ]
+      },
+      "basis": "application",
+      "argument": "Expand the nonnegative square (|x|−|y|)² and rearrange."
+    },
+    "g12-ch8-partial-derivative-slices-r1": {
+      "pages": {
+        "en": [
+          86
+        ],
+        "ta": [
+          90
+        ]
+      },
+      "basis": "text",
+      "argument": "The one-parameter chain rule is the gradient dotted with the velocity. Outer differentiability is needed for this argument, since existence of partials alone is insufficient."
+    },
+    "g12-ch8-partial-derivative-slices-r2": {
+      "pages": {
+        "en": [
+          87
+        ],
+        "ta": [
+          91
+        ]
+      },
+      "basis": "text",
+      "argument": "For the derivative in the first parameter hold the second fixed and use the one-variable chain rule along this path with differentiable outer function."
+    },
+    "g12-ch8-partial-derivative-slices-r3": {
+      "pages": {
+        "en": [
+          86,
+          87
+        ],
+        "ta": [
+          90,
+          91
+        ]
+      },
+      "basis": "application",
+      "argument": "Along a differentiable implicit branch F(x,y)=0 the derivative is Fₓ+Fᵧy′=0. Solve at a point where Fᵧ is nonzero."
+    },
+    "g12-ch8-partial-derivative-slices-r4": {
+      "pages": {
+        "en": [
+          88,
+          89
+        ],
+        "ta": [
+          92,
+          93
+        ]
+      },
+      "basis": "text",
+      "argument": "With continuous partials, differentiate the two-variable homogeneity identity with respect to scale at t=1 to obtain Euler’s relation."
+    },
+    "g12-ch8-partial-derivative-slices-r5": {
+      "pages": {
+        "en": [
+          89,
+          90
+        ],
+        "ta": [
+          93,
+          94
+        ]
+      },
+      "basis": "application",
+      "argument": "Apply Euler’s identity to homogeneous f and the chain rule to each derivative of g(u). Divide by g′(u) only where it is nonzero."
+    },
+    "g12-ch8-differentials-and-linearization-errors": {
+      "pages": {
+        "en": [
+          66,
+          67
+        ],
+        "ta": [
+          69,
+          70
+        ]
+      },
+      "basis": "text",
+      "argument": "Divide one unit by fifty. Use magnitude for a signed reference so error remains nonnegative."
+    },
+    "g12-ch8-differentials-and-linearization-spatial": {
+      "pages": {
+        "en": [
+          84,
+          85
+        ],
+        "ta": [
+          88,
+          89
+        ]
+      },
+      "basis": "text",
+      "argument": "The first-order increment is the gradient dotted with displacement. Partial derivatives at a single point alone do not guarantee differentiability."
+    },
+    "g12-ch8-two-variable-limits-limits": {
+      "pages": {
+        "en": [
+          73,
+          74,
+          75
+        ],
+        "ta": [
+          77,
+          78,
+          79
+        ]
+      },
+      "basis": "text",
+      "argument": "A single δ must cover every direction. Agreement on a finite collection of paths cannot establish this."
+    },
+    "g12-ch8-partial-derivative-slices-partial": {
+      "pages": {
+        "en": [
+          78,
+          79
+        ],
+        "ta": [
+          82,
+          83
+        ]
+      },
+      "basis": "text",
+      "argument": "Restrict to lines parallel to the coordinate axes and apply the ordinary difference quotient."
+    },
+    "g12-ch8-partial-derivative-slices-mixed": {
+      "pages": {
+        "en": [
+          81,
+          82
+        ],
+        "ta": [
+          85,
+          86
+        ]
+      },
+      "basis": "text",
+      "argument": "Evaluate the rectangular difference quotient by the mean value theorem in each order and shrink the rectangle."
+    },
+    "g12-ch8-partial-derivative-slices-harmonic": {
+      "pages": {
+        "en": [
+          82
+        ],
+        "ta": [
+          86
+        ]
+      },
+      "basis": "text",
+      "argument": "Second partials are 2 and −2 for the difference, both 2 for the sum."
+    }
+  },
+  "add": {
+    "g12-ch8-differentials-and-linearization": [
+      {
+        "id": "errors",
+        "type": "definition",
+        "title": {
+          "en": "Absolute, relative and percentage error",
+          "ta": "தனிப்பிழை, சார்பிழை மற்றும் சதவீதப்பிழை"
+        },
+        "tex": "E=\\lvert A-B\\rvert,\\quad R=\\dfrac{E}{\\lvert A\\rvert},\\quad 100R\\%",
+        "text": {
+          "en": "For actual A and estimate B the absolute error retains units. Relative and percentage errors require nonzero A. An estimate of 49 for 50 gives 2% error.",
+          "ta": "மெய்மதிப்பு A, தோராயம் B எனில் தனிப்பிழைக்கு அதே அலகு உண்டு. சார்பிழை, சதவீதப்பிழைக்கு A பூச்சியமல்ல. 50 க்கு 49 என மதிப்பிட்டால் பிழை 2%."
+        }
+      },
+      {
+        "id": "spatial",
+        "type": "definition",
+        "title": {
+          "en": "Three-variable linearization",
+          "ta": "மூன்று மாறிகளுக்கான நேரியல் தோராயம்"
+        },
+        "tex": "L(p+h)=f(p)+f_x(p)h_1+f_y(p)h_2+f_z(p)h_3",
+        "text": {
+          "en": "Use a differentiable function near p. Keep derivatives at the base point. The three correction terms together give the total differential.",
+          "ta": "p அருகில் வகையிடத்தக்க சார்பை எடுக்கவும். அடிப்புள்ளியிலேயே வகைக்கெழுக்களைக் கணக்கிடுக. மூன்று திருத்த உறுப்புகளின் கூடுதல் முழு வகையீடு."
+        }
+      }
+    ],
+    "g12-ch8-two-variable-limits": [
+      {
+        "id": "limits",
+        "type": "definition",
+        "title": {
+          "en": "Limits in one and two variables",
+          "ta": "ஒன்று மற்றும் இரு மாறிகளின் எல்லைகள்"
+        },
+        "tex": "0<\\lVert p-a\\rVert<\\delta\\Rightarrow \\lvert f(p)-L\\rvert<\\varepsilon",
+        "text": {
+          "en": "For every positive ε find a positive δ working for every nearby domain point except a, which must be an accumulation point. Use absolute distance on a line and radial distance in a plane. Continuity requires f(a) = L.",
+          "ta": "ஒவ்வொரு மிகை ε க்கும் திரள்புள்ளி a நீங்கலாக அருகிலுள்ள எல்லாச் சார்பகப் புள்ளிகளுக்கும் பொருந்தும் மிகை δ தேவை. கோட்டில் தனிமதிப்புத் தொலைவும் தளத்தில் நேர்த் தொலைவும் எடுக்கவும். தொடர்ச்சிக்கு f(a) = L தேவை."
+        }
+      }
+    ],
+    "g12-ch8-partial-derivative-slices": [
+      {
+        "id": "partial",
+        "type": "definition",
+        "title": {
+          "en": "Hold the other input fixed",
+          "ta": "மற்ற மாறியை மாறாமல் வைத்தல்"
+        },
+        "tex": "f_x(a,b)=\\lim_{h\\to0}\\frac{f(a+h,b)-f(a,b)}h",
+        "text": {
+          "en": "Require a finite limit. Vary only the second input for the y partial. For xy these two partials are y and x.",
+          "ta": "எல்லை முடிவுற வேண்டும். y பகுதி வகைக்கெழுவுக்கு இரண்டாம் மாறியை மட்டும் மாற்றுக. xy இன் இரு பகுதி வகைக்கெழுக்கள் முறையே y மற்றும் x."
+        }
+      },
+      {
+        "id": "mixed",
+        "type": "theorem",
+        "title": {
+          "en": "Clairaut’s theorem",
+          "ta": "கிளேரோ தேற்றம்"
+        },
+        "tex": "f_{xy}=f_{yx}",
+        "text": {
+          "en": "The mixed second partial derivatives may be interchanged when they exist and are continuous in a neighbourhood. Existence at one point alone is insufficient.",
+          "ta": "கலப்பு இரண்டாம் பகுதி வகைக்கெழுக்கள் சுற்றுப்புறத்தில் இருந்து தொடர்ச்சியாக இருந்தால் வரிசையை மாற்றலாம். ஒரு புள்ளியில் இருப்பது மட்டும் போதாது."
+        }
+      },
+      {
+        "id": "harmonic",
+        "type": "definition",
+        "title": {
+          "en": "Harmonic function",
+          "ta": "இலாபிலாஸ் சமன்பாட்டை நிறைவு செய்யும் சார்பு"
+        },
+        "tex": "u_{xx}+u_{yy}=0",
+        "text": {
+          "en": "For a twice continuously differentiable real function test this throughout the region. The difference of the two squared coordinates works. Their sum fails.",
+          "ta": "இருமுறை தொடர்ந்து வகையிடத்தக்க மெய்மதிப்புச் சார்புக்கு பகுதி முழுவதும் சோதிக்கவும். ஆயங்களின் வர்க்கங்களின் வித்தியாசம் பொருந்தும். கூடுதல் பொருந்தாது."
+        }
+      }
+    ]
+  },
+  "notes": {},
+  "numbered": {
+    "d2": "g12-ch8-differentials-and-linearization-errors",
+    "d3": "g12-ch8-differentials-and-linearization-errors",
+    "d5": "g12-ch8-two-variable-limits-limits",
+    "d6": "g12-ch8-two-variable-limits-limits",
+    "d7": "g12-ch8-two-variable-limits-limits",
+    "d8": "g12-ch8-partial-derivative-slices-partial",
+    "d9": "g12-ch8-partial-derivative-slices-harmonic",
+    "d11": "g12-ch8-differentials-and-linearization-spatial",
+    "t1": "g12-ch8-partial-derivative-slices-mixed",
+    "d1": "g12-ch8-differentials-and-linearization-r1",
+    "d4": "g12-ch8-differentials-and-linearization-r2",
+    "d10": "g12-ch8-differentials-and-linearization-r3",
+    "d12": "g12-ch8-partial-derivative-slices-r4",
+    "t2": "g12-ch8-partial-derivative-slices-r1",
+    "t3": "g12-ch8-partial-derivative-slices-r2",
+    "t4": "g12-ch8-partial-derivative-slices-r4"
+  }
+}

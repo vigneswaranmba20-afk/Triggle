@@ -6,10 +6,11 @@
 .study-tools button,.study-experiment button{font:inherit;line-height:1.4;min-height:44px;max-width:100%;border:1px solid #64776b;background:#fff;color:#166353;border-radius:9px;padding:.45rem .75rem;cursor:pointer}
 .study-tabs button{border:0;font-weight:650;background:transparent}
 .study-tools button[aria-selected=true],.study-experiment button[aria-pressed=true]{background:#166353;color:white}
-.study-tools :focus-visible,.study-experiment :focus-visible,.revision-entry:focus-visible{outline:3px solid #a85c09;outline-offset:2px}
+.study-lead :focus-visible,.study-tools :focus-visible,.study-experiment :focus-visible,.revision-entry:focus-visible{outline:3px solid #a85c09;outline-offset:2px}
 .study-tools .study-lead{padding:.35rem 0 .5rem;border-bottom:1px solid #d9e5dc}
 .study-tools .study-lead a{font-size:.9rem}
-.study-tools .study-equation,.study-experiment .study-equation{max-width:100%;padding:.4rem 0;overflow:auto;contain:paint;isolation:isolate}
+.study-lead{max-width:100%;min-width:0;overflow-wrap:anywhere}
+.study-lead .study-equation,.study-tools .study-equation,.study-experiment .study-equation{max-width:100%;padding:.4rem 0;overflow:auto;contain:paint;isolation:isolate}
 .study-equation .katex-display{margin:.25em 0;width:max-content;min-width:100%}
 .study-experiment .study-prompt{font-weight:650;color:#166353}
 .study-experiment label{display:block;margin:.45rem 0}

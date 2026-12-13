@@ -29,7 +29,7 @@ const rules={
  tex`a<\frac{a+b}2<b\quad(a,b\in\mathbb Q,\ a<b)`,
  tex`\gcd(p,q)=1,\quad q=2^m5^n,\quad m,n\in\mathbb Z_{\ge0}`,
  tex`10^{-k}\div10=10^{-(k+1)}`,
- [tex`a^{m/n}=(\sqrt[n]a)^m,\quad a>0,\ n\in\mathbb N^+`,tex`a^{-k}=\frac1{a^k},\quad a\ne0,\ k\in\mathbb Z`],
+ [tex`a^{\frac{m}{n}}=(\sqrt[n]a)^m,\quad a>0,\ n\in\mathbb N^+`,tex`a^{-k}=\frac1{a^k},\quad a\ne0,\ k\in\mathbb Z`],
  tex`a\sqrt m+b\sqrt m=(a+b)\sqrt m,\quad m\ge0`,
  tex`\frac1{a+\sqrt b}=\frac{a-\sqrt b}{a^2-b},\quad b\ge0,\ a^2\ne b`,
  tex`x=a\,10^n,\quad 1\le|a|<10,\ n\in\mathbb Z`,
@@ -66,7 +66,7 @@ function qualify(topic,key,index){
  if(topic.rules[0]===ratios)topic.conditions=pair('For an acute angle θ, O and A are the opposite and adjacent legs. H is the hypotenuse, opposite the right angle.','குறுங்கோணம் θ க்கு O எதிர்ப்பக்கம், A அடுத்த பக்கம். செங்கோணத்திற்கு எதிரான கர்ணம் H.');
  if(topic.type==='table')topic.conditions=pair('A dash marks an undefined ratio. Its denominator is zero.','கோடிட்ட இடத்தில் பகுதி பூச்சியம் என்பதால் விகிதம் வரையறுக்கப்படவில்லை.');
  if(key==='g10-ch6'&&[1,2,5,6].includes(index))topic.conditions=pair('Every ratio used must be defined. Never cancel a factor that can be zero without checking that case.','பயன்படுத்தும் எல்லா விகிதங்களும் வரையறுக்கப்பட்டிருக்க வேண்டும். பூச்சியமாகக்கூடிய காரணியை நீக்குமுன் அந்நிலையைத் தனியே சோதிக்கவும்.');
- if(key==='g10-ch7'&&index>0)topic.conditions=pair('Use consistent lengths, with R ≥ r for outer and inner radii. Surface area uses square units and volume uses cubic units.','அனைத்து நீளங்களுக்கும் ஒரே அலகு. வெளி ஆரம் R ≥ உள் ஆரம் r. புறப்பரப்பு சதுர அலகிலும் கனஅளவு கன அலகிலும் அமையும்.');
+ if(key==='g10-ch7'&&index>0)topic.conditions=pair('Use one length unit. A hollow solid requires R > r > 0 for the outer and inner radii. Surface area uses square units and volume uses cubic units.','அனைத்து நீளங்களுக்கும் ஒரே அலகு. உள்ளீடற்ற திண்மத்திற்கு வெளி ஆரம் R > உள் ஆரம் r > 0. புறப்பரப்பு சதுர அலகிலும் கனஅளவு கன அலகிலும் அமையும்.');
  if(key==='g10-ch8'&&[5,6].includes(index))topic.conditions=pair('Use positive step size c and at least one observation.','படி அளவு c மிகை எண்ணாக இருக்க வேண்டும். குறைந்தது ஒரு தரவு தேவை.');
  if(key==='g10-ch6'&&[1,5].includes(index))topic.conditions=pair('Tangent and secant require nonzero cosine. Cotangent and cosecant require nonzero sine. In a right triangle use an acute angle.','tan, sec ஆகியவற்றுக்கு cos மதிப்பு பூச்சியமற்றதாகவும் cot, cosec ஆகியவற்றுக்கு sin மதிப்பு பூச்சியமற்றதாகவும் இருக்க வேண்டும். செங்கோண முக்கோணத்தில் குறுங்கோணத்தைப் பயன்படுத்துக.');
  if(id==='types'){

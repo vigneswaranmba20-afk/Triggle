@@ -22,7 +22,7 @@
       },
       "rules": [],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 2,
@@ -66,7 +66,7 @@
         "(a,b)=(c,d)\\iff a=c\\land b=d"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 5,
@@ -111,8 +111,24 @@
         "n(A\\times B)=n(A)n(B)"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "distribute",
+          "type": "rule",
+          "title": {
+            "en": "Cartesian product distributes",
+            "ta": "கார்ட்டீசியன் பெருக்கலின் பங்கீட்டுப் பண்பு"
+          },
+          "tex": "A\\times(B\\cup C)=(A\\times B)\\cup(A\\times C)",
+          "text": {
+            "en": "The same rule holds for intersection and difference. A product with an empty factor is empty. Exchanging factors generally changes ordered pairs.",
+            "ta": "வெட்டு, வித்தியாசத்திற்கும் இதே விதி பொருந்தும். ஒரு காரணி வெற்றுக்கணமெனில் பெருக்கல் வெற்றுக்கணம். காரணிகளை மாற்றினால் பொதுவாக வரிசைச் சோடிகள் மாறும்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 12,
         "trap": 7,
@@ -163,7 +179,7 @@
         "en": "For finite sets the second expression counts all relations from A to B, including the empty relation.",
         "ta": "முடிவுறு கணங்களுக்கு இரண்டாம் கோவை வெற்று உறவு உட்பட A இலிருந்து B க்கு உள்ள உறவுகளின் எண்ணிக்கை."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 2,
@@ -207,7 +223,7 @@
         "f:A\\to B,\\quad x\\mapsto f(x)"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 4,
@@ -251,7 +267,7 @@
         "\\{(x,f(x)):x\\in A\\}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 9,
@@ -298,7 +314,7 @@
         "en": "This implication tests one-to-one functions. Onto means every element of the codomain occurs as an output. Both properties give a bijection.",
         "ta": "இது ஒன்றுக்கொன்று சார்புக்கான நிபந்தனை. துணைச் சார்பகத்தின் ஒவ்வொரு உறுப்பும் மதிப்பாக அமைந்தால் அது மேல் சார்பு. இரண்டும் அமைந்தால் இருபுறச் சார்பு."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -313,6 +329,20 @@
             "en": "For a function from A to B, every element of B must have a preimage. Two inputs may share an image.",
             "ta": "A இலிருந்து B க்குச் செல்லும் சார்பில் B இன் ஒவ்வோர் உறுப்புக்கும் முன்பிம்பம் வேண்டும். இரு உறுப்புகளுக்கு ஒரே பிம்பம் இருக்கலாம்."
           }
+        },
+        {
+          "id": "into",
+          "type": "definition",
+          "title": {
+            "en": "Into and many-one",
+            "ta": "உட்சார்பும் பலவற்றிற்கு ஒன்றான சார்பும்"
+          },
+          "tex": "f(A)\\subsetneq B,\\qquad x\\ne y,\\ f(x)=f(y)",
+          "text": {
+            "en": "The first test detects an unused output in the codomain. The second detects a repeated output. Squaring real inputs is many-one and into the reals. Changing the codomain to the nonnegative reals makes it onto.",
+            "ta": "முதல் சோதனை துணைச் சார்பகத்தில் உருப்பெறாத உறுப்பையும் இரண்டாவது ஒரே உருவமுள்ள இரு உள்ளீடுகளையும் காட்டும். மெய்யெண்களின் வர்க்கச்சார்பு பலவற்றிற்கு ஒன்றான உட்சார்பு. துணைச் சார்பகத்தைக் குறையற்ற மெய்யெண்களாக மாற்றினால் மேல்சார்பு."
+          },
+          "supplement": true
         }
       ],
       "application": {
@@ -357,7 +387,7 @@
         "I_A(x)=x,\\quad f(x)=c"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": -6,
@@ -401,8 +431,24 @@
         "(g\\circ f)(x)=g(f(x))"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "order",
+          "type": "rule",
+          "title": {
+            "en": "Grouping compositions",
+            "ta": "சார்புகளின் சேர்ப்பு விதி"
+          },
+          "tex": "h\\circ(g\\circ f)=(h\\circ g)\\circ f",
+          "text": {
+            "en": "Require compatible domains. Grouping preserves the result. Order matters. Adding one then doubling zero gives two, but doubling first gives one.",
+            "ta": "சார்பகங்கள் பொருந்த வேண்டும். தொகுக்கும் முறையால் விடை மாறாது. வரிசை முக்கியம். பூச்சியத்துடன் ஒன்றைக் கூட்டி இரட்டிப்பாக்கினால் இரண்டு. முதலில் இரட்டிப்பாக்கினால் ஒன்று."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 11,
         "stem": {
@@ -445,8 +491,24 @@
         "y=mx+c,\\ y=x^2,\\ y=x^3,\\ y=\\frac1x\\ (x\\ne0)"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "graphs",
+          "type": "formula",
+          "title": {
+            "en": "Graph domains and ranges",
+            "ta": "வரைபடங்களின் சார்பகமும் வீச்சகமும்"
+          },
+          "tex": "\\lvert x\\rvert=\\begin{cases}x&x\\ge0\\\\-x&x<0\\end{cases}",
+          "text": {
+            "en": "On real inputs absolute value and squaring have range [0,∞). Cubing and a line of nonzero slope cover all real values. A constant has one output. For «\\dfrac{1}{x}» both domain and range exclude zero.",
+            "ta": "மெய் உள்ளீடுகளுக்கு மட்டு மற்றும் வர்க்கச் சார்பின் வீச்சகம் [0,∞). கனச்சார்பும் பூச்சியமற்ற சாய்வுள்ள கோடும் எல்லா மெய்மதிப்புகளையும் தரும். மாறிலிக்கு ஒரே மதிப்பு. «\\dfrac{1}{x}» இன் சார்பகத்திலும் வீச்சகத்திலும் பூச்சியம் இல்லை."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 2,
         "stem": {

@@ -15,7 +15,7 @@ add('properties','associative','Associative laws','சேர்ப்புப�
  'Regroup three sets under union or under intersection. Mixing the two operations can change the answer.','மூன்று கணங்களின் சேர்ப்பில் அல்லது வெட்டில் அடைப்புக்குறிகளை மாற்றலாம். இரு செயல்களையும் கலந்து செய்தால் விடை மாறலாம்.','rule');
 add('demorgan','difference','De Morgan’s laws for differences','கண வித்தியாசத்திற்கான டி மார்கன் விதிகள்',t`\begin{aligned}A-(B\cup C)&=(A-B)\cap(A-C)\\ A-(B\cap C)&=(A-B)\cup(A-C)\end{aligned}`,
  'Start with A. Removing the union leaves elements in neither B nor C. Removing the intersection excludes only those in both.','A இலிருந்து சேர்ப்பை நீக்கினால் B, C இரண்டிலும் இல்லாத உறுப்புகள் எஞ்சும். வெட்டை நீக்கினால் இரண்டிற்கும் பொதுவான உறுப்புகள் மட்டுமே நீங்கும்.','theorem');
-add('real4','indices','Laws of indices','அடுக்குகளின் விதிகள்',t`\begin{aligned}a^ma^n&=a^{m+n}\\a^m/a^n&=a^{m-n}\\(a^m)^n&=a^{mn}\end{aligned}`,
+add('real4','indices','Laws of indices','அடுக்குகளின் விதிகள்',t`\begin{aligned}a^ma^n&=a^{m+n}\\\dfrac{a^m}{a^n}&=a^{m-n}\\(a^m)^n&=a^{mn}\end{aligned}`,
  'These hold for positive bases and rational exponents.','மிகை அடிமானம் மற்றும் விகிதமுறு அடுக்குகளுக்கு இவை பொருந்தும்.','rule');
 add('g9-ch3-algebraic-identities','squares','Square identities','வர்க்க முற்றொருமைகள்',t`\begin{aligned}(a\pm b)^2&=a^2\pm2ab+b^2\\a^2-b^2&=(a+b)(a-b)\end{aligned}`,
  'In a square, count the two cross products. In a difference of squares they cancel.','வர்க்கத்தில் இரண்டு குறுக்குப் பெருக்கற்பலன்களையும் சேர்க்கவும். வர்க்கங்களின் வித்தியாசத்தில் அவை நீங்கும்.');
@@ -81,8 +81,8 @@ add(para,'midpoint','Intersection of the diagonals','மூலைவிட்ட
  'In parallelogram ABCD, AC and BD meet at O. Each diagonal bisects the other. This does not make their lengths equal.',
  'ABCD என்ற இணைகரத்தில் AC, BD ஆகியவை O இல் வெட்டுகின்றன. மூலைவிட்டங்கள் ஒன்றையொன்று இரு சமக்கூறிடும். அவற்றின் நீளங்கள் சமமாக இருக்க வேண்டியதில்லை.','theorem');
 add(para,'equal-areas','Same base and parallels','ஒரே அடிப்பக்கமும் ஒரே சோடி இணைகோடுகளும்',t`A_1=A_2=bh`,
- 'Parallelograms on the same base between the same parallels have equal area. Multiply the base length b by the perpendicular height h, even when the sloping sides differ.',
- 'ஒரே அடிப்பக்கத்தின் மீது ஒரே சோடி இணைகோடுகளுக்கு இடையே உள்ள இணைகரங்களின் பரப்பளவுகள் சமம். சாய்வுப் பக்கங்கள் வேறுபட்டாலும் அடிப்பக்க நீளம் b ஐச் செங்குத்து உயரம் h ஆல் பெருக்குக.','theorem');
+ 'Parallelograms on the same base between the same parallels have equal area. A rectangle on this base between these parallels also has area bh because its side perpendicular to the base is the same height h.',
+ 'ஒரே அடிப்பக்கத்தின் மீது ஒரே சோடி இணைகோடுகளுக்கு இடையே உள்ள இணைகரங்களின் பரப்பளவுகள் சமம். அதே அடிப்பக்கத்தில் அதே இணைகோடுகளுக்கு இடையே உள்ள செவ்வகத்திற்கும் செங்குத்து உயரம் h என்பதால் அதன் பரப்பும் bh.','theorem');
 add('g10-ch2-gcd','subtract','Subtract and repeat','கழித்து மீண்டும் கணக்கிடுதல்',t`\gcd(a,b)=\gcd(a-b,b)`,
  'For positive integers a > b, every common divisor divides their difference. Adding b back shows the converse.',
  'a > b என்ற மிகை முழு எண்களின் ஒவ்வொரு பொது வகுத்தியும் அவற்றின் வித்தியாசத்தை வகுக்கும். மீண்டும் b ஐக் கூட்டினால் மறுதலையும் கிடைக்கும்.','theorem');

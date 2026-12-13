@@ -24,8 +24,24 @@
         "\\begin{aligned}&ax+by+cz+d=0\\\\&3\\text{ vars}\\xrightarrow{\\text{drop }1}2\\text{ vars}\\xrightarrow{\\text{drop }1}1\\text{ var}\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "cases",
+          "type": "rule",
+          "title": {
+            "en": "Classifying a system",
+            "ta": "சமன்பாட்டுத் தொகுப்பின் தீர்வுகள்"
+          },
+          "tex": "",
+          "text": {
+            "en": "Eliminate with reversible steps. A contradiction such as 0 = 1 rules out solutions. Otherwise a pivot for every unknown gives one solution and any free variable gives infinitely many real solutions. One redundant row alone cannot rule out a contradiction elsewhere.",
+            "ta": "மீளக்கூடிய படிகளால் நீக்குக. 0 = 1 போன்ற முரண்பாட்டுக்குத் தீர்வு இல்லை. முரண்பாடின்றி ஒவ்வொரு மாறிக்கும் முன்னணி உறுப்பு இருந்தால் ஒரே தீர்வு. கட்டற்ற மாறி இருந்தால் எண்ணற்ற மெய்த் தீர்வுகள். ஒரு மிகைச் சமன்பாடு மட்டும் பிற முரண்பாடுகளை விலக்காது."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 9,
         "stem": {
@@ -74,7 +90,7 @@
         "en": "The divisor polynomial must be nonzero. The remainder may be zero.",
         "ta": "வகுக்கும் பல்லுறுப்புக்கோவை பூச்சியமாக இருக்கக் கூடாது. மீதி பூச்சியமாக இருக்கலாம்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 3,
@@ -124,7 +140,7 @@
         "en": "For nonzero polynomials use the same factors, including signs and constants, on both sides. Making both the GCD and LCM monic can change the product.",
         "ta": "பூச்சியமற்ற பல்லுறுப்புக்கோவைகளுக்கு இருபுறமும் குறிகள், மாறிலிகள் உட்பட ஒரே காரணிகளைப் பயன்படுத்துக. மீ.பொ.வ., மீ.பொ.ம. இரண்டிலும் தலைமைக்கெழுவை 1 ஆக மாற்றினால் பெருக்கற்பலன் மாறலாம்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 6,
@@ -171,7 +187,7 @@
         "en": "Record the zeros of the original denominator before cancelling. The reduced formula alone may admit extra inputs.",
         "ta": "நீக்குவதற்கு முன் மூலப் பகுதியின் பூச்சியங்களைக் குறிக்கவும். சுருக்கிய வடிவத்தில் மட்டும் கூடுதல் உள்ளீடுகள் அனுமதிக்கப்படலாம்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 2,
@@ -218,8 +234,24 @@
         "en": "Every denominator and any fraction used as a divisor must be nonzero.",
         "ta": "எல்லாப் பகுதிகளும் வகுக்கும் பின்னமும் பூச்சியமற்றவையாக இருக்க வேண்டும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "common",
+          "type": "formula",
+          "title": {
+            "en": "Common denominators and products",
+            "ta": "பொதுப் பகுதியும் பெருக்கலும்"
+          },
+          "tex": "\\frac pq\\pm\\frac rs=\\frac{ps\\pm rq}{qs},\\qquad\\frac pq\\frac rs=\\frac{pr}{qs}",
+          "text": {
+            "en": "Keep both original denominators nonzero. A least common denominator may simplify the work. Cancel factors only, never individual terms of a sum.",
+            "ta": "மூலப் பகுதிகள் இரண்டும் பூச்சியமல்ல. மீச்சிறு பொதுப் பகுதி வேலையை எளிதாக்கும். பொதுக் காரணிகளை மட்டுமே நீக்குக. கூட்டலின் தனி உறுப்புகளை நீக்காதீர்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 4,
         "stem": {
@@ -255,15 +287,31 @@
       "source": "site/data/g10-ch3-concepts.js",
       "type": "formula",
       "intro": {
-        "en": "Finding √p(x) asks for a polynomial q(x) whose square equals p(x); absolute-value bars |q(x)| show the non-negative square root. When p(x) is already factored, take square roots of coefficients and halve every exponent. For expanded polynomials, sort terms in descending powers and use long division.",
-        "ta": "√p(x) என்பது எந்தக் கோவையை வர்க்கப்படுத்தினால் p(x) கிடைக்குமோ அந்தக் கோவை; அதன் மிகை மதிப்பை |q(x)| எனக் குறிப்போம். காரணிப்படுத்தப்பட்ட கோவையில் எண்களின் வர்க்கமூலத்தையும் காரணிகளின் அடுக்குகளில் பாதியையும் எடுக்கவும்; விரித்த கோவைகளில் இறங்கு வரிசையில் வகுத்தல் முறையைப் பயன்படுத்தவும்."
+        "en": "A nonzero real polynomial is a polynomial square when its leading coefficient is positive and each irreducible factor occurs an even number of times. Halve those exponents and take the square root of the coefficient. If p = q² then both q and −q square to p. The nonnegative square root at x is |q(x)|. Zero has just one square root.",
+        "ta": "பூச்சியமற்ற மெய்க் கெழுப் பல்லுறுப்புக்கோவையின் தலைமைக்கெழு மிகையாகவும் ஒவ்வொரு பிரிக்க இயலாத காரணியின் அடுக்கும் இரட்டையாகவும் இருந்தால் அது முழு வர்க்கம். அடுக்குகளைப் பாதியாக்கிக் கெழுவின் வர்க்கமூலத்தை எடுக்கவும். p = q² எனில் q, −q இரண்டின் வர்க்கமும் p. x இல் குறையற்ற வர்க்கமூலம் |q(x)|. பூச்சியத்திற்கு ஒரே வர்க்கமூலம்."
       },
       "rules": [
         "\\sqrt{\\bigl(q(x)\\bigr)^2}=\\left|q(x)\\right|"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "division",
+          "type": "rule",
+          "title": {
+            "en": "Square root by division",
+            "ta": "வகுத்தல் முறையில் வர்க்கமூலம்"
+          },
+          "tex": "(u+v)^2-u^2=(2u+v)v",
+          "text": {
+            "en": "Order terms in descending powers. After taking the leading square root u, choose the next term v by dividing the leading remainder term by the leading term of 2u. Subtract the displayed correction and repeat with u+v. Verify by squaring.",
+            "ta": "இறங்குபடி எழுதுக. முதல் வர்க்கமூலம் u எனில் மீதியின் முதல் உறுப்பை 2u இன் முதல் உறுப்பால் வகுத்து v ஐப் பெறுக. காட்டிய திருத்தத்தைக் கழித்து u+v உடன் தொடர்க. வர்க்கப்படுத்திச் சரிபார்க்கவும்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 5,
         "stem": {
@@ -309,7 +357,7 @@
         "en": "Use a nonzero leading coefficient a and count a repeated root twice.",
         "ta": "தலைமைக்கெழு a பூச்சியமாக இருக்கக் கூடாது. சமமான இரு மூலங்களையும் தனித்தனியாக எண்ணுக."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": -7,
@@ -356,8 +404,24 @@
         "en": "a ≠ 0. For real roots the discriminant must be nonnegative.",
         "ta": "a ≠ 0. மெய் மூலங்களுக்குப் பிரித்தறிகாட்டி குறையற்றதாக இருக்க வேண்டும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "square",
+          "type": "formula",
+          "title": {
+            "en": "Completing the square",
+            "ta": "முழு வர்க்கமாக மாற்றுதல்"
+          },
+          "tex": "(2ax+b)^2=b^2-4ac",
+          "text": {
+            "en": "For a nonzero quadratic coefficient use this equivalent equation or factor and set each factor to zero in turn. If a is zero solve bx+c = 0 separately. When b also vanishes test whether c is zero.",
+            "ta": "a பூச்சியமல்ல எனில் இச்சமன்பாட்டைப் பயன்படுத்தலாம் அல்லது காரணிப்படுத்தி ஒவ்வொரு காரணியையும் பூச்சியத்துக்குச் சமப்படுத்தலாம். a பூச்சியமெனில் bx+c = 0 ஐத் தீர்க்கவும். b உம் பூச்சியமெனில் c பூச்சியமா எனச் சோதிக்கவும்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 5,
         "stem": {
@@ -403,7 +467,7 @@
         "en": "Use real coefficients with a ≠ 0.",
         "ta": "மெய் கெழுக்களைக் கொள்க, a ≠ 0."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 1,
@@ -447,14 +511,14 @@
       "source": "site/data/g10-ch3-concepts.js",
       "type": "formula",
       "intro": {
-        "en": "Even when the roots α and β are messy irrational numbers, you never have to compute them one by one to evaluate symmetric expressions like α² + β² or 1/α + 1/β. Rewrite every expression purely in terms of α + β and αβ, which you read straight from the coefficients.",
-        "ta": "மூலங்கள் α, β ஆகியவை சிக்கலான விகிதமுறா எண்களாக இருந்தாலும், α² + β², 1/α + 1/β போன்ற சமச்சீர் கோவைகளின் மதிப்பு காண மூலங்களைத் தனித்தனியாகக் கண்டுபிடிக்கத் தேவையில்லை. கெழுக்களிலிருந்து நேரடியாகக் கிடைக்கும் α + β, αβ ஆகியவற்றின் மூலம் மட்டும் மாற்றினால் போதும்."
+        "en": "Even when the roots α and β are messy irrational numbers, you never have to compute them one by one to evaluate symmetric expressions like α² + β² or 1/α + 1/β. Rewrite every expression purely in terms of α + β and αβ, which you read straight from the coefficients. For reciprocals require αβ ≠ 0, equivalently c ≠ 0.",
+        "ta": "மூலங்கள் α, β ஆகியவை சிக்கலான விகிதமுறா எண்களாக இருந்தாலும், α² + β², 1/α + 1/β போன்ற சமச்சீர் கோவைகளின் மதிப்பு காண மூலங்களைத் தனித்தனியாகக் கண்டுபிடிக்கத் தேவையில்லை. கெழுக்களிலிருந்து நேரடியாகக் கிடைக்கும் α + β, αβ ஆகியவற்றின் மூலம் மட்டும் மாற்றினால் போதும். தலைகீழிகளுக்கு αβ ≠ 0, அதாவது c ≠ 0 தேவை."
       },
       "rules": [
         "\\begin{aligned}\\alpha^2+\\beta^2&=(\\alpha+\\beta)^2-2\\alpha\\beta\\\\(\\alpha-\\beta)^2&=(\\alpha+\\beta)^2-4\\alpha\\beta\\\\\\alpha^3+\\beta^3&=(\\alpha+\\beta)^3-3\\alpha\\beta(\\alpha+\\beta)\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 13,
@@ -501,7 +565,7 @@
         "en": "Use x ≠ 0 for the ratio and for inverse variation. The direct relation y = kx also includes the origin.",
         "ta": "விகிதத்திற்கும் எதிர் விகிதத்திற்கும் x ≠ 0 என்க. நேர் விகிதத் தொடர்பான y = kx ஆதிப்புள்ளியையும் உள்ளடக்கும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 2,
@@ -541,14 +605,14 @@
       "source": "site/data/g10-ch3-concepts.js",
       "type": "formula",
       "intro": {
-        "en": "The graph of y = ax² + bx + c is a U-shaped curve called a parabola (opening upward if a > 0, downward if a < 0; larger |a| makes it narrower). To solve a second quadratic equation using a parabola you already drew, subtract the target equation from your parabola's y-equation to find a straight line y = mx + c, then read the x-coordinates where the line crosses the parabola.",
-        "ta": "y = ax² + bx + c-இன் வரைபடம் 'பரவளையம்' எனும் வளைவரையாகும் (a > 0 மேல்நோக்கியும், a < 0 கீழ்நோக்கியும் திறந்திருக்கும்). ஒரு பரவளையத்தைப் பயன்படுத்தி மற்றொரு இருபடிச் சமன்பாட்டைத் தீர்க்க, பரவளையச் சமன்பாட்டிலிருந்து தீர்க்க வேண்டிய சமன்பாட்டைக் கழித்தால் கிடைக்கும் நேர்க்கோட்டை வரைந்து, அவை வெட்டும் புள்ளிகளின் x-அச்சுத் தொலைவுகளைத் தீர்வாக எழுத வேண்டும்."
+        "en": "For a ≠ 0 the parabola y = ax² + bx + c opens up for positive a and down for negative a. Before subtracting another quadratic equation, multiply that equation by a nonzero constant so its x² coefficient matches a. The squared terms now cancel. Draw the resulting line. The x-coordinates of the intersections, including a single point of tangency, solve the target equation.",
+        "ta": "a ≠ 0 எனில் y = ax² + bx + c என்ற பரவளையம் a மிகையானால் மேல்நோக்கியும் குறையானால் கீழ்நோக்கியும் திறக்கும். மற்ற இருபடிச் சமன்பாட்டின் x² கெழு a ஆகுமாறு அதை ஒரு பூச்சியமற்ற மாறிலியால் பெருக்கிய பின்னரே கழிக்கவும். இருபடி உறுப்புகள் நீங்கும். கிடைக்கும் நேர்க்கோட்டை வரைக. வெட்டுப்புள்ளிகளின் x ஆயங்களே தீர்வுகள். ஒரே தொடுபுள்ளி இருந்தால் அதன் x ஆயமே இரட்டை மூலம்."
       },
       "rules": [
         "\\begin{aligned}y&=x^2\\quad\\text{and}\\quad x^2-x-2=0\\\\\\text{Line: }y&=x^2-(x^2-x-2)=x+2\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 3,
@@ -595,7 +659,7 @@
         "\\begin{aligned}\\text{Order}&=\\text{rows}\\times\\text{cols}=m\\times n\\\\A\\;(m\\times n)&\\xrightarrow{\\text{transpose}}A^T\\;(n\\times m)\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -712,7 +776,7 @@
         "en": "Add matrices of the same order. In a product the first column count must equal the second row count.",
         "ta": "ஒரே வரிசையுடைய அணிகளைக் கூட்டலாம். பெருக்கலில் முதல் அணியின் நிரல்களின் எண்ணிக்கையும் இரண்டாம் அணியின் நிரைகளின் எண்ணிக்கையும் சமமாக வேண்டும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -740,6 +804,20 @@
             "en": "Add or subtract matrices of the same order. Scaling multiplies every entry by the same number k. Taking k equal to negative one gives the additive inverse.",
             "ta": "ஒரே வரிசையுள்ள அணிகளைக் கூட்டலாம் அல்லது கழிக்கலாம். திசையிலி k ஆல் ஒவ்வோர் உறுப்பையும் பெருக்குக. k இன் மதிப்பு −1 எனில் கூட்டல் நேர்மாறு கிடைக்கும்."
           }
+        },
+        {
+          "id": "algebra",
+          "type": "rule",
+          "title": {
+            "en": "Identity and matrix laws",
+            "ta": "சமனி அணியும் அணி விதிகளும்"
+          },
+          "tex": "\\begin{aligned}(AB)_{ij}&=\\sum_k a_{ik}b_{kj}\\\\I_m A&=AI_n=A\\\\A+(-A)&=O\\\\A(B+C)&=AB+AC\\end{aligned}",
+          "text": {
+            "en": "For A of order m by n use identity matrices with ones only on their main diagonal. Match dimensions. Addition commutes, both operations associate and multiplication distributes on either side. A zero product need not have a zero factor.",
+            "ta": "m × n வரிசை A க்கு முதன்மை மூலைவிட்டத்தில் மட்டும் ஒன்றுகளுள்ள சமனி அணிகளைப் பயன்படுத்துக. வரிசைகள் பொருந்த வேண்டும். கூட்டல் பரிமாற்றுப் பண்புடையது. இரு செயல்களுக்கும் சேர்ப்புப் பண்பு உண்டு. இருபுறமும் பங்கீட்டு விதி பொருந்தும். பெருக்கற்பலன் பூச்சியமாக இருந்தாலும் காரணிகள் பூச்சியமாக வேண்டியதில்லை."
+          },
+          "supplement": true
         }
       ],
       "application": {

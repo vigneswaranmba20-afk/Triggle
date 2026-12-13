@@ -1,0 +1,238 @@
+{
+  "evidence": {
+    "g10-ch7-solids-and-units-r1": {
+      "pages": {
+        "en": [
+          289,
+          296
+        ],
+        "ta": [
+          297,
+          304
+        ]
+      },
+      "basis": "text",
+      "argument": "Cube the metre-to-centimetre factor and use one litre per thousand cubic centimetres. The rational value for pi is approximate."
+    },
+    "g10-ch7-solids-and-units-box": {
+      "pages": {
+        "en": [
+          305
+        ],
+        "ta": [
+          313
+        ]
+      },
+      "basis": "text",
+      "argument": "Four walls give perimeter times height. Add two base rectangles for total area. Stack layers of base area lb to height h. Set all lengths equal for the cube."
+    },
+    "g10-ch7-cylinder-surface-area-r1": {
+      "pages": {
+        "en": [
+          276,
+          277,
+          278
+        ],
+        "ta": [
+          284,
+          285,
+          286
+        ]
+      },
+      "basis": "text",
+      "argument": "Unrolling each cylindrical wall gives circumference times height. Add two circular ends for a solid or two annuli for a hollow tube."
+    },
+    "g10-ch7-cone-slant-surface-r1": {
+      "pages": {
+        "en": [
+          279,
+          280
+        ],
+        "ta": [
+          287,
+          288
+        ]
+      },
+      "basis": "text",
+      "argument": "Pythagoras gives slant length for a right circular cone. Its sector has radius l and arc length 2πr. Add the base for total area."
+    },
+    "g10-ch7-sphere-hemisphere-surface-r1": {
+      "pages": {
+        "en": [
+          282,
+          283,
+          284
+        ],
+        "ta": [
+          290,
+          291,
+          292
+        ]
+      },
+      "basis": "text",
+      "argument": "The sphere has the wrapping cylinder’s lateral area. Halve it for a hemisphere. For a hollow hemisphere add both curved areas and one annular rim."
+    },
+    "g10-ch7-sphere-hemisphere-surface-shell": {
+      "pages": {
+        "en": [
+          306
+        ],
+        "ta": [
+          314
+        ]
+      },
+      "basis": "text",
+      "argument": "A spherical shell has two boundary components, with respective areas four pi times each radius squared."
+    },
+    "g10-ch7-frustum-surface-volume-r1": {
+      "pages": {
+        "en": [
+          286,
+          295
+        ],
+        "ta": [
+          295,
+          303
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared slant height, lateral and total areas and volume for a right circular frustum. The bases are disks, so add both areas. Subtract similar cone volumes for the volume. At equal radii use the cylinder limit."
+    },
+    "g10-ch7-volumes-cylinder-cone-r1": {
+      "pages": {
+        "en": [
+          288,
+          289,
+          291
+        ],
+        "ta": [
+          297,
+          298,
+          299
+        ]
+      },
+      "basis": "text",
+      "argument": "Multiply circular or annular area by height for cylinders. For a cone the squared linear cross-section scale averages to one third."
+    },
+    "g10-ch7-volumes-sphere-hemisphere-r1": {
+      "pages": {
+        "en": [
+          293,
+          294
+        ],
+        "ta": [
+          301,
+          302
+        ]
+      },
+      "basis": "text",
+      "argument": "Integrating circular slices of area π(r²−x²) from −r to r gives the sphere formula. Halve by symmetry and subtract the inner volume as needed."
+    },
+    "g10-ch7-combined-solids-r1": {
+      "pages": {
+        "en": [
+          296,
+          297,
+          298
+        ],
+        "ta": [
+          305,
+          306
+        ]
+      },
+      "basis": "text",
+      "argument": "Joined pieces must have disjoint interiors. Count only exposed faces. For a fully contained cavity subtract the removed volume."
+    },
+    "g10-ch7-conversion-volume-conservation-r1": {
+      "pages": {
+        "en": [
+          301,
+          302,
+          303,
+          304
+        ],
+        "ta": [
+          309,
+          310,
+          311,
+          312
+        ]
+      },
+      "basis": "text",
+      "argument": "Assume no loss or density change in recasting. A full circular pipe with uniform mean speed moves a cylinder of length vt in time t."
+    },
+    "g10-ch7-cylinder-surface-area-ends": {
+      "pages": {
+        "en": [
+          276,
+          277,
+          278
+        ],
+        "ta": [
+          284,
+          285,
+          286
+        ]
+      },
+      "basis": "application",
+      "argument": "Unroll the side into a rectangle of width 2πr. Each solid cap contributes one disk."
+    },
+    "g10-ch7-combined-solids-join": {
+      "pages": {
+        "en": [
+          297,
+          298
+        ],
+        "ta": [
+          305,
+          306
+        ]
+      },
+      "basis": "application",
+      "argument": "Count visible faces directly to get 2πrh+3πr², agreeing with subtracting the interface twice."
+    }
+  },
+  "add": {
+    "g10-ch7-cylinder-surface-area": [
+      {
+        "id": "ends",
+        "type": "rule",
+        "title": {
+          "en": "Which ends are exposed?",
+          "ta": "எந்த முனைகள் வெளிப்படுகின்றன?"
+        },
+        "tex": "S=2\\pi rh+k\\pi r^2,\\quad k=0,1,2",
+        "text": {
+          "en": "For a thin cylindrical surface count only the closed ends. For a thick pipe include each exposed annular end of area π(R²−r²) and the curved surfaces required by the problem.",
+          "ta": "மெல்லிய உருளைப் பரப்பிற்கு மூடிய முனைகளை மட்டும் எண்ணுக. தடித்த குழாயில் வெளிப்படும் ஒவ்வொரு வளைய முனைக்கும் π(R²−r²) பரப்பையும் தேவையான வளைபரப்புகளையும் சேர்க்கவும்."
+        }
+      }
+    ],
+    "g10-ch7-combined-solids": [
+      {
+        "id": "join",
+        "type": "rule",
+        "title": {
+          "en": "A shared circular face",
+          "ta": "பொதுவான வட்ட முகம்"
+        },
+        "tex": "S=S_1+S_2-2\\pi r^2",
+        "text": {
+          "en": "For a hemisphere fixed flush to a cylinder of matching radius, subtract both hidden disks from their complete areas. The far cylinder base remains exposed.",
+          "ta": "ஒரே ஆரமுள்ள அரைக்கோளமும் உருளையும் பொருந்தும்போது முழுப் பரப்புகளின் கூடுதலிலிருந்து மறைந்த இரு வட்டங்களையும் கழிக்கவும். உருளையின் மறுமுனை வெளிப்படும்."
+        }
+      }
+    ]
+  },
+  "notes": {
+    "g10-ch7-frustum-surface-volume": {
+      "en": "For a genuine frustum the two parallel circular faces have different positive radii. Equal radii give the limiting cylinder.",
+      "ta": "கூம்பின் இடைக்கண்டத்தில் இணையான இரு வட்ட முகங்களின் ஆரங்கள் வெவ்வேறு மிகை எண்கள். சம ஆரங்களில் எல்லை வடிவம் உருளை."
+    },
+    "g10-ch7-conversion-volume-conservation": {
+      "en": "Conserve volume for lossless recasting at unchanged density. For flow assume a full circular pipe with constant mean speed and compatible time units.",
+      "ta": "அடர்த்தி மாறாமல் இழப்பின்றி உருமாற்றும்போது கனஅளவு மாறாது. ஓட்டத்திற்கு நிரம்பிய வட்டக் குழாய், மாறாத சராசரி வேகம், பொருந்தும் கால அலகுகள் தேவை."
+    }
+  },
+  "numbered": {}
+}

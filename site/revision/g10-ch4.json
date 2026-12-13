@@ -24,8 +24,24 @@
         "\\begin{aligned}&\\triangle ABC\\sim\\triangle PQR\\\\&\\angle A=\\angle P,\\;\\angle B=\\angle Q,\\;\\angle C=\\angle R\\\\&\\dfrac{PQ}{AB}=\\dfrac{QR}{BC}=\\dfrac{RP}{CA}=k>0\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "equiangular",
+          "type": "definition",
+          "title": {
+            "en": "Equiangular triangles",
+            "ta": "சமகோண முக்கோணங்கள்"
+          },
+          "tex": "",
+          "text": {
+            "en": "Each angle in one triangle equals the corresponding angle in the other. The three angles within one triangle can differ. Two corresponding matches force the third.",
+            "ta": "ஒரு முக்கோணத்தின் ஒவ்வொரு கோணமும் மற்றதன் ஒத்த கோணத்துக்குச் சமம். ஒரே முக்கோணத்தின் மூன்று கோணங்களும் வேறுபடலாம். இரண்டு ஒத்த கோணங்கள் சமமானால் மூன்றாவதும் சமம்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 15,
         "stem": {
@@ -68,7 +84,7 @@
         "\\begin{aligned}\\text{AA: }&\\angle A=\\angle P,\\;\\angle B=\\angle Q\\\\\\text{SAS: }&\\angle A=\\angle P,\\;\\dfrac{PQ}{AB}=\\dfrac{PR}{AC}\\\\\\text{SSS: }&\\dfrac{PQ}{AB}=\\dfrac{QR}{BC}=\\dfrac{RP}{CA}\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 65,
@@ -112,7 +128,7 @@
         "\\begin{aligned}\\dfrac{\\operatorname{Perim}(\\triangle PQR)}{\\operatorname{Perim}(\\triangle ABC)}&=\\dfrac{PQ}{AB}=k\\\\\\dfrac{\\operatorname{area}(\\triangle PQR)}{\\operatorname{area}(\\triangle ABC)}&=\\left(\\dfrac{PQ}{AB}\\right)^2=k^2\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 9,
@@ -160,7 +176,7 @@
         "\\begin{aligned}\\dfrac{QR'}{QR}&=\\dfrac{QQ_m}{QQ_n}=\\dfrac{m}{n}\\\\m<n:\\;&\\text{inside }\\triangle PQR\\\\m>n:\\;&\\text{beyond }R\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 6,
@@ -206,8 +222,11 @@
       "rules": [
         "\\begin{aligned}&DE\\parallel BC\\text{ in }\\triangle ABC\\\\&\\dfrac{AD}{DB}=\\dfrac{AE}{EC},\\quad\\dfrac{AB}{AD}=\\dfrac{AC}{AE}\\\\&\\dfrac{AB}{DB}=\\dfrac{AC}{EC}\\end{aligned}"
       ],
-      "conditions": null,
-      "verification": "review-pending",
+      "conditions": {
+        "en": "Use interior points D on AB and E on AC in a nondegenerate triangle. The line through them is distinct from BC.",
+        "ta": "சிதையாத முக்கோணத்தில் AB இன் உட்புள்ளி D, AC இன் உட்புள்ளி E என்க. DE என்பது BC இலிருந்து வேறான கோடு."
+      },
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 6,
@@ -254,7 +273,7 @@
         "\\begin{aligned}&\\dfrac{AD}{DB}=\\dfrac{AE}{EC}\\;(D\\text{ on }AB,\\;E\\text{ on }AC)\\\\&\\implies DE\\parallel BC\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 10,
@@ -304,7 +323,7 @@
         "en": "D lies strictly between B and C. Use the internal bisector at A.",
         "ta": "D என்பது B, C ஆகியவற்றுக்கு இடைப்பட்ட புள்ளி. A இல் உள்ள உட்கோண இருசமவெட்டியைப் பயன்படுத்துக."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 4,
@@ -351,7 +370,7 @@
         "en": "D must lie between B and C on the opposite side.",
         "ta": "எதிர்ப்பக்கத்தில் B, C ஆகியவற்றுக்கு இடையே D இருக்க வேண்டும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 35,
@@ -398,8 +417,24 @@
         "\\angle QPR=\\theta,\\quad 0^\\circ<\\theta<180^\\circ"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "loci",
+          "type": "rule",
+          "title": {
+            "en": "Locating a vertex",
+            "ta": "உச்சியைக் கண்டறிதல்"
+          },
+          "tex": "",
+          "text": {
+            "en": "Intersect the correct angle arc with a circle centred at the base midpoint for a given median, or a parallel line at the given altitude. For a bisector extend it to the midpoint of the opposite arc. Check its length inside the triangle. Reject endpoints and impossible intersections.",
+            "ta": "நடுக்கோடு கொடுத்தால் அடிப்பக்க நடுப்புள்ளியை மையமாகக் கொண்ட வட்டத்துடனும் உயரம் கொடுத்தால் அவ்வுயரத்தில் உள்ள இணைக்கோட்டுடனும் உரிய வில்லை வெட்டுக. கோண இருசமவெட்டியை எதிர்வில்லின் நடுப்புள்ளி வரை நீட்டுக. முக்கோணத்தினுள் அதன் நீளத்தைச் சோதிக்கவும். முனைகளை நீக்குக. பொருந்தும் வெட்டுப்புள்ளி இல்லாமலும் இருக்கலாம்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 5,
         "stem": {
@@ -442,7 +477,7 @@
         "\\begin{aligned}&\\angle C=90^\\circ\\iff a^2+b^2=c^2\\\\&(c\\text{ is hypotenuse opposite }90^\\circ)\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 13,
@@ -489,7 +524,7 @@
         "\\begin{aligned}&OT\\perp PT,\\qquad PA=PB\\\\&\\angle QPB=\\angle PSQ\\;\\text{(Alternate Segment)}\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -504,6 +539,34 @@
             "en": "P lies outside the circle of centre O and radius r. The radius OT is perpendicular to the tangent PT.",
             "ta": "மையம் O, ஆரம் r உள்ள வட்டத்திற்கு வெளியே P உள்ளது. OT என்ற ஆரம் PT என்ற தொடுகோட்டிற்குச் செங்குத்து."
           }
+        },
+        {
+          "id": "tangents",
+          "type": "rule",
+          "title": {
+            "en": "Secants and constructing tangents",
+            "ta": "வெட்டுக்கோடும் தொடுகோடு வரைதலும்"
+          },
+          "tex": "",
+          "text": {
+            "en": "A secant meets the circle twice, a tangent once. From inside there is no tangent, from the circle one and from outside two. For exterior P intersect the circle with the circle on diameter OP. Join P to both contacts.",
+            "ta": "வெட்டுக்கோடு வட்டத்தை இருமுறையும் தொடுகோடு ஒருமுறையும் சந்திக்கும். உட்புள்ளியிலிருந்து தொடுகோடு இல்லை. வட்டத்தின் மீதிருந்து ஒன்று, வெளியிலிருந்து இரண்டு. வெளிப்புள்ளி P எனில் OP ஐ விட்டமாகக் கொண்ட வட்டத்தால் வெட்டி இரு தொடுபுள்ளிகளையும் P உடன் இணைக்கவும்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "common",
+          "type": "rule",
+          "title": {
+            "en": "Touching circles and direct common tangents",
+            "ta": "தொடுவட்டங்களும் நேர்ப் பொதுத் தொடுகோடுகளும்"
+          },
+          "tex": "d\\in\\{R+r,R-r\\}",
+          "text": {
+            "en": "For positive radii R ≥ r, external contact uses the sum, internal contact the difference with R > r. Two distinct direct common tangents have equal segments between contacts. Their centres lie on the same side of each tangent.",
+            "ta": "மிகை ஆரங்கள் R ≥ r எனில் வெளித்தொடலுக்கு ஆரங்களின் கூடுதல், உட்தொடலுக்கு R > r எனும்போது வித்தியாசம் மையத்தொலைவாகும். இரு வெவ்வேறு நேர்ப் பொதுத் தொடுகோடுகளில் தொடுபுள்ளிகளுக்கு இடைப்பட்ட நீளங்கள் சமம். மையங்கள் ஒவ்வொரு கோட்டுக்கும் ஒரே பக்கம் அமையும்."
+          },
+          "supplement": true
         }
       ],
       "application": {
@@ -554,7 +617,7 @@
         "en": "Use interior division points for Ceva and directed ratios for Menelaus. The three points are collinear. Ceva tests concurrence of the three lines from the vertices.",
         "ta": "சீவா தேற்றத்தில் பக்கங்களின் உட்பிரிவுப் புள்ளிகளை எடுக்கவும். மெனலாஸ் தேற்றத்தில் திசையுள்ள விகிதங்களைப் பயன்படுத்துக. மூன்று புள்ளிகளும் ஒருகோட்டில் அமையும். சீவா தேற்றம் உச்சிகளிலிருந்து செல்லும் கோடுகள் ஒருபுள்ளியில் சந்திப்பதைச் சோதிக்கிறது."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 6,

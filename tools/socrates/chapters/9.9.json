@@ -1,0 +1,139 @@
+{
+  "evidence": {
+    "probability-1-r1": {
+      "pages": {
+        "en": [
+          301,
+          305
+        ],
+        "ta": [
+          317,
+          322
+        ]
+      },
+      "basis": "text",
+      "argument": "Nonnegativity applies to the event and its complement. Their probabilities sum to one."
+    },
+    "probability-2-r1": {
+      "pages": {
+        "en": [
+          299,
+          300
+        ],
+        "ta": [
+          316,
+          317
+        ]
+      },
+      "basis": "application",
+      "argument": "Each ordered pair of two possible flashes gives one of four listed outcomes. Counting outcomes alone does not show equal probability."
+    },
+    "probability-3-r1": {
+      "pages": {
+        "en": [
+          301
+        ],
+        "ta": [
+          317,
+          318
+        ]
+      },
+      "basis": "text",
+      "argument": "In a nonempty finite uniform space each singleton has mass 1/n(S). Summing over the event gives the ratio."
+    },
+    "probability-4-r1": {
+      "pages": {
+        "en": [
+          302,
+          303
+        ],
+        "ta": [
+          318,
+          319
+        ]
+      },
+      "basis": "text",
+      "argument": "The observed frequency is r of n>0, so lies between zero and one. Interpreting it as an estimate assumes relevant comparable trials."
+    },
+    "probability-5-r1": {
+      "pages": {
+        "en": [
+          305,
+          306
+        ],
+        "ta": [
+          322,
+          323
+        ]
+      },
+      "basis": "text",
+      "argument": "An event and its complement are disjoint and exhaustive. Additivity yields the identity including probability zero and one."
+    },
+    "probability-2-trial": {
+      "pages": {
+        "en": [
+          298,
+          299,
+          300
+        ],
+        "ta": [
+          315,
+          316,
+          317
+        ]
+      },
+      "basis": "text",
+      "argument": "With one ball of each colour and no replacement, two identical colours are impossible. Replacement changes the space."
+    },
+    "probability-5-complement": {
+      "pages": {
+        "en": [
+          305,
+          306,
+          307
+        ],
+        "ta": [
+          322,
+          323,
+          324
+        ]
+      },
+      "basis": "text",
+      "argument": "The probabilities add to one yet the events overlap and miss 4 and 6. Event-level conditions cannot be replaced by the sum alone."
+    }
+  },
+  "add": {
+    "probability-2": [
+      {
+        "id": "trial",
+        "type": "definition",
+        "title": {
+          "en": "One trial and its result",
+          "ta": "ஒரு முயற்சியும் அதன் விளைவும்"
+        },
+        "tex": "",
+        "text": {
+          "en": "Perform the experiment once for a trial. The observed result is an outcome. List all possible outcomes in the sample space. For two successive draws specify whether the first item is replaced before assuming the same chances.",
+          "ta": "ஒருமுறை சோதனை செய்வது ஒரு முயற்சி. கிடைக்கும் முடிவு விளைவு. சாத்தியமான எல்லா விளைவுகளையும் கூறுவெளியில் பட்டியலிடுக. இருமுறை எடுக்கும்போது ஒரே வாய்ப்பெனக் கொள்வதற்கு முன் முதலில் எடுத்ததைத் திரும்ப வைக்கிறோமா எனக் குறிப்பிடுக."
+        }
+      }
+    ],
+    "probability-5": [
+      {
+        "id": "complement",
+        "type": "definition",
+        "title": {
+          "en": "Exclusive, exhaustive and complementary",
+          "ta": "விலக்கும், நிறைவு செய்யும் மற்றும் நிரப்பு நிகழ்ச்சிகள்"
+        },
+        "tex": "A\\cap B=\\varnothing,\\qquad A\\cup B=S",
+        "text": {
+          "en": "The first test means the events cannot occur together. The second means they cover every outcome. Both are needed for complements. On a fair die, odd and below four each have probability ½ but overlap at 1 and 3.",
+          "ta": "முதல் நிபந்தனை இரண்டும் ஒரே நேரத்தில் நிகழாது என்கிறது. இரண்டாவது எல்லா விளைவுகளையும் உள்ளடக்கும். நிரப்பு நிகழ்ச்சிகளுக்கு இரண்டும் தேவை. சீரான பகடையில் ஒற்றை எண், நான்கிற்குக் குறைவான எண் ஆகியவற்றின் நிகழ்தகவு தலா ½. ஆனால் 1, 3 இரண்டிற்கும் பொது."
+        }
+      }
+    ]
+  },
+  "notes": {},
+  "numbered": {}
+}

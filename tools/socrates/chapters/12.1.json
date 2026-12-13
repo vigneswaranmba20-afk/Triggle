@@ -1,0 +1,577 @@
+{
+  "evidence": {
+    "lab-0-r1": {
+      "pages": {
+        "en": [
+          13
+        ],
+        "ta": [
+          13
+        ]
+      },
+      "basis": "text",
+      "argument": "Cofactor expansion along the first row gives the main diagonal product minus the other diagonal product."
+    },
+    "lab-0-r2": {
+      "pages": {
+        "en": [
+          10
+        ],
+        "ta": [
+          11
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared the transposition in adj(A). A signed minor C_ij goes in position ji in the adjugate of a square matrix. This includes the sign convention in the Tamil note."
+    },
+    "lab-0-matrix": {
+      "pages": {
+        "en": [
+          10,
+          25
+        ],
+        "ta": [
+          11,
+          25
+        ]
+      },
+      "basis": "application",
+      "argument": "The first subscript selects one of m rows and the second one of n columns. The array contains mn positions."
+    },
+    "lab-1-r1": {
+      "pages": {
+        "en": [
+          12,
+          13
+        ],
+        "ta": [
+          12,
+          13
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared the invertibility condition for square matrices. An inverse forces nonzero determinant by multiplicativity. Conversely divide the adjugate identity by the nonzero determinant."
+    },
+    "lab-1-r2": {
+      "pages": {
+        "en": [
+          13
+        ],
+        "ta": [
+          13
+        ]
+      },
+      "basis": "text",
+      "argument": "Multiplication by the indicated adjugate produces a diagonal matrix with both entries ad−bc. Divide only when nonzero."
+    },
+    "lab-1-adjugate": {
+      "pages": {
+        "en": [
+          11
+        ],
+        "ta": [
+          11
+        ]
+      },
+      "basis": "text",
+      "argument": "For a square matrix each diagonal entry is the cofactor expansion of the determinant. Off-diagonal expansions repeat a row or column, giving zero on both products."
+    },
+    "lab-2-r1": {
+      "pages": {
+        "en": [
+          15
+        ],
+        "ta": [
+          15
+        ]
+      },
+      "basis": "text",
+      "argument": "Multiply the proposed inverse on each side of AB. Adjacent inverse factors cancel. The two matrix units E12 and E21 show that products need not commute."
+    },
+    "lab-3-r1": {
+      "pages": {
+        "en": [
+          20,
+          21
+        ],
+        "ta": [
+          20,
+          21
+        ]
+      },
+      "basis": "text",
+      "argument": "The columns are the rotated coordinate unit vectors. Cosine is even and sine odd, so reversing the angle gives the transpose."
+    },
+    "lab-4-r1": {
+      "pages": {
+        "en": [
+          22,
+          23
+        ],
+        "ta": [
+          22,
+          23
+        ]
+      },
+      "basis": "text",
+      "argument": "Right multiplication by the inverse cancels the right key by associativity. Letter pairs must retain row orientation and the key must be invertible in the chosen arithmetic."
+    },
+    "lab-5-r1": {
+      "pages": {
+        "en": [
+          25
+        ],
+        "ta": [
+          25
+        ]
+      },
+      "basis": "text",
+      "argument": "Swapping twice, multiplying by the reciprocal, or subtracting the same multiple undoes each elementary operation. Row addition needs distinct rows."
+    },
+    "lab-6-r1": {
+      "pages": {
+        "en": [
+          29,
+          30
+        ],
+        "ta": [
+          31,
+          32
+        ]
+      },
+      "basis": "text",
+      "argument": "In row echelon form the leading nonzero columns strictly increase. The pivot rows are independent and the zero rows add no dimension."
+    },
+    "lab-7-r1": {
+      "pages": {
+        "en": [
+          39,
+          46
+        ],
+        "ta": [
+          42,
+          50
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared the equality of the two ranks as a criterion for consistency. Adding a column preserves rank exactly when that column is in the column span. Unique versus infinite solutions requires the nullity argument as well."
+    },
+    "lab-7-r2": {
+      "pages": {
+        "en": [
+          41,
+          42
+        ],
+        "ta": [
+          44,
+          45
+        ]
+      },
+      "basis": "text",
+      "argument": "Substitute B as a linear combination of the columns in the replaced determinant. All terms with repeated columns vanish, leaving xᵢ times the nonzero determinant."
+    },
+    "lab-7-homogeneous-system": {
+      "pages": {
+        "en": [
+          51,
+          52
+        ],
+        "ta": [
+          56,
+          57
+        ]
+      },
+      "basis": "text",
+      "argument": "Rank plus nullity equals the number of columns. A nonzero homogeneous solution exists exactly when the nullity is positive."
+    },
+    "lab-8-r1": {
+      "pages": {
+        "en": [
+          50
+        ],
+        "ta": [
+          55
+        ]
+      },
+      "basis": "text",
+      "argument": "Exercise 1.6 Q3, distinct from the worked example on the same page. Subtract the first row from the third. The leading two by two determinant is −15. At λ=5 subtracting produces a contradiction unless μ=9."
+    },
+    "lab-9-r1": {
+      "pages": {
+        "en": [
+          10,
+          13
+        ],
+        "ta": [
+          11,
+          13
+        ]
+      },
+      "basis": "text",
+      "argument": "For a square matrix the cofactor expansion gives A adj(A)=det(A)I in both product orders. Division requires nonzero determinant."
+    },
+    "g12-ch1-determinant-area-r1": {
+      "pages": {
+        "en": [
+          13
+        ],
+        "ta": [
+          13
+        ]
+      },
+      "basis": "application",
+      "argument": "Original area application of the two by two determinant. A base of magnitude "
+    },
+    "g12-ch1-determinant-area-r2": {
+      "pages": {
+        "en": [
+          13
+        ],
+        "ta": [
+          13
+        ]
+      },
+      "basis": "application",
+      "argument": "Original area application of the two by two determinant. A base of magnitude "
+    },
+    "lab-1-unique": {
+      "pages": {
+        "en": [
+          12
+        ],
+        "ta": [
+          12
+        ]
+      },
+      "basis": "text",
+      "argument": "Insert AC=I on the right of B and use associativity and BA=I."
+    },
+    "lab-1-laws": {
+      "pages": {
+        "en": [
+          14,
+          15
+        ],
+        "ta": [
+          14,
+          15
+        ]
+      },
+      "basis": "text",
+      "argument": "Multiply by the proposed inverses. Taking determinants of the product gives the reciprocal."
+    },
+    "lab-2-cancel": {
+      "pages": {
+        "en": [
+          14,
+          15
+        ],
+        "ta": [
+          14,
+          15
+        ]
+      },
+      "basis": "text",
+      "argument": "Left multiply the first equation and right multiply the second by the inverse. Zero times distinct inputs coincides."
+    },
+    "lab-1-adj-properties": {
+      "pages": {
+        "en": [
+          16,
+          17,
+          18
+        ],
+        "ta": [
+          16,
+          17,
+          18
+        ]
+      },
+      "basis": "text",
+      "argument": "Substitute J=D times the inverse and take determinants. Apply again to J. With n=2 and A=2I the determinant of J is four, not sixteen."
+    },
+    "lab-3-orthogonal": {
+      "pages": {
+        "en": [
+          20,
+          21
+        ],
+        "ta": [
+          20,
+          21
+        ]
+      },
+      "basis": "text",
+      "argument": "The transpose is the two-sided inverse. Apply it inside the squared norm of Ax."
+    },
+    "lab-5-equivalent": {
+      "pages": {
+        "en": [
+          25
+        ],
+        "ta": [
+          25,
+          26
+        ]
+      },
+      "basis": "text",
+      "argument": "Each transformation has an inverse. Swapping coefficient columns without renaming variables generally changes the solution vector."
+    },
+    "lab-6-echelon": {
+      "pages": {
+        "en": [
+          25,
+          26
+        ],
+        "ta": [
+          26,
+          27
+        ]
+      },
+      "basis": "text",
+      "argument": "The displayed pivot columns are one and three. The last row has no pivot."
+    },
+    "lab-6-minor": {
+      "pages": {
+        "en": [
+          27,
+          28
+        ],
+        "ta": [
+          29
+        ]
+      },
+      "basis": "text",
+      "argument": "A nonsingular minor selects independent rows and columns. The echelon pivots count the maximum possible number."
+    },
+    "lab-5-elementary": {
+      "pages": {
+        "en": [
+          30,
+          31
+        ],
+        "ta": [
+          32,
+          33
+        ]
+      },
+      "basis": "text",
+      "argument": "Multiplying by each transformed identity row forms the matching linear combination."
+    },
+    "lab-5-reduce": {
+      "pages": {
+        "en": [
+          32,
+          34
+        ],
+        "ta": [
+          34,
+          36
+        ]
+      },
+      "basis": "text",
+      "argument": "The product of the elementary matrices sends A to I and sends I to that product."
+    },
+    "lab-7-consistent": {
+      "pages": {
+        "en": [
+          39,
+          44
+        ],
+        "ta": [
+          42,
+          47
+        ]
+      },
+      "basis": "text",
+      "argument": "Reversible row operations preserve solutions. A zero coefficient row with nonzero last entry is impossible."
+    }
+  },
+  "add": {
+    "lab-1": [
+      {
+        "id": "unique",
+        "type": "theorem",
+        "title": {
+          "en": "Uniqueness of the inverse",
+          "ta": "நேர்மாறின் தனித்தன்மை"
+        },
+        "tex": "B=B(AC)=(BA)C=C",
+        "text": {
+          "en": "If B and C both undo the same square matrix A on both sides, they coincide.",
+          "ta": "சதுர அணி A இன் இருபுற நேர்மாறுகளாக B, C இருந்தால் அவை சமம்."
+        }
+      },
+      {
+        "id": "laws",
+        "type": "theorem",
+        "title": {
+          "en": "Inverse laws",
+          "ta": "நேர்மாறு அணிகளின் பண்புகள்"
+        },
+        "tex": "\\begin{aligned}\\det(A^{-1})&=\\dfrac{1}{\\det A}\\\\(A^T)^{-1}&=(A^{-1})^T\\\\(kA)^{-1}&=k^{-1}A^{-1}\\\\(A^{-1})^{-1}&=A\\end{aligned}",
+        "text": {
+          "en": "Use an invertible square matrix A and a nonzero scalar k. For a singular matrix the inverse is undefined.",
+          "ta": "நேர்மாறு உள்ள சதுர அணி A மற்றும் பூச்சியமற்ற திசையிலி k ஆகியவற்றுக்கு இவை பொருந்தும். வழு அணிக்கு நேர்மாறு இல்லை."
+        }
+      },
+      {
+        "id": "adj-properties",
+        "type": "theorem",
+        "title": {
+          "en": "Powers and products of adjugates",
+          "ta": "சேர்ப்பு அணியின் அடுக்குகளும் பெருக்கலும்"
+        },
+        "tex": "\\begin{aligned}D&=\\det A,\\quad J=\\operatorname{adj} A\\\\J^{-1}&=\\operatorname{adj}(A^{-1})=\\dfrac{A}{D}\\\\\\det J&=D^{n-1}\\\\\\operatorname{adj}J&=D^{n-2}A\\\\\\det(\\operatorname{adj}J)&=D^{(n-1)^2}\\\\\\operatorname{adj}(kA)&=k^{n-1}J\\\\\\operatorname{adj}(A^T)&=J^T\\\\\\operatorname{adj}(AB)&=(\\operatorname{adj} B)J\\end{aligned}",
+        "text": {
+          "en": "Take invertible A and B of order n and nonzero k. Recovering the determinant magnitude by a square root of det J is the order-three case. Its sign needs separate information.",
+          "ta": "ஒரே வரிசை n உடைய நேர்மாறு உள்ள A, B அணிகளையும் பூச்சியமற்ற k ஐயும் எடுக்கவும். மூன்றாம் வரிசையில்தான் J இன் அணிக்கோவையின் வர்க்கமூலம் D இன் தனிமதிப்பைத் தரும். குறியைத் தனியே அறிய வேண்டும்."
+        }
+      }
+    ],
+    "lab-2": [
+      {
+        "id": "cancel",
+        "type": "theorem",
+        "title": {
+          "en": "Left and right cancellation",
+          "ta": "இடது மற்றும் வலது நீக்கல் விதிகள்"
+        },
+        "tex": "\\begin{aligned}AB=AC&\\Rightarrow B=C\\\\BA=CA&\\Rightarrow B=C\\end{aligned}",
+        "text": {
+          "en": "For square matrices of the same order cancel an invertible A on its own side. The zero matrix would erase every difference.",
+          "ta": "ஒரே வரிசையுள்ள சதுர அணிகளில் A க்கு நேர்மாறு இருந்தால் அது உள்ள பக்கத்திலேயே நீக்குக. பூச்சிய அணியால் பெருக்கினால் வேறுபாடு மறைந்துவிடும்."
+        }
+      }
+    ],
+    "lab-3": [
+      {
+        "id": "orthogonal",
+        "type": "definition",
+        "title": {
+          "en": "Orthogonal matrix",
+          "ta": "செங்குத்து அணி"
+        },
+        "tex": "AA^T=A^TA=I\\iff A^{-1}=A^T",
+        "text": {
+          "en": "For real square matrices this preserves lengths. A rotation of the axes uses the inverse rotation on the coordinates.",
+          "ta": "மெய்யெண் சதுர அணிக்கு இப்பண்பு நீளங்களைப் பாதுகாக்கும். அச்சுகளைச் சுழற்றும்போது ஆயங்களுக்கு எதிர்த்திசைச் சுழற்சியைப் பயன்படுத்துக."
+        }
+      }
+    ],
+    "lab-5": [
+      {
+        "id": "equivalent",
+        "type": "definition",
+        "title": {
+          "en": "Equivalent matrices",
+          "ta": "சமான அணிகள்"
+        },
+        "tex": "A\\sim B",
+        "text": {
+          "en": "One matrix can be obtained from the other of the same order by elementary row or column operations. For a linear system operate on whole augmented rows to retain the same unknowns.",
+          "ta": "ஒரே வரிசையுள்ள இரு அணிகளில் ஒன்றிலிருந்து மற்றொன்றைத் தொடக்கநிலை நிரை அல்லது நிரல் செயலிகளால் பெறலாம். சமன்பாடுகளில் மாறிகள் மாறாதிருக்க விரிவுபடுத்திய அணியின் முழு நிரையிலும் செயல்படுக."
+        }
+      },
+      {
+        "id": "elementary",
+        "type": "definition",
+        "title": {
+          "en": "Elementary matrix",
+          "ta": "தொடக்கநிலை அணி"
+        },
+        "tex": "E=R(I),\\qquad EA=R(A)",
+        "text": {
+          "en": "Apply one elementary row operation R to the identity of matching row count. Left multiplication now performs the same operation.",
+          "ta": "நிரை எண்ணிக்கைக்கேற்ற சமனி அணியில் ஒரே ஒரு தொடக்கநிலை நிரைச் செயலி R ஐச் செய்க. கிடைத்த அணியால் இடப்புறம் பெருக்கினால் அதே செயல் நடைபெறும்."
+        }
+      },
+      {
+        "id": "reduce",
+        "type": "theorem",
+        "title": {
+          "en": "Recover the inverse by reduction",
+          "ta": "நிரைச் சுருக்கத்தால் நேர்மாறு"
+        },
+        "tex": "[A\\mid I]\\longrightarrow[I\\mid A^{-1}]",
+        "text": {
+          "en": "Reduce both halves by the same row operations. The left half reaches identity exactly when A is square and invertible.",
+          "ta": "இரு பகுதிகளிலும் ஒரே நிரைச் செயலிகளைச் செய்க. A நேர்மாறு கொண்ட சதுர அணியாக இருந்தால் மட்டுமே இடப்பகுதி சமனி அணியாகும்."
+        }
+      }
+    ],
+    "lab-6": [
+      {
+        "id": "echelon",
+        "type": "definition",
+        "title": {
+          "en": "Row-echelon form",
+          "ta": "நிரை ஏறுபடி வடிவம்"
+        },
+        "tex": "\\begin{pmatrix}2&1&0\\\\0&0&3\\\\0&0&0\\end{pmatrix}",
+        "text": {
+          "en": "Zero rows come last. Successive leading nonzero entries move right, with zeros below each. They need not equal one.",
+          "ta": "பூச்சிய நிரைகள் அடியில் அமையும். அடுத்தடுத்த நிரைகளின் முதல் பூச்சியமற்ற உறுப்புகள் வலப்புறம் நகரும். அவற்றுக்குக் கீழே பூச்சியங்களே இருக்கும். அவை ஒன்று ஆக வேண்டியதில்லை."
+        }
+      },
+      {
+        "id": "minor",
+        "type": "definition",
+        "title": {
+          "en": "Rank by minors",
+          "ta": "சிற்றணிக்கோவைகளால் தரம்"
+        },
+        "tex": "0\\le\\rho(A)\\le\\min(m,n)",
+        "text": {
+          "en": "Rank is the largest order of a nonzero minor in an m by n matrix. The zero matrix has rank zero.",
+          "ta": "m நிரைகளும் n நிரல்களும் உள்ள அணியில் பூச்சியமற்ற சிற்றணிக்கோவைகளின் உச்ச வரிசையே தரம். பூச்சிய அணியின் தரம் பூச்சியம்."
+        }
+      }
+    ],
+    "lab-7": [
+      {
+        "id": "consistent",
+        "type": "definition",
+        "title": {
+          "en": "Consistency and solution methods",
+          "ta": "ஒருங்கமைவும் தீர்வு முறைகளும்"
+        },
+        "tex": "AX=B,\\quad\\det A\\ne0\\Rightarrow X=A^{-1}B",
+        "text": {
+          "en": "Consistency means at least one solution. For an invertible square system use the inverse. In elimination reduce the augmented rows and substitute backwards, checking for contradictions and free variables.",
+          "ta": "குறைந்தது ஒரு தீர்வு இருந்தால் ஒருங்கமைவு உண்டு. நேர்மாறு உள்ள சதுர அணிக்கு நேர்மாறு முறையைப் பயன்படுத்துக. நீக்கல் முறையில் விரிவுபடுத்திய அணியைச் சுருக்கி முரண்பாடு, கட்டற்ற மாறிகள் ஆகியவற்றை ஆராய்ந்து பின்னோக்கிப் பிரதியிடுக."
+        }
+      }
+    ]
+  },
+  "notes": {
+    "lab-8": {
+      "en": "Subtract the first equation of Exercise 1.6 Q3 from the third. At λ = 5 the last row is consistent only for μ = 9. Then z is free.",
+      "ta": "பயிற்சி 1.6 வினா 3 இல் மூன்றாம் சமன்பாட்டிலிருந்து முதலாம் சமன்பாட்டைக் கழிக்கவும். λ = 5 எனில் μ = 9 ஆக இருந்தால் மட்டுமே ஒருங்கமைவு உண்டு. அப்போது z எந்த மெய்யெண்ணாகவும் இருக்கலாம்."
+    }
+  },
+  "numbered": {
+    "d2": "lab-1-r1",
+    "d3": "lab-3-orthogonal",
+    "d4": "lab-5-equivalent",
+    "d5": "lab-6-echelon",
+    "d6": "lab-6-minor",
+    "d7": "lab-5-elementary",
+    "d8": "lab-7-consistent",
+    "t2": "lab-1-unique",
+    "t4": "lab-1-laws",
+    "t5": "lab-2-cancel",
+    "t6": "lab-2-cancel",
+    "t7": "lab-2-r1",
+    "t8": "lab-1-laws",
+    "t9": "lab-1-adj-properties",
+    "t10": "lab-1-adj-properties",
+    "t13": "lab-5-reduce",
+    "d1": "lab-0-r2",
+    "t1": "lab-1-adjugate",
+    "t3": "lab-1-r1",
+    "t11": "lab-6-r1",
+    "t12": "lab-6-r1",
+    "t14": "lab-7-r1"
+  }
+}

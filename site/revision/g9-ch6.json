@@ -27,8 +27,24 @@
         "en": "For an acute angle θ, O and A are the opposite and adjacent legs. H is the hypotenuse, opposite the right angle.",
         "ta": "குறுங்கோணம் θ க்கு O எதிர்ப்பக்கம், A அடுத்த பக்கம். செங்கோணத்திற்கு எதிரான கர்ணம் H."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "links",
+          "type": "rule",
+          "title": {
+            "en": "Ratio connections",
+            "ta": "விகிதத் தொடர்புகள்"
+          },
+          "tex": "\\begin{aligned}\\tan\\theta&=\\dfrac{\\sin\\theta}{\\cos\\theta}\\\\\\cot\\theta&=\\dfrac{\\cos\\theta}{\\sin\\theta}\\\\\\sec\\theta&=\\dfrac{1}{\\cos\\theta}\\\\\\operatorname{cosec}\\theta&=\\dfrac{1}{\\sin\\theta}\\end{aligned}",
+          "text": {
+            "en": "Use an acute angle inside a right triangle. For endpoint values check every denominator. Zero sine rules out cotangent and cosecant, zero cosine rules out tangent and secant.",
+            "ta": "செங்கோண முக்கோணத்தில் குறுங்கோணத்தைப் பயன்படுத்துக. முனை மதிப்புகளில் பகுதிகளைச் சோதிக்கவும். சைன் பூச்சியமெனில் cot, cosec வரையறுக்கப்படாது. கொசைன் பூச்சியமெனில் tan, sec வரையறுக்கப்படாது."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 3,
         "stem": {
@@ -74,8 +90,24 @@
         "en": "A dash marks an undefined ratio. Its denominator is zero.",
         "ta": "கோடிட்ட இடத்தில் பகுதி பூச்சியம் என்பதால் விகிதம் வரையறுக்கப்படவில்லை."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "derive",
+          "type": "rule",
+          "title": {
+            "en": "Building the exact table",
+            "ta": "துல்லிய அட்டவணையை அமைத்தல்"
+          },
+          "tex": "1:1:\\sqrt2,\\qquad1:\\sqrt3:2",
+          "text": {
+            "en": "Read sides opposite increasing angles. Bisect a square along a diagonal for the 45° case. Drop an altitude in an equilateral triangle for 30° and 60°.",
+            "ta": "ஏறுவரிசைக் கோணங்களின் எதிர்ப்பக்கங்களைப் படிக்கவும். 45° க்குச் சதுரத்தை மூலைவிட்டத்தால் பிரிக்கவும். 30°, 60° க்குச் சமபக்க முக்கோணத்தில் குத்துக்கோடு வரைக."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 6,
         "trap": 12,
@@ -124,7 +156,7 @@
         "\\sec(90^\\circ-\\theta)=\\operatorname{cosec}\\theta"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 53,
@@ -170,8 +202,24 @@
         "1^\\circ=60',\\quad 1'=60''"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "adjustment",
+          "type": "rule",
+          "title": {
+            "en": "Mean difference and reverse lookup",
+            "ta": "பொது வித்தியாசமும் எதிர் அட்டவணை வாசிப்பும்"
+          },
+          "tex": "38^\\circ17'=38^\\circ12'+5'",
+          "text": {
+            "en": "Start at a six-minute column. Add the remaining minutes’ correction for sine and tangent, subtract for cosine. In a four-place table one correction unit is 0.0001. For reverse lookup match the nearest base entry in the right direction and recover the extra minutes.",
+            "ta": "ஆறு நிமிட இடைவெளியுள்ள நெடுவரிசையில் தொடங்குக. மீதி நிமிடங்களுக்கான திருத்தத்தை சைன், டான்ஜெண்டுக்கு கூட்டவும். கொசைனுக்குக் கழிக்கவும். நான்கு தசம இடங்களுக்கு ஓரலகு 0.0001. எதிர் வாசிப்பில் உரிய திசையில் அருகிலுள்ள அடிமதிப்பைக் கொண்டு கூடுதல் நிமிடங்களைக் காண்க."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 150,
         "stem": {

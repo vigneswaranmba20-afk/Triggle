@@ -25,7 +25,7 @@
         "\\operatorname{proj}_{\\mathbf v}\\mathbf u=\\dfrac{\\mathbf u\\cdot\\mathbf v}{\\mathbf v\\cdot\\mathbf v}\\,\\mathbf v,\\quad\\mathbf v\\ne\\mathbf 0"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -40,6 +40,34 @@
             "en": "Subtract the starting position from the ending position. A nonzero vector has magnitude and direction. The zero vector has no unique direction.",
             "ta": "இறுதி நிலை வெக்டரிலிருந்து தொடக்க நிலை வெக்டரைக் கழிக்கவும். பூச்சியமற்ற வெக்டருக்கு எண்மதிப்பும் திசையும் உண்டு. பூச்சிய வெக்டருக்குத் தனித்த திசை இல்லை."
           }
+        },
+        {
+          "id": "components",
+          "type": "definition",
+          "title": {
+            "en": "Products in components",
+            "ta": "ஆயக்கூறுகளால் பெருக்கல்கள்"
+          },
+          "tex": "\\begin{aligned}a\\cdot b&=\\sum_{j=1}^3 a_j b_j\\\\a\\times b&=(a_2b_3-a_3b_2,\\\\&\\quad a_3b_1-a_1b_3,a_1b_2-a_2b_1)\\end{aligned}",
+          "text": {
+            "en": "Use a right-handed orthonormal frame. For nonzero vectors a zero dot product tests perpendicularity and a zero cross product tests parallel directions.",
+            "ta": "வலக்கை முறை செங்குத்து அலகு அச்சுகளைப் பயன்படுத்துக. பூச்சியமற்ற வெக்டர்களுக்குப் புள்ளிப் பெருக்கல் பூச்சியமெனில் செங்குத்து. குறுக்குப் பெருக்கல் பூச்சியமெனில் இணை."
+          },
+          "supplement": true
+        },
+        {
+          "id": "work",
+          "type": "definition",
+          "title": {
+            "en": "Work",
+            "ta": "வேலை"
+          },
+          "tex": "W=F\\cdot d",
+          "text": {
+            "en": "For constant force F use displacement d. Opposing motion gives negative work and perpendicular force gives zero.",
+            "ta": "மாறாத விசை F க்கு இடப்பெயர்ச்சி d ஐப் பயன்படுத்துக. எதிர்த்திசை விசையின் வேலை குறை. செங்குத்து விசையின் வேலை பூச்சியம்."
+          },
+          "supplement": true
         }
       ],
       "entries": [
@@ -67,7 +95,7 @@
         "\\mathbf a\\times(\\mathbf b\\times\\mathbf c)=\\mathbf b(\\mathbf a\\cdot\\mathbf c)-\\mathbf c(\\mathbf a\\cdot\\mathbf b)"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -95,6 +123,76 @@
             "en": "In three dimensions this gives the square of the parallelogram area, even for parallel sides.",
             "ta": "முப்பரிமாணத்தில் இது இணைகரத்தின் பரப்பளவின் வர்க்கம். இணை வெக்டர்களுக்கு மதிப்பு பூச்சியம்."
           }
+        },
+        {
+          "id": "torque",
+          "type": "definition",
+          "title": {
+            "en": "Moment of force",
+            "ta": "விசையின் திருப்புத்திறன்"
+          },
+          "tex": "\\tau=r\\times F",
+          "text": {
+            "en": "Measure r from the pivot to the point of application. A line of action through the pivot gives zero moment.",
+            "ta": "சுழல் புள்ளியிலிருந்து விசை செயல்படும் புள்ளி வரை r ஐ எடுக்கவும். விசைக்கோடு சுழல் புள்ளி வழியே சென்றால் திருப்புத்திறன் பூச்சியம்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "triple",
+          "type": "theorem",
+          "title": {
+            "en": "Signed volume and coplanarity",
+            "ta": "குறியுடன் கனஅளவும் ஒருதள அமைவும்"
+          },
+          "tex": "[a,b,c]=\\det\\!\\begin{pmatrix}a^T\\\\b^T\\\\c^T\\end{pmatrix}=[b,c,a]",
+          "text": {
+            "en": "The scalar triple product is linear in each vector. Swapping two rows reverses sign. It vanishes exactly for dependent vectors, including zero or parallel inputs. Then the three vectors lie in a plane.",
+            "ta": "திசையிலி முப்பெருக்கல் ஒவ்வொரு வெக்டரிலும் நேரியல். இரு நிரைகளை மாற்றினால் குறி மாறும். சார்புடைய வெக்டர்களுக்கு மட்டுமே மதிப்பு பூச்சியம். பூச்சிய வெக்டர் அல்லது இணை வெக்டர்களும் இதில் அடங்கும். அப்போது மூன்றும் ஒரே தளத்தில் அமையும்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "transform",
+          "type": "theorem",
+          "title": {
+            "en": "Transforming a triple",
+            "ta": "முப்பெருக்கல் மாற்றம்"
+          },
+          "tex": "[p,q,r]=\\det(M)[a,b,c]",
+          "text": {
+            "en": "If the rows of M give the coefficients expressing p,q,r in terms of a,b,c, the determinant scales signed volume.",
+            "ta": "a,b,c மூலம் p,q,r ஐ எழுதும் கெழுக்கள் M இன் நிரைகளாக இருந்தால் அதன் அணிக்கோவை குறியுடனான கனஅளவை அளவு மாற்றும்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "nested",
+          "type": "theorem",
+          "title": {
+            "en": "Grouping vector products",
+            "ta": "வெக்டர் பெருக்கல்களின் தொகுப்பு"
+          },
+          "tex": "a\\times(b\\times c)\\not\\equiv(a\\times b)\\times c",
+          "text": {
+            "en": "Each slot is linear with grouping fixed. For a = b = i and c = j, the left side is −j and the right is zero.",
+            "ta": "அடைப்புக்குறியை மாற்றாமல் ஒவ்வோர் இடத்திலும் நேரியல் பண்பு உண்டு. a = b = i, c = j எனில் இடப்பக்கம் −j, வலப்பக்கம் பூச்சியம்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "four",
+          "type": "theorem",
+          "title": {
+            "en": "Four-vector identity",
+            "ta": "நான்கு வெக்டர்களின் முற்றொருமை"
+          },
+          "tex": "\\begin{aligned}(a\\times b)\\cdot(c\\times d)&=(a\\cdot c)(b\\cdot d)\\\\&\\quad-(a\\cdot d)(b\\cdot c)\\\\(a\\times b)\\times(c\\times d)&=[a,b,d]c-[a,b,c]d\\end{aligned}",
+          "text": {
+            "en": "Put c = a and d = b in the first identity for squared area. The second gives a vector instead of an area squared.",
+            "ta": "முதல் முற்றொருமையில் c = a, d = b எனில் பரப்பின் வர்க்கம் கிடைக்கும். இரண்டாவதில் வெக்டர் கிடைக்கும்."
+          },
+          "supplement": true
         }
       ],
       "entries": [
@@ -129,8 +227,94 @@
         "en": "Direction and normal vectors must be nonzero. For nonparallel lines use the scalar triple product. For parallel lines use the cross product distance. Intercepts in denominators must be nonzero.",
         "ta": "திசை மற்றும் செங்குத்து வெக்டர்கள் பூச்சியமற்றவை. இணையற்ற கோடுகளுக்கு ஸ்கேலர் முப்பெருக்கலையும் இணைகோடுகளுக்கு வெக்டர் பெருக்கல் தொலைவையும் பயன்படுத்துக. பகுதியிலுள்ள வெட்டுத்துண்டுகள் பூச்சியமற்றவை."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "lines",
+          "type": "rule",
+          "title": {
+            "en": "Parametric line and angle",
+            "ta": "துணையலகுக் கோடும் கோணமும்"
+          },
+          "tex": "\\begin{aligned}(x,y,z)&=(u+lt,v+mt,w+nt)\\\\\\cos\\theta&=\\frac{\\lvert b\\cdot d\\rvert}{\\lVert b\\rVert\\lVert d\\rVert}\\end{aligned}",
+          "text": {
+            "en": "Use a nonzero direction b = (l,m,n), for example the difference of two distinct points. Zero components fix coordinates. Use nonzero d for the second direction to find the smaller angle.",
+            "ta": "பூச்சியமற்ற திசை b = (l,m,n) ஐ இரு வெவ்வேறு புள்ளிகளின் வித்தியாசமாகப் பெறலாம். பூச்சியக் கூறுக்குரிய ஆயம் மாறாது. சிறிய கோணத்திற்கு மறுதிசை d உம் பூச்சியமற்றதாக வேண்டும்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "skew",
+          "type": "definition",
+          "title": {
+            "en": "Coplanar and skew lines",
+            "ta": "ஒரு தளம் அமையும் மற்றும் அமையாக் கோடுகள்"
+          },
+          "tex": "[c-a,b,d]=0",
+          "text": {
+            "en": "For lines through a,c with nonzero directions b,d this tests coplanarity. Parallel lines pass automatically. Nonparallel lines passing it intersect. A nonzero result means skew lines.",
+            "ta": "a,c வழியே b,d பூச்சியமற்ற திசைகளில் செல்லும் கோடுகளுக்கு இது ஒருதளச் சோதனை. இணைக்கோடுகள் இதை நிறைவு செய்யும். இணையாக இல்லாமல் இதை நிறைவு செய்தால் வெட்டும். மதிப்பு பூச்சியமில்லையெனில் ஒரு தளம் அமையாக் கோடுகள்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "plane",
+          "type": "definition",
+          "title": {
+            "en": "Plane and normal",
+            "ta": "தளமும் செங்குத்து வெக்டரும்"
+          },
+          "tex": "n\\cdot r=d\\iff Ax+By+Cz=d",
+          "text": {
+            "en": "A nonzero normal n = (A,B,C) is perpendicular to all directions in the plane. With a unit normal pointing towards the plane, d is the distance from the origin.",
+            "ta": "பூச்சியமற்ற செங்குத்து வெக்டர் n = (A,B,C) தளத்தின் எல்லாத் திசைகளுக்கும் செங்குத்து. தளம் நோக்கிய அலகு வெக்டரை எடுத்தால் d ஆதியிலிருந்து தொலைவு."
+          },
+          "supplement": true
+        },
+        {
+          "id": "through",
+          "type": "theorem",
+          "title": {
+            "en": "Plane through three points",
+            "ta": "மூன்று புள்ளிகள் வழிச் செல்லும் தளம்"
+          },
+          "tex": "r=a+s(b-a)+t(c-a)",
+          "text": {
+            "en": "For noncollinear points use the cross product of the two differences as normal. A line and a point off it also supply two independent directions.",
+            "ta": "ஒரே கோட்டில் இல்லாத புள்ளிகளுக்கு இரு வித்தியாசங்களின் குறுக்குப் பெருக்கலே செங்குத்து வெக்டர். ஒரு கோடும் அதன் மீது இல்லாத புள்ளியும் இரு சார்பற்ற திசைகளைத் தரும்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "planes",
+          "type": "theorem",
+          "title": {
+            "en": "Angle and separation of planes",
+            "ta": "தளங்களின் கோணமும் இடைத்தொலைவும்"
+          },
+          "tex": "\\begin{aligned}\\cos\\theta&=\\frac{\\lvert n_1\\cdot n_2\\rvert}{\\lVert n_1\\rVert\\lVert n_2\\rVert}\\\\D&=\\frac{\\lvert d_1-d_2\\rvert}{\\lVert n\\rVert}\\end{aligned}",
+          "text": {
+            "en": "Use nonzero Cartesian coefficient triples for normals and the smaller angle. For parallel planes first scale both equations to the same normal n before subtracting constants.",
+            "ta": "பூச்சியமற்ற கார்ட்டீசியன் கெழு மும்மைகளைச் செங்குத்து வெக்டர்களாக எடுத்து சிறிய கோணத்தைக் காண்க. இணைத் தளங்களுக்கு முதலில் ஒரே செங்குத்து வெக்டர் n வருமாறு சமன்பாடுகளை மாற்றிய பின் மாறிலிகளைக் கழிக்கவும்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "meet",
+          "type": "theorem",
+          "title": {
+            "en": "Line meets a plane",
+            "ta": "கோடும் தளமும் வெட்டுதல்"
+          },
+          "tex": "t=\\dfrac{d-n\\cdot a}{n\\cdot b}",
+          "text": {
+            "en": "For r = a + tb and plane n·r = d, a nonzero denominator gives a unique point. With zero denominator the line lies in the plane if the numerator is zero and is disjoint otherwise.",
+            "ta": "r = a + tb கோட்டிற்கும் n·r = d தளத்திற்கும் பகுதி பூச்சியமில்லையெனில் ஒரே வெட்டுப்புள்ளி. பகுதி பூச்சியமானால் தொகுதியும் பூச்சியமெனில் கோடு தளத்தில் அமையும். இல்லையேல் வெட்டாது."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g12-ch6-lines-planes-and-reflection-r1",
         "g12-ch6-lines-planes-and-reflection-r2",

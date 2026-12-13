@@ -43,10 +43,21 @@ function add(grade,chapter,title,lesson,source,route,index,probability){
   const topic = {
     id, route, title:probability?.heading||s.title, section:s.sections?.join(', ')||s.section,
     source, type:rules.length?'formula':'definition', intro, rules,
-    conditions:null, verification:'review-pending', applicable:true
+    conditions:null, verification:'source-reviewed', applicable:true
   };
+  // The native real-numbers viewer uses its own stacked fraction markup.
+  if(id==='real4')topic.intro=Object.fromEntries(['en','ta'].map(lang=>
+    [lang,topic.intro[lang].replace('[[1|n]]','«\\frac{1}{n}»')]));
   enrich(topic,key,index);
+  const review=require('./chapters/'+grade+'.'+chapter+'.json');
   if(focus[id])topic.ideas=focus[id];
+  if(review.add[id]){
+    topic.ideas=[...topic.ideas||[],...review.add[id].map(item=>({...item,supplement:true}))];
+  }
+  if(review.notes[id]){
+    const combined=lang=>[topic.conditions?.[lang],review.notes[id][lang]].filter(Boolean).join(' ');
+    topic.conditions=pair(combined('en'),combined('ta'));
+  }
   for(const idea of topic.ideas||[]){
     idea.type??='definition';
     assert(idea.title.en&&idea.text.en&&/\p{Script=Tamil}/u.test(idea.text.ta),idea.id);
@@ -70,7 +81,7 @@ function add(grade,chapter,title,lesson,source,route,index,probability){
   const check=probability?.en||s.check||s.practice||s;
   const fact = chapters.find(x=>x.id===id);
   inventory.push({grade,chapter,id,title:topic.title,source,route,section:topic.section,
-    definition:'review-pending',notation:topic.rules.length?'present':'review-pending',
+    definition:'see chapter evidence',notation:topic.rules.length?'present':'review-pending',
     example:s.example||s.examples||s.application?'present':'review-pending',
     counterexample:'review-pending',reasoning:s.reason||s.why||s.reasoning||s.proof?'present':'review-pending',
     explore:id==='types'?'distinct members':grade===12&&[2,3].includes(chapter)?'dynamic '+topic.title.en:s.scene||fact?.interaction||s.workshop||'matrix lab',
@@ -79,9 +90,9 @@ function add(grade,chapter,title,lesson,source,route,index,probability){
     applicationValidation:application?'see math.mjs':grade===12?'see infinity/test_content.py':'existing bank, review pending',
     sourceSectionStatus:topic.section?'mapped, review pending':'no native section tag',
     transfer:application?'authored':s.transfers?.length?'present':grade===12&&items.some(q=>q.concept===id)?'linked':'review-pending',
-    revision:[...topic.entries,...(topic.ideas||[]).map(x=>id+'-'+x.id)],english:'present',tamil:'editorial-review-pending',
-    mathematicalValidation:'review-pending',mobile:'see REPORT.md for tested build and widths',deployment:'not-released',
-    limitations:['Microconcept and prescribed source reconciliation pending']});
+    revision:[...topic.entries,...(topic.ideas||[]).map(x=>id+'-'+x.id)],english:'source-reviewed',tamil:'source-reviewed',
+    mathematicalValidation:'see revision-audit and chapter_math.py',mobile:'see REPORT.md for tested build and widths',deployment:'see release workflow for this revision',
+    limitations:['Source review applies to the listed statements. No human sign-off.']});
 }
 read(site,'data/curriculum.js');
 for(const grade of [9,10]){
@@ -125,10 +136,20 @@ for(const [key,{grade,chapter,topics}] of catalogue){
     ...(x.ideas||[]).map((v,i)=>({id:x.id+'-'+v.id,topic:x.id,type:v.type,record:'ideas/'+i}))
   ]);
   const books=provenance(grade,chapter);
-  for(const entry of entries)Object.assign(entry,require('./comparisons.cjs')(entry.id,books));
+  const {evidence,numbered}=require('./chapters/'+grade+'.'+chapter+'.json');
+  assert.deepEqual(new Set(Object.keys(evidence)),new Set(entries.map(e=>e.id)),key);
+  for(const id of Object.values(numbered))assert(evidence[id],id);
+  for(const entry of entries){
+    Object.assign(entry,require('./comparisons.cjs')(entry.id,books));
+    const {argument,basis,pages}=evidence[entry.id];
+    const labels=Object.keys(numbered).filter(l=>numbered[l]===entry.id);
+    const locate=lang=>pages[lang].map(pdf=>({pdf,printed:pdf-books[lang].pdfStart+books[lang].printedStart}));
+    assert(argument&&['text','application'].includes(basis)&&pages.en.length&&pages.ta.length,entry.id);
+    entry.sourceReview={edition:2025,en:locate('en'),ta:locate('ta'),basis,argument,labels};
+  }
   audit.push({key,grade,chapter,books,topics:topics.length,entries,
-    status:'chapter opening checked, exhaustive item reconciliation pending',
-    verifiedEntries:0,...require('./audit.cjs')(grade,chapter,topics)});
+    status:'Bilingual source review with mathematical arguments. No editorial certification.',
+    reviewedEntries:entries.length,...require('./audit.cjs')(grade,chapter,topics)});
 }
 for(const row of audit){
   const mapped=new Set(row.sections.flatMap(s=>[...s.candidates,...s.editorialLinks]));

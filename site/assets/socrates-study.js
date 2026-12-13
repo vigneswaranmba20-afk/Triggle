@@ -116,9 +116,14 @@
         if(first&&window.katex)lead.append(formula(first));
       }
       if(topic.conditions)lead.append(prose(topic.conditions[lang]));
-      if(topic.ideas){
+      // Keep the first example and its controls together. Further results use
+      // the existing lesson markup and deep links below the worked example.
+      const further=el('div','study-lead');
+      for(const target of [lead,further]){
+        const ideas=topic.ideas?.filter(item=>!!item.supplement===(target===further));
+        if(!ideas?.length)continue;
         const nav=el('nav','study-actions');
-        for(const item of topic.ideas){
+        for(const item of ideas){
           const a=el('a','',item.title[lang]);a.href='#idea-'+item.id;
           if(grade===12){
             const deep=new URL(location.href);deep.searchParams.set('idea',item.id);a.href=deep.href;
@@ -130,8 +135,8 @@
           };
           nav.append(a,document.createTextNode(' · '));
         }
-        lead.append(nav);
-        for(const item of topic.ideas){
+        target.append(nav);
+        for(const item of ideas){
           const section=el('section');section.id='idea-'+item.id;
           section.append(el('strong','',item.title[lang]),prose(item.text[lang]));
           if(item.tex)section.append(formula(item.tex));
@@ -139,11 +144,15 @@
             const go=el('button','',t('Explore ','ஆராய்க · ')+item.title[lang]);
             go.onclick=()=>change(true,true,item.id);section.append(go);
           }
-          lead.append(section);
+          target.append(section);
         }
       }
       const link=el('a','',t('Formulas & Revision →','சூத்திரங்களும் மீள்பார்வையும் →'));
       link.href='./revision/index.html?grade='+grade+'&chapter='+chapter+'&lang='+lang+'#'+id;
+      if(further.childElementCount){
+        const next=panel.querySelector('.concept-nav-bottom');
+        if(next)next.before(further);else panel.append(further);
+      }
       application(panel,topic,lang,t);
       const bottom=panel.querySelector('.concept-nav-bottom');
       if(bottom)bottom.before(link);else panel.append(link);

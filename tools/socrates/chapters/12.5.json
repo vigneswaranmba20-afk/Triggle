@@ -1,0 +1,555 @@
+{
+  "evidence": {
+    "g12-ch5-circle-tangent-normal-r1": {
+      "pages": {
+        "en": [
+          181
+        ],
+        "ta": [
+          199
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared the constant-distance definition. The displayed equation follows by squaring the Euclidean distance to the centre with positive radius."
+    },
+    "g12-ch5-circle-tangent-normal-r2": {
+      "pages": {
+        "en": [
+          187
+        ],
+        "ta": [
+          204
+        ]
+      },
+      "basis": "text",
+      "argument": "The tangent direction is perpendicular to the nonzero radius vector from (h,k) to the point of contact, giving zero dot product."
+    },
+    "g12-ch5-circle-tangent-normal-r3": {
+      "pages": {
+        "en": [
+          188,
+          189
+        ],
+        "ta": [
+          205,
+          206
+        ]
+      },
+      "basis": "text",
+      "argument": "The line has normal (m,−1). Divide its absolute constant term by the normal length and set equal to the positive radius. Both sides are nonnegative before squaring."
+    },
+    "g12-ch5-focus-and-directrix-r1": {
+      "pages": {
+        "en": [
+          190
+        ],
+        "ta": [
+          208
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared the focus to directrix ratio. Multiply by the perpendicular distance to the line to get the stated equation. The focus must lie off the directrix."
+    },
+    "g12-ch5-focus-and-directrix-r2": {
+      "pages": {
+        "en": [
+          192
+        ],
+        "ta": [
+          210
+        ]
+      },
+      "basis": "text",
+      "argument": "Equate distance to focus (a,0) and distance to directrix x=−a, then expand and cancel to obtain the right-opening parabola."
+    },
+    "g12-ch5-ellipse-hyperbola-parameters-r1": {
+      "pages": {
+        "en": [
+          194
+        ],
+        "ta": [
+          212
+        ]
+      },
+      "basis": "text",
+      "argument": "For horizontal major axis and positive semiaxes a≥b, the focus-to-minor-vertex distance is a, so c²+b²=a²."
+    },
+    "g12-ch5-ellipse-hyperbola-parameters-r2": {
+      "pages": {
+        "en": [
+          198
+        ],
+        "ta": [
+          216
+        ]
+      },
+      "basis": "text",
+      "argument": "With foci at ±c on the horizontal axis, squaring the fixed distance difference 2a gives the transverse denominator a² and the second denominator c²−a²."
+    },
+    "g12-ch5-ellipse-hyperbola-parameters-r3": {
+      "pages": {
+        "en": [
+          210,
+          212
+        ],
+        "ta": [
+          229,
+          230
+        ]
+      },
+      "basis": "text",
+      "argument": "At (at²,2at) substitute the parametric tangent to get a repeated intersection at x=at². For finite nonzero slope m=1/t the intercept is a/m. At t=0 the tangent is vertical."
+    },
+    "g12-ch5-ellipse-hyperbola-parameters-r4": {
+      "pages": {
+        "en": [
+          210
+        ],
+        "ta": [
+          229
+        ]
+      },
+      "basis": "text",
+      "argument": "For y²=4ax, a>0, the normal at (at²,2at) has slope −t. It passes through the parametrized point and also yields y=0 at the vertex."
+    },
+    "g12-ch5-ellipse-hyperbola-parameters-r5": {
+      "pages": {
+        "en": [
+          211,
+          212
+        ],
+        "ta": [
+          229,
+          230
+        ]
+      },
+      "basis": "text",
+      "argument": "Take the gradient of the quadratic form at the specified point and dot it with the displacement. Using the conic equation produces the displayed tangent, with the sign selected for that conic."
+    },
+    "g12-ch5-ellipse-hyperbola-parameters-r6": {
+      "pages": {
+        "en": [
+          212,
+          213
+        ],
+        "ta": [
+          230,
+          231
+        ]
+      },
+      "basis": "text",
+      "argument": "Substitute the line into the ellipse and require zero discriminant. Dividing by positive factors gives the intercept condition."
+    },
+    "g12-ch5-ellipse-hyperbola-parameters-r7": {
+      "pages": {
+        "en": [
+          212,
+          213
+        ],
+        "ta": [
+          230,
+          231
+        ]
+      },
+      "basis": "text",
+      "argument": "The same substitution into the hyperbola yields the difference of squared terms. Strict inequality excludes the asymptotes which have no finite contact point."
+    },
+    "g12-ch5-ellipse-hyperbola-parameters-parametric": {
+      "pages": {
+        "en": [
+          207,
+          208
+        ],
+        "ta": [
+          225,
+          226
+        ]
+      },
+      "basis": "text",
+      "argument": "Substitution yields the parabola identity, the circular sine-cosine identity and the secant-tangent identity. For the hyperbola require nonzero cosine."
+    },
+    "g12-ch5-circle-tangent-normal-general": {
+      "pages": {
+        "en": [
+          182,
+          183,
+          184,
+          185
+        ],
+        "ta": [
+          199,
+          200,
+          202
+        ]
+      },
+      "basis": "text",
+      "argument": "Completing both squares gives S as distance squared minus radius squared."
+    },
+    "g12-ch5-circle-tangent-normal-family": {
+      "pages": {
+        "en": [
+          183
+        ],
+        "ta": [
+          200,
+          201
+        ]
+      },
+      "basis": "text",
+      "argument": "Both terms vanish at an intersection and the linear term leaves both quadratic coefficients unchanged."
+    },
+    "g12-ch5-circle-tangent-normal-diameter": {
+      "pages": {
+        "en": [
+          184
+        ],
+        "ta": [
+          201
+        ]
+      },
+      "basis": "text",
+      "argument": "The dot product vanishes. Completing squares includes the two endpoints and gives half their separation as radius."
+    },
+    "g12-ch5-circle-tangent-normal-external": {
+      "pages": {
+        "en": [
+          187,
+          189
+        ],
+        "ta": [
+          204,
+          206
+        ]
+      },
+      "basis": "text",
+      "argument": "The contact radius is perpendicular. Intersect the original circle with the circle on diameter OP."
+    },
+    "g12-ch5-focus-and-directrix-parabola": {
+      "pages": {
+        "en": [
+          192,
+          193
+        ],
+        "ta": [
+          210,
+          211
+        ]
+      },
+      "basis": "text",
+      "argument": "Equate squared focus and directrix distances. Substitute x=a to find the endpoints."
+    },
+    "g12-ch5-ellipse-hyperbola-parameters-ellipse": {
+      "pages": {
+        "en": [
+          194,
+          195,
+          196
+        ],
+        "ta": [
+          212,
+          213,
+          214
+        ]
+      },
+      "basis": "text",
+      "argument": "The two distances are a±ex. Their sum is constant. Substitute x=c to obtain the focal chord."
+    },
+    "g12-ch5-ellipse-hyperbola-parameters-hyperbola": {
+      "pages": {
+        "en": [
+          198,
+          199
+        ],
+        "ta": [
+          216,
+          217
+        ]
+      },
+      "basis": "text",
+      "argument": "Distances are the magnitudes of ex±a. On either branch the absolute difference is 2a. Leading quadratic terms give the asymptotes."
+    },
+    "g12-ch5-focus-and-directrix-sections": {
+      "pages": {
+        "en": [
+          205,
+          206,
+          207
+        ],
+        "ta": [
+          223,
+          224,
+          225
+        ]
+      },
+      "basis": "text",
+      "argument": "The quadratic part has determinant AC−B²/4. A difference of squares with zero constant can instead be two lines."
+    },
+    "g12-ch5-ellipse-hyperbola-parameters-normals": {
+      "pages": {
+        "en": [
+          210,
+          211
+        ],
+        "ta": [
+          229
+        ]
+      },
+      "basis": "text",
+      "argument": "Substitute the point into the normal. For a=1 take (0,0), (5,−2), (3,0) to obtain the three possible counts."
+    },
+    "g12-ch5-ellipse-hyperbola-parameters-direction": {
+      "pages": {
+        "en": [
+          211,
+          212
+        ],
+        "ta": [
+          229,
+          230
+        ]
+      },
+      "basis": "text",
+      "argument": "The vector consists of the coefficients of the tangent and is perpendicular to it."
+    },
+    "g12-ch5-ellipse-hyperbola-parameters-reflect": {
+      "pages": {
+        "en": [
+          218,
+          219,
+          220
+        ],
+        "ta": [
+          237,
+          238,
+          239
+        ]
+      },
+      "basis": "text",
+      "argument": "The normal bisects the appropriate angle between focal lines, so the incidence and reflection angles agree."
+    },
+    "g12-ch5-focus-and-directrix-orientation": {
+      "pages": {
+        "en": [
+          193,
+          195,
+          199
+        ],
+        "ta": [
+          211,
+          213,
+          217
+        ]
+      },
+      "basis": "text",
+      "argument": "Translation preserves distances and exchanging coordinates reflects the axes."
+    },
+    "g12-ch5-ellipse-hyperbola-parameters-contact": {
+      "pages": {
+        "en": [
+          187,
+          210,
+          211,
+          212
+        ],
+        "ta": [
+          204,
+          229,
+          230
+        ]
+      },
+      "basis": "application",
+      "argument": "Substitute the proposed points in the implicit equations. At each point the gradient is nonzero and horizontal."
+    }
+  },
+  "add": {
+    "g12-ch5-circle-tangent-normal": [
+      {
+        "id": "general",
+        "type": "formula",
+        "title": {
+          "en": "General circle and point test",
+          "ta": "வட்டத்தின் பொது வடிவமும் புள்ளிச் சோதனையும்"
+        },
+        "tex": "\\begin{aligned}S&=x^2+y^2+2gx+2fy+c\\\\O&=(-g,-f),\\quad r^2=g^2+f^2-c\\end{aligned}",
+        "text": {
+          "en": "For positive r² the sign of S at a point is negative inside, zero on and positive outside the circle S = 0. Zero r² gives a point and negative r² gives no real point.",
+          "ta": "r² மிகை எனில் S = 0 வட்டத்தின் உள்ளே S குறை, வட்டத்தின் மீது பூச்சியம், வெளியே மிகை. r² பூச்சியமெனில் ஒரு புள்ளி. குறையெனில் மெய்ப் புள்ளி இல்லை."
+        }
+      },
+      {
+        "id": "family",
+        "type": "theorem",
+        "title": {
+          "en": "Circles through a line’s intersections",
+          "ta": "நேர்க்கோட்டின் வெட்டுப்புள்ளிகள் வழிச் செல்லும் வட்டங்கள்"
+        },
+        "tex": "S+\\lambda L=0",
+        "text": {
+          "en": "Take a circle S = 0 and a line L = 0. Every common point satisfies this equation for any real λ. Check the radius before drawing.",
+          "ta": "S = 0 ஒரு வட்டம், L = 0 ஒரு நேர்க்கோடு. எந்த மெய்யெண் λ க்கும் பொது வெட்டுப்புள்ளிகள் இச்சமன்பாட்டை நிறைவு செய்யும். வரையுமுன் ஆரத்தைச் சரிபார்க்கவும்."
+        }
+      },
+      {
+        "id": "diameter",
+        "type": "theorem",
+        "title": {
+          "en": "Circle on a diameter",
+          "ta": "விட்ட முனைகளிலிருந்து வட்டம்"
+        },
+        "tex": "(x-u)(x-v)+(y-h)(y-k)=0",
+        "text": {
+          "en": "Take distinct endpoints (u,h) and (v,k). Every other point on this circle sees the diameter at a right angle.",
+          "ta": "வெவ்வேறு முனைகள் (u,h), (v,k) என்க. வட்டத்தின் பிற புள்ளிகளில் விட்டம் தாங்கும் கோணம் செங்கோணம்."
+        }
+      },
+      {
+        "id": "external",
+        "type": "theorem",
+        "title": {
+          "en": "Tangents from a point",
+          "ta": "புள்ளியிலிருந்து தொடுகோடுகள்"
+        },
+        "tex": "PT=\\sqrt{OP^2-r^2}",
+        "text": {
+          "en": "From outside there are two tangents of equal length to their contacts, even when one is vertical. On the circle there is one tangent and inside there are none. The normal passes through the centre O.",
+          "ta": "வெளிப்புள்ளியிலிருந்து இரு தொடுகோடுகள் உண்டு. தொடுபுள்ளிகள் வரையுள்ள நீளங்கள் சமம். ஒன்று செங்குத்தாகவும் இருக்கலாம். வட்டத்தின் மீது ஒன்று, உள்ளே எதுவுமில்லை. செங்கோடு மையம் O வழியே செல்லும்."
+        }
+      }
+    ],
+    "g12-ch5-focus-and-directrix": [
+      {
+        "id": "parabola",
+        "type": "definition",
+        "title": {
+          "en": "Axis and latus rectum",
+          "ta": "அச்சும் செவ்வகலமும்"
+        },
+        "tex": "y^2=4ax,\\quad F=(a,0),\\quad x=-a",
+        "text": {
+          "en": "For a positive, the vertex is the origin and the axis is the x-axis. The focal chord perpendicular to this axis has endpoints (a, ±2a) and length 4a. The displayed line is the directrix.",
+          "ta": "a மிகை எனில் முனை ஆதிப்புள்ளி. அச்சு x அச்சு. அதற்குச் செங்குத்தான குவி நாணின் முனைகள் (a, ±2a), நீளம் 4a. காட்டிய கோடு இயக்குவரை."
+        }
+      },
+      {
+        "id": "sections",
+        "type": "rule",
+        "title": {
+          "en": "Classifying a conic",
+          "ta": "கூம்பு வளைவை வகைப்படுத்துதல்"
+        },
+        "tex": "Ax^2+Bxy+Cy^2+Dx+Ey+F=0",
+        "text": {
+          "en": "For a real nondegenerate conic, B²−4AC negative, zero or positive gives an ellipse (including a circle), parabola or hyperbola respectively. A cut through the cone’s vertex can give a point or lines.",
+          "ta": "மெய்யான சிதையாத கூம்பு வளைவில் B²−4AC குறை, பூச்சியம், மிகை எனில் முறையே நீள்வட்டம் (வட்டமும் உட்படும்), பரவளையம், அதிபரவளையம் கிடைக்கும். உச்சி வழியே வெட்டினால் புள்ளி அல்லது கோடுகள் கிடைக்கலாம்."
+        }
+      },
+      {
+        "id": "orientation",
+        "type": "rule",
+        "title": {
+          "en": "Moving the vertex or centre",
+          "ta": "முனை அல்லது மையத்தை மாற்றுதல்"
+        },
+        "tex": "X=x-h,\\quad Y=y-k,\\quad Y^2=\\pm4aX",
+        "text": {
+          "en": "Use local coordinates about (h,k). The positive sign opens right and the negative left for positive a. Swap X and Y for up and down, or for a vertical major or transverse axis in the other conics.",
+          "ta": "(h,k) ஐ ஆதியாக எடுக்கவும். a மிகையெனில் கூட்டல் குறி வலப்புறமும் கழித்தல் குறி இடப்புறமும் திறக்கும். மேல், கீழ்த் திசைகளுக்கும் பிற வளைவுகளின் செங்குத்து நெட்டச்சு அல்லது குறுக்கச்சுக்கும் X,Y ஐ மாற்றுக."
+        }
+      }
+    ],
+    "g12-ch5-ellipse-hyperbola-parameters": [
+      {
+        "id": "ellipse",
+        "type": "definition",
+        "title": {
+          "en": "Ellipse and focal sum",
+          "ta": "நீள்வட்டமும் குவியத் தொலைவுகளின் கூடுதலும்"
+        },
+        "tex": "e=\\dfrac{c}{a},\\quad PF_1+PF_2=2a",
+        "text": {
+          "en": "For a > b > 0 the major and minor axes have lengths 2a and 2b. Foci are (±c,0), directrices x = «\\pm\\dfrac{a}{e}». Each latus rectum has length «\\dfrac{2b^2}{a}».",
+          "ta": "a > b > 0 எனில் நெட்டச்சு, குற்றச்சு நீளங்கள் 2a, 2b. குவியங்கள் (±c,0), இயக்குவரைகள் x = «\\pm\\dfrac{a}{e}». ஒவ்வொரு செங்குத்துக் குவி நாணின் நீளம் «\\dfrac{2b^2}{a}»."
+        }
+      },
+      {
+        "id": "hyperbola",
+        "type": "definition",
+        "title": {
+          "en": "Hyperbola and focal difference",
+          "ta": "அதிபரவளையமும் குவியத் தொலைவுகளின் வேறுபாடும்"
+        },
+        "tex": "e=\\dfrac{c}{a}>1,\\quad \\lvert PF_1-PF_2\\rvert=2a",
+        "text": {
+          "en": "For positive a,b the transverse and conjugate axes have lengths 2a, 2b. Foci are (±c,0), directrices x = «\\pm\\dfrac{a}{e}». Asymptotes are y = «\\pm\\dfrac{bx}{a}».",
+          "ta": "a,b மிகை எனில் குறுக்கச்சு, இணை அச்சு நீளங்கள் 2a, 2b. குவியங்கள் (±c,0), இயக்குவரைகள் x = «\\pm\\dfrac{a}{e}». அணுகுகோடுகள் y = «\\pm\\dfrac{bx}{a}»."
+        }
+      },
+      {
+        "id": "normals",
+        "type": "theorem",
+        "title": {
+          "en": "How many parabola normals?",
+          "ta": "பரவளையத்திற்கு எத்தனை செங்கோடுகள்?"
+        },
+        "tex": "at^3+(2a-u)t-v=0",
+        "text": {
+          "en": "For (u,v) and a positive, count distinct real roots. There may be one, two or three normals. A repeated root gives only one line.",
+          "ta": "a மிகை எனில் (u,v) வழிச் செல்லும் செங்கோடுகளுக்கு வெவ்வேறு மெய் மூலங்களை எண்ணுக. ஒன்று, இரண்டு அல்லது மூன்று கிடைக்கலாம். மீளும் மூலம் ஒரே கோட்டையே தரும்."
+        }
+      },
+      {
+        "id": "direction",
+        "type": "formula",
+        "title": {
+          "en": "Normals without dividing by slope",
+          "ta": "சாய்வால் வகுக்காமல் செங்கோடு காணல்"
+        },
+        "tex": "(x,y)=(u,v)+t(\\dfrac{u}{a^2},\\ \\pm \\dfrac{v}{b^2})",
+        "text": {
+          "en": "At a point (u,v) on a standard ellipse use plus and on a hyperbola use minus. This form works at vertices too.",
+          "ta": "திட்ட வடிவ நீள்வட்டப் புள்ளி (u,v) இல் கூட்டல் குறியையும் அதிபரவளையத்தில் கழித்தல் குறியையும் பயன்படுத்துக. முனைகளிலும் இவ்வடிவம் பொருந்தும்."
+        }
+      },
+      {
+        "id": "reflect",
+        "type": "rule",
+        "title": {
+          "en": "Reflectors and foci",
+          "ta": "எதிரொளிப்பும் குவியங்களும்"
+        },
+        "tex": "",
+        "text": {
+          "en": "An axial parallel beam focuses in a parabolic dish. In an ellipse a ray from one focus reflects through the other. For a hyperbola the reflected line or its extension passes through the other focus.",
+          "ta": "பரவளையக் கிண்ணத்தில் அச்சுக்கு இணையான கதிர்கள் குவியத்தில் கூடும். நீள்வட்டத்தில் ஒரு குவியத்திலிருந்து வரும் கதிர் எதிரொளித்து மற்ற குவியம் வழியே செல்லும். அதிபரவளையத்தில் எதிரொளித்த கோடு அல்லது அதன் நீட்சி மற்ற குவியம் வழியே செல்லும்."
+        }
+      },
+      {
+        "id": "contact",
+        "type": "rule",
+        "title": {
+          "en": "Contact with a vertical tangent",
+          "ta": "செங்குத்துத் தொடுகோட்டின் தொடுபுள்ளி"
+        },
+        "tex": "y^2=4ax:\\quad (0,0)\\ ;\\qquad x=\\pm a:\\quad(\\pm a,0)",
+        "text": {
+          "en": "For the right-opening parabola the vertical tangent is x = 0. For the standard horizontal ellipse and hyperbola it occurs at both vertices. For the circle of radius a centred at the origin the same two contacts apply.",
+          "ta": "வலப்புறம் திறக்கும் பரவளையத்தின் செங்குத்துத் தொடுகோடு x = 0. கிடைமட்டத் திட்ட நீள்வட்டத்திற்கும் அதிபரவளையத்திற்கும் இரு முனைகளிலும் அமையும். ஆதியை மையமாகவும் a ஐ ஆரமாகவும் கொண்ட வட்டத்திற்கும் அதே இரு தொடுபுள்ளிகள் பொருந்தும்."
+        }
+      }
+    ]
+  },
+  "notes": {},
+  "numbered": {
+    "d3": "g12-ch5-focus-and-directrix-parabola",
+    "d4": "g12-ch5-ellipse-hyperbola-parameters-ellipse",
+    "d5": "g12-ch5-ellipse-hyperbola-parameters-hyperbola",
+    "t1": "g12-ch5-circle-tangent-normal-family",
+    "t2": "g12-ch5-circle-tangent-normal-diameter",
+    "t3": "g12-ch5-circle-tangent-normal-general",
+    "t4": "g12-ch5-circle-tangent-normal-external",
+    "t5": "g12-ch5-ellipse-hyperbola-parameters-ellipse",
+    "t6": "g12-ch5-ellipse-hyperbola-parameters-normals",
+    "d1": "g12-ch5-circle-tangent-normal-r1",
+    "d2": "g12-ch5-focus-and-directrix-r1"
+  }
+}

@@ -27,7 +27,7 @@
         "en": "For an acute angle θ, O and A are the opposite and adjacent legs. H is the hypotenuse, opposite the right angle.",
         "ta": "குறுங்கோணம் θ க்கு O எதிர்ப்பக்கம், A அடுத்த பக்கம். செங்கோணத்திற்கு எதிரான கர்ணம் H."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 8,
@@ -78,7 +78,7 @@
         "en": "Tangent and secant require nonzero cosine. Cotangent and cosecant require nonzero sine. In a right triangle use an acute angle.",
         "ta": "tan, sec ஆகியவற்றுக்கு cos மதிப்பு பூச்சியமற்றதாகவும் cot, cosec ஆகியவற்றுக்கு sin மதிப்பு பூச்சியமற்றதாகவும் இருக்க வேண்டும். செங்கோண முக்கோணத்தில் குறுங்கோணத்தைப் பயன்படுத்துக."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 2,
@@ -125,7 +125,7 @@
         "en": "Every ratio used must be defined. Never cancel a factor that can be zero without checking that case.",
         "ta": "பயன்படுத்தும் எல்லா விகிதங்களும் வரையறுக்கப்பட்டிருக்க வேண்டும். பூச்சியமாகக்கூடிய காரணியை நீக்குமுன் அந்நிலையைத் தனியே சோதிக்கவும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 28,
@@ -172,7 +172,7 @@
         "en": "A dash marks an undefined ratio. Its denominator is zero.",
         "ta": "கோடிட்ட இடத்தில் பகுதி பூச்சியம் என்பதால் விகிதம் வரையறுக்கப்படவில்லை."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 3,
@@ -216,7 +216,7 @@
         "\\begin{aligned}&\\sin^2\\theta+\\cos^2\\theta=1\\\\&\\sin^2\\theta=1-\\cos^2\\theta,\\\\&\\cos^2\\theta=1-\\sin^2\\theta\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 16,
@@ -263,7 +263,7 @@
         "en": "Tangent and secant require nonzero cosine. Cotangent and cosecant require nonzero sine. In a right triangle use an acute angle.",
         "ta": "tan, sec ஆகியவற்றுக்கு cos மதிப்பு பூச்சியமற்றதாகவும் cot, cosec ஆகியவற்றுக்கு sin மதிப்பு பூச்சியமற்றதாகவும் இருக்க வேண்டும். செங்கோண முக்கோணத்தில் குறுங்கோணத்தைப் பயன்படுத்துக."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 10,
@@ -310,7 +310,7 @@
         "en": "Every ratio used must be defined. Never cancel a factor that can be zero without checking that case.",
         "ta": "பயன்படுத்தும் எல்லா விகிதங்களும் வரையறுக்கப்பட்டிருக்க வேண்டும். பூச்சியமாகக்கூடிய காரணியை நீக்குமுன் அந்நிலையைத் தனியே சோதிக்கவும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 1,
@@ -353,9 +353,28 @@
       "rules": [
         "\\tan\\theta=\\dfrac{H-e}{d}"
       ],
-      "conditions": null,
-      "verification": "review-pending",
+      "conditions": {
+        "en": "Use d > 0 on level ground. For elevation the target is above eye level. At equal heights the angle is zero.",
+        "ta": "சமதரையில் d > 0. ஏற்றக்கோணத்திற்கு இலக்கு கண்மட்டத்துக்கு மேலே உள்ளது. சம உயரத்தில் கோணம் பூச்சியம்."
+      },
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "sight",
+          "type": "definition",
+          "title": {
+            "en": "Sight line and horizontal",
+            "ta": "பார்வைக் கோடும் கிடைமட்டமும்"
+          },
+          "tex": "",
+          "text": {
+            "en": "The straight line from eye to target is the sight line. Measure from the eye-level horizontal. Looking up gives elevation and looking down gives depression. A clinometer measures this angle. Use the vertical difference between the two points.",
+            "ta": "கண்ணிலிருந்து இலக்கு வரையுள்ள நேர்க்கோடே பார்வைக் கோடு. கண்மட்டக் கிடைக்கோட்டிலிருந்து அளக்கவும். மேலே பார்த்தால் ஏற்றக்கோணம், கீழே பார்த்தால் இறக்கக்கோணம். சாய்வுமானியால் கோணத்தை அளக்கலாம். இரு புள்ளிகளின் உயர வித்தியாசத்தைப் பயன்படுத்துக."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 20,
         "stem": {
@@ -398,7 +417,7 @@
         "\\begin{aligned}&CX\\parallel AB\\;(\\text{both horizontal})\\\\&\\implies\\angle XCA=\\angle CAB=\\theta\\\\&\\tan\\theta=\\dfrac{\\text{Height}}{\\text{Horizontal distance}}\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 32,
@@ -444,9 +463,28 @@
       "rules": [
         "\\begin{aligned}&x=h\\cot\\beta\\quad(\\text{depression }\\beta\\text{ to base})\\\\&H_{\\text{total}}=h+x\\tan\\alpha=h\\left(1+\\dfrac{\\tan\\alpha}{\\tan\\beta}\\right)\\end{aligned}"
       ],
-      "conditions": null,
-      "verification": "review-pending",
+      "conditions": {
+        "en": "Here h is eye level above the base. The top must be above the eye and the base below it. Both angles are acute and the object is vertical.",
+        "ta": "இங்கு h என்பது அடியிலிருந்து கண்மட்ட உயரம். உச்சி கண்ணுக்கு மேலேயும் அடி கீழேயும் இருக்க வேண்டும். இரண்டும் குறுங்கோணங்கள். பொருள் செங்குத்தானது."
+      },
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "positions",
+          "type": "rule",
+          "title": {
+            "en": "Two observing positions",
+            "ta": "இரு பார்வை நிலைகள்"
+          },
+          "tex": "d_i=h\\cot\\theta_i",
+          "text": {
+            "en": "For the same positive rise and two acute angles on one straight ground line through the foot, subtract distances in magnitude on the same side and add them on opposite sides.",
+            "ta": "ஒரே மிகை உயரத்திற்கும் இரு குறுங்கோணங்களுக்கும் அடிப்புள்ளி வழியே ஒரே தரைக்கோட்டில் நோக்குக. ஒரே பக்கத்தில் தொலைவுகளின் வித்தியாசத்தையும் எதிர்ப்பக்கங்களில் கூடுதலையும் எடுக்கவும்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 24,
         "stem": {

@@ -27,7 +27,7 @@
         "en": "∈ means “is an element of”. A clear rule decides membership.",
         "ta": "∈ என்பது “உறுப்பாக உள்ளது” எனப் பொருள்படும். தெளிவான விதியால் உறுப்பைத் தீர்மானிக்கலாம்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 4,
@@ -75,7 +75,7 @@
         "E=\\{2,4,6,8\\}=\\{2k:k\\in\\{1,2,3,4\\}\\}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 3,
@@ -125,7 +125,7 @@
         "en": "For a finite set A, n(A) counts distinct members. Exclude A itself for proper subsets.",
         "ta": "முடிவுறு கணம் A இன் ஆதி எண் n(A) என்பது வெவ்வேறு உறுப்புகளின் எண்ணிக்கை. தகு உட்கணங்களை எண்ணும்போது A ஐ நீக்குக."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -207,6 +207,34 @@
           },
           "tex": "A\\cap B=\\varnothing",
           "type": "definition"
+        },
+        {
+          "id": "overlap",
+          "type": "definition",
+          "title": {
+            "en": "Universe and overlapping sets",
+            "ta": "அனைத்துக் கணமும் வெட்டும் கணங்களும்"
+          },
+          "tex": "A,B\\subseteq U,\\qquad A\\cap B\\ne\\varnothing",
+          "text": {
+            "en": "The universal set contains every object under consideration. Overlap means at least one shared member, even if one set contains the other. Two empty sets do not overlap.",
+            "ta": "ஆய்விலுள்ள அனைத்துப் பொருள்களும் அனைத்துக் கணத்தில் இருக்கும். குறைந்தது ஒரு பொது உறுப்பு இருந்தால் வெட்டும் கணங்கள். ஒன்று மற்றதன் உட்கணமாகவும் இருக்கலாம். இரு வெற்றுக்கணங்கள் வெட்டாது."
+          },
+          "supplement": true
+        },
+        {
+          "id": "count",
+          "type": "formula",
+          "title": {
+            "en": "Counting proper subsets",
+            "ta": "தகு உட்கணங்களின் எண்ணிக்கை"
+          },
+          "tex": "2^n-1",
+          "text": {
+            "en": "For n distinct elements choose whether to include each, then exclude the whole set. The empty set has one subset and no proper subset.",
+            "ta": "n வெவ்வேறு உறுப்புகளில் ஒவ்வொன்றையும் சேர்ப்பதா எனத் தேர்வு செய்து முழுக் கணத்தை மட்டும் நீக்குக. வெற்றுக்கணத்திற்கு ஓர் உட்கணம் உண்டு. தகு உட்கணம் இல்லை."
+          },
+          "supplement": true
         }
       ],
       "application": {
@@ -263,7 +291,7 @@
         "en": "U is the universal set. Read ∨ as inclusive OR and ∧ as AND.",
         "ta": "U அனைத்துக் கணம். ∨ என்பது இரண்டும் உட்பட “அல்லது”, ∧ என்பது “மற்றும்”."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -327,7 +355,7 @@
         "A\\cap A'=\\varnothing,\\quad A\\cup A'=U,\\quad (A')'=A"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -368,6 +396,20 @@
             "en": "Regroup three sets under union or under intersection. Mixing the two operations can change the answer.",
             "ta": "மூன்று கணங்களின் சேர்ப்பில் அல்லது வெட்டில் அடைப்புக்குறிகளை மாற்றலாம். இரு செயல்களையும் கலந்து செய்தால் விடை மாறலாம்."
           }
+        },
+        {
+          "id": "repeat",
+          "type": "rule",
+          "title": {
+            "en": "Repeated and extreme sets",
+            "ta": "மீளும் கணங்களும் எல்லை நிலைகளும்"
+          },
+          "tex": "\\begin{aligned}A\\cup A=A\\cap A&=A\\\\A\\cup U&=U\\\\A\\cap\\varnothing&=\\varnothing\\end{aligned}",
+          "text": {
+            "en": "Listing a member twice never changes membership. Everything in the universe belongs to the second result. Nothing belongs to the third.",
+            "ta": "உறுப்பை இருமுறை எழுதுவதால் உறுப்புநிலை மாறாது. இரண்டாம் விடையில் அனைத்துக் கணத்தின் எல்லா உறுப்புகளும் உள்ளன. மூன்றாவதில் உறுப்பே இல்லை."
+          },
+          "supplement": true
         }
       ],
       "application": {
@@ -419,7 +461,7 @@
         "en": "Take every complement relative to the same universal set.",
         "ta": "அனைத்து நிரப்புக் கணங்களுக்கும் ஒரே அனைத்துக் கணத்தைப் பயன்படுத்துக."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -483,8 +525,24 @@
         "en": "Use finite sets. Subtract each pairwise overlap once.",
         "ta": "முடிவுறு கணங்களுக்குப் பொருந்தும். ஒவ்வொரு இரு கணங்களின் வெட்டையும் ஒருமுறை கழிக்கவும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "regions",
+          "type": "rule",
+          "title": {
+            "en": "Filling a Venn diagram",
+            "ta": "வென்படத்தை நிரப்புதல்"
+          },
+          "tex": "n(A\\setminus(B\\cup C))=n(A)-n(A\\cap B)-n(A\\cap C)+n(A\\cap B\\cap C)",
+          "text": {
+            "en": "For three finite sets fill the central region first. Pair counts already include the centre. Place objects outside the union but inside the rectangle if they belong to none.",
+            "ta": "மூன்று முடிவுறு கணங்களுக்கு நடுப்பகுதியை முதலில் நிரப்புக. இரு கணங்களின் வெட்டு எண்ணிக்கையில் மையமும் அடங்கும். எதிலும் இல்லாதவற்றைச் சேர்ப்புக்கு வெளியே செவ்வகத்தினுள் இடுக."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 7,
         "stem": {

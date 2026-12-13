@@ -27,8 +27,24 @@
         "en": "Use positive side lengths. Each pair must sum to more than the third. Area is in square units.",
         "ta": "பக்க அளவுகள் மிகை. எந்த இரு பக்கங்களின் கூடுதலும் மூன்றாம் பக்கத்தை விட அதிகம். பரப்பளவு சதுர அலகுகளில் அமையும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "base",
+          "type": "formula",
+          "title": {
+            "en": "Triangle and field area",
+            "ta": "முக்கோணமும் வயலின் பரப்பும்"
+          },
+          "tex": "A=\\dfrac{bh}{2}",
+          "text": {
+            "en": "Use perpendicular height h to the line containing the base b, even when the foot falls outside. For a field split along an interior diagonal, use it as the shared base and add the two perpendicular heights before halving the product.",
+            "ta": "அடி b அமைந்த கோட்டிற்குச் செங்குத்தான உயரம் h ஐ எடுக்கவும். செங்குத்தின் அடி வெளியிலும் இருக்கலாம். வயலின் உள் மூலைவிட்டத்தைப் பொது அடியாகக் கொண்டு இரு உயரங்களின் கூடுதலால் பெருக்கிப் பாதியை எடுக்கவும்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 12,
         "trap": 8,
@@ -74,8 +90,11 @@
       "rules": [
         "A_{\\text{quadrilateral}}=A_{\\triangle ABC}+A_{\\triangle ACD}"
       ],
-      "conditions": null,
-      "verification": "review-pending",
+      "conditions": {
+        "en": "Use AC only if it lies inside the simple quadrilateral except at its endpoints. Either diagonal works for a convex shape. For a concave one use the interior diagonal and relabel the two triangles.",
+        "ta": "முனைகள் தவிர AC எளிய நாற்கரத்தின் உள்ளே இருந்தாலே இவ்விதியைப் பயன்படுத்துக. குவிவு நாற்கரத்திற்கு எந்த மூலைவிட்டமும் பொருந்தும். குழிவு நாற்கரத்திற்கு உள் மூலைவிட்டத்தைத் தேர்ந்து முக்கோணங்களின் பெயர்களை மாற்றுக."
+      },
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 35,
@@ -125,7 +144,7 @@
         "en": "Use one length unit throughout. Surface area is measured in square units.",
         "ta": "அனைத்து நீளங்களுக்கும் ஒரே அலகைப் பயன்படுத்துக. புறப்பரப்பு சதுர அலகுகளில் அமையும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 45,
@@ -175,8 +194,24 @@
         "en": "Volume is measured in cubic units.",
         "ta": "கனஅளவு கன அலகுகளில் அமையும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "capacity",
+          "type": "formula",
+          "title": {
+            "en": "Capacity and scaling",
+            "ta": "கொள்ளளவும் அளவு மாற்றமும்"
+          },
+          "tex": "1\\,\\mathrm{cm}^3=1\\,\\mathrm{mL},\\quad1\\,\\mathrm{m}^3=1000\\,\\mathrm{L}",
+          "text": {
+            "en": "Use inner dimensions for capacity. Scaling all lengths by a positive k multiplies surface area by k² and volume by k³. Doubling every edge gives eight times the volume.",
+            "ta": "கொள்ளளவுக்கு உள் அளவுகளை எடுக்கவும். அனைத்து நீளங்களையும் மிகை k ஆல் பெருக்கினால் புறப்பரப்பு k² மடங்கும் கனஅளவு k³ மடங்கும் ஆகும். எல்லா விளிம்புகளையும் இரட்டிப்பாக்கினால் கனஅளவு எட்டு மடங்காகும்."
+          },
+          "supplement": true
+        }
+      ],
       "application": {
         "answer": 24,
         "stem": {

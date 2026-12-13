@@ -1,0 +1,489 @@
+{
+  "evidence": {
+    "g12-ch3-polynomial-roots-r1": {
+      "pages": {
+        "en": [
+          110,
+          111
+        ],
+        "ta": [
+          118,
+          119
+        ]
+      },
+      "basis": "text",
+      "argument": "A linear divisor leaves the constant P(r) by substitution. Zero remainder is equivalent to divisibility."
+    },
+    "g12-ch3-polynomial-roots-r2": {
+      "pages": {
+        "en": [
+          110,
+          112
+        ],
+        "ta": [
+          118,
+          120
+        ]
+      },
+      "basis": "text",
+      "argument": "For a nonzero polynomial remove all possible factors x−r. The remaining polynomial is nonzero at r. A root has multiplicity at least one."
+    },
+    "g12-ch3-vieta-transformations-r1": {
+      "pages": {
+        "en": [
+          108
+        ],
+        "ta": [
+          115
+        ]
+      },
+      "basis": "text",
+      "argument": "The leading coefficient is a and the factors supply both roots over the complex numbers, counted with multiplicity."
+    },
+    "g12-ch3-vieta-transformations-r2": {
+      "pages": {
+        "en": [
+          108
+        ],
+        "ta": [
+          115
+        ]
+      },
+      "basis": "text",
+      "argument": "Comparing the linear and constant terms of the factored quadratic with its expanded form gives the sum and product."
+    },
+    "g12-ch3-vieta-transformations-r3": {
+      "pages": {
+        "en": [
+          111
+        ],
+        "ta": [
+          119
+        ]
+      },
+      "basis": "text",
+      "argument": "A nonzero coefficient of the third power makes the displayed polynomial cubic."
+    },
+    "g12-ch3-vieta-transformations-r4": {
+      "pages": {
+        "en": [
+          111
+        ],
+        "ta": [
+          119
+        ]
+      },
+      "basis": "text",
+      "argument": "Expanding the three root factors gives the alternating elementary symmetric coefficients after division by the leading coefficient."
+    },
+    "g12-ch3-conjugate-roots-r1": {
+      "pages": {
+        "en": [
+          115
+        ],
+        "ta": [
+          123
+        ]
+      },
+      "basis": "text",
+      "argument": "Conjugation distributes over sums and products and fixes real coefficients. Thus a root and its conjugate both evaluate to zero. A real root is its own conjugate."
+    },
+    "g12-ch3-conjugate-roots-r2": {
+      "pages": {
+        "en": [
+          115,
+          116
+        ],
+        "ta": [
+          123,
+          124
+        ]
+      },
+      "basis": "text",
+      "argument": "Treat the two conjugate factors as a difference of squares. Subtraction of (iv)² produces a positive v² term."
+    },
+    "g12-ch3-polynomial-intersections-r1": {
+      "pages": {
+        "en": [
+          119,
+          120
+        ],
+        "ta": [
+          129
+        ]
+      },
+      "basis": "text",
+      "argument": "The first equation is the squared distance condition for a circle centred at the origin with positive radius. The second is a nonvertical line."
+    },
+    "g12-ch3-polynomial-intersections-r2": {
+      "pages": {
+        "en": [
+          120
+        ],
+        "ta": [
+          129
+        ]
+      },
+      "basis": "text",
+      "argument": "Substitution of mx+b for y gives coefficients 1+m², 2mb and b²−R² in descending powers."
+    },
+    "g12-ch3-higher-degree-equations-r1": {
+      "pages": {
+        "en": [
+          123
+        ],
+        "ta": [
+          133
+        ]
+      },
+      "basis": "text",
+      "argument": "At one every power is one. At minus one powers alternate by the parity of the degree, including gaps."
+    },
+    "g12-ch3-higher-degree-equations-r2": {
+      "pages": {
+        "en": [
+          122
+        ],
+        "ta": [
+          132
+        ]
+      },
+      "basis": "text",
+      "argument": "Replace x² by u and x⁴ by u². When recovering real x discard negative u and count zero only once for distinct values."
+    },
+    "g12-ch3-transform-roots-r1": {
+      "pages": {
+        "en": [
+          112,
+          113
+        ],
+        "ta": [
+          120,
+          121
+        ]
+      },
+      "basis": "application",
+      "argument": "Derived construction from the product of linear factors. Substituting (y−h)/s and multiplying by s to the degree sends each factor to y−(sr+h). A zero scale destroys the degree."
+    },
+    "g12-ch3-transform-roots-r2": {
+      "pages": {
+        "en": [
+          112,
+          113
+        ],
+        "ta": [
+          120,
+          121
+        ]
+      },
+      "basis": "application",
+      "argument": "Derived construction from the product of linear factors. Substituting (y−h)/s and multiplying by s to the degree sends each factor to y−(sr+h). A zero scale destroys the degree."
+    },
+    "g12-ch3-transform-roots-r3": {
+      "pages": {
+        "en": [
+          128,
+          129
+        ],
+        "ta": [
+          139,
+          140
+        ]
+      },
+      "basis": "text",
+      "argument": "Substitute x=1/y and clear the denominator by multiplying by the nth power for degree n. A zero original root has no reciprocal."
+    },
+    "g12-ch3-reciprocal-equations-r1": {
+      "pages": {
+        "en": [
+          131
+        ],
+        "ta": [
+          142
+        ]
+      },
+      "basis": "text",
+      "argument": "The substitution uses the sum of a nonzero number and its reciprocal. The printed variable y is called t in the card."
+    },
+    "g12-ch3-reciprocal-equations-r2": {
+      "pages": {
+        "en": [
+          131
+        ],
+        "ta": [
+          142
+        ]
+      },
+      "basis": "text",
+      "argument": "The book uses y for the substitution and the record uses t. Squaring x+1/x gives the cross term 2 for x nonzero. The preceding line gives the restriction."
+    },
+    "g12-ch3-reciprocal-equations-r3": {
+      "pages": {
+        "en": [
+          131
+        ],
+        "ta": [
+          142
+        ]
+      },
+      "basis": "text",
+      "argument": "For t=x+1/x multiply by nonzero x and bring the terms to one side. The resulting quadratic cannot have zero as a root."
+    },
+    "g12-ch3-nonpolynomial-equations-r1": {
+      "pages": {
+        "en": [
+          131,
+          132
+        ],
+        "ta": [
+          142,
+          143
+        ]
+      },
+      "basis": "text",
+      "argument": "A principal real square root is nonnegative. If A=B² and B≥0, the square root is |B|=B, proving the converse and excluding extraneous roots."
+    },
+    "g12-ch3-descartes-signs-r1": {
+      "pages": {
+        "en": [
+          133
+        ],
+        "ta": [
+          144
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared real polynomials and sign variations. Subtracting a nonnegative even number from the sign-change count gives the record form. Ignore zero coefficients and count positive roots with multiplicity. For example x²−2x+2 has two changes and no real roots."
+    },
+    "g12-ch3-descartes-signs-r2": {
+      "pages": {
+        "en": [
+          133,
+          134
+        ],
+        "ta": [
+          144,
+          145
+        ]
+      },
+      "basis": "text",
+      "argument": "A negative real root corresponds to a positive root of P(−x) with unchanged multiplicity. Apply Descartes’ sign rule there with zero coefficients omitted."
+    },
+    "g12-ch3-polynomial-roots-fta": {
+      "pages": {
+        "en": [
+          110,
+          111
+        ],
+        "ta": [
+          118,
+          119
+        ]
+      },
+      "basis": "text",
+      "argument": "Use existence over the complex numbers as the fundamental theorem. Repeated division removes one degree per root."
+    },
+    "g12-ch3-vieta-transformations-general": {
+      "pages": {
+        "en": [
+          111,
+          112
+        ],
+        "ta": [
+          119,
+          120
+        ]
+      },
+      "basis": "text",
+      "argument": "Choose k constants and n−k copies of x in the factor expansion."
+    },
+    "g12-ch3-conjugate-roots-surd": {
+      "pages": {
+        "en": [
+          117,
+          118
+        ],
+        "ta": [
+          126,
+          127
+        ]
+      },
+      "basis": "text",
+      "argument": "The rational remainder on division by (x−p)²−q has degree below two. A nonzero rational linear polynomial cannot vanish at an irrational number."
+    },
+    "g12-ch3-conjugate-roots-candidates": {
+      "pages": {
+        "en": [
+          127
+        ],
+        "ta": [
+          138
+        ]
+      },
+      "basis": "text",
+      "argument": "Clear denominators. Reduce modulo p and q and use coprimality. The candidates ±1 fail for x²+1."
+    },
+    "g12-ch3-higher-degree-equations-progress": {
+      "pages": {
+        "en": [
+          123,
+          124,
+          125
+        ],
+        "ta": [
+          133,
+          134,
+          135,
+          136
+        ]
+      },
+      "basis": "text",
+      "argument": "The arithmetic sum is 3u and geometric product u³. Neither alone fixes all three roots."
+    },
+    "g12-ch3-reciprocal-equations-reversal": {
+      "pages": {
+        "en": [
+          128,
+          129,
+          130
+        ],
+        "ta": [
+          139,
+          140,
+          141
+        ]
+      },
+      "basis": "text",
+      "argument": "Compare like powers after reversal. Evaluate at 1 and −1 for forced factors."
+    },
+    "g12-ch3-descartes-signs-variation": {
+      "pages": {
+        "en": [
+          133
+        ],
+        "ta": [
+          144
+        ]
+      },
+      "basis": "text",
+      "argument": "The reduced signs are plus, minus, minus, plus. Only two adjacent pairs differ."
+    }
+  },
+  "add": {
+    "g12-ch3-polynomial-roots": [
+      {
+        "id": "fta",
+        "type": "theorem",
+        "title": {
+          "en": "Fundamental theorem of algebra",
+          "ta": "அடிப்படை இயற்கணிதத் தேற்றம்"
+        },
+        "tex": "P(x)=a_n\\prod_{j=1}^{n}(x-r_j)",
+        "text": {
+          "en": "Every complex polynomial of positive degree n has n complex roots counting repetitions. The leading coefficient is nonzero. A nonzero constant has no root.",
+          "ta": "மிகைப் படி n உடைய கலப்பெண் கெழுப் பல்லுறுப்புக்கோவைக்கு மடங்குகளுடன் n கலப்பெண் மூலங்கள் உண்டு. தலைமைக்கெழு பூச்சியமன்று. பூச்சியமற்ற மாறிலிக்கு மூலம் இல்லை."
+        }
+      }
+    ],
+    "g12-ch3-vieta-transformations": [
+      {
+        "id": "general",
+        "type": "formula",
+        "title": {
+          "en": "Vieta for degree n",
+          "ta": "படி n க்கான வியட்டா விதி"
+        },
+        "tex": "e_k=(-1)^k \\dfrac{a_{n-k}}{a_n}",
+        "text": {
+          "en": "Sum all products of k different root positions, counting repeated roots in their own positions. For k = n this is the product of all roots.",
+          "ta": "வெவ்வேறு k இடங்களிலுள்ள மூலங்களின் எல்லாப் பெருக்கல்களையும் கூட்டுக. மீளும் மூலங்களின் இடங்களையும் தனியே எண்ணுக. k = n எனில் எல்லா மூலங்களின் பெருக்கல் கிடைக்கும்."
+        }
+      }
+    ],
+    "g12-ch3-conjugate-roots": [
+      {
+        "id": "surd",
+        "type": "theorem",
+        "title": {
+          "en": "Conjugate surds",
+          "ta": "இணை முருடுகள்"
+        },
+        "tex": "P(p+\\sqrt q)=0\\Rightarrow P(p-\\sqrt q)=0",
+        "text": {
+          "en": "Use rational coefficients, rational p and positive rational q with irrational square root. In a quadratic these are both roots. A cube root need not pair this way.",
+          "ta": "கெழுக்களும் p, q உம் விகிதமுறு எண்கள். q மிகை, அதன் வர்க்கமூலம் விகிதமுறா எண். இருபடியில் இவையே இரு மூலங்கள். கனமூலத்திற்கு இவ்விதி பொதுவாகப் பொருந்தாது."
+        }
+      },
+      {
+        "id": "candidates",
+        "type": "theorem",
+        "title": {
+          "en": "Rational root candidates",
+          "ta": "விகிதமுறு மூலத் தேற்றம்"
+        },
+        "tex": "P(\\dfrac{p}{q})=0\\Rightarrow p\\mid a_0,\\ q\\mid a_n",
+        "text": {
+          "en": "Use integer coefficients and a reduced nonzero fraction with positive denominator. Remove zero roots first. Test each candidate by substitution.",
+          "ta": "முழு எண் கெழுக்களும் மிகைப் பகுதியுள்ள சுருக்கிய பூச்சியமற்ற பின்னமும் தேவை. பூச்சிய மூலங்களை முதலில் நீக்குக. ஒவ்வொரு வாய்ப்பையும் பிரதியிட்டுச் சோதிக்கவும்."
+        }
+      }
+    ],
+    "g12-ch3-higher-degree-equations": [
+      {
+        "id": "progress",
+        "type": "rule",
+        "title": {
+          "en": "Three roots in progression",
+          "ta": "தொடர்முறையில் மூன்று மூலங்கள்"
+        },
+        "tex": "u-d,u,u+d,\\qquad  \\dfrac{u}{r},u,ur",
+        "text": {
+          "en": "For arithmetic progression find the middle root from the sum. For geometric progression with nonzero ratio use the product, then check all coefficients.",
+          "ta": "கூட்டுத்தொடர் எனில் கூட்டலால் நடு மூலத்தைக் காண்க. பூச்சியமற்ற விகிதமுள்ள பெருக்குத்தொடர் எனில் பெருக்கலைப் பயன்படுத்தி அனைத்துக் கெழுக்களையும் சரிபார்க்கவும்."
+        }
+      }
+    ],
+    "g12-ch3-reciprocal-equations": [
+      {
+        "id": "reversal",
+        "type": "definition",
+        "title": {
+          "en": "Reciprocal equation and coefficient test",
+          "ta": "தலைகீழ் சமன்பாடும் கெழுச் சோதனையும்"
+        },
+        "tex": "x^nP(\\dfrac{1}{x})=sP(x)\\iff a_{n-j}=sa_j",
+        "text": {
+          "en": "Use one sign s = ±1 for every pair. For negative sign 1 is a root. At odd degree the positive sign gives root −1. Roots 2, 2, ½ pair as values but fail the test because multiplicities differ.",
+          "ta": "எல்லா இணைகளுக்கும் ஒரே குறி s = ±1 தேவை. குறைக் குறிக்கு 1 மூலம். ஒற்றைப்படியில் மிகைக் குறிக்கு −1 மூலம். 2, 2, ½ என்பவற்றில் மடங்குகள் வேறுபடுவதால் சோதனை தவறும்."
+        }
+      }
+    ],
+    "g12-ch3-descartes-signs": [
+      {
+        "id": "variation",
+        "type": "definition",
+        "title": {
+          "en": "Counting sign changes",
+          "ta": "குறி மாற்றங்களை எண்ணுதல்"
+        },
+        "tex": "+,\\ 0,\\ -,\\ -,\\ +\\ \\longrightarrow\\ 2",
+        "text": {
+          "en": "List real coefficients in descending powers. Skip zeros and count switches between successive remaining signs. Factor off zero roots separately.",
+          "ta": "இறங்குபடி வரிசையில் மெய்யெண் கெழுக்களை எழுதுக. பூச்சியங்களைத் தவிர்த்து அடுத்தடுத்த குறி மாற்றங்களை எண்ணுக. பூச்சிய மூலங்களைத் தனியே பிரிக்கவும்."
+        }
+      }
+    ]
+  },
+  "notes": {},
+  "numbered": {
+    "d1": "g12-ch3-reciprocal-equations-reversal",
+    "d2": "g12-ch3-descartes-signs-variation",
+    "t1": "g12-ch3-polynomial-roots-fta",
+    "t3": "g12-ch3-conjugate-roots-surd",
+    "t4": "g12-ch3-conjugate-roots-surd",
+    "t5": "g12-ch3-conjugate-roots-candidates",
+    "t6": "g12-ch3-reciprocal-equations-reversal",
+    "t2": "g12-ch3-conjugate-roots-r1",
+    "t7": "g12-ch3-descartes-signs-r1"
+  }
+}

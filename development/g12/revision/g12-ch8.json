@@ -30,8 +30,38 @@
         "en": "Assume differentiability at the base point and use small increments for approximation.",
         "ta": "அடிப்புள்ளியில் வகையிடத்தக்க தன்மை தேவை. தோராயத்திற்குச் சிறு மாற்றங்களைப் பயன்படுத்துக."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "errors",
+          "type": "definition",
+          "title": {
+            "en": "Absolute, relative and percentage error",
+            "ta": "தனிப்பிழை, சார்பிழை மற்றும் சதவீதப்பிழை"
+          },
+          "tex": "E=\\lvert A-B\\rvert,\\quad R=\\dfrac{E}{\\lvert A\\rvert},\\quad 100R\\%",
+          "text": {
+            "en": "For actual A and estimate B the absolute error retains units. Relative and percentage errors require nonzero A. An estimate of 49 for 50 gives 2% error.",
+            "ta": "மெய்மதிப்பு A, தோராயம் B எனில் தனிப்பிழைக்கு அதே அலகு உண்டு. சார்பிழை, சதவீதப்பிழைக்கு A பூச்சியமல்ல. 50 க்கு 49 என மதிப்பிட்டால் பிழை 2%."
+          },
+          "supplement": true
+        },
+        {
+          "id": "spatial",
+          "type": "definition",
+          "title": {
+            "en": "Three-variable linearization",
+            "ta": "மூன்று மாறிகளுக்கான நேரியல் தோராயம்"
+          },
+          "tex": "L(p+h)=f(p)+f_x(p)h_1+f_y(p)h_2+f_z(p)h_3",
+          "text": {
+            "en": "Use a differentiable function near p. Keep derivatives at the base point. The three correction terms together give the total differential.",
+            "ta": "p அருகில் வகையிடத்தக்க சார்பை எடுக்கவும். அடிப்புள்ளியிலேயே வகைக்கெழுக்களைக் கணக்கிடுக. மூன்று திருத்த உறுப்புகளின் கூடுதல் முழு வகையீடு."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g12-ch8-differentials-and-linearization-r1",
         "g12-ch8-differentials-and-linearization-r2",
@@ -61,8 +91,24 @@
         "en": "The quotient excludes the origin. Distinct limits along two paths rule out a limit.",
         "ta": "ஈவில் ஆதிப்புள்ளி விலக்கப்படும். இரு பாதைகளில் எல்லைகள் வேறுபட்டால் எல்லை இல்லை."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "limits",
+          "type": "definition",
+          "title": {
+            "en": "Limits in one and two variables",
+            "ta": "ஒன்று மற்றும் இரு மாறிகளின் எல்லைகள்"
+          },
+          "tex": "0<\\lVert p-a\\rVert<\\delta\\Rightarrow \\lvert f(p)-L\\rvert<\\varepsilon",
+          "text": {
+            "en": "For every positive ε find a positive δ working for every nearby domain point except a, which must be an accumulation point. Use absolute distance on a line and radial distance in a plane. Continuity requires f(a) = L.",
+            "ta": "ஒவ்வொரு மிகை ε க்கும் திரள்புள்ளி a நீங்கலாக அருகிலுள்ள எல்லாச் சார்பகப் புள்ளிகளுக்கும் பொருந்தும் மிகை δ தேவை. கோட்டில் தனிமதிப்புத் தொலைவும் தளத்தில் நேர்த் தொலைவும் எடுக்கவும். தொடர்ச்சிக்கு f(a) = L தேவை."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g12-ch8-two-variable-limits-r1",
         "g12-ch8-two-variable-limits-r2"
@@ -93,8 +139,52 @@
         "en": "Apply Euler’s rule to a differentiable homogeneous function of degree k. In the implicit formula Fᵧ must be nonzero.",
         "ta": "படி k உடைய வகையிடத்தக்க சமபடித்தான சார்புக்கு ஆய்லர் விதியைப் பயன்படுத்துக. மறைமுக வகையிடலில் Fᵧ பூச்சியமற்றதாக வேண்டும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "partial",
+          "type": "definition",
+          "title": {
+            "en": "Hold the other input fixed",
+            "ta": "மற்ற மாறியை மாறாமல் வைத்தல்"
+          },
+          "tex": "f_x(a,b)=\\lim_{h\\to0}\\frac{f(a+h,b)-f(a,b)}h",
+          "text": {
+            "en": "Require a finite limit. Vary only the second input for the y partial. For xy these two partials are y and x.",
+            "ta": "எல்லை முடிவுற வேண்டும். y பகுதி வகைக்கெழுவுக்கு இரண்டாம் மாறியை மட்டும் மாற்றுக. xy இன் இரு பகுதி வகைக்கெழுக்கள் முறையே y மற்றும் x."
+          },
+          "supplement": true
+        },
+        {
+          "id": "mixed",
+          "type": "theorem",
+          "title": {
+            "en": "Clairaut’s theorem",
+            "ta": "கிளேரோ தேற்றம்"
+          },
+          "tex": "f_{xy}=f_{yx}",
+          "text": {
+            "en": "The mixed second partial derivatives may be interchanged when they exist and are continuous in a neighbourhood. Existence at one point alone is insufficient.",
+            "ta": "கலப்பு இரண்டாம் பகுதி வகைக்கெழுக்கள் சுற்றுப்புறத்தில் இருந்து தொடர்ச்சியாக இருந்தால் வரிசையை மாற்றலாம். ஒரு புள்ளியில் இருப்பது மட்டும் போதாது."
+          },
+          "supplement": true
+        },
+        {
+          "id": "harmonic",
+          "type": "definition",
+          "title": {
+            "en": "Harmonic function",
+            "ta": "இலாபிலாஸ் சமன்பாட்டை நிறைவு செய்யும் சார்பு"
+          },
+          "tex": "u_{xx}+u_{yy}=0",
+          "text": {
+            "en": "For a twice continuously differentiable real function test this throughout the region. The difference of the two squared coordinates works. Their sum fails.",
+            "ta": "இருமுறை தொடர்ந்து வகையிடத்தக்க மெய்மதிப்புச் சார்புக்கு பகுதி முழுவதும் சோதிக்கவும். ஆயங்களின் வர்க்கங்களின் வித்தியாசம் பொருந்தும். கூடுதல் பொருந்தாது."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g12-ch8-partial-derivative-slices-r1",
         "g12-ch8-partial-derivative-slices-r2",

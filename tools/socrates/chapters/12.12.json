@@ -1,0 +1,501 @@
+{
+  "evidence": {
+    "g12-ch12-binary-operations-and-modular-arithmetic-r1": {
+      "pages": {
+        "en": [
+          230,
+          232
+        ],
+        "ta": [
+          243,
+          245
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared associativity only. Verified both parenthesizations of addition modulo 3 on all 27 triples. Closure and associativity are distinct properties."
+    },
+    "g12-ch12-binary-operations-and-modular-arithmetic-r2": {
+      "pages": {
+        "en": [
+          232
+        ],
+        "ta": [
+          245
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared two-sided identity and inverse definitions. Addition modulo 3 has identity 0 and respective inverses 0, 2 and 1, tested on both sides. Do not infer uniqueness from closure."
+    },
+    "g12-ch12-binary-operations-and-modular-arithmetic-r3": {
+      "pages": {
+        "en": [
+          235
+        ],
+        "ta": [
+          250
+        ]
+      },
+      "basis": "text",
+      "argument": "For equal-size Boolean matrices the join is one when either entry is one. Enumeration on {0,1}² gives the entrywise maximum."
+    },
+    "g12-ch12-binary-operations-and-modular-arithmetic-r4": {
+      "pages": {
+        "en": [
+          236
+        ],
+        "ta": [
+          250
+        ]
+      },
+      "basis": "text",
+      "argument": "For equal-size Boolean matrices the meet is one exactly when both entries are one. Enumeration gives the entrywise minimum."
+    },
+    "g12-ch12-binary-operations-and-modular-arithmetic-r5": {
+      "pages": {
+        "en": [
+          237,
+          238
+        ],
+        "ta": [
+          252,
+          253
+        ]
+      },
+      "basis": "application",
+      "argument": "For integer inputs and positive modulus the difference is an integer multiple of the modulus exactly when the remainders agree."
+    },
+    "g12-ch12-binary-operations-and-modular-arithmetic-discrete": {
+      "pages": {
+        "en": [
+          228,
+          229
+        ],
+        "ta": [
+          241,
+          242
+        ]
+      },
+      "basis": "text",
+      "argument": "Whole-number counts are separated by unit gaps. Between two distinct real positions on the unit interval there is another position, their midpoint."
+    },
+    "g12-ch12-binary-operations-and-modular-arithmetic-unique-unit": {
+      "pages": {
+        "en": [
+          232
+        ],
+        "ta": [
+          246
+        ]
+      },
+      "basis": "text",
+      "argument": "Apply the right identity f to e, then the left identity e to f. No associativity needed."
+    },
+    "g12-ch12-binary-operations-and-modular-arithmetic-unique-inverse": {
+      "pages": {
+        "en": [
+          232
+        ],
+        "ta": [
+          246
+        ]
+      },
+      "basis": "text",
+      "argument": "The published proof uses reassociation. The statement here supplies that hypothesis. Without it, take a unit e and distinct a,b with every product of two nonunits equal to e. Then both a and b invert a."
+    },
+    "g12-ch12-binary-operations-and-modular-arithmetic-boolean": {
+      "pages": {
+        "en": [
+          235
+        ],
+        "ta": [
+          249
+        ]
+      },
+      "basis": "text",
+      "argument": "The matrix alphabet consists of zero and one. Adding one to one over the integers leaves that alphabet."
+    },
+    "g12-ch12-binary-operations-and-modular-arithmetic-remainder": {
+      "pages": {
+        "en": [
+          237
+        ],
+        "ta": [
+          252
+        ]
+      },
+      "basis": "text",
+      "argument": "The division algorithm supplies existence. Two residues in this range differ in absolute value by less than the modulus. Only zero can be divisible by it."
+    },
+    "g12-ch12-truth-tables-and-equivalence-r1": {
+      "pages": {
+        "en": [
+          244
+        ],
+        "ta": [
+          259
+        ]
+      },
+      "basis": "text",
+      "argument": "The only false case for the conditional is p true and q false. This is also the only false case for (not p) or q."
+    },
+    "g12-ch12-truth-tables-and-equivalence-r2": {
+      "pages": {
+        "en": [
+          245
+        ],
+        "ta": [
+          261
+        ]
+      },
+      "basis": "text",
+      "argument": "The two conditional statements both hold exactly when the truth values agree. This matches the definition of the biconditional in both editions."
+    },
+    "g12-ch12-truth-tables-and-equivalence-r3": {
+      "pages": {
+        "en": [
+          250
+        ],
+        "ta": [
+          267
+        ]
+      },
+      "basis": "text",
+      "argument": "The negation of a conjunction holds exactly when at least one statement fails. Truth values in TT, TF, FT, FF order are F,T,T,T."
+    },
+    "g12-ch12-truth-tables-and-equivalence-r4": {
+      "pages": {
+        "en": [
+          250
+        ],
+        "ta": [
+          267
+        ]
+      },
+      "basis": "text",
+      "argument": "The negation of a disjunction holds exactly when both statements fail. Truth values in TT, TF, FT, FF order are F,F,F,T."
+    },
+    "g12-ch12-truth-tables-and-equivalence-logic-table": {
+      "pages": {
+        "en": [
+          243,
+          244,
+          245
+        ],
+        "ta": [
+          258,
+          259,
+          261
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared Definitions 12.12–12.14 and the connective tables. In row order TT, TF, FT, FF the columns for AND, OR, implication and equivalence are 1000, 1110, 1011 and 1001 respectively."
+    },
+    "g12-ch12-truth-tables-and-equivalence-classify": {
+      "pages": {
+        "en": [
+          246,
+          247
+        ],
+        "ta": [
+          262,
+          263
+        ]
+      },
+      "basis": "text",
+      "argument": "For either input p, exactly one of p and its negation is true. Their disjunction is always true and their conjunction always false."
+    },
+    "g12-ch12-truth-tables-and-equivalence-repeat": {
+      "pages": {
+        "en": [
+          248,
+          250
+        ],
+        "ta": [
+          264,
+          266
+        ]
+      },
+      "basis": "text",
+      "argument": "Test both input values. AND and OR of identical inputs give that input, as does complementing twice."
+    },
+    "g12-ch12-truth-tables-and-equivalence-constants": {
+      "pages": {
+        "en": [
+          249,
+          250
+        ],
+        "ta": [
+          266
+        ]
+      },
+      "basis": "text",
+      "argument": "Evaluate AND and OR against both truth constants. The annihilators and identities are exchanged."
+    },
+    "g12-ch12-truth-tables-and-equivalence-grouping": {
+      "pages": {
+        "en": [
+          248,
+          249
+        ],
+        "ta": [
+          264,
+          265
+        ]
+      },
+      "basis": "text",
+      "argument": "AND of three values needs three true inputs. OR needs at least one. Neither criterion depends on order or grouping."
+    },
+    "g12-ch12-truth-tables-and-equivalence-distribution": {
+      "pages": {
+        "en": [
+          249
+        ],
+        "ta": [
+          265
+        ]
+      },
+      "basis": "text",
+      "argument": "Split on p. Both sides in the first identity equal false or the disjunction. In the second they equal the conjunction or true."
+    },
+    "g12-ch12-truth-tables-and-equivalence-absorption": {
+      "pages": {
+        "en": [
+          251
+        ],
+        "ta": [
+          267
+        ]
+      },
+      "basis": "text",
+      "argument": "Split on p. Both sides reduce to false when p is false and to true when p is true."
+    },
+    "g12-ch12-binary-operations-and-modular-arithmetic-structure": {
+      "pages": {
+        "en": [
+          230,
+          231,
+          232
+        ],
+        "ta": [
+          243,
+          244,
+          245
+        ]
+      },
+      "basis": "text",
+      "argument": "Transposing a table exchanges inputs. Subtraction on integers is closed but fails symmetry."
+    },
+    "g12-ch12-binary-operations-and-modular-arithmetic-modulo": {
+      "pages": {
+        "en": [
+          237,
+          238,
+          239
+        ],
+        "ta": [
+          252,
+          253,
+          254
+        ]
+      },
+      "basis": "text",
+      "argument": "Bézout gives an inverse for coprime inputs. Any common divisor would have to divide one."
+    },
+    "g12-ch12-binary-operations-and-modular-arithmetic-join-meet": {
+      "pages": {
+        "en": [
+          235,
+          236
+        ],
+        "ta": [
+          249,
+          250,
+          251
+        ]
+      },
+      "basis": "text",
+      "argument": "A maximum can be zero only if both entries vanish. A minimum can be one only if both are one."
+    },
+    "g12-ch12-truth-tables-and-equivalence-proposition": {
+      "pages": {
+        "en": [
+          241,
+          242,
+          243
+        ],
+        "ta": [
+          256,
+          257,
+          258
+        ]
+      },
+      "basis": "text",
+      "argument": "Evaluate the connectives on each of the 2ⁿ assignments to n distinct variables."
+    },
+    "g12-ch12-truth-tables-and-equivalence-related": {
+      "pages": {
+        "en": [
+          244,
+          245
+        ],
+        "ta": [
+          259,
+          260,
+          261
+        ]
+      },
+      "basis": "text",
+      "argument": "When p is false and q true the original is true and the converse is false."
+    },
+    "g12-ch12-truth-tables-and-equivalence-xor": {
+      "pages": {
+        "en": [
+          245,
+          246
+        ],
+        "ta": [
+          261,
+          262
+        ]
+      },
+      "basis": "text",
+      "argument": "The two mixed rows are the only true rows."
+    },
+    "g12-ch12-truth-tables-and-equivalence-dual": {
+      "pages": {
+        "en": [
+          247,
+          248
+        ],
+        "ta": [
+          263,
+          264
+        ]
+      },
+      "basis": "text",
+      "argument": "Duality complements inputs and output together. The dual of p AND q differs at mixed inputs."
+    }
+  },
+  "add": {
+    "g12-ch12-binary-operations-and-modular-arithmetic": [
+      {
+        "id": "structure",
+        "type": "definition",
+        "title": {
+          "en": "Algebraic structure and operation table",
+          "ta": "இயற்கணித அமைப்பும் செயலி அட்டவணையும்"
+        },
+        "tex": "(S,*),\\quad a*b=b*a",
+        "text": {
+          "en": "A nonempty set with a binary operation forms an algebraic structure. Each ordered pair must have one output in the set. With matching row and column order, diagonal symmetry tests commutativity. Associativity needs triples.",
+          "ta": "வெற்றற்ற கணமும் ஓர் ஈருறுப்புச் செயலியும் இயற்கணித அமைப்பைத் தரும். ஒவ்வொரு வரிசைச் சோடிக்கும் கணத்திலேயே ஒரே மதிப்பு தேவை. நிரை, நிரல் வரிசை ஒன்றெனில் மூலைவிட்டச் சமச்சீர் பரிமாற்றுப் பண்பைக் காட்டும். சேர்ப்புப் பண்புக்கு மூன்று உறுப்புகளைச் சோதிக்கவும்."
+        }
+      },
+      {
+        "id": "modulo",
+        "type": "definition",
+        "title": {
+          "en": "Modular operations",
+          "ta": "மட்டு செயலிகள்"
+        },
+        "tex": "a+_n b=(a+b)\\bmod n,\\quad a\\times_n b=ab\\bmod n",
+        "text": {
+          "en": "For n ≥ 2 take representatives from 0 to n−1. Reduce the sum or product. A multiplicative inverse exists exactly for residues coprime to n. For example 2 has no inverse modulo 6.",
+          "ta": "n ≥ 2 எனில் 0 முதல் n−1 வரை பிரதிநிதிகளை எடுக்கவும். கூட்டல் அல்லது பெருக்கலின் மீதியைக் காண்க. n உடன் சார்பகா எண்ணுக்கே பெருக்கல் நேர்மாறு உண்டு. மட்டு 6 இல் 2 க்கு இல்லை."
+        }
+      },
+      {
+        "id": "join-meet",
+        "type": "rule",
+        "title": {
+          "en": "Identities for join and meet",
+          "ta": "இணைப்பு, சந்திப்பின் சமனிகள்"
+        },
+        "tex": "A\\vee O=A,\\qquad A\\wedge J=A",
+        "text": {
+          "en": "Use the same dimensions throughout, O all zeros and J all ones. Only O can have a join inverse and only J a meet inverse.",
+          "ta": "ஒரே வரிசையில் O முழுவதும் பூச்சியமும் J முழுவதும் ஒன்றும் கொண்ட அணிகள். இணைப்பில் O க்கும் சந்திப்பில் J க்கும் மட்டுமே நேர்மாறு உண்டு."
+        }
+      }
+    ],
+    "g12-ch12-truth-tables-and-equivalence": [
+      {
+        "id": "proposition",
+        "type": "definition",
+        "title": {
+          "en": "Statements and formulas",
+          "ta": "கூற்றுகளும் கூற்றுக் கோவைகளும்"
+        },
+        "tex": "\\neg p,\\quad p\\land q,\\quad p\\lor q",
+        "text": {
+          "en": "A proposition has a definite truth value. A question or open sentence such as x > 2 has no fixed truth value without more information. Combine simple propositions with connectives. Negation reverses truth, AND requires both, inclusive OR at least one.",
+          "ta": "கூற்றுக்கு உறுதியான மெய்மை மதிப்பு உண்டு. வினாவுக்கும் x > 2 போன்ற திறந்த வாக்கியத்துக்கும் தனியே மெய்மை மதிப்பு இல்லை. எளிய கூற்றுகளை இணைப்பான்களால் இணைக்கவும். மறுப்பு மெய்மையை மாற்றும். மற்றும் என்பதற்கு இரண்டும், அல்லது என்பதற்குக் குறைந்தது ஒன்றும் மெய்யாக வேண்டும்."
+        }
+      },
+      {
+        "id": "related",
+        "type": "rule",
+        "title": {
+          "en": "Converse, inverse and contrapositive",
+          "ta": "மறுதலை, எதிர்மறை மற்றும் எதிர்மறை மறுதலை"
+        },
+        "tex": "p\\to q\\equiv\\neg q\\to\\neg p",
+        "text": {
+          "en": "The converse q → p and inverse ¬p → ¬q agree with each other. Neither follows in general from the original implication.",
+          "ta": "மறுதலை q → p மற்றும் எதிர்மறை ¬p → ¬q ஒன்றுக்கொன்று சமானம். பொதுவாக மூலக் கூற்றிலிருந்து இவற்றைப் பெற இயலாது."
+        }
+      },
+      {
+        "id": "xor",
+        "type": "definition",
+        "title": {
+          "en": "Exclusive or",
+          "ta": "விலக்கும் அல்லது"
+        },
+        "tex": "p\\oplus q\\equiv(p\\lor q)\\land\\neg(p\\land q)",
+        "text": {
+          "en": "Exactly one statement must be true. Both true gives false, unlike inclusive OR.",
+          "ta": "ஒரே ஒரு கூற்று மட்டும் மெய்யாக வேண்டும். இரண்டும் மெய்யெனில் இங்கு பொய். உள்ளடக்கிய அல்லது என்பதில் மெய்."
+        }
+      },
+      {
+        "id": "dual",
+        "type": "definition",
+        "title": {
+          "en": "Duality and equivalence",
+          "ta": "இருமையும் தர்க்கச் சமானமும்"
+        },
+        "tex": "\\neg(p\\lor F)\\ \\mapsto\\ \\neg(p\\land T)",
+        "text": {
+          "en": "Equivalent formulas agree in every truth-table row. To form a dual exchange AND with OR and true with false, keeping negations and variables. Dualising both sides preserves an equivalence. A formula and its dual can differ.",
+          "ta": "சமானக் கோவைகளின் ஒவ்வொரு மெய்மை அட்டவணை வரியும் ஒத்துப்போகும். இருமைக்கு மற்றும், அல்லது ஆகியவற்றையும் மெய், பொய் ஆகியவற்றையும் இடமாற்றுக. மறுப்பையும் மாறிகளையும் மாற்ற வேண்டாம். இருபுறத்தையும் மாற்றினால் சமானம் நிலைக்கும். கோவையும் அதன் இருமையும் வேறுபடலாம்."
+        }
+      }
+    ]
+  },
+  "notes": {},
+  "numbered": {
+    "d2": "g12-ch12-binary-operations-and-modular-arithmetic-structure",
+    "d6": "g12-ch12-binary-operations-and-modular-arithmetic-modulo",
+    "d7": "g12-ch12-truth-tables-and-equivalence-proposition",
+    "d8": "g12-ch12-truth-tables-and-equivalence-proposition",
+    "d9": "g12-ch12-truth-tables-and-equivalence-proposition",
+    "d10": "g12-ch12-truth-tables-and-equivalence-proposition",
+    "d12": "g12-ch12-truth-tables-and-equivalence-proposition",
+    "d15": "g12-ch12-truth-tables-and-equivalence-xor",
+    "d19": "g12-ch12-truth-tables-and-equivalence-dual",
+    "d20": "g12-ch12-truth-tables-and-equivalence-dual",
+    "d1": "g12-ch12-binary-operations-and-modular-arithmetic-r1",
+    "d3": "g12-ch12-binary-operations-and-modular-arithmetic-boolean",
+    "d4": "g12-ch12-binary-operations-and-modular-arithmetic-r3",
+    "d5": "g12-ch12-binary-operations-and-modular-arithmetic-r4",
+    "d11": "g12-ch12-truth-tables-and-equivalence-logic-table",
+    "d13": "g12-ch12-truth-tables-and-equivalence-r1",
+    "d14": "g12-ch12-truth-tables-and-equivalence-r2",
+    "d16": "g12-ch12-truth-tables-and-equivalence-classify",
+    "d17": "g12-ch12-truth-tables-and-equivalence-classify",
+    "d18": "g12-ch12-truth-tables-and-equivalence-classify",
+    "t1": "g12-ch12-binary-operations-and-modular-arithmetic-unique-unit",
+    "t2": "g12-ch12-binary-operations-and-modular-arithmetic-unique-inverse"
+  }
+}

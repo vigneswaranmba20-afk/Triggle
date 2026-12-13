@@ -1,0 +1,360 @@
+{
+  "evidence": {
+    "g9-ch3-intro-expressions-r1": {
+      "pages": {
+        "en": [
+          85,
+          86
+        ],
+        "ta": [
+          92,
+          93
+        ]
+      },
+      "basis": "application",
+      "argument": "Expanding the signed coefficients reproduces the polynomial term by term. In particular the linear coefficient is negative."
+    },
+    "g9-ch3-what-is-polynomial-r1": {
+      "pages": {
+        "en": [
+          87,
+          88
+        ],
+        "ta": [
+          94,
+          95
+        ]
+      },
+      "basis": "text",
+      "argument": "Constant terms have exponent zero. Negative or nonintegral powers of the variable do not occur in a polynomial in that variable."
+    },
+    "g9-ch3-degree-standard-form-r1": {
+      "pages": {
+        "en": [
+          87,
+          88,
+          89,
+          90
+        ],
+        "ta": [
+          94,
+          95,
+          96
+        ]
+      },
+      "basis": "text",
+      "argument": "The largest exponent with nonzero coefficient gives the degree. For a constant retain only a₀. The zero polynomial is excluded."
+    },
+    "g9-ch3-zeros-roots-r1": {
+      "pages": {
+        "en": [
+          94,
+          95
+        ],
+        "ta": [
+          101,
+          102
+        ]
+      },
+      "basis": "text",
+      "argument": "By definition a root of p(x)=0 is an input where evaluation gives zero."
+    },
+    "g9-ch3-remainder-factor-r1": {
+      "pages": {
+        "en": [
+          98,
+          99,
+          100
+        ],
+        "ta": [
+          106,
+          107,
+          108
+        ]
+      },
+      "basis": "text",
+      "argument": "Substitute −v/u into p=(ux+v)q+r. A linear divisor with nonzero u leaves a constant remainder, including zero."
+    },
+    "g9-ch3-algebraic-identities-r1": {
+      "pages": {
+        "en": [
+          104,
+          106,
+          107
+        ],
+        "ta": [
+          112,
+          114,
+          115
+        ]
+      },
+      "basis": "text",
+      "argument": "Expand distributively. The square cross term vanishes for ab=0, the cube cross term also for a=−b. Evaluate at a=1,b=−1 to distinguish them."
+    },
+    "g9-ch3-algebraic-identities-r2": {
+      "pages": {
+        "en": [
+          103,
+          109
+        ],
+        "ta": [
+          111,
+          117
+        ]
+      },
+      "basis": "text",
+      "argument": "Expand distributively. The square cross term vanishes for ab=0, the cube cross term also for a=−b. Evaluate at a=1,b=−1 to distinguish them."
+    },
+    "g9-ch3-algebraic-identities-r3": {
+      "pages": {
+        "en": [
+          104,
+          109
+        ],
+        "ta": [
+          112,
+          117
+        ]
+      },
+      "basis": "text",
+      "argument": "Expand distributively. The square cross term vanishes for ab=0, the cube cross term also for a=−b. Evaluate at a=1,b=−1 to distinguish them."
+    },
+    "g9-ch3-algebraic-identities-r4": {
+      "pages": {
+        "en": [
+          109
+        ],
+        "ta": [
+          117
+        ]
+      },
+      "basis": "text",
+      "argument": "Expand distributively. The square cross term vanishes for ab=0, the cube cross term also for a=−b. Evaluate at a=1,b=−1 to distinguish them."
+    },
+    "g9-ch3-algebraic-identities-squares": {
+      "pages": {
+        "en": [
+          103,
+          104,
+          109
+        ],
+        "ta": [
+          111,
+          112,
+          117
+        ]
+      },
+      "basis": "text",
+      "argument": "Expand distributively. The square cross term vanishes for ab=0, the cube cross term also for a=−b. Evaluate at a=1,b=−1 to distinguish them."
+    },
+    "g9-ch3-factorisation-r1": {
+      "pages": {
+        "en": [
+          111
+        ],
+        "ta": [
+          119
+        ]
+      },
+      "basis": "text",
+      "argument": "Multiplication gives the same middle coefficient in either order. The subsection numbers on the printed pages differ (3.5.2 and 3.5.5). Witness expands all integer choices from −3 to 3."
+    },
+    "g9-ch3-polynomial-division-r1": {
+      "pages": {
+        "en": [
+          114,
+          115
+        ],
+        "ta": [
+          123,
+          124
+        ]
+      },
+      "basis": "text",
+      "argument": "Over a field subtract leading multiples of the nonzero divisor until the remainder vanishes or has smaller degree. Uniqueness follows by subtracting two decompositions."
+    },
+    "g9-ch3-gcd-r1": {
+      "pages": {
+        "en": [
+          120,
+          121
+        ],
+        "ta": [
+          129,
+          130
+        ]
+      },
+      "basis": "text",
+      "argument": "For positive integral base the lower power divides the higher, so the lower is the gcd. For monomials use the normalized common factor."
+    },
+    "g9-ch3-linear-two-vars-r1": {
+      "pages": {
+        "en": [
+          135,
+          136
+        ],
+        "ta": [
+          144,
+          145
+        ]
+      },
+      "basis": "text",
+      "argument": "Put −c₁ and −c₂ on the right. Replacing the first or second coefficient column gives respectively b₁c₂−b₂c₁ and c₁a₂−c₂a₁."
+    },
+    "g9-ch3-linear-two-vars-r2": {
+      "pages": {
+        "en": [
+          135,
+          136
+        ],
+        "ta": [
+          144,
+          145
+        ]
+      },
+      "basis": "text",
+      "argument": "Eliminating y and x respectively gives Dx and Dy as numerator determinants. Divide by the nonzero coefficient determinant."
+    },
+    "g9-ch3-degree-standard-form-kinds": {
+      "pages": {
+        "en": [
+          88,
+          89,
+          90,
+          91,
+          92
+        ],
+        "ta": [
+          95,
+          96,
+          97,
+          98
+        ]
+      },
+      "basis": "text",
+      "argument": "Leading terms may cancel in a sum. The zero polynomial has no nonzero leading term."
+    },
+    "g9-ch3-algebraic-identities-product": {
+      "pages": {
+        "en": [
+          103,
+          105,
+          106,
+          107
+        ],
+        "ta": [
+          111,
+          113,
+          114,
+          115
+        ]
+      },
+      "basis": "text",
+      "argument": "Choose zero, one, two or three constant terms when expanding. The zero-sum condition annihilates the factored expression."
+    },
+    "g9-ch3-polynomial-division-synthetic": {
+      "pages": {
+        "en": [
+          115,
+          116,
+          118
+        ],
+        "ta": [
+          124,
+          125,
+          126
+        ]
+      },
+      "basis": "text",
+      "argument": "The coefficient update is exactly the cancellation in long division by a monic linear polynomial."
+    },
+    "g9-ch3-linear-two-vars-systems": {
+      "pages": {
+        "en": [
+          122,
+          124,
+          127,
+          129,
+          131,
+          133,
+          137
+        ],
+        "ta": [
+          131,
+          133,
+          136,
+          138,
+          140,
+          142,
+          147
+        ]
+      },
+      "basis": "text",
+      "argument": "When the direction coefficients are proportional check whether the constants scale identically. This avoids ratios with zero denominators."
+    }
+  },
+  "add": {
+    "g9-ch3-degree-standard-form": [
+      {
+        "id": "kinds",
+        "type": "definition",
+        "title": {
+          "en": "Classifying a polynomial",
+          "ta": "பல்லுறுப்புக்கோவையை வகைப்படுத்துதல்"
+        },
+        "tex": "",
+        "text": {
+          "en": "Combine like terms first. One, two and three nonzero terms give a monomial, binomial and trinomial. Degree 0, 1, 2 or 3 means nonzero constant, linear, quadratic or cubic. For several variables use the largest sum of exponents in a term. Products add exponents on like bases.",
+          "ta": "ஒத்த உறுப்புகளை முதலில் சேர்க்கவும். ஒன்று, இரண்டு, மூன்று பூச்சியமற்ற உறுப்புகள் முறையே ஓருறுப்பு, ஈருறுப்பு, மூவுறுப்புக் கோவையைத் தரும். படி 0, 1, 2, 3 முறையே பூச்சியமற்ற மாறிலி, நேரியல், இருபடி, முப்படி. பல மாறிகளில் ஒவ்வோர் உறுப்பின் அடுக்குக் கூடுதல்களில் பெரியதே படி. பெருக்கலில் ஒரே அடிமானத்தின் அடுக்குகளைக் கூட்டுக."
+        }
+      }
+    ],
+    "g9-ch3-algebraic-identities": [
+      {
+        "id": "product",
+        "type": "formula",
+        "title": {
+          "en": "Products of binomials",
+          "ta": "ஈருறுப்புக் கோவைகளின் பெருக்கல்"
+        },
+        "tex": "\\begin{aligned}(x+a)(x+b)&=x^2+(a+b)x+ab\\\\(x+a)(x+b)(x+c)&=x^3+(a+b+c)x^2\\\\&\\quad+(ab+bc+ca)x+abc\\end{aligned}",
+        "text": {
+          "en": "An identity holds for every allowed substitution. Use equal constants for a cube, or all equal to −a for the cube of x−a. In the three-cubes identity a+b+c = 0 gives a³+b³+c³ = 3abc.",
+          "ta": "அனுமதித்த எல்லா மதிப்புகளுக்கும் முற்றொருமை பொருந்தும். சம மாறிலிகளைக் கொண்டு கனத்தையும் மூன்றையும் −a என வைத்து x−a இன் கனத்தையும் பெறுக. மூன்று கனங்களின் முற்றொருமையில் a+b+c = 0 எனில் a³+b³+c³ = 3abc."
+        }
+      }
+    ],
+    "g9-ch3-polynomial-division": [
+      {
+        "id": "synthetic",
+        "type": "rule",
+        "title": {
+          "en": "Synthetic division",
+          "ta": "தொகுமுறை வகுத்தல்"
+        },
+        "tex": "",
+        "text": {
+          "en": "For x−a list coefficients in descending powers, inserting zeros for missing powers. Bring down the first. Multiply the running entry by a and add the next coefficient. The final entry is the remainder, earlier ones give the quotient.",
+          "ta": "x−a ஆல் வகுக்க இறங்குபடி கெழுக்களை எழுதுக. விடுபட்ட படிகளுக்குப் பூச்சியம் இடுக. முதற் கெழுவைக் கீழிறக்கி a ஆல் பெருக்கி அடுத்த கெழுவுடன் கூட்டுக. தொடர்ந்தால் இறுதி மதிப்பு மீதி. முந்தியவை ஈவின் கெழுக்கள்."
+        }
+      }
+    ],
+    "g9-ch3-linear-two-vars": [
+      {
+        "id": "systems",
+        "type": "rule",
+        "title": {
+          "en": "One line or a pair of lines",
+          "ta": "ஒரு கோடும் இரு கோடுகளும்"
+        },
+        "tex": "",
+        "text": {
+          "en": "A single real equation ax+by+c = 0 gives a line if a,b are not both zero. Solve a pair by substitution, elimination or intersection. For two lines D ≠ 0 gives one solution. When D = 0, both other determinants zero means coincident lines, otherwise distinct parallel lines.",
+          "ta": "a,b இரண்டும் ஒரே நேரத்தில் பூச்சியமாகாதபோது ax+by+c = 0 ஒரு கோடு. இரு கோடுகளுக்குப் பிரதியிடல், நீக்கல் அல்லது வெட்டுப்புள்ளி முறையைப் பயன்படுத்துக. D ≠ 0 எனில் ஒரே தீர்வு. D = 0 ஆகி மற்ற இரு அணிக்கோவைகளும் பூச்சியமெனில் ஒன்றிய கோடுகள். இல்லையேல் வெவ்வேறு இணைக்கோடுகள்."
+        }
+      }
+    ]
+  },
+  "notes": {},
+  "numbered": {}
+}

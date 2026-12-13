@@ -28,8 +28,24 @@
         "en": "n is a positive integer. For a continuous function the left sums approach the integral as n increases without bound.",
         "ta": "n மிகை முழு எண். தொடர்ச்சியான சார்புக்கு n முடிவின்றி அதிகரிக்கும்போது இடப்புறக் கூடுதல்கள் தொகையீட்டை அணுகும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "riemann",
+          "type": "definition",
+          "title": {
+            "en": "Riemann sums",
+            "ta": "ரீமன் கூடுதல்கள்"
+          },
+          "tex": "\\sum_{i=1}^{n}f(t_i)(x_i-x_{i-1})",
+          "text": {
+            "en": "Partition [a,b] and choose each sample within its subinterval. For continuous f all choices give the same limiting integral as the largest width tends to zero. Increasing the count alone need not shrink every width.",
+            "ta": "[a,b] ஐப் பிரித்து ஒவ்வொரு உட்பிரிவிலும் ஒரு புள்ளியைத் தேர்க. மிகப்பெரிய அகலம் பூச்சியத்தை அணுகும்போது தொடர்ச்சியான f க்கு எல்லாத் தேர்வுகளும் ஒரே தொகையீட்டைத் தரும். எண்ணிக்கை மட்டும் அதிகரித்தால் போதாது."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g12-ch9-rectangles-to-integral-r1",
         "g12-ch9-rectangles-to-integral-r2"
@@ -63,7 +79,7 @@
         "en": "For continuous f, reversing bounds reverses the sign. Use absolute values before integrating for geometric area. C is arbitrary on each interval of definition. Trigonometric arguments are in radians.",
         "ta": "தொடர்ச்சியான f க்கு எல்லைகளை மாற்றினால் குறி மாறும். வடிவியல் பரப்பிற்குத் தொகையிடும் முன் தனிமதிப்பை எடுக்கவும். வரையறுக்கப்பட்ட ஒவ்வோர் இடைவெளியிலும் C ஒரு மாறிலி. கோணங்கள் ரேடியனில் அமையும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -78,6 +94,62 @@
             "en": "For a polynomial u of degree n and continuous v₀. Integrate successively so that the derivative of each next v is the preceding v.",
             "ta": "u என்பது n படிப் பல்லுறுப்புக்கோவை, v₀ தொடர்ச்சியானது. ஒவ்வொரு அடுத்த v இன் வகைக்கெழுவும் முந்தைய v ஆகுமாறு தொடர்ந்து தொகையிடுக."
           }
+        },
+        {
+          "id": "accumulation",
+          "type": "theorem",
+          "title": {
+            "en": "Derivative of accumulation",
+            "ta": "திரண்ட மதிப்பின் வகைக்கெழு"
+          },
+          "tex": "\\frac{d}{dx}\\int_a^x f(t)\\,dt=f(x)",
+          "text": {
+            "en": "For continuous f use an interior x. With a differentiable upper limit g(x), multiply f(g(x)) by the derivative of g.",
+            "ta": "தொடர்ச்சியான f க்கு உட்புள்ளி x ஐ எடுக்கவும். மேல் எல்லை வகையிடத்தக்க g(x) எனில் f(g(x)) ஐ g இன் வகைக்கெழுவால் பெருக்கவும்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "bounds",
+          "type": "rule",
+          "title": {
+            "en": "Changing limits",
+            "ta": "எல்லைகளை மாற்றுதல்"
+          },
+          "tex": "\\int_a^b f=\\int_a^c f+\\int_c^b f=-\\int_b^a f",
+          "text": {
+            "en": "For continuous integrands the variable name is immaterial. Equal bounds give zero. Integrate sums termwise and keep constant factors. For u = g(x) substitute du = g′(x) dx and change both bounds to g(a), g(b).",
+            "ta": "தொடர்ச்சியான தொகைச்சார்புக்கு மாறியின் பெயர் பொருட்டல்ல. சம எல்லைகளுக்கு மதிப்பு பூச்சியம். கூட்டலை உறுப்புவாரியாகத் தொகையிட்டு மாறிலிக் காரணிகளை வெளியே எடுக்கவும். u = g(x) எனில் du = g′(x) dx எனவும் எல்லைகளை g(a), g(b) எனவும் மாற்றுக."
+          },
+          "supplement": true
+        },
+        {
+          "id": "symmetry",
+          "type": "rule",
+          "title": {
+            "en": "Reflection in the midpoint",
+            "ta": "நடுப்புள்ளியில் எதிரொளிப்பு"
+          },
+          "tex": "\\int_a^b f(x)\\,dx=\\int_a^b f(a+b-x)\\,dx",
+          "text": {
+            "en": "For integrable f, opposite values at reflected points cancel. Equal values double the first half. In the equal case the integral of x f(x) equals the midpoint times the integral of f. This includes odd and even functions on symmetric intervals.",
+            "ta": "தொகையிடத்தக்க f க்கு எதிரொளிப்புப் புள்ளிகளில் எதிர்மதிப்புகள் நீங்கும். சமமெனில் முதற்பாதியின் இருமடங்கு கிடைக்கும். அப்போது x f(x) இன் தொகையீடு நடுப்புள்ளி மதிப்பையும் f இன் தொகையீட்டையும் பெருக்கியது. சமச்சீர் இடைவெளியில் ஒற்றை, இரட்டைச் சார்புகளுக்கும் பயன்படும்."
+          },
+          "supplement": true
+        },
+        {
+          "id": "residual",
+          "type": "formula",
+          "title": {
+            "en": "When integration by parts continues",
+            "ta": "பகுதி தொகையீடு தொடரும்போது"
+          },
+          "tex": "(-1)^{n+1}\\int u^{(n+1)}v_{n+1}\\,dx",
+          "text": {
+            "en": "Add this remainder to the Bernoulli sum if derivatives of u continue. Each successive v is an antiderivative of the previous one. The term vanishes for polynomial u of degree at most n.",
+            "ta": "u இன் வகைக்கெழுக்கள் தொடர்ந்தால் பெர்னோலி கூட்டலுடன் இந்த மீதியையும் சேர்க்கவும். ஒவ்வொரு அடுத்த v உம் முந்தையதன் தொகைச்சார்பு. u அதிகபட்சம் n படியுள்ள பல்லுறுப்புக்கோவையெனில் மீதி பூச்சியம்."
+          },
+          "supplement": true
         }
       ],
       "entries": [
@@ -116,8 +188,52 @@
         "en": "Use nonnegative integers for n in the factorial formula. Use s > 0 in the gamma recurrence. Check convergence separately at each improper endpoint.",
         "ta": "காரணிய விதியில் n குறையற்ற முழு எண். காமா சார்பின் மீள்விதிக்கு s > 0 என்க. ஒவ்வொரு முறையற்ற முனையிலும் ஒருங்குதலைத் தனியே சோதிக்கவும்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "improper",
+          "type": "definition",
+          "title": {
+            "en": "Improper integrals",
+            "ta": "முறையற்ற தொகையீடுகள்"
+          },
+          "tex": "\\int_a^\\infty f=\\lim_{T\\to\\infty}\\int_a^T f",
+          "text": {
+            "en": "Use finite cutoffs at infinity or one-sided limits at singularities. Split at every interior singularity. Each part must converge separately. Symmetry cannot rescue «\\dfrac{1}{x}» across zero.",
+            "ta": "முடிவிலியில் முடிவுறு எல்லைகளையும் வரையறுக்கப்படாத இடத்தில் ஒருபக்க எல்லைகளையும் எடுக்கவும். அத்தகைய ஒவ்வோர் உட்புள்ளியிலும் பிரிக்கவும். ஒவ்வொரு பகுதியும் தனியே ஒருங்க வேண்டும். பூச்சியத்தைக் கடக்கும் «\\dfrac{1}{x}» க்குச் சமச்சீர் போதாது."
+          },
+          "supplement": true
+        },
+        {
+          "id": "mixed",
+          "type": "formula",
+          "title": {
+            "en": "Mixed powers",
+            "ta": "கலப்பு அடுக்குகள்"
+          },
+          "tex": "\\begin{aligned}J_{m,n}&=\\int_0^{\\frac{\\pi}{2}}\\sin^m x\\cos^n x\\,dx\\\\&=\\frac{m-1}{m+n}J_{m-2,n}\\end{aligned}",
+          "text": {
+            "en": "For integer m ≥ 2 and n ≥ 0 interchange m,n by reflection as needed. Start with J₀₀ = «\\dfrac{\\pi}{2}» and J₁ₙ = «\\dfrac{1}{n+1}».",
+            "ta": "முழு எண்கள் m ≥ 2, n ≥ 0 எனில் தேவைக்கேற்ப எதிரொளிப்பால் m,n ஐ மாற்றுக. J₀₀ = «\\dfrac{\\pi}{2}» மற்றும் J₁ₙ = «\\dfrac{1}{n+1}» இலிருந்து தொடங்குக."
+          },
+          "supplement": true
+        },
+        {
+          "id": "factorial",
+          "type": "formula",
+          "title": {
+            "en": "Polynomial reduction",
+            "ta": "பல்லுறுப்புக்கோவைச் சுருக்கம்"
+          },
+          "tex": "\\int_0^1 x^m(1-x)^n\\,dx=\\frac{m!n!}{(m+n+1)!}",
+          "text": {
+            "en": "Use nonnegative integers. At n = 0 the integral reduces to «\\dfrac{1}{m+1}».",
+            "ta": "குறையற்ற முழு எண்களைப் பயன்படுத்துக. n = 0 எனில் தொகையீடு «\\dfrac{1}{m+1}» ஆகும்."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g12-ch9-improper-reduction-gamma-integrals-r1",
         "g12-ch9-improper-reduction-gamma-integrals-r2",
@@ -150,7 +266,7 @@
         "en": "Subtract lower from upper or left from right. Split where order changes. Use outer radius R ≥ inner radius r ≥ 0. Area uses square units and volume cubic units.",
         "ta": "மேலிருந்து கீழையும் வலமிருந்து இடத்தையும் கழிக்கவும். வரிசை மாறும் இடத்தில் பிரிக்கவும். வெளி ஆரம் R ≥ உள் ஆரம் r ≥ 0. பரப்பு சதுர அலகு, கனஅளவு கன அலகு."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "entries": [
         "g12-ch9-area-between-curves-and-volume-r1",

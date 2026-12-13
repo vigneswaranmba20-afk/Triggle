@@ -1,0 +1,304 @@
+{
+  "evidence": {
+    "real1-r1": {
+      "pages": {
+        "en": [
+          49,
+          50
+        ],
+        "ta": [
+          52,
+          53
+        ]
+      },
+      "basis": "text",
+      "argument": "Both gaps equal (b−a)/2>0. Rational numbers are closed under addition and division by two."
+    },
+    "real2-r1": {
+      "pages": {
+        "en": [
+          53,
+          54,
+          58,
+          82
+        ],
+        "ta": [
+          57,
+          61,
+          88
+        ]
+      },
+      "basis": "text",
+      "argument": "A reduced positive denominator divides some power of 10 exactly when it has no prime factors other than 2 and 5. Choose exponent max(m,n)."
+    },
+    "real3-r1": {
+      "pages": {
+        "en": [
+          62,
+          63
+        ],
+        "ta": [
+          65,
+          66
+        ]
+      },
+      "basis": "text",
+      "argument": "Dividing by ten subtracts one from the exponent, so −k becomes −(k+1)."
+    },
+    "real4-r1": {
+      "pages": {
+        "en": [
+          64
+        ],
+        "ta": [
+          68
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared the m=1 fractional index identity. For a positive base and a positive integer denominator this is the positive nth root. The candidate raises this identity to an integer power."
+    },
+    "real4-r2": {
+      "pages": {
+        "en": [
+          63,
+          64,
+          78
+        ],
+        "ta": [
+          68,
+          84
+        ]
+      },
+      "basis": "application",
+      "argument": "Multiplying the two powers yields the zeroth power. A nonzero base is essential."
+    },
+    "real4-indices": {
+      "pages": {
+        "en": [
+          64,
+          65,
+          69
+        ],
+        "ta": [
+          68,
+          69,
+          74
+        ]
+      },
+      "basis": "text",
+      "argument": "For a positive base write each rational power as exp(exponent × log(base)). Multiplication, division and composition give the stated exponent operations."
+    },
+    "real5-r1": {
+      "pages": {
+        "en": [
+          70,
+          71
+        ],
+        "ta": [
+          76,
+          77
+        ]
+      },
+      "basis": "text",
+      "argument": "Factor out the common real square root by distributivity."
+    },
+    "real6-r1": {
+      "pages": {
+        "en": [
+          74,
+          75
+        ],
+        "ta": [
+          79,
+          80
+        ]
+      },
+      "basis": "text",
+      "argument": "Multiplication by the conjugate gives the denominator a²−b. Its nonzero condition excludes zeros in either factor."
+    },
+    "real7-r1": {
+      "pages": {
+        "en": [
+          76,
+          77,
+          78
+        ],
+        "ta": [
+          81,
+          82,
+          83
+        ]
+      },
+      "basis": "text",
+      "argument": "Take n=floor(log10 |x|) for nonzero x. Then 1≤|x/10ⁿ|<10, including for negative x."
+    },
+    "real8-r1": {
+      "pages": {
+        "en": [
+          63,
+          64
+        ],
+        "ta": [
+          68
+        ]
+      },
+      "basis": "application",
+      "argument": "The nonnegative number |a| squares to a² and hence is the principal square root."
+    },
+    "real2-period": {
+      "pages": {
+        "en": [
+          54,
+          55,
+          56
+        ],
+        "ta": [
+          57,
+          58,
+          59
+        ]
+      },
+      "basis": "text",
+      "argument": "The fractional tails coincide, leaving 127−1 and hence 126/990."
+    },
+    "real2-irrational": {
+      "pages": {
+        "en": [
+          59,
+          60
+        ],
+        "ta": [
+          62,
+          63
+        ]
+      },
+      "basis": "text",
+      "argument": "Subtract or divide back to contradict irrationality. Division back fails at zero."
+    },
+    "real4-domain": {
+      "pages": {
+        "en": [
+          63,
+          64,
+          69
+        ],
+        "ta": [
+          68,
+          69,
+          74
+        ]
+      },
+      "basis": "text",
+      "argument": "Raise both sides to the nth power, or to the power mn for nested roots. The nonnegative root is unique. For example the square root of the cube root of 64 is 2."
+    },
+    "real5-forms": {
+      "pages": {
+        "en": [
+          66,
+          67,
+          68,
+          69
+        ],
+        "ta": [
+          71,
+          72,
+          73,
+          74
+        ]
+      },
+      "basis": "text",
+      "argument": "Extract the square factor four. The exact integer cube root of eight is rational and fails the test."
+    },
+    "real7-calculate": {
+      "pages": {
+        "en": [
+          78,
+          79
+        ],
+        "ta": [
+          84,
+          85
+        ]
+      },
+      "basis": "text",
+      "argument": "Shifting a decimal one place and adjusting the exponent oppositely leaves the value unchanged."
+    }
+  },
+  "add": {
+    "real2": [
+      {
+        "id": "period",
+        "type": "rule",
+        "title": {
+          "en": "Period of a decimal",
+          "ta": "தசமத்தின் காலமுறைமை"
+        },
+        "tex": "x=0.1\\overline{27}\\Rightarrow1000x-10x=126",
+        "text": {
+          "en": "The shortest repeating block here has length two. First shift past the nonrepeating part, then by a full period. Subtraction removes the infinite tail. A terminating decimal uses a power of ten as denominator.",
+          "ta": "இங்கு மீளும் மிகச்சிறிய தொகுதியின் நீளம் இரண்டு. முதலில் மீளாத பகுதியையும் பிறகு ஒரு முழுக் காலத்தையும் கடக்கத் தசமப் புள்ளியை நகர்த்துக. கழித்தால் முடிவற்ற வால் நீங்கும். முடிவுறு தசமத்திற்குப் பத்தின் அடுக்கைப் பகுதியாக்குக."
+        }
+      },
+      {
+        "id": "irrational",
+        "type": "rule",
+        "title": {
+          "en": "Arithmetic with irrationals",
+          "ta": "விகிதமுறா எண்களின் செயல்கள்"
+        },
+        "tex": "",
+        "text": {
+          "en": "Adding a rational to an irrational gives an irrational. Multiplication by a rational does too unless the multiplier is zero. Two irrationals can have a rational product, as when √2 is squared.",
+          "ta": "விகிதமுறா எண்ணுடன் விகிதமுறு எண்ணைக் கூட்டினால் விகிதமுறா எண் கிடைக்கும். பூச்சியமற்ற விகிதமுறு எண்ணால் பெருக்கினாலும் அவ்வாறே. இரண்டு விகிதமுறா எண்களின் பெருக்கல் விகிதமுறு எண்ணாகலாம். √2 இன் வர்க்கம் ஓர் எடுத்துக்காட்டு."
+        }
+      }
+    ],
+    "real4": [
+      {
+        "id": "domain",
+        "type": "rule",
+        "title": {
+          "en": "Real radicals",
+          "ta": "மெய்யெண் மூலங்கள்"
+        },
+        "tex": "\\begin{aligned}(\\sqrt[n]a)^n&=a=\\sqrt[n]{a^n}\\\\\\sqrt[n]{ab}&=\\sqrt[n]a\\sqrt[n]b\\\\\\sqrt[m]{\\sqrt[n]a}&=\\sqrt[mn]a=\\sqrt[n]{\\sqrt[m]a}\\\\\\sqrt[n]{\\dfrac{a}{b}}&=\\dfrac{\\sqrt[n]a}{\\sqrt[n]b}\\end{aligned}",
+        "text": {
+          "en": "Use positive integers m, n and nonnegative a, b. Division needs b positive. Nested root indices multiply. A negative real input has no real even root. An odd root preserves its sign.",
+          "ta": "m, n மிகை முழு எண்கள். a, b குறையற்றவை. வகுத்தலுக்கு b மிகை. அடுக்கு மூலங்களின் வரிசைகளைப் பெருக்குக. குறை மெய்யெண்ணுக்கு இரட்டைப் படி மெய்மூலம் இல்லை. ஒற்றைப் படி மூலம் குறியைப் பாதுகாக்கும்."
+        }
+      }
+    ],
+    "real5": [
+      {
+        "id": "forms",
+        "type": "definition",
+        "title": {
+          "en": "Order and kinds of surds",
+          "ta": "முறுடின் வரிசையும் வகைகளும்"
+        },
+        "tex": "\\sqrt{12}=2\\sqrt3,\\quad \\sqrt[3]{8}=2",
+        "text": {
+          "en": "The order is the root index. With positive rational radicand the root must be irrational to be a surd. In simplest form coefficient one gives a pure surd. A nonzero rational factor other than one gives a mixed surd. Like surds share the same simplified radical. A binomial surd adds or subtracts two terms, either two surds or one surd and one rational number.",
+          "ta": "மூலத்தின் குறியெண்ணே வரிசை. மிகை விகிதமுறு எண்ணின் மூலம் விகிதமுறா எண்ணாக இருந்தால்தான் முறுடு. எளிய வடிவில் கெழு ஒன்று எனில் முழுமையான முறுடு. பூச்சியமும் ஒன்றும் அல்லாத விகிதமுறு காரணி இருந்தால் கலப்பு முறுடு. ஒத்த முறுடுகளின் எளிய மூலப்பகுதி ஒன்றே. இரு முறுடுகள் அல்லது ஒரு முறுடும் ஒரு விகிதமுறு எண்ணும் சேர்ந்த கூட்டல் அல்லது கழித்தல் வடிவம் ஈருறுப்பு முறுடு."
+        }
+      }
+    ],
+    "real7": [
+      {
+        "id": "calculate",
+        "type": "rule",
+        "title": {
+          "en": "Scientific notation in calculations",
+          "ta": "அறிவியல் குறியீட்டுக் கணக்குகள்"
+        },
+        "tex": "(a10^m)(b10^n)=ab10^{m+n}",
+        "text": {
+          "en": "Divide nonzero coefficients and subtract exponents for division. Match exponents before adding. Renormalise the result unless it is zero.",
+          "ta": "வகுக்கும்போது பூச்சியமற்ற கெழுக்களை வகுத்து அடுக்குகளைக் கழிக்கவும். கூட்டுமுன் அடுக்குகளைச் சமமாக்குக. விடை பூச்சியமல்ல எனில் மீண்டும் அறிவியல் குறியீட்டில் அமைக்கவும்."
+        }
+      }
+    ]
+  },
+  "notes": {},
+  "numbered": {}
+}

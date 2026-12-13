@@ -52,8 +52,8 @@
     body.append(intro);
     if(item.conditions)body.append(paragraph(item.conditions[lang],'condition'));
     if(item.ideas)for(const idea of item.ideas){
-      const line=el('p');line.id=item.id+'-'+idea.id;line.tabIndex=-1;
-      line.append(el('strong',idea.title[lang]+' · '),idea.text[lang]);body.append(line);
+      const line=paragraph(idea.text[lang]);line.id=item.id+'-'+idea.id;line.tabIndex=-1;
+      line.prepend(el('strong',idea.title[lang]+' · '));body.append(line);
       if(idea.tex)body.append(math(idea.tex));
     }
     if(memory){

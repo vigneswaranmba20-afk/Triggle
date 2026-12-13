@@ -24,7 +24,7 @@
         "4x^2 - 7x + 5 = (4)\\cdot x^2 + (-7)\\cdot x + 5"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "entries": [
         "g9-ch3-intro-expressions-r1"
@@ -46,7 +46,7 @@
       },
       "rules": [],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 2,
@@ -93,8 +93,24 @@
         "en": "The leading coefficient is nonzero. The zero polynomial has no defined degree here.",
         "ta": "தலைமைக்கெழு பூச்சியமற்றது. பூச்சியப் பல்லுறுப்புக் கோவைக்குப் படி வரையறுக்கப்படவில்லை."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "kinds",
+          "type": "definition",
+          "title": {
+            "en": "Classifying a polynomial",
+            "ta": "பல்லுறுப்புக்கோவையை வகைப்படுத்துதல்"
+          },
+          "tex": "",
+          "text": {
+            "en": "Combine like terms first. One, two and three nonzero terms give a monomial, binomial and trinomial. Degree 0, 1, 2 or 3 means nonzero constant, linear, quadratic or cubic. For several variables use the largest sum of exponents in a term. Products add exponents on like bases.",
+            "ta": "ஒத்த உறுப்புகளை முதலில் சேர்க்கவும். ஒன்று, இரண்டு, மூன்று பூச்சியமற்ற உறுப்புகள் முறையே ஓருறுப்பு, ஈருறுப்பு, மூவுறுப்புக் கோவையைத் தரும். படி 0, 1, 2, 3 முறையே பூச்சியமற்ற மாறிலி, நேரியல், இருபடி, முப்படி. பல மாறிகளில் ஒவ்வோர் உறுப்பின் அடுக்குக் கூடுதல்களில் பெரியதே படி. பெருக்கலில் ஒரே அடிமானத்தின் அடுக்குகளைக் கூட்டுக."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g9-ch3-degree-standard-form-r1"
       ]
@@ -117,7 +133,7 @@
         "p(a) = 0 \\iff a \\text{ is a zero of } p(x) \\iff a \\text{ is a root of } p(x) = 0"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "rulesTa": [
         "p(a) = 0 \\iff a \\text{ என்பது இதன் பூச்சியம் } p(x) \\iff a \\text{ என்பது இதன் மூலம் } p(x) = 0"
@@ -137,14 +153,14 @@
       "source": "site/data/g9-algebra-chapter.js",
       "type": "theorem",
       "intro": {
-        "en": "Remainder Theorem works for any polynomial p(x) of degree ≥ 1 and any linear divisor (x − a) or (ax + b).",
-        "ta": "படி ≥ 1 கொண்ட எந்தப் பல்லுறுப்புக் கோவைக்கும் மீதித் தேற்றம் பொருந்தும்."
+        "en": "For a polynomial p(x) and a linear divisor ux + v with u ≠ 0, the remainder is p(−v/u). For x − a this is p(a).",
+        "ta": "பல்லுறுப்புக்கோவை p(x) ஐ ux + v ஆல் வகுக்கும்போது u ≠ 0 எனில் மீதி p(−v/u). x − a ஆல் வகுத்தால் மீதி p(a)."
       },
       "rules": [
         "\\begin{aligned}p(x) \\div (x - a) &\\implies \\text{Remainder} = p(a) \\\\ p(a) = 0 &\\iff (x - a) \\text{ is a factor of } p(x)\\end{aligned}"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "application": {
         "answer": 3,
@@ -188,8 +204,8 @@
       "source": "site/data/g9-algebra-chapter.js",
       "type": "formula",
       "intro": {
-        "en": "Never forget the cross terms: (a + b)² ≠ a² + b² and (a + b)³ ≠ a³ + b³.",
-        "ta": "நடு உறுப்புகளை மறக்காதீர்கள்: (a + b)² ≠ a² + b², (a + b)³ ≠ a³ + b³."
+        "en": "Include the cross terms. The square adds 2ab to a² + b². The cube adds 3ab(a + b) to a³ + b³. That last term vanishes even for nonzero a and b if a = −b.",
+        "ta": "குறுக்கு உறுப்புகளைச் சேர்க்கவும். வர்க்கத்தில் a² + b² உடன் 2ab ஐயும் கனத்தில் a³ + b³ உடன் 3ab(a + b) ஐயும் கூட்டுக. a = −b எனில் இரண்டும் பூச்சியமற்றவையாக இருந்தாலும் கடைசி உறுப்பு பூச்சியமாகும்."
       },
       "rules": [
         "\\begin{aligned}(a+b+c)^2 &= a^2+b^2+c^2+2(ab+bc+ca) \\\\ (a+b)^3 &= a^3+b^3+3ab(a+b) \\\\ a^3+b^3+c^3-3abc &= (a+b+c)(a^2+b^2+c^2-ab-bc-ca)\\end{aligned}",
@@ -198,7 +214,7 @@
         "a^3\\pm b^3=(a\\pm b)(a^2\\mp ab+b^2)"
       ],
       "conditions": null,
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "ideas": [
         {
@@ -213,6 +229,20 @@
             "en": "In a square, count the two cross products. In a difference of squares they cancel.",
             "ta": "வர்க்கத்தில் இரண்டு குறுக்குப் பெருக்கற்பலன்களையும் சேர்க்கவும். வர்க்கங்களின் வித்தியாசத்தில் அவை நீங்கும்."
           }
+        },
+        {
+          "id": "product",
+          "type": "formula",
+          "title": {
+            "en": "Products of binomials",
+            "ta": "ஈருறுப்புக் கோவைகளின் பெருக்கல்"
+          },
+          "tex": "\\begin{aligned}(x+a)(x+b)&=x^2+(a+b)x+ab\\\\(x+a)(x+b)(x+c)&=x^3+(a+b+c)x^2\\\\&\\quad+(ab+bc+ca)x+abc\\end{aligned}",
+          "text": {
+            "en": "An identity holds for every allowed substitution. Use equal constants for a cube, or all equal to −a for the cube of x−a. In the three-cubes identity a+b+c = 0 gives a³+b³+c³ = 3abc.",
+            "ta": "அனுமதித்த எல்லா மதிப்புகளுக்கும் முற்றொருமை பொருந்தும். சம மாறிலிகளைக் கொண்டு கனத்தையும் மூன்றையும் −a என வைத்து x−a இன் கனத்தையும் பெறுக. மூன்று கனங்களின் முற்றொருமையில் a+b+c = 0 எனில் a³+b³+c³ = 3abc."
+          },
+          "supplement": true
         }
       ],
       "entries": [
@@ -243,7 +273,7 @@
         "en": "For splitting the middle term, the two parts must sum to b and have product ac. A real quadratic need not have real linear factors.",
         "ta": "நடு உறுப்பைப் பிரிக்கத் தேர்ந்தெடுக்கும் எண்களின் கூடுதல் b, பெருக்கற்பலன் ac. எல்லா இருபடிக் கோவைகளுக்கும் மெய் நேரியல் காரணிகள் இருப்பதில்லை."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "entries": [
         "g9-ch3-factorisation-r1"
@@ -270,8 +300,24 @@
         "en": "The divisor cannot be the zero polynomial.",
         "ta": "வகுக்கும் கோவை பூச்சியப் பல்லுறுப்புக் கோவையாக இருக்கக் கூடாது."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "synthetic",
+          "type": "rule",
+          "title": {
+            "en": "Synthetic division",
+            "ta": "தொகுமுறை வகுத்தல்"
+          },
+          "tex": "",
+          "text": {
+            "en": "For x−a list coefficients in descending powers, inserting zeros for missing powers. Bring down the first. Multiply the running entry by a and add the next coefficient. The final entry is the remainder, earlier ones give the quotient.",
+            "ta": "x−a ஆல் வகுக்க இறங்குபடி கெழுக்களை எழுதுக. விடுபட்ட படிகளுக்குப் பூச்சியம் இடுக. முதற் கெழுவைக் கீழிறக்கி a ஆல் பெருக்கி அடுத்த கெழுவுடன் கூட்டுக. தொடர்ந்தால் இறுதி மதிப்பு மீதி. முந்தியவை ஈவின் கெழுக்கள்."
+          },
+          "supplement": true
+        }
+      ],
       "rulesTa": [
         "p(x) = d(x)\\,q(x) + r(x) \\quad (r(x)=0 \\text{ அல்லது } \\deg r < \\deg d)"
       ],
@@ -300,7 +346,7 @@
         "en": "Use nonnegative integer exponents on the same factor. For a numerical base take a positive integer.",
         "ta": "ஒரே காரணிக்கு எதிர்க்குறியற்ற முழு எண் அடுக்குகளைப் பயன்படுத்துக. எண் அடிமானமாக இருந்தால் மிகை முழு எண்ணை எடுத்துக்கொள்க."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
       "entries": [
         "g9-ch3-gcd-r1"
@@ -328,8 +374,24 @@
         "en": "For two lines in the form ax + by + c = 0, division by D requires D ≠ 0.",
         "ta": "ax + by + c = 0 வடிவிலுள்ள இரு கோடுகளுக்கு D ≠ 0 எனில் மட்டுமே D ஆல் வகுக்கலாம்."
       },
-      "verification": "review-pending",
+      "verification": "source-reviewed",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "systems",
+          "type": "rule",
+          "title": {
+            "en": "One line or a pair of lines",
+            "ta": "ஒரு கோடும் இரு கோடுகளும்"
+          },
+          "tex": "",
+          "text": {
+            "en": "A single real equation ax+by+c = 0 gives a line if a,b are not both zero. Solve a pair by substitution, elimination or intersection. For two lines D ≠ 0 gives one solution. When D = 0, both other determinants zero means coincident lines, otherwise distinct parallel lines.",
+            "ta": "a,b இரண்டும் ஒரே நேரத்தில் பூச்சியமாகாதபோது ax+by+c = 0 ஒரு கோடு. இரு கோடுகளுக்குப் பிரதியிடல், நீக்கல் அல்லது வெட்டுப்புள்ளி முறையைப் பயன்படுத்துக. D ≠ 0 எனில் ஒரே தீர்வு. D = 0 ஆகி மற்ற இரு அணிக்கோவைகளும் பூச்சியமெனில் ஒன்றிய கோடுகள். இல்லையேல் வெவ்வேறு இணைக்கோடுகள்."
+          },
+          "supplement": true
+        }
+      ],
       "entries": [
         "g9-ch3-linear-two-vars-r1",
         "g9-ch3-linear-two-vars-r2"

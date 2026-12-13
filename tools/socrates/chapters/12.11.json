@@ -1,0 +1,337 @@
+{
+  "evidence": {
+    "g12-ch11-random-variables-and-mass-r1": {
+      "pages": {
+        "en": [
+          189
+        ],
+        "ta": [
+          200
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared Definition 11.3 and Theorem 11.1. The events X=x partition the discrete support, so their masses are nonnegative and sum to one."
+    },
+    "g12-ch11-random-variables-and-mass-r2": {
+      "pages": {
+        "en": [
+          191
+        ],
+        "ta": [
+          203
+        ]
+      },
+      "basis": "text",
+      "argument": "Adding disjoint masses for values no greater than t includes any atom at t. Renaming the summation index leaves both definitions unchanged."
+    },
+    "g12-ch11-density-and-cumulative-probability-r1": {
+      "pages": {
+        "en": [
+          199
+        ],
+        "ta": [
+          211
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared Definition 11.6 and Theorem 11.2. The integral over the real line gives total probability one. Use a nonnegative density."
+    },
+    "g12-ch11-density-and-cumulative-probability-r2": {
+      "pages": {
+        "en": [
+          200,
+          201
+        ],
+        "ta": [
+          211,
+          212
+        ]
+      },
+      "basis": "text",
+      "argument": "For a≤b the event X≤b is the disjoint union of X≤a and a<X≤b. Subtract the first probability."
+    },
+    "g12-ch11-density-and-cumulative-probability-r3": {
+      "pages": {
+        "en": [
+          200
+        ],
+        "ta": [
+          211
+        ]
+      },
+      "basis": "text",
+      "argument": "Integrated the density from negative infinity to the evaluation point. The derivative identity on the card holds at continuity points by the fundamental theorem of calculus."
+    },
+    "g12-ch11-expectation-and-variance-r1": {
+      "pages": {
+        "en": [
+          208
+        ],
+        "ta": [
+          220
+        ]
+      },
+      "basis": "text",
+      "argument": "Compared the discrete branch of the displayed expectation definition. The sum weights each value by its mass and assumes a well-defined expectation."
+    },
+    "g12-ch11-expectation-and-variance-r2": {
+      "pages": {
+        "en": [
+          209
+        ],
+        "ta": [
+          221
+        ]
+      },
+      "basis": "text",
+      "argument": "For a finite second moment, expanding the squared deviation in the definition gives E[X²]−2μE[X]+μ², which reduces to E[X²]−μ²."
+    },
+    "g12-ch11-expectation-and-variance-r3": {
+      "pages": {
+        "en": [
+          209,
+          210
+        ],
+        "ta": [
+          221,
+          222
+        ]
+      },
+      "basis": "text",
+      "argument": "Subtracting the transformed mean removes the additive constant. Squared deviations scale by a², giving the identity for finite variance."
+    },
+    "g12-ch11-expectation-and-variance-density-mean": {
+      "pages": {
+        "en": [
+          208
+        ],
+        "ta": [
+          220
+        ]
+      },
+      "basis": "text",
+      "argument": "For a continuous distribution with density, weight each real value by that density and integrate. A finite expectation requires absolute integrability of the weighted value."
+    },
+    "g12-ch11-bernoulli-and-binomial-r1": {
+      "pages": {
+        "en": [
+          218
+        ],
+        "ta": [
+          230
+        ]
+      },
+      "basis": "text",
+      "argument": "Choose k out of n independent trials for success and multiply by the common probability of the resulting sequence. At p=0 or p=1 use the corresponding degenerate distribution."
+    },
+    "g12-ch11-bernoulli-and-binomial-r2": {
+      "pages": {
+        "en": [
+          218
+        ],
+        "ta": [
+          230
+        ]
+      },
+      "basis": "text",
+      "argument": "A sum of n independent indicators with the same success probability p has mean np and variance np(1−p). The witness compares this with the distribution for small n."
+    },
+    "g12-ch11-random-variables-and-mass-variable": {
+      "pages": {
+        "en": [
+          184,
+          188
+        ],
+        "ta": [
+          195,
+          200
+        ]
+      },
+      "basis": "text",
+      "argument": "For two fair independent tosses HT and TH both give a count of one, with combined probability one half."
+    },
+    "g12-ch11-random-variables-and-mass-jump": {
+      "pages": {
+        "en": [
+          191,
+          192,
+          195
+        ],
+        "ta": [
+          203,
+          204,
+          207
+        ]
+      },
+      "basis": "text",
+      "argument": "The left limit counts outcomes strictly below t. The difference includes exactly equality."
+    },
+    "g12-ch11-density-and-cumulative-probability-continuous": {
+      "pages": {
+        "en": [
+          199,
+          200,
+          201
+        ],
+        "ta": [
+          211,
+          212
+        ]
+      },
+      "basis": "text",
+      "argument": "Width one half times height two gives unit area. At a jump of the density the derivative need not exist."
+    },
+    "g12-ch11-expectation-and-variance-transform": {
+      "pages": {
+        "en": [
+          208,
+          209,
+          210
+        ],
+        "ta": [
+          220,
+          221,
+          222
+        ]
+      },
+      "basis": "text",
+      "argument": "Group equal outputs and sum the weights. Linearity uses total mass one. Centring gives the variance formula."
+    },
+    "g12-ch11-bernoulli-and-binomial-bernoulli": {
+      "pages": {
+        "en": [
+          215,
+          216
+        ],
+        "ta": [
+          227,
+          228
+        ]
+      },
+      "basis": "text",
+      "argument": "B²=B gives the second moment. Setting a=b collapses the distribution."
+    },
+    "g12-ch11-bernoulli-and-binomial-count": {
+      "pages": {
+        "en": [
+          217,
+          218,
+          220
+        ],
+        "ta": [
+          229,
+          230,
+          232
+        ]
+      },
+      "basis": "text",
+      "argument": "Each arrangement with k successes has the same probability. Independence removes covariance terms."
+    }
+  },
+  "add": {
+    "g12-ch11-random-variables-and-mass": [
+      {
+        "id": "variable",
+        "type": "definition",
+        "title": {
+          "en": "Random variable and discrete support",
+          "ta": "சமவாய்ப்பு மாறியும் தனிநிலை மதிப்புகளும்"
+        },
+        "tex": "X:\\Omega\\to\\mathbb R",
+        "text": {
+          "en": "Assign one number to each outcome. A discrete variable has finite or countably many possible values. Several outcomes may share a value, so add their probabilities.",
+          "ta": "ஒவ்வொரு விளைவுக்கும் ஓர் எண்ணை ஒதுக்குக. தனிநிலைச் சமவாய்ப்பு மாறிக்கு முடிவுறு அல்லது எண்ணத்தக்க மதிப்புகள் உண்டு. ஒரே மதிப்பைத் தரும் விளைவுகளின் நிகழ்தகவுகளைக் கூட்டுக."
+        }
+      },
+      {
+        "id": "jump",
+        "type": "rule",
+        "title": {
+          "en": "Mass from a jump",
+          "ta": "குவிவுப் பரவலின் தாவலிலிருந்து நிறை"
+        },
+        "tex": "p(t)=F(t)-F(t^-)",
+        "text": {
+          "en": "Subtract the left limit. A distribution function is nondecreasing and right continuous with limiting values zero and one at the two infinities.",
+          "ta": "இடப்பக்க எல்லையைக் கழிக்கவும். குவிவுப் பரவல் சார்பு இறங்காது. வலப்புறத் தொடர்ச்சி உடையது. குறை மற்றும் மிகை முடிவிலிகளில் எல்லைகள் முறையே பூச்சியம், ஒன்று."
+        }
+      }
+    ],
+    "g12-ch11-density-and-cumulative-probability": [
+      {
+        "id": "continuous",
+        "type": "definition",
+        "title": {
+          "en": "Continuous variable with density",
+          "ta": "அடர்த்தியுள்ள தொடர்ச்சியான சமவாய்ப்பு மாறி"
+        },
+        "tex": "P(X=t)=0",
+        "text": {
+          "en": "With a density, probability is area over a set. Single points have no area. A density can exceed one, as for a uniform density of two on [0,½]. Recover it by differentiating the CDF where the density is continuous.",
+          "ta": "அடர்த்தி இருந்தால் நிகழ்தகவு பரப்பாகும். தனிப்புள்ளிக்குப் பரப்பில்லை. [0,½] இல் சீரான அடர்த்தி இரண்டு ஆகலாம். அடர்த்தி தொடரும் இடங்களில் குவிவுப் பரவல் சார்பை வகையிட்டு அதைப் பெறலாம்."
+        }
+      }
+    ],
+    "g12-ch11-expectation-and-variance": [
+      {
+        "id": "transform",
+        "type": "theorem",
+        "title": {
+          "en": "Expectation of a function",
+          "ta": "சார்பின் கணித எதிர்பார்ப்பு"
+        },
+        "tex": "\\begin{aligned}E[g(X)]&=\\sum_x g(x)p(x)\\\\ E[aX+b]&=aE[X]+b\\\\\\sigma&=\\sqrt{E[(X-\\mu)^2]}\\end{aligned}",
+        "text": {
+          "en": "For a density replace the sum by the integral of g times the density. Require absolute integrability for finite expectation and a finite second moment for standard deviation.",
+          "ta": "அடர்த்தி இருப்பின் g மற்றும் அடர்த்தியின் பெருக்கலைத் தொகையிடுக. முடிவுறு எதிர்பார்ப்புக்குத் தனிமதிப்பின் எதிர்பார்ப்பும் திட்டவிலக்கத்துக்கு இரண்டாம் தருணமும் முடிவுற வேண்டும்."
+        }
+      }
+    ],
+    "g12-ch11-bernoulli-and-binomial": [
+      {
+        "id": "bernoulli",
+        "type": "definition",
+        "title": {
+          "en": "One point, two points and Bernoulli",
+          "ta": "ஒரு புள்ளி, இரு புள்ளி மற்றும் பெர்னோலி பரவல்கள்"
+        },
+        "tex": "P(B=1)=p,\\quad P(B=0)=1-p",
+        "text": {
+          "en": "One success indicator has mean p and variance p(1−p). For values a,b use a+(b−a)B. A fixed value has variance zero.",
+          "ta": "ஒரு வெற்றிக் குறிகாட்டியின் சராசரி p, பரவற்படி p(1−p). a,b மதிப்புகளுக்கு a+(b−a)B ஐப் பயன்படுத்துக. ஒரே நிலையான மதிப்பின் பரவற்படி பூச்சியம்."
+        }
+      },
+      {
+        "id": "count",
+        "type": "definition",
+        "title": {
+          "en": "Binomial count",
+          "ta": "ஈருறுப்பு வெற்றி எண்ணிக்கை"
+        },
+        "tex": "X=B_1+\\cdots+B_n",
+        "text": {
+          "en": "Count successes in a fixed number of independent trials with the same probability p. At p = 0 or 1 the count is fixed. Sampling without replacement generally changes the probabilities.",
+          "ta": "ஒரே வெற்றி நிகழ்தகவு p கொண்ட குறிப்பிட்ட எண்ணிக்கையான சார்பற்ற முயற்சிகளில் வெற்றிகளை எண்ணுக. p = 0 அல்லது 1 எனில் எண்ணிக்கை மாறாது. மீண்டும் வைக்காமல் எடுத்தால் பொதுவாக நிகழ்தகவுகள் மாறும்."
+        }
+      }
+    ]
+  },
+  "notes": {},
+  "numbered": {
+    "d1": "g12-ch11-random-variables-and-mass-variable",
+    "d2": "g12-ch11-random-variables-and-mass-variable",
+    "d5": "g12-ch11-density-and-cumulative-probability-continuous",
+    "d10": "g12-ch11-bernoulli-and-binomial-bernoulli",
+    "d11": "g12-ch11-bernoulli-and-binomial-count",
+    "t3": "g12-ch11-expectation-and-variance-transform",
+    "d3": "g12-ch11-random-variables-and-mass-r1",
+    "d4": "g12-ch11-random-variables-and-mass-r2",
+    "d6": "g12-ch11-density-and-cumulative-probability-r1",
+    "d7": "g12-ch11-density-and-cumulative-probability-r3",
+    "d8": "g12-ch11-expectation-and-variance-r1",
+    "d9": "g12-ch11-expectation-and-variance-r2",
+    "d12": "g12-ch11-bernoulli-and-binomial-r1",
+    "t1": "g12-ch11-random-variables-and-mass-r1",
+    "t2": "g12-ch11-density-and-cumulative-probability-r1"
+  }
+}

@@ -1,0 +1,465 @@
+{
+  "evidence": {
+    "g10-ch3-linear-3vars-r1": {
+      "pages": {
+        "en": [
+          93,
+          94,
+          95
+        ],
+        "ta": [
+          94,
+          95,
+          96
+        ]
+      },
+      "basis": "text",
+      "argument": "Elimination combines rows to remove a variable at each pivot. A consistent system needs three independent pivots to give a unique triple."
+    },
+    "g10-ch3-poly-gcd-r1": {
+      "pages": {
+        "en": [
+          99,
+          100
+        ],
+        "ta": [
+          100,
+          101
+        ]
+      },
+      "basis": "text",
+      "argument": "Cancel the leading term using the nonzero divisor and repeat over a field. Each nonzero remainder step lowers the degree."
+    },
+    "g10-ch3-poly-lcm-law-r1": {
+      "pages": {
+        "en": [
+          101,
+          103
+        ],
+        "ta": [
+          103,
+          104
+        ]
+      },
+      "basis": "text",
+      "argument": "For each irreducible factor minimum and maximum exponents add to their total. Units must be matched to get equality and not just proportionality."
+    },
+    "g10-ch3-rational-excluded-r1": {
+      "pages": {
+        "en": [
+          104,
+          105
+        ],
+        "ta": [
+          106,
+          107
+        ]
+      },
+      "basis": "text",
+      "argument": "A rational expression is defined precisely where its original denominator is nonzero, even after cancelling a common factor."
+    },
+    "g10-ch3-rational-ops-r1": {
+      "pages": {
+        "en": [
+          106,
+          107
+        ],
+        "ta": [
+          107,
+          108
+        ]
+      },
+      "basis": "text",
+      "argument": "Invert the nonzero divisor with original denominators also nonzero. Distribute the subtraction sign across both numerator terms in the second example."
+    },
+    "g10-ch3-poly-sqrt-r1": {
+      "pages": {
+        "en": [
+          109,
+          110,
+          111
+        ],
+        "ta": [
+          111,
+          112,
+          113
+        ]
+      },
+      "basis": "application",
+      "argument": "A nonzero square has even irreducible multiplicities and positive leading coefficient. Pairing factors proves sufficiency. The principal root of x² at −2 is 2."
+    },
+    "g10-ch3-quad-form-r1": {
+      "pages": {
+        "en": [
+          112,
+          113,
+          125
+        ],
+        "ta": [
+          115,
+          116,
+          127
+        ]
+      },
+      "basis": "text",
+      "argument": "Divide the quadratic by a≠0 and compare the coefficients with the expansion of the two root factors."
+    },
+    "g10-ch3-quad-solve-r1": {
+      "pages": {
+        "en": [
+          118
+        ],
+        "ta": [
+          120
+        ]
+      },
+      "basis": "text",
+      "argument": "Completing the square gives (2ax+b)² = b²−4ac. Require nonzero a, and nonnegative discriminant for real roots. Check both signs."
+    },
+    "g10-ch3-discriminant-r1": {
+      "pages": {
+        "en": [
+          123
+        ],
+        "ta": [
+          125
+        ]
+      },
+      "basis": "text",
+      "argument": "Completing the square gives (2ax+b)² equal to the discriminant. Its sign distinguishes two, one or zero distinct real roots."
+    },
+    "g10-ch3-roots-coeff-r1": {
+      "pages": {
+        "en": [
+          125,
+          126
+        ],
+        "ta": [
+          127,
+          128
+        ]
+      },
+      "basis": "application",
+      "argument": "Expand symmetric sums. Rational expressions in roots require nonzero denominators, so a zero constant term precludes summing both reciprocals."
+    },
+    "g10-ch3-variations-r1": {
+      "pages": {
+        "en": [
+          130,
+          132,
+          133
+        ],
+        "ta": [
+          132,
+          134,
+          135
+        ]
+      },
+      "basis": "text",
+      "argument": "For nonzero x division gives the direct ratio or the inverse product form. Direct proportionality extends to x=0."
+    },
+    "g10-ch3-quad-graphs-r1": {
+      "pages": {
+        "en": [
+          140,
+          141
+        ],
+        "ta": [
+          142,
+          143
+        ]
+      },
+      "basis": "application",
+      "argument": "For drawn polynomial P and target Q, equate P with P−kQ where k is the ratio of leading coefficients. It is nonzero. Thus intersections solve Q=0, even at tangency."
+    },
+    "g10-ch3-matrix-types-r1": {
+      "pages": {
+        "en": [
+          144,
+          145,
+          148
+        ],
+        "ta": [
+          146,
+          147,
+          150
+        ]
+      },
+      "basis": "text",
+      "argument": "Transposition sends entry ij to ji and exchanges the two dimensions."
+    },
+    "g10-ch3-matrix-types-vectors": {
+      "pages": {
+        "en": [
+          145,
+          146
+        ],
+        "ta": [
+          148
+        ]
+      },
+      "basis": "text",
+      "argument": "The examples have orders one by two and two by one. One by one meets both tests."
+    },
+    "g10-ch3-matrix-types-square": {
+      "pages": {
+        "en": [
+          146,
+          147
+        ],
+        "ta": [
+          148,
+          149,
+          150
+        ]
+      },
+      "basis": "text",
+      "argument": "The first example has two rows and two columns. Each of the six entries in the rectangular example is zero."
+    },
+    "g10-ch3-matrix-types-diagonal": {
+      "pages": {
+        "en": [
+          146,
+          147
+        ],
+        "ta": [
+          149
+        ]
+      },
+      "basis": "text",
+      "argument": "Off-diagonal entries vanish. Setting a and b equal gives a scalar matrix. Taking both to be one gives the identity."
+    },
+    "g10-ch3-matrix-types-triangular": {
+      "pages": {
+        "en": [
+          148
+        ],
+        "ta": [
+          150
+        ]
+      },
+      "basis": "text",
+      "argument": "The (1,2) entry vanishes in L and (2,1) in U. With b zero each example meets both criteria."
+    },
+    "g10-ch3-matrix-types-equal": {
+      "pages": {
+        "en": [
+          148
+        ],
+        "ta": [
+          150
+        ]
+      },
+      "basis": "text",
+      "argument": "The same order ensures the same index set. Equality of each coordinate is necessary and sufficient for matrix equality."
+    },
+    "g10-ch3-matrix-ops-r1": {
+      "pages": {
+        "en": [
+          155,
+          156
+        ],
+        "ta": [
+          158,
+          159
+        ]
+      },
+      "basis": "text",
+      "argument": "Each product entry sums over the shared dimension. For two by two matrix units E12 and E21 their products in opposite orders are E11 and E22."
+    },
+    "g10-ch3-matrix-ops-transpose": {
+      "pages": {
+        "en": [
+          148,
+          155,
+          156
+        ],
+        "ta": [
+          150,
+          158,
+          159
+        ]
+      },
+      "basis": "application",
+      "argument": "Entry ij of the transpose is the dot product of row j of A with column i of B, also entry ij of the reversed transposed product."
+    },
+    "g10-ch3-matrix-ops-scale": {
+      "pages": {
+        "en": [
+          151,
+          152,
+          153
+        ],
+        "ta": [
+          153,
+          154,
+          155,
+          156
+        ]
+      },
+      "basis": "text",
+      "argument": "Entrywise linear operations. Scaling by negative one and adding the original matrix cancels every entry."
+    },
+    "g10-ch3-linear-3vars-cases": {
+      "pages": {
+        "en": [
+          94,
+          95,
+          96
+        ],
+        "ta": [
+          95,
+          96,
+          97
+        ]
+      },
+      "basis": "text",
+      "argument": "Back substitution determines pivot variables for each free assignment. An inconsistent row has no possible assignment."
+    },
+    "g10-ch3-rational-ops-common": {
+      "pages": {
+        "en": [
+          106,
+          107,
+          108
+        ],
+        "ta": [
+          107,
+          108,
+          109
+        ]
+      },
+      "basis": "text",
+      "argument": "Multiply through by qs on the original domain and compare numerators."
+    },
+    "g10-ch3-poly-sqrt-division": {
+      "pages": {
+        "en": [
+          111
+        ],
+        "ta": [
+          113
+        ]
+      },
+      "basis": "text",
+      "argument": "Expansion gives the amount to subtract. A nonzero final remainder fails the exact polynomial-square test."
+    },
+    "g10-ch3-quad-solve-square": {
+      "pages": {
+        "en": [
+          115,
+          116,
+          117,
+          118
+        ],
+        "ta": [
+          117,
+          118,
+          119,
+          120
+        ]
+      },
+      "basis": "text",
+      "argument": "Subtract the right side to get four times a times the original polynomial. At a=0 this transformation loses information."
+    },
+    "g10-ch3-matrix-ops-algebra": {
+      "pages": {
+        "en": [
+          147,
+          149,
+          153,
+          155,
+          156
+        ],
+        "ta": [
+          149,
+          151,
+          156,
+          158,
+          159
+        ]
+      },
+      "basis": "text",
+      "argument": "Expand each entry using a row and column. Complementary diagonal projections multiply to zero."
+    }
+  },
+  "add": {
+    "g10-ch3-linear-3vars": [
+      {
+        "id": "cases",
+        "type": "rule",
+        "title": {
+          "en": "Classifying a system",
+          "ta": "சமன்பாட்டுத் தொகுப்பின் தீர்வுகள்"
+        },
+        "tex": "",
+        "text": {
+          "en": "Eliminate with reversible steps. A contradiction such as 0 = 1 rules out solutions. Otherwise a pivot for every unknown gives one solution and any free variable gives infinitely many real solutions. One redundant row alone cannot rule out a contradiction elsewhere.",
+          "ta": "மீளக்கூடிய படிகளால் நீக்குக. 0 = 1 போன்ற முரண்பாட்டுக்குத் தீர்வு இல்லை. முரண்பாடின்றி ஒவ்வொரு மாறிக்கும் முன்னணி உறுப்பு இருந்தால் ஒரே தீர்வு. கட்டற்ற மாறி இருந்தால் எண்ணற்ற மெய்த் தீர்வுகள். ஒரு மிகைச் சமன்பாடு மட்டும் பிற முரண்பாடுகளை விலக்காது."
+        }
+      }
+    ],
+    "g10-ch3-rational-ops": [
+      {
+        "id": "common",
+        "type": "formula",
+        "title": {
+          "en": "Common denominators and products",
+          "ta": "பொதுப் பகுதியும் பெருக்கலும்"
+        },
+        "tex": "\\frac pq\\pm\\frac rs=\\frac{ps\\pm rq}{qs},\\qquad\\frac pq\\frac rs=\\frac{pr}{qs}",
+        "text": {
+          "en": "Keep both original denominators nonzero. A least common denominator may simplify the work. Cancel factors only, never individual terms of a sum.",
+          "ta": "மூலப் பகுதிகள் இரண்டும் பூச்சியமல்ல. மீச்சிறு பொதுப் பகுதி வேலையை எளிதாக்கும். பொதுக் காரணிகளை மட்டுமே நீக்குக. கூட்டலின் தனி உறுப்புகளை நீக்காதீர்."
+        }
+      }
+    ],
+    "g10-ch3-poly-sqrt": [
+      {
+        "id": "division",
+        "type": "rule",
+        "title": {
+          "en": "Square root by division",
+          "ta": "வகுத்தல் முறையில் வர்க்கமூலம்"
+        },
+        "tex": "(u+v)^2-u^2=(2u+v)v",
+        "text": {
+          "en": "Order terms in descending powers. After taking the leading square root u, choose the next term v by dividing the leading remainder term by the leading term of 2u. Subtract the displayed correction and repeat with u+v. Verify by squaring.",
+          "ta": "இறங்குபடி எழுதுக. முதல் வர்க்கமூலம் u எனில் மீதியின் முதல் உறுப்பை 2u இன் முதல் உறுப்பால் வகுத்து v ஐப் பெறுக. காட்டிய திருத்தத்தைக் கழித்து u+v உடன் தொடர்க. வர்க்கப்படுத்திச் சரிபார்க்கவும்."
+        }
+      }
+    ],
+    "g10-ch3-quad-solve": [
+      {
+        "id": "square",
+        "type": "formula",
+        "title": {
+          "en": "Completing the square",
+          "ta": "முழு வர்க்கமாக மாற்றுதல்"
+        },
+        "tex": "(2ax+b)^2=b^2-4ac",
+        "text": {
+          "en": "For a nonzero quadratic coefficient use this equivalent equation or factor and set each factor to zero in turn. If a is zero solve bx+c = 0 separately. When b also vanishes test whether c is zero.",
+          "ta": "a பூச்சியமல்ல எனில் இச்சமன்பாட்டைப் பயன்படுத்தலாம் அல்லது காரணிப்படுத்தி ஒவ்வொரு காரணியையும் பூச்சியத்துக்குச் சமப்படுத்தலாம். a பூச்சியமெனில் bx+c = 0 ஐத் தீர்க்கவும். b உம் பூச்சியமெனில் c பூச்சியமா எனச் சோதிக்கவும்."
+        }
+      }
+    ],
+    "g10-ch3-matrix-ops": [
+      {
+        "id": "algebra",
+        "type": "rule",
+        "title": {
+          "en": "Identity and matrix laws",
+          "ta": "சமனி அணியும் அணி விதிகளும்"
+        },
+        "tex": "\\begin{aligned}(AB)_{ij}&=\\sum_k a_{ik}b_{kj}\\\\I_m A&=AI_n=A\\\\A+(-A)&=O\\\\A(B+C)&=AB+AC\\end{aligned}",
+        "text": {
+          "en": "For A of order m by n use identity matrices with ones only on their main diagonal. Match dimensions. Addition commutes, both operations associate and multiplication distributes on either side. A zero product need not have a zero factor.",
+          "ta": "m × n வரிசை A க்கு முதன்மை மூலைவிட்டத்தில் மட்டும் ஒன்றுகளுள்ள சமனி அணிகளைப் பயன்படுத்துக. வரிசைகள் பொருந்த வேண்டும். கூட்டல் பரிமாற்றுப் பண்புடையது. இரு செயல்களுக்கும் சேர்ப்புப் பண்பு உண்டு. இருபுறமும் பங்கீட்டு விதி பொருந்தும். பெருக்கற்பலன் பூச்சியமாக இருந்தாலும் காரணிகள் பூச்சியமாக வேண்டியதில்லை."
+        }
+      }
+    ]
+  },
+  "notes": {},
+  "numbered": {}
+}
