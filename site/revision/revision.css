@@ -152,3 +152,18 @@ dialog button+button{margin-left:.5rem}
 details[open]{min-width:0}
 .modes,.toolbar,.actions,.reveal{position:relative;z-index:1}
 @media(max-width:23rem){nav:lang(ta){gap:0 .25rem;font-size:.76rem}nav:lang(ta) a+a:before{margin-right:.25rem}}
+/* Keep compound relations such as the negated equals sign indivisible.
+   Conditions in parentheses may start a continuation line. */
+#sheet .math-line>.mrel{display:inline-block;white-space:nowrap}
+#sheet .math-line>.mspace+.mopen::before{content:"\200b"}
+.row>button,.toolbar>button{min-width:44px}
+.toolbar>.saved{min-width:60px}
+main{container-type:inline-size}
+@container (max-width:18rem){
+ .heading,.row,.actions{flex-wrap:wrap}
+ .modes,.recall,.recall:lang(ta){grid-template-columns:minmax(0,1fr)}
+ .paper .row,.prompt{display:grid;grid-template-columns:minmax(0,1fr) 44px}
+ .prompt>div{grid-column:1/-1;grid-row:2}
+ .prompt .bookmark{grid-column:2;grid-row:1}
+ .heading .tile{align-self:flex-start}
+}

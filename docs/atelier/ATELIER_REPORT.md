@@ -19,3 +19,9 @@ Forgot is due after ten minutes, Unsure after one day. Consecutive Got it rating
 Stage with the production flags and commands in .github/workflows/cloudflare-direct.yml. Set SITE to the staged URL ending in /site/. Run node tools/socrates/notebook.cjs, node tools/socrates/atelier.cjs, node tools/socrates/records.cjs, ONLY_REVISION=1 node tools/socrates/browser.cjs and node tools/socrates/offline.cjs. Provide OUT for tools/signature/fit.cjs and EVIDENCE for tools/signature/optics.cjs. The latter uses actual revision control SVGs and the original chapter and determinant paths at three pixel densities.
 
 Rollout is gated on verified PROJECT FRESH, mandatory checks and a fresh comparison to latest main. No active FRESH implementation was found in main, branch listings or hosted PRs at baseline. No activation policy changes are part of this branch.
+
+## Bench checks
+
+The first staged reader passed 116 chapter, language and type-size combinations at 320px (100% and 125%) with 2,364 measured math nodes. A separate enlarged-text test found the inverse and elementary row operations could scroll at 200%. The follow-up keeps negated equals signs together, permits a line break before a condition, and restores 44px bookmark targets. The browser journey now guards these cases. Home and both lesson readers use the unchanged production SVG source.
+
+[Contact sheet](contact-1.png) and [paint data](bounds.json) cover 774 measurements including 24, 32, 48, 64 and production slots at 1×, 2× and 3×. The 20 chapter motifs and determinant measured 82.5–83.75% coverage, with minimum clearance 39/480 (8.125%). The new control paths live in site/revision/revision.js. Bookmark, brain, chevron, eye-off, reset, close and uncertainty icons complement the shared book, search, eye, hint, arrows and check. The original 40px directory tile and 44/52px chapter tiles are used. The compact functional controls use separate inline spacing.
