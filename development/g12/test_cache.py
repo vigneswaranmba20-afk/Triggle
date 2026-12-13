@@ -9,11 +9,22 @@ import shutil
 import tempfile
 import threading
 from http.server import ThreadingHTTPServer
+from urllib.parse import parse_qs, urlsplit
 from playwright.sync_api import expect, sync_playwright
 from test_browser import Silent
 
 
 class Fresh(Silent):
+    def do_GET(self):
+        target = urlsplit(self.path)
+        if target.path == '/site/g12-preview/revision/index.html':
+            self.send_response(308)
+            self.send_header('Location', target.path.removesuffix('index.html') +
+                             ('?' + target.query if target.query else ''))
+            self.end_headers()
+            return
+        super().do_GET()
+
     def end_headers(self):
         self.send_header('Cache-Control','no-store')
         super().end_headers()
@@ -21,7 +32,7 @@ class Fresh(Silent):
 
 def run(bundle):
     with tempfile.TemporaryDirectory() as scratch:
-        root=Path(scratch)/'preview'
+        root=Path(scratch)/'site'/'g12-preview'
         shutil.copytree(bundle,root)
         manifest=json.loads((root/'manifest.webmanifest').read_text())
         assert manifest['scope']==manifest['start_url']=='./' and manifest['display']=='standalone'
@@ -34,13 +45,13 @@ def run(bundle):
         previous=re.sub(r"(const CACHE=PREFIX\+')[0-9a-f]{16}(')",r"\g<1>old-test-revision\2",current)
         assert previous!=current
         worker.write_text(previous)
-        origin=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Fresh,directory=str(root)))
+        origin=ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Fresh,directory=scratch))
         threading.Thread(target=origin.serve_forever,daemon=True).start()
         try:
             with sync_playwright() as pw:
                 browser=pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or None)
                 ctx=browser.new_context();p=ctx.new_page()
-                base=f'http://127.0.0.1:{origin.server_port}/'
+                base=f'http://127.0.0.1:{origin.server_port}/site/g12-preview/'
                 fallback='g12-ch11-example-11.22'
                 overlay='g12-ch1-ex1.6-q3-iii'
                 p.goto(base+'#'+fallback)
@@ -49,6 +60,17 @@ def run(bundle):
                 expect(p.locator('#deep')).to_have_attribute('open', '')
                 p.wait_for_function('!!navigator.serviceWorker.controller')
                 p.evaluate("""async()=>{const c=await caches.open('unrelated-student-cache');await c.put('./sentinel',new Response('keep'));}""")
+                if (root/'revision/index.html').is_file():
+                    # Model an already cached followed redirect before upgrade.
+                    assert p.evaluate("""async()=>{
+                        const key=(await caches.keys()).find(k=>k.endsWith('old-test-revision'));
+                        const cache=await caches.open(key);
+                        const legacy=new URL('./revision/index.html',location.href);
+                        const response=await fetch(legacy,{cache:'reload'});
+                        if(!response.ok || !response.redirected)return false;
+                        await cache.put(legacy,response);
+                        return (await cache.match(legacy)).redirected;
+                    }""")
                 worker.write_text(current)
                 p.evaluate('async()=>{const r=await navigator.serviceWorker.ready;await r.update();}')
                 p.evaluate("""async()=>{const deadline=Date.now()+15000;while(Date.now()<deadline){const keys=await caches.keys();if(navigator.serviceWorker.controller&&keys.filter(k=>k.startsWith('samacheer-g12-preview-')).length===1&&!keys.some(k=>k.endsWith('old-test-revision')))return;await new Promise(r=>setTimeout(r,50));}throw new Error('Timed out waiting for SW cache migration');}""")
@@ -67,6 +89,22 @@ def run(bundle):
                 p.locator('.vp-toggle [data-mode="detailed"]').click()
                 expect(p.locator('.vp-panel')).to_have_attribute('data-mode', 'detailed')
                 assert p.locator('.answer .katex').count()
+                if (root/'revision/g12-ch1.json').is_file():
+                    topic=json.loads((root/'revision/g12-ch1.json').read_text())['topics'][0]['id']
+                    for offline in (False, True):
+                        ctx.set_offline(offline)
+                        for entry in ('revision/index.html','revision/'):
+                            for lang in ('en','ta'):
+                                p.goto(base+entry+'?grade=12&chapter=1&lang='+lang+'#'+topic)
+                                expect(p.locator('article .katex').first).to_be_visible()
+                                expect(p.locator('html')).to_have_attribute('lang',lang)
+                                expect(p.locator('article').first).to_have_attribute('id',topic)
+                                target=urlsplit(p.url)
+                                assert target.path=='/site/g12-preview/revision/'
+                                assert parse_qs(target.query)=={'grade':['12'],'chapter':['1'],'lang':[lang]}
+                                assert target.fragment==topic
+                                assert p.locator('.katex-error').count()==0
+                    print('PASS Grade 12 revision alias and canonical URL, migrated cache, bilingual chapter and topic anchors online/offline.')
                 browser.close()
         finally:origin.shutdown();origin.server_close()
     print('PASS service-worker migration, unrelated cache preservation, installed manifest metadata, and offline Tamil routes with open explanation and Detailed Mode.')
