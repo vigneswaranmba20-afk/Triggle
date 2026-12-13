@@ -874,7 +874,7 @@
         if(sharedLayout&&kind==='concepts'){
           const revision=document.createElement('a');
           revision.href='./revision/index.html?grade='+grade+'&chapter='+chapter.number+'&lang='+lang;
-          revision.className='hub-section-card revision-entry';
+          revision.className='hub-revision-link revision-entry';
           revision.innerHTML='<span class="hub-section-icon" aria-hidden="true">'+(window.TriggleGlyph?.icon('solution')||'')+'</span><strong>'+
             (ta?'சூத்திரங்களும் மீள்பார்வையும்':'Formulas &amp; Revision')+'</strong>';
           grid.append(revision);

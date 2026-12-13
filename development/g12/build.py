@@ -105,7 +105,9 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
     else:
         (out/'independent-practice.js').unlink(missing_ok=True)
     site=REPO/'site'; assets=site/'assets'
-    if infinity_review or prism_fusion_review or socrates:
+    # The revision catalogue follows the Fusion journey. The standalone
+    # Infinity review has a different order for the complex-number lessons.
+    if prism_fusion_review or socrates:
         revision = out / 'revision'
         shutil.copytree(HERE / 'revision', revision, dirs_exist_ok=True)
         for name in ['revision.css', 'index.html', 'revision.js', 'explore.mjs']:

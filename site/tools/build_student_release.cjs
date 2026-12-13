@@ -435,7 +435,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const styles = [...html.matchAll(cssTag)].map(match => 'assets/'+match[1]);
   // Keep reader-only rules out of the homepage download. Version and
   // cache them alongside each visited chapter for offline direct links.
-  const readerFiles = new Set(['assets/g12-question-header.css','assets/zen-reader.css']);
+  const readerFiles = new Set(['assets/g12-question-header.css','assets/zen-reader.css','assets/socrates-study.css']);
   const readerStyle = writeAsset('reader','css',styles.filter(file=>readerFiles.has(file)).map(read).join('\n'));
   const css = styles.filter(file=>!readerFiles.has(file)).map(read).join('\n');
   assert(!/^\s*@import\b/m.test(css), 'CSS imports require separate files');

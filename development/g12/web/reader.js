@@ -697,7 +697,7 @@ function home(){
       chHub.append(chapterHubCard(ch.padStart(2,'0'),'chapter-'+ch,EQUATION_ICON,title[lang],meta));
     }
   }
-  if(window.InfinityReview){
+  if(window.InfinityReview&&window.TriggleStudy){
     const index=el('a',T('Formulas & Revision →','சூத்திரங்களும் மீள்பார்வையும் →'),'revision-entry');
     index.href='./revision/index.html?grade=12&lang='+lang;
     root.append(index);

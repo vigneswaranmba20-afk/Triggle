@@ -73,9 +73,14 @@ window.InfinityReview = (() => {
     conceptsTile.classList.add('study-concepts');
     if (examplesTile) examplesTile.classList.add('study-examples');
     practiceTile.classList.add('study-practice');
-    const revisionTile=hubTile('',BOOK_ICON,T('Formulas & Revision','சூத்திரங்களும் மீள்பார்வையும்'),T('Memory Test','நினைவுச் சோதனை'));
-    revisionTile.href='./revision/index.html?grade=12&chapter='+chapter+'&lang='+lang;
-    paths.append(conceptsTile,revisionTile, ...(examplesTile ? [examplesTile] : []), practiceTile);
+    paths.append(conceptsTile);
+    if (window.TriggleStudy) {
+      const revisionTile = hubTile('', BOOK_ICON, T('Formulas & Revision', 'சூத்திரங்களும் மீள்பார்வையும்'), T('Memory Test', 'நினைவுச் சோதனை'));
+      revisionTile.href = './revision/index.html?grade=12&chapter=' + chapter + '&lang=' + lang;
+      paths.append(revisionTile);
+    }
+    if (examplesTile) paths.append(examplesTile);
+    paths.append(practiceTile);
     section.querySelector('.section-links')?.remove();
     section.querySelector('h2.section').before(paths);
   }

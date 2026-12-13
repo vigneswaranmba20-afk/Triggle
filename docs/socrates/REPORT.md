@@ -1,0 +1,94 @@
+# SOCRATES V5.1 and MNEMOSYNE
+
+## Release decision
+
+**Draft, release held.** [PR 668](https://github.com/vigneswaranmba20-afk/Triggle/pull/668) implements the candidate on top of `61ad1ba6`. Its implementation commit is [7bad0045](https://github.com/vigneswaranmba20-afk/Triggle/commit/7bad0045cedc00ff097e05b84fd620762d2df955). The repository browser gate and [risk-based CI](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/49051438779) were running at the time of this snapshot. Item-level reconciliation with both prescribed editions is incomplete. No merge, Cloudflare production deployment, live revision URL or live commit validation is claimed. The existing Grade 12 release settings and content holds remain in place.
+
+## Engineering coverage
+
+| Grade | Chapter revision routes tested / expected | Numbered sections mapped | Existing lesson routes integrated | New numerical applications | Linked or retained applications | Revision records |
+| --- | --- | --- | --- | --- | --- | --- |
+| 9 | 9 / 9 | 58 | 58 | 50 | 8 | 88 |
+| 10 | 8 / 8 | 56 | 97 | 97 | 0 | 110 |
+| 12 | 12 / 12 | 91 | 63 | 10 | 53 | 190 |
+| Total | 29 / 29 | 205 | 218 | 157 | 61 | 388 |
+
+All three grade indexes passed English and Tamil navigation checks. All 218 inventoried routes have the shared learning architecture. Zero inventoried routes remain outside it. All 218 still carry a review flag for educational completeness. The number of missing microconcepts is undetermined.
+
+- [Lesson inventory](coverage.json) records stable routes, source modules, English and Tamil titles, existing teaching and check signals, applications, revision IDs and review status. Existing renderer fields are evidence of availability. A missing field does not prove a lesson lacks that material.
+- [Chapter audit](revision-audit.json) links the 2025 source hashes and opening pages to individual section candidates and chapter-specific uncertainties. There are 192 section numbers with native tags and 13 with supplemental cross-references. Ten of the latter are introductions. Matrix sections 1.3, 1.4 and 1.5 are linked to row operations, solution methods and consistency. Check the actual content before treating these mappings as complete.
+- The stored classification gives 302 formula records, 21 theorem records, 37 definition records, 25 rules and 3 tables. An aligned expression may contain several equations. **Zero records in any category carry full bilingual source and mathematical sign-off.** The 388 records passed link checks. Spot checks and bounded mathematical tests cover a subset of statements.
+- Runtime packs are emitted from the existing lesson sources plus original qualifications and summaries in [tools/socrates](../../tools/socrates). Revision and the lesson extension share these packs. The legacy renderers still own their original explanations and diagrams. No new official exercise transcriptions were introduced.
+
+## What changed
+
+Concepts is the default. Explore opens the active topic with a return control. The reader reuses 196 existing interactive lesson views in a focused panel. It lazy-loads 22 custom topic views for set membership and distinct counts, complex arithmetic, powers, conjugates, roots, loci, rotations and polynomial graphs. These share a small number of models. The 196 views do not represent 196 newly authored simulations. A number of legacy views still initialize with their host lessons and are visible there too.
+
+Students can try 157 new short numerical checks with a conceptual hint, a second clue and a solution. Forty-two have an explicit wrong-answer mapping. A separate zero answer for the repeated-digit task distinguishes an empty set from a present digit. The existing repeated-letter check explains both distractors. Other wrong values use a clue. Grade 12 reuses 53 existing multiple-choice items with their option feedback and Grade 9 retains eight existing transfer paths. Existing knowledge checks remain in place. The new numerical checks also serve as applications. A separate second unfamiliar question for every microconcept has not been established.
+
+Quick Revision opens to readable content with a topic selector and concept links. Memory Test hides the body, permits reveal and self-rating and keeps session state by chapter. Reset clears the chapter. Full student outcomes remain unmeasured.
+
+## Evidence
+
+- The eight applicable English and Tamil Drive PDFs matched the SHA-256 records in the [2025 manifest](../reference-library/2025-user-textbook-manifest.json). Checked imprints, chapter starts and selected source pages. Source text extraction has Tamil glyph and mathematical layout limitations. PDF images were inspected selectively. The audit lists remaining checks by chapter. Source access and chapter mapping alone cannot verify all definitions, theorem hypotheses and examples.
+- Corrected the implicit Euler relation, its nonzero derivative condition, the constant and excluded factors in separation of variables, and the origin-centred circle tangent distance. Independent tests covered 157 answer keys, 405 complex-root cases, 4,096 set triples, 729 vector triples and the two standard-angle tables. See [math.mjs](../../tools/socrates/math.mjs) for exact bounds. Some answers use a direct expected value. These checks do not constitute a proof of every identity in the books.
+- The repository unit suite passed. Exact fidelity passed for 30 bilingual Grade 9 Exercise 1.1 subparts. ATHENA checked 155 routes and 12 video records. Infinity checked 34 bilingual lessons, 19 legacy routes, 146 original MCQs and 584 options, 53 concept checks and 250 textbook metadata records. Its 84 recorded holds remain.
+- Chromium passed 250 route cases covering lessons, chapters and indexes. The sweep exercised both languages at 320, 360, 375, 390, 412, 430, 768 and 1280 CSS pixels on lessons and chapter sheets. It checked page width, rendered mathematics, keyboard tab operation, application feedback and Memory Test. The last four supplementary records affected three Grade 12 chapters. All 19 affected route cases passed a repeat sweep.
+- The navigation test passed 64 English and Tamil paths through chapter and grade entries and three cached offline chapter reloads, one per grade. The state test passed 63 graph states, empty and singleton state separation, answer retention, direct links and a simulated failure to import the new lab. Browser Back and Forward were exercised on three pilot lessons. The local production-mode Cloudflare check passed 34 mobile paths, cache migration, 37 offline question links and app relaunch before the final four Grade 12 entries. Production remains untested for this change.
+- Engineering inspection included English and Tamil screenshots from all grades. No formal assistive-technology audit, educational expert sign-off or student study was performed. Remaining work includes full mathematical and Tamil review, checking prerequisite and counterexample coverage, diagram bounds and labels across every native state, complete lazy loading where appropriate and release regression gates. No score is awarded against the 9.8 target.
+
+## Performance comparison
+
+Five alternating cold Chromium contexts per build at 390 pixels, localhost, service workers blocked. The comparison was between a staged build of the production branch and the first candidate. Other regression tests were active. Times are median navigation load events. They exclude subsequent asynchronous completion. Body sizes are browser-reported encoded bytes, including chapter resources.
+
+| Lesson | Baseline bytes | Candidate bytes | First run ms | Lighter-load repeat ms | Repeat JS heap estimate in MB |
+| --- | --- | --- | --- | --- | --- |
+| Grade 9 set types | 4,888,363 | 4,925,865 | 358 → 356 | 198 → 260 | 19.3 → 20.5 |
+| Grade 10 ratios | 3,927,458 | 3,968,444 | 251 → 342 | 210 → 234 | 15.2 → 18.2 |
+| Grade 12 polar form | 8,929,699 | 8,961,161 | 439 → 417 | 297 → 330 | 24.5 → 26.0 |
+
+The new Explore module was absent before tab selection. Script-tag response bytes on the two younger-grade samples were unchanged at 56,343. The Grade 12 script subtotal rose from 5,134,923 to 5,147,095. The browser attributes some bundled requests to other initiators. Observed load time differences vary in sign and size between runs. The additional chapter fetch, DOM work and larger payload merit monitoring on a low-cost phone. This is a local estimate, with no live field timing or responsiveness certification.
+
+## Regression repairs after the first CI run
+
+The first [quality run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/49051438779) and [Grade 10 Chapter 2 run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/49051438782) found failures. The release was held. The [Cloudflare job](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/49051438742) on the pull request was a preflight only.
+
+- The homepage exceeded its gzip CSS limit by 163 bytes. Moving the new lesson rules to the reader bundle brought the initial retest to 89,498 bytes against 90,000. SpeedGuard passed that retest.
+- Moving the grade index link after the chapter list restored keyboard order. The chapter link immediately after Concepts is a separate document link, distinct from the existing section-switch buttons. The directory navigation retest passed at 320, 390 and 1280 pixels.
+- Repeated summaries pushed Special Series and Statistics controls too far down. Special Series already leads with its rule, and Statistics now keeps its summary beside the result.
+- A retained lesson hidden behind an exercise could consume browser Back. The study handler now checks the lesson is displayed. The new targeted regression covers exercise-to-lesson returns in both languages.
+- The standalone Infinity review uses a different topic sequence. Revision now follows the Fusion reader and stays out of the standalone build. The two builds produced identical question payloads.
+- Larger text exposed inline-math, Tamil wrapping and spatial input issues. The 390-pixel matrix test was reproduced locally and the targeted layout retest passed. The extended 320-pixel check at 200% text passed all 63 Grade 12 lessons in both languages. The three pilot topics and their chapter and directory routes passed a repeat sweep after these repairs.
+
+## Candidate paths
+
+These are paths on the locally staged candidate. They are not verified live links. For Tamil use `lang=ta` in the query before any hash.
+
+| Grade | Index | Sample revision | Sample concept |
+| --- | --- | --- | --- |
+| 9 | `/site/revision/index.html?grade=9` | `/site/revision/index.html?grade=9&chapter=1#types` | `/site/?class=9&chapter=g9-ch1&section=concepts&concept=2` |
+| 10 | `/site/revision/index.html?grade=10` | `/site/revision/index.html?grade=10&chapter=6#g10-ch6-trig-ratios` | `/site/?class=10&chapter=g10-ch6&section=concepts&concept=0` |
+| 12 | `/site/g12-preview/revision/index.html?grade=12` | `/site/g12-preview/revision/index.html?grade=12&chapter=2#complex-lab-6` | `/site/g12-preview/#complex-lab-6` |
+
+## Follow-up measurement
+
+Time a student finding the singleton definition and the secant identity from the open revision sheet, with a five-second target for each. Ask them to distinguish where tangent and cotangent are undefined, use the appropriate identity in an unfamiliar problem without a hint, then repeat after a delay. Record navigation errors, time, language and explanation quality separately for Concepts and Revision.
+
+## Reproduction
+
+Run with repository dependencies and Chromium installed. Serve a normal production-mode student build locally. Use the same build settings on the baseline and candidate for the benchmark.
+
+```sh
+node tools/socrates/catalogue.cjs --check
+node tools/socrates/math.mjs
+export SITE=http://localhost:3219/site/
+SWEEP=1 node tools/socrates/browser.cjs
+node tools/socrates/navigation.cjs
+node tools/socrates/state.cjs
+node tools/socrates/return.cjs
+node tools/socrates/zoom.cjs
+BASE=http://localhost:3210/site/ node tools/socrates/benchmark.cjs
+npm test
+node site/tools/test_exact_textbook_fidelity.cjs
+npm run test:browser
+```

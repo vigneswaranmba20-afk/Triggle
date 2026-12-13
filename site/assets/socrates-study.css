@@ -9,7 +9,7 @@
 .study-tools :focus-visible,.study-experiment :focus-visible,.revision-entry:focus-visible{outline:3px solid #a85c09;outline-offset:2px}
 .study-tools .study-lead{padding:.35rem 0 .5rem;border-bottom:1px solid #d9e5dc}
 .study-tools .study-lead a{font-size:.9rem}
-.study-tools .study-equation,.study-experiment .study-equation{max-width:100%;padding:.4rem 0;overflow:auto}
+.study-tools .study-equation,.study-experiment .study-equation{max-width:100%;padding:.4rem 0;overflow:auto;contain:paint;isolation:isolate}
 .study-equation .katex-display{margin:.25em 0;width:max-content;min-width:100%}
 .study-experiment .study-prompt{font-weight:650;color:#164f3c}
 .study-experiment label{display:block;margin:.45rem 0}
@@ -28,3 +28,4 @@
 .study-apply .study-actions button:has(.study-equation){overflow:auto}
 .study-lead .study-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.2rem}
 .study-lead section{scroll-margin-top:5rem}
+.study-tools[data-topic="g10-ch2-special"] .study-tabs{margin:0;padding:0}

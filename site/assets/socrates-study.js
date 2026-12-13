@@ -94,7 +94,8 @@
       const custom=id==='types'||grade===12&&[2,3].includes(chapter);
       const lead=el('div','study-lead');
       lead.id='idea-'+id;
-      const showSummary=grade!==12&&!panel.querySelector('.g10ch4-studio');
+      // Special Series already starts with the same rule and a live example.
+      const showSummary=grade!==12&&id!=='g10-ch2-special'&&!panel.querySelector('.g10ch4-studio');
       if(showSummary){
         lead.append(prose(topic.intro[lang]));
         const first=(ta&&topic.rulesTa||topic.rules)[0];
@@ -133,7 +134,11 @@
       const bottom=panel.querySelector('.concept-nav-bottom');
       if(bottom)bottom.before(link);else panel.append(link);
       link.className='revision-entry';
-      if(lead.childElementCount)tools.append(lead);
+      // The statistics studio already opens with the concept definition.
+      // Put the summary beside the result so the controls stay in reach.
+      const statsResult=panel.querySelector('[data-stats-result]');
+      if(statsResult)statsResult.after(lead);
+      else if(lead.childElementCount)tools.append(lead);
       if(!native&&!custom)return;
       tools.dataset.topic=id;
       const tabs=el('div','study-tabs'),lab=el('section','study-experiment');
@@ -198,7 +203,9 @@
       }
       current={tools,restore(){
         const x=requested();
-        if(!tools.isConnected||!panel.closest('body')||panel.closest('[data-view="index"]'))return false;
+        // The main reader retains its hidden chapter while a linked exercise
+        // is on screen. Only intercept history inside the visible lesson.
+        if(!tools.isConnected||!tools.getClientRects().length||panel.closest('[data-view="index"]'))return false;
         const url=new URL(location.href);
         if(grade===12?topic.route!==url.hash:!topic.route.split('?')[1].split('&').every(kv=>{
           const [k,v]=kv.split('=');return url.searchParams.get(k)===v;

@@ -524,3 +524,11 @@ body.g9-math-first #lessonCard :focus { scroll-margin-block: 6rem; }
     font-size: min(1em,1rem) !important;
   }
 }
+/* Revision navigates to a separate document. The chapter buttons switch sections. */
+.chapter-hub[data-study="chapter"] .hub-revision-link {
+  display:flex; min-width:0; min-height:44px; align-items:flex-start;
+  flex-direction:column; gap:6px; padding:.75rem; border:1px solid var(--study-line,#d5ded8);
+  border-radius:14px; background:#fffefa; color:var(--study-ink);
+  font-size:.98rem; line-height:1.35; overflow-wrap:anywhere; text-decoration:none;
+}
+.chapter-hub[data-study="chapter"] .hub-revision-link:hover { border-color:var(--study-forest); }
