@@ -11,6 +11,7 @@ let count=0;
  p.setDefaultTimeout(15000);p.on('pageerror',e=>fail.push([p.url(),e.message]));
  for(let r;r=tests.shift();){
  if(process.env.PILOT&&!['types','complex-lab-2','complex-lab-1','g12-ch4-reciprocal-trig-inverses','g10-ch3-discriminant','lab-0'].includes(r.id))continue;
+ if(process.env.IDS&&!process.env.IDS.split(',').includes(r.id))continue;
  const url=base+(r.grade===12?'g12-preview/':'');
  try{
  await p.goto(url+(rev?'revision/?grade='+r.grade+'&chapter='+r.chapter:r.grade===12?'?lang=en'+r.route:r.route+'&lang=en'));
@@ -20,7 +21,11 @@ let count=0;
  for(const zoom of (process.env.NORMAL?[100]:[100,125])){
  const data=await p.evaluate(async({zoom,rev})=>{
  document.documentElement.style.fontSize=zoom+'%';
- await document.fonts.ready;await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+ // Layout at the requested size must precede fonts.ready. ResizeObserver
+ // runs after animation callbacks, immediately before the frame is painted.
+ document.documentElement.getBoundingClientRect();
+ await document.fonts.ready;
+ for(let i=0;i<3;i++)await new Promise(requestAnimationFrame);
  const nodes=document.querySelectorAll(rev?'article .math,article p .katex':'.study-equation,.fusion-concept-brief .formula,.concept-rule .formula,.study-help,.study-options button,.study-tabs button,.study-lead p .katex');
  const bad=[];
  for(const n of nodes){
@@ -28,14 +33,14 @@ let count=0;
  const x=n.scrollWidth-n.clientWidth,y=n.scrollHeight-n.clientHeight;
  const text=n.querySelector('annotation')?.textContent||n.textContent.slice(0,65);
  const inline=n.matches('.katex')&&n.getBoundingClientRect().width>n.closest('p').clientWidth+1;
- if(x>1||y>1||inline)bad.push([n.closest('article')?.id||n.className,text,x,y,inline]);
+ if(x>1||y>1||inline)bad.push([n.closest('article')?.id||n.className,text,x,y,inline,n.querySelector('.katex-html')?.dataset.flow,n.clientWidth,n.parentElement.className]);
  }
  const page=document.documentElement.scrollWidth-innerWidth;
  if(page>1)bad.push(['page','page',page]);
  return {bad,n:nodes.length,page,mathErrors:document.querySelectorAll('.katex-error').length};
  },{zoom,rev});
  count+=data.n;out.push({id:r.id,lang,zoom,...data});
- if(data.mathErrors||data.bad.length)console.log(r.id,lang,zoom,JSON.stringify(data.bad).slice(0,300));
+ if(data.mathErrors||data.bad.length)console.log(r.id,lang,zoom,JSON.stringify(data.bad));
  }
  }
  }catch(e){console.log(e.message);fail.push([r.id,e.message])}

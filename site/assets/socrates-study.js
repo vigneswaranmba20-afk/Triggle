@@ -7,22 +7,30 @@
     toggles?.abort();
     const controller=toggles=new AbortController();
     const {fit}=window.TriggleMathFlow;
-    {
-      if(controller.signal.aborted||!tools.isConnected)return;
-      let last;
-      const update=()=>{if(tools.isConnected)fit(panel);else resize.disconnect()};
-      resize=new ResizeObserver(()=>{
-        const key=panel.clientWidth+'-'+getComputedStyle(document.documentElement).fontSize;
-        if(last!==key){last=key;update()}
-      });
-      resize.observe(panel);
-      panel.addEventListener('toggle',update,{capture:true,signal:controller.signal});
-      for(const event of ['click','input','change']){
-        panel.addEventListener(event,()=>requestAnimationFrame(update),{signal:controller.signal});
-      }
-      update();
-      document.fonts.ready.then(()=>{if(!controller.signal.aborted)update()});
+    if(!tools.isConnected)return;
+    let last;
+    const update=()=>{
+      if(controller.signal.aborted)return;
+      if(tools.isConnected)fit(panel);else controller.abort();
+    };
+    resize=new ResizeObserver(()=>{
+      const key=panel.clientWidth+'-'+getComputedStyle(document.documentElement).fontSize;
+      if(last!==key){last=key;update()}
+    });
+    resize.observe(panel);
+    const textScale=new MutationObserver(update);
+    textScale.observe(document.documentElement,{attributes:true,attributeFilter:['style']});
+    controller.signal.addEventListener('abort',()=>{textScale.disconnect();resize.disconnect()},{once:true});
+    // A lesson can sit in a fixed-height workspace. Its visible contents
+    // still change size when the student increases the browser text size.
+    resize.observe(tools);
+    document.fonts.addEventListener('loadingdone',update,{signal:controller.signal});
+    panel.addEventListener('toggle',update,{capture:true,signal:controller.signal});
+    for(const event of ['click','input','change']){
+      panel.addEventListener(event,()=>requestAnimationFrame(update),{signal:controller.signal});
     }
+    update();
+    document.fonts.ready.then(update);
   }
   const el=(tag,cls,text)=>{
     const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n;
@@ -58,7 +66,11 @@
         const following=next.nextElementSibling;group.append(next);next=following;
       }
     }
-    const card=brief.querySelector('.study-rule-card,.concept-rule')||brief;
+    let card=brief.querySelector('.study-rule-card,.concept-rule');
+    if(!card&&['g9-ch3-what-is-polynomial','g10-ch6-trig-ratios'].includes(id)){
+      card=el('div','study-rule-card');brief.append(card);
+    }
+    card ||= brief;
     const sample=(description,tex)=>{
       const block=el('div','study-sample');
       block.append(prose(description),formula(tex));card.append(block);
@@ -79,6 +91,34 @@
       block.append(prose(reason));card.append(block);
     };
     switch(id){
+      case 'g9-ch3-what-is-polynomial':
+        sample(t('Read the power of each term. The largest power is the degree.',
+          'ஒவ்வோர் உறுப்பின் அடுக்கையும் காண்க. மிகப் பெரிய அடுக்கே பல்லுறுப்புக்கோவையின் படி.'),'4x^3-2x+7');
+        parts([t('Degree','படி'),'3'],[t('Coefficient of x','x இன் கெழு'),'-2']);
+        break;
+      case 'g10-ch3-matrix-ops':
+        sample(t('The three columns of the first matrix match the three rows of the second.',
+          'முதல் அணியின் நிரல்களின் எண்ணிக்கையும் இரண்டாம் அணியின் நிரைகளின் எண்ணிக்கையும் மூன்று.'),'A_{2\\times3}B_{3\\times4}=(AB)_{2\\times4}');
+        break;
+      case 'g10-ch6-trig-ratios':
+        sample(t('In a right triangle, the side opposite the acute angle is 3 units long. The hypotenuse is 5 units long.',
+          'ஒரு செங்கோண முக்கோணத்தில் குறுங்கோணத்திற்கு எதிர்ப்பக்கம் 3 அலகுகள். கர்ணம் 5 அலகுகள்.'),'\\sin\\theta=\\dfrac35');
+        break;
+      case 'g12-ch6-vector-projection':
+        sample(t('The component of «(3,4)» along the negative horizontal unit vector is negative.',
+          'எதிர்மறை கிடைத் திசையில் உள்ள அலகு வெக்டரில் «(3,4)» இன் கூறு எதிர்க்குறி உடையது.'),'(3,4)\\cdot(-1,0)=-3');
+        break;
+      case 'g12-ch7-secant-to-tangent':
+        sample(t('For «f(x)=x^2» at «x=2», cancel the nonzero increment before taking the limit.',
+          '«f(x)=x^2», «x=2» எனில், எல்லை காணும் முன் பூச்சியமற்ற மிகையைச் சுருக்குக.'),
+          '\\dfrac{(2+h)^2-4}{h}=4+h,\\quad h\\ne0');
+        parts([t('Secant','வெட்டுக்கோடு'),'h=1:\\quad m=5'],[t('Tangent','தொடுகோடு'),"f'(2)=4"]);
+        break;
+      case 'g12-ch9-signed-area-and-definite-integral':
+        sample(t('For «y=x», the two triangles have equal areas. Their signed contributions cancel.',
+          '«y=x» எனில் இரு முக்கோணங்களின் பரப்பளவுகளும் சமம். எதிரெதிர்க் குறிகளால் அவற்றின் கூடுதல் பூச்சியம்.'),
+          '\\int_{-1}^{1}x\\,dx=-\\dfrac12+\\dfrac12=0');
+        break;
       case 'complex-lab-2':{
         card.prepend(el('strong','',t('Key identity','முக்கிய முற்றொருமை')));
         parts([t('Real part','மெய்ப் பகுதி'),'ac-bd'],[t('Imaginary coefficient','கற்பனை அலகின் கெழு'),'ad+bc']);
@@ -100,7 +140,7 @@
         contrast('n(\\{0\\})=0','n(\\{0\\})=1',t('Zero is a member. The empty set has no members.','பூச்சியம் ஓர் உறுப்பு. வெற்றுக் கணத்தில் உறுப்புகளே இல்லை.'));
         break;
       case 'g10-ch3-discriminant':
-        sample(t('For «x^2-4x+4=0», the two roots coincide at «2».','«x^2-4x+4=0» இன் இரு மூலங்களும் «2» ஆகும்.'),'\\Delta=(-4)^2-4(1)(4)=0');
+        sample(t('For «x^2+2x+5=0», a negative discriminant rules out real roots.','«x^2+2x+5=0» இல் பிரித்தறிகாட்டி எதிர்மறை என்பதால் மெய் மூலங்கள் இல்லை.'),'\\Delta=2^2-4(1)(5)=-16');
         break;
       case 'lab-0':{
         const label=el('div','study-determinant',t('Determinant','அணிக்கோவை'));

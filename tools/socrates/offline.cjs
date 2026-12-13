@@ -27,6 +27,7 @@ async function test(browser,grade){
     const ids=entries.map(r=>r.id);
     for(const lang of ['en','ta']){
      if(lang==='ta')await p.locator('#language').click();
+     assert(await p.evaluate(()=>Array.from(document.styleSheets).some(s=>s.href?.endsWith('/socrates-study.css'))),'Shared math layout must be available offline');
      assert.equal(await p.locator('html').getAttribute('lang'),lang);
      assert.equal(await p.locator('.katex-error').count(),0);
      if(n){
