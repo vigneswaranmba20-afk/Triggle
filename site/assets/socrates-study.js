@@ -254,15 +254,17 @@
         toggle.id='help-'+id+'-'+i;
         body.id='study-help-'+id+'-'+i;
         toggle.setAttribute('aria-controls',body.id);
-        toggle.onclick=()=>show(body.hidden?i:-1);
+        toggle.onclick=()=>show(toggle.getAttribute('aria-expanded')==='true'?-1:i);
         row.append(toggle);region.append(body);
         return {toggle,body};
       });
       function show(active){
         controls.forEach(({toggle,body},i)=>{
           const expanded=i===active;
-          if(body.hidden===expanded)body.hidden=!expanded;
           if(toggle.getAttribute('aria-expanded')!==String(expanded)){
+            // Keep visibility local to this disclosure. The global [hidden]
+            // selectors also control the entire reader and chapter shell.
+            body.setAttribute('aria-hidden',String(!expanded));
             toggle.setAttribute('aria-expanded',String(expanded));
           }
         });

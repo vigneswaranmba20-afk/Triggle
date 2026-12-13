@@ -52,6 +52,7 @@ body:has(main[data-study="manuscript"]),body:has(main[data-study="index"]),body:
 .study-apply [data-result=incorrect],.study-apply .study-options button[data-result=incorrect]{color:var(--text-incorrect);background:var(--surface-incorrect);border-color:currentColor}
 .study-help-row{grid-template-columns:repeat(auto-fit,minmax(min(100%,5.3rem),1fr));gap:.35rem}
 .study-help-row .study-help{min-height:48px;font-size:.84rem}
+.study-help-panel>[aria-hidden=true]{display:none!important}
 .study-help-panel p{padding:.6rem .75rem;background:white;border-inline-start:3px solid var(--brand-gold)}
 @container (max-width:23rem){.study-help-row .study-help .ver-icon{display:none}}
 @container (max-width:15rem){.study-apply .study-options{grid-template-columns:minmax(0,1fr)}}

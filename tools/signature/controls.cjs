@@ -54,7 +54,11 @@ async function run(b,id,lang){
           }
           for(const [i,h] of [...n.querySelectorAll('.study-help')].entries()){
             const panel=document.getElementById(h.getAttribute('aria-controls'));
-            if(!panel||panel.hidden===(active===i)||!panel.textContent.trim()||h.type!=='button'||h.getAttribute('aria-expanded')!==String(active===i)||!h.innerText.trim()||h.querySelector('svg:not([aria-hidden=true])'))bad.push(['help',i]);
+            const expanded=active===i;
+            if(!panel||panel.getAttribute('aria-hidden')!==String(!expanded)||
+                Boolean(panel.getClientRects().length)!==expanded||
+                (getComputedStyle(panel).display==='none')===expanded||
+                !panel.textContent.trim()||h.type!=='button'||h.getAttribute('aria-expanded')!==String(active===i)||!h.innerText.trim()||h.querySelector('svg:not([aria-hidden=true])'))bad.push(['help',i]);
             top.push(h.getBoundingClientRect().top);
           }
           if(zoom===100&&Math.max(...top)-Math.min(...top)>1)bad.push('toolbar split');
