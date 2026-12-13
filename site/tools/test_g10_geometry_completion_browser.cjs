@@ -1,6 +1,7 @@
 'use strict';
 
 const assert = require('node:assert/strict');
+const {numberedChoices} = require('./guru_choice_fixtures.cjs');
 const {chromium} = require('playwright');
 const {server, launchOptions} = require('./dashboard_test_support.cjs');
 const {items:clarifications} = require('../data/textbook-fidelity/aegis-2025-source-clarifications.json');
@@ -41,7 +42,7 @@ async function checkQuestion(page, row, lang) {
     };
   });
   assert.equal(layout.prompt,row.textbookPrompt[lang],row.id+' '+lang);
-  assert.deepEqual(layout.choices,row.textbookChoices?.[lang] || []);
+  assert.deepEqual(layout.choices,numberedChoices(row.textbookChoices?.[lang] || [],lang));
   assert.equal(layout.errors,0,row.id+' KaTeX');
   assert.ok(!layout.overflow && !layout.clipped,row.id+' unclipped math and page layout');
   assert.ok(layout.final && layout.reasons.length,row.id+' worked solution and final answer');

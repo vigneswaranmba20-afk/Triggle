@@ -32,9 +32,14 @@
       if(controller.signal.aborted)return;
       if(tools.isConnected)fit(panel);else controller.abort();
     };
+    // Fitting math can resize the observed panel. Defer writes until
+    // WebKit has delivered all observations for the current frame.
+    const scheduleFit=()=>{
+      if(!frame)frame=requestAnimationFrame(()=>{frame=0;update()});
+    };
     resize=new ResizeObserver(()=>{
       const key=panel.clientWidth+'-'+getComputedStyle(document.documentElement).fontSize;
-      if(last!==key){last=key;update()}
+      if(last!==key){last=key;scheduleFit()}
     });
     resize.observe(panel);
     const textScale=new MutationObserver(update);
@@ -48,12 +53,10 @@
     for(const event of ['click','input','change']){
       panel.addEventListener(event,e=>{
         // Help opens and measures its own panel synchronously.
-        if(frame||e.target.closest?.('.study-help'))return;
-        frame=requestAnimationFrame(()=>{frame=0;update()});
+        if(!e.target.closest?.('.study-help'))scheduleFit();
       },{signal:controller.signal});
     }
-    // ResizeObserver runs before the first paint. Subsequent font loads
-    // are covered by loadingdone, without a second forced layout.
+    scheduleFit();
   }
   const el=(tag,cls,text)=>{
     const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n;
@@ -474,5 +477,46 @@
       current.restore();
     }).catch(error=>{packs.delete(key);console.warn('Study extension unavailable',error)});
   }
-  window.TriggleStudy={lesson,restore:()=>current?.restore()};
+  // Some legacy choices already contain a printed prefix. Only remove a
+  // matching positional label, never a number inside structured mathematics.
+  function choiceBody(value,index){
+    const labels=[String(index+1),'ABCD'[index],'அஆஇஈ'[index]];
+    const first=Array.isArray(value)?value[0]:value;
+    if(typeof first!=='string')return value;
+    const match=first.match(/^\s*\((.)\)\s+/u);
+    if(!match||!labels.includes(match[1]))return value;
+    const rest=first.slice(match[0].length);
+    return Array.isArray(value)?[rest,...value.slice(1)]:rest||value;
+  }
+  function fitChoices(group){
+    group.classList.add('textbook-options');
+    let previous;
+    const fit=()=>{
+      if(!group.isConnected||!group.clientWidth||group.children.length!==4)return;
+      const width=group.clientWidth;
+      if(previous===width)return;
+      previous=width;
+      group.classList.add('measuring-choices');
+      const widest=Math.max(...Array.from(group.children,node=>node.getBoundingClientRect().width));
+      group.classList.remove('measuring-choices');
+      const gap=parseFloat(getComputedStyle(group).columnGap)||0;
+      const columns=[4,2,1].find(count=>count*widest+(count-1)*gap<=width)||1;
+      group.style.gridTemplateColumns='repeat('+columns+',minmax(0,1fr))';
+    };
+    // Changing column count also changes the height reported by WebKit.
+    if(typeof ResizeObserver==='function'){
+      const observer=new ResizeObserver(()=>{
+        if(!group.isConnected){observer.disconnect();return}
+        if(group.clientWidth!==previous)requestAnimationFrame(fit);
+      });
+      observer.observe(group);
+    }
+    // Measure as soon as navigation has attached the prompt. Both direct
+    // and practice entry must present the same grid before the first paint.
+    queueMicrotask(()=>{
+      fit();
+      document.fonts?.ready.then(()=>{previous=undefined;fit();});
+    });
+  }
+  window.TriggleStudy={lesson,choiceBody,fitChoices,restore:()=>current?.restore()};
 })();

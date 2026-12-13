@@ -570,3 +570,14 @@ main[data-route] :is(.infinity-panel,.fusion-powers,.fusion-diagram,.infinity-pa
 /* Keep the original tile border and include its two pixels in the paint grid. */
 .chapter-hub-card .hub-tile-icon .ver-icon { width:100%; height:100% }
 .chapter-title :is(.matrix-mark,.complex-mark) .ver-icon { width:calc(100% + 2px); height:calc(100% + 2px); max-width:none }
+
+.guru-tabs{display:grid;grid-template-columns:1fr 1fr;gap:.3rem;padding:.3rem;background:var(--bond-tint);border-radius:13px;margin-bottom:.7rem}
+.guru-tabs button{font:inherit;font-size:.88rem;min-height:46px;background:transparent;border:0;color:var(--text-primary);border-radius:9px}
+.guru-tabs [aria-selected=true]{background:var(--text-primary);color:white;font-weight:750}
+.guru-stage .katex-display>.katex>.katex-html{white-space:normal}
+.formula .mtable,.formula-inline .mtable,.katex .mtable .mord{white-space:nowrap;overflow-wrap:normal}
+.prompt .adj-ratio,.practice-stem .adj-ratio{margin-inline:.22em;vertical-align:middle;padding-block:.15em}
+.prompt .step:has(>.formula-display-row .mtable){display:flex;flex-wrap:wrap;align-items:center;column-gap:.3em}
+.prompt .step:has(>.formula-display-row .mtable)>*{min-width:0;max-width:100%}
+.options button{border:0;min-height:44px}
+.prompt .step:has(>.formula-display-row .mtable)>.formula-display-row{flex-grow:1}

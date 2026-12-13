@@ -1,5 +1,6 @@
 'use strict';
 const assert = require('node:assert/strict');
+const {numberedChoices} = require('./guru_choice_fixtures.cjs');
 const {chromium} = require('playwright');
 const {server, launchOptions} = require('./dashboard_test_support.cjs');
 const {items} = require('../data/textbook-fidelity/g10-ch8-ex8-5.json');
@@ -40,7 +41,7 @@ const {items} = require('../data/textbook-fidelity/g10-ch8-ex8-5.json');
             };
           });
           assert.equal(actual.prompt, row.textbookPrompt[lang], row.id + ' prompt ' + lang);
-          assert.deepEqual(actual.choices, row.textbookChoices[lang], row.id + ' choices ' + lang);
+          assert.deepEqual(actual.choices, numberedChoices(row.textbookChoices[lang],lang), row.id + ' choices ' + lang);
           assert.equal(actual.typeset, true, row.id + ' KaTeX');
           assert.equal(actual.mathFallbacks, 0, row.id + ' fallbacks');
           assert.equal(actual.overflow, false, row.id + ' viewport ' + width);

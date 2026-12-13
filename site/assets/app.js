@@ -1031,7 +1031,12 @@
     current.choices.forEach((choice,idx)=>{
       const btn=document.createElement('button');btn.type='button';btn.className='triggle-mcq-btn';
       btn.setAttribute('aria-pressed','false');
-      btn.innerHTML=math(choice[lang]||choice.en||'');
+      const value=choice[lang]||choice.en||'';
+      const label=document.createElement('b');
+      label.textContent='('+(idx+1)+')';
+      const body=document.createElement('span');
+      body.innerHTML=math(window.TriggleStudy?.choiceBody?.(value,idx)??value);
+      btn.append(label,body);
       btn.addEventListener('click',()=>{
         if(practice)practice.choice=idx;
         showChoice(btn,idx,true);
@@ -1039,6 +1044,7 @@
       mcqWrap.append(btn);
     });
     $('questionText').append(mcqWrap,feedback);
+    window.TriggleStudy?.fitChoices?.(mcqWrap);
     if(practice?.choice!=null)showChoice(mcqWrap.children[practice.choice],practice.choice,false);
   }
   if(current.dataTable){

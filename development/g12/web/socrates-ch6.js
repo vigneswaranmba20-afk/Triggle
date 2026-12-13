@@ -126,13 +126,51 @@ function renderSocratesQuestion(q,prompt){
     block.dataset.solutionStep=String(number);
     block.append(head);
     if(withFigure)block.append(renderSocratesFigure(q,item));
+    if(!exam&&q.derivations?.[number]){
+      block.classList.add('guru-stage');
+      block.append(...q.derivations[number].map(paragraph));
+    }
     for(const tex of step.math)block.append(math(tex));
     panel.append(block);
+  }
+  let method=0;
+  function methodTabs(){
+    const tabs=el('div','','guru-tabs');
+    tabs.setAttribute('role','tablist');
+    tabs.setAttribute('aria-label',T('Solution method','தீர்க்கும் முறை'));
+    q.walkthroughs.forEach((_,i)=>{
+      const tab=el('button',T('Method ','முறை ')+(i+1));
+      tab.type='button';
+      tab.id='method-'+i;
+      tab.setAttribute('role','tab');
+      tab.setAttribute('aria-selected',String(i===method));
+      tab.setAttribute('aria-controls',panel.id);
+      tab.tabIndex=i===method?0:-1;
+      const select=index=>{
+        method=index;
+        show();
+        document.getElementById('method-'+index).focus({preventScroll:true});
+      };
+      tab.onclick=()=>select(i);
+      tab.onkeydown=e=>{
+        const target={Home:0,End:1,ArrowRight:1-i,ArrowLeft:1-i}[e.key];
+        if(Number.isInteger(target)){e.preventDefault();select(target);}
+      };
+      tabs.append(tab);
+    });
+    panel.setAttribute('role','tabpanel');
+    panel.setAttribute('aria-labelledby','method-'+method);
+    panel.tabIndex=0;
+    panel.before(tabs);
   }
   function show(){
     controls.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===vectorProofMode)));
     panel.replaceChildren();panel.dataset.mode=vectorProofMode;panel.dataset.total=String(total);
     const exam=vectorProofMode==='exam';
+    wrap.querySelector('.guru-tabs')?.remove();
+    for(const attr of ['role','aria-labelledby','tabindex'])panel.removeAttribute(attr);
+    const walk=!exam&&q.walkthroughs?.[method];
+    if(walk&&q.walkthroughs.length===2)methodTabs();
     const slot=placement?.[vectorProofMode];
     const heading=el('div','','vp-exam-heading');heading.append(el('h2',exam?T('Exam-ready solution','தேர்வுக்கான தீர்வு'):T('Understand the solution','தீர்வைப் புரிந்துகொள்க')));
     if(exam)heading.append(el('span',T((item.key||item.historical?'':'Suggested: ')+total+(total===1?' mark':' marks'),(item.key||item.historical?'':'பரிந்துரை: ')+total+(total===1?' மதிப்பெண்':' மதிப்பெண்கள்')),'vp-total'));
@@ -140,14 +178,21 @@ function renderSocratesQuestion(q,prompt){
     if(!exam){
       const plan=el('section','','vp-stage');
       plan.dataset.solutionStage='plan';
-      plan.append(el('h3',T('Understand and plan','புரிந்து திட்டமிடுக')),para(item.planEn,item.planTa));
+      plan.append(el('h3',T('Understand and plan','புரிந்து திட்டமிடுக')),method===1?para(q.alternativePlan.en,q.alternativePlan.ta):para(item.planEn,item.planTa));
       if(slot==='plan')plan.append(renderSocratesFigure(q,item));
       panel.append(plan);
       const carry=el('h3',T('Work through the solution','தீர்வைச் செயல்படுத்துக'));carry.className='sc6-work-heading';panel.append(carry);
     }
-    item.steps.forEach((s,i)=>stage(s[lang]||s.en,s,i+1,exam,slot===i+1));
+    if(walk){
+      walk.forEach((step,i)=>{
+        const section=el('section','','vp-stage guru-stage');
+        section.dataset.solutionStep=String(i+1);
+        section.append(paragraph(step));
+        panel.append(section);
+      });
+    }else item.steps.forEach((s,i)=>stage(s[lang]||s.en,s,i+1,exam,slot===i+1));
     if(!exam){
-      const reason=el('section','','vp-stage');reason.append(el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?')),...q.deep.map(paragraph));panel.append(reason);
+      if(!walk){const reason=el('section','','vp-stage');reason.append(el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?')),...q.deep.map(paragraph));panel.append(reason);}
       const check=el('section','','vp-stage');check.append(el('h3',T('Look back and verify','மீண்டும் பார்த்துச் சரிபார்க்க')),para(item.checkEn,item.checkTa));panel.append(check);
     }else{
       const note=el('aside','','vp-key-note');

@@ -1,0 +1,742 @@
+{
+  "g9-ch2-ex2-q1-i": {
+    "status": "repaired",
+    "reason": "Decimal quotient digits and repeating or terminating remainder",
+    "sha256": "5976543b022ff94febe125db910d6f4b2a61443bdd06fa546d06a0d10425106b"
+  },
+  "g9-ch2-ex2-q1-ii": {
+    "status": "repaired",
+    "reason": "Decimal quotient digits and repeating or terminating remainder",
+    "sha256": "081f1dbec26a575220413488e35c099074253bd55a90a62f72734098e65b8861"
+  },
+  "g9-ch2-ex2-q1-iii": {
+    "status": "repaired",
+    "reason": "Decimal quotient digits and repeating or terminating remainder",
+    "sha256": "76e1c9f8b2a3660ff389a0b0ce125e75241dd394c200c962a537a8142f21a742"
+  },
+  "g9-ch2-ex2-q1-iv": {
+    "status": "repaired",
+    "reason": "Decimal quotient digits and repeating or terminating remainder",
+    "sha256": "f34a97fc12b8f85b9a8e9c7eedce3c05ca03c70c8b52cb636baabee29da92db3"
+  },
+  "g9-ch2-ex2-q2": {
+    "status": "repaired",
+    "reason": "Decimal quotient digits and repeating or terminating remainder",
+    "sha256": "862f6e99ab752e58183cd14e623784277e2d93de30110f1b46538abaf8e80037"
+  },
+  "c10-3-ex3-17-q4": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "6bf85ce9f8411969634c06e923ac0d1f21ef65980c660b6bf0212ee15f7507fe"
+  },
+  "c10-3-ex3-19-q4": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "5db283d48bea2b0eea1653fbc9048741cdd85d178f4f94b7bdb152224194fb48"
+  },
+  "c10-3-ex3-19-q6": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "7d8b47669eed1f89d62c41ae356bad7c5b07fcbe17026079651d880cbf63d7b6"
+  },
+  "c10-3-ex3-19-q5": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "bf24ae4fb994630b34e06781203fb6339e361ce5a3d362c55e46cf85d3816a90"
+  },
+  "c10-3-ex3-19-q7-i": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "a864f460ad7ed1c23a1e94073d73178f43d73197385e5a0fd6ec218c213967f8"
+  },
+  "c10-3-ex3-19-q7-ii": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "af97f6928573a536e14b10c526a0ff593567dea5773fbae6a8dfc1dbde41427e"
+  },
+  "c10-3-ex3-19-q7-iii": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "bc2c36f8d32a62f9b754030fa240aaee0b4a1944f2fdc6946e8598a1ddbdfe75"
+  },
+  "c10-3-ex3-19-q8": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "363b592ac835acd4ceba4bb967e8ca0a215292f10a4255466ca49e0e051a028f"
+  },
+  "c10-3-ex3-19-q9": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "f86d01da3a20ef27268438e26e6b0a11af7536b49438fc9fff9a9281c4036b6f"
+  },
+  "c10-3-ex3-19-q10": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "262401f5fa63313e49e421f026fe199cfbc54edd7ebc19bed750879302356650"
+  },
+  "c10-3-ex3-19-q11": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "60a8d81c6df53b0ac70dda26becb3baf2f179f5ad68c6151ea0a18f6c93b54d7"
+  },
+  "c10-3-ex3-19-q12": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "6e0128dedd0c2a20736722922b18b315e0d0bac7fd57e40ab3a29df81af6bc8c"
+  },
+  "c10-3-ex3-19-q13": {
+    "status": "repaired",
+    "reason": "Matrix operands and row or column calculations",
+    "sha256": "34e452147673d348071f62441175a963e7adb45e952d0f329dcc648533698640"
+  },
+  "g12-ch1-ex1.1-q1-i": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "2d7c0c46a50e99e9634a2d1248c262feed8a85af25734e4bb061ef0dfab40431"
+  },
+  "g12-ch1-ex1.1-q1-ii": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "d65f43d78a37d50c61708243b7a90070f4d36dbeff514a1d18874bdb82105de4"
+  },
+  "g12-ch1-ex1.1-q1-iii": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "cd3008a0cc6412869e78598305b20240edc0ccb44702969f26250577a6a19b49"
+  },
+  "g12-ch1-ex1.1-q2-i": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "19926aa863915ebb016e9479cb2520e9c8803e882decd59d9900acaf6cfcb77a"
+  },
+  "g12-ch1-ex1.1-q2-ii": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "507956ac78d239721a3ee6af0dba4db3dbdb9a71b2b063f9e853028f0a1ae7f0"
+  },
+  "g12-ch1-ex1.1-q2-iii": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "f9cc8727e1d970bc194e674325fa566962eacbed8a2a3cbff73f820eff03899b"
+  },
+  "g12-ch1-ex1.1-q3": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "06f64fc8cb00e0cd4cec0566a7b49e4f79dd350278396077a2aed75e56b8b37a"
+  },
+  "g12-ch1-ex1.1-q4": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "541ab9cf5799ea08d0a031daae986b979c9152b2532dfc1b5f30acc23af37ed1"
+  },
+  "g12-ch1-ex1.1-q5": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "9cd865f036deb4067ad6e1ff3f63af7bde6b98cc836727f7d7a6cbddba1175db"
+  },
+  "g12-ch1-ex1.1-q6": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "34eebbd2330a413bdea4e8e50a611e2f94f2967b012918b22129d59c11f071dd"
+  },
+  "g12-ch1-ex1.1-q7": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "67aefffc7d1310bdf25a68c953bf499ae3135c88ee1c9b44699858a6d6459d25"
+  },
+  "g12-ch1-ex1.1-q8": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "1e43b89a8d9cbc82f71a6cd7188f9ef337f26fb96e952ec8d21c9c3560ecbaad"
+  },
+  "g12-ch1-ex1.1-q9": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "2bd19053c27b6ddaaff977add2f028adebb6074585ac5f55b06778ae0adce63a"
+  },
+  "g12-ch1-ex1.1-q10": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "a7fa1f641716b64872b01cb5e44a31dcadc7fbfc4687c01cc572cc4b0af664f9"
+  },
+  "g12-ch1-ex1.1-q11": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "e0867d2a94b533f369da09291069363af2c53ddf1b72dffcf1b40b740eb2d590"
+  },
+  "g12-ch1-ex1.1-q12": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "6848e7eb562f67f5d8ef47b78c487500a67506b1b8869829c65f58e6f7920741"
+  },
+  "g12-ch1-ex1.1-q13": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "3d4fce465e949aafa7f69dc68583c7dc5a60eaa7730e38975048c4920b48b917"
+  },
+  "g12-ch1-ex1.1-q14": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "cda167e09505e92eab30feb6e7867bc93959e43a09262aa26dd85ef7b5a267a0"
+  },
+  "g12-ch1-ex1.1-q15": {
+    "status": "repaired",
+    "reason": "Detailed matrix proof or calculation",
+    "sha256": "c5249de0d4ed5441637584e5742ed3225057380bee3e2aa97b829c9fbdd68b72"
+  },
+  "g12-ch1-ex1.3-q1-i": {
+    "status": "repaired",
+    "reason": "Coefficient matrices and ordered products",
+    "sha256": "a8dac313aff3ec3f56d998ebdccee4589faab51c69f7fe78dbc4a63ae4d78f23"
+  },
+  "g12-ch1-ex1.3-q1-ii": {
+    "status": "repaired",
+    "reason": "Coefficient matrices and ordered products",
+    "sha256": "fdbe75eb76d656c6365140011e922570e862273ce354d8d12a2062f725a00e86"
+  },
+  "g12-ch1-ex1.3-q1-iii": {
+    "status": "repaired",
+    "reason": "Coefficient matrices and ordered products",
+    "sha256": "bafb56adc66c8565863588073c089d6f4dbc29f37354475007043d80d240bed9"
+  },
+  "g12-ch1-ex1.3-q1-iv": {
+    "status": "repaired",
+    "reason": "Coefficient matrices and ordered products",
+    "sha256": "ee5aa20c2b7915239034989b23399f5ce487c60c6a00df48eb3f143669c9a4d9"
+  },
+  "g12-ch1-ex1.3-q2": {
+    "status": "repaired",
+    "reason": "Coefficient matrices and ordered products",
+    "sha256": "9277f8087ada13501d07c7e2a9f9439b203587d8a314fd880cd7d5da52406f65"
+  },
+  "g12-ch1-ex1.3-q3": {
+    "status": "repaired",
+    "reason": "Coefficient matrices and ordered products",
+    "sha256": "7e1fcc1c90729906ef2c24f2f9c071649663a1e112fd99cf665db0877d9aab22"
+  },
+  "g12-ch1-ex1.3-q4": {
+    "status": "repaired",
+    "reason": "Coefficient matrices and ordered products",
+    "sha256": "f8443635f691b7a365fd23591468b3a476601ea25da2a5fe9ad9742c4061380b"
+  },
+  "g12-ch1-ex1.3-q5": {
+    "status": "repaired",
+    "reason": "Coefficient matrices and ordered products",
+    "sha256": "169575708e7f0c3ff4c052a1fe45f40543cb2ed9240a1ed5bdae4a3e92923514"
+  },
+  "g12-ch1-ex1.8-q2": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "0f1d4b326ec4bd114f095bc17a446f676b73d64d5ca95a63172d78938ed5af3b"
+  },
+  "g12-ch1-ex1.8-q3": {
+    "status": "compliant",
+    "reason": "Order two adjoint preserves determinant 1. Row scaling gives 9. Choice 2.",
+    "sha256": "2f942c9e96d54d9d468a76faaf549b5630a8a924ccf2979e12a1b2c13c7e8fa2"
+  },
+  "g12-ch1-ex1.8-q4": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "aa630260722fdeab9c68f8e941c9087cb4712ffaa8e287b85e8560c3583abfba"
+  },
+  "g12-ch1-ex1.8-q5": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "c3dbe2016de9230bfed652553a1cdb226cabb1ce7d8f3cf5ff6bafcaf1e96300"
+  },
+  "g12-ch1-ex1.8-q8": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "716f13831e699fd639966a40d50aa486e951c259d34e62e917d304ecf25ebaf0"
+  },
+  "g12-ch1-ex1.8-q10": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "411ecee05d41caf9657078cf26bba4845487c4cb69988d86252779109270ffe6"
+  },
+  "g12-ch1-ex1.8-q11": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "c8fce42b697bf201e19c928725818b11f6b9135b3aea2e7e830136d6e660427a"
+  },
+  "g12-ch1-ex1.8-q12": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "700ede857b97435e0a96ce29dfdb5e71ed8078d10b810358433f6b385dcc9b3c"
+  },
+  "g12-ch1-ex1.8-q13": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "f1d52acf6786bbd0c4b1d4190b66ac2e4076bfce97f81011e559387709dd1363"
+  },
+  "g12-ch1-ex1.8-q14": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "cedb625f4e5ac3ea9fac040ca2b98f421670b7974675fb90d6c0a8f738100dd5"
+  },
+  "g12-ch1-ex1.8-q16": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "2e7edda932c8bdcc8e7ff7fd2d25b33565465c1bcb94a2bb074ee93b17586c41"
+  },
+  "g12-ch1-ex1.8-q17": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "86bf10503e035fe89344b5178dd0153464ac2ead290335ebd273f88ea7a3080d"
+  },
+  "g12-ch1-ex1.8-q18": {
+    "status": "compliant",
+    "reason": "Rows 2 and 3 are multiples of nonzero row 1. Rank 1.",
+    "sha256": "f8642190dfd8df2d62913272dfb206a4f23c77367483689fcc0116f8a4bd6352"
+  },
+  "g12-ch1-ex1.8-q21": {
+    "status": "compliant",
+    "reason": "Equal coefficient and augmented ranks establish consistency only.",
+    "sha256": "870bca6282fb29eac970809e11f4ee69776452374bd1a5fbd6ee4780b1c6ff46"
+  },
+  "g12-ch1-ex1.8-q23": {
+    "status": "compliant",
+    "reason": "A free third variable needs both λ−7 and μ+5 to vanish.",
+    "sha256": "b0439f2ea541fc36d251b09c1cd94b3e2791194fa22b6a23bc5f64b0d043d344"
+  },
+  "g12-ch1-ex1.8-q24": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "3619a79c1c305a34ef6b8f3bee1eba14b8d0816afb16a52ec559bdc68719a49d"
+  },
+  "g12-ch1-example-1.1": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "a4cf7284f8f44b7c7176a16c108ef7fa917c8942fab5e7e835f179c258ff7d88"
+  },
+  "g12-ch1-example-1.2": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "015998e5771f3f61fee1ba1414e2fe197eb0f633622950c6b1fd4c8184efe4e7"
+  },
+  "g12-ch1-example-1.3": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "c9505a56f4507ad019fb0ceb79660de163d50043499a380f447bb9233825a5b4"
+  },
+  "g12-ch1-example-1.5": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "21892525136c08e5d8d8d4e334a2aeb78fb9e1de75e810448c782d922d5d75c1"
+  },
+  "g12-ch1-example-1.7": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "ad4ea4a8040514a125029c442c5036a7e05350f0e18f92212100cb3b26890199"
+  },
+  "g12-ch1-example-1.8": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "2fdc5bb945e009dbd8fd465a238df0ff8bb78622eddf32d1fea3df1f7a37acff"
+  },
+  "g12-ch1-example-1.11": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "267eb3894875bca907d472e6f0ae4ec545ed2569af649a05107b11633a20c8c2"
+  },
+  "g12-ch1-example-1.12": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "b2b162770d8ad3e3e8ebdf90313af5890772bc21ee81894fbda0c4f968911d14"
+  },
+  "g12-ch1-example-1.24": {
+    "status": "repaired",
+    "reason": "Intermediate matrix derivation",
+    "sha256": "d3057233d50f35b80ebc350cdff9f6c120786b31094db394fcd7c2934d5e84ae"
+  },
+  "g12-ch1-ex1.8-q6": {
+    "status": "compliant",
+    "reason": "For order two the determinant of the adjoint equals the original determinant. The product is 10 × (−8).",
+    "sha256": "1e3774f6f531c8ea27979f1467dbd6257199f56f2f8c7e80593806e41e60a7f1"
+  },
+  "g12-ch1-ex1.8-q7": {
+    "status": "repaired",
+    "reason": "Expand the positive C33 minor and solve −2(3−x)=16 for x=11.",
+    "sha256": "fa30cd9776becfd3299803c505c50afc27a80ec5ebcc6e3bd5a8f773dfec0d7a"
+  },
+  "g12-ch1-ex1.8-q9": {
+    "status": "repaired",
+    "reason": "Invertible adjoints UV and VU have different entries −2 and −1.",
+    "sha256": "44fb2e37ae234d43895af6fbc8369c7636eb3746de86d2b477f74364d5cf8596"
+  },
+  "g12-ch1-ex1.8-q15": {
+    "status": "compliant",
+    "reason": "The negative off-diagonal product gives cos² + sin² = 1.",
+    "sha256": "294d228ab612b62adb54c7e79a264a924be004e1b84549046ad0f29b9198efe8"
+  },
+  "g12-ch1-ex1.8-q19": {
+    "status": "repaired",
+    "reason": "Check positive bases and nonzero ad−bc before applying Cramer’s rule and exponentiating.",
+    "sha256": "69fdf2fd6d66e443a62e6dc794208187a115ccc99a85b5cd77e68a4fcfbf628f"
+  },
+  "g12-ch1-ex1.8-q20": {
+    "status": "compliant",
+    "reason": "Each cofactor scales with n−1 factors. Only (iii) fails.",
+    "sha256": "7b046c209d450b1fef4eee86065b8929660320b6343814868d21811eb528b7a3"
+  },
+  "g12-ch1-ex1.8-q22": {
+    "status": "repaired",
+    "reason": "Evaluate the difference of squares over 2θ in [0,2π]. Options 2 and 4 both qualify.",
+    "sha256": "7493a8b8d45711f71856d239ce9e33444eb179e41da31d7dd11b13958ecc7ff1"
+  },
+  "g12-ch1-ex1.8-q25": {
+    "status": "compliant",
+    "reason": "R1−R2 gives (1,0,0) and determinant 1. Double adjoint returns A. Checked the adjoint independently.",
+    "sha256": "c6e87c97be744fd23e751d8aecfeed459b445c68b1d9930a25470e1682b2d708"
+  },
+  "g12-ch1-ex1.2-q1-i": {
+    "status": "compliant",
+    "reason": "Entry 2 gives rank at least one. The only order-two determinant vanishes.",
+    "sha256": "bb043d7a0afc5c1a2943c8fbbbcdf069ba7af91e8e25bccb3d073b34953fd3e0"
+  },
+  "g12-ch1-ex1.2-q1-ii": {
+    "status": "compliant",
+    "reason": "First two rows give minor −5. Two columns bound rank above by two.",
+    "sha256": "c4a55415a9e0c02ca2d16f813e7015bc893e516648f74ab69e5c6bbd12430a79"
+  },
+  "g12-ch1-ex1.2-q1-iii": {
+    "status": "compliant",
+    "reason": "First and fourth columns give minor 1. Two rows bound rank by two.",
+    "sha256": "e512d38deaff44f56f0524b5bfbdf1a5553a3816cccadf47dcb39e43ce361d31"
+  },
+  "g12-ch1-ex1.2-q1-iv": {
+    "status": "repaired",
+    "reason": "First-row cofactors 2, −28, −18 give determinant 4 and full rank.",
+    "sha256": "09b8bd2dcd7bc82afa49dd0ece794693386e87d72291f2491138430996e94b72"
+  },
+  "g12-ch1-ex1.2-q1-v": {
+    "status": "repaired",
+    "reason": "Columns 1, 2 and 4 yield the positive expansion 8(3−2). Three rows bound the rank.",
+    "sha256": "52ddafc4762f4a1a409afc0848484599fee7733f5f71d7bce89a54888d5a9906"
+  },
+  "g12-ch1-ex1.2-q2-i": {
+    "status": "compliant",
+    "reason": "After the first pivot the last row is twice the second. Two pivots remain.",
+    "sha256": "a403fd6897d52bde90db838fe355cb6c394cca34986a2f60c7b9f0cefe1fa962"
+  },
+  "g12-ch1-ex1.2-q2-ii": {
+    "status": "compliant",
+    "reason": "Elimination gives three pivots and one zero row in the four-row matrix.",
+    "sha256": "475fe66aa7211963522e5890cd35d94e5548fa9396b1d7c8ee103b4c1ee6b5e6"
+  },
+  "g12-ch1-ex1.2-q2-iii": {
+    "status": "compliant",
+    "reason": "Division by 3 and subsequent elimination preserve three independent rows.",
+    "sha256": "f1b7ecd5eb587c81b5bafcfaf31e81f800bfd441edcabf3b13f9de01b41e462b"
+  },
+  "g12-ch1-ex1.2-q3-i": {
+    "status": "compliant",
+    "reason": "Gauss–Jordan reduction on both blocks gives inverse rows (−2,1) and (−5,2).",
+    "sha256": "17fba83e6a6c17239f33ab2aa70c84f30f1b590c490e932d2c925e7fa2493490"
+  },
+  "g12-ch1-ex1.2-q3-ii": {
+    "status": "compliant",
+    "reason": "Carried the operations through the appended identity. Inverse first column (−2,−3,−2).",
+    "sha256": "3d6aa3df7057988a7648074b5ad8d349bf1fc79ce7e0f8b1d86471a5fad02558"
+  },
+  "g12-ch1-ex1.2-q3-iii": {
+    "status": "compliant",
+    "reason": "Both augmented blocks reduced together. Inverse first row (−40,16,9).",
+    "sha256": "06a6c88810ae4d3b6af46ffca3ad40840d29cf1d82df66d2dcab017b4640c80f"
+  },
+  "g12-ch1-ex1.4-q1-i": {
+    "status": "compliant",
+    "reason": "Moving constants yields −16 and 7. Divide −34 and 51 by 17.",
+    "sha256": "bcbdc4bdbad5696ecb4b7c0a36b265d809a5e213d578e305afa2081eb1714286"
+  },
+  "g12-ch1-ex1.4-q1-ii": {
+    "status": "compliant",
+    "reason": "With x nonzero the reciprocal is 10/5. Recover x=1/2 and y=3.",
+    "sha256": "ac413c2edf7dee14ddc736462b47aa35c9494538b2380787ae1ae35ba80bda04"
+  },
+  "g12-ch1-ex1.4-q1-iii": {
+    "status": "repaired",
+    "reason": "Signed minors for all four determinants yield −22, −44, −66 and −88.",
+    "sha256": "f87aa414e49eb855a04cea2f99a27b86ab87bd03cb0f8adf81902607ef8587ba"
+  },
+  "g12-ch1-ex1.4-q1-iv": {
+    "status": "repaired",
+    "reason": "Signed expansions give −15, −15, −5 and −5. Inverting the three nonzero ratios gives (1,3,3).",
+    "sha256": "6bf472b43d5eb688a525412be7bed4ca3176e25846b6f95601a486f715779953"
+  },
+  "g12-ch1-ex1.4-q2": {
+    "status": "compliant",
+    "reason": "84 correct plus 16 wrong totals 100. Deducting a quarter per error gives 80.",
+    "sha256": "caf2b677ab7cb3866f1fbb2074429b8ff7a79025d865bf6a0b8ea593eec47059"
+  },
+  "g12-ch1-ex1.4-q3": {
+    "status": "compliant",
+    "reason": "6 L at 50% and 4 L at 25% supply 4 L acid in 10 L.",
+    "sha256": "dad7d0420779812d2464db4bbbac410dbbf069c506d8e52cdbe00c27461b9b27"
+  },
+  "g12-ch1-ex1.4-q4": {
+    "status": "compliant",
+    "reason": "Rates add for filling and subtract for draining. Reciprocals yield 15 and 30 minutes.",
+    "sha256": "b5544c784a015a540f6846646a95216c7cf066fdcedc523d0c725b9f9cecdb08"
+  },
+  "g12-ch1-ex1.4-q5": {
+    "status": "repaired",
+    "reason": "Expand the price determinants before division by 20. The bill is ₹330 with ₹20 left.",
+    "sha256": "fd3ced31504c75875c2ecb852bd6d0bd15ac7c5838aea97de0464344be946983"
+  },
+  "g12-ch1-ex1.5-q1-i": {
+    "status": "compliant",
+    "reason": "Swap rows to start with pivot one. Back substitution gives (−1,4,4).",
+    "sha256": "1d6bae2deae4aa4c3fe85aa1c107aa296e983c59c075af37114b41d5ac18fb08"
+  },
+  "g12-ch1-ex1.5-q1-ii": {
+    "status": "compliant",
+    "reason": "Using the last row first yields pivot −1. The solution (3,1,2) gives 22,27,2.",
+    "sha256": "fc5d928037e4d2a647c135f33ca8af996890f56457d8a2ffb3759cc1b7230e56"
+  },
+  "g12-ch1-ex1.5-q2": {
+    "status": "compliant",
+    "reason": "Remainder arguments −3,5,1 lead to coefficients (2,1,6).",
+    "sha256": "5fe21a523d81d89b812a11d61015a35866faadbe7d7cc111859eba4b0ab5e31d"
+  },
+  "g12-ch1-ex1.5-q3": {
+    "status": "compliant",
+    "reason": "Percent rates are scaled by 100. The investments total ₹65,000 with ₹4,800 interest and ₹600 difference.",
+    "sha256": "2ca75f9867cfe7989d4c5390d9e889727e35c171462f20780a36dff1d3ba0abd"
+  },
+  "g12-ch1-ex1.5-q4": {
+    "status": "compliant",
+    "reason": "Three point substitutions give x²+3x−10. At x=7 the value is 60.",
+    "sha256": "8cc16b1e1243d7178ead7c35fd6ac3eb3a86cadda1d0b2bd98d57d6d436f916d"
+  },
+  "g12-ch1-ex1.6-q1-i": {
+    "status": "compliant",
+    "reason": "Final pivot −7 gives z=1 and back substitution gives y=x=1.",
+    "sha256": "909a5d20cd2af652edcf1ad5251e1b3c49f9fb77ba416a8160686f572dff1c40"
+  },
+  "g12-ch1-ex1.6-q1-ii": {
+    "status": "compliant",
+    "reason": "Two independent equations leave z free. Substituting z=t gives the displayed affine family.",
+    "sha256": "2eb9353af4fb39f8ef6a07f05a6a653cfc6ce0e0b28c843a1459e8ff5823d7be"
+  },
+  "g12-ch1-ex1.6-q1-iii": {
+    "status": "repaired",
+    "reason": "The last row gives 0=−2, equivalent after normalization to the reported 0=1.",
+    "sha256": "62305dd9a2218475ea6be17b5c917593aa63018c6db3b6a26bf34bd54892b656"
+  },
+  "g12-ch1-ex1.6-q1-iv": {
+    "status": "compliant",
+    "reason": "Dependent rows are three and two times the first. Set y=s and z=t.",
+    "sha256": "6c3148048e828d7df0ba2ad223bbb9f8dd9309a7a46cab350649929de08b5c79"
+  },
+  "g12-ch1-ex1.6-q2-i": {
+    "status": "repaired",
+    "reason": "Factor the determinant. At k=1 identical left sides give incompatible constants.",
+    "sha256": "f2c46d1ca79ec026048917f7570934a4c4e4d4894168aec80802afbb3bcf48c8"
+  },
+  "g12-ch1-ex1.6-q2-ii": {
+    "status": "repaired",
+    "reason": "Full rank holds outside the two roots 1 and −2 of the factored cubic.",
+    "sha256": "8d425c748472e71df919e68f14af6271f8b36ce43be7b35e9711c4eaffd891c3"
+  },
+  "g12-ch1-ex1.6-q2-iii": {
+    "status": "repaired",
+    "reason": "At k=−2 the third augmented row is minus the sum of the others. Minor −6 proves rank two.",
+    "sha256": "71f336bcd38fd29d77b43e0cf854513a442921b323aef884fb2c522d56e279b4"
+  },
+  "g12-ch1-ex1.6-q3-i": {
+    "status": "compliant",
+    "reason": "Subtract row one from row three. At λ=5 and μ unequal to 9 the ranks differ.",
+    "sha256": "1659e6ace258f6571c4aed09ecd66a6d9be1e201384ad780e8fc84ae081ee61f"
+  },
+  "g12-ch1-ex1.6-q3-ii": {
+    "status": "compliant",
+    "reason": "Leading minor −15 and final pivot λ−5 give full rank for λ unequal to 5.",
+    "sha256": "558d07e5eaade66622b8151cefff96d822c2602ed00ea48a4abaefd5fb51c503"
+  },
+  "g12-ch1-ex1.6-q3-iii": {
+    "status": "compliant",
+    "reason": "When λ=5 and μ=9 the repeated row leaves rank two and one free variable.",
+    "sha256": "0587beea3260fa789def199d4567dfcb50c92bee08b33527ebfc751e5624becb"
+  },
+  "g12-ch1-ex1.7-q1-i": {
+    "status": "repaired",
+    "reason": "Row three equals three times row one minus row two. Eliminate y to get x=−t and recover y=−2t.",
+    "sha256": "2d8b624b0bce1c06d589dcb6c5f99f258d60899ef92e2a3f3f055d4d1e5a2fb0"
+  },
+  "g12-ch1-ex1.7-q1-ii": {
+    "status": "repaired",
+    "reason": "First-row minors −1,9,4 give determinant −33 and only the zero solution.",
+    "sha256": "de732cbe96b181f9265f89fd059d187455bb56ae489492d191ab1030c9b31144"
+  },
+  "g12-ch1-ex1.7-q2-i": {
+    "status": "repaired",
+    "reason": "Signed expansion gives λ−8. Nonzero determinant forces the unique zero solution.",
+    "sha256": "ad56340d5435f99cb097284b0680913f27892a6c79b3b890ff65c0df4bc6b343"
+  },
+  "g12-ch1-ex1.7-q2-ii": {
+    "status": "repaired",
+    "reason": "At λ=8 the minor −1 gives rank two and (1,−4,1) solves every equation.",
+    "sha256": "9fb5e40cf2b3918aa2eeec98f696f0edad7a0824804bd8d248a2bce936955e8a"
+  },
+  "g12-ch1-ex1.7-q3": {
+    "status": "compliant",
+    "reason": "Carbon, hydrogen and oxygen equations reduce to the primitive integer ratio 2,7,6,4.",
+    "sha256": "48260fb6bc8a26e100ee1d42881d91eda2639a316715374805727bb146e77c1e"
+  },
+  "g12-ch1-example-1.4": {
+    "status": "compliant",
+    "reason": "For odd order, the determinant exponent is even and the base is nonzero, including order one.",
+    "sha256": "11004bc4678f1e79c986924e3d074047510d9a15fbba1065582af94bdeb8831e"
+  },
+  "g12-ch1-example-1.6": {
+    "status": "repaired",
+    "reason": "Order three permits both roots ±3. The order-two minors are invariant under simultaneous negation.",
+    "sha256": "d7b347b79494c7b14b2baf58b7261405fb280490a3ceea7368511c411cabc831"
+  },
+  "g12-ch1-example-1.9": {
+    "status": "repaired",
+    "reason": "Expand both products in the correct order. The individual determinants are 3 and 2 and the product determinant is 6.",
+    "sha256": "be4fb09f218b4ca1b48ecdd2616da1a184c07f5a9c65b79db352e076fcb537e5"
+  },
+  "g12-ch1-example-1.10": {
+    "status": "repaired",
+    "reason": "Compute A², solve entries for −9 and 14, verify the other entries and establish determinant 14 before cancellation.",
+    "sha256": "22268086b11ffaf9738c2e0c3aa5d66c6262024e2e54a8a18d7c3e825bd2ef4f"
+  },
+  "g12-ch1-example-1.13": {
+    "status": "compliant",
+    "reason": "The second and third rows reduce to multiples of the third basis vector. The last multiplier is 1/2.",
+    "sha256": "0136f3a425b9174d4d6f36ddb9484579c65dba51134d69438194a557cffc66e5"
+  },
+  "g12-ch1-example-1.14": {
+    "status": "compliant",
+    "reason": "The row swap gives pivot −1. Clearing the fractional final row produces (0,0,22,48).",
+    "sha256": "324cfd79cf3f94dd4189ec1f76737a83b6400f80b50ae631c9ef98617612ea3d"
+  },
+  "g12-ch1-example-1.15": {
+    "status": "compliant",
+    "reason": "Part i has vanishing determinant and minor 1. In part ii row three is 3R1+2R2 with independent first two rows.",
+    "sha256": "cb656fedb6a0e9cb74657cfbff92ec31e88b25390c780ceeb1fec41083478814"
+  },
+  "g12-ch1-example-1.16": {
+    "status": "repaired",
+    "reason": "Count leading columns and show the same minors 6, −10 and 12 in both languages.",
+    "sha256": "5304fe528fde6d6631dbd1362dd4f251672d664296c2f5c071a85d2bc09be868"
+  },
+  "g12-ch1-example-1.17": {
+    "status": "compliant",
+    "reason": "After clearing the first pivot, the third row is twice the second, yielding rank two.",
+    "sha256": "3ee00dc90d411d8e39aa027c0e9c40bed067ee892e7e51e32e654bebf53b9bca"
+  },
+  "g12-ch1-example-1.18": {
+    "status": "compliant",
+    "reason": "Scaling and elimination leave last row (0,0,3,2) and three pivots.",
+    "sha256": "cd702a70e48bae47cd64862c0f2b5697085ff1ed70c2db2632eb395ee7f042bf"
+  },
+  "g12-ch1-example-1.19": {
+    "status": "compliant",
+    "reason": "Determinant 15 agrees with pivots 3, −2/3 and −15/2. Reduction yields the identity.",
+    "sha256": "0a615f0df1017fa22bad136623b8bae47832dd1ff1e1ec162a5ec876e040117a"
+  },
+  "g12-ch1-example-1.20": {
+    "status": "repaired",
+    "reason": "The same row operations on both blocks produce right block rows (6/5,−1) and (1/5,0).",
+    "sha256": "faca0a226a5f4d4a9aac6f813dd71c8aaa489894bf03504dffcec57553311bf7"
+  },
+  "g12-ch1-example-1.21": {
+    "status": "repaired",
+    "reason": "Reducing the square left block gives the inverse by the same sequence of operations on the identity.",
+    "sha256": "018dc77291211a27a50d20845e53eb30155fd90da5828ee4d327229181cace0f"
+  },
+  "g12-ch1-example-1.22": {
+    "status": "repaired",
+    "reason": "The signed cofactors give determinant 4 and the scaled product yields (−1,4).",
+    "sha256": "e6f50dcad79572d3448e13126b04c1e208f2054ddcbb0a61de72bf037157368e"
+  },
+  "g12-ch1-example-1.23": {
+    "status": "repaired",
+    "reason": "All nine cofactors and transpose give the adjoint. The unscaled column product (40,80,−40) divides by 40.",
+    "sha256": "d79311f052050e5800cab0f410d0089ad1c9b14c0541f7cc30d0cda25b61d613"
+  },
+  "g12-ch1-example-1.25": {
+    "status": "repaired",
+    "reason": "Column replacements give 12,−6,24 with coefficient determinant 6.",
+    "sha256": "9f900e5f5ef735b86d3e37eaf96749d986d823b0c1031b343fb0274938eea6ce"
+  },
+  "g12-ch1-example-1.26": {
+    "status": "repaired",
+    "reason": "Use ordered columns for a,b,c and signed minors. The three determinant ratios give a height of six metres at x=70.",
+    "sha256": "54ab877e63e69a928a370aa5f3728235d6f7e1a20208e53c9513e03001b721f6"
+  },
+  "g12-ch1-example-1.27": {
+    "status": "compliant",
+    "reason": "Final pivot 199 gives z=2, then y=−1 and x=4.",
+    "sha256": "94eda440849a9a333fa1e9ae1c1955250ae27d89edefce3c64bca7c84c5646f4"
+  },
+  "g12-ch1-example-1.28": {
+    "status": "repaired",
+    "reason": "Recover c=1, b=20, a=1/3 from the last row upwards. The time 15 is in range and gives 376.",
+    "sha256": "4128ff6e8b57809472fc7dacd223fd49922c60ff0e91a303a4d916ca5b0106ea"
+  },
+  "g12-ch1-example-1.29": {
+    "status": "repaired",
+    "reason": "The bottom two rows both force z=4. Show elimination and back substitution for y=4, x=−1.",
+    "sha256": "dd89cc40696d2ce4bba79a191b4e1d313311ef56227c754cd7c6e06f0612f9bf"
+  },
+  "g12-ch1-example-1.30": {
+    "status": "repaired",
+    "reason": "After the swap, the reduced third row is three times the second. The free parameter gives x=1 and y=3t−2.",
+    "sha256": "27cdebb8f8c20a6f56d8aab87b53407ff5215759779202f2757a76e10470161e"
+  },
+  "g12-ch1-example-1.31": {
+    "status": "compliant",
+    "reason": "All coefficient and constant rows are proportional, so y and z can be chosen freely.",
+    "sha256": "2c69747366a607b75b1c4cb74560d0b4ca7dab28dd578a7f9273a59074bafe42"
+  },
+  "g12-ch1-example-1.32": {
+    "status": "repaired",
+    "reason": "The last row would require zero to equal −11. The augmented rank exceeds the coefficient rank.",
+    "sha256": "99958efd1d1f158e983444e5efc05108d7a4f7611ab86de7bba9076597b1e570"
+  },
+  "g12-ch1-example-1.33": {
+    "status": "compliant",
+    "reason": "The last augmented entry c−2b−a must vanish while the first two pivots stay nonzero.",
+    "sha256": "29826da102eb873a12d26a107b9d0a7fea99609cf3b206cffc6e6b861c2d059b"
+  },
+  "g12-ch1-example-1.34": {
+    "status": "compliant",
+    "reason": "The last equation is (λ−7)z=μ−9. Reviewed the unique, inconsistent and one-parameter cases.",
+    "sha256": "913a2db0cb69c6e38da1a9fc04ea0f16a6d0218eb32c99d723f55c26d48f9f30"
+  },
+  "g12-ch1-example-1.35": {
+    "status": "repaired",
+    "reason": "Subtracting twice the second reduced row leaves pivot one and forces the trivial solution.",
+    "sha256": "8b0b7dc10c01daab4cac2b6dbdcd3cfa1f107b331caa36c06b6d3b58f6daf09e"
+  },
+  "g12-ch1-example-1.36": {
+    "status": "repaired",
+    "reason": "Elimination makes the final row zero. Back substitution gives y=8t/7 and x=−10t/7.",
+    "sha256": "b3d2f5aa785f8107c7880593ba7872c5508a7b2e2313f47f22b0891d6abe3b7d"
+  },
+  "g12-ch1-example-1.37": {
+    "status": "repaired",
+    "reason": "After normalizing the second pivot, the two remaining equations both force z=0.",
+    "sha256": "8b645a73c4a87f608db11ff1a1f99d43a2847d24c5cae965aa00a2a990e87e75"
+  },
+  "g12-ch1-example-1.38": {
+    "status": "repaired",
+    "reason": "Factor the row sum without losing the zero factor. The roots are 2/3 and 11/3.",
+    "sha256": "56fcca0b6b93bfd84551700862f0799dfbeca86e88b60d829fe93b3a55d3a529"
+  },
+  "g12-ch1-example-1.39": {
+    "status": "compliant",
+    "reason": "The atom ratios require a positive multiple of four for the last variable. Minimal coefficients are 1,7,5,4.",
+    "sha256": "26ee156bf7483f38340ab78cc0933c3b5c624caf052c8ad9232457ff67ce0ce2"
+  },
+  "g12-ch1-example-1.40": {
+    "status": "compliant",
+    "reason": "All three column factors are nonzero by hypothesis. Expanding and rewriting the two numerators yields the sum 2.",
+    "sha256": "607a2f3df6dfa9ed3386641450d9b4789db8ea5f3b53382bd0236927179c4680"
+  }
+}

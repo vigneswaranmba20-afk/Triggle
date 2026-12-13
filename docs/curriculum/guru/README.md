@@ -1,0 +1,45 @@
+# GURU teaching standard and review register
+
+Applies to published mathematics in Grades 9, 10 and 12 in both languages. Read the repository source policy and notation standard first. Compare the actual prompt, figures and answer with both prescribed editions before editing. Record the route ID, volume, PDF page, language and any edition conflict. Never infer a sign, key or missing premise from a proposed answer. Preserve assessment holds and keep source diagnostics visible.
+
+## Authoring Detailed Mode
+
+1. Introduce the formula or theorem and explain why it fits the question. Give symbols, indices, quantities and units their meaning in context.
+2. Establish hypotheses before using them. Check nonzero divisors, domains, valid angles and branches, dimensions, existence, degeneracy, signs and boundary cases. Explain a failed condition and test proposed solutions in the original problem.
+3. Substitute the actual operands. Show how intermediate expressions follow, simplify and interpret the result. Respect the author's school-level method and keep good explanations. Avoid circular arguments, including treating a sufficient target as a fact. Label backward discovery and prove it forwards.
+4. For matrices, display both factors in order, expand the row by column products, then simplify. Work out the reverse order separately when required. Move original rows into corresponding columns for a transpose. For a cofactor derivation show the deletions, minor determinants and signs for every required entry. Assemble the cofactor matrix before transposing it. Require a square matrix with nonzero determinant before dividing by it. A verified identity product suffices for an inverse proof with square factors.
+5. For geometry show theorem hypotheses and the relevant construction. Explain graph axes and scale. Track units and dimensions in applications. Check sample spaces and normalization in probability, domain and lost solutions in algebra and trigonometry, limiting assumptions, substitutions, bounds and constants in calculus, and orientation and zero vectors in vector work.
+6. Compare English and Tamil givens, logic, signed quantities, formulas and conclusions side by side. Review terminology in context. Keep shared notation in the equation renderer. A missing translation remains open. Do not add boilerplate, unsupported examples or an unreviewed alternative method.
+7. Leave Exam Mode, marking, hints, figures, routes, choice order, public exam links, media and progress intact. Log any independently established mathematical exception. Check both modes with enlarged text, touch and keyboard. Preserve matrix row counts. Allow equation-local scrolling only for a genuinely wide expression. Check labels, focus, spacing and scoring on MCQs.
+
+## Storage and evidence
+
+Grade 12 uses authored bilingual blocks in `development/g12/edition2025/guru.py`. The build attaches `walkthroughs` to an exact route or `derivations` to a one-based step. Only Exercise 1.1 questions 3, 8, 9 and 14 have two walkthroughs and an alternative plan. The Grade 9 and 10 overlays use `derivations` keyed by the zero-based original step index. A derivation has a nonempty list of structured equations and either paired prose or just the shared math. Keep the Grade 9 generator synchronized.
+
+Run from the checkout root with a new output directory outside the checkout.
+
+```sh
+python development/g12/build.py --production /tmp/guru-reader
+node site/tools/guru_audit.cjs /tmp/guru-reader
+python -m unittest discover -s development/g12 -p 'test_socrates_*.py'
+python development/g12/audit_sources.py
+python site/tools/verify_curriculum_sympy.py
+python site/tools/test_guru_derivations.py
+python development/g12/socrates_preflight.py --exercise 1.1 --exercise 1.3 --exercise 1.8 --exercise examples-1 --build /tmp/guru-reader
+python development/g12/test_matrix_spacing.py /tmp/guru-reader
+```
+
+Run `development/g12/test_guru_browser.py` with the staged site URL ending in `/site` and a screenshot directory. Use the established repository release workflow and full required checks before publishing.
+
+- [routes.csv](routes.csv) records each ID and language, projected review focus, baseline step count, method count, page evidence, decision and screening signals. [chapters.csv](chapters.csv) groups those rows by grade, chapter and language. An overlay count excludes the separate Grade 12 vector pilot. A missing overlay does not by itself mean the student cannot see any working.
+- [reviews.json](reviews.json) binds reviewed decisions to SHA-256 of the runtime question and overlay pair serialized by JSON.stringify. Review the affected content again when the hash changes. The audit rejects stale entries and newly added derivations without decisions. A repaired entry records a targeted change. A compliant entry records an existing explanation checked against the contract. Neither confers external teacher approval. The 73 IDs in [excluded.json](excluded.json) are excluded in both languages. Pending individual reviews remain blocked. Use not applicable only when the route has no in-scope work.
+- Page references use the Grade 9 and 10 Socrates inventories and Grade 12 printed pages plus the edition offset. Source tasks use the AEGIS ledger. The book register is [the 2025 manifest](../../reference-library/2025-user-textbook-manifest.json). A page in range establishes a locator only. Record additional unresolved mappings separately. Keep PDFs outside version control.
+- The screen checks for unmatched routes, missing overlays, empty work, paired fields, numeric and inline formula differences, Latin-only strings, placeholders and source holds. A signal may reflect legitimate word order, an untranslated name, a number written in words, or display math stored separately. The topic suggestion only directs attention. No heuristic establishes correctness or semantic parity. Read the full bilingual solution and verify the mathematics before recording a decision.
+
+## Current source and decision evidence
+
+The baseline is `a7ad7db4806e119b8335fdb05324f4913d07e369`. All 3,744 routes remain present in each medium. Of these, 101 received targeted changes and 47 unchanged explanations were checked. Another 3,523 await review and 73 are excluded. All 1,782 Grade 9 and 10 ledger tasks resolve to a card. Nine Grade 9 and twenty Grade 10 routes have no locator in the Socrates register. Eleven Grade 9 and ten Grade 10 routes carry source diagnostics. Grade 12 has 23 routes with holds affecting 38 individual language records. These sets are enumerated by signal in the ledger.
+
+The Grade 12 volume 1 comparison used PDF pages 23–24 and 24–25 for Exercise 1.1, 35 and 37 for Exercise 1.2, 41 and 44 for Exercise 1.3, 43–44 and 47 for Exercise 1.4, 45 and 49 for Exercise 1.5, 50 and 55 for Exercise 1.6, 55 and 61 for Exercise 1.7, and 56–58 and 61–64 for Exercise 1.8, in English and Tamil respectively. Question 2(ii) is the determinant 112 case. Exercise 1.8 question 2 contains the symbolic transpose of B. The screenshot alone does not identify a unique route. The example IDs and additional transpose repairs are listed in the review register. Both editions leave the determinant sign open in Exercise 1.1 questions 8 and 9. Both signs were already present in Exam Mode. No mark or answer change was needed. Grade 10 uses PDF 150 and 153 for Exercise 3.17, and 159–160 and 163 for Exercise 3.19. Grade 9 Exercise 2.2 uses PDF 57 and 61.
+
+An explicit unresolved conflict occurs in `g12-ch2-ex2.9-q3`. The English volume 1 page 101 includes z, iz and z + iz. Tamil page 107 omits z. Both prompts and the Tamil assessment hold are preserved. The two editions need an authoritative reconciliation before certifying parity. Additional flagged records require individual evaluation even if this conflict is resolved.

@@ -274,12 +274,17 @@ function chapter1MatrixLayout(tex){
   parts.push(tex.slice(last));
   return parts.map(part=>typeof part==='function'?part():part).join('');
 }
-function math(tex,display=true){
+function math(tex,display=true,route=root.dataset.route){
   const n=el(display?'div':'span','',display?'formula':'formula-inline');
   if(display && isChapter9Integral(tex))n.classList.add('integration-display');
   const source=localizeTex(tex);
+
   const layout=display&&workedExampleLayoutRoutes.has(root.dataset.route)&&workedExampleLayouts.get(source);
   let rendered=layout||source;
+  if(route==='g12-ch1-ex1.8-q3'&&source===String.raw`\frac{|\operatorname{adj} B|}{|C|}=`){
+    n.classList.add('adj-ratio');
+    rendered=source.replace('\\frac','\\dfrac');
+  }
   if(display&&CHAPTER1_MATRIX_ROUTE_RE.test(root.dataset.route)&&/\\begin\{(?:[pbBvV]?matrix|array)\}/.test(rendered)){
     n.classList.add('matrix-formula');
     rendered=chapter1MatrixLayout(rendered);
@@ -454,7 +459,7 @@ function paragraph(b,options){
         }else{
           lastDisplayRow=null;
           const p=ensureP();
-          const mNode=math(tex,false);
+          const mNode=math(tex,false,options?.route);
           const nextRaw=parts[i+1]||'';
           const glue=nextRaw.match(TRAILING_GLUE_RE);
           const canWrap=tex.length<=32&&!tex.includes(String.raw`\quad`)&&!tex.includes(String.raw`\qquad`);
@@ -790,7 +795,7 @@ function answerOptions(q){
   if(sourceDependent)status.textContent=T('See the solution for the conditions that affect the answer.','விடையைப் பாதிக்கும் நிபந்தனைகளைக் கீழுள்ள தீர்வில் காண்க.');
   else if(!correct.length)status.textContent=T('No printed choice is fully correct. See the solution below.','அச்சிட்ட விடைகளில் முழுமையாகச் சரியான விடை இல்லை. கீழுள்ள தீர்வைக் காண்க.');
   q.options.forEach((opt,i)=>{
-    const b=el('button');b.type='button';b.disabled=sourceDependent||!correct.length;b.setAttribute('aria-pressed','false');b.append(el('b',String(i+1)),paragraph(opt));
+    const b=el('button');b.type='button';b.disabled=sourceDependent||!correct.length;b.setAttribute('aria-pressed','false');b.append(el('b','('+(i+1)+')'),paragraph(opt));
     b.onclick=()=>{
       for(const p of group.querySelectorAll('button')){p.className='';p.setAttribute('aria-pressed','false');}
       const right=correct.includes(i+1);
@@ -800,6 +805,7 @@ function answerOptions(q){
     };
     group.append(b);
   });
+  window.TriggleStudy?.fitChoices?.(group);
   return [group,status];
 }
 

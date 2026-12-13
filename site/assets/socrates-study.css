@@ -152,3 +152,13 @@ main[data-study="manuscript"] .prism-primary .prism-step{color:var(--brand-gold-
   .study-tools[data-topic^="probability-"] .study-tabs {margin:.12rem 0 .35rem;padding:.12rem}
   #chapterOverview .probability-lesson .probability-controls button {padding-inline:.32rem}
 }
+
+/* Measure at the current font size, then use four, two or one equal columns. */
+body .textbook-options{display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem;min-width:0}
+body .textbook-options.textbook-options > :is(button,label){min-width:0;min-height:44px;border:0;margin:0;text-align:start;overflow-wrap:anywhere}
+body .textbook-options > .triggle-mcq-btn{display:flex;gap:.5em;align-items:center}
+body .textbook-options > button > span{min-width:0;max-width:100%}
+body .textbook-options.measuring-choices > :is(button,label){width:max-content;max-width:none;justify-self:start}
+body .textbook-options.measuring-choices > * > *{max-width:none}
+body .textbook-options > :is(button,label):focus-visible{outline:2px solid currentColor;outline-offset:1px}
+.katex .mtable .mord{white-space:nowrap;overflow-wrap:normal;word-break:normal}

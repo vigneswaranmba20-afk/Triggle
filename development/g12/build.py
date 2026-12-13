@@ -67,6 +67,18 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
     for name in ("echo-index.js", "textbook-references.js", "echo.css"):
         shutil.copyfile(REPO/"site/exam-papers"/name, out/name)
     rows=content()
+    from edition2025.guru import methods, alternative_plans, extra_steps
+    walkthroughs = methods()
+    derivations = extra_steps()
+    for row in rows:
+        if row["id"] in derivations:
+            row["derivations"] = derivations.pop(row["id"])
+        if row["id"] in walkthroughs:
+            row["walkthroughs"] = walkthroughs.pop(row["id"])
+            if len(row["walkthroughs"]) == 2:
+                row["alternativePlan"] = alternative_plans[row["id"]]
+    if derivations or walkthroughs:
+        raise ValueError(f"Missing GURU routes: {list(derivations | walkthroughs)}")
     from difficulty import textbook_difficulty
     difficulty, _ = textbook_difficulty(rows)
     for row in rows:

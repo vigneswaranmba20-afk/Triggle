@@ -5158,4 +5158,70 @@
       historicalMarks: 5
     }
   });
+
+  // Exercise 3.19, EN pp. 153–154 and TA p. 157. Display true operands
+  // before the original working. Keep these additions out of scored rows.
+  const bank = window.TriggleG10SocratesChapter3;
+  const tex = rows => '\\begin{bmatrix}'+rows.map(row=>row.join('&')).join('\\\\')+'\\end{bmatrix}';
+  const plain = rows => '['+rows.map(row=>row.join(', ')).join('; ')+']';
+  const transposed = a => a[0].map((_,j)=>a.map(row=>row[j]));
+  function product(label,a,b,expand=true) {
+    const columns=transposed(b);
+    if(a.some(row=>row.length!==b.length)||b.some(row=>row.length!==columns.length))throw Error('Incompatible factors');
+    const math=[display(label+'='+tex(a)+tex(b),label+' = '+plain(a)+' '+plain(b))];
+    if(expand){
+      const term=x=>x<0?'('+x+')':String(x);
+      a.forEach((row,i)=>columns.forEach((column,j)=>{
+        const terms=row.map((x,k)=>term(x)+'·'+term(column[k])).join('+');
+        const sum=row.reduce((s,x,k)=>s+x*column[k],0);
+        const cell='('+label+')_{'+(i+1)+(j+1)+'}='+terms+'='+sum;
+        math.push(display(cell.replaceAll('·','\\cdot '),cell));
+      }));
+    }
+    return math;
+  }
+  function transfer(label,a){
+    return [display(label+'='+tex(a),label+' = '+plain(a)),...a.map(row=>{
+      const col=transposed([row]);
+      return display(tex([row])+'\\longmapsto '+tex(col),plain([row])+' → '+plain(col));
+    })];
+  }
+  const M=[[1,2],[1,3]], N=[[4,0],[1,5]], K=[[2,0],[1,2]];
+  const X=[[5,2,9],[1,2,8]], Y=[[1,7],[1,2],[5,-1]];
+  const order= bilingual('For entry (i, j), pair row i on the left with column j on the right. Add their corresponding products.',
+    '(i, j) உறுப்பைக் காண இடப்புற அணியின் i-ஆம் நிரையையும் வலப்புற அணியின் j-ஆம் நிரலையும் எடுத்துக் கொள்க. ஒத்த உறுப்புகளின் பெருக்கற்பலன்களைக் கூட்டுக.');
+  const swap=bilingual('Write each row as the corresponding column, preserving the order of the entries.',
+    'உறுப்புகளின் வரிசையை மாற்றாமல் ஒவ்வொரு நிரையையும் அதற்குரிய நிரலாக எழுதுக.');
+  function add(key,index,math,reason){
+    const record=bank['c10-3-ex3-'+key];
+    (record.derivations??={})[index]={...reason,math};
+  }
+  add('17-q4',0,transfer('A',[[5,4,3],[1,-7,9],[3,8,2]]),swap);
+  for(const [key,a,b] of [['4',[[2,5],[4,3]],[[1,-3],[2,5]]],['6',[[1,2],[3,1]],[[1,-2],[-3,1]]]]){
+    add('19-q'+key,0,product('AB',a,b,false),order);
+    add('19-q'+key,1,product('BA',b,a,false));
+  }
+  const A=[[1,3],[5,-1]],B=[[1,-1,2],[3,5,2]],C=[[1,3,2],[-4,1,3]];
+  add('19-q5',0,[display('B+C='+tex(B)+'+'+tex(C)+'='+tex([[2,2,4],[-1,6,5]]),'B+C = '+plain(B)+' + '+plain(C)+' = [2,2,4;−1,6,5]'),
+    ...product('A(B+C)',A,[[2,2,4],[-1,6,5]])],order);
+  add('19-q5',1,[...product('AB',A,B),...product('AC',A,C)]);
+  add('19-q7-i',0,[...product('BC',N,K),...product('AB',M,N)],order);
+  add('19-q7-i',1,[...product('A(BC)',M,[[8,0],[7,10]]),...product('(AB)C',[[6,10],[7,15]],K)]);
+  add('19-q7-ii',0,[...product('AC',M,K),...product('BC',N,K)],order);
+  add('19-q7-ii',1,product('(A-B)C',[[-3,2],[0,-2]],K));
+  add('19-q7-iii',0,[...transfer('A',M),...transfer('B',N)],swap);
+  add('19-q7-iii',1,transfer('(A-B)',[[-3,2],[0,-2]]));
+  const trig= bilingual('Write c for the cosine and s for the sine of θ.', 'θ-இன் கோசைன் மதிப்பை c எனவும் சைன் மதிப்பை s எனவும் குறிக்க.');
+  const D=[['c',0],[0,'c']], E=[['s',0],[0,'s']], R=[['c','s'],['-s','c']];
+  add('19-q8',0,[...product('A^2',D,D,false),...product('B^2',E,E,false),
+    display('A^2='+tex([['c c+0','0+0'],['0+0','0+c c']]),'A² = [c·c+0,0+0;0+0,0+c·c]'),
+    display('B^2='+tex([['s s+0','0+0'],['0+0','0+s s']]),'B² = [s·s+0,0+0;0+0,0+s·s]')],trig);
+  add('19-q9',0,transfer('A',R),bilingual(trig.en+' '+swap.en,trig.ta+' '+swap.ta));
+  add('19-q9',1,[...product('AA^T',R,transposed(R),false),
+    display('AA^T='+tex([['c^2+s^2','-cs+sc'],['-sc+cs','s^2+c^2']]),'AAᵀ = [c²+s²,−cs+sc;−sc+cs,s²+c²]')],order);
+  for(const [key,a] of [['10',[[5,-4],[6,-5]]],['11',[['a','b'],['c','d']]],['13',[[3,1],[-1,2]]]]){
+    add('19-q'+key,0,product('A^2',a,a,key==='13'),order);
+  }
+  add('19-q12',0,[...product('AB',X,Y),...transfer('(AB)',[[52,30],[43,3]])],bilingual(order.en+' '+swap.en,order.ta+' '+swap.ta));
+  add('19-q12',1,[...transfer('B',Y),...transfer('A',X),...product('B^TA^T',transposed(Y),transposed(X))]);
 })();

@@ -155,14 +155,18 @@ def run_bound_verification() -> Dict[str, Any]:
 
     # G9 Ex 6.5 Q5: conditional vs unrestricted roots
     rec_q5 = live["c9-exercise-6-5-q5"]
-    assert "30°" in rec_q5["answer"] and "60°" in rec_q5["answer"]
+    for language in ("en", "ta"):
+        answer = rec_q5["answer"][language]
+        assert "(2) 30°" in answer and "(4) 60°" in answer
     assert classify_expression_zero(2*sp.sin(2*30*deg) - sp.sqrt(3)) == "EXACTLY_EVALUATED"
     assert classify_expression_zero(2*sp.sin(2*60*deg) - sp.sqrt(3)) == "EXACTLY_EVALUATED"
     cases.append({"id": "c9-exercise-6-5-q5", "contentHash": record_sha256(rec_q5), "status": "EXACTLY_EVALUATED", "note": "Both 30° (conditional 0°<2θ<90°) and 60° (unrestricted) verified"})
 
     # G9 Ex 6.5 Q6: literal vs textbook key typo
     rec_q6 = live["c9-exercise-6-5-q6"]
-    assert "5.3985" in rec_q6["answer"] and "(3) 5" in rec_q6["answer"]
+    for language in ("en", "ta"):
+        answer = rec_q6["answer"][language]
+        assert "5.3985" in answer and "(3) 5" in answer
     lit_q6 = float((3*sp.sin(70*deg)/sp.cos(20*deg) + 2*sp.sin(49*deg)/sp.cos(51*deg)).evalf())
     assert abs(lit_q6 - 5.3984907877) < 1e-6
     assert classify_expression_zero(3*sp.sin(70*deg)/sp.cos(20*deg) + 2*sp.sin(49*deg)/sp.cos(41*deg) - 5) == "EXACTLY_EVALUATED"
