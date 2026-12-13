@@ -83,7 +83,9 @@ async function tests(page,base,chapters){
   await page.locator('#langEn').click();
   await box.locator('.test-nav button').first().click();
   await box.locator('.test-nav button').first().click();
-  assert.equal(await box.locator('.options button[aria-pressed=true] b').innerText(),'A');
+  assert.deepEqual(await box.locator('.options button b').allInnerTexts(),['(1)','(2)','(3)','(4)']);
+  assert.equal(await box.locator('.options button[aria-pressed=true] b').innerText(),'(1)');
+  assert.equal(await box.locator('.options button').first().getAttribute('aria-pressed'),'true');
   await pick(1);
   assert.equal(await box.locator('.options [aria-pressed=true]').count(),1);
   assert.equal(await box.locator('.g9-test-feedback').count(),0,'Exam never leaks answers');
