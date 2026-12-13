@@ -50,7 +50,8 @@ async function servePages(root) {
   };
   const server = http.createServer(async (req, res) => {
     const {pathname, search} = new URL(req.url, 'http://localhost');
-    const redirect = {'/index.html':'/', '/site':'/site/', '/site/index.html':'/site/'};
+    const redirect = {'/index.html':'/', '/site':'/site/', '/site/index.html':'/site/',
+      '/site/revision/index.html':'/site/revision/'};
     res.setHeader('Cache-Control', 'no-cache');
     if (Object.hasOwn(redirect, pathname)) {
       res.writeHead(308, {Location:redirect[pathname] + search}).end();
@@ -507,6 +508,30 @@ async function checkMatrix(base) {
     await checkBrand(context, page, base);
     await page.goto(base.href);
     await checkShell(page, base, null, 'en');
+    // Exercise real revision documents through Pages-style redirects with an
+    // active worker. Prime online, then open both forms again without a network.
+    for (const offline of [false, true]) {
+      await context.setOffline(offline);
+      for (const grade of [9, 10]) {
+        for (const lang of ['en', 'ta']) {
+          for (const entry of ['revision/index.html', 'revision/']) {
+            await page.goto(route(base, {grade, chapter:1, lang}, entry).href);
+            await page.locator('article .katex').first().waitFor();
+            const target = new URL(page.url());
+            assert.equal(target.pathname, new URL('revision/',base).pathname);
+            assert.equal(target.searchParams.get('grade'), String(grade));
+            assert.equal(target.searchParams.get('chapter'), '1');
+            assert.equal(target.searchParams.get('lang'), lang);
+            assert.equal(await page.locator('html').getAttribute('lang'), lang);
+            assert.equal(await page.locator('.katex-error').count(), 0);
+          }
+        }
+      }
+    }
+    await context.setOffline(false);
+    await page.goto(base.href);
+    await checkShell(page, base, null, 'en');
+    console.log('PASS Grade 9/10 revision alias and canonical URL, both languages online/offline');
     ({cdp:launch, manifestId} = await checkManifest(context, page, base));
     const compared = [];
 
