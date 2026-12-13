@@ -152,7 +152,7 @@
       // worked result so controls and the first representation stay together.
       const result=panel.querySelector('[data-stats-result],.probability-result');
       if(result)result.after(lead);
-      else if(id==='g9-ch3-what-is-polynomial'&&native)native.after(lead);
+      else if(native&&(id==='g9-ch3-what-is-polynomial'||id==='g10-ch2-special'))native.after(lead);
       else if(lead.childElementCount)tools.append(lead);
       if(!native&&!custom)return;
       tools.dataset.topic=id;

@@ -138,6 +138,12 @@ The revision reader gained 30 entries after inspection. Grade 9 covers grouped e
 
 Mathematical regressions now include grouped-data interpolation, 100 odd sums and population deviations, 4,970 inscribed angles and all eight assignments to three truth values. The [record test](../../tools/socrates/records.cjs) checks stable IDs, topic association, selector availability, accessible maths overflow and keyboard recall at the end of every sheet in both languages. The local unit and Cloudflare browser suites passed on a20344e6 before the 30 entries. Use the checks on the latest PR commit for the current release assessment.
 
+## Final layout correction
+
+On c52ce1d1 the record test passed for all 435 IDs in both languages. The [offline check](../../tools/socrates/offline.cjs) opened all three indexes and all 29 sheets once in English on a local staged build, cut browser network access, reopened every route, switched to Tamil and tested reveal and reset. All 64 route and language combinations passed. All 218 lesson link destinations matched the inventory in both languages. The test compares destinations without visiting each lesson offline. It does not demonstrate an unvisited chapter can be opened offline.
+
+The [Grade 10 Chapter 2 job](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/49060709700) caught the new odd-number explanation pushing the first interactive control too far down. Moving the explanation after the native experiment keeps its definition and controls together. In local 320 × 704 Chromium tests after fonts loaded, the first control ended at 615.8 CSS pixels in English and 699.1 in Tamil. Both measurements meet the existing limit of 704. Explore and return preserved the explanation in both languages. The original test is unchanged.
+
 ## Candidate paths
 
 These are paths on the locally staged candidate. They are not verified live links. For Tamil use `lang=ta` in the query before any hash.
@@ -165,6 +171,7 @@ export SITE=http://localhost:3219/site/
 SWEEP=1 node tools/socrates/browser.cjs
 node tools/socrates/navigation.cjs
 node tools/socrates/records.cjs
+SITE=http://localhost:3211/site/ node tools/socrates/offline.cjs
 node tools/socrates/state.cjs
 node tools/socrates/return.cjs
 node tools/socrates/zoom.cjs
