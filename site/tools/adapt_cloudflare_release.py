@@ -258,7 +258,7 @@ def adapt(root):
     headers = CLOUDFLARE_HEADERS
     for route in ("/", "/index.html", "/site/", "/site/index.html", "/site/service-worker.js",
                   "/site/manifest.webmanifest", "/site/revision/*", "/site/assets/vendor/*",
-                  "/site/assets/socrates-study.css", "/site/icons/*", "/site/exam-papers/",
+                  "/site/assets/ver-glyph.js", "/site/assets/socrates-study.css", "/site/icons/*", "/site/exam-papers/",
                   *(f"/site/exam-papers/{file.name}" for file in sorted((site / "exam-papers").iterdir())
                     if file.suffix in (".js", ".css", ".json"))):
         headers += f"\n{route}\n  Cache-Control: no-cache, must-revalidate\n  CDN-Cache-Control: no-store\n"

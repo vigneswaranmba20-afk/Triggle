@@ -528,6 +528,22 @@ async function checkMatrix(base) {
         }
       }
     }
+    // Start in the previously visited Tamil Grade 10 pack while offline.
+    // Reload mid-session. A reveal is not an assessment and must not leak.
+    await page.locator('.bookmark').first().click();
+    await page.locator('.modes button').last().click();
+    await page.locator('[data-deck=all]').click();
+    await page.locator('.reveal').click();
+    await page.locator('.unsure').click();
+    const currentTopic = await page.locator('article').getAttribute('id');
+    await page.locator('.reveal').click();
+    await page.reload();
+    await page.locator('article.focus').waitFor();
+    assert.equal(await page.locator('article').getAttribute('id'), currentTopic);
+    assert.equal(await page.locator('.answer .material').count(), 0);
+    assert.equal(await page.locator('.saved').textContent(), '1');
+    assert.match(await page.locator('.counts b').first().textContent(), /^1\//);
+    console.log('PASS offline bookmark, recall position, rating and hidden answer after reload');
     await context.setOffline(false);
     await page.goto(base.href);
     await checkShell(page, base, null, 'en');

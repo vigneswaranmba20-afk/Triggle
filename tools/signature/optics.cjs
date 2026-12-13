@@ -19,6 +19,19 @@ fs.mkdirSync(dir,{recursive:true});
  for(const name of ['determinant','concept','explore','hint','insight','exercises','home','next','previous','figure','papers','search','download','explain','solution','check'])byName.set(name,{name,svg:TriggleGlyph.icon(name),inline:name!=='determinant'});
  return [...byName.values()];
  });
+ await p.goto(base+'g12-preview/revision/?grade=12&chapter=2&lang=en');
+ const extra=new Map();
+ async function collect(){
+   for(const [name,svg] of await p.locator('.glyph svg').evaluateAll(nodes=>nodes.map(n=>[n.dataset.mark,n.outerHTML]))){
+     if(!set.some(row=>row.name===name))extra.set(name,svg);
+   }
+ }
+ await p.waitForSelector('.paper');await collect();
+ await p.click('.find');await collect();await p.keyboard.press('Escape');
+ await p.click('.modes button:last-child');await p.click('[data-deck=all]');
+ await collect();await p.click('.reveal');await collect();
+ for(const name of ['bookmark','brain','hidden','question','reset','close','down'])assert(extra.has(name),name);
+ for(const [name,svg] of extra)set.push({name,svg,inline:true});
  await p.setContent('<style>body{font:14px system-ui;background:#f7f6f2;margin:10px}section{display:grid;grid-template-columns:190px repeat(6,90px);align-items:center;min-height:74px;border-bottom:1px solid #d7d4cc}svg{display:block;background:#181b20;color:#e0be84;border-radius:22%}</style>');
  const rows=await p.evaluate(async set=>{
  const out=[];

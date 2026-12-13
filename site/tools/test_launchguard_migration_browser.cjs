@@ -284,12 +284,22 @@ async function run() {
     const answer = study.locator('.triggle-mcq-btn').first();
     await answer.click();
     const sheet = await context.newPage();
+    // Migrate a legacy rating, then keep a revealed second card open.
+    await sheet.addInitScript(() => sessionStorage.setItem('revision-v1:g9-ch1', JSON.stringify({set:'again'})));
     await sheet.goto(host.base + 'revision/index.html?grade=9&chapter=1&lang=ta#set');
+    await sheet.locator('#set').waitFor();
+    assert.equal(new URL(sheet.url()).hash, '#set');
+    const rating = () => sheet.evaluate(() => JSON.parse(localStorage.getItem('revision-v2:g9-ch1:mark:set')).confidence);
+    assert.equal(await rating(), 'forgot');
     await sheet.locator('.modes button').nth(1).click();
-    await sheet.locator('article [aria-expanded]').first().click();
-    await sheet.locator('.recall button').nth(1).click();
-    const rating = () => sheet.evaluate(() => JSON.parse(sessionStorage.getItem('revision-v1:g9-ch1')).set);
-    assert.equal(await rating(), 'recall');
+    await sheet.locator('[data-deck=all]').click();
+    await sheet.locator('.reveal').click();
+    await sheet.locator('.got').click();
+    assert.equal(await rating(), 'got');
+    const nextTopic = await sheet.locator('article.focus').getAttribute('id');
+    assert.notEqual(nextTopic, 'set');
+    await sheet.locator('.reveal').click();
+    const sheetStart = await sheet.evaluate(() => performance.timeOrigin);
     const initial = await study.evaluate(() => performance.timeOrigin);
 
     // 4. Active interaction deferral + Multi-tab coordination
@@ -316,15 +326,24 @@ async function run() {
     await delay(300);
     assert.equal(await study.evaluate(() => performance.timeOrigin), initial);
     assert.equal(await answer.getAttribute('aria-pressed'), 'true');
-    assert.equal(await rating(), 'recall');
-    assert.equal(new URL(sheet.url()).hash, '#set');
+    assert.equal(await rating(), 'got');
+    assert.equal(await sheet.evaluate(() => performance.timeOrigin), sheetStart);
+    assert.equal(await sheet.locator('article.focus').getAttribute('id'), nextTopic);
+    assert(await sheet.locator('.answer .material').isVisible());
+    assert.equal(await sheet.evaluate(() => JSON.parse(sessionStorage.getItem('revision-v1:g9-ch1')).set), 'again');
     await study.close();
-    await sheet.close();
     assert.equal(tab1Loads, 0, 'Tab 1 must not reload while Tab 2 is busy');
     assert.equal(tab2Loads, 0, 'Tab 2 must not be interrupted while diagram dialog is open');
 
-    // Close diagram dialog in Tab 2 -> both tabs coordinate activation and reload cleanly ONCE
+    // An active recall card alone must continue to block takeover after the
+    // diagram and MCQ close, even when the interaction cooldown has expired.
     await tab2.locator('#closeDiagram').click();
+    await delay(3200);
+    await page.evaluate(async () => (await navigator.serviceWorker.ready).waiting.postMessage({type:'triggle-skip-waiting'}));
+    await delay(500);
+    assert.equal(await sheet.evaluate(() => performance.timeOrigin), sheetStart);
+    assert.equal(tab1Loads + tab2Loads, 0);
+    await sheet.locator('.modes button').first().click();
     await pollUntil(async () => {
       const [ok1, ok2] = await Promise.all([
         page.evaluate(v2 => document.documentElement.getAttribute('data-student-release') === v2, host.versions.v2).catch(() => false),
@@ -335,6 +354,10 @@ async function run() {
     await delay(400);
     assert.equal(tab1Loads, 1, 'Tab 1 must reload exactly once');
     assert.equal(tab2Loads, 1, 'Tab 2 must reload exactly once');
+    await sheet.locator('#set').waitFor();
+    assert.equal(await rating(), 'got');
+    assert.equal(await sheet.evaluate(() => JSON.parse(localStorage.getItem('revision-v2:g9-ch1:deck')).index), 1);
+    await sheet.close();
     await tab2.close();
     console.log('PASS Phoenix 3: Multi-tab coordination deferred v2 while diagram modal was open, then refreshed both tabs once');
 

@@ -582,7 +582,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
     .map(examRevision).join('');
   const revisionAssets=fs.readdirSync(path.join(source,'revision')).sort().map(name=>'./revision/'+name);
   // Revision pages link the original stylesheet, not the hashed reader bundle.
-  revisionAssets.push('./assets/socrates-study.css','./assets/vendor/katex/katex.min.js','./assets/vendor/katex/katex.min.css');
+  revisionAssets.push('./assets/ver-glyph.js','./assets/socrates-study.css','./assets/vendor/katex/katex.min.js','./assets/vendor/katex/katex.min.css');
   const sheetScript = read('revision/revision.js') + '\n' +
     read('tools/fresh_client.js').replace("/* FRESH_SCRIPT */ ''", "'../service-worker.js'");
   const revisionStamp=revisionAssets.map(file=>digest(fs.readFileSync(path.join(source,file)))).join('');

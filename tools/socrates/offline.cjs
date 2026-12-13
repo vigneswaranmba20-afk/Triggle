@@ -36,6 +36,8 @@ async function test(browser,grade){
       const hrefs=await p.locator('article a').evaluateAll(els=>els.map(e=>e.href));
       assert.deepEqual(hrefs,entries.map(row=>new URL(grade===12?'?lang='+lang+row.route:row.route+'&lang='+lang,base).href));
       await p.locator('.modes button').nth(1).press('Enter');
+      if(await p.locator('.setup').count())await p.locator('[data-deck=all]').press('Enter');
+      assert.equal(await p.locator('article').count(),1);
       const btn=p.locator('article [aria-expanded]').last();
       await btn.press('Enter');assert.equal(await btn.getAttribute('aria-expanded'),'true');
       await p.locator('.modes button').last().press('Enter');assert.equal(await btn.getAttribute('aria-expanded'),'false');
