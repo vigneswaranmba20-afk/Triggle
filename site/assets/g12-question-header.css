@@ -46,3 +46,6 @@
 .g12-difficulty[data-level="easy"] { background: #e7f3e9; color: #285638; }
 .g12-difficulty[data-level="medium"] { background: #fff2d9; color: #6b4813; }
 .g12-difficulty[data-level="hard"] { background: #fae8e9; color: #862e3a; }
+/* Preserve the inline grid's measured baseline. Only the painted mark expands
+   from the 1.12rem slot to the 1.65rem coordinate window. */
+.g12-question-icon .ver-icon { transform: scale(calc(1.65 / 1.12)); }

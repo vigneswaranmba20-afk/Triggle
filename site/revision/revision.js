@@ -61,6 +61,8 @@
         if(state[item.id])delete state[item.id];else state[item.id]='open';
         save();sync();
       });
+      body.id='answer-'+item.id;
+      reveal.setAttribute('aria-controls',body.id);
       const recall=el('div','','recall');
       function sync(){
         body.hidden=!state[item.id];
@@ -80,12 +82,8 @@
     card.append(body);
     return card;
   }
-  function allowScroll(){
-    for(const block of sheet.querySelectorAll('.math')){
-      if(block.scrollWidth>block.clientWidth+1)block.tabIndex=0;
-      else block.removeAttribute('tabindex');
-    }
-  }
+  const {fit}=window.TriggleMathFlow;
+  const allowScroll=()=>fit(sheet);
   try{
     if(!(senior?location.pathname.includes('/g12-preview/'):[9,10].includes(grade))||
       !Number.isInteger(chapter)||chapter<0||chapter>12)throw Error('route');
@@ -95,11 +93,17 @@
     let memory=false;
     function render(){
       document.documentElement.lang=lang;
-      toggle.textContent=t('தமிழ்','English');toggle.lang=t('ta','en');
-      document.querySelector('#home').href=(senior?'../../':'../')+'?lang='+lang;
+      toggle.lang=t('ta','en');
+      const home=document.querySelector('#home');
+      home.href=(senior?'../../':'../')+'?lang='+lang;
+      home.setAttribute('aria-label',t('Home','முகப்பு'));
+      document.querySelector('.brand').href=home.href;
+      toggle.previousElementSibling.textContent=t('EN','தமிழ்');
+      toggle.textContent=t('தமிழ்','EN');
       const nav=el('nav'), name=t('Formulas & Revision','சூத்திரங்களும் மீள்பார்வையும்');
       nav.append(link(t('Class '+grade,grade+' ஆம் வகுப்பு'),lesson(senior?'#home':'?class='+grade)));
       if(chapter)nav.append(link(t('Chapter '+chapter,'அத்தியாயம் '+chapter),lesson(senior?'#chapter-'+chapter:'?class='+grade+'&chapter='+key)),link(name,revision()));
+      nav.setAttribute('aria-label',t('Breadcrumb','வழித்தடம்'));
       const title=chapter?data.title[lang]:name;
       document.title=title+' · Samacheer Maths';
       sheet.replaceChildren(nav,el('h1',title));
@@ -145,6 +149,11 @@
     };
     render();await document.fonts.ready;allowScroll();
     addEventListener('resize',allowScroll);
+    let measure;
+    new ResizeObserver(()=>{
+      const key=sheet.clientWidth+'-'+getComputedStyle(sheet).fontSize;
+      if(key!==measure){measure=key;allowScroll()}
+    }).observe(sheet);
     if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }catch(error){
     console.error(error);sheet.replaceChildren(link(t('Unable to load. Retry','ஏற்ற இயலவில்லை. மீண்டும் முயல்க'),location.href));

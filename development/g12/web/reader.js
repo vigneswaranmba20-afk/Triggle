@@ -573,7 +573,7 @@ function exampleTile(ch,count){
 function renderChapter1Block(){
   const wrap=el('section','','chapter-block');
   const title=el('div','','chapter-title'),mark=el('span','','matrix-mark');mark.setAttribute('aria-hidden','true');
-  mark.innerHTML=MATRIX_ICON;
+  mark.innerHTML=window.TriggleGlyph?.chapter("g12-ch1")||MATRIX_ICON;
   title.append(mark,el('h1',T('Applications of Matrices and Determinants','அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்')));
   wrap.append(title);
   const sections=el('div','','section-links hub-tiles');
@@ -595,7 +595,7 @@ function renderChapter1Block(){
 function renderChapter2Block(){
   const wrap=el('section','','chapter-block');
   const title=el('div','','chapter-title'),mark=el('span','','complex-mark');mark.setAttribute('aria-hidden','true');
-  mark.innerHTML=COMPLEX_ICON;
+  mark.innerHTML=window.TriggleGlyph?.chapter("g12-ch2")||COMPLEX_ICON;
   title.append(mark,el('h1',T('Complex Numbers','கலப்பு எண்கள்')));
   wrap.append(title);
   const sections=el('div','','section-links hub-tiles');
@@ -617,7 +617,7 @@ function renderChapter2Block(){
 function renderExerciseChapter(ch){
   const wrap=el('section','','chapter-block');
   const title=el('div','','chapter-title'),mark=el('span','','complex-mark');mark.setAttribute('aria-hidden','true');
-  mark.innerHTML=EQUATION_ICON;
+  mark.innerHTML=window.TriggleGlyph?.chapter("g12-ch"+ch)||EQUATION_ICON;
   title.append(mark,el('h1',chapterTitles[ch][lang]));
   wrap.append(title);
   const exCount=questions.filter(q=>chapterOf(q)===ch&&q.kind==='textbook-example').length;
@@ -639,7 +639,7 @@ function chapterHubCard(num,hash,iconSvg,titleText,metaText){
   const a=el('a','','chapter-hub-card');
   a.href='#'+hash;
   const top=el('span','','chapter-hub-top');
-  const icon=el('span','','hub-tile-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=iconSvg;
+  const icon=el('span','','hub-tile-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=window.TriggleGlyph?.chapter('g12-ch'+Number(num))||iconSvg;
   const arrow=el('span','→','hub-tile-arrow');arrow.setAttribute('aria-hidden','true');
   top.append(icon,arrow);
   a.append(top,el('span',T('Chapter ','அத்தியாயம் ')+num,'chapter-hub-number'),el('strong',titleText),el('small',metaText));

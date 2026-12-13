@@ -110,15 +110,16 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
     if prism_fusion_review or socrates:
         revision = out / 'revision'
         shutil.copytree(HERE / 'revision', revision, dirs_exist_ok=True)
-        for name in ['revision.css', 'index.html', 'revision.js', 'explore.mjs']:
+        for name in ['revision.css', 'index.html', 'revision.js', 'explore.mjs', 'flow.js']:
             source = site / 'revision' / name
             text = source.read_text(encoding='utf-8').replace('../assets/vendor/katex/', '../vendor/katex/').replace('../assets/vendor/noto-sans-tamil/', '../')
+            text = text.replace('../assets/socrates-study.css', '../socrates-study.css').replace('../icons/icon-192-v2.png', '../icon-192.png')
             (revision / name).write_text(text, encoding='utf-8')
         for name in ['socrates-study.css', 'socrates-study.js']:
             shutil.copyfile(assets / name, out / name)
         entry = out / 'index.html'
         html = entry.read_text(encoding='utf-8').replace('</head>', '<link rel="stylesheet" href="socrates-study.css"></head>')
-        entry.write_text(html.replace('<script src="reader.js">','<script src="socrates-study.js"></script><script src="reader.js">'), encoding='utf-8')
+        entry.write_text(html.replace('<script src="reader.js">','<script src="revision/flow.js"></script><script src="socrates-study.js"></script><script src="reader.js">'), encoding='utf-8')
     (out/'vendor/katex/fonts').mkdir(parents=True,exist_ok=True)
     for name in ['katex.min.css','katex.min.js','LICENSE']:
         shutil.copyfile(assets/'vendor/katex'/name,out/'vendor/katex'/name)

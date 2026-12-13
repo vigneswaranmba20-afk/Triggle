@@ -3,6 +3,39 @@ const sessions=new Map();
 const round=n=>Math.abs(n)<1e-9?0:+n.toFixed(3);
 const pair=(x,y)=>'('+round(x)+','+round(y)+')';
 const square=x=>x*x;
+export function product(a,b,c,d){
+  const re=a*c-b*d||0,im=a*d+b*c||0;
+  const complex=(x,y)=>!y?String(x):(x||'')+(y<0?'-':x?'+':'')+(Math.abs(y)===1?'':Math.abs(y))+'i';
+  const mul=(x,y)=>'('+x+')('+y+')';
+  return {re,im,equation:'('+complex(a,b)+')('+complex(c,d)+')='+complex(re,im),
+    real:'ac-bd='+mul(a,c)+'-'+mul(b,d)+'='+re,
+    imaginary:'ad+bc='+mul(a,d)+'+'+mul(b,c)+'='+im};
+}
+
+// The original (1+i) rotation below stays independently adjustable.
+function factors(slot,state,t,el,formula){
+  const experiment=el('section','study-factors'),controls=el('div','study-actions');
+  const result=el('div','study-product');
+  result.setAttribute('aria-live','polite');
+  function render(){
+    const {equation,real,imaginary}=product(...inputs.map(n=>+n.value));
+    result.replaceChildren(formula(equation),el('strong','',t('Real part','மெய்ப் பகுதி')),formula(real),
+      el('strong','',t('Imaginary coefficient','கற்பனை அலகின் கெழு')),formula(imaginary));
+    window.TriggleMathFlow.fit(result);
+  }
+  const inputs=[2,3,1,-1].map((value,i)=>{
+    const name='abcd'[i],label=el('label'),text=el('span'),input=el('input');
+    input.type='range';input.min=-5;input.max=5;input.step=1;input.defaultValue=value;
+    input.value=state[name]??value;
+    input.setAttribute('aria-label',name);
+    const update=()=>{state[name]=+input.value;text.textContent=name+' = '+input.value};
+    input.oninput=()=>{update();render()};update();
+    label.append(text,input);controls.append(label);return input;
+  });
+  experiment.append(el('h3','',t('Multiply two complex numbers','இரண்டு கலப்பெண்களைப் பெருக்குக')),
+    formula('(a+bi)(c+di)'),controls,result);
+  slot.prepend(experiment);render();
+}
 export function polar(x,y){
   // The principal interval excludes −π, even when the imaginary part is −0.
   const angle=Math.atan2(y,x);
@@ -33,6 +66,12 @@ export function mount(slot,{id,chapter,index,part,t,el,formula,lang}){
     slot.querySelector('input,button')?.focus();
   });
   slot.append(prompt,controls,output,reset);
+  if(id==='complex-lab-2'){
+    factors(slot,state,t,el,formula);
+    slot.querySelector('.study-factors').append(button(reset.textContent,reset.onclick));
+    const secondary=el('h3','',t('Multiply by the fixed factor','மாறாத காரணியால் பெருக்குக'));
+    prompt.before(secondary);
+  }
   const sliders=[];
   function slider(name,label,min,max,value){
     const node=el('label'),range=el('input'),caption=el('span');
@@ -41,7 +80,7 @@ export function mount(slot,{id,chapter,index,part,t,el,formula,lang}){
     range.value=state[name]??value;
     range.setAttribute('aria-label',label);
     function read(){state[name]=+range.value;caption.textContent=label+' = '+range.value}
-    read();range.oninput=()=>{read();draw()};
+    read();range.oninput=()=>{read();draw();window.TriggleMathFlow.fit(output)};
     node.append(caption,range);controls.append(node);sliders.push(range);
   }
   function plot(points,description,curve=null){
@@ -60,6 +99,12 @@ export function mount(slot,{id,chapter,index,part,t,el,formula,lang}){
       line(X(i),14,X(i),238,'#d4e1d9');line(28,Y(i),252,Y(i),'#d4e1d9');
     }
     line(15,126,265,126,'#415a53');line(140,6,140,246,'#415a53');
+    for(const [x,y,text] of [[267,119,chapter===2?'Re':'x'],[156,12,chapter===2?'Im':'y']]){
+      const caption=document.createElementNS(g.namespaceURI,'text');
+      caption.setAttribute('x',x);caption.setAttribute('y',y);caption.setAttribute('font-size',12);
+      caption.setAttribute('text-anchor','middle');caption.setAttribute('fill','#181b20');
+      caption.textContent=text;g.append(caption);
+    }
     if(curve){
       for(let i=-99;i<=100;i++){
         const x=i*limit/100,z=(i-1)*limit/100;

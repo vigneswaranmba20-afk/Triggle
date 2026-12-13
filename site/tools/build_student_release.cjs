@@ -23,7 +23,7 @@ const publicUrl = 'https://samacheermaths.in/site/';
 const mirrorMeta = '<meta name="robots" content="noindex,follow" data-github-pages-mirror>';
 const lessonScripts = new Set([
   'diagrams.js', 'probability-spinner.js', 'real-number-line.js', 'concept-figures.js',
-  'katex.min.js', 'math-notation.js', 'phase2-lab.js', 'textbook-activities.js',
+  'katex.min.js', 'flow.js', 'math-notation.js', 'phase2-lab.js', 'textbook-activities.js',
   'living-concepts.js', 'set-venn-figures.js', 'diagramguard.js',
   'worked-example-display.js', 'quiet-reader.js', 'visual-lessons.js',
   'frontier-figure-tamil.js', 'frontier-exercise-hints.js', 'textbook-tamil-formula-labels.js',
@@ -206,7 +206,13 @@ function bootSource(index) {
     const preload=document.createElement('link');
     preload.rel='preload';preload.as=href===index.readerStyle?'style':'script';preload.href=href;document.head.append(preload);
   }
+  // Fetch the selected lesson alongside its scripts. Never delay the native
+  // chapter or request a pack for the directory, a question or an exercise.
+  const studyPack=current&&params.get('chapter')===current&&!params.has('question')&&
+    params.get('section')==='concepts'&&params.has('concept')&&typeof fetch==='function'
+    ?fetch('./revision/'+current+'.json').then(r=>r.ok?r.json():null).catch(()=>null):null;
   window.TriggleStudentRelease={
+    studyPack,
     chapter:current,
     saveOffline,
     rememberOfflineAssets(files){
@@ -574,6 +580,8 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const examAssets = androidRelease ? '' : ['index.html', 'student.js', 'student.css', 'student-copy.js']
     .map(examRevision).join('');
   const revisionAssets=fs.readdirSync(path.join(source,'revision')).sort().map(name=>'./revision/'+name);
+  // Revision pages link the original stylesheet, not the hashed reader bundle.
+  revisionAssets.push('./assets/socrates-study.css');
   const revisionStamp=revisionAssets.map(file=>digest(fs.readFileSync(path.join(source,file)))).join('');
   const stamp = digest(revisionStamp+versioned+assets.join('')+worker+examAssets+[...stylesAndIcons,...media].map(file=>digest(
     fs.readFileSync(path.join(source,file.split('?')[0])))).join(''));
