@@ -142,7 +142,8 @@ main[data-study="manuscript"] .prism-primary .prism-step{color:var(--brand-gold-
 @media (prefers-reduced-motion:reduce){
   /* Avoid a cascade of inherited font-size transitions during text zoom.
      KaTeX must measure the final size before the first paint. */
-  html:has(#chapterOverview[data-study=concepts]),html:has(#chapterOverview[data-study=concepts]) :is(body,body *){
+  :is(html,body,.app-shell,.workspace,.lesson-container):has(#chapterOverview[data-study=concepts]),
+  #chapterOverview[data-study=concepts],#chapterOverview[data-study=concepts] *{
     transition-property:none!important
   }
 }
