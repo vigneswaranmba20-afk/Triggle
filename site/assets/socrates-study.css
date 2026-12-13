@@ -48,8 +48,8 @@ body:has(main[data-study="manuscript"]),body:has(main[data-study="index"]),body:
 .study-apply .study-options,.study-help-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:.45rem;margin:.7rem 0}
 .study-apply .study-options button{padding:.4rem;font-size:1rem}
 .study-apply .study-options button[aria-pressed=true]{box-shadow:inset 0 0 0 1px currentColor}
-.study-apply [data-result=correct]{color:var(--text-correct);background:var(--surface-correct);border-color:currentColor}
-.study-apply [data-result=incorrect]{color:var(--text-incorrect);background:var(--surface-incorrect);border-color:currentColor}
+.study-apply [data-result=correct],.study-apply .study-options button[data-result=correct]{color:var(--text-correct);background:var(--surface-correct);border-color:currentColor}
+.study-apply [data-result=incorrect],.study-apply .study-options button[data-result=incorrect]{color:var(--text-incorrect);background:var(--surface-incorrect);border-color:currentColor}
 .study-help-row{grid-template-columns:repeat(auto-fit,minmax(min(100%,5.3rem),1fr));gap:.35rem}
 .study-help-row .study-help{min-height:48px;font-size:.84rem}
 .study-help-panel p{padding:.6rem .75rem;background:white;border-inline-start:3px solid var(--brand-gold)}
@@ -121,9 +121,25 @@ main[data-study="manuscript"] .prism-primary .prism-step{color:var(--brand-gold-
 
 #chapterOverview[data-study=concepts] .sp2-panel .study-lead p{font-size:.95rem;line-height:1.64}
 #chapterOverview[data-study=concepts] .sp2-panel .study-lead p:lang(ta){font-size:.94rem;line-height:1.76}
-.study-position+.sp2-concept-heading{grid-column:1/-1}
+.study-title{grid-column:1/-1;min-width:0}
 /* A reused chapter rule already has a frame around the whole worked example. */
 #chapterOverview[data-study=concepts] .study-rule-card>.sp2-formula.study-equation{
   padding:.15em 0!important;margin:0!important;border:0!important;overflow:visible!important;background:none!important
 }
 #chapterOverview[data-study=concepts] .study-rule-card>.sp2-formula.wide-math{overflow:auto!important}
+#chapterOverview[data-study=concepts] .g10ch2-discovery{background:white;border-color:var(--bond-border)}
+#chapterOverview[data-study=concepts] .g10ch2-discovery-choices button{border-color:var(--control-border)}
+#chapterOverview[data-study=concepts] .g10ch2-discovery-choices button[aria-pressed=true]{
+  color:white;background:var(--text-primary);border-color:var(--text-primary)
+}
+@media (prefers-reduced-motion:reduce){
+  /* Avoid a cascade of inherited font-size transitions during text zoom.
+     KaTeX must measure the final size before the first paint. */
+  html:has(#chapterOverview[data-study=concepts]),html:has(#chapterOverview[data-study=concepts]) :is(body,body *){
+    transition-property:none!important
+  }
+}
+@media (max-width:440px) {
+  .study-tools[data-topic^="probability-"] .study-tabs {margin:.12rem 0 .35rem;padding:.12rem}
+  #chapterOverview .probability-lesson .probability-controls button {padding-inline:.32rem}
+}

@@ -263,3 +263,26 @@ body:has(#chapterOverview[data-study="concepts"]:not([hidden]) [data-view="lesso
     box-sizing:border-box!important;
   }
 }
+
+/* Preserve the initial worked view on compact phones, including the long
+   Tamil series title. Only gaps change, never type or button dimensions. */
+@layer textbook {
+  @media (max-width: 440px) {
+    #chapterOverview[data-study=concepts] .sp2-journey[data-view=lesson]:has(.study-tools:is([data-topic="g10-ch2-special"],[data-topic="g9-ch3-what-is-polynomial"],[data-topic^="probability-"])) {
+      .sp2-detail-navigation {row-gap:.34rem!important;margin-bottom:.35rem!important}
+      .concept-crumbs {margin-bottom:.15rem!important}
+      .study-position {margin:0!important}
+      .g10ch2-special-section {margin-block:.45rem!important}
+      .g10ch2-discovery {margin-block-start:.45rem!important}
+    }
+  }
+}
+@layer textbook {
+  @media (max-width:355px) and (max-height:700px) {
+    /* Let the short reference share the last title line where it fits. */
+    #chapterOverview[data-study=concepts] .sp2-panel:has(.study-tools[data-topic="g9-ch3-what-is-polynomial"]) .study-title {
+      .sp2-concept-heading,h4 {display:inline!important}
+      .study-section {display:inline-block!important;margin:0 0 0 .35rem!important;max-width:100%;vertical-align:baseline}
+    }
+  }
+}

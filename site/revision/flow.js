@@ -87,7 +87,7 @@ function flow(block){
           row.append(document.createElement('wbr'));
         }
         row.append(atom);
-        if(atom.matches('.mpunct,.text,.mclose')||atom.querySelector('.mtable'))row.append(document.createElement('wbr'));
+        if(atom.matches('.text,.mclose')||atom.matches('.mpunct')&&(!depth||!line.includes('\\in'))||atom.querySelector('.mtable'))row.append(document.createElement('wbr'));
       }
     }
     fragment.append(row);

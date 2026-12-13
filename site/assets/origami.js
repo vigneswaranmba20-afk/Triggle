@@ -56,7 +56,10 @@
       // controls and the renderer's focusable title, including its maths.
       if (index < 0 || panel.contains(controls)) return;
       const heading = panel.querySelector('.sp2-concept-heading');
-      controls.querySelector('.sp2-concept-heading')?.remove();
+      // The section label and focusable title belong to the same lesson.
+      // Remove both before reusing the navigation on another lesson.
+      controls.querySelector('.study-title,.sp2-concept-heading')?.remove();
+      controls.querySelector('.study-position')?.remove();
       panel.prepend(controls);
       window.TriggleDiagramGuard?.watchLesson(panel);
       if (heading) navigation.before(heading);

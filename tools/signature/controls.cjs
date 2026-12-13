@@ -116,6 +116,17 @@ async function run(b,id,lang){
     assert.equal(await result.first().textContent(),'(2+3i)(1-i)=5+i');
     await shot('reset',p.locator('.study-factors'));
   }
+  if(id==='g10-ch3-discriminant'){
+    for(let i=0;i<2;i++){
+      const title=p.locator('.study-title .sp2-concept-heading');
+      const previous=await title.innerText();
+      await p.locator('[data-top-next]:visible').click();
+      await p.locator('.study-title .study-section').waitFor();
+      assert.equal(await p.locator('.study-title').count(),1);
+      assert.equal(await p.locator('.study-position').count(),1);
+      assert.notEqual(await title.innerText(),previous);
+    }
+  }
   await p.close();
 }
 (async()=>{

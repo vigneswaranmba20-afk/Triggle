@@ -60,6 +60,12 @@
     const rule=brief.querySelector('.formula,.study-equation');
     if(rule&&rule.parentElement===brief){
       const group=el('div','study-rule-card');
+      // Keep the renderer's primary-rule hook directly on the container
+      // of the original equations, separate from the introductory prose.
+      if(brief.classList.contains('fusion-concept-brief')){
+        brief.classList.remove('fusion-concept-brief');
+        group.classList.add('fusion-concept-brief');
+      }
       rule.before(group);
       let next=rule;
       while(next?.matches('.formula,.study-equation')){
@@ -272,7 +278,12 @@
         if(count.matches('.study-lesson-count'))count.after(position);else count.parentElement.after(position);
       }
       const heading=header.querySelector('.sp2-concept-heading');
-      if(heading&&topic.section)heading.append(el('small','study-section',t('Textbook § ','பாடநூல் § ')+topic.section));
+      if(heading&&topic.section){
+        // Reference metadata is adjacent to the focusable primary heading.
+        const title=el('div','study-title');
+        heading.before(title);
+        title.append(heading,el('small','study-section',t('Textbook § ','பாடநூல் § ')+topic.section));
+      }
       const native=panel.querySelector('.study-legacy-scene,.g9a-lab,.statistics-studio,.probability-lesson,.sp2-demo,.lab,.fusion-ch4-explorer,[data-study-scene],.athena');
       const custom=id==='types'||grade===12&&[2,3].includes(chapter);
       const lead=el('div','study-lead');
@@ -290,7 +301,12 @@
             !existing.querySelector('button,a,input,details');
           const rule=same?existing:formula(first);
           if(same)rule.classList.add('study-equation');
-          lead.append(rule);
+          // Visual-first activities such as unfolding a cuboid introduce
+          // the diagram before the matching formula. Preserve that order.
+          const visual=panel.querySelector('.g9m-lab')||native;
+          if(!same||!visual||!(visual.compareDocumentPosition(rule)&Node.DOCUMENT_POSITION_FOLLOWING)){
+            lead.append(rule);
+          }
         }
       }
       if(topic.conditions)lead.append(prose(topic.conditions[lang]));
