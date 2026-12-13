@@ -37,6 +37,11 @@
         "solution": {
           "en": "«n(\\{R,B\\})=2»",
           "ta": "«n(\\{R,B\\})=2»"
+        },
+        "trap": 3,
+        "feedback": {
+          "en": "Red appears twice but names one category.",
+          "ta": "சிவப்பு இருமுறை வந்தாலும் அது ஒரே வகை."
         }
       },
       "entries": [
@@ -74,6 +79,11 @@
         "solution": {
           "en": "«N=2+3+4=9»",
           "ta": "«N=2+3+4=9»"
+        },
+        "trap": 3,
+        "feedback": {
+          "en": "That counts categories. Each frequency counts observations.",
+          "ta": "அது வகைகளின் எண்ணிக்கை. ஒவ்வோர் அலைவெண்ணும் தரவுகளின் எண்ணிக்கையைக் குறிக்கும்."
         }
       },
       "entries": [
@@ -111,6 +121,11 @@
         "solution": {
           "en": "«\\bar x=6=x_2»",
           "ta": "«\\bar x=6=x_2»"
+        },
+        "trap": 18,
+        "feedback": {
+          "en": "The total must be shared equally among the three observations.",
+          "ta": "மொத்தத்தை மூன்று தரவுகளுக்கும் சமமாகப் பிரிக்கவும்."
         }
       },
       "entries": [
@@ -261,6 +276,11 @@
         "solution": {
           "en": "«f_8=3>2>1\\implies M_o=8»",
           "ta": "«f_8=3>2>1\\implies M_o=8»"
+        },
+        "trap": 3,
+        "feedback": {
+          "en": "Three is a frequency. Which size has that frequency?",
+          "ta": "மூன்று என்பது அலைவெண். எந்த அளவுக்கு அந்த அலைவெண் உள்ளது?"
         }
       },
       "entries": [

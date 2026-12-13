@@ -42,7 +42,9 @@ for(const [key,values] of Object.entries(expected)){
   const q=items[id];
   if(values[i]===null)return assert.equal(q,undefined,id);
   assert(abs(q.answer-values[i])<1e-9,id);
-  if(q.trap!==undefined)assert.notEqual(q.answer,q.trap,id);
+  assert(Number.isFinite(q.trap),id);
+  assert.notEqual(q.answer,q.trap,id);
+  assert(q.feedback.en&&/\p{Script=Tamil}/u.test(q.feedback.ta),id);
   for(const obj of Object.values(q))if(typeof obj==='object'){
     for(const lang of ['en','ta']){
       assert(obj[lang]?.trim(),id);
@@ -57,6 +59,25 @@ for(const [key,values] of Object.entries(expected)){
 assert.equal(checked.size,Object.keys(items).length);
 assert.equal(polar(0,0).arg,null);
 assert.equal(polar(-1,0).arg,PI);
+assert.equal(polar(-1,-0).arg,PI);
+assert.equal(polar(0,-0).arg,null);
+for(const invalid of [0,-1,2.5,NaN,Infinity])assert.throws(()=>roots(1,0,invalid),RangeError);
+for(let n=1;n<=36;n++){
+ const points=roots(1,0,n);
+ assert.equal(points.length,n);
+ for(const [i,[x,y]] of points.entries()){
+   const [u,v]=points[(i+1)%n];
+   assert(abs(hypot(x,y)-1)<1e-11);
+   assert(abs(hypot(x-u,y-v)-2*Math.sin(PI/n))<1e-11);
+ }
+}
+for(let degree=1;degree<90;degree++){
+ const a=degree*PI/180,b=(90-degree)*PI/180;
+ const s=Math.sin(a),c=Math.cos(a);
+ close(Math.sin(b),c);close(Math.cos(b),s);close(Math.tan(b),c/s);
+ close(1+Math.tan(a)**2,1/(c*c));close(1+(c/s)**2,1/(s*s));
+}
+console.log('PASS principal endpoints, invalid root indices, 36 roots-of-unity polygons and 89 acute angles');
 let cases=0;
 for(let x=-4;x<=4;x++)for(let y=-4;y<=4;y++)for(let n=2;n<=6;n++){
  const list=roots(x,y,n);
@@ -68,7 +89,7 @@ for(let x=-4;x<=4;x++)for(let y=-4;y<=4;y++)for(let n=2;n<=6;n++){
  }
  cases++;
 }
-console.log('PASS',checked.size,'authored answers and bilingual rendering,',cases,'root cases');
+console.log('PASS',checked.size,'authored answers, distinct error cases and bilingual rendering,',cases,'root cases');
 
 // Check canonical IDs from both directions. A missing link is a hard failure.
 const audit=require('../../docs/socrates/revision-audit.json');
@@ -140,6 +161,14 @@ for(let x=-4;x<=4;x++)for(let y=-4;y<=4;y++){
 }
 for(let a=0;a<16;a++)for(let b=0;b<16;b++)for(let c=0;c<16;c++){
  const count=n=>n.toString(2).replaceAll('0','').length;
+ assert.equal((a|b)|c,a|(b|c));
+ assert.equal((a&b)&c,a&(b&c));
+ assert.equal((a&~b)|(b&~a),a^b);
+ assert.equal(a&~(b|c),(a&~b)&(a&~c));
+ assert.equal(a&~(b&c),(a&~b)|(a&~c));
+ const subset=(a&b)===a;
+ assert.equal(subset&&a!==b,subset&&(b&~a)!==0);
+ assert.equal((a&b)===0,count(a|b)===count(a)+count(b));
  assert.equal(a&(b|c),(a&b)|(a&c));
  assert.equal(a|(b&c),(a|b)&(a|c));
  assert.equal((a|b)^15,(a^15)&(b^15));

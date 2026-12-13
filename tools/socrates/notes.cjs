@@ -72,9 +72,9 @@ const notes={
 4:['The key K must be invertible. Keep letter pairs as rows throughout.','குறியீட்டு அணி K க்கு நேர்மாறு வேண்டும். எழுத்துச் சோடிகளை நிரைகளாகவே வைத்திருக்கவும்.'],
 7:['n counts unknowns. The augmented matrix appends the column of constants.','n என்பது தெரியாத மாறிகளின் எண்ணிக்கை. விரிவுபடுத்தப்பட்ட அணியில் மாறிலி நிரலையும் சேர்க்க வேண்டும்.']},
 'g12-ch2':{
-8:['At zero the modulus is zero and the argument is undefined.','பூச்சியத்தில் மட்டு மதிப்பு பூச்சியம். வீச்சு வரையறுக்கப்படவில்லை.'],
+8:['At zero the modulus is zero and the argument is undefined. On the negative real axis choose π, excluding −π.','பூச்சியத்தில் மட்டு மதிப்பு பூச்சியம். வீச்சு வரையறுக்கப்படவில்லை. எதிர் மெய் அச்சில் முதன்மை வீச்சு π. இங்கு −π ஐத் தேர்ந்தெடுக்கக் கூடாது.'],
 9:['Use nonzero numbers for their arguments. A divisor must be nonzero. Reduce the angle to the principal interval when required.','வீச்சுக்கு பூச்சியமற்ற எண்களைப் பயன்படுத்துக. வகுக்கும் எண் பூச்சியமாக இருக்கக் கூடாது. தேவையெனில் கோணத்தை முதன்மை இடைவெளிக்குள் கொண்டுவருக.'],
-11:['For nth roots, n is a positive integer. A nonzero number has n distinct roots. Zero has one distinct root.','n ஆம் மூலங்களுக்கு n மிகை முழு எண். பூச்சியமற்ற எண்ணுக்கு n வெவ்வேறு மூலங்கள் உண்டு. பூச்சியத்திற்கு ஒரே தனித்த மூலம்.']},
+11:['For a nonzero base the power rule holds for any integer n. For nth roots, n is a positive integer. A nonzero number has n distinct roots. Zero has one distinct root.','பூச்சியமற்ற அடிமானத்திற்கு n எந்த முழு எண்ணாக இருந்தாலும் அடுக்கு விதி பொருந்தும். n ஆம் மூலங்களுக்கு n மிகை முழு எண். பூச்சியமற்ற எண்ணுக்கு n வெவ்வேறு மூலங்கள் உண்டு. பூச்சியத்திற்கு ஒரே தனித்த மூலம்.']},
 'g12-ch3':{
 1:['For a quadratic a ≠ 0. Count repeated roots with multiplicity.','இருபடிச் சமன்பாட்டில் a ≠ 0. சம மூலங்களை அவற்றின் மடங்குடன் எண்ணுக.'],
 8:['For a nonzero real polynomial omit zero coefficients before counting changes of sign. Count roots with multiplicities.','பூச்சியமற்ற மெய்ப் பல்லுறுப்புக் கோவையில் குறி மாற்றங்களை எண்ணுமுன் பூச்சியக் கெழுக்களை நீக்குக. மூலங்களை மடங்குடன் எண்ணுக.']},

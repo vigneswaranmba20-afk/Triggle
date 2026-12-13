@@ -75,8 +75,8 @@
         "\\begin{aligned}&\\tan\\theta=\\dfrac{\\sin\\theta}{\\cos\\theta},\\quad \\cot\\theta=\\dfrac{\\cos\\theta}{\\sin\\theta}\\\\&\\operatorname{cosec}\\theta=\\dfrac{1}{\\sin\\theta},\\quad \\sec\\theta=\\dfrac{1}{\\cos\\theta}\\end{aligned}"
       ],
       "conditions": {
-        "en": "Every ratio used must be defined. Never cancel a factor that can be zero without checking that case.",
-        "ta": "பயன்படுத்தும் எல்லா விகிதங்களும் வரையறுக்கப்பட்டிருக்க வேண்டும். பூச்சியமாகக்கூடிய காரணியை நீக்குமுன் அந்நிலையைத் தனியே சோதிக்கவும்."
+        "en": "Tangent and secant require nonzero cosine. Cotangent and cosecant require nonzero sine. In a right triangle use an acute angle.",
+        "ta": "tan, sec ஆகியவற்றுக்கு cos மதிப்பு பூச்சியமற்றதாகவும் cot, cosec ஆகியவற்றுக்கு sin மதிப்பு பூச்சியமற்றதாகவும் இருக்க வேண்டும். செங்கோண முக்கோணத்தில் குறுங்கோணத்தைப் பயன்படுத்துக."
       },
       "verification": "review-pending",
       "applicable": true,
@@ -93,6 +93,11 @@
         "solution": {
           "en": "«\\sec A=1\\div\\frac12=2»",
           "ta": "«\\sec A=1\\div\\frac12=2»"
+        },
+        "trap": 0.5,
+        "feedback": {
+          "en": "That is cosine. Secant is its reciprocal.",
+          "ta": "அது கொசைன். அதன் தலைகீழியே சீகண்ட்."
         }
       },
       "entries": [
@@ -135,6 +140,11 @@
         "solution": {
           "en": "«x=90-62=28»",
           "ta": "«x=90-62=28»"
+        },
+        "trap": 62,
+        "feedback": {
+          "en": "Tangent and cotangent match at complementary acute angles.",
+          "ta": "நிரப்புக் குறுங்கோணங்களில் ஒன்றின் டேன்ஜன்ட் மற்றதன் கோடேன்ஜன்ட்டிற்குச் சமம்."
         }
       },
       "entries": [
@@ -177,6 +187,11 @@
         "solution": {
           "en": "«y=2\\cdot\\frac12+2=3»",
           "ta": "«y=2\\cdot\\frac12+2=3»"
+        },
+        "trap": 1.5,
+        "feedback": {
+          "en": "Check the secant term. Invert the cosine value before adding.",
+          "ta": "சீகண்ட் உறுப்பைப் பார்க்கவும். கூட்டும் முன் கொசைன் மதிப்பின் தலைகீழியை எடுக்கவும்."
         }
       },
       "entries": [
@@ -216,6 +231,11 @@
         "solution": {
           "en": "«25-9=16»",
           "ta": "«25-9=16»"
+        },
+        "trap": 9,
+        "feedback": {
+          "en": "This uses the square of sine. Its sum with the square of cosine is one.",
+          "ta": "இது சைனின் வர்க்கத்தைப் பயன்படுத்துகிறது. அதனுடன் கொசைனின் வர்க்கத்தைக் கூட்டினால் ஒன்று கிடைக்கும்."
         }
       },
       "entries": [
@@ -240,8 +260,8 @@
         "\\begin{aligned}&1+\\tan^2\\theta=\\sec^2\\theta\\\\&\\quad\\iff \\sec^2\\theta-\\tan^2\\theta=1\\\\&1+\\cot^2\\theta=\\operatorname{cosec}^2\\theta\\\\&\\quad\\iff \\operatorname{cosec}^2\\theta-\\cot^2\\theta=1\\end{aligned}"
       ],
       "conditions": {
-        "en": "Every ratio used must be defined. Never cancel a factor that can be zero without checking that case.",
-        "ta": "பயன்படுத்தும் எல்லா விகிதங்களும் வரையறுக்கப்பட்டிருக்க வேண்டும். பூச்சியமாகக்கூடிய காரணியை நீக்குமுன் அந்நிலையைத் தனியே சோதிக்கவும்."
+        "en": "Tangent and secant require nonzero cosine. Cotangent and cosecant require nonzero sine. In a right triangle use an acute angle.",
+        "ta": "tan, sec ஆகியவற்றுக்கு cos மதிப்பு பூச்சியமற்றதாகவும் cot, cosec ஆகியவற்றுக்கு sin மதிப்பு பூச்சியமற்றதாகவும் இருக்க வேண்டும். செங்கோண முக்கோணத்தில் குறுங்கோணத்தைப் பயன்படுத்துக."
       },
       "verification": "review-pending",
       "applicable": true,
@@ -305,6 +325,11 @@
         "solution": {
           "en": "«\\frac{\\tan A}{\\tan A}=1»",
           "ta": "«\\frac{\\tan A}{\\tan A}=1»"
+        },
+        "trap": 0,
+        "feedback": {
+          "en": "Both factors are nonzero reciprocals. Their product cannot vanish.",
+          "ta": "இரண்டும் ஒன்றுக்கொன்று தலைகீழிகளான பூச்சியமற்ற எண்கள். பெருக்கற்பலன் பூச்சியமாகாது."
         }
       },
       "entries": [
@@ -344,6 +369,11 @@
         "solution": {
           "en": "«h=20\\cdot1=20»",
           "ta": "«h=20\\cdot1=20»"
+        },
+        "trap": 1,
+        "feedback": {
+          "en": "One is the height-to-distance ratio. Multiply by the horizontal distance.",
+          "ta": "ஒன்று என்பது உயரத்திற்கும் தொலைவிற்கும் உள்ள விகிதம். கிடைமட்டத் தொலைவால் பெருக்குக."
         }
       },
       "entries": [
@@ -383,6 +413,11 @@
         "solution": {
           "en": "«\\theta_{\\rm up}=\\theta_{\\rm down}=32^\\circ»",
           "ta": "«\\theta_{\\rm up}=\\theta_{\\rm down}=32^\\circ»"
+        },
+        "trap": 58,
+        "feedback": {
+          "en": "Use the two parallel horizontal lines. The line of sight makes equal alternate interior angles.",
+          "ta": "இணையான இரு கிடைமட்டக் கோடுகளைக் கவனிக்கவும். பார்வைக் கோடு சமமான ஒன்றுவிட்ட உட்கோணங்களை உருவாக்குகிறது."
         }
       },
       "rulesTa": [
@@ -425,6 +460,11 @@
         "solution": {
           "en": "«H=12+12\\tan45^\\circ=24»",
           "ta": "«H=12+12\\tan45^\\circ=24»"
+        },
+        "trap": 12,
+        "feedback": {
+          "en": "The height includes a section below eye level and another above it.",
+          "ta": "கண் மட்டத்திற்குக் கீழுள்ள பகுதியும் மேலுள்ள பகுதியும் உயரத்தில் சேரும்."
         }
       },
       "rulesTa": [

@@ -35,7 +35,24 @@
         "id": "types-r1",
         "topic": "types",
         "type": "definition",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "1.4.1–1.4.2",
+          "en": [
+            {
+              "pdf": 12,
+              "printed": 6
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 13,
+              "printed": 7
+            }
+          ],
+          "reason": "The empty roster has size zero. A roster containing zero has size one.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "types-r2",
@@ -47,7 +64,24 @@
         "id": "types-r3",
         "topic": "types",
         "type": "definition",
-        "record": "rules/2"
+        "record": "rules/2",
+        "comparison": {
+          "section": "1.4.9",
+          "en": [
+            {
+              "pdf": 16,
+              "printed": 10
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 17,
+              "printed": 11
+            }
+          ],
+          "reason": "Proper inclusion requires inclusion and inequality. The book uses the strict subset symbol.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "types-r4",
@@ -59,25 +93,126 @@
         "id": "types-empty",
         "topic": "types",
         "type": "definition",
-        "record": "ideas/0"
+        "record": "ideas/0",
+        "comparison": {
+          "section": "1.4.1",
+          "en": [
+            {
+              "pdf": 12,
+              "printed": 6
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 13,
+              "printed": 7
+            }
+          ],
+          "reason": "Zero elements give a finite count.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "types-singleton",
         "topic": "types",
         "type": "definition",
-        "record": "ideas/1"
+        "record": "ideas/1",
+        "comparison": {
+          "section": "1.4.2",
+          "en": [
+            {
+              "pdf": 12,
+              "printed": 6
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 13,
+              "printed": 7
+            }
+          ],
+          "reason": "One distinct member gives size one, including the case where the member is zero.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "types-finite",
         "topic": "types",
         "type": "definition",
-        "record": "ideas/2"
+        "record": "ideas/2",
+        "comparison": {
+          "section": "1.4.3–1.4.4",
+          "en": [
+            {
+              "pdf": 12,
+              "printed": 6
+            },
+            {
+              "pdf": 13,
+              "printed": 7
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 13,
+              "printed": 7
+            }
+          ],
+          "reason": "A putative last positive integer n is followed by n + 1.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "types-equal",
         "topic": "types",
         "type": "definition",
         "record": "ideas/3"
+      },
+      {
+        "id": "types-proper",
+        "topic": "types",
+        "type": "definition",
+        "record": "ideas/4",
+        "comparison": {
+          "section": "1.4.9",
+          "en": [
+            {
+              "pdf": 16,
+              "printed": 10
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 17,
+              "printed": 11
+            }
+          ],
+          "reason": "No element can violate inclusion for an empty set. The displayed singleton has one extra member.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "types-disjoint",
+        "topic": "types",
+        "type": "definition",
+        "record": "ideas/5",
+        "comparison": {
+          "section": "1.4.10",
+          "en": [
+            {
+              "pdf": 16,
+              "printed": 10
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 17,
+              "printed": 11
+            }
+          ],
+          "reason": "Empty intersection is equivalent to no shared member.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "operations-r1",
@@ -96,6 +231,29 @@
         "topic": "operations",
         "type": "definition",
         "record": "rules/2"
+      },
+      {
+        "id": "operations-symmetric-difference",
+        "topic": "operations",
+        "type": "definition",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "1.5.5",
+          "en": [
+            {
+              "pdf": 22,
+              "printed": 16
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 24,
+              "printed": 18
+            }
+          ],
+          "reason": "A member survives exactly when its two membership bits differ.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "properties-r1",
@@ -134,6 +292,29 @@
         "record": "ideas/1"
       },
       {
+        "id": "properties-associative",
+        "topic": "properties",
+        "type": "rule",
+        "record": "ideas/2",
+        "comparison": {
+          "section": "1.6.2",
+          "en": [
+            {
+              "pdf": 27,
+              "printed": 21
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 29,
+              "printed": 23
+            }
+          ],
+          "reason": "Union needs any of the three membership bits and intersection needs all three, independently of grouping.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
         "id": "demorgan-r1",
         "topic": "demorgan",
         "type": "theorem",
@@ -144,6 +325,29 @@
         "topic": "demorgan",
         "type": "theorem",
         "record": "rules/1"
+      },
+      {
+        "id": "demorgan-difference",
+        "topic": "demorgan",
+        "type": "theorem",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "1.7.1",
+          "en": [
+            {
+              "pdf": 30,
+              "printed": 24
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 32,
+              "printed": 26
+            }
+          ],
+          "reason": "Intersecting A with the complement of a union requires neither membership. For an intersection it excludes only double membership.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "cardinality-r1",
@@ -167,6 +371,10 @@
           "set"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 7,
+          "ta": 7
+        },
         "status": "source tag only"
       },
       {
@@ -175,6 +383,10 @@
           "set"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 8,
+          "ta": 8
+        },
         "status": "source tag only"
       },
       {
@@ -183,6 +395,10 @@
           "forms"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 9,
+          "ta": 9
+        },
         "status": "source tag only"
       },
       {
@@ -191,6 +407,10 @@
           "types"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 12,
+          "ta": 12
+        },
         "status": "source tag only"
       },
       {
@@ -199,6 +419,10 @@
           "operations"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 18,
+          "ta": 20
+        },
         "status": "source tag only"
       },
       {
@@ -207,6 +431,10 @@
           "properties"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 25,
+          "ta": 28
+        },
         "status": "source tag only"
       },
       {
@@ -215,6 +443,10 @@
           "demorgan"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 30,
+          "ta": 32
+        },
         "status": "source tag only"
       },
       {
@@ -223,6 +455,10 @@
           "cardinality"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 35,
+          "ta": 36
+        },
         "status": "source tag only"
       }
     ],
@@ -322,6 +558,10 @@
           "real8"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 47,
+          "ta": 49
+        },
         "status": "source tag only"
       },
       {
@@ -331,6 +571,10 @@
           "real8"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 48,
+          "ta": 50
+        },
         "status": "source tag only"
       },
       {
@@ -340,6 +584,10 @@
           "real8"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 51,
+          "ta": 54
+        },
         "status": "source tag only"
       },
       {
@@ -349,6 +597,10 @@
           "real8"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 61,
+          "ta": 65
+        },
         "status": "source tag only"
       },
       {
@@ -358,6 +610,10 @@
           "real8"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 63,
+          "ta": 68
+        },
         "status": "source tag only"
       },
       {
@@ -367,6 +623,10 @@
           "real8"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 66,
+          "ta": 70
+        },
         "status": "source tag only"
       },
       {
@@ -376,6 +636,10 @@
           "real8"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 74,
+          "ta": 79
+        },
         "status": "source tag only"
       },
       {
@@ -385,6 +649,10 @@
           "real8"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 76,
+          "ta": 81
+        },
         "status": "source tag only"
       }
     ],
@@ -513,6 +781,10 @@
           "g9-ch3-intro-expressions"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 84,
+          "ta": 91
+        },
         "status": "source tag only"
       },
       {
@@ -523,6 +795,10 @@
           "g9-ch3-zeros-roots"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 87,
+          "ta": 94
+        },
         "status": "source tag only"
       },
       {
@@ -531,6 +807,10 @@
           "g9-ch3-remainder-factor"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 98,
+          "ta": 106
+        },
         "status": "source tag only"
       },
       {
@@ -539,6 +819,10 @@
           "g9-ch3-algebraic-identities"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 103,
+          "ta": 111
+        },
         "status": "source tag only"
       },
       {
@@ -547,6 +831,10 @@
           "g9-ch3-factorisation"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 108,
+          "ta": 116
+        },
         "status": "source tag only"
       },
       {
@@ -555,6 +843,10 @@
           "g9-ch3-polynomial-division"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 114,
+          "ta": 122
+        },
         "status": "source tag only"
       },
       {
@@ -563,6 +855,10 @@
           "g9-ch3-gcd"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 120,
+          "ta": 129
+        },
         "status": "source tag only"
       },
       {
@@ -571,6 +867,10 @@
           "g9-ch3-linear-two-vars"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 122,
+          "ta": 131
+        },
         "status": "source tag only"
       }
     ],
@@ -669,6 +969,10 @@
           "g9-ch4-section-4.1"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 144,
+          "ta": 156
+        },
         "status": "source tag only"
       },
       {
@@ -677,6 +981,10 @@
           "g9-ch4-section-4.2"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 145,
+          "ta": 156
+        },
         "status": "source tag only"
       },
       {
@@ -685,6 +993,10 @@
           "g9-ch4-section-4.3"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 150,
+          "ta": 161
+        },
         "status": "source tag only"
       },
       {
@@ -693,6 +1005,10 @@
           "g9-ch4-section-4.4"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 165,
+          "ta": 176
+        },
         "status": "source tag only"
       },
       {
@@ -701,6 +1017,10 @@
           "g9-ch4-section-4.5"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 168,
+          "ta": 180
+        },
         "status": "source tag only"
       },
       {
@@ -709,6 +1029,10 @@
           "g9-ch4-section-4.6"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 176,
+          "ta": 187
+        },
         "status": "source tag only"
       },
       {
@@ -717,6 +1041,10 @@
           "g9-ch4-section-4.7"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 180,
+          "ta": 191
+        },
         "status": "source tag only"
       }
     ],
@@ -803,6 +1131,10 @@
           "g9-ch5-section-5.1"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 191,
+          "ta": 203
+        },
         "status": "source tag only"
       },
       {
@@ -811,6 +1143,10 @@
           "g9-ch5-section-5.2"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 193,
+          "ta": 206
+        },
         "status": "source tag only"
       },
       {
@@ -819,6 +1155,10 @@
           "g9-ch5-distance-formula"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 199,
+          "ta": 212
+        },
         "status": "source tag only"
       },
       {
@@ -827,6 +1167,10 @@
           "g9-ch5-section-5.4"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 209,
+          "ta": 222
+        },
         "status": "source tag only"
       },
       {
@@ -835,6 +1179,10 @@
           "g9-ch5-section-5.5"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 214,
+          "ta": 228
+        },
         "status": "source tag only"
       },
       {
@@ -843,6 +1191,10 @@
           "g9-ch5-section-5.6"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 216,
+          "ta": 230
+        },
         "status": "source tag only"
       },
       {
@@ -851,6 +1203,10 @@
           "g9-ch5-section-5.7"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 220,
+          "ta": 234
+        },
         "status": "source tag only"
       }
     ],
@@ -925,6 +1281,10 @@
           "g9-ch6-section-6.1"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 228,
+          "ta": 242
+        },
         "status": "source tag only"
       },
       {
@@ -933,6 +1293,10 @@
           "g9-ch6-section-6.2"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 234,
+          "ta": 248
+        },
         "status": "source tag only"
       },
       {
@@ -941,6 +1305,10 @@
           "g9-ch6-section-6.3"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 239,
+          "ta": 253
+        },
         "status": "source tag only"
       },
       {
@@ -949,6 +1317,10 @@
           "g9-ch6-section-6.4"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 241,
+          "ta": 256
+        },
         "status": "source tag only"
       }
     ],
@@ -1011,6 +1383,10 @@
         "editorialLinks": [
           "g9-ch7-heron"
         ],
+        "headingPdfPage": {
+          "en": 254,
+          "ta": 268
+        },
         "status": "introductory context mapped"
       },
       {
@@ -1019,6 +1395,10 @@
           "g9-ch7-heron"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 255,
+          "ta": 269
+        },
         "status": "source tag only"
       },
       {
@@ -1027,6 +1407,10 @@
           "g9-ch7-quadrilateral"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 257,
+          "ta": 272
+        },
         "status": "source tag only"
       },
       {
@@ -1035,6 +1419,10 @@
           "g9-ch7-surface"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 259,
+          "ta": 273
+        },
         "status": "source tag only"
       },
       {
@@ -1043,6 +1431,10 @@
           "g9-ch7-volume"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 264,
+          "ta": 279
+        },
         "status": "source tag only"
       }
     ],
@@ -1123,6 +1515,10 @@
           "g9-stats-introduction"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 272,
+          "ta": 287
+        },
         "status": "source tag only"
       },
       {
@@ -1131,6 +1527,10 @@
           "g9-stats-collection"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 273,
+          "ta": 288
+        },
         "status": "source tag only"
       },
       {
@@ -1139,6 +1539,10 @@
           "g9-stats-centre"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 275,
+          "ta": 290
+        },
         "status": "source tag only"
       },
       {
@@ -1147,6 +1551,10 @@
           "g9-stats-mean"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 275,
+          "ta": 291
+        },
         "status": "source tag only"
       },
       {
@@ -1155,6 +1563,10 @@
           "g9-stats-median"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 284,
+          "ta": 301
+        },
         "status": "source tag only"
       },
       {
@@ -1163,6 +1575,10 @@
           "g9-stats-mode"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 290,
+          "ta": 307
+        },
         "status": "source tag only"
       }
     ],
@@ -1231,6 +1647,10 @@
           "probability-1"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 297,
+          "ta": 313
+        },
         "status": "source tag only"
       },
       {
@@ -1239,6 +1659,10 @@
           "probability-2"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 298,
+          "ta": 315
+        },
         "status": "source tag only"
       },
       {
@@ -1247,6 +1671,10 @@
           "probability-3"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 301,
+          "ta": 317
+        },
         "status": "source tag only"
       },
       {
@@ -1255,6 +1683,10 @@
           "probability-4"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 302,
+          "ta": 318
+        },
         "status": "source tag only"
       },
       {
@@ -1263,6 +1695,10 @@
           "probability-5"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 305,
+          "ta": 322
+        },
         "status": "source tag only"
       }
     ],
@@ -1373,6 +1809,10 @@
           "g10-ch1-section-1"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 7,
+          "ta": 7
+        },
         "status": "source tag only"
       },
       {
@@ -1381,6 +1821,10 @@
           "g10-ch1-section-2"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 8,
+          "ta": 8
+        },
         "status": "source tag only"
       },
       {
@@ -1389,6 +1833,10 @@
           "g10-ch1-section-3"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 8,
+          "ta": 8
+        },
         "status": "source tag only"
       },
       {
@@ -1397,6 +1845,10 @@
           "g10-ch1-section-4"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 12,
+          "ta": 13
+        },
         "status": "source tag only"
       },
       {
@@ -1405,6 +1857,10 @@
           "g10-ch1-section-5"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 16,
+          "ta": 17
+        },
         "status": "source tag only"
       },
       {
@@ -1413,6 +1869,10 @@
           "g10-ch1-section-6"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 21,
+          "ta": 22
+        },
         "status": "source tag only"
       },
       {
@@ -1421,6 +1881,10 @@
           "g10-ch1-section-7"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 23,
+          "ta": 24
+        },
         "status": "source tag only"
       },
       {
@@ -1429,6 +1893,10 @@
           "g10-ch1-section-8"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 28,
+          "ta": 30
+        },
         "status": "source tag only"
       },
       {
@@ -1437,6 +1905,10 @@
           "g10-ch1-section-9"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 32,
+          "ta": 33
+        },
         "status": "source tag only"
       },
       {
@@ -1445,6 +1917,10 @@
           "g10-ch1-section-10"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 35,
+          "ta": 36
+        },
         "status": "source tag only"
       }
     ],
@@ -1609,6 +2085,10 @@
           "g10-ch2-division"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 43,
+          "ta": 44
+        },
         "status": "source tag only"
       },
       {
@@ -1617,6 +2097,10 @@
           "g10-ch2-division"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 43,
+          "ta": 44
+        },
         "status": "source tag only"
       },
       {
@@ -1626,6 +2110,10 @@
           "g10-ch2-bezout"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 45,
+          "ta": 46
+        },
         "status": "source tag only"
       },
       {
@@ -1634,6 +2122,10 @@
           "g10-ch2-primes"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 49,
+          "ta": 50
+        },
         "status": "source tag only"
       },
       {
@@ -1643,6 +2135,10 @@
           "g10-ch2-congruence"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 52,
+          "ta": 53
+        },
         "status": "source tag only"
       },
       {
@@ -1652,6 +2148,10 @@
           "g10-ch2-recursive"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 58,
+          "ta": 58
+        },
         "status": "source tag only"
       },
       {
@@ -1661,6 +2161,10 @@
           "g10-ch2-ap-nth"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 61,
+          "ta": 62
+        },
         "status": "source tag only"
       },
       {
@@ -1669,6 +2173,10 @@
           "g10-ch2-ap-sum"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 68,
+          "ta": 69
+        },
         "status": "source tag only"
       },
       {
@@ -1677,6 +2185,10 @@
           "g10-ch2-gp"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 73,
+          "ta": 74
+        },
         "status": "source tag only"
       },
       {
@@ -1686,6 +2198,10 @@
           "g10-ch2-gp-infinite"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 79,
+          "ta": 79
+        },
         "status": "source tag only"
       },
       {
@@ -1694,6 +2210,10 @@
           "g10-ch2-special"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 82,
+          "ta": 83
+        },
         "status": "source tag only"
       }
     ],
@@ -1822,6 +2342,10 @@
           "g10-ch3-linear-3vars"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 91,
+          "ta": 92
+        },
         "status": "source tag only"
       },
       {
@@ -1830,6 +2354,10 @@
           "g10-ch3-linear-3vars"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 93,
+          "ta": 94
+        },
         "status": "source tag only"
       },
       {
@@ -1839,6 +2367,10 @@
           "g10-ch3-poly-lcm-law"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 99,
+          "ta": 100
+        },
         "status": "source tag only"
       },
       {
@@ -1848,6 +2380,10 @@
           "g10-ch3-rational-ops"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 104,
+          "ta": 105
+        },
         "status": "source tag only"
       },
       {
@@ -1856,6 +2392,10 @@
           "g10-ch3-poly-sqrt"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 109,
+          "ta": 111
+        },
         "status": "source tag only"
       },
       {
@@ -1867,6 +2407,10 @@
           "g10-ch3-roots-coeff"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 112,
+          "ta": 114
+        },
         "status": "source tag only"
       },
       {
@@ -1875,6 +2419,10 @@
           "g10-ch3-variations"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 129,
+          "ta": 131
+        },
         "status": "source tag only"
       },
       {
@@ -1883,6 +2431,10 @@
           "g10-ch3-quad-graphs"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 136,
+          "ta": 138
+        },
         "status": "source tag only"
       },
       {
@@ -1892,6 +2444,10 @@
           "g10-ch3-matrix-ops"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 143,
+          "ta": 145
+        },
         "status": "source tag only"
       }
     ],
@@ -2008,6 +2564,10 @@
           "g10-ch4-similarity-vs-congruence"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 167,
+          "ta": 171
+        },
         "status": "source tag only"
       },
       {
@@ -2019,6 +2579,10 @@
           "g10-ch4-similar-construction"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 168,
+          "ta": 172
+        },
         "status": "source tag only"
       },
       {
@@ -2031,6 +2595,10 @@
           "g10-ch4-triangle-construction"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 177,
+          "ta": 182
+        },
         "status": "source tag only"
       },
       {
@@ -2039,6 +2607,10 @@
           "g10-ch4-pythagoras"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 189,
+          "ta": 195
+        },
         "status": "source tag only"
       },
       {
@@ -2047,6 +2619,10 @@
           "g10-ch4-circles-tangents"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 194,
+          "ta": 200
+        },
         "status": "source tag only"
       },
       {
@@ -2055,6 +2631,10 @@
           "g10-ch4-concurrency"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 201,
+          "ta": 207
+        },
         "status": "source tag only"
       }
     ],
@@ -2177,6 +2757,10 @@
           "g10-ch5-distance-midpoint-centroid"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 209,
+          "ta": 216
+        },
         "status": "source tag only"
       },
       {
@@ -2186,6 +2770,10 @@
           "g10-ch5-collinearity"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 211,
+          "ta": 218
+        },
         "status": "source tag only"
       },
       {
@@ -2194,6 +2782,10 @@
           "g10-ch5-area-quadrilateral"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 213,
+          "ta": 219
+        },
         "status": "source tag only"
       },
       {
@@ -2203,6 +2795,10 @@
           "g10-ch5-parallel-perpendicular-slopes"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 218,
+          "ta": 225
+        },
         "status": "source tag only"
       },
       {
@@ -2214,6 +2810,10 @@
           "g10-ch5-intercept-form"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 227,
+          "ta": 234
+        },
         "status": "source tag only"
       },
       {
@@ -2223,6 +2823,10 @@
           "g10-ch5-parallel-perpendicular-general"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 236,
+          "ta": 243
+        },
         "status": "source tag only"
       }
     ],
@@ -2255,37 +2859,151 @@
         "id": "g10-ch6-trig-ratios-r1",
         "topic": "g10-ch6-trig-ratios",
         "type": "definition",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "6.1",
+          "en": [
+            {
+              "pdf": 246,
+              "printed": 240
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 254,
+              "printed": 248
+            }
+          ],
+          "reason": "For an acute angle, scaling all sides by a positive factor cancels in each of the six ratios.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch6-quotient-reciprocal-r1",
         "topic": "g10-ch6-quotient-reciprocal",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "6.1",
+          "en": [
+            {
+              "pdf": 246,
+              "printed": 240
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 254,
+              "printed": 248
+            }
+          ],
+          "reason": "Dividing sine by cosine cancels the hypotenuse. Inverting the two ratios gives cosecant and secant, where defined.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch6-complementary-angles-r1",
         "topic": "g10-ch6-complementary-angles",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "6.1",
+          "en": [
+            {
+              "pdf": 246,
+              "printed": 240
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 254,
+              "printed": 248
+            }
+          ],
+          "reason": "Exchanging the acute angles swaps the two legs and keeps the hypotenuse fixed.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch6-standard-angles-r1",
         "topic": "g10-ch6-standard-angles",
         "type": "table",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "6.1",
+          "en": [
+            {
+              "pdf": 247,
+              "printed": 241
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 255,
+              "printed": 249
+            },
+            {
+              "pdf": 256,
+              "printed": 250
+            }
+          ],
+          "reason": "Compared values by function name, including the four undefined cases. Direct numerical checks cover all 30 cells.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch6-identity-sin-cos-r1",
         "topic": "g10-ch6-identity-sin-cos",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "6.2",
+          "en": [
+            {
+              "pdf": 248,
+              "printed": 242
+            },
+            {
+              "pdf": 249,
+              "printed": 243
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 256,
+              "printed": 250
+            },
+            {
+              "pdf": 257,
+              "printed": 251
+            }
+          ],
+          "reason": "Divide the Pythagorean identity by the squared hypotenuse.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch6-identity-sec-cosec-r1",
         "topic": "g10-ch6-identity-sec-cosec",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "6.2",
+          "en": [
+            {
+              "pdf": 249,
+              "printed": 243
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 257,
+              "printed": 251
+            }
+          ],
+          "reason": "Divide the sum of the squares of sine and cosine by the corresponding nonzero squared denominator.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch6-proving-identities-r1",
@@ -2324,6 +3042,10 @@
           "g10-ch6-standard-angles"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 245,
+          "ta": 253
+        },
         "status": "source tag only"
       },
       {
@@ -2334,6 +3056,10 @@
           "g10-ch6-proving-identities"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 248,
+          "ta": 256
+        },
         "status": "source tag only"
       },
       {
@@ -2344,6 +3070,10 @@
           "g10-ch6-combined-elevation-depression"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 256,
+          "ta": 264
+        },
         "status": "source tag only"
       }
     ],
@@ -2436,6 +3166,10 @@
           "g10-ch7-solids-and-units"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 275,
+          "ta": 283
+        },
         "status": "source tag only"
       },
       {
@@ -2447,6 +3181,10 @@
           "g10-ch7-frustum-surface-volume"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 276,
+          "ta": 284
+        },
         "status": "source tag only"
       },
       {
@@ -2457,6 +3195,10 @@
           "g10-ch7-volumes-sphere-hemisphere"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 288,
+          "ta": 296
+        },
         "status": "source tag only"
       },
       {
@@ -2465,6 +3207,10 @@
           "g10-ch7-combined-solids"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 296,
+          "ta": 305
+        },
         "status": "source tag only"
       },
       {
@@ -2473,6 +3219,10 @@
           "g10-ch7-conversion-volume-conservation"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 301,
+          "ta": 309
+        },
         "status": "source tag only"
       }
     ],
@@ -2607,6 +3357,10 @@
           "g10-ch8-mean"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 307,
+          "ta": 315
+        },
         "status": "source tag only"
       },
       {
@@ -2620,6 +3374,10 @@
           "g10-ch8-grouped-data"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 309,
+          "ta": 317
+        },
         "status": "source tag only"
       },
       {
@@ -2628,6 +3386,10 @@
           "g10-ch8-coefficient-of-variation"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 320,
+          "ta": 329
+        },
         "status": "source tag only"
       },
       {
@@ -2639,6 +3401,10 @@
           "g10-ch8-probability"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 322,
+          "ta": 332
+        },
         "status": "source tag only"
       },
       {
@@ -2647,6 +3413,10 @@
           "g10-ch8-event-algebra"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 329,
+          "ta": 342
+        },
         "status": "source tag only"
       },
       {
@@ -2656,6 +3426,10 @@
           "g10-ch8-addition-three"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 331,
+          "ta": 343
+        },
         "status": "source tag only"
       }
     ],
@@ -2803,6 +3577,10 @@
           "lab-0",
           "lab-7"
         ],
+        "headingPdfPage": {
+          "en": 9,
+          "ta": 9
+        },
         "status": "introductory context mapped"
       },
       {
@@ -2814,8 +3592,14 @@
           "lab-0",
           "lab-1",
           "lab-2",
+          "lab-3",
+          "lab-4",
           "lab-9"
         ],
+        "headingPdfPage": {
+          "en": 10,
+          "ta": 10
+        },
         "status": "source tag only"
       },
       {
@@ -2825,6 +3609,10 @@
           "lab-5",
           "lab-6"
         ],
+        "headingPdfPage": {
+          "en": 24,
+          "ta": 25
+        },
         "status": "section linked by topic"
       },
       {
@@ -2835,6 +3623,10 @@
           "lab-5",
           "lab-7"
         ],
+        "headingPdfPage": {
+          "en": 35,
+          "ta": 38
+        },
         "status": "section linked by topic"
       },
       {
@@ -2844,6 +3636,10 @@
           "lab-7",
           "lab-8"
         ],
+        "headingPdfPage": {
+          "en": 46,
+          "ta": 49
+        },
         "status": "section linked by topic"
       }
     ],
@@ -2960,13 +3756,47 @@
         "id": "complex-lab-6-r1",
         "topic": "complex-lab-6",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "2.7.1",
+          "en": [
+            {
+              "pdf": 84,
+              "printed": 76
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 90,
+              "printed": 82
+            }
+          ],
+          "reason": "The coordinates are the radius times cosine and sine. At the origin the angle is undetermined.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "complex-lab-6-r2",
         "topic": "complex-lab-6",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "2.7.1",
+          "en": [
+            {
+              "pdf": 84,
+              "printed": 76
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 90,
+              "printed": 82
+            }
+          ],
+          "reason": "A single turn includes π and excludes −π. Both describe the same negative real ray.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "complex-lab-7-r1",
@@ -3002,19 +3832,109 @@
         "id": "complex-lab-8-r1",
         "topic": "complex-lab-8",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "2.8.1",
+          "en": [
+            {
+              "pdf": 91,
+              "printed": 83
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 97,
+              "printed": 89
+            }
+          ],
+          "reason": "Multiply moduli and add angles. Taking reciprocals extends the power rule to negative integers for nonzero bases.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "complex-lab-8-r2",
         "topic": "complex-lab-8",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "2.8.2",
+          "en": [
+            {
+              "pdf": 94,
+              "printed": 86
+            },
+            {
+              "pdf": 95,
+              "printed": 87
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 100,
+              "printed": 92
+            },
+            {
+              "pdf": 101,
+              "printed": 93
+            }
+          ],
+          "reason": "Raising each root to the nth power restores the radius and the argument modulo a whole turn.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "complex-lab-8-r3",
         "topic": "complex-lab-8",
         "type": "formula",
-        "record": "rules/2"
+        "record": "rules/2",
+        "comparison": {
+          "section": "2.8.2",
+          "en": [
+            {
+              "pdf": 94,
+              "printed": 86
+            },
+            {
+              "pdf": 95,
+              "printed": 87
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 100,
+              "printed": 92
+            },
+            {
+              "pdf": 101,
+              "printed": 93
+            }
+          ],
+          "reason": "A second index gives the same root only when the difference is a multiple of n, for nonzero input.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
+      },
+      {
+        "id": "complex-lab-8-unity",
+        "topic": "complex-lab-8",
+        "type": "formula",
+        "record": "ideas/0",
+        "comparison": {
+          "section": "2.8.3",
+          "en": [
+            {
+              "pdf": 95,
+              "printed": 87
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 101,
+              "printed": 93
+            }
+          ],
+          "reason": "Set the modulus to one and the argument to zero. The step is one nth of a full turn.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       }
     ],
     "status": "chapter opening checked, exhaustive item reconciliation pending",
@@ -3027,6 +3947,10 @@
           "g12-ch2-non-real-quadratics"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 60,
+          "ta": 66
+        },
         "status": "source tag only"
       },
       {
@@ -3035,6 +3959,10 @@
           "complex-lab-1"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 62,
+          "ta": 68
+        },
         "status": "source tag only"
       },
       {
@@ -3043,6 +3971,10 @@
           "complex-lab-2"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 66,
+          "ta": 72
+        },
         "status": "source tag only"
       },
       {
@@ -3051,6 +3983,10 @@
           "complex-lab-3"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 68,
+          "ta": 74
+        },
         "status": "source tag only"
       },
       {
@@ -3060,6 +3996,10 @@
           "g12-ch2-square-roots"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 74,
+          "ta": 80
+        },
         "status": "source tag only"
       },
       {
@@ -3068,6 +4008,10 @@
           "complex-lab-5"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 81,
+          "ta": 87
+        },
         "status": "source tag only"
       },
       {
@@ -3078,6 +4022,10 @@
           "g12-ch2-complex-rotation"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 83,
+          "ta": 89
+        },
         "status": "source tag only"
       },
       {
@@ -3086,6 +4034,10 @@
           "complex-lab-8"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 91,
+          "ta": 97
+        },
         "status": "source tag only"
       }
     ],
@@ -3250,6 +4202,10 @@
           "g12-ch3-polynomial-roots"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 105,
+          "ta": 111
+        },
         "status": "source tag only"
       },
       {
@@ -3258,6 +4214,10 @@
           "g12-ch3-polynomial-roots"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 107,
+          "ta": 113
+        },
         "status": "source tag only"
       },
       {
@@ -3267,6 +4227,10 @@
           "g12-ch3-transform-roots"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 108,
+          "ta": 115
+        },
         "status": "source tag only"
       },
       {
@@ -3275,6 +4239,10 @@
           "g12-ch3-conjugate-roots"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 115,
+          "ta": 123
+        },
         "status": "source tag only"
       },
       {
@@ -3283,6 +4251,10 @@
           "g12-ch3-polynomial-intersections"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 119,
+          "ta": 129
+        },
         "status": "source tag only"
       },
       {
@@ -3291,6 +4263,10 @@
           "g12-ch3-higher-degree-equations"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 120,
+          "ta": 130
+        },
         "status": "source tag only"
       },
       {
@@ -3299,6 +4275,10 @@
           "g12-ch3-higher-degree-equations"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 121,
+          "ta": 131
+        },
         "status": "source tag only"
       },
       {
@@ -3310,6 +4290,10 @@
           "g12-ch3-nonpolynomial-equations"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 126,
+          "ta": 137
+        },
         "status": "source tag only"
       },
       {
@@ -3318,6 +4302,10 @@
           "g12-ch3-descartes-signs"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 132,
+          "ta": 143
+        },
         "status": "source tag only"
       }
     ],
@@ -3494,6 +4482,10 @@
           "g12-ch4-principal-inverse-branches"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 137,
+          "ta": 150
+        },
         "status": "source tag only"
       },
       {
@@ -3502,6 +4494,10 @@
           "g12-ch4-principal-inverse-branches"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 138,
+          "ta": 151
+        },
         "status": "source tag only"
       },
       {
@@ -3510,6 +4506,10 @@
           "g12-ch4-principal-inverse-branches"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 141,
+          "ta": 154
+        },
         "status": "source tag only"
       },
       {
@@ -3518,6 +4518,10 @@
           "g12-ch4-inverse-cosine"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 146,
+          "ta": 160
+        },
         "status": "source tag only"
       },
       {
@@ -3526,6 +4530,10 @@
           "g12-ch4-inverse-tangent"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 151,
+          "ta": 165
+        },
         "status": "source tag only"
       },
       {
@@ -3534,6 +4542,10 @@
           "g12-ch4-reciprocal-trig-inverses"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 156,
+          "ta": 171
+        },
         "status": "source tag only"
       },
       {
@@ -3542,6 +4554,10 @@
           "g12-ch4-reciprocal-trig-inverses"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 157,
+          "ta": 173
+        },
         "status": "source tag only"
       },
       {
@@ -3550,6 +4566,10 @@
           "g12-ch4-reciprocal-trig-inverses"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 159,
+          "ta": 175
+        },
         "status": "source tag only"
       },
       {
@@ -3558,6 +4578,10 @@
           "g12-ch4-angle-folding"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 161,
+          "ta": 176
+        },
         "status": "source tag only"
       },
       {
@@ -3566,6 +4590,10 @@
           "g12-ch4-inverse-trig-identities"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 163,
+          "ta": 179
+        },
         "status": "source tag only"
       }
     ],
@@ -3682,6 +4710,10 @@
         "editorialLinks": [
           "g12-ch5-circle-tangent-normal"
         ],
+        "headingPdfPage": {
+          "en": 180,
+          "ta": 197
+        },
         "status": "introductory context mapped"
       },
       {
@@ -3690,6 +4722,10 @@
           "g12-ch5-circle-tangent-normal"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 181,
+          "ta": 198
+        },
         "status": "source tag only"
       },
       {
@@ -3699,6 +4735,10 @@
           "g12-ch5-ellipse-hyperbola-parameters"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 190,
+          "ta": 208
+        },
         "status": "source tag only"
       },
       {
@@ -3707,6 +4747,10 @@
           "g12-ch5-focus-and-directrix"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 205,
+          "ta": 223
+        },
         "status": "source tag only"
       },
       {
@@ -3715,6 +4759,10 @@
           "g12-ch5-ellipse-hyperbola-parameters"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 207,
+          "ta": 225
+        },
         "status": "source tag only"
       },
       {
@@ -3723,6 +4771,10 @@
           "g12-ch5-ellipse-hyperbola-parameters"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 209,
+          "ta": 228
+        },
         "status": "source tag only"
       },
       {
@@ -3731,6 +4783,10 @@
           "g12-ch5-ellipse-hyperbola-parameters"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 215,
+          "ta": 233
+        },
         "status": "source tag only"
       }
     ],
@@ -3853,6 +4909,10 @@
         "editorialLinks": [
           "g12-ch6-vector-projection"
         ],
+        "headingPdfPage": {
+          "en": 229,
+          "ta": 249
+        },
         "status": "introductory context mapped"
       },
       {
@@ -3861,6 +4921,10 @@
           "g12-ch6-vector-projection"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 230,
+          "ta": 250
+        },
         "status": "source tag only"
       },
       {
@@ -3870,6 +4934,10 @@
           "g12-ch6-cross-and-triple-products"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 232,
+          "ta": 252
+        },
         "status": "source tag only"
       },
       {
@@ -3878,6 +4946,10 @@
           "g12-ch6-cross-and-triple-products"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 239,
+          "ta": 260
+        },
         "status": "source tag only"
       },
       {
@@ -3886,6 +4958,10 @@
           "g12-ch6-cross-and-triple-products"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 246,
+          "ta": 267
+        },
         "status": "source tag only"
       },
       {
@@ -3894,6 +4970,10 @@
           "g12-ch6-cross-and-triple-products"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 247,
+          "ta": 269
+        },
         "status": "source tag only"
       },
       {
@@ -3902,6 +4982,10 @@
           "g12-ch6-lines-planes-and-reflection"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 250,
+          "ta": 272
+        },
         "status": "source tag only"
       },
       {
@@ -3910,6 +4994,10 @@
           "g12-ch6-lines-planes-and-reflection"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 263,
+          "ta": 287
+        },
         "status": "source tag only"
       },
       {
@@ -3918,6 +5006,10 @@
           "g12-ch6-lines-planes-and-reflection"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 281,
+          "ta": 308
+        },
         "status": "source tag only"
       },
       {
@@ -3926,6 +5018,10 @@
           "g12-ch6-lines-planes-and-reflection"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 282,
+          "ta": 309
+        },
         "status": "source tag only"
       }
     ],
@@ -4054,6 +5150,10 @@
         "editorialLinks": [
           "g12-ch7-secant-to-tangent"
         ],
+        "headingPdfPage": {
+          "en": 5,
+          "ta": 5
+        },
         "status": "introductory context mapped"
       },
       {
@@ -4062,6 +5162,10 @@
           "g12-ch7-secant-to-tangent"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 6,
+          "ta": 6
+        },
         "status": "source tag only"
       },
       {
@@ -4070,6 +5174,10 @@
           "g12-ch7-mean-value-theorem"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 19,
+          "ta": 20
+        },
         "status": "source tag only"
       },
       {
@@ -4078,6 +5186,10 @@
           "g12-ch7-series-and-indeterminate-forms"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 26,
+          "ta": 27
+        },
         "status": "source tag only"
       },
       {
@@ -4086,6 +5198,10 @@
           "g12-ch7-series-and-indeterminate-forms"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 29,
+          "ta": 30
+        },
         "status": "source tag only"
       },
       {
@@ -4094,6 +5210,10 @@
           "g12-ch7-extrema-and-curve-sketching"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 36,
+          "ta": 37
+        },
         "status": "source tag only"
       },
       {
@@ -4102,6 +5222,10 @@
           "g12-ch7-extrema-and-curve-sketching"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 44,
+          "ta": 45
+        },
         "status": "source tag only"
       },
       {
@@ -4110,6 +5234,10 @@
           "g12-ch7-extrema-and-curve-sketching"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 48,
+          "ta": 50
+        },
         "status": "source tag only"
       },
       {
@@ -4118,6 +5246,10 @@
           "g12-ch7-extrema-and-curve-sketching"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 51,
+          "ta": 54
+        },
         "status": "source tag only"
       },
       {
@@ -4126,6 +5258,10 @@
           "g12-ch7-extrema-and-curve-sketching"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 54,
+          "ta": 56
+        },
         "status": "source tag only"
       }
     ],
@@ -4230,6 +5366,10 @@
         "editorialLinks": [
           "g12-ch8-differentials-and-linearization"
         ],
+        "headingPdfPage": {
+          "en": 62,
+          "ta": 65
+        },
         "status": "introductory context mapped"
       },
       {
@@ -4238,6 +5378,10 @@
           "g12-ch8-differentials-and-linearization"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 64,
+          "ta": 67
+        },
         "status": "source tag only"
       },
       {
@@ -4246,6 +5390,10 @@
           "g12-ch8-partial-derivative-slices"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 72,
+          "ta": 75
+        },
         "status": "source tag only"
       },
       {
@@ -4254,6 +5402,10 @@
           "g12-ch8-two-variable-limits"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 74,
+          "ta": 78
+        },
         "status": "source tag only"
       },
       {
@@ -4262,6 +5414,10 @@
           "g12-ch8-partial-derivative-slices"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 78,
+          "ta": 81
+        },
         "status": "source tag only"
       },
       {
@@ -4271,6 +5427,10 @@
           "g12-ch8-partial-derivative-slices"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 84,
+          "ta": 87
+        },
         "status": "source tag only"
       }
     ],
@@ -4429,6 +5589,10 @@
         "editorialLinks": [
           "g12-ch9-rectangles-to-integral"
         ],
+        "headingPdfPage": {
+          "en": 94,
+          "ta": 98
+        },
         "status": "introductory context mapped"
       },
       {
@@ -4438,6 +5602,10 @@
           "g12-ch9-signed-area-and-definite-integral"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 96,
+          "ta": 100
+        },
         "status": "source tag only"
       },
       {
@@ -4446,6 +5614,10 @@
           "g12-ch9-signed-area-and-definite-integral"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 102,
+          "ta": 106
+        },
         "status": "source tag only"
       },
       {
@@ -4454,6 +5626,10 @@
           "g12-ch9-improper-reduction-gamma-integrals"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 117,
+          "ta": 122
+        },
         "status": "source tag only"
       },
       {
@@ -4462,6 +5638,10 @@
           "g12-ch9-improper-reduction-gamma-integrals"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 119,
+          "ta": 124
+        },
         "status": "source tag only"
       },
       {
@@ -4470,6 +5650,10 @@
           "g12-ch9-improper-reduction-gamma-integrals"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 121,
+          "ta": 126
+        },
         "status": "source tag only"
       },
       {
@@ -4478,6 +5662,10 @@
           "g12-ch9-improper-reduction-gamma-integrals"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 124,
+          "ta": 129
+        },
         "status": "source tag only"
       },
       {
@@ -4487,6 +5675,10 @@
           "g12-ch9-area-between-curves-and-volume"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 126,
+          "ta": 131
+        },
         "status": "source tag only"
       },
       {
@@ -4495,6 +5687,10 @@
           "g12-ch9-area-between-curves-and-volume"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 139,
+          "ta": 145
+        },
         "status": "source tag only"
       }
     ],
@@ -4587,6 +5783,10 @@
         "editorialLinks": [
           "g12-ch10-differential-equation-families"
         ],
+        "headingPdfPage": {
+          "en": 148,
+          "ta": 155
+        },
         "status": "introductory context mapped"
       },
       {
@@ -4595,6 +5795,10 @@
           "g12-ch10-differential-equation-families"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 149,
+          "ta": 157
+        },
         "status": "source tag only"
       },
       {
@@ -4603,6 +5807,10 @@
           "g12-ch10-differential-equation-families"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 153,
+          "ta": 160
+        },
         "status": "source tag only"
       },
       {
@@ -4611,6 +5819,10 @@
           "g12-ch10-differential-equation-families"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 155,
+          "ta": 162
+        },
         "status": "source tag only"
       },
       {
@@ -4619,6 +5831,10 @@
           "g12-ch10-differential-equation-families"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 159,
+          "ta": 167
+        },
         "status": "source tag only"
       },
       {
@@ -4627,6 +5843,10 @@
           "g12-ch10-first-order-ode-methods"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 162,
+          "ta": 170
+        },
         "status": "source tag only"
       },
       {
@@ -4635,6 +5855,10 @@
           "g12-ch10-first-order-ode-methods"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 170,
+          "ta": 179
+        },
         "status": "source tag only"
       },
       {
@@ -4643,6 +5867,10 @@
           "g12-ch10-first-order-ode-methods"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 174,
+          "ta": 183
+        },
         "status": "source tag only"
       }
     ],
@@ -4747,6 +5975,10 @@
         "editorialLinks": [
           "g12-ch11-random-variables-and-mass"
         ],
+        "headingPdfPage": {
+          "en": 183,
+          "ta": 194
+        },
         "status": "introductory context mapped"
       },
       {
@@ -4755,6 +5987,10 @@
           "g12-ch11-random-variables-and-mass"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 183,
+          "ta": 194
+        },
         "status": "source tag only"
       },
       {
@@ -4763,6 +5999,10 @@
           "g12-ch11-random-variables-and-mass"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 188,
+          "ta": 199
+        },
         "status": "source tag only"
       },
       {
@@ -4771,6 +6011,10 @@
           "g12-ch11-density-and-cumulative-probability"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 199,
+          "ta": 210
+        },
         "status": "source tag only"
       },
       {
@@ -4779,6 +6023,10 @@
           "g12-ch11-expectation-and-variance"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 207,
+          "ta": 219
+        },
         "status": "source tag only"
       },
       {
@@ -4787,6 +6035,10 @@
           "g12-ch11-bernoulli-and-binomial"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 215,
+          "ta": 227
+        },
         "status": "source tag only"
       }
     ],
@@ -4891,6 +6143,10 @@
         "editorialLinks": [
           "g12-ch12-binary-operations-and-modular-arithmetic"
         ],
+        "headingPdfPage": {
+          "en": 228,
+          "ta": 241
+        },
         "status": "introductory context mapped"
       },
       {
@@ -4899,6 +6155,10 @@
           "g12-ch12-binary-operations-and-modular-arithmetic"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 229,
+          "ta": 242
+        },
         "status": "source tag only"
       },
       {
@@ -4907,6 +6167,10 @@
           "g12-ch12-truth-tables-and-equivalence"
         ],
         "editorialLinks": [],
+        "headingPdfPage": {
+          "en": 241,
+          "ta": 255
+        },
         "status": "source tag only"
       }
     ],

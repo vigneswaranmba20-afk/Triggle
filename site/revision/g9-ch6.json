@@ -42,6 +42,11 @@
         "solution": {
           "en": "«\\tan\\theta=\\frac{12}{4}=3»",
           "ta": "«\\tan\\theta=\\frac{12}{4}=3»"
+        },
+        "trap": 0.333,
+        "feedback": {
+          "en": "Check the order of the two legs. Rise belongs in the numerator.",
+          "ta": "பக்கங்களின் வரிசையைப் பார்க்கவும். உயரம் தொகுதியில் வரும்."
         }
       },
       "entries": [
@@ -180,6 +185,11 @@
         "solution": {
           "en": "«2\\cdot60+30=150»",
           "ta": "«2\\cdot60+30=150»"
+        },
+        "trap": 230,
+        "feedback": {
+          "en": "A degree contains sixty minutes of angle.",
+          "ta": "ஒரு பாகையில் அறுபது கோண நிமிடங்கள் உள்ளன."
         }
       },
       "entries": [

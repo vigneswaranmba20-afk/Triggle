@@ -248,3 +248,18 @@ body:has(#chapterOverview[data-study="concepts"]:not([hidden]) [data-view="lesso
     }
   }
 }
+
+/* Independent practice retains its own controls. Keep the question at the
+   lesson's reading width so math has the same keyboard scrolling affordance
+   when students arrive via a related exercise or a direct link. */
+@layer textbook {
+  .textbook-reader #lessonCard.g10-practice > #questionText {
+    inline-size:min(100%,calc(100vw - 28px),820px)!important;
+    margin-inline:auto!important;
+    padding-inline:clamp(.72rem,2.3vw,1.05rem)!important;
+    border:1px solid var(--bond-border)!important;
+    border-inline-start:3px solid #b79253!important;
+    border-radius:14px!important;
+    box-sizing:border-box!important;
+  }
+}

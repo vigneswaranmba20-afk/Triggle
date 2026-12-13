@@ -90,6 +90,11 @@
         "solution": {
           "en": "«A=5(3+4)=35»",
           "ta": "«A=5(3+4)=35»"
+        },
+        "trap": 70,
+        "feedback": {
+          "en": "Each triangle occupies half of its matching rectangle.",
+          "ta": "ஒவ்வொரு முக்கோணமும் அதற்குரிய செவ்வகத்தின் பாதி இடத்தை அடைக்கிறது."
         }
       },
       "rulesTa": [
@@ -185,6 +190,11 @@
         "solution": {
           "en": "«2\\cdot3\\cdot4=24»",
           "ta": "«2\\cdot3\\cdot4=24»"
+        },
+        "trap": 9,
+        "feedback": {
+          "en": "Count cubes in each layer and multiply by the number of layers.",
+          "ta": "ஓர் அடுக்கில் உள்ள கனசதுரங்களை எண்ணி அடுக்குகளின் எண்ணிக்கையால் பெருக்குக."
         }
       },
       "rulesTa": [

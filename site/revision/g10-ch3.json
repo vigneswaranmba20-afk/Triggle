@@ -39,6 +39,11 @@
         "solution": {
           "en": "«18\\div2=9»",
           "ta": "«18\\div2=9»"
+        },
+        "trap": 18,
+        "feedback": {
+          "en": "Each variable appears twice in the sum of the equations.",
+          "ta": "சமன்பாடுகளைக் கூட்டினால் ஒவ்வொரு மாறியும் இருமுறை வரும்."
         }
       },
       "rulesTa": [
@@ -84,6 +89,11 @@
         "solution": {
           "en": "«d(2)=2+1=3»",
           "ta": "«d(2)=2+1=3»"
+        },
+        "trap": 1,
+        "feedback": {
+          "en": "Factor the difference of squares. The second polynomial divides the first exactly.",
+          "ta": "வர்க்கங்களின் வித்தியாசத்தைக் காரணிப்படுத்துக. இரண்டாம் கோவை முதலாம் கோவையை மீதியின்றி வகுக்கும்."
         }
       },
       "rulesTa": [
@@ -129,6 +139,11 @@
         "solution": {
           "en": "«p(2)=2\\cdot3=6»",
           "ta": "«p(2)=2\\cdot3=6»"
+        },
+        "trap": 3,
+        "feedback": {
+          "en": "The multiple needs both distinct linear factors.",
+          "ta": "பொது மடங்கில் இரு வெவ்வேறு நேரியல் காரணிகளும் வேண்டும்."
         }
       },
       "entries": [
@@ -218,6 +233,11 @@
         "solution": {
           "en": "«f(x)=x,\\ x\\ne-1\\implies f(4)=4»",
           "ta": "«f(x)=x,\\ x\\ne-1\\implies f(4)=4»"
+        },
+        "trap": 0.8,
+        "feedback": {
+          "en": "That is the first fraction alone. Multiply it by the reciprocal of the second.",
+          "ta": "அது முதல் பின்னம் மட்டுமே. இரண்டாம் பின்னத்தின் தலைகீழியால் பெருக்குக."
         }
       },
       "entries": [
@@ -304,6 +324,11 @@
         "solution": {
           "en": "«b=-(3+4)=-7»",
           "ta": "«b=-(3+4)=-7»"
+        },
+        "trap": 7,
+        "feedback": {
+          "en": "Both constant terms are negative. Keep their signs in the cross products.",
+          "ta": "இரு மாறிலி உறுப்புகளும் எதிர் எண்கள். குறுக்குப் பெருக்கலில் குறிகளைக் கவனிக்கவும்."
         }
       },
       "entries": [
@@ -346,6 +371,11 @@
         "solution": {
           "en": "«(x+7)(x-5)=0,\\ x>0\\implies x=5»",
           "ta": "«(x+7)(x-5)=0,\\ x>0\\implies x=5»"
+        },
+        "trap": 7,
+        "feedback": {
+          "en": "That is the longer side. The width is the shorter side.",
+          "ta": "அது நீளமான பக்கம். அகலம் குறைவான பக்கம்."
         }
       },
       "entries": [
@@ -439,6 +469,11 @@
         "solution": {
           "en": "«25-12=13»",
           "ta": "«25-12=13»"
+        },
+        "trap": 25,
+        "feedback": {
+          "en": "The square of the sum includes twice the product.",
+          "ta": "கூடுதலின் வர்க்கத்தில் பெருக்கற்பலனின் இருமடங்கும் அடங்கும்."
         }
       },
       "entries": [
@@ -481,6 +516,11 @@
         "solution": {
           "en": "«t=\\frac{24}{12}=2»",
           "ta": "«t=\\frac{24}{12}=2»"
+        },
+        "trap": 8,
+        "feedback": {
+          "en": "More taps increase the flow. The time must decrease.",
+          "ta": "குழாய்கள் அதிகரித்தால் நீர் வரத்து கூடும். நேரம் குறைய வேண்டும்."
         }
       },
       "rulesTa": [
@@ -523,6 +563,11 @@
         "solution": {
           "en": "«x-3=0\\implies x=3»",
           "ta": "«x-3=0\\implies x=3»"
+        },
+        "trap": 1,
+        "feedback": {
+          "en": "That is the height of the vertex. Find the input where the squared term vanishes.",
+          "ta": "அது உச்சியின் உயரம். வர்க்க உறுப்பு பூச்சியமாகும் உள்ளீட்டைக் காண்க."
         }
       },
       "rulesTa": [
@@ -565,6 +610,11 @@
         "solution": {
           "en": "«(2,5)\\mapsto(5,2)»",
           "ta": "«(2,5)\\mapsto(5,2)»"
+        },
+        "trap": 2,
+        "feedback": {
+          "en": "Transposition turns the old columns into rows.",
+          "ta": "நிரை நிரல் மாற்றத்தில் பழைய நிரல்கள் நிரைகளாகும்."
         }
       },
       "rulesTa": [
@@ -625,6 +675,11 @@
         "solution": {
           "en": "«1\\cdot3+2\\cdot4=11»",
           "ta": "«1\\cdot3+2\\cdot4=11»"
+        },
+        "trap": 3,
+        "feedback": {
+          "en": "That is the first product. Include the other pair of entries too.",
+          "ta": "அது முதல் பெருக்கற்பலன். மற்ற இணையின் பெருக்கற்பலனையும் சேர்க்கவும்."
         }
       },
       "rulesTa": [

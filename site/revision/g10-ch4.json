@@ -39,6 +39,11 @@
         "solution": {
           "en": "«x=5\\cdot3=15»",
           "ta": "«x=5\\cdot3=15»"
+        },
+        "trap": 3,
+        "feedback": {
+          "en": "That is the distance per centimetre. Scale it to five centimetres.",
+          "ta": "அது ஒரு சென்டிமீட்டருக்கான தொலைவு. ஐந்து சென்டிமீட்டருக்குக் கணக்கிடுக."
         }
       },
       "entries": [
@@ -78,6 +83,11 @@
         "solution": {
           "en": "«x=180-115=65»",
           "ta": "«x=180-115=65»"
+        },
+        "trap": 115,
+        "feedback": {
+          "en": "The two known angles make this total. Complete a straight angle.",
+          "ta": "அது தெரிந்த இரு கோணங்களின் கூடுதல். நேர்கோணமாக இன்னும் எவ்வளவு தேவை?"
         }
       },
       "entries": [
@@ -165,6 +175,11 @@
         "solution": {
           "en": "«QR'=6»",
           "ta": "«QR'=6»"
+        },
+        "trap": 2,
+        "feedback": {
+          "en": "That is one quarter. The new side contains three such parts.",
+          "ta": "அது கால் பங்கு. புதிய பக்கத்தில் அத்தகைய மூன்று பங்குகள் உள்ளன."
         }
       },
       "rulesTa": [
@@ -207,6 +222,11 @@
         "solution": {
           "en": "«EC=\\frac{4\\cdot3}2=6»",
           "ta": "«EC=\\frac{4\\cdot3}2=6»"
+        },
+        "trap": 10,
+        "feedback": {
+          "en": "That gives the whole of AC. Remove the known part AE.",
+          "ta": "அது முழு AC இன் நீளம். தெரிந்த பகுதி AE ஐக் கழிக்கவும்."
         }
       },
       "rulesTa": [
@@ -249,6 +269,11 @@
         "solution": {
           "en": "«EC=4\\cdot5\\div2=10»",
           "ta": "«EC=4\\cdot5\\div2=10»"
+        },
+        "trap": 5,
+        "feedback": {
+          "en": "AE is twice the first ratio term. Scale the second term equally.",
+          "ta": "AE முதல் விகித உறுப்பின் இருமடங்கு. இரண்டாம் உறுப்பையும் அதே அளவு பெருக்குக."
         }
       },
       "rulesTa": [
@@ -294,6 +319,11 @@
         "solution": {
           "en": "«BD=6\\cdot\\frac69=4»",
           "ta": "«BD=6\\cdot\\frac69=4»"
+        },
+        "trap": 9,
+        "feedback": {
+          "en": "AB is shorter than AC. The corresponding segment BD must be shorter than DC.",
+          "ta": "AB என்பது AC ஐ விடச் சிறியது. அதற்குரிய BD யும் DC ஐ விடச் சிறியதாக வேண்டும்."
         }
       },
       "entries": [
@@ -336,6 +366,11 @@
         "solution": {
           "en": "«\\angle BAD=70^\\circ\\div2=35^\\circ»",
           "ta": "«\\angle BAD=70^\\circ\\div2=35^\\circ»"
+        },
+        "trap": 70,
+        "feedback": {
+          "en": "The proportional split makes AD an angle bisector. BAD is one of the two equal angles.",
+          "ta": "விகிதங்கள் சமமாதலால் AD கோண இருசமவெட்டி. இரு சம கோணங்களில் ஒன்று BAD."
         }
       },
       "rulesTa": [
@@ -378,6 +413,11 @@
         "solution": {
           "en": "«r=10\\div2=5»",
           "ta": "«r=10\\div2=5»"
+        },
+        "trap": 10,
+        "feedback": {
+          "en": "The median ends at the centre of the circle. It spans one radius.",
+          "ta": "நடுக்கோடு வட்ட மையத்தில் முடிகிறது. அதன் நீளம் ஓர் ஆரம்."
         }
       },
       "entries": [
@@ -417,6 +457,11 @@
         "solution": {
           "en": "«AB=\\sqrt{169}=13»",
           "ta": "«AB=\\sqrt{169}=13»"
+        },
+        "trap": 17,
+        "feedback": {
+          "en": "Adding the legs gives a path around the corner. Use their squares for the direct distance.",
+          "ta": "பக்கங்களைக் கூட்டினால் மூலை வழியாகச் செல்லும் தூரம் கிடைக்கும். நேரடித் தொலைவுக்கு வர்க்கங்களைப் பயன்படுத்துக."
         }
       },
       "rulesTa": [
@@ -524,6 +569,11 @@
         "solution": {
           "en": "«x=2\\cdot3=6»",
           "ta": "«x=2\\cdot3=6»"
+        },
+        "trap": 5,
+        "feedback": {
+          "en": "The three ratios must multiply to one. Use the reciprocal of the first two multiplied together.",
+          "ta": "மூன்று விகிதங்களின் பெருக்கற்பலன் ஒன்று. முதல் இரண்டின் பெருக்கற்பலனுக்குத் தலைகீழி காண்க."
         }
       },
       "rulesTa": [

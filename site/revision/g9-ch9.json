@@ -39,6 +39,11 @@
         "solution": {
           "en": "«1\\times100=100»",
           "ta": "«1\\times100=100»"
+        },
+        "trap": 1,
+        "feedback": {
+          "en": "One expresses certainty on the fraction scale. Convert it to a percentage.",
+          "ta": "ஒன்று என்பது உறுதியான நிகழ்ச்சியின் நிகழ்தகவு. அதைச் சதவீதமாக மாற்றுக."
         }
       },
       "entries": [
@@ -128,6 +133,11 @@
         "solution": {
           "en": "«100\\cdot\\frac28=25»",
           "ta": "«100\\cdot\\frac28=25»"
+        },
+        "trap": 0.25,
+        "feedback": {
+          "en": "This is a decimal probability. Express it per hundred.",
+          "ta": "இது தசம வடிவ நிகழ்தகவு. நூற்றுக்கு எத்தனை எனக் காண்க."
         }
       },
       "entries": [
@@ -170,6 +180,11 @@
         "solution": {
           "en": "«100p=60»",
           "ta": "«100p=60»"
+        },
+        "trap": 40,
+        "feedback": {
+          "en": "That counts missed attempts per hundred. Use successful attempts.",
+          "ta": "அது நூற்றுக்கு எத்தனை தோல்விகள் என்பதைக் காட்டும். வெற்றிகளைப் பயன்படுத்துக."
         }
       },
       "entries": [

@@ -9,6 +9,12 @@ add('properties','absorption','Absorption','ஈர்ப்புப் பண�
  'Everything in A is already in the union. The intersection can add nothing to A.','A இன் ஒவ்வோர் உறுப்பும் சேர்ப்பில் உண்டு. வெட்டு A க்குப் புதிய உறுப்புகளைச் சேர்க்காது.','rule');
 add('properties','identity','Identity laws','சமனி விதிகள்',t`A\cup\varnothing=A,\qquad A\cap U=A`,
  'U contains every member of A. The empty set supplies none.','U இல் A இன் எல்லா உறுப்புகளும் உள்ளன. வெற்றுக் கணத்தில் உறுப்புகள் இல்லை.','rule');
+add('operations','symmetric-difference','Symmetric difference','சமச்சீர் வித்தியாசம்',t`A\mathbin{\Delta}B=(A-B)\cup(B-A)`,
+ 'Keep the members of exactly one set. Remove the overlap.','ஏதேனும் ஒரு கணத்தில் மட்டும் உள்ள உறுப்புகளை எடுத்துக்கொள்க. இரண்டிலும் உள்ள உறுப்புகளை நீக்குக.','definition');
+add('properties','associative','Associative laws','சேர்ப்புப் பண்பு',t`\begin{aligned}A\cup(B\cup C)&=(A\cup B)\cup C\\ A\cap(B\cap C)&=(A\cap B)\cap C\end{aligned}`,
+ 'Regroup three sets under union or under intersection. Mixing the two operations can change the answer.','மூன்று கணங்களின் சேர்ப்பில் அல்லது வெட்டில் அடைப்புக்குறிகளை மாற்றலாம். இரு செயல்களையும் கலந்து செய்தால் விடை மாறலாம்.','rule');
+add('demorgan','difference','De Morgan’s laws for differences','கண வித்தியாசத்திற்கான டி மார்கன் விதிகள்',t`\begin{aligned}A-(B\cup C)&=(A-B)\cap(A-C)\\ A-(B\cap C)&=(A-B)\cup(A-C)\end{aligned}`,
+ 'Start with A. Removing the union leaves elements in neither B nor C. Removing the intersection excludes only those in both.','A இலிருந்து சேர்ப்பை நீக்கினால் B, C இரண்டிலும் இல்லாத உறுப்புகள் எஞ்சும். வெட்டை நீக்கினால் இரண்டிற்கும் பொதுவான உறுப்புகள் மட்டுமே நீங்கும்.','theorem');
 add('real4','indices','Laws of indices','அடுக்குகளின் விதிகள்',t`\begin{aligned}a^ma^n&=a^{m+n}\\a^m/a^n&=a^{m-n}\\(a^m)^n&=a^{mn}\end{aligned}`,
  'These hold for positive bases and rational exponents.','மிகை அடிமானம் மற்றும் விகிதமுறு அடுக்குகளுக்கு இவை பொருந்தும்.','rule');
 add('g9-ch3-algebraic-identities','squares','Square identities','வர்க்க முற்றொருமைகள்',t`\begin{aligned}(a\pm b)^2&=a^2\pm2ab+b^2\\a^2-b^2&=(a+b)(a-b)\end{aligned}`,
@@ -59,4 +65,6 @@ add('g12-ch6-vector-projection','vector','Displacement vector','இடப்ப�
  'Subtract the starting position from the ending position. A nonzero vector has magnitude and direction. The zero vector has no unique direction.','இறுதி நிலை வெக்டரிலிருந்து தொடக்க நிலை வெக்டரைக் கழிக்கவும். பூச்சியமற்ற வெக்டருக்கு எண்மதிப்பும் திசையும் உண்டு. பூச்சிய வெக்டருக்குத் தனித்த திசை இல்லை.','definition');
 add('g12-ch12-binary-operations-and-modular-arithmetic','discrete','Discrete and continuous values','தனிநிலை மற்றும் தொடர்நிலை மதிப்புகள்',t`0,1,2,\ldots\qquad [0,1]`,
  'A count of objects takes separate whole-number values. A position on a unit segment can take any real value from zero to one.','பொருள்களின் எண்ணிக்கை தனித்த முழு எண் மதிப்புகளைக் கொள்ளும். ஓரலகு நீளக் கோட்டுத்துண்டில் நிலை பூச்சியம் முதல் ஒன்று வரையுள்ள எந்த மெய்யெண்ணாகவும் இருக்கலாம்.','definition');
+add('complex-lab-8','unity','Roots of unity','ஒன்றின் படிமூலங்கள்',t`\begin{aligned}w_k&=\operatorname{cis}(2k\pi/n)\\ w_k^n&=1,\quad k=0,\ldots,n-1\end{aligned}`,
+ 'For a positive integer n these n points divide the unit circle equally. The first is 1. Taking k = n returns to 1.','மிகை முழு எண் n எனில் இந்த n புள்ளிகள் அலகு வட்டத்தைச் சமமாகப் பிரிக்கின்றன. முதல் புள்ளி 1. மீண்டும் k = n என வைத்தால் 1 கிடைக்கும்.');
 module.exports=notes;

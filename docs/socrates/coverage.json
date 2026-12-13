@@ -109,7 +109,9 @@
       "types-empty",
       "types-singleton",
       "types-finite",
-      "types-equal"
+      "types-equal",
+      "types-proper",
+      "types-disjoint"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -149,7 +151,8 @@
     "revision": [
       "operations-r1",
       "operations-r2",
-      "operations-r3"
+      "operations-r3",
+      "operations-symmetric-difference"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -192,7 +195,8 @@
       "properties-r3",
       "properties-r4",
       "properties-absorption",
-      "properties-identity"
+      "properties-identity",
+      "properties-associative"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -231,7 +235,8 @@
     "transfer": "authored",
     "revision": [
       "demorgan-r1",
-      "demorgan-r2"
+      "demorgan-r2",
+      "demorgan-difference"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",
@@ -6900,7 +6905,8 @@
     "revision": [
       "complex-lab-8-r1",
       "complex-lab-8-r2",
-      "complex-lab-8-r3"
+      "complex-lab-8-r3",
+      "complex-lab-8-unity"
     ],
     "english": "present",
     "tamil": "editorial-review-pending",

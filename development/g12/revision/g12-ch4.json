@@ -69,6 +69,11 @@
         "solution": {
           "en": "«180^\\circ-60^\\circ=120^\\circ»",
           "ta": "«180^\\circ-60^\\circ=120^\\circ»"
+        },
+        "trap": 60,
+        "feedback": {
+          "en": "Cosine is positive at that angle. Use the second quadrant in the principal range.",
+          "ta": "அந்தக் கோணத்தில் கொசைன் மிகை. முதன்மை வீச்சில் இரண்டாம் காற்பகுதியைப் பயன்படுத்துக."
         }
       },
       "entries": [
@@ -112,6 +117,11 @@
         "solution": {
           "en": "«\\tan^{-1}(-1)=-45^\\circ»",
           "ta": "«\\tan^{-1}(-1)=-45^\\circ»"
+        },
+        "trap": 135,
+        "feedback": {
+          "en": "This angle has the specified tangent. Subtract a half turn to reach the principal range.",
+          "ta": "இந்தக் கோணத்தில் கொடுத்த டேன்ஜன்ட் மதிப்பு கிடைக்கும். முதன்மை வீச்சுக்கு அரைச் சுற்றைக் கழிக்கவும்."
         }
       },
       "entries": [

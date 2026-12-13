@@ -2,29 +2,29 @@
 
 ## Release decision
 
-**Draft, release held.** [PR 668](https://github.com/vigneswaranmba20-afk/Triggle/pull/668) implements the candidate on top of `61ad1ba6`. Its implementation commit is [7bad0045](https://github.com/vigneswaranmba20-afk/Triggle/commit/7bad0045cedc00ff097e05b84fd620762d2df955). The first two CI runs identified regressions. See the [current checks](https://github.com/vigneswaranmba20-afk/Triggle/pull/668/checks) for the latest commit. The full local repository browser gate was still running at this snapshot. Item-level reconciliation with both prescribed editions is incomplete. No merge, Cloudflare production deployment, live revision URL or live commit validation is claimed. The existing Grade 12 release settings and content holds remain in place.
+**Draft, release held.** [PR 668](https://github.com/vigneswaranmba20-afk/Triggle/pull/668) implements the candidate on top of `61ad1ba6`. Its implementation commit is [7bad0045](https://github.com/vigneswaranmba20-afk/Triggle/commit/7bad0045cedc00ff097e05b84fd620762d2df955). Earlier CI runs identified regressions. See the [current checks](https://github.com/vigneswaranmba20-afk/Triggle/pull/668/checks) for the latest commit. The full local repository browser gate was still running at this snapshot. Item-level reconciliation with both prescribed editions is incomplete. No merge, Cloudflare production deployment, live revision URL or live commit validation is claimed. The existing Grade 12 release settings and content holds remain in place.
 
 ## Engineering coverage
 
 | Grade | Chapter revision routes tested / expected | Numbered sections mapped | Existing lesson routes integrated | New numerical applications | Linked or retained applications | Revision records |
 | --- | --- | --- | --- | --- | --- | --- |
-| 9 | 9 / 9 | 58 | 58 | 50 | 8 | 88 |
+| 9 | 9 / 9 | 58 | 58 | 50 | 8 | 93 |
 | 10 | 8 / 8 | 56 | 97 | 97 | 0 | 110 |
-| 12 | 12 / 12 | 91 | 63 | 10 | 53 | 190 |
-| Total | 29 / 29 | 205 | 218 | 157 | 61 | 388 |
+| 12 | 12 / 12 | 91 | 63 | 10 | 53 | 191 |
+| Total | 29 / 29 | 205 | 218 | 157 | 61 | 394 |
 
 All three grade indexes passed English and Tamil navigation checks. All 218 inventoried routes have the shared learning architecture. Zero inventoried routes remain outside it. All 218 still carry a review flag for educational completeness. The number of missing microconcepts is undetermined.
 
 - [Lesson inventory](coverage.json) records stable routes, source modules, English and Tamil titles, existing teaching and check signals, applications, revision IDs and review status. Existing renderer fields are evidence of availability. A missing field does not prove a lesson lacks that material.
 - [Chapter audit](revision-audit.json) links the 2025 source hashes and opening pages to individual section candidates and chapter-specific uncertainties. There are 192 section numbers with native tags and 13 with supplemental cross-references. Ten of the latter are introductions. Matrix sections 1.3, 1.4 and 1.5 are linked to row operations, solution methods and consistency. Check the actual content before treating these mappings as complete.
-- The stored classification gives 302 formula records, 21 theorem records, 37 definition records, 25 rules and 3 tables. An aligned expression may contain several equations. **Zero records in any category carry full bilingual source and mathematical sign-off.** The 388 records passed link checks. Spot checks and bounded mathematical tests cover a subset of statements.
+- The stored classification gives 303 formula records, 22 theorem records, 40 definition records, 26 rules and 3 tables. An aligned expression may contain several equations. **Zero records in any category carry full bilingual source and mathematical sign-off.** The 394 records passed link checks. Spot checks and bounded mathematical tests cover a subset of statements.
 - Runtime packs are emitted from the existing lesson sources plus original qualifications and summaries in [tools/socrates](../../tools/socrates). Revision and the lesson extension share these packs. The legacy renderers still own their original explanations and diagrams. No new official exercise transcriptions were introduced.
 
 ## What changed
 
 Concepts is the default. Explore opens the active topic with a return control. The reader reuses 196 existing interactive lesson views in a focused panel. It lazy-loads 22 custom topic views for set membership and distinct counts, complex arithmetic, powers, conjugates, roots, loci, rotations and polynomial graphs. These share a small number of models. The 196 views do not represent 196 newly authored simulations. A number of legacy views still initialize with their host lessons and are visible there too.
 
-Students can try 157 new short numerical checks with a conceptual hint, a second clue and a solution. Forty-two have an explicit wrong-answer mapping. A separate zero answer for the repeated-digit task distinguishes an empty set from a present digit. The existing repeated-letter check explains both distractors. Other wrong values use a clue. Grade 12 reuses 53 existing multiple-choice items with their option feedback and Grade 9 retains eight existing transfer paths. Existing knowledge checks remain in place. The new numerical checks also serve as applications. A separate second unfamiliar question for every microconcept has not been established.
+Students can try 157 new short numerical checks with a conceptual hint, a second clue and a solution. Each has a distinct wrong-answer mapping and bilingual explanation. A separate zero answer for the repeated-digit task distinguishes an empty set from a present digit. The existing repeated-letter check explains both distractors. Other wrong values use a clue. Grade 12 reuses 53 existing multiple-choice items with their option feedback and Grade 9 retains eight existing transfer paths. Existing knowledge checks remain in place. The new numerical checks also serve as applications. A separate second unfamiliar question for every microconcept has not been established.
 
 Quick Revision opens to readable content with a topic selector and concept links. Memory Test hides the body, permits reveal and self-rating and keeps session state by chapter. Reset clears the chapter. Full student outcomes remain unmeasured.
 
@@ -71,6 +71,30 @@ The [second quality run](https://github.com/vigneswaranmba20-afk/Triggle/actions
 - The mathematical review added qualifications on common factors, nonzero divisors, quadratic roots, direct and inverse variation, angle bisectors and the two-point line equation. The regenerated packs passed the catalogue and mathematical checks.
 - The 58-scenario curriculum UI suite passed locally. A later 250-case sweep and a separate focused run each hit a 6.5-second timeout under concurrent test load. The affected lessons were Grade 10 probability addition and Grade 9 probability introduction. A state check using a newer selector against the older build also timed out. The updated build passed the state check, including 63 graph states. The all-route repeat was still in progress at the time of this commit.
 
+## Source and test follow-up
+
+The audit now contains 205 matched section heading locations in each language. The offline [page check](../../tools/socrates/source_pages.py) read eight PDFs, verified their SHA-256 hashes and found all 410 numbered section headings on the recorded PDF pages. A section pointer identifies where to inspect the relevant material. The lesson-to-section links remain candidates. In Grade 12 the geometry and encoding labs now point to §1.2, which contains both applications on PDF pages 20 and 22 in both languages of Volume 1.
+
+I compared the 22 statements below with page images in both languages and recorded the mathematical reasoning and printed and PDF pages on each entry in [revision-audit.json](revision-audit.json). These checks cover the individual statement. They do not certify entire lessons, original application prompts or the complete syllabus.
+
+| Grade | Directly compared statements | Areas |
+| --- | ---: | --- |
+| 9 | 10 | Empty, singleton and finite sets, inclusion, disjoint sets, symmetric difference, associative laws and differences |
+| 10 | 6 | Side ratios, complementary angles, all 30 standard-angle cells and trigonometric identities |
+| 12 | 6 | Polar form, principal interval, powers, root index range and roots of unity |
+
+The comparisons cover 9 definitions, 10 formulas, one rule, one theorem and one table. **372 additional revision entries lack this item-specific evidence.** Some statements were already present elsewhere in a chapter. Six more revision entries now give the proper subset example, disjoint sets, symmetric difference, associativity, De Morgan’s laws for differences and roots of unity. The strict subset sign follows the book. Negative signed zero on the imaginary axis input now yields the same principal argument π for a negative real number as positive zero does. Root indices outside the positive integers are rejected. The numerical suite also tested 89 acute angles and the spacing of the first 36 sets of roots of unity.
+
+The separate Grade 9 Probability and Grade 10 Relations tests passed. Dots in 17 lesson IDs exposed a CSS selector error in the new keyboard test. The corrected exact ID match also checks uniqueness. All 73 cases in the seven affected chapters and all eight Grade 9 Set Language cases passed the repeat tests. The local Grade 10 independent practice suite reported different scroll accessibility attributes for a Tamil prompt on direct and in-app navigation. The test was retained for a repeat run.
+
+## Third regression pass
+
+The [third CI run](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/49054059241) reported a conflicting directory link color and a polynomial layout that exceeded the short viewport. The directory now uses the same approved ink as the reader. Adjusting the formula margins and chip padding kept the last power badge within the first 521.3 pixels of a 320 × 568 local viewport after fonts and the study controls loaded. This retains 44-pixel choices.
+
+The independent practice failure reproduced twice in local Chromium. The full lesson had 335 pixels available for a Tamil coordinate expression, versus 344 in practice. The original keyboard scrolling logic correctly found overflow in only one view. The practice prompt now uses the lesson width and insets. Both layouts measured 335 pixels with the same accessible scrolling attributes. Full regression results are tracked separately.
+
+Added 115 targeted wrong responses for a total of 157. Numerical checks require a distinct finite wrong value and both languages for its feedback. Browser checks now enter each targeted value followed by the correct answer, inspect the localized response and exercise the three help controls. These explanations target likely reasoning. They cannot infer a student's actual reasoning from a number.
+
 ## Candidate paths
 
 These are paths on the locally staged candidate. They are not verified live links. For Tamil use `lang=ta` in the query before any hash.
@@ -92,6 +116,8 @@ Run with repository dependencies and Chromium installed. Serve a normal producti
 ```sh
 node tools/socrates/catalogue.cjs --check
 node tools/socrates/math.mjs
+# With the eight locally authorized 2025 PDFs
+python3 tools/socrates/source_pages.py "$TEXTBOOK_DIRECTORY"
 export SITE=http://localhost:3219/site/
 SWEEP=1 node tools/socrates/browser.cjs
 node tools/socrates/navigation.cjs

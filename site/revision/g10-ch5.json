@@ -39,6 +39,11 @@
         "solution": {
           "en": "«x=12\\div2=6»",
           "ta": "«x=12\\div2=6»"
+        },
+        "trap": 5,
+        "feedback": {
+          "en": "That is half the distance. Add the starting coordinate.",
+          "ta": "அது பாதித் தொலைவு. தொடக்க ஆயத்தைக் கூட்டவும்."
         }
       },
       "entries": [
@@ -125,6 +130,11 @@
         "solution": {
           "en": "«k=1+3\\cdot2=7»",
           "ta": "«k=1+3\\cdot2=7»"
+        },
+        "trap": 6,
+        "feedback": {
+          "en": "The line has a nonzero vertical intercept. Include the starting height.",
+          "ta": "செங்குத்து அச்சின் வெட்டுத்துண்டு பூச்சியமல்ல. தொடக்க உயரத்தைச் சேர்க்கவும்."
         }
       },
       "entries": [
@@ -167,6 +177,11 @@
         "solution": {
           "en": "«A=\\frac12|22-2|=10»",
           "ta": "«A=\\frac12|22-2|=10»"
+        },
+        "trap": 12,
+        "feedback": {
+          "en": "The sloping sides leave part of the enclosing rectangle outside the figure.",
+          "ta": "சாய்ந்த பக்கங்களால் சுற்றியுள்ள செவ்வகத்தின் ஒரு பகுதி உருவத்திற்கு வெளியே உள்ளது."
         }
       },
       "rulesTa": [
@@ -263,6 +278,11 @@
         "solution": {
           "en": "«m_2=-1\\div\\frac12=-2»",
           "ta": "«m_2=-1\\div\\frac12=-2»"
+        },
+        "trap": 2,
+        "feedback": {
+          "en": "An ordinary reciprocal gives a positive product. Perpendicular slopes must multiply to −1.",
+          "ta": "தலைகீழியை மட்டும் எடுத்தால் பெருக்கற்பலன் மிகையாகும். செங்குத்துக் கோடுகளின் சாய்வுப் பெருக்கற்பலன் −1 ஆக வேண்டும்."
         }
       },
       "rulesTa": [
@@ -305,6 +325,11 @@
         "solution": {
           "en": "«(-3,8)\\longrightarrow(-3,0)»",
           "ta": "«(-3,8)\\longrightarrow(-3,0)»"
+        },
+        "trap": 0,
+        "feedback": {
+          "en": "At the horizontal axis y is zero. The vertical line keeps its x coordinate.",
+          "ta": "கிடைமட்ட அச்சில் y பூச்சியம். செங்குத்துக் கோட்டில் x மாறாது."
         }
       },
       "rulesTa": [
@@ -347,6 +372,11 @@
         "solution": {
           "en": "«c=4+3=7»",
           "ta": "«c=4+3=7»"
+        },
+        "trap": 1,
+        "feedback": {
+          "en": "Substitute the negative input before subtracting the slope term.",
+          "ta": "சாய்வு உள்ள உறுப்பைக் கழிக்கும் முன் எதிர் உள்ளீட்டைப் பிரதியிடுக."
         }
       },
       "rulesTa": [
@@ -407,6 +437,11 @@
         "solution": {
           "en": "«y=3+8=11»",
           "ta": "«y=3+8=11»"
+        },
+        "trap": 8,
+        "feedback": {
+          "en": "You have the change in y. Include the starting height.",
+          "ta": "அது y இன் மாற்றம். தொடக்க உயரத்தையும் சேர்க்கவும்."
         }
       },
       "entries": [
@@ -449,6 +484,11 @@
         "solution": {
           "en": "«x=6\\cdot\\frac12=3»",
           "ta": "«x=6\\cdot\\frac12=3»"
+        },
+        "trap": 6,
+        "feedback": {
+          "en": "That intercept occurs when y is zero. Here the y term already supplies half.",
+          "ta": "அந்த வெட்டுத்துண்டில் y பூச்சியம். இங்கு y உள்ள உறுப்பு ஏற்கெனவே பாதியைக் கொடுக்கிறது."
         }
       },
       "entries": [
@@ -489,6 +529,11 @@
         "solution": {
           "en": "«y=\\frac{6+2}2=4»",
           "ta": "«y=\\frac{6+2}2=4»"
+        },
+        "trap": -4,
+        "feedback": {
+          "en": "The coefficient of y is negative. Keep that sign when dividing.",
+          "ta": "y இன் கெழு எதிர் எண். வகுக்கும்போது அந்தக் குறியைக் கவனிக்கவும்."
         }
       },
       "rulesTa": [
@@ -533,6 +578,11 @@
         "solution": {
           "en": "«c=-(2+3)=-5»",
           "ta": "«c=-(2+3)=-5»"
+        },
+        "trap": 5,
+        "feedback": {
+          "en": "The constant must cancel the sum of the variable terms.",
+          "ta": "மாறிலியை மற்ற உறுப்புகளின் கூடுதலுடன் கூட்டினால் பூச்சியம் கிடைக்க வேண்டும்."
         }
       },
       "rulesTa": [

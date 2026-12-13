@@ -46,6 +46,11 @@
         "hint": {
           "en": "Use month numbers. Exclude months with 31 days.",
           "ta": "மாத எண்களைப் பயன்படுத்துக. 31 நாள்கள் உள்ள மாதங்களை நீக்குக."
+        },
+        "trap": 11,
+        "feedback": {
+          "en": "A month with 31 days also has a thirtieth day. Count only months that end there.",
+          "ta": "31 நாட்கள் உள்ள மாதத்திலும் 30 ஆம் நாள் உண்டு. அன்றே முடியும் மாதங்களை மட்டும் எண்ணுக."
         }
       },
       "entries": [
@@ -108,12 +113,12 @@
       "type": "definition",
       "intro": {
         "en": "A subset contains only members of the original set. Each member can be included or left out, giving two choices per member. The power set contains all subsets.",
-        "ta": "ஓர் உட்கணத்தின் உறுப்புகள் அனைத்தும் மூலக் கணத்தில் இருக்கும். ஒவ்வோர் உறுப்பையும் சேர்க்கலாம் அல்லது விடலாம். அனைத்துப் உட்கணங்களும் சேர்ந்ததே அடுக்குக் கணம்."
+        "ta": "ஓர் உட்கணத்தின் உறுப்புகள் அனைத்தும் மூலக் கணத்தில் இருக்கும். ஒவ்வோர் உறுப்பையும் சேர்க்கலாம் அல்லது விடலாம். அனைத்து உட்கணங்களும் சேர்ந்ததே அடுக்குக் கணம்."
       },
       "rules": [
         "n(\\varnothing)=0,\\quad n(\\{0\\})=1",
         "A\\subseteq B\\iff(\\forall x\\in A,\\ x\\in B)",
-        "A\\subsetneq B\\iff A\\subseteq B,\\ A\\ne B",
+        "A\\subset B\\iff A\\subseteq B,\\ A\\ne B",
         "n(\\mathcal P(A))=2^{n(A)}"
       ],
       "conditions": {
@@ -155,7 +160,7 @@
           "id": "finite",
           "title": {
             "en": "Finite and infinite",
-            "ta": "முடிவுறு, முடிவிலாக் கணங்கள்"
+            "ta": "முடிவுறு, முடிவுறாக் கணங்கள்"
           },
           "text": {
             "en": "Counting a finite set ends. The positive integers continue without a last member. The dots mean the list continues.",
@@ -175,6 +180,32 @@
             "ta": "சம கணங்களில் உறுப்புகள் ஒரேவையாக இருக்கும். சமான முடிவுறு கணங்களின் ஆதி எண்கள் சமம். உறுப்புகள் வேறுபடலாம்."
           },
           "tex": "\\{1,2\\}\\ne\\{a,b\\},\\quad n(\\{1,2\\})=n(\\{a,b\\})",
+          "type": "definition"
+        },
+        {
+          "id": "proper",
+          "title": {
+            "en": "Proper subset",
+            "ta": "தகு உட்கணம்"
+          },
+          "text": {
+            "en": "Every member of A belongs to B, but B has at least one extra member. The empty set is a subset of every set.",
+            "ta": "A இன் ஒவ்வோர் உறுப்பும் B இல் உள்ளது. மேலும் B இல் குறைந்தது ஓர் கூடுதல் உறுப்பு உள்ளது. வெற்றுக் கணம் ஒவ்வொரு கணத்திற்கும் உட்கணமாகும்."
+          },
+          "tex": "\\varnothing\\subset\\{0\\},\\qquad \\{0\\}\\subseteq\\{0\\}",
+          "type": "definition"
+        },
+        {
+          "id": "disjoint",
+          "title": {
+            "en": "Disjoint sets",
+            "ta": "வெட்டாக் கணங்கள்"
+          },
+          "text": {
+            "en": "There is no common member. Even one shared member makes the sets overlap.",
+            "ta": "பொதுவான உறுப்பு ஏதுமில்லை. ஓர் உறுப்பாவது பொதுவாக இருந்தால் கணங்கள் வெட்டும்."
+          },
+          "tex": "A\\cap B=\\varnothing",
           "type": "definition"
         }
       ],
@@ -234,6 +265,21 @@
       },
       "verification": "review-pending",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "symmetric-difference",
+          "type": "definition",
+          "title": {
+            "en": "Symmetric difference",
+            "ta": "சமச்சீர் வித்தியாசம்"
+          },
+          "tex": "A\\mathbin{\\Delta}B=(A-B)\\cup(B-A)",
+          "text": {
+            "en": "Keep the members of exactly one set. Remove the overlap.",
+            "ta": "ஏதேனும் ஒரு கணத்தில் மட்டும் உள்ள உறுப்புகளை எடுத்துக்கொள்க. இரண்டிலும் உள்ள உறுப்புகளை நீக்குக."
+          }
+        }
+      ],
       "application": {
         "answer": 2,
         "stem": {
@@ -309,6 +355,19 @@
             "en": "U contains every member of A. The empty set supplies none.",
             "ta": "U இல் A இன் எல்லா உறுப்புகளும் உள்ளன. வெற்றுக் கணத்தில் உறுப்புகள் இல்லை."
           }
+        },
+        {
+          "id": "associative",
+          "type": "rule",
+          "title": {
+            "en": "Associative laws",
+            "ta": "சேர்ப்புப் பண்பு"
+          },
+          "tex": "\\begin{aligned}A\\cup(B\\cup C)&=(A\\cup B)\\cup C\\\\ A\\cap(B\\cap C)&=(A\\cap B)\\cap C\\end{aligned}",
+          "text": {
+            "en": "Regroup three sets under union or under intersection. Mixing the two operations can change the answer.",
+            "ta": "மூன்று கணங்களின் சேர்ப்பில் அல்லது வெட்டில் அடைப்புக்குறிகளை மாற்றலாம். இரு செயல்களையும் கலந்து செய்தால் விடை மாறலாம்."
+          }
         }
       ],
       "application": {
@@ -324,6 +383,11 @@
         "solution": {
           "en": "«n(A\\cap(A\\cup B))=n(A)=5»",
           "ta": "«n(A\\cap(A\\cup B))=n(A)=5»"
+        },
+        "trap": 0,
+        "feedback": {
+          "en": "Each member of A is already in the union. Check whether it can be lost.",
+          "ta": "A இன் ஒவ்வோர் உறுப்பும் சேர்ப்பில் உள்ளது. வெட்டில் அது விடுபடுமா எனப் பார்க்கவும்."
         }
       },
       "entries": [
@@ -357,6 +421,21 @@
       },
       "verification": "review-pending",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "difference",
+          "type": "theorem",
+          "title": {
+            "en": "De Morgan’s laws for differences",
+            "ta": "கண வித்தியாசத்திற்கான டி மார்கன் விதிகள்"
+          },
+          "tex": "\\begin{aligned}A-(B\\cup C)&=(A-B)\\cap(A-C)\\\\ A-(B\\cap C)&=(A-B)\\cup(A-C)\\end{aligned}",
+          "text": {
+            "en": "Start with A. Removing the union leaves elements in neither B nor C. Removing the intersection excludes only those in both.",
+            "ta": "A இலிருந்து சேர்ப்பை நீக்கினால் B, C இரண்டிலும் இல்லாத உறுப்புகள் எஞ்சும். வெட்டை நீக்கினால் இரண்டிற்கும் பொதுவான உறுப்புகள் மட்டுமே நீங்கும்."
+          }
+        }
+      ],
       "application": {
         "answer": 2,
         "stem": {
@@ -370,6 +449,11 @@
         "solution": {
           "en": "«\\{1,3,5\\}\\cap\\{1,2,4,5\\}=\\{1,5\\},\\quad n=2»",
           "ta": "«\\{1,3,5\\}\\cap\\{1,2,4,5\\}=\\{1,5\\},\\quad n=2»"
+        },
+        "trap": 4,
+        "feedback": {
+          "en": "Those tickets win. Remove them from the full list.",
+          "ta": "இவை வெற்றி பெற்ற சீட்டுகள். முழுப் பட்டியலிலிருந்து அவற்றை நீக்குக."
         }
       },
       "entries": [

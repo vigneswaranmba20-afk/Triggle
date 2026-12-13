@@ -42,6 +42,11 @@
         "solution": {
           "en": "«53=8\\cdot6+5»",
           "ta": "«53=8\\cdot6+5»"
+        },
+        "trap": 6,
+        "feedback": {
+          "en": "That counts full boxes. Remove the packed pencils from the total.",
+          "ta": "அது நிரம்பிய பெட்டிகளின் எண்ணிக்கை. பெட்டிகளில் உள்ள பென்சில்களை மொத்தத்திலிருந்து கழிக்கவும்."
         }
       },
       "entries": [
@@ -81,6 +86,11 @@
         "solution": {
           "en": "«\\gcd(12,6)=6»",
           "ta": "«\\gcd(12,6)=6»"
+        },
+        "trap": 12,
+        "feedback": {
+          "en": "The difference must also divide both rope lengths to be a common measure.",
+          "ta": "வித்தியாசம் பொதுவான அளவாக இருக்க இரு கயிறுகளின் நீளங்களையும் மீதியின்றி வகுக்க வேண்டும்."
         }
       },
       "entries": [
@@ -123,6 +133,11 @@
         "solution": {
           "en": "«x=\\frac{1-91}{15}=-6»",
           "ta": "«x=\\frac{1-91}{15}=-6»"
+        },
+        "trap": 6,
+        "feedback": {
+          "en": "The known term already exceeds the GCD. The missing term must reduce it.",
+          "ta": "தெரிந்த உறுப்பு ஏற்கெனவே மீ.பொ.வ. ஐ விடப் பெரியது. மற்ற உறுப்பு அதைக் குறைக்க வேண்டும்."
         }
       },
       "entries": [
@@ -178,6 +193,11 @@
         "solution": {
           "en": "«2^2\\cdot3^2=36»",
           "ta": "«2^2\\cdot3^2=36»"
+        },
+        "trap": 6,
+        "feedback": {
+          "en": "A common factor is too short for either bell. Look for a common multiple.",
+          "ta": "பொதுக் காரணி இரு மணிகளின் இடைவெளியையும் விடச் சிறியது. பொது மடங்கைக் காண்க."
         }
       },
       "entries": [
@@ -218,6 +238,11 @@
         "solution": {
           "en": "«26=2\\cdot12+2»",
           "ta": "«26=2\\cdot12+2»"
+        },
+        "trap": 5,
+        "feedback": {
+          "en": "That is the extra time beyond a full cycle. Advance from the starting hour.",
+          "ta": "அது ஒரு முழுச் சுற்றுக்குப் பின் மீதமுள்ள நேரம். தொடக்க மணியிலிருந்து முன்னேறுக."
         }
       },
       "entries": [
@@ -257,6 +282,11 @@
         "solution": {
           "en": "«32-4\\cdot7=4»",
           "ta": "«32-4\\cdot7=4»"
+        },
+        "trap": 28,
+        "feedback": {
+          "en": "That is a multiple of seven. Find what remains after subtracting it.",
+          "ta": "அது ஏழின் மடங்கு. அதைக் கழித்த பின் மீதியைக் காண்க."
         }
       },
       "entries": [
@@ -296,6 +326,11 @@
         "solution": {
           "en": "«4^2+1=17»",
           "ta": "«4^2+1=17»"
+        },
+        "trap": 16,
+        "feedback": {
+          "en": "After squaring the index there is still a constant term.",
+          "ta": "வரிசை எண்ணை வர்க்கமாக்கிய பிறகு மாறிலி உறுப்பையும் சேர்க்கவும்."
         }
       },
       "entries": [
@@ -335,6 +370,11 @@
         "solution": {
           "en": "«a_3=2\\cdot7-1=13»",
           "ta": "«a_3=2\\cdot7-1=13»"
+        },
+        "trap": 7,
+        "feedback": {
+          "en": "That is the second term. Apply the same step once more.",
+          "ta": "அது இரண்டாம் உறுப்பு. அதே செயலை மீண்டும் ஒருமுறை செய்க."
         }
       },
       "entries": [
@@ -374,6 +414,11 @@
         "solution": {
           "en": "«26-30=-4»",
           "ta": "«26-30=-4»"
+        },
+        "trap": 4,
+        "feedback": {
+          "en": "The tank is losing water. Subtract the earlier reading from the later one.",
+          "ta": "நீரின் அளவு குறைகிறது. பிந்தைய அளவிலிருந்து முந்தைய அளவைக் கழிக்கவும்."
         }
       },
       "entries": [
@@ -462,6 +507,11 @@
         "solution": {
           "en": "«5\\cdot11=55»",
           "ta": "«5\\cdot11=55»"
+        },
+        "trap": 10,
+        "feedback": {
+          "en": "That is the last deposit. Include all earlier deposits.",
+          "ta": "அது கடைசி நாள் சேமிப்பு. முந்தைய நாட்களின் சேமிப்பையும் சேர்க்கவும்."
         }
       },
       "entries": [
@@ -547,6 +597,11 @@
         "solution": {
           "en": "«16-1=15»",
           "ta": "«16-1=15»"
+        },
+        "trap": 8,
+        "feedback": {
+          "en": "The final level contributes eight. Include the root and intermediate levels.",
+          "ta": "இறுதி நிலையில் எட்டு உள்ளன. வேரையும் இடைநிலைகளையும் சேர்க்கவும்."
         }
       },
       "entries": [
@@ -590,6 +645,11 @@
         "solution": {
           "en": "«S_\\infty=\\frac{10}{1-1/2}=20»",
           "ta": "«S_\\infty=\\frac{10}{1-1/2}=20»"
+        },
+        "trap": 15,
+        "feedback": {
+          "en": "Those are only the first two moves. Further positive steps remain.",
+          "ta": "அவை முதல் இரண்டு நகர்வுகள் மட்டுமே. மேலும் மிகைத் தொலைவுகள் உள்ளன."
         }
       },
       "entries": [
@@ -631,6 +691,11 @@
         "solution": {
           "en": "«S=5+25=30»",
           "ta": "«S=5+25=30»"
+        },
+        "trap": 100,
+        "feedback": {
+          "en": "Square each term before adding. Squaring the whole sum introduces cross terms.",
+          "ta": "ஒவ்வோர் உறுப்பையும் வர்க்கமாக்கிப் பின் கூட்டுக. மொத்தத்தை வர்க்கமாக்கினால் குறுக்குப் பெருக்கல்களும் வரும்."
         }
       },
       "entries": [

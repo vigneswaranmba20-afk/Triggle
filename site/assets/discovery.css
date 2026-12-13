@@ -226,4 +226,4 @@
 @media(prefers-reduced-motion:reduce){
  .home-active .discover-grade{transition:none!important;transform:none!important}
 }
-.discover-directory-list + .revision-entry{display:inline-flex;align-items:center;min-height:44px;color:#145d47;font-weight:650;margin-block:.5rem}
+.discover-directory-list + .revision-entry{display:inline-flex;align-items:center;min-height:44px;color:#166353;font-weight:650;margin-block:.5rem}

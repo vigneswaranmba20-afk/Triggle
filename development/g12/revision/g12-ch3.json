@@ -202,6 +202,11 @@
         "solution": {
           "en": "«1+2(3)=7»",
           "ta": "«1+2(3)=7»"
+        },
+        "trap": 4,
+        "feedback": {
+          "en": "Both roots shift. Include the change twice in their sum.",
+          "ta": "இரு மூலங்களும் மாறுகின்றன. அவற்றின் கூடுதலில் மாற்றத்தை இருமுறை சேர்க்கவும்."
         }
       },
       "entries": [
@@ -245,6 +250,11 @@
         "solution": {
           "en": "«9-2=7»",
           "ta": "«9-2=7»"
+        },
+        "trap": 9,
+        "feedback": {
+          "en": "Squaring the sum includes twice the product of the reciprocal pair.",
+          "ta": "கூடுதலை வர்க்கமாக்கினால் தலைகீழி இணையின் பெருக்கற்பலனும் இருமுறை வரும்."
         }
       },
       "entries": [
@@ -334,6 +344,11 @@
         "solution": {
           "en": "«V=1+1=2»",
           "ta": "«V=1+1=2»"
+        },
+        "trap": 4,
+        "feedback": {
+          "en": "The degree bounds all roots. Count sign changes to bound the positive ones.",
+          "ta": "படி எல்லா மூலங்களுக்குமான மேல் வரம்பு. மிகை மூலங்களுக்கு குறி மாற்றங்களை எண்ணுக."
         }
       },
       "entries": [

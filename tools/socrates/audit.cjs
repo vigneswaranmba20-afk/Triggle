@@ -1,5 +1,6 @@
 // Open checks from the chapter review. These identify review scope, not a
 // claim that every listed fact is absent or that this is a full syllabus.
+const pages=require('./section-pages.json');
 const checks={
  9:[
   'Check every named set class, properties including associativity, and Venn region conventions against sections 1.4–1.8.',
@@ -51,10 +52,12 @@ function audit(grade,chapter,topics){
    }).map(t=>t.id);
    // Keep supplemental references distinguishable from tags found on existing lessons.
    const extra=grade===12&&chapter===1?{
-     1:['lab-0','lab-7'],2:['lab-0','lab-1','lab-2','lab-9'],3:['lab-5','lab-6'],
+     1:['lab-0','lab-7'],2:['lab-0','lab-1','lab-2','lab-3','lab-4','lab-9'],3:['lab-5','lab-6'],
      4:['lab-1','lab-5','lab-7'],5:['lab-7','lab-8']
    }[i]:i===1&&!candidates.length?[topics[0].id]:[];
+   const page=pages['g'+grade+'-ch'+chapter];
    sections.push({id,candidates,editorialLinks:extra,
+     headingPdfPage:{en:page.en[i-1],ta:page.ta[i-1]},
      status:candidates.length?'source tag only':i===1?'introductory context mapped':'section linked by topic'});
  }
  return {sections,coverageGaps:[checks[grade][chapter-1],'Source headings do not certify every item. Complete bilingual verification remains open.']};

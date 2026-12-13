@@ -19,7 +19,7 @@ const rules={
 'g9-ch1':[
  tex`A=\{2,4,6\},\quad 4\in A,\;5\notin A`,
  tex`E=\{2,4,6,8\}=\{2k:k\in\{1,2,3,4\}\}`,
- [tex`n(\varnothing)=0,\quad n(\{0\})=1`,tex`A\subseteq B\iff(\forall x\in A,\ x\in B)`,tex`A\subsetneq B\iff A\subseteq B,\ A\ne B`,tex`n(\mathcal P(A))=2^{n(A)}`],
+ [tex`n(\varnothing)=0,\quad n(\{0\})=1`,tex`A\subseteq B\iff(\forall x\in A,\ x\in B)`,tex`A\subset B\iff A\subseteq B,\ A\ne B`,tex`n(\mathcal P(A))=2^{n(A)}`],
  [tex`A\cup B=\{x:x\in A\lor x\in B\}`,tex`A\cap B=\{x:x\in A\land x\in B\}`,tex`A'=U\setminus A,\quad A\setminus B=A\cap B'`],
  [tex`A\cup B=B\cup A,\quad A\cap B=B\cap A`,tex`A\cap(B\cup C)=(A\cap B)\cup(A\cap C)`,tex`A\cup(B\cap C)=(A\cup B)\cap(A\cup C)`,tex`A\cap A'=\varnothing,\quad A\cup A'=U,\quad (A')'=A`],
  [tex`(A\cup B)'=A'\cap B'`,tex`(A\cap B)'=A'\cup B'`],
@@ -68,14 +68,19 @@ function qualify(topic,key,index){
  if(key==='g10-ch6'&&[1,2,5,6].includes(index))topic.conditions=pair('Every ratio used must be defined. Never cancel a factor that can be zero without checking that case.','பயன்படுத்தும் எல்லா விகிதங்களும் வரையறுக்கப்பட்டிருக்க வேண்டும். பூச்சியமாகக்கூடிய காரணியை நீக்குமுன் அந்நிலையைத் தனியே சோதிக்கவும்.');
  if(key==='g10-ch7'&&index>0)topic.conditions=pair('Use consistent lengths, with R ≥ r for outer and inner radii. Surface area uses square units and volume uses cubic units.','அனைத்து நீளங்களுக்கும் ஒரே அலகு. வெளி ஆரம் R ≥ உள் ஆரம் r. புறப்பரப்பு சதுர அலகிலும் கனஅளவு கன அலகிலும் அமையும்.');
  if(key==='g10-ch8'&&[5,6].includes(index))topic.conditions=pair('Use positive step size c and at least one observation.','படி அளவு c மிகை எண்ணாக இருக்க வேண்டும். குறைந்தது ஒரு தரவு தேவை.');
+ if(key==='g10-ch6'&&[1,5].includes(index))topic.conditions=pair('Tangent and secant require nonzero cosine. Cotangent and cosecant require nonzero sine. In a right triangle use an acute angle.','tan, sec ஆகியவற்றுக்கு cos மதிப்பு பூச்சியமற்றதாகவும் cot, cosec ஆகியவற்றுக்கு sin மதிப்பு பூச்சியமற்றதாகவும் இருக்க வேண்டும். செங்கோண முக்கோணத்தில் குறுங்கோணத்தைப் பயன்படுத்துக.');
  if(id==='types'){
-   topic.intro=pair('A subset contains only members of the original set. Each member can be included or left out, giving two choices per member. The power set contains all subsets.','ஓர் உட்கணத்தின் உறுப்புகள் அனைத்தும் மூலக் கணத்தில் இருக்கும். ஒவ்வோர் உறுப்பையும் சேர்க்கலாம் அல்லது விடலாம். அனைத்துப் உட்கணங்களும் சேர்ந்ததே அடுக்குக் கணம்.');
+   topic.intro=pair('A subset contains only members of the original set. Each member can be included or left out, giving two choices per member. The power set contains all subsets.','ஓர் உட்கணத்தின் உறுப்புகள் அனைத்தும் மூலக் கணத்தில் இருக்கும். ஒவ்வோர் உறுப்பையும் சேர்க்கலாம் அல்லது விடலாம். அனைத்து உட்கணங்களும் சேர்ந்ததே அடுக்குக் கணம்.');
    topic.ideas=[
     {id:'empty',title:pair('Empty set','வெற்றுக் கணம்'),text:pair('No members. Its cardinality is zero, so it is finite.','உறுப்புகளே இல்லை. ஆதி எண் பூச்சியம். ஆகவே இது முடிவுறு கணம்.'),tex:tex`\varnothing=\{\},\quad n(\varnothing)=0`,explore:true},
     {id:'singleton',title:pair('Singleton','ஓருறுப்புக் கணம்'),text:pair('Exactly one distinct member. Even zero can be that member. This set is finite too.','ஒரே ஓர் உறுப்பு உண்டு. அது பூச்சியமாகவும் இருக்கலாம். இதுவும் முடிவுறு கணமே.'),tex:tex`\{0\}\ne\varnothing,\quad n(\{0\})=1`,explore:true},
-    {id:'finite',title:pair('Finite and infinite','முடிவுறு, முடிவிலாக் கணங்கள்'),text:pair('Counting a finite set ends. The positive integers continue without a last member. The dots mean the list continues.','முடிவுறு கணத்தில் உறுப்புகளை எண்ணி முடிக்கலாம். மிகை முழு எண்களுக்குக் கடைசி எண் இல்லை. புள்ளிகள் பட்டியல் தொடர்வதைக் காட்டுகின்றன.'),tex:tex`\{1,2,3,\ldots\}`},
+    {id:'finite',title:pair('Finite and infinite','முடிவுறு, முடிவுறாக் கணங்கள்'),text:pair('Counting a finite set ends. The positive integers continue without a last member. The dots mean the list continues.','முடிவுறு கணத்தில் உறுப்புகளை எண்ணி முடிக்கலாம். மிகை முழு எண்களுக்குக் கடைசி எண் இல்லை. புள்ளிகள் பட்டியல் தொடர்வதைக் காட்டுகின்றன.'),tex:tex`\{1,2,3,\ldots\}`},
     {id:'equal',title:pair('Equal and equivalent','சம கணங்களும் சமான கணங்களும்'),text:pair('Equal sets have exactly the same members. Equivalent finite sets have the same count, even if the members differ.','சம கணங்களில் உறுப்புகள் ஒரேவையாக இருக்கும். சமான முடிவுறு கணங்களின் ஆதி எண்கள் சமம். உறுப்புகள் வேறுபடலாம்.'),tex:tex`\{1,2\}\ne\{a,b\},\quad n(\{1,2\})=n(\{a,b\})`}
    ];
+   topic.ideas.push(
+    {id:'proper',title:pair('Proper subset','தகு உட்கணம்'),text:pair('Every member of A belongs to B, but B has at least one extra member. The empty set is a subset of every set.','A இன் ஒவ்வோர் உறுப்பும் B இல் உள்ளது. மேலும் B இல் குறைந்தது ஓர் கூடுதல் உறுப்பு உள்ளது. வெற்றுக் கணம் ஒவ்வொரு கணத்திற்கும் உட்கணமாகும்.'),tex:tex`\varnothing\subset\{0\},\qquad \{0\}\subseteq\{0\}`},
+    {id:'disjoint',title:pair('Disjoint sets','வெட்டாக் கணங்கள்'),text:pair('There is no common member. Even one shared member makes the sets overlap.','பொதுவான உறுப்பு ஏதுமில்லை. ஓர் உறுப்பாவது பொதுவாக இருந்தால் கணங்கள் வெட்டும்.'),tex:tex`A\cap B=\varnothing`}
+   );
  }
  if(id==='set')topic.intro=pair('A set is a collection with a clear rule that decides whether each object belongs.','ஒவ்வொரு பொருளும் உறுப்பா இல்லையா என்பதைத் தெளிவாக முடிவு செய்யக்கூடிய தொகுப்பே கணம்.');
  if(id==='g9-ch3-algebraic-identities')topic.rules.push(tex`(a\pm b)^2=a^2\pm2ab+b^2`,tex`a^2-b^2=(a-b)(a+b)`,tex`a^3\pm b^3=(a\pm b)(a^2\mp ab+b^2)`);

@@ -39,6 +39,11 @@
         "solution": {
           "en": "«0.75\\cdot1000=750»",
           "ta": "«0.75\\cdot1000=750»"
+        },
+        "trap": 75,
+        "feedback": {
+          "en": "One cubic metre holds a thousand litres. Use the volume conversion.",
+          "ta": "ஒரு கன மீட்டர் ஆயிரம் லிட்டர் கொள்ளும். கன அளவு மாற்றத்தைப் பயன்படுத்துக."
         }
       },
       "rulesTa": [
@@ -84,6 +89,11 @@
         "solution": {
           "en": "«A=2\\pi(3)(5)=30\\pi»",
           "ta": "«A=2\\pi(3)(5)=30\\pi»"
+        },
+        "trap": 15,
+        "feedback": {
+          "en": "Unroll the label. Its length equals the circumference of the base.",
+          "ta": "ஒட்டுத்தாளைப் பிரித்து விரிக்கவும். அதன் நீளம் அடிவட்டத்தின் சுற்றளவு."
         }
       },
       "rulesTa": [
@@ -129,6 +139,11 @@
         "solution": {
           "en": "«l=\\sqrt{64+225}=17»",
           "ta": "«l=\\sqrt{64+225}=17»"
+        },
+        "trap": 23,
+        "feedback": {
+          "en": "The slant is the hypotenuse. Combine squares of the radius and height.",
+          "ta": "சாயுயரம் கர்ணம். ஆரம், உயரம் ஆகியவற்றின் வர்க்கங்களைக் கூட்டுக."
         }
       },
       "rulesTa": [
@@ -174,6 +189,11 @@
         "solution": {
           "en": "«A=3\\pi\\cdot9=27\\pi»",
           "ta": "«A=3\\pi\\cdot9=27\\pi»"
+        },
+        "trap": 18,
+        "feedback": {
+          "en": "That covers the curved surface. Include the circular base.",
+          "ta": "அது வளைபரப்பை மட்டும் குறிக்கும். அடிவட்டத்தின் பரப்பையும் சேர்க்கவும்."
         }
       },
       "rulesTa": [
@@ -219,6 +239,11 @@
         "solution": {
           "en": "«l=\\sqrt{16+9}=5»",
           "ta": "«l=\\sqrt{16+9}=5»"
+        },
+        "trap": 7,
+        "feedback": {
+          "en": "The horizontal leg is the difference of radii. Combine it with the height using Pythagoras.",
+          "ta": "கிடைமட்டப் பக்கம் ஆரங்களின் வித்தியாசம். அதையும் உயரத்தையும் கொண்டு பிதாகரஸ் தேற்றத்தைப் பயன்படுத்துக."
         }
       },
       "rulesTa": [
@@ -318,6 +343,11 @@
         "solution": {
           "en": "«\\frac{(2r)^3}{r^3}=8»",
           "ta": "«\\frac{(2r)^3}{r^3}=8»"
+        },
+        "trap": 4,
+        "feedback": {
+          "en": "The square factor describes area. Volume scales with three dimensions.",
+          "ta": "வர்க்கக் காரணி பரப்புக்குரியது. கன அளவு மூன்று பரிமாணங்களில் மாறும்."
         }
       },
       "rulesTa": [
@@ -363,6 +393,11 @@
         "solution": {
           "en": "«12-2=10»",
           "ta": "«12-2=10»"
+        },
+        "trap": 12,
+        "feedback": {
+          "en": "Two faces become hidden where the cubes touch.",
+          "ta": "கனசதுரங்கள் தொடும் இடத்தில் இரு முகங்கள் மறைகின்றன."
         }
       },
       "rulesTa": [

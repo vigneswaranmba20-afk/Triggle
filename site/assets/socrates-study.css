@@ -37,5 +37,11 @@
   .study-tools[data-topic="g9-ch3-what-is-polynomial"] .study-tabs{margin:0;padding:0}
   .sp2-panel:has(.study-tools[data-topic="g9-ch3-what-is-polynomial"]) .g9a-rule{margin-bottom:4px}
   .sp2-panel:has(.study-tools[data-topic="g9-ch3-what-is-polynomial"]) .g9a-stage{margin-top:4px;padding-block:4px}
-  .sp2-panel:has(.study-tools[data-topic="g9-ch3-what-is-polynomial"]) .g9a-powers{margin-block:4px}
+  .sp2-panel:has(.study-tools[data-topic="g9-ch3-what-is-polynomial"]){
+    & .g9a-powers{margin-block:2px;gap:3px}
+    & .g9a-chip{padding-block:3px}
+    & .g9a-expression .triggle-tex-display{margin:0;padding-block:2px}
+    & .g9a-expression .katex-display{margin:0}
+    & .g9a-option{min-height:44px}
+  }
 }

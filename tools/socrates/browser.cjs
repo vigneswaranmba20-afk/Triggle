@@ -94,7 +94,8 @@ async function concept(p,r){
         assert.equal(await box.locator('[role=status]').count(),0);
       }
       for(const toggle of steps){
-        const body=p.locator('#'+await toggle.getAttribute('aria-controls'));
+        const body=p.locator('[id="'+await toggle.getAttribute('aria-controls')+'"]');
+        assert.equal(await body.count(),1);
         assert(await body.isHidden());
         await toggle.press('Enter');
         assert.equal(await toggle.getAttribute('aria-expanded'),'true');
@@ -103,7 +104,8 @@ async function concept(p,r){
       await check(p,lang+' hints');
       if(r.transfer==='authored'){
         const a=require('./applications.cjs')[r.id];
-        for(const value of [a.trap??(a.answer+1),a.answer]){
+        assert(Number.isFinite(a.trap));
+        for(const value of [a.trap,a.answer]){
           await box.locator('input').fill(String(value));
           await box.locator('form button').first().click();
           if(value===a.trap)assert((await box.locator('[aria-live="polite"][aria-atomic="true"]').textContent()).includes(a.feedback[lang].split('«')[0]));

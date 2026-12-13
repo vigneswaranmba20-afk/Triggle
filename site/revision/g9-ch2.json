@@ -134,6 +134,11 @@
         "solution": {
           "en": "«n=\\frac{0.007}{0.001}=7»",
           "ta": "«n=\\frac{0.007}{0.001}=7»"
+        },
+        "trap": 0.007,
+        "feedback": {
+          "en": "That is the gap. How many thousandths fill it?",
+          "ta": "அது இடைவெளி. அதில் எத்தனை ஆயிரத்தில் ஒரு பங்குகள் உள்ளன?"
         }
       },
       "entries": [
@@ -189,6 +194,11 @@
         "solution": {
           "en": "«s=\\sqrt[3]{64}=4»",
           "ta": "«s=\\sqrt[3]{64}=4»"
+        },
+        "trap": 8,
+        "feedback": {
+          "en": "An edge is used three times in the volume product.",
+          "ta": "கன அளவுக்கான பெருக்கலில் விளிம்பு நீளம் மூன்று முறை வரும்."
         }
       },
       "entries": [
@@ -229,6 +239,11 @@
         "solution": {
           "en": "«2\\sqrt2+3\\sqrt2=5\\sqrt2»",
           "ta": "«2\\sqrt2+3\\sqrt2=5\\sqrt2»"
+        },
+        "trap": 26,
+        "feedback": {
+          "en": "The roots are separate. Extract each square factor before adding.",
+          "ta": "இரு மூலங்களும் தனித்தனியே உள்ளன. கூட்டும் முன் ஒவ்வொன்றிலும் வர்க்கக் காரணியைப் பிரிக்கவும்."
         }
       },
       "entries": [
@@ -359,6 +374,11 @@
         "solution": {
           "en": "«\\sqrt{(-6)^2}=|-6|=6»",
           "ta": "«\\sqrt{(-6)^2}=|-6|=6»"
+        },
+        "trap": -6,
+        "feedback": {
+          "en": "The sign gives direction. A distance cannot be negative.",
+          "ta": "குறி திசையைக் காட்டுகிறது. தொலைவு எதிர் எண்ணாக இருக்க முடியாது."
         }
       },
       "entries": [

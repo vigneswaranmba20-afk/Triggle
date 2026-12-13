@@ -39,6 +39,11 @@
         "solution": {
           "en": "«\\bar x=\\frac{2(5)+11}{3}=7»",
           "ta": "«\\bar x=\\frac{2(5)+11}{3}=7»"
+        },
+        "trap": 8,
+        "feedback": {
+          "en": "That weights the two distinct marks equally. Count each pupil separately.",
+          "ta": "அது இரு வெவ்வேறு மதிப்பெண்களுக்கும் சம எடை தருகிறது. ஒவ்வொரு மாணவரையும் தனியே எண்ணுக."
         }
       },
       "entries": [
@@ -81,6 +86,11 @@
         "solution": {
           "en": "«R=12-(-3)=15»",
           "ta": "«R=12-(-3)=15»"
+        },
+        "trap": 9,
+        "feedback": {
+          "en": "Subtracting a negative temperature increases the gap.",
+          "ta": "எதிர் வெப்பநிலையைக் கழிக்கும்போது இடைவெளி அதிகரிக்கும்."
         }
       },
       "entries": [
@@ -120,6 +130,11 @@
         "solution": {
           "en": "«d=3-5=-2»",
           "ta": "«d=3-5=-2»"
+        },
+        "trap": 2,
+        "feedback": {
+          "en": "The missing deviation must cancel the sum of the known deviations.",
+          "ta": "தெரிந்த விலக்கங்களின் கூடுதலுடன் விடுபட்ட விலக்கத்தைச் சேர்த்தால் பூச்சியம் கிடைக்க வேண்டும்."
         }
       },
       "entries": [
@@ -206,6 +221,11 @@
         "solution": {
           "en": "«2\\cdot3=6»",
           "ta": "«2\\cdot3=6»"
+        },
+        "trap": 11,
+        "feedback": {
+          "en": "Adding the same amount shifts the mean along with the readings. The spread stays unchanged under that shift.",
+          "ta": "எல்லா மதிப்புகளிலும் ஒரே எண்ணைக் கூட்டினால் சராசரியும் அதே அளவு நகரும். அந்த நகர்வால் பரவல் மாறாது."
         }
       },
       "entries": [
@@ -248,6 +268,11 @@
         "solution": {
           "en": "«\\sigma=\\sqrt{36/4}=3»",
           "ta": "«\\sigma=\\sqrt{36/4}=3»"
+        },
+        "trap": 9,
+        "feedback": {
+          "en": "That is the variance. Standard deviation has the original units.",
+          "ta": "அது விலக்க வர்க்கச் சராசரி. திட்ட விலக்கம் மூலத் தரவின் அலகில் அமையும்."
         }
       },
       "entries": [
@@ -290,6 +315,11 @@
         "solution": {
           "en": "«\\sigma=\\sqrt{\\frac{5(4)+5(4)}{10}}=2»",
           "ta": "«\\sigma=\\sqrt{\\frac{5(4)+5(4)}{10}}=2»"
+        },
+        "trap": 4,
+        "feedback": {
+          "en": "That is the gap between the two marks. Measure deviations from their common centre.",
+          "ta": "அது இரு மதிப்புகளின் இடைவெளி. அவற்றின் பொதுவான மையத்திலிருந்து விலக்கங்களைக் காண்க."
         }
       },
       "entries": [
@@ -332,6 +362,11 @@
         "solution": {
           "en": "«\\frac8{40}\\cdot100=20»",
           "ta": "«\\frac8{40}\\cdot100=20»"
+        },
+        "trap": 0.2,
+        "feedback": {
+          "en": "That is a ratio. Express it as a percentage.",
+          "ta": "அது விகிதம். அதைச் சதவீதமாக மாற்றுக."
         }
       },
       "entries": [
@@ -371,6 +406,11 @@
         "solution": {
           "en": "«n(\\{1,3,5\\})=3»",
           "ta": "«n(\\{1,3,5\\})=3»"
+        },
+        "trap": 6,
+        "feedback": {
+          "en": "That counts every face. Keep only faces with odd numbers.",
+          "ta": "அது எல்லா முகங்களின் எண்ணிக்கை. ஒற்றை எண் உள்ள முகங்களை மட்டும் எண்ணுக."
         }
       },
       "entries": [
@@ -410,6 +450,11 @@
         "solution": {
           "en": "«3\\cdot2=6»",
           "ta": "«3\\cdot2=6»"
+        },
+        "trap": 9,
+        "feedback": {
+          "en": "After choosing a captain there are fewer choices for deputy.",
+          "ta": "தலைவரைத் தேர்ந்தெடுத்த பிறகு துணைத் தலைவருக்கான வாய்ப்புகள் குறையும்."
         }
       },
       "entries": [
@@ -453,6 +498,11 @@
         "solution": {
           "en": "«n(\\varnothing)=0»",
           "ta": "«n(\\varnothing)=0»"
+        },
+        "trap": 6,
+        "feedback": {
+          "en": "Every face satisfies one of the two conditions. The question requires both at once.",
+          "ta": "ஒவ்வொரு முகமும் இரண்டில் ஒரு நிபந்தனையை நிறைவு செய்கிறது. கேள்வியில் ஒரே நேரத்தில் இரண்டும் தேவை."
         }
       },
       "entries": [
@@ -493,6 +543,11 @@
         "solution": {
           "en": "«100(1-\\frac15)=80»",
           "ta": "«100(1-\\frac15)=80»"
+        },
+        "trap": 20,
+        "feedback": {
+          "en": "That is the chance of the book. Find the complementary event.",
+          "ta": "அது புத்தகம் கிடைப்பதற்கான வாய்ப்பு. நிரப்பு நிகழ்ச்சியைக் கவனிக்கவும்."
         }
       },
       "entries": [
@@ -532,6 +587,11 @@
         "solution": {
           "en": "«40-15=25»",
           "ta": "«40-15=25»"
+        },
+        "trap": 55,
+        "feedback": {
+          "en": "The chess group already includes those who play both games. Remove the overlap.",
+          "ta": "இரண்டு விளையாட்டுகளையும் விளையாடுவோர் சதுரங்கக் குழுவில் ஏற்கெனவே உள்ளனர். பொதுப் பகுதியை நீக்குக."
         }
       },
       "entries": [
@@ -619,6 +679,11 @@
         "solution": {
           "en": "«60-15+1=46»",
           "ta": "«60-15+1=46»"
+        },
+        "trap": 45,
+        "feedback": {
+          "en": "The member in all three clubs was added three times and subtracted three times. Count that member once.",
+          "ta": "மூன்று மன்றங்களிலும் உள்ளவர் மூன்று முறை கூட்டப்பட்டு மூன்று முறை கழிக்கப்பட்டார். அவரை ஒருமுறை எண்ணுக."
         }
       },
       "entries": [

@@ -37,6 +37,11 @@
         "solution": {
           "en": "«n(\\{(p_1,c_1),(p_2,c_2)\\})=2»",
           "ta": "«n(\\{(p_1,c_1),(p_2,c_2)\\})=2»"
+        },
+        "trap": 4,
+        "feedback": {
+          "en": "Count actual memberships. Each friend supplies one pair.",
+          "ta": "உண்மையில் சேர்ந்த விவரங்களை எண்ணுக. ஒவ்வொரு நண்பருக்கும் ஓர் இணை உண்டு."
         }
       },
       "entries": [
@@ -76,6 +81,11 @@
         "solution": {
           "en": "«x=7-2=5»",
           "ta": "«x=7-2=5»"
+        },
+        "trap": 7,
+        "feedback": {
+          "en": "The first coordinate includes an extra two. Undo that addition.",
+          "ta": "முதல் ஆயத்தில் இரண்டு கூட்டப்பட்டுள்ளது. அதைக் கழிக்கவும்."
         }
       },
       "entries": [
@@ -168,6 +178,11 @@
         "solution": {
           "en": "«n(\\{1,4\\})=2»",
           "ta": "«n(\\{1,4\\})=2»"
+        },
+        "trap": 3,
+        "feedback": {
+          "en": "The first coordinate 1 occurs twice. List each input once.",
+          "ta": "முதல் ஆயம் 1 இருமுறை வருகிறது. ஒவ்வோர் உள்ளீட்டையும் ஒருமுறை எழுதுக."
         }
       },
       "entries": [
@@ -207,6 +222,11 @@
         "solution": {
           "en": "«2\\cdot2=4»",
           "ta": "«2\\cdot2=4»"
+        },
+        "trap": 2,
+        "feedback": {
+          "en": "Each input has two choices. Pair every first choice with each second choice.",
+          "ta": "ஒவ்வோர் உள்ளீட்டிற்கும் இரண்டு வாய்ப்புகள். முதல் தேர்வு ஒவ்வொன்றுடனும் இரண்டாம் தேர்வுகளை இணைக்கவும்."
         }
       },
       "entries": [
@@ -246,6 +266,11 @@
         "solution": {
           "en": "«(3,f(3))=(3,9)\\implies f(3)=9»",
           "ta": "«(3,f(3))=(3,9)\\implies f(3)=9»"
+        },
+        "trap": 3,
+        "feedback": {
+          "en": "Three is the input. Read the second coordinate for the output.",
+          "ta": "மூன்று உள்ளீடு. வெளியீட்டிற்கு இரண்டாம் ஆயத்தைப் பார்க்கவும்."
         }
       },
       "entries": [
@@ -303,6 +328,11 @@
         "solution": {
           "en": "«n(f(A))=n(A)=3»",
           "ta": "«n(f(A))=n(A)=3»"
+        },
+        "trap": 2,
+        "feedback": {
+          "en": "With only two outputs, two of the three inputs must share an image.",
+          "ta": "இரண்டு வெளியீடுகள் மட்டுமே எனில் மூன்று உள்ளீடுகளில் இரண்டிற்கு ஒரே பிம்பம் கிடைக்கும்."
         }
       },
       "entries": [
@@ -342,6 +372,11 @@
         "solution": {
           "en": "«I(-6)=-6»",
           "ta": "«I(-6)=-6»"
+        },
+        "trap": 5,
+        "feedback": {
+          "en": "The identity keeps the value it receives. First evaluate the inner function.",
+          "ta": "சமனிச் சார்பு பெற்ற மதிப்பை மாற்றாது. முதலில் உள்ளிருக்கும் சார்பின் மதிப்பைக் காண்க."
         }
       },
       "entries": [
@@ -425,6 +460,11 @@
         "solution": {
           "en": "«x=\\pm2\\implies n=2»",
           "ta": "«x=\\pm2\\implies n=2»"
+        },
+        "trap": 1,
+        "feedback": {
+          "en": "Opposite nonzero inputs have the same square. Check both branches.",
+          "ta": "குறி மட்டும் மாறிய இரு பூச்சியமற்ற எண்களின் வர்க்கம் சமம். இரு கிளைகளையும் பார்க்கவும்."
         }
       },
       "entries": [

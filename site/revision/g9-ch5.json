@@ -37,6 +37,11 @@
         "solution": {
           "en": "«0+7-2=5»",
           "ta": "«0+7-2=5»"
+        },
+        "trap": 9,
+        "feedback": {
+          "en": "That counts all steps. West reverses part of the eastward movement.",
+          "ta": "அது மொத்த அடிகள். மேற்கு நோக்கிய நகர்வு கிழக்கு நோக்கிய நகர்வின் ஒரு பகுதியைக் குறைக்கும்."
         }
       },
       "entries": [
@@ -76,6 +81,11 @@
         "solution": {
           "en": "«(-,-)\\longrightarrow\\mathrm{III}=3»",
           "ta": "«(-,-)\\longrightarrow\\mathrm{III}=3»"
+        },
+        "trap": 2,
+        "feedback": {
+          "en": "West gives negative x. South also makes y negative.",
+          "ta": "மேற்கில் x எதிர் எண். தெற்கில் y உம் எதிர் எண்."
         }
       },
       "entries": [
@@ -163,6 +173,11 @@
         "solution": {
           "en": "«x=8+2=10»",
           "ta": "«x=8+2=10»"
+        },
+        "trap": 6,
+        "feedback": {
+          "en": "That is half the length. Start at the midpoint and travel that far again.",
+          "ta": "அது நீளத்தின் பாதி. நடுப்புள்ளியிலிருந்து அதே தொலைவு மீண்டும் செல்க."
         }
       },
       "entries": [
@@ -248,6 +263,11 @@
         "solution": {
           "en": "«x=15\\cdot\\frac25=6»",
           "ta": "«x=15\\cdot\\frac25=6»"
+        },
+        "trap": 9,
+        "feedback": {
+          "en": "That is the longer part. Start at zero and travel the first two parts.",
+          "ta": "அது நீளமான பகுதி. பூச்சியத்திலிருந்து முதல் இரண்டு பங்குகள் செல்க."
         }
       },
       "entries": [
@@ -290,6 +310,11 @@
         "solution": {
           "en": "«x_G=\\frac{-2+5+9}3=4»",
           "ta": "«x_G=\\frac{-2+5+9}3=4»"
+        },
+        "trap": 12,
+        "feedback": {
+          "en": "That is the sum. The centroid uses the average of three coordinates.",
+          "ta": "அது கூடுதல். நடுக்கோட்டு மையத்திற்கு மூன்று ஆயங்களின் சராசரியைப் பயன்படுத்துக."
         }
       },
       "entries": [

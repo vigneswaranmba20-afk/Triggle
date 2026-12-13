@@ -4,9 +4,12 @@ const round=n=>Math.abs(n)<1e-9?0:+n.toFixed(3);
 const pair=(x,y)=>'('+round(x)+','+round(y)+')';
 const square=x=>x*x;
 export function polar(x,y){
-  return {r:Math.hypot(x,y),arg:x===0&&y===0?null:Math.atan2(y,x)};
+  // The principal interval excludes −π, even when the imaginary part is −0.
+  const angle=Math.atan2(y,x);
+  return {r:Math.hypot(x,y),arg:x===0&&y===0?null:angle===-Math.PI?Math.PI:angle};
 }
 export function roots(x,y,n){
+  if(!Number.isSafeInteger(n)||n<1)throw new RangeError('Expected a positive integer root index');
   const {r,arg}=polar(x,y);
   if(!r)return [[0,0]];
   return Array.from({length:n},(_,i)=>{

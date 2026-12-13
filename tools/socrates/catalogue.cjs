@@ -124,9 +124,24 @@ for(const [key,{grade,chapter,topics}] of catalogue){
     ...x.entries.map((id,i)=>({id,topic:x.id,type:x.type,record:x.rules.length?'rules/'+i:'intro'})),
     ...(x.ideas||[]).map((v,i)=>({id:x.id+'-'+v.id,topic:x.id,type:v.type,record:'ideas/'+i}))
   ]);
-  audit.push({key,grade,chapter,books:provenance(grade,chapter),topics:topics.length,entries,
+  const books=provenance(grade,chapter);
+  for(const entry of entries)Object.assign(entry,require('./comparisons.cjs')(entry.id,books));
+  audit.push({key,grade,chapter,books,topics:topics.length,entries,
     status:'chapter opening checked, exhaustive item reconciliation pending',
     verifiedEntries:0,...require('./audit.cjs')(grade,chapter,topics)});
+}
+for(const row of audit){
+  const mapped=new Set(row.sections.flatMap(s=>[...s.candidates,...s.editorialLinks]));
+  for(const e of row.entries)assert(mapped.has(e.topic),e.id+' lacks a section candidate');
+  for(const lang of ['en','ta']){
+    const b=row.books[lang];
+    let last=b.pdfStart;
+    for(const s of row.sections){
+      const pdf=s.headingPdfPage[lang];
+      assert(Number.isInteger(pdf)&&pdf>=last,row.key+' '+s.id+' '+lang);
+      last=pdf;
+    }
+  }
 }
 const ids=audit.flatMap(x=>x.entries.map(y=>y.id));
 assert.equal(new Set(ids).size,ids.length);

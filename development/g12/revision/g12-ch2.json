@@ -63,6 +63,11 @@
         "solution": {
           "en": "«x=-2\\pm i\\implies n=2»",
           "ta": "«x=-2\\pm i\\implies n=2»"
+        },
+        "trap": 0,
+        "feedback": {
+          "en": "A negative discriminant rules out real roots. The question asks for non-real roots.",
+          "ta": "எதிர் மதிப்புள்ள பிரித்தறிகாட்டி மெய் மூலங்களை விலக்குகிறது. கேட்பது மெய்யற்ற மூலங்கள்."
         }
       },
       "entries": [
@@ -207,6 +212,11 @@
         "solution": {
           "en": "«\\sqrt{3^2+4^2}-1=4»",
           "ta": "«\\sqrt{3^2+4^2}-1=4»"
+        },
+        "trap": 5,
+        "feedback": {
+          "en": "That is the squared modulus. The requested expression still has a subtraction.",
+          "ta": "அது மட்டின் வர்க்கம். கேட்கப்பட்ட கோவையில் மேலும் கழிக்க வேண்டும்."
         }
       },
       "entries": [
@@ -259,8 +269,8 @@
         "-\\pi<\\operatorname{Arg}z\\le\\pi"
       ],
       "conditions": {
-        "en": "At zero the modulus is zero and the argument is undefined.",
-        "ta": "பூச்சியத்தில் மட்டு மதிப்பு பூச்சியம். வீச்சு வரையறுக்கப்படவில்லை."
+        "en": "At zero the modulus is zero and the argument is undefined. On the negative real axis choose π, excluding −π.",
+        "ta": "பூச்சியத்தில் மட்டு மதிப்பு பூச்சியம். வீச்சு வரையறுக்கப்படவில்லை. எதிர் மெய் அச்சில் முதன்மை வீச்சு π. இங்கு −π ஐத் தேர்ந்தெடுக்கக் கூடாது."
       },
       "verification": "review-pending",
       "applicable": true,
@@ -346,11 +356,26 @@
         "k=0,1,\\ldots,n-1"
       ],
       "conditions": {
-        "en": "For nth roots, n is a positive integer. A nonzero number has n distinct roots. Zero has one distinct root.",
-        "ta": "n ஆம் மூலங்களுக்கு n மிகை முழு எண். பூச்சியமற்ற எண்ணுக்கு n வெவ்வேறு மூலங்கள் உண்டு. பூச்சியத்திற்கு ஒரே தனித்த மூலம்."
+        "en": "For a nonzero base the power rule holds for any integer n. For nth roots, n is a positive integer. A nonzero number has n distinct roots. Zero has one distinct root.",
+        "ta": "பூச்சியமற்ற அடிமானத்திற்கு n எந்த முழு எண்ணாக இருந்தாலும் அடுக்கு விதி பொருந்தும். n ஆம் மூலங்களுக்கு n மிகை முழு எண். பூச்சியமற்ற எண்ணுக்கு n வெவ்வேறு மூலங்கள் உண்டு. பூச்சியத்திற்கு ஒரே தனித்த மூலம்."
       },
       "verification": "review-pending",
       "applicable": true,
+      "ideas": [
+        {
+          "id": "unity",
+          "type": "formula",
+          "title": {
+            "en": "Roots of unity",
+            "ta": "ஒன்றின் படிமூலங்கள்"
+          },
+          "tex": "\\begin{aligned}w_k&=\\operatorname{cis}(2k\\pi/n)\\\\ w_k^n&=1,\\quad k=0,\\ldots,n-1\\end{aligned}",
+          "text": {
+            "en": "For a positive integer n these n points divide the unit circle equally. The first is 1. Taking k = n returns to 1.",
+            "ta": "மிகை முழு எண் n எனில் இந்த n புள்ளிகள் அலகு வட்டத்தைச் சமமாகப் பிரிக்கின்றன. முதல் புள்ளி 1. மீண்டும் k = n என வைத்தால் 1 கிடைக்கும்."
+          }
+        }
+      ],
       "entries": [
         "complex-lab-8-r1",
         "complex-lab-8-r2",

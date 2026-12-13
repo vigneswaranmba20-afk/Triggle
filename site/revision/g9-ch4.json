@@ -52,6 +52,11 @@
         "solution": {
           "en": "«\\theta=\\frac{360^\\circ}{4}=90^\\circ»",
           "ta": "«\\theta=\\frac{360^\\circ}{4}=90^\\circ»"
+        },
+        "trap": 180,
+        "feedback": {
+          "en": "A straight angle is half a turn. Take half of that turn.",
+          "ta": "நேர்கோணம் அரைச் சுற்று. அதில் பாதியை எடுத்துக்கொள்க."
         }
       },
       "entries": [
@@ -95,6 +100,11 @@
         "solution": {
           "en": "«\\theta=50^\\circ+65^\\circ=115^\\circ»",
           "ta": "«\\theta=50^\\circ+65^\\circ=115^\\circ»"
+        },
+        "trap": 65,
+        "feedback": {
+          "en": "That is the third interior angle. Its adjacent exterior angle completes a straight angle.",
+          "ta": "அது மூன்றாவது உட்கோணம். அதன் அடுத்துள்ள வெளிக்கோணத்துடன் சேர்த்தால் நேர்கோணம் கிடைக்கும்."
         }
       },
       "entries": [
@@ -138,6 +148,11 @@
         "solution": {
           "en": "«AO=14\\div2=7»",
           "ta": "«AO=14\\div2=7»"
+        },
+        "trap": 14,
+        "feedback": {
+          "en": "The given length spans both halves. The diagonals bisect one another.",
+          "ta": "கொடுத்த நீளம் இரு பாதிகளையும் உள்ளடக்கியது. மூலைவிட்டங்கள் ஒன்றையொன்று சமமாகப் பிரிக்கும்."
         }
       },
       "entries": [
@@ -177,6 +192,11 @@
         "solution": {
           "en": "«2\\cdot9=18»",
           "ta": "«2\\cdot9=18»"
+        },
+        "trap": 9,
+        "feedback": {
+          "en": "The longest chord extends on both sides of the centre.",
+          "ta": "மிக நீளமான நாண் மையத்தின் இருபுறமும் நீள்கிறது."
         }
       },
       "entries": [
@@ -327,6 +347,11 @@
         "solution": {
           "en": "«GM=8\\div2=4»",
           "ta": "«GM=8\\div2=4»"
+        },
+        "trap": 16,
+        "feedback": {
+          "en": "The vertex is on the longer side of the split.",
+          "ta": "பிரிக்கப்பட்ட பகுதிகளில் நீளமான பகுதியின் முனையில் உச்சி உள்ளது."
         }
       },
       "entries": [
