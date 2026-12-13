@@ -4623,118 +4623,118 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-example-1.7,ta,example,1,18,3,"givens, intermediate work and conclusion",1,repaired,Intermediate matrix derivation,work-inline
 12,1,g12-ch1-example-1.8,ta,example,1,18,3,"order, signs and products",1,repaired,Intermediate matrix derivation,work-inline
 12,1,g12-ch1-example-1.9,ta,example,1,19,2,"order, signs and products",1,repaired,Expand both products in the correct order. The individual determinants are 3 and 2 and the product determinant is 6.,work-numbers|work-inline
-12,2,g12-ch2-ex2.1-q1,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.1-q2,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.1-q3,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.1-q4,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.1-q5,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.1-q6,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-ex2.2-q1-i,en,exercise,1,66,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.2-q1-ii,en,exercise,1,66,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-ex2.2-q1-iii,en,exercise,1,66,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.2-q1-iv,en,exercise,1,66,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.2-q1-v,en,exercise,1,66,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.2-q1-vi,en,exercise,1,66,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.2-q2-i,en,exercise,1,66,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.2-q2-ii,en,exercise,1,66,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.2-q3,en,exercise,1,66,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.3-q1-i,en,exercise,1,68,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.3-q1-ii,en,exercise,1,68,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.3-q2-i,en,exercise,1,68,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.3-q2-ii,en,exercise,1,68,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.3-q3,en,exercise,1,68,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.4-q1-i,en,exercise,1,73,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.4-q1-ii,en,exercise,1,73,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.4-q1-iii,en,exercise,1,73,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.4-q2-i,en,exercise,1,73,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.4-q2-ii,en,exercise,1,73,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.4-q2-iii,en,exercise,1,73,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-ex2.4-q3,en,exercise,1,73,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.4-q4,en,exercise,1,73,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.4-q5-i,en,exercise,1,73,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-ex2.4-q5-ii,en,exercise,1,73,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-ex2.4-q6-i,en,exercise,1,73,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.4-q6-ii,en,exercise,1,73,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.4-q7-i,en,exercise,1,73,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.4-q7-ii,en,exercise,1,73,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q1-i,en,exercise,1,80,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q1-ii,en,exercise,1,80,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q1-iii,en,exercise,1,80,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q1-iv,en,exercise,1,80,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q10-i,en,exercise,1,80,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q10-ii,en,exercise,1,80,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.5-q10-iii,en,exercise,1,80,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q2,en,exercise,1,80,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.5-q3,en,exercise,1,80,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.5-q4,en,exercise,1,80,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-12,2,g12-ch2-ex2.5-q5,en,exercise,1,80,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q6,en,exercise,1,80,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.5-q7,en,exercise,1,80,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.5-q8,en,exercise,1,80,3,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q9,en,exercise,1,80,4,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.6-q1,en,exercise,1,83,3,coordinates and scale,1,blocked,Reasoning and translation review open,prompt-inline|work-numbers|work-inline
-12,2,g12-ch2-ex2.6-q2,en,exercise,1,83,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.6-q3-i,en,exercise,1,83,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.6-q3-ii,en,exercise,1,83,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.6-q3-iii,en,exercise,1,83,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.6-q3-iv,en,exercise,1,83,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-12,2,g12-ch2-ex2.6-q4-i,en,exercise,1,83,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.6-q4-ii,en,exercise,1,83,2,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.6-q4-iii,en,exercise,1,83,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.6-q5-i,en,exercise,1,83,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.6-q5-ii,en,exercise,1,83,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.7-q1-i,en,exercise,1,91,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.7-q1-ii,en,exercise,1,91,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.7-q1-iii,en,exercise,1,91,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.7-q1-iv,en,exercise,1,91,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.7-q2-i,en,exercise,1,91,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.7-q2-ii,en,exercise,1,91,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.7-q3-i,en,exercise,1,91,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-unpaired|final-numbers|final-inline
+12,2,g12-ch2-ex2.1-q1,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,repaired,Remainders 3 and 2 give −i−1 by the fourth-power cycle.,
+12,2,g12-ch2-ex2.1-q2,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,repaired,Negative exponent −1869 equals 4(−468)+3. Subtracting −i gives 1+i.,work-numbers|work-inline
+12,2,g12-ch2-ex2.1-q3,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,compliant,Three groups of four each have zero sum.,work-numbers|work-inline
+12,2,g12-ch2-ex2.1-q4,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,repaired,The exponent 59 leaves remainder 3. Multiplying −i by i verifies its reciprocal.,work-numbers|work-inline
+12,2,g12-ch2-ex2.1-q5,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,compliant,"The sum 2000×2001/2 is four times 500250, so the product is one.",work-numbers|work-inline
+12,2,g12-ch2-ex2.1-q6,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,repaired,"Factoring four consecutive powers cancels each block, leaving terms 59 and 60.",work-inline
+12,2,g12-ch2-ex2.2-q1-i,en,exercise,1,66,2,"givens, intermediate work and conclusion",1,compliant,"Add corresponding parts, 5−1 and −2+3.",
+12,2,g12-ch2-ex2.2-q1-ii,en,exercise,1,66,2,"givens, intermediate work and conclusion",1,compliant,Compute iw=−3−i before distributing the subtraction.,work-inline
+12,2,g12-ch2-ex2.2-q1-iii,en,exercise,1,66,2,"givens, intermediate work and conclusion",1,compliant,Double and triple both components before adding to get 7+5i.,
+12,2,g12-ch2-ex2.2-q1-iv,en,exercise,1,66,2,"givens, intermediate work and conclusion",1,compliant,Distribute four products. The term −6i² contributes +6.,work-numbers|work-inline
+12,2,g12-ch2-ex2.2-q1-v,en,exercise,1,66,2,"givens, intermediate work and conclusion",1,compliant,Recognize a perfect square and substitute 4+i.,
+12,2,g12-ch2-ex2.2-q1-vi,en,exercise,1,66,2,"givens, intermediate work and conclusion",1,compliant,Squaring the actual sum includes the cross term 8i.,work-numbers|work-inline
+12,2,g12-ch2-ex2.2-q2-i,en,exercise,1,66,2,"givens, intermediate work and conclusion",1,compliant,"Horizontal and vertical coordinates of iz are −3 and 2. Their sum with (2,3) is (−1,5).",
+12,2,g12-ch2-ex2.2-q2-ii,en,exercise,1,66,2,"givens, intermediate work and conclusion",1,compliant,"Multiplication by −i gives (3,−2) and hence the endpoint (5,1).",
+12,2,g12-ch2-ex2.2-q3,en,exercise,1,66,3,"givens, intermediate work and conclusion",1,compliant,Separate real and imaginary components to get x−y=−2 and x+y=0.,work-numbers|work-inline
+12,2,g12-ch2-ex2.3-q1-i,en,exercise,1,68,2,"givens, intermediate work and conclusion",1,compliant,Both orders of grouping give real part 6 and imaginary part −7.,work-numbers|work-inline
+12,2,g12-ch2-ex2.3-q1-ii,en,exercise,1,68,2,"givens, intermediate work and conclusion",1,compliant,Independent products with the two groupings give −60−20i.,
+12,2,g12-ch2-ex2.3-q2-i,en,exercise,1,68,2,"givens, intermediate work and conclusion",1,compliant,The sum 5−3i scales to the sum of the two separate products.,
+12,2,g12-ch2-ex2.3-q2-ii,en,exercise,1,68,2,"givens, intermediate work and conclusion",1,compliant,The term −28i² gives +28. Both expansions give 43−23i.,
+12,2,g12-ch2-ex2.3-q3,en,exercise,1,68,3,"givens, intermediate work and conclusion",1,compliant,"The negative gives zero under addition. Squared moduli 29,25,2 permit all three reciprocals.",work-numbers|work-inline
+12,2,g12-ch2-ex2.4-q1-i,en,exercise,1,73,2,"givens, intermediate work and conclusion",1,compliant,Add first and conjugate the entire sum to obtain 7−5i.,
+12,2,g12-ch2-ex2.4-q1-ii,en,exercise,1,73,2,"givens, intermediate work and conclusion",1,repaired,Show the nonzero denominator 40 and expansion of the numerator 50−50i.,work-numbers|work-inline
+12,2,g12-ch2-ex2.4-q1-iii,en,exercise,1,73,2,"givens, intermediate work and conclusion",1,compliant,The conjugate of 3i is −3i. Combining with (2+i)/5 gives −14/5 as the imaginary part.,work-numbers|work-inline
+12,2,g12-ch2-ex2.4-q2-i,en,exercise,1,73,2,"givens, intermediate work and conclusion",1,compliant,Nonzero z guarantees positive squared modulus before reading the real component.,
+12,2,g12-ch2-ex2.4-q2-ii,en,exercise,1,73,2,"givens, intermediate work and conclusion",1,compliant,Multiplication by i changes −iy to y.,work-numbers|work-inline
+12,2,g12-ch2-ex2.4-q2-iii,en,exercise,1,73,2,"givens, intermediate work and conclusion",1,compliant,Combine the imaginary coefficients 3y−4y−4.,work-inline
+12,2,g12-ch2-ex2.4-q3,en,exercise,1,73,3,"givens, intermediate work and conclusion",1,repaired,Nonzero squared moduli 5 and 25 justify reciprocals of product and quotient.,work-numbers|work-inline
+12,2,g12-ch2-ex2.4-q4,en,exercise,1,73,3,"givens, intermediate work and conclusion",1,repaired,Check both squared moduli and that the sum of reciprocals is nonzero before inversion.,work-numbers|work-inline
+12,2,g12-ch2-ex2.4-q5-i,en,exercise,1,73,2,"givens, intermediate work and conclusion",1,compliant,Both implications reduce to vanishing imaginary component.,work-inline
+12,2,g12-ch2-ex2.4-q5-ii,en,exercise,1,73,2,"givens, intermediate work and conclusion",1,compliant,Adding and subtracting the conjugate isolate 2x and 2iy respectively.,work-inline
+12,2,g12-ch2-ex2.4-q6-i,en,exercise,1,73,3,"givens, intermediate work and conclusion",1,repaired,Derive modulus 2 and first-quadrant angle π/6. The first positive sine zero occurs at n=6.,work-numbers|work-inline
+12,2,g12-ch2-ex2.4-q6-ii,en,exercise,1,73,3,"givens, intermediate work and conclusion",1,repaired,The first cosine zero occurs for three times the argument π/6.,work-numbers|work-inline
+12,2,g12-ch2-ex2.4-q7-i,en,exercise,1,73,3,"givens, intermediate work and conclusion",1,repaired,Conjugation proves zero real part. Successive squaring verifies a nonzero imaginary component.,
+12,2,g12-ch2-ex2.4-q7-ii,en,exercise,1,73,4,"givens, intermediate work and conclusion",1,compliant,Rationalization gives conjugate bases 2−i and 2+i with denominators 82 and 85.,work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q1-i,en,exercise,1,80,2,"givens, intermediate work and conclusion",1,compliant,Divide moduli 2 and 5 after confirming the denominator is nonzero.,work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q1-ii,en,exercise,1,80,2,"givens, intermediate work and conclusion",1,compliant,Combine the rationalized fractions before taking modulus 2√2.,work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q1-iii,en,exercise,1,80,2,"givens, intermediate work and conclusion",1,compliant,The tenth power of √2 is 32.,work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q1-iv,en,exercise,1,80,2,"givens, intermediate work and conclusion",1,compliant,Multiplicativity gives 2×5×5=50.,work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q10-i,en,exercise,1,80,3,factorization and root checks,1,compliant,Squared components 9/2 and 1/2 with positive cross term require matching signs.,work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q10-ii,en,exercise,1,80,3,factorization and root checks,1,compliant,Squared components 2 and 8 with positive cross term give both opposite roots.,
+12,2,g12-ch2-ex2.5-q10-iii,en,exercise,1,80,3,factorization and root checks,1,compliant,"The negative cross term requires opposite component signs, giving ±(2−3i).",work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q2,en,exercise,1,80,3,"givens, intermediate work and conclusion",1,compliant,Unit moduli give reciprocal conjugates. The excluded product −1 ensures a defined real quotient.,
+12,2,g12-ch2-ex2.5-q3,en,exercise,1,80,3,"givens, intermediate work and conclusion",1,compliant,The squared distances 162 and 125 preserve the order of nonnegative distances.,
+12,2,g12-ch2-ex2.5-q4,en,exercise,1,80,2,"givens, intermediate work and conclusion",1,compliant,The constant has modulus 10. Triangle and reverse triangle inequalities give 7 through 13.,work-numbers
+12,2,g12-ch2-ex2.5-q5,en,exercise,1,80,2,"givens, intermediate work and conclusion",1,compliant,The square still has modulus 1. Comparing with 3 gives lower bound 2 and upper bound 4.,work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q6,en,exercise,1,80,3,"givens, intermediate work and conclusion",1,compliant,Subtract z from the sum to justify the lower bound 8. Addition bounds it above by 12.,
+12,2,g12-ch2-ex2.5-q7,en,exercise,1,80,3,"givens, intermediate work and conclusion",1,repaired,"Match each conjugate with its factor to recover weights 9,4,1 and modulus 6.",
+12,2,g12-ch2-ex2.5-q8,en,exercise,1,80,3,geometric hypotheses,1,repaired,"The quarter-turn proves perpendicularity, so area 50 gives nonnegative modulus 10.",work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q9,en,exercise,1,80,4,equivalence and substitution,1,repaired,"Retain zero, factor by completing a square and check all four nonzero roots against the conjugate equation.",work-numbers|work-inline
+12,2,g12-ch2-ex2.6-q1,en,exercise,1,83,3,coordinates and scale,1,compliant,The real-axis converse holds and the pole at −4i is removed before division.,prompt-inline|work-numbers|work-inline
+12,2,g12-ch2-ex2.6-q2,en,exercise,1,83,4,"givens, intermediate work and conclusion",1,repaired,Half-coefficients 1/4 and −1/2 give radius squared 5/16 with i excluded.,
+12,2,g12-ch2-ex2.6-q3-i,en,exercise,1,83,2,"givens, intermediate work and conclusion",1,compliant,The real part of iz is −y and both signs of the square root are retained.,
+12,2,g12-ch2-ex2.6-q3-ii,en,exercise,1,83,2,"givens, intermediate work and conclusion",1,compliant,The imaginary part after multiplication and translation is y−x.,work-numbers|work-inline
+12,2,g12-ch2-ex2.6-q3-iii,en,exercise,1,83,2,"givens, intermediate work and conclusion",1,compliant,Squaring the two nonnegative distances gives the bisector x+y=0.,
+12,2,g12-ch2-ex2.6-q3-iv,en,exercise,1,83,2,"givens, intermediate work and conclusion",1,compliant,The reciprocal condition excludes zero and implies unit modulus in both directions.,work-numbers
+12,2,g12-ch2-ex2.6-q4-i,en,exercise,1,83,2,geometric hypotheses,1,compliant,"The translated modulus gives centre (2,1) and radius 3.",
+12,2,g12-ch2-ex2.6-q4-ii,en,exercise,1,83,2,geometric hypotheses,1,compliant,"The centre (−1,2) respects the subtraction signs and the radius is one.",work-numbers|work-inline
+12,2,g12-ch2-ex2.6-q4-iii,en,exercise,1,83,2,geometric hypotheses,1,compliant,"Factoring out the scale gives centre (2,−4) and radius 8/3.",
+12,2,g12-ch2-ex2.6-q5-i,en,exercise,1,83,2,equivalence and substitution,1,compliant,Squaring the radius 16 leaves the constant 16−256=−240.,
+12,2,g12-ch2-ex2.6-q5-ii,en,exercise,1,83,2,equivalence and substitution,1,compliant,The common squared terms cancel to leave 6x+1=0.,
+12,2,g12-ch2-ex2.7-q1-i,en,exercise,1,91,3,"givens, intermediate work and conclusion",1,compliant,First quadrant angle π/3 and radius four include the full period.,work-numbers|work-inline
+12,2,g12-ch2-ex2.7-q1-ii,en,exercise,1,91,3,"givens, intermediate work and conclusion",1,compliant,Fourth quadrant angle −π/6 pairs with radius 2√3.,
+12,2,g12-ch2-ex2.7-q1-iii,en,exercise,1,91,3,"givens, intermediate work and conclusion",1,compliant,Third quadrant angle −3π/4 gives both negative components with modulus 2√2.,work-numbers|work-inline
+12,2,g12-ch2-ex2.7-q1-iv,en,exercise,1,91,3,"givens, intermediate work and conclusion",1,repaired,Derived the quadrant II numerator angle and unit denominator modulus before division.,
+12,2,g12-ch2-ex2.7-q2-i,en,exercise,1,91,2,"givens, intermediate work and conclusion",1,compliant,Adding π/6 and π/12 gives the product direction π/4.,work-numbers|work-inline
+12,2,g12-ch2-ex2.7-q2-ii,en,exercise,1,91,2,"givens, intermediate work and conclusion",1,compliant,Subtracting π/3 and halving the modulus gives −i/2.,work-numbers|work-inline
+12,2,g12-ch2-ex2.7-q3-i,en,exercise,1,91,2,"givens, intermediate work and conclusion",1,compliant,Multiplying the squared moduli preserves the nonnegative product.,prompt-unpaired|final-numbers|final-inline
 12,2,g12-ch2-ex2.7-q3-ii,en,exercise,1,91,5,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|prompt-unpaired
-12,2,g12-ch2-ex2.7-q4,en,exercise,1,91,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.7-q5-i,en,exercise,1,91,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-unpaired|final-numbers|final-inline
-12,2,g12-ch2-ex2.7-q5-ii,en,exercise,1,91,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-unpaired|final-numbers|final-inline
-12,2,g12-ch2-ex2.7-q6,en,exercise,1,91,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.8-q1,en,exercise,1,100,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.8-q2,en,exercise,1,100,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.8-q3,en,exercise,1,100,3,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
+12,2,g12-ch2-ex2.7-q4,en,exercise,1,91,3,angle range and denominators,1,compliant,The pole z=1 and the impossible exponential value −1 are handled before taking the tangent.,
+12,2,g12-ch2-ex2.7-q5-i,en,exercise,1,91,3,"givens, intermediate work and conclusion",1,repaired,Expanded the cube after eliminating r before comparing real parts.,prompt-unpaired|final-numbers|final-inline
+12,2,g12-ch2-ex2.7-q5-ii,en,exercise,1,91,3,"givens, intermediate work and conclusion",1,repaired,Derived the mixed terms giving 3pqr for the imaginary-part identity.,prompt-unpaired|final-numbers|final-inline
+12,2,g12-ch2-ex2.7-q6,en,exercise,1,91,4,"givens, intermediate work and conclusion",1,compliant,Excluding −2 and i and keeping both components positive selects the correct arc.,
+12,2,g12-ch2-ex2.8-q1,en,exercise,1,100,3,factorization and root checks,1,repaired,Expanded both cyclic products before cancellation on the nonzero domain.,
+12,2,g12-ch2-ex2.8-q2,en,exercise,1,100,3,"givens, intermediate work and conclusion",1,compliant,Conjugate fifth powers give twice the cosine of 5π/6.,
+12,2,g12-ch2-ex2.8-q3,en,exercise,1,100,3,angle range and denominators,1,compliant,The complementary angle gives a fifth root u with u+1 nonzero in the quotient.,work-numbers|work-inline
 12,2,g12-ch2-ex2.8-q4-i,en,exercise,1,100,2,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
 12,2,g12-ch2-ex2.8-q4-ii,en,exercise,1,100,2,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
 12,2,g12-ch2-ex2.8-q4-iii,en,exercise,1,100,2,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
 12,2,g12-ch2-ex2.8-q4-iv,en,exercise,1,100,2,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
-12,2,g12-ch2-ex2.8-q5,en,exercise,1,100,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-ex2.8-q6,en,exercise,1,100,4,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline|final-numbers|final-inline
-12,2,g12-ch2-ex2.8-q7,en,exercise,1,100,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.8-q8-i,en,exercise,1,100,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.8-q8-ii,en,exercise,1,100,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.8-q9-i,en,exercise,1,100,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-inline|work-inline
-12,2,g12-ch2-ex2.8-q9-ii,en,exercise,1,100,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-inline|work-numbers|work-inline
-12,2,g12-ch2-ex2.8-q9-iii,en,exercise,1,100,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-inline
-12,2,g12-ch2-ex2.9-q1,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q10,en,mcq,1,101,1,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.9-q11,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q12,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.9-q13,en,mcq,1,102,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-inline
-12,2,g12-ch2-ex2.9-q14,en,mcq,1,102,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q15,en,mcq,1,102,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.9-q16,en,mcq,1,102,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.9-q17,en,mcq,1,102,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q18,en,mcq,1,102,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q19,en,mcq,1,102,1,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q2,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.9-q20,en,mcq,1,102,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.9-q21,en,mcq,1,102,1,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q22,en,mcq,1,102,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.9-q23,en,mcq,1,102,1,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q24,en,mcq,1,102,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.9-q25,en,mcq,1,103,1,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers
+12,2,g12-ch2-ex2.8-q5,en,exercise,1,100,3,equivalence and substitution,1,compliant,"The three directions π/3, π and 5π/3 exhaust the cube roots of −27.",work-inline
+12,2,g12-ch2-ex2.8-q6,en,exercise,1,100,4,factorization and root checks,1,compliant,Substitution (1−z)/2 converts the translated cubic to the three unity roots.,work-numbers|work-inline|final-numbers|final-inline
+12,2,g12-ch2-ex2.8-q7,en,exercise,1,100,3,angle range and denominators,1,compliant,The ninth root differs from one so the geometric sum vanishes before removing the constant.,
+12,2,g12-ch2-ex2.8-q8-i,en,exercise,1,100,3,factorization and root checks,1,compliant,The unity-root sum reduces the two sixth powers to 64 each.,work-numbers|work-inline
+12,2,g12-ch2-ex2.8-q8-ii,en,exercise,1,100,3,factorization and root checks,1,compliant,Alternation modulo three gives six conjugate pairs among twelve factors.,work-numbers|work-inline
+12,2,g12-ch2-ex2.8-q9-i,en,exercise,1,100,3,"givens, intermediate work and conclusion",1,repaired,Derived the starting modulus and fourth-quadrant direction before adding π/3.,prompt-inline|work-inline|work-numbers
+12,2,g12-ch2-ex2.8-q9-ii,en,exercise,1,100,3,"givens, intermediate work and conclusion",1,repaired,Derived the invariant length and angle −π/4 before rotating to 5π/12.,prompt-inline|work-numbers|work-inline
+12,2,g12-ch2-ex2.8-q9-iii,en,exercise,1,100,3,"givens, intermediate work and conclusion",1,repaired,Established the initial direction and radius for the rotation through 3π/2.,prompt-inline|work-numbers
+12,2,g12-ch2-ex2.9-q1,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,compliant,Four consecutive powers cancel after factoring the first power.,
+12,2,g12-ch2-ex2.9-q10,en,mcq,1,101,1,equivalence and substitution,1,repaired,Included the sign constraint and substituted the candidate with modulus 5/2.,work-numbers|work-inline
+12,2,g12-ch2-ex2.9-q11,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,repaired,Recovered all three coefficients from conjugate products.,
+12,2,g12-ch2-ex2.9-q12,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,repaired,Derived the imaginary coefficient of the reciprocal before using the nonreal premise.,work-numbers|work-inline
+12,2,g12-ch2-ex2.9-q13,en,mcq,1,102,1,"givens, intermediate work and conclusion",1,repaired,Expanded the square and identified the pair sum by clearing the three nonzero denominators.,prompt-inline
+12,2,g12-ch2-ex2.9-q14,en,mcq,1,102,1,"givens, intermediate work and conclusion",1,repaired,Expanded the numerator to isolate the term with zero real part.,
+12,2,g12-ch2-ex2.9-q15,en,mcq,1,102,1,"givens, intermediate work and conclusion",1,compliant,Equal distances from ±2 reduce to 8x=0 and the whole imaginary axis satisfies it.,work-numbers|work-inline
+12,2,g12-ch2-ex2.9-q16,en,mcq,1,102,1,"givens, intermediate work and conclusion",1,repaired,Used the conjugate and quadrant III to obtain the principal angle −3π/4.,work-numbers|work-inline
+12,2,g12-ch2-ex2.9-q17,en,mcq,1,102,1,angle range and denominators,1,compliant,The complementary angle 50 degrees becomes 250 and then −110 degrees.,
+12,2,g12-ch2-ex2.9-q18,en,mcq,1,102,1,"givens, intermediate work and conclusion",1,compliant,"Squared moduli give the printed sequence starting with 2, 5 and 10.",
+12,2,g12-ch2-ex2.9-q19,en,mcq,1,102,1,factorization and root checks,1,compliant,Reducing exponent fourteen modulo three restores the original base for either root.,
+12,2,g12-ch2-ex2.9-q2,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,compliant,Each thirteen-term sum has three full cycles with respective remainders i and one.,work-numbers|work-inline
+12,2,g12-ch2-ex2.9-q20,en,mcq,1,102,1,"givens, intermediate work and conclusion",1,repaired,Converted the conjugate pair to exponential form before combining angles.,work-numbers|work-inline
+12,2,g12-ch2-ex2.9-q21,en,mcq,1,102,1,factorization and root checks,1,compliant,"The roots have cube one and exponent remainder one, so the sum equals −1.",
+12,2,g12-ch2-ex2.9-q22,en,mcq,1,102,1,angle range and denominators,1,compliant,The four distinct roots of the monic quartic have product one by the even degree sign rule.,work-numbers|work-inline
+12,2,g12-ch2-ex2.9-q23,en,mcq,1,102,1,"order, signs and products",1,repaired,Factored the determinant and distinguished both signs from the textbook root convention.,
+12,2,g12-ch2-ex2.9-q24,en,mcq,1,102,1,"givens, intermediate work and conclusion",1,compliant,Unit modulus and reduction by three full turns give argument 2π/3.,work-numbers|work-inline
+12,2,g12-ch2-ex2.9-q25,en,mcq,1,103,1,"order, signs and products",1,repaired,Expanded the two-by-two minor and kept the zero root of multiplicity three.,work-numbers
 12,2,g12-ch2-ex2.9-q3,en,mcq,1,101,2,geometric hypotheses,1,excluded,"EN lists z, iz and z+iz. TA omits z.",no-overlay|prompt-inline|final-numbers
-12,2,g12-ch2-ex2.9-q4,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q5,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q6,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-ex2.9-q7,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q8,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|final-numbers
-12,2,g12-ch2-ex2.9-q9,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
+12,2,g12-ch2-ex2.9-q4,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,compliant,Conjugating the denominator fixes −2 and negates i.,
+12,2,g12-ch2-ex2.9-q5,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,compliant,The denominator modulus ten is nonzero and the factor powers give 8×25/100.,
+12,2,g12-ch2-ex2.9-q6,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,compliant,Positive modulus permits division in the equation twice the squared modulus equals the modulus.,work-inline
+12,2,g12-ch2-ex2.9-q7,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,repaired,Constructed the boundary point on the ray from the origin through 2−i.,
+12,2,g12-ch2-ex2.9-q8,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,repaired,"Verified both endpoints, English minimum 1 and Tamil maximum 3, preserving the documented key discrepancy.",work-numbers|final-numbers
+12,2,g12-ch2-ex2.9-q9,en,mcq,1,101,1,"givens, intermediate work and conclusion",1,compliant,The cancellation at unit modulus explicitly excludes −1.,
 12,2,g12-ch2-example-2.1,en,example,1,61,5,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,2,g12-ch2-example-2.10,en,example,1,76,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,2,g12-ch2-example-2.11,en,example,1,77,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
@@ -4771,118 +4771,118 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,2,g12-ch2-example-2.7,en,example,1,72,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline|work-numbers
 12,2,g12-ch2-example-2.8,en,example,1,72,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,2,g12-ch2-example-2.9,en,example,1,76,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-ex2.1-q1,ta,exercise,1,68,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.1-q2,ta,exercise,1,68,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.1-q3,ta,exercise,1,68,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.1-q4,ta,exercise,1,68,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.1-q5,ta,exercise,1,68,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.1-q6,ta,exercise,1,68,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-ex2.2-q1-i,ta,exercise,1,72,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.2-q1-ii,ta,exercise,1,72,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-ex2.2-q1-iii,ta,exercise,1,72,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.2-q1-iv,ta,exercise,1,72,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.2-q1-v,ta,exercise,1,72,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.2-q1-vi,ta,exercise,1,72,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.2-q2-i,ta,exercise,1,72,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.2-q2-ii,ta,exercise,1,72,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.2-q3,ta,exercise,1,72,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.3-q1-i,ta,exercise,1,74,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.3-q1-ii,ta,exercise,1,74,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.3-q2-i,ta,exercise,1,74,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.3-q2-ii,ta,exercise,1,74,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.3-q3,ta,exercise,1,74,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.4-q1-i,ta,exercise,1,79,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.4-q1-ii,ta,exercise,1,79,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.4-q1-iii,ta,exercise,1,79,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.4-q2-i,ta,exercise,1,79,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.4-q2-ii,ta,exercise,1,79,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.4-q2-iii,ta,exercise,1,79,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-ex2.4-q3,ta,exercise,1,79,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.4-q4,ta,exercise,1,79,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.4-q5-i,ta,exercise,1,79,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-ex2.4-q5-ii,ta,exercise,1,79,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-ex2.4-q6-i,ta,exercise,1,79,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.4-q6-ii,ta,exercise,1,79,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.4-q7-i,ta,exercise,1,79,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.4-q7-ii,ta,exercise,1,79,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q1-i,ta,exercise,1,86,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q1-ii,ta,exercise,1,86,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q1-iii,ta,exercise,1,86,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q1-iv,ta,exercise,1,86,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q10-i,ta,exercise,1,86,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q10-ii,ta,exercise,1,86,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.5-q10-iii,ta,exercise,1,86,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q2,ta,exercise,1,86,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.5-q3,ta,exercise,1,86,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.5-q4,ta,exercise,1,86,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-12,2,g12-ch2-ex2.5-q5,ta,exercise,1,86,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q6,ta,exercise,1,86,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.5-q7,ta,exercise,1,86,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.5-q8,ta,exercise,1,86,3,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.5-q9,ta,exercise,1,86,4,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.6-q1,ta,exercise,1,89,3,coordinates and scale,1,blocked,Reasoning and translation review open,prompt-inline|work-numbers|work-inline
-12,2,g12-ch2-ex2.6-q2,ta,exercise,1,89,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.6-q3-i,ta,exercise,1,89,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.6-q3-ii,ta,exercise,1,89,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.6-q3-iii,ta,exercise,1,89,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.6-q3-iv,ta,exercise,1,89,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-12,2,g12-ch2-ex2.6-q4-i,ta,exercise,1,89,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.6-q4-ii,ta,exercise,1,89,2,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.6-q4-iii,ta,exercise,1,89,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.6-q5-i,ta,exercise,1,89,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.6-q5-ii,ta,exercise,1,89,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.7-q1-i,ta,exercise,1,97,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.7-q1-ii,ta,exercise,1,97,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.7-q1-iii,ta,exercise,1,97,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.7-q1-iv,ta,exercise,1,97,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.7-q2-i,ta,exercise,1,97,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.7-q2-ii,ta,exercise,1,97,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.7-q3-i,ta,exercise,1,97,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-unpaired|final-numbers|final-inline
+12,2,g12-ch2-ex2.1-q1,ta,exercise,1,68,2,"givens, intermediate work and conclusion",1,repaired,Remainders 3 and 2 give −i−1 by the fourth-power cycle.,
+12,2,g12-ch2-ex2.1-q2,ta,exercise,1,68,2,"givens, intermediate work and conclusion",1,repaired,Negative exponent −1869 equals 4(−468)+3. Subtracting −i gives 1+i.,work-numbers|work-inline
+12,2,g12-ch2-ex2.1-q3,ta,exercise,1,68,2,"givens, intermediate work and conclusion",1,compliant,Three groups of four each have zero sum.,work-numbers|work-inline
+12,2,g12-ch2-ex2.1-q4,ta,exercise,1,68,2,"givens, intermediate work and conclusion",1,repaired,The exponent 59 leaves remainder 3. Multiplying −i by i verifies its reciprocal.,work-numbers|work-inline
+12,2,g12-ch2-ex2.1-q5,ta,exercise,1,68,2,"givens, intermediate work and conclusion",1,compliant,"The sum 2000×2001/2 is four times 500250, so the product is one.",work-numbers|work-inline
+12,2,g12-ch2-ex2.1-q6,ta,exercise,1,68,2,"givens, intermediate work and conclusion",1,repaired,"Factoring four consecutive powers cancels each block, leaving terms 59 and 60.",work-inline
+12,2,g12-ch2-ex2.2-q1-i,ta,exercise,1,72,2,"givens, intermediate work and conclusion",1,compliant,"Add corresponding parts, 5−1 and −2+3.",
+12,2,g12-ch2-ex2.2-q1-ii,ta,exercise,1,72,2,"givens, intermediate work and conclusion",1,compliant,Compute iw=−3−i before distributing the subtraction.,work-inline
+12,2,g12-ch2-ex2.2-q1-iii,ta,exercise,1,72,2,"givens, intermediate work and conclusion",1,compliant,Double and triple both components before adding to get 7+5i.,
+12,2,g12-ch2-ex2.2-q1-iv,ta,exercise,1,72,2,"givens, intermediate work and conclusion",1,compliant,Distribute four products. The term −6i² contributes +6.,work-numbers|work-inline
+12,2,g12-ch2-ex2.2-q1-v,ta,exercise,1,72,2,"givens, intermediate work and conclusion",1,compliant,Recognize a perfect square and substitute 4+i.,
+12,2,g12-ch2-ex2.2-q1-vi,ta,exercise,1,72,2,"givens, intermediate work and conclusion",1,compliant,Squaring the actual sum includes the cross term 8i.,work-numbers|work-inline
+12,2,g12-ch2-ex2.2-q2-i,ta,exercise,1,72,2,"givens, intermediate work and conclusion",1,compliant,"Horizontal and vertical coordinates of iz are −3 and 2. Their sum with (2,3) is (−1,5).",
+12,2,g12-ch2-ex2.2-q2-ii,ta,exercise,1,72,2,"givens, intermediate work and conclusion",1,compliant,"Multiplication by −i gives (3,−2) and hence the endpoint (5,1).",
+12,2,g12-ch2-ex2.2-q3,ta,exercise,1,72,3,"givens, intermediate work and conclusion",1,compliant,Separate real and imaginary components to get x−y=−2 and x+y=0.,work-numbers|work-inline
+12,2,g12-ch2-ex2.3-q1-i,ta,exercise,1,74,2,"givens, intermediate work and conclusion",1,compliant,Both orders of grouping give real part 6 and imaginary part −7.,work-numbers|work-inline
+12,2,g12-ch2-ex2.3-q1-ii,ta,exercise,1,74,2,"givens, intermediate work and conclusion",1,compliant,Independent products with the two groupings give −60−20i.,
+12,2,g12-ch2-ex2.3-q2-i,ta,exercise,1,74,2,"givens, intermediate work and conclusion",1,compliant,The sum 5−3i scales to the sum of the two separate products.,
+12,2,g12-ch2-ex2.3-q2-ii,ta,exercise,1,74,2,"givens, intermediate work and conclusion",1,compliant,The term −28i² gives +28. Both expansions give 43−23i.,
+12,2,g12-ch2-ex2.3-q3,ta,exercise,1,74,3,"givens, intermediate work and conclusion",1,compliant,"The negative gives zero under addition. Squared moduli 29,25,2 permit all three reciprocals.",work-numbers|work-inline
+12,2,g12-ch2-ex2.4-q1-i,ta,exercise,1,79,2,"givens, intermediate work and conclusion",1,compliant,Add first and conjugate the entire sum to obtain 7−5i.,
+12,2,g12-ch2-ex2.4-q1-ii,ta,exercise,1,79,2,"givens, intermediate work and conclusion",1,repaired,Show the nonzero denominator 40 and expansion of the numerator 50−50i.,work-numbers|work-inline
+12,2,g12-ch2-ex2.4-q1-iii,ta,exercise,1,79,2,"givens, intermediate work and conclusion",1,compliant,The conjugate of 3i is −3i. Combining with (2+i)/5 gives −14/5 as the imaginary part.,work-numbers|work-inline
+12,2,g12-ch2-ex2.4-q2-i,ta,exercise,1,79,2,"givens, intermediate work and conclusion",1,compliant,Nonzero z guarantees positive squared modulus before reading the real component.,
+12,2,g12-ch2-ex2.4-q2-ii,ta,exercise,1,79,2,"givens, intermediate work and conclusion",1,compliant,Multiplication by i changes −iy to y.,work-numbers|work-inline
+12,2,g12-ch2-ex2.4-q2-iii,ta,exercise,1,79,2,"givens, intermediate work and conclusion",1,compliant,Combine the imaginary coefficients 3y−4y−4.,work-inline
+12,2,g12-ch2-ex2.4-q3,ta,exercise,1,79,3,"givens, intermediate work and conclusion",1,repaired,Nonzero squared moduli 5 and 25 justify reciprocals of product and quotient.,work-numbers|work-inline
+12,2,g12-ch2-ex2.4-q4,ta,exercise,1,79,3,"givens, intermediate work and conclusion",1,repaired,Check both squared moduli and that the sum of reciprocals is nonzero before inversion.,work-numbers|work-inline
+12,2,g12-ch2-ex2.4-q5-i,ta,exercise,1,79,2,"givens, intermediate work and conclusion",1,compliant,Both implications reduce to vanishing imaginary component.,work-inline
+12,2,g12-ch2-ex2.4-q5-ii,ta,exercise,1,79,2,"givens, intermediate work and conclusion",1,compliant,Adding and subtracting the conjugate isolate 2x and 2iy respectively.,work-inline
+12,2,g12-ch2-ex2.4-q6-i,ta,exercise,1,79,3,"givens, intermediate work and conclusion",1,repaired,Derive modulus 2 and first-quadrant angle π/6. The first positive sine zero occurs at n=6.,work-numbers|work-inline
+12,2,g12-ch2-ex2.4-q6-ii,ta,exercise,1,79,3,"givens, intermediate work and conclusion",1,repaired,The first cosine zero occurs for three times the argument π/6.,work-numbers|work-inline
+12,2,g12-ch2-ex2.4-q7-i,ta,exercise,1,79,3,"givens, intermediate work and conclusion",1,repaired,Conjugation proves zero real part. Successive squaring verifies a nonzero imaginary component.,
+12,2,g12-ch2-ex2.4-q7-ii,ta,exercise,1,79,4,"givens, intermediate work and conclusion",1,compliant,Rationalization gives conjugate bases 2−i and 2+i with denominators 82 and 85.,work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q1-i,ta,exercise,1,86,2,"givens, intermediate work and conclusion",1,compliant,Divide moduli 2 and 5 after confirming the denominator is nonzero.,work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q1-ii,ta,exercise,1,86,2,"givens, intermediate work and conclusion",1,compliant,Combine the rationalized fractions before taking modulus 2√2.,work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q1-iii,ta,exercise,1,86,2,"givens, intermediate work and conclusion",1,compliant,The tenth power of √2 is 32.,work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q1-iv,ta,exercise,1,86,2,"givens, intermediate work and conclusion",1,compliant,Multiplicativity gives 2×5×5=50.,work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q10-i,ta,exercise,1,86,3,factorization and root checks,1,compliant,Squared components 9/2 and 1/2 with positive cross term require matching signs.,work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q10-ii,ta,exercise,1,86,3,factorization and root checks,1,compliant,Squared components 2 and 8 with positive cross term give both opposite roots.,
+12,2,g12-ch2-ex2.5-q10-iii,ta,exercise,1,86,3,factorization and root checks,1,compliant,"The negative cross term requires opposite component signs, giving ±(2−3i).",work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q2,ta,exercise,1,86,3,"givens, intermediate work and conclusion",1,compliant,Unit moduli give reciprocal conjugates. The excluded product −1 ensures a defined real quotient.,
+12,2,g12-ch2-ex2.5-q3,ta,exercise,1,86,3,"givens, intermediate work and conclusion",1,compliant,The squared distances 162 and 125 preserve the order of nonnegative distances.,
+12,2,g12-ch2-ex2.5-q4,ta,exercise,1,86,2,"givens, intermediate work and conclusion",1,compliant,The constant has modulus 10. Triangle and reverse triangle inequalities give 7 through 13.,work-numbers
+12,2,g12-ch2-ex2.5-q5,ta,exercise,1,86,2,"givens, intermediate work and conclusion",1,compliant,The square still has modulus 1. Comparing with 3 gives lower bound 2 and upper bound 4.,work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q6,ta,exercise,1,86,3,"givens, intermediate work and conclusion",1,compliant,Subtract z from the sum to justify the lower bound 8. Addition bounds it above by 12.,
+12,2,g12-ch2-ex2.5-q7,ta,exercise,1,86,3,"givens, intermediate work and conclusion",1,repaired,"Match each conjugate with its factor to recover weights 9,4,1 and modulus 6.",
+12,2,g12-ch2-ex2.5-q8,ta,exercise,1,86,3,geometric hypotheses,1,repaired,"The quarter-turn proves perpendicularity, so area 50 gives nonnegative modulus 10.",work-numbers|work-inline
+12,2,g12-ch2-ex2.5-q9,ta,exercise,1,86,4,equivalence and substitution,1,repaired,"Retain zero, factor by completing a square and check all four nonzero roots against the conjugate equation.",work-numbers|work-inline
+12,2,g12-ch2-ex2.6-q1,ta,exercise,1,89,3,coordinates and scale,1,compliant,The real-axis converse holds and the pole at −4i is removed before division.,prompt-inline|work-numbers|work-inline
+12,2,g12-ch2-ex2.6-q2,ta,exercise,1,89,4,"givens, intermediate work and conclusion",1,repaired,Half-coefficients 1/4 and −1/2 give radius squared 5/16 with i excluded.,
+12,2,g12-ch2-ex2.6-q3-i,ta,exercise,1,89,2,"givens, intermediate work and conclusion",1,compliant,The real part of iz is −y and both signs of the square root are retained.,
+12,2,g12-ch2-ex2.6-q3-ii,ta,exercise,1,89,2,"givens, intermediate work and conclusion",1,compliant,The imaginary part after multiplication and translation is y−x.,work-numbers|work-inline
+12,2,g12-ch2-ex2.6-q3-iii,ta,exercise,1,89,2,"givens, intermediate work and conclusion",1,compliant,Squaring the two nonnegative distances gives the bisector x+y=0.,
+12,2,g12-ch2-ex2.6-q3-iv,ta,exercise,1,89,2,"givens, intermediate work and conclusion",1,compliant,The reciprocal condition excludes zero and implies unit modulus in both directions.,work-numbers
+12,2,g12-ch2-ex2.6-q4-i,ta,exercise,1,89,2,geometric hypotheses,1,compliant,"The translated modulus gives centre (2,1) and radius 3.",
+12,2,g12-ch2-ex2.6-q4-ii,ta,exercise,1,89,2,geometric hypotheses,1,compliant,"The centre (−1,2) respects the subtraction signs and the radius is one.",work-numbers|work-inline
+12,2,g12-ch2-ex2.6-q4-iii,ta,exercise,1,89,2,geometric hypotheses,1,compliant,"Factoring out the scale gives centre (2,−4) and radius 8/3.",
+12,2,g12-ch2-ex2.6-q5-i,ta,exercise,1,89,2,equivalence and substitution,1,compliant,Squaring the radius 16 leaves the constant 16−256=−240.,
+12,2,g12-ch2-ex2.6-q5-ii,ta,exercise,1,89,2,equivalence and substitution,1,compliant,The common squared terms cancel to leave 6x+1=0.,
+12,2,g12-ch2-ex2.7-q1-i,ta,exercise,1,97,3,"givens, intermediate work and conclusion",1,compliant,First quadrant angle π/3 and radius four include the full period.,work-numbers|work-inline
+12,2,g12-ch2-ex2.7-q1-ii,ta,exercise,1,97,3,"givens, intermediate work and conclusion",1,compliant,Fourth quadrant angle −π/6 pairs with radius 2√3.,
+12,2,g12-ch2-ex2.7-q1-iii,ta,exercise,1,97,3,"givens, intermediate work and conclusion",1,compliant,Third quadrant angle −3π/4 gives both negative components with modulus 2√2.,work-numbers|work-inline
+12,2,g12-ch2-ex2.7-q1-iv,ta,exercise,1,97,3,"givens, intermediate work and conclusion",1,repaired,Derived the quadrant II numerator angle and unit denominator modulus before division.,
+12,2,g12-ch2-ex2.7-q2-i,ta,exercise,1,97,2,"givens, intermediate work and conclusion",1,compliant,Adding π/6 and π/12 gives the product direction π/4.,work-numbers|work-inline
+12,2,g12-ch2-ex2.7-q2-ii,ta,exercise,1,97,2,"givens, intermediate work and conclusion",1,compliant,Subtracting π/3 and halving the modulus gives −i/2.,work-numbers|work-inline
+12,2,g12-ch2-ex2.7-q3-i,ta,exercise,1,97,2,"givens, intermediate work and conclusion",1,compliant,Multiplying the squared moduli preserves the nonnegative product.,prompt-unpaired|final-numbers|final-inline
 12,2,g12-ch2-ex2.7-q3-ii,ta,exercise,1,97,5,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|prompt-unpaired
-12,2,g12-ch2-ex2.7-q4,ta,exercise,1,97,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.7-q5-i,ta,exercise,1,97,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-unpaired|final-numbers|final-inline
-12,2,g12-ch2-ex2.7-q5-ii,ta,exercise,1,97,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-unpaired|final-numbers|final-inline
-12,2,g12-ch2-ex2.7-q6,ta,exercise,1,97,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.8-q1,ta,exercise,1,106,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.8-q2,ta,exercise,1,106,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.8-q3,ta,exercise,1,106,3,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
+12,2,g12-ch2-ex2.7-q4,ta,exercise,1,97,3,angle range and denominators,1,compliant,The pole z=1 and the impossible exponential value −1 are handled before taking the tangent.,
+12,2,g12-ch2-ex2.7-q5-i,ta,exercise,1,97,3,"givens, intermediate work and conclusion",1,repaired,Expanded the cube after eliminating r before comparing real parts.,prompt-unpaired|final-numbers|final-inline
+12,2,g12-ch2-ex2.7-q5-ii,ta,exercise,1,97,3,"givens, intermediate work and conclusion",1,repaired,Derived the mixed terms giving 3pqr for the imaginary-part identity.,prompt-unpaired|final-numbers|final-inline
+12,2,g12-ch2-ex2.7-q6,ta,exercise,1,97,4,"givens, intermediate work and conclusion",1,compliant,Excluding −2 and i and keeping both components positive selects the correct arc.,
+12,2,g12-ch2-ex2.8-q1,ta,exercise,1,106,3,factorization and root checks,1,repaired,Expanded both cyclic products before cancellation on the nonzero domain.,
+12,2,g12-ch2-ex2.8-q2,ta,exercise,1,106,3,"givens, intermediate work and conclusion",1,compliant,Conjugate fifth powers give twice the cosine of 5π/6.,
+12,2,g12-ch2-ex2.8-q3,ta,exercise,1,106,3,angle range and denominators,1,compliant,The complementary angle gives a fifth root u with u+1 nonzero in the quotient.,work-numbers|work-inline
 12,2,g12-ch2-ex2.8-q4-i,ta,exercise,1,106,2,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
 12,2,g12-ch2-ex2.8-q4-ii,ta,exercise,1,106,2,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
 12,2,g12-ch2-ex2.8-q4-iii,ta,exercise,1,106,2,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
 12,2,g12-ch2-ex2.8-q4-iv,ta,exercise,1,106,2,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
-12,2,g12-ch2-ex2.8-q5,ta,exercise,1,106,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-ex2.8-q6,ta,exercise,1,106,4,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline|final-numbers|final-inline
-12,2,g12-ch2-ex2.8-q7,ta,exercise,1,106,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.8-q8-i,ta,exercise,1,106,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.8-q8-ii,ta,exercise,1,106,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.8-q9-i,ta,exercise,1,106,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-inline|work-inline
-12,2,g12-ch2-ex2.8-q9-ii,ta,exercise,1,106,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-inline|work-numbers|work-inline
-12,2,g12-ch2-ex2.8-q9-iii,ta,exercise,1,106,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-inline
-12,2,g12-ch2-ex2.9-q1,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q10,ta,mcq,1,107,1,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.9-q11,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q12,ta,mcq,1,108,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.9-q13,ta,mcq,1,108,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,prompt-inline
-12,2,g12-ch2-ex2.9-q14,ta,mcq,1,108,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q15,ta,mcq,1,108,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.9-q16,ta,mcq,1,108,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.9-q17,ta,mcq,1,108,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q18,ta,mcq,1,108,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q19,ta,mcq,1,108,1,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q2,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.9-q20,ta,mcq,1,108,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.9-q21,ta,mcq,1,108,1,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q22,ta,mcq,1,108,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.9-q23,ta,mcq,1,108,1,"order, signs and products",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q24,ta,mcq,1,109,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,2,g12-ch2-ex2.9-q25,ta,mcq,1,109,1,"order, signs and products",1,blocked,Reasoning and translation review open,work-numbers
+12,2,g12-ch2-ex2.8-q5,ta,exercise,1,106,3,equivalence and substitution,1,compliant,"The three directions π/3, π and 5π/3 exhaust the cube roots of −27.",work-inline
+12,2,g12-ch2-ex2.8-q6,ta,exercise,1,106,4,factorization and root checks,1,compliant,Substitution (1−z)/2 converts the translated cubic to the three unity roots.,work-numbers|work-inline|final-numbers|final-inline
+12,2,g12-ch2-ex2.8-q7,ta,exercise,1,106,3,angle range and denominators,1,compliant,The ninth root differs from one so the geometric sum vanishes before removing the constant.,
+12,2,g12-ch2-ex2.8-q8-i,ta,exercise,1,106,3,factorization and root checks,1,compliant,The unity-root sum reduces the two sixth powers to 64 each.,work-numbers|work-inline
+12,2,g12-ch2-ex2.8-q8-ii,ta,exercise,1,106,3,factorization and root checks,1,compliant,Alternation modulo three gives six conjugate pairs among twelve factors.,work-numbers|work-inline
+12,2,g12-ch2-ex2.8-q9-i,ta,exercise,1,106,3,"givens, intermediate work and conclusion",1,repaired,Derived the starting modulus and fourth-quadrant direction before adding π/3.,prompt-inline|work-inline|work-numbers
+12,2,g12-ch2-ex2.8-q9-ii,ta,exercise,1,106,3,"givens, intermediate work and conclusion",1,repaired,Derived the invariant length and angle −π/4 before rotating to 5π/12.,prompt-inline|work-numbers|work-inline
+12,2,g12-ch2-ex2.8-q9-iii,ta,exercise,1,106,3,"givens, intermediate work and conclusion",1,repaired,Established the initial direction and radius for the rotation through 3π/2.,prompt-inline|work-numbers
+12,2,g12-ch2-ex2.9-q1,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,compliant,Four consecutive powers cancel after factoring the first power.,
+12,2,g12-ch2-ex2.9-q10,ta,mcq,1,107,1,equivalence and substitution,1,repaired,Included the sign constraint and substituted the candidate with modulus 5/2.,work-numbers|work-inline
+12,2,g12-ch2-ex2.9-q11,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,repaired,Recovered all three coefficients from conjugate products.,
+12,2,g12-ch2-ex2.9-q12,ta,mcq,1,108,1,"givens, intermediate work and conclusion",1,repaired,Derived the imaginary coefficient of the reciprocal before using the nonreal premise.,work-numbers|work-inline
+12,2,g12-ch2-ex2.9-q13,ta,mcq,1,108,1,"givens, intermediate work and conclusion",1,repaired,Expanded the square and identified the pair sum by clearing the three nonzero denominators.,prompt-inline
+12,2,g12-ch2-ex2.9-q14,ta,mcq,1,108,1,"givens, intermediate work and conclusion",1,repaired,Expanded the numerator to isolate the term with zero real part.,
+12,2,g12-ch2-ex2.9-q15,ta,mcq,1,108,1,"givens, intermediate work and conclusion",1,compliant,Equal distances from ±2 reduce to 8x=0 and the whole imaginary axis satisfies it.,work-numbers|work-inline
+12,2,g12-ch2-ex2.9-q16,ta,mcq,1,108,1,"givens, intermediate work and conclusion",1,repaired,Used the conjugate and quadrant III to obtain the principal angle −3π/4.,work-numbers|work-inline
+12,2,g12-ch2-ex2.9-q17,ta,mcq,1,108,1,angle range and denominators,1,compliant,The complementary angle 50 degrees becomes 250 and then −110 degrees.,
+12,2,g12-ch2-ex2.9-q18,ta,mcq,1,108,1,"givens, intermediate work and conclusion",1,compliant,"Squared moduli give the printed sequence starting with 2, 5 and 10.",
+12,2,g12-ch2-ex2.9-q19,ta,mcq,1,108,1,factorization and root checks,1,compliant,Reducing exponent fourteen modulo three restores the original base for either root.,
+12,2,g12-ch2-ex2.9-q2,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,compliant,Each thirteen-term sum has three full cycles with respective remainders i and one.,work-numbers|work-inline
+12,2,g12-ch2-ex2.9-q20,ta,mcq,1,108,1,"givens, intermediate work and conclusion",1,repaired,Converted the conjugate pair to exponential form before combining angles.,work-numbers|work-inline
+12,2,g12-ch2-ex2.9-q21,ta,mcq,1,108,1,factorization and root checks,1,compliant,"The roots have cube one and exponent remainder one, so the sum equals −1.",
+12,2,g12-ch2-ex2.9-q22,ta,mcq,1,108,1,angle range and denominators,1,compliant,The four distinct roots of the monic quartic have product one by the even degree sign rule.,work-numbers|work-inline
+12,2,g12-ch2-ex2.9-q23,ta,mcq,1,108,1,"order, signs and products",1,repaired,Factored the determinant and distinguished both signs from the textbook root convention.,
+12,2,g12-ch2-ex2.9-q24,ta,mcq,1,109,1,"givens, intermediate work and conclusion",1,compliant,Unit modulus and reduction by three full turns give argument 2π/3.,work-numbers|work-inline
+12,2,g12-ch2-ex2.9-q25,ta,mcq,1,109,1,"order, signs and products",1,repaired,Expanded the two-by-two minor and kept the zero root of multiplicity three.,work-numbers
 12,2,g12-ch2-ex2.9-q3,ta,mcq,1,107,2,geometric hypotheses,1,excluded,"EN lists z, iz and z+iz. TA omits z.",assessment-hold|no-overlay|prompt-inline|final-numbers
-12,2,g12-ch2-ex2.9-q4,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q5,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q6,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,2,g12-ch2-ex2.9-q7,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,2,g12-ch2-ex2.9-q8,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|final-numbers
-12,2,g12-ch2-ex2.9-q9,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
+12,2,g12-ch2-ex2.9-q4,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,compliant,Conjugating the denominator fixes −2 and negates i.,
+12,2,g12-ch2-ex2.9-q5,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,compliant,The denominator modulus ten is nonzero and the factor powers give 8×25/100.,
+12,2,g12-ch2-ex2.9-q6,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,compliant,Positive modulus permits division in the equation twice the squared modulus equals the modulus.,work-inline
+12,2,g12-ch2-ex2.9-q7,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,repaired,Constructed the boundary point on the ray from the origin through 2−i.,
+12,2,g12-ch2-ex2.9-q8,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,repaired,"Verified both endpoints, English minimum 1 and Tamil maximum 3, preserving the documented key discrepancy.",work-numbers|final-numbers
+12,2,g12-ch2-ex2.9-q9,ta,mcq,1,107,1,"givens, intermediate work and conclusion",1,compliant,The cancellation at unit modulus explicitly excludes −1.,
 12,2,g12-ch2-example-2.1,ta,example,1,67,5,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
 12,2,g12-ch2-example-2.10,ta,example,1,82,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,2,g12-ch2-example-2.11,ta,example,1,83,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
