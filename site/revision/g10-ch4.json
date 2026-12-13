@@ -391,8 +391,8 @@
       "source": "site/data/g10-ch4-concepts.js",
       "type": "formula",
       "intro": {
-        "en": "Every point on the major circular arc above a fixed base sees that base at the exact same vertical angle, so intersecting that arc with a median, altitude, or bisector pins down the triangle.",
-        "ta": "அடிப்பக்கத்தின் மேல் உள்ள பெரிய வட்டவில்லில் அமையும் எல்லாப் புள்ளிகளும் ஒரே உச்சிக்கோணத்தைத் தரும்; அதனுடன் நடுக்கோடு, குத்துக்கோடு அல்லது இருசமவெட்டியை வெட்டினால் முக்கோணம் கிடைக்கும்."
+        "en": "Fix base QR. For an acute angle at P use the major arc, for a right angle a semicircle and for an obtuse angle the minor arc. Exclude Q and R. Keep only points satisfying the second condition.",
+        "ta": "அடிப்பக்கம் QR. P இல் குறுங்கோணம் எனில் பெரிய வில், செங்கோணம் எனில் அரைவட்டம், விரிகோணம் எனில் சிறிய வில் எடுத்துக்கொள்க. Q, R நீங்கலாக இரண்டாம் நிபந்தனையையும் நிறைவு செய்யும் புள்ளிகளைத் தேர்ந்தெடுக்கவும்."
       },
       "rules": [
         "\\angle QPR=\\theta,\\quad 0^\\circ<\\theta<180^\\circ"
@@ -551,8 +551,8 @@
         "\\begin{aligned}\\text{Ceva: }&\\dfrac{BD}{DC}\\cdot\\dfrac{CE}{EA}\\cdot\\dfrac{AF}{FB}=1\\\\\\text{Menelaus: }&\\dfrac{BP}{PC}\\cdot\\dfrac{CQ}{QA}\\cdot\\dfrac{AR}{RB}=-1\\end{aligned}"
       ],
       "conditions": {
-        "en": "Use directed ratios for Menelaus. The three points are collinear. Ceva tests concurrence of the three lines from the vertices.",
-        "ta": "மெனலாஸ் தேற்றத்தில் திசையுள்ள விகிதங்களைப் பயன்படுத்துக. மூன்று புள்ளிகளும் ஒருகோட்டில் அமையும். சீவா தேற்றம் உச்சிகளிலிருந்து செல்லும் கோடுகள் ஒருபுள்ளியில் சந்திப்பதைச் சோதிக்கிறது."
+        "en": "Use interior division points for Ceva and directed ratios for Menelaus. The three points are collinear. Ceva tests concurrence of the three lines from the vertices.",
+        "ta": "சீவா தேற்றத்தில் பக்கங்களின் உட்பிரிவுப் புள்ளிகளை எடுக்கவும். மெனலாஸ் தேற்றத்தில் திசையுள்ள விகிதங்களைப் பயன்படுத்துக. மூன்று புள்ளிகளும் ஒருகோட்டில் அமையும். சீவா தேற்றம் உச்சிகளிலிருந்து செல்லும் கோடுகள் ஒருபுள்ளியில் சந்திப்பதைச் சோதிக்கிறது."
       },
       "verification": "review-pending",
       "applicable": true,

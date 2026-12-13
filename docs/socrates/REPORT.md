@@ -101,15 +101,19 @@ The [numbered review list](numbered-review.csv) locates 209 distinct grade, chap
 
 Added 11 theorem entries. Grade 9 now separates five results about parallelograms. Grade 10 adds subtraction in the Euclidean algorithm, unique factorization and two congruence results. Grade 12 distinguishes uniqueness of a two-sided identity from uniqueness of an inverse. The proof of Theorem 12.2 regroups a product. The revision statement makes associativity explicit and the numerical suite includes a nonassociative counterexample.
 
-Direct English and Tamil page comparisons now cover statements within 48 records, including those 11 additions. The other 15 new comparisons cover chord bisection, cyclic quadrilaterals, six geometry theorems, parallel and skew distances, plane reflection, Rolle’s theorem, the mean value theorem, associativity and two-sided identities and inverses. The audit specifies where only one direction or one part of a combined record was checked.
+Direct English and Tamil page comparisons first covered statements within 48 records, including those 11 additions. The other 15 new comparisons cover chord bisection, cyclic quadrilaterals, six geometry theorems, parallel and skew distances, plane reflection, Rolle’s theorem, the mean value theorem, associativity and two-sided identities and inverses. The audit specifies where only one direction or one part of a combined record was checked.
 
 | Grade | Records with a compared statement | Records without an item comparison |
 | --- | ---: | ---: |
-| 9 | 17 | 81 |
-| 10 | 16 | 98 |
-| 12 | 15 | 178 |
+| 9 | 25 | 73 |
+| 10 | 24 | 90 |
+| 12 | 76 | 117 |
 
-This is statement evidence within 16 formula, 21 theorem, 9 definition, 1 table and 1 rule records. **357 records lack item-specific comparisons.** All remain held for complete syllabus reconciliation and bilingual review. The mathematical test suite now includes 4,950 subtraction pairs, 36,300 congruence tuples and 144 parallelogram cases.
+A further 77 comparisons bring the total to 125 records, including examples from every chapter. These cover statements within 81 formula, 25 theorem, 10 definition, 2 table and 7 rule records. **280 records lack item-specific comparisons.** All remain held for complete syllabus reconciliation and bilingual review. The mathematical test suite now includes 4,950 subtraction pairs, 36,300 congruence tuples and 144 parallelogram cases.
+
+A second mathematical pass found that the Grade 10 triangle construction explanation generalized the 40° illustration to every angle. The revised English and Tamil lesson distinguishes major arcs, semicircles and minor arcs, with endpoints excluded. The interactive diagram varies the angle from 40° to 120°. The regression covers the vertex angle and both bisector angles at 1,547 slider combinations. The Grade 9 example now uses distinct numeric elements for equivalent sets. Grade 12 clarifies the gamma recurrence, interval ordering and the unique output of a binary operation.
+
+The [run on a6274de8](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/49057554307) had a browser-8 runner fail while installing Ubuntu font packages, before browser tests. The local unit suite, 250-route sweep, navigation, state, enlarged text, return paths and staged Cloudflare browser tests passed on that revision. The next push requires its own CI results.
 
 The earlier candidate at 8c600105 passed a fresh 250-case local route sweep, navigation, history, text enlargement, staged Cloudflare browser checks and the independent practice test on both Chromium and WebKit. Its local performance samples added 46,261, 47,855 and 37,371 encoded bytes in grade order. Check the current head and CI separately before release.
 

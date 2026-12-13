@@ -52,8 +52,8 @@
         "F(x)=\\int_{-\\infty}^x f(t)\\,dt,\\qquad f(x)=F'(x)"
       ],
       "conditions": {
-        "en": "The density equals the derivative of the cumulative distribution at continuity points of the density.",
-        "ta": "அடர்த்திச் சார்பு தொடர்ச்சியாக உள்ள புள்ளிகளில் பரவல் சார்பின் வகைக்கெழு அடர்த்திக்குச் சமம்."
+        "en": "Use a ≤ b for interval probabilities. The density equals the derivative of the cumulative distribution at continuity points of the density.",
+        "ta": "இடைவெளி நிகழ்தகவுக்கு a ≤ b என்க. அடர்த்திச் சார்பு தொடர்ச்சியாக உள்ள புள்ளிகளில் பரவல் சார்பின் வகைக்கெழு அடர்த்திக்குச் சமம்."
       },
       "verification": "review-pending",
       "applicable": true,

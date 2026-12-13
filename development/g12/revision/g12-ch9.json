@@ -113,8 +113,8 @@
         "\\int_1^\\infty\\dfrac{dx}{x^p}\\ (p>1),\\qquad \\int_0^1\\dfrac{dx}{x^p}\\ (p<1)"
       ],
       "conditions": {
-        "en": "Use nonnegative integers for n in the factorial formula. Check convergence separately at each improper endpoint.",
-        "ta": "காரணிய விதியில் n குறையற்ற முழு எண். ஒவ்வொரு முறையற்ற முனையிலும் ஒருங்குதலைத் தனியே சோதிக்கவும்."
+        "en": "Use nonnegative integers for n in the factorial formula. Use s > 0 in the gamma recurrence. Check convergence separately at each improper endpoint.",
+        "ta": "காரணிய விதியில் n குறையற்ற முழு எண். காமா சார்பின் மீள்விதிக்கு s > 0 என்க. ஒவ்வொரு முறையற்ற முனையிலும் ஒருங்குதலைத் தனியே சோதிக்கவும்."
       },
       "verification": "review-pending",
       "applicable": true,

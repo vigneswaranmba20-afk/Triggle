@@ -967,16 +967,16 @@ window.TRIGGLE_G10_CH4_PATH={
         "ta": "அடிப்பக்கம், உச்சிக்கோணம் மற்றும் நடுக்கோடு/குத்துயரம்/இருசமவெட்டி கொண்டு முக்கோணம் வரைதல்"
       },
       "firstGlance": {
-        "en": "Every point on the major circular arc above a fixed base sees that base at the exact same vertical angle, so intersecting that arc with a median, altitude, or bisector pins down the triangle.",
-        "ta": "அடிப்பக்கத்தின் மேல் உள்ள பெரிய வட்டவில்லில் அமையும் எல்லாப் புள்ளிகளும் ஒரே உச்சிக்கோணத்தைத் தரும்; அதனுடன் நடுக்கோடு, குத்துக்கோடு அல்லது இருசமவெட்டியை வெட்டினால் முக்கோணம் கிடைக்கும்."
+        "en": "Fix base QR. For an acute angle at P use the major arc, for a right angle a semicircle and for an obtuse angle the minor arc. Exclude Q and R. Keep only points satisfying the second condition.",
+        "ta": "அடிப்பக்கம் QR. P இல் குறுங்கோணம் எனில் பெரிய வில், செங்கோணம் எனில் அரைவட்டம், விரிகோணம் எனில் சிறிய வில் எடுத்துக்கொள்க. Q, R நீங்கலாக இரண்டாம் நிபந்தனையையும் நிறைவு செய்யும் புள்ளிகளைத் தேர்ந்தெடுக்கவும்."
       },
       "rule": {
-        "en": "Circumcircle arc holds ∠P = θ constant · Second condition (median / altitude / bisector) fixes P",
-        "ta": "சுற்றுவட்ட வில் ∠P = θ-வை மாறாமல் வைக்கும் · இரண்டாம் நிபந்தனை P-ஐ நிலைநிறுத்தும்"
+        "en": "Choose P on the arc above QR. Draw the tangent ray QX below QR with ∠RQX = θ.",
+        "ta": "QR க்கு மேலுள்ள வில்லில் P ஐத் தேர்வுசெய்க. QR க்குக் கீழே ∠RQX = θ ஆகத் தொடுகதிர் QX ஐ வரைக."
       },
       "math": {
-        "latex": "\\begin{aligned}&\\angle RQX=\\theta,\\;QO\\perp QX\\\\&\\implies\\angle QPR=\\theta\\text{ on major arc }QR\\end{aligned}",
-        "fallback": "With ∠RQX = θ and QO ⟂ QX, every P on the major arc QR has ∠QPR = θ"
+        "latex": "\\begin{aligned}&\\angle RQX=\\theta,\\;QO\\perp QX\\\\&\\implies\\angle QPR=\\theta\\text{ on the upper arc }QR\\end{aligned}",
+        "fallback": "With ∠RQX = θ and QO ⟂ QX, every P on the upper arc QR has ∠QPR = θ"
       },
       "glanceVisual": "triangle-construction",
       "visual": { "kind": "ch4-lab", "id": "triangle-construction" },
@@ -987,7 +987,7 @@ window.TRIGGLE_G10_CH4_PATH={
         },
         "symbols": [
           {
-            "symbol": { "latex": "QO\\perp QX,\\; OG\\perp QR", "fallback": "QO ⟂ QX, OG ⟂ QR" },
+            "symbol": { "latex": "QO\\perp QX,\\; GI\\perp QR", "fallback": "QO ⟂ QX, GI ⟂ QR" },
             "en": "Drawing ∠RQX = θ below the base makes QX tangent to the circumcircle at Q, so the centre O lies where the perpendicular to QX meets the perpendicular bisector of QR.",
             "ta": "அடிப்பக்கத்திற்குக் கீழ் ∠RQX = θ வரைந்து QX-க்குச் செங்குத்தாக QO வரைந்தால், அது QR-இன் செங்குத்து இருசமவெட்டியை சுற்றுவட்ட மையம் O-இல் சந்திக்கும்."
           },
@@ -998,13 +998,13 @@ window.TRIGGLE_G10_CH4_PATH={
           },
           {
             "symbol": { "latex": "\\text{Angle bisector }PD", "fallback": "Angle bisector PD" },
-            "en": "Because equal arcs subtend equal angles, the bisector of ∠QPR always passes through the midpoint I of the lower minor arc QR! Connect I through D to meet the top arc at P.",
+            "en": "Because equal arcs subtend equal angles, the bisector of ∠QPR always passes through the midpoint I of the lower arc QR! Connect I through D to meet the top arc at P.",
             "ta": "சம வில்கள் சம கோணங்களைத் தாங்கும் என்பதால், ∠P-இன் கோண இருசமவெட்டி எப்போதும் கீழ் வில்லின் நடுப்புள்ளி I வழியே செல்லும்; ID-ஐ நீட்டி P-ஐக் காணலாம்."
           }
         ],
         "watchOut": {
-          "en": "Make sure you draw ∠RQX = θ BELOW the base QR, and remember that when you draw the perpendicular QO ⟂ QX upward, O sits inside or above/below the base depending on whether θ < 90° or θ > 90°.",
-          "ta": "கோணம் ∠RQX = θ-வை அடிப்பக்கம் QR-க்குக் கீழ்புறம் வரைய வேண்டும்; அப்போதுதான் மேல் வில் முழுமையாக θ கோணத்தைத் தாங்கும்."
+          "en": "Draw QX below QR. The centre O is above QR for an acute angle, at its midpoint for a right angle and below QR for an obtuse angle.",
+          "ta": "QR க்குக் கீழே QX ஐ வரைக. குறுங்கோணத்திற்கு மையம் O அடிப்பக்கத்திற்கு மேலேயும், செங்கோணத்திற்கு அதன் நடுப்புள்ளியிலும், விரிகோணத்திற்கு அடிப்பக்கத்திற்குக் கீழேயும் அமையும்."
         }
       },
       "proof": {
@@ -1020,14 +1020,14 @@ window.TRIGGLE_G10_CH4_PATH={
           },
           {
             "title": { "en": "2. Alternate Segment Theorem locks ∠QPR = θ", "ta": "2. ஒன்றுவிட்ட துண்டுத் தேற்றம் ∠QPR = θ-வை உறுதிசெய்கிறது" },
-            "math": { "latex": "\\begin{aligned}\\angle QPR&=\\angle RQX=\\theta\\\\&\\text{for every }P\\text{ on major arc }QR\\end{aligned}", "fallback": "∠QPR = ∠RQX = θ for every P on major arc QR" },
+            "math": { "latex": "\\begin{aligned}\\angle QPR&=\\angle RQX=\\theta\\\\&\\text{for every }P\\text{ on the upper arc }QR\\end{aligned}", "fallback": "∠QPR = ∠RQX = θ for every P on the upper arc QR" },
             "reason": {
-              "en": "The angle between tangent QX and chord QR equals the inscribed angle in the opposite (major) segment!",
+              "en": "The angle between tangent QX and chord QR equals the inscribed angle in the opposite segment.",
               "ta": "தொடுகோடு QX-க்கும் நாண் QR-க்கும் இடையேயான கோணம், எதிர் வட்டத்துண்டில் அமையும் கோணம் ∠QPR-க்குச் சமம்."
             }
           },
           {
-            "title": { "en": "3. Bisector passes through minor-arc midpoint I", "ta": "3. கோண இருசமவெட்டி கீழ்வில்லின் நடுப்புள்ளி I வழியே செல்லும்" },
+            "title": { "en": "3. Bisector passes through lower arc midpoint I", "ta": "3. கோண இருசமவெட்டி கீழ்வில்லின் நடுப்புள்ளி I வழியே செல்லும்" },
             "math": { "latex": "\\begin{aligned}\\widehat{QI}&=\\widehat{IR}\\\\\\text{so }\\angle QPI&=\\angle IPR=\\dfrac{\\theta}{2}\\end{aligned}", "fallback": "arc QI = arc IR gives ∠QPI = ∠IPR = θ/2" },
             "reason": {
               "en": "Equal lower arcs QI and IR subtend equal half-angles θ/2 at P, so ray ID automatically locates the exact vertex P.",
@@ -1037,7 +1037,7 @@ window.TRIGGLE_G10_CH4_PATH={
         ]
       },
       "question": {
-        "en": "In Exercise 4.2 Q15–Q16, why do we join the lower minor-arc midpoint I through D on the base to find the third vertex P on the upper circle?",
+        "en": "In Exercise 4.2 Q15–Q16, why do we join the lower arc midpoint I through D on the base to find the third vertex P on the upper arc?",
         "ta": "பயிற்சி 4.2 வினா 15–16-இல் முக்கோணம் வரையும்போது, கீழ் வில்லின் நடுப்புள்ளி I-ஐ D வழியே நீட்டி ஏன் உச்சி P-ஐக் காண்கிறோம்?"
       },
       "questionMath": {
@@ -1061,12 +1061,12 @@ window.TRIGGLE_G10_CH4_PATH={
           "ta": "நடுக்கோட்டு மையம் முக்கோணத்திற்கு உள்ளே இருக்கும். I என்பது சுற்றுவட்டத்தின் கீழ் வில்லின் நடுப்புள்ளியாகும்."
         },
         {
-          "en": "Only the perpendicular bisector line OG passes straight down through I at 90° to QR; line ID is slanted whenever D ≠ G.",
-          "ta": "OG மட்டுமே QR-க்குச் செங்குத்து; D நடுப்புள்ளியில் இல்லாதபோது ID சாய்ந்தே செல்லும்."
+          "en": "The perpendicular bisector GI is perpendicular to QR. Line ID is slanted whenever D ≠ G.",
+          "ta": "GI என்பது QR-க்குச் செங்குத்து. D நடுப்புள்ளியில் இல்லாதபோது ID சாய்ந்தே செல்லும்."
         }
       ],
       "why": {
-        "en": "Because the perpendicular bisector of QR cuts the minor arc at its midpoint I, arc QI equals arc IR. Equal arcs subtend equal inscribed angles at P (∠QPI = ∠IPR), so any line from I through D to P automatically bisects ∠QPR.",
+        "en": "Because the perpendicular bisector of QR cuts the lower arc at its midpoint I, arc QI equals arc IR. Equal arcs subtend equal inscribed angles at P (∠QPI = ∠IPR), so any line from I through D to P automatically bisects ∠QPR.",
         "ta": "QR-இன் செங்குத்து இருசமவெட்டி கீழ் வில்லை நடுப்புள்ளி I-இல் வெட்டுவதால் வில் QI = வில் IR. சம வில்கள் P-இல் சம கோணங்களைத் தாங்குவதால் ID கோடு ∠P-இன் இருசமவெட்டியாகிறது."
       },
       "whyMath": {

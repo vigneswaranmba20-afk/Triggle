@@ -28,8 +28,8 @@
         "a\\equiv b\\pmod m\\iff m\\mid(a-b),\\quad m\\in\\mathbb Z_{>0}"
       ],
       "conditions": {
-        "en": "Closure alone defines a binary operation on S. Associativity, an identity and inverses are separate tests. Boolean matrices must have equal dimensions for entrywise operations.",
-        "ta": "S இல் இருமச் செயலிக்கு அடைவுப் பண்பு வேண்டும். சேர்ப்புப் பண்பு, சமனி, நேர்மாறு ஆகியவற்றைத் தனித்தனியே சோதிக்கவும். உறுப்பு வாரியான செயல்களுக்கு பூலியன் அணிகளின் வரிசை சமமாக வேண்டும்."
+        "en": "A binary operation assigns exactly one element of S to each ordered pair in S × S. Associativity, an identity and inverses are separate tests. Boolean matrices must have equal dimensions for entrywise operations.",
+        "ta": "S × S இல் உள்ள ஒவ்வொரு வரிசைச் சோடிக்கும் S இல் ஒரே ஓர் உறுப்பை இருமச் செயலி ஒதுக்குகிறது. சேர்ப்புப் பண்பு, சமனி, நேர்மாறு ஆகியவற்றைத் தனித்தனியே சோதிக்கவும். உறுப்பு வாரியான செயல்களுக்கு பூலியன் அணிகளின் வரிசை சமமாக வேண்டும்."
       },
       "verification": "review-pending",
       "applicable": true,

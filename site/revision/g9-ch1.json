@@ -179,7 +179,7 @@
             "en": "Equal sets have exactly the same members. Equivalent finite sets have the same count, even if the members differ.",
             "ta": "சம கணங்களில் உறுப்புகள் ஒரேவையாக இருக்கும். சமான முடிவுறு கணங்களின் ஆதி எண்கள் சமம். உறுப்புகள் வேறுபடலாம்."
           },
-          "tex": "\\{1,2\\}\\ne\\{a,b\\},\\quad n(\\{1,2\\})=n(\\{a,b\\})",
+          "tex": "\\{1,2\\}\\ne\\{3,4\\},\\quad n(\\{1,2\\})=n(\\{3,4\\})",
           "type": "definition"
         },
         {

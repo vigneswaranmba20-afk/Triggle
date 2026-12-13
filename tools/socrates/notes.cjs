@@ -54,7 +54,7 @@ const notes={
 'g10-ch4':{
 6:['D lies strictly between B and C. Use the internal bisector at A.','D என்பது B, C ஆகியவற்றுக்கு இடைப்பட்ட புள்ளி. A இல் உள்ள உட்கோண இருசமவெட்டியைப் பயன்படுத்துக.'],
 7:['D must lie between B and C on the opposite side.','எதிர்ப்பக்கத்தில் B, C ஆகியவற்றுக்கு இடையே D இருக்க வேண்டும்.'],
-11:['Use directed ratios for Menelaus. The three points are collinear. Ceva tests concurrence of the three lines from the vertices.','மெனலாஸ் தேற்றத்தில் திசையுள்ள விகிதங்களைப் பயன்படுத்துக. மூன்று புள்ளிகளும் ஒருகோட்டில் அமையும். சீவா தேற்றம் உச்சிகளிலிருந்து செல்லும் கோடுகள் ஒருபுள்ளியில் சந்திப்பதைச் சோதிக்கிறது.']},
+11:['Use interior division points for Ceva and directed ratios for Menelaus. The three points are collinear. Ceva tests concurrence of the three lines from the vertices.','சீவா தேற்றத்தில் பக்கங்களின் உட்பிரிவுப் புள்ளிகளை எடுக்கவும். மெனலாஸ் தேற்றத்தில் திசையுள்ள விகிதங்களைப் பயன்படுத்துக. மூன்று புள்ளிகளும் ஒருகோட்டில் அமையும். சீவா தேற்றம் உச்சிகளிலிருந்து செல்லும் கோடுகள் ஒருபுள்ளியில் சந்திப்பதைச் சோதிக்கிறது.']},
 'g10-ch5':{
 3:['List consecutive vertices around a simple quadrilateral. Take the absolute value only after summing.','தன்னைத்தானே வெட்டாத நாற்கரத்தின் உச்சிகளைச் சுற்று வரிசையில் எழுதுக. கூட்டிய பின்பே தனிமதிப்பு காண்க.'],
 4:['For a vertical line the slope is undefined. Two identical points do not determine a line.','செங்குத்துக் கோட்டின் சாய்வு வரையறுக்கப்படவில்லை. ஒரே புள்ளியை இருமுறை எடுத்தால் கோட்டைத் தீர்மானிக்க இயலாது.'],
@@ -95,13 +95,13 @@ const notes={
 'g12-ch9':{
 0:['n is a positive integer. For a continuous function the left sums approach the integral as n increases without bound.','n மிகை முழு எண். தொடர்ச்சியான சார்புக்கு n முடிவின்றி அதிகரிக்கும்போது இடப்புறக் கூடுதல்கள் தொகையீட்டை அணுகும்.'],
 1:['For continuous f, reversing the bounds reverses the sign. For geometric area use absolute values before integrating.','தொடர்ச்சியான f க்கு எல்லைகளை மாற்றினால் குறி மாறும். வடிவியல் பரப்பிற்குத் தொகையிடும் முன் தனிமதிப்பை எடுக்கவும்.'],
-2:['Use nonnegative integers for n in the factorial formula. Check convergence separately at each improper endpoint.','காரணிய விதியில் n குறையற்ற முழு எண். ஒவ்வொரு முறையற்ற முனையிலும் ஒருங்குதலைத் தனியே சோதிக்கவும்.'],
+2:['Use nonnegative integers for n in the factorial formula. Use s > 0 in the gamma recurrence. Check convergence separately at each improper endpoint.','காரணிய விதியில் n குறையற்ற முழு எண். காமா சார்பின் மீள்விதிக்கு s > 0 என்க. ஒவ்வொரு முறையற்ற முனையிலும் ஒருங்குதலைத் தனியே சோதிக்கவும்.'],
 3:['Subtract lower from upper or left from right. Split where order changes. Use outer radius R ≥ inner radius r ≥ 0. Area uses square units and volume cubic units.','மேலிருந்து கீழையும் வலமிருந்து இடத்தையும் கழிக்கவும். வரிசை மாறும் இடத்தில் பிரிக்கவும். வெளி ஆரம் R ≥ உள் ஆரம் r ≥ 0. பரப்பு சதுர அலகு, கனஅளவு கன அலகு.']},
 'g12-ch10':{1:['Keep equilibrium solutions before dividing. Use continuous coefficients on the chosen interval and positive volume in a mixing model.','வகுக்கும் முன் சமநிலைத் தீர்வுகளைக் குறிக்கவும். தேர்ந்த இடைவெளியில் தொடர்ச்சியான கெழுக்களையும் கலவை மாதிரியில் மிகை கனஅளவையும் கொள்க.']},
 'g12-ch11':{
-1:['The density equals the derivative of the cumulative distribution at continuity points of the density.','அடர்த்திச் சார்பு தொடர்ச்சியாக உள்ள புள்ளிகளில் பரவல் சார்பின் வகைக்கெழு அடர்த்திக்குச் சமம்.'],
+1:['Use a ≤ b for interval probabilities. The density equals the derivative of the cumulative distribution at continuity points of the density.','இடைவெளி நிகழ்தகவுக்கு a ≤ b என்க. அடர்த்திச் சார்பு தொடர்ச்சியாக உள்ள புள்ளிகளில் பரவல் சார்பின் வகைக்கெழு அடர்த்திக்குச் சமம்.'],
 2:['Assume a finite second moment for variance. The sum is for a discrete variable.','விலக்க வர்க்கச் சராசரிக்கு இரண்டாம் திருப்புத்திறன் முடிவுற வேண்டும். கூடுதல் தனிநிலை மாறிக்குரியது.'],
 3:['Use n independent trials with the same success probability p, 0 ≤ p ≤ 1. Count k successes, 0 ≤ k ≤ n.','வெற்றி நிகழ்தகவு p மாறாத n சார்பற்ற முயற்சிகள், 0 ≤ p ≤ 1. வெற்றிகளின் எண்ணிக்கை k, 0 ≤ k ≤ n.']},
-'g12-ch12':{0:['Closure alone defines a binary operation on S. Associativity, an identity and inverses are separate tests. Boolean matrices must have equal dimensions for entrywise operations.','S இல் இருமச் செயலிக்கு அடைவுப் பண்பு வேண்டும். சேர்ப்புப் பண்பு, சமனி, நேர்மாறு ஆகியவற்றைத் தனித்தனியே சோதிக்கவும். உறுப்பு வாரியான செயல்களுக்கு பூலியன் அணிகளின் வரிசை சமமாக வேண்டும்.']}
+'g12-ch12':{0:['A binary operation assigns exactly one element of S to each ordered pair in S × S. Associativity, an identity and inverses are separate tests. Boolean matrices must have equal dimensions for entrywise operations.','S × S இல் உள்ள ஒவ்வொரு வரிசைச் சோடிக்கும் S இல் ஒரே ஓர் உறுப்பை இருமச் செயலி ஒதுக்குகிறது. சேர்ப்புப் பண்பு, சமனி, நேர்மாறு ஆகியவற்றைத் தனித்தனியே சோதிக்கவும். உறுப்பு வாரியான செயல்களுக்கு பூலியன் அணிகளின் வரிசை சமமாக வேண்டும்.']}
 };
 module.exports=notes;

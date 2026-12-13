@@ -87,7 +87,24 @@
         "id": "types-r4",
         "topic": "types",
         "type": "definition",
-        "record": "rules/3"
+        "record": "rules/3",
+        "comparison": {
+          "section": "1.4.11",
+          "en": [
+            {
+              "pdf": 17,
+              "printed": 11
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 18,
+              "printed": 12
+            }
+          ],
+          "reason": "For a finite set, two independent inclusion choices per element give the power-set count. Witness enumerates sets of sizes 0 through 8.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "types-empty",
@@ -509,7 +526,24 @@
         "id": "real4-r1",
         "topic": "real4",
         "type": "rule",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "2.5.1",
+          "en": [
+            {
+              "pdf": 64,
+              "printed": 58
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 68,
+              "printed": 62
+            }
+          ],
+          "reason": "Compared the m=1 fractional index identity. For a positive base and a positive integer denominator this is the positive nth root. The candidate raises this identity to an integer power.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "real4-r2",
@@ -745,7 +779,24 @@
         "id": "g9-ch3-factorisation-r1",
         "topic": "g9-ch3-factorisation",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "3.5",
+          "en": [
+            {
+              "pdf": 111,
+              "printed": 105
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 119,
+              "printed": 113
+            }
+          ],
+          "reason": "Multiplication gives the same middle coefficient in either order. The subsection numbers on the printed pages differ (3.5.2 and 3.5.5). Witness expands all integer choices from −3 to 3.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g9-ch3-polynomial-division-r1",
@@ -1262,7 +1313,24 @@
         "id": "g9-ch5-section-5.6-r1",
         "topic": "g9-ch5-section-5.6",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "5.6",
+          "en": [
+            {
+              "pdf": 217,
+              "printed": 211
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 231,
+              "printed": 225
+            }
+          ],
+          "reason": "Internal division AP:PB = m:n with positive m,n. Travelling m/(m+n) of vector AB gives the weights in the record. The larger weight goes on the opposite endpoint.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g9-ch5-section-5.7-r1",
@@ -1400,7 +1468,24 @@
         "id": "g9-ch6-section-6.3-r1",
         "topic": "g9-ch6-section-6.3",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "6.3",
+          "en": [
+            {
+              "pdf": 239,
+              "printed": 233
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 253,
+              "printed": 247
+            }
+          ],
+          "reason": "Each acute angle has the same hypotenuse. Its opposite side is the adjacent side of its complement. This compares the sine and cosine line only.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g9-ch6-section-6.3-r2",
@@ -1502,7 +1587,24 @@
         "id": "g9-ch7-heron-r1",
         "topic": "g9-ch7-heron",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "7.2",
+          "en": [
+            {
+              "pdf": 255,
+              "printed": 249
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 269,
+              "printed": 263
+            }
+          ],
+          "reason": "The area follows by squaring half the product of two sides and the sine of their included angle and substituting the cosine rule. Positive sides and strict triangle inequalities apply. Units are squared.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g9-ch7-quadrilateral-r1",
@@ -1646,7 +1748,28 @@
         "id": "g9-stats-median-r1",
         "topic": "g9-stats-median",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "8.5",
+          "en": [
+            {
+              "pdf": 285,
+              "printed": 279
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 301,
+              "printed": 295
+            },
+            {
+              "pdf": 302,
+              "printed": 296
+            }
+          ],
+          "reason": "Checked both odd and even positions in sorted data. Substituting n=2k+1 or 2k gives the stated indices. Observations must be nonempty and repeated values count separately.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g9-stats-mode-r1",
@@ -1784,7 +1907,24 @@
         "id": "probability-5-r1",
         "topic": "probability-5",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "9.5",
+          "en": [
+            {
+              "pdf": 306,
+              "printed": 300
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 323,
+              "printed": 317
+            }
+          ],
+          "reason": "An event and its complement are disjoint and exhaustive. Additivity yields the identity including probability zero and one.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       }
     ],
     "status": "chapter opening checked, exhaustive item reconciliation pending",
@@ -1898,7 +2038,24 @@
         "id": "g10-ch1-section-3-r2",
         "topic": "g10-ch1-section-3",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "1.3",
+          "en": [
+            {
+              "pdf": 9,
+              "printed": 3
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 9,
+              "printed": 3
+            }
+          ],
+          "reason": "For finite sets, pair each first coordinate with each second one exactly once. If either set is empty there are zero pairs.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch1-section-4-r1",
@@ -2102,13 +2259,47 @@
         "id": "g10-ch2-division-r1",
         "topic": "g10-ch2-division",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 1",
+          "en": [
+            {
+              "pdf": 43,
+              "printed": 37
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 44,
+              "printed": 38
+            }
+          ],
+          "reason": "For positive integers the floor of a/b gives an integer quotient. Any two admissible remainders differ by a multiple of b smaller than b in absolute value and must coincide.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch2-gcd-r1",
         "topic": "g10-ch2-gcd",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 2",
+          "en": [
+            {
+              "pdf": 45,
+              "printed": 39
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 46,
+              "printed": 40
+            }
+          ],
+          "reason": "For positive integers with a=bq+r, a common divisor of a,b divides r and one of b,r divides a. Identical divisor sets imply equal greatest divisors.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch2-gcd-subtract",
@@ -2529,7 +2720,24 @@
         "id": "g10-ch3-quad-solve-r1",
         "topic": "g10-ch3-quad-solve",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "3.6",
+          "en": [
+            {
+              "pdf": 118,
+              "printed": 112
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 120,
+              "printed": 114
+            }
+          ],
+          "reason": "Completing the square gives (2ax+b)² = b²−4ac. Require nonzero a, and nonnegative discriminant for real roots. Check both signs.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch3-discriminant-r1",
@@ -2721,7 +2929,24 @@
         "id": "g10-ch4-similarity-vs-congruence-r1",
         "topic": "g10-ch4-similarity-vs-congruence",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Definition 1",
+          "en": [
+            {
+              "pdf": 171,
+              "printed": 165
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 175,
+              "printed": 169
+            }
+          ],
+          "reason": "Compared proportional corresponding sides and equality of corresponding angles in Definitions 1 and 2. The vertex order fixes the pairs of sides. A dilation after a rigid motion preserves angles.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch4-similarity-criteria-r1",
@@ -3082,7 +3307,24 @@
         "id": "g10-ch5-general-form-r2",
         "topic": "g10-ch5-general-form",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "5.6",
+          "en": [
+            {
+              "pdf": 236,
+              "printed": 230
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 243,
+              "printed": 237
+            }
+          ],
+          "reason": "Compared the general line equation and requirement that a,b are not both zero. The special case is derived. Set b=0 and divide by nonzero a to obtain the displayed vertical line.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch5-parallel-perpendicular-general-r1",
@@ -3473,7 +3715,32 @@
         "id": "g10-ch7-frustum-surface-volume-r1",
         "topic": "g10-ch7-frustum-surface-volume",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "7.2.7 and 7.3.8",
+          "en": [
+            {
+              "pdf": 286,
+              "printed": 280
+            },
+            {
+              "pdf": 295,
+              "printed": 289
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 295,
+              "printed": 289
+            },
+            {
+              "pdf": 303,
+              "printed": 297
+            }
+          ],
+          "reason": "Compared slant height, lateral and total areas and volume for a right circular frustum. The bases are disks, so add both areas. Subtract similar cone volumes for the volume. At equal radii use the cylinder limit.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch7-volumes-cylinder-cone-r1",
@@ -3682,7 +3949,24 @@
         "id": "g10-ch8-addition-two-r1",
         "topic": "g10-ch8-addition-two",
         "type": "theorem",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "8.6",
+          "en": [
+            {
+              "pdf": 331,
+              "printed": 325
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 343,
+              "printed": 337
+            }
+          ],
+          "reason": "Adding two probabilities counts their intersection twice. Subtract it once. No independence is needed.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g10-ch8-addition-three-r1",
@@ -3811,7 +4095,24 @@
         "id": "lab-0-r2",
         "topic": "lab-0",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "Definition 1.1",
+          "en": [
+            {
+              "pdf": 10,
+              "printed": 2
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 11,
+              "printed": 3
+            }
+          ],
+          "reason": "Compared the transposition in adj(A). A signed minor C_ij goes in position ji in the adjugate of a square matrix. This includes the sign convention in the Tamil note.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "lab-0-matrix",
@@ -3823,19 +4124,70 @@
         "id": "lab-1-r1",
         "topic": "lab-1",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 1.3",
+          "en": [
+            {
+              "pdf": 13,
+              "printed": 5
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 13,
+              "printed": 5
+            }
+          ],
+          "reason": "Compared the invertibility condition for square matrices. An inverse forces nonzero determinant by multiplicativity. Conversely divide the adjugate identity by the nonzero determinant.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "lab-1-r2",
         "topic": "lab-1",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "1.2 Example 1.2",
+          "en": [
+            {
+              "pdf": 13,
+              "printed": 5
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 13,
+              "printed": 5
+            }
+          ],
+          "reason": "Multiplication by the indicated adjugate produces a diagonal matrix with both entries ad−bc. Divide only when nonzero.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "lab-1-adjugate",
         "topic": "lab-1",
         "type": "theorem",
-        "record": "ideas/0"
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Theorem 1.1",
+          "en": [
+            {
+              "pdf": 11,
+              "printed": 3
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 11,
+              "printed": 3
+            }
+          ],
+          "reason": "For a square matrix each diagonal entry is the cofactor expansion of the determinant. Off-diagonal expansions repeat a row or column, giving zero on both products.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "lab-2-r1",
@@ -3865,13 +4217,47 @@
         "id": "lab-6-r1",
         "topic": "lab-6",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 1.11",
+          "en": [
+            {
+              "pdf": 29,
+              "printed": 21
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 31,
+              "printed": 23
+            }
+          ],
+          "reason": "In row echelon form the leading nonzero columns strictly increase. The pivot rows are independent and the zero rows add no dimension.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "lab-7-r1",
         "topic": "lab-7",
         "type": "rule",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 1.14",
+          "en": [
+            {
+              "pdf": 46,
+              "printed": 38
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 50,
+              "printed": 42
+            }
+          ],
+          "reason": "Compared the equality of the two ranks as a criterion for consistency. Adding a column preserves rank exactly when that column is in the column span. Unique versus infinite solutions requires the nullity argument as well.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "lab-7-r2",
@@ -4027,7 +4413,24 @@
         "id": "complex-lab-1-r1",
         "topic": "complex-lab-1",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Definition 2.1",
+          "en": [
+            {
+              "pdf": 63,
+              "printed": 55
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 69,
+              "printed": 61
+            }
+          ],
+          "reason": "Compared rectangular form with real coefficients. Equality of complex numbers fixes both coordinates because the real and imaginary units are independent over the reals.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "complex-lab-1-r2",
@@ -4045,7 +4448,24 @@
         "id": "complex-lab-3-r1",
         "topic": "complex-lab-3",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Definition 2.3",
+          "en": [
+            {
+              "pdf": 68,
+              "printed": 60
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 74,
+              "printed": 66
+            }
+          ],
+          "reason": "Conjugation fixes the real coordinate and changes the sign of the imaginary coordinate. Applying it twice gives the original number.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "complex-lab-3-r2",
@@ -4063,7 +4483,24 @@
         "id": "complex-lab-4-r1",
         "topic": "complex-lab-4",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Definition 2.4",
+          "en": [
+            {
+              "pdf": 74,
+              "printed": 66
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 80,
+              "printed": 72
+            }
+          ],
+          "reason": "The modulus is the nonnegative Euclidean length of the coordinate vector. The right triangle formula also gives zero at the origin.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "complex-lab-4-r2",
@@ -4093,7 +4530,24 @@
         "id": "complex-lab-5-r2",
         "topic": "complex-lab-5",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "Definition 2.5",
+          "en": [
+            {
+              "pdf": 81,
+              "printed": 73
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 87,
+              "printed": 79
+            }
+          ],
+          "reason": "Subtracting a fixed complex centre translates it to zero. A fixed positive modulus of the difference gives exactly the circle.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "complex-lab-6-r1",
@@ -4449,7 +4903,24 @@
         "id": "g12-ch3-conjugate-roots-r1",
         "topic": "g12-ch3-conjugate-roots",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 3.2",
+          "en": [
+            {
+              "pdf": 115,
+              "printed": 107
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 123,
+              "printed": 115
+            }
+          ],
+          "reason": "Conjugation distributes over sums and products and fixes real coefficients. Thus a root and its conjugate both evaluate to zero. A real root is its own conjugate.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch3-conjugate-roots-r2",
@@ -4503,13 +4974,47 @@
         "id": "g12-ch3-reciprocal-equations-r1",
         "topic": "g12-ch3-reciprocal-equations",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "3.8",
+          "en": [
+            {
+              "pdf": 131,
+              "printed": 123
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 142,
+              "printed": 134
+            }
+          ],
+          "reason": "The substitution uses the sum of a nonzero number and its reciprocal. The printed variable y is called t in the card.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch3-reciprocal-equations-r2",
         "topic": "g12-ch3-reciprocal-equations",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "3.8",
+          "en": [
+            {
+              "pdf": 131,
+              "printed": 123
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 142,
+              "printed": 134
+            }
+          ],
+          "reason": "The book uses y for the substitution and the record uses t. Squaring x+1/x gives the cross term 2 for x nonzero. The preceding line gives the restriction.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch3-reciprocal-equations-r3",
@@ -4527,7 +5032,24 @@
         "id": "g12-ch3-descartes-signs-r1",
         "topic": "g12-ch3-descartes-signs",
         "type": "rule",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 3.7",
+          "en": [
+            {
+              "pdf": 133,
+              "printed": 125
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 144,
+              "printed": 136
+            }
+          ],
+          "reason": "Compared real polynomials and sign variations. Subtracting a nonnegative even number from the sign-change count gives the record form. Ignore zero coefficients and count positive roots with multiplicity. For example x²−2x+2 has two changes and no real roots.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch3-descartes-signs-r2",
@@ -4681,7 +5203,24 @@
         "id": "g12-ch4-principal-inverse-branches-r1",
         "topic": "g12-ch4-principal-inverse-branches",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Definition 4.3",
+          "en": [
+            {
+              "pdf": 142,
+              "printed": 134
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 156,
+              "printed": 148
+            }
+          ],
+          "reason": "Sine is strictly increasing on the closed principal interval and takes values −1 and 1 at the endpoints. Both endpoints are included.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch4-principal-inverse-branches-r2",
@@ -4699,7 +5238,24 @@
         "id": "g12-ch4-inverse-cosine-r1",
         "topic": "g12-ch4-inverse-cosine",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Definition 4.4",
+          "en": [
+            {
+              "pdf": 148,
+              "printed": 140
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 162,
+              "printed": 154
+            }
+          ],
+          "reason": "Cosine decreases from 1 to −1 over the closed interval from 0 to π. Both ends are included.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch4-inverse-cosine-r2",
@@ -4717,7 +5273,24 @@
         "id": "g12-ch4-inverse-tangent-r1",
         "topic": "g12-ch4-inverse-tangent",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Definition 4.5",
+          "en": [
+            {
+              "pdf": 153,
+              "printed": 145
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 167,
+              "printed": 159
+            }
+          ],
+          "reason": "Tangent is increasing from negative to positive infinity on the open principal interval. Its vertical asymptotes are excluded.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch4-inverse-tangent-r2",
@@ -4741,7 +5314,24 @@
         "id": "g12-ch4-reciprocal-trig-inverses-r2",
         "topic": "g12-ch4-reciprocal-trig-inverses",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "Definition 4.6",
+          "en": [
+            {
+              "pdf": 157,
+              "printed": 149
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 172,
+              "printed": 164
+            }
+          ],
+          "reason": "Compared the range of inverse cosecant. Taking arcsine of 1/x for |x|≥1 reaches both endpoints of the stated interval but never zero.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch4-reciprocal-trig-inverses-r3",
@@ -4753,13 +5343,47 @@
         "id": "g12-ch4-reciprocal-trig-inverses-r4",
         "topic": "g12-ch4-reciprocal-trig-inverses",
         "type": "formula",
-        "record": "rules/3"
+        "record": "rules/3",
+        "comparison": {
+          "section": "Definition 4.7",
+          "en": [
+            {
+              "pdf": 158,
+              "printed": 150
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 174,
+              "printed": 166
+            }
+          ],
+          "reason": "Compared the range of inverse secant. Taking arccosine of 1/x for |x|≥1 reaches 0 and π and excludes π/2.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch4-reciprocal-trig-inverses-r5",
         "topic": "g12-ch4-reciprocal-trig-inverses",
         "type": "formula",
-        "record": "rules/4"
+        "record": "rules/4",
+        "comparison": {
+          "section": "Definition 4.8",
+          "en": [
+            {
+              "pdf": 160,
+              "printed": 152
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 176,
+              "printed": 168
+            }
+          ],
+          "reason": "The book selects the decreasing cotangent branch between 0 and π. Both endpoints are excluded. In particular zero maps to π/2.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch4-reciprocal-trig-inverses-r6",
@@ -4789,25 +5413,93 @@
         "id": "g12-ch4-inverse-trig-identities-r1",
         "topic": "g12-ch4-inverse-trig-identities",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "4.10 Property V",
+          "en": [
+            {
+              "pdf": 165,
+              "printed": 157
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 181,
+              "printed": 173
+            }
+          ],
+          "reason": "The real domain is [−1,1]. If θ is the principal arcsine, then π/2−θ belongs to [0,π] and its cosine equals x. The next line gives the domain.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch4-inverse-trig-identities-r2",
         "topic": "g12-ch4-inverse-trig-identities",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "4.10 Property V",
+          "en": [
+            {
+              "pdf": 165,
+              "printed": 157
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 181,
+              "printed": 173
+            }
+          ],
+          "reason": "Checked the closed domain [−1,1] of the preceding arcsine plus arccosine identity.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch4-inverse-trig-identities-r3",
         "topic": "g12-ch4-inverse-trig-identities",
         "type": "formula",
-        "record": "rules/2"
+        "record": "rules/2",
+        "comparison": {
+          "section": "4.10 Property V",
+          "en": [
+            {
+              "pdf": 165,
+              "printed": 157
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 181,
+              "printed": 173
+            }
+          ],
+          "reason": "Arctangent has values strictly between −π/2 and π/2. Its complement belongs to (0,π) and has cotangent x for every real x.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch4-inverse-trig-identities-r4",
         "topic": "g12-ch4-inverse-trig-identities",
         "type": "formula",
-        "record": "rules/3"
+        "record": "rules/3",
+        "comparison": {
+          "section": "4.10 Property V",
+          "en": [
+            {
+              "pdf": 165,
+              "printed": 157
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 181,
+              "printed": 173
+            }
+          ],
+          "reason": "For |x|≥1 use the sine and cosine inverse identity on 1/x. Endpoints x=±1 are allowed.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch4-inverse-trig-identities-r5",
@@ -4969,7 +5661,24 @@
         "id": "g12-ch5-circle-tangent-normal-r1",
         "topic": "g12-ch5-circle-tangent-normal",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Definition 5.1",
+          "en": [
+            {
+              "pdf": 181,
+              "printed": 173
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 199,
+              "printed": 191
+            }
+          ],
+          "reason": "Compared the constant-distance definition. The displayed equation follows by squaring the Euclidean distance to the centre with positive radius.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch5-circle-tangent-normal-r2",
@@ -4987,7 +5696,24 @@
         "id": "g12-ch5-focus-and-directrix-r1",
         "topic": "g12-ch5-focus-and-directrix",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Definition 5.2",
+          "en": [
+            {
+              "pdf": 190,
+              "printed": 182
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 208,
+              "printed": 200
+            }
+          ],
+          "reason": "Compared the focus to directrix ratio. Multiply by the perpendicular distance to the line to get the stated equation. The focus must lie off the directrix.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch5-focus-and-directrix-r2",
@@ -5017,7 +5743,24 @@
         "id": "g12-ch5-ellipse-hyperbola-parameters-r4",
         "topic": "g12-ch5-ellipse-hyperbola-parameters",
         "type": "formula",
-        "record": "rules/3"
+        "record": "rules/3",
+        "comparison": {
+          "section": "5.6.1",
+          "en": [
+            {
+              "pdf": 210,
+              "printed": 202
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 229,
+              "printed": 221
+            }
+          ],
+          "reason": "For y²=4ax, a>0, the normal at (at²,2at) has slope −t. It passes through the parametrized point and also yields y=0 at the vertex.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch5-ellipse-hyperbola-parameters-r5",
@@ -5192,19 +5935,70 @@
         "id": "g12-ch6-cross-and-triple-products-r3",
         "topic": "g12-ch6-cross-and-triple-products",
         "type": "formula",
-        "record": "rules/2"
+        "record": "rules/2",
+        "comparison": {
+          "section": "Theorem 6.8",
+          "en": [
+            {
+              "pdf": 246,
+              "printed": 238
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 268,
+              "printed": 260
+            }
+          ],
+          "reason": "Compared the order of both cross products and the two terms. Expansion in components gives b(a·c)−c(a·b), consistent with the 729 vector cases.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch6-cross-and-triple-products-jacobi",
         "topic": "g12-ch6-cross-and-triple-products",
         "type": "theorem",
-        "record": "ideas/0"
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Theorem 6.9",
+          "en": [
+            {
+              "pdf": 247,
+              "printed": 239
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 269,
+              "printed": 261
+            }
+          ],
+          "reason": "Cyclically permuting the vector triple product expansion cancels like terms because the scalar product is symmetric.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch6-cross-and-triple-products-lagrange",
         "topic": "g12-ch6-cross-and-triple-products",
         "type": "theorem",
-        "record": "ideas/1"
+        "record": "ideas/1",
+        "comparison": {
+          "section": "Theorem 6.10",
+          "en": [
+            {
+              "pdf": 248,
+              "printed": 240
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 269,
+              "printed": 261
+            }
+          ],
+          "reason": "The revision identity is the special case of the printed four-vector determinant with c=a and d=b. The diagonal product minus the off-diagonal product gives the squared norm.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch6-lines-planes-and-reflection-r1",
@@ -5268,7 +6062,24 @@
         "id": "g12-ch6-lines-planes-and-reflection-r5",
         "topic": "g12-ch6-lines-planes-and-reflection",
         "type": "formula",
-        "record": "rules/4"
+        "record": "rules/4",
+        "comparison": {
+          "section": "Theorem 6.22",
+          "en": [
+            {
+              "pdf": 280,
+              "printed": 272
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 306,
+              "printed": 298
+            }
+          ],
+          "reason": "Both plane equations vanish on the intersection line. The printed parameter λ is the case α=1, β=λ. Homogeneous coefficients not both zero include the second plane as well.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch6-lines-planes-and-reflection-r6",
@@ -5454,7 +6265,24 @@
         "id": "g12-ch7-secant-to-tangent-r2",
         "topic": "g12-ch7-secant-to-tangent",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "Definition 7.1",
+          "en": [
+            {
+              "pdf": 13,
+              "printed": 9
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 13,
+              "printed": 9
+            }
+          ],
+          "reason": "Compared the geometric tangent definition. The equation uses point-slope form with a finite derivative at the point. It does not require the tangent to meet the entire curve only once.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch7-secant-to-tangent-r3",
@@ -5536,7 +6364,24 @@
         "id": "g12-ch7-series-and-indeterminate-forms-r1",
         "topic": "g12-ch7-series-and-indeterminate-forms",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 7.5",
+          "en": [
+            {
+              "pdf": 26,
+              "printed": 22
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 27,
+              "printed": 23
+            }
+          ],
+          "reason": "Checked coefficients through degree two only. The local quadratic approximation holds for C² functions. Smoothness alone does not justify equality to an infinite Taylor series, as the smooth extension of exp(−1/x²) by zero shows.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch7-series-and-indeterminate-forms-r2",
@@ -5554,7 +6399,24 @@
         "id": "g12-ch7-extrema-and-curve-sketching-r1",
         "topic": "g12-ch7-extrema-and-curve-sketching",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 7.13",
+          "en": [
+            {
+              "pdf": 46,
+              "printed": 42
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 48,
+              "printed": 44
+            }
+          ],
+          "reason": "At a stationary point with the stated differentiability, positive second derivative gives a local minimum and negative gives a local maximum. Zero is inconclusive, as x⁴ and −x⁴ show.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch7-extrema-and-curve-sketching-r2",
@@ -5722,19 +6584,70 @@
         "id": "g12-ch8-differentials-and-linearization-r1",
         "topic": "g12-ch8-differentials-and-linearization",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Definition 8.1",
+          "en": [
+            {
+              "pdf": 64,
+              "printed": 60
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 68,
+              "printed": 64
+            }
+          ],
+          "reason": "For differentiability at an interior point a, the linear approximation has the value and slope of the function there.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch8-differentials-and-linearization-r2",
         "topic": "g12-ch8-differentials-and-linearization",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "Definition 8.4",
+          "en": [
+            {
+              "pdf": 69,
+              "printed": 65
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 72,
+              "printed": 68
+            }
+          ],
+          "reason": "Compared dy with the actual increment for dx=Δx. For the square function the difference is dx².",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch8-differentials-and-linearization-r3",
         "topic": "g12-ch8-differentials-and-linearization",
         "type": "formula",
-        "record": "rules/2"
+        "record": "rules/2",
+        "comparison": {
+          "section": "Definition 8.10",
+          "en": [
+            {
+              "pdf": 84,
+              "printed": 80
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 88,
+              "printed": 84
+            }
+          ],
+          "reason": "The linear approximation uses both partials at the point. Differentiability ensures a first-order remainder negligible relative to the displacement length.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch8-differentials-and-linearization-r4",
@@ -5746,7 +6659,24 @@
         "id": "g12-ch8-two-variable-limits-r1",
         "topic": "g12-ch8-two-variable-limits",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "8.4 Example 8.9",
+          "en": [
+            {
+              "pdf": 76,
+              "printed": 72
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 80,
+              "printed": 76
+            }
+          ],
+          "reason": "Compared the quotient away from the origin. The book separately sets the value there to zero. On the diagonal the quotient is 1/2 and on the horizontal axis it is zero, so no extension makes it continuous.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch8-two-variable-limits-r2",
@@ -5758,13 +6688,47 @@
         "id": "g12-ch8-partial-derivative-slices-r1",
         "topic": "g12-ch8-partial-derivative-slices",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 8.2",
+          "en": [
+            {
+              "pdf": 86,
+              "printed": 82
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 90,
+              "printed": 86
+            }
+          ],
+          "reason": "The one-parameter chain rule is the gradient dotted with the velocity. Outer differentiability is needed for this argument, since existence of partials alone is insufficient.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch8-partial-derivative-slices-r2",
         "topic": "g12-ch8-partial-derivative-slices",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "Theorem 8.3",
+          "en": [
+            {
+              "pdf": 87,
+              "printed": 83
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 91,
+              "printed": 87
+            }
+          ],
+          "reason": "For the derivative in the first parameter hold the second fixed and use the one-variable chain rule along this path with differentiable outer function.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch8-partial-derivative-slices-r3",
@@ -5776,7 +6740,24 @@
         "id": "g12-ch8-partial-derivative-slices-r4",
         "topic": "g12-ch8-partial-derivative-slices",
         "type": "formula",
-        "record": "rules/3"
+        "record": "rules/3",
+        "comparison": {
+          "section": "Theorem 8.4",
+          "en": [
+            {
+              "pdf": 89,
+              "printed": 85
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 93,
+              "printed": 89
+            }
+          ],
+          "reason": "With continuous partials, differentiate the two-variable homogeneity identity with respect to scale at t=1 to obtain Euler’s relation.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch8-partial-derivative-slices-r5",
@@ -5903,7 +6884,24 @@
         "id": "g12-ch9-signed-area-and-definite-integral-r1",
         "topic": "g12-ch9-signed-area-and-definite-integral",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 9.2",
+          "en": [
+            {
+              "pdf": 102,
+              "printed": 98
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 107,
+              "printed": 103
+            }
+          ],
+          "reason": "For continuous f on the closed interval with antiderivative F, integration gives the value at the upper endpoint minus that at the lower. An additive constant cancels.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch9-signed-area-and-definite-integral-r2",
@@ -5957,7 +6955,24 @@
         "id": "g12-ch9-improper-reduction-gamma-integrals-r1",
         "topic": "g12-ch9-improper-reduction-gamma-integrals",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "9.6 Reduction Formula I",
+          "en": [
+            {
+              "pdf": 121,
+              "printed": 117
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 126,
+              "printed": 122
+            }
+          ],
+          "reason": "For integer n≥2 integrate by parts on [0,π/2]. The endpoint term vanishes. This yields I_n=(n−1)(I_(n−2)−I_n), which rearranges to the displayed recurrence.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch9-improper-reduction-gamma-integrals-r2",
@@ -5969,7 +6984,24 @@
         "id": "g12-ch9-improper-reduction-gamma-integrals-r3",
         "topic": "g12-ch9-improper-reduction-gamma-integrals",
         "type": "formula",
-        "record": "rules/2"
+        "record": "rules/2",
+        "comparison": {
+          "section": "Definition 9.1",
+          "en": [
+            {
+              "pdf": 125,
+              "printed": 121
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 130,
+              "printed": 126
+            }
+          ],
+          "reason": "For real s>0 the power in the gamma integral is integrable near zero and exponential decay ensures convergence at infinity.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch9-improper-reduction-gamma-integrals-r4",
@@ -6151,13 +7183,47 @@
         "id": "g12-ch10-differential-equation-families-r1",
         "topic": "g12-ch10-differential-equation-families",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Definition 10.10",
+          "en": [
+            {
+              "pdf": 159,
+              "printed": 155
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 167,
+              "printed": 163
+            }
+          ],
+          "reason": "An original first-order example of the definition. Differentiating x²+C returns 2x and the general family on an interval has one arbitrary constant.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch10-differential-equation-families-r2",
         "topic": "g12-ch10-differential-equation-families",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "Definition 10.11",
+          "en": [
+            {
+              "pdf": 159,
+              "printed": 155
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 167,
+              "printed": 163
+            }
+          ],
+          "reason": "An example of particular solution. Substitution of the initial value at zero into x²+C fixes the constant to c.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch10-first-order-ode-methods-r1",
@@ -6181,7 +7247,28 @@
         "id": "g12-ch10-first-order-ode-methods-r4",
         "topic": "g12-ch10-first-order-ode-methods",
         "type": "formula",
-        "record": "rules/3"
+        "record": "rules/3",
+        "comparison": {
+          "section": "10.7",
+          "en": [
+            {
+              "pdf": 170,
+              "printed": 166
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 179,
+              "printed": 175
+            },
+            {
+              "pdf": 180,
+              "printed": 176
+            }
+          ],
+          "reason": "With continuous coefficients, μ is the positive exponential of an antiderivative of P. The product derivative (μy)′ equals μQ. Integrate including the arbitrary constant then divide by μ.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch10-first-order-ode-methods-r5",
@@ -6199,7 +7286,24 @@
         "id": "g12-ch10-first-order-ode-methods-homogeneous",
         "topic": "g12-ch10-first-order-ode-methods",
         "type": "rule",
-        "record": "ideas/0"
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Theorem 10.1",
+          "en": [
+            {
+              "pdf": 167,
+              "printed": 163
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 176,
+              "printed": 172
+            }
+          ],
+          "reason": "For x≠0, y=vx gives y′=v+xv′. This yields the displayed separable equation. Check F(v)=v for constant ratios before dividing.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       }
     ],
     "status": "chapter opening checked, exhaustive item reconciliation pending",
@@ -6331,19 +7435,70 @@
         "id": "g12-ch11-random-variables-and-mass-r1",
         "topic": "g12-ch11-random-variables-and-mass",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 11.1",
+          "en": [
+            {
+              "pdf": 189,
+              "printed": 185
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 200,
+              "printed": 196
+            }
+          ],
+          "reason": "Compared Definition 11.3 and Theorem 11.1. The events X=x partition the discrete support, so their masses are nonnegative and sum to one.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch11-random-variables-and-mass-r2",
         "topic": "g12-ch11-random-variables-and-mass",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "Definition 11.4",
+          "en": [
+            {
+              "pdf": 191,
+              "printed": 187
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 203,
+              "printed": 199
+            }
+          ],
+          "reason": "Adding disjoint masses for values no greater than t includes any atom at t. Renaming the summation index leaves both definitions unchanged.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch11-density-and-cumulative-probability-r1",
         "topic": "g12-ch11-density-and-cumulative-probability",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Theorem 11.2",
+          "en": [
+            {
+              "pdf": 199,
+              "printed": 195
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 211,
+              "printed": 207
+            }
+          ],
+          "reason": "Compared Definition 11.6 and Theorem 11.2. The integral over the real line gives total probability one. Use a nonnegative density.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch11-density-and-cumulative-probability-r2",
@@ -6355,19 +7510,70 @@
         "id": "g12-ch11-density-and-cumulative-probability-r3",
         "topic": "g12-ch11-density-and-cumulative-probability",
         "type": "formula",
-        "record": "rules/2"
+        "record": "rules/2",
+        "comparison": {
+          "section": "Definition 11.7",
+          "en": [
+            {
+              "pdf": 200,
+              "printed": 196
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 211,
+              "printed": 207
+            }
+          ],
+          "reason": "Integrated the density from negative infinity to the evaluation point. The derivative identity on the card holds at continuity points by the fundamental theorem of calculus.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch11-expectation-and-variance-r1",
         "topic": "g12-ch11-expectation-and-variance",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Definition 11.8",
+          "en": [
+            {
+              "pdf": 208,
+              "printed": 204
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 220,
+              "printed": 216
+            }
+          ],
+          "reason": "Compared the discrete branch of the displayed expectation definition. The sum weights each value by its mass and assumes a well-defined expectation.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch11-expectation-and-variance-r2",
         "topic": "g12-ch11-expectation-and-variance",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "Definition 11.9",
+          "en": [
+            {
+              "pdf": 209,
+              "printed": 205
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 221,
+              "printed": 217
+            }
+          ],
+          "reason": "For a finite second moment, expanding the squared deviation in the definition gives E[X²]−2μE[X]+μ², which reduces to E[X²]−μ².",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch11-expectation-and-variance-r3",
@@ -6385,13 +7591,47 @@
         "id": "g12-ch11-bernoulli-and-binomial-r1",
         "topic": "g12-ch11-bernoulli-and-binomial",
         "type": "formula",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Definition 11.12",
+          "en": [
+            {
+              "pdf": 218,
+              "printed": 214
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 230,
+              "printed": 226
+            }
+          ],
+          "reason": "Choose k out of n independent trials for success and multiply by the common probability of the resulting sequence. At p=0 or p=1 use the corresponding degenerate distribution.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch11-bernoulli-and-binomial-r2",
         "topic": "g12-ch11-bernoulli-and-binomial",
         "type": "formula",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "11.6",
+          "en": [
+            {
+              "pdf": 218,
+              "printed": 214
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 230,
+              "printed": 226
+            }
+          ],
+          "reason": "A sum of n independent indicators with the same success probability p has mean np and variance np(1−p). The witness compares this with the distribution for small n.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       }
     ],
     "status": "chapter opening checked, exhaustive item reconciliation pending",
@@ -6545,13 +7785,47 @@
         "id": "g12-ch12-binary-operations-and-modular-arithmetic-r3",
         "topic": "g12-ch12-binary-operations-and-modular-arithmetic",
         "type": "formula",
-        "record": "rules/2"
+        "record": "rules/2",
+        "comparison": {
+          "section": "Definition 12.4",
+          "en": [
+            {
+              "pdf": 235,
+              "printed": 231
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 250,
+              "printed": 246
+            }
+          ],
+          "reason": "For equal-size Boolean matrices the join is one when either entry is one. Enumeration on {0,1}² gives the entrywise maximum.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch12-binary-operations-and-modular-arithmetic-r4",
         "topic": "g12-ch12-binary-operations-and-modular-arithmetic",
         "type": "formula",
-        "record": "rules/3"
+        "record": "rules/3",
+        "comparison": {
+          "section": "Definition 12.5",
+          "en": [
+            {
+              "pdf": 236,
+              "printed": 232
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 250,
+              "printed": 246
+            }
+          ],
+          "reason": "For equal-size Boolean matrices the meet is one exactly when both entries are one. Enumeration gives the entrywise minimum.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch12-binary-operations-and-modular-arithmetic-r5",
@@ -6615,13 +7889,47 @@
         "id": "g12-ch12-truth-tables-and-equivalence-r1",
         "topic": "g12-ch12-truth-tables-and-equivalence",
         "type": "rule",
-        "record": "rules/0"
+        "record": "rules/0",
+        "comparison": {
+          "section": "Definition 12.13",
+          "en": [
+            {
+              "pdf": 244,
+              "printed": 240
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 259,
+              "printed": 255
+            }
+          ],
+          "reason": "The only false case for the conditional is p true and q false. This is also the only false case for (not p) or q.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch12-truth-tables-and-equivalence-r2",
         "topic": "g12-ch12-truth-tables-and-equivalence",
         "type": "rule",
-        "record": "rules/1"
+        "record": "rules/1",
+        "comparison": {
+          "section": "Definition 12.14",
+          "en": [
+            {
+              "pdf": 245,
+              "printed": 241
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 261,
+              "printed": 257
+            }
+          ],
+          "reason": "The two conditional statements both hold exactly when the truth values agree. This matches the definition of the biconditional in both editions.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       },
       {
         "id": "g12-ch12-truth-tables-and-equivalence-r3",
@@ -6639,7 +7947,40 @@
         "id": "g12-ch12-truth-tables-and-equivalence-logic-table",
         "topic": "g12-ch12-truth-tables-and-equivalence",
         "type": "table",
-        "record": "ideas/0"
+        "record": "ideas/0",
+        "comparison": {
+          "section": "Definitions 12.12–12.14",
+          "en": [
+            {
+              "pdf": 243,
+              "printed": 239
+            },
+            {
+              "pdf": 244,
+              "printed": 240
+            },
+            {
+              "pdf": 245,
+              "printed": 241
+            }
+          ],
+          "ta": [
+            {
+              "pdf": 258,
+              "printed": 254
+            },
+            {
+              "pdf": 259,
+              "printed": 255
+            },
+            {
+              "pdf": 261,
+              "printed": 257
+            }
+          ],
+          "reason": "Compared Definitions 12.12–12.14 and the connective tables. In row order TT, TF, FT, FF the columns for AND, OR, implication and equivalence are 1000, 1110, 1011 and 1001 respectively.",
+          "status": "Bilingual page images compared for this statement only. Lesson review pending."
+        }
       }
     ],
     "status": "chapter opening checked, exhaustive item reconciliation pending",
