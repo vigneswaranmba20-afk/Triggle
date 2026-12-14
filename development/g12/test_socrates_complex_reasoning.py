@@ -14,6 +14,7 @@ class ComplexReasoning(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.work = additions()
+        cls.rows = {r['id']:r for r in content() if r['chapter']==2}
         script = """const fs=require('fs'), vm=require('vm'), s={window:{}};
         vm.runInNewContext(fs.readFileSync(process.argv[1],'utf8'),s);
         const data=Object.entries(s.window.SocratesGrade12)
@@ -26,10 +27,10 @@ class ComplexReasoning(unittest.TestCase):
         excluded = json.loads((Path(HERE).parents[1] / 'docs/curriculum/guru/excluded.json').read_text())
         expected = {r['id'] for r in content() if r['chapter'] == 2} - set(excluded)
         self.assertEqual(set(self.work), expected)
-        self.assertEqual(len(expected), 142)
+        self.assertEqual(len(expected), 148)
         for rid, groups in self.work.items():
             for step, notes in groups.items():
-                source = self.items[rid]['steps'][step-1]['math']
+                source = self.items.get(rid, {'steps': self.rows[rid]['quick']})['steps'][step-1]['math']
                 cursor = 0
                 for note in notes:
                     offset = note.get('at', 0)
@@ -81,3 +82,127 @@ class ComplexReasoning(unittest.TestCase):
             self.assertEqual(simplify(det/3), -sign*I*sqrt(3))
             D = Matrix([[x+1,w,w**2],[w,x+w**2,1],[w**2,1,x+w]]).det()
             self.assertEqual(expand(D), x**3)
+
+    def test_bilingual_equations_and_print_exceptions(self):
+        import re
+        def inline(text):
+            return sorted(re.findall('«([^»]+)»',text))
+        for rid, row in self.rows.items():
+            overlay = self.items.get(rid)
+            blocks = row['deep'] + [b for notes in self.work[rid].values() for b in notes]
+            if overlay:
+                for i, step in enumerate(overlay['steps'],1):
+                    blocks.append(dict(en=step['en'],ta=row.get('detailedTamil',{}).get(i,step['ta'])))
+                for field in ['plan','check']:
+                    blocks.append(dict(en=overlay[field+'En'],ta=overlay[field+'Ta']))
+            else:
+                blocks.extend(row['quick'])
+            for block in blocks:
+                self.assertEqual(inline(block['en']), inline(block['ta']), (rid,block))
+        self.assertEqual(len(self.rows),148)
+        self.assertEqual(sum(r.get('kind')=='textbook-example' for r in self.rows.values()),36)
+        self.assertEqual(set(self.rows)-set(self.items), {
+            'g12-ch2-ex2.7-q3-ii','g12-ch2-ex2.9-q3',
+            *('g12-ch2-ex2.8-q4-'+i for i in ['i','ii','iii','iv'])})
+        self.assertEqual(self.rows['g12-ch2-ex2.9-q8']['correctByLanguage'],{'ta':[3]})
+        self.assertEqual(self.rows['g12-ch2-ex2.9-q3']['assessmentHold'],['ta'])
+
+    def test_inverse_tangent_half_turns(self):
+        from math import atan, pi, prod
+        from itertools import product
+        for factors in product([1+1j, -3+2j, -1-1j, -2, 2-3j], repeat=3):
+            z=prod(factors)
+            if not z.real:
+                continue  # Printed quotient is undefined.
+            def turns(u):
+                return 0 if u.real>0 else 1 if u.imag>=0 else -1
+            diff=sum(atan(u.imag/u.real) for u in factors)-atan(z.imag/z.real)
+            self.assertAlmostEqual(diff/pi,round(diff/pi))
+            self.assertEqual(round(diff/pi)%2,(turns(z)-sum(map(turns,factors)))%2)
+        self.assertEqual((1+1j)**3,-2+2j)
+
+    def test_independent_sign_choices(self):
+        from math import pi, sin, cos
+        from cmath import exp
+        from itertools import product
+        for a,b in [(pi/3,pi/3),(-pi/5,2*pi/3),(0,pi)]:
+            for s,t in product([1,-1],repeat=2):
+                x,y=exp(1j*s*a),exp(1j*t*b)
+                self.assertAlmostEqual(x+1/x,2*cos(a))
+                self.assertAlmostEqual(y+1/y,2*cos(b))
+                self.assertAlmostEqual(x/y+y/x,2*cos(s*a-t*b))
+                self.assertAlmostEqual(x*y-1/(x*y),2j*sin(s*a+t*b))
+                for m,n in [(1,1),(2,3),(-1,0)]:
+                    u,v=x**m/y**n,x**m*y**n
+                    self.assertAlmostEqual(u-1/u,2j*sin(s*m*a-t*n*b))
+                    self.assertAlmostEqual(v+1/v,2*cos(s*m*a+t*n*b))
+
+    def test_circle_and_quotient(self):
+        x,y=symbols('x y',real=True)
+        form=(x+Rational(1,4))**2+(y-Rational(1,2))**2-Rational(5,16)
+        z=x+I*y
+        self.assertEqual(expand(2*form),2*x*x+2*y*y+x-2*y)
+        self.assertEqual(simplify(((2*z+1)*conjugate(I*z+1)).as_real_imag()[1]+2*form),0)
+        self.assertEqual(simplify((2+I)/(-1+2*I)),-I)
+        self.assertIn(r'\frac{-5i}{5}=-i', ' '.join(self.work['g12-ch2-example-2.10'][1][-1]['math']))
+
+    def test_worked_example_witnesses(self):
+        """Independent checks of the 36 examples. Samples supplement the general proofs."""
+        from cmath import exp, phase
+        from math import pi, sqrt, prod, sin, cos
+        def cis(t):
+            return exp(1j*t)
+        j=1j
+        r=sqrt(3)
+        w=(-1+r*j)/2
+        def check(index, *cases):
+            rid='g12-ch2-example-2.'+str(index)
+            self.assertIn(rid,self.work)
+            for actual, expected in cases:
+                self.assertAlmostEqual(actual,expected,msg=rid)
+        check(1,(j**7,-j),(j**(1729%4),j),(j**(-1924%4)+j**(2018%4),0),
+              (sum(j**n for n in range(1,103)),j-1),(prod(j**n for n in range(1,41)),1))
+        check(2,((2+j)*2+1-j+2*j-3,2-1+2*j+1+j))
+        check(3,((5-12j)*(-33+56j)/169,3+4j))
+        check(4,(((1+j)/(1-j))**3-((1-j)/(1+j))**3,-2j))
+        check(5,((5+3j)/(2-2j),(1+4j)/2))
+        check(6,((6+4j)*(5-12j)/26,3-2j))
+        check(7,((2+3j)*(1-j)*(5-j)/26,1))
+        check(8,(((2+j*r)**10+(2-j*r)**10).imag,0),
+              ((19+9j)/(5-3j),2+3j),((8+j)/(1+2j),2-3j))
+        a,b,c=3+4j,5-12j,6+8j
+        check(9,*zip(map(abs,[a,b,c,a+b,b-c,a+c]),[5,13,10,8*sqrt(2),sqrt(401),15]))
+        check(10,((2+j)/(-1+2j),-j),(abs((1-j)*(2+3j)*(-3+4j)),5*sqrt(26)),
+              (abs(j*(2+j)**3/(1+j)**2),5*sqrt(5)/2))
+        check(11,(max([j,-2+j,3],key=abs),3))
+        check(12,(abs(sum(1/x for x in (1,j,-1))),1))
+        check(13,*[(abs(3+4j+s*2*(3+4j)/5),5+2*s) for s in (-1,1)])
+        check(14,(abs(1-w),r),(abs(w-w*w),r),(abs(w*w-1),r))
+        a,b,c=2,2j,-2
+        check(15,(abs((a*b+b*c+c*a)/(a+b+c)),2))
+        check(16,*[(x*x,x.conjugate()) for x in (0,1,w,w*w)])
+        check(17,*[((s*sqrt(2)*(2-j))**2,6-8j) for s in (1,-1)])
+        a=3+2j
+        check(18,(abs(a)**2,13),(abs(j*a)**2,13),(abs(a-j*a)**2,26))
+        for t in (0,pi/7,pi/2,pi):
+            check(19,(abs(3*((5-j)/3+4*cis(t)/3)-5+j),4))
+            check(20,(abs((-2+j)+2*cis(t)+2-j),2),(abs((-2+j)+2-j),0))
+            check(21,(abs(t+.5j),abs(t-.5j)),(abs(2*((3+j)/2+1.5*cis(t))-3-j),3))
+        check(22,*[(2*cis(k*pi/6),z) for k,z in zip([1,5,-5,-1],[r+j,-r+j,-r-j,r-j])])
+        check(23,(sqrt(2)*cis(-3*pi/4),-1-j),(2*cis(pi/3),1+j*r))
+        check(24,(phase(-2/(1+j*r)),2*pi/3))
+        check(25,(1.5*cis(pi/3)*6*cis(5*pi/6),-4.5*(r+j)))
+        check(26,(2*cis(9*pi/4)/(4*cis(-3*pi/2)),sqrt(2)*(1-j)/4))
+        check(27,((j-1)/(j+1),j),((-j-1)/(-j+1),-j))
+        for t in (.1,pi/5,-pi/3):
+            for n in (-2,0,3):
+                u=cis(t)**n
+                check(28,(u+1/u,2*cos(n*t)),(u-1/u,2j*sin(n*t)))
+            check(30,(((1+cis(2*t))/(1+cis(-2*t)))**30,cis(60*t)))
+        check(29,((sin(pi/6)+j*cos(pi/6))**18,1))
+        check(31,((1+j)**18,512j),(((-r+3j)/(2*r))**31,w))
+        check(32,*[(x**3,1) for x in (1,w,w**2)])
+        check(33,*[(x**4,1) for x in (1,j,-1,-j)])
+        check(34,*[(x**3,-8j) for x in (r-j,2j,-r-j)])
+        check(35,*[((2**(1/3)*cis(k*pi/18))**3,r+j) for k in (1,13,25)])
+        check(36,((1+j*r)*w,-2),(-2*w,1-j*r))

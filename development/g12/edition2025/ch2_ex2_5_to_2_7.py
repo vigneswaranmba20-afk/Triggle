@@ -31,7 +31,7 @@ def records():
               b("Computing the quotient's modulus directly avoids rationalizing the denominator.",
                 "பகுதியை மெய்யாக்காமலேயே தொகுதி மற்றும் பகுதியின் மட்டு மதிப்புகளைப் பிரித்துக் கணக்கிடலாம்."),
               b("Verification: «\\dfrac{2i(3-4i)}{25} = \\dfrac{8+6i}{25}», whose modulus is «\\dfrac{\\sqrt{64+36}}{25} = \\dfrac{10}{25} = \\dfrac{2}{5}».",
-                "சரிபார்ப்பு: «\\dfrac{8+6i}{25}»-ன் மட்டு «\\dfrac{10}{25} = \\dfrac{2}{5}».")
+                "சரிபார்ப்பு: «\\dfrac{2i(3-4i)}{25} = \\dfrac{8+6i}{25}»-ன் மட்டு «\\dfrac{\\sqrt{64+36}}{25} = \\dfrac{10}{25} = \\dfrac{2}{5}».")
           ],
           b("The modulus is", "மட்டு மதிப்பு", r"\frac{2}{5}")),
 
@@ -47,7 +47,7 @@ def records():
               b("Note that «|z_1 + z_2| \\neq |z_1| + |z_2|» in general; you must add the complex numbers before taking the modulus.",
                 "பொதுவாக «|z_1 + z_2| \\neq |z_1| + |z_2|»; முதலில் கலப்பெண்களைக் கூட்டிய பிறகே மட்டு காண வேண்டும்."),
               b("Common mistake: adding «\\left|\\frac{2-i}{1+i}\\right| + \\left|\\frac{1-2i}{1-i}\\right| = \\sqrt{\\frac{5}{2}} + \\sqrt{\\frac{5}{2}} = \\sqrt{10}».",
-                "பொதுவான தவறு: தனித்தனியே மட்டு கண்டு கூட்டுவது.")
+                "தனித்தனியே மட்டு கண்டு கூட்டினால் «\\left|\\frac{2-i}{1+i}\\right| + \\left|\\frac{1-2i}{1-i}\\right| = \\sqrt{\\frac{5}{2}} + \\sqrt{\\frac{5}{2}} = \\sqrt{10}» கிடைக்கும். இது கூடுதலின் மட்டு மதிப்பன்று.")
           ],
           b("The modulus is", "மட்டு மதிப்பு", r"2\sqrt{2}")),
 
@@ -60,7 +60,7 @@ def records():
               b("Pulling the exponent outside the modulus saves expanding the 10th power.",
                 "அடுக்கை மட்டுக்கு வெளியே எடுப்பதால் 10-ஆம் அடுக்கை விரிக்கத் தேவையில்லை."),
               b("Verification: «(1-i)^2 = -2i», so «(1-i)^{10} = (-2i)^5 = -32i», whose modulus is «32».",
-                "சரிபார்ப்பு: «(1-i)^{10} = -32i», இதன் மட்டு «32».")
+                "«(1-i)^2 = -2i» என்பதால் «(1-i)^{10} = (-2i)^5 = -32i». இதன் மட்டு «32».")
           ],
           b("The modulus is", "மட்டு மதிப்பு", r"32")),
 
@@ -71,7 +71,7 @@ def records():
           ],
           [
               b("Verification: «2i(3-4i)(4-3i) = 2i(12 - 9i - 16i - 12) = 2i(-25i) = 50», whose modulus is «50».",
-                "சரிபார்ப்பு: «2i(3-4i)(4-3i) = 50», இதன் மட்டு «50».")
+                "சரிபார்ப்பு: «2i(3-4i)(4-3i) = 2i(12 - 9i - 16i - 12) = 2i(-25i) = 50», இதன் மட்டு «50».")
           ],
           b("The modulus is", "மட்டு மதிப்பு", r"50")),
 
@@ -130,7 +130,7 @@ def records():
           ],
           [
               b("Equality «|z^2 - 3| = 2» occurs when «z = \\pm 1» («z^2 = 1»), and «|z^2 - 3| = 4» occurs when «z = \\pm i» («z^2 = -1»).",
-                "«z = \\pm 1» எனில் «|z^2 - 3| = 2» எனவும், «z = \\pm i» எனில் «|z^2 - 3| = 4» எனவும் சமநிலை அடையும்.")
+                "«z = \\pm 1» எனில் «z^2 = 1» என்பதால் «|z^2 - 3| = 2». «z = \\pm i» எனில் «z^2 = -1» என்பதால் «|z^2 - 3| = 4».")
           ],
           b("Shown: «2 \\le |z^2 - 3| \\le 4»", "நிறுவப்பட்டது: «2 \\le |z^2 - 3| \\le 4»", r"2 \le |z^2 - 3| \le 4")),
 
@@ -171,7 +171,7 @@ def records():
           ],
           [
               b("The side lengths of the triangle with vertices «z, iz, z+iz» are «|(z+iz)-z| = |iz| = |z|», «|(z+iz)-iz| = |z|», and hypotenuse «|z - iz| = \\sqrt{2}|z|», forming an isosceles right triangle.",
-                "«z, iz, z+iz» முனைகள் ஒரு இருசமபக்கச் செங்கோண முக்கோணத்தை அமைக்கின்றன; அதன் செங்குத்துப் பக்கங்கள் ஒவ்வொன்றும் «|z|» ஆகும்.")
+                "«z, iz, z+iz» என்ற முனைகளின் பக்க நீளங்கள் «|(z+iz)-z| = |iz| = |z|», «|(z+iz)-iz| = |z|» மற்றும் «|z - iz| = \\sqrt{2}|z|». எனவே இது இருசமபக்கச் செங்கோண முக்கோணம்.")
           ],
           b("The modulus is", "மட்டு மதிப்பு", r"|z| = 10"),
           figure={
@@ -196,9 +196,9 @@ def records():
           ],
           [
               b("Explicitly, the 5 solutions are «0» and «\\pm 1 \\pm i» (all four sign combinations, since «(1+i)^4 = -4»).",
-                "வெளிப்படையாக 5 தீர்வுகள் «0» மற்றும் «\\pm 1 \\pm i» ஆகும்."),
+                "தீர்வுகள் «0» மற்றும் «\\pm 1 \\pm i». எடுத்துக்காட்டாக «(1+i)^4 = -4». இரு குறிகளையும் தனித்தனியே தேர்ந்தெடுப்பதால் நான்கு பூச்சியமற்ற தீர்வுகள் கிடைக்கும்."),
               b("Common mistake: dividing by «z» or «|z|» without considering the «z = 0» case.",
-                "பொதுவான தவறு: «z = 0» நிலையைக் கருதாமல் «|z|»-ஆல் வகுப்பது.")
+                "«z = 0» என்ற தீர்வைத் தனியே காணாமல் «z» அல்லது «|z|» ஆல் வகுத்தால் அத்தீர்வை இழப்போம்.")
           ],
           b("Shown: 1 zero solution + 4 nonzero solutions = 5 solutions", "நிறுவப்பட்டது: 1 பூச்சியத் தீர்வு + 4 பூச்சியமற்ற தீர்வுகள் = 5 தீர்வுகள்", r"1 + 4 = 5")),
 
@@ -212,7 +212,7 @@ def records():
           ],
           [
               b("Verification: «\\left(\\frac{3+i}{\\sqrt{2}}\\right)^2 = \\frac{9 + 6i - 1}{2} = \\frac{8 + 6i}{2} = 4 + 3i».",
-                "சரிபார்ப்பு: «\\left(\\frac{3+i}{\\sqrt{2}}\\right)^2 = \\frac{8 + 6i}{2} = 4 + 3i»."),
+                "சரிபார்ப்பு: «\\left(\\frac{3+i}{\\sqrt{2}}\\right)^2 = \\frac{9 + 6i - 1}{2} = \\frac{8 + 6i}{2} = 4 + 3i»."),
               b("Common mistake: forgetting the «\\pm» sign—every nonzero complex number has two square roots.",
                 "பொதுவான தவறு: «\\pm» குறியை மறப்பது.")
           ],
@@ -242,7 +242,7 @@ def records():
               b("Verification: «(2 - 3i)^2 = 4 - 12i - 9 = -5 - 12i».",
                 "சரிபார்ப்பு: «(2 - 3i)^2 = 4 - 12i - 9 = -5 - 12i»."),
               b("Common mistake: writing «\\pm(2 + 3i)» when «b < 0», which squares to «-5 + 12i».",
-                "பொதுவான தவறு: «b < 0» இருக்கும்போது «\\pm(2 + 3i)» என எழுதுவது.")
+                "«b < 0» எனும்போது «\\pm(2 + 3i)» என எழுதுவது தவறு. அதன் வர்க்கம் «-5 + 12i» ஆகும்.")
           ],
           b("The square roots are", "வர்க்கமூலங்கள்", r"\pm(2 - 3i)")),
 
@@ -257,7 +257,7 @@ def records():
           ],
           [
               b("Geometrically, «|z - 4i| = |z - (-4i)|» is the perpendicular bisector of the segment joining «(0, 4)» and «(0, -4)», which is the real axis «y = 0».",
-                "வடிவியலாக, «(0, 4)» மற்றும் «(0, -4)» புள்ளிகளை இணைக்கும் கோட்டுத்துண்டின் செங்குத்து இருசமவெட்டி மெய் அச்சு «y = 0» ஆகும்.")
+                "«|z - 4i| = |z - (-4i)|» எனவே «(0, 4)», «(0, -4)» புள்ளிகளை இணைக்கும் கோட்டுத்துண்டின் செங்குத்து இருசமவெட்டியான மெய்யச்சு «y = 0» கிடைக்கிறது.")
           ],
           b("Locus is «y = 0» (real axis)", "நியமப்பாதை «y = 0» (மெய் அச்சு)", r"y = 0")),
 
@@ -298,7 +298,7 @@ def records():
           ],
           [
               b("The locus is the straight line «y = x» passing through the origin at «45^\\circ».",
-                "இதன் நியமப்பாதை ஆதி வழிச் செல்லும் «y = x» என்ற நேர்க்கோடு ஆகும்.")
+                "«y = x» என்ற நேர்க்கோடு ஆதி வழியாகச் சென்று மிகை மெய்யச்சுடன் «45^\\circ» கோணத்தை உருவாக்குகிறது.")
           ],
           b("Cartesian locus", "கார்ட்டீசியன் வடிவம்", r"x - y = 0")),
 
@@ -346,7 +346,7 @@ def records():
           ],
           [
               b("Common mistake: forgetting to divide the right-hand side by «2» before reading off the radius.",
-                "பொதுவான தவறு: வலப்பக்கத்தை «2»-ஆல் வகுக்காமல் ஆரத்தை «2» என எழுதுவது.")
+                "வலப்பக்கத்தையும் இரண்டால் வகுக்க வேண்டும். ஆரம் «2» என எழுதுவது தவறு.")
           ],
           b("Centre «-1 + 2i», radius «1»", "மையம் «-1 + 2i», ஆரம் «1»", r"-1 + 2i,\; 1")),
 
@@ -397,7 +397,7 @@ def records():
           ],
           [
               b("Verification: «4(\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}) = 4(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}) = 2 + i2\\sqrt{3}».",
-                "சரிபார்ப்பு: «4(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}) = 2 + i2\\sqrt{3}».")
+                "சரிபார்ப்பு: «4(\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}) = 4(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}) = 2 + i2\\sqrt{3}».")
           ],
           b("Polar form", "துருவ வடிவம்", r"\begin{gathered}4\left(\begin{gathered}\cos\left(2k\pi + \frac{\pi}{3}\right)\\+i\sin\left(2k\pi + \frac{\pi}{3}\right)\end{gathered}\right),\\k \in \mathbb{Z}\end{gathered}")),
 
@@ -425,7 +425,7 @@ def records():
           ],
           [
               b("Common mistake: using «\\theta = \\frac{\\pi}{4}» because «\\frac{-2}{-2} = 1» without checking that «(-2, -2)» lies in Quadrant III.",
-                "பொதுவான தவறு: «(-2, -2)» மூன்றாம் கால்பகுதியில் உள்ளதைக் கவனிக்காமல் «\\theta = \\frac{\\pi}{4}» என எழுதுவது.")
+                "«\\frac{-2}{-2} = 1» என்றாலும் «(-2, -2)» மூன்றாம் கால்பகுதியில் உள்ளது. எனவே «\\theta = \\frac{\\pi}{4}» என எடுக்கக் கூடாது.")
           ],
           b("Polar form", "துருவ வடிவம்", r"\begin{gathered}2\sqrt{2}\left(\begin{gathered}\cos\left(2k\pi - \frac{3\pi}{4}\right)\\+i\sin\left(2k\pi - \frac{3\pi}{4}\right)\end{gathered}\right),\\k \in \mathbb{Z}\end{gathered}")),
 
@@ -454,7 +454,7 @@ def records():
           ],
           [
               b("Verification: «\\frac{\\pi}{6} + \\frac{\\pi}{12} = \\frac{3\\pi}{12} = \\frac{\\pi}{4}».",
-                "சரிபார்ப்பு: «\\frac{\\pi}{6} + \\frac{\\pi}{12} = \\frac{\\pi}{4}».")
+                "சரிபார்ப்பு: «\\frac{\\pi}{6} + \\frac{\\pi}{12} = \\frac{3\\pi}{12} = \\frac{\\pi}{4}».")
           ],
           b("Rectangular form", "செவ்வக வடிவம்", r"\frac{1}{\sqrt{2}}(1 + i)")),
 
@@ -466,7 +466,7 @@ def records():
           ],
           [
               b("Common mistake: subtracting «\\frac{\\pi}{6} - \\frac{\\pi}{3} = -\\frac{\\pi}{6}» instead of «-\\frac{\\pi}{6} - \\frac{\\pi}{3} = -\\frac{\\pi}{2}».",
-                "பொதுவான தவறு: தொகுதியிலுள்ள கழித்தல் குறியைக் கோணத்தின் குறியாக மாற்றாமல் «\\frac{\\pi}{6} - \\frac{\\pi}{3}» எனக் கணக்கிடுவது.")
+                "தொகுதியின் வீச்சு எதிர்மம். «\\frac{\\pi}{6} - \\frac{\\pi}{3} = -\\frac{\\pi}{6}» எனக் கணக்கிடுவது தவறு. சரியான கணக்கு «-\\frac{\\pi}{6} - \\frac{\\pi}{3} = -\\frac{\\pi}{2}».")
           ],
           b("Rectangular form", "செவ்வக வடிவம்", r"\frac{-i}{2}")),
 

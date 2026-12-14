@@ -22,8 +22,79 @@ def fig(src, en_alt, ta_alt, en_cap, ta_cap, placement="quick"):
     }
 
 
+# One-based step headings for Detailed Mode. Exam Mode keeps its concise titles.
+DETAILED_TAMIL = {
+    7: {
+        1: r"முதலில் «z» ஐ «x+iy» வடிவில் விரிக்க.",
+    },
+    12: {
+        1: r"«|z_k| = 1» என்பதால் «k = 1, 2, 3» ஆகிய ஒவ்வொரு சுட்டிக்கும் «z_k\overline{z_k} = 1 \implies \frac{1}{z_k} = \overline{z_k}».",
+    },
+    13: {
+        1: r"«z_1 = z», «z_2 = 3+4i» எனக் கொண்டு முக்கோணச் சமனிலி «|z_1+z_2| \le |z_1|+|z_2|» மற்றும் தலைகீழ் முக்கோணச் சமனிலி «||z_1|-|z_2|| \le |z_1+z_2|» ஐப் பயன்படுத்துக.",
+    },
+    14: {
+        1: r"«z_1 = 1», «z_2 = -\frac{1}{2} + i\frac{\sqrt{3}}{2}», «z_3 = -\frac{1}{2} - i\frac{\sqrt{3}}{2}» எனக் கொண்டு மூன்று பக்கங்களின் நீளங்களைக் காண்க.",
+    },
+    15: {
+        1: r"«|z_k| = r» என்பதால் «k=1,2,3» ஆகிய ஒவ்வொரு சுட்டிக்கும் «z_k \overline{z_k} = r^2 \implies z_k = \dfrac{r^2}{\overline{z_k}}».",
+        2: r"«|\overline{w}| = |w|», «|z_1 z_2 z_3| = r^3» ஆகியவற்றைப் பயன்படுத்தி இருபுறமும் மட்டு காண்க.",
+        3: r"«z_1+z_2+z_3 \neq 0» என்பதால் «|z_1+z_2+z_3|» ஆல் வகுத்து «r» ஆல் பெருக்குக.",
+    },
+    16: {
+        1: r"«z^2 = \overline{z}» இன் இருபுறமும் மட்டு காண்க.",
+        2: r"முதல் நிலையில் «|z|=0 \implies z = 0» என்பதால் ஒரு தீர்வு கிடைக்கும். இரண்டாம் நிலையில் «|z|=1 \implies z\overline{z} = 1 \implies \overline{z} = \frac{1}{z}».",
+    },
+    18: {
+        2: r"«A, B, C» முறையே «z, z+iz, iz» ஐக் குறிக்கட்டும். பக்க நீளங்களின் வர்க்கங்களைக் காண்க.",
+        3: r"«AB = BC» மற்றும் «AB^2 + BC^2 = 13 + 13 = 26 = CA^2» என்பதால் «\triangle ABC» இருசமபக்கச் செங்கோண முக்கோணமாகும்.",
+    },
+    19: {
+        2: r"இதிலிருந்து மையம் «z_0 = \left(\frac{5}{3}, -\frac{1}{3}\right)» மற்றும் ஆரம் «r = \frac{4}{3}» எனக் கிடைக்கிறது.",
+    },
+    20: {
+        2: r"«z_0 = -2 + i» இலிருந்து «r = 2» ஐவிடக் குறைவான தொலைவிலுள்ள «z» புள்ளிகள், மையம் «(-2, 1)» மற்றும் ஆரம் «2» கொண்ட வட்டத்தின் உட்பகுதியில் அமைகின்றன.",
+    },
+    22: {
+        1: r"நான்கு எண்களுக்கும் மட்டு «r = \sqrt{(\pm\sqrt{3})^2 + (\pm 1)^2} = 2» மற்றும் சார்புக் கோணம் «\alpha = \tan^{-1}\left|\frac{y}{x}\right| = \tan^{-1}\frac{1}{\sqrt{3}} = \frac{\pi}{6}» ஆகும்.",
+    },
+    23: {
+        1: r"(i) «-1-i» மூன்றாம் கால்பகுதியில் உள்ளது. «r = \sqrt{1+1} = \sqrt{2}», «\alpha = \frac{\pi}{4}» என்பதால் «\theta = \frac{\pi}{4} - \pi = -\frac{3\pi}{4}».",
+        2: r"(ii) «1+i\sqrt{3}» முதல் கால்பகுதியில் உள்ளது. «r = \sqrt{1+3} = 2», «\theta = \tan^{-1}(\sqrt{3}) = \frac{\pi}{3}».",
+    },
+    24: {
+        2: r"«\frac{2\pi}{3} \in (-\pi, \pi]» என்பதால் இதுவே முதன்மை வீச்சு «\operatorname{Arg} z» ஆகும்.",
+    },
+    28: {
+        1: r"டி மாய்வரின் தேற்றப்படி «z^n = \cos n\theta + i\sin n\theta» மற்றும் «\dfrac{1}{z^n} = z^{-n} = \cos n\theta - i\sin n\theta».",
+    },
+    30: {
+        1: r"«z = \cos 2\theta + i\sin 2\theta» என்க. «|z|=1» என்பதால் «\overline{z} = \frac{1}{z} = \cos 2\theta - i\sin 2\theta».",
+        2: r"சுருக்குவதற்கு «z \ne -1» வேண்டும். அதாவது முழு எண் «k» க்கு «\theta \ne \pi/2+k\pi». டி மாய்வரின் தேற்றப்படி «z» இன் 30 ஆம் அடுக்கைக் காண்க.",
+    },
+    31: {
+        1: r"(i) «1+i = \sqrt{2}\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right)» என எழுதி 18 ஆம் அடுக்கைக் காண்க.",
+        2: r"(ii) இரண்டாம் கால்பகுதியிலுள்ள «-\sqrt{3}+3i» ஐ «r = 2\sqrt{3}», «\theta = \frac{2\pi}{3}» கொண்டு துருவ வடிவில் எழுதுக.",
+    },
+    33: {
+        2: r"ஒவ்வொரு மூலத்தையும் காண்க. «k=0 \implies 1», «k=1 \implies i», «k=2 \implies -1», «k=3 \implies -i».",
+    },
+    34: {
+        1: r"«z^3 = -8i = 8\left(\cos\left(-\frac{\pi}{2}+2k\pi\right) + i\sin\left(-\frac{\pi}{2}+2k\pi\right)\right)» என மாற்றி எழுதுக.",
+    },
+    35: {
+        1: r"«\sqrt{3} + i = 2\left(\cos\frac{\pi}{6} + i\sin\frac{\pi}{6}\right)» என எழுதுக.",
+    },
+    36: {
+        1: r"சமபக்க முக்கோணம் «|z|=2» என்ற வட்டத்தில் அமைவதால் «z_1» ஐக் கடிகார எதிர்த்திசையில் «\frac{2\pi}{3}» மற்றும் «\frac{4\pi}{3}» கோணங்களில் சுழற்றினால் முறையே «z_2» மற்றும் «z_3» கிடைக்கும்.",
+    },
+}
+
+
 def ex(n, prompt, quick, deep, answer, **extra):
     en_p, ta_p = INV[n]
+    if n in DETAILED_TAMIL:
+        extra["detailedTamil"] = DETAILED_TAMIL[n]
     return dict(
         id=f"g12-ch2-example-2.{n}",
         chapter=2,
@@ -55,7 +126,7 @@ def records():
            ],
            [
                b("Any four consecutive powers of «i» sum to zero: «i^k + i^{k+1} + i^{k+2} + i^{k+3} = 0».",
-                 "«i»-ன் எந்த நான்கு தொடர்ச்சியான அடுக்குகளின் கூடுதலும் பூச்சியமாகும்.")
+                 "«i» இன் நான்கு தொடர்ச்சியான அடுக்குகளின் கூடுதல் பூச்சியம். «i^k + i^{k+1} + i^{k+2} + i^{k+3} = 0».")
            ],
            b("(i) «-i», (ii) «i», (iii) «0», (iv) «-1+i», (v) «1».",
              "(i) «-i», (ii) «i», (iii) «0», (iv) «-1+i», (v) «1».")),
@@ -76,7 +147,7 @@ def records():
            ],
            [
                b("Two complex numbers «a+ib» and «c+id» are equal if and only if «a=c» and «b=d» (since «x, y \\in \\mathbb{R}»).",
-                 "«x, y \\in \\mathbb{R}» எனும்போது இரு கலப்பெண்கள் சமமாக இருக்க மெய் பகுதிகளும் கற்பனைப் பகுதிகளும் தனித்தனியே சமமாக இருக்க வேண்டும்.")
+                 "«x, y \\in \\mathbb{R}» எனில், «a+ib» மற்றும் «c+id» சமமாக இருக்கத் தேவையானதும் போதுமானதுமான நிபந்தனைகள் «a=c» மற்றும் «b=d».")
            ],
            b("The values are", "மதிப்புகள்", r"x = 2,\; y = 1")),
 
@@ -91,7 +162,7 @@ def records():
            ],
            [
                b("Check: «(5-12i)\\left(-\\frac{33}{169}+\\frac{56}{169}i\\right) = \\frac{-165+672 + i(280+396)}{169} = 3+4i».",
-                 "சரிபார்ப்பு: «(5-12i)\\left(-\\frac{33}{169}+\\frac{56}{169}i\\right) = 3+4i».")
+                 "சரிபார்ப்பு: «(5-12i)\\left(-\\frac{33}{169}+\\frac{56}{169}i\\right) = \\frac{-165+672 + i(280+396)}{169} = 3+4i».")
            ],
            b("Rectangular form, real and imaginary parts:", "செவ்வக வடிவம், மெய் மற்றும் கற்பனைப் பகுதிகள்:",
              r"-\frac{33}{169} + i\frac{56}{169},\quad \operatorname{Re} = -\frac{33}{169},\; \operatorname{Im} = \frac{56}{169}")),
@@ -128,7 +199,7 @@ def records():
            ],
            [
                b("Check: «\\frac{(2+3i)+3}{(2+3i)-5i} = \\frac{5+3i}{2-2i} = \\frac{(5+3i)(1+i)}{4} = \\frac{2+8i}{4} = \\frac{1+4i}{2}».",
-                 "சரிபார்ப்பு: «z = 2+3i» எனப் பிரதியிட்டால் «\\frac{1+4i}{2}» கிடைக்கிறது.")
+                 "மூல ஈவில் பிரதியிட்டுச் சரிபார்க்க. «\\frac{(2+3i)+3}{(2+3i)-5i} = \\frac{5+3i}{2-2i} = \\frac{(5+3i)(1+i)}{4} = \\frac{2+8i}{4} = \\frac{1+4i}{2}».")
            ],
            b("The complex number is", "கலப்பெண்", r"z = 2 + 3i")),
 
@@ -161,7 +232,7 @@ def records():
            ],
            [
                b("Alternatively, «z^{-1} = (2+3i)^{-1}(1-i)^{-1} = \\frac{2-3i}{13}\\cdot\\frac{1+i}{2} = \\frac{5-i}{26}».",
-                 "மாற்று வழி: «(2+3i)^{-1}(1-i)^{-1} = \\frac{5-i}{26}».")
+                 "மாற்று வழி: «z^{-1} = (2+3i)^{-1}(1-i)^{-1} = \\frac{2-3i}{13}\\cdot\\frac{1+i}{2} = \\frac{5-i}{26}».")
            ],
            b("The inverse is", "நேர்மாறு", r"z^{-1} = \frac{5}{26} - \frac{1}{26}i")),
 
@@ -182,7 +253,7 @@ def records():
            ],
            [
                b("Key criteria: «z» is real iff «\\overline{z} = z»; «z» is purely imaginary iff «\\overline{z} = -z».",
-                 "«\\overline{z} = z» எனில் மெய் எண்; «\\overline{z} = -z» எனில் முழுவதும் கற்பனை எண்.")
+                 "«z» மெய்யெண்ணாக இருக்க «\\overline{z} = z» என்பதும், «z» முழுவதும் கற்பனை எண்ணாக இருக்க «\\overline{z} = -z» என்பதும் தேவையானதும் போதுமானதுமான நிபந்தனைகள்.")
            ],
            b("Shown: (i) «\\overline{z} = z» (real) and (ii) «\\overline{w} = -w» (purely imaginary).",
              "நிறுவப்பட்டது: (i) «\\overline{z} = z» (மெய் எண்), (ii) «\\overline{w} = -w» (முழுவதும் கற்பனை எண்).")),
@@ -201,7 +272,7 @@ def records():
            ],
            [
                b("Notice that «|z_1+z_3| = 15 = |z_1| + |z_3|» because «z_3 = 2z_1» points in the exact same direction from the origin.",
-                 "«z_3 = 2z_1» ஒரே திசையில் உள்ளதால் «|z_1+z_3| = |z_1| + |z_3| = 15» எனச் சமநிலை ஏற்படுகிறது.")
+                 "«z_3 = 2z_1» ஒரே திசையில் உள்ளதால் «|z_1+z_3| = 15 = |z_1| + |z_3|» எனச் சமநிலை ஏற்படுகிறது.")
            ],
            b("Moduli:", "மட்டு மதிப்புகள்:", r"|z_1|=5,\; |z_2|=13,\; |z_3|=10,\; |z_1+z_2|=8\sqrt{2},\; |z_2-z_3|=\sqrt{401},\; |z_1+z_3|=15")),
 
@@ -234,7 +305,7 @@ def records():
            ],
            [
                b("On the Argand plane, «|z|» is the Euclidean distance from «O(0,0)» to «z».",
-                 "ஆர்கண்ட் தளத்தில் «|z|» என்பது ஆதிப்புள்ளி «O»-விலிருந்து «z»-க்கு உள்ள நேர்க்கோட்டுத் தொலைவாகும்.")
+                 "ஆர்கண்ட் தளத்தில் «|z|» என்பது ஆதிப்புள்ளி «O(0,0)»-விலிருந்து «z»-க்கு உள்ள நேர்க்கோட்டுத் தொலைவாகும்.")
            ],
            b("The point «3» is farthest from the origin.",
              "«3» என்ற புள்ளி ஆதிப்புள்ளியிலிருந்து மிக அதிகத் தொலைவில் உள்ளது."),
@@ -273,7 +344,7 @@ def records():
            ],
            [
                b("Geometrically, «|z+3+4i| = |z - (-3-4i)|» is the distance from «(-3,-4)» (distance 5 from origin) to the circle «|z|=2» of radius 2, ranging from «5-2=3» to «5+2=7».",
-                 "வடிவியல் ரீதியாக «|z|=2» வட்டத்திற்கும் «(-3,-4)» புள்ளிக்கும் இடைப்பட்ட குறைந்தபட்சத் தொலைவு «5-2=3», அதிகபட்சத் தொலைவு «5+2=7».")
+                 "«|z+3+4i| = |z - (-3-4i)|» என்பது «(-3,-4)» என்ற புள்ளிக்கும் «|z|=2» என்ற வட்டத்தின் மீதுள்ள புள்ளிக்கும் இடையேயான தொலைவு. இதன் மீச்சிறு மதிப்பு «5-2=3», மீப்பெரு மதிப்பு «5+2=7».")
            ],
            b("Shown:", "நிறுவப்பட்டது:", r"3 \le |z + 3 + 4i| \le 7"),
            figure=fig("ex2-13-circle-bounds.svg",
@@ -293,7 +364,7 @@ def records():
            ],
            [
                b("All three sides have length «\\sqrt{3}», so the triangle is equilateral. These three points are the cube roots of unity «1, \\omega, \\omega^2».",
-                 "மூன்று பக்க நீளங்களும் «\\sqrt{3}» என்பதால் சமபக்க முக்கோணம் ஆகும். இவை ஒன்றின் முப்படி மூலங்களாகும்.")
+                 "மூன்று பக்கங்களின் நீளமும் «\\sqrt{3}». எனவே இது சமபக்க முக்கோணம். இதன் முனைகள் ஒன்றின் மூன்றாம் படிமூலங்களான «1, \\omega, \\omega^2» ஆகும்.")
            ],
            b("Shown: all three sides equal «\\sqrt{3}», so the points form an equilateral triangle.",
              "நிறுவப்பட்டது: மூன்று பக்கங்களும் «\\sqrt{3}» என்பதால் சமபக்க முக்கோணம் ஆகும்."),
@@ -356,7 +427,7 @@ def records():
            ],
            [
                b("Check: «(2\\sqrt{2} - i\\sqrt{2})^2 = 8 - 2 - 2(4)i = 6 - 8i».",
-                 "சரிபார்ப்பு: «(2\\sqrt{2} - i\\sqrt{2})^2 = 6 - 8i».")
+                 "சரிபார்ப்பு: «(2\\sqrt{2} - i\\sqrt{2})^2 = 8 - 2 - 2(4)i = 6 - 8i».")
            ],
            b("The square roots are", "வர்க்கமூலங்கள்", r"\pm(2\sqrt{2} - i\sqrt{2})")),
 
@@ -421,7 +492,7 @@ def records():
            ],
            [
                b("Strict inequality «<» means the boundary circle «|z+2-i|=2» itself is excluded.",
-                 "«<» என்ற குறியீடு வட்டத்தின் எல்லைப் புள்ளிகள் இதில் அடங்காது என்பதைக் குறிக்கிறது.")
+                 "«<» என்ற கண்டிப்பான சமனிலியால் «|z+2-i|=2» என்ற எல்லை வட்டத்தின் புள்ளிகள் நீக்கப்படுகின்றன.")
            ],
            b("Interior of the circle with centre «(-2, 1)» (or «-2+i») and radius «2».",
              "மையம் «(-2, 1)» (அல்லது «-2+i») மற்றும் ஆரம் «2» கொண்ட வட்டத்தின் உட்பகுதி."),
@@ -442,7 +513,7 @@ def records():
            ],
            [
                b("In (i), «2y-1=0» is the perpendicular bisector of the segment from «0» to «i». In (ii), it is a circle with centre «(3/2, 1/2)» and radius «3/2».",
-                 "(i) என்பது «0» மற்றும் «i»-ஐ இணைக்கும் கோட்டின் மையக் குத்துக்கோடு; (ii) என்பது மையம் «(3/2, 1/2)», ஆரம் «3/2» கொண்ட வட்டம்.")
+                 "(i) «2y-1=0» என்பது «0» மற்றும் «i» ஐ இணைக்கும் கோட்டுத்துண்டின் செங்குத்து இருசமவெட்டி. (ii) மையம் «(3/2, 1/2)», ஆரம் «3/2» கொண்ட வட்டம்.")
            ],
            b("(i) «2y - 1 = 0»; (ii) «4x^2 + 4y^2 - 12x - 4y + 1 = 0».",
              "(i) «2y - 1 = 0»; (ii) «4x^2 + 4y^2 - 12x - 4y + 1 = 0».")),
@@ -460,7 +531,7 @@ def records():
            ],
            [
                b("Always check the quadrant of «(x, y)» before assigning «\\theta»; «\\tan^{-1}(y/x)» alone cannot distinguish opposite quadrants.",
-                 "காற்பகுதியைச் சரிபார்க்காமல் «\\tan^{-1}(y/x)» மட்டும் பயன்படுத்தினால் எதிர் காற்பகுதிக் கோணங்கள் தவறாகும்.")
+                 "«(x, y)» இன் குறிகளைக் கொண்டு கால்பகுதியைத் தீர்மானித்தபின் வீச்சு «\\theta» ஐக் காண்க. «\\tan^{-1}(y/x)» மட்டும் எதிரெதிரான கால்பகுதிகளை வேறுபடுத்தாது.")
            ],
            b("All have modulus «2»; principal arguments: (i) «\\frac{\\pi}{6}», (ii) «\\frac{5\\pi}{6}», (iii) «-\\frac{5\\pi}{6}», (iv) «-\\frac{\\pi}{6}».",
              "மட்டு «2»; முதன்மை வீச்சுகள்: (i) «\\frac{\\pi}{6}», (ii) «\\frac{5\\pi}{6}», (iii) «-\\frac{5\\pi}{6}», (iv) «-\\frac{\\pi}{6}»."),
@@ -484,7 +555,7 @@ def records():
            ],
            [
                b("Adding «2k\\pi» («k \\in \\mathbb{Z}») gives all general polar forms; «k=0» gives the principal polar form.",
-                 "«2k\\pi» («k \\in \\mathbb{Z}») சேர்ப்பது பொதுத் துருவ வடிவத்தைத் தரும்.")
+                 "«2k\\pi» ஐக் கூட்டினால் («k \\in \\mathbb{Z}») பொதுத் துருவ வடிவம் கிடைக்கும். «k=0» எனில் முதன்மை வீச்சு கிடைக்கும்.")
            ],
            b("(i) «\\sqrt{2}(\\cos(-3\\pi/4) + i\\sin(-3\\pi/4))» (or with «+2k\\pi»); (ii) «2(\\cos(\\pi/3+2k\\pi) + i\\sin(\\pi/3+2k\\pi))».",
              "(i) «\\sqrt{2}(\\cos(-3\\pi/4) + i\\sin(-3\\pi/4))»; (ii) «2(\\cos(\\pi/3+2k\\pi) + i\\sin(\\pi/3+2k\\pi))».")),
@@ -502,7 +573,7 @@ def records():
            ],
            [
                b("Check in rectangular form: «z = \\frac{-2(1-i\\sqrt{3})}{4} = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}», which lies in Quadrant II at angle «\\frac{2\\pi}{3}».",
-                 "செவ்வக வடிவம் «-\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}» இரண்டாம் காற்பகுதியில் கோணம் «\\frac{2\\pi}{3}»-ல் உள்ளது.")
+                 "செவ்வக வடிவம் «z = \\frac{-2(1-i\\sqrt{3})}{4} = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}» இரண்டாம் காற்பகுதியில் கோணம் «\\frac{2\\pi}{3}»-ல் உள்ளது.")
            ],
            b("The principal argument is", "முதன்மை வீச்சு", r"\operatorname{Arg} z = \frac{2\pi}{3}"),
            figure=fig("ex2-24-textbook.svg",
@@ -523,7 +594,7 @@ def records():
            ],
            [
                b("Polar multiplication «r_1\\operatorname{cis}\\theta_1 \\cdot r_2\\operatorname{cis}\\theta_2 = r_1 r_2\\operatorname{cis}(\\theta_1+\\theta_2)» avoids multiplying binomials.",
-                 "துருவ வடிவப் பெருக்கல் «r_1 r_2\\operatorname{cis}(\\theta_1+\\theta_2)» கணக்கீட்டை எளிதாக்குகிறது.")
+                 "துருவ வடிவப் பெருக்கல் «r_1\\operatorname{cis}\\theta_1 \\cdot r_2\\operatorname{cis}\\theta_2 = r_1 r_2\\operatorname{cis}(\\theta_1+\\theta_2)» கணக்கீட்டை எளிதாக்குகிறது.")
            ],
            b("The rectangular form is", "செவ்வக வடிவம்", r"-\frac{9\sqrt{3}}{2} - \frac{9}{2}i")),
 
@@ -559,7 +630,7 @@ def records():
            ],
            [
                b("Geometrically, «\\arg\\left(\\frac{z-1}{z+1}\\right) = \\frac{\\pi}{2}» means the angle subtended by the diameter «[-1, 1]» at «z» is «90^\\circ» (upper semicircle «x^2+y^2=1, y>0»).",
-                 "வடிவியல் ரீதியாக «-1» மற்றும் «1» ஆகியவற்றை விட்ட முனைகளாகக் கொண்ட வட்டத்தின் மேல் அரைவட்டத்தில் «z» அமையும்.")
+                 "«\\arg\\left(\\frac{z-1}{z+1}\\right) = \\frac{\\pi}{2}» எனில் விட்டம் «[-1, 1]» ஆனது «z» இல் தாங்கும் கோணம் «90^\\circ» ஆகும். நேர்ம வீச்சால் மேல் அரைவட்டம் «x^2+y^2=1, y>0» மட்டுமே பொருந்தும்.")
            ],
            b("Shown:", "நிறுவப்பட்டது:", r"x^2 + y^2 = 1")),
 
@@ -595,7 +666,7 @@ def records():
            ],
            [
                b("De Moivre's theorem applies directly only to «\\cos\\theta \\pm i\\sin\\theta», not «\\sin\\theta + i\\cos\\theta».",
-                 "டி மாய்வர் தேற்றத்தை «\\sin\\theta + i\\cos\\theta»-க்கு நேரடியாகப் பயன்படுத்தாமல் முதலில் «\\cos\\theta - i\\sin\\theta» வடிவிற்கு மாற்ற வேண்டும்.")
+                 "டி மாய்வர் தேற்றத்தைப் பயன்படுத்த «\\sin\\theta + i\\cos\\theta» ஐ முதலில் «\\cos\\theta \\pm i\\sin\\theta» வடிவிற்கு மாற்ற வேண்டும்.")
            ],
            b("The simplified value is", "சுருக்கிய மதிப்பு", r"1")),
 
@@ -613,7 +684,7 @@ def records():
            ],
            [
                b("Assuming «1 + z \\neq 0» (i.e., «2\\theta \\neq (2k+1)\\pi»), the cancellation «\\frac{1+z}{1+1/z} = z» is exact.",
-                 "«1 + z \\neq 0» எனும்போது «\\frac{1+z}{1+1/z} = z» என எளிமையாகச் சுருக்கலாம்.")
+                 "«1 + z \\neq 0» அதாவது «2\\theta \\neq (2k+1)\\pi» எனில் மட்டுமே «\\frac{1+z}{1+1/z} = z» எனச் சுருக்கலாம்.")
            ],
            b("The simplified expression is", "சுருக்கிய வடிவம்", r"\cos 60\theta + i\sin 60\theta,\qquad \theta\notin\{\pi/2+k\pi:k\in\mathbb{Z}\}")),
 
@@ -631,7 +702,7 @@ def records():
            ],
            [
                b("In (ii), «\\frac{62\\pi}{3} = 20\\pi + \\frac{2\\pi}{3}», so reducing modulo «2\\pi» immediately gives «\\frac{2\\pi}{3}».",
-                 "(ii)-ல் «\\frac{62\\pi}{3} = 20\\pi + \\frac{2\\pi}{3}» என்பதால் கோணம் «\\frac{2\\pi}{3}» ஆகச் சுருங்குகிறது.")
+                 "(ii) இல் «\\frac{62\\pi}{3} = 20\\pi + \\frac{2\\pi}{3}». எனவே «2\\pi» இன் முழு மடங்கை நீக்கினால் «\\frac{2\\pi}{3}» கிடைக்கும்.")
            ],
            b("(i) «512i»; (ii) «(2\\sqrt{3})^{31}\\left(-\\dfrac{1}{2} + i\\dfrac{\\sqrt{3}}{2}\\right)».",
              "(i) «512i»; (ii) «(2\\sqrt{3})^{31}\\left(-\\dfrac{1}{2} + i\\dfrac{\\sqrt{3}}{2}\\right)».")),
@@ -697,7 +768,7 @@ def records():
            ],
            [
                b("Check: «(2i)^3 + 8i = -8i + 8i = 0», and «(\\pm\\sqrt{3}-i)^3 = -8i».",
-                 "சரிபார்ப்பு: மூன்று மூலங்களின் கனமும் «-8i» ஆகும்.")
+                 "மூன்று மூலங்களையும் சரிபார்க்க. «(2i)^3 + 8i = -8i + 8i = 0» மற்றும் «(\\pm\\sqrt{3}-i)^3 = -8i».")
            ],
            b("The solutions are", "தீர்வுகள்", r"z = \sqrt{3}-i,\; 2i,\; -\sqrt{3}-i")),
 
@@ -731,7 +802,7 @@ def records():
            ],
            [
                b("Check: «|z_1|=|z_2|=|z_3|=2» and «z_1+z_2+z_3 = (1+i\\sqrt{3}) - 2 + (1-i\\sqrt{3}) = 0» (centroid at origin).",
-                 "சரிபார்ப்பு: «|z_1|=|z_2|=|z_3|=2» மற்றும் «z_1+z_2+z_3 = 0».")
+                 "சரிபார்ப்பு: «|z_1|=|z_2|=|z_3|=2» மற்றும் «z_1+z_2+z_3 = (1+i\\sqrt{3}) - 2 + (1-i\\sqrt{3}) = 0».")
            ],
            b("The other two vertices are", "மற்ற இரு உச்சிகள்", r"z_2 = -2,\quad z_3 = 1 - i\sqrt{3}"),
            figure=fig("ex2-36-rotated-triangle.svg",

@@ -197,7 +197,10 @@ function renderSocratesQuestion(q,prompt){
         section.append(paragraph(step));
         panel.append(section);
       });
-    }else item.steps.forEach((s,i)=>stage(s[lang]||s.en,s,i+1,exam,slot===i+1));
+    }else item.steps.forEach((s,i)=>{
+      const title=!exam && lang==='ta' && q.detailedTamil?.[i+1];
+      stage(title||s[lang]||s.en,s,i+1,exam,slot===i+1);
+    });
     if(!exam){
       if(!walk){const reason=el('section','','vp-stage');reason.append(el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?')),...q.deep.map(paragraph));panel.append(reason);}
       const check=el('section','','vp-stage');check.append(el('h3',T('Look back and verify','மீண்டும் பார்த்துச் சரிபார்க்க')),para(item.checkEn,item.checkTa));panel.append(check);

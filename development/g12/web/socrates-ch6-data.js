@@ -43036,8 +43036,8 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-example-2.25": {
     "diagram": null,
-    "planEn": "Multiplication combines rotations. Add the two angles using sixths of «\\pi».",
-    "planTa": "பெருக்கும்போது சுழற்சிகள் இணைகின்றன. «\\pi/6» இன் மடங்குகளாக இரு கோணங்களையும் கூட்டுக.",
+    "planEn": "Multiplication combines rotations. Add the two angles in multiples of «\\frac{\\pi}{6}».",
+    "planTa": "பெருக்கும்போது சுழற்சிகள் இணைகின்றன. «\\frac{\\pi}{6}» இன் மடங்குகளாக இரு கோணங்களையும் கூட்டுக.",
     "checkEn": "The product has modulus nine and lies in quadrant III, so both components are negative.",
     "checkTa": "பெருக்கற்பலனின் மட்டு மதிப்பு ஒன்பது. மூன்றாம் காற்பகுதி என்பதால் இரு கூறுகளும் எதிர்மம்.",
     "steps": [

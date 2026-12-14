@@ -1053,7 +1053,10 @@ function question(q,keepOpen=false){
   const d=el('details');let remembered=false;try{remembered=sessionStorage.getItem('g12-open-'+q.id)==='true';}catch{}
   d.open=keepOpen||remembered;d.id='deep';
   d.ontoggle=()=>{try{sessionStorage.setItem('g12-open-'+q.id,String(d.open));}catch{}};const summary=el('summary',T('Understand Deeply','விரிவாகப் புரிந்துகொள்க'));
-  d.append(summary,...q.deep.map(paragraph));
+  d.append(summary);
+  // Held questions retain the unscored disclosure and their original quick solution.
+  for(const notes of Object.values(q.derivations || {}))d.append(...notes.map(paragraph));
+  d.append(...q.deep.map(paragraph));
   if(q.figure){
     const figure=el('figure','','question-figure');
     const image=el('img');image.src=releaseAsset(q.figure.src);image.alt=q.figure.alt[lang];

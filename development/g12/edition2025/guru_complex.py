@@ -74,11 +74,32 @@ def additions():
         r'(z^2+2-2z)(z^2+2+2z)=0',
         r'z^2\mp2z+2=0\ \Rightarrow\ (z\mp1)^2=-1',
         r'z=1\pm i\quad\text{(i)}', r'z=-1\pm i\quad\text{(ii)}', replace=2)
+    add('6-q2', 2,
+        'Check the real terms in the expanded numerator. The last product is positive because the two imaginary units contribute a minus sign.',
+        'விரித்த தொகுதியின் மெய் உறுப்புகளைச் சரிபார்க்க. இரு கற்பனை அலகுகளின் பெருக்கல் எதிர்மக் குறியைத் தருவதால் கடைசிப் பெருக்கலின் குறி நேர்மமாகிறது.',
+        r'(2x+1)(1-y)-ix(2x+1)',
+        r'\quad{}+2iy(1-y)-2i^2xy',
+        r'(2x+1)(1-y)+2xy',
+        r'=2x+1-2xy-y+2xy=2x+1-y', at=2)
     add('6-q2', 4,
-        "Divide by two. Add the square of half of each linear coefficient to both sides.",
-        "இரண்டால் வகுக்க. x, y ஆகியவற்றின் கெழுக்களைப் பாதியாக்கி அவற்றின் வர்க்கங்களை இருபுறமும் கூட்டுக.",
-        r'x^2+\tfrac12x+y^2-y=0',
-        r'\left(\tfrac14\right)^2+\left(-\tfrac12\right)^2=\tfrac5{16}')
+        'Divide by two and group by variable. In the square of a binomial the linear coefficient is twice the constant inside the bracket.',
+        'இரண்டால் வகுத்து ஒரே மாறியின் உறுப்புகளைத் தொகுக்க. ஈருறுப்புக் கோவையின் வர்க்கத்தில் நேரியல் உறுப்பின் கெழு அடைப்புக்குறிக்குள்ளுள்ள மாறிலியின் இருமடங்கு.',
+        r'x^2+y^2+\frac x2-y=0',r'(x^2+\frac x2)+(y^2-y)=0',
+        r'(u+c)^2=u^2+2cu+c^2',
+        r'\frac12\cdot\frac12=\frac14,\qquad\frac{-1}{2}=-\frac12')
+    add('6-q2', 4,
+        'Add both missing squares to each side. Write the left side as two perfect squares and give the right side a common denominator.',
+        'தேவையான இரு வர்க்கங்களையும் இருபுறமும் கூட்டுக. இடப்புறத்தில் இரு முழு வர்க்கங்களாக எழுதி வலப்புறத்தில் பொதுப் பகுதி காண்க.',
+        r'x^2+\frac x2+\frac1{16}=(x+\frac14)^2',
+        r'y^2-y+\frac14=(y-\frac12)^2',
+        r'\begin{aligned}&(x^2+\frac x2+\frac1{16})+(y^2-y+\frac14)\\&=0+\frac1{16}+\frac14\\&=\frac{1+4}{16}=\frac5{16}\end{aligned}')
+    add('6-q2', 4,
+        'Compare with the circle equation. Reverse the steps for every point except the one with zero denominator. At the origin the original quotient is real.',
+        'வட்டத்தின் சமன்பாட்டுடன் ஒப்பிடுக. பகுதி பூச்சியமாகும் புள்ளியைத் தவிர்த்து மற்ற புள்ளிகளுக்குப் படிகளை எதிர்வரிசையில் பயன்படுத்தலாம். ஆதியில் மூல ஈவு மெய்யெண்.',
+        r'(x-h)^2+(y-k)^2=R^2',
+        r'(h,k)=(-\frac14,\frac12),\quad R=\sqrt{\frac5{16}}=\frac{\sqrt5}4',
+        r'z=i\Rightarrow iz+1=-1+1=0',
+        r'z=0\Rightarrow\frac{2z+1}{iz+1}=\frac11=1',at=2)
     add('7-q1-iv', 1,
         "The numerator is in quadrant II with equal horizontal and vertical distances from the axes. The denominator lies on the unit circle.",
         "தொகுதிக்குரிய புள்ளி இரண்டாம் கால்பகுதியில் அச்சுகளிலிருந்து சமத் தொலைவில் உள்ளது. பகுதிக்குரிய புள்ளி அலகு வட்டத்தில் உள்ளது.",
@@ -114,10 +135,10 @@ def additions():
         r'|z|=(1+2/\sqrt5)\sqrt5=\sqrt5+2')
     mcq(8, "The denominator excludes zero. Multiply both bounds by the positive modulus, keeping the inequality signs. The two positive inputs below show that both endpoints are possible.",
         "பகுதி பூச்சியமாக இருக்க முடியாது. நேர்ம மட்டு மதிப்பால் பெருக்கும்போது இரு சமனிலிகளின் குறிகளும் மாறாது. கீழுள்ள இரு நேர்ம மதிப்புகளும் எல்லைகளை அடைய முடியும் எனக் காட்டுகின்றன.",
-        r'r=|z|>0,\quad -2\le r-3/r\le 2',
+        r'-2\le r-\frac3r\le 2',
         r'-2r\le r^2-3\le 2r',
         r'r^2+2r-3\ge0,\quad r^2-2r-3\le0',
-        r'|1-3/1|=2,\quad |3-3/3|=2')
+        r'\left|1-\frac31\right|=|-2|=2,\quad\left|3-\frac33\right|=|2|=2')
     mcq(11, "Multiply the product P by each conjugate. The matching pair supplies exactly the squared modulus needed as a coefficient.",
         "பெருக்கற்பலன் P ஐ ஒவ்வோர் இணைக் கலப்பெண்ணாலும் பெருக்குக. ஓர் எண்ணும் அதன் இணையும் சேர்ந்து தேவையான கெழுவாகிய மட்டு மதிப்பின் வர்க்கத்தைத் தருகின்றன.",
         r'z_j\bar z_j=|z_j|^2',
@@ -152,13 +173,17 @@ def additions():
         r'4i=4e^{i\pi/2}')
     mcq(23, "After reducing the diagonal entries to the same root, subtract row one from each lower row. Expand along column one and factor the difference of squares. Conjugating the root reverses the sign.",
         "மூலைவிட்ட உறுப்புகளைச் சுருக்கிய பின் கீழுள்ள இரு நிரைகளிலிருந்தும் முதல் நிரையைக் கழிக்க. முதல் நிரல் வழியே விரித்து வர்க்கங்களின் வித்தியாசத்தைக் காரணிப்படுத்துக. இணை மூலத்தை எடுத்தால் குறி மாறும்.",
-        r'-\omega^2-1=\omega^7=\omega',
+        r'0=\omega^3-1=(\omega-1)(1+\omega+\omega^2)',
+        r'\omega\ne1\Rightarrow 1+\omega+\omega^2=0',
+        r'-\omega^2-1=\omega,\quad\omega^7=(\omega^3)^2\omega=\omega',
+        r'3k=\begin{vmatrix}1&1&1\\1&\omega&\omega^2\\1&\omega^2&\omega\end{vmatrix}',
         r'R_2\gets R_2-R_1,\quad R_3\gets R_3-R_1',
         r'3k=\begin{vmatrix}1&1&1\\0&\omega-1&\omega^2-1\\0&\omega^2-1&\omega-1\end{vmatrix}',
         r'3k=\begin{vmatrix}\omega-1&\omega^2-1\\\omega^2-1&\omega-1\end{vmatrix}',
         r'=(\omega-1)^2-(\omega^2-1)^2',
         r'=(\omega-\omega^2)(\omega+\omega^2-2)',
-        r'\omega+\omega^2=-1,\quad k=\omega^2-\omega',
+        r'3k=(\omega-\omega^2)(-1-2)=3(\omega^2-\omega)',
+        r'k=\omega^2-\omega',
         r'\omega=\frac{-1\pm i\sqrt3}{2}\Rightarrow k=\mp i\sqrt3')
     mcq(25, "Replace the first column by the column sum. Subtract row one from both lower rows. Expand down the first column without dividing by z, since zero could be a root.",
         "முதல் நிரலுக்குப் பதில் மூன்று நிரல்களின் கூடுதலை எழுதுக. கீழுள்ள இரு நிரைகளிலிருந்தும் முதல் நிரையைக் கழிக்க. பூச்சியமும் மூலமாக இருக்கலாம் என்பதால் z ஆல் வகுக்காமல் முதல் நிரல் வழியே விரிக்க.",
@@ -172,4 +197,6 @@ def additions():
         r'D=z[(z+a)(z-a)-3]=z(z^2-a^2-3)')
     from edition2025.complex_reasoning import expand
     expand(out)
+    from edition2025.complex_conditions import add_conditions
+    add_conditions(out)
     return out

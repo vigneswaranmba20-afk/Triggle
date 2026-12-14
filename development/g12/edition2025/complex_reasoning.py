@@ -21,6 +21,7 @@ def expand(out):
     roots(note)
     choices(note, out)
     examples(note)
+    individual_roots(note)
 
 
 def powers(n):
@@ -369,7 +370,12 @@ def choices(note, out):
     endpoints=bounds['math'].pop()
     q(8,'Let r be the positive length of z. The reverse triangle inequality bounds the difference of the lengths by the length of the difference.',
       'z இன் நேர்ம நீளம் r என்க. தலைகீழ் முக்கோணச் சமனிலியின்படி நீளங்களின் வித்தியாசத்தின் தனிமதிப்பு, வித்தியாசத்தின் நீளத்தை விட அதிகமாகாது.',
-      r'r=|z|>0,\quad |3/z|=3/r',r'|r-3/r|\le |z-3/z|=2')
+      r'z\ne0,\quad r=|z|>0,\quad\left|\frac3z\right|=\frac3r',
+      r'|a|\le|a-b|+|b|,\quad |b|\le|a-b|+|a|',
+      r'-|a-b|\le |a|-|b|\le |a-b|',
+      r'\big||a|-|b|\big|\le|a-b|',
+      r'a=z,\quad b=\frac3z',
+      r'\left|r-\frac3r\right|\le\left|z-\frac3z\right|=2')
     bounds['replaceCount']=1
     earlier(8).append(bounds)
     q(8,'Both factors containing a plus sign are positive. Divide by them without reversing either inequality.',
@@ -442,13 +448,14 @@ def choices(note, out):
     q(21,'Multiply the quadratic by the factor for one. Each original root has cube one, while comparing the linear coefficient gives their sum.',
       'இருபடிக் கோவையை ஒன்றுக்குரிய காரணியால் பெருக்குக. ஒவ்வொரு மூலத்தின் கனமும் ஒன்று. நேரியல் கெழுவை ஒப்பிட்டால் மூலங்களின் கூடுதல் கிடைக்கும்.',
       r'(x-1)(x^2+x+1)=x^3-1',r'(x-\alpha)(x-\beta)=x^2-(\alpha+\beta)x+\alpha\beta',r'-(\alpha+\beta)=1')
-    q(22,'Compare the constant terms of the factored and expanded quartic. Four negative signs multiply to a positive sign.',
-      'காரணிப்படுத்திய வடிவிலும் விரித்த வடிவிலும் மாறிலி உறுப்புகளை ஒப்பிடுக. நான்கு எதிர்மக் குறிகளின் பெருக்கல் நேர்மம்.',
-      r'w^4+1=\prod_{j=1}^4(w-w_j)',r'w=0\Rightarrow1=(-w_1)(-w_2)(-w_3)(-w_4)',at=2)
     earlier(23)[0]['replaceCount']=2
-    q(23,'The chapter uses the root above the real axis. Subtract its imaginary coefficient from that of its conjugate. Choosing the other root reverses the answer.',
-      'பாடத்தில் மெய்யச்சுக்கு மேலுள்ள மூலம் பயன்படுத்தப்படுகிறது. அதன் இணையின் கற்பனைக் கெழுவிலிருந்து மூலத்தின் கெழுவைக் கழிக்க. மற்ற மூலத்தை எடுத்தால் விடையின் குறி மாறும்.',
-      r'\omega^2=\bar\omega=\frac{-1-i\sqrt3}{2}',r'k=\frac{-1-i\sqrt3-(-1+i\sqrt3)}{2}=-i\sqrt3',at=3,replace=1)
+    q(23,'Example 2.32 defines the root above the real axis. Subtract its imaginary coefficient from that of its conjugate. Choosing the other root reverses the answer.',
+      'எடுத்துக்காட்டு 2.32 இல் மெய்யச்சுக்கு மேலுள்ள மூலம் வரையறுக்கப்படுகிறது. அதன் இணையின் கற்பனைக் கெழுவிலிருந்து மூலத்தின் கெழுவைக் கழிக்க. மற்ற மூலத்தை எடுத்தால் விடையின் குறி மாறும்.',
+      r'\omega=-\frac12+i\frac{\sqrt3}{2}',r'\omega^2=\bar\omega=\frac{-1-i\sqrt3}{2}',r'k=\frac{-1-i\sqrt3-(-1+i\sqrt3)}{2}=-i\sqrt3',at=3,replace=1)
+    q(23,'Check the other choice explicitly. The two nonreal roots exchange places. Option 3 would follow if the conjugate were called omega.',
+      'மற்ற தேர்வைச் சரிபார்க்க. இரு மெய்யற்ற மூலங்களும் இடம் மாறுகின்றன. இணை மூலத்தை ஒமேகா எனக் கொண்டால் தேர்வு 3 கிடைக்கும்.',
+      r'v=\bar\omega=\omega^2,\quad v^2=\omega^4=\omega',
+      r'v^2-v=\omega-\omega^2=+i\sqrt3',at=4)
     q(24,'The numerator and denominator have equal length and opposite angles. Division cancels the lengths and subtracts the angles.',
       'தொகுதி, பகுதியின் நீளங்கள் சமம். கோணங்கள் எதிரெதிர்க் குறிகள் கொண்டவை. வகுக்கும்போது நீளங்கள் நீங்கி கோணங்கள் கழிக்கப்படும்.',
       r'|1\pm i\sqrt3|=\sqrt{1+3}=2',r'1\pm i\sqrt3=2e^{\pm i\pi/3}')
@@ -513,6 +520,11 @@ def examples(n):
       'முதலில் காரணிகளின் நீளங்களின் வர்க்கங்களைக் காண்க. இணை காணும்போது ஓர் ஆயத்தின் குறி மாறினாலும் அதன் வர்க்கம் மாறாது.',
       r'|2+i|^2=4+1=5,\quad|-1+2i|^2=1+4=5',r'|1-i|^2=1+1=2=|1+i|^2',
       r'|2+3i|^2=4+9=13,\quad |-3+4i|^2=9+16=25',r'|i|=1,\quad |(1+i)^2|=2')
+    n('e10',1,'Check part (i) by rationalising. The imaginary terms have the same negative sign. Multiply back to check the quotient.',
+      'பகுதி (i) இல் பகுதியை மெய்யெண்ணாக்கிச் சரிபார்க்க. இரு கற்பனை உறுப்புகளும் எதிர்மக் குறி கொண்டவை. மீண்டும் பெருக்கி ஈவைச் சரிபார்க்க.',
+      r'\frac{2+i}{-1+2i}=\frac{(2+i)(-1-2i)}{(-1)^2+2^2}',
+      r'=\frac{-2-4i-i-2i^2}{5}=\frac{-5i}{5}=-i',
+      r'(-i)(-1+2i)=i+2,\qquad|-i|=\sqrt{0^2+(-1)^2}=1',at=1)
     n('e11',1,'Write a missing coordinate as zero. Distance from the origin is the hypotenuse of the coordinate triangle.',
       'இல்லாத ஆயத்தைப் பூச்சியமாக எழுதுக. ஆதியிலிருந்து தொலைவு ஆயங்களால் அமையும் செங்கோண முக்கோணத்தின் கர்ணம்.',
       r'i=0+1i,\quad3=3+0i',r'd^2=(x-0)^2+(y-0)^2',r'0^2+1^2=1<4+1<3^2+0^2')
@@ -597,3 +609,47 @@ def examples(n):
       'முழுச் சுற்று மூன்று சம மையக் கோணங்களாகப் பிரியும். முதல் சுழற்சியை விரிக்க. கற்பனை உறுப்புகள் நீங்கி மெய் உறுப்புகளின் கூடுதல் எதிர் இரண்டு ஆகும்.',
       r'2\pi/3=\pi-\pi/3',r'e^{2\pi i/3}=-1/2+i\sqrt3/2',
       r'(1+i\sqrt3)(-1/2+i\sqrt3/2)',r'=-1/2+i\sqrt3/2-i\sqrt3/2-3/2=-2')
+
+
+def individual_roots(n):
+    n('8-q5', 2, 'Substitute the three consecutive indices. Cubing triples each angle to an odd multiple of pi and gives radius twenty-seven.',
+      'தொடர்ச்சியான மூன்று சுட்டிகளைப் பிரதியிடுக. கனப்படுத்தும்போது ஒவ்வொரு கோணமும் மும்மடங்காகி பையின் ஒற்றைப்படை மடங்காகும். ஆரம் இருபத்தேழாகும்.',
+      r'k=0:\quad 3e^{i\pi/3}=\frac32+i\frac{3\sqrt3}2',
+      r'k=1:\quad 3e^{3i\pi/3}=3(-1)=-3',
+      r'k=2:\quad 3e^{5i\pi/3}=\frac32-i\frac{3\sqrt3}2',
+      r'3^3 e^{(2k+1)i\pi}=27(-1)=-27',at=1)
+    n('8-q6', 4, 'For each unit root undo the substitution. Check by subtracting one and cubing. The three resulting cubes are equal.',
+      'ஒன்றின் ஒவ்வொரு மூலத்திற்கும் பிரதியீட்டிலிருந்து மூல மாறியைக் காண்க. ஒன்றைக் கழித்துக் கனப்படுத்திச் சரிபார்க்க. மூன்று கனங்களும் சமம்.',
+      r'u=1:\quad 1-2(1)=-1,\quad(-1-1)^3=-8',
+      r'u=\omega:\quad z=1-2\omega,\quad(-2\omega)^3=-8\omega^3=-8',
+      r'u=\omega^2:\quad z=1-2\omega^2,\quad(-2\omega^2)^3=-8(\omega^3)^2=-8',at=1)
+    n('9-q19',1,'The choices give real coefficients. Compare imaginary parts first. The imaginary part of a nonreal cube root is nonzero, so division is valid. Arbitrary complex coefficients would not be unique.',
+      'தேர்வுகளில் கெழுக்கள் மெய்யெண்கள். முதலில் கற்பனைப் பகுதிகளை ஒப்பிடுக. மெய்யற்ற கனமூலத்தின் கற்பனைப் பகுதி பூச்சியமல்ல என்பதால் வகுக்கலாம். கெழுக்கள் கலப்பெண்களாக இருக்க அனுமதித்தால் ஒரே ஒரு விடை கிடைக்காது.',
+      r'A+B\omega=1+\omega,\quad A,B\in\mathbb R',
+      r'B\operatorname{Im}\omega=\operatorname{Im}\omega\Rightarrow B=1',
+      r'A=1+\omega-\omega=1',at=3)
+    n('9-q22',1,'For all four values take the fourth roots of the cube. Each has unit modulus. Divide the angle, including its full turns, by four.',
+      'நான்கு மதிப்புகளுக்கும் கனத்தின் நான்காம் படிமூலங்களைக் காண்க. ஒவ்வொன்றின் மட்டு ஒன்றாகும். முழுச் சுற்றுகளையும் சேர்த்துக் கோணத்தை நான்கால் வகுக்க.',
+      r'\left(e^{i\pi/3}\right)^3=e^{i\pi}=-1',
+      r'4t=\pi+2k\pi,\quad t=\frac{(2k+1)\pi}{4}',
+      r'k=0:\quad w_1=e^{i\pi/4}=\frac{1+i}{\sqrt2}',
+      r'k=1:\quad w_2=e^{3i\pi/4}=\frac{-1+i}{\sqrt2}',
+      r'k=2:\quad w_3=e^{5i\pi/4}=\frac{-1-i}{\sqrt2}',
+      r'k=3:\quad w_4=e^{7i\pi/4}=\frac{1-i}{\sqrt2}')
+    n('9-q22',1,'Compare the constant terms of the factored and expanded quartic. Four negative signs multiply to a positive sign.',
+      'காரணிப்படுத்திய வடிவிலும் விரித்த வடிவிலும் மாறிலி உறுப்புகளை ஒப்பிடுக. நான்கு எதிர்மக் குறிகளின் பெருக்கல் நேர்மம்.',
+      r'w^4+1=\prod_{j=1}^4(w-w_j)',r'w=0\Rightarrow1=(-w_1)(-w_2)(-w_3)(-w_4)',at=2)
+    n('9-q22',1,'Check by pairing conjugates. Each pair contributes its squared modulus.',
+      'இணைக் கலப்பெண்களைச் சோடியாக்கிச் சரிபார்க்க. ஒவ்வொரு சோடியின் பெருக்கற்பலனும் மட்டு மதிப்பின் வர்க்கம்.',
+      r'w_1w_4=\frac{1+1}2=1,\qquad w_2w_3=\frac{1+1}2=1',
+      r'w_1w_2w_3w_4=1\cdot1=1',at=3)
+    n('e16',2,'Substitute both signs of the quadratic formula. Each nonreal root squares to its conjugate. Check the real solutions separately.',
+      'இருபடிச் சூத்திரத்தில் இரு குறிகளையும் பிரதியிடுக. மெய்யற்ற ஒவ்வொரு மூலத்தின் வர்க்கமும் அதன் இணையாகும். மெய்யெண் தீர்வுகளைத் தனித்தனியே சோதிக்க.',
+      r'z_+=\frac{-1+i\sqrt3}2,\quad z_-=\frac{-1-i\sqrt3}2',
+      r'z_+^2=\frac{1-2i\sqrt3-3}4=z_-=\overline{z_+}',
+      r'z_-^2=\frac{1+2i\sqrt3-3}4=z_+=\overline{z_-}',
+      r'0^2=0=\bar0,\qquad 1^2=1=\bar1',at=3)
+    n('e36',1,'Rotate once more in the same direction. Both new vertices lie on the given circle. Reversing the order simply interchanges their labels.',
+      'அதே திசையில் மீண்டும் சுழற்றுக. புதிய இரு முனைகளும் கொடுத்த வட்டத்தில் உள்ளன. வரிசையை மாற்றினால் முனைகளின் பெயர்கள் மட்டும் இடம் மாறும்.',
+      r'-2\left(-\frac12+i\frac{\sqrt3}2\right)=1-i\sqrt3',
+      r'|-2|=2,\quad |1-i\sqrt3|=\sqrt{1+3}=2',at=1)
