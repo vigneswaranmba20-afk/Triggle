@@ -14,8 +14,9 @@ from socrates_hydra import overlay
 def scalar(tex):
     token = re.sub(r'\\frac\{(\d+)\}\{(\d+)\}',r'(\1/\2)',tex.strip())
     token = token.replace(r'\lambda','L').replace(r'\mu','U')
-    token = re.sub(r'(\d)([abc])',r'\1*\2',token)
-    if not re.fullmatch(r'[abcdLU\d()+*/ -]+',token):
+    token = token.replace('^','**')
+    token = re.sub(r'([\d)])([abck(])',r'\1*\2',token)
+    if not re.fullmatch(r'[abcdkLU\d()+*/ -]+',token):
         raise ValueError(tex)
     return sp.sympify(token, rational=True)
 
@@ -57,9 +58,13 @@ class ChapterOne(unittest.TestCase):
         self.assertEqual(len(self.rows),131)
         self.assertEqual(set(self.rows)-set(self.overlay),{'g12-ch1-ex1.8-q1'})
         self.assertEqual(sum(len(guru.methods().get(k,[None])) for k in self.rows),135)
+        # The transpose and echelon revisions retain the existing step allocations.
+        marks = {k:[b['m'] for b in v['steps']] for k,v in self.overlay.items()}
+        self.assertEqual(hashlib.sha256(json.dumps(marks,sort_keys=True).encode()).hexdigest(),
+                         'e3b24cd36b5dd15595131fd1d2f43fb6664b47f5ae060fb838f2272f9c418c52')
         exam = {k:v['steps'] for k,v in self.overlay.items()}
         self.assertEqual(hashlib.sha256(json.dumps(exam,sort_keys=True).encode()).hexdigest(),
-                         '21845f46afa3ec1cee68297be901d98e89e4d75977de471139b51a07cb302ed1')
+                         '6107ecaf658b8e9553b02dcd5a953855d1676e8a38bf66fb90b2858eec061d40')
         for rid,item in self.overlay.items():
             for i,b in enumerate(item['steps'],1):
                 step = b | self.detail.get(rid,{}).get(str(i),{})

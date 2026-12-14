@@ -77,40 +77,33 @@ def fixed(ex,key,rows,solution):
     return item(ex,key,ep,tp,prompt,quick,detail,answer)
 
 def parametric():
-    cases=[
-      (6,'2',('kx-2y+z=1','x-2ky+z=-2','x-2y+kz=1'),[
-        block("Expand the determinant. A zero determinant identifies candidates for a rank change.","அணிக்கோவையை விரிவாக்குக. அது பூச்சியமாகும் மதிப்புகளில்தான் குணக அணியின் தரம் குறையும்.",r'\det A=-2(k-1)^2(k+2)'),
-        block("At k=1 all left sides coincide, but 1 and −2 differ. At k=−2 the second and first coefficient rows are independent, and the third equation is the negative sum of the first two. Its right side follows the same relation.","k=1 எனில் இடப்பக்கங்கள் சமம். வலப்பக்கங்கள் 1, −2 என்பதால் முரண்பாடு. k=−2 எனில் முதல் இரு நிரைகள் சார்பற்றவை. அவற்றின் கூட்டலின் எதிர்மம் மூன்றாம் நிரையையும் அதன் வலப்பக்கத்தையும் தருகிறது.")],
-        [r'k=1',r'k\notin\{1,-2\}',r'k=-2'],[(1,2),(3,3),(2,2)]),
-      (6,'3',('2x+3y+5z=9','7x+3y-5z=8',r'2x+3y+\lambda z=\mu'),[
-        block("Subtract equation 1 from equation 3. The first two rows stay independent because their x,y minor is −15.","மூன்றாம் சமன்பாட்டிலிருந்து முதலாம் சமன்பாட்டைக் கழிக்க. முதல் இரு நிரைகளின் x,y சிற்றணிக்கோவை −15 என்பதால் அவை சார்பற்றவை.",r'(\lambda-5)z=\mu-9',r'\det A=-15(\lambda-5)'),
-        block("At λ=5, the remaining condition is 0=μ−9. Otherwise the last row fixes z, and the first two equations fix x and y.","λ=5 எனில் எஞ்சும் நிபந்தனை 0=μ−9. பிற மதிப்புகளில் இறுதி நிரை z ஐ நிர்ணயிக்கிறது. முதல் இரு சமன்பாடுகள் x, y ஐ நிர்ணயிக்கின்றன.")],
-        [r'\lambda=5,\ \mu\ne9',r'\lambda\ne5,\ \mu\in\mathbb R',r'\lambda=5,\ \mu=9'],[(2,3),(3,3),(2,2)]),
-      (7,'2',('x+y+3z=0',r'4x+3y+\lambda z=0','2x+y+2z=0'),[
+    from edition2025.ch1_equations import rank_steps, pivot_note
+    for key,answers in (
+        ('2', [r'k=1',r'k\notin\{1,-2\}',r'k=-2']),
+        ('3', [r'\lambda=5,\ \mu\ne9',r'\lambda\ne5,\ \mu\in\mathbb R',r'\lambda=5,\ \mu=9']),
+    ):
+        for part,answer in zip(('i','ii','iii'),answers):
+            suffix=key+'-'+part
+            yield textbook_item(EX16,suffix,rank_steps('g12-ch1-ex1.6-q'+suffix),
+                                [pivot_note()],block("","",answer))
+
+    # Exercise 1.7 retains the determinant method for the homogeneous system.
+    details = [
         block("The system is homogeneous, so the zero vector always solves it. Expand the determinant to see when another solution can exist.","இது சமப்படித்தான தொகுப்பு. ஆகவே பூச்சியத் தீர்வு எப்போதும் உண்டு. வேறொரு தீர்வு எப்போது அமையும் என்பதை அறிய அணிக்கோவையை விரிவாக்குக.",r'\det A=\lambda-8'),
-        block("At λ=8 the top-left 2 by 2 minor is −1. The rank is two. Set z=t and read x=t, y=−4t. Choosing t=1 gives a nonzero solution.","λ=8 எனில் மேல் இடதுபுற இரண்டாம் வரிசைச் சிற்றணிக்கோவை −1. எனவே தரம் 2. z=t என்க. அப்போது x=t, y=−4t. t=1 எனில் பூச்சியமற்ற தீர்வு கிடைக்கும்.",r'(x,y,z)=(t,-4t,t)')],
-        [r'\lambda\ne8',r'\lambda=8'],[(3,3),(2,2)])]
-    for ex,key,eq,details,ans,ranks in cases:
-        prompts=[("no solution","எந்தத் தீர்வும் இல்லாமல்"),("a unique solution","ஒரே ஒரு தீர்வுடன்"),("infinitely many solutions","எண்ணற்ற தீர்வுகளுடன்")] if ex==6 else [("a unique solution","ஒரே ஒரு தீர்வுடன்"),("a non-trivial solution","பூச்சியமற்ற ஒரு தீர்வுடன்")]
-        for i,((en,ta),f,(ra,rb)) in enumerate(zip(prompts,ans,ranks)):
-            deep=[block("Rank counts independent equations. Compare coefficient and augmented ranks before dividing by a parameter expression.","தரம் என்பது சார்பற்ற நிரைகளின் எண்ணிக்கை. அளபுருவைக் கொண்ட கோவையால் வகுக்குமுன் அது பூச்சியமாகும் மதிப்புகளைத் தனியே ஆராய்க.",rf'\rho(A)={ra},\quad\rho([A\mid B])={rb}')]
-            branch={(6,'2'):[
-                ("At k=1 the first two equations require the same left side to equal 1 and −2. Subtracting gives 0=−3.","k=1 எனில் முதல் இரு சமன்பாடுகளின் இடப்பக்கங்கள் சமம். அவற்றைக் கழித்தால் 0=−3 என்ற முரண்பாடு."),
-                ("Every nonexceptional k gives three pivots for three unknowns. The determinant test proves uniqueness for the entire remaining set.","விலக்கப்பட்ட இரு மதிப்புகளைத் தவிர மற்ற எல்லா k க்கும் மூன்று மாறிகளுக்கு மூன்று முதன்மை உறுப்புகள் உண்டு. ஆகவே தீர்வு தனித்தது."),
-                ("At k=−2 set z=t. The first two equations give x=t and y=−(1+t)/2. Every t satisfies the third equation as well.","k=−2 எனில் z=t என்க. முதல் இரு சமன்பாடுகளிலிருந்து x=t, y=−(1+t)/2. எந்த t க்கும் மூன்றாம் சமன்பாடும் நிறைவு பெறும்.")],
-              (6,'3'):[
-                ("For λ=5 the first and third left sides are identical. Choosing μ different from 9 makes them demand different values.","λ=5 எனில் முதல், மூன்றாம் இடப்பக்கங்கள் ஒன்றே. μ ஆனது 9 இலிருந்து வேறுபட்டால் ஒரே கோவை வெவ்வேறு மதிப்புகளைக் கொள்ள வேண்டிய முரண்பாடு ஏற்படும்."),
-                ("A nonzero λ−5 fixes z=(μ−9)/(λ−5) for any real μ. The nonzero minor −15 fixes the remaining unknowns.","λ−5 பூச்சியமற்றது எனில் எந்த மெய்யெண் μ க்கும் z=(μ−9)/(λ−5). சிற்றணிக்கோவை −15 என்பதால் மற்ற இரு மாறிகளும் நிர்ணயமாகின்றன."),
-                ("When λ=5 and μ=9 the third equation repeats the first. The first two are independent and have three unknowns, leaving z free.","λ=5, μ=9 எனில் மூன்றாம் சமன்பாடு முதலாம் சமன்பாடே. சார்பற்ற முதல் இரு சமன்பாடுகளுக்கு மூன்று மாறிகள் உள்ளதால் z கட்டற்றது.")],
-              (7,'2'):[
-                ("The zero vector solves every homogeneous system. Here the English question asks when it is the only solution. The Tamil wording says trivial solution; the printed key likewise requires uniqueness.","பூச்சிய வெக்டர் எல்லாச் சமப்படித்தான தொகுப்புகளுக்கும் தீர்வே. தமிழ் நூலில் ‘வெளிப்படைத் தீர்வு’ என உள்ளது. ஆங்கில வினாவும் விடைக்குறிப்பும் பூச்சியத் தீர்வு மட்டுமே அமையும் நிலையைக் குறிக்கின்றன."),
-                ("For λ=8, substituting (1,−4,1) gives zero in each equation. Scaling this vector gives further nonzero solutions.","λ=8 எனில் (1,−4,1) எனப் பிரதியிட்டால் மூன்று சமன்பாடுகளிலும் பூச்சியம் கிடைக்கிறது. இந்த வெக்டரைப் பூச்சியமற்ற எண்ணால் பெருக்கியும் தீர்வுகள் பெறலாம்.")]}
-            deep.append(block(*branch[ex,key][i]))
-            part_key=key+'-'+['i','ii','iii'][i]
-            if ex in (6, 7):
-                yield textbook_item(EX16 if ex == 6 else EX17,part_key,details,deep,block("","",f))
-            else:
-                yield item(ex,part_key,*PAGES[ex],[block("For which parameter values does this system have "+en+"?","எந்த அளபுரு மதிப்புகளில் இத்தொகுப்பு "+ta+" அமையும்?",*eq)],details,deep,block("","",f))
+        block("At λ=8 the top-left 2 by 2 minor is −1. The rank is two. Set z=t and read x=t, y=−4t. Choosing t=1 gives a nonzero solution.","λ=8 எனில் மேல் இடதுபுற இரண்டாம் வரிசைச் சிற்றணிக்கோவை −1. எனவே தரம் 2. z=t என்க. அப்போது x=t, y=−4t. t=1 எனில் பூச்சியமற்ற தீர்வு கிடைக்கும்.",r'(x,y,z)=(t,-4t,t)')
+    ]
+    explanation = [
+        ("The zero vector solves every homogeneous system. Here the English question asks when it is the only solution. The Tamil wording says trivial solution; the printed key likewise requires uniqueness.","பூச்சிய வெக்டர் எல்லாச் சமப்படித்தான தொகுப்புகளுக்கும் தீர்வே. தமிழ் நூலில் ‘வெளிப்படைத் தீர்வு’ என உள்ளது. ஆங்கில வினாவும் விடைக்குறிப்பும் பூச்சியத் தீர்வு மட்டுமே அமையும் நிலையைக் குறிக்கின்றன."),
+        ("For λ=8, substituting (1,−4,1) gives zero in each equation. Scaling this vector gives further nonzero solutions.","λ=8 எனில் (1,−4,1) எனப் பிரதியிட்டால் மூன்று சமன்பாடுகளிலும் பூச்சியம் கிடைக்கிறது. இந்த வெக்டரைப் பூச்சியமற்ற எண்ணால் பெருக்கியும் தீர்வுகள் பெறலாம்.")
+    ]
+    for (key,answer,rank),reason in zip(
+            [('2-i',r'\lambda\ne8',3),('2-ii',r'\lambda=8',2)], explanation, strict=True):
+        deep = [
+            block("Rank counts independent equations. Compare coefficient and augmented ranks before dividing by a parameter expression.","தரம் என்பது சார்பற்ற நிரைகளின் எண்ணிக்கை. அளபுருவைக் கொண்ட கோவையால் வகுக்குமுன் அது பூச்சியமாகும் மதிப்புகளைத் தனியே ஆராய்க.",rf'\rho(A)={rank},\quad\rho([A\mid B])={rank}'),
+            block(*reason),
+        ]
+        yield textbook_item(EX17,key,details,deep,block("","",answer))
+
 
 def records():
     return sorted([fixed(*s) for s in SYSTEMS]+list(parametric()), key=lambda r:(r['exercise'],int(r['key'].split('-')[0]),r['key']))

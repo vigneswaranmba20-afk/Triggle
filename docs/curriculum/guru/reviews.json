@@ -420,9 +420,9 @@
     "sha256": "a403fd6897d52bde90db838fe355cb6c394cca34986a2f60c7b9f0cefe1fa962"
   },
   "g12-ch1-ex1.2-q2-ii": {
-    "status": "compliant",
-    "reason": "Elimination gives three pivots and one zero row in the four-row matrix.",
-    "sha256": "475fe66aa7211963522e5890cd35d94e5548fa9396b1d7c8ee103b4c1ee6b5e6"
+    "status": "repaired",
+    "reason": "Transpose identity and integer row reduction with three pivots",
+    "sha256": "9fc88f2c5becbe36972fd7e2bb9db369ef34cf00a2cc0db468d1afdf283aca66"
   },
   "g12-ch1-ex1.2-q2-iii": {
     "status": "compliant",
@@ -486,88 +486,88 @@
   },
   "g12-ch1-ex1.5-q1-i": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "e96fae0d9cd78d5f5338d906c83e1ca1e2837d2bf20e70f3dc3cb3c28c8b9454"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "74ea5096f1973115263c7715ec6d41e1e9cf005cfdaec90a69593ddaae304f67"
   },
   "g12-ch1-ex1.5-q1-ii": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "6833aa1ba528a523d072841a05063933e0f62973109106dd708c09888ddc1151"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "e614b531dbb1c0bbc39783f19db92840407ce53653955e67c4a679d392b60e2c"
   },
   "g12-ch1-ex1.5-q2": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "5f26ca8de61e98323eb1ded24334189f85f3d33b67091761f87b9b484d2a2a26"
+    "reason": "Remainders, consolidated system, echelon equations and polynomial check",
+    "sha256": "b7d3da0ffdb308d92c071aab6db4c74f8a9027f4715dd25bc1e51e9e823460fe"
   },
   "g12-ch1-ex1.5-q3": {
     "status": "repaired",
-    "reason": "Substitute in the original conditions in order. Check the signs before adding.",
-    "sha256": "85805410721d6ca0e8a723af13dc9ef474ccf04649d1f0b6a6150f6cba38e933"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "c43e978f6f742a1eb584a2c8262106d37111d0647af5fb7c4f048d349b556742"
   },
   "g12-ch1-ex1.5-q4": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "c5d201ca53ec8bf934ac45906f278dbad6c1ca954d36d475ed0ca32cd96ba8b5"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "7c9893541aecd85ad9e2b87e88eaa2555834ae8586c32bd17dd3b38e751f8063"
   },
   "g12-ch1-ex1.6-q1-i": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "eecba4457faab8e7dea644a48a251bfcdc73f37e041076610bddd3436cad9ca2"
+    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+    "sha256": "f1760e7f7e04ea7938448c209476557b44fac60b4b9c47e6a45bae1cd69c86af"
   },
   "g12-ch1-ex1.6-q1-ii": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "47ee1e0ca40740dd559e26b9e620e620dfe13eb97cb17318400578af3140becf"
+    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+    "sha256": "f49caaac9659b70f7d3dacf7c59cc79e62ed449d0d0735305877f774e5deb54a"
   },
   "g12-ch1-ex1.6-q1-iii": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "c88fb2488842378609c0f40d28d4c4f442a42791fdecfa363ca1a42cb9506c52"
+    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+    "sha256": "43846ec845dab48008c0768b6566b0a6aee5b220e97f7359388b0fa05d114fcd"
   },
   "g12-ch1-ex1.6-q1-iv": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "f1136c069c38a4c00ec8e18e1306b8dfb50d4495d593d8f44fcc8da11c363faf"
+    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+    "sha256": "a3147b517979e3fbf245489b48113cc129485813f35cb39252bcf54136dd6c49"
   },
   "g12-ch1-ex1.6-q2-i": {
     "status": "repaired",
-    "reason": "Factor the determinant. At k=1 identical left sides give incompatible constants.",
-    "sha256": "f2c46d1ca79ec026048917f7570934a4c4e4d4894168aec80802afbb3bcf48c8"
+    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+    "sha256": "dc7fc8ab5865d5a6bbdd25d56244b12752b6a70caf78e240d599293aadf333c6"
   },
   "g12-ch1-ex1.6-q2-ii": {
     "status": "repaired",
-    "reason": "Full rank holds outside the two roots 1 and −2 of the factored cubic.",
-    "sha256": "8d425c748472e71df919e68f14af6271f8b36ce43be7b35e9711c4eaffd891c3"
+    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+    "sha256": "0f74e7b91dd5e6e8d2ec74942ff9845be6de1a742c3dbbb7361e376ae1e7f570"
   },
   "g12-ch1-ex1.6-q2-iii": {
     "status": "repaired",
-    "reason": "Check the family in the original equations in order. All free parameters cancel for every real choice.",
-    "sha256": "fc034e76a46964f8ea5ce42a8b32fe3a73d44b1a2a444694a5003cecad0ca70b"
+    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+    "sha256": "efe4f9a19f81c065cea212859a0573b8610714eb17231dba80e82f0a6b886d45"
   },
   "g12-ch1-ex1.6-q3-i": {
-    "status": "compliant",
-    "reason": "Subtract row one from row three. At λ=5 and μ unequal to 9 the ranks differ.",
-    "sha256": "1659e6ace258f6571c4aed09ecd66a6d9be1e201384ad780e8fc84ae081ee61f"
+    "status": "repaired",
+    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+    "sha256": "8b987f53407017983a09353d408d1a93fb815477cf02295b8abbe25216a49539"
   },
   "g12-ch1-ex1.6-q3-ii": {
-    "status": "compliant",
-    "reason": "Leading minor −15 and final pivot λ−5 give full rank for λ unequal to 5.",
-    "sha256": "558d07e5eaade66622b8151cefff96d822c2602ed00ea48a4abaefd5fb51c503"
+    "status": "repaired",
+    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+    "sha256": "5f0e12ebac9d96c72682d965a7273ecf79a00788b886894915d54ebed6169800"
   },
   "g12-ch1-ex1.6-q3-iii": {
-    "status": "compliant",
-    "reason": "When λ=5 and μ=9 the repeated row leaves rank two and one free variable.",
-    "sha256": "0587beea3260fa789def199d4567dfcb50c92bee08b33527ebfc751e5624becb"
+    "status": "repaired",
+    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+    "sha256": "9c0184bfb5148c15c85d2a5d46096d990c33b06599de17a19c5e8f7c4e080712"
   },
   "g12-ch1-ex1.7-q1-i": {
     "status": "repaired",
-    "reason": "Substitute in the original conditions in order. Check the signs before adding.",
-    "sha256": "e279937edc9f69c07bf4b7e4fcc280a9748283377aeecbbd50c35b0083c80b7e"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "a449d67762a5b5575a4fc2a59521524f80393eba18dbf91b5c22d3e5167513aa"
   },
   "g12-ch1-ex1.7-q1-ii": {
     "status": "repaired",
-    "reason": "First-row minors −1,9,4 give determinant −33 and only the zero solution.",
-    "sha256": "de732cbe96b181f9265f89fd059d187455bb56ae489492d191ab1030c9b31144"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "a6f7a372666f76cae4f3aa20edcfedb919b01c8bff0f01e83932d5e787c3b891"
   },
   "g12-ch1-ex1.7-q2-i": {
     "status": "repaired",
@@ -581,8 +581,8 @@
   },
   "g12-ch1-ex1.7-q3": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "288946068f7f99472a3f3982d21ab231a1d8d2f3b79f582c57d9b3ea61bdc571"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "3feb4d0c99f297170ac5aa30972e97f51836d5c4599454fb6632bec92c69e918"
   },
   "g12-ch1-example-1.4": {
     "status": "repaired",
@@ -666,63 +666,63 @@
   },
   "g12-ch1-example-1.26": {
     "status": "repaired",
-    "reason": "The columns correspond to the quadratic, linear and constant terms in that order. Divide before evaluating the height at the boundary.",
-    "sha256": "23517699ebc8a1741efcf76d04b1da50bdcba8f8bc2a7ea4e05fd456f1bc7418"
+    "reason": "Substitute each observation before collecting the three equations for Cramer’s rule",
+    "sha256": "84a902d6d0ec1c9a8958946c7b587bfeae1edf74c11e412af392239219310b3e"
   },
   "g12-ch1-example-1.27": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "4233263039d5ae75be94dcafd2c569805dddf5a90e5863651e84de8513b49cb3"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "5e9831b1dc5e4be1a3b4ea68410a9ef120f352044bf047fc0fbab678ce2fdeda"
   },
   "g12-ch1-example-1.28": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "f0969de68692a5e83d7562875702321ac423bf7a11a22dd15694983da0949f30"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "8d570d9174ec3d2f3c771327eaf6e1b4ccd0ac3b8aeff6176e893635d8ac557d"
   },
   "g12-ch1-example-1.29": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "bed911046169513fd1231dc4485e1413c5089de4586ba7694633c7dc07a1ee17"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "016f13e5717b20bd869708d733c342155ef99440d97495e1d0a73e974c0d823c"
   },
   "g12-ch1-example-1.30": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "7f644dea154e278cbc0b55644a4481e1d9a09d91880fd728bf07732e22aefb0a"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "98749da8ff6f0cdeef27143dc65546d166dac7994ae9a889eddfc8f2a0ee1520"
   },
   "g12-ch1-example-1.31": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "042fb3821db8ab7b250346c695926adc3a4288e3c3686aa455aaf61c6837a84c"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "a5199a4e9c461585a32ba33f07785d7353a43df352ed5c050a0f48a4867ba019"
   },
   "g12-ch1-example-1.32": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "9dfd8390bc1d16ef60e680e678847e08a044f6dabe1ad0eab0dbc3695cedb4b1"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "697041b6a00594c3cc2de6400d2b211713492981cfab085da123b70679ac562b"
   },
   "g12-ch1-example-1.33": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "9736324c0608e92e9144709d4b4120eab97118e4a7fef472f8c72e07bd60e59a"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "bd0ce06df996fab07bf22be3f7d536d3ad40a9bce86469f3c5ef3c32edd10325"
   },
   "g12-ch1-example-1.34": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "2d86bb35f1d973259fe4919d2b6be86a9b61302f8618605e7cdd6a807238ed7c"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "3b5ad75b243beb174d4d23071e09b048db73771c3337ddf25af72ae234c9f608"
   },
   "g12-ch1-example-1.35": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "78315b6a915de00f04466d6c85658ad643798857ac923926e50d4bbc59bb917d"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "87a57dd6de0e7d086e95ed7388dc648e6324ed7ca5fd94111ab65316cc9dc0b4"
   },
   "g12-ch1-example-1.36": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "183fdb844b13daf9b4e60ea0fbd740f76df67267f9e7375a1cdfb1b1881e14e0"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "8d2d9adcd0025a97b35aeecac48b7379c2e0c55e8767eaca63556fd0bb3d2f71"
   },
   "g12-ch1-example-1.37": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "b65e4118dd6e2fee862c1b8bf7a5edbd60f755700e00efaf333ff97a9e06d3e6"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "f4ebf3203bb9d849a712b11783f3a01615238392c50cae12b01a960120486fa1"
   },
   "g12-ch1-example-1.38": {
     "status": "repaired",
@@ -731,8 +731,8 @@
   },
   "g12-ch1-example-1.39": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "0a2fa8735679fe53e4ed49ce3ad261fb33856dd4633146518ca6e52d94c816f6"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system",
+    "sha256": "c8d9e1551557cd9565be82f486e1f8af3c6ac04cbcde0612a494d97247251fee"
   },
   "g12-ch1-example-1.40": {
     "status": "repaired",

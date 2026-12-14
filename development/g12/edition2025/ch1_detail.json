@@ -111,7 +111,10 @@
         "\\left[\\begin{array}{rrr|r}2&2&1&5\\\\1&-1&1&1\\\\1&-1&1&-1\\end{array}\\right]",
         "R_3\\leftarrow R_3-R_2",
         "\\left[\\begin{array}{rrr|r}2&2&1&5\\\\1&-1&1&1\\\\0&0&0&-2\\end{array}\\right]",
-        "\\begin{vmatrix}2&2\\\\1&-1\\end{vmatrix}=-4\\ne0"
+        "R_1\\leftrightarrow R_2",
+        "\\left[\\begin{array}{rrr|r}1&-1&1&1\\\\2&2&1&5\\\\0&0&0&-2\\end{array}\\right]",
+        "R_2\\leftarrow R_2-2R_1",
+        "\\left[\\begin{array}{rrr|r}1&-1&1&1\\\\0&4&-1&3\\\\0&0&0&-2\\end{array}\\right]"
       ]
     }
   },
@@ -297,9 +300,7 @@
         "\\left[\\begin{array}{rrr|r}1&5&7&13\\\\0&-17&-22&-27\\\\0&-1&-13&-25\\end{array}\\right]",
         "R_2\\leftarrow -R_2",
         "\\left[\\begin{array}{rrr|r}1&5&7&13\\\\0&17&22&27\\\\0&-1&-13&-25\\end{array}\\right]",
-        "R_3\\leftarrow -R_3",
-        "\\left[\\begin{array}{rrr|r}1&5&7&13\\\\0&17&22&27\\\\0&1&13&25\\end{array}\\right]",
-        "R_3\\leftarrow 17R_3",
+        "R_3\\leftarrow -17R_3",
         "\\left[\\begin{array}{rrr|r}1&5&7&13\\\\0&17&22&27\\\\0&17&221&425\\end{array}\\right]",
         "R_3\\leftarrow R_3-R_2",
         "\\left[\\begin{array}{rrr|r}1&5&7&13\\\\0&17&22&27\\\\0&0&199&398\\end{array}\\right]"
@@ -307,7 +308,8 @@
       "ta": "விரிவுபடுத்தப்பட்ட அணி «[A \\mid B]» அமைத்து «R_1 \\leftrightarrow R_2» செய்க. பின் ஏறுபடி வடிவத்திற்குக் கொணர்க."
     },
     "2": {
-      "ta": "«199z = 398» என்பதிலிருந்து பின் பிரதியிடலைத் தொடங்குக."
+      "ta": "சமன்பாடுகளை எழுதி இறுதி முன்னணி உறுப்பிலிருந்து மேல்நோக்கித் தீர்க்க.",
+      "en": "Read the equations and solve upwards from the last pivot."
     }
   },
   "g12-ch1-example-1.28": {
@@ -320,13 +322,15 @@
         "\\left[\\begin{array}{rrr|r}9&3&1&64\\\\0&-6&-3&-123\\\\0&-18&-8&-368\\end{array}\\right]",
         "R_2\\leftarrow -\\frac{1}{3}R_2",
         "\\left[\\begin{array}{rrr|r}9&3&1&64\\\\0&2&1&41\\\\0&-18&-8&-368\\end{array}\\right]",
-        "R_3\\leftarrow -\\frac{1}{2}R_3",
-        "\\left[\\begin{array}{rrr|r}9&3&1&64\\\\0&2&1&41\\\\0&9&4&184\\end{array}\\right]",
-        "R_3\\leftarrow 2R_3",
+        "R_3\\leftarrow -R_3",
         "\\left[\\begin{array}{rrr|r}9&3&1&64\\\\0&2&1&41\\\\0&18&8&368\\end{array}\\right]",
         "R_3\\leftarrow R_3-9R_2",
         "\\left[\\begin{array}{rrr|r}9&3&1&64\\\\0&2&1&41\\\\0&0&-1&-1\\end{array}\\right]"
       ]
+    },
+    "3": {
+      "en": "Find the coefficients and then the velocity at fifteen seconds.",
+      "ta": "கெழுக்களைக் கண்டறிந்து பதினைந்து வினாடிகளில் திசைவேகத்தைக் காண்க."
     }
   },
   "g12-ch1-example-1.29": {
@@ -357,7 +361,8 @@
       "ta": "கடைசிச் சமன்பாட்டை «x - y + z = -1» என எழுதி «[A \\mid B]» அணியை ஏறுபடி வடிவத்திற்குக் கொணர்க."
     },
     "3": {
-      "ta": "பின் பிரதியிடலால் முறையே «z = 4», «7y - 20 = 8 \\implies y = 4», «x = 3 - 8 + 4 = -1» கிடைக்கும்."
+      "ta": "சமன்பாடுகளை எழுதி மேல்நோக்கித் தீர்க்க.",
+      "en": "Read the equations and solve upwards."
     }
   },
   "g12-ch1-example-1.30": {
@@ -375,6 +380,10 @@
         "R_2\\leftarrow -\\frac{1}{6}R_2",
         "\\left[\\begin{array}{rrr|r}1&1&-3&-1\\\\0&1&-3&-2\\\\0&0&0&0\\end{array}\\right]"
       ]
+    },
+    "2": {
+      "en": "«\\rho(A)=\\rho([A\\mid B])=2<3». Equal ranks below three give infinitely many solutions.",
+      "ta": "«\\rho(A)=\\rho([A\\mid B])=2<3». இரு தரங்களும் சமமாகவும் மூன்றைவிடக் குறைவாகவும் உள்ளதால் எண்ணற்ற தீர்வுகள் உண்டு."
     }
   },
   "g12-ch1-example-1.31": {
@@ -386,6 +395,10 @@
         "R_3\\leftarrow R_3-3R_1",
         "\\left[\\begin{array}{rrr|r}1&-1&1&-9\\\\0&0&0&0\\\\0&0&0&0\\end{array}\\right]"
       ]
+    },
+    "2": {
+      "en": "«\\rho(A)=\\rho([A\\mid B])=1<3». Equal ranks below three give infinitely many solutions.",
+      "ta": "«\\rho(A)=\\rho([A\\mid B])=1<3». இரு தரங்களும் சமமாகவும் மூன்றைவிடக் குறைவாகவும் உள்ளதால் எண்ணற்ற தீர்வுகள் உண்டு."
     }
   },
   "g12-ch1-example-1.32": {
@@ -449,6 +462,10 @@
         "R_2\\leftarrow -R_2",
         "\\left[\\begin{array}{rrr|r}1&2&3&0\\\\0&2&5&0\\\\0&0&1&0\\end{array}\\right]"
       ]
+    },
+    "2": {
+      "en": "«\\rho(A)=\\rho([A\\mid O])=3». Each variable has a pivot.",
+      "ta": "«\\rho(A)=\\rho([A\\mid O])=3». ஒவ்வொரு மாறிக்கும் ஒரு முன்னணி உறுப்பு உண்டு."
     }
   },
   "g12-ch1-example-1.36": {
@@ -466,7 +483,8 @@
       ]
     },
     "2": {
-      "ta": "இங்கு «\\rho(A) = \\rho([A \\mid O]) = 2 < 3». எனவே «z = t \\in \\mathbb{R}» எனக் கொண்டு பின் பிரதியிடுக."
+      "ta": "«\\rho(A)=\\rho([A\\mid O])=2<3». இரு தரங்களும் சமமாகவும் மூன்றைவிடக் குறைவாகவும் உள்ளதால் எண்ணற்ற தீர்வுகள் உண்டு.",
+      "en": "«\\rho(A)=\\rho([A\\mid O])=2<3». Equal ranks below three give infinitely many solutions."
     }
   },
   "g12-ch1-example-1.37": {
@@ -493,7 +511,8 @@
       "ta": "«4 \\times 4» அளவுள்ள «[A \\mid O]» அணியை ஏறுபடி வடிவத்திற்குக் கொணர்க."
     },
     "2": {
-      "ta": "«\\rho(A) = \\rho([A \\mid O]) = 3» என்பது தெரியாத மாறிகளின் எண்ணிக்கைக்குச் சமம். எனவே வெளிப்படைத் தீர்வு மட்டுமே உண்டு."
+      "ta": "«\\rho(A)=\\rho([A\\mid O])=3». ஒவ்வொரு மாறிக்கும் ஒரு முன்னணி உறுப்பு உண்டு.",
+      "en": "«\\rho(A)=\\rho([A\\mid O])=3». Each variable has a pivot."
     }
   },
   "g12-ch1-example-1.39": {
@@ -512,6 +531,10 @@
     },
     "1": {
       "ta": "«x_1, x_2, x_3, x_4» மிகை முழு எண்கள் எனக் கொண்டு «x_1 C_5H_8 + x_2 O_2 = x_3 CO_2 + x_4 H_2O» என எழுதுக. C, H, O அணுக்களின் எண்ணிக்கையை இருபுறமும் சமப்படுத்துக."
+    },
+    "3": {
+      "en": "Find the smallest positive integer coefficients.",
+      "ta": "மிகச் சிறிய நேர்ம முழு எண் கெழுக்களைக் காண்க."
     }
   },
   "g12-ch1-example-1.1": {

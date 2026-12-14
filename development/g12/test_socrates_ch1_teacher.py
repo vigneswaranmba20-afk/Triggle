@@ -1,0 +1,228 @@
+"""December Chapter 1 review. Decode displayed operations and equation blocks."""
+from copy import deepcopy
+import json
+import re
+import unittest
+
+import sympy as s
+from build import content, HERE
+from edition2025 import guru
+from edition2025.ch1_equations import prepare_reader
+from socrates_hydra import overlay
+from test_socrates_ch1 import matrices, elementary
+
+M = s.Matrix
+k, L, U, t, u = s.symbols('k L U t u')
+PREFIX = 'g12-ch1-'
+
+
+def expr(tex):
+    word = tex.replace(r'\lambda','L').replace(r'\mu','U').replace(' ','')
+    word = re.sub(r'x_([1-4])',lambda m:'abcd'[int(m[1])-1],word)
+    if not re.fullmatch(r'[0-9abcdkLUxyz()+*/-]+',word):
+        raise ValueError(tex)
+    word = re.sub(r'(?<=[0-9abcdkLU)])(?=[a-zLU(])','*',word)
+    return s.sympify(word,rational=True)
+
+
+def decode(lines, names):
+    symbols = s.symbols(' '.join(names))
+    polynomials = []
+    for line in lines:
+        left,right = line.split('=')
+        polynomials.append(expr(left)-expr(right.split(r'\ne')[0]))
+    a,b = s.linear_eq_to_matrix(polynomials,symbols)
+    return a.row_join(b)
+
+
+def work(steps):
+    return [line for step in steps for line in step['math']]
+
+
+def pivots(matrix):
+    starts = [next((j for j,c in enumerate(row) if c!=0),matrix.cols)
+              for row in matrix.tolist()]
+    nonzero = [i for i in starts if i<matrix.cols]
+    assert sorted(starts)==starts and sorted(set(nonzero))==nonzero, starts
+    return nonzero
+
+
+class TeacherReview(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        data = overlay((HERE/'web/socrates-ch6-data.js').read_text())
+        rows = content()
+        untouched = deepcopy([r for r in rows if r['chapter']!=1])
+        prepare_reader(rows)
+        assert untouched == [r for r in rows if r['chapter']!=1]
+        cls.rows = {r['id'][8:]:r for r in rows if r['chapter']==1}
+        cls.notes = {key[8:]:v for key,v in guru.extra_steps().items() if key.startswith(PREFIX)}
+        cls.detail = json.loads((HERE/'edition2025/ch1_detail.json').read_text())
+        cls.exam = {key[8:]:v for key,v in data.items() if key.startswith(PREFIX)}
+
+    def stages(self,key):
+        return [step | self.detail.get(PREFIX+key,{}).get(str(i),{})
+                for i,step in enumerate(self.exam[key]['steps'],1)]
+
+    def test_scope(self):
+        others = [{'chapter':1,'id':'g10-ch1-ex1.6-q1-i'},
+                  {'chapter':2,'id':'g12-ch2-ex1.6-q1-i'},
+                  {'chapter':2,'id':'g12-ch1-ex1.6-q1-i'}]
+        before = deepcopy(others)
+        prepare_reader(others)
+        self.assertEqual(others,before)
+        self.assertNotIn('Read each row as an equation',str(self.notes.get('example-1.10')))
+        self.assertIn('det',str(self.notes['ex1.7-q2-i']))
+        self.assertEqual(len(self.rows),131)
+        self.assertEqual(len(self.exam),130)
+
+    def test_transpose(self):
+        key = 'ex1.2-q2-ii'
+        a = matrices(self.rows[key]['prompt'][0]['en'])[0]
+        lines = work(self.stages(key))
+        self.assertEqual(lines,work(self.exam[key]['steps']))
+        self.assertEqual(lines,work(self.rows[key]['quick']))
+        self.assertEqual(matrices(lines[0]),[a])
+        self.assertEqual(lines[1],r'\rho(A)=\rho(A^T)')
+        self.assertEqual(matrices(lines[2]),[a.T])
+        self.assertEqual(a.T.shape,(3,4))
+        state = a.T
+        for op,shown in zip(lines[3:-2:2],lines[4:-2:2],strict=True):
+            state = elementary(op,3)*state
+            self.assertTrue(all(x.is_Integer for x in state))
+            self.assertEqual(matrices(shown),[state])
+        self.assertEqual(pivots(state),[0,1,2])
+        self.assertEqual(a.rank(),3)
+        self.assertEqual(lines[-1],r'\rho(A)=\rho(A^T)=3')
+        self.assertNotIn('frac',str(lines))
+
+    def test_conditions(self):
+        for key,name,points,at in [
+            ('ex1.5-q2','f',[(-3,21),(5,61),(1,9)],1),
+            ('ex1.5-q4','y',[(-6,8),(-2,-12),(3,8)],0),
+            ('example-1.26','y',[(10,8),(20,16),(40,22)],1),
+            ('example-1.28','v',[(3,64),(6,133),(9,208)],1)]:
+            first,second = self.notes[key][1]
+            self.assertEqual((first['at'],first['replaceCount'],second['at']),(0,at,at))
+            lines = first['math'][-9:]
+            rows = M([[x*x,x,1,y] for x,y in points])
+            for i,(x,y) in enumerate(points):
+                self.assertEqual(lines[i*3:i*3+2],[f'{name}({x})={y}',f'a({x})^2+b({x})+c={y}'])
+            self.assertEqual(lines[2::3],second['math'])
+            self.assertEqual(decode(second['math'],'abc'),rows)
+            if key!='example-1.26':
+                self.assertEqual(matrices(' '.join(work(self.stages(key))))[0],rows)
+            if name=='f':
+                self.assertEqual(matrices(self.stages(key)[0]['math'][at]),[rows])
+                self.assertEqual(rows[:,:3]*M([2,1,6]),rows[:,3])
+                self.assertIn('f(x)=2x^2+x+6',work(self.notes[key][4]))
+
+    def test_equations(self):
+        # All new transitions, including zero rows and systems with four unknowns.
+        expected = ({'example-1.'+str(n) for n in [*range(27,38),39]} |
+                    {k for k in self.rows if k.startswith(('ex1.5-','ex1.6-'))} | {'ex1.7-q3'})
+        found = set()
+        for key,parts in self.notes.items():
+            for stage,notes in parts.items():
+                for i,note in enumerate(notes):
+                    if not note['en'].startswith('Read each row as an equation'):
+                        continue
+                    found.add(key)
+                    steps = self.stages(key)
+                    prior = work(steps[:stage-1])+steps[stage-1]['math'][:note['at']]
+                    matrix = matrices(' '.join(prior))[-1]
+                    if key in ('ex1.6-q3-i','ex1.6-q3-iii'):
+                        matrix = matrix.subs(L,5)
+                        if key.endswith('iii'):
+                            matrix = matrix.subs(U,9)
+                    names = ('abcd' if matrix.cols==5 else 'abc' if key in
+                             ('ex1.5-q2','ex1.5-q4','example-1.28') else 'xyz')
+                    self.assertEqual((decode(note['math'],names)-matrix).applyfunc(s.expand),
+                                     s.zeros(*matrix.shape),key)
+                    pivots(matrix)
+                    self.assertEqual(i,0,key)
+                    for after in notes[i+1:]:
+                        self.assertGreaterEqual(after['at'],note['at']+note['replaceCount'])
+                    if key.startswith('ex1.6-'):
+                        self.assertIn(r'\rho([A\mid B])',' '.join(prior))
+        self.assertEqual(found,expected)
+        self.assertEqual(self.notes['ex1.6-q1-i'][4][0]['math'],['x-y+2z=2','3y=3','-7z=-7'])
+        self.assertEqual(self.notes['ex1.6-q1-iii'][3][0]['math'][-1],'0=-2')
+        for part in ('i','ii'):
+            row = self.rows['ex1.7-q1-'+part]
+            self.assertEqual(decode(row['deep'][-1]['math'][:3],'xyz'),
+                             matrices(' '.join(work(row['deep'][:-1])))[-1])
+
+    def test_echelon_only(self):
+        keys = {key for key in self.rows if key.startswith('ex1.6-')}
+        self.assertEqual(len(keys),10)
+        for key in sorted(keys):
+            q = self.rows[key]
+            self.assertNotIn(PREFIX+key,guru.methods())
+            captions = str([q,self.exam[key],self.notes[key]]).lower()
+            self.assertNotRegex(captions,r'det|minor|inverse|vmatrix|அணிக்கோவை|நேர்மாற்று')
+            lines = work(self.stages(key))
+            self.assertEqual(lines,work(q['quick']))
+            self.assertEqual(lines,work(self.exam[key]['steps']))
+            state = decode(q['prompt'][0]['math'],'xyz')
+            original = state
+            special = {'2-i':{k:1},'2-iii':{k:-2},'3-i':{L:5},'3-iii':{L:5,U:9}}.get(q['key'],{})
+            seen = 0
+            pending = False
+            for line in lines:
+                if line in ('k=1','k=-2'):
+                    state = state.subs(special)
+                if line.startswith('R_'):
+                    self.assertFalse(pending)
+                    state = elementary(line,3)*state
+                    pending = True
+                if 'array' in line:
+                    self.assertIn('{rrr|r}',line)
+                    self.assertEqual((matrices(line)[0]-state).applyfunc(s.expand),s.zeros(3,4),key)
+                    seen += 1
+                    pending = False
+            self.assertFalse(pending)
+            self.assertGreaterEqual(seen,3)
+            state = state.subs(special)
+            p = pivots(state)
+            a,b = sum(j<3 for j in p),len(p)
+            src = original.subs(special)
+            self.assertEqual((a,b),(src[:,:3].rank(),src.rank()),key)
+            expected = (rf'\rho(A)=\rho([A\mid B])={a}'+('<3' if a<3 else '') if a==b
+                        else rf'\rho(A)={a},\quad\rho([A\mid B])={b}')
+            self.assertIn(expected,lines)
+            if a!=b:
+                self.assertEqual(p[-1],3)
+                self.assertFalse(any('parameter to each' in note['en'] for note in self.notes[key][3]))
+            if key.startswith('ex1.6-q2'):
+                last = matrices(self.stages(key)[1]['math'][1])[0]
+                self.assertEqual(s.solve(last[1,1]*last[2,2],k),[-2,1])
+                self.assertEqual(s.expand(last[2,2]+(k-1)*(k+2)),0)
+
+    def test_witnesses(self):
+        z=(U-9)/(L-5)
+        witnesses = {
+            'ex1.6-q2-ii':[1/(k-1)]*3, 'ex1.6-q2-iii':[t,-(1+t)/2,t],
+            'ex1.6-q3-ii':[2*z-s.Rational(1,5),s.Rational(47,15)-3*z,z],
+            'ex1.6-q3-iii':[2*t-s.Rational(1,5),s.Rational(47,15)-3*t,t],
+            'example-1.27':[4,-1,2], 'example-1.28':[s.Rational(1,3),20,1],
+            'example-1.29':[-1,4,4], 'example-1.30':[1,3*t-2,t],
+            'example-1.31':[-9+u-t,u,t], 'example-1.35':[0,0,0],
+            'example-1.36':[-10*t/7,8*t/7,t], 'example-1.37':[0,0,0],
+            'example-1.39':[1,7,5,4]}
+        for key,values in witnesses.items():
+            src = matrices(' '.join(work(self.stages(key))))[0]
+            if key.endswith('2-iii'):
+                src = src.subs(k,-2)
+            if key.endswith('3-iii'):
+                src = src.subs({L:5,U:9})
+            a,b = src[:,:-1],src[:,-1]
+            self.assertEqual(s.simplify(a*M(values)-b),s.zeros(src.rows,1),key)
+            if key.endswith('1.39'):
+                self.assertEqual(s.gcd_list(values),1)
+            else:
+                self.assertEqual(a.cols-a.rank(),len(M(values).free_symbols & {u,t}),key)
+
+
+if __name__ == '__main__':
+    unittest.main()

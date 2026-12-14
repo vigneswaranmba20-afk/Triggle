@@ -29432,44 +29432,43 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-ex1.2-q2-ii": {
     "diagram": null,
-    "planEn": "Use row operations to clear in the first two pivot columns. A third pivot can then occur in the third column.",
-    "checkEn": "The first three original rows form a square matrix with nonzero determinant minus eight. Three is also the maximum because the matrix has three columns.",
-    "planTa": "முதல் இரு முன்னுறுப்பு நிரல்களில் உள்ள மற்ற உறுப்புகளை நிரைச் செயலிகளால் நீக்குக. மூன்றாம் முன்னுறுப்பு மூன்றாம் நிரலில் வரலாம்.",
-    "checkTa": "முதல் மூன்று மூல நிரைகள் எதிர்ம எட்டு அணிக்கோவை கொண்ட சதுர அணியை அமைக்கின்றன. அணிக்கு மூன்று நிரல்கள் என்பதால் மிகப்பெரிய தரமும் மூன்று.",
+    "planEn": "Transposing gives three rows with a unit pivot. Their rank is the rank of the original matrix.",
+    "checkEn": "Three pivots reach the upper bound set by the three columns of the original matrix.",
+    "planTa": "நிரை நிரல் மாற்றம் செய்தால் முதல் முன்னணி உறுப்பு ஒன்றாக உள்ள மூன்று நிரைகள் கிடைக்கும். அணியின் தரம் மாறாது.",
+    "checkTa": "மூல அணியின் மூன்று நிரல்களால் அதன் அதிகபட்சத் தரம் மூன்று. மூன்று முன்னணி உறுப்புகள் இதை உறுதி செய்கின்றன.",
     "steps": [
       {
         "m": 1,
-        "en": "Use the first pivot to clear entries below it.",
-        "ta": "முதல் முன்னுறுப்பின் கீழுள்ள உறுப்புகளை நீக்குக.",
+        "en": "Transposition preserves rank. Write each column of the original matrix as a row.",
+        "ta": "ஓர் அணிக்கும் அதன் நிரல்நிரை மாற்று அணிக்கும் தரம் சமம். ஒவ்வொரு நிரலையும் ஒரு நிரையாக எழுதுக.",
         "math": [
-          "\\begin{gathered}R_{2} \\to  R_{2} - (3)R_{1}\\\\\\begin{bmatrix}1 & 2 & -1 \\\\ 0 & -7 & 5 \\\\ 1 & -2 & 3 \\\\ 1 & -1 & 1\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{3} \\to  R_{3} - (1)R_{1}\\\\\\begin{bmatrix}1 & 2 & -1 \\\\ 0 & -7 & 5 \\\\ 0 & -4 & 4 \\\\ 1 & -1 & 1\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{4} \\to  R_{4} - (1)R_{1}\\\\\\begin{bmatrix}1 & 2 & -1 \\\\ 0 & -7 & 5 \\\\ 0 & -4 & 4 \\\\ 0 & -3 & 2\\end{bmatrix}\\end{gathered}"
+          "A=\\begin{bmatrix}1&2&-1\\\\3&-1&2\\\\1&-2&3\\\\1&-1&1\\end{bmatrix}",
+          "\\rho(A)=\\rho(A^T)",
+          "A^T=\\begin{bmatrix}1&3&1&1\\\\2&-1&-2&-1\\\\-1&2&3&1\\end{bmatrix}"
         ]
       },
       {
         "m": 1,
-        "en": "Use the remaining pivots to finish row reduction.",
-        "ta": "எஞ்சிய முன்னுறுப்புகளைக் கொண்டு நிரைக் குறைப்பை முடிக்கவும்.",
+        "en": "Clear the first column below the pivot. To cancel the five in column two, make it 35 and add five times row two.",
+        "ta": "முதல் முன்னணி உறுப்பின் கீழுள்ள உறுப்புகளைப் பூச்சியமாக்குக. இரண்டாம் நிரலில் உள்ள 5 ஐ 35 ஆக்கி இரண்டாம் நிரையின் ஐந்து மடங்கைக் கூட்டுக.",
         "math": [
-          "\\begin{gathered}R_{2} \\to  R_{2}/(-7)\\\\\\begin{bmatrix}1 & 2 & -1 \\\\ 0 & 1 & -\\frac{5}{7} \\\\ 0 & -4 & 4 \\\\ 0 & -3 & 2\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{1} \\to  R_{1} - (2)R_{2}\\\\\\begin{bmatrix}1 & 0 & \\frac{3}{7} \\\\ 0 & 1 & -\\frac{5}{7} \\\\ 0 & -4 & 4 \\\\ 0 & -3 & 2\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{3} \\to  R_{3} - (-4)R_{2}\\\\\\begin{bmatrix}1 & 0 & \\frac{3}{7} \\\\ 0 & 1 & -\\frac{5}{7} \\\\ 0 & 0 & \\frac{8}{7} \\\\ 0 & -3 & 2\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{4} \\to  R_{4} - (-3)R_{2}\\\\\\begin{bmatrix}1 & 0 & \\frac{3}{7} \\\\ 0 & 1 & -\\frac{5}{7} \\\\ 0 & 0 & \\frac{8}{7} \\\\ 0 & 0 & -\\frac{1}{7}\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{3} \\to  R_{3}/(\\frac{8}{7})\\\\\\begin{bmatrix}1 & 0 & \\frac{3}{7} \\\\ 0 & 1 & -\\frac{5}{7} \\\\ 0 & 0 & 1 \\\\ 0 & 0 & -\\frac{1}{7}\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{1} \\to  R_{1} - (\\frac{3}{7})R_{3}\\\\\\begin{bmatrix}1 & 0 & 0 \\\\ 0 & 1 & -\\frac{5}{7} \\\\ 0 & 0 & 1 \\\\ 0 & 0 & -\\frac{1}{7}\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{2} \\to  R_{2} - (-\\frac{5}{7})R_{3}\\\\\\begin{bmatrix}1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & -\\frac{1}{7}\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{4} \\to  R_{4} - (-\\frac{1}{7})R_{3}\\\\\\begin{bmatrix}1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 0\\end{bmatrix}\\end{gathered}"
+          "R_2\\leftarrow R_2-2R_1",
+          "\\begin{bmatrix}1&3&1&1\\\\0&-7&-4&-3\\\\-1&2&3&1\\end{bmatrix}",
+          "R_3\\leftarrow R_3+R_1",
+          "\\begin{bmatrix}1&3&1&1\\\\0&-7&-4&-3\\\\0&5&4&2\\end{bmatrix}",
+          "R_3\\leftarrow 7R_3",
+          "\\begin{bmatrix}1&3&1&1\\\\0&-7&-4&-3\\\\0&35&28&14\\end{bmatrix}",
+          "R_3\\leftarrow R_3+5R_2",
+          "\\begin{bmatrix}1&3&1&1\\\\0&-7&-4&-3\\\\0&0&8&-1\\end{bmatrix}"
         ]
       },
       {
         "m": 1,
-        "en": "Count the nonzero rows of the reduced matrix.",
-        "ta": "சுருக்கிய அணியின் பூச்சியமற்ற நிரைகளை எண்ணுக.",
+        "en": "The three nonzero rows have pivots in successive columns. Their count gives the rank of both matrices.",
+        "ta": "பூச்சியமற்ற மூன்று நிரைகளின் முன்னணி உறுப்புகள் அடுத்தடுத்த நிரல்களில் உள்ளன. அவற்றின் எண்ணிக்கையே இரு அணிகளின் தரம்.",
         "math": [
-          "\\operatorname{RREF}(A) = \\begin{bmatrix}1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 0\\end{bmatrix}",
-          "\\text{nonzero rows} = 3",
-          "\\operatorname{rank} A = 3"
+          "1,\\quad -7,\\quad 8",
+          "\\rho(A)=\\rho(A^T)=3"
         ]
       }
     ]
@@ -36757,8 +36756,8 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Write the augmented matrix.",
-        "ta": "விரிவுபடுத்தப்பட்ட அணியை எழுதுக.",
+        "en": "Write the augmented matrix in x, y, z order.",
+        "ta": "x, y, z வரிசையில் விரிவுபடுத்தப்பட்ட அணியை எழுதுக.",
         "math": [
           "\\left[\\begin{array}{rrr|r}1&-1&2&2\\\\2&1&4&7\\\\4&-1&1&4\\end{array}\\right]"
         ]
@@ -36768,15 +36767,18 @@ window.SocratesGrade12 = {
         "en": "Clear below the first and second pivots.",
         "ta": "முதல், இரண்டாம் முதன்மை உறுப்புகளுக்குக் கீழே உள்ளவற்றை நீக்குக.",
         "math": [
-          "\\begin{gathered}R_2\\leftarrow R_2-2R_1\\\\R_3\\leftarrow R_3-4R_1\\end{gathered}",
+          "R_2\\leftarrow R_2-2R_1",
+          "\\left[\\begin{array}{rrr|r}1&-1&2&2\\\\0&3&0&3\\\\4&-1&1&4\\end{array}\\right]",
+          "R_3\\leftarrow R_3-4R_1",
+          "\\left[\\begin{array}{rrr|r}1&-1&2&2\\\\0&3&0&3\\\\0&3&-7&-4\\end{array}\\right]",
           "R_3\\leftarrow R_3-R_2",
           "\\left[\\begin{array}{rrr|r}1&-1&2&2\\\\0&3&0&3\\\\0&0&-7&-7\\end{array}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "Compare the coefficient and augmented ranks.",
-        "ta": "கெழு அணியின் தரத்தையும் விரிவுபடுத்தப்பட்ட அணியின் தரத்தையும் ஒப்பிடுக.",
+        "en": "All three pivots are in the coefficient columns. Both ranks equal the number of unknowns, so the solution is unique.",
+        "ta": "மூன்று முன்னணி உறுப்புகளும் கெழு நிரல்களில் உள்ளன. இரு தரங்களும் தெரியாத மாறிகளின் எண்ணிக்கைக்குச் சமம். எனவே ஒரே தீர்வு உண்டு.",
         "math": [
           "\\rho(A)=\\rho([A\\mid B])=3"
         ]
@@ -36800,8 +36802,8 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Write the augmented matrix.",
-        "ta": "விரிவுபடுத்தப்பட்ட அணியை எழுதுக.",
+        "en": "Write the augmented matrix in x, y, z order.",
+        "ta": "x, y, z வரிசையில் விரிவுபடுத்தப்பட்ட அணியை எழுதுக.",
         "math": [
           "\\left[\\begin{array}{rrr|r}3&1&1&2\\\\1&-3&2&1\\\\7&-1&4&5\\end{array}\\right]"
         ]
@@ -36812,15 +36814,19 @@ window.SocratesGrade12 = {
         "ta": "முதன்மை உறுப்புகளுக்குக் கீழே நீக்கி பூச்சிய நிரையைக் காட்டுக.",
         "math": [
           "R_1\\leftrightarrow R_2",
-          "\\begin{gathered}R_2\\leftarrow R_2-3R_1\\\\R_3\\leftarrow R_3-7R_1\\end{gathered}",
+          "\\left[\\begin{array}{rrr|r}1&-3&2&1\\\\3&1&1&2\\\\7&-1&4&5\\end{array}\\right]",
+          "R_2\\leftarrow R_2-3R_1",
+          "\\left[\\begin{array}{rrr|r}1&-3&2&1\\\\0&10&-5&-1\\\\7&-1&4&5\\end{array}\\right]",
+          "R_3\\leftarrow R_3-7R_1",
+          "\\left[\\begin{array}{rrr|r}1&-3&2&1\\\\0&10&-5&-1\\\\0&20&-10&-2\\end{array}\\right]",
           "R_3\\leftarrow R_3-2R_2",
           "\\left[\\begin{array}{rrr|r}1&-3&2&1\\\\0&10&-5&-1\\\\0&0&0&0\\end{array}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "Compare the ranks and identify one free variable.",
-        "ta": "தரங்களை ஒப்பிட்டு ஒரு கட்டற்ற மாறியை அடையாளம் காண்க.",
+        "en": "Both pivots are in the coefficient columns. Equal ranks below three leave one free variable and infinitely many solutions.",
+        "ta": "இரு முன்னணி உறுப்புகளும் கெழு நிரல்களில் உள்ளன. சமமான தரங்கள் மூன்றை விடக் குறைவு. ஒரு கட்டற்ற மாறியும் எண்ணற்ற தீர்வுகளும் உள்ளன.",
         "math": [
           "\\rho(A)=\\rho([A\\mid B])=2<3"
         ]
@@ -36846,28 +36852,35 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Write the augmented matrix.",
-        "ta": "விரிவுபடுத்தப்பட்ட அணியை எழுதுக.",
+        "en": "Write the augmented matrix in x, y, z order.",
+        "ta": "x, y, z வரிசையில் விரிவுபடுத்தப்பட்ட அணியை எழுதுக.",
         "math": [
           "\\left[\\begin{array}{rrr|r}2&2&1&5\\\\1&-1&1&1\\\\3&1&2&4\\end{array}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "Eliminate the last coefficient row and check that the first two are independent.",
-        "ta": "இறுதிக் கெழு நிரையை நீக்கி முதல் இரு நிரைகளும் சார்பற்றவை என்பதைச் சரிபார்க்கவும்.",
+        "en": "Clear the third row in the coefficient columns. Swap the first two rows and clear the entry below the unit pivot.",
+        "ta": "மூன்றாம் நிரையில் கெழுக்களைப் பூச்சியமாக்குக. முதல் இரு நிரைகளை மாற்றி, முன்னணி ஒன்றின் கீழுள்ள உறுப்பைப் பூச்சியமாக்குக.",
         "math": [
-          "R_3\\leftarrow R_3-R_1-R_2",
-          "\\begin{vmatrix}2&2\\\\1&-1\\end{vmatrix}=-4\\ne0"
+          "R_3\\leftarrow R_3-R_1",
+          "\\left[\\begin{array}{rrr|r}2&2&1&5\\\\1&-1&1&1\\\\1&-1&1&-1\\end{array}\\right]",
+          "R_3\\leftarrow R_3-R_2",
+          "\\left[\\begin{array}{rrr|r}2&2&1&5\\\\1&-1&1&1\\\\0&0&0&-2\\end{array}\\right]",
+          "R_1\\leftrightarrow R_2",
+          "\\left[\\begin{array}{rrr|r}1&-1&1&1\\\\2&2&1&5\\\\0&0&0&-2\\end{array}\\right]",
+          "R_2\\leftarrow R_2-2R_1",
+          "\\left[\\begin{array}{rrr|r}1&-1&1&1\\\\0&4&-1&3\\\\0&0&0&-2\\end{array}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "Compare the ranks and read the contradictory equation.",
-        "ta": "தரங்களை ஒப்பிட்டு முரண்பட்ட சமன்பாட்டைப் படிக்கவும்.",
+        "en": "Two pivots lie in the coefficient columns and one in the constants column. The ranks differ, so there is no solution.",
+        "ta": "கெழு நிரல்களில் இரண்டு முன்னணி உறுப்புகளும் மாறிலி நிரலில் ஒன்றும் உள்ளன. தரங்கள் வேறுபடுவதால் தீர்வு இல்லை.",
         "math": [
           "\\rho(A)=2,\\quad\\rho([A\\mid B])=3",
-          "0=-2"
+          "0=-2",
+          "0=1"
         ]
       }
     ]
@@ -36881,18 +36894,20 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Write the augmented matrix.",
-        "ta": "விரிவுபடுத்தப்பட்ட அணியை எழுதுக.",
+        "en": "Write the augmented matrix in x, y, z order.",
+        "ta": "x, y, z வரிசையில் விரிவுபடுத்தப்பட்ட அணியை எழுதுக.",
         "math": [
           "\\left[\\begin{array}{rrr|r}2&-1&1&2\\\\6&-3&3&6\\\\4&-2&2&4\\end{array}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "Subtract the row multiples and compare the ranks.",
-        "ta": "நிரைகளின் மடங்குகளைக் கழித்துத் தரங்களை ஒப்பிடுக.",
+        "en": "Only the first row has a pivot. Both ranks are one, leaving two free variables.",
+        "ta": "முதல் நிரையில் மட்டுமே முன்னணி உறுப்பு உள்ளது. இரு தரங்களும் ஒன்று. இரு மாறிகள் கட்டற்றவை.",
         "math": [
-          "\\begin{gathered}R_2\\leftarrow R_2-3R_1\\\\R_3\\leftarrow R_3-2R_1\\end{gathered}",
+          "R_2\\leftarrow R_2-3R_1",
+          "\\left[\\begin{array}{rrr|r}2&-1&1&2\\\\0&0&0&0\\\\4&-2&2&4\\end{array}\\right]",
+          "R_3\\leftarrow R_3-2R_1",
           "\\left[\\begin{array}{rrr|r}2&-1&1&2\\\\0&0&0&0\\\\0&0&0&0\\end{array}\\right]",
           "\\rho(A)=\\rho([A\\mid B])=1<3"
         ]
@@ -36910,210 +36925,256 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-ex1.6-q2-i": {
     "diagram": null,
-    "planEn": "The determinant isolates two exceptional parameter values. At one the coefficient rows agree, so compatibility depends on their constants.",
-    "checkEn": "At minus two, the third complete row is the negative of the first two added together. That singular case remains consistent.",
-    "planTa": "அணிக்கோவை இரு விதிவிலக்கான அளபுரு மதிப்புகளைத் தருகிறது. ஒன்றில் கெழு நிரைகள் சமம் என்பதால் ஒருங்கமைவு மாறிலிகளைப் பொறுத்தது.",
-    "checkTa": "எதிர்ம இரண்டில் முதல் இரு முழு நிரைகளின் கூடுதலின் எதிர்மமே மூன்றாம் நிரை. அந்தத் தரம் குறைந்த நிலையிலும் ஒருங்கமைவு உள்ளது.",
+    "planEn": "Use the unit entry in row three. Keep k in the entries and avoid dividing by an expression that could vanish.",
+    "checkEn": "At one the constants conflict. At minus two the last row vanishes. Every other value gives three coefficient pivots.",
+    "planTa": "மூன்றாம் நிரையிலுள்ள ஒன்றை முதலில் பயன்படுத்துக. பூச்சியமாகக்கூடிய கோவையால் வகுக்காமல் k-ஐ அப்படியே வைத்துச் செயல்படுக.",
+    "checkTa": "ஒன்றில் மாறிலிகள் முரண்படுகின்றன. எதிர் இரண்டில் கடைசி நிரை பூச்சியமாகிறது. மற்ற மதிப்புகளில் மூன்று கெழு நிரல்களிலும் முன்னணி உறுப்புகள் உள்ளன.",
     "steps": [
       {
         "m": 1,
-        "en": "Find the parameter values at which the coefficient rank can fall.",
-        "ta": "கெழு அணியின் தரம் குறையக்கூடிய அளபுரு மதிப்புகளைக் காண்க.",
+        "en": "In x, y, z order, exchange rows and clear the first column below the pivot.",
+        "ta": "x, y, z வரிசையில் நிரைகளை மாற்றி முதல் நிரலில் முன்னணி உறுப்பின் கீழே பூச்சியமாக்குக.",
         "math": [
-          "\\det A=-2(k-1)^2(k+2)"
+          "\\left[\\begin{array}{rrr|r}k&-2&1&1\\\\1&-2k&1&-2\\\\1&-2&k&1\\end{array}\\right]",
+          "R_1\\leftrightarrow R_3",
+          "\\left[\\begin{array}{rrr|r}1&-2&k&1\\\\1&-2k&1&-2\\\\k&-2&1&1\\end{array}\\right]",
+          "R_2\\leftarrow R_2-R_1",
+          "\\left[\\begin{array}{rrr|r}1&-2&k&1\\\\0&-2(k-1)&1-k&-3\\\\k&-2&1&1\\end{array}\\right]",
+          "R_3\\leftarrow R_3-kR_1",
+          "\\left[\\begin{array}{rrr|r}1&-2&k&1\\\\0&-2(k-1)&1-k&-3\\\\0&2(k-1)&1-k^2&1-k\\end{array}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "At one, subtract the first equation from the second.",
-        "ta": "ஒன்றில் இரண்டாம் சமன்பாட்டிலிருந்து முதலாம் சமன்பாட்டைக் கழிக்கவும்.",
+        "en": "Add row two to row three. Factor the last coefficient to locate the two values where a pivot can disappear.",
+        "ta": "மூன்றாம் நிரையுடன் இரண்டாம் நிரையைக் கூட்டுக. கடைசிக் கெழுவைக் காரணிப்படுத்தி முன்னணி உறுப்பு மறையக்கூடிய இரு மதிப்புகளைக் காண்க.",
         "math": [
-          "[A\\mid B]=\\left[\\begin{array}{rrr|r}1&-2&1&1\\\\1&-2&1&-2\\\\1&-2&1&1\\end{array}\\right]",
-          "0=-3"
+          "R_3\\leftarrow R_3+R_2",
+          "\\left[\\begin{array}{rrr|r}1&-2&k&1\\\\0&2-2k&1-k&-3\\\\0&0&2-k-k^2&-k-2\\end{array}\\right]",
+          "2-k-k^2=-(k-1)(k+2)",
+          "k\\in\\{1,-2\\}"
         ]
       },
       {
         "m": 1,
-        "en": "Compare the ranks and state the inconsistent case.",
-        "ta": "தரங்களை ஒப்பிட்டு ஒருங்கமைவில்லாத நிலையை எழுதுக.",
+        "en": "At one, clear the repeated last row. Only the first pivot is a coefficient pivot. The other is a contradiction. For every other value the first two pivots remain and the last row is consistent.",
+        "ta": "ஒன்றில் மீண்டும் வரும் கடைசி நிரையைப் பூச்சியமாக்குக. முதல் முன்னணி உறுப்பு மட்டுமே கெழு நிரலில் உள்ளது. மற்றது முரண்பாட்டைக் காட்டுகிறது. பிற மதிப்புகளில் முதல் இரு முன்னணி உறுப்புகள் நீடிக்கும். கடைசி நிரையும் முரண்படாது.",
         "math": [
+          "k=1",
+          "\\left[\\begin{array}{rrr|r}1&-2&1&1\\\\0&0&0&-3\\\\0&0&0&-3\\end{array}\\right]",
+          "R_3\\leftarrow R_3-R_2",
+          "\\left[\\begin{array}{rrr|r}1&-2&1&1\\\\0&0&0&-3\\\\0&0&0&0\\end{array}\\right]",
           "\\rho(A)=1,\\quad\\rho([A\\mid B])=2",
-          "k=1"
+          "0=-3"
         ]
       }
     ]
   },
   "g12-ch1-ex1.6-q2-ii": {
     "diagram": null,
-    "planEn": "The matrix is square with three unknowns. The determinant test establishes the full-rank case for every nonexceptional parameter.",
-    "checkEn": "At the two zeros the coefficient rank is below three. The corresponding systems therefore cannot have a unique solution.",
-    "planTa": "மூன்று மாறிகளைக் கொண்ட கெழு அணி சதுரமானது. விதிவிலக்கான மதிப்புகளைத் தவிர மற்ற எல்லா அளபுரு மதிப்புகளிலும் அணிக்கோவை முழுத் தரத்தை நிறுவுகிறது.",
-    "checkTa": "இரு பூச்சிய மதிப்புகளிலும் கெழு அணியின் தரம் மூன்றைவிடக் குறைவு. எனவே அந்தத் தொகுப்புகளுக்கு ஒரே ஒரு தீர்வு கிடைக்காது.",
+    "planEn": "Use the unit entry in row three. Keep k in the entries and avoid dividing by an expression that could vanish.",
+    "checkEn": "At one the constants conflict. At minus two the last row vanishes. Every other value gives three coefficient pivots.",
+    "planTa": "மூன்றாம் நிரையிலுள்ள ஒன்றை முதலில் பயன்படுத்துக. பூச்சியமாகக்கூடிய கோவையால் வகுக்காமல் k-ஐ அப்படியே வைத்துச் செயல்படுக.",
+    "checkTa": "ஒன்றில் மாறிலிகள் முரண்படுகின்றன. எதிர் இரண்டில் கடைசி நிரை பூச்சியமாகிறது. மற்ற மதிப்புகளில் மூன்று கெழு நிரல்களிலும் முன்னணி உறுப்புகள் உள்ளன.",
     "steps": [
       {
         "m": 1,
-        "en": "Calculate and factor the determinant.",
-        "ta": "அணிக்கோவையைக் கணக்கிட்டுக் காரணிப்படுத்துக.",
+        "en": "In x, y, z order, exchange rows and clear the first column below the pivot.",
+        "ta": "x, y, z வரிசையில் நிரைகளை மாற்றி முதல் நிரலில் முன்னணி உறுப்பின் கீழே பூச்சியமாக்குக.",
         "math": [
-          "\\det A=-2(k-1)^2(k+2)"
+          "\\left[\\begin{array}{rrr|r}k&-2&1&1\\\\1&-2k&1&-2\\\\1&-2&k&1\\end{array}\\right]",
+          "R_1\\leftrightarrow R_3",
+          "\\left[\\begin{array}{rrr|r}1&-2&k&1\\\\1&-2k&1&-2\\\\k&-2&1&1\\end{array}\\right]",
+          "R_2\\leftarrow R_2-R_1",
+          "\\left[\\begin{array}{rrr|r}1&-2&k&1\\\\0&-2(k-1)&1-k&-3\\\\k&-2&1&1\\end{array}\\right]",
+          "R_3\\leftarrow R_3-kR_1",
+          "\\left[\\begin{array}{rrr|r}1&-2&k&1\\\\0&-2(k-1)&1-k&-3\\\\0&2(k-1)&1-k^2&1-k\\end{array}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "A nonzero determinant gives three pivots for three unknowns.",
-        "ta": "பூச்சியமற்ற அணிக்கோவை மூன்று மாறிகளுக்கு மூன்று முதன்மை உறுப்புகளைத் தருகிறது.",
+        "en": "Add row two to row three. Factor the last coefficient to locate the two values where a pivot can disappear.",
+        "ta": "மூன்றாம் நிரையுடன் இரண்டாம் நிரையைக் கூட்டுக. கடைசிக் கெழுவைக் காரணிப்படுத்தி முன்னணி உறுப்பு மறையக்கூடிய இரு மதிப்புகளைக் காண்க.",
         "math": [
+          "R_3\\leftarrow R_3+R_2",
+          "\\left[\\begin{array}{rrr|r}1&-2&k&1\\\\0&2-2k&1-k&-3\\\\0&0&2-k-k^2&-k-2\\end{array}\\right]",
+          "2-k-k^2=-(k-1)(k+2)",
+          "k\\in\\{1,-2\\}"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "A unique solution needs three coefficient pivots. The second and third pivots must both be nonzero.",
+        "ta": "ஒரே தீர்வுக்குக் கெழு நிரல்களில் மூன்று முன்னணி உறுப்புகள் தேவை. இரண்டாம், மூன்றாம் முன்னணி உறுப்புகள் பூச்சியமற்றவையாக இருக்க வேண்டும்.",
+        "math": [
+          "-2(k-1)\\ne0",
+          "-(k-1)(k+2)\\ne0",
+          "k\\notin\\{1,-2\\}",
           "\\rho(A)=\\rho([A\\mid B])=3"
-        ]
-      },
-      {
-        "m": 1,
-        "en": "Exclude the two determinant zeros.",
-        "ta": "அணிக்கோவை பூச்சியமாகும் இரு மதிப்புகளை விலக்குக.",
-        "math": [
-          "k\\notin\\{1,-2\\}"
         ]
       }
     ]
   },
   "g12-ch1-ex1.6-q2-iii": {
     "diagram": null,
-    "planEn": "Infinite solutions require a consistent singular system. At minus two check the complete rows so the constants are included in the dependency.",
-    "checkEn": "The first two coefficient rows are independent, leaving one free variable. At the other determinant zero the unequal constants cause a contradiction.",
-    "planTa": "எண்ணற்ற தீர்வுகளுக்கு தரம் குறைந்த ஒருங்கமைவுள்ள தொகுப்பு தேவை. எதிர்ம இரண்டில் முழு நிரைகளை ஒப்பிட்டு மாறிலிகளும் சார்பில் உள்ளதைச் சரிபார்க்கவும்.",
-    "checkTa": "முதல் இரு கெழு நிரைகள் சார்பற்றவை; ஒரு மாறி கட்டற்றதாக எஞ்சுகிறது. மற்ற பூச்சிய மதிப்பில் சமமற்ற மாறிலிகள் முரண்பாட்டைத் தருகின்றன.",
+    "planEn": "Use the unit entry in row three. Keep k in the entries and avoid dividing by an expression that could vanish.",
+    "checkEn": "At one the constants conflict. At minus two the last row vanishes. Every other value gives three coefficient pivots.",
+    "planTa": "மூன்றாம் நிரையிலுள்ள ஒன்றை முதலில் பயன்படுத்துக. பூச்சியமாகக்கூடிய கோவையால் வகுக்காமல் k-ஐ அப்படியே வைத்துச் செயல்படுக.",
+    "checkTa": "ஒன்றில் மாறிலிகள் முரண்படுகின்றன. எதிர் இரண்டில் கடைசி நிரை பூச்சியமாகிறது. மற்ற மதிப்புகளில் மூன்று கெழு நிரல்களிலும் முன்னணி உறுப்புகள் உள்ளன.",
     "steps": [
       {
         "m": 1,
-        "en": "Find the determinant zeros.",
-        "ta": "அணிக்கோவை பூச்சியமாகும் மதிப்புகளைக் காண்க.",
+        "en": "In x, y, z order, exchange rows and clear the first column below the pivot.",
+        "ta": "x, y, z வரிசையில் நிரைகளை மாற்றி முதல் நிரலில் முன்னணி உறுப்பின் கீழே பூச்சியமாக்குக.",
         "math": [
-          "\\det A=-2(k-1)^2(k+2)"
+          "\\left[\\begin{array}{rrr|r}k&-2&1&1\\\\1&-2k&1&-2\\\\1&-2&k&1\\end{array}\\right]",
+          "R_1\\leftrightarrow R_3",
+          "\\left[\\begin{array}{rrr|r}1&-2&k&1\\\\1&-2k&1&-2\\\\k&-2&1&1\\end{array}\\right]",
+          "R_2\\leftarrow R_2-R_1",
+          "\\left[\\begin{array}{rrr|r}1&-2&k&1\\\\0&-2(k-1)&1-k&-3\\\\k&-2&1&1\\end{array}\\right]",
+          "R_3\\leftarrow R_3-kR_1",
+          "\\left[\\begin{array}{rrr|r}1&-2&k&1\\\\0&-2(k-1)&1-k&-3\\\\0&2(k-1)&1-k^2&1-k\\end{array}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "At minus two, check dependency and a nonzero minor.",
-        "ta": "எதிர்ம இரண்டில் நிரைச் சார்பையும் பூச்சியமற்ற சிற்றணிக்கோவையையும் சரிபார்க்கவும்.",
+        "en": "Add row two to row three. Factor the last coefficient to locate the two values where a pivot can disappear.",
+        "ta": "மூன்றாம் நிரையுடன் இரண்டாம் நிரையைக் கூட்டுக. கடைசிக் கெழுவைக் காரணிப்படுத்தி முன்னணி உறுப்பு மறையக்கூடிய இரு மதிப்புகளைக் காண்க.",
         "math": [
-          "[A\\mid B]=\\left[\\begin{array}{rrr|r}-2&-2&1&1\\\\1&4&1&-2\\\\1&-2&-2&1\\end{array}\\right]",
-          "R_3=-R_1-R_2",
-          "\\begin{vmatrix}-2&-2\\\\1&4\\end{vmatrix}=-6\\ne0"
+          "R_3\\leftarrow R_3+R_2",
+          "\\left[\\begin{array}{rrr|r}1&-2&k&1\\\\0&2-2k&1-k&-3\\\\0&0&2-k-k^2&-k-2\\end{array}\\right]",
+          "2-k-k^2=-(k-1)(k+2)",
+          "k\\in\\{1,-2\\}"
         ]
       },
       {
         "m": 1,
-        "en": "Use equal ranks below three to identify infinitely many solutions.",
-        "ta": "மூன்றைவிடக் குறைவான சமத் தரங்களால் எண்ணற்ற தீர்வுகள் அமையும் நிலையை அறிக.",
+        "en": "At one the second row gives a contradiction. At minus two only the last row vanishes. Two coefficient pivots leave z free, so infinitely many solutions exist.",
+        "ta": "ஒன்றில் இரண்டாம் நிரை முரண்பாட்டைத் தருகிறது. எதிர் இரண்டில் கடைசி நிரை மட்டும் பூச்சியமாகிறது. கெழு நிரல்களில் இரு முன்னணி உறுப்புகள் உள்ளதால் z கட்டற்றது. எண்ணற்ற தீர்வுகள் உண்டு.",
         "math": [
-          "\\rho(A)=\\rho([A\\mid B])=2<3",
-          "k=-2"
+          "k=1:\\quad 0=-3",
+          "k=-2",
+          "\\left[\\begin{array}{rrr|r}1&-2&-2&1\\\\0&6&3&-3\\\\0&0&0&0\\end{array}\\right]",
+          "\\rho(A)=\\rho([A\\mid B])=2<3"
         ]
       }
     ]
   },
   "g12-ch1-ex1.6-q3-i": {
     "diagram": null,
-    "planEn": "The first and third equations differ only in the last coefficient and the constant. Subtract them before considering any division.",
-    "checkEn": "At lambda equal to five the first and third coefficient rows coincide. They cannot require different right-hand sides.",
-    "planTa": "முதல் மற்றும் மூன்றாம் சமன்பாடுகள் கடைசிக் கெழுவிலும் மாறிலியிலும் மட்டுமே வேறுபடுகின்றன. வகுப்பதற்கு முன் அவற்றைக் கழிக்கவும்.",
-    "checkTa": "லாம்டா ஐந்து எனில் முதல் மற்றும் மூன்றாம் கெழு நிரைகள் ஒன்றாகின்றன. அவற்றின் வலப்பக்கங்கள் வெவ்வேறாக இருக்க முடியாது.",
+    "planEn": "Subtract the first row from the third. Then eliminate x from row two using integer multiples. The last row decides consistency.",
+    "checkEn": "The first two pivots never vanish. Check whether the last row gives a third pivot, a contradiction or a redundant equation.",
+    "planTa": "மூன்றாம் நிரையிலிருந்து முதல் நிரையைக் கழிக்க. முழு எண் மடங்குகளால் இரண்டாம் நிரையில் x-ஐ நீக்குக. கடைசி நிரை ஒருங்கமைவைத் தீர்மானிக்கும்.",
+    "checkTa": "முதல் இரு முன்னணி உறுப்புகளும் பூச்சியமாவதில்லை. கடைசி நிரை மூன்றாம் முன்னணி உறுப்பையோ முரண்பாட்டையோ புதிய நிபந்தனை தராத சமன்பாட்டையோ தருகிறதா எனச் சரிபார்க்க.",
     "steps": [
       {
         "m": 1,
-        "en": "Subtract the first equation from the third.",
-        "ta": "மூன்றாம் சமன்பாட்டிலிருந்து முதலாம் சமன்பாட்டைக் கழிக்கவும்.",
+        "en": "Write columns in x, y, z order. Clear the matching coefficients in row three.",
+        "ta": "x, y, z வரிசையில் நிரல்களை எழுதுக. மூன்றாம் நிரையில் ஒத்த கெழுக்களைப் பூச்சியமாக்குக.",
         "math": [
+          "\\left[\\begin{array}{rrr|r}2&3&5&9\\\\7&3&-5&8\\\\2&3&\\lambda&\\mu\\end{array}\\right]",
           "R_3\\leftarrow R_3-R_1",
-          "(\\lambda-5)z=\\mu-9"
+          "\\left[\\begin{array}{rrr|r}2&3&5&9\\\\7&3&-5&8\\\\0&0&\\lambda-5&\\mu-9\\end{array}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "Make the left side zero while keeping a nonzero right side.",
-        "ta": "இடப்புறத்தைப் பூச்சியமாக்கி வலப்புறத்தைப் பூச்சியமற்றதாக வைத்துக்கொள்க.",
+        "en": "Clear the first column below the pivot. The first two coefficient pivots are fixed.",
+        "ta": "முதல் நிரலில் முன்னணி உறுப்பின் கீழே பூச்சியமாக்குக. முதல் இரு முன்னணி உறுப்புகளும் மாறாதவை.",
         "math": [
-          "0=\\mu-9\\ne0",
-          "\\begin{vmatrix}2&3\\\\7&3\\end{vmatrix}=-15\\ne0"
+          "R_2\\leftarrow 2R_2",
+          "\\left[\\begin{array}{rrr|r}2&3&5&9\\\\14&6&-10&16\\\\0&0&\\lambda-5&\\mu-9\\end{array}\\right]",
+          "R_2\\leftarrow R_2-7R_1",
+          "\\left[\\begin{array}{rrr|r}2&3&5&9\\\\0&-15&-45&-47\\\\0&0&\\lambda-5&\\mu-9\\end{array}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "Compare the unequal ranks and state the parameter conditions.",
-        "ta": "சமமற்ற தரங்களை ஒப்பிட்டு அளபுரு நிபந்தனைகளை எழுதுக.",
+        "en": "No solution requires a pivot in the constants column alone in the last row. Its equation is impossible.",
+        "ta": "தீர்வு இல்லையெனில் கடைசி நிரையின் முன்னணி உறுப்பு மாறிலி நிரலில் இருக்க வேண்டும். அந்தச் சமன்பாடு முரண்படுகிறது.",
         "math": [
+          "\\lambda=5,\\quad\\mu\\ne9",
           "\\rho(A)=2,\\quad\\rho([A\\mid B])=3",
-          "\\lambda=5,\\quad\\mu\\ne9"
+          "0=\\mu-9\\ne0"
         ]
       }
     ]
   },
   "g12-ch1-ex1.6-q3-ii": {
     "diagram": null,
-    "planEn": "When the last coefficient after subtraction is nonzero, the last unknown is fixed. The first two rows then determine the first two unknowns.",
-    "checkEn": "The leading order-two minor is nonzero regardless of the parameter on the right. Hence the constant parameter can be any real number.",
-    "planTa": "கழித்த பின் கடைசிக் கெழு பூச்சியமற்றதாக இருந்தால் கடைசி மாறி தீர்மானிக்கப்படுகிறது. பிறகு முதல் இரு நிரைகளும் முதல் இரு மாறிகளைத் தீர்மானிக்கின்றன.",
-    "checkTa": "முதல் இரு நிரல், நிரைகளின் இரண்டாம் வரிசைச் சிற்றணிக்கோவை வலப்பக்க அளபுருவைப் பொறுத்ததல்ல; அது பூச்சியமற்றது. எனவே மாறிலி அளபுரு எந்த மெய்யெண்ணாகவும் இருக்கலாம்.",
+    "planEn": "Subtract the first row from the third. Then eliminate x from row two using integer multiples. The last row decides consistency.",
+    "checkEn": "The first two pivots never vanish. Check whether the last row gives a third pivot, a contradiction or a redundant equation.",
+    "planTa": "மூன்றாம் நிரையிலிருந்து முதல் நிரையைக் கழிக்க. முழு எண் மடங்குகளால் இரண்டாம் நிரையில் x-ஐ நீக்குக. கடைசி நிரை ஒருங்கமைவைத் தீர்மானிக்கும்.",
+    "checkTa": "முதல் இரு முன்னணி உறுப்புகளும் பூச்சியமாவதில்லை. கடைசி நிரை மூன்றாம் முன்னணி உறுப்பையோ முரண்பாட்டையோ புதிய நிபந்தனை தராத சமன்பாட்டையோ தருகிறதா எனச் சரிபார்க்க.",
     "steps": [
       {
         "m": 1,
-        "en": "Subtract the first equation from the third.",
-        "ta": "மூன்றாம் சமன்பாட்டிலிருந்து முதலாம் சமன்பாட்டைக் கழிக்கவும்.",
+        "en": "Write columns in x, y, z order. Clear the matching coefficients in row three.",
+        "ta": "x, y, z வரிசையில் நிரல்களை எழுதுக. மூன்றாம் நிரையில் ஒத்த கெழுக்களைப் பூச்சியமாக்குக.",
         "math": [
-          "(\\lambda-5)z=\\mu-9"
+          "\\left[\\begin{array}{rrr|r}2&3&5&9\\\\7&3&-5&8\\\\2&3&\\lambda&\\mu\\end{array}\\right]",
+          "R_3\\leftarrow R_3-R_1",
+          "\\left[\\begin{array}{rrr|r}2&3&5&9\\\\7&3&-5&8\\\\0&0&\\lambda-5&\\mu-9\\end{array}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "Find the last pivot and verify the other two pivots.",
-        "ta": "கடைசி முதன்மை உறுப்பைக் கண்டு மற்ற இரு முதன்மை உறுப்புகளையும் உறுதி செய்க.",
+        "en": "Clear the first column below the pivot. The first two coefficient pivots are fixed.",
+        "ta": "முதல் நிரலில் முன்னணி உறுப்பின் கீழே பூச்சியமாக்குக. முதல் இரு முன்னணி உறுப்புகளும் மாறாதவை.",
         "math": [
-          "z=\\dfrac{\\mu-9}{\\lambda-5}",
-          "\\begin{vmatrix}2&3\\\\7&3\\end{vmatrix}=-15\\ne0",
+          "R_2\\leftarrow 2R_2",
+          "\\left[\\begin{array}{rrr|r}2&3&5&9\\\\14&6&-10&16\\\\0&0&\\lambda-5&\\mu-9\\end{array}\\right]",
+          "R_2\\leftarrow R_2-7R_1",
+          "\\left[\\begin{array}{rrr|r}2&3&5&9\\\\0&-15&-45&-47\\\\0&0&\\lambda-5&\\mu-9\\end{array}\\right]"
+        ]
+      },
+      {
+        "m": 1,
+        "en": "A nonzero third coefficient pivot gives three pivots for three unknowns, for every real right-hand side.",
+        "ta": "மூன்றாம் கெழு பூச்சியமற்றதெனில் மூன்று தெரியாத மாறிகளுக்கும் மூன்று முன்னணி உறுப்புகள் கிடைக்கும். வலப்பக்கம் எந்த மெய்யெண்ணாகவும் இருக்கலாம்.",
+        "math": [
+          "\\lambda\\ne5,\\quad\\mu\\in\\mathbb R",
           "\\rho(A)=\\rho([A\\mid B])=3"
-        ]
-      },
-      {
-        "m": 1,
-        "en": "State when the unique solution exists.",
-        "ta": "ஒரே ஒரு தீர்வு அமையும் நிலையை எழுதுக.",
-        "math": [
-          "\\lambda\\ne5,\\quad\\mu\\in\\mathbb R"
         ]
       }
     ]
   },
   "g12-ch1-ex1.6-q3-iii": {
     "diagram": null,
-    "planEn": "With a zero last coefficient, consistency requires a zero last constant as well. The top two rows then leave one free unknown.",
-    "checkEn": "For these parameter values the last equation repeats the first exactly. The first two coefficient rows remain independent.",
-    "planTa": "கடைசிக் கெழு பூச்சியமாக இருந்தால் ஒருங்கமைவுக்குக் கடைசி மாறிலியும் பூச்சியமாக வேண்டும். முதல் இரு நிரைகளால் ஒரு மாறி கட்டற்றதாக எஞ்சும்.",
-    "checkTa": "இந்த அளபுரு மதிப்புகளில் கடைசிச் சமன்பாடு முதலாம் சமன்பாட்டின் மறுபதிப்பு. முதல் இரு கெழு நிரைகள் தொடர்ந்து சார்பற்றவையாக உள்ளன.",
+    "planEn": "Subtract the first row from the third. Then eliminate x from row two using integer multiples. The last row decides consistency.",
+    "checkEn": "The first two pivots never vanish. Check whether the last row gives a third pivot, a contradiction or a redundant equation.",
+    "planTa": "மூன்றாம் நிரையிலிருந்து முதல் நிரையைக் கழிக்க. முழு எண் மடங்குகளால் இரண்டாம் நிரையில் x-ஐ நீக்குக. கடைசி நிரை ஒருங்கமைவைத் தீர்மானிக்கும்.",
+    "checkTa": "முதல் இரு முன்னணி உறுப்புகளும் பூச்சியமாவதில்லை. கடைசி நிரை மூன்றாம் முன்னணி உறுப்பையோ முரண்பாட்டையோ புதிய நிபந்தனை தராத சமன்பாட்டையோ தருகிறதா எனச் சரிபார்க்க.",
     "steps": [
       {
         "m": 1,
-        "en": "Subtract the first equation from the third.",
-        "ta": "மூன்றாம் சமன்பாட்டிலிருந்து முதலாம் சமன்பாட்டைக் கழிக்கவும்.",
+        "en": "Write columns in x, y, z order. Clear the matching coefficients in row three.",
+        "ta": "x, y, z வரிசையில் நிரல்களை எழுதுக. மூன்றாம் நிரையில் ஒத்த கெழுக்களைப் பூச்சியமாக்குக.",
         "math": [
-          "(\\lambda-5)z=\\mu-9"
+          "\\left[\\begin{array}{rrr|r}2&3&5&9\\\\7&3&-5&8\\\\2&3&\\lambda&\\mu\\end{array}\\right]",
+          "R_3\\leftarrow R_3-R_1",
+          "\\left[\\begin{array}{rrr|r}2&3&5&9\\\\7&3&-5&8\\\\0&0&\\lambda-5&\\mu-9\\end{array}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "Make the third row zero and retain two independent rows.",
-        "ta": "மூன்றாம் நிரையைப் பூச்சியமாக்கி இரு சார்பற்ற நிரைகளை வைத்துக்கொள்க.",
+        "en": "Clear the first column below the pivot. The first two coefficient pivots are fixed.",
+        "ta": "முதல் நிரலில் முன்னணி உறுப்பின் கீழே பூச்சியமாக்குக. முதல் இரு முன்னணி உறுப்புகளும் மாறாதவை.",
         "math": [
-          "0=0",
-          "\\begin{vmatrix}2&3\\\\7&3\\end{vmatrix}=-15\\ne0"
+          "R_2\\leftarrow 2R_2",
+          "\\left[\\begin{array}{rrr|r}2&3&5&9\\\\14&6&-10&16\\\\0&0&\\lambda-5&\\mu-9\\end{array}\\right]",
+          "R_2\\leftarrow R_2-7R_1",
+          "\\left[\\begin{array}{rrr|r}2&3&5&9\\\\0&-15&-45&-47\\\\0&0&\\lambda-5&\\mu-9\\end{array}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "Use equal ranks below three to conclude infinitely many solutions.",
-        "ta": "மூன்றைவிடக் குறைவான சமத் தரங்களால் எண்ணற்ற தீர்வுகள் உள்ளன என முடிவு செய்க.",
+        "en": "A zero last row leaves two pivots and one free variable. Both entries must vanish together.",
+        "ta": "கடைசி நிரை பூச்சிய நிரையானால் இரு முன்னணி உறுப்புகளும் ஒரு கட்டற்ற மாறியும் உண்டு. இரு உறுப்புகளும் ஒரே நேரத்தில் பூச்சியமாக வேண்டும்.",
         "math": [
+          "\\lambda=5,\\quad\\mu=9",
           "\\rho(A)=\\rho([A\\mid B])=2<3",
-          "\\lambda=5,\\quad\\mu=9"
+          "0=0"
         ]
       }
     ]

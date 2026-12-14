@@ -561,14 +561,6 @@ def extra_steps():
         "ஒன்று, இரண்டு, நான்காம் நிரல்களைத் தேர்ந்தெடுக்க. முதல் நிரலில் இறுதி உறுப்பு மட்டுமே பூச்சியமற்றது. இத்துணை அணியின் மூன்றாம் நிரையையும் முதல் நிரலையும் நீக்குக. குறி நேர்மம்.",
         r'\det M=8(-1)^{3+1}\begin{vmatrix}1&1\\2&3\end{vmatrix}',
         r'=8(1\cdot3-1\cdot2)=8\ne0')]}
-    for part in ('i','ii','iii'):
-        extra['ex1.6-q2-'+part]={1:[block(
-            "Expand the coefficient determinant along row one. Delete each entry’s row and column to form its minor. The middle sign reverses the negative coefficient. Factor the cubic to find both possible losses of rank.",
-            "கெழு அணிக்கோவையை முதல் நிரை வழியே விரிக்க. ஒவ்வோர் உறுப்பின் நிரையையும் நிரலையும் நீக்கி அதன் சிற்றணிக்கோவையைக் காண்க. நடு உறுப்பின் எதிர்மக் குறி விரிவில் நேர்மமாகிறது. தரம் குறையக்கூடிய இரு மதிப்புகளைக் காண முப்படிக் கோவையைக் காரணிப்படுத்துக.",
-            r'\det A=\begin{vmatrix}k&-2&1\\1&-2k&1\\1&-2&k\end{vmatrix}',
-            r'=k(-2k^2+2)+2(k-1)+(-2+2k)',
-            r'=-2(k^3-3k+2)',r'=-2[k(k^2-1)-2(k-1)]',
-            r'=-2(k-1)(k^2+k-2)',r'=-2(k-1)^2(k+2)')]}
     for part in ('i','ii'):
         extra['ex1.7-q2-'+part]={1:[block(
             "Delete row one and each column in turn. Multiply the three minors by the corresponding entries with alternating signs. A nonzero determinant gives three pivots, so no variable is free in the homogeneous system.",
@@ -578,10 +570,6 @@ def extra_steps():
             r'M_{13}=4(1)-3(2)=-2',
             r'\det A=M_{11}-M_{12}+3M_{13}',
             r'=6-\lambda-8+2\lambda-6=\lambda-8')]}
-    extra['ex1.6-q1-iii']={3:[block(
-        "The third left side is the sum of the first two, but the constants differ. Dividing the contradictory row by −2 gives the same contradiction in normalized form.",
-        "மூன்றாம் சமன்பாட்டின் இடப்பக்கம் முதல் இரண்டின் இடப்பக்கங்களின் கூட்டுத்தொகை. ஆனால் மாறிலிகள் பொருந்தவில்லை. முரண்பாட்டைக் காட்டும் நிரையை −2 ஆல் வகுத்தாலும் அதே முரண்பாடே கிடைக்கும்.",
-        r'0=4-5-1=-2',r'\frac{0}{-2}=\frac{-2}{-2}\ \Longrightarrow\ 0=1')]}
     extra['ex1.7-q1-i']={2:[block(
         "Multiply the first reduced equation by three and the second by two. Adding cancels y. Use the first equation again to recover y.",
         "சுருக்கிய முதல் சமன்பாட்டை மூன்றாலும் இரண்டாவதை இரண்டாலும் பெருக்குக. கூட்டினால் y நீங்கும். முதல் சமன்பாட்டில் மீண்டும் பதிலிட்டு y காண்க.",
@@ -661,54 +649,14 @@ def extra_steps():
         "மேல் வலது உறுப்பில் x மட்டுமே இருப்பதால் அதை முதலில் பயன்படுத்துக. பின் மேல் இடது உறுப்பிலிருந்து y காண்க.",
         r'27+3x=0\ \Longrightarrow\ x=-27/3=-9',
         r'22+4(-9)+y=0\ \Longrightarrow\ y=36-22=14')]
-    extra['example-1.28']={3:[block(
-        "Start with the last row and substitute upwards. The requested time lies inside the model’s interval.",
-        "கடைசி நிரையிலிருந்து தொடங்கி மேலுள்ள நிரைகளில் பதிலிடுக. கேட்ட நேரம் கொடுத்த கால இடைவெளிக்குள் உள்ளது.",
-        r'-c=-1\ \Longrightarrow\ c=1',
-        r'2b+c=41,\quad b=(41-1)/2=20',
-        r'9a=64-3(20)-1=3,\quad a=1/3',
-        r'0\le15\le100')]}
-    extra['example-1.29']={
-        2:[block("After clearing column one, reverse the sign of row two. Eliminate y from the last two rows. Both impose the same value of z, so the fourth row becomes zero.",
-                 "முதல் நிரலைச் சுருக்கிய பின் இரண்டாம் நிரையின் குறிகளை மாற்றுக. கடைசி இரு நிரைகளிலிருந்து y-ஐ நீக்குக. இரண்டும் z-க்கு ஒரே மதிப்பைத் தருவதால் நான்காம் நிரை பூச்சிய நிரையாகிறது.",
-                 r'R_2\leftarrow -R_2=(0,7,-5,8)',
-                 r'7R_3+4R_2=(0,0,8,32)',
-                 r'7R_4+3R_2=(0,0,-1,-4)',
-                 r'8z=32,\quad -z=-4,\quad z=4')],
-        3:[block("Use the second pivot to find y, then the first for x.",
-                 "இரண்டாம் முன்னுறுப்பைக் கொண்டு y-ஐயும் பின் முதல் முன்னுறுப்பைக் கொண்டு x-ஐயும் காண்க.",
-                 r'7y=8+5(4)=28,\quad y=4',r'x=3-2(4)+4=-1')]}
-    extra['example-1.30']={2:[block(
-        "After the swap, clear the first column. The reduced third row is three times the second, so only two pivots remain.",
-        "நிரைகளை இடமாற்றிய பின் முதல் நிரலைச் சுருக்குக. கிடைக்கும் மூன்றாம் நிரை இரண்டாம் நிரையின் மும்மடங்கு. எனவே இரண்டு முன்னுறுப்புகள் மட்டுமே உள்ளன.",
-        r'R_2\leftarrow R_2-4R_1=(0,-6,18,12)',
-        r'R_3\leftarrow R_3-15R_1=(0,-18,54,36)',
-        r'R_3\leftarrow R_3-3R_2=(0,0,0,0)',
-        r'R_2\leftarrow R_2/(-6)=(0,1,-3,-2)')]}
-    extra['example-1.32']={2:[block(
-        "The last pivot is in the constants column alone. Its equation is impossible for any values of the unknowns.",
-        "கடைசி முன்னுறுப்பு மாறிலி நிரலில் மட்டுமே உள்ளது. மாறிகளின் எந்த மதிப்புக்கும் இந்தச் சமன்பாடு பொருந்தாது.",
-        r'0x+0y+0z=-11\ \Longrightarrow\ 0=-11')]}
-    for n,last in ((35,1),(36,0)):
-        extra[f'example-1.{n}']={2:[block(
-            "After clearing column one, subtract twice row two from row three. Then negate row two. The new third entry determines whether z is free.",
-            "முதல் நிரலைச் சுருக்கிய பின் மூன்றாம் நிரையிலிருந்து இரண்டாம் நிரையின் இருமடங்கைக் கழிக்க. பின் இரண்டாம் நிரையின் குறிகளை மாற்றுக. புதிய மூன்றாம் நிரையின் மூன்றாம் உறுப்பு z கட்டற்றதா என்பதைத் தீர்மானிக்கும்.",
-            r'R_3\leftarrow R_3-2R_2',
-            r'-9-2(-5)=1' if last else r'16-2(8)=0',
-            rf'R_3=(0,0,{last},0),\quad R_2\leftarrow -R_2')]}
-    extra['example-1.37']={2:[block(
-        "Normalize the second pivot after clearing column one. Clear column two below it. The last two rows then give the same restriction on z.",
-        "முதல் நிரலைச் சுருக்கிய பின் இரண்டாம் முன்னுறுப்பை ஒன்றாக்குக. அதன் கீழுள்ள உறுப்புகளைப் பூச்சியமாக்குக. இப்போது கடைசி இரு நிரைகளும் z-க்கு ஒரே நிபந்தனையைத் தருகின்றன.",
-        r'R_2\leftarrow R_2/(-5)=(0,1,-1,0)',
-        r'R_3+10R_2=(0,0,6,0)',
-        r'R_4+15R_2=(0,0,7,0)',
-        r'6z=7z=0\ \Longrightarrow\ z=0')]}
     extra['example-1.38']={2:[block(
         "The first row after addition has three equal entries. Factor this common value out without dividing by it, since it might be zero. A zero determinant leaves a free variable in this homogeneous system.",
         "கூட்டிய பின் முதல் நிரையின் மூன்று உறுப்புகளும் சமம். பொதுக் காரணி பூச்சியமாகவும் இருக்கலாம் என்பதால் அதனால் வகுக்காமல் வெளியே எடுக்க. இச்சமப்படித்தான தொகுப்பில் அணிக்கோவை பூச்சியமானால் கட்டற்ற மாறி உண்டு.",
         r'(3\lambda-8)+3+3=3\lambda-2',
         r'(3\lambda-8)-3=3\lambda-11')]}
     from edition2025.guru_complex import additions
+    from edition2025 import ch1_equations
     from edition2025.neon_ch1 import extend
+    ch1_equations.extend(extra)
     extend(extra)
     return {prefix+key: value for key,value in extra.items()} | additions()

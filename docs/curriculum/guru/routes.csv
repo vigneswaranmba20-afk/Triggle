@@ -4386,7 +4386,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.2-q1-iv,en,exercise,1,35,2,"order, signs and products",1,repaired,"First-row cofactors 2, −28, −18 give determinant 4 and full rank.",
 12,1,g12-ch1-ex1.2-q1-v,en,exercise,1,35,2,"order, signs and products",1,repaired,"Columns 1, 2 and 4 yield the positive expansion 8(3−2). Three rows bound the rank.",
 12,1,g12-ch1-ex1.2-q2-i,en,exercise,1,35,3,"order, signs and products",1,compliant,After the first pivot the last row is twice the second. Two pivots remain.,
-12,1,g12-ch1-ex1.2-q2-ii,en,exercise,1,35,3,"order, signs and products",1,compliant,Elimination gives three pivots and one zero row in the four-row matrix.,
+12,1,g12-ch1-ex1.2-q2-ii,en,exercise,1,35,3,"order, signs and products",1,repaired,Transpose identity and integer row reduction with three pivots,work-numbers
 12,1,g12-ch1-ex1.2-q2-iii,en,exercise,1,35,3,"order, signs and products",1,compliant,Division by 3 and subsequent elimination preserve three independent rows.,
 12,1,g12-ch1-ex1.2-q3-i,en,exercise,1,35,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
 12,1,g12-ch1-ex1.2-q3-ii,en,exercise,1,35,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
@@ -4407,26 +4407,26 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.4-q3,en,exercise,1,43,4,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
 12,1,g12-ch1-ex1.4-q4,en,exercise,1,43,4,angle range and denominators,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
 12,1,g12-ch1-ex1.4-q5,en,exercise,1,44,5,angle range and denominators,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,prompt-numbers
-12,1,g12-ch1-ex1.5-q1-i,en,exercise,1,45,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-ex1.5-q1-ii,en,exercise,1,45,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-ex1.5-q2,en,exercise,1,45,4,"givens, intermediate work and conclusion",1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-ex1.5-q3,en,exercise,1,45,4,"givens, intermediate work and conclusion",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
-12,1,g12-ch1-ex1.5-q4,en,exercise,1,45,5,"givens, intermediate work and conclusion",1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-ex1.6-q1-i,en,exercise,1,50,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-ex1.6-q1-ii,en,exercise,1,50,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,final-numbers
-12,1,g12-ch1-ex1.6-q1-iii,en,exercise,1,50,3,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,final-numbers
-12,1,g12-ch1-ex1.6-q1-iv,en,exercise,1,50,3,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-ex1.6-q2-i,en,exercise,1,50,3,equivalence and substitution,1,repaired,Factor the determinant. At k=1 identical left sides give incompatible constants.,work-numbers
-12,1,g12-ch1-ex1.6-q2-ii,en,exercise,1,50,3,equivalence and substitution,1,repaired,Full rank holds outside the two roots 1 and −2 of the factored cubic.,
-12,1,g12-ch1-ex1.6-q2-iii,en,exercise,1,50,3,equivalence and substitution,1,repaired,Check the family in the original equations in order. All free parameters cancel for every real choice.,
-12,1,g12-ch1-ex1.6-q3-i,en,exercise,1,50,3,equivalence and substitution,1,compliant,Subtract row one from row three. At λ=5 and μ unequal to 9 the ranks differ.,
-12,1,g12-ch1-ex1.6-q3-ii,en,exercise,1,50,3,equivalence and substitution,1,compliant,Leading minor −15 and final pivot λ−5 give full rank for λ unequal to 5.,
-12,1,g12-ch1-ex1.6-q3-iii,en,exercise,1,50,3,equivalence and substitution,1,compliant,When λ=5 and μ=9 the repeated row leaves rank two and one free variable.,
-12,1,g12-ch1-ex1.7-q1-i,en,exercise,1,55,3,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,final-numbers
-12,1,g12-ch1-ex1.7-q1-ii,en,exercise,1,55,3,equivalence and substitution,1,repaired,"First-row minors −1,9,4 give determinant −33 and only the zero solution.",
+12,1,g12-ch1-ex1.5-q1-i,en,exercise,1,45,4,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
+12,1,g12-ch1-ex1.5-q1-ii,en,exercise,1,45,4,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
+12,1,g12-ch1-ex1.5-q2,en,exercise,1,45,4,"givens, intermediate work and conclusion",1,repaired,"Remainders, consolidated system, echelon equations and polynomial check",
+12,1,g12-ch1-ex1.5-q3,en,exercise,1,45,4,"givens, intermediate work and conclusion",1,repaired,Read the transformed equations in column order before interpreting or solving the system,
+12,1,g12-ch1-ex1.5-q4,en,exercise,1,45,5,"givens, intermediate work and conclusion",1,repaired,Read the transformed equations in column order before interpreting or solving the system,
+12,1,g12-ch1-ex1.6-q1-i,en,exercise,1,50,4,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+12,1,g12-ch1-ex1.6-q1-ii,en,exercise,1,50,4,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",final-numbers
+12,1,g12-ch1-ex1.6-q1-iii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",final-numbers
+12,1,g12-ch1-ex1.6-q1-iv,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+12,1,g12-ch1-ex1.6-q2-i,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+12,1,g12-ch1-ex1.6-q2-ii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+12,1,g12-ch1-ex1.6-q2-iii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",work-numbers
+12,1,g12-ch1-ex1.6-q3-i,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+12,1,g12-ch1-ex1.6-q3-ii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+12,1,g12-ch1-ex1.6-q3-iii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+12,1,g12-ch1-ex1.7-q1-i,en,exercise,1,55,3,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,final-numbers
+12,1,g12-ch1-ex1.7-q1-ii,en,exercise,1,55,3,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
 12,1,g12-ch1-ex1.7-q2-i,en,exercise,1,55,2,equivalence and substitution,1,repaired,"At eight subtract the first equation from the third, then substitute in the first. Choose z equal to one and test each equation. This second solution rules out uniqueness.",
 12,1,g12-ch1-ex1.7-q2-ii,en,exercise,1,55,3,equivalence and substitution,1,repaired,"At eight subtract the first equation from the third, then substitute in the first. Choose z equal to one and test each equation. This second solution rules out uniqueness.",
-12,1,g12-ch1-ex1.7-q3,en,exercise,1,55,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-ex1.7-q3,en,exercise,1,55,4,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
 12,1,g12-ch1-ex1.8-q1,en,mcq,1,56,1,"order, signs and products",1,repaired,"Zero and one work for every such order. For minus one, the exponent must be odd, so the order is even. The question alone does not determine the order. This item is ungraded.",assessment-hold|no-overlay|work-numbers
 12,1,g12-ch1-ex1.8-q10,en,mcq,1,56,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q11,en,mcq,1,57,1,"givens, intermediate work and conclusion",1,repaired,"For entry (i, j), multiply corresponding terms of row i on the left and column j on the right, then add.",
@@ -4470,21 +4470,21 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-example-1.23,en,example,1,39,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",work-numbers|work-inline
 12,1,g12-ch1-example-1.24,en,example,1,40,2,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",work-numbers|work-inline
 12,1,g12-ch1-example-1.25,en,example,1,42,2,equivalence and substitution,1,repaired,The coefficient determinant is nonzero. Cramer's rule gives each unknown by dividing its replacement determinant by this value.,work-numbers|work-inline
-12,1,g12-ch1-example-1.26,en,example,1,42,3,equivalence and substitution,1,repaired,"The columns correspond to the quadratic, linear and constant terms in that order. Divide before evaluating the height at the boundary.",prompt-inline
-12,1,g12-ch1-example-1.27,en,example,1,44,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
-12,1,g12-ch1-example-1.28,en,example,1,44,3,"givens, intermediate work and conclusion",1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-example-1.29,en,example,1,46,3,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-example-1.26,en,example,1,42,3,equivalence and substitution,1,repaired,Substitute each observation before collecting the three equations for Cramer’s rule,prompt-inline
+12,1,g12-ch1-example-1.27,en,example,1,44,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers|work-inline
+12,1,g12-ch1-example-1.28,en,example,1,44,3,"givens, intermediate work and conclusion",1,repaired,Read the transformed equations in column order before interpreting or solving the system,
+12,1,g12-ch1-example-1.29,en,example,1,46,3,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
 12,1,g12-ch1-example-1.3,en,example,1,13,3,"order, signs and products",1,repaired,The transpose of the cofactor matrix is the adjoint.,work-numbers|work-inline
-12,1,g12-ch1-example-1.30,en,example,1,47,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
-12,1,g12-ch1-example-1.31,en,example,1,48,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
-12,1,g12-ch1-example-1.32,en,example,1,48,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-inline
-12,1,g12-ch1-example-1.33,en,example,1,49,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers
-12,1,g12-ch1-example-1.34,en,example,1,49,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
-12,1,g12-ch1-example-1.35,en,example,1,52,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-example-1.36,en,example,1,52,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-example-1.37,en,example,1,53,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-inline
+12,1,g12-ch1-example-1.30,en,example,1,47,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-inline
+12,1,g12-ch1-example-1.31,en,example,1,48,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers|work-inline
+12,1,g12-ch1-example-1.32,en,example,1,48,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-inline
+12,1,g12-ch1-example-1.33,en,example,1,49,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers
+12,1,g12-ch1-example-1.34,en,example,1,49,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers|work-inline
+12,1,g12-ch1-example-1.35,en,example,1,52,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
+12,1,g12-ch1-example-1.36,en,example,1,52,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
+12,1,g12-ch1-example-1.37,en,example,1,53,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-inline
 12,1,g12-ch1-example-1.38,en,example,1,53,2,equivalence and substitution,1,repaired,"The first row after addition has three equal entries. Factor this common value out without dividing by it, since it might be zero. A zero determinant leaves a free variable in this homogeneous system.",
-12,1,g12-ch1-example-1.39,en,example,1,54,3,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.39,en,example,1,54,3,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers|work-inline
 12,1,g12-ch1-example-1.4,en,example,1,17,2,"order, signs and products",1,repaired,Even a negative nonzero determinant gives a positive even power. The nonzero hypothesis excludes a zero result.,
 12,1,g12-ch1-example-1.40,en,example,1,55,3,equivalence and substitution,1,repaired,The three ratios are defined by the stated inequalities. Reversing the two substitutions restores the vanishing determinant.,work-numbers
 12,1,g12-ch1-example-1.5,en,example,1,17,2,"order, signs and products",1,repaired,The transpose of the cofactor matrix is the adjoint.,work-inline|final-inline
@@ -4517,7 +4517,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.2-q1-iv,ta,exercise,1,37,2,"order, signs and products",1,repaired,"First-row cofactors 2, −28, −18 give determinant 4 and full rank.",
 12,1,g12-ch1-ex1.2-q1-v,ta,exercise,1,37,2,"order, signs and products",1,repaired,"Columns 1, 2 and 4 yield the positive expansion 8(3−2). Three rows bound the rank.",
 12,1,g12-ch1-ex1.2-q2-i,ta,exercise,1,37,3,"order, signs and products",1,compliant,After the first pivot the last row is twice the second. Two pivots remain.,
-12,1,g12-ch1-ex1.2-q2-ii,ta,exercise,1,37,3,"order, signs and products",1,compliant,Elimination gives three pivots and one zero row in the four-row matrix.,
+12,1,g12-ch1-ex1.2-q2-ii,ta,exercise,1,37,3,"order, signs and products",1,repaired,Transpose identity and integer row reduction with three pivots,work-numbers
 12,1,g12-ch1-ex1.2-q2-iii,ta,exercise,1,37,3,"order, signs and products",1,compliant,Division by 3 and subsequent elimination preserve three independent rows.,
 12,1,g12-ch1-ex1.2-q3-i,ta,exercise,1,37,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
 12,1,g12-ch1-ex1.2-q3-ii,ta,exercise,1,37,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
@@ -4538,26 +4538,26 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.4-q3,ta,exercise,1,47,4,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
 12,1,g12-ch1-ex1.4-q4,ta,exercise,1,47,4,angle range and denominators,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
 12,1,g12-ch1-ex1.4-q5,ta,exercise,1,47,5,angle range and denominators,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,prompt-numbers
-12,1,g12-ch1-ex1.5-q1-i,ta,exercise,1,49,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-ex1.5-q1-ii,ta,exercise,1,49,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-ex1.5-q2,ta,exercise,1,49,4,"givens, intermediate work and conclusion",1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-ex1.5-q3,ta,exercise,1,49,4,"givens, intermediate work and conclusion",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
-12,1,g12-ch1-ex1.5-q4,ta,exercise,1,49,5,"givens, intermediate work and conclusion",1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-ex1.6-q1-i,ta,exercise,1,55,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-ex1.6-q1-ii,ta,exercise,1,55,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,final-numbers
-12,1,g12-ch1-ex1.6-q1-iii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,final-numbers
-12,1,g12-ch1-ex1.6-q1-iv,ta,exercise,1,55,3,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-ex1.6-q2-i,ta,exercise,1,55,3,equivalence and substitution,1,repaired,Factor the determinant. At k=1 identical left sides give incompatible constants.,work-numbers
-12,1,g12-ch1-ex1.6-q2-ii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,Full rank holds outside the two roots 1 and −2 of the factored cubic.,
-12,1,g12-ch1-ex1.6-q2-iii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,Check the family in the original equations in order. All free parameters cancel for every real choice.,
-12,1,g12-ch1-ex1.6-q3-i,ta,exercise,1,55,3,equivalence and substitution,1,compliant,Subtract row one from row three. At λ=5 and μ unequal to 9 the ranks differ.,
-12,1,g12-ch1-ex1.6-q3-ii,ta,exercise,1,55,3,equivalence and substitution,1,compliant,Leading minor −15 and final pivot λ−5 give full rank for λ unequal to 5.,
-12,1,g12-ch1-ex1.6-q3-iii,ta,exercise,1,55,3,equivalence and substitution,1,compliant,When λ=5 and μ=9 the repeated row leaves rank two and one free variable.,
-12,1,g12-ch1-ex1.7-q1-i,ta,exercise,1,61,3,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,final-numbers
-12,1,g12-ch1-ex1.7-q1-ii,ta,exercise,1,61,3,equivalence and substitution,1,repaired,"First-row minors −1,9,4 give determinant −33 and only the zero solution.",
+12,1,g12-ch1-ex1.5-q1-i,ta,exercise,1,49,4,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
+12,1,g12-ch1-ex1.5-q1-ii,ta,exercise,1,49,4,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
+12,1,g12-ch1-ex1.5-q2,ta,exercise,1,49,4,"givens, intermediate work and conclusion",1,repaired,"Remainders, consolidated system, echelon equations and polynomial check",
+12,1,g12-ch1-ex1.5-q3,ta,exercise,1,49,4,"givens, intermediate work and conclusion",1,repaired,Read the transformed equations in column order before interpreting or solving the system,
+12,1,g12-ch1-ex1.5-q4,ta,exercise,1,49,5,"givens, intermediate work and conclusion",1,repaired,Read the transformed equations in column order before interpreting or solving the system,
+12,1,g12-ch1-ex1.6-q1-i,ta,exercise,1,55,4,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+12,1,g12-ch1-ex1.6-q1-ii,ta,exercise,1,55,4,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",final-numbers
+12,1,g12-ch1-ex1.6-q1-iii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",final-numbers
+12,1,g12-ch1-ex1.6-q1-iv,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+12,1,g12-ch1-ex1.6-q2-i,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+12,1,g12-ch1-ex1.6-q2-ii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+12,1,g12-ch1-ex1.6-q2-iii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",work-numbers
+12,1,g12-ch1-ex1.6-q3-i,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+12,1,g12-ch1-ex1.6-q3-ii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+12,1,g12-ch1-ex1.6-q3-iii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+12,1,g12-ch1-ex1.7-q1-i,ta,exercise,1,61,3,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,final-numbers
+12,1,g12-ch1-ex1.7-q1-ii,ta,exercise,1,61,3,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
 12,1,g12-ch1-ex1.7-q2-i,ta,exercise,1,61,2,equivalence and substitution,1,repaired,"At eight subtract the first equation from the third, then substitute in the first. Choose z equal to one and test each equation. This second solution rules out uniqueness.",
 12,1,g12-ch1-ex1.7-q2-ii,ta,exercise,1,61,3,equivalence and substitution,1,repaired,"At eight subtract the first equation from the third, then substitute in the first. Choose z equal to one and test each equation. This second solution rules out uniqueness.",
-12,1,g12-ch1-ex1.7-q3,ta,exercise,1,61,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-ex1.7-q3,ta,exercise,1,61,4,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
 12,1,g12-ch1-ex1.8-q1,ta,mcq,1,61,1,"order, signs and products",1,repaired,"Zero and one work for every such order. For minus one, the exponent must be odd, so the order is even. The question alone does not determine the order. This item is ungraded.",assessment-hold|no-overlay|work-numbers
 12,1,g12-ch1-ex1.8-q10,ta,mcq,1,62,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q11,ta,mcq,1,62,1,"givens, intermediate work and conclusion",1,repaired,"For entry (i, j), multiply corresponding terms of row i on the left and column j on the right, then add.",
@@ -4601,21 +4601,21 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-example-1.23,ta,example,1,42,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",work-numbers|work-inline
 12,1,g12-ch1-example-1.24,ta,example,1,43,2,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",work-numbers|work-inline
 12,1,g12-ch1-example-1.25,ta,example,1,45,2,equivalence and substitution,1,repaired,The coefficient determinant is nonzero. Cramer's rule gives each unknown by dividing its replacement determinant by this value.,work-numbers|work-inline
-12,1,g12-ch1-example-1.26,ta,example,1,46,3,equivalence and substitution,1,repaired,"The columns correspond to the quadratic, linear and constant terms in that order. Divide before evaluating the height at the boundary.",prompt-inline
-12,1,g12-ch1-example-1.27,ta,example,1,48,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
-12,1,g12-ch1-example-1.28,ta,example,1,48,3,"givens, intermediate work and conclusion",1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-example-1.29,ta,example,1,50,3,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-example-1.26,ta,example,1,46,3,equivalence and substitution,1,repaired,Substitute each observation before collecting the three equations for Cramer’s rule,prompt-inline
+12,1,g12-ch1-example-1.27,ta,example,1,48,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers|work-inline
+12,1,g12-ch1-example-1.28,ta,example,1,48,3,"givens, intermediate work and conclusion",1,repaired,Read the transformed equations in column order before interpreting or solving the system,
+12,1,g12-ch1-example-1.29,ta,example,1,50,3,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
 12,1,g12-ch1-example-1.3,ta,example,1,13,3,"order, signs and products",1,repaired,The transpose of the cofactor matrix is the adjoint.,work-numbers|work-inline
-12,1,g12-ch1-example-1.30,ta,example,1,51,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
-12,1,g12-ch1-example-1.31,ta,example,1,52,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
-12,1,g12-ch1-example-1.32,ta,example,1,53,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-inline
-12,1,g12-ch1-example-1.33,ta,example,1,54,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers
-12,1,g12-ch1-example-1.34,ta,example,1,54,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
-12,1,g12-ch1-example-1.35,ta,example,1,57,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-example-1.36,ta,example,1,57,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
-12,1,g12-ch1-example-1.37,ta,example,1,58,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-inline
+12,1,g12-ch1-example-1.30,ta,example,1,51,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-inline
+12,1,g12-ch1-example-1.31,ta,example,1,52,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers|work-inline
+12,1,g12-ch1-example-1.32,ta,example,1,53,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-inline
+12,1,g12-ch1-example-1.33,ta,example,1,54,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers
+12,1,g12-ch1-example-1.34,ta,example,1,54,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers|work-inline
+12,1,g12-ch1-example-1.35,ta,example,1,57,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
+12,1,g12-ch1-example-1.36,ta,example,1,57,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
+12,1,g12-ch1-example-1.37,ta,example,1,58,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-inline
 12,1,g12-ch1-example-1.38,ta,example,1,58,2,equivalence and substitution,1,repaired,"The first row after addition has three equal entries. Factor this common value out without dividing by it, since it might be zero. A zero determinant leaves a free variable in this homogeneous system.",
-12,1,g12-ch1-example-1.39,ta,example,1,59,3,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.39,ta,example,1,59,3,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers|work-inline
 12,1,g12-ch1-example-1.4,ta,example,1,17,2,"order, signs and products",1,repaired,Even a negative nonzero determinant gives a positive even power. The nonzero hypothesis excludes a zero result.,
 12,1,g12-ch1-example-1.40,ta,example,1,60,3,equivalence and substitution,1,repaired,The three ratios are defined by the stated inequalities. Reversing the two substitutions restores the vanishing determinant.,work-numbers
 12,1,g12-ch1-example-1.5,ta,example,1,17,2,"order, signs and products",1,repaired,The transpose of the cofactor matrix is the adjoint.,work-inline|final-inline
