@@ -18,16 +18,6 @@ def extend(extra):
                   r'z=1\Rightarrow (x,y,z)=(1,-4,1)',
                   '1-4+3=0', '4-12+8=0', '2-4+2=0'))
 
-    add('ex1.6-q2-iii', 2, block(
-        "Separate the determinant zeros before dividing. Elsewhere the inverse gives a unique solution. At one the same left side would have to equal two different constants.",
-        "வகுக்கும் முன் அணிக்கோவையைப் பூச்சியமாக்கும் மதிப்புகளைத் தனித்தனியே ஆராய்க. பிற மதிப்புகளுக்கு நேர்மாற்றால் ஒரே தீர்வு கிடைக்கும். ஒன்று எனில் ஒரே இடப்பக்கத்திற்கு இருவேறு மதிப்புகள் வருவதால் தீர்வு இல்லை.",
-        r'k\notin\{1,-2\}:\ X=A^{-1}B', r'k=1:\ x-2y+z=1,\quad x-2y+z=-2'))
-    add('ex1.6-q2-iii', 3, block(
-        "The three augmented rows sum to zero. The nonzero minor makes both ranks exactly two. With three unknowns one variable is free. Add twice equation two to equation one, then use equation three.",
-        "விரிவுபடுத்தப்பட்ட அணியின் மூன்று நிரைகளின் கூட்டுத்தொகை பூச்சியம். பூச்சியமற்ற சிற்றணிக்கோவையால் இரு தரங்களும் இரண்டு. மூன்று தெரியாத மாறிகளில் ஒன்று கட்டற்றது. முதல் சமன்பாட்டுடன் இரண்டாவதன் இருமடங்கைக் கூட்டி மூன்றாவதைப் பயன்படுத்துக.",
-        r'k=-2:\ R_1+R_2+R_3=(0,0,0\mid 1-2+1)=O',
-        r'6y+3z=-3\Rightarrow y=\frac{-3-3z}{6}=-\frac{1+z}{2}',
-        r'x-2y-2z=1\Rightarrow x+1+z-2z=1', r'x=z,\quad (x,y,z)=(t,-\tfrac{1+t}{2},t),\quad t\in\mathbb R'))
     families = {
         ('ex1.6-q2-iii', 3): ('-2t+(1+t)+t=1', 't-2(1+t)+t=-2', 't+(1+t)-2t=1'),
         ('ex1.6-q1-ii', 4): (r'10y=5t-1,\quad 10x=10+3(5t-1)-20t=7-5t',
@@ -94,7 +84,7 @@ def extend(extra):
         '2^2=4,\\quad(-3)^2=9,\\quad6^2=36'))
     # Place checks after the solution, using the original step's equation count.
     for key, step, count, length in (
-        ('ex1.6-q1-ii',4,1,3), ('ex1.6-q1-iv',3,1,2),
+        ('ex1.6-q2-iii',3,1,4), ('ex1.6-q1-ii',4,1,3), ('ex1.6-q1-iv',3,1,2),
         ('example-1.30',2,1,1), ('example-1.31',2,1,1), ('example-1.36',2,1,1),
         ('ex1.8-q11',1,4,2), ('ex1.8-q22',1,1,3), ('ex1.8-q24',1,2,2),
         ('example-1.11',2,1,1),

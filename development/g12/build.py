@@ -68,6 +68,8 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
         shutil.copyfile(REPO/"site/exam-papers"/name, out/name)
     rows=content()
     from edition2025.guru import methods, alternative_plans, extra_steps
+    from edition2025.ch1_equations import prepare_reader
+    prepare_reader(rows)
     walkthroughs = methods()
     derivations = extra_steps()
     chapter_one = json.loads((HERE/"edition2025/ch1_detail.json").read_text())
