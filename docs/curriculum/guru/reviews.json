@@ -91,8 +91,8 @@
   },
   "g12-ch1-ex1.1-q1-i": {
     "status": "repaired",
-    "reason": "Call this product P. For each entry, pair a row on the left with a column on the right.",
-    "sha256": "4d3034559b9b36446bf0363043eb1b5719b40754e7106130d3ec55bdd095dd00"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "fdfff5c75d23c87351ac1a582d274749d6a162a55ee581c7e022517b905fb558"
   },
   "g12-ch1-ex1.1-q1-ii": {
     "status": "repaired",
@@ -106,18 +106,18 @@
   },
   "g12-ch1-ex1.1-q2-i": {
     "status": "repaired",
-    "reason": "Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
-    "sha256": "98fc87845293b5eb36f18ba9becb34e3132ff62476b75aead75af5b631d2b2f5"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "9c2c3ef204bfaddb1b3639514eb897199105fec76dae75d5cef8ddd0f095bca7"
   },
   "g12-ch1-ex1.1-q2-ii": {
     "status": "repaired",
-    "reason": "Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
-    "sha256": "0fedf93ccd8e117c660c6c3d2ede0e6cbb5573c73ba583f22ee9659034c754f0"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "7e3ab2a79b5722cbe16098449bc899c567b84c6e8255c58ac7f539bec33e500b"
   },
   "g12-ch1-ex1.1-q2-iii": {
     "status": "repaired",
-    "reason": "Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
-    "sha256": "1b6afd90ef02dc34836a5119fa26633aca071753e8f12c2f4ae8f1579d9fb8b9"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "c3a40d54c75c0155e200d2c2cd53a7100710eee8d08fbf9f8687e4deb4a9b900"
   },
   "g12-ch1-ex1.1-q3": {
     "status": "repaired",
@@ -126,8 +126,8 @@
   },
   "g12-ch1-ex1.1-q4": {
     "status": "repaired",
-    "reason": "Detailed matrix proof or calculation",
-    "sha256": "541ab9cf5799ea08d0a031daae986b979c9152b2532dfc1b5f30acc23af37ed1"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "59eb31d29f4ea481cbe54e2fb96fad7657bd5fff92476eeec1dc1028cd970b56"
   },
   "g12-ch1-ex1.1-q5": {
     "status": "repaired",
@@ -136,23 +136,23 @@
   },
   "g12-ch1-ex1.1-q6": {
     "status": "repaired",
-    "reason": "Detailed matrix proof or calculation",
-    "sha256": "34eebbd2330a413bdea4e8e50a611e2f94f2967b012918b22129d59c11f071dd"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "01c25616e11c857529c4922a496c8db0be33fc58b63c2acf1e045fff1d236ba2"
   },
   "g12-ch1-ex1.1-q7": {
     "status": "repaired",
-    "reason": "For entry (i, j), multiply corresponding terms of row i on the left and column j on the right, then add.",
-    "sha256": "a221a8f8490c3f9320fcf2cd103356a4371ec04e578d600bd319e365e94f5689"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "c6c3993c936716765ddee3d82661dd6f82df2165bad61071b068fdc3abab84db"
   },
   "g12-ch1-ex1.1-q8": {
     "status": "repaired",
-    "reason": "Detailed matrix proof or calculation",
-    "sha256": "1e43b89a8d9cbc82f71a6cd7188f9ef337f26fb96e952ec8d21c9c3560ecbaad"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "44f62532b95f10cd29f720eb66178e01857d2158cc6b6c66c5d4c54e3068443d"
   },
   "g12-ch1-ex1.1-q9": {
     "status": "repaired",
-    "reason": "Detailed matrix proof or calculation",
-    "sha256": "2bd19053c27b6ddaaff977add2f028adebb6074585ac5f55b06778ae0adce63a"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "1fda967e4a425be631da25087f6b1e92044418d672da96266acce5a01eacedf0"
   },
   "g12-ch1-ex1.1-q10": {
     "status": "repaired",
@@ -161,68 +161,68 @@
   },
   "g12-ch1-ex1.1-q11": {
     "status": "repaired",
-    "reason": "Intermediate matrix derivation",
-    "sha256": "e0867d2a94b533f369da09291069363af2c53ddf1b72dffcf1b40b740eb2d590"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "072394032cd4cc9fedb81b15e3f56ea5f961a7c0c741c9fe72bea49c36642bf5"
   },
   "g12-ch1-ex1.1-q12": {
     "status": "repaired",
-    "reason": "Detailed matrix proof or calculation",
-    "sha256": "6848e7eb562f67f5d8ef47b78c487500a67506b1b8869829c65f58e6f7920741"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "fdb5b9b2bf3d218830a8e9bdfa4e97cf2c9da8ad56ae51ece81d77b46098a0ca"
   },
   "g12-ch1-ex1.1-q13": {
     "status": "repaired",
-    "reason": "Detailed matrix proof or calculation",
-    "sha256": "3d4fce465e949aafa7f69dc68583c7dc5a60eaa7730e38975048c4920b48b917"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "74ed1945c85060bc2c7c029b87e01e299fc91312242a986b88e3e781f7ad6d7b"
   },
   "g12-ch1-ex1.1-q14": {
     "status": "repaired",
-    "reason": "Calculate directly from A. Here I denotes the identity matrix of order three.",
-    "sha256": "3c97a929cac47e9c39633718ca9c17e202fedae3a44b8923088715129ea7db43"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "c72b2f1a5038b620fe2631f8afba514394cb50b24715bf192ab19b2c7e3aed27"
   },
   "g12-ch1-ex1.1-q15": {
     "status": "repaired",
-    "reason": "Call this product P. For each entry, pair a row on the left with a column on the right.",
-    "sha256": "9247e8776732e1f4c99207db157382fb6200d881619736d1ff87d77e20bee0de"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "bffc9da0a194b26011ec03dfb0e6aed0dedaedc48c12ebe4a60e97e831f73bbd"
   },
   "g12-ch1-ex1.3-q1-i": {
     "status": "repaired",
-    "reason": "Substitute in the original conditions in order. Check the signs before adding.",
-    "sha256": "d7e04f6474f70a42e8199f6f20007e6b92610ed9de52587571b1365d97125396"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "64466f3eca19b619dafebaedfca9b6e690a2429e0f532af07e0ff662fa2b43fa"
   },
   "g12-ch1-ex1.3-q1-ii": {
     "status": "repaired",
-    "reason": "Substitute in the original conditions in order. Check the signs before adding.",
-    "sha256": "6c144d68026e1eb34beec84925ef8ee63e0f9cd95639b014841595a02f9cdb87"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "ed60aa5b1d12a3afc37d6fb49e17b094701748c8aabf56b4a3438f525367f4ca"
   },
   "g12-ch1-ex1.3-q1-iii": {
     "status": "repaired",
-    "reason": "Substitute in the original conditions in order. Check the signs before adding.",
-    "sha256": "781072b4e1e9d7d83454e2344620a6d18895b95a0497426db01c967a979f5cc7"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "b2c9637b92b4073ff9eae9fba7cdf27c00356aee704fb922d5f04876f69ba2ca"
   },
   "g12-ch1-ex1.3-q1-iv": {
     "status": "repaired",
-    "reason": "Substitute in the original conditions in order. Check the signs before adding.",
-    "sha256": "bc71ce87291a9964afd2133538ae17b5c385c4b93129a7620e55fcc716fa28b8"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "c5feb754591c9134f8fe32a09c6f52f41482965c14492332948492a119ad4180"
   },
   "g12-ch1-ex1.3-q2": {
     "status": "repaired",
-    "reason": "Substitute in the original conditions in order. Check the signs before adding.",
-    "sha256": "52f7951b7cc1fe7a0164db6ca9a39fe09402af149b05910f936782ff53487fbc"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "83356315612de0b5d048870a8c58391d839e1c833d7d1142cfee2ebef8ef290e"
   },
   "g12-ch1-ex1.3-q3": {
     "status": "repaired",
-    "reason": "Substitute in the original conditions in order. Check the signs before adding.",
-    "sha256": "c547c409bc8671defc88583227539cf1e632e95bec7223912cee7403c49960e3"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "da96024f561cbf8fd97926de4d4b2dcd9a51131e857abc843aee65f11ca71ab8"
   },
   "g12-ch1-ex1.3-q4": {
     "status": "repaired",
-    "reason": "Substitute in the original conditions in order. Check the signs before adding.",
-    "sha256": "7ca5aa70ddd093b9565abfd755d71690930ee1c9a27dfadd12dbef5205d51997"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "d39f19287ef18a5886fa65113ce0bd6447b4cc05d47819d89614f48586142a3f"
   },
   "g12-ch1-ex1.3-q5": {
     "status": "repaired",
-    "reason": "Substitute in the original conditions in order. Check the signs before adding.",
-    "sha256": "f19dca4e4da86a5216efde1ebdd763a943d69d7554aeb9ab67fbe2704b941736"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "113b182b09a5e21ed38409324544459b9c11e3603aa80dc64b9446dbbaadde10"
   },
   "g12-ch1-ex1.8-q2": {
     "status": "repaired",
@@ -236,23 +236,23 @@
   },
   "g12-ch1-ex1.8-q4": {
     "status": "repaired",
-    "reason": "Intermediate matrix derivation",
-    "sha256": "aa630260722fdeab9c68f8e941c9087cb4712ffaa8e287b85e8560c3583abfba"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "a407352fdccccb111931bacb86d246e726b2f926ae97f179a42b68bd8dbf3e90"
   },
   "g12-ch1-ex1.8-q5": {
     "status": "repaired",
-    "reason": "Intermediate matrix derivation",
-    "sha256": "c3dbe2016de9230bfed652553a1cdb226cabb1ce7d8f3cf5ff6bafcaf1e96300"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "e64914f7a7edf89a11b6c61fe9ab427d47596cc77e166c8666353643925fcaca"
   },
   "g12-ch1-ex1.8-q8": {
     "status": "repaired",
-    "reason": "Intermediate matrix derivation",
-    "sha256": "716f13831e699fd639966a40d50aa486e951c259d34e62e917d304ecf25ebaf0"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "8c52f27645cb991f057c9577f37f99661324c5b14ad4f8a692761b95bf977188"
   },
   "g12-ch1-ex1.8-q10": {
     "status": "repaired",
-    "reason": "Intermediate matrix derivation",
-    "sha256": "411ecee05d41caf9657078cf26bba4845487c4cb69988d86252779109270ffe6"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "86eb924e02e6e6ff2196f4b558e594cd85054d48290e26dcfce6399bd86da9c8"
   },
   "g12-ch1-ex1.8-q11": {
     "status": "repaired",
@@ -271,8 +271,8 @@
   },
   "g12-ch1-ex1.8-q14": {
     "status": "repaired",
-    "reason": "Intermediate matrix derivation",
-    "sha256": "cedb625f4e5ac3ea9fac040ca2b98f421670b7974675fb90d6c0a8f738100dd5"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "90df28735301c2f7f353d9a39d2fa8608e1fda03e8d454a61fb208a8b202c651"
   },
   "g12-ch1-ex1.8-q16": {
     "status": "repaired",
@@ -306,23 +306,23 @@
   },
   "g12-ch1-example-1.1": {
     "status": "repaired",
-    "reason": "The transpose of the cofactor matrix is the adjoint.",
-    "sha256": "c19285563f15936a40e56b02413cd88beb156b14f809e034b8de07e00f6555da"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "2e463bf8ea07db6aa81802013553b87a4d354d440057cbbc0feffa57038206bf"
   },
   "g12-ch1-example-1.2": {
     "status": "repaired",
-    "reason": "Transpose by moving each row into the column with the same number. Read each row from left to right and write it from top to bottom.",
-    "sha256": "a145ed71e4f5e0cea068a756bcb8eb071756a39805cae61671cf2b1ac9c46ebb"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "744c0e80e78afdaa8ccba0d070fddc1fe8921af7a85fd436ed43f88dafed6b58"
   },
   "g12-ch1-example-1.3": {
     "status": "repaired",
-    "reason": "The transpose of the cofactor matrix is the adjoint.",
-    "sha256": "756a2a2f69ec6f0ee211fb00f9baafa3aa9ca80382a3d2fa3cf3eacad7dcc3fc"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "fd64a2eb45c5eee028107df948ff7f8cbc82a4faa3041d51cbbd89c88f388b11"
   },
   "g12-ch1-example-1.5": {
     "status": "repaired",
-    "reason": "The transpose of the cofactor matrix is the adjoint.",
-    "sha256": "e639f5c7c356afec70752decb4f129b41f6847a93af3cb77d53b97f77a936841"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "751d52e91f5d6bc613a9e5f1b3b30cecf2d7d04045e60d0956ebda192321cd64"
   },
   "g12-ch1-example-1.7": {
     "status": "repaired",
@@ -331,8 +331,8 @@
   },
   "g12-ch1-example-1.8": {
     "status": "repaired",
-    "reason": "Transpose by moving each row into the column with the same number. Read each row from left to right and write it from top to bottom.",
-    "sha256": "a9953341cc323a9731d6955eab812f8371085dbbee435962202e8f1e1a3d2b3d"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "40daf483a2138e4158e1484e4bf80c5ec8942d97fce829435a13094872d921d3"
   },
   "g12-ch1-example-1.11": {
     "status": "repaired",
@@ -346,8 +346,8 @@
   },
   "g12-ch1-example-1.24": {
     "status": "repaired",
-    "reason": "Call this product P. For each entry, pair a row on the left with a column on the right.",
-    "sha256": "065f24d298118e371b719000ce5bd906a719e5b167a6552622005e077615509c"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "e715029b1ba5e090e5b0e635f18e4d2870fe85eb0960098651903f137f4cdb96"
   },
   "g12-ch1-ex1.8-q6": {
     "status": "compliant",
@@ -361,8 +361,8 @@
   },
   "g12-ch1-ex1.8-q9": {
     "status": "repaired",
-    "reason": "Invertible adjoints UV and VU have different entries −2 and −1.",
-    "sha256": "44fb2e37ae234d43895af6fbc8369c7636eb3746de86d2b477f74364d5cf8596"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "0ee8414ab049b431ce1f6e209114529ce57c660b8d02091c705a0d627265c91c"
   },
   "g12-ch1-ex1.8-q15": {
     "status": "compliant",
@@ -381,43 +381,43 @@
   },
   "g12-ch1-ex1.8-q22": {
     "status": "repaired",
-    "reason": "Check a nonzero vector at each angle in all three equations. The cosine changes sign in the second quadrant. Both choices qualify even though the printed key lists only option 4.",
-    "sha256": "d291f94bfcd0215ddc65ef3e7647581ed9861c48d7a66a0f0f61b3efcb29ef16"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "db955d8cddae2ce746d61b5b1d82fb24fde9874988f65c691fdc0a0b77cb1d43"
   },
   "g12-ch1-ex1.8-q25": {
-    "status": "compliant",
-    "reason": "R1−R2 gives (1,0,0) and determinant 1. Double adjoint returns A. Checked the adjoint independently.",
-    "sha256": "c6e87c97be744fd23e751d8aecfeed459b445c68b1d9930a25470e1682b2d708"
+    "status": "repaired",
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "f8e6c2dcd331cf167fabab64cc42f85d582baac983c32f2d53095614d9e4c0af"
   },
   "g12-ch1-ex1.2-q1-i": {
-    "status": "compliant",
-    "reason": "Entry 2 gives rank at least one. The only order-two determinant vanishes.",
-    "sha256": "bb043d7a0afc5c1a2943c8fbbbcdf069ba7af91e8e25bccb3d073b34953fd3e0"
+    "status": "repaired",
+    "reason": "Begin at the dimension bound and show the decisive minors",
+    "sha256": "f07e19080e04ea93ce43d46ad82d6348e9c86795d7d20662995300473898f89f"
   },
   "g12-ch1-ex1.2-q1-ii": {
-    "status": "compliant",
-    "reason": "First two rows give minor −5. Two columns bound rank above by two.",
-    "sha256": "c4a55415a9e0c02ca2d16f813e7015bc893e516648f74ab69e5c6bbd12430a79"
+    "status": "repaired",
+    "reason": "Begin at the dimension bound and show the decisive minors",
+    "sha256": "189999ae0c4f3d9a3fc220f994386edd4fa4b0c2228afba0d43025331aaa1807"
   },
   "g12-ch1-ex1.2-q1-iii": {
-    "status": "compliant",
-    "reason": "First and fourth columns give minor 1. Two rows bound rank by two.",
-    "sha256": "e512d38deaff44f56f0524b5bfbdf1a5553a3816cccadf47dcb39e43ce361d31"
+    "status": "repaired",
+    "reason": "Begin at the dimension bound and show the decisive minors",
+    "sha256": "a52dc0e95e84bdc7abf2adacf8f1cea65ab7bff04cb5ceb3e8a4974e42c9b90c"
   },
   "g12-ch1-ex1.2-q1-iv": {
     "status": "repaired",
-    "reason": "First-row cofactors 2, −28, −18 give determinant 4 and full rank.",
-    "sha256": "09b8bd2dcd7bc82afa49dd0ece794693386e87d72291f2491138430996e94b72"
+    "reason": "Begin at the dimension bound and show the decisive minors",
+    "sha256": "6f2fe2d26744f6935b5994e6b4475d7267de506016c0c5914df3c9bec9aa6b73"
   },
   "g12-ch1-ex1.2-q1-v": {
     "status": "repaired",
-    "reason": "Columns 1, 2 and 4 yield the positive expansion 8(3−2). Three rows bound the rank.",
-    "sha256": "52ddafc4762f4a1a409afc0848484599fee7733f5f71d7bce89a54888d5a9906"
+    "reason": "Begin at the dimension bound and show the decisive minors",
+    "sha256": "f66263a7f3fc5403516711e481ffb55a750ebe247bf19bdb181df79c5f3d1af5"
   },
   "g12-ch1-ex1.2-q2-i": {
-    "status": "compliant",
-    "reason": "After the first pivot the last row is twice the second. Two pivots remain.",
-    "sha256": "a403fd6897d52bde90db838fe355cb6c394cca34986a2f60c7b9f0cefe1fa962"
+    "status": "repaired",
+    "reason": "Replay the prescribed fraction-free operations and count pivots",
+    "sha256": "13af55fda85587c52e1fd49ca6227fd3a6f7d8527dbf6efcfb0ccec949bfe96e"
   },
   "g12-ch1-ex1.2-q2-ii": {
     "status": "repaired",
@@ -425,14 +425,14 @@
     "sha256": "9fc88f2c5becbe36972fd7e2bb9db369ef34cf00a2cc0db468d1afdf283aca66"
   },
   "g12-ch1-ex1.2-q2-iii": {
-    "status": "compliant",
-    "reason": "Division by 3 and subsequent elimination preserve three independent rows.",
-    "sha256": "f1b7ecd5eb587c81b5bafcfaf31e81f800bfd441edcabf3b13f9de01b41e462b"
+    "status": "repaired",
+    "reason": "Replay the prescribed fraction-free operations and count pivots",
+    "sha256": "c32db5510bf8f3a4fb785450d2de3966f2736ab8955eb04213945d35e8d0d683"
   },
   "g12-ch1-ex1.2-q3-i": {
     "status": "repaired",
-    "reason": "Call this product P. For each entry, pair a row on the left with a column on the right.",
-    "sha256": "39215a5b277329ae2aaf2d8ae902cf76a0e25cf918da4d4a95a6776237a34eeb"
+    "reason": "Use integer row differences to avoid fractional intermediate states",
+    "sha256": "049c968bd4cf60bf1bb63b88e2fa3a240aaf55b54331a19115811d0f8a122505"
   },
   "g12-ch1-ex1.2-q3-ii": {
     "status": "repaired",
@@ -451,43 +451,43 @@
   },
   "g12-ch1-ex1.4-q1-ii": {
     "status": "repaired",
-    "reason": "Substitute in the original conditions in order. Check the signs before adding.",
-    "sha256": "c8c8aeacd66dbdb470b324e84fc9edbed5eb93dd6b02d12cd72428cbb5faec03"
+    "reason": "Define the unknowns and verify the replacement determinants and original quantities",
+    "sha256": "15c40b01fbf46a2b104c8259a94a527c226fd6e6a7b22fb634bfa660d2e1cbac"
   },
   "g12-ch1-ex1.4-q1-iii": {
     "status": "repaired",
-    "reason": "Substitute in the original conditions in order. Check the signs before adding.",
-    "sha256": "67504a855408436a3127fba4ede2f67ba4ba867993a7bf6ecd2ecb0e6b72ec4b"
+    "reason": "Define the unknowns and verify the replacement determinants and original quantities",
+    "sha256": "90de89271408f5c0e8b0a0bc9af90ad3ebad516a97eb9359c3cec61d810c4fcf"
   },
   "g12-ch1-ex1.4-q1-iv": {
     "status": "repaired",
-    "reason": "Substitute in the original conditions in order. Check the signs before adding.",
-    "sha256": "397d6b191811ab604dae983033fca9e88fd6ca7b0c61fb191a4533715511a002"
+    "reason": "Define the unknowns and verify the replacement determinants and original quantities",
+    "sha256": "410376506b9725a24aaef0fea030702e4a7ded636503274c9d5092e863761f0a"
   },
   "g12-ch1-ex1.4-q2": {
     "status": "repaired",
-    "reason": "Substitute in the original conditions in order. Check the signs before adding.",
-    "sha256": "0426d99fcae2a1a4c1ce7acc0c1de58704b4269a43d019ec35e4456f498e5779"
+    "reason": "Define the unknowns and verify the replacement determinants and original quantities",
+    "sha256": "ddfeb498d58c89c37e2a7ebb118e8b768902fc99f3d05437f517ffbbc6dd80a0"
   },
   "g12-ch1-ex1.4-q3": {
     "status": "repaired",
-    "reason": "Substitute in the original conditions in order. Check the signs before adding.",
-    "sha256": "137232f439e3da1f2b6bf4ae55e272d4ce5e225c3dd6dad9e622397ff80692e7"
+    "reason": "Define the unknowns and verify the replacement determinants and original quantities",
+    "sha256": "170b1ac64271a94cdb3dfe1ffcd911f1b38e7bb32c342a608758eb9fc93559d4"
   },
   "g12-ch1-ex1.4-q4": {
     "status": "repaired",
-    "reason": "Substitute in the original conditions in order. Check the signs before adding.",
-    "sha256": "8a55d0cf1fa5c8c619b2bc5dfa38278e8ee7e8f331fce1c93e67cdaa29adbe9c"
+    "reason": "Define the unknowns and verify the replacement determinants and original quantities",
+    "sha256": "ff552a869ea8b4717e98720c4c9523b0ed01ec6bce6624f2bc7ec88ccbc448c5"
   },
   "g12-ch1-ex1.4-q5": {
     "status": "repaired",
-    "reason": "Substitute in the original conditions in order. Check the signs before adding.",
-    "sha256": "cba651daba65ae143143e36e326eebd2b6647cea0623f1bb2955a1263691a799"
+    "reason": "Define the unknowns and verify the replacement determinants and original quantities",
+    "sha256": "db482fc34300091bc3c10fc9740ca37e2bcc21ae7cb564173444ad25bceb1030"
   },
   "g12-ch1-ex1.5-q1-i": {
     "status": "repaired",
-    "reason": "Read the transformed equations in column order before interpreting or solving the system",
-    "sha256": "74ea5096f1973115263c7715ec6d41e1e9cf005cfdaec90a69593ddaae304f67"
+    "reason": "Show the equations and arithmetic before substitution",
+    "sha256": "0e70611eec6244016acb6ca4bae23488094673d4591d3fc2b97ce656a0b1d8c8"
   },
   "g12-ch1-ex1.5-q1-ii": {
     "status": "repaired",
@@ -501,8 +501,8 @@
   },
   "g12-ch1-ex1.5-q3": {
     "status": "repaired",
-    "reason": "Read the transformed equations in column order before interpreting or solving the system",
-    "sha256": "c43e978f6f742a1eb584a2c8262106d37111d0647af5fb7c4f048d349b556742"
+    "reason": "Show the equations and arithmetic before substitution",
+    "sha256": "1a697704ac0fb17ea64f3598bc31391fd5079de25a559f7b1a790920821b1dd5"
   },
   "g12-ch1-ex1.5-q4": {
     "status": "repaired",
@@ -561,23 +561,23 @@
   },
   "g12-ch1-ex1.7-q1-i": {
     "status": "repaired",
-    "reason": "Read the transformed equations in column order before interpreting or solving the system",
-    "sha256": "a449d67762a5b5575a4fc2a59521524f80393eba18dbf91b5c22d3e5167513aa"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "ac2a6c18c85fc54e02d98120e551b67fd4abdf3a1d557c6687906e1e5b5aa233"
   },
   "g12-ch1-ex1.7-q1-ii": {
     "status": "repaired",
-    "reason": "Read the transformed equations in column order before interpreting or solving the system",
-    "sha256": "a6f7a372666f76cae4f3aa20edcfedb919b01c8bff0f01e83932d5e787c3b891"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "f0814882b7f2d3a7d0de747c0140b4a16c4c596d593e9818eff7423eda4fede9"
   },
   "g12-ch1-ex1.7-q2-i": {
     "status": "repaired",
-    "reason": "At eight subtract the first equation from the third, then substitute in the first. Choose z equal to one and test each equation. This second solution rules out uniqueness.",
-    "sha256": "65371b9c82a8b6454b95b9c8534f251720f7b534ee015f8683ca3dfc0f2d96ea"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "ac2bfafdc63cf889f18cd2d6b45f181c1826d88384225e68950e716f8213f23b"
   },
   "g12-ch1-ex1.7-q2-ii": {
     "status": "repaired",
-    "reason": "At eight subtract the first equation from the third, then substitute in the first. Choose z equal to one and test each equation. This second solution rules out uniqueness.",
-    "sha256": "5b24fe2469bb83fcec474d2b6662276b7026554d4c0aff9c353802659ba32814"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "82874048cacb4c85137eda4af67be4d01e961690f8e495f63827c140179729b1"
   },
   "g12-ch1-ex1.7-q3": {
     "status": "repaired",
@@ -591,13 +591,13 @@
   },
   "g12-ch1-example-1.6": {
     "status": "repaired",
-    "reason": "For a square matrix of order three, the determinant of its adjoint is the square of its determinant. Both roots are nonzero, so the inverse exists. Negating the matrix leaves each order-two minor unchanged, so the adjoint cannot determine the sign.",
-    "sha256": "55a73888c052e3f2d047785eab4e3ea1488023871bcb1844a2fd33be34386429"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "3d5d3575427557dc9ecf9e0e442ba830af0a64e73d1b434f103ffe998d0f5389"
   },
   "g12-ch1-example-1.9": {
     "status": "repaired",
-    "reason": "Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
-    "sha256": "5a07aa5f670acc425c21477c1c86c2c09482f0d014dd99d28bfd8d36c2c9310d"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "167dd4b8f2bc36c03867ef69f435e95ee513294d1ec713140fc9a5b2df313423"
   },
   "g12-ch1-example-1.10": {
     "status": "repaired",
@@ -606,18 +606,18 @@
   },
   "g12-ch1-example-1.13": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "4f552e2cf8c87c564507d5b8faa303514ef362ba05d2c31f63d7243675319e70"
+    "reason": "Use integer row differences to avoid fractional intermediate states",
+    "sha256": "3ed45d5ad1815df5d3a37ad84f78f982b7c101c321bb636da03e1ed4d393a4e7"
   },
   "g12-ch1-example-1.14": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "d13bb1b7428bb4c47bddf83acdd04013f5cd92a54fdb3a9d0791d3ee2ea0cc6d"
+    "reason": "Use integer row differences to avoid fractional intermediate states",
+    "sha256": "46ecd44b87df44641a4fea869be3c39f9f2cca4acefaa5f5b8ce8c93d21dc7c3"
   },
   "g12-ch1-example-1.15": {
     "status": "repaired",
-    "reason": "Check both dependencies entry by entry. The row relation leaves at most two independent rows.",
-    "sha256": "4b8eb18914711e3e29aefa982e2cae46807f099284167ddbb6264ad493b0f806"
+    "reason": "Begin at the dimension bound and show the decisive minors",
+    "sha256": "af4fe8a7d3c3ca74d4ba74e306964a1839e76efd47e6af1f832fcc5a9363ae3a"
   },
   "g12-ch1-example-1.16": {
     "status": "repaired",
@@ -636,8 +636,8 @@
   },
   "g12-ch1-example-1.19": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "748619eaeb5ea160e054ae6e52bc5a4c211bb2b9aa68d9c39d29594d02bbafef"
+    "reason": "Use integer row differences to avoid fractional intermediate states",
+    "sha256": "41e608b256e8dcbc5382b4fd28f3a3b6d7c7713c18ec4f833c42b5239d888b43"
   },
   "g12-ch1-example-1.20": {
     "status": "repaired",
@@ -646,28 +646,28 @@
   },
   "g12-ch1-example-1.21": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "3765bdfdd26243145c88f43d57e37041e3a7d3dfff6e8d4e31052b8dd3f4cb4d"
+    "reason": "Use integer row differences to avoid fractional intermediate states",
+    "sha256": "45ad05989473c3cb197166f31414f7b9e14815709c09029c5d67438da1c16e51"
   },
   "g12-ch1-example-1.22": {
     "status": "repaired",
-    "reason": "Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
-    "sha256": "7ea4dc5910121976b7ed3af9d0ac6813f4a4fd4cea23fce963e7a52c39e072c9"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "63403ca94353cd44b2b269cc88a07bbee71d8c799138278fcbf8c482bc971e61"
   },
   "g12-ch1-example-1.23": {
     "status": "repaired",
-    "reason": "Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
-    "sha256": "808a421d634741986c539d7aa19bde6ce7192459da32954cf6b7effa90347203"
+    "reason": "Check adjoint order, common factors and matrix products",
+    "sha256": "73e7a88445cf5382b02a28f0563065c9a38db6589ecb088ff62eae3722ee375f"
   },
   "g12-ch1-example-1.25": {
     "status": "repaired",
-    "reason": "The coefficient determinant is nonzero. Cramer's rule gives each unknown by dividing its replacement determinant by this value.",
-    "sha256": "3d08ec41e71f8edc81fd24472a4fb803774565587393e83c6736127eb5731e98"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "cdb29ec3b9c54d9a8b48e19d7c7231eb04036a1bbd1b45f17b6b92bc3aa91fae"
   },
   "g12-ch1-example-1.26": {
     "status": "repaired",
-    "reason": "Substitute each observation before collecting the three equations for Cramer’s rule",
-    "sha256": "84a902d6d0ec1c9a8958946c7b587bfeae1edf74c11e412af392239219310b3e"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "9522fe7623830f913601656a9266f02ad6e10cb5b9cbae645ba6c64c8b60f351"
   },
   "g12-ch1-example-1.27": {
     "status": "repaired",
@@ -736,8 +736,8 @@
   },
   "g12-ch1-example-1.40": {
     "status": "repaired",
-    "reason": "The three ratios are defined by the stated inequalities. Reversing the two substitutions restores the vanishing determinant.",
-    "sha256": "a0c8bbe9f37dacee11e5cf9da88bfb65041397eab92e12e39a3a246639cb3549"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
+    "sha256": "30d21f693a9dadefa6dc3a6082e6799ff9cb65a55afd206ede6647e5e6db7ad1"
   },
   "g12-ch2-ex2.1-q1": {
     "status": "repaired",

@@ -29,7 +29,7 @@ def decode(lines, names):
     symbols = s.symbols(' '.join(names))
     polynomials = []
     for line in lines:
-        left,right = line.split('=')
+        left,right = line.split(r'\quad(')[0].split('=')
         polynomials.append(expr(left)-expr(right.split(r'\ne')[0]))
     a,b = s.linear_eq_to_matrix(polynomials,symbols)
     return a.row_join(b)

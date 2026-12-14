@@ -24936,24 +24936,19 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Compute the four signed minors.",
-        "ta": "நான்கு இணைக்காரணிகளையும் கணக்கிடுக.",
+        "en": "Interchange the diagonal entries and negate the other two.",
+        "ta": "முதன்மை மூலைவிட்ட உறுப்புகளை இடமாற்றி மற்ற இரு உறுப்புகளின் குறிகளை மாற்றுக.",
         "math": [
-          "C_{ij}=(-1)^{i+j}M_{ij}",
-          "\\begin{bmatrix}+ & - \\\\ - & +\\end{bmatrix}",
-          "C_{11} = (-1)^{1+1} \\times  (2) = 2",
-          "C_{12} = (-1)^{1+2} \\times  (6) = -6",
-          "C_{21} = (-1)^{2+1} \\times  (4) = -4",
-          "C_{22} = (-1)^{2+2} \\times  (-3) = -3"
+          "\\operatorname{adj}\\begin{bmatrix}a&b\\\\c&d\\end{bmatrix}=\\begin{bmatrix}d&-b\\\\-c&a\\end{bmatrix}"
         ]
       },
       {
         "m": 1,
-        "en": "Transpose the cofactor matrix to find the adjoint.",
-        "ta": "இணைக்காரணி அணியை நிரை நிரல் மாற்றுச் செய்து சேர்ப்பு அணியைக் காண்க.",
+        "en": "Apply the rule to the given matrix.",
+        "ta": "கொடுத்த அணிக்கு விதியைப் பயன்படுத்துக.",
         "math": [
-          "C = \\begin{bmatrix}2 & -6 \\\\ -4 & -3\\end{bmatrix}",
-          "\\operatorname{adj}(A)=C^{T}=\\begin{bmatrix}2 & -4 \\\\ -6 & -3\\end{bmatrix}"
+          "A=\\begin{bmatrix}-3&4\\\\6&2\\end{bmatrix}",
+          "\\operatorname{adj} A=\\begin{bmatrix}2&-4\\\\-6&-3\\end{bmatrix}"
         ]
       }
     ]
@@ -25091,7 +25086,7 @@ window.SocratesGrade12 = {
         "math": [
           "\\det B=5(-2)-3(-1)=-7",
           "A = CB^{-1}",
-          "B^{-1} = \\begin{bmatrix}\\frac{2}{7} & \\frac{3}{7} \\\\ -\\frac{1}{7} & -\\frac{5}{7}\\end{bmatrix}"
+          "B^{-1}=\\dfrac17\\begin{bmatrix}2&3\\\\-1&-5\\end{bmatrix}"
         ]
       },
       {
@@ -25099,7 +25094,8 @@ window.SocratesGrade12 = {
         "en": "Multiply to get the unknown matrix.",
         "ta": "பெருக்கி அறிய வேண்டிய அணியைப் பெறுக.",
         "math": [
-          "A = \\begin{bmatrix}4-1 & 6-5 \\\\ 2-1 & 3-5\\end{bmatrix} = \\begin{bmatrix}3 & 1 \\\\ 1 & -2\\end{bmatrix}"
+          "A=\\dfrac17\\begin{bmatrix}14&7\\\\7&7\\end{bmatrix}\\begin{bmatrix}2&3\\\\-1&-5\\end{bmatrix}",
+          "=\\dfrac17\\begin{bmatrix}21&7\\\\7&-14\\end{bmatrix}=\\begin{bmatrix}3&1\\\\1&-2\\end{bmatrix}"
         ]
       }
     ]
@@ -25118,8 +25114,8 @@ window.SocratesGrade12 = {
         "math": [
           "\\det A=2,\\qquad\\det B=5",
           "X = A^{-1}CB^{-1}",
-          "A^{-1} = \\begin{bmatrix}0 & \\frac{1}{2} \\\\ -1 & \\frac{1}{2}\\end{bmatrix}",
-          "B^{-1} = \\begin{bmatrix}\\frac{1}{5} & \\frac{2}{5} \\\\ -\\frac{1}{5} & \\frac{3}{5}\\end{bmatrix}"
+          "A^{-1}=\\dfrac1{2}\\begin{bmatrix}0&1\\\\-2&1\\end{bmatrix}",
+          "B^{-1}=\\dfrac1{5}\\begin{bmatrix}1&2\\\\-1&3\\end{bmatrix}"
         ]
       },
       {
@@ -25127,7 +25123,7 @@ window.SocratesGrade12 = {
         "en": "Multiply the left inverse by the data matrix first.",
         "ta": "இடப்புற நேர்மாறைத் தரவு அணியுடன் முதலில் பெருக்குக.",
         "math": [
-          "A^{-1}C = \\begin{bmatrix}1 & 1 \\\\ 0 & 0\\end{bmatrix}"
+          "A^{-1}C=\\dfrac12\\begin{bmatrix}2&2\\\\0&0\\end{bmatrix}=\\begin{bmatrix}1&1\\\\0&0\\end{bmatrix}"
         ]
       },
       {
@@ -25135,7 +25131,7 @@ window.SocratesGrade12 = {
         "en": "Multiply by the right inverse to find the missing matrix.",
         "ta": "வலப்புற நேர்மாறால் பெருக்கித் தெரியாத அணியைக் காண்க.",
         "math": [
-          "X = \\begin{bmatrix}0 & 1 \\\\ 0 & 0\\end{bmatrix}"
+          "X=\\dfrac15\\begin{bmatrix}0&5\\\\0&0\\end{bmatrix}=\\begin{bmatrix}0&1\\\\0&0\\end{bmatrix}"
         ]
       }
     ]
@@ -25169,7 +25165,7 @@ window.SocratesGrade12 = {
         "en": "Divide by two to obtain the stated inverse.",
         "ta": "இரண்டால் வகுத்துக் கேட்ட நேர்மாறு அணியைப் பெறுக.",
         "math": [
-          "A^{-1}=\\tfrac12(A^2-3I_3)=\\tfrac12\\begin{bmatrix}-1&1&1\\\\1&-1&1\\\\1&1&-1\\end{bmatrix}"
+          "\\begin{gathered}A^{-1}=\\tfrac12(A^2-3I_3)\\\\=\\tfrac12\\begin{bmatrix}-1&1&1\\\\1&-1&1\\\\1&1&-1\\end{bmatrix}\\end{gathered}"
         ]
       }
     ]
@@ -25230,15 +25226,12 @@ window.SocratesGrade12 = {
       },
       {
         "m": 1,
-        "en": "Compute signed minors, transpose the cofactors and divide by the determinant.",
-        "ta": "இணைக்காரணிகளைக் கணக்கிட்டு நிரை நிரல் மாற்றி, அணிக்கோவையால் வகுக்கவும்.",
+        "en": "Use the order-two adjoint rule and keep the factor outside.",
+        "ta": "இரண்டாம் வரிசைச் சேர்ப்பு அணி விதியைப் பயன்படுத்திக் காரணியை வெளியே வைக்க.",
         "math": [
-          "C_{11} = (-1)^{1+1} \\times  (-3) = -3",
-          "C_{12} = (-1)^{1+2} \\times  (1) = -1",
-          "C_{21} = (-1)^{2+1} \\times  (4) = -4",
-          "C_{22} = (-1)^{2+2} \\times  (-2) = -2",
+          "\\operatorname{adj}\\begin{bmatrix}a&b\\\\c&d\\end{bmatrix}=\\begin{bmatrix}d&-b\\\\-c&a\\end{bmatrix}",
           "\\operatorname{adj}(A) = \\begin{bmatrix}-3 & -4 \\\\ -1 & -2\\end{bmatrix}",
-          "A^{-1} = \\begin{bmatrix}\\frac{-3}{2} & -2 \\\\ \\frac{-1}{2} & -1\\end{bmatrix}"
+          "A^{-1}=\\dfrac1{2}\\begin{bmatrix}-3&-4\\\\-1&-2\\end{bmatrix}"
         ]
       }
     ]
@@ -25267,7 +25260,7 @@ window.SocratesGrade12 = {
           "C_{12} = (-1)^{1+2} \\times  (4) = -4",
           "C_{13} = (-1)^{1+3} \\times  (-4) = -4",
           "\\operatorname{adj}(A) = \\begin{bmatrix}24 & -4 & -4 \\\\ -4 & 24 & -4 \\\\ -4 & -4 & 24\\end{bmatrix}",
-          "A^{-1} = \\begin{bmatrix}\\frac{3}{14} & \\frac{-1}{28} & \\frac{-1}{28} \\\\ \\frac{-1}{28} & \\frac{3}{14} & \\frac{-1}{28} \\\\ \\frac{-1}{28} & \\frac{-1}{28} & \\frac{3}{14}\\end{bmatrix}"
+          "A^{-1}=\\dfrac1{112}\\begin{bmatrix}24&-4&-4\\\\-4&24&-4\\\\-4&-4&24\\end{bmatrix}"
         ]
       }
     ]
@@ -25296,7 +25289,7 @@ window.SocratesGrade12 = {
           "C_{12} = (-1)^{1+2} \\times  (3) = -3",
           "C_{13} = (-1)^{1+3} \\times  (9) = 9",
           "\\operatorname{adj}(A) = \\begin{bmatrix}1 & 1 & -1 \\\\ -3 & 1 & 1 \\\\ 9 & -5 & -1\\end{bmatrix}",
-          "A^{-1} = \\begin{bmatrix}\\frac{1}{2} & \\frac{1}{2} & \\frac{-1}{2} \\\\ \\frac{-3}{2} & \\frac{1}{2} & \\frac{1}{2} \\\\ \\frac{9}{2} & \\frac{-5}{2} & \\frac{-1}{2}\\end{bmatrix}"
+          "A^{-1}=\\dfrac1{2}\\begin{bmatrix}1&1&-1\\\\-3&1&1\\\\9&-5&-1\\end{bmatrix}"
         ]
       }
     ]
@@ -25370,7 +25363,7 @@ window.SocratesGrade12 = {
         "en": "Divide by seven to obtain the inverse.",
         "ta": "ஏழால் வகுத்து நேர்மாறு அணியைப் பெறுக.",
         "math": [
-          "A^{-1} = (A-3I_{2})/7 = \\begin{bmatrix}\\frac{2}{7} & \\frac{3}{7} \\\\ -\\frac{1}{7} & -\\frac{5}{7}\\end{bmatrix}"
+          "A^{-1}=\\dfrac17(A-3I_2)=\\dfrac17\\begin{bmatrix}2&3\\\\-1&-5\\end{bmatrix}"
         ]
       }
     ]
@@ -25456,7 +25449,7 @@ window.SocratesGrade12 = {
         "en": "Invert the product directly.",
         "ta": "பெருக்கல் அணிக்கு நேரடியாக நேர்மாறு காண்க.",
         "math": [
-          "(AB)^{-1} = \\begin{bmatrix}-\\frac{11}{13} & \\frac{5}{13} \\\\ -\\frac{18}{13} & \\frac{7}{13}\\end{bmatrix}"
+          "(AB)^{-1}=\\dfrac1{13}\\begin{bmatrix}-11&5\\\\-18&7\\end{bmatrix}"
         ]
       },
       {
@@ -25465,8 +25458,8 @@ window.SocratesGrade12 = {
         "ta": "இரு காரணிகளுக்கும் நேர்மாறு கண்டு எதிர் வரிசையில் பெருக்குக.",
         "math": [
           "A^{-1} = \\begin{bmatrix}5 & -2 \\\\ -7 & 3\\end{bmatrix}",
-          "B^{-1} = \\begin{bmatrix}\\frac{2}{13} & \\frac{3}{13} \\\\ -\\frac{5}{13} & -\\frac{1}{13}\\end{bmatrix}",
-          "B^{-1}A^{-1} = \\begin{bmatrix}-\\frac{11}{13} & \\frac{5}{13} \\\\ -\\frac{18}{13} & \\frac{7}{13}\\end{bmatrix}"
+          "B^{-1}=\\dfrac1{13}\\begin{bmatrix}2&3\\\\-5&-1\\end{bmatrix}",
+          "B^{-1}A^{-1}=\\dfrac1{13}\\begin{bmatrix}-11&5\\\\-18&7\\end{bmatrix}"
         ]
       }
     ]
@@ -29243,30 +29236,29 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-ex1.2-q1-i": {
     "diagram": null,
-    "planEn": "The entry in the first row and column gives a nonzero minor of order one. The only order-two candidate is the whole matrix.",
+    "planEn": "The rank cannot exceed the smaller dimension. Start with the largest possible minors. Descend only when every minor of that order vanishes.",
     "checkEn": "The first row is minus twice the second. Either row spans the row space, confirming one independent row.",
-    "planTa": "முதல் நிரையிலும் முதல் நிரலிலும் உள்ள உறுப்பு பூச்சியமற்ற முதல் வரிசைச் சிற்றணிக்கோவை. இரண்டாம் வரிசைக்கு முழு அணி மட்டுமே சாத்தியம்.",
+    "planTa": "தரம் நிரை, நிரல் எண்ணிக்கைகளில் சிறியதை மிகாது. மிக உயர்ந்த வரிசைச் சிற்றணிக்கோவைகளிலிருந்து தொடங்குக. அந்த வரிசையில் அனைத்தும் பூச்சியமானால் மட்டுமே அடுத்த குறைந்த வரிசைக்குச் செல்க.",
     "checkTa": "முதல் நிரை இரண்டாம் நிரையின் எதிர்ம இருமடங்கு. ஏதேனும் ஒரு நிரையே நிரைவெளியை உருவாக்குவதால் ஒரே ஒரு சார்பற்ற நிரை உள்ளது.",
     "steps": [
       {
         "m": 1,
-        "en": "Find a minor with a nonzero determinant.",
-        "ta": "பூச்சியமற்ற சிற்றணிக்கோவை ஒன்றைக் காண்க.",
+        "en": "Bound the rank using the dimensions.",
+        "ta": "அணியின் வரிசையால் தரத்தின் மேல்வரம்பைக் காண்க.",
         "math": [
-          "M = \\begin{bmatrix}2\\end{bmatrix}",
-          "\\operatorname{det} M = 2",
-          "\\operatorname{rank} A \\ge  1"
+          "\\rho(A)\\le\\min(m,n)",
+          "\\min(2,2)=2",
+          "A=\\begin{bmatrix}2&-4\\\\-1&2\\end{bmatrix}"
         ]
       },
       {
         "m": 1,
-        "en": "Use the largest possible minor order to conclude the rank.",
-        "ta": "மிகப்பெரிய சாத்தியமான சிற்றணிக்கோவை வரிசையால் அணித்தரத்தை முடிவு செய்க.",
+        "en": "The only second-order minor vanishes. The first entry is nonzero.",
+        "ta": "ஒரே இரண்டாம் வரிசைச் சிற்றணிக்கோவை பூச்சியம். முதல் உறுப்பு பூச்சியமற்றது.",
         "math": [
-          "\\det A=2(2)-(-4)(-1)=0",
-          "0",
-          "\\operatorname{rank} A < 2",
-          "\\operatorname{rank} A = 1"
+          "\\det A=2(2)-(-4)(-1)=4-4=0",
+          "\\rho(A)<2,\\quad a_{11}=2\\ne0",
+          "\\rho(A)=1"
         ]
       }
     ]
@@ -29278,116 +29270,118 @@ window.SocratesGrade12 = {
       "question": "27",
       "marks": 2
     },
-    "planEn": "Inspect the first two rows. Their order-two minor gives the largest possible rank because there are only two columns.",
+    "planEn": "The rank cannot exceed the smaller dimension. Start with the largest possible minors. Descend only when every minor of that order vanishes.",
     "checkEn": "The bottom two rows also give a nonzero minor, so choosing a different pair of rows gives the same rank.",
-    "planTa": "முதல் இரு நிரைகளை நோக்குக. இரு நிரல்கள் மட்டுமே இருப்பதால் அவற்றின் இரண்டாம் வரிசைச் சிற்றணிக்கோவை மிகப்பெரிய சாத்தியமான தரத்தைத் தருகிறது.",
+    "planTa": "தரம் நிரை, நிரல் எண்ணிக்கைகளில் சிறியதை மிகாது. மிக உயர்ந்த வரிசைச் சிற்றணிக்கோவைகளிலிருந்து தொடங்குக. அந்த வரிசையில் அனைத்தும் பூச்சியமானால் மட்டுமே அடுத்த குறைந்த வரிசைக்குச் செல்க.",
     "checkTa": "கீழ் இரு நிரைகளும் பூச்சியமற்ற சிற்றணிக்கோவையைத் தருகின்றன. வேறு நிரை இணையைத் தேர்ந்தாலும் அதே தரம் கிடைக்கிறது.",
     "steps": [
       {
         "m": 1,
-        "en": "Find a minor with a nonzero determinant.",
-        "ta": "பூச்சியமற்ற சிற்றணிக்கோவை ஒன்றைக் காண்க.",
+        "en": "Bound the rank using the dimensions.",
+        "ta": "அணியின் வரிசையால் தரத்தின் மேல்வரம்பைக் காண்க.",
         "math": [
-          "M = \\begin{bmatrix}-1 & 3 \\\\ 4 & -7\\end{bmatrix}",
-          "\\operatorname{det} M = -5",
-          "\\operatorname{rank} A \\ge  2",
-          "\\det M=(-1)(-7)-3(4)=-5"
+          "\\rho(A)\\le\\min(m,n)",
+          "\\min(3,2)=2",
+          "A=\\begin{bmatrix}-1&3\\\\4&-7\\\\3&-4\\end{bmatrix}"
         ]
       },
       {
         "m": 1,
-        "en": "Use the largest possible minor order to conclude the rank.",
-        "ta": "மிகப்பெரிய சாத்தியமான சிற்றணிக்கோவை வரிசையால் அணித்தரத்தை முடிவு செய்க.",
+        "en": "Use rows one and two.",
+        "ta": "முதல் இரண்டு நிரைகளை எடுக்க.",
         "math": [
-          "\\operatorname{rank} A \\le  min(3, 2) = 2",
-          "\\operatorname{rank} A = 2"
+          "M=\\begin{bmatrix}-1&3\\\\4&-7\\end{bmatrix}",
+          "\\begin{gathered}\\det M=(-1)(-7)-3(4)\\\\=7-12=-5\\ne0\\end{gathered}",
+          "\\rho(A)=2"
         ]
       }
     ]
   },
   "g12-ch1-ex1.2-q1-iii": {
     "diagram": null,
-    "planEn": "The first three columns of the second row are triple those of the first row. Using the fourth column gives a nonzero minor.",
+    "planEn": "The rank cannot exceed the smaller dimension. Start with the largest possible minors. Descend only when every minor of that order vanishes.",
     "checkEn": "Subtract three times the first row from the second. The remaining fourth-column entry is one, so the rows are independent.",
-    "planTa": "இரண்டாம் நிரையின் முதல் மூன்று உறுப்புகள் முதல் நிரையின் உறுப்புகளின் மும்மடங்குகள். நான்காம் நிரலைப் பயன்படுத்தினால் பூச்சியமற்ற சிற்றணிக்கோவை கிடைக்கும்.",
+    "planTa": "தரம் நிரை, நிரல் எண்ணிக்கைகளில் சிறியதை மிகாது. மிக உயர்ந்த வரிசைச் சிற்றணிக்கோவைகளிலிருந்து தொடங்குக. அந்த வரிசையில் அனைத்தும் பூச்சியமானால் மட்டுமே அடுத்த குறைந்த வரிசைக்குச் செல்க.",
     "checkTa": "இரண்டாம் நிரையிலிருந்து முதல் நிரையின் மும்மடங்கைக் கழிக்கவும். நான்காம் நிரலில் ஒன்று எஞ்சுவதால் இரு நிரைகளும் சார்பற்றவை.",
     "steps": [
       {
         "m": 1,
-        "en": "Find a minor with a nonzero determinant.",
-        "ta": "பூச்சியமற்ற சிற்றணிக்கோவை ஒன்றைக் காண்க.",
+        "en": "Bound the rank using the dimensions.",
+        "ta": "அணியின் வரிசையால் தரத்தின் மேல்வரம்பைக் காண்க.",
         "math": [
-          "M = \\begin{bmatrix}1 & 0 \\\\ 3 & 1\\end{bmatrix}",
-          "\\operatorname{det} M = 1",
-          "\\operatorname{rank} A \\ge  2",
-          "\\det M=1(1)-0(3)=1"
+          "\\rho(A)\\le\\min(m,n)",
+          "\\min(2,4)=2",
+          "A=\\begin{bmatrix}1&-2&-1&0\\\\3&-6&-3&1\\end{bmatrix}"
         ]
       },
       {
         "m": 1,
-        "en": "Use the largest possible minor order to conclude the rank.",
-        "ta": "மிகப்பெரிய சாத்தியமான சிற்றணிக்கோவை வரிசையால் அணித்தரத்தை முடிவு செய்க.",
+        "en": "Use columns one and four.",
+        "ta": "முதல் மற்றும் நான்காம் நிரல்களை எடுக்க.",
         "math": [
-          "\\operatorname{rank} A \\le  min(2, 4) = 2",
-          "\\operatorname{rank} A = 2"
+          "M=\\begin{bmatrix}1&0\\\\3&1\\end{bmatrix}",
+          "\\det M=1(1)-0(3)=1\\ne0",
+          "\\rho(A)=2"
         ]
       }
     ]
   },
   "g12-ch1-ex1.2-q1-iv": {
     "diagram": null,
-    "planEn": "The whole array is square. A nonzero determinant immediately gives the maximum rank.",
+    "planEn": "The rank cannot exceed the smaller dimension. Start with the largest possible minors. Descend only when every minor of that order vanishes.",
     "checkEn": "Expanding down the first column also gives four. The matrix has three independent rows.",
-    "planTa": "முழு அணியும் சதுர அணி. பூச்சியமற்ற அணிக்கோவை நேரடியாக மிகப்பெரிய தரத்தைத் தருகிறது.",
+    "planTa": "தரம் நிரை, நிரல் எண்ணிக்கைகளில் சிறியதை மிகாது. மிக உயர்ந்த வரிசைச் சிற்றணிக்கோவைகளிலிருந்து தொடங்குக. அந்த வரிசையில் அனைத்தும் பூச்சியமானால் மட்டுமே அடுத்த குறைந்த வரிசைக்குச் செல்க.",
     "checkTa": "முதல் நிரல் வழியாக விரித்தாலும் நான்கு கிடைக்கிறது. அணிக்கு மூன்று சார்பற்ற நிரைகள் உள்ளன.",
     "steps": [
       {
         "m": 1,
-        "en": "Find a minor with a nonzero determinant.",
-        "ta": "பூச்சியமற்ற சிற்றணிக்கோவை ஒன்றைக் காண்க.",
+        "en": "Bound the rank using the dimensions.",
+        "ta": "அணியின் வரிசையால் தரத்தின் மேல்வரம்பைக் காண்க.",
         "math": [
-          "M = \\begin{bmatrix}1 & -2 & 3 \\\\ 2 & 4 & -6 \\\\ 5 & 1 & -1\\end{bmatrix}",
-          "\\operatorname{det} M = 4",
-          "\\operatorname{rank} A \\ge  3",
-          "\\det A=2+56-54=4"
+          "\\rho(A)\\le\\min(m,n)",
+          "\\min(3,3)=3",
+          "A=\\begin{bmatrix}1&-2&3\\\\2&4&-6\\\\5&1&-1\\end{bmatrix}"
         ]
       },
       {
         "m": 1,
-        "en": "Use the largest possible minor order to conclude the rank.",
-        "ta": "மிகப்பெரிய சாத்தியமான சிற்றணிக்கோவை வரிசையால் அணித்தரத்தை முடிவு செய்க.",
+        "en": "Expand the full matrix along row one.",
+        "ta": "முழு அணியின் முதல் நிரை வழியே விரிக்க.",
         "math": [
-          "\\operatorname{rank} A \\le  min(3, 3) = 3",
-          "\\operatorname{rank} A = 3"
+          "M=A",
+          "\\det M=1(2)+(-2)(-28)+3(-18)",
+          "=2+56-54=4\\ne0",
+          "\\rho(A)=3"
         ]
       }
     ]
   },
   "g12-ch1-ex1.2-q1-v": {
     "diagram": null,
-    "planEn": "Use the first, second and fourth columns. Expanding the resulting minor along its first column leaves one short product.",
+    "planEn": "The rank cannot exceed the smaller dimension. Start with the largest possible minors. Descend only when every minor of that order vanishes.",
     "checkEn": "The second row minus twice the first has a nonzero fourth-column entry. The third row adds a pivot in the first column.",
-    "planTa": "முதல், இரண்டாம் மற்றும் நான்காம் நிரல்களைப் பயன்படுத்துக. கிடைத்த சிற்றணிக்கோவையை முதல் நிரல் வழியே விரித்தால் ஒரே ஒரு சிறிய பெருக்கல் எஞ்சும்.",
+    "planTa": "தரம் நிரை, நிரல் எண்ணிக்கைகளில் சிறியதை மிகாது. மிக உயர்ந்த வரிசைச் சிற்றணிக்கோவைகளிலிருந்து தொடங்குக. அந்த வரிசையில் அனைத்தும் பூச்சியமானால் மட்டுமே அடுத்த குறைந்த வரிசைக்குச் செல்க.",
     "checkTa": "இரண்டாம் நிரையிலிருந்து முதல் நிரையின் இருமடங்கைக் கழித்தால் நான்காம் நிரலில் பூச்சியமற்ற உறுப்பு கிடைக்கிறது. மூன்றாம் நிரை முதல் நிரலில் ஒரு முன்னுறுப்பைத் தருகிறது.",
     "steps": [
       {
         "m": 1,
-        "en": "Find a minor with a nonzero determinant.",
-        "ta": "பூச்சியமற்ற சிற்றணிக்கோவை ஒன்றைக் காண்க.",
+        "en": "Bound the rank using the dimensions.",
+        "ta": "அணியின் வரிசையால் தரத்தின் மேல்வரம்பைக் காண்க.",
         "math": [
-          "M = \\begin{bmatrix}0 & 1 & 1 \\\\ 0 & 2 & 3 \\\\ 8 & 1 & 2\\end{bmatrix}",
-          "\\operatorname{det} M = 8",
-          "\\operatorname{rank} A \\ge  3",
-          "\\det M=8(3-2)=8"
+          "\\rho(A)\\le\\min(m,n)",
+          "\\min(3,4)=3",
+          "A=\\begin{bmatrix}0&1&2&1\\\\0&2&4&3\\\\8&1&0&2\\end{bmatrix}"
         ]
       },
       {
         "m": 1,
-        "en": "Use the largest possible minor order to conclude the rank.",
-        "ta": "மிகப்பெரிய சாத்தியமான சிற்றணிக்கோவை வரிசையால் அணித்தரத்தை முடிவு செய்க.",
+        "en": "Select columns one, two and four in that order. Expand down the first column.",
+        "ta": "ஒன்று, இரண்டு, நான்காம் நிரல்களை வரிசையாகத் தேர்க. முதல் நிரல் வழியே விரிக்க.",
         "math": [
-          "\\operatorname{rank} A \\le  min(3, 4) = 3",
-          "\\operatorname{rank} A = 3"
+          "M=\\begin{bmatrix}0&1&1\\\\0&2&3\\\\8&1&2\\end{bmatrix}",
+          "\\det M=8(-1)^{3+1}\\begin{vmatrix}1&1\\\\2&3\\end{vmatrix}",
+          "=8(1)(3-2)=8\\ne0",
+          "\\rho(A)=3"
         ]
       }
     ]
@@ -29401,31 +29395,31 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Use the first pivot to clear entries below it.",
-        "ta": "முதல் முன்னுறுப்பின் கீழுள்ள உறுப்புகளை நீக்குக.",
+        "en": "Clear the entries below the first pivot.",
+        "ta": "முதல் முன்னணி உறுப்பின் கீழுள்ள உறுப்புகளைப் பூச்சியமாக்குக.",
         "math": [
-          "\\begin{gathered}R_{2} \\to  R_{2} - (2)R_{1}\\\\\\begin{bmatrix}1 & 1 & 1 & 3 \\\\ 0 & -3 & 1 & -2 \\\\ 5 & -1 & 7 & 11\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{3} \\to  R_{3} - (5)R_{1}\\\\\\begin{bmatrix}1 & 1 & 1 & 3 \\\\ 0 & -3 & 1 & -2 \\\\ 0 & -6 & 2 & -4\\end{bmatrix}\\end{gathered}"
+          "A=\\begin{bmatrix}1&1&1&3\\\\2&-1&3&4\\\\5&-1&7&11\\end{bmatrix}",
+          "R_2\\leftarrow R_2-2R_1",
+          "\\begin{bmatrix}1&1&1&3\\\\0&-3&1&-2\\\\5&-1&7&11\\end{bmatrix}",
+          "R_3\\leftarrow R_3-5R_1",
+          "\\begin{bmatrix}1&1&1&3\\\\0&-3&1&-2\\\\0&-6&2&-4\\end{bmatrix}"
         ]
       },
       {
         "m": 1,
-        "en": "Use the remaining pivots to finish row reduction.",
-        "ta": "எஞ்சிய முன்னுறுப்புகளைக் கொண்டு நிரைக் குறைப்பை முடிக்கவும்.",
+        "en": "Use the second pivot to clear column two below it.",
+        "ta": "இரண்டாம் முன்னணி உறுப்பின் கீழுள்ள உறுப்பைப் பூச்சியமாக்குக.",
         "math": [
-          "\\begin{gathered}R_{2} \\to  R_{2}/(-3)\\\\\\begin{bmatrix}1 & 1 & 1 & 3 \\\\ 0 & 1 & -\\frac{1}{3} & \\frac{2}{3} \\\\ 0 & -6 & 2 & -4\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{1} \\to  R_{1} - (1)R_{2}\\\\\\begin{bmatrix}1 & 0 & \\frac{4}{3} & \\frac{7}{3} \\\\ 0 & 1 & -\\frac{1}{3} & \\frac{2}{3} \\\\ 0 & -6 & 2 & -4\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{3} \\to  R_{3} - (-6)R_{2}\\\\\\begin{bmatrix}1 & 0 & \\frac{4}{3} & \\frac{7}{3} \\\\ 0 & 1 & -\\frac{1}{3} & \\frac{2}{3} \\\\ 0 & 0 & 0 & 0\\end{bmatrix}\\end{gathered}"
+          "R_3\\leftarrow R_3-2R_2",
+          "\\begin{bmatrix}1&1&1&3\\\\0&-3&1&-2\\\\0&0&0&0\\end{bmatrix}"
         ]
       },
       {
         "m": 1,
-        "en": "Count the nonzero rows of the reduced matrix.",
-        "ta": "சுருக்கிய அணியின் பூச்சியமற்ற நிரைகளை எண்ணுக.",
+        "en": "Two nonzero rows have pivots in columns one and two.",
+        "ta": "பூச்சியமற்ற இரு நிரைகளின் முன்னணி உறுப்புகள் முதல் இரு நிரல்களில் உள்ளன.",
         "math": [
-          "\\operatorname{RREF}(A) = \\begin{bmatrix}1 & 0 & \\frac{4}{3} & \\frac{7}{3} \\\\ 0 & 1 & -\\frac{1}{3} & \\frac{2}{3} \\\\ 0 & 0 & 0 & 0\\end{bmatrix}",
-          "\\text{nonzero rows} = 2",
-          "\\operatorname{rank} A = 2"
+          "\\rho(A)=2"
         ]
       }
     ]
@@ -29476,60 +29470,60 @@ window.SocratesGrade12 = {
   "g12-ch1-ex1.2-q2-iii": {
     "diagram": null,
     "planEn": "After clearing the first two columns, the last row has a pivot in the fourth column. A leading entry may skip a column.",
-    "checkEn": "The first, second and fourth columns form a square submatrix with determinant four, confirming rank three.",
+    "checkEn": "The final pivot is «-4». Column three needs no pivot because each of the three rows already has one.",
     "planTa": "முதல் இரு நிரல்களைத் துடைத்த பின் கடைசி நிரையின் முன்னுறுப்பு நான்காம் நிரலில் அமையும். முன்னுறுப்பு ஒரு நிரலைத் தாண்டலாம்.",
-    "checkTa": "முதல், இரண்டாம் மற்றும் நான்காம் நிரல்கள் நான்கு அணிக்கோவை கொண்ட சதுரச் சிற்றணியை அமைக்கின்றன. இது தரம் மூன்று என்பதை உறுதி செய்கிறது.",
+    "checkTa": "இறுதி முன்னணி உறுப்பு «-4». மூன்று நிரைகளிலும் முன்னணி உறுப்புகள் இருப்பதால் மூன்றாம் நிரலில் முன்னணி உறுப்பு தேவையில்லை.",
     "steps": [
       {
         "m": 1,
-        "en": "Use the first pivot to clear entries below it.",
-        "ta": "முதல் முன்னுறுப்பின் கீழுள்ள உறுப்புகளை நீக்குக.",
+        "en": "Swap the first and third rows to use «-1» as pivot. Clear the entries below it.",
+        "ta": "முதல், மூன்றாம் நிரைகளை இடமாற்றி «-1» ஐ முன்னணி உறுப்பாக எடுக்க. அதன் கீழுள்ள உறுப்புகளைப் பூச்சியமாக்குக.",
         "math": [
-          "\\begin{gathered}R_{1} \\to  R_{1}/(3)\\\\\\begin{bmatrix}1 & -\\frac{8}{3} & \\frac{5}{3} & \\frac{2}{3} \\\\ 2 & -5 & 1 & 4 \\\\ -1 & 2 & 3 & -2\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{2} \\to  R_{2} - (2)R_{1}\\\\\\begin{bmatrix}1 & -\\frac{8}{3} & \\frac{5}{3} & \\frac{2}{3} \\\\ 0 & \\frac{1}{3} & -\\frac{7}{3} & \\frac{8}{3} \\\\ -1 & 2 & 3 & -2\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{3} \\to  R_{3} - (-1)R_{1}\\\\\\begin{bmatrix}1 & -\\frac{8}{3} & \\frac{5}{3} & \\frac{2}{3} \\\\ 0 & \\frac{1}{3} & -\\frac{7}{3} & \\frac{8}{3} \\\\ 0 & -\\frac{2}{3} & \\frac{14}{3} & -\\frac{4}{3}\\end{bmatrix}\\end{gathered}"
+          "A=\\begin{bmatrix}3&-8&5&2\\\\2&-5&1&4\\\\-1&2&3&-2\\end{bmatrix}",
+          "R_1\\leftrightarrow R_3",
+          "\\begin{bmatrix}-1&2&3&-2\\\\2&-5&1&4\\\\3&-8&5&2\\end{bmatrix}",
+          "R_2\\leftarrow R_2+2R_1",
+          "\\begin{bmatrix}-1&2&3&-2\\\\0&-1&7&0\\\\3&-8&5&2\\end{bmatrix}",
+          "R_3\\leftarrow R_3+3R_1",
+          "\\begin{bmatrix}-1&2&3&-2\\\\0&-1&7&0\\\\0&-2&14&-4\\end{bmatrix}"
         ]
       },
       {
         "m": 1,
-        "en": "Use the remaining pivots to finish row reduction.",
-        "ta": "எஞ்சிய முன்னுறுப்புகளைக் கொண்டு நிரைக் குறைப்பை முடிக்கவும்.",
+        "en": "Use the second pivot to clear column two below it.",
+        "ta": "இரண்டாம் முன்னணி உறுப்பின் கீழுள்ள உறுப்பைப் பூச்சியமாக்குக.",
         "math": [
-          "\\begin{gathered}R_{2} \\to  R_{2}/(\\frac{1}{3})\\\\\\begin{bmatrix}1 & -\\frac{8}{3} & \\frac{5}{3} & \\frac{2}{3} \\\\ 0 & 1 & -7 & 8 \\\\ 0 & -\\frac{2}{3} & \\frac{14}{3} & -\\frac{4}{3}\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{1} \\to  R_{1} - (-\\frac{8}{3})R_{2}\\\\\\begin{bmatrix}1 & 0 & -17 & 22 \\\\ 0 & 1 & -7 & 8 \\\\ 0 & -\\frac{2}{3} & \\frac{14}{3} & -\\frac{4}{3}\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{3} \\to  R_{3} - (-\\frac{2}{3})R_{2}\\\\\\begin{bmatrix}1 & 0 & -17 & 22 \\\\ 0 & 1 & -7 & 8 \\\\ 0 & 0 & 0 & 4\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{3} \\to  R_{3}/(4)\\\\\\begin{bmatrix}1 & 0 & -17 & 22 \\\\ 0 & 1 & -7 & 8 \\\\ 0 & 0 & 0 & 1\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{1} \\to  R_{1} - (22)R_{3}\\\\\\begin{bmatrix}1 & 0 & -17 & 0 \\\\ 0 & 1 & -7 & 8 \\\\ 0 & 0 & 0 & 1\\end{bmatrix}\\end{gathered}",
-          "\\begin{gathered}R_{2} \\to  R_{2} - (8)R_{3}\\\\\\begin{bmatrix}1 & 0 & -17 & 0 \\\\ 0 & 1 & -7 & 0 \\\\ 0 & 0 & 0 & 1\\end{bmatrix}\\end{gathered}"
+          "R_3\\leftarrow R_3-2R_2",
+          "\\begin{bmatrix}-1&2&3&-2\\\\0&-1&7&0\\\\0&0&0&-4\\end{bmatrix}"
         ]
       },
       {
         "m": 1,
-        "en": "Count the nonzero rows of the reduced matrix.",
-        "ta": "சுருக்கிய அணியின் பூச்சியமற்ற நிரைகளை எண்ணுக.",
+        "en": "Three nonzero rows have pivots in columns one, two and four.",
+        "ta": "பூச்சியமற்ற மூன்று நிரைகளின் முன்னணி உறுப்புகள் ஒன்று, இரண்டு, நான்காம் நிரல்களில் உள்ளன.",
         "math": [
-          "\\operatorname{RREF}(A) = \\begin{bmatrix}1 & 0 & -17 & 0 \\\\ 0 & 1 & -7 & 0 \\\\ 0 & 0 & 0 & 1\\end{bmatrix}",
-          "\\text{nonzero rows} = 3",
-          "\\operatorname{rank} A = 3"
+          "\\rho(A)=3"
         ]
       }
     ]
   },
   "g12-ch1-ex1.2-q3-i": {
     "diagram": null,
-    "planEn": "Attach the identity on the right. The first pivot is two and the second pivot is one half before scaling.",
+    "planEn": "Create a unit pivot by subtracting twice the first row from the second. Apply each operation to both halves.",
     "checkEn": "The determinant is one. Interchanging the diagonal entries and changing the other signs gives the same inverse.",
-    "planTa": "சமனி அணியை வலப்புறம் இணைக்கவும். முதல் முன்னுறுப்பு இரண்டு. அளவுமாற்றத்திற்கு முன் இரண்டாம் முன்னுறுப்பு ஓர் அரை.",
+    "planTa": "இரண்டாம் நிரையிலிருந்து முதல் நிரையின் இரு மடங்கைக் கழித்து முன்னணி ஒன்றை உருவாக்குக. ஒவ்வொரு செயலையும் இரு பகுதிகளிலும் செய்க.",
     "checkTa": "அணிக்கோவை ஒன்று. மூலைவிட்ட உறுப்புகளை இடமாற்றி, மற்ற இரு உறுப்புகளின் குறிகளை மாற்றினாலும் அதே நேர்மாறு கிடைக்கிறது.",
     "steps": [
       {
         "m": 1,
-        "en": "Attach the identity and clear below the first pivot.",
-        "ta": "சமனி அணியை இணைத்து முதல் முன்னுறுப்பின் கீழுள்ள உறுப்புகளை நீக்குக.",
+        "en": "Attach the identity and move the new unit pivot to the top.",
+        "ta": "அலகணியை இணைத்துப் புதிய முன்னணி ஒன்றை மேலே கொண்டுவருக.",
         "math": [
-          "[A | I] = \\left[\\begin{array}{cc|cc}2 & -1 & 1 & 0 \\\\ 5 & -2 & 0 & 1\\end{array}\\right]",
-          "\\begin{gathered}R_{1} \\to  R_{1}/(2)\\\\\\left[\\begin{array}{rr|rr}1 & -\\frac{1}{2} & \\frac{1}{2} & 0 \\\\ 5 & -2 & 0 & 1\\end{array}\\right]\\end{gathered}",
-          "\\begin{gathered}R_{2} \\to  R_{2} - (5)R_{1}\\\\\\left[\\begin{array}{rr|rr}1 & -\\frac{1}{2} & \\frac{1}{2} & 0 \\\\ 0 & \\frac{1}{2} & -\\frac{5}{2} & 1\\end{array}\\right]\\end{gathered}"
+          "\\left[\\begin{array}{rr|rr}2&-1&1&0\\\\5&-2&0&1\\end{array}\\right]",
+          "R_2\\leftarrow R_2-2R_1",
+          "\\left[\\begin{array}{rr|rr}2&-1&1&0\\\\1&0&-2&1\\end{array}\\right]",
+          "R_1\\leftrightarrow R_2",
+          "\\left[\\begin{array}{rr|rr}1&0&-2&1\\\\2&-1&1&0\\end{array}\\right]"
         ]
       },
       {
@@ -29537,8 +29531,10 @@ window.SocratesGrade12 = {
         "en": "Reduce the left block to the identity.",
         "ta": "இடப்புறத் தொகுதியைச் சமனி அணியாகச் சுருக்குக.",
         "math": [
-          "\\begin{gathered}R_{2} \\to  R_{2}/(\\frac{1}{2})\\\\\\left[\\begin{array}{rr|rr}1 & -\\frac{1}{2} & \\frac{1}{2} & 0 \\\\ 0 & 1 & -5 & 2\\end{array}\\right]\\end{gathered}",
-          "\\begin{gathered}R_{1} \\to  R_{1} - (-\\frac{1}{2})R_{2}\\\\\\left[\\begin{array}{rr|rr}1 & 0 & -2 & 1 \\\\ 0 & 1 & -5 & 2\\end{array}\\right]\\end{gathered}"
+          "R_2\\leftarrow R_2-2R_1",
+          "\\left[\\begin{array}{rr|rr}1&0&-2&1\\\\0&-1&5&-2\\end{array}\\right]",
+          "R_2\\leftarrow -R_2",
+          "\\left[\\begin{array}{rr|rr}1&0&-2&1\\\\0&1&-5&2\\end{array}\\right]"
         ]
       },
       {
@@ -29645,21 +29641,20 @@ window.SocratesGrade12 = {
         "en": "Write the coefficient matrix and constant column.",
         "ta": "கெழு அணியையும் மாறிலி நிரலையும் எழுதுக.",
         "math": [
-          "AX = B",
-          "A = \\begin{bmatrix}2 & 5 \\\\ 1 & 2\\end{bmatrix}",
-          "B = \\begin{bmatrix}-2 \\\\ -3\\end{bmatrix}"
+          "A=\\begin{bmatrix}2&5\\\\1&2\\end{bmatrix}",
+          "X=\\begin{bmatrix}x\\\\y\\end{bmatrix}",
+          "B=\\begin{bmatrix}-2\\\\-3\\end{bmatrix}",
+          "AX=B"
         ]
       },
       {
         "m": 1,
-        "en": "Compute the determinant and form the inverse from the adjoint.",
-        "ta": "அணிக்கோவையைக் கணக்கிட்டுச் சேர்ப்பு அணியிலிருந்து நேர்மாறு அணியை அமைக்கவும்.",
+        "en": "Form the adjoint by the order-two rule and keep the determinant factor outside.",
+        "ta": "இரண்டாம் வரிசை விதியால் சேர்ப்பு அணியைக் கண்டு அணிக்கோவையின் தலைகீழியை வெளியே வைக்க.",
         "math": [
           "\\det A=2\\cdot2-5\\cdot1=-1",
-          "\\lvert A\\rvert  = -1",
-          "X = A^{-1}B",
-          "\\operatorname{adj} A = \\begin{bmatrix}2 & -5 \\\\ -1 & 2\\end{bmatrix}",
-          "A^{-1} = \\begin{bmatrix}-2 & 5 \\\\ 1 & -2\\end{bmatrix}"
+          "\\operatorname{adj} A=\\begin{bmatrix}2&-5\\\\-1&2\\end{bmatrix}",
+          "A^{-1}=-\\begin{bmatrix}2&-5\\\\-1&2\\end{bmatrix}"
         ]
       },
       {
@@ -29667,9 +29662,8 @@ window.SocratesGrade12 = {
         "en": "Multiply by the constant column and read off the unknowns.",
         "ta": "மாறிலி நிரலால் பெருக்கி மாறிகளின் மதிப்புகளைப் படிக்கவும்.",
         "math": [
-          "(-2) \\times  (-2) + (5) \\times  (-3) = -11",
-          "(1) \\times  (-2) + (-2) \\times  (-3) = 4",
-          "x = -11, y = 4"
+          "X=A^{-1}B=-\\begin{bmatrix}2&-5\\\\-1&2\\end{bmatrix}\\begin{bmatrix}-2\\\\-3\\end{bmatrix}",
+          "X=-\\begin{bmatrix}11\\\\-4\\end{bmatrix}=\\begin{bmatrix}-11\\\\4\\end{bmatrix}"
         ]
       }
     ]
@@ -29691,21 +29685,20 @@ window.SocratesGrade12 = {
         "en": "Write the coefficient matrix and constant column.",
         "ta": "கெழு அணியையும் மாறிலி நிரலையும் எழுதுக.",
         "math": [
-          "AX = B",
-          "A = \\begin{bmatrix}2 & -1 \\\\ 3 & 2\\end{bmatrix}",
-          "B = \\begin{bmatrix}8 \\\\ -2\\end{bmatrix}"
+          "A=\\begin{bmatrix}2&-1\\\\3&2\\end{bmatrix}",
+          "X=\\begin{bmatrix}x\\\\y\\end{bmatrix}",
+          "B=\\begin{bmatrix}8\\\\-2\\end{bmatrix}",
+          "AX=B"
         ]
       },
       {
         "m": 1,
-        "en": "Compute the determinant and form the inverse from the adjoint.",
-        "ta": "அணிக்கோவையைக் கணக்கிட்டுச் சேர்ப்பு அணியிலிருந்து நேர்மாறு அணியை அமைக்கவும்.",
+        "en": "Form the adjoint by the order-two rule and keep the determinant factor outside.",
+        "ta": "இரண்டாம் வரிசை விதியால் சேர்ப்பு அணியைக் கண்டு அணிக்கோவையின் தலைகீழியை வெளியே வைக்க.",
         "math": [
           "\\det A=2\\cdot2-(-1)\\cdot3=7",
-          "\\lvert A\\rvert  = 7",
-          "X = A^{-1}B",
-          "\\operatorname{adj} A = \\begin{bmatrix}2 & 1 \\\\ -3 & 2\\end{bmatrix}",
-          "A^{-1} = \\begin{bmatrix}\\frac{2}{7} & \\frac{1}{7} \\\\ -\\frac{3}{7} & \\frac{2}{7}\\end{bmatrix}"
+          "\\operatorname{adj} A=\\begin{bmatrix}2&1\\\\-3&2\\end{bmatrix}",
+          "A^{-1}=\\dfrac1{7}\\begin{bmatrix}2&1\\\\-3&2\\end{bmatrix}"
         ]
       },
       {
@@ -29713,9 +29706,8 @@ window.SocratesGrade12 = {
         "en": "Multiply by the constant column and read off the unknowns.",
         "ta": "மாறிலி நிரலால் பெருக்கி மாறிகளின் மதிப்புகளைப் படிக்கவும்.",
         "math": [
-          "(\\frac{2}{7}) \\times  (8) + (\\frac{1}{7}) \\times  (-2) = 2",
-          "(-\\frac{3}{7}) \\times  (8) + (\\frac{2}{7}) \\times  (-2) = -4",
-          "x = 2, y = -4"
+          "X=A^{-1}B=\\dfrac1{7}\\begin{bmatrix}2&1\\\\-3&2\\end{bmatrix}\\begin{bmatrix}8\\\\-2\\end{bmatrix}",
+          "X=\\dfrac1{7}\\begin{bmatrix}14\\\\-28\\end{bmatrix}=\\begin{bmatrix}2\\\\-4\\end{bmatrix}"
         ]
       }
     ]
@@ -29737,9 +29729,10 @@ window.SocratesGrade12 = {
         "en": "Write the coefficient matrix and constant column.",
         "ta": "கெழு அணியையும் மாறிலி நிரலையும் எழுதுக.",
         "math": [
-          "AX = B",
-          "A = \\begin{bmatrix}2 & 3 & -1 \\\\ 1 & 1 & 1 \\\\ 3 & -1 & -1\\end{bmatrix}",
-          "B = \\begin{bmatrix}9 \\\\ 9 \\\\ -1\\end{bmatrix}"
+          "A=\\begin{bmatrix}2&3&-1\\\\1&1&1\\\\3&-1&-1\\end{bmatrix}",
+          "X=\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix}",
+          "B=\\begin{bmatrix}9\\\\9\\\\-1\\end{bmatrix}",
+          "AX=B"
         ]
       },
       {
@@ -29748,20 +29741,16 @@ window.SocratesGrade12 = {
         "ta": "கெழு அணிக்கு நேர்மாறு இருப்பதை உறுதி செய்க.",
         "math": [
           "\\det A=2(0)+3(4)+(-1)(-4)=16",
-          "\\lvert A\\rvert  = 16",
-          "X = A^{-1}B"
+          "\\det A\\ne0"
         ]
       },
       {
         "m": 2,
-        "en": "Compute signed minors, transpose and divide by the determinant.",
-        "ta": "இணைக்காரணிகளைக் கணக்கிட்டு நிரை நிரல் மாற்றி, அணிக்கோவையால் வகுக்கவும்.",
+        "en": "Use the transpose of the cofactor matrix and keep the scalar outside.",
+        "ta": "இணைக்காரணி அணியின் நிரல்நிரை மாற்றைப் பயன்படுத்தி எண்ணளவுக் காரணியை வெளியே வைக்க.",
         "math": [
-          "C_{11} = (-1)^{1+1} \\times  (0) = 0",
-          "C_{12} = (-1)^{1+2} \\times  (-4) = 4",
-          "C_{13} = (-1)^{1+3} \\times  (-4) = -4",
-          "\\operatorname{adj} A = \\begin{bmatrix}0 & 4 & 4 \\\\ 4 & 1 & -3 \\\\ -4 & 11 & -1\\end{bmatrix}",
-          "A^{-1} = \\begin{bmatrix}0 & \\frac{1}{4} & \\frac{1}{4} \\\\ \\frac{1}{4} & \\frac{1}{16} & -\\frac{3}{16} \\\\ -\\frac{1}{4} & \\frac{11}{16} & -\\frac{1}{16}\\end{bmatrix}"
+          "\\operatorname{adj} A=\\begin{bmatrix}0&4&4\\\\4&1&-3\\\\-4&11&-1\\end{bmatrix}",
+          "A^{-1}=\\dfrac1{16}\\begin{bmatrix}0&4&4\\\\4&1&-3\\\\-4&11&-1\\end{bmatrix}"
         ]
       },
       {
@@ -29769,10 +29758,8 @@ window.SocratesGrade12 = {
         "en": "Multiply by the constant column and read off the unknowns.",
         "ta": "மாறிலி நிரலால் பெருக்கி மாறிகளின் மதிப்புகளைப் படிக்கவும்.",
         "math": [
-          "\\begin{gathered}(0) \\times  (9) + (\\frac{1}{4}) \\times  (9)\\\\ {}+(\\frac{1}{4}) \\times  (-1) = 2\\end{gathered}",
-          "\\begin{gathered}(\\frac{1}{4}) \\times  (9) + (\\frac{1}{16}) \\times  (9)\\\\ {}+(-\\frac{3}{16}) \\times  (-1) = 3\\end{gathered}",
-          "\\begin{gathered}(-\\frac{1}{4}) \\times  (9) + (\\frac{11}{16}) \\times  (9)\\\\ {}+(-\\frac{1}{16}) \\times  (-1) = 4\\end{gathered}",
-          "x = 2, y = 3, z = 4"
+          "X=A^{-1}B=\\dfrac1{16}\\begin{bmatrix}0&4&4\\\\4&1&-3\\\\-4&11&-1\\end{bmatrix}\\begin{bmatrix}9\\\\9\\\\-1\\end{bmatrix}",
+          "X=\\dfrac1{16}\\begin{bmatrix}32\\\\48\\\\64\\end{bmatrix}=\\begin{bmatrix}2\\\\3\\\\4\\end{bmatrix}"
         ]
       }
     ]
@@ -29789,9 +29776,10 @@ window.SocratesGrade12 = {
         "en": "Write the coefficient matrix and constant column.",
         "ta": "கெழு அணியையும் மாறிலி நிரலையும் எழுதுக.",
         "math": [
-          "AX = B",
-          "A = \\begin{bmatrix}1 & 1 & 1 \\\\ 6 & -4 & 5 \\\\ 5 & 2 & 2\\end{bmatrix}",
-          "B = \\begin{bmatrix}2 \\\\ 31 \\\\ 13\\end{bmatrix}"
+          "A=\\begin{bmatrix}1&1&1\\\\6&-4&5\\\\5&2&2\\end{bmatrix}",
+          "X=\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix}",
+          "B=\\begin{bmatrix}2\\\\31\\\\13\\end{bmatrix}",
+          "AX=B"
         ]
       },
       {
@@ -29800,20 +29788,16 @@ window.SocratesGrade12 = {
         "ta": "கெழு அணிக்கு நேர்மாறு இருப்பதை உறுதி செய்க.",
         "math": [
           "\\det A=-18+13+32=27",
-          "\\lvert A\\rvert  = 27",
-          "X = A^{-1}B"
+          "\\det A\\ne0"
         ]
       },
       {
         "m": 2,
-        "en": "Compute signed minors, transpose and divide by the determinant.",
-        "ta": "இணைக்காரணிகளைக் கணக்கிட்டு நிரை நிரல் மாற்றி, அணிக்கோவையால் வகுக்கவும்.",
+        "en": "Use the transpose of the cofactor matrix and keep the scalar outside.",
+        "ta": "இணைக்காரணி அணியின் நிரல்நிரை மாற்றைப் பயன்படுத்தி எண்ணளவுக் காரணியை வெளியே வைக்க.",
         "math": [
-          "C_{11} = (-1)^{1+1} \\times  (-18) = -18",
-          "C_{12} = (-1)^{1+2} \\times  (-13) = 13",
-          "C_{13} = (-1)^{1+3} \\times  (32) = 32",
-          "\\operatorname{adj} A = \\begin{bmatrix}-18 & 0 & 9 \\\\ 13 & -3 & 1 \\\\ 32 & 3 & -10\\end{bmatrix}",
-          "A^{-1} = \\begin{bmatrix}-\\frac{2}{3} & 0 & \\frac{1}{3} \\\\ \\frac{13}{27} & -\\frac{1}{9} & \\frac{1}{27} \\\\ \\frac{32}{27} & \\frac{1}{9} & -\\frac{10}{27}\\end{bmatrix}"
+          "\\operatorname{adj} A=\\begin{bmatrix}-18&0&9\\\\13&-3&1\\\\32&3&-10\\end{bmatrix}",
+          "A^{-1}=\\dfrac1{27}\\begin{bmatrix}-18&0&9\\\\13&-3&1\\\\32&3&-10\\end{bmatrix}"
         ]
       },
       {
@@ -29821,10 +29805,8 @@ window.SocratesGrade12 = {
         "en": "Multiply by the constant column and read off the unknowns.",
         "ta": "மாறிலி நிரலால் பெருக்கி மாறிகளின் மதிப்புகளைப் படிக்கவும்.",
         "math": [
-          "\\begin{gathered}(-\\frac{2}{3}) \\times  (2) + (0) \\times  (31)\\\\ {}+(\\frac{1}{3}) \\times  (13) = 3\\end{gathered}",
-          "\\begin{gathered}(\\frac{13}{27}) \\times  (2) + (-\\frac{1}{9}) \\times  (31)\\\\ {}+(\\frac{1}{27}) \\times  (13) = -2\\end{gathered}",
-          "\\begin{gathered}(\\frac{32}{27}) \\times  (2) + (\\frac{1}{9}) \\times  (31)\\\\ {}+(-\\frac{10}{27}) \\times  (13) = 1\\end{gathered}",
-          "x = 3, y = -2, z = 1"
+          "\\begin{gathered}X=A^{-1}B\\\\=\\dfrac1{27}\\begin{bmatrix}-18&0&9\\\\13&-3&1\\\\32&3&-10\\end{bmatrix}\\begin{bmatrix}2\\\\31\\\\13\\end{bmatrix}\\end{gathered}",
+          "X=\\dfrac1{27}\\begin{bmatrix}81\\\\-54\\\\27\\end{bmatrix}=\\begin{bmatrix}3\\\\-2\\\\1\\end{bmatrix}"
         ]
       }
     ]
@@ -29861,8 +29843,9 @@ window.SocratesGrade12 = {
         "en": "Use the products to read the inverse of the coefficient matrix.",
         "ta": "பெருக்கல் அணிகளைப் பயன்படுத்திக் கெழு அணியின் நேர்மாறு அணியைக் காண்க.",
         "math": [
-          "B^{-1}=\\dfrac{A}{4}",
-          "X=B^{-1}\\begin{bmatrix}1\\\\7\\\\2\\end{bmatrix}"
+          "AB=BA=4I_3",
+          "B^{-1}=\\dfrac14 A=\\dfrac14\\begin{bmatrix}-5&1&3\\\\7&1&-5\\\\1&-1&1\\end{bmatrix}",
+          "BX=C,\\quad C=\\begin{bmatrix}1\\\\7\\\\2\\end{bmatrix}"
         ]
       },
       {
@@ -29870,9 +29853,8 @@ window.SocratesGrade12 = {
         "en": "Multiply by the constants and state the solution.",
         "ta": "மாறிலி நிரலால் பெருக்கித் தீர்வை எழுதுக.",
         "math": [
-          "x = (-5+7+6)/4 = 2",
-          "y = (7+7-10)/4 = 1",
-          "z = (1-7+2)/4 = -1",
+          "X=B^{-1}C=\\dfrac14\\begin{bmatrix}-5&1&3\\\\7&1&-5\\\\1&-1&1\\end{bmatrix}\\begin{bmatrix}1\\\\7\\\\2\\end{bmatrix}",
+          "=\\dfrac14\\begin{bmatrix}8\\\\4\\\\-4\\end{bmatrix}=\\begin{bmatrix}2\\\\1\\\\-1\\end{bmatrix}",
           "(x,y,z)=(2,1,-1)"
         ]
       }
@@ -29887,11 +29869,11 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Model each recorded salary using the initial salary and yearly increment.",
-        "ta": "தொடக்க ஊதியம் மற்றும் ஆண்டு உயர்வைக் கொண்டு கொடுத்த மாத ஊதியங்களைச் சமன்பாடுகளாக எழுதுக.",
+        "en": "Let x be the starting monthly salary and y the annual increase in monthly pay, both in rupees.",
+        "ta": "தொடக்க மாத ஊதியம் x ரூபாய், ஒவ்வோர் ஆண்டும் மாத ஊதிய உயர்வு y ரூபாய் என்க.",
         "math": [
-          "s + 3d = 19800",
-          "s + 9d = 23400"
+          "x+3y=19800",
+          "x+9y=23400"
         ]
       },
       {
@@ -29899,20 +29881,20 @@ window.SocratesGrade12 = {
         "en": "Set up the coefficient matrix and check its determinant.",
         "ta": "கெழு அணியை அமைத்து அதன் அணிக்கோவையைச் சரிபார்க்கவும்.",
         "math": [
-          "AX = B",
-          "A = \\begin{bmatrix}1 & 3 \\\\ 1 & 9\\end{bmatrix}",
-          "B = \\begin{bmatrix}19800 \\\\ 23400\\end{bmatrix}",
-          "\\lvert A\\rvert  = 6",
-          "X = A^{-1}B"
+          "A=\\begin{bmatrix}1&3\\\\1&9\\end{bmatrix}",
+          "X=\\begin{bmatrix}x\\\\y\\end{bmatrix}",
+          "B=\\begin{bmatrix}19800\\\\23400\\end{bmatrix}",
+          "AX=B",
+          "\\det A=6\\ne0"
         ]
       },
       {
         "m": 1,
-        "en": "Find the inverse using the adjoint.",
-        "ta": "சேர்ப்பு அணியைப் பயன்படுத்தி நேர்மாறு காண்க.",
+        "en": "Form the adjoint by the order-two rule and keep the determinant factor outside.",
+        "ta": "இரண்டாம் வரிசை விதியால் சேர்ப்பு அணியைக் கண்டு அணிக்கோவையின் தலைகீழியை வெளியே வைக்க.",
         "math": [
-          "\\operatorname{adj} A = \\begin{bmatrix}9 & -3 \\\\ -1 & 1\\end{bmatrix}",
-          "A^{-1} = \\begin{bmatrix}\\frac{3}{2} & -\\frac{1}{2} \\\\ -\\frac{1}{6} & \\frac{1}{6}\\end{bmatrix}"
+          "\\operatorname{adj} A=\\begin{bmatrix}9&-3\\\\-1&1\\end{bmatrix}",
+          "A^{-1}=\\dfrac1{6}\\begin{bmatrix}9&-3\\\\-1&1\\end{bmatrix}"
         ]
       },
       {
@@ -29920,9 +29902,9 @@ window.SocratesGrade12 = {
         "en": "Multiply and interpret the two amounts in rupees.",
         "ta": "பெருக்கிக் கிடைத்த இரு அளவுகளையும் ரூபாயில் விளக்குக.",
         "math": [
-          "\\begin{gathered}(\\frac{3}{2}) \\times  (19800)\\\\ {}+(-\\frac{1}{2}) \\times  (23400) = 18000\\end{gathered}",
-          "\\begin{gathered}(-\\frac{1}{6}) \\times  (19800)\\\\ {}+(\\frac{1}{6}) \\times  (23400) = 600\\end{gathered}",
-          "s=18{,}000,\\qquad d=600"
+          "X=A^{-1}B=\\dfrac1{6}\\begin{bmatrix}9&-3\\\\-1&1\\end{bmatrix}\\begin{bmatrix}19800\\\\23400\\end{bmatrix}",
+          "X=\\dfrac1{6}\\begin{bmatrix}108000\\\\3600\\end{bmatrix}=\\begin{bmatrix}18000\\\\600\\end{bmatrix}",
+          "x=18000,\\quad y=600"
         ]
       }
     ]
@@ -29936,11 +29918,11 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Express the two team work rates as fractions of one job per day.",
-        "ta": "இரு குழுக்களின் ஒரு நாள் வேலை வீதங்களை முழு வேலையின் பின்னங்களாக எழுதுக.",
+        "en": "Let x and y be the fractions of a job done per day by one man and one woman respectively.",
+        "ta": "ஒரு நாளில் ஓர் ஆண், ஒரு பெண் தனித்தனியே செய்யும் வேலையின் பகுதிகள் முறையே x, y என்க.",
         "math": [
-          "4m + 4w = \\frac{1}{3}",
-          "2m + 5w = \\frac{1}{4}"
+          "4x+4y=\\frac13",
+          "2x+5y=\\frac14"
         ]
       },
       {
@@ -29948,20 +29930,20 @@ window.SocratesGrade12 = {
         "en": "Build the system and verify it has an invertible coefficient matrix.",
         "ta": "சமன்பாட்டுத் தொகுப்பை அமைத்துக் கெழு அணிக்கு நேர்மாறு இருப்பதை உறுதி செய்க.",
         "math": [
-          "AX = B",
-          "A = \\begin{bmatrix}4 & 4 \\\\ 2 & 5\\end{bmatrix}",
-          "B = \\begin{bmatrix}\\frac{1}{3} \\\\ \\frac{1}{4}\\end{bmatrix}",
-          "\\lvert A\\rvert  = 12",
-          "X = A^{-1}B"
+          "A=\\begin{bmatrix}4&4\\\\2&5\\end{bmatrix}",
+          "X=\\begin{bmatrix}x\\\\y\\end{bmatrix}",
+          "B=\\begin{bmatrix}\\frac{1}{3}\\\\\\frac{1}{4}\\end{bmatrix}",
+          "AX=B",
+          "\\det A=12\\ne0"
         ]
       },
       {
         "m": 1,
-        "en": "Calculate the inverse matrix.",
-        "ta": "நேர்மாறு அணியைக் கணக்கிடுக.",
+        "en": "Form the adjoint by the order-two rule and keep the determinant factor outside.",
+        "ta": "இரண்டாம் வரிசை விதியால் சேர்ப்பு அணியைக் கண்டு அணிக்கோவையின் தலைகீழியை வெளியே வைக்க.",
         "math": [
-          "\\operatorname{adj} A = \\begin{bmatrix}5 & -4 \\\\ -2 & 4\\end{bmatrix}",
-          "A^{-1} = \\begin{bmatrix}\\frac{5}{12} & -\\frac{1}{3} \\\\ -\\frac{1}{6} & \\frac{1}{3}\\end{bmatrix}"
+          "\\operatorname{adj} A=\\begin{bmatrix}5&-4\\\\-2&4\\end{bmatrix}",
+          "A^{-1}=\\dfrac1{12}\\begin{bmatrix}5&-4\\\\-2&4\\end{bmatrix}"
         ]
       },
       {
@@ -29969,12 +29951,9 @@ window.SocratesGrade12 = {
         "en": "Solve for the individual rates and take reciprocals to find the durations.",
         "ta": "தனிநபர் வேலை வீதங்களைக் கண்டு தலைகீழிகளை எடுத்து நாட்களைக் கணக்கிடுக.",
         "math": [
-          "(\\frac{5}{12}) \\times  (\\frac{1}{3}) + (-\\frac{1}{3}) \\times  (\\frac{1}{4}) = \\frac{1}{18}",
-          "(-\\frac{1}{6}) \\times  (\\frac{1}{3}) + (\\frac{1}{3}) \\times  (\\frac{1}{4}) = \\frac{1}{36}",
-          "m = \\frac{1}{18}",
-          "w = \\frac{1}{36}",
-          "\\text{one man: }\\frac{1}{m}=18\\text{ days}",
-          "\\text{one woman: }\\frac{1}{w}=36\\text{ days}"
+          "X=A^{-1}B=\\dfrac1{12}\\begin{bmatrix}5&-4\\\\-2&4\\end{bmatrix}\\begin{bmatrix}\\frac{1}{3}\\\\\\frac{1}{4}\\end{bmatrix}",
+          "X=\\dfrac1{12}\\begin{bmatrix}\\frac{2}{3}\\\\\\frac{1}{3}\\end{bmatrix}=\\begin{bmatrix}\\frac{1}{18}\\\\\\frac{1}{36}\\end{bmatrix}",
+          "1/x=18,\\quad 1/y=36"
         ]
       }
     ]
@@ -29988,8 +29967,8 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Write one net earnings equation per person.",
-        "ta": "ஒவ்வொருவருக்கும் ஒரு நிகர வருமானச் சமன்பாட்டை எழுதுக.",
+        "en": "Let x, y and z denote the unit prices of A, B and C in rupees. Subtract cost from sales.",
+        "ta": "A, B, C ஆகியவற்றின் அலகு விலைகள் முறையே x, y, z ரூபாய் என்க. விற்பனையிலிருந்து செலவைக் கழிக்க.",
         "math": [
           "P: 2x - 4y + 5z = 15000",
           "Q: 3x + y - 2z = 1000",
@@ -30001,23 +29980,20 @@ window.SocratesGrade12 = {
         "en": "Set up the coefficient matrix and check that it is invertible.",
         "ta": "கெழு அணியை அமைத்து அதற்கு நேர்மாறு இருப்பதை உறுதி செய்க.",
         "math": [
-          "AX = B",
-          "A = \\begin{bmatrix}2 & -4 & 5 \\\\ 3 & 1 & -2 \\\\ -1 & 3 & 1\\end{bmatrix}",
-          "B = \\begin{bmatrix}15000 \\\\ 1000 \\\\ 4000\\end{bmatrix}",
-          "\\lvert A\\rvert  = 68",
-          "X = A^{-1}B"
+          "A=\\begin{bmatrix}2&-4&5\\\\3&1&-2\\\\-1&3&1\\end{bmatrix}",
+          "X=\\begin{bmatrix}x\\\\y\\\\z\\end{bmatrix}",
+          "B=\\begin{bmatrix}15000\\\\1000\\\\4000\\end{bmatrix}",
+          "AX=B",
+          "\\det A=68\\ne0"
         ]
       },
       {
         "m": 1,
-        "en": "Calculate the signed cofactors and use the adjoint to obtain the inverse.",
-        "ta": "இணைக்காரணிகளைக் கணக்கிட்டுச் சேர்ப்பு அணி வழியாக நேர்மாறு அணியைப் பெறுக.",
+        "en": "Use the transpose of the cofactor matrix and keep the scalar outside.",
+        "ta": "இணைக்காரணி அணியின் நிரல்நிரை மாற்றைப் பயன்படுத்தி எண்ணளவுக் காரணியை வெளியே வைக்க.",
         "math": [
-          "C_{11} = (-1)^{1+1} \\times  (7) = 7",
-          "C_{12} = (-1)^{1+2} \\times  (1) = -1",
-          "C_{13} = (-1)^{1+3} \\times  (10) = 10",
-          "\\operatorname{adj} A = \\begin{bmatrix}7 & 19 & 3 \\\\ -1 & 7 & 19 \\\\ 10 & -2 & 14\\end{bmatrix}",
-          "A^{-1} = \\begin{bmatrix}\\frac{7}{68} & \\frac{19}{68} & \\frac{3}{68} \\\\ -\\frac{1}{68} & \\frac{7}{68} & \\frac{19}{68} \\\\ \\frac{5}{34} & -\\frac{1}{34} & \\frac{7}{34}\\end{bmatrix}"
+          "\\operatorname{adj} A=\\begin{bmatrix}7&19&3\\\\-1&7&19\\\\10&-2&14\\end{bmatrix}",
+          "A^{-1}=\\dfrac1{68}\\begin{bmatrix}7&19&3\\\\-1&7&19\\\\10&-2&14\\end{bmatrix}"
         ]
       },
       {
@@ -30025,10 +30001,9 @@ window.SocratesGrade12 = {
         "en": "Multiply by the earnings column to obtain the three unit prices.",
         "ta": "வருமான நிரலால் பெருக்கி மூன்று ஓரலகு விலைகளையும் பெறுக.",
         "math": [
-          "\\begin{gathered}(\\frac{7}{68}) \\times  (15000) + (\\frac{19}{68}) \\times  (1000)\\\\ {}+(\\frac{3}{68}) \\times  (4000) = 2000\\end{gathered}",
-          "\\begin{gathered}(-\\frac{1}{68}) \\times  (15000) + (\\frac{7}{68}) \\times  (1000)\\\\ {}+(\\frac{19}{68}) \\times  (4000) = 1000\\end{gathered}",
-          "\\begin{gathered}(\\frac{5}{34}) \\times  (15000) + (-\\frac{1}{34}) \\times  (1000)\\\\ {}+(\\frac{7}{34}) \\times  (4000) = 3000\\end{gathered}",
-          "(x,y,z)=(2{,}000,1{,}000,3{,}000)"
+          "\\begin{gathered}X=A^{-1}B\\\\=\\dfrac1{68}\\begin{bmatrix}7&19&3\\\\-1&7&19\\\\10&-2&14\\end{bmatrix}\\begin{bmatrix}15000\\\\1000\\\\4000\\end{bmatrix}\\end{gathered}",
+          "X=\\dfrac1{68}\\begin{bmatrix}136000\\\\68000\\\\204000\\end{bmatrix}=\\begin{bmatrix}2000\\\\1000\\\\3000\\end{bmatrix}",
+          "(x,y,z)=(2000,1000,3000)"
         ]
       }
     ]
@@ -32644,8 +32619,8 @@ window.SocratesGrade12 = {
         "en": "Introduce the reciprocal variable and evaluate the coefficient determinant.",
         "ta": "தலைகீழி மாறியை அறிமுகப்படுத்திக் கெழு அணிக்கோவையைக் கணக்கிடுக.",
         "math": [
-          "x\\ne0,\\quad u_{x}=\\frac1{x}",
-          "3u_x+2y=12,\\quad2u_x+3y=13",
+          "x\\ne0,\\quad \\frac1x=X",
+          "3X+2y=12,\\quad 2X+3y=13",
           "\\Delta=\\begin{vmatrix}3 & 2 \\\\ 2 & 3\\end{vmatrix}",
           "\\Delta=(9)+(-4)=5"
         ]
@@ -32655,8 +32630,8 @@ window.SocratesGrade12 = {
         "en": "Replace the reciprocal-variable column and the other column in turn.",
         "ta": "தலைகீழி மாறிக்கான நிரலையும் மற்ற நிரலையும் ஒவ்வொன்றாக மாற்றுக.",
         "math": [
-          "\\Delta_{x}=\\begin{vmatrix}12 & 2 \\\\ 13 & 3\\end{vmatrix}",
-          "\\Delta_{x}=(36)+(-26)=10",
+          "\\Delta_{X}=\\begin{vmatrix}12 & 2 \\\\ 13 & 3\\end{vmatrix}",
+          "\\Delta_{X}=(36)+(-26)=10",
           "\\Delta_{y}=\\begin{vmatrix}3 & 12 \\\\ 2 & 13\\end{vmatrix}",
           "\\Delta_{y}=(39)+(-24)=15"
         ]
@@ -32666,9 +32641,9 @@ window.SocratesGrade12 = {
         "en": "Divide and reverse the reciprocal substitution.",
         "ta": "வகுத்த பின் தலைகீழிப் பிரதியீட்டை மீண்டும் மூல மாறிக்குத் திருப்புக.",
         "math": [
-          "u_{x}=\\frac{\\Delta_{x}}{\\Delta}=\\frac{10}{5}=2",
-          "x=\\frac1{2}=\\frac{1}{2}",
-          "y=\\frac{\\Delta_{y}}{\\Delta}=\\frac{15}{5}=3"
+          "X=\\frac{\\Delta_{X}}{\\Delta}=\\frac{10}{5}=2",
+          "y=\\frac{\\Delta_{y}}{\\Delta}=\\frac{15}{5}=3",
+          "X\\ne0,\\quad x=\\frac1X=\\frac12"
         ]
       }
     ]
@@ -32745,8 +32720,11 @@ window.SocratesGrade12 = {
         "en": "Introduce three reciprocals and compute the coefficient determinant.",
         "ta": "மூன்று தலைகீழி மாறிகளை அமைத்துக் கெழு அணிக்கோவையைக் கணக்கிடுக.",
         "math": [
-          "\\begin{gathered}x\\ne0,\\quad u_{x}=\\frac1{x}\\\\  y\\ne0,\\quad u_{y}=\\frac1{y}\\\\  z\\ne0,\\quad u_{z}=\\frac1{z}\\end{gathered}",
-          "\\begin{gathered}3u_x-4u_y-2u_z=1,\\\\  u_x+2u_y+u_z=2,\\\\ 2u_x-5u_y-4u_z=-1\\end{gathered}",
+          "x,y,z\\ne0",
+          "\\frac1x=X,\\quad\\frac1y=Y,\\quad\\frac1z=Z",
+          "3X-4Y-2Z=1",
+          "X+2Y+Z=2",
+          "2X-5Y-4Z=-1",
           "\\Delta=\\begin{vmatrix}3 & -4 & -2 \\\\ 1 & 2 & 1 \\\\ 2 & -5 & -4\\end{vmatrix}",
           "\\Delta=(-9)+(-24)+(18)=-15"
         ]
@@ -32756,8 +32734,8 @@ window.SocratesGrade12 = {
         "en": "Replace the first reciprocal-variable column.",
         "ta": "முதல் தலைகீழி மாறிக்குரிய நிரலை மாற்றுக.",
         "math": [
-          "\\Delta_{x}=\\begin{vmatrix}1 & -4 & -2 \\\\ 2 & 2 & 1 \\\\ -1 & -5 & -4\\end{vmatrix}",
-          "\\Delta_{x}=(-3)+(-28)+(16)=-15"
+          "\\Delta_{X}=\\begin{vmatrix}1 & -4 & -2 \\\\ 2 & 2 & 1 \\\\ -1 & -5 & -4\\end{vmatrix}",
+          "\\Delta_{X}=(-3)+(-28)+(16)=-15"
         ]
       },
       {
@@ -32765,8 +32743,8 @@ window.SocratesGrade12 = {
         "en": "Replace the second reciprocal-variable column.",
         "ta": "இரண்டாம் தலைகீழி மாறிக்குரிய நிரலை மாற்றுக.",
         "math": [
-          "\\Delta_{y}=\\begin{vmatrix}3 & 1 & -2 \\\\ 1 & 2 & 1 \\\\ 2 & -1 & -4\\end{vmatrix}",
-          "\\Delta_{y}=(-21)+(6)+(10)=-5"
+          "\\Delta_{Y}=\\begin{vmatrix}3 & 1 & -2 \\\\ 1 & 2 & 1 \\\\ 2 & -1 & -4\\end{vmatrix}",
+          "\\Delta_{Y}=(-21)+(6)+(10)=-5"
         ]
       },
       {
@@ -32774,8 +32752,8 @@ window.SocratesGrade12 = {
         "en": "Replace the third reciprocal-variable column.",
         "ta": "மூன்றாம் தலைகீழி மாறிக்குரிய நிரலை மாற்றுக.",
         "math": [
-          "\\Delta_{z}=\\begin{vmatrix}3 & -4 & 1 \\\\ 1 & 2 & 2 \\\\ 2 & -5 & -1\\end{vmatrix}",
-          "\\Delta_{z}=(24)+(-20)+(-9)=-5"
+          "\\Delta_{Z}=\\begin{vmatrix}3 & -4 & 1 \\\\ 1 & 2 & 2 \\\\ 2 & -5 & -1\\end{vmatrix}",
+          "\\Delta_{Z}=(24)+(-20)+(-9)=-5"
         ]
       },
       {
@@ -32783,12 +32761,12 @@ window.SocratesGrade12 = {
         "en": "Divide the determinants and take reciprocals to obtain the original unknowns.",
         "ta": "அணிக்கோவைகளை வகுத்துத் தலைகீழிகளை எடுத்து மூல மாறிகளைக் காண்க.",
         "math": [
-          "u_{x}=\\frac{\\Delta_{x}}{\\Delta}=\\frac{-15}{-15}=1",
-          "x=\\frac1{1}=1",
-          "u_{y}=\\frac{\\Delta_{y}}{\\Delta}=\\frac{-5}{-15}=\\frac{1}{3}",
-          "y=\\frac1{\\frac{1}{3}}=3",
-          "u_{z}=\\frac{\\Delta_{z}}{\\Delta}=\\frac{-5}{-15}=\\frac{1}{3}",
-          "z=\\frac1{\\frac{1}{3}}=3"
+          "X=\\frac{\\Delta_{X}}{\\Delta}=\\frac{-15}{-15}=1",
+          "Y=\\frac{\\Delta_{Y}}{\\Delta}=\\frac{-5}{-15}=\\frac{1}{3}",
+          "Z=\\frac{\\Delta_{Z}}{\\Delta}=\\frac{-5}{-15}=\\frac{1}{3}",
+          "x=\\frac1X=1",
+          "y=\\frac1Y=3",
+          "z=\\frac1Z=3"
         ]
       }
     ]
@@ -32802,11 +32780,12 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Write the total answers and the net score equations.",
-        "ta": "மொத்த விடைகள் மற்றும் நிகர மதிப்பெண்ணுக்கான சமன்பாடுகளை எழுதுக.",
+        "en": "Let x and y count correct and wrong answers. Multiply the score equation by four.",
+        "ta": "சரி, தவறு விடைகளின் எண்ணிக்கைகளை முறையே x, y என்க. மதிப்பெண் சமன்பாட்டை நான்கால் பெருக்குக.",
         "math": [
-          "c+w=100",
-          "c-\\frac w4=80"
+          "x+y=100",
+          "x-\\frac y4=80",
+          "4x-y=320"
         ]
       },
       {
@@ -32814,8 +32793,8 @@ window.SocratesGrade12 = {
         "en": "Find the coefficient determinant.",
         "ta": "கெழு அணிக்கோவையைக் காண்க.",
         "math": [
-          "\\Delta=\\begin{vmatrix}1 & 1 \\\\ 1 & -\\frac{1}{4}\\end{vmatrix}",
-          "\\Delta=(-\\frac{1}{4})+(-1)=-\\frac{5}{4}"
+          "\\Delta=\\begin{vmatrix}1&1\\\\4&-1\\end{vmatrix}",
+          "\\Delta=1(-1)-(1)(4)=-5"
         ]
       },
       {
@@ -32823,10 +32802,10 @@ window.SocratesGrade12 = {
         "en": "Replace the correct-answer and wrong-answer columns in turn.",
         "ta": "சரியான விடை, தவறான விடை நிரல்களை ஒவ்வொன்றாக மாற்றுக.",
         "math": [
-          "\\Delta_{c}=\\begin{vmatrix}100 & 1 \\\\ 80 & -\\frac{1}{4}\\end{vmatrix}",
-          "\\Delta_{c}=(-25)+(-80)=-105",
-          "\\Delta_{w}=\\begin{vmatrix}1 & 100 \\\\ 1 & 80\\end{vmatrix}",
-          "\\Delta_{w}=(80)+(-100)=-20"
+          "\\Delta_x=\\begin{vmatrix}100&1\\\\320&-1\\end{vmatrix}",
+          "\\Delta_x=100(-1)-(1)(320)=-420",
+          "\\Delta_y=\\begin{vmatrix}1&100\\\\4&320\\end{vmatrix}",
+          "\\Delta_y=1(320)-(100)(4)=-80"
         ]
       },
       {
@@ -32834,8 +32813,8 @@ window.SocratesGrade12 = {
         "en": "Divide the determinants and read the correct count.",
         "ta": "அணிக்கோவைகளை வகுத்துச் சரியான விடைகளின் எண்ணிக்கையை அறிக.",
         "math": [
-          "c=\\frac{\\Delta_{c}}{\\Delta}=\\frac{-105}{-\\frac{5}{4}}=84",
-          "w=\\frac{\\Delta_{w}}{\\Delta}=\\frac{-20}{-\\frac{5}{4}}=16"
+          "x=\\frac{\\Delta_x}{\\Delta}=\\frac{-420}{-5}=84",
+          "y=\\frac{\\Delta_y}{\\Delta}=\\frac{-80}{-5}=16"
         ]
       }
     ]
@@ -32849,11 +32828,13 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Write the total volume and acid-amount equations.",
-        "ta": "மொத்தக் கனஅளவு மற்றும் அமில அளவுக்கான சமன்பாடுகளை எழுதுக.",
+        "en": "Let x and y be the litres of the 50% and 25% solutions respectively. Balance total volume and acid.",
+        "ta": "50% மற்றும் 25% கரைசல்களின் அளவுகள் முறையே x, y லிட்டர் என்க. மொத்த அளவையும் அமில அளவையும் சமப்படுத்துக.",
         "math": [
-          "h+l=10",
-          "\\frac12h+\\frac14l=\\frac25(10)=4"
+          "x+y=10",
+          "\\frac{50}{100}x+\\frac{25}{100}y=\\frac{40}{100}(10)",
+          "\\frac x2+\\frac y4=4",
+          "2x+y=16"
         ]
       },
       {
@@ -32861,8 +32842,8 @@ window.SocratesGrade12 = {
         "en": "Find the coefficient determinant.",
         "ta": "கெழு அணிக்கோவையைக் காண்க.",
         "math": [
-          "\\Delta=\\begin{vmatrix}1 & 1 \\\\ \\frac{1}{2} & \\frac{1}{4}\\end{vmatrix}",
-          "\\Delta=(\\frac{1}{4})+(-\\frac{1}{2})=-\\frac{1}{4}"
+          "\\Delta=\\begin{vmatrix}1&1\\\\2&1\\end{vmatrix}",
+          "\\Delta=1(1)-(1)(2)=-1"
         ]
       },
       {
@@ -32870,10 +32851,10 @@ window.SocratesGrade12 = {
         "en": "Use the target amounts to replace each volume column.",
         "ta": "இலக்கு அளவுகளைப் பயன்படுத்தி ஒவ்வொரு கனஅளவு நிரலையும் மாற்றுக.",
         "math": [
-          "\\Delta_{h}=\\begin{vmatrix}10 & 1 \\\\ 4 & \\frac{1}{4}\\end{vmatrix}",
-          "\\Delta_{h}=(\\frac{5}{2})+(-4)=-\\frac{3}{2}",
-          "\\Delta_{l}=\\begin{vmatrix}1 & 10 \\\\ \\frac{1}{2} & 4\\end{vmatrix}",
-          "\\Delta_{l}=(4)+(-5)=-1"
+          "\\Delta_x=\\begin{vmatrix}10&1\\\\16&1\\end{vmatrix}",
+          "\\Delta_x=10(1)-(1)(16)=-6",
+          "\\Delta_y=\\begin{vmatrix}1&10\\\\2&16\\end{vmatrix}",
+          "\\Delta_y=1(16)-(10)(2)=-4"
         ]
       },
       {
@@ -32881,8 +32862,8 @@ window.SocratesGrade12 = {
         "en": "Divide to obtain the required litres of each solution.",
         "ta": "வகுத்து ஒவ்வொரு கரைசலின் தேவையான லிட்டர் அளவைக் காண்க.",
         "math": [
-          "h=\\frac{\\Delta_{h}}{\\Delta}=\\frac{-\\frac{3}{2}}{-\\frac{1}{4}}=6",
-          "l=\\frac{\\Delta_{l}}{\\Delta}=\\frac{-1}{-\\frac{1}{4}}=4"
+          "x=\\frac{\\Delta_x}{\\Delta}=\\frac{-6}{-1}=6",
+          "y=\\frac{\\Delta_y}{\\Delta}=\\frac{-4}{-1}=4"
         ]
       }
     ]
@@ -32896,11 +32877,12 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Model the filling rates when both pumps fill and when one drains.",
-        "ta": "இரு பம்புகளும் நிரப்பும்போதும் ஒரு பம்பு வெளியேற்றும்போதும் நிரப்பும் வீதங்களை அமைக்கவும்.",
+        "en": "Let x and y be the positive filling times in minutes for pumps A and B. Their reciprocals are rates in tanks per minute.",
+        "ta": "A, B குழாய்களின் நிரப்பும் நேரங்களை முறையே x, y நிமிடங்கள் என்க. அவற்றின் தலைகீழிகள் நிமிடத்திற்கு நிரப்பும் தொட்டிகளின் அளவுகள்.",
         "math": [
-          "u_a+u_b=\\frac1{10}",
-          "u_a-u_b=\\frac1{30}"
+          "x,y>0,\\quad\\frac1x=X,\\quad\\frac1y=Y",
+          "X+Y=\\frac1{10}",
+          "X-Y=\\frac1{30}"
         ]
       },
       {
@@ -32917,10 +32899,10 @@ window.SocratesGrade12 = {
         "en": "Replace each rate column with the observed combined rates.",
         "ta": "ஒவ்வொரு வீத நிரலையும் கொடுக்கப்பட்ட கூட்டு வீதங்களால் மாற்றுக.",
         "math": [
-          "\\Delta_{a}=\\begin{vmatrix}\\frac{1}{10} & 1 \\\\ \\frac{1}{30} & -1\\end{vmatrix}",
-          "\\Delta_{a}=(-\\frac{1}{10})+(-\\frac{1}{30})=-\\frac{2}{15}",
-          "\\Delta_{b}=\\begin{vmatrix}1 & \\frac{1}{10} \\\\ 1 & \\frac{1}{30}\\end{vmatrix}",
-          "\\Delta_{b}=(\\frac{1}{30})+(-\\frac{1}{10})=-\\frac{1}{15}"
+          "\\Delta_{X}=\\begin{vmatrix}\\frac{1}{10} & 1 \\\\ \\frac{1}{30} & -1\\end{vmatrix}",
+          "\\Delta_{X}=(-\\frac{1}{10})+(-\\frac{1}{30})=-\\frac{2}{15}",
+          "\\Delta_{Y}=\\begin{vmatrix}1 & \\frac{1}{10} \\\\ 1 & \\frac{1}{30}\\end{vmatrix}",
+          "\\Delta_{Y}=(\\frac{1}{30})+(-\\frac{1}{10})=-\\frac{1}{15}"
         ]
       },
       {
@@ -32928,10 +32910,10 @@ window.SocratesGrade12 = {
         "en": "Find the individual rates and invert them to obtain times in minutes.",
         "ta": "தனித்தனி வீதங்களைக் கண்டு அவற்றின் தலைகீழிகளால் நிமிடங்களில் நேரத்தைக் காண்க.",
         "math": [
-          "u_{a}=\\frac{\\Delta_{a}}{\\Delta}=\\frac{-\\frac{2}{15}}{-2}=\\frac{1}{15}",
-          "u_{b}=\\frac{\\Delta_{b}}{\\Delta}=\\frac{-\\frac{1}{15}}{-2}=\\frac{1}{30}",
-          "a=\\frac1{\\frac{1}{15}}=15",
-          "b=\\frac1{\\frac{1}{30}}=30"
+          "X=\\frac{\\Delta_{X}}{\\Delta}=\\frac{-\\frac{2}{15}}{-2}=\\frac{1}{15}",
+          "Y=\\frac{\\Delta_{Y}}{\\Delta}=\\frac{-\\frac{1}{15}}{-2}=\\frac{1}{30}",
+          "x=\\frac1X=15",
+          "y=\\frac1Y=30"
         ]
       }
     ]
@@ -32945,12 +32927,14 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Model the three meal prices and find the coefficient determinant.",
-        "ta": "மூன்று உணவுச் சேர்க்கைகளின் விலைச் சமன்பாடுகளை அமைத்துக் கெழு அணிக்கோவையைக் காண்க.",
+        "en": "Let x, y and z be the prices in rupees of one dosai, one idli and one vadai respectively.",
+        "ta": "ஒரு தோசை, ஓர் இட்லி, ஒரு வடை ஆகியவற்றின் விலைகள் முறையே x, y, z ரூபாய் என்க.",
         "math": [
-          "\\begin{gathered}2d+3i+2v=150,\\\\ 2d+2i+4v=200,\\\\ 5d+4i+2v=250\\end{gathered}",
+          "2x+3y+2z=150",
+          "2x+2y+4z=200",
+          "5x+4y+2z=250",
           "\\Delta=\\begin{vmatrix}2 & 3 & 2 \\\\ 2 & 2 & 4 \\\\ 5 & 4 & 2\\end{vmatrix}",
-          "\\Delta=(-24)+(48)+(-4)=20"
+          "\\Delta=-24+48-4=20"
         ]
       },
       {
@@ -32958,8 +32942,8 @@ window.SocratesGrade12 = {
         "en": "Replace the column for one dosai.",
         "ta": "ஒரு தோசையின் விலைக்குரிய நிரலை மாற்றுக.",
         "math": [
-          "\\Delta_{d}=\\begin{vmatrix}150 & 3 & 2 \\\\ 200 & 2 & 4 \\\\ 250 & 4 & 2\\end{vmatrix}",
-          "\\Delta_{d}=(-1800)+(1800)+(600)=600"
+          "\\Delta_{x}=\\begin{vmatrix}150 & 3 & 2 \\\\ 200 & 2 & 4 \\\\ 250 & 4 & 2\\end{vmatrix}",
+          "\\Delta_{x}=-1800+1800+600=600"
         ]
       },
       {
@@ -32967,8 +32951,8 @@ window.SocratesGrade12 = {
         "en": "Replace the column for one idli.",
         "ta": "ஓர் இட்லியின் விலைக்குரிய நிரலை மாற்றுக.",
         "math": [
-          "\\Delta_{i}=\\begin{vmatrix}2 & 150 & 2 \\\\ 2 & 200 & 4 \\\\ 5 & 250 & 2\\end{vmatrix}",
-          "\\Delta_{i}=(-1200)+(2400)+(-1000)=200"
+          "\\Delta_{y}=\\begin{vmatrix}2 & 150 & 2 \\\\ 2 & 200 & 4 \\\\ 5 & 250 & 2\\end{vmatrix}",
+          "\\Delta_{y}=-1200+2400-1000=200"
         ]
       },
       {
@@ -32976,8 +32960,8 @@ window.SocratesGrade12 = {
         "en": "Replace the column for one vadai.",
         "ta": "ஒரு வடையின் விலைக்குரிய நிரலை மாற்றுக.",
         "math": [
-          "\\Delta_{v}=\\begin{vmatrix}2 & 3 & 150 \\\\ 2 & 2 & 200 \\\\ 5 & 4 & 250\\end{vmatrix}",
-          "\\Delta_{v}=(-600)+(1500)+(-300)=600"
+          "\\Delta_{z}=\\begin{vmatrix}2 & 3 & 150 \\\\ 2 & 2 & 200 \\\\ 5 & 4 & 250\\end{vmatrix}",
+          "\\Delta_{z}=-600+1500-300=600"
         ]
       },
       {
@@ -32985,9 +32969,9 @@ window.SocratesGrade12 = {
         "en": "Calculate the three unit prices, then compare the bill with the available cash.",
         "ta": "மூன்று அலகு விலைகளைக் கணக்கிட்டுச் செலவுத் தொகையை கையிலுள்ள பணத்துடன் ஒப்பிடுக.",
         "math": [
-          "d=\\frac{\\Delta_{d}}{\\Delta}=\\frac{600}{20}=30",
-          "i=\\frac{\\Delta_{i}}{\\Delta}=\\frac{200}{20}=10",
-          "v=\\frac{\\Delta_{v}}{\\Delta}=\\frac{600}{20}=30",
+          "x=\\frac{\\Delta_{x}}{\\Delta}=\\frac{600}{20}=30",
+          "y=\\frac{\\Delta_{y}}{\\Delta}=\\frac{200}{20}=10",
+          "z=\\frac{\\Delta_{z}}{\\Delta}=\\frac{600}{20}=30",
           "\\begin{gathered}3(30)+6(10)+6(30)=330,\\\\ 350-330=20\\end{gathered}"
         ]
       }
@@ -41328,16 +41312,16 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.2": {
     "diagram": null,
-    "planEn": "Find a matrix whose product with the given square matrix is the identity. This proves it is the inverse.",
-    "planTa": "கொடுத்த சதுர அணியுடன் பெருக்கும்போது அலகணியைத் தரும் அணியைக் காண்க. அதுவே நேர்மாறு என இதனால் நிறுவலாம்.",
+    "planEn": "For order two, swap the main diagonal entries and negate the other two to get the adjoint. Check the determinant before dividing.",
+    "planTa": "இரண்டாம் வரிசைக்கு முதன்மை மூலைவிட்ட உறுப்புகளை இடமாற்றி மற்ற இரு உறுப்புகளின் குறிகளை மாற்றினால் சேர்ப்பு அணி கிடைக்கும். வகுக்கும் முன் அணிக்கோவையைச் சரிபார்க்க.",
     "checkEn": "The diagonal numerators are both «ad-bc» and the others are «-ab+ba=0» and «cd-dc=0».",
     "checkTa": "இரு மூலைவிட்ட உறுப்புகளின் தொகுதிகளும் «ad-bc». பிற தொகுதிகள் «-ab+ba=0», «cd-dc=0».",
     "steps": [
       {
-        "en": "Compute «\\operatorname{adj} A» by taking the transpose of the cofactor matrix of «A».",
-        "ta": "«A»-ன் இணைக்காரணி அணியின் நிரை நிரல் மாற்று அணி «\\operatorname{adj} A»-ஐக் காண்க.",
+        "en": "Write the adjoint directly.",
+        "ta": "சேர்ப்பு அணியை நேரடியாக எழுதுக.",
         "math": [
-          "\\operatorname{adj} A = \\begin{bmatrix} +M_{11} & -M_{12} \\\\ -M_{21} & +M_{22} \\end{bmatrix}^T = \\begin{bmatrix} d & -c \\\\ -b & a \\end{bmatrix}^T = \\begin{bmatrix} d & -b \\\\ -c & a \\end{bmatrix}"
+          "\\operatorname{adj}\\begin{bmatrix}a&b\\\\c&d\\end{bmatrix}=\\begin{bmatrix}d&-b\\\\-c&a\\end{bmatrix}"
         ],
         "m": 1
       },
@@ -41498,8 +41482,8 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.8": {
     "diagram": null,
-    "planEn": "Form the signed minors and transpose the cofactor matrix. Check the determinant before any division.",
-    "planTa": "குறியுடன் சிற்றணிக்கோவைகளைக் கொண்டு இணைக்காரணி அணியை உருவாக்கி நிரை நிரல் மாற்றுக. வகுக்கும் முன் அணிக்கோவை மதிப்பைச் சரிபார்க்க.",
+    "planEn": "For order two, swap the main diagonal entries and negate the other two to get the adjoint. Check the determinant before dividing.",
+    "planTa": "இரண்டாம் வரிசைக்கு முதன்மை மூலைவிட்ட உறுப்புகளை இடமாற்றி மற்ற இரு உறுப்புகளின் குறிகளை மாற்றினால் சேர்ப்பு அணி கிடைக்கும். வகுக்கும் முன் அணிக்கோவையைச் சரிபார்க்க.",
     "checkEn": "Transposition exchanges the two off-diagonal numerators and preserves the determinant «14-9=5».",
     "checkTa": "நிரை நிரல் மாற்றத்தால் மூலைவிட்டத்திற்கு வெளியிலுள்ள இரு தொகுதிகள் இடம் மாறும். அணிக்கோவை «14-9=5» மாறாது.",
     "steps": [
@@ -41529,8 +41513,8 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.9": {
     "diagram": null,
-    "planEn": "Form the signed minors and transpose the cofactor matrix. Check the determinant before any division.",
-    "planTa": "குறியுடன் சிற்றணிக்கோவைகளைக் கொண்டு இணைக்காரணி அணியை உருவாக்கி நிரை நிரல் மாற்றுக. வகுக்கும் முன் அணிக்கோவை மதிப்பைச் சரிபார்க்க.",
+    "planEn": "For order two, swap the main diagonal entries and negate the other two to get the adjoint. Check the determinant before dividing.",
+    "planTa": "இரண்டாம் வரிசைக்கு முதன்மை மூலைவிட்ட உறுப்புகளை இடமாற்றி மற்ற இரு உறுப்புகளின் குறிகளை மாற்றினால் சேர்ப்பு அணி கிடைக்கும். வகுக்கும் முன் அணிக்கோவையைச் சரிபார்க்க.",
     "checkEn": "The product has determinant «3\\cdot2=6». Reversing the factors puts each inverse next to its own matrix in the identity check.",
     "checkTa": "பெருக்கற்பலனின் அணிக்கோவை «3\\cdot2=6». வரிசையை மாற்றினால் அலகணியைச் சரிபார்க்கும்போது ஒவ்வொரு நேர்மாறும் அதன் மூல அணிக்கு அருகில் அமையும்.",
     "steps": [
@@ -41664,10 +41648,13 @@ window.SocratesGrade12 = {
         "m": 1
       },
       {
-        "en": "Eliminate the entry below «8» using «R_3 \\to R_3 - \\frac{1}{2}R_2».",
-        "ta": "«8»-க்குக் கீழே உள்ள «4»-ஐப் பூச்சியமாக்க «R_3 \\to R_3 - \\frac{1}{2}R_2» செய்க.",
+        "en": "Double the last row, then subtract row two to clear its last entry.",
+        "ta": "கடைசி நிரையை இரட்டிப்பாக்கி இரண்டாம் நிரையைக் கழிக்க.",
         "math": [
-          "\\xrightarrow{R_3 \\to R_3 - \\frac{1}{2}R_2} \\begin{bmatrix} 3 & -1 & 2 \\\\ 0 & 0 & 8 \\\\ 0 & 0 & 0 \\end{bmatrix}"
+          "R_3\\leftarrow 2R_3",
+          "\\begin{bmatrix}3&-1&2\\\\0&0&8\\\\0&0&8\\end{bmatrix}",
+          "R_3\\leftarrow R_3-R_2",
+          "\\begin{bmatrix}3&-1&2\\\\0&0&8\\\\0&0&0\\end{bmatrix}"
         ],
         "m": 1
       }
@@ -41689,10 +41676,13 @@ window.SocratesGrade12 = {
         "m": 1
       },
       {
-        "en": "Apply «R_3 \\to R_3 - \\frac{2}{3}R_2» and scale «R_3 \\to 3R_3» to clear fractions.",
-        "ta": "«R_3 \\to R_3 - \\frac{2}{3}R_2» செய்து பின்னங்களை நீக்க «R_3 \\to 3R_3» செய்க.",
+        "en": "Triple row three, then subtract twice row two to clear the second column below its pivot.",
+        "ta": "மூன்றாம் நிரையை 3 ஆல் பெருக்கி இரண்டாம் நிரையின் இரு மடங்கைக் கழிக்க.",
         "math": [
-          "\\xrightarrow{R_3 \\to R_3 - \\frac{2}{3}R_2} \\begin{bmatrix} -1 & 0 & 2 & 5 \\\\ 0 & 3 & 1 & 6 \\\\ 0 & 0 & \\frac{22}{3} & 16 \\end{bmatrix} \\xrightarrow{R_3 \\to 3R_3} \\begin{bmatrix} -1 & 0 & 2 & 5 \\\\ 0 & 3 & 1 & 6 \\\\ 0 & 0 & 22 & 48 \\end{bmatrix}"
+          "R_3\\leftarrow 3R_3",
+          "\\begin{bmatrix}-1&0&2&5\\\\0&3&1&6\\\\0&6&24&60\\end{bmatrix}",
+          "R_3\\leftarrow R_3-2R_2",
+          "\\begin{bmatrix}-1&0&2&5\\\\0&3&1&6\\\\0&0&22&48\\end{bmatrix}"
         ],
         "m": 1
       }
@@ -41700,8 +41690,8 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.15": {
     "diagram": null,
-    "planEn": "Find a nonzero minor for a lower bound. Rule out higher rank by a determinant or a row dependency.",
-    "planTa": "பூச்சியமற்ற சிற்றணிக்கோவையால் அணித்தரத்தின் கீழ் எல்லையைக் காண்க. அணிக்கோவை அல்லது நிரைகளின் சார்பால் அதைவிட அதிகத் தரம் இயலாது என நிறுவுக.",
+    "planEn": "Start with the smaller dimension as an upper bound. Test the largest minors first.",
+    "planTa": "சிறிய பரிமாணத்தை மேல்வரம்பாகக் கொள்க. மிகப்பெரிய வரிசைச் சிற்றணிக்கோவைகளை முதலில் சோதிக்க.",
     "checkEn": "The minors «3-2=1» and «-4+9=5» certify two independent rows in each matrix.",
     "checkTa": "«3-2=1», «-4+9=5» ஆகிய சிற்றணிக்கோவைகள் ஒவ்வோர் அணியிலும் இரு சார்பற்ற நிரைகளை உறுதி செய்கின்றன.",
     "steps": [
@@ -41819,10 +41809,19 @@ window.SocratesGrade12 = {
         "m": 1
       },
       {
-        "en": "Reduce column 1, then column 2, then column 3 using elementary row operations to obtain «I_3».",
-        "ta": "தொடக்கநிலை நிரை உருமாற்றங்கள் மூலம் படிப்படியாக «I_3»-ஆக மாற்றுக.",
+        "en": "Use row differences to make two unit pivots. Divide the last row by «-15» before clearing above it.",
+        "ta": "நிரைகளின் வித்தியாசங்களால் இரண்டு முன்னணி ஒன்றுகளை உருவாக்குக. கடைசி நிரையை «-15» ஆல் வகுத்தபின் மேலுள்ள உறுப்புகளைப் பூச்சியமாக்குக.",
         "math": [
-          "\\begin{aligned} \\begin{bmatrix} 3 & 1 & 4 \\\\ 2 & 0 & -1 \\\\ 5 & 2 & 1 \\end{bmatrix} &\\xrightarrow{R_1 \\to \\frac{1}{3}R_1} \\begin{bmatrix} 1 & \\frac{1}{3} & \\frac{4}{3} \\\\ 2 & 0 & -1 \\\\ 5 & 2 & 1 \\end{bmatrix} \\xrightarrow{\\substack{R_2 \\to R_2 - 2R_1 \\\\ R_3 \\to R_3 - 5R_1}} \\begin{bmatrix} 1 & \\frac{1}{3} & \\frac{4}{3} \\\\ 0 & -\\frac{2}{3} & -\\frac{11}{3} \\\\ 0 & \\frac{1}{3} & -\\frac{17}{3} \\end{bmatrix} \\\\ &\\xrightarrow{R_2 \\to -\\frac{3}{2}R_2} \\begin{bmatrix} 1 & \\frac{1}{3} & \\frac{4}{3} \\\\ 0 & 1 & \\frac{11}{2} \\\\ 0 & \\frac{1}{3} & -\\frac{17}{3} \\end{bmatrix} \\xrightarrow{\\substack{R_1 \\to R_1 - \\frac{1}{3}R_2 \\\\ R_3 \\to R_3 - \\frac{1}{3}R_2}} \\begin{bmatrix} 1 & 0 & -\\frac{1}{2} \\\\ 0 & 1 & \\frac{11}{2} \\\\ 0 & 0 & -\\frac{15}{2} \\end{bmatrix} \\\\ &\\xrightarrow{R_3 \\to -\\frac{2}{15}R_3} \\begin{bmatrix} 1 & 0 & -\\frac{1}{2} \\\\ 0 & 1 & \\frac{11}{2} \\\\ 0 & 0 & 1 \\end{bmatrix} \\xrightarrow{\\substack{R_1 \\to R_1 + \\frac{1}{2}R_3 \\\\ R_2 \\to R_2 - \\frac{11}{2}R_3}} \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix} \\end{aligned}"
+          "\\begin{bmatrix}3&1&4\\\\2&0&-1\\\\5&2&1\\end{bmatrix}",
+          "\\begin{gathered}R_3\\leftarrow R_3-R_1\\\\\\begin{bmatrix}3&1&4\\\\2&0&-1\\\\2&1&-3\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_3\\leftarrow R_3-R_2\\\\\\begin{bmatrix}3&1&4\\\\2&0&-1\\\\0&1&-2\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_1\\leftarrow R_1-R_2\\\\\\begin{bmatrix}1&1&5\\\\2&0&-1\\\\0&1&-2\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_1\\leftarrow R_1-R_3\\\\\\begin{bmatrix}1&0&7\\\\2&0&-1\\\\0&1&-2\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_2\\leftarrow R_2-2R_1\\\\\\begin{bmatrix}1&0&7\\\\0&0&-15\\\\0&1&-2\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_2\\leftrightarrow R_3\\\\\\begin{bmatrix}1&0&7\\\\0&1&-2\\\\0&0&-15\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_3\\leftarrow -\\frac{1}{15}R_3\\\\\\begin{bmatrix}1&0&7\\\\0&1&-2\\\\0&0&1\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_2\\leftarrow R_2+2R_3\\\\\\begin{bmatrix}1&0&7\\\\0&1&0\\\\0&0&1\\end{bmatrix}\\end{gathered}",
+          "\\begin{gathered}R_1\\leftarrow R_1-7R_3\\\\\\begin{bmatrix}1&0&0\\\\0&1&0\\\\0&0&1\\end{bmatrix}\\end{gathered}"
         ],
         "m": 1
       }
@@ -41861,18 +41860,29 @@ window.SocratesGrade12 = {
     "checkTa": "பெருக்கற்பலனின் முதல் நிரை «(6-4-1,-2+2,-2+1+1)=(1,0,0)».",
     "steps": [
       {
-        "en": "Augment «A» with «I_3» and reduce column 1.",
-        "ta": "«[A \\mid I_3]» அமைத்து முதல் நிரலைச் சுருக்குக.",
+        "en": "Attach the identity. Use row differences on both halves to obtain three unit pivots.",
+        "ta": "அலகணியை இணைக்க. இரு பகுதிகளிலும் நிரைகளின் வித்தியாசங்களைக் கொண்டு மூன்று முன்னணி ஒன்றுகளைப் பெறுக.",
         "math": [
-          "\\left[\\begin{array}{rrr|rrr} 2 & 1 & 1 & 1 & 0 & 0 \\\\ 3 & 2 & 1 & 0 & 1 & 0 \\\\ 2 & 1 & 2 & 0 & 0 & 1 \\end{array}\\right] \\xrightarrow{R_1 \\to \\frac{1}{2}R_1} \\left[\\begin{array}{rrr|rrr} 1 & \\frac{1}{2} & \\frac{1}{2} & \\frac{1}{2} & 0 & 0 \\\\ 3 & 2 & 1 & 0 & 1 & 0 \\\\ 2 & 1 & 2 & 0 & 0 & 1 \\end{array}\\right] \\xrightarrow{\\substack{R_2 \\to R_2 - 3R_1 \\\\ R_3 \\to R_3 - 2R_1}} \\left[\\begin{array}{rrr|rrr} 1 & \\frac{1}{2} & \\frac{1}{2} & \\frac{1}{2} & 0 & 0 \\\\ 0 & \\frac{1}{2} & -\\frac{1}{2} & -\\frac{3}{2} & 1 & 0 \\\\ 0 & 0 & 1 & -1 & 0 & 1 \\end{array}\\right]"
+          "\\left[\\begin{array}{rrr|rrr}2&1&1&1&0&0\\\\3&2&1&0&1&0\\\\2&1&2&0&0&1\\end{array}\\right]",
+          "R_2\\leftarrow R_2-R_1",
+          "\\left[\\begin{array}{rrr|rrr}2&1&1&1&0&0\\\\1&1&0&-1&1&0\\\\2&1&2&0&0&1\\end{array}\\right]",
+          "R_3\\leftarrow R_3-R_1",
+          "\\left[\\begin{array}{rrr|rrr}2&1&1&1&0&0\\\\1&1&0&-1&1&0\\\\0&0&1&-1&0&1\\end{array}\\right]",
+          "R_1\\leftarrow R_1-R_2",
+          "\\left[\\begin{array}{rrr|rrr}1&0&1&2&-1&0\\\\1&1&0&-1&1&0\\\\0&0&1&-1&0&1\\end{array}\\right]",
+          "R_2\\leftarrow R_2-R_1",
+          "\\left[\\begin{array}{rrr|rrr}1&0&1&2&-1&0\\\\0&1&-1&-3&2&0\\\\0&0&1&-1&0&1\\end{array}\\right]"
         ],
         "m": 1
       },
       {
-        "en": "Complete the reduction of columns 2 and 3 to reach «[I_3 \\mid A^{-1}]».",
-        "ta": "இரண்டாம் மற்றும் மூன்றாம் நிரல்களைச் சுருக்கி «[I_3 \\mid A^{-1}]» பெறுக.",
+        "en": "Clear the two entries above the last pivot. Read the inverse on the right.",
+        "ta": "கடைசி முன்னணி உறுப்பின் மேலுள்ள இரு உறுப்புகளையும் பூச்சியமாக்குக. வலப்புறம் நேர்மாறைப் பெறுக.",
         "math": [
-          "\\xrightarrow{R_2 \\to 2R_2} \\left[\\begin{array}{rrr|rrr} 1 & \\frac{1}{2} & \\frac{1}{2} & \\frac{1}{2} & 0 & 0 \\\\ 0 & 1 & -1 & -3 & 2 & 0 \\\\ 0 & 0 & 1 & -1 & 0 & 1 \\end{array}\\right] \\xrightarrow{R_1 \\to R_1 - \\frac{1}{2}R_2} \\left[\\begin{array}{rrr|rrr} 1 & 0 & 1 & 2 & -1 & 0 \\\\ 0 & 1 & -1 & -3 & 2 & 0 \\\\ 0 & 0 & 1 & -1 & 0 & 1 \\end{array}\\right] \\xrightarrow{\\substack{R_1 \\to R_1 - R_3 \\\\ R_2 \\to R_2 + R_3}} \\left[\\begin{array}{rrr|rrr} 1 & 0 & 0 & 3 & -1 & -1 \\\\ 0 & 1 & 0 & -4 & 2 & 1 \\\\ 0 & 0 & 1 & -1 & 0 & 1 \\end{array}\\right]"
+          "R_1\\leftarrow R_1-R_3",
+          "\\left[\\begin{array}{rrr|rrr}1&0&0&3&-1&-1\\\\0&1&-1&-3&2&0\\\\0&0&1&-1&0&1\\end{array}\\right]",
+          "R_2\\leftarrow R_2+R_3",
+          "\\left[\\begin{array}{rrr|rrr}1&0&0&3&-1&-1\\\\0&1&0&-4&2&1\\\\0&0&1&-1&0&1\\end{array}\\right]"
         ],
         "m": 1
       }

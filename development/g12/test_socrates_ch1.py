@@ -64,7 +64,7 @@ class ChapterOne(unittest.TestCase):
                          'e3b24cd36b5dd15595131fd1d2f43fb6664b47f5ae060fb838f2272f9c418c52')
         exam = {k:v['steps'] for k,v in self.overlay.items()}
         self.assertEqual(hashlib.sha256(json.dumps(exam,sort_keys=True).encode()).hexdigest(),
-                         '6107ecaf658b8e9553b02dcd5a953855d1676e8a38bf66fb90b2858eec061d40')
+                         '47a26de6d13c7f85b04d6bcabf6d3d570c7ece46ad70ff35c0754ade340e91a9')
         for rid,item in self.overlay.items():
             for i,b in enumerate(item['steps'],1):
                 step = b | self.detail.get(rid,{}).get(str(i),{})

@@ -7,15 +7,15 @@ from socrates_hydra import overlay
 
 
 @lru_cache(maxsize=1)
-def _rank_work():
+def _exam_work():
     # Reuse Exam's complete reductions in the fallback data. Never execute the JS.
     data = overlay((Path(__file__).parents[1]/'web/socrates-ch6-data.js').read_text())
     return {key:item['steps'] for key,item in data.items()
-            if key == 'g12-ch1-ex1.2-q2-ii' or key.startswith('g12-ch1-ex1.6-')}
+            if key.startswith(('g12-ch1-ex1.', 'g12-ch1-example-1.'))}
 
 
 def rank_steps(key):
-    return [block(s['en'],s['ta'],*s['math']) for s in _rank_work()[key]]
+    return [block(s['en'],s['ta'],*s['math']) for s in _exam_work()[key]]
 
 
 def pivot_note():
@@ -31,11 +31,49 @@ def prepare_reader(rows):
         key = q['id']
         if q['chapter'] != 1 or not key.startswith('g12-ch1-'):
             continue
-        if key == 'g12-ch1-ex1.2-q2-ii':
+        if key in {f'g12-ch1-example-1.{n}' for n in (13,14,19,21)}:
+            q['quick'] = rank_steps(key)
+        elif key == 'g12-ch1-ex1.2-q3-i':
+            q['quick'] = rank_steps(key)
+            q['deep'] = q['deep'][:1]
+        elif key == 'g12-ch1-ex1.1-q1-i':
+            q['quick'] = rank_steps(key)
+            q['deep'] = q['deep'][:3]
+        elif key == 'g12-ch1-ex1.2-q2-ii':
             q['quick'] = rank_steps(key)
             q['deep'] = [block(
                 "Row rank equals column rank. After transposition the original columns become rows, so counting pivots gives the same rank.",
                 "நிரைத் தரமும் நிரல் தரமும் சமம். நிரல்நிரை மாற்றத்தில் நிரல்கள் நிரைகளாவதால் முன்னணி உறுப்புகளை எண்ணினால் அதே தரம் கிடைக்கும்.")]
+        elif key.startswith('g12-ch1-ex1.2-q1-'):
+            q['quick'] = rank_steps(key)
+            q['deep'] = [block(
+                "If every minor of an order vanishes, try the next smaller order. A nonzero entry is already a minor of order one. Only the zero matrix has rank zero.",
+                "ஒரு வரிசையின் எல்லாச் சிற்றணிக்கோவைகளும் பூச்சியமானால் அடுத்த சிறிய வரிசைக்குச் செல்க. பூச்சியமற்ற ஓர் உறுப்பே முதல் வரிசைச் சிற்றணிக்கோவை. பூச்சிய அணியின் தரம் மட்டுமே பூச்சியம்.",
+                r'\rho(A)=0\iff a_{ij}=0\ \forall i,j')]
+        elif key.startswith('g12-ch1-ex1.2-q2-'):
+            q['quick'] = rank_steps(key)
+            q['deep'] = [block(
+                "Reversible row operations preserve rank. Each nonzero echelon row contributes one pivot.",
+                "மீளக்கூடிய நிரைச் செயல்களால் தரம் மாறாது. படிநிலை வடிவின் ஒவ்வொரு பூச்சியமற்ற நிரைக்கும் ஒரு முன்னணி உறுப்பு உண்டு.",
+                r'A\sim E\implies\rho(A)=\rho(E)')]
+        elif key.startswith('g12-ch1-ex1.3-') or key.removeprefix('g12-ch1-ex1.1-q') in (
+                '2-i','2-ii','2-iii','4','7','9','12','13','14'):
+            q['quick'] = rank_steps(key)
+            q['deep'] = [block(
+                "A common scalar can stay outside a matrix product because it multiplies every row by the same number.",
+                "எல்லா நிரைகளையும் ஒரே எண்ணால் பெருக்குவதால் பொதுக் காரணியை அணிப் பெருக்கலுக்கு வெளியே வைக்கலாம்.",
+                r'(kP)Q=k(PQ)')]
+            if 'ex1.1-' in key and q['answer']['math']:
+                if key.endswith('-q7'):
+                    q['answer']['math'] = ['(AB)^{-1}='+q['quick'][-1]['math'][-1]]
+                elif not key.endswith(('-q12','-q13')):
+                    q['answer']['math'] = [q['quick'][-1]['math'][-1]]
+        elif key.startswith('g12-ch1-ex1.4-') and key != 'g12-ch1-ex1.4-q1-i':
+            q['quick'] = rank_steps(key)
+            q['deep'] = [block(
+                "A nonzero coefficient determinant gives a unique solution. For each unknown, replace its column with the constants and divide the new determinant by the original.",
+                "கெழு அணிக்கோவை பூச்சியமற்றதால் ஒரே தீர்வு கிடைக்கும். ஒவ்வொரு மாறியின் நிரலிலும் மாறிலிகளை இட்டு வரும் அணிக்கோவையை மூல அணிக்கோவையால் வகுக்க.",
+                r'\Delta\ne0')]
         elif key.startswith('g12-ch1-ex1.6-q1-'):
             q['quick'] = rank_steps(key)
             q['deep'] = [pivot_note()]
@@ -100,10 +138,16 @@ def extend(extra):
     add('ex1.5-q3',1,
         "Let x, y and z be the amounts invested in order. Write the total principal, total interest and interest difference. Multiply the last two equations by 100.",
         "முதலீடுகளை வரிசையாக x, y, z என்க. மொத்தத் தொகை, மொத்த வட்டி, வட்டி வேறுபாடு ஆகியவற்றை எழுதுக. கடைசி இரு சமன்பாடுகளையும் 100 ஆல் பெருக்குக.",
-        'x+y+z=65000',r'\frac{6x+8y+9z}{100}=4800',r'\frac{9z-8y}{100}=600')
+        'x+y+z=65000',r'6\%=\frac6{100}=\frac3{50}',r'8\%=\frac8{100}=\frac2{25}',
+        r'9\%=\frac9{100}',r'\frac{3x}{50}+\frac{2y}{25}+\frac{9z}{100}=4800',
+        r'\frac{9z}{100}-\frac{2y}{25}=600',r'\operatorname{lcm}(50,25,100)=100',
+        '6x+8y+9z=480000','9z-8y=60000',replace=3)
 
-    equations('ex1.5-q1-i',4,'x+2y-z=3','-6y+5z=-4','-5z=-20')
+    equations('ex1.5-q1-i',4,r'x+2y-z=3\quad(1)',r'-6y+5z=-4\quad(2)',r'-5z=-20\quad(3)')
     solve('ex1.5-q1-i',4,r'z=\frac{-20}{-5}=4','-6y=-4-5(4)=-24',r'y=\frac{-24}{-6}=4','x=3-2(4)+4=-1',replace=3)
+    last = extra['ex1.5-q1-i'][4][-1]
+    last.update(en="Solve (3) for z. Use z in (2) to find y, then substitute y and z into (1).",
+                ta="(3) இல் z காண்க. அதை (2) இல் பதிலிட்டு y காண்க. இரண்டையும் (1) இல் பதிலிடுக.")
     equations('ex1.5-q1-ii',4,'-x+y+2z=2','y+z=3','4z=8')
     solve('ex1.5-q1-ii',4,r'z=\frac84=2','y=3-2=1','-x=2-1-2(2)=-3',r'x=3',replace=3)
     equations('ex1.5-q2',4,'a+b+c=9','-20b-24c=-164','32c=192')
