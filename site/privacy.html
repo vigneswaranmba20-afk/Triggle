@@ -5,17 +5,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Privacy Policy — Samacheer Maths (VER labs)</title>
 <meta name="description" content="Privacy Policy and Independent Educational Application Disclaimer for Samacheer Maths by VER labs.">
-<meta name="theme-color" content="#FFFFFF">
+<meta name="theme-color" content="#f5f7f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141c17" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://samacheermaths.in/site/privacy.html">
 <link rel="icon" href="./icons/favicon.ico" sizes="16x16 32x32 48x48">
 <style>
+  /* Standalone Zen reader: works in the browser and bundled offline Android app. */
   :root {
-    --bg: #f7f6f2;
+    color-scheme: light dark;
+    --bg: #f5f7f3;
     --card: #ffffff;
-    --ink: #172033;
-    --muted: #4b5563;
-    --accent: #2f49d1;
-    --border: #e5e7eb;
+    --ink: #1d2822;
+    --muted: #536058;
+    --accent: #305b43;
+    --border: #d8dcd5;
+    --tint: #edf4ee;
+    --focus: #305b43;
     --inset-top: max(var(--safe-area-inset-top, 0px), env(safe-area-inset-top, 0px));
     --inset-right: max(var(--safe-area-inset-right, 0px), env(safe-area-inset-right, 0px));
     --inset-bottom: max(var(--safe-area-inset-bottom, 0px), env(safe-area-inset-bottom, 0px));
@@ -23,12 +28,14 @@
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #111622;
-      --card: #192030;
-      --ink: #f3f4f6;
-      --muted: #cbd5e1;
-      --accent: #8fa4ff;
-      --border: #2a3449;
+      --bg: #141c17;
+      --card: #1b251e;
+      --ink: #eaf0eb;
+      --muted: #becbc0;
+      --accent: #abd6b7;
+      --border: #3d4d40;
+      --tint: #24372a;
+      --focus: #abd6b7;
     }
   }
   * { box-sizing: border-box; }
@@ -37,48 +44,95 @@
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Tamil", sans-serif;
     background: var(--bg);
     color: var(--ink);
-    line-height: 1.65;
-    padding: max(20px, var(--inset-top)) max(16px, var(--inset-right)) max(36px, var(--inset-bottom)) max(16px, var(--inset-left));
+    line-height: 1.7;
+    padding: max(20px, var(--inset-top)) max(14px, var(--inset-right)) max(36px, var(--inset-bottom)) max(14px, var(--inset-left));
+    overflow-wrap: anywhere;
   }
   main {
+    width: 100%;
     max-width: 780px;
     margin: 0 auto;
     background: var(--card);
     border: 1px solid var(--border);
-    border-radius: 16px;
-    padding: 24px 22px;
+    border-radius: 18px;
+    padding: clamp(16px, 4.2vw, 36px);
+    min-width: 0;
   }
   header {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+    gap: 14px;
     border-bottom: 1px solid var(--border);
-    padding-bottom: 14px;
+    padding-bottom: 20px;
     margin-bottom: 20px;
   }
-  h1 { font-size: 1.5rem; margin: 0; }
-  h2 { font-size: 1.12rem; margin: 22px 0 8px; }
-  p, li { color: var(--ink); font-size: 0.97rem; }
-  .meta { color: var(--muted); font-size: 0.88rem; margin: 4px 0 0; }
-  .notice {
-    border-left: 4px solid var(--accent);
-    background: rgba(47, 73, 209, 0.07);
-    padding: 12px 14px;
-    border-radius: 8px;
-    margin: 16px 0;
+  header > div { min-width: 0; }
+  h1 {
+    color: var(--ink);
+    font-size: clamp(1.45rem, 4.8vw, 2rem);
+    font-weight: 750;
+    letter-spacing: -.035em;
+    line-height: 1.3;
+    margin: 0;
   }
-  a { color: var(--accent); }
+  h2 {
+    color: var(--ink);
+    font-size: clamp(1.03rem, 3.2vw, 1.17rem);
+    font-weight: 720;
+    line-height: 1.45;
+    margin: 26px 0 8px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+  }
+  p, li { font-size: .97rem; color: var(--ink); }
+  p { margin: 0 0 12px; }
+  ul { padding-inline-start: 1.25em; margin: 10px 0 14px; }
+  li + li { margin-top: .5em; }
+  li::marker { color: var(--accent); }
+  strong { font-weight: 690; }
+  .meta { color: var(--muted); font-size: .83rem; margin: 8px 0 0; line-height: 1.65; }
+  .notice {
+    border: 1px solid var(--border);
+    border-inline-start: 3px solid var(--accent);
+    background: var(--tint);
+    padding: 14px;
+    border-radius: 12px;
+    margin: 16px 0;
+    font-size: .95rem;
+  }
+  .notice > strong:first-child { display: block; margin-bottom: 5px; color: var(--accent); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
   .back {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    min-height: 48px;
     text-decoration: none;
-    font-weight: 600;
+    font-size: .86rem;
+    font-weight: 700;
     padding: 8px 14px;
     border: 1px solid var(--border);
-    border-radius: 999px;
+    border-radius: 10px;
+    background: var(--tint);
   }
-  hr { border: 0; border-top: 1px solid var(--border); margin: 28px 0; }
+  @media (hover: hover) {
+    .back:hover { border-color: var(--accent); }
+  }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 28px 0 20px; }
+  section[lang="ta"] { line-height: 1.85; }
+  section[lang="ta"] h2 { border: 0; padding: 0; margin-top: 0; letter-spacing: normal; line-height: 1.65; }
+  code { font-size: .9em; overflow-wrap: anywhere; }
+  @media (max-width: 360px) {
+    main { padding: 14px; border-radius: 14px; }
+  }
+  @media print {
+    :root { color-scheme: light; --bg: #fff; --card: #fff; --ink: #111; --muted: #444; --accent: #244a34; --border: #bbb; --tint: #fff; }
+    body, main { padding: 0; border: 0; }
+    .back { display: none; }
+  }
 </style>
 </head>
 <body>
