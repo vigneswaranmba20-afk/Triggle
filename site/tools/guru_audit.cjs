@@ -33,7 +33,7 @@ const tamil = /[\u0b80-\u0bff]/;
 // A review applies only to the exact bilingual question and overlay inspected.
 const reviews = require('../../docs/curriculum/guru/reviews.json');
 const excluded = new Set(require('../../docs/curriculum/guru/excluded.json'));
-assert.equal(excluded.size,67);
+assert.equal(excluded.size,66);
 const inventory = [], totals = new Map(), ids = new Set(), seen = new Set();
 let formulas = 0;
 function validate(step) {

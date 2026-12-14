@@ -70,15 +70,18 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
     from edition2025.guru import methods, alternative_plans, extra_steps
     walkthroughs = methods()
     derivations = extra_steps()
+    chapter_one = json.loads((HERE/"edition2025/ch1_detail.json").read_text())
     for row in rows:
+        if row["id"] in chapter_one:
+            row["detailedSteps"] = chapter_one.pop(row["id"])
         if row["id"] in derivations:
             row["derivations"] = derivations.pop(row["id"])
         if row["id"] in walkthroughs:
             row["walkthroughs"] = walkthroughs.pop(row["id"])
             if len(row["walkthroughs"]) == 2:
                 row["alternativePlan"] = alternative_plans[row["id"]]
-    if derivations or walkthroughs:
-        raise ValueError(f"Missing GURU routes: {list(derivations | walkthroughs)}")
+    if chapter_one or derivations or walkthroughs:
+        raise ValueError(f"Missing GURU routes: {list(chapter_one | derivations | walkthroughs)}")
     from difficulty import textbook_difficulty
     difficulty, _ = textbook_difficulty(rows)
     for row in rows:
