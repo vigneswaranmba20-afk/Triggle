@@ -5,9 +5,12 @@ from content import block
 def additions():
     out = {}
 
-    def add(key, step, en, ta, *math):
+    def add(key, step, en, ta, *math, at=0, replace=0):
         rid = 'g12-ch2-' + (key if key.startswith('example') else 'ex2.' + key)
-        out.setdefault(rid, {}).setdefault(step, []).append(block(en, ta, *math))
+        entry = block(en, ta, *math)
+        if at or replace:
+            entry.update(at=at, replaceCount=replace)
+        out.setdefault(rid, {}).setdefault(step, []).append(entry)
 
     for n in (1, 2, 4):
         add(f'1-q{n}', 1,
@@ -28,7 +31,11 @@ def additions():
         "Both factors have positive squared modulus, so their product and quotient have reciprocals. Multiply the product by its conjugate to obtain the real denominator.",
         "இரு காரணிகளின் மட்டு வர்க்கங்களும் நேர்மம். எனவே பெருக்கற்பலனுக்கும் ஈவுக்கும் பெருக்கல் நேர்மாறு உண்டு. மெய்யெண் பகுதியைப் பெறப் பெருக்கற்பலனை அதன் இணைக் கலப்பெண்ணால் பெருக்குக.",
         r'|z_1|^2=4+1=5,\quad |z_2|^2=16+9=25',
-        r'|z_1z_2|^2=5\cdot25=125',
+        r'|z_1z_2|^2=5\cdot25=125')
+    add('4-q3', 2,
+        "Multiply the numerator one and the product in the denominator by the same conjugate.",
+        "தொகுதியில் உள்ள ஒன்றையும் பகுதியில் உள்ள பெருக்கற்பலனையும் ஒரே இணையால் பெருக்குக.",
+        r'\frac{1}{-5+10i}\cdot\frac{-5-10i}{-5-10i}',
         r'(-5+10i)(-5-10i)=25+100=125')
     add('4-q4', 1,
         "Both reciprocals exist. Their sum must also be nonzero before taking its reciprocal to recover u.",
@@ -53,10 +60,9 @@ def additions():
     add('5-q7', 1,
         "Pair each conjugate with its matching factor in Q. The squared modulus replaces that pair, leaving the other two factors.",
         "ஒவ்வோர் இணைக் கலப்பெண்ணையும் Q-ல் அதற்குரிய காரணியுடன் சேர்க்க. அவ்விரண்டின் பெருக்கற்பலன் மட்டு வர்க்கம். மற்ற இரண்டு காரணிகளும் எஞ்சும்.",
-        r'Q=z_1z_2z_3',
         r'Q\bar z_3=|z_3|^2z_1z_2=9z_1z_2',
         r'Q\bar z_2=|z_2|^2z_1z_3=4z_1z_3',
-        r'Q\bar z_1=|z_1|^2z_2z_3=z_2z_3')
+        r'Q\bar z_1=|z_1|^2z_2z_3=z_2z_3', at=3)
     add('5-q8', 1,
         "The given positive area rules out the origin for z. The two sides from the vertex z + iz differ by multiplication by i. This rotates a nonzero vector through a right angle without changing its length, so either side is the height for the other.",
         "பரப்பளவு நேர்மம் என்பதால் z ஆதிப்புள்ளியாக இருக்க முடியாது. z + iz என்ற உச்சியிலிருந்து செல்லும் ஒரு பக்கத்தை i-ஆல் பெருக்க மற்றது கிடைக்கும். இப்பெருக்கல் நீளம் மாறாமல் செங்கோண அளவு சுழற்றுகிறது. எனவே ஒரு பக்கம் மற்றதற்குரிய உயரமாகும்.",
@@ -65,8 +71,9 @@ def additions():
         "Complete a square and subtract the extra term. Factoring the difference of squares gives two quadratics. Complete the square in each to read both signs.",
         "முழு வர்க்கமாக்கிக் கூடுதலாகச் சேர்த்த உறுப்பைக் கழிக்க. இரு வர்க்கங்களின் வித்தியாசத்தைக் காரணிப்படுத்தி இரு இருபடிக் கோவைகளைப் பெறுக. ஒவ்வொன்றையும் முழு வர்க்கமாக்கி இரு குறிகளையும் பெறுக.",
         r'z^4+4=(z^2+2)^2-(2z)^2',
+        r'(z^2+2-2z)(z^2+2+2z)=0',
         r'z^2\mp2z+2=0\ \Rightarrow\ (z\mp1)^2=-1',
-        r'z-1=\pm i,\quad z+1=\pm i')
+        r'z=1\pm i\quad\text{(i)}', r'z=-1\pm i\quad\text{(ii)}', replace=2)
     add('6-q2', 4,
         "Divide by two. Add the square of half of each linear coefficient to both sides.",
         "இரண்டால் வகுக்க. x, y ஆகியவற்றின் கெழுக்களைப் பாதியாக்கி அவற்றின் வர்க்கங்களை இருபுறமும் கூட்டுக.",
@@ -111,16 +118,9 @@ def additions():
         r'-2r\le r^2-3\le 2r',
         r'r^2+2r-3\ge0,\quad r^2-2r-3\le0',
         r'|1-3/1|=2,\quad |3-3/3|=2')
-    mcq(10, "Compare imaginary parts first. The square root is nonnegative, so retain only candidates with a nonnegative right side. Check the result in the original equation.",
-        "முதலில் கற்பனைப் பகுதிகளை ஒப்பிடுக. வர்க்கமூலம் குறையெண் ஆகாது. எனவே வலப்பக்கம் குறையெண் ஆகாத மதிப்புகளை மட்டும் எடுத்து மூலச் சமன்பாட்டில் சரிபார்க்க.",
-        r'z=x+iy,\quad -y=2\Rightarrow y=-2',
-        r'\sqrt{x^2+4}=1+x,\quad x\ge-1',
-        r'x^2+4=x^2+2x+1\Rightarrow x=3/2',
-        r'|z|=\sqrt{9/4+4}=5/2',
-        r'5/2-(3/2-2i)=1+2i')
     mcq(11, "Multiply the product P by each conjugate. The matching pair supplies exactly the squared modulus needed as a coefficient.",
         "பெருக்கற்பலன் P ஐ ஒவ்வோர் இணைக் கலப்பெண்ணாலும் பெருக்குக. ஓர் எண்ணும் அதன் இணையும் சேர்ந்து தேவையான கெழுவாகிய மட்டு மதிப்பின் வர்க்கத்தைத் தருகின்றன.",
-        r'P=z_1z_2z_3,\quad z_j\bar z_j=|z_j|^2',
+        r'z_j\bar z_j=|z_j|^2',
         r'P\bar z_3=3^2z_1z_2=9z_1z_2',
         r'P\bar z_2=2^2z_1z_3=4z_1z_3',
         r'P\bar z_1=1^2z_2z_3=z_2z_3')
@@ -132,6 +132,7 @@ def additions():
     mcq(13, "Each reciprocal is a conjugate. Clear the denominators in the conjugate sum to find the sum S of the pairwise products. These are the cross terms in the square.",
         "ஒவ்வொரு தலைகீழியும் அதன் இணைக் கலப்பெண்ணாகும். இணைகளின் கூடுதலில் பகுதிகளை நீக்கி இரண்டிரண்டு எண்களின் பெருக்கற்பலன்களின் கூடுதல் S ஐக் காண்க. வர்க்க விரிவில் இவை இருமுறை வரும்.",
         r'P=z_1z_2z_3\ne0,\quad 1/z_j=\bar z_j',
+        r'\bar z_1+\bar z_2+\bar z_3=\overline{0}=0',
         r'S=P(\bar z_1+\bar z_2+\bar z_3)=0',
         r'S=z_2z_3+z_1z_3+z_1z_2',
         r'0=(z_1+z_2+z_3)^2',
@@ -141,10 +142,9 @@ def additions():
         r'z\ne-1,\quad (z+1)(\bar z+1)=|z+1|^2',
         r'(z-1)(\bar z+1)=|z|^2-1+z-\bar z',
         r'z-\bar z=2i\operatorname{Im}z')
-    mcq(16, "Use the conjugate to divide. In quadrant III the reference angle is a quarter of a straight angle, measured from the negative real axis.",
-        "இணைக் கலப்பெண்ணைப் பயன்படுத்தி வகுக்க. மூன்றாம் கால்பகுதியில் எதிர்ம மெய்யச்சிலிருந்து அளக்கும் மேற்கோள் கோணம் 180° இன் நான்கில் ஒரு பங்கு.",
-        r'\frac{3(-1-i)}{(-1+i)(-1-i)}=\frac{-3-3i}{2}',
-        r'-\pi+\arctan(1)=-\pi+\pi/4')
+    mcq(16, "Multiply by the conjugate above and below to get a positive real denominator.",
+        "பகுதியை நேர்ம மெய்யெண்ணாக்கத் தொகுதியையும் பகுதியையும் இணையால் பெருக்குக.",
+        r'\frac{3(-1-i)}{(-1+i)(-1-i)}=\frac{-3-3i}{2}')
     mcq(20, "Resolve each conjugate using its positive real part. Squaring doubles the numerator angle and multiplication by the positive imaginary factor adds a right angle.",
         "மெய்ப்பகுதி நேர்மம் என்பதால் இணை எண்களின் வீச்சுகளைக் காண்க. வர்க்கப்படுத்தும்போது தொகுதியின் வீச்சு இரட்டிப்பாகும். 4i ஆல் பெருக்கும்போது பகுதியின் வீச்சுடன் ஒரு செங்கோணம் கூடும்.",
         r'|1\pm i\sqrt3|=\sqrt{1+3}=2',
@@ -153,6 +153,8 @@ def additions():
     mcq(23, "After reducing the diagonal entries to the same root, subtract row one from each lower row. Expand along column one and factor the difference of squares. Conjugating the root reverses the sign.",
         "மூலைவிட்ட உறுப்புகளைச் சுருக்கிய பின் கீழுள்ள இரு நிரைகளிலிருந்தும் முதல் நிரையைக் கழிக்க. முதல் நிரல் வழியே விரித்து வர்க்கங்களின் வித்தியாசத்தைக் காரணிப்படுத்துக. இணை மூலத்தை எடுத்தால் குறி மாறும்.",
         r'-\omega^2-1=\omega^7=\omega',
+        r'R_2\gets R_2-R_1,\quad R_3\gets R_3-R_1',
+        r'3k=\begin{vmatrix}1&1&1\\0&\omega-1&\omega^2-1\\0&\omega^2-1&\omega-1\end{vmatrix}',
         r'3k=\begin{vmatrix}\omega-1&\omega^2-1\\\omega^2-1&\omega-1\end{vmatrix}',
         r'=(\omega-1)^2-(\omega^2-1)^2',
         r'=(\omega-\omega^2)(\omega+\omega^2-2)',
@@ -161,8 +163,13 @@ def additions():
     mcq(25, "Replace the first column by the column sum. Subtract row one from both lower rows. Expand down the first column without dividing by z, since zero could be a root.",
         "முதல் நிரலுக்குப் பதில் மூன்று நிரல்களின் கூடுதலை எழுதுக. கீழுள்ள இரு நிரைகளிலிருந்தும் முதல் நிரையைக் கழிக்க. பூச்சியமும் மூலமாக இருக்கலாம் என்பதால் z ஆல் வகுக்காமல் முதல் நிரல் வழியே விரிக்க.",
         r'1+\omega+\omega^2=0,\quad C_1=(z,z,z)^{\mathsf T}',
+        r'D=\begin{vmatrix}z&\omega&\omega^2\\z&z+\omega^2&1\\z&1&z+\omega\end{vmatrix}',
+        r'R_2\gets R_2-R_1,\quad R_3\gets R_3-R_1',
         r'a=\omega^2-\omega,\quad a^2=\omega+\omega^2-2=-3',
+        r'D=\begin{vmatrix}z&\omega&\omega^2\\0&z+a&1-\omega^2\\0&1-\omega&z-a\end{vmatrix}',
         r'D=z\begin{vmatrix}z+a&1-\omega^2\\1-\omega&z-a\end{vmatrix}',
         r'(1-\omega^2)(1-\omega)=2-\omega-\omega^2=3',
         r'D=z[(z+a)(z-a)-3]=z(z^2-a^2-3)')
+    from edition2025.complex_reasoning import expand
+    expand(out)
     return out
