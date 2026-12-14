@@ -52,22 +52,32 @@ def multiply(label, a, b, scale="", result=None, *, indexed=False):
                  '='+scale+matrix(sums), '='+scale+matrix(values)+(result or ''))
 
 
+def shortcut():
+    return block(
+        "For order two, interchange the main diagonal entries and negate the other two.",
+        "இரண்டாம் வரிசை அணியில் முதன்மை மூலைவிட்ட உறுப்புகளை இடமாற்றி மற்ற இரண்டின் குறிகளையும் மாற்றுக.",
+        r'\operatorname{adj}'+matrix([['a','b'],['c','d']])+'='+matrix([['d','-b'],['-c','a']]))
+
+
 def cofactors(name, a):
     square(a)
+    if len(a) == 2:
+        (p,q),(r,t) = a
+        adj = [[t,-q],[-r,p]]
+        return adj, [shortcut(), block(
+            "Apply the rule to these four entries.",
+            "இந்த நான்கு உறுப்புகளுக்கும் விதியைப் பயன்படுத்துக.",
+            name+'='+matrix(a), rf'\operatorname{{adj}}({name})='+matrix(adj))]
     c, lines = [], []
-    for i in range(len(a)):
+    for i in range(3):
         row = []
-        for j in range(len(a)):
+        for j in range(3):
             minor = [[v for k, v in enumerate(r) if k != j] for h, r in enumerate(a) if h != i]
-            if len(a) == 2:
-                value = minor[0][0]
-                work = factor(value)
-            else:
-                (p, q), (r, s) = minor
-                value = p*s-q*r
-                work = (matrix(minor).replace('bmatrix', 'vmatrix')+'='+
-                        ('-' if (i+j) % 2 else '+')+
-                        rf'({factor(p)}\cdot {factor(s)}-{factor(q)}\cdot {factor(r)})')
+            (p, q), (r, s) = minor
+            value = p*s-q*r
+            work = (matrix(minor).replace('bmatrix', 'vmatrix')+'='+
+                    ('-' if (i+j) % 2 else '+')+
+                    rf'({factor(p)}\cdot {factor(s)}-{factor(q)}\cdot {factor(r)})')
             row.append((-1)**(i+j)*value)
             lines.append(rf'C_{{{i+1}{j+1}}}=(-1)^{{{i+1}+{j+1}}}{work}={number(row[-1])}')
         c.append(row)
@@ -89,16 +99,22 @@ def inverse(name, a):
     det = sum(x*y for x, y in terms)
     if not det:
         raise ValueError("Singular matrix")
-    inv = [[Fraction(x, det) for x in row] for row in adj]
-    steps.extend([
-        block("Expand the determinant along the first row using its signed cofactors.",
-              "முதல் நிரை உறுப்புகளையும் அவற்றின் இணைக்காரணிகளையும் கொண்டு அணிக்கோவையை விரிக்க.",
-              rf'\det({name})=' + dot(*zip(*terms)) + rf'={det}\ne0'),
-        block("This square matrix has nonzero determinant. It is non-singular, so its inverse exists. Divide every entry of the adjoint by the determinant.",
-              "இந்தச் சதுர அணியின் அணிக்கோவை பூச்சியமற்றது. எனவே இது பூச்சியமற்ற கோவை அணி. இதற்கு நேர்மாறு உண்டு. சேர்ப்பு அணியின் ஒவ்வோர் உறுப்பையும் அணிக்கோவை மதிப்பால் வகுக்க.",
+    if len(a) == 2:
+        (p,q),(r,t) = a
+        steps.append(block(
+            "Subtract the other diagonal product from the main diagonal product.",
+            "முதன்மை மூலைவிட்டப் பெருக்கற்பலனிலிருந்து மற்ற மூலைவிட்டப் பெருக்கற்பலனைக் கழிக்க.",
+            rf'\det({name})={factor(p)}\cdot {factor(t)}-{factor(q)}\cdot {factor(r)}={det}\ne0'))
+    else:
+        steps.append(block(
+            "Expand along the first row using its signed cofactors.",
+            "முதல் நிரை வழியே அதன் இணைக்காரணிகளைக் கொண்டு விரிக்க.",
+            rf'\det({name})=' + dot(*zip(*terms)) + rf'={det}\ne0'))
+    steps.append(
+        block("The determinant is nonzero, so the inverse exists. Keep its reciprocal outside the adjoint.",
+              "அணிக்கோவை பூச்சியமற்றதால் நேர்மாறு உண்டு. அணிக்கோவையின் தலைகீழியைச் சேர்ப்பு அணிக்கு வெளியே வைக்க.",
               rf'{name}^{{-1}}=\dfrac{{\operatorname{{adj}}({name})}}{{\det({name})}}',
-              rf'=\dfrac{{1}}{{{det}}}'+matrix(adj), '='+matrix(inv))
-    ])
+              rf'=\dfrac{{1}}{{{det}}}'+matrix(adj)))
     return steps
 
 
@@ -187,14 +203,11 @@ def recover(find_inverse):
     b = ([[0, -2, 0], [6, 2, -6], [-3, 0, 6]] if find_inverse
          else [[2, -4, 2], [-3, 12, -7], [-2, 0, 2]])
     d = 6 if find_inverse else 4
-    expansion = (r'0+2[6(6)-(-6)(-3)]+0=2(36-18)=36' if find_inverse
-                 else r'2[12(2)-(-7)0]+4[(-3)2-(-7)(-2)]+2[(-3)0-12(-2)]')
     adj, work = cofactors('B', b)
     a = [[Fraction(x, d) for x in row] for row in adj]
     start = block("Call the given adjoint B and write d for the determinant of A. Expand along the first row with signs +, −, +.",
                   "கொடுக்கப்பட்ட சேர்ப்பு அணியை B எனவும் A-இன் அணிக்கோவையை d எனவும் கொள்க. முதல் நிரையின்படி +, −, + குறிகளுடன் விரிக்க.",
-                  r'B=\operatorname{adj}A='+matrix(b), r'\det B='+expansion,
-                  *([] if find_inverse else [r'=48-80+48=16']))
+                  r'B=\operatorname{adj}A='+matrix(b), *expansion(b,r'\det B')[0])
     signs = block("For a real square matrix of order three, the determinant of its adjoint is the square of its determinant. This positive value gives two nonzero roots. Both A and B are invertible.",
                   "மூன்றாம் வரிசை மெய்ச் சதுர அணியின் சேர்ப்பு அணிக்கான அணிக்கோவை, மூல அணியின் அணிக்கோவையின் வர்க்கமாகும். இம்மிகை மதிப்புக்கு இரு பூச்சியமற்ற வர்க்கமூலங்கள் உண்டு. A, B இரண்டிற்கும் நேர்மாறு உண்டு.",
                   rf'd^2=\det B={d*d}\ne0,\qquad d=\pm {d}')
@@ -206,7 +219,7 @@ def recover(find_inverse):
         solve = [block("In the inverse formula the numerator is exactly the given matrix. Choose one sign for the whole matrix.",
                        "நேர்மாற்று வாய்பாட்டின் தொகுதி கொடுக்கப்பட்ட சேர்ப்பு அணியே. அணி முழுவதற்கும் ஒரே குறியைத் தேர்க.",
                        r'A^{-1}=\dfrac{\operatorname{adj}A}{d}=\dfrac Bd',
-                       r'=\pm\dfrac16'+matrix(b), r'=\pm'+matrix([[Fraction(x, 6) for x in row] for row in b]))]
+                       r'=\pm\dfrac16'+matrix(b))]
     else:
         solve = [block("The adjoint of the adjoint of a matrix of order three is d times that matrix. Divide by each possible d.",
                        "மூன்றாம் வரிசை அணியின் சேர்ப்பு அணிக்கு மீண்டும் சேர்ப்பு அணி கண்டால் d மடங்கு மூல அணி கிடைக்கும். d-இன் இரு மதிப்புகளாலும் தனித்தனியே வகுக்க.",
@@ -367,6 +380,22 @@ alternative_plans = {
 }
 
 
+def expansion(rows, label):
+    """First-row Laplace expansion of a numerical order-three determinant."""
+    lines = [label+'='+matrix(rows).replace('bmatrix', 'vmatrix')]
+    terms = []
+    for j, x in enumerate(rows[0]):
+        sub = [row[:j]+row[j+1:] for row in rows[1:]]
+        (p,q),(r,s) = sub
+        minor = p*s-q*r
+        lines.append(rf'M_{{1{j+1}}}='+matrix(sub).replace('bmatrix','vmatrix')+
+                     rf'={factor(p)}\cdot {factor(s)}-{factor(q)}\cdot {factor(r)}={minor}')
+        terms.append((-1)**j*x*minor)
+        lines.append(rf'(-1)^{{1+{j+1}}}{factor(x)}\cdot {factor(minor)}={terms[-1]}')
+    lines.append(label+'='+'+'.join(map(factor,terms))+'='+str(sum(terms)))
+    return lines, sum(terms)
+
+
 def cramer_steps(a, constants, names):
     """Expand the four determinants in the order used by the reader."""
     square(a)
@@ -375,16 +404,9 @@ def cramer_steps(a, constants, names):
         rows = [[constants[i] if j+1 == index else x for j, x in enumerate(row)]
                 for i, row in enumerate(a)]
         label = r'\Delta' + ('_'+symbol if symbol else '')
-        lines = [label+'='+matrix(rows).replace('bmatrix', 'vmatrix')]
-        terms = []
-        for j, x in enumerate(rows[0]):
-            (p, q), (r, s) = [row[:j]+row[j+1:] for row in rows[1:]]
-            minor = p*s-q*r
-            lines.append(rf'M_{{1{j+1}}}={factor(p)}\cdot {factor(s)}-{factor(q)}\cdot {factor(r)}={minor}')
-            terms.append((-1)**j*x*minor)
-            lines.append(rf'(-1)^{{1+{j+1}}}{factor(x)}\cdot {factor(minor)}={terms[-1]}')
+        lines, det_value = expansion(rows,label)
         if index == 0:
-            det = sum(terms)
+            det = det_value
             if not det:
                 raise ValueError('Singular Cramer system')
             stages[1] = [block(
@@ -440,7 +462,6 @@ def extra_steps():
                                "அரைக் கோணத்தின் டேன்ஜென்ட் வரையறுக்கப்படும் இடத்தில் அணிக்கோவை மிகை. எனவே B நேர்மாறு அணி.",
                                r't=\tan\dfrac\theta2,\quad \cos\dfrac\theta2\ne0',r'1+t^2>0,\quad AB=I_2'), transfer('A',r)]},
         'example-1.1': {2:cofactors('A',[[8,-6,2],[-6,7,-4],[2,-4,3]])[1]},
-        'example-1.2': {1:[transfer('C',[['d','-c'],['-b','a']])]},
         'example-1.3': {2:cofactors('A',[[2,-1,3],[-5,3,1],[-3,2,3]])[1]},
         'example-1.5': {2:cofactors(r'\operatorname{adj}A',[[7,7,-7],[-1,11,7],[11,5,7]])[1]},
         'example-1.7': {1:[block("Transposing sends row i to column i, so deleting row i and column j now removes the original column i and row j. Transposition preserves the minor determinant and the sign is unchanged.",
@@ -516,8 +537,8 @@ def extra_steps():
         extra['ex1.3-q1-'+key]={1:[
             block("Read the coefficients in variable order, one equation per row. The constants form column B. We can isolate X by left multiplication if A is invertible.",
                   "மாறிகளின் வரிசைப்படி ஒவ்வொரு சமன்பாட்டின் கெழுக்களையும் ஒரு நிரையாக எழுதுக. மாறிலிகள் B என்ற நிரலாகும். A-க்கு நேர்மாறு இருந்தால் இடப்புறத்தில் அதனால் பெருக்கி X-ஐத் தனிப்படுத்தலாம்.",
-                  'AX=B,\\quad B='+matrix(transpose([constants])))],
-            2: inverse('A', coefficients),
+                  matrix(coefficients)+matrix(transpose(['xyz'[:len(constants)]]))+'='+matrix(transpose([constants])))],
+            (2 if len(coefficients) == 2 else 3): inverse('A', coefficients),
             (3 if len(coefficients) == 2 else 4): [multiply('X=A^{-1}B',adj,transpose([constants]),rf'\dfrac1{{{det}}}')]}
     extra['ex1.8-q7']={1:[block(
         "Only the bottom entry of column three contributes. Delete its row and column. The signed minor multiplies that entry. The given determinant must be squared because the order is three.",
@@ -546,28 +567,19 @@ def extra_steps():
         "கெழு அணிக்கு நேர்மாறு இருந்தால் பூச்சியத் தீர்வு மட்டுமே கிடைக்கும். பூச்சியமற்ற தீர்வுக்கு அதன் அணிக்கோவை பூச்சியமாக வேண்டும். முதல் நிரை வழியாக மாறி வரும் குறிகளுடன் விரிக்க.",
         r's=\sin\theta,\quad c=\cos\theta',
         r'\det A=\begin{vmatrix}1&s&-c\\c&-1&1\\s&1&-1\end{vmatrix}',
+        r'=1(-1)^{1+1}\begin{vmatrix}-1&1\\1&-1\end{vmatrix}',
+        r'{}+s(-1)^{1+2}\begin{vmatrix}c&1\\s&-1\end{vmatrix}',
+        r'{}+(-c)(-1)^{1+3}\begin{vmatrix}c&-1\\s&1\end{vmatrix}',
         r'=1(1-1)-s(-c-s)-c(c+s)',r'=s(c+s)-c(c+s)=(s-c)(s+c)',
         r'\sin^2\theta-\cos^2\theta=-\cos(2\theta)',
         r'0\le2\theta\le2\pi,\quad 2\theta=\frac\pi2,\frac{3\pi}2')]}
-    extra['ex1.2-q1-iv']={1:[block(
-        "Expand the first row with signs +, −, +. For each entry delete its row and column, then subtract the diagonal products in the remaining square.",
-        "முதல் நிரையை +, −, + குறிகளுடன் விரிக்க. ஒவ்வோர் உறுப்புக்கும் அதன் நிரையையும் நிரலையும் நீக்கி, எஞ்சும் அணியின் மூலைவிட்டப் பெருக்கற்பலன்களின் வித்தியாசத்தைக் காண்க.",
-        r'C_{11}=4(-1)-(-6)(1)=2',
-        r'C_{12}=-[2(-1)-(-6)(5)]=-28',
-        r'C_{13}=2(1)-4(5)=-18',
-        r'\det M=1(2)+(-2)(-28)+3(-18)',r'=2+56-54=4\ne0')]}
-    extra['ex1.2-q1-v']={1:[block(
-        "Use columns one, two and four. In the first column only the last entry contributes. Delete row three and column one of this submatrix. The sign is positive.",
-        "ஒன்று, இரண்டு, நான்காம் நிரல்களைத் தேர்ந்தெடுக்க. முதல் நிரலில் இறுதி உறுப்பு மட்டுமே பூச்சியமற்றது. இத்துணை அணியின் மூன்றாம் நிரையையும் முதல் நிரலையும் நீக்குக. குறி நேர்மம்.",
-        r'\det M=8(-1)^{3+1}\begin{vmatrix}1&1\\2&3\end{vmatrix}',
-        r'=8(1\cdot3-1\cdot2)=8\ne0')]}
     for part in ('i','ii'):
         extra['ex1.7-q2-'+part]={1:[block(
             "Delete row one and each column in turn. Multiply the three minors by the corresponding entries with alternating signs. A nonzero determinant gives three pivots, so no variable is free in the homogeneous system.",
             "முதல் நிரையையும் ஒவ்வொரு நிரலையும் முறையே நீக்குக. மூன்று சிற்றணிக்கோவைகளையும் உரிய உறுப்புகளால் மாறி வரும் குறிகளுடன் பெருக்குக. அணிக்கோவை பூச்சியமற்றால் மூன்று முன்னணி உறுப்புகள் கிடைக்கும். எனவே சமப்படித்தான தொகுப்பில் கட்டற்ற மாறி இல்லை.",
-            r'M_{11}=3(2)-\lambda(1)=6-\lambda',
-            r'M_{12}=4(2)-\lambda(2)=8-2\lambda',
-            r'M_{13}=4(1)-3(2)=-2',
+            r'M_{11}=\begin{vmatrix}3&\lambda\\1&2\end{vmatrix}=3(2)-\lambda(1)=6-\lambda',
+            r'M_{12}=\begin{vmatrix}4&\lambda\\2&2\end{vmatrix}=4(2)-\lambda(2)=8-2\lambda',
+            r'M_{13}=\begin{vmatrix}4&3\\2&1\end{vmatrix}=4(1)-3(2)=-2',
             r'\det A=M_{11}-M_{12}+3M_{13}',
             r'=6-\lambda-8+2\lambda-6=\lambda-8')]}
     extra['ex1.7-q1-i']={2:[block(
@@ -575,16 +587,9 @@ def extra_steps():
         "சுருக்கிய முதல் சமன்பாட்டை மூன்றாலும் இரண்டாவதை இரண்டாலும் பெருக்குக. கூட்டினால் y நீங்கும். முதல் சமன்பாட்டில் மீண்டும் பதிலிட்டு y காண்க.",
         r'9x+6y=-21t,\quad 8x-6y=4t',
         r'17x=-17t\ \Longrightarrow\ x=-t',r'2y=-7t-3(-t)=-4t,\quad y=-2t')]}
-    extra['ex1.7-q1-ii']={1:[block(
-        "Expand along the first row with alternating signs. Delete that row and the chosen column for each minor. Keep the negative third entry when multiplying.",
-        "முதல் நிரை வழியாக மாறி வரும் குறிகளுடன் விரிக்க. ஒவ்வொரு சிற்றணிக்கோவைக்கும் அந்த நிரையையும் தேர்ந்த நிரலையும் நீக்குக. பெருக்கும்போது மூன்றாம் உறுப்பின் எதிர்மக் குறியைத் தக்கவைக்க.",
-        r'M_{11}=(-1)3-(-2)1=-1',
-        r'M_{12}=1(3)-(-2)3=9',
-        r'M_{13}=1(1)-(-1)3=4',
-        r'\det A=2(-1)-3(9)+(-1)4=-33')]}
     extra['ex1.4-q1-iii'] = cramer_steps([[3,3,-1],[2,-1,2],[4,3,2]], [11,9,25], 'xyz')
-    extra['ex1.4-q1-iv'] = cramer_steps([[3,-4,-2],[1,2,1],[2,-5,-4]], [1,2,-1], 'xyz')
-    extra['ex1.4-q5'] = cramer_steps([[2,3,2],[2,2,4],[5,4,2]], [150,200,250], 'div')
+    extra['ex1.4-q1-iv'] = cramer_steps([[3,-4,-2],[1,2,1],[2,-5,-4]], [1,2,-1], 'XYZ')
+    extra['ex1.4-q5'] = cramer_steps([[2,3,2],[2,2,4],[5,4,2]], [150,200,250], 'xyz')
     extra['example-1.6']={2:[block(
         "For a square matrix of order three, the determinant of its adjoint is the square of its determinant. Both roots are nonzero, so the inverse exists. Negating the matrix leaves each order-two minor unchanged, so the adjoint cannot determine the sign.",
         "மூன்றாம் வரிசைச் சதுர அணியின் சேர்ப்பு அணிக்கோவை, மூல அணிக்கோவையின் வர்க்கம். இரு மூலங்களும் பூச்சியமற்றவை என்பதால் நேர்மாறு உண்டு. அணியின் எல்லா உறுப்புகளின் குறிகளையும் மாற்றினாலும் இரண்டாம் வரிசைச் சிற்றணிக்கோவைகள் மாறா. எனவே சேர்ப்பு அணியால் குறியைத் தீர்மானிக்க இயலாது.",
@@ -659,4 +664,6 @@ def extra_steps():
     from edition2025.neon_ch1 import extend
     ch1_equations.extend(extra)
     extend(extra)
+    from edition2025 import ch1_supplement
+    ch1_supplement.extend(extra)
     return {prefix+key: value for key,value in extra.items()} | additions()
