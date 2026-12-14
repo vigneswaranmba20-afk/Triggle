@@ -42581,10 +42581,9 @@ window.SocratesGrade12 = {
         "m": 1
       },
       {
-        "en": "Multiply numerator and denominator by the conjugate to make the denominator real.",
-        "ta": "பகுதியை மெய்யெண்ணாக்கத் தொகுதியையும் பகுதியையும் இணைக் கலப்பெண்ணால் பெருக்குக.",
+        "en": "Compute «z^{-1} = \\dfrac{1}{5+i}» by multiplying by «5-i».",
+        "ta": "«5-i»-ஆல் பெருக்கி «z^{-1} = \\dfrac{1}{5+i}» காண்க.",
         "math": [
-          "|5+i|^2=5^2+1=26\\ne0",
           "z^{-1} = \\frac{5-i}{(5+i)(5-i)} = \\frac{5-i}{26} = \\frac{5}{26} - i\\frac{1}{26}"
         ],
         "m": 1
@@ -42604,12 +42603,10 @@ window.SocratesGrade12 = {
     "checkTa": "கூடுதலின் கற்பனைப் பகுதியும் வித்தியாசத்தின் மெய்ப்பகுதியும் பூச்சியம்.",
     "steps": [
       {
-        "en": "Let z be the sum in (i). Conjugating a sum or a power conjugates each term or base.",
-        "ta": "(i) இல் உள்ள கூடுதலை z என்க. கூடுதலின் இணை என்பது இணைகளின் கூடுதல். அடுக்கின் இணையைக் காண அடியின் இணைக்கு அதே அடுக்கை இடுக.",
+        "en": "(i) Let «z = (2+i\\sqrt{3})^{10} + (2-i\\sqrt{3})^{10}». Take the conjugate using «\\overline{z_1+z_2} = \\overline{z_1}+\\overline{z_2}» and «\\overline{w^n} = (\\overline{w})^n».",
+        "ta": "(i) «z»-ன் இணைக்கலப்பெண் «\\overline{z}» காண்க.",
         "math": [
-          "u=2+i\\sqrt3,\\quad z=u^{10}+\\bar u^{10}",
-          "\\bar z=\\bar u^{10}+u^{10}=z",
-          "\\operatorname{Im}z=0"
+          "\\overline{z} = \\overline{(2+i\\sqrt{3})^{10}} + \\overline{(2-i\\sqrt{3})^{10}} = (2-i\\sqrt{3})^{10} + (2+i\\sqrt{3})^{10} = z \\implies z \\text{ is real.}"
         ],
         "m": 1
       },
@@ -42617,8 +42614,7 @@ window.SocratesGrade12 = {
         "en": "(ii) Simplify each fraction inside the 15th powers first.",
         "ta": "(ii) முதலில் உள்ளே உள்ள பின்னங்களைச் சுருக்குக.",
         "math": [
-          "\\frac{(19+9i)(5+3i)}{25+9}=\\frac{68+102i}{34}=2+3i",
-          "\\frac{(8+i)(1-2i)}{1+4}=\\frac{10-15i}{5}=2-3i"
+          "\\frac{19+9i}{5-3i} = \\frac{(19+9i)(5+3i)}{34} = 2+3i, \\qquad \\frac{8+i}{1+2i} = \\frac{(8+i)(1-2i)}{5} = 2-3i"
         ],
         "m": 1
       },
@@ -42626,8 +42622,7 @@ window.SocratesGrade12 = {
         "en": "Let «w = (2+3i)^{15} - (2-3i)^{15}» and show «\\overline{w} = -w».",
         "ta": "«w = (2+3i)^{15} - (2-3i)^{15}» எனக் கொண்டு «\\overline{w} = -w» எனக் காட்டுக.",
         "math": [
-          "\\bar w=(2-3i)^{15}-(2+3i)^{15}=-w",
-          "2\\operatorname{Re}w=w+\\bar w=0"
+          "\\overline{w} = (2-3i)^{15} - (2+3i)^{15} = -w \\implies w \\text{ is purely imaginary.}"
         ],
         "m": 1
       }
@@ -42710,7 +42705,6 @@ window.SocratesGrade12 = {
         "en": "Since «|z_k| = 1», we have «z_k\\overline{z_k} = 1 \\implies \\frac{1}{z_k} = \\overline{z_k}» for «k = 1, 2, 3».",
         "ta": "«|z_k| = 1» என்பதால் «\\frac{1}{z_k} = \\overline{z_k}» ஆகும்.",
         "math": [
-          "z_k\\bar z_k=|z_k|^2=1\\Rightarrow 1/z_k=\\bar z_k",
           "\\left|\\frac{1}{z_1}+\\frac{1}{z_2}+\\frac{1}{z_3}\\right| = |\\overline{z_1}+\\overline{z_2}+\\overline{z_3}| = |\\overline{z_1+z_2+z_3}| = |z_1+z_2+z_3| = 1"
         ],
         "m": 2
@@ -42759,7 +42753,6 @@ window.SocratesGrade12 = {
         "en": "Let «z_1 = 1», «z_2 = -\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}», and «z_3 = -\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}». Compute the three side lengths.",
         "ta": "«z_1, z_2, z_3» எனக் கொண்டு முக்கோணத்தின் மூன்று பக்க நீளங்களையும் காண்க.",
         "math": [
-          "z_1=1,\\quad z_2=\\tfrac{-1+i\\sqrt3}2,\\quad z_3=\\bar z_2",
           "\\begin{aligned} |z_1 - z_2| &= \\left|\\frac{3}{2} - i\\frac{\\sqrt{3}}{2}\\right| = \\sqrt{\\frac{9}{4}+\\frac{3}{4}} = \\sqrt{3} \\\\ |z_2 - z_3| &= \\left|i\\sqrt{3}\\right| = \\sqrt{3} \\\\ |z_3 - z_1| &= \\left|-\\frac{3}{2} - i\\frac{\\sqrt{3}}{2}\\right| = \\sqrt{\\frac{9}{4}+\\frac{3}{4}} = \\sqrt{3} \\end{aligned}"
         ],
         "m": 2
@@ -42778,7 +42771,6 @@ window.SocratesGrade12 = {
         "en": "From «|z_k| = r», we have «z_k \\overline{z_k} = r^2 \\implies z_k = \\dfrac{r^2}{\\overline{z_k}}» for «k=1,2,3».",
         "ta": "«|z_k| = r» என்பதால் «z_k = \\dfrac{r^2}{\\overline{z_k}}» ஆகும்.",
         "math": [
-          "z_k\\bar z_k=r^2>0\\Rightarrow z_k=r^2/\\bar z_k",
           "z_1+z_2+z_3 = r^2\\left(\\frac{1}{\\overline{z_1}}+\\frac{1}{\\overline{z_2}}+\\frac{1}{\\overline{z_3}}\\right) = r^2\\,\\frac{\\overline{z_2 z_3 + z_3 z_1 + z_1 z_2}}{\\overline{z_1 z_2 z_3}}"
         ],
         "m": 1
@@ -42812,8 +42804,7 @@ window.SocratesGrade12 = {
         "en": "Take moduli on both sides of «z^2 = \\overline{z}».",
         "ta": "இருபுறமும் மட்டு எடுக்க.",
         "math": [
-          "|z|^2=|z|\\Rightarrow |z|(|z|-1)=0",
-          "|z|\\in\\{0,1\\}"
+          "|z|^2 = |z| \\implies |z|(|z|-1) = 0 \\implies |z| = 0 \\text{ or } |z| = 1"
         ],
         "m": 1
       },
@@ -42821,9 +42812,7 @@ window.SocratesGrade12 = {
         "en": "Case 1: «|z|=0 \\implies z = 0» (1 solution). Case 2: «|z|=1 \\implies z\\overline{z} = 1 \\implies \\overline{z} = \\frac{1}{z}».",
         "ta": "நிலை 1: «z = 0» (1 தீர்வு). நிலை 2: «|z|=1 \\implies \\overline{z} = \\frac{1}{z}».",
         "math": [
-          "|z|=1\\Rightarrow z^2=\\bar z=1/z",
-          "z^3=1\\Rightarrow (z-1)(z^2+z+1)=0",
-          "z=1,\\quad z=\\frac{-1\\pm i\\sqrt3}2"
+          "z^2 = \\frac{1}{z} \\implies z^3 = 1 \\text{ (3 non-zero solutions: } 1, \\omega, \\omega^2\\text{)}"
         ],
         "m": 1
       }
@@ -42846,8 +42835,6 @@ window.SocratesGrade12 = {
         "en": "Write a root as «u+iv». Its square gives «u^2-v^2=6» and «2uv=-8». Its modulus gives «u^2+v^2=10». Adding and subtracting the first and last equations fixes the sizes of u and v; their signs must be opposite.",
         "ta": "ஒரு வர்க்கமூலத்தை «u+iv» என்க. வர்க்கப்படுத்தினால் «u^2-v^2=6», «2uv=-8». கலப்பு எண்ணின் மட்டிலிருந்து «u^2+v^2=10». முதல் மற்றும் கடைசிச் சமன்பாடுகளைக் கூட்டியும் கழித்தும் u, v ஆகியவற்றின் அளவுகளைப் பெறலாம். அவற்றின் குறிகள் எதிரெதிராக இருக்க வேண்டும்.",
         "math": [
-          "2u^2=10+6=16,\\quad 2v^2=10-6=4",
-          "uv=-4\\Rightarrow v=-4/u",
           "u^2=8,\\quad v^2=2,\\quad u+iv=\\pm(2\\sqrt{2}-i\\sqrt{2})"
         ],
         "m": 1
@@ -42926,9 +42913,7 @@ window.SocratesGrade12 = {
       {
         "en": "This is the set of all points «z» whose distance from «z_0 = -2 + i» is strictly less than «r = 2», i.e., the interior of the circle with centre «(-2, 1)» and radius «2».",
         "ta": "இது «z_0 = -2 + i» புள்ளியிலிருந்து 2 அலகுகளுக்குக் குறைவான தொலைவிலுள்ள புள்ளிகள், அதாவது மையம் «(-2, 1)», ஆரம் «2» கொண்ட வட்டத்தின் உட்பகுதியாகும்.",
-        "math": [
-          "z=x+iy,\\quad (x+2)^2+(y-1)^2<4"
-        ],
+        "math": [],
         "m": 1
       }
     ],
@@ -42945,11 +42930,7 @@ window.SocratesGrade12 = {
         "en": "Substitute «z = x + iy» and square both sides in each part.",
         "ta": "«z = x + iy» எனப் பிரதியிட்டு இருபுறமும் வர்க்கப்படுத்தவும்.",
         "math": [
-          "\\text{(i)}\\quad x^2+y^2=x^2+(y-1)^2",
-          "0=-2y+1\\Rightarrow 2y-1=0",
-          "\\text{(ii)}\\quad (2x-3)^2+(2y-1)^2=9",
-          "4x^2-12x+9+4y^2-4y+1=9",
-          "4x^2+4y^2-12x-4y+1=0"
+          "\\begin{aligned} \\text{(i) } & \\sqrt{x^2+y^2} = \\sqrt{x^2+(y-1)^2} \\implies x^2+y^2 = x^2+y^2-2y+1 \\implies 2y - 1 = 0 \\\\ \\text{(ii) } & |(2x-3) + i(2y-1)|^2 = 9 \\implies (2x-3)^2 + (2y-1)^2 = 9 \\implies 4x^2 + 4y^2 - 12x - 4y + 1 = 0 \\end{aligned}"
         ],
         "m": 2
       }
@@ -42965,17 +42946,14 @@ window.SocratesGrade12 = {
       {
         "en": "All four numbers have modulus «r = \\sqrt{(\\pm\\sqrt{3})^2 + (\\pm 1)^2} = 2» and reference angle «\\alpha = \\tan^{-1}\\left|\\frac{y}{x}\\right| = \\tan^{-1}\\frac{1}{\\sqrt{3}} = \\frac{\\pi}{6}».",
         "ta": "நான்கு எண்களுக்கும் மட்டு «r = 2» மற்றும் சார்புக் கோணம் «\\alpha = \\frac{\\pi}{6}» ஆகும்.",
-        "math": [
-          "r=\\sqrt{3+1}=2,\\quad\\tan\\alpha=|y/x|=1/\\sqrt3",
-          "0<\\alpha<\\pi/2\\Rightarrow\\alpha=\\pi/6"
-        ],
+        "math": [],
         "m": 1
       },
       {
         "en": "Determine the principal argument «\\theta \\in (-\\pi, \\pi]» by quadrant:",
         "ta": "காற்பகுதியின் அடிப்படையில் முதன்மை வீச்சு «\\theta \\in (-\\pi, \\pi]» காண்க:",
         "math": [
-          "\\begin{aligned} \\text{(i) I: } & \\theta = \\alpha = \\frac{\\pi}{6} \\\\ \\text{(ii) II: } & \\theta = \\pi - \\alpha = \\frac{5\\pi}{6} \\\\ \\text{(iii) III: } & \\theta = \\alpha - \\pi = -\\frac{5\\pi}{6} \\\\ \\text{(iv) IV: } & \\theta = -\\alpha = -\\frac{\\pi}{6} \\end{aligned}"
+          "\\begin{aligned} \\text{(i) Quadrant I: } & \\theta = \\alpha = \\frac{\\pi}{6} \\\\ \\text{(ii) Quadrant II: } & \\theta = \\pi - \\alpha = \\frac{5\\pi}{6} \\\\ \\text{(iii) Quadrant III: } & \\theta = \\alpha - \\pi = -\\frac{5\\pi}{6} \\\\ \\text{(iv) Quadrant IV: } & \\theta = -\\alpha = -\\frac{\\pi}{6} \\end{aligned}"
         ],
         "m": 1
       }
@@ -42993,7 +42971,6 @@ window.SocratesGrade12 = {
         "en": "(i) For «-1-i» (Quadrant III): «r = \\sqrt{1+1} = \\sqrt{2}», «\\alpha = \\frac{\\pi}{4}», so «\\theta = \\frac{\\pi}{4} - \\pi = -\\frac{3\\pi}{4}».",
         "ta": "(i) «-1-i» (III காற்பகுதி): «r = \\sqrt{2}», «\\theta = -\\frac{3\\pi}{4}».",
         "math": [
-          "r=\\sqrt{1+1},\\quad \\theta=\\pi/4-\\pi",
           "-1 - i = \\sqrt{2}\\left(\\cos\\left(-\\frac{3\\pi}{4}\\right) + i\\sin\\left(-\\frac{3\\pi}{4}\\right)\\right) = \\sqrt{2}\\left(\\cos\\left(\\frac{3\\pi}{4}+2k\\pi\\right) - i\\sin\\left(\\frac{3\\pi}{4}+2k\\pi\\right)\\right),\\; k \\in \\mathbb{Z}"
         ],
         "m": 1
@@ -43002,7 +42979,6 @@ window.SocratesGrade12 = {
         "en": "(ii) For «1+i\\sqrt{3}» (Quadrant I): «r = \\sqrt{1+3} = 2», «\\theta = \\tan^{-1}(\\sqrt{3}) = \\frac{\\pi}{3}».",
         "ta": "(ii) «1+i\\sqrt{3}» (I காற்பகுதி): «r = 2», «\\theta = \\frac{\\pi}{3}».",
         "math": [
-          "r=\\sqrt{1+3},\\quad \\theta=\\arctan\\sqrt3",
           "1 + i\\sqrt{3} = 2\\left(\\cos\\left(\\frac{\\pi}{3}+2k\\pi\\right) + i\\sin\\left(\\frac{\\pi}{3}+2k\\pi\\right)\\right),\\; k \\in \\mathbb{Z}"
         ],
         "m": 1
@@ -43020,7 +42996,6 @@ window.SocratesGrade12 = {
         "en": "Subtract the denominator’s argument from the numerator’s. Arguments are measured modulo «2\\pi», so choose the representative in «(-\\pi,\\pi]».",
         "ta": "தொகுதியின் வீச்சிலிருந்து பகுதியின் வீச்சைக் கழிக்க. வீச்சுக் கோணங்கள் «2\\pi»-ன் மடங்குகளால் வேறுபடலாம். «(-\\pi,\\pi]» இடைவெளியில் உள்ள மதிப்பைத் தேர்ந்தெடுக்க.",
         "math": [
-          "\\operatorname{Arg}(-2)=\\pi,\\quad\\arctan\\sqrt3=\\pi/3",
           "\\arg z = \\arg(-2) - \\arg(1+i\\sqrt{3}) = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}"
         ],
         "m": 1
@@ -43198,7 +43173,6 @@ window.SocratesGrade12 = {
         "en": "(i) Write «1+i = \\sqrt{2}\\left(\\cos\\frac{\\pi}{4}+i\\sin\\frac{\\pi}{4}\\right)» and raise to the 18th power.",
         "ta": "(i) «1+i»-ஐத் துருவ வடிவில் எழுதி 18-ஆம் அடுக்கைக் காண்க.",
         "math": [
-          "r=\\sqrt{1+1},\\quad \\theta=\\arctan 1=\\pi/4",
           "(1+i)^{18} = (\\sqrt{2})^{18}\\left(\\cos\\frac{18\\pi}{4} + i\\sin\\frac{18\\pi}{4}\\right) = 2^9\\left(\\cos\\frac{\\pi}{2} + i\\sin\\frac{\\pi}{2}\\right) = 512i"
         ],
         "m": 1
@@ -43207,7 +43181,6 @@ window.SocratesGrade12 = {
         "en": "(ii) Write «-\\sqrt{3}+3i» (Quadrant II) in polar form with «r = 2\\sqrt{3}» and «\\theta = \\frac{2\\pi}{3}».",
         "ta": "(ii) «-\\sqrt{3}+3i» (II காற்பகுதி) துருவ வடிவம் «r = 2\\sqrt{3}, \\theta = \\frac{2\\pi}{3}» எழுதி 31-ஆம் அடுக்கைக் காண்க.",
         "math": [
-          "r=\\sqrt{3+9},\\quad\\theta=\\pi-\\arctan\\sqrt3",
           "(-\\sqrt{3}+3i)^{31} = (2\\sqrt{3})^{31}\\left(\\cos\\frac{62\\pi}{3} + i\\sin\\frac{62\\pi}{3}\\right) = (2\\sqrt{3})^{31}\\left(\\cos\\frac{2\\pi}{3} + i\\sin\\frac{2\\pi}{3}\\right) = (2\\sqrt{3})^{31}\\left(-\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}\\right)"
         ],
         "m": 1
@@ -43275,7 +43248,6 @@ window.SocratesGrade12 = {
         "en": "Rewrite as «z^3 = -8i = 8\\left(\\cos\\left(-\\frac{\\pi}{2}+2k\\pi\\right) + i\\sin\\left(-\\frac{\\pi}{2}+2k\\pi\\right)\\right)».",
         "ta": "«z^3 = -8i»-ஐத் துருவ வடிவில் எழுதுக.",
         "math": [
-          "z^3=-8i=8e^{i(-\\pi/2+2k\\pi)}",
           "z = \\sqrt[3]{8}\\left(\\cos\\left(\\frac{-\\pi+4k\\pi}{6}\\right) + i\\sin\\left(\\frac{-\\pi+4k\\pi}{6}\\right)\\right),\\quad k = 0, 1, 2"
         ],
         "m": 1
@@ -43306,7 +43278,6 @@ window.SocratesGrade12 = {
         "en": "Write «\\sqrt{3} + i = 2\\left(\\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}\\right)».",
         "ta": "«\\sqrt{3} + i»-ஐத் துருவ வடிவில் எழுதுக.",
         "math": [
-          "r=\\sqrt{3+1}=2,\\quad \\theta=\\arctan(1/\\sqrt3)=\\pi/6",
           "z = \\sqrt[3]{2}\\left(\\cos\\left(\\frac{\\frac{\\pi}{6}+2k\\pi}{3}\\right) + i\\sin\\left(\\frac{\\frac{\\pi}{6}+2k\\pi}{3}\\right)\\right) = 2^{1/3}\\left(\\cos\\left(\\frac{\\pi+12k\\pi}{18}\\right) + i\\sin\\left(\\frac{\\pi+12k\\pi}{18}\\right)\\right),\\; k=0,1,2"
         ],
         "m": 1

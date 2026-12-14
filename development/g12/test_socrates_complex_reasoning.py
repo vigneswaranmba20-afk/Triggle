@@ -23,6 +23,17 @@ class ComplexReasoning(unittest.TestCase):
         cls.items = json.loads(subprocess.check_output(
             ['node', '-e', script, str(HERE / 'web/socrates-ch6-data.js')]))
 
+    def test_exam_mode_preserved(self):
+        # All 142 original Exam Mode overlays, including marks, at main 76bcb58.
+        import hashlib
+        exam = {k:v['steps'] for k,v in self.items.items()}
+        digest = hashlib.sha256(json.dumps(exam,sort_keys=True).encode()).hexdigest()
+        self.assertEqual(digest,"9488a55b08f0fcdc65422f98a224726e96762cd6c80907b9637c9b22cde3307f")
+        for rid,row in self.rows.items():
+            for i,detail in row.get('detailedSteps',{}).items():
+                self.assertTrue(1 <= i <= len(exam[rid]),rid)
+                self.assertLessEqual(set(detail),{'en','ta','math'})
+
     def test_scope_and_offsets(self):
         excluded = json.loads((Path(HERE).parents[1] / 'docs/curriculum/guru/excluded.json').read_text())
         expected = {r['id'] for r in content() if r['chapter'] == 2} - set(excluded)
@@ -30,7 +41,8 @@ class ComplexReasoning(unittest.TestCase):
         self.assertEqual(len(expected), 148)
         for rid, groups in self.work.items():
             for step, notes in groups.items():
-                source = self.items.get(rid, {'steps': self.rows[rid]['quick']})['steps'][step-1]['math']
+                original = self.items.get(rid, {'steps': self.rows[rid]['quick']})['steps'][step-1]
+                source = self.rows[rid].get('detailedSteps',{}).get(step,{}).get('math',original['math'])
                 cursor = 0
                 for note in notes:
                     offset = note.get('at', 0)
@@ -92,7 +104,7 @@ class ComplexReasoning(unittest.TestCase):
             blocks = row['deep'] + [b for notes in self.work[rid].values() for b in notes]
             if overlay:
                 for i, step in enumerate(overlay['steps'],1):
-                    blocks.append(dict(en=step['en'],ta=row.get('detailedTamil',{}).get(i,step['ta'])))
+                    blocks.append({**step, **row.get('detailedSteps',{}).get(i,{})})
                 for field in ['plan','check']:
                     blocks.append(dict(en=overlay[field+'En'],ta=overlay[field+'Ta']))
             else:

@@ -59,8 +59,7 @@ for(const grade of [9,10,12]){
     const upper = grade===12;
     const item = upper ? runtime.SocratesGrade12[id] : runtime['TriggleG'+grade+'SocratesChapter'+chapter]?.[id];
     const steps = upper ? item?.steps||q.quick : q.steps;
-    const detailedSteps = steps.map((step,i)=>q.detailedTamil?.[i+1]
-      ? {...step,ta:q.detailedTamil[i+1]} : step);
+    const detailedSteps = steps.map((step,i)=>({...step,...q.detailedSteps?.[i+1]}));
     const derivations = upper ? q.derivations : item?.derivations;
     const additions = Object.entries(derivations||{});
     for(const [index, step] of additions){

@@ -22,82 +22,246 @@ def fig(src, en_alt, ta_alt, en_cap, ta_cap, placement="quick"):
     }
 
 
-# One-based step headings for Detailed Mode. Exam Mode keeps its concise titles.
-DETAILED_TAMIL = {
+# One-based Detailed Mode overrides. Exam Mode keeps its original headings and equations.
+DETAILED_STEPS = {
     7: {
-        1: r"முதலில் «z» ஐ «x+iy» வடிவில் விரிக்க.",
+        1: {
+            "ta": r"முதலில் «z» ஐ «x+iy» வடிவில் விரிக்க.",
+        },
+        2: {
+            "en": r"Multiply numerator and denominator by the conjugate to make the denominator real.",
+            "ta": r"பகுதியை மெய்யெண்ணாக்கத் தொகுதியையும் பகுதியையும் இணைக் கலப்பெண்ணால் பெருக்குக.",
+            "math": [
+                r"|5+i|^2=5^2+1=26\ne0",
+                r"z^{-1} = \frac{5-i}{(5+i)(5-i)} = \frac{5-i}{26} = \frac{5}{26} - i\frac{1}{26}",
+            ],
+        },
     },
     8: {
-        2: "(ii) முதலில் 15 ஆம் அடுக்கின் அடியாக உள்ள ஒவ்வொரு பின்னத்தையும் சுருக்குக.",
+        1: {
+            "en": r"Let z be the sum in (i). Conjugating a sum or a power conjugates each term or base.",
+            "ta": r"(i) இல் உள்ள கூடுதலை z என்க. கூடுதலின் இணை என்பது இணைகளின் கூடுதல். அடுக்கின் இணையைக் காண அடியின் இணைக்கு அதே அடுக்கை இடுக.",
+            "math": [
+                r"u=2+i\sqrt3,\quad z=u^{10}+\bar u^{10}",
+                r"\bar z=\bar u^{10}+u^{10}=z",
+                r"\operatorname{Im}z=0",
+            ],
+        },
+        2: {
+            "ta": r"(ii) முதலில் 15 ஆம் அடுக்கின் அடியாக உள்ள ஒவ்வொரு பின்னத்தையும் சுருக்குக.",
+            "math": [
+                r"\frac{(19+9i)(5+3i)}{25+9}=\frac{68+102i}{34}=2+3i",
+                r"\frac{(8+i)(1-2i)}{1+4}=\frac{10-15i}{5}=2-3i",
+            ],
+        },
+        3: {
+            "math": [
+                r"\bar w=(2-3i)^{15}-(2+3i)^{15}=-w",
+                r"2\operatorname{Re}w=w+\bar w=0",
+            ],
+        },
     },
     12: {
-        1: r"«|z_k| = 1» என்பதால் «k = 1, 2, 3» ஆகிய ஒவ்வொரு சுட்டிக்கும் «z_k\overline{z_k} = 1 \implies \frac{1}{z_k} = \overline{z_k}».",
+        1: {
+            "ta": r"«|z_k| = 1» என்பதால் «k = 1, 2, 3» ஆகிய ஒவ்வொரு சுட்டிக்கும் «z_k\overline{z_k} = 1 \implies \frac{1}{z_k} = \overline{z_k}».",
+            "math": [
+                r"z_k\bar z_k=|z_k|^2=1\Rightarrow 1/z_k=\bar z_k",
+                r"\left|\frac{1}{z_1}+\frac{1}{z_2}+\frac{1}{z_3}\right| = |\overline{z_1}+\overline{z_2}+\overline{z_3}| = |\overline{z_1+z_2+z_3}| = |z_1+z_2+z_3| = 1",
+            ],
+        },
     },
     13: {
-        1: r"«z_1 = z», «z_2 = 3+4i» எனக் கொண்டு முக்கோணச் சமனிலி «|z_1+z_2| \le |z_1|+|z_2|» மற்றும் தலைகீழ் முக்கோணச் சமனிலி «||z_1|-|z_2|| \le |z_1+z_2|» ஐப் பயன்படுத்துக.",
+        1: {
+            "ta": r"«z_1 = z», «z_2 = 3+4i» எனக் கொண்டு முக்கோணச் சமனிலி «|z_1+z_2| \le |z_1|+|z_2|» மற்றும் தலைகீழ் முக்கோணச் சமனிலி «||z_1|-|z_2|| \le |z_1+z_2|» ஐப் பயன்படுத்துக.",
+        },
     },
     14: {
-        1: r"«z_1 = 1», «z_2 = -\frac{1}{2} + i\frac{\sqrt{3}}{2}», «z_3 = -\frac{1}{2} - i\frac{\sqrt{3}}{2}» எனக் கொண்டு மூன்று பக்கங்களின் நீளங்களைக் காண்க.",
+        1: {
+            "ta": r"«z_1 = 1», «z_2 = -\frac{1}{2} + i\frac{\sqrt{3}}{2}», «z_3 = -\frac{1}{2} - i\frac{\sqrt{3}}{2}» எனக் கொண்டு மூன்று பக்கங்களின் நீளங்களைக் காண்க.",
+            "math": [
+                r"z_1=1,\quad z_2=\tfrac{-1+i\sqrt3}2,\quad z_3=\bar z_2",
+                r"\begin{aligned} |z_1 - z_2| &= \left|\frac{3}{2} - i\frac{\sqrt{3}}{2}\right| = \sqrt{\frac{9}{4}+\frac{3}{4}} = \sqrt{3} \\ |z_2 - z_3| &= \left|i\sqrt{3}\right| = \sqrt{3} \\ |z_3 - z_1| &= \left|-\frac{3}{2} - i\frac{\sqrt{3}}{2}\right| = \sqrt{\frac{9}{4}+\frac{3}{4}} = \sqrt{3} \end{aligned}",
+            ],
+        },
     },
     15: {
-        1: r"«|z_k| = r» என்பதால் «k=1,2,3» ஆகிய ஒவ்வொரு சுட்டிக்கும் «z_k \overline{z_k} = r^2 \implies z_k = \dfrac{r^2}{\overline{z_k}}».",
-        2: r"«|\overline{w}| = |w|», «|z_1 z_2 z_3| = r^3» ஆகியவற்றைப் பயன்படுத்தி இருபுறமும் மட்டு காண்க.",
-        3: r"«z_1+z_2+z_3 \neq 0» என்பதால் «|z_1+z_2+z_3|» ஆல் வகுத்து «r» ஆல் பெருக்குக.",
+        1: {
+            "ta": r"«|z_k| = r» என்பதால் «k=1,2,3» ஆகிய ஒவ்வொரு சுட்டிக்கும் «z_k \overline{z_k} = r^2 \implies z_k = \dfrac{r^2}{\overline{z_k}}».",
+            "math": [
+                r"z_k\bar z_k=r^2>0\Rightarrow z_k=r^2/\bar z_k",
+                r"z_1+z_2+z_3 = r^2\left(\frac{1}{\overline{z_1}}+\frac{1}{\overline{z_2}}+\frac{1}{\overline{z_3}}\right) = r^2\,\frac{\overline{z_2 z_3 + z_3 z_1 + z_1 z_2}}{\overline{z_1 z_2 z_3}}",
+            ],
+        },
+        2: {
+            "ta": r"«|\overline{w}| = |w|», «|z_1 z_2 z_3| = r^3» ஆகியவற்றைப் பயன்படுத்தி இருபுறமும் மட்டு காண்க.",
+        },
+        3: {
+            "ta": r"«z_1+z_2+z_3 \neq 0» என்பதால் «|z_1+z_2+z_3|» ஆல் வகுத்து «r» ஆல் பெருக்குக.",
+        },
     },
     16: {
-        1: r"«z^2 = \overline{z}» இன் இருபுறமும் மட்டு காண்க.",
-        2: r"முதல் நிலையில் «|z|=0 \implies z = 0» என்பதால் ஒரு தீர்வு கிடைக்கும். இரண்டாம் நிலையில் «|z|=1 \implies z\overline{z} = 1 \implies \overline{z} = \frac{1}{z}».",
+        1: {
+            "ta": r"«z^2 = \overline{z}» இன் இருபுறமும் மட்டு காண்க.",
+            "math": [
+                r"|z|^2=|z|\Rightarrow |z|(|z|-1)=0",
+                r"|z|\in\{0,1\}",
+            ],
+        },
+        2: {
+            "ta": r"முதல் நிலையில் «|z|=0 \implies z = 0» என்பதால் ஒரு தீர்வு கிடைக்கும். இரண்டாம் நிலையில் «|z|=1 \implies z\overline{z} = 1 \implies \overline{z} = \frac{1}{z}».",
+            "math": [
+                r"|z|=1\Rightarrow z^2=\bar z=1/z",
+                r"z^3=1\Rightarrow (z-1)(z^2+z+1)=0",
+                r"z=1,\quad z=\frac{-1\pm i\sqrt3}2",
+            ],
+        },
+    },
+    17: {
+        2: {
+            "math": [
+                r"2u^2=10+6=16,\quad 2v^2=10-6=4",
+                r"uv=-4\Rightarrow v=-4/u",
+                r"u^2=8,\quad v^2=2,\quad u+iv=\pm(2\sqrt{2}-i\sqrt{2})",
+            ],
+        },
     },
     18: {
-        2: r"«A, B, C» முறையே «z, z+iz, iz» ஐக் குறிக்கட்டும். பக்க நீளங்களின் வர்க்கங்களைக் காண்க.",
-        3: r"«AB = BC» மற்றும் «AB^2 + BC^2 = 13 + 13 = 26 = CA^2» என்பதால் «\triangle ABC» இருசமபக்கச் செங்கோண முக்கோணமாகும்.",
+        2: {
+            "ta": r"«A, B, C» முறையே «z, z+iz, iz» ஐக் குறிக்கட்டும். பக்க நீளங்களின் வர்க்கங்களைக் காண்க.",
+        },
+        3: {
+            "ta": r"«AB = BC» மற்றும் «AB^2 + BC^2 = 13 + 13 = 26 = CA^2» என்பதால் «\triangle ABC» இருசமபக்கச் செங்கோண முக்கோணமாகும்.",
+        },
     },
     19: {
-        2: r"இதிலிருந்து மையம் «z_0 = \left(\frac{5}{3}, -\frac{1}{3}\right)» மற்றும் ஆரம் «r = \frac{4}{3}» எனக் கிடைக்கிறது.",
+        2: {
+            "ta": r"இதிலிருந்து மையம் «z_0 = \left(\frac{5}{3}, -\frac{1}{3}\right)» மற்றும் ஆரம் «r = \frac{4}{3}» எனக் கிடைக்கிறது.",
+        },
     },
     20: {
-        2: r"«z_0 = -2 + i» இலிருந்து «r = 2» ஐவிடக் குறைவான தொலைவிலுள்ள «z» புள்ளிகள், மையம் «(-2, 1)» மற்றும் ஆரம் «2» கொண்ட வட்டத்தின் உட்பகுதியில் அமைகின்றன.",
+        2: {
+            "ta": r"«z_0 = -2 + i» இலிருந்து «r = 2» ஐவிடக் குறைவான தொலைவிலுள்ள «z» புள்ளிகள், மையம் «(-2, 1)» மற்றும் ஆரம் «2» கொண்ட வட்டத்தின் உட்பகுதியில் அமைகின்றன.",
+            "math": [
+                r"z=x+iy,\quad (x+2)^2+(y-1)^2<4",
+            ],
+        },
+    },
+    21: {
+        1: {
+            "math": [
+                r"\text{(i)}\quad x^2+y^2=x^2+(y-1)^2",
+                r"0=-2y+1\Rightarrow 2y-1=0",
+                r"\text{(ii)}\quad (2x-3)^2+(2y-1)^2=9",
+                r"4x^2-12x+9+4y^2-4y+1=9",
+                r"4x^2+4y^2-12x-4y+1=0",
+            ],
+        },
     },
     22: {
-        1: r"நான்கு எண்களுக்கும் மட்டு «r = \sqrt{(\pm\sqrt{3})^2 + (\pm 1)^2} = 2» மற்றும் சார்புக் கோணம் «\alpha = \tan^{-1}\left|\frac{y}{x}\right| = \tan^{-1}\frac{1}{\sqrt{3}} = \frac{\pi}{6}» ஆகும்.",
+        1: {
+            "ta": r"நான்கு எண்களுக்கும் மட்டு «r = \sqrt{(\pm\sqrt{3})^2 + (\pm 1)^2} = 2» மற்றும் சார்புக் கோணம் «\alpha = \tan^{-1}\left|\frac{y}{x}\right| = \tan^{-1}\frac{1}{\sqrt{3}} = \frac{\pi}{6}» ஆகும்.",
+            "math": [
+                r"r=\sqrt{3+1}=2,\quad\tan\alpha=|y/x|=1/\sqrt3",
+                r"0<\alpha<\pi/2\Rightarrow\alpha=\pi/6",
+            ],
+        },
+        2: {
+            "math": [
+                r"\begin{aligned} \text{(i) I: } & \theta = \alpha = \frac{\pi}{6} \\ \text{(ii) II: } & \theta = \pi - \alpha = \frac{5\pi}{6} \\ \text{(iii) III: } & \theta = \alpha - \pi = -\frac{5\pi}{6} \\ \text{(iv) IV: } & \theta = -\alpha = -\frac{\pi}{6} \end{aligned}",
+            ],
+        },
     },
     23: {
-        1: r"(i) «-1-i» மூன்றாம் கால்பகுதியில் உள்ளது. «r = \sqrt{1+1} = \sqrt{2}», «\alpha = \frac{\pi}{4}» என்பதால் «\theta = \frac{\pi}{4} - \pi = -\frac{3\pi}{4}».",
-        2: r"(ii) «1+i\sqrt{3}» முதல் கால்பகுதியில் உள்ளது. «r = \sqrt{1+3} = 2», «\theta = \tan^{-1}(\sqrt{3}) = \frac{\pi}{3}».",
+        1: {
+            "ta": r"(i) «-1-i» மூன்றாம் கால்பகுதியில் உள்ளது. «r = \sqrt{1+1} = \sqrt{2}», «\alpha = \frac{\pi}{4}» என்பதால் «\theta = \frac{\pi}{4} - \pi = -\frac{3\pi}{4}».",
+            "math": [
+                r"r=\sqrt{1+1},\quad \theta=\pi/4-\pi",
+                r"-1 - i = \sqrt{2}\left(\cos\left(-\frac{3\pi}{4}\right) + i\sin\left(-\frac{3\pi}{4}\right)\right) = \sqrt{2}\left(\cos\left(\frac{3\pi}{4}+2k\pi\right) - i\sin\left(\frac{3\pi}{4}+2k\pi\right)\right),\; k \in \mathbb{Z}",
+            ],
+        },
+        2: {
+            "ta": r"(ii) «1+i\sqrt{3}» முதல் கால்பகுதியில் உள்ளது. «r = \sqrt{1+3} = 2», «\theta = \tan^{-1}(\sqrt{3}) = \frac{\pi}{3}».",
+            "math": [
+                r"r=\sqrt{1+3},\quad \theta=\arctan\sqrt3",
+                r"1 + i\sqrt{3} = 2\left(\cos\left(\frac{\pi}{3}+2k\pi\right) + i\sin\left(\frac{\pi}{3}+2k\pi\right)\right),\; k \in \mathbb{Z}",
+            ],
+        },
     },
     24: {
-        2: r"«\frac{2\pi}{3} \in (-\pi, \pi]» என்பதால் இதுவே முதன்மை வீச்சு «\operatorname{Arg} z» ஆகும்.",
+        1: {
+            "math": [
+                r"\operatorname{Arg}(-2)=\pi,\quad\arctan\sqrt3=\pi/3",
+                r"\arg z = \arg(-2) - \arg(1+i\sqrt{3}) = \pi - \frac{\pi}{3} = \frac{2\pi}{3}",
+            ],
+        },
+        2: {
+            "ta": r"«\frac{2\pi}{3} \in (-\pi, \pi]» என்பதால் இதுவே முதன்மை வீச்சு «\operatorname{Arg} z» ஆகும்.",
+        },
     },
     28: {
-        1: r"டி மாய்வரின் தேற்றப்படி «z^n = \cos n\theta + i\sin n\theta» மற்றும் «\dfrac{1}{z^n} = z^{-n} = \cos n\theta - i\sin n\theta».",
+        1: {
+            "ta": r"டி மாய்வரின் தேற்றப்படி «z^n = \cos n\theta + i\sin n\theta» மற்றும் «\dfrac{1}{z^n} = z^{-n} = \cos n\theta - i\sin n\theta».",
+        },
     },
     30: {
-        1: r"«z = \cos 2\theta + i\sin 2\theta» என்க. «|z|=1» என்பதால் «\overline{z} = \frac{1}{z} = \cos 2\theta - i\sin 2\theta».",
-        2: r"சுருக்குவதற்கு «z \ne -1» வேண்டும். அதாவது முழு எண் «k» க்கு «\theta \ne \pi/2+k\pi». டி மாய்வரின் தேற்றப்படி «z» இன் 30 ஆம் அடுக்கைக் காண்க.",
+        1: {
+            "ta": r"«z = \cos 2\theta + i\sin 2\theta» என்க. «|z|=1» என்பதால் «\overline{z} = \frac{1}{z} = \cos 2\theta - i\sin 2\theta».",
+        },
+        2: {
+            "ta": r"சுருக்குவதற்கு «z \ne -1» வேண்டும். அதாவது முழு எண் «k» க்கு «\theta \ne \pi/2+k\pi». டி மாய்வரின் தேற்றப்படி «z» இன் 30 ஆம் அடுக்கைக் காண்க.",
+        },
     },
     31: {
-        1: r"(i) «1+i = \sqrt{2}\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right)» என எழுதி 18 ஆம் அடுக்கைக் காண்க.",
-        2: r"(ii) இரண்டாம் கால்பகுதியிலுள்ள «-\sqrt{3}+3i» ஐ «r = 2\sqrt{3}», «\theta = \frac{2\pi}{3}» கொண்டு துருவ வடிவில் எழுதுக.",
+        1: {
+            "ta": r"(i) «1+i = \sqrt{2}\left(\cos\frac{\pi}{4}+i\sin\frac{\pi}{4}\right)» என எழுதி 18 ஆம் அடுக்கைக் காண்க.",
+            "math": [
+                r"r=\sqrt{1+1},\quad \theta=\arctan 1=\pi/4",
+                r"(1+i)^{18} = (\sqrt{2})^{18}\left(\cos\frac{18\pi}{4} + i\sin\frac{18\pi}{4}\right) = 2^9\left(\cos\frac{\pi}{2} + i\sin\frac{\pi}{2}\right) = 512i",
+            ],
+        },
+        2: {
+            "ta": r"(ii) இரண்டாம் கால்பகுதியிலுள்ள «-\sqrt{3}+3i» ஐ «r = 2\sqrt{3}», «\theta = \frac{2\pi}{3}» கொண்டு துருவ வடிவில் எழுதுக.",
+            "math": [
+                r"r=\sqrt{3+9},\quad\theta=\pi-\arctan\sqrt3",
+                r"(-\sqrt{3}+3i)^{31} = (2\sqrt{3})^{31}\left(\cos\frac{62\pi}{3} + i\sin\frac{62\pi}{3}\right) = (2\sqrt{3})^{31}\left(\cos\frac{2\pi}{3} + i\sin\frac{2\pi}{3}\right) = (2\sqrt{3})^{31}\left(-\frac{1}{2} + i\frac{\sqrt{3}}{2}\right)",
+            ],
+        },
     },
     33: {
-        2: r"ஒவ்வொரு மூலத்தையும் காண்க. «k=0 \implies 1», «k=1 \implies i», «k=2 \implies -1», «k=3 \implies -i».",
+        2: {
+            "ta": r"ஒவ்வொரு மூலத்தையும் காண்க. «k=0 \implies 1», «k=1 \implies i», «k=2 \implies -1», «k=3 \implies -i».",
+        },
     },
     34: {
-        1: r"«z^3 = -8i = 8\left(\cos\left(-\frac{\pi}{2}+2k\pi\right) + i\sin\left(-\frac{\pi}{2}+2k\pi\right)\right)» என மாற்றி எழுதுக.",
+        1: {
+            "ta": r"«z^3 = -8i = 8\left(\cos\left(-\frac{\pi}{2}+2k\pi\right) + i\sin\left(-\frac{\pi}{2}+2k\pi\right)\right)» என மாற்றி எழுதுக.",
+            "math": [
+                r"z^3=-8i=8e^{i(-\pi/2+2k\pi)}",
+                r"z = \sqrt[3]{8}\left(\cos\left(\frac{-\pi+4k\pi}{6}\right) + i\sin\left(\frac{-\pi+4k\pi}{6}\right)\right),\quad k = 0, 1, 2",
+            ],
+        },
     },
     35: {
-        1: r"«\sqrt{3} + i = 2\left(\cos\frac{\pi}{6} + i\sin\frac{\pi}{6}\right)» என எழுதுக.",
+        1: {
+            "ta": r"«\sqrt{3} + i = 2\left(\cos\frac{\pi}{6} + i\sin\frac{\pi}{6}\right)» என எழுதுக.",
+            "math": [
+                r"r=\sqrt{3+1}=2,\quad \theta=\arctan(1/\sqrt3)=\pi/6",
+                r"z = \sqrt[3]{2}\left(\cos\left(\frac{\frac{\pi}{6}+2k\pi}{3}\right) + i\sin\left(\frac{\frac{\pi}{6}+2k\pi}{3}\right)\right) = 2^{1/3}\left(\cos\left(\frac{\pi+12k\pi}{18}\right) + i\sin\left(\frac{\pi+12k\pi}{18}\right)\right),\; k=0,1,2",
+            ],
+        },
     },
     36: {
-        1: r"சமபக்க முக்கோணம் «|z|=2» என்ற வட்டத்தில் அமைவதால் «z_1» ஐக் கடிகார எதிர்த்திசையில் «\frac{2\pi}{3}» மற்றும் «\frac{4\pi}{3}» கோணங்களில் சுழற்றினால் முறையே «z_2» மற்றும் «z_3» கிடைக்கும்.",
+        1: {
+            "ta": r"சமபக்க முக்கோணம் «|z|=2» என்ற வட்டத்தில் அமைவதால் «z_1» ஐக் கடிகார எதிர்த்திசையில் «\frac{2\pi}{3}» மற்றும் «\frac{4\pi}{3}» கோணங்களில் சுழற்றினால் முறையே «z_2» மற்றும் «z_3» கிடைக்கும்.",
+        },
     },
 }
 
 
 def ex(n, prompt, quick, deep, answer, **extra):
     en_p, ta_p = INV[n]
-    if n in DETAILED_TAMIL:
-        extra["detailedTamil"] = DETAILED_TAMIL[n]
+    if n in DETAILED_STEPS:
+        extra["detailedSteps"] = DETAILED_STEPS[n]
     return dict(
         id=f"g12-ch2-example-2.{n}",
         chapter=2,

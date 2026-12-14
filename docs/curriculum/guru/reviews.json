@@ -1302,12 +1302,12 @@
   "g12-ch2-example-2.7": {
     "status": "repaired",
     "reason": "Distribute first. Two minus signs make the last term positive when the square of i is replaced.",
-    "sha256": "36a5958d63a90b2c2a8b68ce126895c3ed423fe232edc8bf72de1453860fb96d"
+    "sha256": "236b999752a2c6ea66e992290412b7ad43cbac84ec9233e1445248a510d7df62"
   },
   "g12-ch2-example-2.8": {
     "status": "repaired",
     "reason": "Conjugating a power conjugates its base. Subtraction cancels the equal real parts.",
-    "sha256": "15897a8fcf4e5dae2ebf5615b7b3fdc1e89698f24e0e74e421bc5f36d83c45f4"
+    "sha256": "bf74397b8f51a88533094934c445520a4b66165774c3b9b974caa04f408022cf"
   },
   "g12-ch2-example-2.9": {
     "status": "repaired",
@@ -1327,67 +1327,67 @@
   "g12-ch2-example-2.12": {
     "status": "repaired",
     "reason": "Add the conjugates by adding their real parts and negating the entire sum of imaginary coefficients. Squaring the sign shows why the modulus stays fixed.",
-    "sha256": "8b1ee3e9c5d5139e96466bb2a8d776d0d4cd1a712585cd4068c0033aa2f4efbd"
+    "sha256": "66b3e1d6e5b7908771caaa67d4ebbc0efc6964d755f3b9331271dd1d75c7ae1a"
   },
   "g12-ch2-example-2.13": {
     "status": "repaired",
     "reason": "Subtract z from the sum to recover the fixed vector. Applying the triangle inequality again gives the lower bound.",
-    "sha256": "f494c799a5662d53c1558841061e15b5281b42fdd198d04e269266d0808b2849"
+    "sha256": "514c57115344d4e0fb6fc647a5904536b0ab5da09917766336f2345a99736847"
   },
   "g12-ch2-example-2.14": {
     "status": "repaired",
     "reason": "Subtract each pair of endpoints before measuring the sides. The two negative halves cancel in the vertical side.",
-    "sha256": "890efd9af3ba2f77bd469125d822b3b6867f01716a2715919bb9ce86ae29bedc"
+    "sha256": "08a2e52254dced0bd0f66a88dfa8bd6bbe1c07220b8ac4c2df5ee1016fe7baba"
   },
   "g12-ch2-example-2.15": {
     "status": "repaired",
     "reason": "Use the product of the three conjugates as the common denominator. Each fraction then contributes the two missing factors.",
-    "sha256": "3b96b4a09ef1b0ae530cca9752037cec42028b28125beeee3eb2051941e66e20"
+    "sha256": "d2619e41d7732f83d08ce89443b4f10cc72512b6a6ef83aaa798cc52b7579d17"
   },
   "g12-ch2-example-2.16": {
     "status": "repaired",
     "reason": "Substitute both signs of the quadratic formula. Each nonreal root squares to its conjugate. Check the real solutions separately.",
-    "sha256": "f86a29510977523f7b80760eaa348a6e85340dbb6e5adbb6724d2af0fba3053c"
+    "sha256": "e011a8fc21b32033bb20c510560d0444c76653dfb93eb6e2ffb3b5ee2dd0160f"
   },
   "g12-ch2-example-2.17": {
     "status": "repaired",
     "reason": "Choose the positive square root for u first. Divide the negative product by u to find v. Reversing both signs gives the second root.",
-    "sha256": "1ca8c7cfae8694b8be8f9794eb36ec80f943b96771561581bf8c110b729ccc8e"
+    "sha256": "06d65d65ddabec4201f0735918be06e3a7bc098aea5714802f33379fb58776a5"
   },
   "g12-ch2-example-2.18": {
     "status": "repaired",
     "reason": "Multiplying by i rotates the point through a right angle. The vertical coordinate becomes the negative of the new horizontal coordinate.",
-    "sha256": "91564cc191d2045771fb519436bfb73ed582e89ab9177a032c0f79a4d5d2c8dd"
+    "sha256": "4f7e8c44c75f421bdb40fe2deec9b028aa2d92829482d0a0a4c985603612c46b"
   },
   "g12-ch2-example-2.19": {
     "status": "repaired",
     "reason": "Factor three from every term. The sign of the imaginary coordinate reverses inside the subtracted centre.",
-    "sha256": "d907717c2a1a3bcc0716e6c1350a01ca3824432768b0fc07af08797a2671bd35"
+    "sha256": "db89526906068b3b11fc93669cfcd2cf6152aa60cc8e17c4d0f4ff9f6342b119"
   },
   "g12-ch2-example-2.20": {
     "status": "repaired",
     "reason": "Read the two coordinate differences directly. Distance equal to two describes the boundary, which the strict inequality excludes.",
-    "sha256": "2490b3aef6ce3d4a65cbef6ab2966bda97be7af98b4e1abe190fc7804438dc22"
+    "sha256": "3d25c453f567cd9e1663931ecda93e83fbe352ed2e8823cb14e0da2d860eb0d1"
   },
   "g12-ch2-example-2.21": {
     "status": "repaired",
     "reason": "Subtract i from the imaginary coordinate only. In the second expression double both coordinates before subtracting the constants.",
-    "sha256": "4d1214d76dadf9c173e8502a01ae2099739a7e367a7a219d7fc1555cbe7d589f"
+    "sha256": "3f86a71ad5207f3adadfdc23147933d538369ee182deb51e6fc67345f764a486"
   },
   "g12-ch2-example-2.22": {
     "status": "repaired",
     "reason": "The absolute ratio gives only a reference angle. The signs of cosine and sine select the correct direction for each point.",
-    "sha256": "0a70cf79dca4476ee8319d4b3a5ee7b00abf41d581c95d893becb8447ca469c0"
+    "sha256": "a7c9b319ec2858d397c987a499d56bb83bec8cfec989afcdae27750c478c9c64"
   },
   "g12-ch2-example-2.23": {
     "status": "repaired",
     "reason": "Adding a whole number of turns changes neither coordinate. The two principal angles therefore give the following complete families.",
-    "sha256": "77d96d2f783c055c805a01390e7eceebd02102a6ae9daf988364999e17b552f5"
+    "sha256": "1de47b59e8930ba79cf3c8bc793dee0c9068798d02ff6ee8f83e99e673f4d4b4"
   },
   "g12-ch2-example-2.24": {
     "status": "repaired",
     "reason": "Check the quadrant independently by multiplying the fraction above and below by the conjugate.",
-    "sha256": "e5adb0288bb7e989bc7a7f1c20c9089cc0bb993dce31c9fd2848a29cb1f7a022"
+    "sha256": "73a0811f9763f2f44d00bd49d5b0debaacadb4051357a1266a9003362b8b3202"
   },
   "g12-ch2-example-2.25": {
     "status": "repaired",
@@ -1407,7 +1407,7 @@
   "g12-ch2-example-2.28": {
     "status": "repaired",
     "reason": "The product of the two opposite directions is one. This explains why taking the reciprocal changes the sign of the sine term.",
-    "sha256": "162fbd264933e89002a4865f950f5050df6e6af3b26708cc017cc0384ceb94ec"
+    "sha256": "48e436753c609a25c69d1e751156b1af8eb426ee5c340deda674a11d46639bac"
   },
   "g12-ch2-example-2.29": {
     "status": "repaired",
@@ -1417,12 +1417,12 @@
   "g12-ch2-example-2.30": {
     "status": "repaired",
     "reason": "Find when the common factor is zero before cancelling. The unit point is negative one at odd multiples of π.",
-    "sha256": "dd3fb56248cf46d28304b13b79b739b3286f327a05c1623b2339505afae9b1ff"
+    "sha256": "6e3816b84969964b9e86c3e50aef6bc10d28d6c3b2cee2945da5a94dace9d1d1"
   },
   "g12-ch2-example-2.31": {
     "status": "repaired",
     "reason": "Multiply the angle by the exponent and subtract whole turns. The radius is raised to the power separately.",
-    "sha256": "5ab413eacf5bb0f6520737020b9da02c0d7d91fffaea011762d596ecd5bcc5f2"
+    "sha256": "8ed2da08e4861643b8745af925a8964737bf09b70c62e5e89869bfc3cde6fc35"
   },
   "g12-ch2-example-2.32": {
     "status": "repaired",
@@ -1432,22 +1432,22 @@
   "g12-ch2-example-2.33": {
     "status": "repaired",
     "reason": "Here the generating fourth root is i. The symbol used for it here has a different meaning in the questions about cube roots. Multiply successively by i to check the cycle.",
-    "sha256": "90fac165ee3aaf5cf4a636b294783893650d4aeb8b2c746c3c8ad1a91d63c3e9"
+    "sha256": "86d28265020418a39b65d1f2059a6fc78542986cf2c2a7f0e3274b5e5d506bb5"
   },
   "g12-ch2-example-2.34": {
     "status": "repaired",
     "reason": "Write the unknown root with radius R and angle t. Raising to the required power multiplies its angle. Add full turns before dividing. Increasing the index by the degree repeats a direction.",
-    "sha256": "21fb565d7e3e44d42a86f83f939273169b3c11fbaf69792b3a0a0ba81aa65c0d"
+    "sha256": "d09339422e7f0a65198d27ef9b5a39f025f31516a14229868bc38a2bdb38b2ae"
   },
   "g12-ch2-example-2.35": {
     "status": "repaired",
     "reason": "Write the unknown root with radius R and angle t. Raising to the required power multiplies its angle. Add full turns before dividing. Increasing the index by the degree repeats a direction.",
-    "sha256": "80f072f086bdd0a83c96ad0e1f48349b57f64751022ba8088209a0feea1dac58"
+    "sha256": "e8064d8530c8418932e757c02b3c03fffa34a7cbf1b43635158eb2813f17f749"
   },
   "g12-ch2-example-2.36": {
     "status": "repaired",
     "reason": "Rotate once more in the same direction. Both new vertices lie on the given circle. Reversing the order simply interchanges their labels.",
-    "sha256": "f48d47df6bcd96cba9373b92ec2afcaaa05c2dc2fe6764a66763bdb07cc4cab0"
+    "sha256": "a4a531c047140be9ebb0691928498985a5affda0b854ce5a801f9d4783982342"
   },
   "g12-ch2-ex2.7-q3-ii": {
     "status": "repaired",

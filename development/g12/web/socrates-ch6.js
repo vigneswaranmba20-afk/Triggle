@@ -198,8 +198,8 @@ function renderSocratesQuestion(q,prompt){
         panel.append(section);
       });
     }else item.steps.forEach((s,i)=>{
-      const title=!exam && lang==='ta' && q.detailedTamil?.[i+1];
-      stage(title||s[lang]||s.en,s,i+1,exam,slot===i+1);
+      const step=exam ? s : {...s,...q.detailedSteps?.[i+1]};
+      stage(step[lang]||step.en,step,i+1,exam,slot===i+1);
     });
     if(!exam){
       if(!walk){const reason=el('section','','vp-stage');reason.append(el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?')),...q.deep.map(paragraph));panel.append(reason);}
