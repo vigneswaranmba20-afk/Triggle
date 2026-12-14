@@ -221,6 +221,14 @@ def verify(browser, url, output, live):
                                       has_touch=True, reduced_motion="reduce", service_workers="block")
         page = context.new_page()
         page.set_default_timeout(8000)
+        for name,(route,clip) in ROUTES.items():
+            for lang in ('en','ta'):
+                open_lesson(page,f'{url}?lang={lang}',route)
+                enabled = page.evaluate('window.TriggleFeatureFlags.learnThroughVisuals')
+                assert isinstance(enabled, bool)
+                if not enabled:
+                    expect(page.locator('.prism-lessons, .prism-progress, .prism-count, [data-stage="video"]')).to_have_count(0)
+        page.add_init_script("(() => { let flags; Object.defineProperty(window, 'TriggleFeatureFlags', {configurable:true,get(){return flags;},set(value){flags=Object.freeze({...value,learnThroughVisuals:true});}}); })()")
         errors = []
         requests = []
         page.on("pageerror", lambda error: errors.append(str(error)))

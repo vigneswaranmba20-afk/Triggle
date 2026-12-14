@@ -232,6 +232,7 @@ window.SocratesReview = (() => {
       for (const line of body) container.append(paragraph(line));
     };
     for (const stage of pilot.stages) {
+      if (stage.id === 'video' && stage.video && window.TriggleFeatureFlags?.learnThroughVisuals !== true) continue;
       const section = el('section', '', 'card infinity-panel socrates-stage');
       section.dataset.stage = stage.id;
       if (stage.title) section.append(el('h2', stage.title[lang]));

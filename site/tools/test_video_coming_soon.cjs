@@ -45,7 +45,8 @@ function run(catalog,label){
   const sandbox={window:win,document,location,history,URL,console,
     fetch:async uri=>({ok:true,json:async()=>uri.includes('video-production-plan')?plan:catalog}),
     localStorage:{getItem(){return'en'}},requestAnimationFrame:fn=>fn()};
-  vm.runInNewContext(fs.readFileSync(path.join(root,'assets/media-language-policy.js'),'utf8'),sandbox);
+  // Existing playback checks use an isolated enabled fixture, never a release override.
+  vm.runInNewContext(fs.readFileSync(path.join(root,'assets/media-language-policy.js'),'utf8').replace('learnThroughVisuals: false','learnThroughVisuals: true'),sandbox);
   vm.runInNewContext(fs.readFileSync(path.join(root,'assets/visual-lessons.js'),'utf8'),sandbox,{filename:'visual-lessons.js'});
   setTimeout(()=>{
    try{
@@ -95,7 +96,31 @@ function run(catalog,label){
   },0);
  });
 }
+function checkHold(){
+ const policy=fs.readFileSync(path.join(root,'assets/media-language-policy.js'),'utf8');
+ const window={};
+ vm.runInNewContext(policy,{window});
+ assert.equal(typeof window.TriggleFeatureFlags.learnThroughVisuals,'boolean');
+ // Exercise the disabled variant even after the owner later restores the feature.
+ vm.runInNewContext(policy.replace('learnThroughVisuals: true','learnThroughVisuals: false'),{window});
+ assert.equal(window.TriggleFeatureFlags.learnThroughVisuals,false);
+ const elements=Object.fromEntries(['visualLessonDialog','visualLessonAction','vlVideo','vlDriveFrame'].map(id=>[id,{hidden:false}]));
+ vm.runInNewContext(fs.readFileSync(path.join(root,'assets/visual-lessons.js'),'utf8'),{window,document:{getElementById:id=>elements[id]},fetch(){assert.fail('Disabled player fetched metadata')}});
+ assert.equal(elements.visualLessonAction.hidden,true);
+ assert.equal(window.TriggleVisualPlayer.status.active,false);
+ const prism=fs.readFileSync(path.join(root,'../development/g12/web/prism.js'),'utf8');
+ vm.runInNewContext(prism,{window});
+ for(const lang of ['en','ta'])for(const route of ['chapter-2','lab-7','complex-lab-0','complex-lab-1','concept/test']){
+   window.PrismLessons.mount({querySelector(){assert.fail('Disabled PRISM reached rendering')}},route,lang,route==='concept/test'?[{id:'test'}]:null);
+ }
+ for(const [query,saved,expected] of [['?lang=ta&play=x',null,'ta'],['?play=x','ta','ta'],['?lang=en&play=x','ta','en']]){
+   let redirected;
+   vm.runInNewContext(fs.readFileSync(path.join(root,'video-lessons/library.js'),'utf8'),{window,URL,URLSearchParams,location:{search:query,href:'https://example.test/site/video-lessons/'+query,replace:value=>redirected=value},localStorage:{getItem:()=>saved}});
+   assert.equal(redirected,'https://example.test/site/index.html?lang='+expected);
+ }
+}
 (async()=>{
+ checkHold();
  await run({lessons:[]},'coming');
  await run({lessons:[{...manifest.lessons[0],language:'ta'}]},'coming');
  await run({lessons:[{...plan.plans[0],status:'ready'}]},'native');

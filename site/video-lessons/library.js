@@ -4,8 +4,17 @@
 (() => {
   'use strict';
 
+  if(window.TriggleFeatureFlags?.learnThroughVisuals !== true){
+    let lang=new URLSearchParams(location.search).get('lang');
+    if(!lang){try{lang=localStorage.getItem('triggle-language');}catch{}}
+    const home=new URL('../index.html',location.href);
+    home.searchParams.set('lang',lang==='ta'||lang==='"ta"'?'ta':'en');
+    location.replace(home.href);
+    return;
+  }
   const showcase = window.TriggleVideoShowcase;
   if (!showcase) return;
+  document.getElementById('vlMain').hidden=false;
 
   const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'

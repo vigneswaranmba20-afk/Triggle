@@ -161,7 +161,9 @@ async function checkSocratesRoutes(page, origin) {
     const lesson = page.locator('main .socrates-path');
     await lesson.waitFor();
     assert.equal(await page.locator('main').getAttribute('data-route'), route);
-    assert.equal(await lesson.locator('[data-lesson]').getAttribute('data-lesson'), clip);
+    const enabled=await page.evaluate(()=>window.TriggleFeatureFlags?.learnThroughVisuals===true);
+    if(enabled) assert.equal(await lesson.locator('[data-lesson]').getAttribute('data-lesson'), clip);
+    else assert.equal(await lesson.locator('[data-lesson], [data-stage="video"], .prism-progress, .prism-count').count(),0);
     assert.equal(await lesson.locator('video').count(), 0);
     await lesson.locator(`[data-stage="${stage}"] summary`).tap();
     await lesson.locator(`[data-graph="${graph}"]`).waitFor();

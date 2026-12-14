@@ -26,6 +26,15 @@ def main(url, screenshots, live_media):
             )
             page = context.new_page()
             page.set_default_timeout(8000)
+            for lang in ('en','ta'):
+                page.goto(url + '?lang=' + lang + '#complex-lab-0')
+                expect(page.locator('main')).to_have_attribute('data-route','complex-lab-0')
+                enabled = page.evaluate('window.TriggleFeatureFlags.learnThroughVisuals')
+                assert isinstance(enabled, bool)
+                if not enabled:
+                    expect(page.locator('.prism-lessons, .prism-progress, .prism-count')).to_have_count(0)
+            page.add_init_script("(() => { let flags; Object.defineProperty(window, 'TriggleFeatureFlags', {configurable:true,get(){return flags;},set(value){flags=Object.freeze({...value,learnThroughVisuals:true});}}); })()")
+            page.goto(url + '?lang=en#home')
             page_errors = []
             page.on("pageerror", lambda error: page_errors.append(str(error)))
             page.goto(url + "#home")
