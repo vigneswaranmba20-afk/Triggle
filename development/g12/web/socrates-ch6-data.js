@@ -29472,12 +29472,12 @@ window.SocratesGrade12 = {
     "planEn": "After clearing the first two columns, the last row has a pivot in the fourth column. A leading entry may skip a column.",
     "checkEn": "The final pivot is minus four. Column three needs no pivot because each of the three rows already has one.",
     "planTa": "முதல் இரு நிரல்களைத் துடைத்த பின் கடைசி நிரையின் முன்னுறுப்பு நான்காம் நிரலில் அமையும். முன்னுறுப்பு ஒரு நிரலைத் தாண்டலாம்.",
-    "checkTa": "இறுதி முன்னணி உறுப்பு −4. மூன்று நிரைகளிலும் முன்னணி உறுப்புகள் இருப்பதால் மூன்றாம் நிரலில் முன்னணி உறுப்பு தேவையில்லை.",
+    "checkTa": "இறுதி முன்னணி உறுப்பு «-4». மூன்று நிரைகளிலும் முன்னணி உறுப்புகள் இருப்பதால் மூன்றாம் நிரலில் முன்னணி உறுப்பு தேவையில்லை.",
     "steps": [
       {
         "m": 1,
         "en": "Swap the first and third rows to use minus one as pivot. Clear the entries below it.",
-        "ta": "முதல், மூன்றாம் நிரைகளை இடமாற்றி −1 ஐ முன்னணி உறுப்பாக எடுக்க. அதன் கீழுள்ள உறுப்புகளைப் பூச்சியமாக்குக.",
+        "ta": "முதல், மூன்றாம் நிரைகளை இடமாற்றி «-1» ஐ முன்னணி உறுப்பாக எடுக்க. அதன் கீழுள்ள உறுப்புகளைப் பூச்சியமாக்குக.",
         "math": [
           "A=\\begin{bmatrix}3&-8&5&2\\\\2&-5&1&4\\\\-1&2&3&-2\\end{bmatrix}",
           "R_1\\leftrightarrow R_3",
@@ -41810,7 +41810,7 @@ window.SocratesGrade12 = {
       },
       {
         "en": "Use row differences to make two unit pivots. Divide the last row by minus fifteen before clearing above it.",
-        "ta": "நிரைகளின் வித்தியாசங்களால் இரண்டு முன்னணி ஒன்றுகளை உருவாக்குக. கடைசி நிரையை −15 ஆல் வகுத்தபின் மேலுள்ள உறுப்புகளைப் பூச்சியமாக்குக.",
+        "ta": "நிரைகளின் வித்தியாசங்களால் இரண்டு முன்னணி ஒன்றுகளை உருவாக்குக. கடைசி நிரையை «-15» ஆல் வகுத்தபின் மேலுள்ள உறுப்புகளைப் பூச்சியமாக்குக.",
         "math": [
           "\\begin{bmatrix}3&1&4\\\\2&0&-1\\\\5&2&1\\end{bmatrix}",
           "\\begin{gathered}R_3\\leftarrow R_3-R_1\\\\\\begin{bmatrix}3&1&4\\\\2&0&-1\\\\2&1&-3\\end{bmatrix}\\end{gathered}",

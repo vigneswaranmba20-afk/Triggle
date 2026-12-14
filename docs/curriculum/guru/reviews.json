@@ -427,7 +427,7 @@
   "g12-ch1-ex1.2-q2-iii": {
     "status": "repaired",
     "reason": "Replay the prescribed fraction-free operations and count pivots",
-    "sha256": "07a9d2982efe1baf341ce5ecbf434b935bc33bc6d25e1d180f499e39b09ad3fa"
+    "sha256": "5a6cde512470916f68603ee1305be3938af18ca3363dfd9391536c830f323064"
   },
   "g12-ch1-ex1.2-q3-i": {
     "status": "repaired",
@@ -637,7 +637,7 @@
   "g12-ch1-example-1.19": {
     "status": "repaired",
     "reason": "Use integer row differences to avoid fractional intermediate states",
-    "sha256": "2a117e79f3ef6d3a0ad2e3d9421dd9e71c995c5e9f5e2ab4f133f36e61bee93d"
+    "sha256": "42b60c3e65fdb5bb465a0505e468d15246bc0c5ba902b7ddc6fd461d1617ff52"
   },
   "g12-ch1-example-1.20": {
     "status": "repaired",
