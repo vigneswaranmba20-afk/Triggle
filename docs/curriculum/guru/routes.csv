@@ -4387,7 +4387,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.2-q1-v,en,exercise,1,35,2,"order, signs and products",1,repaired,Begin at the dimension bound and show the decisive minors,
 12,1,g12-ch1-ex1.2-q2-i,en,exercise,1,35,3,"order, signs and products",1,repaired,Replay the prescribed fraction-free operations and count pivots,
 12,1,g12-ch1-ex1.2-q2-ii,en,exercise,1,35,3,"order, signs and products",1,repaired,Transpose identity and integer row reduction with three pivots,work-numbers
-12,1,g12-ch1-ex1.2-q2-iii,en,exercise,1,35,3,"order, signs and products",1,repaired,Replay the prescribed fraction-free operations and count pivots,guidance-numbers|guidance-inline|work-numbers|work-inline
+12,1,g12-ch1-ex1.2-q2-iii,en,exercise,1,35,3,"order, signs and products",1,repaired,Replay the prescribed fraction-free operations and count pivots,
 12,1,g12-ch1-ex1.2-q3-i,en,exercise,1,35,3,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,
 12,1,g12-ch1-ex1.2-q3-ii,en,exercise,1,35,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
 12,1,g12-ch1-ex1.2-q3-iii,en,exercise,1,35,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
@@ -4462,7 +4462,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-example-1.16,en,example,1,29,3,"order, signs and products",1,repaired,The last two rows vanish. The leading entries in columns one and two give a nonzero minor.,
 12,1,g12-ch1-example-1.17,en,example,1,30,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,
 12,1,g12-ch1-example-1.18,en,example,1,30,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
-12,1,g12-ch1-example-1.19,en,example,1,33,2,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,work-numbers|work-inline
+12,1,g12-ch1-example-1.19,en,example,1,33,2,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,work-numbers
 12,1,g12-ch1-example-1.2,en,example,1,13,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",work-numbers|work-inline
 12,1,g12-ch1-example-1.20,en,example,1,34,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
 12,1,g12-ch1-example-1.21,en,example,1,34,2,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,work-numbers|work-inline
@@ -4518,7 +4518,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.2-q1-v,ta,exercise,1,37,2,"order, signs and products",1,repaired,Begin at the dimension bound and show the decisive minors,
 12,1,g12-ch1-ex1.2-q2-i,ta,exercise,1,37,3,"order, signs and products",1,repaired,Replay the prescribed fraction-free operations and count pivots,
 12,1,g12-ch1-ex1.2-q2-ii,ta,exercise,1,37,3,"order, signs and products",1,repaired,Transpose identity and integer row reduction with three pivots,work-numbers
-12,1,g12-ch1-ex1.2-q2-iii,ta,exercise,1,37,3,"order, signs and products",1,repaired,Replay the prescribed fraction-free operations and count pivots,guidance-numbers|guidance-inline|work-numbers|work-inline
+12,1,g12-ch1-ex1.2-q2-iii,ta,exercise,1,37,3,"order, signs and products",1,repaired,Replay the prescribed fraction-free operations and count pivots,
 12,1,g12-ch1-ex1.2-q3-i,ta,exercise,1,37,3,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,
 12,1,g12-ch1-ex1.2-q3-ii,ta,exercise,1,37,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
 12,1,g12-ch1-ex1.2-q3-iii,ta,exercise,1,37,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
@@ -4593,7 +4593,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-example-1.16,ta,example,1,30,3,"order, signs and products",1,repaired,The last two rows vanish. The leading entries in columns one and two give a nonzero minor.,
 12,1,g12-ch1-example-1.17,ta,example,1,31,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,
 12,1,g12-ch1-example-1.18,ta,example,1,32,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
-12,1,g12-ch1-example-1.19,ta,example,1,35,2,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,work-numbers|work-inline
+12,1,g12-ch1-example-1.19,ta,example,1,35,2,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,work-numbers
 12,1,g12-ch1-example-1.2,ta,example,1,13,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",work-numbers|work-inline
 12,1,g12-ch1-example-1.20,ta,example,1,36,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
 12,1,g12-ch1-example-1.21,ta,example,1,37,2,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,work-numbers|work-inline
