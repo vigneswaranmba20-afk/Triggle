@@ -41225,10 +41225,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.1": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Form the signed minors and transpose the cofactor matrix. Check the determinant before any division.",
+    "planTa": "குறியுடன் சிற்றணிக்கோவைகளைக் கொண்டு இணைக்காரணி அணியை உருவாக்கி நிரை நிரல் மாற்றுக. வகுக்கும் முன் அணிக்கோவை மதிப்பைச் சரிபார்க்க.",
+    "checkEn": "The first row gives «8-12+4=0» against the common column direction. Symmetry transposes the zero product into the reverse product.",
+    "checkTa": "பொது நிரல் திசையுடன் முதல் நிரையின் பெருக்கல் «8-12+4=0». சமச்சீரால் பூச்சியப் பெருக்கற்பலனின் நிரை நிரல் மாற்றம் எதிர்வரிசைப் பெருக்கற்பலனைத் தரும்.",
     "steps": [
       {
         "en": "First compute the determinant «|A|» by expanding along the first row.",
@@ -41267,10 +41267,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.2": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Find a matrix whose product with the given square matrix is the identity. This proves it is the inverse.",
+    "planTa": "கொடுத்த சதுர அணியுடன் பெருக்கும்போது அலகணியைத் தரும் அணியைக் காண்க. அதுவே நேர்மாறு என இதனால் நிறுவலாம்.",
+    "checkEn": "The diagonal numerators are both «ad-bc» and the others are «-ab+ba=0» and «cd-dc=0».",
+    "checkTa": "இரு மூலைவிட்ட உறுப்புகளின் தொகுதிகளும் «ad-bc». பிற தொகுதிகள் «-ab+ba=0», «cd-dc=0».",
     "steps": [
       {
         "en": "Compute «\\operatorname{adj} A» by taking the transpose of the cofactor matrix of «A».",
@@ -41292,10 +41292,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.3": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Form the signed minors and transpose the cofactor matrix. Check the determinant before any division.",
+    "planTa": "குறியுடன் சிற்றணிக்கோவைகளைக் கொண்டு இணைக்காரணி அணியை உருவாக்கி நிரை நிரல் மாற்றுக. வகுக்கும் முன் அணிக்கோவை மதிப்பைச் சரிபார்க்க.",
+    "checkEn": "The first row against the inverse columns gives «-14+12+3=1», «-18+15+3=0» and «20-17-3=0».",
+    "checkTa": "நேர்மாற்றின் நிரல்களுடன் முதல் நிரையைப் பெருக்க «-14+12+3=1», «-18+15+3=0», «20-17-3=0» கிடைக்கின்றன.",
     "steps": [
       {
         "en": "Let «A» be the given matrix and evaluate «|A|» to confirm «A^{-1}» exists.",
@@ -41325,10 +41325,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.4": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The determinant of the adjoint is the original determinant raised to one less than the order. An even exponent loses the sign.",
+    "planTa": "சேர்ப்பு அணியின் அணிக்கோவை மதிப்பைப் பெற மூல அணிக்கோவை மதிப்பை அணியின் வரிசையைவிட ஒன்று குறைந்த அடுக்கிற்கு உயர்த்துக. இரட்டை அடுக்கில் குறி வேறுபாடு மறையும்.",
+    "checkEn": "Even a negative nonzero determinant gives a positive even power. The nonzero hypothesis excludes a zero result.",
+    "checkTa": "பூச்சியமற்ற குறை எண்ணின் இரட்டை அடுக்கும் மிகையே. அணிக்கோவை பூச்சியமில்லை என்பதால் விடை பூச்சியமாகாது.",
     "steps": [
       {
         "en": "Let «A» have odd order «n = 2m + 1» where «m \\in \\{0, 1, 2, \\dots\\}». Since «A» is non-singular, «|A| \\neq 0».",
@@ -41353,10 +41353,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.5": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The determinant of the adjoint is the original determinant raised to one less than the order. An even exponent loses the sign.",
+    "planTa": "சேர்ப்பு அணியின் அணிக்கோவை மதிப்பைப் பெற மூல அணிக்கோவை மதிப்பை அணியின் வரிசையைவிட ஒன்று குறைந்த அடுக்கிற்கு உயர்த்துக. இரட்டை அடுக்கில் குறி வேறுபாடு மறையும்.",
+    "checkEn": "Changing the sign of the whole matrix preserves each order-two minor because both rows change sign.",
+    "checkTa": "முழு அணியின் குறியை மாற்றினால் இரு நிரைகளின் குறிகளும் மாறுவதால் ஒவ்வோர் இரண்டாம் வரிசைச் சிற்றணிக்கோவையும் மாறாது.",
     "steps": [
       {
         "en": "Compute «|\\operatorname{adj}(A)|» first.",
@@ -41378,10 +41378,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.6": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The determinant of the adjoint is the original determinant raised to one less than the order. An even exponent loses the sign.",
+    "planTa": "சேர்ப்பு அணியின் அணிக்கோவை மதிப்பைப் பெற மூல அணிக்கோவை மதிப்பை அணியின் வரிசையைவிட ஒன்று குறைந்த அடுக்கிற்கு உயர்த்துக. இரட்டை அடுக்கில் குறி வேறுபாடு மறையும்.",
+    "checkEn": "Both signs occur. Negating a solution matrix preserves its adjoint of order three and negates its inverse.",
+    "checkTa": "இரு குறிகளும் சாத்தியம். மூன்றாம் வரிசை அணியின் எதிரணிக்குச் சேர்ப்பு அணி மாறாது. நேர்மாற்றின் குறி மாறும்.",
     "steps": [
       {
         "en": "Compute «|\\operatorname{adj} A|».",
@@ -41408,10 +41408,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.7": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Compare the minor at one position with the minor at the reflected position across the diagonal.",
+    "planTa": "முதன்மை மூலைவிட்டத்தின் இருபுறமும் ஒத்த இடங்களிலுள்ள சிற்றணிக்கோவைகளை ஒப்பிடுக.",
+    "checkEn": "The reflected positions have the same sign since «(-1)^{i+j}=(-1)^{j+i}». No inverse was needed.",
+    "checkTa": "எதிரொத்த இடங்களில் «(-1)^{i+j}=(-1)^{j+i}» என்பதால் குறியும் சமம். நேர்மாறு தேவையில்லை.",
     "steps": [
       {
         "en": "Since «A» is symmetric, «A^T = A».",
@@ -41437,10 +41437,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.8": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Form the signed minors and transpose the cofactor matrix. Check the determinant before any division.",
+    "planTa": "குறியுடன் சிற்றணிக்கோவைகளைக் கொண்டு இணைக்காரணி அணியை உருவாக்கி நிரை நிரல் மாற்றுக. வகுக்கும் முன் அணிக்கோவை மதிப்பைச் சரிபார்க்க.",
+    "checkEn": "Transposition exchanges the two off-diagonal numerators and preserves the determinant «14-9=5».",
+    "checkTa": "நிரை நிரல் மாற்றத்தால் மூலைவிட்டத்திற்கு வெளியிலுள்ள இரு தொகுதிகள் இடம் மாறும். அணிக்கோவை «14-9=5» மாறாது.",
     "steps": [
       {
         "en": "Find «|A|» and «A^{-1}», then take its transpose «(A^{-1})^T».",
@@ -41468,10 +41468,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.9": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Form the signed minors and transpose the cofactor matrix. Check the determinant before any division.",
+    "planTa": "குறியுடன் சிற்றணிக்கோவைகளைக் கொண்டு இணைக்காரணி அணியை உருவாக்கி நிரை நிரல் மாற்றுக. வகுக்கும் முன் அணிக்கோவை மதிப்பைச் சரிபார்க்க.",
+    "checkEn": "The product has determinant «3\\cdot2=6». Reversing the factors puts each inverse next to its own matrix in the identity check.",
+    "checkTa": "பெருக்கற்பலனின் அணிக்கோவை «3\\cdot2=6». வரிசையை மாற்றினால் அலகணியைச் சரிபார்க்கும்போது ஒவ்வொரு நேர்மாறும் அதன் மூல அணிக்கு அருகில் அமையும்.",
     "steps": [
       {
         "en": "Compute the product «AB» and then find «(AB)^{-1}».",
@@ -41493,10 +41493,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.10": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Find a matrix whose product with the given square matrix is the identity. This proves it is the inverse.",
+    "planTa": "கொடுத்த சதுர அணியுடன் பெருக்கும்போது அலகணியைத் தரும் அணியைக் காண்க. அதுவே நேர்மாறு என இதனால் நிறுவலாம்.",
+    "checkEn": "The remaining entries vanish too, since «18-18=0» and «31-45+14=0».",
+    "checkTa": "எஞ்சிய உறுப்புகளும் «18-18=0», «31-45+14=0» எனப் பூச்சியமாகின்றன.",
     "steps": [
       {
         "en": "Compute «A^2» and substitute into «A^2 + xA + yI_2 = O_2».",
@@ -41526,10 +41526,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.11": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "In an orthogonal matrix each row has squared length one and distinct rows have dot product zero. Test both in the product with the transpose.",
+    "planTa": "செங்குத்து அணியில் ஒவ்வொரு நிரையின் நீளத்தின் வர்க்கம் ஒன்று. வெவ்வேறு நிரைகளின் புள்ளிப் பெருக்கல் பூச்சியம். நிரை நிரல் மாற்று அணியுடன் பெருக்கி இரண்டையும் சரிபார்க்க.",
+    "checkEn": "The mixed terms have opposite signs. Both diagonal entries equal «\\cos^2\\theta+\\sin^2\\theta=1» for all real angles.",
+    "checkTa": "கலப்பு உறுப்புகள் எதிரெதிர்க் குறிகளைக் கொண்டவை. எல்லா மெய்க் கோணங்களுக்கும் இரு மூலைவிட்ட உறுப்புகளும் «\\cos^2\\theta+\\sin^2\\theta=1».",
     "steps": [
       {
         "en": "Let «A = \\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}». Write its transpose «A^T».",
@@ -41556,10 +41556,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.12": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "In an orthogonal matrix each row has squared length one and distinct rows have dot product zero. Test both in the product with the transpose.",
+    "planTa": "செங்குத்து அணியில் ஒவ்வொரு நிரையின் நீளத்தின் வர்க்கம் ஒன்று. வெவ்வேறு நிரைகளின் புள்ளிப் பெருக்கல் பூச்சியம். நிரை நிரல் மாற்று அணியுடன் பெருக்கி இரண்டையும் சரிபார்க்க.",
+    "checkEn": "The unscaled row products are «-18+6+12=0», «12-18+6=0» and «-6-12+18=0». Each squared length is «49».",
+    "checkTa": "பெருக்கி நீக்கிய நிரைகளின் புள்ளிப் பெருக்கல்கள் «-18+6+12=0», «12-18+6=0», «-6-12+18=0». ஒவ்வொரு நீளத்தின் வர்க்கமும் «49».",
     "steps": [
       {
         "en": "Since «A» is orthogonal, «AA^T = I_3», so «(7A)(7A)^T = 49I_3».",
@@ -41589,10 +41589,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.13": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use a nonzero pivot to clear the entries below it. Each reversible row operation preserves rank.",
+    "planTa": "பூச்சியமற்ற முன்னுறுப்பைப் பயன்படுத்தி அதற்குக் கீழுள்ள உறுப்புகளைப் பூச்சியமாக்குக. மீளச் செய்யக்கூடிய நிரைச் செயல்களால் அணித்தரம் மாறாது.",
+    "checkEn": "The second pivot is in column three. The second column is proportional to the first and cannot supply a pivot.",
+    "checkTa": "இரண்டாம் முன்னுறுப்பு மூன்றாம் நிரலில் உள்ளது. இரண்டாம் நிரல் முதல் நிரலின் மடங்கு என்பதால் அதில் முன்னுறுப்பு அமையாது.",
     "steps": [
       {
         "en": "Eliminate the entries below the first pivot «3» using «R_2 \\to R_2 + 2R_1» and «R_3 \\to R_3 + R_1».",
@@ -41614,10 +41614,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.14": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use a nonzero pivot to clear the entries below it. Each reversible row operation preserves rank.",
+    "planTa": "பூச்சியமற்ற முன்னுறுப்பைப் பயன்படுத்தி அதற்குக் கீழுள்ள உறுப்புகளைப் பூச்சியமாக்குக. மீளச் செய்யக்கூடிய நிரைச் செயல்களால் அணித்தரம் மாறாது.",
+    "checkEn": "The leading columns increase strictly. Scaling the last row preserves its leading position.",
+    "checkTa": "முன்னுறுப்புகளின் நிரல் எண்கள் ஏறுவரிசையில் உள்ளன. கடைசி நிரையைப் பூச்சியமற்ற எண்ணால் பெருக்கினாலும் அதன் முன்னுறுப்பின் இடம் மாறாது.",
     "steps": [
       {
         "en": "Interchange «R_1 \\leftrightarrow R_2» to place a non-zero pivot in position «(1,1)», then apply «R_3 \\to R_3 + 4R_1».",
@@ -41639,10 +41639,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.15": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Find a nonzero minor for a lower bound. Rule out higher rank by a determinant or a row dependency.",
+    "planTa": "பூச்சியமற்ற சிற்றணிக்கோவையால் அணித்தரத்தின் கீழ் எல்லையைக் காண்க. அணிக்கோவை அல்லது நிரைகளின் சார்பால் அதைவிட அதிகத் தரம் இயலாது என நிறுவுக.",
+    "checkEn": "The minors «3-2=1» and «-4+9=5» certify two independent rows in each matrix.",
+    "checkTa": "«3-2=1», «-4+9=5» ஆகிய சிற்றணிக்கோவைகள் ஒவ்வோர் அணியிலும் இரு சார்பற்ற நிரைகளை உறுதி செய்கின்றன.",
     "steps": [
       {
         "en": "(i) Check the single third-order minor «|A|» first, then a second-order minor.",
@@ -41664,10 +41664,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.16": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Locate the first nonzero entry of each nonzero row in the given echelon forms.",
+    "planTa": "கொடுத்த ஏறுபடி வடிவங்களில் ஒவ்வொரு பூச்சியமற்ற நிரையின் முதல் பூச்சியமற்ற உறுப்பைக் கண்டறிக.",
+    "checkEn": "Counting pivot columns gives «3,2,2» even though the last matrix has more rows.",
+    "checkTa": "கடைசி அணியில் அதிக நிரைகள் இருந்தாலும் முன்னுறுப்புள்ள நிரல்களை எண்ணினால் «3,2,2» கிடைக்கும்.",
     "steps": [
       {
         "en": "(i) All 3 rows are non-zero (and «|A| = 2 \\times 3 \\times 1 = 6 \\neq 0»), so «\\rho(A) = 3».",
@@ -41691,10 +41691,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.17": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use a nonzero pivot to clear the entries below it. Each reversible row operation preserves rank.",
+    "planTa": "பூச்சியமற்ற முன்னுறுப்பைப் பயன்படுத்தி அதற்குக் கீழுள்ள உறுப்புகளைப் பூச்சியமாக்குக. மீளச் செய்யக்கூடிய நிரைச் செயல்களால் அணித்தரம் மாறாது.",
+    "checkEn": "The last original row is twice the second minus the first. A zero final row is therefore expected.",
+    "checkTa": "மூல அணியில் இரண்டாம் நிரையின் இருமடங்கிலிருந்து முதல் நிரையைக் கழித்தால் கடைசி நிரை கிடைக்கும். எனவே இறுதியில் ஒரு பூச்சிய நிரை அமையும்.",
     "steps": [
       {
         "en": "Apply «R_2 \\to R_2 - 2R_1» and «R_3 \\to R_3 - 3R_1», then «R_3 \\to R_3 - 2R_2».",
@@ -41714,10 +41714,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.18": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use a nonzero pivot to clear the entries below it. Each reversible row operation preserves rank.",
+    "planTa": "பூச்சியமற்ற முன்னுறுப்பைப் பயன்படுத்தி அதற்குக் கீழுள்ள உறுப்புகளைப் பூச்சியமாக்குக. மீளச் செய்யக்கூடிய நிரைச் செயல்களால் அணித்தரம் மாறாது.",
+    "checkEn": "A nonzero pivot in every row gives the maximum possible rank for three rows.",
+    "checkTa": "மூன்று நிரைகளிலும் பூச்சியமற்ற முன்னுறுப்பு உள்ளதால் சாத்தியமான மிகப்பெரிய அணித்தரம் கிடைக்கும்.",
     "steps": [
       {
         "en": "Scale «R_2 \\to 2R_2» to avoid fractions, then eliminate the first-column entries below «2».",
@@ -41744,10 +41744,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.19": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use a nonzero pivot to clear the entries below it. Each reversible row operation preserves rank.",
+    "planTa": "பூச்சியமற்ற முன்னுறுப்பைப் பயன்படுத்தி அதற்குக் கீழுள்ள உறுப்புகளைப் பூச்சியமாக்குக. மீளச் செய்யக்கூடிய நிரைச் செயல்களால் அணித்தரம் மாறாது.",
+    "checkEn": "Reduction to the identity independently confirms that the determinant is nonzero.",
+    "checkTa": "அலகணியாக மாற்ற முடிவதே அணிக்கோவை பூச்சியமில்லை என்பதைத் தனியாக உறுதி செய்கிறது.",
     "steps": [
       {
         "en": "Evaluate «|A|» to show «A» is non-singular.",
@@ -41769,10 +41769,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.20": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Adjoin the identity. The row operations that turn the left side into the identity produce the inverse on the right.",
+    "planTa": "அலகணியை வலப்புறம் இணைக்க. இடப்புறத்தை அலகணியாக மாற்றும் நிரைச் செயல்கள் வலப்புறத்தில் நேர்மாற்றைத் தரும்.",
+    "checkEn": "Before division by five the product rows are «(5,0)» and «(-6+6,5)».",
+    "checkTa": "ஐந்தால் வகுக்கும் முன் பெருக்கற்பலனின் நிரைகள் «(5,0)», «(-6+6,5)».",
     "steps": [
       {
         "en": "Form «[A \\mid I_2]» and swap «R_1 \\leftrightarrow R_2», then negate «R_1».",
@@ -41794,10 +41794,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.21": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Adjoin the identity. The row operations that turn the left side into the identity produce the inverse on the right.",
+    "planTa": "அலகணியை வலப்புறம் இணைக்க. இடப்புறத்தை அலகணியாக மாற்றும் நிரைச் செயல்கள் வலப்புறத்தில் நேர்மாற்றைத் தரும்.",
+    "checkEn": "The first product row is «(6-4-1,-2+2,-2+1+1)=(1,0,0)».",
+    "checkTa": "பெருக்கற்பலனின் முதல் நிரை «(6-4-1,-2+2,-2+1+1)=(1,0,0)».",
     "steps": [
       {
         "en": "Augment «A» with «I_3» and reduce column 1.",
@@ -41819,10 +41819,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.22": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Keep the constants in equation order. Multiply on the left by the inverse of the coefficient matrix to isolate the unknown column.",
+    "planTa": "மாறிலிகளைச் சமன்பாடுகளின் வரிசையில் எழுதுக. தெரியாத மாறிகளின் நிரலைத் தனியே பெறக் கெழு அணியின் நேர்மாற்றால் இடப்புறம் பெருக்குக.",
+    "checkEn": "Substitution gives «-5+8=3» and «-3+8=5».",
+    "checkTa": "பிரதியிட்டால் «-5+8=3», «-3+8=5» கிடைக்கும்.",
     "steps": [
       {
         "en": "Write the system as «AX = B» and check «|A| \\neq 0».",
@@ -41844,10 +41844,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.23": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Keep the constants in equation order. Multiply on the left by the inverse of the coefficient matrix to isolate the unknown column.",
+    "planTa": "மாறிலிகளைச் சமன்பாடுகளின் வரிசையில் எழுதுக. தெரியாத மாறிகளின் நிரலைத் தனியே பெறக் கெழு அணியின் நேர்மாற்றால் இடப்புறம் பெருக்குக.",
+    "checkEn": "In order the left sides are «2+6-3=5», «1-4-1=-4», «3-2+2=3».",
+    "checkTa": "வரிசையாக இடப்பக்கங்கள் «2+6-3=5», «1-4-1=-4», «3-2+2=3».",
     "steps": [
       {
         "en": "Write «AX = B» and compute «|A|».",
@@ -41874,10 +41874,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.24": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Keep the constants in equation order. Multiply on the left by the inverse of the coefficient matrix to isolate the unknown column.",
+    "planTa": "மாறிலிகளைச் சமன்பாடுகளின் வரிசையில் எழுதுக. தெரியாத மாறிகளின் நிரலைத் தனியே பெறக் கெழு அணியின் நேர்மாற்றால் இடப்புறம் பெருக்குக.",
+    "checkEn": "The original system gives «3+2-1=4», «3+4+2=9», «6-2-3=1».",
+    "checkTa": "மூலத் தொகுப்பில் «3+2-1=4», «3+4+2=9», «6-2-3=1» கிடைக்கின்றன.",
     "steps": [
       {
         "en": "Multiply «AB» and «BA» to find the scalar multiple of «I_3».",
@@ -41899,10 +41899,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.25": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "For Cramer’s rule first check the coefficient determinant is nonzero. Replace just the column of the unknown being found by the constants.",
+    "planTa": "கிராமர் விதிக்குக் கெழு அணியின் அணிக்கோவை பூச்சியமில்லை எனச் சரிபார்க்க. காண வேண்டிய மாறியின் நிரலை மட்டும் மாறிலிகளால் மாற்றுக.",
+    "checkEn": "Check «2+1=3», «4-3+16=17» and «-1+8=7».",
+    "checkTa": "«2+1=3», «4-3+16=17», «-1+8=7» எனச் சரிபார்க்க.",
     "steps": [
       {
         "en": "Evaluate the coefficient determinant «\\Delta» and the three column-replaced determinants «\\Delta_1, \\Delta_2, \\Delta_3».",
@@ -41929,10 +41929,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.26": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "For Cramer’s rule first check the coefficient determinant is nonzero. Replace just the column of the unknown being found by the constants.",
+    "planTa": "கிராமர் விதிக்குக் கெழு அணியின் அணிக்கோவை பூச்சியமில்லை எனச் சரிபார்க்க. காண வேண்டிய மாறியின் நிரலை மட்டும் மாறிலிகளால் மாற்றுக.",
+    "checkEn": "The fitted heights at «10,20,40» metres are «8,16,22» metres. The positive height at the boundary means the ball clears it.",
+    "checkTa": "«10,20,40» மீட்டர் தொலைவுகளில் உயரங்கள் «8,16,22» மீட்டர். எல்லையில் உயரம் மிகையாக உள்ளதால் பந்து எல்லையைத் தாண்டுகிறது.",
     "steps": [
       {
         "en": "Substitute the three points into «y = ax^2 + bx + c» to form a linear system in «a, b, c».",
@@ -41962,10 +41962,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.27": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Apply each row operation to the constants too. Solve the last equation first and work upwards.",
+    "planTa": "ஒவ்வொரு நிரைச் செயலையும் மாறிலிகளுக்கும் செய்க. கடைசிச் சமன்பாட்டிலிருந்து மேல்நோக்கிப் பிரதியிட்டுத் தீர்க்க.",
+    "checkEn": "The three checks are «16-3+12=25», «4-5+14=13» and «8-9+2=1».",
+    "checkTa": "மூன்று சரிபார்ப்புகள் «16-3+12=25», «4-5+14=13», «8-9+2=1».",
     "steps": [
       {
         "en": "Write the augmented matrix «[A \\mid B]», swap «R_1 \\leftrightarrow R_2», and reduce to row-echelon form.",
@@ -41992,10 +41992,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.28": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Apply each row operation to the constants too. Solve the last equation first and work upwards.",
+    "planTa": "ஒவ்வொரு நிரைச் செயலையும் மாறிலிகளுக்கும் செய்க. கடைசிச் சமன்பாட்டிலிருந்து மேல்நோக்கிப் பிரதியிட்டுத் தீர்க்க.",
+    "checkEn": "The observations are reproduced by «3+60+1=64», «12+120+1=133» and «27+180+1=208».",
+    "checkTa": "கொடுத்த மதிப்புகள் «3+60+1=64», «12+120+1=133», «27+180+1=208» என மீண்டும் கிடைக்கும்.",
     "steps": [
       {
         "en": "Form the three linear equations from «v(3)=64, v(6)=133, v(9)=208».",
@@ -42025,10 +42025,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.29": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Compare coefficient and augmented ranks. Equal ranks give consistency. Each variable without a pivot then supplies one free parameter.",
+    "planTa": "கெழு அணி மற்றும் விரிவுபடுத்தப்பட்ட அணியின் தரங்களை ஒப்பிடுக. சமம் எனில் தீர்வு உண்டு. அப்போது முன்னுறுப்பு இல்லாத ஒவ்வொரு மாறியும் ஒரு கட்டற்ற அளபுருவைத் தரும்.",
+    "checkEn": "All four equations hold, including the dependent one. Their left sides are «-1+8-4=3», «-3-4+8=1», «-1-8+12=3» and «-1-4+4=-1» after rearrangement.",
+    "checkTa": "சார்ந்த சமன்பாடு உட்பட நான்கும் பொருந்துகின்றன. மாற்றி எழுதிய பின் இடப்பக்கங்கள் «-1+8-4=3», «-3-4+8=1», «-1-8+12=3», «-1-4+4=-1».",
     "steps": [
       {
         "en": "Write «[A \\mid B]» (with «x - y + z = -1») and reduce to row-echelon form.",
@@ -42054,10 +42054,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.30": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Compare coefficient and augmented ranks. Equal ranks give consistency. Each variable without a pivot then supplies one free parameter.",
+    "planTa": "கெழு அணி மற்றும் விரிவுபடுத்தப்பட்ட அணியின் தரங்களை ஒப்பிடுக. சமம் எனில் தீர்வு உண்டு. அப்போது முன்னுறுப்பு இல்லாத ஒவ்வொரு மாறியும் ஒரு கட்டற்ற அளபுருவைத் தரும்.",
+    "checkEn": "The third equation is three times the first plus three times the second, including «3(8)+3(-1)=21».",
+    "checkTa": "முதல் இரு சமன்பாடுகளைக் கூட்டி மும்மடங்காக்கினால் மூன்றாவது கிடைக்கும். வலப்பக்கமும் «3(8)+3(-1)=21».",
     "steps": [
       {
         "en": "Reduce «[A \\mid B]» to row-echelon form after swapping «R_1 \\leftrightarrow R_2».",
@@ -42079,10 +42079,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.31": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Compare coefficient and augmented ranks. Equal ranks give consistency. Each variable without a pivot then supplies one free parameter.",
+    "planTa": "கெழு அணி மற்றும் விரிவுபடுத்தப்பட்ட அணியின் தரங்களை ஒப்பிடுக. சமம் எனில் தீர்வு உண்டு. அப்போது முன்னுறுப்பு இல்லாத ஒவ்வொரு மாறியும் ஒரு கட்டற்ற அளபுருவைத் தரும்.",
+    "checkEn": "Both parameters cancel independently. The other equations are multiples of the first including their constants.",
+    "checkTa": "இரு அளபுருக்களும் தனித்தனியே நீங்குகின்றன. மற்ற சமன்பாடுகள் மாறிலிகள் உட்பட முதல் சமன்பாட்டின் மடங்குகள்.",
     "steps": [
       {
         "en": "Reduce «[A \\mid B]» using «R_2 \\to R_2 - 2R_1» and «R_3 \\to R_3 - 3R_1».",
@@ -42104,10 +42104,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.32": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Compare coefficient and augmented ranks. Equal ranks give consistency. Each variable without a pivot then supplies one free parameter.",
+    "planTa": "கெழு அணி மற்றும் விரிவுபடுத்தப்பட்ட அணியின் தரங்களை ஒப்பிடுக. சமம் எனில் தீர்வு உண்டு. அப்போது முன்னுறுப்பு இல்லாத ஒவ்வொரு மாறியும் ஒரு கட்டற்ற அளபுருவைத் தரும்.",
+    "checkEn": "Subtract successive equations among the first three. They demand both «x=13» and «x=2».",
+    "checkTa": "முதல் மூன்று சமன்பாடுகளில் அடுத்தடுத்தவற்றைக் கழித்தால் «x=13», «x=2» என முரண்படுகின்றன.",
     "steps": [
       {
         "en": "Reduce the «4 \\times 4» augmented matrix «[A \\mid B]» to row-echelon form.",
@@ -42127,10 +42127,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.33": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Compare coefficient and augmented ranks. Equal ranks give consistency. Each variable without a pivot then supplies one free parameter.",
+    "planTa": "கெழு அணி மற்றும் விரிவுபடுத்தப்பட்ட அணியின் தரங்களை ஒப்பிடுக. சமம் எனில் தீர்வு உண்டு. அப்போது முன்னுறுப்பு இல்லாத ஒவ்வொரு மாறியும் ஒரு கட்டற்ற அளபுருவைத் தரும்.",
+    "checkEn": "The third coefficient row is the first plus twice the second, so its constant must also be «a+2b».",
+    "checkTa": "மூன்றாம் கெழு நிரை முதல் நிரையுடன் இரண்டாம் நிரையின் இருமடங்கைக் கூட்டியதாகும். எனவே அதன் மாறிலியும் «a+2b» ஆக வேண்டும்.",
     "steps": [
       {
         "en": "Reduce «[A \\mid B]» to row-echelon form.",
@@ -42152,10 +42152,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.34": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Compare coefficient and augmented ranks. Equal ranks give consistency. Each variable without a pivot then supplies one free parameter.",
+    "planTa": "கெழு அணி மற்றும் விரிவுபடுத்தப்பட்ட அணியின் தரங்களை ஒப்பிடுக. சமம் எனில் தீர்வு உண்டு. அப்போது முன்னுறுப்பு இல்லாத ஒவ்வொரு மாறியும் ஒரு கட்டற்ற அளபுருவைத் தரும்.",
+    "checkEn": "At «\\lambda=7» twice the first equation minus the third gives the second exactly when «\\mu=14-5=9».",
+    "checkTa": "«\\lambda=7» எனில் முதல் சமன்பாட்டின் இருமடங்கிலிருந்து மூன்றாவதைக் கழித்தால் «\\mu=14-5=9» ஆகும்போது மட்டுமே இரண்டாவது கிடைக்கும்.",
     "steps": [
       {
         "en": "Swap «R_2 \\leftrightarrow R_3» and reduce «[A \\mid B]» to row-echelon form.",
@@ -42177,10 +42177,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.35": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Zero solves a homogeneous system. Check whether every variable has a pivot to decide if there are other solutions.",
+    "planTa": "சமப்படித்தான தொகுப்புக்குப் பூச்சியத் தீர்வு உண்டு. வேறு தீர்வுகள் உள்ளனவா என அறிய ஒவ்வொரு மாறிக்கும் முன்னுறுப்பு உள்ளதா எனப் பார்க்க.",
+    "checkEn": "The final pivot forces «z=0». The second and first pivots then force «y=x=0».",
+    "checkTa": "கடைசி முன்னுறுப்பால் «z=0». இரண்டாம் மற்றும் முதல் முன்னுறுப்புகளால் «y=x=0».",
     "steps": [
       {
         "en": "Reduce the homogeneous augmented matrix «[A \\mid O]» to row-echelon form.",
@@ -42200,10 +42200,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.36": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Zero solves a homogeneous system. Check whether every variable has a pivot to decide if there are other solutions.",
+    "planTa": "சமப்படித்தான தொகுப்புக்குப் பூச்சியத் தீர்வு உண்டு. வேறு தீர்வுகள் உள்ளனவா என அறிய ஒவ்வொரு மாறிக்கும் முன்னுறுப்பு உள்ளதா எனப் பார்க்க.",
+    "checkEn": "Choosing «t=7» gives a nonzero member «(-10,8,7)». The symbolic substitutions cover all real parameters.",
+    "checkTa": "«t=7» எனில் பூச்சியமற்ற தீர்வு «(-10,8,7)». குறியீட்டுப் பிரதியீடுகள் எல்லா மெய் மதிப்புகளுக்கும் பொருந்தும்.",
     "steps": [
       {
         "en": "Reduce «[A \\mid O]» to row-echelon form.",
@@ -42225,10 +42225,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.37": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Zero solves a homogeneous system. Check whether every variable has a pivot to decide if there are other solutions.",
+    "planTa": "சமப்படித்தான தொகுப்புக்குப் பூச்சியத் தீர்வு உண்டு. வேறு தீர்வுகள் உள்ளனவா என அறிய ஒவ்வொரு மாறிக்கும் முன்னுறுப்பு உள்ளதா எனப் பார்க்க.",
+    "checkEn": "The first three rows already force zero. The fourth is satisfied because its right side is zero.",
+    "checkTa": "முதல் மூன்று நிரைகளே பூச்சியத் தீர்வைக் கட்டாயமாக்குகின்றன. நான்காவதின் வலப்பக்கமும் பூச்சியம் என்பதால் அதுவும் பொருந்தும்.",
     "steps": [
       {
         "en": "Reduce the «4 \\times 4» matrix «[A \\mid O]» to row-echelon form.",
@@ -42248,10 +42248,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.38": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "A square homogeneous system has a nonzero solution exactly when the coefficient determinant vanishes.",
+    "planTa": "சமப்படித்தான தொகுப்பின் கெழு அணி சதுர அணி எனில் அதன் அணிக்கோவை பூச்சியமாக இருந்தால் மட்டுமே பூச்சியமற்ற தீர்வு உண்டு. அப்போது அத்தீர்வு உறுதியாக உண்டு.",
+    "checkEn": "At «\\lambda=2/3» the row sums vanish, giving «(1,1,1)». At «\\lambda=11/3» all rows coincide and «(1,-1,0)» works.",
+    "checkTa": "«\\lambda=2/3» எனில் நிரைக் கூட்டுத்தொகைகள் பூச்சியம் என்பதால் «(1,1,1)» தீர்வாகும். «\\lambda=11/3» எனில் நிரைகள் சமம். «(1,-1,0)» பொருந்தும்.",
     "steps": [
       {
         "en": "For a non-trivial solution, the determinant of the coefficient matrix must be zero.",
@@ -42273,10 +42273,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.39": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Equate the atom counts for each element. Scale a nonzero solution to the smallest positive whole numbers.",
+    "planTa": "ஒவ்வொரு தனிமத்தின் அணு எண்ணிக்கையையும் இருபுறமும் சமப்படுத்துக. பூச்சியமற்ற தீர்வை மிகச் சிறிய மிகை முழு எண் விகிதமாக மாற்றுக.",
+    "checkEn": "Both sides contain «5» carbon atoms, «8» hydrogen atoms and «14» oxygen atoms.",
+    "checkTa": "இருபுறமும் «5» கார்பன் அணுக்கள், «8» ஹைட்ரஜன் அணுக்கள், «14» ஆக்சிஜன் அணுக்கள் உள்ளன.",
     "steps": [
       {
         "en": "Let «x_1 C_5H_8 + x_2 O_2 = x_3 CO_2 + x_4 H_2O» with positive integers «x_1, x_2, x_3, x_4». Equate C, H, and O atoms.",
@@ -42306,10 +42306,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch1-example-1.40": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "A square homogeneous system has a nonzero solution exactly when the coefficient determinant vanishes.",
+    "planTa": "சமப்படித்தான தொகுப்பின் கெழு அணி சதுர அணி எனில் அதன் அணிக்கோவை பூச்சியமாக இருந்தால் மட்டுமே பூச்சியமற்ற தீர்வு உண்டு. அப்போது அத்தீர்வு உறுதியாக உண்டு.",
+    "checkEn": "The three ratios are defined by the stated inequalities. Reversing the two substitutions restores the vanishing determinant.",
+    "checkTa": "கொடுத்த சமமின்மைகளால் மூன்று விகிதங்களும் வரையறுக்கப்பட்டுள்ளன. இரு பிரதியீடுகளையும் மீளச் செய்தால் பூச்சியமான அணிக்கோவை மீண்டும் கிடைக்கும்.",
     "steps": [
       {
         "en": "Since the homogeneous system has a non-trivial solution, its coefficient determinant is zero. Apply «R_2 \\to R_2 - R_1» and «R_3 \\to R_3 - R_1».",

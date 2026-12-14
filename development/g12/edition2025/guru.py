@@ -179,7 +179,8 @@ def reverse():
             multiply(r'B^{-1}A^{-1}', [[2, 3], [-5, -1]], [[5, -2], [-7, 3]], r'\dfrac1{13}'),
             block("The factor from B comes first. The entries match the inverse calculated directly.",
                   "முதலில் B-இன் நேர்மாற்றை இடப்புறத்தில் எழுதியுள்ளோம். கிடைத்த உறுப்புகள் நேரடியாகக் கண்ட நேர்மாற்றுடன் ஒத்துள்ளன.",
-                  r'(AB)^{-1}=B^{-1}A^{-1}=\dfrac1{13}'+matrix([[-11,5],[-18,7]]))]
+                  r'(AB)^{-1}=B^{-1}A^{-1}=\dfrac1{13}'+matrix([[-11,5],[-18,7]])),
+            multiply(r'(AB)(AB)^{-1}', ab, [[-11,5],[-18,7]], r'\dfrac1{13}', '=I_2')]
 
 
 def recover(find_inverse):
@@ -237,8 +238,8 @@ def recover(find_inverse):
 def powers():
     a = [[0,1,1],[1,0,1],[1,1,0]]
     a2 = [[2,1,1],[1,2,1],[1,1,2]]
-    target = block("Work backwards only to find a test. For the proposed expression to be the inverse, multiplying by A must give the identity. We still have to prove this.",
-                   "சரிபார்க்க வேண்டியதை மட்டும் பின்னோக்கிச் சிந்தித்துக் காண்போம். கொடுக்கப்பட்ட கோவை நேர்மாறாக இருக்க வேண்டுமெனில் A-ஆல் பெருக்கும்போது அலகணி கிடைக்க வேண்டும். இதை இனி நிரூபிப்போம்.",
+    target = block("What do we need to show? Work backwards only to find a test. For the proposed expression to be the inverse, multiplying by A must give the identity. We still have to prove this.",
+                   "எதை நிரூபிக்க வேண்டும்? சரிபார்க்க வேண்டியதை மட்டும் பின்னோக்கிச் சிந்தித்துக் காண்போம். கொடுக்கப்பட்ட கோவை நேர்மாறாக இருக்க வேண்டுமெனில் A-ஆல் பெருக்கும்போது அலகணி கிடைக்க வேண்டும். இதை இனி நிரூபிப்போம்.",
                    r'A(A^2-3I_3)\stackrel{?}{=}2I_3\ \Longleftrightarrow\ A^3-3A\stackrel{?}{=}2I_3')
     proof = [block("Calculate directly from A. Here I denotes the identity matrix of order three.",
                    "A-இலிருந்து நேரடியாகக் கணக்கிடுவோம். இங்கு I என்பது மூன்றாம் வரிசை அலகணி.",
@@ -255,6 +256,21 @@ def powers():
                    r'A(A^2-3I_3)=2I_3', r'A\left[\dfrac{A^2-3I_3}{2}\right]=I_3',
                    r'A^{-1}=\dfrac12(A^2-3I_3)=\dfrac12\begin{bmatrix}-1&1&1\\1&-1&1\\1&1&-1\end{bmatrix}')]
     return [proof, [target, *proof]]
+
+
+def scalar_adjoint():
+    b = [[2,2,1],[-2,1,2],[1,-2,2]]
+    adj, steps = cofactors('B', b)
+    return [block("Write A as a scalar times B. Each cofactor is a determinant of order n−1, so taking the scalar out of each remaining row gives n−1 factors. This works even for singular matrices.",
+                  "A-ஐ B-இன் திசையிலிப் பெருக்கலாக எழுதுக. ஒவ்வோர் இணைக்காரணியும் n−1 வரிசை அணிக்கோவையாகும். எஞ்சிய ஒவ்வொரு நிரையிலிருந்தும் பொதுக் காரணியை வெளியே எடுத்தால் n−1 காரணிகள் கிடைக்கும். வழு அணிக்கும் இது பொருந்தும்.",
+                  r'A=\tfrac13 B,\quad n=3',
+                  r'\operatorname{adj}(cB)=c^{n-1}\operatorname{adj}B'),
+            *steps,
+            block("Scale the transposed matrix once.",
+                  "நிரை நிரல் மாற்று அணியை இப்போது ஒருமுறை பெருக்குக.",
+                  r'\operatorname{adj}A=(\tfrac13)^{3-1}\operatorname{adj}B',
+                  r'=\dfrac19'+matrix(adj),
+                  '='+matrix([[Fraction(v,9) for v in row] for row in adj]))]
 
 
 def methods():
@@ -301,7 +317,7 @@ def methods():
                       r'8\to H,\quad 5\to E,\quad 12\to L,\quad 16\to P',r'\mathrm{HELP}')]],
         '1-i': [cofactors('A',[[-3,4],[6,2]])[1]],
         '1-ii': [cofactors('A',common)[1]],
-        '1-iii': [cofactors('A',[[Fraction(x,3) for x in row] for row in [[2,2,1],[-2,1,2],[1,-2,2]]])[1]],
+        '1-iii': [scalar_adjoint()],
         '2-i': [inverse('A',[[-2,4],[1,-3]])],
         '2-ii': [inverse('A',[[5,1,1],[1,5,1],[1,1,5]])],
         '2-iii': [inverse('A',common)],
@@ -318,6 +334,24 @@ def methods():
                   r'\operatorname{adj}(\operatorname{adj}A)=\operatorname{adj}B')]],
         '14': powers()
     }
+    # Check the result using multiplication, independently of the minor expansion.
+    for key, source, det, numerator in (
+        ('1-i', [[-3,4],[6,2]], -30, [[2,-4],[-6,-3]]),
+        ('1-ii', common, 2, [[1,1,-1],[-3,1,1],[9,-5,-1]]),
+        ('1-iii', [[2,2,1],[-2,1,2],[1,-2,2]], 9, [[2,-2,1],[2,1,-2],[1,2,2]]),
+        ('2-i', [[-2,4],[1,-3]], 2, [[-3,-4],[-1,-2]]),
+        ('2-ii', [[5,1,1],[1,5,1],[1,1,5]], 112, [[24,-4,-4],[-4,24,-4],[-4,-4,24]]),
+        ('2-iii', common, 2, [[1,1,-1],[-3,1,1],[9,-5,-1]]),
+        ('10', [[1,0,1],[0,2,0],[-1,0,1]], 4, [[2,0,-2],[0,2,0],[2,0,2]]),
+    ):
+        name = 'B' if key == '10' else 'A'
+        inv = key.startswith('2-')
+        scaled = inv or key == '1-iii'
+        factor = rf'\dfrac1{{{det}}}' if scaled else ''
+        label = 'AA^{-1}' if inv else name+r'\operatorname{adj}'+name
+        expected = ('' if scaled else str(det))+'I_'+str(len(source))
+        records[key][0].append(multiply(label, source, numerator, factor, '='+expected, indexed=True))
+    records['15'][0].append(multiply('RA', [[8,5],[12,16]], [[-1,-1],[2,1]], indexed=True))
     return {'g12-ch1-ex1.1-q'+key: value for key, value in records.items()}
 
 
@@ -675,4 +709,6 @@ def extra_steps():
         r'(3\lambda-8)+3+3=3\lambda-2',
         r'(3\lambda-8)-3=3\lambda-11')]}
     from edition2025.guru_complex import additions
+    from edition2025.neon_ch1 import extend
+    extend(extra)
     return {prefix+key: value for key,value in extra.items()} | additions()

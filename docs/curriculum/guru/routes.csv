@@ -4361,23 +4361,23 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,8,c10-8-unit-q7,ta,exercise,,350|351,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,8,c10-8-unit-q8,ta,exercise,,350|351,3,sample space and normalization,1,blocked,Reasoning and translation review open,
 10,8,c10-8-unit-q9,ta,exercise,,350|351,2,sample space and normalization,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.1-q1-i,en,exercise,1,23,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q1-ii,en,exercise,1,23,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q1-iii,en,exercise,1,23,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q10,en,exercise,1,24,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
+12,1,g12-ch1-ex1.1-q1-i,en,exercise,1,23,2,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-ex1.1-q1-ii,en,exercise,1,23,2,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-ex1.1-q1-iii,en,exercise,1,23,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-ex1.1-q10,en,exercise,1,24,2,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
 12,1,g12-ch1-ex1.1-q11,en,exercise,1,24,3,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.1-q12,en,exercise,1,24,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
 12,1,g12-ch1-ex1.1-q13,en,exercise,1,24,3,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q14,en,exercise,1,24,3,"order, signs and products",2,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q15,en,exercise,1,24,3,"order, signs and products",1,repaired,Detailed matrix proof or calculation,prompt-numbers|prompt-inline
-12,1,g12-ch1-ex1.1-q2-i,en,exercise,1,23,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q2-ii,en,exercise,1,23,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q2-iii,en,exercise,1,23,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
+12,1,g12-ch1-ex1.1-q14,en,exercise,1,24,3,"order, signs and products",2,repaired,Calculate directly from A. Here I denotes the identity matrix of order three.,
+12,1,g12-ch1-ex1.1-q15,en,exercise,1,24,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",prompt-numbers|prompt-inline
+12,1,g12-ch1-ex1.1-q2-i,en,exercise,1,23,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-ex1.1-q2-ii,en,exercise,1,23,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-ex1.1-q2-iii,en,exercise,1,23,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
 12,1,g12-ch1-ex1.1-q3,en,exercise,1,23,3,"order, signs and products",2,repaired,Detailed matrix proof or calculation,work-numbers
 12,1,g12-ch1-ex1.1-q4,en,exercise,1,23,3,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
 12,1,g12-ch1-ex1.1-q5,en,exercise,1,23,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
 12,1,g12-ch1-ex1.1-q6,en,exercise,1,24,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q7,en,exercise,1,24,3,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
+12,1,g12-ch1-ex1.1-q7,en,exercise,1,24,3,"order, signs and products",1,repaired,"For entry (i, j), multiply corresponding terms of row i on the left and column j on the right, then add.",
 12,1,g12-ch1-ex1.1-q8,en,exercise,1,24,3,"order, signs and products",2,repaired,Detailed matrix proof or calculation,work-numbers
 12,1,g12-ch1-ex1.1-q9,en,exercise,1,24,2,"order, signs and products",2,repaired,Detailed matrix proof or calculation,work-numbers
 12,1,g12-ch1-ex1.2-q1-i,en,exercise,1,35,2,"order, signs and products",1,compliant,Entry 2 gives rank at least one. The only order-two determinant vanishes.,
@@ -4388,48 +4388,48 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.2-q2-i,en,exercise,1,35,3,"order, signs and products",1,compliant,After the first pivot the last row is twice the second. Two pivots remain.,
 12,1,g12-ch1-ex1.2-q2-ii,en,exercise,1,35,3,"order, signs and products",1,compliant,Elimination gives three pivots and one zero row in the four-row matrix.,
 12,1,g12-ch1-ex1.2-q2-iii,en,exercise,1,35,3,"order, signs and products",1,compliant,Division by 3 and subsequent elimination preserve three independent rows.,
-12,1,g12-ch1-ex1.2-q3-i,en,exercise,1,35,3,"order, signs and products",1,compliant,"Gauss–Jordan reduction on both blocks gives inverse rows (−2,1) and (−5,2).",
-12,1,g12-ch1-ex1.2-q3-ii,en,exercise,1,35,3,"order, signs and products",1,compliant,"Carried the operations through the appended identity. Inverse first column (−2,−3,−2).",
-12,1,g12-ch1-ex1.2-q3-iii,en,exercise,1,35,3,"order, signs and products",1,compliant,"Both augmented blocks reduced together. Inverse first row (−40,16,9).",
-12,1,g12-ch1-ex1.3-q1-i,en,exercise,1,41,3,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
-12,1,g12-ch1-ex1.3-q1-ii,en,exercise,1,41,3,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
-12,1,g12-ch1-ex1.3-q1-iii,en,exercise,1,41,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
-12,1,g12-ch1-ex1.3-q1-iv,en,exercise,1,41,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
-12,1,g12-ch1-ex1.3-q2,en,exercise,1,41,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,
-12,1,g12-ch1-ex1.3-q3,en,exercise,1,41,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
-12,1,g12-ch1-ex1.3-q4,en,exercise,1,41,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,prompt-numbers|work-numbers
-12,1,g12-ch1-ex1.3-q5,en,exercise,1,41,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,prompt-numbers|work-numbers
-12,1,g12-ch1-ex1.4-q1-i,en,exercise,1,43,3,equivalence and substitution,1,compliant,Moving constants yields −16 and 7. Divide −34 and 51 by 17.,
-12,1,g12-ch1-ex1.4-q1-ii,en,exercise,1,43,3,equivalence and substitution,1,compliant,With x nonzero the reciprocal is 10/5. Recover x=1/2 and y=3.,
-12,1,g12-ch1-ex1.4-q1-iii,en,exercise,1,43,5,equivalence and substitution,1,repaired,"Signed minors for all four determinants yield −22, −44, −66 and −88.",
-12,1,g12-ch1-ex1.4-q1-iv,en,exercise,1,43,5,equivalence and substitution,1,repaired,"Signed expansions give −15, −15, −5 and −5. Inverting the three nonzero ratios gives (1,3,3).",
-12,1,g12-ch1-ex1.4-q2,en,exercise,1,43,4,equivalence and substitution,1,compliant,84 correct plus 16 wrong totals 100. Deducting a quarter per error gives 80.,work-numbers
-12,1,g12-ch1-ex1.4-q3,en,exercise,1,43,4,equivalence and substitution,1,compliant,6 L at 50% and 4 L at 25% supply 4 L acid in 10 L.,
-12,1,g12-ch1-ex1.4-q4,en,exercise,1,43,4,angle range and denominators,1,compliant,Rates add for filling and subtract for draining. Reciprocals yield 15 and 30 minutes.,
-12,1,g12-ch1-ex1.4-q5,en,exercise,1,44,5,angle range and denominators,1,repaired,Expand the price determinants before division by 20. The bill is ₹330 with ₹20 left.,prompt-numbers
-12,1,g12-ch1-ex1.5-q1-i,en,exercise,1,45,4,equivalence and substitution,1,compliant,"Swap rows to start with pivot one. Back substitution gives (−1,4,4).",
-12,1,g12-ch1-ex1.5-q1-ii,en,exercise,1,45,4,equivalence and substitution,1,compliant,"Using the last row first yields pivot −1. The solution (3,1,2) gives 22,27,2.",
-12,1,g12-ch1-ex1.5-q2,en,exercise,1,45,4,"givens, intermediate work and conclusion",1,compliant,"Remainder arguments −3,5,1 lead to coefficients (2,1,6).",
-12,1,g12-ch1-ex1.5-q3,en,exercise,1,45,4,"givens, intermediate work and conclusion",1,compliant,"Percent rates are scaled by 100. The investments total ₹65,000 with ₹4,800 interest and ₹600 difference.",
-12,1,g12-ch1-ex1.5-q4,en,exercise,1,45,5,"givens, intermediate work and conclusion",1,compliant,Three point substitutions give x²+3x−10. At x=7 the value is 60.,
-12,1,g12-ch1-ex1.6-q1-i,en,exercise,1,50,4,equivalence and substitution,1,compliant,Final pivot −7 gives z=1 and back substitution gives y=x=1.,
-12,1,g12-ch1-ex1.6-q1-ii,en,exercise,1,50,4,equivalence and substitution,1,compliant,Two independent equations leave z free. Substituting z=t gives the displayed affine family.,final-numbers
-12,1,g12-ch1-ex1.6-q1-iii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"The last row gives 0=−2, equivalent after normalization to the reported 0=1.",final-numbers
-12,1,g12-ch1-ex1.6-q1-iv,en,exercise,1,50,3,equivalence and substitution,1,compliant,Dependent rows are three and two times the first. Set y=s and z=t.,
+12,1,g12-ch1-ex1.2-q3-i,en,exercise,1,35,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-ex1.2-q3-ii,en,exercise,1,35,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-ex1.2-q3-iii,en,exercise,1,35,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-ex1.3-q1-i,en,exercise,1,41,3,"order, signs and products",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,work-numbers
+12,1,g12-ch1-ex1.3-q1-ii,en,exercise,1,41,3,"order, signs and products",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,work-numbers
+12,1,g12-ch1-ex1.3-q1-iii,en,exercise,1,41,4,"order, signs and products",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,work-numbers
+12,1,g12-ch1-ex1.3-q1-iv,en,exercise,1,41,4,"order, signs and products",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,work-numbers
+12,1,g12-ch1-ex1.3-q2,en,exercise,1,41,4,"order, signs and products",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
+12,1,g12-ch1-ex1.3-q3,en,exercise,1,41,4,"order, signs and products",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,work-numbers
+12,1,g12-ch1-ex1.3-q4,en,exercise,1,41,4,"order, signs and products",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,prompt-numbers|work-numbers
+12,1,g12-ch1-ex1.3-q5,en,exercise,1,41,4,"order, signs and products",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,prompt-numbers|work-numbers
+12,1,g12-ch1-ex1.4-q1-i,en,exercise,1,43,3,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
+12,1,g12-ch1-ex1.4-q1-ii,en,exercise,1,43,3,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
+12,1,g12-ch1-ex1.4-q1-iii,en,exercise,1,43,5,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
+12,1,g12-ch1-ex1.4-q1-iv,en,exercise,1,43,5,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
+12,1,g12-ch1-ex1.4-q2,en,exercise,1,43,4,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,work-numbers
+12,1,g12-ch1-ex1.4-q3,en,exercise,1,43,4,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
+12,1,g12-ch1-ex1.4-q4,en,exercise,1,43,4,angle range and denominators,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
+12,1,g12-ch1-ex1.4-q5,en,exercise,1,44,5,angle range and denominators,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,prompt-numbers
+12,1,g12-ch1-ex1.5-q1-i,en,exercise,1,45,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-ex1.5-q1-ii,en,exercise,1,45,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-ex1.5-q2,en,exercise,1,45,4,"givens, intermediate work and conclusion",1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-ex1.5-q3,en,exercise,1,45,4,"givens, intermediate work and conclusion",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
+12,1,g12-ch1-ex1.5-q4,en,exercise,1,45,5,"givens, intermediate work and conclusion",1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-ex1.6-q1-i,en,exercise,1,50,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-ex1.6-q1-ii,en,exercise,1,50,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,final-numbers
+12,1,g12-ch1-ex1.6-q1-iii,en,exercise,1,50,3,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,final-numbers
+12,1,g12-ch1-ex1.6-q1-iv,en,exercise,1,50,3,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
 12,1,g12-ch1-ex1.6-q2-i,en,exercise,1,50,3,equivalence and substitution,1,repaired,Factor the determinant. At k=1 identical left sides give incompatible constants.,work-numbers
 12,1,g12-ch1-ex1.6-q2-ii,en,exercise,1,50,3,equivalence and substitution,1,repaired,Full rank holds outside the two roots 1 and −2 of the factored cubic.,
-12,1,g12-ch1-ex1.6-q2-iii,en,exercise,1,50,3,equivalence and substitution,1,repaired,At k=−2 the third augmented row is minus the sum of the others. Minor −6 proves rank two.,
+12,1,g12-ch1-ex1.6-q2-iii,en,exercise,1,50,3,equivalence and substitution,1,repaired,Check the family in the original equations in order. All free parameters cancel for every real choice.,
 12,1,g12-ch1-ex1.6-q3-i,en,exercise,1,50,3,equivalence and substitution,1,compliant,Subtract row one from row three. At λ=5 and μ unequal to 9 the ranks differ.,
 12,1,g12-ch1-ex1.6-q3-ii,en,exercise,1,50,3,equivalence and substitution,1,compliant,Leading minor −15 and final pivot λ−5 give full rank for λ unequal to 5.,
 12,1,g12-ch1-ex1.6-q3-iii,en,exercise,1,50,3,equivalence and substitution,1,compliant,When λ=5 and μ=9 the repeated row leaves rank two and one free variable.,
-12,1,g12-ch1-ex1.7-q1-i,en,exercise,1,55,3,equivalence and substitution,1,repaired,Row three equals three times row one minus row two. Eliminate y to get x=−t and recover y=−2t.,final-numbers
+12,1,g12-ch1-ex1.7-q1-i,en,exercise,1,55,3,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,final-numbers
 12,1,g12-ch1-ex1.7-q1-ii,en,exercise,1,55,3,equivalence and substitution,1,repaired,"First-row minors −1,9,4 give determinant −33 and only the zero solution.",
-12,1,g12-ch1-ex1.7-q2-i,en,exercise,1,55,2,equivalence and substitution,1,repaired,Signed expansion gives λ−8. Nonzero determinant forces the unique zero solution.,
-12,1,g12-ch1-ex1.7-q2-ii,en,exercise,1,55,3,equivalence and substitution,1,repaired,"At λ=8 the minor −1 gives rank two and (1,−4,1) solves every equation.",
-12,1,g12-ch1-ex1.7-q3,en,exercise,1,55,4,equivalence and substitution,1,compliant,"Carbon, hydrogen and oxygen equations reduce to the primitive integer ratio 2,7,6,4.",
-12,1,g12-ch1-ex1.8-q1,en,mcq,1,56,1,"order, signs and products",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|work-numbers
+12,1,g12-ch1-ex1.7-q2-i,en,exercise,1,55,2,equivalence and substitution,1,repaired,"At eight subtract the first equation from the third, then substitute in the first. Choose z equal to one and test each equation. This second solution rules out uniqueness.",
+12,1,g12-ch1-ex1.7-q2-ii,en,exercise,1,55,3,equivalence and substitution,1,repaired,"At eight subtract the first equation from the third, then substitute in the first. Choose z equal to one and test each equation. This second solution rules out uniqueness.",
+12,1,g12-ch1-ex1.7-q3,en,exercise,1,55,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-ex1.8-q1,en,mcq,1,56,1,"order, signs and products",1,repaired,"Zero and one work for every such order. For minus one, the exponent must be odd, so the order is even. The question alone does not determine the order. This item is ungraded.",assessment-hold|no-overlay|work-numbers
 12,1,g12-ch1-ex1.8-q10,en,mcq,1,56,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
-12,1,g12-ch1-ex1.8-q11,en,mcq,1,57,1,"givens, intermediate work and conclusion",1,repaired,Intermediate matrix derivation,
+12,1,g12-ch1-ex1.8-q11,en,mcq,1,57,1,"givens, intermediate work and conclusion",1,repaired,"For entry (i, j), multiply corresponding terms of row i on the left and column j on the right, then add.",
 12,1,g12-ch1-ex1.8-q12,en,mcq,1,57,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q13,en,mcq,1,57,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q14,en,mcq,1,57,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
@@ -4441,9 +4441,9 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.8-q2,en,mcq,1,56,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q20,en,mcq,1,58,1,"order, signs and products",1,compliant,Each cofactor scales with n−1 factors. Only (iii) fails.,work-numbers
 12,1,g12-ch1-ex1.8-q21,en,mcq,1,58,1,equivalence and substitution,1,compliant,Equal coefficient and augmented ranks establish consistency only.,
-12,1,g12-ch1-ex1.8-q22,en,mcq,1,58,1,equivalence and substitution,1,repaired,"Evaluate the difference of squares over 2θ in [0,2π]. Options 2 and 4 both qualify.",
+12,1,g12-ch1-ex1.8-q22,en,mcq,1,58,1,equivalence and substitution,1,repaired,Check a nonzero vector at each angle in all three equations. The cosine changes sign in the second quadrant. Both choices qualify even though the printed key lists only option 4.,
 12,1,g12-ch1-ex1.8-q23,en,mcq,1,58,1,"order, signs and products",1,compliant,A free third variable needs both λ−7 and μ+5 to vanish.,work-numbers
-12,1,g12-ch1-ex1.8-q24,en,mcq,1,58,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
+12,1,g12-ch1-ex1.8-q24,en,mcq,1,58,1,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",work-numbers
 12,1,g12-ch1-ex1.8-q25,en,mcq,1,58,1,"order, signs and products",1,compliant,"R1−R2 gives (1,0,0) and determinant 1. Double adjoint returns A. Checked the adjoint independently.",
 12,1,g12-ch1-ex1.8-q3,en,mcq,1,56,1,"order, signs and products",1,compliant,Order two adjoint preserves determinant 1. Row scaling gives 9. Choice 2.,work-numbers
 12,1,g12-ch1-ex1.8-q4,en,mcq,1,56,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
@@ -4452,63 +4452,63 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.8-q7,en,mcq,1,56,1,"order, signs and products",1,repaired,Expand the positive C33 minor and solve −2(3−x)=16 for x=11.,work-numbers
 12,1,g12-ch1-ex1.8-q8,en,mcq,1,56,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
 12,1,g12-ch1-ex1.8-q9,en,mcq,1,56,1,"givens, intermediate work and conclusion",1,repaired,Invertible adjoints UV and VU have different entries −2 and −1.,
-12,1,g12-ch1-example-1.1,en,example,1,11,4,"order, signs and products",1,repaired,Intermediate matrix derivation,work-inline
-12,1,g12-ch1-example-1.10,en,example,1,19,3,"order, signs and products",1,repaired,"Compute A², solve entries for −9 and 14, verify the other entries and establish determinant 14 before cancellation.",work-numbers|work-inline
-12,1,g12-ch1-example-1.11,en,example,1,21,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-inline|work-numbers
-12,1,g12-ch1-example-1.12,en,example,1,21,3,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline
-12,1,g12-ch1-example-1.13,en,example,1,27,2,"order, signs and products",1,compliant,The second and third rows reduce to multiples of the third basis vector. The last multiplier is 1/2.,work-numbers|work-inline
-12,1,g12-ch1-example-1.14,en,example,1,27,2,"order, signs and products",1,compliant,"The row swap gives pivot −1. Clearing the fractional final row produces (0,0,22,48).",
-12,1,g12-ch1-example-1.15,en,example,1,28,2,"order, signs and products",1,compliant,Part i has vanishing determinant and minor 1. In part ii row three is 3R1+2R2 with independent first two rows.,work-inline
-12,1,g12-ch1-example-1.16,en,example,1,29,3,"order, signs and products",1,repaired,"Count leading columns and show the same minors 6, −10 and 12 in both languages.",work-numbers|work-inline
-12,1,g12-ch1-example-1.17,en,example,1,30,2,"order, signs and products",1,compliant,"After clearing the first pivot, the third row is twice the second, yielding rank two.",
-12,1,g12-ch1-example-1.18,en,example,1,30,2,"order, signs and products",1,compliant,"Scaling and elimination leave last row (0,0,3,2) and three pivots.",work-numbers|work-inline
-12,1,g12-ch1-example-1.19,en,example,1,33,2,"order, signs and products",1,compliant,"Determinant 15 agrees with pivots 3, −2/3 and −15/2. Reduction yields the identity.",work-inline|work-numbers
-12,1,g12-ch1-example-1.2,en,example,1,13,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline
-12,1,g12-ch1-example-1.20,en,example,1,34,2,"order, signs and products",1,repaired,"The same row operations on both blocks produce right block rows (6/5,−1) and (1/5,0).",work-numbers|work-inline
-12,1,g12-ch1-example-1.21,en,example,1,34,2,"order, signs and products",1,repaired,Reducing the square left block gives the inverse by the same sequence of operations on the identity.,work-numbers|work-inline
-12,1,g12-ch1-example-1.22,en,example,1,39,2,"order, signs and products",1,repaired,"The signed cofactors give determinant 4 and the scaled product yields (−1,4).",
-12,1,g12-ch1-example-1.23,en,example,1,39,2,"order, signs and products",1,repaired,"All nine cofactors and transpose give the adjoint. The unscaled column product (40,80,−40) divides by 40.",work-numbers|work-inline
-12,1,g12-ch1-example-1.24,en,example,1,40,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline
-12,1,g12-ch1-example-1.25,en,example,1,42,2,equivalence and substitution,1,repaired,"Column replacements give 12,−6,24 with coefficient determinant 6.",work-inline|work-numbers
-12,1,g12-ch1-example-1.26,en,example,1,42,3,equivalence and substitution,1,repaired,"Use ordered columns for a,b,c and signed minors. The three determinant ratios give a height of six metres at x=70.",prompt-inline
-12,1,g12-ch1-example-1.27,en,example,1,44,2,equivalence and substitution,1,compliant,"Final pivot 199 gives z=2, then y=−1 and x=4.",work-numbers|work-inline
-12,1,g12-ch1-example-1.28,en,example,1,44,3,"givens, intermediate work and conclusion",1,repaired,"Recover c=1, b=20, a=1/3 from the last row upwards. The time 15 is in range and gives 376.",
-12,1,g12-ch1-example-1.29,en,example,1,46,3,equivalence and substitution,1,repaired,"The bottom two rows both force z=4. Show elimination and back substitution for y=4, x=−1.",work-numbers|work-inline
-12,1,g12-ch1-example-1.3,en,example,1,13,3,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline
-12,1,g12-ch1-example-1.30,en,example,1,47,2,equivalence and substitution,1,repaired,"After the swap, the reduced third row is three times the second. The free parameter gives x=1 and y=3t−2.",work-numbers|work-inline
-12,1,g12-ch1-example-1.31,en,example,1,48,2,equivalence and substitution,1,compliant,"All coefficient and constant rows are proportional, so y and z can be chosen freely.",work-numbers|work-inline
-12,1,g12-ch1-example-1.32,en,example,1,48,2,equivalence and substitution,1,repaired,The last row would require zero to equal −11. The augmented rank exceeds the coefficient rank.,work-numbers|work-inline
-12,1,g12-ch1-example-1.33,en,example,1,49,2,equivalence and substitution,1,compliant,The last augmented entry c−2b−a must vanish while the first two pivots stay nonzero.,work-numbers
-12,1,g12-ch1-example-1.34,en,example,1,49,2,equivalence and substitution,1,compliant,"The last equation is (λ−7)z=μ−9. Reviewed the unique, inconsistent and one-parameter cases.",work-numbers|work-inline
-12,1,g12-ch1-example-1.35,en,example,1,52,2,equivalence and substitution,1,repaired,Subtracting twice the second reduced row leaves pivot one and forces the trivial solution.,
-12,1,g12-ch1-example-1.36,en,example,1,52,2,equivalence and substitution,1,repaired,Elimination makes the final row zero. Back substitution gives y=8t/7 and x=−10t/7.,work-inline
-12,1,g12-ch1-example-1.37,en,example,1,53,2,equivalence and substitution,1,repaired,"After normalizing the second pivot, the two remaining equations both force z=0.",work-numbers|work-inline
-12,1,g12-ch1-example-1.38,en,example,1,53,2,equivalence and substitution,1,repaired,Factor the row sum without losing the zero factor. The roots are 2/3 and 11/3.,
-12,1,g12-ch1-example-1.39,en,example,1,54,3,equivalence and substitution,1,compliant,"The atom ratios require a positive multiple of four for the last variable. Minimal coefficients are 1,7,5,4.",work-numbers|work-inline
-12,1,g12-ch1-example-1.4,en,example,1,17,2,"order, signs and products",1,compliant,"For odd order, the determinant exponent is even and the base is nonzero, including order one.",work-inline
-12,1,g12-ch1-example-1.40,en,example,1,55,3,equivalence and substitution,1,compliant,All three column factors are nonzero by hypothesis. Expanding and rewriting the two numerators yields the sum 2.,work-numbers
-12,1,g12-ch1-example-1.5,en,example,1,17,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline|final-inline
-12,1,g12-ch1-example-1.6,en,example,1,17,2,"order, signs and products",1,repaired,Order three permits both roots ±3. The order-two minors are invariant under simultaneous negation.,work-numbers|work-inline
-12,1,g12-ch1-example-1.7,en,example,1,18,3,"givens, intermediate work and conclusion",1,repaired,Intermediate matrix derivation,work-inline
-12,1,g12-ch1-example-1.8,en,example,1,18,3,"order, signs and products",1,repaired,Intermediate matrix derivation,work-inline
-12,1,g12-ch1-example-1.9,en,example,1,19,2,"order, signs and products",1,repaired,Expand both products in the correct order. The individual determinants are 3 and 2 and the product determinant is 6.,work-numbers|work-inline
-12,1,g12-ch1-ex1.1-q1-i,ta,exercise,1,24,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q1-ii,ta,exercise,1,24,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q1-iii,ta,exercise,1,24,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q10,ta,exercise,1,24,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
+12,1,g12-ch1-example-1.1,en,example,1,11,4,"order, signs and products",1,repaired,The transpose of the cofactor matrix is the adjoint.,work-inline
+12,1,g12-ch1-example-1.10,en,example,1,19,3,"order, signs and products",1,repaired,The remaining two entries also vanish. Check that this square matrix has nonzero determinant before multiplying on the right by its inverse. Use associativity to cancel the rightmost pair.,work-numbers|work-inline
+12,1,g12-ch1-example-1.11,en,example,1,21,2,"order, signs and products",1,repaired,Reverse the factors and multiply each row by both columns. Opposite mixed terms cancel in each off-diagonal entry.,
+12,1,g12-ch1-example-1.12,en,example,1,21,3,"order, signs and products",1,repaired,"The squares alone leave the signs open. Express b and c using a, then use the third off-diagonal condition to fix the signs together.",work-numbers|work-inline
+12,1,g12-ch1-example-1.13,en,example,1,27,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.14,en,example,1,27,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-example-1.15,en,example,1,28,2,"order, signs and products",1,repaired,Check both dependencies entry by entry. The row relation leaves at most two independent rows.,work-inline
+12,1,g12-ch1-example-1.16,en,example,1,29,3,"order, signs and products",1,repaired,The last two rows vanish. The leading entries in columns one and two give a nonzero minor.,
+12,1,g12-ch1-example-1.17,en,example,1,30,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-example-1.18,en,example,1,30,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.19,en,example,1,33,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers
+12,1,g12-ch1-example-1.2,en,example,1,13,2,"order, signs and products",1,repaired,Transpose by moving each row into the column with the same number. Read each row from left to right and write it from top to bottom.,work-numbers|work-inline
+12,1,g12-ch1-example-1.20,en,example,1,34,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.21,en,example,1,34,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.22,en,example,1,39,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-example-1.23,en,example,1,39,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",work-numbers|work-inline
+12,1,g12-ch1-example-1.24,en,example,1,40,2,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",work-numbers|work-inline
+12,1,g12-ch1-example-1.25,en,example,1,42,2,equivalence and substitution,1,repaired,The coefficient determinant is nonzero. Cramer's rule gives each unknown by dividing its replacement determinant by this value.,work-numbers|work-inline
+12,1,g12-ch1-example-1.26,en,example,1,42,3,equivalence and substitution,1,repaired,"The columns correspond to the quadratic, linear and constant terms in that order. Divide before evaluating the height at the boundary.",prompt-inline
+12,1,g12-ch1-example-1.27,en,example,1,44,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.28,en,example,1,44,3,"givens, intermediate work and conclusion",1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-example-1.29,en,example,1,46,3,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-example-1.3,en,example,1,13,3,"order, signs and products",1,repaired,The transpose of the cofactor matrix is the adjoint.,work-numbers|work-inline
+12,1,g12-ch1-example-1.30,en,example,1,47,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.31,en,example,1,48,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.32,en,example,1,48,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-inline
+12,1,g12-ch1-example-1.33,en,example,1,49,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers
+12,1,g12-ch1-example-1.34,en,example,1,49,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.35,en,example,1,52,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-example-1.36,en,example,1,52,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-example-1.37,en,example,1,53,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-inline
+12,1,g12-ch1-example-1.38,en,example,1,53,2,equivalence and substitution,1,repaired,"The first row after addition has three equal entries. Factor this common value out without dividing by it, since it might be zero. A zero determinant leaves a free variable in this homogeneous system.",
+12,1,g12-ch1-example-1.39,en,example,1,54,3,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.4,en,example,1,17,2,"order, signs and products",1,repaired,Even a negative nonzero determinant gives a positive even power. The nonzero hypothesis excludes a zero result.,
+12,1,g12-ch1-example-1.40,en,example,1,55,3,equivalence and substitution,1,repaired,The three ratios are defined by the stated inequalities. Reversing the two substitutions restores the vanishing determinant.,work-numbers
+12,1,g12-ch1-example-1.5,en,example,1,17,2,"order, signs and products",1,repaired,The transpose of the cofactor matrix is the adjoint.,work-inline|final-inline
+12,1,g12-ch1-example-1.6,en,example,1,17,2,"order, signs and products",1,repaired,"For a square matrix of order three, the determinant of its adjoint is the square of its determinant. Both roots are nonzero, so the inverse exists. Negating the matrix leaves each order-two minor unchanged, so the adjoint cannot determine the sign.",work-numbers|work-inline
+12,1,g12-ch1-example-1.7,en,example,1,18,3,"givens, intermediate work and conclusion",1,repaired,"Transposing sends row i to column i, so deleting row i and column j now removes the original column i and row j. Transposition preserves the minor determinant and the sign is unchanged.",work-inline
+12,1,g12-ch1-example-1.8,en,example,1,18,3,"order, signs and products",1,repaired,Transpose by moving each row into the column with the same number. Read each row from left to right and write it from top to bottom.,work-inline
+12,1,g12-ch1-example-1.9,en,example,1,19,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",work-numbers|work-inline
+12,1,g12-ch1-ex1.1-q1-i,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-ex1.1-q1-ii,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-ex1.1-q1-iii,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-ex1.1-q10,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
 12,1,g12-ch1-ex1.1-q11,ta,exercise,1,24,3,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.1-q12,ta,exercise,1,24,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
 12,1,g12-ch1-ex1.1-q13,ta,exercise,1,25,3,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q14,ta,exercise,1,25,3,"order, signs and products",2,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q15,ta,exercise,1,25,3,"order, signs and products",1,repaired,Detailed matrix proof or calculation,prompt-numbers|prompt-inline|final-latin
-12,1,g12-ch1-ex1.1-q2-i,ta,exercise,1,24,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q2-ii,ta,exercise,1,24,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q2-iii,ta,exercise,1,24,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
+12,1,g12-ch1-ex1.1-q14,ta,exercise,1,25,3,"order, signs and products",2,repaired,Calculate directly from A. Here I denotes the identity matrix of order three.,
+12,1,g12-ch1-ex1.1-q15,ta,exercise,1,25,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",prompt-numbers|prompt-inline|final-latin
+12,1,g12-ch1-ex1.1-q2-i,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-ex1.1-q2-ii,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-ex1.1-q2-iii,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
 12,1,g12-ch1-ex1.1-q3,ta,exercise,1,24,3,"order, signs and products",2,repaired,Detailed matrix proof or calculation,work-numbers
 12,1,g12-ch1-ex1.1-q4,ta,exercise,1,24,3,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
 12,1,g12-ch1-ex1.1-q5,ta,exercise,1,24,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
 12,1,g12-ch1-ex1.1-q6,ta,exercise,1,24,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q7,ta,exercise,1,24,3,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
+12,1,g12-ch1-ex1.1-q7,ta,exercise,1,24,3,"order, signs and products",1,repaired,"For entry (i, j), multiply corresponding terms of row i on the left and column j on the right, then add.",
 12,1,g12-ch1-ex1.1-q8,ta,exercise,1,24,3,"order, signs and products",2,repaired,Detailed matrix proof or calculation,work-numbers
 12,1,g12-ch1-ex1.1-q9,ta,exercise,1,24,2,"order, signs and products",2,repaired,Detailed matrix proof or calculation,work-numbers
 12,1,g12-ch1-ex1.2-q1-i,ta,exercise,1,37,2,"order, signs and products",1,compliant,Entry 2 gives rank at least one. The only order-two determinant vanishes.,
@@ -4519,48 +4519,48 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.2-q2-i,ta,exercise,1,37,3,"order, signs and products",1,compliant,After the first pivot the last row is twice the second. Two pivots remain.,
 12,1,g12-ch1-ex1.2-q2-ii,ta,exercise,1,37,3,"order, signs and products",1,compliant,Elimination gives three pivots and one zero row in the four-row matrix.,
 12,1,g12-ch1-ex1.2-q2-iii,ta,exercise,1,37,3,"order, signs and products",1,compliant,Division by 3 and subsequent elimination preserve three independent rows.,
-12,1,g12-ch1-ex1.2-q3-i,ta,exercise,1,37,3,"order, signs and products",1,compliant,"Gauss–Jordan reduction on both blocks gives inverse rows (−2,1) and (−5,2).",
-12,1,g12-ch1-ex1.2-q3-ii,ta,exercise,1,37,3,"order, signs and products",1,compliant,"Carried the operations through the appended identity. Inverse first column (−2,−3,−2).",
-12,1,g12-ch1-ex1.2-q3-iii,ta,exercise,1,37,3,"order, signs and products",1,compliant,"Both augmented blocks reduced together. Inverse first row (−40,16,9).",
-12,1,g12-ch1-ex1.3-q1-i,ta,exercise,1,44,3,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
-12,1,g12-ch1-ex1.3-q1-ii,ta,exercise,1,44,3,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
-12,1,g12-ch1-ex1.3-q1-iii,ta,exercise,1,44,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
-12,1,g12-ch1-ex1.3-q1-iv,ta,exercise,1,44,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
-12,1,g12-ch1-ex1.3-q2,ta,exercise,1,44,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,
-12,1,g12-ch1-ex1.3-q3,ta,exercise,1,44,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,work-numbers
-12,1,g12-ch1-ex1.3-q4,ta,exercise,1,44,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,prompt-numbers|work-numbers
-12,1,g12-ch1-ex1.3-q5,ta,exercise,1,44,4,"order, signs and products",1,repaired,Coefficient matrices and ordered products,prompt-numbers|work-numbers
-12,1,g12-ch1-ex1.4-q1-i,ta,exercise,1,47,3,equivalence and substitution,1,compliant,Moving constants yields −16 and 7. Divide −34 and 51 by 17.,
-12,1,g12-ch1-ex1.4-q1-ii,ta,exercise,1,47,3,equivalence and substitution,1,compliant,With x nonzero the reciprocal is 10/5. Recover x=1/2 and y=3.,
-12,1,g12-ch1-ex1.4-q1-iii,ta,exercise,1,47,5,equivalence and substitution,1,repaired,"Signed minors for all four determinants yield −22, −44, −66 and −88.",
-12,1,g12-ch1-ex1.4-q1-iv,ta,exercise,1,47,5,equivalence and substitution,1,repaired,"Signed expansions give −15, −15, −5 and −5. Inverting the three nonzero ratios gives (1,3,3).",
-12,1,g12-ch1-ex1.4-q2,ta,exercise,1,47,4,equivalence and substitution,1,compliant,84 correct plus 16 wrong totals 100. Deducting a quarter per error gives 80.,work-numbers
-12,1,g12-ch1-ex1.4-q3,ta,exercise,1,47,4,equivalence and substitution,1,compliant,6 L at 50% and 4 L at 25% supply 4 L acid in 10 L.,
-12,1,g12-ch1-ex1.4-q4,ta,exercise,1,47,4,angle range and denominators,1,compliant,Rates add for filling and subtract for draining. Reciprocals yield 15 and 30 minutes.,
-12,1,g12-ch1-ex1.4-q5,ta,exercise,1,47,5,angle range and denominators,1,repaired,Expand the price determinants before division by 20. The bill is ₹330 with ₹20 left.,prompt-numbers
-12,1,g12-ch1-ex1.5-q1-i,ta,exercise,1,49,4,equivalence and substitution,1,compliant,"Swap rows to start with pivot one. Back substitution gives (−1,4,4).",
-12,1,g12-ch1-ex1.5-q1-ii,ta,exercise,1,49,4,equivalence and substitution,1,compliant,"Using the last row first yields pivot −1. The solution (3,1,2) gives 22,27,2.",
-12,1,g12-ch1-ex1.5-q2,ta,exercise,1,49,4,"givens, intermediate work and conclusion",1,compliant,"Remainder arguments −3,5,1 lead to coefficients (2,1,6).",
-12,1,g12-ch1-ex1.5-q3,ta,exercise,1,49,4,"givens, intermediate work and conclusion",1,compliant,"Percent rates are scaled by 100. The investments total ₹65,000 with ₹4,800 interest and ₹600 difference.",
-12,1,g12-ch1-ex1.5-q4,ta,exercise,1,49,5,"givens, intermediate work and conclusion",1,compliant,Three point substitutions give x²+3x−10. At x=7 the value is 60.,
-12,1,g12-ch1-ex1.6-q1-i,ta,exercise,1,55,4,equivalence and substitution,1,compliant,Final pivot −7 gives z=1 and back substitution gives y=x=1.,
-12,1,g12-ch1-ex1.6-q1-ii,ta,exercise,1,55,4,equivalence and substitution,1,compliant,Two independent equations leave z free. Substituting z=t gives the displayed affine family.,final-numbers
-12,1,g12-ch1-ex1.6-q1-iii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"The last row gives 0=−2, equivalent after normalization to the reported 0=1.",final-numbers
-12,1,g12-ch1-ex1.6-q1-iv,ta,exercise,1,55,3,equivalence and substitution,1,compliant,Dependent rows are three and two times the first. Set y=s and z=t.,
+12,1,g12-ch1-ex1.2-q3-i,ta,exercise,1,37,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-ex1.2-q3-ii,ta,exercise,1,37,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-ex1.2-q3-iii,ta,exercise,1,37,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-ex1.3-q1-i,ta,exercise,1,44,3,"order, signs and products",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,work-numbers
+12,1,g12-ch1-ex1.3-q1-ii,ta,exercise,1,44,3,"order, signs and products",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,work-numbers
+12,1,g12-ch1-ex1.3-q1-iii,ta,exercise,1,44,4,"order, signs and products",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,work-numbers
+12,1,g12-ch1-ex1.3-q1-iv,ta,exercise,1,44,4,"order, signs and products",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,work-numbers
+12,1,g12-ch1-ex1.3-q2,ta,exercise,1,44,4,"order, signs and products",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
+12,1,g12-ch1-ex1.3-q3,ta,exercise,1,44,4,"order, signs and products",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,work-numbers
+12,1,g12-ch1-ex1.3-q4,ta,exercise,1,44,4,"order, signs and products",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,prompt-numbers|work-numbers
+12,1,g12-ch1-ex1.3-q5,ta,exercise,1,44,4,"order, signs and products",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,prompt-numbers|work-numbers
+12,1,g12-ch1-ex1.4-q1-i,ta,exercise,1,47,3,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
+12,1,g12-ch1-ex1.4-q1-ii,ta,exercise,1,47,3,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
+12,1,g12-ch1-ex1.4-q1-iii,ta,exercise,1,47,5,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
+12,1,g12-ch1-ex1.4-q1-iv,ta,exercise,1,47,5,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
+12,1,g12-ch1-ex1.4-q2,ta,exercise,1,47,4,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,work-numbers
+12,1,g12-ch1-ex1.4-q3,ta,exercise,1,47,4,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
+12,1,g12-ch1-ex1.4-q4,ta,exercise,1,47,4,angle range and denominators,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
+12,1,g12-ch1-ex1.4-q5,ta,exercise,1,47,5,angle range and denominators,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,prompt-numbers
+12,1,g12-ch1-ex1.5-q1-i,ta,exercise,1,49,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-ex1.5-q1-ii,ta,exercise,1,49,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-ex1.5-q2,ta,exercise,1,49,4,"givens, intermediate work and conclusion",1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-ex1.5-q3,ta,exercise,1,49,4,"givens, intermediate work and conclusion",1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
+12,1,g12-ch1-ex1.5-q4,ta,exercise,1,49,5,"givens, intermediate work and conclusion",1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-ex1.6-q1-i,ta,exercise,1,55,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-ex1.6-q1-ii,ta,exercise,1,55,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,final-numbers
+12,1,g12-ch1-ex1.6-q1-iii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,final-numbers
+12,1,g12-ch1-ex1.6-q1-iv,ta,exercise,1,55,3,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
 12,1,g12-ch1-ex1.6-q2-i,ta,exercise,1,55,3,equivalence and substitution,1,repaired,Factor the determinant. At k=1 identical left sides give incompatible constants.,work-numbers
 12,1,g12-ch1-ex1.6-q2-ii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,Full rank holds outside the two roots 1 and −2 of the factored cubic.,
-12,1,g12-ch1-ex1.6-q2-iii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,At k=−2 the third augmented row is minus the sum of the others. Minor −6 proves rank two.,
+12,1,g12-ch1-ex1.6-q2-iii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,Check the family in the original equations in order. All free parameters cancel for every real choice.,
 12,1,g12-ch1-ex1.6-q3-i,ta,exercise,1,55,3,equivalence and substitution,1,compliant,Subtract row one from row three. At λ=5 and μ unequal to 9 the ranks differ.,
 12,1,g12-ch1-ex1.6-q3-ii,ta,exercise,1,55,3,equivalence and substitution,1,compliant,Leading minor −15 and final pivot λ−5 give full rank for λ unequal to 5.,
 12,1,g12-ch1-ex1.6-q3-iii,ta,exercise,1,55,3,equivalence and substitution,1,compliant,When λ=5 and μ=9 the repeated row leaves rank two and one free variable.,
-12,1,g12-ch1-ex1.7-q1-i,ta,exercise,1,61,3,equivalence and substitution,1,repaired,Row three equals three times row one minus row two. Eliminate y to get x=−t and recover y=−2t.,final-numbers
+12,1,g12-ch1-ex1.7-q1-i,ta,exercise,1,61,3,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,final-numbers
 12,1,g12-ch1-ex1.7-q1-ii,ta,exercise,1,61,3,equivalence and substitution,1,repaired,"First-row minors −1,9,4 give determinant −33 and only the zero solution.",
-12,1,g12-ch1-ex1.7-q2-i,ta,exercise,1,61,2,equivalence and substitution,1,repaired,Signed expansion gives λ−8. Nonzero determinant forces the unique zero solution.,
-12,1,g12-ch1-ex1.7-q2-ii,ta,exercise,1,61,3,equivalence and substitution,1,repaired,"At λ=8 the minor −1 gives rank two and (1,−4,1) solves every equation.",
-12,1,g12-ch1-ex1.7-q3,ta,exercise,1,61,4,equivalence and substitution,1,compliant,"Carbon, hydrogen and oxygen equations reduce to the primitive integer ratio 2,7,6,4.",
-12,1,g12-ch1-ex1.8-q1,ta,mcq,1,61,1,"order, signs and products",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay|work-numbers
+12,1,g12-ch1-ex1.7-q2-i,ta,exercise,1,61,2,equivalence and substitution,1,repaired,"At eight subtract the first equation from the third, then substitute in the first. Choose z equal to one and test each equation. This second solution rules out uniqueness.",
+12,1,g12-ch1-ex1.7-q2-ii,ta,exercise,1,61,3,equivalence and substitution,1,repaired,"At eight subtract the first equation from the third, then substitute in the first. Choose z equal to one and test each equation. This second solution rules out uniqueness.",
+12,1,g12-ch1-ex1.7-q3,ta,exercise,1,61,4,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-ex1.8-q1,ta,mcq,1,61,1,"order, signs and products",1,repaired,"Zero and one work for every such order. For minus one, the exponent must be odd, so the order is even. The question alone does not determine the order. This item is ungraded.",assessment-hold|no-overlay|work-numbers
 12,1,g12-ch1-ex1.8-q10,ta,mcq,1,62,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
-12,1,g12-ch1-ex1.8-q11,ta,mcq,1,62,1,"givens, intermediate work and conclusion",1,repaired,Intermediate matrix derivation,
+12,1,g12-ch1-ex1.8-q11,ta,mcq,1,62,1,"givens, intermediate work and conclusion",1,repaired,"For entry (i, j), multiply corresponding terms of row i on the left and column j on the right, then add.",
 12,1,g12-ch1-ex1.8-q12,ta,mcq,1,62,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q13,ta,mcq,1,62,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q14,ta,mcq,1,63,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
@@ -4572,9 +4572,9 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.8-q2,ta,mcq,1,61,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q20,ta,mcq,1,63,1,"order, signs and products",1,compliant,Each cofactor scales with n−1 factors. Only (iii) fails.,work-numbers
 12,1,g12-ch1-ex1.8-q21,ta,mcq,1,64,1,equivalence and substitution,1,compliant,Equal coefficient and augmented ranks establish consistency only.,
-12,1,g12-ch1-ex1.8-q22,ta,mcq,1,64,1,equivalence and substitution,1,repaired,"Evaluate the difference of squares over 2θ in [0,2π]. Options 2 and 4 both qualify.",
+12,1,g12-ch1-ex1.8-q22,ta,mcq,1,64,1,equivalence and substitution,1,repaired,Check a nonzero vector at each angle in all three equations. The cosine changes sign in the second quadrant. Both choices qualify even though the printed key lists only option 4.,
 12,1,g12-ch1-ex1.8-q23,ta,mcq,1,64,1,"order, signs and products",1,compliant,A free third variable needs both λ−7 and μ+5 to vanish.,work-numbers
-12,1,g12-ch1-ex1.8-q24,ta,mcq,1,64,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
+12,1,g12-ch1-ex1.8-q24,ta,mcq,1,64,1,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",work-numbers
 12,1,g12-ch1-ex1.8-q25,ta,mcq,1,64,1,"order, signs and products",1,compliant,"R1−R2 gives (1,0,0) and determinant 1. Double adjoint returns A. Checked the adjoint independently.",
 12,1,g12-ch1-ex1.8-q3,ta,mcq,1,61,1,"order, signs and products",1,compliant,Order two adjoint preserves determinant 1. Row scaling gives 9. Choice 2.,work-numbers
 12,1,g12-ch1-ex1.8-q4,ta,mcq,1,61,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
@@ -4583,46 +4583,46 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.8-q7,ta,mcq,1,62,1,"order, signs and products",1,repaired,Expand the positive C33 minor and solve −2(3−x)=16 for x=11.,work-numbers
 12,1,g12-ch1-ex1.8-q8,ta,mcq,1,62,1,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers
 12,1,g12-ch1-ex1.8-q9,ta,mcq,1,62,1,"givens, intermediate work and conclusion",1,repaired,Invertible adjoints UV and VU have different entries −2 and −1.,
-12,1,g12-ch1-example-1.1,ta,example,1,11,4,"order, signs and products",1,repaired,Intermediate matrix derivation,work-inline
-12,1,g12-ch1-example-1.10,ta,example,1,19,3,"order, signs and products",1,repaired,"Compute A², solve entries for −9 and 14, verify the other entries and establish determinant 14 before cancellation.",work-numbers|work-inline
-12,1,g12-ch1-example-1.11,ta,example,1,21,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-inline|work-numbers
-12,1,g12-ch1-example-1.12,ta,example,1,21,3,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline
-12,1,g12-ch1-example-1.13,ta,example,1,28,2,"order, signs and products",1,compliant,The second and third rows reduce to multiples of the third basis vector. The last multiplier is 1/2.,work-numbers|work-inline
-12,1,g12-ch1-example-1.14,ta,example,1,28,2,"order, signs and products",1,compliant,"The row swap gives pivot −1. Clearing the fractional final row produces (0,0,22,48).",
-12,1,g12-ch1-example-1.15,ta,example,1,29,2,"order, signs and products",1,compliant,Part i has vanishing determinant and minor 1. In part ii row three is 3R1+2R2 with independent first two rows.,work-inline
-12,1,g12-ch1-example-1.16,ta,example,1,30,3,"order, signs and products",1,repaired,"Count leading columns and show the same minors 6, −10 and 12 in both languages.",work-numbers|work-inline
-12,1,g12-ch1-example-1.17,ta,example,1,31,2,"order, signs and products",1,compliant,"After clearing the first pivot, the third row is twice the second, yielding rank two.",
-12,1,g12-ch1-example-1.18,ta,example,1,32,2,"order, signs and products",1,compliant,"Scaling and elimination leave last row (0,0,3,2) and three pivots.",work-numbers|work-inline
-12,1,g12-ch1-example-1.19,ta,example,1,35,2,"order, signs and products",1,compliant,"Determinant 15 agrees with pivots 3, −2/3 and −15/2. Reduction yields the identity.",work-inline|work-numbers
-12,1,g12-ch1-example-1.2,ta,example,1,13,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline
-12,1,g12-ch1-example-1.20,ta,example,1,36,2,"order, signs and products",1,repaired,"The same row operations on both blocks produce right block rows (6/5,−1) and (1/5,0).",work-numbers|work-inline
-12,1,g12-ch1-example-1.21,ta,example,1,37,2,"order, signs and products",1,repaired,Reducing the square left block gives the inverse by the same sequence of operations on the identity.,work-numbers|work-inline
-12,1,g12-ch1-example-1.22,ta,example,1,42,2,"order, signs and products",1,repaired,"The signed cofactors give determinant 4 and the scaled product yields (−1,4).",
-12,1,g12-ch1-example-1.23,ta,example,1,42,2,"order, signs and products",1,repaired,"All nine cofactors and transpose give the adjoint. The unscaled column product (40,80,−40) divides by 40.",work-numbers|work-inline
-12,1,g12-ch1-example-1.24,ta,example,1,43,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline
-12,1,g12-ch1-example-1.25,ta,example,1,45,2,equivalence and substitution,1,repaired,"Column replacements give 12,−6,24 with coefficient determinant 6.",work-inline|work-numbers
-12,1,g12-ch1-example-1.26,ta,example,1,46,3,equivalence and substitution,1,repaired,"Use ordered columns for a,b,c and signed minors. The three determinant ratios give a height of six metres at x=70.",prompt-inline
-12,1,g12-ch1-example-1.27,ta,example,1,48,2,equivalence and substitution,1,compliant,"Final pivot 199 gives z=2, then y=−1 and x=4.",work-numbers|work-inline
-12,1,g12-ch1-example-1.28,ta,example,1,48,3,"givens, intermediate work and conclusion",1,repaired,"Recover c=1, b=20, a=1/3 from the last row upwards. The time 15 is in range and gives 376.",
-12,1,g12-ch1-example-1.29,ta,example,1,50,3,equivalence and substitution,1,repaired,"The bottom two rows both force z=4. Show elimination and back substitution for y=4, x=−1.",work-numbers|work-inline
-12,1,g12-ch1-example-1.3,ta,example,1,13,3,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline
-12,1,g12-ch1-example-1.30,ta,example,1,51,2,equivalence and substitution,1,repaired,"After the swap, the reduced third row is three times the second. The free parameter gives x=1 and y=3t−2.",work-numbers|work-inline
-12,1,g12-ch1-example-1.31,ta,example,1,52,2,equivalence and substitution,1,compliant,"All coefficient and constant rows are proportional, so y and z can be chosen freely.",work-numbers|work-inline
-12,1,g12-ch1-example-1.32,ta,example,1,53,2,equivalence and substitution,1,repaired,The last row would require zero to equal −11. The augmented rank exceeds the coefficient rank.,work-numbers|work-inline
-12,1,g12-ch1-example-1.33,ta,example,1,54,2,equivalence and substitution,1,compliant,The last augmented entry c−2b−a must vanish while the first two pivots stay nonzero.,work-numbers
-12,1,g12-ch1-example-1.34,ta,example,1,54,2,equivalence and substitution,1,compliant,"The last equation is (λ−7)z=μ−9. Reviewed the unique, inconsistent and one-parameter cases.",work-numbers|work-inline
-12,1,g12-ch1-example-1.35,ta,example,1,57,2,equivalence and substitution,1,repaired,Subtracting twice the second reduced row leaves pivot one and forces the trivial solution.,
-12,1,g12-ch1-example-1.36,ta,example,1,57,2,equivalence and substitution,1,repaired,Elimination makes the final row zero. Back substitution gives y=8t/7 and x=−10t/7.,work-inline
-12,1,g12-ch1-example-1.37,ta,example,1,58,2,equivalence and substitution,1,repaired,"After normalizing the second pivot, the two remaining equations both force z=0.",work-numbers|work-inline
-12,1,g12-ch1-example-1.38,ta,example,1,58,2,equivalence and substitution,1,repaired,Factor the row sum without losing the zero factor. The roots are 2/3 and 11/3.,
-12,1,g12-ch1-example-1.39,ta,example,1,59,3,equivalence and substitution,1,compliant,"The atom ratios require a positive multiple of four for the last variable. Minimal coefficients are 1,7,5,4.",work-numbers|work-inline
-12,1,g12-ch1-example-1.4,ta,example,1,17,2,"order, signs and products",1,compliant,"For odd order, the determinant exponent is even and the base is nonzero, including order one.",work-inline
-12,1,g12-ch1-example-1.40,ta,example,1,60,3,equivalence and substitution,1,compliant,All three column factors are nonzero by hypothesis. Expanding and rewriting the two numerators yields the sum 2.,work-numbers
-12,1,g12-ch1-example-1.5,ta,example,1,17,2,"order, signs and products",1,repaired,Intermediate matrix derivation,work-numbers|work-inline|final-inline
-12,1,g12-ch1-example-1.6,ta,example,1,18,2,"order, signs and products",1,repaired,Order three permits both roots ±3. The order-two minors are invariant under simultaneous negation.,work-numbers|work-inline
-12,1,g12-ch1-example-1.7,ta,example,1,18,3,"givens, intermediate work and conclusion",1,repaired,Intermediate matrix derivation,work-inline
-12,1,g12-ch1-example-1.8,ta,example,1,18,3,"order, signs and products",1,repaired,Intermediate matrix derivation,work-inline
-12,1,g12-ch1-example-1.9,ta,example,1,19,2,"order, signs and products",1,repaired,Expand both products in the correct order. The individual determinants are 3 and 2 and the product determinant is 6.,work-numbers|work-inline
+12,1,g12-ch1-example-1.1,ta,example,1,11,4,"order, signs and products",1,repaired,The transpose of the cofactor matrix is the adjoint.,work-inline
+12,1,g12-ch1-example-1.10,ta,example,1,19,3,"order, signs and products",1,repaired,The remaining two entries also vanish. Check that this square matrix has nonzero determinant before multiplying on the right by its inverse. Use associativity to cancel the rightmost pair.,work-numbers|work-inline
+12,1,g12-ch1-example-1.11,ta,example,1,21,2,"order, signs and products",1,repaired,Reverse the factors and multiply each row by both columns. Opposite mixed terms cancel in each off-diagonal entry.,
+12,1,g12-ch1-example-1.12,ta,example,1,21,3,"order, signs and products",1,repaired,"The squares alone leave the signs open. Express b and c using a, then use the third off-diagonal condition to fix the signs together.",work-numbers|work-inline
+12,1,g12-ch1-example-1.13,ta,example,1,28,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.14,ta,example,1,28,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-example-1.15,ta,example,1,29,2,"order, signs and products",1,repaired,Check both dependencies entry by entry. The row relation leaves at most two independent rows.,work-inline
+12,1,g12-ch1-example-1.16,ta,example,1,30,3,"order, signs and products",1,repaired,The last two rows vanish. The leading entries in columns one and two give a nonzero minor.,
+12,1,g12-ch1-example-1.17,ta,example,1,31,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-example-1.18,ta,example,1,32,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.19,ta,example,1,35,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers
+12,1,g12-ch1-example-1.2,ta,example,1,13,2,"order, signs and products",1,repaired,Transpose by moving each row into the column with the same number. Read each row from left to right and write it from top to bottom.,work-numbers|work-inline
+12,1,g12-ch1-example-1.20,ta,example,1,36,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.21,ta,example,1,37,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.22,ta,example,1,42,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
+12,1,g12-ch1-example-1.23,ta,example,1,42,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",work-numbers|work-inline
+12,1,g12-ch1-example-1.24,ta,example,1,43,2,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",work-numbers|work-inline
+12,1,g12-ch1-example-1.25,ta,example,1,45,2,equivalence and substitution,1,repaired,The coefficient determinant is nonzero. Cramer's rule gives each unknown by dividing its replacement determinant by this value.,work-numbers|work-inline
+12,1,g12-ch1-example-1.26,ta,example,1,46,3,equivalence and substitution,1,repaired,"The columns correspond to the quadratic, linear and constant terms in that order. Divide before evaluating the height at the boundary.",prompt-inline
+12,1,g12-ch1-example-1.27,ta,example,1,48,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.28,ta,example,1,48,3,"givens, intermediate work and conclusion",1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-example-1.29,ta,example,1,50,3,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-example-1.3,ta,example,1,13,3,"order, signs and products",1,repaired,The transpose of the cofactor matrix is the adjoint.,work-numbers|work-inline
+12,1,g12-ch1-example-1.30,ta,example,1,51,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.31,ta,example,1,52,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.32,ta,example,1,53,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-inline
+12,1,g12-ch1-example-1.33,ta,example,1,54,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers
+12,1,g12-ch1-example-1.34,ta,example,1,54,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.35,ta,example,1,57,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-example-1.36,ta,example,1,57,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,
+12,1,g12-ch1-example-1.37,ta,example,1,58,2,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-inline
+12,1,g12-ch1-example-1.38,ta,example,1,58,2,equivalence and substitution,1,repaired,"The first row after addition has three equal entries. Factor this common value out without dividing by it, since it might be zero. A zero determinant leaves a free variable in this homogeneous system.",
+12,1,g12-ch1-example-1.39,ta,example,1,59,3,equivalence and substitution,1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
+12,1,g12-ch1-example-1.4,ta,example,1,17,2,"order, signs and products",1,repaired,Even a negative nonzero determinant gives a positive even power. The nonzero hypothesis excludes a zero result.,
+12,1,g12-ch1-example-1.40,ta,example,1,60,3,equivalence and substitution,1,repaired,The three ratios are defined by the stated inequalities. Reversing the two substitutions restores the vanishing determinant.,work-numbers
+12,1,g12-ch1-example-1.5,ta,example,1,17,2,"order, signs and products",1,repaired,The transpose of the cofactor matrix is the adjoint.,work-inline|final-inline
+12,1,g12-ch1-example-1.6,ta,example,1,18,2,"order, signs and products",1,repaired,"For a square matrix of order three, the determinant of its adjoint is the square of its determinant. Both roots are nonzero, so the inverse exists. Negating the matrix leaves each order-two minor unchanged, so the adjoint cannot determine the sign.",work-numbers|work-inline
+12,1,g12-ch1-example-1.7,ta,example,1,18,3,"givens, intermediate work and conclusion",1,repaired,"Transposing sends row i to column i, so deleting row i and column j now removes the original column i and row j. Transposition preserves the minor determinant and the sign is unchanged.",work-inline
+12,1,g12-ch1-example-1.8,ta,example,1,18,3,"order, signs and products",1,repaired,Transpose by moving each row into the column with the same number. Read each row from left to right and write it from top to bottom.,work-inline
+12,1,g12-ch1-example-1.9,ta,example,1,19,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",work-numbers|work-inline
 12,2,g12-ch2-ex2.1-q1,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,repaired,Split each exponent into full cycles and a remainder. Each complete cycle contributes a factor of one.,
 12,2,g12-ch2-ex2.1-q2,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,repaired,"A negative power means a reciprocal. Since the positive exponent leaves remainder one, multiply the reciprocal by i above and below.",
 12,2,g12-ch2-ex2.1-q3,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,repaired,Start the second group four powers later and the third eight powers later. Each is a copy of the first group.,

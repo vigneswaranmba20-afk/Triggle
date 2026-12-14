@@ -1547,6 +1547,9 @@ const lockBtnInit=document.getElementById('lock-preview');
 if(lockBtnInit)lockBtnInit.onclick=lockPreview;
 document.querySelector('.skip').onclick=event=>{event.preventDefault();root.focus();};
 language.onclick=()=>{
+  // Chapter 1 alternatives belong to the current solution, not to the language.
+  const secondMethod=root.dataset.route?.startsWith('g12-ch1-') &&
+    root.querySelector('.guru-tabs #method-1[aria-selected="true"]');
   const open=Boolean(document.querySelector('#deep')?.open);
   const revisionOpen=Boolean(root.querySelector('.infinity-revision')?.open);
   const practice=root.dataset.route?.startsWith('practice/');
@@ -1560,6 +1563,10 @@ language.onclick=()=>{
   lang=T('ta','en');
   save('g12-preview-language',lang);
   render(open);
+  if(secondMethod){
+    root.querySelector('.guru-tabs #method-1')?.click();
+    language.focus({preventScroll:true});
+  }
   const revision=root.querySelector('.infinity-revision');
   if(revisionOpen&&revision)revision.open=true;
   if(!practice)return;
