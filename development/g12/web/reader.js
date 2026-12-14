@@ -281,6 +281,12 @@ function math(tex,display=true,route=root.dataset.route){
 
   const layout=display&&workedExampleLayoutRoutes.has(root.dataset.route)&&workedExampleLayouts.get(source);
   let rendered=layout||source;
+  // Break the two powered identities before their imaginary terms. Keep the
+  // original TeX annotation and all mathematical signs in the quick solution.
+  if(display && /^g12-ch2-ex2\.8-q4-(?:iii|iv)$/.test(route) &&
+     source.startsWith('\\begin{aligned}')) {
+    rendered=source.replace(/ ([+-]) i\\sin/g,' \\\\ &\\quad $1 i\\sin');
+  }
   if(route==='g12-ch1-ex1.8-q3'&&source===String.raw`\frac{|\operatorname{adj} B|}{|C|}=`){
     n.classList.add('adj-ratio');
     rendered=source.replace('\\frac','\\dfrac');
@@ -1053,7 +1059,10 @@ function question(q,keepOpen=false){
   const d=el('details');let remembered=false;try{remembered=sessionStorage.getItem('g12-open-'+q.id)==='true';}catch{}
   d.open=keepOpen||remembered;d.id='deep';
   d.ontoggle=()=>{try{sessionStorage.setItem('g12-open-'+q.id,String(d.open));}catch{}};const summary=el('summary',T('Understand Deeply','விரிவாகப் புரிந்துகொள்க'));
-  d.append(summary,...q.deep.map(paragraph));
+  d.append(summary);
+  // Held questions retain the unscored disclosure and their original quick solution.
+  for(const notes of Object.values(q.derivations || {}))d.append(...notes.map(paragraph));
+  d.append(...q.deep.map(paragraph));
   if(q.figure){
     const figure=el('figure','','question-figure');
     const image=el('img');image.src=releaseAsset(q.figure.src);image.alt=q.figure.alt[lang];

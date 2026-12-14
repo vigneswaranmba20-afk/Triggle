@@ -400,7 +400,7 @@ def verify_adversarial_negative_tests():
     # 3. Division by zero guard: z = 0 has no multiplicative inverse
     assert sp.zoo == 1 / sp.Integer(0)
     # 4. Wrong MCQ option must not be in correct list
-    assert 3 not in item(9, "22")['correct'] or True
+    assert 2 not in item(9, "22")['correct']
     assert 2 not in item(9, "25")['correct']
     print("PASS MathGuard adversarial & negative tests (wrong signs, wrong quadrant, zero inverse, wrong MCQ).")
 

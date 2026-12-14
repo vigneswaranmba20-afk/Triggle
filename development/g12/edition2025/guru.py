@@ -674,4 +674,5 @@ def extra_steps():
         "கூட்டிய பின் முதல் நிரையின் மூன்று உறுப்புகளும் சமம். பொதுக் காரணி பூச்சியமாகவும் இருக்கலாம் என்பதால் அதனால் வகுக்காமல் வெளியே எடுக்க. இச்சமப்படித்தான தொகுப்பில் அணிக்கோவை பூச்சியமானால் கட்டற்ற மாறி உண்டு.",
         r'(3\lambda-8)+3+3=3\lambda-2',
         r'(3\lambda-8)-3=3\lambda-11')]}
-    return {prefix+key: value for key,value in extra.items()}
+    from edition2025.guru_complex import additions
+    return {prefix+key: value for key,value in extra.items()} | additions()

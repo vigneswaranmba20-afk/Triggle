@@ -58,9 +58,9 @@ def records():
           ],
           [
               b("Using «\\sin\\theta = \\cos\\left(\\frac{\\pi}{2} - \\theta\\right)» converts «\\sin\\frac{\\pi}{10} + i\\cos\\frac{\\pi}{10}» into standard «\\cos\\phi + i\\sin\\phi» form with «\\phi = \\frac{\\pi}{2} - \\frac{\\pi}{10} = \\frac{2\\pi}{5}».",
-                "«\\frac{\\pi}{2} - \\frac{\\pi}{10} = \\frac{2\\pi}{5}» என்பதால் கோவை திட்டத் துருவ வடிவத்திற்கு மாறுகிறது."),
+                "«\\sin\\theta = \\cos\\left(\\frac{\\pi}{2} - \\theta\\right)» என்ற முற்றொருமையால் «\\sin\\frac{\\pi}{10} + i\\cos\\frac{\\pi}{10}» ஐ «\\cos\\phi + i\\sin\\phi» என்ற துருவ வடிவில் எழுதலாம். இங்கு «\\phi = \\frac{\\pi}{2} - \\frac{\\pi}{10} = \\frac{2\\pi}{5}»."),
               b("Common mistake: applying De Moivre's theorem directly to «(\\sin\\theta + i\\cos\\theta)^n» without swapping sine and cosine first.",
-                "பொதுவான தவறு: சைன் மற்றும் கொசைனை மாற்றாமல் நேரடியாக டி மாய்வரின் தேற்றத்தைப் பயன்படுத்துவது.")
+                "«(\\sin\\theta + i\\cos\\theta)^n» இல் சைன், கோசைன் வரிசையைச் சரிசெய்த பின்பே டி மாய்வர் தேற்றத்தைப் பயன்படுத்துக.")
           ],
           b("The value is", "மதிப்பு", r"1")),
 
@@ -140,7 +140,7 @@ def records():
           ],
           [
               b("In rectangular form, the three roots are «\\frac{3}{2} + i\\frac{3\\sqrt{3}}{2}», «-3», and «\\frac{3}{2} - i\\frac{3\\sqrt{3}}{2}». Notice they sit equally spaced by «120^\\circ» on the circle of radius «3».",
-                "செவ்வக வடிவில் மூன்று மூலங்கள் «\\frac{3}{2}+i\\frac{3\\sqrt{3}}{2}», «-3», «\\frac{3}{2}-i\\frac{3\\sqrt{3}}{2}». அவை ஆரம் «3» கொண்ட வட்டத்தில் «120^\\circ» இடைவெளியில் அமைகின்றன.")
+                "செவ்வக வடிவில் மூன்று மூலங்கள் «\\frac{3}{2} + i\\frac{3\\sqrt{3}}{2}», «-3», «\\frac{3}{2} - i\\frac{3\\sqrt{3}}{2}». அவை ஆரம் «3» கொண்ட வட்டத்தில் «120^\\circ» இடைவெளியில் அமைகின்றன.")
           ],
           b("The roots are", "தீர்வுகள்", r"3\operatorname{cis}\frac{\pi}{3},\quad -3,\quad 3\operatorname{cis}\frac{5\pi}{3}")),
 
@@ -156,7 +156,7 @@ def records():
           ],
           [
               b("Verification: at «z = 1 - 2\\omega», «(z-1)^3 + 8 = (-2\\omega)^3 + 8 = -8\\omega^3 + 8 = 0».",
-                "சரிபார்ப்பு: «z = 1 - 2\\omega» எனில் «(-2\\omega)^3 + 8 = -8 + 8 = 0».")
+                "சரிபார்ப்பு: «z = 1 - 2\\omega» எனில் «(z-1)^3 + 8 = (-2\\omega)^3 + 8 = -8\\omega^3 + 8 = 0».")
           ],
           b("Shown: roots are «-1, 1 - 2\\omega, 1 - 2\\omega^2»", "நிறுவப்பட்டது", r"-1,\; 1 - 2\omega,\; 1 - 2\omega^2")),
 
@@ -190,7 +190,7 @@ def records():
           ],
           [
               b("Verification: «\\omega^6 = (\\omega^3)^2 = 1» and «\\omega^{12} = (\\omega^3)^4 = 1».",
-                "சரிபார்ப்பு: «\\omega^6 = 1» மற்றும் «\\omega^{12} = 1».")
+                "சரிபார்ப்பு: «\\omega^6 = (\\omega^3)^2 = 1» மற்றும் «\\omega^{12} = (\\omega^3)^4 = 1».")
           ],
           b("Shown: «128»", "நிறுவப்பட்டது: «128»", r"128")),
 
@@ -207,7 +207,7 @@ def records():
           ],
           [
               b("Verification: «(1+\\omega)(1+\\omega^2) = 1 + \\omega + \\omega^2 + \\omega^3 = 0 + 1 = 1».",
-                "சரிபார்ப்பு: «(1+\\omega)(1+\\omega^2) = 1 + \\omega + \\omega^2 + \\omega^3 = 1».")
+                "சரிபார்ப்பு: «(1+\\omega)(1+\\omega^2) = 1 + \\omega + \\omega^2 + \\omega^3 = 0 + 1 = 1».")
           ],
           b("Shown: product equals «1»", "நிறுவப்பட்டது: பெருக்கற்பலன் «1»", r"1")),
 
@@ -223,7 +223,7 @@ def records():
           ],
           [
               b("Rotating any complex number «z» counterclockwise by «\\theta» about the origin corresponds to multiplying «z» by «e^{i\\theta} = \\cos\\theta + i\\sin\\theta».",
-                "எந்தவொரு கலப்பெண் «z»-ஐயும் ஆதியைப் பொறுத்து «\\theta» கோணம் கடிகார எதிர்த்திசையில் சுழற்ற «e^{i\\theta}»-ஆல் பெருக்க வேண்டும்.")
+                "«z» ஐ ஆதியைப் பொறுத்து «\\theta» கோணம் கடிகார எதிர்த்திசையில் சுழற்ற «z» ஐ «e^{i\\theta} = \\cos\\theta + i\\sin\\theta» ஆல் பெருக்குக.")
           ],
           b("Rotated complex number", "சுழற்றப்பட்ட கலப்பெண்", r"2\sqrt{2}\,e^{\frac{i\pi}{12}}")),
 
@@ -237,7 +237,7 @@ def records():
           ],
           [
               b("Verification: «-\\frac{\\pi}{4} + \\frac{2\\pi}{3} = \\frac{-3\\pi + 8\\pi}{12} = \\frac{5\\pi}{12}».",
-                "சரிபார்ப்பு: «-\\frac{\\pi}{4} + \\frac{2\\pi}{3} = \\frac{5\\pi}{12}».")
+                "சரிபார்ப்பு: «-\\frac{\\pi}{4} + \\frac{2\\pi}{3} = \\frac{-3\\pi + 8\\pi}{12} = \\frac{5\\pi}{12}».")
           ],
           b("Rotated complex number", "சுழற்றப்பட்ட கலப்பெண்", r"2\sqrt{2}\,e^{\frac{i5\pi}{12}}")),
 
@@ -267,7 +267,7 @@ def records():
           [b("The value of «\\sum_{n=1}^{13} (i^n + i^{n-1})» is", "«\\sum_{n=1}^{13} (i^n + i^{n-1})»-ன் மதிப்பு")],
           [b("Split into two sums; the first 12 terms of each sum vanish.", "இரு கூடுதல்களாகப் பிரித்தால் முதல் 12 உறுப்புகள் பூச்சியமாகும்.",
              r"\sum_{n=1}^{13} i^n + \sum_{n=0}^{12} i^n = i^{13} + i^0 = i + 1 = 1 + i")],
-          [b("Common mistake: dropping «n=1»'s «i^0 = 1» term from «i^{n-1}».", "பொதுவான தவறு: «i^{n-1}»-ல் «n=1» எனும்போது கிடைக்கும் «1»-ஐ விடுப்பது.")],
+          [b("Common mistake: dropping «n=1»'s «i^0 = 1» term from «i^{n-1}».", "பொதுவான தவறு: «i^{n-1}»-ல் «n=1» எனும்போது கிடைக்கும் «i^0 = 1»-ஐ விடுப்பது.")],
           b("Option (1): «1 + i»", "விடை (1): «1 + i»", r"1 + i"),
           options=[b("«1 + i»", "«1 + i»"), b("«i»", "«i»"), b("«1»", "«1»"), b("«0»", "«0»")], correct=[1]),
 
@@ -317,7 +317,7 @@ def records():
              "«z» எனும் பூஜ்ஜியமற்ற கலப்பெண்ணிற்கு «2iz^2 = \\bar{z}» எனில், «|z|»-ன் மதிப்பு")],
           [b("Take moduli on both sides and divide by «|z| \\neq 0».", "இருபுறமும் மட்டு எடுத்து «|z| \\neq 0»-ஆல் வகுக்கவும்.",
              r"2|i||z|^2 = |\bar{z}| \implies 2|z|^2 = |z| \implies |z| = \frac{1}{2}")],
-          [b("Since «z \\neq 0», «|z| > 0» so dividing by «|z|» is valid.", "«z \\neq 0» என்பதால் «|z| > 0».")],
+          [b("Since «z \\neq 0», «|z| > 0» so dividing by «|z|» is valid.", "«z \\neq 0» என்பதால் «|z| > 0». எனவே «|z|» ஆல் வகுக்கலாம்.")],
           b("Option (1): «\\frac{1}{2}»", "விடை (1): «\\frac{1}{2}»", r"\frac{1}{2}"),
           options=[b("«\\frac{1}{2}»", "«\\frac{1}{2}»"), b("«1»", "«1»"), b("«2»", "«2»"), b("«3»", "«3»")], correct=[1]),
 
@@ -368,7 +368,7 @@ def records():
           [b("Let «z = x + iy» and equate real and imaginary parts.", "«z = x + iy» எனக் கொண்டு மெய், கற்பனைப் பகுதிகளைச் சமப்படுத்துக.",
              r"\begin{aligned} (\sqrt{x^2 + y^2} - x) - iy &= 1 + 2i \implies y = -2 \\ \sqrt{x^2 + 4} &= 1 + x \implies x^2 + 4 = 1 + 2x + x^2 \implies x = \frac{3}{2} \end{aligned}")],
           [b("Verification: «\\left|\\frac{3}{2} - 2i\\right| - \\left(\\frac{3}{2} - 2i\\right) = \\frac{5}{2} - \\frac{3}{2} + 2i = 1 + 2i».",
-             "சரிபார்ப்பு: «\\frac{5}{2} - (\\frac{3}{2} - 2i) = 1 + 2i».")],
+             "சரிபார்ப்பு: «\\left|\\frac{3}{2} - 2i\\right| - \\left(\\frac{3}{2} - 2i\\right) = \\frac{5}{2} - \\frac{3}{2} + 2i = 1 + 2i».")],
           b("Option (1): «\\frac{3}{2} - 2i»", "விடை (1): «\\frac{3}{2} - 2i»", r"\frac{3}{2} - 2i"),
           options=[b("«\\frac{3}{2} - 2i»", "«\\frac{3}{2} - 2i»"), b("«-\\frac{3}{2} + 2i»", "«-\\frac{3}{2} + 2i»"), b("«2 - \\frac{3}{2}i»", "«2 - \\frac{3}{2}i»"), b("«2 + \\frac{3}{2}i»", "«2 + \\frac{3}{2}i»")], correct=[1]),
 
@@ -391,7 +391,7 @@ def records():
            b("Since «z \\notin \\mathbb{R}», «z - \\bar{z} \\neq 0», hence «|z|^2 = 1 \\implies |z| = 1».",
              "«z \\notin \\mathbb{R}» என்பதால் «z - \\bar{z} \\neq 0»; எனவே «|z| = 1».")],
           [b("In rectangular form, «\\operatorname{Im}(z + 1/z) = y(1 - 1/|z|^2) = 0» with «y \\neq 0».",
-             "செவ்வக வடிவில் «y(1 - 1/|z|^2) = 0» மற்றும் «y \\neq 0».")],
+             "செவ்வக வடிவில் «\\operatorname{Im}(z + 1/z) = y(1 - 1/|z|^2) = 0» மற்றும் «y \\neq 0».")],
           b("Option (2): «1»", "விடை (2): «1»", r"1"),
           options=[b("«0»", "«0»"), b("«1»", "«1»"), b("«2»", "«2»"), b("«3»", "«3»")], correct=[2]),
 
@@ -426,7 +426,7 @@ def records():
           [b("Square both sides with «z = x + iy».", "«z = x + iy» எனப் பிரதியிட்டு வர்க்கப்படுத்தவும்.",
              r"(x + 2)^2 + y^2 = (x - 2)^2 + y^2 \implies 8x = 0 \implies x = 0 \text{ (imaginary axis)}")],
           [b("«x = 0» is the imaginary axis (the perpendicular bisector of «-2» and «2»).",
-             "«x = 0» என்பது கற்பனை அச்சு ஆகும்.")],
+             "«-2» மற்றும் «2» ஐ இணைக்கும் கோட்டுத்துண்டின் செங்குத்து இருசமவெட்டி «x = 0» என்ற கற்பனை அச்சு.")],
           b("Option (2): imaginary axis", "விடை (2): கற்பனை அச்சு", r"x = 0"),
           options=[b("real axis", "மெய் அச்சு"), b("imaginary axis", "கற்பனை அச்சு"), b("ellipse", "நீள்வட்டம்"), b("circle", "வட்டம்")], correct=[2]),
 
@@ -436,7 +436,7 @@ def records():
           [b("Rationalize or subtract arguments.", "பகுதியை மெய்யாக்கிச் சுருக்கவும்.",
              r"\frac{3}{-1 + i} = \frac{3(-1 - i)}{2} = -\frac{3}{2} - \frac{3}{2}i")],
           [b("This lies in Quadrant III with «|y/x| = 1», so «\\theta = -\\left(\\pi - \\frac{\\pi}{4}\\right) = -\\frac{3\\pi}{4}».",
-             "இது மூன்றாம் கால்பகுதியில் உள்ளதால் «\\theta = -\\frac{3\\pi}{4}».")],
+             "«|y/x| = 1» என்பதால் சார்புக் கோணம் ஒரு செங்கோணத்தின் பாதி. மூன்றாம் கால்பகுதியில் இருப்பதால் «\\theta = -\\left(\\pi - \\frac{\\pi}{4}\\right) = -\\frac{3\\pi}{4}».")],
           b("Option (3): «\\frac{-3\\pi}{4}»", "விடை (3): «\\frac{-3\\pi}{4}»", r"\frac{-3\pi}{4}"),
           options=[b("«\\frac{-5\\pi}{6}»", "«\\frac{-5\\pi}{6}»"), b("«\\frac{-2\\pi}{3}»", "«\\frac{-2\\pi}{3}»"), b("«\\frac{-3\\pi}{4}»", "«\\frac{-3\\pi}{4}»"), b("«\\frac{-\\pi}{2}»", "«\\frac{-\\pi}{2}»")], correct=[3]),
 
@@ -475,7 +475,7 @@ def records():
              "ஒவ்வொரு காரணியின் வீச்சையும் பயன்படுத்திச் சுருக்கவும்.",
              r"\arg(z) = 2\left(\frac{\pi}{3}\right) - \left(\frac{\pi}{2} - \frac{\pi}{3}\right) = \frac{2\pi}{3} - \frac{\pi}{6} = \frac{\pi}{2}")],
           [b("Verification: «z = \\frac{4\\operatorname{cis}(2\\pi/3)}{8\\operatorname{cis}(\\pi/6)} = \\frac{1}{2}\\operatorname{cis}\\frac{\\pi}{2} = \\frac{i}{2}».",
-             "சரிபார்ப்பு: «z = \\frac{i}{2}», இதன் முதன்மை வீச்சு «\\frac{\\pi}{2}».")],
+             "துருவ வடிவில் சரிபார்க்க. «z = \\frac{4\\operatorname{cis}(2\\pi/3)}{8\\operatorname{cis}(\\pi/6)} = \\frac{1}{2}\\operatorname{cis}\\frac{\\pi}{2} = \\frac{i}{2}».")],
           b("Option (4): «\\frac{\\pi}{2}»", "விடை (4): «\\frac{\\pi}{2}»", r"\frac{\pi}{2}"),
           options=[b("«\\frac{2\\pi}{3}»", "«\\frac{2\\pi}{3}»"), b("«\\frac{\\pi}{6}»", "«\\frac{\\pi}{6}»"), b("«\\frac{5\\pi}{6}»", "«\\frac{5\\pi}{6}»"), b("«\\frac{\\pi}{2}»", "«\\frac{\\pi}{2}»")], correct=[4]),
 
@@ -496,7 +496,7 @@ def records():
           [b("Cube first to get «\\cos\\pi + i\\sin\\pi = -1», then take fourth roots.", "முதலில் முப்படி எடுத்தால் «-1» கிடைக்கும்; பின் நான்காம் படி மூலங்களைப் பெருக்கவும்.",
              r"z_k = \operatorname{cis}\frac{\pi + 2k\pi}{4}\;(k=0,1,2,3) \implies \prod_{k=0}^3 z_k = \operatorname{cis}\left(\frac{\pi + 3\pi + 5\pi + 7\pi}{4}\right) = \operatorname{cis}(4\pi) = 1")],
           [b("For «z^4 = -1», by Vieta's formula on «z^4 + 1 = 0», the product of the 4 roots is «(-1)^4(1) = 1».",
-             "«z^4 + 1 = 0» சமன்பாட்டின் 4 மூலங்களின் பெருக்கற்பலன் «1» ஆகும்.")],
+             "வியட்டாவின் சூத்திரப்படி «z^4 = -1» அதாவது «z^4 + 1 = 0» என்ற சமன்பாட்டின் 4 மூலங்களின் பெருக்கற்பலன் «(-1)^4(1) = 1».")],
           b("Option (3): «1»", "விடை (3): «1»", r"1"),
           options=[b("«-2»", "«-2»"), b("«-1»", "«-1»"), b("«1»", "«1»"), b("«2»", "«2»")], correct=[3]),
 
@@ -524,7 +524,7 @@ def records():
           [b("Convert numerator and denominator to polar form.", "தொகுதி மற்றும் பகுதியைத் துருவ வடிவிற்கு மாற்றுக.",
              r"\left(\frac{2\operatorname{cis}\frac{\pi}{3}}{2\operatorname{cis}\left(-\frac{\pi}{3}\right)}\right)^{10} = \left(\operatorname{cis}\frac{2\pi}{3}\right)^{10} = \operatorname{cis}\frac{20\pi}{3} = \operatorname{cis}\left(6\pi + \frac{2\pi}{3}\right) = \operatorname{cis}\frac{2\pi}{3}")],
           [b("Verification: «\\frac{1+i\\sqrt{3}}{1-i\\sqrt{3}} = \\omega», so «\\omega^{10} = \\omega = \\operatorname{cis}\\frac{2\\pi}{3}».",
-             "சரிபார்ப்பு: «\\omega^{10} = \\omega = \\operatorname{cis}\\frac{2\\pi}{3}».")],
+             "«\\frac{1+i\\sqrt{3}}{1-i\\sqrt{3}} = \\omega» எனவே «\\omega^{10} = \\omega = \\operatorname{cis}\\frac{2\\pi}{3}».")],
           b("Option (1): «\\operatorname{cis}\\frac{2\\pi}{3}»", "விடை (1): «\\operatorname{cis}\\frac{2\\pi}{3}»", r"\operatorname{cis}\frac{2\pi}{3}"),
           options=[b("«\\operatorname{cis}\\frac{2\\pi}{3}»", "«\\operatorname{cis}\\frac{2\\pi}{3}»"), b("«\\operatorname{cis}\\frac{4\\pi}{3}»", "«\\operatorname{cis}\\frac{4\\pi}{3}»"), b("«-\\operatorname{cis}\\frac{2\\pi}{3}»", "«-\\operatorname{cis}\\frac{2\\pi}{3}»"), b("«-\\operatorname{cis}\\frac{4\\pi}{3}»", "«-\\operatorname{cis}\\frac{4\\pi}{3}»")], correct=[1]),
 
@@ -539,7 +539,7 @@ def records():
            b("The only distinct root is «z = 0» (with multiplicity 3), so there is «1» distinct root.",
              "«z = 0» (மடங்கு 3) மட்டுமே தீர்வு என்பதால் வெவ்வேறான மூலங்களின் எண்ணிக்கை «1».")],
           [b("Common mistake: confusing degree 3 (3 roots with multiplicity) with 3 distinct roots.",
-             "பொதுவான தவறு: படி 3 என்பதால் 3 வெவ்வேறு மூலங்கள் எனத் தவறாகக் கருதுவது.")],
+             "பொதுவான தவறு: படி 3 என்பதால் 3 வெவ்வேறு மூலங்கள் எனக் கருதுவது. ஒரே மூலம் பலமுறை வந்தால் ஒவ்வொரு முறையும் எண்ணினால்தான் மொத்தம் 3 மூலங்கள் கிடைக்கும்.")],
           b("Option (1): «1»", "விடை (1): «1»", r"1"),
           options=[b("«1»", "«1»"), b("«2»", "«2»"), b("«3»", "«3»"), b("«4»", "«4»")], correct=[1]),
     ]

@@ -33,7 +33,7 @@ const tamil = /[\u0b80-\u0bff]/;
 // A review applies only to the exact bilingual question and overlay inspected.
 const reviews = require('../../docs/curriculum/guru/reviews.json');
 const excluded = new Set(require('../../docs/curriculum/guru/excluded.json'));
-assert.equal(excluded.size,73);
+assert.equal(excluded.size,67);
 const inventory = [], totals = new Map(), ids = new Set(), seen = new Set();
 let formulas = 0;
 function validate(step) {
@@ -59,6 +59,7 @@ for(const grade of [9,10,12]){
     const upper = grade===12;
     const item = upper ? runtime.SocratesGrade12[id] : runtime['TriggleG'+grade+'SocratesChapter'+chapter]?.[id];
     const steps = upper ? item?.steps||q.quick : q.steps;
+    const detailedSteps = steps.map((step,i)=>({...step,...q.detailedSteps?.[i+1]}));
     const derivations = upper ? q.derivations : item?.derivations;
     const additions = Object.entries(derivations||{});
     for(const [index, step] of additions){
@@ -81,7 +82,7 @@ for(const grade of [9,10,12]){
       guidance: overlayCopy,
       prompt: upper ? q.prompt : [q.q],
       choices: list(q.options || q.choices).flat(),
-      work: q.walkthroughs?.flat() || [...steps,...list(q.deep),...additions.flatMap(([,v])=>list(v))],
+      work: q.walkthroughs?.flat() || [...detailedSteps,...list(q.deep),...additions.flatMap(([,v])=>list(v))],
       final: upper || typeof q.answer==='object' ? [q.answer] : [{en:q.answer,ta:q.answerTa}],
     };
     for(const lang of ['en','ta']){

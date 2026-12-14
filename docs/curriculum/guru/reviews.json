@@ -738,5 +738,745 @@
     "status": "compliant",
     "reason": "All three column factors are nonzero by hypothesis. Expanding and rewriting the two numerators yields the sum 2.",
     "sha256": "607a2f3df6dfa9ed3386641450d9b4789db8ea5f3b53382bd0236927179c4680"
+  },
+  "g12-ch2-ex2.1-q1": {
+    "status": "repaired",
+    "reason": "Split each exponent into full cycles and a remainder. Each complete cycle contributes a factor of one.",
+    "sha256": "e6904e97c34d902170f8bca10a782be43260e66181e59d5ccab79695a3142b5b"
+  },
+  "g12-ch2-ex2.1-q2": {
+    "status": "repaired",
+    "reason": "A negative power means a reciprocal. Since the positive exponent leaves remainder one, multiply the reciprocal by i above and below.",
+    "sha256": "031fe7317fe894e03f986e977d0a07812bd4fb15519d842b9d23257295055d50"
+  },
+  "g12-ch2-ex2.1-q3": {
+    "status": "repaired",
+    "reason": "Start the second group four powers later and the third eight powers later. Each is a copy of the first group.",
+    "sha256": "1d4127828ba887d5363c57a26d0313c2963bee74a07d40a7aa80df08b746c31c"
+  },
+  "g12-ch2-ex2.1-q4": {
+    "status": "repaired",
+    "reason": "A reciprocal must multiply the original number to give one. The two minus signs below come from different places.",
+    "sha256": "d544eb66a1e32240038b545bd8b505e56c12b8ce0cac94e65ef6ed05804187b8"
+  },
+  "g12-ch2-ex2.1-q5": {
+    "status": "repaired",
+    "reason": "Multiplication adds the exponents. Pair the first and last exponents, then the second and next to last. There are a thousand equal pairs.",
+    "sha256": "dc46a5f1837d0fe7e2bbfec2e23657f5951042a06705440ca03993894f2af1fb"
+  },
+  "g12-ch2-ex2.1-q6": {
+    "status": "repaired",
+    "reason": "Two complete groups account for eight terms. The next two exponents have different remainders.",
+    "sha256": "3171bbdd1bd5b36417385adbd4c8f529b65c701ce69817804065ac3538a5c5c6"
+  },
+  "g12-ch2-ex2.2-q1-i": {
+    "status": "repaired",
+    "reason": "Group the terms containing i. Their coefficients add just like signed real numbers.",
+    "sha256": "0219805a7ca8d4c5ec137eb090373ccb78bc8cb36aaf8bd2ffeb755769f8c3d4"
+  },
+  "g12-ch2-ex2.2-q1-ii": {
+    "status": "repaired",
+    "reason": "Subtracting the entire product reverses both signs inside its brackets.",
+    "sha256": "f24269bd8a168674862ab3a25eb5dd52826d2e5c86400aec3c43f0fd8a643c1e"
+  },
+  "g12-ch2-ex2.2-q1-iii": {
+    "status": "repaired",
+    "reason": "Each multiplier acts on both parts, including their signs.",
+    "sha256": "e37cfcc3468452bdac9ee29482a7e9556871462216869900b5b9d42a9cef20cb"
+  },
+  "g12-ch2-ex2.2-q1-iv": {
+    "status": "repaired",
+    "reason": "Multiply each term in the first bracket by both terms in the second. The last product is real because it contains the square of i.",
+    "sha256": "2c54348ee38b58f6610f79002325cf57ada74d2031cc1d95353981099865e77e"
+  },
+  "g12-ch2-ex2.2-q1-v": {
+    "status": "repaired",
+    "reason": "Multiplying the sum by itself produces two identical cross terms. This explains the coefficient two.",
+    "sha256": "7d3798bf0d0e7f8762aa4fb8e6174fa8594b31d800f30807048b18ddac3bfdbf"
+  },
+  "g12-ch2-ex2.2-q1-vi": {
+    "status": "repaired",
+    "reason": "Keep both cross terms. Squaring each part separately would lose the imaginary term.",
+    "sha256": "08107bfcd4b218efa4d2d34751074d54cc35fe4395b872efee1da406ab0c18a1"
+  },
+  "g12-ch2-ex2.2-q2-i": {
+    "status": "repaired",
+    "reason": "Use equal units on both axes. Read the real part horizontally and the coefficient of i vertically. Follow how multiplication moves each coordinate.",
+    "sha256": "c7804039112f7757582f24240631e2fd1e51ae805d24bfed84ec376734ce0acb"
+  },
+  "g12-ch2-ex2.2-q2-ii": {
+    "status": "repaired",
+    "reason": "Use equal units on both axes. Read the real part horizontally and the coefficient of i vertically. Follow how multiplication moves each coordinate.",
+    "sha256": "27426571182538ca552f3465192b0fe6344cdba171515b81b2a84a345d620992"
+  },
+  "g12-ch2-ex2.2-q3": {
+    "status": "repaired",
+    "reason": "Add the equations to cancel y. The second equation then gives y as the opposite of x.",
+    "sha256": "d158861e8678dfae952d09c5b91d5f4cf1efe7b3b595f773d6d12a7316723777"
+  },
+  "g12-ch2-ex2.3-q1-i": {
+    "status": "repaired",
+    "reason": "Evaluate each grouping independently. The real number five changes only the real coordinate.",
+    "sha256": "8511fec577dee5c6379e6f8e4b82c296cd81017aad1e74c8076ccaec6779cd11"
+  },
+  "g12-ch2-ex2.3-q1-ii": {
+    "status": "repaired",
+    "reason": "The product of the two negative coefficients is positive. The square of i then changes the sign.",
+    "sha256": "268c809a3699b1a2212cae3c22ceacae4e3f5ec8c56e56c4b448ea406277d429"
+  },
+  "g12-ch2-ex2.3-q2-i": {
+    "status": "repaired",
+    "reason": "Distribute three over the two terms before combining the imaginary coefficients.",
+    "sha256": "1e6470125646603ffdbe398e86a5d59bdc33883615b139ee609e6338b369e668"
+  },
+  "g12-ch2-ex2.3-q2-ii": {
+    "status": "repaired",
+    "reason": "In the second product, multiplication by i turns the imaginary term into a real one.",
+    "sha256": "11b0fc57cf1ff822f933cc8e6b73c91431b009e205a012ad5d64b1615985367c"
+  },
+  "g12-ch2-ex2.3-q3": {
+    "status": "repaired",
+    "reason": "Multiply back to check that the proposed reciprocal gives one.",
+    "sha256": "7f639e0e1f61319477aae13be1d293cc129e405e4058a8e2e1dda6e7f2ba425c"
+  },
+  "g12-ch2-ex2.4-q1-i": {
+    "status": "repaired",
+    "reason": "Conjugation keeps the real coordinate and reflects the other coordinate across the real axis.",
+    "sha256": "30a815c2ac24bb8f590ce15e52ea2b9546b61357a884bcccf4a105490d48c143"
+  },
+  "g12-ch2-ex2.4-q1-ii": {
+    "status": "repaired",
+    "reason": "Reduce each coefficient separately by dividing by ten. Both share the factor five fourths.",
+    "sha256": "f83485484ab9931b01f3d30f26af79b76b0854bf8aa7245f4cf398794590a2e2"
+  },
+  "g12-ch2-ex2.4-q1-iii": {
+    "status": "repaired",
+    "reason": "Write the imaginary term in fifths before adding the imaginary coefficients.",
+    "sha256": "85978b5d93f40a682866572bb7f068d025833600fddbaec8a7a8e752f8e05b1c"
+  },
+  "g12-ch2-ex2.4-q2-i": {
+    "status": "repaired",
+    "reason": "Multiply by a fraction equal to one. The two cross terms cancel in the denominator.",
+    "sha256": "eb85dbb9223c7a4f7168c717b223ad2963cbdee9197113c9c91112581c4e7b96"
+  },
+  "g12-ch2-ex2.4-q2-ii": {
+    "status": "repaired",
+    "reason": "The conjugate has a minus sign before its imaginary term. Multiplying by i introduces a second minus sign through its square.",
+    "sha256": "c1a95b2b1b00c340399efcc7c1c97b53d69509dcaa9ab9c941090299915d6ffa"
+  },
+  "g12-ch2-ex2.4-q2-iii": {
+    "status": "repaired",
+    "reason": "Distribute both multipliers. The final imaginary term has coefficient negative four, even though it contains no y.",
+    "sha256": "72adfa16aedc9dd950a34da0ae264da7c474a4dfb0d7b7df91f46f9a249f7397"
+  },
+  "g12-ch2-ex2.4-q3": {
+    "status": "repaired",
+    "reason": "Inverting a quotient exchanges its numerator and denominator. Multiply each by the conjugate of the new denominator.",
+    "sha256": "86a60ccfaee29fa30bfbd0f6823b391ced17ca864acdfc6c206e64e2d37ff7c9"
+  },
+  "g12-ch2-ex2.4-q4": {
+    "status": "repaired",
+    "reason": "Multiply the reciprocal equation by both denominators. The imaginary parts then cancel in the new denominator when its conjugate is used.",
+    "sha256": "9d4f5237f756405e2449488e285ac1e44b4548d92c9aa2c284cce13ac1d404db"
+  },
+  "g12-ch2-ex2.4-q5-i": {
+    "status": "repaired",
+    "reason": "Subtract x from both sides, add iy and divide by the nonzero number «2i». This proves the reverse implication.",
+    "sha256": "522678ca3fc028f7b7fe485e870e2fdc31a6abb18d363f26d970d27a6fcc3727"
+  },
+  "g12-ch2-ex2.4-q5-ii": {
+    "status": "repaired",
+    "reason": "Subtraction changes both signs in the second bracket. The real parts cancel and the imaginary terms add.",
+    "sha256": "3a3a973c8b0248178cfe87b70bd97acf5b201b95a839799ac203c6a7a2539e10"
+  },
+  "g12-ch2-ex2.4-q6-i": {
+    "status": "repaired",
+    "reason": "Read the component that must vanish from the polar form. Its positive scale cannot cause the zero. Solve the angle equation by multiplying by six over π.",
+    "sha256": "acf13f16e747b4c3a8f839dee92d418d36ee6ddc15ba2ffe79c9b64504fcfc32"
+  },
+  "g12-ch2-ex2.4-q6-ii": {
+    "status": "repaired",
+    "reason": "Read the component that must vanish from the polar form. Its positive scale cannot cause the zero. Solve the angle equation by multiplying by six over π.",
+    "sha256": "30d95dfc5730cceda230fd7dc23027641d8f6d9247188a849d768cd7dc4661ac"
+  },
+  "g12-ch2-ex2.4-q7-i": {
+    "status": "repaired",
+    "reason": "To see which component vanishes, write the power as a real part plus an imaginary term. Its conjugate has the opposite imaginary coefficient.",
+    "sha256": "b387feaae73ca99a6dc7d4095cb5888aac9899eebd7f2d035dd8ebfbd24da5e5"
+  },
+  "g12-ch2-ex2.4-q7-ii": {
+    "status": "repaired",
+    "reason": "Here the imaginary terms have opposite signs, so their product adds thirty to the real part.",
+    "sha256": "1c948b8706b58da0b382cb2a11c39253c53afeb380e71bb4541bd4b28fa4d267"
+  },
+  "g12-ch2-ex2.5-q1-i": {
+    "status": "repaired",
+    "reason": "The numerator is on the imaginary axis. Its horizontal coordinate is zero. The denominator has positive length, so division is allowed.",
+    "sha256": "f03ac3c38552a1e83b849feaaf133a80e77c7bb4cd98692208134b3a97cc0b29"
+  },
+  "g12-ch2-ex2.5-q1-ii": {
+    "status": "repaired",
+    "reason": "Add the numbers before measuring length. Use the two conjugate denominators to obtain the same real denominator.",
+    "sha256": "f148f337849de6463c480605a41d565a76bdb17788edc19031ab9b0ab3ab70b0"
+  },
+  "g12-ch2-ex2.5-q1-iii": {
+    "status": "repaired",
+    "reason": "The modulus of a product is the product of its moduli. Group ten identical factors into five pairs.",
+    "sha256": "e8febd484710db7a369b88dfaecbafc4460a99851e75338d5a8b335c62b7f610"
+  },
+  "g12-ch2-ex2.5-q1-iv": {
+    "status": "repaired",
+    "reason": "Squaring removes each negative sign. The last two lengths agree because the same two squares occur in reverse order.",
+    "sha256": "8aca37af77d63c4fa5fa8f218d19db6de165cbd0b2d8123dfdcd05f9cf566d0f"
+  },
+  "g12-ch2-ex2.5-q2": {
+    "status": "repaired",
+    "reason": "Both unit numbers are nonzero. Multiply the top and bottom by their product. The given restriction ensures that the new denominator is nonzero.",
+    "sha256": "14b6745dd05a9a10db3d243a0bbad873d1d16ae9d8b330eb9ca922250d5ed7fe"
+  },
+  "g12-ch2-ex2.5-q3": {
+    "status": "repaired",
+    "reason": "Measure from the given point by subtracting its two coordinates. Compare squared distances because squaring preserves order for nonnegative lengths.",
+    "sha256": "aa59eb13ed3b764ac9aa44cfbdcb3c9255213a97d5f06a86400c40cab8ddb7ce"
+  },
+  "g12-ch2-ex2.5-q4": {
+    "status": "repaired",
+    "reason": "To obtain the lower bound, recover the longer vector by subtracting the shorter one from the sum. Apply the triangle inequality to that difference.",
+    "sha256": "0d7f35974d659856d9b6a187315be2c4caf6eefcf5c254354cd0443e160526c6"
+  },
+  "g12-ch2-ex2.5-q5": {
+    "status": "repaired",
+    "reason": "To obtain the lower bound, recover the longer vector by subtracting the shorter one from the sum. Apply the triangle inequality to that difference.",
+    "sha256": "aa0fa646312ff3d597b6e7a1291578feca30035d9ee585641832d10f6d2e969b"
+  },
+  "g12-ch2-ex2.5-q6": {
+    "status": "repaired",
+    "reason": "To obtain the lower bound, recover the longer vector by subtracting the shorter one from the sum. Apply the triangle inequality to that difference.",
+    "sha256": "a46c91384ad903a5a50fa79068ea6a88d450610c5a8f968854b3d43deb1c5099"
+  },
+  "g12-ch2-ex2.5-q7": {
+    "status": "repaired",
+    "reason": "Pair each conjugate with its matching factor in Q. The squared modulus replaces that pair, leaving the other two factors. Factor Q from the three products. Conjugating a sum changes only the sign of its imaginary part, leaving its length unchanged.",
+    "sha256": "1c5de144cbcd93f2e67a89c30a84b24f2435c689445dffbdc5efcc85ed8ff38f"
+  },
+  "g12-ch2-ex2.5-q8": {
+    "status": "repaired",
+    "reason": "Take the two perpendicular lengths as base and height. Doubling the area gives their product. A length cannot be negative.",
+    "sha256": "9f212523ed887a6564c1afcd8ffb23527331eaedd6181ce880e3044818ba13fb"
+  },
+  "g12-ch2-ex2.5-q9": {
+    "status": "repaired",
+    "reason": "Complete a square and subtract the extra term. Factoring the difference of squares gives two quadratics. Complete the square in each to read both signs.",
+    "sha256": "2d72e8476c8c322d5a16991e576ae69f854d80f16bb0c5297045ce3ece55c61f"
+  },
+  "g12-ch2-ex2.5-q10-i": {
+    "status": "repaired",
+    "reason": "Choose positive x first. The product fixes the sign of y. Reversing both signs keeps the same square.",
+    "sha256": "25ee56b386cac2bb282b6fe009cbbed06328023a99ec5778f66d6d4cbb72e16a"
+  },
+  "g12-ch2-ex2.5-q10-ii": {
+    "status": "repaired",
+    "reason": "Expand both cross terms. Match the real terms and then the coefficients of i with the given number. The modulus of the square equals the squared modulus of the root. Add and subtract the real-part equation to eliminate one unknown at a time. Choose positive x first. The product fixes the sign of y. Reversing both signs keeps the same square.",
+    "sha256": "7574763b58979e17d588e49bc66d174dff3d21917b0e2fea785a8ad1acc3a7dc"
+  },
+  "g12-ch2-ex2.5-q10-iii": {
+    "status": "repaired",
+    "reason": "Choose positive x first. The product fixes the sign of y. Reversing both signs keeps the same square.",
+    "sha256": "251889cef994912542b678c0c063526a6a2cd675b6f7090c6fe5c020df628a23"
+  },
+  "g12-ch2-ex2.6-q1": {
+    "status": "repaired",
+    "reason": "The squared x terms cancel. Expand both squares and subtract the common terms.",
+    "sha256": "de5d3a3580d9911898e5f4750f8c38682fe9b813930900fd1f9e1249eeaab092"
+  },
+  "g12-ch2-ex2.6-q2": {
+    "status": "repaired",
+    "reason": "Compare with the circle equation. Reverse the steps for every point except the one with zero denominator. At the origin the original quotient is real.",
+    "sha256": "1aceede898849cb95fdc10f25dc31a6098abbe9c53e4a0d17028f48b8796d089"
+  },
+  "g12-ch2-ex2.6-q3-i": {
+    "status": "repaired",
+    "reason": "The real part comes from the term containing two imaginary units.",
+    "sha256": "769d75387c9b9492fab05b104c853bd1aa73feffd09bb7f4fe7f71bf2d4de423"
+  },
+  "g12-ch2-ex2.6-q3-ii": {
+    "status": "repaired",
+    "reason": "The final one is real. Combine only terms containing a single i to find the imaginary coefficient.",
+    "sha256": "1518863ffe4c430266524ec400e8b095c88f0916018d72c1a51793877e1df5b6"
+  },
+  "g12-ch2-ex2.6-q3-iii": {
+    "status": "repaired",
+    "reason": "Adding i changes the vertical coordinate. Subtracting one changes the horizontal coordinate. Both distances are nonnegative, so squaring is reversible. Expand the squares and cancel the common squared coordinates.",
+    "sha256": "075d22044e100a9e5ac2a7d4cf5431bef008b1ce9894928ea149e71d53ac8e7a"
+  },
+  "g12-ch2-ex2.6-q3-iv": {
+    "status": "repaired",
+    "reason": "Opposite cross terms cancel. Every point on this circle is nonzero, so dividing back by z is valid.",
+    "sha256": "b6c7fb2e713386331328581898c3d7f1cb741f2f9eb15eb84965ea2cdc41b0da"
+  },
+  "g12-ch2-ex2.6-q4-i": {
+    "status": "repaired",
+    "reason": "Write the expression as a positive scale times the displacement from the centre. Subtract both coordinates of the centre, including their signs.",
+    "sha256": "a21b1d89de1ed44030fe8135ac9152792a760f1cdea99b1b53820dc5b2f5d538"
+  },
+  "g12-ch2-ex2.6-q4-ii": {
+    "status": "repaired",
+    "reason": "Write the expression as a positive scale times the displacement from the centre. Subtract both coordinates of the centre, including their signs.",
+    "sha256": "83d0669e857fe2d90245a4f91af7c9236527d1bb29f3e272cf687040c3eb5424"
+  },
+  "g12-ch2-ex2.6-q4-iii": {
+    "status": "repaired",
+    "reason": "Write the expression as a positive scale times the displacement from the centre. Subtract both coordinates of the centre, including their signs.",
+    "sha256": "63b345bd5fc7175f56310b799d55eaf94f63aa632bf3ca07bd94494cb1820d24"
+  },
+  "g12-ch2-ex2.6-q5-i": {
+    "status": "repaired",
+    "reason": "The constant comes from the square of four minus the square of sixteen.",
+    "sha256": "ed27de6d7fe2f39ec1de193cc23d7e7cbaa897166fcf2b315204e513e4c1157f"
+  },
+  "g12-ch2-ex2.6-q5-ii": {
+    "status": "repaired",
+    "reason": "The vertical terms cancel. For the remaining difference of squares, compute the difference and sum of the two bases separately.",
+    "sha256": "811c45c825d3380f5ac5f889624c8405741d009689438edb697869da76efe6c9"
+  },
+  "g12-ch2-ex2.7-q1-i": {
+    "status": "repaired",
+    "reason": "Divide each coordinate by the radius. The two signs determine the quadrant, which the tangent alone cannot determine.",
+    "sha256": "50c57d1562cc1a272076f7ff9dda1e3b05a786709e3ea662b2f81fdcbfb9aa25"
+  },
+  "g12-ch2-ex2.7-q1-ii": {
+    "status": "repaired",
+    "reason": "Divide each coordinate by the radius. The two signs determine the quadrant, which the tangent alone cannot determine.",
+    "sha256": "913d8c9f00645f02fb1bea839d6bdf2587dd59b65b95de94961dc69f8eed0863"
+  },
+  "g12-ch2-ex2.7-q1-iii": {
+    "status": "repaired",
+    "reason": "Divide each coordinate by the radius. The two signs determine the quadrant, which the tangent alone cannot determine.",
+    "sha256": "a3938e299437238898cbff45c87481bdcd4933399866bfd38ed62b70a8986859"
+  },
+  "g12-ch2-ex2.7-q1-iv": {
+    "status": "repaired",
+    "reason": "Division subtracts angles because dividing by a unit complex number reverses its rotation. Use twelfths to subtract.",
+    "sha256": "ecea1c04b80f792f8e77fa1f3e0c1fa9f271d01e0522535bee41399e013b168d"
+  },
+  "g12-ch2-ex2.7-q2-i": {
+    "status": "repaired",
+    "reason": "Multiply the two polar factors. The real and imaginary coefficients are exactly the cosine and sine addition formulas.",
+    "sha256": "b589aabb95ca9a389f18c8a525b6e002e2568d0df05f87a626b16ca420ebb7fa"
+  },
+  "g12-ch2-ex2.7-q2-ii": {
+    "status": "repaired",
+    "reason": "A negative angle keeps the cosine and negates the sine. Divide the lengths and subtract the denominator angle.",
+    "sha256": "56b2bcecb9f788b1c5502ac3fb273a757caea4e74a51e9ed5d438007bf70dc11"
+  },
+  "g12-ch2-ex2.7-q3-i": {
+    "status": "repaired",
+    "reason": "Conjugate a product factor by factor. Pair each number with its own conjugate. No division is needed, so a zero factor is allowed.",
+    "sha256": "adc9c4b39302e5f3d694584c84ca34192e32f288365d35106c1614c5e967be00"
+  },
+  "g12-ch2-ex2.7-q4": {
+    "status": "repaired",
+    "reason": "Multiply by the nonzero denominator. Add the term containing z on the right to both sides and subtract one. Multiply both parts of the fraction by the same nonzero exponential. The sum cannot vanish because the original denominator here was nonzero.",
+    "sha256": "b00175c8393dbebcda4397c4987093451f4cd989388c7a870d62fbbf3de3fbee"
+  },
+  "g12-ch2-ex2.7-q5-i": {
+    "status": "repaired",
+    "reason": "Euler’s formula places the given cosine sum in the real part and the sine sum in the imaginary coefficient. Both vanish. Read the same component from each exponential on both sides. The factor three is real, so it stays outside.",
+    "sha256": "b9d244cefd8e98f07a9bf978708f355a8f2994090345a801393917f2b9376c9b"
+  },
+  "g12-ch2-ex2.7-q5-ii": {
+    "status": "repaired",
+    "reason": "Euler’s formula places the given cosine sum in the real part and the sine sum in the imaginary coefficient. Both vanish. Read the same component from each exponential on both sides. The factor three is real, so it stays outside.",
+    "sha256": "ce91f5388f5c328eb85afdd7aa637911b542fa64767d67aff368526f2a139707"
+  },
+  "g12-ch2-ex2.7-q6": {
+    "status": "repaired",
+    "reason": "Multiply by the conjugate over itself. The product of the two imaginary terms is real. The two cross terms supply the imaginary coefficient. The direction is in the first quadrant. Equality alone would also admit the opposite ray. Collect terms on the left.",
+    "sha256": "053e77d0823e7f04e7775bcd86d779e0cd8765407b74e4e8027ac8996823b4b0"
+  },
+  "g12-ch2-ex2.8-q1": {
+    "status": "repaired",
+    "reason": "Factor the difference of cubes. The first factor is nonzero, so the second must vanish. This gives the sum used after cancellation.",
+    "sha256": "9cd2c7179bcef3e679c5107ac4af284550b58492baa253aa0f59cc4ade0a7152"
+  },
+  "g12-ch2-ex2.8-q2": {
+    "status": "repaired",
+    "reason": "Identify the cosine and sine separately. The imaginary coefficient changes sign under conjugation. The imaginary terms cancel. The remaining angle lies in quadrant II, where cosine is negative.",
+    "sha256": "93ffe25f795824e83743fb88ba15a4d173627a9b260acb071e4a5fd967e88393"
+  },
+  "g12-ch2-ex2.8-q3": {
+    "status": "repaired",
+    "reason": "Unit modulus makes the conjugate the reciprocal. The angle differs from a half turn, so the shared factor is nonzero.",
+    "sha256": "a8dc701407cf7bf44c597b9a35f5a871ecccf2773667e456533fdfce58d8f035"
+  },
+  "g12-ch2-ex2.8-q5": {
+    "status": "repaired",
+    "reason": "Substitute the three consecutive indices. Cubing triples each angle to an odd multiple of pi and gives radius twenty-seven.",
+    "sha256": "7e0ca25019911372f6513beb304b59fc162f0f0e01a29bdfefc5fe8c26fa36a6"
+  },
+  "g12-ch2-ex2.8-q6": {
+    "status": "repaired",
+    "reason": "For each unit root undo the substitution. Check by subtracting one and cubing. The three resulting cubes are equal.",
+    "sha256": "862bc9947505c1e426dd8b0f88a9d32ca6b22b56a9077d0c5870824858753650"
+  },
+  "g12-ch2-ex2.8-q7": {
+    "status": "repaired",
+    "reason": "Include the missing constant temporarily. Multiplying the sum by the ratio shifts every power up by one, so subtraction cancels all the middle terms.",
+    "sha256": "fc9baa9cf9b6af7ca0e026408f900a8cfc179893a2bc2550380e2be579cabc08"
+  },
+  "g12-ch2-ex2.8-q8-i": {
+    "status": "repaired",
+    "reason": "Changing a plus to a minus subtracts the same term twice. Start with the zero sum in each bracket.",
+    "sha256": "92c19ffec397494c562b9d79ba9622f705dd6ead128389d4de5644583c34ad0f"
+  },
+  "g12-ch2-ex2.8-q8-ii": {
+    "status": "repaired",
+    "reason": "Exponents of the cube root repeat modulo three. Each doubling exchanges the two remainders, so twelve factors give six pairs.",
+    "sha256": "04c5b9f9694128588a09b54fe5802f7794393d89f755cd924839702e9fbe2f08"
+  },
+  "g12-ch2-ex2.8-q9-i": {
+    "status": "repaired",
+    "reason": "A counterclockwise rotation multiplies by a unit complex number. The exponents add. Express both angles in multiples of «\\pi/12».",
+    "sha256": "2ba2d3e7940b00eab59a5bfd03ce9c332c183707b7aa87a9a731c10f9a55adcf"
+  },
+  "g12-ch2-ex2.8-q9-ii": {
+    "status": "repaired",
+    "reason": "A counterclockwise rotation multiplies by a unit complex number. The exponents add. Express both angles in multiples of «\\pi/12».",
+    "sha256": "e5795f7c7db5706a76978546509e3bfb95868b884c3f4006e4574fc70ae7376f"
+  },
+  "g12-ch2-ex2.8-q9-iii": {
+    "status": "repaired",
+    "reason": "A counterclockwise rotation multiplies by a unit complex number. The exponents add. Express both angles in multiples of «\\pi/12».",
+    "sha256": "cdc62e68459ebc50910512c3149cfb20541d63b1886768394a3e0e096a51de58"
+  },
+  "g12-ch2-ex2.9-q1": {
+    "status": "repaired",
+    "reason": "Write each power as the first power times the extra factors. The third and fourth terms cancel the first and second respectively.",
+    "sha256": "7e04a47ff7505edc3465d459209bfea4abd526ef283e447fa6cdaab732542e84"
+  },
+  "g12-ch2-ex2.9-q2": {
+    "status": "repaired",
+    "reason": "In the second sum, reduce each index by one. Each group of four consecutive powers sums to zero. The first twelve terms of each sum form three such groups.",
+    "sha256": "7ec57544c3d0f60ca20d4358d68f75126e3135a92920eb12f6d91e2307808585"
+  },
+  "g12-ch2-ex2.9-q4": {
+    "status": "repaired",
+    "reason": "Conjugate both sides. Two conjugations restore the original number. Only the imaginary term of the denominator changes sign.",
+    "sha256": "d493fbc7dc17c8c72cb751c55207ca15a572e924cea5da88b6eee1abe8154453"
+  },
+  "g12-ch2-ex2.9-q5": {
+    "status": "repaired",
+    "reason": "First square the two coordinates of each factor. A positive denominator modulus allows division.",
+    "sha256": "28f27d363ad0f7747217f3d16044ceb7b37e45b12d9a9659290dc031ee426e52"
+  },
+  "g12-ch2-ex2.9-q6": {
+    "status": "repaired",
+    "reason": "Take lengths on both sides. Conjugation preserves length and i has length one. The nonzero premise lets us cancel one factor.",
+    "sha256": "5dfd4842787699ab9a47821cf348eb9ced2a37e84e4d337c05e47bd2c7e788b0"
+  },
+  "g12-ch2-ex2.9-q7": {
+    "status": "repaired",
+    "reason": "The constructed point is allowed because its distance from the centre is exactly the permitted radius. The upper bound is therefore a maximum.",
+    "sha256": "831fb56533c8ce77e7eb71f804c47064e1fefcc20cb27bd87336fa4fd3640611"
+  },
+  "g12-ch2-ex2.9-q8": {
+    "status": "repaired",
+    "reason": "Test both endpoints in the original equation. Read the lower endpoint for the English question and the upper endpoint for the Tamil question.",
+    "sha256": "ccc4cdaa8fe109447a95434182e3d8508ec2fad4e49e91b7744afae93a18bff3"
+  },
+  "g12-ch2-ex2.9-q9": {
+    "status": "repaired",
+    "reason": "A unit number is nonzero. Express the denominator as one fraction. The common factor can be cancelled only when it is nonzero.",
+    "sha256": "3b1e2b0db6b3007e2991b05d87e74a0d4d5fc4754d7ca5c676e59b72eda7f63c"
+  },
+  "g12-ch2-ex2.9-q10": {
+    "status": "repaired",
+    "reason": "Check in the original equation. This also rules out an extra solution introduced by squaring.",
+    "sha256": "ceac79a9af9382e7a732806c1eeb27aa08a4e559e3beed14e798c94d3601500c"
+  },
+  "g12-ch2-ex2.9-q11": {
+    "status": "repaired",
+    "reason": "Multiply the product P by each conjugate. The matching pair supplies exactly the squared modulus needed as a coefficient. Taking moduli turns the product into ordinary multiplication. Conjugation preserves the modulus, so divide by six.",
+    "sha256": "c3e8e3a2dab7b60a482a492135d88a243415aa3ad5d796d51e94f16214817f81"
+  },
+  "g12-ch2-ex2.9-q12": {
+    "status": "repaired",
+    "reason": "Factor out y. It cannot be zero because the number is nonreal. After division take the positive square root.",
+    "sha256": "7bd1a09d1944ac33c6d8ea6bf81cd10cdf9c7f933093f0e4728f6894bd35f349"
+  },
+  "g12-ch2-ex2.9-q13": {
+    "status": "repaired",
+    "reason": "The conjugate sum vanishes because it is the conjugate of zero. Hence the cross terms vanish too.",
+    "sha256": "6f92ad7e97df229dccbd428baa75c9cb9cb5a46f7a075972c27bd45e757743b9"
+  },
+  "g12-ch2-ex2.9-q14": {
+    "status": "repaired",
+    "reason": "The conjugate factor makes the denominator positive. The difference of a number and its conjugate has zero real part. A fraction with positive denominator is zero only when its numerator vanishes. Take the nonnegative square root.",
+    "sha256": "3baf5c79f6fe70bdbfe7135c5c724e9f4543645fb59e6b907292c6992a74afe9"
+  },
+  "g12-ch2-ex2.9-q15": {
+    "status": "repaired",
+    "reason": "Both distances are nonnegative. Squaring retains equality. The opposite cross terms are the only terms that survive subtraction.",
+    "sha256": "56413aff5afbdec22b0f80b8da30ac3f522d03b0374d7e6fca4f9cb771cbe9cd"
+  },
+  "g12-ch2-ex2.9-q16": {
+    "status": "repaired",
+    "reason": "The two negative coordinates have the same magnitude. Their ratio is positive, but the point is below the negative real axis.",
+    "sha256": "d4986ad0642147a24617c0a4b9546325aa07658df4215cf07a353bf8d42232f8"
+  },
+  "g12-ch2-ex2.9-q17": {
+    "status": "repaired",
+    "reason": "Swap sine and cosine using complementary angles. A fifth power multiplies the angle by five. The principal interval allows angles above negative 180 degrees through positive 180 degrees.",
+    "sha256": "e4dbe565f876b484be804ab02fcda4799ddc7b66192cc6afd8e212aebaac81bd"
+  },
+  "g12-ch2-ex2.9-q18": {
+    "status": "repaired",
+    "reason": "The real part is one in each factor. Square the modulus to avoid square roots and use multiplicativity for the entire product.",
+    "sha256": "e9d57e35b98897bc1955ee2b7fb97943bde386ad7137b8f8726d88f255465332"
+  },
+  "g12-ch2-ex2.9-q19": {
+    "status": "repaired",
+    "reason": "The choices give real coefficients. Compare imaginary parts first. The imaginary part of a nonreal cube root is nonzero, so division is valid. Arbitrary complex coefficients would not be unique.",
+    "sha256": "777c3841ebc74c942d6cf59edbe0731d562c156029690328a2db178377e0fe78"
+  },
+  "g12-ch2-ex2.9-q20": {
+    "status": "repaired",
+    "reason": "Resolve each conjugate using its positive real part. Squaring doubles the numerator angle and multiplication by the positive imaginary factor «4i» adds a right angle.",
+    "sha256": "0b850dda2179ded8138e79a882618cdfe5eeab05c5b2605adc96df836cd52e73"
+  },
+  "g12-ch2-ex2.9-q21": {
+    "status": "repaired",
+    "reason": "Multiply the quadratic by the factor for one. Each original root has cube one, while comparing the linear coefficient gives their sum.",
+    "sha256": "69680f5950a656a12184049a0d6d8262f1dc8f5815502b5eb30c6c3f1ff29f4e"
+  },
+  "g12-ch2-ex2.9-q22": {
+    "status": "repaired",
+    "reason": "Check by pairing conjugates. Each pair contributes its squared modulus.",
+    "sha256": "b7f644318b0d7f0e2a421bdd6f1ee13980c850fc23594ae7abf1cec161281b69"
+  },
+  "g12-ch2-ex2.9-q23": {
+    "status": "repaired",
+    "reason": "Check the other choice explicitly. The two nonreal roots exchange places. Option 3 would follow if the conjugate were called omega.",
+    "sha256": "36abdca5a79f233373de9695f68392c58eff8a8252a82a6c00a1c0f87b6f5e47"
+  },
+  "g12-ch2-ex2.9-q24": {
+    "status": "repaired",
+    "reason": "The numerator and denominator have equal length and opposite angles. Division cancels the lengths and subtracts the angles.",
+    "sha256": "4eae454e2b788640a4bceca9b2c1d505a5a27351c19e565d79859554c9662dc6"
+  },
+  "g12-ch2-ex2.9-q25": {
+    "status": "repaired",
+    "reason": "The two constant terms cancel. A repeated zero counts as just one distinct root.",
+    "sha256": "d32396169075ed7d9f04ea7a981ac1cd227d47b2a3b21b5b4514aa29fd92a771"
+  },
+  "g12-ch2-example-2.1": {
+    "status": "repaired",
+    "reason": "The product adds exponents. Pair the first and last terms of that sum to obtain twenty pairs.",
+    "sha256": "7ef6aa2a710e8c68f5f1d0663b1510c2658f942a4425961c67d98ec48938a9d3"
+  },
+  "g12-ch2-example-2.2": {
+    "status": "repaired",
+    "reason": "Subtract the entire second equation. The negative coefficient of y changes sign.",
+    "sha256": "6c582a6594d7ce579e74b82a7d2e82337b8ac89ac3d3eee2b7f740e9f913c147"
+  },
+  "g12-ch2-example-2.3": {
+    "status": "repaired",
+    "reason": "Group the real products separately. The product of the imaginary terms subtracts forty-eight from fifteen.",
+    "sha256": "9d06c9beaae78e905d5bf802a7744ac61b9cf050da46b6270280a2ff26ffd307"
+  },
+  "g12-ch2-example-2.4": {
+    "status": "repaired",
+    "reason": "The conjugate of the denominator is also the numerator. Expand the square, keeping the two cross terms. An odd power keeps the minus sign in front of the power of i. Evaluate each cube before subtracting.",
+    "sha256": "242bf9b7724c11abbf481b98dba46c10749fc442ee3d5f460e7e3e74db42ae16"
+  },
+  "g12-ch2-example-2.5": {
+    "status": "repaired",
+    "reason": "The conjugate gives a positive denominator. Expand the numerator and divide both components by seventeen.",
+    "sha256": "b04ce8cafe14782f652e0cae188379ab7f4277aa5fe20b5c24f48cee61a0b829"
+  },
+  "g12-ch2-example-2.6": {
+    "status": "repaired",
+    "reason": "The two negative imaginary factors give a positive coefficient of the square of i. Replacing that square by negative one reduces the real part.",
+    "sha256": "e3b74f6a594838b3f3b4108215801f7d0636f49919befb51f04629606b0340ca"
+  },
+  "g12-ch2-example-2.7": {
+    "status": "repaired",
+    "reason": "Distribute first. Two minus signs make the last term positive when the square of i is replaced.",
+    "sha256": "236b999752a2c6ea66e992290412b7ad43cbac84ec9233e1445248a510d7df62"
+  },
+  "g12-ch2-example-2.8": {
+    "status": "repaired",
+    "reason": "Conjugating a power conjugates its base. Subtraction cancels the equal real parts.",
+    "sha256": "bf74397b8f51a88533094934c445520a4b66165774c3b9b974caa04f408022cf"
+  },
+  "g12-ch2-example-2.9": {
+    "status": "repaired",
+    "reason": "Combine coordinates before taking lengths. In the difference, the minus sign acts on both coordinates of the third number.",
+    "sha256": "0bfbe140ac5fa31fca2456c375f1711023cb8cac182d77d824a22f838fce3b27"
+  },
+  "g12-ch2-example-2.10": {
+    "status": "repaired",
+    "reason": "Check part (i) by rationalising. The imaginary terms have the same negative sign. Multiply back to check the quotient.",
+    "sha256": "15827d4e1d4de50ca5e889e977de3491463b1588d70653bff7f11fa0a923abc1"
+  },
+  "g12-ch2-example-2.11": {
+    "status": "repaired",
+    "reason": "Write a missing coordinate as zero. Distance from the origin is the hypotenuse of the coordinate triangle.",
+    "sha256": "9805b9ad75c4ab382c8f9dfeddb34bc24d0d2a2a2dcecf7f9a4770d1301b11e6"
+  },
+  "g12-ch2-example-2.12": {
+    "status": "repaired",
+    "reason": "Add the conjugates by adding their real parts and negating the entire sum of imaginary coefficients. Squaring the sign shows why the modulus stays fixed.",
+    "sha256": "66b3e1d6e5b7908771caaa67d4ebbc0efc6964d755f3b9331271dd1d75c7ae1a"
+  },
+  "g12-ch2-example-2.13": {
+    "status": "repaired",
+    "reason": "Subtract z from the sum to recover the fixed vector. Applying the triangle inequality again gives the lower bound.",
+    "sha256": "514c57115344d4e0fb6fc647a5904536b0ab5da09917766336f2345a99736847"
+  },
+  "g12-ch2-example-2.14": {
+    "status": "repaired",
+    "reason": "Subtract each pair of endpoints before measuring the sides. The two negative halves cancel in the vertical side.",
+    "sha256": "08a2e52254dced0bd0f66a88dfa8bd6bbe1c07220b8ac4c2df5ee1016fe7baba"
+  },
+  "g12-ch2-example-2.15": {
+    "status": "repaired",
+    "reason": "Use the product of the three conjugates as the common denominator. Each fraction then contributes the two missing factors.",
+    "sha256": "d2619e41d7732f83d08ce89443b4f10cc72512b6a6ef83aaa798cc52b7579d17"
+  },
+  "g12-ch2-example-2.16": {
+    "status": "repaired",
+    "reason": "Substitute both signs of the quadratic formula. Each nonreal root squares to its conjugate. Check the real solutions separately.",
+    "sha256": "e011a8fc21b32033bb20c510560d0444c76653dfb93eb6e2ffb3b5ee2dd0160f"
+  },
+  "g12-ch2-example-2.17": {
+    "status": "repaired",
+    "reason": "Choose the positive square root for u first. Divide the negative product by u to find v. Reversing both signs gives the second root.",
+    "sha256": "06d65d65ddabec4201f0735918be06e3a7bc098aea5714802f33379fb58776a5"
+  },
+  "g12-ch2-example-2.18": {
+    "status": "repaired",
+    "reason": "Multiplying by i rotates the point through a right angle. The vertical coordinate becomes the negative of the new horizontal coordinate.",
+    "sha256": "4f7e8c44c75f421bdb40fe2deec9b028aa2d92829482d0a0a4c985603612c46b"
+  },
+  "g12-ch2-example-2.19": {
+    "status": "repaired",
+    "reason": "Factor three from every term. The sign of the imaginary coordinate reverses inside the subtracted centre.",
+    "sha256": "db89526906068b3b11fc93669cfcd2cf6152aa60cc8e17c4d0f4ff9f6342b119"
+  },
+  "g12-ch2-example-2.20": {
+    "status": "repaired",
+    "reason": "Read the two coordinate differences directly. Distance equal to two describes the boundary, which the strict inequality excludes.",
+    "sha256": "3d25c453f567cd9e1663931ecda93e83fbe352ed2e8823cb14e0da2d860eb0d1"
+  },
+  "g12-ch2-example-2.21": {
+    "status": "repaired",
+    "reason": "Subtract i from the imaginary coordinate only. In the second expression double both coordinates before subtracting the constants.",
+    "sha256": "3f86a71ad5207f3adadfdc23147933d538369ee182deb51e6fc67345f764a486"
+  },
+  "g12-ch2-example-2.22": {
+    "status": "repaired",
+    "reason": "The absolute ratio gives only a reference angle. The signs of cosine and sine select the correct direction for each point.",
+    "sha256": "a7c9b319ec2858d397c987a499d56bb83bec8cfec989afcdae27750c478c9c64"
+  },
+  "g12-ch2-example-2.23": {
+    "status": "repaired",
+    "reason": "Adding a whole number of turns changes neither coordinate. The two principal angles therefore give the following complete families.",
+    "sha256": "1de47b59e8930ba79cf3c8bc793dee0c9068798d02ff6ee8f83e99e673f4d4b4"
+  },
+  "g12-ch2-example-2.24": {
+    "status": "repaired",
+    "reason": "Check the quadrant independently by multiplying the fraction above and below by the conjugate.",
+    "sha256": "73a0811f9763f2f44d00bd49d5b0debaacadb4051357a1266a9003362b8b3202"
+  },
+  "g12-ch2-example-2.25": {
+    "status": "repaired",
+    "reason": "Multiply the lengths and express the angles with a common denominator. The resulting angle is a half turn plus the reference angle.",
+    "sha256": "36985a9d27d57f513b10a7e5d998437613422674eb706292318bff88c02b5e31"
+  },
+  "g12-ch2-example-2.26": {
+    "status": "repaired",
+    "reason": "Subtracting a negative angle adds its magnitude. Remove two whole turns to obtain the direction below the positive real axis.",
+    "sha256": "1763aeae01340ef972737669a8020e5c74adbf550b3b400be4d78f272cfbeca6"
+  },
+  "g12-ch2-example-2.27": {
+    "status": "repaired",
+    "reason": "Expand the numerator after multiplying by the conjugate. The terms containing xy cancel, leaving twice y as the imaginary coefficient.",
+    "sha256": "1916b02cdac12a0ba58b2a0cdc473ca1141b7154aaadeb5aeb0138534f7dfe27"
+  },
+  "g12-ch2-example-2.28": {
+    "status": "repaired",
+    "reason": "The product of the two opposite directions is one. This explains why taking the reciprocal changes the sign of the sine term.",
+    "sha256": "48e436753c609a25c69d1e751156b1af8eb426ee5c340deda674a11d46639bac"
+  },
+  "g12-ch2-example-2.29": {
+    "status": "repaired",
+    "reason": "Reduce the power of i and multiply the angle by the exponent separately.",
+    "sha256": "fee45f2bb586ec59d56272eddaf8c7b27c0aed9cf0ced3b682c4668ab51da0df"
+  },
+  "g12-ch2-example-2.30": {
+    "status": "repaired",
+    "reason": "Find when the common factor is zero before cancelling. The unit point is negative one at odd multiples of π.",
+    "sha256": "6e3816b84969964b9e86c3e50aef6bc10d28d6c3b2cee2945da5a94dace9d1d1"
+  },
+  "g12-ch2-example-2.31": {
+    "status": "repaired",
+    "reason": "Multiply the angle by the exponent and subtract whole turns. The radius is raised to the power separately.",
+    "sha256": "8ed2da08e4861643b8745af925a8964737bf09b70c62e5e89869bfc3cde6fc35"
+  },
+  "g12-ch2-example-2.32": {
+    "status": "repaired",
+    "reason": "Write the unknown root with radius R and angle t. Raising to the required power multiplies its angle. Add full turns before dividing. Increasing the index by the degree repeats a direction.",
+    "sha256": "d926f2fe7e486ac922e45a872dfdd444e73aa1c71720c5db83e15867723185ff"
+  },
+  "g12-ch2-example-2.33": {
+    "status": "repaired",
+    "reason": "Here the generating fourth root is i. The symbol used for it here has a different meaning in the questions about cube roots. Multiply successively by i to check the cycle.",
+    "sha256": "86d28265020418a39b65d1f2059a6fc78542986cf2c2a7f0e3274b5e5d506bb5"
+  },
+  "g12-ch2-example-2.34": {
+    "status": "repaired",
+    "reason": "Write the unknown root with radius R and angle t. Raising to the required power multiplies its angle. Add full turns before dividing. Increasing the index by the degree repeats a direction.",
+    "sha256": "d09339422e7f0a65198d27ef9b5a39f025f31516a14229868bc38a2bdb38b2ae"
+  },
+  "g12-ch2-example-2.35": {
+    "status": "repaired",
+    "reason": "Write the unknown root with radius R and angle t. Raising to the required power multiplies its angle. Add full turns before dividing. Increasing the index by the degree repeats a direction.",
+    "sha256": "e8064d8530c8418932e757c02b3c03fffa34a7cbf1b43635158eb2813f17f749"
+  },
+  "g12-ch2-example-2.36": {
+    "status": "repaired",
+    "reason": "Rotate once more in the same direction. Both new vertices lie on the given circle. Reversing the order simply interchanges their labels.",
+    "sha256": "a4a531c047140be9ebb0691928498985a5affda0b854ce5a801f9d4783982342"
+  },
+  "g12-ch2-ex2.7-q3-ii": {
+    "status": "repaired",
+    "reason": "Check three identical factors. The product lies in quadrant II, although its slope gives a negative inverse tangent.",
+    "sha256": "3c9724d7b58c3299471c6c70339ad3146343b26ba6b5dc21cca0fbb57f95cc4b"
+  },
+  "g12-ch2-ex2.8-q4-i": {
+    "status": "repaired",
+    "reason": "Read the four rows in sign order. The first row gives the printed result. Reversing both signs preserves cosine but reverses sine. Mixed signs change the angle and need not give the printed value.",
+    "sha256": "c04e22e6fe6aa7256cfa5acb522cd38d9ca9f5df6b23a64ec3595f7aefcacc2d"
+  },
+  "g12-ch2-ex2.8-q4-ii": {
+    "status": "repaired",
+    "reason": "Read the four rows in sign order. The first row gives the printed result. Reversing both signs preserves cosine but reverses sine. Mixed signs change the angle and need not give the printed value.",
+    "sha256": "c20b193b082b5bdf30fca68ce9ca76c8aacd8114b793432291bf37025d3d62f3"
+  },
+  "g12-ch2-ex2.8-q4-iii": {
+    "status": "repaired",
+    "reason": "Read the four rows in sign order. The first row gives the printed result. Reversing both signs preserves cosine but reverses sine. Mixed signs change the angle and need not give the printed value.",
+    "sha256": "28a17d43978ec7938202ecf886565599ec9d2647453a1277168efca38a9b80a8"
+  },
+  "g12-ch2-ex2.8-q4-iv": {
+    "status": "repaired",
+    "reason": "Read the four rows in sign order. The first row gives the printed result. Reversing both signs preserves cosine but reverses sine. Mixed signs change the angle and need not give the printed value.",
+    "sha256": "c5500beefa390a61c15575eab2a512006c26cdf60f9341315a64c1999b58236f"
+  },
+  "g12-ch2-ex2.9-q3": {
+    "status": "repaired",
+    "reason": "By the converse of Pythagoras the angle at C is right. Take the perpendicular sides as base and height. At zero all three points coincide.",
+    "sha256": "f93c24e570a5d65fa1cf225209c6e54e54e61b6f189651d05509c94186da9b7a"
   }
 }

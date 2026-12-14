@@ -126,11 +126,18 @@ function renderSocratesQuestion(q,prompt){
     block.dataset.solutionStep=String(number);
     block.append(head);
     if(withFigure)block.append(renderSocratesFigure(q,item));
-    if(!exam&&q.derivations?.[number]){
-      block.classList.add('guru-stage');
-      block.append(...q.derivations[number].map(paragraph));
+    // An insertion belongs at a particular transition in the short solution.
+    // Only Detailed Mode can replace compact equations with expanded working.
+    const notes=exam ? [] : (q.derivations?.[number] || []);
+    if(notes.length)block.classList.add('guru-stage');
+    let cursor=0;
+    for(const note of notes){
+      const at=note.at ?? 0;
+      while(cursor<at)block.append(math(step.math[cursor++]));
+      block.append(paragraph(note));
+      cursor+=note.replaceCount ?? 0;
     }
-    for(const tex of step.math)block.append(math(tex));
+    for(const tex of step.math.slice(cursor))block.append(math(tex));
     panel.append(block);
   }
   let method=0;
@@ -190,7 +197,10 @@ function renderSocratesQuestion(q,prompt){
         section.append(paragraph(step));
         panel.append(section);
       });
-    }else item.steps.forEach((s,i)=>stage(s[lang]||s.en,s,i+1,exam,slot===i+1));
+    }else item.steps.forEach((s,i)=>{
+      const step=exam ? s : {...s,...q.detailedSteps?.[i+1]};
+      stage(step[lang]||step.en,step,i+1,exam,slot===i+1);
+    });
     if(!exam){
       if(!walk){const reason=el('section','','vp-stage');reason.append(el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?')),...q.deep.map(paragraph));panel.append(reason);}
       const check=el('section','','vp-stage');check.append(el('h3',T('Look back and verify','மீண்டும் பார்த்துச் சரிபார்க்க')),para(item.checkEn,item.checkTa));panel.append(check);

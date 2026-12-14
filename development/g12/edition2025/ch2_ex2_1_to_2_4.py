@@ -53,7 +53,7 @@ def records():
           ],
           [
               b("For negative exponents, «i^{-n} = \\dfrac{1}{i^n}». Since «1869 = 4(467)+1», we have «i^{-1869} = \\dfrac{1}{i} = \\dfrac{i}{i^2} = -i».",
-                "குறை அடுக்கிற்கு «i^{-n} = \\dfrac{1}{i^n}». «1869 = 4(467)+1» என்பதால் «i^{-1869} = \\dfrac{1}{i} = -i»."),
+                "குறை அடுக்கிற்கு «i^{-n} = \\dfrac{1}{i^n}». «1869 = 4(467)+1» என்பதால் «i^{-1869} = \\dfrac{1}{i} = \\dfrac{i}{i^2} = -i»."),
               b("Common mistake: dropping the double minus sign in «1 - (-i)» and writing «1 - i».",
                 "பொதுவான தவறு: «1 - (-i)» என்பதில் இரட்டைக் குறைக் குறியைத் தவறவிட்டு «1 - i» என எழுதுவது.")
           ],
@@ -70,7 +70,7 @@ def records():
           ],
           [
               b("Identity: «i^k + i^{k+1} + i^{k+2} + i^{k+3} = i^k(1 + i - 1 - i) = 0» for every integer «k».",
-                "முற்றொருமை: எந்த முழு எண் «k»-க்கும் «i^k + i^{k+1} + i^{k+2} + i^{k+3} = 0»."),
+                "முற்றொருமை: எந்த முழு எண் «k»-க்கும் «i^k + i^{k+1} + i^{k+2} + i^{k+3} = i^k(1 + i - 1 - i) = 0»."),
               b("Verification: «(i - 1 - i + 1) = 0» repeated 3 times gives «0».",
                 "சரிபார்ப்பு: «(i - 1 - i + 1) = 0» என்பது 3 முறை வருவதால் கூடுதல் «0».")
           ],
@@ -85,7 +85,7 @@ def records():
           ],
           [
               b("Notice «\\dfrac{1}{-i} = \\dfrac{i}{-i^2} = \\dfrac{i}{1} = i» because «-i \\cdot i = -i^2 = 1».",
-                "«-i \\cdot i = -i^2 = 1» என்பதால் «\\dfrac{1}{-i} = i» ஆகும்."),
+                "«-i \\cdot i = -i^2 = 1» என்பதால் «\\dfrac{1}{-i} = \\dfrac{i}{-i^2} = \\dfrac{i}{1} = i» ஆகும்."),
               b("Common mistake: assuming «\\dfrac{1}{-i} = -i» instead of multiplying numerator and denominator by «i».",
                 "பொதுவான தவறு: தொகுதியையும் பகுதியையும் «i»-ஆல் பெருக்காமல் «\\dfrac{1}{-i} = -i» எனத் தவறாக எழுதுவது.")
           ],
@@ -102,7 +102,7 @@ def records():
           ],
           [
               b("When multiplying powers with the same base «i», we add exponents. Because 1000 is a multiple of 4, we do not even need to multiply «1000 \\times 2001».",
-                "ஒரே அடிமானம் «i» கொண்ட அடுக்குகளைப் பெருக்கும்போது அடுக்குகளைக் கூட்ட வேண்டும். 1000 என்பது 4-ன் மடங்காதலால் பெருக்கல் மதிப்பைக் காண வேண்டியதில்லை."),
+                "ஒரே அடிமானம் «i» கொண்ட அடுக்குகளைப் பெருக்கும்போது அடுக்குகளைக் கூட்டுக. 1000 என்பது 4 இன் மடங்கு என்பதால் «1000 \\times 2001» ஐப் பெருக்கத் தேவையில்லை."),
               b("Verification: «2001000 = 4 \\times 500250 + 0», so remainder is 0 and «i^0 = 1».",
                 "சரிபார்ப்பு: «2001000 = 4 \\times 500250 + 0», மீதி 0 என்பதால் «i^0 = 1».")
           ],
@@ -119,7 +119,7 @@ def records():
           ],
           [
               b("Any 8 consecutive powers of «i» sum to 0, leaving only the last two terms «i^{59} + i^{60} = -i + 1 = 1 - i».",
-                "எந்த 8 தொடர்ச்சியான அடுக்குகளின் கூடுதலும் 0 ஆகும்; எனவே இறுதி இரு உறுப்புகள் «i^{59} + i^{60} = -i + 1 = 1 - i» மட்டுமே எஞ்சும்."),
+                "«i» இன் தொடர்ச்சியான 8 அடுக்குகளின் கூடுதல் 0. இறுதி இரு உறுப்புகள் «i^{59} + i^{60} = -i + 1 = 1 - i» மட்டுமே எஞ்சும்."),
               b("Common mistake: forgetting to multiply the remaining terms by «i^{50} = -1».",
                 "பொதுவான தவறு: எஞ்சிய உறுப்புகளை «i^{50} = -1»-ஆல் பெருக்க மறப்பது.")
           ],
@@ -148,7 +148,7 @@ def records():
               b("Remember «i^2 = -1», so multiplying «3i» by «i» gives «-3» (a real number).",
                 "«i^2 = -1» என்பதால் «3i»-ஐ «i»-ஆல் பெருக்கினால் «-3» என்ற மெய்யெண் கிடைக்கும்."),
               b("Common mistake: forgetting to distribute the minus sign to both parts of «-3 - i».",
-                "பொதுவான தவறு: «-(-3 - i)»-ல் கழித்தல் குறியை இரு உறுப்புகளுக்கும் பகிர்ந்து அளிக்க மறப்பது.")
+                "«-3 - i» ஐக் கழிக்கும்போது இரு உறுப்புகளின் குறிகளையும் மாற்ற வேண்டும்.")
           ],
           b("The value is", "மதிப்பு", r"8 - i")),
 
@@ -174,7 +174,7 @@ def records():
               b("General formula: «(a+ib)(c+id) = (ac - bd) + i(ad + bc)».",
                 "பொதுச் சூத்திரம்: «(a+ib)(c+id) = (ac - bd) + i(ad + bc)»."),
               b("Verification: «ac - bd = (5)(-1) - (-2)(3) = -5 + 6 = 1», «ad + bc = 15 + 2 = 17».",
-                "சரிபார்ப்பு: «ac - bd = -5 + 6 = 1», «ad + bc = 15 + 2 = 17».")
+                "சரிபார்ப்பு: «ac - bd = (5)(-1) - (-2)(3) = -5 + 6 = 1», «ad + bc = 15 + 2 = 17».")
           ],
           b("The value is", "மதிப்பு", r"1 + 17i")),
 
@@ -201,7 +201,7 @@ def records():
               b("Notice that parts (v) and (vi) give the same result «15 + 8i». This checks the calculation using the binomial identity.",
                 "பகுதி (v) மற்றும் (vi) இரண்டிலும் ஒரே விடை «15 + 8i» கிடைக்கிறது. ஈருறுப்பு முற்றொருமையைப் பயன்படுத்திக் கணக்கைச் சரிபார்க்கலாம்."),
               b("Common mistake: writing «(4+i)^2 = 16 + 1 = 17» and omitting the cross term «8i» or using «i^2 = +1».",
-                "பொதுவான தவறு: «8i» உறுப்பைத் தவிர்ப்பது அல்லது «i^2 = +1» எனத் தவறாகப் பிரதியிடுவது.")
+                "«(4+i)^2 = 16 + 1 = 17» என எழுதுவது தவறு. குறுக்கு உறுப்பு «8i» ஐ விடக்கூடாது. «i^2 = +1» எனவும் கொள்ளக்கூடாது.")
           ],
           b("The value is", "மதிப்பு", r"15 + 8i")),
 
@@ -267,9 +267,9 @@ def records():
           ],
           [
               b("Two complex numbers are equal if and only if their real parts are equal AND their imaginary parts are equal (because «1» and «i» are linearly independent over «\\mathbb{R}»).",
-                "இரு கலப்பெண்கள் சமமாக இருக்க அவற்றின் மெய்ப்பகுதிகள் சமமாகவும் கற்பனைப் பகுதிகள் சமமாகவும் இருக்க வேண்டும்."),
+                "«\\mathbb{R}» இன் மீது «1», «i» நேரியல் சார்பற்றவை. எனவே மெய்ப்பகுதிகளையும் கற்பனைப் பகுதிகளையும் தனித்தனியே சமப்படுத்தலாம்."),
               b("Verification: at «x=-1, y=1», «z_1 = ( -3-2+5) + i(1+1+2) = 4i» and «z_2 = (-2-1+3) + i(2+2) = 4i».",
-                "சரிபார்ப்பு: «x=-1, y=1» எனில் «z_1 = 4i» மற்றும் «z_2 = 4i».")
+                "சரிபார்ப்பு: «x=-1, y=1» எனில் «z_1 = ( -3-2+5) + i(1+1+2) = 4i» மற்றும் «z_2 = (-2-1+3) + i(2+2) = 4i».")
           ],
           b("The real values are", "மெய் மதிப்புகள்", r"x = -1,\quad y = 1")),
 
@@ -286,7 +286,7 @@ def records():
               b("Associativity lets us regroup the same terms in the same order. Both groupings give the same sum.",
                 "உறுப்புகளின் வரிசையைப் பேணியபடி அவற்றை வேறு விதமாகத் தொகுத்தாலும் கூடுதல் மாறாது. இதுவே கூட்டலின் சேர்ப்புப் பண்பு."),
               b("Verification: both sides have real part «1 + 0 + 5 = 6» and imaginary part «-3 - 4 + 0 = -7».",
-                "சரிபார்ப்பு: இரு பக்கங்களிலும் மெய்ப்பகுதி «6», கற்பனைப் பகுதி «-7».")
+                "சரிபார்ப்பு: இரு பக்கங்களிலும் மெய்ப்பகுதி «1 + 0 + 5 = 6», கற்பனைப் பகுதி «-3 - 4 + 0 = -7».")
           ],
           b("Verified: both sides equal «6 - 7i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «6 - 7i»-க்குச் சமம்", r"\begin{aligned}(z_1+z_2)+z_3&=z_1+(z_2+z_3)\\&=6 - 7i\end{aligned}")),
 
@@ -343,7 +343,7 @@ def records():
           ],
           [
               b("Verification: «z_1 + (-z_1) = 0» and «z_1 \\cdot z_1^{-1} = \\dfrac{(2+5i)(2-5i)}{29} = \\dfrac{4+25}{29} = 1».",
-                "சரிபார்ப்பு: «z_1 + (-z_1) = 0» மற்றும் «z_1 \\cdot z_1^{-1} = \\dfrac{4+25}{29} = 1»."),
+                "சரிபார்ப்பு: «z_1 + (-z_1) = 0» மற்றும் «z_1 \\cdot z_1^{-1} = \\dfrac{(2+5i)(2-5i)}{29} = \\dfrac{4+25}{29} = 1»."),
               b("Common mistake: using «x^2 - y^2» instead of «x^2 + y^2» in the denominator, or forgetting to negate the imaginary part.",
                 "பொதுவான தவறு: பகுதியில் «x^2 + y^2»-க்குப் பதிலாக «x^2 - y^2» என எழுதுவது அல்லது கற்பனைப் பகுதியின் குறியை மாற்ற மறப்பது.")
           ],
@@ -377,7 +377,7 @@ def records():
               b("For a nonzero denominator «a+ib», its product with its conjugate is «a^2 + b^2 > 0». Here that product is «6^2+2^2=40».",
                 "பூச்சியமற்ற பகுதி «a+ib»-ஐ அதன் இணைக் கலப்பெண்ணால் பெருக்கினால் «a^2 + b^2 > 0». இங்கு அப்பெருக்கற்பலன் «6^2+2^2=40»."),
               b("Verification: «(6+2i)\\cdot\\frac{5}{4}(1-i) = \\frac{5}{4}(6 - 6i + 2i + 2) = \\frac{5}{4}(8 - 4i) = 10 - 5i».",
-                "சரிபார்ப்பு: «(6+2i)\\cdot\\frac{5}{4}(1-i) = 10 - 5i».")
+                "சரிபார்ப்பு: «(6+2i)\\cdot\\frac{5}{4}(1-i) = \\frac{5}{4}(6 - 6i + 2i + 2) = \\frac{5}{4}(8 - 4i) = 10 - 5i».")
           ],
           b("Rectangular form", "செவ்வக வடிவம்", r"\frac{5}{4}(1 - i)")),
 
@@ -389,7 +389,7 @@ def records():
           ],
           [
               b("Since «3i = 0 + 3i», its conjugate is «0 - 3i = -3i».",
-                "«3i = 0 + 3i» என்பதால் அதன் இணைக் கலப்பெண் «-3i» ஆகும்."),
+                "«3i = 0 + 3i» என்பதால் அதன் இணைக் கலப்பெண் «0 - 3i = -3i» ஆகும்."),
               b("Verification: «-3 + \\dfrac{1}{5} = \\dfrac{-14}{5}».",
                 "சரிபார்ப்பு: «-3 + \\dfrac{1}{5} = \\dfrac{-14}{5}».")
           ],
@@ -423,7 +423,7 @@ def records():
               b(r"Multiplication by «i» sends «a+ib» to «-b+ia». The input here is the conjugate, so «a=x» and «b=-y». Its product with «i» has real part «y».",
                 r"«i»-ஆல் பெருக்கும்போது «a+ib» என்பது «-b+ia» ஆகிறது. இங்கு உள்ளீடு இணைக் கலப்பெண் என்பதால் «a=x» மற்றும் «b=-y». அதை «i»-ஆல் பெருக்கினால் மெய்ப்பகுதி «y»."),
               b("Verification: for «z = 3 + 4i», «\\bar{z} = 3 - 4i», «i\\bar{z} = 4 + 3i», so «\\operatorname{Re}(i\\bar{z}) = 4 = y».",
-                "சரிபார்ப்பு: «z = 3 + 4i» எனில் «i\\bar{z} = 4 + 3i», எனவே «\\operatorname{Re}(i\\bar{z}) = 4 = y».")
+                "«z = 3 + 4i» எனில் «\\bar{z} = 3 - 4i». ஆகவே «i\\bar{z} = 4 + 3i». இதனால் «\\operatorname{Re}(i\\bar{z}) = 4 = y».")
           ],
           b("The real part is", "மெய்ப்பகுதி", r"y")),
 
@@ -437,7 +437,7 @@ def records():
           ],
           [
               b("Remember «\\operatorname{Im}(a + ib) = b» is always a real number—never include «i» in «\\operatorname{Im}(\\cdot)».",
-                "«\\operatorname{Im}(a + ib) = b» என்பது எப்போதும் ஒரு மெய்யெண்; இதில் «i»-ஐச் சேர்க்கக் கூடாது."),
+                "«\\operatorname{Im}(a + ib) = b» என்பதில் «i» ஐச் சேர்க்கக் கூடாது. «\\operatorname{Im}(\\cdot)» என்பது மெய்யெண்."),
               b("Common mistake: writing «(-y-4)i» instead of «-y-4».",
                 "பொதுவான தவறு: «-y-4» என்பதற்குப் பதிலாக «(-y-4)i» என எழுதுவது.")
           ],
@@ -454,7 +454,7 @@ def records():
           ],
           [
               b("Verification: «(-5 + 10i) \\cdot \\frac{1}{25}(-1 - 2i) = \\frac{1}{25}(5 + 10i - 10i + 20) = 1».",
-                "சரிபார்ப்பு: «(-5 + 10i) \\cdot \\frac{1}{25}(-1 - 2i) = 1»."),
+                "சரிபார்ப்பு: «(-5 + 10i) \\cdot \\frac{1}{25}(-1 - 2i) = \\frac{1}{25}(5 + 10i - 10i + 20) = 1»."),
               b("Also «\\frac{z_1}{z_2} \\cdot \\frac{z_2}{z_1} = 1».",
                 "மேலும் «\\frac{z_1}{z_2} \\cdot \\frac{z_2}{z_1} = 1».")
           ],
@@ -472,7 +472,7 @@ def records():
               b("Notice both denominators are «25» because «(3, 4, 5)» is a Pythagorean triple!",
                 "«(3, 4, 5)» என்பது பிதாகரஸ் மூன்றன் தொகுதி என்பதால் இரு பகுதிகளும் «25» ஆக அமைகின்றன."),
               b("Verification: «u = \\dfrac{vw}{v+w} = \\dfrac{(3-4i)(4+3i)}{7-i} = \\dfrac{24-7i}{7-i} = \\dfrac{(24-7i)(7+i)}{50} = \\dfrac{175-25i}{50} = \\dfrac{1}{2}(7-i)».",
-                "சரிபார்ப்பு: «u = \\dfrac{vw}{v+w} = \\dfrac{1}{2}(7 - i)».")
+                "சரிபார்ப்பு: «u = \\dfrac{vw}{v+w} = \\dfrac{(3-4i)(4+3i)}{7-i} = \\dfrac{24-7i}{7-i} = \\dfrac{(24-7i)(7+i)}{50} = \\dfrac{175-25i}{50} = \\dfrac{1}{2}(7-i)».")
           ],
           b("Rectangular form", "செவ்வக வடிவம்", r"\frac{1}{2}(7 - i)")),
 
@@ -485,8 +485,8 @@ def records():
           [
               b("Geometrically, «\\bar{z}» is the reflection of «z» across the real axis; a point equals its own reflection if and only if it lies on the mirror (the real axis).",
                 "வடிவியலாக, «\\bar{z}» என்பது மெய் அச்சைப் பொறுத்த «z»-ன் பிரதிபலிப்பு; ஒரு புள்ளி மெய் அச்சில் இருந்தால் மட்டுமே அதன் பிரதிபலிப்பிற்குச் சமமாக இருக்கும்."),
-              b("Notice «\\iff» proves both directions («only if» and «if»).",
-                "«\\iff» குறியீடு இரு திசைகளையும் («இருந்தால், இருந்தால் மட்டுமே») நிறுவுகிறது.")
+              b("The symbol «\\iff» requires both directions. Prove the converse as well as the forward implication.",
+                "«\\iff» என எழுத இரு திசைகளையும் நிறுவ வேண்டும். நேர்க் கூற்றுடன் அதன் மறுதலையையும் நிறுவுக.")
           ],
           b("Proved: «z \\in \\mathbb{R} \\iff z = \\bar{z}»", "நிறுவப்பட்டது: «z \\in \\mathbb{R} \\iff z = \\bar{z}»", r"z \in \mathbb{R} \iff z = \bar{z}")),
 
@@ -499,7 +499,7 @@ def records():
               b("These identities let us extract real and imaginary parts algebraically without splitting «z» into «x + iy».",
                 "இச்சூத்திரங்கள் «z»-ஐ «x + iy» எனப் பிரிக்காமலேயே மெய் மற்றும் கற்பனைப் பகுதிகளைக் காண உதவுகின்றன."),
               b("Common mistake: dividing «z - \\bar{z}» by «2» instead of «2i», which leaves an extra «i».",
-                "பொதுவான தவறு: «2i»-க்குப் பதிலாக «2»-ஆல் வகுப்பது.")
+                "«z - \\bar{z}» ஐ «2i» க்குப் பதிலாக «2» ஆல் வகுத்தால் கூடுதலாக «i» எஞ்சும்.")
           ],
           b("Proved both identities", "இரு பண்புகளும் நிறுவப்பட்டன", r"\operatorname{Re}(z)=\frac{z+\bar{z}}{2},\quad \operatorname{Im}(z)=\frac{z-\bar{z}}{2i}")),
 
@@ -516,7 +516,7 @@ def records():
           ],
           [
               b("Verification by direct powers: «(\\sqrt{3}+i)^2 = 2+2i\\sqrt{3}», «(\\sqrt{3}+i)^3 = 8i», so «(\\sqrt{3}+i)^6 = (8i)^2 = -64 \\in \\mathbb{R}».",
-                "சரிபார்ப்பு: «(\\sqrt{3}+i)^3 = 8i», எனவே «(\\sqrt{3}+i)^6 = (8i)^2 = -64 \\in \\mathbb{R}»."),
+                "நேரடியாகச் சரிபார்க்க. «(\\sqrt{3}+i)^2 = 2+2i\\sqrt{3}», «(\\sqrt{3}+i)^3 = 8i». ஆகவே «(\\sqrt{3}+i)^6 = (8i)^2 = -64 \\in \\mathbb{R}»."),
               b("Notice at «n=6», the value is negative real («-64»); it is still a real number!",
                 "«n=6»-ல் மதிப்பு குறை மெய்யெண் («-64») ஆனாலும் அது ஒரு மெய்யெண்ணே.")
           ],
@@ -532,7 +532,7 @@ def records():
           ],
           [
               b("Verification: «(\\sqrt{3}+i)^3 = 3\\sqrt{3} + 9i + 3\\sqrt{3}i^2 + i^3 = 8i», which is purely imaginary.",
-                "சரிபார்ப்பு: «(\\sqrt{3}+i)^3 = 8i», இது முழுவதும் கற்பனை எண் ஆகும்."),
+                "சரிபார்ப்பு: «(\\sqrt{3}+i)^3 = 3\\sqrt{3} + 9i + 3\\sqrt{3}i^2 + i^3 = 8i», இது முழுவதும் கற்பனை எண் ஆகும்."),
               b("Each increase of «n» by 1 rotates the complex number by «30^\\circ»; 3 steps reach «90^\\circ» (imaginary axis), 6 steps reach «180^\\circ» (real axis).",
                 "«n»-ஐ 1 அதிகரிக்கும்போது கோணம் «30^\\circ» சுழலும்; 3 படிகளில் «90^\\circ» (கற்பனை அச்சு), 6 படிகளில் «180^\\circ» (மெய் அச்சு).")
           ],
@@ -568,7 +568,7 @@ def records():
           ],
           [
               b("Verification: «(9+i)(2-i) = 18 - 9i + 2i + 1 = 19 - 7i» and «(7-6i)(2+i) = 14 + 7i - 12i + 6 = 20 - 5i».",
-                "சரிபார்ப்பு: «(9+i)(2-i) = 19 - 7i» மற்றும் «(7-6i)(2+i) = 20 - 5i»."),
+                "சரிபார்ப்பு: «(9+i)(2-i) = 18 - 9i + 2i + 1 = 19 - 7i» மற்றும் «(7-6i)(2+i) = 14 + 7i - 12i + 6 = 20 - 5i»."),
               b("Simplifying the two fractions first makes it easier to see that one base is the conjugate of the other.",
                 "இரு பின்னங்களையும் முதலில் சுருக்கினால் ஓர் அடிமானம் மற்றதன் இணைக் கலப்பெண் என்பதை எளிதில் காணலாம்.")
           ],
