@@ -120,8 +120,8 @@ def additions():
         r'\omega^2 C=c\omega^2+a\omega^3+b\omega^4=A')
     for part in ('i', 'ii', 'iii'):
         add('8-q9-' + part, 1,
-            "The point lies in quadrant IV. Its coordinates have equal absolute values, so its direction is a quarter of π below the positive real axis. Rotation about the origin preserves its distance from the origin.",
-            "புள்ளி நான்காம் கால்பகுதியில் உள்ளது. ஆயங்களின் தனிமதிப்புகள் சமம் என்பதால் அதன் திசை நேர்ம மெய்யச்சுக்குக் கீழே π/4 ஆகும். ஆதியை மையமாகக் கொண்ட சுழற்சியில் ஆதியிலிருந்து உள்ள தொலைவு மாறாது.",
+            "The point lies in quadrant IV. Its coordinates have equal absolute values, so its direction is «\\pi/4» below the positive real axis. Rotation about the origin preserves its distance from the origin.",
+            "புள்ளி நான்காம் கால்பகுதியில் உள்ளது. ஆயங்களின் தனிமதிப்புகள் சமம் என்பதால் அதன் திசை நேர்ம மெய்யச்சுக்குக் கீழே «\\pi/4» ஆகும். ஆதியை மையமாகக் கொண்ட சுழற்சியில் ஆதியிலிருந்து உள்ள தொலைவு மாறாது.",
             r'|z|=\sqrt{2^2+(-2)^2}=2\sqrt2',
             r'\tan\phi=-2/2=-1,\quad \phi=-\pi/4')
     def mcq(n, en, ta, *math):
@@ -166,8 +166,8 @@ def additions():
     mcq(16, "Multiply by the conjugate above and below to get a positive real denominator.",
         "பகுதியை நேர்ம மெய்யெண்ணாக்கத் தொகுதியையும் பகுதியையும் இணையால் பெருக்குக.",
         r'\frac{3(-1-i)}{(-1+i)(-1-i)}=\frac{-3-3i}{2}')
-    mcq(20, "Resolve each conjugate using its positive real part. Squaring doubles the numerator angle and multiplication by the positive imaginary factor adds a right angle.",
-        "மெய்ப்பகுதி நேர்மம் என்பதால் இணை எண்களின் வீச்சுகளைக் காண்க. வர்க்கப்படுத்தும்போது தொகுதியின் வீச்சு இரட்டிப்பாகும். 4i ஆல் பெருக்கும்போது பகுதியின் வீச்சுடன் ஒரு செங்கோணம் கூடும்.",
+    mcq(20, "Resolve each conjugate using its positive real part. Squaring doubles the numerator angle and multiplication by the positive imaginary factor «4i» adds a right angle.",
+        "மெய்ப்பகுதி நேர்மம் என்பதால் இணை எண்களின் வீச்சுகளைக் காண்க. வர்க்கப்படுத்தும்போது தொகுதியின் வீச்சு இரட்டிப்பாகும். «4i» ஆல் பெருக்கும்போது பகுதியின் வீச்சுடன் ஒரு செங்கோணம் கூடும்.",
         r'|1\pm i\sqrt3|=\sqrt{1+3}=2',
         r'1\pm i\sqrt3=2e^{\pm i\pi/3}',
         r'4i=4e^{i\pi/2}')

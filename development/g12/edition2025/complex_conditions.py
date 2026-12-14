@@ -30,8 +30,8 @@ def add_conditions(out):
     add(key, 'Substitute the quadrant corrections on both sides. The printed conclusion holds exactly when the correction difference is even. Positive real parts throughout suffice. In general only a multiple of a half-turn is guaranteed.',
         'இருபுறமும் கால்பகுதிக்கான திருத்தங்களைப் பிரதியிடுக. திருத்தங்களின் வேறுபாடு இரட்டைப்படை எண்ணாக இருந்தால், இருந்தால் மட்டுமே அச்சிட்ட முடிவு பொருந்தும். எல்லா மெய்ப்பகுதிகளும் நேர்மமாக இருப்பது போதுமானது. பொதுவாக அரைச்சுற்றின் முழு மடங்கே உறுதி.',
         r'T_r=T(x_r,y_r),\quad d_r=d(x_r,y_r)',
-        r'\sum_r T_r+\pi\sum_r d_r=T(a,b)+\pi d(a,b)+2k\pi',
-        r'\sum_r T_r-T(a,b)=\pi\left(2k+d(a,b)-\sum_r d_r\right)')
+        r'\begin{aligned}&\sum_r T_r+\pi\sum_r d_r\\&=T(a,b)+\pi d(a,b)+2k\pi\end{aligned}',
+        r'\begin{aligned}&\sum_r T_r-T(a,b)\\&=\pi\left(2k+d(a,b)-\sum_r d_r\right)\end{aligned}')
     add(key, 'Check three identical factors. The product lies in quadrant II, although its slope gives a negative inverse tangent.',
         'மூன்று சமமான காரணிகளைக் கொண்டு சோதிக்க. பெருக்கற்பலன் இரண்டாம் கால்பகுதியில் உள்ளது. ஆனால் அதன் சாய்வின் நேர்மாறு டேன்ஜென்ட் மதிப்பு எதிர்மம்.',
         r'(1+i)^2=1+2i-1=2i', r'2i(1+i)=-2+2i',
@@ -66,13 +66,13 @@ def add_conditions(out):
             rf'A={first},\quad B={second},\quad u={operand}',
             rf'\theta=sA{sign}tB,\qquad u=e^{{i\theta}}',
             r'u=\cos\theta+i\sin\theta',r'u^{-1}=\cos\theta-i\sin\theta',
-            rf'u{op}u^{{-1}}=(1{op}1)\cos\theta+i(1{op}(-1))\sin\theta',
+            rf'\begin{{aligned}}u{op}u^{{-1}}&=(1{op}1)\cos\theta\\&\quad +i(1{op}(-1))\sin\theta\end{{aligned}}',
             rf'={func}\theta')
         other='-' if sign=='+' else '+'
         add(key, 'Read the four rows in sign order. The first row gives the printed result. Reversing both signs preserves cosine but reverses sine. Mixed signs change the angle and need not give the printed value.',
             'குறிகளின் வரிசைப்படி நான்கு நிரைகளையும் படிக்க. முதல் நிரை அச்சிட்ட முடிவைத் தருகிறது. இரு குறிகளையும் மாற்றினால் கோசைன் மாறாது, சைனின் குறி மாறும். ஒரு குறியை மட்டும் மாற்றினால் கோணம் மாறுவதால் அச்சிட்ட மதிப்பு கிடைக்க வேண்டியதில்லை.',
-            r'\begin{array}{c|c|c}(s,t)&\theta&u'+op+r'u^{-1}\\\hline'
-            + r'\\'.join(pair+'&'+a+'&'+pref+func+'('+arg+')' for pair,a,pref,arg in [
+            r'\begin{array}{c|c|c}s,t&\theta&u'+op+r'u^{-1}\\\hline'
+            + r'\\'.join(pair[1:-1]+'&'+a+'&'+pref+func+'('+arg+')' for pair,a,pref,arg in [
                 ('(+,+)','A'+sign+'B','','A'+sign+'B'),
                 ('(-,-)','-(A'+sign+'B)','' if cosine else '-','A'+sign+'B'),
                 ('(+,-)','A'+other+'B','','A'+other+'B'),

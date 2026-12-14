@@ -281,6 +281,12 @@ function math(tex,display=true,route=root.dataset.route){
 
   const layout=display&&workedExampleLayoutRoutes.has(root.dataset.route)&&workedExampleLayouts.get(source);
   let rendered=layout||source;
+  // Break the two powered identities before their imaginary terms. Keep the
+  // original TeX annotation and all mathematical signs in the quick solution.
+  if(display && /^g12-ch2-ex2\.8-q4-(?:iii|iv)$/.test(route) &&
+     source.startsWith('\\begin{aligned}')) {
+    rendered=source.replace(/ ([+-]) i\\sin/g,' \\\\ &\\quad $1 i\\sin');
+  }
   if(route==='g12-ch1-ex1.8-q3'&&source===String.raw`\frac{|\operatorname{adj} B|}{|C|}=`){
     n.classList.add('adj-ratio');
     rendered=source.replace('\\frac','\\dfrac');

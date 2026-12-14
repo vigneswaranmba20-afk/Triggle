@@ -881,8 +881,8 @@
   },
   "g12-ch2-ex2.4-q5-i": {
     "status": "repaired",
-    "reason": "Subtract x from both sides, add iy and divide by the nonzero number twice i. This proves the reverse implication.",
-    "sha256": "69f25a45b742707eaed310c3458edf3a23ef31e64091d021e241ada7e6a3aa1e"
+    "reason": "Subtract x from both sides, add iy and divide by the nonzero number «2i». This proves the reverse implication.",
+    "sha256": "522678ca3fc028f7b7fe485e870e2fdc31a6abb18d363f26d970d27a6fcc3727"
   },
   "g12-ch2-ex2.4-q5-ii": {
     "status": "repaired",
@@ -942,7 +942,7 @@
   "g12-ch2-ex2.5-q4": {
     "status": "repaired",
     "reason": "To obtain the lower bound, recover the longer vector by subtracting the shorter one from the sum. Apply the triangle inequality to that difference.",
-    "sha256": "866ce7438800db65032291828e84e70a35c228483409af730d9c551b2473a60b"
+    "sha256": "0d7f35974d659856d9b6a187315be2c4caf6eefcf5c254354cd0443e160526c6"
   },
   "g12-ch2-ex2.5-q5": {
     "status": "repaired",
@@ -967,7 +967,7 @@
   "g12-ch2-ex2.5-q9": {
     "status": "repaired",
     "reason": "Complete a square and subtract the extra term. Factoring the difference of squares gives two quadratics. Complete the square in each to read both signs.",
-    "sha256": "f44cffdf7489a5b1a62b0ebe35a5d200dc762f9ba8029199c4b484cd327798fb"
+    "sha256": "2d72e8476c8c322d5a16991e576ae69f854d80f16bb0c5297045ce3ece55c61f"
   },
   "g12-ch2-ex2.5-q10-i": {
     "status": "repaired",
@@ -1012,7 +1012,7 @@
   "g12-ch2-ex2.6-q3-iv": {
     "status": "repaired",
     "reason": "Opposite cross terms cancel. Every point on this circle is nonzero, so dividing back by z is valid.",
-    "sha256": "d6be492f969c4557f4820e9e115b69c691ea8ba884990602e6ce84b1c84e455f"
+    "sha256": "b6c7fb2e713386331328581898c3d7f1cb741f2f9eb15eb84965ea2cdc41b0da"
   },
   "g12-ch2-ex2.6-q4-i": {
     "status": "repaired",
@@ -1136,18 +1136,18 @@
   },
   "g12-ch2-ex2.8-q9-i": {
     "status": "repaired",
-    "reason": "A counterclockwise rotation multiplies by a unit complex number. The exponents add. Express both angles in twelfths of π.",
-    "sha256": "0739485ab8e2d1c5ee1b5ab706b51bed62ac7eca265967740849760df68c2484"
+    "reason": "A counterclockwise rotation multiplies by a unit complex number. The exponents add. Express both angles in multiples of «\\pi/12».",
+    "sha256": "2ba2d3e7940b00eab59a5bfd03ce9c332c183707b7aa87a9a731c10f9a55adcf"
   },
   "g12-ch2-ex2.8-q9-ii": {
     "status": "repaired",
-    "reason": "A counterclockwise rotation multiplies by a unit complex number. The exponents add. Express both angles in twelfths of π.",
-    "sha256": "c8ac0a408d54ccf15fd17ba387f3f5a63d51135e3849c9ec6a441c10048ad9f3"
+    "reason": "A counterclockwise rotation multiplies by a unit complex number. The exponents add. Express both angles in multiples of «\\pi/12».",
+    "sha256": "e5795f7c7db5706a76978546509e3bfb95868b884c3f4006e4574fc70ae7376f"
   },
   "g12-ch2-ex2.8-q9-iii": {
     "status": "repaired",
-    "reason": "A counterclockwise rotation multiplies by a unit complex number. The exponents add. Express both angles in twelfths of π.",
-    "sha256": "0c67fd104a8170ce5a4a35a2e24d2fcf77ef74c8cd9d0a5cb88d5f3a4c5968d9"
+    "reason": "A counterclockwise rotation multiplies by a unit complex number. The exponents add. Express both angles in multiples of «\\pi/12».",
+    "sha256": "cdc62e68459ebc50910512c3149cfb20541d63b1886768394a3e0e096a51de58"
   },
   "g12-ch2-ex2.9-q1": {
     "status": "repaired",
@@ -1192,7 +1192,7 @@
   "g12-ch2-ex2.9-q10": {
     "status": "repaired",
     "reason": "Check in the original equation. This also rules out an extra solution introduced by squaring.",
-    "sha256": "7ae90b06f685590fdb706608bf36f5b6581929234972ace791701aea2140dd1e"
+    "sha256": "ceac79a9af9382e7a732806c1eeb27aa08a4e559e3beed14e798c94d3601500c"
   },
   "g12-ch2-ex2.9-q11": {
     "status": "repaired",
@@ -1241,8 +1241,8 @@
   },
   "g12-ch2-ex2.9-q20": {
     "status": "repaired",
-    "reason": "Resolve each conjugate using its positive real part. Squaring doubles the numerator angle and multiplication by the positive imaginary factor adds a right angle.",
-    "sha256": "682592f12faaefc1e90594b35ddb73993e2710e08c7641794f51091787c30ce6"
+    "reason": "Resolve each conjugate using its positive real part. Squaring doubles the numerator angle and multiplication by the positive imaginary factor «4i» adds a right angle.",
+    "sha256": "0b850dda2179ded8138e79a882618cdfe5eeab05c5b2605adc96df836cd52e73"
   },
   "g12-ch2-ex2.9-q21": {
     "status": "repaired",
@@ -1252,7 +1252,7 @@
   "g12-ch2-ex2.9-q22": {
     "status": "repaired",
     "reason": "Check by pairing conjugates. Each pair contributes its squared modulus.",
-    "sha256": "a8e19b0343beb6a7d11d9f75710d3dcff52060def9f9117c526a74eaefb8d47f"
+    "sha256": "b7f644318b0d7f0e2a421bdd6f1ee13980c850fc23594ae7abf1cec161281b69"
   },
   "g12-ch2-ex2.9-q23": {
     "status": "repaired",
@@ -1267,7 +1267,7 @@
   "g12-ch2-ex2.9-q25": {
     "status": "repaired",
     "reason": "The two constant terms cancel. A repeated zero counts as just one distinct root.",
-    "sha256": "d24313f99946597330ee5a42fc60328769220f5cdc0eb8e1c941be0d39bdd9c5"
+    "sha256": "d32396169075ed7d9f04ea7a981ac1cd227d47b2a3b21b5b4514aa29fd92a771"
   },
   "g12-ch2-example-2.1": {
     "status": "repaired",
@@ -1292,7 +1292,7 @@
   "g12-ch2-example-2.5": {
     "status": "repaired",
     "reason": "The conjugate gives a positive denominator. Expand the numerator and divide both components by seventeen.",
-    "sha256": "42ad01bf3ae137cfac07acd549a68e527104b09ecd8923f1a287b279d21179ae"
+    "sha256": "b04ce8cafe14782f652e0cae188379ab7f4277aa5fe20b5c24f48cee61a0b829"
   },
   "g12-ch2-example-2.6": {
     "status": "repaired",
@@ -1307,7 +1307,7 @@
   "g12-ch2-example-2.8": {
     "status": "repaired",
     "reason": "Conjugating a power conjugates its base. Subtraction cancels the equal real parts.",
-    "sha256": "45202a1f10d760b2ba8729d9be4e03bad1c04f49e3e38f57be2f3316a75d300d"
+    "sha256": "15897a8fcf4e5dae2ebf5615b7b3fdc1e89698f24e0e74e421bc5f36d83c45f4"
   },
   "g12-ch2-example-2.9": {
     "status": "repaired",
@@ -1332,7 +1332,7 @@
   "g12-ch2-example-2.13": {
     "status": "repaired",
     "reason": "Subtract z from the sum to recover the fixed vector. Applying the triangle inequality again gives the lower bound.",
-    "sha256": "527f3442275a1b1655ae850dc013d289c9987426b0dd60e2d144c0a0fa8a4a6b"
+    "sha256": "f494c799a5662d53c1558841061e15b5281b42fdd198d04e269266d0808b2849"
   },
   "g12-ch2-example-2.14": {
     "status": "repaired",
@@ -1381,8 +1381,8 @@
   },
   "g12-ch2-example-2.23": {
     "status": "repaired",
-    "reason": "A negative angle leaves the cosine unchanged and reverses the sine. Check both coordinates before adding whole turns.",
-    "sha256": "9dae65f51dc72b2c365f1c51fda662cf1e76105ae87863d56a5fea8a1696575e"
+    "reason": "Adding a whole number of turns changes neither coordinate. The two principal angles therefore give the following complete families.",
+    "sha256": "77d96d2f783c055c805a01390e7eceebd02102a6ae9daf988364999e17b552f5"
   },
   "g12-ch2-example-2.24": {
     "status": "repaired",
@@ -1431,8 +1431,8 @@
   },
   "g12-ch2-example-2.33": {
     "status": "repaired",
-    "reason": "Write the unknown root with radius R and angle t. Raising to the required power multiplies its angle. Add full turns before dividing. Increasing the index by the degree repeats a direction.",
-    "sha256": "36535a71428d1758e075f63baa658cc681d9acb411b74747e7e7eb37e024f42a"
+    "reason": "Here the generating fourth root is i. The symbol used for it here has a different meaning in the questions about cube roots. Multiply successively by i to check the cycle.",
+    "sha256": "90fac165ee3aaf5cf4a636b294783893650d4aeb8b2c746c3c8ad1a91d63c3e9"
   },
   "g12-ch2-example-2.34": {
     "status": "repaired",
@@ -1452,27 +1452,27 @@
   "g12-ch2-ex2.7-q3-ii": {
     "status": "repaired",
     "reason": "Check three identical factors. The product lies in quadrant II, although its slope gives a negative inverse tangent.",
-    "sha256": "29dc08e410f45a71c5cb08ad70d260360951355212c859f7143967b3ff78f422"
+    "sha256": "3c9724d7b58c3299471c6c70339ad3146343b26ba6b5dc21cca0fbb57f95cc4b"
   },
   "g12-ch2-ex2.8-q4-i": {
     "status": "repaired",
     "reason": "Read the four rows in sign order. The first row gives the printed result. Reversing both signs preserves cosine but reverses sine. Mixed signs change the angle and need not give the printed value.",
-    "sha256": "dccdba9eceb56c6d78e654331773461fbf29cf757c6886695d4bd837afa41efa"
+    "sha256": "c04e22e6fe6aa7256cfa5acb522cd38d9ca9f5df6b23a64ec3595f7aefcacc2d"
   },
   "g12-ch2-ex2.8-q4-ii": {
     "status": "repaired",
     "reason": "Read the four rows in sign order. The first row gives the printed result. Reversing both signs preserves cosine but reverses sine. Mixed signs change the angle and need not give the printed value.",
-    "sha256": "c5e6e02f37a0f967369e3acf536d81334c2904143e0e8da007b438abb9cc1439"
+    "sha256": "c20b193b082b5bdf30fca68ce9ca76c8aacd8114b793432291bf37025d3d62f3"
   },
   "g12-ch2-ex2.8-q4-iii": {
     "status": "repaired",
     "reason": "Read the four rows in sign order. The first row gives the printed result. Reversing both signs preserves cosine but reverses sine. Mixed signs change the angle and need not give the printed value.",
-    "sha256": "1fb47991cd20d43574c4358c575e13208db39b113d4655e0859d0926ae739f99"
+    "sha256": "28a17d43978ec7938202ecf886565599ec9d2647453a1277168efca38a9b80a8"
   },
   "g12-ch2-ex2.8-q4-iv": {
     "status": "repaired",
     "reason": "Read the four rows in sign order. The first row gives the printed result. Reversing both signs preserves cosine but reverses sine. Mixed signs change the angle and need not give the printed value.",
-    "sha256": "d5b15baf3386bf7618142c52ece93301341641a3450cd43cbb8c0bede638bb84"
+    "sha256": "c5500beefa390a61c15575eab2a512006c26cdf60f9341315a64c1999b58236f"
   },
   "g12-ch2-ex2.9-q3": {
     "status": "repaired",

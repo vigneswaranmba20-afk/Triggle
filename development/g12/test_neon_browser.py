@@ -64,9 +64,8 @@ CHECK = r"""async ({id, expected, formulas, figure, held})=>{
   for(const element of main.querySelectorAll('.formula')){
     if(!element.clientWidth)continue;
     check(element.querySelector('.katex-html') && element.querySelector('math'),'KaTeX');
-    if(element.scrollWidth>element.clientWidth+1)
-      check(element.tabIndex===0 && element.getAttribute('aria-label') &&
-         ['scroll','auto'].includes(getComputedStyle(element).overflowX),'scroll');
+    check(element.scrollWidth<=element.clientWidth+1,
+          'wide equation '+element.querySelector('annotation')?.textContent);
   }
   return {errors:[...new Set(errors)],count:rendered.length};
 }"""

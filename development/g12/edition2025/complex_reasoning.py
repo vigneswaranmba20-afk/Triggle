@@ -130,8 +130,8 @@ def conjugates(n):
     n('4-q4',3,'Multiply the reciprocal equation by both denominators. The imaginary parts then cancel in the new denominator when its conjugate is used.',
       'தலைகீழிகள் உள்ள சமன்பாட்டை இரு பகுதிகளாலும் பெருக்குக. பின் இணையால் பெருக்கும்போது புதிய பகுதியின் கற்பனை உறுப்புகள் நீங்கும்.',
       r'\frac1u=\frac{7+i}{25}\Rightarrow25=u(7+i)',r'(7+i)(7-i)=7^2-i^2=50')
-    n('4-q5-i',2,'Subtract x from both sides, add iy and divide by the nonzero number twice i. This proves the reverse implication.',
-      'இருபுறமும் x ஐக் கழித்து iy ஐக் கூட்டுக. பிறகு பூச்சியமற்ற 2i ஆல் வகுக்க. இதனால் மறுதலை நிரூபிக்கப்படுகிறது.',
+    n('4-q5-i',2,'Subtract x from both sides, add iy and divide by the nonzero number «2i». This proves the reverse implication.',
+      'இருபுறமும் x ஐக் கழித்து iy ஐக் கூட்டுக. பிறகு பூச்சியமற்ற «2i» ஆல் வகுக்க. இதனால் மறுதலை நிரூபிக்கப்படுகிறது.',
       r'iy=-iy\Rightarrow iy+iy=0',r'y=\frac0{2i}=0\Rightarrow z=x\in\mathbb R',at=1,replace=1)
     n('4-q5-ii',2,'Subtraction changes both signs in the second bracket. The real parts cancel and the imaginary terms add.',
       'கழிக்கும்போது இரண்டாம் அடைப்புக்குறியின் இரு குறிகளும் மாறும். மெய்ப்பகுதிகள் நீங்கி கற்பனை உறுப்புகள் கூடும்.',
@@ -332,8 +332,8 @@ def roots(n):
       'முப்படி மூலத்தின் அடுக்குகளுக்கு மூன்றால் வகுத்த மீதியே தேவை. இரட்டிப்பாக்கும்போது இரு மீதிகளும் மாறிமாறி வருவதால் பன்னிரண்டு காரணிகள் ஆறு சோடிகளாகும்.',
       r'2\equiv-1\pmod3,\quad 2^k\equiv(-1)^k\pmod3',r'1,2,4,8\ \longrightarrow\ 1,2,1,2')
     for part,t,work in [('i',r'\pi/3','-3+4=1'),('ii',r'2\pi/3','-3+8=5'),('iii',r'3\pi/2','-3+18=15')]:
-        n('8-q9-'+part,2,'A counterclockwise rotation multiplies by a unit complex number. The exponents add. Express both angles in twelfths of π.',
-          'கடிகார எதிர்த்திசையில் சுழற்ற அலகு மட்டு மதிப்புள்ள கலப்பெண்ணால் பெருக்குக. அடுக்குகள் கூடும். இரு கோணங்களையும் π/12 இன் மடங்குகளாக எழுதுக.',
+        n('8-q9-'+part,2,'A counterclockwise rotation multiplies by a unit complex number. The exponents add. Express both angles in multiples of «\\pi/12».',
+          'கடிகார எதிர்த்திசையில் சுழற்ற அலகு மட்டு மதிப்புள்ள கலப்பெண்ணால் பெருக்குக. அடுக்குகள் கூடும். இரு கோணங்களையும் «\\pi/12» இன் மடங்குகளாக எழுதுக.',
           rf"z'=ze^{{i\theta}}=2\sqrt2e^{{i(-\pi/4+\theta)}}",
           rf'-\pi/4+{t}=({work.split("=")[0]})\pi/12',at=1)
 
@@ -393,8 +393,8 @@ def choices(note, out):
     q(10,'The minus sign applies to both terms inside the brackets. Put the real terms together and write the remaining term as a coefficient times i.',
       'அடைப்புக்குறிக்கு முன் உள்ள கழித்தல் குறி உள்ளே உள்ள இரு உறுப்புகளுக்கும் பொருந்தும். மெய் உறுப்புகளைச் சேர்த்து, எஞ்சிய உறுப்பை i இன் மடங்காக எழுதுக.',
       r'\sqrt{x^2+y^2}-x-iy=1+2i',r'\big(\sqrt{x^2+y^2}-x\big)+(-y)i=1+2i')
-    q(10,'Equal complex numbers have equal real parts and equal coefficients of i. On the left the coefficient of i is negative y. On the right it is two.',
-      'சமமான கலப்பெண்களின் மெய்ப்பகுதிகள் சமம். அவற்றில் i இன் கெழுக்களும் சமம். இடப்புறத்தில் i இன் கெழு −y. வலப்புறத்தில் அது 2.',
+    q(10,'Equal complex numbers have equal real parts and equal coefficients of i. On the left the coefficient of i is «-y». On the right it is «2».',
+      'சமமான கலப்பெண்களின் மெய்ப்பகுதிகள் சமம். அவற்றில் i இன் கெழுக்களும் சமம். இடப்புறத்தில் i இன் கெழு «-y». வலப்புறத்தில் அது «2».',
       r'\sqrt{x^2+y^2}-x=1',r'-y=2\quad\Rightarrow\quad y=-2')
     q(10,'Substitute into the real equation and add x to both sides. A square root is nonnegative, so its right side must also be nonnegative.',
       'மெய்ப்பகுதிச் சமன்பாட்டில் பிரதியிட்டு இருபுறமும் x ஐக் கூட்டுக. வர்க்கமூலம் குறையற்றது என்பதால் வலப்பக்கமும் குறையற்றதாக வேண்டும்.',
@@ -494,8 +494,8 @@ def examples(n):
     n('e4',3,'An odd power keeps the minus sign in front of the power of i. Evaluate each cube before subtracting.',
       'ஒற்றைப்படை அடுக்கில் எதிர்மக் குறி நீங்காது. கழிக்கும் முன் இரு கனங்களையும் கணக்கிடுக.',
       r'i^3=i^2i=-i,\quad(-i)^3=-i^3=i')
-    n('e5',2,'The constant term comes from distributing the entire complex multiplier over negative five i.',
-      'முழுக் கலப்பெண்ணாலும் எதிர் 5i ஐப் பெருக்குவதிலிருந்து மாறிலி உறுப்பு கிடைக்கிறது.',
+    n('e5',2,'The constant term comes from distributing the entire complex multiplier over «-5i».',
+      'முழுக் கலப்பெண்ணாலும் «-5i» ஐப் பெருக்குவதிலிருந்து மாறிலி உறுப்பு கிடைக்கிறது.',
       r'(1+4i)(-5i)=-5i-20i^2=20-5i')
     n('e5',3,'The conjugate gives a positive denominator. Expand the numerator and divide both components by seventeen.',
       'இணையால் பெருக்கும்போது பகுதி நேர்மமாகும். தொகுதியை விரித்து இரு கூறுகளையும் பதினேழால் வகுக்க.',
@@ -576,6 +576,14 @@ def examples(n):
       'எதிர்மக் கோணத்தில் கொசைன் மாறாது. சைன் குறி மாறும். முழுச் சுற்றுகளைக் கூட்டும் முன் இரு ஆயங்களையும் சரிபார்க்க.',
       r'\cos(-3\pi/4)=-1/\sqrt2,\quad \sin(-3\pi/4)=-1/\sqrt2',
       r'\sqrt2(-1/\sqrt2)=-1',at=1)
+    n('e23',2,'Adding a whole number of turns changes neither coordinate. The two principal angles therefore give the following complete families.',
+      'முழுச் சுற்றுகளைச் சேர்க்கும்போது இரு ஆயங்களும் மாறுவதில்லை. எனவே இரு முதன்மை வீச்சுகளிலிருந்தும் அனைத்து வீச்சுகளையும் பெறலாம்.',
+      r'\cos(t+2k\pi)=\cos t,\quad \sin(t+2k\pi)=\sin t',
+      r'\theta_1=-3\pi/4+2k\pi,\quad k\in\mathbb Z',
+      r'\theta_2=\pi/3+2j\pi,\quad j\in\mathbb Z',at=2)
+    n('e33',2,'Here the generating fourth root is i. The symbol used for it here has a different meaning in the questions about cube roots. Multiply successively by i to check the cycle.',
+      'இங்கு நான்காம் படி மூலங்களை உருவாக்கும் மூலம் i ஆகும். இங்கு பயன்படுத்தும் குறியீடு முப்படி மூல வினாக்களில் வேறு பொருளில் வரும். ஒவ்வொரு முறையும் i ஆல் பெருக்கிச் சுழற்சியைச் சரிபார்க்க.',
+      r'\omega=i,\quad \omega^2=i^2=-1',r'\omega^3=(-1)i=-i,\quad \omega^4=(-i)i=1')
     n('e24',1,'Check the quadrant independently by multiplying the fraction above and below by the conjugate.',
       'காற்பகுதியைத் தனியே சரிபார்க்கப் பின்னத்தின் தொகுதியையும் பகுதியையும் இணையால் பெருக்குக.',
       r'\frac{-2(1-i\sqrt3)}{1+3}=\frac{-1+i\sqrt3}{2}',r'\cos\theta=-1/2,\quad \sin\theta=\sqrt3/2',at=1)
