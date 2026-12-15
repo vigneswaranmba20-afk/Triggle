@@ -131,11 +131,12 @@ test('Cache-query proof cannot discard tests that assert the exact entry-file re
   assert(result.ids.includes('node site/tools/test_trace_gp_fola_v2_release.cjs'));
 });
 
-test('CI engine and primary workflow changes exercise TRACE in both shadow and enforced full validation', () => {
+test('CI engine, primary and TRACE workflow changes exercise TRACE in both shadow and enforced full validation', () => {
   const ctx = {sha: '1'.repeat(40), runId: '90', attempt: 1, event: 'pull_request', repository: 'owner/repo'};
   const provenance = {baseline: {sha: '2'.repeat(40), runId: '89', attempt: 1}, history: []};
   const render = 'bash site/tools/ci/tasks.sh trace-render';
-  for (const file of ['site/tools/ci/hyperdrive.cjs', '.github/workflows/smart-ci.yml']) {
+  for (const file of ['site/tools/ci/hyperdrive.cjs', '.github/workflows/smart-ci.yml',
+    '.github/workflows/trace-video-factory.yml', '.github/workflows/trace-video-publish.yml']) {
     for (const v2Mode of ['shadow', 'enforce']) {
       const plan = createPlan(ctx, provenance, 'web', {
         diffChanges: () => [edit(file)], resolveTree: () => '3'.repeat(40),

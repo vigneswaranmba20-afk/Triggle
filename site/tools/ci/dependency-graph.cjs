@@ -106,7 +106,7 @@ function classifySingleFile(change, file, ctx) {
     return {
       ruleId: 'fortress-ci-security-deps',
       tier: 'Fortress',
-      domains: /^(?:site\/tools\/ci\/|\.github\/workflows\/smart-ci\.yml$)/.test(file) ? ['media-render'] : [],
+      domains: /^(?:site\/tools\/ci\/|\.github\/workflows\/(?:smart-ci\.yml$|trace-video-))/.test(file) ? ['media-render'] : [],
       unresolved: 'CI/CD infrastructure, package lockfile, or Firestore security rules: ' + file,
       transitiveConsumers: ['all-ci-lanes', 'release-gate'],
     };
