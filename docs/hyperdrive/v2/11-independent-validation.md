@@ -116,6 +116,25 @@ tasks, would-be omitted failures, missing results, invalid evidence and required
 job outcomes. Incomplete or untrusted evidence cannot become a clean comparison.
 The report itself never authorizes release or reuse.
 
+### 7. Superseded Grade 12 jobs must release their runners
+
+During PR #686 validation, the superseded run
+[49530091647](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/49530091647)
+kept eight Grade 12 jobs running after concurrency cancellation while the newer
+run [49530596549](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/49530596549)
+was queued. The Grade 12 job used `always()` with successful planning/staging
+guards, so its condition remained true after cancellation. GitHub documents this
+behavior in its [workflow cancellation reference](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-cancellation).
+
+The job now uses `!cancelled()` and keeps every existing planning, selection and
+shared-stage prerequisite. A truth-table test evaluates the actual workflow
+condition: canceled runs stop, optional skipped staging remains valid, and failed
+planning or required staging still prevents execution. The quality job retains
+its `always()` diagnostic behavior. This changes future runs; already-running
+jobs retain their original workflow definition. The reviewed task ledger is
+unchanged, while the changed workflow intentionally receives a new toolchain
+fingerprint and fresh hosted validation.
+
 ## Reproduction and required candidate checks
 
 ```bash
