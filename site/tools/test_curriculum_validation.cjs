@@ -111,6 +111,31 @@ try {
   assert(validatePreservation(archiveSite).some(error=>/Preserved content changed/.test(error)));checks++;
   fs.writeFileSync(path.join(archiveSite,'class9-classic.html'),originalClassic+uiAddition+uiAddition);
   assert(validatePreservation(archiveSite).some(error=>/Missing or repeated audited UI addition/.test(error)));checks++;
+  // The visual hold accepts only one exact UI guard in its approved location.
+  // The original protected source hash stays authoritative.
+  fs.mkdirSync(path.join(archiveSite,'assets'),{recursive:true});
+  const playerFile=path.join(archiveSite,'assets/visual-lessons.js');
+  const playerAnchor=" if(!modal||!launcher||!video||!driveFrame)return;\n";
+  const playerGuard=" if(window.TriggleFeatureFlags?.learnThroughVisuals !== true){\n   launcher.hidden=true;\n   window.TriggleVisualPlayer={get status(){return {active:false,questionId:null,open:false}}};\n   return;\n }\n";
+  const originalPlayer="// original player\n if(!modal||!launcher||!video||!driveFrame)return;\n // protected playback implementation\n";
+  const playerManifest={baseCommit:'a'.repeat(40),files:{'assets/visual-lessons.js':{
+    sha256:crypto.createHash('sha256').update(originalPlayer).digest('hex')}}};
+  fs.writeFileSync(manifestFile,JSON.stringify(playerManifest));
+  const heldPlayer=originalPlayer.replace(playerAnchor,playerAnchor+playerGuard);
+  for(const approved of [originalPlayer,heldPlayer]){
+    fs.writeFileSync(playerFile,approved);
+    assert.deepEqual(validatePreservation(archiveSite),[]);checks++;
+  }
+  for(const corrupt of [
+    heldPlayer+'// accidental edit',
+    heldPlayer.replace('launcher.hidden=true','launcher.hidden=false'),
+    heldPlayer.replace(playerAnchor+playerGuard,playerAnchor+playerGuard+playerGuard),
+    originalPlayer+playerGuard,
+    heldPlayer.replace('protected playback implementation','changed playback implementation')
+  ]){
+    fs.writeFileSync(playerFile,corrupt);
+    assert(validatePreservation(archiveSite).some(error=>error.includes('Preserved content changed: assets/visual-lessons.js')));checks++;
+  }
   fs.writeFileSync(path.join(temporary, 'index.html'), '<a href="./missing.html">Broken</a><script src="./script.js"></script>');
   fs.writeFileSync(path.join(temporary, 'script.js'), '// fixture');
   fs.writeFileSync(path.join(temporary, 'manifest.webmanifest'), JSON.stringify({ start_url: './index.html', icons: [] }));

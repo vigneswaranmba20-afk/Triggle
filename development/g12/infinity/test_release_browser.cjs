@@ -357,8 +357,9 @@ async function check(base, engine) {
       assert.deepEqual(heldLinks, new Set(data.textbookHolds));
       for (const {route, videoIds} of fusion) {
         await go(route);
+        const enabled=await page.evaluate(()=>window.TriggleFeatureFlags?.learnThroughVisuals===true);
         assert.deepEqual(await page.locator('main [data-lesson]').evaluateAll(nodes =>
-          nodes.map(node => node.dataset.lesson).sort()), [...videoIds].sort(), route);
+          nodes.map(node => node.dataset.lesson).sort()), enabled?[...videoIds].sort():[], route);
         assert(await page.locator('main .katex').count(), route);
         assert.equal(await page.locator('main video').count(), 0, route);
       }

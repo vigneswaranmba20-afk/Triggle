@@ -100,6 +100,7 @@ function startServer() {
     // 3. Check Chapter 5 hub exercises index (6 exercises: 5.1-5.6) & Distance Formula concept video
     const ctx = await browser.newContext({ viewport: { width: 390, height: 800 } });
     const p = await ctx.newPage();
+    await p.addInitScript("(() => { let flags; Object.defineProperty(window, 'TriggleFeatureFlags', {configurable:true,get(){return flags;},set(value){flags=Object.freeze({...value,learnThroughVisuals:true});}}); })()");
     await p.goto(`${baseUrl}?class=9&chapter=g9-ch5&section=exercises`, { waitUntil: 'networkidle' });
     const exBtns = await p.locator('.hub-exercise-link').count();
     assert.equal(exBtns, 6, 'Chapter 5 hub must list all 6 exercises (5.1-5.6)');

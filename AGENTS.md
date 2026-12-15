@@ -8,6 +8,10 @@ Public access to the existing reader does not certify curriculum completeness. P
 
 For Detailed Mode and mathematics UI changes, follow the [GURU teaching standard and review register](docs/curriculum/guru/README.md). Keep its per-language decisions and route evidence current.
 
+## Temporary visual lesson hold — 15 December 2026
+
+Keep `window.TriggleFeatureFlags.learnThroughVisuals` disabled in `site/assets/media-language-policy.js` until the owner explicitly approves reactivation following his father's review. This is a single product-wide presentation flag, not a media publication or deletion decision. Preserve all video assets, manifests, playback logic, video completion storage, mathematical diagrams, interactive labs and existing grade restrictions. Never bypass this hold with a query parameter, language switch or scheduled release.
+
 ## Standing mathematics-notation requirement (user directive, 2026-11-13)
 
 **ALWAYS use ChatGPT-style mathematical typesetting in every student-facing solution (Grades 9–12, English and Tamil).** Never publish new equations as long plain strings containing `2000/9`, `√351/8`, visually detached exponents, or slash fractions. Use the offline KaTeX renderer in `site/assets/math-notation.js` with **authored structured LaTeX** (`steps[].math`, `answerMath`, and `questionMath` when needed) for true stacked fractions (`\\dfrac`), radicals (`\\sqrt{...}`), powers and indices, aligned multi-line derivations (`aligned`), and readable mobile layouts. Preserve `eq`, `answer`, original source question wording and IDs as the accessible plain-text fallback. Never infer LaTeX from prose, change maths to improve appearance, or shorten working. Long derivations should break into legible aligned lines rather than requiring horizontal page scrolling. On phones, test real rendered KaTeX glyphs, clipping, focusable formula scrolling, and answer readability at 320/390/412px; test both language interfaces, offline assets, and source/answer parity. Follow `docs/CHATGPT_STYLE_MATH_NOTATION_STANDARD.md`; failures block release. Carry this forward to every future maths batch, not only the screenshots.

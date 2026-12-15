@@ -384,6 +384,7 @@
   // Do not probe the remote R2 asset on concept open: avoid wasting mobile data
   // and avoid holding up navigation/browser tests when the CDN is slow.
   function attachStageVideo(panel,stage,lang){
+    if(window.TriggleFeatureFlags?.learnThroughVisuals !== true)return;
     const mensuration=stage?.id?.startsWith('g10-ch7-');
     const media=window.TriggleMediaLanguage?.lessonVideo(stage);
     if(!media?.src)return;

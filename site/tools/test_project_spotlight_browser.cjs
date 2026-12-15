@@ -31,6 +31,20 @@ async function run() {
     srv = await server(stage);
     browser = await chromium.launch({channel: 'chromium', ...launchOptions()});
     const page = await browser.newPage({viewport: {width: 390, height: 844}, reducedMotion: 'reduce', serviceWorkers: 'block'});
+    for(const lang of ['en','ta']){
+      await page.goto(srv.base+'/?class=10&chapter=g10-ch7&section=concepts&concept=1&lang='+lang);
+      await page.locator('.g10ch4-studio').waitFor();
+      const enabled=await page.evaluate(()=>window.TriggleFeatureFlags.learnThroughVisuals);
+      assert.equal(typeof enabled,'boolean');
+      if(!enabled){
+        assert.equal(await page.locator('.sp2-concept-video-button, .sp2-concept-video-dialog').count(),0);
+        await page.goto(srv.base+'/video-lessons/?lang='+lang+'&play='+cylinder);
+        await page.waitForURL(url=>url.pathname.endsWith('/index.html')&&url.searchParams.get('lang')===lang);
+        assert.equal(await page.locator('[data-video-card]').count(),0);
+      }
+    }
+    // Exercise the original library and player contracts in a test-only enabled browser.
+    await page.addInitScript("(() => { let flags; Object.defineProperty(window, 'TriggleFeatureFlags', {configurable:true,get(){return flags;},set(value){flags=Object.freeze({...value,learnThroughVisuals:true});}}); })()");
     const requests = [];
     const errors = [];
     page.on('request', request => requests.push(request.url()));

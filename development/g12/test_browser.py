@@ -75,6 +75,15 @@ def check_rank_video(browser, url):
     src = 'https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/prism-g12-ch1/PRISM_G12_Rank_and_Geometry.mp4'
     ctx = browser.new_context(is_mobile=True, has_touch=True, service_workers='block')
     page = ctx.new_page()
+    # Verify the disabled reader first; retain the original enabled playback checks.
+    for lang in ('en', 'ta'):
+        page.goto(url + '?lang=' + lang + '#lab-7')
+        page.locator('main[data-route="lab-7"]').wait_for()
+        enabled = page.evaluate('window.TriggleFeatureFlags.learnThroughVisuals')
+        assert isinstance(enabled, bool)
+        if not enabled:
+            expect(page.locator('.prism-lessons, .prism-progress, .prism-count')).to_have_count(0)
+    page.add_init_script("(() => { let flags; Object.defineProperty(window, 'TriggleFeatureFlags', {configurable:true,get(){return flags;},set(value){flags=Object.freeze({...value,learnThroughVisuals:true});}}); })()")
     requests, errors = [], []
     ctx.route(src, lambda route: (requests.append(route.request.url), route.abort()))
     page.on('pageerror', lambda error: errors.append(str(error)))

@@ -319,6 +319,17 @@ function validatePreservation(root = siteRoot) {
         preservedContent=Buffer.from(classic,'utf8');
       }
     }
+    // The temporary visual lesson hold is a UI gate, not a rewrite of the
+    // preserved player. Reverse only the exact owner-approved guard at its
+    // original entry point, then enforce the unchanged historical SHA-256.
+    if (relative==='assets/visual-lessons.js') {
+      const anchor=" if(!modal||!launcher||!video||!driveFrame)return;\n";
+      const guard=" if(window.TriggleFeatureFlags?.learnThroughVisuals !== true){\n   launcher.hidden=true;\n   window.TriggleVisualPlayer={get status(){return {active:false,questionId:null,open:false}}};\n   return;\n }\n";
+      const original=preservedContent.toString('utf8');
+      if(original.split(anchor+guard).length===2 && original.split(guard).length===2){
+        preservedContent=Buffer.from(original.replace(anchor+guard,anchor),'utf8');
+      }
+    }
     if (entry.uiOnlyAdditions) {
       if (relative!=='class9-classic.html'||!Array.isArray(entry.uiOnlyAdditions)||!entry.uiOnlyAdditions.length) {
         errors.push('Invalid UI-only preservation additions: '+relative); continue;

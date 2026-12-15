@@ -32,6 +32,13 @@ async function main(){
         await page.goto(url,{waitUntil:'load'});
         const plot=page.locator('.g9-distance-lab svg[data-dg-ready]');
         await plot.waitFor({state:'visible'});
+        const enabled=await page.evaluate(()=>window.TriggleFeatureFlags.learnThroughVisuals);
+        assert.equal(typeof enabled,'boolean');
+        if(!enabled) assert.equal(await page.locator('.sp2-concept-video-button, .sp2-concept-video-dialog').count(),0);
+        // Test-only enabled fixture: keep all original playback assertions.
+        await page.addInitScript("(() => { let flags; Object.defineProperty(window, 'TriggleFeatureFlags', {configurable:true,get(){return flags;},set(value){flags=Object.freeze({...value,learnThroughVisuals:true});}}); })()");
+        await page.reload({waitUntil:'load'});
+        await plot.waitFor({state:'visible'});
         assert.equal(await page.locator('.sp2-nav-button').count(),7,'The distance bookmark opens inside the seven-lesson chapter');
         assert.equal(await page.locator('.sp2-formula .katex').count(),1,'Complete radical must use KaTeX');
         assert.equal(await page.locator('.sp2-formula .mord.sqrt').count()>0,true,'Square-root notation visible');

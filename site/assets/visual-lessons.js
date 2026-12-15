@@ -3,6 +3,11 @@
  const $=id=>document.getElementById(id);
  const modal=$('visualLessonDialog'),launcher=$('visualLessonAction'),video=$('vlVideo'),driveFrame=$('vlDriveFrame');
  if(!modal||!launcher||!video||!driveFrame)return;
+ if(window.TriggleFeatureFlags?.learnThroughVisuals !== true){
+   launcher.hidden=true;
+   window.TriggleVisualPlayer={get status(){return {active:false,questionId:null,open:false}}};
+   return;
+ }
  let catalog=[],plannedIds=new Set(),selected=null,item=null,lang='en',launcherFocus=null,openedEntry=false;
  const copy={
   en:{watch:'Check out the video explanation',hide:'Hide video explanation',comingSoon:'Visual lessons · Coming soon · Human narration on the way',title:'Watch Visual Lesson',back:'Back to question',question:'Full question',speed:'Playback speed',full:'Fullscreen',download:'Download Lesson',openDrive:'Open in Google Drive',driveNotice:'This lesson is hosted on Google Drive. If playback is blocked on this device, open it directly in Google Drive.',error:'Video could not load',errorText:'Please check your connection and try again. The written solution is still available.',preparing:'Preparing your lesson…',help:'On Android Chrome, if the MP4 opens instead of saving, long-press “Download Lesson” and choose Download link.'},

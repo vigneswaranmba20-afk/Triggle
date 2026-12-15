@@ -38,7 +38,8 @@ async function checkChapter(page, base, chapter, width, lang) {
     const label = '§' + chapter.number + '.' + (i + 1) + ' ' + lang + ' at ' + width + 'px';
     if (chapter.number === 5 && i === 2) {
       assert.equal(await panel.locator('.g9-distance-lab svg').isVisible(), true, label);
-      assert.equal(await panel.locator('.sp2-concept-video-button').isVisible(), true, label);
+      const enabled=await page.evaluate(()=>window.TriggleFeatureFlags?.learnThroughVisuals===true);
+      assert.equal(await panel.locator('.sp2-concept-video-button').isVisible(), enabled, label);
     } else {
       assert.equal(await panel.locator('h4').innerText(), source.section + ' ' + source.title[lang]);
       assert.equal(await panel.locator('.sp2-stage-reference').isVisible(), true, label);
