@@ -6,6 +6,7 @@
   if(!book || book.chapterId!=='g9-ch1')return;
   const STORAGE='triggle.g9.set-path.v1';
   const selectedModes=new Map();
+  const auroraPhases=new Map(), auroraDiscoveries=new Map();
   let overlapCount=6;
   const pick=(v,l)=>typeof v==='string'?v:(v?.[l]||v?.en||'');
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -15,9 +16,9 @@
     en:{label:'YOUR SHORT LEARNING PATH',title:'Build Set Language, one idea at a time',
       intro:'Seven short explorations follow the 2025 textbook. Choose one, try it, then practise on paper. You can stop whenever you understand.',
       state:'Ideas checked on this device',learned:'learned',source:'Textbook section',enPage:'English page',taPage:'Tamil page',
-      select:'Pick an idea',try:'Try a quick check',understand:'Understand the idea',detective:'Rule Detective',hint:'One clue',why:'Why does this work?',
+      select:'Pick an idea',try:'Try a quick check',understand:'Understand the idea',detective:'Rule Detective',hint:'Hint',why:'Explanation',
       correct:'You got it. This idea is ready for paper practice.',retry:'Not yet. Try the clue, then choose again.',
-      paper:'Now put the phone down: one paper task',tryVenn:'Open the interactive Venn diagram ↓',
+      paper:'Notebook challenge',tryVenn:'Open the interactive Venn diagram ↓',
       deeper:'Harder example · Explain it one step at a time',next:'Show next reasoning step',
       finish:'All reasoning steps revealed. Check the answer on paper.',
       saved:'Only brief checkmarks are saved on this phone. No account or online tracking.',
@@ -25,7 +26,7 @@
       types:'Explore a set type',properties:'Choose a property',law:'Switch the law',
       count:'Move the common-member count',atleast:'At least one',none:'Neither',
       onlyA:'Only A',onlyB:'Only B',overlap:'Both',lawResult:'Both sides give',
-      extra:'Try a second practice question',reason:'Show the reasoning',top:'Back to learning path',
+      extra:'Another practice question',reason:'Show the reasoning',top:'Back to learning path',
       previousIdea:'Previous idea',nextIdea:'Next idea',backConcepts:'Back to concepts',position:(n,total)=>'Idea '+n+' of '+total,
       navTip:'Choose one of seven numbered ideas. The question appears directly above its answers and scrolls naturally.',
        questionLabel:'CURRENT QUESTION',nextPage:'Next page',backChapter:'Back to Chapter 1',sliderTip:'Drag left or right (or use arrow keys) to change how many students are in BOTH groups. Tap − or + to change one student at a time. Watch the numbers and equation update.',sliderFormula:(both,union,neither)=>({
@@ -38,7 +39,7 @@
       state:'இந்த சாதனத்தில் சரிபார்த்த கருத்துகள்',learned:'கற்றவை',source:'பாடநூல் பகுதி',enPage:'ஆங்கிலம் பக்கம்',taPage:'தமிழ் பக்கம்',
       select:'ஒரு கருத்தைத் தேர்ந்தெடுக்கவும்',try:'ஒரு சிறிய வினா',understand:'கருத்தைப் புரிந்துகொள்',detective:'விதியைக் கண்டறி',hint:'ஒரு குறிப்பு',why:'இது ஏன் சரி?',
       correct:'சரி! இப்போது தாளில் நீங்களே முயலலாம்.',retry:'இன்னும் இல்லை. குறிப்பைப் பார்த்து மீண்டும் முயலுங்கள்.',
-      paper:'கைப்பேசியை வைத்துவிட்டு தாளில் செய்யுங்கள்',tryVenn:'வென் பட ஆய்வகத்தைத் திறக்க ↓',
+      paper:'நோட்டுப் பயிற்சி',tryVenn:'வென் பட ஆய்வகத்தைத் திறக்க ↓',
       deeper:'கடினமான எடுத்துக்காட்டு · ஒவ்வொரு காரணப் படியாகப் பார்ப்போம்',next:'அடுத்த காரணப் படியைக் காட்டு',
       finish:'எல்லா காரணப் படிகளும் காட்டப்பட்டன. தாளில் விடையைச் சரிபார்க்கவும்.',
       saved:'சிறு சரிபார்ப்புக் குறிகள் இச்சாதனத்தில் மட்டும் சேமிக்கப்படுகின்றன. கணக்கு / இணையக் கண்காணிப்பு இல்லை.',
@@ -147,7 +148,7 @@
       const out=panel.querySelector('[data-demo]');
       if(!out)return;
       if(stage.visual==='membership'){
-        const options=[2,3,4,5,8].map(n=>[{latex:String(n),fallback:String(n)},String(n)]);
+        const options=[2,3,4,5,6,8].map(n=>[{latex:String(n),fallback:String(n)},String(n)]);
         setDemo('2',options,(n,update)=>{
           const yes=[2,4,6,8].includes(Number(n));
           const fallback=n+(yes?' ∈ A':' ∉ A');
@@ -433,6 +434,157 @@
       });
       holder.append(details);
     }
+
+    // AURORA: four small learning stages over the existing textbook-aligned
+    // lesson. Moving between stages never recreates the maths or quiz nodes.
+    // Keep the old progress key, exercises, native labs and book references.
+    function aurora(stage,index){
+      const tr=(en,ta)=>lang==='ta'?ta:en;
+      const labels=[tr('Discover','அறிமுகம்'),tr('Explore','ஆராய்'),tr('Understand','புரிந்துகொள்'),tr('Apply','பயன்படுத்து')];
+      const nextLabels=[tr('Explore the idea','கருத்தை ஆராய்'),tr('Understand the notation','குறியீடுகளைப் புரிந்துகொள்'),tr('Test yourself','பயிற்சி செய்'),index===book.stages.length-1?t.backConcepts:t.nextIdea];
+      const prompts=[
+        [tr('Imagine a collection of vehicles with exactly two wheels. Which vehicle belongs?','சரியாக இரண்டு சக்கரங்கள் கொண்ட வாகனங்களின் தொகுப்பைக் கருதுக. எந்த வாகனம் இதில் சேரும்?'),
+          [tr('Bicycle','மிதிவண்டி'),tr('Car','மகிழுந்து')],0,
+          tr('A bicycle has two wheels; a car has four. A clear rule decides membership.','மிதிவண்டியில் இரண்டு சக்கரங்கள் உள்ளன; மகிழுந்தில் நான்கு. தெளிவான விதியே உறுப்பைத் தீர்மானிக்கிறது.')],
+        [tr('The list 2, 4, 6, 8 and the rule “positive even numbers less than 10”: do they describe the same set?','2, 4, 6, 8 என்ற பட்டியலும் “10-ஐ விடச் சிறிய நேர்ம இரட்டைப்படை எண்கள்” என்ற விதியும் ஒரே கணத்தைக் குறிக்கின்றனவா?'),
+          [tr('Yes, the same set','ஆம், ஒரே கணம்'),tr('No, different sets','இல்லை, வேறு கணங்கள்')],0,
+          tr('Both descriptions identify exactly 2, 4, 6 and 8. The representation changes; the members do not.','இரண்டு முறைகளும் 2, 4, 6, 8 ஆகியவற்றையே குறிக்கின்றன. குறிப்பிடும் முறை மாறும்; உறுப்புகள் மாறாது.')],
+        [tr('Three baskets: one empty, one with an apple, and one with an apple and a pear. How many distinct kinds of fruit are in each?','மூன்று கூடைகள்: ஒன்று காலி, ஒன்றில் ஆப்பிள், இன்னொன்றில் ஆப்பிள் மற்றும் பேரிக்காய். ஒவ்வொன்றிலும் எத்தனை வகைப் பழங்கள் உள்ளன?'),
+          ['0, 1, 2','1, 2, 3'],0,
+          tr('The empty basket has zero kinds, the next has one, and the last has two. Count distinct members.','காலிக் கூடையில் 0; அடுத்ததில் 1; கடைசியில் 2 வகைகள். தனித்த உறுப்புகளை எண்ணுக.')],
+        [tr('Some students play chess, some play badminton, and some play both. Which students belong to the shared group?','சில மாணவர்கள் சதுரங்கம், சிலர் இறகுப்பந்து, சிலர் இரண்டையும் விளையாடுகின்றனர். பொதுக் குழுவில் யார் உள்ளனர்?'),
+          [tr('Only one group','ஒரு குழு மட்டும்'),tr('Both groups','இரு குழுக்களும்')],1,
+          tr('The shared group consists of students in both sets. This is their intersection.','இரு கணங்களிலும் உள்ள மாணவர்களே பொதுக் குழு. இதுவே வெட்டு.')],
+        [tr('Combine a basket of apples with a basket of pears. If you reverse the order of the baskets, do the kinds of fruit change?','ஆப்பிள், பேரிக்காய் கூடைகளைச் சேர்க்கவும். கூடைகளின் வரிசையை மாற்றினால் பழ வகைகள் மாறுமா?'),
+          [tr('They stay the same','அவை மாறாது'),tr('They change','அவை மாறும்')],0,
+          tr('Changing the order does not change the resulting set. This is the idea of commutativity.','வரிசை மாறினாலும் கிடைக்கும் கணம் மாறாது. இதுவே பரிமாற்றுப் பண்பு.')],
+        [tr('A school has two clubs. To choose students in neither club, should you keep students outside just one club or outside both?','பள்ளியில் இரண்டு மன்றங்கள் உள்ளன. எந்த மன்றத்திலும் இல்லாதவர்களைத் தேர்ந்தெடுக்க, ஒன்றிற்கு வெளியே உள்ளவர்களா அல்லது இரண்டிற்கும் வெளியே உள்ளவர்களா தேவை?'),
+          [tr('Outside just one','ஒன்றிற்கு மட்டும் வெளியே'),tr('Outside both','இரண்டிற்கும் வெளியே')],1,
+          tr('Neither club means outside A and outside B. This is the first De Morgan law.','எந்த மன்றத்திலும் இல்லை என்றால் A மற்றும் B இரண்டிற்கும் வெளியே. இதுவே முதல் டி மார்கன் விதி.')],
+        [tr('Of 30 students, 14 play chess, 11 play badminton and 6 play both. If we add 14 + 11, do we count some students twice?','30 மாணவர்களில் 14 பேர் சதுரங்கம், 11 பேர் இறகுப்பந்து, 6 பேர் இரண்டையும் விளையாடுகின்றனர். 14 + 11 எனக் கூட்டினால் சிலரை இருமுறை எண்ணுகிறோமா?'),
+          [tr('Yes','ஆம்'),tr('No','இல்லை')],0,
+          tr('The six shared students are counted twice in 14 + 11. Subtract six once.','இரு குழுக்களிலும் உள்ள 6 பேர் 14 + 11-இல் இருமுறை எண்ணப்படுகின்றனர். 6-ஐ ஒருமுறை கழிக்க வேண்டும்.')]
+      ];
+      const [prompt,choices,correct,reason]=prompts[index];
+      const nav=document.createElement('nav');
+      nav.className='aurora-nav';
+      nav.setAttribute('aria-label',tr('Learning stages','கற்றல் நிலைகள்'));
+      const discover=document.createElement('section');
+      discover.className='aurora-discover';
+      discover.innerHTML='<h5>'+esc(tr('Start with something familiar','அறிந்த ஒன்றிலிருந்து தொடங்குவோம்'))+'</h5>'+
+        '<p>'+esc(prompt)+'</p>';
+      const graphic=document.createElement('div');
+      graphic.className='aurora-discover-visual';
+      graphic.setAttribute('aria-hidden','true');
+      const svg=(body,view='0 0 320 150')=>'<svg viewBox="'+view+'" focusable="false" aria-hidden="true">'+body+'</svg>';
+      const text=(x,y,value,size=17)=>'<text x="'+x+'" y="'+y+'" font-size="'+size+'" text-anchor="middle" fill="currentColor">'+esc(value)+'</text>';
+      const circles='<circle cx="119" cy="75" r="59" class="aurora-set-a"/><circle cx="201" cy="75" r="59" class="aurora-set-b"/>'+text(85,41,'A')+text(235,41,'B');
+      if(stage.id==='set'){
+        graphic.innerHTML=svg('<g stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"><rect x="5" y="5" width="150" height="137" rx="14" class="aurora-figure-card"/><rect x="165" y="5" width="150" height="137" rx="14" class="aurora-figure-card"/><circle cx="34" cy="86" r="21"/><circle cx="122" cy="86" r="21"/><path d="M34 86 56 48 79 86 34 86M56 48h48L79 86 122 86 103 35h10M49 48h16"/><path d="M180 80 190 62 207 41h47l23 21 20 6 4 18H180Z"/><path d="m198 62 15-16h38l17 16Z"/><circle cx="205" cy="87" r="11" class="aurora-figure-card"/><circle cx="277" cy="87" r="11" class="aurora-figure-card"/></g>'+text(80,128,choices[0],12)+text(240,128,choices[1],12));
+      }else if(stage.id==='forms'){
+        graphic.innerHTML=svg('<rect x="24" y="10" width="272" height="50" rx="12" class="aurora-figure-card"/>'+text(160,42,'2, 4, 6, 8',24)+'<path d="M160 65v20m-6-6 6 6 6-6" stroke="currentColor" stroke-width="2" fill="none"/><rect x="24" y="90" width="272" height="50" rx="12" class="aurora-set-a"/>'+text(160,112,tr('Even numbers below 10','10-ஐ விடச் சிறிய இரட்டை எண்கள்'),12)+text(160,129,tr('Positive natural numbers','நேர்ம இயல் எண்கள்'),11));
+      }else if(stage.id==='types'){
+        graphic.innerHTML=svg([0,1,2].map(i=>{const x=10+i*104;return '<rect x="'+x+'" y="10" width="92" height="130" rx="13" class="aurora-figure-card"/><path d="M'+(x+15)+' 75h62l-8 37h-46Z" class="aurora-set-a"/>'+(i>0?'<circle cx="'+(x+34)+'" cy="65" r="11" class="aurora-fruit"/>':'')+(i===2?'<ellipse cx="'+(x+59)+'" cy="63" rx="10" ry="14" class="aurora-pear"/>':'')+text(x+46,130,'?');}).join(''));
+      }else if(stage.id==='properties'){
+        graphic.innerHTML=svg('<rect x="10" y="15" width="140" height="87" rx="14" class="aurora-figure-card"/><rect x="170" y="15" width="140" height="87" rx="14" class="aurora-figure-card"/>'+[43,80,117].map(x=>'<circle cx="'+x+'" cy="59" r="13" class="aurora-fruit"/>').join('')+[203,240,277].map(x=>'<ellipse cx="'+x+'" cy="59" rx="12" ry="16" class="aurora-pear"/>').join('')+'<path d="M88 120h144m-7-7 7 7-7 7M232 136H88m7-7-7 7 7 7" stroke="currentColor" stroke-width="1.8" fill="none"/>');
+      }else{
+        graphic.innerHTML=svg('<rect x="5" y="5" width="310" height="140" rx="12" class="aurora-figure-card"/>'+circles+(stage.id==='cardinality'?text(95,84,'8',22)+text(160,84,'6',22)+text(225,84,'5',22)+text(290,131,'11',17):text(160,84,'?',26)));
+      }
+      const choiceBox=document.createElement('div');choiceBox.className='aurora-discover-choices';
+      const feedback=document.createElement('p');feedback.className='aurora-discover-feedback';
+      feedback.setAttribute('role','status');feedback.setAttribute('aria-live','polite');
+      choices.forEach((choice,i)=>{
+        const button=document.createElement('button');button.type='button';button.textContent=choice;
+        button.dataset.auroraChoice=String(i);
+        button.addEventListener('click',()=>{auroraDiscoveries.set(stage.id,i);paintChoice();});
+        choiceBox.append(button);
+      });
+      function paintChoice(){
+        const selected=auroraDiscoveries.get(stage.id);
+        choiceBox.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===selected)));
+        feedback.hidden=selected===undefined;
+        if(selected!==undefined){
+          feedback.dataset.correct=String(selected===correct);
+          feedback.textContent=(selected===correct?tr('Exactly! ','சரியே! '):tr('Think about the rule. ','விதியைச் சிந்திக்கவும். '))+reason;
+        }
+      }
+      discover.append(graphic,choiceBox,feedback);paintChoice();
+      const footer=document.createElement('nav');footer.className='aurora-footer';
+      footer.setAttribute('aria-label',tr('Lesson stage navigation','கற்றல் நிலை வழிசெலுத்தல்'));
+      const back=document.createElement('button'),next=document.createElement('button');
+      back.type=next.type='button';back.textContent=tr('← Back','← பின்செல்');next.className='aurora-next';
+      footer.append(back,next);
+      const registered=new Map();
+      let phase=auroraPhases.get(stage.id)??0;
+      const locationURL=()=>new URL(window.location.href);
+      const initialURL=locationURL();
+      if(initialURL.searchParams.has('explore'))phase=1;
+      if(initialURL.hash.startsWith('#idea-'))phase=2;
+      const register=(node,number)=>{
+        if(!node)return;
+        registered.set(node,number);
+        node.classList.toggle('aurora-away',number!==phase);
+        node.dataset.auroraSection=String(number);
+      };
+      const setPhase=(number,{historyEntry=false,focus=false,part=null}={})=>{
+        if(!Number.isInteger(number)||number<0||number>3)return;
+        phase=number;auroraPhases.set(stage.id,number);
+        panel.dataset.auroraPhase=String(number);
+        for(const [node,n] of registered)node.classList.toggle('aurora-away',n!==number);
+        [...nav.children].forEach((button,i)=>{
+          button.classList.toggle('aurora-past',i<number);
+          if(i===number)button.setAttribute('aria-current','step');else button.removeAttribute('aria-current');
+        });
+        back.disabled=number===0;
+        next.textContent=nextLabels[number]+' →';
+        if(historyEntry){
+          const u=locationURL();
+          if(u.searchParams.get('chapter')==='g9-ch1'){
+            if(number===1)u.searchParams.set('explore',part||stage.id);else u.searchParams.delete('explore');
+            if(u.hash.startsWith('#idea-'))u.hash='';
+            const state={...history.state,aurora:{id:stage.id,phase:number}};
+            if(u.href!==location.href||history.state?.aurora?.phase!==number)history.pushState(state,'',u);
+          }
+        }
+        if(focus){
+          nav.children[number]?.focus({preventScroll:true});
+          nav.scrollIntoView({block:'nearest',behavior:'auto'});
+        }
+      };
+      labels.forEach((label,i)=>{
+        const button=document.createElement('button');button.type='button';
+        button.dataset.auroraStage=String(i);
+        button.innerHTML='<span aria-hidden="true"></span>'+esc(label);
+        button.addEventListener('click',()=>setPhase(i,{historyEntry:true}));
+        nav.append(button);
+      });
+      back.onclick=()=>setPhase(phase-1,{historyEntry:true,focus:true});
+      next.onclick=()=>{
+        if(phase===3){root.querySelector('[data-footer-next]').click();return;}
+        setPhase(phase+1,{historyEntry:true,focus:true});
+      };
+      panel.querySelector('.sp2-concept-heading').after(nav,discover);
+      panel.append(footer);
+      register(discover,0);
+      register(panel.querySelector('[data-demo]'),1);
+      register(panel.querySelector('.sp2-explanation'),2);
+      for(const n of panel.querySelectorAll(':scope > .sp2-recall,:scope > .sp2-paper,:scope > [data-extra-practice],:scope > [data-hard],:scope > .g10ch2-practice-link'))register(n,3);
+      // Formula and textbook reference remain available at every stage.
+      footer.after(panel.querySelector('.sp2-stage-reference'));
+      panel.aurora={
+        register,select:setPhase,
+        get phase(){return phase;},
+        restore(){
+          const u=locationURL(),state=history.state?.aurora;
+          if(u.searchParams.has('explore'))setPhase(1);
+          else if(u.hash.startsWith('#idea-'))setPhase(2);
+          else if(state?.id===stage.id)setPhase(state.phase);
+          else setPhase(0);
+        }
+      };
+      setPhase(phase);
+    }
+
     function show(index,focus=false,notify=true){
       if(index<0||index>=book.stages.length)return;
       active=index;
@@ -542,6 +694,7 @@
           panel.append(button);
         }
       }
+      aurora(stage,index);
       updateProgress();
       if(focus){
         // Keep the single Back to concepts action visible when opening an idea.
