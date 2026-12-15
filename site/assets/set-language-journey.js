@@ -518,7 +518,8 @@
       let phase=auroraPhases.get(stage.id)??0;
       const locationURL=()=>new URL(window.location.href);
       const initialURL=locationURL();
-      if(initialURL.searchParams.has('explore'))phase=1;
+      const isExploreRoute=u=>u.searchParams.get('explore')===stage.id||(stage.id==='types'&&['empty','singleton'].includes(u.searchParams.get('explore')));
+      if(isExploreRoute(initialURL))phase=1;
       if(initialURL.hash.startsWith('#idea-'))phase=2;
       const register=(node,number)=>{
         if(!node)return;
@@ -576,7 +577,7 @@
         get phase(){return phase;},
         restore(){
           const u=locationURL(),state=history.state?.aurora;
-          if(u.searchParams.has('explore'))setPhase(1);
+          if(isExploreRoute(u))setPhase(1);
           else if(u.hash.startsWith('#idea-'))setPhase(2);
           else if(state?.id===stage.id)setPhase(state.phase);
           else setPhase(0);
