@@ -135,6 +135,30 @@ jobs retain their original workflow definition. The reviewed task ledger is
 unchanged, while the changed workflow intentionally receives a new toolchain
 fingerprint and fresh hosted validation.
 
+### 8. A timed-out dependency installer must stop before retry
+
+In run [49531798489](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/49531798489),
+WebKit job [152499872370](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/49531798489/job/152499872370)
+failed during setup, before its lane tests. The first dependency installation
+reached its 240-second limit; the retry found the previous elevated `apt-get`
+process still holding the package-manager lock. The forced global Ubuntu mirror
+also took about 81 seconds to download a single 23.4 MB package.
+
+The dependency phase now runs inside a privileged, bounded process group, with
+a supervisor that remains alive through termination until descendant cleanup is
+complete. Browser archives and launch probes still run as the normal runner user.
+The shared 480-second setup budget, pinned CLIs, dependency lists, required engines
+and launch assertions remain intact. A real process-tree regression checks that a
+termination-resistant descendant cannot survive into the next attempt. No lock
+file is deleted and no unrelated process is killed.
+
+The unconditional Ubuntu mirror rewrite is removed. The runner's maintained
+[cloud mirror and fallback ordering](https://github.com/actions/runner-images/blob/main/images/ubuntu/scripts/build/configure-apt-sources.sh)
+is retained. The privilege split follows the pinned
+[Playwright dependency installer](https://github.com/microsoft/playwright/blob/v1.56.1/packages/playwright-core/src/server/registry/dependencies.ts).
+This setup failure is retained as failed evidence and requires a new complete
+hosted candidate validation; it is not converted into a passing result.
+
 ## Reproduction and required candidate checks
 
 ```bash
