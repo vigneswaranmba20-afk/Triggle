@@ -389,7 +389,9 @@ body:has(#chapterOverview[data-study="concepts"]:not([hidden]) [data-view="lesso
     .sp2-recall h5 {font-size:1.1rem!important;line-height:1.45;font-weight:700!important;margin:0 0 .5rem!important}
     .sp2-recall .sp2-question-label {display:none!important}
     .sp2-answers button {text-align:left!important;border:1px solid var(--aurora-line)!important;box-shadow:none!important;border-radius:12px!important;font-weight:550!important;min-height:48px!important}
-    .sp2-answers button[aria-pressed=true]:not(.is-correct):not(.is-wrong) {background:var(--aurora-warm)}
+    .sp2-answers button[aria-pressed=true]:not([data-answer-state]):not(.is-correct):not(.is-wrong) {background:var(--aurora-warm)}
+    .sp2-answers button[data-answer-state="correct"] {border-color:var(--text-correct,#166534)!important;background:var(--surface-correct,#f0fdf4)!important}
+    .sp2-answers button[data-answer-state="incorrect"] {border-color:var(--text-incorrect,#991b1b)!important;background:var(--surface-incorrect,#fef2f2)!important}
     .sp2-recall-actions button {border-color:var(--aurora-line)!important;background:transparent!important;font-weight:600!important;color:var(--aurora-forest)!important}
     .aurora-more,.sp2-paper,.sp2-hard {border:0!important;border-top:1px solid var(--aurora-line)!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;padding:.5rem 0!important;margin:.75rem 0!important;min-width:0}
     .aurora-more>summary {min-height:44px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-weight:650;color:var(--aurora-forest);font-size:.88rem;list-style:none}
