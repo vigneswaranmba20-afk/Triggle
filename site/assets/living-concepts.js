@@ -35,6 +35,16 @@
         '<text x="286" y="114" class="lc-number" data-lc-out-number>3</text></g>';
       wrap.append(svg,el('p','lc-vis-description',t.members));
       lab.insertBefore(wrap,controls);
+      const folio=panel.closest('[data-folio="sets"]');
+      if(folio){
+        const diagram=el('div','folio-membership-diagram');
+        svg.before(diagram);diagram.append(svg,controls);
+        const coords={2:[91,69],4:[173,69],6:[91,145],8:[173,145],3:[286,69],5:[286,145]};
+        for(const button of controls.querySelectorAll('[data-demo-mode]')){
+          const point=coords[button.dataset.demoMode];
+          if(point){button.style.setProperty('--folio-x',point[0]/330*100+'%');button.style.setProperty('--folio-y',point[1]/214*100+'%');}
+        }
+      }
       const feedback=lab.querySelector('[data-demo-output]');
       feedback.classList.add('lc-equation');
       const paint=()=>{
@@ -44,7 +54,7 @@
         wrap.querySelectorAll('[data-lc-member]').forEach(item=>{
           item.classList.toggle('lc-selected',Number(item.dataset.lcMember)===n);
         });
-        svg.setAttribute('viewBox',belongs?'-33 0 330 214':'0 0 330 214');
+        svg.setAttribute('viewBox',folio?'0 0 330 214':belongs?'-33 0 330 214':'0 0 330 214');
         wrap.querySelector('[data-lc-outsider]').setAttribute('visibility',belongs?'hidden':'visible');
         wrap.querySelector('[data-lc-out-number]').textContent=String(n);
         feedback.innerHTML=math({latex:String(n)+(belongs?'\\in A':'\\notin A'),fallback:String(n)+(belongs?' ∈ A':' ∉ A')});

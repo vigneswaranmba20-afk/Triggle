@@ -6,7 +6,7 @@
   if(!book || book.chapterId!=='g9-ch1')return;
   const STORAGE='triggle.g9.set-path.v1';
   const selectedModes=new Map();
-  const auroraPhases=new Map(), auroraDiscoveries=new Map();
+  const auroraDiscoveries=new Map();
   let overlapCount=6;
   const pick=(v,l)=>typeof v==='string'?v:(v?.[l]||v?.en||'');
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -71,6 +71,7 @@
     let active=-1;
     const root=document.createElement('section');
     root.className='sp2-journey g9-set-journey';
+    root.dataset.folio='sets';
     root.setAttribute('aria-label',t.select);
     root.innerHTML='<div class="sp2-index-view" data-index-view>'+
       '<p class="sp2-progress" role="status" aria-live="polite" data-progress></p>'+
@@ -88,6 +89,21 @@
     const nav=root.querySelector('[data-nav]'),panel=root.querySelector('[data-panel]');
     const indexView=root.querySelector('[data-index-view]'),detailView=root.querySelector('[data-detail-view]');
     const updateTop=window.TriggleOrigami.lessonNavigation(root,lang==='ta',()=>show(active-1,true));
+    const icon=d=>'<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+d+'"/></svg>';
+    const exits=document.createElement('nav');
+    exits.className='folio-exits';
+    exits.setAttribute('aria-label',lang==='ta'?'பக்க வழிசெலுத்தல்':'Page navigation');
+    const indexExit=root.querySelector('[data-back-index]');
+    indexExit.innerHTML=icon('m15 18-6-6 6-6')+'<span>'+esc(lang==='ta'?'கருத்துகள்':'Concepts')+'</span>';
+    indexExit.setAttribute('aria-label',t.backConcepts);
+    const home=document.createElement('a');
+    home.className='folio-home';home.dataset.folioHome='';home.href='./index.html';
+    home.innerHTML=icon('m3 10 9-7 9 7v10h-6v-7H9v7H3z')+'<span>'+esc(lang==='ta'?'முகப்பு':'Home')+'</span>';
+    home.addEventListener('click',e=>{
+      const target=document.getElementById('homeBtn');
+      if(target&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){e.preventDefault();target.click();}
+    });
+    exits.append(indexExit,home);detailView.prepend(exits);
     function showIndex(focus=false,notify=true){
       active=-1;
       root.dataset.view='index';
@@ -118,6 +134,10 @@
        const topNext=root.querySelector('[data-top-next]');
        topNext.textContent=active===book.stages.length-1 ? root.querySelector('[data-footer-next]').textContent : (lang==='ta'?'அடுத்த கருத்து →':'Next concept →');
        topNext.classList.toggle('is-return',active===book.stages.length-1);
+       const previous=root.querySelector('.study-top-previous');
+       if(previous){previous.setAttribute('aria-label',t.previousIdea);previous.title=t.previousIdea;previous.innerHTML=icon('m15 18-6-6 6-6');}
+       const nextLabel=active===book.stages.length-1?t.backConcepts:t.nextIdea;
+       topNext.setAttribute('aria-label',nextLabel);topNext.title=nextLabel;topNext.innerHTML=icon('m9 18 6-6-6-6');
     }
     book.stages.forEach((stage,i)=>{
       const button=window.TriggleOrigami.conceptLink(i,()=>show(i,true));button.dataset.index=String(i);
@@ -435,13 +455,9 @@
       holder.append(details);
     }
 
-    // AURORA: four small learning stages over the existing textbook-aligned
-    // lesson. Moving between stages never recreates the maths or quiz nodes.
-    // Keep the old progress key, exercises, native labs and book references.
+    // FOLIO: continuous lesson using the existing textbook-aligned content.
     function aurora(stage,index){
       const tr=(en,ta)=>lang==='ta'?ta:en;
-      const labels=[tr('Discover','அறிமுகம்'),tr('Explore','ஆராய்'),tr('Understand','புரிந்துகொள்'),tr('Apply','பயன்படுத்து')];
-      const nextLabels=[tr('Explore the idea','கருத்தை ஆராய்'),tr('Understand the notation','குறியீடுகளைப் புரிந்துகொள்'),tr('Test yourself','பயிற்சி செய்'),index===book.stages.length-1?t.backConcepts:t.nextIdea];
       const prompts=[
         [tr('Imagine a collection of vehicles with exactly two wheels. Which vehicle belongs?','சரியாக இரண்டு சக்கரங்கள் கொண்ட வாகனங்களின் தொகுப்பைக் கருதுக. எந்த வாகனம் இதில் சேரும்?'),
           [tr('Bicycle','மிதிவண்டி'),tr('Car','மகிழுந்து')],0,
@@ -466,9 +482,6 @@
           tr('The six shared students are counted twice in 14 + 11. Subtract six once.','இரு குழுக்களிலும் உள்ள 6 பேர் 14 + 11-இல் இருமுறை எண்ணப்படுகின்றனர். 6-ஐ ஒருமுறை கழிக்க வேண்டும்.')]
       ];
       const [prompt,choices,correct,reason]=prompts[index];
-      const nav=document.createElement('nav');
-      nav.className='aurora-nav';
-      nav.setAttribute('aria-label',tr('Learning stages','கற்றல் நிலைகள்'));
       const discover=document.createElement('section');
       discover.className='aurora-discover';
       discover.innerHTML='<h5>'+esc(tr('Start with something familiar','அறிந்த ஒன்றிலிருந்து தொடங்குவோம்'))+'</h5>'+
@@ -509,86 +522,58 @@
         }
       }
       discover.append(graphic,choiceBox,feedback);paintChoice();
+      // FOLIO: one continuous lesson; preserve authored practice on demand.
       const footer=document.createElement('nav');footer.className='aurora-footer';
-      footer.setAttribute('aria-label',tr('Lesson stage navigation','கற்றல் நிலை வழிசெலுத்தல்'));
+      footer.setAttribute('aria-label',tr('Concept navigation','கருத்து வழிசெலுத்தல்'));
       const back=document.createElement('button'),next=document.createElement('button');
-      back.type=next.type='button';back.textContent=tr('← Back','← பின்செல்');next.className='aurora-next';
+      back.type=next.type='button';back.innerHTML=icon('m15 18-6-6 6-6');next.className='aurora-next';
+      back.setAttribute('aria-label',index===0?t.backConcepts:t.previousIdea);back.title=back.getAttribute('aria-label');
+      next.textContent=(index===book.stages.length-1?t.backConcepts:t.nextIdea)+' →';
+      back.onclick=()=>index===0?showIndex(true):root.querySelector('[data-footer-prev]').click();
+      next.onclick=()=>root.querySelector('[data-footer-next]').click();
       footer.append(back,next);
-      const registered=new Map();
-      let phase=auroraPhases.get(stage.id)??0;
-      const locationURL=()=>new URL(window.location.href);
-      const initialURL=locationURL();
-      const isExploreRoute=u=>u.searchParams.get('explore')===stage.id||(stage.id==='types'&&['empty','singleton'].includes(u.searchParams.get('explore')));
-      const restored=history.state?.aurora;
-      if(restored?.id===stage.id&&Number.isInteger(restored.phase)&&restored.phase>=0&&restored.phase<4)phase=restored.phase;
-      if(isExploreRoute(initialURL))phase=1;
-      if(initialURL.hash.startsWith('#idea-'))phase=2;
-      const register=(node,number)=>{
+      const practice=document.createElement('button');
+      practice.type='button';practice.className='folio-practice';practice.dataset.folioPractice='';
+      practice.innerHTML='<span>'+esc(tr('Optional practice','விருப்பப் பயிற்சி'))+'</span>'+icon('m6 9 6 6 6-6');
+      const registered=new Map(),restored=history.state?.aurora;
+      let phase=restored?.id===stage.id&&restored.phase===3?3:2;
+      const optional=n=>n===0||n===3;
+      function paint(){
+        const open=phase===3;
+        practice.setAttribute('aria-expanded',String(open));
+        practice.setAttribute('aria-controls',[...registered].filter(([,n])=>optional(n)).map(([node])=>node.id).join(' '));
+        panel.dataset.auroraPhase=String(phase);
+        for(const [node,n] of registered)node.classList.toggle('aurora-away',optional(n)&&!open);
+      }
+      function register(node,number){
         if(!node)return;
-        registered.set(node,number);
-        node.classList.toggle('aurora-away',number!==phase);
-        node.dataset.auroraSection=String(number);
-      };
-      const setPhase=(number,{historyEntry=false,focus=false,part=null}={})=>{
+        registered.set(node,number);node.dataset.auroraSection=String(number);
+        if(optional(number)){if(!node.id)node.id='folio-'+stage.id+'-practice-'+registered.size;footer.before(node);}
+        paint();
+      }
+      function setPhase(number,{historyEntry=false,focus=false,part=null}={}){
         if(!Number.isInteger(number)||number<0||number>3)return;
-        phase=number;auroraPhases.set(stage.id,number);
-        panel.dataset.auroraPhase=String(number);
-        for(const [node,n] of registered)node.classList.toggle('aurora-away',n!==number);
-        [...nav.children].forEach((button,i)=>{
-          button.classList.toggle('aurora-past',i<number);
-          if(i===number)button.setAttribute('aria-current','step');else button.removeAttribute('aria-current');
-        });
-        back.disabled=number===0;
-        next.textContent=nextLabels[number]+' →';
+        phase=number===3?3:2;paint();
         if(historyEntry){
-          const u=locationURL();
+          const u=new URL(location.href);
           if(u.searchParams.get('chapter')==='g9-ch1'){
-            if(number===1)u.searchParams.set('explore',part||stage.id);else u.searchParams.delete('explore');
+            if(number===1&&part)u.searchParams.set('explore',part);else u.searchParams.delete('explore');
             if(u.hash.startsWith('#idea-'))u.hash='';
-            const state={...history.state,aurora:{id:stage.id,phase:number}};
-            // Stages are tabs within one concept, not separate pages.
-            // Keep the concept's history entry so browser Back returns to
-            // the originating exercise. The local Back button changes stages.
-            if(u.href!==location.href||history.state?.aurora?.id!==stage.id||history.state?.aurora?.phase!==number)history.replaceState(state,'',u);
+            history.replaceState({...history.state,aurora:{id:stage.id,phase}},'',u);
           }
         }
-        if(focus){
-          nav.children[number]?.focus({preventScroll:true});
-          nav.scrollIntoView({block:'nearest',behavior:'auto'});
-        }
-      };
-      labels.forEach((label,i)=>{
-        const button=document.createElement('button');button.type='button';
-        button.dataset.auroraStage=String(i);
-        button.innerHTML='<span aria-hidden="true"></span>'+esc(label);
-        button.addEventListener('click',()=>setPhase(i,{historyEntry:true}));
-        nav.append(button);
-      });
-      back.onclick=()=>setPhase(phase-1,{historyEntry:true,focus:true});
-      next.onclick=()=>{
-        if(phase===3){root.querySelector('[data-footer-next]').click();return;}
-        setPhase(phase+1,{historyEntry:true,focus:true});
-      };
-      panel.querySelector('.sp2-concept-heading').after(nav,discover);
-      panel.append(footer);
-      register(discover,0);
-      register(panel.querySelector('[data-demo]'),1);
-      register(panel.querySelector('.sp2-explanation'),2);
+        if(focus&&number===1)panel.querySelector('[data-demo]')?.scrollIntoView({block:'nearest',behavior:'auto'});
+      }
+      practice.onclick=()=>setPhase(phase===3?2:3,{historyEntry:true});
+      const explanation=panel.querySelector('.sp2-explanation'),lab=panel.querySelector('[data-demo]');
+      lab.before(explanation);panel.append(practice,footer);
+      register(explanation,2);register(lab,1);register(discover,0);
       for(const n of panel.querySelectorAll(':scope > .sp2-recall,:scope > .sp2-paper,:scope > [data-extra-practice],:scope > [data-hard],:scope > .g10ch2-practice-link'))register(n,3);
-      // Formula and textbook reference remain available at every stage.
       footer.after(panel.querySelector('.sp2-stage-reference'));
-      panel.aurora={
-        register,select:setPhase,
-        get phase(){return phase;},
-        restore(){
-          const u=locationURL(),state=history.state?.aurora;
-          if(isExploreRoute(u))setPhase(1);
-          else if(u.hash.startsWith('#idea-'))setPhase(2);
-          else if(state?.id===stage.id)setPhase(state.phase);
-          else setPhase(0);
-        }
-      };
-      setPhase(phase);
+      panel.aurora={register,select:setPhase,get phase(){return phase;},restore(){
+        const state=history.state?.aurora;setPhase(state?.id===stage.id&&state.phase===3?3:2);
+      }};
+      paint();
     }
 
     function show(index,focus=false,notify=true){
@@ -600,7 +585,7 @@
       if(notify&&typeof onConcept==='function')onConcept(index);
       const stage=book.stages[index];
       const demoTitle=({membership:t.membership,forms:t.forms,types:t.types,
-        venn:(lang==='ta'?'வென் படத்தில் செயல்பாடுகளை ஆராய்க':'Explore the Venn diagram'),properties:t.properties,demorgan:t.law,count:t.count})[stage.visual]||t.select;
+        venn:(lang==='ta'?'படத்தை மாற்ற ஒரு கணிதக் கோவையைத் தொடுக':'Tap an expression to change the diagram'),properties:t.properties,demorgan:t.law,count:t.count})[stage.visual]||t.select;
       // Keep the textbook rule unchanged; only its mobile presentation uses
       // aligned two-line KaTeX to avoid a clipped long equation.
       const visibleRule=stage.visual==='count'
@@ -633,7 +618,7 @@
         '<p class="sp2-idea">'+htmlMath(pick(stage.idea,lang))+'</p>'+
         '<p class="sp2-example">'+htmlMath(stage.visual==='venn'
           ?pick(stage.example,lang).replace(lang==='ta'?'கீழுள்ள வென் ஆய்வகத்தில் ஆராய்க.':'Explore these same sets in the interactive Venn lab below.',
-            lang==='ta'?'மேலுள்ள வென் படத்தை ஆராய்க.':'Explore the Venn diagram above.')
+            lang==='ta'?'கீழுள்ள வென் படத்தை ஆராய்க.':'Explore the Venn diagram below.')
           :pick(stage.example,lang))+'</p>'+
         '<div class="sp2-formula" role="group" aria-label="'+esc(lang==='ta'?'கணிதக் கோவை':'Mathematics expression')+'">'+htmlMath(visibleRule)+'</div>'+threeSetBridge+'</div></details>'+
         '<div class="sp2-recall"><h5>'+esc(stage.visual==='membership'?t.detective:t.try)+'</h5>'+
