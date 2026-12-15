@@ -288,6 +288,7 @@
     current=null;
     if(!/^g(?:9|10|12)-ch\d+$/.test(key)||index<0)return;
     const t=(en,tamil)=>ta?tamil:en,lang=t('en','ta');
+    const aurora=key==='g9-ch1'?panel.aurora:null;
     const tools=el('section','study-tools');
     header.after(tools);
     if(!packs.has(key))packs.set(key,loadPack(key));
@@ -372,7 +373,7 @@
           if(item.tex)section.append(formula(item.tex));
           if(item.explore){
             const go=el('button','',t('Explore ','ஆராய்க · ')+item.title[lang]);
-            go.onclick=()=>change(true,true,item.id);section.append(go);
+            go.onclick=()=>aurora?aurora.openModel?.(item.id):change(true,true,item.id);section.append(go);
           }
           target.append(section);
         }
@@ -394,6 +395,74 @@
       if(result)result.after(lead);
       else if(native&&(id==='g9-ch3-what-is-polynomial'||id==='g10-ch2-special'))native.after(lead);
       else if(lead.childElementCount)tools.append(lead);
+
+      // Sets alone use the approved AURORA sequence. Preserve all existing
+      // revision content, authored reasoning, transfer questions and deep
+      // links. No duplicate Concepts/Explore switch is mounted.
+      if(aurora){
+        tools.dataset.topic=id;
+        const extra=el('details','aurora-more');
+        extra.append(el('summary','',t('Related definitions & properties','தொடர்புடைய வரையறைகள், பண்புகள்')));
+        if(lead.childElementCount)extra.append(lead);
+        if(further.childElementCount)extra.append(further);
+        if(extra.childElementCount>1)tools.append(extra);
+        panel.querySelector('.sp2-explanation')?.after(tools);
+        aurora.register(tools,2);
+        const footer=panel.querySelector('.aurora-footer');
+        const apply=panel.querySelector('.study-apply');
+        if(apply){footer.before(apply);aurora.register(apply,3);}
+        footer.before(link);aurora.register(link,3);
+        const matches=x=>x===id||topic.ideas?.some(i=>i.explore&&i.id===x);
+        let model,modelSlot,modelDetails,lastPart;
+        if(custom){
+          modelDetails=el('details','aurora-more aurora-extra-lab');
+          modelDetails.append(el('summary','',t('Explore more set types','மேலும் கண வகைகளை ஆராய்')));
+          modelSlot=el('div','study-model');
+          modelDetails.append(modelSlot);
+          native?.after(modelDetails);
+          aurora.register(modelDetails,1);
+          const loadModel=part=>{
+            lastPart=part||id;
+            if(!model)model=import(new URL('./revision/explore.mjs',document.baseURI).href).catch(()=>null);
+            const requested=lastPart;
+            model.then(mod=>{
+              if(!modelSlot.isConnected||!modelDetails.open||lastPart!==requested)return;
+              if(!mod){modelSlot.textContent=t('The lab could not load.','ஆய்வகத்தை ஏற்ற இயலவில்லை.');return;}
+              mod.mount(modelSlot,{id,chapter,index,part:requested,t,el,formula,lang});
+            });
+          };
+          modelDetails.addEventListener('toggle',()=>{if(modelDetails.open)loadModel(lastPart||id);});
+          aurora.openModel=(part,historyEntry=true)=>{
+            aurora.select(1,{historyEntry,part,focus:historyEntry});
+            lastPart=part;
+            if(!modelDetails.open)modelDetails.open=true;else loadModel(part);
+          };
+        }
+        current={tools,restore(){
+          if(!tools.isConnected||!panel.getClientRects().length||panel.closest('[data-view="index"]'))return false;
+          const url=new URL(location.href);
+          if(!topic.route.split('?')[1].split('&').every(kv=>{
+            const [k,v]=kv.split('=');return url.searchParams.get(k)===v;
+          }))return false;
+          const requested=url.searchParams.get('explore');
+          const idea=url.hash.startsWith('#idea-')&&url.hash.slice(6);
+          if(matches(requested)){
+            aurora.select(1);
+            if(custom&&requested!==id)aurora.openModel?.(requested,false);
+          }else if(idea){
+            aurora.select(2);
+            extra.open=true;
+            document.getElementById('idea-'+idea)?.scrollIntoView();
+          }else aurora.restore();
+          return true;
+        }};
+        layout(panel,tools);
+        // Do not reset a learner's current stage when a revision pack resolves.
+        const route=new URL(location.href);
+        if(route.searchParams.has('explore')||route.hash.startsWith('#idea-'))current.restore();
+        return;
+      }
+
       if(!native&&!custom)return layout(panel,tools);
       tools.dataset.topic=id;
       const tabs=el('div','study-tabs'),lab=el('section','study-experiment');
