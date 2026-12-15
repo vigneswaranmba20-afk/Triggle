@@ -42,7 +42,7 @@ for(const lang of ['en','ta'])for(const chapter of [1,2,9]){
      assert(back&&back.y>=0&&back.y+back.height<=page.viewportSize().height,
        'Back to concepts must remain in the initial lesson viewport '+width+' '+lang);
      if(width<=430){
-       if(chapter===1) await page.locator('[data-aurora-stage="3"]').click();
+       if(chapter===1) if(await page.locator('[data-folio-practice]').getAttribute('aria-expanded')!=='true') await page.locator('[data-folio-practice]').click();
        const dock=page.locator(chapter===1?'.aurora-footer':'[data-adaptive-dock]');
        assert.equal(await dock.count(),1,'Exactly one sequential navigation dock');
        const style=await dock.evaluate(el=>({position:getComputedStyle(el).position,buttons:[...el.querySelectorAll('button')].map(b=>b.getBoundingClientRect().height)}));
@@ -125,12 +125,12 @@ for(const lang of ['en','ta'])for(const chapter of [1,2,9]){
    }
   }
   if(chapter===1){
-   await page.locator('[data-aurora-stage="2"]').click();
+   await page.locator('.sp2-explanation').waitFor({state:'visible'});
    assert(await page.locator('.sp2-explanation').isVisible(),'Understand reveals the preserved explanation');
    assert.equal(await page.locator('.sp2-explanation').count(),1,'Textbook meaning is available on demand');
    assert.equal(await page.locator('.sp2-explanation').evaluate(el=>el.open),true,'Set Language explanation is open in Understand');
    await check('AURORA Understand '+index+' '+lang+' '+width);
-   await page.locator('[data-aurora-stage="1"]').click();
+   await page.locator('[data-demo]').waitFor({state:'visible'});
    assert(await page.locator('[data-demo]').isVisible(),'Explore reveals the preserved mathematical activity');
    assert.equal(await page.locator('[data-demo]').count(),1,'Every idea retains its own interaction');
    if(index===0){
@@ -164,7 +164,7 @@ for(const lang of ['en','ta'])for(const chapter of [1,2,9]){
    }
   }
   if(chapter===1&&index===6){
-   await page.locator('[data-aurora-stage="2"]').click();
+   await page.locator('.sp2-explanation').waitFor({state:'visible'});
    const formula=await page.locator('.sp2-formula').evaluate(el=>({width:el.clientWidth,scroll:el.scrollWidth}));
    assert(formula.scroll<=formula.width+1,'Cardinality KaTeX fits without horizontal clipping '+lang+' '+width+' '+JSON.stringify(formula));
   }
@@ -194,7 +194,7 @@ for(const lang of ['en','ta'])for(const chapter of [1,2,9]){
     await page.screenshot({path:path.join(directory,'concepts-'+width+'-'+lang+'.png'),fullPage:true});
    }
   }
-  if(chapter===1) await page.locator('[data-aurora-stage="1"]').click();
+  if(chapter===1) await page.locator('[data-demo]').waitFor({state:'visible'});
   const controls=await page.locator('[data-demo-mode]').count();
   for(let i=0;i<controls;i++){
    const button=page.locator('[data-demo-mode]').nth(i);if(await button.getAttribute('data-demo-mode')==='go')continue;

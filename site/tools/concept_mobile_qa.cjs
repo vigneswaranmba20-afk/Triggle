@@ -31,7 +31,7 @@ const base=process.argv[2]||'http://localhost:3100/site/';
         }
         await page.setViewportSize({width:320,height:844});
         if(grade===9&&chapter===1){
-          await page.locator('[data-aurora-stage="1"]').click();
+          await page.locator('[data-demo]').waitFor({state:'visible'});
           for(const value of [3,2,5,6,8]){
             await page.click('[data-demo-mode="'+value+'"]');
             await settle();

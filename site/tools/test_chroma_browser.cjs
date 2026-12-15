@@ -196,7 +196,7 @@ async function checkFeedback(page, add, lang) {
   ];
   for (const [name, route, container, buttons, message, hint, reset] of fixtures) {
     await navigate(page, route);
-    if(name==='set-language check') await page.locator('[data-aurora-stage="3"]').click();
+    if(name==='set-language check') if(await page.locator('[data-folio-practice]').getAttribute('aria-expanded')!=='true') await page.locator('[data-folio-practice]').click();
     const root = page.locator(container).first();
     const result = root.locator(message);
     const options = root.locator(buttons);
