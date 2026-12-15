@@ -14,17 +14,21 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   async function geometry(){
    return page.evaluate(()=>{
     const scroller=document.querySelector('.lesson-container');
-    const footer=document.querySelector('.sp2-journey-footer');
+    const footer=document.querySelector('.g9-set-journey .aurora-footer');
     const r=footer.getBoundingClientRect(),c=scroller.getBoundingClientRect();
-    const panel=document.querySelector('.sp2-journey[data-view="lesson"] .sp2-panel');
+    const panel=document.querySelector('.g9-set-journey[data-view="lesson"] .sp2-panel');
+    const active=[...panel.querySelectorAll(':scope > [data-aurora-section]')]
+      .filter(node=>node.getClientRects().length);
+    // The new stage footer is inside the panel, after all active lesson
+    // content and before the source reference. Ignore only hidden stages.
     return {position:getComputedStyle(footer).position,top:r.top,bottom:r.bottom,
-     followsPanel:!!panel&&!!(panel.compareDocumentPosition(footer)&Node.DOCUMENT_POSITION_FOLLOWING),
-     panelBottom:panel?.getBoundingClientRect().bottom,
+     followsPanel:active.length>0&&active.every(node=>!!(node.compareDocumentPosition(footer)&Node.DOCUMENT_POSITION_FOLLOWING)),
+     panelBottom:Math.max(...active.map(node=>node.getBoundingClientRect().bottom)),
      scrollerTop:c.top,scrollerBottom:c.bottom,scrollTop:scroller.scrollTop,
      maxScroll:scroller.scrollHeight-scroller.clientHeight,
-     nextCount:footer.querySelectorAll('[data-footer-next]').length,
-     prevHeight:footer.querySelector('[data-footer-prev]').getBoundingClientRect().height,
-     nextHeight:footer.querySelector('[data-footer-next]').getBoundingClientRect().height,
+     nextCount:footer.querySelectorAll('.aurora-next').length,
+     prevHeight:footer.querySelector('button:first-child').getBoundingClientRect().height,
+     nextHeight:footer.querySelector('.aurora-next').getBoundingClientRect().height,
      pageOverflow:document.documentElement.scrollWidth>innerWidth+1};
    });
   }
@@ -42,10 +46,25 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
    for(const lang of ['en','ta']){
     await page.goto(app.base+'/index.html?class=9&chapter=g9-ch1&section=concepts');
     await page.locator(lang==='ta'?'#langTa':'#langEn').click();
-    assert.equal(await page.locator('.sp2-journey-footer:visible').count(),0,'Index has no navigation dock');
+    assert.equal(await page.locator('.aurora-footer:visible,.sp2-journey-footer:visible').count(),0,'Index has no navigation dock');
     await page.locator('.sp2-nav [data-index="1"]').click();
-    assert.equal(await page.locator('.sp2-journey-footer:visible').count(),1,'Lesson has exactly one navigation dock');
-    const nextLabel=await page.locator('[data-footer-next]').innerText();
+    assert.equal(await page.locator('.aurora-footer:visible,.sp2-journey-footer:visible').count(),1,'Lesson has exactly one navigation dock');
+    const stages=page.locator('[data-aurora-stage]');
+    assert.equal(await stages.count(),4,'Four stage controls');
+    const footer=page.locator('.aurora-footer');
+    const back=footer.locator('button:first-child');
+    const next=footer.locator('.aurora-next');
+    // Run the original scroll/focus assertions on the longer Apply stage,
+    // with actual practice and exercise links loaded.
+    await stages.nth(3).click();
+    // The chapter-level revision entry is separate from this concept's
+    // revision link. Wait for the actual Apply-stage content, not both.
+    const revision=page.locator('.g9-set-journey[data-view="lesson"] .sp2-panel > .revision-entry[data-aurora-section="3"]');
+    await revision.waitFor({state:'visible'});
+    assert.equal(await revision.count(),1,'Exactly one lesson-specific revision link in Apply');
+    assert.match(await revision.getAttribute('href'),/#forms$/,'Revision link targets this concept');
+    assert(await page.locator('.sp2-panel > .sp2-recall').isVisible());
+    const nextLabel=await next.innerText();
     assert(nextLabel.includes(lang==='ta'?'அடுத்த கருத்து':'Next idea'),
      'Next correctly says idea rather than page: '+JSON.stringify({lang,width,nextLabel,url:page.url()}));
     await page.locator('.lesson-container').evaluate(el=>el.scrollTop=0);
@@ -66,7 +85,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
       await choices.last().focus();
       await page.waitForTimeout(55);
       const positions=await page.evaluate(()=>{
-       const footer=document.querySelector('.sp2-journey-footer').getBoundingClientRect();
+       const footer=document.querySelector('.aurora-footer').getBoundingClientRect();
        const focus=document.activeElement.getBoundingClientRect();
        return {focusBottom:focus.bottom,footerTop:footer.top};
       });
@@ -81,13 +100,25 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
     const end=await geometry();
     assert(end.bottom<=end.scrollerBottom+3&&end.top>=end.scrollerTop-2,
      'Dock returns to its normal footer at page end '+JSON.stringify(end));
-    await page.locator('[data-footer-prev]').click();
+    // Stage navigation stays inside the same concept; concept navigation
+    // remains available at the top. Test both instead of the retired dock.
+    await back.click();
+    assert.equal(await stages.nth(2).getAttribute('aria-current'),'step','Back opens Understand');
+    assert.equal(new URL(page.url()).searchParams.get('concept'),'1');
+    await next.click();
+    assert.equal(await stages.nth(3).getAttribute('aria-current'),'step','Next restores Apply');
+    await page.locator('.study-top-previous').click();
     assert.equal(new URL(page.url()).searchParams.get('concept'),'0','Previous opens prior idea');
-    assert.equal(await page.locator('[data-footer-prev]').isDisabled(),true,'Previous disabled on first idea');
-    await page.locator('[data-footer-next]').click();
-    assert.equal(new URL(page.url()).searchParams.get('concept'),'1','Next opens following idea');
+    assert.equal(await page.locator('.study-top-previous').isDisabled(),true,'Previous concept disabled on first idea');
+    await stages.nth(0).click();
+    assert.equal(await back.isDisabled(),true,'Stage Back disabled on Discover');
+    await next.click();
+    assert.equal(await stages.nth(1).getAttribute('aria-current'),'step','Next opens Explore');
+    await stages.nth(3).click();
+    await next.click();
+    assert.equal(new URL(page.url()).searchParams.get('concept'),'1','Apply footer Next opens following idea');
     await page.locator('[data-back-index]').click();
-    assert.equal(await page.locator('.sp2-journey-footer:visible').count(),0,'Dock disappears on Concepts index');
+    assert.equal(await page.locator('.aurora-footer:visible,.sp2-journey-footer:visible').count(),0,'Dock disappears on Concepts index');
    }
   }
   assert.deepEqual(errors,[]);

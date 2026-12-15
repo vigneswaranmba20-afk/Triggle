@@ -42,19 +42,20 @@ for(const lang of ['en','ta'])for(const chapter of [1,2,9]){
      assert(back&&back.y>=0&&back.y+back.height<=page.viewportSize().height,
        'Back to concepts must remain in the initial lesson viewport '+width+' '+lang);
      if(width<=430){
-       const dock=page.locator('[data-adaptive-dock]');
+       if(chapter===1) await page.locator('[data-aurora-stage="3"]').click();
+       const dock=page.locator(chapter===1?'.aurora-footer':'[data-adaptive-dock]');
        assert.equal(await dock.count(),1,'Exactly one sequential navigation dock');
        const style=await dock.evaluate(el=>({position:getComputedStyle(el).position,buttons:[...el.querySelectorAll('button')].map(b=>b.getBoundingClientRect().height)}));
        assert.equal(style.position,'static',
          'Concept footer stays in normal document flow at '+width+' '+lang);
        assert(style.buttons.every(h=>h>=48),'Navigation touch targets remain at least 48px');
-       const next=await page.locator('[data-footer-next]').innerText();
+       const next=await page.locator(chapter===1?'.aurora-next':'[data-footer-next]').innerText();
        assert(next.includes(index===nav-1?(lang==='en'?'Back to concepts':'கருத்துகளுக்குத் திரும்பு'):(lang==='en'?'Next idea':'அடுத்த கருத்து')),'Correct localized Next idea / index label');
-       const followsPractice=await page.evaluate(()=>{
-         const dock=document.querySelector('[data-adaptive-dock]');
-         const panel=document.querySelector('.sp2-journey[data-view="lesson"] .sp2-panel');
+       const followsPractice=await page.evaluate(isSets=>{
+         const dock=document.querySelector(isSets?'.aurora-footer':'[data-adaptive-dock]');
+         const panel=document.querySelector(isSets?'.sp2-panel > .sp2-recall':'.sp2-journey[data-view="lesson"] .sp2-panel');
          return !!panel&&!!dock&&!!(panel.compareDocumentPosition(dock)&Node.DOCUMENT_POSITION_FOLLOWING);
-       });
+       },chapter===1);
        assert(followsPractice,'Mobile concept navigation follows the practice content in document order');
        await dock.scrollIntoViewIfNeeded();
        const bottomNav=await dock.boundingBox();
@@ -62,11 +63,11 @@ for(const lang of ['en','ta'])for(const chapter of [1,2,9]){
          'After-activity navigation is accessible when reached');
        const answer=page.locator('.sp2-panel [data-answers] button').first();
        await answer.scrollIntoViewIfNeeded();
-       const overlap=await page.evaluate(()=>{
-         const dock=document.querySelector('[data-adaptive-dock]').getBoundingClientRect();
+       const overlap=await page.evaluate(isSets=>{
+         const dock=document.querySelector(isSets?'.aurora-footer':'[data-adaptive-dock]').getBoundingClientRect();
          const target=document.activeElement?.getBoundingClientRect();
          return !!target&&target.bottom>dock.top&&target.top<dock.bottom;
-       });
+       },chapter===1);
        assert.equal(overlap,false,'Dock must not obscure focused question controls');
      }
    }
@@ -124,8 +125,13 @@ for(const lang of ['en','ta'])for(const chapter of [1,2,9]){
    }
   }
   if(chapter===1){
+   await page.locator('[data-aurora-stage="2"]').click();
+   assert(await page.locator('.sp2-explanation').isVisible(),'Understand reveals the preserved explanation');
    assert.equal(await page.locator('.sp2-explanation').count(),1,'Textbook meaning is available on demand');
-   assert.equal(await page.locator('.sp2-explanation').evaluate(el=>el.open),true,'Set Language keeps the explanation visible alongside the model');
+   assert.equal(await page.locator('.sp2-explanation').evaluate(el=>el.open),true,'Set Language explanation is open in Understand');
+   await check('AURORA Understand '+index+' '+lang+' '+width);
+   await page.locator('[data-aurora-stage="1"]').click();
+   assert(await page.locator('[data-demo]').isVisible(),'Explore reveals the preserved mathematical activity');
    assert.equal(await page.locator('[data-demo]').count(),1,'Every idea retains its own interaction');
    if(index===0){
     assert.equal(await page.locator('.lc-membership .lc-scene').count(),1,'Visual set must be present');
@@ -158,6 +164,7 @@ for(const lang of ['en','ta'])for(const chapter of [1,2,9]){
    }
   }
   if(chapter===1&&index===6){
+   await page.locator('[data-aurora-stage="2"]').click();
    const formula=await page.locator('.sp2-formula').evaluate(el=>({width:el.clientWidth,scroll:el.scrollWidth}));
    assert(formula.scroll<=formula.width+1,'Cardinality KaTeX fits without horizontal clipping '+lang+' '+width+' '+JSON.stringify(formula));
   }
@@ -187,6 +194,7 @@ for(const lang of ['en','ta'])for(const chapter of [1,2,9]){
     await page.screenshot({path:path.join(directory,'concepts-'+width+'-'+lang+'.png'),fullPage:true});
    }
   }
+  if(chapter===1) await page.locator('[data-aurora-stage="1"]').click();
   const controls=await page.locator('[data-demo-mode]').count();
   for(let i=0;i<controls;i++){
    const button=page.locator('[data-demo-mode]').nth(i);if(await button.getAttribute('data-demo-mode')==='go')continue;

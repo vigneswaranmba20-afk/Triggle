@@ -21,17 +21,18 @@ const operations=[
    for(const lang of ['en','ta']){
     await page.goto(app.base+'/index.html?class=9&chapter=g9-ch1&section=concepts&concept=3');
     await page.locator(lang==='ta'?'#langTa':'#langEn').click();
+    await page.locator('[data-aurora-stage="1"]').click();
     const svg=page.locator('.sp2-venn-svg');
     await svg.waitFor({state:'visible'});
     // Mobile concept navigation must follow the lesson, not overlay its Venn diagram.
-    const footer=page.locator('.sp2-journey[data-view="lesson"] [data-adaptive-dock]');
+    const footer=page.locator('.sp2-journey[data-view="lesson"] .aurora-footer');
     const footerLayout=await footer.evaluate(node=>{
-     const panel=node.previousElementSibling;
+     const lab=node.parentElement.querySelector('[data-demo]');
      return {
       position:getComputedStyle(node).position,
-      followsPanel:panel?.classList.contains('sp2-panel'),
+      followsPanel:!!lab&&!!(lab.compareDocumentPosition(node)&Node.DOCUMENT_POSITION_FOLLOWING),
       navTop:node.getBoundingClientRect().top,
-      panelBottom:panel?.getBoundingClientRect().bottom,
+      panelBottom:lab?.getBoundingClientRect().bottom,
       buttons:[...node.querySelectorAll('button')].map(button=>button.getBoundingClientRect().height)
      };
     });
@@ -69,6 +70,7 @@ const operations=[
     assert.equal(await page.locator('[data-math-error]').count(),0,'No math rendering errors');
     await page.goto(app.base+'/index.html?class=9&chapter=g9-ch1&section=concepts&concept=4');
     await page.locator(lang==='ta'?'#langTa':'#langEn').click();
+    await page.locator('[data-aurora-stage="1"]').click();
     const distributiveSVG=page.locator('svg[aria-labelledby="sp2-distributive-title sp2-distributive-desc"]');
     assert.equal(await distributiveSVG.isVisible(),false,'Commutative mode starts without the distributive diagram');
     for(const [key,mode,members] of [['associative','associative',['1','2','3','4']],['distributive','intersection',['2']],['distributive-union','union',['1','2','3']]]){
@@ -97,6 +99,7 @@ const operations=[
     assert.equal(await page.locator('[data-demo] .sp2-count-givens > span').count(),3,'All three sets appear before choosing a law');
     await page.goto(app.base+'/index.html?class=9&chapter=g9-ch1&section=concepts&concept=5');
     await page.locator(lang==='ta'?'#langTa':'#langEn').click();
+    await page.locator('[data-aurora-stage="2"]').click();
     const difference=page.locator('[data-set-difference]');
     const summary=page.locator('.sp2-explanation > summary');
     assert(await difference.isVisible(),'Set-difference bridge is visible in Understand the idea on entry');
@@ -108,8 +111,11 @@ const operations=[
     assert(formulas.includes('(A−B)∩(A−C)={1}'),'Removing the union keeps only 1');
     assert(formulas.includes('(A−B)∪(A−C)={1,2,3}'),'Removing the intersection keeps all three');
     await page.goto(app.base+'/index.html?class=9&chapter=g9-ch1&section=concepts&concept=0');
+    await page.locator('[data-aurora-stage="1"]').click();
     const memberButtons=page.locator('[data-demo-controls] button');
-    assert.equal(await memberButtons.locator('.katex').count(),5,'Every membership chip uses the same math font');
+    assert.equal(await memberButtons.locator('.katex').count(),6,'Every membership chip uses the same math font');
+    await page.locator('[data-demo-mode="6"]').click();
+    assert.match(await page.locator('[data-demo-output]').innerText(),/6.*∈/,'Previously omitted member 6 is selectable and belongs to A');
     await page.locator('[data-demo-mode="3"]').click();
     await page.locator('#langTa').click();
     assert.equal(await page.locator('html').getAttribute('lang'),'ta');
@@ -119,6 +125,8 @@ const operations=[
     await page.locator('#langEn').click();
     assert.equal(await page.locator('[data-demo-mode="3"]').getAttribute('aria-pressed'),'true','English keeps the selected member');
     await page.goto(app.base+'/index.html?class=9&chapter=g9-ch1&section=concepts&concept=1');
+    await page.locator('#langEn').click();
+    await page.locator('[data-aurora-stage="1"]').click();
     await page.locator('[data-demo-mode="builder"]').click();
     const symbols=page.locator('[data-demo] .sp2-venn-explain');
     assert.match(await symbols.innerText(),/ℕ.*natural numbers.*belongs to.*such that/);

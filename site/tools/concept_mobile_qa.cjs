@@ -31,7 +31,8 @@ const base=process.argv[2]||'http://localhost:3100/site/';
         }
         await page.setViewportSize({width:320,height:844});
         if(grade===9&&chapter===1){
-          for(const value of [3,2,5,8]){
+          await page.locator('[data-aurora-stage="1"]').click();
+          for(const value of [3,2,5,6,8]){
             await page.click('[data-demo-mode="'+value+'"]');
             await settle();
             assert.deepEqual(await page.locator('.lc-scene').evaluate(svg=>window.TriggleDiagramGuard.audit(svg,{discover:true}).issues),[]);

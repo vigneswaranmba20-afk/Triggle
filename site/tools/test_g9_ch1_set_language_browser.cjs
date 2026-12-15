@@ -108,9 +108,26 @@ async function run() {
       await page.locator('#chapter8QuestionConcept').click();
       assert.equal(new URL(page.url()).searchParams.get('section'), 'concepts');
       assert.equal(new URL(page.url()).searchParams.get('concept'), String(section.concept));
+      const aurora=page.locator('[data-aurora-stage]');
+      const hasAurora=await aurora.count()>0;
+      if(!live)assert.equal(await aurora.count(),4,'All four AURORA stages are mounted');
+      if(hasAurora){
+        const historyLength=await page.evaluate(()=>history.length);
+        // Switching between all four stages must not create phantom Back entries.
+        for(const phase of [0,1,2,3])await aurora.nth(phase).click();
+        assert.equal(await page.evaluate(()=>history.length),historyLength,'Stages remain on a single concept history entry');
+        assert.equal(await aurora.nth(3).getAttribute('aria-current'),'step');
+      }
       assert(await page.locator('.g10ch2-practice-link').filter({hasText:exercise}).first().isVisible());
       await page.goBack();
-      assert.equal(currentId(page), items.at(-2).id);
+      assert.equal(currentId(page), items.at(-2).id,'Browser Back returns to the originating exercise, even after stage changes');
+      if(hasAurora&&width===320&&exercise==='1.3'){
+        await page.goForward();
+        await page.locator('[data-aurora-stage="3"][aria-current="step"]').waitFor({state:'visible'});
+        assert(await page.locator('.g10ch2-practice-link').filter({hasText:exercise}).first().isVisible(),'Forward restores Apply');
+        await page.goBack();
+        assert.equal(currentId(page),items.at(-2).id);
+      }
       await page.locator('#exerciseIndexLink').click();
       assert(await page.locator('.hub-exercise-link[data-exercise="1.2"]').isVisible());
       assert.deepEqual(errors, []);
