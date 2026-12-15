@@ -48,6 +48,7 @@ test -s "$PAGES_STAGE"/sitemap.xml
 stage_g12() {
 mkdir -p "$G12_STAGE"/site "$G12_STAGE"/dashboard "$G12_SCREENSHOTS"
 cp -a site/. "$G12_STAGE"/site/
+rm -rf "$G12_STAGE"/site/tools "$G12_STAGE"/site/video-factory
 TRIGGLE_G12_PREVIEW=1 node site/tools/build_student_release.cjs "$G12_STAGE"/site
 cp index.html teacher-review.html robots.txt "$G12_STAGE"/
 cp "$G12_STAGE"/site/sitemap.xml "$G12_STAGE"/sitemap.xml

@@ -189,10 +189,14 @@ test('uncorroborated artifacts cannot alter inventory or omit setup', () => {
 
 test('gate rejects skipped, failed, cancelled, incomplete, duplicate and stale evidence', () => {
   const results = expectedJobs(plan);
+  const stageMeta = {manifestSha256: 'a'.repeat(64), sourceFingerprint: 'b'.repeat(64), fileCount: 1780};
   const records = plan.lanes.map(lane => ({
-    version: 1, id: lane.id, sha, digest, runId: '42', attempt: 1,
+    version: 2, id: lane.id, sha, digest, treeSha: plan.treeSha, toolchainFingerprint: plan.toolchainFingerprint, runId: '42', attempt: 1,
     planHash: 'hash', runner, setupClass: lane.setupClass, setupMs: 1, testMs: 2,
-    ...(independentlyStaged(lane.id) ? {preparation:{id:'g12-staged',outcome:'passed',ms:1}} : {}),
+    ...(lane.id === 'g12-stage' ? {stageArtifact: stageMeta} : {}),
+    ...(plan.g12SharedStage && (lane.id === 'g12-preview' || lane.id.startsWith('g12-preview-'))
+      ? {preparation: {id: 'g12-stage-verify', mode: 'verified-artifact', outcome: 'passed', ...stageMeta, ms: 1}}
+      : {}),
     results: lane.tests.map(id => ({id, outcome: 'passed', ms: 1})),
   }));
   verifyEvidence(plan, 'hash', records, results);
@@ -277,7 +281,7 @@ test('SOCRATES universal route registry and fail-closed data-only eligibility', 
   for(const required of ['socrates-preflight','g12-staged','pages-staged',
     'node development/g12/test_auth_security.mjs "$G12_STAGE"','npm run test:security']) assert(executed.includes(required),required);
   assert(executed.length<plan.lanes.flatMap(lane=>lane.tests).length);
-  assert.deepEqual(expectedJobs(pilot),expectedJobs(plan));
+  assert.deepEqual(expectedJobs(pilot),{...expectedJobs(plan),'g12-stage':'skipped'});
   const missing=structuredClone(pilot);
   const lane=missing.lanes.find(l=>l.id==='g12-preview');
   lane.tests=lane.tests.filter(x=>x!=='socrates-preflight');
@@ -509,46 +513,56 @@ test('TURBO browser capacity preserves exact test inventory and engine requireme
   }
 });
 
-test('TURBO full Grade 12 lanes require independent staging and exact student inventory', () => {
+test('TURBO / V2 full Grade 12 lanes require verified shared staging and exact student + SOCRATES inventory', () => {
+  const stageLane = plan.lanes.find(lane => lane.id === 'g12-stage');
   const primary = plan.lanes.find(lane => lane.id === 'g12-preview');
-  const student = plan.lanes.find(lane => lane.id === 'g12-preview-student');
-  const second = plan.lanes.find(lane => lane.id === 'g12-preview-student-2');
-  const socrates = plan.lanes.filter(lane => lane.id.startsWith('g12-preview-socrates-'));
-  assert(primary && student && second);
-  assert(primary.tests.includes('g12-staged'));
-  assert.deepEqual(socrates.map(lane => lane.tests), socratesShards.map(id => [id]));
+  const studentLanes = plan.lanes.filter(lane => lane.id === 'g12-preview-student' || lane.id.startsWith('g12-preview-student-'));
+  const socratesLanes = plan.lanes.filter(lane => lane.id.startsWith('g12-preview-socrates-'));
+  assert(stageLane && primary && studentLanes.length === 3 && socratesLanes.length === 4);
+  assert.equal(plan.g12SharedStage, true);
+  assert.deepEqual(stageLane.tests, ['g12-staged']);
+  assert.deepEqual(socratesLanes.flatMap(lane => lane.tests).sort(), [...socratesShards].sort());
   for (const [index, id] of socratesShards.entries()) {
     const task = tasks.find(task => task.id === id);
     assert(task.command.endsWith('--shard ' + (index + 1) + '/' + socratesShards.length));
   }
-  assert(student.tests.length && second.tests.length);
   const ids = require('./g12-inventory.cjs').student.map(command =>
     command.replaceAll('/tmp/samacheer-release', '"$G12_STAGE"').replaceAll('/tmp/g12-screenshots', '"$G12_SCREENSHOTS"'));
-  assert.deepEqual([...student.tests, ...second.tests].sort(), [...ids].sort());
-  assert.deepEqual([...primary.tests, ...student.tests, ...second.tests, ...socrates.flatMap(lane => lane.tests)].sort(),
-    tasks.filter(task => task.group === 'g12-preview' && task.id !== 'socrates-preflight').map(task => task.id).sort());
-  const swapped = structuredClone(plan);
-  swapped.lanes.find(lane => lane.id === student.id).tests.push(
-    swapped.lanes.find(lane => lane.id === primary.id).tests.pop());
-  assert.throws(() => verifyPlan(swapped, ctx));
+  assert.deepEqual(studentLanes.flatMap(lane => lane.tests).sort(), [...ids].sort());
+  assert.deepEqual([
+    ...stageLane.tests,
+    ...primary.tests,
+    ...studentLanes.flatMap(lane => lane.tests),
+    ...socratesLanes.flatMap(lane => lane.tests),
+  ].sort(), tasks.filter(task => task.group === 'g12-preview' && task.id !== 'socrates-preflight').map(task => task.id).sort());
+
+  const stageMeta = {manifestSha256: 'a'.repeat(64), sourceFingerprint: 'b'.repeat(64), fileCount: 1780};
   const evidence = plan.lanes.map(lane => ({
-    version:1, id:lane.id, sha, digest, runId:'42', attempt:1, planHash:'hash',
-    runner, setupClass:lane.setupClass, setupMs:1, testMs:2,
-    ...(independentlyStaged(lane.id) ? {preparation:{id:'g12-staged',outcome:'passed',ms:1}} : {}),
-    results:lane.tests.map(id => ({id,outcome:'passed',ms:1})),
+    version: 2, id: lane.id, sha, digest, treeSha: plan.treeSha, toolchainFingerprint: plan.toolchainFingerprint, runId: '42', attempt: 1, planHash: 'hash',
+    runner, setupClass: lane.setupClass, setupMs: 1, testMs: 2,
+    ...(lane.id === 'g12-stage' ? {stageArtifact: stageMeta} : {}),
+    ...(lane.id === 'g12-preview' || lane.id.startsWith('g12-preview-')
+      ? {preparation: {id: 'g12-stage-verify', mode: 'verified-artifact', outcome: 'passed', ...stageMeta, ms: 1}}
+      : {}),
+    results: lane.tests.map(id => ({id, outcome: 'passed', ms: 1})),
   }));
   verifyEvidence(plan, 'hash', evidence, expectedJobs(plan));
-  for (const id of [student.id, second.id, ...socrates.map(lane => lane.id)]) {
-    for (const invalid of [undefined, {id:'g12-staged',outcome:'failed',ms:1}, {id:'wrong',outcome:'passed',ms:1}]) {
+  for (const id of [primary.id, ...studentLanes.map(l => l.id), ...socratesLanes.map(l => l.id)]) {
+    for (const invalid of [
+      undefined,
+      {id: 'g12-stage-verify', mode: 'verified-artifact', outcome: 'failed', ...stageMeta, ms: 1},
+      {id: 'g12-stage-verify', mode: 'verified-artifact', outcome: 'passed', manifestSha256: '0'.repeat(64), sourceFingerprint: stageMeta.sourceFingerprint, ms: 1},
+      {id: 'wrong', outcome: 'passed', ms: 1},
+    ]) {
       const broken = structuredClone(evidence);
       broken.find(record => record.id === id).preparation = invalid;
       assert.throws(() => verifyEvidence(plan, 'hash', broken, expectedJobs(plan)));
     }
   }
   const duplicate = structuredClone(plan);
-  duplicate.lanes.find(lane => lane.id === second.id).tests.push(student.tests[0]);
+  duplicate.lanes.find(lane => lane.id === studentLanes[1].id).tests.push(studentLanes[0].tests[0]);
   assert.throws(() => verifyPlan(duplicate, ctx));
   const missing = structuredClone(plan);
-  missing.lanes.find(lane => lane.id === socrates[0].id).tests = [];
+  missing.lanes.find(lane => lane.id === socratesLanes[0].id).tests = [];
   assert.throws(() => verifyPlan(missing, ctx));
 });

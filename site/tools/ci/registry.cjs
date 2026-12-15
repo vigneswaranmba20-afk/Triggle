@@ -50,6 +50,7 @@ add('core', 'python3 -m py_compile site/tools/trace_video_factory.py site/tools/
 add('core', 'python3 site/tools/trace_video_factory.py self-test --lesson g10-ch2-ap-sum',
   1, ['media'], ['site/tools/trace_video_factory.py', 'site/video-factory/']);
 add('core', 'bash ' + taskScript + ' trace-render', 60, ['media-render'], ['site/tools/trace_video_', 'site/video-factory/']);
+add('core', 'node tools/test_launchpad_android.cjs', 2, ['android'], ['android/', 'capacitor.config.json', 'tools/', 'site/assets/android-']);
 
 for (const command of scriptCommands('test')) {
   const area = domain(command);

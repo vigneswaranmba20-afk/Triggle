@@ -18,6 +18,8 @@ permissions:
 
 env:
   HYPERDRIVE_FORCE_FULL: ${{ vars.HYPERDRIVE_FORCE_FULL }}
+  # Default strictly to shadow mode until independent review approves production activation.
+  HYPERDRIVE_V2_MODE: ${{ vars.HYPERDRIVE_V2_MODE || 'shadow' }}
 
 concurrency:
   group: triggle-quality-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}-${{ inputs.audit || 'default' }}
@@ -30,6 +32,7 @@ jobs:
     permissions:
       contents: read
       actions: read
+      pull-requests: read
     outputs:
       matrix: ${{ steps.plan.outputs.matrix }}
       g12matrix: ${{ steps.plan.outputs.g12matrix }}
@@ -37,13 +40,19 @@ jobs:
       release: ${{ steps.plan.outputs.release }}
       targeted: ${{ steps.plan.outputs.targeted }}
       socrates: ${{ steps.plan.outputs.socrates }}
+      run_browser: ${{ steps.plan.outputs.run_browser }}
+      run_g12: ${{ steps.plan.outputs.run_g12 }}
+      g12_shared_stage: ${{ steps.plan.outputs.g12_shared_stage }}
+      v2_mode: ${{ steps.plan.outputs.v2_mode }}
+      v2_tier: ${{ steps.plan.outputs.v2_tier }}
+      strategy: ${{ steps.plan.outputs.strategy }}
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
           persist-credentials: false
-      - name: Verify planner, registry and fail-closed gate
-        run: node --test site/tools/ci/hyperdrive.test.cjs
+      - name: Verify planner, V2 dependency graph, failure-injection suite and fail-closed gate
+        run: node --test site/tools/ci/hyperdrive.test.cjs site/tools/ci/hyperdrive-v2.test.cjs
       - name: Fail early on Grade 12 syntax errors
         run: python3 development/g12/socrates_preflight.py --syntax-only
       - id: plan
@@ -91,9 +100,54 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
+  g12-stage:
+    name: Build verified Grade 12 stage artifact
+    needs: plan
+    if: needs.plan.outputs.g12_shared_stage == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - run: echo "LANE_STARTED_MS=$(date +%s%3N)" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/download-artifact@v4
+        with:
+          name: hyperdrive-plan-${{ github.run_attempt }}
+          path: ${{ runner.temp }}
+      - run: npm ci
+      - name: Build single immutable candidate Grade 12 stage with SHA-256 manifest
+        env:
+          EXPECTED_PLAN_HASH: ${{ needs.plan.outputs.plan_hash }}
+        run: node site/tools/ci/hyperdrive.cjs run "$RUNNER_TEMP/plan.json" g12-stage "$RUNNER_TEMP/evidence.json"
+      - uses: actions/upload-artifact@v4
+        if: success() || failure()
+        with:
+          name: hyperdrive-evidence-${{ github.run_attempt }}-g12-stage
+          path: ${{ runner.temp }}/evidence.json
+          if-no-files-found: error
+          retention-days: 14
+      - name: Upload verified immutable Grade 12 stage artifact for downstream preview lanes
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: g12-stage-artifact-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/g12-stage/g12-stage-manifest.json
+            ${{ runner.temp }}/g12-stage/g12-stage.tar.gz
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
+
   full-browser:
     name: Full Chromium/WebKit regression - ${{ matrix.id }}
     needs: plan
+    if: needs.plan.outputs.run_browser == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 55
     strategy:
@@ -117,7 +171,13 @@ jobs:
       - run: npm ci
       - name: Verify TURBO provisioning and worker contracts
         run: node --test site/tools/ci/turbo-technology.test.cjs
-      - name: Install only required headless browsers
+      - name: Cache pinned Playwright browser binaries
+        if: ${{ !matrix.pagesOnly }}
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-v2-${{ runner.os }}-ubuntu2404-${{ matrix.engine }}-${{ hashFiles('package-lock.json') }}
+      - name: Install and probe required headless browsers
         if: ${{ !matrix.pagesOnly }}
         env:
           ENGINE: ${{ matrix.engine }}
@@ -205,12 +265,17 @@ jobs:
 
   g12-preview:
     name: Grade 12 published preview integrity - ${{ matrix.id }}
-    needs: plan
+    needs: [plan, g12-stage]
+    if: >-
+      always() &&
+      needs.plan.result == 'success' &&
+      needs.plan.outputs.run_g12 == 'true' &&
+      (needs.plan.outputs.g12_shared_stage != 'true' || needs.g12-stage.result == 'success')
     runs-on: ubuntu-24.04
     timeout-minutes: 28
     strategy:
       fail-fast: false
-      max-parallel: 15
+      max-parallel: 10
       matrix: ${{ fromJSON(needs.plan.outputs.g12matrix) }}
     steps:
       - run: echo "LANE_STARTED_MS=$(date +%s%3N)" >> "$GITHUB_ENV"
@@ -225,11 +290,27 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Cache pinned Python verification wheels
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: pip-v2-${{ runner.os }}-ubuntu2404-py312-sympy1.14.0-pw1.56.0
+      - name: Cache pinned Playwright full Chromium binary
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-v2-${{ runner.os }}-ubuntu2404-full-py1.56.0-${{ hashFiles('package-lock.json') }}
       - uses: actions/download-artifact@v4
         with:
           name: hyperdrive-plan-${{ github.run_attempt }}
           path: ${{ runner.temp }}
-      - name: Install pinned verification tools
+      - name: Download immutable Grade 12 stage artifact for isolated verification
+        if: needs.plan.outputs.g12_shared_stage == 'true'
+        uses: actions/download-artifact@v4
+        with:
+          name: g12-stage-artifact-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/g12-stage-download
+      - name: Install and verify pinned tools
         run: |
           python -m pip install sympy==1.14.0 playwright==1.56.0
           npm ci
@@ -240,6 +321,8 @@ jobs:
           EXPECTED_PLAN_HASH: ${{ needs.plan.outputs.plan_hash }}
           CHROMIUM_PATH: ''
           LANE: ${{ matrix.id }}
+          G12_STAGE_ARCHIVE: ${{ needs.plan.outputs.g12_shared_stage == 'true' && format('{0}/g12-stage-download/g12-stage.tar.gz', runner.temp) || '' }}
+          G12_STAGE_MANIFEST: ${{ needs.plan.outputs.g12_shared_stage == 'true' && format('{0}/g12-stage-download/g12-stage-manifest.json', runner.temp) || '' }}
         run: node site/tools/ci/hyperdrive.cjs run "$RUNNER_TEMP/plan.json" "$LANE" "$RUNNER_TEMP/evidence.json"
       - uses: actions/upload-artifact@v4
         if: success() || failure()
@@ -267,12 +350,13 @@ jobs:
 
   quality:
     name: Triggle quality gate
-    needs: [plan, core, full-browser, security, g12-preview, android-audit]
+    needs: [plan, core, g12-stage, full-browser, security, g12-preview, android-audit]
     if: always()
     runs-on: ubuntu-24.04
     permissions:
       contents: read
       actions: read
+      pull-requests: read
     steps:
       - name: Require successful planning before reading evidence
         env:
