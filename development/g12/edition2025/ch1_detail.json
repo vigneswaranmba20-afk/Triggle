@@ -528,7 +528,8 @@
       ]
     },
     "1": {
-      "ta": "«x_1, x_2, x_3, x_4» மிகை முழு எண்கள் எனக் கொண்டு «x_1 C_5H_8 + x_2 O_2 = x_3 CO_2 + x_4 H_2O» என எழுதுக. C, H, O அணுக்களின் எண்ணிக்கையை இருபுறமும் சமப்படுத்துக."
+      "en": "Count the atoms of each element on both sides.",
+      "ta": "ஒவ்வொரு தனிமத்தின் அணுக்களையும் இருபுறமும் எண்ணுக."
     },
     "3": {
       "en": "Find the smallest positive integer coefficients.",
@@ -562,7 +563,12 @@
   },
   "g12-ch1-example-1.10": {
     "2": {
-      "ta": "ஒத்த உறுப்புகளைப் பூச்சியத்திற்குச் சமப்படுத்துக. முதலில் «27 + 3x = 0 \\implies x = -9». இதைப் பிரதியிட «22 + 4(-9) + y = 0 \\implies y = 14»."
+      "en": "Equate corresponding entries to zero.",
+      "ta": "ஒத்த உறுப்புகளைப் பூச்சியத்திற்குச் சமப்படுத்துக."
+    },
+    "3": {
+      "en": "Find the inverse using the matrix equation.",
+      "ta": "அணிச் சமன்பாட்டைப் பயன்படுத்தி நேர்மாறு அணியைக் காண்க."
     }
   },
   "g12-ch1-example-1.11": {

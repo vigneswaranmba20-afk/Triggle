@@ -17,7 +17,7 @@ PREFIX = 'g12-ch1-'
 
 
 def expr(tex):
-    word = tex.replace(r'\lambda','L').replace(r'\mu','U').replace(' ','')
+    word = tex.translate(str.maketrans('ABCD','abcd')).replace(r'\lambda','L').replace(r'\mu','U').replace(' ','')
     word = re.sub(r'x_([1-4])',lambda m:'abcd'[int(m[1])-1],word)
     if not re.fullmatch(r'[0-9abcdkLUxyz()+*/-]+',word):
         raise ValueError(tex)
@@ -198,6 +198,68 @@ class TeacherReview(unittest.TestCase):
                 last = matrices(self.stages(key)[1]['math'][1])[0]
                 self.assertEqual(s.solve(last[1,1]*last[2,2],k),[-2,1])
                 self.assertEqual(s.expand(last[2,2]+(k-1)*(k+2)),0)
+
+    def test_last_pivot_factorisation(self):
+        for part in ('i','ii','iii'):
+            key = 'ex1.6-q2-'+part
+            pivot = matrices(self.stages(key)[1]['math'][1])[0][2,2]
+            split,check = self.notes[key][2]
+            self.assertEqual((split['at'],split['replaceCount'],check['at']),(2,2,4))
+            self.assertEqual(split['math'][:3],['2-k-k^2=2-2k+k-k^2','=2(1-k)+k(1-k)','=(1-k)(2+k)'])
+            for line in split['math']+check['math'][:2]:
+                for term in line.split('='):
+                    if term:
+                        self.assertEqual(s.expand(expr(term.replace('^','**'))-pivot),0)
+            self.assertEqual(check['math'][2],'(1-k)(k+2)=0')
+            self.assertEqual(s.solve(pivot,k),[-2,1])
+            self.assertEqual(check['math'][-1],r'k=1\quad\lor\quad k=-2')
+
+    def test_atom_conservation(self):
+        for key,counts,solution,totals in [
+            ('ex1.7-q3',[[2,0,0,-1],[6,0,-2,0],[0,2,-1,-2]],[2,7,6,4],[4,12,14]),
+            ('example-1.39',[[5,0,-1,0],[8,0,0,-2],[0,2,-2,-1]],[1,7,5,4],[5,8,14])]:
+            start,*elements,combined = self.notes[key][1]
+            self.assertEqual(start['replaceCount'],len(self.stages(key)[0]['math']))
+            self.assertIn(r'\longrightarrow',start['math'][0])
+            self.assertEqual([b['en'] for b in elements],['Carbon','Hydrogen','Oxygen'])
+            raw,simple = zip(*(b['math'] for b in elements),strict=True)
+            for line,row in zip(raw,counts,strict=True):
+                self.assertEqual(line.count('0'),row.count(0))
+            for lines in (raw,simple):
+                self.assertEqual(decode(lines,'abcd'),M(counts).row_join(s.zeros(3,1)))
+            self.assertEqual(combined['math'][:3],list(simple))
+            system = combined['math'][3:]
+            if key=='example-1.39':
+                self.assertEqual(system[1:3],['8x_1-2x_4=0',r'\xrightarrow{\div 2}\ 4x_1-x_4=0'])
+                system = [system[0],'4x_1-x_4=0',system[-1]]
+            augmented = matrices(self.stages(key)[1]['math'][0])[0]
+            self.assertEqual(decode(system,'abcd'),augmented)
+            self.assertEqual(augmented.rank(),3)
+            self.assertEqual(augmented[:,:4]*M(solution),s.zeros(3,1))
+            self.assertEqual(s.gcd_list(solution),1)
+            self.assertEqual(M(counts)[:,:2]*M(solution[:2]),M(totals))
+            self.assertEqual(-M(counts)[:,2:]*M(solution[2:]),M(totals))
+
+    def test_matrix_polynomial(self):
+        key = 'example-1.10'
+        a = matrices(self.rows[key]['prompt'][0]['en'])[0]
+        product,relation = self.notes[key][1]
+        self.assertEqual(matrices(product['math'][-1]),[a*a])
+        symbolic,substitution,expanded = relation['math']
+        self.assertEqual(symbolic,'A^2+xA+yI_2=O_2')
+        self.assertEqual(matrices(substitution),[a*a,a,s.eye(2),s.zeros(2)])
+        x,y = s.symbols('x y')
+        entries = a*a+x*a+y*s.eye(2)
+        left,right = expanded.split('=')
+        rows = left.removeprefix(r'\begin{bmatrix}').removesuffix(r'\end{bmatrix}').split(r'\\')
+        self.assertEqual(M([[expr(cell) for cell in row.split('&')] for row in rows]),entries)
+        self.assertEqual(matrices(right),[s.zeros(2)])
+        conditions = self.notes[key][2][0]['math']
+        self.assertEqual([expr(line.split('=')[0]) for line in conditions],list(entries))
+        self.assertTrue(all(line.endswith('=0') for line in conditions))
+        self.assertEqual(s.solve(list(entries),(x,y)),{x:-9,y:14})
+        self.assertEqual(a.det(),14)
+        self.assertEqual((9*s.eye(2)-a)/14,a.inv())
 
     def test_witnesses(self):
         z=(U-9)/(L-5)
