@@ -396,7 +396,7 @@
       else if(native&&(id==='g9-ch3-what-is-polynomial'||id==='g10-ch2-special'))native.after(lead);
       else if(lead.childElementCount)tools.append(lead);
 
-      // Sets alone use the approved AURORA sequence. Preserve all existing
+      // Sets alone use the approved FOLIO flow. Preserve all existing
       // revision content, authored reasoning, transfer questions and deep
       // links. No duplicate Concepts/Explore switch is mounted.
       if(aurora){
@@ -406,7 +406,7 @@
         if(lead.childElementCount)extra.append(lead);
         if(further.childElementCount)extra.append(further);
         if(extra.childElementCount>1)tools.append(extra);
-        panel.querySelector('.sp2-explanation')?.after(tools);
+        panel.querySelector('[data-demo]')?.after(tools);
         aurora.register(tools,2);
         const footer=panel.querySelector('.aurora-footer');
         const apply=panel.querySelector('.study-apply');

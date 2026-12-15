@@ -415,3 +415,51 @@ body:has(#chapterOverview[data-study="concepts"]:not([hidden]) [data-view="lesso
     }
   }
 }
+
+/* AURORA FOLIO — Graphite & Brass, scoped to the native Grade 9 Sets reader. */
+@layer textbook {
+ #chapterOverview[data-study="concepts"] .g9-set-journey[data-folio="sets"] {
+  --folio-graphite:var(--text-primary,#181b20);
+  --folio-brass:var(--brand-gold,#b79253);
+  --folio-paper:var(--surface-page,#f7f6f2);
+  --folio-tint:var(--bond-tint,#f3f0e9);
+  --folio-line:var(--bond-border,#d7d4cc);
+  --folio-control:var(--control-border,#7a7470);
+  .sp2-detail-view {min-width:0}
+  .folio-exits {position:sticky;top:0;z-index:4;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:4px 0 6px;background:var(--folio-paper);border-bottom:1px solid var(--folio-line)}
+  .folio-exits :is(button,a) {display:inline-flex!important;align-items:center;justify-content:center;gap:6px;min-height:48px!important;min-width:48px;padding:0 9px!important;line-height:1.3;font-size:.84rem!important;font-weight:650;border:1px solid var(--folio-control)!important;border-radius:10px!important;background:var(--surface-content,#fff)!important;color:var(--folio-graphite)!important;text-decoration:none!important;box-shadow:none!important;white-space:normal;text-align:center}
+  .folio-exits svg,.aurora-footer svg,.folio-practice svg,.study-lesson-navigation svg {flex:none}
+  .folio-exits :is(button,a):focus-visible,.folio-practice:focus-visible {outline:3px solid var(--text-navigation,#6e2933);outline-offset:2px}
+  .sp2-concept-heading h4 {font-family:Georgia,Cambria,serif!important;font-size:clamp(1.55rem,6vw,2.2rem)!important;line-height:1.28!important;letter-spacing:-.025em;font-weight:500!important;color:var(--folio-graphite)!important}
+  &:lang(ta) .sp2-concept-heading h4 {font-family:inherit!important;font-size:clamp(1.25rem,5vw,1.8rem)!important;font-weight:650!important;letter-spacing:normal}
+  .study-lesson-navigation {display:flex!important;justify-content:space-between;gap:10px!important}
+  .study-lesson-navigation :is(.study-top-previous,.sp2-top-next) {display:grid!important;place-items:center;min-width:48px!important;min-height:48px!important;max-width:64px;padding:4px!important;border-radius:10px!important;color:var(--folio-graphite)!important;background:var(--surface-content,#fff)!important;border:1px solid var(--folio-control)!important}
+  .study-lesson-navigation .sp2-top-next {background:var(--folio-graphite)!important;color:white!important;border-color:var(--folio-graphite)!important;box-shadow:inset 0 -3px 0 var(--folio-brass)!important}
+  .sp2-explanation {margin:.65rem 0 1rem!important}
+  .sp2-explanation-body {font-weight:400;line-height:1.7}
+  .sp2-formula {border:0!important;border-left:2px solid var(--folio-brass)!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+  .sp2-demo {border-radius:0!important;border-block:1px solid var(--folio-line)!important}
+  .sp2-demo-title {font-weight:650!important;color:var(--folio-graphite)!important;margin-bottom:.5rem!important}
+  .sp2-demo-controls:has(>button[data-demo-mode]) {display:flex!important;flex-wrap:wrap;gap:4px!important;padding:4px!important;border:1px solid var(--folio-control)!important;border-radius:13px!important;background:var(--folio-tint)!important}
+  .sp2-demo-controls > button[data-demo-mode] {flex:1 1 auto;min-width:0;min-height:48px!important;padding:5px 7px!important;white-space:normal;color:var(--folio-graphite)!important;background:var(--surface-content,#fff)!important;border:1px solid var(--folio-control)!important;border-radius:9px!important;font-weight:650!important;box-shadow:none!important}
+  .sp2-demo-controls > button[data-demo-mode][aria-pressed=true] {background:var(--folio-graphite)!important;color:white!important;border-color:var(--folio-graphite)!important;box-shadow:inset 0 -3px 0 var(--folio-brass)!important}
+  .sp2-demo-controls > button[data-demo-mode][aria-pressed=true] :is(.katex,.triggle-math,math) {color:inherit!important}
+  .sp2-venn-controls:has(>button[data-demo-mode]) {display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px!important;padding:3px!important}
+  .sp2-venn-controls > button[data-demo-mode] {padding:4px 1px!important;font-size:clamp(.79rem,3.5vw,1.12rem)!important;white-space:nowrap!important}
+  .sp2-venn-controls .katex {font-size:1em!important}
+  .sp2-demo-output {background:transparent!important;box-shadow:none!important;border:0!important;border-top:1px solid var(--folio-line)!important;border-radius:0!important}
+  .sp2-demo:has(.folio-membership-diagram) > .sp2-demo-title {display:none!important}
+  .folio-membership-diagram {position:relative;width:100%;aspect-ratio:330/214;min-width:0}
+  .folio-membership-diagram .lc-scene {display:block;width:100%!important;height:100%!important;max-height:none!important;margin:0!important}
+  .folio-membership-diagram :is([data-lc-member],[data-lc-outsider]) {opacity:0}
+  .folio-membership-diagram .sp2-demo-controls:has(>button[data-demo-mode]) {position:absolute;inset:0;display:block!important;padding:0!important;margin:0!important;background:transparent!important;border:0!important;pointer-events:none}
+  .folio-membership-diagram .sp2-demo-controls > button[data-demo-mode] {pointer-events:auto;position:absolute;left:var(--folio-x);top:var(--folio-y);transform:translate(-50%,-50%);width:48px!important;height:48px!important;min-width:48px!important;padding:0!important;border-radius:50%!important}
+  .folio-practice {display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;min-height:48px;padding:8px 0;margin:.8rem 0 .2rem;border:0;border-top:1px solid var(--folio-line);border-radius:0;background:transparent;color:var(--text-secondary,#525b62);font:inherit;font-size:.86rem;font-weight:650;text-align:left}
+  .folio-practice[aria-expanded=true] svg {transform:rotate(180deg)}
+  .aurora-away {display:none!important}
+  .aurora-footer {border-top:1px solid var(--folio-line)!important;grid-template-columns:48px minmax(0,1fr)!important}
+  .aurora-footer button:first-child {display:grid;place-items:center;padding:0!important;border-radius:10px!important;color:var(--folio-graphite)!important}
+  .aurora-footer .aurora-next {background:var(--folio-graphite)!important;color:white!important;border-color:var(--folio-graphite)!important;box-shadow:inset 0 -3px 0 var(--folio-brass)!important;border-radius:10px!important}
+  .sp2-nav-button {box-shadow:none!important;border-radius:0!important;border-width:0 0 1px!important}
+ }
+}

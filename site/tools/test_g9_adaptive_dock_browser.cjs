@@ -49,14 +49,16 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
     assert.equal(await page.locator('.aurora-footer:visible,.sp2-journey-footer:visible').count(),0,'Index has no navigation dock');
     await page.locator('.sp2-nav [data-index="1"]').click();
     assert.equal(await page.locator('.aurora-footer:visible,.sp2-journey-footer:visible').count(),1,'Lesson has exactly one navigation dock');
-    const stages=page.locator('[data-aurora-stage]');
-    assert.equal(await stages.count(),4,'Four stage controls');
+    const practice=page.locator('[data-folio-practice]');
+    assert.equal(await page.locator('[data-aurora-stage]').count(),0,'No mandatory stage controls');
+    assert.equal(await practice.getAttribute('aria-expanded'),'false','Practice closed by default');
+    assert(await page.locator('[data-demo]').isVisible(),'Interactive mathematics is immediately available');
     const footer=page.locator('.aurora-footer');
     const back=footer.locator('button:first-child');
     const next=footer.locator('.aurora-next');
     // Run the original scroll/focus assertions on the longer Apply stage,
     // with actual practice and exercise links loaded.
-    await stages.nth(3).click();
+    await practice.click();
     // The chapter-level revision entry is separate from this concept's
     // revision link. Wait for the actual Apply-stage content, not both.
     const revision=page.locator('.g9-set-journey[data-view="lesson"] .sp2-panel > .revision-entry[data-aurora-section="3"]');
@@ -100,25 +102,22 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
     const end=await geometry();
     assert(end.bottom<=end.scrollerBottom+3&&end.top>=end.scrollerTop-2,
      'Dock returns to its normal footer at page end '+JSON.stringify(end));
-    // Stage navigation stays inside the same concept; concept navigation
-    // remains available at the top. Test both instead of the retired dock.
+    // The single footer moves directly between concepts, without extra stages.
     await back.click();
-    assert.equal(await stages.nth(2).getAttribute('aria-current'),'step','Back opens Understand');
-    assert.equal(new URL(page.url()).searchParams.get('concept'),'1');
-    await next.click();
-    assert.equal(await stages.nth(3).getAttribute('aria-current'),'step','Next restores Apply');
-    await page.locator('.study-top-previous').click();
     assert.equal(new URL(page.url()).searchParams.get('concept'),'0','Previous opens prior idea');
     assert.equal(await page.locator('.study-top-previous').isDisabled(),true,'Previous concept disabled on first idea');
-    await stages.nth(0).click();
-    assert.equal(await back.isDisabled(),true,'Stage Back disabled on Discover');
+    assert.equal(await page.locator('[data-folio-practice]').getAttribute('aria-expanded'),'false','New idea starts with no practice chain');
     await next.click();
-    assert.equal(await stages.nth(1).getAttribute('aria-current'),'step','Next opens Explore');
-    await stages.nth(3).click();
-    await next.click();
-    assert.equal(new URL(page.url()).searchParams.get('concept'),'1','Apply footer Next opens following idea');
+    assert.equal(new URL(page.url()).searchParams.get('concept'),'1','Next opens following idea');
+    assert(await page.locator('[data-folio-home]').isVisible(),'Explicit Home exit');
     await page.locator('[data-back-index]').click();
     assert.equal(await page.locator('.aurora-footer:visible,.sp2-journey-footer:visible').count(),0,'Dock disappears on Concepts index');
+    await page.locator('.sp2-nav [data-index="1"]').click();
+    await page.locator('[data-folio-home]').click();
+    assert(!new URL(page.url()).searchParams.has('chapter'),'Home exits the concept reader');
+    await page.goBack();
+    await page.locator('[data-folio-home]').waitFor({state:'visible'});
+    assert.equal(new URL(page.url()).searchParams.get('concept'),'1','Back restores the concept after Home');
    }
   }
   assert.deepEqual(errors,[]);

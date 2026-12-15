@@ -39,7 +39,7 @@ async function checkChapter(page, base, chapter, lang, width) {
     assert.equal(new URL(page.url()).searchParams.get('concept'), String(number), label);
     await setLanguage(page, lang);
 
-    if (chapter === 1) await panel.locator('[data-aurora-stage="1"]').click();
+    if (chapter === 1) await panel.locator('[data-demo]').waitFor({state:'visible'});
     const controls = panel.locator('[data-demo-controls] button, .g9a-choices button, .g9m-choices button');
     const unselected = controls.and(panel.locator('button[aria-pressed="false"]'));
     if (await unselected.count()) {
@@ -60,7 +60,7 @@ async function checkChapter(page, base, chapter, lang, width) {
       await options.first().click();
       assert.notEqual(await panel.locator('.g9a-feedback').first().innerText(), feedback, label);
     } else {
-      if (chapter === 1) await panel.locator('[data-aurora-stage="3"]').click();
+      if (chapter === 1) if(await panel.locator('[data-folio-practice]').getAttribute('aria-expanded')!=='true') await panel.locator('[data-folio-practice]').click();
       const answers = panel.locator('.sp2-answers').first().locator('button');
       const feedback = panel.locator('[data-feedback]');
       await answers.nth((stage.correct + 1) % 3).click();
