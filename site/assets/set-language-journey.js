@@ -625,7 +625,7 @@
       // complement excludes only their common lens. Use the actual native geometry.
       const dsvg=lab.querySelector('.lc-demorgan svg');
       if(dsvg){
-        const ns='http://www.w3.org/2000/svg',defs=document.createElementNS(ns,'defs');
+        const ns=dsvg.namespaceURI,defs=document.createElementNS(ns,'defs');
         defs.innerHTML='<clipPath id="folio-d-a"><circle cx="131" cy="90" r="62"/></clipPath>'+
           '<mask id="folio-d-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="330" height="198"><rect width="330" height="198" fill="white"/><circle cx="131" cy="90" r="62" fill="black"/><circle cx="199" cy="90" r="62" fill="black"/></mask>'+
           '<mask id="folio-d-nonintersection" maskUnits="userSpaceOnUse" x="0" y="0" width="330" height="198"><rect width="330" height="198" fill="white"/><g clip-path="url(#folio-d-a)"><circle cx="199" cy="90" r="62" fill="black"/></g></mask>';
