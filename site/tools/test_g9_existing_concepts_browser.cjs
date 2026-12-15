@@ -15,7 +15,7 @@ const setLanguage = (page, lang) => page.locator(lang === 'ta' ? '#langTa' : '#l
 
 async function checkChapter(page, base, chapter, lang, width) {
   const { path, total } = chapters[chapter];
-  const route = base + '?class=9&chapter=g9-ch' + chapter;
+  const route = base + '?class=9&chapter=g9-ch' + chapter + (chapter===1?'&conceptView=reference':'');
   await page.goto(route, { waitUntil: 'domcontentloaded' });
   await setLanguage(page, lang);
   await page.locator('button[data-hub-section="concepts"]').click();

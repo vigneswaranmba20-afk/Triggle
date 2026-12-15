@@ -35,22 +35,52 @@ const OUT=path.resolve('screenshots/g9-neon-qa');
               await page.evaluate(()=>document.fonts.ready);
               assert.equal(new URL(page.url()).searchParams.get('concept'),String(i),label+' deep link stable');
               if(chapter==='g9-ch1'){
-                const practice=hub.locator('[data-folio-practice]');
-                assert.equal(await hub.locator('[data-aurora-stage]').count(),0,label+' no mandatory stage navigation');
-                assert(await hub.locator('[data-demo]').isVisible(),label+' immediate interactive maths');
-                assert(await hub.locator('.sp2-explanation').isVisible(),label+' immediate explanation');
-                assert.equal(await practice.getAttribute('aria-expanded'),'false',label+' optional practice closed');
-                assert(!await hub.locator('.sp2-panel > .sp2-recall').isVisible(),label+' no mandatory quiz');
-                assert(await hub.locator('[data-folio-home]').isVisible(),label+' explicit Home exit');
-                assert(await hub.locator('[data-back-index]').isVisible(),label+' explicit Concepts exit');
-                for(const open of [true,false]){
-                  await practice.click();
-                  assert.equal(await practice.getAttribute('aria-expanded'),String(open),label+' optional practice toggle');
-                  assert.equal(await hub.locator('.sp2-panel > .sp2-recall').isVisible(),open,label+' practice visibility');
-                  assert(await hub.locator('[data-demo]').isVisible(),label+' core maths remains visible');
-                  assert(await hub.evaluate(el=>[...el.querySelectorAll('.folio-exits button,.folio-exits a,.folio-practice,.aurora-footer button')].every(b=>b.getBoundingClientRect().height>=47.5)),label+' 48px navigation targets');
-                  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),label+' fits viewport');
+                const reader=hub.locator('[data-concept-view="compact"]');
+                await reader.waitFor();
+                assert.equal(await reader.locator('.folio-compact-header').count(),1,label+' exactly one header');
+                assert.equal(await reader.locator('.folio-exits,[data-folio-home],[data-folio-practice],.sp2-explanation,.sp2-recall,.study-tools,.study-position,.aurora-footer').count(),0,label+' no redundant lesson content');
+                assert.equal(await reader.locator('.concept-crumbs:visible,.sp2-journey-footer:visible').count(),0,label+' no duplicate navigation');
+                assert(await reader.locator('.folio-formula').isVisible(),label+' formula');
+                assert(await reader.locator('[data-demo]').isVisible(),label+' visualization');
+                assert(await reader.locator('[data-demo-output]').isVisible(),label+' result');
+                const fits=async()=>{
+                  await page.evaluate(()=>document.fonts.ready);
+                  const bounds=await reader.evaluate(node=>{
+                    const lab=node.querySelector('[data-demo]').getBoundingClientRect(),header=node.querySelector('.folio-compact-header').getBoundingClientRect();
+                    return {top:header.top,bottom:lab.bottom,viewport:innerHeight,
+                      controls:[...node.querySelectorAll('.folio-compact-header button,[data-demo-controls] button')].filter(e=>e.getClientRects().length).map(e=>({h:e.getBoundingClientRect().height,w:e.getBoundingClientRect().width})),
+                      forest:getComputedStyle(node.querySelector('[data-top-next]')).backgroundColor};
+                  });
+                  assert(bounds.top>=-1&&bounds.bottom<=bounds.viewport+1,label+' entire concept in viewport '+JSON.stringify(bounds));
+                  assert(bounds.controls.every(x=>x.h>=47.5&&x.w>=40),label+' accessible controls '+JSON.stringify(bounds.controls));
+                  assert.equal(bounds.forest,'rgb(55, 78, 60)',label+' Grade 12 forest');
                   assert.equal(await page.locator('[data-math-error]').count(),0,label+' valid maths');
+                  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),label+' no horizontal overflow');
+                };
+                await fits();
+                const options=reader.locator('[data-demo-mode]');
+                for(let k=0;k<await options.count();k++){
+                  const button=options.nth(k);await button.click();
+                  assert.equal(await button.getAttribute('aria-pressed'),'true',label+' control responds');
+                  const mode=await button.getAttribute('data-demo-mode');
+                  const answer=(await reader.locator('[data-demo-output]').innerText()).replace(/\s+/g,'');
+                  assert(answer,label+' live result');
+                  if(i===0)assert(answer.includes(['2','4','6','8'].includes(mode)?'∈':'∉'));
+                  if(i===3)assert(answer.includes(({union:'{1,2,3,4,5,6}',intersection:'{3,5}',difference:'{1,2}',complement:'{4,6,7}',symmetric:'{1,2,4,6}'})[mode]));
+                  if(i===5){
+                    assert.equal(await reader.locator('[data-folio-region]').getAttribute('mask'),mode==='union'?'url(#folio-d-outside)':'url(#folio-d-nonintersection)');
+                    assert.equal(await reader.locator('.lc-highlight').count(),mode==='union'?2:5);
+                    assert(answer.includes(mode==='union'?'{5,6}':'{1,2,4,5,6}'));
+                  }
+                  await fits();
+                }
+                if(i===6){
+                  const slider=reader.locator('#sp2-overlap-control');
+                  await slider.evaluate(el=>{el.value='8';el.dispatchEvent(new Event('input',{bubbles:true}));});
+                  assert.equal(await reader.locator('[data-lc-both]').textContent(),'8');
+                  assert.equal(await reader.locator('[data-lc-only-a]').textContent(),'6');
+                  assert.equal(await reader.locator('[data-lc-only-b]').textContent(),'3');
+                  await fits();
                 }
               }
               const metrics=await hub.evaluate(el=>{
@@ -74,7 +104,7 @@ const OUT=path.resolve('screenshots/g9-neon-qa');
               assert(metrics.labs.every(x=>x.background===(chapter==='g9-ch1'?'rgb(243, 240, 233)':'rgba(122, 140, 167, 0.055)')),label+' approved chapter lab tint: '+JSON.stringify(metrics.labs));
               assert(metrics.controls.every(x=>x.height>=45.5),label+' touch controls >=46px: '+JSON.stringify(metrics.controls.filter(x=>x.height<45.5)));
               assert(metrics.pageWidth<=metrics.viewport+1,label+' no horizontal page overflow: '+JSON.stringify(metrics));
-              assert.equal(metrics.footerPosition,'static',label+' footer remains in document flow');
+              if(chapter!=='g9-ch1')assert.equal(metrics.footerPosition,'static',label+' footer remains in document flow');
               assert.equal(metrics.errors,0,label+' no math render errors');
               if(chapter==='g9-ch1'&&lang==='ta'&&width===320){
                 const bounds=await hub.locator('.g9-set-journey .study-lesson-navigation').evaluate(el=>{
@@ -109,13 +139,11 @@ const OUT=path.resolve('screenshots/g9-neon-qa');
                 assert(Math.abs(top.leftY-top.rightY)<8,label+' Tamil nav has one row: '+JSON.stringify(top));
                 assert(top.rightLeft<=top.outerRight,label+' Tamil next link stays inside card');
               }
-              if(chapter==='g9-ch1'||chapter==='g9-ch2'){
-                if(chapter==='g9-ch1') await hub.locator('[data-demo]').waitFor({state:'visible'});
+              if(chapter==='g9-ch2'){
                 const summary=hub.locator('details.sp2-explanation > summary, details.rnlab-pitfall > summary').first();
                 assert(await summary.count()>=1,label+' explanation is an interactive disclosure');
                 const affordance=await summary.evaluate(el=>getComputedStyle(el,'::before').content);
                 assert(affordance.includes('▸'),label+' disclosure arrow must be visible: '+affordance);
-                if(chapter==='g9-ch1') await hub.locator('[data-demo]').waitFor({state:'visible'});
               }
               const selected=(SAMPLES[chapter]||[]).includes(i);
               const capture=(width===390&&selected)||

@@ -10,7 +10,7 @@ async function check(label){await page.evaluate(()=>document.fonts.ready);await 
 }
 for(const width of [320,360,393,430]){await page.setViewportSize({width,height:852});
 for(const lang of ['en','ta'])for(const chapter of [1,2,9]){
- await page.goto(app.base+'/index.html?class=9&chapter=g9-ch'+chapter+'&section=concepts');await page.locator(lang==='en'?'#langEn':'#langTa').click();
+ await page.goto(app.base+'/index.html?class=9&chapter=g9-ch'+chapter+'&section=concepts'+(chapter===1?'&conceptView=reference':''));await page.locator(lang==='en'?'#langEn':'#langTa').click();
  const nav=await page.locator('.sp2-nav [data-index]').count();
  if([1,2,9].includes(chapter)){
   assert.equal(nav,chapter===1?7:chapter===2?8:5,'All chapter concepts remain available on the index');

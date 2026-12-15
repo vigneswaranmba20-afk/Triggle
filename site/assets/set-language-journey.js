@@ -69,9 +69,13 @@
     // Each visit to Concepts starts at an index. The URL's ?concept=N
     // alone selects a lesson, so browser navigation and language changes work.
     let active=-1;
+    // Normal lessons are concise; preserve the original reference reader for deep links and audit.
+    const route=new URL(location.href);
+    const compact=route.searchParams.get('conceptView')!=='reference'&&!route.searchParams.has('explore')&&!route.hash.startsWith('#idea-');
     const root=document.createElement('section');
     root.className='sp2-journey g9-set-journey';
     root.dataset.folio='sets';
+    root.dataset.conceptView=compact?'compact':'reference';
     root.setAttribute('aria-label',t.select);
     root.innerHTML='<div class="sp2-index-view" data-index-view>'+
       '<p class="sp2-progress" role="status" aria-live="polite" data-progress></p>'+
@@ -88,8 +92,22 @@
     container.append(root);
     const nav=root.querySelector('[data-nav]'),panel=root.querySelector('[data-panel]');
     const indexView=root.querySelector('[data-index-view]'),detailView=root.querySelector('[data-detail-view]');
-    const updateTop=window.TriggleOrigami.lessonNavigation(root,lang==='ta',()=>show(active-1,true));
+    const updateTop=compact?()=>{}:window.TriggleOrigami.lessonNavigation(root,lang==='ta',()=>show(active-1,true));
     const icon=d=>'<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+d+'"/></svg>';
+    if(compact){
+      const header=root.querySelector('.sp2-detail-navigation');
+      header.classList.add('folio-compact-header');
+      const identity=header.querySelector('[data-back-index]');
+      identity.classList.add('folio-identity');
+      identity.innerHTML='<strong>'+esc(lang==='ta'?'கணங்கள்':'Sets')+'</strong><small>'+esc(lang==='ta'?'9 ஆம் வகுப்பு · அத்தியாயம் 1':'Class 9 · Chapter 1')+'</small>';
+      identity.setAttribute('aria-label',lang==='ta'?'கணங்கள்: கருத்துப் பட்டியலைத் திறக்க':'Sets: choose a concept');
+      const previous=document.createElement('button');previous.type='button';previous.className='study-top-previous';
+      previous.onclick=()=>show(active-1,true);
+      const count=header.querySelector('[data-journey-index]');count.className='study-lesson-count';
+      const controls=document.createElement('nav');controls.className='study-lesson-navigation';
+      controls.setAttribute('aria-label',lang==='ta'?'கருத்து வழிசெலுத்தல்':'Concept navigation');
+      controls.append(previous,count,header.querySelector('[data-top-next]'));header.append(controls);
+    }else{
     const exits=document.createElement('nav');
     exits.className='folio-exits';
     exits.setAttribute('aria-label',lang==='ta'?'பக்க வழிசெலுத்தல்':'Page navigation');
@@ -104,6 +122,7 @@
       if(target&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){e.preventDefault();target.click();}
     });
     exits.append(indexExit,home);detailView.prepend(exits);
+    }
     function showIndex(focus=false,notify=true){
       active=-1;
       root.dataset.view='index';
@@ -127,7 +146,7 @@
         button.setAttribute('aria-current',active>=0&&Number(button.dataset.index)===active?'step':'false');
         button.querySelector('.sp2-done-mark').textContent=done.has(stage.id)?'✓':'';
       });
-      if(active>=0)root.querySelector('[data-journey-index]').textContent=t.position(active+1,book.stages.length);
+      if(active>=0)root.querySelector('[data-journey-index]').textContent=compact?((active+1)+' / '+book.stages.length):t.position(active+1,book.stages.length);
       root.querySelector('[data-footer-prev]').disabled=active===0;
        root.querySelector('[data-footer-next]').textContent=active===book.stages.length-1?t.backConcepts+' →':t.nextIdea+' →';
        root.querySelector('[data-footer-next]').classList.toggle('is-return',active===book.stages.length-1);
@@ -135,7 +154,7 @@
        topNext.textContent=active===book.stages.length-1 ? root.querySelector('[data-footer-next]').textContent : (lang==='ta'?'அடுத்த கருத்து →':'Next concept →');
        topNext.classList.toggle('is-return',active===book.stages.length-1);
        const previous=root.querySelector('.study-top-previous');
-       if(previous){previous.setAttribute('aria-label',t.previousIdea);previous.title=t.previousIdea;previous.innerHTML=icon('m15 18-6-6 6-6');}
+       if(previous){previous.disabled=active<=0;previous.setAttribute('aria-label',t.previousIdea);previous.title=t.previousIdea;previous.innerHTML=icon('m15 18-6-6 6-6');}
        const nextLabel=active===book.stages.length-1?t.backConcepts:t.nextIdea;
        topNext.setAttribute('aria-label',nextLabel);topNext.title=nextLabel;topNext.innerHTML=icon('m9 18 6-6-6-6');
     }
@@ -576,6 +595,101 @@
       paint();
     }
 
+
+    function compactLesson(stage,index){
+      const title=panel.querySelector('.sp2-concept-heading');
+      const names={
+        en:['Set Membership','Forms of a Set','Types of Sets','Set Operations','Laws of Sets',"De Morgan's Laws",'Cardinality'],
+        ta:['கண உறுப்புகள்','கணத்தைக் குறிப்பிடும் முறைகள்','கண வகைகள்','கணச் செயல்கள்','கணப் பண்புகள்','டி மார்கன் விதிகள்','ஆதி எண்']
+      };
+      title.querySelector('h4').textContent=names[lang][index];
+      const lab=panel.querySelector('[data-demo]'),controls=lab.querySelector('[data-demo-controls]'),result=lab.querySelector('[data-demo-output]');
+      const formula=document.createElement('div');formula.className='sp2-formula folio-formula';
+      formula.setAttribute('role','group');formula.setAttribute('aria-label',lang==='ta'?'சூத்திரம்':'Formula');
+      const eq=(latex,fallback)=>htmlMath({latex,fallback});
+      const selected=()=>controls.querySelector('[aria-pressed="true"]')?.dataset.demoMode;
+      const model=document.createElement('div');model.className='folio-model';model.hidden=true;
+      const graphic=(body,label)=>'<svg class="folio-scene" viewBox="0 0 320 155" role="img" aria-label="'+esc(label)+'">'+body+'</svg>';
+      const dot=(x,y,value)=>'<g><circle cx="'+x+'" cy="'+y+'" r="17" class="folio-dot"/><text x="'+x+'" y="'+(y+5)+'" text-anchor="middle" class="folio-digit">'+esc(value)+'</text></g>';
+      const oval='<ellipse class="folio-boundary" cx="160" cy="77" rx="142" ry="57"/>';
+      const setLabel=(en,ta)=>lang==='ta'?ta:en;
+      const ops={union:['A\\cup B','A ∪ B'],intersection:['A\\cap B','A ∩ B'],difference:['A\\setminus B','A − B'],complement:["A^{\\prime}","A′"],symmetric:['A\\triangle B','A △ B']};
+      const properties={
+        commutative:['A\\cup B=B\\cup A','A ∪ B = B ∪ A','1,2,3'],
+        associative:['(A\\cup B)\\cup C=A\\cup(B\\cup C)','(A ∪ B) ∪ C = A ∪ (B ∪ C)','1,2,3,4'],
+        distributive:['A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)','A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C)','2'],
+        'distributive-union':['A\\cup(B\\cap C)=(A\\cup B)\\cap(A\\cup C)','A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C)','1,2,3']
+      };
+      const setTypes={empty:['n(\\varnothing)=0','n(∅) = 0'],single:['n(A)=1','n(A) = 1'],finite:['n(A)=3','n(A) = 3'],infinite:['\\mathbb N','ℕ'],subset:['A\\subseteq B','A ⊆ B'],equivalent:['n(A)=n(B)','n(A) = n(B)']};
+      // The union complement excludes both circles; the intersection
+      // complement excludes only their common lens. Use the actual native geometry.
+      const dsvg=lab.querySelector('.lc-demorgan svg');
+      if(dsvg){
+        const ns='http://www.w3.org/2000/svg',defs=document.createElementNS(ns,'defs');
+        defs.innerHTML='<clipPath id="folio-d-a"><circle cx="131" cy="90" r="62"/></clipPath>'+
+          '<mask id="folio-d-outside" maskUnits="userSpaceOnUse" x="0" y="0" width="330" height="198"><rect width="330" height="198" fill="white"/><circle cx="131" cy="90" r="62" fill="black"/><circle cx="199" cy="90" r="62" fill="black"/></mask>'+
+          '<mask id="folio-d-nonintersection" maskUnits="userSpaceOnUse" x="0" y="0" width="330" height="198"><rect width="330" height="198" fill="white"/><g clip-path="url(#folio-d-a)"><circle cx="199" cy="90" r="62" fill="black"/></g></mask>';
+        dsvg.prepend(defs);
+        const shade=document.createElementNS(ns,'rect');
+        for(const [k,v] of Object.entries({x:'9',y:'8',width:'312',height:'180',rx:'12',class:'folio-region-fill','data-folio-region':''}))shade.setAttribute(k,v);
+        dsvg.querySelector('.lc-universe').after(shade);
+      }
+      function paint(){
+        const mode=selected();model.hidden=true;
+        if(stage.visual==='membership'){
+          formula.innerHTML=eq('A=\\{2,4,6,8\\}','A = {2, 4, 6, 8}');
+        }else if(stage.visual==='forms'){
+          formula.innerHTML=eq('E=\\{2,4,6,8\\}','E = {2, 4, 6, 8}');
+          model.hidden=false;
+          model.innerHTML=graphic(oval+'<text class="folio-digit" x="31" y="45">E</text>'+['2','4','6','8'].map((v,i)=>dot(55+i*70,77,v)).join(''),setLabel('Set E contains the same four elements','E கணத்தில் அதே நான்கு உறுப்புகள் உள்ளன'));
+        }else if(stage.visual==='types'){
+          formula.innerHTML=eq(...(setTypes[mode]||setTypes.empty));model.hidden=false;
+          let shape,label;
+          if(mode==='subset'){
+            shape='<ellipse class="folio-boundary" cx="160" cy="77" rx="142" ry="61"/><ellipse class="folio-subset" cx="128" cy="77" rx="82" ry="39"/><text class="folio-digit" x="32" y="42">B</text><text class="folio-digit" x="72" y="65">A</text>'+dot(111,83,'1')+dot(161,83,'3')+dot(248,77,'2');
+            label=setLabel('A contains 1 and 3, inside B containing 1, 2 and 3','1, 3 உள்ள A கணம் 1, 2, 3 உள்ள B கணத்தின் உட்கணம்');
+          }else if(mode==='equivalent'){
+            shape='<rect class="folio-boundary" x="14" y="30" width="138" height="92" rx="24"/><rect class="folio-boundary" x="168" y="30" width="138" height="92" rx="24"/>'+dot(52,76,'a')+dot(112,76,'b')+dot(208,76,'1')+dot(268,76,'2');
+            label=setLabel('Two different sets have two members each','இரு வேறுபட்ட கணங்களிலும் இரண்டு உறுப்புகள் உள்ளன');
+          }else if(mode==='infinite'){
+            shape='<path d="M22 77H295m-12-9 12 9-12 9" class="folio-axis"/>'+dot(48,77,'1')+dot(104,77,'2')+dot(160,77,'3')+'<text class="folio-digit" x="221" y="80">…</text>';
+            label=setLabel('Natural numbers continue without end','இயல் எண்கள் முடிவின்றித் தொடர்கின்றன');
+          }else{
+            const members=mode==='single'?['7']:mode==='finite'?['1','2','3']:[];
+            shape=oval+'<text class="folio-digit" x="32" y="45">A</text>'+members.map((v,i)=>dot(160+(i-(members.length-1)/2)*65,77,v)).join('');
+            label=setLabel('Set has '+members.length+' members','கணத்தில் '+members.length+' உறுப்புகள் உள்ளன');
+          }
+          model.innerHTML=graphic(shape,label);
+        }else if(stage.visual==='venn'){
+          formula.innerHTML=eq(...(ops[mode]||ops.intersection));
+        }else if(stage.visual==='properties'){
+          const rule=properties[mode]||properties.commutative;
+          formula.innerHTML=eq(rule[0],rule[1]);result.innerHTML=eq('\\{'+rule[2]+'\\}','{'+rule[2]+'}');
+          if(mode==='commutative'){
+            model.hidden=false;
+            model.innerHTML=graphic('<circle class="folio-subset" cx="124" cy="79" r="60"/><circle class="folio-subset" cx="196" cy="79" r="60"/><text class="folio-digit" x="89" y="43">A</text><text class="folio-digit" x="225" y="43">B</text>'+dot(95,88,'1')+dot(160,88,'2')+dot(225,88,'3'),setLabel('Union contains 1, 2 and 3 regardless of set order','கணங்களின் வரிசை மாறினாலும் சேர்ப்பில் 1, 2, 3 இருக்கும்'));
+          }
+        }else if(stage.visual==='demorgan'){
+          const intersection=mode==='intersection';
+          formula.innerHTML=intersection?eq("(A\\cap B)^{\\prime}=A^{\\prime}\\cup B^{\\prime}","(A ∩ B)′ = A′ ∪ B′"):eq("(A\\cup B)^{\\prime}=A^{\\prime}\\cap B^{\\prime}","(A ∪ B)′ = A′ ∩ B′");
+          result.innerHTML=intersection?eq("A^{\\prime}\\cup B^{\\prime}=\\{1,2,4,5,6\\}","A′ ∪ B′ = {1, 2, 4, 5, 6}"):eq("A^{\\prime}\\cap B^{\\prime}=\\{5,6\\}","A′ ∩ B′ = {5, 6}");
+          dsvg?.querySelector('[data-folio-region]')?.setAttribute('mask','url(#'+(intersection?'folio-d-nonintersection':'folio-d-outside')+')');
+        }else if(stage.visual==='count'){
+          formula.innerHTML=eq('\\begin{aligned}n(A\\cup B)&=n(A)+n(B)\\\\&\\quad-n(A\\cap B)\\end{aligned}','n(A ∪ B) = n(A) + n(B) − n(A ∩ B)');
+        }
+      }
+      const venn=lab.querySelector(':scope > .sp2-venn-svg');
+      if(venn)controls.before(venn);
+      const propertyDiagram=lab.querySelector('svg[aria-labelledby="sp2-distributive-title sp2-distributive-desc"]');
+      if(propertyDiagram)controls.before(propertyDiagram.parentElement);
+      if(controls.parentElement===lab)controls.before(model);else lab.prepend(model);
+      if(stage.visual==='forms'||stage.visual==='types')lab.dataset.folioModel='true';
+      lab.addEventListener('click',event=>{if(event.target.closest('[data-demo-mode]'))paint();});
+      // Move the live nodes, not cloned DOM: keep all native handlers intact.
+      panel.replaceChildren(title,formula,lab);paint();
+      window.TriggleDiagramGuard?.watchLesson(panel);
+    }
+
     function show(index,focus=false,notify=true){
       if(index<0||index>=book.stages.length)return;
       active=index;
@@ -663,6 +777,11 @@
       });
       demo(stage);
       window.TriggleLivingConcepts?.decorate(stage,panel,lang,htmlMath);
+      if(compact){
+        compactLesson(stage,index);updateProgress();
+        if(focus){root.scrollIntoView({behavior:'auto',block:'start'});panel.querySelector('.sp2-concept-heading')?.focus({preventScroll:true});}
+        return;
+      }
       extraPractice(stage);
       if(stage.id==='cardinality')hard();
       if(typeof onQuestion==='function'){

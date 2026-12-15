@@ -1001,8 +1001,8 @@ async function main() {
       await page.locator('#search').fill('');
       assert.equal(await page.locator('#exerciseList [data-chapter-id]').count(), 9);
     });
-    await check('Inline five-operation Venn lesson works in English and Tamil without leaving the chapter', async () => {
-      const page = await visit(await context(320), '/index.html?class=9&chapter=g9-ch1');
+    await check('Inline five-operation Venn and preserved reference quiz work in English and Tamil', async () => {
+      const page = await visit(await context(320), '/index.html?conceptView=reference&class=9&chapter=g9-ch1');
       await page.locator('.hub-section-card[data-hub-section="concepts"]').click();
       await selectSetIdea(page.locator('.sp2-journey'), 3);
       const lesson = page.locator('.sp2-journey');
@@ -1067,8 +1067,8 @@ async function main() {
         assert.ok(item.text.includes('2'),'The exponent must not disappear');
       }
     });
-    await check('2025-book Grade 9 learning journey supports seven ideas and live demonstrations at 320px', async () => {
-      const page=await visit(await context(320),'/index.html?class=9&chapter=g9-ch1');
+    await check('Preserved Grade 9 reference journey supports seven ideas and live demonstrations at 320px', async () => {
+      const page=await visit(await context(320),'/index.html?conceptView=reference&class=9&chapter=g9-ch1');
       await page.locator('.hub-section-card[data-hub-section="concepts"]').click();
       const journey=page.locator('.sp2-journey');
       await journey.waitFor({state:'visible'});
@@ -1162,7 +1162,7 @@ async function main() {
       assert.ok((await journey.locator('[data-demo-output]').innerText()).replace(/\\s+/g,'').includes('{1,2,4,6}'),
         'Symmetric difference also works offline');
       await selectSetIdea(journey,6);
-      await journey.locator('.sp2-explanation').waitFor({state:'visible'});
+      await journey.locator('.folio-formula').waitFor({state:'visible'});
       assert.ok(await journey.locator('.sp2-formula').isVisible());
       assert.ok((await sourceText(journey.locator('.sp2-formula'))).includes('n(A ∪ B)'));
       await ctx.setOffline(false);

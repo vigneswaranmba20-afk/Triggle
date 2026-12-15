@@ -19,7 +19,7 @@ const operations=[
   for(const width of [320,360,390,430]){
    await page.setViewportSize({width,height:852});
    for(const lang of ['en','ta']){
-    await page.goto(app.base+'/index.html?class=9&chapter=g9-ch1&section=concepts&concept=3');
+    await page.goto(app.base+'/index.html?conceptView=reference&class=9&chapter=g9-ch1&section=concepts&concept=3');
     await page.locator(lang==='ta'?'#langTa':'#langEn').click();
     await page.locator('[data-demo]').waitFor({state:'visible'});
     const svg=page.locator('.sp2-venn-svg');
@@ -68,7 +68,7 @@ const operations=[
     await page.keyboard.press('Enter');
     assert.equal(await page.locator('[data-demo-mode="intersection"]').getAttribute('aria-pressed'),'true');
     assert.equal(await page.locator('[data-math-error]').count(),0,'No math rendering errors');
-    await page.goto(app.base+'/index.html?class=9&chapter=g9-ch1&section=concepts&concept=4');
+    await page.goto(app.base+'/index.html?conceptView=reference&class=9&chapter=g9-ch1&section=concepts&concept=4');
     await page.locator(lang==='ta'?'#langTa':'#langEn').click();
     await page.locator('[data-demo]').waitFor({state:'visible'});
     const distributiveSVG=page.locator('svg[aria-labelledby="sp2-distributive-title sp2-distributive-desc"]');
@@ -97,7 +97,7 @@ const operations=[
      assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Responsive distributive diagram');
     }
     assert.equal(await page.locator('[data-demo] .sp2-count-givens > span').count(),3,'All three sets appear before choosing a law');
-    await page.goto(app.base+'/index.html?class=9&chapter=g9-ch1&section=concepts&concept=5');
+    await page.goto(app.base+'/index.html?conceptView=reference&class=9&chapter=g9-ch1&section=concepts&concept=5');
     await page.locator(lang==='ta'?'#langTa':'#langEn').click();
     await page.locator('.sp2-explanation').waitFor({state:'visible'});
     const difference=page.locator('[data-set-difference]');
@@ -110,7 +110,7 @@ const operations=[
     const formulas=(await difference.locator('p .katex-mathml math').allTextContents()).join(' ').replace(/\s+/g,'');
     assert(formulas.includes('(A−B)∩(A−C)={1}'),'Removing the union keeps only 1');
     assert(formulas.includes('(A−B)∪(A−C)={1,2,3}'),'Removing the intersection keeps all three');
-    await page.goto(app.base+'/index.html?class=9&chapter=g9-ch1&section=concepts&concept=0');
+    await page.goto(app.base+'/index.html?conceptView=reference&class=9&chapter=g9-ch1&section=concepts&concept=0');
     await page.locator('[data-demo]').waitFor({state:'visible'});
     const memberButtons=page.locator('[data-demo-controls] button');
     assert.equal(await memberButtons.locator('.katex').count(),6,'Every membership chip uses the same math font');
@@ -124,7 +124,7 @@ const operations=[
     assert(tamilFont.length>0,'Tamil font is locally loadable');
     await page.locator('#langEn').click();
     assert.equal(await page.locator('[data-demo-mode="3"]').getAttribute('aria-pressed'),'true','English keeps the selected member');
-    await page.goto(app.base+'/index.html?class=9&chapter=g9-ch1&section=concepts&concept=1');
+    await page.goto(app.base+'/index.html?conceptView=reference&class=9&chapter=g9-ch1&section=concepts&concept=1');
     await page.locator('#langEn').click();
     await page.locator('[data-demo]').waitFor({state:'visible'});
     await page.locator('[data-demo-mode="builder"]').click();
