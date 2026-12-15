@@ -46,15 +46,25 @@ jobs:
       v2_mode: ${{ steps.plan.outputs.v2_mode }}
       v2_tier: ${{ steps.plan.outputs.v2_tier }}
       strategy: ${{ steps.plan.outputs.strategy }}
+      full_validation: ${{ steps.plan.outputs.full_validation }}
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
           persist-credentials: false
       - name: Verify planner, V2 dependency graph, failure-injection suite and fail-closed gate
-        run: node --test site/tools/ci/hyperdrive.test.cjs site/tools/ci/hyperdrive-v2.test.cjs
+        run: node --test site/tools/ci/hyperdrive.test.cjs site/tools/ci/hyperdrive-v2.test.cjs site/tools/ci/*-safety.test.cjs site/tools/ci/shadow-audit.test.cjs
       - name: Fail early on Grade 12 syntax errors
         run: python3 development/g12/socrates_preflight.py --syntax-only
+      - name: Validate representative selection and historical regression scenarios
+        run: node site/tools/ci/validation-scenarios.cjs --output "$RUNNER_TEMP/validation-scenarios.json"
+      - name: Retain independent planner validation scenarios
+        uses: actions/upload-artifact@v4
+        with:
+          name: hyperdrive-validation-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/validation-scenarios.json
+          if-no-files-found: error
+          retention-days: 30
       - id: plan
         name: Resolve verified baseline and plan complete validation
         env:
@@ -267,10 +277,10 @@ jobs:
     name: Grade 12 published preview integrity - ${{ matrix.id }}
     needs: [plan, g12-stage]
     if: >-
-      always() &&
-      needs.plan.result == 'success' &&
-      needs.plan.outputs.run_g12 == 'true' &&
-      (needs.plan.outputs.g12_shared_stage != 'true' || needs.g12-stage.result == 'success')
+      ${{ !cancelled() &&
+          needs.plan.result == 'success' &&
+          needs.plan.outputs.run_g12 == 'true' &&
+          (needs.plan.outputs.g12_shared_stage != 'true' || needs.g12-stage.result == 'success') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 28
     strategy:
@@ -374,6 +384,22 @@ jobs:
         with:
           pattern: hyperdrive-evidence-${{ github.run_attempt }}-*
           path: ${{ runner.temp }}/evidence
+      - name: Record shadow comparison including failed or incomplete runs
+        if: always() && needs.plan.result == 'success'
+        env:
+          EXPECTED_PLAN_HASH: ${{ needs.plan.outputs.plan_hash }}
+          CI_RESULTS: ${{ toJSON(needs) }}
+        run: |
+          CI_RESULTS="$(jq -c 'map_values(.result)' <<< "$CI_RESULTS")" \
+            node site/tools/ci/shadow-audit.cjs "$RUNNER_TEMP/plan.json" "$RUNNER_TEMP/evidence" "$RUNNER_TEMP/shadow-audit.json"
+      - name: Retain shadow comparison for every planned attempt
+        if: always() && needs.plan.result == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: hyperdrive-shadow-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/shadow-audit.json
+          if-no-files-found: error
+          retention-days: 30
       - name: Reject missing, stale, duplicated or unsuccessful results
         env:
           EXPECTED_PLAN_HASH: ${{ needs.plan.outputs.plan_hash }}
@@ -386,6 +412,20 @@ jobs:
         with:
           name: hyperdrive-history-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/history.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Corroborate representative selections against this candidate's full evidence
+        if: needs.plan.outputs.full_validation == 'true' && needs.plan.outputs.v2_mode == 'shadow'
+        run: |
+          node site/tools/ci/validation-scenarios.cjs \
+            --history "$RUNNER_TEMP/history.json" --require-history-coverage \
+            --output "$RUNNER_TEMP/validation-coverage.json"
+      - name: Retain exact-candidate selection coverage
+        if: always() && needs.plan.outputs.full_validation == 'true' && needs.plan.outputs.v2_mode == 'shadow'
+        uses: actions/upload-artifact@v4
+        with:
+          name: hyperdrive-coverage-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/validation-coverage.json
           if-no-files-found: error
           retention-days: 30
 

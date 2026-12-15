@@ -11,23 +11,21 @@ started=$(date +%s)
 # One shared wall-clock budget prevents an installer or a probe from consuming
 # the entire CI job. Timeout failures never count as successful provisioning.
 deadline=$((SECONDS+480))
-bounded() {
- local limit="$1" remaining=$((deadline-SECONDS))
- shift
- if ((remaining <= 0)); then
-  echo "TURBO provisioning budget exhausted" >&2
-  return 124
- fi
- if ((limit > remaining)); then limit=$remaining; fi
- timeout --kill-after=10s "${limit}s" "$@"
-}
+timeout_bin="$(command -v timeout)"
+node_bin="$(command -v node)"
+# Preserve setup-node/setup-python's selected executables across sudo's PATH.
+[[ "$timeout_bin" == /* ]] || timeout_bin="$(pwd -P)/$timeout_bin"
+[[ "$node_bin" == /* ]] || node_bin="$(pwd -P)/$node_bin"
+source "$(dirname "${BASH_SOURCE[0]}")/turbo-timeout.sh"
 if [[ "$mode" == full ]]; then
- cli=(python -m playwright)
+ python_bin="$(command -v python)"
+ [[ "$python_bin" == /* ]] || python_bin="$(pwd -P)/$python_bin"
+ cli=("$python_bin" -m playwright)
 else
- cli=(node node_modules/playwright/cli.js)
+ cli=("$node_bin" "$(pwd -P)/node_modules/playwright/cli.js")
 fi
-probe=(node site/tools/ci/turbo-provision.cjs probe "$mode")
-if bounded 45 node site/tools/ci/turbo-provision.cjs check "$mode" &&
+probe=("$node_bin" site/tools/ci/turbo-provision.cjs probe "$mode")
+if bounded 45 "$node_bin" site/tools/ci/turbo-provision.cjs check "$mode" &&
    bounded 180 "${cli[@]}" install "${flags[@]}" "${engines[@]}" &&
    bounded 60 "${probe[@]}"; then
  echo "TURBO browser setup: verified fast path in $(($(date +%s)-started))s ($mode)"
@@ -41,19 +39,15 @@ if [[ "${RUNNER_ENVIRONMENT:-}" == github-hosted ]]; then
   if [[ -f "$source" ]] &&
      grep -q 'https://packages.microsoft.com/ubuntu/' "$source" &&
      ! grep -E 'https?://' "$source" | grep -vq 'https://packages.microsoft.com/ubuntu/'; then
-   bounded 15 sudo mv "$source" "$source.triggle-disabled"
+   bounded 15 --root mv "$source" "$source.triggle-disabled"
   fi
  done
 fi
-if [[ "$mode" == webkit ]]; then
- for source in /etc/apt/sources.list /etc/apt/sources.list.d/ubuntu.sources /etc/apt/apt-mirrors.txt; do
-  [ -f "$source" ] || continue
-  bounded 15 sudo sed -E -i 's#https?://([a-z0-9-]+\.ec2\.|azure\.)archive\.ubuntu\.com/ubuntu#https://archive.ubuntu.com/ubuntu#g' "$source"
- done
-fi
+# Preserve the runner image's signed Ubuntu sources and ordered mirror list.
 for attempt in 1 2; do
  echo "TURBO dependency installation attempt $attempt/2 ($mode)"
- if bounded 240 "${cli[@]}" install --with-deps "${flags[@]}" "${engines[@]}" &&
+ if bounded 240 --root "${cli[@]}" install-deps "${engines[@]}" &&
+    bounded 180 "${cli[@]}" install "${flags[@]}" "${engines[@]}" &&
     bounded 60 "${probe[@]}"; then
   echo "TURBO browser setup: verified fallback in $(($(date +%s)-started))s ($mode)"
   exit 0

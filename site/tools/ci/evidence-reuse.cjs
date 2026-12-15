@@ -36,6 +36,93 @@ const ALWAYS_FRESH_ON_MAIN = new Set([
   'npm run test:security',
 ]);
 
+const isPreviewLane = id => id === 'g12-preview' || id.startsWith('g12-preview-');
+
+function laneJobName(id) {
+  if (id === 'core') return 'Required tests for selected risk';
+  if (id === 'security') return 'Firestore security on major changes';
+  if (id === 'g12-stage') return 'Build verified Grade 12 stage artifact';
+  if (/^browser-\d+$/.test(id)) return 'Full Chromium/WebKit regression - ' + id;
+  if (isPreviewLane(id)) return 'Grade 12 published preview integrity - ' + id;
+  return null;
+}
+
+// Job conclusions come from the authenticated, attempt-specific Actions API,
+// independently of the JSON artifacts. A passing aggregate gate cannot stand in
+// for missing or skipped execution jobs.
+function jobEvidenceProblem(jobs, run) {
+  if (!Array.isArray(jobs) || !jobs.length) return 'Missing workflow job conclusions';
+  const ids = new Set();
+  const names = new Set();
+  for (const job of jobs) {
+    if (!job || !Number.isSafeInteger(job.id) || job.id <= 0 ||
+        typeof job.name !== 'string' || !job.name ||
+        job.run_id !== run.id || job.run_attempt !== run.run_attempt ||
+        job.head_sha !== run.head_sha || job.status !== 'completed') {
+      return 'Pre-merge workflow job has incomplete or mismatched run/attempt/SHA provenance';
+    }
+    if (ids.has(job.id) || names.has(job.name)) return 'Duplicate pre-merge workflow job';
+    ids.add(job.id);
+    names.add(job.name);
+    if (!['success', 'skipped'].includes(job.conclusion)) {
+      return 'Pre-merge run contains failed, cancelled, or incomplete jobs';
+    }
+  }
+  for (const name of ['Select required test tier', 'Triggle quality gate']) {
+    if (!jobs.some(job => job.name === name && job.conclusion === 'success')) {
+      return 'Pre-merge run lacks passing planner or Triggle quality gate';
+    }
+  }
+  return null;
+}
+
+function stageEvidenceProblem(plan, lanes) {
+  const producerPlan = plan.lanes.find(lane => lane.id === 'g12-stage');
+  if (typeof plan.g12SharedStage !== 'boolean' || Boolean(producerPlan) !== plan.g12SharedStage) {
+    return 'Pre-merge shared Grade 12 stage does not match its planned producer';
+  }
+  const records = new Map(lanes.map(lane => [lane.id, lane]));
+  let stage;
+  if (plan.g12SharedStage) {
+    if (producerPlan.tests.length !== 1 || producerPlan.tests[0] !== 'g12-staged' ||
+        plan.lanes.filter(lane => isPreviewLane(lane.id)).length < 2) {
+      return 'Invalid pre-merge shared Grade 12 stage assignment';
+    }
+    stage = records.get('g12-stage')?.stageArtifact;
+    if (!stage || !/^[a-f0-9]{64}$/.test(stage.manifestSha256) ||
+        !/^[a-f0-9]{64}$/.test(stage.sourceFingerprint) ||
+        !Number.isSafeInteger(stage.fileCount) || stage.fileCount < 1 || stage.fileCount > 25000) {
+      return 'Missing or invalid pre-merge Grade 12 producer artifact evidence';
+    }
+  }
+  for (const planned of plan.lanes) {
+    const record = records.get(planned.id);
+    if (planned.id !== 'g12-stage' && record.stageArtifact !== undefined) {
+      return 'Unexpected pre-merge Grade 12 producer metadata on ' + planned.id;
+    }
+    if (plan.g12SharedStage && isPreviewLane(planned.id)) {
+      const prep = record.preparation;
+      if (!prep || prep.id !== 'g12-stage-verify' || prep.mode !== 'verified-artifact' ||
+          prep.outcome !== 'passed' || !validDuration(prep.ms) || prep.ms > record.testMs ||
+          prep.manifestSha256 !== stage.manifestSha256 ||
+          prep.sourceFingerprint !== stage.sourceFingerprint) {
+        // A local staging fallback can still run tests, but it is not proof that
+        // this hosted lane consumed the producer artifact being reused.
+        return 'Missing, failed or mismatched pre-merge Grade 12 stage preparation on ' + planned.id;
+      }
+    } else if (isPreviewLane(planned.id) && planned.id !== 'g12-preview') {
+      const prep = record.preparation;
+      if (!prep || prep.id !== 'g12-staged' || prep.mode !== 'local-build' ||
+          prep.outcome !== 'passed' || !validDuration(prep.ms) || prep.ms > record.testMs) {
+        return 'Missing or failed independent pre-merge Grade 12 preparation on ' + planned.id;
+      }
+    } else if (record.preparation !== undefined) {
+      return 'Unexpected pre-merge stage preparation on ' + planned.id;
+    }
+  }
+  return null;
+}
+
 function sha256File(relPath) {
   const full = path.join(root, relPath);
   if (!fs.existsSync(full)) return 'missing';
@@ -149,16 +236,8 @@ function evaluateReuseCandidate({
   }
 
   // 4. Jobs completeness & zero non-passing/cancelled conclusions
-  if (!Array.isArray(jobs) || !jobs.length) return reject('Missing workflow job conclusions');
-  const gate = jobs.filter(j => j.name === 'Triggle quality gate');
-  const planner = jobs.filter(j => j.name === 'Select required test tier');
-  if (gate.length !== 1 || gate[0].conclusion !== 'success' ||
-      planner.length !== 1 || planner[0].conclusion !== 'success') {
-    return reject('Pre-merge run lacks passing planner or Triggle quality gate');
-  }
-  if (jobs.some(j => !['success', 'skipped'].includes(j.conclusion))) {
-    return reject('Pre-merge run contains failed, cancelled, or incomplete jobs');
-  }
+  const jobProblem = jobEvidenceProblem(jobs, run);
+  if (jobProblem) return reject(jobProblem);
 
   // 5. Plan & history artifact integrity and exact tree + toolchain fingerprint match
   if (!prPlan || !prHistory || typeof prPlanRaw !== 'string') {
@@ -225,6 +304,10 @@ function evaluateReuseCandidate({
       return reject('Invalid or duplicate planned lane');
     }
     plannedLanes.set(lane.id, lane);
+    const jobName = laneJobName(lane.id);
+    if (!jobName || !jobs.some(job => job.name === jobName && job.conclusion === 'success')) {
+      return reject('Pre-merge planned lane lacks a completed successful workflow job: ' + lane.id);
+    }
     for (const id of lane.tests) {
       if (!byId.has(id) || plannedIds.has(id)) return reject('Unknown or duplicate planned task: ' + id);
       plannedIds.add(id);
@@ -255,6 +338,9 @@ function evaluateReuseCandidate({
       passedTasks.set(res.id, res.ms);
     }
   }
+
+  const stageProblem = stageEvidenceProblem(prPlan, prHistory.lanes);
+  if (stageProblem) return reject(stageProblem);
 
   // Ensure every planned lane in prPlan is accounted for in prHistory
   for (const pid of plannedIds) {

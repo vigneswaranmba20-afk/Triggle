@@ -8,8 +8,11 @@
 // ['shared-all'] so it is never silently omitted.
 
 const {createHash} = require('node:crypto');
-const {tasks} = require('./registry.cjs');
+const {tasks, root} = require('./registry.cjs');
 const calibrated = require('./turbo-baseline.json');
+const reviewed = require('./audited-tasks.json');
+const {inspectTaskSources} = require('./source-consumers.cjs');
+const sourceEvidence = inspectTaskSources(tasks, root);
 
 const ALL_G9 = ['g9-ch1', 'g9-ch2', 'g9-ch3', 'g9-ch4', 'g9-ch5', 'g9-ch6', 'g9-ch7', 'g9-ch8', 'g9-ch9'];
 const ALL_G10 = ['g10-ch1', 'g10-ch2', 'g10-ch3', 'g10-ch4', 'g10-ch5', 'g10-ch6', 'g10-ch7', 'g10-ch8'];
@@ -91,14 +94,38 @@ const EXPLICIT = {
   },
   'node tools/test_launchpad_android.cjs': {
     purpose: 'Android Launchpad identity, manifest security, minimal permissions, 16KB page alignment, no keystores, and Ed25519 curriculum sync verification',
-    domains: ['android'],
+    domains: ['android', 'shared-ui'],
     grades: [9, 10], chapters: [],
     shared: ['android', 'curriculum-sync'], security: true, math: true,
-    directDeps: ['capacitor.config.json', 'android/release-version.json', 'android/app/build.gradle', 'android/app/src/main/AndroidManifest.xml', 'site/assets/android-release-policy.js', 'site/assets/curriculum-sync.js'],
+    directDeps: ['capacitor.config.json', 'android/release-version.json', 'android/app/build.gradle', 'android/app/src/main/AndroidManifest.xml', 'site/assets/android-release-policy.js', 'site/assets/curriculum-sync.js', 'site/assets/discovery.js', 'site/index.html'],
     transitiveDeps: ['site/tools/build_curriculum_sync.cjs', 'site/tools/adapt_cloudflare_release.py', 'site/privacy.html', 'site/error.html'],
   },
 
   // --- Shared UI, navigation, accessibility, themes, migration, SEO ---
+  'node site/tools/test_g9_compact_concepts.cjs': {
+    purpose: 'Verify shared concept-shell contracts, Sets and Real Numbers navigation, and Living Concepts integration',
+    domains: ['shared-ui', 'g9-ch1', 'g9-ch2'],
+    grades: [9], chapters: ['g9-ch1', 'g9-ch2'],
+    shared: ['navigation', 'css', 'mobile', 'interactive-lab'], security: false, math: true,
+    directDeps: ['site/assets/chapter-hub.css', 'site/assets/set-language-journey.js', 'site/assets/real-numbers-journey.js', 'site/assets/living-concepts.js', 'site/assets/living-concepts.css', 'site/index.html'],
+    transitiveDeps: ['site/assets/app.js'],
+  },
+  'node site/tools/test_g9_ch9_complete_content.cjs': {
+    purpose: 'Verify Grade 9 probability content and its shared textbook-activity catalogue',
+    domains: ['g9-ch1', 'g9-ch9'],
+    grades: [9], chapters: ['g9-ch1', 'g9-ch9'],
+    shared: ['textbook-fidelity', 'bilingual'], security: false, math: true,
+    directDeps: ['site/data/g9-textbook-activities.js', 'site/data/g9-probability-chapter.js', 'site/data/textbook-exercises/g9-ch9-'],
+    transitiveDeps: ['site/data/class-9.js', 'site/data/curriculum.js'],
+  },
+  'node site/tools/test_trace_gp_fola_v2_release.cjs': {
+    purpose: 'Verify Grade 10 GP concept video metadata, immutable media URL, index revision and offline cache milestone',
+    domains: ['media', 'g10-ch2', 'shared-ui'],
+    grades: [10], chapters: ['g10-ch2'],
+    shared: ['media', 'offline'], security: false, math: true,
+    directDeps: ['site/data/g10-ch2-concepts.js', 'site/index.html', 'site/service-worker.js'],
+    transitiveDeps: ['site/assets/visual-lessons.js'],
+  },
   'node site/tools/test_curriculum_ui.cjs': {
     purpose: 'End-to-end browser verification of class/chapter/section navigation, bilingual EN/TA UI, search, history Back/Forward, and lesson rendering',
     domains: ['shared-ui', 'g9-all', 'g10-all', 'g9-ch1', 'g9-ch2', 'g9-ch3', 'g9-ch6', 'g10-ch1', 'g10-ch3', 'g10-ch8'],
@@ -259,10 +286,10 @@ const EXPLICIT = {
   // --- Teacher portal & dashboard ---
   'node site/tools/test_teacher_portal_loader.cjs': {
     purpose: 'Verify teacher portal module loading and public/private isolation',
-    domains: ['teacher-portal'],
+    domains: ['teacher-portal', 'security'],
     grades: [9, 10, 12], chapters: ['g9-ch1', 'g9-ch9', 'g10-ch2'],
     shared: ['teacher-portal'], security: true, math: false,
-    directDeps: ['site/teacher-review.html', 'site/assets/teacher-portal.js', 'site/data/teacher-portal-config.js'],
+    directDeps: ['site/teacher-review.html', 'site/assets/teacher-portal.js', 'site/data/teacher-portal-config.js', 'site/index.html', 'site/data/class-9.js', 'site/data/class-10.js', 'site/data/textbook-exercises/g9-ch1-ex1-1-view.js', 'site/data/textbook-exercises/g9-ch9-ex9-1-en.js'],
     transitiveDeps: ['site/assets/teacher-workflow.js', 'site/assets/teacher-inbox.js'],
   },
   'node site/tools/test_teacher_startup_browser.cjs': {
@@ -895,8 +922,15 @@ function classifyG9G10CoreOrBrowser(task) {
 }
 
 function buildEntry(task) {
-  const base = EXPLICIT[task.id] ||
-    (task.group === 'g12-preview' ? classifyG12(task) : classifyG9G10CoreOrBrowser(task));
+  // A filename template is not an audit. New commands and changed test bodies
+  // retain full coverage until their dependency review explicitly updates this
+  // immutable command/source record. Application-input edits do not change it.
+  const approved = reviewed.version === 1 && reviewed.tasks[task.id];
+  const sourceFingerprint = sourceEvidence.taskFingerprints.get(task.id);
+  const matchesReview = approved && approved.command === task.command &&
+    sourceFingerprint && approved.fingerprint === sourceFingerprint;
+  const base = matchesReview && (EXPLICIT[task.id] ||
+    (task.group === 'g12-preview' ? classifyG12(task) : classifyG9G10CoreOrBrowser(task)));
   const audited = Boolean(base);
   const spec = base || {
     purpose: 'Unaudited registered test (fail-closed retention across all runtime changes)',
@@ -906,6 +940,7 @@ function buildEntry(task) {
     shared: ['unaudited-fail-closed'],
     security: true,
     math: true,
+    reuseEligible: false,
     directDeps: task.inputs,
     transitiveDeps: ['site/', 'development/'],
   };
@@ -928,6 +963,7 @@ function buildEntry(task) {
     mathRelevant: Boolean(spec.math),
     reuseEligible: spec.reuseEligible !== undefined ? Boolean(spec.reuseEligible) : true,
     audited,
+    sourceFingerprint: sourceFingerprint || null,
   };
 }
 
@@ -942,4 +978,6 @@ module.exports = {
   inventory,
   inventoryById,
   inventoryDigest,
+  buildEntry,
+  sourceEvidence,
 };

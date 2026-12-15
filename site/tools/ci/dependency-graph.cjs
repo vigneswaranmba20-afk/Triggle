@@ -10,7 +10,7 @@
 const {createHash} = require('node:crypto');
 const fs = require('node:fs');
 const {tasks} = require('./registry.cjs');
-const {ALL_G9, ALL_G10, ALL_G12, inventory, inventoryById, inventoryDigest} = require('./inventory.cjs');
+const {ALL_G9, ALL_G10, ALL_G12, inventory, inventoryById, inventoryDigest, sourceEvidence} = require('./inventory.cjs');
 const {dataPath} = require('./socrates-scope.cjs');
 const {sourceChapter, validTextbookProof} = require('./textbook-scope.cjs');
 
@@ -20,6 +20,25 @@ const maxTier = (a, b) => TIERS[Math.max(tierRank(a), tierRank(b))];
 
 const DIFFICULTY_PATH = 'development/g12/edition2025/difficulty.json';
 const MAX_SCOPED_FILES = 50;
+
+// These existing engineering reports were reviewed as prose-only. Directory or
+// extension matching cannot establish that a document is not a test input.
+// Operational, curriculum, source-evidence and unknown documents fail closed.
+const AUDITED_PROSE_DOCS = new Set([
+  'docs/PROJECT_HYPERDRIVE.md',
+  'docs/hyperdrive/v2/README.md',
+  'docs/hyperdrive/v2/01-architecture-audit.md',
+  'docs/hyperdrive/v2/02-test-inventory.md',
+  'docs/hyperdrive/v2/03-dependency-coverage-matrix.md',
+  'docs/hyperdrive/v2/04-redundancy-analysis.md',
+  'docs/hyperdrive/v2/05-evidence-verification-design.md',
+  'docs/hyperdrive/v2/06-security-threat-model.md',
+  'docs/hyperdrive/v2/07-failure-injection-results.md',
+  'docs/hyperdrive/v2/08-benchmark-report.md',
+  'docs/hyperdrive/v2/09-rollback-and-operations.md',
+  'docs/hyperdrive/v2/10-remaining-limitations.md',
+  'docs/hyperdrive/v2/11-independent-validation.md',
+]);
 
 // G9/G10 chapters known to be covered by DiagramGuard Chromium & WebKit suites.
 const DIAGRAMGUARD_CHAPTERS = new Set([
@@ -87,7 +106,7 @@ function classifySingleFile(change, file, ctx) {
     return {
       ruleId: 'fortress-ci-security-deps',
       tier: 'Fortress',
-      domains: [],
+      domains: /^(?:site\/tools\/ci\/|\.github\/workflows\/(?:smart-ci\.yml$|trace-video-))/.test(file) ? ['media-render'] : [],
       unresolved: 'CI/CD infrastructure, package lockfile, or Firestore security rules: ' + file,
       transitiveConsumers: ['all-ci-lanes', 'release-gate'],
     };
@@ -141,24 +160,23 @@ function classifySingleFile(change, file, ctx) {
     };
   }
 
-  // --- Non-runtime documentation (Express) ---
-  // Strictly excludes runtime-consumed JSON/JS/PY/CJS under docs/curriculum,
-  // docs/exam-intelligence, docs/infinity, docs/aegis, docs/trace, and the
-  // textbook manifest JSON.
-  if (!change.binary && (
-      /^(?:README|AGENTS|SECURITY|ANTIGRAVITY_.*|CODEX_.*|G9_CH3_.*|PROJECT_.*)\.md$/.test(file) ||
-      /^docs\/(?:hyperdrive|audit|audits|history|google-play|homepage-cleanup|engineering|dashboard|fresh|hint-intelligence|origami|quality|sentinel|signature|socrates|teacher-review|triggle-classic-colours|triggle-signature|zenith|atelier|athena)\/.*\.(?:md|txt)$/.test(file) ||
-      /^docs\/[^/]+\.(?:md|txt)$/.test(file) ||
-      /^docs\/(?:reference-library|curriculum|exam-intelligence|infinity|trace|aegis)\/.*\.md$/.test(file) ||
-      /^site\/(?:README.*|RELEASE_CHECKS\.txt|VIDEO_PRODUCTION_ROADMAP\.md)$/.test(file) ||
-      /^development\/g12\/(?:README|REVIEW)\.md$/.test(file)
-  )) {
+  // --- Explicitly audited prose, with an additional source-consumer check ---
+  if (!change.binary && /\.(?:md|txt)$/.test(file)) {
+    const consumers = sourceEvidence.documentConsumers(file);
+    if (!AUDITED_PROSE_DOCS.has(file) || consumers.length || sourceEvidence.unavailable.length) {
+      return {
+        ruleId: 'fortress-document-consumer-or-unaudited',
+        tier: 'Fortress', domains: [],
+        unresolved: 'Document is operational/source evidence, has a registered consumer, or lacks a prose-only audit: ' + file,
+        transitiveConsumers: consumers.length ? consumers : ['fail-closed-document-audit'],
+      };
+    }
     return {
       ruleId: 'express-docs-only',
       tier: 'Express',
       domains: ['smoke'],
-      reason: 'Non-runtime documentation only; verified not read by runtime or curriculum tests.',
-      transitiveConsumers: ['documentation-only'],
+      reason: 'Explicitly reviewed engineering prose with no detected registered source consumer.',
+      transitiveConsumers: ['audited-prose-only'],
     };
   }
 
@@ -228,7 +246,7 @@ function classifySingleFile(change, file, ctx) {
     return {
       ruleId: 'integration-index-shell',
       tier: 'Integration',
-      domains: ['smoke', 'pages', 'shared-ui', 'shared-math', 'shared-diagrams', 'g9-all', 'g10-all', 'exam-papers', 'cloudflare-release', 'g12-build', 'g12-auth'],
+      domains: ['smoke', 'pages', 'shared-ui', 'shared-math', 'shared-diagrams', ...ALL_G9, 'g9-all', ...ALL_G10, 'g10-all', 'exam-papers', 'media', 'cloudflare-release', 'g12-build', 'g12-auth'],
       reason: 'Semantic change to site/index.html entry shell affects G9/G10 app boot, scripts, SEO, ECHO, and Cloudflare home entry.',
       transitiveConsumers: ['build_student_release.cjs', 'test_curriculum_ui.cjs', 'test_home_entry.py', 'test_cloudflare_release_browser.cjs'],
     };
@@ -371,8 +389,9 @@ function classifySingleFile(change, file, ctx) {
       ruleId: 'integration-cross-grade-g12-shared',
       tier: 'Integration',
       domains: [
-        'smoke', 'pages', 'shared-ui', 'shared-math', 'g9-all', 'g10-all', 'matrix-pilot',
-        'g12-reader', 'g12-socrates', 'g12-infinity', 'g12-auth', 'g12-build', 'g12-offline', 'g12-all', 'g12-ch1', 'g12-ch2', 'cloudflare-release',
+        'smoke', 'pages', 'shared-ui', 'shared-math', 'shared-diagrams',
+        ...ALL_G9, 'g9-all', ...ALL_G10, 'g10-all', 'matrix-pilot', 'exam-papers',
+        ...G12_ALL_DOMAINS,
       ],
       reason: 'Cross-grade shared module copied directly into the Grade 12 reader by development/g12/build.py: ' + file,
       transitiveConsumers: ['site/index.html', 'development/g12/build.py', 'g9-all', 'g10-all', 'g12-reader', 'g12-socrates'],
@@ -408,7 +427,7 @@ function classifySingleFile(change, file, ctx) {
     };
   }
   if (/^site\/assets\/(?:app\.css|discovery\.css|chapter-hub\.css|home-studio\.css|math-first\.css|paper-indigo\.css|bond-light\.css|origami\.css|study-ui-parity\.css|zen-reader\.css|ver-glyph\.css|triggle-pwa\.css|living-concepts\.css|quiet-reader\.css|reader-pin\.css|focus-navigation\.css)$/.test(file) && !change.binary) {
-    const domains = ['smoke', 'pages', 'shared-ui', 'shared-math', 'shared-diagrams', 'g9-all', 'g10-all', 'g9-ch1', 'g9-ch2', 'g10-ch2'];
+    const domains = ['smoke', 'pages', 'shared-ui', 'shared-math', 'shared-diagrams', ...ALL_G9, 'g9-all', ...ALL_G10, 'g10-all'];
     if (file === 'site/assets/home-studio.css' || file === 'site/assets/discovery.css' || file === 'site/assets/app.css') {
       domains.push('cloudflare-release', 'g12-build', 'g12-auth');
     }
@@ -557,6 +576,9 @@ function classifyV2(changes, options = {}) {
   const unresolved = new Set();
   let tier = 'Express';
 
+  for (const entry of inventory) {
+    if (!entry.audited) unresolved.add('Registered test requires an explicit current command/source audit: ' + entry.id);
+  }
   if (fallback) unresolved.add(fallback);
   if (!Array.isArray(changes) || !changes.length) {
     unresolved.add('No changed paths to classify');
@@ -566,6 +588,9 @@ function classifyV2(changes, options = {}) {
 
   for (const change of (changes || [])) {
     for (const file of change.paths) {
+      // Supplement manually audited domains with observed literal input edges.
+      // This only adds checks: unknown paths still take their Fortress route.
+      for (const id of sourceEvidence.consumersFor(file)) explicitTaskIds.add(id);
       if (!['A', 'M'].includes(change.status) || change.toMode !== '100644' ||
           (change.status === 'M' && change.fromMode !== change.toMode)) {
         unresolved.add('File deletion, rename, copy, or mode change requires Fortress: ' + file);
@@ -597,7 +622,8 @@ function classifyV2(changes, options = {}) {
 
   // If any g12-* domain is active (except pure exam-papers static check without G12),
   // ensure g12-stage and g12-auth remain mandatory whenever g12-preview tests run.
-  const hasG12 = [...domains].some(d => d.startsWith('g12-') || d === 'cloudflare-release');
+  const hasG12 = [...domains].some(d => d.startsWith('g12-') || d === 'cloudflare-release') ||
+    [...explicitTaskIds].some(id => inventoryById.get(id)?.domains.some(d => d.startsWith('g12-') || d === 'cloudflare-release'));
   if (hasG12) {
     domains.add('g12-build');
     domains.add('g12-auth');
@@ -621,7 +647,7 @@ function classifyV2(changes, options = {}) {
     domains.add('android');
   }
 
-  // Always retain UNAUDITED tasks (domains includes 'shared-all') for non-docs changes.
+  // Unreviewed command/source changes already force the complete inventory.
   const docsOnly = tier === 'Express' && proof.length > 0 && proof.every(p => p.ruleId === 'express-docs-only');
   const shouldRender = Boolean(fallback) || event === 'workflow_dispatch' || event === 'local' ||
     domains.has('media-render');
@@ -652,7 +678,7 @@ function classifyV2(changes, options = {}) {
 
     const forceAll = tier === 'Fortress' || tier === 'Release';
     const matchesDomain = entry.domains.some(d => domains.has(d)) ||
-      (!docsOnly && entry.domains.includes('shared-all')) ||
+      entry.domains.includes('shared-all') ||
       explicitTaskIds.has(entry.id);
 
     if (forceAll || matchesDomain) {
@@ -690,6 +716,7 @@ function classifyV2(changes, options = {}) {
 
 const graphDigest = createHash('sha256')
   .update(inventoryDigest)
+  .update(sourceEvidence.digest)
   .update(fs.readFileSync(__filename))
   .digest('hex');
 

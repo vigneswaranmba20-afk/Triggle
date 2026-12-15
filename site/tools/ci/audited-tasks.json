@@ -1,0 +1,1686 @@
+{
+  "version": 1,
+  "description": "Explicitly reviewed command, registry metadata, expanded npm definition, test-body and local test-helper fingerprints. Update only after reviewing changed test dependencies; never regenerate automatically in CI.",
+  "tasks": {
+    "node site/tools/test_speedguard.cjs": {
+      "command": "node site/tools/test_speedguard.cjs",
+      "fingerprint": "8a441ccfb1aafd5d1b4466f12e54100e1796f7737a57d1b0b792af937d8d30c0"
+    },
+    "python3 -m py_compile site/tools/trace_video_factory.py site/tools/trace_video_release.py": {
+      "command": "python3 -m py_compile site/tools/trace_video_factory.py site/tools/trace_video_release.py",
+      "fingerprint": "c1657e8b3a29fd853e361bded63dc339d9c93aed2826c45845d9157dce63facf"
+    },
+    "python3 site/tools/trace_video_factory.py self-test --lesson g10-ch2-ap-sum": {
+      "command": "python3 site/tools/trace_video_factory.py self-test --lesson g10-ch2-ap-sum",
+      "fingerprint": "e8f3174756fb3f59b7fa837c48b7830359c8196eef81f23ea6754f4d9b1c7614"
+    },
+    "bash site/tools/ci/tasks.sh trace-render": {
+      "command": "bash site/tools/ci/tasks.sh trace-render",
+      "fingerprint": "94cf8ad5c50e0fe1f7b778b823ab10a6987a4e69afe8cf11507c82fb7475b4b3"
+    },
+    "node tools/test_launchpad_android.cjs": {
+      "command": "node tools/test_launchpad_android.cjs",
+      "fingerprint": "7ae5bc9714c60098fc52c7ba697ce5909a5211e8b6ff42db62e2364cbd8d1ebc"
+    },
+    "python3 tools/echo/generate.py --check": {
+      "command": "python3 tools/echo/generate.py --check",
+      "fingerprint": "28ead58125b8c053c1b7575a58ec46621fb2f1670a3d61d84381146317904a70"
+    },
+    "python3 tools/echo/test_evidence.py": {
+      "command": "python3 tools/echo/test_evidence.py",
+      "fingerprint": "04d697f8bb0477508c9ce6e4f8dacf94a20c47fedb75fddecc9d55f4148c4e77"
+    },
+    "node site/tools/validate_curriculum.cjs": {
+      "command": "node site/tools/validate_curriculum.cjs",
+      "fingerprint": "4eee50579270cebd5a9cd72765cd4e3f1f77a80fc138b455554b4d76489138e2"
+    },
+    "node site/tools/check_site.cjs": {
+      "command": "node site/tools/check_site.cjs",
+      "fingerprint": "88ffd5812f395d3cd41b9ac35cf07f41bbbc5f2b2d1b495281a943ebb2468088"
+    },
+    "node site/tools/test_exam_papers.cjs": {
+      "command": "node site/tools/test_exam_papers.cjs",
+      "fingerprint": "08c68d09ba4f9db0c625a8b3cff48fa355d403867e3a0c33f59b70542007fa6c"
+    },
+    "node site/tools/test_g9_real_numbers.cjs": {
+      "command": "node site/tools/test_g9_real_numbers.cjs",
+      "fingerprint": "59c94f628cae5dfe890dcfed1d49e15e2021bb80fab5df80f4e03cb31ecda0cc"
+    },
+    "node site/tools/test_g9_ch2_frontier.cjs": {
+      "command": "node site/tools/test_g9_ch2_frontier.cjs",
+      "fingerprint": "a989ce6ac75d2ebb18bbd950b2784885997b292b6e1e4f8148bd7a5b1cf837c6"
+    },
+    "node site/tools/test_g9_tamil_working.cjs": {
+      "command": "node site/tools/test_g9_tamil_working.cjs",
+      "fingerprint": "dd88d344e1608d4dde923eb664714c2ef77a56da523a273628b7d62b61c06c0e"
+    },
+    "node site/tools/test_g9_frontier_graphs.cjs": {
+      "command": "node site/tools/test_g9_frontier_graphs.cjs",
+      "fingerprint": "dc0ae921f897e112a426f211bd73c8383cd7e6b27d7ba7bed509e8381df53813"
+    },
+    "node site/tools/test_g9_frontier_hints.cjs": {
+      "command": "node site/tools/test_g9_frontier_hints.cjs",
+      "fingerprint": "398cdf307b0c529534b6d98a04eda6e427ebdb0cf63d341484bad64979dc0390"
+    },
+    "node site/tools/test_g9_real_source_pages.cjs": {
+      "command": "node site/tools/test_g9_real_source_pages.cjs",
+      "fingerprint": "118c800d4c2648b54acee7f2a4cebbe96aeb0cf4f78079b0b93582f0e6b69f46"
+    },
+    "node site/tools/test_real_numbers_ch2.cjs": {
+      "command": "node site/tools/test_real_numbers_ch2.cjs",
+      "fingerprint": "7abae1f4729b1bed45ded3587c22c61fdce220b8d66cead8eba6b3788657ab46"
+    },
+    "node site/tools/test_g9_rationalisation_teaching.cjs": {
+      "command": "node site/tools/test_g9_rationalisation_teaching.cjs",
+      "fingerprint": "40a58e833ad8ce33ddca082d1094b876feec55f60ebcb1a7b45e4411794e05b8"
+    },
+    "node site/tools/test_worked_example_display.cjs": {
+      "command": "node site/tools/test_worked_example_display.cjs",
+      "fingerprint": "6b80cae6a505fa3ed0a201587b874197190a311237cd2a2ef72d6b8795167144"
+    },
+    "node site/tools/test_ch1_worked_examples.cjs": {
+      "command": "node site/tools/test_ch1_worked_examples.cjs",
+      "fingerprint": "1d64ff6b864d4dbaba5fea7d8b8ab2ea5c5bcfbf69addc0de16d77a8334dd69d"
+    },
+    "node site/tools/test_set_venn_figures.cjs": {
+      "command": "node site/tools/test_set_venn_figures.cjs",
+      "fingerprint": "0916e4a4d5533a4749374a71414219d96d6cd7d50ee29cb23ad0571d0659d881"
+    },
+    "node site/tools/test_curriculum_validation.cjs": {
+      "command": "node site/tools/test_curriculum_validation.cjs",
+      "fingerprint": "2ea75c78bfcf0bec5d7bac02fe8cc8f988ff424cae760b9d598d5082eea62f7a"
+    },
+    "node site/tools/test_video_coming_soon.cjs": {
+      "command": "node site/tools/test_video_coming_soon.cjs",
+      "fingerprint": "563bd3abe3a03bd7ce6568bc08b53b174b19144099bbe9954e1ccd4d3a977dca"
+    },
+    "node site/tools/test_phase2_pilot.cjs": {
+      "command": "node site/tools/test_phase2_pilot.cjs",
+      "fingerprint": "80250c0526f91a2fb090f533a9476c2d74d70a39aa40ae203d3b812c5d2d2702"
+    },
+    "node site/tools/test_math_notation.cjs": {
+      "command": "node site/tools/test_math_notation.cjs",
+      "fingerprint": "18af2262b4b38d958e60ce7c1cc29ac4fcc5b76f3b0160ac0ab6a97f85e2d78b"
+    },
+    "node site/tools/test_set_language_journey.cjs": {
+      "command": "node site/tools/test_set_language_journey.cjs",
+      "fingerprint": "713cdc4732556b2a5aa65797f52c03be705c9099799872f8f355a8ea0dd03a9f"
+    },
+    "node site/tools/test_g9_compact_concepts.cjs": {
+      "command": "node site/tools/test_g9_compact_concepts.cjs",
+      "fingerprint": "1fbf07852b6a6f13b79f22e0641dd8d1f187b458ec69d3473ccc6d5538739d59"
+    },
+    "node site/tools/test_g9_textbook_activities.cjs": {
+      "command": "node site/tools/test_g9_textbook_activities.cjs",
+      "fingerprint": "aace95752f16e683bce04bd735e1b07db598d3ffa6fd9766644ed3bffe20c5e1"
+    },
+    "node site/tools/test_textbook_ex1_1_q1.cjs": {
+      "command": "node site/tools/test_textbook_ex1_1_q1.cjs",
+      "fingerprint": "2d86f131b31e9464d761dc3fb8cb22ef2c1e49bda72765da18d2df047b543556"
+    },
+    "node site/tools/test_textbook_ex1_1_q2.cjs": {
+      "command": "node site/tools/test_textbook_ex1_1_q2.cjs",
+      "fingerprint": "5a97f5f583b463496cb4e93f6cc66768ddfa75ab232456acfdcf230a51277f00"
+    },
+    "node site/tools/test_textbook_ex1_1_integration.cjs": {
+      "command": "node site/tools/test_textbook_ex1_1_integration.cjs",
+      "fingerprint": "519b21920e96ab3bee5595d4d2e7918a5820c22e40271d29472c19a1a95c01aa"
+    },
+    "node site/tools/test_textbook_ex1_1_q3a.cjs": {
+      "command": "node site/tools/test_textbook_ex1_1_q3a.cjs",
+      "fingerprint": "baeb0a36b5daebe4505e68f1b5c686a0b4d0a022e468b29db56d7da06f9307a3"
+    },
+    "node site/tools/test_textbook_ex1_1_q3b.cjs": {
+      "command": "node site/tools/test_textbook_ex1_1_q3b.cjs",
+      "fingerprint": "94d03943f049d88ebb6ace65f22ee0f41d6b53b921a34c04b061c18aac5aced8"
+    },
+    "node site/tools/test_question_navigation.cjs": {
+      "command": "node site/tools/test_question_navigation.cjs",
+      "fingerprint": "31f0eaab2ea97e1adc05d048db09c1f297ca7cf8e6e74b1b740e83ee05741395"
+    },
+    "node site/tools/test_back_to_chapters.cjs": {
+      "command": "node site/tools/test_back_to_chapters.cjs",
+      "fingerprint": "50393799921121b3a3b7dfd30b1471d6e42813e208c0f9028af322580a670210"
+    },
+    "node site/tools/test_persistent_question.cjs": {
+      "command": "node site/tools/test_persistent_question.cjs",
+      "fingerprint": "ecbb7e3ee39fd681c768d5696766fecbc3628ba4f2af5bb11a49bffd70fbe581"
+    },
+    "node site/tools/test_exact_textbook_fidelity.cjs": {
+      "command": "node site/tools/test_exact_textbook_fidelity.cjs",
+      "fingerprint": "a09ab8b1375f84b0ab0234ca9d1fac02f274de7e0e9b945a2ecf72c41491b160"
+    },
+    "node site/tools/test_g9_ch1_ex13.cjs": {
+      "command": "node site/tools/test_g9_ch1_ex13.cjs",
+      "fingerprint": "6c6aba5d6e29df140b29e386cc4584a8cb63e5779a9f1493bbc060d00fd483d5"
+    },
+    "node site/tools/test_g9_ch1_ex14.cjs": {
+      "command": "node site/tools/test_g9_ch1_ex14.cjs",
+      "fingerprint": "4ae5e1939f99999a31e0467610faa96d2d4cfa774c8deddd4e5a58834a4d4ba9"
+    },
+    "node site/tools/test_g9_ch1_ex15.cjs": {
+      "command": "node site/tools/test_g9_ch1_ex15.cjs",
+      "fingerprint": "92fbeb91e49dabbf9a1e81fc2a6b17cf261552d0b24d43038801afe6151e6d5c"
+    },
+    "node site/tools/test_g9_ch1_ex16.cjs": {
+      "command": "node site/tools/test_g9_ch1_ex16.cjs",
+      "fingerprint": "dfcabdce9cda2403a69521c24ae0e501e07fd2dfe869467f6e01dff926330142"
+    },
+    "node site/tools/test_g9_ch1_ex17.cjs": {
+      "command": "node site/tools/test_g9_ch1_ex17.cjs",
+      "fingerprint": "93dbe9ed76eae6b02b5c6a70001031c3c7247d35e8c5383990a68593ef937374"
+    },
+    "node site/tools/test_exercise_direct.cjs": {
+      "command": "node site/tools/test_exercise_direct.cjs",
+      "fingerprint": "f77cdfc71a0ff53a2cdbf63fa29ee41e4bdaecaa97cb8c8e20fc6cb632bcdcb1"
+    },
+    "node site/tools/test_math_first.cjs": {
+      "command": "node site/tools/test_math_first.cjs",
+      "fingerprint": "26085451616f553cdc6d9cf45fb3fbe9d020e0e765d7dc55f90405677be5abac"
+    },
+    "node site/tools/test_quiet_reader.cjs": {
+      "command": "node site/tools/test_quiet_reader.cjs",
+      "fingerprint": "3f4eec256df3d5b0402a42703583377faf66b800b3339c3144b4d0372a92e39a"
+    },
+    "node site/tools/test_pinned_reader.cjs": {
+      "command": "node site/tools/test_pinned_reader.cjs",
+      "fingerprint": "4c2e1d34bfe883a830da276351e0c36fdeffee6b3f544f8dabe250a1f91b2ce4"
+    },
+    "node site/tools/test_sticky_example_layout.cjs": {
+      "command": "node site/tools/test_sticky_example_layout.cjs",
+      "fingerprint": "b4b39cd952ebbde4c806477ca2309bf8a2909a30d6e8d5ec43b229cfca3abb47"
+    },
+    "node site/tools/test_g9_ch9_probability_2025.cjs": {
+      "command": "node site/tools/test_g9_ch9_probability_2025.cjs",
+      "fingerprint": "e57a729e4d2f7192185dd1f70ce43ea50582b4052f4c1450289b54a19888e456"
+    },
+    "node site/tools/test_g9_ch9_complete_content.cjs": {
+      "command": "node site/tools/test_g9_ch9_complete_content.cjs",
+      "fingerprint": "9b48e61acb76003461536f277aee3018e80318149b5d487fa5afde5258205647"
+    },
+    "node site/tools/test_g9_ch7_heron.cjs": {
+      "command": "node site/tools/test_g9_ch7_heron.cjs",
+      "fingerprint": "2e9cd9a604c489a9ae7fa6c9a59fbe745920fec05d2f779e7dc40986b921bb44"
+    },
+    "node site/tools/test_g9_english_bulk_20261109.cjs": {
+      "command": "node site/tools/test_g9_english_bulk_20261109.cjs",
+      "fingerprint": "2fdc8dd868173a8b41f880b48b4c11fa13d0b95246b312d706c0acc667b4f6cd"
+    },
+    "node site/tools/test_grade10_exercise_1_1.cjs": {
+      "command": "node site/tools/test_grade10_exercise_1_1.cjs",
+      "fingerprint": "83f117d82d0b09a21754508399f4800015f8a11c53301e6cdf1c83d40d39fe1a"
+    },
+    "node site/tools/test_g10_frontier_tamil_answers.cjs": {
+      "command": "node site/tools/test_g10_frontier_tamil_answers.cjs",
+      "fingerprint": "497560190722dd1fe3bcb0c422094bea43da7374e2f6f61e8f6b2b7cb25f7b08"
+    },
+    "node site/tools/test_g10_frontier_numbers_hints.cjs": {
+      "command": "node site/tools/test_g10_frontier_numbers_hints.cjs",
+      "fingerprint": "0c5303daf717457438e44161648e4edb5473950e2ef0064dd055c017376a1fa8"
+    },
+    "node site/tools/test_g10_frontier_coordinate.cjs": {
+      "command": "node site/tools/test_g10_frontier_coordinate.cjs",
+      "fingerprint": "94761503cbaffc93a41a9e0331d8cc719fed5f1a04ae74a690cd3420afe1f6a5"
+    },
+    "node site/tools/test_g10_frontier_hints.cjs": {
+      "command": "node site/tools/test_g10_frontier_hints.cjs",
+      "fingerprint": "514d5d6e26b38c63a9b2d268d1f7c8aafa7544d6c2e2e7228627cf0f3655d4c3"
+    },
+    "node site/tools/test_g10_frontier_source_tables.cjs": {
+      "command": "node site/tools/test_g10_frontier_source_tables.cjs",
+      "fingerprint": "43dbdb52cbe7c1932703320e0ba3e73a5ad80dd467bd00d840d74c70046e3ed9"
+    },
+    "node site/tools/test_grade10_ch1_complete.cjs": {
+      "command": "node site/tools/test_grade10_ch1_complete.cjs",
+      "fingerprint": "eae2c9b6b1313f911a5ac4ac245cde4ad5a9ab1130376e9226201f15ae746d6c"
+    },
+    "python3 site/tools/verify_video_assets.py": {
+      "command": "python3 site/tools/verify_video_assets.py",
+      "fingerprint": "f87f4af0a970df96b158c492fbfd5866446749ab374d3bb375774234e8c1849a"
+    },
+    "node site/tools/test_teacher_portal_loader.cjs": {
+      "command": "node site/tools/test_teacher_portal_loader.cjs",
+      "fingerprint": "f2904e437eef02fbc97bcf0f2872ac3bf46f4af3fed49f67506fa9a80738fc2f"
+    },
+    "node site/tools/test_curriculum_bulk.cjs": {
+      "command": "node site/tools/test_curriculum_bulk.cjs",
+      "fingerprint": "322cb3f03fb39bc097daf4e426cda4c3f514ece5dc25b132785fd05821f96a23"
+    },
+    "node site/tools/bulk/test_remote_lease.cjs": {
+      "command": "node site/tools/bulk/test_remote_lease.cjs",
+      "fingerprint": "2c6664022006a0cc00729af6c4df3a6250d48f226f3e0e46196dcf3e9ed92826"
+    },
+    "node site/tools/bulk/test_execution_preflight.cjs": {
+      "command": "node site/tools/bulk/test_execution_preflight.cjs",
+      "fingerprint": "d84828df2b7035921a2c5381e2817f126066bf079b110a2e83657e4728de67e6"
+    },
+    "node site/tools/curriculum_bulk.cjs validate-all": {
+      "command": "node site/tools/curriculum_bulk.cjs validate-all",
+      "fingerprint": "70238a3c5c34b5ebc052123d97316e693608fff97fa4fb1c314c68ef22366759"
+    },
+    "node site/tools/test_project_status.cjs": {
+      "command": "node site/tools/test_project_status.cjs",
+      "fingerprint": "24988d5335755a7a16ca437b27345f0c3431a0c76693ea142285d5600a12658d"
+    },
+    "node site/tools/test_g10_checkpoint_20261110.cjs": {
+      "command": "node site/tools/test_g10_checkpoint_20261110.cjs",
+      "fingerprint": "bec09b3d427fdae90555203c84132ac826977dc265c816ffdac9054d4eb8cd1a"
+    },
+    "node site/tools/test_g10_seven_recovery.cjs": {
+      "command": "node site/tools/test_g10_seven_recovery.cjs",
+      "fingerprint": "fb3486befb99e9cbc24b3fea53f38e885760084003d072ae280f4a7951de29fb"
+    },
+    "node site/tools/test_g10_statistics_q5_q10.cjs": {
+      "command": "node site/tools/test_g10_statistics_q5_q10.cjs",
+      "fingerprint": "1f65d3241f954ff08e200da0512a1e077ac30e63f6c7092dcf9da2e1d0c563ce"
+    },
+    "node site/tools/test_g10_stats_q11_q15.cjs": {
+      "command": "node site/tools/test_g10_stats_q11_q15.cjs",
+      "fingerprint": "ffa38d397d0da3926d4758da3f7ed86ca42bb77c2d4d2cb07cb193490ceedccc"
+    },
+    "node site/tools/test_g10_stats_ex8_2_q1_q3.cjs": {
+      "command": "node site/tools/test_g10_stats_ex8_2_q1_q3.cjs",
+      "fingerprint": "50abf219559ab9f4e2fc8f7e2320944ca563a54016401378e60dd16c369fec21"
+    },
+    "node site/tools/test_g10_stats_ex8_2_q4_q8.cjs": {
+      "command": "node site/tools/test_g10_stats_ex8_2_q4_q8.cjs",
+      "fingerprint": "92259c184a14d2fb9f42ff9683ade327e7dc3bfbb95441ebabf128bc5b7becde"
+    },
+    "node site/tools/test_g10_prob_ex8_3.cjs": {
+      "command": "node site/tools/test_g10_prob_ex8_3.cjs",
+      "fingerprint": "c729c0fdfefe46a207275577c94d2d467265c7cb0eecab1bad1a8c355f0fa2eb"
+    },
+    "node site/tools/test_g10_ch8_ex8_4.cjs": {
+      "command": "node site/tools/test_g10_ch8_ex8_4.cjs",
+      "fingerprint": "9b8668bec7f1f707905bda1cfeed8d942c6952677aef9b16932621a3d2f2b850"
+    },
+    "node site/tools/test_g10_ch8_ex8_5.cjs": {
+      "command": "node site/tools/test_g10_ch8_ex8_5.cjs",
+      "fingerprint": "2246e9c9add93e3ee9b654d5ebd928b8d4392cd733596872d7f823a8f177faf9"
+    },
+    "node site/tools/test_g10_ch8_unit.cjs": {
+      "command": "node site/tools/test_g10_ch8_unit.cjs",
+      "fingerprint": "1b6d353ad753a9e0e10d0b1be5547c9b112daf05624ef0a449b4ddcf4b508218"
+    },
+    "node site/tools/test_g10_ch8_concepts.cjs": {
+      "command": "node site/tools/test_g10_ch8_concepts.cjs",
+      "fingerprint": "3ebe4da5c5fd59e71e4a0742897b6b0b0f19464eeb3400e5b7941ee2f6be3f33"
+    },
+    "node site/tools/test_chatgpt_math_g10.cjs": {
+      "command": "node site/tools/test_chatgpt_math_g10.cjs",
+      "fingerprint": "d4d85e606f5457b94cd863190103d3c7b451883d2ee8039eeec0dab59d3b9626"
+    },
+    "node site/tools/test_g10_ch1_chatgpt_math.cjs": {
+      "command": "node site/tools/test_g10_ch1_chatgpt_math.cjs",
+      "fingerprint": "3a37ae0375b71b07ce507e184a6b66fa6797541e01beefe58489fde55ddbb482"
+    },
+    "node site/tools/test_g10_remaining_math.cjs": {
+      "command": "node site/tools/test_g10_remaining_math.cjs",
+      "fingerprint": "a1661a9879c93aa616f5cee31a8bfe48982100af87f3366cd2d7cb79e6d6ea23"
+    },
+    "node site/tools/test_katex_notation.cjs": {
+      "command": "node site/tools/test_katex_notation.cjs",
+      "fingerprint": "1ccc415f89326cb4642e8677cca734cd67a393f8a0bafcd68281644eead2d4fe"
+    },
+    "node site/tools/test_matrix_pilot.cjs": {
+      "command": "node site/tools/test_matrix_pilot.cjs",
+      "fingerprint": "6d6adb6742350a4f6b1efab28cf2a4619091807fea7a4d715c7561445fd78d35"
+    },
+    "node site/tools/test_standard_solutions.cjs": {
+      "command": "node site/tools/test_standard_solutions.cjs",
+      "fingerprint": "eeee5bb06e966688ef9362834a900805b83d6423608f3203658f49063b4db104"
+    },
+    "node site/tools/test_g12_matrix_math.cjs": {
+      "command": "node site/tools/test_g12_matrix_math.cjs",
+      "fingerprint": "bf221193bec63c10943a62dfa1c385bf895c1034ff536f75aa23e79fbe094aa7"
+    },
+    "node site/tools/test_g10_ch2_ex2_2_release.cjs": {
+      "command": "node site/tools/test_g10_ch2_ex2_2_release.cjs",
+      "fingerprint": "ab3e594167e31c0d8784d730c349480962076dcf39ef2f6e660f44028dd3033e"
+    },
+    "node site/tools/test_g10_ch2_typography.cjs": {
+      "command": "node site/tools/test_g10_ch2_typography.cjs",
+      "fingerprint": "396cadab7fc50f7c78e0c7844397f03c4f353936c5710af198752bd35b2f4b6d"
+    },
+    "node site/tools/test_g10_ch2_power_baseline.cjs": {
+      "command": "node site/tools/test_g10_ch2_power_baseline.cjs",
+      "fingerprint": "f05e5a9e0cb6a001f9ad5ef00c07845325cc559f035a1d4ce07a393acea07345"
+    },
+    "node site/tools/test_g9_clear_math.cjs": {
+      "command": "node site/tools/test_g9_clear_math.cjs",
+      "fingerprint": "2cbd5bf873ad9d105f341af8d3bcc65ad7277a240549ff0aaba2fe3d5a1d4b97"
+    },
+    "node site/tools/test_g9_statistics_meaning.cjs": {
+      "command": "node site/tools/test_g9_statistics_meaning.cjs",
+      "fingerprint": "9b8ec5e7c48fb354ccb4dcd2d9b530e0d7b54bd889b01f37f76754c3b8fa294a"
+    },
+    "node site/tools/test_g9_statistics_frontier.cjs": {
+      "command": "node site/tools/test_g9_statistics_frontier.cjs",
+      "fingerprint": "db03d07a0f49c7cac6e842a9c7c77f2066a2d7dd4d72b5c695877e4d25cc7197"
+    },
+    "node site/tools/test_g9_ex3_2_release.cjs": {
+      "command": "node site/tools/test_g9_ex3_2_release.cjs",
+      "fingerprint": "85b6c403b5295f51b071dd024f97617bf3f80bd734df1a19e6767b756d65c6dd"
+    },
+    "node site/tools/test_g9_math_compiler.cjs": {
+      "command": "node site/tools/test_g9_math_compiler.cjs",
+      "fingerprint": "98aaf2879804236ef9032ddc094ba8228af825174751eca4c30e6a393f3cacc2"
+    },
+    "node site/tools/test_why_step_g10.cjs": {
+      "command": "node site/tools/test_why_step_g10.cjs",
+      "fingerprint": "781213843ad29988709712527030ef4440337303b0e1ee160b8e653784c56ec9"
+    },
+    "node site/tools/test_why_step_g9.cjs": {
+      "command": "node site/tools/test_why_step_g9.cjs",
+      "fingerprint": "4d7fc3132bf6bc3f3e4beca141e03b11c700421b170c812fffed5850d20403a1"
+    },
+    "node docs/curriculum/grade-9/tests/ex1-2-source-audit-math.cjs": {
+      "command": "node docs/curriculum/grade-9/tests/ex1-2-source-audit-math.cjs",
+      "fingerprint": "80442cb2c248aaf803e6d48261b2461aebd08acb47499593e3474be58e97ad18"
+    },
+    "node docs/curriculum/grade-9/tests/ex2-1-source-audit-math.cjs": {
+      "command": "node docs/curriculum/grade-9/tests/ex2-1-source-audit-math.cjs",
+      "fingerprint": "0278385b253d5833a0f54c6fa949bb6d2455c26dd126da0f27ea1af5d9e4df3e"
+    },
+    "node docs/curriculum/grade-9/tests/ex2-2-source-audit-math.cjs": {
+      "command": "node docs/curriculum/grade-9/tests/ex2-2-source-audit-math.cjs",
+      "fingerprint": "2b2688e5e0878df2a72c4271f1d57d0e06cd7338758d9a49b5f5234fe8db0923"
+    },
+    "node docs/curriculum/grade-9/tests/ex2-3-source-audit-math.cjs": {
+      "command": "node docs/curriculum/grade-9/tests/ex2-3-source-audit-math.cjs",
+      "fingerprint": "ac6b5d2c63bce49dad4ecab008f993a8ee28e94f80b2a6de12518f514929bff4"
+    },
+    "node docs/curriculum/grade-9/tests/ex3-1-q1-q2-source-candidates.cjs": {
+      "command": "node docs/curriculum/grade-9/tests/ex3-1-q1-q2-source-candidates.cjs",
+      "fingerprint": "c84b4f1de25385bb7311ef7a7e06ef714ffb82f92f083efc113c4378c1287fa6"
+    },
+    "node docs/curriculum/grade-9/tests/ex3-1-q3-q4-source-candidates.cjs": {
+      "command": "node docs/curriculum/grade-9/tests/ex3-1-q3-q4-source-candidates.cjs",
+      "fingerprint": "a908373b09377a8e358966a8454924b72314cff7da3803f91f91fea6eb0b7158"
+    },
+    "node docs/curriculum/grade-9/tests/ex3-1-q5-q9-source-candidates.cjs": {
+      "command": "node docs/curriculum/grade-9/tests/ex3-1-q5-q9-source-candidates.cjs",
+      "fingerprint": "fe992945041e8255ce8d365a64b095b6d3f3702f3d41daf3ea53b48f6d1cbfc4"
+    },
+    "node site/tools/test_g9_ex3_1_q1_q2_release.cjs": {
+      "command": "node site/tools/test_g9_ex3_1_q1_q2_release.cjs",
+      "fingerprint": "33d1e21df190785a8718034142bf789e300a16591919f39c1efd3247eda16dbb"
+    },
+    "node site/tools/test_g9_ex3_1_q3_q9_release.cjs": {
+      "command": "node site/tools/test_g9_ex3_1_q3_q9_release.cjs",
+      "fingerprint": "04edffcf1a41e56d385ed7e6a26a30b04bcc3efdc403663ee764cbf75e2a2364"
+    },
+    "node site/tools/test_g9_ex1_2_candidates.cjs": {
+      "command": "node site/tools/test_g9_ex1_2_candidates.cjs",
+      "fingerprint": "a8cbb931cde341c50497ccf5085e0f22b44348f4d77a4ab6d4ff5f84fffe66b8"
+    },
+    "node site/tools/test_g9_ex1_2_q1_release.cjs": {
+      "command": "node site/tools/test_g9_ex1_2_q1_release.cjs",
+      "fingerprint": "d7b3514559851f68b60921ba464f58c89889aef76d3c1b1805b40e724a0ccb00"
+    },
+    "node site/tools/test_g9_ex1_2_q2_draft.cjs": {
+      "command": "node site/tools/test_g9_ex1_2_q2_draft.cjs",
+      "fingerprint": "a9a8a95cbbbd855809e6de1bd443d888a7902c41317ff5bae56215b623643e06"
+    },
+    "node site/tools/test_g9_ex1_2_q5_iii_q6_batch.cjs": {
+      "command": "node site/tools/test_g9_ex1_2_q5_iii_q6_batch.cjs",
+      "fingerprint": "09934581c9a5f0dceb1d0c8bb794d41bbdf27958694df3e413a3f976e91856ff"
+    },
+    "node site/tools/test_g9_ex1_2_q3_q5_batch1.cjs": {
+      "command": "node site/tools/test_g9_ex1_2_q3_q5_batch1.cjs",
+      "fingerprint": "8a03d1102ee376a42e4e060f08a0ae10b99c655aae5762afc1478fc704565aa1"
+    },
+    "node site/tools/test_g9_ex1_2_q7_q10_batch.cjs": {
+      "command": "node site/tools/test_g9_ex1_2_q7_q10_batch.cjs",
+      "fingerprint": "ab140d60cbfab3fa32f4921c542877d0bb70004dc0fac5779f184852c9114d4c"
+    },
+    "node site/tools/test_g9_ex1_2_combined_release.cjs": {
+      "command": "node site/tools/test_g9_ex1_2_combined_release.cjs",
+      "fingerprint": "1f54a4a8a5929d85d07dbf1bd3d77dd501bc3044da166ae58e6c30588cbf3459"
+    },
+    "node site/tools/bulk/test_trace_g9_gemini_handoff.cjs": {
+      "command": "node site/tools/bulk/test_trace_g9_gemini_handoff.cjs",
+      "fingerprint": "974e56abd2384fc1ccca509b191af75aea607cf4fdb06758b1935b578794ffc3"
+    },
+    "python3 -m unittest discover -s site/tools/bulk -p test_trace_intake.py -v": {
+      "command": "python3 -m unittest discover -s site/tools/bulk -p test_trace_intake.py -v",
+      "fingerprint": "dd212ab763e7c8a9de980d5dc2d873fd58c84e12f1534e306f5510b20450317b"
+    },
+    "node site/tools/bulk/test_trace_reconcile.cjs": {
+      "command": "node site/tools/bulk/test_trace_reconcile.cjs",
+      "fingerprint": "2c01d948f3cd407f8145b82a7040639161275e81a09b2a10c611e22739c01930"
+    },
+    "node site/tools/bulk/test_trace_broker.cjs": {
+      "command": "node site/tools/bulk/test_trace_broker.cjs",
+      "fingerprint": "8a5223a99e4ec8eca3840af7f571f0be8431a7e62160a22246a44418048ea464"
+    },
+    "node site/tools/bulk/test_trace_cramer.cjs": {
+      "command": "node site/tools/bulk/test_trace_cramer.cjs",
+      "fingerprint": "410bc88dd0a89682388632eb75374e114b402bf5aa01d6991ca6de4ca36c0ad8"
+    },
+    "node site/tools/bulk/test_trace_pilot.cjs": {
+      "command": "node site/tools/bulk/test_trace_pilot.cjs",
+      "fingerprint": "b99eb61087d70bd00b43d9491321d3d4228d4b5c0176424b279850ba0649f5de"
+    },
+    "node site/tools/bulk/test_trace_source_guard.cjs": {
+      "command": "node site/tools/bulk/test_trace_source_guard.cjs",
+      "fingerprint": "bb5c274acd1ae82b92cc4a8a39e6d529f707185953f9a963e3c8087ae32f75e6"
+    },
+    "node site/tools/bulk/test_trace_progress.cjs": {
+      "command": "node site/tools/bulk/test_trace_progress.cjs",
+      "fingerprint": "682016780ce2364d8683db53321ddd7eca35301c59558d0d907a89d009296996"
+    },
+    "node site/tools/bulk/test_trace_dual_ai.cjs": {
+      "command": "node site/tools/bulk/test_trace_dual_ai.cjs",
+      "fingerprint": "d3a2d84928454e8bb60b15123fd9d4b6b48684a099192d810b0ce90421d64886"
+    },
+    "node site/tools/bulk/trace_dual_cli.cjs --demo": {
+      "command": "node site/tools/bulk/trace_dual_cli.cjs --demo",
+      "fingerprint": "07b05c70912640d47b2fc625fb9eb0be45a9d6ab34371a88bf87e126cabedbb2"
+    },
+    "node site/tools/bulk/test_trace_dual_evidence.cjs": {
+      "command": "node site/tools/bulk/test_trace_dual_evidence.cjs",
+      "fingerprint": "ec5ab02fe54c2c58158fc0724a5919821c72b889b7023ec830b0f0f659798685"
+    },
+    "node site/tools/bulk/test_trace_dual_rehearsal.cjs": {
+      "command": "node site/tools/bulk/test_trace_dual_rehearsal.cjs",
+      "fingerprint": "2ee122dbbfad837999431d32c491e9c3ac1dc8a956570c1c17f5bda6856e4b31"
+    },
+    "node site/tools/bulk/test_trace_g9_g10_batch.cjs": {
+      "command": "node site/tools/bulk/test_trace_g9_g10_batch.cjs",
+      "fingerprint": "20efd4132da7cca70d1891984bd8b33512b76361accf91724445c3a0ce5b5c38"
+    },
+    "node site/tools/test_paper_indigo_theme.cjs": {
+      "command": "node site/tools/test_paper_indigo_theme.cjs",
+      "fingerprint": "e0a2bca7ed7bdbd40a639c4bc309fe98d69ec64b91eae5dd09c83229a721aadc"
+    },
+    "node site/tools/test_g10_ch2_trace.cjs": {
+      "command": "node site/tools/test_g10_ch2_trace.cjs",
+      "fingerprint": "575b83b553146fd4117c97e20d51b06d3f1d65674d08548f3262c75cbd6515a3"
+    },
+    "node site/tools/test_g10_ch2_top_next.cjs": {
+      "command": "node site/tools/test_g10_ch2_top_next.cjs",
+      "fingerprint": "b61d8bfd102daf2cefb9d57b3b53108e6afc57324a9748a404331a50829e6a94"
+    },
+    "node site/tools/test_g10_ch2_ex2_5_release.cjs": {
+      "command": "node site/tools/test_g10_ch2_ex2_5_release.cjs",
+      "fingerprint": "0e96b8c977379a0b193e54bcea2a9ee7217c2afbc8d71a133ec2b9c509aa2079"
+    },
+    "node site/tools/test_g10_ch2_ex2_6_release.cjs": {
+      "command": "node site/tools/test_g10_ch2_ex2_6_release.cjs",
+      "fingerprint": "c627b1d44aa51bf4d6c75e3a76499621c09b54421c54803521d36ef1390d2d86"
+    },
+    "node site/tools/test_g10_ch2_ex2_7_release.cjs": {
+      "command": "node site/tools/test_g10_ch2_ex2_7_release.cjs",
+      "fingerprint": "8b0197051800d0b741ecdb8caf92588275619fdde576f62bee2d9c41740b6638"
+    },
+    "node site/tools/test_g10_ch2_ex2_8_release.cjs": {
+      "command": "node site/tools/test_g10_ch2_ex2_8_release.cjs",
+      "fingerprint": "94514160143cdc00075c0bedf1fe074576f37bde21aae3615754f9483b19cca5"
+    },
+    "node site/tools/test_g10_ch2_ex2_9_release.cjs": {
+      "command": "node site/tools/test_g10_ch2_ex2_9_release.cjs",
+      "fingerprint": "20751c85c793aff34e59c05e7d60ae31ef0948cc9fe9bb25377b40dbf900317f"
+    },
+    "node site/tools/test_g10_ch2_unit_and_ex31_release.cjs": {
+      "command": "node site/tools/test_g10_ch2_unit_and_ex31_release.cjs",
+      "fingerprint": "ec9fac49e06f22f08aeee6705f92a2b2907283c015085637e805142bbd05b14f"
+    },
+    "node site/tools/test_g10_ch3_ex32_to_36_release.cjs": {
+      "command": "node site/tools/test_g10_ch3_ex32_to_36_release.cjs",
+      "fingerprint": "c4ab7000573dce4efb1d97bf9429c63431423b1600fbcd15b4ca5b8162c5ca35"
+    },
+    "node site/tools/test_g10_ch3_ex37_to_39_release.cjs": {
+      "command": "node site/tools/test_g10_ch3_ex37_to_39_release.cjs",
+      "fingerprint": "45524049909c503eb428d35522e7a85fa7ace2857fd8462af9574f8f827bc448"
+    },
+    "node site/tools/test_g10_ch3_ex310_to_312_release.cjs": {
+      "command": "node site/tools/test_g10_ch3_ex310_to_312_release.cjs",
+      "fingerprint": "7b31cc43c54465214f94a8decf35240fd3c3f3249dbd551b5e7787eb614b9c15"
+    },
+    "node site/tools/test_g10_ch3_ex313_to_314_release.cjs": {
+      "command": "node site/tools/test_g10_ch3_ex313_to_314_release.cjs",
+      "fingerprint": "e18b5c862858a384e969e0322c62a066268740a8f1f1771863b668a40b5fcd3d"
+    },
+    "node site/tools/test_g10_ch3_ex315_release.cjs": {
+      "command": "node site/tools/test_g10_ch3_ex315_release.cjs",
+      "fingerprint": "a286711b46f9fb39993d751c21880bc4d859de38c9214e5996b0ac78900c6e00"
+    },
+    "node site/tools/test_g10_ch2_gp_sum.cjs": {
+      "command": "node site/tools/test_g10_ch2_gp_sum.cjs",
+      "fingerprint": "17bd86d17d0daaa8fe59cd4ac7b1a8b33584bc7cb70f9a7aa17c1ae480c96c74"
+    },
+    "node site/tools/test_trace_gp_fola_v2_release.cjs": {
+      "command": "node site/tools/test_trace_gp_fola_v2_release.cjs",
+      "fingerprint": "305e59627178585b8461141bc6e843ee88a09e90da4fd65c95c5d2f8e0c4488a"
+    },
+    "node site/tools/test_g10_ch2_discovery.cjs": {
+      "command": "node site/tools/test_g10_ch2_discovery.cjs",
+      "fingerprint": "93a7eeb4e7a606cf3a95df0a97daf68b5d7b9b3f7fbc5bc042eb4485eb393a9c"
+    },
+    "python3 site/tools/test_trace_gp_video.py": {
+      "command": "python3 site/tools/test_trace_gp_video.py",
+      "fingerprint": "21c82b6122b89540bb0c9f636572311c0844064223fed47a1f75c13e797030f8"
+    },
+    "python3 site/tools/test_trace_thales_video.py": {
+      "command": "python3 site/tools/test_trace_thales_video.py",
+      "fingerprint": "52918dd57afbdacaeb3913faad8918c188fbb7b4880c14ddbe58f022821abaf2"
+    },
+    "python3 site/tools/test_trace_thales_one_wav.py": {
+      "command": "python3 site/tools/test_trace_thales_one_wav.py",
+      "fingerprint": "ddbe2b4ab9e11b27dda4245dce765d835c252969a73a057f80217d1da1fa5289"
+    },
+    "python3 site/tools/test_trace_voice_policy.py": {
+      "command": "python3 site/tools/test_trace_voice_policy.py",
+      "fingerprint": "336c2a316ed758d510f2e4981893b0707d4e31e7cb17be6c2c14ae9255adeead"
+    },
+    "python3 site/tools/test_trace_fola_voice.py": {
+      "command": "python3 site/tools/test_trace_fola_voice.py",
+      "fingerprint": "c9ae9bc92801be46cb827cb91890f47772b85ab9d226c3c1e7f331d5ea47fb2e"
+    },
+    "python3 site/tools/test_trace_voice_pack_import.py": {
+      "command": "python3 site/tools/test_trace_voice_pack_import.py",
+      "fingerprint": "013f38e31d12c40bd078dbb39a66bd4d53173142957b9fce1ddd6f4ae4bfda46"
+    },
+    "python3 -m py_compile site/tools/trace_gp_artwork.py": {
+      "command": "python3 -m py_compile site/tools/trace_gp_artwork.py",
+      "fingerprint": "fac223977cc3880beff56455a51958190341a890affb15a0f71e47855fcdc08d"
+    },
+    "node site/tools/test_g10_ch2_trace_release.cjs": {
+      "command": "node site/tools/test_g10_ch2_trace_release.cjs",
+      "fingerprint": "477f222120c7e9160e87d5239e779ebadd2742b7f225e57ac82affcfd31384ca"
+    },
+    "node site/tools/test_g10_ch2_ex2_3_modular.cjs": {
+      "command": "node site/tools/test_g10_ch2_ex2_3_modular.cjs",
+      "fingerprint": "a483c2acab3585ee77cc9e7fdf8f15bd78ac33369b6e4d3922502b52be332306"
+    },
+    "node site/tools/test_g10_ch2_ex2_4_staging.cjs": {
+      "command": "node site/tools/test_g10_ch2_ex2_4_staging.cjs",
+      "fingerprint": "1cb70a8975676aa0a003778bdcef600797771b0b910e6345709b3604cfb93dd4"
+    },
+    "node site/tools/test_bond_light_theme.cjs": {
+      "command": "node site/tools/test_bond_light_theme.cjs",
+      "fingerprint": "4b7e171afb0e3d046ae8bc113edce74e7601df0903d66d4c4fa9dfe216a99368"
+    },
+    "node site/tools/test_g10_ch2_concept_quality.cjs": {
+      "command": "node site/tools/test_g10_ch2_concept_quality.cjs",
+      "fingerprint": "8ac7d95d69edd1f428c8046919db7b537d51d09e309e0ead06e7061c70e7b13b"
+    },
+    "node site/tools/test_g10_ch3_concepts.cjs": {
+      "command": "node site/tools/test_g10_ch3_concepts.cjs",
+      "fingerprint": "c96e5876404519b19e4a8d8e7f65340f0aba3eb1276ede0b122267ea4d9d1344"
+    },
+    "node site/tools/test_g10_geometry_release.cjs": {
+      "command": "node site/tools/test_g10_geometry_release.cjs",
+      "fingerprint": "040d285a7ff9afc2e6775bfa3ed2a5d8f172355477dcc2c630d48eeb3368a618"
+    },
+    "node site/tools/test_g10_geometry_ex43_release.cjs": {
+      "command": "node site/tools/test_g10_geometry_ex43_release.cjs",
+      "fingerprint": "0cb1c0ca8c0c3735a905d175eda8145d4ae29166e0e1c1085daf2b18fc8e7863"
+    },
+    "node site/tools/test_g10_geometry_completion.cjs": {
+      "command": "node site/tools/test_g10_geometry_completion.cjs",
+      "fingerprint": "eb4f898a814bcb8808b4cafc761e14abfd368a647b4838cadf9f2a307d00e99e"
+    },
+    "node site/tools/test_g9_geometry_completion.cjs": {
+      "command": "node site/tools/test_g9_geometry_completion.cjs",
+      "fingerprint": "3563861fc9d2365124337f11be75fb941d03a48bf5fb73e65f10aba20240712f"
+    },
+    "node site/tools/test_g10_ch4_concepts.cjs": {
+      "command": "node site/tools/test_g10_ch4_concepts.cjs",
+      "fingerprint": "8f439bb6036fbe0f451a9bd9e55e7ef51437b8abda8685fe15a6e327b36c8fe6"
+    },
+    "node site/tools/test_g10_ch5_concepts.cjs": {
+      "command": "node site/tools/test_g10_ch5_concepts.cjs",
+      "fingerprint": "c73eaee44ab49941bea98d2af3692faa6c170401e825df5d65f34c82afc240f5"
+    },
+    "node site/tools/test_g10_ch6_concepts.cjs": {
+      "command": "node site/tools/test_g10_ch6_concepts.cjs",
+      "fingerprint": "ecc1dcd34bbafff8ebd42da4e9826cae6c994b88df52275b7a7f9ebccc7d8900"
+    },
+    "node site/tools/test_g10_ch7_concepts.cjs": {
+      "command": "node site/tools/test_g10_ch7_concepts.cjs",
+      "fingerprint": "fa725458476dde5e1a138e305ed6bdce09504a56bd54bc55e87a6baaf9ca0813"
+    },
+    "node site/tools/test_af01_remediations.cjs": {
+      "command": "node site/tools/test_af01_remediations.cjs",
+      "fingerprint": "153a7002f931585251e9ead0cc77b4d72a650d6afe0758d1e8ecfd0c36948a78"
+    },
+    "node site/tools/test_g10_ch5_ex51_release.cjs": {
+      "command": "node site/tools/test_g10_ch5_ex51_release.cjs",
+      "fingerprint": "c6d5adfceecad78e921e4d3529ce48fd8cf0f46fee82cd38014642949ea70f0d"
+    },
+    "node site/tools/test_g10_ch5_ex52_release.cjs": {
+      "command": "node site/tools/test_g10_ch5_ex52_release.cjs",
+      "fingerprint": "b12ed4626b5d99c5d9acbbae825a41d4ff1e4ddca956d71909d8680832846285"
+    },
+    "node site/tools/test_g10_ch5_ex53_release.cjs": {
+      "command": "node site/tools/test_g10_ch5_ex53_release.cjs",
+      "fingerprint": "bbe10956b548d73005788cd11cce9f3c7f449b8ed1b446f573c36aaf9371a878"
+    },
+    "node site/tools/test_g10_ch5_ex54_release.cjs": {
+      "command": "node site/tools/test_g10_ch5_ex54_release.cjs",
+      "fingerprint": "33ca60cc904f522b5ffb9e3c57bc2baaa73e7f263a3a8ab6b379cac3730f84dc"
+    },
+    "node site/tools/test_g10_ch5_ex55_unit_release.cjs": {
+      "command": "node site/tools/test_g10_ch5_ex55_unit_release.cjs",
+      "fingerprint": "e00ea9aed4837529db8460980c1084519a1ef85eb483d64a2e89295bcc178d14"
+    },
+    "node site/tools/test_g10_ch6_ex61_release.cjs": {
+      "command": "node site/tools/test_g10_ch6_ex61_release.cjs",
+      "fingerprint": "cb4e7def8643b6152e363cb87d12d05be4707f3266c61848f6b90e6f77abf5b2"
+    },
+    "node site/tools/test_g10_ch6_ex62_ex63_release.cjs": {
+      "command": "node site/tools/test_g10_ch6_ex62_ex63_release.cjs",
+      "fingerprint": "0ac812d3b759c589e561a30e985ef1d9425a6abcaab338069ff66374d4066843"
+    },
+    "node site/tools/test_g10_ch6_ex64_ex65_release.cjs": {
+      "command": "node site/tools/test_g10_ch6_ex64_ex65_release.cjs",
+      "fingerprint": "15ec2175681dfd4921b628488dbcb4d4e550cd19216b3c2a04874b3b4a7634ed"
+    },
+    "node site/tools/test_g10_ch6_unit_release.cjs": {
+      "command": "node site/tools/test_g10_ch6_unit_release.cjs",
+      "fingerprint": "b1d4667fe8334142b7f2ac9133b074236cb64be46a984adad433a84f717c15e4"
+    },
+    "node site/tools/test_af09_ch6_fixes.cjs": {
+      "command": "node site/tools/test_af09_ch6_fixes.cjs",
+      "fingerprint": "a9b17a01e7a20638a8405ecf37c7f48edfcbb03577502bc01b2d210f88795d3d"
+    },
+    "node site/tools/test_af09_p0_fixes.cjs": {
+      "command": "node site/tools/test_af09_p0_fixes.cjs",
+      "fingerprint": "018652e1dc59bd6973770e97f5bfb256e504a7b4da57dbcc769bf5c57bc1f709"
+    },
+    "node site/tools/test_af09_batch3_fixes.cjs": {
+      "command": "node site/tools/test_af09_batch3_fixes.cjs",
+      "fingerprint": "0b14c782581a026f711d352db53c486bfa5b0bfe91473e7e0fe0634c6c5c0350"
+    },
+    "node site/tools/test_g10_ch7_ex71_pilot.cjs": {
+      "command": "node site/tools/test_g10_ch7_ex71_pilot.cjs",
+      "fingerprint": "6865becbb2d4c49820d284b047c7f21f626461144eed1b2273c4fc560211d5ca"
+    },
+    "node site/tools/test_g10_ch7_ex71_q6_q10_draft.cjs": {
+      "command": "node site/tools/test_g10_ch7_ex71_q6_q10_draft.cjs",
+      "fingerprint": "d83f2d6e613caecfc28488085d06513d940b69848bc83902a022d98102335e54"
+    },
+    "node site/tools/test_g10_ch7_ex72_ex73.cjs": {
+      "command": "node site/tools/test_g10_ch7_ex72_ex73.cjs",
+      "fingerprint": "29e625366e69d44029441d1ab14ca1b042f09aec9135aface7901d0d1e6e60e9"
+    },
+    "node site/tools/test_g9_ch5_aud13_02.cjs": {
+      "command": "node site/tools/test_g9_ch5_aud13_02.cjs",
+      "fingerprint": "f73049ad4f1f513810743e5f1ae56ccd1297bec11c95cc41634a6dfb87ed7c97"
+    },
+    "node site/tools/test_g9_ch5_ex52_tamil.cjs": {
+      "command": "node site/tools/test_g9_ch5_ex52_tamil.cjs",
+      "fingerprint": "b7004eb8c30cfda9e90d4f93d26adb7e9e34452cce54a1298f8301f9187816cf"
+    },
+    "node site/tools/test_g9_ch6_aud14_02.cjs": {
+      "command": "node site/tools/test_g9_ch6_aud14_02.cjs",
+      "fingerprint": "a852196795f5097a0635c6c4ccbca42b77aa31a22437336381efed2de07953f5"
+    },
+    "node site/tools/test_g9_ch6_aud14_02_q4_q6.cjs": {
+      "command": "node site/tools/test_g9_ch6_aud14_02_q4_q6.cjs",
+      "fingerprint": "a25964e3f3dc38f3d4a1d3a9c9cebb2ffa089c593b5c0badd528fefd6aa843b6"
+    },
+    "node site/tools/test_g9_aud14_03_source_options.cjs": {
+      "command": "node site/tools/test_g9_aud14_03_source_options.cjs",
+      "fingerprint": "2ead7b994fa24344c40320706d5c03ae30bbd8f03fba9e52f056b69369ca9f38"
+    },
+    "node site/tools/test_g9_ex64_q2_q3_stage.cjs": {
+      "command": "node site/tools/test_g9_ex64_q2_q3_stage.cjs",
+      "fingerprint": "d0aec5a9989d3c607dc5b53887af56b39d6745d507a8bcca9379d25d2457df77"
+    },
+    "node site/tools/test_g9_algebra_concept.cjs": {
+      "command": "node site/tools/test_g9_algebra_concept.cjs",
+      "fingerprint": "8c8da065d890b66d4a6e6cb6817ef40282a46d359a95734a957cad9edddd4f13"
+    },
+    "node site/tools/test_g9_ch5_distance_concept.cjs": {
+      "command": "node site/tools/test_g9_ch5_distance_concept.cjs",
+      "fingerprint": "5bab9affe8ce2daaca4416f5a7dd22e13b6fd175ff6f0f9c90b6219c87943215"
+    },
+    "node site/tools/test_g9_ch3_complete.cjs": {
+      "command": "node site/tools/test_g9_ch3_complete.cjs",
+      "fingerprint": "24d31eac6bb0caa4c73813a95e596ea0d905227845cbea400ea543dba2fa6e5e"
+    },
+    "node site/tools/test_g9_ch5_complete.cjs": {
+      "command": "node site/tools/test_g9_ch5_complete.cjs",
+      "fingerprint": "b543b15e58c540e833b9bc387625f38a4f200d3a45c3d5b9352c347710eb0939"
+    },
+    "node site/tools/test_g10_ch7_ex74.cjs": {
+      "command": "node site/tools/test_g10_ch7_ex74.cjs",
+      "fingerprint": "ccf83f29960be43243a9eae5724b991614888dd4f03c8bd2e50c8f5b57a18057"
+    },
+    "node site/tools/test_g10_ch7_ex75.cjs": {
+      "command": "node site/tools/test_g10_ch7_ex75.cjs",
+      "fingerprint": "2d1eef2d00e5d741323787998a40bbddaac1ba4f14275c251659aad626a909ed"
+    },
+    "node site/tools/test_g10_ch7_unit7.cjs": {
+      "command": "node site/tools/test_g10_ch7_unit7.cjs",
+      "fingerprint": "ca4ffa354961c1ae214f35418b10d04cd6afb4488121f7c46cc9cd78f1a23035"
+    },
+    "node site/tools/test_g10_ch3_final_release.cjs": {
+      "command": "node site/tools/test_g10_ch3_final_release.cjs",
+      "fingerprint": "5e14c4d633737a3b766662c6fc0ce5e30ec26b88b7a287a28c8211750c82f4c1"
+    },
+    "node site/tools/test_g10_worked_examples.cjs": {
+      "command": "node site/tools/test_g10_worked_examples.cjs",
+      "fingerprint": "05dd686bf6136f30676db1f3ebee55cf037c9b60d4e83d7564187ce0c7feff77"
+    },
+    "node site/tools/test_g9_worked_examples.cjs": {
+      "command": "node site/tools/test_g9_worked_examples.cjs",
+      "fingerprint": "207a8315fa6fc418fe8263ecd184a12ee3c46e855ef82ba5d063ae8633a9e301"
+    },
+    "node site/tools/test_g10_socrates_visuals.cjs": {
+      "command": "node site/tools/test_g10_socrates_visuals.cjs",
+      "fingerprint": "19c778e66198480faa7de26914e722949857b30132217e82196e2d5c79bef90d"
+    },
+    "node site/tools/build_g9_socrates.cjs": {
+      "command": "node site/tools/build_g9_socrates.cjs",
+      "fingerprint": "9836bbe6b326b0c2e6f62ccd65f6cc256ba45f05ac41600dc745e9562c9d5e2f"
+    },
+    "node site/tools/test_echo_browser.cjs": {
+      "command": "node site/tools/test_echo_browser.cjs",
+      "fingerprint": "f72445177544835cb3b91548b977413dc52113e7895b1548dd41c49ed2db7289"
+    },
+    "node site/tools/test_exam_papers_browser.cjs": {
+      "command": "node site/tools/test_exam_papers_browser.cjs",
+      "fingerprint": "3d367c529c974fb37f4b0cdfe32da68933610638d0f14691996d087348c27585"
+    },
+    "node site/tools/test_g9_ch5_coordinate_figures_browser.cjs": {
+      "command": "node site/tools/test_g9_ch5_coordinate_figures_browser.cjs",
+      "fingerprint": "4253bab37afe7cbdb4694d55a042767803da8164578e39e31fdfe0206cd958d8"
+    },
+    "node site/tools/test_g10_ch5_coordinate_figures_browser.cjs": {
+      "command": "node site/tools/test_g10_ch5_coordinate_figures_browser.cjs",
+      "fingerprint": "df6421a19c6acc1a49b2a16e885c70f7937e5089bebd6c1035802d0ec418a877"
+    },
+    "node site/tools/test_g10_ch5_line_figures_browser.cjs": {
+      "command": "node site/tools/test_g10_ch5_line_figures_browser.cjs",
+      "fingerprint": "6e6a65d654961106a97aa1de46affb311996ea9ceb2ded5aab59ffb941162b2f"
+    },
+    "node site/tools/test_diagramguard_browser.cjs": {
+      "command": "node site/tools/test_diagramguard_browser.cjs",
+      "fingerprint": "1b8f1646b5451aac123354bd2898360b5daa893ab48888a40721fe7a1f28a306"
+    },
+    "node site/tools/test_sticky_example_layout_browser.cjs": {
+      "command": "node site/tools/test_sticky_example_layout_browser.cjs",
+      "fingerprint": "4cadbdbca133487ce01f20ae92b1fe5ab7175f080f0341baec9d3b516b43a850"
+    },
+    "node site/tools/test_exercise_direct_browser.cjs": {
+      "command": "node site/tools/test_exercise_direct_browser.cjs",
+      "fingerprint": "03bf4b5d781fc0f552699b56d2b312d5fa54d298d8a00ae758e9e8a934384029"
+    },
+    "node site/tools/test_g9_ch1_set_language_browser.cjs": {
+      "command": "node site/tools/test_g9_ch1_set_language_browser.cjs",
+      "fingerprint": "bb1ab5ea691b736bbb2a979aad3d70a1e074d5d6b03d75c7eb6fb718c95246b7"
+    },
+    "node site/tools/test_quiet_reader_browser.cjs": {
+      "command": "node site/tools/test_quiet_reader_browser.cjs",
+      "fingerprint": "68ed8493caeb21c88de8ad3d1933c773f24c8c79c557a4b34076ae26e9fac81e"
+    },
+    "node site/tools/test_curriculum_ui.cjs": {
+      "command": "node site/tools/test_curriculum_ui.cjs",
+      "fingerprint": "153a77d880afb3c34f8f3adc41b45632842ba42677dd2a74f71852a2ef92bf1a"
+    },
+    "node site/tools/test_g9_ch9_probability_browser.cjs": {
+      "command": "node site/tools/test_g9_ch9_probability_browser.cjs",
+      "fingerprint": "13f9094fc966deead04aacfc7a8225feee41300e1c6d888b345df96c6d946674"
+    },
+    "node site/tools/test_g9_statistics_concepts_browser.cjs": {
+      "command": "node site/tools/test_g9_statistics_concepts_browser.cjs",
+      "fingerprint": "0c86edc390bc7af2a42ff6e64127ea7bc4ae050c93a8f787bfd3caf1d1996c6b"
+    },
+    "node site/tools/test_g9_new_concepts_browser.cjs": {
+      "command": "node site/tools/test_g9_new_concepts_browser.cjs",
+      "fingerprint": "102fa26794565c34f42187273c8b32d63e1bf22e4d8f4e8a391ba8b085ffd177"
+    },
+    "node site/tools/test_g9_existing_concepts_browser.cjs": {
+      "command": "node site/tools/test_g9_existing_concepts_browser.cjs",
+      "fingerprint": "a7c41d113dcf39d83b67de3d75cea0655010095cc8d45eec75f79a99bf08ebbf"
+    },
+    "node site/tools/test_g9_trigonometry_concepts.cjs": {
+      "command": "node site/tools/test_g9_trigonometry_concepts.cjs",
+      "fingerprint": "6f619d922dbb8563a3111fafb859ee73ba8e64788fc8a20ea40bb647906c79ae"
+    },
+    "node site/tools/test_g9_ch7_heron_browser.cjs": {
+      "command": "node site/tools/test_g9_ch7_heron_browser.cjs",
+      "fingerprint": "11a53c1f13aa052b3079e479fd0245fca5c0f2a61cf6ac37cf6cb75c10092c06"
+    },
+    "node site/tools/test_curriculum_bulk_browser.cjs": {
+      "command": "node site/tools/test_curriculum_bulk_browser.cjs",
+      "fingerprint": "feb6e43d524305ea7f40ce9584e6c0731882d44ac9cad835676476a5fb4ff2a5"
+    },
+    "node site/tools/test_teacher_startup_browser.cjs": {
+      "command": "node site/tools/test_teacher_startup_browser.cjs",
+      "fingerprint": "f68684bffbe69365a63252a98df59ba5e5c8e50995f6c7231ee1462d5fb3c1a6"
+    },
+    "node site/tools/test_dashboard_browser.cjs": {
+      "command": "node site/tools/test_dashboard_browser.cjs",
+      "fingerprint": "1f5b86620d4821ec44d7a054570d73b9fc5f8f986de51f3ec600c0586da00b79"
+    },
+    "node site/tools/test_teacher_workflow_browser.cjs": {
+      "command": "node site/tools/test_teacher_workflow_browser.cjs",
+      "fingerprint": "1efb3b7d893bd32c8b55d785d873a9b49689b44574c881139c3576884becec82"
+    },
+    "node site/tools/test_matrix_pilot_browser.cjs": {
+      "command": "node site/tools/test_matrix_pilot_browser.cjs",
+      "fingerprint": "f5ca99f6b9cd92fcd2d3ac4accbc353335d3fcb07b31343173d3c7971ea9fc5d"
+    },
+    "node site/tools/test_g10_ch2_typography_browser.cjs": {
+      "command": "node site/tools/test_g10_ch2_typography_browser.cjs",
+      "fingerprint": "62d58c30e2f34c34f62d3dbb437c5f1db8ed42f987cb32fc4580ec72511bc31c"
+    },
+    "node site/tools/test_g10_ch2_scroll_browser.cjs": {
+      "command": "node site/tools/test_g10_ch2_scroll_browser.cjs",
+      "fingerprint": "96214a3f51d5982351e867216e4570d65681c1d429ab79d778ea4a7455408a3f"
+    },
+    "node site/tools/test_g10_stats_browser.cjs": {
+      "command": "node site/tools/test_g10_stats_browser.cjs",
+      "fingerprint": "7065a8f90136bd800cfe192d0e17b419cf7b1952a35b3efc07be3c396806fca4"
+    },
+    "node site/tools/test_g10_ch8_ex8_1_bilingual_browser.cjs": {
+      "command": "node site/tools/test_g10_ch8_ex8_1_bilingual_browser.cjs",
+      "fingerprint": "2bba4ddc0c0a1771ceb338c24c97c9ea3ab6ef505a7aa6d0f168116f1d93611f"
+    },
+    "node site/tools/test_g10_stats_ex8_2_browser.cjs": {
+      "command": "node site/tools/test_g10_stats_ex8_2_browser.cjs",
+      "fingerprint": "e1ab8e51a72645d648da630aeb0b06f84ec8adef6aade977cd27f14ad97f81d9"
+    },
+    "node site/tools/test_g10_prob_ex8_3_browser.cjs": {
+      "command": "node site/tools/test_g10_prob_ex8_3_browser.cjs",
+      "fingerprint": "ddc083f1aa0f514697be12a2c9bed0b75c0a43d665cda498bcf4148f1077a621"
+    },
+    "node site/tools/test_g10_ch8_ex8_4_browser.cjs": {
+      "command": "node site/tools/test_g10_ch8_ex8_4_browser.cjs",
+      "fingerprint": "933347d8901f044bfbf3a3a556a0a25bf27a3c1c5ab6ffd894871c48c8fc8470"
+    },
+    "node site/tools/test_g10_ch8_ex8_5_browser.cjs": {
+      "command": "node site/tools/test_g10_ch8_ex8_5_browser.cjs",
+      "fingerprint": "b9f55e548994efd5eee7f0198bf1218b01a48131f11cbdf413f3964f202a5ddc"
+    },
+    "node site/tools/test_g10_ch8_unit_browser.cjs": {
+      "command": "node site/tools/test_g10_ch8_unit_browser.cjs",
+      "fingerprint": "0cbbdcc50a94308901a44726279306a0e054beffd6d814f785afdae1a9801ccf"
+    },
+    "node site/tools/test_g10_ch8_concepts_browser.cjs": {
+      "command": "node site/tools/test_g10_ch8_concepts_browser.cjs",
+      "fingerprint": "bcbb6b2ec51f6fffdb75b0aaac5d371bb16b119be0dbf5e24a5d3a274e7e8188"
+    },
+    "node site/tools/test_chatgpt_math_g10_browser.cjs": {
+      "command": "node site/tools/test_chatgpt_math_g10_browser.cjs",
+      "fingerprint": "4e094abd452f833362e569f4a3f276c68231577d0fc85a38d22f41ca5fd38abb"
+    },
+    "node site/tools/test_g10_ch1_chatgpt_math_browser.cjs": {
+      "command": "node site/tools/test_g10_ch1_chatgpt_math_browser.cjs",
+      "fingerprint": "bbeb276e50b1a6b51db98e32c844c5677499c08c28e49fb17d8d7310e5843928"
+    },
+    "node site/tools/test_g10_remaining_math_browser.cjs": {
+      "command": "node site/tools/test_g10_remaining_math_browser.cjs",
+      "fingerprint": "2219b8f90f6c4808f4647d546665c83fbc152e86c66470ac9e85523101ac19a9"
+    },
+    "node site/tools/test_g10_ch2_power_baseline_browser.cjs": {
+      "command": "node site/tools/test_g10_ch2_power_baseline_browser.cjs",
+      "fingerprint": "ad32067e466d836061be0765d6e897f9fa01335c9462d138f3824a03ec1e9a6b"
+    },
+    "node site/tools/test_g9_clear_math_browser.cjs": {
+      "command": "node site/tools/test_g9_clear_math_browser.cjs",
+      "fingerprint": "edc54fa83e6f58138769a446103144bc422a2bb0f9f7f4c0a8bd5ca6f91d8510"
+    },
+    "node site/tools/test_why_step_g10_browser.cjs": {
+      "command": "node site/tools/test_why_step_g10_browser.cjs",
+      "fingerprint": "6847912afd9fcda7b0d265c9eaf16a78845e63c0882f4510208e6c3a23cf9518"
+    },
+    "node site/tools/test_why_step_g10_coverage_browser.cjs": {
+      "command": "node site/tools/test_why_step_g10_coverage_browser.cjs",
+      "fingerprint": "928f5a1c256390ee2fdb74d8101ed78fbe19211e6e43ef3c8e56f8e7e288c871"
+    },
+    "node site/tools/test_why_step_g9_browser.cjs": {
+      "command": "node site/tools/test_why_step_g9_browser.cjs",
+      "fingerprint": "0efb37e6cb4970f366c31407ec2166fe0c82a372bd882e73c6f27103d4c83f23"
+    },
+    "node site/tools/test_g9_typography_browser.cjs": {
+      "command": "node site/tools/test_g9_typography_browser.cjs",
+      "fingerprint": "2fb116859f555c726b2f29fdc3ef096ac9cd9beaba9bf25608a5032b1fe3a75f"
+    },
+    "node site/tools/test_g9_geometry_tamil_browser.cjs": {
+      "command": "node site/tools/test_g9_geometry_tamil_browser.cjs",
+      "fingerprint": "6b4d20e8d675468b205f984ab94bb86c3aa40a7baa5dbe7efef48bb02e48f8c6"
+    },
+    "node site/tools/test_g9_geometry_completion_browser.cjs": {
+      "command": "node site/tools/test_g9_geometry_completion_browser.cjs",
+      "fingerprint": "8b1cafacac69d107defe139a3ff129d6f665868f2ec36bca471043bc74b4109b"
+    },
+    "node site/tools/test_g9_math_first_browser.cjs": {
+      "command": "node site/tools/test_g9_math_first_browser.cjs",
+      "fingerprint": "04dbcfa31caaf540422ef0ca3af50527cc3eb7aed67b8f1d7d525008152ff81d"
+    },
+    "node site/tools/test_g9_concepts_typography_browser.cjs": {
+      "command": "node site/tools/test_g9_concepts_typography_browser.cjs",
+      "fingerprint": "fe3303f498ef9017e5df59d93c16c012902bc51e33850d100ac1cdaa27dbd6cc"
+    },
+    "node site/tools/test_g9_venn_aud01_browser.cjs": {
+      "command": "node site/tools/test_g9_venn_aud01_browser.cjs",
+      "fingerprint": "dc34d7be63e8658fde75e6f2c2651cdda23893971ca958d91acf69b0ce42e0d0"
+    },
+    "node site/tools/test_paper_indigo_theme_browser.cjs": {
+      "command": "node site/tools/test_paper_indigo_theme_browser.cjs",
+      "fingerprint": "06e7f5d8fb31e274f5d9a8f8ff30200820a4957cb2e4b62df1db0436821b8e26"
+    },
+    "node site/tools/test_g10_ch2_trace_browser.cjs": {
+      "command": "node site/tools/test_g10_ch2_trace_browser.cjs",
+      "fingerprint": "17584135caeb2d68059b11046502601f234ba935da535e33f3ccb9c3053d3743"
+    },
+    "node site/tools/test_g10_ch2_ex2_3_modular_browser.cjs": {
+      "command": "node site/tools/test_g10_ch2_ex2_3_modular_browser.cjs",
+      "fingerprint": "a0eadddb61ab5dc2cff32e61d2c9058b323259f782ca0417333ff53cb0073377"
+    },
+    "node site/tools/test_g10_ch2_ex2_4_browser.cjs": {
+      "command": "node site/tools/test_g10_ch2_ex2_4_browser.cjs",
+      "fingerprint": "95e58dd77102c3b30e6a96d323c9e9eafe4f4d81a93bd675966a8cfe2e87c589"
+    },
+    "node site/tools/test_g10_ch2_gp_sum_browser.cjs": {
+      "command": "node site/tools/test_g10_ch2_gp_sum_browser.cjs",
+      "fingerprint": "59ff4111ee4c3cd8b3d0d21886f31b65a2f398e8eca5096d100caa37866b3c94"
+    },
+    "node site/tools/test_g9_ex3_2_browser.cjs": {
+      "command": "node site/tools/test_g9_ex3_2_browser.cjs",
+      "fingerprint": "1d4ffca9479c1700d03db48ec8da89aee00e24fef813524f392cf055472fecbe"
+    },
+    "node site/tools/test_g10_ch2_unit_and_ex31_browser.cjs": {
+      "command": "node site/tools/test_g10_ch2_unit_and_ex31_browser.cjs",
+      "fingerprint": "dc9bb3cadafc67acc650a4242ab03c95c9961c53eadf8db62555cc0f2ce7cb71"
+    },
+    "node site/tools/test_g10_ch3_ex32_to_36_browser.cjs": {
+      "command": "node site/tools/test_g10_ch3_ex32_to_36_browser.cjs",
+      "fingerprint": "2bbe9099c87cb9984c740d402e69c611d3eee6638368792d232f8481ff5a4432"
+    },
+    "node site/tools/test_g10_ch3_ex37_to_39_browser.cjs": {
+      "command": "node site/tools/test_g10_ch3_ex37_to_39_browser.cjs",
+      "fingerprint": "15c95f12936db447d9bb348c1cf71ace9c0275d062226408ef7216dff3675cb1"
+    },
+    "node site/tools/test_g10_ch3_ex310_to_312_browser.cjs": {
+      "command": "node site/tools/test_g10_ch3_ex310_to_312_browser.cjs",
+      "fingerprint": "97bea9722731dcd126d2a3545624a809c94bbc1593e1d5762b5dfe19c909c4e0"
+    },
+    "node site/tools/test_g10_ch3_ex313_to_314_browser.cjs": {
+      "command": "node site/tools/test_g10_ch3_ex313_to_314_browser.cjs",
+      "fingerprint": "e68b6675125e731df91f61a024ef37afc4972c5129c0b522261972b52a523929"
+    },
+    "node site/tools/test_g10_ch3_ex315_browser.cjs": {
+      "command": "node site/tools/test_g10_ch3_ex315_browser.cjs",
+      "fingerprint": "84db78f2e9b5f9221e3539deea93eaeb43870dc94c2e3ecf12b9f8f201ca94b3"
+    },
+    "node site/tools/test_g10_ch3_concepts_browser.cjs": {
+      "command": "node site/tools/test_g10_ch3_concepts_browser.cjs",
+      "fingerprint": "169869321f34668babc16e88f398d0e83517be83a32a42557da5d0b6e1f0bc8f"
+    },
+    "node site/tools/test_g10_geometry_browser.cjs": {
+      "command": "node site/tools/test_g10_geometry_browser.cjs",
+      "fingerprint": "9fd1157a818250c579425d7a744948ba8671b8748e9fb5c44b988149307d5b26"
+    },
+    "node site/tools/test_g10_geometry_completion_browser.cjs": {
+      "command": "node site/tools/test_g10_geometry_completion_browser.cjs",
+      "fingerprint": "23d0eca0f1d499e7196cdf1822c70a80e7a741027fe60bf4562c035483313768"
+    },
+    "node site/tools/test_g10_ch4_concepts_browser.cjs": {
+      "command": "node site/tools/test_g10_ch4_concepts_browser.cjs",
+      "fingerprint": "e117111ebda951dca9319a0dc047cf881cbd818d30ba6416090e3c9ce286e997"
+    },
+    "node site/tools/test_g10_ch5_concepts_browser.cjs": {
+      "command": "node site/tools/test_g10_ch5_concepts_browser.cjs",
+      "fingerprint": "1360ef2d1741767723df07eebf435a560b1ec2de791b05b2ec1e3e64e2d34eeb"
+    },
+    "node site/tools/test_g10_ch6_concepts_browser.cjs": {
+      "command": "node site/tools/test_g10_ch6_concepts_browser.cjs",
+      "fingerprint": "44d2b1e1b936256bf1bddc6ddfaa331d2c99848995c921de8c3dc963fdb19153"
+    },
+    "node site/tools/test_g10_ch7_concepts_browser.cjs": {
+      "command": "node site/tools/test_g10_ch7_concepts_browser.cjs",
+      "fingerprint": "a63715a472a412c68d12130a109ab4b0f30abd838d8e849fcb658630e2cfa63b"
+    },
+    "node site/tools/test_g10_ch6_mobile_browser.cjs": {
+      "command": "node site/tools/test_g10_ch6_mobile_browser.cjs",
+      "fingerprint": "d2e237d11b7efd1a7728f51bb854364f178b9f25e200ab9ede8bcc332ef52a7d"
+    },
+    "node site/tools/test_g9_cardinality_aud01_browser.cjs": {
+      "command": "node site/tools/test_g9_cardinality_aud01_browser.cjs",
+      "fingerprint": "fb3d1f8e42fa31002b94811f3d9f69aee01504ddfb53a58874874be152ec4be8"
+    },
+    "node site/tools/test_g10_ch7_ex71_mobile_browser.cjs": {
+      "command": "node site/tools/test_g10_ch7_ex71_mobile_browser.cjs",
+      "fingerprint": "5c9332f291539b18cf95e0a2bfa940fadf43abe8f3315f2d6ae7f6ffb5f2f358"
+    },
+    "node site/tools/test_g10_ch7_ex71_q6_q10_mobile_browser.cjs": {
+      "command": "node site/tools/test_g10_ch7_ex71_q6_q10_mobile_browser.cjs",
+      "fingerprint": "3cd29898f55976cabfebb95736b7b7da5fd119257644fbe110f4cb993b3cf98c"
+    },
+    "node site/tools/test_g10_ch7_ex72_ex73_mobile_browser.cjs": {
+      "command": "node site/tools/test_g10_ch7_ex72_ex73_mobile_browser.cjs",
+      "fingerprint": "8706d7ce1951edc997a4b4518e538516d39802eb3f7422d3e3539c6babc77ca2"
+    },
+    "node site/tools/test_g9_aud14_03_source_options_browser.cjs": {
+      "command": "node site/tools/test_g9_aud14_03_source_options_browser.cjs",
+      "fingerprint": "e829cacba41896277c62ea60e10b65b6b94821316133a1437dc7e17957d1133b"
+    },
+    "node site/tools/test_g9_algebra_concept_browser.cjs": {
+      "command": "node site/tools/test_g9_algebra_concept_browser.cjs",
+      "fingerprint": "afdb825e0d29280584e1b509e618c05f5993c433732f2ae4c2524b761b035ca2"
+    },
+    "node site/tools/test_g9_ch5_distance_concept_browser.cjs": {
+      "command": "node site/tools/test_g9_ch5_distance_concept_browser.cjs",
+      "fingerprint": "b89ef6278ff6093247e5028fe85b06fdc73a6042d831df858863fd05715455c2"
+    },
+    "node site/tools/test_g9_ch3_complete_browser.cjs": {
+      "command": "node site/tools/test_g9_ch3_complete_browser.cjs",
+      "fingerprint": "06c26d2ec88ffcb561b5abfc7ccc2be32d4973f891b6e946c9c3130c63915fd2"
+    },
+    "node site/tools/test_g9_ch5_complete_browser.cjs": {
+      "command": "node site/tools/test_g9_ch5_complete_browser.cjs",
+      "fingerprint": "1f2709c2e336a98465e031b7fed24c2fbeb02bc8e11edc94ec8984a2062b24c4"
+    },
+    "node site/tools/test_g10_relations_concepts_browser.cjs": {
+      "command": "node site/tools/test_g10_relations_concepts_browser.cjs",
+      "fingerprint": "ccb658647e3eaf7f5537d11f54690d39c1763e15c04d2fe1a2fdbd23e0030db1"
+    },
+    "node site/tools/test_g10_ch7_ex74_browser.cjs": {
+      "command": "node site/tools/test_g10_ch7_ex74_browser.cjs",
+      "fingerprint": "4083d4db64f60fe8c4979df338966351737f93646013026dc2cc09f338cf70ad"
+    },
+    "node site/tools/test_g10_ch7_ex75_browser.cjs": {
+      "command": "node site/tools/test_g10_ch7_ex75_browser.cjs",
+      "fingerprint": "f8b4ced4cad9d9238db9ba9249f6a9eba7e013ac9e2c1ddc345ef9c88a22cf3c"
+    },
+    "node site/tools/test_g10_ch7_unit7_browser.cjs": {
+      "command": "node site/tools/test_g10_ch7_unit7_browser.cjs",
+      "fingerprint": "5c88688aa6b3c041f184c0140fa2c32e2fc8dbeacb226098d133bb5c9fe25d92"
+    },
+    "node site/tools/test_g10_ch3_final_browser.cjs": {
+      "command": "node site/tools/test_g10_ch3_final_browser.cjs",
+      "fingerprint": "1db9dd312249990852b4f415b203db301a3411c6bfce96b1a0738c5cbd4c6629"
+    },
+    "node site/tools/test_ver_glyph_browser.cjs": {
+      "command": "node site/tools/test_ver_glyph_browser.cjs",
+      "fingerprint": "6985e22bccdeb732490483a5c7bebacf0366fd18131e2fc8f52f9c11b5e91e0e"
+    },
+    "node site/tools/test_selection_dialogs_browser.cjs": {
+      "command": "node site/tools/test_selection_dialogs_browser.cjs",
+      "fingerprint": "5ec8e6c9db3b6383a49e210855e3c78b9e5c08d5cad05169b074aa866614785e"
+    },
+    "node site/tools/test_chroma_browser.cjs": {
+      "command": "node site/tools/test_chroma_browser.cjs",
+      "fingerprint": "fc77921f6e01a718a33e4c5ba6cc3f9bbb6b53889a80f4d9e7e54bb55d4d347b"
+    },
+    "node site/tools/test_launchguard_migration_browser.cjs": {
+      "command": "node site/tools/test_launchguard_migration_browser.cjs",
+      "fingerprint": "14be8c126abc1986c82c77b83b69e18a94d6f750c13c1c6c7ff7fc3d851c69f7"
+    },
+    "node site/tools/test_lighthouse_seo.cjs": {
+      "command": "node site/tools/test_lighthouse_seo.cjs",
+      "fingerprint": "0028269e7912e9358d036f3dbf3ab3da4b151ec273bcde28a36d640dcb2987b8"
+    },
+    "node site/tools/test_g10_worked_examples_browser.cjs": {
+      "command": "node site/tools/test_g10_worked_examples_browser.cjs",
+      "fingerprint": "65830cfacb300d2c215015f77b95c6fbfaf6880a92d54d8084eb52fd9616fc96"
+    },
+    "node site/tools/test_g9_worked_examples_browser.cjs": {
+      "command": "node site/tools/test_g9_worked_examples_browser.cjs",
+      "fingerprint": "ea84ad97be2623da4ed1cee9289c611b471e4ab73a7a19c55019ba5f934420ea"
+    },
+    "node site/tools/test_g10_socrates_visuals_browser.cjs": {
+      "command": "node site/tools/test_g10_socrates_visuals_browser.cjs",
+      "fingerprint": "d754e3668079186bbf458f9ada5d7f51cdb044d1d0e69a5e7c5e70ececf6ab7d"
+    },
+    "node site/tools/test_g10_independent_practice_browser.cjs": {
+      "command": "node site/tools/test_g10_independent_practice_browser.cjs",
+      "fingerprint": "3359ec381fb01c1197bd5e6c75616f51535a285f39c81e3fbddc9eaf5d233829"
+    },
+    "node site/tools/test_g9_socrates_browser.cjs": {
+      "command": "node site/tools/test_g9_socrates_browser.cjs",
+      "fingerprint": "0c9b268f2a5d067b22441bd5add887b13349217cccf13c402c4ded06a8612843"
+    },
+    "node site/tools/test_zen_study_parity_browser.cjs": {
+      "command": "node site/tools/test_zen_study_parity_browser.cjs",
+      "fingerprint": "aec62e98dadae8cf422916dbeec3c351c2477a3f409941ab6781d9beea6c020e"
+    },
+    "node site/tools/test_dashboard_webkit.cjs": {
+      "command": "node site/tools/test_dashboard_webkit.cjs",
+      "fingerprint": "c53d1118db9a8e1a90b35012c060436e1693819b183edd32af6d46c98f561cf7"
+    },
+    "node site/tools/test_diagramguard_browser.cjs --webkit": {
+      "command": "node site/tools/test_diagramguard_browser.cjs --webkit",
+      "fingerprint": "e2a5d0837132e6993680fd2045f8837329f22c35eb23c67cd1f431203688673c"
+    },
+    "node site/tools/test_g10_ch5_coordinate_figures_browser.cjs --webkit": {
+      "command": "node site/tools/test_g10_ch5_coordinate_figures_browser.cjs --webkit",
+      "fingerprint": "fefba2a514365419cdd9727b9408c92914b1a2e5a545c6e861f53b72bf13c1ed"
+    },
+    "node site/tools/test_g9_ch5_coordinate_figures_browser.cjs --webkit": {
+      "command": "node site/tools/test_g9_ch5_coordinate_figures_browser.cjs --webkit",
+      "fingerprint": "9e21cc353d0794516912c794a521793f1a6f525262711ea4bf85c75934371f28"
+    },
+    "node site/tools/test_g10_ch5_concepts_browser.cjs --webkit --angles-only": {
+      "command": "node site/tools/test_g10_ch5_concepts_browser.cjs --webkit --angles-only",
+      "fingerprint": "9a1135d02426728c135b6e18cc69586e33cdaf80608f618b72aca0e780b21823"
+    },
+    "node site/tools/test_g10_socrates_visuals_browser.cjs --webkit": {
+      "command": "node site/tools/test_g10_socrates_visuals_browser.cjs --webkit",
+      "fingerprint": "9014d41cf2229e6f0f0a2371d8a4324d463771ef31c91017a1b20b5cf4c7da22"
+    },
+    "node site/tools/test_g10_independent_practice_browser.cjs --webkit": {
+      "command": "node site/tools/test_g10_independent_practice_browser.cjs --webkit",
+      "fingerprint": "a20d95b10ec2dc59d46c072518de34d160a3ee5151e33ce50ade2226f185b44f"
+    },
+    "node site/tools/test_g9_socrates_browser.cjs --webkit": {
+      "command": "node site/tools/test_g9_socrates_browser.cjs --webkit",
+      "fingerprint": "9f6b5292b3efeed102efb71638c72496db2a6ad870a1536dda6674eca7a6b383"
+    },
+    "node site/tools/test_g10_ch5_line_figures_browser.cjs --webkit": {
+      "command": "node site/tools/test_g10_ch5_line_figures_browser.cjs --webkit",
+      "fingerprint": "800c69087cf0da9e93a361c40acd128d5ee197ac4f7e7e3f0c76df22271b3a25"
+    },
+    "node site/tools/test_g9_adaptive_dock_browser.cjs": {
+      "command": "node site/tools/test_g9_adaptive_dock_browser.cjs",
+      "fingerprint": "5a396e2a446443d520da5c65a0dee0e90ddd72fe950912f0b437c17bb88fcb26"
+    },
+    "node site/tools/test_speedguard.cjs --browser": {
+      "command": "node site/tools/test_speedguard.cjs --browser",
+      "fingerprint": "8c11aefe481065f4d066cd7a670f4eb0fc3c640be038092ff3a23650bf3b0e50"
+    },
+    "node site/tools/test_g12_matrix_concepts_browser.cjs": {
+      "command": "node site/tools/test_g12_matrix_concepts_browser.cjs",
+      "fingerprint": "f9a023fef04d98b6f5da2f1688bd18ca0ce2faa61105f6d735574af3081ebf06"
+    },
+    "bash site/tools/ci/tasks.sh infinity-webkit": {
+      "command": "bash site/tools/ci/tasks.sh infinity-webkit",
+      "fingerprint": "626f53248bc98abafe2033d870599c740bf90ec28785d43e5f363a8d20c4dfc9"
+    },
+    "pages-staged": {
+      "command": "bash site/tools/ci/tasks.sh pages",
+      "fingerprint": "7fead5b3519459f794c866cc292beb8d3512498f4d44a47848909049e9a1acbe"
+    },
+    "npm run test:security": {
+      "command": "npm run test:security",
+      "fingerprint": "b307069fb56a9e59b5cbfc2686257b41e35d1e2c4c8c547af5a6a359e828625a"
+    },
+    "python -m unittest discover -s development/g12 -p 'test_socrates_*.py'": {
+      "command": "python -m unittest discover -s development/g12 -p 'test_socrates_*.py'",
+      "fingerprint": "477c135272a91efa9d7014171ac1f221a4508a23874bac7a4651643d79e3f418"
+    },
+    "python development/g12/test_math.py": {
+      "command": "python development/g12/test_math.py",
+      "fingerprint": "c36aeb2a7a5966b1b68542ac6a13c6633b7ea54ed8cf1a15e1407dc2697cfbd1"
+    },
+    "python development/g12/test_ch2_math.py": {
+      "command": "python development/g12/test_ch2_math.py",
+      "fingerprint": "19b3a66f6d407f6c5f104b1b2b484fee143fb26e04b3645e60814f86bf91ddcc"
+    },
+    "python development/g12/test_examples_math.py": {
+      "command": "python development/g12/test_examples_math.py",
+      "fingerprint": "73e371521614f19d53ac99d91e07808fab07b0a1103249906a30c922651eaa0e"
+    },
+    "python development/g12/test_examples_batch02_math.py": {
+      "command": "python development/g12/test_examples_batch02_math.py",
+      "fingerprint": "20d94292b66129b326df1f5fa08a53542a6e2b25e67291375e30b272bdd718b7"
+    },
+    "python development/g12/test_examples_batch03_math.py": {
+      "command": "python development/g12/test_examples_batch03_math.py",
+      "fingerprint": "318759b6ffcc60e8e095ab84b6b1611894a267540b53db393cbaa442bd67cdeb"
+    },
+    "python development/g12/test_ch3_ex3_1.py": {
+      "command": "python development/g12/test_ch3_ex3_1.py",
+      "fingerprint": "bb6b4496716182e188db00e67b45e303a382a5f2f2cc86accb136f1de4adb38b"
+    },
+    "python development/g12/test_ch3_ex3_2.py": {
+      "command": "python development/g12/test_ch3_ex3_2.py",
+      "fingerprint": "4c2d2fc0fdbe48fb46ccf0e487ba9a68c743fd2961bb1ad3fa12a5e2f245a80e"
+    },
+    "python development/g12/test_ch3_ex3_3_to_3_4.py": {
+      "command": "python development/g12/test_ch3_ex3_3_to_3_4.py",
+      "fingerprint": "27a3a02f5c133bdcd0cdf861bcb409ba2e28b5c88fb4fe50e180c0687dd81865"
+    },
+    "python development/g12/test_ch3_ex3_5.py": {
+      "command": "python development/g12/test_ch3_ex3_5.py",
+      "fingerprint": "5b41c635ddd74201db0c54b21eb9077dcb6f991b14332df200a6bb99db644c72"
+    },
+    "python development/g12/test_ch3_ex3_6.py": {
+      "command": "python development/g12/test_ch3_ex3_6.py",
+      "fingerprint": "89d3d421d4367c6d0e162a4f5a48598beff82700acb50089b200b0216ad13bbc"
+    },
+    "python development/g12/test_ch3_ex3_7.py": {
+      "command": "python development/g12/test_ch3_ex3_7.py",
+      "fingerprint": "aa78fa38190cf05a31c24340c32676bd735a62ad6b873c4cb95684e1c12ffbdc"
+    },
+    "python development/g12/test_ch4_ex4_1.py": {
+      "command": "python development/g12/test_ch4_ex4_1.py",
+      "fingerprint": "ba456beea914b32ca9c9911149246eab9eb7bea419b9c56ec6709ed5a32eb1bb"
+    },
+    "python development/g12/test_ch4_ex4_2.py": {
+      "command": "python development/g12/test_ch4_ex4_2.py",
+      "fingerprint": "ce8beec468df5781e86d1318f02d4c54da4bc94f5159e146572a52cd2bc12a9d"
+    },
+    "python development/g12/test_ch4_ex4_3.py": {
+      "command": "python development/g12/test_ch4_ex4_3.py",
+      "fingerprint": "0b44969904c4b511094a11812944477bfa24b08afd4e0f6e03e4bcceb89a2ca1"
+    },
+    "python development/g12/test_ch4_ex4_4.py": {
+      "command": "python development/g12/test_ch4_ex4_4.py",
+      "fingerprint": "e20f7aaaadf5c4fba026b90ae413b92612c42a09616277b3eb7a6dd751ee6906"
+    },
+    "python development/g12/test_ch4_ex4_5.py": {
+      "command": "python development/g12/test_ch4_ex4_5.py",
+      "fingerprint": "120177f0804002ff57f050e8e2431a7a5571a4f8ce2408483febba2a6ba31e7f"
+    },
+    "python development/g12/test_ch4_ex4_6.py": {
+      "command": "python development/g12/test_ch4_ex4_6.py",
+      "fingerprint": "17808e1dded637d21ef897994189504eae577b14c2b7258bb92b1cc0e01d7812"
+    },
+    "python development/g12/test_ch5_ex5_1.py": {
+      "command": "python development/g12/test_ch5_ex5_1.py",
+      "fingerprint": "5f01f1be352cc5cedea8264479666dbae638a1a0f38ae89170eaedafdbef9f8a"
+    },
+    "python development/g12/test_ch5_ex5_2.py": {
+      "command": "python development/g12/test_ch5_ex5_2.py",
+      "fingerprint": "8ab39f273bde93d9ec2c4bed82ebbfdcac122f727202d5b8ce8a59c80f6adb1a"
+    },
+    "python development/g12/test_ch5_ex5_3.py": {
+      "command": "python development/g12/test_ch5_ex5_3.py",
+      "fingerprint": "257be4c4b7f965b17cb58e944cc42a87d077ed13f4a5625adc06fcfa3a04f904"
+    },
+    "python development/g12/test_ch5_ex5_4.py": {
+      "command": "python development/g12/test_ch5_ex5_4.py",
+      "fingerprint": "74df768cdf4efe74b486c12fdb53fc1a165ec05afcd0721d31bb72ad74ab5669"
+    },
+    "python development/g12/test_ch5_ex5_5.py": {
+      "command": "python development/g12/test_ch5_ex5_5.py",
+      "fingerprint": "5b69637169eb9b2b905b14e0170d884d6df2c73dacbffd2ae2dce71a8a8972b0"
+    },
+    "python development/g12/test_ch5_ex5_6.py": {
+      "command": "python development/g12/test_ch5_ex5_6.py",
+      "fingerprint": "997e064562d72cae3b79e514e020a2c5eceb3a46f8fdae147d208b241aca6768"
+    },
+    "python development/g12/test_ch6_ex6_1.py": {
+      "command": "python development/g12/test_ch6_ex6_1.py",
+      "fingerprint": "4c61b6527efc1ea0fa78419a25821967154ab42fefdf559469716b769c7c5b3a"
+    },
+    "python development/g12/test_ch6_ex6_2.py": {
+      "command": "python development/g12/test_ch6_ex6_2.py",
+      "fingerprint": "435a5f6b22b135158455bfc546e413d90155e824c7eadaadd2417b47d64dbd57"
+    },
+    "python development/g12/test_ch6_ex6_3.py": {
+      "command": "python development/g12/test_ch6_ex6_3.py",
+      "fingerprint": "48462de2fb511aa39ee4d1746b43609ad2de048882545d0c94c2207b491695e7"
+    },
+    "python development/g12/test_ch6_ex6_4.py": {
+      "command": "python development/g12/test_ch6_ex6_4.py",
+      "fingerprint": "ea985cf8c9d17d40acdd2034dc8d714a77ab9f57f3d0fbd48aa2c78cba6083c5"
+    },
+    "python development/g12/test_ch6_ex6_5_to_6_6.py": {
+      "command": "python development/g12/test_ch6_ex6_5_to_6_6.py",
+      "fingerprint": "ce450192f9f24cdb703c1b9faab050b7e313ad51c860a7da9ba3e2ab380876da"
+    },
+    "python development/g12/test_ch6_ex6_7_to_6_8.py": {
+      "command": "python development/g12/test_ch6_ex6_7_to_6_8.py",
+      "fingerprint": "74121f819f56fbf06d24550b541dfeca621380c4cbddae02ad451da1e4705697"
+    },
+    "python development/g12/test_ch6_ex6_9.py": {
+      "command": "python development/g12/test_ch6_ex6_9.py",
+      "fingerprint": "ab541a9ed8545e2faaa73a11fcaf9a65de4ceccbd23db3c36b340437fc250850"
+    },
+    "python development/g12/test_ch6_ex6_10.py": {
+      "command": "python development/g12/test_ch6_ex6_10.py",
+      "fingerprint": "da0e5ad74e24a970f9da232a0cdd250cb69a81c6471611ede0755939ee2c2c7a"
+    },
+    "python development/g12/test_ch7_ex7_1.py": {
+      "command": "python development/g12/test_ch7_ex7_1.py",
+      "fingerprint": "4c8b5abdb70c2c46ffe68670f67dcddc6d954cd763560753c0e4494130712b3b"
+    },
+    "python development/g12/test_ch7_ex7_2.py": {
+      "command": "python development/g12/test_ch7_ex7_2.py",
+      "fingerprint": "3f03c8505c44f7c5acde471f536cb6757b5b5a8c9ef4e06407ab1bdb2fa68e8e"
+    },
+    "python development/g12/test_ch7_ex7_3.py": {
+      "command": "python development/g12/test_ch7_ex7_3.py",
+      "fingerprint": "40dd811d615efae2f8368e5b9d161280c97ac97a1dd60fb9c83cc67060e97be3"
+    },
+    "python development/g12/test_ch7_ex7_4.py": {
+      "command": "python development/g12/test_ch7_ex7_4.py",
+      "fingerprint": "4270da2e2427d932c957424cda0b42939e7a65cb58ce936cf6ba96b38de593f6"
+    },
+    "python development/g12/test_ch7_ex7_5.py": {
+      "command": "python development/g12/test_ch7_ex7_5.py",
+      "fingerprint": "ae499d54b7fd67b36041a4ecd841e9cc1023e7cf18a1fffd826f53d83cd4b30d"
+    },
+    "python development/g12/test_ch7_ex7_6.py": {
+      "command": "python development/g12/test_ch7_ex7_6.py",
+      "fingerprint": "e523271a6fa26fe1a90418cba3824226a37d9f3ee04e06e654d4a16bb18c27aa"
+    },
+    "python development/g12/test_ch7_ex7_7.py": {
+      "command": "python development/g12/test_ch7_ex7_7.py",
+      "fingerprint": "071c55f04a5119b94c00db76ebf63d6ed0668a869397d2199372e2af4359c71f"
+    },
+    "python development/g12/test_ch7_ex7_8.py": {
+      "command": "python development/g12/test_ch7_ex7_8.py",
+      "fingerprint": "ab89e25fc6c00bf35c833009b8ec2d2d2521ba874c95a95302a93bb191aedfa5"
+    },
+    "python development/g12/test_ch7_ex7_9.py": {
+      "command": "python development/g12/test_ch7_ex7_9.py",
+      "fingerprint": "049db70411416321100b6592f020eddbb2976a68eeb95c069ea8d09eacac736c"
+    },
+    "python development/g12/test_ch7_ex7_10.py": {
+      "command": "python development/g12/test_ch7_ex7_10.py",
+      "fingerprint": "3b9bc66de5b160d4c452947b2956211b19ed7586972ecfe22c1729c537cc13ed"
+    },
+    "python development/g12/test_ch8_ex8_1.py": {
+      "command": "python development/g12/test_ch8_ex8_1.py",
+      "fingerprint": "556ca67958301ba0a88bd517856bfeaef3cf7c3f0293b62d7ce9e4d6554b9377"
+    },
+    "python development/g12/test_ch8_ex8_2.py": {
+      "command": "python development/g12/test_ch8_ex8_2.py",
+      "fingerprint": "43e5f20f879742e22cce598b9139b3034dffc39e28ff1a7039b3ff362afcda2b"
+    },
+    "python development/g12/test_ch8_ex8_3.py": {
+      "command": "python development/g12/test_ch8_ex8_3.py",
+      "fingerprint": "a6fb4f75dfc12a97b9256e3dd1e3f0bc5237711a9b0d0ee09507384dd31644ac"
+    },
+    "python development/g12/test_ch8_ex8_4.py": {
+      "command": "python development/g12/test_ch8_ex8_4.py",
+      "fingerprint": "599f0d25d88577e8744ffb32f4012e3cb52a04b8fe38fa9fdf8506bd0a9cb76d"
+    },
+    "python development/g12/test_ch8_ex8_5.py": {
+      "command": "python development/g12/test_ch8_ex8_5.py",
+      "fingerprint": "48784191fe05245479a78c00d65a7f739215106d14d4b8e82de682725e98210c"
+    },
+    "python development/g12/test_ch8_ex8_6.py": {
+      "command": "python development/g12/test_ch8_ex8_6.py",
+      "fingerprint": "b22d4915549c8d007dc4d43a2bd02a5113490f1e58b9314c8ac4d45549494167"
+    },
+    "python development/g12/test_ch8_ex8_7.py": {
+      "command": "python development/g12/test_ch8_ex8_7.py",
+      "fingerprint": "75926ac582ade84b34380dd5e7aeec56f4a3b7884f5f489a1c81328a18a180e7"
+    },
+    "python development/g12/test_ch8_ex8_8.py": {
+      "command": "python development/g12/test_ch8_ex8_8.py",
+      "fingerprint": "ea9201afe85c4e68efb03f6e7e269a92ef115f11c04a6c8213d39198374d1928"
+    },
+    "python development/g12/test_ch9_ex9_1_to_9_2.py": {
+      "command": "python development/g12/test_ch9_ex9_1_to_9_2.py",
+      "fingerprint": "a41838d2f7c96ca32d0739b939ef63562c8e8d8cf6d8d1e5443c0b9da7af49e7"
+    },
+    "python development/g12/test_ch9_ex9_3.py": {
+      "command": "python development/g12/test_ch9_ex9_3.py",
+      "fingerprint": "2773252cadf60cbd8df2528de1c8617ab23197bd840c5674a5727f0033455809"
+    },
+    "python development/g12/test_ch9_ex9_4.py": {
+      "command": "python development/g12/test_ch9_ex9_4.py",
+      "fingerprint": "4d66a7cd70aaefa0564ea5da226010c275e768cc7bb83c91caa5957f516bb44a"
+    },
+    "python development/g12/test_ch9_ex9_5.py": {
+      "command": "python development/g12/test_ch9_ex9_5.py",
+      "fingerprint": "e729d6268282903aa3ad1ba6ebe89e072ecb557564e9d964ce4e4ce4d74d5c72"
+    },
+    "python development/g12/test_ch9_ex9_6.py": {
+      "command": "python development/g12/test_ch9_ex9_6.py",
+      "fingerprint": "223cc8309e608dfb3fd87379ffae7eadc82e457e629b574307aa2578d7af2465"
+    },
+    "python development/g12/test_ch9_ex9_7.py": {
+      "command": "python development/g12/test_ch9_ex9_7.py",
+      "fingerprint": "6221ccb056d6892640b5591e768c1a66273f9debc84ca0903b51e60796254d89"
+    },
+    "python development/g12/test_ch9_ex9_8.py": {
+      "command": "python development/g12/test_ch9_ex9_8.py",
+      "fingerprint": "6148ca85c5a0e5b57293ce35cfbb574eb5131874dc5058d1267e382b6cc0178b"
+    },
+    "python development/g12/test_ch9_ex9_9.py": {
+      "command": "python development/g12/test_ch9_ex9_9.py",
+      "fingerprint": "5a31cbe586b3fa60b3063525102e6e32df1e38fdb28e31d23e3d928ff6cbaa7b"
+    },
+    "python development/g12/test_ch9_ex9_10.py": {
+      "command": "python development/g12/test_ch9_ex9_10.py",
+      "fingerprint": "151ab5b5f7da5858158efb7b230607ed6d032c5d5f70721dc6e08578a544eb4e"
+    },
+    "python development/g12/test_ch10_ex10_1_to_10_2.py": {
+      "command": "python development/g12/test_ch10_ex10_1_to_10_2.py",
+      "fingerprint": "3da4f656883f076805a664da4c84b1e6fd98d6b2c1d6f4364409689b30a01602"
+    },
+    "python development/g12/test_ch10_ex10_3.py": {
+      "command": "python development/g12/test_ch10_ex10_3.py",
+      "fingerprint": "b402be4c88d73175aa02a65d5c037d77b9a5e38fff0ce87530e53156873e2193"
+    },
+    "python development/g12/test_ch10_ex10_4.py": {
+      "command": "python development/g12/test_ch10_ex10_4.py",
+      "fingerprint": "1d740d1c407ddb717b4b956ab02f327116a21551d6f2ccd7142545da37ac6b81"
+    },
+    "python development/g12/test_ch10_ex10_5.py": {
+      "command": "python development/g12/test_ch10_ex10_5.py",
+      "fingerprint": "fb830a227fad766e284fcf59a97f6bf133926ab6dedc78faa6e666035f6ff40f"
+    },
+    "python development/g12/test_ch10_ex10_6.py": {
+      "command": "python development/g12/test_ch10_ex10_6.py",
+      "fingerprint": "bddaaf4779bdbc61abea8f0259cf214d5862543ba5f8d2ae2260254c73848c78"
+    },
+    "python development/g12/test_ch10_ex10_7.py": {
+      "command": "python development/g12/test_ch10_ex10_7.py",
+      "fingerprint": "3237b4420692e22e7557a00551e52a54524b4c0620aca8f8d12896a00968fbba"
+    },
+    "python development/g12/test_ch10_ex10_8.py": {
+      "command": "python development/g12/test_ch10_ex10_8.py",
+      "fingerprint": "da9fda40f6acd76a1cfd6f1a8271c271dc622f6afdfc7e764702aa9b49abc24e"
+    },
+    "python development/g12/test_ch10_ex10_9.py": {
+      "command": "python development/g12/test_ch10_ex10_9.py",
+      "fingerprint": "5ecc400d0ca60bc495c146d27cf5422128b640a576a250c676d98fb3631067fe"
+    },
+    "python development/g12/test_ch11_ex11_1.py": {
+      "command": "python development/g12/test_ch11_ex11_1.py",
+      "fingerprint": "e1185c483d82051fde6ddc42530e62eb8f6f3a834f2718e991a48f91643b5bb6"
+    },
+    "python development/g12/test_ch11_ex11_2.py": {
+      "command": "python development/g12/test_ch11_ex11_2.py",
+      "fingerprint": "d440fa859972126b91378b6b51570869c9839d7d856ff547c6f14b0bc25cf48c"
+    },
+    "python development/g12/test_ch11_ex11_3.py": {
+      "command": "python development/g12/test_ch11_ex11_3.py",
+      "fingerprint": "3a67700fdd17e05ea1d213795939ca6ed5e4a7380d92b7dc051201f95bb35002"
+    },
+    "python development/g12/test_ch11_ex11_4.py": {
+      "command": "python development/g12/test_ch11_ex11_4.py",
+      "fingerprint": "b133bdfaf49242aaa02b74245736df247c9330f8cc23f7a78479f0ccf973e26e"
+    },
+    "python development/g12/test_ch11_ex11_5.py": {
+      "command": "python development/g12/test_ch11_ex11_5.py",
+      "fingerprint": "698b9cce95500108fdb4d7056f2870768b875b35b676f2833ebcc97373578d0d"
+    },
+    "python development/g12/test_ch11_ex11_6.py": {
+      "command": "python development/g12/test_ch11_ex11_6.py",
+      "fingerprint": "247088e02bd8d2629f7505faf094f1e72165a30840bfd5b27850cc84d19e419f"
+    },
+    "python development/g12/test_ch12_ex12_1.py": {
+      "command": "python development/g12/test_ch12_ex12_1.py",
+      "fingerprint": "aa6a59d88c2ba2dbfb237bae552a4ceb81e37b34ec5923e8037f495c35633f4b"
+    },
+    "python development/g12/test_ch12_ex12_2.py": {
+      "command": "python development/g12/test_ch12_ex12_2.py",
+      "fingerprint": "d4d3767a07044bf9ac16c9332b809c5b20810f267b3b77ebee03e7fd63fb5744"
+    },
+    "python development/g12/test_ch12_ex12_3.py": {
+      "command": "python development/g12/test_ch12_ex12_3.py",
+      "fingerprint": "967ec5c4c3c4ad4890000f89e24e8864a1a8cf05608847af38fa3ac0ca7dd443"
+    },
+    "python development/g12/audit_sources.py": {
+      "command": "python development/g12/audit_sources.py",
+      "fingerprint": "8170acf1fd39946fc6ea1f360087e8d7741940a01b815d23963648e892c6e92e"
+    },
+    "python docs/exam-intelligence/v3-1/build_v31_evidence.py --check": {
+      "command": "python docs/exam-intelligence/v3-1/build_v31_evidence.py --check",
+      "fingerprint": "25aec1a2ccade8e6e957620835357a14d8341919c6f5aecaeb844cf18d816391"
+    },
+    "python docs/exam-intelligence/v3/build_catalogue.py --check": {
+      "command": "python docs/exam-intelligence/v3/build_catalogue.py --check",
+      "fingerprint": "735586f3ea7939eb805b893a0b69d815e38601dddc65969bf1610f89c5f94c8f"
+    },
+    "python docs/exam-intelligence/v3/build_evidence.py --check": {
+      "command": "python docs/exam-intelligence/v3/build_evidence.py --check",
+      "fingerprint": "e81102dca63c1417a50d542558fb900bdc27daf6fa9087c97167016a39c3250c"
+    },
+    "python docs/exam-intelligence/v3-1/test_v31_regression.py": {
+      "command": "python docs/exam-intelligence/v3-1/test_v31_regression.py",
+      "fingerprint": "61a462f1481624aff568c0a704322ce6eb776ba45fa40275e026b4046a5621b9"
+    },
+    "node site/tools/test_g12_exam_browser.cjs": {
+      "command": "node site/tools/test_g12_exam_browser.cjs",
+      "fingerprint": "2213a0aab50e1887814605ceefab27ade437183b9ccfb978984ae24cbf0d9c4b"
+    },
+    "g12-staged": {
+      "command": "bash site/tools/ci/tasks.sh g12-stage",
+      "fingerprint": "b850d50de545ea17052d7efdeb4eeabe8b0d757d936d863c5e4ee0767ea05cb0"
+    },
+    "socrates-preflight": {
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\"",
+      "fingerprint": "f23bbc7af56c67b89e795156d9719c8a46b0e2af6625b8b7e9b861bc5efb1851"
+    },
+    "socrates-preflight-1": {
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 1/12",
+      "fingerprint": "1b24c077fdaae321fc816621f2e481f00c1822f123f52a7c792437f40dffdd66"
+    },
+    "socrates-preflight-2": {
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 2/12",
+      "fingerprint": "a7da198fa2003af016ded8717a1697c7521cc9bf409ff0f8146f96f3fa520592"
+    },
+    "socrates-preflight-3": {
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 3/12",
+      "fingerprint": "c9889c3f43ed813487e8f951191ea9d08318e3c5c713617e232f48fd343d7717"
+    },
+    "socrates-preflight-4": {
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 4/12",
+      "fingerprint": "e6814f16bba1eb34e7258f3aba64be54b22aa8c23e0af2dad1c27280873b28e9"
+    },
+    "socrates-preflight-5": {
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 5/12",
+      "fingerprint": "991c932a887b236d8dd91efe3c76078d92bd19fe90573b0422b22f28ffc60794"
+    },
+    "socrates-preflight-6": {
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 6/12",
+      "fingerprint": "c0630a8a3f06034220ee1d675a75bdb22afde756a11b964237ee68e20139fde7"
+    },
+    "socrates-preflight-7": {
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 7/12",
+      "fingerprint": "49c8543a613aee77ebae95edf6cf91ed276d73342e88f612e52f638d329fdd08"
+    },
+    "socrates-preflight-8": {
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 8/12",
+      "fingerprint": "2dca3b3104e50d234241f85b13af66cbc4147f05556ff87c1d3cf15d8c88e200"
+    },
+    "socrates-preflight-9": {
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 9/12",
+      "fingerprint": "d7bcd105aa237e8272a7c8fb56faae7166c505e5c478c266b6d7dd8c0ce48e27"
+    },
+    "socrates-preflight-10": {
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 10/12",
+      "fingerprint": "92ea0d831324113c994929ee98d368da568be31cc4ec6d2f1ed677fbefd7f773"
+    },
+    "socrates-preflight-11": {
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 11/12",
+      "fingerprint": "70d2b74fe405e7a43254207d1c408c6acf6edbb6a736817f34b6eee57a54f1f4"
+    },
+    "socrates-preflight-12": {
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 12/12",
+      "fingerprint": "f4b9f303ffe44c0bcf0b088ce10595b6f8300bd567373deec9e359fb0f4b3bd6"
+    },
+    "bash site/tools/ci/tasks.sh fusion-chromium": {
+      "command": "bash site/tools/ci/tasks.sh fusion-chromium",
+      "fingerprint": "88283bb2c0c3c4a213a928da7f95b2a9fd880120e2c987e5592c426d3062e138"
+    },
+    "node development/g12/test_auth_security.mjs \"$G12_STAGE\"": {
+      "command": "node development/g12/test_auth_security.mjs \"$G12_STAGE\"",
+      "fingerprint": "5495b4c53cf58c17ba9f44c6876d6a368e496cb75ff52c61d34814034894b343"
+    },
+    "python development/g12/test_browser.py \"$G12_STAGE\"/site/g12-preview \"$G12_SCREENSHOTS\"": {
+      "command": "python development/g12/test_browser.py \"$G12_STAGE\"/site/g12-preview \"$G12_SCREENSHOTS\"",
+      "fingerprint": "6abe8a7de01aefa7aa26196f32a73aacb558a4118013c368133a54142ae5ff6a"
+    },
+    "python development/g12/test_ch3_browser.py \"$G12_STAGE\"/site/g12-preview": {
+      "command": "python development/g12/test_ch3_browser.py \"$G12_STAGE\"/site/g12-preview",
+      "fingerprint": "6bc229a61234907905e460153ffe59c8b6ab48efffb8ee44a48b51dcb386476c"
+    },
+    "python development/g12/test_ch4_browser.py \"$G12_STAGE\"/site/g12-preview": {
+      "command": "python development/g12/test_ch4_browser.py \"$G12_STAGE\"/site/g12-preview",
+      "fingerprint": "4c11bae15e9ee99b148736c45fbb2309446cd4555c0e343495b83bb0d81d409f"
+    },
+    "python development/g12/test_ch5_browser.py \"$G12_STAGE\"/site/g12-preview": {
+      "command": "python development/g12/test_ch5_browser.py \"$G12_STAGE\"/site/g12-preview",
+      "fingerprint": "1468ea87acafc977486d9513c90c8f69312e6db6b25aa933c756f0055c36dca5"
+    },
+    "python development/g12/test_ch6_browser.py \"$G12_STAGE\"/site/g12-preview": {
+      "command": "python development/g12/test_ch6_browser.py \"$G12_STAGE\"/site/g12-preview",
+      "fingerprint": "ffacebc2768caa62d8a40d94f5a4f15e62de639cd639fc4a4ad7d6b2c126b8f6"
+    },
+    "python development/g12/test_ch7_browser.py \"$G12_STAGE\"/site/g12-preview": {
+      "command": "python development/g12/test_ch7_browser.py \"$G12_STAGE\"/site/g12-preview",
+      "fingerprint": "fe9598b1bafa4124ab1bdac0937747b480133d6755242ae47fadfddec2ae761c"
+    },
+    "python development/g12/test_ch8_browser.py \"$G12_STAGE\"/site/g12-preview": {
+      "command": "python development/g12/test_ch8_browser.py \"$G12_STAGE\"/site/g12-preview",
+      "fingerprint": "b8af1602cd26866b3814bea4099a8c2adc1ed6f572aa962e7c973184e7846ac8"
+    },
+    "python development/g12/test_ch9_browser.py \"$G12_STAGE\"/site/g12-preview": {
+      "command": "python development/g12/test_ch9_browser.py \"$G12_STAGE\"/site/g12-preview",
+      "fingerprint": "1243eec70343ebf800b399942cf93bf4626c886eee04bd07711fbd10ef670b7a"
+    },
+    "python development/g12/test_ch10_browser.py \"$G12_STAGE\"/site/g12-preview": {
+      "command": "python development/g12/test_ch10_browser.py \"$G12_STAGE\"/site/g12-preview",
+      "fingerprint": "11a86ceea395c575a25965cff7212af2d032230fc91d933d3ce20268cd5e41b9"
+    },
+    "python development/g12/test_ch11_browser.py \"$G12_STAGE\"/site/g12-preview": {
+      "command": "python development/g12/test_ch11_browser.py \"$G12_STAGE\"/site/g12-preview",
+      "fingerprint": "3e4167549468d5585f314c4334136c639402e328beafba0d67b4f492eebcbf4a"
+    },
+    "python development/g12/test_ch12_browser.py \"$G12_STAGE\"/site/g12-preview": {
+      "command": "python development/g12/test_ch12_browser.py \"$G12_STAGE\"/site/g12-preview",
+      "fingerprint": "7041026807a0245543c3c6f81d9d57aa9c9f630b122ebf0c940bcab1ffa3a2b2"
+    },
+    "python development/g12/test_euclid_examples.py \"$G12_STAGE\"/site/g12-preview": {
+      "command": "python development/g12/test_euclid_examples.py \"$G12_STAGE\"/site/g12-preview",
+      "fingerprint": "99e51e4dfd6ff94d21978c231559f9bd0051726fc617ca28075ee5b0d7b4532b"
+    },
+    "python development/g12/test_examples_browser.py \"$G12_STAGE\"/site/g12-preview": {
+      "command": "python development/g12/test_examples_browser.py \"$G12_STAGE\"/site/g12-preview",
+      "fingerprint": "71035f580f9b2e61fa7ffa555934070752f3dc98149354b04e09f48923407fce"
+    },
+    "python development/g12/test_examples_batch02_browser.py \"$G12_STAGE\"/site/g12-preview": {
+      "command": "python development/g12/test_examples_batch02_browser.py \"$G12_STAGE\"/site/g12-preview",
+      "fingerprint": "a38b24cda918831f30d85271455d70fa764c675aa6f22fba6387c3f059d62461"
+    },
+    "python development/g12/test_examples_batch03_browser.py \"$G12_STAGE\"/site/g12-preview": {
+      "command": "python development/g12/test_examples_batch03_browser.py \"$G12_STAGE\"/site/g12-preview",
+      "fingerprint": "6afd8db84b8df4ac387f73e5b3a2c941cf08583458ada34f59ba4316968c3e86"
+    },
+    "python development/g12/test_cache.py \"$G12_STAGE\"/site/g12-preview": {
+      "command": "python development/g12/test_cache.py \"$G12_STAGE\"/site/g12-preview",
+      "fingerprint": "79e20598b34da2c01537480de8673d9a1933350df267a2d20424fd5bbb441045"
+    },
+    "python development/g12/test_workshop.py \"$G12_STAGE\"/site/g12-preview \"$G12_SCREENSHOTS\"": {
+      "command": "python development/g12/test_workshop.py \"$G12_STAGE\"/site/g12-preview \"$G12_SCREENSHOTS\"",
+      "fingerprint": "b456a0240d607270e00c43e88699ae54fa87c2960f92e72c0246ee74e091842b"
+    },
+    "python development/g12/test_home_entry.py \"$G12_STAGE\"": {
+      "command": "python development/g12/test_home_entry.py \"$G12_STAGE\"",
+      "fingerprint": "4143cf769a5fa9be1678c2b7cf6a13ee986f785421f0015a97a506a446cd89df"
+    },
+    "node site/tools/test_cloudflare_release_browser.cjs --local \"$G12_STAGE\"": {
+      "command": "node site/tools/test_cloudflare_release_browser.cjs --local \"$G12_STAGE\"",
+      "fingerprint": "c8b2e960d9e946826183dc7028dc853c36a1bf53523c4c5e648fa82657bc9850"
+    },
+    "python development/g12/infinity/test_content.py": {
+      "command": "python development/g12/infinity/test_content.py",
+      "fingerprint": "3812cdad8da4d7fa0678a0487a2154d6e7d9109a5ecff1cd48e6f22a012ba356"
+    },
+    "node development/g12/infinity/test_models.cjs": {
+      "command": "node development/g12/infinity/test_models.cjs",
+      "fingerprint": "3a0d43cec460fb9daf01597a86675ee8dba4c74faaf873392612ca72a11eff79"
+    },
+    "bash site/tools/ci/tasks.sh infinity-chromium": {
+      "command": "bash site/tools/ci/tasks.sh infinity-chromium",
+      "fingerprint": "7bc7cccd70649749e347cdc49c81412c7c999913191383e1df49f7d060d24cd0"
+    }
+  }
+}

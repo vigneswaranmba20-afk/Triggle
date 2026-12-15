@@ -94,6 +94,11 @@ node site/tools/ci/risk-policy.cjs --self-test
 
 ## Activation Gate
 
+The [15 December independent validation](./11-independent-validation.md) records
+reproduced selection and evidence gaps, their regression fixes, and the distinction
+between policy replays and hosted execution. Use the current scenario artifacts and
+the candidate's required quality gate; the original benchmark counts are projections.
+
 1. **PR Review:** Independent ChatGPT review inspects this PR, its FORTRESS CI run on `hyperdrive/v2-intelligent-execution`, and the 12 documentation deliverables.
 2. **Merge in Shadow Mode (Phase A):** Once approved and merged, `smart-ci.yml` runs in **`shadow` mode** by default (`HYPERDRIVE_V2_MODE` unset). Every PR and `main` push executes the full authoritative inventory while recording `shadowComparison` and `shadowMissedFailures` in `plan.json` and step summaries.
 3. **Shadow Soak Verification (Phase B):** Observe representative PRs across docs, G9/G10 chapter edits, G12 math edits, CSS/JS edits, and merges with **zero** `shadowMissedFailures`.

@@ -19,6 +19,17 @@ Do **not** enable `HYPERDRIVE_V2_MODE=enforce` until all of the following are co
 3. **`shadowMissedFailures` count is strictly `0`** across every soaked run (zero false negatives).
 4. `g12-stage` artifact verification and keyed Playwright/pip caches show stable, green runs with zero artifact-integrity or launch-probe regressions.
 
+The quality job now retains `hyperdrive-shadow-<run-id>-<attempt>` before the
+strict gate, including on failed or incomplete attempts. Inspect its `status`,
+`complete`, `evidenceErrors`, `missingTasks` and `shadowMissedFailures` together.
+A zero miss count in an incomplete run is not a clean comparison. Successful
+`history.json` files alone cannot establish that previous failures were captured.
+
+The planner also uploads `hyperdrive-validation-<run-id>-<attempt>`, containing
+explicitly labelled synthetic/replayed scenarios and concrete required-test
+assertions. These do not claim changed-content execution times or production
+publication. See [the independent audit](./11-independent-validation.md).
+
 ### Phase C — Explicit Activation of `enforce` Mode (Owner Action Only)
 
 Only after Phase B is formally signed off:
@@ -55,7 +66,7 @@ gh variable set HYPERDRIVE_FORCE_FULL --body "true" --repo vigneswaranmba20-afk/
 ```
 
 Effect of `HYPERDRIVE_FORCE_FULL=true`:
-- Forces `tier: 'Fortress'` and `strategy: 'full'` on every PR and `main` push.
+- Forces the full authoritative inventory (`strategy: 'shadow'`) on every PR and `main` push; a projected tier may still describe the diff, but it cannot narrow execution.
 - Disables both V2 dependency narrowing and pre-merge → post-merge evidence reuse.
 - Preserves `Triggle quality gate`, Pages manifest verification, and Cloudflare live verification.
 
