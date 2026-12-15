@@ -135,6 +135,12 @@ async function run(){
       const dialog=page.locator('.sp2-concept-video-dialog');
       const video=dialog.locator('video');
       await page.goto(base+'/index.html?class=10&chapter=g10-ch7&section=concepts&concept=1');
+      await page.locator('.g10ch4-studio').waitFor();
+      const enabled=await page.evaluate(()=>window.TriggleFeatureFlags.learnThroughVisuals);
+      assert.equal(typeof enabled,'boolean');
+      if(!enabled) assert.equal(await page.locator('.sp2-concept-video-button, .sp2-concept-video-dialog').count(),0);
+      await page.addInitScript("(() => { let flags; Object.defineProperty(window, 'TriggleFeatureFlags', {configurable:true,get(){return flags;},set(value){flags=Object.freeze({...value,learnThroughVisuals:true});}}); })()");
+      await page.reload();
       await page.getByRole('button',{name:/^Watch video/}).click();
       assert.equal(await video.getAttribute('src'),'https://pub-ed71b86e97a64b428086e292b26fb7a2.r2.dev/trace-videos/g10-ch7-cylinder-surface-area/eb43f9acdb47ccec08209731a0fcdeb9936b0f3152a1618b5c87c77bf884e033.mp4');
       await dialog.getByRole('button',{name:'Close video'}).click();

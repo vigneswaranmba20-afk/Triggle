@@ -114,6 +114,7 @@ def run(build, shots):
             browser = pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or None, args=['--no-sandbox'])
             ctx = browser.new_context(viewport={'width': 390, 'height': 844}, is_mobile=True, has_touch=True, reduced_motion='reduce')
             p = ctx.new_page()
+            p.add_init_script("(() => { let flags; Object.defineProperty(window, 'TriggleFeatureFlags', {configurable:true,get(){return flags;},set(value){flags=Object.freeze({...value,learnThroughVisuals:true});}}); })()")
             errors, external = [], []
             p.on('pageerror', lambda e: errors.append(str(e)))
             p.on('request', lambda r: external.append(r.url) if not r.url.startswith(url) else None)

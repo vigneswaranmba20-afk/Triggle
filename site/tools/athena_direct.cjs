@@ -19,8 +19,9 @@ const inventory=require('../../docs/ATHENA_ZEN_CONCEPT_INVENTORY.json');
    await page.waitForFunction(()=>/[அ-௿]/.test(document.querySelector('.athena h5')?.innerText));
    assert.notEqual(await read(),en);
    assert.equal(new URL(page.url()).searchParams.get('concept'),new URL(record.route,process.argv[2]).searchParams.get('concept'));
-   assert.equal(await page.locator('.sp2-concept-video-button').count(),Number(!!record.video));
-   if(record.video){
+   const enabled=await page.evaluate(()=>window.TriggleFeatureFlags?.learnThroughVisuals===true);
+   assert.equal(await page.locator('.sp2-concept-video-button').count(),Number(enabled&&!!record.video));
+   if(enabled&&record.video){
      await page.locator('.sp2-concept-video-button').click();
      const media=page.locator('dialog[open] video');
      assert(await media.evaluate(v=>v.controls&&v.playsInline&&!v.autoplay&&v.preload==='none'));

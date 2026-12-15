@@ -102,6 +102,7 @@ window.PrismLessons = (() => {
     return n;
   }
   function mount(root,route,lang='en',fusionLessons=null){
+    if(window.TriggleFeatureFlags?.learnThroughVisuals !== true)return;
     const isFusion=Array.isArray(fusionLessons);
     if(isFusion && !fusionLessons.length)return;
     const config=isFusion

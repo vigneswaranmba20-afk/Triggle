@@ -64,6 +64,7 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
         raise ValueError('Use a separate output directory for the standard Grade 12 build')
     for p in (HERE/'web').iterdir():
         shutil.copyfile(p,out/p.name)
+    shutil.copyfile(REPO/'site/assets/media-language-policy.js', out/'media-language-policy.js')
     for name in ("echo-index.js", "textbook-references.js", "echo.css"):
         shutil.copyfile(REPO/"site/exam-papers"/name, out/name)
     rows=content()
