@@ -187,7 +187,7 @@ async function checkFeedback(page, add, lang) {
   const fixtures = [
     ['exercise MCQ', '?class=9&question=g9-ch2-ex9-q20', '#questionText', '.triggle-mcq-btn', '.triggle-mcq-feedback'],
     ['chapter quiz', '?class=9&chapter=g9-ch1&section=quizzes', '.hub-quiz-question', '.hub-quiz-answers button', '.hub-quiz-feedback'],
-    ['set-language check', concept(9, 1), '.sp2-recall', '[data-answers] button', '[data-feedback]', '[data-hint]'],
+    ['set-language check', concept(9, 1)+'&conceptView=reference', '.sp2-recall', '[data-answers] button', '[data-feedback]', '[data-hint]'],
     ['real-numbers check', concept(9, 2), '.sp2-recall', '[data-answers] button', '[data-feedback]', '[data-hint]'],
     ['geometry investigation', concept(9, 4), '.g9-investigation-check', '.sp2-answers button', '.g9-investigation-feedback', '.sp2-recall-actions button', '.g9-investigation-reset'],
     ['statistics check', concept(9, 8), '[data-panel]', '[data-answers] button', '[data-stats-feedback]'],

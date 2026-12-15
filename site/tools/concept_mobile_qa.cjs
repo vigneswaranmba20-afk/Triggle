@@ -16,7 +16,7 @@ const base=process.argv[2]||'http://localhost:3100/site/';
     });
     for(const [grade,chapter] of [[9,1],[9,2],[9,4],[10,4],[10,8]]){
       for(const lang of ['en','ta']){
-        await page.goto(base+'?class='+grade+'&chapter=g'+grade+'-ch'+chapter+'&section=concepts&concept=0&lang='+lang,{waitUntil:'domcontentloaded'});
+        await page.goto(base+'?class='+grade+'&chapter=g'+grade+'-ch'+chapter+'&section=concepts&concept=0&lang='+lang+(grade===9&&chapter===1?'&conceptView=reference':''),{waitUntil:'domcontentloaded'});
         await page.waitForSelector('.concept-crumbs');
         for(const width of [320,360,390,412,768,1280]){
           await page.setViewportSize({width,height:844});

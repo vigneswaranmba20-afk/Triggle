@@ -463,3 +463,79 @@ body:has(#chapterOverview[data-study="concepts"]:not([hidden]) [data-view="lesso
   .sp2-nav-button {box-shadow:none!important;border-radius:0!important;border-width:0 0 1px!important}
  }
 }
+
+
+/* FOLIO compact — ordinary Sets concept lessons only. Grade 12 Zen tokens. */
+@layer textbook {
+ #chapterOverview[data-study="concepts"] .g9-set-journey[data-folio="sets"][data-concept-view="compact"][data-view="lesson"] {
+  --folio-accent:var(--zen-forest,#374e3c);
+  --folio-ink:var(--text-primary,#181b20);
+  --folio-selected:color-mix(in srgb,var(--folio-accent) 24%,#fff);
+  color:var(--folio-ink);margin:0!important;
+  .concept-crumbs,.folio-exits,.sp2-journey-footer,.study-position,.study-section,.sp2-demo-title,.lc-instruction,.lc-tag,.lc-vis-description,.lc-d-legend,.sp2-venn-explain,.sp2-slider-guide,.sp2-count-note,.sp2-venn-defs {display:none!important}
+  .sp2-detail-view,.sp2-panel {min-width:0;margin:0!important;padding:0!important}
+  .sp2-detail-navigation.folio-compact-header {
+    display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:6px!important;align-items:center!important;
+    padding:4px 0 8px!important;margin:0 0 8px!important;border-bottom:1px solid var(--folio-line);
+  }
+  .folio-compact-header .folio-identity {
+    display:flex!important;flex-direction:column;align-items:flex-start!important;justify-content:center!important;gap:1px;
+    background:transparent!important;border:0!important;box-shadow:none!important;border-radius:5px!important;
+    padding:0!important;min-height:48px!important;min-width:0!important;color:var(--folio-ink)!important;text-align:start!important;text-decoration:none!important;font:inherit!important;
+  }
+  .folio-identity strong {font-size:1.05rem;font-weight:750;line-height:1.35}
+  .folio-identity small {color:var(--text-secondary,#525b62);font-size:.69rem;font-weight:500;line-height:1.35}
+  .folio-compact-header .study-lesson-navigation {display:grid!important;grid-template-columns:48px auto 48px!important;align-items:center!important;gap:5px!important;max-width:100%}
+  .folio-compact-header .study-lesson-count {display:block!important;text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:.76rem!important;margin:0!important;min-width:27px}
+  .folio-compact-header .study-lesson-navigation :is(.study-top-previous,.sp2-top-next) {
+    width:48px!important;height:48px!important;min-height:48px!important;min-width:48px!important;max-width:48px!important;
+    border:1px solid var(--folio-line)!important;border-radius:9px!important;box-shadow:none!important;padding:0!important;
+    display:grid!important;place-items:center;color:var(--folio-ink)!important;background:#fff!important;
+  }
+  .folio-compact-header .study-lesson-navigation .sp2-top-next {background:var(--folio-accent)!important;border-color:var(--folio-accent)!important;color:#fff!important}
+  .folio-compact-header .study-lesson-navigation button:disabled {opacity:.48!important;background:var(--folio-tint)!important;color:var(--text-secondary)!important}
+  .sp2-concept-heading {margin:0 0 7px!important;text-align:center;padding:0!important}
+  .sp2-concept-heading h4 {font:750 clamp(1.13rem,4.6vw,1.65rem)/1.32 system-ui,"Triggle Noto Sans Tamil",sans-serif!important;letter-spacing:-.018em!important;margin:0!important;color:var(--folio-ink)!important}
+  .sp2-panel > .folio-formula {display:block!important;border:0!important;box-shadow:none!important;background:transparent!important;text-align:center;padding:5px 0!important;margin:0 0 5px!important;line-height:1.55!important;font-size:clamp(.9rem,4vw,1.12rem)!important}
+  .sp2-demo,.lc-lab {padding:7px!important;margin:0!important;border:0!important;border-radius:12px!important;background:var(--folio-tint)!important;min-width:0}
+  .sp2-demo > :is(.lc-membership,.lc-demorgan,.lc-count,.folio-model,.sp2-venn-svg),.sp2-demo .sp2-venn-svg {margin:0 auto 5px!important}
+  .sp2-demo :is(.lc-scene,.folio-scene,.sp2-venn-svg) {display:block;width:100%;height:auto;max-height:clamp(130px,28dvh,230px);margin:0 auto!important}
+  .folio-membership-diagram {width:min(100%,330px,46dvh);margin:0 auto!important}
+  .folio-membership-diagram .lc-scene {max-height:none!important}
+  .folio-model[hidden] {display:none!important}
+  .folio-boundary {stroke:var(--folio-accent);fill:white;stroke-width:1.6}
+  .folio-subset {stroke:var(--folio-accent);fill:var(--folio-selected);fill-opacity:.8;stroke-width:1.6}
+  .folio-dot {fill:white;stroke:var(--folio-accent);stroke-width:1.1}
+  .folio-digit {font:600 16px system-ui,sans-serif;fill:var(--folio-ink)}
+  .folio-axis {stroke:var(--folio-accent);stroke-width:2;fill:none}
+  .folio-region-fill {fill:var(--folio-selected)}
+  .lc-demorgan .lc-d-circle {fill:none!important;stroke:var(--folio-accent)!important}
+  .lc-demorgan .lc-d-member {fill:white!important;fill-opacity:.88;stroke:var(--folio-line)!important}
+  .lc-demorgan .lc-highlight .lc-d-member {fill:var(--surface-correct,#eff8f4)!important;stroke:var(--folio-accent)!important;stroke-width:1.5}
+  .sp2-demo-controls:has(>button[data-demo-mode]) {display:flex!important;flex-wrap:wrap;gap:4px!important;margin:5px 0!important;padding:0!important;border:0!important;background:transparent!important}
+  .sp2-demo-controls > button[data-demo-mode] {min-height:48px!important;padding:4px 5px!important;border-color:var(--folio-line)!important;border-radius:9px!important;color:var(--folio-ink)!important;box-shadow:none!important;font-size:clamp(.72rem,3.25vw,.92rem)!important;line-height:1.35!important}
+  .sp2-demo-controls > button[data-demo-mode][aria-pressed=true] {color:white!important;background:var(--folio-accent)!important;border-color:var(--folio-accent)!important;box-shadow:none!important}
+  .sp2-demo-controls > button[data-demo-mode][aria-pressed=true] :is(.katex,.triggle-math,math) {color:inherit!important}
+  .sp2-venn-controls:has(>button[data-demo-mode]) {display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px!important}
+  .sp2-venn-controls > button[data-demo-mode] {min-width:0!important;padding:3px 1px!important;font-size:clamp(.72rem,3.5vw,1rem)!important}
+  .sp2-demo[data-folio-model] .sp2-demo-controls {display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  .folio-membership-diagram .sp2-demo-controls:has(>button[data-demo-mode]) {position:absolute;inset:0;display:block!important;margin:0!important;pointer-events:none}
+  .folio-membership-diagram .sp2-demo-controls > button[data-demo-mode] {width:48px!important;height:48px!important;min-width:48px!important;pointer-events:auto;border-radius:50%!important;font-size:1rem!important}
+  .sp2-demo-output {display:flex!important;justify-content:center;align-items:center;gap:4px!important;text-align:center;font-size:clamp(.9rem,4vw,1.1rem)!important;line-height:1.55!important;margin:6px 0 0!important;padding:8px 0 3px!important;border-top:1px solid var(--folio-line)!important;background:transparent!important}
+  .sp2-demo-output .lc-meaning {font-size:.76rem!important}
+  .sp2-count-givens {margin:3px 0!important;padding:0!important;gap:3px!important}
+  .sp2-count-givens > span {padding:3px!important;font-size:.79rem!important}
+  .sp2-range-label {margin:1px 0!important;line-height:1.3!important;font-size:.8rem!important}
+  .sp2-slider-formula {margin:4px 0!important;padding:4px!important;background:transparent!important;font-size:.86rem!important;line-height:1.5!important}
+  .sp2-count-equation {display:block!important;margin:1px 0!important}
+  .sp2-panel[data-living-concept="count"] .sp2-demo-output {font-size:.77rem!important;gap:4px 9px!important;padding:3px 0!important}
+  .sp2-panel[data-living-concept="count"] .sp2-demo-output > span:nth-child(-n+3) {display:none!important}
+  .folio-compact-header button:focus-visible,.sp2-demo button:focus-visible {outline:3px solid var(--text-navigation,#6e2933)!important;outline-offset:2px}
+  @media(max-height:700px){
+    .sp2-demo :is(.lc-scene,.folio-scene,.sp2-venn-svg){max-height:clamp(110px,25dvh,178px)}
+    .folio-membership-diagram .lc-scene{max-height:none!important}
+    .sp2-concept-heading{margin-bottom:3px!important}
+    .sp2-panel > .folio-formula{margin-bottom:2px!important;padding-block:2px!important}
+  }
+ }
+}

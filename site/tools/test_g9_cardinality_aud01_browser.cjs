@@ -13,7 +13,7 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
   for(const width of [320,360,390,430]){
    await page.setViewportSize({width,height:852});
    for(const lang of ['en','ta']){
-    await page.goto(app.base+'/index.html?class=9&chapter=g9-ch1&section=concepts&concept=6');
+    await page.goto(app.base+'/index.html?conceptView=reference&class=9&chapter=g9-ch1&section=concepts&concept=6');
     await page.locator(lang==='ta'?'#langTa':'#langEn').click();
     await page.locator('[data-demo]').waitFor({state:'visible'});
     const givens=page.locator('.sp2-count-givens');

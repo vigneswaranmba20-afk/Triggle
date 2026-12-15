@@ -57,7 +57,7 @@ async function main(){
    await p.locator('.sp2-nav-button').first().waitFor({state:'visible'});
    assert.equal(await p.locator('.sp2-nav-button').first().evaluate(el=>getComputedStyle(el).backgroundColor),'rgba(0, 0, 0, 0)','Set Language ordered list uses an open paper surface');
    await p.locator('.sp2-nav-button').first().click();
-   assert.equal(await p.locator('.sp2-footer-next').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(24, 27, 32)','Set Language Next uses charcoal');
+   assert.equal(await p.locator('[data-top-next]').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(55, 78, 60)','Compact Sets Next uses Grade 12 forest');
    await visit(p,base+'?class=9&chapter=g9-ch2&section=concepts');
    const index=p.locator('.sp2-index-view'),buttons=index.locator('.sp2-nav-button');
    assert.equal(await buttons.count(),8,'All Real Numbers ideas retained');

@@ -11,8 +11,8 @@ const sections = [
   {...require('../data/textbook-fidelity/g9-ch1-ex1-7.json'),concept:5,solutionFigures:[],offlineFigure:19}
 ];
 
-const index = '?class=9&chapter=g9-ch1&section=exercises';
-const route = id => '?class=9&question=' + encodeURIComponent(id);
+const index = '?conceptView=reference&class=9&chapter=g9-ch1&section=exercises';
+const route = id => '?conceptView=reference&class=9&question=' + encodeURIComponent(id);
 const currentId = page => new URL(page.url()).searchParams.get('question');
 const normalize = value => value.normalize('NFC').replace(/\s+/gu,'');
 
