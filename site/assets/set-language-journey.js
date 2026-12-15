@@ -519,6 +519,8 @@
       const locationURL=()=>new URL(window.location.href);
       const initialURL=locationURL();
       const isExploreRoute=u=>u.searchParams.get('explore')===stage.id||(stage.id==='types'&&['empty','singleton'].includes(u.searchParams.get('explore')));
+      const restored=history.state?.aurora;
+      if(restored?.id===stage.id&&Number.isInteger(restored.phase)&&restored.phase>=0&&restored.phase<4)phase=restored.phase;
       if(isExploreRoute(initialURL))phase=1;
       if(initialURL.hash.startsWith('#idea-'))phase=2;
       const register=(node,number)=>{
@@ -544,7 +546,10 @@
             if(number===1)u.searchParams.set('explore',part||stage.id);else u.searchParams.delete('explore');
             if(u.hash.startsWith('#idea-'))u.hash='';
             const state={...history.state,aurora:{id:stage.id,phase:number}};
-            if(u.href!==location.href||history.state?.aurora?.phase!==number)history.pushState(state,'',u);
+            // Stages are tabs within one concept, not separate pages.
+            // Keep the concept's history entry so browser Back returns to
+            // the originating exercise. The local Back button changes stages.
+            if(u.href!==location.href||history.state?.aurora?.id!==stage.id||history.state?.aurora?.phase!==number)history.replaceState(state,'',u);
           }
         }
         if(focus){
