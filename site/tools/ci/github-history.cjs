@@ -33,24 +33,29 @@ function successfulJob(jobs, name, step) {
     (!step || matching[0].steps?.some(item => item.name === step && item.conclusion === 'success'));
 }
 
-function readHistory(run) {
-  const {artifacts} = api('actions/runs/' + run.id + '/artifacts?per_page=100');
-  const name = 'hyperdrive-history-' + run.run_id + '-' + run.run_attempt;
-  const match = artifacts.filter(artifact => artifact.name === name && !artifact.expired &&
-    Number.isSafeInteger(artifact.id) && artifact.size_in_bytes > 0 && artifact.size_in_bytes < 512 * 1024);
+function readArtifactEntry(runId, artifactName, entryName, maxBytes = 1024 * 1024) {
+  const {artifacts} = api('actions/runs/' + runId + '/artifacts?per_page=100');
+  const match = artifacts.filter(artifact => artifact.name === artifactName && !artifact.expired &&
+    Number.isSafeInteger(artifact.id) && artifact.size_in_bytes > 0 && artifact.size_in_bytes < maxBytes);
   if (match.length !== 1) return null;
-  const tmp = mkdtempSync(path.join(os.tmpdir(), 'hyperdrive-history-'));
+  const tmp = mkdtempSync(path.join(os.tmpdir(), 'hyperdrive-artifact-'));
   try {
-    const zip = path.join(tmp, 'history.zip');
+    const zip = path.join(tmp, 'artifact.zip');
     writeFileSync(zip, execFileSync('gh', ['api', 'repos/' + repository + '/actions/artifacts/' + match[0].id + '/zip'], {
-      timeout: 12000, maxBuffer: 512 * 1024, stdio: ['ignore', 'pipe', 'pipe'],
+      timeout: 12000, maxBuffer: maxBytes, stdio: ['ignore', 'pipe', 'pipe'],
     }));
-    return JSON.parse(execFileSync('unzip', ['-p', zip, 'history.json'], {
-      timeout: 5000, maxBuffer: 512 * 1024, stdio: ['ignore', 'pipe', 'pipe'],
-    }));
+    return execFileSync('unzip', ['-p', zip, entryName], {
+      timeout: 5000, maxBuffer: maxBytes, stdio: ['ignore', 'pipe', 'pipe'],
+    }).toString('utf8');
   } finally {
     rmSync(tmp, {recursive: true, force: true});
   }
+}
+
+function readHistory(run) {
+  const name = 'hyperdrive-history-' + run.run_id + '-' + run.run_attempt;
+  const raw = readArtifactEntry(run.id, name, 'history.json', 512 * 1024);
+  return raw ? JSON.parse(raw) : null;
 }
 
 function discover(candidate, eligibleBase, requireCloudflare) {
@@ -93,6 +98,51 @@ function discover(candidate, eligibleBase, requireCloudflare) {
   return {baseline, history, reason: baseline ? null : 'No applicable revision with verified publication'};
 }
 
+/**
+ * Looks up a merged same-repository pull request for a main-branch commit and
+ * retrieves its latest completed successful smart-ci.yml pull_request run along
+ * with its jobs, plan.json, and history.json artifacts for cryptographic reuse verification.
+ * Returns null on any missing/unavailable/untrusted response (fail closed).
+ */
+function discoverMergedPrRun(candidateSha) {
+  if (!/^[\w.-]+\/[\w.-]+$/.test(repository || '') || !process.env.GH_TOKEN || !validSha(candidateSha)) {
+    return null;
+  }
+  try {
+    const pulls = api('commits/' + candidateSha + '/pulls?per_page=5');
+    if (!Array.isArray(pulls)) return null;
+    const pr = pulls.find(item =>
+      item && item.merged_at && item.merge_commit_sha === candidateSha &&
+      item.base?.ref === main && item.head?.repo?.full_name === repository && validSha(item.head?.sha));
+    if (!pr) return null;
+
+    const {workflow_runs: runs} = api(
+      'actions/workflows/smart-ci.yml/runs?event=pull_request&head_sha=' + pr.head.sha + '&per_page=10');
+    const matchingRun = (runs || []).find(item =>
+      item && Number.isSafeInteger(item.id) && Number.isSafeInteger(item.run_attempt) &&
+      item.event === 'pull_request' && item.status === 'completed' && item.conclusion === 'success' &&
+      item.head_sha === pr.head.sha &&
+      item.repository?.full_name === repository && item.head_repository?.full_name === repository);
+    if (!matchingRun) return null;
+
+    const {jobs} = api('actions/runs/' + matchingRun.id + '/attempts/' + matchingRun.run_attempt + '/jobs?per_page=100');
+    const prPlanRaw = readArtifactEntry(matchingRun.id, 'hyperdrive-plan-' + matchingRun.run_attempt, 'plan.json', 1024 * 1024);
+    const prHistoryRaw = readArtifactEntry(matchingRun.id, 'hyperdrive-history-' + matchingRun.id + '-' + matchingRun.run_attempt, 'history.json', 1024 * 1024);
+    if (!prPlanRaw || !prHistoryRaw) return null;
+
+    return {
+      pr,
+      run: matchingRun,
+      jobs,
+      prPlanRaw,
+      prPlan: JSON.parse(prPlanRaw),
+      prHistory: JSON.parse(prHistoryRaw),
+    };
+  } catch {
+    return null;
+  }
+}
+
 function jobTimes(runId, attempt) {
   const {jobs} = api('actions/runs/' + runId + '/attempts/' + attempt + '/jobs?per_page=100');
   const plan = jobs.find(job => job.name === queueJob);
@@ -104,4 +154,4 @@ function jobTimes(runId, attempt) {
   };
 }
 
-module.exports = {discover, jobTimes, successfulJob, trustedRun};
+module.exports = {discover, discoverMergedPrRun, jobTimes, successfulJob, trustedRun};
