@@ -277,10 +277,10 @@ jobs:
     name: Grade 12 published preview integrity - ${{ matrix.id }}
     needs: [plan, g12-stage]
     if: >-
-      always() &&
-      needs.plan.result == 'success' &&
-      needs.plan.outputs.run_g12 == 'true' &&
-      (needs.plan.outputs.g12_shared_stage != 'true' || needs.g12-stage.result == 'success')
+      ${{ !cancelled() &&
+          needs.plan.result == 'success' &&
+          needs.plan.outputs.run_g12 == 'true' &&
+          (needs.plan.outputs.g12_shared_stage != 'true' || needs.g12-stage.result == 'success') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 28
     strategy:
