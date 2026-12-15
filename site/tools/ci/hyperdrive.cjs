@@ -293,7 +293,7 @@ function createPlan(ctx, provenance, mode = 'web', options = {}) {
     candidateTree: treeSha,
     toolchainFingerprint,
     requiredTaskIds: requiredForReuse,
-    candidateRecord: reuseCandidate,
+    candidateRecord: v1Strategy === 'shadow' && base && !fallback ? reuseCandidate : null,
     nowMs,
     forceFull,
     v2Mode,
@@ -379,7 +379,9 @@ function expectedJobs(plan) {
 }
 
 function verifyPlan(plan, ctx, {forceFull = false, v2Mode = 'shadow', readFile = readGitFile} = {}) {
-  const effectiveV2Mode = normalizeV2Mode(plan.v2Mode || v2Mode);
+  // The workflow's trusted policy is authoritative, never a downloaded plan.
+  const effectiveV2Mode = normalizeV2Mode(v2Mode);
+  assert.equal(plan.v2Mode, effectiveV2Mode, 'Plan execution mode differs from trusted workflow policy');
   assert(plan.version === 2, 'Unsupported plan version');
   assert.equal(plan.digest, digest);
   assert.equal(plan.graphDigest, graphDigest, 'Dependency graph digest mismatch');
@@ -406,6 +408,11 @@ function verifyPlan(plan, ctx, {forceFull = false, v2Mode = 'shadow', readFile =
     assert.equal(plan.reuseAnalysis.treeSha, plan.treeSha, 'verified-reuse treeSha mismatch');
     assert.equal(plan.reuseAnalysis.toolchainFingerprint, plan.toolchainFingerprint, 'verified-reuse fingerprint mismatch');
     assert(plan.reuseAnalysis.matchedRun?.runId && plan.reuseAnalysis.matchedRun?.planHash, 'Missing matched PR provenance');
+    const {freshTaskIds, reusedTaskIds} = plan.reuseAnalysis;
+    assert(Array.isArray(freshTaskIds) && Array.isArray(reusedTaskIds), 'Invalid reuse coverage ledger');
+    const all = [...freshTaskIds, ...reusedTaskIds];
+    assert(all.every(id => byId.has(id)) && new Set(all).size === all.length, 'Duplicate or unknown task in reuse coverage ledger');
+    assert([...ALWAYS_FRESH_ON_MAIN].every(id => freshTaskIds.includes(id)), 'Mandatory fresh checks missing');
   }
 
   if (plan.strategy === textbook) {
@@ -516,14 +523,14 @@ function verifyPlan(plan, ctx, {forceFull = false, v2Mode = 'shadow', readFile =
 
 function verifyTargetedDiff(plan, readDiff = diff, readDifficulty, isAncestor = ancestor, readSocrates = readSocratesBlob, readTextbook = readTextbookBlob, readFile = readGitFile) {
   if (!isScopedStrategy(plan.strategy)) return;
+  assert(isAncestor(plan.base.sha, plan.sha), 'Scoped base is not an ancestor of the candidate');
+  const actual = readDiff(plan.base.sha, plan.sha);
+  assert.deepEqual(actual, plan.changes, 'Scoped plan differs from the candidate tree');
   if (plan.strategy === verifiedReuse) {
     assert.equal(resolveTreeSha(plan.sha), plan.treeSha, 'Candidate Git tree changed since planning');
     assert.equal(plan.reuseAnalysis?.treeSha, plan.treeSha, 'Reused PR tree mismatch');
     return;
   }
-  assert(isAncestor(plan.base.sha, plan.sha), 'Scoped base is not an ancestor of the candidate');
-  const actual = readDiff(plan.base.sha, plan.sha);
-  assert.deepEqual(actual, plan.changes, 'Scoped plan differs from the candidate tree');
   if (plan.strategy === targeted) {
     assert.deepEqual(difficultyEdits(plan.base.sha, plan.sha, actual, readDifficulty), plan.changedDifficultyIds,
       'Difficulty proof differs from the candidate tree');
@@ -549,6 +556,40 @@ function verifyTargetedDiff(plan, readDiff = diff, readDifficulty, isAncestor = 
   }
 }
 
+// Gate-side independent provenance check. Never accept the planner's reuse
+// summary as proof by itself. Obtain the authenticated baseline and PR artifacts
+// again, derive the current required task set, and compare the exact ledger.
+function verifyGateProvenance(plan, ctx, {
+  payload = {}, forceFull = false, v2Mode = 'shadow',
+  getProvenance = (candidate, event) => selectBase(candidate, discover, event),
+  getReuseCandidate = discoverMergedPrRun,
+  plannerOptions = {},
+} = {}) {
+  assert.equal(plan.v2Mode, normalizeV2Mode(v2Mode), 'Gate policy mismatch');
+  const resolveTree = plannerOptions.resolveTree || resolveTreeSha;
+  const fingerprint = plannerOptions.toolchainFingerprint || computeToolchainFingerprint();
+  assert(validSha(plan.treeSha), 'Missing verified candidate tree');
+  assert.equal(plan.treeSha, resolveTree(ctx.sha), 'Gate candidate tree mismatch');
+  assert.equal(plan.toolchainFingerprint, fingerprint, 'Gate toolchain fingerprint mismatch');
+  if (!isScopedStrategy(plan.strategy)) return;
+  const trusted = getProvenance(ctx, payload);
+  assert(trusted?.baseline && !trusted.reason, 'Gate could not independently establish a verified publication baseline');
+  assert.deepEqual(plan.base, trusted.baseline, 'Gate publication baseline differs from planner');
+  if (plan.strategy !== verifiedReuse) return;
+  assert(!forceFull && normalizeV2Mode(v2Mode) === 'enforce', 'Gate policy prohibits evidence reuse');
+  const candidateRecord = getReuseCandidate(ctx.sha);
+  const recomputed = createPlan(ctx, trusted, plan.mode, {
+    ...plannerOptions, payload, forceFull, v2Mode,
+    reuseCandidate: candidateRecord, toolchainFingerprint: fingerprint, resolveTree,
+  });
+  assert.equal(recomputed.strategy, verifiedReuse, 'Gate independently rejected pre-merge evidence reuse');
+  for (const key of ['changes', 'projection', 'v2', 'reuseAnalysis', 'treeSha', 'toolchainFingerprint']) {
+    assert.deepEqual(plan[key], recomputed[key], 'Gate independently recomputed ' + key + ' differs from plan');
+  }
+  const taskIds = p => p.lanes.flatMap(l => l.tests).sort();
+  assert.deepEqual(taskIds(plan), taskIds(recomputed), 'Gate fresh task coverage mismatch');
+}
+
 function verifyEvidence(plan, planHash, evidence, results) {
   assert.deepEqual(results, expectedJobs(plan), 'Missing, skipped or failed required job');
   assert.equal(evidence.length, plan.lanes.length, 'Wrong number of lane records');
@@ -566,8 +607,8 @@ function verifyEvidence(plan, planHash, evidence, results) {
   for (const lane of plan.lanes) {
     const record = byLane.get(lane.id);
     assert(record, 'Missing or duplicate lane evidence: ' + lane.id);
-    for (const key of ['sha', 'runId', 'attempt', 'digest']) assert.equal(record[key], plan[key], 'Stale lane ' + lane.id);
-    assert(record.version === 1 || record.version === 2, 'Unsupported evidence version');
+    for (const key of ['sha', 'runId', 'attempt', 'digest', 'treeSha', 'toolchainFingerprint']) assert.equal(record[key], plan[key], 'Stale lane ' + lane.id + ' field ' + key);
+    assert.equal(record.version, 2, 'Unsupported evidence version');
     assert.equal(record.planHash, planHash, 'Evidence belongs to another plan');
     assert.equal(record.runner, runner);
     assert.equal(record.setupClass, lane.setupClass);
@@ -605,7 +646,7 @@ function loadPlan(file, ctx, {forceFull = false, v2Mode = 'shadow'} = {}) {
     assert.equal(checksum, process.env.EXPECTED_PLAN_HASH, 'Plan artifact integrity failure');
   }
   const parsed = JSON.parse(raw);
-  return {plan: verifyPlan(parsed, ctx, {forceFull, v2Mode: parsed.v2Mode || v2Mode}), checksum};
+  return {plan: verifyPlan(parsed, ctx, {forceFull, v2Mode}), checksum};
 }
 
 function runLane(plan, checksum, laneId, target) {
@@ -812,6 +853,11 @@ function verifyAll(plan, checksum, evidenceDir, results, output) {
   console.log('Passed Triggle quality gate for ' + plan.sha);
 }
 
+function verifyTrustedScopeBeforeEvidence(plan, ctx, payload, forceFull, v2Mode) {
+  verifyTargetedDiff(plan);
+  verifyGateProvenance(plan, ctx, {payload, forceFull, v2Mode});
+}
+
 function main([action, file, argument, output]) {
   const ctx = context();
   const forceFull = process.env.HYPERDRIVE_FORCE_FULL === 'true';
@@ -869,7 +915,8 @@ function main([action, file, argument, output]) {
   const {plan, checksum} = loadPlan(file, ctx, {forceFull, v2Mode});
   if (action === 'run') runLane(plan, checksum, argument, output);
   else if (action === 'verify') {
-    verifyTargetedDiff(plan);
+    const event = process.env.GITHUB_EVENT_PATH ? json(process.env.GITHUB_EVENT_PATH) : {};
+    verifyTrustedScopeBeforeEvidence(plan, ctx, event, forceFull, v2Mode);
     verifyAll(plan, checksum, argument, JSON.parse(process.env.CI_RESULTS), output);
   }
   else throw Error('Unknown Hyperdrive mode');
@@ -896,4 +943,5 @@ module.exports = {
   verifyEvidence,
   verifyPlan,
   verifyTargetedDiff,
+  verifyGateProvenance,
 };

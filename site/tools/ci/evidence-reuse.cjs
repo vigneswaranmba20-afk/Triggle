@@ -100,15 +100,19 @@ function evaluateReuseCandidate({
 
   if (forceFull) return reject('HYPERDRIVE_FORCE_FULL is active');
   if (ctx.event !== 'push') return reject('Evidence reuse applies only on push to main');
-  if (payload.ref && payload.ref !== 'refs/heads/main') return reject('Push ref is not refs/heads/main');
   if (payload.forced === true) return reject('Forced push cannot reuse pre-merge evidence');
+  if (payload.ref !== 'refs/heads/main' || payload.forced !== false ||
+      payload.after !== ctx.sha || !validSha(payload.before)) {
+    return reject('Missing or inconsistent authenticated main push context');
+  }
   if (!validSha(candidateTree)) return reject('Unavailable candidate Git tree SHA');
   if (!candidateRecord) return reject('No matching trusted pre-merge pull_request run found');
 
   const {pr, run, jobs, prPlan, prPlanRaw, prHistory} = candidateRecord;
 
   // 1. Trusted PR merge provenance (same repository, non-fork, merged into main as ctx.sha)
-  if (!pr || pr.base?.ref !== 'main' || !pr.merged_at || pr.merge_commit_sha !== ctx.sha) {
+  if (!pr || pr.base?.ref !== 'main' || pr.base?.repo?.full_name !== ctx.repository ||
+      !pr.merged_at || pr.merge_commit_sha !== ctx.sha) {
     return reject('PR merge provenance does not match main commit');
   }
   if (!pr.head?.repo?.full_name || pr.head.repo.full_name !== ctx.repository) {
@@ -126,7 +130,7 @@ function evaluateReuseCandidate({
   if (run.repository?.full_name !== ctx.repository || run.head_repository?.full_name !== ctx.repository) {
     return reject('Pre-merge workflow run repository mismatch or untrusted fork');
   }
-  if (run.path && run.path !== '.github/workflows/smart-ci.yml') {
+  if (run.path !== '.github/workflows/smart-ci.yml') {
     return reject('Untrusted workflow definition path: ' + run.path);
   }
   if (run.head_sha !== pr.head.sha) {
@@ -137,6 +141,11 @@ function evaluateReuseCandidate({
   const completedAt = Date.parse(run.updated_at || run.created_at || '');
   if (!Number.isFinite(completedAt) || nowMs - completedAt > MAX_REUSE_AGE_MS || completedAt > nowMs + 5 * 60 * 1000) {
     return reject('Pre-merge evidence is stale or has invalid timestamp');
+  }
+
+  const mergedAt = Date.parse(pr.merged_at);
+  if (!Number.isFinite(mergedAt) || completedAt > mergedAt) {
+    return reject('Passing workflow evidence must predate the PR merge');
   }
 
   // 4. Jobs completeness & zero non-passing/cancelled conclusions
@@ -155,9 +164,28 @@ function evaluateReuseCandidate({
   if (!prPlan || !prHistory || typeof prPlanRaw !== 'string') {
     return reject('Missing pre-merge plan or history artifact');
   }
+  let parsed;
+  try { parsed = JSON.parse(prPlanRaw); } catch { return reject('Invalid raw pre-merge plan JSON'); }
+  if (JSON.stringify(parsed) !== JSON.stringify(prPlan)) return reject('Raw and parsed pre-merge plans differ');
   const prPlanHash = createHash('sha256').update(prPlanRaw).digest('hex');
   if (prPlan.strategy === 'verified-reuse') {
     return reject('Transitive evidence reuse is prohibited');
+  }
+  // The old question-specific strategies inject additional per-route inputs.
+  // Do not treat a passing command with different route inputs as equivalent.
+  if (!['shadow', 'v2-express', 'v2-precision', 'v2-integration', 'v2-fortress'].includes(prPlan.strategy)) {
+    return reject('Legacy targeted strategy is not eligible for generic evidence reuse');
+  }
+  if (prPlan.version !== 2 || prHistory.version !== 2 ||
+      !validSha(prPlan.sha) || prPlan.event !== 'pull_request' ||
+      prPlan.repository !== ctx.repository || prPlan.mode !== 'web' ||
+      prPlan.prHeadSha !== pr.head.sha ||
+      String(prPlan.runId) !== String(run.id) || prPlan.attempt !== run.run_attempt ||
+      !['shadow', 'enforce'].includes(prPlan.v2Mode) ||
+      (prPlan.strategy.startsWith('v2-') && prPlan.v2Mode !== 'enforce') ||
+      prPlan.graphDigest !== graphDigest || prHistory.graphDigest !== graphDigest ||
+      prHistory.v2Mode !== prPlan.v2Mode || prHistory.strategy !== prPlan.strategy) {
+    return reject('Pre-merge plan identity, policy, or dependency graph mismatch');
   }
   if (prPlan.treeSha !== candidateTree || prHistory.treeSha !== candidateTree) {
     return reject('Git tree mismatch between pre-merge tested tree and merged main commit (concurrent main change or conflict resolution)');
@@ -167,9 +195,6 @@ function evaluateReuseCandidate({
   }
   if (prPlan.digest !== digest || prHistory.digest !== digest) {
     return reject('Test registry digest changed between pre-merge and main');
-  }
-  if (prPlan.prHeadSha && prPlan.prHeadSha !== pr.head.sha) {
-    return reject('Plan PR head SHA mismatch');
   }
   if (prHistory.sha !== prPlan.sha || String(prHistory.runId) !== String(run.id) || prHistory.attempt !== run.run_attempt) {
     return reject('Pre-merge history artifact does not match trusted workflow run');
@@ -189,15 +214,37 @@ function evaluateReuseCandidate({
   if (!Array.isArray(prHistory.lanes) || !prHistory.lanes.length) {
     return reject('Pre-merge history artifact has no lane evidence');
   }
+  if (!Array.isArray(prPlan.lanes) || prPlan.lanes.length !== prHistory.lanes.length) {
+    return reject('Pre-merge plan and history lane counts differ');
+  }
+  const plannedLanes = new Map();
+  const plannedIds = new Set();
+  for (const lane of prPlan.lanes) {
+    if (!lane || typeof lane.id !== 'string' || plannedLanes.has(lane.id) ||
+        !Array.isArray(lane.tests) || !lane.tests.length) {
+      return reject('Invalid or duplicate planned lane');
+    }
+    plannedLanes.set(lane.id, lane);
+    for (const id of lane.tests) {
+      if (!byId.has(id) || plannedIds.has(id)) return reject('Unknown or duplicate planned task: ' + id);
+      plannedIds.add(id);
+    }
+  }
+  const seenLanes = new Set();
   const passedTasks = new Map();
   for (const lane of prHistory.lanes) {
-    if (!lane || lane.sha !== prPlan.sha || String(lane.runId) !== String(run.id) ||
+    const planned = lane && plannedLanes.get(lane.id);
+    if (!planned || seenLanes.has(lane.id) || lane.version !== 2 ||
+        lane.sha !== prPlan.sha || String(lane.runId) !== String(run.id) ||
         lane.attempt !== run.run_attempt || lane.digest !== digest ||
+        lane.treeSha !== candidateTree || lane.toolchainFingerprint !== toolchainFingerprint ||
+        lane.setupClass !== planned.setupClass ||
         lane.planHash !== prPlanHash || lane.runner !== runner ||
         !validDuration(lane.setupMs) || !validDuration(lane.testMs) ||
         !Array.isArray(lane.results)) {
       return reject('Corrupted or unverified lane record in pre-merge history: ' + (lane?.id || 'unknown'));
     }
+    seenLanes.add(lane.id);
     for (const res of lane.results) {
       if (!res || res.outcome !== 'passed' || !validDuration(res.ms) || !byId.has(res.id)) {
         return reject('Invalid or non-passing task result in pre-merge history: ' + (res?.id || 'unknown'));
@@ -210,10 +257,16 @@ function evaluateReuseCandidate({
   }
 
   // Ensure every planned lane in prPlan is accounted for in prHistory
-  const plannedIds = new Set((prPlan.lanes || []).flatMap(l => l.tests || []));
   for (const pid of plannedIds) {
     if (!passedTasks.has(pid)) {
       return reject('Pre-merge history is missing planned task result: ' + pid);
+    }
+  }
+
+  for (const lane of prHistory.lanes) {
+    const expected = plannedLanes.get(lane.id).tests;
+    if (expected.length !== lane.results.length || expected.some((id, i) => lane.results[i].id !== id)) {
+      return reject('Pre-merge history task assignment differs from plan: ' + lane.id);
     }
   }
 

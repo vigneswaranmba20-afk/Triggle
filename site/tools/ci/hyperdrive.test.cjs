@@ -191,7 +191,7 @@ test('gate rejects skipped, failed, cancelled, incomplete, duplicate and stale e
   const results = expectedJobs(plan);
   const stageMeta = {manifestSha256: 'a'.repeat(64), sourceFingerprint: 'b'.repeat(64), fileCount: 1780};
   const records = plan.lanes.map(lane => ({
-    version: 2, id: lane.id, sha, digest, runId: '42', attempt: 1,
+    version: 2, id: lane.id, sha, digest, treeSha: plan.treeSha, toolchainFingerprint: plan.toolchainFingerprint, runId: '42', attempt: 1,
     planHash: 'hash', runner, setupClass: lane.setupClass, setupMs: 1, testMs: 2,
     ...(lane.id === 'g12-stage' ? {stageArtifact: stageMeta} : {}),
     ...(plan.g12SharedStage && (lane.id === 'g12-preview' || lane.id.startsWith('g12-preview-'))
@@ -538,7 +538,7 @@ test('TURBO / V2 full Grade 12 lanes require verified shared staging and exact s
 
   const stageMeta = {manifestSha256: 'a'.repeat(64), sourceFingerprint: 'b'.repeat(64), fileCount: 1780};
   const evidence = plan.lanes.map(lane => ({
-    version: 2, id: lane.id, sha, digest, runId: '42', attempt: 1, planHash: 'hash',
+    version: 2, id: lane.id, sha, digest, treeSha: plan.treeSha, toolchainFingerprint: plan.toolchainFingerprint, runId: '42', attempt: 1, planHash: 'hash',
     runner, setupClass: lane.setupClass, setupMs: 1, testMs: 2,
     ...(lane.id === 'g12-stage' ? {stageArtifact: stageMeta} : {}),
     ...(lane.id === 'g12-preview' || lane.id.startsWith('g12-preview-')

@@ -356,6 +356,7 @@ jobs:
     permissions:
       contents: read
       actions: read
+      pull-requests: read
     steps:
       - name: Require successful planning before reading evidence
         env:

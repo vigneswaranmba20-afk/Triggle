@@ -75,3 +75,11 @@ Each consuming Grade 12 lane downloads `g12-stage-artifact` and calls `g12-stage
 3. Calls `verify_stage()` to rebuild the manifest from the extracted files and assert byte-for-byte equality (`actual == expected`), verifying every extracted file's SHA-256 and ensuring zero extra or missing files exist.
 4. Records `{id: 'g12-stage-verify', mode: 'verified-artifact', outcome: 'passed', manifestSha256, sourceFingerprint, ms}` in the lane's evidence JSON, which `Triggle quality gate` cross-checks across all consuming G12 lanes against the `g12-stage` producer's `stageArtifact`.
 5. If a local developer runs a single G12 lane without the artifact, `hyperdrive.cjs` cleanly falls back to local `stage_g12()` build (`mode: 'local-build'`).
+
+## Independent review hardening — 2026-12-15
+
+- The workflow environment, not a plan artifact, determines shadow/enforce policy.
+- The final gate re-derives the candidate tree and toolchain fingerprint. Every scoped strategy must independently establish the same authenticated published baseline and exact Git diff.
+- On a reuse candidate, the final gate independently downloads the trusted PR artifacts again, recomputes the complete required coverage and compares both the reuse ledger and fresh task assignment. Failure to establish provenance or an exact match blocks publication.
+- Evidence binds the exact main-push event, non-fork same-repository PR base/head, workflow path, completion before merge, graph digest, raw/parsed plan identity, run/attempt, tree, toolchain fingerprint and per-lane task order. Legacy targeted runs with route-specific parameters are not interchangeable with full generic evidence.
+- Rollout remains shadow by default; benchmark projections are not independent acceptance evidence. Revalidate actual runtime/toolchain stability and the selected scope in shadow mode before explicit enforce activation.

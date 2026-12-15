@@ -15,7 +15,7 @@ const {tasks, digest, root} = require('./registry.cjs');
 const {inventory, inventoryById} = require('./inventory.cjs');
 const {classifyV2, indexCacheQueryOnly, serviceWorkerCacheRevisionOnly} = require('./dependency-graph.cjs');
 const {computeToolchainFingerprint, evaluateReuseCandidate, ALWAYS_FRESH_ON_MAIN} = require('./evidence-reuse.cjs');
-const {createPlan, expectedJobs, selectBase, verifyEvidence, verifyPlan, verifyTargetedDiff} = require('./hyperdrive.cjs');
+const {createPlan, expectedJobs, selectBase, verifyEvidence, verifyPlan, verifyTargetedDiff, verifyGateProvenance} = require('./hyperdrive.cjs');
 const {schedule, scheduleG12Lanes, runner} = require('./schedule.cjs');
 
 const BASE_SHA = '2'.repeat(40);
@@ -31,6 +31,7 @@ const edit = (file, overrides = {}) => ({
 
 const prCtx = {sha: CAND_SHA, runId: '100', attempt: 1, event: 'pull_request', repository: 'vigneswaranmba20-afk/Triggle'};
 const pushCtx = {sha: CAND_SHA, runId: '101', attempt: 1, event: 'push', repository: 'vigneswaranmba20-afk/Triggle'};
+const pushPayload = {ref: 'refs/heads/main', forced: false, before: BASE_SHA, after: CAND_SHA};
 const trustedBase = {baseline: {sha: BASE_SHA, runId: '99', attempt: 1}, history: []};
 
 function makePrReuseFixture({
@@ -95,7 +96,7 @@ function makePrReuseFixture({
       number: 700,
       merged_at: completedAt,
       merge_commit_sha: mergeCommitSha,
-      base: {ref: 'main'},
+      base: {ref: 'main', repo: {full_name: repo}},
       head: {sha: PR_HEAD_SHA, repo: {full_name: prHeadRepo}},
     },
     run: {
@@ -115,6 +116,9 @@ function makePrReuseFixture({
     prPlan,
     prHistory: {
       version: 2,
+      graphDigest: prPlan.graphDigest,
+      v2Mode: prPlan.v2Mode,
+      strategy: prPlan.strategy,
       sha: prPlan.sha,
       treeSha,
       toolchainFingerprint,
@@ -200,6 +204,8 @@ test('Shadow Mode & Force-Full Override: shadow mode never bypasses authoritativ
   assert.equal(expectedJobs(enforcePlan)['g12-preview'], 'skipped');
   assert.equal(expectedJobs(enforcePlan)['g12-stage'], 'skipped');
   assert.deepEqual(verifyPlan(enforcePlan, prCtx, {v2Mode: 'enforce'}), enforcePlan);
+  assert.throws(() => verifyPlan(enforcePlan, prCtx, {v2Mode: 'shadow'}), /trusted workflow policy/);
+  assert.throws(() => verifyPlan(shadowPlan, prCtx, {v2Mode: 'enforce'}), /trusted workflow policy/);
 
   // Instant kill-switch HYPERDRIVE_FORCE_FULL=true must override enforce mode back to full shadow/Fortress.
   const forcedPlan = createPlan(prCtx, trustedBase, 'web', {
@@ -450,7 +456,7 @@ test('FI-11: Missing dependency mappings, deletions, renames, mode changes, and 
 
 test('FI-12: Corrupted test artifacts (corrupted lane hash, tampered G12 archive/manifest) fail closed', () => {
   const badReuse = evaluateReuseCandidate({
-    ctx: pushCtx, candidateTree: TREE_SHA, toolchainFingerprint: FP,
+    ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: FP,
     requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g9_real_numbers.cjs'],
     candidateRecord: makePrReuseFixture({corruptLaneHash: true}),
     v2Mode: 'enforce',
@@ -485,7 +491,7 @@ test('FI-12: Corrupted test artifacts (corrupted lane hash, tampered G12 archive
 test('FI-13: Stale evidence (>24h old or mismatched attempt/SHA) is rejected', () => {
   const old = new Date(Date.now() - 25 * 60 * 60 * 1000).toISOString();
   const stale = evaluateReuseCandidate({
-    ctx: pushCtx, candidateTree: TREE_SHA, toolchainFingerprint: FP,
+    ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: FP,
     requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g9_real_numbers.cjs'],
     candidateRecord: makePrReuseFixture({completedAt: old}),
     v2Mode: 'enforce',
@@ -506,7 +512,7 @@ test('FI-14: Changed test definitions always execute the changed test, escalate 
   assert.equal(secTestEdit.tier, 'Fortress');
 
   const fpChanged = evaluateReuseCandidate({
-    ctx: pushCtx, candidateTree: TREE_SHA, toolchainFingerprint: 'd'.repeat(64),
+    ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: 'd'.repeat(64),
     requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g9_real_numbers.cjs'],
     candidateRecord: makePrReuseFixture({toolchainFingerprint: FP}),
     v2Mode: 'enforce',
@@ -517,7 +523,7 @@ test('FI-14: Changed test definitions always execute the changed test, escalate 
 
 test('FI-15: Missing required test results in PR history or gate evidence fail closed', () => {
   const missingTask = evaluateReuseCandidate({
-    ctx: pushCtx, candidateTree: TREE_SHA, toolchainFingerprint: FP,
+    ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: FP,
     requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g9_real_numbers.cjs'],
     candidateRecord: makePrReuseFixture({dropTaskId: 'node site/tools/test_g9_real_numbers.cjs'}),
     v2Mode: 'enforce',
@@ -526,7 +532,7 @@ test('FI-15: Missing required test results in PR history or gate evidence fail c
   assert.match(missingTask.reason, /missing planned task result/i);
 
   const failedGate = evaluateReuseCandidate({
-    ctx: pushCtx, candidateTree: TREE_SHA, toolchainFingerprint: FP,
+    ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: FP,
     requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g9_real_numbers.cjs'],
     candidateRecord: makePrReuseFixture({failedJob: true}),
     v2Mode: 'enforce',
@@ -542,7 +548,7 @@ test('FI-16: Untrusted workflow evidence (fork PR, wrong workflow path, transiti
     ['transitive reuse', {prStrategy: 'verified-reuse'}],
   ]) {
     const res = evaluateReuseCandidate({
-      ctx: pushCtx, candidateTree: TREE_SHA, toolchainFingerprint: FP,
+      ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: FP,
       requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g9_real_numbers.cjs'],
       candidateRecord: makePrReuseFixture(opts),
       v2Mode: 'enforce',
@@ -554,7 +560,7 @@ test('FI-16: Untrusted workflow evidence (fork PR, wrong workflow path, transiti
 test('FI-17: Concurrent main-branch changes invalidate pre-merge evidence reuse via Git tree mismatch', () => {
   const otherTree = '9'.repeat(40);
   const res = evaluateReuseCandidate({
-    ctx: pushCtx, candidateTree: otherTree, toolchainFingerprint: FP,
+    ctx: pushCtx, payload: pushPayload, candidateTree: otherTree, toolchainFingerprint: FP,
     requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g9_real_numbers.cjs'],
     candidateRecord: makePrReuseFixture({treeSha: TREE_SHA}),
     v2Mode: 'enforce',
@@ -570,7 +576,7 @@ test('FI-18: Squash-merge with identical tree reuses verified evidence while kee
     resolveTree: () => TREE_SHA,
     toolchainFingerprint: FP,
     reuseCandidate: validCandidate,
-    payload: {ref: 'refs/heads/main', forced: false},
+    payload: pushPayload,
     v2Mode: 'enforce',
   });
   assert.equal(reusePlan.strategy, 'verified-reuse');
@@ -584,6 +590,25 @@ test('FI-18: Squash-merge with identical tree reuses verified evidence while kee
     assert(freshIds.has(mandatory), 'Verified reuse must still run fresh mandatory check: ' + mandatory);
   }
   assert.deepEqual(verifyPlan(reusePlan, pushCtx, {v2Mode: 'enforce'}), reusePlan);
+  const gateOptions = {
+    payload: pushPayload, v2Mode: 'enforce',
+    getProvenance: () => trustedBase,
+    getReuseCandidate: () => validCandidate,
+    plannerOptions: {
+      diffChanges: () => [edit('site/assets/real-numbers-journey.js')],
+      resolveTree: () => TREE_SHA, toolchainFingerprint: FP,
+    },
+  };
+  verifyGateProvenance(reusePlan, pushCtx, gateOptions);
+  assert.throws(() => verifyGateProvenance(reusePlan, pushCtx, {...gateOptions, v2Mode: 'shadow'}), /policy mismatch/);
+  assert.throws(() => verifyGateProvenance(reusePlan, pushCtx, {...gateOptions, getReuseCandidate: () => null}), /independently rejected/);
+  assert.throws(() => verifyGateProvenance(reusePlan, pushCtx, {...gateOptions, getProvenance: () => ({baseline: null})}), /verified publication baseline/);
+  const forged = structuredClone(reusePlan);
+  forged.reuseAnalysis.reusedTaskIds.pop();
+  assert.throws(() => verifyGateProvenance(forged, pushCtx, gateOptions), /reuseAnalysis differs/);
+  const moved = structuredClone(validCandidate);
+  moved.prHistory.lanes[0].results.reverse();
+  assert.throws(() => verifyGateProvenance(reusePlan, pushCtx, {...gateOptions, getReuseCandidate: () => moved}), /independently rejected/);
 
   // Squash-merge tree mismatch must fall back to full execution of required V2 tests
   const mismatchPlan = createPlan(pushCtx, trustedBase, 'web', {
@@ -591,7 +616,7 @@ test('FI-18: Squash-merge with identical tree reuses verified evidence while kee
     resolveTree: () => '8'.repeat(40),
     toolchainFingerprint: FP,
     reuseCandidate: validCandidate,
-    payload: {ref: 'refs/heads/main', forced: false},
+    payload: pushPayload,
     v2Mode: 'enforce',
   });
   assert.equal(mismatchPlan.strategy, 'v2-precision');
@@ -650,4 +675,30 @@ test('Verify targeted diff rejects tampered V2 diff at quality gate', () => {
   verifyTargetedDiff(plan, () => [edit('site/assets/real-numbers-journey.js')], undefined, () => true);
   assert.throws(() => verifyTargetedDiff(plan, () => [edit('site/assets/real-numbers-journey.js'), edit('teacher-review/firestore.rules')], undefined, () => true));
   assert.throws(() => verifyTargetedDiff(plan, () => [edit('site/assets/real-numbers-journey.js')], undefined, () => false));
+});
+
+test('Independent evidence review rejects missing event binding, plan identity and lane provenance', () => {
+  const args = {
+    ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: FP,
+    requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g9_real_numbers.cjs'],
+    v2Mode: 'enforce',
+  };
+  const valid = makePrReuseFixture();
+  assert.equal(evaluateReuseCandidate({...args, candidateRecord: valid}).eligible, true);
+  assert.equal(evaluateReuseCandidate({...args, payload: {}, candidateRecord: valid}).eligible, false);
+  for (const mutate of [
+    x => {delete x.run.path;},
+    x => {x.pr.base.repo.full_name = 'different/repository';},
+    x => {x.prHistory.graphDigest = 'f'.repeat(64);},
+    x => {x.prHistory.lanes[0].treeSha = '8'.repeat(40);},
+    x => {x.prHistory.lanes[0].toolchainFingerprint = '9'.repeat(64);},
+    x => {x.prHistory.lanes[0].id = 'unplanned-lane';},
+    x => {x.prHistory.lanes[0].results.reverse();},
+    x => {x.prPlan.prHeadSha = '7'.repeat(40);},
+    x => {x.pr.merged_at = new Date(Date.parse(x.run.updated_at) - 1000).toISOString();},
+  ]) {
+    const bad = structuredClone(valid);
+    mutate(bad);
+    assert.equal(evaluateReuseCandidate({...args, candidateRecord: bad}).eligible, false);
+  }
 });

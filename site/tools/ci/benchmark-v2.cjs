@@ -143,12 +143,12 @@ function makeReuseCandidate(changes, readFile) {
   }));
   const nowIso = new Date().toISOString();
   return {
-    pr: {number: 682, merged_at: nowIso, merge_commit_sha: HEAD_SHA, base: {ref: 'main'}, head: {sha: HEAD_SHA, repo: {full_name: 'vigneswaranmba20-afk/Triggle'}}},
+    pr: {number: 682, merged_at: nowIso, merge_commit_sha: HEAD_SHA, base: {ref: 'main', repo: {full_name: 'vigneswaranmba20-afk/Triggle'}}, head: {sha: HEAD_SHA, repo: {full_name: 'vigneswaranmba20-afk/Triggle'}}},
     run: {id: 49444551890, run_attempt: 1, event: 'pull_request', status: 'completed', conclusion: 'success', head_sha: HEAD_SHA, path: '.github/workflows/smart-ci.yml', updated_at: nowIso, repository: {full_name: 'vigneswaranmba20-afk/Triggle'}, head_repository: {full_name: 'vigneswaranmba20-afk/Triggle'}},
     jobs: [{name: 'Select required test tier', conclusion: 'success'}, {name: 'Triggle quality gate', conclusion: 'success'}],
     prPlanRaw,
     prPlan,
-    prHistory: {version: 2, sha: prPlan.sha, treeSha: TREE_SHA, toolchainFingerprint: FP, digest, runId: '49444551890', attempt: 1, lanes},
+    prHistory: {version: 2, graphDigest: prPlan.graphDigest, v2Mode: prPlan.v2Mode, strategy: prPlan.strategy, sha: prPlan.sha, treeSha: TREE_SHA, toolchainFingerprint: FP, digest, runId: '49444551890', attempt: 1, lanes},
   };
 }
 
@@ -198,7 +198,7 @@ function runBenchmarks() {
       resolveTree: () => TREE_SHA,
       toolchainFingerprint: FP,
       reuseCandidate: reuseCand,
-      payload: {ref: 'refs/heads/main', forced: false},
+      payload: {ref: 'refs/heads/main', forced: false, before: BASE_SHA, after: HEAD_SHA},
       v2Mode: 'enforce',
     });
 
