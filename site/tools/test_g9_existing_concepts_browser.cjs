@@ -39,6 +39,7 @@ async function checkChapter(page, base, chapter, lang, width) {
     assert.equal(new URL(page.url()).searchParams.get('concept'), String(number), label);
     await setLanguage(page, lang);
 
+    if (chapter === 1) await panel.locator('[data-aurora-stage="1"]').click();
     const controls = panel.locator('[data-demo-controls] button, .g9a-choices button, .g9m-choices button');
     const unselected = controls.and(panel.locator('button[aria-pressed="false"]'));
     if (await unselected.count()) {
@@ -59,6 +60,7 @@ async function checkChapter(page, base, chapter, lang, width) {
       await options.first().click();
       assert.notEqual(await panel.locator('.g9a-feedback').first().innerText(), feedback, label);
     } else {
+      if (chapter === 1) await panel.locator('[data-aurora-stage="3"]').click();
       const answers = panel.locator('.sp2-answers').first().locator('button');
       const feedback = panel.locator('[data-feedback]');
       await answers.nth((stage.correct + 1) % 3).click();
@@ -90,12 +92,12 @@ async function checkChapter(page, base, chapter, lang, width) {
       assert.equal(new URL(page.url()).searchParams.get('concept'), String(number), label);
     }
 
-    const previous = page.locator('[data-footer-prev]');
+    const previous = page.locator(chapter === 1 ? '.study-top-previous' : '[data-footer-prev]');
     assert.equal(await previous.isDisabled(), number === 0, label);
     if (number > 0) {
       await previous.click();
       assert.equal(new URL(page.url()).searchParams.get('concept'), String(number - 1), label);
-      await page.locator('[data-footer-next]').click();
+      await page.locator(chapter === 1 ? '[data-top-next]' : '[data-footer-next]').click();
       assert.equal(new URL(page.url()).searchParams.get('concept'), String(number), label);
     }
     await page.locator('[data-back-index]').click();

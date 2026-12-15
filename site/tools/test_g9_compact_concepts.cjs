@@ -34,7 +34,7 @@ assert.match(html, /assets\/living-concepts\.js/, 'Living engine loads');
 assert(html.indexOf('assets/living-concepts.js') < html.indexOf('assets/set-language-journey.js'), 'Engine must load before lessons');
 assert.match(journey, /TriggleLivingConcepts\?\.decorate/, 'All seven existing interactive demos are enhanced');
 assert.match(journey, /sp2-explanation/, 'Original source text remains available on demand');
-assert.match(journey, /\[2,3,4,5,8\]/, 'Membership demonstration includes an even number above six');
+assert.match(journey, /\[2,3,4,5,6,8\]/, 'Membership demonstration includes all four members and two nonmembers');
 assert.match(livingJs, /data-lc-member/, 'Living membership diagram is rendered');
 assert.match(livingJs, /data-lc-venn/, 'De Morgan set-membership visualization exists');
 assert.match(livingJs, /data-lc-only-a/, 'Dynamic overlap counts exist');

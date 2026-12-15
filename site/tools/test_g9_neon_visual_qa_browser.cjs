@@ -34,6 +34,21 @@ const OUT=path.resolve('screenshots/g9-neon-qa');
               await hub.locator('.sp2-journey[data-view="lesson"]').waitFor({state:'visible',timeout:15000});
               await page.evaluate(()=>document.fonts.ready);
               assert.equal(new URL(page.url()).searchParams.get('concept'),String(i),label+' deep link stable');
+              if(chapter==='g9-ch1'){
+                const stages=hub.locator('[data-aurora-stage]');
+                const sections=['.aurora-discover','[data-demo]','.sp2-explanation','.sp2-panel > .sp2-recall'];
+                assert.equal(await stages.count(),4,label+' four accessible learning stages');
+                assert(await hub.locator('.aurora-discover').isVisible(),label+' Discover is the initial stage');
+                for(const phase of [0,2,3,1]){
+                  await stages.nth(phase).click();
+                  assert.equal(await stages.nth(phase).getAttribute('aria-current'),'step',label+' active stage '+phase);
+                  for(let n=0;n<sections.length;n++)assert.equal(await hub.locator(sections[n]).isVisible(),n===phase,label+' isolated stage '+n);
+                  assert(await hub.locator('.aurora-footer').isVisible(),label+' stage footer '+phase);
+                  assert(await hub.evaluate(el=>[...el.querySelectorAll('.aurora-nav button,.aurora-footer button')].every(b=>b.getBoundingClientRect().height>=47.5)),label+' 48px stage controls');
+                  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),label+' stage '+phase+' fits viewport');
+                  assert.equal(await page.locator('[data-math-error]').count(),0,label+' valid stage maths');
+                }
+              }
               const metrics=await hub.evaluate(el=>{
                 const lesson=el.querySelector('.sp2-journey[data-view="lesson"]');
                 const labs=[...lesson.querySelectorAll('.g9m-lab,.lc-lab,.sp2-demo,.probability-demo')]
@@ -41,7 +56,7 @@ const OUT=path.resolve('screenshots/g9-neon-qa');
                 const controls=[...lesson.querySelectorAll(
                   '.g9m-choices button,.sp2-demo-controls button,.lc-rules button,.rnlab .rnlab-choice,.rnlab .rnlab-foundation-tabs button,.probability-controls button')]
                   .filter(n=>n.getClientRects().length);
-                const footer=lesson.querySelector('.sp2-journey-footer');
+                const footer=lesson.querySelector('.aurora-footer')||lesson.querySelector('.sp2-journey-footer');
                 return {
                   pageWidth:document.documentElement.scrollWidth,
                   viewport:window.innerWidth,
@@ -52,7 +67,7 @@ const OUT=path.resolve('screenshots/g9-neon-qa');
                 };
               });
               assert(metrics.labs.length>=1,label+' visible math lab');
-              assert(metrics.labs.every(x=>x.background==='rgba(122, 140, 167, 0.055)'),label+' Mensuration lab tint: '+JSON.stringify(metrics.labs));
+              assert(metrics.labs.every(x=>x.background===(chapter==='g9-ch1'?'rgb(243, 240, 233)':'rgba(122, 140, 167, 0.055)')),label+' approved chapter lab tint: '+JSON.stringify(metrics.labs));
               assert(metrics.controls.every(x=>x.height>=45.5),label+' touch controls >=46px: '+JSON.stringify(metrics.controls.filter(x=>x.height<45.5)));
               assert(metrics.pageWidth<=metrics.viewport+1,label+' no horizontal page overflow: '+JSON.stringify(metrics));
               assert.equal(metrics.footerPosition,'static',label+' footer remains in document flow');
@@ -91,10 +106,12 @@ const OUT=path.resolve('screenshots/g9-neon-qa');
                 assert(top.rightLeft<=top.outerRight,label+' Tamil next link stays inside card');
               }
               if(chapter==='g9-ch1'||chapter==='g9-ch2'){
+                if(chapter==='g9-ch1') await hub.locator('[data-aurora-stage="2"]').click();
                 const summary=hub.locator('details.sp2-explanation > summary, details.rnlab-pitfall > summary').first();
                 assert(await summary.count()>=1,label+' explanation is an interactive disclosure');
                 const affordance=await summary.evaluate(el=>getComputedStyle(el,'::before').content);
                 assert(affordance.includes('▸'),label+' disclosure arrow must be visible: '+affordance);
+                if(chapter==='g9-ch1') await hub.locator('[data-aurora-stage="1"]').click();
               }
               const selected=(SAMPLES[chapter]||[]).includes(i);
               const capture=(width===390&&selected)||
