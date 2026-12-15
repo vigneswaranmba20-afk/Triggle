@@ -135,17 +135,28 @@ function makeReuseCandidate(changes, readFile) {
   const lanes = prPlan.lanes.map(lane => ({
     version: 2, id: lane.id, sha: prPlan.sha, treeSha: TREE_SHA, toolchainFingerprint: FP,
     digest, runId: '49444551890', attempt: 1, planHash: prPlanHash, runner,
-    setupClass: lane.setupClass, setupMs: 1000, testMs: 2000,
+    setupClass: lane.setupClass, setupMs: 1000, testMs: 1000 + lane.tests.length * 100,
     ...(lane.id === 'g12-stage' ? {stageArtifact: stageMeta} : {}),
     ...(prPlan.g12SharedStage && lane.id.startsWith('g12-preview')
       ? {preparation: {id: 'g12-stage-verify', mode: 'verified-artifact', outcome: 'passed', ...stageMeta, ms: 100}} : {}),
     results: lane.tests.map(id => ({id, outcome: 'passed', ms: 100})),
   }));
+  const laneNames = prPlan.lanes.map(lane => {
+    if (lane.id === 'core') return 'Required tests for selected risk';
+    if (lane.id === 'security') return 'Firestore security on major changes';
+    if (lane.id === 'g12-stage') return 'Build verified Grade 12 stage artifact';
+    if (lane.id.startsWith('g12-preview')) return 'Grade 12 published preview integrity - ' + lane.id;
+    return 'Full Chromium/WebKit regression - ' + lane.id;
+  });
+  const jobs = ['Select required test tier', ...laneNames, 'Triggle quality gate'].map((name, index) => ({
+    id: 4944455189000 + index, run_id: 49444551890, run_attempt: 1, head_sha: HEAD_SHA,
+    name, status: 'completed', conclusion: 'success',
+  }));
   const nowIso = new Date().toISOString();
   return {
     pr: {number: 682, merged_at: nowIso, merge_commit_sha: HEAD_SHA, base: {ref: 'main', repo: {full_name: 'vigneswaranmba20-afk/Triggle'}}, head: {sha: HEAD_SHA, repo: {full_name: 'vigneswaranmba20-afk/Triggle'}}},
     run: {id: 49444551890, run_attempt: 1, event: 'pull_request', status: 'completed', conclusion: 'success', head_sha: HEAD_SHA, path: '.github/workflows/smart-ci.yml', updated_at: nowIso, repository: {full_name: 'vigneswaranmba20-afk/Triggle'}, head_repository: {full_name: 'vigneswaranmba20-afk/Triggle'}},
-    jobs: [{name: 'Select required test tier', conclusion: 'success'}, {name: 'Triggle quality gate', conclusion: 'success'}],
+    jobs,
     prPlanRaw,
     prPlan,
     prHistory: {version: 2, graphDigest: prPlan.graphDigest, v2Mode: prPlan.v2Mode, strategy: prPlan.strategy, sha: prPlan.sha, treeSha: TREE_SHA, toolchainFingerprint: FP, digest, runId: '49444551890', attempt: 1, lanes},

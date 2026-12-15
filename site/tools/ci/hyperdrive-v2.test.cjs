@@ -78,7 +78,7 @@ function makePrReuseFixture({
     runner,
     setupClass: lane.setupClass,
     setupMs: 1000,
-    testMs: 2000,
+    testMs: 1000 + lane.tests.length * 100,
     ...(lane.id === 'g12-stage' ? {stageArtifact: stageMeta} : {}),
     ...(prPlan.g12SharedStage && lane.id.startsWith('g12-preview')
       ? {preparation: {id: 'g12-stage-verify', mode: 'verified-artifact', outcome: 'passed', ...stageMeta, ms: 100}}
@@ -86,10 +86,17 @@ function makePrReuseFixture({
     results: lane.tests.filter(id => id !== dropTaskId).map(id => ({id, outcome: 'passed', ms: 100})),
   }));
 
-  const jobs = [
-    {name: 'Select required test tier', conclusion: 'success'},
-    {name: 'Triggle quality gate', conclusion: failedJob ? 'failure' : 'success'},
-  ];
+  const laneNames = prPlan.lanes.map(lane => {
+    if (lane.id === 'core') return 'Required tests for selected risk';
+    if (lane.id === 'security') return 'Firestore security on major changes';
+    if (lane.id === 'g12-stage') return 'Build verified Grade 12 stage artifact';
+    if (lane.id.startsWith('g12-preview')) return 'Grade 12 published preview integrity - ' + lane.id;
+    return 'Full Chromium/WebKit regression - ' + lane.id;
+  });
+  const jobs = ['Select required test tier', ...laneNames, 'Triggle quality gate'].map((name, index) => ({
+    id: 50000 + index, run_id: 500, run_attempt: 1, head_sha: headSha,
+    name, status: 'completed', conclusion: name === 'Triggle quality gate' && failedJob ? 'failure' : 'success',
+  }));
 
   return {
     pr: {

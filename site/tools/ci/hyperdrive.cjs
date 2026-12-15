@@ -21,6 +21,7 @@ const {schedule, scheduleG12Lanes, runner, maxLanes, validDuration} = require('.
 
 const render = 'bash site/tools/ci/tasks.sh trace-render';
 const traceInput = /^(\.github\/workflows\/trace-video-|site\/tools\/trace_video_|site\/video-factory\/)/;
+const ciValidationInput = /^(?:site\/tools\/ci\/|\.github\/workflows\/smart-ci\.yml$)/;
 const targeted = 'grade-12-difficulty';
 const socrates = 'grade-12-socrates';
 const textbook = 'grade-12-textbook';
@@ -82,7 +83,7 @@ function selectBase(ctx, discoverHistory, payload) {
 
 function needsRender(changes, fallback, event) {
   return Boolean(fallback) || event === 'workflow_dispatch' || event === 'local' ||
-    changes.some(change => change.paths.some(file => traceInput.test(file)));
+    changes.some(change => change.paths.some(file => traceInput.test(file) || ciValidationInput.test(file)));
 }
 
 function canTarget(ctx, mode, base, fallback, changes, forceFull) {
@@ -895,6 +896,9 @@ function main([action, file, argument, output]) {
         '\nv2_mode=' + plan.v2Mode +
         '\nv2_tier=' + plan.v2.tier +
         '\nstrategy=' + plan.strategy + '\n');
+      fs.appendFileSync(process.env.GITHUB_OUTPUT,
+        'full_validation=' + (plan.strategy === 'shadow' && plan.render &&
+          execution === tasks.filter(task => task.id !== 'socrates-preflight').length) + '\n');
     }
     const safe = value => String(value).replace(/[^\w .,/=-]/g, '?');
     summary([

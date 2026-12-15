@@ -58,6 +58,41 @@ function readHistory(run) {
   return raw ? JSON.parse(raw) : null;
 }
 
+function selectLatestPrRun(runs, headSha, repo = repository) {
+  if (!Array.isArray(runs) || !runs.length || !validSha(headSha) ||
+      !/^[\w.-]+\/[\w.-]+$/.test(repo || '')) return null;
+  const seen = new Set();
+  for (const run of runs) {
+    // This response is already scoped by workflow, event and head SHA. An
+    // incomplete or inconsistent item is not permission to search past it for
+    // an older green result.
+    if (!run || !Number.isSafeInteger(run.id) || run.id <= 0 ||
+        !Number.isSafeInteger(run.run_attempt) || run.run_attempt < 1 ||
+        run.event !== 'pull_request' || run.head_sha !== headSha ||
+        run.path !== '.github/workflows/smart-ci.yml' ||
+        run.repository?.full_name !== repo || run.head_repository?.full_name !== repo ||
+        typeof run.created_at !== 'string' || typeof run.updated_at !== 'string' ||
+        !Number.isFinite(Date.parse(run.created_at)) || !Number.isFinite(Date.parse(run.updated_at)) ||
+        Date.parse(run.updated_at) < Date.parse(run.created_at) || seen.has(run.id)) return null;
+    seen.add(run.id);
+  }
+  // A rerun retains its original created_at and id, but its updated_at advances.
+  // Rank execution activity first so a recent failed retry of an older run
+  // cannot hide behind a newer-created run's earlier green result.
+  const ordered = [...runs].sort((left, right) =>
+    Date.parse(right.updated_at) - Date.parse(left.updated_at) ||
+    Date.parse(right.created_at) - Date.parse(left.created_at) || right.id - left.id);
+  const latest = ordered[0];
+  // API timestamps have finite resolution. If latest activities tie, any
+  // unsuccessful/incomplete member makes their ordering ambiguous: fail closed.
+  if (ordered.some(run => Date.parse(run.updated_at) === Date.parse(latest.updated_at) &&
+      (run.status !== 'completed' || run.conclusion !== 'success'))) return null;
+  // run_attempt is the current attempt returned by the run API. Only its job
+  // endpoint will be read below; a failed/cancelled/running retry must not fall
+  // back to an earlier attempt or another older successful run.
+  return latest.status === 'completed' && latest.conclusion === 'success' ? latest : null;
+}
+
 function discover(candidate, eligibleBase, requireCloudflare) {
   if (!/^[\w.-]+\/[\w.-]+$/.test(repository || '') || !process.env.GH_TOKEN) {
     return {baseline: null, history: [], reason: 'Authenticated Actions history unavailable'};
@@ -100,7 +135,8 @@ function discover(candidate, eligibleBase, requireCloudflare) {
 
 /**
  * Looks up a merged same-repository pull request for a main-branch commit and
- * retrieves its latest completed successful smart-ci.yml pull_request run along
+ * retrieves its newest smart-ci.yml pull_request run only when its current
+ * attempt completed successfully, along
  * with its jobs, plan.json, and history.json artifacts for cryptographic reuse verification.
  * Returns null on any missing/unavailable/untrusted response (fail closed).
  */
@@ -116,13 +152,12 @@ function discoverMergedPrRun(candidateSha) {
       item.base?.ref === main && item.head?.repo?.full_name === repository && validSha(item.head?.sha));
     if (!pr) return null;
 
-    const {workflow_runs: runs} = api(
-      'actions/workflows/smart-ci.yml/runs?event=pull_request&head_sha=' + pr.head.sha + '&per_page=10');
-    const matchingRun = (runs || []).find(item =>
-      item && Number.isSafeInteger(item.id) && Number.isSafeInteger(item.run_attempt) &&
-      item.event === 'pull_request' && item.status === 'completed' && item.conclusion === 'success' &&
-      item.head_sha === pr.head.sha &&
-      item.repository?.full_name === repository && item.head_repository?.full_name === repository);
+    const {workflow_runs: runs, total_count: runCount} = api(
+      'actions/workflows/smart-ci.yml/runs?event=pull_request&head_sha=' + pr.head.sha + '&per_page=100');
+    // An older-created run with recent activity may sit outside the first page.
+    // Never certify the newest activity from a partial response.
+    if (!Number.isSafeInteger(runCount) || !Array.isArray(runs) || runCount !== runs.length) return null;
+    const matchingRun = selectLatestPrRun(runs, pr.head.sha);
     if (!matchingRun) return null;
 
     const {jobs} = api('actions/runs/' + matchingRun.id + '/attempts/' + matchingRun.run_attempt + '/jobs?per_page=100');
@@ -154,4 +189,4 @@ function jobTimes(runId, attempt) {
   };
 }
 
-module.exports = {discover, discoverMergedPrRun, jobTimes, successfulJob, trustedRun};
+module.exports = {discover, discoverMergedPrRun, jobTimes, selectLatestPrRun, successfulJob, trustedRun};
