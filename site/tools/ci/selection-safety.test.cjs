@@ -3,6 +3,7 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const vm = require('node:vm');
 const {spawnSync} = require('node:child_process');
 const {test} = require('node:test');
 const {tasks, byId, root} = require('./registry.cjs');
@@ -155,4 +156,42 @@ test('CI engine, primary and TRACE workflow changes exercise TRACE in both shado
   });
   assert.equal(ordinary.render, false);
   assert(!ordinary.lanes.flatMap(lane => lane.tests).includes(render));
+});
+
+test('Actual Grade 12 job condition releases canceled runs and preserves planning and stage prerequisites', () => {
+  const workflow = fs.readFileSync(path.join(root, '.github/workflows/smart-ci.yml'), 'utf8');
+  const job = /^  g12-preview:\n([\s\S]*?)(?=^  [\w-]+:|$(?![\s\S]))/m.exec(workflow);
+  assert(job, 'Grade 12 job must remain present');
+  const folded = /^    if: >-\n((?: {6,}[^\n]*\n)+)/m.exec(job[1]);
+  assert(folded, 'Grade 12 cancellation policy must remain explicitly inspectable');
+  const expression = folded[1].trim().replace(/^\$\{\{\s*/, '').replace(/\s*\}\}$/, '')
+    .replace(/needs\.g12-stage\b/g, "needs['g12-stage']");
+  // Evaluate the actual workflow expression for its supported Boolean/string
+  // subset. GitHub's hyphenated property syntax is normalized above for JS.
+  const predicate = new vm.Script('Boolean(' + expression + ')');
+  const cases = [
+    {label: 'normal shared-stage success', expected: true},
+    {label: 'canceled after shared stage succeeded', canceled: true, expected: false},
+    {label: 'canceled with optional stage skipped', canceled: true, shared: 'false', stage: 'skipped', expected: false},
+    {label: 'failed planning', plan: 'failure', expected: false},
+    {label: 'canceled planning', plan: 'cancelled', expected: false},
+    {label: 'Grade 12 not selected', run: 'false', expected: false},
+    {label: 'required stage failed', stage: 'failure', expected: false},
+    {label: 'required stage canceled', stage: 'cancelled', expected: false},
+    {label: 'required stage unexpectedly skipped', stage: 'skipped', expected: false},
+    {label: 'optional stage skipped', shared: 'false', stage: 'skipped', expected: true},
+  ];
+  for (const row of cases) {
+    const result = predicate.runInNewContext({
+      cancelled: () => Boolean(row.canceled),
+      always: () => true,
+      needs: {
+        plan: {result: row.plan || 'success', outputs: {
+          run_g12: row.run || 'true', g12_shared_stage: row.shared || 'true',
+        }},
+        'g12-stage': {result: row.stage || 'success'},
+      },
+    }, {timeout: 1000});
+    assert.equal(result, row.expected, row.label);
+  }
 });
