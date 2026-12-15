@@ -57,7 +57,12 @@ const {server,launchOptions}=require('./dashboard_test_support.cjs');
     // Run the original scroll/focus assertions on the longer Apply stage,
     // with actual practice and exercise links loaded.
     await stages.nth(3).click();
-    await page.locator('.revision-entry').waitFor({state:'visible'});
+    // The chapter-level revision entry is separate from this concept's
+    // revision link. Wait for the actual Apply-stage content, not both.
+    const revision=page.locator('.g9-set-journey[data-view="lesson"] .sp2-panel > .revision-entry[data-aurora-section="3"]');
+    await revision.waitFor({state:'visible'});
+    assert.equal(await revision.count(),1,'Exactly one lesson-specific revision link in Apply');
+    assert.match(await revision.getAttribute('href'),/#forms$/,'Revision link targets this concept');
     assert(await page.locator('.sp2-panel > .sp2-recall').isVisible());
     const nextLabel=await next.innerText();
     assert(nextLabel.includes(lang==='ta'?'அடுத்த கருத்து':'Next idea'),
