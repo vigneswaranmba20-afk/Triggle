@@ -286,3 +286,129 @@ body:has(#chapterOverview[data-study="concepts"]:not([hidden]) [data-view="lesso
     }
   }
 }
+
+
+/* AURORA · Grade 9 Set Language ONLY. Use the existing VER labs Zen palette,
+   native Tamil font, reader width and focus/feedback semantics. No global
+   theme changes; the same selectors cannot affect other grades or chapters. */
+@layer textbook {
+  #chapterOverview[data-study="concepts"] .g9-set-journey[data-view="lesson"] {
+    --aurora-forest:var(--zen-forest,var(--study-forest,#374e3c));
+    --aurora-ink:var(--zen-ink,var(--text-primary,#181b20));
+    --aurora-muted:var(--zen-muted,var(--text-secondary,#525b62));
+    --aurora-line:var(--zen-border,var(--bond-border,#d7d4cc));
+    --aurora-paper:var(--zen-paper,var(--surface-page,#f7f6f2));
+    --aurora-warm:var(--zen-warm,var(--bond-tint,#f3f0e9));
+    --aurora-white:var(--zen-white,var(--surface-content,#fff));
+    --aurora-gold:var(--brand-gold,#b79253);
+    color:var(--aurora-ink);
+    .sp2-panel {border:0!important;background:transparent!important;box-shadow:none!important;padding:0!important;min-width:0}
+    .aurora-away {display:none!important}
+    .aurora-nav {
+      display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+      gap:6px;margin:.55rem 0 1.15rem;min-width:0;scroll-margin-block:5rem;
+    }
+    .aurora-nav button {
+      appearance:none;min-width:0;min-height:48px;display:flex;flex-direction:column;
+      align-items:stretch;justify-content:flex-start;gap:8px;padding:.25rem 0 .3rem;
+      border:0!important;border-radius:5px!important;background:transparent!important;
+      box-shadow:none!important;color:var(--aurora-muted)!important;font-family:inherit!important;
+      font-size:clamp(.67rem,2.8vw,.83rem)!important;font-weight:550!important;
+      line-height:1.45!important;text-align:center;white-space:normal!important;overflow-wrap:anywhere;
+    }
+    .aurora-nav button span {height:4px;border-radius:99px;background:var(--aurora-line);width:100%}
+    .aurora-nav button.aurora-past span {background:color-mix(in srgb,var(--aurora-forest) 40%,var(--aurora-white))}
+    .aurora-nav button[aria-current="step"] {color:var(--aurora-forest)!important;font-weight:750!important}
+    .aurora-nav button[aria-current="step"] span {background:var(--aurora-forest)}
+    .aurora-nav button:focus-visible,.aurora-footer button:focus-visible,.aurora-discover button:focus-visible {
+      outline:3px solid var(--text-navigation,#6e2933);outline-offset:3px
+    }
+    .aurora-discover {min-width:0}
+    .aurora-discover h5 {margin:0 0 .45rem;font-size:clamp(1.12rem,4.8vw,1.45rem);line-height:1.4;font-weight:720;letter-spacing:-.02em}
+    .aurora-discover p {font-size:.95rem;line-height:1.68;font-weight:400;color:var(--aurora-muted);margin:.4rem 0 .8rem}
+    .aurora-discover-visual {color:var(--aurora-forest);padding:.7rem;background:var(--aurora-warm);border-radius:16px;margin:.85rem 0 .5rem}
+    .aurora-discover-visual svg {display:block;width:100%;height:auto;max-height:205px;margin:auto}
+    .aurora-figure-card {fill:var(--aurora-white);stroke:var(--aurora-line);stroke-width:1}
+    .aurora-set-a {fill:color-mix(in srgb,var(--aurora-forest) 13%,var(--aurora-white));stroke:var(--aurora-forest);stroke-width:1.5}
+    .aurora-set-b {fill:color-mix(in srgb,var(--aurora-forest) 25%,var(--aurora-white));fill-opacity:.68;stroke:var(--aurora-forest);stroke-width:1.5}
+    .aurora-fruit {fill:var(--aurora-forest);opacity:.7}
+    .aurora-pear {fill:var(--aurora-gold)}
+    .aurora-discover-choices {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:.6rem}
+    .aurora-discover-choices button {
+      min-height:48px;min-width:0;padding:.6rem .45rem;border:1px solid var(--aurora-line)!important;
+      border-radius:11px!important;background:var(--aurora-white)!important;color:var(--aurora-ink)!important;
+      font-family:inherit!important;font-size:.88rem!important;font-weight:650!important;line-height:1.5!important;overflow-wrap:anywhere
+    }
+    .aurora-discover-choices button[aria-pressed=true] {
+      color:#fff!important;background:var(--aurora-forest)!important;border-color:var(--aurora-forest)!important;
+    }
+    .aurora-discover-feedback:not([hidden]) {padding:.7rem .85rem;border-radius:10px;background:var(--aurora-warm);color:var(--aurora-ink);margin:.7rem 0 0}
+    .aurora-discover-feedback[data-correct=true]:not([hidden]) {background:var(--surface-correct,#eff8f4);color:var(--text-correct,#166353)}
+    .aurora-footer {
+      display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:9px;
+      padding:.9rem 0 0;margin:1.15rem 0 .7rem;border-top:1px solid var(--aurora-line);
+    }
+    .aurora-footer button {
+      min-height:48px;min-width:0;border:1px solid var(--aurora-line)!important;
+      background:var(--aurora-white)!important;color:var(--aurora-forest)!important;border-radius:11px!important;
+      box-shadow:none!important;padding:.55rem .7rem;font-family:inherit!important;font-size:.89rem!important;
+      font-weight:650!important;line-height:1.45!important;white-space:normal!important;overflow-wrap:anywhere
+    }
+    .aurora-footer .aurora-next {background:var(--aurora-forest)!important;color:#fff!important;border-color:var(--aurora-forest)!important}
+    .aurora-footer button:disabled {opacity:.42!important}
+    .sp2-journey-footer {display:none!important}
+    .sp2-stage-reference {color:var(--aurora-muted)!important;font-size:.73rem!important;font-weight:400!important;line-height:1.5}
+    .sp2-demo,.lc-lab {
+      background:var(--aurora-warm)!important;border:0!important;box-shadow:none!important;
+      border-radius:16px!important;padding:clamp(.65rem,3vw,1rem)!important;margin:.4rem 0 .8rem!important;min-width:0
+    }
+    .sp2-demo-controls button {border-color:var(--aurora-line)!important;box-shadow:none!important;font-weight:650!important}
+    .sp2-demo-controls button[aria-pressed=true] {background:var(--aurora-forest)!important;border-color:var(--aurora-forest)!important;color:#fff!important}
+    .sp2-demo-controls button[aria-pressed=true] :is(.katex,.triggle-math,math) {color:inherit!important}
+    .sp2-demo-controls input[type=range] {accent-color:var(--aurora-forest)!important}
+    .sp2-demo-title,.lc-instruction {font-size:.89rem!important;font-weight:650!important;color:var(--aurora-forest)!important}
+    .lc-boundary {stroke:var(--aurora-forest)!important;fill:var(--aurora-white)!important;stroke-width:1.8}
+    .lc-node {fill:var(--aurora-white)!important;stroke:color-mix(in srgb,var(--aurora-forest) 45%,var(--aurora-line))!important}
+    .lc-selected .lc-node {fill:var(--aurora-forest)!important;stroke:var(--aurora-forest)!important}
+    .lc-selected .lc-number {fill:#fff!important}
+    .lc-outsider {fill:var(--surface-incorrect,#fef3f2)!important;stroke:var(--text-incorrect,#b42318)!important}
+    .lc-set-label,.lc-count-label,.lc-number,.lc-d-number,.lc-count-value,.lc-count-caption {fill:var(--aurora-ink)}
+    .lc-count-a,.lc-count-b,.lc-d-circle {stroke:var(--aurora-forest)!important;fill:color-mix(in srgb,var(--aurora-forest) 12%,transparent)!important}
+    .lc-universe {fill:var(--aurora-white)!important;stroke:var(--aurora-line)!important}
+    .lc-d-member {fill:var(--aurora-white)!important;stroke:var(--aurora-line)!important}
+    .lc-highlight .lc-d-member {fill:var(--surface-correct,#eff8f4)!important;stroke:var(--text-correct,#166353)!important}
+    .sp2-venn-svg circle[stroke],.sp2-venn-svg rect[stroke] {stroke:var(--aurora-forest)}
+    .sp2-venn-svg [data-venn-region][fill="#c4ecd9"] {fill:color-mix(in srgb,var(--aurora-forest) 25%,var(--aurora-white))}
+    .sp2-venn-svg [data-venn-region][fill="#fbf9ff"] {fill:var(--aurora-white)}
+    .sp2-venn-svg text {fill:var(--aurora-ink)}
+    .sp2-demo-output,.lc-equation,.sp2-formula {border-color:var(--aurora-line)!important;background:var(--aurora-white)!important}
+    .sp2-explanation,.sp2-recall,.lc-detective {background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;margin:.55rem 0 1rem!important}
+    .sp2-explanation-body {padding:0!important}
+    .sp2-explanation summary {padding:.25rem 0!important;font-size:1.07rem!important;font-weight:700!important;min-height:44px}
+    .sp2-explanation p {font-weight:400!important;line-height:1.7!important}
+    .sp2-recall h5 {font-size:1.1rem!important;line-height:1.45;font-weight:700!important;margin:0 0 .5rem!important}
+    .sp2-recall .sp2-question-label {display:none!important}
+    .sp2-answers button {text-align:left!important;border:1px solid var(--aurora-line)!important;box-shadow:none!important;border-radius:12px!important;font-weight:550!important;min-height:48px!important}
+    .sp2-answers button[aria-pressed=true]:not(.is-correct):not(.is-wrong) {background:var(--aurora-warm)}
+    .sp2-recall-actions button {border-color:var(--aurora-line)!important;background:transparent!important;font-weight:600!important;color:var(--aurora-forest)!important}
+    .aurora-more,.sp2-paper,.sp2-hard {border:0!important;border-top:1px solid var(--aurora-line)!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;padding:.5rem 0!important;margin:.75rem 0!important;min-width:0}
+    .aurora-more>summary {min-height:44px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-weight:650;color:var(--aurora-forest);font-size:.88rem;list-style:none}
+    .aurora-more>summary::-webkit-details-marker {display:none}
+    .aurora-more>summary::after {content:'+';font-size:1.25rem;font-weight:400}
+    .aurora-more[open]>summary::after {content:'−'}
+    .study-tools:empty {display:none}
+    .study-tools .study-lead p {font-size:.92rem!important;font-weight:400!important}
+    .study-apply {margin:.9rem 0!important;padding-top:.6rem;border-top:1px solid var(--aurora-line)}
+    .g10ch2-practice-link {border-color:var(--aurora-line)!important;color:var(--aurora-forest)!important;background:var(--aurora-white)!important;font-size:.86rem!important;min-height:44px!important}
+    .revision-entry {color:var(--aurora-forest)!important;font-weight:650!important}
+  }
+  @media(max-width:380px){
+    #chapterOverview[data-study="concepts"] .g9-set-journey[data-view="lesson"] {
+      .aurora-nav {gap:4px;margin:.35rem 0 .9rem}
+      .aurora-nav button {font-size:.67rem!important;line-height:1.5!important}
+      .aurora-discover-visual {padding:.4rem}
+      .aurora-footer {gap:7px}
+      .aurora-footer button {font-size:.82rem!important;padding:.45rem .5rem}
+    }
+  }
+}
