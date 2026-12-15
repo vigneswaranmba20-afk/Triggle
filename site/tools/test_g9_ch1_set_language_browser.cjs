@@ -108,6 +108,7 @@ async function run() {
       await page.locator('#chapter8QuestionConcept').click();
       assert.equal(new URL(page.url()).searchParams.get('section'), 'concepts');
       assert.equal(new URL(page.url()).searchParams.get('concept'), String(section.concept));
+      await page.locator('[data-aurora-stage="3"]').click();
       assert(await page.locator('.g10ch2-practice-link').filter({hasText:exercise}).first().isVisible());
       await page.goBack();
       assert.equal(currentId(page), items.at(-2).id);

@@ -1006,6 +1006,7 @@ async function main() {
       await page.locator('.hub-section-card[data-hub-section="concepts"]').click();
       await selectSetIdea(page.locator('.sp2-journey'), 3);
       const lesson = page.locator('.sp2-journey');
+      await lesson.locator('[data-aurora-stage="1"]').click();
       const diagram = lesson.locator('.sp2-venn-svg');
       await diagram.waitFor({state:'visible'});
       assert.equal(await diagram.getAttribute('role'),'img','Inline diagram is accessible');
@@ -1028,6 +1029,7 @@ async function main() {
           assert.equal(fill,active.includes(region)?'#c4ecd9':(region==='outside'?'#fbf9ff':'#fff'),key+' region '+region);
       }
       assert.equal(await page.locator('#chapterOverview .p2-lab').count(),0,'No duplicate standalone Venn lab');
+      await lesson.locator('[data-aurora-stage="3"]').click();
       const quiz = lesson.locator('.sp2-panel > .sp2-recall');
       await quiz.locator('[data-choice="1"]').click();
       assert.ok((await quiz.locator('[data-feedback]').innerText()).includes('Not yet'));
@@ -1036,6 +1038,7 @@ async function main() {
       await quiz.locator('[data-choice="0"]').click();
       assert.ok((await quiz.locator('[data-feedback]').innerText()).includes('You got it'));
       await page.locator('#langTa').click();
+      await lesson.locator('[data-aurora-stage="1"]').click();
       await diagram.waitFor({state:'visible'});
       await lesson.locator('[data-demo-mode="complement"]').click();
       const tamilAnswer=(await lesson.locator('[data-demo-output]').innerText()).replace(/\\s+/g,'');
@@ -1073,10 +1076,12 @@ async function main() {
       assert.ok((await journey.locator('[data-progress]').innerText()).includes('0 / 7'));
       assert.equal(await journey.locator('[data-index-view]').isVisible(),true);
       await selectSetIdea(journey,0);
+      await journey.locator('[data-aurora-stage="1"]').click();
       // Membership: choose a number not belonging to the set.
       await journey.locator('[data-demo-mode="3"]').click();
       assert.ok((await sourceText(journey.locator('[data-demo-output]'))).includes('∉ A'));
       assert((await journey.locator('[data-demo-output] math mo').allTextContents()).includes('∉'),'Non-membership renders as semantic MathML');
+      await journey.locator('[data-aurora-stage="3"]').click();
       // Correct independent check persists only in localStorage.
       await journey.locator('[data-answers] [data-choice="0"]').click();
       assert.ok((await journey.locator('[data-feedback]').innerText()).includes('Not yet'));
@@ -1085,22 +1090,28 @@ async function main() {
       await journey.locator('[data-answers] [data-choice="1"]').click();
       assert.ok((await journey.locator('[data-progress]').innerText()).includes('1 / 7'));
       await selectSetIdea(journey,1);
+      await journey.locator('[data-aurora-stage="1"]').click();
       await journey.locator('[data-demo-mode="builder"]').click();
       assert.ok((await sourceText(journey.locator('[data-demo-output]'))).includes('x < 10'));
       await selectSetIdea(journey,2);
+      await journey.locator('[data-aurora-stage="1"]').click();
       await journey.locator('[data-demo-mode="subset"]').click();
       assert.ok((await sourceText(journey.locator('[data-demo-output]'))).includes('⊂'));
       await selectSetIdea(journey,4);
+      await journey.locator('[data-aurora-stage="1"]').click();
       await journey.locator('[data-demo-mode="distributive"]').click();
       assert.ok((await sourceText(journey.locator('[data-demo-output]'))).includes('{2}'));
       await selectSetIdea(journey,5);
+      await journey.locator('[data-aurora-stage="1"]').click();
       await journey.locator('[data-demo-mode="intersection"]').click();
       assert.ok((await sourceText(journey.locator('[data-demo-output]'))).includes('{1, 2, 4, 5, 6}'));
       await selectSetIdea(journey,6);
+      await journey.locator('[data-aurora-stage="1"]').click();
       await journey.locator('input[type="range"]').evaluate(el=>{
         el.value='9';el.dispatchEvent(new Event('input',{bubbles:true}));
       });
       assert.ok((await sourceText(journey.locator('[data-demo-output]'))).includes('16'));
+      await journey.locator('[data-aurora-stage="3"]').click();
       await journey.locator('.sp2-extra summary').click();
       assert.ok((await sourceText(journey.locator('.sp2-extra'))).includes('In a class of 50'));
       await journey.locator('[data-extra-answers] [data-extra-choice="0"]').click();
@@ -1117,6 +1128,7 @@ async function main() {
       assert.match(await journey.locator('.sp2-concept-heading h4').innerText(),/[\u0B80-\u0BFF]/,'Tamil concept heading remains readable');
       await selectSetIdea(journey,5);
       assert.ok((await journey.locator('.sp2-stage-reference').innerText()).includes('தமிழ் பக்கம் 26'));
+      await journey.locator('[data-aurora-stage="3"]').click();
       await journey.locator('[data-answers] [data-choice="1"]').click();
       assert.ok((await journey.locator('[data-progress]').innerText()).includes('2 / 7'));
       await noOverflow(page,'Tamil learning path at 320px');
@@ -1137,6 +1149,7 @@ async function main() {
       await journey.waitFor({state:'visible'});
       assert.equal(await journey.locator('.p2-lab').count(),0,'No redundant full-size Venn lab is mounted offline');
       await selectSetIdea(journey,3);
+      await journey.locator('[data-aurora-stage="1"]').click();
       const venn=journey.locator('.sp2-venn-svg');
       await venn.waitFor({state:'visible'});
       assert.equal(await journey.locator('.sp2-venn-controls button').count(),5,'All five operations work offline');
@@ -1149,6 +1162,8 @@ async function main() {
       assert.ok((await journey.locator('[data-demo-output]').innerText()).replace(/\\s+/g,'').includes('{1,2,4,6}'),
         'Symmetric difference also works offline');
       await selectSetIdea(journey,6);
+      await journey.locator('[data-aurora-stage="2"]').click();
+      assert.ok(await journey.locator('.sp2-formula').isVisible());
       assert.ok((await sourceText(journey.locator('.sp2-formula'))).includes('n(A ∪ B)'));
       await ctx.setOffline(false);
     });

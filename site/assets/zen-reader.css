@@ -362,7 +362,7 @@ body:has(#chapterOverview[data-study="concepts"]:not([hidden]) [data-view="lesso
       background:var(--aurora-warm)!important;border:0!important;box-shadow:none!important;
       border-radius:16px!important;padding:clamp(.65rem,3vw,1rem)!important;margin:.4rem 0 .8rem!important;min-width:0
     }
-    .sp2-demo-controls button {border-color:var(--aurora-line)!important;box-shadow:none!important;font-weight:650!important}
+    .sp2-demo-controls button {min-height:48px!important;border-color:var(--aurora-line)!important;box-shadow:none!important;font-weight:650!important}
     .sp2-demo-controls button[aria-pressed=true] {background:var(--aurora-forest)!important;border-color:var(--aurora-forest)!important;color:#fff!important}
     .sp2-demo-controls button[aria-pressed=true] :is(.katex,.triggle-math,math) {color:inherit!important}
     .sp2-demo-controls input[type=range] {accent-color:var(--aurora-forest)!important}

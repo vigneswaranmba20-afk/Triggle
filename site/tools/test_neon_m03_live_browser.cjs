@@ -62,6 +62,7 @@ function safe(s){return s.replace(/[^a-z0-9-]+/gi,'-');}
        assert(!text.includes('∓'),'No stray inverted plus/minus sign in Unit 6 Q2');
      }
      if(c.id==='AUD01-01'){
+       await page.locator('[data-aurora-stage="1"]').click();
        assert.equal(await page.locator('.sp2-venn-controls button').count(),5,'All five Venn operations exist');
        await page.locator('[data-demo-mode="union"]').click();
        assert((await page.locator('[data-demo-output]').innerText()).replace(/\s+/g,'').includes('{1,2,3,4,5,6}'),
