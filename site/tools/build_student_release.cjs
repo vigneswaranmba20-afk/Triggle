@@ -386,7 +386,14 @@ function buildStudentRelease(out, {androidRelease} = {}) {
       execFileSync('python3', [path.resolve(source, '../development/g12/build.py'), '--production', built], {stdio:'inherit'});
       const questions = path.join(built, 'questions.json');
       assert(fs.existsSync(questions), 'Missing Grade 12 data');
-      if (grade12Search) grade12SearchBank = JSON.parse(fs.readFileSync(questions, 'utf8'));
+      if (grade12Search) {
+        // The search directory needs routes for locked chapters too. Project
+        // only exercise numbers from the temporary build, never lesson bodies.
+        const released = new Set(JSON.parse(fs.readFileSync(questions, 'utf8')).map(q => q.chapter));
+        const sourceRows = JSON.parse(fs.readFileSync(path.join(built, 'teacher', 'questions.json'), 'utf8'));
+        grade12SearchBank = sourceRows.filter(q => q.kind !== 'textbook-example')
+          .map(({chapter, exercise}) => ({chapter, exercise, locked: !released.has(chapter)}));
+      }
       if (buildG12Bundle) {
         const dest = path.join(out,'g12-preview');
         assert(!fs.existsSync(dest),'Use a fresh staging copy for Grade 12 preview');

@@ -40,10 +40,13 @@ ${mirrorMeta}
 </head><body><main>${content}</main></body></html>\n`);
   }
   for (const {number, title} of chapters) {
-    const [en, ta] = overview[number - 1];
+    const entries = bank.filter(r => r.chapter === number && r.kind !== 'textbook-example');
+    const [en, ta] = entries.some(r => r.locked)
+      ? ['Teacher password required to open this chapter.', 'இந்த அத்தியாயத்தைத் திறக்க ஆசிரியரின் கடவுச்சொல் தேவை.']
+      : overview[number - 1];
     const route = section + '/' + chapterPath(number);
     paths.push(route);
-    const exercises = [...new Set(bank.filter(r => r.chapter === number && r.kind !== 'textbook-example').map(r => r.exercise))];
+    const exercises = [...new Set(entries.map(r => r.exercise))];
     assert(exercises.length && exercises.every(ex => /^\d+\.\d+$/.test(ex)), `Invalid exercise links for chapter ${number}`);
     const chapter = 'chapter-' + number;
     fs.mkdirSync(path.join(base, chapterPath(number)));

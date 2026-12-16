@@ -4,7 +4,7 @@
   "tasks": {
     "node site/tools/test_speedguard.cjs": {
       "command": "node site/tools/test_speedguard.cjs",
-      "fingerprint": "3f9ae3d91bd63e48c7d7eb1ac5b74e610a9d03b8ea9e435b11c0996ded024921"
+      "fingerprint": "f53569d43bef105992b4e0ec564ee29dcab8d4636e8b4e84020a2ed5c5d10534"
     },
     "python3 -m py_compile site/tools/trace_video_factory.py site/tools/trace_video_release.py": {
       "command": "python3 -m py_compile site/tools/trace_video_factory.py site/tools/trace_video_release.py",
@@ -1112,11 +1112,11 @@
     },
     "node site/tools/test_launchguard_migration_browser.cjs": {
       "command": "node site/tools/test_launchguard_migration_browser.cjs",
-      "fingerprint": "a4409c28ba214c236e135616f1b94b3a0df51f867dc0f09bfa819c0926cf466e"
+      "fingerprint": "bf935c7a30a65df270fc3f246f3e19d7e0ae86d4ee15d3898b0194c17b117e9c"
     },
     "node site/tools/test_lighthouse_seo.cjs": {
       "command": "node site/tools/test_lighthouse_seo.cjs",
-      "fingerprint": "4c1bf294ff7df69035c8fbea8864682fa4806c58956733c1296e94068e148bfb"
+      "fingerprint": "bc22842db68dbe2fbbcb00cd4ffa2ebd18b0c85ef9960119a721a07e5581d174"
     },
     "node site/tools/test_g10_worked_examples_browser.cjs": {
       "command": "node site/tools/test_g10_worked_examples_browser.cjs",
@@ -1136,7 +1136,7 @@
     },
     "node site/tools/test_g9_socrates_browser.cjs": {
       "command": "node site/tools/test_g9_socrates_browser.cjs",
-      "fingerprint": "7256b644a7313f9e091c85a4feb0bc750d021b81b82ff96b6e0f7c7255055dac"
+      "fingerprint": "c825d69b003f4583dd19a29d6d5db8e91960c5a8cc0367568d82c6d739513b0d"
     },
     "node site/tools/test_zen_study_parity_browser.cjs": {
       "command": "node site/tools/test_zen_study_parity_browser.cjs",
@@ -1172,7 +1172,7 @@
     },
     "node site/tools/test_g9_socrates_browser.cjs --webkit": {
       "command": "node site/tools/test_g9_socrates_browser.cjs --webkit",
-      "fingerprint": "c4644fa5da6a7b6507cfb749672a6e385c6b207e051155a8ca610423c0422a96"
+      "fingerprint": "43335d805c79966f76d2ffe947ef774fac70cf7b432be67d61f333f0950baadf"
     },
     "node site/tools/test_g10_ch5_line_figures_browser.cjs --webkit": {
       "command": "node site/tools/test_g10_ch5_line_figures_browser.cjs --webkit",
@@ -1184,7 +1184,7 @@
     },
     "node site/tools/test_speedguard.cjs --browser": {
       "command": "node site/tools/test_speedguard.cjs --browser",
-      "fingerprint": "678e030d84b9a72b83873154da27821a224154bec324a30d11fe5e54ca192d57"
+      "fingerprint": "1d256be53c8683a3c56662bef8623ee1b778ec5c51af20de6b5f387bd30bea61"
     },
     "node site/tools/test_g12_matrix_concepts_browser.cjs": {
       "command": "node site/tools/test_g12_matrix_concepts_browser.cjs",
