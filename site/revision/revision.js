@@ -413,6 +413,7 @@
     home.href=(senior?'../../':'../')+'?lang='+lang;
     home.setAttribute('aria-label',t('Home','முகப்பு'));
     document.querySelector('.brand').href=home.href;
+    if(zenPilot)document.querySelector('.brand').setAttribute('aria-label',t('Home','முகப்பு'));
     toggle.previousElementSibling.textContent=t('EN','தமிழ்');
     toggle.textContent=t('தமிழ்','EN');
     document.querySelector('.pilot-revision-crumb')?.remove();
