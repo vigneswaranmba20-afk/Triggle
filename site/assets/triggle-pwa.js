@@ -352,6 +352,7 @@
   for (const ev of ['pointerdown', 'keydown', 'input', 'change']) {
     document.addEventListener(ev, markInteraction, {capture: true, passive: true});
   }
+  document.addEventListener('focusout', markInteraction, true);
   document.addEventListener('close', () => {
     setTimeout(tryCoordinateActivation, 50);
   }, {capture: true});
@@ -411,6 +412,7 @@
     reloadPending = false;
     if (!canReloadForUpdate()) return;
     reloading = true;
+    window.Jade?.rememberGrid?.();
     location.reload();
   }
 
@@ -470,25 +472,35 @@
     }
   }
 
-  document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'visible') {
-      worker.getRegistration('./service-worker.js').then(reg => {
-        checkForUpdates(reg);
-        activateWaiting(reg);
-      }).catch(() => {});
-    }
-  });
-  function resumeUpdates() {
+  // The installed launcher and the reader have separate service workers.
+  // Refresh an existing reader while the student is at the launcher, even
+  // when the reader's previous client was too old to update on a grid.
+  let lastReaderCheck = 0;
+  async function checkReader(force = false) {
+    if (!navigator.onLine || (!force && Date.now() - lastReaderCheck < 30000)) return;
+    lastReaderCheck = Date.now();
+    try {
+      const script = new URL('./g12-preview/sw.js', location.href).href;
+      const reg = await worker.getRegistration(script);
+      if (reg?.active?.scriptURL === script && !reg.installing && !reg.waiting) await reg.update();
+    } catch { /* Keep the installed offline reader. */ }
+  }
+
+  function resumeUpdates(force = false) {
     if (reloadPending) return reloadForUpdate();
     retries = 0;
+    checkReader(force);
     worker.getRegistration('./service-worker.js').then(reg => {
       if (!reg) return register();
-      checkForUpdates(reg, true);
+      checkForUpdates(reg, force);
       activateWaiting(reg);
     }).catch(() => {});
   }
-  window.addEventListener('online', resumeUpdates);
-  window.addEventListener('pageshow', event => { if (event.persisted) resumeUpdates(); });
+  checkReader();
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) resumeUpdates(); });
+  window.addEventListener('online', () => resumeUpdates(true));
+  window.addEventListener('pageshow', event => { if (event.persisted) resumeUpdates(true); });
+  setInterval(() => { if (!document.hidden) resumeUpdates(); }, 5 * 60 * 1000);
 
   worker.addEventListener('controllerchange', () => {
     if (hasController) {

@@ -112,6 +112,56 @@ def run(bundle):
                                 assert target.fragment==topic
                                 assert p.locator('.katex-error').count()==0
                     print('PASS Grade 12 revision alias and canonical URL, migrated cache, bilingual chapter and topic anchors online/offline.')
+                # A second installed session stays on the exact Worked Examples
+                # deep link. Change the worker while offline, then reconnect.
+                ctx.close()
+                worker.write_text(previous)
+                ctx=browser.new_context(is_mobile=True,has_touch=True,viewport={'width':390,'height':844})
+                grid=ctx.new_page()
+                grid.goto(base+'?lang=ta#examples-1')
+                grid.wait_for_function('!!navigator.serviceWorker.controller')
+                grid.evaluate("""() => {
+                    localStorage.setItem('triggle.learned.v119', JSON.stringify(['g9-ch3-ex3.2-q1-i']));
+                    sessionStorage.setItem('g12-open-g12-ch1-example-1.1', 'true');
+                }""")
+                grid.locator('.jade-filters [data-filter="medium"]').click()
+                grid.locator('.jade-pages button:not(.jade-arrow)').nth(1).click()
+                first=grid.locator('.jade-grid a:visible').first.get_attribute('href')
+                peer=ctx.new_page()
+                peer.goto(base+'#'+fallback)
+                peer.locator('#deep > summary').click()
+                expect(peer.locator('#deep')).to_have_attribute('open','')
+                editor=ctx.new_page()
+                editor.goto(base+'#ex-1.1')
+                search=editor.locator('.jade-search input')
+                search.fill('1')
+                expect(search).to_be_focused()
+                ctx.set_offline(True)
+                worker.write_text(current)
+                ctx.set_offline(False)
+                grid.wait_for_function("async()=>!!(await navigator.serviceWorker.ready).waiting")
+                expect(peer.locator('#deep')).to_have_attribute('open','')
+                peer.close()
+                # Leave time for both interaction cooldowns. Neither a peer
+                # nor a focused search field should be interrupted.
+                grid.wait_for_timeout(3500)
+                assert grid.evaluate("async()=>!!(await navigator.serviceWorker.ready).waiting")
+                expect(search).to_have_value('1')
+                search.blur()
+                for tab in [grid,editor]:
+                    tab.wait_for_function("performance.getEntriesByType('navigation')[0].type === 'reload'")
+                    expect(tab.locator('html')).to_have_attribute('lang','ta')
+                    assert tab.evaluate("async()=>!(await navigator.serviceWorker.ready).waiting")
+                expect(search).to_have_value('1')
+                expect(grid.locator('.jade-pages [aria-current=page]')).to_have_text('2')
+                expect(grid.locator('[data-filter="medium"]')).to_have_attribute('aria-pressed','true')
+                expect(grid.locator('.jade-grid a:visible').first).to_have_attribute('href',first)
+                assert grid.evaluate("JSON.parse(localStorage.getItem('triggle.learned.v119'))")==['g9-ch3-ex3.2-q1-i']
+                assert grid.evaluate("sessionStorage.getItem('g12-open-g12-ch1-example-1.1')")=='true'
+                ctx.set_offline(True)
+                grid.reload()
+                expect(grid.locator('.jade-grid a:visible')).to_have_count(12)
+                print('PASS reconnect updates idle Tamil grids, preserves filters, page, search and progress, and defers for active peer lessons and input.')
                 browser.close()
         finally:origin.shutdown();origin.server_close()
     print('PASS service-worker migration, unrelated cache preservation, installed manifest metadata, and offline Tamil routes with open explanation and Detailed Mode.')

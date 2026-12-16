@@ -11,6 +11,9 @@
     if (Date.now() - interaction < 3000) return true;
     if (revision) return !!document.querySelector('.modes button:nth-child(2)[aria-pressed=true],article [aria-expanded=true]');
     const route = document.querySelector('main')?.dataset.route || location.hash.slice(1);
+    // Only mounted selection grids are safe. Never infer a lesson's state
+    // from WindowClient.url, which can lag behind hash navigation.
+    if (/^(examples-\d+|ex-.+)$/.test(route) && document.querySelector('main .jade-grid')) return false;
     return !!route && !/^(home|chapter-\d+)$/.test(route);
   };
   function resume() {
@@ -19,23 +22,32 @@
       try {
         const key = 'fresh.reload.' + script;
         const now = Date.now();
-        if (now - Number(sessionStorage.getItem(key)) < 15000) return;
+        const delay = 15000 - (now - Number(sessionStorage.getItem(key)));
+        if (delay > 0) { schedule(Math.min(delay, 15000)); return; }
         sessionStorage.setItem(key, String(now));
       } catch {}
       reloading = true;
+      window.Jade?.rememberGrid?.();
       location.reload();
     } else {
-      registration?.waiting?.postMessage({type: 'triggle-skip-waiting'});
+      const waiting = registration?.waiting;
+      if (!waiting) return;
+      waiting.postMessage({type: 'triggle-skip-waiting'});
+      // A peer may close while blocking this update. Retry the local
+      // handshake without downloading the worker again.
+      if (!document.hidden) schedule(15000);
     }
   }
-  function schedule() {
+  function schedule(delay = 3100) {
     clearTimeout(timer);
-    timer = setTimeout(resume, 3100);
+    timer = setTimeout(resume, delay);
   }
   for (const name of ['pointerdown', 'keydown', 'input', 'change']) {
     addEventListener(name, () => { interaction = Date.now(); schedule(); }, {capture:true, passive:true});
   }
-  addEventListener('hashchange', schedule);
+  for (const name of ['hashchange', 'focusout', 'close', 'toggle']) {
+    addEventListener(name, () => schedule(), true);
+  }
   worker.addEventListener('message', event => {
     if (event.data?.type === 'triggle-update-ready' && event.source?.scriptURL === script) {
       event.ports[0]?.postMessage({busy: busy(), fresh:true});
@@ -72,5 +84,7 @@
   document.addEventListener('visibilitychange', () => { if (!document.hidden) check(); });
   addEventListener('online', () => check(true));
   addEventListener('pageshow', event => { if (event.persisted) check(true); });
+  // Installed windows can stay open for days without another navigation.
+  setInterval(() => { if (!document.hidden) check(); }, 5 * 60 * 1000);
   check();
 })();
