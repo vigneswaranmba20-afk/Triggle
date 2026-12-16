@@ -83,6 +83,12 @@
         if(index===0){reason.textContent=t('∈ means belongs to; ∉ means does not belong to.','∈ என்பது உறுப்பு; ∉ என்பது உறுப்பு அல்ல.');row.querySelector('.step-equation').hidden=true;}
         else reason.hidden=true;
       }
+      if(zenPilot&&exam&&itemId==='g9-ch1-ex1.1-q1-i'){
+        const reason=row.querySelector('.step-reason');
+        if(index===0)reason.textContent=t('Prime numbers have exactly two positive divisors.','பகா எண்களுக்கு இரண்டு மிகை வகுத்திகள் மட்டுமே உண்டு.');
+        if(index===1)reason.textContent=t('Membership up to 100 is unambiguous.','100 வரை உறுப்புநிலையைத் தெளிவாகத் தீர்மானிக்கலாம்.');
+        if(index===2)row.hidden=true; // the final answer already states the conclusion
+      }
       const derivation=!exam && record.derivations?.[index];
       if(derivation){
         const equation=row.querySelector('.step-equation');
@@ -179,8 +185,19 @@
         rows.append(section);
       });
       if (!exam) detail(t('Look back and verify', 'மீண்டும் பார்த்துச் சரிபார்க்க'), 'verify', rows);
-      // For this direct membership exercise the full answer is already in the worked rows.
-      if(!(zenPilot&&exam&&itemId==='c9-1-example-1-1'))appendAnswer(rows);
+      appendAnswer(rows);
+      if(zenPilot&&exam&&itemId==='c9-1-example-1-1'){
+        const answer=rows.querySelector('.final-answer-value');
+        const worked=Array.from(rows.querySelectorAll('.vp-stage [data-source-step]')).filter(row=>['1','2'].includes(row.dataset.sourceStep));
+        if(answer&&worked.length===2){
+          answer.replaceChildren(...worked.map(row=>row.querySelector('.step-equation').cloneNode(true)));
+          for(const row of worked)row.hidden=true;
+          for(const section of rows.querySelectorAll('.vp-stage')){
+            const source=Array.from(section.querySelectorAll('[data-source-step]'));
+            if(source.length&&source.every(row=>row.hidden))section.hidden=true;
+          }
+        }
+      }
       if (exam && total && grade === 10) rows.append(node('li', record.historicalMarks
         ? t('The total comes from a verified exam appearance. The stage allocation is suggested.', 'மொத்த மதிப்பெண் சரிபார்க்கப்பட்ட தேர்வு வினாவிலிருந்து பெறப்பட்டது. படிநிலை ஒதுக்கீடு பரிந்துரைக்கப்பட்டது.')
         : t('Suggested practice marks and stage allocation.', 'பரிந்துரைக்கப்பட்ட பயிற்சி மதிப்பெண்களும் படிநிலை ஒதுக்கீடும்.'), 'vp-key-note'));
