@@ -539,3 +539,19 @@ body.g9-ch1-zen #chapterOverview :is(.sp2-done-mark,.study-index-chevron)[hidden
 body.g9-ch1-zen #chapterOverview .sp2-nav > li::before {display:none;}
 body.g9-ch1-zen #chapterOverview .concept-crumbs {display:none!important;}
 @media(max-width:310px){body.g9-ch1-zen #chapterOverview .hub-example-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+
+body.g9-ch1-zen .appbar {position:sticky!important;top:0!important;height:auto!important;min-height:50px!important;display:flex!important;align-items:center!important;flex-wrap:nowrap!important;gap:4px!important;transition:transform .18s ease;z-index:30;}
+body.g9-ch1-zen .appbar.pilot-bar-hidden:not(:focus-within){transform:translateY(-105%);}
+body.g9-ch1-zen .appbar :is(.brand-mobile,#browseBtn,#homeBtn),body.g9-ch1-zen .status-row{display:none!important;}
+body.g9-ch1-zen .appbar #crumb{display:flex!important;align-items:center;flex:1;flex-wrap:wrap;min-width:0;gap:3px;}
+body.g9-ch1-zen .appbar #crumb .crumb-link{display:inline-flex!important;align-items:center;min-height:44px;max-width:100%;font-size:.76rem;padding:0 .15rem;text-decoration:none;}
+body.g9-ch1-zen .appbar .appbar-actions{flex:none!important;margin:0!important;width:auto!important;}
+.pilot-logo-home{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;flex:none;}
+.pilot-logo-home[hidden]{display:none!important;}
+.pilot-logo-home img{width:32px;height:32px;border-radius:8px;}
+body.g9-ch1-zen #pilotOriginalQuestion{margin:.25rem .1rem .55rem;color:var(--text-secondary);font-size:.8rem;}
+body.g9-ch1-zen #pilotOriginalQuestion summary{display:flex;align-items:center;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;}
+body.g9-ch1-zen #pilotOriginalQuestion>div{padding:.4rem .6rem;white-space:pre-wrap;overflow-wrap:anywhere;}
+body.g9-ch1-zen .pilot-question-part{margin-block:.12rem;}
+body.g9-ch1-zen .pilot-question-given{margin-bottom:.35rem;}
+@media(prefers-reduced-motion:reduce){body.g9-ch1-zen .appbar{transition:none!important;}}
