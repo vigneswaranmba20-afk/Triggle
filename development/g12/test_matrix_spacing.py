@@ -227,8 +227,15 @@ def assert_single_line_matrix(result, route, label):
     case = single_line_matrix_cases().get(route)
     if case is None:
         return
-    matrices = [matrix for matrix in result['matrices']
-                if matrix['source'] == case['source'] and matrix['index'] == 0]
+    if '/detailed/' in label:
+        # These two Detailed proofs have their own products now. Inspect the
+        # expanded dot products, retaining the exact Exam Mode checks below.
+        term = 'cs-sc' if case['rows'] == 2 else '6b+6+6a'
+        matrices = [m for m in result['matrices'] if term in m['source']]
+        assert len(matrices) >= 2, (label, 'missing expanded product')
+    else:
+        matrices = [matrix for matrix in result['matrices']
+                    if matrix['source'] == case['source'] and matrix['index'] == 0]
     assert matrices, f'{label}: original matrix expression is missing'
     for matrix in matrices:
         assert (matrix['rows'], matrix['columns']) == (case['rows'], case['columns']), (
@@ -239,12 +246,21 @@ def assert_single_line_matrix(result, route, label):
             label, 'an ordinary matrix entry wraps across physical lines', matrix['cellLines'])
 
 
+def narrow_row_sum(route, width):
+    # Chromium 141 needs a few pixels of local scrolling for this aligned sum.
+    if route == 'g12-ch1-example-1.15' and width == 320:
+        return (r'\begin{aligned}3R_1+2R_2&=(12-6,9-2,3-4,-6+8)'
+                r'\\[6pt]&=(6,7,-1,2)\\[6pt]&=R_3\end{aligned}')
+
+
 def assert_scoped_matrix_scrolling(page, route, label, selector='main .formula:visible, main .formula-inline:visible'):
     """Check the original exceptions and full Detailed Mode grids for keyboard reachability."""
     case = single_line_matrix_cases().get(route)
     formulas = page.locator(selector)
     states = formulas.evaluate_all('''nodes => nodes.map(n => ({
       source:n.querySelector('annotation[encoding="application/x-tex"]')?.textContent,
+      inline: n.matches('.formula-inline') && !!n.closest('.prompt,.vp-panel[data-mode=detailed]') &&
+        !n.querySelector('.mtable') && getComputedStyle(n.querySelector('.katex-html')).whiteSpace==='nowrap',
       grid:!!n.closest('.vp-panel[data-mode=detailed] .guru-stage') && !!n.querySelector('.mtable'),
       scrollWidth:n.scrollWidth,clientWidth:n.clientWidth,
       overflow:getComputedStyle(n).overflowX,overscroll:getComputedStyle(n).overscrollBehaviorX,
@@ -255,7 +271,9 @@ def assert_scoped_matrix_scrolling(page, route, label, selector='main .formula:v
     for index, state in enumerate(states):
         if state['scrollWidth'] <= state['clientWidth'] + 1:
             continue
-        if not (route.startswith('g12-ch1-') and state['grid'] and
+        inline = route.startswith('g12-ch1-') and state['inline']
+        row_sum = state['grid'] and state['source'] and state['source'] == narrow_row_sum(route, width)
+        if not (inline or row_sum) and not (route.startswith('g12-ch1-') and state['grid'] and
                 re.search(r'\\begin\{[bv]matrix\}',state['source']) and
                 (not case or state['source']!=case['source'])):
             assert case is not None and state['source'] == case['source'], (
@@ -269,6 +287,9 @@ def assert_scoped_matrix_scrolling(page, route, label, selector='main .formula:v
             label, 'scrollable matrix extends outside the viewport', state)
         formula = formulas.nth(index)
         formula.evaluate('n => {n.scrollLeft=0}')
+        if row_sum:
+            assert formula.evaluate('''n => n.querySelector('.katex-html').getBoundingClientRect().left >=
+              n.getBoundingClientRect().left-1'''), (label, 'row sum start clipped')
         formula.focus()
         formula.press('ArrowRight')
         page.wait_for_function('n => n.scrollLeft > 0', arg=formula.element_handle())
@@ -278,6 +299,20 @@ def assert_scoped_matrix_scrolling(page, route, label, selector='main .formula:v
             formula.press('ArrowRight')
         page.wait_for_function('n => n.scrollWidth-n.clientWidth-n.scrollLeft <= 1',
                                arg=formula.element_handle())
+        if inline or row_sum:
+            # Check the last glyph too, since aligned math can extend past its layout box.
+            if row_sum:
+                page.wait_for_function('''n => [...n.querySelectorAll('.katex-html *')]
+                  .filter(e => !e.childElementCount && e.textContent)
+                  .every(e => e.getBoundingClientRect().right <= n.getBoundingClientRect().right+1)
+                ''', arg=formula.element_handle(), timeout=3000)
+            # A 2px scroll can still be animating at 1px remaining. Wait for
+            # the actual edge before measuring page overflow (Example 1.21).
+            page.wait_for_function('''n => n.querySelector('.katex-html').getBoundingClientRect().right
+              <= n.getBoundingClientRect().right+1''', arg=formula.element_handle(), timeout=3000)
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'), (label, state)
+            formula.evaluate('n => {n.scrollLeft=0}')
+            continue
         reached = formula.evaluate('''n => {
           const tables=[...n.querySelectorAll('.katex-html .mtable')].sort((a,b)=>a.getBoundingClientRect().right-b.getBoundingClientRect().right);
           for(const table of tables.reverse()) {

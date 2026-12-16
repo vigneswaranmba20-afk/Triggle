@@ -17,11 +17,8 @@ def factor(x):
 
 
 def transfer(name, a, scale=""):
-    rows = [rf"R_{i}({name})={scale}{matrix([row])}\ \longrightarrow\ "
-            rf"{scale}{matrix(transpose([row]))}" for i, row in enumerate(a, 1)]
-    return block("Transpose by moving each row into the column with the same number. Read each row from left to right and write it from top to bottom.",
-                 "நிரை நிரல் மாற்றம் செய்ய ஒவ்வொரு நிரையையும் அதே எண்ணுள்ள நிரலாக எழுதுக. இடமிருந்து வலமாக உள்ள உறுப்புகளை மேலிருந்து கீழாக எழுதுக.",
-                 name+'='+scale+matrix(a), *rows, name+'^T='+scale+matrix(transpose(a)))
+    return block("Take the transpose.", "நிரை நிரல் மாற்றைக் காண்க.",
+                 name+'='+scale+matrix(a), name+'^T='+scale+matrix(transpose(a)))
 
 
 def dot(left, right):
@@ -158,13 +155,17 @@ def products():
 def reverse():
     a, b = [[3, 2], [7, 5]], [[-1, -3], [5, 2]]
     ab = [[7, -5], [18, -11]]
+    product_inverse = inverse('(AB)', ab)
+    # Break the longer signed determinant calculation at its final equality.
+    calculation, value = product_inverse[-2]['math'][0].rsplit('=', 1)
+    product_inverse[-2]['math'] = [calculation, '='+value]
     return [multiply('AB', a, b),
             block("For a non-singular square matrix M, divide its adjoint by its determinant. First check that all three determinants are nonzero.",
                   "அணிக்கோவை பூச்சியமற்ற சதுர அணி M-இன் நேர்மாற்றைக் காண அதன் சேர்ப்பு அணியை அணிக்கோவை மதிப்பால் வகுக்க. முதலில் மூன்று அணிக்கோவைகளும் பூச்சியமற்றவை எனக் காண்போம்.",
                   r'M^{-1}=\dfrac{\operatorname{adj}M}{\det M}\quad(\det M\ne0)',
-                  r'\det A=3(5)-2(7)=1,\quad\det B=(-1)2-(-3)5=13',
-                  r'\det(AB)=(\det A)(\det B)=1(13)=13\ne0'),
-            *inverse('(AB)', ab), *inverse('A', a), *inverse('B', b),
+                  r'\det A=3(5)-2(7)=1', r'\det B=(-1)2-(-3)5=13',
+                  r'\det(AB)=(\det A)(\det B)',r'=1(13)=13\ne0'),
+            *product_inverse, *inverse('A', a), *inverse('B', b),
             multiply(r'B^{-1}A^{-1}', [[2, 3], [-5, -1]], [[5, -2], [-7, 3]], r'\dfrac1{13}'),
             block("The factor from B comes first. The entries match the inverse calculated directly.",
                   "முதலில் B-இன் நேர்மாற்றை இடப்புறத்தில் எழுதியுள்ளோம். கிடைத்த உறுப்புகள் நேரடியாகக் கண்ட நேர்மாற்றுடன் ஒத்துள்ளன.",
@@ -417,6 +418,43 @@ def cramer_steps(a, constants, names, unknowns=None):
     return stages
 
 
+def orthogonal_entries():
+    a = [[6,-3,'a'],['b',-2,6],[2,'c',3]]
+    product = [['45+a^2','6b+6+6a','12-3c+3a'],
+               ['6b+6+6a','b^2+40','2b-2c+18'],
+               ['12-3c+3a','2b-2c+18','c^2+13']]
+    target = [[49,0,0],[0,49,0],[0,0,49]]
+    positions = [(0,0),(1,1),(2,2),(0,1),(0,2),(1,2)]
+    equations = [rf'{product[i][j]}={target[i][j]}\qquad({n})'
+                 for n,(i,j) in enumerate(positions,1)]
+    return {
+        1:[transfer('A',a,r'\dfrac17'),
+           dict(block("Scale both factors by seven. Compare the entries of the two matrices.",
+                      "இரு அணிகளையும் ஏழால் பெருக்குக. இரு அணிகளின் உறுப்புகளையும் ஒப்பிடுக.",
+                      r'AA^T=I_3',r'(7A)(7A^T)=49AA^T=49I_3',
+                      r'(7A)(7A^T)='+matrix(a)+r'\times'+matrix(transpose(a)),
+                      matrix(target)+'='+matrix(product)),replaceCount=1)],
+        2:[block("Use the three diagonal entries and the three entries above the diagonal.",
+                 "மூன்று மூலைவிட்ட உறுப்புகளையும் மூலைவிட்டத்திற்கு மேலுள்ள மூன்று உறுப்புகளையும் பயன்படுத்துக.",
+                 *equations),
+           block("From (1), (2) and (3), keep both signs for each root.",
+                 "(1), (2), (3) இலிருந்து ஒவ்வொரு மூலத்திற்கும் இரு குறிகளையும் எடுத்துக்கொள்க.",
+                 r'a^2=49-45=4\implies a=\pm2',
+                 r'b^2=49-40=9\implies b=\pm3',
+                 r'c^2=49-13=36\implies c=\pm6'),
+           block("Divide (4) by six. Test both values of «a». Only the first gives an allowed value of «b».",
+                 "(4) ஐ ஆறால் வகுக்க. «a» இன் இரு மதிப்புகளையும் சோதிக்க. முதல் மதிப்புக்கு மட்டுமே «b» இன் ஏற்ற மதிப்பு கிடைக்கிறது.",
+                 r'b+1+a=0\implies a+b=-1',
+                 r'a=2\implies b=-1-2=-3',
+                 r'a=-2\implies b=-1+2=1\notin\{-3,3\}'),
+           block("Substitute «a=2» in (5) to find «c».",
+                 "(5) இல் «a=2» எனப் பிரதியிட்டு «c» காண்க.",
+                 r'\begin{aligned}12-3c+3(2)&=0\\12-3c+6&=0\\3c&=18\\c&=6\end{aligned}'),
+           dict(block("Check (6) with «b=-3» and «c=6».",
+                      "(6) இல் «b=-3», «c=6» எனப் பிரதியிட்டுச் சரிபார்க்க.",
+                      r'2(-3)-2(6)+18=-6-12+18=0',r'a=2,\quad b=-3,\quad c=6'),replaceCount=1)]}
+
+
 def extra_steps():
     """Insert a derivation immediately before its corresponding scored step."""
     symbolic = block("Transposition moves row i into column i. In a product the factors reverse because the entry in position (i, j) becomes the entry in position (j, i).",
@@ -448,7 +486,12 @@ def extra_steps():
                          block("The first row times the second column must give the off-diagonal zero of the identity.",
                                "முதல் நிரையையும் இரண்டாம் நிரலையும் பெருக்கினால் அலகணியின் மூலைவிட்டத்திற்கு வெளியிலுள்ள பூச்சியம் கிடைக்க வேண்டும்.",
                                r'AA^T=\begin{bmatrix}\frac35&\frac45\\x&\frac35\end{bmatrix}\begin{bmatrix}\frac35&x\\\frac45&\frac35\end{bmatrix}',
-                               r'=\begin{bmatrix}\frac9{25}+\frac{16}{25}&\frac35x+\frac{12}{25}\\\frac35x+\frac{12}{25}&x^2+\frac9{25}\end{bmatrix}=I_2')]},
+                               matrix([[1,0],[0,1]])+r'=\begin{bmatrix}\frac9{25}+\frac{16}{25}&\frac35x+\frac{12}{25}\\\frac35x+\frac{12}{25}&x^2+\frac9{25}\end{bmatrix}'),
+                         dict(block("Solve the off-diagonal equation (1). Substitute the result into the second diagonal equation (2).",
+                                    "மூலைவிட்டத்திற்கு வெளியிலுள்ள சமன்பாடு (1) ஐத் தீர்க்க. கிடைத்த மதிப்பை இரண்டாம் மூலைவிட்டச் சமன்பாடு (2) இல் பிரதியிடுக.",
+                                    r'\frac35 x+\frac{12}{25}=0\quad(1)',r'x^2+\frac9{25}=1\quad(2)',
+                                    r'15x+12=0\implies x=-\frac{12}{15}=-\frac45',
+                                    r'\left(-\frac45\right)^2+\frac9{25}=\frac{16+9}{25}=1'),replaceCount=2)]},
         'ex1.8-q14': {1:[block("Use the half-angle tangent where it is defined. The determinant is positive, so B is the inverse.",
                                "அரைக் கோணத்தின் டேன்ஜென்ட் வரையறுக்கப்படும் இடத்தில் அணிக்கோவை மிகை. எனவே B நேர்மாறு அணி.",
                                r't=\tan\dfrac\theta2,\quad \cos\dfrac\theta2\ne0',r'|A|=1+t^2>0,\quad AB=I_2',r'B=A^{-1}=\frac{\operatorname{adj}A}{|A|}'), transfer('A',r)]},
@@ -464,10 +507,7 @@ def extra_steps():
                          2:[block("The dot products of a row with itself are one. Products of different rows cancel.",
                                   "ஒரு நிரையை அதே நிரையுடன் புள்ளிப் பெருக்கல் செய்தால் ஒன்று கிடைக்கும். வெவ்வேறு நிரைகளின் புள்ளிப் பெருக்கற்பலன் பூச்சியம்.",
                                   r'c=\cos\theta,\quad s=\sin\theta',r'AA^T=\begin{bmatrix}c&-s\\s&c\end{bmatrix}\begin{bmatrix}c&s\\-s&c\end{bmatrix}')]},
-        'example-1.12': {1:[transfer('A',[[6,-3,'a'],['b',-2,6],[2,'c',3]],r'\dfrac17'),
-                            block("Scale both factors by seven, then form the row-by-column products.",
-                                  "இரு அணிகளையும் ஏழால் பெருக்கிய பின் நிரை நிரல் பெருக்கல் செய்க.",
-                                  r'(7A)(7A)^T=\begin{bmatrix}6&-3&a\\b&-2&6\\2&c&3\end{bmatrix}\begin{bmatrix}6&b&2\\-3&-2&c\\a&6&3\end{bmatrix}')]},
+        'example-1.12': orthogonal_entries(),
     }
     a, b = [[-4,4,4],[-7,1,3],[5,-3,-1]], [[1,-1,1],[1,-2,-2],[2,1,3]]
     extra['ex1.8-q4']={1:[*inverse('M',[[1,-2],[1,4]]),
@@ -500,8 +540,13 @@ def extra_steps():
     extra['ex1.8-q24']={1:[block(
         "The inverse condition gives four times the identity. Entry (1, 3) must vanish. Use it to find x, then check all entries.",
         "நேர்மாற்று நிபந்தனையால் அலகணியின் நான்கு மடங்கு கிடைக்கும். (1, 3) உறுப்பு பூச்சியம். அதிலிருந்து x-ஐக் கண்டு எல்லா உறுப்புகளையும் சரிபார்க்க.",
-        'A(4B)='+matrix(coeff)+matrix([[3,1,-1],[1,3,'x'],[-1,1,3]])+'=4I_3',
-        r'2(-1)+(-1)x+1(3)=0,\quad 1-x=0,\quad x=1'),
+        'A(4B)='+matrix(coeff)+matrix([[3,1,-1],[1,3,'x'],[-1,1,3]]),
+        matrix([[4,0,0],[0,4,0],[0,0,4]])+'='+matrix([[4,0,'1-x'],[0,4,'2x-2'],[0,0,'5-x']]),
+        r'1-x=0\quad(1)',r'2x-2=0\quad(2)',r'5-x=4\quad(3)',
+        r'2(-1)+(-1)x+1(3)=0\implies x=1'),
+        block("Substitute «x=1» in (2) and (3), then in the product.",
+              "(2), (3) ஆகியவற்றிலும் பின்னர் பெருக்கற்பலனிலும் «x=1» எனப் பிரதியிடுக.",
+              '2(1)-2=0','5-1=4'),
         multiply('A(4B)',coeff,[[3,1,-1],[1,3,1],[-1,1,3]],result='=4I_3')]}
     extra['ex1.8-q8']={1:[*inverse('A',[[3,1,-1],[2,-2,0],[1,2,-1]]),
                             block("Transposition sends the cofactor in row three, column two into row two, column three of the adjoint.",
@@ -572,11 +617,14 @@ def extra_steps():
     extra['ex1.4-q1-iii'] = cramer_steps([[3,3,-1],[2,-1,2],[4,3,2]], [11,9,25], 'xyz')
     extra['ex1.4-q1-iv'] = cramer_steps([[3,-4,-2],[1,2,1],[2,-5,-4]], [1,2,-1], 'XYZ')
     extra['ex1.4-q5'] = cramer_steps([[2,3,2],[2,2,4],[5,4,2]], [150,200,250], 'xyz')
-    extra['example-1.6']={2:[block(
+    extra['example-1.6']={2:[dict(block(
         "For a square matrix of order three, the determinant of its adjoint is the square of its determinant. Both roots are nonzero, so the inverse exists. Negating the matrix leaves each order-two minor unchanged, so the adjoint cannot determine the sign.",
         "மூன்றாம் வரிசைச் சதுர அணியின் சேர்ப்பு அணிக்கோவை, மூல அணிக்கோவையின் வர்க்கம். இரு மூலங்களும் பூச்சியமற்றவை என்பதால் நேர்மாறு உண்டு. அணியின் எல்லா உறுப்புகளின் குறிகளையும் மாற்றினாலும் இரண்டாம் வரிசைச் சிற்றணிக்கோவைகள் மாறா. எனவே சேர்ப்பு அணியால் குறியைத் தீர்மானிக்க இயலாது.",
         r'|A|^{3-1}=|\operatorname{adj}A|=9',
-        r'|A|=\pm3\ne0',r'A^{-1}=\frac{\operatorname{adj}A}{|A|}')]}
+        r'|A|=\pm3\ne0',r'A^{-1}=\frac{\operatorname{adj}A}{|A|}',
+        r'A^{-1}=\pm\dfrac{1}{\sqrt{|\operatorname{adj} A|}}\operatorname{adj} A',
+        r'A^{-1}=\pm\dfrac1{\sqrt{9}}'+matrix([[-1,2,2],[1,1,2],[2,2,1]]),
+        r'=\pm\dfrac13'+matrix([[-1,2,2],[1,1,2],[2,2,1]])),replaceCount=1)]}
     a,b = [[0,-3],[1,4]],[[-2,-3],[0,-1]]
     extra['example-1.9']={
         1:[multiply('AB',a,b),*inverse('(AB)',[[0,3],[-2,-7]])],
@@ -594,16 +642,18 @@ def extra_steps():
                matrix([[22,27],[18,31]])+'+x'+matrix(a)+'+y'+identity+'='+zero,
                matrix([['22+4x+y','27+3x'],['18+2x','31+5x+y']])+'='+zero),at=0,replaceCount=1)],
         2:[block(
-            "Read the entries row by row. Both off-diagonal equations involve only x.",
-            "நிரை வாரியாக உறுப்புகளைப் படிக்க. மூலைவிட்டத்திற்கு வெளியே உள்ள இரு உறுப்புகளுக்கான சமன்பாடுகளிலும் x மட்டுமே உள்ளது.",
+            "Both off-diagonal equations contain only «x».",
+            "மூலைவிட்டத்திற்கு வெளியிலுள்ள இரு சமன்பாடுகளிலும் «x» மட்டுமே உள்ளது.",
             '22+4x+y=0','27+3x=0','18+2x=0','31+5x+y=0'),
-           block(
-            "Solve the upper right equation and check the lower left. Substitute into the upper left equation for y and verify the other diagonal entry.",
-            "மேல் வலது சமன்பாட்டைத் தீர்த்துக் கீழ் இடது சமன்பாட்டில் சரிபார்க்க. மேல் இடது சமன்பாட்டில் பிரதியிட்டு y காண்க. மற்ற மூலைவிட்ட உறுப்பையும் சரிபார்க்க.",
-            r'3x=-27\implies x=\frac{-27}{3}=-9',
-            '18+2(-9)=18-18=0',
-            '22+4(-9)+y=0',r'-14+y=0\implies y=14',
-            '31+5(-9)+14=31-45+14=0')],
+           block("Solve the upper right equation. Check the value of «x» in the lower left equation.",
+                 "மேல் வலது சமன்பாட்டைத் தீர்க்க. கீழ் இடது சமன்பாட்டில் «x» மதிப்பைச் சரிபார்க்க.",
+                 r'3x=-27\implies x=\frac{-27}{3}=-9', '18+2(-9)=18-18=0'),
+           block("Substitute «x=-9» in the upper left equation.",
+                 "மேல் இடது சமன்பாட்டில் «x=-9» எனப் பிரதியிடுக.",
+                 r'\begin{aligned}22+4x+y&=0\\22+4(-9)+y&=0\\22-36+y&=0\\-14+y&=0\\y&=14\end{aligned}'),
+           block("Check «x=-9» and «y=14» in the last equation, then substitute them in the matrix equation.",
+                 "கடைசிச் சமன்பாட்டில் «x=-9», «y=14» ஆகியவற்றைச் சரிபார்த்து, அணிச் சமன்பாட்டில் பிரதியிடுக.",
+                 '31+5(-9)+14=31-45+14=0',r'x=-9,\quad y=14')],
         3:[block(
             "The determinant is nonzero, so the inverse exists. Multiply the equation on the right by the inverse and use associativity.",
             "அணிக்கோவை பூச்சியமல்ல என்பதால் நேர்மாறு உண்டு. சமன்பாட்டை வலப்புறம் நேர்மாறு அணியால் பெருக்கிச் சேர்ப்புப் பண்பைப் பயன்படுத்துக.",

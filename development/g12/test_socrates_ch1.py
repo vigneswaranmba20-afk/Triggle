@@ -81,10 +81,76 @@ class ChapterOne(unittest.TestCase):
                                      re.findall('«([^»]+)»',item[name+'Ta']),rid)
                     self.assertNotIn('Compare the result',item[name+'En'])
 
+    def review_work(self, n):
+        from copy import deepcopy
+        from edition2025.ch1_review import align_work
+        q = self.example(n)
+        row = dict(q, derivations=deepcopy(self.notes[q['id']]))
+        align_work(row)
+        return row
+
+    def test_independent_adjoint_products(self):
+        q = self.review_work(1)
+        a, = matrices(q['prompt'][0]['en'])
+        adj = a.adjugate()
+        self.assertEqual(a.det(),0)
+        for stage,left,right in [(3,a,adj),(4,adj,a)]:
+            work, = q['derivations'][stage][0]['math']
+            self.assertIn(r'\times',work)
+            self.assertEqual(matrices(work),[left,right,left*right,zeros(3)])
+        identity, = q['derivations'][4][1]['math']
+        self.assertIn('|A|I_3&=0',identity)
+        self.assertEqual(matrices(identity),[eye(3),a.det()*eye(3)])
+
+    def test_odd_order_and_recovery_signs(self):
+        self.assertIn(r'|\operatorname{adj} A|=|A|^{n-1}',
+                      self.detail['g12-ch1-example-1.4']['2']['math'])
+        q = self.review_work(5)
+        b, = matrices(q['prompt'][0]['en'])
+        self.assertEqual(b.det(),1764)
+        formula,work = q['derivations'][2][-1]['math']
+        self.assertIn(r'\operatorname{adj}(\operatorname{adj} A)',formula)
+        self.assertEqual(work.count(r'&=\pm'),3)
+        self.assertEqual(matrices(work),[b.cofactor_matrix(),b.adjugate(),b.adjugate()/42])
+        q = self.review_work(6)
+        c, = matrices(q['prompt'][0]['en'])
+        self.assertEqual(c.det(),9)
+        self.assertIn(r'A^{-1}=\pm\dfrac{1}{\sqrt{|\operatorname{adj} A|}}\operatorname{adj} A',
+                      q['derivations'][2][0]['math'])
+        for sign in (-1,1):
+            self.assertEqual((sign*b.adjugate()/42).adjugate(),b)
+            self.assertEqual((sign*c/3).inv().adjugate(),c)
+
+    def test_transpose_substitution_and_orthogonality(self):
+        from itertools import product
+        def source(n):
+            return matrices(self.example(n)['prompt'][0]['en'])[0]
+        def result(n):
+            return matrices(self.example(n)['answer']['math'][0])[0]
+        self.assertEqual(source(8).T.inv(),result(8)/5)
+        self.assertEqual(source(8).inv().T,result(8)/5)
+        a = source(10)
+        x,y = sp.symbols('x y')
+        residual = a**2+x*a+y*eye(2)
+        self.assertEqual(sp.solve(list(residual),(x,y)),{x:-9,y:14})
+        self.assertEqual(residual.subs({x:-9,y:14}),zeros(2))
+        self.assertEqual(a.inv(),result(10)/14)
+        self.assertIn(r'22+4(-9)+y&=0\\22-36+y&=0\\-14+y&=0\\y&=14',
+                      ''.join(line for step in self.review_work(10)['derivations'][2] for line in step['math']))
+        scaled = source(12)
+        actual = scaled*scaled.T
+        comparison = self.review_work(12)['derivations'][1][-1]['math'][-1]
+        self.assertEqual(matrices(comparison),[49*eye(3),actual])
+        cases = [dict(zip(sp.symbols('a b c'),values))
+                 for values in product((2,-2),(3,-3),(6,-6))]
+        valid = [case for case in cases if actual.subs(case)==49*eye(3)]
+        self.assertEqual([tuple(case.values()) for case in valid],[(2,-3,6)])
+        self.assertEqual((scaled.subs(valid[0])/7).inv(),result(12)/7)
+
     def test_operations(self):
         count = routes = 0
         for rid,parts in self.detail.items():
-            if not any('math' in b for b in parts.values()):
+            if not any(line.startswith('R_') for b in parts.values() for line in b.get('math', [])):
                 continue
             routes += 1
             original = self.overlay[rid]['steps']

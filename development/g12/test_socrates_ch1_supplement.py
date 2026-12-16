@@ -207,6 +207,13 @@ class Supplement(unittest.TestCase):
                     lines = note['math']
                     if note['en'].startswith('Delete the corresponding row'):
                         self.assertTrue(lines[1].endswith('^{T}'))
+                        if lines[0].startswith(r'\operatorname{adj}A='):
+                            # In Example 1.5 the evaluated cofactor grid and its
+                            # transpose are the first two recovery lines.
+                            recovery = notes[notes.index(note)+1]['math']
+                            self.assertIn(r'\sqrt{1764}',recovery[1])
+                            self.assertIn(r'\dfrac1{42}',recovery[2])
+                            lines = lines + recovery[1:3]
                         self.assertTrue(lines[2].endswith('^{T}'))
                         self.assertEqual(lines[1].count(r'\begin{vmatrix}'),9)
                         if lines[0].startswith('F='):  # symbolic rotation checked separately
