@@ -34,15 +34,7 @@ function project(directory){
   const html=head+`<meta name="vault" content="9,10">
 <style>
 .home-active .review-card{cursor:default;pointer-events:none}
-.home-active .review-card .home-atlas-arrow{display:block}
-@media(max-width:480px){
-  .home-active .discover-grade-grid:has(> .discover-grade-12){grid-template-columns:1fr}
-  .home-active .discover-grade-grid .discover-grade{
-    display:grid;grid-template-columns:3rem 1fr;min-height:5.75rem;align-content:center;padding-inline:1rem 2.25rem
-  }
-  .home-active .home-atlas-number{grid-row:span 2;align-self:center}
-  .home-active .discover-grade-grid .discover-grade .home-chapter-count{font-size:.8rem}
-}
+.home-active .review-card .home-atlas-arrow{display:flex}
 </style>
 </head><body class="ver-glyph home-active discovery-active">
 <div class="app-shell"><div class="workspace"><header class="appbar">${header}</header>

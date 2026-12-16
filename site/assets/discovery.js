@@ -93,18 +93,21 @@
         '<strong>'+escapeHtml(tr(c.title))+'</strong>'+
         (count?'<small class="discover-chapter-meta">'+escapeHtml(t.concepts(count))+'</small>':'')+'</a>';
     }
+    const arrowIcon='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>';
+    const lockIcon='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2.2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
+    const botanicaStem='<svg class="botanica-stem" viewBox="0 0 150 22" fill="none" aria-hidden="true"><path d="M2 14H112" stroke="currentColor" stroke-width="1.15" stroke-linecap="round"/><path d="M112 14C122 14 134 10 144 4C138 12 126 16 112 14Z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/><path d="M96 14C104 14 112 17 118 20C110 20 102 18 96 14Z" stroke="currentColor" stroke-width="1.05" stroke-linejoin="round"/></svg>';
     function gradeCard(g){
       if(opts.lockedGrades?.includes(g.grade)){
         return `<div class="discover-grade discover-grade-${g.grade} review-card" role="group" aria-disabled="true">
           <span class="home-atlas-number" aria-hidden="true">${g.grade}</span>
-          <span class="home-atlas-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2"/></svg></span>
+          <span class="home-atlas-arrow" aria-hidden="true">${lockIcon}</span>
           <span class="home-grade-label">${t.class} <b>${g.grade}</b></span>
           <span class="home-chapter-count">${lang==='ta'?'ஆசிரியர் மதிப்பாய்வில் உள்ளது':'Under Teacher Review'}</span>
         </div>`;
       }
       return `<a href="${escapeHtml(routeHref({class:g.grade}))}" data-grade="${g.grade}" class="discover-grade discover-grade-${g.grade}">
         <span class="home-atlas-number" aria-hidden="true">${g.grade}</span>
-        <span class="home-atlas-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></span>
+        <span class="home-atlas-arrow" aria-hidden="true">${arrowIcon}</span>
         <span class="home-grade-label">${escapeHtml(t.class)} <b>${g.grade}</b></span>
         <span class="home-chapter-count">${g.chapters.length} ${escapeHtml(t.homeChapterCount)}</span>
       </a>`;
@@ -127,7 +130,7 @@
           grades.find(entry => entry.grade === 12)?.chapters.length;
         return `<a class="discover-grade discover-grade-12 g12-preview-entry" href="${href}">
           <span class="home-atlas-number" aria-hidden="true">12</span>
-          <span class="home-atlas-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></span>
+          <span class="home-atlas-arrow" aria-hidden="true">${arrowIcon}</span>
           <span class="home-grade-label">${t.class} <b>12</b></span>
           <span class="home-chapter-count">${chapterCount === undefined ? '' : chapterCount + ' ' + t.homeChapterCount}</span>
         </a>`;
@@ -154,7 +157,10 @@
     if(mode==='home'){
       body=`<div class="discover-home-minimal">
         <section class="discover-home-classes" aria-labelledby="discover-classes-title">
-          <h1 id="discover-classes-title">${escapeHtml(t.classes)}</h1>
+          <div class="botanica-home-intro">
+            <h1 id="discover-classes-title">${escapeHtml(t.classes)}</h1>
+            ${botanicaStem}
+          </div>
           <div class="discover-grade-grid">${visibleGrades.map(gradeCard).join('')}${grade12Card()}</div>
         </section>
         <footer class="home-copyright">
