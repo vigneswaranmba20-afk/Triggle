@@ -134,8 +134,13 @@ export async function checkPublicEntry(page, origin, lang) {
   await page.locator('a[href="#chapter-1"]').click();
   const chapter = page.locator('main[data-route="chapter-1"]');
   const concepts = chapter.locator('a[href="#concepts-1"]');
-  await concepts.or(chapter.locator('a[href="#workshop"]')).first().waitFor();
-  if (await concepts.count()) await concepts.click();
+  await chapter.locator('a[href="#library-1/formulas"]').waitFor();
+  assert.equal(await concepts.count(), 0);
+  await chapter.locator('a[href="#library-1/theorems"]').click();
+  await page.locator('a[href="#library-1/theorems/1.1"]').click();
+  await page.locator('.book-paper section:nth-child(2) math').first().waitFor();
+  // Keep the existing security check on the protected legacy route.
+  await page.goto(base + '#concepts-1');
   await page.locator('#review-key').waitFor();
   assert.equal((await page.request.get(base+'teacher/questions.json')).status(),401);
   await page.locator('#review-dialog footer button[type=button]').click();

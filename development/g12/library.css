@@ -1,0 +1,52 @@
+/* Grade 12, Chapter 1 student library */
+main .book-tile {min-height: 8rem; justify-content: flex-start}
+main .book-theorems {--jade:#694d85;--jade-sage:#f2edf8}
+main .book-tile .hub-tile-title {overflow-wrap:anywhere; text-wrap:balance; line-height:1.42}
+.book-shell {
+  --book-green:var(--text-correct);
+  --book-line:#dce5df;
+  max-width:42.5rem;
+  margin:0 auto 2rem;
+  color:var(--text-primary);
+  overflow-wrap:anywhere;
+}
+.book-shell a {text-decoration:none;color:var(--book-green)}
+.book-shell a:focus-visible {outline:3px solid var(--text-navigation); outline-offset:2px}
+.book-top,.book-back {display:flex;align-items:center;gap:.45rem;min-height:2.8rem}
+.book-top {justify-content:space-between;border-bottom:1px solid var(--book-line)}
+.book-back {font-size:.9rem;font-weight:650}
+.book-back svg,.book-row svg {width:1.15rem;height:1.15rem;flex:none}
+.book-number {color:var(--text-secondary);font-size:.8rem;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
+.book-shell h1 {font-size:clamp(1.65rem,5.7vw,2.3rem);margin:1.1rem 0;line-height:1.2;letter-spacing:-.025em;text-wrap:balance}
+.book-shell:lang(ta) h1 {font-size:clamp(1.32rem,5vw,1.9rem);letter-spacing:normal;line-height:1.55}
+.book-list,.book-paper {background:var(--surface-content);border:1px solid var(--book-line);border-radius:1.05rem}
+.book-shell .book-row {display:grid;grid-template-columns:2rem minmax(0,1fr) 1rem;min-height:3.5rem;gap:.5rem;align-items:center;padding:.55rem .85rem;font-size:.98rem;line-height:1.45;font-weight:650;color:inherit}
+.book-row svg {color:#547568;width:1rem}
+.book-row+.book-row {border-top:1px solid var(--book-line)}
+.book-list {overflow:hidden}
+.book-list .book-row:focus-visible {outline-offset:-3px}
+.book-row:is(:hover,:active) {background:#edf5ef}
+.book-paper {padding:clamp(.85rem,4vw,1.6rem);line-height:1.7}
+.book-paper section+section {border-top:1px solid var(--book-line);padding-top:1rem;margin-top:1rem}
+.book-paper h2 {margin:0 0 .55rem;font-size:1.06rem;color:var(--book-green);line-height:1.55}
+.book-paper p {margin:.6rem 0;font-size:1rem;line-height:inherit}
+.book-paper :last-child {margin-bottom:0}
+.book-paper .formula {margin:.36rem 0;padding:.32rem .08rem;font-size:clamp(1rem,4.5vw,1.21rem)}
+.book-paper .formula .katex-display>.katex {text-align:center;min-width:max-content}
+.book-paper .book-key {padding-block:.72rem;background:#edf5ef;border-radius:.65rem}
+.book-pages {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin-top:1rem}
+.book-page {display:block;min-height:3rem;font-size:.88rem;line-height:1.5;font-weight:600}
+.book-page small {display:block;color:var(--text-secondary);margin-bottom:.2rem}
+.book-page[rel=next] {grid-column:2;text-align:right}
+.book-shell:lang(ta) :is(.book-row,.book-paper,.book-page) {line-height:1.85}
+.book-shell:lang(ta) .book-row {font-size:.92rem}
+@media(max-width:355px){
+  .book-shell .book-row {gap:.3rem;padding-inline:.55rem}
+  .book-paper {padding-inline:.65rem}
+  main .book-tile {padding-inline:.6rem}
+}
+/* Stack only the new links when enlarged text leaves too little space. */
+.study-paths:has(.book-tile) {container-type:inline-size}
+@container (max-width:16rem) {
+  main .book-tile {grid-column:1/-1;min-height:0}
+}

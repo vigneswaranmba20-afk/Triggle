@@ -81,8 +81,13 @@ try:
             assert page.locator('html').get_attribute('data-release')
             page.screenshot(path='/tmp/g12-screenshots/chapter1-'+lang+'-360.png',full_page=True)
             assert page.locator('html').get_attribute('lang')==lang
-            concepts = page.locator('a[href="#concepts-1"]')
-            concepts.click()
+            expect(page.locator('a[href="#concepts-1"]')).to_have_count(0)
+            for group in ('formulas', 'theorems'):
+                page.locator(f'a[href="#library-1/{group}"]').click()
+                expect(page.locator('.book-row')).to_have_count(14)
+                page.locator('.book-back').click()
+            # The original private concept deep link must still require login.
+            page.evaluate("location.hash='concepts-1'")
             expect(page.locator('#review-key')).to_be_visible()
             assert not page.locator('[data-scene]').count()
             page.keyboard.press('Escape')
