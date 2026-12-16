@@ -18,7 +18,10 @@ const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 const { launchOptions } = require('../../site/tools/dashboard_test_support.cjs');
 
-const releaseRoot = path.resolve(process.argv[2]);
+import {seal} from './seal.mjs';
+import {tmpdir} from 'node:os';
+const scratch = await fs.mkdtemp(path.join(tmpdir(),'review-test-'));
+const releaseRoot = path.join(scratch,'release');
 const shotDir = process.argv[3] ? path.resolve(process.argv[3]) : null;
 
 const TEST_CODE = '07913'; // Synthetic test-only credential with a leading zero.
@@ -26,6 +29,7 @@ const TEST_SECRET = crypto.randomBytes(48).toString('hex');
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
+  '.mjs': 'application/javascript; charset=utf-8',
   '.js': 'application/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
@@ -382,10 +386,14 @@ async function runUnitAndSecurityChecks(worker) {
 }
 
 async function runBrowserChecks(worker) {
+  const {verifyReview,database}=await import('./test_review.mjs');
+  const reviewDB=database(await fs.readFile(new URL('review.sql',import.meta.url),'utf8'));
   let mode = 'LOCKED';
   worker.resetRateLimitsForTest();
   const host = await startWorkerServer(releaseRoot, worker, () => ({
     G12_ACCESS_MODE: mode,
+    G12_REVIEW_DB: reviewDB,
+    GRADE12_REVIEW_PASSWORD: TEST_CODE,
     G12_ACCESS_CODE: TEST_CODE,
     G12_SESSION_SECRET: TEST_SECRET,
     G12_RATE_LIMIT_MAX: '5',
@@ -394,6 +402,7 @@ async function runBrowserChecks(worker) {
   const opts = launchOptions();
   const browser = await chromium.launch(opts.executablePath ? opts : { ...opts, channel: 'chromium' });
   try {
+    await verifyReview({worker,root:releaseRoot,serve:startWorkerServer,browser,shots:shotDir,secret:TEST_SECRET,study:checkFinalStudyRoutes});
     // A. Homepage Grade 12 Development Status card (EN & TA) + Password Gate + Auth Flow + Mobile viewports.
     const viewports = [
       [320, 740],
@@ -547,6 +556,12 @@ async function runBrowserChecks(worker) {
   }
 }
 
-const workerMod = await import(pathToFileURL(path.join(releaseRoot, '_worker.js')).href);
-await runUnitAndSecurityChecks(workerMod);
-await runBrowserChecks(workerMod);
+try {
+  await fs.cp(path.resolve(process.argv[2]),releaseRoot,{recursive:true});
+  await seal(releaseRoot,path.join(scratch,'reference'),TEST_SECRET);
+  const workerMod = await import(pathToFileURL(path.join(releaseRoot, '_worker.js')).href);
+  await runUnitAndSecurityChecks(workerMod);
+  await runBrowserChecks(workerMod);
+} finally {
+  await fs.rm(scratch,{recursive:true,force:true});
+}

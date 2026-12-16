@@ -407,7 +407,7 @@ def main():
     else:
         with tempfile.TemporaryDirectory(prefix="socrates-preflight-") as directory:
             build=Path(directory)/"reader"
-            timed("production reader build",lambda:command(sys.executable,str(HERE/"build.py"),"--production",str(build)))
+            timed("production reader build",lambda:command(sys.executable,str(HERE/"build.py"),"--curriculum-check",str(build)))
             verify(build)
     print(f"SOCRATES preflight PASS: {len(ids)} canonical routes; {time.monotonic()-start:.2f}s total",flush=True)
 

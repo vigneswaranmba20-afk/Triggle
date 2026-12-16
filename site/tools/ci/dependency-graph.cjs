@@ -120,7 +120,7 @@ function classifySingleFile(change, file, ctx) {
       transitiveConsumers: ['pages-staged', 'g12-staged', 'all-browser-lanes'],
     };
   }
-  if (/^development\/g12\/(?:build\.py|cloudflare_worker\.js|cloudflare_routes\.json|production\.env|service-worker\.template|test_auth_security\.mjs|socrates_inventory\.py|socrates_preflight\.py|difficulty\.py|content\.py)$/.test(file)) {
+  if (/^development\/g12\/(?:build\.py|review_gate\.py|review_registry\.json|review\.(?:js|css|sql)|seal\.mjs|test_review\.mjs|cloudflare_worker\.js|cloudflare_routes\.json|production\.env|service-worker\.template|test_auth_security\.mjs|socrates_inventory\.py|socrates_preflight\.py|difficulty\.py|content\.py)$/.test(file)) {
     return {
       ruleId: 'fortress-g12-core-security',
       tier: 'Fortress',

@@ -72,6 +72,14 @@ async function check(base, engine) {
     for (const language of ['en', 'ta']) {
       const page = await browser.newPage({viewport: {width: 390, height: 844}, isMobile: true,
         hasTouch: true, serviceWorkers: 'block'});
+      if (base.pathname.endsWith('/teacher/')) {
+        assert.equal(base.origin,'https://samacheermaths.in');
+        const login=await page.request.post(base.origin+'/site/g12-preview/__auth/unlock',{
+          headers:{Origin:base.origin,'X-Requested-With':'samacheer-g12-gate'},
+          data:{code:process.env.GRADE12_REVIEW_PASSWORD}
+        });
+        assert.equal(login.status(),200);
+      }
       const errors = [];
       page.on('pageerror', error => errors.push(error.message));
       // Exercise a resize while the next script, reader.js, is still uninitialized.

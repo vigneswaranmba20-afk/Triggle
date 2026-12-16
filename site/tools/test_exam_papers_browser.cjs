@@ -187,6 +187,11 @@ async function checkChapterPayloads(page, url) {
     const worker = await import(pathToFileURL(path.join(stage, '_worker.js')).href);
     const TEST_CODE = '07913';
     const TEST_SECRET = crypto.randomBytes(48).toString('hex');
+    // Exercise the same encrypted PDF and catalogue paths as the Pages upload.
+    const {seal} = await import('../../development/g12/seal.mjs');
+    const reference = path.join(stage, 'unsealed-reference');
+    await seal(stage, reference, TEST_SECRET);
+    await fsp.rm(reference, {recursive: true});
     const srv = await startServer(stage, worker, {
       G12_ACCESS_MODE: 'LOCKED',
       G12_ACCESS_CODE: TEST_CODE,

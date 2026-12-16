@@ -270,8 +270,8 @@ const EXPLICIT = {
     purpose: 'Browser verification of public exam papers UI, PDF links, practice view, and bilingual rendering',
     domains: ['exam-papers', 'g12-exam'],
     grades: [10, 12], chapters: [],
-    shared: ['exam-papers', 'bilingual', 'mobile'], security: false, math: true,
-    directDeps: ['site/exam-papers/index.html', 'site/exam-papers/student.js', 'site/exam-papers/student.css', 'site/exam-papers/exam-papers.js'],
+    shared: ['exam-papers', 'bilingual', 'mobile'], security: true, math: true,
+    directDeps: ['site/exam-papers/index.html', 'site/exam-papers/student.js', 'site/exam-papers/student.css', 'site/exam-papers/exam-papers.js', 'development/g12/seal.mjs', 'development/g12/cloudflare_worker.js'],
     transitiveDeps: ['site/exam-papers/', 'site/assets/vendor/katex/'],
   },
   'node site/tools/test_echo_browser.cjs': {
@@ -429,7 +429,7 @@ const EXPLICIT = {
     domains: ['g12-auth', 'g12-build', 'g12-all'],
     grades: [12], chapters: ALL_G12,
     shared: ['g12-auth', 'cloudflare-worker'], security: true, math: false,
-    directDeps: ['development/g12/cloudflare_worker.js', 'development/g12/cloudflare_routes.json', 'development/g12/production.env', 'site/tools/adapt_cloudflare_release.py'],
+    directDeps: ['development/g12/review_gate.py', 'development/g12/review_registry.json', 'development/g12/review.js', 'development/g12/review.sql', 'development/g12/seal.mjs', 'development/g12/test_review.mjs', 'development/g12/cloudflare_worker.js', 'development/g12/cloudflare_routes.json', 'development/g12/production.env', 'site/tools/adapt_cloudflare_release.py'],
     transitiveDeps: ['development/g12/build.py'],
   },
   'g12-staged': {

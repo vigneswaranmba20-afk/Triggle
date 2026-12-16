@@ -7,8 +7,8 @@ const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 const { launchOptions } = require('../../site/tools/dashboard_test_support.cjs');
 
-export async function checkFinalStudyRoutes(page, origin) {
-  const preview = new URL('/site/g12-preview/', origin).href;
+export async function checkFinalStudyRoutes(page, origin, teacher=false) {
+  const preview = new URL('/site/g12-preview/'+(teacher?'teacher/':''), origin).href;
   const open = async (id, language = 'en') => {
     await page.goto(`${preview}?lang=${language}#${id}`);
     await page.locator(`main[data-route="${id}"] .answer`).waitFor();
@@ -58,7 +58,7 @@ export async function checkFinalStudyRoutes(page, origin) {
     await page.locator('.assessment-note').waitFor();
     await page.locator('.vp-toggle [data-mode="exam"]').waitFor();
   }
-  await checkWorkedExampleScoring(page, origin);
+  await checkWorkedExampleScoring(page, origin, teacher);
   await open('g12-ch12-ex12.3-q7');
   const correctChoice = page.locator('.options button').nth(2);
   await correctChoice.tap();
@@ -82,8 +82,8 @@ export async function checkFinalStudyRoutes(page, origin) {
   await page.locator('main[data-route="chapter-12"] a[href="#ex-12.3"]').waitFor();
 }
 
-export async function checkWorkedExampleScoring(page, origin) {
-  const preview = new URL('/site/g12-preview/', origin).href;
+export async function checkWorkedExampleScoring(page, origin, teacher=false) {
+  const preview = new URL('/site/g12-preview/'+(teacher?'teacher/':''), origin).href;
   for (const language of ['en', 'ta']) {
     for (const [id, held] of [
       ['g12-ch11-example-11.20', language === 'en'],
@@ -136,8 +136,10 @@ export async function checkPublicEntry(page, origin, lang) {
   const concepts = chapter.locator('a[href="#concepts-1"]');
   await concepts.or(chapter.locator('a[href="#workshop"]')).first().waitFor();
   if (await concepts.count()) await concepts.click();
-  await page.locator('a[href="#workshop"]').click();
-  await page.locator('main[data-route="workshop"]').waitFor();
+  await page.locator('#review-key').waitFor();
+  assert.equal((await page.request.get(base+'teacher/questions.json')).status(),401);
+  await page.locator('#review-dialog footer button[type=button]').click();
+  await page.locator('.chapter-hub-card').first().waitFor();
   await page.goto(base + '?lang=' + lang + '#g12-ch1-ex1.1-q1-i');
   await page.locator('.answer .katex').first().waitFor();
   await page.reload();
@@ -203,7 +205,18 @@ async function verifyLive() {
             await page.locator('.chapter-hub-card').first().waitFor();
             await checkPublicEntry(page, origin, lang);
           }
-          await checkFinalStudyRoutes(page, origin);
+          const result=await context.request.post(origin+'/site/g12-preview/__auth/unlock',{
+            data:{code:process.env.GRADE12_REVIEW_PASSWORD},
+            headers:{Origin:origin,'X-Requested-With':'samacheer-g12-gate'}
+          });
+          assert.equal(result.status(),200);
+          await checkFinalStudyRoutes(page, origin, true);
+          await page.goto(origin+'/site/g12-preview/teacher/#concepts-1');
+          await page.locator('a[href="#workshop"]').click();
+          await page.locator('main[data-route="workshop"]').waitFor();
+          await page.locator('.review-exit').click();
+          await page.waitForURL(origin+'/site/g12-preview/#home');
+          assert.equal((await context.request.get(origin+'/site/g12-preview/teacher/questions.json')).status(),401);
           if (process.env.G12_SOCRATES_RELEASE === 'RELEASED') await checkSocratesRoutes(page, origin);
           assert.deepEqual(errors, []);
           console.log(`PASS anonymous bilingual reader, deep links, study routes and return home on ${origin}`);

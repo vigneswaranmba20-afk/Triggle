@@ -386,7 +386,14 @@ function buildStudentRelease(out, {androidRelease} = {}) {
       execFileSync('python3', [path.resolve(source, '../development/g12/build.py'), '--production', built], {stdio:'inherit'});
       const questions = path.join(built, 'questions.json');
       assert(fs.existsSync(questions), 'Missing Grade 12 data');
-      if (grade12Search) grade12SearchBank = JSON.parse(fs.readFileSync(questions, 'utf8'));
+      if (grade12Search) {
+        // The search directory needs routes for locked chapters too. Project
+        // only exercise numbers from the temporary build, never lesson bodies.
+        const released = new Set(JSON.parse(fs.readFileSync(questions, 'utf8')).map(q => q.chapter));
+        const sourceRows = JSON.parse(fs.readFileSync(path.join(built, 'teacher', 'questions.json'), 'utf8'));
+        grade12SearchBank = sourceRows.filter(q => q.kind !== 'textbook-example')
+          .map(({chapter, exercise}) => ({chapter, exercise, locked: !released.has(chapter)}));
+      }
       if (buildG12Bundle) {
         const dest = path.join(out,'g12-preview');
         assert(!fs.existsSync(dest),'Use a fresh staging copy for Grade 12 preview');
@@ -422,6 +429,16 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const files = [...html.matchAll(classicTag)].map(match => match[1]);
   assert(files.includes(mathFile) && files.includes(appFile) && files.includes('assets/visual-lessons.js'), 'Incomplete student script roster');
   const js = new Map(files.map(file => [file, read(file)]));
+  // The shared renderer includes senior worked contrasts. Only the full
+  // teacher reader needs these cases, including in unbundled asset copies.
+  const study = 'assets/socrates-study.js';
+  if (js.has(study)) {
+    const junior = js.get(study).replace(/      case 'g12-ch6-vector-projection':[\s\S]*?(?=      case 'types':)/, '')
+      .replace(/      case 'lab-0':[\s\S]*?(?=\n    }\n  }\n  let openHelp)/, '');
+    assert(!/case '(g12-|complex-lab-|lab-)/.test(junior));
+    js.set(study, junior);
+    fs.writeFileSync(path.join(out, study), junior);
+  }
   const {classes, curriculum: fullCurriculum, changes, window} = sourceData(files, js);
   const curriculum = androidRelease ? androidRelease.supportedCurriculum(fullCurriculum) :
     {...fullCurriculum, grades:fullCurriculum.grades.filter(row => grades.includes(row.grade))};

@@ -4,7 +4,7 @@
   "tasks": {
     "node site/tools/test_speedguard.cjs": {
       "command": "node site/tools/test_speedguard.cjs",
-      "fingerprint": "8a441ccfb1aafd5d1b4466f12e54100e1796f7737a57d1b0b792af937d8d30c0"
+      "fingerprint": "f53569d43bef105992b4e0ec564ee29dcab8d4636e8b4e84020a2ed5c5d10534"
     },
     "python3 -m py_compile site/tools/trace_video_factory.py site/tools/trace_video_release.py": {
       "command": "python3 -m py_compile site/tools/trace_video_factory.py site/tools/trace_video_release.py",
@@ -16,7 +16,7 @@
     },
     "bash site/tools/ci/tasks.sh trace-render": {
       "command": "bash site/tools/ci/tasks.sh trace-render",
-      "fingerprint": "a33b3385b5005eb0b327388771e223d1d0b10bf1c30cf3e7bdcf979d3b2fff8e"
+      "fingerprint": "b994e4d5c30e12f18e8606991c3e225a5c4e366d460e7564fc79395e0525c412"
     },
     "node tools/test_launchpad_android.cjs": {
       "command": "node tools/test_launchpad_android.cjs",
@@ -780,11 +780,11 @@
     },
     "node site/tools/test_echo_browser.cjs": {
       "command": "node site/tools/test_echo_browser.cjs",
-      "fingerprint": "f72445177544835cb3b91548b977413dc52113e7895b1548dd41c49ed2db7289"
+      "fingerprint": "fa390f72e4a649a59c9430de108e67a7f6ca1563e11a4a51796465a92213694e"
     },
     "node site/tools/test_exam_papers_browser.cjs": {
       "command": "node site/tools/test_exam_papers_browser.cjs",
-      "fingerprint": "3d367c529c974fb37f4b0cdfe32da68933610638d0f14691996d087348c27585"
+      "fingerprint": "cd27e8a92761083f228cc2885ebba5b51f27ca01f3fcfabeceb8e64955c4f8b5"
     },
     "node site/tools/test_g9_ch5_coordinate_figures_browser.cjs": {
       "command": "node site/tools/test_g9_ch5_coordinate_figures_browser.cjs",
@@ -1112,11 +1112,11 @@
     },
     "node site/tools/test_launchguard_migration_browser.cjs": {
       "command": "node site/tools/test_launchguard_migration_browser.cjs",
-      "fingerprint": "3b3a0f3ec0d95dd9640541c5e5965e6171e48774fbc8563d882c2ea563634fa7"
+      "fingerprint": "bf935c7a30a65df270fc3f246f3e19d7e0ae86d4ee15d3898b0194c17b117e9c"
     },
     "node site/tools/test_lighthouse_seo.cjs": {
       "command": "node site/tools/test_lighthouse_seo.cjs",
-      "fingerprint": "0028269e7912e9358d036f3dbf3ab3da4b151ec273bcde28a36d640dcb2987b8"
+      "fingerprint": "bc22842db68dbe2fbbcb00cd4ffa2ebd18b0c85ef9960119a721a07e5581d174"
     },
     "node site/tools/test_g10_worked_examples_browser.cjs": {
       "command": "node site/tools/test_g10_worked_examples_browser.cjs",
@@ -1136,7 +1136,7 @@
     },
     "node site/tools/test_g9_socrates_browser.cjs": {
       "command": "node site/tools/test_g9_socrates_browser.cjs",
-      "fingerprint": "1b395df1548c08fa3ed02576a15f7d58de21b37565d3d6584acde96fb1b55bdf"
+      "fingerprint": "c825d69b003f4583dd19a29d6d5db8e91960c5a8cc0367568d82c6d739513b0d"
     },
     "node site/tools/test_zen_study_parity_browser.cjs": {
       "command": "node site/tools/test_zen_study_parity_browser.cjs",
@@ -1172,7 +1172,7 @@
     },
     "node site/tools/test_g9_socrates_browser.cjs --webkit": {
       "command": "node site/tools/test_g9_socrates_browser.cjs --webkit",
-      "fingerprint": "b209a4fc56592e7eb7944dba468b8067583fa6af35b3a24def2878627ae748cf"
+      "fingerprint": "43335d805c79966f76d2ffe947ef774fac70cf7b432be67d61f333f0950baadf"
     },
     "node site/tools/test_g10_ch5_line_figures_browser.cjs --webkit": {
       "command": "node site/tools/test_g10_ch5_line_figures_browser.cjs --webkit",
@@ -1184,7 +1184,7 @@
     },
     "node site/tools/test_speedguard.cjs --browser": {
       "command": "node site/tools/test_speedguard.cjs --browser",
-      "fingerprint": "8c11aefe481065f4d066cd7a670f4eb0fc3c640be038092ff3a23650bf3b0e50"
+      "fingerprint": "1d256be53c8683a3c56662bef8623ee1b778ec5c51af20de6b5f387bd30bea61"
     },
     "node site/tools/test_g12_matrix_concepts_browser.cjs": {
       "command": "node site/tools/test_g12_matrix_concepts_browser.cjs",
@@ -1192,11 +1192,11 @@
     },
     "bash site/tools/ci/tasks.sh infinity-webkit": {
       "command": "bash site/tools/ci/tasks.sh infinity-webkit",
-      "fingerprint": "3a7612d5a8ffacf872152f8e1dbc244492ed54d0d693dc53ac374bc8c4472687"
+      "fingerprint": "08114f26a3147d5c4315fa94b68cfd48f55a7d63d0d5bddf352663b11356f8b7"
     },
     "pages-staged": {
       "command": "bash site/tools/ci/tasks.sh pages",
-      "fingerprint": "cfa455f0da017a8ddb00fdf8cd73314b252906712ae73db720682d55dced02b1"
+      "fingerprint": "b12c718c64c0e625964ceb1a63b1191a06ce924b60d85da2e577d63870c8dea7"
     },
     "npm run test:security": {
       "command": "npm run test:security",
@@ -1532,139 +1532,139 @@
     },
     "g12-staged": {
       "command": "bash site/tools/ci/tasks.sh g12-stage",
-      "fingerprint": "977efd387a01b18dcb2393a63bbea792212452d752a1716b4cf2b255906b168c"
+      "fingerprint": "da271756d556f8087b5a8e381e8b201fd07fa56d906dd8c9fa7c5d3e94dc4b8b"
     },
     "socrates-preflight": {
-      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\"",
-      "fingerprint": "f23bbc7af56c67b89e795156d9719c8a46b0e2af6625b8b7e9b861bc5efb1851"
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\"",
+      "fingerprint": "7bbe657c8995ef56b11edf60c021e1032071b34cf44b9d21341d2b48bdaec4d5"
     },
     "socrates-preflight-1": {
-      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 1/12",
-      "fingerprint": "1b24c077fdaae321fc816621f2e481f00c1822f123f52a7c792437f40dffdd66"
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 1/12",
+      "fingerprint": "9301d81f09f0b3a25b9211373c6f6692d9207f727d5d703e5970bd660f5a25e9"
     },
     "socrates-preflight-2": {
-      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 2/12",
-      "fingerprint": "a7da198fa2003af016ded8717a1697c7521cc9bf409ff0f8146f96f3fa520592"
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 2/12",
+      "fingerprint": "20483f3da422c6dd44688d902092d0e52ab85610391d06f32275d60e56c05ab3"
     },
     "socrates-preflight-3": {
-      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 3/12",
-      "fingerprint": "c9889c3f43ed813487e8f951191ea9d08318e3c5c713617e232f48fd343d7717"
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 3/12",
+      "fingerprint": "25e6d49fad5618e37ac9c56b3be00818429203e3921b324e2a649f8c1b92b884"
     },
     "socrates-preflight-4": {
-      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 4/12",
-      "fingerprint": "e6814f16bba1eb34e7258f3aba64be54b22aa8c23e0af2dad1c27280873b28e9"
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 4/12",
+      "fingerprint": "8e24cb275da9e1abc8002c68070e8c4fa89fd605d39c8b58e5f9ffa8f550ee75"
     },
     "socrates-preflight-5": {
-      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 5/12",
-      "fingerprint": "991c932a887b236d8dd91efe3c76078d92bd19fe90573b0422b22f28ffc60794"
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 5/12",
+      "fingerprint": "eae681d529729a05d4a220826d342265310485b2d18334458341d40159595c41"
     },
     "socrates-preflight-6": {
-      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 6/12",
-      "fingerprint": "c0630a8a3f06034220ee1d675a75bdb22afde756a11b964237ee68e20139fde7"
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 6/12",
+      "fingerprint": "cc5a50eba0d3427c3e5addee23034bd44264810b7cc79dc0595100654e02c122"
     },
     "socrates-preflight-7": {
-      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 7/12",
-      "fingerprint": "49c8543a613aee77ebae95edf6cf91ed276d73342e88f612e52f638d329fdd08"
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 7/12",
+      "fingerprint": "4c7da7817b740211d313a5d3e73fcf2595576bfcd5d3214953a0e4fb87f70541"
     },
     "socrates-preflight-8": {
-      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 8/12",
-      "fingerprint": "2dca3b3104e50d234241f85b13af66cbc4147f05556ff87c1d3cf15d8c88e200"
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 8/12",
+      "fingerprint": "5c179b5a2708e57c6c960c40e8b54504feb6b89599a6b575fb3045f2cb3bb385"
     },
     "socrates-preflight-9": {
-      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 9/12",
-      "fingerprint": "d7bcd105aa237e8272a7c8fb56faae7166c505e5c478c266b6d7dd8c0ce48e27"
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 9/12",
+      "fingerprint": "f9bc9f25dac3eee3a3631d3e17d2ff16406ab3600036e65f9785c44da67c7ec1"
     },
     "socrates-preflight-10": {
-      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 10/12",
-      "fingerprint": "92ea0d831324113c994929ee98d368da568be31cc4ec6d2f1ed677fbefd7f773"
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 10/12",
+      "fingerprint": "d0f47ffbf1b45bad59eb548a4ed5e26ea1db5d87146605784b07c34ba6d75e3d"
     },
     "socrates-preflight-11": {
-      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 11/12",
-      "fingerprint": "70d2b74fe405e7a43254207d1c408c6acf6edbb6a736817f34b6eee57a54f1f4"
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 11/12",
+      "fingerprint": "f2059bf7c4966ff23515d7a1bf8b6a035198e67001ac10a6a9d0d426c9875833"
     },
     "socrates-preflight-12": {
-      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\" --shard 12/12",
-      "fingerprint": "f4b9f303ffe44c0bcf0b088ce10595b6f8300bd567373deec9e359fb0f4b3bd6"
+      "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 12/12",
+      "fingerprint": "2d55fbe92cc78365d82d2d3d9a5615993c0f255002419866fdda233047540788"
     },
     "bash site/tools/ci/tasks.sh fusion-chromium": {
       "command": "bash site/tools/ci/tasks.sh fusion-chromium",
-      "fingerprint": "edfacd79baf37abe49252b1ede5b666b1e80cfc960e212bba64353832c1b2839"
+      "fingerprint": "5655c873d06bcd09796c7347f349c42bfc115d848a15323118ab9c7746fac728"
     },
     "node development/g12/test_auth_security.mjs \"$G12_STAGE\"": {
       "command": "node development/g12/test_auth_security.mjs \"$G12_STAGE\"",
-      "fingerprint": "5495b4c53cf58c17ba9f44c6876d6a368e496cb75ff52c61d34814034894b343"
+      "fingerprint": "7d1d9445ee45c7922fa4750c17ef8e34eeca2c2dc024b62d4c77bc65cfdb0856"
     },
     "python development/g12/test_browser.py \"$G12_STAGE\"/site/g12-preview \"$G12_SCREENSHOTS\"": {
-      "command": "python development/g12/test_browser.py \"$G12_STAGE\"/site/g12-preview \"$G12_SCREENSHOTS\"",
-      "fingerprint": "6abe8a7de01aefa7aa26196f32a73aacb558a4118013c368133a54142ae5ff6a"
+      "command": "python development/g12/test_browser.py \"$G12_STAGE\"/qa-reader \"$G12_SCREENSHOTS\"",
+      "fingerprint": "206675ba83c8a3f8e6098d841176a403b4742a49233c760f1ed43fea1ab728bc"
     },
     "python development/g12/test_ch3_browser.py \"$G12_STAGE\"/site/g12-preview": {
-      "command": "python development/g12/test_ch3_browser.py \"$G12_STAGE\"/site/g12-preview",
-      "fingerprint": "6bc229a61234907905e460153ffe59c8b6ab48efffb8ee44a48b51dcb386476c"
+      "command": "python development/g12/test_ch3_browser.py \"$G12_STAGE\"/qa-reader",
+      "fingerprint": "39c4afc95cd5765c84272880d2d56217acdaeb6bdb15b829957e824e8a89d8e1"
     },
     "python development/g12/test_ch4_browser.py \"$G12_STAGE\"/site/g12-preview": {
-      "command": "python development/g12/test_ch4_browser.py \"$G12_STAGE\"/site/g12-preview",
-      "fingerprint": "4c11bae15e9ee99b148736c45fbb2309446cd4555c0e343495b83bb0d81d409f"
+      "command": "python development/g12/test_ch4_browser.py \"$G12_STAGE\"/qa-reader",
+      "fingerprint": "da4c41fb6f5b0ce95609f6ae2cbc1f03db577ff9736b4175499edbf24a545982"
     },
     "python development/g12/test_ch5_browser.py \"$G12_STAGE\"/site/g12-preview": {
-      "command": "python development/g12/test_ch5_browser.py \"$G12_STAGE\"/site/g12-preview",
-      "fingerprint": "1468ea87acafc977486d9513c90c8f69312e6db6b25aa933c756f0055c36dca5"
+      "command": "python development/g12/test_ch5_browser.py \"$G12_STAGE\"/qa-reader",
+      "fingerprint": "09c97113784f91ec7e1529660f9b454eb9b410a04ea2d1895ea913051ef287cb"
     },
     "python development/g12/test_ch6_browser.py \"$G12_STAGE\"/site/g12-preview": {
-      "command": "python development/g12/test_ch6_browser.py \"$G12_STAGE\"/site/g12-preview",
-      "fingerprint": "ffacebc2768caa62d8a40d94f5a4f15e62de639cd639fc4a4ad7d6b2c126b8f6"
+      "command": "python development/g12/test_ch6_browser.py \"$G12_STAGE\"/qa-reader",
+      "fingerprint": "4b7558052eac2cc4451b4ceac0cf670d32ef04dfdc9e45be0841166463f7ac03"
     },
     "python development/g12/test_ch7_browser.py \"$G12_STAGE\"/site/g12-preview": {
-      "command": "python development/g12/test_ch7_browser.py \"$G12_STAGE\"/site/g12-preview",
-      "fingerprint": "fe9598b1bafa4124ab1bdac0937747b480133d6755242ae47fadfddec2ae761c"
+      "command": "python development/g12/test_ch7_browser.py \"$G12_STAGE\"/qa-reader",
+      "fingerprint": "85d3e0da3afb50547594e566ae35ef6d2b2b93b9a4e65e05f87c0daac4cc58fd"
     },
     "python development/g12/test_ch8_browser.py \"$G12_STAGE\"/site/g12-preview": {
-      "command": "python development/g12/test_ch8_browser.py \"$G12_STAGE\"/site/g12-preview",
-      "fingerprint": "b8af1602cd26866b3814bea4099a8c2adc1ed6f572aa962e7c973184e7846ac8"
+      "command": "python development/g12/test_ch8_browser.py \"$G12_STAGE\"/qa-reader",
+      "fingerprint": "e90fda92dc57973f5a30d697191668d4f717312ae0bb03a3f7abc3f829d3f2fd"
     },
     "python development/g12/test_ch9_browser.py \"$G12_STAGE\"/site/g12-preview": {
-      "command": "python development/g12/test_ch9_browser.py \"$G12_STAGE\"/site/g12-preview",
-      "fingerprint": "1243eec70343ebf800b399942cf93bf4626c886eee04bd07711fbd10ef670b7a"
+      "command": "python development/g12/test_ch9_browser.py \"$G12_STAGE\"/qa-reader",
+      "fingerprint": "2972d17864438183e0c9e2245d9807d9ad2b13ead3ac14740b3bfcef860ba324"
     },
     "python development/g12/test_ch10_browser.py \"$G12_STAGE\"/site/g12-preview": {
-      "command": "python development/g12/test_ch10_browser.py \"$G12_STAGE\"/site/g12-preview",
-      "fingerprint": "11a86ceea395c575a25965cff7212af2d032230fc91d933d3ce20268cd5e41b9"
+      "command": "python development/g12/test_ch10_browser.py \"$G12_STAGE\"/qa-reader",
+      "fingerprint": "62dfb9f782055ba526a80d5ebb14f53f76ea3dd7751618fef539fd70089b7cf3"
     },
     "python development/g12/test_ch11_browser.py \"$G12_STAGE\"/site/g12-preview": {
-      "command": "python development/g12/test_ch11_browser.py \"$G12_STAGE\"/site/g12-preview",
-      "fingerprint": "3e4167549468d5585f314c4334136c639402e328beafba0d67b4f492eebcbf4a"
+      "command": "python development/g12/test_ch11_browser.py \"$G12_STAGE\"/qa-reader",
+      "fingerprint": "8c7388a166f558f080e6ff9a2792089280b4cbcef98853636e6f77e7eb000637"
     },
     "python development/g12/test_ch12_browser.py \"$G12_STAGE\"/site/g12-preview": {
-      "command": "python development/g12/test_ch12_browser.py \"$G12_STAGE\"/site/g12-preview",
-      "fingerprint": "7041026807a0245543c3c6f81d9d57aa9c9f630b122ebf0c940bcab1ffa3a2b2"
+      "command": "python development/g12/test_ch12_browser.py \"$G12_STAGE\"/qa-reader",
+      "fingerprint": "38076019bfb7a12c3a2044baf4fc8ee311f277bfc618c89224cc49cc136bc1c0"
     },
     "python development/g12/test_euclid_examples.py \"$G12_STAGE\"/site/g12-preview": {
-      "command": "python development/g12/test_euclid_examples.py \"$G12_STAGE\"/site/g12-preview",
-      "fingerprint": "99e51e4dfd6ff94d21978c231559f9bd0051726fc617ca28075ee5b0d7b4532b"
+      "command": "python development/g12/test_euclid_examples.py \"$G12_STAGE\"/qa-reader",
+      "fingerprint": "ffa218ff89c9ace3b0b5afbf640666b2bb633e092677479835ab1441a82c2c74"
     },
     "python development/g12/test_examples_browser.py \"$G12_STAGE\"/site/g12-preview": {
-      "command": "python development/g12/test_examples_browser.py \"$G12_STAGE\"/site/g12-preview",
-      "fingerprint": "71035f580f9b2e61fa7ffa555934070752f3dc98149354b04e09f48923407fce"
+      "command": "python development/g12/test_examples_browser.py \"$G12_STAGE\"/qa-reader",
+      "fingerprint": "2d4b67513ce96aaaca340e817e03e529d7bf33020717985a499dbaaea07a5f0e"
     },
     "python development/g12/test_examples_batch02_browser.py \"$G12_STAGE\"/site/g12-preview": {
-      "command": "python development/g12/test_examples_batch02_browser.py \"$G12_STAGE\"/site/g12-preview",
-      "fingerprint": "a38b24cda918831f30d85271455d70fa764c675aa6f22fba6387c3f059d62461"
+      "command": "python development/g12/test_examples_batch02_browser.py \"$G12_STAGE\"/qa-reader",
+      "fingerprint": "f6bcfd459036bd6fcada6c1e6c8e326937b979b3c0f072721dcc0ae9d177c9ba"
     },
     "python development/g12/test_examples_batch03_browser.py \"$G12_STAGE\"/site/g12-preview": {
-      "command": "python development/g12/test_examples_batch03_browser.py \"$G12_STAGE\"/site/g12-preview",
-      "fingerprint": "6afd8db84b8df4ac387f73e5b3a2c941cf08583458ada34f59ba4316968c3e86"
+      "command": "python development/g12/test_examples_batch03_browser.py \"$G12_STAGE\"/qa-reader",
+      "fingerprint": "0370228fa55a393a4bc5e05c44d416b5202d1e40e94d191904cdb9100c86b1e3"
     },
     "python development/g12/test_cache.py \"$G12_STAGE\"/site/g12-preview": {
-      "command": "python development/g12/test_cache.py \"$G12_STAGE\"/site/g12-preview",
-      "fingerprint": "79e20598b34da2c01537480de8673d9a1933350df267a2d20424fd5bbb441045"
+      "command": "python development/g12/test_cache.py \"$G12_STAGE\"/qa-reader",
+      "fingerprint": "101508e380ee6ba29bd496587750a933a37ac1886de4112b54217713e58420e7"
     },
     "python development/g12/test_workshop.py \"$G12_STAGE\"/site/g12-preview \"$G12_SCREENSHOTS\"": {
-      "command": "python development/g12/test_workshop.py \"$G12_STAGE\"/site/g12-preview \"$G12_SCREENSHOTS\"",
-      "fingerprint": "b456a0240d607270e00c43e88699ae54fa87c2960f92e72c0246ee74e091842b"
+      "command": "python development/g12/test_workshop.py \"$G12_STAGE\"/qa-reader \"$G12_SCREENSHOTS\"",
+      "fingerprint": "1b9325d20a7755270d7321e2d660b6c148bf6af66a44d334d3f265fb62350d72"
     },
     "python development/g12/test_home_entry.py \"$G12_STAGE\"": {
       "command": "python development/g12/test_home_entry.py \"$G12_STAGE\"",
-      "fingerprint": "4143cf769a5fa9be1678c2b7cf6a13ee986f785421f0015a97a506a446cd89df"
+      "fingerprint": "d3644cdc4d61aca82ebb45cd6395b0757159e5957c78b2a1d350c26578e68824"
     },
     "node site/tools/test_cloudflare_release_browser.cjs --local \"$G12_STAGE\"": {
       "command": "node site/tools/test_cloudflare_release_browser.cjs --local \"$G12_STAGE\"",
@@ -1680,7 +1680,7 @@
     },
     "bash site/tools/ci/tasks.sh infinity-chromium": {
       "command": "bash site/tools/ci/tasks.sh infinity-chromium",
-      "fingerprint": "a4ca4c9bc9bcfdd8601f940df48bc9f8a93080ec515522c2065c5da14213c7b9"
+      "fingerprint": "17bdd2aeee762eb169ab4791f444980460c204577ddfbef0f4361e07735e7f46"
     }
   }
 }

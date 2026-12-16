@@ -10,7 +10,7 @@ self.addEventListener('install', event => event.waitUntil((async () => {
   const existed = await caches.has(CACHE);
   try {
     const current = await caches.open(CACHE);
-    // The complete reader, excluding exam PDFs and downloads, remains available offline.
+    // Only the approved reader manifest is staged. Never cache the teacher tree.
     const previous = (await caches.keys()).find(key => key.startsWith(PREFIX) && key !== CACHE);
     await fresh.stage(current, [...fresh.identity.keys()], previous && await caches.open(previous));
     await fresh.coordinate();
@@ -23,7 +23,7 @@ self.addEventListener('activate', event => event.waitUntil((async () => {
   // Initial registration, all scoped clients agreed, or the old clients closed.
   await self.clients.claim();
   for (const key of await caches.keys()) {
-    if (key.startsWith(PREFIX) && key !== CACHE) await caches.delete(key);
+    if (key.startsWith('samacheer-g12-preview-') && key !== CACHE) await caches.delete(key);
   }
 })()));
 self.addEventListener('fetch', event => {
