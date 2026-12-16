@@ -601,16 +601,36 @@ def extra_steps():
         2:[*inverse('A',a),*inverse('B',b),
            multiply(r'B^{-1}A^{-1}',[[-1,3],[0,-2]],[[4,3],[-1,0]],r'\frac16')]}
     a = [[4,3],[2,5]]
+    zero = matrix([[0,0],[0,0]])
+    identity = matrix([[1,0],[0,1]])
     extra['example-1.10']={
-        1:[multiply('A^2',a,a)],
+        1:[multiply('A^2',a,a),
+           dict(block(
+               "Substitute all four matrices. Multiply each entry by its scalar, then add in the same position. The identity contributes y only on the diagonal.",
+               "நான்கு அணிகளையும் பிரதியிடுக. ஒவ்வோர் உறுப்பையும் உரிய எண்ணளவால் பெருக்கி, ஒரே இடத்திலுள்ள உறுப்புகளைக் கூட்டுக. சமனி அணியால் முதன்மை மூலைவிட்டத்தில் மட்டும் y சேரும்.",
+               'A^2+xA+yI_2=O_2',
+               matrix([[22,27],[18,31]])+'+x'+matrix(a)+'+y'+identity+'='+zero,
+               matrix([['22+4x+y','27+3x'],['18+2x','31+5x+y']])+'='+zero),at=0,replaceCount=1)],
+        2:[block(
+            "Read the entries row by row. Both off-diagonal equations involve only x.",
+            "நிரை வாரியாக உறுப்புகளைப் படிக்க. மூலைவிட்டத்திற்கு வெளியே உள்ள இரு உறுப்புகளுக்கான சமன்பாடுகளிலும் x மட்டுமே உள்ளது.",
+            '22+4x+y=0','27+3x=0','18+2x=0','31+5x+y=0'),
+           block(
+            "Solve the upper right equation and check the lower left. Substitute into the upper left equation for y and verify the other diagonal entry.",
+            "மேல் வலது சமன்பாட்டைத் தீர்த்துக் கீழ் இடது சமன்பாட்டில் சரிபார்க்க. மேல் இடது சமன்பாட்டில் பிரதியிட்டு y காண்க. மற்ற மூலைவிட்ட உறுப்பையும் சரிபார்க்க.",
+            r'3x=-27\implies x=\frac{-27}{3}=-9',
+            '18+2(-9)=18-18=0',
+            '22+4(-9)+y=0',r'-14+y=0\implies y=14',
+            '31+5(-9)+14=31-45+14=0')],
         3:[block(
-            "The remaining two entries also vanish. Check that this square matrix has nonzero determinant before multiplying on the right by its inverse. Use associativity to cancel the rightmost pair.",
-            "எஞ்சிய இரு உறுப்புகளும் பூச்சியமாகின்றன. வலப்புறம் நேர்மாறு அணியால் பெருக்கும் முன் இச்சதுர அணியின் அணிக்கோவை பூச்சியமற்றதா எனச் சரிபார்க்க. சேர்ப்புப் பண்பால் வலப்புற இணையைச் சமனி அணியாக்குக.",
-            r'18+2(-9)=0,\quad31+5(-9)+14=0',
+            "The determinant is nonzero, so the inverse exists. Multiply the equation on the right by the inverse and use associativity.",
+            "அணிக்கோவை பூச்சியமல்ல என்பதால் நேர்மாறு உண்டு. சமன்பாட்டை வலப்புறம் நேர்மாறு அணியால் பெருக்கிச் சேர்ப்புப் பண்பைப் பயன்படுத்துக.",
             r'|A|=4(5)-3(2)=14\ne0',
+            r'(A^2-9A+14I_2)A^{-1}=O_2',
             r'A^2A^{-1}=A(AA^{-1})=AI_2=A',
+            r'A-9I_2+14A^{-1}=O_2',
             r'14A^{-1}=9I_2-A',
-            r'=9\begin{bmatrix}1&0\\0&1\end{bmatrix}-'+matrix(a))]}
+            '=9'+identity+'-'+matrix(a))]}
     extra['example-1.16']={
         1:[block("In echelon form each nonzero row has a different leading column. Count these rows to get the rank. Here all three diagonal entries are nonzero.",
                  "ஏறுபடி வடிவில் ஒவ்வொரு பூச்சியமற்ற நிரையின் முன்னுறுப்பும் வெவ்வேறு நிரலில் இருக்கும். இந்நிரைகளின் எண்ணிக்கையே அணித்தரம். இங்கு மூன்று மூலைவிட்ட உறுப்புகளும் பூச்சியமற்றவை.",
@@ -649,11 +669,6 @@ def extra_steps():
         r'a=\frac{100}{-6000}=-\frac1{60}',
         r'b=\frac{-7800}{-6000}=\frac{13}{10}',
         r'c=\frac{20000}{-6000}=-\frac{10}{3}'))
-    extra['example-1.10'][2]=[block(
-        "Use the upper right entry first because it contains only x. Then use the upper left entry for y.",
-        "மேல் வலது உறுப்பில் x மட்டுமே இருப்பதால் அதை முதலில் பயன்படுத்துக. பின் மேல் இடது உறுப்பிலிருந்து y காண்க.",
-        r'27+3x=0\ \Longrightarrow\ x=-27/3=-9',
-        r'22+4(-9)+y=0\ \Longrightarrow\ y=36-22=14')]
     extra['example-1.38']={2:[block(
         "The first row after addition has three equal entries. Factor this common value out without dividing by it, since it might be zero. A zero determinant leaves a free variable in this homogeneous system.",
         "கூட்டிய பின் முதல் நிரையின் மூன்று உறுப்புகளும் சமம். பொதுக் காரணி பூச்சியமாகவும் இருக்கலாம் என்பதால் அதனால் வகுக்காமல் வெளியே எடுக்க. இச்சமப்படித்தான தொகுப்பில் அணிக்கோவை பூச்சியமானால் கட்டற்ற மாறி உண்டு.",

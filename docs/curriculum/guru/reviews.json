@@ -531,18 +531,18 @@
   },
   "g12-ch1-ex1.6-q2-i": {
     "status": "repaired",
-    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
-    "sha256": "dc7fc8ab5865d5a6bbdd25d56244b12752b6a70caf78e240d599293aadf333c6"
+    "reason": "Split and group the final pivot, check by expansion and test its roots using the echelon ranks.",
+    "sha256": "6c8d630d7a8c7cce6748c00659e32e5d2059011b955dace0499c89f64335883a"
   },
   "g12-ch1-ex1.6-q2-ii": {
     "status": "repaired",
-    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
-    "sha256": "0f74e7b91dd5e6e8d2ec74942ff9845be6de1a742c3dbbb7361e376ae1e7f570"
+    "reason": "Split and group the final pivot, check by expansion and test its roots using the echelon ranks.",
+    "sha256": "561d6c0912deb715ae27059c82c432900e3cf73e8ef307abb0e0c52f2e5d2d42"
   },
   "g12-ch1-ex1.6-q2-iii": {
     "status": "repaired",
-    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
-    "sha256": "efe4f9a19f81c065cea212859a0573b8610714eb17231dba80e82f0a6b886d45"
+    "reason": "Split and group the final pivot, check by expansion and test its roots using the echelon ranks.",
+    "sha256": "141e9d004238aac910c838861a81c4dcf4740ccae92c27b35e2cd98e8088c084"
   },
   "g12-ch1-ex1.6-q3-i": {
     "status": "repaired",
@@ -581,8 +581,8 @@
   },
   "g12-ch1-ex1.7-q3": {
     "status": "repaired",
-    "reason": "Read the transformed equations in column order before interpreting or solving the system",
-    "sha256": "3feb4d0c99f297170ac5aa30972e97f51836d5c4599454fb6632bec92c69e918"
+    "reason": "Count C, H and O in ethane combustion, form the system in A, B, C, D order and verify the least positive solution.",
+    "sha256": "d2f335fccf1e1a0ce8ef8325aa20e833324014c281db56de8f893f4573a42767"
   },
   "g12-ch1-example-1.4": {
     "status": "repaired",
@@ -601,8 +601,8 @@
   },
   "g12-ch1-example-1.10": {
     "status": "repaired",
-    "reason": "The remaining two entries also vanish. Check that this square matrix has nonzero determinant before multiplying on the right by its inverse. Use associativity to cancel the rightmost pair.",
-    "sha256": "e62c8f9b39629b2c40224add55011f6931ed401d65c5d1b823b0089c46288dab"
+    "reason": "Substitute all matrices before expanding, solve and check all four entries, then justify the inverse.",
+    "sha256": "439e2a5e2056ce455005d43a001c5219d06c78c6c4aeda315c0f7890911cebd6"
   },
   "g12-ch1-example-1.13": {
     "status": "repaired",
@@ -731,8 +731,8 @@
   },
   "g12-ch1-example-1.39": {
     "status": "repaired",
-    "reason": "Read the transformed equations in column order before interpreting or solving the system",
-    "sha256": "c8d9e1551557cd9565be82f486e1f8af3c6ac04cbcde0612a494d97247251fee"
+    "reason": "Balance isoprene atom by atom in the original product order and halve the hydrogen row before elimination.",
+    "sha256": "8d6bb521d6eeae48d7106ad8af99daf924b29088b54fe0f33ad8ab1f7db212b3"
   },
   "g12-ch1-example-1.40": {
     "status": "repaired",

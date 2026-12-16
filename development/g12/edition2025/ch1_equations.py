@@ -168,6 +168,22 @@ def extend(extra):
         '4-5-1=-2',r'\frac{0}{-2}=\frac{-2}{-2}\ \Rightarrow\ 0=1',at=3)
     equations('ex1.6-q1-iv',3,'2x-y+z=2','0=0','0=0')
     solve('ex1.6-q1-iv',3,r'y=s,\quad z=t,\quad s,t\in\mathbb R','2x=2+s-t',r'x=\frac{2+s-t}{2}',replace=2,free=True)
+    for part in ('i', 'ii', 'iii'):
+        key = 'ex1.6-q2-' + part
+        add(key,2,
+            "Split «-k» as «-2k+k». Group the first two terms and the last two to expose the common factor «1-k».",
+            "«-k» ஐ «-2k+k» எனப் பிரிக்க. முதல் இரு உறுப்புகளையும் கடைசி இரு உறுப்புகளையும் தனித்தனியே தொகுத்தால் «1-k» என்ற பொதுக் காரணி கிடைக்கும்.",
+            '2-k-k^2=2-2k+k-k^2',
+            '=2(1-k)+k(1-k)',
+            '=(1-k)(2+k)',
+            '=(1-k)(k+2)=-(k-1)(k+2)', at=2,replace=2)
+        add(key,2,
+            "Expand to check. The last coefficient vanishes when either factor is zero. Check the ranks at these values before deciding consistency.",
+            "விரித்துச் சரிபார்க்க. இரு காரணிகளில் ஏதேனும் ஒன்று பூச்சியமானால் கடைசிக் கெழு பூச்சியமாகும். தீர்வு உண்டா என முடிவு செய்யும் முன் இம்மதிப்புகளில் அணிகளின் தரங்களைச் சரிபார்க்க.",
+            '(1-k)(k+2)=k+2-k^2-2k', '=2-k-k^2',
+            '(1-k)(k+2)=0',r'1-k=0\quad\lor\quad k+2=0',
+            r'k=1\quad\lor\quad k=-2', at=4)
+
     equations('ex1.6-q2-i',3,'x-2y+z=1','0=-3','0=0',at=5,replace=1)
     equations('ex1.6-q2-ii',3,'x-2y+kz=1','-2(k-1)y+(1-k)z=-3','-(k-1)(k+2)z=-k-2',at=4)
     solve('ex1.6-q2-ii',3,r'z=\frac{k+2}{(k-1)(k+2)}=\frac1{k-1}',
@@ -188,11 +204,35 @@ def extend(extra):
               r'y=\frac{47-45z}{15}=\frac{47}{15}-3z',r'2x=9-3y-5z=4z-\frac25',
               r'x=2z-\frac15',at=3 if free else 2,free=free)
 
-    equations('ex1.7-q3',3,'2a-d=0','2b-c-2d=0','-2c+3d=0')
+    def balance(key, reaction, counts, simplified, system, replace):
+        add(key,1,
+            "Give each substance a positive integer coefficient. A zero means that the substance contains no atoms of that element.",
+            "ஒவ்வொரு பொருளுக்கும் ஒரு நேர்ம முழு எண்ணைக் கெழுவாகக் கொடுக்க. ஒரு தனிமத்தின் அணுக்கள் ஒரு பொருளில் இல்லையெனில் அதன் எண்ணிக்கை பூச்சியம்.",
+            reaction, replace=replace)
+        labels = [('Carbon','கார்பன்'), ('Hydrogen','ஹைட்ரஜன்'), ('Oxygen','ஆக்சிஜன்')]
+        for (en,ta),count,reduced in zip(labels,counts,simplified,strict=True):
+            add(key,1,en,ta,count,reduced,at=replace)
+        add(key,1,
+            "Collect the three equalities. Subtract each right side from both sides to get the rows of the system in the order of the substances.",
+            "மூன்று சமன்பாடுகளையும் தொகுத்து எழுதுக. ஒவ்வொரு சமன்பாட்டிலும் இருபுறமும் வலப்பக்கக் கோவையைக் கழிக்க. பொருள்களின் வரிசையில் கெழுக்களை எழுதினால் அணியின் நிரைகள் கிடைக்கும்.",
+            *simplified,*system,at=replace)
+
+    balance('ex1.7-q3',
+            r'A\,\mathrm{C_2H_6}+B\,\mathrm{O_2}\longrightarrow C\,\mathrm{H_2O}+D\,\mathrm{CO_2}',
+            ['2A+0B=0C+D','6A+0B=2C+0D','0A+2B=C+2D'],
+            ['2A=D','6A=2C','2B=C+2D'],
+            ['2A-D=0','6A-2C=0','2B-C-2D=0'],3)
+    equations('ex1.7-q3',3,'2A-D=0','2B-C-2D=0','-2C+3D=0')
     add('ex1.7-q3',3,
-        "Choose d freely. For all four coefficients to be positive integers, d must be a positive multiple of four.",
-        "d கட்டற்ற மாறி. நான்கு கெழுக்களும் நேர்ம முழு எண்களாக அமைய d என்பது நான்கின் நேர்ம மடங்காக இருக்க வேண்டும்.",
-        r'c=\frac{3d}{2}',r'b=\frac{c+2d}{2}=\frac{7d}{4}',r'a=\frac d2',replace=3)
+        "Use D as the free variable. Since 7 and 4 have no common factor greater than 1, B is an integer only when D is a multiple of 4. Choose the smallest positive one.",
+        "D ஐக் கட்டற்ற மாறியாக எடுக்க. 7 மற்றும் 4 இன் மீப்பெரு பொது வகுத்தி 1 என்பதால் D ஆனது 4 இன் மடங்காக இருந்தால் மட்டுமே B முழு எண்ணாகும். மிகச் சிறிய நேர்ம மடங்கைத் தேர்க.",
+        r'C=\frac{3D}{2}', r'2B=C+2D=\frac{3D+4D}{2}',r'B=\frac{7D}{4}',r'A=\frac D2',
+        r'D=4\implies (A,B,C,D)=(2,7,6,4)',replace=4)
+    add('ex1.7-q3',4,
+        "Check carbon, hydrogen and oxygen in order on both sides.",
+        "கார்பன், ஹைட்ரஜன், ஆக்சிஜன் அணுக்களின் எண்ணிக்கையை வரிசையாக இருபுறமும் சரிபார்க்க.",
+        r'\mathrm{C}:\quad 2(2)=4',r'\mathrm{H}:\quad 6(2)=2(6)=12',
+        r'\mathrm{O}:\quad 2(7)=6+2(4)=14',at=1)
 
     equations('example-1.27',2,'x+5y+7z=13','17y+22z=27','199z=398')
     solve('example-1.27',2,r'z=\frac{398}{199}=2',r'y=\frac{27-22(2)}{17}=-1','x=13-5(-1)-7(2)=4',replace=1)
@@ -214,6 +254,11 @@ def extend(extra):
     solve('example-1.36',2,r'z=t,\quad t\in\mathbb R',r'y=\frac{8t}{7}',r'x=2t-3\left(\frac{8t}{7}\right)=-\frac{10t}{7}',free=True,replace=1)
     equations('example-1.37',2,'x+y-2z=0','y-z=0','z=0','0=0')
     solve('example-1.37',2,'y=z=0','x=-y+2z=0')
+    balance('example-1.39',
+            r'x_1\,\mathrm{C_5H_8}+x_2\,\mathrm{O_2}\longrightarrow x_3\,\mathrm{CO_2}+x_4\,\mathrm{H_2O}',
+            ['5x_1+0x_2=x_3+0x_4','8x_1+0x_2=0x_3+2x_4','0x_1+2x_2=2x_3+x_4'],
+            ['5x_1=x_3','8x_1=2x_4','2x_2=2x_3+x_4'],
+            ['5x_1-x_3=0','8x_1-2x_4=0',r'\xrightarrow{\div 2}\ 4x_1-x_4=0','2x_2-2x_3-x_4=0'],1)
     equations('example-1.39',3,'4x_1-x_4=0','2x_2-2x_3-x_4=0','-4x_3+5x_4=0')
     add('example-1.39',3,
         "Let the free coefficient be positive. The first equation requires a multiple of four, so choose the smallest one.",
