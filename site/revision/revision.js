@@ -5,6 +5,7 @@
   const grade=Number(url.searchParams.get('grade')), chapter=Number(url.searchParams.get('chapter'));
   const senior=grade===12;
   const zenPilot=grade===9&&chapter===1;
+  if(zenPilot)document.body.classList.add('g9-ch1-revision-zen');
   let lang=url.searchParams.get('lang')==='ta'?'ta':'en';
   const t=(en,ta)=>lang==='ta'?ta:en;
   const key='g'+grade+(chapter?'-ch'+chapter:'');
@@ -414,16 +415,18 @@
     document.querySelector('.brand').href=home.href;
     toggle.previousElementSibling.textContent=t('EN','தமிழ்');
     toggle.textContent=t('தமிழ்','EN');
+    document.querySelector('.pilot-revision-crumb')?.remove();
     const nav=el('nav'),name=t('Formulas & Revision','சூத்திரங்களும் மீள்பார்வையும்');
     nav.append(link(t('Class '+grade,grade+' ஆம் வகுப்பு'),lesson(senior?'#home':'?class='+grade)));
     if(chapter)nav.append(link(t('Chapter '+chapter,'அத்தியாயம் '+chapter),lesson(senior?'#chapter-'+chapter:'?class='+grade+'&chapter='+key)),link(t('Revision','மீள்பார்வை'),revision()));
     nav.setAttribute('aria-label',t('Breadcrumb','வழித்தடம்'));
+    if(zenPilot){nav.className='pilot-revision-crumb';nav.lastElementChild?.remove();document.querySelector('.bar').insertBefore(nav,document.querySelector('.lang-switch'));}
     const title=chapter?data.title[lang]:name;
     document.title=title+' · Samacheer Maths';
     const heading=el('div','','heading'),names=el('div');
     names.append(el('h1',title));
     if(chapter){heading.append(emblem(chapter));names.append(el('span',name))}
-    heading.append(names);sheet.replaceChildren(nav,heading);
+    heading.append(names);if(zenPilot)sheet.replaceChildren(heading);else sheet.replaceChildren(nav,heading);
     if(!chapter){
       const list=el('div','','directory');
       for(const entry of data){
@@ -477,6 +480,7 @@
       render();jump();
     });
     render();await document.fonts.ready;fit();jump();
+    if(zenPilot){const header=document.querySelector('header');let y=window.scrollY;window.addEventListener('scroll',()=>{const next=window.scrollY;if(next<12||next<y-4)header.classList.remove('pilot-bar-hidden');else if(next>56&&next>y+6&&!header.contains(document.activeElement))header.classList.add('pilot-bar-hidden');if(Math.abs(next-y)>4||next<12)y=next;},{passive:true});header.addEventListener('focusin',()=>header.classList.remove('pilot-bar-hidden'));}
     addEventListener('resize',fit);
     let measure;
     new ResizeObserver(()=>{
