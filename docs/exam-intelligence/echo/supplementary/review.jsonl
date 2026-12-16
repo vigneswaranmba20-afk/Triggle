@@ -39,7 +39,6 @@
 {"question":"tn-dge-g12-2025-jun-supp-maths-q40","classification":"VARIANT","basis":"The set, operation law and requested calculation differ.","item":"g12-ch12-ex12.1-q3"}
 {"question":"tn-dge-g12-2025-jun-supp-maths-q47-a","classification":"VARIANT","basis":"The table, support and probability expressions differ.","item":"g12-ch11-ex11.2-q6-i"}
 {"question":"tn-dge-g12-2025-jun-supp-maths-q47-b","classification":"VARIANT","basis":"The ellipse coefficients and additional directrix/latus-rectum requests in retrieved items differ.","item":"g12-ch5-example-5.23"}
-{"question":"tn-dge-g12-2026-jul-supp-maths-q11","classification":"VARIANT","basis":"The exam evaluates the determinant of the adjugate of AB. The exercise uses an iterated adjugate with different givens.","item":"g12-ch1-ex1.1-q10"}
 {"question":"tn-dge-g12-2026-jul-supp-maths-q12","classification":"VARIANT","basis":"Different complex expression and choices, despite sharing a principal-argument value.","item":"g12-ch2-ex2.9-q20"}
 {"question":"tn-dge-g12-2026-jul-supp-maths-q16","classification":"VARIANT","basis":"The unknown component and one given vector differ.","item":"g12-ch6-example-6.15"}
 {"question":"tn-dge-g12-2026-jul-supp-maths-q18","classification":"NO_MATCH","basis":"No exercise MCQ identified with the four printed differential claims."}

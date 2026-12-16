@@ -2,12 +2,17 @@
 
 // Only canonical data-only updates may use Express. The same versioned release
 // bank defines every route; there are no handwritten exercise-ID ranges.
+const fs = require('node:fs');
 const assert = require('node:assert/strict');
 const path = require('node:path');
 const {execFileSync} = require('node:child_process');
 const {socratesFigurePlacement} = require('../../../development/g12/web/socrates-ch6.js');
 const root = path.resolve(__dirname,'../../..');
 const dataPath = 'development/g12/web/socrates-ch6-data.js';
+const reviewRegistry = JSON.parse(fs.readFileSync(path.join(root, 'development/g12/review_registry.json'), 'utf8'));
+const teacherLockedChapters = new Set(Object.entries(reviewRegistry.chapters || {})
+  .filter(([, entry]) => entry.accessStatus === 'public' && entry.reviewStatus === 'reviewed' && entry.reviewedByRole === 'teacher')
+  .map(([chapter]) => Number(chapter)));
 const prefix = 'window.SocratesGrade12 = ';
 const suffix = ';\n';
 const pilot = 'g12-ch6-ex6.1-q9';
@@ -53,11 +58,16 @@ function dataDocument(text) {
     } else {
       assert(!Object.hasOwn(row,'key'), 'New official key requires independent provenance review');
       const whole=evidence.exact.filter(e=>!evidence.mcq||e.marks===1);
-      if (whole.length) {
-        assert(whole.some(e=>same(e,row.historical)) && row.historical.marks===total,
+      if (Object.hasOwn(row,'historical')) {
+        assert(whole.length && whole.some(e=>same(e,row.historical)) && row.historical.marks===total,
           'Historical total must match a whole-question ECHO exact match: '+id);
+      } else if (whole.length) {
+        // Teacher-locked public chapters cannot mutate canonical SOCRATES solutions
+        // when newly verified ECHO exam occurrences are added post-approval.
+        assert(teacherLockedChapters.has(evidence.chapter),
+          'Historical total must match a whole-question ECHO exact match: '+id);
+        assert(evidence.mcq||[2,3,5].includes(total), 'Unsupported suggested marks: '+id);
       } else {
-        assert(!Object.hasOwn(row,'historical'), 'No whole-question exact exam match: '+id);
         assert(evidence.mcq||[2,3,5].includes(total), 'Unsupported suggested marks: '+id);
       }
     }

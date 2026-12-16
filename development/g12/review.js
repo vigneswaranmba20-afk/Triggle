@@ -59,7 +59,7 @@ window.G12Review = (() => {
   }
   function guard(id) {
     if(registry.privateBuild || id==='home' || reviewed.has(id))return false;
-    const route=id.match(/^(?:chapter-|examples-|ex-|practice\/)(\d+)(?:\.\d+)?$/);
+    const route=id.match(/^(?:chapter-|examples-|ex-|practice\/|exam-questions-)(\d+)(?:\.\d+|\/marks-\d+)?$/);
     if(route && registry.public.includes(Number(route[1])))return false;
     open(location.search+location.hash);
     return true;

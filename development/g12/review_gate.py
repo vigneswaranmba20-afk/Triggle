@@ -67,6 +67,7 @@ def partition(out, rows):
         icon-192.png icon-512.png tamil.woff2 Tamil-font-license.txt matrix-concepts.css
         media-language-policy.js g12-question-header.js g12-question-header.css
         echo.css echo-index.js textbook-references.js socrates-ch6.js worked-example-layout.js
+        exam-questions.css exam-questions.js
         origami.css origami.js ver-glyph.js jade.css jade.js infinity.css infinity.js socrates-study.css
         socrates-study.js revision/index.html revision/flow.js revision/notebook.js
         revision/revision.css revision/revision.js revision/g12.json""".split())
