@@ -184,7 +184,6 @@
         (showGrade12Directory?'<button type="button" class="discover-class-option" data-g12-directory aria-pressed="false">'+escapeHtml(t.class)+' 12</button>':'')+'</div>'+
         '<section class="discover-directory-list" aria-label="'+escapeHtml(t.allChapters)+'">'+
         '<div class="discover-chapter-grid" data-chapter-grid>'+g.chapters.map(c=>chapterCard({grade:g.grade,chapter:c})).join('')+'</div></section>'+
-        '<a class="revision-entry" href="./revision/index.html?grade='+g.grade+'&amp;lang='+lang+'">'+(lang==='ta'?'சூத்திரங்களும் மீள்பார்வையும்':'Formulas &amp; Revision')+' →</a>'+
         '</div>';
     }
     root.innerHTML=body;
