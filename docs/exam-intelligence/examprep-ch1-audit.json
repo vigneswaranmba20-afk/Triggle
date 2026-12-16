@@ -1,0 +1,1291 @@
+{
+  "schemaVersion": "1.0.0",
+  "scope": "Grade 12 Mathematics · Chapter 1 — Applications of Matrices and Determinants",
+  "canonicalCorpusFingerprint": "535fbf72576c573a8523a9663bcb5850b3588b56e2262d93882486d613feceff",
+  "cloudSource": {
+    "requestedFileName": "12th public Questions TM",
+    "status": "BLOCKED_NOT_FOUND_IN_CONNECTED_DRIVE",
+    "checkedDriveAccount": "rajeswaranvigneswaran@gmail.com",
+    "totalAccessibleDriveItemsAudited": 104,
+    "notes": "Exhaustively searched all 104 accessible files across My Drive, all 12 folders, Shared with me, Recent, Starred, Trash (0 B) and Shared Drives. No file named '12th public Questions TM' (with or without .pdf) exists in accessible Google Drive storage. Audit and marks-wise question bank are strictly backed by verified official 2022-2026 TNDGE papers; no fictional or substituted source data is used."
+  },
+  "summary": {
+    "canonicalCh1Total": 131,
+    "canonicalExercisesAndMcqs": 91,
+    "canonicalWorkedExamples": 40,
+    "officialTndgePapersAudited": 8,
+    "officialTndgeCh1QuestionsExtracted": 40,
+    "classificationCounts": {
+      "VERIFIED_EXACT": 31,
+      "VERIFIED_EQUIVALENT": 0,
+      "RELATED_VARIANT": 6,
+      "AMBIGUOUS": 0,
+      "UNMATCHED": 3
+    },
+    "existingCorrectTagsRetained": 28,
+    "newlyAddedVerifiedTags": 3,
+    "correctedMisdispositions": 1,
+    "duplicateOccurrencesDetected": 0,
+    "publishedExactOccurrences": 31,
+    "uniqueCanonicalQuestionsTagged": 28,
+    "canonicalSocratesExamModeReused": 27,
+    "canonicalFallbackSolutionReused": 1,
+    "newSolutionsGenerated": 0,
+    "canonicalReusePercent": 100.0,
+    "marksCategoryUniqueCounts": {
+      "1": 10,
+      "2": 5,
+      "3": 6,
+      "5": 7
+    }
+  },
+  "tagRepairs": [
+    {
+      "action": "added_and_corrected_misdisposition",
+      "questionId": "tn-dge-g12-2026-jul-supp-maths-q11",
+      "canonicalItemId": "g12-ch1-ex1.8-q6",
+      "sitting": "July 2026 · Supplementary · Q11 · 1 Mark",
+      "before": "Erroneously dispositioned as VARIANT against g12-ch1-ex1.1-q10 in docs/exam-intelligence/echo/supplementary/review.jsonl; no tag on g12-ch1-ex1.8-q6.",
+      "after": "Verified EXACT match to g12-ch1-ex1.8-q6 (supplementary-bilingual-page-comparison; paper p. 4 vs 2025 EN PDF p. 56 / TA PDF p. 62)."
+    },
+    {
+      "action": "added_missing_occurrence",
+      "questionId": "tn-dge-g12-2022-may-maths-q06",
+      "canonicalItemId": "g12-ch1-ex1.8-q16",
+      "sitting": "May 2022 · Public Exam · Q6 · 1 Mark",
+      "before": "Only March 2025 Q6 tagged on g12-ch1-ex1.8-q16; May 2022 sitting was outside the March 2023-2026 review.",
+      "after": "Verified EXACT match added to g12-ch1-ex1.8-q16 (bilingual-page-comparison; paper PDF p. 87 / crop p. 3 vs 2025 EN PDF p. 57 / TA PDF p. 63; reordered identical choices {17,14,19,21})."
+    },
+    {
+      "action": "added_missing_occurrence",
+      "questionId": "tn-dge-g12-2022-may-maths-q32",
+      "canonicalItemId": "g12-ch1-example-1.22",
+      "sitting": "May 2022 · Public Exam · Q32 · 3 Marks",
+      "before": "Untagged (queued in docs/exam-intelligence/echo/review-queue.jsonl).",
+      "after": "Verified EXACT match added to g12-ch1-example-1.22 (bilingual-page-comparison; paper PDF p. 94 / crop p. 10 vs 2025 EN PDF p. 39 / TA PDF p. 42)."
+    }
+  ],
+  "marksCategories": {
+    "1": [
+      {
+        "canonicalItemId": "g12-ch1-ex1.8-q1",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2026-jul-supp-maths-q01",
+            "sitting": "tn-dge-g12-2026-jul-supp",
+            "sessionEn": "July 2026",
+            "sessionTa": "ஜூலை 2026",
+            "examType": "supplementary",
+            "number": "1",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-ex1.8-q11",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2024-jul-supp-maths-q06",
+            "sitting": "tn-dge-g12-2024-jul-supp",
+            "sessionEn": "July 2024",
+            "sessionTa": "ஜூலை 2024",
+            "examType": "supplementary",
+            "number": "6",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-ex1.8-q12",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2024-mar-maths-q13",
+            "sitting": "tn-dge-g12-2024-mar",
+            "sessionEn": "March 2024",
+            "sessionTa": "மார்ச் 2024",
+            "examType": "regular",
+            "number": "13",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-ex1.8-q15",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2025-jun-supp-maths-q01",
+            "sitting": "tn-dge-g12-2025-jun-supp",
+            "sessionEn": "June 2025",
+            "sessionTa": "ஜூன் 2025",
+            "examType": "supplementary",
+            "number": "1",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-ex1.8-q16",
+        "occurrenceCount": 2,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2025-mar-maths-q06",
+            "sitting": "tn-dge-g12-2025-mar",
+            "sessionEn": "March 2025",
+            "sessionTa": "மார்ச் 2025",
+            "examType": "regular",
+            "number": "6",
+            "marks": 1
+          },
+          {
+            "questionId": "tn-dge-g12-2022-may-maths-q06",
+            "sitting": "tn-dge-g12-2022-may",
+            "sessionEn": "May 2022",
+            "sessionTa": "மே 2022",
+            "examType": "regular",
+            "number": "6",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-ex1.8-q2",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2026-mar-maths-q01",
+            "sitting": "tn-dge-g12-2026-mar",
+            "sessionEn": "March 2026",
+            "sessionTa": "மார்ச் 2026",
+            "examType": "regular",
+            "number": "1",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-ex1.8-q21",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2026-mar-maths-q02",
+            "sitting": "tn-dge-g12-2026-mar",
+            "sessionEn": "March 2026",
+            "sessionTa": "மார்ச் 2026",
+            "examType": "regular",
+            "number": "2",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-ex1.8-q5",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2024-jul-supp-maths-q13",
+            "sitting": "tn-dge-g12-2024-jul-supp",
+            "sessionEn": "July 2024",
+            "sessionTa": "ஜூலை 2024",
+            "examType": "supplementary",
+            "number": "13",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-ex1.8-q6",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2026-jul-supp-maths-q11",
+            "sitting": "tn-dge-g12-2026-jul-supp",
+            "sessionEn": "July 2026",
+            "sessionTa": "ஜூலை 2026",
+            "examType": "supplementary",
+            "number": "11",
+            "marks": 1
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-ex1.8-q9",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2024-mar-maths-q19",
+            "sitting": "tn-dge-g12-2024-mar",
+            "sessionEn": "March 2024",
+            "sessionTa": "மார்ச் 2024",
+            "examType": "regular",
+            "number": "19",
+            "marks": 1
+          }
+        ]
+      }
+    ],
+    "2": [
+      {
+        "canonicalItemId": "g12-ch1-ex1.1-q9",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2024-jul-supp-maths-q25",
+            "sitting": "tn-dge-g12-2024-jul-supp",
+            "sessionEn": "July 2024",
+            "sessionTa": "ஜூலை 2024",
+            "examType": "supplementary",
+            "number": "25",
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-ex1.2-q1-ii",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2024-mar-maths-q27",
+            "sitting": "tn-dge-g12-2024-mar",
+            "sessionEn": "March 2024",
+            "sessionTa": "மார்ச் 2024",
+            "examType": "regular",
+            "number": "27",
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-example-1.11",
+        "occurrenceCount": 3,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2026-jul-supp-maths-q21",
+            "sitting": "tn-dge-g12-2026-jul-supp",
+            "sessionEn": "July 2026",
+            "sessionTa": "ஜூலை 2026",
+            "examType": "supplementary",
+            "number": "21",
+            "marks": 2
+          },
+          {
+            "questionId": "tn-dge-g12-2025-jun-supp-maths-q21",
+            "sitting": "tn-dge-g12-2025-jun-supp",
+            "sessionEn": "June 2025",
+            "sessionTa": "ஜூன் 2025",
+            "examType": "supplementary",
+            "number": "21",
+            "marks": 2
+          },
+          {
+            "questionId": "tn-dge-g12-2023-mar-maths-q28",
+            "sitting": "tn-dge-g12-2023-mar",
+            "sessionEn": "March 2023",
+            "sessionTa": "மார்ச் 2023",
+            "examType": "regular",
+            "number": "28",
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-example-1.4",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2026-mar-maths-q21",
+            "sitting": "tn-dge-g12-2026-mar",
+            "sessionEn": "March 2026",
+            "sessionTa": "மார்ச் 2026",
+            "examType": "regular",
+            "number": "21",
+            "marks": 2
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-example-1.6",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2025-mar-maths-q21",
+            "sitting": "tn-dge-g12-2025-mar",
+            "sessionEn": "March 2025",
+            "sessionTa": "மார்ச் 2025",
+            "examType": "regular",
+            "number": "21",
+            "marks": 2
+          }
+        ]
+      }
+    ],
+    "3": [
+      {
+        "canonicalItemId": "g12-ch1-ex1.1-q3",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2023-mar-maths-q37",
+            "sitting": "tn-dge-g12-2023-mar",
+            "sessionEn": "March 2023",
+            "sessionTa": "மார்ச் 2023",
+            "examType": "regular",
+            "number": "37",
+            "marks": 3
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-ex1.3-q1-i",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2025-mar-maths-q31",
+            "sitting": "tn-dge-g12-2025-mar",
+            "sessionEn": "March 2025",
+            "sessionTa": "மார்ச் 2025",
+            "examType": "regular",
+            "number": "31",
+            "marks": 3
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-ex1.3-q1-ii",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2025-jun-supp-maths-q31",
+            "sitting": "tn-dge-g12-2025-jun-supp",
+            "sessionEn": "June 2025",
+            "sessionTa": "ஜூன் 2025",
+            "examType": "supplementary",
+            "number": "31",
+            "marks": 3
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-ex1.4-q1-i",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2026-jul-supp-maths-q31",
+            "sitting": "tn-dge-g12-2026-jul-supp",
+            "sessionEn": "July 2026",
+            "sessionTa": "ஜூலை 2026",
+            "examType": "supplementary",
+            "number": "31",
+            "marks": 3
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-example-1.18",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2026-mar-maths-q31",
+            "sitting": "tn-dge-g12-2026-mar",
+            "sessionEn": "March 2026",
+            "sessionTa": "மார்ச் 2026",
+            "examType": "regular",
+            "number": "31",
+            "marks": 3
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-example-1.22",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2022-may-maths-q32",
+            "sitting": "tn-dge-g12-2022-may",
+            "sessionEn": "May 2022",
+            "sessionTa": "மே 2022",
+            "examType": "regular",
+            "number": "32",
+            "marks": 3
+          }
+        ]
+      }
+    ],
+    "5": [
+      {
+        "canonicalItemId": "g12-ch1-ex1.3-q1-iii",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2024-jul-supp-maths-q41-a",
+            "sitting": "tn-dge-g12-2024-jul-supp",
+            "sessionEn": "July 2024",
+            "sessionTa": "ஜூலை 2024",
+            "examType": "supplementary",
+            "number": "41A",
+            "marks": 5
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-ex1.4-q1-iv",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2024-mar-maths-q47-b",
+            "sitting": "tn-dge-g12-2024-mar",
+            "sessionEn": "March 2024",
+            "sessionTa": "மார்ச் 2024",
+            "examType": "regular",
+            "number": "47B",
+            "marks": 5
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-ex1.5-q4",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2023-mar-maths-q44-a",
+            "sitting": "tn-dge-g12-2023-mar",
+            "sessionEn": "March 2023",
+            "sessionTa": "மார்ச் 2023",
+            "examType": "regular",
+            "number": "44A",
+            "marks": 5
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-ex1.7-q2-ii",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2026-jul-supp-maths-q47-b",
+            "sitting": "tn-dge-g12-2026-jul-supp",
+            "sessionEn": "July 2026",
+            "sessionTa": "ஜூலை 2026",
+            "examType": "supplementary",
+            "number": "47B",
+            "marks": 5
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-example-1.23",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2026-mar-maths-q41-a",
+            "sitting": "tn-dge-g12-2026-mar",
+            "sessionEn": "March 2026",
+            "sessionTa": "மார்ச் 2026",
+            "examType": "regular",
+            "number": "41A",
+            "marks": 5
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-example-1.25",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2025-mar-maths-q41-a",
+            "sitting": "tn-dge-g12-2025-mar",
+            "sessionEn": "March 2025",
+            "sessionTa": "மார்ச் 2025",
+            "examType": "regular",
+            "number": "41A",
+            "marks": 5
+          }
+        ]
+      },
+      {
+        "canonicalItemId": "g12-ch1-example-1.27",
+        "occurrenceCount": 1,
+        "occurrences": [
+          {
+            "questionId": "tn-dge-g12-2025-jun-supp-maths-q41-a",
+            "sitting": "tn-dge-g12-2025-jun-supp",
+            "sessionEn": "June 2025",
+            "sessionTa": "ஜூன் 2025",
+            "examType": "supplementary",
+            "number": "41A",
+            "marks": 5
+          }
+        ]
+      }
+    ]
+  },
+  "officialCh1QuestionAudit": [
+    {
+      "questionId": "tn-dge-g12-2022-may-maths-q06",
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "sessionEn": "May 2022",
+      "sessionTa": "மே 2022",
+      "examType": "regular",
+      "questionNumber": "6",
+      "marks": 1,
+      "pdfPages": [
+        87
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.8-q16",
+      "canonicalTask": "tn-dge-g12-2022-may-maths-q06",
+      "method": "bilingual-page-comparison",
+      "comparison": "Same matrix A=[[2,3],[5,-2]], equation lambda*A^(-1)=A, target lambda and identical four choices {17, 14, 19, 21} (reordered as 19, 17, 21, 14) in both English and Tamil.",
+      "canonicalSuggestedMarks": 1,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2022-may-maths-q18",
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "sessionEn": "May 2022",
+      "sessionTa": "மே 2022",
+      "examType": "regular",
+      "questionNumber": "18",
+      "marks": 1,
+      "pdfPages": [
+        91
+      ],
+      "classification": "RELATED_VARIANT",
+      "canonicalItemId": "g12-ch1-ex1.8-q20",
+      "comparison": "Rewrites the four statements of Ex 1.8 Q20 ('which are correct?' with compound choices) into 'which one is incorrect?' with single-statement choices.",
+      "reusesCanonicalExamModeSolution": false
+    },
+    {
+      "questionId": "tn-dge-g12-2022-may-maths-q31",
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "sessionEn": "May 2022",
+      "sessionTa": "மே 2022",
+      "examType": "regular",
+      "questionNumber": "31",
+      "marks": 3,
+      "pdfPages": [
+        94
+      ],
+      "classification": "RELATED_VARIANT",
+      "canonicalItemId": "g12-ch1-ex1.2-q2-ii",
+      "comparison": "Same 4x3 matrix, but exam states rank 3 ('Show that the rank ... is 3') and leaves method open whereas Ex 1.2 Q2(ii) asks to find the rank by row reduction.",
+      "reusesCanonicalExamModeSolution": false
+    },
+    {
+      "questionId": "tn-dge-g12-2022-may-maths-q32",
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "sessionEn": "May 2022",
+      "sessionTa": "மே 2022",
+      "examType": "regular",
+      "questionNumber": "32",
+      "marks": 3,
+      "pdfPages": [
+        94
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-example-1.22",
+      "canonicalTask": "tn-dge-g12-2022-may-maths-q32",
+      "method": "bilingual-page-comparison",
+      "comparison": "Verbatim bilingual prompt, identical system 5x+2y=3, 3x+2y=5 and matrix inversion method.",
+      "canonicalSuggestedMarks": 2,
+      "marksDifferFromCanonicalSuggested": true,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2022-may-maths-q41-a",
+      "paperId": "tn-dge-g12-2022-may-maths",
+      "sessionEn": "May 2022",
+      "sessionTa": "மே 2022",
+      "examType": "regular",
+      "questionNumber": "41A",
+      "marks": 5,
+      "pdfPages": [
+        96
+      ],
+      "classification": "RELATED_VARIANT",
+      "canonicalItemId": "g12-ch1-ex1.6-q1-ii",
+      "comparison": "Same 3-equation linear system, but exam asks why Cramer's rule is not applicable rather than testing consistency and solving by rank method.",
+      "reusesCanonicalExamModeSolution": false
+    },
+    {
+      "questionId": "tn-dge-g12-2023-mar-maths-q01",
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "sessionEn": "March 2023",
+      "sessionTa": "மார்ச் 2023",
+      "examType": "regular",
+      "questionNumber": "1",
+      "marks": 1,
+      "pdfPages": [
+        18
+      ],
+      "classification": "UNMATCHED",
+      "canonicalItemId": null,
+      "comparison": "Conceptual rank invertibility MCQ (rho(A)=n) with no exact textbook exercise/example counterpart.",
+      "reusesCanonicalExamModeSolution": false
+    },
+    {
+      "questionId": "tn-dge-g12-2023-mar-maths-q13",
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "sessionEn": "March 2023",
+      "sessionTa": "மார்ச் 2023",
+      "examType": "regular",
+      "questionNumber": "13",
+      "marks": 1,
+      "pdfPages": [
+        20
+      ],
+      "classification": "RELATED_VARIANT",
+      "canonicalItemId": "g12-ch1-ex1.8-q1",
+      "comparison": "Uses |adj(adj A)|=|A|^16 (order 5) instead of Ex 1.8 Q1's exponent 9 (order 4).",
+      "reusesCanonicalExamModeSolution": false
+    },
+    {
+      "questionId": "tn-dge-g12-2023-mar-maths-q28",
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "sessionEn": "March 2023",
+      "sessionTa": "மார்ச் 2023",
+      "examType": "regular",
+      "questionNumber": "28",
+      "marks": 2,
+      "pdfPages": [
+        23
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-example-1.11",
+      "canonicalTask": "tn-dge-g12-2023-mar-maths-q28",
+      "method": "march-bilingual-page-comparison",
+      "comparison": "The bilingual paper and textbook give the same mathematical data, conditions and requested result.",
+      "canonicalSuggestedMarks": 2,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2023-mar-maths-q37",
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "sessionEn": "March 2023",
+      "sessionTa": "மார்ச் 2023",
+      "examType": "regular",
+      "questionNumber": "37",
+      "marks": 3,
+      "pdfPages": [
+        25
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.1-q3",
+      "canonicalTask": "tn-dge-g12-2023-mar-maths-q37",
+      "method": "march-bilingual-page-comparison",
+      "comparison": "The bilingual paper and textbook give the same mathematical data, conditions and requested result.",
+      "canonicalSuggestedMarks": 3,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2023-mar-maths-q44-a",
+      "paperId": "tn-dge-g12-2023-mar-maths",
+      "sessionEn": "March 2023",
+      "sessionTa": "மார்ச் 2023",
+      "examType": "regular",
+      "questionNumber": "44A",
+      "marks": 5,
+      "pdfPages": [
+        27
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.5-q4",
+      "canonicalTask": "tn-dge-g12-2023-mar-maths-q44-a",
+      "method": "march-bilingual-page-comparison",
+      "comparison": "The bilingual paper and textbook give the same mathematical data, conditions and requested result.",
+      "canonicalSuggestedMarks": 5,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2024-jul-supp-maths-q06",
+      "paperId": "tn-dge-g12-2024-jul-supp-maths",
+      "sessionEn": "July 2024",
+      "sessionTa": "ஜூலை 2024",
+      "examType": "supplementary",
+      "questionNumber": "6",
+      "marks": 1,
+      "pdfPages": [
+        3
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.8-q11",
+      "canonicalTask": "tn-dge-g12-2024-jul-supp-maths-q06",
+      "method": "supplementary-bilingual-page-comparison",
+      "comparison": "Same symmetry of AᵀA⁻¹ and four matrix expressions for A².",
+      "canonicalSuggestedMarks": 1,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2024-jul-supp-maths-q13",
+      "paperId": "tn-dge-g12-2024-jul-supp-maths",
+      "sessionEn": "July 2024",
+      "sessionTa": "ஜூலை 2024",
+      "examType": "supplementary",
+      "questionNumber": "13",
+      "marks": 1,
+      "pdfPages": [
+        4
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.8-q5",
+      "canonicalTask": "tn-dge-g12-2024-jul-supp-maths-q13",
+      "method": "supplementary-bilingual-page-comparison",
+      "comparison": "Same matrix [[7,3],[4,2]], expression 9I₂−A and all four options.",
+      "canonicalSuggestedMarks": 1,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2024-jul-supp-maths-q25",
+      "paperId": "tn-dge-g12-2024-jul-supp-maths",
+      "sessionEn": "July 2024",
+      "sessionTa": "ஜூலை 2024",
+      "examType": "supplementary",
+      "questionNumber": "25",
+      "marks": 2,
+      "pdfPages": [
+        7
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.1-q9",
+      "canonicalTask": "tn-dge-g12-2024-jul-supp-maths-q25",
+      "method": "supplementary-bilingual-page-comparison",
+      "comparison": "All nine entries of adj(A) match and both ask for A⁻¹.",
+      "canonicalSuggestedMarks": 2,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2024-jul-supp-maths-q31",
+      "paperId": "tn-dge-g12-2024-jul-supp-maths",
+      "sessionEn": "July 2024",
+      "sessionTa": "ஜூலை 2024",
+      "examType": "supplementary",
+      "questionNumber": "31",
+      "marks": 3,
+      "pdfPages": [
+        8
+      ],
+      "classification": "RELATED_VARIANT",
+      "canonicalItemId": "g12-ch1-ex1.2-q2-iii",
+      "comparison": "Same matrix and rank, but Ex 1.2 Q2(iii) mandates row reduction while the paper leaves the method open.",
+      "reusesCanonicalExamModeSolution": false
+    },
+    {
+      "questionId": "tn-dge-g12-2024-jul-supp-maths-q41-a",
+      "paperId": "tn-dge-g12-2024-jul-supp-maths",
+      "sessionEn": "July 2024",
+      "sessionTa": "ஜூலை 2024",
+      "examType": "supplementary",
+      "questionNumber": "41A",
+      "marks": 5,
+      "pdfPages": [
+        10
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.3-q1-iii",
+      "canonicalTask": "tn-dge-g12-2024-jul-supp-maths-q41-a",
+      "method": "supplementary-bilingual-page-comparison",
+      "comparison": "All three equations and matrix inversion method agree, part (iii).",
+      "canonicalSuggestedMarks": 5,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2024-mar-maths-q13",
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "sessionEn": "March 2024",
+      "sessionTa": "மார்ச் 2024",
+      "examType": "regular",
+      "questionNumber": "13",
+      "marks": 1,
+      "pdfPages": [
+        94
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.8-q12",
+      "canonicalTask": "tn-dge-g12-2024-mar-maths-q13",
+      "method": "march-bilingual-page-comparison",
+      "comparison": "Both give the same inverse matrix and ask for the inverse of the transpose. All four matrix choices agree.",
+      "canonicalSuggestedMarks": 1,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2024-mar-maths-q19",
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "sessionEn": "March 2024",
+      "sessionTa": "மார்ச் 2024",
+      "examType": "regular",
+      "questionNumber": "19",
+      "marks": 1,
+      "pdfPages": [
+        96
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.8-q9",
+      "canonicalTask": "tn-dge-g12-2024-mar-maths-q19",
+      "method": "march-bilingual-page-comparison",
+      "comparison": "The bilingual paper and textbook give the same mathematical data, conditions and requested result. The four choices agree as a set.",
+      "canonicalSuggestedMarks": 1,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2024-mar-maths-q27",
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "sessionEn": "March 2024",
+      "sessionTa": "மார்ச் 2024",
+      "examType": "regular",
+      "questionNumber": "27",
+      "marks": 2,
+      "pdfPages": [
+        98
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.2-q1-ii",
+      "canonicalTask": "tn-dge-g12-2024-mar-maths-q27",
+      "method": "march-bilingual-page-comparison",
+      "comparison": "Same 3×2 matrix and requested rank. The textbook specifies the minor method and the printed paper accepts a rank calculation without prescribing a method.",
+      "canonicalSuggestedMarks": 2,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2024-mar-maths-q40",
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "sessionEn": "March 2024",
+      "sessionTa": "மார்ச் 2024",
+      "examType": "regular",
+      "questionNumber": "40",
+      "marks": 3,
+      "pdfPages": [
+        100
+      ],
+      "classification": "RELATED_VARIANT",
+      "canonicalItemId": "g12-ch1-example-1.3",
+      "comparison": "Uses the matrix of Example 1.3 but asks for |adj(adj A)| instead of A^(-1).",
+      "reusesCanonicalExamModeSolution": false
+    },
+    {
+      "questionId": "tn-dge-g12-2024-mar-maths-q47-b",
+      "paperId": "tn-dge-g12-2024-mar-maths",
+      "sessionEn": "March 2024",
+      "sessionTa": "மார்ச் 2024",
+      "examType": "regular",
+      "questionNumber": "47B",
+      "marks": 5,
+      "pdfPages": [
+        104
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.4-q1-iv",
+      "canonicalTask": "tn-dge-g12-2024-mar-maths-q47-b",
+      "method": "march-bilingual-page-comparison",
+      "comparison": "Both specify Cramer’s rule for the same three equations in reciprocals of x, y and z, with the same signs and constants.",
+      "canonicalSuggestedMarks": 5,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2025-jun-supp-maths-q01",
+      "paperId": "tn-dge-g12-2025-jun-supp-maths",
+      "sessionEn": "June 2025",
+      "sessionTa": "ஜூன் 2025",
+      "examType": "supplementary",
+      "questionNumber": "1",
+      "marks": 1,
+      "pdfPages": [
+        2
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.8-q15",
+      "canonicalTask": "tn-dge-g12-2025-jun-supp-maths-q01",
+      "method": "supplementary-bilingual-page-comparison",
+      "comparison": "Same rotation matrix, product A(adj A)=kI₂ and all four choices.",
+      "canonicalSuggestedMarks": 1,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2025-jun-supp-maths-q06",
+      "paperId": "tn-dge-g12-2025-jun-supp-maths",
+      "sessionEn": "June 2025",
+      "sessionTa": "ஜூன் 2025",
+      "examType": "supplementary",
+      "questionNumber": "6",
+      "marks": 1,
+      "pdfPages": [
+        3
+      ],
+      "classification": "UNMATCHED",
+      "canonicalItemId": null,
+      "comparison": "Adjoint properties incorrect-statement MCQ with no exact textbook exercise/example counterpart.",
+      "reusesCanonicalExamModeSolution": false
+    },
+    {
+      "questionId": "tn-dge-g12-2025-jun-supp-maths-q21",
+      "paperId": "tn-dge-g12-2025-jun-supp-maths",
+      "sessionEn": "June 2025",
+      "sessionTa": "ஜூன் 2025",
+      "examType": "supplementary",
+      "questionNumber": "21",
+      "marks": 2,
+      "pdfPages": [
+        6
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-example-1.11",
+      "canonicalTask": "tn-dge-g12-2025-jun-supp-maths-q21",
+      "method": "supplementary-bilingual-page-comparison",
+      "comparison": "Same rotation matrix with top-right entry −sin θ and bottom-left entry sin θ. Prove orthogonality.",
+      "canonicalSuggestedMarks": 2,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2025-jun-supp-maths-q31",
+      "paperId": "tn-dge-g12-2025-jun-supp-maths",
+      "sessionEn": "June 2025",
+      "sessionTa": "ஜூன் 2025",
+      "examType": "supplementary",
+      "questionNumber": "31",
+      "marks": 3,
+      "pdfPages": [
+        8
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.3-q1-ii",
+      "canonicalTask": "tn-dge-g12-2025-jun-supp-maths-q31",
+      "method": "supplementary-bilingual-page-comparison",
+      "comparison": "Same two linear equations and matrix inversion method, part (ii).",
+      "canonicalSuggestedMarks": 3,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2025-jun-supp-maths-q41-a",
+      "paperId": "tn-dge-g12-2025-jun-supp-maths",
+      "sessionEn": "June 2025",
+      "sessionTa": "ஜூன் 2025",
+      "examType": "supplementary",
+      "questionNumber": "41A",
+      "marks": 5,
+      "pdfPages": [
+        10
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-example-1.27",
+      "canonicalTask": "tn-dge-g12-2025-jun-supp-maths-q41-a",
+      "method": "supplementary-bilingual-page-comparison",
+      "comparison": "Same three signed linear equations and Gaussian elimination requirement.",
+      "canonicalSuggestedMarks": 5,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2025-mar-maths-q03",
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "sessionEn": "March 2025",
+      "sessionTa": "மார்ச் 2025",
+      "examType": "regular",
+      "questionNumber": "3",
+      "marks": 1,
+      "pdfPages": [
+        82
+      ],
+      "classification": "UNMATCHED",
+      "canonicalItemId": null,
+      "comparison": "Evaluates |A^(-1)| given 3x3 non-singular |A|=5; no exact textbook exercise/example counterpart.",
+      "reusesCanonicalExamModeSolution": false
+    },
+    {
+      "questionId": "tn-dge-g12-2025-mar-maths-q06",
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "sessionEn": "March 2025",
+      "sessionTa": "மார்ச் 2025",
+      "examType": "regular",
+      "questionNumber": "6",
+      "marks": 1,
+      "pdfPages": [
+        83
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.8-q16",
+      "canonicalTask": "tn-dge-g12-2025-mar-maths-q06",
+      "method": "march-bilingual-page-comparison",
+      "comparison": "The bilingual paper and textbook give the same mathematical data, conditions and requested result. The four choices agree as a set.",
+      "canonicalSuggestedMarks": 1,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2025-mar-maths-q21",
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "sessionEn": "March 2025",
+      "sessionTa": "மார்ச் 2025",
+      "examType": "regular",
+      "questionNumber": "21",
+      "marks": 2,
+      "pdfPages": [
+        86
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-example-1.6",
+      "canonicalTask": "tn-dge-g12-2025-mar-maths-q21",
+      "method": "march-bilingual-page-comparison",
+      "comparison": "The bilingual paper and textbook give the same mathematical data, conditions and requested result.",
+      "canonicalSuggestedMarks": 2,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2025-mar-maths-q31",
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "sessionEn": "March 2025",
+      "sessionTa": "மார்ச் 2025",
+      "examType": "regular",
+      "questionNumber": "31",
+      "marks": 3,
+      "pdfPages": [
+        88
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.3-q1-i",
+      "canonicalTask": "tn-dge-g12-2025-mar-maths-q31",
+      "method": "march-bilingual-page-comparison",
+      "comparison": "The bilingual paper and textbook give the same mathematical data, conditions and requested result.",
+      "canonicalSuggestedMarks": 3,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2025-mar-maths-q41-a",
+      "paperId": "tn-dge-g12-2025-mar-maths",
+      "sessionEn": "March 2025",
+      "sessionTa": "மார்ச் 2025",
+      "examType": "regular",
+      "questionNumber": "41A",
+      "marks": 5,
+      "pdfPages": [
+        90
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-example-1.25",
+      "canonicalTask": "tn-dge-g12-2025-mar-maths-q41-a",
+      "method": "march-bilingual-page-comparison",
+      "comparison": "The bilingual paper and textbook give the same mathematical data, conditions and requested result.",
+      "canonicalSuggestedMarks": 5,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2026-jul-supp-maths-q01",
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "sessionEn": "July 2026",
+      "sessionTa": "ஜூலை 2026",
+      "examType": "supplementary",
+      "questionNumber": "1",
+      "marks": 1,
+      "pdfPages": [
+        2
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.8-q1",
+      "canonicalTask": "tn-dge-g12-2026-jul-supp-maths-q01",
+      "method": "supplementary-bilingual-page-comparison",
+      "comparison": "Same determinant of the iterated adjugate, exponent 9 and all four matrix order choices.",
+      "canonicalSuggestedMarks": null,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2026-jul-supp-maths-q11",
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "sessionEn": "July 2026",
+      "sessionTa": "ஜூலை 2026",
+      "examType": "supplementary",
+      "questionNumber": "11",
+      "marks": 1,
+      "pdfPages": [
+        4
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.8-q6",
+      "canonicalTask": "tn-dge-g12-2026-jul-supp-maths-q11",
+      "method": "supplementary-bilingual-page-comparison",
+      "comparison": "Same matrices A=[[2,0],[1,5]] and B=[[1,4],[2,0]], same |adj(AB)| target and all four options (-40, -80, -60, -20) in both English and Tamil.",
+      "canonicalSuggestedMarks": 1,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2026-jul-supp-maths-q21",
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "sessionEn": "July 2026",
+      "sessionTa": "ஜூலை 2026",
+      "examType": "supplementary",
+      "questionNumber": "21",
+      "marks": 2,
+      "pdfPages": [
+        7
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-example-1.11",
+      "canonicalTask": "tn-dge-g12-2026-jul-supp-maths-q21",
+      "method": "supplementary-bilingual-page-comparison",
+      "comparison": "Same signed rotation matrix and orthogonality proof.",
+      "canonicalSuggestedMarks": 2,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2026-jul-supp-maths-q31",
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "sessionEn": "July 2026",
+      "sessionTa": "ஜூலை 2026",
+      "examType": "supplementary",
+      "questionNumber": "31",
+      "marks": 3,
+      "pdfPages": [
+        8
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.4-q1-i",
+      "canonicalTask": "tn-dge-g12-2026-jul-supp-maths-q31",
+      "method": "supplementary-bilingual-page-comparison",
+      "comparison": "Same two linear equations and Cramer’s rule, part (i).",
+      "canonicalSuggestedMarks": 3,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2026-jul-supp-maths-q47-b",
+      "paperId": "tn-dge-g12-2026-jul-supp-maths",
+      "sessionEn": "July 2026",
+      "sessionTa": "ஜூலை 2026",
+      "examType": "supplementary",
+      "questionNumber": "47B",
+      "marks": 5,
+      "pdfPages": [
+        12
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.7-q2-ii",
+      "canonicalTask": "tn-dge-g12-2026-jul-supp-maths-q47-b-ii",
+      "method": "supplementary-bilingual-page-comparison",
+      "comparison": "Same three linear equations and request for λ with a nontrivial solution, part (ii).",
+      "canonicalSuggestedMarks": 3,
+      "marksDifferFromCanonicalSuggested": true,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2026-mar-maths-q01",
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "sessionEn": "March 2026",
+      "sessionTa": "மார்ச் 2026",
+      "examType": "regular",
+      "questionNumber": "1",
+      "marks": 1,
+      "pdfPages": [
+        83
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.8-q2",
+      "canonicalTask": "tn-dge-g12-2026-mar-maths-q01",
+      "method": "march-bilingual-page-comparison",
+      "comparison": "The bilingual paper and textbook give the same mathematical data, conditions and requested result. The four choices agree as a set.",
+      "canonicalSuggestedMarks": 1,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2026-mar-maths-q02",
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "sessionEn": "March 2026",
+      "sessionTa": "மார்ச் 2026",
+      "examType": "regular",
+      "questionNumber": "2",
+      "marks": 1,
+      "pdfPages": [
+        83
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-ex1.8-q21",
+      "canonicalTask": "tn-dge-g12-2026-mar-maths-q02",
+      "method": "march-bilingual-page-comparison",
+      "comparison": "The bilingual paper and textbook give the same mathematical data, conditions and requested result. The four choices agree as a set.",
+      "canonicalSuggestedMarks": 1,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2026-mar-maths-q21",
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "sessionEn": "March 2026",
+      "sessionTa": "மார்ச் 2026",
+      "examType": "regular",
+      "questionNumber": "21",
+      "marks": 2,
+      "pdfPages": [
+        88
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-example-1.4",
+      "canonicalTask": "tn-dge-g12-2026-mar-maths-q21",
+      "method": "march-bilingual-page-comparison",
+      "comparison": "The bilingual paper and textbook give the same mathematical data, conditions and requested result.",
+      "canonicalSuggestedMarks": 2,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2026-mar-maths-q31",
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "sessionEn": "March 2026",
+      "sessionTa": "மார்ச் 2026",
+      "examType": "regular",
+      "questionNumber": "31",
+      "marks": 3,
+      "pdfPages": [
+        89
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-example-1.18",
+      "canonicalTask": "tn-dge-g12-2026-mar-maths-q31",
+      "method": "march-bilingual-page-comparison",
+      "comparison": "The bilingual paper and textbook give the same mathematical data, conditions and requested result.",
+      "canonicalSuggestedMarks": 3,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    },
+    {
+      "questionId": "tn-dge-g12-2026-mar-maths-q41-a",
+      "paperId": "tn-dge-g12-2026-mar-maths",
+      "sessionEn": "March 2026",
+      "sessionTa": "மார்ச் 2026",
+      "examType": "regular",
+      "questionNumber": "41A",
+      "marks": 5,
+      "pdfPages": [
+        91
+      ],
+      "classification": "VERIFIED_EXACT",
+      "canonicalItemId": "g12-ch1-example-1.23",
+      "canonicalTask": "tn-dge-g12-2026-mar-maths-q41-a",
+      "method": "march-bilingual-page-comparison",
+      "comparison": "The bilingual paper and textbook give the same mathematical data, conditions and requested result.",
+      "canonicalSuggestedMarks": 5,
+      "marksDifferFromCanonicalSuggested": false,
+      "reusesCanonicalExamModeSolution": true
+    }
+  ]
+}
