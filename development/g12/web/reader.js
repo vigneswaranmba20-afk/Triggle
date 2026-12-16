@@ -1513,6 +1513,7 @@ function complexGlossaryView(){
 }
 
 function render(keepOpen=false){
+  window.ChapterOneLibrary?.leave();
   window.PrismLessons?.dispose();
   queueFormulaLayout(); // Coalesced after synchronous route/language rendering.
   const id=special();root.dataset.route=id;delete root.dataset.study;delete root.dataset.practiceFrom;root.replaceChildren();document.documentElement.lang=lang;document.body.lang=lang;
