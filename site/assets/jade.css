@@ -391,7 +391,7 @@ html:has(.jade-pager:not([hidden])) {scroll-padding-block:78px calc(76px + env(s
     background:var(--jade-page)!important;
     border-bottom:1px solid #dedcd3!important;
     min-height:0!important;
-    padding:12px max(28px, calc((100% - 860px)/2 + 28px))!important;
+    padding:max(12px, var(--android-inset-top, 0px)) max(28px, calc((100% - 860px)/2 + 28px)) 12px!important;
     gap:10px!important;
   }
   body.home-active #homeBtn {
@@ -483,7 +483,7 @@ html:has(.jade-pager:not([hidden])) {scroll-padding-block:78px calc(76px + env(s
 
   /* Responsive header sizing: guarantee full Samacheermaths visibility down to 320px */
   @media (max-width: 720px) {
-    body.home-active .appbar {padding:8px 16px!important; gap:8px!important}
+    body.home-active .appbar {padding:max(8px, var(--android-inset-top, 0px)) 16px 8px!important; gap:8px!important}
     body.home-active #homeBtn .home-wordmark {gap:7px!important}
     body.home-active #homeBtn .home-wordmark img,
     body .bar .brand img {width:26px!important; height:26px!important}
@@ -493,7 +493,7 @@ html:has(.jade-pager:not([hidden])) {scroll-padding-block:78px calc(76px + env(s
     body .bar .brand {gap:7px!important}
   }
   @media (max-width: 389px) {
-    body.home-active .appbar {padding:7px 10px!important; gap:4px!important}
+    body.home-active .appbar {padding:max(7px, var(--android-inset-top, 0px)) 10px 7px!important; gap:4px!important}
     body.home-active #homeBtn .home-wordmark {gap:6px!important}
     body.home-active #homeBtn .home-wordmark img,
     body .bar .brand img {width:24px!important; height:24px!important}
@@ -511,7 +511,7 @@ html:has(.jade-pager:not([hidden])) {scroll-padding-block:78px calc(76px + env(s
     }
   }
   @media (max-width: 339px) {
-    body.home-active .appbar {padding:6px 6px!important; gap:4px!important}
+    body.home-active .appbar {padding:max(6px, var(--android-inset-top, 0px)) 6px 6px!important; gap:4px!important}
     body.home-active #homeBtn .home-wordmark {gap:5px!important}
     body.home-active #homeBtn .home-wordmark img,
     body .bar .brand img {width:22px!important; height:22px!important}
