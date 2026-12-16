@@ -99,7 +99,7 @@
       header.classList.add('folio-compact-header');
       const identity=header.querySelector('[data-back-index]');
       identity.classList.add('folio-identity');
-      identity.innerHTML='<strong>'+esc(lang==='ta'?'கணங்கள்':'Sets')+'</strong><small>'+esc(lang==='ta'?'9 ஆம் வகுப்பு · அத்தியாயம் 1':'Class 9 · Chapter 1')+'</small>';
+      identity.innerHTML='<strong>'+esc(pick(chapter.title,lang))+'</strong><small>'+esc(lang==='ta'?'9 ஆம் வகுப்பு · அத்தியாயம் 1':'Class 9 · Chapter 1')+'</small>';
       identity.setAttribute('aria-label',lang==='ta'?'கணங்கள்: கருத்துப் பட்டியலைத் திறக்க':'Sets: choose a concept');
       const previous=document.createElement('button');previous.type='button';previous.className='study-top-previous';
       previous.onclick=()=>show(active-1,true);
@@ -145,6 +145,9 @@
         button.classList.toggle('sp2-current',active>=0&&Number(button.dataset.index)===active);
         button.setAttribute('aria-current',active>=0&&Number(button.dataset.index)===active?'step':'false');
         button.querySelector('.sp2-done-mark').textContent=done.has(stage.id)?'✓':'';
+        button.querySelector('.sp2-done-mark').hidden=!done.has(stage.id);
+        const arrow=button.querySelector('.study-index-chevron');if(arrow)arrow.hidden=done.has(stage.id);
+        button.setAttribute('aria-label',pick(stage.title,lang)+(done.has(stage.id)?(lang==='ta'?' · கற்றது':' · learned'):''));
       });
       if(active>=0)root.querySelector('[data-journey-index]').textContent=compact?((active+1)+' / '+book.stages.length):t.position(active+1,book.stages.length);
       root.querySelector('[data-footer-prev]').disabled=active===0;
@@ -598,11 +601,7 @@
 
     function compactLesson(stage,index){
       const title=panel.querySelector('.sp2-concept-heading');
-      const names={
-        en:['Set Membership','Forms of a Set','Types of Sets','Set Operations','Laws of Sets',"De Morgan's Laws",'Cardinality'],
-        ta:['கண உறுப்புகள்','கணத்தைக் குறிப்பிடும் முறைகள்','கண வகைகள்','கணச் செயல்கள்','கணப் பண்புகள்','டி மார்கன் விதிகள்','ஆதி எண்']
-      };
-      title.querySelector('h4').textContent=names[lang][index];
+      title.querySelector('h4').textContent=pick(stage.title,lang);
       const lab=panel.querySelector('[data-demo]'),controls=lab.querySelector('[data-demo-controls]'),result=lab.querySelector('[data-demo-output]');
       const formula=document.createElement('div');formula.className='sp2-formula folio-formula';
       formula.setAttribute('role','group');formula.setAttribute('aria-label',lang==='ta'?'சூத்திரம்':'Formula');
