@@ -27,8 +27,8 @@ window.TRIGGLE_SET_PATH = {
         "ta": 1
       },
       "title": {
-        "en": "What makes a set?",
-        "ta": "கணம் என்றால் என்ன?"
+        "en": "Set Membership",
+        "ta": "கண உறுப்புகள்"
       },
       "idea": {
         "en": "Is a bicycle part of a collection of vehicles with exactly two wheels? A set is a collection with a clear membership rule. The same rule lets everyone decide whether an object belongs.",
@@ -81,8 +81,8 @@ window.TRIGGLE_SET_PATH = {
         "ta": 3
       },
       "title": {
-        "en": "Three ways to describe one set",
-        "ta": "ஒரே கணம் — மூன்று முறைகள்"
+        "en": "Forms of a Set",
+        "ta": "கணத்தைக் குறிப்பிடும் முறைகள்"
       },
       "idea": {
         "en": "Descriptive, roster and set-builder forms can name the same collection.",
@@ -135,7 +135,7 @@ window.TRIGGLE_SET_PATH = {
         "ta": 6
       },
       "title": {
-        "en": "Types, subsets and cardinality",
+        "en": "Types of Sets, Subsets and Cardinality",
         "ta": "கண வகைகள், உட்கணம், ஆதி எண்"
       },
       "idea": {
@@ -188,8 +188,8 @@ window.TRIGGLE_SET_PATH = {
         "ta": 14
       },
       "title": {
-        "en": "Union, intersection and complement",
-        "ta": "சேர்ப்பு, வெட்டு, நிரப்புக் கணம்"
+        "en": "Set Operations",
+        "ta": "கணச் செயல்கள்"
       },
       "idea": {
         "en": "A ∪ B keeps every member in either set. A ∩ B keeps only common members. A − B keeps members only in A.",
@@ -241,7 +241,7 @@ window.TRIGGLE_SET_PATH = {
         "ta": 22
       },
       "title": {
-        "en": "Why set-operation rules work",
+        "en": "Laws of Set Operations",
         "ta": "கணச் செயல்களின் பண்புகள்"
       },
       "idea": {
@@ -294,7 +294,7 @@ window.TRIGGLE_SET_PATH = {
         "ta": 26
       },
       "title": {
-        "en": "De Morgan: change OR into AND",
+        "en": "De Morgan’s Laws",
         "ta": "டி மார்கன் விதிகள்"
       },
       "idea": {
@@ -347,8 +347,8 @@ window.TRIGGLE_SET_PATH = {
         "ta": 30
       },
       "title": {
-        "en": "Counting without counting twice",
-        "ta": "இருமுறை எண்ணாமல் ஆதி எண் காண்போம்"
+        "en": "Cardinality of Sets",
+        "ta": "கணங்களின் ஆதி எண்"
       },
       "idea": {
         "en": "Adding n(A)+n(B) counts students in both groups twice. Subtract their overlap exactly once.",
