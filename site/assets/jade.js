@@ -117,6 +117,7 @@
         control.onclick = () => {
           render(target);
           grid.querySelector(':scope > :not([hidden])')?.focus({preventScroll:true});
+          grid.closest('.lesson-container')?.scrollTo(0,0);
           window.scrollTo(0,0);
         };
         pages.append(control);

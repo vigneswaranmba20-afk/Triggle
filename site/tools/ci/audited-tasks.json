@@ -1136,7 +1136,7 @@
     },
     "node site/tools/test_g9_socrates_browser.cjs": {
       "command": "node site/tools/test_g9_socrates_browser.cjs",
-      "fingerprint": "19009f8a7c0e7aaa37af81b564fb55f32f916a6022658bf847a4d6aed86b99c0"
+      "fingerprint": "0b20d0321266d801afcff4edd373f7e809f59317413a5c5e738d2f20db649046"
     },
     "node site/tools/test_zen_study_parity_browser.cjs": {
       "command": "node site/tools/test_zen_study_parity_browser.cjs",
@@ -1172,7 +1172,7 @@
     },
     "node site/tools/test_g9_socrates_browser.cjs --webkit": {
       "command": "node site/tools/test_g9_socrates_browser.cjs --webkit",
-      "fingerprint": "b24ecb8f3c670259d43aefd3668e565b1bbd2d26a7731810f8eb6115d0dbe598"
+      "fingerprint": "805b25526cf27ec1bb8781829c9977bc555e42d05ff46359d9f8766049eaae62"
     },
     "node site/tools/test_g10_ch5_line_figures_browser.cjs --webkit": {
       "command": "node site/tools/test_g10_ch5_line_figures_browser.cjs --webkit",

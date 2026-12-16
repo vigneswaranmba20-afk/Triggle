@@ -60,11 +60,11 @@
 .jade-filters:not([hidden]) {display:flex; gap:7px; flex-wrap:wrap; margin:6px 0 0; row-gap:0}
 .jade-filters button {
   position:relative; display:flex; align-items:center; justify-content:center; gap:5px;
-  background:white; color:var(--jade-text); border:1px solid #d5ddd3; border-radius:99px;
-  padding:6px 9px; margin:4px 0; min-height:36px; font:650 12px/1.4 system-ui;
+  background:white padding-box; color:var(--jade-text); border:solid transparent; border-width:4px 0;
+  border-radius:99px; box-shadow:inset 0 0 0 1px #d5ddd3; box-sizing:border-box;
+  padding:6px 10px; margin:0; min-height:44px; font:650 12px/1.4 system-ui;
 }
-.jade-filters button::after {content:""; position:absolute; inset:-4px 0}
-.jade-filters button[aria-pressed=true] {background:var(--jade-deep); border-color:var(--jade-deep); color:white}
+.jade-filters button[aria-pressed=true] {background-color:var(--jade-deep); box-shadow:none; color:white}
 .jade-filters [data-level]::before {
   content:""; border-radius:50%; background:var(--dot); width:8px; height:8px;
 }
@@ -94,12 +94,11 @@
 .jade-status {text-align:center; color:var(--jade-muted); padding:24px 8px; border:1px dashed var(--jade-line); border-radius:14px}
 .jade-sr {position:absolute; height:1px; width:1px; overflow:hidden; clip-path:inset(50%); margin:0; padding:0; border:0}
 html:has(.jade-pager:not([hidden])) {scroll-padding-block:78px calc(76px + env(safe-area-inset-bottom))}
-body:has(.jade-pager:not([hidden])) .jade-grid {padding-bottom:calc(72px + env(safe-area-inset-bottom))!important}
+
 @media(max-width:369px) {
   .jade-filters button {padding-inline:5px; font-size:11.5px}
   .jade-filters:not([hidden]) {column-gap:4px}
   .jade-pager:not([hidden]) {flex-wrap:wrap; justify-content:center; row-gap:0}
-  body:has(.jade-pager:not([hidden])) .jade-grid {padding-bottom:104px!important}
 }
 @media(max-width:540px) {
   body:lang(ta) .jade-filters:not([hidden]) {display:grid; grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -174,6 +173,9 @@ body:has(.jade-pager:not([hidden])) .jade-grid {padding-bottom:calc(72px + env(s
   body .breadcrumb a {display:inline-flex!important; align-items:center; min-height:44px; text-decoration:none!important}
   body .breadcrumb .crumb-sep {color:var(--jade-muted)!important}
   body .jade-grid {margin:0!important; padding:0!important}
+  body #chapterOverview .jade-grid {padding-bottom:44px!important}
+  body .lesson-container:has(.jade-pager:not([hidden])) {scroll-padding-bottom:90px!important}
+  body main.wrap:has(.jade-pager:not([hidden])) .jade-grid {padding-bottom:env(safe-area-inset-bottom)!important}
   body .jade-grid > :not([hidden]), body .chapter-grid .exercise-tile, body .hub-exercise-index .hub-exercise-link {
     display:grid!important; grid-template-columns:var(--jade-mark) minmax(0,1fr) 14px!important;
     grid-template-rows:auto auto!important; align-content:center!important; align-items:center!important;
