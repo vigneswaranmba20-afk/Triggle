@@ -269,6 +269,7 @@
   }
 }
 @layer textbook {
+  body #questionJump .ver-icon {width:18px;height:18px}
   body :is(.study-index-chevron,.sp2-footer-prev,.sp2-back-index) .ver-icon {
     width:16px!important; height:16px!important; vertical-align:middle; flex:none;
   }
@@ -292,7 +293,7 @@
 @layer textbook {
   body.ver-glyph :is(.discover-chapter-meta,.hub-section-count,.hub-eyebrow) {color:var(--jade-muted)!important}
   body.ver-glyph :is(#chapterOverviewTitle,.hub-section-card strong,.hub-exercise-heading,.hub-concept-chapter,
-       .vp-stage .step-equation, .g10ch2-practice-link + span) {color:var(--jade-text)!important}
+       .step-equation, .g10ch2-practice-link + span) {color:var(--jade-text)!important}
   body.ver-glyph :is(.hub-activity-link,.hub-resource-link,.triggle-app-info) {color:var(--jade)!important}
   body.ver-glyph:not(.zen-reader) #crumb .crumb-link span {color:var(--jade-muted)!important}
 }

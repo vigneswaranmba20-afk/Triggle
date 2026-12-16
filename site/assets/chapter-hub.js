@@ -129,7 +129,7 @@
     explanation.append(math,extra,note);
     const controls=document.createElement('div');controls.className='g10ch2-pairing-controls';
     const previous=document.createElement('button');previous.type='button';
-    previous.textContent='← '+copy.previous;
+    previous.append(Jade.glyph('previous'),copy.previous);
     const progress=document.createElement('span');progress.className='g10ch2-pairing-progress';
     const next=document.createElement('button');next.type='button';
     controls.append(previous,progress,next);
@@ -158,7 +158,7 @@
       note.textContent=copy.notes[step];
       progress.textContent=copy.step+' '+(step+1)+' '+copy.of+' 4';
       previous.disabled=step===0;
-      next.textContent=step===3?copy.replay+' ↻':copy.next+' →';
+      next.replaceChildren(step===3?copy.replay:copy.next,Jade.glyph(step===3?'replay':'next'));
     }
     previous.addEventListener('click',()=>{if(step>0){step--;draw();}});
     next.addEventListener('click',()=>{step=(step+1)%4;draw();});
@@ -245,8 +245,8 @@
     const note=document.createElement('p');note.className='g10ch2-gp-note';note.setAttribute('role','status');note.setAttribute('aria-live','polite');
     explanation.append(equation,note);
     const actions=document.createElement('div');actions.className='g10ch2-gp-actions';
-    const previous=document.createElement('button');previous.type='button';previous.textContent='‹ '+copy.previous;
-    const next=document.createElement('button');next.type='button';next.textContent=copy.next+' ›';
+    const previous=document.createElement('button');previous.type='button';previous.append(Jade.glyph('previous'),copy.previous);
+    const next=document.createElement('button');next.type='button';next.append(copy.next,Jade.glyph('next'));
     actions.append(previous,next);host.append(title,instruction,terms,explanation,actions);
     let selected=1; // Show the mathematical operation immediately.
     function paint(){
@@ -560,7 +560,7 @@
           const row=document.createElement('div');row.className='g10ch3-exercise-row';
           probLinked.forEach(qItem=>{
             const b=document.createElement('button');b.type='button';b.className='g10ch2-practice-link';
-            b.textContent=(ta?'பயிற்சித் தீர்வு: ':'Try ')+pick(qItem.label)+' →';
+            b.append((ta?'பயிற்சித் தீர்வு: ':'Try ')+pick(qItem.label),Jade.glyph('next'));
             b.onclick=()=>onQuestion(qItem);row.append(b);
           });
           panel.append(row);
@@ -570,11 +570,11 @@
         const labels=ta?{
           badge:'தமிழ் வரைவு · 2025 பாடநூல் கலைச்சொற்களுடன் உருவாக்கப்பட்டது (ஆசிரியர் மீளாய்வு நிலுவையில்)',
           s1:'முதல் பார்வை',s2:'கண்டுபிடியுங்கள்',s3:'புரிந்துகொள்ளுங்கள்',s4:'ஏன் இது உண்மை?',s5:'நீங்களே முயற்சிக்கவும்',s6:'பாடநூலுடன் இணைப்பு',
-          ref:'பாடநூல் பகுதி ',tryBtn:(q)=>'பாடநூல் '+pick(q.label)+' →',
+          ref:'பாடநூல் பகுதி ',tryBtn:(q)=>'பாடநூல் '+pick(q.label),
           upcoming:(ex)=>'தொடர்புடைய பாடநூல் பயிற்சி: பயிற்சி '+ex+' (விரைவில் இணைக்கப்படும்)'
         }:{
           s1:'First glance',s2:'Discover',s3:'Understand',s4:'Why it works',s5:'Try it yourself',s6:'Connect',
-          ref:'Textbook section ',tryBtn:(q)=>'Solve '+pick(q.label)+' →',
+          ref:'Textbook section ',tryBtn:(q)=>'Solve '+pick(q.label),
           upcoming:(ex)=>'Related textbook exercises: Exercise '+ex+' (coming soon in Exercises)'
         };
         const ruleHtml=stage.math?.latex?lessonMath({...stage.math,fallback:stage.math.fallback||pick(stage.rule)}):typeset(pick(stage.rule));
@@ -623,7 +623,7 @@
         if(linked.length&&typeof onQuestion==='function'){
           linked.forEach(qItem=>{
             const button=document.createElement('button');button.type='button';button.className='g10ch2-practice-link';
-            button.textContent=labels.tryBtn(qItem);
+            button.append(labels.tryBtn(qItem),Jade.glyph('next'));
             button.onclick=()=>onQuestion(qItem);connectRow.append(button);
           });
         }else if(stage.relatedExercise){
@@ -668,7 +668,8 @@
           const row=document.createElement('div');row.className='g10ch3-exercise-row';
           [related,secondary,tertiary].filter(Boolean).forEach(qItem=>{
             const button=document.createElement('button');button.type='button';button.className='g10ch2-practice-link';
-            button.textContent=ta?'பாடநூல் பயிற்சி '+qItem.exercise+'-ஐத் தீர்ப்போம் →':'Try Exercise '+qItem.exercise+' →';
+            button.textContent=ta?'பாடநூல் பயிற்சி '+qItem.exercise+'-ஐத் தீர்ப்போம்':'Try Exercise '+qItem.exercise;
+            button.append(Jade.glyph('next'));
             button.onclick=()=>onQuestion(qItem);row.append(button);
           });
           panel.append(row);
@@ -677,8 +678,9 @@
             const button=document.createElement('button');button.type='button';
             button.className='g10ch2-practice-link';
             button.textContent=secondary
-              ?(ta?'பாடநூல் பயிற்சி '+qItem.exercise+'-ஐத் தீர்ப்போம் →':'Try Exercise '+qItem.exercise+' →')
-              :(ta?'பாடநூல் பயிற்சியைத் தீர்ப்போம் →':'Try the related textbook exercise →');
+              ?(ta?'பாடநூல் பயிற்சி '+qItem.exercise+'-ஐத் தீர்ப்போம்':'Try Exercise '+qItem.exercise)
+              :(ta?'பாடநூல் பயிற்சியைத் தீர்ப்போம்':'Try the related textbook exercise');
+            button.append(Jade.glyph('next'));
             button.onclick=()=>onQuestion(qItem);panel.append(button);
           });
         }

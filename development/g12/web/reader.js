@@ -1002,7 +1002,7 @@ function practiceHref(id, source) {
 }
 
 function practiceLink(label, id, source, style='link next') {
-  const anchor = el('a', label, style);
+  const anchor = link(label, id, style);
   anchor.href = practiceHref(id, source);
   anchor.onclick = event => {
     if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
