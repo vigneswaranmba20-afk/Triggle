@@ -540,17 +540,68 @@ body:has(#chapterOverview[data-study="concepts"]:not([hidden]) [data-view="lesso
  }
 }
 
+/* Grade 9 chapter 1 pilot only. Retain the existing chapter palette. */
+body.g9-ch1-zen #chapterOverview .hub-example-grid {
+  grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;
+}
+body.g9-ch1-zen #chapterOverview .hub-example-card {
+  grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;
+  justify-items:center;align-content:center;gap:4px;min-height:86px;padding:7px 4px;
+  text-align:center;border-radius:12px;
+}
+body.g9-ch1-zen #chapterOverview .hub-example-icon {
+  grid-column:1;grid-row:1;width:26px;height:26px;background:transparent;color:var(--text-primary,#24342b);
+}
+body.g9-ch1-zen #chapterOverview .hub-example-icon svg {width:23px;height:23px;}
+body.g9-ch1-zen #chapterOverview .hub-example-card .hub-question-label {
+  grid-column:1;grid-row:2;font-size:clamp(11px,3.15vw,15px);overflow-wrap:anywhere;
+}
+body.g9-ch1-zen #chapterOverview .hub-example-difficulty {
+  grid-column:1;grid-row:3;justify-self:center;padding:2px 6px;font-size:clamp(10px,2.8vw,12px);
+}
+body.g9-ch1-zen #chapterOverview .hub-example-section-heading {margin-block:8px 12px;}
+body.g9-ch1-zen #chapterOverview .sp2-index-view ol .sp2-nav-button {
+  grid-template-columns:2rem minmax(0,1fr) 1.25rem;gap:.55rem;min-height:44px;padding:.4rem .3rem;
+}
+body.g9-ch1-zen #chapterOverview .sp2-nav-name {grid-column:2;grid-row:1;min-width:0;}
+body.g9-ch1-zen #chapterOverview :is(.sp2-done-mark,.study-index-chevron) {grid-column:3;grid-row:1;justify-self:center;}
+body.g9-ch1-zen #chapterOverview :is(.sp2-done-mark,.study-index-chevron)[hidden] {display:none!important;}
+body.g9-ch1-zen #chapterOverview .sp2-nav > li::before {display:none;}
+body.g9-ch1-zen #chapterOverview .concept-crumbs {display:none!important;}
+@media(max-width:310px){body.g9-ch1-zen #chapterOverview .hub-example-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+
+
+/* Grade 9 Chapter 1 only: use existing navigation targets and controls. */
+body.g9-ch1-zen .appbar {position:sticky!important;top:0!important;min-height:50px!important;height:auto!important;display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:4px!important;transition:transform .18s ease;z-index:30;}
+body.g9-ch1-zen .appbar.pilot-bar-hidden:not(:focus-within){transform:translateY(-105%);}
+body.g9-ch1-zen .appbar .brand-mobile{display:none!important;}
+body.g9-ch1-zen .appbar #homeBtn{display:grid!important;place-items:center;order:0;flex:none;width:44px;min-width:44px;min-height:44px;padding:0;}
+body.g9-ch1-zen .appbar #homeBtn .home-wordmark{display:flex!important;align-items:center;justify-content:center;}
+body.g9-ch1-zen .appbar #homeBtn .home-wordmark b,body.g9-ch1-zen .appbar #homeBtn .home-icon,body.g9-ch1-zen .appbar #homeBtn [data-i18n]{display:none!important;}
+body.g9-ch1-zen .appbar #homeBtn img{width:32px;height:32px;border-radius:8px;}
+body.g9-ch1-zen .appbar #browseBtn{order:2;flex:none;}
+body.g9-ch1-zen .appbar .appbar-actions{order:3;flex:none!important;margin-inline-start:auto!important;width:auto!important;}
+body.g9-ch1-zen .appbar #crumb{order:4;display:flex!important;flex:1 0 100%;align-items:center;flex-wrap:wrap;gap:3px;min-width:0;}
+body.g9-ch1-zen .appbar #crumb .crumb-link{min-height:44px;font-size:.76rem;padding:0 .15rem;}
+body.g9-ch1-zen.zen-reader .status-row{display:none!important;}
+body.g9-ch1-zen #pilotOriginalQuestion{margin:.25rem .1rem .55rem;color:var(--text-secondary);font-size:.8rem;}
+body.g9-ch1-zen #pilotOriginalQuestion summary{display:flex;align-items:center;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;}
+body.g9-ch1-zen #pilotOriginalQuestion>div{padding:.4rem .6rem;white-space:pre-wrap;overflow-wrap:anywhere;}
 @layer textbook {
-/* Zen pilot preserves the existing page, border and text variables. */
-.g9-ch1-zen.zen-reader .appbar{flex-wrap:nowrap!important;gap:.25rem!important;}
-.g9-ch1-zen.zen-reader .appbar #crumb{flex:1;min-width:0;gap:.1rem!important;flex-wrap:wrap!important;}
-.g9-ch1-zen.zen-reader .appbar #crumb .crumb-link{min-height:44px!important;font-size:.76rem!important;text-decoration:none!important;}
+.g9-ch1-zen.zen-reader .appbar{flex-wrap:wrap!important;gap:.25rem!important;}
+.g9-ch1-zen.zen-reader .appbar .brand-mobile{display:none!important;}
+.g9-ch1-zen.zen-reader .appbar #homeBtn .home-wordmark{display:flex!important;}
+.g9-ch1-zen.zen-reader .appbar #homeBtn .home-icon{display:none!important;}
+.g9-ch1-zen.zen-reader .appbar #crumb{flex:1 0 100%;min-width:0;gap:.1rem!important;flex-wrap:wrap!important;}
+.g9-ch1-zen.zen-reader .appbar #crumb .crumb-link{min-height:44px!important;font-size:.76rem!important;}
 .g9-ch1-zen.zen-reader #questionText{padding:.75rem!important;}
 .g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .vp-stage{padding:.55rem var(--inset)!important;}
 .g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .worked-step{margin:.2rem 0!important;}
 .g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .step-reason{line-height:1.45!important;font-size:.9rem!important;}
 .g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .step-equation{margin:.25rem 0!important;}
-.g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] [hidden]{display:none!important;}
-.g9-ch1-zen.zen-reader :is(.brand-mobile,#browseBtn,#homeBtn,.status-row){display:none!important;}
-.g9-ch1-zen.zen-reader .appbar.pilot-bar-hidden:not(:focus-within){transform:translateY(-105%);}
+.g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .pilot-generic-stage .vp-stage-heading h3{display:none!important;}
+.g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .pilot-simple-stage :is(.vp-mark,.part-marks){display:none!important;}
+.g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .pilot-simple-stage.pilot-generic-stage .vp-stage-heading{display:none!important;}
 }
+@media(min-width:560px){body.g9-ch1-zen .appbar #crumb{order:1;flex:1 1 auto;}}
+@media(prefers-reduced-motion:reduce){body.g9-ch1-zen .appbar{transition:none!important;}}

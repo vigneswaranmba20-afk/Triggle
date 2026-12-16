@@ -272,11 +272,7 @@
 
  let breadcrumbView;
  const pilotBar=document.querySelector('.appbar'),pilotCrumb=$('crumb'),pilotCrumbParent=pilotCrumb.parentElement;
- const pilotBrand=document.querySelector('.brand-mobile'),pilotHome=document.createElement('a');
- pilotHome.className='pilot-logo-home';pilotHome.href='./index.html';
- const pilotLogo=pilotBrand.querySelector('img').cloneNode(true);pilotHome.append(pilotLogo);
- pilotHome.onclick=e=>{if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){e.preventDefault();goHome();}};
- pilotBar.prepend(pilotHome);pilotHome.hidden=true;
+ const pilotHome=$('homeBtn'),pilotHomeParent=pilotHome.parentElement;
  let pilotLastY=0;
  function pilotScroll(event){
    if(!document.body.classList.contains('g9-ch1-zen'))return;
@@ -291,8 +287,9 @@
  pilotBar.addEventListener('focusin',()=>pilotBar.classList.remove('pilot-bar-hidden'));
  function pilotNavigation(active){
    document.body.classList.toggle('g9-ch1-zen',active);
-   pilotHome.hidden=!active;pilotHome.setAttribute('aria-label',lang==='ta'?'முகப்பு':'Home');
-   if(active){if(pilotCrumb.parentElement!==pilotBar)pilotBar.insertBefore(pilotCrumb,$('browseBtn'));}
+   if(active){if(pilotHome.parentElement!==pilotBar)pilotBar.prepend(pilotHome);}
+   else if(pilotHome.parentElement!==pilotHomeParent)pilotHomeParent.prepend(pilotHome);
+   if(active&&!chapterOverview){if(pilotCrumb.parentElement!==pilotBar)pilotBar.insertBefore(pilotCrumb,$('browseBtn'));}
    else if(pilotCrumb.parentElement!==pilotCrumbParent)pilotCrumbParent.prepend(pilotCrumb);
    pilotBar.classList.remove('pilot-bar-hidden');pilotLastY=0;
  }
@@ -305,18 +302,7 @@
    const details=document.createElement('details');details.id='pilotOriginalQuestion';
    const summary=document.createElement('summary');summary.textContent=lang==='ta'?'அசல் வினாவைக் காண்க':'View original question';
    const body=document.createElement('div');body.textContent=original;details.append(summary,body);
-   const source=$('questionText');
-   // The verified sample can be shortened without changing any given, name or subpart.
-   if(current.id==='g9-ch1-ex1.1-q1-i'&&original.includes(lang==='ta'?'பகா எண்களின் தொகுப்பு':'prime numbers upto 100')){
-     source.innerHTML=math(lang==='ta'?'(i) 100 வரையுள்ள பகா எண்களின் தொகுப்பு கணமா?':'(i) Is the collection of prime numbers up to 100 a set?');
-   } else if(current.id==='c9-1-example-1-1'){
-     const short=lang==='ta'
-       ? original.replace('கோடிட்ட இடங்களை ∈ அல்லது ∉ என்ற பொருத்தமான குறியிட்டு நிரப்புக.','∈ அல்லது ∉ கொண்டு நிரப்புக.')
-       : original.replace('Consider the set ','Given ').replace('Fill in the blanks with the appropriate symbol ∈ or ∉.','Fill in using ∈ or ∉.');
-     const pieces=short.split(/\s+(?=\((?:i|ii|iii|iv|v)\)\s)/);
-     if(pieces.length===6){source.replaceChildren();pieces.forEach((piece,i)=>{const p=document.createElement('div');p.className=i?'pilot-question-part':'pilot-question-given';p.innerHTML=math(piece);source.append(p);});}
-   }
-   source.after(details);
+   $('questionText').after(details);
  }
  function renderBreadcrumb(chapter,exerciseIndex=null){
    const pilot=document.body.classList.contains('g9-ch1-zen');
@@ -327,8 +313,7 @@
    const choices=[{text:ui('class')+' '+grade,type:'class'}];
    // On chapter menus, the main heading already names the chapter.
    // Keep Class as a visible, usable switcher without repeating that title.
-   if(pilot){choices.push({text:lang==='ta'?'அத். 1':'Ch. 1',type:'chapter'});if(!chapterOverview)choices.push({text:labelForGroup(current.exercise),type:'exercise'});}
-    else if(!chapterOverview){choices.push({text:tr(chapter),type:'chapter'});choices.push({text:labelForGroup(current.exercise),type:'exercise'});}
+   if(!chapterOverview){choices.push({text:pilot?(lang==='ta'?'அத். 1':'Ch. 1'):tr(chapter),type:'chapter'});choices.push({text:labelForGroup(current.exercise),type:'exercise'});}
    choices.forEach((c,i)=>{
      if(i){const sep=document.createElement('span');sep.className='crumb-sep';sep.textContent='›';sep.setAttribute('aria-hidden','true');nav.append(sep)}
      const b=document.createElement('button');b.type='button';b.className='crumb-link';
@@ -537,7 +522,7 @@
       onSection:(key)=>openChapterSection(key,chapter),
       orderedExercises:textbookExerciseList(chapter),
       orderedExamples:(grade===9||grade===10)?textbookExampleList(chapter):[],
-      onQuestion:selectLesson,onClass:()=>changeGrade(grade),onHome:goHome
+      onQuestion:selectLesson,onClass:()=>changeGrade(grade),onHome:goHome,onPickChapter:trigger=>openPath('chapter',trigger)
     });
     return;
   }

@@ -742,7 +742,7 @@
     const sharedLayout=grade===9||grade===10;
     const showWorkedExamples=grade===9||grade===10;
     const zenPilot=chapter.id==='g9-ch1';
-    const t=zenPilot?{...texts[lang==='ta'?'ta':'en'],concepts:ta?'காட்சிக் கருத்துகள்':'Visual Concepts'}:texts[lang==='ta'?'ta':'en'];
+    const t=texts[lang==='ta'?'ta':'en'];
     const solvedIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2.5h9l5 5v14H5zM14 2.5v5h5M8.5 10.5H15M8.5 13.5H12M9 17l2.5 2.5 5-5"/></svg>';
     const sigmaIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 3H5l8.5 9L5 21h14"/></svg>';
     const chapterTypeset=s=>typeset(grade===9?(window.TriggleG9Math?.text(s)??s):s);
@@ -822,10 +822,15 @@
       : mk(sharedLayout?(ta?classLabel+' அத்தியாயங்கள்':classLabel+' chapters'):'← '+t.classBack,onClass,'hub-back-class'));
     if(sharedLayout&&!section){
       const separator=document.createElement('span');separator.textContent='›';separator.setAttribute('aria-hidden','true');
-      const current=document.createElement('span');current.textContent=chapterNumber;current.setAttribute('aria-current','page');
+      const current=zenPilot?mk(chapterNumber,event=>opts.onPickChapter?.(event?.currentTarget||current),'pilot-chapter-link'):document.createElement('span');current.textContent=chapterNumber;current.setAttribute('aria-current','page');
       nav.append(separator,current);
     }
-    if(!zenPilot)root.append(nav);
+    if(zenPilot&&section){
+      const divider=document.createElement('span');divider.textContent='›';divider.setAttribute('aria-hidden','true');
+      const back=nav.querySelector('.hub-back-menu');back.textContent=chapterNumber;back.setAttribute('aria-label',t.back);
+      nav.prepend(mk(classLabel,onClass,'pilot-class-link'),divider);
+    }
+    root.append(nav);
     const heading=document.createElement('header');heading.className='hub-header';
     const sectionTitle=section==='sources'?t.resources:labelFor(section);
     const pageTitle=section?sectionTitle:text(chapter.title);
@@ -861,7 +866,7 @@
           ? counts.concepts+' '+(ta?t.concepts:counts.concepts===1?'concept':'concepts')
           : countFor(kind);
         b.innerHTML='<span class="hub-section-icon" aria-hidden="true">'+((zenPilot&&kind==='examples'?solvedIcon:window.TriggleGlyph?.icon(symbols[kind]))||'')+'</span>'+
-          '<strong>'+e(labelFor(kind))+'</strong>'+
+          '<strong>'+e(zenPilot&&kind==='concepts'?(ta?'காட்சிக் கருத்துகள்':'Visual Concepts'):labelFor(kind))+'</strong>'+
           '<span class="hub-section-count">'+e(count)+'</span>'+
           '<span class="hub-section-arrow" aria-hidden="true">'+(window.TriggleGlyph?.icon('next')||'→')+'</span>';
         b.addEventListener('click',()=>onSection(kind));
