@@ -48,7 +48,7 @@ function measureDialog() {
   if (!contains({top: 0, left: 0, right: innerWidth, bottom: innerHeight}, bounds(dialog))) issues.push('Dialog exceeds the viewport');
   if (list.scrollWidth > list.clientWidth + 1 || dialog.scrollWidth > dialog.clientWidth + 1) issues.push('Horizontal overflow');
   const rows = [];
-  let previous = null;
+  const boxes = [];
   for (const option of list.querySelectorAll('button')) {
     const box = bounds(option);
     const title = option.querySelector('strong');
@@ -57,23 +57,24 @@ function measureDialog() {
     const mark = option.querySelector('.path-option-mark');
     const text = title.textContent;
     if (box.height < 44 || box.width < 44) issues.push('Small touch target: ' + text);
-    if (previous && box.top < previous.bottom - 1) issues.push('Overlapping cards: ' + text);
+    if (boxes.some(other => overlaps(box, other))) issues.push('Overlapping cards: ' + text);
     if (box.left < bounds(list).left || box.right > bounds(list).right + 1 || option.scrollWidth > option.clientWidth + 1) {
       issues.push('Card exceeds the scroll area: ' + text);
     }
     const content = [title, meta, number, mark].filter(Boolean);
     const contentBoxes = content.map(element => {
-      checkText(element, bounds(element));
+      if (!element.querySelector('svg')) checkText(element, bounds(element));
+      else if(!contains(bounds(element),bounds(element.querySelector('svg')))) issues.push('Clipped navigation icon');
       return bounds(element);
     });
     if (contentBoxes.some((part, index) => !contains(box, part) ||
       contentBoxes.slice(index + 1).some(other => overlaps(part, other)))) issues.push('Overlapping card contents: ' + text);
     if (/�/.test(option.textContent)) issues.push('Replacement glyph: ' + text);
     rows.push({
-      title: text, number: number?.textContent, meta: meta.textContent, mark: mark?.textContent,
+      title: text, number: number?.textContent, meta: meta.textContent, mark: mark?.querySelector('svg')?.dataset.mark,
       current: option.getAttribute('aria-current'), height: box.height
     });
-    previous = box;
+    boxes.push(box);
   }
   return {
     issues, rows, scrolls: list.scrollHeight > list.clientHeight,
@@ -187,7 +188,7 @@ async function verifySelection(page, chapterTrigger, grade, chapter) {
                   assert.ok(result.rows.every((row, index) => expected[index].count > 0 ?
                     /^\d+ (questions?|வினா|வினாக்கள்)$/.test(row.meta) :
                     /^(No exercise questions yet|பயிற்சி வினாக்கள் இன்னும் இல்லை)$/.test(row.meta)), label + ' availability');
-                  assert.deepEqual(result.rows.filter(row => row.current === 'true' && row.mark === '✓').map(row => Number(row.number)), [chapter], label + ' current chapter');
+                  assert.deepEqual(result.rows.filter(row => row.current === 'true' && row.mark === 'check').map(row => Number(row.number)), [chapter], label + ' current chapter');
                   assert.equal(await page.locator('#pathDialog').getAttribute('aria-describedby'), 'pathHint');
                   chapterRows += result.rows.length;
                   if (screenshots && lang === 'ta' && (width === 320 || width === 390)) {

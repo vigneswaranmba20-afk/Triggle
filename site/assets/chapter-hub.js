@@ -744,7 +744,6 @@
     const zenPilot=chapter.id==='g9-ch1';
     const t=texts[lang==='ta'?'ta':'en'];
     const solvedIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2.5h9l5 5v14H5zM14 2.5v5h5M8.5 10.5H15M8.5 13.5H12M9 17l2.5 2.5 5-5"/></svg>';
-    const sigmaIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 3H5l8.5 9L5 21h14"/></svg>';
     const chapterTypeset=s=>typeset(grade===9?(window.TriggleG9Math?.text(s)??s):s);
     const text=obj=>typeof obj==='string'?obj:(obj?.[lang]||obj?.en||'');
     const sets=categorized(questions); // Examples stay archived in Grades 11/12; restored for Grades 9 and 10.
@@ -796,8 +795,8 @@
         button.type='button';button.className='hub-exercise-link';button.dataset.exercise=key;
         const label=document.createElement('strong');label.textContent=name;
         const count=document.createElement('small');count.textContent=items.length+' '+(lang==='en'&&items.length===1?'question':t.questions);
-        const arrow=document.createElement('span');arrow.className='hub-exercise-arrow';arrow.textContent='›';arrow.setAttribute('aria-hidden','true');
-        button.append(label,count,arrow);
+        const arrow=document.createElement('span');arrow.className='hub-exercise-arrow';arrow.innerHTML=window.TriggleGlyph?.icon('chevron')||'›';arrow.setAttribute('aria-hidden','true');
+        button.append(Jade.glyph('exercises'),label,count,arrow);
         button.addEventListener('click',()=>onQuestion(items[0]));
         index.append(button);
       }
@@ -818,15 +817,16 @@
     const nav=document.createElement('nav');nav.className='hub-top-actions';
     nav.setAttribute('aria-label',t.navigation);
     nav.append(section
-      ? mk('← '+t.back,()=>onSection(null),'hub-back-menu')
-      : mk(sharedLayout?(ta?classLabel+' அத்தியாயங்கள்':classLabel+' chapters'):'← '+t.classBack,onClass,'hub-back-class'));
+      ? mk(t.back,()=>onSection(null),'hub-back-menu')
+      : mk(sharedLayout?(ta?classLabel+' அத்தியாயங்கள்':classLabel+' chapters'):t.classBack,onClass,'hub-back-class'));
+    if((section&&!zenPilot)||(!section&&!sharedLayout))nav.firstElementChild.prepend(Jade.glyph('previous'));
     if(sharedLayout&&!section){
-      const separator=document.createElement('span');separator.textContent='›';separator.setAttribute('aria-hidden','true');
+      const separator=document.createElement('span');separator.innerHTML=window.TriggleGlyph?.icon('chevron')||'›';separator.setAttribute('aria-hidden','true');
       const current=zenPilot?mk(chapterNumber,event=>opts.onPickChapter?.(event?.currentTarget||current),'pilot-chapter-link'):document.createElement('span');current.textContent=chapterNumber;current.setAttribute('aria-current','page');
       nav.append(separator,current);
     }
     if(zenPilot&&section){
-      const divider=document.createElement('span');divider.textContent='›';divider.setAttribute('aria-hidden','true');
+      const divider=document.createElement('span');divider.innerHTML=window.TriggleGlyph.icon('chevron');divider.setAttribute('aria-hidden','true');
       const back=nav.querySelector('.hub-back-menu');back.textContent=chapterNumber;back.setAttribute('aria-label',t.back);
       nav.prepend(mk(classLabel,onClass,'pilot-class-link'),divider);
     }
@@ -868,7 +868,7 @@
         b.innerHTML='<span class="hub-section-icon" aria-hidden="true">'+((zenPilot&&kind==='examples'?solvedIcon:window.TriggleGlyph?.icon(symbols[kind]))||'')+'</span>'+
           '<strong>'+e(zenPilot&&kind==='concepts'?(ta?'காட்சிக் கருத்துகள்':'Visual Concepts'):labelFor(kind))+'</strong>'+
           '<span class="hub-section-count">'+e(count)+'</span>'+
-          '<span class="hub-section-arrow" aria-hidden="true">'+(window.TriggleGlyph?.icon('next')||'→')+'</span>';
+          '<span class="hub-section-arrow" aria-hidden="true">'+(window.TriggleGlyph.icon('chevron'))+'</span>';
         b.addEventListener('click',()=>onSection(kind));
         return b;
       };
@@ -884,8 +884,8 @@
           const revision=document.createElement('a');
           revision.href='./revision/index.html?grade='+grade+'&chapter='+chapter.number+'&lang='+lang;
           revision.className='hub-revision-link revision-entry';
-          revision.innerHTML='<span class="hub-section-icon" aria-hidden="true">'+((zenPilot?sigmaIcon:window.TriggleGlyph?.icon('solution'))||'')+'</span><strong>'+
-            (ta?'சூத்திரங்களும் மீள்பார்வையும்':'Formulas &amp; Revision')+'</strong>';
+          revision.innerHTML='<span class="hub-section-icon" aria-hidden="true">'+window.TriggleGlyph.icon('sigma')+'</span><strong>'+
+            (ta?'சூத்திரங்களும் மீள்பார்வையும்':'Formulas &amp; Revision')+'</strong><span class="hub-section-arrow" aria-hidden="true">'+window.TriggleGlyph.icon('chevron')+'</span>';
           grid.append(revision);
         }
       });
@@ -963,7 +963,7 @@
           crumbs.className='concept-crumbs';
           crumbs.setAttribute('aria-label',ta?'பாடப் பாதை':'Breadcrumb');
           const separator=document.createElement('span');
-          separator.textContent='›';
+          separator.innerHTML=window.TriggleGlyph?.icon('chevron')||'›';
           separator.setAttribute('aria-hidden','true');
           crumbs.append(mk(classLabel,onClass,'concept-class'),separator,
             mk(chapterNumber,()=>onSection(null),'concept-chapter'));
@@ -987,25 +987,26 @@
           const diffText=diffLabels[level]||'';
           const icon=document.createElement('span');icon.className='hub-example-icon';
           icon.setAttribute('aria-hidden','true');
-          icon.innerHTML=zenPilot?solvedIcon:(window.TriggleGlyph?.icon('solution')||'∠');
-          const lbl=document.createElement('span');lbl.className='hub-question-label';
+          icon.innerHTML=window.TriggleGlyph.chapter(chapter.id);
+          const lbl=document.createElement('span');lbl.className='hub-question-label jade-label';
           lbl.textContent=text(item.label);
           const ttl=document.createElement('span');ttl.className='hub-question-title';
           ttl.textContent=text(item.title);
-          const arr=document.createElement('span');arr.className='hub-question-arrow';arr.textContent='›';arr.setAttribute('aria-hidden','true');
           button.append(icon,lbl);
           if(diffText){
             const badge=document.createElement('span');badge.className='hub-example-difficulty is-'+level;
+            badge.dataset.level=level==='difficult'?'hard':level;
             badge.textContent=diffText;
             button.append(badge);
           }
-          if(!zenPilot){if(ttl.textContent)button.append(ttl);button.append(arr);}
+          if(!zenPilot&&ttl.textContent)button.append(ttl);
           button.setAttribute('aria-label',[text(item.label),diffText,ttl.textContent].filter(Boolean).join(' · '));
           button.title=[text(item.label),ttl.textContent].filter(Boolean).join(' — ');
           button.addEventListener('click',()=>onQuestion(item));
           group.append(button);
         }
         panel.append(group);
+        Jade.mount(group,lang,true);
       }
     }
     if(section==='activities'&&activityEntries.length&&window.TriggleTextbookActivities){

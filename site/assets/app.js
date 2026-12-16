@@ -321,11 +321,11 @@
    // Keep Class as a visible, usable switcher without repeating that title.
    if(!chapterOverview){choices.push({text:pilot?(lang==='ta'?'அத். 1':'Ch. 1'):tr(chapter),type:'chapter'});choices.push({text:labelForGroup(current.exercise),type:'exercise'});}
    choices.forEach((c,i)=>{
-     if(i){const sep=document.createElement('span');sep.className='crumb-sep';sep.textContent='›';sep.setAttribute('aria-hidden','true');nav.append(sep)}
+     if(i){const sep=document.createElement('span');sep.className='crumb-sep';sep.innerHTML=window.TriggleGlyph.icon('chevron');sep.setAttribute('aria-hidden','true');nav.append(sep)}
      const b=document.createElement('button');b.type='button';b.className='crumb-link';
      const label=document.createElement('span');label.className='ver-crumb-label';label.textContent=c.text;
      if(c.type==='exercise')label.id='questionLabel';
-     const chevron=document.createElement('span');chevron.textContent='⌄';chevron.setAttribute('aria-hidden','true');
+     const chevron=document.createElement('span');chevron.innerHTML=window.TriggleGlyph.icon('down');chevron.setAttribute('aria-hidden','true');
      b.append(label,chevron);
      b.title=c.type==='chapter'
        ?c.text+' · '+(lang==='ta'?'அத்தியாயத்தைத் தேர்வு செய்க':'Choose a chapter')
@@ -348,6 +348,12 @@
      nav.append(b)
    });
  }
+ function difficultyLabel(level){
+  const labels=lang==='ta'?
+    {easy:'எளிது',medium:'நடுத்தரம்',difficult:'கடினம்',hard:'கடினம்'}:
+    {easy:'Easy',medium:'Medium',difficult:document.body.classList.contains('g9-ch1-zen')?'Hard':'Difficult',hard:'Hard'};
+  return labels[level]||'';
+ }
  function openPath(type,trigger){
    const dialog=$('pathDialog'),list=$('pathOptions');
    const names={en:{class:'Class',chapter:'Chapters',exercise:'Exercises',question:'Questions'},ta:{class:'வகுப்பு',chapter:'அத்தியாயங்கள்',exercise:'பயிற்சிகள்',question:'வினாக்கள்'}};
@@ -367,7 +373,7 @@
      }
    }else if(type==='question'){
      activeList().forEach(item=>options.push({
-       title:questionLabel(item),meta:tr(item.title),active:item.id===catalogueId(current),choose:()=>selectLesson(item)
+       item,title:questionLabel(item),meta:tr(item.title),active:item.id===catalogueId(current),choose:()=>selectLesson(item)
      }));
    }else{
      const chapter=chapterForItem(current);
@@ -381,11 +387,26 @@
      const button=document.createElement('button');
      button.type='button';
      button.className='path-option'+(option.active?' selected':'');
-     const mark='<span class="path-option-mark" aria-hidden="true">'+(option.active?'✓':'›')+'</span>';
+     const mark='<span class="path-option-mark" aria-hidden="true">'+window.TriggleGlyph.icon(option.active?'check':'chevron')+'</span>';
      const copy='<span class="path-option-copy"><strong>'+esc(option.title)+'</strong><small>'+esc(option.meta)+'</small></span>';
      button.innerHTML=chapterPicker
        ? '<span class="path-option-symbols"><span class="path-number">'+esc(option.number)+'</span>'+(option.active?mark:'')+'</span>'+copy
        : copy+mark;
+     if(option.item){
+       const icon=document.createElement('span');
+       icon.className='path-topic';
+       icon.setAttribute('aria-hidden','true');
+       icon.innerHTML=window.TriggleGlyph.chapter(chapterForItem(option.item)?.id);
+       button.prepend(icon);
+       const level=window.TriggleDifficulty?.get(option.item)?.level;
+       if(level){
+         const difficulty=document.createElement('span');
+         difficulty.className='g12-difficulty';
+         difficulty.dataset.level=level;
+         difficulty.textContent=difficultyLabel(level);
+         if(difficulty.textContent)button.querySelector('.path-option-copy').append(difficulty);
+       }
+     }
      if(option.active&&type!=='exercise')button.setAttribute('aria-current','true');
      button.autofocus=option.active&&type==='question';
      button.onclick=()=>{dialog.close();option.choose()};
@@ -393,6 +414,7 @@
    }
    list.replaceChildren(choices);
    dialog.classList.toggle('is-chapter-picker',chapterPicker);
+   dialog.classList.toggle('is-question-picker',type==='question');
    const hint=$('pathHint');
    hint.hidden=!chapterPicker;
    if(chapterPicker){
@@ -1194,11 +1216,8 @@
   renderIndependentPractice();
   const difficulty=window.TriggleDifficulty?.get(current);
   const indicator=$('difficultyIndicator');
-  const difficultyLabels=lang==='ta'?
-    {easy:'எளிது',medium:'நடுத்தரம்',difficult:'கடினம்'}:
-    {easy:'Easy',medium:'Medium',difficult:document.body.classList.contains('g9-ch1-zen')?'Hard':'Difficult',hard:'Hard'};
   indicator.hidden=!difficulty;
-  indicator.textContent=difficulty?(difficultyLabels[difficulty.level]||''):'';
+  indicator.textContent=difficulty?difficultyLabel(difficulty.level):'';
   indicator.lang=lang;
   if(difficulty)indicator.dataset.level=difficulty.level;else delete indicator.dataset.level;
   // A review flag never replaces or conceals authored working.

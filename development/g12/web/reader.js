@@ -16,7 +16,13 @@ function el(tag,text='',cls=''){
   if(cls)node.className=cls;
   return node;
 }
-function link(text,hash,cls='link'){const a=el('a',text,cls);a.href='#'+hash;return a;}
+function link(text,hash,cls='link'){
+  const a=el('a',text.replace(/^← | →$/g,''),cls);
+  if(text.startsWith('← '))a.prepend(Jade.glyph('previous'));
+  if(text.endsWith(' →'))a.append(Jade.glyph('next'));
+  a.href='#'+hash;
+  return a;
+}
 const TA_TEX_MAP=[
   ['number of nonzero rows in row-echelon form','படி வடிவ பூச்சியமற்ற நிரைகளின் எண்ணிக்கை'],
   [' (imaginary axis)',' (கற்பனை அச்சு)'],
@@ -540,7 +546,7 @@ function breadcrumb(items){
   const nav=el('nav','','breadcrumb');
   nav.setAttribute('aria-label',T('Breadcrumb','வழித்தடம்'));
   items.forEach((item,i)=>{
-    if(i>0){const sep=el('span','›','crumb-sep');sep.setAttribute('aria-hidden','true');nav.append(sep);}
+    if(i>0){const sep=Jade.glyph('chevron');sep.classList.add('crumb-sep');sep.setAttribute('aria-hidden','true');nav.append(sep);}
     if(item.hash){const a=el('a',item.label);a.href='#'+item.hash;nav.append(a);}
     else{const cur=el('span',item.label,'crumb-cur');cur.setAttribute('aria-current','page');nav.append(cur);}
   });
@@ -554,7 +560,7 @@ function hubTile(hash,iconSvg,titleText,metaText,descText){
   const icon=el('span','','hub-tile-icon');
   icon.setAttribute('aria-hidden','true');
   icon.innerHTML=iconSvg;
-  const arrow=el('span','→','hub-tile-arrow');
+  const arrow=Jade.glyph('chevron');arrow.classList.add('hub-tile-arrow');
   arrow.setAttribute('aria-hidden','true');
   top.append(icon,arrow);
   a.append(top,el('strong',titleText,'hub-tile-title'));
@@ -573,7 +579,7 @@ const GUIDE_ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" str
 
 function exerciseTile(ex,count){
   const tile=link('', 'ex-'+ex, 'link exercise-tile');
-  tile.append(el('span',T('Exercise ','பயிற்சி ')+ex,'ex-title'),el('small',countLabel(count)));
+  tile.append(Jade.glyph('exercises'),el('span',T('Exercise ','பயிற்சி ')+ex,'ex-title'),el('small',countLabel(count)),Jade.glyph('chevron'));
   return tile;
 }
 
@@ -651,11 +657,11 @@ function chapterHubCard(num,hash,iconSvg,titleText,metaText){
   a.href='#'+hash;
   const top=el('span','','chapter-hub-top');
   const icon=el('span','','hub-tile-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=window.TriggleGlyph?.chapter('g12-ch'+Number(num))||iconSvg;
-  const arrow=el('span','→','hub-tile-arrow');arrow.setAttribute('aria-hidden','true');
+  const arrow=Jade.glyph('chevron');arrow.classList.add('hub-tile-arrow');arrow.setAttribute('aria-hidden','true');
   top.append(icon,arrow);
   if(window.G12Review){
     const approved=G12Release.public.includes(Number(num));
-    arrow.replaceWith(G12Review.badge(approved,true));
+    if(!approved)arrow.replaceWith(G12Review.lockIcon());
     if(!approved)metaText=T('Teacher view','ஆசிரியர் பார்வை');
     else metaText=countLabel(G12Release.counts[Number(num)]);
   }
@@ -674,7 +680,7 @@ function home(){
     toggle.setAttribute('aria-controls','g12-class-options');
     toggle.setAttribute('aria-expanded','false');
     toggle.setAttribute('aria-label',T('Class 12 Mathematics · Change class','12 ஆம் வகுப்புக் கணிதம் · வகுப்பை மாற்றுக'));
-    const arrow=el('span','⌄');arrow.setAttribute('aria-hidden','true');
+    const arrow=Jade.glyph('down');arrow.setAttribute('aria-hidden','true');
     toggle.append(document.createTextNode(T('Class 12 Mathematics','12 ஆம் வகுப்புக் கணிதம்')+' '),arrow);
     heading.replaceChildren(toggle);
     const chapterCount=window.G12Release?Object.keys(G12Release.counts).length:2+Object.keys(chapterTitles).filter(ch=>questions.some(q=>chapterOf(q)===Number(ch)&&q.kind!=='textbook-example')).length;
@@ -715,8 +721,9 @@ function home(){
     }
   }
   if(window.InfinityReview&&window.TriggleStudy){
-    const index=el('a',T('Formulas & Revision →','சூத்திரங்களும் மீள்பார்வையும் →'),'revision-entry');
+    const index=el('a',T('Formulas & Revision','சூத்திரங்களும் மீள்பார்வையும்'),'revision-entry');
     index.href='./revision/index.html?grade=12&lang='+lang;
+    index.append(Jade.glyph('chevron'));
     root.append(index);
   }
   root.append(chHub);
@@ -756,13 +763,7 @@ function exercise(ex){
     heading
   );
   const g=grid();g.classList.add('exercise-grid');g.setAttribute('aria-label',T('Exercise questions','பயிற்சி வினாக்கள்'));root.append(g);
-  for (const q of items) {
-    const questionLink = link('', q.id);
-    const cases=caseGroup(q);
-    questionLink.append(textbookQuestionHeading(cases.length?{...q,key:q.key.split('-')[0]}:q));
-    if(cases.length)questionLink.append(el('small',cases.map(x=>'('+x.key.split('-')[1]+')').join(' · ')));
-    g.append(questionLink);
-  }
+  populateGrid(g,items,false);
 }
 
 function examplesView(ch){
@@ -776,6 +777,10 @@ function examplesView(ch){
     heading
   );
   const g=grid();g.classList.add('exercise-grid');g.setAttribute('aria-label',T('Worked examples','தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்'));root.append(g);
+  populateGrid(g,items,true);
+}
+
+function populateGrid(g,items,examples){
   for (const q of items) {
     const questionLink = link('', q.id);
     const cases=caseGroup(q);
@@ -783,22 +788,29 @@ function examplesView(ch){
     if(cases.length)questionLink.append(el('small',cases.map(x=>'('+x.key.split('-')[1]+')').join(' · ')));
     g.append(questionLink);
   }
+  Jade.mount(g,lang,examples);
 }
 
 function textbookQuestionHeading(q) {
   const isEx = q.kind === 'textbook-example';
   const number = (isEx ? T('Example ', 'எடுத்துக்காட்டு ') : T('Question ', 'வினா ')) + partLabel(q.key);
-  const heading=window.TriggleGrade12Question.heading(chapterOf(q), number, q.difficulty, lang);
-  if(window.G12Review?.reviewed.has(q.id))heading.append(G12Review.badge());
-  return heading;
+  return window.TriggleGrade12Question.heading(chapterOf(q), el('span',number,'jade-label'), q.difficulty, lang);
 }
 
 function questionNav(q,top=false,grouped=false){
   const ch=chapterOf(q),isEx=q.kind==='textbook-example';
   const sameCh=questions.filter(x=>chapterOf(x)===ch&&(x.kind==='textbook-example')===isEx&&(!grouped||listedQuestion(x)));
   const idx=sameCh.indexOf(grouped?caseGroup(q)[0]||q:q),nav=el('nav','',top?'nav nav-top':'nav');nav.setAttribute('aria-label',top?T('Question navigation, top','வினா வழிசெலுத்தல், மேல்'):T('Question navigation, bottom','வினா வழிசெலுத்தல், கீழ்'));
-  if(idx>0)nav.append(link(T('← Previous',isEx?'← முந்தைய எடுத்துக்காட்டு':'← முந்தைய வினா'),sameCh[idx-1].id));
-  if(idx+1<sameCh.length)nav.append(link(T('Next →',isEx?'அடுத்த எடுத்துக்காட்டு →':'அடுத்த வினா →'),sameCh[idx+1].id,'link next'));
+  if(idx>0){
+    const previous=link(T('Previous',isEx?'முந்தைய எடுத்துக்காட்டு':'முந்தைய வினா'),sameCh[idx-1].id);
+    previous.prepend(Jade.glyph('previous'));
+    nav.append(previous);
+  }
+  if(idx+1<sameCh.length){
+    const next=link(T('Next',isEx?'அடுத்த எடுத்துக்காட்டு':'அடுத்த வினா'),sameCh[idx+1].id,'link next');
+    next.append(Jade.glyph('next'));
+    nav.append(next);
+  }
   return nav;
 }
 
@@ -1043,7 +1055,6 @@ function question(q,keepOpen=false){
   const heading = el('div', '', 'question-heading');
   const title = el('h1', (isEx ? T('Example ', 'எடுத்துக்காட்டு ') : T('Question ', 'வினா ')) + partLabel(q.key));
   const metadata = window.TriggleGrade12Question.heading(ch, title, q.difficulty, lang, 'div');
-  if(window.G12Review?.reviewed.has(q.id))metadata.append(G12Review.badge());
   heading.append(metadata, el('p', (items.indexOf(q) + 1) + ' / ' + items.length, 'question-position'));
   root.append(
     breadcrumb([
@@ -1122,7 +1133,7 @@ function conceptIndexCard(route,index,title,detail=''){
   const copy=el('span','','concept-copy');
   copy.append(el('strong',title));
   if(detail)copy.append(el('small',detail));
-  const arrow=el('span','›','concept-chev');
+  const arrow=Jade.glyph('chevron');arrow.classList.add('concept-chev');
   arrow.setAttribute('aria-hidden','true');
   card.append(number,copy,arrow);
   return card;
@@ -1149,7 +1160,8 @@ function conceptNavigation(chapter,id,position='bottom',workshop=false){
   const previousLabel=T('← Previous concept','← முந்தைய கருத்து');
   if(index>0)nav.append(link(previousLabel,destination(entries[index-1])));
   else{
-    const previous=el('button',previousLabel,'link');
+    const previous=el('button',previousLabel.slice(2),'link');
+    previous.prepend(Jade.glyph('previous'));
     previous.type='button';
     previous.disabled=true;
     nav.append(previous);

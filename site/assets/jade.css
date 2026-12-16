@@ -1,0 +1,243 @@
+/* Shared student tokens. Map older reader variables here so lesson-specific
+   typesetting, figure colours and answer states stay with their renderers. */
+:root, body {
+  --jade-page: #fafaf6;
+  --jade-card: #fff;
+  --jade: #146357;
+  --jade-deep: #164c4c;
+  --jade-text: #102321;
+  --jade-muted: #506560;
+  --jade-sage: #e8f0eb;
+  --jade-line: #dce5df;
+  --jade-easy: #47835f;
+  --jade-medium: #be7c20;
+  --jade-hard: #c66056;
+  --jade-gap: clamp(8px, 2.5vw, 14px);
+  --jade-radius: 14px;
+  --jade-mark: 34px;
+  --jade-touch: 44px;
+  --jade-label: clamp(.84rem, 3.68vw, .96rem);
+  --surface-page: var(--jade-page);
+  --surface-content: var(--jade-card);
+  --text-primary: var(--jade-text);
+  --text-navigation: var(--jade);
+  --text-secondary: var(--jade-muted);
+  --text-explanation: #344945;
+  --bond-border: var(--jade-line);
+  --bond-selection: var(--jade-sage);
+  --bond-tint: var(--jade-sage);
+  --bond-graphite: var(--jade-text);
+  --bond-brass: var(--jade);
+  --bond-ivory: var(--jade-page);
+  --brand-gold: var(--jade);
+  --bond-muted: var(--jade-muted);
+  --control-border: #748882;
+  --ver-question-surface: var(--jade-card);
+}
+.jade-icon {display:inline-flex; align-items:center; justify-content:center; flex:none; color:inherit}
+.jade-icon svg {width:18px; height:18px; stroke-width:1.7}
+.jade-icon [data-mark=chevron] {width:15px; height:15px}
+.jade-tools, .jade-pages {display:flex; align-items:center; gap:var(--jade-gap)}
+.jade-tools {margin:12px 0 14px; scroll-margin-top:72px}
+.jade-tools label {
+  position:relative; display:flex; align-items:center; gap:6px; box-sizing:border-box;
+  min-width:0; height:var(--jade-touch); padding:0 10px; margin:0;
+  border:1px solid #cbd9d2; border-radius:12px; background:white; color:var(--jade);
+}
+.jade-tools .jade-search {flex:1}
+.jade-tools input, .jade-tools select {
+  font:inherit; font-size:.86rem; color:var(--jade-text); padding:0; min-width:0;
+  height:100%; width:100%; background:none; border:0; box-shadow:none;
+}
+.jade-tools input::placeholder {opacity:1; color:var(--jade-muted)}
+.jade-tools select {appearance:none; cursor:pointer; padding:0 27px 0 34px; font-weight:600; font-size:.82rem}
+.jade-tools .jade-filter {padding:0; max-width:46%}
+.jade-filter .jade-icon {position:absolute; pointer-events:none; left:10px}
+.jade-filter .jade-icon:last-child {left:auto; right:8px}
+.jade-filter [data-mark=down] {width:14px}
+.jade-tools label:focus-within {outline:2px solid var(--jade); outline-offset:2px}
+.jade-pages {justify-content:center; margin:20px auto; gap:4px}
+.jade-pages button {
+  display:grid; place-items:center; padding:0; width:var(--jade-touch); height:var(--jade-touch);
+  font:inherit; font-size:.9rem; font-weight:650; color:var(--jade-deep);
+  background:none; border:1px solid transparent; border-radius:12px; cursor:pointer;
+}
+.jade-pages button[aria-current] {background:var(--jade); color:white}
+.jade-pages button:disabled {opacity:.38; cursor:default}
+.jade-status {text-align:center; color:var(--jade-muted)}
+.jade-sr {position:absolute; height:1px; width:1px; overflow:hidden; clip-path:inset(50%); margin:0}
+
+/* Use the textbook layer for rules that supersede the legacy chapter themes. */
+@layer textbook {
+  html, body, body.ver-glyph, body .workspace, body .discovery-view {
+    background:var(--jade-page)!important; color:var(--jade-text)!important;
+  }
+  body :focus-visible {outline:3px solid var(--jade)!important; outline-offset:2px!important}
+  body .jade-tools :focus-visible {outline:0!important}
+  body :is(.appbar, .bar) {background:white!important; box-shadow:none!important; border-color:var(--jade-line)!important}
+  body :is(.brand, .home-wordmark, .home-wordmark b) {color:var(--jade-text)!important; letter-spacing:-.025em!important}
+  body :is(.brand img, .home-wordmark img) {width:32px!important; height:32px!important}
+  body :is(.home-icon, .lang-switch, .vp-toggle) {border-radius:12px!important; border-color:var(--jade-line)!important; box-shadow:none!important}
+  body .home-icon {color:var(--jade)!important}
+  body .lang-switch, body .vp-toggle {background:var(--jade-sage)!important; padding:3px!important}
+  body .lang-switch :is(button,#current-language) {
+    box-sizing:border-box!important; min-height:var(--jade-touch)!important; min-width:44px!important;
+    font-size:.83rem!important; color:var(--jade-deep)!important; background:transparent!important; box-shadow:none!important;
+  }
+  body .lang-switch :is(#current-language,button[aria-pressed=true]), body .vp-toggle button[aria-pressed=true] {
+    background:var(--jade)!important; color:white!important; border-radius:9px!important;
+  }
+  body :is(.jade-grid > [hidden], .jade-pages[hidden]) {display:none!important}
+  body :is(.chapter-hub-grid, .chapter-grid, .hub-exercise-index, .jade-grid, .hub-tiles, .discover-chapter-grid) {
+    display:grid!important; grid-template-columns:repeat(2,minmax(0,1fr))!important; gap:var(--jade-gap)!important;
+  }
+  body :is(.chapter-hub-card, .hub-tile, .chapter-grid .exercise-tile, .hub-exercise-link, .jade-grid > :not([hidden]),
+           .discover-grade-grid .discover-grade, .discover-chapter, .hub-section, .card, .concept-index-card, .path-option) {
+    background:var(--jade-card)!important; color:var(--jade-text)!important;
+    border:1px solid var(--jade-line)!important; border-radius:var(--jade-radius)!important;
+    box-shadow:none!important; min-width:0!important;
+  }
+  body :is(.chapter-hub-card, .hub-tile) {padding:13px!important; gap:5px!important; min-height:0!important}
+  body :is(.chapter-hub-number, .hub-tile-arrow, .g12-class-switch, .revision-entry, .discover-chapter-number,
+           .discover-card-arrow, .home-atlas-arrow, .home-grade-label, .breadcrumb a, .hub-top-actions button) {color:var(--jade)!important}
+  body :is(.chapter-hub-card strong, .hub-tile-title, .discover-chapter strong) {
+    font-size:.95rem!important; line-height:1.4!important; color:var(--jade-text)!important; overflow-wrap:anywhere!important;
+  }
+  body :is(.chapter-hub-card small, .hub-tile-meta, .exercise-grid small, .home-chapter-count, .exercise-count) {
+    color:var(--jade-muted)!important; font-size:.8rem!important; font-weight:500!important;
+  }
+  body :is(.hub-tile-icon, .g12-question-icon, .hub-example-icon, .ver-emblem, .chapter-title .matrix-mark,
+           .chapter-title .complex-mark, .hub-section-icon, .home-atlas-number) {
+    display:inline-grid!important; place-items:center!important; background:var(--jade-sage)!important;
+    color:var(--jade)!important; border:0!important; border-radius:11px!important;
+    width:40px!important; height:40px!important; flex:none!important;
+  }
+  body :is(.hub-tile-icon, .g12-question-icon, .hub-example-icon, .ver-emblem, .matrix-mark, .complex-mark, .hub-section-icon) svg {
+    color:inherit!important; width:23px!important; height:23px!important; stroke-width:1.65!important; transform:none!important;
+  }
+  body .home-atlas-number {font:650 1.35rem/1 system-ui!important; width:48px!important; height:48px!important}
+  body .home-grade-label {font-size:1.03rem!important; font-weight:700!important}
+  body .home-atlas-arrow {top:50%!important; transform:translateY(-50%)!important; display:flex!important}
+  body .home-active::before, body .discover-home::before, body .discover-grade::before, body .discover-grade::after,
+  body .exercise-tile::after, body .jade-grid > *::after, body .jade-grid > *::before {content:none!important}
+  body .revision-entry, body .nav .link {display:inline-flex!important; align-items:center!important; gap:6px!important; min-height:44px!important}
+  body .nav .next {color:white!important; background:var(--jade)!important; border-color:var(--jade)!important}
+  body .exercise-heading {align-items:baseline!important; flex-wrap:wrap!important; gap:4px 12px!important}
+  body :is(.exercise-heading h1, .chapter-title h1) {font-size:clamp(1.16rem,5.3vw,1.55rem)!important; line-height:1.4!important}
+  body .breadcrumb {align-items:center!important; gap:6px!important; margin-block:0 10px!important}
+  body .breadcrumb a {display:inline-flex!important; align-items:center; min-height:44px; text-decoration:none!important}
+  body .breadcrumb .crumb-sep {color:var(--jade-muted)!important}
+  body .jade-grid {margin:0!important; padding:0!important}
+  body .jade-grid > :not([hidden]), body .chapter-grid .exercise-tile, body .hub-exercise-index .hub-exercise-link {
+    display:grid!important; grid-template-columns:var(--jade-mark) minmax(0,1fr) 14px!important;
+    grid-template-rows:auto auto!important; align-content:center!important; align-items:center!important;
+    gap:3px 7px!important; min-height:78px!important; height:auto!important; padding:11px 9px!important;
+    font:inherit!important; text-align:left!important; text-decoration:none!important;
+  }
+  body .jade-grid .g12-question-header {display:contents!important}
+  body .jade-grid :is(.jade-label,.ex-title), body :is(.exercise-tile .ex-title,.hub-exercise-link strong) {
+    grid-area:1/2!important; font-size:var(--jade-label)!important; font-weight:720!important;
+    line-height:1.38!important; letter-spacing:-.02em!important; color:var(--jade-text)!important;
+    max-width:100%!important; white-space:normal!important; overflow-wrap:anywhere!important; text-align:left!important;
+  }
+  body .jade-grid :is(.g12-question-icon,.hub-example-icon), body :is(.hub-exercise-link,.exercise-tile) > .jade-icon:first-child {
+    grid-area:1/1/3/2!important; width:var(--jade-mark)!important; height:var(--jade-mark)!important;
+    display:grid!important; place-items:center; border-radius:10px!important; background:var(--jade-sage); color:var(--jade);
+  }
+  body .jade-grid :is(.g12-question-icon,.hub-example-icon) svg {width:20px!important; height:20px!important}
+  body :is(.jade-grid,.chapter-grid,.hub-exercise-index) > * > :is(.jade-icon:last-child,.hub-exercise-arrow) {
+    grid-area:1/3/3/4!important; position:static!important; color:var(--jade)!important; transform:none!important;
+  }
+  body .hub-exercise-arrow svg {width:15px!important; height:15px!important}
+  body .jade-grid [data-level], body :is(.exercise-tile,.hub-exercise-link) small {grid-area:2/2!important; font-size:.78rem!important; color:var(--jade-muted)!important}
+  body .jade-grid small {grid-column:1/-1!important}
+  body .jade-grid .hub-question-title {display:none!important}
+  body :is(.g12-difficulty,.hub-example-difficulty,#difficultyIndicator):not([hidden]) {
+    display:inline-flex!important; align-items:center!important; gap:6px!important; font-size:.77rem!important;
+    line-height:1.45!important; color:var(--jade-muted)!important; font-weight:500!important; padding:0!important;
+    background:none!important; border:0!important; white-space:normal!important;
+  }
+  [data-level=easy] {--dot:var(--jade-easy)}
+  [data-level=medium] {--dot:var(--jade-medium)}
+  :is([data-level=hard],[data-level=difficult]) {--dot:var(--jade-hard)}
+  body :is(.g12-difficulty,.hub-example-difficulty,#difficultyIndicator)[data-level]::before {
+    content:""!important; width:7px!important; height:7px!important; border-radius:50%!important; flex:none!important; background:var(--dot)!important;
+  }
+  @media(max-width:374px) {
+    body {--jade-mark:27px}
+    body .jade-grid > :not([hidden]), body .chapter-grid .exercise-tile, body .hub-exercise-index .hub-exercise-link {
+      padding:10px 6px!important; column-gap:4px!important;
+    }
+    body .jade-tools input, body .jade-tools select {font-size:.78rem}
+  }
+  @media(max-width:540px) {
+    body:lang(ta) .jade-grid > :not([hidden]) {grid-template-columns:1fr 14px!important}
+    body:lang(ta) .jade-grid :is(.g12-question-icon,.hub-example-icon) {grid-area:1/1!important}
+    body:lang(ta) .jade-grid .jade-label {grid-area:2/1/3/-1!important; line-height:1.65!important}
+    body:lang(ta) .jade-grid [data-level] {grid-area:3/1/4/-1!important}
+    body:lang(ta) .jade-grid > * > .jade-icon:last-child {grid-area:1/2!important}
+  }
+  @media(min-width:680px) {
+    body :is(.chapter-hub-grid, .chapter-grid, .hub-exercise-index, .jade-grid, .discover-chapter-grid) {
+      grid-template-columns:repeat(3,minmax(0,1fr))!important;
+    }
+  }
+  @media(prefers-reduced-motion:reduce) {
+    html,body *,body *::before,body *::after {scroll-behavior:auto!important; animation:none!important; transition:none!important}
+  }
+}
+
+@layer textbook {
+  body .discover-home-classes::before {content:none!important}
+  body .chapter-grid .ex-title {padding:0!important}
+  body .hub-section-grid :is(.hub-section-card,.hub-revision-link) {
+    position:relative!important; display:flex!important; flex-direction:column!important;
+    align-items:flex-start!important; justify-content:start!important; gap:6px!important; padding:12px!important;
+    border-radius:var(--jade-radius)!important; border:1px solid var(--jade-line)!important;
+    color:var(--jade-text)!important; background:white!important; text-align:left!important;
+  }
+  body .hub-section-grid .hub-section-arrow {position:absolute!important; top:12px!important; right:10px!important; color:var(--jade)!important}
+  body :is(.hub-top-actions,.concept-crumbs,.hub-section-arrow,.discover-class-switch,.crumb-link,.crumb-sep,.path-option-mark) .ver-icon {
+    width:15px!important; height:15px!important; flex:none; vertical-align:middle;
+  }
+  body .hub-top-actions button, body #crumb .crumb-link {
+    min-height:44px!important; font-size:.84rem!important; background:transparent!important; border:0!important; color:var(--jade)!important;
+  }
+  body #chapterOverview .hub-example-card {justify-items:start!important}
+  body #chapterOverview .hub-example-card .hub-example-difficulty {justify-self:start!important}
+  body #chapterOverview .hub-example-card .hub-example-icon {justify-self:center!important}
+  body #chapterOverview .hub-example-card .jade-label {padding:0!important}
+  body.g9-ch1-zen .appbar #homeBtn .home-wordmark {display:none!important}
+  body.g9-ch1-zen .appbar #homeBtn .home-icon {display:flex!important}
+  body.g9-ch1-zen .appbar #homeBtn .home-icon svg {width:20px!important; height:20px!important}
+  body.g9-ch1-zen .appbar .brand-mobile {display:flex!important; align-items:center; gap:6px; font-size:.85rem!important}
+  body.g9-ch1-zen .appbar .brand-mobile img {width:30px!important; height:30px!important}
+  body.g9-ch1-zen .appbar .brand-mobile b {display:block!important}
+  body .path-option-mark {display:inline-flex!important; align-items:center; justify-content:center}
+  body .path-option[aria-current=true] {background:var(--jade-sage)!important; border-color:var(--jade)!important}
+  body #pathDialog.is-question-picker .path-options {
+    display:grid!important; grid-template-columns:repeat(auto-fit,minmax(min(100%,8rem),1fr))!important;
+    grid-auto-rows:max-content!important; align-content:start; gap:8px!important;
+  }
+  body #pathDialog.is-question-picker .path-option {
+    display:grid!important; grid-template-columns:minmax(0,1fr) auto!important; grid-template-rows:auto 1fr!important;
+    align-items:start!important; padding:10px!important; gap:6px!important; min-height:max-content!important; height:auto!important;
+  }
+  body .path-topic {
+    display:grid; place-items:center; color:var(--jade); background:var(--jade-sage);
+    width:var(--jade-mark); height:var(--jade-mark); border-radius:10px;
+  }
+  body .path-topic svg {width:20px; height:20px}
+  body .is-question-picker .path-option-copy {grid-area:2/1/3/-1!important; overflow-wrap:anywhere}
+  body .is-question-picker .path-option-mark {grid-area:1/2!important; align-self:center}
+  body #pathClose {display:grid!important; place-items:center!important; padding:0!important}
+  body .path-option-copy :is(strong,small) {color:var(--jade-text)!important}
+  @media(max-width:400px) {
+    body.g9-ch1-zen .appbar:has(#browseBtn:not([hidden])) .brand-mobile b {display:none!important}
+    body .jade-tools label {padding-inline:7px}
+    body .jade-tools .jade-filter {padding:0}
+    body:lang(ta) .jade-tools select {padding-inline:28px 6px}
+    body:lang(ta) .jade-filter .jade-icon:last-child {display:none}
+    body:lang(ta) .jade-filter .jade-icon:first-child {left:6px}
+  }
+}

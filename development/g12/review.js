@@ -12,14 +12,14 @@ window.G12Review = (() => {
     headers:{'Content-Type':'application/json','X-Requested-With':'samacheer-g12-gate'},
     body:JSON.stringify(body)
   });
-  function badge(approved=true, compact=false) {
+  function lockIcon() {
     const node = document.createElement('span');
-    node.className = approved?'g12-reviewed':'g12-locked';
-    const label = approved?translate('Teacher reviewed','ஆசிரியர் சரிபார்த்தது'):translate('Locked','பூட்டப்பட்டுள்ளது');
-    node.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+
-      (approved?'<circle cx="12" cy="12" r="9.5"/><path d="m7.5 12 3 3 6-6"/>':'<rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/>')+'</svg>';
-    if(compact){node.role='img';node.setAttribute('aria-label',label);node.title=label;}
-    else node.append(label);
+    node.className = 'g12-locked';
+    const label = translate('Locked','பூட்டப்பட்டுள்ளது');
+    node.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></svg>';
+    node.role='img';
+    node.setAttribute('aria-label',label);
+    node.title=label;
     return node;
   }
   async function open(destination) {
@@ -93,5 +93,5 @@ window.G12Review = (() => {
       document.querySelector('header').after(exit);
     });
   }
-  return {teacher, badge, reviewed, guard, open};
+  return {teacher, lockIcon, guard, open};
 })();

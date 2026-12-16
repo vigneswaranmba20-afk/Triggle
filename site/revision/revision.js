@@ -438,7 +438,7 @@
       for(const entry of data){
         const a=link('',revision(entry.chapter));
         a.append(emblem(entry.chapter),el('span',entry.chapter+'.  '+entry.title[lang]),icon('next'));
-        if(senior&&window.G12Review&&!G12Release.public.includes(entry.chapter))a.prepend(G12Review.badge(false,true));
+        if(senior&&window.G12Review&&!G12Release.public.includes(entry.chapter))a.prepend(G12Review.lockIcon());
         list.append(a);
       }
       sheet.append(list);return;
