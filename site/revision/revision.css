@@ -167,3 +167,14 @@ main{container-type:inline-size}
  .prompt .bookmark{grid-column:2;grid-row:1}
  .heading .tile{align-self:flex-start}
 }
+
+/* Scoped to Grade 9 Chapter 1. Existing revision palette stays unchanged. */
+.g9-ch1-revision-zen header{position:sticky;top:0;z-index:10;transition:transform .18s ease;}
+.g9-ch1-revision-zen header.pilot-bar-hidden:not(:focus-within){transform:translateY(-105%);}
+.g9-ch1-revision-zen .bar{flex-wrap:nowrap;gap:.25rem;}
+.g9-ch1-revision-zen .brand{flex:none;min-width:44px;justify-content:center;}
+.g9-ch1-revision-zen .brand span,.g9-ch1-revision-zen #home{display:none;}
+.g9-ch1-revision-zen .pilot-revision-crumb{flex:1;min-width:0;gap:.25rem;margin:0;font-size:.76rem;flex-wrap:wrap;}
+.g9-ch1-revision-zen .pilot-revision-crumb a+a:before{margin-right:.25rem;}
+.g9-ch1-revision-zen .lang-switch{flex:none;}
+@media(prefers-reduced-motion:reduce){.g9-ch1-revision-zen header{transition:none;}}
