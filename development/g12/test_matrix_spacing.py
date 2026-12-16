@@ -302,13 +302,15 @@ def assert_scoped_matrix_scrolling(page, route, label, selector='main .formula:v
         if inline or row_sum:
             # Check the last glyph too, since aligned math can extend past its layout box.
             if row_sum:
-                assert formula.evaluate('''n => [...n.querySelectorAll('.katex-html *')]
+                page.wait_for_function('''n => [...n.querySelectorAll('.katex-html *')]
                   .filter(e => !e.childElementCount && e.textContent)
                   .every(e => e.getBoundingClientRect().right <= n.getBoundingClientRect().right+1)
-                '''), (label, 'row sum end clipped')
-            assert formula.evaluate('''n =>
-              n.querySelector('.katex-html').getBoundingClientRect().right <= n.getBoundingClientRect().right+1
-              && document.documentElement.scrollWidth<=innerWidth+1'''), (label, state)
+                ''', arg=formula.element_handle(), timeout=3000)
+            # A 2px scroll can still be animating at 1px remaining. Wait for
+            # the actual edge before measuring page overflow (Example 1.21).
+            page.wait_for_function('''n => n.querySelector('.katex-html').getBoundingClientRect().right
+              <= n.getBoundingClientRect().right+1''', arg=formula.element_handle(), timeout=3000)
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'), (label, state)
             formula.evaluate('n => {n.scrollLeft=0}')
             continue
         reached = formula.evaluate('''n => {
