@@ -9,6 +9,7 @@ const { chromium, webkit } = require('playwright');
 const { server, launchOptions } = require('./dashboard_test_support.cjs');
 const { build } = require('./build_g9_socrates.cjs');
 const { buildStudentRelease } = require('./build_student_release.cjs');
+const zenPresentation = require('./g9_ch1_zen_checks.cjs');
 
 const site = path.resolve(__dirname,'..');
 const {chapters,rows} = build();
@@ -134,7 +135,51 @@ async function checkPairs(openPage,base) {
       }
       await page.locator('#g10PracticePanel').waitFor();
       assert.equal(new URL(page.url()).searchParams.get('practiceFrom'),pair.source,label);
-      assert.equal(await page.locator('#questionText').innerHTML(),prompt,label);
+      if(pair.chapter===1) {
+        // The pilot simplifies the normal reader. A preserved practice route
+        // must still show the actual canonical stem and unchanged choices.
+        const canonical=await page.evaluate(({id,lang})=>{
+          const item=window.TRIGGLE_CLASSES[9].items.find(row=>row.id===id);
+          const presentation=item.notationSource==='authored'?null:window.TriggleG9Math?.get(item);
+          const questionMath=presentation?.questionMath||item.questionMath||
+            window.TriggleChapter1Math?.getQuestion?.(item,lang);
+          const render=value=>{
+            const element=document.createElement('div');
+            element.innerHTML=window.TriggleNotation.render(value);
+            return element;
+          };
+          const stableHtml=element=>{
+            const copy=element.cloneNode(true);
+            // Responsive glyph reflow keeps the complete semantic MathML.
+            // Compare that and its source TeX, independent of viewport layout.
+            copy.querySelectorAll('.triggle-tex').forEach(formula=>{
+              for(const attr of ['data-reflow','tabindex','role','aria-label'])formula.removeAttribute(attr);
+              formula.querySelector('.katex-html')?.remove();
+            });
+            return copy.innerHTML;
+          };
+          const actual=document.getElementById('questionText').cloneNode(true);
+          actual.querySelectorAll('.triggle-mcq-choices,.triggle-mcq-feedback').forEach(node=>node.remove());
+          const expected=render(questionMath?.[lang]||item.q?.[lang]||questionMath?.en||item.q?.en);
+          const choices=[...document.querySelectorAll('#questionText .triggle-mcq-btn')].map((button,index)=>{
+            const value=item.choices[index]?.[lang]||item.choices[index]?.en||'';
+            return {label:button.querySelector('b')?.textContent,
+              actual:stableHtml(button.querySelector('span')),
+              expected:stableHtml(render(window.TriggleStudy?.choiceBody?.(value,index)??value))};
+          });
+          return {actual:stableHtml(actual),expected:stableHtml(expected),choices,
+            expectedChoices:item.choices?.length||0,
+            formulaErrors:document.querySelectorAll('#questionText .katex-error,#questionText .math-fallback').length};
+        },{id:pair.target,lang});
+        assert.equal(canonical.actual,canonical.expected,label+' canonical practice stem');
+        assert.equal(canonical.formulaErrors,0,label+' readable practice mathematics');
+        assert.equal(canonical.choices.length,canonical.expectedChoices,label+' preserved choice count');
+        canonical.choices.forEach((choice,index)=>{
+          assert.equal(choice.label,'('+(index+1)+')',label+' choice order');
+          assert.equal(choice.actual,choice.expected,label+' canonical choice '+(index+1));
+        });
+        assert.equal(await page.locator('#pilotOriginalQuestion').count(),0,label+' practice uses canonical presentation');
+      } else assert.equal(await page.locator('#questionText').innerHTML(),prompt,label);
       assert(!await page.locator('#stepsRegion').isVisible(),label);
       assert.equal(await page.locator('#g10PracticeHints li').count(),0,label);
       assert.equal(await page.locator('#inlineFigure').isVisible(),Boolean(pair.givenFigure),label);
@@ -237,8 +282,33 @@ async function checkZenPilot(openPage,base) {
         await page.goto(baseRoute(base,'c9-1-example-1-1',lang),{waitUntil:'domcontentloaded'});
         await page.locator('#pilotOriginalQuestion summary').waitFor();
         await page.locator('#pilotOriginalQuestion summary').click();
-        const original=await page.evaluate(lang=>window.TRIGGLE_CLASSES[9].items.find(q=>q.id==='c9-1-example-1-1').q[lang],lang);
-        assert.equal(await page.locator('#pilotOriginalQuestion>div').textContent(),original,'original question exact');
+        const original=await page.evaluate(lang=>{
+          const item=window.TRIGGLE_CLASSES[9].items.find(q=>q.id==='c9-1-example-1-1');
+          const presentation=item.notationSource==='authored'?null:window.TriggleG9Math?.get(item);
+          const questionMath=presentation?.questionMath||item.questionMath||
+            window.TriggleChapter1Math?.getQuestion?.(item,lang);
+          const plain=value=>Array.isArray(value)?value.map(plain).join(''):
+            value&&typeof value==='object'?value.fallback:String(value??'');
+          const structured=questionMath?.[lang];
+          const expected=document.createElement('div');
+          expected.innerHTML=window.TriggleNotation.render(
+            structured&&plain(structured)===item.q[lang]?structured:item.q[lang]);
+          const actual=document.querySelector('#pilotOriginalQuestion>div');
+          const stableHtml=element=>{
+            const copy=element.cloneNode(true);
+            copy.querySelectorAll('.triggle-tex').forEach(formula=>{
+              for(const attr of ['data-reflow','tabindex','role','aria-label'])formula.removeAttribute(attr);
+              formula.querySelector('.katex-html')?.remove();
+            });
+            return copy.innerHTML;
+          };
+          return {source:item.q[lang],preserved:actual.dataset.originalQuestion,
+            actual:stableHtml(actual),expected:stableHtml(expected),
+            readable:Boolean(actual.textContent.trim())&&!actual.querySelector('.katex-error,.math-fallback')};
+        },lang);
+        assert.equal(original.preserved,original.source,'original question exact source preserved');
+        assert.equal(original.actual,original.expected,'original question renders canonical notation');
+        assert(original.readable,'original question remains readable');
         const final=await page.locator('.final-answer-value').textContent();
         await page.locator('.vp-toggle [data-mode=detailed]').click();
         assert.equal(await page.locator('.final-answer-value').textContent(),final,'same mathematical answer in both modes');
@@ -257,12 +327,15 @@ async function checkZenPilot(openPage,base) {
         await fits('revision');
       }
     }
+    await page.setViewportSize({width:390,height:844});
+    await zenPresentation.checkBrowser(page,base,{width:390});
   }finally{await page.close();}
 }
 
 async function main() {
   verifyManifest();
   require("./g9_assessment_checks.cjs").validate(chapters,rows);
+  zenPresentation.validate();
   let temporary, app, browser;
   const failures=[], tested=[];
   try {

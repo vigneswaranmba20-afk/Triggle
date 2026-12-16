@@ -297,15 +297,25 @@
    if(pilotCrumb.parentElement!==pilotCrumbParent)pilotCrumbParent.prepend(pilotCrumb);
    pilotBar.classList.remove('pilot-bar-hidden');pilotLastY=0;pilotGestureUntil=0;
  }
- function pilotQuestion(){
-   const active=document.body.classList.contains('g9-ch1-zen')&&!practice&&!Array.isArray(current.choices);
+ function pilotPresentation(){
+   if(grade!==9||String(current?.chapter)!=='1'||practice||!document.body.classList.contains('g9-ch1-zen'))return null;
+   return window.TriggleG9Ch1ZenPresentation?.items?.[current.id]||null;
+ }
+ function pilotQuestion(questionMath){
+   const active=document.body.classList.contains('g9-ch1-zen')&&!practice;
    document.getElementById('pilotOriginalQuestion')?.remove();
    if(!active)return;
    const original=current.q?.[lang];
    if(typeof original!=='string'||!original.trim())return;
    const details=document.createElement('details');details.id='pilotOriginalQuestion';
    const summary=document.createElement('summary');summary.textContent=lang==='ta'?'அசல் வினாவைக் காண்க':'View original question';
-   const body=document.createElement('div');body.textContent=original;details.append(summary,body);
+   const body=document.createElement('div');
+   const sourceMath=questionMath?.[lang];
+   // Preserve the exact source copy while rendering its authored notation.
+   // The fallback comparison prevents an unrelated presentation from replacing it.
+   body.dataset.originalQuestion=original;
+   body.innerHTML=math(sourceMath&&plainMath(sourceMath)===original?sourceMath:original);
+   details.append(summary,body);
    $('questionText').after(details);
  }
  function renderBreadcrumb(chapter,exerciseIndex=null){
@@ -762,7 +772,7 @@
   $('lessonCard').classList.toggle('many-steps',all.length>3);
   if(socratesRecord){
    const visual=grade===9?socratesRecord.visual:window.TriggleG10SolutionVisuals?.lookup(current.id);
-   socrates.mount({grade,zenPilot:document.body.classList.contains('g9-ch1-zen'),itemId:current.id,record:socratesRecord,region:$('stepsRegion'),list:$('stepsList'),lang,steps:all,
+   socrates.mount({grade,zenPilot:document.body.classList.contains('g9-ch1-zen'),examProse:pilotPresentation()?.exam,itemId:current.id,record:socratesRecord,region:$('stepsRegion'),list:$('stepsList'),lang,steps:all,
     intro:socratesRecord.unmarked?rows:null,visual,mountVisual:stage=>mountSolutionVisual(stage,visual),
     buildStep:isGrade9Example(current)?grade9ExampleStep:buildStep,
     appendAnswer:rows=>appendFinalStep(rows,socratesRecord.answerMath?answerMath?.fallback||localizedAnswer:localizedAnswer),onModeChange:()=>{
@@ -1045,6 +1055,7 @@
   $('quickSolutionAction').removeAttribute('aria-expanded');
   const workedDisplay=window.TriggleWorkedDisplay?.get(current,lang);
   const questionMath=grade9Presentation(current)?.questionMath||current.questionMath||window.TriggleChapter1Math?.getQuestion?.(current,lang)||(!isGeometryExercise(current)&&window.TriggleG10RemainingMath?.getQuestion?.(current,lang));
+  const pilotPrompt=pilotPresentation()?.question?.[lang];
   const renderDataTableHtml=dt=>{
     if(lang==='ta'&&dt?.ta)dt={...dt,...dt.ta};
     if(!dt||!Array.isArray(dt.headers)||!Array.isArray(dt.rows))return '';
@@ -1055,6 +1066,7 @@
   const ex82TamilPrompt=lang==='ta'&&grade===10&&current.chapter==='8'&&current.exercise==='8.2'&&!!current.q?.ta;
   // Ex8.2 uses its structured Tamil prompt when present, then the exact Tamil text.
   $('questionText').innerHTML=ex82TamilPrompt?math(questionMath?.ta||current.q.ta):(workedDisplay?.question||math(questionMath?.[lang]||current.q?.[lang]||questionMath?.en||tr(current.q)));
+  if(pilotPrompt)$('questionText').innerHTML=math(pilotPrompt);
   if((!practice||practice.pair.response==='mcq')&&Array.isArray(current.choices)&&typeof current.correctIndex==='number'){
     const mcqWrap=document.createElement('div');mcqWrap.className='triggle-mcq-choices';mcqWrap.setAttribute('role','group');
     mcqWrap.setAttribute('aria-label',lang==='ta'?'விருப்பங்களைத் தேர்ந்தெடுக்கவும்':'Choose an option');
@@ -1093,7 +1105,9 @@
     const sourcePrompt=current.dataTable.sourcePrompt?.[lang];
     const rawQ=tr(current.q);
     const tableSplit=lang==='ta'&&current.dataTable.replaceRegexTa?current.dataTable.replaceRegexTa:current.dataTable.replaceRegex;
-    if(sourcePrompt){
+    if(pilotPrompt){
+      $('questionText').innerHTML+=tableHtml;
+    }else if(sourcePrompt){
       $('questionText').innerHTML=math(sourcePrompt.before)+tableHtml+math(sourcePrompt.after||'');
     }else if(tableSplit){
       const rx=new RegExp(tableSplit);
@@ -1108,7 +1122,7 @@
       }else{$('questionText').innerHTML+=tableHtml;}
     }else{$('questionText').innerHTML+=tableHtml;}
   }
-  pilotQuestion();
+  pilotQuestion(questionMath);
    $('kindBadge').textContent=current.kind==='textbook-example'?(lang==='ta'?'தீர்க்கப்பட்ட எடுத்துக்காட்டு · 2025':'Worked Example · 2025'):ui(current.kind==='practice'?'typePractice':'typeBook');
   if(lang==='ta'&&!current.q?.ta)$('kindBadge').textContent+=' · தமிழ் மொழிபெயர்ப்பு நிலுவையில்';
   if(englishInTamilReader(tr(current.q)))$('questionText').lang='en';else $('questionText').removeAttribute('lang');
