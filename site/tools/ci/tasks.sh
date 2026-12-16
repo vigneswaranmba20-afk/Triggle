@@ -150,6 +150,13 @@ case "${1:-}" in
       echo 'PASS unchanged Pages mirror scope and staged Grade 12 redirect isolation'
     fi
     python3 site/tools/ci/release-manifest.py verify "$PAGES_STAGE" "$WORK/pages-manifest.json" "$GITHUB_SHA"
+    # Preserve the full reader regression above, then bind the public projection.
+    node site/tools/vault/project.cjs "$PAGES_STAGE/site"
+    python3 site/tools/ci/release-manifest.py write "$PAGES_STAGE" "$WORK/pages-manifest.json" "$GITHUB_SHA"
+    if [[ "${HYPERDRIVE_SOCRATES_EXERCISES:-[]}" == "[]" ]]; then
+      node site/tools/vault/check.cjs "$PAGES_STAGE/site"
+    fi
+    python3 site/tools/ci/release-manifest.py verify "$PAGES_STAGE" "$WORK/pages-manifest.json" "$GITHUB_SHA"
     ;;
   *) echo 'Unknown Hyperdrive task' >&2; exit 1 ;;
 esac

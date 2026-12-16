@@ -244,7 +244,8 @@ def adapt(root):
     hashes = release["integrity"]
     del hashes["./index.html"]
     hashes["./"] = hashlib.sha256((head + sep + body).encode()).hexdigest()
-    hashes["./revision/"] = hashlib.sha256(sheet.read_bytes()).hexdigest()
+    if not metadata.get("lockedGrades"):
+        hashes["./revision/"] = hashlib.sha256(sheet.read_bytes()).hexdigest()
     hashes["./manifest.webmanifest"] = hashlib.sha256(manifest_text.encode()).hexdigest()
     worker = worker[:config.start(1)] + json.dumps(release, separators=(",", ":")) + worker[config.end(1):]
     metadata.update(target="cloudflare", version=new, shell=hashes["./"], worker=hashlib.sha256(worker.encode()).hexdigest())
@@ -283,7 +284,18 @@ def adapt(root):
     # Serve only the verified Mathematics extracts at the canonical download
     # paths. A #page anchor on the publisher's bundle never limits a download.
     # Retaining these filenames also fixes links in older Android builds.
-    verify_maths_downloads(site / "exam-papers")
+    if metadata.get("lockedGrades"):
+        assert metadata["lockedGrades"] == [9, 10]
+        # Validate the complete source archive, then require only the Grade 12
+        # extracts in the public tree, byte for byte.
+        archive = Path(__file__).resolve().parents[1] / "exam-papers"
+        verify_maths_downloads(archive)
+        expected = {p.name: p.read_bytes() for p in (archive / "pdfs").glob("tn-g12-*.pdf")}
+        actual = {p.name: p.read_bytes() for p in (site / "exam-papers/pdfs").iterdir()}
+        assert actual == expected and expected
+        assert not list(site.glob("assets/student-g*.js"))
+    else:
+        verify_maths_downloads(site / "exam-papers")
     (root / "_redirects").write_text("# Mathematics-only PDFs are served directly from /site/exam-papers/pdfs/.\n", encoding="utf-8")
     prune_raw_g12_files(site)
     print("PASS Cloudflare entry routes, public metadata, robots.txt, root sitemap, _headers, _worker.js, _routes.json, PWA identity and synchronized cache revision")

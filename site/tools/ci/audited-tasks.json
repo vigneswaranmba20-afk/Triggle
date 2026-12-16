@@ -16,7 +16,7 @@
     },
     "bash site/tools/ci/tasks.sh trace-render": {
       "command": "bash site/tools/ci/tasks.sh trace-render",
-      "fingerprint": "94cf8ad5c50e0fe1f7b778b823ab10a6987a4e69afe8cf11507c82fb7475b4b3"
+      "fingerprint": "a33b3385b5005eb0b327388771e223d1d0b10bf1c30cf3e7bdcf979d3b2fff8e"
     },
     "node tools/test_launchpad_android.cjs": {
       "command": "node tools/test_launchpad_android.cjs",
@@ -1192,11 +1192,11 @@
     },
     "bash site/tools/ci/tasks.sh infinity-webkit": {
       "command": "bash site/tools/ci/tasks.sh infinity-webkit",
-      "fingerprint": "626f53248bc98abafe2033d870599c740bf90ec28785d43e5f363a8d20c4dfc9"
+      "fingerprint": "3a7612d5a8ffacf872152f8e1dbc244492ed54d0d693dc53ac374bc8c4472687"
     },
     "pages-staged": {
       "command": "bash site/tools/ci/tasks.sh pages",
-      "fingerprint": "7fead5b3519459f794c866cc292beb8d3512498f4d44a47848909049e9a1acbe"
+      "fingerprint": "cfa455f0da017a8ddb00fdf8cd73314b252906712ae73db720682d55dced02b1"
     },
     "npm run test:security": {
       "command": "npm run test:security",
@@ -1532,7 +1532,7 @@
     },
     "g12-staged": {
       "command": "bash site/tools/ci/tasks.sh g12-stage",
-      "fingerprint": "b850d50de545ea17052d7efdeb4eeabe8b0d757d936d863c5e4ee0767ea05cb0"
+      "fingerprint": "977efd387a01b18dcb2393a63bbea792212452d752a1716b4cf2b255906b168c"
     },
     "socrates-preflight": {
       "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/site/g12-preview\"",
@@ -1588,7 +1588,7 @@
     },
     "bash site/tools/ci/tasks.sh fusion-chromium": {
       "command": "bash site/tools/ci/tasks.sh fusion-chromium",
-      "fingerprint": "88283bb2c0c3c4a213a928da7f95b2a9fd880120e2c987e5592c426d3062e138"
+      "fingerprint": "edfacd79baf37abe49252b1ede5b666b1e80cfc960e212bba64353832c1b2839"
     },
     "node development/g12/test_auth_security.mjs \"$G12_STAGE\"": {
       "command": "node development/g12/test_auth_security.mjs \"$G12_STAGE\"",
@@ -1668,7 +1668,7 @@
     },
     "node site/tools/test_cloudflare_release_browser.cjs --local \"$G12_STAGE\"": {
       "command": "node site/tools/test_cloudflare_release_browser.cjs --local \"$G12_STAGE\"",
-      "fingerprint": "c8b2e960d9e946826183dc7028dc853c36a1bf53523c4c5e648fa82657bc9850"
+      "fingerprint": "232bedb81bba0747ea34ba26b720fc853ce243b8a50040e37c6e4de78f5d7f3e"
     },
     "python development/g12/infinity/test_content.py": {
       "command": "python development/g12/infinity/test_content.py",
@@ -1680,7 +1680,7 @@
     },
     "bash site/tools/ci/tasks.sh infinity-chromium": {
       "command": "bash site/tools/ci/tasks.sh infinity-chromium",
-      "fingerprint": "7bc7cccd70649749e347cdc49c81412c7c999913191383e1df49f7d060d24cd0"
+      "fingerprint": "a4ca4c9bc9bcfdd8601f940df48bc9f8a93080ec515522c2065c5da14213c7b9"
     }
   }
 }

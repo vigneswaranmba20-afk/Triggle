@@ -402,7 +402,7 @@ async function checkManifest(context, page, base) {
   return {cdp, manifestId};
 }
 
-async function checkBrand(context, page, base) {
+async function checkBrand(context, page, base, vault=false) {
   const shareImage = shareUrl + 'site/assets/social-share-card.jpg?v=samacheer-maths';
   const headers = {'User-Agent':'WhatsApp/2.24.1'};
   for (const url of [new URL('/', base), base]) {
@@ -434,17 +434,18 @@ async function checkBrand(context, page, base) {
     assert.equal(await page.locator('.home-copyright small').innerText(), '© 2026 VER labs');
     for (const [width,height] of layouts) {
       await page.setViewportSize({width,height});
-      const layout = await page.evaluate(async () => {
+      const layout = await page.evaluate(async vault => {
         await document.fonts.ready;
-        const nodes = ['.home-wordmark', '#browseBtn', '#langEn', '#langTa'].map(s => document.querySelector(s));
+        if(vault && document.querySelector('#browseBtn'))throw Error('Junior search still available');
+        const nodes = ['.home-wordmark', '#browseBtn', '#langEn', '#langTa'].filter(s=>!vault||s!=='#browseBtn').map(s => document.querySelector(s));
         const boxes = nodes.map(node => node.getBoundingClientRect());
         return {
           width: document.documentElement.scrollWidth,
           gap: boxes[1].left - boxes[0].right,
           controlsFit: boxes.slice(1).every(box => box.width >= 44 && box.height >= 44) &&
-            boxes[1].right <= boxes[2].left && boxes[2].right <= boxes[3].left && boxes[3].right <= innerWidth,
+            boxes.slice(1).every((box,i)=>box.right <= (boxes[i+2]?.left ?? innerWidth)),
         };
-      });
+      },vault);
       assert(layout.width <= width && layout.gap >= 4 && layout.controlsFit,
         `${lang} ${width}x${height}: ${JSON.stringify(layout)}`);
       const atlas = await page.locator('.discover-home-minimal').evaluate(root => {
@@ -459,7 +460,7 @@ async function checkBrand(context, page, base) {
     }
     await page.setViewportSize({width:320,height:800});
     await page.evaluate(() => { document.documentElement.style.fontSize = '200%'; });
-    const clipped = await page.locator('.discover-grade-grid a > span').evaluateAll(labels => labels.filter(label => {
+    const clipped = await page.locator('.discover-grade-grid .discover-grade > span').evaluateAll(labels => labels.filter(label => {
       const range = document.createRange();
       range.selectNodeContents(label);
       const text = range.getBoundingClientRect();
@@ -481,7 +482,7 @@ async function checkBrand(context, page, base) {
   console.log('PASS initial social metadata and JPEG, localized titles and About dialog, and 24 bilingual header layouts');
 }
 
-async function checkMatrix(base) {
+async function checkMatrix(base, vault) {
   const profile = await fs.mkdtemp(path.join(os.tmpdir(), 'triggle-cloudflare-browser-'));
   let context;
   let launch;
@@ -503,6 +504,19 @@ async function checkMatrix(base) {
     const rootLink = new URL('/index.html?class=10&lang=ta#root-link', base);
     await page.goto(rootLink.href);
     await page.waitForURL(url => url.pathname === base.pathname);
+    if(vault){
+      await page.locator('.review-card').first().waitFor();
+      await checkBrand(context,page,base,true);
+      await controlled(page);
+      await page.goto(route(base,{lang:'ta'}).href);
+      assert.equal(await page.locator('html').getAttribute('lang'),'ta');
+      ({cdp:launch,manifestId}=await checkManifest(context,page,base));
+      await context.setOffline(true);
+      await page.goto(route(base,{class:10,chapter:'g10-ch2'}).href);
+      assert.equal(await page.locator('.review-card').count(),2);
+      assert.deepEqual(errors,[]);
+      return;
+    }
     await checkShell(page, base, null, 'ta');
     assert.equal(new URL(page.url()).hash, '#root-link');
     await checkBrand(context, page, base);
@@ -690,7 +704,10 @@ async function checkMath(page) {
       await checkMigration(browser, local);
       await browser.close();
     }
-    await checkMatrix(local?.base || new URL(process.argv[2]));
+    // Keep full reader migration and all original study paths on the internal stage.
+    const vault=!local && require('./vault/project.cjs').lockedGrades.length>0;
+    await checkMatrix(local?.base || new URL(process.argv[2]), vault);
+    if(vault)await require('./vault/check.cjs').check(process.argv[2],false);
   } finally {
     await browser?.close();
     await local?.close();
