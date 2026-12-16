@@ -460,7 +460,7 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   // cache them alongside each visited chapter for offline direct links.
   const readerFiles = new Set([
     'assets/g12-question-header.css','assets/zen-reader.css','assets/socrates-study.css',
-    'assets/g10-ch2-foundations.css','assets/g10-ch2-discovery-labs.css',
+    'assets/g10-ch2-foundations.css','assets/g10-ch2-discovery-labs.css','assets/g10-ch3-concepts.css',
   ]);
   const readerStyle = writeAsset('reader','css',styles.filter(file=>readerFiles.has(file)).map(read).join('\n'));
   const css = styles.filter(file=>!readerFiles.has(file)).map(read).join('\n');

@@ -33,7 +33,7 @@ async function visit(page,url){
  assert.equal(await page.locator('.appbar .basics-link').evaluate(el=>getComputedStyle(el).backgroundColor),white,'Home button is white');
  const toggleBackground=await page.locator('.appbar .lang-switch').evaluate(el=>getComputedStyle(el).backgroundColor);
  assert.equal(toggleBackground,tint,'Language control uses sage');
- assert.equal(await page.locator('.appbar .lang-switch button.active').evaluate(el=>getComputedStyle(el).backgroundColor),jade,'Selected language uses jade');
+ assert.equal(await page.locator('.appbar .lang-switch button.active').evaluate(el=>getComputedStyle(el).backgroundColor),white,'Selected language uses the white Jade surface');
  const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
  assert.ok(overflow<=1,'No horizontal scroll: '+overflow+' '+url);
 }

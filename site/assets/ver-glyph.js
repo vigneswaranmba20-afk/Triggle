@@ -51,7 +51,7 @@ window.TriggleFeedback = Object.freeze({
     close: ['<path d="m6 6 12 12M6 18 18 6"/>'],
     chevron: ['<path d="m9 5 7 7-7 7"/>'],
     down: ['<path d="m5 9 7 7 7-7"/>'],
-    filter: ['<path d="M3 7h3m4 0h11M3 17h11m4 0h3"/><circle cx="8" cy="7" r="2"/><circle cx="16" cy="17" r="2"/>'],
+    filter: ['<path d="M3 6h18M3 12h18M3 18h18"/><g fill="white"><circle cx="8" cy="6" r="2.5"/><circle cx="16" cy="12" r="2.5"/><circle cx="10" cy="18" r="2.5"/></g>'],
     search: ['<circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4.5 4.5"/>'],
     download: ['<path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>'],
     exercises: ['<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>'],

@@ -8,15 +8,15 @@
   --jade-text: #102321;
   --jade-muted: #506560;
   --jade-sage: #e8f0eb;
-  --jade-line: #dce5df;
+  --jade-line: #dce2d9;
   --jade-easy: #47835f;
   --jade-medium: #be7c20;
   --jade-hard: #c66056;
   --jade-gap: clamp(8px, 2.5vw, 14px);
-  --jade-radius: 14px;
+  --jade-radius: 15px;
   --jade-mark: 34px;
   --jade-touch: 44px;
-  --jade-label: clamp(.84rem, 3.68vw, .96rem);
+  --jade-label: clamp(.8125rem, 3.65vw, 1.125rem);
   --surface-page: var(--jade-page);
   --surface-content: var(--jade-card);
   --text-primary: var(--jade-text);
@@ -37,43 +37,87 @@
 .jade-icon {display:inline-flex; align-items:center; justify-content:center; flex:none; color:inherit}
 .jade-icon svg {width:18px; height:18px; stroke-width:1.7}
 .jade-icon [data-mark=chevron] {width:15px; height:15px}
-.jade-tools, .jade-pages {display:flex; align-items:center; gap:var(--jade-gap)}
-.jade-tools {margin:12px 0 14px; scroll-margin-top:72px}
-.jade-tools label {
-  position:relative; display:flex; align-items:center; gap:6px; box-sizing:border-box;
-  min-width:0; height:var(--jade-touch); padding:0 10px; margin:0;
-  border:1px solid #cbd9d2; border-radius:12px; background:white; color:var(--jade);
+.jade-tools {margin:16px 0 13px}
+.jade-search, .jade-toggle {
+  display:flex; align-items:center; gap:10px; box-sizing:border-box;
+  height:47px; padding:0 13px; border:1px solid #c6d4cc;
+  border-radius:15px; background:white; color:var(--jade-deep);
 }
-.jade-tools .jade-search {flex:1}
-.jade-tools input, .jade-tools select {
-  font:inherit; font-size:.86rem; color:var(--jade-text); padding:0; min-width:0;
-  height:100%; width:100%; background:none; border:0; box-shadow:none;
+.jade-toggle {
+  grid-column:2; grid-row:1/-1; align-self:center; width:44px; height:44px;
+  padding:0; border-radius:12px; justify-content:center;
 }
-.jade-tools input::placeholder {opacity:1; color:var(--jade-muted)}
-.jade-tools select {appearance:none; cursor:pointer; padding:0 27px 0 34px; font-weight:600; font-size:.82rem}
-.jade-tools .jade-filter {padding:0; max-width:46%}
-.jade-filter .jade-icon {position:absolute; pointer-events:none; left:10px}
-.jade-filter .jade-icon:last-child {left:auto; right:8px}
-.jade-filter [data-mark=down] {width:14px}
-.jade-tools label:focus-within {outline:2px solid var(--jade); outline-offset:2px}
-.jade-pages {justify-content:center; margin:20px auto; gap:4px}
+.jade-toggle .jade-icon svg {width:24px; height:24px}
+.jade-search > .jade-icon svg {width:22px; height:22px}
+.jade-search input {
+  font:inherit; font-size:15px; color:var(--jade-text); padding:0; min-width:0;
+  height:100%; flex:1; background:none; border:0; box-shadow:none;
+}
+.jade-search input::-webkit-search-cancel-button {appearance:none}
+.jade-search input::placeholder {opacity:1; color:var(--jade-muted)}
+.jade-search:focus-within {outline:2px solid var(--jade); outline-offset:2px}
+.jade-clear {background:none; color:inherit; border:none; width:44px; height:44px; margin-right:-12px}
+.jade-filters:not([hidden]) {display:flex; gap:7px; flex-wrap:wrap; margin:6px 0 0; row-gap:0}
+.jade-filters button {
+  position:relative; display:flex; align-items:center; justify-content:center; gap:5px;
+  background:white; color:var(--jade-text); border:1px solid #d5ddd3; border-radius:99px;
+  padding:6px 9px; margin:4px 0; min-height:36px; font:650 12px/1.4 system-ui;
+}
+.jade-filters button::after {content:""; position:absolute; inset:-4px 0}
+.jade-filters button[aria-pressed=true] {background:var(--jade-deep); border-color:var(--jade-deep); color:white}
+.jade-filters [data-level]::before {
+  content:""; border-radius:50%; background:var(--dot); width:8px; height:8px;
+}
+.jade-pager:not([hidden]) {
+  display:flex; justify-content:space-between; align-items:center; gap:4px; z-index:4;
+  position:fixed; bottom:0; inset-inline:0; margin:0; box-sizing:border-box;
+  padding:6px max(10px, (100% - 730px)/2) calc(6px + env(safe-area-inset-bottom));
+  background:white; color:var(--jade-muted); border-top:1px solid var(--jade-line);
+  font:600 12px/1.4 system-ui;
+}
+.jade-pages {display:flex; flex:none}
 .jade-pages button {
-  display:grid; place-items:center; padding:0; width:var(--jade-touch); height:var(--jade-touch);
-  font:inherit; font-size:.9rem; font-weight:650; color:var(--jade-deep);
-  background:none; border:1px solid transparent; border-radius:12px; cursor:pointer;
+  position:relative; display:grid; place-items:center; padding:0; isolation:isolate;
+  width:44px; height:44px; border-radius:12px; font:650 15px/1 system-ui;
+  color:var(--jade-text); background:transparent; border:0; cursor:pointer;
 }
-.jade-pages button[aria-current] {background:var(--jade); color:white}
-.jade-pages button:disabled {opacity:.38; cursor:default}
-.jade-status {text-align:center; color:var(--jade-muted)}
-.jade-sr {position:absolute; height:1px; width:1px; overflow:hidden; clip-path:inset(50%); margin:0}
-
+.jade-pages button::before {
+  content:""; position:absolute; inset:3px; border-radius:10px; z-index:-1;
+  background:#f2f4ef; border:1px solid #e0e6dc;
+}
+.jade-pages button[aria-current] {color:white}
+.jade-pages button[aria-current]::before {background:var(--jade-deep); border-color:var(--jade-deep)}
+.jade-pages .jade-arrow {color:var(--jade)}
+.jade-pages .jade-arrow::before {background:white}
+.jade-pages .jade-arrow:first-child svg {transform:rotate(180deg)}
+.jade-pages button:disabled {opacity:.42; cursor:default}
+.jade-status {text-align:center; color:var(--jade-muted); padding:24px 8px; border:1px dashed var(--jade-line); border-radius:14px}
+.jade-sr {position:absolute; height:1px; width:1px; overflow:hidden; clip-path:inset(50%); margin:0; padding:0; border:0}
+html:has(.jade-pager:not([hidden])) {scroll-padding-block:78px calc(76px + env(safe-area-inset-bottom))}
+body:has(.jade-pager:not([hidden])) .jade-grid {padding-bottom:calc(72px + env(safe-area-inset-bottom))!important}
+@media(max-width:369px) {
+  .jade-filters button {padding-inline:5px; font-size:11.5px}
+  .jade-filters:not([hidden]) {column-gap:4px}
+  .jade-pager:not([hidden]) {flex-wrap:wrap; justify-content:center; row-gap:0}
+  body:has(.jade-pager:not([hidden])) .jade-grid {padding-bottom:104px!important}
+}
+@media(max-width:540px) {
+  body:lang(ta) .jade-filters:not([hidden]) {display:grid; grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:349px) {
+  .jade-filters:not([hidden]) {display:grid; grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(min-width:550px) {
+  .jade-filters button {font-size:14px; padding-inline:16px}
+  .jade-pager:not([hidden]) {font-size:14px}
+}
 /* Use the textbook layer for rules that supersede the legacy chapter themes. */
 @layer textbook {
   html, body, body.ver-glyph, body .workspace, body .discovery-view {
     background:var(--jade-page)!important; color:var(--jade-text)!important;
   }
   body :focus-visible {outline:3px solid var(--jade)!important; outline-offset:2px!important}
-  body .jade-tools :focus-visible {outline:0!important}
+  body .jade-search input:focus-visible {outline:0!important}
   body :is(.appbar, .bar) {background:white!important; box-shadow:none!important; border-color:var(--jade-line)!important}
   body :is(.brand, .home-wordmark, .home-wordmark b) {color:var(--jade-text)!important; letter-spacing:-.025em!important}
   body :is(.brand img, .home-wordmark img) {width:32px!important; height:32px!important}
@@ -85,10 +129,11 @@
     box-sizing:border-box!important; min-height:var(--jade-touch)!important; min-width:44px!important;
     font-size:.83rem!important; color:var(--jade-deep)!important; background:transparent!important; box-shadow:none!important;
   }
-  body .lang-switch :is(#current-language,button[aria-pressed=true]), body .vp-toggle button[aria-pressed=true] {
+  body .lang-switch :is(#current-language,button[aria-pressed=true]) {background:white!important; color:var(--jade-deep)!important; border-radius:9px!important; box-shadow:0 2px 5px #193b301a!important}
+  body .vp-toggle button[aria-pressed=true] {
     background:var(--jade)!important; color:white!important; border-radius:9px!important;
   }
-  body :is(.jade-grid > [hidden], .jade-pages[hidden]) {display:none!important}
+  body :is(.jade-grid > [hidden], .jade-clear[hidden], .jade-pager[hidden], .jade-filters[hidden]) {display:none!important}
   body :is(.chapter-hub-grid, .chapter-grid, .hub-exercise-index, .jade-grid, .hub-tiles, .discover-chapter-grid) {
     display:grid!important; grid-template-columns:repeat(2,minmax(0,1fr))!important; gap:var(--jade-gap)!important;
   }
@@ -136,6 +181,42 @@
     font:inherit!important; text-align:left!important; text-decoration:none!important;
   }
   body .jade-pages button {min-width:44px!important; flex:none}
+  body .jade-heading, body #chapterOverview .jade-heading {
+    display:grid!important; grid-template-columns:minmax(0,1fr) auto!important; grid-template-rows:auto auto!important;
+    gap:5px 10px!important; margin:0!important; padding:0!important; align-items:center!important;
+  }
+  body .jade-heading .hub-eyebrow {display:none!important}
+  body .jade-heading :is(h1,#chapterOverviewTitle) {
+    font:750 clamp(1.5rem,6.1vw,2rem)/1.2 system-ui!important; color:var(--jade-text)!important;
+    letter-spacing:-.035em!important; margin:0!important; grid-area:1/1!important; overflow-wrap:anywhere;
+  }
+  body .jade-heading :is(.exercise-count,.hub-example-count) {
+    grid-area:2/1!important; margin:0!important; font:500 15px/1.4 system-ui!important;
+    color:var(--jade-muted)!important; justify-self:start!important;
+  }
+  body main:has(> .jade-heading) {width:100%!important; max-width:760px!important; margin:auto!important; padding:9px 15px 24px!important}
+  body main:has(> .jade-heading) .breadcrumb {margin-bottom:10px!important; gap:8px!important}
+  body main:has(> .jade-heading) .breadcrumb a {text-decoration:underline!important; text-underline-offset:4px; font-size:15px!important}
+  body .jade-grid {gap:10px!important}
+  body:lang(ta) .jade-search input {font-size:.85rem}
+  body .jade-grid > :not([hidden]) {row-gap:6px!important; scroll-margin-block:10px 72px}
+  body .jade-grid .jade-label {font-family:system-ui!important; letter-spacing:-.025em!important; line-height:1.3!important}
+  body .jade-grid .jade-icon [data-mark=chevron] {stroke-width:2.3!important; width:17px!important; height:17px!important}
+  body .bar.wrap {max-width:732px!important; padding-block:9px!important}
+  body .bar .brand {font:750 clamp(14px,4.2vw,22px)/1.22 system-ui!important; letter-spacing:-.035em!important}
+  body .bar .brand img {width:35px!important; height:35px!important}
+  body:lang(ta) .jade-heading :is(h1,#chapterOverviewTitle) {line-height:1.45!important; font-size:clamp(1.22rem,5.3vw,1.7rem)!important}
+  @media(max-width:360px) {
+    body .bar.wrap {width:calc(100% - 16px)!important; padding-block:7px!important}
+    body .bar .brand img {width:28px!important; height:28px!important}
+    body .bar .brand {gap:5px!important}
+    body:lang(ta) .jade-search input {font-size:.79rem}
+  }
+  @media(min-width:550px) {
+    body .jade-grid {--jade-mark:42px}
+    body .jade-grid > :not([hidden]) {min-height:92px!important; padding:15px!important; column-gap:12px!important}
+    body main:has(> .jade-heading) {padding:17px 24px 24px!important}
+  }
   body .jade-grid .g12-question-header {display:contents!important}
   body .jade-grid :is(.jade-label,.ex-title), body :is(.exercise-tile .ex-title,.hub-exercise-link strong) {
     grid-area:1/2!important; font-size:var(--jade-label)!important; font-weight:720!important;
@@ -146,7 +227,7 @@
     grid-area:1/1/3/2!important; width:var(--jade-mark)!important; height:var(--jade-mark)!important;
     display:grid!important; place-items:center; border-radius:10px!important; background:var(--jade-sage); color:var(--jade);
   }
-  body .jade-grid :is(.g12-question-icon,.hub-example-icon) svg {width:20px!important; height:20px!important}
+  body .jade-grid :is(.g12-question-icon,.hub-example-icon) svg {width:23px!important; height:23px!important}
   body :is(.jade-grid,.chapter-grid,.hub-exercise-index) > * > :is(.jade-icon:last-child,.hub-exercise-arrow) {
     grid-area:1/3/3/4!important; position:static!important; color:var(--jade)!important; transform:none!important;
   }
@@ -170,7 +251,7 @@
     body .jade-grid > :not([hidden]), body .chapter-grid .exercise-tile, body .hub-exercise-index .hub-exercise-link {
       padding:10px 6px!important; column-gap:4px!important;
     }
-    body .jade-tools input, body .jade-tools select {font-size:.78rem}
+    body .jade-grid {--jade-label:.78rem}
   }
   @media(max-width:540px) {
     body:lang(ta) .jade-grid > :not([hidden]) {grid-template-columns:1fr 14px!important}
@@ -180,7 +261,7 @@
     body:lang(ta) .jade-grid > * > .jade-icon:last-child {grid-area:1/2!important}
   }
   @media(min-width:680px) {
-    body :is(.chapter-hub-grid, .chapter-grid, .hub-exercise-index, .jade-grid) {
+    body :is(.chapter-hub-grid, .chapter-grid, .hub-exercise-index) {
       grid-template-columns:repeat(3,minmax(0,1fr))!important;
     }
   }
@@ -230,6 +311,13 @@
   body.g9-ch1-zen .appbar #homeBtn .home-icon {display:flex!important}
   body.g9-ch1-zen .appbar #homeBtn .home-icon svg {width:20px!important; height:20px!important}
   body.g9-ch1-zen .appbar .brand-mobile {display:flex!important; align-items:center; gap:6px; font-size:.85rem!important}
+  body.g9-ch1-zen.chapter-overview-active .appbar .brand-mobile {flex:1 1 0!important; min-width:0!important}
+  body.g9-ch1-zen.chapter-overview-active .appbar .brand-mobile b {min-width:0!important; font-size:.8rem!important}
+  body #chapterOverview:has(.hub-example-grid) {padding-inline:0!important}
+  body #chapterOverview .jade-filters:not([hidden]) {display:grid; grid-template-columns:repeat(2,minmax(0,1fr))}
+  @media(min-width:460px) {
+    body:lang(en) #chapterOverview .jade-filters:not([hidden]) {display:flex}
+  }
   body.g9-ch1-zen .appbar .brand-mobile img {width:30px!important; height:30px!important}
   body.g9-ch1-zen .appbar .brand-mobile b {display:block!important; white-space:normal!important; line-height:1.15}
   body.g9-ch1-zen.zen-reader .appbar .brand-mobile {display:none!important}
@@ -258,14 +346,6 @@
   body .path-option-copy :is(strong,small) {color:var(--jade-text)!important}
   @media(max-width:360px) {
     body.g9-ch1-zen .appbar:has(#browseBtn:not([hidden])) .brand-mobile b {display:none!important}
-    body .jade-pages {gap:0!important}
-  }
-  @media(max-width:400px) {
-    body .jade-tools label {padding-inline:7px}
-    body .jade-tools .jade-filter {padding:0}
-    body:lang(ta) .jade-tools select {padding-inline:28px 6px}
-    body:lang(ta) .jade-filter .jade-icon:last-child {display:none}
-    body:lang(ta) .jade-filter .jade-icon:first-child {left:6px}
   }
 }
 @layer textbook {

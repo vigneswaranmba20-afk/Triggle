@@ -763,12 +763,12 @@ function exercise(ex){
     heading
   );
   const g=grid();g.classList.add('exercise-grid');g.setAttribute('aria-label',T('Exercise questions','பயிற்சி வினாக்கள்'));root.append(g);
-  populateGrid(g,items,false);
+  populateGrid(g,heading,items,false);
 }
 
 function examplesView(ch){
   const items=questions.filter(x=>chapterOf(x)===ch&&x.kind==='textbook-example'),heading=el('div','','exercise-heading');
-  heading.append(el('h1',T('Worked Examples','தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்')),el('p',T(items.length+' examples',items.length+' எடுத்துக்காட்டுகள்'),'exercise-count'));
+  heading.append(el('h1',T('Worked Examples','எடுத்துக்காட்டுகள்')),el('p',T(items.length+' examples',items.length+' எடுத்துக்காட்டுகள்'),'exercise-count'));
   root.append(
     breadcrumb([
       {label:T('Class 12','வகுப்பு 12'),hash:'home'},
@@ -777,10 +777,10 @@ function examplesView(ch){
     heading
   );
   const g=grid();g.classList.add('exercise-grid');g.setAttribute('aria-label',T('Worked examples','தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்'));root.append(g);
-  populateGrid(g,items,true);
+  populateGrid(g,heading,items,true);
 }
 
-function populateGrid(g,items,examples){
+function populateGrid(g,heading,items,examples){
   for (const q of items) {
     const questionLink = link('', q.id);
     const cases=caseGroup(q);
@@ -788,7 +788,7 @@ function populateGrid(g,items,examples){
     if(cases.length)questionLink.append(el('small',cases.map(x=>'('+x.key.split('-')[1]+')').join(' · ')));
     g.append(questionLink);
   }
-  Jade.mount(g,lang,examples);
+  Jade.mount(g,heading,lang,examples);
 }
 
 function textbookQuestionHeading(q) {

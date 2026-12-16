@@ -1,100 +1,133 @@
-// Both readers pass only the cards already available on this route.
+// Search only the cards already released on the current route.
 (() => {
   'use strict';
-  const element = (tag, cls, text = '') => {
+  function element(tag, cls, text = '') {
     const node = document.createElement(tag);
     node.className = cls;
     node.textContent = text;
     return node;
-  };
+  }
   function glyph(name) {
     const node = element('span', 'jade-icon');
     node.innerHTML = window.TriggleGlyph.icon(name);
     node.setAttribute('aria-hidden', 'true');
     return node;
   }
+  function button(cls, label, icon) {
+    const node = element('button', cls);
+    node.type = 'button';
+    node.setAttribute('aria-label', label);
+    if (icon) node.append(glyph(icon));
+    return node;
+  }
 
-  function mount(grid, lang, examples = false) {
+  function mount(grid, heading, lang, examples = false) {
+    if (!grid.children.length) return;
     const ta = lang === 'ta';
-    const cards = Array.from(grid.children);
-    if (!cards.length) return;
-    grid.classList.add('jade-grid');
-    const levels = new Map();
-    const entries = cards.map(card => {
-      const badge = card.querySelector('[data-level]');
-      const level = badge?.dataset.level;
-      if (level) levels.set(level, badge.textContent);
+    const entries = Array.from(grid.children, card => {
+      const level = card.querySelector('[data-level]')?.dataset.level;
       card.append(glyph('chevron'));
-      const label = card.querySelector('.jade-label').textContent.toLocaleLowerCase();
-      return { card, level, label };
+      const label = card.querySelector('.jade-label').textContent.toLowerCase();
+      return {card, level, label};
     });
-
+    const size = examples ? 12 : entries.length;
+    const countLabel = heading.querySelector('.exercise-count,.hub-example-count');
+    const unit = countLabel.textContent.replace(/^\d+\s*/, '');
+    heading.classList.add('jade-heading');
+    grid.classList.add('jade-grid');
     const tools = element('div', 'jade-tools');
-    const search = element('label', 'jade-search');
+    const search = element('div', 'jade-search');
     const input = element('input', '');
     input.type = 'search';
-    const searchLabel = examples ? (ta ? 'எடுத்துக்காட்டு தேடு' : 'Search examples')
-      : (ta ? 'வினா தேடு' : 'Search questions');
-    input.placeholder = ta ? 'தேடு' : 'Search';
-    input.setAttribute('aria-label', searchLabel);
-    search.append(glyph('search'), input);
+    const label = examples ? (ta ? 'எடுத்துக்காட்டு தேடு' : 'Search examples')
+      : (ta ? 'வினாக்களைத் தேடுக' : 'Search questions');
+    input.placeholder = label + '…';
+    input.setAttribute('aria-label', label);
+    const clear = button('jade-clear', ta ? 'தேடலை அழி' : 'Clear search', 'close');
+    clear.onclick = () => { input.value = ''; render(); input.focus(); };
+    search.append(glyph('search'), input, clear);
     tools.append(search);
-    const filter = element('select', '');
-    if (levels.size > 1) {
-      const field = element('label', 'jade-filter');
-      filter.setAttribute('aria-label', ta ? 'கடினநிலை' : 'Difficulty');
-      filter.add(new Option(ta ? 'அனைத்தும்' : 'All levels', ''));
-      for (const level of ['easy', 'medium', 'hard']) {
-        if (levels.has(level)) filter.add(new Option(levels.get(level), level));
-      }
-      field.append(glyph('filter'), filter, glyph('down'));
-      tools.append(field);
+
+    let selected = '';
+    const filters = element('div', 'jade-filters');
+    const choices = [];
+    const levels = new Set(entries.map(item => item.level).filter(Boolean));
+    if (levels.size) {
+      const toggle = button('jade-toggle', ta ? 'கடினநிலை வடிகட்டிகள்' : 'Difficulty filters', 'filter');
+      filters.id = 'jade-filters';
+      toggle.setAttribute('aria-controls', filters.id);
+      toggle.setAttribute('aria-expanded', 'true');
+      toggle.onclick = () => {
+        filters.hidden = !filters.hidden;
+        toggle.setAttribute('aria-expanded', String(!filters.hidden));
+        if (filters.hidden) { selected = ''; render(); }
+      };
+      heading.append(toggle);
+      const names = ta ? ['அனைத்தும்','எளிது','நடுத்தரம்','கடினம்'] : ['All','Easy','Medium','Hard'];
+      ['', 'easy', 'medium', 'hard'].forEach((level, index) => {
+        if (level && !levels.has(level)) return;
+        const chip = element('button', '');
+        chip.type = 'button';
+        chip.dataset.filter = level;
+        if (level) chip.dataset.level = level;
+        chip.onclick = () => { selected = level; render(); };
+        filters.append(chip);
+        choices.push({chip, level, name:names[index]});
+      });
+      tools.append(filters);
     }
     const status = element('p', 'jade-status');
     status.setAttribute('role', 'status');
-    const pages = element('nav', 'jade-pages');
-    pages.setAttribute('aria-label', ta ? 'பக்கங்கள்' : 'Pagination');
+    const pager = element('nav', 'jade-pager');
+    pager.setAttribute('aria-label', ta ? 'பக்கங்கள்' : 'Pagination');
+    const pageLabel = element('span', '');
+    const pages = element('div', 'jade-pages');
+    pager.append(pageLabel, pages);
     grid.before(tools);
-    grid.after(status, pages);
+    grid.after(status, pager);
 
-    const size = examples ? 10 : cards.length;
     function render(page = 1) {
-      const query = input.value.trim().toLocaleLowerCase();
-      const matches = entries.filter(item => (!filter.value || filter.value === item.level)
-        && item.label.includes(query));
-      const count = Math.ceil(matches.length / size);
+      const query = input.value.trim().toLowerCase();
+      clear.hidden = !input.value;
+      const found = entries.filter(item => item.label.includes(query));
+      for (const {chip,level,name} of choices) {
+        const n = level ? found.filter(item => item.level === level).length : found.length;
+        chip.textContent = name + ' (' + n + ')';
+        chip.setAttribute('aria-pressed', String(selected === level));
+      }
+      const matches = found.filter(item => !selected || item.level === selected);
+      const count = Math.max(1, Math.ceil(matches.length / size));
       const start = (page - 1) * size;
       const visible = new Set(matches.slice(start, start + size));
       entries.forEach(item => { item.card.hidden = !visible.has(item); });
+      countLabel.textContent = matches.length + ' ' + unit;
       status.textContent = matches.length
-        ? (ta ? 'மொத்தம் ' + matches.length : matches.length + ' results') + ' · ' + (start + 1) + '–' + (start + visible.size)
+        ? countLabel.textContent + ' · ' + (start + 1) + '–' + (start + visible.size)
         : (ta ? 'பொருத்தம் இல்லை' : 'No matches');
       status.classList.toggle('jade-sr', !!matches.length);
+      pager.hidden = !examples;
+      if (pager.hidden) return;
+      pageLabel.textContent = (ta ? 'பக்கம் ' : 'Page ') + page + (ta ? ' / ' : ' of ') + count;
       pages.replaceChildren();
-      pages.hidden = count < 2;
-      if (pages.hidden) return;
       function add(target, icon, label) {
-        const button = element('button', '', icon ? '' : String(target));
-        button.type = 'button';
-        if (icon) button.append(glyph(icon));
-        button.setAttribute('aria-label', label);
-        if (!icon && page === target) button.setAttribute('aria-current', 'page');
-        button.disabled = target < 1 || target > count;
-        button.onclick = () => {
+        const control = button(icon ? 'jade-arrow' : '', label, icon);
+        if (!icon) control.textContent = target;
+        if (!icon && page === target) control.setAttribute('aria-current', 'page');
+        control.disabled = target < 1 || target > count;
+        control.onclick = () => {
           render(target);
-          const first = grid.querySelector(':scope > :not([hidden])');
-          first.focus({preventScroll:true});
-          tools.scrollIntoView({block:'start'});
+          grid.querySelector(':scope > :not([hidden])')?.focus({preventScroll:true});
+          window.scrollTo(0,0);
         };
-        pages.append(button);
+        pages.append(control);
       }
-      add(page - 1, 'previous', ta ? 'முந்தைய பக்கம்' : 'Previous page');
+      add(page - 1, 'chevron', ta ? 'முந்தைய பக்கம்' : 'Previous page');
       const first = Math.max(1, Math.min(page - 1, count - 3));
       for (let i = first; i <= Math.min(first + 3, count); i++)
         add(i, null, (ta ? 'பக்கம் ' : 'Page ') + i);
-      add(page + 1, 'next', ta ? 'அடுத்த பக்கம்' : 'Next page');
+      add(page + 1, 'chevron', ta ? 'அடுத்த பக்கம்' : 'Next page');
     }
-    input.oninput = filter.onchange = () => render();
+    input.oninput = () => render();
     render();
   }
   window.Jade = Object.freeze({mount, glyph});

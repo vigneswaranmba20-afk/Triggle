@@ -1008,7 +1008,7 @@
           group.append(button);
         }
         panel.append(group);
-        Jade.mount(group,lang,true);
+        Jade.mount(group,heading,lang,true);
       }
     }
     if(section==='activities'&&activityEntries.length&&window.TriggleTextbookActivities){

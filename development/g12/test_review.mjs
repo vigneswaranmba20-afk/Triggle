@@ -77,10 +77,10 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
           const expected=examples.map(q=>'#'+q.id);
           const links=()=>cards.evaluateAll(els=>els.map(a=>a.getAttribute('href')));
           const seen=[];
-          for(let i=0;i<expected.length;i+=10){
+          for(let i=0;i<expected.length;i+=12){
             seen.push(...await links());
             const next=page.locator('.jade-pages button').last();
-            if(i+10<expected.length)await next.click();
+            if(i+12<expected.length)await next.click();
             else assert(await next.isDisabled());
           }
           assert.deepEqual(seen,expected,'pagination keeps the full ordered example set');
@@ -90,17 +90,29 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
           assert(await page.locator('.jade-status').isVisible());
           await search.fill(examples.at(-1).key);
           assert((await links()).includes(expected.at(-1)));
-          await search.fill('');
-          const filter=page.locator('.jade-filter select');
-          for(const level of await filter.locator('option').evaluateAll(opts=>opts.map(o=>o.value).filter(Boolean))){
-            await filter.selectOption(level);
+          await page.locator('.jade-clear').click();
+          assert.equal(await search.inputValue(),'');
+          const filters=page.locator('.jade-filters');
+          const toggle=page.locator('.jade-toggle');
+          const buttons=filters.locator('button[data-level]');
+          assert.equal(await buttons.count(),3);
+          for(const chip of await buttons.all()){
+            const level=await chip.getAttribute('data-level');
+            await chip.click();
+            assert.equal(await chip.getAttribute('aria-pressed'),'true');
             const matching=await grid.locator('a').evaluateAll((els,value)=>els.filter(el=>
               el.querySelector('[data-level]')?.dataset.level===value).map(el=>el.getAttribute('href')),level);
             assert(matching.length);
-            assert.deepEqual(await links(),matching.slice(0,10));
+            assert((await chip.innerText()).endsWith('('+matching.length+')'));
+            assert.deepEqual(await links(),matching.slice(0,12));
           }
-          await filter.selectOption('');
-          assert.deepEqual(await links(),expected.slice(0,10));
+          await toggle.click();
+          assert(await filters.isHidden());
+          assert.equal(await toggle.getAttribute('aria-expanded'),'false');
+          await toggle.click();
+          assert(await filters.isVisible());
+          assert.equal(await filters.locator('button').first().getAttribute('aria-pressed'),'true');
+          assert.deepEqual(await links(),expected.slice(0,12));
         }
       }
       for(const q of rows){
