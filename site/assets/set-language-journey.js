@@ -728,7 +728,7 @@
         : pick(stage.why,lang);
       panel.innerHTML=
         '<div class="sp2-concept-heading" tabindex="-1">'+
-         '<h4>'+esc((index+1)+'. '+displayTitle(stage,lang))+'</h4></div>'+
+         '<h4>'+esc((index+1)+'. '+pick(stage.title,lang))+'</h4></div>'+
         demoShell(demoTitle)+
         '<details class="sp2-explanation" open><summary>'+esc(t.understand)+'</summary>'+
         '<div class="sp2-explanation-body">'+
