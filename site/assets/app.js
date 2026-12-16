@@ -307,7 +307,9 @@
    const body=document.createElement('div');body.textContent=original;details.append(summary,body);
    const source=$('questionText');
    // The verified sample can be shortened without changing any given, name or subpart.
-   if(current.id==='c9-1-example-1-1'){
+   if(current.id==='g9-ch1-ex1.1-q1-i'&&original.includes(lang==='ta'?'பகா எண்களின் தொகுப்பு':'prime numbers upto 100')){
+     source.innerHTML=math(lang==='ta'?'(i) 100 வரையுள்ள பகா எண்களின் தொகுப்பு கணமா?':'(i) Is the collection of prime numbers up to 100 a set?');
+   } else if(current.id==='c9-1-example-1-1'){
      const short=lang==='ta'
        ? original.replace('கோடிட்ட இடங்களை ∈ அல்லது ∉ என்ற பொருத்தமான குறியிட்டு நிரப்புக.','∈ அல்லது ∉ கொண்டு நிரப்புக.')
        : original.replace('Consider the set ','Given ').replace('Fill in the blanks with the appropriate symbol ∈ or ∉.','Fill in using ∈ or ∉.');
