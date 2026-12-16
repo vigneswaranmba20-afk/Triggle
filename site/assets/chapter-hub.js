@@ -741,7 +741,10 @@
     const ta=lang==='ta';
     const sharedLayout=grade===9||grade===10;
     const showWorkedExamples=grade===9||grade===10;
-    const t=texts[lang==='ta'?'ta':'en'];
+    const zenPilot=chapter.id==='g9-ch1';
+    const t=zenPilot?{...texts[lang==='ta'?'ta':'en'],concepts:ta?'காட்சிக் கருத்துகள்':'Visual Concepts'}:texts[lang==='ta'?'ta':'en'];
+    const solvedIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2.5h9l5 5v14H5zM14 2.5v5h5M8.5 10.5H15M8.5 13.5H12M9 17l2.5 2.5 5-5"/></svg>';
+    const sigmaIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 3H5l8.5 9L5 21h14"/></svg>';
     const chapterTypeset=s=>typeset(grade===9?(window.TriggleG9Math?.text(s)??s):s);
     const text=obj=>typeof obj==='string'?obj:(obj?.[lang]||obj?.en||'');
     const sets=categorized(questions); // Examples stay archived in Grades 11/12; restored for Grades 9 and 10.
@@ -822,7 +825,7 @@
       const current=document.createElement('span');current.textContent=chapterNumber;current.setAttribute('aria-current','page');
       nav.append(separator,current);
     }
-    root.append(nav);
+    if(!zenPilot)root.append(nav);
     const heading=document.createElement('header');heading.className='hub-header';
     const sectionTitle=section==='sources'?t.resources:labelFor(section);
     const pageTitle=section?sectionTitle:text(chapter.title);
@@ -857,7 +860,7 @@
         const count=sharedLayout&&kind==='concepts'
           ? counts.concepts+' '+(ta?t.concepts:counts.concepts===1?'concept':'concepts')
           : countFor(kind);
-        b.innerHTML='<span class="hub-section-icon" aria-hidden="true">'+(window.TriggleGlyph?.icon(symbols[kind])||'')+'</span>'+
+        b.innerHTML='<span class="hub-section-icon" aria-hidden="true">'+((zenPilot&&kind==='examples'?solvedIcon:window.TriggleGlyph?.icon(symbols[kind]))||'')+'</span>'+
           '<strong>'+e(labelFor(kind))+'</strong>'+
           '<span class="hub-section-count">'+e(count)+'</span>'+
           '<span class="hub-section-arrow" aria-hidden="true">'+(window.TriggleGlyph?.icon('next')||'→')+'</span>';
@@ -876,7 +879,7 @@
           const revision=document.createElement('a');
           revision.href='./revision/index.html?grade='+grade+'&chapter='+chapter.number+'&lang='+lang;
           revision.className='hub-revision-link revision-entry';
-          revision.innerHTML='<span class="hub-section-icon" aria-hidden="true">'+(window.TriggleGlyph?.icon('solution')||'')+'</span><strong>'+
+          revision.innerHTML='<span class="hub-section-icon" aria-hidden="true">'+((zenPilot?sigmaIcon:window.TriggleGlyph?.icon('solution'))||'')+'</span><strong>'+
             (ta?'சூத்திரங்களும் மீள்பார்வையும்':'Formulas &amp; Revision')+'</strong>';
           grid.append(revision);
         }
@@ -970,7 +973,7 @@
         info(t.noneWorked);
       }else{
         const group=document.createElement('div');group.className='hub-question-group hub-example-grid';
-        const diffLabels=ta?{easy:'எளிது',medium:'நடுத்தரம்',difficult:'கடினம்'}:{easy:'Easy',medium:'Medium',difficult:'Difficult'};
+        const diffLabels=ta?{easy:'எளிது',medium:'நடுத்தரம்',difficult:'கடினம்'}:{easy:'Easy',medium:'Medium',difficult:zenPilot?'Hard':'Difficult'};
         for(const item of exampleItems){
           const button=document.createElement('button');button.type='button';button.className='hub-question hub-example-card';
           button.dataset.questionId=item.id;
@@ -979,7 +982,7 @@
           const diffText=diffLabels[level]||'';
           const icon=document.createElement('span');icon.className='hub-example-icon';
           icon.setAttribute('aria-hidden','true');
-          icon.innerHTML=window.TriggleGlyph?.icon('solution')||'∠';
+          icon.innerHTML=zenPilot?solvedIcon:(window.TriggleGlyph?.icon('solution')||'∠');
           const lbl=document.createElement('span');lbl.className='hub-question-label';
           lbl.textContent=text(item.label);
           const ttl=document.createElement('span');ttl.className='hub-question-title';
@@ -991,8 +994,7 @@
             badge.textContent=diffText;
             button.append(badge);
           }
-          if(ttl.textContent)button.append(ttl);
-          button.append(arr);
+          if(!zenPilot){if(ttl.textContent)button.append(ttl);button.append(arr);}
           button.setAttribute('aria-label',[text(item.label),diffText,ttl.textContent].filter(Boolean).join(' · '));
           button.title=[text(item.label),ttl.textContent].filter(Boolean).join(' — ');
           button.addEventListener('click',()=>onQuestion(item));
