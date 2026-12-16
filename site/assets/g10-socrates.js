@@ -25,11 +25,12 @@
     return window.TriggleNotation.render(notation);
   }
 
-  function mount({ intro, grade = 10, record, region, list, lang, steps, buildStep, appendAnswer, onModeChange, visual, mountVisual }) {
+  function mount({ intro, grade = 10, zenPilot=false, presentation, itemId, record, region, list, lang, steps, buildStep, appendAnswer, onModeChange, visual, mountVisual }) {
     const ta = lang === 'ta';
     const t = (en, tamil) => ta ? tamil : en;
     const marks = count => count + ' ' + t(count === 1 ? 'mark' : 'marks', count === 1 ? 'மதிப்பெண்' : 'மதிப்பெண்கள்');
     const total = record.stages.reduce((sum, stage) => sum + (stage.marks || 0), 0);
+    const simplePilot=zenPilot&&(itemId==='c9-1-example-1-1'||total<=2);
     const toolbar = node('div', '', 'vp-toggle');
     toolbar.setAttribute('role', 'group');
     toolbar.setAttribute('aria-label', t('Solution mode', 'தீர்வு முறை'));
@@ -76,7 +77,9 @@
     }
 
     function sourceRow(index, exam) {
-      const row=buildStep(steps[index],index,record.working?.[index]);
+      const source=record.working?.[index];
+      const working=exam&&presentation ? presentation.examWorking(index,source) : source;
+      const row=buildStep(steps[index],index,working);
       const derivation=!exam && record.derivations?.[index];
       if(derivation){
         const equation=row.querySelector('.step-equation');
@@ -132,6 +135,8 @@
         if (!indexes.length) return;
         const section = node('li', '', 'vp-stage');
         section.dataset.solutionStep = String(stageIndex + 1);
+        if(zenPilot&&exam&&stage.title)section.classList.add('pilot-generic-stage');
+        if(simplePilot&&exam)section.classList.add('pilot-simple-stage');
         const head = node('div', '', 'vp-stage-heading');
         const working = node('ol', '', 'g10-socrates-working');
         indexes.forEach(index => {

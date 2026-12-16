@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "repository": "vigneswaranmba20-afk/Triggle",
-  "sourceCommit": "02402556e401b4877ca95a95129e70fe8c0e687f",
-  "updatedAt": "2026-12-15T04:57:22Z",
+  "sourceCommit": "6871847cf9aeecf5eaa85852b1e01d8e1e65fd29",
+  "updatedAt": "2026-12-16T02:38:52Z",
   "inputHashes": {
     "docs/aegis/CURRICULUM_COMPLETION_LEDGER.json": "cb1807c4523884da77297a22e8669c297c9b2889e09a2895f7f33ba5240eed59",
     "docs/curriculum/audit-2026-11-10.json": "5103e989721ce2b66e5fff4360cb3ca953acee0ca9f7b0aaef52cad5e27b1fa5",
@@ -51,6 +51,7 @@
     "site/data/g10-independent-practice.js": "3b03308c19dacccdf5b92d78324e76a3da246bc5de64e8fdf8e09569977dbd6b",
     "site/data/g10-relations-concepts.js": "ebf12612d7aaabff56a529b4866b707f69043abd8009c22350799162e74d04fa",
     "site/data/g9-algebra-chapter.js": "8c36d8fdce2c3b45a0fd3546f4d949a5dce1e15e502db4626d60aa99bfa57de7",
+    "site/data/g9-ch1-zen-presentation.js": "f0abd5ad928b2da113dda7886fb34da20de384cf52dc9c8d72bbb288314b3699",
     "site/data/g9-ch5-distance-concept.js": "a275ff38a7230ce3e3010cc2d2f66a0fe835435706e34a03094a6ce0e4b4ee12",
     "site/data/g9-clear-math.js": "2c52eac26e4b0b549a74584bcbcbb56fafa4e0692133273e36c4bd386fa1698d",
     "site/data/g9-coordinates-concepts.js": "6a721a521b40c23b866987160b13dcb16fe42da87444f415110daf3a198abcfc",
@@ -269,7 +270,7 @@
     "site/data/why-step-g9-ex3-2.js": "39cfd6e5f1706c837dcbf3db2b29ae591f4d1af74478ec4e67c1d8cc411d4060",
     "site/data/why-step-g9-frontier.js": "d598f9622e04022df11638a56ece19ad5136657d26f6f341356ddd7092ce6ce8",
     "site/data/why-step-g9.js": "7f16a53a2cca337a51795b5a1081bad57936cdd6f3fa256a4031fba5b9e47b49",
-    "site/index.html": "137485eab61bffd78d1bea34cd3fdc5e396e59289d4be08cb7667f9a74646340",
+    "site/index.html": "9ba2b1af4f78c0a9f952d6dcd9e6d8372ceb7e58e273de343f7f5d48fd512e19",
     "site/tools/test_g9_geometry_completion.cjs": "78ecce98f7563f86369bfd1d1980e7b52a9d78e5c308bf7ed4f4a8a9bc758893",
     "site/tools/test_grade10_ch1_complete.cjs": "9026856132e6ec58a013b4ced02d0c4b1106375ec8f1484f3a9775b697a70028"
   },

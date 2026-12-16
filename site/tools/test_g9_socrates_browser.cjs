@@ -9,6 +9,7 @@ const { chromium, webkit } = require('playwright');
 const { server, launchOptions } = require('./dashboard_test_support.cjs');
 const { build } = require('./build_g9_socrates.cjs');
 const { buildStudentRelease } = require('./build_student_release.cjs');
+const zenPresentation = require('./g9_ch1_zen_checks.cjs');
 
 const site = path.resolve(__dirname,'..');
 const {chapters,rows} = build();
@@ -118,10 +119,67 @@ async function checkPairs(openPage,base) {
       const prompt=await page.locator('#questionText').innerHTML();
       const answer=await page.locator('.final-answer-value').textContent();
       await page.goto(baseRoute(base,pair.source,lang),{waitUntil:'domcontentloaded'});
-      await page.locator('#g10PracticeOpen').click();
+      await page.locator('.vp-toggle').waitFor();
+      const launch=page.locator('#g10PracticeOpen');
+      if(pair.chapter===1){
+        assert.equal(await launch.isVisible(),false,label+' Zen pilot hides the similar-question launch');
+        const href=await launch.getAttribute('href');
+        assert(href,label+' preserved practice route');
+        const route=new URL(href,page.url());
+        assert.equal(route.searchParams.get('question'),pair.target,label);
+        assert.equal(route.searchParams.get('practiceFrom'),pair.source,label);
+        await page.goto(route.href,{waitUntil:'domcontentloaded'});
+      }else{
+        assert.equal(await launch.isVisible(),true,label+' non-pilot practice remains available');
+        await launch.click();
+      }
       await page.locator('#g10PracticePanel').waitFor();
       assert.equal(new URL(page.url()).searchParams.get('practiceFrom'),pair.source,label);
-      assert.equal(await page.locator('#questionText').innerHTML(),prompt,label);
+      if(pair.chapter===1) {
+        // The pilot simplifies the normal reader. A preserved practice route
+        // must still show the actual canonical stem and unchanged choices.
+        const canonical=await page.evaluate(({id,lang})=>{
+          const item=window.TRIGGLE_CLASSES[9].items.find(row=>row.id===id);
+          const presentation=item.notationSource==='authored'?null:window.TriggleG9Math?.get(item);
+          const questionMath=presentation?.questionMath||item.questionMath||
+            window.TriggleChapter1Math?.getQuestion?.(item,lang);
+          const render=value=>{
+            const element=document.createElement('div');
+            element.innerHTML=window.TriggleNotation.render(value);
+            return element;
+          };
+          const stableHtml=element=>{
+            const copy=element.cloneNode(true);
+            // Responsive glyph reflow keeps the complete semantic MathML.
+            // Compare that and its source TeX, independent of viewport layout.
+            copy.querySelectorAll('.triggle-tex').forEach(formula=>{
+              for(const attr of ['data-reflow','tabindex','role','aria-label'])formula.removeAttribute(attr);
+              formula.querySelector('.katex-html')?.remove();
+            });
+            return copy.innerHTML;
+          };
+          const actual=document.getElementById('questionText').cloneNode(true);
+          actual.querySelectorAll('.triggle-mcq-choices,.triggle-mcq-feedback').forEach(node=>node.remove());
+          const expected=render(questionMath?.[lang]||item.q?.[lang]||questionMath?.en||item.q?.en);
+          const choices=[...document.querySelectorAll('#questionText .triggle-mcq-btn')].map((button,index)=>{
+            const value=item.choices[index]?.[lang]||item.choices[index]?.en||'';
+            return {label:button.querySelector('b')?.textContent,
+              actual:stableHtml(button.querySelector('span')),
+              expected:stableHtml(render(window.TriggleStudy?.choiceBody?.(value,index)??value))};
+          });
+          return {actual:stableHtml(actual),expected:stableHtml(expected),choices,
+            expectedChoices:item.choices?.length||0,
+            formulaErrors:document.querySelectorAll('#questionText .katex-error,#questionText .math-fallback').length};
+        },{id:pair.target,lang});
+        assert.equal(canonical.actual,canonical.expected,label+' canonical practice stem');
+        assert.equal(canonical.formulaErrors,0,label+' readable practice mathematics');
+        assert.equal(canonical.choices.length,canonical.expectedChoices,label+' preserved choice count');
+        canonical.choices.forEach((choice,index)=>{
+          assert.equal(choice.label,'('+(index+1)+')',label+' choice order');
+          assert.equal(choice.actual,choice.expected,label+' canonical choice '+(index+1));
+        });
+        assert.equal(await page.locator('#pilotOriginalQuestion').count(),0,label+' practice uses canonical presentation');
+      } else assert.equal(await page.locator('#questionText').innerHTML(),prompt,label);
       assert(!await page.locator('#stepsRegion').isVisible(),label);
       assert.equal(await page.locator('#g10PracticeHints li').count(),0,label);
       assert.equal(await page.locator('#inlineFigure').isVisible(),Boolean(pair.givenFigure),label);
@@ -187,9 +245,97 @@ async function offline(browser,base) {
   } finally { await context.close(); }
 }
 
+// The pilot acceptance checks are part of the existing audited browser task.
+// Verify the new student contract in both languages without replacing any
+// existing question, answer, figure, recall, or practice assertions.
+async function checkZenPilot(openPage,base) {
+  const page=await openPage();
+  try {
+    for(const width of [320,360,390,412]) {
+      await page.setViewportSize({width,height:844});
+      for(const lang of ['en','ta']) {
+        const chapterRoute=section=>new URL('index.html?class=9&chapter=g9-ch1&lang='+lang+(section?'&section='+section:''),base).href;
+        const fits=async label=>assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),label+' horizontal overflow');
+        await page.goto(chapterRoute('examples'),{waitUntil:'domcontentloaded'});
+        const cards=page.locator('.hub-example-grid > .hub-example-card');
+        await cards.first().waitFor();
+        assert.equal(await cards.count(),35,'all examples preserved');
+        assert.equal(await cards.locator('.hub-example-icon svg').count(),35,'solved-problem vector icons');
+        assert.equal(await cards.locator('.hub-example-difficulty').count(),35,'difficulty labels preserved');
+        assert.equal(await page.locator('.hub-example-grid').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length),3,'compact example grid');
+        assert(await page.locator('#homeBtn').isVisible(),'Home remains reachable');
+        assert(await page.locator('.hub-back-menu').isVisible(),'chapter breadcrumb remains reachable');
+        await fits('example index');
+        await page.locator('.hub-back-menu').click();
+        const conceptCard=page.locator('[data-hub-section="concepts"] strong');
+        await conceptCard.waitFor();
+        assert.equal(await conceptCard.textContent(),lang==='en'?'Visual Concepts':'காட்சிக் கருத்துகள்');
+        assert.equal(await page.locator('.hub-revision-link .hub-section-icon svg').count(),1,'Sigma is a vector icon');
+        await conceptCard.click();
+        const links=page.locator('[data-nav] .sp2-nav-button');
+        await links.first().waitFor();
+        assert.equal(await links.count(),7);
+        const title=await links.nth(1).locator('.sp2-nav-name').textContent();
+        await links.nth(1).click();
+        assert.equal(await page.locator('.sp2-concept-heading h4').textContent(),title,'index and concept titles agree');
+        await fits('concept');
+        await page.goto(baseRoute(base,'c9-1-example-1-1',lang),{waitUntil:'domcontentloaded'});
+        await page.locator('#pilotOriginalQuestion summary').waitFor();
+        await page.locator('#pilotOriginalQuestion summary').click();
+        const original=await page.evaluate(lang=>{
+          const item=window.TRIGGLE_CLASSES[9].items.find(q=>q.id==='c9-1-example-1-1');
+          const presentation=item.notationSource==='authored'?null:window.TriggleG9Math?.get(item);
+          const questionMath=presentation?.questionMath||item.questionMath||
+            window.TriggleChapter1Math?.getQuestion?.(item,lang);
+          const plain=value=>Array.isArray(value)?value.map(plain).join(''):
+            value&&typeof value==='object'?value.fallback:String(value??'');
+          const structured=questionMath?.[lang];
+          const expected=document.createElement('div');
+          expected.innerHTML=window.TriggleNotation.render(
+            structured&&plain(structured)===item.q[lang]?structured:item.q[lang]);
+          const actual=document.querySelector('#pilotOriginalQuestion>div');
+          const stableHtml=element=>{
+            const copy=element.cloneNode(true);
+            copy.querySelectorAll('.triggle-tex').forEach(formula=>{
+              for(const attr of ['data-reflow','tabindex','role','aria-label'])formula.removeAttribute(attr);
+              formula.querySelector('.katex-html')?.remove();
+            });
+            return copy.innerHTML;
+          };
+          return {source:item.q[lang],preserved:actual.dataset.originalQuestion,
+            actual:stableHtml(actual),expected:stableHtml(expected),
+            readable:Boolean(actual.textContent.trim())&&!actual.querySelector('.katex-error,.math-fallback')};
+        },lang);
+        assert.equal(original.preserved,original.source,'original question exact source preserved');
+        assert.equal(original.actual,original.expected,'original question renders canonical notation');
+        assert(original.readable,'original question remains readable');
+        const final=await page.locator('.final-answer-value').textContent();
+        await page.locator('.vp-toggle [data-mode=detailed]').click();
+        assert.equal(await page.locator('.final-answer-value').textContent(),final,'same mathematical answer in both modes');
+        await page.locator('.vp-toggle [data-mode=exam]').click();
+        await fits('question reader');
+        await page.goto(new URL('revision/index.html?grade=9&chapter=1&lang='+lang,base).href,{waitUntil:'domcontentloaded'});
+        await page.locator('article.paper').first().waitFor();
+        assert.equal(await page.locator('article.paper').count(),7,'all revision topics retained');
+        assert.equal(await page.locator('.modes').count(),0,'memory test removed');
+        assert.equal(await page.locator('article.paper .actions').count(),0,'revision card actions removed');
+        const bookmark=page.locator('article.paper .bookmark').first();
+        const wasSaved=await bookmark.getAttribute('aria-pressed');
+        await bookmark.click();
+        assert.notEqual(await bookmark.getAttribute('aria-pressed'),wasSaved,'bookmarks remain functional');
+        await bookmark.click();
+        await fits('revision');
+      }
+    }
+    await page.setViewportSize({width:390,height:844});
+    await zenPresentation.checkBrowser(page,base,{width:390});
+  }finally{await page.close();}
+}
+
 async function main() {
   verifyManifest();
   require("./g9_assessment_checks.cjs").validate(chapters,rows);
+  zenPresentation.validate();
   let temporary, app, browser;
   const failures=[], tested=[];
   try {
@@ -264,6 +410,7 @@ async function main() {
     }
     await page.close();
     if (!targeted) await checkPairs(openPage,base).catch(error=>failures.push({phase:'practice',error:error.message}));
+    if (!targeted&&!live&&engine==='chromium') await checkZenPilot(openPage,base).catch(error=>failures.push({phase:'zen-pilot',error:error.message}));
     if(staged&&engine==='chromium') await offline(browser,base).catch(error=>failures.push({phase:'offline',error:error.message}));
     if(flag('report')) fs.writeFileSync(flag('report'),JSON.stringify({tested,failures},null,2)+'\n');
     for(const failure of failures) console.error(JSON.stringify(failure));

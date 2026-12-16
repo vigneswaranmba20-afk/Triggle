@@ -94,6 +94,14 @@
         (count?'<small class="discover-chapter-meta">'+escapeHtml(t.concepts(count))+'</small>':'')+'</a>';
     }
     function gradeCard(g){
+      if(opts.lockedGrades?.includes(g.grade)){
+        return `<div class="discover-grade discover-grade-${g.grade} review-card" role="group" aria-disabled="true">
+          <span class="home-atlas-number" aria-hidden="true">${g.grade}</span>
+          <span class="home-atlas-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2"/></svg></span>
+          <span class="home-grade-label">${t.class} <b>${g.grade}</b></span>
+          <span class="home-chapter-count">${lang==='ta'?'ஆசிரியர் மதிப்பாய்வில் உள்ளது':'Under Teacher Review'}</span>
+        </div>`;
+      }
       return `<a href="${escapeHtml(routeHref({class:g.grade}))}" data-grade="${g.grade}" class="discover-grade discover-grade-${g.grade}">
         <span class="home-atlas-number" aria-hidden="true">${g.grade}</span>
         <span class="home-atlas-arrow" aria-hidden="true">↗</span>

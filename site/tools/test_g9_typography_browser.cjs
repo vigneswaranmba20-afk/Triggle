@@ -21,6 +21,8 @@ async function inspect(page,q,lang){
   const override=window.TriggleG9Ch5Overrides?.get(q.id)||null;
   const p=override||(q.notationSource==='authored'?q:window.TriggleG9Math.get(q))||q;
   const socrates=window.TriggleG10Socrates?.recordFor(9,q);
+  const zen=window.TriggleG9Ch1ZenPresentation.items[q.id];
+  const exam=zen?.exam;
   const sourcePrompt=q.dataTable?.sourcePrompt?.[lang];
   const count=v=>Array.isArray(v)?v.reduce((n,x)=>n+count(x),0):v?.questionOption?count(v.questionOption):v?.latex?1:0;
   const fallback=selector=>{const el=(typeof selector==='string'?document.querySelector(selector):selector)?.cloneNode(true);if(!el)return null;
@@ -32,6 +34,17 @@ async function inspect(page,q,lang){
    if(sourcePrompt)el.querySelector('.triggle-table-wrap')?.replaceWith(' ');
    return el.textContent;
   };
+  const detailed=[];
+  if(exam){
+   document.querySelector('.vp-toggle [data-mode=detailed]').click();
+   for(const index of Object.keys(exam)){
+    const row=document.querySelector('#stepsList [data-source-step="'+index+'"] .step-reason');
+    detailed.push({index,reason:fallback(row),formulas:row.querySelectorAll('.katex').length,
+     expected:count(socrates?.working?.[index]?.reasonMath?.[lang]||p.steps[index].reasonMath?.[lang]||p.steps[index].reasonMath?.en)});
+   }
+   document.querySelector('.vp-toggle [data-mode=exam]').click();
+   window.TriggleNotation.prepare(document);
+  }
   const legacyHint=window.TriggleG9FrontierHints?.[q.id]||window.TriggleWhyStepG9.hints[q.id];
   const hints=[...document.querySelectorAll('#stepsList details.why-step-g9')].map(detail=>{
    const step=q.steps[Number(detail.dataset.step)-1];
@@ -40,7 +53,7 @@ async function inspect(page,q,lang){
   });
   const hintCount=hints.reduce((n,hint)=>n+count(hint?window.TriggleG9Math.text(hint[lang]||hint.en):null),0);
   const choices=q.choices?.reduce((n,choice)=>n+count(choice[lang]||choice.en),0)||0;
-  const question=sourcePrompt?count(sourcePrompt.before)+count(sourcePrompt.after):count(p.questionMath?.[lang]||p.questionMath?.en);
+  const question=zen?count(zen.question[lang]):sourcePrompt?count(sourcePrompt.before)+count(sourcePrompt.after):count(p.questionMath?.[lang]||p.questionMath?.en);
   const tableCount=sourcePrompt?q.dataTable.rows.flat().reduce((total,cell)=>total+Number(!!cell?.latex||/^\d+(?:\.\d+)?$/.test(String(cell))),0):0;
   const localizedFormula=value=>{
    if(lang!=='ta'||q.kind==='practice')return null;
@@ -54,7 +67,7 @@ async function inspect(page,q,lang){
   });
   const expected=hintCount+choices+question+tableCount+
    count(q.answerMath?.[lang]||p.answerMath?.[lang]||p.answerMath)+p.steps.reduce((n,s,i)=>n+
-   count((lang==='ta'&&(override||q).steps[i].mathTa)||s.math)+count(socrates?.working?.[i]?.reasonMath?.[lang]||s.reasonMath?.[lang]||s.reasonMath?.en),0);
+   count((lang==='ta'&&(override||q).steps[i].mathTa)||s.math)+count(exam?.[i]?.[lang]||socrates?.working?.[i]?.reasonMath?.[lang]||s.reasonMath?.[lang]||s.reasonMath?.en),0);
   const rendered=document.querySelectorAll('#questionText .katex,#stepsList .katex').length;
   const formulas=[...document.querySelectorAll('#questionText .triggle-tex,#stepsList .triggle-tex')].map(el=>{
    const visual=el.querySelector('.katex-html');
@@ -77,6 +90,7 @@ async function inspect(page,q,lang){
   });
   return {expected,rendered,width:innerWidth,pageWidth:document.documentElement.scrollWidth,
    errors:document.querySelectorAll('[data-math-error]').length,
+   zen,detailed,original:fallback('#pilotOriginalQuestion>div'),
    question:fallback('#questionText'),answer:fallback('.final-answer-value'),
    steps:[...document.querySelectorAll('#stepsList li.worked-step:not(.final-answer-step)')].map(li=>({reason:fallback(li.querySelector('.step-reason')),eq:fallback(li.querySelector('.step-equation'))})),
    formulas,override,localizedSteps,localizedAnswer:localizedFormula(answerFormula)};
@@ -87,7 +101,12 @@ async function inspect(page,q,lang){
  assert.equal(state.rendered,state.expected,label+' every authored formula renders exactly once');
  const sourcePrompt=refQ.dataTable?.sourcePrompt?.[lang];
  const question=sourcePrompt?[sourcePrompt.before,sourcePrompt.after].map(plain).join(' '):refQ.q[lang]||refQ.q.en;
- assert.equal(normalize(state.question),normalize(question),label+' question wording');
+ if(state.zen)assert.equal(normalize(state.original),normalize(question),label+' original wording');
+ assert.equal(normalize(state.question),normalize(state.zen?plain(state.zen.question[lang]):question),label+' question wording');
+ for(const {index,reason,formulas,expected} of state.detailed){
+  assert.equal(normalize(reason),normalize(refQ.steps[index][lang]||refQ.steps[index].en),label+' detailed reason '+index);
+  assert.equal(formulas,expected,label+' detailed reason notation '+index);
+ }
  const reviewedAnswer=(refQ.chapter==='2'||sourcePrompt)&&refQ.answerMath?.[lang];
  const authoredAnswer=(lang==='ta'?refQ.answerTa:null)||refQ.answer?.[lang]||refQ.answer;
  // Both the legacy fraction token and the localized slash fallback name
@@ -100,7 +119,7 @@ async function inspect(page,q,lang){
   const expectedEquation=state.localizedSteps[i]?plain(state.localizedSteps[i]):lang==='ta'&&step.mathTa
    ?[step.mathTa].flat().map(part=>typeof part==='string'?part:part.fallback).join('')
    :step.eq;
-  assert.equal(normalize(s.reason),normalize(step[lang]||step.en),label+' reason '+i);
+  assert.equal(normalize(s.reason),normalize(plain(state.zen?.exam?.[i]?.[lang])||step[lang]||step.en),label+' reason '+i);
   assert.equal(normalize(s.eq),normalize(expectedEquation),label+' equation '+i);
  });
  assert.equal(state.width,page.viewportSize().width,label+' viewport stays at its requested mobile width');

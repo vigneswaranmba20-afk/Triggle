@@ -1,0 +1,9 @@
+# Vault v1 public release
+
+The committed list in `site/tools/vault/policy.json` controls the shared Grades 9 and 10 web release. Both grades stay locked together until an owner explicitly approves removing both entries and publishing a gated release. There is no date, browser flag, URL or storage override. Partial policies fail the build. Unlocking is separate from certifying curriculum.
+
+HYPERDRIVE runs the unchanged internal curriculum regression first. The Pages stage then builds a public allowlist, rebinds the release manifest, and exercises the locked client. Selected legacy script URLs return navigation guards so older online launchers return to the homepage. Source records and the private Zen preview remain available internally. Use an internal reader for junior review. The public teacher page cannot fetch the removed junior bank.
+
+Cloudflare verifies the same Pages archive and adds the separately built senior release. The public home worker serves only its verified cache and allows the senior reader to keep its own scope. On activation it removes junior caches and navigates stale tabs. It does not clear progress, preferences or senior caches. A client must reconnect and install the update before this takes effect. This cannot revoke downloaded files, old native APKs, historical builds or other copies outside the updated public web origins. Do not distribute the internal Android test artifacts as student releases.
+
+For deployment verification, run `node site/tools/test_cloudflare_release_browser.cjs https://samacheermaths.in/site/` and the production Grade 12 live reader checks. The local Cloudflare preflight continues to test the complete reader. The public staging check seeds an older controlling worker and a cached lesson and verifies replacement, isolation and offline denial.

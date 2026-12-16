@@ -271,15 +271,55 @@
  function navMove(delta){if(homeView||classIndex||chapterOverview)return;const list=activeList(),i=currentIndex(list)+(current.duplicateOf&&delta<0?0:delta);if(i<0||i>=list.length)return;selectLesson(list[i])}
 
  let breadcrumbView;
+ const pilotBar=document.querySelector('.appbar'),pilotCrumb=$('crumb'),pilotCrumbParent=pilotCrumb.parentElement;
+ const pilotHome=$('homeBtn'),pilotHomeParent=pilotHome.parentElement;
+ let pilotLastY=0,pilotGestureUntil=0;
+ const pilotGesture=()=>{pilotGestureUntil=performance.now()+900;};
+ window.addEventListener('wheel',pilotGesture,{passive:true,capture:true});
+ window.addEventListener('touchmove',pilotGesture,{passive:true,capture:true});
+ window.addEventListener('keydown',e=>{if(['PageUp','PageDown','Home','End'].includes(e.key))pilotGesture();});
+ function pilotScroll(event){
+   if(!document.body.classList.contains('g9-ch1-zen'))return;
+   const target=event.target;
+   if(target!==document&&target!==window&&target!==document.querySelector('.workspace')&&target!==document.querySelector('.lesson-container'))return;
+   const y=target===document||target===window?window.scrollY:target.scrollTop;
+   if(y<12||y<pilotLastY-4)pilotBar.classList.remove('pilot-bar-hidden');
+   else if(performance.now()<pilotGestureUntil&&y>56&&y>pilotLastY+6&&!pilotBar.contains(document.activeElement)&&!$('pathDialog').open)pilotBar.classList.add('pilot-bar-hidden');
+   if(Math.abs(y-pilotLastY)>4||y<12)pilotLastY=y;
+ }
+ window.addEventListener('scroll',pilotScroll,{capture:true,passive:true});
+ pilotBar.addEventListener('focusin',()=>pilotBar.classList.remove('pilot-bar-hidden'));
+ function pilotNavigation(active){
+   document.body.classList.toggle('g9-ch1-zen',active);
+   if(active){if(pilotHome.parentElement!==pilotBar)pilotBar.prepend(pilotHome);}
+   else if(pilotHome.parentElement!==pilotHomeParent)pilotHomeParent.prepend(pilotHome);
+   // Preserve the existing reader context row and its keyboard/touch controls.
+   if(pilotCrumb.parentElement!==pilotCrumbParent)pilotCrumbParent.prepend(pilotCrumb);
+   pilotBar.classList.remove('pilot-bar-hidden');pilotLastY=0;pilotGestureUntil=0;
+ }
+ function pilotPresentation(){
+   if(grade!==9||String(current?.chapter)!=='1'||practice||!document.body.classList.contains('g9-ch1-zen'))return null;
+   return window.TriggleZen?.resolve(window.TriggleG9Ch1ZenPresentation,grade,current,lang);
+ }
+ function pilotQuestion(questionMath){
+   const active=document.body.classList.contains('g9-ch1-zen')&&!practice;
+   document.getElementById('pilotOriginalQuestion')?.remove();
+   if(!active)return;
+   const details=window.TriggleZen?.originalQuestion(current.q?.[lang],questionMath?.[lang],lang,math);
+   if(!details)return;
+   details.id='pilotOriginalQuestion';
+   $('questionText').after(details);
+ }
  function renderBreadcrumb(chapter,exerciseIndex=null){
-   const view=JSON.stringify([grade,lang,chapterOverview?.id,tr(chapter),current?.exercise,exerciseIndex?.id]);
+   const pilot=document.body.classList.contains('g9-ch1-zen');
+    const view=JSON.stringify([grade,lang,chapterOverview?.id,tr(chapter),current?.exercise,exerciseIndex?.id,pilot]);
    if(breadcrumbView===view)return;
    breadcrumbView=view;
    const nav=$('crumb');nav.replaceChildren();
    const choices=[{text:ui('class')+' '+grade,type:'class'}];
    // On chapter menus, the main heading already names the chapter.
    // Keep Class as a visible, usable switcher without repeating that title.
-   if(!chapterOverview){choices.push({text:tr(chapter),type:'chapter'});choices.push({text:labelForGroup(current.exercise),type:'exercise'});}
+   if(!chapterOverview){choices.push({text:pilot?(lang==='ta'?'அத். 1':'Ch. 1'):tr(chapter),type:'chapter'});choices.push({text:labelForGroup(current.exercise),type:'exercise'});}
    choices.forEach((c,i)=>{
      if(i){const sep=document.createElement('span');sep.className='crumb-sep';sep.textContent='›';sep.setAttribute('aria-hidden','true');nav.append(sep)}
      const b=document.createElement('button');b.type='button';b.className='crumb-link';
@@ -488,7 +528,7 @@
       onSection:(key)=>openChapterSection(key,chapter),
       orderedExercises:textbookExerciseList(chapter),
       orderedExamples:(grade===9||grade===10)?textbookExampleList(chapter):[],
-      onQuestion:selectLesson,onClass:()=>changeGrade(grade),onHome:goHome
+      onQuestion:selectLesson,onClass:()=>changeGrade(grade),onHome:goHome,onPickChapter:trigger=>openPath('chapter',trigger)
     });
     return;
   }
@@ -514,7 +554,7 @@
   addJump(jump,'',lang==='ta'?'செல்ல வேண்டிய பகுதியைத் தேர்ந்தெடுக்கவும்…':'Choose where to go…');
   if(chapter.id==='g9-ch1'){
     const group=document.createElement('optgroup');group.label=lang==='ta'?'சிறு பாடங்கள்':'Learning concepts';
-    (window.TRIGGLE_SET_PATH?.stages||[]).forEach((stage,i)=>addJump(group,'concept:'+i,(i+1)+'. '+tr(stage.title)));
+    (window.TRIGGLE_SET_PATH?.stages||[]).forEach((stage,i)=>addJump(group,'concept:'+i,(i+1)+'. '+(window.TriggleSetJourney?.displayTitle(stage,lang)||tr(stage.title))));
     addJump(group,'lab',lang==='ta'?'வென் பட ஆய்வகம்':'Interactive Venn lab');
     jump.append(group);
   }
@@ -724,7 +764,7 @@
   $('lessonCard').classList.toggle('many-steps',all.length>3);
   if(socratesRecord){
    const visual=grade===9?socratesRecord.visual:window.TriggleG10SolutionVisuals?.lookup(current.id);
-   socrates.mount({grade,record:socratesRecord,region:$('stepsRegion'),list:$('stepsList'),lang,steps:all,
+   socrates.mount({grade,zenPilot:document.body.classList.contains('g9-ch1-zen'),presentation:pilotPresentation(),itemId:current.id,record:socratesRecord,region:$('stepsRegion'),list:$('stepsList'),lang,steps:all,
     intro:socratesRecord.unmarked?rows:null,visual,mountVisual:stage=>mountSolutionVisual(stage,visual),
     buildStep:isGrade9Example(current)?grade9ExampleStep:buildStep,
     appendAnswer:rows=>appendFinalStep(rows,socratesRecord.answerMath?answerMath?.fallback||localizedAnswer:localizedAnswer),onModeChange:()=>{
@@ -876,7 +916,7 @@
  function renderIndependentPractice(){
    const pair=practicePair(current.id);
    const target=pair&&practiceItem(pair.target);
-   $('g10PracticeEntry').hidden=!!practice||!target;
+   $('g10PracticeEntry').hidden=document.body.classList.contains('g9-ch1-zen')||!!practice||!target;
    if(target&&!practice)practiceLink($('g10PracticeOpen'),target,'trySimilar',pair);
    $('g10PracticePanel').hidden=!practice;
    $('lessonCard').classList.toggle('g10-practice',!!practice);
@@ -944,6 +984,9 @@
    }
     // Chapter-only typography: follow lesson, chapter hub, browser back, language and grade switching.
     const typographyChapter=homeView||classIndex?null:(chapterOverview?.number??chapterForItem(current)?.number);
+     const pilotRoute=new URLSearchParams(location.search);
+     const pilotReference=pilotRoute.get('conceptView')==='reference'||pilotRoute.has('explore')||location.hash.startsWith('#idea-');
+     pilotNavigation(grade===9&&String(typographyChapter)==='1'&&!pilotReference&&(!!chapterOverview||(!practice&&current?.kind!=='practice')));
     document.body.classList.toggle('g10-ch2-type',grade===10&&String(typographyChapter)==='2');
    $('questionReturn').hidden=true;
    const showingQuestion=!homeView&&!classIndex&&!chapterOverview;
@@ -1004,6 +1047,7 @@
   $('quickSolutionAction').removeAttribute('aria-expanded');
   const workedDisplay=window.TriggleWorkedDisplay?.get(current,lang);
   const questionMath=grade9Presentation(current)?.questionMath||current.questionMath||window.TriggleChapter1Math?.getQuestion?.(current,lang)||(!isGeometryExercise(current)&&window.TriggleG10RemainingMath?.getQuestion?.(current,lang));
+  const pilotPrompt=pilotPresentation()?.question;
   const renderDataTableHtml=dt=>{
     if(lang==='ta'&&dt?.ta)dt={...dt,...dt.ta};
     if(!dt||!Array.isArray(dt.headers)||!Array.isArray(dt.rows))return '';
@@ -1014,6 +1058,7 @@
   const ex82TamilPrompt=lang==='ta'&&grade===10&&current.chapter==='8'&&current.exercise==='8.2'&&!!current.q?.ta;
   // Ex8.2 uses its structured Tamil prompt when present, then the exact Tamil text.
   $('questionText').innerHTML=ex82TamilPrompt?math(questionMath?.ta||current.q.ta):(workedDisplay?.question||math(questionMath?.[lang]||current.q?.[lang]||questionMath?.en||tr(current.q)));
+  if(pilotPrompt)$('questionText').innerHTML=math(pilotPrompt);
   if((!practice||practice.pair.response==='mcq')&&Array.isArray(current.choices)&&typeof current.correctIndex==='number'){
     const mcqWrap=document.createElement('div');mcqWrap.className='triggle-mcq-choices';mcqWrap.setAttribute('role','group');
     mcqWrap.setAttribute('aria-label',lang==='ta'?'விருப்பங்களைத் தேர்ந்தெடுக்கவும்':'Choose an option');
@@ -1052,7 +1097,9 @@
     const sourcePrompt=current.dataTable.sourcePrompt?.[lang];
     const rawQ=tr(current.q);
     const tableSplit=lang==='ta'&&current.dataTable.replaceRegexTa?current.dataTable.replaceRegexTa:current.dataTable.replaceRegex;
-    if(sourcePrompt){
+    if(pilotPrompt){
+      $('questionText').insertAdjacentHTML('beforeend',tableHtml.trim());
+    }else if(sourcePrompt){
       $('questionText').innerHTML=math(sourcePrompt.before)+tableHtml+math(sourcePrompt.after||'');
     }else if(tableSplit){
       const rx=new RegExp(tableSplit);
@@ -1067,7 +1114,8 @@
       }else{$('questionText').innerHTML+=tableHtml;}
     }else{$('questionText').innerHTML+=tableHtml;}
   }
-  $('kindBadge').textContent=current.kind==='textbook-example'?(lang==='ta'?'தீர்க்கப்பட்ட எடுத்துக்காட்டு · 2025':'Worked Example · 2025'):ui(current.kind==='practice'?'typePractice':'typeBook');
+  pilotQuestion(questionMath);
+   $('kindBadge').textContent=current.kind==='textbook-example'?(lang==='ta'?'தீர்க்கப்பட்ட எடுத்துக்காட்டு · 2025':'Worked Example · 2025'):ui(current.kind==='practice'?'typePractice':'typeBook');
   if(lang==='ta'&&!current.q?.ta)$('kindBadge').textContent+=' · தமிழ் மொழிபெயர்ப்பு நிலுவையில்';
   if(englishInTamilReader(tr(current.q)))$('questionText').lang='en';else $('questionText').removeAttribute('lang');
   const setPath = grade === 9 && current.setConcept && window.TRIGGLE_SET_PATH;
@@ -1106,8 +1154,9 @@
   if (stage) {
     const conceptLabel=lang==='ta'?'கருத்து':'Concept';
     relatedConcept.lastElementChild.textContent=conceptLabel;
-    relatedConcept.title=tr(stage.title);
-    relatedConcept.setAttribute('aria-label',conceptLabel+' · '+tr(stage.title));
+    const relatedTitle=setPath?(window.TriggleSetJourney?.displayTitle(stage,lang)||tr(stage.title)):tr(stage.title);
+    relatedConcept.title=relatedTitle;
+    relatedConcept.setAttribute('aria-label',conceptLabel+' · '+relatedTitle);
     relatedConcept.onclick = () => openChapterSection('concepts', chapterForItem(current), conceptIndexForQuestion);
   }
   $('markDone').setAttribute('aria-pressed',String(completed.has(current.id)));$('markDone').setAttribute('aria-label',ui(completed.has(current.id)?'learned':'markDone'));$('markDone').innerHTML=(completed.has(current.id)?'✓ ':'○ ')+'<span>'+esc(ui(completed.has(current.id)?'learned':'markDone'))+'</span>';
@@ -1147,7 +1196,7 @@
   const indicator=$('difficultyIndicator');
   const difficultyLabels=lang==='ta'?
     {easy:'எளிது',medium:'நடுத்தரம்',difficult:'கடினம்'}:
-    {easy:'Easy',medium:'Medium',difficult:'Difficult'};
+    {easy:'Easy',medium:'Medium',difficult:document.body.classList.contains('g9-ch1-zen')?'Hard':'Difficult',hard:'Hard'};
   indicator.hidden=!difficulty;
   indicator.textContent=difficulty?(difficultyLabels[difficulty.level]||''):'';
   indicator.lang=lang;
