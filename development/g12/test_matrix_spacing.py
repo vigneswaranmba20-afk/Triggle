@@ -246,6 +246,13 @@ def assert_single_line_matrix(result, route, label):
             label, 'an ordinary matrix entry wraps across physical lines', matrix['cellLines'])
 
 
+def narrow_row_sum(route, width):
+    # Chromium 141 needs a few pixels of local scrolling for this aligned sum.
+    if route == 'g12-ch1-example-1.15' and width == 320:
+        return (r'\begin{aligned}3R_1+2R_2&=(12-6,9-2,3-4,-6+8)'
+                r'\\[6pt]&=(6,7,-1,2)\\[6pt]&=R_3\end{aligned}')
+
+
 def assert_scoped_matrix_scrolling(page, route, label, selector='main .formula:visible, main .formula-inline:visible'):
     """Check the original exceptions and full Detailed Mode grids for keyboard reachability."""
     case = single_line_matrix_cases().get(route)
@@ -265,7 +272,8 @@ def assert_scoped_matrix_scrolling(page, route, label, selector='main .formula:v
         if state['scrollWidth'] <= state['clientWidth'] + 1:
             continue
         inline = route.startswith('g12-ch1-') and state['inline']
-        if not inline and not (route.startswith('g12-ch1-') and state['grid'] and
+        row_sum = state['grid'] and state['source'] and state['source'] == narrow_row_sum(route, width)
+        if not (inline or row_sum) and not (route.startswith('g12-ch1-') and state['grid'] and
                 re.search(r'\\begin\{[bv]matrix\}',state['source']) and
                 (not case or state['source']!=case['source'])):
             assert case is not None and state['source'] == case['source'], (
@@ -279,6 +287,9 @@ def assert_scoped_matrix_scrolling(page, route, label, selector='main .formula:v
             label, 'scrollable matrix extends outside the viewport', state)
         formula = formulas.nth(index)
         formula.evaluate('n => {n.scrollLeft=0}')
+        if row_sum:
+            assert formula.evaluate('''n => n.querySelector('.katex-html').getBoundingClientRect().left >=
+              n.getBoundingClientRect().left-1'''), (label, 'row sum start clipped')
         formula.focus()
         formula.press('ArrowRight')
         page.wait_for_function('n => n.scrollLeft > 0', arg=formula.element_handle())
@@ -288,8 +299,13 @@ def assert_scoped_matrix_scrolling(page, route, label, selector='main .formula:v
             formula.press('ArrowRight')
         page.wait_for_function('n => n.scrollWidth-n.clientWidth-n.scrollLeft <= 1',
                                arg=formula.element_handle())
-        if inline:
-            # A complete inline equality must end inside the focusable container.
+        if inline or row_sum:
+            # Check the last glyph too, since aligned math can extend past its layout box.
+            if row_sum:
+                assert formula.evaluate('''n => [...n.querySelectorAll('.katex-html *')]
+                  .filter(e => !e.childElementCount && e.textContent)
+                  .every(e => e.getBoundingClientRect().right <= n.getBoundingClientRect().right+1)
+                '''), (label, 'row sum end clipped')
             assert formula.evaluate('''n =>
               n.querySelector('.katex-html').getBoundingClientRect().right <= n.getBoundingClientRect().right+1
               && document.documentElement.scrollWidth<=innerWidth+1'''), (label, state)

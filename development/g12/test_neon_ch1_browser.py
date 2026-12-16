@@ -8,7 +8,7 @@ import sys
 import threading
 
 from playwright.sync_api import sync_playwright
-from test_matrix_spacing import assert_scoped_matrix_scrolling, single_line_matrix_cases
+from test_matrix_spacing import assert_scoped_matrix_scrolling, narrow_row_sum, single_line_matrix_cases
 
 
 class Quiet(SimpleHTTPRequestHandler):
@@ -19,7 +19,7 @@ class Quiet(SimpleHTTPRequestHandler):
 # Derived from the problems, independent of the reader's correct arrays.
 KEY = [0,3,2,3,4,2,4,4,2,1,2,4,1,2,4,3,2,1,4,4,2,[2,4],4,4,1]
 
-CHECK = r"""async ({id, expected, formulas, figure, held, method, scrollSource})=>{
+CHECK = r"""async ({id, expected, formulas, figure, held, method, scrollSource, rowSum})=>{
   const errors=[];
   const check=(ok,reason)=>{if(!ok)errors.push(reason)};
   const frame=()=>new Promise(resolve=>requestAnimationFrame(resolve));
@@ -89,7 +89,8 @@ CHECK = r"""async ({id, expected, formulas, figure, held, method, scrollSource})
           (element.closest('.vp-panel[data-mode=detailed] .guru-stage') &&
            element.matches('.formula-scroll[tabindex="0"][role="region"][aria-label]') &&
            getComputedStyle(element).overscrollBehaviorX==='contain' &&
-           /\\begin\{[bv]matrix\}/.test(element.querySelector('annotation')?.textContent)),
+           (/\\begin\{[bv]matrix\}/.test(element.querySelector('annotation')?.textContent) ||
+            (rowSum && element.querySelector('annotation')?.textContent===rowSum))),
           'wide equation '+element.querySelector('annotation')?.textContent);
   }
   return {errors:[...new Set(errors)],count:rendered.length};
@@ -144,6 +145,7 @@ def run(build, evidence):
                                 parts=[rank['plan'],*rank['steps'],*rank.get('cases',[]),rank['why'],rank['check']]
                                 formulas=[tex for part in parts for tex in part['math']]
                             result=page.evaluate(CHECK,dict(id=rid,expected=expected,formulas=formulas,method=method,
+                                                 rowSum=narrow_row_sum(rid,width),
                                                  scrollSource=single_line_matrix_cases().get(rid,{}).get('source'),
                                                  figure=bool(r.get('figure')),held=bool(r.get('assessmentHold'))))
                             if rank and index:
@@ -152,7 +154,7 @@ def run(build, evidence):
                                 assert not any('vmatrix' in x or r'\det' in x for x in rendered),rid
                                 assert panel.locator('.ch1-reduction').count()==sum(
                                     'begin{array}' in x for x in formulas)-1,rid
-                            if rid in single_line_matrix_cases():
+                            if rid in single_line_matrix_cases() or narrow_row_sum(rid,width):
                                 assert_scoped_matrix_scrolling(page,rid,(width,lang,rid))
                             if method==1:
                                 for target in (('ta' if lang=='en' else 'en'),lang):
