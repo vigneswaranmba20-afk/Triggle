@@ -23,7 +23,7 @@ assert.match(reader,/body\.textbook-reader #questionJump:focus-visible/,'Keyboar
 assert.match(sw,/reader-pin\.css/);
 assert.match(sw,/^const CACHE=['"]triggle-[a-z0-9-]*[0-9][a-z0-9-]*['"];?/m,'Published offline cache has an explicit Triggle version');
 const hub=read('site/assets/chapter-hub.js'),hubCss=read('site/assets/chapter-hub.css');
-assert.match(content,/class="nav-arrow" aria-hidden="true">←<\/span>/,'Return arrow is separate from the label');
+assert.match(content,/class="nav-arrow" aria-hidden="true" data-ver-icon="previous"><\/span>/,'Return arrow is separate from the label');
 assert.match(css,/--triggle-nav-font-size:16px/,'All reader buttons use 16px type');
 assert.match(css,/grid-template-areas:"chapters chapters" "previous next"/,'Back takes the first mobile row; Previous/Next share the second row');
 assert.match(css,/grid-area:previous/,'Previous has a stable grid cell');
