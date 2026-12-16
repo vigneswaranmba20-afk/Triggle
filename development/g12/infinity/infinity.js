@@ -74,8 +74,10 @@ window.InfinityReview = (() => {
     conceptsTile.classList.add('study-concepts');
     if (examplesTile) examplesTile.classList.add('study-examples');
     practiceTile.classList.add('study-practice');
-    paths.append(conceptsTile);
-    if (window.TriggleStudy) {
+    const library = chapter === 1 && window.ChapterOneLibrary;
+    if (library) library.tiles(paths);
+    else paths.append(conceptsTile);
+    if (!library && window.TriggleStudy) {
       const revisionTile = hubTile('', TriggleGlyph.icon('sigma'), T('Formulas & Revision', 'சூத்திரங்களும் மீள்பார்வையும்'), '');
       revisionTile.href = './revision/index.html?grade=12&chapter=' + chapter + '&lang=' + lang;
       paths.append(revisionTile);
@@ -1448,6 +1450,10 @@ window.InfinityReview = (() => {
 
   function renderRoute(id) {
     if (!id.startsWith('practice/')) viewingPrevious = null;
+    if (window.ChapterOneLibrary?.accepts(id)) {
+      ChapterOneLibrary.render(id);
+      return true;
+    }
     if (id === 'labs' || id === 'complex-labs') {
       root.dataset.route = id;
       concepts(id === 'labs' ? 1 : 2);
