@@ -1656,7 +1656,7 @@
     },
     "python development/g12/test_cache.py \"$G12_STAGE\"/site/g12-preview": {
       "command": "python development/g12/test_cache.py \"$G12_STAGE\"/qa-reader",
-      "fingerprint": "101508e380ee6ba29bd496587750a933a37ac1886de4112b54217713e58420e7"
+      "fingerprint": "023671ee3685a03c14efcf90cbc912f15c20fb75fa8204709fb452c4990ca9aa"
     },
     "python development/g12/test_workshop.py \"$G12_STAGE\"/site/g12-preview \"$G12_SCREENSHOTS\"": {
       "command": "python development/g12/test_workshop.py \"$G12_STAGE\"/qa-reader \"$G12_SCREENSHOTS\"",

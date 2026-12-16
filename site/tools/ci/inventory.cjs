@@ -620,7 +620,7 @@ function classifyG12(task) {
       domains: ['g12-offline', 'g12-reader', 'g12-all'],
       grades: [12], chapters: ALL_G12,
       shared: ['offline', 'g12-reader'], security: false, math: false,
-      directDeps: ['development/g12/service-worker.template', 'site/tools/fresh_worker.js', 'site/tools/fresh_client.js', 'development/g12/build.py'],
+      directDeps: ['development/g12/service-worker.template', 'site/tools/fresh_worker.js', 'site/tools/fresh_client.js', 'site/assets/jade.js', 'development/g12/build.py'],
       transitiveDeps: ['development/g12/web/'],
     };
   }
