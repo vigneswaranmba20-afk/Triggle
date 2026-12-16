@@ -70,6 +70,7 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
     rows=content()
     from edition2025.guru import methods, alternative_plans, extra_steps
     from edition2025.ch1_equations import prepare_reader
+    from edition2025.ch1_review import align_work
     prepare_reader(rows)
     walkthroughs = methods()
     derivations = extra_steps()
@@ -83,6 +84,8 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
             row["walkthroughs"] = walkthroughs.pop(row["id"])
             if len(row["walkthroughs"]) == 2:
                 row["alternativePlan"] = alternative_plans[row["id"]]
+        if row['chapter'] == 1 and row['id'].startswith('g12-ch1-'):
+            align_work(row)
     if chapter_one or derivations or walkthroughs:
         raise ValueError(f"Missing GURU routes: {list(chapter_one | derivations | walkthroughs)}")
     from difficulty import textbook_difficulty

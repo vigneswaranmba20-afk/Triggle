@@ -312,7 +312,8 @@ function queueFormulaLayout(){
   if(formulaFrame)return;
   formulaFrame=requestAnimationFrame(()=>{
     formulaFrame=0;
-    const formulas=root.querySelectorAll(root.dataset.route?.includes('-example-') ? '.formula, .formula-inline' : '.formula, .infinity-panel .formula-inline');
+    const chapterOneQuestion=/^g12-ch1-(?:ex1\.|example-1\.)/.test(root.dataset.route);
+    const formulas=root.querySelectorAll(chapterOneQuestion||root.dataset.route?.includes('-example-') ? '.formula, .formula-inline' : '.formula, .infinity-panel .formula-inline');
     const changes=[];
     for(const formula of formulas){
       if(!formula.getClientRects().length)continue;
@@ -320,7 +321,9 @@ function queueFormulaLayout(){
       const width=block?formula.clientWidth:(formula.closest('.prose,.option-content') || formula.parentElement)?.clientWidth;
       if(!width)continue;
       const content=formula.querySelectorAll('.katex-html > .base, .katex-display > .katex > .katex-html');
-      const wide=block?formula.scrollWidth>width+1:
+      const unit=chapterOneQuestion && !block && formula.closest('.prompt,.vp-panel[data-mode="detailed"]');
+      const wide=unit ? formula.querySelector('.katex-html').getBoundingClientRect().width>width+1 :
+        block?formula.scrollWidth>width+1:
         [...content].some(part=>part.getBoundingClientRect().width>width+1);
       if(wide!==formula.classList.contains('formula-scroll'))changes.push([formula,wide]);
     }
@@ -418,7 +421,11 @@ function appendDisplayRow(container,tex,punct=''){
 
 function paragraph(b,options){
   const n=el('div','','step');
-  const raw=b[lang]||'';
+  let raw=b[lang]||'';
+  // The bilingual Q5 stem stores the scalar and its matrix as adjacent tokens.
+  if(root.dataset.route==='g12-ch1-ex1.1-q5'){
+    raw=raw.replace(String.raw`A = «\frac{1}{9}»«\begin{bmatrix}`,String.raw`«A = \frac{1}{9}\begin{bmatrix}`);
+  }
   const standalone=raw.match(STANDALONE_MATH_RE);
   if(standalone){
     appendDisplayRow(n,standalone[1],standalone[2]);

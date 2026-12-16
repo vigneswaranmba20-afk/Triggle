@@ -538,7 +538,12 @@
   },
   "g12-ch1-example-1.1": {
     "3": {
-      "en": "For «v=(1,2,2)^T», the adjoint columns are «5v,10v,10v». It suffices to compute «Av»."
+      "en": "Multiply «A» by «\\operatorname{adj} A».",
+      "ta": "«A» ஐ «\\operatorname{adj} A» ஆல் பெருக்குக."
+    },
+    "4": {
+      "en": "Reverse the order of the factors and compare all three results.",
+      "ta": "காரணிகளின் வரிசையை மாற்றிப் பெருக்கி மூன்று விடைகளையும் ஒப்பிடுக."
     }
   },
   "g12-ch1-example-1.3": {
@@ -549,16 +554,26 @@
   "g12-ch1-example-1.4": {
     "1": {
       "ta": "«A» அணியின் ஒற்றை வரிசை «n = 2m + 1» என்க. இங்கு «m \\in \\{0, 1, 2, \\dots\\}». «A» பூச்சியமற்ற கோவை அணி என்பதால் «|A| \\neq 0»."
+    },
+    "2": {
+      "en": "Apply the determinant identity for a matrix of order «n».",
+      "ta": "«n» வரிசை அணிக்கான அணிக்கோவை முற்றொருமையைப் பயன்படுத்துக.",
+      "math": [
+        "|\\operatorname{adj} A|=|A|^{n-1}",
+        "\\begin{aligned}|\\operatorname{adj} A|&=|A|^{(2m+1)-1}\\\\&=|A|^{2m}\\\\&=(|A|^m)^2>0\\end{aligned}"
+      ]
     }
   },
   "g12-ch1-example-1.5": {
     "2": {
-      "ta": "«\\operatorname{adj}(\\operatorname{adj} A)» காண்க. «\\sqrt{1764} = 42» என்பதால் «A = \\pm \\dfrac{1}{\\sqrt{|\\operatorname{adj} A|}}\\operatorname{adj}(\\operatorname{adj} A)» என்ற வாய்பாட்டைப் பயன்படுத்துக."
+      "ta": "«\\operatorname{adj}(\\operatorname{adj} A)» கண்டு «A» ஐப் பெறுக.",
+      "en": "Find «\\operatorname{adj}(\\operatorname{adj} A)» and recover «A»."
     }
   },
   "g12-ch1-example-1.6": {
     "2": {
-      "ta": "«3 \\times 3» அணிக்குரிய «A^{-1} = \\pm \\dfrac{1}{\\sqrt{|\\operatorname{adj} A|}}\\operatorname{adj} A» என்ற முற்றொருமையைப் பயன்படுத்துக."
+      "ta": "மூன்றாம் வரிசை அணியின் நேர்மாற்று வாய்பாட்டைப் பயன்படுத்துக.",
+      "en": "Use the inverse formula for a matrix of order three."
     }
   },
   "g12-ch1-example-1.10": {
@@ -573,10 +588,12 @@
   },
   "g12-ch1-example-1.11": {
     "1": {
-      "ta": "«A = \\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}» என்க. அதன் நிரை நிரல் மாற்று அணி «A^T» எழுதுக."
+      "ta": "கொடுத்த அணியையும் அதன் நிரை நிரல் மாற்றையும் எழுதுக.",
+      "en": "Write the given matrix and its transpose."
     },
     "2": {
-      "ta": "«\\cos^2\\theta + \\sin^2\\theta = 1» பயன்படுத்தி «AA^T» காண்க. அதேபோல் «A^TA = I_2». ஆகவே «AA^T = A^TA = I_2»."
+      "ta": "«\\cos^2\\theta+\\sin^2\\theta=1» பயன்படுத்தி இரு பெருக்கற்பலன்களையும் காண்க.",
+      "en": "Calculate both products using «\\cos^2\\theta+\\sin^2\\theta=1»."
     }
   },
   "g12-ch1-example-1.16": {
@@ -606,6 +623,23 @@
   "g12-ch1-example-1.25": {
     "1": {
       "ta": "கெழு அணியின் அணிக்கோவை «\\Delta» மற்றும் முறையே ஒவ்வொரு நிரலை மாற்றிப் பெறும் அணிக்கோவைகள் «\\Delta_1, \\Delta_2, \\Delta_3» ஆகியவற்றைக் காண்க."
+    }
+  },
+  "g12-ch1-example-1.12": {
+    "1": {
+      "en": "Write the transpose and use orthogonality.",
+      "ta": "நிரை நிரல் மாற்றை எழுதி செங்குத்துப் பண்பைப் பயன்படுத்துக."
+    },
+    "2": {
+      "en": "Equate corresponding entries. The product is symmetric, so there are six distinct conditions.",
+      "ta": "ஒத்த உறுப்புகளைச் சமப்படுத்துக. பெருக்கற்பலன் சமச்சீர் அணி என்பதால் ஆறு வெவ்வேறு நிபந்தனைகள் கிடைக்கும்."
+    },
+    "3": {
+      "en": "Substitute «a=2», «b=-3» and «c=6» in the transpose.",
+      "ta": "நிரை நிரல் மாற்றில் «a=2», «b=-3», «c=6» எனப் பிரதியிடுக.",
+      "math": [
+        "\\begin{aligned}A^{-1}&=A^T\\\\[6pt]&=\\dfrac17\\begin{bmatrix}6&-3&2\\\\-3&-2&6\\\\2&6&3\\end{bmatrix}\\end{aligned}"
+      ]
     }
   }
 }

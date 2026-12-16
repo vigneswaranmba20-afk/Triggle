@@ -8,7 +8,7 @@ def extend(extra):
         extra.setdefault(key, {}).setdefault(step, []).extend(blocks)
 
     families = {
-        ('ex1.6-q1-ii', 4): (r'10y=5t-1,\quad 10x=10+3(5t-1)-20t=7-5t',
+        ('ex1.6-q1-ii', 4): (r'10y=5t-1',r'10x=10+3(5t-1)-20t',r'=7-5t',
                             r'\tfrac{3(7-5t)+(5t-1)+10t}{10}=\tfrac{20}{10}=2',
                             r'\tfrac{7-5t-3(5t-1)+20t}{10}=\tfrac{10}{10}=1',
                             r'\tfrac{7(7-5t)-(5t-1)+40t}{10}=\tfrac{50}{10}=5'),
@@ -51,7 +51,7 @@ def extend(extra):
     add('example-1.15', 2, block(
         "Check both dependencies entry by entry. The row relation leaves at most two independent rows.",
         "இரு சார்புகளையும் உறுப்பு வாரியாகச் சரிபார்க்க. நிரைகளின் தொடர்பால் அதிகபட்சம் இரு நிரைகளே சார்பற்றவை.",
-        'C_4=-2(1,-2,-1)^T=(-2,4,2)^T=-2C_3',
+        'C_4=-2(1,-2,-1)^T','=(-2,4,2)^T','=-2C_3',
         '3R_1+2R_2=(12-6,9-2,3-4,-6+8)', '=(6,7,-1,2)=R_3'))
 
     add('example-1.11', 2, block(
@@ -60,12 +60,6 @@ def extend(extra):
         'A^TA='+matrix([['c','s'],['-s','c']])+matrix([['c','-s'],['s','c']]),
         '='+matrix([['c^2+s^2','-cs+sc'],['-sc+cs','s^2+c^2']]),
         '='+matrix([[1,0],[0,1]])+'=I_2'))
-    add('example-1.12', 2, block(
-        "The squares alone leave the signs open. Express b and c using a, then use the third off-diagonal condition to fix the signs together.",
-        "வர்க்கங்களால் மட்டும் குறிகளைத் தீர்மானிக்க இயலாது. b, c ஆகியவற்றை a மூலம் எழுதி மூன்றாவது மூலைவிட்டம் சாராத நிபந்தனையால் குறிகளைத் தீர்மானிக்க.",
-        'b=-1-a,\\quad c=a+4', 'b-c=-1-a-(a+4)=-9',
-        '-2a=-4\\Rightarrow a=2,\\quad b=-3,\\quad c=6',
-        '2^2=4,\\quad(-3)^2=9,\\quad6^2=36'))
     # Place checks after the solution, using the original step's equation count.
     for key, step, count, length in (
         ('ex1.6-q1-ii',4,1,3), ('ex1.6-q1-iv',3,1,2),

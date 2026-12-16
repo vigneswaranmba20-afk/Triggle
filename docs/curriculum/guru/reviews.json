@@ -91,143 +91,143 @@
   },
   "g12-ch1-ex1.1-q1-i": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "1b39fcd2aeafcc28b7ff65af7de806421a9a232683e7bec5a167f47b3a06d48c"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "7d8e83c55e2c7e47c3a6c76d676f4be945a6a62e0311c80886ee58461ebbcbb8"
   },
   "g12-ch1-ex1.1-q1-ii": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "4238b07dab711f973c4d1ba25f116143e4b4e7dd2c8503ccd65534eacec439b3"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "97b6e4a6ef3715a2861b9bfd150cee4ace3b184e562c47313e0f6225044dc4cf"
   },
   "g12-ch1-ex1.1-q1-iii": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "67df991a4999f5b3ec490dac8b5362b15af0b573406544c986d990bad98765a3"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "b5656b2b1c803f1f89b0e9b6ded82416f54d8874c109f6f3d07c3d2c78abc2ec"
   },
   "g12-ch1-ex1.1-q2-i": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "963e8ace5c40f31c00376346ca77d6a4b4fe7b5fc3d7ca636ad74ea1c15518dc"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "30d6598d863ff5ea747137ff6d38f38767866c027265979df4715fd2c3ddfed9"
   },
   "g12-ch1-ex1.1-q2-ii": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "e3d252a23efac3b019f197a7d8eb22ed2d1c44597ef6a2351cd776a76db5d7de"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "6fba853b7d7240c2deed2f5ae196906bf0148b5f3b24d154377fc09a2ecbf639"
   },
   "g12-ch1-ex1.1-q2-iii": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "9c902ef014605774ed46fd81a29f930ae9bcf16046ce8877603c214610f58da0"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "94e8d59dfd157e03b1c5774c8b7802805378443b74c062c31db0927050957c00"
   },
   "g12-ch1-ex1.1-q3": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "9fa42576179e06858800f5d8927c4ecefb5395f102c32ee9f9024ad1160768d1"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "cd8dfb5646b5213300ed096176943433d197684c3470ee715358fa3337f14557"
   },
   "g12-ch1-ex1.1-q4": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "921e7cf340b23babad7d19367ee9b37996771b5d069016c6311db3ed986d5fa1"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "ce65c4bc3d6d49340b4e6326e1d9eba30ec6d036d2fe552ff7b541a4f31744d6"
   },
   "g12-ch1-ex1.1-q5": {
     "status": "repaired",
-    "reason": "Direct transpose in both orthogonality proofs (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "802669da45d8c09ed01898576b30112a1b0e688d652e536d53e7710ab9ebef3d"
+    "reason": "Direct transpose in both orthogonality proofs. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "84ded7c0fdd943d064e97b9b3c9d3a0ae35923e8ee0476ae399f51e1aeeeee79"
   },
   "g12-ch1-ex1.1-q6": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "84a3e33fee5c821e83f92d072ba23e81f3f3f916f4caf034df6276082c2a8722"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "ddaa258c7d83684235896e6deb50332ccb6374704ccee5d5979eda8d4e96ee62"
   },
   "g12-ch1-ex1.1-q7": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "3edf2932e8652309f3297c3acebee58b525ae72539c8efe12ee41e254dab07cd"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "1b69383b217c48c77d155bcb3de25ae6e60507caac391312406987fad8cd4b8a"
   },
   "g12-ch1-ex1.1-q8": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "54abaec88fde8239ce81153415413130e99eaeaa0a16a0bbed6d67708ff2a8e1"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "6f7b89148f0196051c41de7a9e511bcf21573307fa9a11f03fd2006e8d409d46"
   },
   "g12-ch1-ex1.1-q9": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "54f9b9a0dfd84709b2c4d92398d6f76a86c9bfeb56e63cbf79396983a32ba886"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "e9488b101dd5991d746362550f466b79fd63736d426ace3d5fda2380b0428b8a"
   },
   "g12-ch1-ex1.1-q10": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "1eca430adb39b44f04ab614bca5f1d34f39edb579d8bef949e7be62be48368c4"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "bb9272de3afa9add562fd09007efdc84b2827b7e454ab3906a741ec30acbb804"
   },
   "g12-ch1-ex1.1-q11": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "858c5399657b8dd36774869c3913337741060df499a613d3708621ab298612ac"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "175dc6bee1f92356bb802f4a56261d611867198f133216381b501461c75a7b2a"
   },
   "g12-ch1-ex1.1-q12": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "bf815dc8be847694ccb05c74e55279f59af020a630876ca947163e4da7f5958c"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "c3a15c64a4486f0f58e52a9823295251ffd9500c76aace695e0682cbdf5dfac0"
   },
   "g12-ch1-ex1.1-q13": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "dad31ce581762426e16dc065df154dddcf7ea2a9aae36241afa0f87e826fcb2f"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "dd810ac1a3562c35144d589e8eac3c0a2861c54d979e02c883049d53281839e4"
   },
   "g12-ch1-ex1.1-q14": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "b3bde9417b70526532fd3a73ae606918b72e6e99d43d17dfaa5c98d3df3ac513"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "95dd128ee7a0b19346226a66b178eabbea14fa2fc2199d74c12bde9230e13ab6"
   },
   "g12-ch1-ex1.1-q15": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "591089b9a1e1ca8dcf034693f2dc7ecd490873e9f92f0b186f0abad9017c160e"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "2c0bb2163b7d0b8576454281128a55402ba0212a76d16dc3d0adee6554597085"
   },
   "g12-ch1-ex1.3-q1-i": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "93b0a7210801c145c0918f896d779126aa88d834128976ac856e022fe775d8c2"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "093526fc5f9ab912c3b11e98f2cd26ad3f60de46dd66f4302261c29c3ce882a2"
   },
   "g12-ch1-ex1.3-q1-ii": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "ddffaf26147a4c44571fd1f0304296c7ce23d628c2c9529bf0ee6f3762f5ba1a"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "d6bb235a1d861184d6f2f53e6be5e7dd87c4afae5df6b7e0f3bf84b7ad76e9e3"
   },
   "g12-ch1-ex1.3-q1-iii": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "ec091e12c5868dc8af66d715dbd93266efdd6152548e57463942e81262d44dcb"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "abc80aaf7967f760c89cfda225558ac2824394fdc546fd870e4296554f505e9a"
   },
   "g12-ch1-ex1.3-q1-iv": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "5a3afcf2d3e8f85073df71251bbfd0c5b9758410bf6d19112303184a0f76e33c"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "18d7c454598670a511a266d7e180ee34c9e14fba69a92c6f5c41095f33c017b7"
   },
   "g12-ch1-ex1.3-q2": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "5c40b54ead566097110bc7fe149208585af5e3af039e5b3eb2215e1aa0df43de"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "9a8a1082c691dd52bf2f0dec01e99e3f71d1e42446fb25ecc1673333aad0b98d"
   },
   "g12-ch1-ex1.3-q3": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "7067cf689c18bf7e48e4504c1ee403b5308551882b9f2113ef7368ab54c0d386"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "0e41d18fa6c60cc8a5ad6077f93622b19bf8adeec69f35dce2ff27516649bb84"
   },
   "g12-ch1-ex1.3-q4": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "4754c38457d2c18d9606b786e06ae3b590ab2be07fc78b94afacef2b19834221"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "b4d3979747598d13f95afa04b485a7b404caa87d15a13421d5871aa629803435"
   },
   "g12-ch1-ex1.3-q5": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "89d5afae18360259d32887b822a20389fa7efd8defc426fd961690b8b1296d0c"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "5143ba46e5cc98dff61c73881ba826121705e5958ecdb4ff1e2295a23c4d3725"
   },
   "g12-ch1-ex1.8-q2": {
     "status": "repaired",
-    "reason": "Intermediate matrix derivation",
-    "sha256": "0f1d4b326ec4bd114f095bc17a446f676b73d64d5ca95a63172d78938ed5af3b"
+    "reason": "Intermediate matrix derivation. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "6393f4907fc2d51907f94e872fc3651e68b1ce85398820f1b3556f27e1f7a819"
   },
   "g12-ch1-ex1.8-q3": {
     "status": "compliant",
@@ -236,53 +236,53 @@
   },
   "g12-ch1-ex1.8-q4": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "5d3c346a71dbe9ca26c698e73b06c99a4e1f54af6d91f0e31432d12021f54d7d"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "d83cada7cf4f8761db9887218739e54fc6441e2a6bba79e659e6fbac026106f7"
   },
   "g12-ch1-ex1.8-q5": {
     "status": "repaired",
-    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
-    "sha256": "e64914f7a7edf89a11b6c61fe9ab427d47596cc77e166c8666353643925fcaca"
+    "reason": "Show the deleted submatrices, signs and determinant arithmetic. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "b80324445b5a18b2b67d72706b08e4fc379bf15ee25ade6e1070a46c93c54483"
   },
   "g12-ch1-ex1.8-q8": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "b8436947c1026336bcd9432673c9ff45305e7204a2ec31f54b3c4b2b5de73748"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "d66b142aae0c2491a607d820390383a60081d1b8f47a8d73d566743b1d3e3554"
   },
   "g12-ch1-ex1.8-q10": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "dbfade7c816a7cc1467723f3bc96db8fe3cd97b2aa529fc9d88c65f877c2f1a2"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "098b4092b8caaf7a2ac0e8c16fda164e38717e06347f9ffc419d805d68256954"
   },
   "g12-ch1-ex1.8-q11": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "7f7132c5ac6f5a701af9c764f2cbf750fe060e5d1e527226c91b12df9742eac8"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "43873bcbb5ead11328af62b84739edd8c0c6b2174ba8f88e670d80054c5811e2"
   },
   "g12-ch1-ex1.8-q12": {
     "status": "repaired",
-    "reason": "Intermediate matrix derivation",
-    "sha256": "700ede857b97435e0a96ce29dfdb5e71ed8078d10b810358433f6b385dcc9b3c"
+    "reason": "Intermediate matrix derivation. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "06eb64accbf751e6e59f29dc554e99209b612103cef08b425c1e8a146a9d3357"
   },
   "g12-ch1-ex1.8-q13": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "cfb0018e94d13e5c4683191eadf09699f4c70924718ba7f59cb52d3eba957975"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "0f2db73e232ac9a96fd78cb78166092e9ac4bc5d46cddd2320a73a9bae669be8"
   },
   "g12-ch1-ex1.8-q14": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "8e59684dbd7fd0d37b456153d679402fc63b5808f9b252a0625a1b068df361d7"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "9170efc4c42d2ad7933fe48bc909a6cbadfa2cc067ea32333c253a21ddc13f9f"
   },
   "g12-ch1-ex1.8-q16": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "7e4b1c0e896eeaf6aa87b815fde98d35f22674a0c47ecb8524e60f17e3079d96"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "3ec7483f3f233de4d6191f7a9063f2ad6244763e1264c302689d9b4b617a4d8c"
   },
   "g12-ch1-ex1.8-q17": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "b21773e807c9f09a677355c5e413c4df0695097bd830ebf2f6806f384ce43e3d"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "c3b9d54dd817aff70b2986b59b6b76ac9b0af889f09fc01d55f89ad99cff0b60"
   },
   "g12-ch1-ex1.8-q18": {
     "status": "compliant",
@@ -301,28 +301,28 @@
   },
   "g12-ch1-ex1.8-q24": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "6987c080c2db9aa9d6e7921b1f121bff51773ee996b8369b1192d24e1ab89aef"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "6e32dafe968f00c26d78ad33007a310a947f99e3ff182f400ac3df6f06e9b646"
   },
   "g12-ch1-example-1.1": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "1d2dd690ae1099e33ab60bed0d5a1469edbff1607729961ce258d8f28153b68a"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "989fd74e5e3276f732f0bbdeaf4d1ab680a07173ed86265a72ef004152b61e7c"
   },
   "g12-ch1-example-1.2": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "744c0e80e78afdaa8ccba0d070fddc1fe8921af7a85fd436ed43f88dafed6b58"
+    "reason": "Check adjoint order, common factors and matrix products. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "ec1b580bc2b537619f7d35283d3089c0da9b6dbe7ff4d65bc6b4ce4315f68f64"
   },
   "g12-ch1-example-1.3": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "428257960c57f3bb739a86a086d54d9a2823b99c85b58b86d404e70dcadc7858"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "d835aba1bd8b6532109de9326b2c1f4b4937999f5bb354b651d43bfce5738749"
   },
   "g12-ch1-example-1.5": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "5281d476ca18be07505d1a9e93683592d368d29fa8ac8f4e4e9cf80d27b7f43a"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "cf47139d1d242c4cda89d76e8733ec35ce533f453e7a7969d92e6b4284cc7233"
   },
   "g12-ch1-example-1.7": {
     "status": "repaired",
@@ -331,23 +331,23 @@
   },
   "g12-ch1-example-1.8": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "062018b43dc232313e313e7078f98b3a227164004e56a0f8ef0210941563c774"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "e71aedba733b3ccdcf0d0f2937249140a68fe62e535d35e800c01f79e3c7785c"
   },
   "g12-ch1-example-1.11": {
     "status": "repaired",
-    "reason": "Reverse the factors and multiply each row by both columns. Opposite mixed terms cancel in each off-diagonal entry.",
-    "sha256": "a884b5d197d7ca235cf9cf96681e9fd1f476841e4e13f7fda1052f3cc74f070e"
+    "reason": "Reverse the factors and multiply each row by both columns. Opposite mixed terms cancel in each off-diagonal entry. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "5a116ad5aa76390dc329102f31e13fb614de9cd5ac4cfbaaa39224b23a596aa6"
   },
   "g12-ch1-example-1.12": {
     "status": "repaired",
-    "reason": "The squares alone leave the signs open. Express b and c using a, then use the third off-diagonal condition to fix the signs together.",
-    "sha256": "4665bc478f15f40963835ad607290e2e62635ca2b27b75ffaa70e099820b366f"
+    "reason": "The squares alone leave the signs open. Express b and c using a, then use the third off-diagonal condition to fix the signs together. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "fd12fbe114935c75c5e3d1fb63e687a31d253cc30ab35350365fb5b179ba207f"
   },
   "g12-ch1-example-1.24": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "361ad4085eaefab586f447c73589cef270c98b338d38f0773bee3204a20c5f17"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "32da67ac4ab7de721a0ea4c48a72b0b235bc4047aaceed7ff3ed5aefb3fd97b6"
   },
   "g12-ch1-ex1.8-q6": {
     "status": "compliant",
@@ -361,8 +361,8 @@
   },
   "g12-ch1-ex1.8-q9": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "8eb999d601a244995720a1cd7fa32e8c1a2ddc70cd626ddd2746d470e6095b50"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "896e96ea7d3aaed8957b48109ddd6178481fcda231ec49599be25928121af2b8"
   },
   "g12-ch1-ex1.8-q15": {
     "status": "compliant",
@@ -381,8 +381,8 @@
   },
   "g12-ch1-ex1.8-q22": {
     "status": "repaired",
-    "reason": "Separate fraction-free echelon method and homogeneous rank conclusions (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "5716f4c3dfd114a54957664d8f71a4ec317909b556c51e0af7c452b9c684cbd5"
+    "reason": "Separate fraction-free echelon method and homogeneous rank conclusions. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "be72bc013b2064ff986c9f12450a33b59f8bb5715ae38d54655eb1576e4b99e9"
   },
   "g12-ch1-ex1.8-q25": {
     "status": "repaired",
@@ -406,13 +406,13 @@
   },
   "g12-ch1-ex1.2-q1-iv": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "0bed1d9ce52a8ff4f172fd27a6a10be387a4d3555a7b9e9af0224ced995ef141"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "7021543885edcd2222f898d2901330b1be7f03448588d6766520b39f960ceb4d"
   },
   "g12-ch1-ex1.2-q1-v": {
     "status": "repaired",
-    "reason": "Begin at the dimension bound and show the decisive minors",
-    "sha256": "f66263a7f3fc5403516711e481ffb55a750ebe247bf19bdb181df79c5f3d1af5"
+    "reason": "Begin at the dimension bound and show the decisive minors. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "3da567385fd3c5c8880c63f84f34118732d659f86b93fb0f3a8d5eaff201440f"
   },
   "g12-ch1-ex1.2-q2-i": {
     "status": "repaired",
@@ -431,18 +431,18 @@
   },
   "g12-ch1-ex1.2-q3-i": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "63baf103dea635d26d22d216ae74ce9d5a0e56689a8a3be53f908d51f48dc436"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "a3e6af397c12b5c6f427439d5f7b5716066491b56f5de33c77dcdf5cefb93302"
   },
   "g12-ch1-ex1.2-q3-ii": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "85d737d2f4a7c889ebefc7158e6a9d757e096248b4698d863b1630c4e5f9d674"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "7bd1a691d97ea22b0c719f8c6b0ecd02d27cbfc7e7c110a962cabd9edd379210"
   },
   "g12-ch1-ex1.2-q3-iii": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "8c837f3c262c470dc4cce900a7cd502b4640189eecfed03192230c8152019405"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "e337a0a2249db9133b43e298b3b3083a9571fd409529df4ff405530bfbd2e722"
   },
   "g12-ch1-ex1.4-q1-i": {
     "status": "repaired",
@@ -456,13 +456,13 @@
   },
   "g12-ch1-ex1.4-q1-iii": {
     "status": "repaired",
-    "reason": "Signed Cramer expansions and explicit ratios (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "88d2df8e8b939163af2a9417d8b705eb6b7326ae58cc00907f26008603ab65b7"
+    "reason": "Signed Cramer expansions and explicit ratios. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "a0d03ac636deb32b10d14d12ea0fed22deec07915ab433bc18418342029a01f4"
   },
   "g12-ch1-ex1.4-q1-iv": {
     "status": "repaired",
-    "reason": "Signed Cramer expansions and explicit ratios (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "a28f1e2d1d914b6e0188ea1dfceab13c7670a413811c607ac341df7299e29f16"
+    "reason": "Signed Cramer expansions and explicit ratios. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "b64116298e58574fcbdec1b1c30ac2b9c50fbe2192b2b13515e466fd9b91af9c"
   },
   "g12-ch1-ex1.4-q2": {
     "status": "repaired",
@@ -481,8 +481,8 @@
   },
   "g12-ch1-ex1.4-q5": {
     "status": "repaired",
-    "reason": "Signed Cramer expansions and explicit ratios (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "6a7e0e8f60ea0b11838b22469f7d4210cdd1ff554208b85deaf02fbfa80ea354"
+    "reason": "Signed Cramer expansions and explicit ratios. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "e1370507fa60d9e367547bb038b9704265bf5fccee26cb07585e65cc218dfad9"
   },
   "g12-ch1-ex1.5-q1-i": {
     "status": "repaired",
@@ -516,8 +516,8 @@
   },
   "g12-ch1-ex1.6-q1-ii": {
     "status": "repaired",
-    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
-    "sha256": "f49caaac9659b70f7d3dacf7c59cc79e62ed449d0d0735305877f774e5deb54a"
+    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "f426be63b33f4b1bfb4677bd86f322111216d857fd31c98cfd207ba5b8040ab0"
   },
   "g12-ch1-ex1.6-q1-iii": {
     "status": "repaired",
@@ -531,18 +531,18 @@
   },
   "g12-ch1-ex1.6-q2-i": {
     "status": "repaired",
-    "reason": "Shared working and rank comparisons for each printed case (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "debfb8f748e76722faae9ac023a149e2bd8caf2bdd14eac0678fcf1040758d31"
+    "reason": "Shared working and rank comparisons for each printed case. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "776f371f6995d961fb95b01367a0f18837e7c898b9743fadb61f35f383bc439d"
   },
   "g12-ch1-ex1.6-q2-ii": {
     "status": "repaired",
-    "reason": "Shared working and rank comparisons for each printed case (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "c3e4f30b420dd9e0844fc300240567e4356ca61a113508af01cc93af6c156702"
+    "reason": "Shared working and rank comparisons for each printed case. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "ce2f10220a9e7d5b84776a6ccb3c5165fba19e545f3ffb407bdc351fe5b33da8"
   },
   "g12-ch1-ex1.6-q2-iii": {
     "status": "repaired",
-    "reason": "Shared working and rank comparisons for each printed case (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "14b87e04ac9a91d73f255e83f4d1cb29a8a718207a8265063924ade779b95301"
+    "reason": "Shared working and rank comparisons for each printed case. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "59aad4f87c5b3de18494708e877bb4c9320212a655c359b71a9e173b9cfd9f64"
   },
   "g12-ch1-ex1.6-q3-i": {
     "status": "repaired",
@@ -566,18 +566,18 @@
   },
   "g12-ch1-ex1.7-q1-ii": {
     "status": "repaired",
-    "reason": "Separate fraction-free echelon method and homogeneous rank conclusions (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "0822ac17aaebaf510037d4ce518f6bae0a74554956eb84f72eb23f4c3e401e31"
+    "reason": "Separate fraction-free echelon method and homogeneous rank conclusions. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "66fb6301c089c03b7e42eef740a09d89fd03e2ec250d3a4816bd95242c7261fe"
   },
   "g12-ch1-ex1.7-q2-i": {
     "status": "repaired",
-    "reason": "Separate fraction-free echelon method and homogeneous rank conclusions (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "87bee50e55d5ef4d6b7bd73bef455b11fc93f323ed69945074d9110e115d7b6d"
+    "reason": "Separate fraction-free echelon method and homogeneous rank conclusions. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "2fa49169330c9ab50381a688ee9d62147a39c39b0a29d893c99acab94cebcfff"
   },
   "g12-ch1-ex1.7-q2-ii": {
     "status": "repaired",
-    "reason": "Separate fraction-free echelon method and homogeneous rank conclusions (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "b40eb61968a6d9d641eb1b318c3ffd666033cf353be2251f6e7c5eab5abe7261"
+    "reason": "Separate fraction-free echelon method and homogeneous rank conclusions. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "2dc01e26c94c2ffae5e45716e976c874334e994e613da7a3b25a8d20eaf112ff"
   },
   "g12-ch1-ex1.7-q3": {
     "status": "repaired",
@@ -586,23 +586,23 @@
   },
   "g12-ch1-example-1.4": {
     "status": "repaired",
-    "reason": "Even a negative nonzero determinant gives a positive even power. The nonzero hypothesis excludes a zero result.",
-    "sha256": "d526126109e0c97fc6bbc5ce91bbf1676376052d6ca61dccd0fe1d8532d84ba6"
+    "reason": "Even a negative nonzero determinant gives a positive even power. The nonzero hypothesis excludes a zero result. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "1e2fdf5af6580f1c2f395f99ed905fab26878f7d117885eab91999db2f8b8aac"
   },
   "g12-ch1-example-1.6": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "3a10243dbae8c8e342ffbbe90cdf48c4decb0d8183123136047bb62596d1d27d"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "1873041ba532036d75fb216df86b5e7b7867e0fe586dedf6ac58427b2938c580"
   },
   "g12-ch1-example-1.9": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "3581771f7677f102e701b2a35794008e6573d30684dfd6a85ccace9d57d23c45"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "dfa01dc384dbecc2596873d18ad9597ac50b81d942557748c004b6113af4a950"
   },
   "g12-ch1-example-1.10": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "dfe8bad7d22472a478c1df6fdaa8d7268970c6505ddcc925a660df3ee8b109e1"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "1c2749ee25cae10ad8124779f63d7399bbb4960ebdc078d35a315db0fb528350"
   },
   "g12-ch1-example-1.13": {
     "status": "repaired",
@@ -616,8 +616,8 @@
   },
   "g12-ch1-example-1.15": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "4687b28c928dbc938572bdfbb401da864f12e6f7cade50b776ff4dd4d7a8bbb2"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "2d4e6d330ffea864d7aa848235bdf01f72fcb63c1c80d42ebeb86b8679f53709"
   },
   "g12-ch1-example-1.16": {
     "status": "repaired",
@@ -636,38 +636,38 @@
   },
   "g12-ch1-example-1.19": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "3e4339858396d86b505ee32208e5794caf48b5e1c55ca28e23b5994aa755d190"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "2cdf7d3a6863a4a4f9cc6a27e5f0c6f5ec7c88d143a55286bc4547446d88c125"
   },
   "g12-ch1-example-1.20": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "32eb0eb5e5631c1bb2471dea08cf8c05733e26aee72eff0e83596c23d2f2def4"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "214b91c8f38d8a3c06f77a7571595987a0ef2ffd09d05f78514c425bca825498"
   },
   "g12-ch1-example-1.21": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "6f6a85bdb51cc623fe639dbb183b52f364eff09248e3c6f6f981f06335d0d694"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "af783be80c0d59faf2b6a8d3b1b19d6290cb86d83583e7f43ef21f39edbeb338"
   },
   "g12-ch1-example-1.22": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "585139ff3b85043cb6d7ceefedfe95bc564aadee764c9d2880c073be92413fbb"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "c0cd82b8a104dbe2c9930621dfa863ff4ce508f8d6f0eb6cbca1adb496b8b8e1"
   },
   "g12-ch1-example-1.23": {
     "status": "repaired",
-    "reason": "Matrix operations, signed minors and arithmetic in place (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "87eef245149bee6480dc8958656b1ca3f876612ff348fb427058787b40416ea6"
+    "reason": "Matrix operations, signed minors and arithmetic in place. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "31af6e65fcc40717823a5cf7c7649d9874788fad668dc17d003fd6d5bae2d12f"
   },
   "g12-ch1-example-1.25": {
     "status": "repaired",
-    "reason": "Signed Cramer expansions and explicit ratios (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "6f17471fdbdf5ae5bfec64a9e936e8efa3fce47576ef6a23e82e715568722082"
+    "reason": "Signed Cramer expansions and explicit ratios. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "0a5c5557b609eb5184b02407f215ba5bafe803530c964bc55b4f356d68986576"
   },
   "g12-ch1-example-1.26": {
     "status": "repaired",
-    "reason": "Signed Cramer expansions and explicit ratios (teacher approval confirmed by owner for 06a4690a)",
-    "sha256": "64ebbec49e92ad3b7f5f8fea80959ea9dbfb051a941f30c3673c2ab3cc360b1a"
+    "reason": "Signed Cramer expansions and explicit ratios. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "eb39d039b6ed814e694c9ca96f7f81d2b7a916cbb32d196963bb861401a10991"
   },
   "g12-ch1-example-1.27": {
     "status": "repaired",
@@ -691,8 +691,8 @@
   },
   "g12-ch1-example-1.31": {
     "status": "repaired",
-    "reason": "Read the transformed equations in column order before interpreting or solving the system",
-    "sha256": "a5199a4e9c461585a32ba33f07785d7353a43df352ed5c050a0f48a4867ba019"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "c9c2d54f2c88ff50fe1f5167a1d5bba2c7dbc87147846259814a3e13ecf976d6"
   },
   "g12-ch1-example-1.32": {
     "status": "repaired",
@@ -716,8 +716,8 @@
   },
   "g12-ch1-example-1.36": {
     "status": "repaired",
-    "reason": "Read the transformed equations in column order before interpreting or solving the system",
-    "sha256": "8d2d9adcd0025a97b35aeecac48b7379c2e0c55e8767eaca63556fd0bb3d2f71"
+    "reason": "Read the transformed equations in column order before interpreting or solving the system. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
+    "sha256": "7750872f4ed8445fc10ffa9dbb904f998a5faf269b9e3ff06b3de98c6d41cb23"
   },
   "g12-ch1-example-1.37": {
     "status": "repaired",
