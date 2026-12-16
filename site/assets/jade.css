@@ -125,7 +125,7 @@ html:has(.jade-pager:not([hidden])) {scroll-padding-block:78px calc(76px + env(s
   body .lang-switch {border-radius:999px!important; border:1px solid rgba(20,99,87,.12)!important}
   body .home-icon {color:var(--jade-deep)!important; background:#fff!important}
   body .lang-switch, body .vp-toggle {background:var(--jade-sage)!important; padding:2px!important; gap:2px!important}
-  body.ver-glyph .lang-switch :is(#langEn,#langTa) {min-height:44px!important; min-width:44px!important}
+  body.ver-glyph .lang-switch :is(#langEn,#langTa) {min-height:48px!important; min-width:44px!important}
   body .lang-switch :is(button,#current-language) {
     box-sizing:border-box!important; min-height:var(--jade-touch)!important; min-width:44px!important;
     font-size:.8rem!important; font-weight:600!important; color:var(--jade-deep)!important; background:transparent!important; box-shadow:none!important; border-radius:999px!important;
