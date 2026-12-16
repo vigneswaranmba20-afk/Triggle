@@ -31,6 +31,8 @@ def prepare_reader(rows):
         key = q['id']
         if q['chapter'] != 1 or not key.startswith('g12-ch1-'):
             continue
+        from edition2025.ch1_review import presentation
+        presentation(q)
         if key in {f'g12-ch1-example-1.{n}' for n in (13,14,19,21)}:
             q['quick'] = rank_steps(key)
         elif key == 'g12-ch1-ex1.2-q3-i':
@@ -81,9 +83,8 @@ def prepare_reader(rows):
             q['deep'] = [block(
                 "Each row operation is reversible, so the original and final systems have the same solutions. Substitution in the original equations checks the result.",
                 "ஒவ்வொரு நிரைச் செயலையும் மீளச் செய்யலாம். எனவே தொடக்கத்திலும் இறுதியிலும் உள்ள தொகுப்புகளின் தீர்வுகள் ஒன்றே. மூலச் சமன்பாடுகளில் பிரதியிட்டுச் சரிபார்க்கலாம்.")]
-        elif key in ('g12-ch1-ex1.7-q1-i','g12-ch1-ex1.7-q1-ii'):
-            result = (('x+z=0','y+2z=0','0=0',r'z=t\ \Rightarrow\ x=-t,\quad y=-2t')
-                      if key.endswith('-i') else ('x=0','y=0','z=0'))
+        elif key == 'g12-ch1-ex1.7-q1-i':
+            result = ('x+z=0','y+2z=0','0=0',r'z=t\ \Rightarrow\ x=-t,\quad y=-2t')
             q['deep'].append(block(
                 "Read the reduced rows in order. A zero row imposes no condition.",
                 "குறைக்கப்பட்ட நிரைகளை வரிசையாகச் சமன்பாடுகளாக எழுதுக. பூச்சிய நிரை கட்டுப்பாடு எதையும் விதிப்பதில்லை.", *result))
@@ -102,6 +103,12 @@ def extend(extra):
             en += " A zero row adds no restriction."
             ta += " பூச்சிய நிரை கூடுதல் கட்டுப்பாடு எதையும் தராது."
         add(key,step,en,ta,*lines,at=at,replace=replace)
+
+    def balance_rank(key):
+        add(key, 3,
+            "Three pivots leave one free variable. There are infinitely many solutions including non-trivial ones. Balancing requires positive integer coefficients.",
+            "மூன்று முன்னணி உறுப்புகள் உள்ளதால் ஒரு கட்டற்ற மாறி உண்டு. வெளிப்படையற்ற தீர்வுகள் உட்பட எண்ணற்ற தீர்வுகள் உள்ளன. சமப்படுத்த நேர்ம முழு எண் கெழுக்கள் தேவை.",
+            r'\rho(A)=\rho([A\mid O])=3<n=4')
 
     def solve(key, step, *lines, replace=0, at=0, free=False):
         if free:
@@ -184,26 +191,6 @@ def extend(extra):
             '(1-k)(k+2)=0',r'1-k=0\quad\lor\quad k+2=0',
             r'k=1\quad\lor\quad k=-2', at=4)
 
-    equations('ex1.6-q2-i',3,'x-2y+z=1','0=-3','0=0',at=5,replace=1)
-    equations('ex1.6-q2-ii',3,'x-2y+kz=1','-2(k-1)y+(1-k)z=-3','-(k-1)(k+2)z=-k-2',at=4)
-    solve('ex1.6-q2-ii',3,r'z=\frac{k+2}{(k-1)(k+2)}=\frac1{k-1}',
-          r'2(k-1)y=3-(k-1)z=2',r'y=\frac1{k-1}',r'x=1+2y-kz=1+\frac{2-k}{k-1}=\frac1{k-1}',at=4)
-    equations('ex1.6-q2-iii',3,'x-2y-2z=1','6y+3z=-3','0=0',at=4)
-    solve('ex1.6-q2-iii',3,r'z=t,\quad t\in\mathbb R',r'y=\frac{-3-3t}{6}=-\frac{1+t}{2}',
-          r'x=1+2y+2t=1-(1+t)+2t=t',free=True,at=4)
-    add('ex1.6-q2-iii',3,"Check the sum of the three original rows at minus two.",
-        "மதிப்பு −2 எனில் மூன்று மூல நிரைகளின் கூட்டுத்தொகையைச் சரிபார்க்க.",
-        r'R_1+R_2+R_3=(0,0,0\mid1-2+1)=O',at=4)
-    for part,last in [('i',r'0=\mu-9\ne0'),('ii',r'(\lambda-5)z=\mu-9'),('iii','0=0')]:
-        key = 'ex1.6-q3-'+part
-        equations(key,3,'2x+3y+5z=9','-15y-45z=-47',last,at=2,replace=int(part!='ii'))
-        if part == 'i':
-            continue
-        free = part == 'iii'
-        solve(key,3,r'z=t,\quad t\in\mathbb R' if free else r'z=\frac{\mu-9}{\lambda-5}',
-              r'y=\frac{47-45z}{15}=\frac{47}{15}-3z',r'2x=9-3y-5z=4z-\frac25',
-              r'x=2z-\frac15',at=3 if free else 2,free=free)
-
     def balance(key, reaction, counts, simplified, system, replace):
         add(key,1,
             "Give each substance a positive integer coefficient. A zero means that the substance contains no atoms of that element.",
@@ -218,16 +205,18 @@ def extend(extra):
             *simplified,*system,at=replace)
 
     balance('ex1.7-q3',
-            r'A\,\mathrm{C_2H_6}+B\,\mathrm{O_2}\longrightarrow C\,\mathrm{H_2O}+D\,\mathrm{CO_2}',
-            ['2A+0B=0C+D','6A+0B=2C+0D','0A+2B=C+2D'],
-            ['2A=D','6A=2C','2B=C+2D'],
-            ['2A-D=0','6A-2C=0','2B-C-2D=0'],3)
-    equations('ex1.7-q3',3,'2A-D=0','2B-C-2D=0','-2C+3D=0')
+            r'x_1\,\mathrm{C_2H_6}+x_2\,\mathrm{O_2}\longrightarrow x_3\,\mathrm{H_2O}+x_4\,\mathrm{CO_2}',
+            ['2x_1+0x_2=0x_3+x_4','6x_1+0x_2=2x_3+0x_4','0x_1+2x_2=x_3+2x_4'],
+            ['2x_1=x_4','6x_1=2x_3','2x_2=x_3+2x_4'],
+            ['2x_1-x_4=0','6x_1-2x_3=0','2x_2-x_3-2x_4=0'],3)
+    equations('ex1.7-q3',3,'2x_1-x_4=0','2x_2-x_3-2x_4=0','-2x_3+3x_4=0')
+    balance_rank('ex1.7-q3')
     add('ex1.7-q3',3,
-        "Use D as the free variable. Since 7 and 4 have no common factor greater than 1, B is an integer only when D is a multiple of 4. Choose the smallest positive one.",
-        "D ஐக் கட்டற்ற மாறியாக எடுக்க. 7 மற்றும் 4 இன் மீப்பெரு பொது வகுத்தி 1 என்பதால் D ஆனது 4 இன் மடங்காக இருந்தால் மட்டுமே B முழு எண்ணாகும். மிகச் சிறிய நேர்ம மடங்கைத் தேர்க.",
-        r'C=\frac{3D}{2}', r'2B=C+2D=\frac{3D+4D}{2}',r'B=\frac{7D}{4}',r'A=\frac D2',
-        r'D=4\implies (A,B,C,D)=(2,7,6,4)',replace=4)
+        "Let «x_4=t». Since 7 and 4 are coprime, «x_2» is an integer only when t is a multiple of four. Choose the smallest positive multiple.",
+        "«x_4=t» என்க. 7, 4 சார்பகா எண்கள். எனவே «x_2» முழு எண்ணாக இருக்க t என்பது நான்கின் மடங்காக வேண்டும். மிகச் சிறிய நேர்ம மடங்கைத் தேர்ந்தெடுக்க.",
+        r'x_4=t,\quad x_3=\frac{3t}{2}',r'2x_2=x_3+2t=\frac{3t+4t}{2}',
+        r'x_2=\frac{7t}{4},\quad x_1=\frac t2',
+        r't=4\implies (x_1,x_2,x_3,x_4)=(2,7,6,4)',replace=4)
     add('ex1.7-q3',4,
         "Check carbon, hydrogen and oxygen in order on both sides.",
         "கார்பன், ஹைட்ரஜன், ஆக்சிஜன் அணுக்களின் எண்ணிக்கையை வரிசையாக இருபுறமும் சரிபார்க்க.",
@@ -247,19 +236,15 @@ def extend(extra):
     solve('example-1.31',2,r'y=s,\quad z=t,\quad s,t\in\mathbb R','x=-9+s-t',free=True,replace=1)
     equations('example-1.32',2,'x-y+z=-9','y-z=22','z=-23','0=-11')
     equations('example-1.33',2,'x+y+z=a','y+2z=-a+b','0=-a-2b+c')
-    equations('example-1.34',2,'x+2y+z=7','y-6z=-2',r'(\lambda-7)z=\mu-9')
-    equations('example-1.35',2,'x+2y+3z=0','2y+5z=0','z=0')
-    solve('example-1.35',2,r'2y=-5(0)=0\ \Rightarrow\ y=0','x=-2(0)-3(0)=0')
     equations('example-1.36',2,'x+3y-2z=0','7y-8z=0','0=0')
     solve('example-1.36',2,r'z=t,\quad t\in\mathbb R',r'y=\frac{8t}{7}',r'x=2t-3\left(\frac{8t}{7}\right)=-\frac{10t}{7}',free=True,replace=1)
-    equations('example-1.37',2,'x+y-2z=0','y-z=0','z=0','0=0')
-    solve('example-1.37',2,'y=z=0','x=-y+2z=0')
     balance('example-1.39',
             r'x_1\,\mathrm{C_5H_8}+x_2\,\mathrm{O_2}\longrightarrow x_3\,\mathrm{CO_2}+x_4\,\mathrm{H_2O}',
             ['5x_1+0x_2=x_3+0x_4','8x_1+0x_2=0x_3+2x_4','0x_1+2x_2=2x_3+x_4'],
             ['5x_1=x_3','8x_1=2x_4','2x_2=2x_3+x_4'],
             ['5x_1-x_3=0','8x_1-2x_4=0',r'\xrightarrow{\div 2}\ 4x_1-x_4=0','2x_2-2x_3-x_4=0'],1)
     equations('example-1.39',3,'4x_1-x_4=0','2x_2-2x_3-x_4=0','-4x_3+5x_4=0')
+    balance_rank('example-1.39')
     add('example-1.39',3,
         "Let the free coefficient be positive. The first equation requires a multiple of four, so choose the smallest one.",
         "கட்டற்ற கெழுவை நேர்மமாக எடுக்க. முதல் சமன்பாட்டின்படி அது நான்கின் மடங்காக இருக்க வேண்டும். மிகச் சிறிய மடங்கைத் தேர்க.",

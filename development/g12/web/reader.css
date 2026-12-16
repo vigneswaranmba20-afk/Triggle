@@ -571,6 +571,8 @@ main[data-route] :is(.infinity-panel,.fusion-powers,.fusion-diagram,.infinity-pa
 .chapter-hub-card .hub-tile-icon .ver-icon { width:100%; height:100% }
 .chapter-title :is(.matrix-mark,.complex-mark) .ver-icon { width:calc(100% + 2px); height:calc(100% + 2px); max-width:none }
 
+main[data-route^="g12-ch1-"] .ch1-reduction{display:flex;flex-wrap:wrap;align-items:center;column-gap:1rem}
+main[data-route^="g12-ch1-"] .ch1-reduction>.formula{flex:1 1 auto;max-width:100%}
 .guru-tabs{display:grid;grid-template-columns:1fr 1fr;gap:.3rem;padding:.3rem;background:var(--bond-tint);border-radius:13px;margin-bottom:.7rem}
 .guru-tabs button{font:inherit;font-size:.88rem;min-height:46px;background:transparent;border:0;color:var(--text-primary);border-radius:9px}
 .guru-tabs [aria-selected=true]{background:var(--text-primary);color:white;font-weight:750}
@@ -581,3 +583,10 @@ main[data-route] :is(.infinity-panel,.fusion-powers,.fusion-diagram,.infinity-pa
 .prompt .step:has(>.formula-display-row .mtable)>*{min-width:0;max-width:100%}
 .options button{border:0;min-height:44px}
 .prompt .step:has(>.formula-display-row .mtable)>.formula-display-row{flex-grow:1}
+
+main[data-route^="g12-ch1-"] .case-links{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.65rem}
+main[data-route^="g12-ch1-"] .case-links a{display:flex;align-items:center;min-height:44px;padding:.25rem .75rem}
+main[data-route^="g12-ch1-"] .case-links [aria-current],
+main[data-route^="g12-ch1-"] [data-case][aria-current]{border-inline-start:3px solid currentColor;padding-inline-start:.75rem}
+main[data-route^="g12-ch1-"] .vp-panel[data-mode="detailed"] .answer{margin-inline:-.5rem;padding-inline:.5rem}
+main[data-route^="g12-ch1-"] .answer .katex-display>.katex>.katex-html{white-space:normal}

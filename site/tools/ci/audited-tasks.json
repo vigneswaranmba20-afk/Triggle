@@ -1204,7 +1204,7 @@
     },
     "python -m unittest discover -s development/g12 -p 'test_socrates_*.py'": {
       "command": "python -m unittest discover -s development/g12 -p 'test_socrates_*.py'",
-      "fingerprint": "c2b9cc5656766e9b2ebedbb1f9e5e66c4605d7f8abfb40da77d61dd7c5c7900b"
+      "fingerprint": "a05851b29387e89975dd5cd1d9cc90daeed03c85cb0273ec58b6430e07c8cab1"
     },
     "python development/g12/test_math.py": {
       "command": "python development/g12/test_math.py",
@@ -1536,55 +1536,55 @@
     },
     "socrates-preflight": {
       "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\"",
-      "fingerprint": "7bbe657c8995ef56b11edf60c021e1032071b34cf44b9d21341d2b48bdaec4d5"
+      "fingerprint": "251dc32617748de79ed44398c5c7f7f2be97f0221b4d09eb4e9cea3de47242da"
     },
     "socrates-preflight-1": {
       "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 1/12",
-      "fingerprint": "9301d81f09f0b3a25b9211373c6f6692d9207f727d5d703e5970bd660f5a25e9"
+      "fingerprint": "5e000761a26d6c28dff14cf38a745f25930b1464101b6819c8841b042fa72a01"
     },
     "socrates-preflight-2": {
       "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 2/12",
-      "fingerprint": "20483f3da422c6dd44688d902092d0e52ab85610391d06f32275d60e56c05ab3"
+      "fingerprint": "da656204666c96297e24c008bc8df07b7bf411629f534dfb0a991871121e976c"
     },
     "socrates-preflight-3": {
       "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 3/12",
-      "fingerprint": "25e6d49fad5618e37ac9c56b3be00818429203e3921b324e2a649f8c1b92b884"
+      "fingerprint": "5f1c9a3f23f61c68e4faebe6efbd391fdc860c5b39795de307297902d3a0846e"
     },
     "socrates-preflight-4": {
       "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 4/12",
-      "fingerprint": "8e24cb275da9e1abc8002c68070e8c4fa89fd605d39c8b58e5f9ffa8f550ee75"
+      "fingerprint": "d8c5a349e7617e60d10953dd9d242346c713cdc7d40171348908658ac9c1fc4d"
     },
     "socrates-preflight-5": {
       "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 5/12",
-      "fingerprint": "eae681d529729a05d4a220826d342265310485b2d18334458341d40159595c41"
+      "fingerprint": "4068f2740dc3474b8612efd67091a6406c01466e71cbeb22349888f37c36db7e"
     },
     "socrates-preflight-6": {
       "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 6/12",
-      "fingerprint": "cc5a50eba0d3427c3e5addee23034bd44264810b7cc79dc0595100654e02c122"
+      "fingerprint": "b89b0fe26c79c4d5a5aa9ed737722a138a012d06aa580e98657544429665e750"
     },
     "socrates-preflight-7": {
       "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 7/12",
-      "fingerprint": "4c7da7817b740211d313a5d3e73fcf2595576bfcd5d3214953a0e4fb87f70541"
+      "fingerprint": "041934589da8df777c1f60835fd37b8a4458270c5a88cd2a9ac1c1d7b99f3e5f"
     },
     "socrates-preflight-8": {
       "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 8/12",
-      "fingerprint": "5c179b5a2708e57c6c960c40e8b54504feb6b89599a6b575fb3045f2cb3bb385"
+      "fingerprint": "c97c6e4be4313de12f953dda92622c61a9d469201eab161d4b91aef758b53c8f"
     },
     "socrates-preflight-9": {
       "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 9/12",
-      "fingerprint": "f9bc9f25dac3eee3a3631d3e17d2ff16406ab3600036e65f9785c44da67c7ec1"
+      "fingerprint": "da46f0be3e7287a23dd7aad65684899697894ca68bed929d6d12ab347e281de1"
     },
     "socrates-preflight-10": {
       "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 10/12",
-      "fingerprint": "d0f47ffbf1b45bad59eb548a4ed5e26ea1db5d87146605784b07c34ba6d75e3d"
+      "fingerprint": "5b797caa7303b2771f16455d6fbb4d9fbf49775054e1839065017e7bb749fdf2"
     },
     "socrates-preflight-11": {
       "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 11/12",
-      "fingerprint": "f2059bf7c4966ff23515d7a1bf8b6a035198e67001ac10a6a9d0d426c9875833"
+      "fingerprint": "e5f52d02563f4fcd09dcb8912d96d7efbade0cc7ae9c0e0d0ea2883fc47240a1"
     },
     "socrates-preflight-12": {
       "command": "python development/g12/socrates_preflight.py --from-plan --build \"$G12_STAGE/qa-reader\" --shard 12/12",
-      "fingerprint": "2d55fbe92cc78365d82d2d3d9a5615993c0f255002419866fdda233047540788"
+      "fingerprint": "065b1fe0299178d32fac257b445deeea794182cc7919cd4519e0b2eb04e6b14d"
     },
     "bash site/tools/ci/tasks.sh fusion-chromium": {
       "command": "bash site/tools/ci/tasks.sh fusion-chromium",
@@ -1596,7 +1596,7 @@
     },
     "python development/g12/test_browser.py \"$G12_STAGE\"/site/g12-preview \"$G12_SCREENSHOTS\"": {
       "command": "python development/g12/test_browser.py \"$G12_STAGE\"/qa-reader \"$G12_SCREENSHOTS\"",
-      "fingerprint": "206675ba83c8a3f8e6098d841176a403b4742a49233c760f1ed43fea1ab728bc"
+      "fingerprint": "8732a4531c4db12cd47524907e555834431767c5a19939fcb9d5e5ad0614f670"
     },
     "python development/g12/test_ch3_browser.py \"$G12_STAGE\"/site/g12-preview": {
       "command": "python development/g12/test_ch3_browser.py \"$G12_STAGE\"/qa-reader",

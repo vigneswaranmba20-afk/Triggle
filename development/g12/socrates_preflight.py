@@ -234,8 +234,8 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
             toggle.locator('[data-mode="detailed"]').tap()
             expect(panel).to_have_attribute("data-mode", "detailed")
             expect(panel.locator(".vp-mark")).to_have_count(0)
-            assert_socrates_paragraph(page, panel.locator(".vp-stage").first, item["planEn" if language == "en" else "planTa"])
-            assert_socrates_paragraph(page, panel.locator(".vp-stage").last, item["checkEn" if language == "en" else "checkTa"])
+            assert_socrates_paragraph(page, panel.locator(".vp-stage").first, row["detailPlan"][language] if rid.startswith("g12-ch1-") and "detailPlan" in row else item["planEn" if language == "en" else "planTa"])
+            assert_socrates_paragraph(page, panel.locator(".vp-stage").last, row["detailCheck"][language] if rid.startswith("g12-ch1-") and "detailCheck" in row else item["checkEn" if language == "en" else "checkTa"])
         expect(page.locator(".katex-error")).to_have_count(0)
         page.evaluate("document.fonts.ready")
         page.evaluate("new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))")
@@ -255,8 +255,7 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
         label = f"{rid}/{language}/{mode}/{width}px"
         if rid in single_line_matrix_cases():
             assert_single_line_matrix(page.evaluate(MATRIX_GEOMETRY), rid, label)
-        # The only allowed wide equations are the two source-exact Chapter 1
-        # matrices whose ordinary entries must remain on a single line.
+        # Verify keyboard access to wide Chapter 1 matrices and arithmetic grids.
         assert_scoped_matrix_scrolling(page, rid, label, selector=".formula:visible")
     # Repeatedly changing language must not reset the selected study mode.
     page.locator("#language").tap()

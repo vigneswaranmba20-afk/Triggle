@@ -78,15 +78,17 @@ class Supplement(unittest.TestCase):
             for notes in stages.values():
                 for note in notes:
                     lines = note['math']
-                    if len(lines)!=8 or not lines[1].startswith('M_{11}='):
+                    if len(lines)!=4 or lines[1].count(r'\begin{vmatrix}')!=3 or r'\lambda' in lines[0]:
                         continue
                     a, = determinants(lines[0])
-                    for j in range(3):
-                        minor, = determinants(lines[2*j+1])
+                    minors = determinants(lines[1])
+                    self.assertEqual(len(minors),3)
+                    terms = []
+                    for j,minor in enumerate(minors):
                         self.assertEqual(minor,a.minor_submatrix(0,j),key)
-                        self.assertEqual(int(lines[2*j+1].split('=')[-1]),minor.det())
-                        self.assertEqual(int(lines[2*j+2].split('=')[-1]),a[0,j]*a.cofactor(0,j))
-                    self.assertEqual(int(lines[-1].split('=')[-1]),a.det())
+                        terms.append(str(a[0,j]*a.cofactor(0,j)))
+                    self.assertEqual(lines[-1].removesuffix(r'\ne0'),
+                                     '='+'+'.join(terms).replace('+-','-')+'='+str(a.det()))
                     checked += 1
         self.assertGreaterEqual(checked,28)
 
@@ -193,3 +195,65 @@ class Supplement(unittest.TestCase):
             for line in work(self.steps[f'example-1.{n}']):
                 for state in matrices(line):
                     self.assertTrue(all(v.is_Integer for v in state))
+
+    def test_signed_grids_and_products(self):
+        """Decode every numeric grid, including scaled and rectangular products."""
+        groups = list(guru.methods().values())
+        groups.extend(list(steps.values()) for steps in self.notes.values())
+        grids = products = 0
+        for group in groups:
+            for notes in group:
+                for note in notes:
+                    lines = note['math']
+                    if note['en'].startswith('Delete the corresponding row'):
+                        self.assertTrue(lines[1].endswith('^{T}'))
+                        self.assertTrue(lines[2].endswith('^{T}'))
+                        self.assertEqual(lines[1].count(r'\begin{vmatrix}'),9)
+                        if lines[0].startswith('F='):  # symbolic rotation checked separately
+                            continue
+                        a, = matrices(lines[0])
+                        signed = re.findall(r'([+-])(\\begin{vmatrix}.*?\\end{vmatrix})',lines[1])
+                        self.assertEqual(len(signed),9)
+                        for index,(sign,minor) in enumerate(signed):
+                            i,j = divmod(index,3)
+                            self.assertEqual(sign,'-' if (i+j)%2 else '+')
+                            self.assertEqual(determinants(minor),[a.minor_submatrix(i,j)])
+                        self.assertEqual(matrices(lines[2]),[a.cofactor_matrix()])
+                        self.assertEqual(matrices(lines[3]),[a.adjugate()])
+                        grids += 1
+                    if not note['en'].startswith('For entry (i, j)'):
+                        continue
+                    a,b = matrices(lines[0])
+                    self.assertEqual(matrices(lines[1]),[a*b])
+                    self.assertEqual(matrices(lines[2])[0],a*b)
+                    scale = lines[0].split(r'\begin')[0].split('=')[-1]
+                    self.assertTrue(lines[1].startswith('='+scale+r'\begin{bmatrix}'))
+                    self.assertTrue(lines[2].startswith('='+scale+r'\begin{bmatrix}'))
+                    self.assertNotIn('P_{',' '.join(lines))
+                    products += 1
+        print('Signed adjoint grids and numeric products:',grids,products)
+        self.assertGreaterEqual(grids,12)
+        self.assertGreaterEqual(products,50)
+
+    def test_parameters_and_boundary(self):
+        from sympy import symbols, factor, solve, simplify
+        l,p,q,r,a,b,c = symbols('l p q r a b c')
+        source = M(3,3,lambda i,j: 3*l-8 if i==j else 3)
+        self.assertEqual(factor(source.det()),(3*l-2)*(3*l-11)**2)
+        self.assertEqual(solve(source.det(),l),[Q(2,3),Q(11,3)])
+        chain = work(self.notes['example-1.38'][2])
+        self.assertEqual(sum('vmatrix' in x for x in chain),3)
+        self.assertIn(r'(3\lambda-2)(1)(3\lambda-11)(3\lambda-11)=0',chain)
+        source = M([[p,b,c],[a,q,c],[a,b,r]])
+        product = (p-a)*(q-b)*(r-c)
+        self.assertEqual(simplify(source.det()/product-(p/(p-a)+q/(q-b)+r/(r-c)-2)),0)
+        chain = work(self.notes['example-1.40'][2])
+        self.assertEqual(chain[1],'(p-a)(q-b)(r-c)'+chain[2])
+        self.assertEqual([m.det() for m in determinants(chain[3])],[1,-1,1])
+        coefficients = M([[-1,78,-200]]).T/60
+        for x,y in [(10,8),(20,16),(40,22),(70,6)]:
+            self.assertEqual((M([[x*x,x,1]])*coefficients)[0],y)
+        self.assertEqual(work(self.notes['example-1.26'][3])[1:4],[
+            r'a=\frac{\Delta_1}{\Delta}=\frac{100}{-6000}=-\frac{1}{60}',
+            r'b=\frac{\Delta_2}{\Delta}=\frac{-7800}{-6000}=\frac{13}{10}',
+            r'c=\frac{\Delta_3}{\Delta}=\frac{20000}{-6000}=-\frac{10}{3}'])

@@ -64,13 +64,32 @@ CHECK = r"""async ({id, expected, formulas, figure, held, method, scrollSource})
   const rendered=[...section.querySelectorAll('annotation')].map(e=>e.textContent);
   for(const tex of formulas)check(rendered.includes(localizeTex(tex)),'missing '+tex);
   check(!main.querySelector('.katex-error,.math-fallback'),'fallback');
-  check(main.querySelector('.answer')?.clientHeight>0,'answer');
+  check(!/[«»]/.test(section.innerText),'unparsed inline math');
+  const answer=main.querySelector('.answer');
+  check(answer?.clientHeight>0&&main.querySelectorAll('.answer').length===1,'single answer');
+  const work=section.querySelector('.sc6-work-heading'), why=answer?.nextElementSibling;
+  check(Boolean(work&&work.compareDocumentPosition(answer)&Node.DOCUMENT_POSITION_FOLLOWING),'work before answer');
+  const headings=[...section.querySelectorAll('h3')];
+  const heading=why?.matches('h3')?why:why?.querySelector('h3');
+  check(heading?.textContent===(lang==='ta'?'இம்முறை ஏன் பொருந்தும்?':'Why this works'),'why after answer');
+  check(headings.at(-1)?.textContent===(lang==='ta'?'மீண்டும் பார்த்துச் சரிபார்க்க':'Look back and verify'),'verify last');
+  const cases=section.querySelectorAll('[data-case]');
+  if(/ex1\.6-q[23]-|ex1\.7-q2-|example-1\.34$/.test(id)){
+    check([...cases].map(x=>x.dataset.case).join() === (id.includes('1.7-')?'i,ii':'i,ii,iii'),'ordered cases');
+    check(!rendered.some(x=>/\\frac\{?1\}?\{k-1\}|^z=/.test(x)),'classification only');
+    if(!id.includes('example'))check(section.querySelector('[data-case][aria-current]')?.dataset.case===id.split('-').at(-1),'case link');
+  }
+  check(!rendered.some(x=>/(?:P|M|\))_\{\d\d\}|C_\{\d\d\}/.test(x)&&!id.endsWith('ex1.8-q8')),'indexed fallback');
   check(document.documentElement.scrollWidth<=innerWidth+1,'overflow');
   for(const element of main.querySelectorAll('.formula')){
     if(!element.clientWidth)continue;
     check(element.querySelector('.katex-html') && element.querySelector('math'),'KaTeX');
     check(element.scrollWidth<=element.clientWidth+1 ||
-          (scrollSource && element.querySelector('annotation')?.textContent===scrollSource),
+          (scrollSource && element.querySelector('annotation')?.textContent===scrollSource) ||
+          (element.closest('.vp-panel[data-mode=detailed] .guru-stage') &&
+           element.matches('.formula-scroll[tabindex="0"][role="region"][aria-label]') &&
+           getComputedStyle(element).overscrollBehaviorX==='contain' &&
+           /\\begin\{[bv]matrix\}/.test(element.querySelector('annotation')?.textContent)),
           'wide equation '+element.querySelector('annotation')?.textContent);
   }
   return {errors:[...new Set(errors)],count:rendered.length};
@@ -107,15 +126,32 @@ def run(build, evidence):
                             q=int(r['key'])
                             expected=KEY[q-1]
                         walks=r.get('walkthroughs',[])
-                        for index in range(max(1,len(walks))):
-                            method=index if len(walks)==2 else None
+                        rank=r.get('echelonMethod')
+                        count=2 if rank else max(1,len(walks))
+                        for index in range(count):
+                            method=index if count==2 else None
                             tag=rid+('-m2' if index else '')
                             blocks=walks[index] if walks else [b for g in r.get('derivations',{}).values() for b in g]
                             formulas=[m for b in blocks for m in b['math']]
-                            formulas.extend(m for step in r.get('detailedSteps',{}).values() for m in step.get('math',[]))
+                            for step_id, step in r.get('detailedSteps',{}).items():
+                                covered = set()
+                                for note in r.get('derivations',{}).get(step_id,[]):
+                                    start=note.get('at',0)
+                                    covered.update(range(start,start+note.get('replaceCount',0)))
+                                formulas.extend(m for j,m in enumerate(step.get('math',[])) if j not in covered)
+                            formulas.extend(m for case in r.get('rankCases',[]) for m in case['math'])
+                            if rank and index:
+                                parts=[rank['plan'],*rank['steps'],*rank.get('cases',[]),rank['why'],rank['check']]
+                                formulas=[tex for part in parts for tex in part['math']]
                             result=page.evaluate(CHECK,dict(id=rid,expected=expected,formulas=formulas,method=method,
                                                  scrollSource=single_line_matrix_cases().get(rid,{}).get('source'),
                                                  figure=bool(r.get('figure')),held=bool(r.get('assessmentHold'))))
+                            if rank and index:
+                                panel=page.locator('.vp-panel')
+                                rendered=panel.locator('annotation').all_text_contents()
+                                assert not any('vmatrix' in x or r'\det' in x for x in rendered),rid
+                                assert panel.locator('.ch1-reduction').count()==sum(
+                                    'begin{array}' in x for x in formulas)-1,rid
                             if rid in single_line_matrix_cases():
                                 assert_scoped_matrix_scrolling(page,rid,(width,lang,rid))
                             if method==1:

@@ -26,9 +26,8 @@ def product_system(a, b, d, constants, equations):
         block("Divide both products by the same nonzero number. Each scaled matrix is a two-sided inverse of the other matrix.",
               "இரு பெருக்கற்பலன்களையும் ஒரே பூச்சியமற்ற எண்ணால் வகுக்க. ஒவ்வொரு அணிக்கும் மற்ற அணியின் எண்ணளவு மடங்கு இருபுற நேர்மாறாகும்.",
               rf'AB=BA={d}I_3',
-              rf'(A/{d})B=B(A/{d})=I_3',
-              rf'A(B/{d})=(B/{d})A=I_3',
-              rf'A^{{-1}}=B/{d}',rf'B^{{-1}}=A/{d}=\dfrac1{d}'+matrix(a)),
+              rf'(\tfrac1{d}A)B=B(\tfrac1{d}A)=I_3',
+              rf'B^{{-1}}=\dfrac1{d}A=\dfrac1{d}'+matrix(a)),
         block("Keep the order x, y, z. The coefficients form B. The right sides form C.",
               "x, y, z வரிசையைப் பின்பற்றுக. கெழுக்கள் B அணியையும் வலப்பக்க மதிப்புகள் C நிரலையும் தருகின்றன.",
               *equations, 'X='+column('xyz'), 'C='+column(constants),
@@ -75,21 +74,11 @@ def extend(extra):
         "நிரைகளின் தொடர்பால் ஒரே மூன்றாம் வரிசைச் சிற்றணிக்கோவை பூச்சியமாகிறது. முதல் இரு நிரைகள் மற்றும் நிரல்களைப் பயன்படுத்துக.",
         r'\det A=0,\quad\rho(A)\le2',r'3(-3)-2(4)=-9-8=-17'),at=2))
     extra['ex1.7-q1-ii'] = {1: [bound(),determinant([[2,3,-1],[1,-1,-2],[3,1,3]])]}
-    for part in ('i','ii'):
-        before('ex1.7-q2-'+part,1,bound())
     before('ex1.8-q25',1,dict(block(
         "Only the first entry of row one survives. Delete its row and column.",
         "முதல் நிரையில் முதல் உறுப்பு மட்டுமே பூச்சியமற்றது. அதன் நிரையையும் நிரலையும் நீக்குக.",
         matrix([[1,0,0],[2,-3,4],[0,-1,1]]),
         r'\det A=1(-1)^{1+1}\begin{vmatrix}-3&4\\-1&1\end{vmatrix}'),at=1))
-    before('example-1.40',2,block(
-        "After removing the three nonzero column factors, expand along row one. Delete each entry’s row and column and include its sign.",
-        "மூன்று பூச்சியமற்ற நிரல் காரணிகளை வெளியே எடுத்த பின் முதல் நிரை வழியே விரிக்க. ஒவ்வோர் உறுப்பின் நிரை, நிரலை நீக்கி உரிய குறியைப் பயன்படுத்துக.",
-        r'C_{11}=(-1)^{1+1}\begin{vmatrix}1&0\\0&1\end{vmatrix}=1',
-        r'C_{12}=(-1)^{1+2}\begin{vmatrix}-1&0\\-1&1\end{vmatrix}=-(-1)=1',
-        r'C_{13}=(-1)^{1+3}\begin{vmatrix}-1&1\\-1&0\end{vmatrix}=1',
-        r'\frac p{p-a}C_{11}+\frac b{q-b}C_{12}+\frac c{r-c}C_{13}=0'))
-
     for part in ('1-i','1-ii','1-iii','1-iv','3','4','5'):
         name = 'ex1.3-q'+part
         last = 3 if part in ('1-i','1-ii') else 4

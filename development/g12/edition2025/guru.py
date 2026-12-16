@@ -28,27 +28,16 @@ def dot(left, right):
     return '+'.join(factor(x)+r'\cdot '+factor(y) for x, y in zip(left, right, strict=True))
 
 
-def multiply(label, a, b, scale="", result=None, *, indexed=False):
+def multiply(label, a, b, scale="", result=None):
     cols = transpose(b)
     if not cols or not a or any(len(r) != len(b) for r in a):
         raise ValueError("Incompatible factors")
-    cells = [[dot(row, col) for col in cols] for row in a]
     sums = [[('+'.join(number(x*y) for x, y in zip(row, col))).replace('+-', '-')
              for col in cols] for row in a]
     values = [[sum(x*y for x, y in zip(row, col)) for col in cols] for row in a]
-    # Long dot products are clearer as indexed entries than as wrapped cells.
-    if indexed or len(a) == 3 or scale:
-        working = [rf'P_{{{i+1}{j+1}}}={cell}={sums[i][j]}={number(values[i][j])}'
-                   for i, row in enumerate(cells) for j, cell in enumerate(row)]
-        return block(("Let P be the product before applying the outside factor. " if scale else "Call this product P. ")
-                     + "For each entry, pair a row on the left with a column on the right.",
-                     ("வெளியிலுள்ள காரணியால் பெருக்கும் முன், " if scale else "")
-                     + "இரு அணிகளின் பெருக்கற்பலனை P என்க. ஒவ்வோர் உறுப்புக்கும் இடப்புற நிரையையும் வலப்புற நிரலையும் பயன்படுத்துக.",
-                     label+'='+scale+matrix(a)+matrix(b)+('='+scale+'P' if scale else '=P'),
-                     *working, label+'='+scale+matrix(values)+(result or ''))
     return block("For entry (i, j), multiply corresponding terms of row i on the left and column j on the right, then add.",
                  "(i, j) உறுப்பைப் பெற இடப்புற அணியின் i-ஆம் நிரையையும் வலப்புற அணியின் j-ஆம் நிரலையும் எடுத்துக் கொள்க. ஒத்த உறுப்புகளின் பெருக்கற்பலன்களைக் கூட்டுக.",
-                 label+'='+scale+matrix(a)+matrix(b), '='+scale+matrix(cells),
+                 label+'='+scale+matrix(a)+matrix(b),
                  '='+scale+matrix(sums), '='+scale+matrix(values)+(result or ''))
 
 
@@ -68,29 +57,31 @@ def cofactors(name, a):
             "Apply the rule to these four entries.",
             "இந்த நான்கு உறுப்புகளுக்கும் விதியைப் பயன்படுத்துக.",
             name+'='+matrix(a), rf'\operatorname{{adj}}({name})='+matrix(adj))]
-    c, lines = [], []
-    for i in range(3):
-        row = []
-        for j in range(3):
-            minor = [[v for k, v in enumerate(r) if k != j] for h, r in enumerate(a) if h != i]
-            (p, q), (r, s) = minor
-            value = p*s-q*r
-            work = (matrix(minor).replace('bmatrix', 'vmatrix')+'='+
-                    ('-' if (i+j) % 2 else '+')+
-                    rf'({factor(p)}\cdot {factor(s)}-{factor(q)}\cdot {factor(r)})')
-            row.append((-1)**(i+j)*value)
-            lines.append(rf'C_{{{i+1}{j+1}}}=(-1)^{{{i+1}+{j+1}}}{work}={number(row[-1])}')
-        c.append(row)
-    adj = transpose(c)
-    return adj, [
-        block("Delete row i and column j. The determinant left is the minor. Multiply by the alternating sign to obtain the cofactor.",
-              "i-ஆம் நிரையையும் j-ஆம் நிரலையும் நீக்குக. எஞ்சிய அணியின் அணிக்கோவையே சிற்றணிக்கோவை. அதற்குரிய குறியுடன் பெருக்கினால் இணைக்காரணி கிடைக்கும்.",
-              name+'='+matrix(a), r'C_{ij}=(-1)^{i+j}M_{ij}', *lines),
-        transfer('C', c),
-        block("The transpose of the cofactor matrix is the adjoint.",
-              "இணைக்காரணி அணியின் நிரை நிரல் மாற்று அணியே சேர்ப்பு அணி.",
-              rf'\operatorname{{adj}}({name})=C^T='+matrix(adj))
-    ]
+    c = [[(-1)**(i+j)*minor_value(deleted(a,i,j)) for j in range(3)] for i in range(3)]
+    return transpose(c), [adjoint_grid(name,a,c)]
+
+
+def deleted(a, i, j):
+    return [row[:j]+row[j+1:] for row in a[:i]+a[i+1:]]
+
+
+def minor_value(minor):
+    (p,q),(r,t) = minor
+    return p*t-q*r
+
+
+def determinant_grid(a):
+    return matrix(a).replace('bmatrix','vmatrix')
+
+
+def adjoint_grid(name, a, c):
+    signed = [[('+' if (i+j)%2 == 0 else '-')+determinant_grid(deleted(a,i,j))
+               for j in range(3)] for i in range(3)]
+    return block(
+        "Delete the corresponding row and column for each minor. Apply the alternating signs, evaluate the cofactors together and transpose.",
+        "ஒவ்வொரு சிற்றணிக்கோவைக்கும் உரிய நிரையையும் நிரலையும் நீக்குக. மாறி மாறிக் குறியிட்டு இணைக்காரணிகளைக் கணக்கிட்டுப் பின் நிரை நிரல் மாற்றுக.",
+        name+'='+matrix(a), rf'\operatorname{{adj}}({name})='+matrix(signed)+'^{T}',
+        '='+matrix(c)+'^{T}', '='+matrix(transpose(c)))
 
 
 def inverse(name, a):
@@ -106,10 +97,11 @@ def inverse(name, a):
             "முதன்மை மூலைவிட்டப் பெருக்கற்பலனிலிருந்து மற்ற மூலைவிட்டப் பெருக்கற்பலனைக் கழிக்க.",
             rf'\det({name})={factor(p)}\cdot {factor(t)}-{factor(q)}\cdot {factor(r)}={det}\ne0'))
     else:
-        steps.append(block(
-            "Expand along the first row using its signed cofactors.",
-            "முதல் நிரை வழியே அதன் இணைக்காரணிகளைக் கொண்டு விரிக்க.",
-            rf'\det({name})=' + dot(*zip(*terms)) + rf'={det}\ne0'))
+        lines, value = expansion(a,rf'\det({name})')
+        assert value == det
+        lines[-1] += r'\ne0'
+        steps.append(block("Expand along the first row with alternating signs.",
+                           "முதல் நிரை வழியாக மாறி மாறிக் குறியிட்டு விரிக்க.", *lines))
     steps.append(
         block("The determinant is nonzero, so the inverse exists. Keep its reciprocal outside the adjoint.",
               "அணிக்கோவை பூச்சியமற்றதால் நேர்மாறு உண்டு. அணிக்கோவையின் தலைகீழியைச் சேர்ப்பு அணிக்கு வெளியே வைக்க.",
@@ -127,23 +119,11 @@ def rotation():
     parity = block("Cosine is even and sine is odd. Negating the angle reverses both sine terms.",
                    "கோசைன் ஓர் இரட்டைச் சார்பு. சைன் ஓர் ஒற்றைச் சார்பு. கோணத்தின் குறியை மாற்றும்போது இரு சைன் உறுப்புகளின் குறிகளும் மாறும்.",
                    r'\cos(-\alpha)=c,\quad\sin(-\alpha)=-s', r'F(-\alpha)='+matrix(neg))
-    lines = []
-    for n, value in enumerate(['c','0','s','0','1','0','-s','0','c']):
-        i, j = divmod(n, 3)
-        minor = [[v for k, v in enumerate(row) if k != j] for h, row in enumerate(f) if h != i]
-        (p, q), (r, t) = minor
-        sign = '-' if (i+j) % 2 else '+'
-        lines.append(rf'C_{{{i+1}{j+1}}}=(-1)^{{{i+1}+{j+1}}}'+matrix(minor).replace('bmatrix','vmatrix')
-                     +rf'={sign}[({p})({t})-({q})({r})]={value}')
-    return [[intro,
-             block("Delete row i and column j for the minor. Its sign is positive for even i+j and negative for odd i+j.",
-                   "சிற்றணிக்கோவையைக் காண i-ஆம் நிரையையும் j-ஆம் நிரலையும் நீக்குக. i+j இரட்டையானால் மிகைக் குறியும் ஒற்றையானால் குறைக் குறியும் இடுக.",
-                   r'C_{ij}=(-1)^{i+j}M_{ij}', *lines),
-             transfer('C', f),
-             block("Transpose the cofactor matrix to obtain the adjoint. Expand the determinant along column two. Only its middle term survives.",
-                   "இணைக்காரணி அணியின் நிரை நிரல் மாற்று அணியே சேர்ப்பு அணி. இரண்டாம் நிரலின்படி விரித்தால் நடு உறுப்பு மட்டுமே பங்களிக்கிறது.",
-                   r'\operatorname{adj}F=C^T='+matrix(neg),
-                   r'\det F=0C_{12}+1C_{22}+0C_{32}=c^2+s^2=1\ne0'),
+    return [[intro, adjoint_grid('F',f,f),
+             block("Expand along column two. Only the middle term survives.",
+                   "இரண்டாம் நிரல் வழியே விரிக்க. நடு உறுப்பு மட்டும் பூச்சியமற்றது.",
+                   r'\det F='+determinant_grid(f),
+                   r'=1\begin{vmatrix}c&s\\-s&c\end{vmatrix}=c^2+s^2=1\ne0'),
              parity,
              block("The square matrix is non-singular, so its inverse exists. Division by one leaves the adjoint unchanged.",
                    "சதுர அணியின் அணிக்கோவை பூச்சியமற்றதால் நேர்மாறு உண்டு. ஒன்றால் வகுக்கும்போது சேர்ப்பு அணி மாறாது.",
@@ -151,20 +131,13 @@ def rotation():
             [intro, parity,
              block("Test this candidate by multiplication. Each entry pairs a row of the first matrix with a column of the second. The two corner cross terms cancel.",
                    "பெருக்கிச் சரிபார்ப்போம். முதல் அணியின் நிரையையும் இரண்டாம் அணியின் நிரலையும் கொண்டு ஒவ்வோர் உறுப்பையும் காண்க. மூலைகளில் உள்ள எதிர்க்குறிப் பெருக்கற்பலன்கள் ஒன்றையொன்று நீக்குகின்றன.",
-                   r'P=F(\alpha)F(-\alpha)='+matrix(f)+matrix(neg),
-                   r'P_{11}=c(c)+0(0)+s(s)=c^2+s^2',
-                   r'P_{12}=c(0)+0(1)+s(0)=0',
-                   r'P_{13}=c(-s)+0(0)+s(c)=-cs+sc=0',
-                   r'P_{21}=0(c)+1(0)+0(s)=0',
-                   r'P_{22}=0(0)+1(1)+0(0)=1',
-                   r'P_{23}=0(-s)+1(0)+0(c)=0',
-                   r'P_{31}=(-s)c+0(0)+c(s)=-sc+cs=0',
-                   r'P_{32}=(-s)0+0(1)+c(0)=0',
-                   r'P_{33}=(-s)(-s)+0(0)+c(c)=s^2+c^2',
-                   r'P=\begin{bmatrix}c^2+s^2&0&0\\0&1&0\\0&0&s^2+c^2\end{bmatrix}=\begin{bmatrix}1&0&0\\0&1&0\\0&0&1\end{bmatrix}=I_3'),
+                   r'F(\alpha)F(-\alpha)='+matrix(f)+matrix(neg),
+                   r'=\begin{bmatrix}c^2+s^2&0&-cs+sc\\0&1&0\\-sc+cs&0&s^2+c^2\end{bmatrix}',
+                   '='+matrix([[1,0,0],[0,1,0],[0,0,1]])+'=I_3'),
              block("The product of these square matrices is the identity of order three. Hence the right factor is the inverse.",
                    "இவ்விரு சதுர அணிகளின் பெருக்கற்பலன் மூன்றாம் வரிசை அலகணி. எனவே வலப்புற அணியே நேர்மாறு.",
-                   r'F(\alpha)^{-1}=F(-\alpha)')]]
+                   r'F(\alpha)^{-1}F(\alpha)F(-\alpha)=F(\alpha)^{-1}I_3',
+                   r'F(-\alpha)=F(\alpha)^{-1}')]]
 
 
 def products():
@@ -292,7 +265,7 @@ def methods():
     b = [[5,3],[-1,-2]]
     cipher = [[1,1],[-2,-1]]
     records = {
-        '4': [[multiply('A^2', b, b, indexed=True),
+        '4': [[multiply('A^2', b, b),
                block("Subtract three times the original matrix. Only the diagonal entries remain, so factor A on the left.",
                      "மூல அணியின் மும்மடங்கைக் கழிக்க. முதன்மை மூலைவிட்ட உறுப்புகள் மட்டுமே எஞ்சும். இடப்புறம் A-ஐப் பொதுக் காரணியாக எடுக்க.",
                      'A^2-3A='+matrix([[22,9],[-3,1]])+'-'+matrix([[15,9],[-3,-6]]),
@@ -310,7 +283,7 @@ def methods():
                       "சேர்ப்புப் பண்பால் B-யும் அதன் நேர்மாறும் அடுத்தடுத்து வருகின்றன. பெருக்குவதற்கு முன் ஏழில் ஒரு பங்கை வெளியே எடுக்க.",
                       r'A=AI_2=A(BB^{-1})=(AB)B^{-1}=CB^{-1}'),
                 multiply('A',[[14,7],[7,7]],[[2,3],[-1,-5]],r'\dfrac17','='+matrix([[3,1],[1,-2]])),
-                multiply('AB',[[3,1],[1,-2]],b,result='=C',indexed=True)]],
+                multiply('AB',[[3,1],[1,-2]],b,result='=C')]],
         '13': [[*inverse('A',[[1,-1],[2,0]]), *inverse('B',[[3,-2],[1,1]]),
                 block("Cancel A on the left and B on the right. The same operations on C fix the order of the product.",
                       "இடப்புறம் A-ஐயும் வலப்புறம் B-ஐயும் நீக்குக. C-க்கும் இதே செயல்களைச் செய்யும்போது பெருக்கல் வரிசை கிடைக்கிறது.",
@@ -323,8 +296,8 @@ def methods():
                 block("Each encoded row is a message row multiplied by A. Multiplying on the right by its inverse restores the original row.",
                       "ஒவ்வொரு செய்தி நிரையையும் வலப்புறம் A-ஆல் பெருக்கிக் குறியிட்டுள்ளனர். வலப்புறம் அதன் நேர்மாற்றால் பெருக்கினால் மூல நிரை கிடைக்கும்.",
                       r'(RA)A^{-1}=R(AA^{-1})=R'),
-                multiply(r'[2,-3]A^{-1}',[[2,-3]],cipher,indexed=True),
-                multiply(r'[20,4]A^{-1}',[[20,4]],cipher,indexed=True),
+                multiply(r'[2,-3]A^{-1}',[[2,-3]],cipher),
+                multiply(r'[20,4]A^{-1}',[[20,4]],cipher),
                 block("Read the numbers in row order. Each gives the position of a letter in the English alphabet.",
                       "நிரை வரிசையில் எண்களைப் படிக்க. ஒவ்வோர் எண்ணும் ஆங்கில அகரவரிசையில் ஓர் எழுத்தின் இடத்தைக் குறிக்கிறது.",
                       r'8\to H,\quad 5\to E,\quad 12\to L,\quad 16\to P',r'\mathrm{HELP}')]],
@@ -335,7 +308,8 @@ def methods():
         '2-ii': [inverse('A',[[5,1,1],[1,5,1],[1,1,5]])],
         '2-iii': [inverse('A',common)],
         '3': rotation(),
-        '5': [[transfer('A', a, r'\dfrac19'),
+        '5': [[block("Taking the transpose.", "நிரை நிரல் மாற்றம் காண்க.",
+                     r'A=\dfrac19'+matrix(a), r'A^T=\dfrac19'+matrix(transpose(a))),
                multiply('AA^T',a,transpose(a),r'\dfrac1{81}', '=I_3'),
                multiply('A^TA',transpose(a),a,r'\dfrac1{81}', '=I_3'),
                block("The two factors of one ninth give one eighty-first. Both products give the identity, so the transpose is the inverse.",
@@ -347,6 +321,11 @@ def methods():
                   r'\operatorname{adj}(\operatorname{adj}A)=\operatorname{adj}B')]],
         '14': powers()
     }
+    records['5'].append([
+        records['5'][0][0], records['5'][0][1],
+        block("The rows have unit length and are mutually perpendicular. Thus A is orthogonal. Since this square matrix has a right inverse, it is invertible. Multiply on the left by its inverse.",
+              "நிரைகள் ஒவ்வொன்றின் நீளமும் ஒன்று. அவை ஒன்றுக்கொன்று செங்குத்தானவை. எனவே A செங்குத்து அணி. இச்சதுர அணிக்கு வலப்புற நேர்மாறு உள்ளதால் நேர்மாறு உண்டு. இடப்புறம் அதன் நேர்மாற்றால் பெருக்குக.",
+              r'AA^T=I_3', r'A^{-1}AA^T=A^{-1}I_3', r'I_3A^T=A^{-1}', r'A^T=A^{-1}')])
     # Check the result using multiplication, independently of the minor expansion.
     for key, source, det, numerator in (
         ('1-i', [[-3,4],[6,2]], -30, [[2,-4],[-6,-3]]),
@@ -363,12 +342,14 @@ def methods():
         factor = rf'\dfrac1{{{det}}}' if scaled else ''
         label = 'AA^{-1}' if inv else name+r'\operatorname{adj}'+name
         expected = ('' if scaled else str(det))+'I_'+str(len(source))
-        records[key][0].append(multiply(label, source, numerator, factor, '='+expected, indexed=True))
-    records['15'][0].append(multiply('RA', [[8,5],[12,16]], [[-1,-1],[2,1]], indexed=True))
+        records[key][0].append(multiply(label, source, numerator, factor, '='+expected))
+    records['15'][0].append(multiply('RA', [[8,5],[12,16]], [[-1,-1],[2,1]]))
     return {'g12-ch1-ex1.1-q'+key: value for key, value in records.items()}
 
 
 alternative_plans = {
+    'g12-ch1-ex1.1-q5': block("Prove orthogonality using the rows, then multiply on the left by the inverse.",
+                              "நிரைகளைக் கொண்டு செங்குத்து அணி என நிறுவி இடப்புறம் நேர்மாற்றால் பெருக்குக."),
     'g12-ch1-ex1.1-q3': block("Reverse the angle and test the resulting matrix by multiplication.",
                               "கோணத்தின் குறியை மாற்றிக் கிடைக்கும் அணியைப் பெருக்கிச் சரிபார்ப்போம்."),
     'g12-ch1-ex1.1-q8': block("Derive a formula for A using only the given adjoint and its determinant.",
@@ -382,29 +363,33 @@ alternative_plans = {
 
 def expansion(rows, label):
     """First-row Laplace expansion of a numerical order-three determinant."""
-    lines = [label+'='+matrix(rows).replace('bmatrix', 'vmatrix')]
-    terms = []
+    square(rows)
+    if len(rows) != 3:
+        raise ValueError("Expected order three")
+    minors, arithmetic, terms = [], [], []
     for j, x in enumerate(rows[0]):
-        sub = [row[:j]+row[j+1:] for row in rows[1:]]
-        (p,q),(r,s) = sub
-        minor = p*s-q*r
-        lines.append(rf'M_{{1{j+1}}}='+matrix(sub).replace('bmatrix','vmatrix')+
-                     rf'={factor(p)}\cdot {factor(s)}-{factor(q)}\cdot {factor(r)}={minor}')
-        terms.append((-1)**j*x*minor)
-        lines.append(rf'(-1)^{{1+{j+1}}}{factor(x)}\cdot {factor(minor)}={terms[-1]}')
-    lines.append(label+'='+'+'.join(map(factor,terms))+'='+str(sum(terms)))
-    return lines, sum(terms)
+        sub = deleted(rows,0,j)
+        (p,q),(r,t) = sub
+        weight = (-1)**j*x
+        coefficient = ('+' if j and weight >= 0 else '')+number(weight)
+        minors.append(coefficient+determinant_grid(sub))
+        arithmetic.append(coefficient+'('+number(p*t)+'-'+factor(q*r)+')')
+        terms.append(weight*minor_value(sub))
+    total = sum(terms)
+    return [label+'='+determinant_grid(rows), '='+''.join(minors),
+            '='+''.join(arithmetic), '='+'+'.join(map(number,terms)).replace('+-','-')+'='+number(total)], total
 
 
-def cramer_steps(a, constants, names):
+def cramer_steps(a, constants, names, unknowns=None):
     """Expand the four determinants in the order used by the reader."""
     square(a)
-    stages = {}
+    stages, values = {}, []
     for index, symbol in enumerate(['', *names]):
         rows = [[constants[i] if j+1 == index else x for j, x in enumerate(row)]
                 for i, row in enumerate(a)]
         label = r'\Delta' + ('_'+symbol if symbol else '')
         lines, det_value = expansion(rows,label)
+        values.append(det_value)
         if index == 0:
             det = det_value
             if not det:
@@ -424,6 +409,11 @@ def cramer_steps(a, constants, names):
         "The coefficient determinant is nonzero. Cramer's rule gives each unknown by dividing its replacement determinant by this value.",
         "கெழு அணிக்கோவை பூச்சியமற்றது. கிராமர் விதிப்படி ஒவ்வொரு மாறிக்குமான மாற்று அணிக்கோவையை இம்மதிப்பால் வகுத்தால் அந்த மாறியின் மதிப்பு கிடைக்கும்.",
         rf'\Delta={det}\ne0')]
+    if unknowns:
+        for j,(name,numerator) in enumerate(zip(unknowns,values[1:],strict=True),1):
+            stages[5][0]['math'].append(
+                rf'{name}=\frac{{\Delta_{j}}}{{\Delta}}=\frac{{{numerator}}}{{{det}}}='+
+                number(Fraction(numerator,det)))
     return stages
 
 
@@ -457,10 +447,11 @@ def extra_steps():
         'ex1.8-q13': {1:[transfer('A',[[Fraction(3,5),Fraction(4,5)],['x',Fraction(3,5)]]),
                          block("The first row times the second column must give the off-diagonal zero of the identity.",
                                "முதல் நிரையையும் இரண்டாம் நிரலையும் பெருக்கினால் அலகணியின் மூலைவிட்டத்திற்கு வெளியிலுள்ள பூச்சியம் கிடைக்க வேண்டும்.",
-                               r'AA^T=\begin{bmatrix}\frac35&\frac45\\x&\frac35\end{bmatrix}\begin{bmatrix}\frac35&x\\\frac45&\frac35\end{bmatrix}=I_2')]},
+                               r'AA^T=\begin{bmatrix}\frac35&\frac45\\x&\frac35\end{bmatrix}\begin{bmatrix}\frac35&x\\\frac45&\frac35\end{bmatrix}',
+                               r'=\begin{bmatrix}\frac9{25}+\frac{16}{25}&\frac35x+\frac{12}{25}\\\frac35x+\frac{12}{25}&x^2+\frac9{25}\end{bmatrix}=I_2')]},
         'ex1.8-q14': {1:[block("Use the half-angle tangent where it is defined. The determinant is positive, so B is the inverse.",
                                "அரைக் கோணத்தின் டேன்ஜென்ட் வரையறுக்கப்படும் இடத்தில் அணிக்கோவை மிகை. எனவே B நேர்மாறு அணி.",
-                               r't=\tan\dfrac\theta2,\quad \cos\dfrac\theta2\ne0',r'1+t^2>0,\quad AB=I_2'), transfer('A',r)]},
+                               r't=\tan\dfrac\theta2,\quad \cos\dfrac\theta2\ne0',r'|A|=1+t^2>0,\quad AB=I_2',r'B=A^{-1}=\frac{\operatorname{adj}A}{|A|}'), transfer('A',r)]},
         'example-1.1': {2:cofactors('A',[[8,-6,2],[-6,7,-4],[2,-4,3]])[1]},
         'example-1.3': {2:cofactors('A',[[2,-1,3],[-5,3,1],[-3,2,3]])[1]},
         'example-1.5': {2:cofactors(r'\operatorname{adj}A',[[7,7,-7],[-1,11,7],[11,5,7]])[1]},
@@ -468,7 +459,7 @@ def extra_steps():
                                  "i-ஆம் நிரை i-ஆம் நிரலாகிறது. மாற்று அணியின் i-ஆம் நிரை, j-ஆம் நிரலை நீக்குவது மூல அணியின் i-ஆம் நிரல், j-ஆம் நிரையை நீக்குவதற்குச் சமம். சிற்றணிக்கோவையின் மதிப்பும் குறியும் மாறா.",
                                  r'A^T=A,\quad C_{ij}(A^T)=C_{ji}(A)')]},
         'example-1.8': {1:[*inverse('A',[[2,9],[1,7]]),transfer('(A^{-1})',[[7,-9],[-1,2]],r'\dfrac15')],
-                        2:[transfer('A',[[2,9],[1,7]])]},
+                        2:[transfer('A',[[2,9],[1,7]]),*inverse('(A^T)',[[2,1],[9,7]])]},
         'example-1.11': {1:[transfer('A',[[r'\cos\theta',r'-\sin\theta'],[r'\sin\theta',r'\cos\theta']])],
                          2:[block("The dot products of a row with itself are one. Products of different rows cancel.",
                                   "ஒரு நிரையை அதே நிரையுடன் புள்ளிப் பெருக்கல் செய்தால் ஒன்று கிடைக்கும். வெவ்வேறு நிரைகளின் புள்ளிப் பெருக்கற்பலன் பூச்சியம்.",
@@ -483,7 +474,7 @@ def extra_steps():
         block("The unknown is on the left. Multiply on the right by the inverse of the given factor. Check the result in the original order.",
               "தெரியாத அணி இடப்புறம் உள்ளது. கொடுத்த காரணியின் நேர்மாற்றால் வலப்புறம் பெருக்குக. மூல வரிசையில் விடையைச் சரிபார்க்க.",
               r'A=6I_2M^{-1}=6\left(\dfrac16\right)'+matrix([[4,2],[-1,1]])),
-        multiply('AM',[[4,2],[-1,1]],[[1,-2],[1,4]],result='=6I_2',indexed=True)]}
+        multiply('AM',[[4,2],[-1,1]],[[1,-2],[1,4]],result='=6I_2')]}
     extra['ex1.8-q5']={1:[block(
         "Subtract matching entries. To compare the result with the choices, calculate the inverse and look for a common factor.",
         "ஒத்த இடங்களிலுள்ள உறுப்புகளைக் கழிக்க. விடைகளை ஒப்பிட நேர்மாற்றைக் கணக்கிட்டுப் பொதுக் காரணியைக் காண்க.",
@@ -494,17 +485,17 @@ def extra_steps():
         "இரண்டாவதாகக் கொடுத்த அணியை M என்க. M-இன் நேர்மாறு A ஆகும். முதலில் கொடுத்த பெருக்கற்பலனில் நேர்மாறுகள் எதிர் வரிசையில் உள்ளன.",
         r'M=A^{-1},\quad M^{-1}=A',r'(AB)^{-1}A=B^{-1}(A^{-1}A)=B^{-1}'),
         *inverse('M',[[1,-1],[-2,3]]),
-        multiply(r'B^{-1}=(AB)^{-1}A',[[12,-17],[-19,27]],[[3,1],[2,1]],indexed=True)]}
+        multiply(r'B^{-1}=(AB)^{-1}A',[[12,-17],[-19,27]],[[3,1],[2,1]])]}
     extra['ex1.8-q16']={1:[block(
         "The nonzero determinant ensures the inverse exists. Multiply both sides on the right by A to isolate the scalar times the identity.",
         "அணிக்கோவை பூச்சியமற்றதால் நேர்மாறு உண்டு. மாறிலியையும் அலகணியையும் ஒரு பக்கம் பெற இருபுறமும் வலப்புறம் A-ஆல் பெருக்குக.",
         r'\det A=2(-2)-3(5)=-19\ne0',r'\lambda(A^{-1}A)=A^2'),
-        multiply('A^2',[[2,3],[5,-2]],[[2,3],[5,-2]],indexed=True)]}
+        multiply('A^2',[[2,3],[5,-2]],[[2,3],[5,-2]])]}
     extra['ex1.8-q17']={1:[block(
         "The adjoint of a product reverses the order. Use the given adjoint of B on the left, then the adjoint of A.",
         "பெருக்கற்பலனின் சேர்ப்பு அணியில் வரிசை மாறும். இடப்புறம் B-இன் சேர்ப்பு அணியையும் வலப்புறம் A-இன் சேர்ப்பு அணியையும் பயன்படுத்துக.",
         r'\operatorname{adj}(AB)=\operatorname{adj}(B)\operatorname{adj}(A)'),
-        multiply(r'\operatorname{adj}(AB)',[[1,-2],[-3,1]],[[2,3],[4,-1]],indexed=True)]}
+        multiply(r'\operatorname{adj}(AB)',[[1,-2],[-3,1]],[[2,3],[4,-1]])]}
     coeff = [[2,-1,1],[-1,2,-1],[1,-1,2]]
     extra['ex1.8-q24']={1:[block(
         "The inverse condition gives four times the identity. Entry (1, 3) must vanish. Use it to find x, then check all entries.",
@@ -517,7 +508,7 @@ def extra_steps():
                                   "நிரை நிரல் மாற்றத்தால் மூன்றாம் நிரை இரண்டாம் நிரலின் இணைக்காரணி சேர்ப்பு அணியின் இரண்டாம் நிரை மூன்றாம் நிரலுக்கு மாறும்.",
                                   r'a_{23}=\dfrac{C_{32}}{\det A}')]}
     left, right = [[-5,1,3],[7,1,-5],[1,-1,1]], [[1,1,2],[3,2,1],[2,1,3]]
-    extra['ex1.3-q2']={1:[multiply('AB',left,right)],2:[multiply('BA',right,left)],
+    extra['ex1.3-q2']={1:[multiply('AB',left,right,result='=4I_3')],2:[multiply('BA',right,left,result='=4I_3')],
                         4:[multiply('X',left,[[1],[7],[2]],r'\dfrac14')]}
     for key, coeff, rhs in [
             ('3',[[1,3],[1,9]],[[19800],[23400]]),
@@ -527,7 +518,7 @@ def extra_steps():
         det = sum(x*y for x,y in zip(coeff[0],transpose(adj)[0]))
         extra['ex1.3-q'+key]={3:inverse('A',coeff),
                               4:[multiply('X=A^{-1}B',adj,rhs,rf'\dfrac1{{{det}}}')]}
-    extra['example-1.24']={1:[multiply('AB',a,b),multiply('BA',b,a)]}
+    extra['example-1.24']={1:[multiply('AB',a,b,result='=8I_3'),multiply('BA',b,a,result='=8I_3')]}
     for key, coefficients, constants in [
             ('i',[[2,5],[1,2]],[-2,-3]), ('ii',[[2,-1],[3,2]],[8,-2]),
             ('iii',[[2,3,-1],[1,1,1],[3,-1,-1]],[9,9,-1]),
@@ -543,8 +534,8 @@ def extra_steps():
     extra['ex1.8-q7']={1:[block(
         "Only the bottom entry of column three contributes. Delete its row and column. The signed minor multiplies that entry. The given determinant must be squared because the order is three.",
         "மூன்றாம் நிரலின் கடைசி உறுப்பு மட்டுமே பூச்சியமற்றது. அதன் நிரையையும் நிரலையும் நீக்கிக் கிடைக்கும் சிற்றணிக்கோவையை உரிய குறியுடன் அந்த உறுப்பால் பெருக்குக. அணி மூன்றாம் வரிசை என்பதால் கொடுத்த அணிக்கோவையின் வர்க்கத்தை எடுக்க வேண்டும்.",
-        r'C_{33}=(-1)^{3+3}\begin{vmatrix}1&x\\1&3\end{vmatrix}=3-x',
-        r'|P|=(-2)C_{33}=|A|^{3-1}=4^2',r'3-x=-8,\quad x=3+8=11')]}
+        r'|P|=-2\begin{vmatrix}1&x\\1&3\end{vmatrix}=-2(3-x)',
+        r'-2(3-x)=|A|^{3-1}=4^2',r'3-x=-8,\quad x=3+8=11')]}
     u,v=[[1,-1],[0,1]],[[1,0],[0,2]]
     extra['ex1.8-q9']={1:[
         block("The inverse reverses the order, so the adjoints occur in reverse order too. To disprove the printed order, take two invertible matrices with determinants one and two.",
@@ -573,15 +564,6 @@ def extra_steps():
         r'=1(1-1)-s(-c-s)-c(c+s)',r'=s(c+s)-c(c+s)=(s-c)(s+c)',
         r'\sin^2\theta-\cos^2\theta=-\cos(2\theta)',
         r'0\le2\theta\le2\pi,\quad 2\theta=\frac\pi2,\frac{3\pi}2')]}
-    for part in ('i','ii'):
-        extra['ex1.7-q2-'+part]={1:[block(
-            "Delete row one and each column in turn. Multiply the three minors by the corresponding entries with alternating signs. A nonzero determinant gives three pivots, so no variable is free in the homogeneous system.",
-            "முதல் நிரையையும் ஒவ்வொரு நிரலையும் முறையே நீக்குக. மூன்று சிற்றணிக்கோவைகளையும் உரிய உறுப்புகளால் மாறி வரும் குறிகளுடன் பெருக்குக. அணிக்கோவை பூச்சியமற்றால் மூன்று முன்னணி உறுப்புகள் கிடைக்கும். எனவே சமப்படித்தான தொகுப்பில் கட்டற்ற மாறி இல்லை.",
-            r'M_{11}=\begin{vmatrix}3&\lambda\\1&2\end{vmatrix}=3(2)-\lambda(1)=6-\lambda',
-            r'M_{12}=\begin{vmatrix}4&\lambda\\2&2\end{vmatrix}=4(2)-\lambda(2)=8-2\lambda',
-            r'M_{13}=\begin{vmatrix}4&3\\2&1\end{vmatrix}=4(1)-3(2)=-2',
-            r'\det A=M_{11}-M_{12}+3M_{13}',
-            r'=6-\lambda-8+2\lambda-6=\lambda-8')]}
     extra['ex1.7-q1-i']={2:[block(
         "Multiply the first reduced equation by three and the second by two. Adding cancels y. Use the first equation again to recover y.",
         "சுருக்கிய முதல் சமன்பாட்டை மூன்றாலும் இரண்டாவதை இரண்டாலும் பெருக்குக. கூட்டினால் y நீங்கும். முதல் சமன்பாட்டில் மீண்டும் பதிலிட்டு y காண்க.",
@@ -597,7 +579,7 @@ def extra_steps():
         r'|A|=\pm3\ne0',r'A^{-1}=\frac{\operatorname{adj}A}{|A|}')]}
     a,b = [[0,-3],[1,4]],[[-2,-3],[0,-1]]
     extra['example-1.9']={
-        1:[multiply('AB',a,b,indexed=True),*inverse('(AB)',[[0,3],[-2,-7]])],
+        1:[multiply('AB',a,b),*inverse('(AB)',[[0,3],[-2,-7]])],
         2:[*inverse('A',a),*inverse('B',b),
            multiply(r'B^{-1}A^{-1}',[[-1,3],[0,-2]],[[4,3],[-1,0]],r'\frac16')]}
     a = [[4,3],[2,5]]
@@ -657,23 +639,23 @@ def extra_steps():
         ('example-1.25',1,[[1,-1,0],[2,3,4],[0,1,2]],[3,17,7]),
         ('example-1.26',2,[[100,10,1],[400,20,1],[1600,40,1]],[8,16,22]),
     ):
-        work = cramer_steps(coefficients,rhs,'123')
+        work = cramer_steps(coefficients,rhs,'123',['x_1','x_2','x_3'] if stage == 1 else 'abc')
         extra[key] = {stage: [block(
             "Keep the coefficient columns in the order of the unknowns. For each numerator replace just the corresponding column by the constants.",
             "மாறிகளின் வரிசையிலேயே கெழு நிரல்களை அமைக்க. ஒவ்வொரு தொகுதிக்கும் அதற்குரிய நிரலை மட்டும் மாறிலிகளால் மாற்றுக.",
             'B='+matrix([[v] for v in rhs])),
             *(work[i][0] for i in range(1,5))], stage+1: work[5]}
-    extra['example-1.26'][3].append(block(
-        "The columns correspond to the quadratic, linear and constant terms in that order. Divide before evaluating the height at the boundary.",
-        "நிரல்கள் முறையே இருபடி உறுப்பு, ஒருபடி உறுப்பு, மாறிலிக்கு உரியவை. எல்லைக்கோட்டில் உயரம் காணும் முன் விகிதங்களைக் கணக்கிடுக.",
-        r'a=\frac{100}{-6000}=-\frac1{60}',
-        r'b=\frac{-7800}{-6000}=\frac{13}{10}',
-        r'c=\frac{20000}{-6000}=-\frac{10}{3}'))
-    extra['example-1.38']={2:[block(
-        "The first row after addition has three equal entries. Factor this common value out without dividing by it, since it might be zero. A zero determinant leaves a free variable in this homogeneous system.",
-        "கூட்டிய பின் முதல் நிரையின் மூன்று உறுப்புகளும் சமம். பொதுக் காரணி பூச்சியமாகவும் இருக்கலாம் என்பதால் அதனால் வகுக்காமல் வெளியே எடுக்க. இச்சமப்படித்தான தொகுப்பில் அணிக்கோவை பூச்சியமானால் கட்டற்ற மாறி உண்டு.",
-        r'(3\lambda-8)+3+3=3\lambda-2',
-        r'(3\lambda-8)-3=3\lambda-11')]}
+        extra[key][stage][-1]['replaceCount'] = 1
+        ratios = extra[key][stage+1][0]
+        ratios['replaceCount'] = 1
+    extra['example-1.26'][3].extend([
+        dict(block("Substitute the coefficients into the path equation. Evaluate the height in metres at the boundary.",
+                   "பாதையின் சமன்பாட்டில் கெழுக்களைப் பிரதியிடுக. எல்லைக்கோட்டில் உயரத்தை மீட்டரில் கணக்கிடுக.",
+                   r'y=ax^2+bx+c',r'y=-\frac1{60}x^2+\frac{13}{10}x-\frac{10}{3}',
+                   r'y(70)=-\frac{70^2}{60}+\frac{13}{10}(70)-\frac{10}{3}',
+                   r'=-\frac{4900}{60}+91-\frac{10}{3}',r'=\frac{-245+273-10}{3}=6\,\mathrm{m}'),at=1),
+        dict(block("Under the stated assumptions the ball passes six metres above the boundary, beyond the fielder’s reach. The six runs give Chennai Super Kings the win.",
+                   "வினாவின் நிபந்தனைகளின்படி பந்து எல்லைக்கோட்டிற்கு ஆறு மீட்டர் மேலே செல்கிறது. களத்தடுப்பாளரால் அதைப் பிடிக்க இயலாது. ஆறு ஓட்டங்கள் பெற்று சென்னை சூப்பர் கிங்ஸ் அணி வெற்றி பெறுகிறது.",r'6\,\mathrm{m}>0'),at=1)])
     from edition2025.guru_complex import additions
     from edition2025 import ch1_equations
     from edition2025.neon_ch1 import extend
@@ -681,4 +663,6 @@ def extra_steps():
     extend(extra)
     from edition2025 import ch1_supplement
     ch1_supplement.extend(extra)
+    from edition2025.ch1_review import reconcile
+    reconcile(extra)
     return {prefix+key: value for key,value in extra.items()} | additions()

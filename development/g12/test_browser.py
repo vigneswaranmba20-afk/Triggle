@@ -168,7 +168,12 @@ def run(build,shots):
             entries = p.locator('.exercise-grid .link')
             assert entries.locator('.g12-question-icon[data-chapter="1"]').count() == entries.count()
             sample = 'g12-ch1-ex1.6-q2-ii'
-            p.locator(f'a[href="#{sample}"]').tap()
+            expect(entries).to_have_count(6)  # four independent systems and two case groups
+            p.locator('a[href="#g12-ch1-ex1.6-q2-i"]').tap()
+            expect(p.locator('.case-links a')).to_have_count(3)
+            p.locator(f'.case-links a[href="#{sample}"]').tap()
+            expect(p.locator('[data-case="ii"][aria-current]')).to_be_in_viewport()
+            expect(p.locator('.answer')).to_have_count(1)
             assert p.locator('.question-heading .g12-difficulty[data-level="hard"]').inner_text() == 'Hard'
             solution = open_detailed_solution(p, sample, overlays)
             p.locator('#language').tap()
@@ -188,6 +193,10 @@ def run(build,shots):
                     p.evaluate('(id)=>location.hash=id',r['id'])
                     p.wait_for_function('(id)=>document.querySelector("main").dataset.route===id',arg=r['id'])
                     label = r['key'].replace('-', '(') + (')' if '-' in r['key'] else '')
+                    if r.get('caseParent'):
+                        expect(p.locator('[data-case][aria-current]')).to_have_attribute('data-case',r['key'].split('-')[1])
+                        assert p.locator('h1').inner_text().endswith(r['key'].split('-')[0])
+                        p.locator('.vp-toggle [data-mode=exam]').click()
                     assert p.locator('h1').inner_text().endswith(label), r['id']
                     open_detailed_solution(p, r['id'], overlays)
                     assert p.locator('.answer').inner_text().strip()

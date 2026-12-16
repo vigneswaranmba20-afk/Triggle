@@ -7,19 +7,7 @@ def extend(extra):
     def add(key, step, *blocks):
         extra.setdefault(key, {}).setdefault(step, []).extend(blocks)
 
-    for part in ('i', 'ii'):
-        add('ex1.7-q2-'+part, 2, block(
-            "Clarification. Zero always solves all three homogeneous equations. Only the zero solution means uniqueness. When the determinant is nonzero, left multiplication by the inverse forces this.",
-            "விளக்கம். மூன்று சமப்படித்தான சமன்பாடுகளுக்கும் பூச்சியத் தீர்வு எப்போதும் உண்டு. தனித்தன்மைக்கு வெளிப்படைத் தீர்வு மட்டுமே இருக்க வேண்டும். அணிக்கோவை பூச்சியமில்லை எனில் இடப்புறம் நேர்மாற்றால் பெருக்கினால் இதைப் பெறலாம்.",
-            r'\lambda\ne8\ \Rightarrow\ X=A^{-1}AX=A^{-1}O=O'),
-            block("At eight subtract the first equation from the third, then substitute in the first. Choose z equal to one and test each equation. This second solution rules out uniqueness.",
-                  "மதிப்பு எட்டு எனில் மூன்றாம் சமன்பாட்டிலிருந்து முதலாவதைக் கழித்து, கிடைத்ததை முதல் சமன்பாட்டில் பிரதியிடுக. z-க்கு ஒன்று எனக் கொண்டு ஒவ்வொரு சமன்பாட்டையும் சரிபார்க்க. இவ்விரண்டாம் தீர்வால் தனித்தன்மை இல்லை.",
-                  r'\lambda=8:\quad x-z=0\Rightarrow x=z', r'y=-x-3z=-4z',
-                  r'z=1\Rightarrow (x,y,z)=(1,-4,1)',
-                  '1-4+3=0', '4-12+8=0', '2-4+2=0'))
-
     families = {
-        ('ex1.6-q2-iii', 3): ('-2t+(1+t)+t=1', 't-2(1+t)+t=-2', 't+(1+t)-2t=1'),
         ('ex1.6-q1-ii', 4): (r'10y=5t-1,\quad 10x=10+3(5t-1)-20t=7-5t',
                             r'\tfrac{3(7-5t)+(5t-1)+10t}{10}=\tfrac{20}{10}=2',
                             r'\tfrac{7-5t-3(5t-1)+20t}{10}=\tfrac{10}{10}=1',
@@ -60,10 +48,6 @@ def extend(extra):
         r'\theta=\tfrac{3\pi}4:\ s=u,\quad c=-u',
         r'(x,y,z)=(2\sqrt2,-3,-1)', r'2\sqrt2-3u-u=0',
         r'-2\sqrt2 u+3-1=-2+2=0', r'2\sqrt2 u-3+1=2-2=0'))
-    add('ex1.8-q24', 1, block("The first row against column three gives the candidate. Test every entry before concluding.",
-                              "முதல் நிரையையும் மூன்றாம் நிரலையும் கொண்டு மதிப்பைக் காண்க. முடிவு செய்யும் முன் அனைத்து உறுப்புகளையும் சரிபார்க்க.",
-                              '-2-x+3=0\\Rightarrow x=1'),
-        multiply('A(4B)', [[2,-1,1],[-1,2,-1],[1,-1,2]], [[3,1,-1],[1,3,1],[-1,1,3]], result='=4I_3'))
     add('example-1.15', 2, block(
         "Check both dependencies entry by entry. The row relation leaves at most two independent rows.",
         "இரு சார்புகளையும் உறுப்பு வாரியாகச் சரிபார்க்க. நிரைகளின் தொடர்பால் அதிகபட்சம் இரு நிரைகளே சார்பற்றவை.",
@@ -84,9 +68,9 @@ def extend(extra):
         '2^2=4,\\quad(-3)^2=9,\\quad6^2=36'))
     # Place checks after the solution, using the original step's equation count.
     for key, step, count, length in (
-        ('ex1.6-q2-iii',3,1,4), ('ex1.6-q1-ii',4,1,3), ('ex1.6-q1-iv',3,1,2),
+        ('ex1.6-q1-ii',4,1,3), ('ex1.6-q1-iv',3,1,2),
         ('example-1.30',2,1,1), ('example-1.31',2,1,1), ('example-1.36',2,1,1),
-        ('ex1.8-q11',1,4,2), ('ex1.8-q22',1,1,3), ('ex1.8-q24',1,2,2),
+        ('ex1.8-q11',1,4,2), ('ex1.8-q22',1,1,3),
         ('example-1.11',2,1,1),
     ):
         for note in extra[key][step][-count:]:
@@ -133,5 +117,5 @@ def extend(extra):
         ('ii', [[1,-1,0],[1,0,-1],[6,-2,-3]], [[-2,-3,1],[-3,-3,1],[-2,-4,1]]),
         ('iii', [[1,2,3],[2,5,3],[1,0,8]], [[-40,16,9],[13,-5,-3],[5,-2,-1]]),
     ):
-        product = multiply('AA^{-1}', a, inv, result='=I_'+str(len(a)), indexed=True)
+        product = multiply('AA^{-1}', a, inv, result='=I_'+str(len(a)))
         add('ex1.2-q3-'+part, 3, dict(product, at=1, replaceCount=0))
