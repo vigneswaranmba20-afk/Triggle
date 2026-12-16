@@ -30,6 +30,19 @@ class Fresh(Silent):
         super().end_headers()
 
 
+def wait_for_candidate(page):
+    # wait_for_function treats a returned Promise itself as truthy. Poll the
+    # resolved worker state so slow installs cannot bypass the deferral check.
+    page.evaluate("""async () => {
+        const registration = await navigator.serviceWorker.ready;
+        const deadline = Date.now() + 30000;
+        while (!registration.waiting) {
+            if (Date.now() >= deadline) throw Error('No staged update waiting for consent');
+            await new Promise(resolve => setTimeout(resolve, 100));
+        }
+    }""")
+
+
 def run(bundle):
     with tempfile.TemporaryDirectory() as scratch:
         root=Path(scratch)/'site'/'g12-preview'
@@ -73,7 +86,7 @@ def run(bundle):
                     }""")
                 worker.write_text(current)
                 p.evaluate('async()=>{const r=await navigator.serviceWorker.ready;await r.update();}')
-                p.wait_for_function("async()=>!!(await navigator.serviceWorker.ready).waiting")
+                wait_for_candidate(p)
                 expect(p.locator('#deep')).to_have_attribute('open', '')
                 expect(p.locator('main')).to_have_attribute('data-route', fallback)
                 # A Detailed lesson is not a reload boundary. Exit first.
@@ -139,7 +152,7 @@ def run(bundle):
                 ctx.set_offline(True)
                 worker.write_text(current)
                 ctx.set_offline(False)
-                grid.wait_for_function("async()=>!!(await navigator.serviceWorker.ready).waiting")
+                wait_for_candidate(grid)
                 expect(peer.locator('#deep')).to_have_attribute('open','')
                 peer.close()
                 # Leave time for both interaction cooldowns. Neither a peer
