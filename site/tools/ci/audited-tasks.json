@@ -784,7 +784,7 @@
     },
     "node site/tools/test_exam_papers_browser.cjs": {
       "command": "node site/tools/test_exam_papers_browser.cjs",
-      "fingerprint": "3d367c529c974fb37f4b0cdfe32da68933610638d0f14691996d087348c27585"
+      "fingerprint": "cd27e8a92761083f228cc2885ebba5b51f27ca01f3fcfabeceb8e64955c4f8b5"
     },
     "node site/tools/test_g9_ch5_coordinate_figures_browser.cjs": {
       "command": "node site/tools/test_g9_ch5_coordinate_figures_browser.cjs",
