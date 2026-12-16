@@ -58,6 +58,7 @@ node --input-type=module --check < "$G12_STAGE"/_worker.js
 # Auth tests use the actual split release. Existing all-chapter regression
 # fixtures run only on loopback and must match the full teacher payload.
 python3 development/g12/build.py --curriculum-check "$G12_STAGE/qa-reader"
+rm -f "$G12_STAGE"/qa-reader/{.g12-preview,.infinity-review,.prism-fusion-review}
 for asset in questions.json socrates-ch6-data.js infinity-content.js prism-fusion-lessons.js; do
   cmp "$G12_STAGE/qa-reader/$asset" "$G12_STAGE/site/g12-preview/teacher/$asset"
 done

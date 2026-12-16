@@ -386,10 +386,14 @@ async function runUnitAndSecurityChecks(worker) {
 }
 
 async function runBrowserChecks(worker) {
+  const {verifyReview,database}=await import('./test_review.mjs');
+  const reviewDB=database(await fs.readFile(new URL('review.sql',import.meta.url),'utf8'));
   let mode = 'LOCKED';
   worker.resetRateLimitsForTest();
   const host = await startWorkerServer(releaseRoot, worker, () => ({
     G12_ACCESS_MODE: mode,
+    G12_REVIEW_DB: reviewDB,
+    GRADE12_REVIEW_PASSWORD: TEST_CODE,
     G12_ACCESS_CODE: TEST_CODE,
     G12_SESSION_SECRET: TEST_SECRET,
     G12_RATE_LIMIT_MAX: '5',
@@ -398,7 +402,6 @@ async function runBrowserChecks(worker) {
   const opts = launchOptions();
   const browser = await chromium.launch(opts.executablePath ? opts : { ...opts, channel: 'chromium' });
   try {
-    const {verifyReview}=await import('./test_review.mjs');
     await verifyReview({worker,root:releaseRoot,serve:startWorkerServer,browser,shots:shotDir,secret:TEST_SECRET,study:checkFinalStudyRoutes});
     // A. Homepage Grade 12 Development Status card (EN & TA) + Password Gate + Auth Flow + Mobile viewports.
     const viewports = [

@@ -3,7 +3,7 @@ import { randomBytes } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
 
-function database(schema) {
+export function database(schema) {
   const sql=new DatabaseSync(':memory:');
   sql.exec(schema);
   return {
@@ -48,6 +48,11 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
     page.on('pageerror',e=>{errors.push(e.message);console.error(e.message)});
     page.setDefaultTimeout(8000);
     const capture=async name=>{if(shots)await page.screenshot({path:shots+'/'+name+'.png'})};
+    await page.goto(host.origin+'/site/');
+    await page.evaluate(async()=>{
+      await (await caches.open('samacheer-g12-preview-legacy')).put('/site/g12-preview/questions.json',new Response('old'));
+      await (await caches.open('junior-sentinel')).put('/sentinel',new Response('keep'));
+    });
     await page.goto(base);
     await page.locator('.chapter-hub-card').first().waitFor();
     assert.equal(await page.locator('.chapter-hub-card .g12-locked').count(),11);
@@ -70,6 +75,10 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
       }
       await page.goto(base+'#g12-ch1-ex1.1-q1-i');
       await page.locator('.answer .katex').first().waitFor();
+      await page.locator('.vp-toggle [data-mode="detailed"]').click();
+      assert.equal(await page.locator('.question-heading .g12-reviewed').count(),1);
+      await capture('detailed-'+lang);
+      await page.locator('.vp-toggle [data-mode="exam"]').click();
       for(const width of [320,390,412]){
         await page.setViewportSize({width,height:844});
         assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
@@ -115,6 +124,13 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
     await page.goto(base+'#chapter-1');
     await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
     assert(await page.evaluate(async()=> (await caches.keys()).filter(k=>k.startsWith('samacheer-g12-preview-')).length===1));
+    assert(await page.evaluate(async()=>{
+      const names=await caches.keys();
+      const cache=await caches.open(names.find(n=>n.startsWith('samacheer-g12-preview-')));
+      const rows=await (await cache.match('/site/g12-preview/questions.json')).json();
+      return !names.includes('samacheer-g12-preview-legacy') && names.includes('junior-sentinel') &&
+        rows.every(q=>q.chapter===1) && !(await cache.keys()).some(r=>r.url.includes('/teacher/'));
+    }));
     await context.setOffline(true);
     await page.reload();
     await page.locator('.chapter-block').waitFor();

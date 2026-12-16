@@ -898,7 +898,7 @@ async function reviewRequest(request, env, url, now, publicMode) {
     }
     return response;
   }
-  if (endpoint && url.pathname.endsWith('/status') && request.method === 'GET') {
+  if (endpoint && url.pathname.endsWith('/status') && ['GET','HEAD'].includes(request.method)) {
     const session = valid && await db.prepare('SELECT expires FROM sessions WHERE id=? AND expires>?').bind(id, now).first();
     return jsonResponse({authenticated: !!session, remaining: session ? session.expires-now : 0});
   }
