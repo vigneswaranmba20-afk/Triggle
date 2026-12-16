@@ -88,7 +88,7 @@
       return '<a href="'+escapeHtml(routeHref({class:entry.grade,chapter:c.id}))+'" class="discover-chapter" data-chapter="'+escapeHtml(c.id)+'">'+
         '<span class="chapter-hub-top">'+
         (emblem?'<span class="ver-emblem" aria-hidden="true">'+emblem+'</span>':'')+
-        '<span class="discover-card-arrow" aria-hidden="true">'+(window.TriggleGlyph?.icon('next')||'→')+'</span></span>'+
+        '<span class="discover-card-arrow" aria-hidden="true">'+(window.TriggleGlyph?.icon('chevron')||'›')+'</span></span>'+
         '<span class="discover-chapter-number">'+escapeHtml(t.chapter)+' '+c.number+'</span>'+
         '<strong>'+escapeHtml(tr(c.title))+'</strong>'+
         (count?'<small class="discover-chapter-meta">'+escapeHtml(t.concepts(count))+'</small>':'')+'</a>';
@@ -104,7 +104,7 @@
       }
       return `<a href="${escapeHtml(routeHref({class:g.grade}))}" data-grade="${g.grade}" class="discover-grade discover-grade-${g.grade}">
         <span class="home-atlas-number" aria-hidden="true">${g.grade}</span>
-        <span class="home-atlas-arrow" aria-hidden="true">↗</span>
+        <span class="home-atlas-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></span>
         <span class="home-grade-label">${escapeHtml(t.class)} <b>${g.grade}</b></span>
         <span class="home-chapter-count">${g.chapters.length} ${escapeHtml(t.homeChapterCount)}</span>
       </a>`;
@@ -127,7 +127,7 @@
           grades.find(entry => entry.grade === 12)?.chapters.length;
         return `<a class="discover-grade discover-grade-12 g12-preview-entry" href="${href}">
           <span class="home-atlas-number" aria-hidden="true">12</span>
-          <span class="home-atlas-arrow" aria-hidden="true">↗</span>
+          <span class="home-atlas-arrow" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></span>
           <span class="home-grade-label">${t.class} <b>12</b></span>
           <span class="home-chapter-count">${chapterCount === undefined ? '' : chapterCount + ' ' + t.homeChapterCount}</span>
         </a>`;
@@ -171,7 +171,7 @@
       const g=visibleGrades.find(x=>x.grade===grade)||visibleGrades[0];
       body='<div data-study="directory"><header class="discover-class-header">'+
         '<h1><button type="button" class="discover-class-switch" data-switch-class aria-controls="discover-class-options" aria-expanded="false" aria-label="'+escapeHtml(t.class+' '+g.grade+' '+t.mathematics+' · '+t.chooseClass)+'">'+
-        escapeHtml(t.class)+' '+g.grade+' '+escapeHtml(t.mathematics)+' <span aria-hidden="true">⌄</span></button></h1>'+
+        escapeHtml(t.class)+' '+g.grade+' '+escapeHtml(t.mathematics)+' <span aria-hidden="true">'+(window.TriggleGlyph?.icon('down')||'')+'</span></button></h1>'+
         '<span class="discover-class-count">'+g.chapters.length+' '+escapeHtml(t.chapterCount)+'</span></header>'+
         '<div id="discover-class-options" class="discover-class-options" role="group" aria-label="'+escapeHtml(t.chooseClass)+'" hidden>'+
         visibleGrades.map(option=>'<button type="button" class="discover-class-option'+(option.grade===g.grade?' is-current':'')+'" data-grade="'+option.grade+'" aria-pressed="'+(option.grade===g.grade)+'">'+escapeHtml(t.class)+' '+option.grade+'</button>').join('')+

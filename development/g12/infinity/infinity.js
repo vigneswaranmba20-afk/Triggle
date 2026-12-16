@@ -65,18 +65,18 @@ window.InfinityReview = (() => {
     const paths = el('div', '', 'hub-tiles study-paths');
     const conceptsTile = hubTile('concepts-' + chapter, BOOK_ICON, T('Concepts', 'கருத்துகள்'),
       T(count + ' concepts', count + ' கருத்துகள்'));
-    const examplesTile = exampleCount ? hubTile('examples-' + chapter, BOOK_ICON,
+    const examplesTile = exampleCount ? hubTile('examples-' + chapter, TriggleGlyph.icon('papers'),
       T('Worked Examples', 'தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்'),
       T(exampleCount + ' examples', exampleCount + ' எடுத்துக்காட்டுகள்')) : null;
     const practiceTile = hubTile(route(chapter), CHECKLIST_ICON, T('MCQ Practice', 'பலவுள் தெரிவுப் பயிற்சி'),
       questionCount(practiceCount));
-    if(window.G12Review&&!G12Review.teacher)conceptsTile.querySelector('small')?.replaceChildren(G12Review.badge(false,true));
+    if(window.G12Review&&!G12Review.teacher)conceptsTile.querySelector('small')?.replaceChildren(G12Review.lockIcon());
     conceptsTile.classList.add('study-concepts');
     if (examplesTile) examplesTile.classList.add('study-examples');
     practiceTile.classList.add('study-practice');
     paths.append(conceptsTile);
     if (window.TriggleStudy) {
-      const revisionTile = hubTile('', BOOK_ICON, T('Formulas & Revision', 'சூத்திரங்களும் மீள்பார்வையும்'), '');
+      const revisionTile = hubTile('', TriggleGlyph.icon('sigma'), T('Formulas & Revision', 'சூத்திரங்களும் மீள்பார்வையும்'), '');
       revisionTile.href = './revision/index.html?grade=12&chapter=' + chapter + '&lang=' + lang;
       paths.append(revisionTile);
     }
@@ -755,7 +755,8 @@ window.InfinityReview = (() => {
       if (!lengths.includes(limit)) limit = 'all';
       const active = filterValues.filter(control => control.value).length;
       filterHeading.textContent = T('Filters', 'வடிகட்டிகள்') + (active ? ' (' + active + ')' : '');
-      const filterIcon = el('span', '☷', 'study-filter-icon');
+      const filterIcon = Jade.glyph('filter');
+      filterIcon.classList.add('study-filter-icon');
       filterIcon.setAttribute('aria-hidden', 'true');
       filterHeading.prepend(filterIcon);
       reset.disabled = !active;
@@ -1053,8 +1054,10 @@ window.InfinityReview = (() => {
     toolbar.classList.add('practice-toolbar');
 
     const list = el('div', '', 'practice-questions');
-    const previous = button(T('← Previous', '← முந்தையது'), () => moveTo(state.index - 1));
-    const next = button(T('Next →', 'அடுத்தது →'), () => moveTo(state.index + 1));
+    const previous = button(T('Previous', 'முந்தையது'), () => moveTo(state.index - 1));
+    const next = button(T('Next', 'அடுத்தது'), () => moveTo(state.index + 1));
+    previous.prepend(Jade.glyph('previous'));
+    next.append(Jade.glyph('next'));
     const navigation = el('nav', '', 'practice-navigation');
     navigation.setAttribute('aria-label', T('Question navigation', 'வினா வழிசெலுத்தல்'));
     const center = el('div', '', 'practice-rail-center');

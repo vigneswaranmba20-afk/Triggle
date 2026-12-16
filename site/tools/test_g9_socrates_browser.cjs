@@ -262,7 +262,14 @@ async function checkZenPilot(openPage,base) {
         assert.equal(await cards.count(),35,'all examples preserved');
         assert.equal(await cards.locator('.hub-example-icon svg').count(),35,'solved-problem vector icons');
         assert.equal(await cards.locator('.hub-example-difficulty').count(),35,'difficulty labels preserved');
-        assert.equal(await page.locator('.hub-example-grid').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length),3,'compact example grid');
+        assert.equal(await page.locator('.hub-example-grid').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length),2,'two example columns on phones');
+        assert.equal(await page.locator('.hub-example-card:visible').count(),12,'first page');
+        await page.locator('.lesson-container').evaluate(node=>node.scrollTop=node.scrollHeight);
+        await page.waitForFunction(()=>document.querySelector('.hub-example-card:nth-child(12)').getBoundingClientRect().bottom
+          <=document.querySelector('.jade-pager').getBoundingClientRect().top);
+        await page.locator('.jade-pages button').last().click();
+        await page.waitForFunction(()=>document.querySelector('.lesson-container').scrollTop===0);
+        assert(await cards.nth(12).isVisible(),'second page starts at example thirteen');
         assert(await page.locator('#homeBtn').isVisible(),'Home remains reachable');
         assert(await page.locator('.hub-back-menu').isVisible(),'chapter breadcrumb remains reachable');
         await fits('example index');

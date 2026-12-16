@@ -143,7 +143,7 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
         shutil.copyfile(assets/'vendor/katex'/name,out/'vendor/katex'/name)
     for p in (assets/'vendor/katex/fonts').glob('*.woff2'):
         shutil.copyfile(p,out/'vendor/katex/fonts'/p.name)
-    for name in ['matrix-core.js','matrix-concepts.js','matrix-concepts.css','g12-question-header.js','g12-question-header.css']:
+    for name in ['jade.css','jade.js','ver-glyph.js','matrix-core.js','matrix-concepts.js','matrix-concepts.css','g12-question-header.js','g12-question-header.css']:
         shutil.copyfile(assets/name,out/name)
     for size in [192,512]:
         shutil.copyfile(site/f'icons/icon-{size}-v2.png',out/f'icon-{size}.png')
@@ -161,6 +161,12 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
         (ep_out/'exam-papers.css').write_text(ep_css, encoding='utf-8')
         shutil.copyfile(site/'exam-papers/exam-papers.js', ep_out/'exam-papers.js')
     (out/'questions.json').write_text(json.dumps(rows,ensure_ascii=False,separators=(',',':')))
+    entry = out/'index.html'
+    html = entry.read_text()
+    if '<script src="ver-glyph.js">' not in html:
+        html = html.replace('<script src="reader.js">', '<script src="ver-glyph.js"></script><script src="reader.js">')
+    entry.write_text(html.replace('</head>', '<link rel="stylesheet" href="jade.css"></head>')
+                     .replace('<script src="reader.js">', '<script src="jade.js"></script><script src="reader.js">'))
     if gate:
         from review_gate import partition
         partition(out, rows)

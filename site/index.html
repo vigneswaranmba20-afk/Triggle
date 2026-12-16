@@ -103,6 +103,7 @@
 })();
 </script>
 <link rel="stylesheet" href="./assets/g10-independent-practice.css?v=2">
+<link rel="stylesheet" href="./assets/jade.css">
 </head>
 <body class="ver-glyph ver-starting">
 <section id="triggleUnavailable" class="triggle-unavailable" aria-label="Samacheer Maths" hidden>
@@ -133,7 +134,7 @@
   <div class="workspace">
     <header class="appbar">
       <div class="brand-mobile"><img class="logo-brand-image" src="./icons/icon-80.png" width="40" height="40" alt=""><b lang="en" translate="no">Samacheer Maths</b></div>
-      <button type="button" id="browseBtn" class="browse-button" aria-expanded="false" aria-controls="sidebar"><span class="browse-symbol" data-ver-icon="exercises" aria-hidden="true"></span><span data-i18n="browse">Exercises</span><span id="browseChevron" aria-hidden="true">⌄</span></button>
+      <button type="button" id="browseBtn" class="browse-button" aria-expanded="false" aria-controls="sidebar"><span class="browse-symbol" data-ver-icon="exercises" aria-hidden="true"></span><span data-i18n="browse">Exercises</span><span id="browseChevron" aria-hidden="true" data-ver-icon="down"></span></button>
       <div class="appbar-actions"><a href="./index.html" id="homeBtn" class="basics-link home-link"><strong class="home-wordmark" aria-hidden="true"><img src="./icons/icon-80.png" width="40" height="40" alt=""><b lang="en" translate="no">Samacheermaths</b></strong><span class="home-icon" data-ver-icon="home" aria-hidden="true"></span> <span data-i18n="home">Home</span></a><div class="lang-switch" role="group" aria-label="Language"><button type="button" id="langEn" lang="en" class="active" aria-pressed="true">EN</button><button type="button" id="langTa" lang="ta" aria-pressed="false">தமிழ்</button></div></div>
     </header>
     <div class="lesson-container">
@@ -142,7 +143,7 @@
       <div class="status-row"><nav class="crumb" id="crumb" aria-label="Navigate class, chapter, and exercise"></nav><div class="small-total" id="gradeTotal">53 lessons</div></div>
       <main id="discoveryView" class="discovery-view" aria-label="Samacheer Maths home and chapters" tabindex="-1" hidden></main>
       <main id="chapterOverview" class="chapter-overview" aria-labelledby="chapterOverviewTitle" tabindex="-1" hidden></main>
-      <nav class="question-return" id="questionReturn" aria-label="Return to chapter or section" hidden><button type="button" id="questionReturnBtn">← Back to chapter</button></nav>
+      <nav class="question-return" id="questionReturn" aria-label="Return to chapter or section" hidden><button type="button" id="questionReturnBtn"><span aria-hidden="true" data-ver-icon="previous"></span> Back to chapter</button></nav>
       <main class="lesson-card" id="lessonCard" tabindex="-1">
         <header class="question-top">
           <div class="ver-question-identity"><span class="ver-emblem" id="questionEmblem" aria-hidden="true"></span><h1 id="questionHead">Loading lesson…</h1></div>
@@ -186,10 +187,10 @@
       </main>
     </div>
       <nav id="questionNavDock" class="page-controls" aria-label="Navigate questions" hidden>
-        <button id="previous" class="page-button" type="button"><span aria-hidden="true">←</span><span data-i18n="previous">Previous</span></button>
-        <button type="button" id="questionJump" hidden aria-label="Return to the complete question"><span aria-hidden="true">↑</span></button>
-        <div class="all-chapters-return" id="allChaptersReturn" hidden><button type="button" id="allChaptersButton" class="all-chapters-button"><span class="nav-arrow" aria-hidden="true">←</span><span data-i18n="backAllChapters">Back to all chapters</span></button></div>
-        <button id="next" class="page-button next" type="button"><span data-i18n="nextShort">Next</span><span aria-hidden="true">→</span></button>
+        <button id="previous" class="page-button" type="button"><span aria-hidden="true" data-ver-icon="previous"></span><span data-i18n="previous">Previous</span></button>
+        <button type="button" id="questionJump" hidden aria-label="Return to the complete question"><span aria-hidden="true" data-ver-icon="up"></span></button>
+        <div class="all-chapters-return" id="allChaptersReturn" hidden><button type="button" id="allChaptersButton" class="all-chapters-button"><span class="nav-arrow" aria-hidden="true" data-ver-icon="previous"></span><span data-i18n="backAllChapters">Back to all chapters</span></button></div>
+        <button id="next" class="page-button next" type="button"><span data-i18n="nextShort">Next</span><span aria-hidden="true" data-ver-icon="next"></span></button>
         <div class="page-status" aria-live="off"><span id="pageStatus">1 of 53</span><div class="page-track"><span id="pageFill"></span></div></div>
       </nav>
   </div>
@@ -226,7 +227,7 @@
       <h3 id="pathTitle">Choose</h3>
       <p id="pathHint" class="path-hint" hidden></p>
     </div>
-    <button type="button" class="dialog-close" id="pathClose" aria-label="Close navigation">✕</button>
+    <button type="button" class="dialog-close" id="pathClose" aria-label="Close navigation" data-ver-icon="close"></button>
   </header>
   <div id="pathOptions" class="path-options"></div>
 </dialog>
@@ -280,6 +281,7 @@
 <script src="./assets/socrates-study.js?v=aurora-folio-1"></script>
 <script src="./assets/origami.js?v=1"></script>
 <script src="./assets/athena.js"></script>
+<script src="./assets/jade.js"></script>
 <script src="./assets/chapter-hub.js?v=g10-ch2-top-next-20261116-1&ap-video-v3=1&ap-pairing-v1=1&minimal-concepts-v2=1&special-series=20261118-1&concept-closure=20261118-1&g10-ch3-concepts=20261119-1&g10-ch4-concepts=20261119-1&g10-ch5-concepts=20261120-1&g10-ch6-concepts=20261120-1&g9-prob-concepts=1&g9-mensuration-20261121-2&g9-top-next=20261121&discriminant-fola=4c692aa7&area-fola-m06-7b0eac21=1&g9-concept-paths-20261124=1&relations=1&trace-mensuration=9362c389c458&trace-tamil-cylinder=47a73500d847&g10-ch8-studio=1&g9geometry=20261125&textbook-order=1&ver-glyph=1&glyph-v11=1&chroma=1&diagramguard=2&study-ui=20261203&polish=1&origami=1&origami=2&eureka=1&visual-hold=1&g9-ch1-zen-pilot=1"></script><script src="./assets/worked-example-display.js?v=q-then-a-1"></script><script src="./data/textbook-exercises/g10-ch2-ex2-1-en.js?v=c46b21e19d7a"></script><script src="./data/textbook-exercises/g10-checkpoint-20261110-en.js?v=g10-menu-fix-20261111-1"></script><script src="./data/textbook-exercises/g12-ch1-ex1-1-en.js?v=katex32-20261111"></script><script src="./data/textbook-exercises/g12-ch1-ex1-2-en.js?v=katex32-20261111"></script><script src="./data/textbook-exercises/g12-ch1-ex1-3-en.js?v=katex32-20261111"></script><script src="./data/textbook-exercises/g9-ch6-frontier-2025.js?v=2025-frontier-1"></script><script src="./data/g9-clear-math.js?v=g9-math-ex31-q1q2-20261117&coordinate-frontier=1&ex31-q3q9=20261117&g9-ex32=1&g9mathfirst=1&g9lessonread=1&af10=1&g9-concept-paths-20261124=1&relations=1&exercise-display=2&ex64-tamil=1&ex71-tamil=1&ex81-tamil=1&ratio-source=1&frontier-mcq=1&frontier-answer-ta=1&frontier-plot-order=1&frontier-trig-source=1&aegis-final=1"></script><script src="./data/textbook-exercises/g10-ch2-ex2-2-en.js?v=g10ex22-20261112-q8held"></script><script src="./data/textbook-exercises/g10-ch2-trace-en.js?v=trace-g10ch2-exercises-20261115-1&frontier-salary=1"></script><script src="./data/textbook-exercises/g10-ch2-trace-2-3-to-2-6-en.js?v=trace-g10ch2-20261115-1"></script><script src="./data/textbook-exercises/g10-ch2-trace-2-7-to-2-10-en.js?v=trace-g10ch2-20261115-1"></script><script src="./data/textbook-exercises/g10-ch2-ex2-3-modular-en.js?v=g10-ex23-source-math-20261115-1"></script><script src="./data/textbook-exercises/g10-ch2-ex2-4-sequences-en.js?v=g10-ex24-sequences-20261115-1"></script><script src="./data/textbook-exercises/g10-ch2-ex2-5-ap-missing-en.js?v=g10-ex25-release-20261116-1"></script><script src="./data/textbook-exercises/g10-ch2-ex2-6-ap-sum-missing-en.js?v=g10-ex26-release-20261117-1"></script><script src="./data/textbook-exercises/g10-ch2-ex2-7-gp-missing-en.js?v=frontier-domain-1&g10-ex27-release-20261117-1&frontier-capacity-index=1"></script>
 <script src="./data/textbook-exercises/g10-ch2-ex2-8-gp-sum-missing-en.js?v=frontier-domain-1&g10-ex28-release-20261117-1"></script>
 <script src="./data/textbook-exercises/g10-ch2-ex2-9-special-series-missing-en.js?v=g10-ex29-release-20261117-1"></script><script src="./data/g10-ch2-teaching-bridges.js?v=trace-g10ch2-20261115-1"></script><script src="./data/textbook-exercises/g10-seven-recovery-20261113-en.js?v=chatgpt-math-20261113-1"></script><script src="./data/textbook-exercises/g10-ch8-ex8-1-q5-q10-en.js?v=chatgpt-math-20261113-1"></script><script src="./data/textbook-exercises/g10-ch8-ex8-1-q11-q15-en.js?v=g10-ex8-1-q11-q15-20261113-1"></script><script src="./data/textbook-exercises/g10-ch8-ex8-2-q1-q3-en.js?v=g10-ex8-2-tamil-20261122-1"></script><script src="./data/textbook-exercises/g10-ch8-ex8-2-q4-q8-en.js?v=g10-ex8-2-tamil-20261122-1-math&frontier-answer-ta=1"></script><script src="./data/textbook-exercises/g10-ch8-ex8-3-q1-q6.js?v=g10-ex8-3-20261124-1-ta-figures&frontier-answer-ta=1&g10-practice=20261202"></script><script src="./data/textbook-exercises/g10-ch8-ex8-3-q7-q13.js?v=g10-ex8-3-20261124-1-ta-figures&frontier-answer-ta=1"></script><script src="./data/textbook-exercises/g10-ch8-ex8-4.js?v=g10-ex84-1"></script><script src="./data/textbook-exercises/g10-ch8-ex8-5.js?v=g10-ex85-1"></script><script src="./data/textbook-exercises/g10-ch8-unit.js?v=g10-unit8-1"></script><script src="./data/textbook-exercises/g10-ch2-ex2-10-and-unit-en.js?v=g10-ex210-unit-release-20261118-1&frontier-capacity-index=1&g10-practice=20261202"></script><script src="./data/textbook-exercises/g10-ch3-ex3-1-complete-en.js?v=g10-ex31-release-20261118-1"></script><script src="./data/textbook-exercises/g10-ch3-ex3-2-complete-en.js?v=g10-ex32-bilingual-20261124-2"></script><script src="./data/textbook-exercises/g10-ch3-ex3-3-complete-en.js?v=bilingual-exercise-20261124"></script><script src="./data/textbook-exercises/g10-ch3-ex3-4-complete-en.js?v=bilingual-exercise-20261124&domain=20261202&g10-practice=20261202"></script><script src="./data/textbook-exercises/g10-ch3-ex3-5-complete-en.js?v=bilingual-exercise-20261124&domain=20261202&g10-practice=20261202"></script><script src="./data/textbook-exercises/g10-ch3-ex3-6-complete-en.js?v=bilingual-exercise-20261124&domain=20261202&g10-practice=20261202"></script><script src="./data/textbook-exercises/g10-ch3-ex3-7-complete-en.js?v=bilingual-exercise-20261124&g10-practice=20261202"></script><script src="./data/textbook-exercises/g10-ch3-ex3-8-complete-en.js?v=bilingual-exercise-20261124"></script><script src="./data/textbook-exercises/g10-ch3-ex3-9-complete-en.js?v=bilingual-exercise-20261124"></script><script src="./data/textbook-exercises/g10-ch3-ex3-10-complete-en.js?v=bilingual-exercise-20261124"></script><script src="./data/textbook-exercises/g10-ch3-ex3-11-complete-en.js?v=bilingual-exercise-20261124"></script><script src="./data/textbook-exercises/g10-ch3-ex3-12-complete-en.js?v=bilingual-exercise-20261124"></script><script src="./data/textbook-exercises/g10-ch3-ex3-13-complete-en.js?v=bilingual-exercise-20261124"></script><script src="./data/textbook-exercises/g10-ch3-ex3-14-complete-en.js?v=bilingual-exercise-20261124"></script><script src="./data/textbook-exercises/g10-ch3-ex3-15-complete.js?v=g10-ex315-release-20261124-1"></script>

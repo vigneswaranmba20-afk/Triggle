@@ -129,7 +129,7 @@
     explanation.append(math,extra,note);
     const controls=document.createElement('div');controls.className='g10ch2-pairing-controls';
     const previous=document.createElement('button');previous.type='button';
-    previous.textContent='← '+copy.previous;
+    previous.append(Jade.glyph('previous'),copy.previous);
     const progress=document.createElement('span');progress.className='g10ch2-pairing-progress';
     const next=document.createElement('button');next.type='button';
     controls.append(previous,progress,next);
@@ -158,7 +158,7 @@
       note.textContent=copy.notes[step];
       progress.textContent=copy.step+' '+(step+1)+' '+copy.of+' 4';
       previous.disabled=step===0;
-      next.textContent=step===3?copy.replay+' ↻':copy.next+' →';
+      next.replaceChildren(step===3?copy.replay:copy.next,Jade.glyph(step===3?'replay':'next'));
     }
     previous.addEventListener('click',()=>{if(step>0){step--;draw();}});
     next.addEventListener('click',()=>{step=(step+1)%4;draw();});
@@ -245,8 +245,8 @@
     const note=document.createElement('p');note.className='g10ch2-gp-note';note.setAttribute('role','status');note.setAttribute('aria-live','polite');
     explanation.append(equation,note);
     const actions=document.createElement('div');actions.className='g10ch2-gp-actions';
-    const previous=document.createElement('button');previous.type='button';previous.textContent='‹ '+copy.previous;
-    const next=document.createElement('button');next.type='button';next.textContent=copy.next+' ›';
+    const previous=document.createElement('button');previous.type='button';previous.append(Jade.glyph('previous'),copy.previous);
+    const next=document.createElement('button');next.type='button';next.append(copy.next,Jade.glyph('next'));
     actions.append(previous,next);host.append(title,instruction,terms,explanation,actions);
     let selected=1; // Show the mathematical operation immediately.
     function paint(){
@@ -495,10 +495,10 @@
     root.innerHTML='<div class="sp2-index-view" data-index-view><ol class="sp2-nav" data-nav role="list" aria-label="'+
       e(ta?'கருத்தைத் தேர்க':'Choose a concept')+'"></ol></div>'+
       '<div class="sp2-detail-view" data-detail-view hidden>'+
-      '<div class="sp2-detail-navigation"><button type="button" class="sp2-back-index" data-back-index>← '+e(back)+'</button>'+(hasTopNext?'<button type="button" class="sp2-top-next" data-top-next></button>':'')+'</div>'+
+      '<div class="sp2-detail-navigation"><button type="button" class="sp2-back-index" data-back-index>'+window.TriggleGlyph.icon('previous')+e(back)+'</button>'+(hasTopNext?'<button type="button" class="sp2-top-next" data-top-next></button>':'')+'</div>'+
       '<div class="sp2-panel" data-panel></div>'+
       '<nav class="sp2-journey-footer" data-adaptive-dock aria-label="'+e(ta?'கருத்துகளுக்கான வழிசெலுத்தல்':'Concept navigation')+'">'+
-      '<button type="button" class="sp2-footer-prev" data-footer-prev>← '+e(prevLabel)+'</button>'+
+      '<button type="button" class="sp2-footer-prev" data-footer-prev>'+window.TriggleGlyph.icon('previous')+e(prevLabel)+'</button>'+
       '<button type="button" class="sp2-footer-next" data-footer-next></button></nav></div>';
     const algebraPilot=stages[0]?.id?.startsWith('g9-ch3-')&&window.TriggleG9AlgebraConcepts;
     const probabilityLessons=stages[0]?.id==='probability-1'&&window.TRIGGLE_PROB_LESSONS;
@@ -519,10 +519,10 @@
         button.classList.toggle('sp2-current',i===active);button.setAttribute('aria-current',i===active?'step':'false');
       });
       root.querySelector('[data-footer-prev]').disabled=active<=0;
-      const next=root.querySelector('[data-footer-next]');next.textContent=active===stages.length-1?back+' →':nextLabel+' →';
+      const next=root.querySelector('[data-footer-next]');next.replaceChildren(active===stages.length-1?back:nextLabel,Jade.glyph('next'));
       next.classList.toggle('is-return',active===stages.length-1);
       const topNext=root.querySelector('[data-top-next]');
-      if(topNext){topNext.textContent=active===stages.length-1?back+' →':(ta?'அடுத்த கருத்து':'Next concept')+' →';topNext.classList.toggle('is-return',active===stages.length-1);}
+      if(topNext){topNext.replaceChildren(active===stages.length-1?back:(ta?'அடுத்த கருத்து':'Next concept'),Jade.glyph('next'));topNext.classList.toggle('is-return',active===stages.length-1);}
     }
     function showIndex(focus=false,notify=true){
       active=-1;root.dataset.view='index';indexView.hidden=false;detailView.hidden=true;update();
@@ -560,7 +560,7 @@
           const row=document.createElement('div');row.className='g10ch3-exercise-row';
           probLinked.forEach(qItem=>{
             const b=document.createElement('button');b.type='button';b.className='g10ch2-practice-link';
-            b.textContent=(ta?'பயிற்சித் தீர்வு: ':'Try ')+pick(qItem.label)+' →';
+            b.append((ta?'பயிற்சித் தீர்வு: ':'Try ')+pick(qItem.label),Jade.glyph('next'));
             b.onclick=()=>onQuestion(qItem);row.append(b);
           });
           panel.append(row);
@@ -570,11 +570,11 @@
         const labels=ta?{
           badge:'தமிழ் வரைவு · 2025 பாடநூல் கலைச்சொற்களுடன் உருவாக்கப்பட்டது (ஆசிரியர் மீளாய்வு நிலுவையில்)',
           s1:'முதல் பார்வை',s2:'கண்டுபிடியுங்கள்',s3:'புரிந்துகொள்ளுங்கள்',s4:'ஏன் இது உண்மை?',s5:'நீங்களே முயற்சிக்கவும்',s6:'பாடநூலுடன் இணைப்பு',
-          ref:'பாடநூல் பகுதி ',tryBtn:(q)=>'பாடநூல் '+pick(q.label)+' →',
+          ref:'பாடநூல் பகுதி ',tryBtn:(q)=>'பாடநூல் '+pick(q.label),
           upcoming:(ex)=>'தொடர்புடைய பாடநூல் பயிற்சி: பயிற்சி '+ex+' (விரைவில் இணைக்கப்படும்)'
         }:{
           s1:'First glance',s2:'Discover',s3:'Understand',s4:'Why it works',s5:'Try it yourself',s6:'Connect',
-          ref:'Textbook section ',tryBtn:(q)=>'Solve '+pick(q.label)+' →',
+          ref:'Textbook section ',tryBtn:(q)=>'Solve '+pick(q.label),
           upcoming:(ex)=>'Related textbook exercises: Exercise '+ex+' (coming soon in Exercises)'
         };
         const ruleHtml=stage.math?.latex?lessonMath({...stage.math,fallback:stage.math.fallback||pick(stage.rule)}):typeset(pick(stage.rule));
@@ -623,7 +623,7 @@
         if(linked.length&&typeof onQuestion==='function'){
           linked.forEach(qItem=>{
             const button=document.createElement('button');button.type='button';button.className='g10ch2-practice-link';
-            button.textContent=labels.tryBtn(qItem);
+            button.append(labels.tryBtn(qItem),Jade.glyph('next'));
             button.onclick=()=>onQuestion(qItem);connectRow.append(button);
           });
         }else if(stage.relatedExercise){
@@ -668,7 +668,8 @@
           const row=document.createElement('div');row.className='g10ch3-exercise-row';
           [related,secondary,tertiary].filter(Boolean).forEach(qItem=>{
             const button=document.createElement('button');button.type='button';button.className='g10ch2-practice-link';
-            button.textContent=ta?'பாடநூல் பயிற்சி '+qItem.exercise+'-ஐத் தீர்ப்போம் →':'Try Exercise '+qItem.exercise+' →';
+            button.textContent=ta?'பாடநூல் பயிற்சி '+qItem.exercise+'-ஐத் தீர்ப்போம்':'Try Exercise '+qItem.exercise;
+            button.append(Jade.glyph('next'));
             button.onclick=()=>onQuestion(qItem);row.append(button);
           });
           panel.append(row);
@@ -677,8 +678,9 @@
             const button=document.createElement('button');button.type='button';
             button.className='g10ch2-practice-link';
             button.textContent=secondary
-              ?(ta?'பாடநூல் பயிற்சி '+qItem.exercise+'-ஐத் தீர்ப்போம் →':'Try Exercise '+qItem.exercise+' →')
-              :(ta?'பாடநூல் பயிற்சியைத் தீர்ப்போம் →':'Try the related textbook exercise →');
+              ?(ta?'பாடநூல் பயிற்சி '+qItem.exercise+'-ஐத் தீர்ப்போம்':'Try Exercise '+qItem.exercise)
+              :(ta?'பாடநூல் பயிற்சியைத் தீர்ப்போம்':'Try the related textbook exercise');
+            button.append(Jade.glyph('next'));
             button.onclick=()=>onQuestion(qItem);panel.append(button);
           });
         }
@@ -744,7 +746,6 @@
     const zenPilot=chapter.id==='g9-ch1';
     const t=texts[lang==='ta'?'ta':'en'];
     const solvedIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2.5h9l5 5v14H5zM14 2.5v5h5M8.5 10.5H15M8.5 13.5H12M9 17l2.5 2.5 5-5"/></svg>';
-    const sigmaIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 3H5l8.5 9L5 21h14"/></svg>';
     const chapterTypeset=s=>typeset(grade===9?(window.TriggleG9Math?.text(s)??s):s);
     const text=obj=>typeof obj==='string'?obj:(obj?.[lang]||obj?.en||'');
     const sets=categorized(questions); // Examples stay archived in Grades 11/12; restored for Grades 9 and 10.
@@ -796,8 +797,8 @@
         button.type='button';button.className='hub-exercise-link';button.dataset.exercise=key;
         const label=document.createElement('strong');label.textContent=name;
         const count=document.createElement('small');count.textContent=items.length+' '+(lang==='en'&&items.length===1?'question':t.questions);
-        const arrow=document.createElement('span');arrow.className='hub-exercise-arrow';arrow.textContent='›';arrow.setAttribute('aria-hidden','true');
-        button.append(label,count,arrow);
+        const arrow=document.createElement('span');arrow.className='hub-exercise-arrow';arrow.innerHTML=window.TriggleGlyph?.icon('chevron')||'›';arrow.setAttribute('aria-hidden','true');
+        button.append(Jade.glyph('exercises'),label,count,arrow);
         button.addEventListener('click',()=>onQuestion(items[0]));
         index.append(button);
       }
@@ -818,15 +819,16 @@
     const nav=document.createElement('nav');nav.className='hub-top-actions';
     nav.setAttribute('aria-label',t.navigation);
     nav.append(section
-      ? mk('← '+t.back,()=>onSection(null),'hub-back-menu')
-      : mk(sharedLayout?(ta?classLabel+' அத்தியாயங்கள்':classLabel+' chapters'):'← '+t.classBack,onClass,'hub-back-class'));
+      ? mk(t.back,()=>onSection(null),'hub-back-menu')
+      : mk(sharedLayout?(ta?classLabel+' அத்தியாயங்கள்':classLabel+' chapters'):t.classBack,onClass,'hub-back-class'));
+    if((section&&!zenPilot)||(!section&&!sharedLayout))nav.firstElementChild.prepend(Jade.glyph('previous'));
     if(sharedLayout&&!section){
-      const separator=document.createElement('span');separator.textContent='›';separator.setAttribute('aria-hidden','true');
+      const separator=document.createElement('span');separator.innerHTML=window.TriggleGlyph?.icon('chevron')||'›';separator.setAttribute('aria-hidden','true');
       const current=zenPilot?mk(chapterNumber,event=>opts.onPickChapter?.(event?.currentTarget||current),'pilot-chapter-link'):document.createElement('span');current.textContent=chapterNumber;current.setAttribute('aria-current','page');
       nav.append(separator,current);
     }
     if(zenPilot&&section){
-      const divider=document.createElement('span');divider.textContent='›';divider.setAttribute('aria-hidden','true');
+      const divider=document.createElement('span');divider.innerHTML=window.TriggleGlyph.icon('chevron');divider.setAttribute('aria-hidden','true');
       const back=nav.querySelector('.hub-back-menu');back.textContent=chapterNumber;back.setAttribute('aria-label',t.back);
       nav.prepend(mk(classLabel,onClass,'pilot-class-link'),divider);
     }
@@ -868,7 +870,7 @@
         b.innerHTML='<span class="hub-section-icon" aria-hidden="true">'+((zenPilot&&kind==='examples'?solvedIcon:window.TriggleGlyph?.icon(symbols[kind]))||'')+'</span>'+
           '<strong>'+e(zenPilot&&kind==='concepts'?(ta?'காட்சிக் கருத்துகள்':'Visual Concepts'):labelFor(kind))+'</strong>'+
           '<span class="hub-section-count">'+e(count)+'</span>'+
-          '<span class="hub-section-arrow" aria-hidden="true">'+(window.TriggleGlyph?.icon('next')||'→')+'</span>';
+          '<span class="hub-section-arrow" aria-hidden="true">'+(window.TriggleGlyph.icon('chevron'))+'</span>';
         b.addEventListener('click',()=>onSection(kind));
         return b;
       };
@@ -884,8 +886,8 @@
           const revision=document.createElement('a');
           revision.href='./revision/index.html?grade='+grade+'&chapter='+chapter.number+'&lang='+lang;
           revision.className='hub-revision-link revision-entry';
-          revision.innerHTML='<span class="hub-section-icon" aria-hidden="true">'+((zenPilot?sigmaIcon:window.TriggleGlyph?.icon('solution'))||'')+'</span><strong>'+
-            (ta?'சூத்திரங்களும் மீள்பார்வையும்':'Formulas &amp; Revision')+'</strong>';
+          revision.innerHTML='<span class="hub-section-icon" aria-hidden="true">'+window.TriggleGlyph.icon('sigma')+'</span><strong>'+
+            (ta?'சூத்திரங்களும் மீள்பார்வையும்':'Formulas &amp; Revision')+'</strong><span class="hub-section-arrow" aria-hidden="true">'+window.TriggleGlyph.icon('chevron')+'</span>';
           grid.append(revision);
         }
       });
@@ -963,7 +965,7 @@
           crumbs.className='concept-crumbs';
           crumbs.setAttribute('aria-label',ta?'பாடப் பாதை':'Breadcrumb');
           const separator=document.createElement('span');
-          separator.textContent='›';
+          separator.innerHTML=window.TriggleGlyph?.icon('chevron')||'›';
           separator.setAttribute('aria-hidden','true');
           crumbs.append(mk(classLabel,onClass,'concept-class'),separator,
             mk(chapterNumber,()=>onSection(null),'concept-chapter'));
@@ -987,25 +989,26 @@
           const diffText=diffLabels[level]||'';
           const icon=document.createElement('span');icon.className='hub-example-icon';
           icon.setAttribute('aria-hidden','true');
-          icon.innerHTML=zenPilot?solvedIcon:(window.TriggleGlyph?.icon('solution')||'∠');
-          const lbl=document.createElement('span');lbl.className='hub-question-label';
+          icon.innerHTML=window.TriggleGlyph.chapter(chapter.id);
+          const lbl=document.createElement('span');lbl.className='hub-question-label jade-label';
           lbl.textContent=text(item.label);
           const ttl=document.createElement('span');ttl.className='hub-question-title';
           ttl.textContent=text(item.title);
-          const arr=document.createElement('span');arr.className='hub-question-arrow';arr.textContent='›';arr.setAttribute('aria-hidden','true');
           button.append(icon,lbl);
           if(diffText){
             const badge=document.createElement('span');badge.className='hub-example-difficulty is-'+level;
+            badge.dataset.level=level==='difficult'?'hard':level;
             badge.textContent=diffText;
             button.append(badge);
           }
-          if(!zenPilot){if(ttl.textContent)button.append(ttl);button.append(arr);}
+          if(!zenPilot&&ttl.textContent)button.append(ttl);
           button.setAttribute('aria-label',[text(item.label),diffText,ttl.textContent].filter(Boolean).join(' · '));
           button.title=[text(item.label),ttl.textContent].filter(Boolean).join(' — ');
           button.addEventListener('click',()=>onQuestion(item));
           group.append(button);
         }
         panel.append(group);
+        Jade.mount(group,heading,lang,true);
       }
     }
     if(section==='activities'&&activityEntries.length&&window.TriggleTextbookActivities){

@@ -1,10 +1,10 @@
 'use strict';
-/* Classic Triggle colours across the current lesson and navigation templates. */
+/* Jade colours across the current lesson and navigation templates. */
 const assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=require('node:path');
 const {chromium}=require('playwright');
 const {server,launchOptions}=require('./dashboard_test_support.cjs');
 const out=path.resolve(__dirname,'../../screenshots/paper-indigo');
-const graphite='rgb(24, 27, 32)',white='rgb(255, 255, 255)',paper='rgb(247, 246, 242)',tint='rgb(243, 240, 233)',burgundy='rgb(110, 41, 51)';
+const ink='rgb(16, 35, 33)',white='rgb(255, 255, 255)',paper='rgb(250, 250, 246)',tint='rgb(232, 240, 235)',jade='rgb(20, 99, 87)';
 const label=(page)=>page.evaluate(()=>({
   paper:getComputedStyle(document.body).backgroundColor,
   ink:getComputedStyle(document.body).color,
@@ -23,21 +23,17 @@ async function visit(page,url){
    el.addEventListener('error',()=>reject(Error('Theme stylesheet did not load')),{once:true});
  }));
  const l=await label(page);
- const expectedPaper=await page.locator('.chapter-hub[data-study=concepts]').count()?paper:await page.locator('.chapter-hub[data-study]').count()?'rgb(250, 249, 244)':paper;
- assert.deepEqual(l,{paper:expectedPaper,ink:graphite,accent:'#6E2933'},'Scoped student palette');
+ assert.deepEqual(l,{paper,ink,accent:'#146357'},'Scoped student palette');
  assert.equal(await page.locator('.appbar').evaluate(el=>getComputedStyle(el).backgroundColor),white,'White app bar across all routes');
  // The reader moves the same browse control into the question picker.
  const reader=await page.locator('body.zen-reader').count();
  const browseInk=await page.locator(reader?'#pathDialog .browse-button':'.appbar .browse-button').evaluate(el=>getComputedStyle(el).color);
  const zenHeader=(await page.locator('body.chapter-overview-active').count())>0;
- assert.equal(browseInk,zenHeader?'rgb(31, 41, 35)':graphite,'Exercises control has dark text in classic and Zen headers');
+ assert.equal(browseInk,zenHeader?'rgb(31, 41, 35)':ink,'Exercises control has dark text in classic and Zen headers');
  assert.equal(await page.locator('.appbar .basics-link').evaluate(el=>getComputedStyle(el).backgroundColor),white,'Home button is white');
  const toggleBackground=await page.locator('.appbar .lang-switch').evaluate(el=>getComputedStyle(el).backgroundColor);
- const approvedToggleBackgrounds=new Set([tint,'rgb(243, 241, 237)']);
- assert.ok(approvedToggleBackgrounds.has(toggleBackground),
-   `Language toggle must use approved classic/Zen warm neutrals; got ${toggleBackground} on ${url}`);
- assert.equal(await page.locator('.appbar .lang-switch button.active').evaluate(el=>getComputedStyle(el).backgroundColor),white,'Selected language has a white background');
-
+ assert.equal(toggleBackground,tint,'Language control uses sage');
+ assert.equal(await page.locator('.appbar .lang-switch button.active').evaluate(el=>getComputedStyle(el).backgroundColor),white,'Selected language uses the white Jade surface');
  const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
  assert.ok(overflow<=1,'No horizontal scroll: '+overflow+' '+url);
 }
@@ -64,28 +60,28 @@ async function main(){
    assert.equal(await buttons.first().evaluate(el=>getComputedStyle(el).backgroundColor),'rgba(0, 0, 0, 0)','Real Numbers ordered list uses an open paper surface');
    await buttons.first().click();
    assert.equal(await p.locator('.sp2-demo').count(),1,'Mathematical demo stays intact');
-   assert.equal(await p.locator('.sp2-footer-next').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(24, 27, 32)','Real Numbers Next uses charcoal');
+   assert.equal(await p.locator('.sp2-footer-next').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(16, 35, 33)','Real Numbers Next uses charcoal');
    assert.equal(await p.locator('.sp2-footer-next').evaluate(el=>getComputedStyle(el).color),white,'Next label stays readable');
    assert.equal(await p.locator('.sp2-demo').evaluate(el=>getComputedStyle(el).backgroundColor),'rgba(122, 140, 167, 0.055)','Grade 9 demo uses Mensuration-inspired soft-tinted learning surface');
    await p.locator('#langTa').click();
    assert(await p.locator('.sp2-concept-heading').innerText().then(t=>/[\u0B80-\u0BFF]/.test(t)),'Tamil math lesson stays visible');
-   assert.equal(await p.locator('.sp2-footer-next').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(24, 27, 32)','Tamil Next uses the same charcoal color');
+   assert.equal(await p.locator('.sp2-footer-next').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(16, 35, 33)','Tamil Next uses the same charcoal color');
    if(width===390)await p.screenshot({path:path.join(out,'g9-real-numbers-tamil-390.png'),fullPage:false});
    await visit(p,base+'?class=10&chapter=g10-ch1&section=exercises');
    await p.locator('.hub-exercise-link').first().waitFor({state:'visible'});
    assert.equal(await p.locator('.hub-exercise-link').first().evaluate(el=>getComputedStyle(el).backgroundColor),white,'Grade 10 numbered exercise index is white');
-   assert.equal(await p.locator('.hub-exercise-link').first().evaluate(el=>getComputedStyle(el).color),graphite,'Grade 10 index uses graphite text');
+   assert.equal(await p.locator('.hub-exercise-link').first().evaluate(el=>getComputedStyle(el).color),ink,'Grade 10 index uses Jade text');
    if(width===390)await p.screenshot({path:path.join(out,'g10-relations-functions-exercise-index-light-390.png'),fullPage:false});
    await visit(p,base+'?class=10&question=c10-1-ex1-1-q1-i');
    await p.locator('.lesson-card').waitFor({state:'visible'});
    assert.equal(await p.locator('.lesson-card').evaluate(el=>getComputedStyle(el).backgroundColor),paper,'Reader paper surrounds separate question and solution cards');
    for(const selector of ['#questionText','.vp-exam-heading','.vp-stage'])
     assert.equal(await p.locator(selector).first().evaluate(el=>getComputedStyle(el).backgroundColor),white,selector+' uses a white surface');
-   assert.equal(await p.locator('#next').evaluate(el=>getComputedStyle(el).backgroundColor),graphite,'Exercise Next uses Grade 12 graphite');
+   assert.equal(await p.locator('#next').evaluate(el=>getComputedStyle(el).backgroundColor),jade,'Exercise Next uses Jade');
    assert(await p.locator('#questionText').innerText(),'Original mathematical question preserved');
    assert.deepEqual(errors,[],'No JS page exceptions at '+width+'px');
    await ctx.close();
-   console.log('PASS classic palette, white header, Tamil switch, Grade 10 chapter index + maths at '+width+'px');
+   console.log('PASS Jade palette, white header, Tamil switch, Grade 10 chapter index + maths at '+width+'px');
   }
  }finally{await browser.close();await app.close();}
 }

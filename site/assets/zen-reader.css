@@ -541,24 +541,6 @@ body:has(#chapterOverview[data-study="concepts"]:not([hidden]) [data-view="lesso
 }
 
 /* Grade 9 chapter 1 pilot only. Retain the existing chapter palette. */
-body.g9-ch1-zen #chapterOverview .hub-example-grid {
-  grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;
-}
-body.g9-ch1-zen #chapterOverview .hub-example-card {
-  grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;
-  justify-items:center;align-content:center;gap:4px;min-height:86px;padding:7px 4px;
-  text-align:center;border-radius:12px;
-}
-body.g9-ch1-zen #chapterOverview .hub-example-icon {
-  grid-column:1;grid-row:1;width:26px;height:26px;background:transparent;color:var(--text-primary,#24342b);
-}
-body.g9-ch1-zen #chapterOverview .hub-example-icon svg {width:23px;height:23px;}
-body.g9-ch1-zen #chapterOverview .hub-example-card .hub-question-label {
-  grid-column:1;grid-row:2;font-size:clamp(11px,3.15vw,15px);overflow-wrap:anywhere;
-}
-body.g9-ch1-zen #chapterOverview .hub-example-difficulty {
-  grid-column:1;grid-row:3;justify-self:center;padding:2px 6px;font-size:clamp(10px,2.8vw,12px);
-}
 body.g9-ch1-zen #chapterOverview .hub-example-section-heading {margin-block:8px 12px;}
 body.g9-ch1-zen #chapterOverview .sp2-index-view ol .sp2-nav-button {
   grid-template-columns:2rem minmax(0,1fr) 1.25rem;gap:.55rem;min-height:44px;padding:.4rem .3rem;

@@ -56,27 +56,76 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
     await page.goto(base);
     await page.locator('.chapter-hub-card').first().waitFor();
     assert.equal(await page.locator('.chapter-hub-card .g12-locked').count(),11);
+    async function assertNoReview() {
+      assert.equal(await page.locator('.g12-reviewed').count(),0);
+      assert.doesNotMatch(await page.locator('body').innerText(),/Teacher reviewed|ஆசிரியர் சரிபார்த்தது/i);
+      assert.equal(await page.locator('[title="Teacher reviewed" i], [aria-label="ஆசிரியர் சரிபார்த்தது"]').count(),0);
+    }
+    await assertNoReview();
     await capture('chapters');
     for(const lang of ['en','ta']){
       await page.goto(base+'?lang='+lang+'#chapter-1');
       await page.locator('.chapter-block').waitFor();
       for(const id of [...new Set(rows.map(q=>q.kind==='textbook-example'?'examples-1':'ex-'+q.exercise))]){
         await page.goto(base+'#'+id);
-        await page.locator('main[data-route="'+id+'"] .g12-reviewed').first().waitFor();
+        await page.locator('main[data-route="'+id+'"] .jade-grid .jade-label').first().waitFor();
+        await assertNoReview();
+        if(id==='examples-1'){
+          const grid=page.locator('.jade-grid');
+          const cards=grid.locator('a:visible');
+          const examples=rows.filter(q=>q.kind==='textbook-example');
+          const expected=examples.map(q=>'#'+q.id);
+          const links=()=>cards.evaluateAll(els=>els.map(a=>a.getAttribute('href')));
+          const seen=[];
+          for(let i=0;i<expected.length;i+=12){
+            seen.push(...await links());
+            const next=page.locator('.jade-pages button').last();
+            if(i+12<expected.length)await next.click();
+            else assert(await next.isDisabled());
+          }
+          assert.deepEqual(seen,expected,'pagination keeps the full ordered example set');
+          const search=page.locator('.jade-search input');
+          await search.fill('no-match');
+          assert.equal(await cards.count(),0);
+          assert(await page.locator('.jade-status').isVisible());
+          await search.fill(examples.at(-1).key);
+          assert((await links()).includes(expected.at(-1)));
+          await page.locator('.jade-clear').click();
+          assert.equal(await search.inputValue(),'');
+          const filters=page.locator('.jade-filters');
+          const toggle=page.locator('.jade-toggle');
+          const buttons=filters.locator('button[data-level]');
+          assert.equal(await buttons.count(),3);
+          for(const chip of await buttons.all()){
+            const level=await chip.getAttribute('data-level');
+            await chip.click();
+            assert.equal(await chip.getAttribute('aria-pressed'),'true');
+            const matching=await grid.locator('a').evaluateAll((els,value)=>els.filter(el=>
+              el.querySelector('[data-level]')?.dataset.level===value).map(el=>el.getAttribute('href')),level);
+            assert(matching.length);
+            assert((await chip.innerText()).endsWith('('+matching.length+')'));
+            assert.deepEqual(await links(),matching.slice(0,12));
+          }
+          await toggle.click();
+          assert(await filters.isHidden());
+          assert.equal(await toggle.getAttribute('aria-expanded'),'false');
+          await toggle.click();
+          assert(await filters.isVisible());
+          assert.equal(await filters.locator('button').first().getAttribute('aria-pressed'),'true');
+          assert.deepEqual(await links(),expected.slice(0,12));
+        }
       }
       for(const q of rows){
         await page.evaluate(id=>location.hash=id,q.id);
-        const marker=page.locator('main[data-route="'+q.id+'"] .question-heading .g12-reviewed');
-        await marker.waitFor();
-        assert.equal(await marker.count(),1);
-        assert.match(await marker.innerText(),lang==='en'?/Teacher reviewed/:/ஆசிரியர்/);
+        await page.locator('main[data-route="'+q.id+'"] .question-heading').waitFor();
+        await assertNoReview();
         assert.equal(await page.locator('.katex-error').count(),0,q.id);
         assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),q.id);
       }
       await page.goto(base+'#g12-ch1-ex1.1-q1-i');
       await page.locator('.answer .katex').first().waitFor();
       await page.locator('.vp-toggle [data-mode="detailed"]').click();
-      assert.equal(await page.locator('.question-heading .g12-reviewed').count(),1);
+      await assertNoReview();
       await capture('detailed-'+lang);
       await page.locator('.vp-toggle [data-mode="exam"]').click();
       for(const width of [320,390,412]){
