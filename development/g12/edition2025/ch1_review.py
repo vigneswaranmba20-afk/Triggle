@@ -1,5 +1,6 @@
 """Grade 12 Chapter 1 Detailed Mode. Exam stages and child IDs remain canonical."""
 from content import block, matrix
+from edition2025.ch1_homogeneous import METHODS
 from edition2025.guru import determinant_grid as det, multiply
 
 
@@ -33,6 +34,12 @@ def parameter_cases(value):
 
 def presentation(q):
     key = q['id'].removeprefix('g12-ch1-')
+    if key in METHODS:
+        q['echelonMethod'] = METHODS[key]()
+    if key == 'ex1.7-q1-i':
+        # Keep the reference RREF trace in deep, separate from the minor proof.
+        q['detailWhy'] = block("A nonzero minor of order two and a dependent third row give rank two. One variable is free.",
+                               "இரண்டாம் வரிசைச் சிற்றணிக்கோவை பூச்சியமற்றது. மூன்றாம் நிரை சார்புடையது. எனவே தரம் இரண்டு. ஒரு கட்டற்ற மாறி உண்டு.")
     parent = key.rsplit('-',1)[0]
     if parent in ('ex1.6-q2','ex1.6-q3','ex1.7-q2'):
         q['caseParent'] = 'g12-ch1-'+parent

@@ -104,6 +104,12 @@ def extend(extra):
             ta += " பூச்சிய நிரை கூடுதல் கட்டுப்பாடு எதையும் தராது."
         add(key,step,en,ta,*lines,at=at,replace=replace)
 
+    def balance_rank(key):
+        add(key, 3,
+            "Three pivots leave one free variable. There are infinitely many solutions including non-trivial ones. Balancing requires positive integer coefficients.",
+            "மூன்று முன்னணி உறுப்புகள் உள்ளதால் ஒரு கட்டற்ற மாறி உண்டு. வெளிப்படையற்ற தீர்வுகள் உட்பட எண்ணற்ற தீர்வுகள் உள்ளன. சமப்படுத்த நேர்ம முழு எண் கெழுக்கள் தேவை.",
+            r'\rho(A)=\rho([A\mid O])=3<n=4')
+
     def solve(key, step, *lines, replace=0, at=0, free=False):
         if free:
             en = "Assign a parameter to each free variable. Substitute upwards from the last nonzero row."
@@ -204,6 +210,7 @@ def extend(extra):
             ['2x_1=x_4','6x_1=2x_3','2x_2=x_3+2x_4'],
             ['2x_1-x_4=0','6x_1-2x_3=0','2x_2-x_3-2x_4=0'],3)
     equations('ex1.7-q3',3,'2x_1-x_4=0','2x_2-x_3-2x_4=0','-2x_3+3x_4=0')
+    balance_rank('ex1.7-q3')
     add('ex1.7-q3',3,
         "Let «x_4=t». Since 7 and 4 are coprime, «x_2» is an integer only when t is a multiple of four. Choose the smallest positive multiple.",
         "«x_4=t» என்க. 7, 4 சார்பகா எண்கள். எனவே «x_2» முழு எண்ணாக இருக்க t என்பது நான்கின் மடங்காக வேண்டும். மிகச் சிறிய நேர்ம மடங்கைத் தேர்ந்தெடுக்க.",
@@ -237,6 +244,7 @@ def extend(extra):
             ['5x_1=x_3','8x_1=2x_4','2x_2=2x_3+x_4'],
             ['5x_1-x_3=0','8x_1-2x_4=0',r'\xrightarrow{\div 2}\ 4x_1-x_4=0','2x_2-2x_3-x_4=0'],1)
     equations('example-1.39',3,'4x_1-x_4=0','2x_2-2x_3-x_4=0','-4x_3+5x_4=0')
+    balance_rank('example-1.39')
     add('example-1.39',3,
         "Let the free coefficient be positive. The first equation requires a multiple of four, so choose the smallest one.",
         "கட்டற்ற கெழுவை நேர்மமாக எடுக்க. முதல் சமன்பாட்டின்படி அது நான்கின் மடங்காக இருக்க வேண்டும். மிகச் சிறிய மடங்கைத் தேர்க.",

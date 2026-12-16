@@ -1,6 +1,16 @@
 # Chapter 1 bilingual review candidate
 
-The comparison base is fd66dc7a569f5a094d0fb2e2a8cbaedc821cbbaa. The 2025 English and Tamil Volume I books are the source for the question text, page references and printed order. The candidate retains all 91 exercise IDs and 40 example IDs. The GURU evidence covers technical changes to 77 records. Teacher review of this version is pending. The existing release registry remains unchanged.
+The comparison base is fd66dc7a569f5a094d0fb2e2a8cbaedc821cbbaa. The 2025 English and Tamil Volume I books are the source for the question text, page references and printed order. The candidate retains all 91 exercise IDs and 40 example IDs. The GURU evidence covers technical changes to 80 records against the release. The owner reports teacher approval of the other 13 items as a group. The register does not uniquely map the two new instructions to two C numbers. No individual approvals have been inferred. The existing release registry remains unchanged.
+
+## Follow-up to dde3da49
+
+- Exercise 1.1 Q5 shows the given matrix and its transpose directly in each proof. The subsequent arithmetic, inverse, verification and alternative reasoning are unchanged.
+- Exercise 1.7 Q2 keeps the determinant solution in Method 1. In Method 2, check the row interchange, elimination, final pivot λ − 8, both ranks and the nonzero witness at eight. Both part links open the same working.
+- Exercise 1.7 Q1(i) and (ii), Examples 1.38 and 1.40 and Exercise 1.8 Q22 separate the rank argument from the determinant or minor argument. Q1(i) retains its reference reduction in the data. The reader no longer appends that reduction to the minor proof.
+- Example 1.39 and Exercise 1.7 Q3 explicitly compare rank three with four unknowns. Their existing atom balances and smallest integer solutions remain in place.
+- Examples 1.35–1.37 already had echelon solutions. Their authored records are unchanged. Operations sit beside their resulting matrices when space permits.
+
+Ten bilingual records changed since dde3da49. All 131 Chapter 1 IDs, question texts, Exam Mode steps, answer keys and difficulty values remain unchanged. The technical checks do not update the production review registry.
 
 ## What to inspect in Detailed Mode
 

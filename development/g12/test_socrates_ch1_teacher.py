@@ -96,6 +96,92 @@ class TeacherReview(unittest.TestCase):
         self.assertEqual(lines[-1],r'\rho(A)=\rho(A^T)=3')
         self.assertNotIn('frac',str(lines))
 
+    def test_compact_orthogonality(self):
+        a = M([[-8,1,4],[4,4,7],[1,-8,4]])/9
+        self.assertEqual(a.T*a,a*a.T)
+        self.assertEqual(a.inv(),a.T)
+        proofs = guru.methods()[PREFIX+'ex1.1-q5']
+        self.assertEqual(len(proofs),2)
+        for steps in proofs:
+            original, transposed = steps[0]['math']
+            self.assertTrue(original.startswith(r'A=\dfrac19'))
+            self.assertTrue(transposed.startswith(r'A^T=\dfrac19'))
+            self.assertEqual(matrices(original)[0]/9,a)
+            self.assertEqual(matrices(transposed)[0]/9,a.T)
+
+    def test_homogeneous_reductions(self):
+        # Replay the displayed operations on independent coefficient matrices.
+        p,q,r,a,b,c,h = s.symbols('p q r a b c s')
+        P,Q,R = p-a,q-b,r-c
+        D = P*b+p*Q
+        K = P*Q*c+R*D
+        X,Y,Z = s.symbols('X Y Z')
+        symbols = dict(zip('pqrabcsPQRDKudLXYZ',
+                           [p,q,r,a,b,c,h,P,Q,R,D,K,3*L-11,1+c*h,L,X,Y,Z],strict=True))
+
+        def parse(text):
+            text = text.replace(r'\lambda','L').replace('^','**')
+            for i,name in enumerate('XYZ',1):
+                text = text.replace(f'R_{i}',name)
+            self.assertRegex(text,r'^[pqrabcsPQRDKudLXYZ0-9()+*-]+$')
+            text = re.sub(r'(?<=[a-zA-Z0-9)])(?=[a-zA-Z(])','*',text)
+            return s.sympify(text,locals=symbols)
+
+        def shown(line):
+            body = line.split('{rrr|r}')[1].split(r'\end')[0]
+            return M([[parse(x) for x in row.split('&')] for row in body.split(r'\\')])
+
+        lam = M([[1,1,3],[4,3,L],[2,1,2]])
+        trig = M([[1,h,-c],[c,-1,1],[h,1,-1]])
+        sym = s.ones(3)*3+(3*L-11)*s.eye(3)
+        originals = {
+            'ex1.7-q1-i': M([[3,2,7],[4,-3,-2],[5,9,23]]),
+            'ex1.7-q1-ii': M([[2,3,-1],[1,-1,-2],[3,1,3]]),
+            'ex1.7-q2-i': lam, 'ex1.7-q2-ii': lam,
+            'example-1.38': sym, 'example-1.40': M([[p,b,c],[a,q,c],[a,b,r]]),
+            'ex1.8-q22': trig,
+        }
+        self.assertEqual({k for k,v in self.rows.items() if 'echelonMethod' in v}, set(originals))
+        for key,original in originals.items():
+            method = self.rows[key]['echelonMethod']
+            self.assertNotIn('vmatrix',str(method))
+            self.assertNotIn(r'\det',str(method))
+            state = original.row_join(s.zeros(3,1))
+            self.assertEqual(shown(method['steps'][0]['math'][-1]),state)
+            for step in method['steps'][1:]:
+                if 'begin{array}' not in step['math'][-1]:
+                    continue
+                ops, result = step['math']
+                for op in ops.replace(r'\begin{aligned}','').replace(r'\end{aligned}','').split(r'\\'):
+                    if r'\leftrightarrow' in op:
+                        state.row_swap(int(op[2])-1,int(op[-1])-1)
+                        continue
+                    target,formula = op.split(r'\to ')
+                    index = int(target[-1])-1
+                    change = s.eye(3)
+                    change[index,:] = M([parse(formula)]).jacobian([X,Y,Z])
+                    # P and Q are nonzero by hypothesis. 1+cs >= 1/2.
+                    self.assertIn(change.det(),(1,3,P,Q,1+c*h))
+                    state = change*state
+                difference = (state-shown(result)).applyfunc(
+                    lambda v:s.rem(v,h**2+c**2-1,h).expand())
+                self.assertEqual(difference,s.zeros(3,4),(key,ops))
+                state = shown(result)
+            self.assertTrue(all(s.expand(state[i,j])==0 for i in range(3) for j in range(i)))
+        self.assertEqual(originals['ex1.7-q1-i'].nullspace(),[M([-1,-2,1])])
+        self.assertEqual(originals['ex1.7-q1-ii'].rank(),3)
+        self.assertEqual(lam.subs(L,8).nullspace(),[M([1,-4,1])])
+        self.assertEqual(lam.det(),L-8)
+        self.assertEqual(self.rows['ex1.7-q2-i']['echelonMethod'],self.rows['ex1.7-q2-ii']['echelonMethod'])
+        self.assertEqual(sym.subs(L,s.Rational(11,3)).rank(),1)
+        self.assertEqual(sym.subs(L,s.Rational(2,3)).rank(),2)
+        self.assertEqual(s.factor(sym.det()),(3*L-11)**2*(3*L-2))
+        self.assertEqual(s.cancel(K/(P*Q*R)-(p/P+q/Q+r/R-2)),0)
+        self.assertEqual(s.expand(originals['example-1.40'].det()-K),0)
+        self.assertEqual(s.expand(trig.det()),h**2-c**2)
+        for sign in (1,-1):
+            self.assertEqual(trig.subs({h:s.sqrt(2)/2,c:sign*s.sqrt(2)/2}).rank(),2)
+
     def test_conditions(self):
         for key,name,points,at in [
             ('ex1.5-q2','f',[(-3,21),(5,61),(1,9)],1),

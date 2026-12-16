@@ -110,6 +110,7 @@ function renderSocratesQuestion(q,prompt){
   if(!item)return false;
   const placement=socratesFigurePlacement(q,item);
   const scoped=chapterOne(q), cases=caseGroup(q);
+  const rankMethod=scoped&&q.echelonMethod;
   const answer=answerSection(q.answer);
   if(cases.length&&!root.dataset.caseMode)vectorProofMode='detailed';
   function presentCases(exam){
@@ -125,6 +126,7 @@ function renderSocratesQuestion(q,prompt){
       const a=link(exam?'('+part+')':child===cases[0]?text:text.slice(text.indexOf('('+part+')')),child.id);
       if(child===q)a.setAttribute('aria-current','location');
       a.onclick=()=>{
+        if(rankMethod&&method===1&&!exam&&child!==q)root.dataset.rankCase=child.id;
         if(child===q&&!exam)panel.querySelector('[data-case="'+part+'"]')?.scrollIntoView({block:'center'});
       };
       parts.append(a);
@@ -132,9 +134,9 @@ function renderSocratesQuestion(q,prompt){
     if(exam)prompt.append(paragraph(q.prompt[1]));
     prompt.append(parts);
   }
-  function appendCases(){
+  function appendCases(entries){
     panel.append(el('p',T('There are three unknowns (n = 3).','மாறிகளின் எண்ணிக்கை மூன்று (n = 3).')));
-    q.rankCases.forEach((entry,i)=>{
+    entries.forEach((entry,i)=>{
       const part=['i','ii','iii'][i];
       const section=el('section','','vp-stage guru-stage');
       section.dataset.case=part;
@@ -180,12 +182,25 @@ function renderSocratesQuestion(q,prompt){
     for(const tex of step.math.slice(cursor))block.append(math(tex));
     panel.append(block);
   }
-  let method=0;
+  // Preserve the selected method between the two links to the same working.
+  let method=rankMethod&&q.caseParent&&root.dataset.rankCase===q.id?1:0;
+  delete root.dataset.rankCase;
+  function pairReductions(){
+    for(const op of panel.querySelectorAll('[data-solution-step] .formula')){
+      const result=op.nextElementSibling;
+      const tex=op.querySelector('annotation')?.textContent||'';
+      if(!/^(?:\\begin\{aligned\})?R_/.test(tex)||!result?.matches('.formula')||
+         !result.querySelector('annotation')?.textContent.includes('\\begin{array}'))continue;
+      const pair=el('div','','ch1-reduction');
+      op.before(pair);
+      pair.append(op,result);
+    }
+  }
   function methodTabs(){
     const tabs=el('div','','guru-tabs');
     tabs.setAttribute('role','tablist');
     tabs.setAttribute('aria-label',T('Solution method','தீர்க்கும் முறை'));
-    q.walkthroughs.forEach((_,i)=>{
+    [0,1].forEach(i=>{
       const tab=el('button',T('Method ','முறை ')+(i+1));
       tab.type='button';
       tab.id='method-'+i;
@@ -221,8 +236,9 @@ function renderSocratesQuestion(q,prompt){
       if(exam)wrap.after(answer);else answer.remove();
     }
     for(const attr of ['role','aria-labelledby','tabindex'])panel.removeAttribute(attr);
-    const walk=!exam&&q.walkthroughs?.[method];
-    if(walk&&q.walkthroughs.length===2)methodTabs();
+    const echelon=!exam&&method===1&&rankMethod;
+    const walk=echelon?echelon.steps:!exam&&q.walkthroughs?.[method];
+    if(!exam&&(rankMethod||q.walkthroughs?.length===2))methodTabs();
     const slot=placement?.[vectorProofMode];
     const heading=el('div','','vp-exam-heading');heading.append(el('h2',exam?T('Exam-ready solution','தேர்வுக்கான தீர்வு'):T('Understand the solution','தீர்வைப் புரிந்துகொள்க')));
     if(exam)heading.append(el('span',T((item.key||item.historical?'':'Suggested: ')+total+(total===1?' mark':' marks'),(item.key||item.historical?'':'பரிந்துரை: ')+total+(total===1?' மதிப்பெண்':' மதிப்பெண்கள்')),'vp-total'));
@@ -230,7 +246,7 @@ function renderSocratesQuestion(q,prompt){
     if(!exam){
       const plan=el('section','','vp-stage');
       plan.dataset.solutionStage='plan';
-      plan.append(el('h3',T('Understand and plan','புரிந்து திட்டமிடுக')),method===1?para(q.alternativePlan.en,q.alternativePlan.ta):scoped&&q.detailPlan?paragraph(q.detailPlan):para(item.planEn,item.planTa));
+      plan.append(el('h3',T('Understand and plan','புரிந்து திட்டமிடுக')),echelon?paragraph(echelon.plan):method===1?para(q.alternativePlan.en,q.alternativePlan.ta):scoped&&q.detailPlan?paragraph(q.detailPlan):para(item.planEn,item.planTa));
       if(slot==='plan')plan.append(renderSocratesFigure(q,item));
       panel.append(plan);
       const carry=el('h3',T('Work through the solution','தீர்வைச் செயல்படுத்துக'));carry.className='sc6-work-heading';panel.append(carry);
@@ -249,7 +265,8 @@ function renderSocratesQuestion(q,prompt){
     });
     if(!exam){
       if(scoped){
-        if(q.rankCases)appendCases();
+        if(echelon||/^g12-ch1-(?:example-1\.(?:35|36|37|39)|ex1\.7-q3)$/.test(q.id))pairReductions();
+        if(q.rankCases)appendCases(echelon?.cases||q.rankCases);
         if(cases.length){
           const math=cases.flatMap(child=>child.answer.math.map(tex=>'('+child.key.split('-')[1]+')\\quad '+tex));
           panel.append(answerSection({en:'',ta:'',math}));
@@ -257,13 +274,13 @@ function renderSocratesQuestion(q,prompt){
       }
       if(!walk||scoped){
         const reason=el('section','','vp-stage');
-        const why=scoped&&q.detailWhy?[q.detailWhy]:walk?q.deep.slice(0,1):q.deep;
+        const why=echelon?[echelon.why]:scoped&&q.detailWhy?[q.detailWhy]:walk?q.deep.slice(0,1):q.deep;
         reason.append(el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?')),...why.map(paragraph));
         panel.append(reason);
       }
       const check=el('section','','vp-stage');
       check.append(el('h3',T('Look back and verify','மீண்டும் பார்த்துச் சரிபார்க்க')),
-                   scoped&&q.detailCheck?paragraph(q.detailCheck):para(item.checkEn,item.checkTa));
+                   echelon?paragraph(echelon.check):scoped&&q.detailCheck?paragraph(q.detailCheck):para(item.checkEn,item.checkTa));
       panel.append(check);
     }else{
       const note=el('aside','','vp-key-note');

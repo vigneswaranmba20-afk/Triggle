@@ -4375,7 +4375,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.1-q2-iii,en,exercise,1,23,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.1-q3,en,exercise,1,23,3,"order, signs and products",2,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
 12,1,g12-ch1-ex1.1-q4,en,exercise,1,23,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
-12,1,g12-ch1-ex1.1-q5,en,exercise,1,23,2,"order, signs and products",2,repaired,"Two orthogonality proofs and ordered arithmetic grids (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q5,en,exercise,1,23,2,"order, signs and products",2,repaired,"Direct transpose in both orthogonality proofs (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.1-q6,en,exercise,1,24,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.1-q7,en,exercise,1,24,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.1-q8,en,exercise,1,24,3,"order, signs and products",2,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
@@ -4422,11 +4422,11 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.6-q3-i,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.6-q3-ii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.6-q3-iii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
-12,1,g12-ch1-ex1.7-q1-i,en,exercise,1,55,3,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",final-numbers
-12,1,g12-ch1-ex1.7-q1-ii,en,exercise,1,55,3,equivalence and substitution,1,repaired,"Full rank and homogeneous zero solution (technical revision, teacher review pending)",
-12,1,g12-ch1-ex1.7-q2-i,en,exercise,1,55,2,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
-12,1,g12-ch1-ex1.7-q2-ii,en,exercise,1,55,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
-12,1,g12-ch1-ex1.7-q3,en,exercise,1,55,4,equivalence and substitution,1,repaired,"Positive indexed coefficients in printed product order (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.7-q1-i,en,exercise,1,55,3,equivalence and substitution,2,repaired,"Separate fraction-free echelon method and homogeneous rank conclusions (technical revision, teacher review pending)",final-numbers
+12,1,g12-ch1-ex1.7-q1-ii,en,exercise,1,55,3,equivalence and substitution,2,repaired,"Separate fraction-free echelon method and homogeneous rank conclusions (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.7-q2-i,en,exercise,1,55,2,equivalence and substitution,2,repaired,"Separate fraction-free echelon method and homogeneous rank conclusions (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.7-q2-ii,en,exercise,1,55,3,equivalence and substitution,2,repaired,"Separate fraction-free echelon method and homogeneous rank conclusions (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.7-q3,en,exercise,1,55,4,equivalence and substitution,1,repaired,"Rank and free variable before selecting positive integer coefficients (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.8-q1,en,mcq,1,56,1,"order, signs and products",1,repaired,"Ungraded disclosure and identity counterexample (technical revision, teacher review pending)",assessment-hold|no-overlay|work-numbers
 12,1,g12-ch1-ex1.8-q10,en,mcq,1,56,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.8-q11,en,mcq,1,57,1,"givens, intermediate work and conclusion",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
@@ -4441,7 +4441,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.8-q2,en,mcq,1,56,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q20,en,mcq,1,58,1,"order, signs and products",1,compliant,Each cofactor scales with n−1 factors. Only (iii) fails.,work-numbers
 12,1,g12-ch1-ex1.8-q21,en,mcq,1,58,1,equivalence and substitution,1,compliant,Equal coefficient and augmented ranks establish consistency only.,
-12,1,g12-ch1-ex1.8-q22,en,mcq,1,58,1,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
+12,1,g12-ch1-ex1.8-q22,en,mcq,1,58,1,equivalence and substitution,2,repaired,"Separate fraction-free echelon method and homogeneous rank conclusions (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.8-q23,en,mcq,1,58,1,"order, signs and products",1,compliant,A free third variable needs both λ−7 and μ+5 to vanish.,work-numbers
 12,1,g12-ch1-ex1.8-q24,en,mcq,1,58,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
 12,1,g12-ch1-ex1.8-q25,en,mcq,1,58,1,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
@@ -4483,10 +4483,10 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-example-1.35,en,example,1,52,2,equivalence and substitution,1,repaired,"Full rank and homogeneous zero solution (technical revision, teacher review pending)",
 12,1,g12-ch1-example-1.36,en,example,1,52,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
 12,1,g12-ch1-example-1.37,en,example,1,53,2,equivalence and substitution,1,repaired,"Full rank and homogeneous zero solution (technical revision, teacher review pending)",work-inline
-12,1,g12-ch1-example-1.38,en,example,1,53,2,equivalence and substitution,1,repaired,"Intermediate determinants and valid treatment of zero factors (technical revision, teacher review pending)",
-12,1,g12-ch1-example-1.39,en,example,1,54,3,equivalence and substitution,1,repaired,Balance isoprene atom by atom in the original product order and halve the hydrogen row before elimination.,work-numbers|work-inline
+12,1,g12-ch1-example-1.38,en,example,1,53,2,equivalence and substitution,2,repaired,"Separate fraction-free echelon method and homogeneous rank conclusions (technical revision, teacher review pending)",
+12,1,g12-ch1-example-1.39,en,example,1,54,3,equivalence and substitution,1,repaired,"Rank and free variable before selecting positive integer coefficients (technical revision, teacher review pending)",work-numbers|work-inline
 12,1,g12-ch1-example-1.4,en,example,1,17,2,"order, signs and products",1,repaired,Even a negative nonzero determinant gives a positive even power. The nonzero hypothesis excludes a zero result.,
-12,1,g12-ch1-example-1.40,en,example,1,55,3,equivalence and substitution,1,repaired,"Intermediate determinants and valid treatment of zero factors (technical revision, teacher review pending)",work-numbers
+12,1,g12-ch1-example-1.40,en,example,1,55,3,equivalence and substitution,2,repaired,"Separate fraction-free echelon method and homogeneous rank conclusions (technical revision, teacher review pending)",work-numbers
 12,1,g12-ch1-example-1.5,en,example,1,17,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-inline|final-inline
 12,1,g12-ch1-example-1.6,en,example,1,17,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
 12,1,g12-ch1-example-1.7,en,example,1,18,3,"givens, intermediate work and conclusion",1,repaired,"Transposing sends row i to column i, so deleting row i and column j now removes the original column i and row j. Transposition preserves the minor determinant and the sign is unchanged.",work-inline
@@ -4506,7 +4506,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.1-q2-iii,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.1-q3,ta,exercise,1,24,3,"order, signs and products",2,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
 12,1,g12-ch1-ex1.1-q4,ta,exercise,1,24,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
-12,1,g12-ch1-ex1.1-q5,ta,exercise,1,24,2,"order, signs and products",2,repaired,"Two orthogonality proofs and ordered arithmetic grids (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q5,ta,exercise,1,24,2,"order, signs and products",2,repaired,"Direct transpose in both orthogonality proofs (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.1-q6,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.1-q7,ta,exercise,1,24,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.1-q8,ta,exercise,1,24,3,"order, signs and products",2,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
@@ -4553,11 +4553,11 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.6-q3-i,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.6-q3-ii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.6-q3-iii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
-12,1,g12-ch1-ex1.7-q1-i,ta,exercise,1,61,3,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",final-numbers
-12,1,g12-ch1-ex1.7-q1-ii,ta,exercise,1,61,3,equivalence and substitution,1,repaired,"Full rank and homogeneous zero solution (technical revision, teacher review pending)",
-12,1,g12-ch1-ex1.7-q2-i,ta,exercise,1,61,2,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
-12,1,g12-ch1-ex1.7-q2-ii,ta,exercise,1,61,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
-12,1,g12-ch1-ex1.7-q3,ta,exercise,1,61,4,equivalence and substitution,1,repaired,"Positive indexed coefficients in printed product order (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.7-q1-i,ta,exercise,1,61,3,equivalence and substitution,2,repaired,"Separate fraction-free echelon method and homogeneous rank conclusions (technical revision, teacher review pending)",final-numbers
+12,1,g12-ch1-ex1.7-q1-ii,ta,exercise,1,61,3,equivalence and substitution,2,repaired,"Separate fraction-free echelon method and homogeneous rank conclusions (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.7-q2-i,ta,exercise,1,61,2,equivalence and substitution,2,repaired,"Separate fraction-free echelon method and homogeneous rank conclusions (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.7-q2-ii,ta,exercise,1,61,3,equivalence and substitution,2,repaired,"Separate fraction-free echelon method and homogeneous rank conclusions (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.7-q3,ta,exercise,1,61,4,equivalence and substitution,1,repaired,"Rank and free variable before selecting positive integer coefficients (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.8-q1,ta,mcq,1,61,1,"order, signs and products",1,repaired,"Ungraded disclosure and identity counterexample (technical revision, teacher review pending)",assessment-hold|no-overlay|work-numbers
 12,1,g12-ch1-ex1.8-q10,ta,mcq,1,62,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.8-q11,ta,mcq,1,62,1,"givens, intermediate work and conclusion",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
@@ -4572,7 +4572,7 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.8-q2,ta,mcq,1,61,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
 12,1,g12-ch1-ex1.8-q20,ta,mcq,1,63,1,"order, signs and products",1,compliant,Each cofactor scales with n−1 factors. Only (iii) fails.,work-numbers
 12,1,g12-ch1-ex1.8-q21,ta,mcq,1,64,1,equivalence and substitution,1,compliant,Equal coefficient and augmented ranks establish consistency only.,
-12,1,g12-ch1-ex1.8-q22,ta,mcq,1,64,1,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
+12,1,g12-ch1-ex1.8-q22,ta,mcq,1,64,1,equivalence and substitution,2,repaired,"Separate fraction-free echelon method and homogeneous rank conclusions (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.8-q23,ta,mcq,1,64,1,"order, signs and products",1,compliant,A free third variable needs both λ−7 and μ+5 to vanish.,work-numbers
 12,1,g12-ch1-ex1.8-q24,ta,mcq,1,64,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
 12,1,g12-ch1-ex1.8-q25,ta,mcq,1,64,1,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
@@ -4614,10 +4614,10 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-example-1.35,ta,example,1,57,2,equivalence and substitution,1,repaired,"Full rank and homogeneous zero solution (technical revision, teacher review pending)",
 12,1,g12-ch1-example-1.36,ta,example,1,57,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
 12,1,g12-ch1-example-1.37,ta,example,1,58,2,equivalence and substitution,1,repaired,"Full rank and homogeneous zero solution (technical revision, teacher review pending)",work-inline
-12,1,g12-ch1-example-1.38,ta,example,1,58,2,equivalence and substitution,1,repaired,"Intermediate determinants and valid treatment of zero factors (technical revision, teacher review pending)",
-12,1,g12-ch1-example-1.39,ta,example,1,59,3,equivalence and substitution,1,repaired,Balance isoprene atom by atom in the original product order and halve the hydrogen row before elimination.,work-numbers|work-inline
+12,1,g12-ch1-example-1.38,ta,example,1,58,2,equivalence and substitution,2,repaired,"Separate fraction-free echelon method and homogeneous rank conclusions (technical revision, teacher review pending)",
+12,1,g12-ch1-example-1.39,ta,example,1,59,3,equivalence and substitution,1,repaired,"Rank and free variable before selecting positive integer coefficients (technical revision, teacher review pending)",work-numbers|work-inline
 12,1,g12-ch1-example-1.4,ta,example,1,17,2,"order, signs and products",1,repaired,Even a negative nonzero determinant gives a positive even power. The nonzero hypothesis excludes a zero result.,
-12,1,g12-ch1-example-1.40,ta,example,1,60,3,equivalence and substitution,1,repaired,"Intermediate determinants and valid treatment of zero factors (technical revision, teacher review pending)",work-numbers
+12,1,g12-ch1-example-1.40,ta,example,1,60,3,equivalence and substitution,2,repaired,"Separate fraction-free echelon method and homogeneous rank conclusions (technical revision, teacher review pending)",work-numbers
 12,1,g12-ch1-example-1.5,ta,example,1,17,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-inline|final-inline
 12,1,g12-ch1-example-1.6,ta,example,1,18,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
 12,1,g12-ch1-example-1.7,ta,example,1,18,3,"givens, intermediate work and conclusion",1,repaired,"Transposing sends row i to column i, so deleting row i and column j now removes the original column i and row j. Transposition preserves the minor determinant and the sign is unchanged.",work-inline

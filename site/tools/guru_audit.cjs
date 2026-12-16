@@ -67,7 +67,13 @@ for(const grade of [9,10,12]){
       list(step).forEach(validate);
     }
     if(q.walkthroughs) q.walkthroughs.flat().forEach(validate);
-    const changed = !!(q.walkthroughs || additions.length);
+    const rank = grade===12 && chapter===1 && q.echelonMethod;
+    const alternate = rank ? [rank.plan,...rank.steps,...(rank.cases||[]),rank.why,rank.check] : [];
+    if(rank) {
+      assert(!q.walkthroughs,id+' already has a walkthrough');
+      alternate.forEach(validate);
+    }
+    const changed = !!(q.walkthroughs || additions.length || rank);
     const digest = createHash('sha256').update(JSON.stringify([q,item])).digest('hex');
     const review = reviews[id];
     if(excluded.has(id)) assert(!review && !changed,'Excluded route modified or reviewed '+id);
@@ -82,7 +88,7 @@ for(const grade of [9,10,12]){
       guidance: overlayCopy,
       prompt: upper ? q.prompt : [q.q],
       choices: list(q.options || q.choices).flat(),
-      work: q.walkthroughs?.flat() || [...detailedSteps,...list(q.deep),...additions.flatMap(([,v])=>list(v))],
+      work: q.walkthroughs?.flat() || [...detailedSteps,...list(q.deep),...additions.flatMap(([,v])=>list(v)),...alternate],
       final: upper || typeof q.answer==='object' ? [q.answer] : [{en:q.answer,ta:q.answerTa}],
     };
     for(const lang of ['en','ta']){
@@ -129,7 +135,7 @@ for(const grade of [9,10,12]){
         !pages.length?'Unmapped source':
         'Reasoning and translation review open');
       inventory.push({grade,chapter,id,lang,type,volume,pdf:pages.join('|'),baseSteps:steps.length,focus,
-        methods:q.walkthroughs?.length||1,status,reason,signals:[...flags].join('|')});
+        methods:rank?2:q.walkthroughs?.length||1,status,reason,signals:[...flags].join('|')});
       const k=[grade,chapter,lang].join('/');
       if(!totals.has(k))totals.set(k,{grade,chapter,lang,routes:0,examples:0,overlays:0,repaired:0,compliant:0,blocked:0,excluded:0,holds:0,unmapped:0});
       const t=totals.get(k);

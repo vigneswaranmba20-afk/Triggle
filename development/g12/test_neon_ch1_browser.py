@@ -126,8 +126,10 @@ def run(build, evidence):
                             q=int(r['key'])
                             expected=KEY[q-1]
                         walks=r.get('walkthroughs',[])
-                        for index in range(max(1,len(walks))):
-                            method=index if len(walks)==2 else None
+                        rank=r.get('echelonMethod')
+                        count=2 if rank else max(1,len(walks))
+                        for index in range(count):
+                            method=index if count==2 else None
                             tag=rid+('-m2' if index else '')
                             blocks=walks[index] if walks else [b for g in r.get('derivations',{}).values() for b in g]
                             formulas=[m for b in blocks for m in b['math']]
@@ -138,9 +140,18 @@ def run(build, evidence):
                                     covered.update(range(start,start+note.get('replaceCount',0)))
                                 formulas.extend(m for j,m in enumerate(step.get('math',[])) if j not in covered)
                             formulas.extend(m for case in r.get('rankCases',[]) for m in case['math'])
+                            if rank and index:
+                                parts=[rank['plan'],*rank['steps'],*rank.get('cases',[]),rank['why'],rank['check']]
+                                formulas=[tex for part in parts for tex in part['math']]
                             result=page.evaluate(CHECK,dict(id=rid,expected=expected,formulas=formulas,method=method,
                                                  scrollSource=single_line_matrix_cases().get(rid,{}).get('source'),
                                                  figure=bool(r.get('figure')),held=bool(r.get('assessmentHold'))))
+                            if rank and index:
+                                panel=page.locator('.vp-panel')
+                                rendered=panel.locator('annotation').all_text_contents()
+                                assert not any('vmatrix' in x or r'\det' in x for x in rendered),rid
+                                assert panel.locator('.ch1-reduction').count()==sum(
+                                    'begin{array}' in x for x in formulas)-1,rid
                             if rid in single_line_matrix_cases():
                                 assert_scoped_matrix_scrolling(page,rid,(width,lang,rid))
                             if method==1:
