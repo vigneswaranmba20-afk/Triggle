@@ -21,6 +21,15 @@
     return node;
   }
 
+  // Carry temporary list controls across an automatic reload in this tab
+  // only. Never put search text into URLs or student progress records.
+  const snapshots = new WeakMap();
+  function rememberGrid() {
+    const snapshot = snapshots.get(document.querySelector('.jade-grid'));
+    if (!snapshot) return;
+    try { history.replaceState({...history.state, jadeList:snapshot()}, ''); } catch {}
+  }
+
   function mount(grid, heading, lang, examples = false) {
     if (!grid.children.length) return;
     const ta = lang === 'ta';
@@ -86,6 +95,11 @@
     grid.before(tools);
     grid.after(status, pager);
 
+    let currentPage;
+    snapshots.set(grid, () => ({
+      url: location.href, query: input.value, filter: selected,
+      collapsed: filters.hidden, page: currentPage
+    }));
     function render(page = 1) {
       const query = input.value.trim().toLowerCase();
       clear.hidden = !input.value;
@@ -97,6 +111,7 @@
       }
       const matches = found.filter(item => !selected || item.level === selected);
       const count = Math.max(1, Math.ceil(matches.length / size));
+      currentPage = page = Math.min(page, count);
       const start = (page - 1) * size;
       const visible = new Set(matches.slice(start, start + size));
       entries.forEach(item => { item.card.hidden = !visible.has(item); });
@@ -129,7 +144,16 @@
       add(page + 1, 'chevron', ta ? 'அடுத்த பக்கம்' : 'Next page');
     }
     input.oninput = () => render();
-    render();
+    const saved = history.state?.jadeList;
+    if (saved?.url === location.href) {
+      const {jadeList, ...rest} = history.state;
+      try { history.replaceState(rest, ''); } catch {}
+      input.value = saved.query;
+      selected = choices.find(item => item.level === saved.filter)?.level || '';
+      filters.hidden = !!saved.collapsed;
+      heading.querySelector('.jade-toggle')?.setAttribute('aria-expanded', String(!filters.hidden));
+      render(saved.page);
+    } else render();
   }
-  window.Jade = Object.freeze({mount, glyph});
+  window.Jade = Object.freeze({mount, glyph, rememberGrid});
 })();
