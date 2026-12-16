@@ -1112,7 +1112,7 @@
     },
     "node site/tools/test_launchguard_migration_browser.cjs": {
       "command": "node site/tools/test_launchguard_migration_browser.cjs",
-      "fingerprint": "14be8c126abc1986c82c77b83b69e18a94d6f750c13c1c6c7ff7fc3d851c69f7"
+      "fingerprint": "3b3a0f3ec0d95dd9640541c5e5965e6171e48774fbc8563d882c2ea563634fa7"
     },
     "node site/tools/test_lighthouse_seo.cjs": {
       "command": "node site/tools/test_lighthouse_seo.cjs",
@@ -1136,7 +1136,7 @@
     },
     "node site/tools/test_g9_socrates_browser.cjs": {
       "command": "node site/tools/test_g9_socrates_browser.cjs",
-      "fingerprint": "0c9b268f2a5d067b22441bd5add887b13349217cccf13c402c4ded06a8612843"
+      "fingerprint": "7a7947307efd40339e9a62fe46f235cf54d63200aaca811eaadb83f769897e1b"
     },
     "node site/tools/test_zen_study_parity_browser.cjs": {
       "command": "node site/tools/test_zen_study_parity_browser.cjs",
@@ -1172,7 +1172,7 @@
     },
     "node site/tools/test_g9_socrates_browser.cjs --webkit": {
       "command": "node site/tools/test_g9_socrates_browser.cjs --webkit",
-      "fingerprint": "9f6b5292b3efeed102efb71638c72496db2a6ad870a1536dda6674eca7a6b383"
+      "fingerprint": "865f0a30c9ba21ade9769a4f62efc539205b0c5f96797d653197a25ae65cc39d"
     },
     "node site/tools/test_g10_ch5_line_figures_browser.cjs --webkit": {
       "command": "node site/tools/test_g10_ch5_line_figures_browser.cjs --webkit",

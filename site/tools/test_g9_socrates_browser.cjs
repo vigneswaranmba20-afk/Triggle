@@ -118,7 +118,20 @@ async function checkPairs(openPage,base) {
       const prompt=await page.locator('#questionText').innerHTML();
       const answer=await page.locator('.final-answer-value').textContent();
       await page.goto(baseRoute(base,pair.source,lang),{waitUntil:'domcontentloaded'});
-      await page.locator('#g10PracticeOpen').click();
+      await page.locator('.vp-toggle').waitFor();
+      const launch=page.locator('#g10PracticeOpen');
+      if(pair.chapter===1){
+        assert.equal(await launch.isVisible(),false,label+' Zen pilot hides the similar-question launch');
+        const href=await launch.getAttribute('href');
+        assert(href,label+' preserved practice route');
+        const route=new URL(href,page.url());
+        assert.equal(route.searchParams.get('question'),pair.target,label);
+        assert.equal(route.searchParams.get('practiceFrom'),pair.source,label);
+        await page.goto(route.href,{waitUntil:'domcontentloaded'});
+      }else{
+        assert.equal(await launch.isVisible(),true,label+' non-pilot practice remains available');
+        await launch.click();
+      }
       await page.locator('#g10PracticePanel').waitFor();
       assert.equal(new URL(page.url()).searchParams.get('practiceFrom'),pair.source,label);
       assert.equal(await page.locator('#questionText').innerHTML(),prompt,label);
@@ -185,6 +198,66 @@ async function offline(browser,base) {
     await page.goto(baseRoute(base,absent.target,'ta',absent.source));
     await page.locator('#triggleUnavailable').waitFor();
   } finally { await context.close(); }
+}
+
+// The pilot acceptance checks are part of the existing audited browser task.
+// Verify the new student contract in both languages without replacing any
+// existing question, answer, figure, recall, or practice assertions.
+async function checkZenPilot(openPage,base) {
+  const page=await openPage();
+  try {
+    for(const width of [320,360,390,412]) {
+      await page.setViewportSize({width,height:844});
+      for(const lang of ['en','ta']) {
+        const chapterRoute=section=>new URL('index.html?class=9&chapter=g9-ch1&lang='+lang+(section?'&section='+section:''),base).href;
+        const fits=async label=>assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),label+' horizontal overflow');
+        await page.goto(chapterRoute('examples'),{waitUntil:'domcontentloaded'});
+        const cards=page.locator('.hub-example-grid > .hub-example-card');
+        await cards.first().waitFor();
+        assert.equal(await cards.count(),35,'all examples preserved');
+        assert.equal(await cards.locator('.hub-example-icon svg').count(),35,'solved-problem vector icons');
+        assert.equal(await cards.locator('.hub-example-difficulty').count(),35,'difficulty labels preserved');
+        assert.equal(await page.locator('.hub-example-grid').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length),3,'compact example grid');
+        assert(await page.locator('#homeBtn').isVisible(),'Home remains reachable');
+        assert(await page.locator('.hub-back-menu').isVisible(),'chapter breadcrumb remains reachable');
+        await fits('example index');
+        await page.locator('.hub-back-menu').click();
+        const conceptCard=page.locator('[data-hub-section="concepts"] strong');
+        await conceptCard.waitFor();
+        assert.equal(await conceptCard.textContent(),lang==='en'?'Visual Concepts':'காட்சிக் கருத்துகள்');
+        assert.equal(await page.locator('.hub-revision-link .hub-section-icon svg').count(),1,'Sigma is a vector icon');
+        await conceptCard.click();
+        const links=page.locator('[data-nav] .sp2-nav-button');
+        await links.first().waitFor();
+        assert.equal(await links.count(),7);
+        const title=await links.nth(1).locator('.sp2-nav-name').textContent();
+        await links.nth(1).click();
+        assert.equal(await page.locator('.sp2-concept-heading h4').textContent(),title,'index and concept titles agree');
+        await fits('concept');
+        await page.goto(baseRoute(base,'c9-1-example-1-1',lang),{waitUntil:'domcontentloaded'});
+        await page.locator('#pilotOriginalQuestion summary').waitFor();
+        await page.locator('#pilotOriginalQuestion summary').click();
+        const original=await page.evaluate(lang=>window.TRIGGLE_CLASSES[9].items.find(q=>q.id==='c9-1-example-1-1').q[lang],lang);
+        assert.equal(await page.locator('#pilotOriginalQuestion>div').textContent(),original,'original question exact');
+        const final=await page.locator('.final-answer-value').textContent();
+        await page.locator('.vp-toggle [data-mode=detailed]').click();
+        assert.equal(await page.locator('.final-answer-value').textContent(),final,'same mathematical answer in both modes');
+        await page.locator('.vp-toggle [data-mode=exam]').click();
+        await fits('question reader');
+        await page.goto(new URL('revision/index.html?grade=9&chapter=1&lang='+lang,base).href,{waitUntil:'domcontentloaded'});
+        await page.locator('article.paper').first().waitFor();
+        assert.equal(await page.locator('article.paper').count(),7,'all revision topics retained');
+        assert.equal(await page.locator('.modes').count(),0,'memory test removed');
+        assert.equal(await page.locator('article.paper .actions').count(),0,'revision card actions removed');
+        const bookmark=page.locator('article.paper .bookmark').first();
+        const wasSaved=await bookmark.getAttribute('aria-pressed');
+        await bookmark.click();
+        assert.notEqual(await bookmark.getAttribute('aria-pressed'),wasSaved,'bookmarks remain functional');
+        await bookmark.click();
+        await fits('revision');
+      }
+    }
+  }finally{await page.close();}
 }
 
 async function main() {
@@ -264,6 +337,7 @@ async function main() {
     }
     await page.close();
     if (!targeted) await checkPairs(openPage,base).catch(error=>failures.push({phase:'practice',error:error.message}));
+    if (!targeted&&!live&&engine==='chromium') await checkZenPilot(openPage,base).catch(error=>failures.push({phase:'zen-pilot',error:error.message}));
     if(staged&&engine==='chromium') await offline(browser,base).catch(error=>failures.push({phase:'offline',error:error.message}));
     if(flag('report')) fs.writeFileSync(flag('report'),JSON.stringify({tested,failures},null,2)+'\n');
     for(const failure of failures) console.error(JSON.stringify(failure));

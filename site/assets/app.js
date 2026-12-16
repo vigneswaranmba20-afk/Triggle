@@ -273,14 +273,18 @@
  let breadcrumbView;
  const pilotBar=document.querySelector('.appbar'),pilotCrumb=$('crumb'),pilotCrumbParent=pilotCrumb.parentElement;
  const pilotHome=$('homeBtn'),pilotHomeParent=pilotHome.parentElement;
- let pilotLastY=0;
+ let pilotLastY=0,pilotGestureUntil=0;
+ const pilotGesture=()=>{pilotGestureUntil=performance.now()+900;};
+ window.addEventListener('wheel',pilotGesture,{passive:true,capture:true});
+ window.addEventListener('touchmove',pilotGesture,{passive:true,capture:true});
+ window.addEventListener('keydown',e=>{if(['PageUp','PageDown','Home','End'].includes(e.key))pilotGesture();});
  function pilotScroll(event){
    if(!document.body.classList.contains('g9-ch1-zen'))return;
    const target=event.target;
    if(target!==document&&target!==window&&target!==document.querySelector('.workspace')&&target!==document.querySelector('.lesson-container'))return;
    const y=target===document||target===window?window.scrollY:target.scrollTop;
    if(y<12||y<pilotLastY-4)pilotBar.classList.remove('pilot-bar-hidden');
-   else if(y>56&&y>pilotLastY+6&&!pilotBar.contains(document.activeElement)&&!$('pathDialog').open)pilotBar.classList.add('pilot-bar-hidden');
+   else if(performance.now()<pilotGestureUntil&&y>56&&y>pilotLastY+6&&!pilotBar.contains(document.activeElement)&&!$('pathDialog').open)pilotBar.classList.add('pilot-bar-hidden');
    if(Math.abs(y-pilotLastY)>4||y<12)pilotLastY=y;
  }
  window.addEventListener('scroll',pilotScroll,{capture:true,passive:true});
@@ -289,9 +293,9 @@
    document.body.classList.toggle('g9-ch1-zen',active);
    if(active){if(pilotHome.parentElement!==pilotBar)pilotBar.prepend(pilotHome);}
    else if(pilotHome.parentElement!==pilotHomeParent)pilotHomeParent.prepend(pilotHome);
-   if(active&&!chapterOverview){if(pilotCrumb.parentElement!==pilotBar)pilotBar.insertBefore(pilotCrumb,$('browseBtn'));}
+   if(active&&!chapterOverview){if(pilotCrumb.parentElement!==pilotBar)pilotBar.append(pilotCrumb);}
    else if(pilotCrumb.parentElement!==pilotCrumbParent)pilotCrumbParent.prepend(pilotCrumb);
-   pilotBar.classList.remove('pilot-bar-hidden');pilotLastY=0;
+   pilotBar.classList.remove('pilot-bar-hidden');pilotLastY=0;pilotGestureUntil=0;
  }
  function pilotQuestion(){
    const active=document.body.classList.contains('g9-ch1-zen')&&!practice&&!Array.isArray(current.choices);
@@ -978,7 +982,9 @@
    }
     // Chapter-only typography: follow lesson, chapter hub, browser back, language and grade switching.
     const typographyChapter=homeView||classIndex?null:(chapterOverview?.number??chapterForItem(current)?.number);
-     pilotNavigation(grade===9&&String(typographyChapter)==='1');
+     const pilotRoute=new URLSearchParams(location.search);
+     const pilotReference=pilotRoute.get('conceptView')==='reference'||pilotRoute.has('explore')||location.hash.startsWith('#idea-');
+     pilotNavigation(grade===9&&String(typographyChapter)==='1'&&!pilotReference&&(!!chapterOverview||(!practice&&current?.kind!=='practice')));
     document.body.classList.toggle('g10-ch2-type',grade===10&&String(typographyChapter)==='2');
    $('questionReturn').hidden=true;
    const showingQuestion=!homeView&&!classIndex&&!chapterOverview;

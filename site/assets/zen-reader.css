@@ -597,7 +597,7 @@ body.g9-ch1-zen #pilotOriginalQuestion>div{padding:.4rem .6rem;white-space:pre-w
 .g9-ch1-zen.zen-reader #questionText{padding:.75rem!important;}
 .g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .vp-stage{padding:.55rem var(--inset)!important;}
 .g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .worked-step{margin:.2rem 0!important;}
-.g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .step-reason{line-height:1.45!important;font-size:.9rem!important;}
+.g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .step-reason{font-size:var(--copy)!important;line-height:var(--leading)!important;}
 .g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .step-equation{margin:.25rem 0!important;}
 .g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .pilot-generic-stage .vp-stage-heading h3{display:none!important;}
 .g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .pilot-simple-stage :is(.vp-mark,.part-marks){display:none!important;}
