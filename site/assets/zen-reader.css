@@ -539,3 +539,18 @@ body:has(#chapterOverview[data-study="concepts"]:not([hidden]) [data-view="lesso
   }
  }
 }
+
+@layer textbook {
+/* Zen pilot preserves the existing page, border and text variables. */
+.g9-ch1-zen.zen-reader .appbar{flex-wrap:nowrap!important;gap:.25rem!important;}
+.g9-ch1-zen.zen-reader .appbar #crumb{flex:1;min-width:0;gap:.1rem!important;flex-wrap:wrap!important;}
+.g9-ch1-zen.zen-reader .appbar #crumb .crumb-link{min-height:44px!important;font-size:.76rem!important;text-decoration:none!important;}
+.g9-ch1-zen.zen-reader #questionText{padding:.75rem!important;}
+.g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .vp-stage{padding:.55rem var(--inset)!important;}
+.g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .worked-step{margin:.2rem 0!important;}
+.g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .step-reason{line-height:1.45!important;font-size:.9rem!important;}
+.g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] .step-equation{margin:.25rem 0!important;}
+.g9-ch1-zen.zen-reader #stepsList[data-mode="exam"] [hidden]{display:none!important;}
+.g9-ch1-zen.zen-reader :is(.brand-mobile,#browseBtn,#homeBtn,.status-row){display:none!important;}
+.g9-ch1-zen.zen-reader .appbar.pilot-bar-hidden:not(:focus-within){transform:translateY(-105%);}
+}
