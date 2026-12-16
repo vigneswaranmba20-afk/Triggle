@@ -115,7 +115,7 @@
       const placement = visual?.[mode];
       let visualStage;
       controls.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.mode === mode)));
-      heading.textContent = exam ? (zenPilot?t('Solution','தீர்வு'):t('Exam-ready solution', 'தேர்வுக்கான தீர்வு')) : t('Understand the solution', 'தீர்வைப் புரிந்துகொள்க');
+      heading.textContent = exam ? t('Exam-ready solution', 'தேர்வுக்கான தீர்வு') : t('Understand the solution', 'தீர்வைப் புரிந்துகொள்க');
       badge.hidden = (!exam && grade!==9) || !total;
       list.dataset.mode = mode;
       if (total) list.dataset.total = String(total);

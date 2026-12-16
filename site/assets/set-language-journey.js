@@ -9,6 +9,10 @@
   const auroraDiscoveries=new Map();
   let overlapCount=6;
   const pick=(v,l)=>typeof v==='string'?v:(v?.[l]||v?.en||'');
+  // Student display labels keyed by canonical concept IDs. The source book and
+  // generated offline TeX lookup stay immutable; revision uses the same labels.
+  const displayTitles=Object.freeze({"set":{"en":"Set Membership","ta":"கண உறுப்புகள்"},"forms":{"en":"Forms of a Set","ta":"கணத்தைக் குறிப்பிடும் முறைகள்"},"types":{"en":"Types of Sets, Subsets and Cardinality","ta":"கண வகைகள், உட்கணம், ஆதி எண்"},"operations":{"en":"Set Operations","ta":"கணச் செயல்கள்"},"properties":{"en":"Laws of Set Operations","ta":"கணச் செயல்களின் பண்புகள்"},"demorgan":{"en":"De Morgan’s Laws","ta":"டி மார்கன் விதிகள்"},"cardinality":{"en":"Cardinality of Sets","ta":"கணங்களின் ஆதி எண்"}});
+  const displayTitle=(stage,lang)=>pick(displayTitles[stage.id]||stage.title,lang);
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const plain=s=>Array.isArray(s)?s.map(plain).join(''):typeof s==='object'?(s?.fallback||''):String(s??'');
   const htmlMath=s=>{s=window.TriggleG9Math?.text(s)??s;return window.TriggleNotation?.render(s)||esc(s);};
@@ -147,7 +151,7 @@
         button.querySelector('.sp2-done-mark').textContent=done.has(stage.id)?'✓':'';
         button.querySelector('.sp2-done-mark').hidden=!done.has(stage.id);
         const arrow=button.querySelector('.study-index-chevron');if(arrow)arrow.hidden=done.has(stage.id);
-        button.setAttribute('aria-label',pick(stage.title,lang)+(done.has(stage.id)?(lang==='ta'?' · கற்றது':' · learned'):''));
+        button.setAttribute('aria-label',displayTitle(stage,lang)+(done.has(stage.id)?(lang==='ta'?' · கற்றது':' · learned'):''));
       });
       if(active>=0)root.querySelector('[data-journey-index]').textContent=compact?((active+1)+' / '+book.stages.length):t.position(active+1,book.stages.length);
       root.querySelector('[data-footer-prev]').disabled=active===0;
@@ -163,7 +167,7 @@
     }
     book.stages.forEach((stage,i)=>{
       const button=window.TriggleOrigami.conceptLink(i,()=>show(i,true));button.dataset.index=String(i);
-      button.innerHTML='<span class="sp2-nav-number">'+(i+1)+'</span><span class="sp2-nav-name">'+esc(pick(stage.title,lang))+'</span><span class="sp2-done-mark" aria-hidden="true"></span>';
+      button.innerHTML='<span class="sp2-nav-number">'+(i+1)+'</span><span class="sp2-nav-name">'+esc(displayTitle(stage,lang))+'</span><span class="sp2-done-mark" aria-hidden="true"></span>';
       window.TriggleOrigami.appendConcept(nav,button);
     });
      root.querySelector('[data-footer-prev]').addEventListener('click',()=>show(active-1,true));
@@ -601,7 +605,7 @@
 
     function compactLesson(stage,index){
       const title=panel.querySelector('.sp2-concept-heading');
-      title.querySelector('h4').textContent=pick(stage.title,lang);
+      title.querySelector('h4').textContent=displayTitle(stage,lang);
       const lab=panel.querySelector('[data-demo]'),controls=lab.querySelector('[data-demo-controls]'),result=lab.querySelector('[data-demo-output]');
       const formula=document.createElement('div');formula.className='sp2-formula folio-formula';
       formula.setAttribute('role','group');formula.setAttribute('aria-label',lang==='ta'?'சூத்திரம்':'Formula');
@@ -724,7 +728,7 @@
         : pick(stage.why,lang);
       panel.innerHTML=
         '<div class="sp2-concept-heading" tabindex="-1">'+
-         '<h4>'+esc((index+1)+'. '+pick(stage.title,lang))+'</h4></div>'+
+         '<h4>'+esc((index+1)+'. '+displayTitle(stage,lang))+'</h4></div>'+
         demoShell(demoTitle)+
         '<details class="sp2-explanation" open><summary>'+esc(t.understand)+'</summary>'+
         '<div class="sp2-explanation-body">'+
@@ -817,5 +821,5 @@
     else showIndex(false,false);
     return true;
   }
-  window.TriggleSetJourney=Object.freeze({mount});
+  window.TriggleSetJourney=Object.freeze({mount,displayTitle});
 })();

@@ -293,8 +293,8 @@
    document.body.classList.toggle('g9-ch1-zen',active);
    if(active){if(pilotHome.parentElement!==pilotBar)pilotBar.prepend(pilotHome);}
    else if(pilotHome.parentElement!==pilotHomeParent)pilotHomeParent.prepend(pilotHome);
-   if(active&&!chapterOverview){if(pilotCrumb.parentElement!==pilotBar)pilotBar.append(pilotCrumb);}
-   else if(pilotCrumb.parentElement!==pilotCrumbParent)pilotCrumbParent.prepend(pilotCrumb);
+   // Preserve the existing reader context row and its keyboard/touch controls.
+   if(pilotCrumb.parentElement!==pilotCrumbParent)pilotCrumbParent.prepend(pilotCrumb);
    pilotBar.classList.remove('pilot-bar-hidden');pilotLastY=0;pilotGestureUntil=0;
  }
  function pilotQuestion(){
@@ -552,7 +552,7 @@
   addJump(jump,'',lang==='ta'?'செல்ல வேண்டிய பகுதியைத் தேர்ந்தெடுக்கவும்…':'Choose where to go…');
   if(chapter.id==='g9-ch1'){
     const group=document.createElement('optgroup');group.label=lang==='ta'?'சிறு பாடங்கள்':'Learning concepts';
-    (window.TRIGGLE_SET_PATH?.stages||[]).forEach((stage,i)=>addJump(group,'concept:'+i,(i+1)+'. '+tr(stage.title)));
+    (window.TRIGGLE_SET_PATH?.stages||[]).forEach((stage,i)=>addJump(group,'concept:'+i,(i+1)+'. '+(window.TriggleSetJourney?.displayTitle(stage,lang)||tr(stage.title))));
     addJump(group,'lab',lang==='ta'?'வென் பட ஆய்வகம்':'Interactive Venn lab');
     jump.append(group);
   }
@@ -1148,8 +1148,9 @@
   if (stage) {
     const conceptLabel=lang==='ta'?'கருத்து':'Concept';
     relatedConcept.lastElementChild.textContent=conceptLabel;
-    relatedConcept.title=tr(stage.title);
-    relatedConcept.setAttribute('aria-label',conceptLabel+' · '+tr(stage.title));
+    const relatedTitle=setPath?(window.TriggleSetJourney?.displayTitle(stage,lang)||tr(stage.title)):tr(stage.title);
+    relatedConcept.title=relatedTitle;
+    relatedConcept.setAttribute('aria-label',conceptLabel+' · '+relatedTitle);
     relatedConcept.onclick = () => openChapterSection('concepts', chapterForItem(current), conceptIndexForQuestion);
   }
   $('markDone').setAttribute('aria-pressed',String(completed.has(current.id)));$('markDone').setAttribute('aria-label',ui(completed.has(current.id)?'learned':'markDone'));$('markDone').innerHTML=(completed.has(current.id)?'✓ ':'○ ')+'<span>'+esc(ui(completed.has(current.id)?'learned':'markDone'))+'</span>';
