@@ -42,7 +42,7 @@ def production_release_enabled(name, config=HERE/'production.env'):
     return values[0] == 'RELEASED'
 
 
-def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=False, independent_practice=False):
+def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=False, independent_practice=False, gate=False):
     out=out.resolve()
     if REPO==out or REPO in out.parents:
         raise ValueError("Use a separate build directory outside the checkout")
@@ -161,6 +161,9 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
         (ep_out/'exam-papers.css').write_text(ep_css, encoding='utf-8')
         shutil.copyfile(site/'exam-papers/exam-papers.js', ep_out/'exam-papers.js')
     (out/'questions.json').write_text(json.dumps(rows,ensure_ascii=False,separators=(',',':')))
+    if gate:
+        from review_gate import partition
+        partition(out, rows)
     client = (site/'tools/fresh_client.js').read_text()
     for name, script in [('reader.js', './sw.js'), ('revision/revision.js', '../sw.js')]:
         bundle = out/name
@@ -168,7 +171,7 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
             with bundle.open('a', encoding='utf-8') as stream:
                 stream.write("\n" + client.replace("/* FRESH_SCRIPT */ ''", repr(script)))
     files=sorted(p for p in out.rglob('*') if p.is_file() and not p.name.startswith('.') and p.name!='sw.js')
-    precache_files=[p for p in files if p.suffix.lower()!='.pdf']
+    precache_files=[p for p in files if p.suffix.lower()!='.pdf' and out/'teacher' not in p.parents]
     digest=hashlib.sha256()
     for p in files:
         digest.update(str(p.relative_to(out)).encode()+b'\0'+p.read_bytes())
@@ -196,16 +199,18 @@ if __name__=='__main__':
     mode.add_argument('--infinity-review', action='store_true', help='Include Project Infinity in an isolated review build')
     mode.add_argument('--prism-fusion-review', action='store_true', help='Include the Chapters 2–3 Fusion review')
     mode.add_argument('--socrates-review', action='store_true', help='Include the two Socrates pilot lessons for review')
+    mode.add_argument('--curriculum-check', action='store_true', help='All authored routes for isolated local tests only')
     mode.add_argument('--production', action='store_true', help='Use the versioned Grade 12 content release setting')
     args = parser.parse_args()
-    include_infinity = production_release_enabled('G12_INFINITY_RELEASE') if args.production else args.infinity_review
-    include_fusion = production_release_enabled('G12_PRISM_FUSION_RELEASE') if args.production else args.prism_fusion_review
-    include_socrates = production_release_enabled('G12_SOCRATES_RELEASE') if args.production else args.socrates_review
-    include_practice = production_release_enabled('G12_INDEPENDENT_PRACTICE_RELEASE') if args.production else args.socrates_review
+    production_flags = args.production or args.curriculum_check
+    include_infinity = production_release_enabled('G12_INFINITY_RELEASE') if production_flags else args.infinity_review
+    include_fusion = production_release_enabled('G12_PRISM_FUSION_RELEASE') if production_flags else args.prism_fusion_review
+    include_socrates = production_release_enabled('G12_SOCRATES_RELEASE') if production_flags else args.socrates_review
+    include_practice = production_release_enabled('G12_INDEPENDENT_PRACTICE_RELEASE') if production_flags else args.socrates_review
     if args.production and include_fusion and not include_infinity:
         parser.error('PRISM Fusion requires the INFINITY chapter reader in production')
     if args.production and include_socrates and not include_fusion:
         parser.error('Socrates requires the PRISM Fusion chapter reader in production')
     size = build(args.output, infinity_review=include_infinity, prism_fusion_review=include_fusion,
-                 socrates=include_socrates, independent_practice=include_practice)
+                 socrates=include_socrates, independent_practice=include_practice, gate=args.production)
     print(f"Built Grade 12 reader; {size:,} bytes before service worker.")

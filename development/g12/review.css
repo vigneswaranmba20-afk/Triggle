@@ -1,0 +1,13 @@
+.g12-reviewed,.g12-locked{display:inline-flex;align-items:center;gap:.3rem;font:500 .8rem/1.45 system-ui;color:#287455;max-width:100%}
+.g12-locked{color:#64748b}
+.g12-reviewed svg,.g12-locked svg{flex:none}
+.question-heading{flex-wrap:wrap}
+#review-dialog{box-sizing:border-box;max-width:min(24rem,94vw);width:100%;margin:auto;padding:1.4rem;border:1px solid #dee6e3;border-radius:18px;color:#183833;background:white}
+#review-dialog::backdrop{background:#10272255}
+#review-dialog h2{margin:0 0 1.2rem;font-size:1.25rem}
+#review-dialog div,#review-dialog footer{display:flex;gap:.45rem;justify-content:flex-end;margin-top:.4rem;padding:0}
+#review-dialog input,#review-dialog button,.review-exit{font:inherit;font-size:1rem;border:1px solid #cbdad6;border-radius:10px;background:white;color:#23413d;padding:.6rem;min-height:44px}
+#review-dialog input{min-width:0;flex:1}
+#review-dialog button[type=submit]{background:#205f51;color:white}
+#review-dialog p{color:#93362c;font-size:.9rem;min-height:1.3em}
+.review-exit{display:block;margin:.35rem auto;font-size:.82rem}

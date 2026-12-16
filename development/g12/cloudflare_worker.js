@@ -846,12 +846,90 @@ async function handleAuthEndpoint(request, env, url, publicMode, nowSeconds) {
   return jsonResponse({ ok: false, error: 'not_found' }, 404);
 }
 
+async function teacherAsset(request, env, url) {
+  const prefix = '/site/g12-preview/teacher/';
+  let name = url.pathname.slice(prefix.length);
+  if (name.endsWith('/') || !name) name += 'index.html';
+  const types = {js:'application/javascript', mjs:'application/javascript', html:'text/html',
+    json:'application/json', css:'text/css', svg:'image/svg+xml', woff2:'font/woff2',
+    png:'image/png', pdf:'application/pdf', webmanifest:'application/manifest+json', txt:'text/plain'};
+  const mime = types[name.split('.').pop()];
+  if (typeof mime !== 'string' || !/^[a-zA-Z0-9_./-]+$/.test(name)) return jsonResponse({},404);
+  const asset = await env.ASSETS.fetch(new Request(new URL(prefix+name+'.bin',url)));
+  if (!asset.ok || /text\/html/i.test(asset.headers.get('content-type'))) {
+    return jsonResponse({error:'not_found'},404,{'X-G12-Access-Mode':'LOCKED'});
+  }
+  const data = new Uint8Array(await asset.arrayBuffer());
+  const key = await crypto.subtle.importKey('raw',await sha256('grade12-assets-v1:'+env.G12_SESSION_SECRET),
+    'AES-GCM',false,['decrypt']);
+  const bytes = await crypto.subtle.decrypt({name:'AES-GCM',iv:data.slice(0,12),
+    additionalData:encoder.encode(name)},key,data.subarray(12));
+  const headers = {'Content-Type':mime, 'Content-Length':String(bytes.byteLength)};
+  return withProtectedAssetHeaders(new Response(request.method==='HEAD'?null:bytes,{headers}),url,false);
+}
+
+// Public reader assets contain only released chapters. Teacher assets use a
+// separate namespace, never a cookie-dependent variant of a cached public URL.
+async function reviewRequest(request, env, url, now, publicMode) {
+  const endpoint = url.pathname.startsWith('/site/g12-preview/__auth/');
+  if (!publicMode && !endpoint) return jsonResponse({error:'locked'}, 403);
+  const review = {...env, G12_ACCESS_CODE: env.GRADE12_REVIEW_PASSWORD};
+  const db = env.G12_REVIEW_DB;
+  if (!db || !hasValidAuthConfig(review)) return jsonResponse({error:'unavailable'}, 503);
+  const token = readCookie(request, COOKIE_NAME);
+  const valid = await verifySessionToken(token, review, now);
+  const id = valid ? toBase64Url(await sha256(token)) : null;
+  if (endpoint && url.pathname.endsWith('/unlock') && request.method === 'POST' && checkSameOrigin(request, url)) {
+    // Atomic, cross-isolate limit. Never persist an address, password or cookie.
+    const key = await rateLimitKey(request, review);
+    const {windowSeconds, maxFailures} = getRateLimitSettings(review);
+    const result = await db.prepare(
+      'INSERT INTO attempts (id, expires, n) VALUES (?, ?, 1) ON CONFLICT(id) DO UPDATE SET n=CASE WHEN expires<=? THEN 1 ELSE n+1 END, expires=CASE WHEN expires<=? THEN excluded.expires ELSE expires END RETURNING n, expires'
+    ).bind(key, now + windowSeconds, now, now).first();
+    if (result.n > maxFailures) return jsonResponse({error:'rate_limited'}, 429, {'Retry-After': String(result.expires-now)});
+    const response = await handleAuthEndpoint(request, review, url, false, now);
+    if (response.ok) {
+      const issued = response.headers.get('Set-Cookie').split(';')[0].split('=')[1];
+      await db.batch([
+        db.prepare('DELETE FROM attempts WHERE id=? OR expires<=?').bind(key, now),
+        db.prepare('DELETE FROM sessions WHERE expires<=?').bind(now),
+        db.prepare('INSERT INTO sessions VALUES (?, ?)').bind(toBase64Url(await sha256(issued)), now+SESSION_TTL_SECONDS)
+      ]);
+    }
+    return response;
+  }
+  if (endpoint && url.pathname.endsWith('/status') && request.method === 'GET') {
+    const session = valid && await db.prepare('SELECT expires FROM sessions WHERE id=? AND expires>?').bind(id, now).first();
+    return jsonResponse({authenticated: !!session, remaining: session ? session.expires-now : 0});
+  }
+  if (endpoint) {
+    const response = await handleAuthEndpoint(request, review, url, false, now);
+    if (response.ok && id && url.pathname.endsWith('/logout')) {
+      await db.prepare('DELETE FROM sessions WHERE id=?').bind(id).run();
+    }
+    return response;
+  }
+  if (!valid || !await db.prepare('SELECT 1 FROM sessions WHERE id=? AND expires>?').bind(id, now).first()) {
+    return jsonResponse({error:'authentication_required'}, 401);
+  }
+  return teacherAsset(request,env,url);
+}
+
 export async function handleRequest(request, env, options = {}) {
   const nowSeconds = options.nowSeconds ?? Math.floor(Date.now() / 1000);
   try {
     const url = new URL(request.url);
     const { pathname } = url;
     const publicMode = isPublicMode(env);
+
+    // Reject ambiguous asset spellings before Pages normalizes the path.
+    if (/%|\\|\/\//.test(pathname) && /g12|teacher|%2f|%5c/i.test(pathname)) {
+      return jsonResponse({error:'bad_path'}, 400);
+    }
+    if (/^\/site\/g12-preview\/teacher(?:\/|$)/i.test(pathname) ||
+        (publicMode && pathname.startsWith('/site/g12-preview/__auth/'))) {
+      return await reviewRequest(request, env, url, nowSeconds, publicMode);
+    }
 
     // Normalize alternate Grade 12 entry points to the canonical protected path.
     if (pathname === '/site/g12-preview' || pathname === '/g12-preview' || pathname.startsWith('/g12-preview/')) {
@@ -866,10 +944,7 @@ export async function handleRequest(request, env, options = {}) {
 
     // Legacy raw Grade 12 asset paths must never bypass protection while locked.
     if (LEGACY_G12_PATTERNS.some(pattern => pattern.test(pathname))) {
-      if (!publicMode) {
-        return jsonResponse({ ok: false, error: 'authentication_required' }, 401);
-      }
-      return env.ASSETS.fetch(request);
+      return jsonResponse({ ok: false, error: 'authentication_required' }, 401);
     }
 
     // Any route outside /site/g12-preview/ passes through untouched (Grades 9 & 10 remain public).
@@ -936,8 +1011,9 @@ export async function handleRequest(request, env, options = {}) {
     }
 
     // Authenticated preview visitor: serve protected asset with private no-store headers.
-    const assetRes = await env.ASSETS.fetch(request);
-    return withProtectedAssetHeaders(assetRes, url, false);
+    const fullReader = new URL(url);
+    fullReader.pathname = url.pathname.replace('/site/g12-preview/', '/site/g12-preview/teacher/');
+    return await teacherAsset(request,env,fullReader);
   } catch {
     return jsonResponse({ ok: false, error: 'unavailable' }, 503);
   }

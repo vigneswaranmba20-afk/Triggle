@@ -70,12 +70,13 @@ window.InfinityReview = (() => {
       T(exampleCount + ' examples', exampleCount + ' எடுத்துக்காட்டுகள்')) : null;
     const practiceTile = hubTile(route(chapter), CHECKLIST_ICON, T('MCQ Practice', 'பலவுள் தெரிவுப் பயிற்சி'),
       questionCount(practiceCount));
+    if(window.G12Review&&!G12Review.teacher)conceptsTile.querySelector('small')?.replaceChildren(G12Review.badge(false,true));
     conceptsTile.classList.add('study-concepts');
     if (examplesTile) examplesTile.classList.add('study-examples');
     practiceTile.classList.add('study-practice');
     paths.append(conceptsTile);
     if (window.TriggleStudy) {
-      const revisionTile = hubTile('', BOOK_ICON, T('Formulas & Revision', 'சூத்திரங்களும் மீள்பார்வையும்'), T('Memory Test', 'நினைவுச் சோதனை'));
+      const revisionTile = hubTile('', BOOK_ICON, T('Formulas & Revision', 'சூத்திரங்களும் மீள்பார்வையும்'), '');
       revisionTile.href = './revision/index.html?grade=12&chapter=' + chapter + '&lang=' + lang;
       paths.append(revisionTile);
     }

@@ -235,7 +235,7 @@ async function main() {
     for (const entry of await fs.readdir(path.join(root, 'site'))) {
       if (entry !== 'g12-preview') await fs.symlink(path.join(root, 'site', entry), path.join(stage, entry));
     }
-    execFileSync('python3', [path.join(root, 'development/g12/build.py'), '--production', path.join(stage, 'g12-preview')]);
+    execFileSync('python3', [path.join(root, 'development/g12/build.py'), '--curriculum-check', path.join(stage, 'g12-preview')]);
     host = await server(stage);
     browser = await chromium.launch(launchOptions());
     for (const width of [320, 360, 375, 390, 412, 768, 1440]) {

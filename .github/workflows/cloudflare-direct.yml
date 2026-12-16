@@ -198,6 +198,7 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID || secrets.R2_ACCOUNT_ID }}
           G12_ACCESS_CODE: ${{ secrets.G12_ACCESS_CODE }}
+          GRADE12_REVIEW_PASSWORD: ${{ secrets.GRADE12_REVIEW_PASSWORD }}
           G12_SESSION_SECRET: ${{ secrets.G12_SESSION_SECRET }}
         shell: bash
         run: |
@@ -209,6 +210,17 @@ jobs:
             test -n "$G12_ACCESS_CODE" || { echo "::error::Missing G12_ACCESS_CODE secret; refusing to publish protected preview without auth secrets"; exit 1; }
             test "${#G12_SESSION_SECRET}" -ge 32 || { echo "::error::Missing or weak G12_SESSION_SECRET secret; refusing to publish"; exit 1; }
           fi
+          test "${#G12_SESSION_SECRET}" -ge 32
+          [[ "$GRADE12_REVIEW_PASSWORD" == 0* && "${#GRADE12_REVIEW_PASSWORD}" -le 32 ]] || { echo "::error::Configure GRADE12_REVIEW_PASSWORD"; exit 1; }
+          python3 - <<'PY'
+          import json, os, urllib.request
+          path = f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CLOUDFLARE_ACCOUNT_ID']}/pages/projects/{os.environ['CF_PROJECT']}"
+          req = urllib.request.Request(path, headers={'Authorization':'Bearer '+os.environ['CLOUDFLARE_API_TOKEN']})
+          config = json.load(urllib.request.urlopen(req, timeout=20))['result']['deployment_configs']['production']
+          assert config['env_vars']['GRADE12_REVIEW_PASSWORD']['type'] == 'secret_text'
+          assert config['d1_databases']['G12_REVIEW_DB']['id']
+          PY
+          node release-tools/development/g12/seal.mjs cf-release teacher-reference
           secrets_file="$(mktemp "$RUNNER_TEMP/g12-secrets.XXXXXX.json")"
           chmod 600 "$secrets_file"
           trap 'rm -f "$secrets_file"' EXIT
@@ -216,6 +228,7 @@ jobs:
           import json, os, sys
           mode = (os.environ.get("G12_ACCESS_MODE") or "LOCKED").strip().upper()
           payload = {"G12_ACCESS_MODE": "PUBLIC" if mode == "PUBLIC" else "LOCKED"}
+          payload["GRADE12_REVIEW_PASSWORD"] = os.environ["GRADE12_REVIEW_PASSWORD"]
           if os.environ.get("G12_ACCESS_CODE"):
               payload["G12_ACCESS_CODE"] = os.environ["G12_ACCESS_CODE"]
           if os.environ.get("G12_SESSION_SECRET"):
@@ -232,6 +245,7 @@ jobs:
         if: steps.final_head.outputs.deploy == 'true'
         env:
           G12_ACCESS_CODE: ${{ secrets.G12_ACCESS_CODE }}
+          GRADE12_REVIEW_PASSWORD: ${{ secrets.GRADE12_REVIEW_PASSWORD }}
         shell: bash
         run: |
           set -euo pipefail
@@ -292,7 +306,19 @@ jobs:
                   assert st == 200 and body == Path("cf-release/site/g12-preview/questions.json").read_bytes()
                   assert {k.lower(): v for k, v in hdrs.items()}.get("x-g12-access-mode") == "PUBLIC"
                   released_assets = (infinity_assets if infinity_released else ()) + (fusion_assets if fusion_released else ()) + ("socrates-ch6-data.js", "socrates-ch6.js")
-                  for asset in released_assets:
+                  for asset in ("questions.json", *released_assets):
+                      assert req(f"{base}/site/g12-preview/teacher/{asset}")[0] == 401
+                  opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+                  headers = {"Content-Type":"application/json", "Origin":base, "X-Requested-With":"samacheer-g12-gate"}
+                  auth = f"{base}/site/g12-preview/__auth/"
+                  assert req(auth+"unlock", "POST", headers, json.dumps({"code":os.environ["GRADE12_REVIEW_PASSWORD"]}).encode(), opener)[0] == 200
+                  for asset in ("questions.json", *released_assets):
+                      st, hdrs, content = req(f"{base}/site/g12-preview/teacher/{asset}", opener=opener)
+                      assert st == 200 and content == (Path("teacher-reference")/asset).read_bytes()
+                      assert "no-store" in {k.lower():v for k,v in hdrs.items()}["cache-control"]
+                  assert req(auth+"logout","POST",headers,b"{}",opener)[0] == 200
+                  assert req(f"{base}/site/g12-preview/teacher/questions.json",opener=opener)[0] == 401
+                  for asset in ("socrates-ch6-data.js", "socrates-ch6.js", "infinity-content.js", "infinity.js", "infinity.css"):
                       st, _, body = req(f"{base}/site/g12-preview/{asset}")
                       assert st == 200 and body == (grade12 / asset).read_bytes(), f"{base} {asset}"
               else:
@@ -328,6 +354,7 @@ jobs:
                   assert ust == 200, f"{base} unlock expected 200 got {ust}"
                   qst, qhdrs, qbody = req(f"{base}/site/g12-preview/questions.json", opener=opener)
                   assert qst == 200, f"{base} authenticated questions.json expected 200 got {qst}"
+                  grade12 = Path("teacher-reference")
                   expected = (grade12 / "questions.json").read_bytes()
                   assert qbody == expected, f"{base} protected release questions differ from the validated artifact"
                   for asset in ("socrates-ch6-data.js", "socrates-ch6.js"):
@@ -365,15 +392,18 @@ jobs:
         working-directory: release-tools
         env:
           G12_ACCESS_CODE: ${{ secrets.G12_ACCESS_CODE }}
+          GRADE12_REVIEW_PASSWORD: ${{ secrets.GRADE12_REVIEW_PASSWORD }}
         run: node development/g12/test_live_reader.mjs
 
-      - name: Verify public INFINITY chapter concepts on samacheermaths.in
+      - name: Verify teacher-only INFINITY chapter concepts on samacheermaths.in
         if: steps.final_head.outputs.deploy == 'true' && env.G12_INFINITY_RELEASE == 'RELEASED' && env.G12_ACCESS_MODE == 'PUBLIC'
         working-directory: release-tools
+        env:
+          GRADE12_REVIEW_PASSWORD: ${{ secrets.GRADE12_REVIEW_PASSWORD }}
         run: |
           args=()
           if [[ "$G12_PRISM_FUSION_RELEASE" == RELEASED ]]; then args+=(--fusion); fi
-          node development/g12/infinity/test_release_browser.cjs https://samacheermaths.in/site/g12-preview/ "${args[@]}"
+          node development/g12/infinity/test_release_browser.cjs https://samacheermaths.in/site/g12-preview/teacher/ "${args[@]}"
 
       - name: Verify live Cloudflare mobile, bilingual and offline behavior
         if: steps.final_head.outputs.deploy == 'true'

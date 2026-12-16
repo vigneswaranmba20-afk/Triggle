@@ -11,7 +11,9 @@ from test_browser import Silent
 
 root=Path(sys.argv[1]).resolve()
 preview=root/'site/g12-preview'
-rows=json.loads((preview/'questions.json').read_text())
+public=json.loads((preview/'questions.json').read_text())
+rows=json.loads((preview/'teacher/questions.json').read_text())
+assert public == [q for q in rows if q['chapter']==1]
 exercises = [q for q in rows if q.get('kind') != 'textbook-example']
 assert len(exercises) == 1096 and len(rows) - len(exercises) == 467
 assert len({q['id'] for q in rows}) == len(rows)
@@ -80,17 +82,11 @@ try:
             page.screenshot(path='/tmp/g12-screenshots/chapter1-'+lang+'-360.png',full_page=True)
             assert page.locator('html').get_attribute('lang')==lang
             concepts = page.locator('a[href="#concepts-1"]')
-            has_concept_index = concepts.count() > 0
-            if has_concept_index:
-                concepts.click()
-                expect(page.locator('main')).to_have_attribute('data-route', 'concepts-1')
-            page.locator('a[href="#workshop"]').click()
-            expect(page.locator('main[data-route="workshop"] [data-scene]')).to_have_count(9)
-            page.go_back()
-            if has_concept_index:
-                expect(page.locator('main')).to_have_attribute('data-route', 'concepts-1')
-                page.go_back()
-            expect(page.locator('main')).to_have_attribute('data-route', 'chapter-1')
+            concepts.click()
+            expect(page.locator('#review-key')).to_be_visible()
+            assert not page.locator('[data-scene]').count()
+            page.keyboard.press('Escape')
+            page.locator('a[href="#chapter-1"]').click()
             page.locator('a[href="#ex-1.1"]').click()
             expect(page.locator('main[data-route="ex-1.1"] .exercise-grid a')).to_have_count(19)
             assert page.locator('.exercise-grid').evaluate("e=>getComputedStyle(e).gridTemplateColumns.split(' ').length")>=2

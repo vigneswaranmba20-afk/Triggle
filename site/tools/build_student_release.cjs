@@ -422,6 +422,16 @@ function buildStudentRelease(out, {androidRelease} = {}) {
   const files = [...html.matchAll(classicTag)].map(match => match[1]);
   assert(files.includes(mathFile) && files.includes(appFile) && files.includes('assets/visual-lessons.js'), 'Incomplete student script roster');
   const js = new Map(files.map(file => [file, read(file)]));
+  // The shared renderer includes senior worked contrasts. Only the full
+  // teacher reader needs these cases, including in unbundled asset copies.
+  const study = 'assets/socrates-study.js';
+  if (js.has(study)) {
+    const junior = js.get(study).replace(/      case 'g12-ch6-vector-projection':[\s\S]*?(?=      case 'types':)/, '')
+      .replace(/      case 'lab-0':[\s\S]*?(?=\n    }\n  }\n  let openHelp)/, '');
+    assert(!/case '(g12-|complex-lab-|lab-)/.test(junior));
+    js.set(study, junior);
+    fs.writeFileSync(path.join(out, study), junior);
+  }
   const {classes, curriculum: fullCurriculum, changes, window} = sourceData(files, js);
   const curriculum = androidRelease ? androidRelease.supportedCurriculum(fullCurriculum) :
     {...fullCurriculum, grades:fullCurriculum.grades.filter(row => grades.includes(row.grade))};

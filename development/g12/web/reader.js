@@ -590,7 +590,7 @@ function renderChapter1Block(){
   const sections=el('div','','section-links hub-tiles');
   const exCount=questions.filter(q=>chapterOf(q)===1&&q.kind==='textbook-example').length;
   sections.append(
-    hubTile('labs',BOOK_ICON,T('Concepts','கருத்துகள்'),T(Labs.length+' concepts',Labs.length+' கருத்துகள்')),
+    hubTile('labs',BOOK_ICON,T('Concepts','கருத்துகள்'),typeof Labs!=='undefined'?T(Labs.length+' concepts',Labs.length+' கருத்துகள்'):''),
     hubTile('workshop',LAB_ICON,T('Interactive workshop','ஊடாடும் பயிற்சிக்கூடம்'),T('9 labs','9 ஆய்வகங்கள்')),
     ...(exCount?[exampleTile(1,exCount)]:[])
   );
@@ -612,7 +612,7 @@ function renderChapter2Block(){
   const sections=el('div','','section-links hub-tiles');
   const exCount=questions.filter(q=>chapterOf(q)===2&&q.kind==='textbook-example').length;
   sections.append(
-    hubTile('complex-labs',BOOK_ICON,T('Concepts & Visual Labs','கருத்துகளும் காட்சி ஆய்வகங்களும்'),T(ComplexLabs.scenes.length+' concepts',ComplexLabs.scenes.length+' கருத்துகள்')),
+    hubTile('complex-labs',BOOK_ICON,T('Concepts & Visual Labs','கருத்துகளும் காட்சி ஆய்வகங்களும்'),typeof ComplexLabs==='undefined'?'':T(ComplexLabs.scenes.length+' concepts',ComplexLabs.scenes.length+' கருத்துகள்')),
     hubTile('complex-glossary',GUIDE_ICON,T('Symbol guide','குறியீட்டு வழிகாட்டி'),T(ch2Glossary.length+' symbols',ch2Glossary.length+' குறியீடுகள்'),T('Key formulas, Arg(z), cis θ & ω','முக்கிய குறியீடுகள், Arg(z), cis θ, ω')),
     ...(exCount?[exampleTile(2,exCount)]:[])
   );
@@ -653,6 +653,12 @@ function chapterHubCard(num,hash,iconSvg,titleText,metaText){
   const icon=el('span','','hub-tile-icon');icon.setAttribute('aria-hidden','true');icon.innerHTML=window.TriggleGlyph?.chapter('g12-ch'+Number(num))||iconSvg;
   const arrow=el('span','→','hub-tile-arrow');arrow.setAttribute('aria-hidden','true');
   top.append(icon,arrow);
+  if(window.G12Review){
+    const approved=G12Release.public.includes(Number(num));
+    arrow.replaceWith(G12Review.badge(approved,true));
+    if(!approved)metaText=T('Teacher view','ஆசிரியர் பார்வை');
+    else metaText=countLabel(G12Release.counts[Number(num)]);
+  }
   a.append(top,el('span',T('Chapter ','அத்தியாயம் ')+num,'chapter-hub-number'),el('strong',titleText),el('small',metaText));
   return a;
 }
@@ -671,7 +677,7 @@ function home(){
     const arrow=el('span','⌄');arrow.setAttribute('aria-hidden','true');
     toggle.append(document.createTextNode(T('Class 12 Mathematics','12 ஆம் வகுப்புக் கணிதம்')+' '),arrow);
     heading.replaceChildren(toggle);
-    const chapterCount=2+Object.keys(chapterTitles).filter(ch=>questions.some(q=>chapterOf(q)===Number(ch)&&q.kind!=='textbook-example')).length;
+    const chapterCount=window.G12Release?Object.keys(G12Release.counts).length:2+Object.keys(chapterTitles).filter(ch=>questions.some(q=>chapterOf(q)===Number(ch)&&q.kind!=='textbook-example')).length;
     header.append(heading,el('span',T(chapterCount+' chapters',chapterCount+' அத்தியாயங்கள்'),'g12-directory-count'));
     const options=el('div','','g12-class-options');
     options.id='g12-class-options';options.hidden=true;options.setAttribute('role','group');
@@ -682,7 +688,7 @@ function home(){
       option.setAttribute('aria-pressed',String(grade===12));
       option.onclick=()=>{
         if(grade===12){closeOptions();toggle.focus();return;}
-        location.href='../?class='+grade+'&lang='+encodeURIComponent(lang);
+        location.href=(window.G12Review?.teacher?'../../':'../')+'?class='+grade+'&lang='+encodeURIComponent(lang);
       };
       options.append(option);
     }
@@ -702,7 +708,7 @@ function home(){
   );
   for(const [ch,title] of Object.entries(chapterTitles)){
     const count=questions.filter(q=>chapterOf(q)===Number(ch)&&q.kind!=='textbook-example').length;
-    if(count){
+    if(count||window.G12Release?.counts[ch]){
       const concepts=window.InfinityReview?chapterConcepts(Number(ch)).length:0;
       const meta=concepts?countLabel(count)+' · '+T(concepts+(concepts===1?' concept':' concepts'),concepts+(concepts===1?' கருத்து':' கருத்துகள்')):countLabel(count);
       chHub.append(chapterHubCard(ch.padStart(2,'0'),'chapter-'+ch,EQUATION_ICON,title[lang],meta));
@@ -768,7 +774,9 @@ function examplesView(ch){
 function textbookQuestionHeading(q) {
   const isEx = q.kind === 'textbook-example';
   const number = (isEx ? T('Example ', 'எடுத்துக்காட்டு ') : T('Question ', 'வினா ')) + partLabel(q.key);
-  return window.TriggleGrade12Question.heading(chapterOf(q), number, q.difficulty, lang);
+  const heading=window.TriggleGrade12Question.heading(chapterOf(q), number, q.difficulty, lang);
+  if(window.G12Review?.reviewed.has(q.id))heading.append(G12Review.badge());
+  return heading;
 }
 
 function questionNav(q,top=false){
@@ -1021,6 +1029,7 @@ function question(q,keepOpen=false){
   const heading = el('div', '', 'question-heading');
   const title = el('h1', (isEx ? T('Example ', 'எடுத்துக்காட்டு ') : T('Question ', 'வினா ')) + partLabel(q.key));
   const metadata = window.TriggleGrade12Question.heading(ch, title, q.difficulty, lang, 'div');
+  if(window.G12Review?.reviewed.has(q.id))metadata.append(G12Review.badge());
   heading.append(metadata, el('p', (items.indexOf(q) + 1) + ' / ' + items.length, 'question-position'));
   root.append(
     breadcrumb([
@@ -1469,7 +1478,8 @@ function render(keepOpen=false){
   document.querySelector('.skip').textContent=T('Skip to content','உள்ளடக்கத்திற்குச் செல்க');
   document.querySelector('.brand').setAttribute('aria-label',T('Samacheer Maths, Class 12 chapters','Samacheer Maths, 12 ஆம் வகுப்பு அத்தியாயங்கள்'));
   const previewNote=document.getElementById('preview-note');if(previewNote)previewNote.textContent=T('Preview · Independent editorial review pending.','முன்னோட்டம் · ஆசிரியர் மதிப்பாய்வு நிலுவையில் உள்ளது.');const lockBtn=document.getElementById('lock-preview');if(lockBtn){const label=lockBtn.querySelector('span');if(label)label.textContent=T('Lock preview','முன்னோட்டத்தைப் பூட்டுக');lockBtn.setAttribute('aria-label',T('Lock preview and sign out','முன்னோட்டத்தைப் பூட்டி வெளியேறுக'));}language.textContent=T('தமிழ்','EN');language.lang=T('ta','en');const currentLanguage=document.getElementById('current-language');currentLanguage.textContent=T('EN','தமிழ்');currentLanguage.lang=lang;
-  language.setAttribute('aria-label',T('தமிழுக்கு மாற்று','EN — Switch to English'));const siteHome=document.getElementById('site-home');if(siteHome){siteHome.setAttribute('aria-label',T('Home','முகப்பு'));siteHome.href=location.pathname.includes('/g12-preview/')?('../'+(lang==='ta'?'?lang=ta':'')):'#home';}
+  language.setAttribute('aria-label',T('தமிழுக்கு மாற்று','EN — Switch to English'));const siteHome=document.getElementById('site-home');if(siteHome){siteHome.setAttribute('aria-label',T('Home','முகப்பு'));siteHome.href=location.pathname.includes('/g12-preview/')?((window.G12Review?.teacher?'../../':'../')+(lang==='ta'?'?lang=ta':'')):'#home';}
+  if(window.G12Review?.guard(id))return;
   const chapter=id.match(/^chapter-(\d+)$/);
   const fusion=window.PrismFusion?.find(id);
   if(fusion){
@@ -1593,15 +1603,16 @@ window.addEventListener('popstate',()=>{
   const practiceFrom = window.SocratesGrade12Practice[from]?.target === root.dataset.route ? from : undefined;
   if(practiceFrom!==root.dataset.practiceFrom)navigateReader();
 });
-Promise.all(['questions.json','glossary.json','ch2_glossary.json'].map(p=>fetch(releaseAsset(p),{credentials:'same-origin'}).then(r=>{
-  if(r.status===401){location.reload();return new Promise(()=>{});}
+const publicReader=window.G12Review&&!G12Review.teacher&&!G12Release.privateBuild;
+Promise.all((publicReader?['questions.json']:['questions.json','glossary.json','ch2_glossary.json']).map(p=>fetch(releaseAsset(p),{credentials:'same-origin'}).then(r=>{
+  if(r.status===401){if(window.G12Review?.teacher)location.replace('/site/g12-preview/');else location.reload();return new Promise(()=>{});}
   if(!r.ok)throw Error(p);
   if(p==='questions.json'){
     const mode=(r.headers.get('X-G12-Access-Mode')||'').toUpperCase();
-    document.getElementById('preview-bar').hidden=mode==='PUBLIC';
+    document.getElementById('preview-bar').hidden=mode==='PUBLIC'||Boolean(window.G12Review?.teacher);
     const lockBtn=document.getElementById('lock-preview');
     if(lockBtn){
-      if(mode==='LOCKED')lockBtn.hidden=false;
+      if(mode==='LOCKED'&&!window.G12Review?.teacher)lockBtn.hidden=false;
       else lockBtn.remove();
     }
   }

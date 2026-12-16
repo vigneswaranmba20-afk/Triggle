@@ -85,7 +85,7 @@ for (const command of g12.math) add('g12-preview', command, 1, ['g12-math'], ['d
 for (const command of g12.exam) add('g12-preview', command, 1, ['g12-exam'], ['development/g12/', 'docs/exam-intelligence/']);
 add('g12-preview', 'node site/tools/test_g12_exam_browser.cjs', 30, ['g12-exam'], ['site/exam-papers/', 'site/assets/', 'development/g12/'], ['chromium']);
 add('g12-preview', 'bash ' + taskScript + ' g12-stage', 15, ['g12-build'], ['site/', 'development/g12/'], [], 'g12-staged');
-const socratesPreflight = 'python development/g12/socrates_preflight.py --from-plan --build "$G12_STAGE/site/g12-preview"';
+const socratesPreflight = 'python development/g12/socrates_preflight.py --from-plan --build "$G12_STAGE/qa-reader"';
 const socratesShards = Array.from({length: 12}, (_, index) => 'socrates-preflight-' + (index + 1));
 add('g12-preview', socratesPreflight, 45, ['g12-socrates'], ['development/g12/'], ['chromium-python'], 'socrates-preflight');
 for (const [index, id] of socratesShards.entries()) {
@@ -97,8 +97,10 @@ add('g12-preview', 'bash ' + taskScript + ' fusion-chromium', 100, ['g12-reader'
 add('g12-preview', 'node development/g12/test_auth_security.mjs "$G12_STAGE"', 2, ['g12-auth'], ['development/g12/', 'site/tools/adapt_cloudflare_release.py']);
 for (const command of g12.student) {
   const area = command.includes('test_cache') ? 'g12-offline' : command.includes('cloudflare') ? 'g12-build' : 'g12-reader';
-  add('g12-preview', command.replaceAll('/tmp/samacheer-release', '"$G12_STAGE"').replaceAll('/tmp/g12-screenshots', '"$G12_SCREENSHOTS"'),
-    45, [area], ['site/', 'development/g12/'], [command.startsWith('python ') ? 'chromium-python' : 'chromium']);
+  const id = command.replaceAll('/tmp/samacheer-release', '"$G12_STAGE"').replaceAll('/tmp/g12-screenshots', '"$G12_SCREENSHOTS"');
+  const run = id.replace('"$G12_STAGE"/site/g12-preview', '"$G12_STAGE"/qa-reader');
+  add('g12-preview', run, 45, [area], ['site/', 'development/g12/'],
+    [command.startsWith('python ') ? 'chromium-python' : 'chromium'], id);
 }
 add('g12-preview', 'python development/g12/infinity/test_content.py', 2, ['g12-infinity'], ['development/g12/']);
 add('g12-preview', 'node development/g12/infinity/test_models.cjs', 2, ['g12-infinity'], ['development/g12/']);

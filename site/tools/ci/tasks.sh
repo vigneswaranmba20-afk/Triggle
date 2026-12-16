@@ -55,11 +55,17 @@ cp "$G12_STAGE"/site/sitemap.xml "$G12_STAGE"/sitemap.xml
 cp dashboard/index.html "$G12_STAGE"/dashboard/
 python3 site/tools/adapt_cloudflare_release.py "$G12_STAGE"
 node --input-type=module --check < "$G12_STAGE"/_worker.js
+# Auth tests use the actual split release. Existing all-chapter regression
+# fixtures run only on loopback and must match the full teacher payload.
+python3 development/g12/build.py --curriculum-check "$G12_STAGE/qa-reader"
+for asset in questions.json socrates-ch6-data.js infinity-content.js prism-fusion-lessons.js; do
+  cmp "$G12_STAGE/qa-reader/$asset" "$G12_STAGE/site/g12-preview/teacher/$asset"
+done
 }
 
 fusion_browser() {
   local legacy="$G12_STAGE/../g12-ch2-legacy"
-  local released="$G12_STAGE/site/g12-preview"
+  local released="$G12_STAGE/qa-reader"
   python3 development/g12/build.py --infinity-review "$legacy"
   cmp "$legacy/questions.json" "$released/questions.json"
   python3 development/g12/test_ch2_browser.py "$legacy" "$G12_SCREENSHOTS"
@@ -109,7 +115,7 @@ infinity_browser() {
   fi
   python3 development/g12/build.py --infinity-review "$review"
   if [[ "$engine" == chromium ]]; then
-    cmp "$review/questions.json" "$G12_STAGE/site/g12-preview/questions.json"
+    cmp "$review/questions.json" "$G12_STAGE/qa-reader/questions.json"
   fi
   # Port 0 lets the OS allocate a private port for each concurrently running lane.
   python3 -u -m http.server 0 --bind 127.0.0.1 --directory "$review" > "$WORK/infinity-server.log" 2>&1 &

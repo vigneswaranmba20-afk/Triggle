@@ -4,6 +4,10 @@
   const url=new URL(location.href);
   const grade=Number(url.searchParams.get('grade')), chapter=Number(url.searchParams.get('chapter'));
   const senior=grade===12;
+  if(senior && chapter && window.G12Review && !G12Review.teacher && !G12Release.public.includes(chapter)){
+    document.documentElement.lang=url.searchParams.get('lang')==='ta'?'ta':'en';
+    return G12Review.open('revision/'+location.search+location.hash);
+  }
   const zenPilot=grade===9&&chapter===1;
   if(zenPilot)document.body.classList.add('g9-ch1-revision-zen');
   let lang=url.searchParams.get('lang')==='ta'?'ta':'en';
@@ -142,7 +146,8 @@
       };
       foot.append(note);
     }
-    foot.append(action(t('Recall','நினைவுகூர்'),()=>choose(item.id,true),'brain'),concept(item));
+    if(senior)foot.append(concept(item));
+    else foot.append(action(t('Recall','நினைவுகூர்'),()=>choose(item.id,true),'brain'),concept(item));
     card.append(head,body(item),foot);
     return card;
   }
@@ -154,7 +159,7 @@
         action(list.saved.length?t('View all','அனைத்தும்'):t('Browse formulas','சூத்திரங்களைக் காண்க'),()=>show(false)));
       content.append(top);
       if(!list.saved.length)content.append(el('p',t('Use the bookmark on a topic to save it here.','தலைப்பில் உள்ள குறியைக் கொண்டு இங்கே சேமிக்கலாம்.')));
-      else if(!zenPilot)content.append(action(t('Recall saved topics','சேமித்த தலைப்புகளை நினைவுகூர்'),()=>replaceDeck(list.saved),'brain'));
+      else if(!senior&&!zenPilot)content.append(action(t('Recall saved topics','சேமித்த தலைப்புகளை நினைவுகூர்'),()=>replaceDeck(list.saved),'brain'));
     }
     data.topics.forEach((item,i)=>{if(!filter||book.saved(item.id))content.append(quickCard(item,i))});
   }
@@ -305,10 +310,10 @@
     if(focus)focusOn(content.querySelector('.panel h2')||content.querySelector('h2'));
   }
   function show(next,saved=false){
-    memory=zenPilot?false:next;filter=saved;
+    memory=senior||zenPilot?false:next;filter=saved;
     book.modeChange(memory);
     history.replaceState({memory,filter},'',location.pathname+location.search);
-    draw();focusOn(zenPilot?savedButton:modeBar.children[Number(memory)]);
+    draw();focusOn(senior||zenPilot?savedButton:modeBar.children[Number(memory)]);
   }
   function reset(){
     confirmAction(t('Clear this chapter’s recall progress and session? Bookmarks will stay saved.','இந்த அத்தியாயத்தின் நினைவுப் பயிற்சியையும் முன்னேற்றத்தையும் அழிக்கவா? சேமித்த குறிப்புகள் நீங்காது.'),()=>{
@@ -410,7 +415,7 @@
     document.documentElement.lang=lang;
     toggle.lang=t('ta','en');
     const home=document.querySelector('#home');
-    home.href=(senior?'../../':'../')+'?lang='+lang;
+    home.href=(window.G12Review?.teacher?'../../../':senior?'../../':'../')+'?lang='+lang;
     home.setAttribute('aria-label',t('Home','முகப்பு'));
     document.querySelector('.brand').href=home.href;
     if(zenPilot)document.querySelector('.brand').setAttribute('aria-label',t('Home','முகப்பு'));
@@ -433,6 +438,7 @@
       for(const entry of data){
         const a=link('',revision(entry.chapter));
         a.append(emblem(entry.chapter),el('span',entry.chapter+'.  '+entry.title[lang]),icon('next'));
+        if(senior&&window.G12Review&&!G12Release.public.includes(entry.chapter))a.prepend(G12Review.badge(false,true));
         list.append(a);
       }
       sheet.append(list);return;
@@ -441,7 +447,7 @@
       action(t('Memory Test','நினைவுச் சோதனை'),()=>show(true),'brain'));
     const toolbar=el('div','','toolbar');
     savedButton.className='saved';toolbar.append(finder(),savedButton);
-    if(zenPilot){memory=false;sheet.append(toolbar,content,notice);}else sheet.append(modeBar,toolbar,content,notice);draw();
+    if(senior||zenPilot){memory=false;sheet.append(toolbar,content,notice);}else sheet.append(modeBar,toolbar,content,notice);draw();
   }
   try{
     if(!(senior?location.pathname.includes('/g12-preview/'):[9,10].includes(grade))||
@@ -453,14 +459,14 @@
       if(data.grade!==grade||data.chapter!==chapter||!data.topics.length)throw Error('pack');
       for(const item of data.topics){
         if(topics.has(item.id)||!item.id||!item.route||!item.title.en||!item.title.ta||
-          (!item.application&&!window.revisionCues[item.id]))throw Error('topic '+item.id);
+          (!senior&&!item.application&&!window.revisionCues[item.id]))throw Error('topic '+item.id);
         topics.set(item.id,item);targets.set(item.id,{item});
         for(const id of item.entries)targets.set(id,{item});
         for(const idea of item.ideas||[])targets.set(item.id+'-'+idea.id,{item,idea});
       }
       book=RevisionNotebook.open(key,data.topics,storage('localStorage'),storage('sessionStorage'));
       deck=book.restore();
-      memory=!zenPilot&&!location.hash&&book.mode&&!!deck;
+      memory=!senior&&!zenPilot&&!location.hash&&book.mode&&!!deck;
     }
     toggle.onclick=()=>{
       const anchor=[...sheet.querySelectorAll('article')].find(a=>a.getBoundingClientRect().bottom>0);
@@ -476,7 +482,7 @@
     addEventListener('popstate',event=>{
       if(!book)return;
       lang=new URL(location.href).searchParams.get('lang')==='ta'?'ta':'en';
-      memory=!zenPilot&&!location.hash&&!!event.state?.memory;
+      memory=!senior&&!zenPilot&&!location.hash&&!!event.state?.memory;
       filter=!!event.state?.filter;
       render();jump();
     });
