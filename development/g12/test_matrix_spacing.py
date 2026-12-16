@@ -240,11 +240,12 @@ def assert_single_line_matrix(result, route, label):
 
 
 def assert_scoped_matrix_scrolling(page, route, label, selector='main .formula:visible, main .formula-inline:visible'):
-    """Allow only the two exact authored matrices, with reachable final columns."""
+    """Check the original exceptions and full Detailed Mode grids for keyboard reachability."""
     case = single_line_matrix_cases().get(route)
     formulas = page.locator(selector)
     states = formulas.evaluate_all('''nodes => nodes.map(n => ({
       source:n.querySelector('annotation[encoding="application/x-tex"]')?.textContent,
+      grid:!!n.closest('.vp-panel[data-mode=detailed] .guru-stage') && !!n.querySelector('.mtable'),
       scrollWidth:n.scrollWidth,clientWidth:n.clientWidth,
       overflow:getComputedStyle(n).overflowX,overscroll:getComputedStyle(n).overscrollBehaviorX,
       tabIndex:n.tabIndex,role:n.getAttribute('role'),label:n.getAttribute('aria-label'),
@@ -254,9 +255,12 @@ def assert_scoped_matrix_scrolling(page, route, label, selector='main .formula:v
     for index, state in enumerate(states):
         if state['scrollWidth'] <= state['clientWidth'] + 1:
             continue
-        assert case is not None and state['source'] == case['source'], (
-            label, 'unexpected scrolling formula', state['source'])
-        assert width <= 360, (label, 'matrix should fit without scrolling on this wider screen')
+        if not (route.startswith('g12-ch1-') and state['grid'] and
+                re.search(r'\\begin\{[bv]matrix\}',state['source']) and
+                (not case or state['source']!=case['source'])):
+            assert case is not None and state['source'] == case['source'], (
+                label, 'unexpected scrolling formula', state['source'])
+            assert width <= 360, (label, 'matrix should fit without scrolling on this wider screen')
         assert state['overflow'] in ('auto', 'scroll') and state['overscroll'] == 'contain', (
             label, 'matrix scrolling is not contained', state)
         assert state['tabIndex'] == 0 and state['role'] == 'region' and state['label'], (
@@ -275,7 +279,8 @@ def assert_scoped_matrix_scrolling(page, route, label, selector='main .formula:v
         page.wait_for_function('n => n.scrollWidth-n.clientWidth-n.scrollLeft <= 1',
                                arg=formula.element_handle())
         reached = formula.evaluate('''n => {
-          for(const table of n.querySelectorAll('.katex-html .mtable')) {
+          const tables=[...n.querySelectorAll('.katex-html .mtable')].sort((a,b)=>a.getBoundingClientRect().right-b.getBoundingClientRect().right);
+          for(const table of tables.reverse()) {
             let group=table.parentElement;
             while(group&&!group.classList.contains('minner')&&!group.classList.contains('mtable'))
               group=group.parentElement;

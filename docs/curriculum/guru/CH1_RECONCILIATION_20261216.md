@@ -1,0 +1,26 @@
+# Chapter 1 bilingual review candidate
+
+The comparison base is fd66dc7a569f5a094d0fb2e2a8cbaedc821cbbaa. The 2025 English and Tamil Volume I books are the source for the question text, page references and printed order. The candidate retains all 91 exercise IDs and 40 example IDs. The GURU evidence covers technical changes to 77 records. Teacher review of this version is pending. The existing release registry remains unchanged.
+
+## What to inspect in Detailed Mode
+
+| Register | Review focus |
+| --- | --- |
+| C01–C04 and C11 | Exercise 1.6 Q2 and Q3, Example 1.34 and Exercise 1.7 Q2 each share the common work once. Follow the old part links and compare the highlighted case. Exam Mode retains each part and its marks. |
+| C05 | Example 1.3 shows the checkerboard of signed minors, evaluated cofactors and transpose. Check the same sequence in the other order-three inverses. |
+| C06, C08 and C14 | Examples 1.40 and 1.38 show the determinant after factoring. Check the nonzero hypotheses and both roots. Example 1.25 and the Cramer determinants use signed minor terms directly. |
+| C07 | Example 1.39 and Exercise 1.7 Q3 use positive indexed integers. Each retains its printed product order and atom totals. |
+| C09 and C10 | Examples 1.37 and 1.35 finish with the full-rank homogeneous argument and the zero solution. |
+| C12 | Check one green answer after the working and before the explanation and verification in both languages. Include the ungraded disclosure and both tabs where available. |
+| C13 | Example 1.26 gives the signed ratios, substitution at 70 metres and the six-run result under the model assumptions. The named team follows the correction brief. |
+| C15 | Compare Example 1.24 with the supplied page 32 photo and Exercise 1.3 Q2. Check both factor orders, outside scalars and matrix-by-vector arithmetic. |
+
+## Earlier requirements
+
+The previous echelon, atom-balance, substitution and quadratic work remains where applicable. Exercise 1.2 Q2(i) follows D03 F001 in CH1_SUPPLEMENT_20261214.md. In Exercise 1.6 Q1(i) the reduction yields 3y = 3 and the solution (1, 1, 1). Example 1.34 uses y − 6z = −2. Example 1.10 uses 18 + 2x. The Tamil wording for Exercise 1.7 Q2(i) needs the distinction between the always-available zero solution and its uniqueness.
+
+Check the inverse formulas and both proofs on Exercise 1.1 Q3, Q5, Q8, Q9 and Q14. Exercise 1.1 Q1(iii) retains the scalar adjoint identity. Exercise 1.8 Q8 specifically uses entry notation. Exercise 1.8 Q1 remains ungraded. Example 1.33 retains the approved working.
+
+The earlier handwritten alternate reduction for Exercise 1.6 Q2 (P03) was unavailable. No substitute was attributed to the teacher. The exact earlier directions for Examples 1.8 and 1.12 (P21 and P22) remain unknown. The two original Example 1.3 screenshots, scalar-adjoint image and previous ZIP were unavailable for exact matching. Use the written criteria for technical review and keep these source gaps open.
+
+Follow development/g12/REVIEW_GATE.md before release. Do not publish the curriculum-check directory.

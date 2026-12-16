@@ -597,7 +597,7 @@ function renderChapter1Block(){
   wrap.append(sections,el('h2',T('Exercises','பயிற்சிகள்'),'section'));
   const g=grid();g.classList.add('chapter-grid');g.setAttribute('aria-label',T('Chapter 1 exercises','அத்தியாயம் 1 பயிற்சிகள்'));wrap.append(g);
   for(let i=1;i<=8;i++){
-    const ex='1.'+i,count=questions.filter(q=>q.exercise===ex).length;
+    const ex='1.'+i,count=questions.filter(q=>q.exercise===ex&&listedQuestion(q)).length;
     g.append(exerciseTile(ex,count));
   }
   return wrap;
@@ -734,9 +734,19 @@ function chapterView(ch){
   if(ch===2&&!window.PrismFusion)window.PrismLessons?.mount(root,'chapter-2',lang);
 }
 
+// Printed case groups share their reading view, never their exam or progress keys.
+function chapterOne(q){
+  return q?.chapter===1 && q.id?.startsWith('g12-ch1-');
+}
+function caseGroup(q){
+  return chapterOne(q) && q.caseParent ? questions.filter(x=>chapterOne(x)&&x.caseParent===q.caseParent) : [];
+}
+function listedQuestion(q){
+  return !chapterOne(q) || !q.caseParent || q.key.endsWith('-i');
+}
 function exercise(ex){
   const ch=Number(ex.split('.')[0]);
-  const items=questions.filter(x=>x.exercise===ex),heading=el('div','','exercise-heading');
+  const items=questions.filter(x=>x.exercise===ex&&listedQuestion(x)),heading=el('div','','exercise-heading');
   heading.append(el('h1',T('Exercise ','பயிற்சி ')+ex),el('p',countLabel(items.length),'exercise-count'));
   root.append(
     breadcrumb([
@@ -748,7 +758,9 @@ function exercise(ex){
   const g=grid();g.classList.add('exercise-grid');g.setAttribute('aria-label',T('Exercise questions','பயிற்சி வினாக்கள்'));root.append(g);
   for (const q of items) {
     const questionLink = link('', q.id);
-    questionLink.append(textbookQuestionHeading(q));
+    const cases=caseGroup(q);
+    questionLink.append(textbookQuestionHeading(cases.length?{...q,key:q.key.split('-')[0]}:q));
+    if(cases.length)questionLink.append(el('small',cases.map(x=>'('+x.key.split('-')[1]+')').join(' · ')));
     g.append(questionLink);
   }
 }
@@ -766,7 +778,9 @@ function examplesView(ch){
   const g=grid();g.classList.add('exercise-grid');g.setAttribute('aria-label',T('Worked examples','தீர்க்கப்பட்ட எடுத்துக்காட்டுகள்'));root.append(g);
   for (const q of items) {
     const questionLink = link('', q.id);
-    questionLink.append(textbookQuestionHeading(q));
+    const cases=caseGroup(q);
+    questionLink.append(textbookQuestionHeading(cases.length?{...q,key:q.key.split('-')[0]}:q));
+    if(cases.length)questionLink.append(el('small',cases.map(x=>'('+x.key.split('-')[1]+')').join(' · ')));
     g.append(questionLink);
   }
 }
@@ -779,10 +793,10 @@ function textbookQuestionHeading(q) {
   return heading;
 }
 
-function questionNav(q,top=false){
+function questionNav(q,top=false,grouped=false){
   const ch=chapterOf(q),isEx=q.kind==='textbook-example';
-  const sameCh=questions.filter(x=>chapterOf(x)===ch&&(x.kind==='textbook-example')===isEx);
-  const idx=sameCh.indexOf(q),nav=el('nav','',top?'nav nav-top':'nav');nav.setAttribute('aria-label',top?T('Question navigation, top','வினா வழிசெலுத்தல், மேல்'):T('Question navigation, bottom','வினா வழிசெலுத்தல், கீழ்'));
+  const sameCh=questions.filter(x=>chapterOf(x)===ch&&(x.kind==='textbook-example')===isEx&&(!grouped||listedQuestion(x)));
+  const idx=sameCh.indexOf(grouped?caseGroup(q)[0]||q:q),nav=el('nav','',top?'nav nav-top':'nav');nav.setAttribute('aria-label',top?T('Question navigation, top','வினா வழிசெலுத்தல், மேல்'):T('Question navigation, bottom','வினா வழிசெலுத்தல், கீழ்'));
   if(idx>0)nav.append(link(T('← Previous',isEx?'← முந்தைய எடுத்துக்காட்டு':'← முந்தைய வினா'),sameCh[idx-1].id));
   if(idx+1<sameCh.length)nav.append(link(T('Next →',isEx?'அடுத்த எடுத்துக்காட்டு →':'அடுத்த வினா →'),sameCh[idx+1].id,'link next'));
   return nav;
@@ -1060,18 +1074,23 @@ function question(q,keepOpen=false){
     practiceEntry(q);
     const printedPage=q.pages[lang],volume=q.volume??1,pdfPage=printedPage+(q.pdfOffset??8);
     const sourceLabel=T('2025 edition · English volume '+volume+' · p. ','2025 பதிப்பு · தமிழ் தொகுதி '+volume+' · ப. ');
-    root.append(questionNav(q),el('p',sourceLabel+printedPage+' · PDF '+pdfPage,'meta'));
+    root.append(questionNav(q,false,chapterOne(q)&&vectorProofMode==='detailed'),el('p',sourceLabel+printedPage+' · PDF '+pdfPage,'meta'));
     return;
   }
   const quick=section(T('Quick Solution','சுருக்கமான தீர்வு'),q.quick,'card quick');
-  root.append(quick,answerSection(q.answer));
+  root.append(quick);
+  const chapterWork=chapterOne(q)&&Boolean(q.detailCheck);
+  if(!chapterWork)root.append(answerSection(q.answer));
   const d=el('details');let remembered=false;try{remembered=sessionStorage.getItem('g12-open-'+q.id)==='true';}catch{}
   d.open=keepOpen||remembered;d.id='deep';
   d.ontoggle=()=>{try{sessionStorage.setItem('g12-open-'+q.id,String(d.open));}catch{}};const summary=el('summary',T('Understand Deeply','விரிவாகப் புரிந்துகொள்க'));
   d.append(summary);
+  if(chapterWork)d.append(el('h3',T('Work through the solution','தீர்வைச் செயல்படுத்துக'),'sc6-work-heading'));
   // Held questions retain the unscored disclosure and their original quick solution.
   for(const notes of Object.values(q.derivations || {}))d.append(...notes.map(paragraph));
+  if(chapterWork)d.append(answerSection(q.answer),el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?')));
   d.append(...q.deep.map(paragraph));
+  if(chapterWork&&q.detailCheck)d.append(el('h3',T('Look back and verify','மீண்டும் பார்த்துச் சரிபார்க்க')),paragraph(q.detailCheck));
   if(q.figure){
     const figure=el('figure','','question-figure');
     const image=el('img');image.src=releaseAsset(q.figure.src);image.alt=q.figure.alt[lang];
@@ -1590,6 +1609,7 @@ language.onclick=()=>{
   }
 };
 function navigateReader(){
+  delete root.dataset.caseMode;
   vectorProofMode='exam';
   render();
   root.focus({preventScroll:true});

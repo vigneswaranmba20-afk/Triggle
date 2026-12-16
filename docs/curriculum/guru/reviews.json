@@ -91,138 +91,138 @@
   },
   "g12-ch1-ex1.1-q1-i": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "fdfff5c75d23c87351ac1a582d274749d6a162a55ee581c7e022517b905fb558"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "1b39fcd2aeafcc28b7ff65af7de806421a9a232683e7bec5a167f47b3a06d48c"
   },
   "g12-ch1-ex1.1-q1-ii": {
     "status": "repaired",
-    "reason": "Call this product P. For each entry, pair a row on the left with a column on the right.",
-    "sha256": "48dabae396c132ed0dcf9b2f9d9c894e0a31fc7987bdf96cf64ad667cd285188"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "4238b07dab711f973c4d1ba25f116143e4b4e7dd2c8503ccd65534eacec439b3"
   },
   "g12-ch1-ex1.1-q1-iii": {
     "status": "repaired",
-    "reason": "Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
-    "sha256": "2f7d4832e94aaac333f120f50b903470ccff036b721cb06e749894dfc453a3fa"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "67df991a4999f5b3ec490dac8b5362b15af0b573406544c986d990bad98765a3"
   },
   "g12-ch1-ex1.1-q2-i": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "9c2c3ef204bfaddb1b3639514eb897199105fec76dae75d5cef8ddd0f095bca7"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "963e8ace5c40f31c00376346ca77d6a4b4fe7b5fc3d7ca636ad74ea1c15518dc"
   },
   "g12-ch1-ex1.1-q2-ii": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "7e3ab2a79b5722cbe16098449bc899c567b84c6e8255c58ac7f539bec33e500b"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "e3d252a23efac3b019f197a7d8eb22ed2d1c44597ef6a2351cd776a76db5d7de"
   },
   "g12-ch1-ex1.1-q2-iii": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "c3a40d54c75c0155e200d2c2cd53a7100710eee8d08fbf9f8687e4deb4a9b900"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "9c902ef014605774ed46fd81a29f930ae9bcf16046ce8877603c214610f58da0"
   },
   "g12-ch1-ex1.1-q3": {
     "status": "repaired",
-    "reason": "Detailed matrix proof or calculation",
-    "sha256": "06f64fc8cb00e0cd4cec0566a7b49e4f79dd350278396077a2aed75e56b8b37a"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "9fa42576179e06858800f5d8927c4ecefb5395f102c32ee9f9024ad1160768d1"
   },
   "g12-ch1-ex1.1-q4": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "59eb31d29f4ea481cbe54e2fb96fad7657bd5fff92476eeec1dc1028cd970b56"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "921e7cf340b23babad7d19367ee9b37996771b5d069016c6311db3ed986d5fa1"
   },
   "g12-ch1-ex1.1-q5": {
     "status": "repaired",
-    "reason": "Detailed matrix proof or calculation",
-    "sha256": "9cd865f036deb4067ad6e1ff3f63af7bde6b98cc836727f7d7a6cbddba1175db"
+    "reason": "Two orthogonality proofs and ordered arithmetic grids (technical revision, teacher review pending)",
+    "sha256": "7c58c55a0cdf6e40b65116b06993f3612b27a1576ca3d299af1a174e14f775bd"
   },
   "g12-ch1-ex1.1-q6": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "01c25616e11c857529c4922a496c8db0be33fc58b63c2acf1e045fff1d236ba2"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "84a3e33fee5c821e83f92d072ba23e81f3f3f916f4caf034df6276082c2a8722"
   },
   "g12-ch1-ex1.1-q7": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "c6c3993c936716765ddee3d82661dd6f82df2165bad61071b068fdc3abab84db"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "3edf2932e8652309f3297c3acebee58b525ae72539c8efe12ee41e254dab07cd"
   },
   "g12-ch1-ex1.1-q8": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "44f62532b95f10cd29f720eb66178e01857d2158cc6b6c66c5d4c54e3068443d"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "54abaec88fde8239ce81153415413130e99eaeaa0a16a0bbed6d67708ff2a8e1"
   },
   "g12-ch1-ex1.1-q9": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "1fda967e4a425be631da25087f6b1e92044418d672da96266acce5a01eacedf0"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "54f9b9a0dfd84709b2c4d92398d6f76a86c9bfeb56e63cbf79396983a32ba886"
   },
   "g12-ch1-ex1.1-q10": {
     "status": "repaired",
-    "reason": "Call this product P. For each entry, pair a row on the left with a column on the right.",
-    "sha256": "6f17daff082cb1e1140e8eff44b882bede539ea3a4fd4017f4f69144847918dd"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "1eca430adb39b44f04ab614bca5f1d34f39edb579d8bef949e7be62be48368c4"
   },
   "g12-ch1-ex1.1-q11": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "072394032cd4cc9fedb81b15e3f56ea5f961a7c0c741c9fe72bea49c36642bf5"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "858c5399657b8dd36774869c3913337741060df499a613d3708621ab298612ac"
   },
   "g12-ch1-ex1.1-q12": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "fdb5b9b2bf3d218830a8e9bdfa4e97cf2c9da8ad56ae51ece81d77b46098a0ca"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "bf815dc8be847694ccb05c74e55279f59af020a630876ca947163e4da7f5958c"
   },
   "g12-ch1-ex1.1-q13": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "74ed1945c85060bc2c7c029b87e01e299fc91312242a986b88e3e781f7ad6d7b"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "dad31ce581762426e16dc065df154dddcf7ea2a9aae36241afa0f87e826fcb2f"
   },
   "g12-ch1-ex1.1-q14": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "c72b2f1a5038b620fe2631f8afba514394cb50b24715bf192ab19b2c7e3aed27"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "b3bde9417b70526532fd3a73ae606918b72e6e99d43d17dfaa5c98d3df3ac513"
   },
   "g12-ch1-ex1.1-q15": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "bffc9da0a194b26011ec03dfb0e6aed0dedaedc48c12ebe4a60e97e831f73bbd"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "591089b9a1e1ca8dcf034693f2dc7ecd490873e9f92f0b186f0abad9017c160e"
   },
   "g12-ch1-ex1.3-q1-i": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "64466f3eca19b619dafebaedfca9b6e690a2429e0f532af07e0ff662fa2b43fa"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "93b0a7210801c145c0918f896d779126aa88d834128976ac856e022fe775d8c2"
   },
   "g12-ch1-ex1.3-q1-ii": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "ed60aa5b1d12a3afc37d6fb49e17b094701748c8aabf56b4a3438f525367f4ca"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "ddffaf26147a4c44571fd1f0304296c7ce23d628c2c9529bf0ee6f3762f5ba1a"
   },
   "g12-ch1-ex1.3-q1-iii": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "b2c9637b92b4073ff9eae9fba7cdf27c00356aee704fb922d5f04876f69ba2ca"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "ec091e12c5868dc8af66d715dbd93266efdd6152548e57463942e81262d44dcb"
   },
   "g12-ch1-ex1.3-q1-iv": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "c5feb754591c9134f8fe32a09c6f52f41482965c14492332948492a119ad4180"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "5a3afcf2d3e8f85073df71251bbfd0c5b9758410bf6d19112303184a0f76e33c"
   },
   "g12-ch1-ex1.3-q2": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "83356315612de0b5d048870a8c58391d839e1c833d7d1142cfee2ebef8ef290e"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "5c40b54ead566097110bc7fe149208585af5e3af039e5b3eb2215e1aa0df43de"
   },
   "g12-ch1-ex1.3-q3": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "da96024f561cbf8fd97926de4d4b2dcd9a51131e857abc843aee65f11ca71ab8"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "7067cf689c18bf7e48e4504c1ee403b5308551882b9f2113ef7368ab54c0d386"
   },
   "g12-ch1-ex1.3-q4": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "d39f19287ef18a5886fa65113ce0bd6447b4cc05d47819d89614f48586142a3f"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "4754c38457d2c18d9606b786e06ae3b590ab2be07fc78b94afacef2b19834221"
   },
   "g12-ch1-ex1.3-q5": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "113b182b09a5e21ed38409324544459b9c11e3603aa80dc64b9446dbbaadde10"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "89d5afae18360259d32887b822a20389fa7efd8defc426fd961690b8b1296d0c"
   },
   "g12-ch1-ex1.8-q2": {
     "status": "repaired",
@@ -236,8 +236,8 @@
   },
   "g12-ch1-ex1.8-q4": {
     "status": "repaired",
-    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
-    "sha256": "a407352fdccccb111931bacb86d246e726b2f926ae97f179a42b68bd8dbf3e90"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "5d3c346a71dbe9ca26c698e73b06c99a4e1f54af6d91f0e31432d12021f54d7d"
   },
   "g12-ch1-ex1.8-q5": {
     "status": "repaired",
@@ -246,18 +246,18 @@
   },
   "g12-ch1-ex1.8-q8": {
     "status": "repaired",
-    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
-    "sha256": "8c52f27645cb991f057c9577f37f99661324c5b14ad4f8a692761b95bf977188"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "b8436947c1026336bcd9432673c9ff45305e7204a2ec31f54b3c4b2b5de73748"
   },
   "g12-ch1-ex1.8-q10": {
     "status": "repaired",
-    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
-    "sha256": "86eb924e02e6e6ff2196f4b558e594cd85054d48290e26dcfce6399bd86da9c8"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "dbfade7c816a7cc1467723f3bc96db8fe3cd97b2aa529fc9d88c65f877c2f1a2"
   },
   "g12-ch1-ex1.8-q11": {
     "status": "repaired",
-    "reason": "For entry (i, j), multiply corresponding terms of row i on the left and column j on the right, then add.",
-    "sha256": "1ca314a66f7b933fbf565eabc40f63f91a55efd75320533acfbd81d6aedc53c0"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "7f7132c5ac6f5a701af9c764f2cbf750fe060e5d1e527226c91b12df9742eac8"
   },
   "g12-ch1-ex1.8-q12": {
     "status": "repaired",
@@ -266,23 +266,23 @@
   },
   "g12-ch1-ex1.8-q13": {
     "status": "repaired",
-    "reason": "Intermediate matrix derivation",
-    "sha256": "f1d52acf6786bbd0c4b1d4190b66ac2e4076bfce97f81011e559387709dd1363"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "cfb0018e94d13e5c4683191eadf09699f4c70924718ba7f59cb52d3eba957975"
   },
   "g12-ch1-ex1.8-q14": {
     "status": "repaired",
-    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
-    "sha256": "90df28735301c2f7f353d9a39d2fa8608e1fda03e8d454a61fb208a8b202c651"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "8e59684dbd7fd0d37b456153d679402fc63b5808f9b252a0625a1b068df361d7"
   },
   "g12-ch1-ex1.8-q16": {
     "status": "repaired",
-    "reason": "Intermediate matrix derivation",
-    "sha256": "2e7edda932c8bdcc8e7ff7fd2d25b33565465c1bcb94a2bb074ee93b17586c41"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "7e4b1c0e896eeaf6aa87b815fde98d35f22674a0c47ecb8524e60f17e3079d96"
   },
   "g12-ch1-ex1.8-q17": {
     "status": "repaired",
-    "reason": "Intermediate matrix derivation",
-    "sha256": "86bf10503e035fe89344b5178dd0153464ac2ead290335ebd273f88ea7a3080d"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "b21773e807c9f09a677355c5e413c4df0695097bd830ebf2f6806f384ce43e3d"
   },
   "g12-ch1-ex1.8-q18": {
     "status": "compliant",
@@ -301,13 +301,13 @@
   },
   "g12-ch1-ex1.8-q24": {
     "status": "repaired",
-    "reason": "Call this product P. For each entry, pair a row on the left with a column on the right.",
-    "sha256": "e99eff38310085e6e1b3e3102ce414c95b1bbee64cb56ea21dd44e95e5ee0fd7"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "6987c080c2db9aa9d6e7921b1f121bff51773ee996b8369b1192d24e1ab89aef"
   },
   "g12-ch1-example-1.1": {
     "status": "repaired",
-    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
-    "sha256": "2e463bf8ea07db6aa81802013553b87a4d354d440057cbbc0feffa57038206bf"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "1d2dd690ae1099e33ab60bed0d5a1469edbff1607729961ce258d8f28153b68a"
   },
   "g12-ch1-example-1.2": {
     "status": "repaired",
@@ -316,13 +316,13 @@
   },
   "g12-ch1-example-1.3": {
     "status": "repaired",
-    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
-    "sha256": "fd64a2eb45c5eee028107df948ff7f8cbc82a4faa3041d51cbbd89c88f388b11"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "428257960c57f3bb739a86a086d54d9a2823b99c85b58b86d404e70dcadc7858"
   },
   "g12-ch1-example-1.5": {
     "status": "repaired",
-    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
-    "sha256": "751d52e91f5d6bc613a9e5f1b3b30cecf2d7d04045e60d0956ebda192321cd64"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "5281d476ca18be07505d1a9e93683592d368d29fa8ac8f4e4e9cf80d27b7f43a"
   },
   "g12-ch1-example-1.7": {
     "status": "repaired",
@@ -331,8 +331,8 @@
   },
   "g12-ch1-example-1.8": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "40daf483a2138e4158e1484e4bf80c5ec8942d97fce829435a13094872d921d3"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "062018b43dc232313e313e7078f98b3a227164004e56a0f8ef0210941563c774"
   },
   "g12-ch1-example-1.11": {
     "status": "repaired",
@@ -346,8 +346,8 @@
   },
   "g12-ch1-example-1.24": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "e715029b1ba5e090e5b0e635f18e4d2870fe85eb0960098651903f137f4cdb96"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "361ad4085eaefab586f447c73589cef270c98b338d38f0773bee3204a20c5f17"
   },
   "g12-ch1-ex1.8-q6": {
     "status": "compliant",
@@ -356,13 +356,13 @@
   },
   "g12-ch1-ex1.8-q7": {
     "status": "repaired",
-    "reason": "Expand the positive C33 minor and solve −2(3−x)=16 for x=11.",
-    "sha256": "fa30cd9776becfd3299803c505c50afc27a80ec5ebcc6e3bd5a8f773dfec0d7a"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "fee159537b537f6b5e6831b84f05ef5ccb91af3c10e9a85ba61b001160527beb"
   },
   "g12-ch1-ex1.8-q9": {
     "status": "repaired",
-    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
-    "sha256": "0ee8414ab049b431ce1f6e209114529ce57c660b8d02091c705a0d627265c91c"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "8eb999d601a244995720a1cd7fa32e8c1a2ddc70cd626ddd2746d470e6095b50"
   },
   "g12-ch1-ex1.8-q15": {
     "status": "compliant",
@@ -406,8 +406,8 @@
   },
   "g12-ch1-ex1.2-q1-iv": {
     "status": "repaired",
-    "reason": "Begin at the dimension bound and show the decisive minors",
-    "sha256": "6f2fe2d26744f6935b5994e6b4475d7267de506016c0c5914df3c9bec9aa6b73"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "0bed1d9ce52a8ff4f172fd27a6a10be387a4d3555a7b9e9af0224ced995ef141"
   },
   "g12-ch1-ex1.2-q1-v": {
     "status": "repaired",
@@ -431,18 +431,18 @@
   },
   "g12-ch1-ex1.2-q3-i": {
     "status": "repaired",
-    "reason": "Use integer row differences to avoid fractional intermediate states",
-    "sha256": "049c968bd4cf60bf1bb63b88e2fa3a240aaf55b54331a19115811d0f8a122505"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "63baf103dea635d26d22d216ae74ce9d5a0e56689a8a3be53f908d51f48dc436"
   },
   "g12-ch1-ex1.2-q3-ii": {
     "status": "repaired",
-    "reason": "Call this product P. For each entry, pair a row on the left with a column on the right.",
-    "sha256": "083de28c411e8575668fe7db66b9f84d367841c902192cebe7aafb8c2adf6897"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "85d737d2f4a7c889ebefc7158e6a9d757e096248b4698d863b1630c4e5f9d674"
   },
   "g12-ch1-ex1.2-q3-iii": {
     "status": "repaired",
-    "reason": "Call this product P. For each entry, pair a row on the left with a column on the right.",
-    "sha256": "bbf611e913c07943d1b749706120facb4936a41faa26dacd8741745158588283"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "8c837f3c262c470dc4cce900a7cd502b4640189eecfed03192230c8152019405"
   },
   "g12-ch1-ex1.4-q1-i": {
     "status": "repaired",
@@ -456,13 +456,13 @@
   },
   "g12-ch1-ex1.4-q1-iii": {
     "status": "repaired",
-    "reason": "Define the unknowns and verify the replacement determinants and original quantities",
-    "sha256": "90de89271408f5c0e8b0a0bc9af90ad3ebad516a97eb9359c3cec61d810c4fcf"
+    "reason": "Signed Cramer expansions and explicit ratios (technical revision, teacher review pending)",
+    "sha256": "88d2df8e8b939163af2a9417d8b705eb6b7326ae58cc00907f26008603ab65b7"
   },
   "g12-ch1-ex1.4-q1-iv": {
     "status": "repaired",
-    "reason": "Define the unknowns and verify the replacement determinants and original quantities",
-    "sha256": "410376506b9725a24aaef0fea030702e4a7ded636503274c9d5092e863761f0a"
+    "reason": "Signed Cramer expansions and explicit ratios (technical revision, teacher review pending)",
+    "sha256": "a28f1e2d1d914b6e0188ea1dfceab13c7670a413811c607ac341df7299e29f16"
   },
   "g12-ch1-ex1.4-q2": {
     "status": "repaired",
@@ -481,8 +481,8 @@
   },
   "g12-ch1-ex1.4-q5": {
     "status": "repaired",
-    "reason": "Define the unknowns and verify the replacement determinants and original quantities",
-    "sha256": "db482fc34300091bc3c10fc9740ca37e2bcc21ae7cb564173444ad25bceb1030"
+    "reason": "Signed Cramer expansions and explicit ratios (technical revision, teacher review pending)",
+    "sha256": "6a7e0e8f60ea0b11838b22469f7d4210cdd1ff554208b85deaf02fbfa80ea354"
   },
   "g12-ch1-ex1.5-q1-i": {
     "status": "repaired",
@@ -531,33 +531,33 @@
   },
   "g12-ch1-ex1.6-q2-i": {
     "status": "repaired",
-    "reason": "Split and group the final pivot, check by expansion and test its roots using the echelon ranks.",
-    "sha256": "6c8d630d7a8c7cce6748c00659e32e5d2059011b955dace0499c89f64335883a"
+    "reason": "Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+    "sha256": "debfb8f748e76722faae9ac023a149e2bd8caf2bdd14eac0678fcf1040758d31"
   },
   "g12-ch1-ex1.6-q2-ii": {
     "status": "repaired",
-    "reason": "Split and group the final pivot, check by expansion and test its roots using the echelon ranks.",
-    "sha256": "561d6c0912deb715ae27059c82c432900e3cf73e8ef307abb0e0c52f2e5d2d42"
+    "reason": "Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+    "sha256": "c3e4f30b420dd9e0844fc300240567e4356ca61a113508af01cc93af6c156702"
   },
   "g12-ch1-ex1.6-q2-iii": {
     "status": "repaired",
-    "reason": "Split and group the final pivot, check by expansion and test its roots using the echelon ranks.",
-    "sha256": "141e9d004238aac910c838861a81c4dcf4740ccae92c27b35e2cd98e8088c084"
+    "reason": "Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+    "sha256": "14b87e04ac9a91d73f255e83f4d1cb29a8a718207a8265063924ade779b95301"
   },
   "g12-ch1-ex1.6-q3-i": {
     "status": "repaired",
-    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
-    "sha256": "8b987f53407017983a09353d408d1a93fb815477cf02295b8abbe25216a49539"
+    "reason": "Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+    "sha256": "7a35032197237f568353534b6e782f6d2b2337afa8e572c8c167b6a7359a63f3"
   },
   "g12-ch1-ex1.6-q3-ii": {
     "status": "repaired",
-    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
-    "sha256": "5f0e12ebac9d96c72682d965a7273ecf79a00788b886894915d54ebed6169800"
+    "reason": "Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+    "sha256": "05aaa3809175b439f738aa4b2fad12024cb051cff69cf0c9f0c0f611cee22c53"
   },
   "g12-ch1-ex1.6-q3-iii": {
     "status": "repaired",
-    "reason": "Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
-    "sha256": "9c0184bfb5148c15c85d2a5d46096d990c33b06599de17a19c5e8f7c4e080712"
+    "reason": "Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+    "sha256": "f613927d7c0c365a472fbba6238de667fafa77449dafd5a5da67c00c593ebf50"
   },
   "g12-ch1-ex1.7-q1-i": {
     "status": "repaired",
@@ -566,23 +566,23 @@
   },
   "g12-ch1-ex1.7-q1-ii": {
     "status": "repaired",
-    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
-    "sha256": "f0814882b7f2d3a7d0de747c0140b4a16c4c596d593e9818eff7423eda4fede9"
+    "reason": "Full rank and homogeneous zero solution (technical revision, teacher review pending)",
+    "sha256": "4f0706fe109935bb8fb78f65e543a675a94a93f6d9e799b2fdd76de1beab942f"
   },
   "g12-ch1-ex1.7-q2-i": {
     "status": "repaired",
-    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
-    "sha256": "ac2bfafdc63cf889f18cd2d6b45f181c1826d88384225e68950e716f8213f23b"
+    "reason": "Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+    "sha256": "5fe17555aa2c6b935e95ba96fad1ce0526c5e019ad41938dec5c26047a4bccba"
   },
   "g12-ch1-ex1.7-q2-ii": {
     "status": "repaired",
-    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
-    "sha256": "82874048cacb4c85137eda4af67be4d01e961690f8e495f63827c140179729b1"
+    "reason": "Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+    "sha256": "a8a04b1fe1832e1b7c8be258d5d33f2b4726270ce08caefdbfb1e2cee5f4f6c2"
   },
   "g12-ch1-ex1.7-q3": {
     "status": "repaired",
-    "reason": "Count C, H and O in ethane combustion, form the system in A, B, C, D order and verify the least positive solution.",
-    "sha256": "d2f335fccf1e1a0ce8ef8325aa20e833324014c281db56de8f893f4573a42767"
+    "reason": "Positive indexed coefficients in printed product order (technical revision, teacher review pending)",
+    "sha256": "b2c4642a96678eae1933619b3a042c33fec81fdd84e6e5358d278f3255b47a14"
   },
   "g12-ch1-example-1.4": {
     "status": "repaired",
@@ -591,18 +591,18 @@
   },
   "g12-ch1-example-1.6": {
     "status": "repaired",
-    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
-    "sha256": "3d5d3575427557dc9ecf9e0e442ba830af0a64e73d1b434f103ffe998d0f5389"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "3a10243dbae8c8e342ffbbe90cdf48c4decb0d8183123136047bb62596d1d27d"
   },
   "g12-ch1-example-1.9": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "167dd4b8f2bc36c03867ef69f435e95ee513294d1ec713140fc9a5b2df313423"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "3581771f7677f102e701b2a35794008e6573d30684dfd6a85ccace9d57d23c45"
   },
   "g12-ch1-example-1.10": {
     "status": "repaired",
-    "reason": "Substitute all matrices before expanding, solve and check all four entries, then justify the inverse.",
-    "sha256": "439e2a5e2056ce455005d43a001c5219d06c78c6c4aeda315c0f7890911cebd6"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "dfe8bad7d22472a478c1df6fdaa8d7268970c6505ddcc925a660df3ee8b109e1"
   },
   "g12-ch1-example-1.13": {
     "status": "repaired",
@@ -616,8 +616,8 @@
   },
   "g12-ch1-example-1.15": {
     "status": "repaired",
-    "reason": "Begin at the dimension bound and show the decisive minors",
-    "sha256": "af4fe8a7d3c3ca74d4ba74e306964a1839e76efd47e6af1f832fcc5a9363ae3a"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "4687b28c928dbc938572bdfbb401da864f12e6f7cade50b776ff4dd4d7a8bbb2"
   },
   "g12-ch1-example-1.16": {
     "status": "repaired",
@@ -636,38 +636,38 @@
   },
   "g12-ch1-example-1.19": {
     "status": "repaired",
-    "reason": "Use integer row differences to avoid fractional intermediate states",
-    "sha256": "41e608b256e8dcbc5382b4fd28f3a3b6d7c7713c18ec4f833c42b5239d888b43"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "3e4339858396d86b505ee32208e5794caf48b5e1c55ca28e23b5994aa755d190"
   },
   "g12-ch1-example-1.20": {
     "status": "repaired",
-    "reason": "Separate elementary operations and show the complete matrix after each step.",
-    "sha256": "8eaa8f7e4ce8c93d3c9ae37c0f22298be8764f3377f892e4fc9c90632fe7f775"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "32eb0eb5e5631c1bb2471dea08cf8c05733e26aee72eff0e83596c23d2f2def4"
   },
   "g12-ch1-example-1.21": {
     "status": "repaired",
-    "reason": "Use integer row differences to avoid fractional intermediate states",
-    "sha256": "45ad05989473c3cb197166f31414f7b9e14815709c09029c5d67438da1c16e51"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "6f6a85bdb51cc623fe639dbb183b52f364eff09248e3c6f6f981f06335d0d694"
   },
   "g12-ch1-example-1.22": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "63403ca94353cd44b2b269cc88a07bbee71d8c799138278fcbf8c482bc971e61"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "585139ff3b85043cb6d7ceefedfe95bc564aadee764c9d2880c073be92413fbb"
   },
   "g12-ch1-example-1.23": {
     "status": "repaired",
-    "reason": "Check adjoint order, common factors and matrix products",
-    "sha256": "73e7a88445cf5382b02a28f0563065c9a38db6589ecb088ff62eae3722ee375f"
+    "reason": "Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+    "sha256": "87eef245149bee6480dc8958656b1ca3f876612ff348fb427058787b40416ea6"
   },
   "g12-ch1-example-1.25": {
     "status": "repaired",
-    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
-    "sha256": "cdb29ec3b9c54d9a8b48e19d7c7231eb04036a1bbd1b45f17b6b92bc3aa91fae"
+    "reason": "Signed Cramer expansions and explicit ratios (technical revision, teacher review pending)",
+    "sha256": "6f17471fdbdf5ae5bfec64a9e936e8efa3fce47576ef6a23e82e715568722082"
   },
   "g12-ch1-example-1.26": {
     "status": "repaired",
-    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
-    "sha256": "9522fe7623830f913601656a9266f02ad6e10cb5b9cbae645ba6c64c8b60f351"
+    "reason": "Signed Cramer expansions and explicit ratios (technical revision, teacher review pending)",
+    "sha256": "64ebbec49e92ad3b7f5f8fea80959ea9dbfb051a941f30c3673c2ab3cc360b1a"
   },
   "g12-ch1-example-1.27": {
     "status": "repaired",
@@ -706,13 +706,13 @@
   },
   "g12-ch1-example-1.34": {
     "status": "repaired",
-    "reason": "Read the transformed equations in column order before interpreting or solving the system",
-    "sha256": "3b5ad75b243beb174d4d23071e09b048db73771c3337ddf25af72ae234c9f608"
+    "reason": "Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+    "sha256": "4da650ea4687a5bc21f6b5fc30ff0c6110972d859afd6b5bdaa883478fe75d35"
   },
   "g12-ch1-example-1.35": {
     "status": "repaired",
-    "reason": "Read the transformed equations in column order before interpreting or solving the system",
-    "sha256": "87a57dd6de0e7d086e95ed7388dc648e6324ed7ca5fd94111ab65316cc9dc0b4"
+    "reason": "Full rank and homogeneous zero solution (technical revision, teacher review pending)",
+    "sha256": "829771cd78d66f81ce5600f04e7660e2b460ef4854a2f23644e91c614fb2bd02"
   },
   "g12-ch1-example-1.36": {
     "status": "repaired",
@@ -721,13 +721,13 @@
   },
   "g12-ch1-example-1.37": {
     "status": "repaired",
-    "reason": "Read the transformed equations in column order before interpreting or solving the system",
-    "sha256": "f4ebf3203bb9d849a712b11783f3a01615238392c50cae12b01a960120486fa1"
+    "reason": "Full rank and homogeneous zero solution (technical revision, teacher review pending)",
+    "sha256": "dccaf2b196c20d16443f3e2f5a024d86b5512d5705e3253bdef270fe3ff5149f"
   },
   "g12-ch1-example-1.38": {
     "status": "repaired",
-    "reason": "The first row after addition has three equal entries. Factor this common value out without dividing by it, since it might be zero. A zero determinant leaves a free variable in this homogeneous system.",
-    "sha256": "517aae1707aa2d73846fb140d813111a91d413b5174d155f17aca33463f222d1"
+    "reason": "Intermediate determinants and valid treatment of zero factors (technical revision, teacher review pending)",
+    "sha256": "d1f79f1ce89ffcda92f2740a67a9bad0a4823cbb369a96d35cf9d794ed308de6"
   },
   "g12-ch1-example-1.39": {
     "status": "repaired",
@@ -736,8 +736,8 @@
   },
   "g12-ch1-example-1.40": {
     "status": "repaired",
-    "reason": "Show the deleted submatrices, signs and determinant arithmetic",
-    "sha256": "30d21f693a9dadefa6dc3a6082e6799ff9cb65a55afd206ede6647e5e6db7ad1"
+    "reason": "Intermediate determinants and valid treatment of zero factors (technical revision, teacher review pending)",
+    "sha256": "9f63bc0671788dbef908906fc1123d641859c6efa3868dbc37b8a3d27983ebab"
   },
   "g12-ch2-ex2.1-q1": {
     "status": "repaired",
@@ -1481,7 +1481,7 @@
   },
   "g12-ch1-ex1.8-q1": {
     "status": "repaired",
-    "reason": "Zero and one work for every such order. For minus one, the exponent must be odd, so the order is even. The question alone does not determine the order. This item is ungraded.",
-    "sha256": "0b745348379ae01a154168939a4e07bbaa53d7b6de633bee6299b351badfeec5"
+    "reason": "Ungraded disclosure and identity counterexample (technical revision, teacher review pending)",
+    "sha256": "3b4dbce68aa5871133d65cc8ecbae48211f487482b641ca804c15e6a5b3ff253"
   }
 }

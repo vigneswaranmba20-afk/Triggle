@@ -57,7 +57,7 @@ class ChapterOne(unittest.TestCase):
     def test_inventory(self):
         self.assertEqual(len(self.rows),131)
         self.assertEqual(set(self.rows)-set(self.overlay),{'g12-ch1-ex1.8-q1'})
-        self.assertEqual(sum(len(guru.methods().get(k,[None])) for k in self.rows),135)
+        self.assertEqual(sum(len(guru.methods().get(k,[None])) for k in self.rows),136)
         # The transpose and echelon revisions retain the existing step allocations.
         marks = {k:[b['m'] for b in v['steps']] for k,v in self.overlay.items()}
         self.assertEqual(hashlib.sha256(json.dumps(marks,sort_keys=True).encode()).hexdigest(),
@@ -126,11 +126,12 @@ class ChapterOne(unittest.TestCase):
                 self.assertEqual(product,matrices(check['math'][-1])[0])
                 self.assertEqual(product,eye(source.rows)*(1 if exercise==2 else
                                  9 if question==1 and part=='iii' else source.det()))
-                for i in range(source.rows):
-                    for j in range(source.rows):
-                        line = check['math'][1+i*source.rows+j]
-                        self.assertTrue(line.startswith(f'P_{{{i+1}{j+1}}}='))
-                        self.assertTrue(line.endswith('='+str(product[i,j])))
+                shown = check['math'][1].split(r'\begin{bmatrix}')[1].split(r'\end')[0]
+                cells = [row.split('&') for row in shown.split(r'\\')]
+                expected = [['+'.join(str(source[i,k]*factors[1][k,j]) for k in range(source.rows)).replace('+-','-')
+                             for j in range(source.rows)] for i in range(source.rows)]
+                self.assertEqual(cells,expected)
+                self.assertEqual(matrices(check['math'][1]),[product])
         self.assertEqual(M([[8,5],[12,16]])*M([[-1,-1],[2,1]]),M([[2,-3],[20,4]]))
 
     def test_exceptions(self):
@@ -147,8 +148,8 @@ class ChapterOne(unittest.TestCase):
         self.assertEqual(a.subs(k,8)*M([1,-4,1]),zeros(3,1))
         self.assertEqual(a.subs(k,8)*M([1,4,-1]),M([2,8,4]))
         for part in ('i','ii'):
-            self.assertIn('(1,-4,1)',str(self.notes['g12-ch1-ex1.7-q2-'+part]))
-        self.assertIn('1-2+1',str(self.notes['g12-ch1-ex1.6-q2-iii']))
+            self.assertIn(r'=\lambda-8',self.notes['g12-ch1-ex1.7-q2-'+part][1][0]['math'])
+        self.assertEqual(sum(b),0)
         for key,sol in [('ii',[(7-5*t)/10,(5*t-1)/10,t]),('iv',[(2+u-t)/2,u,t])]:
             m = matrices(self.overlay['g12-ch1-ex1.6-q1-'+key]['steps'][0]['math'][0])[0]
             self.assertEqual(m[:,:3]*M(sol),m[:,3])
@@ -167,9 +168,10 @@ class ChapterOne(unittest.TestCase):
         self.assertIn('=-I_2',str(self.notes[mcq[10]['id']]))
         a,b = M([[2,-1,1],[-1,2,-1],[1,-1,2]]),M([[3,1,-1],[1,3,1],[-1,1,3]])
         self.assertEqual(a*b,4*eye(3))
-        for i in range(3):
-            for j in range(3):
-                self.assertIn(f'P_{{{i+1}{j+1}}}',str(self.notes[mcq[23]['id']]))
+        product=self.notes[mcq[23]['id']][1][-1]['math']
+        self.assertEqual(matrices(product[0]),[a,b])
+        self.assertEqual(matrices(product[1]),[4*eye(3)])
+        self.assertEqual(matrices(product[2]),[4*eye(3)])
 
     def test_examples_matrices(self):
         def given(n):

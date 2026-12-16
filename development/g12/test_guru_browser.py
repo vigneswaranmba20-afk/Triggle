@@ -18,7 +18,7 @@ def run(site, evidence):
             page.set_default_timeout(12000)
             page.on('pageerror',lambda error: errors.append(str(error)))
             for lang in ['en','ta']:
-                for number in [3, 8, 9, 14, 6, 7, '2-ii', 'mcq']:
+                for number in [3, 5, 8, 9, 14, 6, 7, '2-ii', 'mcq']:
                     rid = 'g12-ch1-ex1.'+('8-q3' if number=='mcq' else '1-q'+str(number))
                     if number == 3:
                         page.goto(f'{site}/g12-preview/?lang={lang}#{rid}',wait_until='domcontentloaded')
@@ -32,7 +32,7 @@ def run(site, evidence):
                     exam = page.locator('.vp-panel').inner_text()
                     page.locator('.vp-toggle [data-mode=detailed]').click()
                     page.evaluate('document.fonts.ready')
-                    if number in [3,8,9,14]:
+                    if number in [3,5,8,9,14]:
                         expect(tabs).to_have_count(2)
                         expect(tabs.first).to_have_attribute('aria-selected','true')
                         expect(tabs.first).to_have_text('Method 1' if lang=='en' else 'முறை 1')

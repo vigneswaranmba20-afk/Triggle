@@ -119,8 +119,8 @@ class TeacherReview(unittest.TestCase):
 
     def test_equations(self):
         # All new transitions, including zero rows and systems with four unknowns.
-        expected = ({'example-1.'+str(n) for n in [*range(27,38),39]} |
-                    {k for k in self.rows if k.startswith(('ex1.5-','ex1.6-'))} | {'ex1.7-q3'})
+        expected = ({'example-1.'+str(n) for n in [*range(27,34),36,39]} |
+                    {k for k in self.rows if k.startswith(('ex1.5-','ex1.6-q1-'))} | {'ex1.7-q3'})
         found = set()
         for key,parts in self.notes.items():
             for stage,notes in parts.items():
@@ -148,18 +148,27 @@ class TeacherReview(unittest.TestCase):
         self.assertEqual(found,expected)
         self.assertEqual(self.notes['ex1.6-q1-i'][4][0]['math'],['x-y+2z=2','3y=3','-7z=-7'])
         self.assertEqual(self.notes['ex1.6-q1-iii'][3][0]['math'][-1],'0=-2')
-        for part in ('i','ii'):
-            row = self.rows['ex1.7-q1-'+part]
-            self.assertEqual(decode(row['deep'][-1]['math'][:3],'xyz'),
-                             matrices(' '.join(work(row['deep'][:-1])))[-1])
+        row = self.rows['ex1.7-q1-i']
+        self.assertEqual(decode(row['deep'][-1]['math'][:3],'xyz'),
+                         matrices(' '.join(work(row['deep'][:-1])))[-1])
 
     def test_echelon_only(self):
         keys = {key for key in self.rows if key.startswith('ex1.6-')}
         self.assertEqual(len(keys),10)
         for key in sorted(keys):
             q = self.rows[key]
-            self.assertNotIn(PREFIX+key,guru.methods())
-            captions = str([q,self.exam[key],self.notes[key]]).lower()
+            methods = guru.methods().get(PREFIX+key,[])
+            for method in methods:
+                trace = work(method)
+                self.assertTrue(any(line.startswith('R_') for line in trace))
+                self.assertTrue(any(r'\rho(' in line for line in trace))
+                state = decode(q['prompt'][0]['math'],'xyz')
+                for i,line in enumerate(trace):
+                    if line.startswith('R_'):
+                        state = elementary(line,3)*state
+                        self.assertEqual(matrices(trace[i+1]),[state])
+                pivots(state)
+            captions = str([q,self.exam[key],self.notes.get(key),methods]).lower()
             self.assertNotRegex(captions,r'det|minor|inverse|vmatrix|அணிக்கோவை|நேர்மாற்று')
             lines = work(self.stages(key))
             self.assertEqual(lines,work(q['quick']))
@@ -193,11 +202,32 @@ class TeacherReview(unittest.TestCase):
             self.assertIn(expected,lines)
             if a!=b:
                 self.assertEqual(p[-1],3)
-                self.assertFalse(any('parameter to each' in note['en'] for note in self.notes[key][3]))
+                self.assertFalse(any('parameter to each' in note['en'] for note in self.notes.get(key,{}).get(3,[])))
             if key.startswith('ex1.6-q2'):
                 last = matrices(self.stages(key)[1]['math'][1])[0]
                 self.assertEqual(s.solve(last[1,1]*last[2,2],k),[-2,1])
                 self.assertEqual(s.expand(last[2,2]+(k-1)*(k+2)),0)
+
+    def test_classification(self):
+        for key,q in self.rows.items():
+            if 'rankCases' not in q:
+                continue
+            cases = q['rankCases']
+            homogeneous = key.startswith('ex1.7-')
+            column = 'O' if homogeneous else 'B'
+            expected = [(3,3),(2,2)] if homogeneous else [
+                (1 if key.startswith('ex1.6-q2') else 2,2 if key.startswith('ex1.6-q2') else 3),(3,3),(2,2)]
+            for case,(a,b) in zip(cases,expected,strict=True):
+                self.assertEqual(case['math'][-2],rf'\rho(A)={a},\quad\rho([A\mid {column}])={b}')
+                self.assertIn('no solution' if a!=b else 'unique' if a==3 else 'infinitely many',case['en'])
+                self.assertRegex(case['ta'],'[஀-௿]')
+            if key.startswith('ex1.6-q3') or key=='example-1.34':
+                threshold = 5 if key.startswith('ex') and 'q3' in key else 7
+                self.assertEqual(cases[1]['math'][0],rf'\lambda\ne{threshold},\quad\mu\in\mathbb R')
+            self.assertNotRegex(str(self.notes.get(key)), 'Read each row as an equation|free parameter')
+        for key in ('example-1.35','example-1.37','ex1.7-q1-ii'):
+            self.assertIn(r'\rho(A)=\rho([A\mid O])=3=n',work(self.notes[key][2]))
+            self.assertNotIn('Substitute',str(self.notes[key][2]))
 
     def test_last_pivot_factorisation(self):
         for part in ('i','ii','iii'):

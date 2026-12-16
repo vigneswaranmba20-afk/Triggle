@@ -4361,52 +4361,52 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 10,8,c10-8-unit-q7,ta,exercise,,350|351,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 10,8,c10-8-unit-q8,ta,exercise,,350|351,3,sample space and normalization,1,blocked,Reasoning and translation review open,
 10,8,c10-8-unit-q9,ta,exercise,,350|351,2,sample space and normalization,1,blocked,Reasoning and translation review open,
-12,1,g12-ch1-ex1.1-q1-i,en,exercise,1,23,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q1-ii,en,exercise,1,23,2,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
-12,1,g12-ch1-ex1.1-q1-iii,en,exercise,1,23,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
-12,1,g12-ch1-ex1.1-q10,en,exercise,1,24,2,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
-12,1,g12-ch1-ex1.1-q11,en,exercise,1,24,3,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q12,en,exercise,1,24,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q13,en,exercise,1,24,3,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q14,en,exercise,1,24,3,"order, signs and products",2,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q15,en,exercise,1,24,3,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",prompt-numbers|prompt-inline
-12,1,g12-ch1-ex1.1-q2-i,en,exercise,1,23,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q2-ii,en,exercise,1,23,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q2-iii,en,exercise,1,23,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q3,en,exercise,1,23,3,"order, signs and products",2,repaired,Detailed matrix proof or calculation,work-numbers
-12,1,g12-ch1-ex1.1-q4,en,exercise,1,23,3,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q5,en,exercise,1,23,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q6,en,exercise,1,24,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q7,en,exercise,1,24,3,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q8,en,exercise,1,24,3,"order, signs and products",2,repaired,"Check adjoint order, common factors and matrix products",work-numbers
-12,1,g12-ch1-ex1.1-q9,en,exercise,1,24,2,"order, signs and products",2,repaired,"Check adjoint order, common factors and matrix products",work-numbers
+12,1,g12-ch1-ex1.1-q1-i,en,exercise,1,23,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q1-ii,en,exercise,1,23,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q1-iii,en,exercise,1,23,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q10,en,exercise,1,24,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q11,en,exercise,1,24,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q12,en,exercise,1,24,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q13,en,exercise,1,24,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q14,en,exercise,1,24,3,"order, signs and products",2,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q15,en,exercise,1,24,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",prompt-numbers|prompt-inline
+12,1,g12-ch1-ex1.1-q2-i,en,exercise,1,23,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q2-ii,en,exercise,1,23,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q2-iii,en,exercise,1,23,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q3,en,exercise,1,23,3,"order, signs and products",2,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
+12,1,g12-ch1-ex1.1-q4,en,exercise,1,23,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q5,en,exercise,1,23,2,"order, signs and products",2,repaired,"Two orthogonality proofs and ordered arithmetic grids (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q6,en,exercise,1,24,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q7,en,exercise,1,24,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q8,en,exercise,1,24,3,"order, signs and products",2,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
+12,1,g12-ch1-ex1.1-q9,en,exercise,1,24,2,"order, signs and products",2,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
 12,1,g12-ch1-ex1.2-q1-i,en,exercise,1,35,2,"order, signs and products",1,repaired,Begin at the dimension bound and show the decisive minors,
 12,1,g12-ch1-ex1.2-q1-ii,en,exercise,1,35,2,"order, signs and products",1,repaired,Begin at the dimension bound and show the decisive minors,
 12,1,g12-ch1-ex1.2-q1-iii,en,exercise,1,35,2,"order, signs and products",1,repaired,Begin at the dimension bound and show the decisive minors,
-12,1,g12-ch1-ex1.2-q1-iv,en,exercise,1,35,2,"order, signs and products",1,repaired,Begin at the dimension bound and show the decisive minors,
+12,1,g12-ch1-ex1.2-q1-iv,en,exercise,1,35,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.2-q1-v,en,exercise,1,35,2,"order, signs and products",1,repaired,Begin at the dimension bound and show the decisive minors,
 12,1,g12-ch1-ex1.2-q2-i,en,exercise,1,35,3,"order, signs and products",1,repaired,Replay the prescribed fraction-free operations and count pivots,
 12,1,g12-ch1-ex1.2-q2-ii,en,exercise,1,35,3,"order, signs and products",1,repaired,Transpose identity and integer row reduction with three pivots,work-numbers
 12,1,g12-ch1-ex1.2-q2-iii,en,exercise,1,35,3,"order, signs and products",1,repaired,Replay the prescribed fraction-free operations and count pivots,
-12,1,g12-ch1-ex1.2-q3-i,en,exercise,1,35,3,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,
-12,1,g12-ch1-ex1.2-q3-ii,en,exercise,1,35,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
-12,1,g12-ch1-ex1.2-q3-iii,en,exercise,1,35,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
-12,1,g12-ch1-ex1.3-q1-i,en,exercise,1,41,3,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.3-q1-ii,en,exercise,1,41,3,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.3-q1-iii,en,exercise,1,41,4,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.3-q1-iv,en,exercise,1,41,4,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.3-q2,en,exercise,1,41,4,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.3-q3,en,exercise,1,41,4,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.3-q4,en,exercise,1,41,4,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",prompt-numbers
-12,1,g12-ch1-ex1.3-q5,en,exercise,1,41,4,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",prompt-numbers
+12,1,g12-ch1-ex1.2-q3-i,en,exercise,1,35,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.2-q3-ii,en,exercise,1,35,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.2-q3-iii,en,exercise,1,35,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.3-q1-i,en,exercise,1,41,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.3-q1-ii,en,exercise,1,41,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.3-q1-iii,en,exercise,1,41,4,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.3-q1-iv,en,exercise,1,41,4,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.3-q2,en,exercise,1,41,4,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.3-q3,en,exercise,1,41,4,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.3-q4,en,exercise,1,41,4,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",prompt-numbers
+12,1,g12-ch1-ex1.3-q5,en,exercise,1,41,4,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",prompt-numbers
 12,1,g12-ch1-ex1.4-q1-i,en,exercise,1,43,3,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
 12,1,g12-ch1-ex1.4-q1-ii,en,exercise,1,43,3,equivalence and substitution,1,repaired,Define the unknowns and verify the replacement determinants and original quantities,
-12,1,g12-ch1-ex1.4-q1-iii,en,exercise,1,43,5,equivalence and substitution,1,repaired,Define the unknowns and verify the replacement determinants and original quantities,
-12,1,g12-ch1-ex1.4-q1-iv,en,exercise,1,43,5,equivalence and substitution,1,repaired,Define the unknowns and verify the replacement determinants and original quantities,
+12,1,g12-ch1-ex1.4-q1-iii,en,exercise,1,43,5,equivalence and substitution,1,repaired,"Signed Cramer expansions and explicit ratios (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.4-q1-iv,en,exercise,1,43,5,equivalence and substitution,1,repaired,"Signed Cramer expansions and explicit ratios (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.4-q2,en,exercise,1,43,4,equivalence and substitution,1,repaired,Define the unknowns and verify the replacement determinants and original quantities,
 12,1,g12-ch1-ex1.4-q3,en,exercise,1,43,4,equivalence and substitution,1,repaired,Define the unknowns and verify the replacement determinants and original quantities,work-numbers
 12,1,g12-ch1-ex1.4-q4,en,exercise,1,43,4,angle range and denominators,1,repaired,Define the unknowns and verify the replacement determinants and original quantities,
-12,1,g12-ch1-ex1.4-q5,en,exercise,1,44,5,angle range and denominators,1,repaired,Define the unknowns and verify the replacement determinants and original quantities,prompt-numbers
+12,1,g12-ch1-ex1.4-q5,en,exercise,1,44,5,angle range and denominators,1,repaired,"Signed Cramer expansions and explicit ratios (technical revision, teacher review pending)",prompt-numbers
 12,1,g12-ch1-ex1.5-q1-i,en,exercise,1,45,4,equivalence and substitution,1,repaired,Show the equations and arithmetic before substitution,
 12,1,g12-ch1-ex1.5-q1-ii,en,exercise,1,45,4,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
 12,1,g12-ch1-ex1.5-q2,en,exercise,1,45,4,"givens, intermediate work and conclusion",1,repaired,"Remainders, consolidated system, echelon equations and polynomial check",
@@ -4416,26 +4416,26 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.6-q1-ii,en,exercise,1,50,4,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",final-numbers
 12,1,g12-ch1-ex1.6-q1-iii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",final-numbers
 12,1,g12-ch1-ex1.6-q1-iv,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
-12,1,g12-ch1-ex1.6-q2-i,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Split and group the final pivot, check by expansion and test its roots using the echelon ranks.",
-12,1,g12-ch1-ex1.6-q2-ii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Split and group the final pivot, check by expansion and test its roots using the echelon ranks.",
-12,1,g12-ch1-ex1.6-q2-iii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Split and group the final pivot, check by expansion and test its roots using the echelon ranks.",work-numbers
-12,1,g12-ch1-ex1.6-q3-i,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
-12,1,g12-ch1-ex1.6-q3-ii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
-12,1,g12-ch1-ex1.6-q3-iii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+12,1,g12-ch1-ex1.6-q2-i,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.6-q2-ii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.6-q2-iii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.6-q3-i,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.6-q3-ii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.6-q3-iii,en,exercise,1,50,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.7-q1-i,en,exercise,1,55,3,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",final-numbers
-12,1,g12-ch1-ex1.7-q1-ii,en,exercise,1,55,3,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
-12,1,g12-ch1-ex1.7-q2-i,en,exercise,1,55,2,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
-12,1,g12-ch1-ex1.7-q2-ii,en,exercise,1,55,3,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
-12,1,g12-ch1-ex1.7-q3,en,exercise,1,55,4,equivalence and substitution,1,repaired,"Count C, H and O in ethane combustion, form the system in A, B, C, D order and verify the least positive solution.",
-12,1,g12-ch1-ex1.8-q1,en,mcq,1,56,1,"order, signs and products",1,repaired,"Zero and one work for every such order. For minus one, the exponent must be odd, so the order is even. The question alone does not determine the order. This item is ungraded.",assessment-hold|no-overlay|work-numbers
-12,1,g12-ch1-ex1.8-q10,en,mcq,1,56,1,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
-12,1,g12-ch1-ex1.8-q11,en,mcq,1,57,1,"givens, intermediate work and conclusion",1,repaired,"For entry (i, j), multiply corresponding terms of row i on the left and column j on the right, then add.",
+12,1,g12-ch1-ex1.7-q1-ii,en,exercise,1,55,3,equivalence and substitution,1,repaired,"Full rank and homogeneous zero solution (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.7-q2-i,en,exercise,1,55,2,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.7-q2-ii,en,exercise,1,55,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.7-q3,en,exercise,1,55,4,equivalence and substitution,1,repaired,"Positive indexed coefficients in printed product order (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.8-q1,en,mcq,1,56,1,"order, signs and products",1,repaired,"Ungraded disclosure and identity counterexample (technical revision, teacher review pending)",assessment-hold|no-overlay|work-numbers
+12,1,g12-ch1-ex1.8-q10,en,mcq,1,56,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.8-q11,en,mcq,1,57,1,"givens, intermediate work and conclusion",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.8-q12,en,mcq,1,57,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
-12,1,g12-ch1-ex1.8-q13,en,mcq,1,57,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
-12,1,g12-ch1-ex1.8-q14,en,mcq,1,57,1,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-numbers
+12,1,g12-ch1-ex1.8-q13,en,mcq,1,57,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.8-q14,en,mcq,1,57,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
 12,1,g12-ch1-ex1.8-q15,en,mcq,1,57,1,"order, signs and products",1,compliant,The negative off-diagonal product gives cos² + sin² = 1.,work-numbers
-12,1,g12-ch1-ex1.8-q16,en,mcq,1,57,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
-12,1,g12-ch1-ex1.8-q17,en,mcq,1,57,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
+12,1,g12-ch1-ex1.8-q16,en,mcq,1,57,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.8-q17,en,mcq,1,57,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.8-q18,en,mcq,1,57,1,"order, signs and products",1,compliant,Rows 2 and 3 are multiples of nonzero row 1. Rank 1.,work-numbers
 12,1,g12-ch1-ex1.8-q19,en,mcq,1,57,1,"order, signs and products",1,repaired,Check positive bases and nonzero ad−bc before applying Cramer’s rule and exponentiating.,
 12,1,g12-ch1-ex1.8-q2,en,mcq,1,56,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
@@ -4443,101 +4443,101 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.8-q21,en,mcq,1,58,1,equivalence and substitution,1,compliant,Equal coefficient and augmented ranks establish consistency only.,
 12,1,g12-ch1-ex1.8-q22,en,mcq,1,58,1,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
 12,1,g12-ch1-ex1.8-q23,en,mcq,1,58,1,"order, signs and products",1,compliant,A free third variable needs both λ−7 and μ+5 to vanish.,work-numbers
-12,1,g12-ch1-ex1.8-q24,en,mcq,1,58,1,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",work-numbers
+12,1,g12-ch1-ex1.8-q24,en,mcq,1,58,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
 12,1,g12-ch1-ex1.8-q25,en,mcq,1,58,1,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
 12,1,g12-ch1-ex1.8-q3,en,mcq,1,56,1,"order, signs and products",1,compliant,Order two adjoint preserves determinant 1. Row scaling gives 9. Choice 2.,work-numbers
-12,1,g12-ch1-ex1.8-q4,en,mcq,1,56,1,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-numbers
+12,1,g12-ch1-ex1.8-q4,en,mcq,1,56,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
 12,1,g12-ch1-ex1.8-q5,en,mcq,1,56,1,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-numbers
 12,1,g12-ch1-ex1.8-q6,en,mcq,1,56,1,"order, signs and products",1,compliant,For order two the determinant of the adjoint equals the original determinant. The product is 10 × (−8).,work-numbers
-12,1,g12-ch1-ex1.8-q7,en,mcq,1,56,1,"order, signs and products",1,repaired,Expand the positive C33 minor and solve −2(3−x)=16 for x=11.,work-numbers
-12,1,g12-ch1-ex1.8-q8,en,mcq,1,56,1,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-numbers
-12,1,g12-ch1-ex1.8-q9,en,mcq,1,56,1,"givens, intermediate work and conclusion",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
-12,1,g12-ch1-example-1.1,en,example,1,11,4,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-inline
-12,1,g12-ch1-example-1.10,en,example,1,19,3,"order, signs and products",1,repaired,"Substitute all matrices before expanding, solve and check all four entries, then justify the inverse.",work-numbers|work-inline
+12,1,g12-ch1-ex1.8-q7,en,mcq,1,56,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
+12,1,g12-ch1-ex1.8-q8,en,mcq,1,56,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
+12,1,g12-ch1-ex1.8-q9,en,mcq,1,56,1,"givens, intermediate work and conclusion",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-example-1.1,en,example,1,11,4,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-inline
+12,1,g12-ch1-example-1.10,en,example,1,19,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
 12,1,g12-ch1-example-1.11,en,example,1,21,2,"order, signs and products",1,repaired,Reverse the factors and multiply each row by both columns. Opposite mixed terms cancel in each off-diagonal entry.,
 12,1,g12-ch1-example-1.12,en,example,1,21,3,"order, signs and products",1,repaired,"The squares alone leave the signs open. Express b and c using a, then use the third off-diagonal condition to fix the signs together.",work-numbers|work-inline
 12,1,g12-ch1-example-1.13,en,example,1,27,2,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,work-numbers|work-inline
 12,1,g12-ch1-example-1.14,en,example,1,27,2,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,work-numbers
-12,1,g12-ch1-example-1.15,en,example,1,28,2,"order, signs and products",1,repaired,Begin at the dimension bound and show the decisive minors,work-inline
+12,1,g12-ch1-example-1.15,en,example,1,28,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-inline
 12,1,g12-ch1-example-1.16,en,example,1,29,3,"order, signs and products",1,repaired,The last two rows vanish. The leading entries in columns one and two give a nonzero minor.,
 12,1,g12-ch1-example-1.17,en,example,1,30,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,
 12,1,g12-ch1-example-1.18,en,example,1,30,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
-12,1,g12-ch1-example-1.19,en,example,1,33,2,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,work-numbers
+12,1,g12-ch1-example-1.19,en,example,1,33,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
 12,1,g12-ch1-example-1.2,en,example,1,13,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",work-numbers|work-inline
-12,1,g12-ch1-example-1.20,en,example,1,34,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
-12,1,g12-ch1-example-1.21,en,example,1,34,2,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,work-numbers|work-inline
-12,1,g12-ch1-example-1.22,en,example,1,39,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-example-1.23,en,example,1,39,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",work-numbers|work-inline
-12,1,g12-ch1-example-1.24,en,example,1,40,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",work-numbers|work-inline
-12,1,g12-ch1-example-1.25,en,example,1,42,2,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-numbers|work-inline
-12,1,g12-ch1-example-1.26,en,example,1,42,3,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",prompt-inline
+12,1,g12-ch1-example-1.20,en,example,1,34,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
+12,1,g12-ch1-example-1.21,en,example,1,34,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
+12,1,g12-ch1-example-1.22,en,example,1,39,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-example-1.23,en,example,1,39,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
+12,1,g12-ch1-example-1.24,en,example,1,40,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
+12,1,g12-ch1-example-1.25,en,example,1,42,2,equivalence and substitution,1,repaired,"Signed Cramer expansions and explicit ratios (technical revision, teacher review pending)",work-numbers|work-inline
+12,1,g12-ch1-example-1.26,en,example,1,42,3,equivalence and substitution,1,repaired,"Signed Cramer expansions and explicit ratios (technical revision, teacher review pending)",prompt-inline
 12,1,g12-ch1-example-1.27,en,example,1,44,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers|work-inline
 12,1,g12-ch1-example-1.28,en,example,1,44,3,"givens, intermediate work and conclusion",1,repaired,Read the transformed equations in column order before interpreting or solving the system,
 12,1,g12-ch1-example-1.29,en,example,1,46,3,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
-12,1,g12-ch1-example-1.3,en,example,1,13,3,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-numbers|work-inline
+12,1,g12-ch1-example-1.3,en,example,1,13,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
 12,1,g12-ch1-example-1.30,en,example,1,47,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-inline
 12,1,g12-ch1-example-1.31,en,example,1,48,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers|work-inline
 12,1,g12-ch1-example-1.32,en,example,1,48,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-inline
 12,1,g12-ch1-example-1.33,en,example,1,49,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers
-12,1,g12-ch1-example-1.34,en,example,1,49,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers|work-inline
-12,1,g12-ch1-example-1.35,en,example,1,52,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
+12,1,g12-ch1-example-1.34,en,example,1,49,2,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",work-numbers|work-inline
+12,1,g12-ch1-example-1.35,en,example,1,52,2,equivalence and substitution,1,repaired,"Full rank and homogeneous zero solution (technical revision, teacher review pending)",
 12,1,g12-ch1-example-1.36,en,example,1,52,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
-12,1,g12-ch1-example-1.37,en,example,1,53,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-inline
-12,1,g12-ch1-example-1.38,en,example,1,53,2,equivalence and substitution,1,repaired,"The first row after addition has three equal entries. Factor this common value out without dividing by it, since it might be zero. A zero determinant leaves a free variable in this homogeneous system.",
+12,1,g12-ch1-example-1.37,en,example,1,53,2,equivalence and substitution,1,repaired,"Full rank and homogeneous zero solution (technical revision, teacher review pending)",work-inline
+12,1,g12-ch1-example-1.38,en,example,1,53,2,equivalence and substitution,1,repaired,"Intermediate determinants and valid treatment of zero factors (technical revision, teacher review pending)",
 12,1,g12-ch1-example-1.39,en,example,1,54,3,equivalence and substitution,1,repaired,Balance isoprene atom by atom in the original product order and halve the hydrogen row before elimination.,work-numbers|work-inline
 12,1,g12-ch1-example-1.4,en,example,1,17,2,"order, signs and products",1,repaired,Even a negative nonzero determinant gives a positive even power. The nonzero hypothesis excludes a zero result.,
-12,1,g12-ch1-example-1.40,en,example,1,55,3,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-numbers
-12,1,g12-ch1-example-1.5,en,example,1,17,2,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-inline|final-inline
-12,1,g12-ch1-example-1.6,en,example,1,17,2,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-numbers|work-inline
+12,1,g12-ch1-example-1.40,en,example,1,55,3,equivalence and substitution,1,repaired,"Intermediate determinants and valid treatment of zero factors (technical revision, teacher review pending)",work-numbers
+12,1,g12-ch1-example-1.5,en,example,1,17,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-inline|final-inline
+12,1,g12-ch1-example-1.6,en,example,1,17,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
 12,1,g12-ch1-example-1.7,en,example,1,18,3,"givens, intermediate work and conclusion",1,repaired,"Transposing sends row i to column i, so deleting row i and column j now removes the original column i and row j. Transposition preserves the minor determinant and the sign is unchanged.",work-inline
-12,1,g12-ch1-example-1.8,en,example,1,18,3,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",work-inline
-12,1,g12-ch1-example-1.9,en,example,1,19,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",work-numbers|work-inline
-12,1,g12-ch1-ex1.1-q1-i,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q1-ii,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
-12,1,g12-ch1-ex1.1-q1-iii,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Let P be the product before applying the outside factor. For each entry, pair a row on the left with a column on the right.",
-12,1,g12-ch1-ex1.1-q10,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
-12,1,g12-ch1-ex1.1-q11,ta,exercise,1,24,3,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q12,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q13,ta,exercise,1,25,3,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q14,ta,exercise,1,25,3,"order, signs and products",2,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q15,ta,exercise,1,25,3,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",prompt-numbers|prompt-inline|final-latin
-12,1,g12-ch1-ex1.1-q2-i,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q2-ii,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q2-iii,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q3,ta,exercise,1,24,3,"order, signs and products",2,repaired,Detailed matrix proof or calculation,work-numbers
-12,1,g12-ch1-ex1.1-q4,ta,exercise,1,24,3,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q5,ta,exercise,1,24,2,"order, signs and products",1,repaired,Detailed matrix proof or calculation,
-12,1,g12-ch1-ex1.1-q6,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q7,ta,exercise,1,24,3,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.1-q8,ta,exercise,1,24,3,"order, signs and products",2,repaired,"Check adjoint order, common factors and matrix products",work-numbers
-12,1,g12-ch1-ex1.1-q9,ta,exercise,1,24,2,"order, signs and products",2,repaired,"Check adjoint order, common factors and matrix products",work-numbers
+12,1,g12-ch1-example-1.8,en,example,1,18,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-inline
+12,1,g12-ch1-example-1.9,en,example,1,19,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
+12,1,g12-ch1-ex1.1-q1-i,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q1-ii,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q1-iii,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q10,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q11,ta,exercise,1,24,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q12,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q13,ta,exercise,1,25,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q14,ta,exercise,1,25,3,"order, signs and products",2,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q15,ta,exercise,1,25,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",prompt-numbers|prompt-inline|final-latin
+12,1,g12-ch1-ex1.1-q2-i,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q2-ii,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q2-iii,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q3,ta,exercise,1,24,3,"order, signs and products",2,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
+12,1,g12-ch1-ex1.1-q4,ta,exercise,1,24,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q5,ta,exercise,1,24,2,"order, signs and products",2,repaired,"Two orthogonality proofs and ordered arithmetic grids (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q6,ta,exercise,1,24,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q7,ta,exercise,1,24,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.1-q8,ta,exercise,1,24,3,"order, signs and products",2,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
+12,1,g12-ch1-ex1.1-q9,ta,exercise,1,24,2,"order, signs and products",2,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
 12,1,g12-ch1-ex1.2-q1-i,ta,exercise,1,37,2,"order, signs and products",1,repaired,Begin at the dimension bound and show the decisive minors,
 12,1,g12-ch1-ex1.2-q1-ii,ta,exercise,1,37,2,"order, signs and products",1,repaired,Begin at the dimension bound and show the decisive minors,
 12,1,g12-ch1-ex1.2-q1-iii,ta,exercise,1,37,2,"order, signs and products",1,repaired,Begin at the dimension bound and show the decisive minors,
-12,1,g12-ch1-ex1.2-q1-iv,ta,exercise,1,37,2,"order, signs and products",1,repaired,Begin at the dimension bound and show the decisive minors,
+12,1,g12-ch1-ex1.2-q1-iv,ta,exercise,1,37,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.2-q1-v,ta,exercise,1,37,2,"order, signs and products",1,repaired,Begin at the dimension bound and show the decisive minors,
 12,1,g12-ch1-ex1.2-q2-i,ta,exercise,1,37,3,"order, signs and products",1,repaired,Replay the prescribed fraction-free operations and count pivots,
 12,1,g12-ch1-ex1.2-q2-ii,ta,exercise,1,37,3,"order, signs and products",1,repaired,Transpose identity and integer row reduction with three pivots,work-numbers
 12,1,g12-ch1-ex1.2-q2-iii,ta,exercise,1,37,3,"order, signs and products",1,repaired,Replay the prescribed fraction-free operations and count pivots,
-12,1,g12-ch1-ex1.2-q3-i,ta,exercise,1,37,3,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,
-12,1,g12-ch1-ex1.2-q3-ii,ta,exercise,1,37,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
-12,1,g12-ch1-ex1.2-q3-iii,ta,exercise,1,37,3,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",
-12,1,g12-ch1-ex1.3-q1-i,ta,exercise,1,44,3,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.3-q1-ii,ta,exercise,1,44,3,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.3-q1-iii,ta,exercise,1,44,4,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.3-q1-iv,ta,exercise,1,44,4,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.3-q2,ta,exercise,1,44,4,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.3-q3,ta,exercise,1,44,4,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-ex1.3-q4,ta,exercise,1,44,4,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",prompt-numbers
-12,1,g12-ch1-ex1.3-q5,ta,exercise,1,44,4,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",prompt-numbers
+12,1,g12-ch1-ex1.2-q3-i,ta,exercise,1,37,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.2-q3-ii,ta,exercise,1,37,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.2-q3-iii,ta,exercise,1,37,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.3-q1-i,ta,exercise,1,44,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.3-q1-ii,ta,exercise,1,44,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.3-q1-iii,ta,exercise,1,44,4,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.3-q1-iv,ta,exercise,1,44,4,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.3-q2,ta,exercise,1,44,4,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.3-q3,ta,exercise,1,44,4,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.3-q4,ta,exercise,1,44,4,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",prompt-numbers
+12,1,g12-ch1-ex1.3-q5,ta,exercise,1,44,4,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",prompt-numbers
 12,1,g12-ch1-ex1.4-q1-i,ta,exercise,1,47,3,equivalence and substitution,1,repaired,Substitute in the original conditions in order. Check the signs before adding.,
 12,1,g12-ch1-ex1.4-q1-ii,ta,exercise,1,47,3,equivalence and substitution,1,repaired,Define the unknowns and verify the replacement determinants and original quantities,
-12,1,g12-ch1-ex1.4-q1-iii,ta,exercise,1,47,5,equivalence and substitution,1,repaired,Define the unknowns and verify the replacement determinants and original quantities,
-12,1,g12-ch1-ex1.4-q1-iv,ta,exercise,1,47,5,equivalence and substitution,1,repaired,Define the unknowns and verify the replacement determinants and original quantities,
+12,1,g12-ch1-ex1.4-q1-iii,ta,exercise,1,47,5,equivalence and substitution,1,repaired,"Signed Cramer expansions and explicit ratios (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.4-q1-iv,ta,exercise,1,47,5,equivalence and substitution,1,repaired,"Signed Cramer expansions and explicit ratios (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.4-q2,ta,exercise,1,47,4,equivalence and substitution,1,repaired,Define the unknowns and verify the replacement determinants and original quantities,
 12,1,g12-ch1-ex1.4-q3,ta,exercise,1,47,4,equivalence and substitution,1,repaired,Define the unknowns and verify the replacement determinants and original quantities,work-numbers
 12,1,g12-ch1-ex1.4-q4,ta,exercise,1,47,4,angle range and denominators,1,repaired,Define the unknowns and verify the replacement determinants and original quantities,
-12,1,g12-ch1-ex1.4-q5,ta,exercise,1,47,5,angle range and denominators,1,repaired,Define the unknowns and verify the replacement determinants and original quantities,prompt-numbers
+12,1,g12-ch1-ex1.4-q5,ta,exercise,1,47,5,angle range and denominators,1,repaired,"Signed Cramer expansions and explicit ratios (technical revision, teacher review pending)",prompt-numbers
 12,1,g12-ch1-ex1.5-q1-i,ta,exercise,1,49,4,equivalence and substitution,1,repaired,Show the equations and arithmetic before substitution,
 12,1,g12-ch1-ex1.5-q1-ii,ta,exercise,1,49,4,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
 12,1,g12-ch1-ex1.5-q2,ta,exercise,1,49,4,"givens, intermediate work and conclusion",1,repaired,"Remainders, consolidated system, echelon equations and polynomial check",
@@ -4547,26 +4547,26 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.6-q1-ii,ta,exercise,1,55,4,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",final-numbers
 12,1,g12-ch1-ex1.6-q1-iii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",final-numbers
 12,1,g12-ch1-ex1.6-q1-iv,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
-12,1,g12-ch1-ex1.6-q2-i,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Split and group the final pivot, check by expansion and test its roots using the echelon ranks.",
-12,1,g12-ch1-ex1.6-q2-ii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Split and group the final pivot, check by expansion and test its roots using the echelon ranks.",
-12,1,g12-ch1-ex1.6-q2-iii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Split and group the final pivot, check by expansion and test its roots using the echelon ranks.",work-numbers
-12,1,g12-ch1-ex1.6-q3-i,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
-12,1,g12-ch1-ex1.6-q3-ii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
-12,1,g12-ch1-ex1.6-q3-iii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Echelon pivots, coefficient and augmented ranks, and the corresponding equations",
+12,1,g12-ch1-ex1.6-q2-i,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.6-q2-ii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.6-q2-iii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.6-q3-i,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.6-q3-ii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.6-q3-iii,ta,exercise,1,55,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.7-q1-i,ta,exercise,1,61,3,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",final-numbers
-12,1,g12-ch1-ex1.7-q1-ii,ta,exercise,1,61,3,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
-12,1,g12-ch1-ex1.7-q2-i,ta,exercise,1,61,2,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
-12,1,g12-ch1-ex1.7-q2-ii,ta,exercise,1,61,3,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
-12,1,g12-ch1-ex1.7-q3,ta,exercise,1,61,4,equivalence and substitution,1,repaired,"Count C, H and O in ethane combustion, form the system in A, B, C, D order and verify the least positive solution.",
-12,1,g12-ch1-ex1.8-q1,ta,mcq,1,61,1,"order, signs and products",1,repaired,"Zero and one work for every such order. For minus one, the exponent must be odd, so the order is even. The question alone does not determine the order. This item is ungraded.",assessment-hold|no-overlay|work-numbers
-12,1,g12-ch1-ex1.8-q10,ta,mcq,1,62,1,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
-12,1,g12-ch1-ex1.8-q11,ta,mcq,1,62,1,"givens, intermediate work and conclusion",1,repaired,"For entry (i, j), multiply corresponding terms of row i on the left and column j on the right, then add.",
+12,1,g12-ch1-ex1.7-q1-ii,ta,exercise,1,61,3,equivalence and substitution,1,repaired,"Full rank and homogeneous zero solution (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.7-q2-i,ta,exercise,1,61,2,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.7-q2-ii,ta,exercise,1,61,3,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.7-q3,ta,exercise,1,61,4,equivalence and substitution,1,repaired,"Positive indexed coefficients in printed product order (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.8-q1,ta,mcq,1,61,1,"order, signs and products",1,repaired,"Ungraded disclosure and identity counterexample (technical revision, teacher review pending)",assessment-hold|no-overlay|work-numbers
+12,1,g12-ch1-ex1.8-q10,ta,mcq,1,62,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.8-q11,ta,mcq,1,62,1,"givens, intermediate work and conclusion",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.8-q12,ta,mcq,1,62,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
-12,1,g12-ch1-ex1.8-q13,ta,mcq,1,62,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
-12,1,g12-ch1-ex1.8-q14,ta,mcq,1,63,1,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-numbers
+12,1,g12-ch1-ex1.8-q13,ta,mcq,1,62,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.8-q14,ta,mcq,1,63,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
 12,1,g12-ch1-ex1.8-q15,ta,mcq,1,63,1,"order, signs and products",1,compliant,The negative off-diagonal product gives cos² + sin² = 1.,work-numbers
-12,1,g12-ch1-ex1.8-q16,ta,mcq,1,63,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
-12,1,g12-ch1-ex1.8-q17,ta,mcq,1,63,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
+12,1,g12-ch1-ex1.8-q16,ta,mcq,1,63,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-ex1.8-q17,ta,mcq,1,63,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
 12,1,g12-ch1-ex1.8-q18,ta,mcq,1,63,1,"order, signs and products",1,compliant,Rows 2 and 3 are multiples of nonzero row 1. Rank 1.,work-numbers
 12,1,g12-ch1-ex1.8-q19,ta,mcq,1,63,1,"order, signs and products",1,repaired,Check positive bases and nonzero ad−bc before applying Cramer’s rule and exponentiating.,
 12,1,g12-ch1-ex1.8-q2,ta,mcq,1,61,1,"order, signs and products",1,repaired,Intermediate matrix derivation,
@@ -4574,55 +4574,55 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,1,g12-ch1-ex1.8-q21,ta,mcq,1,64,1,equivalence and substitution,1,compliant,Equal coefficient and augmented ranks establish consistency only.,
 12,1,g12-ch1-ex1.8-q22,ta,mcq,1,64,1,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
 12,1,g12-ch1-ex1.8-q23,ta,mcq,1,64,1,"order, signs and products",1,compliant,A free third variable needs both λ−7 and μ+5 to vanish.,work-numbers
-12,1,g12-ch1-ex1.8-q24,ta,mcq,1,64,1,"order, signs and products",1,repaired,"Call this product P. For each entry, pair a row on the left with a column on the right.",work-numbers
+12,1,g12-ch1-ex1.8-q24,ta,mcq,1,64,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
 12,1,g12-ch1-ex1.8-q25,ta,mcq,1,64,1,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
 12,1,g12-ch1-ex1.8-q3,ta,mcq,1,61,1,"order, signs and products",1,compliant,Order two adjoint preserves determinant 1. Row scaling gives 9. Choice 2.,work-numbers
-12,1,g12-ch1-ex1.8-q4,ta,mcq,1,61,1,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-numbers
+12,1,g12-ch1-ex1.8-q4,ta,mcq,1,61,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
 12,1,g12-ch1-ex1.8-q5,ta,mcq,1,62,1,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-numbers
 12,1,g12-ch1-ex1.8-q6,ta,mcq,1,62,1,"order, signs and products",1,compliant,For order two the determinant of the adjoint equals the original determinant. The product is 10 × (−8).,work-numbers
-12,1,g12-ch1-ex1.8-q7,ta,mcq,1,62,1,"order, signs and products",1,repaired,Expand the positive C33 minor and solve −2(3−x)=16 for x=11.,work-numbers
-12,1,g12-ch1-ex1.8-q8,ta,mcq,1,62,1,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-numbers
-12,1,g12-ch1-ex1.8-q9,ta,mcq,1,62,1,"givens, intermediate work and conclusion",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",
-12,1,g12-ch1-example-1.1,ta,example,1,11,4,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-inline
-12,1,g12-ch1-example-1.10,ta,example,1,19,3,"order, signs and products",1,repaired,"Substitute all matrices before expanding, solve and check all four entries, then justify the inverse.",work-numbers|work-inline
+12,1,g12-ch1-ex1.8-q7,ta,mcq,1,62,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
+12,1,g12-ch1-ex1.8-q8,ta,mcq,1,62,1,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
+12,1,g12-ch1-ex1.8-q9,ta,mcq,1,62,1,"givens, intermediate work and conclusion",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-example-1.1,ta,example,1,11,4,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-inline
+12,1,g12-ch1-example-1.10,ta,example,1,19,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
 12,1,g12-ch1-example-1.11,ta,example,1,21,2,"order, signs and products",1,repaired,Reverse the factors and multiply each row by both columns. Opposite mixed terms cancel in each off-diagonal entry.,
 12,1,g12-ch1-example-1.12,ta,example,1,21,3,"order, signs and products",1,repaired,"The squares alone leave the signs open. Express b and c using a, then use the third off-diagonal condition to fix the signs together.",work-numbers|work-inline
 12,1,g12-ch1-example-1.13,ta,example,1,28,2,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,work-numbers|work-inline
 12,1,g12-ch1-example-1.14,ta,example,1,28,2,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,work-numbers
-12,1,g12-ch1-example-1.15,ta,example,1,29,2,"order, signs and products",1,repaired,Begin at the dimension bound and show the decisive minors,work-inline
+12,1,g12-ch1-example-1.15,ta,example,1,29,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-inline
 12,1,g12-ch1-example-1.16,ta,example,1,30,3,"order, signs and products",1,repaired,The last two rows vanish. The leading entries in columns one and two give a nonzero minor.,
 12,1,g12-ch1-example-1.17,ta,example,1,31,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,
 12,1,g12-ch1-example-1.18,ta,example,1,32,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
-12,1,g12-ch1-example-1.19,ta,example,1,35,2,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,work-numbers
+12,1,g12-ch1-example-1.19,ta,example,1,35,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers
 12,1,g12-ch1-example-1.2,ta,example,1,13,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",work-numbers|work-inline
-12,1,g12-ch1-example-1.20,ta,example,1,36,2,"order, signs and products",1,repaired,Separate elementary operations and show the complete matrix after each step.,work-numbers|work-inline
-12,1,g12-ch1-example-1.21,ta,example,1,37,2,"order, signs and products",1,repaired,Use integer row differences to avoid fractional intermediate states,work-numbers|work-inline
-12,1,g12-ch1-example-1.22,ta,example,1,42,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",
-12,1,g12-ch1-example-1.23,ta,example,1,42,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",work-numbers|work-inline
-12,1,g12-ch1-example-1.24,ta,example,1,43,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",work-numbers|work-inline
-12,1,g12-ch1-example-1.25,ta,example,1,45,2,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-numbers|work-inline
-12,1,g12-ch1-example-1.26,ta,example,1,46,3,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",prompt-inline
+12,1,g12-ch1-example-1.20,ta,example,1,36,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
+12,1,g12-ch1-example-1.21,ta,example,1,37,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
+12,1,g12-ch1-example-1.22,ta,example,1,42,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",
+12,1,g12-ch1-example-1.23,ta,example,1,42,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
+12,1,g12-ch1-example-1.24,ta,example,1,43,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
+12,1,g12-ch1-example-1.25,ta,example,1,45,2,equivalence and substitution,1,repaired,"Signed Cramer expansions and explicit ratios (technical revision, teacher review pending)",work-numbers|work-inline
+12,1,g12-ch1-example-1.26,ta,example,1,46,3,equivalence and substitution,1,repaired,"Signed Cramer expansions and explicit ratios (technical revision, teacher review pending)",prompt-inline
 12,1,g12-ch1-example-1.27,ta,example,1,48,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers|work-inline
 12,1,g12-ch1-example-1.28,ta,example,1,48,3,"givens, intermediate work and conclusion",1,repaired,Read the transformed equations in column order before interpreting or solving the system,
 12,1,g12-ch1-example-1.29,ta,example,1,50,3,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
-12,1,g12-ch1-example-1.3,ta,example,1,13,3,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-numbers|work-inline
+12,1,g12-ch1-example-1.3,ta,example,1,13,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
 12,1,g12-ch1-example-1.30,ta,example,1,51,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-inline
 12,1,g12-ch1-example-1.31,ta,example,1,52,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers|work-inline
 12,1,g12-ch1-example-1.32,ta,example,1,53,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-inline
 12,1,g12-ch1-example-1.33,ta,example,1,54,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers
-12,1,g12-ch1-example-1.34,ta,example,1,54,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-numbers|work-inline
-12,1,g12-ch1-example-1.35,ta,example,1,57,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
+12,1,g12-ch1-example-1.34,ta,example,1,54,2,equivalence and substitution,1,repaired,"Shared working and rank comparisons for each printed case (technical revision, teacher review pending)",work-numbers|work-inline
+12,1,g12-ch1-example-1.35,ta,example,1,57,2,equivalence and substitution,1,repaired,"Full rank and homogeneous zero solution (technical revision, teacher review pending)",
 12,1,g12-ch1-example-1.36,ta,example,1,57,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,
-12,1,g12-ch1-example-1.37,ta,example,1,58,2,equivalence and substitution,1,repaired,Read the transformed equations in column order before interpreting or solving the system,work-inline
-12,1,g12-ch1-example-1.38,ta,example,1,58,2,equivalence and substitution,1,repaired,"The first row after addition has three equal entries. Factor this common value out without dividing by it, since it might be zero. A zero determinant leaves a free variable in this homogeneous system.",
+12,1,g12-ch1-example-1.37,ta,example,1,58,2,equivalence and substitution,1,repaired,"Full rank and homogeneous zero solution (technical revision, teacher review pending)",work-inline
+12,1,g12-ch1-example-1.38,ta,example,1,58,2,equivalence and substitution,1,repaired,"Intermediate determinants and valid treatment of zero factors (technical revision, teacher review pending)",
 12,1,g12-ch1-example-1.39,ta,example,1,59,3,equivalence and substitution,1,repaired,Balance isoprene atom by atom in the original product order and halve the hydrogen row before elimination.,work-numbers|work-inline
 12,1,g12-ch1-example-1.4,ta,example,1,17,2,"order, signs and products",1,repaired,Even a negative nonzero determinant gives a positive even power. The nonzero hypothesis excludes a zero result.,
-12,1,g12-ch1-example-1.40,ta,example,1,60,3,equivalence and substitution,1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-numbers
-12,1,g12-ch1-example-1.5,ta,example,1,17,2,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-inline|final-inline
-12,1,g12-ch1-example-1.6,ta,example,1,18,2,"order, signs and products",1,repaired,"Show the deleted submatrices, signs and determinant arithmetic",work-numbers|work-inline
+12,1,g12-ch1-example-1.40,ta,example,1,60,3,equivalence and substitution,1,repaired,"Intermediate determinants and valid treatment of zero factors (technical revision, teacher review pending)",work-numbers
+12,1,g12-ch1-example-1.5,ta,example,1,17,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-inline|final-inline
+12,1,g12-ch1-example-1.6,ta,example,1,18,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
 12,1,g12-ch1-example-1.7,ta,example,1,18,3,"givens, intermediate work and conclusion",1,repaired,"Transposing sends row i to column i, so deleting row i and column j now removes the original column i and row j. Transposition preserves the minor determinant and the sign is unchanged.",work-inline
-12,1,g12-ch1-example-1.8,ta,example,1,18,3,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",work-inline
-12,1,g12-ch1-example-1.9,ta,example,1,19,2,"order, signs and products",1,repaired,"Check adjoint order, common factors and matrix products",work-numbers|work-inline
+12,1,g12-ch1-example-1.8,ta,example,1,18,3,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-inline
+12,1,g12-ch1-example-1.9,ta,example,1,19,2,"order, signs and products",1,repaired,"Matrix operations, signed minors and arithmetic in place (technical revision, teacher review pending)",work-numbers|work-inline
 12,2,g12-ch2-ex2.1-q1,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,repaired,Split each exponent into full cycles and a remainder. Each complete cycle contributes a factor of one.,
 12,2,g12-ch2-ex2.1-q2,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,repaired,"A negative power means a reciprocal. Since the positive exponent leaves remainder one, multiply the reciprocal by i above and below.",
 12,2,g12-ch2-ex2.1-q3,en,exercise,1,62,2,"givens, intermediate work and conclusion",1,repaired,Start the second group four powers later and the third eight powers later. Each is a copy of the first group.,

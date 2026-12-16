@@ -28,7 +28,7 @@ class TeacherFixtures(unittest.TestCase):
                 for method in self.methods[rid]]
 
     def test_routes_and_languages(self):
-        approved = {PREFIX + k for k in ('3', '8', '9', '14')}
+        approved = {PREFIX + k for k in ('3', '5', '8', '9', '14')}
         self.assertEqual(set(guru.alternative_plans), approved)
         for rid, methods in self.methods.items():
             self.assertEqual(len(methods), 2 if rid in approved else 1)
@@ -56,14 +56,25 @@ class TeacherFixtures(unittest.TestCase):
         m1, m2 = self.work(3)
         f = f.xreplace({cos(x):symbols('c'),sin(x):symbols('s')})
         self.assertIn(tex(f)+tex(f.T), m2)
-        lines = [line for line in m1.split(' C_{')[1:] if line[0].isdigit()]
-        self.assertEqual(len(lines), 9)
-        for n, line in enumerate(lines):
-            i,j = divmod(n,3)
-            minor = tex(f.minor_submatrix(i,j)).replace('bmatrix','vmatrix')
-            self.assertTrue(line.startswith('%d%d}=(-1)^{%d+%d}'%(i+1,j+1,i+1,j+1)+minor))
-            self.assertEqual(line.split()[0].split('=')[-1], str(f[i,j]))
-            self.assertIn('P_{%d%d}='%(i+1,j+1), m2)
+        self.assertIn(tex(f)+'^{T}',m1)
+        self.assertIn(tex(f.T),m1)
+        for i in range(3):
+            for j in range(3):
+                minor = tex(f.minor_submatrix(i,j)).replace('bmatrix','vmatrix')
+                self.assertIn(('-' if (i+j)%2 else '+')+minor,m1)
+        self.assertIn(r'c^2+s^2&0&-cs+sc\\0&1&0\\-sc+cs&0&s^2+c^2',m2)
+        self.assertIn(tex(eye(3)),m2)
+        self.assertIn(r'F(-\alpha)=F(\alpha)^{-1}',m2)
+
+    def test_orthogonal_proofs(self):
+        a = Matrix([[-8,1,4],[4,4,7],[1,-8,4]])
+        self.assertEqual(a*a.T,81*eye(3))
+        first,second = self.work(5,a)
+        self.assertIn(tex(a.T)+tex(a),first)
+        self.assertIn(tex(a)+tex(a.T),second)
+        self.assertIn(r'A^{-1}AA^T=A^{-1}I_3',second)
+        self.assertIn(r'A^T=A^{-1}',second)
+        self.assertNotEqual(first,second)
 
     def test_adj_product(self):
         a = Matrix([[8,-4],[-5,3]])
@@ -139,9 +150,18 @@ class TeacherFixtures(unittest.TestCase):
                     m[:, index-1] = Matrix(rhs)
                 lines = work[index+1][0]['math']
                 self.assertTrue(lines[0].endswith(tex(m).replace('bmatrix','vmatrix')))
+                expected = arithmetic = '='
                 for j in range(3):
-                    self.assertEqual(int(lines[2*j+1].split('=')[-1]), m.minor(0,j))
-                    self.assertEqual(int(lines[2*j+2].split('=')[-1]), m[0,j]*m.cofactor(0,j))
+                    value = (-1)**j*m[0,j]
+                    coefficient = ('+' if j and value>=0 else '')+str(value)
+                    sub = m.minor_submatrix(0,j)
+                    expected += coefficient+tex(sub).replace('bmatrix','vmatrix')
+                    a1,b1,c1,d1 = sub
+                    negative = f'({b1*c1})' if b1*c1<0 else str(b1*c1)
+                    arithmetic += f'{coefficient}({a1*d1}-{negative})'
+                    self.assertEqual(value*sub.det(),m[0,j]*m.cofactor(0,j))
+                self.assertEqual(lines[1:3],[expected,arithmetic])
+                self.assertEqual(int(lines[-1].split('=')[-1]),m.det())
             self.assertIn(rf'\Delta={Matrix(a).det()}\ne0', work[5][0]['math'])
         with self.assertRaises(ValueError):
             guru.cramer_steps([[1,2,3]]*3, [1,2,3], '123')
