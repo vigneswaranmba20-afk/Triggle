@@ -25,11 +25,12 @@
     return window.TriggleNotation.render(notation);
   }
 
-  function mount({ intro, grade = 10, record, region, list, lang, steps, buildStep, appendAnswer, onModeChange, visual, mountVisual }) {
+  function mount({ intro, grade = 10, zenPilot=false, itemId, record, region, list, lang, steps, buildStep, appendAnswer, onModeChange, visual, mountVisual }) {
     const ta = lang === 'ta';
     const t = (en, tamil) => ta ? tamil : en;
     const marks = count => count + ' ' + t(count === 1 ? 'mark' : 'marks', count === 1 ? 'மதிப்பெண்' : 'மதிப்பெண்கள்');
     const total = record.stages.reduce((sum, stage) => sum + (stage.marks || 0), 0);
+    const simplePilot=zenPilot&&(itemId==='c9-1-example-1-1'||total<=2);
     const toolbar = node('div', '', 'vp-toggle');
     toolbar.setAttribute('role', 'group');
     toolbar.setAttribute('aria-label', t('Solution mode', 'தீர்வு முறை'));
@@ -77,6 +78,11 @@
 
     function sourceRow(index, exam) {
       const row=buildStep(steps[index],index,record.working?.[index]);
+      if(zenPilot&&exam&&itemId==='c9-1-example-1-1'){
+        const reason=row.querySelector('.step-reason');
+        if(index===0){reason.textContent=t('∈ means belongs to; ∉ means does not belong to.','∈ என்பது உறுப்பு; ∉ என்பது உறுப்பு அல்ல.');row.querySelector('.step-equation').hidden=true;}
+        else reason.hidden=true;
+      }
       const derivation=!exam && record.derivations?.[index];
       if(derivation){
         const equation=row.querySelector('.step-equation');
@@ -114,7 +120,7 @@
       const placement = visual?.[mode];
       let visualStage;
       controls.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.mode === mode)));
-      heading.textContent = exam ? t('Exam-ready solution', 'தேர்வுக்கான தீர்வு') : t('Understand the solution', 'தீர்வைப் புரிந்துகொள்க');
+      heading.textContent = exam ? (zenPilot?t('Solution','தீர்வு'):t('Exam-ready solution', 'தேர்வுக்கான தீர்வு')) : t('Understand the solution', 'தீர்வைப் புரிந்துகொள்க');
       badge.hidden = (!exam && grade!==9) || !total;
       list.dataset.mode = mode;
       if (total) list.dataset.total = String(total);
@@ -137,7 +143,7 @@
         indexes.forEach(index => {
           const row = sourceRow(index, exam);
           row.dataset.sourceStep = String(index);
-          if (!head.childElementCount) {
+          if (!head.childElementCount && !(zenPilot&&exam)) {
             const reason = row.querySelector('.step-reason');
             const title = node('h3', (stageIndex + 1) + '. ');
             if (record.unmarked) {
@@ -156,13 +162,13 @@
           }
           working.append(row);
         });
-        if (exam && stage.marks) {
+        if (exam && stage.marks && !simplePilot) {
           const mark = node('span', marks(stage.marks), 'vp-mark');
           mark.dataset.marks = String(stage.marks);
           head.append(mark);
         }
         if (head.childElementCount) section.append(head);
-        if(exam && grade===9 && stage.parts) {
+        if(exam && grade===9 && stage.parts && !simplePilot) {
           const labels={mode:'முகடு',mean:'சராசரி',median:'இடைநிலை'};
           section.append(node('div',stage.parts.map(p=>
             '('+(ta ? labels[p.id] || p.id.replace('fig-','படம் ') : p.id)+') '+marks(p.marks)
@@ -173,7 +179,8 @@
         rows.append(section);
       });
       if (!exam) detail(t('Look back and verify', 'மீண்டும் பார்த்துச் சரிபார்க்க'), 'verify', rows);
-      appendAnswer(rows);
+      // For this direct membership exercise the full answer is already in the worked rows.
+      if(!(zenPilot&&exam&&itemId==='c9-1-example-1-1'))appendAnswer(rows);
       if (exam && total && grade === 10) rows.append(node('li', record.historicalMarks
         ? t('The total comes from a verified exam appearance. The stage allocation is suggested.', 'மொத்த மதிப்பெண் சரிபார்க்கப்பட்ட தேர்வு வினாவிலிருந்து பெறப்பட்டது. படிநிலை ஒதுக்கீடு பரிந்துரைக்கப்பட்டது.')
         : t('Suggested practice marks and stage allocation.', 'பரிந்துரைக்கப்பட்ட பயிற்சி மதிப்பெண்களும் படிநிலை ஒதுக்கீடும்.'), 'vp-key-note'));
