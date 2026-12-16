@@ -271,15 +271,62 @@
  function navMove(delta){if(homeView||classIndex||chapterOverview)return;const list=activeList(),i=currentIndex(list)+(current.duplicateOf&&delta<0?0:delta);if(i<0||i>=list.length)return;selectLesson(list[i])}
 
  let breadcrumbView;
+ const pilotBar=document.querySelector('.appbar'),pilotCrumb=$('crumb'),pilotCrumbParent=pilotCrumb.parentElement;
+ const pilotBrand=document.querySelector('.brand-mobile'),pilotHome=document.createElement('a');
+ pilotHome.className='pilot-logo-home';pilotHome.href='./index.html';
+ const pilotLogo=pilotBrand.querySelector('img').cloneNode(true);pilotHome.append(pilotLogo);
+ pilotHome.onclick=e=>{if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){e.preventDefault();goHome();}};
+ pilotBar.prepend(pilotHome);pilotHome.hidden=true;
+ let pilotLastY=0;
+ function pilotScroll(event){
+   if(!document.body.classList.contains('g9-ch1-zen'))return;
+   const target=event.target;
+   if(target!==document&&target!==window&&target!==document.querySelector('.workspace')&&target!==document.querySelector('.lesson-container'))return;
+   const y=target===document||target===window?window.scrollY:target.scrollTop;
+   if(y<12||y<pilotLastY-4)pilotBar.classList.remove('pilot-bar-hidden');
+   else if(y>56&&y>pilotLastY+6&&!pilotBar.contains(document.activeElement)&&!$('pathDialog').open)pilotBar.classList.add('pilot-bar-hidden');
+   if(Math.abs(y-pilotLastY)>4||y<12)pilotLastY=y;
+ }
+ window.addEventListener('scroll',pilotScroll,{capture:true,passive:true});
+ pilotBar.addEventListener('focusin',()=>pilotBar.classList.remove('pilot-bar-hidden'));
+ function pilotNavigation(active){
+   document.body.classList.toggle('g9-ch1-zen',active);
+   pilotHome.hidden=!active;pilotHome.setAttribute('aria-label',lang==='ta'?'முகப்பு':'Home');
+   if(active){if(pilotCrumb.parentElement!==pilotBar)pilotBar.insertBefore(pilotCrumb,$('browseBtn'));}
+   else if(pilotCrumb.parentElement!==pilotCrumbParent)pilotCrumbParent.prepend(pilotCrumb);
+   pilotBar.classList.remove('pilot-bar-hidden');pilotLastY=0;
+ }
+ function pilotQuestion(){
+   const active=document.body.classList.contains('g9-ch1-zen')&&!practice&&!Array.isArray(current.choices);
+   document.getElementById('pilotOriginalQuestion')?.remove();
+   if(!active)return;
+   const original=current.q?.[lang];
+   if(typeof original!=='string'||!original.trim())return;
+   const details=document.createElement('details');details.id='pilotOriginalQuestion';
+   const summary=document.createElement('summary');summary.textContent=lang==='ta'?'அசல் வினாவைக் காண்க':'View original question';
+   const body=document.createElement('div');body.textContent=original;details.append(summary,body);
+   const source=$('questionText');
+   // The verified sample can be shortened without changing any given, name or subpart.
+   if(current.id==='c9-1-example-1-1'){
+     const short=lang==='ta'
+       ? original.replace('கோடிட்ட இடங்களை ∈ அல்லது ∉ என்ற பொருத்தமான குறியிட்டு நிரப்புக.','∈ அல்லது ∉ கொண்டு நிரப்புக.')
+       : original.replace('Consider the set ','Given ').replace('Fill in the blanks with the appropriate symbol ∈ or ∉.','Fill in using ∈ or ∉.');
+     const pieces=short.split(/\s+(?=\((?:i|ii|iii|iv|v)\)\s)/);
+     if(pieces.length===6){source.replaceChildren();pieces.forEach((piece,i)=>{const p=document.createElement('div');p.className=i?'pilot-question-part':'pilot-question-given';p.innerHTML=math(piece);source.append(p);});}
+   }
+   source.after(details);
+ }
  function renderBreadcrumb(chapter,exerciseIndex=null){
-   const view=JSON.stringify([grade,lang,chapterOverview?.id,tr(chapter),current?.exercise,exerciseIndex?.id]);
+   const pilot=document.body.classList.contains('g9-ch1-zen');
+    const view=JSON.stringify([grade,lang,chapterOverview?.id,tr(chapter),current?.exercise,exerciseIndex?.id,pilot]);
    if(breadcrumbView===view)return;
    breadcrumbView=view;
    const nav=$('crumb');nav.replaceChildren();
    const choices=[{text:ui('class')+' '+grade,type:'class'}];
    // On chapter menus, the main heading already names the chapter.
    // Keep Class as a visible, usable switcher without repeating that title.
-   if(!chapterOverview){choices.push({text:tr(chapter),type:'chapter'});choices.push({text:labelForGroup(current.exercise),type:'exercise'});}
+   if(pilot){choices.push({text:lang==='ta'?'அத். 1':'Ch. 1',type:'chapter'});if(!chapterOverview)choices.push({text:labelForGroup(current.exercise),type:'exercise'});}
+    else if(!chapterOverview){choices.push({text:tr(chapter),type:'chapter'});choices.push({text:labelForGroup(current.exercise),type:'exercise'});}
    choices.forEach((c,i)=>{
      if(i){const sep=document.createElement('span');sep.className='crumb-sep';sep.textContent='›';sep.setAttribute('aria-hidden','true');nav.append(sep)}
      const b=document.createElement('button');b.type='button';b.className='crumb-link';
@@ -724,7 +771,7 @@
   $('lessonCard').classList.toggle('many-steps',all.length>3);
   if(socratesRecord){
    const visual=grade===9?socratesRecord.visual:window.TriggleG10SolutionVisuals?.lookup(current.id);
-   socrates.mount({grade,record:socratesRecord,region:$('stepsRegion'),list:$('stepsList'),lang,steps:all,
+   socrates.mount({grade,zenPilot:document.body.classList.contains('g9-ch1-zen'),itemId:current.id,record:socratesRecord,region:$('stepsRegion'),list:$('stepsList'),lang,steps:all,
     intro:socratesRecord.unmarked?rows:null,visual,mountVisual:stage=>mountSolutionVisual(stage,visual),
     buildStep:isGrade9Example(current)?grade9ExampleStep:buildStep,
     appendAnswer:rows=>appendFinalStep(rows,socratesRecord.answerMath?answerMath?.fallback||localizedAnswer:localizedAnswer),onModeChange:()=>{
@@ -876,7 +923,7 @@
  function renderIndependentPractice(){
    const pair=practicePair(current.id);
    const target=pair&&practiceItem(pair.target);
-   $('g10PracticeEntry').hidden=!!practice||!target;
+   $('g10PracticeEntry').hidden=document.body.classList.contains('g9-ch1-zen')||!!practice||!target;
    if(target&&!practice)practiceLink($('g10PracticeOpen'),target,'trySimilar',pair);
    $('g10PracticePanel').hidden=!practice;
    $('lessonCard').classList.toggle('g10-practice',!!practice);
@@ -944,6 +991,7 @@
    }
     // Chapter-only typography: follow lesson, chapter hub, browser back, language and grade switching.
     const typographyChapter=homeView||classIndex?null:(chapterOverview?.number??chapterForItem(current)?.number);
+     pilotNavigation(grade===9&&String(typographyChapter)==='1');
     document.body.classList.toggle('g10-ch2-type',grade===10&&String(typographyChapter)==='2');
    $('questionReturn').hidden=true;
    const showingQuestion=!homeView&&!classIndex&&!chapterOverview;
@@ -1067,7 +1115,8 @@
       }else{$('questionText').innerHTML+=tableHtml;}
     }else{$('questionText').innerHTML+=tableHtml;}
   }
-  $('kindBadge').textContent=current.kind==='textbook-example'?(lang==='ta'?'தீர்க்கப்பட்ட எடுத்துக்காட்டு · 2025':'Worked Example · 2025'):ui(current.kind==='practice'?'typePractice':'typeBook');
+  pilotQuestion();
+   $('kindBadge').textContent=current.kind==='textbook-example'?(lang==='ta'?'தீர்க்கப்பட்ட எடுத்துக்காட்டு · 2025':'Worked Example · 2025'):ui(current.kind==='practice'?'typePractice':'typeBook');
   if(lang==='ta'&&!current.q?.ta)$('kindBadge').textContent+=' · தமிழ் மொழிபெயர்ப்பு நிலுவையில்';
   if(englishInTamilReader(tr(current.q)))$('questionText').lang='en';else $('questionText').removeAttribute('lang');
   const setPath = grade === 9 && current.setConcept && window.TRIGGLE_SET_PATH;
@@ -1147,7 +1196,7 @@
   const indicator=$('difficultyIndicator');
   const difficultyLabels=lang==='ta'?
     {easy:'எளிது',medium:'நடுத்தரம்',difficult:'கடினம்'}:
-    {easy:'Easy',medium:'Medium',difficult:'Difficult'};
+    {easy:'Easy',medium:'Medium',difficult:document.body.classList.contains('g9-ch1-zen')?'Hard':'Difficult',hard:'Hard'};
   indicator.hidden=!difficulty;
   indicator.textContent=difficulty?(difficultyLabels[difficulty.level]||''):'';
   indicator.lang=lang;
