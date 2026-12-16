@@ -1204,7 +1204,7 @@
     },
     "python -m unittest discover -s development/g12 -p 'test_socrates_*.py'": {
       "command": "python -m unittest discover -s development/g12 -p 'test_socrates_*.py'",
-      "fingerprint": "a05851b29387e89975dd5cd1d9cc90daeed03c85cb0273ec58b6430e07c8cab1"
+      "fingerprint": "e8ca50b63fb26965dd948aadceba6074b5e6cd9cdf9c2c6b0fc4a7989ec73d11"
     },
     "python development/g12/test_math.py": {
       "command": "python development/g12/test_math.py",
