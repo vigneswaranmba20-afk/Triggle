@@ -63,3 +63,36 @@ presentation-only pilot.
 The existing Chromium/WebKit suite includes the new presentation contract and
 canonical-practice assertions. No required task, quality threshold, source hold,
 security gate or Hyperdrive selection policy was removed or weakened.
+
+## Zen engine v1.0
+
+The shared browser module lives in `site/assets/zen-presentation.js`. The only
+student adapter is the Grade 9 Chapter 1 reader in `site/assets/app.js`.
+Practice and reference routes remain outside the pilot. The reader hides the
+similar-question entry while preserving saved progress and existing practice URLs.
+
+- Call `TriggleZen.resolve(registry, grade, item, lang)` on each language or item
+  change. The registry scope must match `g{grade}-ch{chapter}`. Index entries by
+  canonical ID. Use the existing registry as the schema example. Each localized
+  prompt or explanation is a sequence of strings and authored LaTeX segments
+  with plain fallbacks. Keep the source hash and review status with the data.
+- Render `view?.question` when present. Otherwise keep the reader's source
+  rendering. Attach tables, figures and interactive choices once. Pass the exact
+  localized source and its notation to `originalQuestion` with the reader's safe
+  renderer. The disclosure accepts notation only when its fallback matches.
+- In Exam Mode call `view.examWorking(index, working)` with the original step
+  index. Only localized reason fields change. Missing copy returns the source
+  working. Detailed Mode uses the complete GURU record directly. The solution
+  reader owns stages, marks, derivations, assessment holds and answers.
+- For future Grades 9, 10 or 12 adapters, explicitly select the chapter and load
+  the module and reviewed registry in that reader's offline package. Map its
+  identifiers, language and step indices at the boundary. No registry discovery
+  or runtime paraphrasing occurs. The separate Grade 12 reader is unchanged.
+
+Run `node site/tools/g9_ch1_zen_checks.cjs` for hashes, numeric givens, subpart
+order, bilingual notation, fallback and scope checks. The browser helper
+`checkBrowser(page, base, {all:true, width})` exercises every pilot route in both
+languages and modes. Compare source and rendered disclosure text, table cells,
+equations, final answers and overflow at 320, 390 and 412 CSS pixels. Numeric
+checks complement the exercise-specific tests and cannot certify semantic
+equivalence of prose. Independent teacher review remains pending.

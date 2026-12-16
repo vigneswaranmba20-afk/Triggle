@@ -158,6 +158,10 @@ async function coefficientConclusions(page, base) {
 async function setLanguageAndStatistics(page, base) {
   for (const id of ['g9-ch1-ex1.2-q7', 'g9-ch1-ex1.2-q10-i']) {
     await checkExerciseLanguages(page, base, id, async name => {
+      await page.locator('.vp-toggle [data-mode=exam]').click();
+      const power = id.endsWith('q7') ? '22' : '24';
+      assert.equal(await page.locator('#stepsList .step-reason math msup').filter({hasText:power}).count(), 1, name + ' exam substituted exponent');
+      await page.locator('.vp-toggle [data-mode=detailed]').click();
       const exponent = page.locator('#stepsList .step-reason math msup').filter({ hasText: '2n(A)' });
       assert.equal(await exponent.count(), 1, name + ' typesets the power-set exponent in the explanation');
       const prose = await page.locator('#stepsList .step-reason').evaluateAll(nodes => nodes.flatMap(node =>

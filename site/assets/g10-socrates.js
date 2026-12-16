@@ -25,7 +25,7 @@
     return window.TriggleNotation.render(notation);
   }
 
-  function mount({ intro, grade = 10, zenPilot=false, examProse, itemId, record, region, list, lang, steps, buildStep, appendAnswer, onModeChange, visual, mountVisual }) {
+  function mount({ intro, grade = 10, zenPilot=false, presentation, itemId, record, region, list, lang, steps, buildStep, appendAnswer, onModeChange, visual, mountVisual }) {
     const ta = lang === 'ta';
     const t = (en, tamil) => ta ? tamil : en;
     const marks = count => count + ' ' + t(count === 1 ? 'mark' : 'marks', count === 1 ? 'மதிப்பெண்' : 'மதிப்பெண்கள்');
@@ -77,14 +77,8 @@
     }
 
     function sourceRow(index, exam) {
-      let working=record.working?.[index];
-      const prose=exam&&zenPilot&&grade===9&&examProse?.[index];
-      if(prose){
-        const plain=parts=>parts.map(part=>typeof part==='string'?part:part.fallback).join('');
-        // Only replace authored explanatory prose. Keep every source equation,
-        // language-specific mathematical field, stage and mark allocation.
-        working={...working,en:plain(prose.en),ta:plain(prose.ta),reasonMath:prose};
-      }
+      const source=record.working?.[index];
+      const working=exam&&presentation ? presentation.examWorking(index,source) : source;
       const row=buildStep(steps[index],index,working);
       const derivation=!exam && record.derivations?.[index];
       if(derivation){

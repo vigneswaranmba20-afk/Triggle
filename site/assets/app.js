@@ -299,23 +299,15 @@
  }
  function pilotPresentation(){
    if(grade!==9||String(current?.chapter)!=='1'||practice||!document.body.classList.contains('g9-ch1-zen'))return null;
-   return window.TriggleG9Ch1ZenPresentation?.items?.[current.id]||null;
+   return window.TriggleZen?.resolve(window.TriggleG9Ch1ZenPresentation,grade,current,lang);
  }
  function pilotQuestion(questionMath){
    const active=document.body.classList.contains('g9-ch1-zen')&&!practice;
    document.getElementById('pilotOriginalQuestion')?.remove();
    if(!active)return;
-   const original=current.q?.[lang];
-   if(typeof original!=='string'||!original.trim())return;
-   const details=document.createElement('details');details.id='pilotOriginalQuestion';
-   const summary=document.createElement('summary');summary.textContent=lang==='ta'?'அசல் வினாவைக் காண்க':'View original question';
-   const body=document.createElement('div');
-   const sourceMath=questionMath?.[lang];
-   // Preserve the exact source copy while rendering its authored notation.
-   // The fallback comparison prevents an unrelated presentation from replacing it.
-   body.dataset.originalQuestion=original;
-   body.innerHTML=math(sourceMath&&plainMath(sourceMath)===original?sourceMath:original);
-   details.append(summary,body);
+   const details=window.TriggleZen?.originalQuestion(current.q?.[lang],questionMath?.[lang],lang,math);
+   if(!details)return;
+   details.id='pilotOriginalQuestion';
    $('questionText').after(details);
  }
  function renderBreadcrumb(chapter,exerciseIndex=null){
@@ -772,7 +764,7 @@
   $('lessonCard').classList.toggle('many-steps',all.length>3);
   if(socratesRecord){
    const visual=grade===9?socratesRecord.visual:window.TriggleG10SolutionVisuals?.lookup(current.id);
-   socrates.mount({grade,zenPilot:document.body.classList.contains('g9-ch1-zen'),examProse:pilotPresentation()?.exam,itemId:current.id,record:socratesRecord,region:$('stepsRegion'),list:$('stepsList'),lang,steps:all,
+   socrates.mount({grade,zenPilot:document.body.classList.contains('g9-ch1-zen'),presentation:pilotPresentation(),itemId:current.id,record:socratesRecord,region:$('stepsRegion'),list:$('stepsList'),lang,steps:all,
     intro:socratesRecord.unmarked?rows:null,visual,mountVisual:stage=>mountSolutionVisual(stage,visual),
     buildStep:isGrade9Example(current)?grade9ExampleStep:buildStep,
     appendAnswer:rows=>appendFinalStep(rows,socratesRecord.answerMath?answerMath?.fallback||localizedAnswer:localizedAnswer),onModeChange:()=>{
@@ -1055,7 +1047,7 @@
   $('quickSolutionAction').removeAttribute('aria-expanded');
   const workedDisplay=window.TriggleWorkedDisplay?.get(current,lang);
   const questionMath=grade9Presentation(current)?.questionMath||current.questionMath||window.TriggleChapter1Math?.getQuestion?.(current,lang)||(!isGeometryExercise(current)&&window.TriggleG10RemainingMath?.getQuestion?.(current,lang));
-  const pilotPrompt=pilotPresentation()?.question?.[lang];
+  const pilotPrompt=pilotPresentation()?.question;
   const renderDataTableHtml=dt=>{
     if(lang==='ta'&&dt?.ta)dt={...dt,...dt.ta};
     if(!dt||!Array.isArray(dt.headers)||!Array.isArray(dt.rows))return '';
@@ -1106,7 +1098,7 @@
     const rawQ=tr(current.q);
     const tableSplit=lang==='ta'&&current.dataTable.replaceRegexTa?current.dataTable.replaceRegexTa:current.dataTable.replaceRegex;
     if(pilotPrompt){
-      $('questionText').innerHTML+=tableHtml;
+      $('questionText').insertAdjacentHTML('beforeend',tableHtml.trim());
     }else if(sourcePrompt){
       $('questionText').innerHTML=math(sourcePrompt.before)+tableHtml+math(sourcePrompt.after||'');
     }else if(tableSplit){

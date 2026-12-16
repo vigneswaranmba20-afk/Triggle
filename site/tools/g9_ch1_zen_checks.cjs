@@ -31,6 +31,20 @@ function validate(){
   assert.equal(data.teacherReview,'pending','AI review must never imply teacher approval');
   assert.equal(items.length,155);
   assert.deepEqual(Object.keys(data.items).sort(),items.map(item=>item.id).sort(),'Every exercise and example reviewed, practice excluded');
+  vm.runInContext(fs.readFileSync(path.join(site,'assets/zen-presentation.js'),'utf8'),scope);
+  const engine=scope.window.TriggleZen;
+  const item=items[0],working={math:{latex:'x'},en:'Source'};
+  for(const grade of [9,10,12]){
+    const registry={scope:'g'+grade+'-ch1',items:{[item.id]:{question:{en:[]},exam:{0:{en:['Short']}}}}};
+    assert.equal(engine.resolve(registry,grade,{...item,chapter:2},'en'),null);
+    assert.equal(engine.resolve(registry,grade,{...item,kind:'practice'},'en'),null);
+    const view=engine.resolve(registry,grade,item,'en');
+    assert.equal(view.question,null,'empty copy uses source');
+    assert.equal(view.examWorking(0,working).math,working.math);
+    assert.equal(view.examWorking(0,working).en,'Short');
+    assert.equal(engine.resolve(registry,grade,item,'ta').examWorking(0,working),working);
+    assert.equal(working.en,'Source');
+  }
   let formulas=0,prose=0;
   function segments(parts,label,lang){
     assert(Array.isArray(parts)&&parts.length,label+' has authored content');
@@ -44,12 +58,18 @@ function validate(){
     assert(plain(parts).trim(),label+' nonempty');
     if(lang==='ta'&&parts.some(part=>typeof part==='string'&&part.trim()))assert(/\p{Script=Tamil}/u.test(plain(parts)),label+' Tamil wording');
   }
+  // The pilot spells out two side counts and writes the doubling relation as y = 2x.
+  // Compare numeric givens offline, including repeated occurrences.
+  const numbers=text=>text.replace(/ஒன்று முதல் 100/g,'1 முதல் 100').replace(/four equal sides/g,'4 equal sides')
+    .replace(/five sides|ஐந்து பக்கங்கள்/g,'5').replace(/two times of x|இருமடங்கு/g,'2')
+    .match(/\d+/g)?.sort()||[];
   for(const item of items){
     const entry=data.items[item.id];
     assert.equal(entry.sourceSha256,hashRecord(item),item.id+' source changed: presentation needs review');
     assert(Object.keys(entry).every(key=>['question','exam','sourceSha256'].includes(key)),item.id+' presentation-only fields');
     for(const lang of ['en','ta']){
       segments(entry.question[lang],item.id+' question '+lang,lang);
+      assert.deepEqual(numbers(plain(entry.question[lang])),numbers(item.q[lang]),item.id+' '+lang+' numeric givens');
       const labels=text=>[...text.matchAll(/\((i|ii|iii|iv|v|vi|vii)\)/g)].map(match=>match[1]);
       assert.deepEqual(labels(plain(entry.question[lang])),labels(item.q[lang]),item.id+' '+lang+' subpart order');
     }
@@ -89,7 +109,12 @@ async function checkBrowser(page,base,{all=false,width=390}={}){
   const tested=[];
   for(const id of ids){
     const url=new URL('index.html',base);url.search=new URLSearchParams({class:'9',question:id,lang:'en'});
-    await page.goto(url.href,{waitUntil:'domcontentloaded'});
+    // Bound history writes per document when exercising all routes in WebKit.
+    if(all&&tested.length%20)await page.evaluate(route=>{
+      history.pushState({},'',route);
+      dispatchEvent(new PopStateEvent('popstate'));
+    },url.href);
+    else await page.goto(url.href,{waitUntil:'domcontentloaded'});
     await page.locator('#pilotOriginalQuestion').waitFor();
     const results=await page.evaluate(({id,width})=>{
       const failures=[];
@@ -108,6 +133,13 @@ async function checkBrowser(page,base,{all=false,width=390}={}){
         document.getElementById(lang==='en'?'langEn':'langTa').click();
         const original=document.querySelector('#pilotOriginalQuestion>div');
         if(original?.dataset.originalQuestion!==source.q[lang])failures.push(lang+' original source');
+        if(original&&readable(original)!==source.q[lang])failures.push(lang+' rendered original wording');
+        if(source.dataTable){
+          const table=q().querySelector('table');
+          const expected=[source.dataTable[lang]?.headers||source.dataTable.headers,...source.dataTable.rows];
+          const cells=table&&Array.from(table.rows,row=>Array.from(row.cells,cell=>readable(cell).trim()));
+          if(q().querySelectorAll('table').length!==1||JSON.stringify(cells)!==JSON.stringify(expected.map(row=>row.map(String))))failures.push(lang+' table headers or values');
+        }
         const actual=q().cloneNode(true);actual.querySelectorAll('.triggle-mcq-choices,.triggle-mcq-feedback,.triggle-table-wrap').forEach(el=>el.remove());
         if(readable(actual)!==flatten(entry.question[lang]))failures.push(lang+' default authored question');
         if(source.choices&&q().querySelectorAll('.triggle-mcq-btn').length!==source.choices.length)failures.push(lang+' MCQ choices');

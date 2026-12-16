@@ -21,6 +21,19 @@ const sourceText=locator=>locator.evaluate(node=>{
 });
 
 
+async function checkZenQuestion(page) {
+  const expected=await page.evaluate(()=>{
+    const id=new URL(location.href).searchParams.get('question');
+    const parts=window.TriggleG9Ch1ZenPresentation.items[id].question[document.documentElement.lang];
+    return parts.map(part=>typeof part==='string'?part:part.fallback).join('');
+  });
+  assert.equal(await sourceText(page.locator('#questionText')),expected,'Default authored wording');
+  await page.locator('#pilotOriginalQuestion summary').click();
+  const original=page.locator('#pilotOriginalQuestion>div');
+  assert(await original.isVisible(),'Original question opens');
+  return sourceText(original);
+}
+
 async function serve() {
   const server = http.createServer(async (req, res) => {
     try {
@@ -620,7 +633,9 @@ async function main() {
       await page.locator('.hub-exercise-link[data-exercise="1.1"]').click();
       assert.equal(new URL(page.url()).searchParams.get('question'),'g9-ch1-ex1.1-q1-i',
         'Tamil exercise-number index opens the first textbook question');
-      assert.match(await sourceText(page.locator('#questionText')),/1\. பின்வருவனவற்றில்/);
+      assert.equal(await sourceText(page.locator('#questionText')),'1. (i) இந்தத் தொகுப்பு ஒரு கணமா? 1 முதல் 100 வரை உள்ள பகா எண்கள்.');
+      await page.locator('#pilotOriginalQuestion summary').click();
+      assert.match(await sourceText(page.locator('#pilotOriginalQuestion>div')),/1\. பின்வருவனவற்றில்/);
       await page.goBack();
       assert.equal(new URL(page.url()).searchParams.has('section'),false);
       assert.equal(new URL(page.url()).searchParams.get('chapter'),'g9-ch1',
@@ -1194,11 +1209,11 @@ async function main() {
         const available=await page.evaluate(()=>window.TRIGGLE_CLASSES[9].items.filter(q=>q.exercise==='1.1'&&q.kind!=='practice'&&q.id.startsWith('g9-ch1-')).length);
         assert.equal(available,30,'All 30 textbook subparts remain in data');
         await cards.click();
-        assert.match(await sourceText(page.locator('#questionText')),/1\. Which of the following are sets\?\s*\(i\) The collection of prime numbers upto 100\./,'Display the original 2025 English textbook question, including its unmodified spelling');
+        assert.match(await checkZenQuestion(page),/1\. Which of the following are sets\?\s*\(i\) The collection of prime numbers upto 100\./,'Display the original 2025 English textbook question, including its unmodified spelling');
         assert.equal(await page.locator('#stepsList .worked-step').count(),4);
         assert.match(await sourceText(page.locator('#answerText')),/set/i);
         await page.locator('#langTa').click();
-        assert.match(await sourceText(page.locator('#questionText')),/1\. பின்வருவனவற்றில் எவை கணங்களாகும்\?\s*\(i\) ஒன்று முதல் 100 வரையுள்ள பகா எண்களின் தொகுப்பு\./,'Preserve textbook-exact Tamil source wording');
+        assert.match(await checkZenQuestion(page),/1\. பின்வருவனவற்றில் எவை கணங்களாகும்\?\s*\(i\) ஒன்று முதல் 100 வரையுள்ள பகா எண்களின் தொகுப்பு\./,'Preserve textbook-exact Tamil source wording');
         assert.match(await sourceText(page.locator('#answerText')),/கணம்/);
         await noOverflow(page,'Grade 9 Q1 Tamil at '+width+'px');
         await gotoWithControls(page,url+'/index.html?class=9&question=g9-ch1-ex1.1-q2-iv');
@@ -1209,29 +1224,29 @@ async function main() {
         await gotoWithControls(page,url+'/index.html?class=9&question=g9-ch1-ex1.1-q3-a-i');
         await page.locator('#stepsList .final-answer-step').waitFor({state:'visible'});
         await page.locator('#langEn').click(); // Language persists from the preceding Tamil navigation test.
-        assert.match(await sourceText(page.locator('#questionText')),/State whether True or False:\s*\(i\) 18 ∈ C/,'Keep Q3 original source wording and membership glyph');
+        assert.match(await checkZenQuestion(page),/State whether True or False:\s*\(i\) 18 ∈ C/,'Keep Q3 original source wording and membership glyph');
         assert.match(await sourceText(page.locator('#answerText')),/True/);
         assert.ok((await page.locator('#stepsList li').count())>0,'Q3(a) must include explanation steps');
         await page.locator('#langTa').click();
-        assert.match(await sourceText(page.locator('#questionText')),/சரியா,\s*தவறா/,'Keep original Tamil textbook punctuation');
+        assert.match(await checkZenQuestion(page),/சரியா,\s*தவறா/,'Keep original Tamil textbook punctuation');
         await noOverflow(page,'Grade 9 Q3(a) Tamil at '+width+'px');
         await gotoWithControls(page,url+'/index.html?class=9&question=g9-ch1-ex1.1-q3-b-i');
         await page.locator('#stepsList .final-answer-step').waitFor({state:'visible'});
-        assert.match(await sourceText(page.locator('#questionText')),/3 ∈/);
+        assert.match(await checkZenQuestion(page),/3 ∈/);
         assert.equal((await sourceText(page.locator('#answerText'))).trim(),'A');
         await noOverflow(page,'Grade 9 Q3(b) mobile at '+width+'px');
         await gotoWithControls(page,url+'/index.html?class=9&question=g9-ch1-ex1.1-q5-ii');
         await page.locator('#stepsList .final-answer-step').waitFor({state:'visible'});
         await page.locator('#langEn').click(); // The preceding Q3(b) check leaves the language in Tamil.
         await page.locator('#langTa').click();
-        assert.match(await sourceText(page.locator('#questionText')),/பின்வரும் கணங்களைக் கணக் கட்டமைப்பு முறையில் எழுதுக/,'Q5 Tamil textbook wording');
+        assert.match(await checkZenQuestion(page),/பின்வரும் கணங்களைக் கணக் கட்டமைப்பு முறையில் எழுதுக/,'Q5 Tamil textbook wording');
         await page.locator('#langEn').click();
-        assert.match(await sourceText(page.locator('#questionText')),/Represent the following sets in set builder form/,'Q5 English textbook wording');
+        assert.match(await checkZenQuestion(page),/Represent the following sets in set builder form/,'Q5 English textbook wording');
         assert.ok((await page.locator('#stepsList li').count())>=3,'Q5 requires three reasoning steps');
         await noOverflow(page,'Grade 9 Q5 fraction problem at '+width+'px');
         await gotoWithControls(page,url+'/index.html?class=9&question=g9-ch1-ex1.1-q6-iv');
         await page.locator('#stepsList .final-answer-step').waitFor({state:'visible'});
-        assert.match(await sourceText(page.locator('#questionText')),/consonant in English alphabet/);
+        assert.match(await checkZenQuestion(page),/consonant in English alphabet/);
         assert.match(await sourceText(page.locator('#answerText')),/English consonants/);
         await noOverflow(page,'Grade 9 Q6 descriptive problem at '+width+'px');
       });
