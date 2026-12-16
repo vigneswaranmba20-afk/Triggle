@@ -6,10 +6,15 @@ const path = require('node:path');
 const { chromium, devices } = require('playwright');
 const { server, launchOptions } = require('./dashboard_test_support.cjs');
 
-const palette = {
+const playgroundPalette = {
   primary: 'rgb(24, 27, 32)', explanation: 'rgb(64, 70, 80)', secondary: 'rgb(82, 91, 98)',
   accent: 'rgb(110, 41, 51)', correct: 'rgb(22, 99, 83)', incorrect: 'rgb(180, 35, 24)',
   gold: 'rgb(183, 146, 83)', page: 'rgb(247, 246, 242)', paper: 'rgb(255, 255, 255)'
+};
+const palette = {
+  ...playgroundPalette,
+  primary: 'rgb(16, 35, 33)', explanation: 'rgb(52, 73, 69)', secondary: 'rgb(80, 101, 96)',
+  accent: 'rgb(20, 99, 87)', teal: 'rgb(22, 76, 76)', page: 'rgb(250, 250, 246)'
 };
 const studyPalette = {
   primary: 'rgb(48, 62, 50)', secondary: 'rgb(92, 106, 93)', jadeCaption: 'rgb(82, 98, 79)', accent: 'rgb(55, 78, 60)',
@@ -113,8 +118,10 @@ function scan({ palette, studyPalette }) {
     );
     const badge = el.closest('.zen-reader #difficultyIndicator');
     if (badge) {
-      const expected = { easy: 'rgb(40, 86, 56)', medium: 'rgb(107, 72, 19)', difficult: 'rgb(134, 46, 58)' };
-      if (css.color !== expected[badge.dataset.level]) report('palette', key, data);
+      const dot = getComputedStyle(badge, '::before');
+      const expected = { easy: 'rgb(71, 131, 95)', medium: 'rgb(190, 124, 32)', difficult: 'rgb(198, 96, 86)', hard: 'rgb(198, 96, 86)' };
+      if (css.color !== palette.secondary || dot.backgroundColor !== expected[badge.dataset.level] || dot.content === 'none')
+        report('palette', key, data);
     } else if (!allowed.has(css.color) && !(isStudy && studyAllowed.has(css.color)) && !zenMatrixInk && !zenHeaderInk && !el.closest(domainText)) report('palette', key, data);
     if (target) {
       const [role, match] = target;
@@ -270,7 +277,7 @@ async function checkPlayground(browser, base, add) {
       for (const tab of await page.getByRole('tab').all()) {
         await tab.click();
         await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
-        const view = await page.evaluate(scan, { palette, studyPalette });
+        const view = await page.evaluate(scan, { palette: playgroundPalette, studyPalette });
         const route = url + '#' + await tab.getAttribute('id');
         for (const issue of view.failures) add({ ...issue, key: 'Basics ' + issue.key }, route, lang);
       }

@@ -495,10 +495,10 @@
     root.innerHTML='<div class="sp2-index-view" data-index-view><ol class="sp2-nav" data-nav role="list" aria-label="'+
       e(ta?'கருத்தைத் தேர்க':'Choose a concept')+'"></ol></div>'+
       '<div class="sp2-detail-view" data-detail-view hidden>'+
-      '<div class="sp2-detail-navigation"><button type="button" class="sp2-back-index" data-back-index>← '+e(back)+'</button>'+(hasTopNext?'<button type="button" class="sp2-top-next" data-top-next></button>':'')+'</div>'+
+      '<div class="sp2-detail-navigation"><button type="button" class="sp2-back-index" data-back-index>'+window.TriggleGlyph.icon('previous')+e(back)+'</button>'+(hasTopNext?'<button type="button" class="sp2-top-next" data-top-next></button>':'')+'</div>'+
       '<div class="sp2-panel" data-panel></div>'+
       '<nav class="sp2-journey-footer" data-adaptive-dock aria-label="'+e(ta?'கருத்துகளுக்கான வழிசெலுத்தல்':'Concept navigation')+'">'+
-      '<button type="button" class="sp2-footer-prev" data-footer-prev>← '+e(prevLabel)+'</button>'+
+      '<button type="button" class="sp2-footer-prev" data-footer-prev>'+window.TriggleGlyph.icon('previous')+e(prevLabel)+'</button>'+
       '<button type="button" class="sp2-footer-next" data-footer-next></button></nav></div>';
     const algebraPilot=stages[0]?.id?.startsWith('g9-ch3-')&&window.TriggleG9AlgebraConcepts;
     const probabilityLessons=stages[0]?.id==='probability-1'&&window.TRIGGLE_PROB_LESSONS;
@@ -519,10 +519,10 @@
         button.classList.toggle('sp2-current',i===active);button.setAttribute('aria-current',i===active?'step':'false');
       });
       root.querySelector('[data-footer-prev]').disabled=active<=0;
-      const next=root.querySelector('[data-footer-next]');next.textContent=active===stages.length-1?back+' →':nextLabel+' →';
+      const next=root.querySelector('[data-footer-next]');next.replaceChildren(active===stages.length-1?back:nextLabel,Jade.glyph('next'));
       next.classList.toggle('is-return',active===stages.length-1);
       const topNext=root.querySelector('[data-top-next]');
-      if(topNext){topNext.textContent=active===stages.length-1?back+' →':(ta?'அடுத்த கருத்து':'Next concept')+' →';topNext.classList.toggle('is-return',active===stages.length-1);}
+      if(topNext){topNext.replaceChildren(active===stages.length-1?back:(ta?'அடுத்த கருத்து':'Next concept'),Jade.glyph('next'));topNext.classList.toggle('is-return',active===stages.length-1);}
     }
     function showIndex(focus=false,notify=true){
       active=-1;root.dataset.view='index';indexView.hidden=false;detailView.hidden=true;update();

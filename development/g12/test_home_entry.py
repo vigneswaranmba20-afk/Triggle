@@ -72,12 +72,12 @@ try:
             page.locator('a[href="#chapter-1"]').click()
             page.locator('a[href="#ex-1.1"]').wait_for()
             assert page.locator('.matrix-mark').is_visible()
-            assert page.locator('html').evaluate("e=>getComputedStyle(e).getPropertyValue('--surface-page').trim()")=='#F7F6F2'
+            assert page.locator('html').evaluate("e=>getComputedStyle(e).getPropertyValue('--surface-page').trim()")=='#fafaf6'
             assert page.locator('#site-home').is_visible()
             assert page.locator('#site-home svg').evaluate('e=>e.getBoundingClientRect().width')<=24
             assert page.locator('header').evaluate('e=>e.getBoundingClientRect().height')<=80
             assert page.locator('#current-language').inner_text()==('EN' if lang=='en' else 'தமிழ்')
-            assert page.locator('.chapter-title .matrix-mark').evaluate('e=>getComputedStyle(e).backgroundColor')=='rgb(24, 27, 32)'
+            assert page.locator('.chapter-title .matrix-mark').evaluate('e=>getComputedStyle(e).backgroundColor')=='rgb(232, 240, 235)'
             assert page.locator('html').get_attribute('data-release')
             page.screenshot(path='/tmp/g12-screenshots/chapter1-'+lang+'-360.png',full_page=True)
             assert page.locator('html').get_attribute('lang')==lang

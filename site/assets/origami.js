@@ -21,7 +21,7 @@
   function appendConcept(list, link) {
     const item = document.createElement('li');
     const chevron = document.createElement('span');
-    chevron.textContent = '›';
+    chevron.innerHTML = window.TriggleGlyph.icon('chevron');
     chevron.className = 'study-index-chevron';
     chevron.setAttribute('aria-hidden', 'true');
     link.append(chevron);
@@ -33,7 +33,7 @@
     const controls = root.querySelector('.sp2-detail-navigation');
     const next = controls.querySelector('[data-top-next]');
     const panel = root.querySelector('[data-panel]');
-    controls.querySelector('[data-back-index]').textContent = ta ? '← எல்லாக் கருத்துகளும்' : '← All concepts';
+    controls.querySelector('[data-back-index]').replaceChildren(Jade.glyph('previous'), ta ? 'எல்லாக் கருத்துகளும்' : 'All concepts');
     const position = document.createElement('span');
     position.className = 'study-lesson-count';
     controls.append(position);
@@ -43,7 +43,7 @@
     const back = document.createElement('button');
     back.type = 'button';
     back.className = 'study-top-previous';
-    back.textContent = ta ? '← முந்தைய கருத்து' : '← Previous concept';
+    back.append(Jade.glyph('previous'), ta ? 'முந்தைய கருத்து' : 'Previous concept');
     back.onclick = previous;
     navigation.append(back, next);
     controls.append(navigation);
