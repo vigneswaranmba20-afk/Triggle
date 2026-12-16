@@ -1,6 +1,10 @@
-# Chapter 1 bilingual review candidate
+# Chapter 1 bilingual review and release record
 
-The comparison base is fd66dc7a569f5a094d0fb2e2a8cbaedc821cbbaa. The 2025 English and Tamil Volume I books are the source for the question text, page references and printed order. The candidate retains all 91 exercise IDs and 40 example IDs. The GURU evidence covers technical changes to 80 records against the release. The owner reports teacher approval of the other 13 items as a group. The register does not uniquely map the two new instructions to two C numbers. No individual approvals have been inferred. The existing release registry remains unchanged.
+The comparison base is fd66dc7a569f5a094d0fb2e2a8cbaedc821cbbaa. The 2025 English and Tamil Volume I books are the source for the question text, page references and printed order. The candidate retains all 91 exercise IDs and 40 example IDs. The GURU evidence covers technical changes to 80 records against the release. The owner reports teacher approval of the other 13 items as a group. The register does not uniquely map the two new instructions to two C numbers. No individual approvals have been inferred. The owner subsequently confirmed the teacher completed review and approved the final bilingual changes, and explicitly authorized production deployment.
+
+## Release review
+
+The approved content commit is `06a4690ab4c543338c6a1c168db550dc43965fc2`. Review materials included the English and Tamil follow-up PDFs and the separate Example 1.23 and Exercise 1.2 Q3 PDF. The approval was conveyed by the owner in the project conversation. A fresh curriculum build matched the reviewed question data, solution overlay and reader assets. The release registry records the 80 changed Chapter 1 versions. The remaining 51 versions, all permissions and all other chapters are unchanged.
 
 ## Follow-up to dde3da49
 
