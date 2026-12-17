@@ -528,7 +528,7 @@ function classifyG12(task) {
       domains: ['g12-ch2'],
       grades: [12], chapters: ['g12-ch2'],
       shared: ['sympy-math'], security: false, math: true,
-      directDeps: ['development/g12/test_ch2_math.py', 'development/g12/edition2025/ch2_ex2_1_to_2_4.py', 'development/g12/edition2025/ch2_ex2_5_to_2_7.py', 'development/g12/edition2025/ch2_ex2_8_to_2_9.py'],
+      directDeps: ['development/g12/test_ch2_math.py', 'development/g12/edition2025/complex_exam.py', 'development/g12/web/socrates-ch6-data.js', 'development/g12/edition2025/ch2_ex2_1_to_2_4.py', 'development/g12/edition2025/ch2_ex2_5_to_2_7.py', 'development/g12/edition2025/ch2_ex2_8_to_2_9.py'],
       transitiveDeps: ['development/g12/edition2025/'],
     };
   }
