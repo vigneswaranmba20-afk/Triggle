@@ -65,11 +65,20 @@ def books(unlocated=None):
 def exams():
     available = set(json.loads(subprocess.check_output(['node', str(ROOT / 'tools/echo/available.cjs')])))
     papers, questions = {}, {}
-    for grade, manifest in ((10,'manifest.json'),(12,'g12/manifest.json')):
+    # Grade 12 evidence is metadata only. No paper, prompt or answer is shipped.
+    facts = read(DOC / 'echo/grade12-facts.json')
+    papers.update(facts['sessions'])
+    for key, row in facts['records'].items():
+        paper = papers[row['paperId']]
+        assert key.startswith(paper['id']+'-q') and paper['grade'] == 12
+        assert all(paper['pageRange']['start'] <= n <= paper['pageRange']['end']
+                   for n in row.get('pdfPages', [row['pdfPage']]))
+        questions[key] = dict(row, id=key, grade=12, year=paper['year'])
+    for grade, manifest in ((10,'manifest.json'),):
         for p in read(EXAM / manifest)['papers']:
             session = p['id'].removeprefix(f'tn-dge-g{grade}-').removesuffix('-maths')
             supp = p['session']['code'].endswith('-SUPP')
-            path = ('g12/'+session if grade==12 else 'papers/'+(session if supp else str(p['year'])))+'.json'
+            path = 'papers/'+(session if supp else str(p['year']))+'.json'
             pack = read(EXAM / path)
             assert p['id'] not in papers and p['verification']['status']=='verified'
             local = EXAM / p['mathsOnlyPdf']['path']
@@ -81,7 +90,7 @@ def exams():
                 assert all(p['pageRange']['start'] <= n <= p['pageRange']['end']
                            for n in q.get('pdfPages', [q['pdfPage']])), key
                 questions[key] = dict(q, grade=grade, paperId=p['id'], prompt=pack['prompts'].get(key,{}),
-                                      solved=key in available if grade==10 else key in pack['index']['solutions'])
+                                      solved=key in available)
             if p.get('pdfOnly') and supp:
                 assert not pack['index']['questions'] and not pack['index']['solutions'], p['id']
                 for q in supplementary_questions(p):
@@ -170,6 +179,8 @@ def candidates(items, questions):
             index[b['grade'], token].add(key)
     result = {}
     for qid, q in questions.items():
+        if q['grade'] == 12:
+            continue  # No source text for similarity searches.
         tokens = bilingual_features({l:prompt_text(q['prompt'],l) for l in ('en','ta')})
         scores = Counter()
         for token in sorted(tokens):

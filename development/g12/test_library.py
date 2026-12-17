@@ -72,7 +72,7 @@ def run(url, shots):
             page.goto(url+'?keep=1&lang='+lang+'#chapter-1')
             expect(page.locator('.book-tile')).to_have_count(2)
             assert page.locator('.study-paths a').evaluate_all('a=>a.map(x=>x.hash)') == [
-                '#library-1/formulas','#library-1/theorems','#examples-1','#exam-questions-1','#practice/1']
+                '#library-1/formulas','#library-1/theorems','#examples-1','#practice/1']
             for group, ids in GROUPS.items():
                 start = 'library-1/'+group
                 page.locator('.book-'+group).tap()

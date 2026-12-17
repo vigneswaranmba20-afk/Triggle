@@ -48,7 +48,7 @@ ${template('en')}${template('ta')}${dialog}
     fs.mkdirSync(path.dirname(path.join(root,file)),{recursive:true});
     fs.writeFileSync(path.join(root,file),body);
   };
-  const keep=/^(?:g12-preview|class-12|icons|dashboard|assets\/vendor)\/|^(?:privacy\.html|manifest\.webmanifest|teacher-review\.html|sitemap\.xml|data\/teacher-portal-config\.js|assets\/(?:teacher-[\w.-]+|math-notation\.js|math-typesetting\.css|social-share-card\.jpg|student-(?:styles|pwa)\.[a-f0-9]{16}\.(?:css|js))|exam-papers\/pdfs\/tn-g12-[\w-]+\.pdf)$/;
+  const keep=/^(?:g12-preview|class-12|icons|dashboard|assets\/vendor)\/|^(?:privacy\.html|manifest\.webmanifest|teacher-review\.html|sitemap\.xml|data\/teacher-portal-config\.js|assets\/(?:teacher-[\w.-]+|math-notation\.js|math-typesetting\.css|social-share-card\.jpg|student-(?:styles|pwa)\.[a-f0-9]{16}\.(?:css|js)))$/;
   for(const file of fs.readdirSync(root,{recursive:true})){
     const full=path.join(root,file);
     if(!keep.test(file)&&fs.statSync(full).isFile())fs.unlinkSync(full);

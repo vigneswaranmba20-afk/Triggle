@@ -99,7 +99,7 @@ G12_SEARCH_PATHS = ["/site/class-12/"] + [
 def verify_maths_downloads(exam_dir):
     """Reject missing, unexpected, or altered files in the public PDF archive."""
     expected_pdfs = set()
-    for grade, manifest_name in ((10, "manifest.json"), (12, "g12/manifest.json")):
+    for grade, manifest_name in ((10, "manifest.json"),):
         exam_manifest = json.loads((exam_dir / manifest_name).read_text(encoding="utf-8"))
         main_sessions = {"2022-may", "2023-mar", "2024-mar", "2025-mar", "2026-mar"}
         for paper in exam_manifest["papers"]:
@@ -110,7 +110,7 @@ def verify_maths_downloads(exam_dir):
             if code.endswith("-supp"):
                 assert re.fullmatch(r"20[0-9]{2}-(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)-supp", session)
                 assert paper["verification"]["status"] == "verified"
-                folder = "papers" if grade == 10 else "g12"
+                folder = "papers"
                 pack = json.loads((exam_dir / folder / f"{session}.json").read_text(encoding="utf-8"))
                 rows = pack["index"]["questions"]
                 if paper.get("pdfOnly"):
@@ -285,14 +285,8 @@ def adapt(root):
     # paths. A #page anchor on the publisher's bundle never limits a download.
     # Retaining these filenames also fixes links in older Android builds.
     if metadata.get("lockedGrades"):
-        assert metadata["lockedGrades"] == [9, 10]
-        # Validate the complete source archive, then require only the Grade 12
-        # extracts in the public tree, byte for byte.
-        archive = Path(__file__).resolve().parents[1] / "exam-papers"
-        verify_maths_downloads(archive)
-        expected = {p.name: p.read_bytes() for p in (archive / "pdfs").glob("tn-g12-*.pdf")}
-        actual = {p.name: p.read_bytes() for p in (site / "exam-papers/pdfs").iterdir()}
-        assert actual == expected and expected
+        verify_maths_downloads(Path(__file__).resolve().parents[1] / "exam-papers")
+        assert not list((site / "exam-papers").rglob("*.pdf"))
         assert not list(site.glob("assets/student-g*.js"))
     else:
         verify_maths_downloads(site / "exam-papers")

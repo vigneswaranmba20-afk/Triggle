@@ -73,12 +73,6 @@ const cases = [
   { grade: 10, id: 'tn-dge-g10-2026-jul-supp-maths-q23', paper: '2026-jul-supp', rows: [
     ['July 2026 · Supplementary · Q23 · 2 Marks', 'ஜூலை 2026 · துணைத் தேர்வு · வி. 23 · 2 மதிப்பெண்கள்'],
   ] },
-  { grade: 12, id: 'tn-dge-g12-2023-mar-maths-q39', paper: '2023-mar', rows: [
-    ['March 2023 · Public Exam · Q39 · 3 Marks', 'மார்ச் 2023 · பொதுத் தேர்வு · வி. 39 · 3 மதிப்பெண்கள்'],
-  ] },
-  { grade: 12, id: 'tn-dge-g12-2026-jul-supp-maths-q02', paper: '2026-jul-supp', rows: [
-    ['July 2026 · Supplementary · Q2 · 1 Mark', 'ஜூலை 2026 · துணைத் தேர்வு · வி. 2 · 1 மதிப்பெண்'],
-  ] },
 ];
 
 function route({ grade, id, paper }, lang) {

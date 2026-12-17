@@ -39,7 +39,7 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET' || !target.href.startsWith(scope) || target.href.startsWith(senior)) return;
   target.search = '';
   const relative = target.href.slice(scope.length);
-  if (/^g12-preview$|^(?:teacher-review|privacy)(?:\.html)?$|^(?:dashboard|class-12)\/|^assets\/(?:teacher-|math-|vendor\/)|^data\/teacher-portal-config\.js$|^exam-papers\/pdfs\/tn-g12-/.test(relative)) {
+  if (/^g12-preview$|^(?:teacher-review|privacy)(?:\.html)?$|^(?:dashboard|class-12)\/|^assets\/(?:teacher-|math-|vendor\/)|^data\/teacher-portal-config\.js$/.test(relative)) {
     event.respondWith(fetch(request,{cache:'no-store'}));
     return;
   }

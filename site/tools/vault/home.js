@@ -1,4 +1,5 @@
 'use strict';
+try { localStorage.removeItem('triggle-exam-g12-progress-v1'); } catch { /* Storage unavailable. */ }
 (() => {
   let lang = new URLSearchParams(location.search).get('lang');
   try { lang ||= localStorage.getItem('triggle-language'); } catch {}

@@ -31,6 +31,8 @@ def sitting(p):
 
 
 def fingerprint(q, p, b, sources, mapping=None):
+    if q['grade'] == 12:
+        return digest([q, p, b, {l: s['sha256'] for l, s in sources.items()}, mapping])
     return digest([q['id'], q['paperId'], q['number'], q['marks'], q['chapter'],
                    q.get('pdfPages', [q['pdfPage']]), q['prompt'], p['session'], p['year'],
                    p['officialSource']['sha256'], p['mathsOnlyPdf']['sha256'], q.get('requiredFigure'), b,
@@ -43,6 +45,8 @@ def supplementary_fingerprint(q, p, b, sources, task):
 
 
 def printed_tasks(q):
+    if q['grade'] == 12:
+        return {q['id'], *q['tasks']}
     parts = q['prompt'].get('parts', [])
     roman = ('i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii')
     labels = roman[:len(parts)] if parts else re.findall(r'\(([iv]+)\)', q['prompt']['en'])
@@ -68,7 +72,10 @@ def verified(decision, q, p, b, register, ledger):
     require(kind in ('EXACT','VARIANT') and why and (q['solved'] or source_only), qid)
     require(q['grade']==b['grade']==p['grade'] and (march_review or q['chapter']==b['chapter']), (qid,key,'chapter'))
     require(p['id']==q['paperId'] and q['id']==qid and p['year']==q['year'], qid)
-    require(q['prompt'].get('en') and (q['prompt'].get('ta') or source_only), qid)
+    if q['grade'] == 12:
+        require('prompt' not in q and re.fullmatch('[0-9a-f]{64}', q['promptHash']), qid)
+    else:
+        require(q['prompt'].get('en') and (q['prompt'].get('ta') or source_only), qid)
     sources = bilingual_sources(b, register)
     mapping = None
     if method=='v3-bilingual-source-review':
@@ -104,7 +111,6 @@ def verified(decision, q, p, b, register, ledger):
     require(decision['fingerprint']==expected,
             f'{qid} / {key}: reviewed inputs changed; compare original pages again')
     slug = p['id'].removeprefix(f"tn-dge-g{p['grade']}-").removesuffix('-maths')
-    g12 = 'class=12&mode=public&' if p['grade']==12 else ''
     edge = dict(version=VERSION, status='verified', classification=kind, method=method,
                 grade=b['grade'], syllabus=EDITION, chapter=b['chapter'], kind=b['kind'], exercise=b['exercise'],
                 item=key, label=b['label'], books={l:dict(sha256=r['sha256'],pages=b['pages'][l]) for l,r in sources.items()},
@@ -113,8 +119,8 @@ def verified(decision, q, p, b, register, ledger):
                 question=qid, task=task, number=q['number'], marks=q['marks'],
                 section={1:'I',2:'II',3:'III',5:'III' if b['grade']==10 else 'IV',8:'IV'}[q['marks']],
                 original=dict(url=p['officialSource']['pdfUrl'],sha256=p['officialSource']['sha256'],pages=q.get('pdfPages',[q['pdfPage']])))
-    if q['solved']:
-        edge['solution'] = '/site/exam-papers/?'+g12+f'paper={slug}&question={qid}&answer=1'
+    if q['solved'] and p['grade'] == 10:
+        edge['solution'] = '/site/exam-papers/?'+f'paper={slug}&question={qid}&answer=1'
     if march_review and 'bookPart' in mapping:
         edge['bookPart'] = mapping['bookPart']
     edge['comparison'] = why
@@ -188,6 +194,11 @@ def outputs():
     inventory = []
     for pid, p in sorted(papers.items()):
         pack = [q for q in questions.values() if q['paperId']==pid]
+        if p['grade'] == 12:
+            inventory.append(dict(paper=pid, grade=12, sitting=sitting(p), session=p['session'],
+                                  year=p['year'], examType='supplementary' if p['session']['code'].endswith('-SUPP')
+                                  else 'regular', questionRecords=len(pack), answerRoutes=0))
+            continue
         inventory.append(dict(paper=pid, grade=p['grade'], subject='Mathematics', sitting=sitting(p),
                               session=p['session'], year=p['year'], examType='supplementary' if
                               p['session']['code'].endswith('-SUPP') else 'regular', language=p['language'],

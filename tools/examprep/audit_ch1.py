@@ -255,11 +255,6 @@ def load_official_ch1_exams() -> list[dict]:
                 "number": str(q["number"]),
                 "marks": q["marks"],
                 "pdfPages": q.get("pdfPages", [q["pdfPage"]]),
-                "sourceEn": q["prompt"].get("en", ""),
-                "sourceTa": q["prompt"].get("ta", ""),
-                "normalizedEn": normalize_text(q["prompt"].get("en", "")),
-                "normalizedTa": normalize_text(q["prompt"].get("ta", "")),
-                "mathSignature": list(math_signature(q["prompt"].get("en", ""))),
                 "sourceSha256": paper["officialSource"]["sha256"],
             }
         )

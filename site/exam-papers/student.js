@@ -9,7 +9,7 @@ const content = $('epContent');
 const resources = new Map();
 const requests = new Map();
 const catalogue = {
-  get papers() { return isGrade12() ? resources.get('g12/manifest')?.papers : resources.get('papers'); },
+  get papers() { return resources.get('papers'); },
   get practice() { const pack = resources.get(practiceKey()); return pack?.index ? pack : null; },
   failed: new Set(),
 };
@@ -17,33 +17,20 @@ const positions = new Map();
 // The deployment mode controls how bare legacy links are interpreted.
 // Explicit public links still address the published catalogue, separately
 // from the authenticated reviewer reader.
-const publicByDefault = document.documentElement.dataset.examMode === 'public';
-const isGrade12 = () => route.grade === '12' && route.mode === 'public';
-const isOverview = () => (route.grade === '10' || isGrade12()) &&
+const isOverview = () => (route.grade === '10') &&
   ['papers', 'chapters'].includes(route.view) && !route.paper && !route.chapter && !route.question;
-const examClass = () => isGrade12() ? t.class12 : t.class10;
-const G12_PROGRESS = 'triggle-exam-g12-progress-v1';
+const examClass = () => t.class10;
 const SUPPLEMENTARY_SESSION = '20[0-9]{2}-(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)-supp';
 const SUPPLEMENTARY_ROUTE = new RegExp(`^${SUPPLEMENTARY_SESSION}$`);
-const SUPPLEMENTARY_QUESTION = new RegExp(`^tn-dge-g(10|12)-(${SUPPLEMENTARY_SESSION})-maths-q[0-9]{2}(?:-[ab])?$`);
-const G12_MAIN_QUESTION = /^tn-dge-g12-(20(?:22-may|2[3-6]-mar))-maths-q\d{2}(?:-[ab])?$/;
+const SUPPLEMENTARY_QUESTION = new RegExp(`^tn-dge-g(10)-(${SUPPLEMENTARY_SESSION})-maths-q[0-9]{2}(?:-[ab])?$`);
 
 function questionSession(id, grade) {
   const supplementary = SUPPLEMENTARY_QUESTION.exec(id);
   if (supplementary?.[1] === grade) return supplementary[2];
-  return grade === '12' ? G12_MAIN_QUESTION.exec(id)?.[1]
-    : /^tn-g10-(20(?:2[2-6]))-q\d{2}[ab]?$/.exec(id)?.[1];
+  return /^tn-g10-(20(?:2[2-6]))-q\d{2}[ab]?$/.exec(id)?.[1];
 }
 function updateFormulaAccess(target) {
   const needsScroll = target.clientWidth && target.scrollWidth > target.clientWidth + 1;
-  if (isGrade12() && needsScroll && target.closest('.ep-preview')) {
-    const fallback = el('span', null, 'ep-preview-fallback');
-    const value = target.dataset.mathFallback || '';
-    for (const part of value.split(/(?<=[=+,;−×≤≥])/u)) fallback.append(part, el('wbr'));
-    formulaObserver.unobserve(target);
-    target.replaceWith(fallback);
-    return;
-  }
   if (needsScroll && !target.closest('a')) {
     target.tabIndex = 0;
     target.setAttribute('role', 'group');
@@ -116,25 +103,23 @@ function preferredLanguage() {
 function readRoute(url = location.href) {
   const { searchParams: params, hash } = new URL(url);
   const legacyPractice = ['periodic-checks', 'principal-square-root', 'external-tangents', 'die-and-coin'];
-  const grade = params.get('class') || (questionSession(params.get('question'), '12') ? '12' : '10');
+  const grade = params.get('class') || '10';
   return {
     lang: Object.hasOwn(copy, params.get('lang')) ? params.get('lang') : '',
     grade,
-    mode: params.get('mode') || (publicByDefault && grade === '12' ? 'public' : ''),
+    mode: params.get('mode') || '',
     view: params.get('view') || (params.get('chapter') || hash === '#epIntelligence' || legacyPractice.includes(hash.slice(1)) ? 'chapters' : 'papers'),
     chapter: params.get('chapter') || '',
     paper: params.get('paper') || '',
     question: params.get('question') || (legacyPractice.includes(hash.slice(1)) ? hash.slice(1) : ''),
     marks: params.get('marks') || '',
     year: params.get('year') || '',
-    difficulty: params.get('class') === '12' ? params.get('difficulty') || '' : '',
-    answerParam: params.get('answer'),
     answer: params.get('answer') === '1',
   };
 }
 
 function href(state = {}, locale = lang) {
-  const params = new URLSearchParams({ lang: locale, ...(isGrade12() ? { class: '12', mode: 'public' } : {}) });
+  const params = new URLSearchParams({ lang: locale });
   for (const [key, value] of Object.entries(state)) if (value) params.set(key, value);
   return '?' + params;
 }
@@ -144,16 +129,14 @@ const pathState = () => ({
   mode: route.mode,
   view: route.view === 'papers' ? '' : route.view,
   chapter: route.chapter, paper: route.paper, question: route.question,
-  marks: route.marks, year: route.year, difficulty: route.difficulty,
-  answer: isGrade12()
-    ? (route.answerParam === '0' ? '0' : route.answerParam === '1' ? '1' : '')
-    : (route.answer ? '1' : ''),
+  marks: route.marks, year: route.year,
+  answer: route.answer ? '1' : '',
 });
 const routeKey = (url = location.href) => {
   const state = readRoute(url);
   // Legacy year-only URLs and canonical session URLs refer to the same main paper.
   // Keep their history identity equal so returning to a question list restores focus.
-  const papers = state.grade === '12' ? resources.get('g12/manifest')?.papers : resources.get('papers');
+  const papers = resources.get('papers');
   const mainPaper = papers?.find(paper => !isSupplementary(paper) && String(paper.year) === state.paper);
   const session = mainPaper ? paperId(mainPaper) : state.paper;
   return JSON.stringify([state.grade, state.mode, state.view, state.chapter, session, state.question, state.marks, state.year, state.difficulty]);
@@ -206,9 +189,9 @@ function equation(formula, display = false) {
   return node;
 }
 
-const paperId = paper => paper.id.replace(/^tn-dge-g(?:10|12)-/, '').replace(/-maths$/, '');
+const paperId = paper => paper.id.replace(/^tn-dge-g10-/, '').replace(/-maths$/, '');
 const isSupplementary = paper => paper.session.code.toLowerCase().endsWith('-supp');
-const paperPackId = paper => isGrade12() || isSupplementary(paper) ? paperId(paper) : String(paper.year);
+const paperPackId = paper => isSupplementary(paper) ? paperId(paper) : String(paper.year);
 const paperLabel = paper => isSupplementary(paper) ? `${paper.session[lang]} · ${t.supplementary}` : paper.session[lang];
 const sortPapers = papers => [...papers].sort((a, b) => b.year - a.year ||
   Number(isSupplementary(a)) - Number(isSupplementary(b)));
@@ -216,7 +199,6 @@ const officialQuestions = () => catalogue.practice?.index.questions || [];
 const contentFor = q => catalogue.practice?.prompts[q.id];
 const availability = new WeakMap();
 function hasWorked(q) {
-  if (isGrade12()) return Boolean(catalogue.practice?.index.solutions[q.id]);
   if (!availability.has(q)) availability.set(q, window.EPPractice.hasWorked(q, contentFor(q), catalogue.practice.index.solutions[q.id]));
   return availability.get(q);
 }
@@ -227,9 +209,6 @@ const selectedPaper = id => catalogue.papers?.find(p =>
   paperId(p) === String(id) || (!isSupplementary(p) && String(p.year) === String(id)));
 const questionPaper = q => selectedPaper(questionSession(q.id, route.grade));
 const paperState = paper => ({ paper: paperId(paper) });
-const difficultyOf = q => Object.hasOwn(window.TriggleGrade12ExamLevels || {}, q.id)
-  ? window.TriggleGrade12ExamLevels[q.id]
-  : window.TriggleGrade12Question.level(q.difficulty);
 const questionState = (q, paper) => ({ ...paperState(paper), question: q.id });
 const pdfHref = (paper, page) => pdf.href(paper, page);
 const inPaper = paper => officialQuestions().filter(q => questionPaper(q) === paper);
@@ -246,7 +225,7 @@ function renderShell(crumbs = []) {
   const overview = isOverview();
   document.documentElement.lang = lang;
   document.body.classList.toggle('lang-ta', lang === 'ta');
-  document.body.classList.toggle('ep-grade10', route.grade === '10' || isGrade12());
+  document.body.classList.toggle('ep-grade10', route.grade === '10');
   document.body.classList.toggle('ep-editorial', overview);
   document.body.classList.toggle('ep-editorial-papers', overview && route.view === 'papers');
   $('epSkip').textContent = t.skip;
@@ -259,18 +238,10 @@ function renderShell(crumbs = []) {
     $(id).setAttribute('aria-pressed', String(lang === locale));
     $(id).classList.toggle('active', lang === locale);
   }
-  const foot = $('epTabG12');
-  foot.textContent = publicByDefault ? t.class12 : t.class12Access;
-  foot.href = href({ class: '12', mode: publicByDefault ? 'public' : '' });
-  foot.dataset.examRoute = '';
-  foot.hidden = route.grade === '12' || nativeApp || (overview && publicByDefault);
-
   const list = el('ol');
   for (const [label, state] of overview ? [] : crumbs) {
     const item = el('li');
-    if (isGrade12() && label === t.class12) {
-      item.append(link(label, `../g12-preview/?lang=${lang}`, 'ep-crumb-link'));
-    } else if (label === t.class10) {
+    if (label === t.class10) {
       item.append(link(label, `../index.html?class=10&browse=chapters&lang=${lang}`, 'ep-crumb-link'));
     } else if (state) {
       item.append(internal(label, state, 'ep-crumb-link', true));
@@ -285,7 +256,7 @@ function renderShell(crumbs = []) {
   breadcrumb.replaceChildren(list);
 }
 
-function setPage(label, body, crumbs = [[route.grade === '12' ? t.class12 : t.class10]]) {
+function setPage(label, body, crumbs = [[t.class10]]) {
   title(isOverview() && route.view === 'papers' ? t.paperHeadings[route.grade] : label);
   renderShell(crumbs);
   formulaObserver.disconnect();
@@ -333,18 +304,12 @@ function paperInfo(paper) {
   return box;
 }
 
-function saveGrade12Progress() {
-  try { localStorage.setItem(G12_PROGRESS, href(pathState())); } catch { /* URL remains shareable. */ }
-}
-
 function answerKeyEntry(paper) {
   const keys = paper?.answerKey;
   if (!keys || typeof keys !== 'object') return null;
   const medium = [lang, 'en', 'ta'].find(key => keys[key]);
   const entry = keys[medium];
-  const independent = entry?.unofficial === true && entry.official === false &&
-    /^\.\/answer-keys\/tn-g12-20\d{2}-[a-z0-9-]+-maths-answer-key-unofficial-(en|ta)\.pdf$/.test(entry.url || '');
-  if (!entry || typeof entry.url !== 'string' || !(independent || /^https:\/\//.test(entry.url)) || !entry.publisher) return null;
+  if (!entry || typeof entry.url !== 'string' || !/^https:\/\//.test(entry.url) || !entry.publisher) return null;
   return { ...entry, medium: entry.medium || medium };
 }
 
@@ -400,17 +365,12 @@ function papersPage() {
   const grid = el('ul', null, 'ep-paper-grid');
   grid.setAttribute('role', 'list');
   grid.append(...catalogue.papers.map(paperCard));
-  setPage(isGrade12() ? t.g12.heading : t.heading, [grid, archiveLink()]);
-}
-
-function grade12QuestionHeading(q) {
-  const number = el('span', t.question(q.number));
-  return window.TriggleGrade12Question.heading(q.chapter, number, difficultyOf(q), lang);
+  setPage(t.heading, [grid, archiveLink()]);
 }
 
 function questionDifficulty(q) {
   const level = q.difficulty;
-  if (isGrade12() || !level || !Object.hasOwn(t.difficulty, level)) return null;
+  if (!level || !Object.hasOwn(t.difficulty, level)) return null;
   const tag = el('span', t.difficulty[level], `ep-difficulty ep-difficulty-${level}`);
   tag.setAttribute('aria-label', `${t.estimatedDifficulty} — ${tag.textContent}`);
   return tag;
@@ -419,11 +379,8 @@ function questionDifficulty(q) {
 function questionMetadata(q, session) {
   const metadata = el('span', null, 'ep-meta ep-muted');
   metadata.append(el('span', session));
-  if (!isGrade12()) metadata.append(el('span', t.question(q.number)));
+  metadata.append(el('span', t.question(q.number)));
   metadata.append(el('span', t.marks(q.marks)));
-  if (isGrade12() && (q.requirement === 'choose_one_alternative' || (q.requirement === 'compulsory' && q.marks > 1))) {
-    metadata.append(el('span', t.g12.requirement[q.requirement]));
-  }
   const difficulty = questionDifficulty(q);
   if (difficulty) metadata.append(difficulty);
   return metadata;
@@ -441,22 +398,12 @@ function questionList(rows, paper) {
       ? prompt[lang].replace(/\{\{(\d+)\}\}/g, (_, offset) => prompt.notation[Number(offset)].fallback)
       : t.pdfTask(q.number);
     const metadata = questionMetadata(q, session);
-    const header = isGrade12() ? grade12QuestionHeading(q) : null;
-    if (header) anchor.append(header);
     if (prompt?.[lang]) {
       const preview = el('span', task, 'ep-preview');
       if (prompt.notation?.length) preview.dataset.pendingPreview = '';
-      anchor.setAttribute('aria-label', [task, ...(header ? [t.question(q.number), window.TriggleGrade12Question.label(difficultyOf(q), lang)].filter(Boolean) : []), ...Array.from(metadata.children, node =>
+      anchor.setAttribute('aria-label', [task, ...Array.from(metadata.children, node =>
         node.getAttribute('aria-label') || node.textContent)].join(' · '));
       anchor.append(preview);
-    } else if (isGrade12()) {
-      const status = hasWorked(q)
-        ? (q.answerStatus === 'published_conditional' ? t.g12.conditionalWorked : t.worked)
-        : t.pdfOnly;
-      metadata.append(el('span', status));
-      anchor.append(el('span', task, 'ep-preview'));
-      anchor.setAttribute('aria-label', [task, ...(header ? [t.question(q.number), window.TriggleGrade12Question.label(difficultyOf(q), lang)].filter(Boolean) : []), ...Array.from(metadata.children, node =>
-        node.getAttribute('aria-label') || node.textContent)].join(' · '));
     }
     anchor.append(metadata, icon('next'));
     item.append(anchor);
@@ -479,37 +426,18 @@ function pdfLocators(questions, paper) {
 }
 
 function paperPage(paper) {
-  const grade12 = isGrade12();
-  const questions = grade12 ? ordered(inPaper(paper)) : availableInPaper(paper);
+  const questions = availableInPaper(paper);
   const header = el('details', null, 'ep-details ep-paper-detail');
   if (paper.pdfOnly) header.open = true;
   header.append(el('summary', t.paperDetails), paperInfo(paper),
     el('p', `${t.marks(paper.marks)} · ${paper.durationLabel[lang]}`),
-    el('p', grade12 ? t.g12.structure : t.g10Structure));
-  if (grade12 && paper.paperCode) {
-    header.append(el('p', t.paperCode(paper.paperCode, paper.series), 'ep-muted'));
-  }
+    el('p', t.g10Structure));
   const detailActions = el('div', null, 'ep-detail-actions');
   detailActions.append(pdfLink(paper));
   const detailKey = answerKeyLink(paper);
   if (detailKey) detailActions.append(detailKey);
   header.append(el('p', t.mathsPages(pdf.pages(paper))), detailActions);
-  if (grade12) {
-    header.append(el('p', t.g12.online, 'ep-muted'), el('p', t.save, 'ep-download-help'));
-  }
   header.append(el('p', t.attribution, 'ep-muted'));
-  if (grade12) {
-    if (paper.pdfOnly || !questions.length) {
-      setPage(paperLabel(paper), [header, message(`${t.none}. ${t.paperOnly}`), internal(t.allPapers, {}, 'ep-text-link', true)],
-        [[examClass()], [t.allPapers, {}]]);
-      return;
-    }
-    const index = titled('section', t.questionIndex, el('p', t.g12.count(paper.total, paper.tasks, paper.worked), 'ep-muted'),
-      questionList(questions, paper));
-    setPage(paperLabel(paper), [header, index, el('p', t.difficultyDescription, 'ep-muted'), internal(t.allPapers, {}, 'ep-text-link', true)],
-      [[examClass()], [t.allPapers, {}]]);
-    return;
-  }
   const body = [];
   if (catalogue.practice) {
     if (questions.length) {
@@ -650,34 +578,25 @@ function deeperSolution(steps, prerequisite) {
 }
 
 function solutionPanel(solution, correctOption) {
-  const grade12 = isGrade12();
-  let expanded = grade12 ? route.answerParam !== '0' : route.answer;
+  let expanded = route.answer;
   const section = el('section', null, 'ep-solution');
   section.id = 'epSolution';
   section.hidden = !expanded;
   const answer = el('div', null, 'ep-final');
   answer.append(el('h3', correctOption == null ? t.answer : `${t.answer} (${options()[correctOption]})`),
     solution.answer.latex ? equation(solution.answer, true) : el('p', solution.answer[lang]));
-  section.append(el('h2', grade12 ? t.solution : t.quick));
-  if (grade12) {
-    const isDraft = Boolean(resources.get('g12/manifest')?.draftPreview);
-    const status = isDraft ? t.g12.draft : solution.conditional ? t.g12.conditionalNote : t.g12.verifiedNote;
-    section.append(el('p', status, 'ep-muted ep-solution-note'));
-    if (solution.conditional) section.append(el('p', t.g12.conditional, 'ep-muted ep-solution-note'));
-  } else if (solution.interpretation?.[lang]) {
+  section.append(el('h2', t.quick));
+  if (solution.interpretation?.[lang]) {
     section.append(el('p', solution.interpretation[lang], 'ep-interpretation'));
   }
   section.append(solutionSteps(solution.steps));
   if (solution.table) section.append(dataTable(solution.table));
   if (solution.figure) section.append(figureControl(solution.figure));
-  if (!grade12 && solution.deep?.length) section.append(deeperSolution(solution.deep, solution.prerequisite));
-  if (grade12 && solution.answer.latex) answer.append(el('p', solution.answer[lang]));
+  if (solution.deep?.length) section.append(deeperSolution(solution.deep, solution.prerequisite));
   section.append(answer);
-  if (!grade12) {
     if (solution.check) section.append(titled('section', t.check, solutionSteps(solution.check)));
     if (solution.examGuidance?.[lang]) section.append(titled('section', t.examGuidance, el('p', solution.examGuidance[lang])));
-  }
-  const button = el('button', expanded ? t.hide : t.show, grade12 ? 'ep-button' : 'ep-button ep-primary');
+  const button = el('button', expanded ? t.hide : t.show, 'ep-button ep-primary');
   button.type = 'button';
   button.id = 'epReveal';
   button.setAttribute('aria-controls', section.id);
@@ -686,9 +605,7 @@ function solutionPanel(solution, correctOption) {
   button.addEventListener('click', () => {
     expanded = !expanded;
     route.answer = expanded;
-    if (grade12) route.answerParam = expanded ? '1' : '0';
     history.replaceState(history.state, '', href(pathState()));
-    if (grade12) saveGrade12Progress();
     section.hidden = !expanded;
     if (expanded) requestAnimationFrame(refreshFormulaAccess);
     button.replaceChildren(icon('solution'), expanded ? t.hide : t.show);
@@ -698,17 +615,12 @@ function solutionPanel(solution, correctOption) {
 }
 
 function source(q, paper, review) {
-  const grade12 = isGrade12();
   const info = el('details', null, 'ep-details ep-source');
   const label = `${t.official} · ${paperLabel(paper)} · ${t.pdfPage(pdf.pageNumber(paper, q.pdfPage))}`;
   info.append(el('summary', t.sourceDetails), external(label, pdfHref(paper, q.pdfPage), 'ep-text-link'));
-  if (grade12 && Array.isArray(q.pdfPages)) {
-    for (const page of q.pdfPages.slice(1)) info.append(external(t.pdfPage(pdf.pageNumber(paper, page)), pdfHref(paper, page), 'ep-text-link'));
-  }
   const code = paper.paperCode || paper.subject?.code;
   if (code) info.append(el('p', t.paperCode(code, paper.series), 'ep-muted'));
   info.append(el('p', paper.language[lang], 'ep-muted'));
-  if (grade12) info.append(el('p', t.g12.online, 'ep-muted'));
   info.append(el('p', t.attribution, 'ep-muted'));
   if (review) info.append(el('p', review, 'ep-muted'));
   return info;
@@ -747,7 +659,7 @@ function grade10Question(lesson, q, paper, prompt, solution) {
     lesson.append(metadata);
   }
   if (q.requirement && q.requirement !== 'optional_within_part') {
-    lesson.append(el('p', t.g12.requirement[q.requirement], 'ep-choice ep-muted'));
+    lesson.append(el('p', t.requirement[q.requirement], 'ep-choice ep-muted'));
   }
   if (prompt?.[lang]) lesson.append(renderPrompt(prompt));
   else lesson.append(el('p', t.statementUnavailable), pdfLink(paper, q.pdfPage));
@@ -762,71 +674,19 @@ function grade10Question(lesson, q, paper, prompt, solution) {
   else if (prompt?.[lang]) lesson.append(message(t.noSolution));
 }
 
-function grade12Textbook(q, official) {
-  const destinations = q.textbookParts || [q.textbook];
-  const section = el('section', null, 'ep-textbook-route');
-  section.append(el('h2', t.textbookMatch));
-  if (q.textbookOptionsReordered) section.append(el('p', t.g12.reorderedOptions, 'ep-muted'));
-  const actions = el('div', null, 'ep-card-actions');
-  for (const id of destinations) {
-    const [number, part] = id.split('-q').at(-1).split('-');
-    const label = t.exercise(q.exercise, part ? `${number}(${part})` : number);
-    const action = link(destinations.length === 1 ? t.textbook : label,
-      `../g12-preview/?lang=${lang}#${id}`, 'ep-button ep-primary');
-    actions.append(action);
-    if (destinations.length === 1) section.append(el('p', label, 'ep-muted'));
-  }
-  official.className = 'ep-text-link';
-  actions.append(official);
-  section.append(actions, el('p', t.g12.online, 'ep-muted'));
-  return section;
-}
-
-function grade12Question(lesson, q, paper, prompt, solution) {
-  saveGrade12Progress();
-  if (q.requirement && q.requirement !== 'optional_within_part') {
-    lesson.append(el('p', t.g12.requirement[q.requirement], 'ep-choice ep-muted'));
-  }
-  const official = pdfLink(paper, q.pdfPage);
-  if (prompt?.[lang]) {
-    lesson.append(renderPrompt(prompt));
-  } else {
-    lesson.append(el('p', !solution && q.answerStatus === 'editorial_hold' ? t.g12.onHold : t.statementUnavailable), official);
-  }
-  const examMetadata = window.TriggleEcho.renderPaper(q, paper, lang);
-  if (examMetadata) lesson.append(examMetadata);
-  if (prompt?.hint?.[lang]) {
-    const hint = el('details', null, 'ep-details ep-hint');
-    hint.append(el('summary', t.hint), el('p', prompt.hint[lang]));
-    lesson.append(hint);
-  }
-  if (solution) {
-    lesson.append(...solutionPanel(solution, solution.conditional ? null : prompt?.correctOption));
-  } else if (prompt?.[lang]) {
-    lesson.append(el('p', q.answerStatus === 'editorial_hold' ? t.g12.onHold : t.g12.noWorking));
-  }
-}
-
-function appendTextbookLinks(lesson, q, paper, grade12) {
+function appendTextbookLinks(lesson, q) {
   if (!window.TriggleEchoIndex || !lesson.isConnected) return;
-  const reviewed = window.TriggleEchoIndex.byQuestion[q.id] || [];
-  if (grade12 && q.textbook && (q.textbookParts || [q.textbook]).every(id =>
-    reviewed.some(([key, kind]) => key === id && kind === 'EXACT'))) {
-    lesson.append(grade12Textbook(q, pdfLink(paper, q.pdfPage)));
-  }
-  const backlinks = window.TriggleEcho.backlinks(q, grade12 ? 12 : 10, lang);
+  const backlinks = window.TriggleEcho.backlinks(q, 10, lang);
   if (backlinks) lesson.append(backlinks);
 }
 
 function questionPage(q, paper) {
-  const grade12 = isGrade12();
   const prompt = contentFor(q);
   const solution = hasWorked(q) ? catalogue.practice.index.solutions[q.id] : null;
   const lesson = el('article', null, 'ep-lesson ep-surface');
   lesson.dataset.questionId = q.id;
-  if (grade12) grade12Question(lesson, q, paper, prompt, solution);
-  else grade10Question(lesson, q, paper, prompt, solution);
-  const group = grade12 ? ordered(inPaper(paper)) : availableInPaper(paper);
+  grade10Question(lesson, q, paper, prompt, solution);
+  const group = availableInPaper(paper);
   const body = [];
   const nav = adjacentNav(group, q, paper);
   if (nav) body.push(nav);
@@ -835,9 +695,8 @@ function questionPage(q, paper) {
   body.push(source(q, paper, solution ? t.answerNote : ''));
   const crumbs = [[examClass()], [t.allPapers, {}], [t.backPaper, paperState(paper)]];
   setPage(t.question(q.number), body, crumbs);
-  if (grade12) $('epHeading').replaceChildren(grade12QuestionHeading(q));
-  if (window.TriggleEchoIndex) appendTextbookLinks(lesson, q, paper, grade12);
-  else loadEcho().then(() => appendTextbookLinks(lesson, q, paper, grade12));
+  if (window.TriggleEchoIndex) appendTextbookLinks(lesson, q);
+  else loadEcho().then(() => appendTextbookLinks(lesson, q));
 }
 
 function practiceLoading() {
@@ -846,25 +705,15 @@ function practiceLoading() {
     : message(slow ? t.slow : t.loading, { loading: true });
 }
 
-function locked() {
-  const box = el('div', null, 'ep-message');
-  box.id = 'epG12LockedTitle';
-  const preview = catalogue.preview || '../g12-preview/exam-papers/';
-  box.append(el('p', t.locked), link(t.reviewer, `${preview}?lang=${lang}`, 'ep-button'),
-    internal(t.papers, {}, 'ep-text-link', true));
-  setPage(t.class12Access, [box], [[t.class10, {}], [t.class12]]);
-}
-
 function invalid() {
   setPage(t.invalid, [message(t.invalidHelp), internal(t.allPapers, {})]);
 }
 
 function render() {
-  if (route.grade === '12' && !isGrade12()) return locked();
-  if ((!isGrade12() && route.grade !== '10') || !['papers', 'chapters'].includes(route.view)) return invalid();
+  if ((route.grade !== '10') || !['papers', 'chapters'].includes(route.view)) return invalid();
 
   if (!catalogue.papers) {
-    const failed = catalogue.failed.has(isGrade12() ? 'g12/manifest' : 'papers');
+    const failed = catalogue.failed.has('papers');
     return setPage(t.heading, [message(failed ? t.unavailable : slow ? t.slow : t.loading,
       { retry: failed, loading: !failed }), archiveLink()]);
   }
@@ -880,7 +729,7 @@ function render() {
   }
   const paper = route.paper && selectedPaper(route.paper);
   if (route.paper && !paper) return invalid();
-  if ((route.question || (isGrade12() && paper)) && !catalogue.practice) {
+  if (route.question && !catalogue.practice) {
     return practiceKey() ? setPage(t.heading, [practiceLoading(), archiveLink()]) : invalid();
   }
   if (route.question) {
@@ -899,12 +748,6 @@ async function json(file) {
 }
 
 function practiceKey() {
-  if (isGrade12()) {
-    const fromQuestion = questionSession(route.question, '12');
-    const paper = !route.chapter && route.view !== 'chapters' && selectedPaper(route.paper);
-    const session = paper ? paperId(paper) : fromQuestion;
-    return session ? 'g12/' + session : '';
-  }
   if (route.paper && !route.chapter && route.view !== 'chapters') {
     const session = SUPPLEMENTARY_ROUTE.test(route.paper) ? route.paper
       : /^(20(?:2[2-6]))(?:-(?:may|mar))?$/.exec(route.paper)?.[1];
@@ -916,25 +759,11 @@ function practiceKey() {
 }
 
 async function fetchResource(key) {
-  if (key.startsWith('g12/')) {
-    const data = await json(`./${key}.json`);
-    if (key === 'g12/manifest') {
-      if (!Array.isArray(data.papers) || !data.papers.length || data.chapters?.length !== 12) {
-        throw new Error('Invalid Class 12 catalogue');
-      }
-      data.papers.forEach(paper => pdf.pages(paper));
-      data.papers = sortPapers(data.papers);
-    } else if (!Array.isArray(data.index?.questions) || !data.index?.solutions || !data.prompts) {
-      throw new Error('Invalid Class 12 question pack');
-    }
-    return data;
-  }
   if (key === 'papers') {
     const manifest = await json('./manifest.json');
     const papers = manifest.papers.filter(paper => paper.grade === 10 && paper.verification.status === 'verified');
     if (!papers.length) throw new Error('Empty paper catalogue');
     papers.forEach(paper => pdf.pages(paper));
-    catalogue.preview = manifest.gradeAccess?.['12']?.previewPath;
     return sortPapers(papers);
   }
   const data = await json(`./papers/${key.slice('paper-'.length)}.json`);
@@ -967,15 +796,7 @@ async function load() {
   const sequence = ++loadSequence;
   let key = practiceKey();
   const required = [];
-  if (isGrade12()) {
-    if (!resources.has('g12/manifest')) {
-      render();
-      await requestResource('g12/manifest');
-      if (sequence !== loadSequence) return;
-      key = practiceKey();
-    }
-    if (catalogue.papers && key && !resources.has(key)) required.push(key);
-  } else if (!resources.has('papers')) required.push('papers');
+  if (!resources.has('papers')) required.push('papers');
   if (route.grade === '10' && key && !resources.has(key)) required.push(key);
   slow = false;
   const jobs = required.map(requestResource);
@@ -1072,11 +893,6 @@ for (const [id, locale] of [['epLangEn', 'en'], ['epLangTa', 'ta']]) {
 
 if (nativeApp) location.replace('../index.html');
 else {
-  if (isGrade12() && !new URLSearchParams(location.search).get('mode')) {
-    const canonical = new URL(location.href);
-    canonical.searchParams.set('mode', 'public');
-    history.replaceState(history.state, '', canonical);
-  }
   load();
 }
 })();

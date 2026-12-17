@@ -154,15 +154,12 @@ def build(out, *, infinity_review=False, prism_fusion_review=False, socrates=Fal
     shutil.copyfile(assets/'vendor/noto-sans-tamil/OFL.txt',out/'Tamil-font-license.txt')
     shutil.copyfile(HERE/'edition2025/glossary.json',out/'glossary.json')
     shutil.copyfile(HERE/'edition2025/ch2_glossary.json',out/'ch2_glossary.json')
-    ep_src = HERE/'exam-papers'
-    if ep_src.is_dir():
-        ep_out = out/'exam-papers'
-        shutil.copytree(ep_src, ep_out, dirs_exist_ok=True)
-        ep_css = (site/'exam-papers/exam-papers.css').read_text(encoding='utf-8').replace(
-            '../assets/vendor/noto-sans-tamil/tamil.woff2', '../tamil.woff2'
-        )
-        (ep_out/'exam-papers.css').write_text(ep_css, encoding='utf-8')
-        shutil.copyfile(site/'exam-papers/exam-papers.js', ep_out/'exam-papers.js')
+    # Reused reader outputs must not republish the retired paper archive.
+    for tree in (out, out/'teacher'):
+        if (tree/'exam-papers').is_dir():
+            shutil.rmtree(tree/'exam-papers')
+        for filename in ('exam-questions.js', 'exam-questions.css'):
+            (tree/filename).unlink(missing_ok=True)
     (out/'questions.json').write_text(json.dumps(rows,ensure_ascii=False,separators=(',',':')))
     entry = out/'index.html'
     html = entry.read_text()

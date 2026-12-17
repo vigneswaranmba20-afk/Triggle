@@ -1,8 +1,7 @@
-"""Bilingual examination methods and links to validated existing solutions."""
+"""Bilingual revision methods."""
 
-import json
 
-from . import REPO, bilingual
+from . import bilingual
 
 # Each entry gives a recognition cue and an independent check for the
 # modern lesson. Conditions and examples come from the maintained lesson.
@@ -123,57 +122,8 @@ LEGACY_ERRORS = {
     "complex-lab-8": bilingual("Include every distinct angle modulo a full turn.", "ஒரு முழுச் சுற்றை மடுவாகக் கொண்டு ஒவ்வொரு வெவ்வேறு கோணத்தையும் சேர்க்கவும்."),
 }
 
-# Mappings independently checked against the actual topic in the authorised
-# exam record. Exercise numbers alone do not establish the concept mapping.
-REVIEWED_EXAM = {
-    "tn-dge-g12-2026-mar-maths-q31": "lab-6",
-    "tn-dge-g12-2026-mar-maths-q02": "lab-7",
-    "tn-dge-g12-2026-mar-maths-q41-a": "lab-7",
-    "tn-dge-g12-2025-mar-maths-q31": "lab-1",
-    "tn-dge-g12-2026-mar-maths-q04": "complex-lab-8",
-    "tn-dge-g12-2026-mar-maths-q41-b": "complex-lab-3",
-    "tn-dge-g12-2025-mar-maths-q22": "complex-lab-6",
-    "tn-dge-g12-2025-mar-maths-q42-a": "complex-lab-8",
-    "tn-dge-g12-2026-mar-maths-q23": "g12-ch3-polynomial-roots",
-    "tn-dge-g12-2025-mar-maths-q29": "g12-ch3-polynomial-roots",
-    "tn-dge-g12-2025-mar-maths-q43-a": "g12-ch3-higher-degree-equations",
-    "tn-dge-g12-2026-mar-maths-q24": "g12-ch4-inverse-trig-identities",
-    "tn-dge-g12-2026-mar-maths-q33": "g12-ch4-inverse-trig-identities",
-    "tn-dge-g12-2025-mar-maths-q08": "g12-ch4-principal-inverse-branches",
-    "tn-dge-g12-2025-mar-maths-q23": "g12-ch4-principal-inverse-branches",
-    "tn-dge-g12-2025-mar-maths-q34": "g12-ch4-inverse-trig-identities",
-    "tn-dge-g12-2026-mar-maths-q34": "g12-ch6-lines-planes-and-reflection",
-    "tn-dge-g12-2026-mar-maths-q47-b": "g12-ch6-lines-planes-and-reflection",
-    "tn-dge-g12-2023-mar-maths-q26": "g12-ch6-lines-planes-and-reflection",
-    "tn-dge-g12-2026-mar-maths-q09": "g12-ch6-lines-planes-and-reflection",
-    "tn-dge-g12-2025-mar-maths-q19": "g12-ch6-cross-and-triple-products",
-    "tn-dge-g12-2026-mar-maths-q25": "g12-ch5-circle-tangent-normal",
-    "tn-dge-g12-2026-mar-maths-q44-a": "g12-ch5-ellipse-hyperbola-parameters",
-    "tn-dge-g12-2026-mar-maths-q46-b": "g12-ch5-focus-and-directrix",
-    "tn-dge-g12-2025-mar-maths-q44-a": "g12-ch5-focus-and-directrix",
-    "tn-dge-g12-2024-mar-maths-q44-a": "g12-ch5-focus-and-directrix",
-    "tn-dge-g12-2026-mar-maths-q11": "g12-ch7-mean-value-theorem",
-    "tn-dge-g12-2026-mar-maths-q47-a": "g12-ch7-secant-to-tangent",
-    "tn-dge-g12-2026-mar-maths-q26": "g12-ch7-extrema-and-curve-sketching",
-    "tn-dge-g12-2026-mar-maths-q43-b": "g12-ch7-extrema-and-curve-sketching",
-    "tn-dge-g12-2025-mar-maths-q39": "g12-ch7-series-and-indeterminate-forms",
-    "tn-dge-g12-2026-mar-maths-q36": "g12-ch8-differentials-and-linearization",
-    "tn-dge-g12-2022-may-maths-q25": "g12-ch8-partial-derivative-slices",
-    "tn-dge-g12-2025-mar-maths-q36": "g12-ch8-partial-derivative-slices",
-    "tn-dge-g12-2025-mar-maths-q42-b": "g12-ch9-area-between-curves-and-volume",
-    "tn-dge-g12-2026-mar-maths-q17": "g12-ch10-differential-equation-families",
-    "tn-dge-g12-2025-mar-maths-q46-b": "g12-ch10-differential-equation-families",
-    "tn-dge-g12-2025-mar-maths-q43-b": "g12-ch10-first-order-ode-methods",
-    "tn-dge-g12-2026-mar-maths-q46-a": "g12-ch11-random-variables-and-mass",
-    "tn-dge-g12-2025-mar-maths-q28": "g12-ch11-density-and-cumulative-probability",
-    "tn-dge-g12-2026-mar-maths-q30": "g12-ch11-expectation-and-variance",
-    "tn-dge-g12-2026-mar-maths-q39": "g12-ch12-binary-operations-and-modular-arithmetic",
-    "tn-dge-g12-2026-mar-maths-q42-a": "g12-ch12-truth-tables-and-equivalence",
-}
 
-
-def revision_index(data, rows, textbook_meta):
-    by_id = {row["id"]: row for row in rows}
+def revision_index(data, rows):
     sections = {row["exercise"] for row in rows}
     revision = {}
     for lesson in data["lessons"]:
@@ -181,29 +131,14 @@ def revision_index(data, rows, textbook_meta):
         focus, tamil, verify, verify_tamil = METHODS[id_.split("-", 2)[2]]
         revision[id_] = {
             "method": bilingual(focus, tamil), "verify": bilingual(verify, verify_tamil),
-            "exercise": lesson["exercise"], "history": [],
+            "exercise": lesson["exercise"],
         }
     for id_, (exercise, formula, method, tamil, check, check_tamil) in LEGACY.items():
         revision[id_] = {
             "formulas": [formula], "method": bilingual(method, tamil),
             "verify": bilingual(check, check_tamil), "caution": LEGACY_ERRORS[id_],
-            "exercise": exercise, "history": [],
+            "exercise": exercise,
         }
     assert set(revision) == {item["id"] for item in data["lessons"] + data["legacyConcepts"]}
     assert all(entry["exercise"] in sections for entry in revision.values())
-    for chapter in range(1, 13):
-        part = json.loads((REPO / f"site/exam-papers/g12/ch{chapter}.json").read_text(encoding="utf-8"))["index"]
-        for exam in part["questions"]:
-            if exam["answerStatus"] != "published_ai_validated" or not part["solutions"].get(exam["id"]):
-                continue
-            textbook = exam.get("textbook")
-            mapping = textbook_meta.get(textbook, {})
-            if mapping.get("held"):
-                continue
-            concept = REVIEWED_EXAM.get(exam["id"]) or (mapping.get("concept") if textbook in by_id else None)
-            if concept in revision:
-                revision[concept]["history"].append({
-                    key: exam[key] for key in ("id", "year", "marks", "number", "exercise", "pdfPage", "textbook")
-                    if key in exam
-                })
     return revision

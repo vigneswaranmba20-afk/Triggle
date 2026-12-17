@@ -420,14 +420,6 @@ main[data-route^="practice/"] {
 .infinity-revision-method { display: grid; gap: .2rem; }
 .infinity-revision-method dt { font-weight: 700; }
 .infinity-revision-method dd { margin: 0 0 .35rem; }
-.infinity-exam-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .4rem;
-  padding: 0;
-  list-style: none;
-}
-.infinity-exam-links .link { font-size: .89rem; white-space: normal; overflow-wrap: anywhere; }
 
 /* Chapter landing keeps the released tile structure. */
 main[data-study='chapter'] .study-concepts { --study-surface: var(--study-jade); }

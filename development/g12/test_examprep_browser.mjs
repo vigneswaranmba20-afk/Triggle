@@ -1,6 +1,6 @@
 /**
- * PROJECT EXAMPREP V3.2 — Browser regression suite for Grade 12 Chapter 1
- * marks-wise bilingual Exam Questions and repaired public exam occurrence tags.
+ * Grade 12 Chapter 1 retirement and bilingual occurrence regression.
+ * Verify retired links cannot open an exam collection.
  *
  * Usage: node development/g12/test_examprep_browser.mjs [SCREENSHOT_DIR]
  */
@@ -107,16 +107,22 @@ try {
     assert(fits, `Horizontal page overflow at ${label}`);
   };
 
-  // 1. Verify Chapter 1 entry tile, disabled visual hold flag, and protected route locks.
+  // Verify entry removal, storage cleanup, visual hold and review locks.
+  await page.addInitScript(() => localStorage.setItem('triggle-exam-g12-progress-v1', 'stale'));
   await page.goto(`${base}?lang=en#chapter-1`);
-  await page.locator('a[href="#exam-questions-1"]').waitFor();
+  await page.locator('a[href="#examples-1"]').first().waitFor();
+  assert.equal(await page.locator('a[href*="exam-questions"]').count(), 0);
+  assert.equal(await page.evaluate(() => localStorage.getItem('triggle-exam-g12-progress-v1')), null);
   const visualFlag = await page.evaluate(() => window.TriggleFeatureFlags?.learnThroughVisuals);
   assert.equal(visualFlag, false, 'learnThroughVisuals hold must remain disabled');
-  const tileText = await page.locator('a[href="#exam-questions-1"]').innerText();
-  assert.match(tileText, /Exam Questions/);
-  assert.match(tileText, /28 questions/);
-
-  // Chapters 2-12 exam-questions routes must remain behind the review password gate.
+  // Unknown hashes can never expose collections or bypass the review gate.
+  for (const hash of ['exam-questions-1', 'exam-questions-1/marks-5']) {
+    await page.goto(base + '?lang=en#' + hash);
+    await page.locator('#review-dialog #review-key').waitFor();
+    assert.equal(await page.locator('.examprep-card,.examprep-marks-grid').count(), 0);
+    await page.locator('#review-dialog footer button[type="button"]').click();
+    await page.locator('.chapter-hub-card').first().waitFor();
+  }
   await page.goto(`${base}?lang=en#exam-questions-2`);
   await page.locator('#review-dialog #review-key').waitFor();
   await page.locator('#review-dialog footer button[type="button"]').click();
@@ -124,143 +130,6 @@ try {
 
   // Direct teacher endpoint stays unauthorized.
   assert.equal((await page.request.get(`${base}teacher/questions.json`)).status(), 401);
-
-  // 2. Navigate Chapter 1 -> Exam Questions landing -> 5 Marks -> Back -> Back.
-  await page.goto(`${base}?lang=en#chapter-1`);
-  await page.locator('a[href="#exam-questions-1"]').click();
-  await page.locator('.examprep-marks-grid').waitFor();
-  await assertNoReviewOrOverflow('landing-en-390');
-  await capture('examprep-landing-en-390');
-
-  const markTiles = await page.locator('.examprep-mark-tile').evaluateAll(els =>
-    els.map(a => ({
-      marks: Number(a.dataset.marksCategory),
-      href: a.getAttribute('href'),
-      text: a.innerText.replace(/\s+/g, ' ').trim(),
-    }))
-  );
-  assert.deepEqual(
-    markTiles.map(t => t.marks),
-    [1, 2, 3, 5],
-    'Dynamic sorted categories must reflect verified eligible marks only'
-  );
-  assert.match(markTiles[0].text, /1 Mark.*10 questions/);
-  assert.match(markTiles[1].text, /2 Marks.*5 questions/);
-  assert.match(markTiles[2].text, /3 Marks.*6 questions/);
-  assert.match(markTiles[3].text, /5 Marks.*7 questions/);
-
-  // 3. Open 5 Marks category: verify all 7 questions visible, collapsed by default, independent expand.
-  await page.locator('.examprep-mark-tile[data-marks-category="5"]').click();
-  await page.locator('.examprep-list[data-marks-category="5"]').waitFor();
-  assert.equal(await page.locator('.examprep-card').count(), 7);
-  assert.equal(await page.locator('.examprep-card details[open]').count(), 0, 'All solutions collapsed on entry');
-  assert.equal(await page.locator('.jade-pager, dialog[open]').count(), 0, 'No pagination or modal barriers');
-  await assertNoReviewOrOverflow('marks5-collapsed-en-390');
-  await capture('examprep-marks5-collapsed-en-390');
-
-  // Verify independent expansion of two questions + marking preservation + differing mark note on ex1.7-q2-ii.
-  const firstSummary = page.locator('.examprep-card').first().locator('summary');
-  await firstSummary.click();
-  await page.locator('.examprep-card').first().locator('.examprep-answer .vp-mark').first().waitFor();
-  const q17Card = page.locator('.examprep-card[data-exam-question-id="g12-ch1-ex1.7-q2-ii"]');
-  await q17Card.locator('summary').click();
-  await q17Card.locator('.examprep-answer .vp-key-note').waitFor();
-  assert.equal(await page.locator('.examprep-card details[open]').count(), 2, 'Multiple cards open independently');
-  assert.match(
-    await q17Card.locator('.examprep-answer .vp-key-note').innerText(),
-    /5-mark exam question.*3 marks.*not an official marking key/i
-  );
-  await page.locator('.examprep-card').first().scrollIntoViewIfNeeded();
-  await assertNoReviewOrOverflow('marks5-expanded-en-390');
-  await capture('examprep-marks5-expanded-en-390');
-
-  // 4. Language switching EN -> TA preserves category, expanded IDs, and scroll anchor.
-  const openBefore = await page.locator('.examprep-card details[open]').evaluateAll(ds =>
-    ds.map(d => d.closest('[data-exam-question-id]').dataset.examQuestionId)
-  );
-  await page.locator('#language').click();
-  await page.locator('html[lang="ta"]').waitFor();
-  assert.equal(await page.evaluate(() => location.hash), '#exam-questions-1/marks-5');
-  const openAfterTa = await page.locator('.examprep-card details[open]').evaluateAll(ds =>
-    ds.map(d => d.closest('[data-exam-question-id]').dataset.examQuestionId)
-  );
-  assert.deepEqual(openAfterTa, openBefore, 'Expanded question IDs preserved across EN -> TA switch');
-  assert.match(
-    await page.locator('.examprep-card').first().locator('.examprep-answer').innerText(),
-    /தேர்வுக்கான தீர்வு/
-  );
-  await assertNoReviewOrOverflow('marks5-expanded-ta-390');
-  await capture('examprep-marks5-expanded-ta-390');
-
-  // Bottom Close solution button collapses card and restores focus to <summary>.
-  await page.locator('.examprep-card').first().locator('.examprep-hide-bottom').click();
-  assert.equal(await page.locator('.examprep-card details[open]').count(), 1);
-  const focusedTag = await page.evaluate(() => document.activeElement?.tagName);
-  assert.equal(focusedTag, 'SUMMARY', 'Closing solution restores focus to summary');
-
-  // Keyboard Enter toggles summary open again.
-  await page.keyboard.press('Enter');
-  assert.equal(await page.locator('.examprep-card details[open]').count(), 2);
-
-  // Switch back to landing in Tamil and capture Tamil landing + collapsed 5-marks screenshots.
-  await page.locator('.examprep-back').click();
-  await page.locator('.examprep-marks-grid').waitFor();
-  await assertNoReviewOrOverflow('landing-ta-390');
-  await capture('examprep-landing-ta-390');
-
-  // Back navigation integrity: marks-5 -> landing -> chapter-1.
-  await page.locator('.examprep-mark-tile[data-marks-category="5"]').click();
-  await page.locator('.examprep-list[data-marks-category="5"]').waitFor();
-  await capture('examprep-marks5-collapsed-ta-390');
-  await page.goBack();
-  await page.locator('.examprep-marks-grid').waitFor();
-  assert.equal(await page.evaluate(() => location.hash), '#exam-questions-1');
-
-  // 5. Verify all repaired occurrence tags & edge cases across 1 Mark, 2 Marks, and 3 Marks.
-  await page.goto(`${base}?lang=en#exam-questions-1/marks-1`);
-  await page.locator('.examprep-list[data-marks-category="1"]').waitFor();
-  assert.equal(await page.locator('.examprep-card').count(), 10);
-  // Newly repaired July 2026 Supp Q11 -> ex1.8-q6
-  assert.match(
-    await page.locator('.examprep-card[data-exam-question-id="g12-ch1-ex1.8-q6"] .exam-metadata').innerText(),
-    /July 2026 · Supplementary · Q11 · 1 Mark/
-  );
-  // Multi-occurrence ex1.8-q16 (March 2025 Q6 + newly added May 2022 Q6) -> single card, 2 lines
-  assert.equal(await page.locator('.examprep-card[data-exam-question-id="g12-ch1-ex1.8-q16"]').count(), 1);
-  assert.deepEqual(
-    await page.locator('.examprep-card[data-exam-question-id="g12-ch1-ex1.8-q16"] .exam-metadata > div').allTextContents(),
-    ['March 2025 · Public Exam · Q6 · 1 Mark', 'May 2022 · Public Exam · Q6 · 1 Mark']
-  );
-  // Assessment-hold fallback ex1.8-q1 does not reveal answer before opening, expands cleanly.
-  const q1Card = page.locator('.examprep-card[data-exam-question-id="g12-ch1-ex1.8-q1"]');
-  assert.equal(await q1Card.locator('.examprep-options li').count(), 4);
-  assert.equal(await q1Card.locator('.examprep-answer').innerText(), '');
-  await q1Card.locator('summary').click();
-  await q1Card.locator('.examprep-answer .answer').waitFor();
-  assert.match(await q1Card.locator('.examprep-answer .answer').innerText(), /n=4|n = 4|Option 2/);
-
-  // 2 Marks: example-1.11 has 3 verified sittings on ONE unique card.
-  await page.goto(`${base}?lang=en#exam-questions-1/marks-2`);
-  await page.locator('.examprep-list[data-marks-category="2"]').waitFor();
-  assert.equal(await page.locator('.examprep-card').count(), 5);
-  assert.equal(await page.locator('.examprep-card[data-exam-question-id="g12-ch1-example-1.11"]').count(), 1);
-  assert.equal(
-    await page.locator('.examprep-card[data-exam-question-id="g12-ch1-example-1.11"] .exam-metadata > div').count(),
-    3
-  );
-
-  // 3 Marks: newly added May 2022 Q32 -> example-1.22 with honest 3m vs canonical 2m note.
-  await page.goto(`${base}?lang=en#exam-questions-1/marks-3`);
-  await page.locator('.examprep-list[data-marks-category="3"]').waitFor();
-  assert.equal(await page.locator('.examprep-card').count(), 6);
-  const ex22Card = page.locator('.examprep-card[data-exam-question-id="g12-ch1-example-1.22"]');
-  assert.match(await ex22Card.locator('.exam-metadata').innerText(), /May 2022 · Public Exam · Q32 · 3 Marks/);
-  await ex22Card.locator('summary').click();
-  await ex22Card.locator('.examprep-answer .vp-key-note').waitFor();
-  assert.match(
-    await ex22Card.locator('.examprep-answer .vp-key-note').innerText(),
-    /3-mark exam question.*2 marks.*not an official marking key/i
-  );
 
   // Also verify repaired plain-text tags on canonical question pages directly!
   await page.goto(`${base}?lang=en#g12-ch1-ex1.8-q6`);
@@ -278,14 +147,14 @@ try {
   for (const width of [320, 360, 390, 412, 768]) {
     await page.setViewportSize({ width, height: 844 });
     for (const lang of ['en', 'ta']) {
-      await page.goto(`${base}?lang=${lang}#exam-questions-1`);
-      await page.locator('.examprep-marks-grid').waitFor();
-      await assertNoReviewOrOverflow(`landing-${lang}-${width}`);
-      await page.goto(`${base}?lang=${lang}#exam-questions-1/marks-5`);
-      await page.locator('.examprep-list[data-marks-category="5"]').waitFor();
-      await page.locator('.examprep-card').first().locator('summary').click();
-      await page.locator('.examprep-card').first().locator('.examprep-answer .katex').first().waitFor();
-      await assertNoReviewOrOverflow(`marks5-${lang}-${width}`);
+      await page.goto(`${base}?lang=${lang}#chapter-1`);
+      await page.locator('a[href="#examples-1"]').first().waitFor();
+      assert.equal(await page.locator('[href*="exam-questions"], .examprep-card').count(), 0);
+      await assertNoReviewOrOverflow('chapter-1');
+      await capture('chapter-1-' + lang + '-' + width);
+      await page.goto(`${base}?lang=${lang}#g12-ch1-ex1.8-q6`);
+      await page.locator('.exam-metadata').waitFor();
+      await assertNoReviewOrOverflow('textbook');
     }
   }
 
