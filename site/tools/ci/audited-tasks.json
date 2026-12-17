@@ -1296,7 +1296,7 @@
     },
     "python development/g12/test_home_entry.py \"$G12_STAGE\"": {
       "command": "python development/g12/test_home_entry.py \"$G12_STAGE\"",
-      "fingerprint": "ba6e059504b782bf8e44c6bd48e84056c4b1f5af5a725e073e49411c304eca6b"
+      "fingerprint": "f9ee204f1430edb5fd0fc02b0eb8dfca83453334a61de649c491f1068a283027"
     },
     "node site/tools/test_cloudflare_release_browser.cjs --local \"$G12_STAGE\"": {
       "command": "node site/tools/test_cloudflare_release_browser.cjs --local \"$G12_STAGE\"",
