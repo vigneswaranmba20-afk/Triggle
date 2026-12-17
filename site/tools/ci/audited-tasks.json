@@ -764,7 +764,7 @@
     },
     "node site/tools/test_lighthouse_seo.cjs": {
       "command": "node site/tools/test_lighthouse_seo.cjs",
-      "fingerprint": "05df8b8ae9b9345f3b18983026709afe3fe521dd0a3fb078d492a1279b1b69ac"
+      "fingerprint": "f8536f45a9aeea08c0608471f6e721ca6e1944bf68bb2a1dc87be1d53ce499f5"
     },
     "node site/tools/test_g10_worked_examples_browser.cjs": {
       "command": "node site/tools/test_g10_worked_examples_browser.cjs",
