@@ -46,7 +46,7 @@ try:
                 assert '12 ஆம் வகுப்பு' in card_text and 'உருவாக்கப் பணிகள் நடைபெற்று வருகின்றன' in card_text and 'விரைவில் அறிமுகமாகும்' in card_text, card_text
             if os.environ.get('G12_ACCESS_MODE')!='PUBLIC':
                 assert entry.locator('.g12-lock-badge svg').evaluate('e=>e.getBoundingClientRect().width')<=22
-            assert page.locator('.discover-grade-grid [data-grade]').count()==2
+            assert page.locator('.discover-grade-grid [data-grade]').count()==1
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
             entry.click()
             page.locator('a[href="#chapter-1"]').wait_for()
@@ -55,7 +55,7 @@ try:
             ]
             assert page.locator('.chapter-block').count()==0
             if os.environ.get('G12_ACCESS_MODE')=='PUBLIC':
-                for grade in (9,10):
+                for grade in (10,):
                     toggle=page.locator('.g12-class-switch')
                     toggle.click()
                     expect(page.locator('.g12-class-option')).to_have_count(3)

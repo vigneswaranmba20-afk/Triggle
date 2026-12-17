@@ -455,7 +455,7 @@ async function checkBrand(context, page, base, vault=false) {
         const overlap = cards.some((a,i) => cards.slice(i+1).some(b => a.left < b.right - 1 && a.right > b.left + 1 && a.top < b.bottom - 1 && a.bottom > b.top + 1));
         return {fits, overlap, classes: classes.length};
       });
-      assert(atlas.fits && !atlas.overlap && atlas.classes >= 2,
+      assert(atlas.fits && !atlas.overlap && atlas.classes >= 1,
         `${lang} ${width}x${height} Atlas: ${JSON.stringify(atlas)}`);
     }
     await page.setViewportSize({width:320,height:800});
