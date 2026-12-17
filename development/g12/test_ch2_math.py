@@ -48,8 +48,10 @@ def verify_ex2_1():
     assert simplify(I**1948 - I**(-1869) - (1 + I)) == 0
     assert item(1, "3")['answer']['math'][0] == r"0"
     assert sum(I**n for n in range(1, 13)) == 0
+    assert [sum(I**n for n in range(k,k+4)) for k in (1,5,9)] == [0,0,0]
     assert item(1, "4")['answer']['math'][0] == r"0"
     assert simplify(I**59 + 1 / I**59) == 0
+    assert r'\dfrac{1}{i^{59}}=\dfrac{1}{-i}=i' in item(1, "4")['quick'][1]['math']
     assert item(1, "5")['answer']['math'][0] == r"1"
     exp_sum = 2000 * 2001 // 2
     assert exp_sum % 4 == 0 and I**exp_sum == 1
@@ -103,6 +105,10 @@ def verify_ex2_2():
     rhs = 2 * x + (-1 + 2 * I) * y + 3 + 2 * I
     sol = sp.solve([Re(lhs - rhs), Im(lhs - rhs)], [x, y])
     assert sol == {x: -1, y: 1} and "x = -1" in item(2, "3")['answer']['math'][0]
+    assert simplify(lhs.subs(sol)) == simplify(rhs.subs(sol)) == 4*I
+    steps = item(2, "3")['quick']
+    assert steps[1]['math'][1::2] == [r'x-y=-2\qquad(1)', r'x+y=0\qquad(2)']
+    assert steps[2]['math'] == [r'(x-y)+(x+y)=-2+0', r'2x=-2\ \Rightarrow\ x=-1', r'-1+y=0\ \Rightarrow\ y=1']
     print("PASS Ex 2.2 (9 items): complex arithmetic, Argand points, equality of complex numbers.")
 
 
@@ -112,6 +118,8 @@ def verify_ex2_3():
     assert simplify((z1 * z2) * z3 - z1 * (z2 * z3)) == 0 and "-60 - 20i" in item(3, "1-ii")['answer']['math'][0]
     a, b, c = sp.Integer(3), -7 * I, 5 + 4 * I
     assert simplify(a * (b + c) - (a * b + a * c)) == 0 and "15 - 9i" in item(3, "2-i")['answer']['math'][0]
+    assert simplify(a * (b + c)) == 15 - 9*I
+    assert item(3, '2-i')['quick'][1]['math'][-1] == r'\therefore\ \mathrm{LHS}=\mathrm{RHS}'
     assert simplify((a + b) * c - (a * c + b * c)) == 0 and "43 - 23i" in item(3, "2-ii")['answer']['math'][0]
     inverse_rows = item(3, "3")['answer']['math']
     for index, (zz, inv_z) in enumerate(
@@ -146,8 +154,16 @@ def verify_ex2_4():
     assert simplify((z + conj(z)) / 2 - x) == 0 and simplify((z - conj(z)) / (2 * I) - y) == 0
     item(4, "5-ii")
     base = sqrt(3) + I
+    expected = [base, 2+2*sqrt(3)*I, 8*I, -8+8*sqrt(3)*I, -16*sqrt(3)+16*I, -64]
+    for part in ('6-i','6-ii'):
+        powers = item(4, part)['quick'][1]['math']
+        assert [s.split(':')[0] for s in powers[::2]] == [f'n={n}' for n in range(1,7)]
+        assert all(r'\cos' in s and r'\sin' in s for s in powers[::2])
+        assert powers[1::2] == [r'=\sqrt3+i', r'=2+2\sqrt3\,i', '=8i',
+                                r'=-8+8\sqrt3\,i', r'=-16\sqrt3+16i', '=-64']
     for n in range(1, 7):
         val = sp.expand(base**n)
+        assert val == expected[n-1] == 2**n*(cos(n*pi/6) + I*sin(n*pi/6))
         if n < 6:
             assert Im(val) != 0
         else:
@@ -161,9 +177,11 @@ def verify_ex2_4():
             assert Re(val) == 0
     assert item(4, "6-ii")['answer']['math'][0] == "n = 3"
     t71 = (2 + I * sqrt(3))**10 - (2 - I * sqrt(3))**10
-    assert simplify(Re(t71)) == 0 and item(4, "7-i")['answer']['math'][0] == r"\bar{z} = -z"
+    assert simplify(Re(t71)) == 0 and simplify(conj(t71)+t71) == 0
+    assert item(4, "7-i")['answer']['math'] == [r"\overline{Z}=-Z,\quad \operatorname{Re}(Z)=0"]
     assert simplify(t71 - 14632 * I * sqrt(3)) == 0
-    assert r"z=14632i\sqrt3" in item(4, "7-i")['deep'][-1]['math']
+    assert item(4, "7-i")['quick'][1]['math'][-1] == '=-Z'
+    assert '14632' not in str(item(4, "7-i"))
     t72 = ((19 - 7 * I) / (9 + I))**12 + ((20 - 5 * I) / (7 - 6 * I))**12
     assert simplify(Im(t72)) == 0 and item(4, "7-ii")['answer']['math'][0] == r"\bar{z} = z"
     print("PASS Ex 2.4 (14 items): conjugates, rationalization, least n, real/imaginary proofs.")
@@ -201,6 +219,8 @@ def verify_ex2_5():
 
 
 def verify_ex2_6():
+    from edition2025.guru_complex import additions
+    derivations = additions()
     x, y = sp.symbols('x y', real=True)
     z = x + I * y
     assert simplify(expand(Abs(z - 4 * I)**2 - Abs(z + 4 * I)**2)) == -16 * y and item(6, "1")['answer']['math'][0] == "y = 0"
@@ -215,10 +235,25 @@ def verify_ex2_6():
     assert simplify(Im((1 - I) * z + 1) - (y - x)) == 0 and item(6, "3-ii")['answer']['math'][0] == "x - y = 0"
     assert simplify(expand(Abs(z + I)**2 - Abs(z - 1)**2)) == 2 * x + 2 * y and item(6, "3-iii")['answer']['math'][0] == "x + y = 0"
     assert item(6, "3-iv")['answer']['math'][0] == "x^2 + y^2 = 1"
-    assert item(6, "4-i")['answer']['math'][0] == r"2 + i,\; 3"
-    assert item(6, "4-ii")['answer']['math'][0] == r"-1 + 2i,\; 1"
-    assert item(6, "4-iii")['answer']['math'][0] == r"2 - 4i,\; \frac{8}{3}"
-    assert simplify(expand((x - 4)**2 + y**2 - 256) - (x**2 + y**2 - 8 * x - 240)) == 0 and item(6, "5-i")['answer']['math'][0] == "x^2 + y^2 - 8x - 240 = 0"
+    for key, original, centre, scale, rhs, normalised, answer in [
+        ("4-i", z-2-I, 2+I, 1, 3, "|z-(2+i)|=3", r"(2,1),\quad r=3"),
+        ("4-ii", 2*z+2-4*I, -1+2*I, 2, 2, "|z-(-1+2i)|=1", r"(-1,2),\quad r=1"),
+        ("4-iii", 3*z-6+12*I, 2-4*I, 3, 8, r"|z-(2-4i)|=\dfrac{8}{3}", r"(2,-4),\quad r=\dfrac{8}{3}"),
+    ]:
+        row = item(6, key)
+        assert expand(original-scale*(z-centre)) == 0
+        radius = Rational(rhs, scale)
+        assert radius > 0 and Abs(original.subs({x: Re(centre)+radius, y: Im(centre)})) == rhs
+        assert row['quick'][0]['math'][0] == row['prompt'][0]['math'][0].rstrip('.')
+        assert row['quick'][0]['math'][-1] == normalised
+        assert row['answer']['math'] == [answer]
+        blocks = row['quick'] + row['deep'] + [b for group in derivations[row['id']].values() for b in group]
+        assert all('^2' not in eq for block in blocks for eq in block['math'])
+    assert expand(Abs(z-4)**2-256) == x**2+y**2-8*x-240
+    locus = item(6, "5-i")
+    assert [eq for block in locus['quick'] for eq in block['math']] == [
+        "|z-4|=16", "|x+iy-4|=16", "|(x-4)+iy|=16", "(x-4)^2+y^2=16^2", "(x-4)^2+y^2=256"]
+    assert locus['answer']['math'] == ["(x-4)^2+y^2=256"]
     assert simplify(expand((x - 4)**2 - (x - 1)**2 - 16) - (-6 * x - 1)) == 0 and item(6, "5-ii")['answer']['math'][0] == "6x + 1 = 0"
     print("PASS Ex 2.6 (11 items): loci, circles, perpendicular bisectors.")
 
@@ -252,7 +287,16 @@ def verify_ex2_7():
         assert simplify(arg(val) - th_exp) == 0
         assert -pi < th_exp <= pi
     assert simplify((cos(pi / 6) + I * sin(pi / 6)) * (cos(pi / 12) + I * sin(pi / 12)) - (1 + I) / sqrt(2)) == 0
-    assert r"\frac{1}{\sqrt{2}}(1 + i)" in item(7, "2-i")['answer']['math'][0]
+    for key, angles, substitution, result in [
+        ("1-iv", r"\theta_1-\theta_2", r"\dfrac{3\pi}{4}-\dfrac{\pi}{3}",
+         r"\sqrt2\left[\cos\dfrac{5\pi}{12}+i\sin\dfrac{5\pi}{12}\right]"),
+        ("2-i", r"\theta_1+\theta_2", r"\dfrac{\pi}{6}+\dfrac{\pi}{12}", r"\dfrac{1+i}{\sqrt2}"),
+    ]:
+        row = item(7, key)
+        work = ' '.join(eq for block in row['quick'] for eq in block['math'])
+        assert work.index(angles) < work.index(substitution)
+        assert work.count(angles) == work.count(substitution) == 2
+        assert row['answer']['math'] == [result]
     assert simplify((cos(pi / 6) - I * sin(pi / 6)) / (2 * (cos(pi / 3) + I * sin(pi / 3))) - (-I / 2)) == 0
     assert item(7, "2-ii")['answer']['math'][0] == r"\frac{-i}{2}"
     item(7, "3-i")

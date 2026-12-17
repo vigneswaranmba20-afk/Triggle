@@ -572,6 +572,10 @@ CONCEPT_CHECKS = {
 }
 
 _HINT_OVERRIDES = {
+    "g12-ch1-ex1.8-q22": (
+        "Set the coefficient determinant equal to zero. Keep both factors when solving.",
+        "குணக அணிக்கோவையைப் பூச்சியத்திற்குச் சமப்படுத்துக. இரு காரணிகளையும் தனித்தனியே பூச்சியத்திற்குச் சமப்படுத்தித் தீர்க்க.",
+    ),
     "g12-ch2-ex2.9-q4": (
         r"Take the conjugate of «\dfrac{1}{i-2}» by replacing «i» with «-i» before simplifying.",
         r"சுருக்குவதற்கு முன் «i»-ஐ «-i» என மாற்றி «\dfrac{1}{i-2}»-ன் இணைக் கலப்பெண்ணை எடுக்கவும்.",

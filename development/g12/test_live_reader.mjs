@@ -7,6 +7,58 @@ const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 const { launchOptions } = require('../../site/tools/dashboard_test_support.cjs');
 
+// Run in the existing authenticated session on both production hosts.
+// Check the rendered panels, including the children reached by a single prompt.
+export async function checkComplexSolutions(page, preview) {
+  const routes = {
+    'ex2.1-q3': ['i^4'],
+    'ex2.1-q4': [String.raw`\dfrac{1}{i^{59}}=\dfrac{1}{-i}=i`],
+    'ex2.2-q1-i': ['4+i', '8-i', '7+5i', '1+17i', '15+8i'],
+    'ex2.2-q3': ['x-y=-2', 'x+y=0', '-1+y=0'],
+    'ex2.3-q2-i': ['LHS', 'RHS', '15-9i'],
+    'ex2.4-q5-i': ['2iy=0', '{2i}'],
+    'ex2.4-q6-i': ['n=1', 'n=2', 'n=3', 'n=4', 'n=5', 'n=6', '-64'],
+    'ex2.4-q6-ii': ['n=1', 'n=2', 'n=3', 'n=4', 'n=5', 'n=6', '8i'],
+    'ex2.4-q7-i': ['overline', '=-Z'],
+    'ex2.5-q7': ['overline', '=6'],
+    'ex2.5-q10-i': ['2xy=3', '3+i'],
+    'ex2.5-q10-ii': ['2xy=8', '1+2i'],
+    'ex2.5-q10-iii': ['2xy=-12', '2-3i'],
+    'example-2.17': ['2xy=-8', '6-8i'],
+    'example-2.20': ['-2+i'],
+    'ex2.6-q4-i': ['(2,1)', 'r=3'],
+    'ex2.6-q4-ii': ['(-1,2)', 'r=1'],
+    'ex2.6-q4-iii': ['(2,-4)', 'r=\\dfrac{8}{3}'],
+    'ex2.6-q5-i': ['|x+iy-4|=16', '|(x-4)+iy|=16', '16^2', '=256'],
+    'ex2.7-q1-iv': ['5\\pi', '{12}'],
+    'ex2.7-q2-i': ['{12}', '{1+i}'],
+  };
+  for (const lang of ['en', 'ta']) {
+    await page.goto(preview + '?lang=' + lang + '#chapter-2');
+    await page.locator('main[data-route="chapter-2"]').waitFor();
+    for (const [key, expected] of Object.entries(routes)) {
+      const id = 'g12-ch2-' + key;
+      await page.evaluate(route => { location.hash = route; }, id);
+      const main = page.locator(`main[data-route="${id}"]`);
+      await main.locator('.answer').waitFor();
+      const parts = {'ex2.2-q1-i': 6, 'ex2.4-q5-i': 2}[key] || 0;
+      for (const mode of ['exam', 'detailed']) {
+        await main.locator(`.vp-toggle [data-mode="${mode}"]`).tap();
+        const panel = main.locator(`.vp-panel[data-mode="${mode}"]`);
+        await panel.waitFor();
+        assert.equal(await panel.locator('.complex-part').count(), parts);
+        const math = (await panel.locator('annotation').allTextContents()).join('|').replace(/\s/g, '');
+        for (const expression of expected) assert(math.includes(expression), `${lang} ${key} ${mode} missing ${expression}`);
+        if (key === 'ex2.5-q7') assert.equal(math.includes('504+72S'), mode === 'detailed');
+        if (lang === 'ta') assert.match(await panel.innerText(), /[\u0B80-\u0BFF]/u);
+        assert.equal(await main.locator('.katex-error,.math-fallback').count(), 0);
+        assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), key);
+      }
+    }
+  }
+  console.log('PASS Chapter 2 bilingual Exam and Detailed solutions, grouped parts and two methods on ' + preview);
+}
+
 export async function checkFinalStudyRoutes(page, origin, teacher=false) {
   const preview = new URL('/site/g12-preview/'+(teacher?'teacher/':''), origin).href;
   const open = async (id, language = 'en') => {
@@ -14,6 +66,7 @@ export async function checkFinalStudyRoutes(page, origin, teacher=false) {
     await page.locator(`main[data-route="${id}"] .answer`).waitFor();
     assert(await page.locator('.quick .katex').count(), `Missing solution math at ${id}`);
   };
+  if (teacher) await checkComplexSolutions(page, preview);
   await open('g12-ch10-ex10.7-q2');
   await open('g12-ch11-ex11.6-q10');
   assert.equal(await page.locator('.options button:disabled').count(), 4);

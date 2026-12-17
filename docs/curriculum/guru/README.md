@@ -71,3 +71,20 @@ Use `python development/g12/test_neon_browser.py /tmp/guru-reader /tmp/guru-phon
 ### Chapter 1 reconciliation
 
 The [Chapter 1 QA report](CH1_QA_REPORT.md) and [method and medium ledger](CH1_RECONCILIATION_LEDGER.csv) use the release 675 solutions as the starting point. The ungraded first question in Exercise 1.8 now has a full explanation. Its assessment hold remains in place. The review exclusion list and the assessment hold list serve separate purposes.
+
+### 17 December 2026 corrections
+
+Checked the two 2025 Volume I files against the SHA-256 values in the textbook manifest. The source pages below use the English and Tamil PDF indices respectively. Printed page numbers are eight lower.
+
+| Material | PDF pages | Editorial decision in both languages |
+|---|---|---|
+| 1.8 Q22 | 58 / 64 | Reuse the existing exercise and its two valid answers in practice. The printed key gives 4. Option 2 also zeroes the determinant. Keep the teacher practice holds on Q1 and Q19. |
+| 2.1 Q3–4 | 62 / 68 | Keep the correct three-cycle solution and connect the reciprocal explicitly. |
+| 2.2 Q1 and Q3 | 66 / 72 | Group the six parts and show numbered equations, elimination and substitution. |
+| 2.3 Q2(i) | 68 / 74 | Evaluate LHS and RHS independently. |
+| 2.4 Q5–7(i) and Example 2.8(i) | 73 / 79 and 72 / 78 | Group both parts of Q5, check all six powers in Q6 and conjugate the difference in Q7(i). |
+| 2.5 Q7 and Q10, Example 2.17 | 80 / 86 | Compare factorisation with the squared modulus in Detailed Mode. Use component equations and correlated signs for each square root. |
+| 2.6 Q4 and Q5(i), Examples 2.19–20 | 83 / 89 and 82 / 88 | Recognise the circle directly, including the boundary of the open disk in 2.20. Example 2.19 already does this. Keep both sides through the Cartesian conversion in Q5(i). |
+| 2.7 Q1(iv) and Q2(i) | 91 / 97 | Apply polar division and multiplication, respecting the numerator quadrant. |
+
+The 148 Chapter 2 source routes remain addressable. The two grouped prompts share navigation positions while preserving their child IDs. No original handwritten solutions or more precise instruction for 2.1 Q3 were recovered. These editorial checks do not change the teacher review registry or public access.

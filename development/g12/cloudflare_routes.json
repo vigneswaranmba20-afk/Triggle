@@ -1,6 +1,7 @@
 {
   "version": 1,
   "include": [
+    "/site/revision/g9-ch*",
     "/site/exam-papers",
     "/site/exam-papers/*",
     "/site/g12-preview",

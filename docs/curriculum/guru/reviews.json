@@ -382,7 +382,7 @@
   "g12-ch1-ex1.8-q22": {
     "status": "repaired",
     "reason": "Separate fraction-free echelon method and homogeneous rank conclusions. Detailed working approved by the teacher and confirmed by the owner for patch 68a1b1f5",
-    "sha256": "be72bc013b2064ff986c9f12450a33b59f8bb5715ae38d54655eb1576e4b99e9"
+    "sha256": "4bd36c705c6755ece56e81b7cbcf75ca7e492beb3290d4379ba9d13c05abe73e"
   },
   "g12-ch1-ex1.8-q25": {
     "status": "repaired",
@@ -756,8 +756,8 @@
   },
   "g12-ch2-ex2.1-q4": {
     "status": "repaired",
-    "reason": "A reciprocal must multiply the original number to give one. The two minus signs below come from different places.",
-    "sha256": "d544eb66a1e32240038b545bd8b505e56c12b8ce0cac94e65ef6ed05804187b8"
+    "reason": "Substitute the evaluated power into the reciprocal before simplifying.",
+    "sha256": "a6712b92ba4323965588976d2af2f4a897f8972d476effdcccb75195cf95a152"
   },
   "g12-ch2-ex2.1-q5": {
     "status": "repaired",
@@ -811,8 +811,8 @@
   },
   "g12-ch2-ex2.2-q3": {
     "status": "repaired",
-    "reason": "Add the equations to cancel y. The second equation then gives y as the opposite of x.",
-    "sha256": "d158861e8678dfae952d09c5b91d5f4cf1efe7b3b595f773d6d12a7316723777"
+    "reason": "Compare real and imaginary parts, add the numbered equations and substitute x into (2).",
+    "sha256": "4bfb4db9039069c21b972a42fa52146cc2ef40d84163a258c5bc59223ea9f93a"
   },
   "g12-ch2-ex2.3-q1-i": {
     "status": "repaired",
@@ -826,8 +826,8 @@
   },
   "g12-ch2-ex2.3-q2-i": {
     "status": "repaired",
-    "reason": "Distribute three over the two terms before combining the imaginary coefficients.",
-    "sha256": "1e6470125646603ffdbe398e86a5d59bdc33883615b139ee609e6338b369e668"
+    "reason": "Evaluate LHS and RHS separately to obtain the same complex number.",
+    "sha256": "7691cb1e4cbafdd6e54cf70e49b368e9bd825f859f0d8b1d18d7dccbb8a3f349"
   },
   "g12-ch2-ex2.3-q2-ii": {
     "status": "repaired",
@@ -881,28 +881,28 @@
   },
   "g12-ch2-ex2.4-q5-i": {
     "status": "repaired",
-    "reason": "Subtract x from both sides, add iy and divide by the nonzero number «2i». This proves the reverse implication.",
-    "sha256": "522678ca3fc028f7b7fe485e870e2fdc31a6abb18d363f26d970d27a6fcc3727"
+    "reason": "Prove both directions of the real number criterion using the imaginary part.",
+    "sha256": "30351504a02718f34f1df615b44fd5d1db91d1e77bae54abf735f378b1349d57"
   },
   "g12-ch2-ex2.4-q5-ii": {
     "status": "repaired",
-    "reason": "Subtraction changes both signs in the second bracket. The real parts cancel and the imaginary terms add.",
-    "sha256": "3a3a973c8b0248178cfe87b70bd97acf5b201b95a839799ac203c6a7a2539e10"
+    "reason": "Prove both directions of the real number criterion using the imaginary part.",
+    "sha256": "37271e6ac7f713a144f9143b1942066ee8cb3b5a5357c036004c11281e254dbb"
   },
   "g12-ch2-ex2.4-q6-i": {
     "status": "repaired",
-    "reason": "Read the component that must vanish from the polar form. Its positive scale cannot cause the zero. Solve the angle equation by multiplying by six over π.",
-    "sha256": "acf13f16e747b4c3a8f839dee92d418d36ee6ddc15ba2ffe79c9b64504fcfc32"
+    "reason": "Evaluate powers 1 through 6 in order to establish the first real and imaginary powers.",
+    "sha256": "c981e09d9db5762bfdf7e6614e033ead738bcba442d263d3ba562e605b43eabf"
   },
   "g12-ch2-ex2.4-q6-ii": {
     "status": "repaired",
-    "reason": "Read the component that must vanish from the polar form. Its positive scale cannot cause the zero. Solve the angle equation by multiplying by six over π.",
-    "sha256": "30d95dfc5730cceda230fd7dc23027641d8f6d9247188a849d768cd7dc4661ac"
+    "reason": "Evaluate powers 1 through 6 in order to establish the first real and imaginary powers.",
+    "sha256": "3b0f8ba67a52252bbe34dc051e7f7e798e766cd0e5ad5a6c3d1f01b1cbdc1915"
   },
   "g12-ch2-ex2.4-q7-i": {
     "status": "repaired",
-    "reason": "To see which component vanishes, write the power as a real part plus an imaginary term. Its conjugate has the opposite imaginary coefficient.",
-    "sha256": "b387feaae73ca99a6dc7d4095cb5888aac9899eebd7f2d035dd8ebfbd24da5e5"
+    "reason": "Conjugate the entire difference of powers to show that its real part is zero.",
+    "sha256": "83ebb532a52748f3047f4c4868b6bd07f2c2b35a18b5255eac645f2c3809a902"
   },
   "g12-ch2-ex2.4-q7-ii": {
     "status": "repaired",
@@ -956,8 +956,8 @@
   },
   "g12-ch2-ex2.5-q7": {
     "status": "repaired",
-    "reason": "Pair each conjugate with its matching factor in Q. The squared modulus replaces that pair, leaving the other two factors. Factor Q from the three products. Conjugating a sum changes only the sign of its imaginary part, leaving its length unchanged.",
-    "sha256": "1c5de144cbcd93f2e67a89c30a84b24f2435c689445dffbdc5efcc85ed8ff38f"
+    "reason": "Factor out the product using conjugates, then independently expand the squared modulus.",
+    "sha256": "0830ebaeedd101754887a91976a9c73df2ffc74da1b6e1a558a4e165d35178ea"
   },
   "g12-ch2-ex2.5-q8": {
     "status": "repaired",
@@ -971,18 +971,18 @@
   },
   "g12-ch2-ex2.5-q10-i": {
     "status": "repaired",
-    "reason": "Choose positive x first. The product fixes the sign of y. Reversing both signs keeps the same square.",
-    "sha256": "25ee56b386cac2bb282b6fe009cbbed06328023a99ec5778f66d6d4cbb72e16a"
+    "reason": "Solve for squared components, pair their signs using 2xy and square both roots.",
+    "sha256": "d5412f34e4e0ccc816f3939f368fca5422dffd5ff73b0751e6fdffe215e9d3b6"
   },
   "g12-ch2-ex2.5-q10-ii": {
     "status": "repaired",
-    "reason": "Expand both cross terms. Match the real terms and then the coefficients of i with the given number. The modulus of the square equals the squared modulus of the root. Add and subtract the real-part equation to eliminate one unknown at a time. Choose positive x first. The product fixes the sign of y. Reversing both signs keeps the same square.",
-    "sha256": "7574763b58979e17d588e49bc66d174dff3d21917b0e2fea785a8ad1acc3a7dc"
+    "reason": "Solve for squared components, pair their signs using 2xy and square both roots.",
+    "sha256": "9fc5c2a5ec65e3ec98c20b2ea4cebd205902caf0a6947c443d7d3153549a44c2"
   },
   "g12-ch2-ex2.5-q10-iii": {
     "status": "repaired",
-    "reason": "Choose positive x first. The product fixes the sign of y. Reversing both signs keeps the same square.",
-    "sha256": "251889cef994912542b678c0c063526a6a2cd675b6f7090c6fe5c020df628a23"
+    "reason": "Solve for squared components, pair their signs using 2xy and square both roots.",
+    "sha256": "1df356c585b9093040dad8fcf3f26c111647ba955165cfe3c91f3e4d777f4164"
   },
   "g12-ch2-ex2.6-q1": {
     "status": "repaired",
@@ -1016,23 +1016,23 @@
   },
   "g12-ch2-ex2.6-q4-i": {
     "status": "repaired",
-    "reason": "Write the expression as a positive scale times the displacement from the centre. Subtract both coordinates of the centre, including their signs.",
-    "sha256": "a21b1d89de1ed44030fe8135ac9152792a760f1cdea99b1b53820dc5b2f5d538"
+    "reason": "Normalize the modulus equation before reading the centre and radius.",
+    "sha256": "92f4317359e2430bada3b7870df2c0764025c70cd560afc5e03f2d006a4f5900"
   },
   "g12-ch2-ex2.6-q4-ii": {
     "status": "repaired",
-    "reason": "Write the expression as a positive scale times the displacement from the centre. Subtract both coordinates of the centre, including their signs.",
-    "sha256": "83d0669e857fe2d90245a4f91af7c9236527d1bb29f3e272cf687040c3eb5424"
+    "reason": "Normalize the modulus equation before reading the centre and radius.",
+    "sha256": "4349c6c51e19b242411dc243aff3f16873ce0d9db39230275f70523f8f9d798c"
   },
   "g12-ch2-ex2.6-q4-iii": {
     "status": "repaired",
-    "reason": "Write the expression as a positive scale times the displacement from the centre. Subtract both coordinates of the centre, including their signs.",
-    "sha256": "63b345bd5fc7175f56310b799d55eaf94f63aa632bf3ca07bd94494cb1820d24"
+    "reason": "Normalize the modulus equation before reading the centre and radius.",
+    "sha256": "fec0566eda3af53aa335a13f2c940683f1f93dd3b2b6149fd8115c73788177c7"
   },
   "g12-ch2-ex2.6-q5-i": {
     "status": "repaired",
-    "reason": "The constant comes from the square of four minus the square of sixteen.",
-    "sha256": "ed27de6d7fe2f39ec1de193cc23d7e7cbaa897166fcf2b315204e513e4c1157f"
+    "reason": "Preserve both sides through substitution, rearrangement and squaring.",
+    "sha256": "fe2defd123ee1b673ae59a5cad8a314b4e687d4f5a07b694d4ee2714141b53d2"
   },
   "g12-ch2-ex2.6-q5-ii": {
     "status": "repaired",
@@ -1056,13 +1056,13 @@
   },
   "g12-ch2-ex2.7-q1-iv": {
     "status": "repaired",
-    "reason": "Division subtracts angles because dividing by a unit complex number reverses its rotation. Use twelfths to subtract.",
-    "sha256": "ecea1c04b80f792f8e77fa1f3e0c1fa9f271d01e0522535bee41399e013b168d"
+    "reason": "Use quadrant II for the numerator and subtract arguments in polar division.",
+    "sha256": "98cae7ddee7d2dde1c03c785d476e5e9379769526857434fb6144870cc7e12b4"
   },
   "g12-ch2-ex2.7-q2-i": {
     "status": "repaired",
-    "reason": "Multiply the two polar factors. The real and imaginary coefficients are exactly the cosine and sine addition formulas.",
-    "sha256": "b589aabb95ca9a389f18c8a525b6e002e2568d0df05f87a626b16ca420ebb7fa"
+    "reason": "Multiply polar forms by adding arguments and give the rectangular result.",
+    "sha256": "e6e0ebcbfd3531a05bf2651c2f5606b5498c57ef118cfbc86db6df5945274b3b"
   },
   "g12-ch2-ex2.7-q2-ii": {
     "status": "repaired",
@@ -1351,8 +1351,8 @@
   },
   "g12-ch2-example-2.17": {
     "status": "repaired",
-    "reason": "Choose the positive square root for u first. Divide the negative product by u to find v. Reversing both signs gives the second root.",
-    "sha256": "06d65d65ddabec4201f0735918be06e3a7bc098aea5714802f33379fb58776a5"
+    "reason": "Use the same component equations and sign check as Exercise 2.5 Q10.",
+    "sha256": "3c1e136f108e06451f60d1848aa8ebdee71a9b5bdf4bd3965e0fe95dafa90254"
   },
   "g12-ch2-example-2.18": {
     "status": "repaired",
@@ -1366,8 +1366,8 @@
   },
   "g12-ch2-example-2.20": {
     "status": "repaired",
-    "reason": "Read the two coordinate differences directly. Distance equal to two describes the boundary, which the strict inequality excludes.",
-    "sha256": "3d25c453f567cd9e1663931ecda93e83fbe352ed2e8823cb14e0da2d860eb0d1"
+    "reason": "Read the centre and radius from the modulus and exclude the boundary.",
+    "sha256": "adfb74c655ff1e046ad643d72f609e062ef155e067d87aac5d74325fcb66cc9d"
   },
   "g12-ch2-example-2.21": {
     "status": "repaired",

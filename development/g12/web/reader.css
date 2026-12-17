@@ -601,3 +601,12 @@ main[data-route^="g12-ch1-"] .case-links [aria-current],
 main[data-route^="g12-ch1-"] [data-case][aria-current]{border-inline-start:3px solid currentColor;padding-inline-start:.75rem}
 main[data-route^="g12-ch1-"] .vp-panel[data-mode="detailed"] .answer{margin-inline:-.5rem;padding-inline:.5rem}
 main[data-route^="g12-ch1-"] .answer .katex-display>.katex>.katex-html{white-space:normal}
+
+/* The labelled operands jump to their working within one printed question. */
+.complex-parts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+.complex-parts button{display:flex;align-items:center;gap:.42rem;min-height:44px;max-width:100%;padding:.3rem .55rem;cursor:pointer;text-align:start;color:var(--text-navigation);font:inherit;background:var(--bond-tint);border:1px solid var(--bond-border);border-radius:.6rem}
+.complex-parts .step,.complex-parts p{margin:0;min-width:0}
+.complex-part{scroll-margin-top:6rem}
+.complex-part+.complex-part{margin-top:1.2rem;border-top:2px solid var(--bond-border);padding-top:.8rem}
+.answer [data-part]{display:flex;align-items:center;gap:.6rem}
+.answer [data-part] .step{flex:1;min-width:0}

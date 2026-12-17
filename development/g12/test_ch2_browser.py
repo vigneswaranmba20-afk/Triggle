@@ -25,6 +25,35 @@ def check_layout(page):
 
 
 
+def check_grouped_questions(page, lang):
+    for ex, number, parts, slot, count, following in (
+            ('2.2', 1, 6, 1, 4, '2-i'), ('2.4', 5, 2, 9, 13, '6-i')):
+        parent = f'g12-ch2-ex{ex}-q{number}'
+        page.evaluate('location.hash="chapter-2"')
+        tile = page.locator(f'a[href="#ex-{ex}"]')
+        expect(tile.locator('small')).to_have_text(f'{count} ' + ('items' if lang == 'en' else 'வினாக்கள்'))
+        tile.tap()
+        expect(page.locator('.exercise-grid a')).to_have_count(count)
+        entry = page.locator(f'.exercise-grid a[href^="#{parent}-"]')
+        expect(entry).to_have_count(1)
+        entry.tap()
+        expect(page.locator('.question-heading h1')).to_have_text(('Question ' if lang == 'en' else 'வினா ') + str(number))
+        expect(page.locator('.question-position')).to_have_text(f'{slot} / {count}')
+        expect(page.locator('.prompt > .step')).to_have_count(1)
+        ids = [f'{parent}-{label}' for label in ('i','ii','iii','iv','v','vi')[:parts]]
+        for mode in ('exam', 'detailed'):
+            page.locator(f'.vp-toggle [data-mode="{mode}"]').tap()
+            assert page.locator('.complex-part').evaluate_all('nodes=>nodes.map(n=>n.id)') == ['part-'+rid for rid in ids]
+            assert page.locator('.answer [data-part]').evaluate_all('nodes=>nodes.map(n=>n.dataset.part)') == ids
+            page.locator('.complex-parts button').last.tap()
+            expect(page.locator('.complex-part').last).to_be_focused()
+        page.locator('.nav a.next').last.tap()
+        expect(page.locator('main')).to_have_attribute('data-route', f'g12-ch2-ex{ex}-q{following}')
+        expect(page.locator('.question-position')).to_have_text(f'{slot+1} / {count}')
+        page.locator('.nav-top a').first.tap()
+        expect(page.locator('main')).to_have_attribute('data-route', ids[0])
+
+
 def check_prism(page, ctx, url):
     """Validate the actual Grade 12 page, no preloading, exact source and cleanup."""
     requests = []
@@ -146,6 +175,7 @@ def run(build, shots):
             for lang in ['en', 'ta']:
                 if p.locator('html').get_attribute('lang') != lang:
                     p.locator('#language').tap()
+                check_grouped_questions(p, lang)
                 for r in rows:
                     p.evaluate('(id) => location.hash = id', r['id'])
                     p.wait_for_function('(id) => document.querySelector("main").dataset.route === id', arg=r['id'])

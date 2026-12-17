@@ -25633,21 +25633,21 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Find the power by reducing the exponent.",
-        "ta": "அடுக்கை நான்கால் வகுத்து வரும் மீதியைக் கொண்டு மதிப்பைக் காண்க.",
+        "en": "Reduce the power using the four-term cycle.",
+        "ta": "நான்கு அடுக்குகள் கொண்ட சுழற்சியைப் பயன்படுத்திச் சுருக்குக.",
         "math": [
-          "i^4=1",
-          "59=4\\cdot14+3",
-          "i^{59}=i^3=-i"
+          "i^4=1,\\quad 59=4\\cdot14+3",
+          "i^{59}=i^{4\\cdot14+3}",
+          "=(i^4)^{14}i^3=-i"
         ]
       },
       {
         "m": 1,
-        "en": "Multiply to check the reciprocal, then add.",
-        "ta": "பெருக்கித் தலைகீழியை உறுதிசெய்த பின் கூட்டுக.",
+        "en": "Substitute the value in the denominator, then add.",
+        "ta": "பகுதியில் மதிப்பைப் பிரதியிட்டுப் பின் கூட்டுக.",
         "math": [
-          "(-i)i=-i^2=1\\quad\\Longrightarrow\\quad\\frac{1}{-i}=i",
-          "i^{59}+\\frac{1}{i^{59}}=-i+i=0"
+          "\\dfrac{1}{i^{59}}=\\dfrac{1}{-i}=i",
+          "i^{59}+\\dfrac{1}{i^{59}}=-i+i=0"
         ]
       }
     ]
@@ -25933,29 +25933,37 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "For real x and y, collect the real and imaginary components in each expression.",
-        "ta": "x மற்றும் y மெய்யெண்கள் எனக் கொண்டு, இரு கோவைகளிலும் மெய்ப்பகுதியையும் கற்பனைப் பகுதியையும் தனித்தனியே தொகுக்கவும்.",
+        "en": "For real x and y, expand the two equal expressions and collect like terms.",
+        "ta": "x, y மெய்யெண்கள் எனக் கொண்டு இரு சமமான கோவைகளையும் விரித்து ஒத்த உறுப்புகளைத் தொகுக்க.",
         "math": [
-          "x,y\\in\\mathbb{R}",
-          "z_1=(3x-2y+5)+i(-x+y+2)",
-          "z_2=(2x-y+3)+i(2y+2)"
+          "x,y\\in\\mathbb R,\\qquad z_1=z_2",
+          "z_1=(3-i)x-(2-i)y+2i+5",
+          "=3x-ix-2y+iy+2i+5",
+          "=(3x-2y+5)+i(-x+y+2)",
+          "z_2=2x+(-1+2i)y+3+2i",
+          "=2x-y+2iy+3+2i",
+          "=(2x-y+3)+i(2y+2)"
         ]
       },
       {
         "m": 1,
-        "en": "Equate corresponding components and simplify.",
-        "ta": "ஒத்த பகுதிகளைச் சமப்படுத்திச் சுருக்குக.",
+        "en": "Equate the real parts first, then the imaginary parts.",
+        "ta": "முதலில் மெய்ப்பகுதிகளையும் பின்னர் கற்பனைப் பகுதிகளையும் சமப்படுத்துக.",
         "math": [
-          "\\begin{aligned}3x-2y+5&=2x-y+3\\\\-x+y+2&=2y+2\\end{aligned}",
-          "x-y=-2,\\quad x+y=0"
+          "3x-2y+5=2x-y+3",
+          "x-y=-2\\qquad(1)",
+          "-x+y+2=2y+2",
+          "x+y=0\\qquad(2)"
         ]
       },
       {
         "m": 1,
-        "en": "Add the two equations to find x, then use x plus y equals zero to find y.",
-        "ta": "இரு சமன்பாடுகளையும் கூட்டி x-ஐக் காண்க. பின் x மற்றும் y-இன் கூடுதல் பூச்சியம் என்பதைப் பயன்படுத்தி y-ஐக் காண்க.",
+        "en": "Add (1) and (2) to eliminate y. Substitute x in (2).",
+        "ta": "(1), (2) ஆகியவற்றைக் கூட்டி y-ஐ நீக்குக. (2)-இல் x-இன் மதிப்பைப் பிரதியிடுக.",
         "math": [
-          "2x=-2\\quad\\Longrightarrow\\quad x=-1,\\quad y=1"
+          "(x-y)+(x+y)=-2+0",
+          "2x=-2\\ \\Rightarrow\\ x=-1",
+          "-1+y=0\\ \\Rightarrow\\ y=1"
         ]
       }
     ]
@@ -30067,9 +30075,9 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-ex2.3-q2-i": {
     "diagram": null,
-    "planEn": "Let L and R denote the left and right sides. The left side takes the sum first. The right side scales the addends separately.",
+    "planEn": "On the LHS, add before multiplying. On the RHS, multiply each addend separately and then add the products.",
     "checkEn": "The imaginary coefficient gives the same arithmetic in both orders because «3(-7+4)=-21+12=-9». In each order only the term with real part five contributes to the real part.",
-    "planTa": "L, R முறையே இடப்பக்கத்தையும் வலப்பக்கத்தையும் குறிக்கட்டும். இடப்பக்கத்தில் முதலில் கூட்டுக. வலப்பக்கத்தில் கூட்டப்பட வேண்டிய எண்களைத் தனித்தனியே பெருக்குக.",
+    "planTa": "இடப்பக்கத்தில் (LHS) முதலில் கூட்டிப் பின் பெருக்குக. வலப்பக்கத்தில் (RHS) ஒவ்வோர் உறுப்பையும் தனித்தனியே பெருக்கிப் பின் கூட்டுக.",
     "checkTa": "«3(-7+4)=-21+12=-9» என்பதால் இரு முறைகளிலும் கற்பனைப் பகுதியின் கெழு ஒன்றே. இரு முறைகளிலும் மெய்ப்பகுதி ஐந்து கொண்ட உறுப்பு மட்டுமே மெய்ப்பகுதிக்குப் பங்களிக்கிறது.",
     "steps": [
       {
@@ -30077,8 +30085,8 @@ window.SocratesGrade12 = {
         "en": "Add the last two numbers before multiplying by three.",
         "ta": "இறுதி இரு எண்களையும் கூட்டிப் பின் மூன்றால் பெருக்குக.",
         "math": [
-          "z_2+z_3=-7i+(5+4i)=5-3i",
-          "L=3(5-3i)=15-9i"
+          "\\mathrm{LHS}=3(-7i+5+4i)",
+          "=3(5-3i)=15-9i"
         ]
       },
       {
@@ -30086,8 +30094,9 @@ window.SocratesGrade12 = {
         "en": "Multiply each addend by three, add the products and compare.",
         "ta": "கூட்டப்பட வேண்டிய ஒவ்வோர் எண்ணையும் மூன்றால் பெருக்குக. பெருக்கற்பலன்களைக் கூட்டி ஒப்பிடுக.",
         "math": [
-          "z_1z_2=-21i,\\quad z_1z_3=15+12i",
-          "R=-21i+(15+12i)=15-9i=L"
+          "\\mathrm{RHS}=3(-7i)+3(5+4i)",
+          "=-21i+15+12i=15-9i",
+          "\\therefore\\ \\mathrm{LHS}=\\mathrm{RHS}"
         ]
       }
     ]
@@ -33224,8 +33233,10 @@ window.SocratesGrade12 = {
         "en": "For real z the imaginary coefficient is zero, so its conjugate equals z.",
         "ta": "z மெய்யெண் எனில் கற்பனைப் பகுதியின் கெழு பூச்சியம். எனவே அதன் இணைக் கலப்பெண் z-க்குச் சமம்.",
         "math": [
-          "z=x+iy,\\quad \\bar z=x-iy",
-          "z\\in\\mathbb R\\Longrightarrow y=0\\Longrightarrow z=\\bar z=x"
+          "z=x+iy,\\quad x,y\\in\\mathbb R",
+          "\\bar z=x-iy",
+          "z\\in\\mathbb R\\ \\Rightarrow\\ y=0",
+          "\\therefore\\ z=\\bar z=x"
         ]
       },
       {
@@ -33233,8 +33244,9 @@ window.SocratesGrade12 = {
         "en": "Conversely, equate z to its conjugate and show its imaginary coefficient vanishes.",
         "ta": "மறுதிசையில், z-ஐ அதன் இணைக் கலப்பெண்ணுக்குச் சமப்படுத்திக் கற்பனைப் பகுதியின் கெழு பூச்சியம் என நிறுவுக.",
         "math": [
-          "z=\\bar z\\Longrightarrow x+iy=x-iy",
-          "2iy=0\\Longrightarrow y=0\\Longrightarrow z=x\\in\\mathbb R"
+          "z=\\bar z\\ \\Rightarrow\\ x+iy=x-iy",
+          "2iy=0\\ \\Rightarrow\\ y=0",
+          "\\therefore\\ z=x\\in\\mathbb R"
         ]
       }
     ]
@@ -33252,8 +33264,8 @@ window.SocratesGrade12 = {
         "ta": "z-ஐ அதன் இணைக் கலப்பெண்ணுடன் கூட்டி இரண்டால் வகுக்கவும்.",
         "math": [
           "z=x+iy,\\quad\\bar z=x-iy",
-          "z+\\bar z=(x+iy)+(x-iy)=2x",
-          "\\frac{z+\\bar z}{2}=x=\\operatorname{Re}(z)"
+          "\\dfrac{z+\\bar z}{2}=\\dfrac{(x+iy)+(x-iy)}{2}",
+          "=\\dfrac{2x}{2}=x=\\operatorname{Re}(z)"
         ]
       },
       {
@@ -33261,82 +33273,100 @@ window.SocratesGrade12 = {
         "en": "Subtract the conjugate from z, then divide by twice i.",
         "ta": "z-லிருந்து அதன் இணைக் கலப்பெண்ணைக் கழித்து இரண்டு i-ஆல் வகுக்கவும்.",
         "math": [
-          "z-\\bar z=(x+iy)-(x-iy)=2iy",
-          "\\frac{z-\\bar z}{2i}=y=\\operatorname{Im}(z)"
+          "\\dfrac{z-\\bar z}{2i}=\\dfrac{(x+iy)-(x-iy)}{2i}",
+          "=\\dfrac{2iy}{2i}=y=\\operatorname{Im}(z)"
         ]
       }
     ]
   },
   "g12-ch2-ex2.4-q6-i": {
     "diagram": null,
-    "planEn": "The base has modulus two and argument pi over six. Raising the number to a positive integer power raises the modulus to that power and multiplies the argument by the exponent.",
-    "checkEn": "Direct multiplication gives «w^3=8i», so «w^6=(8i)^2=-64». A negative real result still meets the real-number condition.",
-    "planTa": "அடிமானத்தின் மட்டு இரண்டு, வீச்சு பை வகுத்தல் ஆறு. மிகை முழு எண்ணை அடுக்காக இடும்போது மட்டும் அடுக்காகும். கோணம் அந்த முழு எண்ணால் பெருக்கப்படும்.",
-    "checkTa": "நேரடிப் பெருக்கல் «w^3=8i» கொடுப்பதால் «w^6=(8i)^2=-64». கிடைத்த குறை மதிப்பும் மெய்யெண்ணே.",
+    "planEn": "Write the base in polar form. Each multiplication by the base doubles the modulus and adds the same angle. Try positive exponents in order so that no smaller solution is missed.",
+    "checkEn": "The sixth power is the square of the third. Its negative sign is consistent with squaring a purely imaginary number. «(8i)^2=-64»",
+    "planTa": "அடிமானத்தைத் துருவ வடிவில் எழுதுக. ஒவ்வொரு முறையும் அடிமானத்தால் பெருக்கும்போது மட்டு இரட்டிப்பாகும். கோணத்துடன் அதே கோணம் மீண்டும் சேரும். சிறிய தீர்வு எதையும் தவறவிடாமல் இருக்க மிகை முழு எண்களை வரிசையாகப் பிரதியிடுக.",
+    "checkTa": "ஆறாம் அடுக்கு மூன்றாம் அடுக்கின் வர்க்கம். முழுவதும் கற்பனை எண்ணை வர்க்கப்படுத்துவதால் எதிர்ம மெய்யெண் கிடைக்கிறது. «(8i)^2=-64»",
     "steps": [
       {
         "m": 1,
         "en": "Write the base in polar form and apply De Moivre’s theorem.",
         "ta": "அடிமானத்தைத் துருவ வடிவில் எழுதி டி மாய்வரின் தேற்றத்தைப் பயன்படுத்துக.",
         "math": [
-          "w=\\sqrt{3}+i",
-          "w=2\\left(\\cos\\frac\\pi6+i\\sin\\frac\\pi6\\right)",
-          "\\theta=\\frac{n\\pi}{6}",
-          "w^n=2^n(\\cos\\theta+i\\sin\\theta)"
+          "w=\\sqrt3+i",
+          "=2\\left[\\cos\\dfrac{\\pi}{6}+i\\sin\\dfrac{\\pi}{6}\\right]",
+          "w^n=2^n\\left[\\cos\\dfrac{n\\pi}{6}+i\\sin\\dfrac{n\\pi}{6}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "Set the imaginary coefficient to zero and solve for the exponent.",
-        "ta": "கற்பனைப் பகுதியின் கெழுவைப் பூச்சியமாக்கி அடுக்கைக் காண்க.",
+        "en": "Substitute the positive integers from 1 to 6 in order.",
+        "ta": "1 முதல் 6 வரை மிகை முழு எண்களை வரிசையாகப் பிரதியிடுக.",
         "math": [
-          "\\sin\\theta=0\\iff \\theta=k\\pi",
-          "n=6k,\\quad k\\in\\mathbb Z"
+          "n=1:\\quad w=2\\left[\\cos\\dfrac{\\pi}{6}+i\\sin\\dfrac{\\pi}{6}\\right]",
+          "=\\sqrt3+i",
+          "n=2:\\quad w^2=4\\left[\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}\\right]",
+          "=2+2\\sqrt3\\,i",
+          "n=3:\\quad w^3=8\\left[\\cos\\dfrac{\\pi}{2}+i\\sin\\dfrac{\\pi}{2}\\right]",
+          "=8i",
+          "n=4:\\quad w^4=16\\left[\\cos\\dfrac{2\\pi}{3}+i\\sin\\dfrac{2\\pi}{3}\\right]",
+          "=-8+8\\sqrt3\\,i",
+          "n=5:\\quad w^5=32\\left[\\cos\\dfrac{5\\pi}{6}+i\\sin\\dfrac{5\\pi}{6}\\right]",
+          "=-16\\sqrt3+16i",
+          "n=6:\\quad w^6=64[\\cos\\pi+i\\sin\\pi]",
+          "=-64"
         ]
       },
       {
         "m": 1,
-        "en": "Choose the smallest positive integer allowed by the condition.",
-        "ta": "நிபந்தனையை நிறைவு செய்யும் மீச்சிறு மிகை முழு எண்ணைத் தேர்ந்தெடுக்கவும்.",
+        "en": "Both parts are nonzero for 1, 2, 4 and 5. The third power is purely imaginary. The sixth is the first real power.",
+        "ta": "1, 2, 4, 5 ஆகிய அடுக்குகளில் இரு பகுதிகளும் பூச்சியமற்றவை. மூன்றாம் அடுக்கு முழுவதும் கற்பனை எண். ஆறாம் அடுக்கில்தான் முதலில் மெய்யெண் கிடைக்கிறது.",
         "math": [
-          "n>0\\Longrightarrow k\\ge1,\\quad n_{\\min}=6"
+          "w^6=-64\\in\\mathbb R,\\quad n_{\\min}=6"
         ]
       }
     ]
   },
   "g12-ch2-ex2.4-q6-ii": {
     "diagram": null,
-    "planEn": "A purely imaginary result has a zero real part. The modulus of this power is positive, so a zero cosine leaves a nonzero imaginary term.",
+    "planEn": "Write the base in polar form. Each multiplication by the base doubles the modulus and adds the same angle. Try positive exponents in order so that no smaller solution is missed.",
     "checkEn": "The first power has nonzero real part, and «w^2=2+2i\\sqrt3» still has a real part. The next power is «w^3=8i», confirming that three is the least exponent.",
-    "planTa": "முழுவதும் கற்பனை எண்ணின் மெய்ப்பகுதி பூச்சியம். இந்த அடுக்கின் மட்டு மிகை; எனவே கொசைன் பூச்சியமாகும்போது பூச்சியமற்ற கற்பனை உறுப்பு எஞ்சும்.",
+    "planTa": "அடிமானத்தைத் துருவ வடிவில் எழுதுக. ஒவ்வொரு முறையும் அடிமானத்தால் பெருக்கும்போது மட்டு இரட்டிப்பாகும். கோணத்துடன் அதே கோணம் மீண்டும் சேரும். சிறிய தீர்வு எதையும் தவறவிடாமல் இருக்க மிகை முழு எண்களை வரிசையாகப் பிரதியிடுக.",
     "checkTa": "முதல் அடுக்கின் மெய்ப்பகுதி பூச்சியமற்றது. «w^2=2+2i\\sqrt3» என்பதிலும் மெய்ப்பகுதி உள்ளது. அடுத்த அடுக்கு «w^3=8i» என்பதால், மீச்சிறு அடுக்கு மூன்று என்பது உறுதியாகிறது.",
     "steps": [
       {
         "m": 1,
-        "en": "Write the polar power and identify its real coefficient.",
-        "ta": "அடுக்கைத் துருவ வடிவில் எழுதி அதன் மெய்ப்பகுதியைக் கண்டறிக.",
+        "en": "Write the base in polar form and apply De Moivre’s theorem.",
+        "ta": "அடிமானத்தைத் துருவ வடிவில் எழுதி டி மாய்வரின் தேற்றத்தைப் பயன்படுத்துக.",
         "math": [
-          "w=\\sqrt{3}+i",
-          "w=2\\left(\\cos\\frac\\pi6+i\\sin\\frac\\pi6\\right)",
-          "\\theta=\\frac{n\\pi}{6}",
-          "w^n=2^n(\\cos\\theta+i\\sin\\theta)"
+          "w=\\sqrt3+i",
+          "=2\\left[\\cos\\dfrac{\\pi}{6}+i\\sin\\dfrac{\\pi}{6}\\right]",
+          "w^n=2^n\\left[\\cos\\dfrac{n\\pi}{6}+i\\sin\\dfrac{n\\pi}{6}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "Set the cosine factor to zero and solve for the exponent.",
-        "ta": "கொசைன் காரணியைப் பூச்சியமாக்கி அடுக்கைக் காண்க.",
+        "en": "Substitute the positive integers from 1 to 6 in order.",
+        "ta": "1 முதல் 6 வரை மிகை முழு எண்களை வரிசையாகப் பிரதியிடுக.",
         "math": [
-          "\\cos\\theta=0\\iff \\theta=(2k+1)\\frac\\pi2",
-          "n=3(2k+1),\\quad k\\in\\mathbb Z"
+          "n=1:\\quad w=2\\left[\\cos\\dfrac{\\pi}{6}+i\\sin\\dfrac{\\pi}{6}\\right]",
+          "=\\sqrt3+i",
+          "n=2:\\quad w^2=4\\left[\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}\\right]",
+          "=2+2\\sqrt3\\,i",
+          "n=3:\\quad w^3=8\\left[\\cos\\dfrac{\\pi}{2}+i\\sin\\dfrac{\\pi}{2}\\right]",
+          "=8i",
+          "n=4:\\quad w^4=16\\left[\\cos\\dfrac{2\\pi}{3}+i\\sin\\dfrac{2\\pi}{3}\\right]",
+          "=-8+8\\sqrt3\\,i",
+          "n=5:\\quad w^5=32\\left[\\cos\\dfrac{5\\pi}{6}+i\\sin\\dfrac{5\\pi}{6}\\right]",
+          "=-16\\sqrt3+16i",
+          "n=6:\\quad w^6=64[\\cos\\pi+i\\sin\\pi]",
+          "=-64"
         ]
       },
       {
         "m": 1,
-        "en": "Choose the smallest positive exponent from the odd multiples of three.",
-        "ta": "மூன்றின் ஒற்றைப்படை மடங்குகளில் மீச்சிறு மிகை அடுக்கைத் தேர்ந்தெடுக்கவும்.",
+        "en": "Both parts are nonzero for 1, 2, 4 and 5. The sixth power is real. The third is the first purely imaginary power.",
+        "ta": "1, 2, 4, 5 ஆகிய அடுக்குகளில் இரு பகுதிகளும் பூச்சியமற்றவை. ஆறாம் அடுக்கு மெய்யெண். மூன்றாம் அடுக்கில்தான் முதலில் முழுவதும் கற்பனை எண் கிடைக்கிறது.",
         "math": [
-          "k=0\\Longrightarrow n_{\\min}=3"
+          "w^3=8i,\\quad n_{\\min}=3"
         ]
       }
     ]
@@ -33344,33 +33374,36 @@ window.SocratesGrade12 = {
   "g12-ch2-ex2.4-q7-i": {
     "diagram": null,
     "planEn": "Conjugation distributes over subtraction and commutes with an integer power. The two power terms therefore remain conjugates.",
-    "checkEn": "Squaring gives «a^2=1+4i\\sqrt3». The odd-indexed binomial terms of its fifth power give «\\operatorname{Im}(a^{10})=7316\\sqrt3», so the difference is nonzero and equals «z=14632i\\sqrt3».",
+    "checkEn": "If «Z=x+iy» with real x and y, then «\\overline{Z}=-Z» gives «x-iy=-x-iy». Hence «x=-x», which forces the real part to vanish.",
     "planTa": "இணைக் கலப்பெண் காணும் செயல் கழித்தலில் பங்கீட்டுப் பண்பையும் முழு எண் அடுக்கில் அடுக்குப் பண்பையும் நிறைவு செய்கிறது. ஆகவே இரு அடுக்குகளும் ஒன்றுக்கொன்று இணைக் கலப்பெண்கள்.",
-    "checkTa": "வர்க்கப்படுத்தினால் «a^2=1+4i\\sqrt3» கிடைக்கும். அதன் ஐந்தாம் அடுக்கின் ஒற்றைப்படைக் குறியீடு கொண்ட ஈருறுப்பு உறுப்புகள் «\\operatorname{Im}(a^{10})=7316\\sqrt3» என்பதைத் தருகின்றன. எனவே வேறுபாடு பூச்சியமற்றது. அது «z=14632i\\sqrt3».",
+    "checkTa": "x, y மெய்யெண்களாகவும் «Z=x+iy» எனவும் கொள்க. «\\overline{Z}=-Z» என்பதால் «x-iy=-x-iy». எனவே «x=-x». இதனால் மெய்ப்பகுதி பூச்சியமாகும்.",
     "steps": [
       {
         "m": 1,
-        "en": "Name the conjugate bases and write their power difference.",
-        "ta": "இணைக் கலப்பெண் அடிமானங்களைக் குறித்து அவற்றின் அடுக்குகளின் வேறுபாட்டை எழுதுக.",
+        "en": "Name the difference of the two powers.",
+        "ta": "இரு அடுக்குகளின் வேறுபாட்டை Z என்க.",
         "math": [
-          "a=2+i\\sqrt3,\\quad\\bar a=2-i\\sqrt3",
-          "z=a^{10}-\\bar a^{10}"
+          "Z=(2+i\\sqrt3)^{10}-(2-i\\sqrt3)^{10}"
         ]
       },
       {
         "m": 1,
-        "en": "Conjugate the difference and observe that the two powers swap places.",
-        "ta": "வேறுபாட்டின் இணைக் கலப்பெண்ணைக் காண்க. இரு அடுக்குகளும் இடம் மாறுவதைக் கவனிக்கவும்.",
+        "en": "Take the conjugate. The two powers exchange places.",
+        "ta": "இணைக் கலப்பெண்ணைக் காண்க. இரு அடுக்குகளும் இடம் மாறுகின்றன.",
         "math": [
-          "\\bar z=\\bar a^{10}-a^{10}=-z"
+          "\\overline{Z}=\\overline{(2+i\\sqrt3)^{10}-(2-i\\sqrt3)^{10}}",
+          "=(2-i\\sqrt3)^{10}-(2+i\\sqrt3)^{10}",
+          "=-[(2+i\\sqrt3)^{10}-(2-i\\sqrt3)^{10}]",
+          "=-Z"
         ]
       },
       {
         "m": 1,
-        "en": "Add the result to its conjugate to show the real part is zero.",
-        "ta": "கிடைத்த எண்ணையும் அதன் இணைக் கலப்பெண்ணையும் கூட்டி மெய்ப்பகுதி பூச்சியம் என நிறுவுக.",
+        "en": "The real part vanishes, so the difference is purely imaginary.",
+        "ta": "மெய்ப்பகுதி பூச்சியம். எனவே வேறுபாடு முழுவதும் கற்பனை எண்.",
         "math": [
-          "2\\operatorname{Re}(z)=z+\\bar z=0"
+          "\\operatorname{Re}(Z)=\\dfrac{Z+\\overline{Z}}{2}",
+          "=\\dfrac{Z-Z}{2}=0"
         ]
       }
     ]
@@ -37274,30 +37307,34 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Write the root in rectangular form and compare the components after squaring.",
-        "ta": "மூலத்தைச் செவ்வக வடிவில் எழுதி வர்க்கப்படுத்திய பின் ஒத்த பகுதிகளை ஒப்பிடுக.",
+        "en": "Write a root as «w=x+iy» and compare parts after squaring.",
+        "ta": "ஒரு மூலத்தை «w=x+iy» என எழுதி வர்க்கப்படுத்தி ஒத்த பகுதிகளை ஒப்பிடுக.",
         "math": [
           "w^2=4+3i",
-          "w=x+iy,\\quad w^2=(x^2-y^2)+2xyi",
+          "w^2=(x^2-y^2)+2xyi",
           "x^2-y^2=4,\\quad 2xy=3"
         ]
       },
       {
         "m": 1,
-        "en": "Use the modulus of the radicand and solve for the squared components.",
-        "ta": "வர்க்கமூலத்திற்குள் உள்ள எண்ணின் மட்டைப் பயன்படுத்திப் பகுதிகளின் வர்க்கங்களைக் காண்க.",
+        "en": "Use the modulus. Add and subtract the real-part equation.",
+        "ta": "மட்டு மதிப்பைக் காண்க. மெய்ப்பகுதிச் சமன்பாட்டைக் கூட்டியும் கழித்தும் தீர்க்க.",
         "math": [
-          "x^2+y^2=|4+3i|=5",
-          "x^2=\\frac92,\\quad y^2=\\frac12"
+          "x^2+y^2=|w|^2=|w^2|",
+          "=|4+3i|=\\sqrt{16+9}=5",
+          "x^2=\\dfrac{5+4}2=\\dfrac92",
+          "y^2=\\dfrac{5-4}2=\\dfrac12"
         ]
       },
       {
         "m": 1,
-        "en": "Choose a positive real component and a positive imaginary coefficient, then include the opposite root.",
-        "ta": "மிகை மெய்ப்பகுதியையும் மிகை கற்பனைப் பகுதியின் கெழுவையும் தேர்ந்தெடுத்து எதிர்க்குறி கொண்ட மூலத்தையும் சேர்க்கவும்.",
+        "en": "For «x>0», «2xy=3» gives «y>0». Reverse both signs together for the other root.",
+        "ta": "«x>0» எனில் «2xy=3» என்பதால் «y>0». மற்றொரு மூலத்தைப் பெற இரு குறிகளையும் ஒரே நேரத்தில் மாற்றுக.",
         "math": [
-          "x=\\frac3{\\sqrt2},\\quad y=\\frac1{\\sqrt2}",
-          "w=\\pm\\left(\\frac3{\\sqrt2}+\\frac{i}{\\sqrt2}\\right)"
+          "x=\\dfrac3{\\sqrt2},\\quad y=\\dfrac1{\\sqrt2}",
+          "w=\\pm\\dfrac{3+i}{\\sqrt2}",
+          "\\left(\\pm\\dfrac{3+i}{\\sqrt2}\\right)^2=\\dfrac{9+6i-1}{2}",
+          "=4+3i"
         ]
       }
     ]
@@ -37316,30 +37353,34 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Write the root in rectangular form and compare the components after squaring.",
-        "ta": "மூலத்தைச் செவ்வக வடிவில் எழுதி வர்க்கப்படுத்திய பின் ஒத்த பகுதிகளை ஒப்பிடுக.",
+        "en": "Write a root as «w=x+iy» and compare parts after squaring.",
+        "ta": "ஒரு மூலத்தை «w=x+iy» என எழுதி வர்க்கப்படுத்தி ஒத்த பகுதிகளை ஒப்பிடுக.",
         "math": [
           "w^2=-6+8i",
-          "w=x+iy,\\quad w^2=(x^2-y^2)+2xyi",
+          "w^2=(x^2-y^2)+2xyi",
           "x^2-y^2=-6,\\quad 2xy=8"
         ]
       },
       {
         "m": 1,
-        "en": "Use the modulus of the radicand and solve for the squared components.",
-        "ta": "வர்க்கமூலத்திற்குள் உள்ள எண்ணின் மட்டைப் பயன்படுத்திப் பகுதிகளின் வர்க்கங்களைக் காண்க.",
+        "en": "Use the modulus. Add and subtract the real-part equation.",
+        "ta": "மட்டு மதிப்பைக் காண்க. மெய்ப்பகுதிச் சமன்பாட்டைக் கூட்டியும் கழித்தும் தீர்க்க.",
         "math": [
-          "x^2+y^2=|-6+8i|=10",
-          "x^2=2,\\quad y^2=8"
+          "x^2+y^2=|w|^2=|w^2|",
+          "=|-6+8i|=\\sqrt{36+64}=10",
+          "x^2=\\dfrac{10-6}2=2",
+          "y^2=\\dfrac{10+6}2=8"
         ]
       },
       {
         "m": 1,
-        "en": "Choose a positive real component and a positive imaginary coefficient, then include the opposite root.",
-        "ta": "மிகை மெய்ப்பகுதியையும் மிகை கற்பனைப் பகுதியின் கெழுவையும் தேர்ந்தெடுத்து எதிர்க்குறி கொண்ட மூலத்தையும் சேர்க்கவும்.",
+        "en": "For «x>0», «2xy=8» gives «y>0». Reverse both signs together for the other root.",
+        "ta": "«x>0» எனில் «2xy=8» என்பதால் «y>0». மற்றொரு மூலத்தைப் பெற இரு குறிகளையும் ஒரே நேரத்தில் மாற்றுக.",
         "math": [
           "x=\\sqrt2,\\quad y=2\\sqrt2",
-          "w=\\pm(\\sqrt2+2i\\sqrt2)"
+          "w=\\pm\\sqrt2(1+2i)",
+          "(\\pm\\sqrt2(1+2i))^2=2(1+4i-4)",
+          "=-6+8i"
         ]
       }
     ]
@@ -37353,30 +37394,34 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Write the root in rectangular form and compare the components after squaring.",
-        "ta": "மூலத்தைச் செவ்வக வடிவில் எழுதி வர்க்கப்படுத்திய பின் ஒத்த பகுதிகளை ஒப்பிடுக.",
+        "en": "Write a root as «w=x+iy» and compare parts after squaring.",
+        "ta": "ஒரு மூலத்தை «w=x+iy» என எழுதி வர்க்கப்படுத்தி ஒத்த பகுதிகளை ஒப்பிடுக.",
         "math": [
           "w^2=-5-12i",
-          "w=x+iy,\\quad w^2=(x^2-y^2)+2xyi",
+          "w^2=(x^2-y^2)+2xyi",
           "x^2-y^2=-5,\\quad 2xy=-12"
         ]
       },
       {
         "m": 1,
-        "en": "Use the modulus of the radicand and solve for the squared components.",
-        "ta": "வர்க்கமூலத்திற்குள் உள்ள எண்ணின் மட்டைப் பயன்படுத்திப் பகுதிகளின் வர்க்கங்களைக் காண்க.",
+        "en": "Use the modulus. Add and subtract the real-part equation.",
+        "ta": "மட்டு மதிப்பைக் காண்க. மெய்ப்பகுதிச் சமன்பாட்டைக் கூட்டியும் கழித்தும் தீர்க்க.",
         "math": [
-          "x^2+y^2=|-5-12i|=13",
-          "x^2=4,\\quad y^2=9"
+          "x^2+y^2=|w|^2=|w^2|",
+          "=|-5-12i|=\\sqrt{25+144}=13",
+          "x^2=\\dfrac{13-5}2=4",
+          "y^2=\\dfrac{13+5}2=9"
         ]
       },
       {
         "m": 1,
-        "en": "Choose a positive real component and a negative imaginary coefficient, then include the opposite root.",
-        "ta": "மிகை மெய்ப்பகுதியையும் குறை கற்பனைப் பகுதியின் கெழுவையும் தேர்ந்தெடுத்து எதிர்க்குறி கொண்ட மூலத்தையும் சேர்க்கவும்.",
+        "en": "For «x>0», «2xy=-12» gives «y<0». Reverse both signs together for the other root.",
+        "ta": "«x>0» எனில் «2xy=-12» என்பதால் «y<0». மற்றொரு மூலத்தைப் பெற இரு குறிகளையும் ஒரே நேரத்தில் மாற்றுக.",
         "math": [
           "x=2,\\quad y=-3",
-          "w=\\pm(2-3i)"
+          "w=\\pm(2-3i)",
+          "(\\pm(2-3i))^2=4-12i-9",
+          "=-5-12i"
         ]
       }
     ]
@@ -37555,19 +37600,20 @@ window.SocratesGrade12 = {
   },
   "g12-ch2-ex2.5-q7": {
     "diagram": null,
-    "planEn": "Each product term is missing one of the three variables. Its coefficient is the squared modulus of that missing variable, which supplies both the variable and its conjugate.",
+    "planEn": "Method 1 uses conjugates. Each coefficient is the squared modulus of the missing factor. Method 2 compares the cross terms in the two squared moduli.",
     "checkEn": "Because all three numbers are nonzero, division gives «\\frac{P}{Q}=\\frac9{z_3}+\\frac4{z_2}+\\frac1{z_1}». Each quotient is the conjugate of its denominator, confirming the common factorization.",
-    "planTa": "ஒவ்வொரு பெருக்கல் உறுப்பிலும் மூன்று மாறிகளில் ஒன்று இல்லை. அந்த உறுப்பின் கெழு, விடுபட்ட மாறியின் மட்டு வர்க்கம். அது அந்த மாறியையும் அதன் இணைக் கலப்பெண்ணையும் தருகிறது.",
+    "planTa": "முறை 1 இல் இணைக் கலப்பெண்களைப் பயன்படுத்துவோம். ஒவ்வொரு கெழுவும் விடுபட்ட காரணியின் மட்டு மதிப்பின் வர்க்கம். முறை 2 இல் இரு மட்டு மதிப்புகளின் வர்க்கங்களை விரித்து அவற்றின் குறுக்கு உறுப்புகளை ஒப்பிடுவோம்.",
     "checkTa": "மூன்று எண்களும் பூச்சியமற்றதால் வகுத்தால் «\\frac{P}{Q}=\\frac9{z_3}+\\frac4{z_2}+\\frac1{z_1}» கிடைக்கும். ஒவ்வோர் ஈவும் அதன் பகுதியின் இணைக் கலப்பெண். இது பொதுக் காரணியை உறுதிசெய்கிறது.",
     "steps": [
       {
         "m": 1,
-        "en": "Identify each numerical coefficient as a squared modulus.",
-        "ta": "ஒவ்வொரு எண் கெழுவும் எந்த மட்டின் வர்க்கம் என்பதைக் கண்டறிக.",
+        "en": "Write each coefficient as a squared modulus.",
+        "ta": "ஒவ்வொரு கெழுவையும் மட்டு மதிப்பின் வர்க்கமாக எழுதுக.",
         "math": [
           "Q=z_1z_2z_3",
           "P=9z_1z_2+4z_1z_3+z_2z_3",
-          "z_1\\bar z_1=1,\\quad z_2\\bar z_2=4,\\quad z_3\\bar z_3=9"
+          "z_1\\bar z_1=1,\\quad z_2\\bar z_2=4",
+          "z_3\\bar z_3=9"
         ]
       },
       {
@@ -37575,16 +37621,18 @@ window.SocratesGrade12 = {
         "en": "Factor out the common product and collect the conjugates.",
         "ta": "பொதுப் பெருக்கற்பலனை வெளியே எடுத்து இணைக் கலப்பெண்களைக் கூட்டுக.",
         "math": [
+          "P=Q\\bar z_3+Q\\bar z_2+Q\\bar z_1",
           "P=Q(\\bar z_1+\\bar z_2+\\bar z_3)",
-          "|\\bar z_1+\\bar z_2+\\bar z_3|=|z_1+z_2+z_3|=1"
+          "P=Q\\overline{(z_1+z_2+z_3)}"
         ]
       },
       {
         "m": 1,
-        "en": "Take moduli of the factors and substitute the given values.",
-        "ta": "காரணிகளின் மட்டுகளைக் கண்டு கொடுக்கப்பட்ட மதிப்புகளைப் பிரதியிடுக.",
+        "en": "Conjugation preserves modulus. Substitute the given values.",
+        "ta": "இணைக் கலப்பெண்ணின் மட்டு மதிப்பு மாறாது. கொடுக்கப்பட்ட மதிப்புகளைப் பிரதியிடுக.",
         "math": [
-          "|P|=|Q|\\cdot1=1\\cdot2\\cdot3=6"
+          "|P|=|Q|\\,|z_1+z_2+z_3|",
+          "|P|=1\\cdot2\\cdot3\\cdot1=6"
         ]
       }
     ]
@@ -37881,19 +37929,20 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Isolate a modulus with coefficient one on z.",
-        "ta": "z-இன் கெழு ஒன்று ஆகுமாறு மட்டு உறுப்பைத் தனிமைப்படுத்துக.",
+        "en": "Group the constant terms to identify the point subtracted from «z».",
+        "ta": "«z» இலிருந்து கழிக்கப்படும் புள்ளியைக் காண மாறிலி உறுப்புகளைத் தொகுக்க.",
         "math": [
-          "|z-2-i|=|z-(2+i)|=3"
+          "|z-2-i|=3",
+          "|z-(2+i)|=3"
         ]
       },
       {
         "m": 1,
-        "en": "Identify the fixed centre and positive radius from the distance equation.",
-        "ta": "தொலைவுச் சமன்பாட்டிலிருந்து நிலையான மையத்தையும் மிகை ஆரத்தையும் காண்க.",
+        "en": "For «r>0», «|z-z_0|=r» is a circle with centre «z_0» and radius «r».",
+        "ta": "«r>0» எனில், «|z-z_0|=r» என்பது «z_0» ஐ மையமாகவும் «r» ஐ ஆரமாகவும் கொண்ட வட்டம்.",
         "math": [
-          "(x-2)^2+(y-1)^2=9",
-          "z_0=2+i,\\quad r=3"
+          "z_0=2+i\\;\\longleftrightarrow\\;(2,1)",
+          "r=3"
         ]
       }
     ]
@@ -37907,19 +37956,21 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Isolate a modulus with coefficient one on z.",
-        "ta": "z-இன் கெழு ஒன்று ஆகுமாறு மட்டு உறுப்பைத் தனிமைப்படுத்துக.",
+        "en": "Factor out the coefficient of «z» and divide both sides by it.",
+        "ta": "«z» இன் கெழுவைப் பொதுக் காரணியாக எடுத்து இருபுறமும் அதனால் வகுக்க.",
         "math": [
-          "\\begin{gathered}2|z-(-1+2i)|=2\\\\|z-(-1+2i)|=1\\end{gathered}"
+          "|2z+2-4i|=2",
+          "2|z+1-2i|=2",
+          "|z-(-1+2i)|=1"
         ]
       },
       {
         "m": 1,
-        "en": "Identify the fixed centre and positive radius from the distance equation.",
-        "ta": "தொலைவுச் சமன்பாட்டிலிருந்து நிலையான மையத்தையும் மிகை ஆரத்தையும் காண்க.",
+        "en": "For «r>0», «|z-z_0|=r» is a circle with centre «z_0» and radius «r».",
+        "ta": "«r>0» எனில், «|z-z_0|=r» என்பது «z_0» ஐ மையமாகவும் «r» ஐ ஆரமாகவும் கொண்ட வட்டம்.",
         "math": [
-          "(x+1)^2+(y-2)^2=1",
-          "z_0=-1+2i,\\quad r=1"
+          "z_0=-1+2i\\;\\longleftrightarrow\\;(-1,2)",
+          "r=1"
         ]
       }
     ]
@@ -37933,19 +37984,21 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Isolate a modulus with coefficient one on z.",
-        "ta": "z-இன் கெழு ஒன்று ஆகுமாறு மட்டு உறுப்பைத் தனிமைப்படுத்துக.",
+        "en": "Factor out the coefficient of «z» and divide both sides by it.",
+        "ta": "«z» இன் கெழுவைப் பொதுக் காரணியாக எடுத்து இருபுறமும் அதனால் வகுக்க.",
         "math": [
-          "\\begin{gathered}3|z-(2-4i)|=8\\\\|z-(2-4i)|=\\frac83\\end{gathered}"
+          "|3z-6+12i|=8",
+          "3|z-2+4i|=8",
+          "|z-(2-4i)|=\\dfrac{8}{3}"
         ]
       },
       {
         "m": 1,
-        "en": "Identify the fixed centre and positive radius from the distance equation.",
-        "ta": "தொலைவுச் சமன்பாட்டிலிருந்து நிலையான மையத்தையும் மிகை ஆரத்தையும் காண்க.",
+        "en": "For «r>0», «|z-z_0|=r» is a circle with centre «z_0» and radius «r».",
+        "ta": "«r>0» எனில், «|z-z_0|=r» என்பது «z_0» ஐ மையமாகவும் «r» ஐ ஆரமாகவும் கொண்ட வட்டம்.",
         "math": [
-          "(x-2)^2+(y+4)^2=\\frac{64}{9}",
-          "z_0=2-4i,\\quad r=\\frac83"
+          "z_0=2-4i\\;\\longleftrightarrow\\;(2,-4)",
+          "r=\\dfrac{8}{3}"
         ]
       }
     ]
@@ -37953,25 +38006,27 @@ window.SocratesGrade12 = {
   "g12-ch2-ex2.6-q5-i": {
     "diagram": null,
     "planEn": "The modulus is a distance from the real point four. Squaring gives a circle of radius sixteen in Cartesian form.",
-    "checkEn": "At the rightmost point, «z=20\\Longrightarrow |20-4|=16». The expanded equation also vanishes there.",
+    "checkEn": "At «z=20», the original equation gives «|20-4|=16». The Cartesian equation gives «(20-4)^2+0^2=256».",
     "planTa": "மட்டு என்பது நான்கு என்ற மெய்ப்புள்ளியிலிருந்து அளக்கும் தொலைவு. வர்க்கப்படுத்தினால் ஆரம் பதினாறு கொண்ட வட்டத்தின் கார்ட்டீசியன் வடிவம் கிடைக்கும்.",
-    "checkTa": "வலக்கோடிப் புள்ளியில் «z=20\\Longrightarrow |20-4|=16». விரித்த சமன்பாடும் அங்கு பூச்சியமாகிறது.",
+    "checkTa": "«z=20» எனில் மூலச் சமன்பாட்டில் «|20-4|=16» என்றும் கார்ட்டீசியன் சமன்பாட்டில் «(20-4)^2+0^2=256» என்றும் கிடைக்கின்றன.",
     "steps": [
       {
         "m": 1,
-        "en": "Substitute the rectangular form and square the two nonnegative sides.",
-        "ta": "செவ்வக வடிவத்தைப் பிரதியிட்டு இரு குறையற்ற பக்கங்களையும் வர்க்கப்படுத்துக.",
+        "en": "Substitute «z=x+iy» and collect the real terms.",
+        "ta": "«z=x+iy» எனப் பிரதியிட்டு மெய்யெண் உறுப்புகளைத் தொகுக்க.",
         "math": [
-          "|z-4|=|(x-4)+iy|",
-          "(x-4)^2+y^2=16^2=256"
+          "|z-4|=16",
+          "|x+iy-4|=16",
+          "|(x-4)+iy|=16"
         ]
       },
       {
         "m": 1,
-        "en": "Expand the square and put all terms on one side.",
-        "ta": "வர்க்கத்தை விரித்து எல்லா உறுப்புகளையும் ஒரே பக்கத்தில் எழுதுக.",
+        "en": "Square both sides.",
+        "ta": "இருபுறமும் வர்க்கப்படுத்துக.",
         "math": [
-          "x^2+y^2-8x-240=0"
+          "(x-4)^2+y^2=16^2",
+          "(x-4)^2+y^2=256"
         ]
       }
     ]
@@ -40117,29 +40172,31 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Write each factor in polar form.",
-        "ta": "தொகுதியையும் பகுதியையும் துருவ வடிவில் எழுதுக.",
+        "en": "The point «(-1,1)» lies in quadrant II. Write the numerator in polar form.",
+        "ta": "«(-1,1)» இரண்டாம் காற்பகுதியில் உள்ளது. தொகுதியைத் துருவ வடிவில் எழுதுக.",
         "math": [
-          "\\operatorname{cis}\\theta=\\cos\\theta+i\\sin\\theta",
-          "i-1=\\sqrt2\\operatorname{cis}\\frac{3\\pi}4",
-          "\\cos\\frac\\pi3+i\\sin\\frac\\pi3=\\operatorname{cis}\\frac\\pi3"
+          "r_1=\\sqrt{(-1)^2+1^2}=\\sqrt2",
+          "\\theta_1=\\pi-\\dfrac{\\pi}{4}=\\dfrac{3\\pi}{4}",
+          "i-1=\\sqrt2\\left[\\begin{gathered}\\cos\\dfrac{3\\pi}{4}\\\\{}+i\\sin\\dfrac{3\\pi}{4}\\end{gathered}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "Divide the moduli and subtract the denominator angle.",
-        "ta": "மட்டுகளை வகுத்து, பகுதியின் வீச்சைக் கழிக்கவும்.",
+        "en": "For «j=1,2» and «r_2>0», divide the moduli and subtract the arguments.",
+        "ta": "«j=1,2» மற்றும் «r_2>0» எனில் மட்டுகளை வகுத்து வீச்சுகளைக் கழிக்க.",
         "math": [
-          "\\frac{3\\pi}4-\\frac\\pi3=\\frac{5\\pi}{12}"
+          "z_j=r_j(\\cos\\theta_j+i\\sin\\theta_j)",
+          "\\dfrac{z_1}{z_2}=\\dfrac{r_1}{r_2}\\left[\\begin{gathered}\\cos(\\theta_1-\\theta_2)\\\\{}+i\\sin(\\theta_1-\\theta_2)\\end{gathered}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "Include every angle with the same terminal direction.",
-        "ta": "ஒரே இறுதித் திசையைக் கொண்ட எல்லாக் கோணங்களையும் சேர்க்கவும்.",
+        "en": "The denominator has modulus one. Substitute its argument and simplify.",
+        "ta": "பகுதியின் மட்டு ஒன்று. அதன் வீச்சைப் பிரதியிட்டுச் சுருக்குக.",
         "math": [
-          "\\theta=\\frac{5\\pi}{12}+2k\\pi,\\quad k\\in\\mathbb Z",
-          "z=\\sqrt2\\operatorname{cis}\\theta"
+          "r_2=1,\\quad\\theta_2=\\dfrac{\\pi}{3}",
+          "\\dfrac{\\sqrt2}{1}\\left[\\begin{gathered}\\cos\\left(\\dfrac{3\\pi}{4}-\\dfrac{\\pi}{3}\\right)\\\\{}+i\\sin\\left(\\dfrac{3\\pi}{4}-\\dfrac{\\pi}{3}\\right)\\end{gathered}\\right]",
+          "=\\sqrt2\\left[\\begin{gathered}\\cos\\dfrac{5\\pi}{12}\\\\{}+i\\sin\\dfrac{5\\pi}{12}\\end{gathered}\\right]"
         ]
       }
     ]
@@ -40153,20 +40210,22 @@ window.SocratesGrade12 = {
     "steps": [
       {
         "m": 1,
-        "en": "Multiply the unit moduli and add the two arguments.",
-        "ta": "அலகு மட்டுகளைப் பெருக்கி இரு வீச்சுகளையும் கூட்டுக.",
+        "en": "For «j=1,2», use the polar product formula. Multiply the moduli and add the arguments.",
+        "ta": "«j=1,2» என்க. துருவ வடிவப் பெருக்கல் சூத்திரத்தின்படி மட்டுகளைப் பெருக்கி வீச்சுகளைக் கூட்டுக.",
         "math": [
-          "\\operatorname{cis}\\theta=\\cos\\theta+i\\sin\\theta",
-          "\\frac\\pi6+\\frac{\\pi}{12}=\\frac\\pi4",
-          "\\operatorname{cis}\\frac\\pi6\\cdot\\operatorname{cis}\\frac{\\pi}{12}=\\operatorname{cis}\\frac\\pi4"
+          "z_j=r_j(\\cos\\theta_j+i\\sin\\theta_j)",
+          "z_1z_2=r_1r_2\\left[\\begin{gathered}\\cos(\\theta_1+\\theta_2)\\\\{}+i\\sin(\\theta_1+\\theta_2)\\end{gathered}\\right]"
         ]
       },
       {
         "m": 1,
-        "en": "Use the exact sine and cosine of the sum.",
-        "ta": "கூட்டுக் கோணத்தின் சரியான சைன், கொசைன் மதிப்புகளைப் பயன்படுத்துக.",
+        "en": "Both moduli are one. Substitute the angles and simplify to rectangular form.",
+        "ta": "இரு மட்டுகளும் ஒன்று. கோணங்களைப் பிரதியிட்டுச் சுருக்கிச் செவ்வக வடிவில் எழுதுக.",
         "math": [
-          "\\cos\\frac\\pi4+i\\sin\\frac\\pi4=\\frac{1+i}{\\sqrt2}"
+          "1\\times1\\left[\\begin{gathered}\\cos\\left(\\dfrac{\\pi}{6}+\\dfrac{\\pi}{12}\\right)\\\\{}+i\\sin\\left(\\dfrac{\\pi}{6}+\\dfrac{\\pi}{12}\\right)\\end{gathered}\\right]",
+          "=\\cos\\dfrac{\\pi}{4}+i\\sin\\dfrac{\\pi}{4}",
+          "=\\dfrac{1}{\\sqrt2}+\\dfrac{i}{\\sqrt2}",
+          "=\\dfrac{1+i}{\\sqrt2}"
         ]
       }
     ]
@@ -42897,16 +42956,27 @@ window.SocratesGrade12 = {
     "checkTa": "எதிரெதிர் குறியுள்ள இரு மூலங்களையும் வர்க்கப்படுத்த «8-2-8i=6-8i» கிடைக்கும்.",
     "steps": [
       {
-        "en": "Compute «|6-8i| = \\sqrt{6^2 + (-8)^2} = 10».",
-        "ta": "«|6-8i| = \\sqrt{6^2 + (-8)^2} = 10» காண்க.",
-        "math": [],
+        "en": "Write a root as «w=x+iy» and compare parts after squaring.",
+        "ta": "ஒரு மூலத்தை «w=x+iy» என எழுதி வர்க்கப்படுத்தி ஒத்த பகுதிகளை ஒப்பிடுக.",
+        "math": [
+          "w^2=6-8i",
+          "w^2=(x^2-y^2)+2xyi",
+          "x^2-y^2=6,\\quad 2xy=-8",
+          "x^2+y^2=|w|^2=|w^2|",
+          "=|6-8i|=\\sqrt{36+64}=10"
+        ],
         "m": 1
       },
       {
-        "en": "Write a root as «u+iv». Its square gives «u^2-v^2=6» and «2uv=-8». Its modulus gives «u^2+v^2=10». Adding and subtracting the first and last equations fixes the sizes of u and v; their signs must be opposite.",
-        "ta": "ஒரு வர்க்கமூலத்தை «u+iv» என்க. வர்க்கப்படுத்தினால் «u^2-v^2=6», «2uv=-8». கலப்பு எண்ணின் மட்டிலிருந்து «u^2+v^2=10». முதல் மற்றும் கடைசிச் சமன்பாடுகளைக் கூட்டியும் கழித்தும் u, v ஆகியவற்றின் அளவுகளைப் பெறலாம். அவற்றின் குறிகள் எதிரெதிராக இருக்க வேண்டும்.",
+        "en": "Add and subtract to find the squares. For «x>0», «2xy=-8» gives «y<0». Reverse both signs together for the other root.",
+        "ta": "கூட்டியும் கழித்தும் வர்க்கங்களைக் காண்க. «x>0» எனில் «2xy=-8» என்பதால் «y<0». மற்றொரு மூலத்தைப் பெற இரு குறிகளையும் ஒரே நேரத்தில் மாற்றுக.",
         "math": [
-          "u^2=8,\\quad v^2=2,\\quad u+iv=\\pm(2\\sqrt{2}-i\\sqrt{2})"
+          "x^2=\\dfrac{10+6}2=8",
+          "y^2=\\dfrac{10-6}2=2",
+          "x=2\\sqrt2,\\quad y=-\\sqrt2",
+          "w=\\pm(2\\sqrt2-i\\sqrt2)",
+          "(\\pm(2\\sqrt2-i\\sqrt2))^2=8-8i-2",
+          "=6-8i"
         ],
         "m": 1
       }

@@ -516,14 +516,25 @@ window.InfinityReview = (() => {
   // Textbook options preserve printed order. Question-local choice IDs are
   // derived from the canonical question ID and the original source number.
   function disputed(question) {
-    return heldQuestions.has(question.id) || question.correctByLanguage || question.correct.length !== 1;
+    // The student build has no Infinity metadata. Accept the verified pair
+    // directly from this exercise without releasing other disputed keys.
+    const twoAngles = question.id === 'g12-ch1-ex1.8-q22' && question.correct.join(',') === '2,4';
+    return heldQuestions.has(question.id) || question.correctByLanguage || (question.correct.length !== 1 && !twoAngles);
   }
 
   function textbookItem(question) {
     const key = choice => question.id + '-source-' + choice;
     const meta = textbookMeta[question.id] || {};
     const check = conceptChecks[meta.concept] || null;
-    const correctChoice = question.correct[0];
+    const ungraded = disputed(question);
+    const twoAngles = !ungraded && question.correct.length === 2;
+    const [first] = question.quick;
+    // Keep the reviewed exercise intact. In practice show stacked fractions
+    // and the key discrepancy first, then expand the canonical determinant proof.
+    const explanation = twoAngles ? [
+      {...first, math: [first.math[0], String.raw`\theta\in\left\{\dfrac{\pi}{4},\dfrac{3\pi}{4}\right\}`]},
+      question.deep[0]
+    ] : [first];
     return {
       id: question.id,
       chapter: chapterOf(question),
@@ -533,11 +544,12 @@ window.InfinityReview = (() => {
       hint: meta.hint || null,
       stem: question.prompt,
       figure: question.figure?.placement === 'prompt' ? question.figure : null,
-      correct: key(correctChoice),
+      ungraded,
+      accepted: question.correct.map(key),
       options: question.options.map((option, index) => ({
         ...option,
         id: key(index + 1),
-        feedback: index + 1 === correctChoice
+        feedback: question.correct.includes(index + 1)
           ? {
               en: 'Matches the verified derivation and governing condition for this question.',
               ta: 'இவ்வினாவுக்கான சரிபார்க்கப்பட்ட வருவிப்பு மற்றும் நிபந்தனையுடன் பொருந்துகிறது.'
@@ -549,7 +561,8 @@ window.InfinityReview = (() => {
               }
             : null
       })),
-      solution: question.quick
+      explanation,
+      solution: twoAngles ? question.derivations[1] : ungraded ? [...question.quick, ...question.deep] : question.quick
     };
   }
 
@@ -558,7 +571,9 @@ window.InfinityReview = (() => {
     return {
       items: [
         ...originalItems.filter(item => item.chapter === chapter),
-        ...textbookQuestions.filter(question => !disputed(question)).map(textbookItem)
+        // Keep the complete exercise in source order, including the ungraded
+        // conditional questions 1 and 19. Other exercises retain their exclusions.
+        ...textbookQuestions.filter(question => question.exercise === '1.8' || !disputed(question)).map(textbookItem)
       ],
       exceptions: textbookQuestions.filter(disputed)
     };
@@ -745,6 +760,11 @@ window.InfinityReview = (() => {
       filterHeading.prepend(filterIcon);
       reset.disabled = !active;
       available.textContent = T(questionCount(size) + ' available', questionCount(size) + ' உள்ளன');
+      if (chapter === 1 && !targetConcept && !active && originalItems.length) {
+        const textbook = items.filter(item => item.origin === 'textbook').length;
+        available.append(el('br'), T(textbook + ' textbook · ' + (size - textbook) + ' original',
+          textbook + ' பாடநூல் வினாக்கள் · ' + (size - textbook) + ' சுயப் பயிற்சி வினாக்கள்'));
+      }
       matrix.hidden = !size;
       visibleChoices.hidden = !size;
       const instruction = T('Choose a mode and question count', 'பயிற்சி முறையையும் வினா எண்ணிக்கையையும் தேர்க');
@@ -815,9 +835,14 @@ window.InfinityReview = (() => {
     refresh();
   }
 
+  function isCorrect(item, choice) {
+    return item.accepted ? item.accepted.includes(choice) : choice === item.correct;
+  }
+
   function answerState(item, choice) {
+    if (item.ungraded) return T('Ungraded', 'மதிப்பீட்டில் சேராது');
     if (!choice) return T('Unanswered', 'விடையளிக்கவில்லை');
-    return choice === item.correct ? T('Correct', 'சரி') : T('Incorrect', 'தவறு');
+    return isCorrect(item, choice) ? T('Correct', 'சரி') : T('Incorrect', 'தவறு');
   }
 
   function optionContent(item, option) {
@@ -829,11 +854,9 @@ window.InfinityReview = (() => {
     const used = item.options.find(option => option.id === choice);
     const out = el('div', '', 'infinity-result');
     out.append(el('p', answerState(item, choice), 'visually-hidden'));
-    if (used !== answer && used?.feedback) out.append(text(used.feedback));
+    if (!item.ungraded && !isCorrect(item, choice) && used?.feedback) out.append(text(used.feedback));
     if (item.origin === 'textbook') {
-      // The first authored quick-solution step supplies reasoning specific to the printed item.
-      const [first] = [item.solution].flat();
-      if (first) out.append(text(first));
+      out.append(...item.explanation.map(text));
     } else if (answer.feedback) {
       out.append(text(answer.feedback));
     }
@@ -863,7 +886,8 @@ window.InfinityReview = (() => {
     for (const label of options.children) {
       const radio = label.querySelector('input');
       radio.disabled = true;
-      const correct = radio.value === item.correct;
+      if (item.ungraded) continue;
+      const correct = isCorrect(item, radio.value);
       if (!correct && radio.value !== choice) continue;
       label.classList.add(correct ? 'is-correct' : 'is-incorrect');
       const badge = el('span', '', 'option-state');
@@ -889,6 +913,9 @@ window.InfinityReview = (() => {
       legend.append(window.TriggleGrade12Question.heading(item.chapter, heading, item.difficulty, lang));
     }
     fieldset.append(legend);
+    if (item.ungraded) fieldset.append(el('p', T(
+      'Ungraded. The printed question needs an extra assumption.',
+      'இவ்வினா மதிப்பீட்டில் சேராது. அச்சிட்ட வினாவுக்குக் கூடுதல் நிபந்தனை தேவை.'), 'study-caption'));
     const stem = el('div', '', 'practice-stem');
     stem.id = 'stem-' + item.id;
     stem.append(...[item.stem].flat().map(block => paragraph(block, {displayIntegrals: true,route:item.id})));
@@ -906,7 +933,8 @@ window.InfinityReview = (() => {
       fieldset.append(figure);
     }
     const options = el('div', '', 'infinity-options');
-    const check = onCheck && button(T('Check answer', 'விடையைச் சரிபார்க்க'), () => {
+    const check = onCheck && button(item.ungraded ? T('See reasoning', 'தீர்வைக் காண்க') :
+      T('Check answer', 'விடையைச் சரிபார்க்க'), () => {
       if (state.checked[item.id] || !state.selected[item.id]) return;
       onCheck(item.id);
       reveal();
@@ -1211,15 +1239,21 @@ window.InfinityReview = (() => {
 
   function summary(state, byId, key, chapter, archived) {
     const {ids, selected} = state;
-    const {answered, total, unanswered} = statusTotals(state);
     const results = ids.map((id, index) => {
       const item = byId.get(id);
       const choice = selected[id];
-      return {item, index, choice, status: !choice ? 'unanswered' : choice === item.correct ? 'correct' : 'incorrect'};
+      const status = item.ungraded ? 'ungraded' : !choice ? 'unanswered' :
+        isCorrect(item, choice) ? 'correct' : 'incorrect';
+      return {item, index, choice, status};
     });
-    const correct = results.filter(result => result.status === 'correct').length;
+    const graded = results.filter(result => !result.item.ungraded);
+    const total = graded.length;
+    const ungraded = results.length - total;
+    const answered = graded.filter(result => result.choice).length;
+    const unanswered = total - answered;
+    const correct = graded.filter(result => result.status === 'correct').length;
     const incorrect = answered - correct;
-    const missed = results.filter(result => result.status !== 'correct').map(result => result.item);
+    const missed = graded.filter(result => result.status !== 'correct').map(result => result.item);
     const percent = (part, whole) => Number((100 * part / whole).toFixed(1)) + '%';
     const score = correct + ' / ' + total;
     const statusLabels = {
@@ -1250,7 +1284,9 @@ window.InfinityReview = (() => {
     const attempted = answered
       ? accuracy + ' · ' + correct + ' / ' + answered + ' (' + percent(correct, answered) + ')'
       : accuracy + ' · ' + T('Not applicable', 'பொருந்தாது');
-    const feedbackText = !answered
+    const feedbackText = !answered && ungraded
+      ? T('No scored questions attempted.', 'மதிப்பிடப்படும் வினாக்கள் எதையும் முயலவில்லை.')
+      : !answered
       ? T('No questions attempted. Start a new practice when you’re ready.',
         'எந்த வினாவுக்கும் விடையளிக்கவில்லை. தயாரானதும் புதிய பயிற்சியைத் தொடங்கலாம்.')
       : !missed.length
@@ -1262,6 +1298,10 @@ window.InfinityReview = (() => {
             'அடுத்து எதில் கவனம் செலுத்த வேண்டும் என்பதை அறிய உங்கள் விடைகளை மீள்பாருங்கள்.');
     section.append(dashboard, el('p', attempted, 'practice-accuracy'), el('p', feedbackText));
 
+    if (ungraded) section.append(el('p', T(
+      ungraded + ' ungraded. Only scored questions count towards accuracy.',
+      ungraded + ' வினாக்கள் மதிப்பீட்டில் சேராது. மதிப்பிடப்பட்ட வினாக்களுக்கு மட்டுமே துல்லியம் கணக்கிடப்படும்.'
+    ), 'study-caption'));
     const actions = el('div', '', 'infinity-actions practice-result-actions');
     if (archived) {
       const back = button(T('Back to current practice', 'தற்போதைய பயிற்சிக்குத் திரும்புக'), () => {
@@ -1314,7 +1354,7 @@ window.InfinityReview = (() => {
         return;
       }
       const progress = new Map();
-      for (const {item, status} of results) {
+      for (const {item, status} of graded) {
         const id = item.concept ?? 'textbook';
         if (!progress.has(id)) progress.set(id, {correct: 0, incorrect: 0, unanswered: 0});
         progress.get(id)[status]++;
@@ -1355,7 +1395,8 @@ window.InfinityReview = (() => {
         return detail;
       });
       const [label, filter] = select(T('Show answers', 'விடைகளைக் காண்க'), [
-        ['all', T('All', 'அனைத்தும்') + ' (' + total + ')'],
+        ['all', T('All', 'அனைத்தும்') + ' (' + results.length + ')'],
+        ...(ungraded ? [['ungraded', T('Ungraded', 'மதிப்பீட்டில் சேராதவை') + ' (' + ungraded + ')']] : []),
         ['incorrect', statusLabels.incorrect + ' (' + incorrect + ')'],
         ['unanswered', statusLabels.unanswered + ' (' + unanswered + ')'],
         ['correct', statusLabels.correct + ' (' + correct + ')']
@@ -1376,7 +1417,9 @@ window.InfinityReview = (() => {
     if (!items.length) return;
     const details = el('details');
     details.className = 'study-source-notes';
-    details.append(el('summary', T(
+    details.append(el('summary', items[0].exercise === '1.8' ? T(
+      items.length + ' textbook questions included without scoring',
+      items.length + ' பாடநூல் வினாக்கள் மதிப்பீடின்றிச் சேர்க்கப்பட்டுள்ளன') : T(
       items.length + ' textbook questions excluded due to source discrepancies',
       'மூல முரண்பாட்டால் ' + items.length + ' பாடநூல் வினாக்கள் விலக்கப்பட்டுள்ளன')));
     const list = el('ul', '', 'infinity-review-list');

@@ -1,5 +1,6 @@
 """Chapter 2 Complex Numbers: Exercises 2.5 to 2.7 (2025 Tamil Nadu edition)."""
 from content import block as b, pair as p, textbook_item, textbook_source
+from edition2025.complex_exam import exam_steps
 
 
 EX25 = textbook_source('g12-ch2-ex2-5-2025.json')
@@ -146,17 +147,10 @@ def records():
           ],
           b("Shown: «8 \\le |z + 6 + 8i| \\le 12»", "நிறுவப்பட்டது: «8 \\le |z + 6 + 8i| \\le 12»", r"8 \le |z + 6 + 8i| \le 12")),
 
-        ex25("7",
+        ex25("7", exam_steps("5-q7"),
           [
-              b("Use «|z_k|^2 = z_k \\bar{z}_k» to rewrite «1, 4, 9».",
-                "«|z_k|^2 = z_k \\bar{z}_k» என்பதைப் பயன்படுத்தி «1, 4, 9»-ஐ மாற்றி எழுதுக.",
-                r"z_1 \bar{z}_1 = 1,\quad z_2 \bar{z}_2 = 4,\quad z_3 \bar{z}_3 = 9"),
-              b("Factor out «z_1 z_2 z_3» inside the modulus.", "மட்டுக்கு உள்ளே «z_1 z_2 z_3»-ஐப் பொதுவாக எடுக்கவும்.",
-                r"\begin{aligned} |9z_1 z_2 + 4z_1 z_3 + z_2 z_3| &= |z_3 \bar{z}_3 z_1 z_2 + z_2 \bar{z}_2 z_1 z_3 + z_1 \bar{z}_1 z_2 z_3| \\ &= |z_1 z_2 z_3| \cdot |\bar{z}_3 + \bar{z}_2 + \bar{z}_1| \\ &= |z_1||z_2||z_3| \cdot |\overline{z_1 + z_2 + z_3}| \\ &= (1)(2)(3) \cdot |z_1 + z_2 + z_3| = 6 \times 1 = 6 \end{aligned}")
-          ],
-          [
-              b("The key trick is recognizing that «9 = |z_3|^2», «4 = |z_2|^2», and «1 = |z_1|^2», and using «|\\bar{w}| = |w|».",
-                "«9 = |z_3|^2», «4 = |z_2|^2», «1 = |z_1|^2» என உணர்ந்து «|\\bar{w}| = |w|»-ஐப் பயன்படுத்துவதே இதன் முக்கிய நுட்பம்.")
+              b("The first method uses «|\\bar z|=|z|». The second uses «z+\\bar z=2\\operatorname{Re}(z)» to combine the cross terms in pairs.",
+                "முதல் முறையில் «|\\bar z|=|z|» என்பதைப் பயன்படுத்தினோம். இரண்டாம் முறையில் «z+\\bar z=2\\operatorname{Re}(z)» என்பதால் குறுக்கு உறுப்புகளைச் சோடிகளாகச் சேர்த்தோம்.")
           ],
           b("Shown: «|9z_1 z_2 + 4z_1 z_3 + z_2 z_3| = 6»", "நிறுவப்பட்டது: «|9z_1 z_2 + 4z_1 z_3 + z_2 z_3| = 6»", r"|9z_1 z_2 + 4z_1 z_3 + z_2 z_3| = 6")),
 
@@ -202,49 +196,21 @@ def records():
           ],
           b("Shown: 1 zero solution + 4 nonzero solutions = 5 solutions", "நிறுவப்பட்டது: 1 பூச்சியத் தீர்வு + 4 பூச்சியமற்ற தீர்வுகள் = 5 தீர்வுகள்", r"1 + 4 = 5")),
 
-        ex25("10-i",
-          [
-              b("For the root «w=x+iy» with «x>0», squaring gives «x^2-y^2=4» and «2xy=3», so «y>0». The modulus also gives «x^2+y^2=5». Solve for both components, then include the opposite root.",
-                "«x>0» கொண்ட மூலம் «w=x+iy»-ஐ வர்க்கப்படுத்தினால் «x^2-y^2=4», «2xy=3» என்பவை கிடைக்கும். எனவே «y>0». மட்டிலிருந்து «x^2+y^2=5». இரு பகுதிகளையும் கண்டு, எதிர்க்குறி கொண்ட மூலத்தையும் சேர்க்கவும்.",
-                r"w^2=4+3i,\quad |4+3i|=5",
-                r"w=\pm\left(\sqrt{\dfrac{5+4}{2}}+i\sqrt{\dfrac{5-4}{2}}\right)",
-                r"w=\pm\left(\dfrac3{\sqrt2}+\dfrac i{\sqrt2}\right)")
-          ],
-          [
-              b("Verification: «\\left(\\frac{3+i}{\\sqrt{2}}\\right)^2 = \\frac{9 + 6i - 1}{2} = \\frac{8 + 6i}{2} = 4 + 3i».",
-                "சரிபார்ப்பு: «\\left(\\frac{3+i}{\\sqrt{2}}\\right)^2 = \\frac{9 + 6i - 1}{2} = \\frac{8 + 6i}{2} = 4 + 3i»."),
-              b("Common mistake: forgetting the «\\pm» sign—every nonzero complex number has two square roots.",
-                "பொதுவான தவறு: «\\pm» குறியை மறப்பது.")
-          ],
-          b("The square roots are", "வர்க்கமூலங்கள்", r"\pm\left(\frac{3}{\sqrt{2}} + i\frac{1}{\sqrt{2}}\right)")),
+        ex25("10-i", exam_steps("5-q10-i"),
+          [b("Changing only one sign would change «2xy=3» to «2xy=-3». Only the simultaneous sign change preserves the given square.",
+             "ஒரு குறியை மட்டும் மாற்றினால் «2xy=3» என்பது «2xy=-3» ஆகிவிடும். இரு குறிகளையும் சேர்த்து மாற்றினால் மட்டுமே கொடுத்த வர்க்கம் மாறாது.")],
+          b("The square roots are", "வர்க்கமூலங்கள்", r"\pm\dfrac{3+i}{\sqrt2}")),
 
-        ex25("10-ii",
-          [
-              b("For a root «w=x+iy», use «x^2+y^2=|-6+8i|=10» and «x^2-y^2=-6». For «x>0», the equation «2xy=8» gives «y>0». The other root is «-w».",
-                "மூலம் «w=x+iy» எனில் «x^2+y^2=|-6+8i|=10», «x^2-y^2=-6». «x>0» எனக் கொண்டால் «2xy=8» என்பதால் «y>0». மற்றொரு மூலம் «-w».",
-                r"w^2=-6+8i",
-                r"w = \pm\left(\sqrt{\frac{10 + (-6)}{2}} + i\sqrt{\frac{10 - (-6)}{2}}\right) = \pm\left(\sqrt{2} + i\sqrt{8}\right) = \pm\left(\sqrt{2} + i\,2\sqrt{2}\right)")
-          ],
-          [
-              b("Verification: «(\\sqrt{2} + i2\\sqrt{2})^2 = 2 + 8i - 8 = -6 + 8i».",
-                "சரிபார்ப்பு: «(\\sqrt{2} + i2\\sqrt{2})^2 = 2 + 8i - 8 = -6 + 8i».")
-          ],
-          b("The square roots are", "வர்க்கமூலங்கள்", r"\pm\left(\sqrt{2} + i\,2\sqrt{2}\right)")),
+        ex25("10-ii", exam_steps("5-q10-ii"),
+          [b("Although «x^2-y^2=-6» is negative, «2xy=8» is positive. Thus the two components have the same sign, with «|y|>|x|».",
+             "«x^2-y^2=-6» எதிர்மம் என்றாலும் «2xy=8» நேர்மம். எனவே இரு பகுதிகளின் குறிகளும் ஒன்றே. மேலும் «|y|>|x|».")],
+          b("The square roots are", "வர்க்கமூலங்கள்", r"\pm\sqrt2(1+2i)")),
 
-        ex25("10-iii",
-          [
-              b("For a root «w=x+iy», use «x^2+y^2=|-5-12i|=13» and «x^2-y^2=-5». For «x>0», the equation «2xy=-12» gives «y<0». The other root is «-w».",
-                "மூலம் «w=x+iy» எனில் «x^2+y^2=|-5-12i|=13», «x^2-y^2=-5». «x>0» எனக் கொண்டால் «2xy=-12» என்பதால் «y<0». மற்றொரு மூலம் «-w».",
-                r"w^2=-5-12i",
-                r"w = \pm\left(\sqrt{\frac{13 + (-5)}{2}} - i\sqrt{\frac{13 - (-5)}{2}}\right) = \pm(\sqrt{4} - i\sqrt{9}) = \pm(2 - 3i)")
-          ],
-          [
-              b("Verification: «(2 - 3i)^2 = 4 - 12i - 9 = -5 - 12i».",
-                "சரிபார்ப்பு: «(2 - 3i)^2 = 4 - 12i - 9 = -5 - 12i»."),
-              b("Common mistake: writing «\\pm(2 + 3i)» when «b < 0», which squares to «-5 + 12i».",
-                "«b < 0» எனும்போது «\\pm(2 + 3i)» என எழுதுவது தவறு. அதன் வர்க்கம் «-5 + 12i» ஆகும்.")
-          ],
-          b("The square roots are", "வர்க்கமூலங்கள்", r"\pm(2 - 3i)")),
+        ex25("10-iii", exam_steps("5-q10-iii"),
+          [b("The product must be negative. Choosing «2+3i» instead would give the conjugate of the required square.",
+             "பெருக்கற்பலன் எதிர்மமாக வேண்டும். «2+3i» என எடுத்தால் வேண்டிய வர்க்கத்தின் இணைக் கலப்பெண் கிடைக்கும்.",
+             r"(2+3i)^2=-5+12i")],
+          b("The square roots are", "வர்க்கமூலங்கள்", r"\pm(2-3i)")),
 
         # --- Exercise 2.6 (EN p.75, TA p.81) ---
         ex26("1",
@@ -324,55 +290,33 @@ def records():
           ],
           b("Cartesian locus", "கார்ட்டீசியன் வடிவம்", r"x^2 + y^2 = 1")),
 
-        ex26("4-i",
+        ex26("4-i", exam_steps("6-q4-i"),
           [
-              b("Rewrite in standard circle form «|z - z_0| = r».", "«|z - z_0| = r» என்ற திட்ட வடிவில் எழுதுக.",
-                r"|z - (2 + i)| = 3"),
-              b("In Cartesian form: «(x - 2)^2 + (y - 1)^2 = 3^2», a circle with centre «2 + i» (point «(2, 1)») and radius «3».",
-                "கார்ட்டீசியன் வடிவம் «(x - 2)^2 + (y - 1)^2 = 3^2»; மையம் «2 + i» மற்றும் ஆரம் «3».")
+              b("The distance from «z» to «2+i» stays equal to 3 as «z» moves around the circle.",
+                "வட்டத்தின் மீது «z» நகரும்போது «z» இலிருந்து «2+i» வரையிலான தொலைவு எப்போதும் 3 அலகுகள்.")
           ],
-          [
-              b("The equation «|z - z_0| = r» means the distance from «z» to «z_0» is constant «r».",
-                "«|z - z_0| = r» என்பது «z»-க்கும் «z_0»-க்கும் இடைப்பட்ட தொலைவு மாறிலி «r» என்பதைக் குறிக்கிறது.")
-          ],
-          b("Centre «2 + i», radius «3»", "மையம் «2 + i», ஆரம் «3»", r"2 + i,\; 3")),
+          b("Centre and radius", "மையமும் ஆரமும்", r"(2,1),\quad r=3")),
 
-        ex26("4-ii",
+        ex26("4-ii", exam_steps("6-q4-ii"),
           [
-              b("Divide both sides by the coefficient «2» of «z».", "«z»-ன் கெழு «2»-ஆல் இருபுறமும் வகுக்கவும்.",
-                r"2|z + 1 - 2i| = 2 \implies |z - (-1 + 2i)| = 1"),
-              b("Hence it is a circle with centre «-1 + 2i» and radius «1».",
-                "எனவே மையம் «-1 + 2i» மற்றும் ஆரம் «1» கொண்ட வட்டமாகும்.")
+              b("The original modulus measures twice the distance to «-1+2i». The radius is half the original right-hand side.",
+                "கொடுக்கப்பட்ட மட்டு, «-1+2i» வரையிலான தொலைவின் இருமடங்காகும். எனவே ஆரம் வலப்பக்க மதிப்பில் பாதியாகும்.")
           ],
-          [
-              b("Common mistake: forgetting to divide the right-hand side by «2» before reading off the radius.",
-                "வலப்பக்கத்தையும் இரண்டால் வகுக்க வேண்டும். ஆரம் «2» என எழுதுவது தவறு.")
-          ],
-          b("Centre «-1 + 2i», radius «1»", "மையம் «-1 + 2i», ஆரம் «1»", r"-1 + 2i,\; 1")),
+          b("Centre and radius", "மையமும் ஆரமும்", r"(-1,2),\quad r=1")),
 
-        ex26("4-iii",
+        ex26("4-iii", exam_steps("6-q4-iii"),
           [
-              b("Divide both sides by «3».", "இருபுறமும் «3»-ஆல் வகுக்கவும்.",
-                r"3|z - 2 + 4i| = 8 \implies |z - (2 - 4i)| = \frac{8}{3}"),
-              b("Hence it is a circle with centre «2 - 4i» and radius «\\dfrac{8}{3}».",
-                "எனவே மையம் «2 - 4i» மற்றும் ஆரம் «\\dfrac{8}{3}» கொண்ட வட்டமாகும்.")
+              b("The original modulus measures three times the distance to «2-4i». Divide 8 by 3 to get the radius.",
+                "கொடுக்கப்பட்ட மட்டு, «2-4i» வரையிலான தொலைவின் மும்மடங்காகும். ஆரம் காண 8 ஐ 3 ஆல் வகுக்க.")
           ],
-          [
-              b("Verification: «(x-2)^2 + (y+4)^2 = \\left(\\frac{8}{3}\\right)^2».",
-                "சரிபார்ப்பு: «(x-2)^2 + (y+4)^2 = \\left(\\frac{8}{3}\\right)^2».")
-          ],
-          b("Centre «2 - 4i», radius «8/3»", "மையம் «2 - 4i», ஆரம் «8/3»", r"2 - 4i,\; \frac{8}{3}")),
+          b("Centre and radius", "மையமும் ஆரமும்", r"(2,-4),\quad r=\dfrac{8}{3}")),
 
-        ex26("5-i",
+        ex26("5-i", exam_steps("6-q5-i"),
           [
-              b("Substitute «z = x + iy» and square both sides.", "«z = x + iy» எனப் பிரதியிட்டு இருபுறமும் வர்க்கப்படுத்துக.",
-                r"(x - 4)^2 + y^2 = 16^2 \implies x^2 - 8x + 16 + y^2 = 256 \implies x^2 + y^2 - 8x - 240 = 0")
+              b("Both sides of the modulus equation are nonnegative. Taking the positive square root of 256 recovers 16, so squaring adds no points to the locus.",
+                "மட்டுச் சமன்பாட்டின் இருபுறமும் குறையற்றவை. 256 இன் நேர்ம வர்க்கமூலம் 16 என்பதால் வர்க்கப்படுத்தும்போது நியமப்பாதையில் கூடுதல் புள்ளிகள் சேராது.")
           ],
-          [
-              b("Common mistake: using «16» instead of «16^2 = 256» on the right-hand side.",
-                "பொதுவான தவறு: வலப்பக்கத்தில் «16^2 = 256»-க்குப் பதிலாக «16» என எழுதுவது.")
-          ],
-          b("Cartesian locus", "கார்ட்டீசியன் சமன்பாடு", r"x^2 + y^2 - 8x - 240 = 0")),
+          b("Cartesian equation", "கார்ட்டீசியன் சமன்பாடு", r"(x-4)^2+y^2=256")),
 
         ex26("5-ii",
           [
@@ -429,34 +373,21 @@ def records():
           ],
           b("Polar form", "துருவ வடிவம்", r"\begin{gathered}2\sqrt{2}\left(\begin{gathered}\cos\left(2k\pi - \frac{3\pi}{4}\right)\\+i\sin\left(2k\pi - \frac{3\pi}{4}\right)\end{gathered}\right),\\k \in \mathbb{Z}\end{gathered}")),
 
-        ex27("1-iv",
+        ex27("1-iv", exam_steps("7-q1-iv"),
           [
-              b("Convert the numerator «-1 + i» (Quadrant II) to polar form.",
-                "தொகுதி «-1 + i»-ஐத் துருவ வடிவிற்கு மாற்றுக (இரண்டாம் கால்பகுதி).",
-                r"-1 + i = \sqrt{2}\left(\cos\frac{3\pi}{4} + i\sin\frac{3\pi}{4}\right)"),
-              b("Write «\\operatorname{cis}\\theta=\\cos\\theta+i\\sin\\theta». The divisor has modulus 1, so the quotient keeps the numerator's modulus and subtracts the angles.",
-                "«\\operatorname{cis}\\theta=\\cos\\theta+i\\sin\\theta» என்க. பகுதியின் மட்டு 1; எனவே ஈவின் மட்டு தொகுதியின் மட்டுக்குச் சமம். கோணங்களைக் கழிக்கவும்.",
-                r"\frac{\sqrt{2}\operatorname{cis}\frac{3\pi}{4}}{\operatorname{cis}\frac{\pi}{3}} = \sqrt{2}\operatorname{cis}\left(\frac{3\pi}{4} - \frac{\pi}{3}\right) = \sqrt{2}\operatorname{cis}\frac{5\pi}{12}"),
-              b("Write the general polar form.", "பொது துருவ வடிவில் எழுதுக.",
-                r"\sqrt{2}\left(\cos\left(2k\pi + \frac{5\pi}{12}\right) + i\sin\left(2k\pi + \frac{5\pi}{12}\right)\right),\quad k \in \mathbb{Z}")
+              b("Adding whole turns leaves the sine and cosine unchanged. All arguments of the quotient are therefore",
+                "முழுச் சுற்றுகளைக் கூட்டினால் சைன், கொசைன் மதிப்புகள் மாறாது. எனவே ஈவின் அனைத்து வீச்சுகளும்",
+                r"\theta=\dfrac{5\pi}{12}+2k\pi,\quad k\in\mathbb Z")
           ],
-          [
-              b("For a divisor of modulus «r_2>0», divide the moduli and subtract the arguments.",
-                "பகுதியின் மட்டு «r_2>0» எனில் மட்டுக்களை வகுத்து வீச்சுகளைக் கழிக்கவும்.",
-                r"\begin{aligned}\frac{r_1\operatorname{cis}\theta_1}{r_2\operatorname{cis}\theta_2}&=\frac{r_1}{r_2}\operatorname{cis}(\theta_1-\theta_2)\end{aligned}")
-          ],
-          b("Polar form", "துருவ வடிவம்", r"\begin{gathered}\sqrt{2}\left(\begin{gathered}\cos\left(2k\pi + \frac{5\pi}{12}\right)\\+i\sin\left(2k\pi + \frac{5\pi}{12}\right)\end{gathered}\right),\\k \in \mathbb{Z}\end{gathered}")),
+          b("Polar form", "துருவ வடிவம்", r"\sqrt2\left[\cos\dfrac{5\pi}{12}+i\sin\dfrac{5\pi}{12}\right]")),
 
-        ex27("2-i",
+        ex27("2-i", exam_steps("7-q2-i"),
           [
-              b("Add the arguments when multiplying polar forms.", "பெருக்கலில் வீச்சுகளைக் கூட்டவும்.",
-                r"\cos\left(\frac{\pi}{6} + \frac{\pi}{12}\right) + i\sin\left(\frac{\pi}{6} + \frac{\pi}{12}\right) = \cos\frac{\pi}{4} + i\sin\frac{\pi}{4} = \frac{1}{\sqrt{2}}(1 + i)")
+              b("The angle is in the first quadrant, so both components are positive. On the unit circle, the coordinates at this angle are equal.",
+                "கோணம் முதல் காற்பகுதியில் உள்ளதால் இரு பகுதிகளும் நேர்மம். அலகு வட்டத்தில் இக்கோணத்திற்குரிய இரு ஆயங்களும் சமம்.",
+                r"\cos\dfrac{\pi}{4}=\sin\dfrac{\pi}{4}=\dfrac{1}{\sqrt2}")
           ],
-          [
-              b("Verification: «\\frac{\\pi}{6} + \\frac{\\pi}{12} = \\frac{3\\pi}{12} = \\frac{\\pi}{4}».",
-                "சரிபார்ப்பு: «\\frac{\\pi}{6} + \\frac{\\pi}{12} = \\frac{3\\pi}{12} = \\frac{\\pi}{4}».")
-          ],
-          b("Rectangular form", "செவ்வக வடிவம்", r"\frac{1}{\sqrt{2}}(1 + i)")),
+          b("Rectangular form", "செவ்வக வடிவம்", r"\dfrac{1+i}{\sqrt2}")),
 
         ex27("2-ii",
           [
