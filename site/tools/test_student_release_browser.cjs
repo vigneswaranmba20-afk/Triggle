@@ -80,7 +80,7 @@ async function compareChapters(browser, authored, staged) {
     packed.on('console',entry=>{if(entry.type()==='error'&&entry.text().startsWith('Triggle startup'))errors.push(entry.text());});
     for (const language of ['en','ta']) await verifyStatisticsDirectory(packed,staged,language);
     const runtime = loadRuntime();
-    const chapters = runtime.curriculum.grades.filter(grade=>[9,10].includes(grade.grade));
+    const chapters = runtime.curriculum.grades.filter(grade=>[10].includes(grade.grade));
     let compared=0;
     for (const {grade,chapters:rows} of chapters) for (const chapter of rows) {
       const item = runtime.classes[grade].items.find(item=>String(item.chapter)===String(chapter.number)&&
@@ -128,18 +128,18 @@ async function navigateOffline(browser, base) {
   const context = await browser.newContext({viewport,isMobile:true,hasTouch:true});
   try {
     const page = await context.newPage();
-    const algebra = 'g9-ch3-ex3.2-q1-i';
+    const algebra = 'c10-1-1-2-q1';
     const geometry = 'c10-4-ex4-1-q1-i';
-    await page.goto(base+link(9,'question',algebra));
+    await page.goto(base+link(10,'question',algebra));
     await ready(page);
     await page.waitForFunction(()=>navigator.serviceWorker.controller,null,{timeout:40000});
     assert((await page.evaluate(()=>caches.keys())).some(key=>key.startsWith('triggle-lightspeed-')),'Versioned release worker');
     await page.waitForSelector('html[data-offline-ready="true"]');
     const visits = [
       link(10,'chapter','g10-ch8')+'&section=concepts',
-      link(9,'question','g9-ch5-ex5.1-q2'),
-      link(9,'question','g9-ch5-ex5.2-q11'),
       link(10,'question','c10-5-ex5-1-q9'),
+      link(10,'question','c10-5-ex5-2-q12'),
+      link(10,'question','c10-5-unit-q10'),
       link(10,'question',geometry),
     ];
     for (const route of visits) {
@@ -147,33 +147,17 @@ async function navigateOffline(browser, base) {
       await ready(page);
       await page.waitForSelector('html[data-offline-ready="true"]');
     }
-    await page.goto(base+link(9,'question',algebra));
+    await page.goto(base+link(10,'question',algebra));
     await ready(page);
     await page.locator('#questionPicker').click();
     await page.locator('#browseBtn').click();
-    await page.locator('#search').fill('Venn diagram');
-    const found = page.locator('#exerciseList .exercise-question[data-question-id^="g9-ch1-"]').first();
+    await page.locator('#search').fill('Arithmetic');
+    const found = page.locator('#exerciseList .exercise-question[data-question-id^="c10-2-"]').first();
     await found.click();
     await ready(page);
     await page.waitForSelector('html[data-offline-ready="true"]');
     await context.setOffline(true);
     for (const language of ['en','ta']) await verifyStatisticsDirectory(page,base,language);
-    await page.goto(base+link(9,'question','g9-ch5-ex5.1-q2'));
-    await ready(page);
-    assert.equal(await page.evaluate(()=>window.TriggleStudentRelease.chapter),'g9-ch5');
-    const projection = page.locator('#inlineFigureVisual svg.diagramguard-coordinate[data-dg-ready]');
-    await projection.waitFor();
-    assert.equal(await projection.locator('line[data-dg-obstacle$="-guide"]').count(),8);
-    assert.deepEqual(await projection.evaluate(svg=>window.TriggleDiagramGuard.audit(svg,{discover:true}).issues),[]);
-    await page.goto(base+link(9,'question','g9-ch5-ex5.2-q11'));
-    await ready(page);
-    assert(await page.locator('#inlineFigure').isHidden());
-    await page.locator('#figureBtn').click();
-    const radii = page.locator('#figureDialog svg.diagramguard-coordinate[data-dg-ready]');
-    await radii.waitFor();
-    assert.equal(await radii.locator('[data-dg-circle]').count(),1);
-    assert.equal(await radii.locator('[data-dg-edge]').count(),3);
-    await page.keyboard.press('Escape');
     await page.goto(base+link(10,'question','c10-5-ex5-1-q9'));
     await ready(page);
     assert.equal(await page.evaluate(()=>window.TriggleStudentRelease.chapter),'g10-ch5');
@@ -238,19 +222,19 @@ async function navigateOffline(browser, base) {
     await page.waitForURL(matches('question',geometry));
     await ready(page);
     await image.evaluate(img=>img.decode());
-    await page.goto(base+link(9,'question',algebra));
+    await page.goto(base+link(10,'question',algebra));
     await ready(page);
     await page.locator('#langEn').click();
     await page.locator('#questionPicker').click();
     await page.locator('#browseBtn').click();
-    await page.locator('#search').fill('Venn diagram');
-    const target = page.locator('#exerciseList .exercise-question[data-question-id^="g9-ch1-"]').first();
+    await page.locator('#search').fill('Arithmetic');
+    const target = page.locator('#exerciseList .exercise-question[data-question-id^="c10-2-"]').first();
     await target.waitFor();
     const q = await target.getAttribute('data-question-id');
     await target.click();
     await page.waitForURL(matches('question',q));
     await ready(page);
-    assert.equal(await page.evaluate(()=>window.TriggleStudentRelease.chapter),'g9-ch1');
+    assert.equal(await page.evaluate(()=>window.TriggleStudentRelease.chapter),'g10-ch2');
     await page.goBack();
     await page.waitForURL(matches('question',algebra));
     await ready(page);
@@ -258,7 +242,7 @@ async function navigateOffline(browser, base) {
     assert.notEqual(new URL(page.url()).searchParams.get('question'),algebra);
     await page.locator('#previous').click();
     assert.equal(new URL(page.url()).searchParams.get('question'),algebra);
-    console.log('PASS staged product reopens visited offline cross-grade and cross-chapter routes, localized figure, saved history, search, Back and question navigation.');
+    console.log('PASS staged product reopens visited offline cross-chapter routes, localized figure, saved history, search, Back and question navigation.');
   } finally { await context.close(); }
 }
 

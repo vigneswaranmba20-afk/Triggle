@@ -244,7 +244,7 @@
     },
     "node site/tools/bulk/test_trace_reconcile.cjs": {
       "command": "node site/tools/bulk/test_trace_reconcile.cjs",
-      "fingerprint": "c32a9b55699995474970c7b9fb80552f591338c0a11acf3514d8acc95b2c8514"
+      "fingerprint": "6fc24b788cdd6da5b6dfaaf0bac77bbbeeb1fba4cca0c997b65e8db1ceb8900d"
     },
     "node site/tools/bulk/test_trace_broker.cjs": {
       "command": "node site/tools/bulk/test_trace_broker.cjs",
@@ -1300,7 +1300,7 @@
     },
     "node site/tools/test_cloudflare_release_browser.cjs --local \"$G12_STAGE\"": {
       "command": "node site/tools/test_cloudflare_release_browser.cjs --local \"$G12_STAGE\"",
-      "fingerprint": "0c84450f7afd6c7bcecac6abf69bdf2f2f2ee55cb2f0aae17f67a2e0c7a7e6e9"
+      "fingerprint": "997683e271e95410668e2ffd129cee5ca533b978bf7f11f38a4a5e471b2bb135"
     },
     "python development/g12/infinity/test_content.py": {
       "command": "python development/g12/infinity/test_content.py",
