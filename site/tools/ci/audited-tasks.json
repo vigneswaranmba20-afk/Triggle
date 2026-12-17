@@ -1156,7 +1156,7 @@
     },
     "python docs/exam-intelligence/v3-1/test_v31_regression.py": {
       "command": "python docs/exam-intelligence/v3-1/test_v31_regression.py",
-      "fingerprint": "5a35891c4222bd2ed929261721ba7175b0d4c1278e7bb7e6ce31aed61fe1ceca"
+      "fingerprint": "23be17e301ef8ae674a21c37c3e3a9ba1c27e44f39b5aa1fdd3e59c28757f0c1"
     },
     "node site/tools/test_g12_exam_browser.cjs": {
       "command": "node site/tools/test_g12_exam_browser.cjs",
