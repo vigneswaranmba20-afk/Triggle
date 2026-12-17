@@ -1,64 +1,6 @@
 {
   "baseCommit": "e1d20cb85d7776d0a6ea92d00a23f1741c2f4178",
   "files": {
-    "data/class-9.js": {
-      "sha256": "43a89a10a92fad10ea6a19c8b7ea5d96fff56218ce864f997e45472fc722370e",
-      "ids": [
-        "c9-example-6-1",
-        "c9-example-6-2",
-        "c9-example-6-3",
-        "c9-example-6-4",
-        "c9-exercise-6-1-q1",
-        "c9-exercise-6-1-q2",
-        "c9-exercise-6-1-q3",
-        "c9-exercise-6-1-q4",
-        "c9-exercise-6-1-q5",
-        "c9-exercise-6-1-q6",
-        "c9-exercise-6-1-q7",
-        "c9-exercise-6-1-q8",
-        "c9-exercise-6-1-q9",
-        "c9-exercise-6-1-q10",
-        "c9-exercise-6-2-q1-i",
-        "c9-exercise-6-2-q1-ii",
-        "c9-exercise-6-2-q1-iii",
-        "c9-exercise-6-2-q1-iv",
-        "c9-exercise-6-2-q2-i",
-        "c9-exercise-6-2-q2-ii",
-        "c9-exercise-6-2-q2-iii",
-        "c9-exercise-6-2-q3",
-        "c9-exercise-6-2-q4",
-        "c9-exercise-6-3-q-i",
-        "c9-exercise-6-3-q-ii",
-        "c9-exercise-6-3-q-iii",
-        "c9-exercise-6-3-q-iv",
-        "c9-exercise-6-4-q1-i",
-        "c9-exercise-6-4-q1-ii",
-        "c9-exercise-6-4-q1-iii",
-        "c9-exercise-6-4-q1-iv",
-        "c9-exercise-6-4-q1-v",
-        "c9-exercise-6-4-q1-vi",
-        "c9-exercise-6-4-q4",
-        "c9-exercise-6-4-q5",
-        "c9-exercise-6-4-q6",
-        "c9-exercise-6-5-q1",
-        "c9-exercise-6-5-q2",
-        "c9-exercise-6-5-q3",
-        "c9-exercise-6-5-q4",
-        "c9-exercise-6-5-q7",
-        "c9-exercise-6-5-q8",
-        "c9-exercise-6-5-q9",
-        "c9-exercise-6-5-q10",
-        "c9-1-1-practice-1",
-        "c9-2-2-practice-2",
-        "c9-3-3-practice-3",
-        "c9-3-3-practice-4",
-        "c9-4-4-practice-5",
-        "c9-5-5-practice-6",
-        "c9-7-7-practice-7",
-        "c9-8-8-practice-8",
-        "c9-9-9-practice-9"
-      ]
-    },
     "data/class-10.js": {
       "sha256": "458954d73988b14b987f0a3abbfba88b097ab6bbfae064c92237cfec56994b7b",
       "ids": [
@@ -151,21 +93,13 @@
       "sha256": "c732e360a6a81134259d7adfa339d8cc9ab6bda4dd021671732890bc2bb5526f"
     },
     "data/video-production-plan.json": {
-      "sha256": "31a41a4c533e65774893831d99d9ae2f0fc5ff4cce5844164742a27cc26b3f51"
-    },
-    "class9-classic.html": {
-      "sha256": "b2d11b0865bae7edfa8d90063062d6ed0c9ccfeceb6a46358177fced1d8da576",
-      "uiOnlyAdditions": [
-        "<script src=\"./data/problem-difficulty.js?v=standard-20261111\"></script>",
-        "<span id=\"classicDifficulty\" lang=\"en\" hidden style=\"margin:3px 0 5px;padding:2px 7px;border:1px solid #d8d3df;border-radius:6px;background:#f7f5fa;color:#3f3550;font:600 12px/1.5 system-ui,sans-serif\"></span>",
-        "    const difficulty=window.TriggleDifficulty?.get({id:'c9-'+q.id,classNum:9});\n    $('classicDifficulty').hidden=!difficulty;\n    $('classicDifficulty').textContent=difficulty?({easy:'🟢 Easy',medium:'🟡 Medium',difficult:'🔴 Difficult'}[difficulty.level]):'';\n"
-      ]
+      "sha256": "5e5696227aa897cfca08b0e2aad7979b8efa3944bad6cbd8897c78cd66d9128a"
     },
     "playground.html": {
       "sha256": "bbdd968f692740fe3cd585e76500ec79c0404bc460f858daff76234a4dd73ac8"
     },
     "grades.html": {
-      "sha256": "d9f6787363b52ceadf4adc47cf6eb9e9ced963d8b1c4a63527fcf78faaef6ad4"
+      "sha256": "7e61bfe47b62e4823e4f48374890261e930c2407155d1570333a0291569c89b3"
     },
     "grades-legacy.html": {
       "sha256": "0266ec08897ad2fe5f01d379ace2dfdffb039b81fe5f945c7efb8a345ed4b86c"

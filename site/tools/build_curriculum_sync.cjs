@@ -17,11 +17,10 @@ const vm = require('node:vm');
 const prepareRecords = require('../assets/student-records.js');
 
 const SOURCE_DIR = path.resolve(__dirname, '..');
-const ACTIVE_GRADES = [9, 10];
+const ACTIVE_GRADES = [10];
 const SCHEMA_VERSION = 1;
 const MIN_APP_VERSION = '1.0.0';
 const CLASSIC_SCRIPT_TAG = /<script(?: defer)? src="\.\/([^"?]+)(?:\?[^"<>]*)?"><\/script>/g;
-const MATH_FILE = 'data/g9-clear-math.js';
 const DIFFICULTY_FILE = 'data/problem-difficulty.js';
 
 function sha256Hex(bufferOrString) {
@@ -52,12 +51,6 @@ function loadVerifiedSourceData() {
     grades: fullCurriculum.grades.filter(row => ACTIVE_GRADES.includes(row.grade)),
   };
 
-  // Extract Grade 9 clear-math declarative records
-  const mathCode = js.get(MATH_FILE);
-  const mathMatch = mathCode.match(/\bconst records=(\[[\s\S]*?\]);\r?\nconst texts=(\{[\s\S]*?\});\r?\nconst diagramLabels=/);
-  assert(mathMatch, 'Grade 9 math source format changed');
-  const g9MathRecords = JSON.parse(mathMatch[1]);
-
   // Extract difficulty metadata
   const diffCode = js.get(DIFFICULTY_FILE);
   const diffMatch = diffCode.match(/const metadata=(\{[\s\S]*?\n\});/);
@@ -71,11 +64,11 @@ function loadVerifiedSourceData() {
   return {
     classes,
     curriculum,
-    g9MathRecords,
+    g9MathRecords: [],
     difficulty,
     rawVideos,
     rawPlans,
-    g9Ch5Overrides: windowObj.TriggleG9Ch5Overrides ? [...windowObj.TriggleG9Ch5Overrides] : [],
+    g9Ch5Overrides: [],
   };
 }
 

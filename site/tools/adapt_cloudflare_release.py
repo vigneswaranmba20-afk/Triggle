@@ -206,13 +206,13 @@ def adapt(root):
     urls = [node.text for node in tree.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
     alternates = tree.findall(".//{http://www.w3.org/1999/xhtml}link")
     assert len(urls) == len(set(urls)), "Duplicate sitemap URLs"
-    assert len(alternates) == 120, f"Expected 120 hreflang links in sitemap, got {len(alternates)}"
+    assert len(alternates) == 60, f"Expected 60 hreflang links in sitemap, got {len(alternates)}"
     parsed = [urlsplit(u) for u in urls]
     assert all(u.scheme == "https" and u.netloc == "samacheermaths.in" and not u.fragment for u in parsed)
     base = [u for u in parsed if u.path == "/site/"]
-    assert len(base) == 40, "Unexpected Grade 9/10 sitemap coverage"
-    assert sum("lang=ta" in u.query for u in base) == 20
-    assert sum("class=9" in u.query for u in base) == 20
+    assert len(base) == 20, "Unexpected Grade 10 sitemap coverage"
+    assert sum("lang=ta" in u.query for u in base) == 10
+    assert sum("class=9" in u.query for u in base) == 0
     assert sum("class=10" in u.query for u in base) == 18
     g12_search = [u for u in parsed if u.path != "/site/"]
     if g12_search:

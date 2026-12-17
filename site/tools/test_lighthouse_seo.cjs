@@ -32,25 +32,21 @@ function checkStaticArtifacts(ghDir, cfDir) {
     'Sitemap: https://samacheermaths.in/site/sitemap.xml',
   ]) assert(robots.includes(rule), 'robots.txt missing rule: ' + rule);
 
-  // 2. Both root /sitemap.xml and /site/sitemap.xml match and include 40 canonical URLs + 120 hreflang alternates
+  // 2. Both root /sitemap.xml and /site/sitemap.xml match and include 20 canonical URLs + 60 hreflang alternates
   const rootSitemap = fs.readFileSync(path.join(cfDir, 'sitemap.xml'), 'utf8');
   const siteSitemap = fs.readFileSync(path.join(cfDir, 'site/sitemap.xml'), 'utf8');
   assert.equal(rootSitemap, siteSitemap, 'Root and site sitemaps must match');
   const locs = [...rootSitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].replace(/&amp;/g, '&'));
-  assert.equal(locs.length, 40, 'Expected 40 sitemap URLs');
-  assert.equal(new Set(locs).size, 40, 'Sitemap URLs must be unique');
+  assert.equal(locs.length, 20, 'Expected 20 sitemap URLs');
+  assert.equal(new Set(locs).size, 20, 'Sitemap URLs must be unique');
   assert(locs.every(u => u.startsWith('https://samacheermaths.in/site/')), 'All sitemap URLs must target samacheermaths.in/site/');
-  assert(!locs.some(u => /class=1[12]|g1[12]-|github\.io|pages\.dev/.test(u)), 'Sitemap must never expose G11/G12 or mirror hosts');
-  for (let i = 1; i <= 9; i++) {
-    assert(locs.includes(`https://samacheermaths.in/site/?class=9&chapter=g9-ch${i}`), `Missing EN g9-ch${i}`);
-    assert(locs.includes(`https://samacheermaths.in/site/?class=9&chapter=g9-ch${i}&lang=ta`), `Missing TA g9-ch${i}`);
-  }
+  assert(!locs.some(u => /class=(?:9|11|12)|g(?:9|11|12)-|github\.io|pages\.dev/.test(u)), 'Sitemap must never expose retired G9/G11/G12 or mirror hosts');
   for (let i = 1; i <= 8; i++) {
     assert(locs.includes(`https://samacheermaths.in/site/?class=10&chapter=g10-ch${i}`), `Missing EN g10-ch${i}`);
     assert(locs.includes(`https://samacheermaths.in/site/?class=10&chapter=g10-ch${i}&lang=ta`), `Missing TA g10-ch${i}`);
   }
   const alternates = [...rootSitemap.matchAll(/<xhtml:link rel="alternate" hreflang="(en|ta|x-default)" href="([^"]+)"\/>/g)];
-  assert.equal(alternates.length, 120, 'Expected 3 hreflang links per 40 URLs');
+  assert.equal(alternates.length, 60, 'Expected 3 hreflang links per 20 URLs');
 
   // 3. Duplicate indexing guard: GitHub Pages has mirror noindex; Cloudflare production strips it; _headers blocks pages.dev
   const ghHtml = fs.readFileSync(path.join(ghDir, 'site/index.html'), 'utf8');
@@ -99,11 +95,11 @@ async function checkGrade12SearchArtifacts(temp) {
   const pages = routes.map(route => route + 'index.html');
   assert.deepEqual(fs.readdirSync(dir).sort(), ['index.html', ...routes.slice(1).map(route => route.slice(0,-1))].sort());
   const sitemap = fs.readFileSync(path.join(mirrorSite, 'sitemap.xml'), 'utf8');
-  assert.equal((sitemap.match(/<loc>/g) || []).length, 53);
+  assert.equal((sitemap.match(/<loc>/g) || []).length, 33);
   assert(!/<loc>[^<]*#/.test(sitemap), 'Sitemap must omit reader fragments');
   const mirrorMeta = 'data-github-pages-mirror';
   const home = fs.readFileSync(path.join(mirrorSite, 'index.html'), 'utf8');
-  assert(home.includes('href="./class-12/"') && home.includes('Classes 9, 10 and 12'));
+  assert(home.includes('href="./class-12/"') && home.includes('Classes 10 and 12'));
   for (let i = 0; i < pages.length; i++) {
     const html = fs.readFileSync(path.join(dir, pages[i]), 'utf8');
     const canonical = 'https://samacheermaths.in/site/class-12/' + routes[i];
@@ -171,7 +167,7 @@ async function checkRenderedCrawlability(cfDir) {
     assert.equal(homeEn.title, 'Samacheer Maths');
     assert(homeEn.desc.includes('Samacheer Kalvi Maths'), homeEn.desc);
     assert.equal(homeEn.canon, 'https://samacheermaths.in/site/');
-    assert.deepEqual(homeEn.gradeLinks, ['./?class=9', './?class=10']);
+    assert.deepEqual(homeEn.gradeLinks, ['./?class=10']);
 
     await page.goto(host.base + '?lang=ta');
     await page.locator('body:not(.ver-starting)').waitFor();
@@ -182,13 +178,12 @@ async function checkRenderedCrawlability(cfDir) {
       gradeLinks: [...document.querySelectorAll('a.discover-grade[href]')].map(a => a.getAttribute('href')),
     }));
     assert.equal(homeTa.title, 'சமச்சீர் கணிதம்');
-    assert(homeTa.desc.includes('சமச்சீர் கல்வி கணிதம்') && homeTa.desc.includes('9, 10') && homeTa.desc.includes('தமிழிலும்'), homeTa.desc);
+    assert(homeTa.desc.includes('சமச்சீர் கல்வி கணிதம்') && homeTa.desc.includes('10') && homeTa.desc.includes('தமிழிலும்'), homeTa.desc);
     assert.equal(homeTa.canon, 'https://samacheermaths.in/site/?lang=ta');
-    assert.deepEqual(homeTa.gradeLinks, ['./?class=9&lang=ta', './?class=10&lang=ta']);
+    assert.deepEqual(homeTa.gradeLinks, ['./?class=10&lang=ta']);
 
-    // Class 9 & Class 10 EN & TA: all 17 chapters exposed as crawlable <a href> links + bilingual metadata
+    // Class 10 EN & TA: all 8 chapters exposed as crawlable <a href> links + bilingual metadata
     for (const [grade, count, expectedEnTerm, expectedTaTerm] of [
-      [9, 9, 'Class 9 Maths Solutions', 'ஒன்பதாம் வகுப்பு கணிதம்'],
       [10, 8, 'Class 10 Maths Solutions', 'பத்தாம் வகுப்பு கணிதம்'],
     ]) {
       await page.goto(`${host.base}?class=${grade}`);

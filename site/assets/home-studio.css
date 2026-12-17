@@ -469,9 +469,6 @@ html[lang=ta] .home-active .discover-home-classes h1 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(.5rem, 2vw, 1rem);
 }
-.home-active .discover-grade-grid:has(> .discover-grade-12) {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-}
 .home-active .discover-grade-grid > .discover-grade-12.g12-preview-entry { grid-column: auto; }
 .home-active .discover-grade-grid .discover-grade {
   --atlas-card: #ecebd8;

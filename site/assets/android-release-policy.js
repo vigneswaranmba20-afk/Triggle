@@ -2,13 +2,13 @@
 (() => {
   'use strict';
 
-  const grades = Object.freeze([9, 10]);
+  const grades = Object.freeze([10]);
   const allowsGrade = grade => grades.includes(Number(grade));
   const chapterId = (id, grade) => typeof id === 'string' && new RegExp(`^g${grade}-ch[1-9]\\d*$`).test(id);
   const questionId = (id, grade) => typeof id === 'string' && new RegExp(`^[cg]${grade}-[\\w.-]+$`).test(id);
-  const excludedModule = /(?:^|[/_-])(?:exam-papers|question-papers|exam-intelligence|g1[12]-preview|teacher-review|reviewer|dashboard)(?:[./_?-]|$)/i;
-  const higherGrade = /(?:^|[/_-])(?:g|c|grade[-_]?|class[-_]?)1[12](?:[./_-]|$)/i;
-  const excludedPath = path => excludedModule.test(path) || higherGrade.test(path);
+  const excludedModule = /(?:^|[/_-])(?:exam-papers|question-papers|exam-intelligence|g1[12]-preview|teacher-review|reviewer|dashboard|class9-classic)(?:[./_?-]|$)/i;
+  const retiredOrHigherGrade = /(?:^|[/_-])(?:g|c|grade[-_]?|class[-_]?)(?:9|1[12])(?:[./_-]|$)/i;
+  const excludedPath = path => excludedModule.test(path) || retiredOrHigherGrade.test(path);
 
   function isExcludedRoute(url) {
     // Legacy paths and fragments can also be percent encoded.
@@ -18,7 +18,7 @@
       return true;
     }
     const p = url.searchParams;
-    return p.getAll('class').some(grade => !allowsGrade(grade) || !/^(9|10)$/.test(grade)) ||
+    return p.getAll('class').some(grade => !allowsGrade(grade) || grade !== '10') ||
       ['chapter', 'question', 'section', 'module'].some(key => p.getAll(key).some(excludedPath));
   }
 

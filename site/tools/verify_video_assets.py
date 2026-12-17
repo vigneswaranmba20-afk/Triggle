@@ -5,13 +5,13 @@ root=Path(__file__).resolve().parent.parent
 manifest=json.loads((root/'data/video-lessons.json').read_text(encoding='utf-8'))
 assert manifest['schemaVersion']==1
 ids=set()
-for grade in (9,10,11,12):
+for grade in (10,11,12):
  s=(root/f'data/class-{grade}.js').read_text(encoding='utf-8')
  m=re.search(r'window\.TRIGGLE_CLASSES\['+str(grade)+r'\]\s*=\s*(\{.*?\});?\s*$',s,re.S)
  assert m,grade
  data=json.loads(m.group(1))
  ids.update(item['id'] for item in data['items'])
-assert len(ids)==105, f'expected 105 existing question IDs; got {len(ids)}'
+assert len(ids)==52, f'expected 52 existing question IDs; got {len(ids)}'
 seen=set()
 for r in manifest['lessons']:
  assert r['questionId'] in ids,r['questionId']

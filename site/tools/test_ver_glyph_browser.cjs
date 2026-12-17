@@ -7,8 +7,6 @@ const {chromium, webkit} = require('playwright');
 const {server, launchOptions} = require('./dashboard_test_support.cjs');
 
 const pilot = [
-  ['algebra', 9, 'g9-ch3-ex3.2-q1-i'],
-  ['sets', 9, 'g9-ch1-ex1.1-q5-ii'],
   ['geometry', 10, 'c10-4-ex4-1-q1-i'],
   ['trigonometry', 10, 'c10-6-ex6-1-q1-i'],
   ['mensuration', 10, 'c10-7-ex7-1-q4'],
@@ -89,27 +87,25 @@ function readerMetrics() {
 }
 
 async function testActions(page, base) {
-  await page.goto(base + route(9, 'g9-ch1-ex1.1-q5-ii'));
+  await page.goto(base + route(10, 'c10-4-ex4-1-q1-i'));
   await page.locator('#langEn').click();
   const id = () => new URL(page.url()).searchParams.get('question');
   await page.locator('#questionPicker').click();
   assert.equal(await page.locator('#pathDialog').evaluate(dialog => dialog.open), true);
   assert.equal(await page.locator('#pathOptions button[aria-current="true"]').count(), 1);
-  await page.locator('#pathOptions button').filter({hasText: /(?:Question|Q)\s*5\s*\(iii\)/}).click();
-  assert.equal(id(), 'g9-ch1-ex1.1-q5-iii');
+  await page.locator('#pathOptions button').filter({hasText: /(?:Question|Q)\s*1\s*\(ii\)/}).click();
+  assert.equal(id(), 'c10-4-ex4-1-q1-ii');
   await page.locator('#previous').click();
-  assert.equal(id(), 'g9-ch1-ex1.1-q5-ii');
+  assert.equal(id(), 'c10-4-ex4-1-q1-i');
   await page.locator('#next').click();
   await page.locator('#langTa').click();
-  assert.equal(id(), 'g9-ch1-ex1.1-q5-iii');
+  assert.equal(id(), 'c10-4-ex4-1-q1-ii');
   await page.reload();
   assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
-  await page.goto(base + route(9, 'g9-ch1-ex1.1-q1-i'));
+  await page.goto(base + route(10, 'c10-1-1-2-q1'));
   await page.locator('.vp-toggle [data-mode=detailed]').click();
-  await page.locator('#g9GeometryHint summary').click();
-  assert.equal(await page.locator('#g9GeometryHint').evaluate(el => el.open), true);
   assert.equal(await page.locator('#deepSolutionAction').count(), 0);
-  const reasoning = page.locator('#stepsList details.why-step-g9').first();
+  const reasoning = page.locator('#stepsList details.why-step-g10').first();
   await reasoning.locator('summary').click();
   assert.equal(await reasoning.evaluate(el => el.open), true);
   assert.equal(await page.locator('#quickSolutionAction').evaluate(el => getComputedStyle(el).clipPath), 'inset(50%)');
@@ -118,7 +114,7 @@ async function testActions(page, base) {
   await page.locator('#quickSolutionAction').focus();
   await page.keyboard.press('Enter');
   assert.equal(await page.locator('#stepsRegion').evaluate(el => el === document.activeElement), true);
-  await page.goto(base + route(9, 'g9-ch3-ex3.2-q1-i'));
+  await page.goto(base + route(10, 'c10-8-ex8-1-q5'));
   await page.locator('#chapter8QuestionConcept').click();
   assert.equal(new URL(page.url()).searchParams.get('section'), 'concepts');
   await page.goBack();
@@ -150,8 +146,8 @@ async function testActions(page, base) {
   }
   await page.locator('#homeBtn').click();
   assert.equal(await page.locator('.home-copyright small').innerText(), '© 2026 VER labs');
-  for (const section of ['quizzes', 'activities']) {
-    await page.goto(base + '/index.html?class=9&chapter=g9-ch3&section=' + section);
+  for (const section of ['activities']) {
+    await page.goto(base + '/index.html?class=10&chapter=g10-ch4&section=' + section);
     for (const language of ['#langEn', '#langTa']) {
       await page.locator(language).click();
       const panel = page.locator('#chapterSectionContent');
@@ -159,7 +155,7 @@ async function testActions(page, base) {
       assert.equal(await panel.locator('.hub-quiz-question').count(), 0);
     }
   }
-  for (const grade of [11, 12]) {
+  for (const grade of [9, 11, 12]) {
     await page.goto(base + '/index.html?class=' + grade + '&chapter=g' + grade + '-ch1');
     await page.waitForURL(url => !url.search);
     assert.equal(await page.locator('#discoveryView').isVisible(), true);

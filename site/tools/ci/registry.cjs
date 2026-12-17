@@ -30,15 +30,12 @@ function scriptCommands(name, parents = []) {
 function domain(command) {
   // Shared consumers are included with every projection. Grade ownership is an
   // inventory label only; it is never used to infer the scope of a changed path.
-  if (/test_(?:g9_|why_step_g9|textbook_ex1_1|real_numbers_ch2)/.test(command) ||
-      command.includes('docs/curriculum/grade-9/')) return 'g9';
   if (/test_(?:g10_|grade10_|chatgpt_math_g10|why_step_g10)/.test(command)) return 'g10';
   if (/test_g12_matrix/.test(command)) return 'g12-reader';
   return 'shared';
 }
 
 const gradeInputs = {
-  g9: ['site/data/', 'site/assets/', 'site/figures/', 'docs/curriculum/grade-9/'],
   g10: ['site/data/', 'site/assets/', 'site/figures/', 'docs/curriculum/grade-10/'],
   'g12-reader': ['development/g12/', 'site/data/', 'site/assets/', 'site/exam-papers/'],
   shared: ['site/', 'development/', 'docs/'],
@@ -75,7 +72,6 @@ for (const command of scriptCommands('test:webkit')) {
   const area = domain(command);
   add('browser', command, command.includes('test_g10_ch5_line_figures') ? 74 : 85, [area], gradeInputs[area], ['webkit']);
 }
-add('browser', 'node site/tools/test_g9_adaptive_dock_browser.cjs', 25, ['g9'], gradeInputs.g9, ['chromium']);
 add('browser', 'node site/tools/test_speedguard.cjs --browser', 18, ['smoke'], ['site/'], ['chromium']);
 add('browser', 'node site/tools/test_g12_matrix_concepts_browser.cjs', 62, ['g12-reader'], gradeInputs['g12-reader'], ['chromium']);
 add('browser', 'bash ' + taskScript + ' infinity-webkit', 40, ['g12-infinity'], ['development/g12/'], ['webkit']);

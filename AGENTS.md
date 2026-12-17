@@ -1,8 +1,20 @@
 # AI coding-agent guidance for Triggle
 
-## Active grade policy — 2 December 2026
+## Active grade policy — 16 December 2026 (PROJECT STREAMLINE V3.0)
 
-The public website offers Grades 9 and 10 in the main application and Class 12 (+2) through the maintained student reader at `/site/g12-preview/`. Production uses the versioned access mode in `development/g12/production.env`. Preserve private-mode authentication for intentionally locked deployments, Grade 11 restrictions, and the existing native Android grade allowlist. Keep legacy Grade 12 pilots and raw files out of the student release.
+**Grade 9 is permanently retired.** Samacheermaths supports **only Grade 10 Mathematics and Class 12 (+2) Mathematics** (English and Tamil). The public website offers Grade 10 in the main application and Class 12 (+2) through the maintained student reader at `/site/g12-preview/`. Production uses the versioned access mode in `development/g12/production.env`. Preserve private-mode authentication for intentionally locked deployments, Grade 11 restrictions, and the existing native Android grade allowlist (`[10]`). Keep legacy Grade 12 pilots and raw files out of the student release.
+
+Future AI agents must **not**:
+- Generate Grade 9 content.
+- Audit Grade 9 mathematics.
+- Translate Grade 9 questions.
+- Generate Grade 9 solutions.
+- Run Grade 9 curriculum tests.
+- Reintroduce Grade 9 navigation.
+- Include Grade 9 in development estimates or coverage targets.
+- Restore Grade 9 without explicit owner authorisation.
+
+Historical Grade 9 references may remain in archival records (`docs/` and Git history) where appropriate, but must not trigger active development or testing.
 
 Public access to the existing reader does not certify curriculum completeness. Preserve individual availability and editorial notes. New higher-grade curriculum or video publication requires separate owner direction and prescribed-syllabus verification.
 
@@ -14,15 +26,13 @@ Keep `window.TriggleFeatureFlags.learnThroughVisuals` disabled in `site/assets/m
 
 ## Standing mathematics-notation requirement (user directive, 2026-11-13)
 
-**ALWAYS use ChatGPT-style mathematical typesetting in every student-facing solution (Grades 9–12, English and Tamil).** Never publish new equations as long plain strings containing `2000/9`, `√351/8`, visually detached exponents, or slash fractions. Use the offline KaTeX renderer in `site/assets/math-notation.js` with **authored structured LaTeX** (`steps[].math`, `answerMath`, and `questionMath` when needed) for true stacked fractions (`\\dfrac`), radicals (`\\sqrt{...}`), powers and indices, aligned multi-line derivations (`aligned`), and readable mobile layouts. Preserve `eq`, `answer`, original source question wording and IDs as the accessible plain-text fallback. Never infer LaTeX from prose, change maths to improve appearance, or shorten working. Long derivations should break into legible aligned lines rather than requiring horizontal page scrolling. On phones, test real rendered KaTeX glyphs, clipping, focusable formula scrolling, and answer readability at 320/390/412px; test both language interfaces, offline assets, and source/answer parity. Follow `docs/CHATGPT_STYLE_MATH_NOTATION_STANDARD.md`; failures block release. Carry this forward to every future maths batch, not only the screenshots.
+**ALWAYS use ChatGPT-style mathematical typesetting in every student-facing solution (Grades 10 and 12, English and Tamil).** Never publish new equations as long plain strings containing `2000/9`, `√351/8`, visually detached exponents, or slash fractions. Use the offline KaTeX renderer in `site/assets/math-notation.js` with **authored structured LaTeX** (`steps[].math`, `answerMath`, and `questionMath` when needed) for true stacked fractions (`\\dfrac`), radicals (`\\sqrt{...}`), powers and indices, aligned multi-line derivations (`aligned`), and readable mobile layouts. Preserve `eq`, `answer`, original source question wording and IDs as the accessible plain-text fallback. Never infer LaTeX from prose, change maths to improve appearance, or shorten working. Long derivations should break into legible aligned lines rather than requiring horizontal page scrolling. On phones, test real rendered KaTeX glyphs, clipping, focusable formula scrolling, and answer readability at 320/390/412px; test both language interfaces, offline assets, and source/answer parity. Follow `docs/CHATGPT_STYLE_MATH_NOTATION_STANDARD.md`; failures block release. Carry this forward to every future maths batch, not only the screenshots.
 
 ## Mandatory execution workflow for every Triggle content or UI task
 
 **Read and follow [the reusable Triggle master development prompt](docs/TRIGGLE_MASTER_PROMPT.md) before editing, testing, or deploying.** Its Google Drive 2025 textbook-first verification, single standard solution with independent difficulty metadata, useful question-specific figure icons, batch testing, and live deployment gates are mandatory. A repository clone does not contain the user's PDFs: use the connected Drive app to open them, and report an access blocker instead of pretending to have read them.
 
-**For the Grade 9 Set Language exact-question and navigation repair**, also follow [the dedicated reusable master prompt](docs/G9_TEXTBOOK_FIDELITY_REPAIR_MASTER_PROMPT.md) and [the source gap register](docs/G9_CH1_2025_SOURCE_GAP_REGISTER.md). Preserve exact textbook questions from the user's connected PDFs. Do not mislabel reworded questions as exact. New official questions require a verified English/Tamil page-image evidence record, preserved IDs and a passing source-to-browser comparison test. Independently authored explanations and original Venn diagrams are permitted.
-
-**Current product direction (2026-11-11):** one canonical exam solution per question; no Exam/Detailed/Fun selector or optional Detailed dialog. **No student-facing Worked Examples sections or example questions in any grade (9–12).** Preserve the authored example records in source archives for provenance, but do not expose them through chapter menus, search, navigation or new content batches. Only Exercises and Unit Exercises should open textbook questions with full standard step-by-step working. Preserve all required working. See [the implementation audit](docs/STANDARD_SOLUTIONS_2026-11-11.md) and [difficulty metadata](site/data/problem-difficulty.js).
+**Current product direction (2026-11-11):** one canonical exam solution per question; no Exam/Detailed/Fun selector or optional Detailed dialog. **No student-facing Worked Examples sections or example questions in any active grade (10 and 12).** Preserve the authored example records in source archives for provenance, but do not expose them through chapter menus, search, navigation or new content batches. Only Exercises and Unit Exercises should open textbook questions with full standard step-by-step working. Preserve all required working. See [the implementation audit](docs/STANDARD_SOLUTIONS_2026-11-11.md) and [difficulty metadata](site/data/problem-difficulty.js).
 
 This file tells coding agents (including Codex) where to find **maintained educational reference notes** before adding or revising mathematics content.
 
@@ -36,7 +46,7 @@ Read [the Phase 2 learning lab research and quality gates](docs/phase2-learning-
 - Distinguish textbook-evidenced terminology from professionally reviewed whole-lesson bilingual content. No premature `published` or `verified` flags.
 - For superscripts, fractions and bracket grouping test `site/assets/math-notation.js`, including powers that must sit outside and above the **closing** square bracket.
 
-## Before editing Grades 9–12 mathematics content
+## Before editing Grades 10 and 12 mathematics content
 
 1. Read `docs/reference-library/README.md` (source register, verified links, limitations, permissions).
 2. Read `docs/reference-library/2025-upload-audit.md` and `docs/reference-library/2025-user-textbook-manifest.json` for verified **2025 revisions** in the user's twelve uploaded books, covering every one of the 41 English/Tamil chapter pairs. The PDFs themselves are not committed to GitHub; do not pretend a repository clone can read them.

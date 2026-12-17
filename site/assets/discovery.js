@@ -6,7 +6,7 @@
   const words={
     en:{
       eyebrow:'WELCOME TO SAMACHEER MATHS',heading:'Maths should make sense.',
-      desc:'Explore one idea, see why it works, and solve the next problem yourself. Mathematics for Classes 9–10, in English and Tamil.',
+      desc:'Explore one idea, see why it works, and solve the next problem yourself. Mathematics for Classes 10 & 12, in English and Tamil.',
       start:'Start learning',discover:'Find a chapter',
       classes:'Choose your class',class:'Class',chapter:'Chapter',
       mapped:'Chapters mapped',questions:'Existing questions',
@@ -16,10 +16,10 @@
       step2:'Move a shape or number to understand the rule.',
       step3:'Use what you learnt away from the screen.',
       difference:'A simpler way to learn',access:'Free core learning · No sign-in · Offline after the first visit',
-      featured:'Try the interactive Set Language lesson',
-      featuredDesc:'Seven short ideas, a Venn-diagram lab, and step-by-step reasoning.',
+      featured:'Try an interactive lesson',
+      featuredDesc:'Short ideas, visual labs, and step-by-step reasoning.',
       view:'Open chapter',empty:'No matching chapters. Try another word.',
-      board:'Tamil Nadu State Board curriculum',subtitle:'Samacheer Kalvi Mathematics — Grades 9 & 10',about:'About Samacheer Maths',homeChapterCount:'chapters',mathematics:'Mathematics',chapterCount:'chapters',
+      board:'Tamil Nadu State Board curriculum',subtitle:'Samacheer Kalvi Mathematics — Grades 10 & 12',about:'About Samacheer Maths',homeChapterCount:'chapters',mathematics:'Mathematics',chapterCount:'chapters',
       yourClass:'Your class',pick:'Pick a chapter and start with what is available today.',
       back:'All classes',chooseClass:'Change class',allChapters:'All chapters in this class',
       tip:'You can always use the Chapters menu or the class numbers below.',
@@ -28,7 +28,7 @@
     },
     ta:{
       eyebrow:'சமச்சீர் கணிதத்திற்கு நல்வரவு',heading:'கணிதம் எளிதாகப் புரியட்டும்.',
-      desc:'ஒரு கருத்தை ஆராய்ந்து, அது ஏன் சரி என்பதைப் புரிந்து, அடுத்த கணக்கை நீங்களே செய்யுங்கள். 9–10 வகுப்புகளுக்கான ஆங்கில, தமிழ்வழிக் கணிதம்.',
+      desc:'ஒரு கருத்தை ஆராய்ந்து, அது ஏன் சரி என்பதைப் புரிந்து, அடுத்த கணக்கை நீங்களே செய்யுங்கள். 10 மற்றும் 12 வகுப்புகளுக்கான ஆங்கில, தமிழ்வழிக் கணிதம்.',
       start:'கற்கத் தொடங்கு',discover:'அத்தியாயத்தைத் தேடுக',
       classes:'உங்கள் வகுப்பைத் தேர்ந்தெடுக்கவும்',class:'வகுப்பு',chapter:'அத்தியாயம்',
       mapped:'அத்தியாயங்கள் வரைபடமாக்கப்பட்டன',questions:'ஏற்கெனவே உள்ள வினாக்கள்',
@@ -38,10 +38,10 @@
       step2:'ஒரு படம் அல்லது எண்ணை மாற்றி விதியை அறிக.',
       step3:'கைப்பேசியை வைத்துவிட்டு நீங்களே கணக்கிடுக.',
       difference:'கணிதம் கற்க எளிய வழி',access:'அடிப்படைக் கல்வி இலவசம் · கணக்கு தேவையில்லை · முதல் வருகைக்குப் பின் இணையமின்றி இயங்கும்',
-      featured:'செயல்வழிக் கண மொழிப் பாடத்தை முயலுங்கள்',
-      featuredDesc:'ஏழு சிறு கருத்துகள், வென் பட ஆய்வகம், படிப்படியான காரண விளக்கம்.',
+      featured:'செயல்வழிப் பாடத்தை முயலுங்கள்',
+      featuredDesc:'சிறு கருத்துகள், காட்சி ஆய்வகம், படிப்படியான காரண விளக்கம்.',
       view:'அத்தியாயத்தைத் திறக்கவும்',empty:'பொருந்தும் அத்தியாயம் இல்லை. வேறு சொல்லை முயலுங்கள்.',
-      board:'தமிழ்நாடு மாநிலப் பாடத்திட்டம்',subtitle:'சமச்சீர் கல்வி கணிதம் — 9 மற்றும் 10 ஆம் வகுப்புகள்',about:'சமச்சீர் கணிதம் பற்றி',homeChapterCount:'இயல்கள்',mathematics:'கணிதம்',chapterCount:'அத்தியாயங்கள்',
+      board:'தமிழ்நாடு மாநிலப் பாடத்திட்டம்',subtitle:'சமச்சீர் கல்வி கணிதம் — 10 மற்றும் 12 ஆம் வகுப்புகள்',about:'சமச்சீர் கணிதம் பற்றி',homeChapterCount:'இயல்கள்',mathematics:'கணிதம்',chapterCount:'அத்தியாயங்கள்',
       yourClass:'உங்கள் வகுப்பு',pick:'இப்போது கிடைக்கும் பாடங்களிலிருந்து கற்க ஒரு அத்தியாயத்தைத் தேர்ந்தெடுக்கவும்.',
       back:'அனைத்து வகுப்புகள்',chooseClass:'வகுப்பை மாற்றுக',allChapters:'இந்த வகுப்பின் எல்லா அத்தியாயங்களும்',
       tip:'மேலுள்ள அத்தியாயப் பட்டியலையோ கீழுள்ள வகுப்பு எண்களையோ எப்போதும் பயன்படுத்தலாம்.',
@@ -55,17 +55,15 @@
     const t=words[lang==='ta'?'ta':'en'];
     const tr=x=>typeof x==='string'?x:(x?.[lang]||x?.en||'');
     const grades=curriculum.grades;
-    // Show current priorities without deleting legacy curriculum or direct links.
+    // Show only active supported grades (Class 10 in-app; Class 12 via g12-preview).
     const androidRelease=opts.androidRelease||window.SamacheerAndroidRelease;
-    const visibleGrades=grades.filter(g=>androidRelease?androidRelease.allowsGrade(g.grade):g.grade===9||g.grade===10);
+    const visibleGrades=grades.filter(g=>androidRelease?androidRelease.allowsGrade(g.grade):g.grade===10);
     const chapters=visibleGrades.flatMap(g=>g.chapters.map(c=>({grade:g.grade,chapter:c})));
     // Only advertise a lab when both its lesson data and interactive viewer are loaded.
     const interactiveCount=id=>{
       const cached=window.TriggleStudentRelease?.conceptCounts[id];
       if(cached!==undefined)return cached;
-      const stages=window.TriggleChapterHub?.grade9Stages?.(id)??(id==='g9-ch1'&&window.TriggleSetJourney?window.TRIGGLE_SET_PATH?.stages:
-        id==='g9-ch2'&&window.TriggleRealJourney?window.TRIGGLE_REAL_PATH?.stages:
-        id==='g9-ch9'&&window.TriggleProbabilityConcepts?window.TRIGGLE_PROB_PATH?.stages:
+      const stages=window.TriggleChapterHub?.grade9Stages?.(id)??(
         id==='g10-ch2'?window.TRIGGLE_G10_CH2_PATH?.stages:
         id==='g10-ch3'&&window.TriggleG10Ch3Labs?window.TRIGGLE_G10_CH3_PATH?.stages:
         id==='g10-ch4'&&window.TriggleG10Ch4Labs?window.TRIGGLE_G10_CH4_PATH?.stages:

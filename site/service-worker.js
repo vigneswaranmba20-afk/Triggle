@@ -1,21 +1,83 @@
-const CACHE='triggle-source-samacheer-maths-1-lightspeed-home-resume-removed-1-chroma-1-diagramguard-markers-2-scale-1-altitude-1-construction-2-road-2-trigonometry-4-statistics-3-proportionality-1-boundaries-1-coordinate-13-g9-angles-3-unit-quadrant-2-g9-activities-1-algebra-graphs-1-labels-3-distance-concept-2-preview-2-ver-glyph-9-activity-studio-1-inline-range-ver-labs-20261126-1-frontier-tamil-labels-1-frontier-exercise-hints-2-frontier-geometry-alt-1-frontier-capacity-index-1-frontier-salary-1-frontier-trig-source-1-frontier-plot-order-1-frontier-answer-ta-1-frontier-algebra-mcq-1-frontier-figure-tamil-1-g10-frontier-compositions-1-g9-frontier-ratio-1-frontier-navigation-1-g10-frontier-algebra-hints-1-g10-frontier-geometry-hints-1-g10-frontier-mensuration-hints-1-g10-frontier-statistics-hints-1-g10-frontier-trig-hints-1-g10-frontier-coordinate-1-g10-frontier-numbers-hints-1-g9-frontier-hints-1-g9-frontier-graphs-1-g10-source-tables-1-g9-statistics-frontier-1-g9-tamil-working-1-g10-frontier-tamil-2-coordinate-frontier-2-real-frontier-1-trace-set-batch-2-trace-ex13-1-g9-geometry-completion-20261125-g9-concepts-20261124-g9-distance-r2-20261123-2-triggle-g9-mensuration-20261121-3-lesson-footer-flow-20261121-g9-math-first-student-lab-hcf-gp-20261118-g9-lesson-read-special-series-concept-closure-g10ch3concepts-mission04-g10ch3-ex310-312-batch-b-g9-surds-first-glance-20261119-g10ch3-ex313-314-mission06-g10geometry-g10ch4concepts-mission07-g10geom-ex43-g10ch5concepts-mission09-g10ch6concepts-mission10-af01-20261120-g10ch5ex52-g10ch5ex53-g10ch5ex54-g10ch5ex55-unit-20261120-g9-prob-concepts-1-disc-fola-4c692aa7-20261120-g10ch6ex61-g10ch6ex62-63-g10ch6ex64-65-g10ch6unit-af09-batch2-pr312-af09-batch3-af09-batch4-pr311-aud05-03-aud06-01-aud01-01-venn-count-aud01-02-20261121-g9-top-next-20261121-aud01-03-ex82-ta82-g10-ch7-ex71-pilot-20261122-g10-ch7-ex71-q6q10-20261122-thales-fola-2c07afb7-20261120-area-fola-m06-7b0eac21-g9-overflow-keyboard-20261122-gpfola-v2-fa50e19c-g9ex32-aud14-02-tables-20261122-q46-20261122-aud14-03-choices-20261122-bulk-c46b21e19d7a-g9-algebra-neon-pilot-20261123-home-grades-9-10-20261123-higher-grade-gate-v1-g9-ch3-complete-20261123-g10-ch7-ex72-ex73-20261123-g9-ch5-complete-20261123-audit-closure-20261123-p0-w1a-w1b-home-studio-20261124-g9-geometry-ta-20261124-relations-exercise-display-2-tamil-ex64-ex71-ex81-prob-table-relations-ex15-algebra-ex314-geometry-ta-final-mensuration33-20261125-g10ch7concepts-20261125-trace-mensuration-9362c389c458-trace-tamil-cylinder-47a73500d847-g10-ex84-1-g10-ex85-1-g10-unit8-1-g10-ex81-source-1-g10-ch8-studio-1-ta-figures-ex82-math-g10-geometry-20261125-bulk-4186a9e3d894-g10-practice-20261202-project-spotlight-v1-pr536-aegis-v1-study-ui-20261203-polish-v1-aegis-final-2-origami-2-eureka-g10-examples-1-euclid-shield-1-formula-focus-1-plot-label-1-euclid-ix-1-socrates-x-visual-1-independent-practice-2-socrates-ix-1-home-video-link-removed-1-origami-ix-1-g9-study-parity-20261212-svg-labelclear-1-zen-reader-nav-1-unified-1-signature-22-aurora-sets-1-visual-hold-1-aurora-folio-1-compact-zen-1-g9-ch1-zen-content-1-zen-engine-1-jade-1';
-const CORE=['./revision/flow.js','./assets/socrates-study.css','./index.html','./class9-classic.html','./grades.html','./playground.html','./assets/app.css','./assets/paper-indigo.css','./assets/bond-light.css','./assets/math-first.css','./assets/discovery.css','./assets/discovery.js','./assets/origami.css','./assets/origami.js','./assets/chapter-hub.js','./assets/g10-ch2-gp-sum.js','./assets/g10-ch2-discovery-labs.js','./assets/g10-ch2-discovery-labs.css','./assets/g10-ch2-foundations.css','./data/g10-ch2-concepts.js','./data/g10-ch2-teaching-bridges.js','./data/textbook-exercises/g10-ch2-trace-2-3-to-2-6-en.js','./data/textbook-exercises/g10-ch2-trace-2-7-to-2-10-en.js','./data/textbook-exercises/g10-ch2-ex2-3-modular-en.js','./data/textbook-exercises/g10-ch2-ex2-4-sequences-en.js','./data/textbook-exercises/g10-ch2-ex2-5-ap-missing-en.js','./data/why-step-g10-ex2-3.js','./assets/chapter-hub.css','./assets/focus-navigation.css','./assets/focus-navigation.js','./assets/quiet-reader.js','./assets/quiet-reader.css','./assets/reader-pin.css','./assets/worked-example-display.js','./assets/app.js','./assets/math-notation.js','./assets/phase2-lab.js','./data/set-language-path.js','./data/g9-textbook-activities.js','./assets/textbook-activities.js','./assets/set-language-journey.js','./assets/set-venn-figures.js','./assets/visual-lessons.js','./data/video-lessons.json','./data/video-production-plan.json','./assets/diagrams.js','./assets/probability-spinner.js','./assets/real-number-line.js','./assets/concept-figures.js','./data/real-numbers/g9-ch2-core.js','./data/real-numbers/g9-ch2-examples-a.js','./data/real-numbers/g9-ch2-examples-b.js','./data/real-numbers/g9-ch2-exercises-a.js','./data/real-numbers/g9-ch2-exercises-b.js','./data/real-numbers/g9-ch2-exercises-c.js','./data/real-numbers/g9-ch2-exercises-d.js','./data/real-numbers/g9-ch2-exercises-e.js','./data/real-numbers/g9-ch2-exercises-f.js','./data/real-numbers/g9-ch2-concepts.js','./assets/real-numbers-foundations.js','./assets/real-numbers-journey.js','./data/textbook-examples/g9-ch1.js','./data/textbook-exercises/g9-ch1-ex1-1-view.js','./data/textbook-exercises/g9-ch3-ex3-1-q10-q12-en.js','./data/textbook-exercises/g9-ch3-ex3-2-q4-en.js','./data/textbook-exercises/g9-ch4-ex4-1-q2-q4-en.js','./data/textbook-exercises/g9-ch4-ex4-2-en.js','./data/textbook-exercises/g9-ch4-ex4-3-en.js','./data/textbook-exercises/g9-ch5-ex5-2-en.js','./data/textbook-exercises/g9-ch7-ex7-1-en.js','./data/textbook-exercises/g9-ch7-ex7-2-en.js','./data/textbook-exercises/g9-ch7-ex7-3-en.js','./data/textbook-exercises/g9-ch7-ex7-4-en.js','./data/textbook-exercises/g9-ch8-ex8-1-en.js','./data/textbook-exercises/g9-ch8-ex8-4-en.js','./data/textbook-exercises/g9-ch8-ex8.2-en.js','./data/textbook-exercises/g9-ch8-ex8.3-en.js','./data/textbook-exercises/g9-ch9-ex9-1-en.js','./data/textbook-exercises/g9-ch9-ex9-2-en.js','./data/textbook-exercises/g9-ch9-ex9-2-q5-ex9-3-en.js','./data/textbook-exercises/g9-ch9-ex9-1-q9-q10-and-examples-en.js','./data/g9-probability-chapter.js','./data/class-9.js','./data/class-10.js','./data/class-10-ex1-1-2025.js','./data/class-10-chapter-1.js','./data/textbook-exercises/g10-ch1-relations-tamil.js','./data/textbook-exercises/g10-ch2-numbers-sequences-tamil.js','./data/textbook-exercises/g10-ch3-algebra-tamil.js','./data/textbook-exercises/g10-geometry-worked-tamil.js','./assets/grade10-ch1/figure1-16.png','./assets/grade10-ch1/figure1-17.png','./assets/grade10-ch1/figure1-4-graphs.png','./assets/grade10-ch1/figure1-16.svg','./assets/grade10-ch1/figure1-17.svg','./assets/grade10-ch1/figure1-4-graphs.svg','./assets/grade10-ch1/ex1-2-q4.svg','./assets/grade10-ch1/ex1-2-q5.svg','./assets/grade10-ch1/ex1-3-q10.svg','./assets/grade10-ch1/ex1-4-q2.svg','./assets/grade10-ch1/ex1-4-q3.svg','./data/class-11.js','./data/class-12.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png'];
-CORE.push('./assets/g10-independent-practice.css', './data/g10-independent-practice.js');
-CORE.push(
-  './assets/jade.css', './assets/jade.js', './assets/g9-test.js', './assets/study-ui-parity.css', './assets/g12-question-header.css', './assets/zen-reader.css',
-  './assets/g10-socrates.css', './assets/g10-socrates.js',
-  './data/textbook-exercises/g9-socrates-ch1.js',
-  './assets/zen-presentation.js', './data/g9-ch1-zen-presentation.js',
-  './data/textbook-exercises/g9-socrates-ch2.js',
-  './data/textbook-exercises/g9-socrates-ch3.js',
-  './data/textbook-exercises/g9-socrates-ch4.js',
-  './data/textbook-exercises/g9-socrates-ch5.js',
-  './data/textbook-exercises/g9-socrates-ch6.js',
-  './data/textbook-exercises/g9-socrates-ch7.js',
-  './data/textbook-exercises/g9-socrates-ch8.js',
-  './data/textbook-exercises/g9-socrates-ch9.js',
-  './data/g9-independent-practice.js',
-  './assets/g10-socrates-visuals.js', './assets/g10-socrates-figure-models.js',
+const CACHE='triggle-source-samacheer-maths-1-lightspeed-home-resume-removed-1-chroma-1-diagramguard-markers-2-scale-1-altitude-1-construction-2-road-2-trigonometry-4-statistics-3-proportionality-1-boundaries-1-coordinate-13-g9-angles-3-unit-quadrant-2-g9-activities-1-algebra-graphs-1-labels-3-distance-concept-2-preview-2-ver-glyph-9-activity-studio-1-inline-range-ver-labs-20261126-1-frontier-tamil-labels-1-frontier-exercise-hints-2-frontier-geometry-alt-1-frontier-capacity-index-1-frontier-salary-1-frontier-trig-source-1-frontier-plot-order-1-frontier-answer-ta-1-frontier-algebra-mcq-1-frontier-figure-tamil-1-g10-frontier-compositions-1-g9-frontier-ratio-1-frontier-navigation-1-g10-frontier-algebra-hints-1-g10-frontier-geometry-hints-1-g10-frontier-mensuration-hints-1-g10-frontier-statistics-hints-1-g10-frontier-trig-hints-1-g10-frontier-coordinate-1-g10-frontier-numbers-hints-1-g9-frontier-hints-1-g9-frontier-graphs-1-g10-source-tables-1-g9-statistics-frontier-1-g9-tamil-working-1-g10-frontier-tamil-2-coordinate-frontier-2-real-frontier-1-trace-set-batch-2-trace-ex13-1-g9-geometry-completion-20261125-g9-concepts-20261124-g9-distance-r2-20261123-2-triggle-g9-mensuration-20261121-3-lesson-footer-flow-20261121-g9-math-first-student-lab-hcf-gp-20261118-g9-lesson-read-special-series-concept-closure-g10ch3concepts-mission04-g10ch3-ex310-312-batch-b-g9-surds-first-glance-20261119-g10ch3-ex313-314-mission06-g10geometry-g10ch4concepts-mission07-g10geom-ex43-g10ch5concepts-mission09-g10ch6concepts-mission10-af01-20261120-g10ch5ex52-g10ch5ex53-g10ch5ex54-g10ch5ex55-unit-20261120-g9-prob-concepts-1-disc-fola-4c692aa7-20261120-g10ch6ex61-g10ch6ex62-63-g10ch6ex64-65-g10ch6unit-af09-batch2-pr312-af09-batch3-af09-batch4-pr311-aud05-03-aud06-01-aud01-01-venn-count-aud01-02-20261121-g9-top-next-20261121-aud01-03-ex82-ta82-g10-ch7-ex71-pilot-20261122-g10-ch7-ex71-q6q10-20261122-thales-fola-2c07afb7-20261120-area-fola-m06-7b0eac21-g9-overflow-keyboard-20261122-gpfola-v2-fa50e19c-g9ex32-aud14-02-tables-20261122-q46-20261122-aud14-03-choices-20261122-bulk-c46b21e19d7a-g9-algebra-neon-pilot-20261123-home-grades-9-10-20261123-higher-grade-gate-v1-g9-ch3-complete-20261123-g10-ch7-ex72-ex73-20261123-g9-ch5-complete-20261123-audit-closure-20261123-p0-w1a-w1b-home-studio-20261124-g9-geometry-ta-20261124-relations-exercise-display-2-tamil-ex64-ex71-ex81-prob-table-relations-ex15-algebra-ex314-geometry-ta-final-mensuration33-20261125-g10ch7concepts-20261125-trace-mensuration-9362c389c458-trace-tamil-cylinder-47a73500d847-g10-ex84-1-g10-ex85-1-g10-unit8-1-g10-ex81-source-1-g10-ch8-studio-1-ta-figures-ex82-math-g10-geometry-20261125-bulk-4186a9e3d894-g10-practice-20261202-project-spotlight-v1-pr536-aegis-v1-study-ui-20261203-polish-v1-aegis-final-2-origami-2-eureka-g10-examples-1-euclid-shield-1-formula-focus-1-plot-label-1-euclid-ix-1-socrates-x-visual-1-independent-practice-2-socrates-ix-1-home-video-link-removed-1-origami-ix-1-g9-study-parity-20261212-svg-labelclear-1-zen-reader-nav-1-unified-1-signature-22-aurora-sets-1-visual-hold-1-aurora-folio-1-compact-zen-1-g9-ch1-zen-content-1-zen-engine-1-jade-1-streamline-v3';
+const CORE=[
+  './revision/flow.js',
+  './assets/socrates-study.css',
+  './index.html',
+  './grades.html',
+  './playground.html',
+  './assets/app.css',
+  './assets/paper-indigo.css',
+  './assets/bond-light.css',
+  './assets/math-first.css',
+  './assets/discovery.css',
+  './assets/discovery.js',
+  './assets/origami.css',
+  './assets/origami.js',
+  './assets/chapter-hub.js',
+  './assets/g10-ch2-gp-sum.js',
+  './assets/g10-ch2-discovery-labs.js',
+  './assets/g10-ch2-discovery-labs.css',
+  './assets/g10-ch2-foundations.css',
+  './data/g10-ch2-concepts.js',
+  './data/g10-ch2-teaching-bridges.js',
+  './data/textbook-exercises/g10-ch2-trace-2-3-to-2-6-en.js',
+  './data/textbook-exercises/g10-ch2-trace-2-7-to-2-10-en.js',
+  './data/textbook-exercises/g10-ch2-ex2-3-modular-en.js',
+  './data/textbook-exercises/g10-ch2-ex2-4-sequences-en.js',
+  './data/textbook-exercises/g10-ch2-ex2-5-ap-missing-en.js',
+  './data/why-step-g10-ex2-3.js',
+  './assets/chapter-hub.css',
+  './assets/focus-navigation.css',
+  './assets/focus-navigation.js',
+  './assets/quiet-reader.js',
+  './assets/quiet-reader.css',
+  './assets/reader-pin.css',
+  './assets/worked-example-display.js',
+  './assets/app.js',
+  './assets/math-notation.js',
+  './assets/phase2-lab.js',
+  './assets/textbook-activities.js',
+  './assets/visual-lessons.js',
+  './data/video-lessons.json',
+  './data/video-production-plan.json',
+  './assets/diagrams.js',
+  './assets/probability-spinner.js',
+  './assets/real-number-line.js',
+  './assets/concept-figures.js',
+  './data/class-10.js',
+  './data/class-10-ex1-1-2025.js',
+  './data/class-10-chapter-1.js',
+  './data/textbook-exercises/g10-ch1-relations-tamil.js',
+  './data/textbook-exercises/g10-ch2-numbers-sequences-tamil.js',
+  './data/textbook-exercises/g10-ch3-algebra-tamil.js',
+  './data/textbook-exercises/g10-geometry-worked-tamil.js',
+  './assets/grade10-ch1/figure1-16.png',
+  './assets/grade10-ch1/figure1-17.png',
+  './assets/grade10-ch1/figure1-4-graphs.png',
+  './assets/grade10-ch1/figure1-16.svg',
+  './assets/grade10-ch1/figure1-17.svg',
+  './assets/grade10-ch1/figure1-4-graphs.svg',
+  './assets/grade10-ch1/ex1-2-q4.svg',
+  './assets/grade10-ch1/ex1-2-q5.svg',
+  './assets/grade10-ch1/ex1-3-q10.svg',
+  './assets/grade10-ch1/ex1-4-q2.svg',
+  './assets/grade10-ch1/ex1-4-q3.svg',
+  './data/class-11.js',
+  './data/class-12.js',
+  './manifest.webmanifest',
+  './icons/icon-192.png',
+  './icons/icon-512.png',
+  './assets/g10-independent-practice.css',
+  './data/g10-independent-practice.js',
+  './assets/jade.css',
+  './assets/jade.js',
+  './assets/study-ui-parity.css',
+  './assets/g12-question-header.css',
+  './assets/zen-reader.css',
+  './assets/g10-socrates.css',
+  './assets/g10-socrates.js',
+  './assets/g10-socrates-visuals.js',
+  './assets/g10-socrates-figure-models.js',
   './data/textbook-exercises/g10-socrates-ch1.js',
   './data/textbook-exercises/g10-socrates-ch2.js',
   './data/textbook-exercises/g10-socrates-ch3.js',
@@ -23,103 +85,35 @@ CORE.push(
   './data/textbook-exercises/g10-socrates-ch5.js',
   './data/textbook-exercises/g10-socrates-ch6.js',
   './data/textbook-exercises/g10-socrates-ch7.js',
-  './data/textbook-exercises/g10-socrates-ch8.js'
-);
-CORE.push('./assets/media-language-policy.js','./assets/video-showcase.css','./assets/video-showcase.js','./data/video-showcase-catalog.js','./video-lessons/index.html','./video-lessons/library.css','./video-lessons/library.js');
-CORE.push('./data/real-numbers/g9-ch2-frontier.js');
-CORE.push('./data/textbook-exercises/g10-frontier-tamil-answers.js');
-CORE.push('./data/textbook-exercises/g9-ch8-frontier-tables.js');
-CORE.push('./data/textbook-exercises/g10-frontier-source-tables.js','./assets/grade10-ch1/ex1-2-q5-ta.svg','./assets/grade10-ch1/ex1-3-q10-ta.svg','./assets/grade10-ch1/ex1-4-q2-ta.svg','./assets/grade10-ch1/ex1-4-q3-ta.svg');
-CORE.push('./data/textbook-tamil-formula-labels.js','./data/frontier-exercise-hints.js','./data/textbook-exercises/g10-frontier-coordinate.js','./data/g10-frontier-algebra-hints.js','./data/g10-frontier-geometry-hints.js','./data/g10-frontier-mensuration-hints.js','./data/g10-frontier-statistics-hints.js','./data/g10-frontier-trig-hints.js','./data/g10-frontier-coordinate-hints.js','./data/g10-frontier-numbers-hints.js','./data/why-step-g9-frontier.js','./data/textbook-exercises/g9-frontier-graphs.js','./assets/grade9-ch3/ex3-10-q1-i.svg','./assets/grade9-ch3/ex3-10-q1-ii.svg','./assets/grade9-ch3/ex3-10-q1-iii.svg','./assets/grade9-ch3/ex3-10-q1-iv.svg','./assets/grade9-ch3/ex3-10-q2-i.svg','./assets/grade9-ch3/ex3-10-q2-ii.svg','./assets/grade9-ch3/ex3-10-q2-iii.svg','./assets/grade9-ch3/ex3-10-q2-iv.svg','./assets/grade9-ch3/ex3-10-q2-v.svg','./assets/grade9-ch3/ex3-10-q2-vi.svg','./assets/grade9-ch3/ex3-10-q3.svg','./assets/grade9-ch5/ex5-6-q4.svg');
-CORE.push(
-  './assets/grade9-ch5/ex5-2-q3-checked.svg',
-  './assets/grade9-ch5/ex5-2-q5-checked.svg',
-  './assets/grade9-ch5/ex5-2-q6-checked.svg',
-  './assets/grade9-ch5/ex5-2-q11-checked.svg'
-);
-CORE.push(
-  './data/textbook-exercises/g9-ch4-geometry.js',
-  './data/textbook-exercises/g9-ch4-geometry-a.js',
-  './data/textbook-exercises/g9-ch4-geometry-b.js',
-  './data/textbook-exercises/g9-ch4-geometry-c.js',
-  './data/textbook-exercises/g9-ch4-geometry-d.js',
-  './assets/grade9-ch4/ex4-7-q13.svg',
-  './assets/grade9-ch4/ex4-7-q15.svg',
-  './assets/grade9-ch4/ex4-7-q16.svg',
-  './assets/grade9-ch4/ex4-7-q18.svg',
-  './assets/grade9-ch4/ex4-7-q2.svg',
-  './assets/grade9-ch4/ex4-7-q20.svg',
-  './assets/grade9-ch4/ex4-7-q3.svg',
-  './assets/grade9-ch4/ex4-7-q4.svg',
-  './assets/grade9-ch4/ex4-7-q5.svg',
-  './assets/g9-geometry-constructions.js',
-  './assets/grade9-ch4/ex4-5-q1.svg',
-  './assets/grade9-ch4/ex4-5-q2.svg',
-  './assets/grade9-ch4/ex4-5-q3.svg',
-  './assets/grade9-ch4/ex4-5-q4.svg',
-  './assets/grade9-ch4/ex4-5-q5.svg',
-  './assets/grade9-ch4/ex4-5-q6.svg',
-  './assets/grade9-ch4/ex4-5-q7.svg',
-  './assets/grade9-ch4/ex4-5-q8.svg',
-  './assets/grade9-ch4/ex4-6-q1.svg',
-  './assets/grade9-ch4/ex4-6-q2.svg',
-  './assets/grade9-ch4/ex4-6-q3.svg',
-  './assets/grade9-ch4/ex4-6-q4.svg',
-  './assets/grade9-ch4/ex4-6-q5.svg',
-  './assets/grade9-ch4/ex4-6-q6.svg',
-  './assets/grade9-ch4/ex4-6-q7.svg',
-  './assets/grade9-ch4/ex4-6-q8.svg',
-  './assets/grade9-ch4/ex4-4-q1.svg',
-  './assets/grade9-ch4/ex4-4-q2-i.svg',
-  './assets/grade9-ch4/ex4-4-q2-ii.svg',
-  './assets/grade9-ch4/ex4-4-q2-iii.svg',
-  './assets/grade9-ch4/ex4-4-q3.svg',
-  './assets/grade9-ch4/ex4-4-q4-i.svg',
-  './assets/grade9-ch4/ex4-4-q4-ii.svg',
-  './assets/grade9-ch4/ex4-4-q5.svg',
-  './assets/grade9-ch4/ex4-4-q6.svg',
-  './assets/grade9-ch4/ex4-4-q7.svg',
-  './assets/grade9-ch4/ex4-4-q8.svg',
-  './assets/grade9-ch4/ex4-4-q9.svg',
-  './assets/grade9-ch4/ex4-1-q1-i.svg',
-  './assets/grade9-ch4/ex4-1-q1-ii.svg',
-  './assets/grade9-ch4/ex4-1-q1-iii.svg',
-  './assets/grade9-ch4/ex4-1-q3-i.svg',
-  './assets/grade9-ch4/ex4-1-q3-ii.svg',
-  './assets/grade9-ch4/ex4-1-q3-iii.svg',
-  './assets/grade9-ch4/ex4-1-q3-iv.svg',
-  './assets/grade9-ch4/ex4-1-q3-v.svg',
-  './assets/grade9-ch4/ex4-1-q3-vi.svg',
-  './assets/grade9-ch4/ex4-1-q4.svg',
-  './assets/grade9-ch4/ex4-1-q5.svg',
-  './assets/grade9-ch4/ex4-2-q10.svg',
-  './assets/grade9-ch4/ex4-2-q11.svg',
-  './assets/grade9-ch4/ex4-2-q3.svg',
-  './assets/grade9-ch4/ex4-2-q4.svg',
-  './assets/grade9-ch4/ex4-2-q6.svg',
-  './assets/grade9-ch4/ex4-2-q7-i.svg',
-  './assets/grade9-ch4/ex4-2-q7-ii.svg',
-  './assets/grade9-ch4/ex4-2-q7-iii.svg',
-  './assets/grade9-ch4/ex4-2-q7-iv.svg',
-  './assets/grade9-ch4/ex4-2-q8.svg',
-  './assets/grade9-ch4/ex4-2-q9.svg',
-  './assets/grade9-ch4/ex4-3-q1.svg',
-  './assets/grade9-ch4/ex4-3-q2.svg',
-  './assets/grade9-ch4/ex4-3-q3.svg',
-  './assets/grade9-ch4/ex4-3-q4.svg',
-  './assets/grade9-ch4/ex4-3-q6.svg',
-  './assets/grade9-ch4/ex4-3-q7-i.svg',
-  './assets/grade9-ch4/ex4-3-q7-ii.svg',
-  './assets/grade9-ch4/ex4-3-q7-iii.svg',
-  './assets/grade9-ch4/ex4-3-q7-iv.svg',
-  './assets/grade9-ch4/ex4-3-q7-v.svg',
-  './assets/grade9-ch4/ex4-3-q8.svg',
-);
-CORE.push('./data/curriculum.js', './data/g10-relations-concepts.js');
-CORE.push('./assets/home-studio.css', './assets/home-studio.webp');
-CORE.push('./assets/vendor/noto-sans-tamil/tamil.woff2');
-CORE.push('./data/g9-mensuration-chapter.js', './data/g9-mensuration-remaining.js', './assets/g9-mensuration-remaining.js', './assets/g9-mensuration-concepts.css');
-CORE.push(
+  './data/textbook-exercises/g10-socrates-ch8.js',
+  './assets/media-language-policy.js',
+  './assets/video-showcase.css',
+  './assets/video-showcase.js',
+  './data/video-showcase-catalog.js',
+  './video-lessons/index.html',
+  './video-lessons/library.css',
+  './video-lessons/library.js',
+  './data/textbook-exercises/g10-frontier-tamil-answers.js',
+  './data/textbook-exercises/g10-frontier-source-tables.js',
+  './assets/grade10-ch1/ex1-2-q5-ta.svg',
+  './assets/grade10-ch1/ex1-3-q10-ta.svg',
+  './assets/grade10-ch1/ex1-4-q2-ta.svg',
+  './assets/grade10-ch1/ex1-4-q3-ta.svg',
+  './data/textbook-tamil-formula-labels.js',
+  './data/frontier-exercise-hints.js',
+  './data/textbook-exercises/g10-frontier-coordinate.js',
+  './data/g10-frontier-algebra-hints.js',
+  './data/g10-frontier-geometry-hints.js',
+  './data/g10-frontier-mensuration-hints.js',
+  './data/g10-frontier-statistics-hints.js',
+  './data/g10-frontier-trig-hints.js',
+  './data/g10-frontier-coordinate-hints.js',
+  './data/g10-frontier-numbers-hints.js',
+  './data/curriculum.js',
+  './data/g10-relations-concepts.js',
+  './assets/home-studio.css',
+  './assets/home-studio.webp',
+  './assets/vendor/noto-sans-tamil/tamil.woff2',
   './data/textbook-exercises/g10-ch4-ex4-1.js',
   './data/textbook-exercises/g10-ch4-ex4-2.js',
   './data/textbook-exercises/g10-ch4-ex4-3.js',
@@ -177,82 +171,190 @@ CORE.push(
   './assets/grade10-geometry/ex4-2-q7.svg',
   './assets/grade10-geometry/ex4-2-q8-i.svg',
   './assets/grade10-geometry/ex4-2-q8-ii.svg',
-  './assets/grade10-geometry/ex4-2-q9.svg'
-);
-CORE.push('./data/textbook-exercises/g9-ch6-frontier-2025.js','./data/g9-clear-math.js', './data/textbook-exercises/g9-ch1-ex1-2-tamil.js');
-CORE.push('./data/textbook-exercises/g10-ch2-ex2-6-ap-sum-missing-en.js');
-CORE.push('./data/textbook-exercises/g10-ch2-ex2-7-gp-missing-en.js');
-CORE.push('./data/textbook-exercises/g10-ch2-ex2-8-gp-sum-missing-en.js');
-CORE.push('./data/textbook-exercises/g10-ch2-ex2-9-special-series-missing-en.js');
-CORE.push('./data/textbook-exercises/g10-ch2-ex2-10-and-unit-en.js');
-CORE.push('./data/textbook-exercises/g10-ch3-ex3-1-complete-en.js');
-CORE.push('./data/textbook-exercises/g10-ch3-ex3-2-complete-en.js');
-CORE.push('./data/textbook-exercises/g10-ch3-ex3-3-complete-en.js');
-CORE.push('./data/textbook-exercises/g10-ch3-ex3-4-complete-en.js');
-CORE.push('./data/textbook-exercises/g10-ch3-ex3-5-complete-en.js');
-CORE.push('./data/textbook-exercises/g10-ch3-ex3-6-complete-en.js');
-CORE.push('./data/textbook-exercises/g10-ch3-ex3-7-complete-en.js');
-CORE.push('./data/textbook-exercises/g10-ch3-ex3-8-complete-en.js');
-CORE.push('./data/textbook-exercises/g10-ch3-ex3-9-complete-en.js');
-CORE.push('./data/textbook-exercises/g10-ch3-ex3-10-complete-en.js');
-CORE.push('./data/textbook-exercises/g10-ch3-ex3-11-complete-en.js');
-CORE.push('./data/textbook-exercises/g10-ch3-ex3-12-complete-en.js');
-CORE.push('./data/textbook-exercises/g10-ch3-ex3-13-complete-en.js');
-CORE.push('./data/textbook-exercises/g10-ch3-ex3-14-complete-en.js');
-CORE.push('./data/textbook-exercises/g10-ch3-ex3-15-complete.js','./assets/grade10-ch3/ex3-15-q1-discount.svg','./assets/grade10-ch3/ex3-15-q2-hyperbola.svg','./assets/grade10-ch3/ex3-15-q3-linear.svg','./assets/grade10-ch3/ex3-15-q4-pipes.svg','./assets/grade10-ch3/ex3-15-q5-shares.svg','./assets/grade10-ch3/ex3-15-q6-parking.svg');
-CORE.push('./assets/grade10-ch3/ex3-12-q2-pathway.svg','./assets/grade10-ch3/ex3-12-q5-circle-gates.svg','./assets/grade10-ch3/ex3-12-q7-galleries.svg','./assets/grade10-ch3/ex3-12-q8-flowerbed.svg','./assets/grade10-ch3/ex3-12-q9-triangle.svg');
-CORE.push('./data/textbook-exercises/g9-ch3-ex3-1-q1-q2-en.js','./data/why-step-g9-ex3-1-q1-q2.js','./data/textbook-exercises/g9-ch3-ex3-1-q3-q9-en.js','./data/why-step-g9-ex3-1-q3-q9.js');
-CORE.push('./data/textbook-exercises/g9-ch1-ex1-2-q3-q5-batch1-en.js','./data/textbook-exercises/g9-ch1-ex1-2-q7-q10-en.js','./data/why-step-g9-ex1-2-q3-q5-batch1.js','./data/why-step-g9-ex1-2-q7-q10.js');
-CORE.push('./assets/living-concepts.js','./assets/living-concepts.css');
-CORE.push('./data/textbook-exercises/g10-checkpoint-20261110-en.js');
-CORE.push("./data/textbook-exercises/g10-ch2-ex2-1-en.js");
-CORE.push("./data/textbook-exercises/g12-ch1-ex1-1-en.js");
-CORE.push("./data/textbook-exercises/g12-ch1-ex1-2-en.js");
-CORE.push("./data/textbook-exercises/g12-ch1-ex1-3-en.js");
-CORE.push("./data/math-layout/g10-ch2-ch8-chatgpt-20261113.js");
-CORE.push("./data/math-layout/g10-ch2-fractions-20261120.js");
-CORE.push('./assets/math-typesetting.css','./assets/vendor/katex/katex.min.js','./assets/vendor/katex/katex.min.css','./assets/vendor/katex/LICENSE','./assets/vendor/katex/fonts/KaTeX_Math-BoldItalic.woff2','./assets/vendor/katex/fonts/KaTeX_Size1-Regular.woff2','./assets/vendor/katex/fonts/KaTeX_Size2-Regular.woff2','./assets/vendor/katex/fonts/KaTeX_Typewriter-Regular.woff2','./assets/vendor/katex/fonts/KaTeX_Main-Italic.woff2','./assets/vendor/katex/fonts/KaTeX_Caligraphic-Bold.woff2','./assets/vendor/katex/fonts/KaTeX_Fraktur-Regular.woff2','./assets/vendor/katex/fonts/KaTeX_SansSerif-Regular.woff2','./assets/vendor/katex/fonts/KaTeX_Script-Regular.woff2','./assets/vendor/katex/fonts/KaTeX_Main-Regular.woff2','./assets/vendor/katex/fonts/KaTeX_Main-BoldItalic.woff2','./assets/vendor/katex/fonts/KaTeX_Size3-Regular.woff2','./assets/vendor/katex/fonts/KaTeX_Fraktur-Bold.woff2','./assets/vendor/katex/fonts/KaTeX_Size4-Regular.woff2','./assets/vendor/katex/fonts/KaTeX_AMS-Regular.woff2','./assets/vendor/katex/fonts/KaTeX_SansSerif-Italic.woff2','./assets/vendor/katex/fonts/KaTeX_SansSerif-Bold.woff2','./assets/vendor/katex/fonts/KaTeX_Caligraphic-Regular.woff2','./assets/vendor/katex/fonts/KaTeX_Math-Italic.woff2','./assets/vendor/katex/fonts/KaTeX_Main-Bold.woff2');
-CORE.push('./matrix-pilot.html');
-CORE.push('./data/problem-difficulty.js');
-CORE.push('./assets/matrix-core.js','./assets/matrix-concepts.js','./assets/matrix-concepts.css');
-CORE.push("./data/textbook-exercises/g10-ch2-ex2-2-en.js");
-CORE.push("./data/textbook-exercises/g10-ch2-trace-en.js");
-CORE.push("./data/math-layout/g10-ch1-chatgpt-20261113.js");
-CORE.push("./data/textbook-exercises/g10-seven-recovery-20261113-en.js");
-CORE.push("./data/textbook-exercises/g10-ch8-ex8-1-q5-q10-en.js");
-CORE.push("./data/textbook-exercises/g10-ch8-ex8-2-q1-q3-en.js");
-CORE.push("./data/textbook-exercises/g10-ch8-ex8-2-q4-q8-en.js");
-CORE.push("./data/g10-ch8-concepts.js","./assets/g10-ch8-concepts.js","./assets/g10-ch8-concepts.css");
-CORE.push("./assets/grade10-ch8/ta/ex8-3-q1-tree.svg","./assets/grade10-ch8/ta/ex8-3-q2-tree.svg","./assets/grade10-ch8/ta/ex8-3-q11-target.svg");
-CORE.push("./data/textbook-exercises/g10-ch8-unit.js","./data/textbook-exercises/g10-ch8-ex8-5.js","./data/textbook-exercises/g10-ch8-ex8-4.js","./assets/grade10-ch8/ex8-4-q6-dice-grid.svg","./data/textbook-exercises/g10-ch8-ex8-3-q1-q6.js","./data/textbook-exercises/g10-ch8-ex8-3-q7-q13.js","./assets/grade10-ch8/ex8-3-q1-tree.svg","./assets/grade10-ch8/ex8-3-q2-tree.svg","./assets/grade10-ch8/ex8-3-q11-target.svg");
-CORE.push("./data/textbook-exercises/g10-ch8-ex8-1-q11-q15-en.js");
-CORE.push("./assets/grade10-recovery/ex4-1-q1-i.svg","./assets/grade10-recovery/ex4-1-q1-ii.svg");
-CORE.push('./assets/g10-ch2-typography.css');
-CORE.push('./data/why-step-g10.js','./data/why-step-g10-coverage.js','./assets/why-step-g10.js','./assets/why-step-g10.css');
-CORE.push('./data/why-step-g9.js','./assets/why-step-g9.js','./assets/why-step-g9.css','./data/why-step-g9-ex1-2-q1.js','./data/textbook-exercises/g9-ch1-ex1-2-q1-en.js','./data/textbook-exercises/g9-ch1-ex1-2-q2-en.js','./data/why-step-g9-ex1-2-q2.js','./data/textbook-exercises/g9-ch1-ex1-2-q5-iii-q6-en.js','./data/why-step-g9-ex1-2-q5-iii-q6.js');
-CORE.push('./data/textbook-exercises/g9-ch6-ex6-4-q2-q3-en.js');
-CORE.push('./data/textbook-exercises/g9-ch3-ex3-2-missing-en.js','./data/why-step-g9-ex3-2.js','./assets/grade9-ch3/figure-3-10.svg','./assets/grade9-ch3/figure-3-11.svg','./assets/grade9-ch3/figure-3-12.svg','./assets/grade9-ch3/figure-3-13.svg','./assets/grade9-ch3/figure-3-14.svg');
-CORE.push('./assets/g10-ch3-concepts.css','./data/g10-ch3-concepts.js','./assets/g10-ch3-concepts.js');
-CORE.push('./assets/g10-ch4-concepts.css','./data/g10-ch4-concepts.js','./assets/g10-ch4-concepts.js');
-CORE.push('./assets/diagramguard.css','./assets/diagramguard.js','./assets/g10-ch4-diagramguard.js','./assets/diagramguard-coordinate-plot.js','./assets/g9-angle-exercise-figures.js','./assets/g9-ch8-practice-figure.js','./assets/g9-ch5-coordinate-figures.js','./assets/g10-ch5-coordinate-figures.js');
-CORE.push('./assets/grade9-ch7/ex7-1-q6.svg');
-CORE.push('./data/g10-ch5-concepts.js','./assets/g10-ch5-concepts.js');
-CORE.push('./data/textbook-exercises/g10-ch5-ex5-1-en.js','./assets/grade10-ch5/ex5-1-q5-i.svg','./assets/grade10-ch5/ex5-1-q5-ii.svg','./assets/grade10-ch5/ex5-1-q8.svg','./assets/grade10-ch5/ex5-1-q9.svg','./assets/grade10-ch5/ex5-1-q11-i.svg','./assets/grade10-ch5/ex5-1-q11-ii.svg','./assets/grade10-ch5/ex5-1-q11-iii.svg');
-CORE.push('./data/textbook-exercises/g10-ch5-ex5-2-en.js','./assets/grade10-ch5/ex5-2-q9-i.svg','./assets/grade10-ch5/ex5-2-q9-ii.svg','./assets/grade10-ch5/ex5-2-q10.svg','./assets/grade10-ch5/ex5-2-q12.svg','./assets/grade10-ch5/ex5-2-q13.svg');
-CORE.push('./data/textbook-exercises/g10-ch5-ex5-3-en.js','./assets/grade10-ch5/ex5-3-q8.svg','./assets/grade10-ch5/ex5-3-q9.svg');
-CORE.push('./data/textbook-exercises/g10-ch5-ex5-4-en.js','./assets/grade10-ch5/ex5-4-q7.svg','./assets/grade10-ch5/ex5-4-q8.svg');
-CORE.push('./data/textbook-exercises/g10-ch5-ex5-5-en.js','./data/textbook-exercises/g10-ch5-ex5-unit-en.js','./assets/grade10-ch5/ex5-unit-q1.svg','./assets/grade10-ch5/ex5-unit-q8.svg','./assets/grade10-ch5/ex5-unit-q10.svg');
-CORE.push('./data/g10-ch6-concepts.js','./assets/g10-ch6-concepts.js','./assets/g10-ch6-sightline-figures.js');
-CORE.push('./data/g10-ch7-concepts.js','./assets/g10-ch7-concepts.js');
-CORE.push('./data/textbook-exercises/g10-ch6-ex6-1-en.js');
-CORE.push('./data/textbook-exercises/g10-ch6-ex6-2-en.js','./data/textbook-exercises/g10-ch6-ex6-3-en.js','./assets/grade10-ch6/ex6-2-q1.svg','./assets/grade10-ch6/ex6-2-q2.svg','./assets/grade10-ch6/ex6-2-q3.svg','./assets/grade10-ch6/ex6-2-q4.svg','./assets/grade10-ch6/ex6-2-q5.svg','./assets/grade10-ch6/ex6-2-q6.svg','./assets/grade10-ch6/ex6-3-q1.svg','./assets/grade10-ch6/ex6-3-q2.svg','./assets/grade10-ch6/ex6-3-q3.svg','./assets/grade10-ch6/ex6-3-q4.svg','./assets/grade10-ch6/ex6-3-q5.svg','./assets/grade10-ch6/ex6-3-q6.svg');
-CORE.push('./data/textbook-exercises/g10-ch6-ex6-4-en.js','./data/textbook-exercises/g10-ch6-ex6-5-en.js','./assets/grade10-ch6/ex6-4-q1.svg','./assets/grade10-ch6/ex6-4-q2.svg','./assets/grade10-ch6/ex6-4-q3.svg','./assets/grade10-ch6/ex6-4-q4.svg','./assets/grade10-ch6/ex6-4-q5.svg','./assets/grade10-ch6/ex6-4-q6.svg');
-CORE.push('./data/textbook-exercises/g10-ch7-ex7-1-q1-q5-en.js','./assets/grade10-ch7/ex7-1-q4.svg','./assets/grade10-ch7/ex7-1-q5.svg');
-CORE.push('./data/textbook-exercises/g10-ch7-ex7-1-q6-q10-en.js','./assets/grade10-ch7/ex7-1-q10.svg');
-CORE.push('./data/textbook-exercises/g10-ch7-ex7-2.js','./data/textbook-exercises/g10-ch7-ex7-3.js','./assets/grade10-ch7/ex7-3-q4.svg','./assets/grade10-ch7/ex7-3-q6.svg');
-CORE.push('./data/textbook-exercises/g10-ch7-ex7-4.js','./data/textbook-exercises/g10-ch7-ex7-5.js','./data/textbook-exercises/g10-ch7-unit7.js');
-CORE.push('./data/textbook-exercises/g10-ch6-ex6-unit-en.js','./assets/grade10-ch6/ex6-unit-q5.svg','./assets/grade10-ch6/ex6-unit-q6.svg','./assets/grade10-ch6/ex6-unit-q7.svg','./assets/grade10-ch6/ex6-unit-q8.svg','./assets/grade10-ch6/ex6-unit-q9.svg');
-CORE.push(
+  './assets/grade10-geometry/ex4-2-q9.svg',
+  './data/textbook-exercises/g10-ch2-ex2-6-ap-sum-missing-en.js',
+  './data/textbook-exercises/g10-ch2-ex2-7-gp-missing-en.js',
+  './data/textbook-exercises/g10-ch2-ex2-8-gp-sum-missing-en.js',
+  './data/textbook-exercises/g10-ch2-ex2-9-special-series-missing-en.js',
+  './data/textbook-exercises/g10-ch2-ex2-10-and-unit-en.js',
+  './data/textbook-exercises/g10-ch3-ex3-1-complete-en.js',
+  './data/textbook-exercises/g10-ch3-ex3-2-complete-en.js',
+  './data/textbook-exercises/g10-ch3-ex3-3-complete-en.js',
+  './data/textbook-exercises/g10-ch3-ex3-4-complete-en.js',
+  './data/textbook-exercises/g10-ch3-ex3-5-complete-en.js',
+  './data/textbook-exercises/g10-ch3-ex3-6-complete-en.js',
+  './data/textbook-exercises/g10-ch3-ex3-7-complete-en.js',
+  './data/textbook-exercises/g10-ch3-ex3-8-complete-en.js',
+  './data/textbook-exercises/g10-ch3-ex3-9-complete-en.js',
+  './data/textbook-exercises/g10-ch3-ex3-10-complete-en.js',
+  './data/textbook-exercises/g10-ch3-ex3-11-complete-en.js',
+  './data/textbook-exercises/g10-ch3-ex3-12-complete-en.js',
+  './data/textbook-exercises/g10-ch3-ex3-13-complete-en.js',
+  './data/textbook-exercises/g10-ch3-ex3-14-complete-en.js',
+  './data/textbook-exercises/g10-ch3-ex3-15-complete.js',
+  './assets/grade10-ch3/ex3-15-q1-discount.svg',
+  './assets/grade10-ch3/ex3-15-q2-hyperbola.svg',
+  './assets/grade10-ch3/ex3-15-q3-linear.svg',
+  './assets/grade10-ch3/ex3-15-q4-pipes.svg',
+  './assets/grade10-ch3/ex3-15-q5-shares.svg',
+  './assets/grade10-ch3/ex3-15-q6-parking.svg',
+  './assets/grade10-ch3/ex3-12-q2-pathway.svg',
+  './assets/grade10-ch3/ex3-12-q5-circle-gates.svg',
+  './assets/grade10-ch3/ex3-12-q7-galleries.svg',
+  './assets/grade10-ch3/ex3-12-q8-flowerbed.svg',
+  './assets/grade10-ch3/ex3-12-q9-triangle.svg',
+  './assets/living-concepts.js',
+  './assets/living-concepts.css',
+  './data/textbook-exercises/g10-checkpoint-20261110-en.js',
+  './data/textbook-exercises/g10-ch2-ex2-1-en.js',
+  './data/textbook-exercises/g12-ch1-ex1-1-en.js',
+  './data/textbook-exercises/g12-ch1-ex1-2-en.js',
+  './data/textbook-exercises/g12-ch1-ex1-3-en.js',
+  './data/math-layout/g10-ch2-ch8-chatgpt-20261113.js',
+  './data/math-layout/g10-ch2-fractions-20261120.js',
+  './assets/math-typesetting.css',
+  './assets/vendor/katex/katex.min.js',
+  './assets/vendor/katex/katex.min.css',
+  './assets/vendor/katex/LICENSE',
+  './assets/vendor/katex/fonts/KaTeX_Math-BoldItalic.woff2',
+  './assets/vendor/katex/fonts/KaTeX_Size1-Regular.woff2',
+  './assets/vendor/katex/fonts/KaTeX_Size2-Regular.woff2',
+  './assets/vendor/katex/fonts/KaTeX_Typewriter-Regular.woff2',
+  './assets/vendor/katex/fonts/KaTeX_Main-Italic.woff2',
+  './assets/vendor/katex/fonts/KaTeX_Caligraphic-Bold.woff2',
+  './assets/vendor/katex/fonts/KaTeX_Fraktur-Regular.woff2',
+  './assets/vendor/katex/fonts/KaTeX_SansSerif-Regular.woff2',
+  './assets/vendor/katex/fonts/KaTeX_Script-Regular.woff2',
+  './assets/vendor/katex/fonts/KaTeX_Main-Regular.woff2',
+  './assets/vendor/katex/fonts/KaTeX_Main-BoldItalic.woff2',
+  './assets/vendor/katex/fonts/KaTeX_Size3-Regular.woff2',
+  './assets/vendor/katex/fonts/KaTeX_Fraktur-Bold.woff2',
+  './assets/vendor/katex/fonts/KaTeX_Size4-Regular.woff2',
+  './assets/vendor/katex/fonts/KaTeX_AMS-Regular.woff2',
+  './assets/vendor/katex/fonts/KaTeX_SansSerif-Italic.woff2',
+  './assets/vendor/katex/fonts/KaTeX_SansSerif-Bold.woff2',
+  './assets/vendor/katex/fonts/KaTeX_Caligraphic-Regular.woff2',
+  './assets/vendor/katex/fonts/KaTeX_Math-Italic.woff2',
+  './assets/vendor/katex/fonts/KaTeX_Main-Bold.woff2',
+  './matrix-pilot.html',
+  './data/problem-difficulty.js',
+  './assets/matrix-core.js',
+  './assets/matrix-concepts.js',
+  './assets/matrix-concepts.css',
+  './data/textbook-exercises/g10-ch2-ex2-2-en.js',
+  './data/textbook-exercises/g10-ch2-trace-en.js',
+  './data/math-layout/g10-ch1-chatgpt-20261113.js',
+  './data/textbook-exercises/g10-seven-recovery-20261113-en.js',
+  './data/textbook-exercises/g10-ch8-ex8-1-q5-q10-en.js',
+  './data/textbook-exercises/g10-ch8-ex8-2-q1-q3-en.js',
+  './data/textbook-exercises/g10-ch8-ex8-2-q4-q8-en.js',
+  './data/g10-ch8-concepts.js',
+  './assets/g10-ch8-concepts.js',
+  './assets/g10-ch8-concepts.css',
+  './assets/grade10-ch8/ta/ex8-3-q1-tree.svg',
+  './assets/grade10-ch8/ta/ex8-3-q2-tree.svg',
+  './assets/grade10-ch8/ta/ex8-3-q11-target.svg',
+  './data/textbook-exercises/g10-ch8-unit.js',
+  './data/textbook-exercises/g10-ch8-ex8-5.js',
+  './data/textbook-exercises/g10-ch8-ex8-4.js',
+  './assets/grade10-ch8/ex8-4-q6-dice-grid.svg',
+  './data/textbook-exercises/g10-ch8-ex8-3-q1-q6.js',
+  './data/textbook-exercises/g10-ch8-ex8-3-q7-q13.js',
+  './assets/grade10-ch8/ex8-3-q1-tree.svg',
+  './assets/grade10-ch8/ex8-3-q2-tree.svg',
+  './assets/grade10-ch8/ex8-3-q11-target.svg',
+  './data/textbook-exercises/g10-ch8-ex8-1-q11-q15-en.js',
+  './assets/grade10-recovery/ex4-1-q1-i.svg',
+  './assets/grade10-recovery/ex4-1-q1-ii.svg',
+  './assets/g10-ch2-typography.css',
+  './data/why-step-g10.js',
+  './data/why-step-g10-coverage.js',
+  './assets/why-step-g10.js',
+  './assets/why-step-g10.css',
+  './assets/g10-ch3-concepts.css',
+  './data/g10-ch3-concepts.js',
+  './assets/g10-ch3-concepts.js',
+  './assets/g10-ch4-concepts.css',
+  './data/g10-ch4-concepts.js',
+  './assets/g10-ch4-concepts.js',
+  './assets/diagramguard.css',
+  './assets/diagramguard.js',
+  './assets/g10-ch4-diagramguard.js',
+  './assets/diagramguard-coordinate-plot.js',
+  './assets/g10-ch5-coordinate-figures.js',
+  './data/g10-ch5-concepts.js',
+  './assets/g10-ch5-concepts.js',
+  './data/textbook-exercises/g10-ch5-ex5-1-en.js',
+  './assets/grade10-ch5/ex5-1-q5-i.svg',
+  './assets/grade10-ch5/ex5-1-q5-ii.svg',
+  './assets/grade10-ch5/ex5-1-q8.svg',
+  './assets/grade10-ch5/ex5-1-q9.svg',
+  './assets/grade10-ch5/ex5-1-q11-i.svg',
+  './assets/grade10-ch5/ex5-1-q11-ii.svg',
+  './assets/grade10-ch5/ex5-1-q11-iii.svg',
+  './data/textbook-exercises/g10-ch5-ex5-2-en.js',
+  './assets/grade10-ch5/ex5-2-q9-i.svg',
+  './assets/grade10-ch5/ex5-2-q9-ii.svg',
+  './assets/grade10-ch5/ex5-2-q10.svg',
+  './assets/grade10-ch5/ex5-2-q12.svg',
+  './assets/grade10-ch5/ex5-2-q13.svg',
+  './data/textbook-exercises/g10-ch5-ex5-3-en.js',
+  './assets/grade10-ch5/ex5-3-q8.svg',
+  './assets/grade10-ch5/ex5-3-q9.svg',
+  './data/textbook-exercises/g10-ch5-ex5-4-en.js',
+  './assets/grade10-ch5/ex5-4-q7.svg',
+  './assets/grade10-ch5/ex5-4-q8.svg',
+  './data/textbook-exercises/g10-ch5-ex5-5-en.js',
+  './data/textbook-exercises/g10-ch5-ex5-unit-en.js',
+  './assets/grade10-ch5/ex5-unit-q1.svg',
+  './assets/grade10-ch5/ex5-unit-q8.svg',
+  './assets/grade10-ch5/ex5-unit-q10.svg',
+  './data/g10-ch6-concepts.js',
+  './assets/g10-ch6-concepts.js',
+  './assets/g10-ch6-sightline-figures.js',
+  './data/g10-ch7-concepts.js',
+  './assets/g10-ch7-concepts.js',
+  './data/textbook-exercises/g10-ch6-ex6-1-en.js',
+  './data/textbook-exercises/g10-ch6-ex6-2-en.js',
+  './data/textbook-exercises/g10-ch6-ex6-3-en.js',
+  './assets/grade10-ch6/ex6-2-q1.svg',
+  './assets/grade10-ch6/ex6-2-q2.svg',
+  './assets/grade10-ch6/ex6-2-q3.svg',
+  './assets/grade10-ch6/ex6-2-q4.svg',
+  './assets/grade10-ch6/ex6-2-q5.svg',
+  './assets/grade10-ch6/ex6-2-q6.svg',
+  './assets/grade10-ch6/ex6-3-q1.svg',
+  './assets/grade10-ch6/ex6-3-q2.svg',
+  './assets/grade10-ch6/ex6-3-q3.svg',
+  './assets/grade10-ch6/ex6-3-q4.svg',
+  './assets/grade10-ch6/ex6-3-q5.svg',
+  './assets/grade10-ch6/ex6-3-q6.svg',
+  './data/textbook-exercises/g10-ch6-ex6-4-en.js',
+  './data/textbook-exercises/g10-ch6-ex6-5-en.js',
+  './assets/grade10-ch6/ex6-4-q1.svg',
+  './assets/grade10-ch6/ex6-4-q2.svg',
+  './assets/grade10-ch6/ex6-4-q3.svg',
+  './assets/grade10-ch6/ex6-4-q4.svg',
+  './assets/grade10-ch6/ex6-4-q5.svg',
+  './assets/grade10-ch6/ex6-4-q6.svg',
+  './data/textbook-exercises/g10-ch7-ex7-1-q1-q5-en.js',
+  './assets/grade10-ch7/ex7-1-q4.svg',
+  './assets/grade10-ch7/ex7-1-q5.svg',
+  './data/textbook-exercises/g10-ch7-ex7-1-q6-q10-en.js',
+  './assets/grade10-ch7/ex7-1-q10.svg',
+  './data/textbook-exercises/g10-ch7-ex7-2.js',
+  './data/textbook-exercises/g10-ch7-ex7-3.js',
+  './assets/grade10-ch7/ex7-3-q4.svg',
+  './assets/grade10-ch7/ex7-3-q6.svg',
+  './data/textbook-exercises/g10-ch7-ex7-4.js',
+  './data/textbook-exercises/g10-ch7-ex7-5.js',
+  './data/textbook-exercises/g10-ch7-unit7.js',
+  './data/textbook-exercises/g10-ch6-ex6-unit-en.js',
+  './assets/grade10-ch6/ex6-unit-q5.svg',
+  './assets/grade10-ch6/ex6-unit-q6.svg',
+  './assets/grade10-ch6/ex6-unit-q7.svg',
+  './assets/grade10-ch6/ex6-unit-q8.svg',
+  './assets/grade10-ch6/ex6-unit-q9.svg',
   './data/frontier-figure-tamil.js',
   './assets/grade10-geometry/ex4-1-q2-ta.svg',
   './assets/grade10-geometry/ex4-1-q3-ta.svg',
@@ -267,62 +369,53 @@ CORE.push(
   './assets/grade10-geometry/ex4-2-q8-i-ta.svg',
   './assets/grade10-ch7/ex7-1-q4-ta.svg',
   './assets/grade10-ch7/ex7-1-q5-ta.svg',
-  './assets/grade10-ch7/ex7-1-q10-ta.svg'
-);
-CORE.push('./assets/g9-probability-concepts.js','./assets/g9-probability-concepts.css');
-CORE.push('./data/g9-ch5-distance-concept.js');
-CORE.push('./data/g9-algebra-chapter.js','./assets/g9-algebra-concepts.js','./assets/g9-algebra-concepts.css');
-CORE.push('./data/textbook-exercises/g9-ch3-ex3-1-ex3-2-ta.js','./data/textbook-exercises/g9-ch3-ex3-3-to-3-6.js','./data/textbook-exercises/g9-ch3-ex3-7-to-3-9.js','./data/textbook-exercises/g9-ch3-ex3-10-to-3-14.js','./data/textbook-exercises/g9-ch3-ex3-15.js','./data/why-step-g9-ch3-complete.js');
-CORE.push('./data/textbook-exercises/g9-ch5-ex5-1.js','./data/textbook-exercises/g9-ch5-ex5-2.js','./data/textbook-exercises/g9-ch5-ex5-3.js','./data/textbook-exercises/g9-ch5-ex5-4.js','./data/textbook-exercises/g9-ch5-ex5-5.js','./data/textbook-exercises/g9-ch5-ex5-6.js','./data/why-step-g9-ch5-complete.js','./assets/grade9-ch5/ex5-1-q1.svg','./assets/grade9-ch5/ex5-1-q2-fig5-11.svg','./assets/grade9-ch5/ex5-1-q3.svg','./assets/grade9-ch5/ex5-1-q4.svg','./assets/grade9-ch5/ex5-3-q5.svg','./assets/grade9-ch5/ex5-5-q5.svg','./assets/grade9-ch5/ex5-6-q3.svg');
-CORE.push('./assets/g9-concept-lessons.css', './assets/g9-statistics-concepts.css', './data/g9-geometry-concepts.js', './data/g9-coordinates-concepts.js', './data/g9-trigonometry-concepts.js', './data/g9-statistics-concepts.js', './assets/g9-statistics-concepts.js', './assets/g9-concept-lessons.js');
-CORE.push("./data/textbook-exercises/g10-ch3-final-a.js","./assets/grade10-ch3/ex3-16-q1-i.svg","./assets/grade10-ch3/ex3-16-q1-ii.svg","./assets/grade10-ch3/ex3-16-q1-iii.svg","./assets/grade10-ch3/ex3-16-q1-iv.svg","./assets/grade10-ch3/ex3-16-q1-v.svg","./assets/grade10-ch3/ex3-16-q1-vi.svg","./assets/grade10-ch3/ex3-16-q2.svg","./assets/grade10-ch3/ex3-16-q3.svg","./assets/grade10-ch3/ex3-16-q4.svg","./assets/grade10-ch3/ex3-16-q5.svg","./assets/grade10-ch3/ex3-16-q6.svg","./assets/grade10-ch3/ex3-16-q7.svg","./assets/grade10-ch3/ex3-16-q8.svg");
-CORE.push("./data/textbook-exercises/g10-ch3-final-b.js");
-CORE.push("./data/textbook-exercises/g10-ch3-final-c.js");
-CORE.push("./data/textbook-exercises/g10-ch3-final-d.js");
-CORE.push('./data/textbook-exercises/g9-ch1-ex1-3.js',
-  './assets/grade9-ch1/ex1-3-q1.svg', './assets/grade9-ch1/ex1-3-q6-en.svg',
-  './assets/grade9-ch1/ex1-3-q6-ta.svg', './assets/grade9-ch1/ex1-3-q7.svg');
-CORE.push('./data/textbook-exercises/g9-ch1-ex1-4.js','./data/textbook-exercises/g9-ch1-ex1-6.js',
-  './assets/grade9-ch1/ex1-6-q7.svg', './assets/grade9-ch1/ex1-6-q9.svg',
-  './assets/grade9-ch1/ex1-6-q11.svg', './assets/grade9-ch1/ex1-6-q12.svg');
-CORE.push('./data/textbook-exercises/g9-ch1-ex1-5.js',
-  './assets/grade9-ch1/ex1-5-q1.svg', './assets/grade9-ch1/ex1-5-q4.svg',
-  './assets/grade9-ch1/ex1-5-q9.svg', './assets/grade9-ch1/ex1-5-q11.svg');
-CORE.push('./data/textbook-exercises/g9-ch1-ex1-7.js',
-  './assets/grade9-ch1/ex1-7-q9.svg', './assets/grade9-ch1/ex1-7-q19.svg');
-CORE.push('./assets/grade10-geometry/ex4-3-q2-ta.svg','./assets/grade10-geometry/ex4-3-q4-ta.svg');
-CORE.push('./assets/ver-glyph.css', './assets/ver-glyph.js', './assets/student-records.js');
-CORE.push('./assets/triggle-pwa.css','./assets/triggle-pwa.js','./assets/home-studio-mobile.webp',
- './icons/icon-80.png','./icons/icon-192-v2.png','./icons/icon-512-v2.png','./icons/icon-192-maskable.png',
- './icons/icon-512-maskable.png','./icons/favicon.ico');
-CORE.push(
- './assets/g10-worked-example-figures.js',
- './assets/g10-worked-example-plots.js',
- './assets/g10-worked-example-visuals.js',
- './data/textbook-examples/g10-ch1-examples.js',
- './data/textbook-examples/g10-ch2-examples-a.js',
- './data/textbook-examples/g10-ch2-examples-b.js',
- './data/textbook-examples/g10-ch3-examples-a.js',
- './data/textbook-examples/g10-ch3-examples-b1.js',
- './data/textbook-examples/g10-ch3-examples-b2.js',
- './data/textbook-examples/g10-ch4-examples.js',
- './data/textbook-examples/g10-ch5-examples.js',
- './data/textbook-examples/g10-ch6-examples.js',
- './data/textbook-examples/g10-ch7-examples.js',
- './data/textbook-examples/g10-ch8-examples.js',
- './assets/g9-worked-example-plots.js',
- './assets/g9-worked-example-figures.js',
- './data/textbook-examples/g9-ch1-examples.js',
- './data/textbook-examples/g9-ch2-examples.js',
- './data/textbook-examples/g9-ch3-examples-a.js',
- './data/textbook-examples/g9-ch3-examples-b.js',
- './data/textbook-examples/g9-ch4-examples.js',
- './data/textbook-examples/g9-ch5-examples.js',
- './data/textbook-examples/g9-ch6-examples.js',
- './data/textbook-examples/g9-ch7-examples.js',
- './data/textbook-examples/g9-ch8-examples.js',
- './data/textbook-examples/g9-ch9-examples.js'
-);
+  './assets/grade10-ch7/ex7-1-q10-ta.svg',
+  './data/textbook-exercises/g10-ch3-final-a.js',
+  './assets/grade10-ch3/ex3-16-q1-i.svg',
+  './assets/grade10-ch3/ex3-16-q1-ii.svg',
+  './assets/grade10-ch3/ex3-16-q1-iii.svg',
+  './assets/grade10-ch3/ex3-16-q1-iv.svg',
+  './assets/grade10-ch3/ex3-16-q1-v.svg',
+  './assets/grade10-ch3/ex3-16-q1-vi.svg',
+  './assets/grade10-ch3/ex3-16-q2.svg',
+  './assets/grade10-ch3/ex3-16-q3.svg',
+  './assets/grade10-ch3/ex3-16-q4.svg',
+  './assets/grade10-ch3/ex3-16-q5.svg',
+  './assets/grade10-ch3/ex3-16-q6.svg',
+  './assets/grade10-ch3/ex3-16-q7.svg',
+  './assets/grade10-ch3/ex3-16-q8.svg',
+  './data/textbook-exercises/g10-ch3-final-b.js',
+  './data/textbook-exercises/g10-ch3-final-c.js',
+  './data/textbook-exercises/g10-ch3-final-d.js',
+  './assets/grade10-geometry/ex4-3-q2-ta.svg',
+  './assets/grade10-geometry/ex4-3-q4-ta.svg',
+  './assets/ver-glyph.css',
+  './assets/ver-glyph.js',
+  './assets/student-records.js',
+  './assets/triggle-pwa.css',
+  './assets/triggle-pwa.js',
+  './assets/home-studio-mobile.webp',
+  './icons/icon-80.png',
+  './icons/icon-192-v2.png',
+  './icons/icon-512-v2.png',
+  './icons/icon-192-maskable.png',
+  './icons/icon-512-maskable.png',
+  './icons/favicon.ico',
+  './assets/g10-worked-example-figures.js',
+  './assets/g10-worked-example-plots.js',
+  './assets/g10-worked-example-visuals.js',
+  './data/textbook-examples/g10-ch1-examples.js',
+  './data/textbook-examples/g10-ch2-examples-a.js',
+  './data/textbook-examples/g10-ch2-examples-b.js',
+  './data/textbook-examples/g10-ch3-examples-a.js',
+  './data/textbook-examples/g10-ch3-examples-b1.js',
+  './data/textbook-examples/g10-ch3-examples-b2.js',
+  './data/textbook-examples/g10-ch4-examples.js',
+  './data/textbook-examples/g10-ch5-examples.js',
+  './data/textbook-examples/g10-ch6-examples.js',
+  './data/textbook-examples/g10-ch7-examples.js',
+  './data/textbook-examples/g10-ch8-examples.js'
+];
 const STUDENT_FILES=[];
 const immutableStudentAssets=new Set(STUDENT_FILES.map(url=>new URL(url,self.location.href).href));
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));

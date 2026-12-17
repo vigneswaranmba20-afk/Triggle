@@ -3,13 +3,12 @@
   const sheet=document.querySelector('#sheet'), toggle=document.querySelector('#language');
   const url=new URL(location.href);
   const grade=Number(url.searchParams.get('grade')), chapter=Number(url.searchParams.get('chapter'));
-  const senior=grade===12;
+  if(grade!==10&&grade!==12){location.replace('../index.html');return;}
+  const senior=grade===12,zenPilot=false;
   if(senior && chapter && window.G12Review && !G12Review.teacher && !G12Release.public.includes(chapter)){
     document.documentElement.lang=url.searchParams.get('lang')==='ta'?'ta':'en';
     return G12Review.open('revision/'+location.search+location.hash);
   }
-  const zenPilot=grade===9&&chapter===1;
-  if(zenPilot)document.body.classList.add('g9-ch1-revision-zen');
   let lang=url.searchParams.get('lang')==='ta'?'ta':'en';
   const t=(en,ta)=>lang==='ta'?ta:en;
   const key='g'+grade+(chapter?'-ch'+chapter:'');

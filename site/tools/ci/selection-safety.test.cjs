@@ -14,8 +14,8 @@ const {createPlan, verifyPlan} = require('./hyperdrive.cjs');
 const edit = file => ({paths: [file], status: 'M', fromMode: '100644', toMode: '100644', binary: false});
 
 test('Unreviewed IDs and changed command definitions cannot inherit an audit from a filename template', () => {
-  const existing = byId.get('node site/tools/test_g9_compact_concepts.cjs');
-  for (const id of ['node site/tools/test_g9_new_cross_grade_security.cjs', 'node site/tools/test_g10_ch2_new_contract.cjs']) {
+  const existing = byId.get('node site/tools/test_g10_ch2_discovery.cjs');
+  for (const id of ['node site/tools/test_g10_new_cross_grade_security.cjs', 'node site/tools/test_g10_ch2_new_contract.cjs']) {
     const result = buildEntry({...existing, id});
     assert.equal(result.audited, false);
     assert.deepEqual(result.domains, ['shared-all']);
@@ -48,24 +48,22 @@ function inventoryWithReadOverride(file, suffix) {
 }
 
 test('An existing test body changing coverage requires review even when its task ID is unchanged', () => {
-  const id = 'node site/tools/test_g9_compact_concepts.cjs';
-  const result = inventoryWithReadOverride('site/tools/test_g9_compact_concepts.cjs', '\n// Newly added cross-grade coverage.\n');
+  const id = 'node site/tools/test_g10_ch2_discovery.cjs';
+  const result = inventoryWithReadOverride('site/tools/test_g10_ch2_discovery.cjs', '\n// Newly added cross-grade coverage.\n');
   assert(result.unreviewed.includes(id));
   assert.equal(result.tier, 'Fortress');
   assert(result.ids.includes(id));
 });
 
 test('Changing application content does not invalidate unchanged test-body audits', () => {
-  const result = inventoryWithReadOverride('site/assets/real-numbers-journey.js', '\n// Lesson content edit.\n');
+  const result = inventoryWithReadOverride('site/data/g10-ch2-concepts.js', '\n// Lesson content edit.\n');
   assert.deepEqual(result.unreviewed, []);
 });
 
 test('Operational and source-evidence Markdown retains consumers that actually fail when its contents regress', () => {
   const cases = [
     ['docs/audit/WEEKEND_AF09_FIX_LOG.md', 'site/tools/test_af09_ch6_fixes.cjs'],
-    ['docs/curriculum/grade-9/exercise-2-1-source-audit-20261117.md', 'docs/curriculum/grade-9/tests/ex2-1-source-audit-math.cjs'],
     ['AGENTS.md', 'site/tools/test_chatgpt_math_g10.cjs'],
-    ['docs/G9_CH1_2025_SOURCE_GAP_REGISTER.md', 'site/tools/test_g9_textbook_activities.cjs'],
   ];
   for (const [document, script] of cases) {
     const baseline = spawnSync(process.execPath, [script], {cwd: root, encoding: 'utf8'});
@@ -97,14 +95,8 @@ test('Only explicitly audited prose with no detected consumer can use Express', 
 
 test('Cross-chapter, Android, teacher-loader and media consumers are preserved for their actual source inputs', () => {
   const cases = [
-    ['site/assets/real-numbers-journey.js', 'node site/tools/test_g9_compact_concepts.cjs'],
-    ['site/assets/living-concepts.css', 'node site/tools/test_g9_compact_concepts.cjs'],
-    ['site/data/g9-textbook-activities.js', 'node site/tools/test_g9_ch9_complete_content.cjs'],
     ['site/assets/discovery.js', 'node tools/test_launchpad_android.cjs'],
-    ['site/data/class-9.js', 'node site/tools/test_teacher_portal_loader.cjs'],
     ['site/data/class-10.js', 'node site/tools/test_teacher_portal_loader.cjs'],
-    ['site/data/textbook-exercises/g9-ch1-ex1-1-view.js', 'node site/tools/test_teacher_portal_loader.cjs'],
-    ['site/data/textbook-exercises/g9-ch9-ex9-1-en.js', 'node site/tools/test_teacher_portal_loader.cjs'],
     ['site/data/g10-ch2-concepts.js', 'node site/tools/test_trace_gp_fola_v2_release.cjs'],
     ['docs/curriculum/grade-12/batches/g12-ch1-ex1-1.json', 'node site/tools/test_katex_notation.cjs'],
   ];
@@ -115,7 +107,7 @@ test('Cross-chapter, Android, teacher-loader and media consumers are preserved f
 });
 
 test('Shared rendering, CSS and boot changes retain every affected chapter instead of just sampled chapters', () => {
-  const chapters = inventory.filter(entry => entry.domains.some(domain => /^g(?:9|10)-ch\d+$/.test(domain)));
+  const chapters = inventory.filter(entry => entry.domains.some(domain => /^g10-ch\d+$/.test(domain)));
   for (const file of ['site/assets/vendor/katex/katex.min.js', 'site/assets/app.css', 'site/assets/zen-reader.css', 'site/index.html']) {
     const selected = new Set(classifyV2([edit(file)]).ids);
     for (const entry of chapters) assert(selected.has(entry.id), file + ' omitted ' + entry.id);

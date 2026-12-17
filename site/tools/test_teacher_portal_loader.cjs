@@ -9,7 +9,7 @@ const html = fs.readFileSync(path.join(root,'index.html'),'utf8');
 const source = fs.readFileSync(path.join(root,'assets/teacher-portal.js'),'utf8');
 const scripts = [...html.matchAll(/<script\b[^>]*\bsrc=["']([^"']+)["']/g)].map(m=>m[1]);
 const selected = scripts.filter(src=>/^\.?\/?data\/(class-|curriculum\.js|textbook-exercises\/)/.test(src));
-const mustLoad = ['class-9.js','class-10.js','class-11.js','class-12.js','curriculum.js','g10-ch2-ex2-1-en.js'];
+const mustLoad = ['class-10.js','class-11.js','class-12.js','curriculum.js','g10-ch2-ex2-1-en.js'];
 for(const name of mustLoad) assert(selected.some(src=>src.includes(name)), 'Teacher loader excludes required module: '+name);
 assert(selected.findIndex(src=>src.includes('curriculum.js')) < selected.findIndex(src=>src.includes('g10-ch2-ex2-1-en.js')), 'Bulk batch loaded before its curriculum dependency');
 for(const src of selected){
@@ -29,29 +29,21 @@ assert(helper,'Teacher portal must expose its exercise filter for regression che
 const isReviewableExercise=vm.runInNewContext('('+helper[0]+')');
 const context={window:{}};
 for(const pathName of [
-  'data/class-9.js',
   'data/class-10.js',
   'data/curriculum.js',
-  'data/textbook-exercises/g9-ch1-ex1-1-view.js',
-  'data/textbook-exercises/g9-ch9-ex9-1-en.js'
+  'data/textbook-exercises/g10-ch2-ex2-1-en.js'
 ]){
   const moduleSource=fs.readFileSync(path.join(root,pathName),'utf8');
   vm.runInNewContext(moduleSource,context,{filename:pathName,timeout:1000});
 }
-const nine=context.window.TRIGGLE_CLASSES[9].items;
 const ten=context.window.TRIGGLE_CLASSES[10].items;
-const nineExercise=nine.filter(isReviewableExercise);
-assert(nineExercise.length>=30,'Grade 9 reference exercises excluded from teacher review');
-assert(nineExercise.some(i=>i.chapter==='1'),'Grade 9 chapter 1 exercises must be selectable');
-assert(nineExercise.some(i=>i.chapter==='9'),'Grade 9 chapter 9 exercises must be selectable');
-assert(nine.some(i=>(i.label?.en||'').startsWith('Example')&&!isReviewableExercise(i)), 'Worked examples should not enter exercise review');
-assert(nine.some(i=>i.kind==='practice'&&!isReviewableExercise(i)), 'Non-textbook practice should not enter exercise review');
+const tenExercise=ten.filter(isReviewableExercise);
+assert(tenExercise.length>=10,'Grade 10 textbook exercises must remain selectable');
 assert(ten.some(i=>i.kind==='textbook'&&isReviewableExercise(i)), 'Grade 10 textbook exercises must remain available');
 assert(source.includes('Source verification pending:'),'Reference records must warn about textbook edition fidelity');
-assert(source.includes(')), "9");'), 'Teacher portal should open Grade 9 by default after teacher login');
-assert(source.includes('item.answer?.en'), 'Bilingual Grade 9 answers must display their English text');
+assert(source.includes('item.answer?.en'), 'Bilingual answers must display their English text');
 const teacherHtml=fs.readFileSync(path.join(root,'teacher-review.html'),'utf8');
-assert(teacherHtml.includes('teacher-portal.js?v=review-recovery-3'),'Grade 9 fix must bust cached mobile teacher script');
+assert(teacherHtml.includes('teacher-portal.js?v=review-recovery-3'),'Mobile teacher script version must load');
 
 
 // GitHub Pages sometimes serves the repository root and sometimes uploads

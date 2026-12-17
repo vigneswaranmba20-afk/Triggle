@@ -14,15 +14,11 @@ function build(){
  const {edition,baselineCommit,grades:canonicalGrades}=read(completionPath);
  inputs.add(completionPath);
  const inventory=bulk.inventory(), actions=[], grades=[];
- const geometry=require('./test_g9_geometry_completion.cjs').verify(runtime);
- inputs.add(geometry.evidencePath);
- inputs.add('site/tools/test_g9_geometry_completion.cjs');
- inputs.add('site/assets/g9-geometry-constructions.js');
  for(const inv of inventory.grades){
   const grade=inv.grade, checkpointPath=`docs/curriculum/grade-${grade}/checkpoint.json`, checkpoint=read(checkpointPath);inputs.add(checkpointPath);
   const batches=files(`docs/curriculum/grade-${grade}/batches`).map(file=>{
-   inputs.add(file); const batch=read(file), batchRuntime=batch.batchId==='g9-ch3-ex3-2-english'?bulk.loadRuntime(ROOT,{omit:['data/textbook-exercises/g9-ch3-ex3-1-ex3-2-ta.js']}):runtime;
-   const report=bulk.validateBatch(batch,{integrated:true,runtime:batchRuntime});
+   inputs.add(file); const batch=read(file);
+   const report=bulk.validateBatch(batch,{integrated:true,runtime});
    if(!report.passed)throw Error('Invalid curriculum batch '+file+': '+report.errors.join('; '));
    return {file,batch,report};
   });
@@ -30,18 +26,14 @@ function build(){
   const chapters=[];
   for(const ch of inv.chapters){
    const records=bulk.chapterItems(runtime,grade,ch.chapter).filter(bulk.exerciseItem);
-   const geometryHere=grade===9&&ch.chapter==='4'?geometry:null;
    const relevant=batches.filter(b=>b.batch.chapter===ch.chapter);
-   const authority=geometryHere?{file:geometry.evidencePath,doc:geometry.sourceData}:inventories.find(i=>i.doc.chapter===ch.chapter);
+   const authority=inventories.find(i=>i.doc.chapter===ch.chapter);
    const knownExercises=new Set([...records.map(r=>String(r.exercise)),...relevant.flatMap(b=>b.batch.inventory.exercises.map(e=>e.id)),...(authority?.doc.inventory.exercises||[]).map(e=>e.id)]);
    const exercises=[];
    for(const id of [...knownExercises].sort((a,b)=>a.localeCompare(b,undefined,{numeric:true}))){
     const subset=records.filter(r=>String(r.exercise)===id), bs=relevant.filter(b=>b.batch.inventory.exercises.some(e=>e.id===id));
     const sourceExercise=authority?.doc.inventory.exercises.find(e=>e.id===id)||bs.map(b=>b.batch.inventory.exercises.find(e=>e.id===id)).find(e=>e.complete);
-    const mapping=geometryHere
-      ? Object.entries(geometry.sourceData.records).filter(([,record])=>record.exercise===id)
-        .map(([recordId,record])=>({recordId,question:record.question,parts:[record.part]}))
-      : bs.flatMap(b=>b.batch.mapping.filter(m=>m.exercise===id));
+    const mapping=bs.flatMap(b=>b.batch.mapping.filter(m=>m.exercise===id));
     const verifiedTasks=new Set(mapping.flatMap(m=>m.parts.map(p=>m.question+':'+p)));
     const questionNumbers=new Set(mapping.map(m=>m.question));
     const tasks=(sourceExercise?.questions||[]).flatMap(q=>q.parts.map(part=>({question:q.number,part,printedPages:q.printedPages||[],pdfPages:q.pdfPages||[],sourceId:q.sourceId,verified:verifiedTasks.has(q.number+':'+part),recordIds:mapping.filter(m=>m.question===q.number&&m.parts.includes(part)).map(m=>m.recordId)})));
@@ -55,7 +47,7 @@ function build(){
     const complete=sourceExercise?.complete===true&&tasks.length>0&&tasks.every(t=>t.verified);
     const firstMissing=tasks.find(t=>!t.verified)||null;
     const sources=(authority?.doc.sources||bs.flatMap(b=>b.batch.sources)).map(s=>({title:s.title,url:s.url,id:s.id,language:s.language}));
-    const ex={id,records:subset.map(r=>({id:r.id,label:r.label.en,url:`../index.html?class=${grade}&question=${encodeURIComponent(r.id)}`,englishAvailable:!!r.q?.en,tamilAvailable:!!r.q?.ta,recordSha256:bulk.hashRecord(r),verified:mapping.some(m=>m.recordId===r.id)})),verifiedNumberedQuestions:questionNumbers.size,verifiedTasks:verifiedTasks.size,totalNumberedQuestions:sourceExercise?.complete?sourceExercise.questions.length:null,totalTasks:sourceExercise?.complete?tasks.length:null,missingTasks:sourceExercise?.complete?tasks.filter(t=>!t.verified).length:null,tasks,nextMissing:firstMissing,englishComplete:complete,tamilReview:'pending',teacherApproval:'unknown (private)',status:complete?(deployed?'Deployed':'Awaiting verification'):subset.length?'Awaiting verification':'Not started',stages:{locallyCompleted:subset.length>0,tested:bs.length>0||!!geometryHere,merged:deployed,deployed,teacherApproved:null},sources,evidence:[...bs.map(b=>b.file),...(authority?[authority.file]:[])],deployment:deployed?{commit:release.commit,url:release.deployment.workflowUrl}:null};
+    const ex={id,records:subset.map(r=>({id:r.id,label:r.label.en,url:`../index.html?class=${grade}&question=${encodeURIComponent(r.id)}`,englishAvailable:!!r.q?.en,tamilAvailable:!!r.q?.ta,recordSha256:bulk.hashRecord(r),verified:mapping.some(m=>m.recordId===r.id)})),verifiedNumberedQuestions:questionNumbers.size,verifiedTasks:verifiedTasks.size,totalNumberedQuestions:sourceExercise?.complete?sourceExercise.questions.length:null,totalTasks:sourceExercise?.complete?tasks.length:null,missingTasks:sourceExercise?.complete?tasks.filter(t=>!t.verified).length:null,tasks,nextMissing:firstMissing,englishComplete:complete,tamilReview:'pending',teacherApproval:'unknown (private)',status:complete?(deployed?'Deployed':'Awaiting verification'):subset.length?'Awaiting verification':'Not started',stages:{locallyCompleted:subset.length>0,tested:bs.length>0,merged:deployed,deployed,teacherApproved:null},sources,evidence:[...bs.map(b=>b.file),...(authority?[authority.file]:[])],deployment:deployed?{commit:release.commit,url:release.deployment.workflowUrl}:null};
     exercises.push(ex);
     if(!complete){
      actions.push({id:`g${grade}-ch${ch.chapter}-ex${id}`,priority:grade===12?3:4,grade,chapter:ch.chapter,exercise:id,startingQuestion:firstMissing?`Q${firstMissing.question}${firstMissing.part==='whole'?'':'('+firstMissing.part+')'}`:'Unknown — source inventory required',questionIds:firstMissing?[]:subset.map(r=>r.id),scope:firstMissing?tasks.filter(t=>!t.verified).map(t=>`Q${t.question}${t.part==='whole'?'':'('+t.part+')'}`):[],status:ex.status,type:firstMissing?'Exercise completion':'Source reconciliation',reason:grade===12?'Owner priority: finish Grade 12 textbook exercises in source order.':'Reconcile the earliest source-verified exercise gap before producing content.',dependencies:sourceExercise?['Reopen matching English and Tamil PDF page images; Tamil editorial review remains pending.']:['Full question/subpart inventory and exact first missing question are not verified.'],sources,sourcePages:firstMissing?{printed:firstMissing.printedPages,pdf:firstMissing.pdfPages}:null,evidence:[checkpointPath,...ex.evidence]});
@@ -69,8 +61,8 @@ function build(){
     if(acceptedComplete)for(const ex of exercises){ex.totalNumberedQuestions=ref.sourceQuestionCounts[ex.id]??null;ex.referenceComplete=true;ex.status='Awaiting teacher review';}
    }
    if(!exercises.length) actions.push({id:`g${grade}-ch${ch.chapter}-inventory`,grade,chapter:ch.chapter,exercise:'Unknown',startingQuestion:'Unknown — source inventory required',questionIds:[],scope:[],priority:grade===12?3:4,type:'Source reconciliation',status:'Blocked',reason:'No exercise records or verified question/subpart inventory for this chapter.',dependencies:['Inspect matching English/Tamil source pages; reconcile existing drafts before authoring.'],sources:[],evidence:[checkpointPath]});
-   const complete=ch.complete||acceptedComplete||!!geometryHere;
-   chapters.push({number:ch.chapter,title:ch.title.en,exerciseRecords:records.length,completeEnglish:complete,completionBasis:geometryHere?'2025 bilingual Geometry chapter reconciliation':acceptedComplete?'Accepted preserved Chapter 1 reference; full Tamil and teacher review pending.':ch.complete?'Validated exercise inventory':'Incomplete or denominator unknown',verifiedNumberedQuestions:geometryHere?geometry.source.numberedQuestions:ch.sourceVerifiedNumberedQuestions,verifiedTasks:geometryHere?geometry.source.sourceTasks:ch.sourceVerifiedTasks,totalNumberedQuestions:geometryHere?geometry.source.numberedQuestions:acceptedComplete?69:ch.verifiedTextbookDenominator,totalTasks:geometryHere?geometry.source.sourceTasks:ch.chapterReconciliation?.passed?ch.chapterReconciliation.sourceTasks:null,missingTasks:geometryHere?0:ch.chapterReconciliation?.passed?ch.chapterReconciliation.missingSourceTasks.length:null,coveragePercent:geometryHere?100:ch.completionPercent,englishVerifiedRecords:geometryHere?geometry.source.sourceTasks:ch.englishCoverage.verifiedRecords,tamilReview:'pending',nextMissing:exercises.find(e=>e.nextMissing)?.nextMissing||null,exercises,evidence:[checkpointPath,...acceptedEvidence]});
+   const complete=ch.complete||acceptedComplete;
+   chapters.push({number:ch.chapter,title:ch.title.en,exerciseRecords:records.length,completeEnglish:complete,completionBasis:acceptedComplete?'Accepted preserved Chapter 1 reference; full Tamil and teacher review pending.':ch.complete?'Validated exercise inventory':'Incomplete or denominator unknown',verifiedNumberedQuestions:ch.sourceVerifiedNumberedQuestions,verifiedTasks:ch.sourceVerifiedTasks,totalNumberedQuestions:acceptedComplete?69:ch.verifiedTextbookDenominator,totalTasks:ch.chapterReconciliation?.passed?ch.chapterReconciliation.sourceTasks:null,missingTasks:ch.chapterReconciliation?.passed?ch.chapterReconciliation.missingSourceTasks.length:null,coveragePercent:ch.completionPercent,englishVerifiedRecords:ch.englishCoverage.verifiedRecords,tamilReview:'pending',nextMissing:exercises.find(e=>e.nextMissing)?.nextMissing||null,exercises,evidence:[checkpointPath,...acceptedEvidence]});
   }
   const inherited=audit.grades.find(g=>g.grade===grade)?.committedVisualEvidence;
   grades.push({grade,totalChapters:chapters.length,completedEnglishChapters:chapters.filter(c=>c.completeEnglish).length,partialChapters:chapters.filter(c=>!c.completeEnglish&&c.exerciseRecords>0).length,pendingChapters:chapters.filter(c=>!c.completeEnglish&&!c.exerciseRecords).length,exerciseRecords:chapters.reduce((n,c)=>n+c.exerciseRecords,0),verifiedNumberedQuestions:chapters.reduce((n,c)=>n+c.verifiedNumberedQuestions,0),verifiedTasks:chapters.reduce((n,c)=>n+c.verifiedTasks,0),wholeGradeQuestionDenominator:null,wholeGradeTaskDenominator:null,coveragePercent:null,englishVerifiedRecords:chapters.reduce((n,c)=>n+c.englishVerifiedRecords,0),inheritedVisualEvidence:inherited?{numberedQuestions:inherited.numberedQuestions,records:inherited.appRecords,tasks:inherited.solvedTasks,evidence:'docs/curriculum/audit-2026-11-10.json'}:null,tamilReview:'pending',mathematicsState:'Validated batches independently checked; legacy records require reconciliation.',lastVerifiedDeployment:grade===10||grade===12?{commit:checkpoint.release.commit,url:checkpoint.release.deployment.workflowUrl,scope:checkpoint.release.scope}:null,nextAction:checkpoint.nextActionableBatch,chapters});

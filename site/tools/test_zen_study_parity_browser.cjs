@@ -30,7 +30,7 @@ async function checkReader(browser,url){
   const errors=[];
   page.on('pageerror',error=>errors.push(error.message));
   try {
-    for(const [grade,id] of [[9,'c9-1-example-1-1'],[10,'c10-1-ex1-1-q1-i']]){
+    for(const [grade,id] of [[10,'c10-1-ex1-1-q1-i']]){
       await page.goto(url+'/index.html?lang=en&class='+grade+'&question='+id);
       const active=mode=>page.locator('.vp-toggle [data-mode='+mode+'][aria-pressed=true]');
       await active('exam').waitFor();
@@ -94,55 +94,14 @@ async function main(){
           const widths=await page.evaluate(()=>({viewport:innerWidth,document:document.documentElement.scrollWidth}));
           assert.ok(widths.document<=widths.viewport+2,label+' overflows '+JSON.stringify(widths));
         }
-        await open('/index.html?class=9&chapter=g9-ch2&section=examples');
-        const examples=page.locator('.hub-example-grid > .hub-example-card');
-        assert.ok(await examples.count()>5,'Grade 9 Worked Examples are preserved');
-        assert.equal(await examples.first().locator('.hub-example-icon').count(),1);
-        assert.equal(await examples.first().locator('.hub-example-difficulty').count(),1);
-        assert.match(await examples.first().getAttribute('aria-label'),/Example/i);
-        assert.equal(await page.locator('#browseBtn').isVisible(),true,'Chapter menu remains accessible');
-        assert.equal(await page.locator('#homeBtn').isVisible(),true);
-        const columns=await page.locator('.hub-example-grid').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length);
-        assert.equal(columns,2,'Two example columns at '+width+'px');
-        await withinViewport('Grade 9 Worked Examples '+width);
-        await page.locator('#langTa').click();
-        assert.ok((await examples.first().getAttribute('aria-label')).length>6,'Tamil example label remains accessible');
-        await withinViewport('Tamil examples '+width);
         await open('/index.html?class=10&chapter=g10-ch2&section=examples');
         assert.ok(await page.locator('.hub-example-card').count()>2,'Grade 10 examples use shared cards');
         await withinViewport('Grade 10 examples '+width);
-        await open('/index.html?class=9&chapter=g9-ch2&section=quizzes&lang=en');
+        await open('/index.html?class=10&chapter=g10-ch3&section=quizzes&lang=en');
         assert.equal(await page.locator('html').getAttribute('lang'),'en','Exam assertions use English labels after the Tamil check');
-        const matrix=page.locator('.g9-study-grid');
-        await matrix.waitFor();
-        assert.ok(await page.locator('.g9-test-available').innerText(),'available count is shown');
-        assert.ok(await matrix.locator('input[type=radio]').count()>2,'Learn/Exam and count combinations');
-        await matrix.locator('input[aria-label^="Exam · 5"]').check({force:true});
-        assert.match(await page.locator('.g9-test-selection').innerText(),/Exam · 5/);
-        await page.locator('.g9-test-start').click();
-        assert.match(await page.locator('.g9-test-position').innerText(),/1 \/ 5/);
-        assert.equal(await page.locator('.g9-test-feedback').count(),0,'Exam mode does not reveal answers');
-        await page.locator('.g9-test .options button').first().click();
-        assert.equal(await page.locator('.g9-test-feedback').count(),0);
-        await page.getByRole('button',{name:/End session/}).click();
-        const modal=page.locator('.g9-test dialog');
-        await modal.waitFor({state:'visible'});
-        assert.match(await modal.innerText(),/Unanswered · 4/);
-        await modal.getByRole('button',{name:/Submit and review/}).click();
-        assert.equal(await page.locator('.g9-test .score').count(),1);
-        assert.match(await page.locator('.g9-test .blank').first().innerText(),/Unanswered · 4/);
-        await page.getByRole('button',{name:'New practice'}).click();
-        const learn=page.locator('.g9-study-grid input[aria-label^="Learn · 5"]');
-        await learn.check({force:true});
-        await page.locator('.g9-test-start').click();
-        await page.locator('.g9-test .options button').first().click();
-        assert.equal(await page.locator('.g9-test-feedback').count(),1,'Learn mode provides immediate feedback');
-        await withinViewport('Grade 9 MCQ '+width);
+        assert.ok(await page.locator('.hub-quiz-question').count()>0,'Grade 10 Chapter 3 quizzes remain accessible');
+        await withinViewport('Grade 10 MCQ '+width);
         assert.deepEqual(errors,[],'No JavaScript runtime errors at '+width+'px');
-        if(process.env.ZEN_STUDY_SHOTS){
-          await fs.mkdir(process.env.ZEN_STUDY_SHOTS,{recursive:true});
-          await page.screenshot({path:path.join(process.env.ZEN_STUDY_SHOTS,'grade9-mcq-'+width+'.png')});
-        }
         console.log('PASS Zen study UI',width);
       }finally{await context.close();}
     }

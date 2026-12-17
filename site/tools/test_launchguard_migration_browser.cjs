@@ -280,28 +280,18 @@ async function run() {
 
     // An unfinished MCQ and a memory test must outlive another tab's activation request.
     const study = await context.newPage();
-    await study.goto(host.base + '?class=9&lang=ta&question=g9-ch2-ex9-q20');
+    await study.goto(host.base + '?class=10&lang=ta&question=c10-8-ex8-5-q1');
     const answer = study.locator('.triggle-mcq-btn').first();
     await answer.click();
     const sheet = await context.newPage();
     // Migrate a legacy rating, then keep a revealed second card open.
     await sheet.addInitScript(() => {
-      sessionStorage.setItem('revision-v1:g9-ch1', JSON.stringify({set:'again'}));
-      sessionStorage.setItem('revision-v1:g9-ch2', JSON.stringify({real1:'again'}));
+      sessionStorage.setItem('revision-v1:g10-ch2', JSON.stringify({'g10-ch2-division':'again'}));
     });
-    await sheet.goto(host.base + 'revision/index.html?grade=9&chapter=1&lang=ta#set');
-    await sheet.locator('#set').waitFor();
-    assert.equal(new URL(sheet.url()).hash, '#set');
-    const pilotRating = () => sheet.evaluate(() => JSON.parse(localStorage.getItem('revision-v2:g9-ch1:mark:set')).confidence);
-    assert.equal(await pilotRating(), 'forgot');
-    assert.equal(await sheet.locator('.modes').count(),0,'Chapter 1 hides recall but preserves migrated ratings');
-    assert.equal(await sheet.locator('article.paper .actions').count(),0);
-    if(await sheet.locator('#set .bookmark').getAttribute('aria-pressed')!=='true') await sheet.locator('#set .bookmark').click();
-    assert.equal(await sheet.locator('#set .bookmark').getAttribute('aria-pressed'),'true');
-    await sheet.goto(host.base + 'revision/index.html?grade=9&chapter=2&lang=ta#real1');
-    await sheet.locator('#real1').waitFor();
-    assert.equal(new URL(sheet.url()).hash,'#real1');
-    const rating = () => sheet.evaluate(() => JSON.parse(localStorage.getItem('revision-v2:g9-ch2:mark:real1')).confidence);
+    await sheet.goto(host.base + 'revision/index.html?grade=10&chapter=2&lang=ta#g10-ch2-division');
+    await sheet.locator('#g10-ch2-division').waitFor();
+    assert.equal(new URL(sheet.url()).hash,'#g10-ch2-division');
+    const rating = () => sheet.evaluate(() => JSON.parse(localStorage.getItem('revision-v2:g10-ch2:mark:g10-ch2-division')).confidence);
     assert.equal(await rating(), 'forgot');
     await sheet.locator('.modes button').nth(1).click();
     await sheet.locator('[data-deck=all]').click();
@@ -309,7 +299,7 @@ async function run() {
     await sheet.locator('.got').click();
     assert.equal(await rating(), 'got');
     const nextTopic = await sheet.locator('article.focus').getAttribute('id');
-    assert.notEqual(nextTopic, 'real1');
+    assert.notEqual(nextTopic, 'g10-ch2-division');
     await sheet.locator('.reveal').click();
     const sheetStart = await sheet.evaluate(() => performance.timeOrigin);
     const initial = await study.evaluate(() => performance.timeOrigin);
@@ -342,10 +332,7 @@ async function run() {
     assert.equal(await sheet.evaluate(() => performance.timeOrigin), sheetStart);
     assert.equal(await sheet.locator('article.focus').getAttribute('id'), nextTopic);
     assert(await sheet.locator('.answer .material').isVisible());
-    assert.equal(await sheet.evaluate(() => JSON.parse(sessionStorage.getItem('revision-v1:g9-ch1')).set), 'again');
-    assert.equal(await sheet.evaluate(() => JSON.parse(sessionStorage.getItem('revision-v1:g9-ch2')).real1), 'again');
-    assert.equal(await pilotRating(),'forgot');
-    assert.equal(await sheet.evaluate(()=>JSON.parse(localStorage.getItem('revision-v2:g9-ch1:save:set')).value),true);
+    assert.equal(await sheet.evaluate(() => JSON.parse(sessionStorage.getItem('revision-v1:g10-ch2'))['g10-ch2-division']), 'again');
     await study.close();
     assert.equal(tab1Loads, 0, 'Tab 1 must not reload while Tab 2 is busy');
     assert.equal(tab2Loads, 0, 'Tab 2 must not be interrupted while diagram dialog is open');
@@ -369,14 +356,9 @@ async function run() {
     await delay(400);
     assert.equal(tab1Loads, 1, 'Tab 1 must reload exactly once');
     assert.equal(tab2Loads, 1, 'Tab 2 must reload exactly once');
-    await sheet.locator('#real1').waitFor();
+    await sheet.locator('#g10-ch2-division').waitFor();
     assert.equal(await rating(), 'got');
-    assert.equal(await sheet.evaluate(() => JSON.parse(localStorage.getItem('revision-v2:g9-ch2:deck')).index), 1);
-    await sheet.goto(host.base + 'revision/index.html?grade=9&chapter=1&lang=ta#set');
-    await sheet.locator('#set').waitFor();
-    assert.equal(await pilotRating(),'forgot');
-    assert.equal(await sheet.locator('#set .bookmark').getAttribute('aria-pressed'),'true');
-    assert.equal(await sheet.locator('.modes').count(),0);
+    assert.equal(await sheet.evaluate(() => JSON.parse(localStorage.getItem('revision-v2:g10-ch2:deck')).index), 1);
     await sheet.close();
     await tab2.close();
     console.log('PASS Phoenix 3: Multi-tab coordination deferred v2 while diagram modal was open, then refreshed both tabs once');

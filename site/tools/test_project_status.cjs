@@ -14,31 +14,10 @@ for(const [label,stamp] of [['generated',generatedAt],['snapshot',snapshotAt]])
   assert(Number.isFinite(Date.parse(stamp)),'Invalid '+label+' provenance timestamp');
 // The snapshot is allowed to lag the head commit, but must never be future-dated.
 assert(Date.parse(snapshotAt)<=Date.now()+60000,'Snapshot provenance timestamp is in the future');
-assert.deepEqual(manifest.grades.map(g=>g.totalChapters),[9,8,12,12]);
+assert.deepEqual(manifest.grades.map(g=>g.totalChapters),[8,12,12]);
 assert.deepEqual(manifest.curriculumCompletion.grades.map(g=>[g.grade,g.prescribedTasks,g.candidate.missingReader,g.candidate.sourceVerified.both]),
   [[9,843,0,836],[10,939,0,913]]);
 for(const g of manifest.grades){assert.equal(g.completedEnglishChapters+g.partialChapters+g.pendingChapters,g.totalChapters);assert.equal(g.coveragePercent,null);assert.equal(g.wholeGradeTaskDenominator,null);}
-// AUD14-02: the seven published textbook parts must appear in the actual
-// chapter exercise inventory, not merely as directly addressable questions.
-const grade9=manifest.grades.find(g=>g.grade===9);
-const grade9Chapter6=grade9.chapters.find(c=>String(c.number)==='6');
-const exercise64=grade9Chapter6.exercises.find(e=>e.id==='6.4');
-const newG9Ids=['q2-i','q2-ii','q2-iii','q2-iv','q2-v','q3-i','q3-ii'].map(s=>'c9-exercise-6-4-'+s);
-assert.equal(grade9.exerciseRecords,748,'Grade 9 exercise inventory includes Set Language Ex 1.3–1.7 and Ex 6.5 Q5–Q6 records');
-const geometry=grade9.chapters.find(c=>c.number==='4');
-assert.equal(geometry.exerciseRecords,86);
-assert.equal(geometry.totalNumberedQuestions,69);
-assert.equal(geometry.verifiedTasks,86);
-assert.equal(geometry.missingTasks,0);
-assert.equal(geometry.coveragePercent,100);
-assert(geometry.exercises.every(e=>e.englishComplete&&e.verifiedTasks===e.records.length));
-const grade9Chapter5=grade9.chapters.find(c=>String(c.number)==='5');
-assert.equal(grade9Chapter5.exerciseRecords,58,'Grade 9 Chapter 5 inventory includes all 58 numbered questions across Ex 5.1-5.6');
-assert.equal(grade9Chapter6.exerciseRecords,49,'Grade 9 Chapter 6 inventory includes seven Ex 6.4 parts and Ex 6.5 Q5-Q6');
-const exercise65=grade9Chapter6.exercises.find(e=>e.id==='6.5');
-assert.equal(exercise65.records.length,10,'Exercise 6.5 shows all ten 2025 MCQs including Q5 and Q6');
-assert.equal(exercise64.records.length,16,'Exercise 6.4 shows its original nine plus seven approved questions');
-for(const id of newG9Ids)assert(exercise64.records.some(r=>r.id===id),'Exercise 6.4 catalogue missing '+id);
 const twelveExercises=manifest.grades.find(g=>g.grade===12).chapters[0].exercises;
 const ex11=twelveExercises.find(e=>e.id==='1.1');
 // A changed module awaits a new live hash verification; retain all 21 source-verified tasks.
