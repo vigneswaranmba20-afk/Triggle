@@ -356,6 +356,11 @@ async function runUnitAndSecurityChecks(worker) {
   );
   assert.equal(logoutRes.status, 200);
   assert.match(logoutRes.headers.get('Set-Cookie') || '', /Max-Age=0/);
+  for (const suffix of ['', '?fresh=1']) {
+    const retired = await worker.handleRequest(new Request(httpsBase + '/site/revision/g9-ch1.json' + suffix), env);
+    assert.equal(retired.status, 404);
+    assert.match(retired.headers.get('cache-control'), /no-store/);
+  }
   const publicHome = await worker.handleRequest(new Request(httpsBase + '/site/'), env);
   assert.equal(publicHome.status, 200);
 

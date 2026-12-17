@@ -920,6 +920,12 @@ export async function handleRequest(request, env, options = {}) {
     const { pathname } = url;
     const publicMode = isPublicMode(env);
 
+    // Pages can still return a cached 200 for retired revision files after
+    // removing them from the release. Reject them before the asset cache.
+    if (/^\/site\/revision\/g9-ch\d+\.json$/i.test(pathname)) {
+      return jsonResponse({error:'not_found'}, 404);
+    }
+
     // Retire reader copies, old bookmarks and direct downloads before auth or asset fallback.
     if (/^\/(?:site\/)?g12-preview\/(?:teacher\/)?(?:exam-papers(?:\/|$)|exam-questions\.(js|css)$)/i.test(pathname) ||
         (/^\/site\/exam-papers(?:\/|$)/i.test(pathname) &&
