@@ -198,12 +198,12 @@
       throw new Error('Manifest contains no files');
     }
     const vis = manifest.releaseVisibility && manifest.releaseVisibility.grades;
-    if (!vis || vis['9'] !== 'released' || vis['10'] !== 'released') {
-      throw new Error('Invalid releaseVisibility for Grades 9/10');
+    if (!vis || vis['10'] !== 'released') {
+      throw new Error('Invalid releaseVisibility for Grade 10');
     }
     if (androidRelease) {
       for (const [grade, status] of Object.entries(vis)) {
-        if (!androidRelease.allowsGrade(grade) && !['restricted', 'development_in_progress'].includes(status)) {
+        if (!androidRelease.allowsGrade(grade) && !['retired', 'restricted', 'development_in_progress'].includes(status)) {
           throw new Error(`Unsupported release visibility for grade ${grade}`);
         }
       }

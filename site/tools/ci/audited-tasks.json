@@ -776,7 +776,7 @@
     },
     "node site/tools/test_g10_independent_practice_browser.cjs": {
       "command": "node site/tools/test_g10_independent_practice_browser.cjs",
-      "fingerprint": "0e9cd0529d1451542acc8076b54e5b36fc3b63cf67a2873c1ebb7fae16014255"
+      "fingerprint": "93f7f7e9e7f353b99e5cc9a3c54b60491af4e0551fdfb4f6a5b9e5da0cdd88b2"
     },
     "node site/tools/test_zen_study_parity_browser.cjs": {
       "command": "node site/tools/test_zen_study_parity_browser.cjs",
@@ -808,7 +808,7 @@
     },
     "node site/tools/test_g10_independent_practice_browser.cjs --webkit": {
       "command": "node site/tools/test_g10_independent_practice_browser.cjs --webkit",
-      "fingerprint": "c1501094425b97feb64cb1eed62ff9afdcc2901982f986f16aab0fb10c19d199"
+      "fingerprint": "d966e669a03104dbd2e5f19a69bbf70a26b3be36c26d382da1ee3ccbb9927c3e"
     },
     "node site/tools/test_g10_ch5_line_figures_browser.cjs --webkit": {
       "command": "node site/tools/test_g10_ch5_line_figures_browser.cjs --webkit",
@@ -1300,7 +1300,7 @@
     },
     "node site/tools/test_cloudflare_release_browser.cjs --local \"$G12_STAGE\"": {
       "command": "node site/tools/test_cloudflare_release_browser.cjs --local \"$G12_STAGE\"",
-      "fingerprint": "997683e271e95410668e2ffd129cee5ca533b978bf7f11f38a4a5e471b2bb135"
+      "fingerprint": "a7a7153c01c5fb97b3e8e91467b41b284b1d5979e6bb5e2efe58adcd40d363f9"
     },
     "python development/g12/infinity/test_content.py": {
       "command": "python development/g12/infinity/test_content.py",

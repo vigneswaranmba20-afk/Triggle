@@ -135,7 +135,7 @@ async function run() {
     await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
     perfMetrics.coldStartupMs = Date.now() - tCold0;
     assert.equal(await page.evaluate(() => navigator.onLine), false);
-    await page.goto(`${baseUrl}/index.html?class=9&question=g9-ch1-ex1.1-q1-i&lang=ta`);
+    await page.goto(`${baseUrl}/index.html?class=10&question=c10-1-1-2-q1&lang=ta`);
     await page.locator('#stepsList li').first().waitFor();
     record('Cold offline startup and bundled Tamil solution in a fresh browser profile', true);
     await context.unroute(`${baseUrl}/**`);
@@ -162,7 +162,7 @@ async function run() {
       };
     });
     perfMetrics.homeUsedJsHeapMB = homeInfo.usedJsHeapMB;
-    assert(homeInfo.hasSamacheer && homeInfo.hasClass9 && homeInfo.hasClass10, 'Home screen missing core grades');
+    assert(homeInfo.hasSamacheer && !homeInfo.hasClass9 && homeInfo.hasClass10, 'Home screen should show Class 10 without Class 9');
     assert(!homeInfo.hasTriggleBrand, 'Outdated Triggle brand leaked to student UI');
     assert(homeInfo.overflow <= 2, `Horizontal overflow on home screen: ${homeInfo.overflow}px`);
     await page.screenshot({ path: path.join(SHOTS_DIR, '01-home-en.png'), fullPage: false });
@@ -177,36 +177,36 @@ async function run() {
     }
     record('Legacy Grade 11/12 and exam module query routes return to supported Tamil home', true);
 
-    // Test 3: Grade 9 chapter selection (Screenshot 2) + chapter load timing
+    // Test 3: Grade 10 chapter selection (Screenshot 2) + chapter load timing
     const tCh0 = Date.now();
-    await page.goto(`${baseUrl}/index.html?class=9&lang=en`, { waitUntil: 'networkidle' });
-    await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
-    perfMetrics.chapterLoadMs = Date.now() - tCh0;
-    const g9ChOv = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
-    assert(g9ChOv <= 2, `Grade 9 chapter selection overflow: ${g9ChOv}px`);
-    await page.screenshot({ path: path.join(SHOTS_DIR, '02-grade9-chapters.png'), fullPage: false });
-    record('Grade 9 chapter selection renders cleanly', true, `load=${perfMetrics.chapterLoadMs}ms, overflow=${g9ChOv}px`);
-
-    // Test 4: Grade 10 chapter selection (Screenshot 3)
     await page.goto(`${baseUrl}/index.html?class=10&lang=en`, { waitUntil: 'networkidle' });
     await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
+    perfMetrics.chapterLoadMs = Date.now() - tCh0;
+    const g10ChOvEn = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    assert(g10ChOvEn <= 2, `Grade 10 chapter selection overflow: ${g10ChOvEn}px`);
+    await page.screenshot({ path: path.join(SHOTS_DIR, '02-grade10-chapters.png'), fullPage: false });
+    record('Grade 10 chapter selection renders cleanly', true, `load=${perfMetrics.chapterLoadMs}ms, overflow=${g10ChOvEn}px`);
+
+    // Test 4: Grade 10 Tamil chapter selection (Screenshot 3)
+    await page.goto(`${baseUrl}/index.html?class=10&lang=ta`, { waitUntil: 'networkidle' });
+    await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
     const g10ChOv = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
-    assert(g10ChOv <= 2, `Grade 10 chapter selection overflow: ${g10ChOv}px`);
+    assert(g10ChOv <= 2, `Grade 10 Tamil chapter selection overflow: ${g10ChOv}px`);
     await page.screenshot({ path: path.join(SHOTS_DIR, '03-grade10-chapters.png'), fullPage: false });
-    record('Grade 10 chapter selection renders cleanly', true, `overflow=${g10ChOv}px`);
+    record('Grade 10 Tamil chapter selection renders cleanly', true, `overflow=${g10ChOv}px`);
 
     // Test 5: Step-by-step mathematical solution + KaTeX + Previous/Next navigation (Screenshot 4)
-    const g9Ch2Data = JSON.parse(fs.readFileSync(path.join(testChannelDir, 'sync/chapters/g9-ch2.json'), 'utf8'));
-    const mathItem = g9Ch2Data.items.find(i => JSON.stringify(i).includes('\\sqrt') || JSON.stringify(i).includes('\\dfrac')) || g9Ch2Data.items[0];
-    await page.goto(`${baseUrl}/index.html?class=9&question=${encodeURIComponent(mathItem.id)}&lang=en`, { waitUntil: 'networkidle' });
+    const g10Ch2Data = JSON.parse(fs.readFileSync(path.join(testChannelDir, 'sync/chapters/g10-ch2.json'), 'utf8'));
+    const mathItem = g10Ch2Data.items.find(i => JSON.stringify(i).includes('\\sqrt') || JSON.stringify(i).includes('\\dfrac')) || g10Ch2Data.items[0];
+    await page.goto(`${baseUrl}/index.html?class=10&question=${encodeURIComponent(mathItem.id)}&lang=en`, { waitUntil: 'networkidle' });
     await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
     await page.waitForTimeout(350);
-    const katexG9 = await page.evaluate(() => ({
+    const katexG10 = await page.evaluate(() => ({
       katexCount: document.querySelectorAll('.katex').length,
       overflow: document.documentElement.scrollWidth - window.innerWidth,
     }));
-    assert(katexG9.katexCount > 0, 'Expected rendered KaTeX glyphs in Grade 9 question');
-    assert(katexG9.overflow <= 2, `Grade 9 lesson overflow: ${katexG9.overflow}px`);
+    assert(katexG10.katexCount > 0, 'Expected rendered KaTeX glyphs in Grade 10 question');
+    assert(katexG10.overflow <= 2, `Grade 10 lesson overflow: ${katexG10.overflow}px`);
     await page.screenshot({ path: path.join(SHOTS_DIR, '04-solution-katex.png'), fullPage: false });
     // Verify Previous / Next question navigation responsiveness
     const nextBtn = page.locator('#nextBtn, button[data-nav="next"], .nav-next').first();
@@ -217,15 +217,14 @@ async function run() {
       await page.waitForTimeout(200);
       perfMetrics.questionNavMs = Date.now() - tNav0;
       const afterUrl = page.url();
-      record('Grade 9 KaTeX solution & Next question navigation verified', true, `katex=${katexG9.katexCount}, nav=${perfMetrics.questionNavMs}ms, changed=${beforeUrl !== afterUrl}`);
+      record('Grade 10 KaTeX solution & Next question navigation verified', true, `katex=${katexG10.katexCount}, nav=${perfMetrics.questionNavMs}ms, changed=${beforeUrl !== afterUrl}`);
     } else {
       perfMetrics.questionNavMs = 0;
-      record('Grade 9 KaTeX mathematical typesetting renders cleanly on mobile', true, `katex=${katexG9.katexCount}, overflow=${katexG9.overflow}px`);
+      record('Grade 10 KaTeX mathematical typesetting renders cleanly on mobile', true, `katex=${katexG10.katexCount}, overflow=${katexG10.overflow}px`);
     }
 
     // Test 6: Tamil-medium learning + KaTeX (Screenshot 5)
-    const g10Ch2Data = JSON.parse(fs.readFileSync(path.join(testChannelDir, 'sync/chapters/g10-ch2.json'), 'utf8'));
-    const g10MathItem = g10Ch2Data.items.find(i => JSON.stringify(i).includes('\\dfrac') || JSON.stringify(i).includes('\\sqrt')) || g10Ch2Data.items[0];
+    const g10MathItem = mathItem;
     await page.goto(`${baseUrl}/index.html?class=10&question=${encodeURIComponent(g10MathItem.id)}&lang=ta`, { waitUntil: 'networkidle' });
     await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
     await page.waitForTimeout(350);
@@ -242,9 +241,9 @@ async function run() {
     record('Tamil-medium learning + KaTeX mathematical typesetting renders cleanly', true, `katex=${katexG10Ta.katexCount}, overflow=${katexG10Ta.overflow}px`);
 
     // Test 6b: Mathematical diagrams (SVG) (Screenshot 6)
-    const g9Ch5Data = JSON.parse(fs.readFileSync(path.join(testChannelDir, 'sync/chapters/g9-ch5.json'), 'utf8'));
-    const diagItem = g9Ch5Data.items.find(i => i.diagram || i.figure) || g9Ch5Data.items[0];
-    await page.goto(`${baseUrl}/index.html?class=9&question=${encodeURIComponent(diagItem.id)}&lang=en`, { waitUntil: 'networkidle' });
+    const g10Ch5Data = JSON.parse(fs.readFileSync(path.join(testChannelDir, 'sync/chapters/g10-ch5.json'), 'utf8'));
+    const diagItem = g10Ch5Data.items.find(i => i.diagram || i.figure) || g10Ch5Data.items[0];
+    await page.goto(`${baseUrl}/index.html?class=10&question=${encodeURIComponent(diagItem.id)}&lang=en`, { waitUntil: 'networkidle' });
     await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
     await page.waitForTimeout(350);
     const diagCheck = await page.evaluate(() => ({
@@ -257,7 +256,7 @@ async function run() {
     record('Mathematical SVG diagrams render cleanly on mobile', true, `svgs=${diagCheck.svgCount}, overflow=${diagCheck.overflow}px`);
 
     // Test 6c: Interactive concepts (Screenshot 7)
-    await page.goto(`${baseUrl}/index.html?class=9&chapter=g9-ch1&section=concepts&lang=en`, { waitUntil: 'networkidle' });
+    await page.goto(`${baseUrl}/index.html?class=10&chapter=g10-ch1&section=concepts&lang=en`, { waitUntil: 'networkidle' });
     await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
     await page.waitForTimeout(350);
     const conceptCheck = await page.evaluate(() => ({
@@ -289,7 +288,7 @@ async function run() {
     await page.emulateMedia({ colorScheme: 'light' });
 
     for (const [width, grade, chapter, item] of [
-      [360, 9, 'g9-ch1', mathItem],
+      [360, 10, 'g10-ch1', mathItem],
       [412, 10, 'g10-ch2', g10MathItem],
     ]) {
       await page.setViewportSize({ width, height: 850 });
@@ -315,12 +314,12 @@ async function run() {
     // =========================================================================
     // MANDATORY LIVE SYNCHRONIZATION DEMONSTRATION (SECTION 20 — STEPS 1 TO 12)
     // =========================================================================
-    const g9Ch1Data = JSON.parse(fs.readFileSync(path.join(testChannelDir, 'sync/chapters/g9-ch1.json'), 'utf8'));
-    const controlledItem = g9Ch1Data.items[0];
+    const g10Ch1Data = JSON.parse(fs.readFileSync(path.join(testChannelDir, 'sync/chapters/g10-ch1.json'), 'utf8'));
+    const controlledItem = g10Ch1Data.items[0];
     const testManifestUrl = `${baseUrl}/test-channel/sync/manifest.json`;
 
     // Step 1-3: Open controlled test mathematics record & record initial curriculum version
-    await page.goto(`${baseUrl}/index.html?class=9&question=${encodeURIComponent(controlledItem.id)}&lang=en`, { waitUntil: 'networkidle' });
+    await page.goto(`${baseUrl}/index.html?class=10&question=${encodeURIComponent(controlledItem.id)}&lang=en`, { waitUntil: 'networkidle' });
     await page.waitForFunction(() => !document.body.classList.contains('ver-starting'), { timeout: 15000 });
     const initialStatus = await page.evaluate(url => {
       localStorage.setItem('samacheer.sync.testManifestUrl', url);
@@ -336,9 +335,9 @@ async function run() {
     assert.equal(syncV1.activeVersion, '2026.11.30-sync-demo-v1');
     syncLog.push({ step: 'Baseline v1 synced', result: syncV1 });
 
-    // Step 4: Publish a verified declarative change ONLY to g9-ch1.json in the isolated test channel
+    // Step 4: Publish a verified declarative change ONLY to g10-ch1.json in the isolated test channel
     const SYNC_MARKER = '[SYNC-VERIFIED-V2]';
-    const updatedCh1 = JSON.parse(fs.readFileSync(path.join(testChannelDir, 'sync/chapters/g9-ch1.json'), 'utf8'));
+    const updatedCh1 = JSON.parse(fs.readFileSync(path.join(testChannelDir, 'sync/chapters/g10-ch1.json'), 'utf8'));
     updatedCh1.items[0].q = {
       en: `${SYNC_MARKER} ${updatedCh1.items[0].q.en || updatedCh1.items[0].q}`,
       ta: `${SYNC_MARKER} ${updatedCh1.items[0].q.ta || ''}`,
@@ -349,14 +348,14 @@ async function run() {
       if (Array.isArray(matchingMath.questionMath.ta)) matchingMath.questionMath.ta.unshift(`${SYNC_MARKER} `);
     }
     const updatedCh1Text = JSON.stringify(updatedCh1);
-    const updatedCh1Path = path.join(testChannelDir, 'sync/chapters/g9-ch1.json');
+    const updatedCh1Path = path.join(testChannelDir, 'sync/chapters/g10-ch1.json');
     fs.writeFileSync(updatedCh1Path, updatedCh1Text, 'utf8');
     const updatedCh1Hash = crypto.createHash('sha256').update(updatedCh1Text, 'utf8').digest('hex');
 
     const v2Manifest = JSON.parse(fs.readFileSync(path.join(testChannelDir, 'sync/manifest.json'), 'utf8'));
     v2Manifest.curriculumVersion = '2026.11.30-sync-demo-v2';
     v2Manifest.publishedAt = new Date().toISOString();
-    const ch1Entry = v2Manifest.files.find(f => f.chapterId === 'g9-ch1');
+    const ch1Entry = v2Manifest.files.find(f => f.chapterId === 'g10-ch1');
     ch1Entry.sha256 = updatedCh1Hash;
     ch1Entry.bytes = Buffer.byteLength(updatedCh1Text, 'utf8');
     fs.writeFileSync(path.join(testChannelDir, 'sync/manifest.json'), JSON.stringify(v2Manifest, null, 2), 'utf8');
@@ -416,7 +415,7 @@ async function run() {
     // 11a. Hash mismatch
     const corruptManifest = JSON.parse(JSON.stringify(v2Manifest));
     corruptManifest.curriculumVersion = '2026.11.30-corrupt-hash';
-    corruptManifest.files.find(f => f.chapterId === 'g9-ch1').sha256 = '0'.repeat(64);
+    corruptManifest.files.find(f => f.chapterId === 'g10-ch1').sha256 = '0'.repeat(64);
     fs.writeFileSync(path.join(testChannelDir, 'sync/manifest.json'), JSON.stringify(corruptManifest, null, 2), 'utf8');
     const badHashRes = await page.evaluate(() => window.SamacheerSync.checkForUpdates({ force: true }));
     assert.equal(badHashRes.status, 'rejected');
@@ -436,7 +435,7 @@ async function run() {
     fs.writeFileSync(updatedCh1Path, xssPayload, 'utf8');
     const xssManifest = JSON.parse(JSON.stringify(v2Manifest));
     xssManifest.curriculumVersion = '2026.11.30-xss-attempt';
-    const xssEntry = xssManifest.files.find(f => f.chapterId === 'g9-ch1');
+    const xssEntry = xssManifest.files.find(f => f.chapterId === 'g10-ch1');
     xssEntry.sha256 = crypto.createHash('sha256').update(xssPayload, 'utf8').digest('hex');
     xssEntry.bytes = Buffer.byteLength(xssPayload, 'utf8');
     fs.writeFileSync(path.join(testChannelDir, 'sync/manifest.json'), JSON.stringify(xssManifest, null, 2), 'utf8');
@@ -483,11 +482,11 @@ async function run() {
 
     // Emulate a pre-release cache on the same origin, including an obsolete
     // resume pointer alongside a valid learned question and language preference.
-    const learnedId = g9Ch1Data.items.find(item => item.id === 'g9-ch1-ex1.1-q1-i').id;
+    const learnedId = g10Ch1Data.items[0].id;
     await page.evaluate(async ({ learnedId, meta }) => {
       localStorage.setItem('triggle-language', 'ta');
       localStorage.setItem('triggle.learned.v119', JSON.stringify([learnedId]));
-      localStorage.setItem('triggle.lastByGrade.v119', JSON.stringify({ 9: learnedId, 12: 'c12-old' }));
+      localStorage.setItem('triggle.lastByGrade.v119', JSON.stringify({ 10: learnedId, 12: 'c12-old' }));
       const db = await new Promise((resolve, reject) => {
         const open = indexedDB.open('samacheer-curriculum-sync-v1', 1);
         open.onsuccess = () => resolve(open.result);
@@ -510,19 +509,19 @@ async function run() {
     });
     await context.setOffline(true);
     await page.goto(`${baseUrl}/index.html?question=c12-old`);
-    await page.locator('#discoveryView [data-grade="9"]').waitFor();
+    await page.locator('#discoveryView [data-grade="10"]').waitFor();
     assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
     assert.equal(await page.evaluate(() => window.SamacheerSyncedCurriculum), undefined);
-    await page.goto(`${baseUrl}/index.html?class=9&question=${learnedId}`);
+    await page.goto(`${baseUrl}/index.html?class=10&question=${learnedId}`);
     await page.locator('#markDone[aria-pressed="true"]').waitFor({ state: 'attached' });
     await page.locator('#homeBtn').click();
-    await page.locator('#discoveryView [data-grade="9"]').waitFor();
+    await page.locator('#discoveryView [data-grade="10"]').waitFor();
     const restored = await page.evaluate(() => ({
       learned: JSON.parse(localStorage.getItem('triggle.learned.v119')),
       last: JSON.parse(localStorage.getItem('triggle.lastByGrade.v119')),
     }));
     assert.deepEqual(restored.learned, [learnedId]);
-    assert.equal(restored.last['9'], learnedId);
+    assert.equal(restored.last['10'], learnedId);
     await context.unroute(`${baseUrl}/**`);
     await context.setOffline(false);
     const repaired = await page.evaluate(() => window.SamacheerSync.checkForUpdates({ force: true }));
@@ -573,13 +572,13 @@ async function run() {
     assert.equal(await androidPage.locator(excludedHome).count(), 0);
     const gradesOnHome = () => androidPage.locator('#discoveryView [data-grade]').evaluateAll(cards =>
       cards.map(card => card.getAttribute('data-grade')));
-    assert.deepEqual(await gradesOnHome(), ['9', '10']);
+    assert.deepEqual(await gradesOnHome(), ['10']);
     for (const url of ['samacheermaths://open/exam-papers/?lang=ta',
       'https://samacheermaths.in/site/g12-preview/?lang=ta',
       'https://samacheermaths.in/site/teacher-review.html?class=10&lang=ta']) {
       await androidPage.evaluate(url => window.SamacheerAndroid.handleDeepLink(url), url);
       await androidPage.waitForURL('**/index.html?lang=ta');
-      await androidPage.locator('#discoveryView [data-grade="9"]').waitFor();
+      await androidPage.locator('#discoveryView [data-grade="10"]').waitFor();
       assert.equal(await androidPage.locator(excludedHome).count(), 0);
     }
     await androidPage.locator('#langEn').click();
@@ -617,7 +616,7 @@ async function run() {
     await androidPage.locator('#langTa').click();
     await androidPage.waitForTimeout(200);
     assert(await androidPage.locator('#discoveryView [data-triggle-about]').isVisible(), 'Tamil About button must be visible on Android home');
-    assert.deepEqual(await gradesOnHome(), ['9', '10']);
+    assert.deepEqual(await gradesOnHome(), ['10']);
     assert.equal(await androidPage.locator(excludedHome).count(), 0);
     await androidPage.locator('#discoveryView [data-triggle-about]').click();
     await androidPage.locator('#triggleInstallDialog[open]').waitFor({ timeout: 5000 });
@@ -633,8 +632,8 @@ async function run() {
       return { appbarTop: appbar.top, appbarHeight: appbar.height, langTop: langEn.top };
     });
     assert(homeSafe.langTop >= 36, `Home appbar controls overlap 36px status bar: langTop=${homeSafe.langTop}`);
-    // Navigate to Class 9 -> Chapter 1 and verify lesson appbar + sidebar back button
-    await androidPage.locator('[data-grade="9"]').click();
+    // Navigate to Class 10 -> Chapter 1 and verify lesson appbar + sidebar back button
+    await androidPage.locator('[data-grade="10"]').click();
     await androidPage.waitForTimeout(250);
     await androidPage.locator('#browseBtn').click();
     await androidPage.waitForTimeout(150);
