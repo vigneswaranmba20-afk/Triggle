@@ -698,7 +698,7 @@ function home(){
     const options=el('div','','g12-class-options');
     options.id='g12-class-options';options.hidden=true;options.setAttribute('role','group');
     options.setAttribute('aria-label',T('Change class','வகுப்பை மாற்றுக'));
-    for(const grade of [9,10,12]){
+    for(const grade of [10,12]){
       const option=el('button',T('Class ','வகுப்பு ')+grade,'g12-class-option'+(grade===12?' is-current':''));
       option.type='button';option.dataset.grade=String(grade);
       option.setAttribute('aria-pressed',String(grade===12));
