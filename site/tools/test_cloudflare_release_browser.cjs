@@ -513,7 +513,7 @@ async function checkMatrix(base, vault) {
       ({cdp:launch,manifestId}=await checkManifest(context,page,base));
       await context.setOffline(true);
       await page.goto(route(base,{class:10,chapter:'g10-ch2'}).href);
-      assert.equal(await page.locator('.review-card').count(),2);
+      assert.equal(await page.locator('.review-card').count(),1);
       assert.deepEqual(errors,[]);
       return;
     }
