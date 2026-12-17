@@ -8,7 +8,7 @@ const vm = require('node:vm');
 const crypto = require('node:crypto');
 const siteRoot = path.resolve(__dirname, '..');
 const schema = JSON.parse(fs.readFileSync(path.join(siteRoot, 'data/curriculum.schema.json'), 'utf8'));
-const expectedCounts = { 9: 9, 10: 8, 11: 12, 12: 12 };
+const expectedCounts = { 10: 8, 11: 12, 12: 12 };
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
 const isObject = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 const httpUrl = value => {
@@ -64,10 +64,6 @@ function loadData(root = siteRoot) {
     const filename = `data/class-${grade}.js`;
     vm.runInContext(fs.readFileSync(path.join(root, filename), 'utf8'), sandbox, { filename, timeout: 1000 });
   }
-  // Source-reviewed English-only exercise subparts are appended to the student
-  // runtime rather than the immutable Grade 9 core module.
-  const auditedGrade9 = 'data/textbook-exercises/g9-ch6-ex6-4-q2-q3-en.js';
-  vm.runInContext(fs.readFileSync(path.join(root, auditedGrade9), 'utf8'), sandbox, { filename: auditedGrade9, timeout: 1000 });
   vm.runInContext(fs.readFileSync(path.join(root, 'data/curriculum.js'), 'utf8'), sandbox, { filename: 'curriculum.js', timeout: 1000 });
   return { curriculum: sandbox.window.TRIGGLE_CURRICULUM, classes: sandbox.window.TRIGGLE_CLASSES };
 }
@@ -203,122 +199,6 @@ function validatePreservation(root = siteRoot) {
     // Classic-reader additions are audited UI only. Removing these exact new
     // fragments must recover every byte of the original preserved page.
     let preservedContent=content;
-    if (root===siteRoot && relative==='data/class-9.js') {
-      // AUD14-02: preserve the exact whole-file historic SHA without approving
-      // arbitrary mutations. Each of six changes must match an audited hash,
-      // and reversing those changes must reproduce the legacy file byte-for-byte.
-      const audit=JSON.parse(fs.readFileSync(path.resolve(root,'..','docs/audit/AUD14_02_FOUR_FIGURE_TABLE_EVIDENCE.json'),'utf8'));
-      if(audit.auditId!=='AUD14-02'||Object.keys(audit.records).length!==6){
-        errors.push('AUD14-02 corrections evidence absent or incomplete');
-      }else{
-        let restored=content.toString('utf8');
-        // AUD14-03: reverse only source-reviewed ratio/MCQ question edits
-        // before evaluating the original 2025-trig-table history.
-        const choicesAudit=JSON.parse(fs.readFileSync(path.resolve(root,'..','docs/audit/AUD14_03_EX61_EX65_SOURCE_EVIDENCE.json'),'utf8'));
-        if(choicesAudit.auditId!=='AUD14-03'||Object.keys(choicesAudit.records).length!==9){
-          errors.push('AUD14-03 source choices evidence absent or incomplete');
-        }else for(const [id,proof] of Object.entries(choicesAudit.records)){
-          const start=restored.indexOf('{"id":"'+id+'"');
-          const end=start>=0?restored.indexOf('},{"id":',start+1):-1;
-          if(start<0||end<0){errors.push('Missing source-fidelity record '+id);continue;}
-          let current;
-          try{current=JSON.parse(restored.slice(start,end+1));}
-          catch{errors.push('Unparseable source-fidelity record '+id);continue;}
-          const beforeHash=crypto.createHash('sha256').update(JSON.stringify(proof.originalRecord)).digest('hex');
-          const afterHash=crypto.createHash('sha256').update(JSON.stringify(current)).digest('hex');
-          if(beforeHash!==proof.originalRecordSha256||afterHash!==proof.correctedRecordSha256){
-            errors.push('Unapproved source-fidelity mutation '+id);continue;
-          }
-          restored=restored.slice(0,start)+JSON.stringify(proof.originalRecord)+restored.slice(end+1);
-        }
-        // AUD14-02 Q4–Q6: reverse only precisely preapproved, hash-pinned
-        // record transformations before the older six-part Q1 reversal.
-        const followup=JSON.parse(fs.readFileSync(path.resolve(root,'..','docs/audit/AUD14_02_Q4_Q6_TABLE_EVIDENCE.json'),'utf8'));
-        if(followup.auditId!=='AUD14-02-Q4-Q6'||Object.keys(followup.records).length!==3){
-          errors.push('AUD14-02 Q4–Q6 evidence absent or incomplete');
-        }else for(const [id,proof] of Object.entries(followup.records)){
-          const start=restored.indexOf('{"id":"'+id+'"');
-          const end=start>=0?restored.indexOf('},{"id":',start+1):-1;
-          if(start<0||end<0){errors.push('Missing Q4–Q6 source-isolated record '+id);continue;}
-          let current;
-          try{current=JSON.parse(restored.slice(start,end+1));}
-          catch{errors.push('Unparseable Q4–Q6 source record '+id);continue;}
-          const beforeHash=crypto.createHash('sha256').update(JSON.stringify(proof.originalRecord)).digest('hex');
-          const afterHash=crypto.createHash('sha256').update(JSON.stringify(current)).digest('hex');
-          if(beforeHash!==proof.originalRecordSha256||afterHash!==proof.correctedRecordSha256){
-            errors.push('Unapproved Q4–Q6 record amendment '+id);continue;
-          }
-          restored=restored.slice(0,start)+JSON.stringify(proof.originalRecord)+restored.slice(end+1);
-        }
-        for(const [id,correction] of Object.entries(audit.records)){
-          const start=restored.indexOf('{"id":"'+id+'"');
-          const end=start>=0?restored.indexOf('},{"id":',start+1):-1;
-          if(start<0||end<0){errors.push('Missing source-isolated AUD14-02 record: '+id);continue;}
-          let current;
-          try{current=JSON.parse(restored.slice(start,end+1));}
-          catch{errors.push('Unparseable AUD14-02 record: '+id);continue;}
-          const currentHash=crypto.createHash('sha256').update(JSON.stringify(current)).digest('hex');
-          const oldHash=crypto.createHash('sha256').update(JSON.stringify(correction.originalRecord)).digest('hex');
-          if(currentHash!==correction.correctedRecordSha256||oldHash!==correction.originalRecordSha256){
-            errors.push('Unapproved AUD14-02 record content: '+id);continue;
-          }
-          restored=restored.slice(0,start)+JSON.stringify(correction.originalRecord)+restored.slice(end+1);
-        }
-        preservedContent=Buffer.from(restored,'utf8');
-      }
-    }
-    if (root===siteRoot && relative==='class9-classic.html'){
-      const audit=JSON.parse(fs.readFileSync(path.resolve(root,'..','docs/audit/AUD14_02_FOUR_FIGURE_TABLE_EVIDENCE.json'),'utf8'));
-      const frontier=JSON.parse(fs.readFileSync(path.resolve(root,'data/textbook-fidelity/g9-ch6-frontier-source.json'),'utf8')).classic;
-      let classic=preservedContent.toString('utf8');
-      const match=classic.match(/const SOLUTIONS=(\[[^\n]+\]);/);
-      if(!match){errors.push('Classic reader solution inventory missing');}
-      else{
-        const rows=JSON.parse(match[1]);
-        if(JSON.stringify(rows)!==match[1])errors.push('Classic reader immutable array format changed');
-        for(const proof of frontier.records){
-          const index=rows.findIndex(row=>row.id===proof.id);
-          if(index<0||crypto.createHash('sha256').update(JSON.stringify(rows[index])).digest('hex')!==proof.reviewedSha256){
-            errors.push('Unapproved classic Trigonometry update '+proof.id);continue;
-          }
-          rows[index]=proof.originalRecord;
-        }
-        const choicesAudit=JSON.parse(fs.readFileSync(path.resolve(root,'..','docs/audit/AUD14_03_EX61_EX65_SOURCE_EVIDENCE.json'),'utf8'));
-        if(choicesAudit.auditId!=='AUD14-03'||Object.keys(choicesAudit.records).length!==9){
-          errors.push('AUD14-03 classic evidence absent');
-        }else for(const [id,proof] of Object.entries(choicesAudit.records)){
-          const idx=rows.findIndex(row=>row.id===id.slice(3));
-          if(idx<0||JSON.stringify(rows[idx])!==JSON.stringify(proof.correctedClassicRecord)){
-            errors.push('Unapproved classic question/choice mutation '+id);continue;
-          }
-          rows[idx]=proof.originalClassicRecord;
-        }
-        const followup=JSON.parse(fs.readFileSync(path.resolve(root,'..','docs/audit/AUD14_02_Q4_Q6_TABLE_EVIDENCE.json'),'utf8'));
-        if(followup.auditId!=='AUD14-02-Q4-Q6'||Object.keys(followup.records).length!==3){
-          errors.push('AUD14-02 Q4–Q6 classic evidence incomplete');
-        }else for(const [id,proof] of Object.entries(followup.records)){
-          const idx=rows.findIndex(row=>row.id===id.slice(3));
-          if(idx<0||JSON.stringify(rows[idx])!==JSON.stringify(proof.correctedClassicRecord)){
-            errors.push('Unapproved Q4–Q6 classic solution amendment '+id);continue;
-          }
-          rows[idx]=proof.originalClassicRecord;
-        }
-        for(const [id,correction] of Object.entries(audit.records)){
-          const classicId=id.slice(3);
-          const idx=rows.findIndex(row=>row.id===classicId);
-          if(idx<0||JSON.stringify(rows[idx])!==JSON.stringify(correction.correctedClassicRecord)){
-            errors.push('Unapproved classic-table solution change: '+id);continue;
-          }
-          rows[idx]=correction.originalClassicRecord;
-        }
-        classic=classic.replace(match[1],JSON.stringify(rows));
-        for(const {before,after} of frontier.operations){
-          if(classic.split(after).length!==2){errors.push('Classic 2025 textbook link or localized answer update does not match the reviewed content');continue;}
-          classic=classic.replace(after,()=>before);
-        }
-        preservedContent=Buffer.from(classic,'utf8');
-      }
-    }
     // The temporary visual lesson hold is a UI gate, not a rewrite of the
     // preserved player. Reverse only the exact owner-approved guard at its
     // original entry point, then enforce the unchanged historical SHA-256.

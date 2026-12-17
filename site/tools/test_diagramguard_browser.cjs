@@ -243,8 +243,7 @@ async function legacyMarkers(page){
 
 async function legacyCases(page){
   const files={
-    g9SetsEn:'grade9-ch1/ex1-3-q6-en',g9SetsTa:'grade9-ch1/ex1-3-q6-ta',g9SetOperations:'grade9-ch1/ex1-3-q7',
-    shadedTriangle:'grade9-ch7/ex7-1-q6',forearmEn:'grade10-ch1/ex1-3-q10',forearmTa:'grade10-ch1/ex1-3-q10-ta',
+    forearmEn:'grade10-ch1/ex1-3-q10',forearmTa:'grade10-ch1/ex1-3-q10-ta',
     gardenEn:'grade10-ch3/ex3-12-q2-pathway',gardenTa:'grade10-ch3/ex3-12-q2-pathway-ta',
     flowerbedEn:'grade10-ch3/ex3-12-q8-flowerbed',flowerbedTa:'grade10-ch3/ex3-12-q8-flowerbed-ta',
     sides:'grade10-geometry/ex4-1-q1-i',angles:'grade10-geometry/ex4-1-q1-ii',bisectors:'grade10-geometry/ex4-2-q10',
@@ -287,12 +286,6 @@ async function legacyCases(page){
   const findings=Object.fromEntries(Object.entries(data).filter(([,result])=>result.issues.length)
     .map(([id,result])=>[id,result.issues]));
   assert.deepEqual(findings,{},'Legacy SVG collision checks');
-  const [[C,A,B],[, ,D],[cornerA,corner,cornerB]]=data.shadedTriangle.points;
-  near(length(C,A)/6,34);near(length(C,B)/6,42);
-  near(length(D,A)/6,12);near(length(D,B)/6,16);
-  near(angle(D,A,B),90);near(angle(corner,cornerA,cornerB),90);
-  const area=(a,b,c)=>Math.abs((b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]))/72;
-  near(area(C,A,B)-area(A,B,D),240,1e-4);
   const [horizontal,vertical]=data.streetEn.points[0];
   near(length(horizontal,vertical)/length(vertical,data.streetEn.points[0][2]),4/3);
   assert.deepEqual(data.streetEn.points,data.streetTa.points);
@@ -317,8 +310,6 @@ async function legacyCases(page){
 
 async function conceptBoundaries(page,base){
   const stages=[
-    {chapter:'g9-ch2',index:0},
-    {chapter:'g9-ch7',index:1},
     {chapter:'g10-ch3',index:10,tab:1},
     {chapter:'g10-ch4',index:3,tab:3},
     {chapter:'g10-ch4',index:4},
@@ -387,7 +378,6 @@ async function conceptBoundaries(page,base){
 
 async function legacyBoundaryCases(page){
   const files=[
-    'grade9-ch4/ex4-2-q8','grade9-ch5/ex5-1-q2-fig5-11','grade9-ch5/ex5-1-q3',
     'grade10-ch1/ex1-4-q2-ta','grade10-geometry/ex4-1-q3-ta'
   ];
   const data=await page.evaluate(async files=>{
@@ -1214,9 +1204,7 @@ async function grade9Angles(page,base,profiles){
 }
 
 async function exerciseMeasurements(page,base,profiles){
-  const exercises=[[9,6,'c9-exercise-6-1-q2'],[9,6,'c9-exercise-6-1-q3'],[9,6,'c9-exercise-6-1-q9'],
-    [9,6,'c9-exercise-6-1-q10'],[9,6,'c9-exercise-6-4-q6'],[9,5,'c9-5-5-practice-6'],
-    [9,8,'c9-8-8-practice-8'],[10,5,'c10-5-5-practice-20']];
+  const exercises=[[10,5,'c10-5-5-practice-20']];
   const split=line=>[line.slice(0,2),line.slice(2)];
   const verify=async (figure,chapter,id,percent,lang)=>{
     await figure.waitFor({state:'visible'});
@@ -1643,11 +1631,8 @@ async function main(){
           await similarityResults(page,base,[[320,844]]);
           await parallelConstruction(page,base,[[320,844]]);
           await roadMidpoint(page,base,[[320,844]]);
-          await grade9CoordinateActivities(page,base,[[320,844]]);
           await algebraQuadratics(page,base,[[320,844]]);
-          await grade9Angles(page,base,[[320,844]]);
           await exerciseMeasurements(page,base,[[320,844]]);
-          await unitCircleEndpoints(page,base,[[320,844]]);
           await page.setViewportSize({width,height});
         }
         for(const lang of ['en','ta']){

@@ -53,7 +53,7 @@ function makePrReuseFixture({
 } = {}) {
   const testedCtx = {sha: PR_MERGE_SHA, runId: '500', attempt: 1, event: 'pull_request', repository: repo};
   const prPlan = createPlan(testedCtx, trustedBase, 'web', {
-    diffChanges: () => [edit('site/assets/real-numbers-journey.js')],
+    diffChanges: () => [edit('site/data/g10-ch2-concepts.js')],
     resolveTree: () => treeSha,
     toolchainFingerprint,
     v2Mode: prStrategy === 'shadow' ? 'shadow' : 'enforce',
@@ -186,7 +186,7 @@ test('Scheduler V2 fix: history ingestion accepts 27-lane full runs and balances
 });
 
 test('Shadow Mode & Force-Full Override: shadow mode never bypasses authoritative V1 inventory and forceFull overrides enforce', () => {
-  const changes = [edit('site/assets/real-numbers-journey.js')];
+  const changes = [edit('site/data/g10-ch2-concepts.js')];
   const shadowPlan = createPlan(prCtx, trustedBase, 'web', {
     diffChanges: () => changes,
     resolveTree: () => TREE_SHA,
@@ -196,9 +196,9 @@ test('Shadow Mode & Force-Full Override: shadow mode never bypasses authoritativ
   assert.equal(shadowPlan.strategy, 'shadow');
   assert.equal(shadowPlan.v2.tier, 'Precision');
   assert.equal(shadowPlan.shadowComparison.proposedStrategy, 'v2-precision');
-  assert(shadowPlan.shadowComparison.authoritativeCount > 400);
+  assert(shadowPlan.shadowComparison.authoritativeCount > 300);
   assert(shadowPlan.shadowComparison.proposedCount < 120);
-  assert(shadowPlan.shadowComparison.wouldExcludeCount > 300);
+  assert(shadowPlan.shadowComparison.wouldExcludeCount > 200);
   assert.deepEqual(verifyPlan(shadowPlan, prCtx, {v2Mode: 'shadow'}), shadowPlan);
 
   const enforcePlan = createPlan(prCtx, trustedBase, 'web', {
@@ -222,7 +222,7 @@ test('Shadow Mode & Force-Full Override: shadow mode never bypasses authoritativ
     forceFull: true,
   });
   assert.equal(forcedPlan.strategy, 'shadow');
-  assert(forcedPlan.lanes.flatMap(l => l.tests).length > 400);
+  assert(forcedPlan.lanes.flatMap(l => l.tests).length > 300);
   assert.throws(() => verifyPlan(enforcePlan, prCtx, {v2Mode: 'enforce', forceFull: true}));
 });
 
@@ -230,26 +230,22 @@ test('Shadow Mode & Force-Full Override: shadow mode never bypasses authoritativ
 // SECTION 12 — ALL 20 MANDATORY FAILURE-INJECTION & ADVERSARIAL SCENARIOS
 // ============================================================================
 
-test('FI-01: Grade 9 concept mathematics triggers complete G9 chapter, math, DiagramGuard Chromium+WebKit, and SOCRATES WebKit coverage', () => {
+test('FI-01: Grade 10 concept mathematics triggers complete G10 chapter, math, DiagramGuard Chromium+WebKit, and SOCRATES WebKit coverage', () => {
   const plan = createPlan(prCtx, trustedBase, 'web', {
-    diffChanges: () => [edit('site/assets/real-numbers-journey.js'), edit('site/data/real-numbers/g9-ch2-concepts.js')],
+    diffChanges: () => [edit('site/data/g10-ch2-concepts.js'), edit('site/assets/g10-ch2-discovery-labs.js')],
     resolveTree: () => TREE_SHA,
     v2Mode: 'enforce',
   });
   assert.equal(plan.v2.tier, 'Precision');
   const executed = new Set(plan.lanes.flatMap(l => l.tests));
   for (const must of [
-    'node site/tools/test_g9_real_numbers.cjs',
-    'node site/tools/test_real_numbers_ch2.cjs',
-    'node site/tools/test_g9_clear_math_browser.cjs',
-    'node site/tools/test_g9_typography_browser.cjs',
-    'node site/tools/test_g9_socrates_browser.cjs --webkit',
-    'node site/tools/test_diagramguard_browser.cjs',
-    'node site/tools/test_diagramguard_browser.cjs --webkit',
+    'node site/tools/test_g10_ch2_discovery.cjs',
+    'node site/tools/test_g10_ch2_concept_quality.cjs',
+    'node site/tools/test_g10_ch2_typography_browser.cjs',
     'node site/tools/test_chroma_browser.cjs',
     'pages-staged',
     'npm run test:security',
-  ]) assert(executed.has(must), 'Missing required G9 Ch2 check: ' + must);
+  ]) assert(executed.has(must), 'Missing required G10 Ch2 check: ' + must);
   assert(!executed.has('node site/tools/test_g10_ch7_ex75_browser.cjs'));
   assert(!plan.lanes.some(l => l.id.startsWith('g12-preview')));
 });
@@ -272,7 +268,7 @@ test('FI-02: Grade 10 mathematical solutions trigger chapter math, browser, KaTe
     'pages-staged',
     'npm run test:security',
   ]) assert(executed.has(must), 'Missing required G10 Ch7 check: ' + must);
-  assert(!executed.has('node site/tools/test_g9_ch1_set_language_browser.cjs'));
+  assert(!executed.has('node site/tools/test_g10_ch2_discovery.cjs'));
 });
 
 test('FI-03: Grade 12 question content triggers chapter SymPy math, browser, INFINITY WebKit, SOCRATES shards, auth, offline, and shared stage', () => {
@@ -298,20 +294,19 @@ test('FI-03: Grade 12 question content triggers chapter SymPy math, browser, INF
     'npm run test:security',
   ]) assert(executed.has(must), 'Missing required G12 Ch6 check: ' + must);
   assert(!executed.has('python development/g12/test_ch10_browser.py "$G12_STAGE"/site/g12-preview'));
-  assert(!executed.has('node site/tools/test_g9_ch1_set_language_browser.cjs'));
+  assert(!executed.has('node site/tools/test_g10_ch2_discovery.cjs'));
 });
 
 test('FI-04: Tamil rendering changes trigger bilingual Tamil sweeps and cross-grade font validation', () => {
-  const ch5Ta = classifyV2([edit('site/data/textbook-exercises/g9-ch5-ex5-2-ta.js')]);
-  assert.equal(ch5Ta.tier, 'Precision');
-  assert(ch5Ta.ids.includes('node site/tools/test_g9_ch5_ex52_tamil.cjs'));
-  assert(ch5Ta.ids.includes('node site/tools/test_g9_ch5_coordinate_figures_browser.cjs --webkit'));
-  assert(ch5Ta.ids.includes('node site/tools/test_g9_tamil_working.cjs'));
+  const ch2Ta = classifyV2([edit('site/data/textbook-exercises/g10-ch2-ex2-2-ta.js')]);
+  assert.equal(ch2Ta.tier, 'Precision');
+  assert(ch2Ta.ids.includes('node site/tools/test_g10_ch2_ex2_2_release.cjs'));
+  assert(ch2Ta.ids.includes('node site/tools/test_g10_ch2_typography_browser.cjs'));
 
   const sharedFont = classifyV2([edit('site/assets/vendor/noto-sans-tamil/tamil.woff2')]);
   assert.equal(sharedFont.tier, 'Integration');
   assert(sharedFont.hasG12, 'Noto Sans Tamil font is copied into Grade 12 builds and must trigger G12 checks');
-  assert(sharedFont.ids.includes('node site/tools/test_g9_typography_browser.cjs'));
+  assert(sharedFont.ids.includes('node site/tools/test_g10_ch2_typography_browser.cjs'));
   assert(sharedFont.ids.includes('bash site/tools/ci/tasks.sh infinity-webkit'));
 });
 
@@ -323,7 +318,7 @@ test('FI-05: Shared CSS accessibility changes trigger CHROMA contrast, Zen parit
     'node site/tools/test_zen_study_parity_browser.cjs',
     'node site/tools/test_diagramguard_browser.cjs',
     'node site/tools/test_diagramguard_browser.cjs --webkit',
-    'node site/tools/test_g9_concepts_typography_browser.cjs',
+    'node site/tools/test_g10_ch2_typography_browser.cjs',
     'pages-staged',
   ]) assert(res.ids.includes(must), 'Missing CSS accessibility check: ' + must);
 });
@@ -450,9 +445,9 @@ test('FI-11: Missing dependency mappings, deletions, renames, mode changes, and 
   for (const changes of [
     [edit('site/assets/brand-new-unmapped.js')],
     [edit('unknown-directory/file.js')],
-    [edit('site/assets/real-numbers-journey.js', {status: 'D', toMode: '000000'})],
-    [edit('site/assets/real-numbers-journey.js', {status: 'R', paths: ['site/assets/real-numbers-journey.js', 'site/assets/renamed.js']})],
-    [edit('site/assets/real-numbers-journey.js', {toMode: '100755'})],
+    [edit('site/data/g10-ch2-concepts.js', {status: 'D', toMode: '000000'})],
+    [edit('site/data/g10-ch2-concepts.js', {status: 'R', paths: ['site/data/g10-ch2-concepts.js', 'site/data/renamed.js']})],
+    [edit('site/data/g10-ch2-concepts.js', {toMode: '100755'})],
     Array.from({length: 51}, (_, i) => edit('docs/file-' + i + '.md')),
   ]) {
     const res = classifyV2(changes);
@@ -464,7 +459,7 @@ test('FI-11: Missing dependency mappings, deletions, renames, mode changes, and 
 test('FI-12: Corrupted test artifacts (corrupted lane hash, tampered G12 archive/manifest) fail closed', () => {
   const badReuse = evaluateReuseCandidate({
     ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: FP,
-    requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g9_real_numbers.cjs'],
+    requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g10_ch2_discovery.cjs'],
     candidateRecord: makePrReuseFixture({corruptLaneHash: true}),
     v2Mode: 'enforce',
   });
@@ -499,7 +494,7 @@ test('FI-13: Stale evidence (>24h old or mismatched attempt/SHA) is rejected', (
   const old = new Date(Date.now() - 25 * 60 * 60 * 1000).toISOString();
   const stale = evaluateReuseCandidate({
     ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: FP,
-    requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g9_real_numbers.cjs'],
+    requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g10_ch2_discovery.cjs'],
     candidateRecord: makePrReuseFixture({completedAt: old}),
     v2Mode: 'enforce',
   });
@@ -508,9 +503,9 @@ test('FI-13: Stale evidence (>24h old or mismatched attempt/SHA) is rejected', (
 });
 
 test('FI-14: Changed test definitions always execute the changed test, escalate harness/security test edits, and invalidate reuse', () => {
-  const scopedEdit = classifyV2([edit('site/tools/test_g9_ch1_set_language_browser.cjs')]);
+  const scopedEdit = classifyV2([edit('site/tools/test_g10_ch7_ex75_browser.cjs')]);
   assert.equal(scopedEdit.tier, 'Precision');
-  assert(scopedEdit.ids.includes('node site/tools/test_g9_ch1_set_language_browser.cjs'));
+  assert(scopedEdit.ids.includes('node site/tools/test_g10_ch7_ex75_browser.cjs'));
 
   const harnessEdit = classifyV2([edit('site/tools/concept_mobile_qa.cjs')]);
   assert.equal(harnessEdit.tier, 'Fortress');
@@ -520,7 +515,7 @@ test('FI-14: Changed test definitions always execute the changed test, escalate 
 
   const fpChanged = evaluateReuseCandidate({
     ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: 'd'.repeat(64),
-    requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g9_real_numbers.cjs'],
+    requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g10_ch2_discovery.cjs'],
     candidateRecord: makePrReuseFixture({toolchainFingerprint: FP}),
     v2Mode: 'enforce',
   });
@@ -531,8 +526,8 @@ test('FI-14: Changed test definitions always execute the changed test, escalate 
 test('FI-15: Missing required test results in PR history or gate evidence fail closed', () => {
   const missingTask = evaluateReuseCandidate({
     ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: FP,
-    requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g9_real_numbers.cjs'],
-    candidateRecord: makePrReuseFixture({dropTaskId: 'node site/tools/test_g9_real_numbers.cjs'}),
+    requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g10_ch2_discovery.cjs'],
+    candidateRecord: makePrReuseFixture({dropTaskId: 'node site/tools/test_g10_ch2_discovery.cjs'}),
     v2Mode: 'enforce',
   });
   assert.equal(missingTask.eligible, false);
@@ -540,7 +535,7 @@ test('FI-15: Missing required test results in PR history or gate evidence fail c
 
   const failedGate = evaluateReuseCandidate({
     ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: FP,
-    requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g9_real_numbers.cjs'],
+    requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g10_ch2_discovery.cjs'],
     candidateRecord: makePrReuseFixture({failedJob: true}),
     v2Mode: 'enforce',
   });
@@ -579,7 +574,7 @@ test('FI-17: Concurrent main-branch changes invalidate pre-merge evidence reuse 
 test('FI-18: Squash-merge with identical tree reuses verified evidence while keeping mandatory fresh Pages + security checks; tree mismatch fails closed', () => {
   const validCandidate = makePrReuseFixture({treeSha: TREE_SHA, toolchainFingerprint: FP});
   const reusePlan = createPlan(pushCtx, trustedBase, 'web', {
-    diffChanges: () => [edit('site/assets/real-numbers-journey.js')],
+    diffChanges: () => [edit('site/data/g10-ch2-concepts.js')],
     resolveTree: () => TREE_SHA,
     toolchainFingerprint: FP,
     reuseCandidate: validCandidate,
@@ -602,7 +597,7 @@ test('FI-18: Squash-merge with identical tree reuses verified evidence while kee
     getProvenance: () => trustedBase,
     getReuseCandidate: () => validCandidate,
     plannerOptions: {
-      diffChanges: () => [edit('site/assets/real-numbers-journey.js')],
+      diffChanges: () => [edit('site/data/g10-ch2-concepts.js')],
       resolveTree: () => TREE_SHA, toolchainFingerprint: FP,
     },
   };
@@ -619,7 +614,7 @@ test('FI-18: Squash-merge with identical tree reuses verified evidence while kee
 
   // Squash-merge tree mismatch must fall back to full execution of required V2 tests
   const mismatchPlan = createPlan(pushCtx, trustedBase, 'web', {
-    diffChanges: () => [edit('site/assets/real-numbers-journey.js')],
+    diffChanges: () => [edit('site/data/g10-ch2-concepts.js')],
     resolveTree: () => '8'.repeat(40),
     toolchainFingerprint: FP,
     reuseCandidate: validCandidate,
@@ -675,19 +670,19 @@ test('FI-20: Android-specific changes select Launchpad Android checks and escala
 
 test('Verify targeted diff rejects tampered V2 diff at quality gate', () => {
   const plan = createPlan(prCtx, trustedBase, 'web', {
-    diffChanges: () => [edit('site/assets/real-numbers-journey.js')],
+    diffChanges: () => [edit('site/data/g10-ch2-concepts.js')],
     resolveTree: () => TREE_SHA,
     v2Mode: 'enforce',
   });
-  verifyTargetedDiff(plan, () => [edit('site/assets/real-numbers-journey.js')], undefined, () => true);
-  assert.throws(() => verifyTargetedDiff(plan, () => [edit('site/assets/real-numbers-journey.js'), edit('teacher-review/firestore.rules')], undefined, () => true));
-  assert.throws(() => verifyTargetedDiff(plan, () => [edit('site/assets/real-numbers-journey.js')], undefined, () => false));
+  verifyTargetedDiff(plan, () => [edit('site/data/g10-ch2-concepts.js')], undefined, () => true);
+  assert.throws(() => verifyTargetedDiff(plan, () => [edit('site/data/g10-ch2-concepts.js'), edit('teacher-review/firestore.rules')], undefined, () => true));
+  assert.throws(() => verifyTargetedDiff(plan, () => [edit('site/data/g10-ch2-concepts.js')], undefined, () => false));
 });
 
 test('Independent evidence review rejects missing event binding, plan identity and lane provenance', () => {
   const args = {
     ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: FP,
-    requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g9_real_numbers.cjs'],
+    requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g10_ch2_discovery.cjs'],
     v2Mode: 'enforce',
   };
   const valid = makePrReuseFixture();

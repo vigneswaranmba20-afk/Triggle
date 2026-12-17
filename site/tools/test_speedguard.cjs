@@ -49,8 +49,8 @@ async function checkBuild(root) {
       ['discover-home-classes']);
     assert.doesNotMatch(home,/discover-home-recent|discover-resume-card|discover-no-recent|home-about-title|home-exam-section|data-exam-papers-entry/);
   }
-  assert.equal(Object.keys(release.chapters).length,17);
-  assert.equal((sitemap.match(/<loc>/g)||[]).length,40);
+  assert.equal(Object.keys(release.chapters).length,8);
+  assert.equal((sitemap.match(/<loc>/g)||[]).length,20);
   for (const inputs of Object.values(release.chapters)) {
     assert(!inputs.some(file=>release.shell.includes(file)),'Chapter inputs must stay out of shell install');
   }
@@ -73,7 +73,7 @@ async function checkBuild(root) {
 const boot = page => page.locator('body:not(.ver-starting)').waitFor();
 const saved = page => page.waitForSelector('html[data-offline-ready="true"]');
 const question = '?class=10&question=c10-4-ex4-1-q1-i';
-const unseen = '?class=9&chapter=g9-ch9&section=concepts';
+const unseen = '?class=10&chapter=g10-ch8&section=concepts';
 const cacheState = page => page.evaluate(async()=>{
   const entries = [];
   for (const key of await caches.keys()) {

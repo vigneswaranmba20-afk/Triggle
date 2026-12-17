@@ -260,13 +260,13 @@ async function main() {
       await noOverflow(page,`Example 1.2 enlarged to 200% at 320px in ${lang}`);
     }
 
-    // 4. Verify Grade 9 EUCLID IX Worked Examples card is present without breaking Grade 10
+    // 4. Verify retired Grade 9 route redirects to homepage without exposing Grade 9
     await page.goto(`${base}/index.html?class=9&chapter=g9-ch1&lang=en`, { waitUntil: 'networkidle' });
-    assert.equal(await page.locator('[data-hub-section="examples"]').count(), 1, 'Grade 9 should show EUCLID IX Worked Examples');
+    assert.equal(await page.locator('[data-hub-section="examples"]').count(), 0, 'Retired Grade 9 should not expose EUCLID IX Worked Examples');
 
     assert.equal(pageErrors.length, 0, 'Unexpected page errors: ' + pageErrors.join('; '));
     await ctx390.close();
-    console.log('PASS Project EUREKA V1.0 browser suite: all 8 Grade 10 chapters, Concepts->Worked Examples->Exercises->Practice sequence, 320/390/412/1280px, EN/TA, KaTeX, navigation, Grade 9 EUCLID IX intact.');
+    console.log('PASS Project EUREKA V1.0 browser suite: all 8 Grade 10 chapters, Concepts->Exercises->Practice sequence, 320/390/412/1280px, EN/TA, KaTeX, navigation, Grade 9 retired.');
   } finally {
     await browser.close();
     server.close();

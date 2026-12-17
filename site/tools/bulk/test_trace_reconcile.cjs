@@ -40,7 +40,7 @@ const read=file=>JSON.parse(fs.readFileSync(path.join(bulk.ROOT,file),'utf8'));
 const report=trace.reconcile({prSnapshot:read('docs/trace/open-pr-snapshot-20261112.json'),intakeSnapshot:read('docs/trace/trace_intake_2026-11-12.json')});
 test('real reconciliation keeps source, math, Tamil and deployment separate',()=>{
  trace.validateReport(report);assert.equal(report.validation.passed,true);
- assert.equal(report.gaps.length,41);assert.equal(report.summary.unlocatedExerciseRecords,0);
+ assert.equal(report.gaps.length,32);assert.equal(report.summary.unlocatedExerciseRecords,0);
  assert.equal(report.summary.wholeProjectTaskDenominator,null);
  assert.equal(report.summary.historicalStagingRecords,16);assert(report.summary.historicalStagingWithRuntimeLabelOverlap>=12);
  assert(report.summary.historicalStagingWithPrOverlap>=6);

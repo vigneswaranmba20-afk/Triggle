@@ -498,7 +498,7 @@ main[data-route*="-example-"] .math-unit :is(.formula-inline,.katex,.katex-html)
 .g12-class-switch span{font-size:17px;color:var(--text-primary);font-weight:800}
 .g12-directory-count{flex:0 0 auto;color:var(--text-secondary);font-size:12px;font-weight:650}
 .g12-class-options[hidden]{display:none!important}
-.g12-class-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;padding:10px;margin:0 0 14px;background:var(--bond-tint);border:1px solid var(--bond-border);border-radius:13px}
+.g12-class-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:10px;margin:0 0 14px;background:var(--bond-tint);border:1px solid var(--bond-border);border-radius:13px}
 .g12-class-option{min-width:0;min-height:48px;padding:8px 5px;border:1px solid var(--bond-border);border-radius:10px;background:var(--surface-content);color:var(--text-primary);font:inherit;font-size:.85rem;font-weight:770;overflow-wrap:anywhere;cursor:pointer}
 .g12-class-option.is-current{background:var(--text-primary);color:#fff;border-color:var(--text-primary)}
 .g12-class-switch:focus-visible,.g12-class-option:focus-visible{outline:3px solid var(--text-navigation);outline-offset:2px}

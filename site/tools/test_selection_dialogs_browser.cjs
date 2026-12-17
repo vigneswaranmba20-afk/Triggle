@@ -7,7 +7,6 @@ const {server, launchOptions} = require('./dashboard_test_support.cjs');
 
 const sizes = [[320, 568], [360, 640], [390, 844], [412, 915], [430, 932]];
 const readers = [
-  {grade: 9, chapter: 3, question: 'g9-ch3-ex3.2-q1-i', practice: 'c9-1-1-practice-1'},
   {grade: 10, chapter: 2, question: 'c10-2-ex2-1-q1', practice: 'c10-2-2-practice-19'}
 ];
 const useWebKit = process.env.TRIGGLE_BROWSER === 'webkit';
@@ -223,6 +222,6 @@ async function verifySelection(page, chapterTrigger, grade, chapter) {
     await browser.close();
     await app?.close();
   }
-  assert.equal(chapterRows, 340, 'Every Grade 9 and 10 chapter in both languages at five widths and two text sizes');
+  assert.equal(chapterRows, 160, 'Every Grade 10 chapter in both languages at five widths and two text sizes');
   console.log('PASS selection dialogs · ' + (useWebKit ? 'WebKit' : 'Chromium') + ' · ' + chapterRows + ' chapter rows and ' + otherDialogs + ' class, exercise and question dialogs');
 })().catch(error => { console.error(error); process.exitCode = 1; });

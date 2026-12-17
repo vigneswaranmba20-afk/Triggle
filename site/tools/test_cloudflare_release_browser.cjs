@@ -390,7 +390,7 @@ async function checkManifest(context, page, base) {
   const xml = await (await context.request.get(new URL('sitemap.xml', base).href)).text();
   const grade12Indexing = process.env.G12_ACCESS_MODE === 'PUBLIC' && process.env.G12_INDEXING_RELEASE === 'RELEASED';
   const grade12Locations = [...xml.matchAll(/<loc>(https:\/\/samacheermaths\.in\/site\/class-12\/[^<]*)<\/loc>/g)].map(match => match[1]);
-  assert.equal((xml.match(/<loc>/g) || []).length, grade12Indexing ? 53 : 40);
+  assert.equal((xml.match(/<loc>/g) || []).length, grade12Indexing ? 33 : 20);
   const grade12Index = 'https://samacheermaths.in/site/class-12/';
   assert.deepEqual(grade12Locations, grade12Indexing
     ? [grade12Index, ...Array.from({length:12}, (_,i) => grade12Index + 'chapter-' + (i+1) + '/')]
@@ -455,7 +455,7 @@ async function checkBrand(context, page, base, vault=false) {
         const overlap = cards.some((a,i) => cards.slice(i+1).some(b => a.left < b.right - 1 && a.right > b.left + 1 && a.top < b.bottom - 1 && a.bottom > b.top + 1));
         return {fits, overlap, classes: classes.length};
       });
-      assert(atlas.fits && !atlas.overlap && atlas.classes >= 2,
+      assert(atlas.fits && !atlas.overlap && atlas.classes >= 1,
         `${lang} ${width}x${height} Atlas: ${JSON.stringify(atlas)}`);
     }
     await page.setViewportSize({width:320,height:800});
@@ -526,7 +526,7 @@ async function checkMatrix(base, vault) {
     // active worker. Prime online, then open both forms again without a network.
     for (const offline of [false, true]) {
       await context.setOffline(offline);
-      for (const grade of [9, 10]) {
+      for (const grade of [10]) {
         for (const lang of ['en', 'ta']) {
           for (const entry of ['revision/index.html', 'revision/']) {
             await page.goto(route(base, {grade, chapter:1, lang}, entry).href);
@@ -566,7 +566,7 @@ async function checkMatrix(base, vault) {
     const compared = [];
 
     for (const lang of ['en', 'ta']) {
-      for (const [grade, count] of [[9, 9], [10, 8]]) {
+      for (const [grade, count] of [[10, 8]]) {
         await page.goto(base.href);
         await ready(page);
         await page.locator(lang === 'ta' ? '#langTa' : '#langEn').tap();
@@ -618,8 +618,8 @@ async function checkMatrix(base, vault) {
         console.log('PASS grade ' + grade + ' ' + lang + ' (' + count + ' chapters)');
       }
     }
-    assert.equal(compared.length, 34);
-    console.log('PASS 34 mobile touch paths from grade directory through chapter, Concepts, Exercises, solution and browser Back');
+    assert.equal(compared.length, 16);
+    console.log('PASS 16 mobile touch paths from grade directory through chapter, Concepts, Exercises, solution and browser Back');
 
     for (const [id,chapter,lang,geometry] of [
       ['c10-1-example-1-11','g10-ch1','ta','[data-dg-point="D"]'],
@@ -639,9 +639,9 @@ async function checkMatrix(base, vault) {
     }
     console.log('PASS packaged Grade 10 bilingual worked-example figures and chapter bundles');
 
-    const math = {class:9, question:'g9-ch3-ex3.2-q1-i', lang:'ta'};
+    const math = {class:10, question:'c10-1-1-2-q1', lang:'ta'};
     await page.goto(route(base, math, 'index.html').href);
-    await question(page, base, 'g9-ch3', 'ta', math.question);
+    await question(page, base, 'g10-ch1', 'ta', math.question);
     await offlineReady(page);
     await checkMath(page);
     const progressKey = 'triggle.learned.v119';

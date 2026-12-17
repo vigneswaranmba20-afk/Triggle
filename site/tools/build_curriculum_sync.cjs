@@ -17,11 +17,10 @@ const vm = require('node:vm');
 const prepareRecords = require('../assets/student-records.js');
 
 const SOURCE_DIR = path.resolve(__dirname, '..');
-const ACTIVE_GRADES = [9, 10];
+const ACTIVE_GRADES = [10];
 const SCHEMA_VERSION = 1;
 const MIN_APP_VERSION = '1.0.0';
 const CLASSIC_SCRIPT_TAG = /<script(?: defer)? src="\.\/([^"?]+)(?:\?[^"<>]*)?"><\/script>/g;
-const MATH_FILE = 'data/g9-clear-math.js';
 const DIFFICULTY_FILE = 'data/problem-difficulty.js';
 
 function sha256Hex(bufferOrString) {
@@ -52,12 +51,6 @@ function loadVerifiedSourceData() {
     grades: fullCurriculum.grades.filter(row => ACTIVE_GRADES.includes(row.grade)),
   };
 
-  // Extract Grade 9 clear-math declarative records
-  const mathCode = js.get(MATH_FILE);
-  const mathMatch = mathCode.match(/\bconst records=(\[[\s\S]*?\]);\r?\nconst texts=(\{[\s\S]*?\});\r?\nconst diagramLabels=/);
-  assert(mathMatch, 'Grade 9 math source format changed');
-  const g9MathRecords = JSON.parse(mathMatch[1]);
-
   // Extract difficulty metadata
   const diffCode = js.get(DIFFICULTY_FILE);
   const diffMatch = diffCode.match(/const metadata=(\{[\s\S]*?\n\});/);
@@ -71,11 +64,11 @@ function loadVerifiedSourceData() {
   return {
     classes,
     curriculum,
-    g9MathRecords,
+    g9MathRecords: [],
     difficulty,
     rawVideos,
     rawPlans,
-    g9Ch5Overrides: windowObj.TriggleG9Ch5Overrides ? [...windowObj.TriggleG9Ch5Overrides] : [],
+    g9Ch5Overrides: [],
   };
 }
 
@@ -266,7 +259,7 @@ function buildCurriculumSync(outDir, options = {}) {
     languages: ['en', 'ta'],
     releaseVisibility: {
       grades: {
-        '9': 'released',
+        '9': 'retired',
         '10': 'released',
         '11': 'restricted',
         '12': 'development_in_progress',
@@ -278,7 +271,7 @@ function buildCurriculumSync(outDir, options = {}) {
     totals: {
       files: fileEntries.length,
       bytes: fileEntries.reduce((sum, f) => sum + f.bytes, 0),
-      grade9Questions: gradeSummaries[9].totalQuestions,
+      grade9Questions: 0,
       grade10Questions: gradeSummaries[10].totalQuestions,
     },
     files: fileEntries,
@@ -311,15 +304,15 @@ function verifyCurriculumSync(outDir, options = {}) {
   assert(typeof manifest.minAppVersion === 'string', 'Missing minAppVersion');
   assert(typeof manifest.publishedAt === 'string', 'Missing publishedAt');
   assert.deepEqual(manifest.languages, ['en', 'ta'], 'Expected bilingual en/ta');
-  assert.equal(manifest.releaseVisibility?.grades?.['9'], 'released');
+  assert.equal(manifest.releaseVisibility?.grades?.['9'], 'retired');
   assert.equal(manifest.releaseVisibility?.grades?.['10'], 'released');
   assert.equal(manifest.releaseVisibility?.grades?.['11'], 'restricted');
   assert.equal(manifest.releaseVisibility?.grades?.['12'], 'development_in_progress');
-  assert(Array.isArray(manifest.files) && manifest.files.length >= 20, 'Incomplete manifest file roster');
+  assert(Array.isArray(manifest.files) && manifest.files.length >= 11, 'Incomplete manifest file roster');
 
   for (const entry of manifest.files) {
     assert(!entry.path.includes('..') && entry.path.startsWith('sync/'), `Unsafe path: ${entry.path}`);
-    assert(entry.grade === null || entry.grade === 9 || entry.grade === 10, `Restricted grade in sync file: ${entry.id}`);
+    assert(entry.grade === null || entry.grade === 10, `Restricted grade in sync file: ${entry.id}`);
     const fullPath = path.join(outDir, entry.path);
     assert(fs.existsSync(fullPath), `Missing sync file: ${entry.path}`);
     const buf = fs.readFileSync(fullPath);

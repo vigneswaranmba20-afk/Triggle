@@ -126,7 +126,7 @@ test('Android grade and module boundary with website Grade 12 entry preserved', 
     '/?class=11', '/?chapter=g12-ch1', '/?question=c12-exercise', '/#exam-papers', '/%65xam-papers/']) {
     assert(androidRelease.isExcludedRoute(new URL(route, base)), `Expected excluded route: ${route}`);
   }
-  for (const route of ['/?class=9&chapter=g9-ch1', '/?class=10&question=c10-6-6-1-1', '/privacy.html']) {
+  for (const route of ['/?class=10&chapter=g10-ch1', '/?class=10&question=c10-6-6-1-1', '/privacy.html']) {
     assert(!androidRelease.isExcludedRoute(new URL(route, base)), `Expected supported route: ${route}`);
   }
 });
@@ -175,11 +175,11 @@ test('Declarative curriculum sync manifest, SHA-256 integrity, Ed25519 signing, 
     const { manifest } = buildCurriculumSync(tmp, { signingKeyPem: privPem, channel: 'test' });
     assert.equal(manifest.schemaVersion, 1);
     assert.equal(manifest.minAppVersion, '1.0.0');
-    assert.equal(manifest.releaseVisibility.grades['9'], 'released');
+    assert.equal(manifest.releaseVisibility.grades['9'], 'retired');
     assert.equal(manifest.releaseVisibility.grades['10'], 'released');
     assert.equal(manifest.releaseVisibility.grades['11'], 'restricted');
     assert.equal(manifest.releaseVisibility.grades['12'], 'development_in_progress');
-    assert(manifest.totals.grade9Questions >= 700, 'Expected >=700 Grade 9 questions');
+    assert.equal(manifest.totals.grade9Questions, 0, 'Expected 0 Grade 9 questions');
     assert(manifest.totals.grade10Questions >= 800, 'Expected >=800 Grade 10 questions');
     assert(manifest.signature && manifest.signature.algorithm === 'Ed25519');
 
@@ -221,12 +221,12 @@ test('Withdrawn question filtering removes withdrawn IDs cleanly (Section 8)', (
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'launchpad-withdrawn-'));
   try {
     const first = buildCurriculumSync(tmp);
-    const ch1 = JSON.parse(fs.readFileSync(path.join(tmp, 'sync/chapters/g9-ch1.json'), 'utf8'));
+    const ch1 = JSON.parse(fs.readFileSync(path.join(tmp, 'sync/chapters/g10-ch1.json'), 'utf8'));
     const sampleId = ch1.items[0].id;
     const second = buildCurriculumSync(tmp, { withdrawnIds: [sampleId] });
-    const ch1After = JSON.parse(fs.readFileSync(path.join(tmp, 'sync/chapters/g9-ch1.json'), 'utf8'));
+    const ch1After = JSON.parse(fs.readFileSync(path.join(tmp, 'sync/chapters/g10-ch1.json'), 'utf8'));
     assert(!ch1After.items.some(i => i.id === sampleId), 'Withdrawn ID should be excluded');
-    assert.equal(second.manifest.totals.grade9Questions, first.manifest.totals.grade9Questions - 1);
+    assert.equal(second.manifest.totals.grade10Questions, first.manifest.totals.grade10Questions - 1);
   } finally {
     fs.rmSync(tmp, { recursive: true, force: true });
   }

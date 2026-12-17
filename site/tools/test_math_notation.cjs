@@ -74,31 +74,19 @@ for(const source of ['x²=25','x^2=25','x³=27','a²+b²=c²','sin²θ+cos²θ=1
 }
 const project=[
   ['assets/app.js', 'window.TriggleNotation.render'],
-  ['assets/chapter-hub.js','const typeset=s=>window.TriggleNotation?.render(s)'],
-  ['assets/set-language-journey.js','const htmlMath=s=>{s=window.TriggleG9Math?.text(s)??s;return window.TriggleNotation?.render(s)'],
-  ['assets/real-numbers-journey.js','const notation=value=>{value=window.TriggleG9Math?.text(value)??value;return window.TriggleNotation?window.TriggleNotation.render(value)']
+  ['assets/chapter-hub.js','const typeset=s=>window.TriggleNotation?.render(s)']
 ];
 for(const [file,needle] of project){
   const source=fs.readFileSync(path.join(root,file),'utf8');
   assert.ok(source.includes(needle),file+' must use the same shared math renderer');
 }
-const concept=fs.readFileSync(path.join(root,'data/real-numbers/g9-ch2-concepts.js'),'utf8');
-assert.ok(concept.includes('x²=25 has solutions x=±5'),'Do not alter the textbook mathematical meaning');
 
 const dangerous=render('<img src=x onerror=alert(1)> a^(1/2)');
 assert.ok(!dangerous.includes('<img'),'Never trust authored notation source as HTML');
 assert.ok(dangerous.includes('&lt;img'),'Escaped source text must remain visible');
-const journey=fs.readFileSync(path.join(root,'assets/real-numbers-journey.js'),'utf8');
-const stages=fs.readFileSync(path.join(root,'data/real-numbers/g9-ch2-concepts.js'),'utf8');
 const css=fs.readFileSync(path.join(root,'assets/app.css'),'utf8');
-assert.ok(journey.includes('output.innerHTML=notation(answer)'),'Interactive results must typeset math');
-assert.ok(journey.includes('rnlab-math-choice') && journey.includes('notation(caption)'), 'All maths options must keep their exponents attached');
-assert.ok(journey.includes("['half','4^(1/2)']"),'A power must never look like the mixed number 4½');
-assert.ok(!journey.includes('4½'),'Mixed-number ambiguity must not return');
-assert.ok(stages.includes('a^(m/n)=(ⁿ√a)^m'),'Radical rule must retain its correct mathematical meaning');
-assert.ok(stages.includes('[[1|(∛64)²]]'),'Worked example must use stacked rational notation');
 assert.ok(css.includes('.frac > span:first-child') && css.includes('.frac > span:last-child'),'Nested fraction rules must not spread into nested math');
-console.log('PASS: '+cases.length+' math notation cases, safe escaping, bilingual lesson integration, nested fraction styling');
+console.log('PASS: '+cases.length+' math notation cases, safe escaping, nested fraction styling');
 const matrix=render('[[1, −2/3; 4, 5]]');
 assert.equal((matrix.match(/<mtr>/g)||[]).length,2,'Matrix retains two rows');
 assert.equal((matrix.match(/<mtd>/g)||[]).length,4,'Matrix retains four cells');

@@ -22,7 +22,7 @@ async function main(){
    const ctx=await browser.newContext({viewport:{width,height:840},serviceWorkers:'block'});
    const page=await ctx.newPage(),errors=[];
    page.on('pageerror',e=>errors.push(e.message));
-   for(const [grade,id] of [[9,'g9-ch9-ex9.1-q4'],[9,'g9-ch1-ex1.1-q1-i'],[10,'c10-6-6-1-1']]){
+   for(const [grade,id] of [[10,'c10-6-6-1-1'],[10,'c10-6-6-1-2']]){
     await page.goto(url+'/index.html?class='+grade+'&question='+id);
     await page.locator('#questionText').waitFor({state:'visible'});
     assert.equal(await page.locator('#answerBox').isVisible(),false,'No separate answer card');
@@ -76,8 +76,8 @@ async function main(){
    }
    // Figure must be discoverable on the very first render without touching,
    // for two distinct surviving textbook exercise diagrams.
-   for(const qid of ['c9-exercise-6-1-q1','c9-exercise-6-1-q2']){
-    await page.goto(url+'/index.html?class=9&question='+qid);
+   for(const qid of ['c10-5-ex5-3-q8','c10-5-ex5-3-q9-i']){
+    await page.goto(url+'/index.html?class=10&question='+qid);
     await page.locator('#questionHead').waitFor({state:'visible'});
     assert.equal(await page.locator('#inlineFigureOpen:visible, #figureBtn:visible').isVisible(),true,
       'Relevant Figure icon hidden before touch at '+width+' for '+qid);
@@ -94,14 +94,14 @@ async function main(){
     assert.equal(await page.locator('#inlineFigureOpen:visible, #figureBtn:visible').isVisible(),true,
       'Figure must remain discoverable after closing its dialog');
    }
-   await page.goto(url+'/index.html?class=9&question=g9-ch9-ex9.1-q4');
+   await page.goto(url+'/index.html?class=10&question=c10-1-1-2-q1');
    await page.locator('#questionHead').waitFor({state:'visible'});
    assert.equal(await page.locator('#inlineFigureOpen:visible, #figureBtn:visible').isVisible(),false,
      'Do not show misleading Figure action for a question without a useful diagram');
    if(width<=800){
-    await page.goto(url+'/index.html?class=9&question=g9-ch9-ex9.1-q4');
+    await page.goto(url+'/index.html?class=10&question=c10-1-1-2-q1');
     await page.locator('#next').click();
-    await page.waitForFunction(()=>new URL(location.href).searchParams.get('question')==='g9-ch9-ex9.1-q5');
+    await page.waitForFunction(()=>new URL(location.href).searchParams.get('question')==='c10-1-1-2-q2');
     assert.equal(await page.locator('#stepsRegion').isVisible(),true,'Next question keeps worked steps visible');
     assert.equal(await page.locator('#questionNavDock').isVisible(),true,'Next question keeps dock visible');
     await page.locator('#homeBtn').click();

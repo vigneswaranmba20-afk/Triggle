@@ -192,13 +192,7 @@ async function chapterRoutes(page, grade, chapter, exhaustive) {
 async function checkFeedback(page, add, lang) {
   const concept = (grade, chapter) => '?class=' + grade + '&chapter=g' + grade + '-ch' + chapter + '&section=concepts&concept=0';
   const fixtures = [
-    ['exercise MCQ', '?class=9&question=g9-ch2-ex9-q20', '#questionText', '.triggle-mcq-btn', '.triggle-mcq-feedback'],
-    ['chapter quiz', '?class=9&chapter=g9-ch1&section=quizzes', '.hub-quiz-question', '.hub-quiz-answers button', '.hub-quiz-feedback'],
-    ['set-language check', concept(9, 1)+'&conceptView=reference', '.sp2-recall', '[data-answers] button', '[data-feedback]', '[data-hint]'],
-    ['real-numbers check', concept(9, 2), '.sp2-recall', '[data-answers] button', '[data-feedback]', '[data-hint]'],
-    ['geometry investigation', concept(9, 4), '.g9-investigation-check', '.sp2-answers button', '.g9-investigation-feedback', '.sp2-recall-actions button', '.g9-investigation-reset'],
-    ['statistics check', concept(9, 8), '[data-panel]', '[data-answers] button', '[data-stats-feedback]'],
-    ['probability check', concept(9, 9), '[data-panel]', '.probability-answers button', '.probability-feedback', '[data-probability-actions] button'],
+    ['chapter quiz', '?class=10&chapter=g10-ch3&section=quizzes', '.hub-quiz-question', '.hub-quiz-answers button', '.hub-quiz-feedback'],
     ['sequences check', concept(10, 2), '.sp2-recall', '[data-answers] button', '[data-feedback]', '[data-hint]']
   ];
   for (const [name, route, container, buttons, message, hint, reset] of fixtures) {

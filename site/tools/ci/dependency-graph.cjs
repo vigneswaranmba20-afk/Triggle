@@ -10,7 +10,7 @@
 const {createHash} = require('node:crypto');
 const fs = require('node:fs');
 const {tasks} = require('./registry.cjs');
-const {ALL_G9, ALL_G10, ALL_G12, inventory, inventoryById, inventoryDigest, sourceEvidence} = require('./inventory.cjs');
+const {ALL_G10, ALL_G12, inventory, inventoryById, inventoryDigest, sourceEvidence} = require('./inventory.cjs');
 const {dataPath} = require('./socrates-scope.cjs');
 const {sourceChapter, validTextbookProof} = require('./textbook-scope.cjs');
 
@@ -40,9 +40,8 @@ const AUDITED_PROSE_DOCS = new Set([
   'docs/hyperdrive/v2/11-independent-validation.md',
 ]);
 
-// G9/G10 chapters known to be covered by DiagramGuard Chromium & WebKit suites.
+// G10 chapters known to be covered by DiagramGuard Chromium & WebKit suites.
 const DIAGRAMGUARD_CHAPTERS = new Set([
-  'g9-ch2', 'g9-ch5', 'g9-ch6', 'g9-ch7',
   'g10-ch3', 'g10-ch4', 'g10-ch5', 'g10-ch6', 'g10-ch8',
 ]);
 
@@ -135,7 +134,7 @@ function classifySingleFile(change, file, ctx) {
       tier: 'Fortress',
       domains: [],
       unresolved: 'Global curriculum registry, difficulty metadata, or student-record transformer: ' + file,
-      transitiveConsumers: ['g9-all', 'g10-all', 'g12-all', 'pages-staged', 'android'],
+      transitiveConsumers: ['g10-all', 'g12-all', 'pages-staged', 'android'],
     };
   }
   if (/^(?:site\/videos\/|site\/assets\/video-posters\/|site\/data\/video-lessons\.json$|site\/data\/video-production-plan\.json$|site\/data\/video-showcase-catalog\.js$|site\/assets\/visual-lessons\.js$|site\/assets\/video-showcase\.|site\/assets\/media-language-policy\.js$|site\/video-lessons\/|site\/video-factory\/|site\/tools\/trace_video_)/.test(file)) {
@@ -246,8 +245,8 @@ function classifySingleFile(change, file, ctx) {
     return {
       ruleId: 'integration-index-shell',
       tier: 'Integration',
-      domains: ['smoke', 'pages', 'shared-ui', 'shared-math', 'shared-diagrams', ...ALL_G9, 'g9-all', ...ALL_G10, 'g10-all', 'exam-papers', 'media', 'cloudflare-release', 'g12-build', 'g12-auth'],
-      reason: 'Semantic change to site/index.html entry shell affects G9/G10 app boot, scripts, SEO, ECHO, and Cloudflare home entry.',
+      domains: ['smoke', 'pages', 'shared-ui', 'shared-math', 'shared-diagrams', ...ALL_G10, 'g10-all', 'exam-papers', 'media', 'cloudflare-release', 'g12-build', 'g12-auth'],
+      reason: 'Semantic change to site/index.html entry shell affects G10 app boot, scripts, SEO, ECHO, and Cloudflare home entry.',
       transitiveConsumers: ['build_student_release.cjs', 'test_curriculum_ui.cjs', 'test_home_entry.py', 'test_cloudflare_release_browser.cjs'],
     };
   }
@@ -301,31 +300,6 @@ function classifySingleFile(change, file, ctx) {
     };
   }
 
-  // --- Grade 9 Chapter-isolated content, labs, figures, CSS ---
-  const g9Ch = detectG9Chapter(file);
-  if (g9Ch && !change.binary) {
-    const domains = ['smoke', 'pages', g9Ch, 'g9-all', 'shared-ui', 'shared-math'];
-    if (DIAGRAMGUARD_CHAPTERS.has(g9Ch)) domains.push('shared-diagrams');
-    return {
-      ruleId: 'precision-g9-chapter',
-      tier: 'Precision',
-      domains,
-      reason: 'Isolated Grade 9 Chapter ' + g9Ch.slice(5) + ' content/concepts/lab; verified across chapter tests, all G9 sweeps (bilingual/KaTeX/typography/SOCRATES WebKit), shared UI/CHROMA, and staged Pages.',
-      transitiveConsumers: ['build_student_release.cjs[' + g9Ch + ']', 'g9-all', 'pages-staged'],
-    };
-  }
-  if (/^site\/assets\/grade9-ch([1-9])\/.*\.svg$/.test(file)) {
-    const ch = 'g9-ch' + /^site\/assets\/grade9-ch([1-9])\//.exec(file)[1];
-    const domains = ['smoke', 'pages', ch, 'g9-all', 'shared-diagrams'];
-    return {
-      ruleId: 'precision-g9-chapter-svg',
-      tier: 'Precision',
-      domains,
-      reason: 'Grade 9 Chapter ' + ch.slice(5) + ' SVG diagram asset; verify chapter tests, DiagramGuard Chromium+WebKit, and staged Pages.',
-      transitiveConsumers: ['site/service-worker.js', 'test_diagramguard_browser.cjs'],
-    };
-  }
-
   // --- Grade 10 Chapter-isolated content, labs, figures, CSS ---
   const g10Ch = detectG10Chapter(file);
   if (g10Ch && !change.binary) {
@@ -352,17 +326,8 @@ function classifySingleFile(change, file, ctx) {
     };
   }
 
-  // --- Grade-wide G9 or G10 shared data/assets ---
-  if (/^(?:site\/data\/(?:class-9\.js|g9-clear-math\.js|g9-independent-practice\.js|g9-english-completeness-manifest\.json|why-step-g9(?:-frontier)?\.js)|site\/assets\/(?:g9-test\.js|g9-concept-lessons\.(?:js|css)|g9-concept-theme\.css|g9-worked-example-.*\.js|g9-angle-exercise-figures\.js|why-step-g9\.(?:js|css)))$/.test(file) && !change.binary) {
-    return {
-      ruleId: 'integration-g9-grade-wide',
-      tier: 'Integration',
-      domains: ['smoke', 'pages', ...ALL_G9, 'g9-all', 'shared-ui', 'shared-math', 'shared-diagrams'],
-      reason: 'Grade 9 grade-wide data or shared concept/figure/why-step module.',
-      transitiveConsumers: ['build_student_release.cjs[g9]', ...ALL_G9],
-    };
-  }
-  if (/^(?:site\/data\/(?:class-10\.js|g10-independent-practice\.js|grade10-coverage\.json|math-layout\/g10-ch2-.*|why-step-g10(?:-coverage)?\.js)|site\/assets\/(?:g10-socrates(?:-visuals|-figure-models)?\.js|g10-socrates\.css|g10-independent-practice\.css|g10-worked-example-.*\.js|why-step-g10\.(?:js|css))|site\/data\/textbook-exercises\/g10-frontier-.*\.js)$/.test(file) && !change.binary) {
+  // --- Grade-wide G10 shared data/assets ---
+  if (/^(?:site\/data\/(?:class-10\.js|g10-independent-practice\.js|grade10-coverage\.json|math-layout\/g10-ch2-.*|why-step-g10(?:-coverage)?\.js)|site\/assets\/(?:g10-socrates(?:-visuals|-figure-models)?\.js|g10-socrates\.css|g10-independent-practice\.css|g10-worked-example-.*\.js|why-step-g10\.(?:js|css)|g9-concept-lessons\.(?:js|css))|site\/data\/textbook-exercises\/g10-frontier-.*\.js)$/.test(file) && !change.binary) {
     return {
       ruleId: 'integration-g10-grade-wide',
       tier: 'Integration',
@@ -372,14 +337,14 @@ function classifySingleFile(change, file, ctx) {
     };
   }
 
-  // --- Shared Tamil/hint overlays across G9 & G10 ---
+  // --- Shared Tamil/hint overlays for G10 ---
   if (/^site\/data\/(?:frontier-exercise-hints\.js|frontier-figure-tamil\.js|textbook-tamil-formula-labels\.js)$/.test(file) && !change.binary) {
     return {
       ruleId: 'integration-shared-tamil-hints',
       tier: 'Integration',
-      domains: ['smoke', 'pages', ...ALL_G9, 'g9-all', ...ALL_G10, 'g10-all', 'shared-ui', 'shared-math', 'shared-diagrams'],
-      reason: 'Shared bilingual Tamil label, hint, or figure-caption overlay consumed by both Grade 9 and Grade 10.',
-      transitiveConsumers: ['site/assets/student-records.js', 'g9-all', 'g10-all'],
+      domains: ['smoke', 'pages', ...ALL_G10, 'g10-all', 'shared-ui', 'shared-math', 'shared-diagrams'],
+      reason: 'Shared bilingual Tamil label, hint, or figure-caption overlay consumed by Grade 10.',
+      transitiveConsumers: ['site/assets/student-records.js', 'g10-all'],
     };
   }
 
@@ -390,21 +355,21 @@ function classifySingleFile(change, file, ctx) {
       tier: 'Integration',
       domains: [
         'smoke', 'pages', 'shared-ui', 'shared-math', 'shared-diagrams',
-        ...ALL_G9, 'g9-all', ...ALL_G10, 'g10-all', 'matrix-pilot', 'exam-papers',
+        ...ALL_G10, 'g10-all', 'matrix-pilot', 'exam-papers',
         ...G12_ALL_DOMAINS,
       ],
       reason: 'Cross-grade shared module copied directly into the Grade 12 reader by development/g12/build.py: ' + file,
-      transitiveConsumers: ['site/index.html', 'development/g12/build.py', 'g9-all', 'g10-all', 'g12-reader', 'g12-socrates'],
+      transitiveConsumers: ['site/index.html', 'development/g12/build.py', 'g10-all', 'g12-reader', 'g12-socrates'],
     };
   }
 
-  // --- Shared Grade 9/10 navigation, shell, math rendering, diagrams, global CSS ---
+  // --- Shared Grade 10 navigation, shell, math rendering, diagrams, global CSS ---
   if (/^site\/assets\/(?:app\.js|chapter-hub\.js|discovery\.js|quiet-reader\.js|focus-navigation\.js|ver-glyph\.js|origami\.js|athena\.js|triggle-pwa\.js|living-concepts\.js|phase2-lab\.js|textbook-activities\.js|worked-example-display\.js)$/.test(file) && !change.binary) {
     return {
       ruleId: 'integration-shared-navigation-shell',
       tier: 'Integration',
-      domains: ['smoke', 'pages', 'shared-ui', 'shared-math', ...ALL_G9, 'g9-all', ...ALL_G10, 'g10-all', 'cloudflare-release', 'g12-build', 'g12-auth'],
-      reason: 'Shared Grade 9/10 navigation, shell, discovery, or concept framework module: ' + file,
+      domains: ['smoke', 'pages', 'shared-ui', 'shared-math', ...ALL_G10, 'g10-all', 'cloudflare-release', 'g12-build', 'g12-auth'],
+      reason: 'Shared Grade 10 navigation, shell, discovery, or concept framework module: ' + file,
       transitiveConsumers: ['site/index.html', 'build_student_release.cjs[common]', 'test_curriculum_ui.cjs', 'test_home_entry.py', 'test_cloudflare_release_browser.cjs'],
     };
   }
@@ -412,22 +377,22 @@ function classifySingleFile(change, file, ctx) {
     return {
       ruleId: 'integration-shared-math-rendering',
       tier: 'Integration',
-      domains: ['smoke', 'pages', 'shared-math', 'shared-ui', ...ALL_G9, 'g9-all', ...ALL_G10, 'g10-all'],
+      domains: ['smoke', 'pages', 'shared-math', 'shared-ui', ...ALL_G10, 'g10-all'],
       reason: 'Shared KaTeX/MathML mathematical typesetting engine or stylesheet: ' + file,
-      transitiveConsumers: ['site/index.html', 'build_student_release.cjs[lesson]', 'g9-all', 'g10-all'],
+      transitiveConsumers: ['site/index.html', 'build_student_release.cjs[lesson]', 'g10-all'],
     };
   }
   if (/^site\/assets\/(?:diagramguard\.js|diagramguard\.css|diagramguard-coordinate-plot\.js|g10-ch4-diagramguard\.js|diagrams\.js|concept-figures\.js)$/.test(file) && !change.binary) {
     return {
       ruleId: 'integration-shared-diagrams',
       tier: 'Integration',
-      domains: ['smoke', 'pages', 'shared-diagrams', 'shared-ui', ...DIAGRAMGUARD_CHAPTERS, 'g9-all', 'g10-all'],
+      domains: ['smoke', 'pages', 'shared-diagrams', 'shared-ui', ...DIAGRAMGUARD_CHAPTERS, 'g10-all'],
       reason: 'Shared SVG/Canvas DiagramGuard or coordinate-plotting engine: ' + file,
       transitiveConsumers: ['test_diagramguard_browser.cjs', 'test_diagramguard_browser.cjs --webkit'],
     };
   }
   if (/^site\/assets\/(?:app\.css|discovery\.css|chapter-hub\.css|home-studio\.css|math-first\.css|paper-indigo\.css|bond-light\.css|origami\.css|study-ui-parity\.css|zen-reader\.css|ver-glyph\.css|triggle-pwa\.css|living-concepts\.css|quiet-reader\.css|reader-pin\.css|focus-navigation\.css)$/.test(file) && !change.binary) {
-    const domains = ['smoke', 'pages', 'shared-ui', 'shared-math', 'shared-diagrams', ...ALL_G9, 'g9-all', ...ALL_G10, 'g10-all'];
+    const domains = ['smoke', 'pages', 'shared-ui', 'shared-math', 'shared-diagrams', ...ALL_G10, 'g10-all'];
     if (file === 'site/assets/home-studio.css' || file === 'site/assets/discovery.css' || file === 'site/assets/app.css') {
       domains.push('cloudflare-release', 'g12-build', 'g12-auth');
     }
@@ -526,23 +491,6 @@ function classifySingleFile(change, file, ctx) {
   };
 }
 
-function detectG9Chapter(file) {
-  if (/^site\/(?:assets\/(?:set-language-journey\.js|set-venn-figures\.js)|data\/(?:set-language-path\.js|g9-textbook-activities\.js|textbook-exercises\/g9-ch1-|textbook-examples\/g9-ch1|why-step-g9-ex1-))/.test(file)) return 'g9-ch1';
-  if (/^site\/(?:assets\/(?:real-numbers-journey\.js|real-numbers-foundations\.js|real-number-line\.js)|data\/(?:real-numbers\/|textbook-examples\/g9-ch2))/.test(file)) return 'g9-ch2';
-  if (/^site\/(?:assets\/g9-algebra-concepts\.(?:js|css)|data\/(?:g9-algebra-chapter\.js|textbook-exercises\/g9-ch3-|textbook-examples\/g9-ch3|why-step-g9-(?:ex3-|ch3-)))/.test(file)) return 'g9-ch3';
-  if (/^site\/(?:assets\/g9-geometry-constructions\.js|data\/(?:g9-geometry-concepts\.js|textbook-exercises\/g9-ch4-|textbook-examples\/g9-ch4))/.test(file)) return 'g9-ch4';
-  if (/^site\/(?:assets\/g9-ch5-coordinate-figures\.js|data\/(?:g9-coordinates-concepts\.js|g9-ch5-distance-concept\.js|textbook-exercises\/g9-ch5-|textbook-examples\/g9-ch5|why-step-g9-ch5-))/.test(file)) return 'g9-ch5';
-  if (/^site\/data\/(?:g9-trigonometry-concepts\.js|textbook-exercises\/g9-ch6-|textbook-examples\/g9-ch6)/.test(file)) return 'g9-ch6';
-  if (/^site\/(?:assets\/(?:g9-mensuration-concepts\.css|g9-mensuration-remaining\.js)|data\/(?:g9-mensuration-chapter\.js|g9-mensuration-remaining\.js|textbook-exercises\/g9-ch7-|textbook-examples\/g9-ch7))/.test(file)) return 'g9-ch7';
-  if (/^site\/(?:assets\/(?:g9-statistics-concepts\.(?:js|css)|g9-ch8-practice-figure\.js)|data\/(?:g9-statistics-concepts\.js|textbook-exercises\/g9-ch8-|textbook-examples\/g9-ch8))/.test(file)) return 'g9-ch8';
-  if (/^site\/(?:assets\/(?:g9-probability-concepts\.(?:js|css)|probability-spinner\.js)|data\/(?:g9-probability-chapter\.js|textbook-exercises\/g9-ch9-|textbook-examples\/g9-ch9))/.test(file)) return 'g9-ch9';
-  const docBatch = /^docs\/curriculum\/grade-9\/(?:batches\/g9-ch([1-9])|tests\/ex([1-9])-|chapters\/ch([1-9]))/.exec(file);
-  if (docBatch) return 'g9-ch' + (docBatch[1] || docBatch[2] || docBatch[3]);
-  const fidelity = /^site\/data\/textbook-fidelity\/g9-ch([1-9])/.exec(file);
-  if (fidelity) return 'g9-ch' + fidelity[1];
-  return null;
-}
-
 function detectG10Chapter(file) {
   if (/^site\/data\/(?:class-10-chapter-1\.js|class-10-ex1-1-2025\.js|g10-relations-concepts\.js|math-layout\/g10-ch1-|textbook-exercises\/g10-ch1-|textbook-examples\/g10-ch1)/.test(file)) return 'g10-ch1';
   if (/^site\/(?:assets\/g10-ch2-|data\/(?:g10-ch2-|g10-frontier-numbers-hints\.js|textbook-exercises\/g10-ch2-|textbook-examples\/g10-ch2|why-step-g10-ex2-))/.test(file)) return 'g10-ch2';
@@ -629,13 +577,11 @@ function classifyV2(changes, options = {}) {
     domains.add('g12-auth');
   }
 
-  // If multiple distinct chapters across G9/G10 are touched simultaneously, escalate to Integration.
-  const g9ChaptersTouched = [...domains].filter(d => /^g9-ch\d+$/.test(d));
+  // If multiple distinct chapters in G10 are touched simultaneously, escalate to Integration.
   const g10ChaptersTouched = [...domains].filter(d => /^g10-ch\d+$/.test(d));
-  if (tier === 'Precision' && ((g9ChaptersTouched.length > 0 && g10ChaptersTouched.length > 0) ||
-      g9ChaptersTouched.length > 2 || g10ChaptersTouched.length > 2)) {
+  if (tier === 'Precision' && g10ChaptersTouched.length > 2) {
     tier = 'Integration';
-    reasons.add('Multiple chapters/grades modified simultaneously; escalated to Integration.');
+    reasons.add('Multiple chapters modified simultaneously; escalated to Integration.');
   }
 
   if (unresolved.size) {
@@ -725,7 +671,6 @@ module.exports = {
   DIAGRAMGUARD_CHAPTERS,
   G12_COPIED_SITE_ASSETS,
   classifyV2,
-  detectG9Chapter,
   detectG10Chapter,
   detectG12Chapter,
   indexCacheQueryOnly,

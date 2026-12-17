@@ -33,10 +33,10 @@
  const ui=k=>dictionary[lang][k]||dictionary.en[k]||k;
  const chapterRelease=window.TriggleStudentRelease;
  const classes=chapterRelease?window.TRIGGLE_CLASSES:window.TrigglePrepareStudentRecords(window);
- // Public student routes are restricted until the revised higher-grade syllabus arrives.
- const publicGrade=g=>Number(g)===9||Number(g)===10;
+ // Public student routes are restricted to Grade 10 (Grade 12 is served via g12-preview).
+ const publicGrade=g=>Number(g)===10;
  const androidRelease=window.SamacheerAndroidRelease;
- const restrictedRoute=p=>(p.has('class')&&!publicGrade(p.get('class')))||/^g1[12]-/.test(p.get('chapter')||'')||/^(?:c1[12]|g1[12])-/.test(p.get('question')||'');
+ const restrictedRoute=p=>(p.has('class')&&!publicGrade(p.get('class')))||/^g(?:9|1[12])-/.test(p.get('chapter')||'')||/^(?:c(?:9|1[12])|g(?:9|1[12]))-/.test(p.get('question')||'');
  const curriculum=window.TRIGGLE_CURRICULUM;
  if(!curriculum?.grades)throw Error('Missing curriculum metadata');
  const chaptersByGrade=new Map(curriculum.grades.map(row=>{
@@ -53,15 +53,15 @@
    const lookup=chaptersByGrade.get(grade);
    return lookup?.legacy.get(item.id)||lookup?.numbers.get(String(item.chapter));
  };
- const isGrade9Example=item=>Number(item?.classNum)===9&&item?.kind==='textbook-example';
- const isWorkedExample=item=>(Number(item?.classNum)===9||Number(item?.classNum)===10)&&(item?.kind==='textbook-example'||(Number(item?.classNum)===10&&/^\s*Example\b/i.test(item?.label?.en||'')));
+ const isGrade9Example=()=>false;
+ const isWorkedExample=item=>Number(item?.classNum)===10&&(item?.kind==='textbook-example'||/^\s*Example\b/i.test(item?.label?.en||''));
  const itemsByChapter=new WeakMap();
  const chapterItems=chapter=>{
    if(!itemsByChapter.has(chapter)){
      const ids=new Set([...(chapter.legacyQuestionIds||[]),...(chapter.textbookQuestionIds||[])]);
      itemsByChapter.set(chapter,classes[grade].items.filter(item=>ids.has(item.id)||
        (grade===10&&Number(chapter.number)===1&&String(item.chapter)==='1'&&item.kind==='textbook')||
-       ((grade===9||grade===10)&&String(item.chapter)===String(chapter.number)&&item.kind==='textbook-example')));
+       (grade===10&&String(item.chapter)===String(chapter.number)&&item.kind==='textbook-example')));
    }
    return itemsByChapter.get(chapter);
  };
@@ -74,12 +74,12 @@
  const url=new URL(location.href);
  if(restrictedRoute(url.searchParams)){history.replaceState(null,'',location.pathname);url.search='';}
  const requested=Number(url.searchParams.get('class'));
- let grade=publicGrade(requested)&&classes[requested]?requested:9;
+ let grade=publicGrade(requested)&&classes[requested]?requested:10;
  let current=classes[grade].items.find(x=>x.id===url.searchParams.get('question'))||classes[grade].items.find(x=>x.id===lastByGrade[grade])||classes[grade].items[0];
  let chapterOverview=url.searchParams.has('question')?null:chapterList().find(c=>c.id===url.searchParams.get('chapter'))||null;
  let homeView=!url.searchParams.has('class')&&!url.searchParams.has('question')&&!url.searchParams.has('chapter');
  let classIndex=!homeView&&!url.searchParams.has('question')&&!url.searchParams.has('chapter');
- const practicePair=sourceId=>(grade===9?window.TriggleG9IndependentPractice:window.TriggleG10IndependentPractice)?.[sourceId];
+ const practicePair=sourceId=>window.TriggleG10IndependentPractice?.[sourceId];
  const practiceItem=id=>classes[grade].items.find(item=>item.id===id&&item.q?.en&&item.q?.ta);
  const practiceFromRoute=params=>{
    const pair=practicePair(params.get('practiceFrom'));
@@ -361,7 +361,7 @@
    const options=[];
    const chapterPicker=type==='chapter';
    if(type==='class'){
-     [9,10].forEach(g=>options.push({title:ui('class')+' '+g,meta:classes[g].items.length+' '+ui('lessons'),active:g===grade,choose:()=>changeGrade(g)}));
+     [10].forEach(g=>options.push({title:ui('class')+' '+g,meta:classes[g].items.length+' '+ui('lessons'),active:g===grade,choose:()=>changeGrade(g)}));
    }else if(chapterPicker){
      const selectedId=selectedChapter()?.id;
      for(const c of chapterList()){
@@ -428,7 +428,7 @@
    trigger.focus({preventScroll:true});
    dialog.showModal();
  }
- function renderGrades(){const data=[{num:9,icon:'◈'},{num:10,icon:'◈'}];
+ function renderGrades(){const data=[{num:10,icon:'◈'}];
   for(const type of ['side','dock']){
    const where=$(type==='side'?'sideClasses':'classDock');where.replaceChildren();
    for(const g of data){const b=document.createElement('button');b.type='button';b.className=type==='side'?'side-grade':'dock-grade';b.classList.toggle('active',!homeView&&grade===g.num);b.setAttribute('aria-pressed',String(!homeView&&grade===g.num));b.setAttribute('aria-label',ui('class')+' '+g.num);b.innerHTML=type==='side'?'<span>'+ui('class')+'</span><b>'+g.num+'</b>':'<strong>'+g.num+'</strong><span>'+ui('class')+'</span>';b.addEventListener('click',()=>changeGrade(g.num));where.append(b);}
@@ -1416,7 +1416,7 @@
   if(e.target.matches('input,textarea,select,button')||e.target.closest('.triggle-tex,.triggle-table-wrap')||$('figureDialog').open||chapterOverview||drawerOpen||e.altKey||e.metaKey||e.ctrlKey)return;
   if(e.key==='ArrowRight'){e.preventDefault();navMove(1)}else if(e.key==='ArrowLeft'){e.preventDefault();navMove(-1)}
  });
- window.addEventListener('popstate',()=>{if(window.TriggleStudy?.restore())return;let p=new URL(location.href).searchParams;if(androidRelease?.isExcludedRoute(new URL(location.href))){history.replaceState(null,'',androidRelease.homeUrl(new URL(location.href),location.href));p=new URL(location.href).searchParams;}else if(restrictedRoute(p)){history.replaceState(null,'',location.pathname);p=new URL(location.href).searchParams;}const g=Number(p.get('class'));grade=publicGrade(g)&&classes[g]?g:9;current=classes[grade].items.find(x=>x.id===p.get('question'))||classes[grade].items.find(x=>x.id===lastByGrade[grade])||classes[grade].items[0];homeView=!p.has('class')&&!p.has('chapter')&&!p.has('question');classIndex=!homeView&&!p.has('chapter')&&!p.has('question');chapterOverview=p.has('question')?null:chapterList().find(c=>c.id===p.get('chapter'))||null;chapterSection=chapterOverview&&validSections.has(p.get('section'))?p.get('section'):null;conceptIndex=chapterSection==='concepts'&&/^\d+$/.test(p.get('concept')||'')?Number(p.get('concept')):null;
+ window.addEventListener('popstate',()=>{if(window.TriggleStudy?.restore())return;let p=new URL(location.href).searchParams;if(androidRelease?.isExcludedRoute(new URL(location.href))){history.replaceState(null,'',androidRelease.homeUrl(new URL(location.href),location.href));p=new URL(location.href).searchParams;}else if(restrictedRoute(p)){history.replaceState(null,'',location.pathname);p=new URL(location.href).searchParams;}const g=Number(p.get('class'));grade=publicGrade(g)&&classes[g]?g:10;current=classes[grade].items.find(x=>x.id===p.get('question'))||classes[grade].items.find(x=>x.id===lastByGrade[grade])||classes[grade].items[0];homeView=!p.has('class')&&!p.has('chapter')&&!p.has('question');classIndex=!homeView&&!p.has('chapter')&&!p.has('question');chapterOverview=p.has('question')?null:chapterList().find(c=>c.id===p.get('chapter'))||null;chapterSection=chapterOverview&&validSections.has(p.get('section'))?p.get('section'):null;conceptIndex=chapterSection==='concepts'&&/^\d+$/.test(p.get('concept')||'')?Number(p.get('concept')):null;
   practice=openPractice(practiceFromRoute(p));
   $('search').value='';render();closeDrawer();resetScroll()});
  mobile.addEventListener('change',syncDrawer);remember();updateUrl(true);render();

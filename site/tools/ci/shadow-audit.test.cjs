@@ -10,7 +10,7 @@ function fixture() {
   const ctx = {sha: '1'.repeat(40), runId: '100', attempt: 1,
     event: 'pull_request', repository: 'vigneswaranmba20-afk/Triggle'};
   const plan = createPlan(ctx, {baseline: {sha: '2'.repeat(40), runId: '99', attempt: 1}, history: []}, 'web', {
-    diffChanges: () => [{status: 'M', paths: ['site/assets/real-numbers-journey.js'],
+    diffChanges: () => [{status: 'M', paths: ['site/data/g10-ch2-concepts.js'],
       fromMode: '100644', toMode: '100644', binary: false}],
     resolveTree: () => '3'.repeat(40), toolchainFingerprint: '4'.repeat(64), v2Mode: 'shadow',
   });

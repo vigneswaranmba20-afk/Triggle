@@ -434,8 +434,8 @@ async function runBrowserChecks(worker) {
         await g9Keep.put('./keep', new Response('g9-g10-safe'));
       });
 
-      // Verify Grade 9 & 10 cards + Grade 12 Development in progress card.
-      assert.equal(await page.locator('.discover-grade-grid [data-grade]').count(), 2);
+      // Verify Grade 10 card + Grade 12 card.
+      assert.equal(await page.locator('.discover-grade-grid [data-grade]').count(), 1);
       const g12Card = page.locator('.g12-preview-entry');
       await g12Card.waitFor({ state: 'visible' });
       const cardText = await g12Card.innerText();

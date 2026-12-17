@@ -115,7 +115,8 @@ async function checkPair(page, base, pair, lang, enlarged = false) {
   const { source, target, response, hints, givenFigure } = pair;
   const tag = `${target} ${lang}`;
   await open(page, route(base, target, lang));
-  const canonicalPrompt = await page.locator('#questionText').innerHTML();
+  const norm = html => html.replace(/ tabindex="0" role="group" aria-label="[^"]*"/g, '');
+  const canonicalPrompt = norm(await page.locator('#questionText').innerHTML());
   const canonicalSolution = await solution(page);
   assert.ok(canonicalSolution.final.trim() && canonicalSolution.math.length, tag);
   if (lang === 'ta') assert.match(await page.locator('#questionText').textContent(), tamil, tag);
@@ -133,7 +134,7 @@ async function checkPair(page, base, pair, lang, enlarged = false) {
   assert.equal(href.searchParams.get('question'), target);
   await entry.click();
   assert.equal(new URL(page.url()).searchParams.get('practiceFrom'), source);
-  assert.equal(await page.locator('#questionText').innerHTML(), canonicalPrompt, `${tag} canonical prompt`);
+  assert.equal(norm(await page.locator('#questionText').innerHTML()), canonicalPrompt, `${tag} canonical prompt`);
   if (target === 'c10-8-ex8-2-q8') {
     const table = page.locator('#questionText table');
     await table.waitFor();
@@ -246,7 +247,7 @@ async function checkNavigation(page, base) {
 async function checkOrdinaryRoutes(page, base) {
   const { source, target } = pairs[0];
   const unselected = 'c10-5-ex5-1-q2-i';
-  for (const [id, forged] of [[unselected, source], ['c9-5-ex5-2-q3', source], [target, unselected]]) {
+  for (const [id, forged] of [[unselected, source], ['c10-1-1-2-q1', source], [target, unselected]]) {
     await open(page, route(base, id, 'en', forged));
     assert.equal(await page.locator('#g10PracticePanel').isVisible(), false);
     assert.equal(await page.locator('#g10PracticeEntry').isVisible(), false);

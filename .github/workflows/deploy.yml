@@ -98,7 +98,6 @@ jobs:
           set -euo pipefail
           BASE="https://vigneswaranmba20-afk.github.io/Triggle/site"
           # Compare bytes of the published learning content as well as the shell.
-          # A successful HTML/SW check alone cannot detect stale Grade 9 maths.
           files=(
             index.html
             service-worker.js
@@ -108,9 +107,6 @@ jobs:
             icons/icon-512-v2.png
             icons/icon-192-maskable.png
             icons/icon-512-maskable.png
-            data/class-9.js
-            data/textbook-exercises/g9-ch6-ex6-4-q2-q3-en.js
-            data/g9-clear-math.js
             data/textbook-exercises/g10-ch7-ex7-4.js
             data/textbook-exercises/g10-ch7-ex7-5.js
             data/textbook-exercises/g10-ch7-unit7.js

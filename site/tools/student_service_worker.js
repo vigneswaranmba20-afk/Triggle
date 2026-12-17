@@ -78,7 +78,8 @@ async function examResource(request, key) {
 
 function pageChapter(address) {
   const query = new URL(address).searchParams;
-  const grade = query.get('class') === '10' ? 10 : 9;
+  if (query.has('class') && query.get('class') !== '10') return null;
+  const grade = 10;
   const chapter = query.has('question')
     ? release.ids[grade][query.get('question')]
     : query.get('chapter');

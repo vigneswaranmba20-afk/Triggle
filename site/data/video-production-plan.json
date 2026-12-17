@@ -23,26 +23,6 @@
       "showButtonWhenMissing": false
     },
     {
-      "questionId": "c9-exercise-6-1-q9",
-      "class": 9,
-      "chapter": "6",
-      "exercise": "6.1",
-      "question": "Exercise 6.1 · Q9",
-      "questionText": "The diagram has AD=9, DB=16, CD=12, AC=15 and BC=20. Prove θ+φ=90°, show ∠ACB=90°, and find sinα, cosβ and tanφ.",
-      "title": {
-        "en": "Two linked triangles and complementary angles",
-        "ta": "A larger triangle formed by two smaller ones"
-      },
-      "priority": "P1",
-      "whyVideo": "Two linked triangles and complementary angles",
-      "visualStoryboard": "Build the labelled triangles from the stated lengths; connect common sides and mark why the two acute angles sum to 90°.",
-      "language": "en",
-      "video": "./videos/triggle-class9-ex6-1-q9.mp4",
-      "downloadAllowed": true,
-      "status": "planned",
-      "showButtonWhenMissing": false
-    },
-    {
       "questionId": "c10-6-6-3-9",
       "class": 10,
       "chapter": "6",
@@ -143,46 +123,6 @@
       "showButtonWhenMissing": false
     },
     {
-      "questionId": "c9-exercise-6-1-q10",
-      "class": 9,
-      "chapter": "6",
-      "exercise": "6.1",
-      "question": "Exercise 6.1 · Q10",
-      "questionText": "A kite string initially measures 25 m and reaches a height of 5 m. The same straight line is extended another 10 m. Find the final vertical height.",
-      "title": {
-        "en": "Extended kite string and height",
-        "ta": "Kite height after extending the string"
-      },
-      "priority": "P2",
-      "whyVideo": "Extended kite string and height",
-      "visualStoryboard": "Show the initial triangle with 25 m string and 5 m height, then extend the same straight line by 10 m while preserving the angle to find the new height.",
-      "language": "en",
-      "video": "./videos/triggle-class9-ex6-1-q10.mp4",
-      "downloadAllowed": true,
-      "status": "planned",
-      "showButtonWhenMissing": false
-    },
-    {
-      "questionId": "c9-example-6-2",
-      "class": 9,
-      "chapter": "6",
-      "exercise": "6.2",
-      "question": "Example 6.2",
-      "questionText": "In a right triangle, the side opposite θ is 7 and the hypotenuse is 25. Find all six ratios at θ.",
-      "title": {
-        "en": "Where all six trigonometric ratios come from",
-        "ta": "Use Pythagoras before finding six ratios"
-      },
-      "priority": "P2",
-      "whyVideo": "Where all six trigonometric ratios come from",
-      "visualStoryboard": "Reveal the 7–24–25 triangle, derive the missing side using Pythagoras, label opposite/adjacent/hypotenuse and compare reciprocal ratios.",
-      "language": "en",
-      "video": "./videos/triggle-class9-example6-2.mp4",
-      "downloadAllowed": true,
-      "status": "planned",
-      "showButtonWhenMissing": false
-    },
-    {
       "questionId": "c10-6-6-2-6",
       "class": 10,
       "chapter": "6",
@@ -258,26 +198,6 @@
       "visualStoryboard": "Follow sine through successive π multiples and select the 21 integer angles from −10π to 10π.",
       "language": "en",
       "video": "./videos/triggle-class12-ex4-1-q1-i.mp4",
-      "downloadAllowed": true,
-      "status": "planned",
-      "showButtonWhenMissing": false
-    },
-    {
-      "questionId": "c9-exercise-6-5-q9",
-      "class": 9,
-      "chapter": "6",
-      "exercise": "6.5",
-      "question": "Exercise 6.5 · Q9",
-      "questionText": "Evaluate tan1° × tan2° × ... × tan89°.",
-      "title": {
-        "en": "The paired tangent product 1° through 89°",
-        "ta": "Pairing tangent values from 1° to 89°"
-      },
-      "priority": "P2",
-      "whyVideo": "The paired tangent product 1° through 89°",
-      "visualStoryboard": "Pair tangent values of complementary angles so every pair multiplies to 1, with tan45° at the center.",
-      "language": "en",
-      "video": "./videos/triggle-class9-ex6-5-q9.mp4",
       "downloadAllowed": true,
       "status": "planned",
       "showButtonWhenMissing": false

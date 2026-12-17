@@ -32,7 +32,7 @@ test('acceptance scenarios preserve mandatory consumers and replay the actual mi
   assert.equal(report.failedScenarioCount, 0);
   assert.equal(process.env.GIT_NO_LAZY_FETCH, priorLazyFetch, 'Validation leaked its Git setting');
   const ids = new Set(report.scenarios.map(row => row.id));
-  for (const required of ['docs', 'g9-sets', 'g9-real-numbers', 'g10-ch2', 'g10-exercise',
+  for (const required of ['docs', 'g10-ch2', 'g10-exercise',
     'g10-examples', 'g12-ch6', 'g12-examples', 'g12-difficulty', 'math-icons', 'shared-css',
     'shared-navigation', 'shared-diagram-engine', 'katex-vendor', 'g12-reader', 'g12-infinity',
     'exam-papers', 'media-manifest', 'sw-revision', 'sw-semantic', 'firestore', 'ci-workflow',

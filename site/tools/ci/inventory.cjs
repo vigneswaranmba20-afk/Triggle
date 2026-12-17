@@ -14,7 +14,6 @@ const reviewed = require('./audited-tasks.json');
 const {inspectTaskSources} = require('./source-consumers.cjs');
 const sourceEvidence = inspectTaskSources(tasks, root);
 
-const ALL_G9 = ['g9-ch1', 'g9-ch2', 'g9-ch3', 'g9-ch4', 'g9-ch5', 'g9-ch6', 'g9-ch7', 'g9-ch8', 'g9-ch9'];
 const ALL_G10 = ['g10-ch1', 'g10-ch2', 'g10-ch3', 'g10-ch4', 'g10-ch5', 'g10-ch6', 'g10-ch7', 'g10-ch8'];
 const ALL_G12 = Array.from({length: 12}, (_, i) => 'g12-ch' + (i + 1));
 
@@ -26,16 +25,16 @@ const EXPLICIT = {
   'node site/tools/validate_curriculum.cjs': {
     purpose: 'Validate canonical curriculum schema, IDs, and grade/chapter metadata integrity',
     domains: ['smoke', 'shared-ui'],
-    grades: [9, 10, 11, 12], chapters: [...ALL_G9, ...ALL_G10, ...ALL_G12],
+    grades: [10, 11, 12], chapters: [...ALL_G10, ...ALL_G12],
     shared: ['curriculum', 'navigation'], security: false, math: true,
     reuseEligible: false, // Always runs fresh on main as part of mandatory release sanity
-    directDeps: ['site/data/curriculum.js', 'site/data/curriculum.schema.json', 'site/data/class-9.js', 'site/data/class-10.js'],
+    directDeps: ['site/data/curriculum.js', 'site/data/curriculum.schema.json', 'site/data/class-10.js'],
     transitiveDeps: ['site/index.html', 'site/data/'],
   },
   'node site/tools/check_site.cjs': {
     purpose: 'Verify site HTML, script/CSS references, service-worker assets, and syntax integrity',
     domains: ['smoke', 'shared-ui'],
-    grades: [9, 10], chapters: [...ALL_G9, ...ALL_G10],
+    grades: [10], chapters: [...ALL_G10],
     shared: ['shell', 'offline', 'navigation'], security: true, math: false,
     reuseEligible: false, // Always runs fresh on main as part of mandatory release sanity
     directDeps: ['site/index.html', 'site/service-worker.js', 'site/manifest.webmanifest'],
@@ -44,7 +43,7 @@ const EXPLICIT = {
   'node site/tools/test_speedguard.cjs': {
     purpose: 'Static performance budget, asset weight, and bundle hygiene checks',
     domains: ['smoke', 'shared-ui'],
-    grades: [9, 10], chapters: [],
+    grades: [10], chapters: [],
     shared: ['shell', 'performance'], security: false, math: false,
     directDeps: ['site/index.html', 'site/assets/'],
     transitiveDeps: ['site/'],
@@ -52,7 +51,7 @@ const EXPLICIT = {
   'node site/tools/test_speedguard.cjs --browser': {
     purpose: 'Browser startup performance, render budget, and shell load check',
     domains: ['smoke', 'shared-ui'],
-    grades: [9, 10], chapters: ['g9-ch9'],
+    grades: [10], chapters: [],
     shared: ['shell', 'performance', 'navigation'], security: false, math: false,
     directDeps: ['site/index.html', 'site/assets/app.js', 'site/assets/discovery.js'],
     transitiveDeps: ['site/assets/', 'site/data/'],
@@ -60,16 +59,32 @@ const EXPLICIT = {
   'node site/tools/test_project_status.cjs': {
     purpose: 'Verify generated project-status.json matches source fingerprints with no private data leaks',
     domains: ['smoke', 'shared-ui'],
-    grades: [9, 10, 11, 12], chapters: [...ALL_G9, ...ALL_G10, 'g12-ch1'],
+    grades: [10, 11, 12], chapters: [...ALL_G10, 'g12-ch1'],
     shared: ['curriculum', 'metadata'], security: true, math: false,
     reuseEligible: false, // Always runs fresh on main as part of mandatory release sanity
     directDeps: ['site/data/project-status.json', 'site/data/deployment-status.json', 'site/index.html', 'docs/aegis/CURRICULUM_COMPLETION_LEDGER.json'],
     transitiveDeps: ['site/data/', 'docs/curriculum/', 'docs/exam-intelligence/'],
   },
+  'node site/tools/test_grade9_retirement_browser.cjs': {
+    purpose: 'Verify Grade 9 is absent from homepage and retired routes redirect cleanly',
+    domains: ['smoke', 'shared-ui'],
+    grades: [10, 12], chapters: [],
+    shared: ['shell', 'navigation'], security: false, math: false,
+    directDeps: ['site/index.html', 'site/assets/discovery.js', 'site/assets/app.js', 'site/grades.html', 'site/class9-classic.html', 'site/revision/revision.js'],
+    transitiveDeps: ['site/data/curriculum.js'],
+  },
+  'node site/tools/test_phase2_pilot.cjs': {
+    purpose: 'Verify Phase 2 interactive lab pilot and Grade 10/12 educational metadata',
+    domains: ['g10-ch1', 'shared-ui'],
+    grades: [10, 12], chapters: ['g10-ch1'],
+    shared: ['phase2-lab', 'bilingual'], security: false, math: true,
+    directDeps: ['site/assets/phase2-lab.js', 'site/data/curriculum.js'],
+    transitiveDeps: ['site/assets/', 'site/data/'],
+  },
   'node site/tools/test_video_coming_soon.cjs': {
     purpose: 'Enforce global disabled video feature-flag and coming-soon policy across student UI',
     domains: ['smoke', 'media'],
-    grades: [9, 10], chapters: [],
+    grades: [10], chapters: [],
     shared: ['video-flag', 'shell'], security: true, math: false,
     directDeps: ['site/index.html', 'site/assets/visual-lessons.js', 'site/data/video-lessons.json'],
     transitiveDeps: ['site/video-lessons/'],
@@ -77,7 +92,7 @@ const EXPLICIT = {
   'pages-staged': {
     purpose: 'Build GitHub Pages student release, verify source/staged parity across all 17 G9/G10 chapters (EN/TA), offline SW, Grade 12 isolation, and pages-manifest checksums',
     domains: ['smoke', 'pages'],
-    grades: [9, 10, 12], chapters: [...ALL_G9, ...ALL_G10],
+    grades: [10, 12], chapters: [...ALL_G10],
     shared: ['release-build', 'offline', 'navigation', 'bilingual', 'g12-isolation'], security: true, math: true,
     reuseEligible: false, // Must ALWAYS execute fresh on push to main to build & sign the release artifact
     directDeps: ['site/tools/build_student_release.cjs', 'site/tools/student_service_worker.js', 'site/tools/ci/release-manifest.py', 'development/g12/production.env'],
@@ -86,7 +101,7 @@ const EXPLICIT = {
   'npm run test:security': {
     purpose: 'Firestore security rules emulator suite verifying teacher-data isolation and least-privilege rules',
     domains: ['security', 'teacher-portal'],
-    grades: [9, 10, 12], chapters: [],
+    grades: [10, 12], chapters: [],
     shared: ['firestore-security', 'teacher-data-protection'], security: true, math: false,
     reuseEligible: false, // Always runs fresh on main as a mandatory security gate
     directDeps: ['teacher-review/firestore.rules', 'teacher-review/firebase.json', 'site/tools/test_teacher_security.cjs'],
@@ -95,29 +110,13 @@ const EXPLICIT = {
   'node tools/test_launchpad_android.cjs': {
     purpose: 'Android Launchpad identity, manifest security, minimal permissions, 16KB page alignment, no keystores, and Ed25519 curriculum sync verification',
     domains: ['android', 'shared-ui'],
-    grades: [9, 10], chapters: [],
+    grades: [10], chapters: [],
     shared: ['android', 'curriculum-sync'], security: true, math: true,
     directDeps: ['capacitor.config.json', 'android/release-version.json', 'android/app/build.gradle', 'android/app/src/main/AndroidManifest.xml', 'site/assets/android-release-policy.js', 'site/assets/curriculum-sync.js', 'site/assets/discovery.js', 'site/index.html'],
     transitiveDeps: ['site/tools/build_curriculum_sync.cjs', 'site/tools/adapt_cloudflare_release.py', 'site/privacy.html', 'site/error.html'],
   },
 
   // --- Shared UI, navigation, accessibility, themes, migration, SEO ---
-  'node site/tools/test_g9_compact_concepts.cjs': {
-    purpose: 'Verify shared concept-shell contracts, Sets and Real Numbers navigation, and Living Concepts integration',
-    domains: ['shared-ui', 'g9-ch1', 'g9-ch2'],
-    grades: [9], chapters: ['g9-ch1', 'g9-ch2'],
-    shared: ['navigation', 'css', 'mobile', 'interactive-lab'], security: false, math: true,
-    directDeps: ['site/assets/chapter-hub.css', 'site/assets/set-language-journey.js', 'site/assets/real-numbers-journey.js', 'site/assets/living-concepts.js', 'site/assets/living-concepts.css', 'site/index.html'],
-    transitiveDeps: ['site/assets/app.js'],
-  },
-  'node site/tools/test_g9_ch9_complete_content.cjs': {
-    purpose: 'Verify Grade 9 probability content and its shared textbook-activity catalogue',
-    domains: ['g9-ch1', 'g9-ch9'],
-    grades: [9], chapters: ['g9-ch1', 'g9-ch9'],
-    shared: ['textbook-fidelity', 'bilingual'], security: false, math: true,
-    directDeps: ['site/data/g9-textbook-activities.js', 'site/data/g9-probability-chapter.js', 'site/data/textbook-exercises/g9-ch9-'],
-    transitiveDeps: ['site/data/class-9.js', 'site/data/curriculum.js'],
-  },
   'node site/tools/test_trace_gp_fola_v2_release.cjs': {
     purpose: 'Verify Grade 10 GP concept video metadata, immutable media URL, index revision and offline cache milestone',
     domains: ['media', 'g10-ch2', 'shared-ui'],
@@ -128,80 +127,80 @@ const EXPLICIT = {
   },
   'node site/tools/test_curriculum_ui.cjs': {
     purpose: 'End-to-end browser verification of class/chapter/section navigation, bilingual EN/TA UI, search, history Back/Forward, and lesson rendering',
-    domains: ['shared-ui', 'g9-all', 'g10-all', 'g9-ch1', 'g9-ch2', 'g9-ch3', 'g9-ch6', 'g10-ch1', 'g10-ch3', 'g10-ch8'],
-    grades: [9, 10, 12], chapters: ['g9-ch1', 'g9-ch2', 'g9-ch3', 'g9-ch6', 'g10-ch1', 'g10-ch3', 'g10-ch8', 'g12-ch1'],
+    domains: ['shared-ui', 'g10-all', 'g10-ch1', 'g10-ch3', 'g10-ch8'],
+    grades: [10, 12], chapters: ['g10-ch1', 'g10-ch3', 'g10-ch8', 'g12-ch1'],
     shared: ['navigation', 'bilingual', 'search', 'shell', 'progress'], security: false, math: true,
     directDeps: ['site/index.html', 'site/assets/app.js', 'site/assets/discovery.js', 'site/assets/chapter-hub.js', 'site/data/curriculum.js'],
     transitiveDeps: ['site/assets/', 'site/data/'],
   },
   'node site/tools/test_chroma_browser.cjs': {
     purpose: 'CHROMA accessibility contrast (>=3:1 control borders, >=4.5:1 text) and semantic feedback verification across mobile/desktop views',
-    domains: ['shared-ui', 'g9-all', 'g10-all', 'g9-ch1', 'g9-ch2'],
-    grades: [9, 10], chapters: ['g9-ch1', 'g9-ch2'],
+    domains: ['shared-ui', 'g10-all'],
+    grades: [10], chapters: [],
     shared: ['accessibility', 'contrast', 'css', 'shell'], security: false, math: false,
     directDeps: ['site/index.html', 'site/assets/app.css', 'site/assets/zen-reader.css', 'site/assets/chapter-hub.css', 'site/assets/home-studio.css'],
     transitiveDeps: ['site/assets/'],
   },
   'node site/tools/test_ver_glyph_browser.cjs': {
     purpose: 'VER icon glyph rendering, touch targets, and visual identity checks across home and chapters',
-    domains: ['shared-ui', 'g9-ch1', 'g9-ch3'],
-    grades: [9, 10], chapters: ['g9-ch1', 'g9-ch3'],
+    domains: ['shared-ui'],
+    grades: [10], chapters: [],
     shared: ['icons', 'accessibility', 'css'], security: false, math: false,
     directDeps: ['site/assets/ver-glyph.js', 'site/assets/ver-glyph.css', 'site/index.html'],
     transitiveDeps: ['site/assets/app.js', 'site/assets/discovery.js'],
   },
   'node site/tools/test_selection_dialogs_browser.cjs': {
     purpose: 'Question/chapter picker modal dialogs, keyboard focus, and mobile selection ergonomics',
-    domains: ['shared-ui', 'g9-ch3', 'g10-ch1'],
-    grades: [9, 10], chapters: ['g9-ch3', 'g10-ch1'],
+    domains: ['shared-ui', 'g10-ch1'],
+    grades: [10], chapters: ['g10-ch1'],
     shared: ['navigation', 'dialogs', 'accessibility'], security: false, math: false,
     directDeps: ['site/assets/app.js', 'site/index.html', 'site/assets/app.css'],
     transitiveDeps: ['site/assets/'],
   },
   'node site/tools/test_launchguard_migration_browser.cjs': {
     purpose: 'Verify student saved-progress localStorage migration, history state preservation, and offline resilience',
-    domains: ['shared-ui', 'g9-ch1', 'g9-ch2', 'g9-ch3', 'g10-ch6'],
-    grades: [9, 10], chapters: ['g9-ch1', 'g9-ch2', 'g9-ch3', 'g10-ch6'],
+    domains: ['shared-ui', 'g10-ch6'],
+    grades: [10], chapters: ['g10-ch6'],
     shared: ['progress', 'offline', 'navigation'], security: false, math: false,
     directDeps: ['site/assets/app.js', 'site/service-worker.js', 'site/index.html'],
     transitiveDeps: ['site/assets/triggle-pwa.js'],
   },
   'node site/tools/test_zen_study_parity_browser.cjs': {
     purpose: 'Verify Zen forest-green reader CSS and study parity across Grades 9 and 10',
-    domains: ['shared-ui', 'g9-all', 'g10-all', 'g9-ch2', 'g10-ch2'],
-    grades: [9, 10], chapters: ['g9-ch2', 'g10-ch2'],
+    domains: ['shared-ui', 'g10-all', 'g10-ch2'],
+    grades: [10], chapters: ['g10-ch2'],
     shared: ['css', 'accessibility', 'study-ui'], security: false, math: true,
     directDeps: ['site/assets/zen-reader.css', 'site/assets/study-ui-parity.css', 'site/assets/socrates-study.js', 'site/assets/socrates-study.css'],
     transitiveDeps: ['site/index.html', 'site/assets/app.js'],
   },
   'node site/tools/test_exercise_direct_browser.cjs': {
     purpose: 'Verify direct exercise deep links, section switching, and question rendering across G9/G10',
-    domains: ['shared-ui', 'g9-all', 'g10-all'],
-    grades: [9, 10], chapters: ['g9-ch1', 'g9-ch2', 'g9-ch3', 'g9-ch6', 'g9-ch9', 'g10-ch2', 'g10-ch3', 'g10-ch4', 'g10-ch6', 'g10-ch8'],
+    domains: ['shared-ui', 'g10-all'],
+    grades: [10], chapters: ['g10-ch2', 'g10-ch3', 'g10-ch4', 'g10-ch6', 'g10-ch8'],
     shared: ['navigation', 'deep-links', 'bilingual'], security: false, math: true,
     directDeps: ['site/assets/app.js', 'site/assets/chapter-hub.js', 'site/index.html'],
     transitiveDeps: ['site/data/'],
   },
   'node site/tools/test_quiet_reader_browser.cjs': {
     purpose: 'Verify adaptive quiet-reader scroll/header behavior on mobile viewports',
-    domains: ['shared-ui', 'g9-ch1', 'g9-ch9'],
-    grades: [9, 10], chapters: ['g9-ch1', 'g9-ch9'],
+    domains: ['shared-ui'],
+    grades: [10], chapters: [],
     shared: ['shell', 'css', 'mobile'], security: false, math: false,
     directDeps: ['site/assets/quiet-reader.js', 'site/assets/quiet-reader.css', 'site/assets/reader-pin.css'],
     transitiveDeps: ['site/index.html'],
   },
   'node site/tools/test_sticky_example_layout_browser.cjs': {
     purpose: 'Verify reader question header pinning and no worked-example leakage in student view',
-    domains: ['shared-ui', 'g9-ch9'],
-    grades: [9, 10], chapters: ['g9-ch9'],
+    domains: ['shared-ui'],
+    grades: [10], chapters: [],
     shared: ['shell', 'css'], security: false, math: false,
     directDeps: ['site/assets/reader-pin.css', 'site/assets/worked-example-display.js', 'site/index.html'],
     transitiveDeps: ['site/assets/app.js'],
   },
   'node site/tools/test_paper_indigo_theme_browser.cjs': {
     purpose: 'Verify warm paper palette, typography, and theme token contrast across G9/G10',
-    domains: ['shared-ui', 'g9-ch1', 'g9-ch2', 'g10-ch1'],
-    grades: [9, 10], chapters: ['g9-ch1', 'g9-ch2', 'g10-ch1'],
+    domains: ['shared-ui', 'g10-ch1'],
+    grades: [10], chapters: ['g10-ch1'],
     shared: ['css', 'theme', 'accessibility'], security: false, math: false,
     directDeps: ['site/assets/paper-indigo.css', 'site/assets/bond-light.css', 'site/assets/app.css'],
     transitiveDeps: ['site/index.html'],
@@ -209,7 +208,7 @@ const EXPLICIT = {
   'node site/tools/test_lighthouse_seo.cjs': {
     purpose: 'Verify canonical URLs, hreflang EN/TA metadata, manifest, JSON-LD, and SEO compliance',
     domains: ['shared-ui'],
-    grades: [9, 10, 12], chapters: ['g10-ch1', 'g12-ch1'],
+    grades: [10, 12], chapters: ['g10-ch1', 'g12-ch1'],
     shared: ['seo', 'shell', 'bilingual'], security: false, math: false,
     directDeps: ['site/index.html', 'site/manifest.webmanifest', 'robots.txt', 'index.html'],
     transitiveDeps: ['site/assets/discovery.js'],
@@ -217,7 +216,7 @@ const EXPLICIT = {
   'node site/tools/test_curriculum_bulk_browser.cjs': {
     purpose: 'Verify curriculum bulk integration renders cleanly in browser',
     domains: ['shared-ui', 'g10-ch2'],
-    grades: [9, 10], chapters: ['g10-ch2'],
+    grades: [10], chapters: ['g10-ch2'],
     shared: ['curriculum', 'shell'], security: false, math: true,
     directDeps: ['site/tools/curriculum_bulk.cjs', 'site/index.html'],
     transitiveDeps: ['site/data/'],
@@ -226,16 +225,16 @@ const EXPLICIT = {
   // --- Shared diagrams (DiagramGuard) ---
   'node site/tools/test_diagramguard_browser.cjs': {
     purpose: 'Chromium DiagramGuard SVG collision, overlap, label clarity, and clipping audit across G9/G10 diagram chapters',
-    domains: ['shared-diagrams', 'g9-ch2', 'g9-ch5', 'g9-ch6', 'g9-ch7', 'g10-ch3', 'g10-ch4', 'g10-ch5', 'g10-ch6', 'g10-ch8'],
-    grades: [9, 10], chapters: ['g9-ch2', 'g9-ch5', 'g9-ch6', 'g9-ch7', 'g10-ch3', 'g10-ch4', 'g10-ch5', 'g10-ch6', 'g10-ch8'],
+    domains: ['shared-diagrams', 'g10-ch3', 'g10-ch4', 'g10-ch5', 'g10-ch6', 'g10-ch8'],
+    grades: [10], chapters: ['g10-ch3', 'g10-ch4', 'g10-ch5', 'g10-ch6', 'g10-ch8'],
     shared: ['diagrams', 'svg', 'bilingual', 'mobile'], security: false, math: true,
     directDeps: ['site/assets/diagramguard.js', 'site/assets/diagramguard.css', 'site/assets/diagramguard-coordinate-plot.js', 'site/assets/g10-ch4-diagramguard.js'],
     transitiveDeps: ['site/assets/diagrams.js', 'site/assets/concept-figures.js', 'site/data/'],
   },
   'node site/tools/test_diagramguard_browser.cjs --webkit': {
     purpose: 'WebKit DiagramGuard SVG collision, label placement, and clipping audit across G9/G10 diagram chapters',
-    domains: ['shared-diagrams', 'g9-ch2', 'g9-ch5', 'g9-ch6', 'g9-ch7', 'g10-ch3', 'g10-ch4', 'g10-ch5', 'g10-ch6', 'g10-ch8'],
-    grades: [9, 10], chapters: ['g9-ch2', 'g9-ch5', 'g9-ch6', 'g9-ch7', 'g10-ch3', 'g10-ch4', 'g10-ch5', 'g10-ch6', 'g10-ch8'],
+    domains: ['shared-diagrams', 'g10-ch3', 'g10-ch4', 'g10-ch5', 'g10-ch6', 'g10-ch8'],
+    grades: [10], chapters: ['g10-ch3', 'g10-ch4', 'g10-ch5', 'g10-ch6', 'g10-ch8'],
     shared: ['diagrams', 'svg', 'webkit', 'bilingual'], security: false, math: true,
     directDeps: ['site/assets/diagramguard.js', 'site/assets/diagramguard.css', 'site/assets/diagramguard-coordinate-plot.js', 'site/assets/g10-ch4-diagramguard.js'],
     transitiveDeps: ['site/assets/diagrams.js', 'site/assets/concept-figures.js', 'site/data/'],
@@ -287,15 +286,15 @@ const EXPLICIT = {
   'node site/tools/test_teacher_portal_loader.cjs': {
     purpose: 'Verify teacher portal module loading and public/private isolation',
     domains: ['teacher-portal', 'security'],
-    grades: [9, 10, 12], chapters: ['g9-ch1', 'g9-ch9', 'g10-ch2'],
+    grades: [10, 12], chapters: ['g10-ch2'],
     shared: ['teacher-portal'], security: true, math: false,
-    directDeps: ['site/teacher-review.html', 'site/assets/teacher-portal.js', 'site/data/teacher-portal-config.js', 'site/index.html', 'site/data/class-9.js', 'site/data/class-10.js', 'site/data/textbook-exercises/g9-ch1-ex1-1-view.js', 'site/data/textbook-exercises/g9-ch9-ex9-1-en.js'],
+    directDeps: ['site/teacher-review.html', 'site/assets/teacher-portal.js', 'site/data/teacher-portal-config.js', 'site/index.html', 'site/data/class-10.js'],
     transitiveDeps: ['site/assets/teacher-workflow.js', 'site/assets/teacher-inbox.js'],
   },
   'node site/tools/test_teacher_startup_browser.cjs': {
     purpose: 'Browser verification of teacher portal startup and auth gate',
     domains: ['teacher-portal'],
-    grades: [9, 10], chapters: [],
+    grades: [10], chapters: [],
     shared: ['teacher-portal'], security: true, math: false,
     directDeps: ['site/teacher-review.html', 'site/assets/teacher-portal.js', 'site/assets/teacher-portal.css'],
     transitiveDeps: ['site/service-worker.js'],
@@ -303,7 +302,7 @@ const EXPLICIT = {
   'node site/tools/test_dashboard_browser.cjs': {
     purpose: 'Browser verification of retired public dashboard redirect and isolation (Chromium)',
     domains: ['teacher-portal'],
-    grades: [9, 10], chapters: [],
+    grades: [10], chapters: [],
     shared: ['teacher-portal', 'navigation'], security: true, math: false,
     directDeps: ['site/dashboard/index.html', 'dashboard/index.html'],
     transitiveDeps: ['site/teacher-review.html'],
@@ -311,7 +310,7 @@ const EXPLICIT = {
   'node site/tools/test_dashboard_webkit.cjs': {
     purpose: 'Browser verification of retired public dashboard redirect and teacher flows (WebKit)',
     domains: ['teacher-portal'],
-    grades: [9, 10, 12], chapters: ['g12-ch1'],
+    grades: [10, 12], chapters: ['g12-ch1'],
     shared: ['teacher-portal', 'webkit', 'navigation'], security: true, math: false,
     directDeps: ['site/dashboard/index.html', 'site/teacher-review.html'],
     transitiveDeps: ['site/assets/teacher-portal.js'],
@@ -319,7 +318,7 @@ const EXPLICIT = {
   'node site/tools/test_teacher_workflow_browser.cjs': {
     purpose: 'Browser verification of teacher review workflow UI',
     domains: ['teacher-portal'],
-    grades: [9, 10, 12], chapters: ['g12-ch1'],
+    grades: [10, 12], chapters: ['g12-ch1'],
     shared: ['teacher-portal'], security: true, math: false,
     directDeps: ['site/teacher-review.html', 'site/assets/teacher-workflow.js', 'site/assets/teacher-portal.js'],
     transitiveDeps: ['site/assets/teacher-portal.css'],
@@ -362,16 +361,16 @@ const EXPLICIT = {
   // --- Cross-grade empirical catches ---
   'node site/tools/test_g10_worked_examples_browser.cjs': {
     purpose: 'Browser check for Grade 10 worked examples plus regression guard on Grade 9 Chapter 1 isolation',
-    domains: ['g10-all', 'g9-ch1'],
-    grades: [9, 10], chapters: ['g9-ch1', ...ALL_G10],
+    domains: ['g10-all'],
+    grades: [10], chapters: [...ALL_G10],
     shared: ['katex', 'bilingual', 'diagrams'], security: false, math: true,
     directDeps: ['site/data/textbook-examples/', 'site/assets/g10-worked-example-figures.js', 'site/assets/g10-worked-example-visuals.js', 'site/assets/g10-worked-example-plots.js'],
     transitiveDeps: ['site/index.html', 'site/assets/app.js'],
   },
   'node site/tools/test_af09_batch3_fixes.cjs': {
     purpose: 'Regression checks for AF-09 Batch 3 fixes across G10 Ch2-5 and G9 Ch9',
-    domains: ['g10-ch2', 'g10-ch3', 'g10-ch4', 'g10-ch5', 'g9-ch9', 'shared-math'],
-    grades: [9, 10], chapters: ['g9-ch9', 'g10-ch2', 'g10-ch3', 'g10-ch4', 'g10-ch5'],
+    domains: ['g10-ch2', 'g10-ch3', 'g10-ch4', 'g10-ch5', 'shared-math'],
+    grades: [10], chapters: ['g10-ch2', 'g10-ch3', 'g10-ch4', 'g10-ch5'],
     shared: ['katex', 'bilingual'], security: false, math: true,
     directDeps: ['site/data/textbook-exercises/', 'site/assets/math-notation.js'],
     transitiveDeps: ['site/data/'],
@@ -394,16 +393,16 @@ const EXPLICIT = {
   },
   'node site/tools/test_why_step_g10_browser.cjs': {
     purpose: 'Browser verification of Grade 10 Why-step explanations and non-leakage into Grade 9 Ch2',
-    domains: ['g10-all', 'g9-ch2'],
-    grades: [9, 10], chapters: ['g9-ch2', ...ALL_G10],
+    domains: ['g10-all'],
+    grades: [10], chapters: [...ALL_G10],
     shared: ['katex', 'bilingual'], security: false, math: true,
     directDeps: ['site/assets/why-step-g10.js', 'site/assets/why-step-g10.css', 'site/data/why-step-g10.js'],
     transitiveDeps: ['site/index.html', 'site/assets/app.js'],
   },
   'node site/tools/test_why_step_g10_coverage_browser.cjs': {
     purpose: 'Browser coverage sweep of Grade 10 Why-step explanations and Grade 9 Ch2 isolation',
-    domains: ['g10-all', 'g9-ch2'],
-    grades: [9, 10], chapters: ['g9-ch2', ...ALL_G10],
+    domains: ['g10-all'],
+    grades: [10], chapters: [...ALL_G10],
     shared: ['katex', 'bilingual'], security: false, math: true,
     directDeps: ['site/assets/why-step-g10.js', 'site/data/why-step-g10-coverage.js'],
     transitiveDeps: ['site/index.html', 'site/assets/app.js'],
@@ -411,7 +410,7 @@ const EXPLICIT = {
   'node site/tools/test_cloudflare_release_browser.cjs --local "$G12_STAGE"': {
     purpose: 'Browser verification of Cloudflare-adapted release, service-worker migration, offline fallback, and G9/G10/G12 routing',
     domains: ['g12-build', 'g12-reader', 'cloudflare-release'],
-    grades: [9, 10, 12], chapters: ['g9-ch3', 'g10-ch1', 'g10-ch3', 'g10-ch4', 'g10-ch6', 'g12-ch3'],
+    grades: [10, 12], chapters: ['g10-ch1', 'g10-ch3', 'g10-ch4', 'g10-ch6', 'g12-ch3'],
     shared: ['cloudflare', 'offline', 'navigation', 'bilingual'], security: true, math: false,
     directDeps: ['site/tools/adapt_cloudflare_release.py', 'site/tools/build_student_release.cjs', 'site/tools/student_service_worker.js', 'site/index.html'],
     transitiveDeps: ['site/', 'development/g12/'],
@@ -419,7 +418,7 @@ const EXPLICIT = {
   'python development/g12/test_home_entry.py "$G12_STAGE"': {
     purpose: 'Verify homepage Grade 9/10/12 tiles, Class 12 entry card, class switcher, and Chapter 1 reader routing',
     domains: ['g12-reader', 'g12-build', 'g12-all', 'cloudflare-release'],
-    grades: [9, 10, 12], chapters: ['g12-ch1'],
+    grades: [10, 12], chapters: ['g12-ch1'],
     shared: ['navigation', 'bilingual', 'home-entry'], security: true, math: false,
     directDeps: ['site/index.html', 'site/assets/discovery.js', 'site/assets/home-studio.css', 'development/g12/build.py', 'development/g12/production.env'],
     transitiveDeps: ['development/g12/'],
@@ -435,7 +434,7 @@ const EXPLICIT = {
   'g12-staged': {
     purpose: 'Stage Cloudflare student release with Grade 12 production bundle, adapt worker/routes, and check worker ES module syntax',
     domains: ['g12-build'],
-    grades: [9, 10, 12], chapters: ALL_G12,
+    grades: [10, 12], chapters: ALL_G12,
     shared: ['g12-build', 'cloudflare'], security: true, math: false,
     directDeps: ['development/g12/build.py', 'development/g12/production.env', 'site/tools/build_student_release.cjs', 'site/tools/adapt_cloudflare_release.py'],
     transitiveDeps: ['site/', 'development/g12/'],
@@ -655,7 +654,7 @@ function classifyG9G10CoreOrBrowser(task) {
     return {
       purpose: 'TRACE visual lesson, video provenance, Fola voice policy, and media safety verification',
       domains: task.domains.includes('media-render') ? ['media-render'] : ['media'],
-      grades: [9, 10], chapters: [],
+      grades: [10], chapters: [],
       shared: ['video-flag', 'media'], security: false, math: false,
       directDeps: ['site/data/video-lessons.json', 'site/assets/visual-lessons.js', 'site/video-factory/'],
       transitiveDeps: ['site/videos/', 'site/tools/trace_video_factory.py'],
@@ -666,7 +665,7 @@ function classifyG9G10CoreOrBrowser(task) {
     return {
       purpose: 'Curriculum bulk validation, TRACE intake/broker/reconcile/evidence pipeline, and schema tests',
       domains: ['shared-ui', 'shared-math'],
-      grades: [9, 10, 12], chapters: [],
+      grades: [10, 12], chapters: [],
       shared: ['curriculum', 'bulk-pipeline'], security: false, math: true,
       directDeps: ['site/tools/curriculum_bulk.cjs', 'site/tools/bulk/', 'docs/trace/'],
       transitiveDeps: ['site/data/'],
@@ -678,7 +677,7 @@ function classifyG9G10CoreOrBrowser(task) {
     return {
       purpose: 'Unit regression verification for shared navigation, reader layout, themes, and exercise-direct UX',
       domains: ['shared-ui'],
-      grades: [9, 10], chapters: [],
+      grades: [10], chapters: [],
       shared: ['navigation', 'shell', 'css'], security: false, math: false,
       directDeps: ['site/assets/app.js', 'site/assets/chapter-hub.js', 'site/index.html'],
       transitiveDeps: ['site/assets/'],
@@ -687,130 +686,11 @@ function classifyG9G10CoreOrBrowser(task) {
   if (/test_(?:math_notation|katex_notation|standard_solutions|exact_textbook_fidelity)\.cjs$/.test(id)) {
     return {
       purpose: 'Verify offline KaTeX rendering contract, standard exam solutions, and exact 2025 textbook fidelity records',
-      domains: ['shared-math', 'g9-all', 'g10-all'],
-      grades: [9, 10, 12], chapters: [...ALL_G9, ...ALL_G10],
+      domains: ['shared-math', 'g10-all'],
+      grades: [10, 12], chapters: [...ALL_G10],
       shared: ['katex', 'standard-solutions', 'textbook-fidelity'], security: false, math: true,
       directDeps: ['site/assets/math-notation.js', 'site/data/textbook-fidelity/', 'site/data/problem-difficulty.js'],
       transitiveDeps: ['site/assets/vendor/katex/', 'site/data/'],
-    };
-  }
-
-  // --- Grade 9 Chapter-specific ---
-  if (/test_(?:ch1_worked_examples|set_venn_figures|phase2_pilot|set_language_journey|g9_compact_concepts|g9_textbook_activities|textbook_ex1_1|g9_ch1_|g9_ex1_2|g9_venn_aud01|g9_cardinality_aud01|g9_adaptive_dock)|grade-9\/tests\/ex1-2/.test(id)) {
-    return {
-      purpose: 'Grade 9 Chapter 1 (Set Language) concepts, Venn diagrams, cardinality, textbook exercises, and mobile UI tests',
-      domains: ['g9-ch1'],
-      grades: [9], chapters: ['g9-ch1'],
-      shared: id.includes('_browser') ? ['bilingual', 'katex', 'diagrams', 'mobile'] : ['bilingual', 'textbook-fidelity'],
-      security: false, math: true,
-      directDeps: ['site/assets/set-language-journey.js', 'site/assets/set-venn-figures.js', 'site/data/set-language-path.js', 'site/data/textbook-exercises/g9-ch1-'],
-      transitiveDeps: ['site/assets/socrates-study.js', 'site/assets/zen-reader.css', 'site/data/class-9.js'],
-    };
-  }
-  if (/test_(?:g9_real_numbers|g9_ch2_|g9_real_source_pages|real_numbers_ch2|g9_rationalisation_teaching)|grade-9\/tests\/ex2-/.test(id)) {
-    return {
-      purpose: 'Grade 9 Chapter 2 (Real Numbers) mathematics, rationalisation, source pages, and interactive labs',
-      domains: ['g9-ch2'],
-      grades: [9], chapters: ['g9-ch2'],
-      shared: ['bilingual', 'katex', 'textbook-fidelity'], security: false, math: true,
-      directDeps: ['site/data/real-numbers/', 'site/assets/real-numbers-journey.js', 'site/assets/real-numbers-foundations.js', 'site/assets/real-number-line.js'],
-      transitiveDeps: ['site/data/class-9.js', 'site/data/g9-clear-math.js'],
-    };
-  }
-  if (/test_g9_(?:ex3_|algebra_concept|ch3_)|grade-9\/tests\/ex3-/.test(id)) {
-    return {
-      purpose: 'Grade 9 Chapter 3 (Algebra) concepts, exercises, source candidates, and mobile rendering',
-      domains: ['g9-ch3'],
-      grades: [9], chapters: ['g9-ch3'],
-      shared: id.includes('_browser') ? ['bilingual', 'katex', 'mobile'] : ['bilingual', 'textbook-fidelity'],
-      security: false, math: true,
-      directDeps: ['site/data/g9-algebra-chapter.js', 'site/assets/g9-algebra-concepts.js', 'site/data/textbook-exercises/g9-ch3-'],
-      transitiveDeps: ['site/data/g9-clear-math.js', 'site/data/why-step-g9-ch3-complete.js'],
-    };
-  }
-  if (/test_g9_geometry_/.test(id)) {
-    return {
-      purpose: 'Grade 9 Chapter 4 (Geometry) constructions, bilingual Tamil solutions, diagrams, and mobile rendering',
-      domains: ['g9-ch4'],
-      grades: [9], chapters: ['g9-ch4'],
-      shared: id.includes('_browser') ? ['bilingual', 'diagrams', 'mobile'] : ['bilingual', 'textbook-fidelity'],
-      security: false, math: true,
-      directDeps: ['site/data/g9-geometry-concepts.js', 'site/assets/g9-geometry-constructions.js', 'site/data/textbook-exercises/g9-ch4-'],
-      transitiveDeps: ['site/assets/grade9-ch4/', 'site/assets/g9-angle-exercise-figures.js'],
-    };
-  }
-  if (/test_g9_ch5_/.test(id)) {
-    return {
-      purpose: 'Grade 9 Chapter 5 (Coordinate Geometry) distance concept, coordinate figures, and exercises' + (id.includes('--webkit') ? ' (WebKit)' : ''),
-      domains: ['g9-ch5'],
-      grades: [9], chapters: ['g9-ch5'],
-      shared: id.includes('--webkit') ? ['diagrams', 'webkit', 'bilingual'] : ['diagrams', 'bilingual', 'katex'],
-      security: false, math: true,
-      directDeps: ['site/data/g9-coordinates-concepts.js', 'site/data/g9-ch5-distance-concept.js', 'site/assets/g9-ch5-coordinate-figures.js', 'site/data/textbook-exercises/g9-ch5-'],
-      transitiveDeps: ['site/assets/diagramguard-coordinate-plot.js', 'site/data/why-step-g9-ch5-complete.js'],
-    };
-  }
-  if (/test_g9_(?:ch6_|trigonometry_|aud14_|ex64_)/.test(id)) {
-    const chs = id.includes('ex64_q2_q3_stage') ? ['g9-ch6', 'g9-ch4'] : ['g9-ch6'];
-    return {
-      purpose: 'Grade 9 Chapter 6 (Trigonometry) concepts, four-figure tables, and MCQ/exercise fidelity',
-      domains: chs,
-      grades: [9], chapters: chs,
-      shared: ['bilingual', 'katex', 'textbook-fidelity'], security: false, math: true,
-      directDeps: ['site/data/g9-trigonometry-concepts.js', 'site/data/textbook-exercises/g9-ch6-'],
-      transitiveDeps: ['site/data/class-9.js', 'site/assets/g9-angle-exercise-figures.js'],
-    };
-  }
-  if (/test_g9_ch7_/.test(id)) {
-    return {
-      purpose: 'Grade 9 Chapter 7 (Mensuration) Heron formula concepts, exercises, and diagrams',
-      domains: ['g9-ch7'],
-      grades: [9], chapters: ['g9-ch7'],
-      shared: ['bilingual', 'katex', 'diagrams'], security: false, math: true,
-      directDeps: ['site/data/g9-mensuration-chapter.js', 'site/data/g9-mensuration-remaining.js', 'site/assets/g9-mensuration-remaining.js', 'site/data/textbook-exercises/g9-ch7-'],
-      transitiveDeps: ['site/assets/g9-mensuration-concepts.css'],
-    };
-  }
-  if (/test_g9_statistics_/.test(id)) {
-    return {
-      purpose: 'Grade 9 Chapter 8 (Statistics) concepts, tables, frontier math, and interactive browser lab',
-      domains: ['g9-ch8'],
-      grades: [9], chapters: ['g9-ch8'],
-      shared: ['bilingual', 'katex', 'interactive-lab'], security: false, math: true,
-      directDeps: ['site/data/g9-statistics-concepts.js', 'site/assets/g9-statistics-concepts.js', 'site/data/textbook-exercises/g9-ch8-'],
-      transitiveDeps: ['site/assets/g9-statistics-concepts.css', 'site/assets/g9-ch8-practice-figure.js'],
-    };
-  }
-  if (/test_g9_ch9_/.test(id)) {
-    return {
-      purpose: 'Grade 9 Chapter 9 (Probability) spinner lab, 2025 exercises, and bilingual browser verification',
-      domains: ['g9-ch9'],
-      grades: [9], chapters: ['g9-ch9'],
-      shared: ['bilingual', 'katex', 'interactive-lab'], security: false, math: true,
-      directDeps: ['site/data/g9-probability-chapter.js', 'site/assets/g9-probability-concepts.js', 'site/assets/probability-spinner.js', 'site/data/textbook-exercises/g9-ch9-'],
-      transitiveDeps: ['site/assets/g9-probability-concepts.css'],
-    };
-  }
-  if (/test_g9_english_bulk_20261109/.test(id)) {
-    return {
-      purpose: 'Grade 9 English bulk exercise verification across Chapters 3, 4, and 5',
-      domains: ['g9-ch3', 'g9-ch4', 'g9-ch5'],
-      grades: [9], chapters: ['g9-ch3', 'g9-ch4', 'g9-ch5'],
-      shared: ['textbook-fidelity'], security: false, math: true,
-      directDeps: ['site/data/g9-english-completeness-manifest.json', 'site/data/textbook-exercises/'],
-      transitiveDeps: ['site/data/class-9.js'],
-    };
-  }
-  // Grade 9 cross-chapter sweeps
-  if (/test_(?:g9_|why_step_g9)|build_g9_socrates/.test(id)) {
-    return {
-      purpose: 'Grade 9 cross-chapter mathematics, typography, KaTeX, concepts, SOCRATES, or bilingual sweep' + (id.includes('--webkit') ? ' (WebKit)' : ''),
-      domains: ['g9-all'],
-      grades: [9], chapters: ALL_G9,
-      shared: id.includes('--webkit') ? ['bilingual', 'katex', 'webkit', 'mobile'] : ['bilingual', 'katex', 'mobile'],
-      security: false, math: true,
-      directDeps: ['site/data/g9-clear-math.js', 'site/data/class-9.js', 'site/assets/g9-concept-lessons.js', 'site/assets/why-step-g9.js'],
-      transitiveDeps: ['site/data/', 'site/assets/'],
     };
   }
 
@@ -935,7 +815,7 @@ function buildEntry(task) {
   const spec = base || {
     purpose: 'Unaudited registered test (fail-closed retention across all runtime changes)',
     domains: ['shared-all'],
-    grades: [9, 10, 12],
+    grades: [10, 12],
     chapters: [],
     shared: ['unaudited-fail-closed'],
     security: true,
@@ -972,7 +852,6 @@ const inventoryById = new Map(inventory.map(entry => [entry.id, entry]));
 const inventoryDigest = createHash('sha256').update(JSON.stringify(inventory)).digest('hex');
 
 module.exports = {
-  ALL_G9,
   ALL_G10,
   ALL_G12,
   inventory,

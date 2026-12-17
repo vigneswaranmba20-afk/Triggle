@@ -11,7 +11,7 @@ assert.equal(manifest.lessons[0].video,'https://pub-ed71b86e97a64b428086e292b26f
 assert.equal(manifest.lessons[0].webm,'./videos/triggle-class12-ex4-1-q1-ii.webm');
 assert.equal(manifest.lessons[0].downloadAllowed,false);
 assert.equal(manifest.lessons[0].language,'en');
-assert.equal(plan.plans.length,15);
+assert.equal(plan.plans.length,11);
 assert.match(html,/id="visualLessonBtn"[^>]+aria-haspopup="dialog"/);
 assert.doesNotMatch(html,/id="vlInlinePanel"/,'Video must not expand inside the scrolled lesson');
 assert.doesNotMatch(html,/id="vlFullscreen"/,'There must be no redundant fullscreen button');

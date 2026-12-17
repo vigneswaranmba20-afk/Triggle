@@ -46,8 +46,8 @@ async function check(base,local){
         await page.goto(link('?class=10&chapter=g10-ch2&lang='+lang));
         const cards=page.locator('.review-card[aria-disabled=true]');
         await cards.first().waitFor();
-        assert.equal(await cards.count(),2);
-        assert.equal(await cards.locator('svg').count(),2);
+        assert.equal(await cards.count(),1);
+        assert.equal(await cards.locator('svg').count(),1);
         assert.equal(await cards.locator('a,button').count(),0);
         assert.equal(await page.locator('[data-grade],#lessonCard,.discover-grade[href]:not(.discover-grade-12)').count(),0);
         for(const label of await cards.locator('.home-chapter-count').allInnerTexts())

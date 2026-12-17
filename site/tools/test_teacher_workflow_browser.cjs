@@ -58,7 +58,7 @@ if(require.main===module){
   assert.equal(await page.evaluate(()=>window.__reviewHarness.privateReads),0,'No anonymous review reads');
   await page.evaluate(()=>{window.__reviewHarness.cancelPopup=true;});await page.locator('#google-login').click();await page.waitForFunction(()=>document.getElementById('message').textContent.includes('cancelled'));assert.equal(await page.locator('#google-login').isEnabled(),true);
   await page.evaluate(()=>{window.__reviewHarness.cancelPopup=false;});await page.locator('#google-login').click();
-  await page.waitForFunction(()=>document.body.dataset.startupState==='authorized');await page.waitForFunction(()=>document.getElementById('grade-select').options.length===4);
+  await page.waitForFunction(()=>document.body.dataset.startupState==='authorized');await page.waitForFunction(()=>document.getElementById('grade-select').options.length===3);
   await page.locator('#grade-select').selectOption('12');await page.waitForFunction(()=>document.getElementById('question-select').value.startsWith('g12-ch1'));
   await page.waitForFunction(()=>!document.getElementById('save-review').disabled);
   assert.ok(await page.locator('#question-text math').count()>0,'MathML matrices rendered in teacher view');
