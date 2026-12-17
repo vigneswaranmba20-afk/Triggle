@@ -1697,4 +1697,4 @@ Promise.all((publicReader?['questions.json']:['questions.json','glossary.json','
     }
   }
   return r.json();
-}))).then(([q,g,cg])=>{questions=q;glossary=g;ch2Glossary=cg;render();}).catch(()=>{root.textContent=T('Could not load chapter data. Reload to retry.','அத்தியாயத் தரவைத் திறக்க இயலவில்லை. மீண்டும் ஏற்றுக.');});
+}))).then(([q,g=[],cg=[]])=>{questions=q;glossary=g;ch2Glossary=cg;render();}).catch(()=>{root.textContent=T('Could not load chapter data. Reload to retry.','அத்தியாயத் தரவைத் திறக்க இயலவில்லை. மீண்டும் ஏற்றுக.');});

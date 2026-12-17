@@ -64,6 +64,8 @@ CHECK = r"""async ({id, expected, formulas, figure, held})=>{
   for(const element of main.querySelectorAll('.formula')){
     if(!element.clientWidth)continue;
     check(element.querySelector('.katex-html') && element.querySelector('math'),'KaTeX');
+    check(element.scrollHeight<=element.clientHeight,
+          'vertical equation scrollbar '+element.querySelector('annotation')?.textContent);
     check(element.scrollWidth<=element.clientWidth+1,
           'wide equation '+element.querySelector('annotation')?.textContent);
   }
