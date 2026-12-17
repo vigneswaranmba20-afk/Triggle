@@ -1,5 +1,6 @@
 """Chapter 2 Complex Numbers: Exercises 2.1 to 2.4 (2025 Tamil Nadu edition)."""
 from content import block as b, pair as p, textbook_item, textbook_source
+from edition2025.complex_exam import exam_steps
 
 
 EX21 = textbook_source('g12-ch2-ex2-1-2025.json')
@@ -77,17 +78,10 @@ def records():
           b("The sum is", "கூடுதல்", r"0")),
 
         ex21("4",
+          exam_steps('1-q4'),
           [
-              b("Reduce «i^{59}» using «59 = 4(14) + 3».", "«59 = 4(14) + 3» எனப் பிரித்து «i^{59}»-ஐக் காண்க.",
-                r"i^{59} = i^3 = -i"),
-              b("Compute its reciprocal and add.", "அதன் தலைகீழியைக் கண்டு கூட்டவும்.",
-                r"i^{59} + \frac{1}{i^{59}} = -i + \frac{1}{-i} = -i + i = 0")
-          ],
-          [
-              b("Notice «\\dfrac{1}{-i} = \\dfrac{i}{-i^2} = \\dfrac{i}{1} = i» because «-i \\cdot i = -i^2 = 1».",
-                "«-i \\cdot i = -i^2 = 1» என்பதால் «\\dfrac{1}{-i} = \\dfrac{i}{-i^2} = \\dfrac{i}{1} = i» ஆகும்."),
-              b("Common mistake: assuming «\\dfrac{1}{-i} = -i» instead of multiplying numerator and denominator by «i».",
-                "பொதுவான தவறு: தொகுதியையும் பகுதியையும் «i»-ஆல் பெருக்காமல் «\\dfrac{1}{-i} = -i» எனத் தவறாக எழுதுவது.")
+              b("Multiplying the denominator by «i» gives «(-i)i=1». Thus the two terms are opposites.",
+                "பகுதியை «i» ஆல் பெருக்கினால் «(-i)i=1» கிடைக்கும். எனவே இரு உறுப்புகளும் ஒன்றுக்கொன்று எதிரெண்கள்.")
           ],
           b("The simplified value is", "சுருக்கிய மதிப்பு", r"0")),
 
@@ -256,15 +250,7 @@ def records():
           }),
 
         ex22("3",
-          [
-              b("Since «x» and «y» are real, group the real and imaginary parts of each expression.", "«x», «y» ஆகியவை மெய்யெண்கள் எனக் கொண்டு, இரு கோவைகளிலும் மெய்ப்பகுதியையும் கற்பனைப் பகுதியையும் தனித்தனியே பிரிக்கவும்.",
-                r"\begin{aligned} z_1 &= (3x - 2y + 5) + i(-x + y + 2) \\ z_2 &= (2x - y + 3) + i(2y + 2) \end{aligned}"),
-              b("Equate corresponding real and imaginary parts and solve the linear system.",
-                "மெய் மற்றும் கற்பனைப் பகுதிகளைச் சமப்படுத்தி நேரிய சமன்பாட்டுத் தொகுப்பைத் தீர்க்கவும்.",
-                r"\begin{aligned} 3x - 2y + 5 = 2x - y + 3 &\implies x - y = -2 \\ -x + y + 2 = 2y + 2 &\implies -x - y = 0 \implies y = -x \end{aligned}"),
-              b("Substitute «y = -x» into «x - y = -2».", "«y = -x» என்பதை «x - y = -2»-ல் பிரதியிடவும்.",
-                r"2x = -2 \implies x = -1,\quad y = 1")
-          ],
+          exam_steps('2-q3'),
           [
               b("Two complex numbers are equal if and only if their real parts are equal AND their imaginary parts are equal (because «1» and «i» are linearly independent over «\\mathbb{R}»).",
                 "«\\mathbb{R}» இன் மீது «1», «i» நேரியல் சார்பற்றவை. எனவே மெய்ப்பகுதிகளையும் கற்பனைப் பகுதிகளையும் தனித்தனியே சமப்படுத்தலாம்."),
@@ -306,10 +292,7 @@ def records():
           b("Verified: both sides equal «-60 - 20i»", "நிறுவப்பட்டது: இரு பக்கங்களும் «-60 - 20i»-க்குச் சமம்", r"\begin{aligned}(z_1z_2)z_3&=z_1(z_2z_3)\\&=-60 - 20i\end{aligned}")),
 
         ex23("2-i",
-          [
-              b("Compute LHS and RHS.", "இடப்பக்கம் மற்றும் வலப்பக்கத்தைக் கணக்கிடுக.",
-                r"\begin{aligned} \text{LHS} &= 3\bigl(-7i + (5 + 4i)\bigr) = 3(5 - 3i) = 15 - 9i \\ \text{RHS} &= 3(-7i) + 3(5 + 4i) = -21i + 15 + 12i = 15 - 9i \end{aligned}")
-          ],
+          exam_steps('3-q2-i'),
           [
               b("This checks the left distributive property for the three given numbers.",
                 "கொடுக்கப்பட்ட மூன்று எண்களுக்கும் இடது பங்கீட்டுப் பண்பு பொருந்துவதை இக்கணக்கீடு சரிபார்க்கிறது."),
@@ -477,11 +460,7 @@ def records():
           b("Rectangular form", "செவ்வக வடிவம்", r"\frac{1}{2}(7 - i)")),
 
         ex24("5-i",
-          [
-              b("Let «z = x + iy» with «x, y \\in \\mathbb{R}», so «\\bar{z} = x - iy».",
-                "«z = x + iy» («x, y \\in \\mathbb{R}») எனில் «\\bar{z} = x - iy» ஆகும்.",
-                r"\begin{aligned} z = \bar{z} &\iff x + iy = x - iy \\ &\iff 2iy = 0 \\ &\iff y = 0 \iff z = x \in \mathbb{R} \end{aligned}")
-          ],
+          exam_steps('4-q5-i'),
           [
               b("Geometrically, «\\bar{z}» is the reflection of «z» across the real axis; a point equals its own reflection if and only if it lies on the mirror (the real axis).",
                 "வடிவியலாக, «\\bar{z}» என்பது மெய் அச்சைப் பொறுத்த «z»-ன் பிரதிபலிப்பு; ஒரு புள்ளி மெய் அச்சில் இருந்தால் மட்டுமே அதன் பிரதிபலிப்பிற்குச் சமமாக இருக்கும்."),
@@ -491,70 +470,40 @@ def records():
           b("Proved: «z \\in \\mathbb{R} \\iff z = \\bar{z}»", "நிறுவப்பட்டது: «z \\in \\mathbb{R} \\iff z = \\bar{z}»", r"z \in \mathbb{R} \iff z = \bar{z}")),
 
         ex24("5-ii",
-          [
-              b("Let «z = x + iy» and «\\bar{z} = x - iy».", "«z = x + iy» மற்றும் «\\bar{z} = x - iy» என்க.",
-                r"\begin{aligned} \frac{z + \bar{z}}{2} &= \frac{(x + iy) + (x - iy)}{2} = \frac{2x}{2} = x = \operatorname{Re}(z) \\ \frac{z - \bar{z}}{2i} &= \frac{(x + iy) - (x - iy)}{2i} = \frac{2iy}{2i} = y = \operatorname{Im}(z) \end{aligned}")
-          ],
+          exam_steps('4-q5-ii'),
           [
               b("These identities let us extract real and imaginary parts algebraically without splitting «z» into «x + iy».",
                 "இச்சூத்திரங்கள் «z»-ஐ «x + iy» எனப் பிரிக்காமலேயே மெய் மற்றும் கற்பனைப் பகுதிகளைக் காண உதவுகின்றன."),
               b("Common mistake: dividing «z - \\bar{z}» by «2» instead of «2i», which leaves an extra «i».",
                 "«z - \\bar{z}» ஐ «2i» க்குப் பதிலாக «2» ஆல் வகுத்தால் கூடுதலாக «i» எஞ்சும்.")
           ],
-          b("Proved both identities", "இரு பண்புகளும் நிறுவப்பட்டன", r"\operatorname{Re}(z)=\frac{z+\bar{z}}{2},\quad \operatorname{Im}(z)=\frac{z-\bar{z}}{2i}")),
+          b("Proved both identities", "இரு பண்புகளும் நிறுவப்பட்டன", r"\operatorname{Re}(z)=\dfrac{z+\bar{z}}{2}", r"\operatorname{Im}(z)=\dfrac{z-\bar{z}}{2i}")),
 
         ex24("6-i",
+          exam_steps('4-q6-i'),
           [
-              b("Write «\\sqrt{3} + i» in polar form and apply De Moivre's theorem.",
-                "«\\sqrt{3} + i»-ஐத் துருவ வடிவில் எழுதி டி மாய்வரின் தேற்றத்தைப் பயன்படுத்துக.",
-                r"\begin{aligned} \sqrt{3} + i &= 2\left(\cos\frac{\pi}{6} + i\sin\frac{\pi}{6}\right) \\ (\sqrt{3} + i)^n &= 2^n\left(\cos\frac{n\pi}{6} + i\sin\frac{n\pi}{6}\right) \end{aligned}"),
-              b("For this to be real, the imaginary part must vanish: «\\sin\\frac{n\\pi}{6} = 0».",
-                "இது மெய் எண்ணாக இருக்க «\\sin\\frac{n\\pi}{6} = 0» ஆக வேண்டும்.",
-                r"\frac{n\pi}{6} = k\pi \implies n = 6k,\quad k\in\mathbb{Z}"),
-              b("Since «n>0», the least allowed integer «k» is 1, giving «n=6».",
-                "«n>0» என்பதால் அனுமதிக்கப்படும் மீச்சிறு முழு எண் «k=1». எனவே «n=6».")
-          ],
-          [
-              b("Verification by direct powers: «(\\sqrt{3}+i)^2 = 2+2i\\sqrt{3}», «(\\sqrt{3}+i)^3 = 8i», so «(\\sqrt{3}+i)^6 = (8i)^2 = -64 \\in \\mathbb{R}».",
-                "நேரடியாகச் சரிபார்க்க. «(\\sqrt{3}+i)^2 = 2+2i\\sqrt{3}», «(\\sqrt{3}+i)^3 = 8i». ஆகவே «(\\sqrt{3}+i)^6 = (8i)^2 = -64 \\in \\mathbb{R}»."),
-              b("Notice at «n=6», the value is negative real («-64»); it is still a real number!",
-                "«n=6»-ல் மதிப்பு குறை மெய்யெண் («-64») ஆனாலும் அது ஒரு மெய்யெண்ணே.")
+              b("A number is real when its imaginary part is zero. At the first five powers the coefficient of «i» is nonzero. At the sixth power the angle is «\\pi», so the point lies on the negative real axis.",
+                "கற்பனைப் பகுதி பூச்சியமாக இருந்தால் கலப்பெண் மெய்யெண் ஆகும். முதல் ஐந்து அடுக்குகளிலும் «i» இன் கெழு பூச்சியமல்ல. ஆறாம் அடுக்கில் கோணம் «\\pi» என்பதால் புள்ளி மெய் அச்சின் எதிர்மப் பகுதியில் அமையும்.")
           ],
           b("The least positive integer is", "மீச்சிறு மிகை முழு எண்", r"n = 6")),
 
         ex24("6-ii",
+          exam_steps('4-q6-ii'),
           [
-              b("From «(\\sqrt{3} + i)^n = 2^n\\left(\\cos\\frac{n\\pi}{6} + i\\sin\\frac{n\\pi}{6}\\right)», set the real part to 0.",
-                "«(\\sqrt{3} + i)^n = 2^n\\left(\\cos\\frac{n\\pi}{6} + i\\sin\\frac{n\\pi}{6}\\right)»-ல் மெய்ப்பகுதியை 0 ஆக்குக.",
-                r"\begin{aligned}\cos\frac{n\pi}{6} = 0&\implies \frac{n\pi}{6} = (2k+1)\frac{\pi}{2} \\ &\implies n = 3(2k+1),\quad k\in\mathbb{Z}\end{aligned}"),
-              b("For «n>0», the least allowed integer «k» is 0, giving «n=3». The modulus «2^n>0» ensures the resulting imaginary number is nonzero.",
-                "«n>0» என்பதால் அனுமதிக்கப்படும் மீச்சிறு முழு எண் «k=0». எனவே «n=3». மட்டு «2^n>0» என்பதால் கிடைக்கும் கற்பனை எண் பூச்சியமற்றது.")
-          ],
-          [
-              b("Verification: «(\\sqrt{3}+i)^3 = 3\\sqrt{3} + 9i + 3\\sqrt{3}i^2 + i^3 = 8i», which is purely imaginary.",
-                "சரிபார்ப்பு: «(\\sqrt{3}+i)^3 = 3\\sqrt{3} + 9i + 3\\sqrt{3}i^2 + i^3 = 8i», இது முழுவதும் கற்பனை எண் ஆகும்."),
-              b("Each increase of «n» by 1 rotates the complex number by «30^\\circ»; 3 steps reach «90^\\circ» (imaginary axis), 6 steps reach «180^\\circ» (real axis).",
-                "«n»-ஐ 1 அதிகரிக்கும்போது கோணம் «30^\\circ» சுழலும்; 3 படிகளில் «90^\\circ» (கற்பனை அச்சு), 6 படிகளில் «180^\\circ» (மெய் அச்சு).")
+              b("A purely imaginary number has zero real part. The first two powers have positive real parts. At the third power the angle reaches «\\dfrac{\\pi}{2}», so the point lies on the imaginary axis.",
+                "முழுவதும் கற்பனை எண்ணின் மெய்ப்பகுதி பூச்சியம். முதல் இரு அடுக்குகளின் மெய்ப்பகுதிகள் நேர்மம். மூன்றாம் அடுக்கில் கோணம் «\\dfrac{\\pi}{2}» ஆவதால் புள்ளி கற்பனை அச்சில் அமையும்.",
+                r'w^3=(2+2\sqrt3\,i)(\sqrt3+i)',
+                r'=2\sqrt3+2i+6i-2\sqrt3=8i')
           ],
           b("The least positive integer is", "மீச்சிறு மிகை முழு எண்", r"n = 3")),
 
         ex24("7-i",
+          exam_steps('4-q7-i'),
           [
-              b("Let «z = (2 + i\\sqrt{3})^{10} - (2 - i\\sqrt{3})^{10}» and take its conjugate using «\\overline{w^n} = (\\overline{w})^n».",
-                "«z = (2 + i\\sqrt{3})^{10} - (2 - i\\sqrt{3})^{10}» என்க. «\\overline{w^n} = (\\overline{w})^n» பண்பைப் பயன்படுத்தி «\\bar{z}» காண்க.",
-                r"\begin{aligned} \bar{z} &= \overline{(2 + i\sqrt{3})^{10} - (2 - i\sqrt{3})^{10}} \\ &= (\overline{2 + i\sqrt{3}})^{10} - (\overline{2 - i\sqrt{3}})^{10} \\ &= (2 - i\sqrt{3})^{10} - (2 + i\sqrt{3})^{10} = -z \end{aligned}"),
-              b("Since «\\bar{z} = -z», «z» is purely imaginary.", "«\\bar{z} = -z» என்பதால் «z» முழுவதும் கற்பனை எண் ஆகும்.")
+              b("Subtracting a conjugate cancels the real terms and doubles the imaginary term. No expansion of the powers is needed.",
+                "ஒரு கலப்பெண்ணிலிருந்து அதன் இணையைக் கழித்தால் மெய் உறுப்புகள் நீங்கி கற்பனை உறுப்பு இரட்டிப்பாகும். அடுக்குகளை விரிக்க வேண்டியதில்லை.")
           ],
-          [
-              b("Using conjugate properties avoids expanding 10th powers completely!",
-                "இணைக் கலப்பெண் பண்புகளைப் பயன்படுத்துவதால் 10-ஆம் அடுக்கை விரிக்க வேண்டிய அவசியம் இல்லை."),
-              b("To verify that the imaginary part is nonzero, square the first base and expand its fifth power. The even powers of the imaginary term are real. The odd powers give the stated imaginary part. Subtracting the conjugate doubles it.",
-                "கற்பனைப் பகுதி பூச்சியமற்றது என்பதைச் சரிபார்க்க, முதல் அடிமானத்தை வர்க்கப்படுத்தி அதன் ஐந்தாம் அடுக்கை விரிவுபடுத்துக. கற்பனை உறுப்பின் இரட்டைப்படை அடுக்குகள் மெய்ப்பகுதியைத் தரும். ஒற்றைப்படை அடுக்குகள் கீழுள்ள கற்பனைப் பகுதியைத் தரும். இணைக் கலப்பெண்ணைக் கழிக்கும்போது அது இரட்டிப்பாகிறது.",
-                r"(2+i\sqrt3)^2=1+4i\sqrt3",
-                r"\operatorname{Im}\bigl((1+4i\sqrt3)^5\bigr)=7316\sqrt3",
-                r"z=14632i\sqrt3")
-          ],
-          b("Shown: «\\bar{z} = -z», hence purely imaginary", "நிறுவப்பட்டது: «\\bar{z} = -z», எனவே முழுவதும் கற்பனை", r"\bar{z} = -z")),
+          b("The difference is purely imaginary.", "வேறுபாடு முழுவதும் கற்பனை எண்.", r"\overline{Z}=-Z,\quad \operatorname{Re}(Z)=0")),
 
         ex24("7-ii",
           [

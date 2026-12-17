@@ -81,6 +81,12 @@ def textbook_holds(rows):
     for qid in ("g12-ch7-ex7.10-q5", "g12-ch11-ex11.6-q11"):
         if qid in questions:
             holds.setdefault(qid, "reviewed_unlisted_solution")
+    # Exercise 1.8 Q22 has two proven roots in the printed interval. This
+    # exception applies only while the canonical bilingual key is exactly [2, 4].
+    q22 = "g12-ch1-ex1.8-q22"
+    row = questions.get(q22, {})
+    if row.get("correct") == [2, 4] and not row.get("correctByLanguage") and not row.get("assessmentHold"):
+        holds.pop(q22, None)
     return holds
 
 

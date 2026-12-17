@@ -122,7 +122,7 @@ def check(url, screenshots, axe=None):
             "concept": data["textbookMeta"].get(item["id"], {}).get("concept"),
             "options": [f"{item['id']}-source-{i+1}" for i in range(len(item["options"]))],
             "correct": f"{item['id']}-source-{item['correct'][0]}",
-        } for item in textbook if item.get("options") and item["id"] not in held]
+        } for item in textbook if item.get("options") and (item["exercise"] == "1.8" or item["id"] not in held)]
         counts = {chapter: sum(item["chapter"] == chapter for item in bank) for chapter in range(1, 13)}
 
         # Restore a genuine v1 shape with a nonzero cursor and interleaved question order.
@@ -431,7 +431,9 @@ def check(url, screenshots, axe=None):
                         if chapter == 1:
                             page.screenshot(path=screenshots / f"after-settings-{lang}-390.png")
                             page.locator(".study-source-notes summary").click()
-                            expect(page.locator('a[href="#g12-ch1-ex1.8-q22"]')).to_be_visible()
+                            for qno in (1, 19):
+                                expect(page.locator(f'a[href="#g12-ch1-ex1.8-q{qno}"]')).to_be_visible()
+                            expect(page.locator('a[href="#g12-ch1-ex1.8-q22"]')).to_have_count(0)
                     if width == 320 and chapter == 1:
                         expect(page.locator(".study-setup-fallback")).to_be_visible()
                         expect(page.locator(".study-matrix")).not_to_be_visible()
@@ -448,7 +450,7 @@ def check(url, screenshots, axe=None):
                         layout(route + " navigator")
                         page.keyboard.press("Escape")
                         submit()
-                        result_counts(0, 0, counts[chapter])
+                        result_counts(0, 0, counts[chapter] - 2)
                         layout(route + " results")
                         page.evaluate("document.documentElement.style.removeProperty('font-size')")
                 for i in range(9):
@@ -469,7 +471,10 @@ def check(url, screenshots, axe=None):
         page.locator(".practice-filters summary").click()
         page.get_by_label("Question source").select_option("textbook")
         start()
-        assert_bank([item for item in bank if item["chapter"] == 1 and "-source-" in item["correct"]])
+        exercise = [item for item in bank if item["chapter"] == 1 and "-source-" in item["correct"]]
+        assert len(exercise) == 25
+        assert_bank(exercise)
+        navigate(21)
         page.evaluate("""() => {
             const next = document.querySelector('.practice-navigation > button:last-child');
             while (!document.querySelector('.practice-hint') && !next.disabled) next.click();

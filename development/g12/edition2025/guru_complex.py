@@ -46,23 +46,21 @@ def additions():
         add('4-q6-'+part, 1,
             "The point lies in the first quadrant. Divide each coordinate by the modulus to read the cosine and sine of its angle.",
             "புள்ளி முதல் கால்பகுதியில் உள்ளது. கோணத்தின் கோசைன், சைன் மதிப்புகளைப் பெற ஒவ்வோர் ஆயத்தொலைவையும் மட்டால் வகுக்க.",
-            r'|w|=\sqrt{(\sqrt3)^2+1^2}=2',
+            r'w=\sqrt3+i',r'|w|=\sqrt{(\sqrt3)^2+1^2}=2',
             r'\cos\alpha=\frac{\sqrt3}2,\quad\sin\alpha=\frac12',
             r'0<\alpha<\frac{\pi}2\ \Rightarrow\ \alpha=\frac{\pi}6')
     add('4-q7-i', 2,
-        "To check that the difference is nonzero, square twice, multiply by the base, then square once more. Conjugation reverses the sign of the imaginary part.",
-        "வித்தியாசம் பூச்சியமல்ல என உறுதிப்படுத்த இருமுறை வர்க்கமாக்கி, அடிமானத்தால் பெருக்கி, மீண்டும் வர்க்கமாக்குக. இணைக் கலப்பெண்ணில் கற்பனைப் பகுதியின் குறி மாறும்.",
-        r'a^2=1+4i\sqrt3,\quad a^4=-47+8i\sqrt3',
-        r'a^5=(-47+8i\sqrt3)(2+i\sqrt3)',
-        r'=-118-31i\sqrt3',
-        r'\operatorname{Im}(a^{10})=2(-118)(-31)\sqrt3',
-        r'=7316\sqrt3\ne0')
+        "Conjugate each term of the difference. Conjugating a product conjugates every factor, so the exponent stays the same.",
+        "வேறுபாட்டில் உள்ள ஒவ்வொரு உறுப்பின் இணையையும் காண்க. பெருக்கற்பலனின் இணை ஒவ்வொரு காரணியின் இணைகளின் பெருக்கற்பலன். எனவே அடுக்கு மாறாது.",
+        r'\overline{a-b}=\overline a-\overline b',
+        r'\overline{a^{10}}=(\overline a)^{10}',
+        r'\overline{2+i\sqrt3}=2-i\sqrt3')
     add('5-q7', 1,
         "Pair each conjugate with its matching factor in Q. The squared modulus replaces that pair, leaving the other two factors.",
         "ஒவ்வோர் இணைக் கலப்பெண்ணையும் Q-ல் அதற்குரிய காரணியுடன் சேர்க்க. அவ்விரண்டின் பெருக்கற்பலன் மட்டு வர்க்கம். மற்ற இரண்டு காரணிகளும் எஞ்சும்.",
         r'Q\bar z_3=|z_3|^2z_1z_2=9z_1z_2',
         r'Q\bar z_2=|z_2|^2z_1z_3=4z_1z_3',
-        r'Q\bar z_1=|z_1|^2z_2z_3=z_2z_3', at=3)
+        r'Q\bar z_1=|z_1|^2z_2z_3=z_2z_3', at=4)
     add('5-q8', 1,
         "The given positive area rules out the origin for z. The two sides from the vertex z + iz differ by multiplication by i. This rotates a nonzero vector through a right angle without changing its length, so either side is the height for the other.",
         "பரப்பளவு நேர்மம் என்பதால் z ஆதிப்புள்ளியாக இருக்க முடியாது. z + iz என்ற உச்சியிலிருந்து செல்லும் ஒரு பக்கத்தை i-ஆல் பெருக்க மற்றது கிடைக்கும். இப்பெருக்கல் நீளம் மாறாமல் செங்கோண அளவு சுழற்றுகிறது. எனவே ஒரு பக்கம் மற்றதற்குரிய உயரமாகும்.",
@@ -101,11 +99,13 @@ def additions():
         r'z=i\Rightarrow iz+1=-1+1=0',
         r'z=0\Rightarrow\frac{2z+1}{iz+1}=\frac11=1',at=2)
     add('7-q1-iv', 1,
-        "The numerator is in quadrant II with equal horizontal and vertical distances from the axes. The denominator lies on the unit circle.",
-        "தொகுதிக்குரிய புள்ளி இரண்டாம் கால்பகுதியில் அச்சுகளிலிருந்து சமத் தொலைவில் உள்ளது. பகுதிக்குரிய புள்ளி அலகு வட்டத்தில் உள்ளது.",
-        r'|i-1|=\sqrt{(-1)^2+1^2}=\sqrt2',
-        r'\arg(i-1)=\pi-\tfrac\pi4=\tfrac{3\pi}4',
-        r'\sqrt{\cos^2(\pi/3)+\sin^2(\pi/3)}=1')
+        "The distances from both axes are equal. Find the acute angle «\\alpha» with the negative real axis, then subtract it from a half-turn.",
+        "இரு அச்சுகளிலிருந்தும் தொலைவுகள் சமம். எதிர்ம மெய் அச்சுடன் அமையும் குறுங்கோணம் «\\alpha» ஐக் கண்டு அரைச் சுற்றிலிருந்து கழிக்க.",
+        r'\tan\alpha=\dfrac{1}{|-1|}=1\Rightarrow\alpha=\dfrac{\pi}{4}',at=1)
+    add('7-q1-iv', 3,
+        "The denominator lies on the unit circle by the Pythagorean identity.",
+        "பிதாகரஸ் முற்றொருமையின்படி பகுதிக்குரிய புள்ளி அலகு வட்டத்தில் உள்ளது.",
+        r'\cos^2\dfrac{\pi}{3}+\sin^2\dfrac{\pi}{3}=1')
     for part in ('i', 'ii'):
         add('7-q5-' + part, 2,
             "The given cosine and sine sums make the real and imaginary parts of the sum zero. Eliminate r and expand the cube so the pure cubes cancel.",

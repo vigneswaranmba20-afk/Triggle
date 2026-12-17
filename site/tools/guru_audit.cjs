@@ -135,7 +135,8 @@ for(const grade of [9,10,12]){
         !pages.length?'Unmapped source':
         'Reasoning and translation review open');
       inventory.push({grade,chapter,id,lang,type,volume,pdf:pages.join('|'),baseSteps:steps.length,focus,
-        methods:rank?2:q.walkthroughs?.length||1,status,reason,signals:[...flags].join('|')});
+        // The modulus proof presents its second method inline in Detailed Mode.
+        methods:rank||id==='g12-ch2-ex2.5-q7'?2:q.walkthroughs?.length||1,status,reason,signals:[...flags].join('|')});
       const k=[grade,chapter,lang].join('/');
       if(!totals.has(k))totals.set(k,{grade,chapter,lang,routes:0,examples:0,overlays:0,repaired:0,compliant:0,blocked:0,excluded:0,holds:0,unmapped:0});
       const t=totals.get(k);

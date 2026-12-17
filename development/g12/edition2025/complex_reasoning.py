@@ -37,9 +37,9 @@ def powers(n):
       'இரண்டாம் தொகுதியில் அடுக்குகள் நான்கும் மூன்றாம் தொகுதியில் எட்டும் அதிகம். இரண்டும் முதல் தொகுதியின் மதிப்பையே தரும்.',
       r'S=i+i^2+i^3+i^4=0', r'i^5+\cdots+i^8=i^4 S',
       r'i^9+\cdots+i^{12}=i^8 S')
-    n('1-q4', 2, 'A reciprocal must multiply the original number to give one. The two minus signs below come from different places.',
-      'ஓர் எண்ணை அதன் தலைகீழியால் பெருக்கினால் ஒன்று கிடைக்கும். இங்கு ஒரு எதிர்மக் குறி பகுதியிலிருந்தும் மற்றது i இன் வர்க்கத்திலிருந்தும் வருகிறது.',
-      r'\frac{1}{-i}=\frac{i}{(-i)i}=\frac{i}{-(-1)}=i', replace=1)
+    n('1-q4', 2, 'Multiplying the numerator and denominator by i preserves the fraction. The product in the denominator is one because the square of i is negative one.',
+      'தொகுதியையும் பகுதியையும் i ஆல் பெருக்கும்போது பின்னத்தின் மதிப்பு மாறாது. i இன் வர்க்கம் எதிர் ஒன்று என்பதால் பகுதியில் உள்ள பெருக்கற்பலன் ஒன்று.',
+      r'\dfrac{1}{-i}=\dfrac{i}{(-i)i}=\dfrac{i}{-(-1)}=i', at=1)
     n('1-q5', 1, 'Multiplication adds the exponents. Pair the first and last exponents, then the second and next to last. There are a thousand equal pairs.',
       'பெருக்கும்போது அடுக்குகள் கூடும். முதல் அடுக்கையும் கடைசி அடுக்கையும் சோடியாக்கி இதேபோல் தொடர்க. சமக் கூடுதல் கொண்ட ஆயிரம் சோடிகள் கிடைக்கும்.',
       r'i\cdot i^2\cdots i^{2000}=i^{1+2+\cdots+2000}',
@@ -73,15 +73,18 @@ def arithmetic(n):
         n('2-q2-'+part, 1, 'Use equal units on both axes. Read the real part horizontally and the coefficient of i vertically. Follow how multiplication moves each coordinate.',
           'இரு அச்சுகளிலும் சம அலகுகளைப் பயன்படுத்துக. மெய்ப்பகுதியைக் கிடைமட்டமாகவும் i இன் கெழுவைச் செங்குத்தாகவும் குறிக்க. பெருக்கலால் ஆயங்கள் மாறுவதைக் கவனிக்க.',
           diff,dest)
-    n('2-q3', 1, 'Distribute the minus sign over the entire second product. Since x and y are real, only terms containing i contribute to the imaginary part.',
-      'இரண்டாம் பெருக்கல் முழுவதற்கும் எதிர்மக் குறியைப் பயன்படுத்துக. x, y மெய்யெண்கள் என்பதால் i உள்ள உறுப்புகள் மட்டுமே கற்பனைப் பகுதிக்குப் பங்களிக்கும்.',
-      r'(3-i)x-(2-i)y=3x-ix-2y+iy',r'(-1+2i)y=-y+2iy',at=1)
-    n('2-q3', 2, 'Equal complex numbers have equal real parts and equal coefficients of i. Subtract like terms on both sides of each equation.',
-      'சமமான கலப்பெண்களின் மெய்ப்பகுதிகள் சமம். i இன் கெழுக்களும் சமம். ஒவ்வொரு சமன்பாட்டிலும் இருபுறமும் ஒத்த உறுப்புகளைக் கழிக்க.',
-      r'(3x-2x)+(-2y+y)=3-5',r'-x+y-2y=2-2\Rightarrow -x-y=0',at=1)
-    n('2-q3',3,'Add the equations to cancel y. The second equation then gives y as the opposite of x.',
-      'சமன்பாடுகளைக் கூட்டினால் y நீங்கும். இரண்டாம் சமன்பாட்டிலிருந்து y என்பது x இன் எதிரெண் எனக் கிடைக்கும்.',
-      r'(x-y)+(x+y)=-2+0',r'x=-2/2=-1,\quad y=-(-1)=1',replace=1)
+    n('2-q3', 1, 'Distribute the minus sign across the second product. Both signs change.',
+      'இரண்டாம் பெருக்கற்பலன் முழுவதையும் கழிப்பதால் இரு உறுப்புகளின் குறிகளும் மாறும்.',
+      r'-(2-i)y=-2y+iy',at=1)
+    n('2-q3', 2, 'Collect the variables on the left and the constants on the right.',
+      'மாறிகளை இடப்பக்கத்திலும் மாறிலிகளை வலப்பக்கத்திலும் தொகுக்க.',
+      r'(3x-2x)+(-2y+y)=3-5',at=1)
+    n('2-q3', 2, 'Subtract 2y and 2 from both sides. Then multiply both sides by negative one.',
+      'இருபுறமும் 2y மற்றும் 2 ஆகியவற்றைக் கழிக்க. பின் இருபுறமும் எதிர் ஒன்றால் பெருக்குக.',
+      r'-x+y-2y=2-2',r'-x-y=0',at=3)
+    n('2-q3', 3, 'The coefficients of y are opposites. Adding keeps two copies of x and cancels y.',
+      'y இன் கெழுக்கள் ஒன்றுக்கொன்று எதிரெண்கள். கூட்டும்போது y நீங்கி x இன் இரு மடங்கு எஞ்சும்.',
+      r'x+x=2x,\quad -y+y=0',at=1)
     n('3-q1-i',1,'Evaluate each grouping independently. The real number five changes only the real coordinate.',
       'ஒவ்வொரு தொகுப்பையும் தனித்தனியே கணக்கிடுக. மெய்யெண் ஐந்து மெய் ஆயத்தை மட்டும் மாற்றும்.',
       r'-3i-4i=(-3-4)i=-7i',r'5=5+0i')
@@ -132,18 +135,21 @@ def conjugates(n):
       r'\frac1u=\frac{7+i}{25}\Rightarrow25=u(7+i)',r'(7+i)(7-i)=7^2-i^2=50')
     n('4-q5-i',2,'Subtract x from both sides, add iy and divide by the nonzero number «2i». This proves the reverse implication.',
       'இருபுறமும் x ஐக் கழித்து iy ஐக் கூட்டுக. பிறகு பூச்சியமற்ற «2i» ஆல் வகுக்க. இதனால் மறுதலை நிரூபிக்கப்படுகிறது.',
-      r'iy=-iy\Rightarrow iy+iy=0',r'y=\frac0{2i}=0\Rightarrow z=x\in\mathbb R',at=1,replace=1)
+      r'iy=-iy\Rightarrow iy+iy=0',r'2iy=0\Rightarrow y=\dfrac0{2i}=0',at=1,replace=1)
     n('4-q5-ii',2,'Subtraction changes both signs in the second bracket. The real parts cancel and the imaginary terms add.',
       'கழிக்கும்போது இரண்டாம் அடைப்புக்குறியின் இரு குறிகளும் மாறும். மெய்ப்பகுதிகள் நீங்கி கற்பனை உறுப்புகள் கூடும்.',
-      r'z-\bar z=x+iy-x+iy',r'=(x-x)+i(y+y)=2iy',replace=1)
-    for part,comp,fn,angle,minimum in [('i','Im','sin',r'k\pi',6),('ii','Re','cos',r'(2k+1)\pi/2',3)]:
-        n('4-q6-'+part,2,'Read the component that must vanish from the polar form. Its positive scale cannot cause the zero. Solve the angle equation by multiplying by six over π.',
-          'துருவ வடிவில் பூச்சியமாக வேண்டிய பகுதியைத் தேர்க. அதன் நேர்மக் காரணி பூச்சியமாகாது. கோணச் சமன்பாட்டை ஆறால் பெருக்கி π ஆல் வகுக்க.',
-          rf'\operatorname{{{comp}}}(w^n)=2^n\{fn}(n\pi/6)',rf'2^n>0\Rightarrow \{fn}(n\pi/6)=0',
-          rf'n\pi/6={angle}',rf'n=\frac6\pi\left({angle}\right)='+('6k' if minimum==6 else '3(2k+1)'))
-    n('4-q7-i',3,'To see which component vanishes, write the power as a real part plus an imaginary term. Its conjugate has the opposite imaginary coefficient.',
-      'எந்தப் பகுதி நீங்குகிறது எனக் காண அடுக்கை மெய் மற்றும் கற்பனை உறுப்புகளாக எழுதுக. இணையில் கற்பனைக் கெழுவின் குறி மாறும்.',
-      r'a^{10}=u+iv,\quad\bar a^{10}=u-iv',r'z=(u+iv)-(u-iv)=2iv')
+      r'z-\bar z=x+iy-x+iy',r'=(x-x)+i(y+y)=2iy')
+    for part in ('i', 'ii'):
+        n('4-q6-'+part, 2, 'For the second power, double the angle and square the modulus. Multiply both trigonometric values by four.',
+          'இரண்டாம் அடுக்கிற்குக் கோணத்தை இரட்டிப்பாக்கி மட்டை வர்க்கப்படுத்துக. இரு முக்கோணவியல் மதிப்புகளையும் நான்கால் பெருக்குக.',
+          r'2\cdot\dfrac{\pi}{6}=\dfrac{\pi}{3},\qquad 2^2=4',
+          r'4\left[\dfrac12+i\dfrac{\sqrt3}{2}\right]=2+2\sqrt3\,i',at=3,replace=1)
+        n('4-q6-'+part, 2, 'At the fourth and fifth powers the angle lies in the second quadrant. The cosine is negative and the sine is positive.',
+          'நான்காம், ஐந்தாம் அடுக்குகளுக்குரிய கோணங்கள் இரண்டாம் கால்பகுதியில் உள்ளன. கோசைன் எதிர்மம், சைன் நேர்மம்.',
+          r'\dfrac{\pi}{2}<\dfrac{2\pi}{3}<\dfrac{5\pi}{6}<\pi',at=6)
+    n('4-q7-i',3,'Write the first power term using real u and v. The second is its conjugate, so their real parts are equal.',
+      'மெய்யெண்களான u, v கொண்டு முதல் அடுக்கை எழுதுக. இரண்டாம் அடுக்கு அதன் இணை என்பதால் அவற்றின் மெய்ப்பகுதிகள் சமம்.',
+      r'(2+i\sqrt3)^{10}=u+iv',r'(2-i\sqrt3)^{10}=u-iv',r'Z=(u+iv)-(u-iv)=2iv')
     n('4-q7-ii',1,'Keep the square of i when multiplying the two negative imaginary terms.',
       'இரு எதிர்மக் கற்பனை உறுப்புகளைப் பெருக்கும்போது i இன் வர்க்கத்தைக் கவனிக்க.',
       r'171-19i-63i+7i^2=164-82i',r'(9+i)(9-i)=81+1=82',at=1)
@@ -177,9 +183,36 @@ def lengths(n):
           'கீழ் எல்லை காணக் கூடுதலிலிருந்து குறுகிய திசையனை நீக்கி நீளமான திசையனைப் பெறுக. அந்த வித்தியாசத்திற்கு முக்கோணச் சமனிலியைப் பயன்படுத்துக.',
           rf'u={u},\quad v={w},\quad v=(u+v)-u',
           rf'|v|\le |u+v|+|-u|=|u+v|+{m}',rf'|v|-{m}\le |u+v|\le |u|+|v|')
-    n('5-q7',2,'Factor Q from the three products. Conjugating a sum changes only the sign of its imaginary part, leaving its length unchanged.',
-      'மூன்று பெருக்கல்களிலிருந்தும் Q ஐப் பொதுக் காரணியாக எடுக்க. கூடுதலின் இணையில் கற்பனைப் பகுதியின் குறி மட்டுமே மாறுவதால் நீளம் மாறாது.',
-      r'P=Q\bar z_3+Q\bar z_2+Q\bar z_1',r'P=Q\overline{(z_1+z_2+z_3)}')
+    n('5-q7',2,'Conjugation distributes over addition and changes only the sign of the imaginary part. Thus the sum and its conjugate have the same modulus.',
+      'கூடுதலின் இணை என்பது இணைகளின் கூடுதல். கற்பனைப் பகுதியின் குறி மட்டுமே மாறுவதால் இரண்டின் மட்டு மதிப்புகளும் சமம்.',
+      r'T=z_1+z_2+z_3,\quad |T|=1',
+      r'\bar T=\bar z_1+\bar z_2+\bar z_3',
+      r'|\bar T|^2=\bar T T=|T|^2=1',at=2)
+    n('5-q7',3,'Method 2. Expand the squared modulus of each sum. Pair each cross term with its conjugate to get twice its real part.',
+      'முறை 2. ஒவ்வொரு கூடுதலின் மட்டு மதிப்பையும் வர்க்கப்படுத்தி விரிக்க. ஒவ்வொரு குறுக்கு உறுப்பையும் அதன் இணையுடன் கூட்டினால் அதன் மெய்ப்பகுதியின் இருமடங்கு கிடைக்கும்.',
+      r'T=z_1+z_2+z_3',
+      r'B=z_1\bar z_2+z_1\bar z_3+z_2\bar z_3',
+      r'S=\operatorname{Re}(B),\quad B+\bar B=2S',
+      r'|T|^2=1+4+9+B+\bar B',
+      r'14+2S=1',at=2)
+    n('5-q7',3,'Name the three terms of «P» and add their squared moduli. This gives the diagonal contribution «D» in the product «P\\bar P».',
+      '«P» இன் மூன்று உறுப்புகளுக்கும் பெயரிட்டு அவற்றின் மட்டு மதிப்புகளின் வர்க்கங்களைக் கூட்டுக. «P\\bar P» என்ற பெருக்கலில் கிடைக்கும் இந்தக் கூடுதலை «D» என்க.',
+      r'U=9z_1z_2,\quad V=4z_1z_3',
+      r'W=z_2z_3,\quad P=U+V+W',
+      r'|U|=18,\quad |V|=12,\quad |W|=6',
+      r'D=18^2+12^2+6^2=504',at=2)
+    n('5-q7',3,'In each cross term, the repeated factor and its conjugate give a squared modulus. The other three cross terms are the conjugates of these.',
+      'ஒவ்வொரு குறுக்கு உறுப்பிலும் மீண்டும் வரும் காரணியையும் அதன் இணையையும் பெருக்கினால் மட்டு மதிப்பின் வர்க்கம் கிடைக்கும். மற்ற மூன்று குறுக்கு உறுப்புகள் இவற்றின் இணைகள்.',
+      r'U\bar V=36|z_1|^2z_2\bar z_3=36z_2\bar z_3',
+      r'U\bar W=9|z_2|^2z_1\bar z_3=36z_1\bar z_3',
+      r'V\bar W=4|z_3|^2z_1\bar z_2=36z_1\bar z_2',
+      r'U\bar V+U\bar W+V\bar W=36B',at=2)
+    n('5-q7',3,'The same «14+2S» appears again. Substitute its known value and take the nonnegative square root.',
+      'மீண்டும் «14+2S» கிடைக்கிறது. அதன் மதிப்பைப் பிரதியிடுக. மட்டு மதிப்பு எதிர்மமாகாது என்பதால் எதிர்மமற்ற வர்க்கமூலத்தை எடுக்க.',
+      r'|P|^2=D+36(B+\bar B)',
+      r'=504+72S=36(14+2S)',
+      r'=36\cdot1=36',
+      r'|P|=\sqrt{36}=6',at=2)
     n('5-q8',1,'In coordinates, a quarter turn takes the horizontal and vertical components to the negative vertical and the original horizontal component. Their dot product with the original vector is zero.',
       'கால் சுற்றில் கிடை ஆயம் பழைய செங்குத்து ஆயத்தின் எதிரெண்ணாகவும் செங்குத்து ஆயம் பழைய கிடை ஆயமாகவும் மாறும். பழைய திசையனுடன் புள்ளிப் பெருக்கல் பூச்சியம்.',
       r'i(x+iy)=-y+ix,\quad x(-y)+yx=0',at=2)
@@ -191,17 +224,26 @@ def lengths(n):
       r'z^3=-2\bar z\Rightarrow |z|^3=2|\bar z|=2|z|',
       r'|z|^3/|z|=2\Rightarrow |z|^2=2',r'z^4=-2z\bar z=-2|z|^2=-4',replace=2)
     for part,a,b,m in [('i',4,3,5),('ii',-6,8,10),('iii',-5,-12,13)]:
-        k='5-q10-'+part
-        n(k,1,'Expand both cross terms. Match the real terms and then the coefficients of i with the given number.',
-          'இரு குறுக்கு உறுப்புகளையும் விரிக்க. முதலில் மெய் உறுப்புகளையும் பின் i இன் கெழுக்களையும் கொடுத்த எண்ணுடன் ஒப்பிடுக.',
-          r'w=x+iy,\quad x,y\in\mathbb R',r'w^2=x^2+ixy+ixy+i^2y^2',rf'(x^2-y^2)+i(2xy)={a}{b:+d}i',at=1,replace=1)
-        n(k,2,'The modulus of the square equals the squared modulus of the root. Add and subtract the real-part equation to eliminate one unknown at a time.',
-          'வர்க்கத்தின் மட்டு மதிப்பு மூலத்தின் மட்டு மதிப்பின் வர்க்கத்திற்குச் சமம். மெய்ப்பகுதிச் சமன்பாட்டைக் கூட்டியும் கழித்தும் ஒவ்வொரு மாறியாக நீக்குக.',
-          rf'x^2+y^2=|w|^2=|w^2|=\sqrt{{{a*a}+{b*b}}}={m}',
-          rf'2x^2={m}+({a})={m+a}',rf'2y^2={m}-({a})={m-a}',replace=1)
-        n(k,3,'Choose positive x first. The product fixes the sign of y. Reversing both signs keeps the same square.',
-          'முதலில் நேர்ம x ஐத் தேர்க. பெருக்கற்பலன் y இன் குறியைத் தீர்மானிக்கும். இரு குறிகளையும் ஒரே நேரத்தில் மாற்றினால் வர்க்கம் மாறாது.',
-          rf'2xy={b}\Rightarrow y=\frac{{{b}}}{{2x}},\quad (-w)^2=w^2')
+        square_root(n, '5-q10-'+part, a, b, m)
+
+
+def square_root(n, key, a, b, m):
+    # The worked example groups the modulus with step 1 and the signs with step 2.
+    example = key == 'e17'
+    n(key,1,'Expand both cross terms. Match the real terms and then the coefficients of i with the given number.',
+      'இரு குறுக்கு உறுப்புகளையும் விரிக்க. முதலில் மெய் உறுப்புகளையும் பின் i இன் கெழுக்களையும் கொடுத்த எண்ணுடன் ஒப்பிடுக.',
+      r'w=x+iy,\quad x,y\in\mathbb R',r'w^2=x^2+ixy+ixy+i^2y^2',rf'(x^2-y^2)+i(2xy)={a}{b:+d}i',at=1,replace=1)
+    n(key,1 if example else 2,'The modulus of the square equals the squared modulus of the root. This gives the sum of the component squares.',
+      'வர்க்கத்தின் மட்டு மதிப்பு மூலத்தின் மட்டு மதிப்பின் வர்க்கத்திற்குச் சமம். இதனால் இரு பகுதிகளின் வர்க்கங்களின் கூடுதல் கிடைக்கும்.',
+      r'|w^2|=|w|\cdot|w|=|w|^2',r'|w|^2=x^2+y^2',
+      rf'|{a}{b:+d}i|=\sqrt{{{a*a}+{b*b}}}={m}',
+      rf'x^2+y^2={m}',at=3 if example else 0,replace=2)
+    n(key,2,'Add the real-part equation to eliminate y, then subtract it to eliminate x. Divide each result by two.',
+      'மெய்ப்பகுதிச் சமன்பாட்டைக் கூட்டினால் y நீங்கும். அதைக் கழித்தால் x நீங்கும். ஒவ்வொரு முடிவையும் இரண்டால் வகுக்க.',
+      rf'2x^2={m}+({a})={m+a}',rf'2y^2={m}-({a})={m-a}',at=0 if example else 2)
+    n(key,2 if example else 3,'The product is nonzero. Choose positive x first and use the product to fix the sign of y. Reversing both signs keeps the same square.',
+      'பெருக்கற்பலன் பூச்சியமல்ல. முதலில் நேர்ம x ஐத் தேர்க. பெருக்கற்பலன் y இன் குறியைத் தீர்மானிக்கும். இரு குறிகளையும் ஒரே நேரத்தில் மாற்றினால் வர்க்கம் மாறாது.',
+      rf'2xy={b}\Rightarrow y=\dfrac{{{b}}}{{2x}}',r'(-w)^2=w^2',at=2 if example else 0)
 
 
 def loci(n):
@@ -235,15 +277,22 @@ def loci(n):
     n('6-q3-iv',2,'Opposite cross terms cancel. Every point on this circle is nonzero, so dividing back by z is valid.',
       'எதிரெதிரான குறுக்கு உறுப்புகள் நீங்கும். வட்டத்தின் எந்தப் புள்ளியும் ஆதியல்ல என்பதால் மீண்டும் z ஆல் வகுக்கலாம்.',
       r'(x+iy)(x-iy)=x^2-ixy+ixy-i^2y^2')
-    for part,form,diff in [('i',r'z-2-i=z-(2+i)',r'(x-2)+i(y-1)'),
-                           ('ii',r'2z+2-4i=2[z-(-1+2i)]',r'(x+1)+i(y-2)'),
-                           ('iii',r'3z-6+12i=3[z-(2-4i)]',r'(x-2)+i(y+4)')]:
-        n('6-q4-'+part,1,'Write the expression as a positive scale times the displacement from the centre. Subtract both coordinates of the centre, including their signs.',
-          'கோவையை மையத்திலிருந்து உள்ள இடப்பெயர்ச்சியின் நேர்ம மடங்காக எழுதுக. மையத்தின் இரு ஆயங்களையும் குறிகளுடன் கழிக்க.',
-          form, r'z-z_0='+diff,r'|c(z-z_0)|=c|z-z_0|,\quad c>0')
-    n('6-q5-i',2,'The constant comes from the square of four minus the square of sixteen.',
-      'நான்கின் வர்க்கத்திலிருந்து பதினாறின் வர்க்கத்தைக் கழிப்பதால் மாறிலி கிடைக்கும்.',
-      r'x^2-2(4)x+4^2+y^2=256',r'16-256=-240')
+    n('6-q4-i',1,'Subtracting a sum subtracts both of its terms. Group the two terms under one minus sign to see the centre.',
+      'ஒரு கூடுதலைக் கழிப்பது அதன் இரு உறுப்புகளையும் கழிப்பதற்குச் சமம். மையத்தைக் காண இரு உறுப்புகளையும் ஒரே கழித்தல் குறிக்குள் தொகுக்க.',
+      r'-(2+i)=-2-i',at=1)
+    for part,c,form,centre in [('ii',2,'z+1-2i','-1+2i'),('iii',3,'z-2+4i','2-4i')]:
+        n('6-q4-'+part,1,'A positive factor comes out of the modulus unchanged. Divide both sides by this factor before reading the radius.',
+          'நேர்மக் காரணி மட்டுக்கு வெளியே வரும்போது அதன் மதிப்பு மாறாது. ஆரத்தைக் காணும் முன் இருபுறமும் இக்காரணியால் வகுக்க.',
+          rf'|{c}w|=|{c}||w|={c}|w|',at=1)
+        n('6-q4-'+part,1,'The centre is the number subtracted from «z», so reverse both signs when grouping the constant terms.',
+          '«z» இலிருந்து கழிக்கப்படும் எண்ணே மையம். எனவே மாறிலி உறுப்புகளைத் தொகுக்கும்போது இரு குறிகளையும் மாற்றுக.',
+          form+'=z-('+centre+')',at=2)
+    n('6-q5-i',1,'Subtracting four changes only the real part. The imaginary coefficient stays the same.',
+      'நான்கைக் கழிப்பதால் மெய்ப்பகுதி மட்டுமே மாறும். கற்பனைப் பகுதி மாறாது.',
+      r'\operatorname{Re}(z-4)=x-4',r'\operatorname{Im}(z-4)=y',at=2)
+    n('6-q5-i',2,'The square of the modulus is the sum of the squares of the two components.',
+      'மட்டின் வர்க்கம் என்பது மெய்ப்பகுதி, கற்பனைப் பகுதி ஆகியவற்றின் வர்க்கங்களின் கூடுதலாகும்.',
+      r'|a+ib|^2=a^2+b^2',r'a=x-4,\quad b=y')
     n('6-q5-ii',2,'The vertical terms cancel. For the remaining difference of squares, compute the difference and sum of the two bases separately.',
       'செங்குத்து ஆயத்தின் வர்க்கங்கள் நீங்கும். எஞ்சிய வர்க்கங்களின் வித்தியாசத்திற்கு அடிகளின் வித்தியாசத்தையும் கூடுதலையும் தனித்தனியாகக் காண்க.',
       r'(x-4)-(x-1)=-3',r'(x-4)+(x-1)=2x-5',r'A^2-B^2=(A-B)(A+B)')
@@ -256,14 +305,18 @@ def angles(n):
         n('7-q1-'+part,2,'Divide each coordinate by the radius. The two signs determine the quadrant, which the tangent alone cannot determine.',
           'இரு ஆயங்களையும் ஆரத்தால் வகுக்க. டேன்ஜன்ட் மதிப்பை மட்டும் கொண்டு காற்பகுதியைத் தீர்மானிக்க முடியாது. இரு குறிகளையும் பார்க்க.',
           rf'\cos\theta_0=\frac{{{x}}}{{{r}}}={cos}',rf'\sin\theta_0=\frac{{{y}}}{{{r}}}={sin}')
-    n('7-q1-iv',2,'Division subtracts angles because dividing by a unit complex number reverses its rotation. Use twelfths to subtract.',
-      'அலகு மட்டு மதிப்புள்ள கலப்பெண்ணால் வகுக்கும்போது சுழற்சியின் திசை மாறுவதால் வீச்சுகளைக் கழிக்க. பொதுப்பகுதி பன்னிரண்டு என்க.',
-      r'\frac{\sqrt2 e^{3i\pi/4}}{e^{i\pi/3}}=\sqrt2e^{i(3\pi/4-\pi/3)}',
-      r'\frac{9\pi}{12}-\frac{4\pi}{12}=\frac{5\pi}{12}',replace=1)
-    n('7-q2-i',1,'Multiply the two polar factors. The real and imaginary coefficients are exactly the cosine and sine addition formulas.',
-      'இரு துருவக் காரணிகளையும் பெருக்குக. மெய் மற்றும் கற்பனைக் கெழுக்கள் முறையே கொசைன், சைன் கோணக் கூட்டல் சூத்திரங்களைத் தருகின்றன.',
-      r'A=\pi/6,\quad B=\pi/12',r'\cos A\cos B-\sin A\sin B=\cos(A+B)',
-      r'\sin A\cos B+\cos A\sin B=\sin(A+B)',r'A+B=(2\pi+\pi)/12',at=1)
+    n('7-q1-iv',2,'Dividing by a unit complex number reverses its rotation. Its reciprocal is its conjugate, so its angle changes sign.',
+      'அலகு மட்டு கொண்ட கலப்பெண்ணால் வகுத்தால் சுழற்சியின் திசை மாறும். அதன் தலைகீழி அதன் இணைக் கலப்பெண் என்பதால் வீச்சின் குறி மாறும்.',
+      r'|z_2|=1\Rightarrow z_2\overline{z_2}=1',r'\frac1{z_2}=\overline{z_2}',at=2)
+    n('7-q1-iv',3,'Use a common denominator of twelve to subtract the arguments.',
+      'வீச்சுகளைக் கழிக்கப் பொதுப்பகுதியாகப் பன்னிரண்டை எடுத்துக்கொள்க.',
+      r'\frac{3\pi}{4}-\frac{\pi}{3}=\frac{9\pi}{12}-\frac{4\pi}{12}=\frac{5\pi}{12}',at=1)
+    n('7-q2-i',1,'A polar factor scales lengths by its modulus and rotates directions by its argument. Two successive rotations add.',
+      'துருவ வடிவிலுள்ள ஒரு காரணியால் பெருக்கும்போது நீளம் அதன் மட்டால் பெருக்கப்படுகிறது. திசை அதன் வீச்சளவு சுழல்கிறது. அடுத்தடுத்த இரு சுழற்சிகளின் கோணங்களும் கூடும்.',
+      r'|z_1z_2|=|z_1||z_2|=1\cdot 1=1',at=2)
+    n('7-q2-i',2,'Write both angles in twelfths to find the direction of the product.',
+      'பெருக்கற்பலனின் திசையைக் காண இரு கோணங்களையும் பன்னிரண்டு என்ற பொதுப்பகுதியில் எழுதுக.',
+      r'\frac{\pi}{6}+\frac{\pi}{12}=\frac{2\pi}{12}+\frac{\pi}{12}',r'=\frac{3\pi}{12}=\frac{\pi}{4}')
     n('7-q2-ii',1,'A negative angle keeps the cosine and negates the sine. Divide the lengths and subtract the denominator angle.',
       'எதிர்மக் கோணத்தில் கொசைன் மாறாது. சைனின் குறி மாறும். நீளங்களை வகுத்துப் பகுதியின் வீச்சைக் கழிக்க.',
       r'\cos(-t)=\cos t,\quad\sin(-t)=-\sin t',r'r=1/2,\quad -\pi/6-2\pi/6=-3\pi/6',at=1)
@@ -544,27 +597,16 @@ def examples(n):
     n('e16',2,'For the nonzero branch, multiply by z. The quadratic factor has discriminant negative three, which gives the two nonreal roots.',
       'பூச்சியமற்ற நிலையில் z ஆல் பெருக்குக. இருபடிக் காரணியின் பண்புகாட்டி எதிர் மூன்று என்பதால் இரு மெய்யற்ற மூலங்கள் கிடைக்கும்.',
       r'(z-1)(z^2+z+1)=z^3-1',r'1^2-4(1)(1)=-3,\quad\sqrt{-3}=i\sqrt3',at=2)
-    n('e17',1,'Let the root be u + iv with real u and v. Square the proposed root. The two identical cross terms supply the imaginary coefficient. Match both parts with the given number.',
-      'u, v மெய்யெண்கள் எனவும் தேடும் மூலம் u + iv எனவும் கொள்க. அதனை வர்க்கப்படுத்துக. இரு சமமான குறுக்கு உறுப்புகள் கற்பனைக் கெழுவைத் தரும். இரு பகுதிகளையும் கொடுத்த எண்ணுடன் ஒப்பிடுக.',
-      r'(u+iv)^2=u^2+iuv+iuv+i^2v^2',r'(u^2-v^2)+i(2uv)=6-8i',r'u^2-v^2=6,\qquad 2uv=-8')
-    n('e17',1,'Take the modulus of both sides. This supplies the sum of squares to go with their difference.',
-      'இருபுறமும் மட்டு மதிப்பு காண்க. வர்க்கங்களின் வித்தியாசத்துடன் பயன்படுத்த அவற்றின் கூடுதல் கிடைக்கும்.',
-      r'|u+iv|^2=|6-8i|=\sqrt{36+64}=10',r'u^2+v^2=10')
-    n('e17',2,'Choose the positive square root for u first. Divide the negative product by u to find v. Reversing both signs gives the second root.',
-      'முதலில் u இன் நேர்ம வர்க்கமூலத்தை எடுக்க. எதிர்மப் பெருக்கற்பலனை u ஆல் வகுத்து v ஐக் காண்க. இரு குறிகளையும் மாற்றினால் இரண்டாம் மூலம் கிடைக்கும்.',
-      r'u=\sqrt8=2\sqrt2,\quad v=\frac{-4}{2\sqrt2}=-\sqrt2',
-      r'(u,v)=(2\sqrt2,-\sqrt2)\ \text{(i)}',
-      r'(u,v)=(-2\sqrt2,\sqrt2)\ \text{(ii)}',
-      r'u+iv=\pm(2\sqrt2-i\sqrt2)',at=2,replace=1)
+    square_root(n, 'e17', 6, -8, 10)
     n('e18',1,'Multiplying by i rotates the point through a right angle. The vertical coordinate becomes the negative of the new horizontal coordinate.',
       'i ஆல் பெருக்கும்போது புள்ளி ஒரு செங்கோணம் சுழலும். பழைய செங்குத்து ஆயத்தின் எதிரெண் புதிய கிடை ஆயமாகும்.',
       r'iz=3i+2i^2=-2+3i',r'z+iz=(3-2)+i(2+3)=1+5i',replace=1)
     n('e19',1,'Factor three from every term. The sign of the imaginary coordinate reverses inside the subtracted centre.',
       'எல்லா உறுப்புகளிலிருந்தும் மூன்றைப் பொதுக் காரணியாகப் பிரிக்க. கழிக்கப்படும் மையத்தின் கற்பனை ஆயத்தின் குறி மாறும்.',
       r'3z-5+i=3(z-5/3+i/3)',r'z-5/3+i/3=z-(5/3-i/3)',r'|3u|=3|u|')
-    n('e20',1,'Read the two coordinate differences directly. Distance equal to two describes the boundary, which the strict inequality excludes.',
-      'இரு ஆயங்களின் வித்தியாசங்களைக் காண்க. தொலைவு இரண்டாக உள்ள புள்ளிகள் எல்லையில் உள்ளதால் கண்டிப்பான சமனிலியில் அவை சேராது.',
-      r'z+2-i=(x+2)+i(y-1)',r'=\big(x-(-2)\big)+i(y-1)',r'\sqrt{(x+2)^2+(y-1)^2}<2')
+    n('e20',1,'Group the constant terms to see which fixed point is subtracted. The strict inequality keeps points closer than two units and excludes the boundary.',
+      'எந்த நிலையான புள்ளி கழிக்கப்படுகிறது என்பதைக் காண மாறிலி உறுப்புகளைத் தொகுக்க. கண்டிப்பான சமனிலியால் இரண்டு அலகுகளுக்கும் குறைவான தொலைவிலுள்ள புள்ளிகள் மட்டுமே அமையும். எல்லை வட்டம் இதில் சேராது.',
+      r'z+2-i=z-(-2+i)', r'|z-(-2+i)|<2')
     n('e21',1,'Subtract i from the imaginary coordinate only. In the second expression double both coordinates before subtracting the constants.',
       'i ஐக் கழிக்கும்போது கற்பனை ஆயம் மட்டும் மாறும். இரண்டாம் கோவையில் மாறிலிகளைக் கழிக்கும் முன் இரு ஆயங்களையும் இரட்டிப்பாக்குக.',
       r'z-i=x+i(y-1)',r'2z-3-i=2x+2iy-3-i',r'=(2x-3)+i(2y-1)')

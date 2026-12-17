@@ -1,5 +1,6 @@
 """Chapter 2 Complex Numbers: Worked Examples 2.1–2.36 (2025 TN edition)."""
 from content import block as b, pair as p
+from edition2025.complex_exam import exam_steps
 
 INV = {
     1: (53, 59), 2: (58, 64), 3: (62, 68), 4: (63, 69), 5: (63, 69),
@@ -113,15 +114,6 @@ DETAILED_STEPS = {
                 r"|z|=1\Rightarrow z^2=\bar z=1/z",
                 r"z^3=1\Rightarrow (z-1)(z^2+z+1)=0",
                 r"z=1,\quad z=\frac{-1\pm i\sqrt3}2",
-            ],
-        },
-    },
-    17: {
-        2: {
-            "math": [
-                r"2u^2=10+6=16,\quad 2v^2=10-6=4",
-                r"uv=-4\Rightarrow v=-4/u",
-                r"u^2=8,\quad v^2=2,\quad u+iv=\pm(2\sqrt{2}-i\sqrt{2})",
             ],
         },
     },
@@ -585,18 +577,11 @@ def records():
         ex(17,
            [b("Find the square root of «6 - 8i».",
               "«6 - 8i»-ன் வர்க்கமூலம் காண்க.")],
-           [
-               b("Compute «|6-8i| = \\sqrt{6^2 + (-8)^2} = 10».",
-                 "«|6-8i| = \\sqrt{6^2 + (-8)^2} = 10» காண்க."),
-               b("Write a root as «u+iv». Its square gives «u^2-v^2=6» and «2uv=-8». Its modulus gives «u^2+v^2=10». Adding and subtracting the first and last equations fixes the sizes of u and v; their signs must be opposite.",
-                 "ஒரு வர்க்கமூலத்தை «u+iv» என்க. வர்க்கப்படுத்தினால் «u^2-v^2=6», «2uv=-8». கலப்பு எண்ணின் மட்டிலிருந்து «u^2+v^2=10». முதல் மற்றும் கடைசிச் சமன்பாடுகளைக் கூட்டியும் கழித்தும் u, v ஆகியவற்றின் அளவுகளைப் பெறலாம். அவற்றின் குறிகள் எதிரெதிராக இருக்க வேண்டும்.",
-                 "u^2=8,\\quad v^2=2,\\quad u+iv=\\pm(2\\sqrt{2}-i\\sqrt{2})")
-           ],
-           [
-               b("Check: «(2\\sqrt{2} - i\\sqrt{2})^2 = 8 - 2 - 2(4)i = 6 - 8i».",
-                 "சரிபார்ப்பு: «(2\\sqrt{2} - i\\sqrt{2})^2 = 8 - 2 - 2(4)i = 6 - 8i».")
-           ],
-           b("The square roots are", "வர்க்கமூலங்கள்", r"\pm(2\sqrt{2} - i\sqrt{2})")),
+           exam_steps("example-2.17"),
+           [b("The signs are opposite since «xy=-4». Taking the negative real component forces the positive imaginary coefficient.",
+              "«xy=-4» என்பதால் குறிகள் எதிரெதிராக இருக்கும். மெய்ப்பகுதி எதிர்மம் எனில் கற்பனைப் பகுதியின் கெழு நேர்மமாக வேண்டும்.",
+              r"x=-2\sqrt2,\quad y=\dfrac{-4}{-2\sqrt2}=\sqrt2")],
+           b("The square roots are", "வர்க்கமூலங்கள்", r"\pm(2\sqrt2-i\sqrt2)")),
 
         # Example 2.18
         ex(18,

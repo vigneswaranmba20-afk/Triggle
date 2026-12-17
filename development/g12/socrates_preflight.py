@@ -186,10 +186,24 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
     expect(panel).to_have_attribute("data-mode", "exam")
     expect(page.locator(".prompt")).to_be_visible()
     # The canonical question and final answer must survive the overlay intact.
-    expected_prompt = page.evaluate("(blocks)=>blocks.map(b=>paragraph(b,{displayIntegrals:true}).textContent)", row["prompt"])
-    assert page.locator(".prompt > .step").all_text_contents() == expected_prompt, rid
-    expected_answer = page.evaluate("(block)=>answerSection(block).textContent", row["answer"])
-    assert page.locator(".answer").text_content() == expected_answer, rid
+    work = panel
+    if rid.startswith(("g12-ch2-ex2.2-q1-", "g12-ch2-ex2.4-q5-")):
+        work = panel.locator(f'[id="part-{rid}"]')
+        expect(work).to_be_visible()
+        stem, *statements = row["prompt"]
+        expected_stem = page.evaluate("(b)=>paragraph({...b,math:[]}).textContent", stem)
+        assert page.locator(".prompt > .step").all_text_contents() == [expected_stem], rid
+        operand = page.evaluate("(b)=>paragraph(b).textContent", statements[0]) if statements else page.evaluate(
+            "(tex)=>math(tex,false).textContent", stem["math"][0])
+        numeral = row["key"].split("-")[1]
+        assert page.locator(f'.prompt [aria-controls="part-{rid}"]').text_content() == f"({numeral}) {operand}", rid
+        expected_answer = page.evaluate("(b)=>answerSection(b).querySelector('.step').textContent", row["answer"])
+        assert page.locator(f'.answer [data-part="{rid}"] .step').text_content() == expected_answer, rid
+    else:
+        expected_prompt = page.evaluate("(blocks)=>blocks.map(b=>paragraph(b,{displayIntegrals:true}).textContent)", row["prompt"])
+        assert page.locator(".prompt > .step").all_text_contents() == expected_prompt, rid
+        expected_answer = page.evaluate("(block)=>answerSection(block).textContent", row["answer"])
+        assert page.locator(".answer").text_content() == expected_answer, rid
     expect(page.locator(".answer")).to_be_visible()
     if row.get("options"):
         choices = page.locator(".options button")
@@ -205,9 +219,9 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
             choices.nth(correct[0]-1).tap()
             expect(choices.nth(correct[0]-1)).to_have_class("good")
     marks = [s["m"] for s in item["steps"]]
-    assert int(panel.get_attribute("data-total")) == sum(marks)
-    assert [int(m.get_attribute("data-marks")) for m in panel.locator(".vp-mark").all()] == marks
-    for number, (stage, step) in enumerate(zip(panel.locator(".vp-stage").all(), item["steps"], strict=True), 1):
+    assert int(work.get_attribute("data-total")) == sum(marks)
+    assert [int(m.get_attribute("data-marks")) for m in work.locator(".vp-mark").all()] == marks
+    for number, (stage, step) in enumerate(zip(work.locator(".vp-stage").all(), item["steps"], strict=True), 1):
         heading = stage.locator("h3")
         parts = re.split(r'«([^»]+)»', step[language])
         if len(parts) == 1:
@@ -223,7 +237,7 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
     elif item.get("historical"):
         expect(panel.locator(".vp-key-note")).to_contain_text("suggested study guide" if language == "en" else "கற்றல் வழிகாட்டி")
     else:
-        expect(panel.locator(".vp-total")).to_contain_text("Suggested:" if language == "en" else "பரிந்துரை:")
+        expect(work.locator(".vp-total")).to_contain_text("Suggested:" if language == "en" else "பரிந்துரை:")
     chapter_seven_exercise = row.get("chapter") == 7 and row.get("kind") != "textbook-example"
     capture = screenshots and (
         representative or (chapter_seven_exercise and width == 390 and row.get("figure")) or
@@ -233,9 +247,9 @@ def check_route(page, row, item, language, width, screenshots=None, *, represent
         if mode == "detailed":
             toggle.locator('[data-mode="detailed"]').tap()
             expect(panel).to_have_attribute("data-mode", "detailed")
-            expect(panel.locator(".vp-mark")).to_have_count(0)
-            assert_socrates_paragraph(page, panel.locator(".vp-stage").first, row["detailPlan"][language] if rid.startswith("g12-ch1-") and "detailPlan" in row else item["planEn" if language == "en" else "planTa"])
-            assert_socrates_paragraph(page, panel.locator(".vp-stage").last, row["detailCheck"][language] if rid.startswith("g12-ch1-") and "detailCheck" in row else item["checkEn" if language == "en" else "checkTa"])
+            expect(work.locator(".vp-mark")).to_have_count(0)
+            assert_socrates_paragraph(page, work.locator(".vp-stage").first, row["detailPlan"][language] if rid.startswith("g12-ch1-") and "detailPlan" in row else item["planEn" if language == "en" else "planTa"])
+            assert_socrates_paragraph(page, work.locator(".vp-stage").last, row["detailCheck"][language] if rid.startswith("g12-ch1-") and "detailCheck" in row else item["checkEn" if language == "en" else "checkTa"])
         expect(page.locator(".katex-error")).to_have_count(0)
         page.evaluate("document.fonts.ready")
         page.evaluate("new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))")

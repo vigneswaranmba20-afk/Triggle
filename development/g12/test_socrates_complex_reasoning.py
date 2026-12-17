@@ -24,11 +24,11 @@ class ComplexReasoning(unittest.TestCase):
             ['node', '-e', script, str(HERE / 'web/socrates-ch6-data.js')]))
 
     def test_exam_mode_preserved(self):
-        # All 142 original Exam Mode overlays, including marks, at main 76bcb58.
+        # All 142 Exam Mode overlays after the December 17 corrections, with original marks.
         import hashlib
         exam = {k:v['steps'] for k,v in self.items.items()}
         digest = hashlib.sha256(json.dumps(exam,sort_keys=True).encode()).hexdigest()
-        self.assertEqual(digest,"9488a55b08f0fcdc65422f98a224726e96762cd6c80907b9637c9b22cde3307f")
+        self.assertEqual(digest,"06492e306772a0f807c21d75fa53716e10212ac24b7a645a72ddddf638f10d22")
         for rid,row in self.rows.items():
             for i,detail in row.get('detailedSteps',{}).items():
                 self.assertTrue(1 <= i <= len(exam[rid]),rid)
@@ -66,6 +66,46 @@ class ComplexReasoning(unittest.TestCase):
         lhs = sqrt(x*x + y*y) - (x + I*y)
         self.assertEqual(lhs.as_real_imag()[1], -y)
         self.assertEqual(lhs.subs({x:Rational(3,2), y:-2}), 1+2*I)
+
+    def test_factorisation_and_squared_modulus(self):
+        # Write each conjugate as its squared modulus divided by the number.
+        a, b, c = symbols('a b c', nonzero=True)
+        A, B, C = 1/a, 4/b, 9/c
+        P, Pbar = 9*a*b+4*a*c+b*c, 9*A*B+4*A*C+B*C
+        self.assertEqual(expand(P-a*b*c*(A+B+C)), 0)
+        twice_S = a*B+a*C+b*C+A*b+A*c+B*c
+        self.assertEqual(expand((a+b+c)*(A+B+C)-14-twice_S), 0)
+        self.assertEqual(expand(P*Pbar-504-36*twice_S), 0)
+        self.assertEqual(504 + 36*(1-14), 6**2)
+
+        rid = 'g12-ch2-ex2.5-q7'
+        exam = [eq for step in self.items[rid]['steps'] for eq in step['math']]
+        self.assertIn(r'P=Q\overline{(z_1+z_2+z_3)}', exam)
+        self.assertNotIn('504', ''.join(exam))
+        method_two = self.work[rid][3]
+        self.assertIn('Method 2', method_two[0]['en'])
+        self.assertIn('முறை 2', method_two[0]['ta'])
+        self.assertIn('504+72S', ''.join(method_two[-1]['math']))
+        self.assertEqual(method_two[-1]['math'][-1], r'|P|=\sqrt{36}=6')
+
+    def test_square_root_method_and_signs(self):
+        for key, z, product, result in [
+            ('ex2.5-q10-i', '4+3i', '3', r'\pm\dfrac{3+i}{\sqrt2}'),
+            ('ex2.5-q10-ii', '-6+8i', '8', r'\pm\sqrt2(1+2i)'),
+            ('ex2.5-q10-iii', '-5-12i', '-12', r'\pm(2-3i)'),
+            ('example-2.17', '6-8i', '-8', r'\pm(2\sqrt2-i\sqrt2)'),
+        ]:
+            rid = 'g12-ch2-'+key
+            exam = [eq for step in self.items[rid]['steps'] for eq in step['math']]
+            self.assertEqual(exam[0], 'w^2='+z)
+            self.assertIn('2xy='+product, exam[2])
+            self.assertIn('x^2+y^2=|w|^2=|w^2|', exam)
+            self.assertIn('w='+result, exam)
+            self.assertIn(result, exam[-2])
+            self.assertEqual(exam[-1], '='+z)
+            self.assertEqual(self.rows[rid]['answer']['math'], [result])
+            detail = [eq for group in self.work[rid].values() for note in group for eq in note['math']]
+            self.assertIn('(-w)^2=w^2', detail)
 
     def test_signed_roots_and_reciprocals(self):
         for z, root in [(4+3*I, (3+I)/sqrt(2)), (-6+8*I, (1+2*I)*sqrt(2)),

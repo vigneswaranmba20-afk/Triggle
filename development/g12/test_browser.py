@@ -39,7 +39,8 @@ def open_detailed_solution(page, rid, overlays):
     exam.click()
     expect(exam).to_have_attribute('aria-pressed', 'true')
     expect(panel).to_have_attribute('data-mode', 'exam')
-    assert [int(m) for m in panel.locator('.vp-mark').evaluate_all('nodes => nodes.map(n => n.dataset.marks)')] == [
+    work = panel.locator(f'[id="part-{rid}"]') if rid.startswith(("g12-ch2-ex2.2-q1-", "g12-ch2-ex2.4-q5-")) else panel
+    assert [int(m) for m in work.locator('.vp-mark').evaluate_all('nodes => nodes.map(n => n.dataset.marks)')] == [
         step['m'] for step in overlays[rid]['steps']
     ], rid
     detailed.click()

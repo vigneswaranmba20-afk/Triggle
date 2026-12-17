@@ -633,7 +633,7 @@ function renderChapter2Block(){
   wrap.append(sections,el('h2',T('Exercises','பயிற்சிகள்'),'section'));
   const g=grid();g.classList.add('chapter-grid');g.setAttribute('aria-label',T('Chapter 2 exercises','அத்தியாயம் 2 பயிற்சிகள்'));wrap.append(g);
   for(let i=1;i<=9;i++){
-    const ex='2.'+i,count=questions.filter(q=>q.exercise===ex).length;
+    const ex='2.'+i,count=questions.filter(q=>q.exercise===ex&&listedQuestion(q)).length;
     g.append(exerciseTile(ex,count));
   }
   return wrap;
@@ -671,7 +671,7 @@ function chapterHubCard(num,hash,iconSvg,titleText,metaText){
     const approved=G12Release.public.includes(Number(num));
     if(!approved)arrow.replaceWith(G12Review.lockIcon());
     if(!approved)metaText=T('Teacher view','ஆசிரியர் பார்வை');
-    else metaText=countLabel(G12Release.counts[Number(num)]);
+    else metaText=countLabel(Number(num)===2?complexQuestionCount():G12Release.counts[Number(num)]);
   }
   a.append(top,el('span',T('Chapter ','அத்தியாயம் ')+num,'chapter-hub-number'),el('strong',titleText),el('small',metaText));
   return a;
@@ -716,9 +716,10 @@ function home(){
   const chHub=el('nav','','chapter-hub-grid');
   chHub.setAttribute('aria-label',T('Chapters','அத்தியாயங்கள்'));
   const matrixConcepts=chapterConcepts(1).length,complexConcepts=chapterConcepts(2).length;
+  const complexCount=complexQuestionCount();
   chHub.append(
     chapterHubCard('01','chapter-1',MATRIX_ICON,T('Applications of Matrices and Determinants','அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள்'),T(`Ex 1.1–1.8 · 91 items · ${matrixConcepts} concepts`,`பயிற்சி 1.1–1.8 · 91 வினாக்கள் · ${matrixConcepts} கருத்துகள்`)),
-    chapterHubCard('02','chapter-2',COMPLEX_ICON,T('Complex Numbers','கலப்பு எண்கள்'),T(`Ex 2.1–2.9 · 112 items · ${complexConcepts} concepts`,`பயிற்சி 2.1–2.9 · 112 வினாக்கள் · ${complexConcepts} கருத்துகள்`))
+    chapterHubCard('02','chapter-2',COMPLEX_ICON,T('Complex Numbers','கலப்பு எண்கள்'),T(`Ex 2.1–2.9 · ${complexCount} items · ${complexConcepts} concepts`,`பயிற்சி 2.1–2.9 · ${complexCount} வினாக்கள் · ${complexConcepts} கருத்துகள்`))
   );
   for(const [ch,title] of Object.entries(chapterTitles)){
     const count=questions.filter(q=>chapterOf(q)===Number(ch)&&q.kind!=='textbook-example').length;
@@ -750,7 +751,25 @@ function chapterOne(q){
 function caseGroup(q){
   return chapterOne(q) && q.caseParent ? questions.filter(x=>chapterOne(x)&&x.caseParent===q.caseParent) : [];
 }
+// Keep the source records and deep links for each subdivision. Only these
+// two printed questions share one prompt, solution view and navigation slot.
+function complexParent(q){
+  return q.id.match(/^(g12-ch2-ex2\.(?:2-q1|4-q5))-[iv]+$/)?.[1];
+}
+function complexParts(q){
+  const parent=complexParent(q);
+  return parent ? questions.filter(x=>complexParent(x)===parent) : [];
+}
+function complexQuestionCount(){
+  return questions.filter(q=>chapterOf(q)===2&&q.kind!=='textbook-example'&&listedQuestion(q)).length;
+}
+function complexHeading(parts){
+  const levels=window.TriggleGrade12Question.levels;
+  const difficulty=levels[Math.max(...parts.map(x=>levels.indexOf(x.difficulty)))];
+  return {...parts[0],key:parts[0].key.split('-')[0],difficulty};
+}
 function listedQuestion(q){
+  if(complexParent(q))return q.key.endsWith('-i');
   return !chapterOne(q) || !q.caseParent || q.key.endsWith('-i');
 }
 function exercise(ex){
@@ -785,8 +804,10 @@ function examplesView(ch){
 function populateGrid(g,heading,items,examples){
   for (const q of items) {
     const questionLink = link('', q.id);
-    const cases=caseGroup(q);
-    questionLink.append(textbookQuestionHeading(cases.length?{...q,key:q.key.split('-')[0]}:q));
+    const parts=complexParts(q);
+    const cases=parts.length?parts:caseGroup(q);
+    const label=parts.length?complexHeading(parts):cases.length?{...q,key:q.key.split('-')[0]}:q;
+    questionLink.append(textbookQuestionHeading(label));
     if(cases.length)questionLink.append(el('small',cases.map(x=>'('+x.key.split('-')[1]+')').join(' · ')));
     g.append(questionLink);
   }
@@ -801,8 +822,9 @@ function textbookQuestionHeading(q) {
 
 function questionNav(q,top=false,grouped=false){
   const ch=chapterOf(q),isEx=q.kind==='textbook-example';
+  if(ch===2)grouped=true;
   const sameCh=questions.filter(x=>chapterOf(x)===ch&&(x.kind==='textbook-example')===isEx&&(!grouped||listedQuestion(x)));
-  const idx=sameCh.indexOf(grouped?caseGroup(q)[0]||q:q),nav=el('nav','',top?'nav nav-top':'nav');nav.setAttribute('aria-label',top?T('Question navigation, top','வினா வழிசெலுத்தல், மேல்'):T('Question navigation, bottom','வினா வழிசெலுத்தல், கீழ்'));
+  const idx=sameCh.indexOf(grouped?complexParts(q)[0]||caseGroup(q)[0]||q:q),nav=el('nav','',top?'nav nav-top':'nav');nav.setAttribute('aria-label',top?T('Question navigation, top','வினா வழிசெலுத்தல், மேல்'):T('Question navigation, bottom','வினா வழிசெலுத்தல், கீழ்'));
   if(idx>0){
     const previous=link(T('Previous',isEx?'முந்தைய எடுத்துக்காட்டு':'முந்தைய வினா'),sameCh[idx-1].id);
     previous.prepend(Jade.glyph('previous'));
@@ -1051,13 +1073,35 @@ function showPracticeAttempt(q) {
   return true;
 }
 
+function complexPrompt(prompt,parts){
+  prompt.append(paragraph({...parts[0].prompt[0],math:[]}));
+  const list=el('div','','complex-parts');
+  for(const child of parts){
+    const [stem,statement]=child.prompt;
+    const button=el('button','('+child.key.split('-')[1]+') ');
+    button.type='button';
+    button.setAttribute('aria-controls','part-'+child.id);
+    button.onclick=()=>{
+      const target=document.getElementById('part-'+child.id);
+      target.focus({preventScroll:true});
+      target.scrollIntoView({block:'start'});
+    };
+    if(statement)button.append(paragraph(statement));
+    else button.append(math(stem.math[0],false));
+    list.append(button);
+  }
+  prompt.append(list);
+}
+
 function question(q,keepOpen=false){
   const ch=chapterOf(q),isEx=q.kind==='textbook-example';
-  const items = questions.filter(x => x.exercise === q.exercise);
+  const parts=complexParts(q);
+  const display=parts.length?complexHeading(parts):q;
+  const items = questions.filter(x => x.exercise === q.exercise && (ch!==2||listedQuestion(x)));
   const heading = el('div', '', 'question-heading');
-  const title = el('h1', (isEx ? T('Example ', 'எடுத்துக்காட்டு ') : T('Question ', 'வினா ')) + partLabel(q.key));
-  const metadata = window.TriggleGrade12Question.heading(ch, title, q.difficulty, lang, 'div');
-  heading.append(metadata, el('p', (items.indexOf(q) + 1) + ' / ' + items.length, 'question-position'));
+  const title = el('h1', (isEx ? T('Example ', 'எடுத்துக்காட்டு ') : T('Question ', 'வினா ')) + partLabel(display.key));
+  const metadata = window.TriggleGrade12Question.heading(ch, title, display.difficulty, lang, 'div');
+  heading.append(metadata, el('p', (items.indexOf(parts[0]||q) + 1) + ' / ' + items.length, 'question-position'));
   root.append(
     breadcrumb([
       {label:T('Class 12','வகுப்பு 12'),hash:'home'},
@@ -1070,7 +1114,8 @@ function question(q,keepOpen=false){
     questionNav(q,true)
   );
   const prompt=el('article','','card prompt');
-  prompt.append(...q.prompt.map(block=>paragraph(block,{displayIntegrals:true})));
+  if(parts.length)complexPrompt(prompt,parts);
+  else prompt.append(...q.prompt.map(block=>paragraph(block,{displayIntegrals:true})));
   root.append(prompt);
   if(showPracticeAttempt(q))return;
   if(q.assessmentNote?.[lang])root.append(el('p',q.assessmentNote[lang],'assessment-note'));
@@ -1083,7 +1128,7 @@ function question(q,keepOpen=false){
   if(examMetadata)root.append(examMetadata);
   if(q.id===vectorProofPilotId || (window.SocratesGrade12?.[q.id] && !q.assessmentHold?.includes(lang))){
     if(q.id===vectorProofPilotId)vectorProofPilot(q);
-    else renderSocratesQuestion(q,prompt);
+    else renderSocratesQuestion(q,prompt,parts);
     practiceEntry(q);
     const printedPage=q.pages[lang],volume=q.volume??1,pdfPage=printedPage+(q.pdfOffset??8);
     const sourceLabel=T('2025 edition · English volume '+volume+' · p. ','2025 பதிப்பு · தமிழ் தொகுதி '+volume+' · ப. ');

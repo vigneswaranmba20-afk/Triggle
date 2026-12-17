@@ -219,7 +219,7 @@ async function check(base, engine) {
       const heldIds = new Set(data.textbookHolds);
       const bank = [
         ...data.items.map(item => ({...item, choices: item.options.map(option => option.id)})),
-        ...textbook.filter(item => item.options && !heldIds.has(item.id)).map(item => ({
+        ...textbook.filter(item => item.options && (item.exercise === '1.8' || !heldIds.has(item.id))).map(item => ({
           ...item, concept: data.textbookMeta[item.id]?.concept,
           choices: item.options.map((_, index) => item.id + '-source-' + (index + 1)),
           correct: null
@@ -355,6 +355,42 @@ async function check(base, engine) {
         assert.equal(await page.locator('.practice-review-item').count(), chapter === 1 ? 5 : expected.length);
         assert.equal(await page.locator('.practice-review-item[data-result="unanswered"]').count(),
           chapter === 1 ? 3 : expected.length);
+      }
+      // Exercise 1.8 is complete in practice. Q1 and Q19 stay ungraded.
+      const exercise = textbook.filter(item => item.exercise === '1.8');
+      const expectedIds = Array.from({length: 25}, (_, i) => 'g12-ch1-ex1.8-q' + (i + 1));
+      assert.deepEqual(exercise.map(item => item.id), expectedIds);
+      assert.deepEqual(expectedIds.filter(id => heldIds.has(id)), [expectedIds[0], expectedIds[18]]);
+      assert.deepEqual(exercise[21].correct, [2, 4]);
+      for (const choice of [2, 4]) {
+        await page.evaluate(() => localStorage.removeItem('g12-infinity-practice-v1:1'));
+        await go('practice/1', true);
+        await page.locator('.practice-filters summary').click();
+        await page.locator('.practice-filters select').first().selectOption('textbook');
+        const learn = choice < 3;
+        if (!learn) await page.locator('.study-matrix input[value="exam:all"]').check();
+        await page.locator('.study-start').click();
+        assert.deepEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('g12-infinity-practice-v1:1')).ids), expectedIds);
+        const row = page.locator('.practice-questions .practice-question');
+        await row.locator('input').first().check();
+        if (learn) {
+          await page.locator('.practice-check').click();
+          assert.equal(await row.locator('.option-state').count(), 0);
+        }
+        await page.locator('.practice-tools button').first().click();
+        await page.locator('.practice-jump-links button').nth(21).click();
+        await row.locator('input').nth(choice - 1).check();
+        if (learn) {
+          await page.locator('.practice-check').click();
+          assert.deepEqual(await row.locator('.is-correct input').evaluateAll(nodes => nodes.map(n => n.value)),
+            [2, 4].map(i => expectedIds[21] + '-source-' + i));
+          assert.equal(await row.locator('.is-incorrect').count(), 0);
+          assert.equal(await row.locator('a[href="#g12-ch1-ex1.8-q22"]').count(), 1);
+        } else assert.equal(await row.locator('.option-state,.infinity-result').count(), 0);
+        await page.locator('.study-practice-top button').click();
+        await page.locator('.practice-confirmation .infinity-actions button').last().click();
+        assert.deepEqual(await page.locator('.practice-result-counts dd').allTextContents(),
+          ['1', '0', '22']);
       }
       const expectedHolds = new Set(mcqRegistry.textbook
         .filter(item => item.practiceDisposition !== 'eligible').map(item => item.id));

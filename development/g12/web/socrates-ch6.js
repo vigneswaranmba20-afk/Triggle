@@ -105,13 +105,22 @@ function renderSocratesFigure(q,item){
   appendEnlargeableFigure(figure,visual,caption,q.id);
   return figure;
 }
-function renderSocratesQuestion(q,prompt){
+function renderSocratesQuestion(q,prompt,parts=[]){
   const item=window.SocratesGrade12?.[q.id];
   if(!item)return false;
   const placement=socratesFigurePlacement(q,item);
   const scoped=chapterOne(q), cases=caseGroup(q);
   const rankMethod=scoped&&q.echelonMethod;
   const answer=answerSection(q.answer);
+  if(parts.length){
+    answer.querySelector('.step').remove();
+    for(const child of parts){
+      const row=el('div');
+      row.dataset.part=child.id;
+      row.append(el('strong','('+child.key.split('-')[1]+')'),answerSection(child.answer).querySelector('.step'));
+      answer.append(row);
+    }
+  }
   if(cases.length&&!root.dataset.caseMode)vectorProofMode='detailed';
   function presentCases(exam){
     const list=questions.filter(x=>x.exercise===q.exercise&&(exam||listedQuestion(x)));
@@ -153,12 +162,11 @@ function renderSocratesQuestion(q,prompt){
   }
   const wrap=el('div','','vp-pilot sc6-pilot'),toggle=el('div','','vp-toggle'),panel=el('section','','card quick vp-panel');
   toggle.setAttribute('role','group');toggle.setAttribute('aria-label',T('Solution mode','தீர்வு முறை'));panel.id='vp-solution';
-  const total=item.steps.reduce((sum,s)=>sum+s.m,0);
   const markLabel=count=>count+' '+T(count===1?'mark':'marks',count===1?'மதிப்பெண்':'மதிப்பெண்கள்');
   const controls=['exam','detailed'].map(mode=>{const b=el('button',mode==='exam'?T('Exam Mode','தேர்வு முறை'):T('Detailed Mode','விரிவான முறை'));b.type='button';b.dataset.mode=mode;b.setAttribute('aria-controls',panel.id);b.onclick=()=>{if(cases.length)root.dataset.caseMode=mode;vectorProofMode=mode;show();};toggle.append(b);return b;});
   if(placement?.prompt)prompt.append(renderSocratesFigure(q,item));
   const para=(en,ta)=>paragraph({en,ta,math:[]});
-  function stage(name,step,number,exam,withFigure){
+  function stage(q,item,panel,name,step,number,exam,withFigure){
     const block=el('section','','vp-stage');const head=el('div','','vp-stage-heading');const title=el('h3',number+'. ');
     for(const [index,part] of name.split(/«([^»]+)»/).entries()){
       title.append(index%2 ? math(part,false) : part);
@@ -227,7 +235,7 @@ function renderSocratesQuestion(q,prompt){
   }
   function show(){
     controls.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===vectorProofMode)));
-    panel.replaceChildren();panel.dataset.mode=vectorProofMode;panel.dataset.total=String(total);
+    panel.replaceChildren();panel.dataset.mode=vectorProofMode;
     const exam=vectorProofMode==='exam';
     wrap.querySelector('.guru-tabs')?.remove();
     if(scoped){
@@ -236,11 +244,26 @@ function renderSocratesQuestion(q,prompt){
       if(exam)wrap.after(answer);else answer.remove();
     }
     for(const attr of ['role','aria-labelledby','tabindex'])panel.removeAttribute(attr);
+    if(parts.length){
+      for(const child of parts){
+        const section=el('section','','complex-part');
+        section.id='part-'+child.id;
+        section.tabIndex=-1;
+        panel.append(section);
+        showSolution(child,window.SocratesGrade12[child.id],section,exam);
+      }
+    }else showSolution(q,item,panel,exam);
+    queueFormulaLayout();
+  }
+  function showSolution(q,item,panel,exam){
+    const total=item.steps.reduce((sum,s)=>sum+s.m,0);
+    panel.dataset.total=String(total);
     const echelon=!exam&&method===1&&rankMethod;
     const walk=echelon?echelon.steps:!exam&&q.walkthroughs?.[method];
     if(!exam&&(rankMethod||q.walkthroughs?.length===2))methodTabs();
     const slot=placement?.[vectorProofMode];
     const heading=el('div','','vp-exam-heading');heading.append(el('h2',exam?T('Exam-ready solution','தேர்வுக்கான தீர்வு'):T('Understand the solution','தீர்வைப் புரிந்துகொள்க')));
+    if(parts.length)heading.firstChild.prepend('('+q.key.split('-')[1]+') ');
     if(exam)heading.append(el('span',T((item.key||item.historical?'':'Suggested: ')+total+(total===1?' mark':' marks'),(item.key||item.historical?'':'பரிந்துரை: ')+total+(total===1?' மதிப்பெண்':' மதிப்பெண்கள்')),'vp-total'));
     panel.append(heading);
     if(!exam){
@@ -261,7 +284,7 @@ function renderSocratesQuestion(q,prompt){
     }else item.steps.forEach((s,i)=>{
       if(!exam&&scoped&&q.rankCases&&i>=(q.caseParent?.includes('ex1.6-')?2:1))return;
       const step=exam ? s : {...s,...q.detailedSteps?.[i+1]};
-      stage(step[lang]||step.en,step,i+1,exam,slot===i+1);
+      stage(q,item,panel,step[lang]||step.en,step,i+1,exam,slot===i+1);
     });
     if(!exam){
       if(scoped){
@@ -282,7 +305,7 @@ function renderSocratesQuestion(q,prompt){
       check.append(el('h3',T('Look back and verify','மீண்டும் பார்த்துச் சரிபார்க்க')),
                    echelon?paragraph(echelon.check):scoped&&q.detailCheck?paragraph(q.detailCheck):para(item.checkEn,item.checkTa));
       panel.append(check);
-    }else{
+    }else if(!parts.length||q===parts.at(-1)){
       const note=el('aside','','vp-key-note');
       if(item.key){
         note.append(el('p',T('Published March 2024 marking scheme · Q33 · page 4. Equivalent rigorous solutions may receive full credit.','வெளியிடப்பட்ட மார்ச் 2024 மதிப்பீட்டு வழிகாட்டி · வினா 33 · பக்கம் 4. சமமான சரியான முறைகளுக்கும் முழு மதிப்பெண் வழங்கலாம்.')));
@@ -295,7 +318,6 @@ function renderSocratesQuestion(q,prompt){
       if(/-q\d+-[a-z0-9-]+$/.test(q.id))note.append(el('p',T('Practice allocation for this subpart only; the combined printed question may have different total marks.','இந்த உட்பிரிவுக்கான பயிற்சி ஒதுக்கீடு மட்டும்; முழு அச்சு வினாவிற்கு வேறு மொத்த மதிப்பெண்கள் இருக்கலாம்.')));
       panel.append(note);
     }
-    queueFormulaLayout();
   }
   wrap.append(toggle,panel);root.append(wrap,answer);show();return true;
 }
