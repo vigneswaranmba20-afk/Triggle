@@ -141,7 +141,7 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
       }
       await page.goto(base+'?lang='+lang+'#chapter-2');
       await page.locator('a[href="#practice/2"]').click();
-      await page.locator('main[data-route="practice/2"] button').first().waitFor();
+      await page.locator('main[data-route="practice/2"] .study-start').waitFor();
       for(const chapter of [1,2]){
         await page.goto(base+'revision/?grade=12&chapter='+chapter+'&lang='+lang);
         await page.locator('.paper').first().waitFor();
