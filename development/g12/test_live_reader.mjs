@@ -184,6 +184,18 @@ export async function checkPublicEntry(page, origin, lang) {
   assert.equal(questions.headers()['x-g12-access-mode'], 'PUBLIC');
   const rows = await questions.json();
   assert(rows.some(q => q.id === 'g12-ch1-ex1.1-q1-i'));
+  assert.equal(rows.filter(q => q.chapter === 2).length, 148);
+  assert(rows.every(q => [1, 2].includes(q.chapter)));
+  await page.locator('a[href="#chapter-2"]').click();
+  await page.locator('main[data-route="chapter-2"] a[href="#ex-2.7"]').click();
+  await page.locator('a[href="#g12-ch2-ex2.7-q1-iv"]').click();
+  await page.locator('.vp-toggle [data-mode="detailed"]').click();
+  const equations = page.locator('.vp-panel [data-solution-step="3"] .formula');
+  await equations.first().waitFor();
+  await page.evaluate(() => document.fonts.ready);
+  assert(await equations.evaluateAll(nodes => nodes.length >= 5 && nodes.every(e => e.scrollHeight <= e.clientHeight)));
+  assert.equal(await page.locator('input[type=password]').count(), 0);
+  await page.goto(base + '?lang=' + lang + '#home');
   await page.locator('a[href="#chapter-1"]').click();
   const chapter = page.locator('main[data-route="chapter-1"]');
   const concepts = chapter.locator('a[href="#concepts-1"]');

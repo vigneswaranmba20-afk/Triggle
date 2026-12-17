@@ -13,7 +13,7 @@ root=Path(sys.argv[1]).resolve()
 preview=root/'site/g12-preview'
 public=json.loads((preview/'questions.json').read_text())
 rows=json.loads((preview/'teacher/questions.json').read_text())
-assert public == [q for q in rows if q['chapter']==1]
+assert public == [q for q in rows if q['chapter'] in (1, 2)]
 exercises = [q for q in rows if q.get('kind') != 'textbook-example']
 assert len(exercises) == 1096 and len(rows) - len(exercises) == 467
 assert len({q['id'] for q in rows}) == len(rows)

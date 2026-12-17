@@ -252,7 +252,9 @@ details .step+.step{border-top:1px solid var(--bond-tint);margin-top:.55rem;padd
 .formula .katex{font-size:1.03em}
 .formula .katex-display{margin:.12rem 0;text-align:start}
 /* Keep tall fractions inside the display so only wide equations need to scroll. */
-main[data-route^="complex-lab-"] :is(.concept-rule,.lab-output) .formula .katex-display{padding-block-end:.25em}
+main:is([data-route^="g12-ch2-"],[data-route^="ex-2."],[data-route="examples-2"],
+        [data-route="practice/2"],[data-route^="practice/complex-lab-"],[data-route^="practice/g12-ch2-"],
+        [data-route^="complex-lab-"],[data-route^="concept/g12-ch2-"]) .formula .katex-display{padding-block-end:.25em}
 .formula .katex-display>.katex{text-align:start}
 .integration-display > .katex-display > .katex > .katex-html{white-space:normal}
 .integration-display:not(.formula-scroll){overflow:visible}

@@ -30,8 +30,14 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
       assert.match(response.headers.get('cache-control'),/no-store/);
     }
     const rows=await (await fetch(base+'questions.json')).json();
-    assert(rows.length && rows.every(q=>q.chapter===1));
-    for(let n=2;n<=12;n++)assert.equal((await fetch(base+'revision/g12-ch'+n+'.json')).status,404);
+    assert.equal(rows.length,279);
+    assert.equal(rows.filter(q=>q.chapter===1).length,131);
+    assert.equal(rows.filter(q=>q.chapter===2).length,148);
+    assert.equal((await fetch(base+'revision/g12-ch2.json')).status,200);
+    for(const src of new Set(rows.filter(q=>q.chapter===2 && q.figure).map(q=>q.figure.src))){
+      assert.equal((await fetch(base+src)).status,200,src);
+    }
+    for(let n=3;n<=12;n++)assert.equal((await fetch(base+'revision/g12-ch'+n+'.json')).status,404);
     const sw=await (await fetch(base+'sw.js')).text();
     assert(!sw.includes('./teacher/'));
     const login=value=>new Request(base+'__auth/unlock',{method:'POST',body:JSON.stringify({code:value}),
@@ -55,7 +61,7 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
     });
     await page.goto(base);
     await page.locator('.chapter-hub-card').first().waitFor();
-    assert.equal(await page.locator('.chapter-hub-card .g12-locked').count(),11);
+    assert.equal(await page.locator('.chapter-hub-card .g12-locked').count(),10);
     async function assertNoReview() {
       assert.equal(await page.locator('.g12-reviewed').count(),0);
       assert.doesNotMatch(await page.locator('body').innerText(),/Teacher reviewed|ஆசிரியர் சரிபார்த்தது/i);
@@ -66,14 +72,14 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
     for(const lang of ['en','ta']){
       await page.goto(base+'?lang='+lang+'#chapter-1');
       await page.locator('.chapter-block').waitFor();
-      for(const id of [...new Set(rows.map(q=>q.kind==='textbook-example'?'examples-1':'ex-'+q.exercise))]){
+      for(const id of [...new Set(rows.map(q=>q.kind==='textbook-example'?'examples-'+q.chapter:'ex-'+q.exercise))]){
         await page.goto(base+'#'+id);
         await page.locator('main[data-route="'+id+'"] .jade-grid .jade-label').first().waitFor();
         await assertNoReview();
-        if(id==='examples-1'){
+        if(id.startsWith('examples-')){
           const grid=page.locator('.jade-grid');
           const cards=grid.locator('a:visible');
-          const examples=rows.filter(q=>q.kind==='textbook-example');
+          const examples=rows.filter(q=>q.kind==='textbook-example' && id==='examples-'+q.chapter);
           const expected=examples.map(q=>'#'+q.id);
           const links=()=>cards.evaluateAll(els=>els.map(a=>a.getAttribute('href')));
           const seen=[];
@@ -133,10 +139,15 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
         assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
         await capture('question-'+lang+'-'+width);
       }
-      await page.goto(base+'revision/?grade=12&chapter=1&lang='+lang);
-      await page.locator('.paper').first().waitFor();
-      assert.doesNotMatch(await page.locator('body').innerText(),/Memory Test|நினைவுச் சோதனை|Recall/);
-      await capture('revision-'+lang);
+      await page.goto(base+'?lang='+lang+'#chapter-2');
+      await page.locator('a[href="#practice/2"]').click();
+      await page.locator('main[data-route="practice/2"] .study-start').waitFor();
+      for(const chapter of [1,2]){
+        await page.goto(base+'revision/?grade=12&chapter='+chapter+'&lang='+lang);
+        await page.locator('.paper').first().waitFor();
+        assert.doesNotMatch(await page.locator('body').innerText(),/Memory Test|நினைவுச் சோதனை|Recall/);
+        await capture('revision-'+chapter+'-'+lang);
+      }
     }
     console.log('PASS public content');
     await page.goto(base+'?lang=en#concepts-1');
@@ -178,11 +189,15 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
       const cache=await caches.open(names.find(n=>n.startsWith('samacheer-g12-preview-')));
       const rows=await (await cache.match('/site/g12-preview/questions.json')).json();
       return !names.includes('samacheer-g12-preview-legacy') && names.includes('junior-sentinel') &&
-        rows.every(q=>q.chapter===1) && !(await cache.keys()).some(r=>r.url.includes('/teacher/'));
+        rows.length===279 && rows.filter(q=>q.chapter===1).length===131 &&
+        rows.filter(q=>q.chapter===2).length===148 && !(await cache.keys()).some(r=>r.url.includes('/teacher/'));
     }));
     await context.setOffline(true);
     await page.reload();
     await page.locator('.chapter-block').waitFor();
+    await page.goto(base+'#chapter-2');
+    await page.reload();
+    await page.locator('main[data-route="chapter-2"] .chapter-block').waitFor();
     assert.deepEqual(errors,[]);
     console.log('PASS bilingual teacher review, offline, session revocation, protected assets and '+rows.length+' approved records');
     await context.close();

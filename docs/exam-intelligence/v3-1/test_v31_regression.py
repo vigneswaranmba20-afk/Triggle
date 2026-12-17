@@ -35,7 +35,8 @@ with tempfile.TemporaryDirectory() as tmp:
     check(site)
     public = json.loads((reader / 'questions.json').read_text())
     full = json.loads((reader / 'teacher/questions.json').read_text())
-    assert len(public) == 131 and all(row['chapter'] == 1 for row in public)
+    assert sum(row['chapter'] == 1 for row in public) == 131
+    assert sum(row['chapter'] == 2 for row in public) == 148
     assert len(full) == 1563 and sum(row.get('kind') == 'textbook-example' for row in full) == 467
-    assert public == [row for row in full if row['chapter'] == 1]
-print('PASS stale archive rejection, teacher isolation and Chapter 1 parity')
+    assert public == [row for row in full if row['chapter'] in (1, 2)]
+print('PASS stale archive rejection, teacher isolation and Chapters 1 and 2 parity')

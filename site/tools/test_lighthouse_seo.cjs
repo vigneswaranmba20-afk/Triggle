@@ -106,7 +106,7 @@ async function checkGrade12SearchArtifacts(temp) {
     assert(html.includes(mirrorMeta) && html.includes(`rel="canonical" href="${canonical}"`));
     assert(sitemap.includes(`<loc>${canonical}</loc>`) && html.includes('lang="ta"'));
     if (i) {
-      assert.equal(html.includes('Teacher password required'), i !== 1);
+      assert.equal(html.includes('Teacher password required'), i > 2);
       assert.doesNotMatch(html, /g12-ch\d+-(?:ex|example)|questions\.json|\/teacher\//);
       for (const language of ['en', 'ta']) {
         assert(html.includes(`../../g12-preview/?lang=${language}#chapter-${i}`));
