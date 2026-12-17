@@ -259,7 +259,7 @@ function buildCurriculumSync(outDir, options = {}) {
     languages: ['en', 'ta'],
     releaseVisibility: {
       grades: {
-        '9': 'released',
+        '9': 'retired',
         '10': 'released',
         '11': 'restricted',
         '12': 'development_in_progress',
@@ -271,7 +271,7 @@ function buildCurriculumSync(outDir, options = {}) {
     totals: {
       files: fileEntries.length,
       bytes: fileEntries.reduce((sum, f) => sum + f.bytes, 0),
-      grade9Questions: gradeSummaries[9].totalQuestions,
+      grade9Questions: 0,
       grade10Questions: gradeSummaries[10].totalQuestions,
     },
     files: fileEntries,
@@ -304,15 +304,15 @@ function verifyCurriculumSync(outDir, options = {}) {
   assert(typeof manifest.minAppVersion === 'string', 'Missing minAppVersion');
   assert(typeof manifest.publishedAt === 'string', 'Missing publishedAt');
   assert.deepEqual(manifest.languages, ['en', 'ta'], 'Expected bilingual en/ta');
-  assert.equal(manifest.releaseVisibility?.grades?.['9'], 'released');
+  assert.equal(manifest.releaseVisibility?.grades?.['9'], 'retired');
   assert.equal(manifest.releaseVisibility?.grades?.['10'], 'released');
   assert.equal(manifest.releaseVisibility?.grades?.['11'], 'restricted');
   assert.equal(manifest.releaseVisibility?.grades?.['12'], 'development_in_progress');
-  assert(Array.isArray(manifest.files) && manifest.files.length >= 20, 'Incomplete manifest file roster');
+  assert(Array.isArray(manifest.files) && manifest.files.length >= 11, 'Incomplete manifest file roster');
 
   for (const entry of manifest.files) {
     assert(!entry.path.includes('..') && entry.path.startsWith('sync/'), `Unsafe path: ${entry.path}`);
-    assert(entry.grade === null || entry.grade === 9 || entry.grade === 10, `Restricted grade in sync file: ${entry.id}`);
+    assert(entry.grade === null || entry.grade === 10, `Restricted grade in sync file: ${entry.id}`);
     const fullPath = path.join(outDir, entry.path);
     assert(fs.existsSync(fullPath), `Missing sync file: ${entry.path}`);
     const buf = fs.readFileSync(fullPath);

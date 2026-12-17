@@ -246,7 +246,7 @@ async function checkNavigation(page, base) {
 async function checkOrdinaryRoutes(page, base) {
   const { source, target } = pairs[0];
   const unselected = 'c10-5-ex5-1-q2-i';
-  for (const [id, forged] of [[unselected, source], ['c9-5-ex5-2-q3', source], [target, unselected]]) {
+  for (const [id, forged] of [[unselected, source], ['c10-1-1-2-q1', source], [target, unselected]]) {
     await open(page, route(base, id, 'en', forged));
     assert.equal(await page.locator('#g10PracticePanel').isVisible(), false);
     assert.equal(await page.locator('#g10PracticeEntry').isVisible(), false);

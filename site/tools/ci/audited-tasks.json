@@ -4,7 +4,7 @@
   "tasks": {
     "node site/tools/test_speedguard.cjs": {
       "command": "node site/tools/test_speedguard.cjs",
-      "fingerprint": "fdacdd9d17f4e733fcfae6a806f520b330b0ab9d8e8c8156f2f551dff2d6ccfc"
+      "fingerprint": "aa9d1ec40feaa5659b1e8e9357320f65cf625a577263e554c08eb35ff4e80dae"
     },
     "python3 -m py_compile site/tools/trace_video_factory.py site/tools/trace_video_release.py": {
       "command": "python3 -m py_compile site/tools/trace_video_factory.py site/tools/trace_video_release.py",
@@ -20,7 +20,7 @@
     },
     "node tools/test_launchpad_android.cjs": {
       "command": "node tools/test_launchpad_android.cjs",
-      "fingerprint": "25fa655b2832e8e8d55153d90f42ded5ba87d49fd3b32cf331157997cda76310"
+      "fingerprint": "28bf8f25d13a7af3d942db673fecc2783e37d441b39d6c556d5e78de5b0ceff4"
     },
     "python3 tools/echo/generate.py --check": {
       "command": "python3 tools/echo/generate.py --check",
@@ -640,7 +640,7 @@
     },
     "node site/tools/test_paper_indigo_theme_browser.cjs": {
       "command": "node site/tools/test_paper_indigo_theme_browser.cjs",
-      "fingerprint": "c9d6a810b25b2d8b8c1cc00bd4041f5f77832592644954d485ec409f4c62d2f8"
+      "fingerprint": "0e5fc533fa12b453543c0b99f33573d17ace443b4634ec17d92de621d0805e41"
     },
     "node site/tools/test_g10_ch2_trace_browser.cjs": {
       "command": "node site/tools/test_g10_ch2_trace_browser.cjs",
@@ -760,15 +760,15 @@
     },
     "node site/tools/test_launchguard_migration_browser.cjs": {
       "command": "node site/tools/test_launchguard_migration_browser.cjs",
-      "fingerprint": "c1c1f6d777e2bfc79cb881f2ff56cc4557f8fe19cde4b891b5c882a31337254a"
+      "fingerprint": "129344ac0fad49bd558d03cd864d4b2e446750b71ccd57cda0cb82b039b33356"
     },
     "node site/tools/test_lighthouse_seo.cjs": {
       "command": "node site/tools/test_lighthouse_seo.cjs",
-      "fingerprint": "2ca063a7dcf2e84c2a57611f69b7ed15ddf7e55e057a4ae822ec4415942d230c"
+      "fingerprint": "197e2460a2e4b4ad2e82a63dda531d7c5a61931094760896e12847f96d28d2e4"
     },
     "node site/tools/test_g10_worked_examples_browser.cjs": {
       "command": "node site/tools/test_g10_worked_examples_browser.cjs",
-      "fingerprint": "65830cfacb300d2c215015f77b95c6fbfaf6880a92d54d8084eb52fd9616fc96"
+      "fingerprint": "e3b628de7e5a09f1b9f5268d4a0421479f94fcc7955921cb81e942f8b3bf572c"
     },
     "node site/tools/test_g10_socrates_visuals_browser.cjs": {
       "command": "node site/tools/test_g10_socrates_visuals_browser.cjs",
@@ -776,7 +776,7 @@
     },
     "node site/tools/test_g10_independent_practice_browser.cjs": {
       "command": "node site/tools/test_g10_independent_practice_browser.cjs",
-      "fingerprint": "3359ec381fb01c1197bd5e6c75616f51535a285f39c81e3fbddc9eaf5d233829"
+      "fingerprint": "0e9cd0529d1451542acc8076b54e5b36fc3b63cf67a2873c1ebb7fae16014255"
     },
     "node site/tools/test_zen_study_parity_browser.cjs": {
       "command": "node site/tools/test_zen_study_parity_browser.cjs",
@@ -808,7 +808,7 @@
     },
     "node site/tools/test_g10_independent_practice_browser.cjs --webkit": {
       "command": "node site/tools/test_g10_independent_practice_browser.cjs --webkit",
-      "fingerprint": "a20d95b10ec2dc59d46c072518de34d160a3ee5151e33ce50ade2226f185b44f"
+      "fingerprint": "c1501094425b97feb64cb1eed62ff9afdcc2901982f986f16aab0fb10c19d199"
     },
     "node site/tools/test_g10_ch5_line_figures_browser.cjs --webkit": {
       "command": "node site/tools/test_g10_ch5_line_figures_browser.cjs --webkit",
@@ -816,7 +816,7 @@
     },
     "node site/tools/test_speedguard.cjs --browser": {
       "command": "node site/tools/test_speedguard.cjs --browser",
-      "fingerprint": "8029ea8141763fcfc826bad694ef76feff187a51833c770f733b64aa44a37d16"
+      "fingerprint": "b61f8474ef7fe8bd6d17da322c8dc20b2305bf7d0d9ed09371ca113e4828fa38"
     },
     "node site/tools/test_g12_matrix_concepts_browser.cjs": {
       "command": "node site/tools/test_g12_matrix_concepts_browser.cjs",
@@ -1224,7 +1224,7 @@
     },
     "node development/g12/test_auth_security.mjs \"$G12_STAGE\"": {
       "command": "node development/g12/test_auth_security.mjs \"$G12_STAGE\"",
-      "fingerprint": "7d1d9445ee45c7922fa4750c17ef8e34eeca2c2dc024b62d4c77bc65cfdb0856"
+      "fingerprint": "615d7e5487b1a04a84b19293907f2f10d6170abae8147bc1d205c1f6947f1e0e"
     },
     "python development/g12/test_browser.py \"$G12_STAGE\"/site/g12-preview \"$G12_SCREENSHOTS\"": {
       "command": "python development/g12/test_browser.py \"$G12_STAGE\"/qa-reader \"$G12_SCREENSHOTS\"",
