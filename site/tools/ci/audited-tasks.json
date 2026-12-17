@@ -4,7 +4,7 @@
   "tasks": {
     "node site/tools/test_speedguard.cjs": {
       "command": "node site/tools/test_speedguard.cjs",
-      "fingerprint": "aa9d1ec40feaa5659b1e8e9357320f65cf625a577263e554c08eb35ff4e80dae"
+      "fingerprint": "1a2c0aa75b5bd76948a4dc442a07dc0c7a0467cc469c7dd68a03209662a09b7e"
     },
     "python3 -m py_compile site/tools/trace_video_factory.py site/tools/trace_video_release.py": {
       "command": "python3 -m py_compile site/tools/trace_video_factory.py site/tools/trace_video_release.py",
@@ -24,11 +24,11 @@
     },
     "python3 tools/echo/generate.py --check": {
       "command": "python3 tools/echo/generate.py --check",
-      "fingerprint": "28ead58125b8c053c1b7575a58ec46621fb2f1670a3d61d84381146317904a70"
+      "fingerprint": "4457090fd6bf491bcfcfe52fa192eb38f5668a4c5ef45371e959692393ca4d79"
     },
     "python3 tools/echo/test_evidence.py": {
       "command": "python3 tools/echo/test_evidence.py",
-      "fingerprint": "04d697f8bb0477508c9ce6e4f8dacf94a20c47fedb75fddecc9d55f4148c4e77"
+      "fingerprint": "685283d92c320f6d3e4a0523222ce5b560a5215c9e394263d5ada5a3101d8a31"
     },
     "node site/tools/validate_curriculum.cjs": {
       "command": "node site/tools/validate_curriculum.cjs",
@@ -40,7 +40,7 @@
     },
     "node site/tools/test_exam_papers.cjs": {
       "command": "node site/tools/test_exam_papers.cjs",
-      "fingerprint": "08c68d09ba4f9db0c625a8b3cff48fa355d403867e3a0c33f59b70542007fa6c"
+      "fingerprint": "3baffa79fcbb4093118bd2972bc2fab1955f6e97bf6880d33f1af9a96038bf36"
     },
     "node site/tools/test_worked_example_display.cjs": {
       "command": "node site/tools/test_worked_example_display.cjs",
@@ -520,11 +520,11 @@
     },
     "node site/tools/test_echo_browser.cjs": {
       "command": "node site/tools/test_echo_browser.cjs",
-      "fingerprint": "fa390f72e4a649a59c9430de108e67a7f6ca1563e11a4a51796465a92213694e"
+      "fingerprint": "3118bfadbfbd3133346a4938e5644b860a8a24a20d2e1cd2c89fb0b4a444964b"
     },
     "node site/tools/test_exam_papers_browser.cjs": {
       "command": "node site/tools/test_exam_papers_browser.cjs",
-      "fingerprint": "cd27e8a92761083f228cc2885ebba5b51f27ca01f3fcfabeceb8e64955c4f8b5"
+      "fingerprint": "c243f3ad1f4c6ee5ab15a1367cb56b2d553c057f3a7c2b6075c5e61b2ccf6d84"
     },
     "node site/tools/test_g10_ch5_coordinate_figures_browser.cjs": {
       "command": "node site/tools/test_g10_ch5_coordinate_figures_browser.cjs",
@@ -760,11 +760,11 @@
     },
     "node site/tools/test_launchguard_migration_browser.cjs": {
       "command": "node site/tools/test_launchguard_migration_browser.cjs",
-      "fingerprint": "129344ac0fad49bd558d03cd864d4b2e446750b71ccd57cda0cb82b039b33356"
+      "fingerprint": "c3ec433f096df090cacd7652cb40f3fdde0163a60fff74752b308ee9a54ee5ad"
     },
     "node site/tools/test_lighthouse_seo.cjs": {
       "command": "node site/tools/test_lighthouse_seo.cjs",
-      "fingerprint": "197e2460a2e4b4ad2e82a63dda531d7c5a61931094760896e12847f96d28d2e4"
+      "fingerprint": "05df8b8ae9b9345f3b18983026709afe3fe521dd0a3fb078d492a1279b1b69ac"
     },
     "node site/tools/test_g10_worked_examples_browser.cjs": {
       "command": "node site/tools/test_g10_worked_examples_browser.cjs",
@@ -816,7 +816,7 @@
     },
     "node site/tools/test_speedguard.cjs --browser": {
       "command": "node site/tools/test_speedguard.cjs --browser",
-      "fingerprint": "b61f8474ef7fe8bd6d17da322c8dc20b2305bf7d0d9ed09371ca113e4828fa38"
+      "fingerprint": "24122536b069e1c5be63b9a7089733b3c1c1be4377f7ce286be5a8f7018000a4"
     },
     "node site/tools/test_g12_matrix_concepts_browser.cjs": {
       "command": "node site/tools/test_g12_matrix_concepts_browser.cjs",
@@ -1144,23 +1144,23 @@
     },
     "python docs/exam-intelligence/v3-1/build_v31_evidence.py --check": {
       "command": "python docs/exam-intelligence/v3-1/build_v31_evidence.py --check",
-      "fingerprint": "25aec1a2ccade8e6e957620835357a14d8341919c6f5aecaeb844cf18d816391"
+      "fingerprint": "25c84de88c294252abec58ad9ee3103a1aed0b9aa1fbf10e8ab3dc33ad8deafb"
     },
     "python docs/exam-intelligence/v3/build_catalogue.py --check": {
       "command": "python docs/exam-intelligence/v3/build_catalogue.py --check",
-      "fingerprint": "735586f3ea7939eb805b893a0b69d815e38601dddc65969bf1610f89c5f94c8f"
+      "fingerprint": "381cc515a9581713a9469a986c7974738eac4db76a380f26e2a87c976f570b68"
     },
     "python docs/exam-intelligence/v3/build_evidence.py --check": {
       "command": "python docs/exam-intelligence/v3/build_evidence.py --check",
-      "fingerprint": "e81102dca63c1417a50d542558fb900bdc27daf6fa9087c97167016a39c3250c"
+      "fingerprint": "13f3816ab554b2fd48f0ec91a7619a7efad50b595dc794f5ded4dfeb4232678e"
     },
     "python docs/exam-intelligence/v3-1/test_v31_regression.py": {
       "command": "python docs/exam-intelligence/v3-1/test_v31_regression.py",
-      "fingerprint": "61a462f1481624aff568c0a704322ce6eb776ba45fa40275e026b4046a5621b9"
+      "fingerprint": "5a35891c4222bd2ed929261721ba7175b0d4c1278e7bb7e6ce31aed61fe1ceca"
     },
     "node site/tools/test_g12_exam_browser.cjs": {
       "command": "node site/tools/test_g12_exam_browser.cjs",
-      "fingerprint": "2213a0aab50e1887814605ceefab27ade437183b9ccfb978984ae24cbf0d9c4b"
+      "fingerprint": "51881a1960ddda83de9e81e5b2870b2fc0aaf0e4414fe0e2c0fd62707e6fefb4"
     },
     "g12-staged": {
       "command": "bash site/tools/ci/tasks.sh g12-stage",
@@ -1300,7 +1300,7 @@
     },
     "node site/tools/test_cloudflare_release_browser.cjs --local \"$G12_STAGE\"": {
       "command": "node site/tools/test_cloudflare_release_browser.cjs --local \"$G12_STAGE\"",
-      "fingerprint": "94ec7619e0f647c45c3a09d0f43ee83f10a94a1a4ff02a260c045b3b30823e27"
+      "fingerprint": "a79dc9e1c9bb7e1c218594633c8eb60855835cc36f6233c27910de0d4a1cde8d"
     },
     "python development/g12/infinity/test_content.py": {
       "command": "python development/g12/infinity/test_content.py",

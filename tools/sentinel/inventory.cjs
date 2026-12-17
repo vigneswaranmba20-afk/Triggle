@@ -95,8 +95,8 @@ function readInventory(root) {
     return {id:video.id, route:`${chapter.conceptIndex}&concept=${video.conceptIndex}`, stream:video.streams.en.src};
   });
   assert.equal(new Set(videos.map(video => video.id)).size, videos.length);
-  const exams = [10, 12].map(grade => {
-    const catalogue = json(grade === 12 ? 'exam-papers/g12/manifest.json' : 'exam-papers/manifest.json');
+  const exams = [10].map(grade => {
+    const catalogue = json('exam-papers/manifest.json');
     const papers = catalogue.papers.map(({id, year, marks, pageRange, mathsOnlyPdf:pdf}) => {
       assert.equal(pageRange.end - pageRange.start + 1, pdf.pageCount, id);
       assert(pdf.path.startsWith('./pdfs/') && !pdf.path.includes('..'), id);

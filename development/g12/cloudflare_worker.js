@@ -335,9 +335,7 @@ async function readCodeFromBody(request) {
 function isHtmlEntryRequest(request, pathname) {
   if (
     pathname === '/site/g12-preview/' ||
-    pathname === '/site/g12-preview/index.html' ||
-    pathname === '/site/g12-preview/exam-papers/' ||
-    pathname === '/site/g12-preview/exam-papers/index.html'
+    pathname === '/site/g12-preview/index.html'
   ) return true;
   if (request.headers.get('Sec-Fetch-Mode') === 'navigate') {
     const lastSegment = pathname.split('/').pop() || '';
@@ -921,6 +919,15 @@ export async function handleRequest(request, env, options = {}) {
     const url = new URL(request.url);
     const { pathname } = url;
     const publicMode = isPublicMode(env);
+
+    // Retire reader copies, old bookmarks and direct downloads before auth or asset fallback.
+    if (/^\/(?:site\/)?g12-preview\/(?:teacher\/)?(?:exam-papers(?:\/|$)|exam-questions\.(js|css)$)/i.test(pathname) ||
+        (/^\/site\/exam-papers(?:\/|$)/i.test(pathname) &&
+         (url.searchParams.getAll('class').includes('12') ||
+          url.searchParams.getAll('question').some(id => id.startsWith('tn-dge-g12-')) ||
+          /^\/site\/exam-papers\/(?:g12(?:\/|$)|answer-keys\/|pdfs\/tn-g12-|spectrum-levels\.js$)/i.test(pathname)))) {
+      return jsonResponse({error:'not_found'}, 404);
+    }
 
     // Reject ambiguous asset spellings before Pages normalizes the path.
     if (/%|\\|\/\//.test(pathname) && /g12|teacher|%2f|%5c/i.test(pathname)) {

@@ -187,7 +187,7 @@ async function checkChapterPayloads(page, url) {
     const worker = await import(pathToFileURL(path.join(stage, '_worker.js')).href);
     const TEST_CODE = '07913';
     const TEST_SECRET = crypto.randomBytes(48).toString('hex');
-    // Exercise the same encrypted PDF and catalogue paths as the Pages upload.
+    // Exercise the same protected teacher tree as the Pages upload.
     const {seal} = await import('../../development/g12/seal.mjs');
     const reference = path.join(stage, 'unsealed-reference');
     await seal(stage, reference, TEST_SECRET);
@@ -477,8 +477,7 @@ async function checkChapterPayloads(page, url) {
           const redirects = fs.readFileSync(path.join(stage, '_redirects'), 'utf8');
           assert(!redirects.split('\n').filter(line => line && !line.startsWith('#')).some(line => line.includes('/exam-papers/pdfs/')),
             'Mathematics download paths must never redirect to all-subject bundles');
-          const publicG12 = JSON.parse(fs.readFileSync(path.join(stage, 'site/exam-papers/g12/manifest.json')));
-          for (const paper of [...manifest.papers, ...publicG12.papers]) {
+          for (const paper of manifest.papers) {
             const asset = await ctx.request.get(new URL(pdfLinks.href(paper), url).href, { maxRedirects: 0 });
             assert.equal(asset.status(), 200, paper.id + ' Mathematics download');
             assert.equal(asset.headers()['content-type'], 'application/pdf');
@@ -512,18 +511,10 @@ async function checkChapterPayloads(page, url) {
           await page.waitForFunction(() => window.TriggleEcho);
           assert.equal(await page.locator('.exam-metadata').count(), 0, 'An unsplit partial match must never get an exam tag');
           await page.goto(url);
-          await page.locator('#epTabG12').click();
-          await page.locator('#epG12LockedTitle').waitFor();
-          assert.equal(await page.locator('.ep-card').count(), 0, 'A locked site must keep its reviewer gate');
-          await page.goto(url + '?class=12&mode=public&lang=ta');
-          await page.locator('.ep-card').first().waitFor();
-          assert.equal(await page.locator('.ep-card').count(), publicG12.papers.length, 'Explicit public links can open the published catalogue');
-
-          // Requests to Grade 12 are blocked before the reviewer authenticates.
-          for (const asset of ['', 'manifest.json', 'pdfs/tn-g12-2026-mar-maths.pdf']) {
-            const response = await ctx.request.get(srv.origin + '/site/g12-preview/exam-papers/' + asset);
-            assert.equal(response.status(), 401, 'Unauthenticated Grade 12 asset: ' + asset);
-          }
+          assert.equal(await page.locator('#epTabG12').count(), 0);
+          const retired = ['/site/exam-papers/?class=12&mode=public', '/site/exam-papers/g12/manifest.json',
+            '/site/g12-preview/exam-papers/', '/site/g12-preview/exam-papers/pdfs/tn-g12-2026-mar-maths.pdf'];
+          for (const asset of retired) assert.equal((await ctx.request.get(srv.origin + asset, {maxRedirects:0})).status(), 404, asset);
           const unlockRes = await ctx.request.post(srv.origin + '/site/g12-preview/__auth/unlock', {
             headers: {
               'Content-Type': 'application/json',
@@ -533,12 +524,7 @@ async function checkChapterPayloads(page, url) {
             data: JSON.stringify({ code: TEST_CODE }),
           });
           assert.equal(unlockRes.status(), 200, 'Reviewer unlock failed');
-          await page.goto(srv.origin + '/site/g12-preview/exam-papers/');
-          await page.locator('.ep-card').first().waitFor();
-          assert.deepEqual(await page.locator('.ep-card').evaluateAll(els => els.map(e => Number(e.dataset.year))), publicG12.papers.map(p => p.year));
-          const g12PdfAuth = await ctx.request.get(srv.origin + '/site/g12-preview/exam-papers/pdfs/tn-g12-2026-mar-maths.pdf');
-          assert.equal(g12PdfAuth.status(), 200);
-          assert.equal(g12PdfAuth.headers()['x-frame-options'], 'SAMEORIGIN');
+          for (const asset of retired) assert.equal((await ctx.request.get(srv.origin + asset, {maxRedirects:0})).status(), 404, asset);
         }
 
         assert.deepEqual(errors, [], `Console/page errors at ${width}px: ${errors.join('; ')}`);

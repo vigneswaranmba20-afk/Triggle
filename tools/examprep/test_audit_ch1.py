@@ -57,9 +57,14 @@ class ExamPrepAuditTests(unittest.TestCase):
         self.assertEqual(audit_ch1.main(["--check"]), 0)
 
     def test_pdf_cache_reuses_sha256_extraction(self):
-        sample_pdf = audit_ch1.REPO / "site/exam-papers/pdfs/tn-g12-2022-may-maths.pdf"
+        import fitz
         with tempfile.TemporaryDirectory() as tmp:
             cache = Path(tmp)
+            sample_pdf = cache / "fixture.pdf"
+            with fitz.open() as pdf:
+                for _ in range(15):
+                    pdf.new_page().insert_text((72, 72), "Synthetic cache test")
+                pdf.save(sample_pdf)
             first = audit_ch1.extract_pdf_with_cache(sample_pdf, cache)
             second = audit_ch1.extract_pdf_with_cache(sample_pdf, cache)
             self.assertEqual(first["sha256"], second["sha256"])

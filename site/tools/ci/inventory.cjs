@@ -262,7 +262,7 @@ const EXPLICIT = {
     domains: ['exam-papers', 'g12-exam'],
     grades: [10, 12], chapters: [],
     shared: ['exam-papers'], security: true, math: true,
-    directDeps: ['site/exam-papers/manifest.json', 'site/exam-papers/g12/manifest.json'],
+    directDeps: ['site/exam-papers/manifest.json', 'docs/exam-intelligence/echo/grade12-facts.json'],
     transitiveDeps: ['site/exam-papers/'],
   },
   'node site/tools/test_exam_papers_browser.cjs': {
@@ -270,7 +270,7 @@ const EXPLICIT = {
     domains: ['exam-papers', 'g12-exam'],
     grades: [10, 12], chapters: [],
     shared: ['exam-papers', 'bilingual', 'mobile'], security: true, math: true,
-    directDeps: ['site/exam-papers/index.html', 'site/exam-papers/student.js', 'site/exam-papers/student.css', 'site/exam-papers/exam-papers.js', 'development/g12/seal.mjs', 'development/g12/cloudflare_worker.js'],
+    directDeps: ['site/exam-papers/index.html', 'site/exam-papers/student.js', 'site/exam-papers/student.css', 'site/exam-papers/student-copy.js', 'development/g12/seal.mjs', 'development/g12/cloudflare_worker.js'],
     transitiveDeps: ['site/exam-papers/', 'site/assets/vendor/katex/'],
   },
   'node site/tools/test_echo_browser.cjs': {
@@ -569,12 +569,12 @@ function classifyG12(task) {
   }
   if (id.includes('docs/exam-intelligence/') || id === 'node site/tools/test_g12_exam_browser.cjs') {
     return {
-      purpose: 'Grade 12 public exam intelligence catalogue, evidence, and browser regression checks',
+      purpose: 'Grade 12 archive exclusion, textbook tag evidence, and browser regression checks',
       domains: ['g12-exam', 'exam-papers'],
       grades: [12], chapters: ALL_G12,
       shared: ['exam-papers', 'bilingual'], security: false, math: true,
-      directDeps: ['docs/exam-intelligence/', 'site/exam-papers/g12/'],
-      transitiveDeps: ['development/g12/exam-papers/'],
+      directDeps: ['docs/exam-intelligence/', 'site/exam-papers/'],
+      transitiveDeps: ['development/g12/'],
     };
   }
   if (id.startsWith('python development/g12/test_browser.py ')) {

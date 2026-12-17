@@ -82,23 +82,8 @@ function validateManifest(manifestPath, baseDir, expectedGrade, expectedYears) {
         `Answer keys must contain one or both supported media on ${p.id}`);
       for (const [medium, entry] of Object.entries(p.answerKey)) {
         assert(entry && typeof entry === 'object', `Missing ${medium} answerKey on ${p.id}`);
-        if (entry.unofficial === true) {
-          const keyName = `tn-g12-2025-jun-supp-maths-answer-key-unofficial-${medium}.pdf`;
-          assert.equal(p.id, 'tn-dge-g12-2025-jun-supp-maths', 'Only the June 2025 independent key is permitted');
-          assert.equal(entry.url, './answer-keys/' + keyName, `Local independent PDF required for ${p.id} (${medium})`);
-          assert.equal(entry.official, false, 'Independent key is never official');
-          assert.equal(entry.sourceType, 'independent');
-          assert.equal(entry.publisher, 'VER labs');
-          assert.equal(entry.questionPaperSha256, p.mathsOnlyPdf.sha256, 'Key is bound to the June 2025 paper PDF');
-          const keyFile = path.join(G10_DIR, 'answer-keys', keyName);
-          assert.equal(sha256(keyFile), entry.sha256, `Independent key checksum mismatch (${medium})`);
-          assert.equal(fs.statSync(keyFile).size, entry.fileSizeBytes);
-          assert.equal(fs.readFileSync(keyFile).subarray(0, 5).toString(), '%PDF-');
-          assert.equal(entry.pageCount, 14, 'Recorded page count');
-        } else {
         assert.match(entry.url, /^https:\/\/(?:padasalai\.info\/.+\.pdf|drive\.google\.com\/uc\?export=download&id=[A-Za-z0-9_-]+)$/,
           `Direct PDF URL required for ${p.id} (${medium})`);
-        }
         assert.equal(typeof entry.official, 'boolean', `Boolean official flag required for ${p.id} (${medium})`);
         assert(typeof entry.publisher === 'string' && entry.publisher.trim().length > 0, `Publisher required for ${p.id} (${medium})`);
         assert.match(entry.verifiedAt, /^20\d{2}-\d{2}-\d{2}$/, `ISO verifiedAt date required for ${p.id} (${medium})`);
@@ -135,53 +120,11 @@ function validateManifest(manifestPath, baseDir, expectedGrade, expectedYears) {
 }
 
 const g10 = validateManifest(path.join(G10_DIR, 'manifest.json'), G10_DIR, 10, [2026, 2026, 2025, 2025, 2024, 2024, 2023, 2022]);
-const g12 = validateManifest(path.join(G12_DIR, 'manifest.json'), G12_DIR, 12, [2026, 2026, 2025, 2025, 2024, 2024, 2023, 2022]);
-
-const publicG12 = JSON.parse(fs.readFileSync(path.join(G10_DIR, 'g12/manifest.json'), 'utf8'));
-assert.deepEqual(publicG12.papers.map(p => p.id), g12.papers.map(p => p.id));
-assert.deepEqual(publicG12.papers.map(p => p.answerKey || null), g12.papers.map(p => p.answerKey || null),
-  'Public and development Grade 12 answerKey metadata must match');
-const recoveredMarch = publicG12.papers.find(p => p.id === 'tn-dge-g12-2026-mar-maths');
-assert.deepEqual(Object.keys(recoveredMarch.answerKey).sort(), ['en', 'ta']);
-for (const medium of ['en', 'ta']) {
-  assert.equal(recoveredMarch.answerKey[medium].sourceType, 'public-mirror');
-  assert.deepEqual(recoveredMarch.answerKey[medium].bookletCodes, ['A', 'B'],
-    'March marking schemes retain their original A/B source ordering');
+for (const dir of [G12_DIR, path.join(G10_DIR, 'g12'), path.join(G10_DIR, 'answer-keys')]) {
+  assert(!fs.existsSync(dir), 'Retired Grade 12 archive: ' + dir);
 }
-assert.equal(fs.existsSync(path.join(G10_DIR, 'guides/g12-2026-mar-booklet-m.pdf')), false,
-  'The independent booklet M guide must not ship in the student release');
-const archivedGuide = path.join(REPO, 'docs/exam-intelligence/answer-keys/march-2026-booklet-m-reference.pdf');
-assert.equal(sha256(archivedGuide), '54d80be4f7527764d7cf3a2f742ee3b8f4e0731a4bb3a0fd2782de23f2482b7e',
-  'Preserve the independent guide unchanged in the provenance archive');
-const recoveredJuly = publicG12.papers.find(p => p.id === 'tn-dge-g12-2024-jul-supp-maths');
-assert.deepEqual(Object.keys(recoveredJuly.answerKey), ['ta'], 'July 2024 must not invent an English-medium key');
-assert.equal(recoveredJuly.answerKey.ta.sourceType, 'public-mirror');
-const june2025 = publicG12.papers.find(p => p.id === 'tn-dge-g12-2025-jun-supp-maths');
-assert.deepEqual(Object.keys(june2025.answerKey).sort(), ['en', 'ta'], 'June 2025 independent key in both media');
-for (const medium of ['en', 'ta']) {
-  assert.equal(june2025.answerKey[medium].unofficial, true, 'June 2025 key is labelled unofficial');
-  assert.equal(june2025.answerKey[medium].official, false);
-}
-assert.equal(fs.readdirSync(path.join(G10_DIR, 'answer-keys')).length, 2, 'Only the two independent June 2025 PDFs ship in answer-keys');
-for (const paper of publicG12.papers) {
-  validatePdf(paper, G10_DIR);
-  const session = `${paper.year}-${paper.session.code.toLowerCase()}`;
-  const pack = JSON.parse(fs.readFileSync(path.join(G10_DIR, 'g12', session + '.json'), 'utf8'));
-  if (paper.pdfOnly) {
-    assert.equal(pack.pdfOnly, true, paper.id);
-    assert.deepEqual(pack.index.questions, [], paper.id);
-    assert.deepEqual(pack.index.solutions, {}, paper.id);
-    assert.deepEqual(pack.prompts, {}, paper.id);
-    continue;
-  }
-  for (const question of pack.index.questions) {
-    for (const page of question.pdfPages || [question.pdfPage]) {
-      assert.equal(pdfLinks.pageNumber(paper, page), page - paper.pageRange.start + 1,
-        question.id + ' must point to the same source question in the extracted PDF');
-    }
-  }
-}
-const expectedPdfs = [...g10.papers, ...publicG12.papers].map(pdfLinks.filename).sort();
+assert.equal(g10.gradeAccess[12], undefined);
+const expectedPdfs = g10.papers.map(pdfLinks.filename).sort();
 assert.deepEqual(fs.readdirSync(path.join(G10_DIR, 'pdfs')).sort(), expectedPdfs,
   'Public downloads must contain exactly the verified Mathematics extracts');
 const index = JSON.parse(fs.readFileSync(path.join(G10_DIR, 'intelligence.json'), 'utf8'));
@@ -303,4 +246,4 @@ assert(!index.questions.find(q => q.id === 'tn-g10-2026-q35').relationship);
 const sw = fs.readFileSync(path.join(REPO, 'site/service-worker.js'), 'utf8');
 assert(!/\.pdf['"]/.test(sw), 'site/service-worker.js must not precache PDFs');
 
-console.log(`PASS Grade 10 exam static verification: ${solutions.length} bilingual question–answer pairs, ${g10.papers.length} Grade 10 papers + ${g12.papers.length} Grade 12 Mathematics downloads verified (checksums, sizes, local page offsets, exact asset inventory, zero PDF precache)`);
+console.log(`PASS Grade 10 exam static verification: ${solutions.length} bilingual question–answer pairs, ${g10.papers.length} Grade 10 papers and zero Grade 12 Mathematics downloads verified (checksums, sizes, local page offsets, exact asset inventory, zero PDF precache)`);

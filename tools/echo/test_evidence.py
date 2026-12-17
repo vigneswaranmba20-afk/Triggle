@@ -32,6 +32,12 @@ class EvidenceTests(unittest.TestCase):
                 self.assertNotIn('solution', e)
                 self.assertEqual(e['classification'], 'EXACT')
                 continue
+            if q['grade'] == 12:
+                self.assertNotIn('solution', e)
+                self.assertNotIn('prompt', q)
+                self.assertEqual(e['marks'], q['marks'])
+                self.assertEqual(e['number'], q['number'])
+                continue
             route=parse_qs(urlsplit(e['solution']).query)
             self.assertEqual(route['question'],[q['id']])
             self.assertEqual(route['paper'],[e['slug']])

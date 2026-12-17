@@ -93,7 +93,7 @@ def build_review(out, rows):
     data["textbookHolds"] = list(holds)
     data["textbookMeta"] = build_textbook_meta(rows, holds)
     data["conceptChecks"] = concept_checks()
-    data["revision"] = revision_index(data, rows, data["textbookMeta"])
+    data["revision"] = revision_index(data, rows)
     # Stored as a versioned script so the existing offline worker precaches the
     # bank alongside the renderer. The standard build never copies these files.
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"))

@@ -1,4 +1,5 @@
 'use strict';
+try { localStorage.removeItem('triggle-exam-g12-progress-v1'); } catch { /* Storage unavailable. */ }
 const root=document.querySelector('#main');
 const language=document.querySelector('#language');
 const release=document.documentElement.dataset.release;
@@ -312,16 +313,16 @@ function queueFormulaLayout(){
   if(formulaFrame)return;
   formulaFrame=requestAnimationFrame(()=>{
     formulaFrame=0;
-    const chapterOneQuestion=/^(?:g12-ch1-(?:ex1\.|example-1\.)|exam-questions-1\/)/.test(root.dataset.route);
+    const chapterOneQuestion=/^g12-ch1-(?:ex1\.|example-1\.)/.test(root.dataset.route);
     const formulas=root.querySelectorAll(chapterOneQuestion||root.dataset.route?.includes('-example-') ? '.formula, .formula-inline' : '.formula, .infinity-panel .formula-inline');
     const changes=[];
     for(const formula of formulas){
       if(!formula.getClientRects().length)continue;
       const block=formula.classList.contains('formula');
-      const width=block?formula.clientWidth:(formula.closest('.prose,.option-content,.examprep-opt-body') || formula.parentElement)?.clientWidth;
+      const width=block?formula.clientWidth:(formula.closest('.prose,.option-content') || formula.parentElement)?.clientWidth;
       if(!width)continue;
       const content=formula.querySelectorAll('.katex-html > .base, .katex-display > .katex > .katex-html');
-      const unit=chapterOneQuestion && !block && formula.closest('.prompt,.vp-panel[data-mode="detailed"],.examprep-prompt,.examprep-answer');
+      const unit=chapterOneQuestion && !block && formula.closest('.prompt,.vp-panel[data-mode="detailed"]');
       const wide=unit ? formula.querySelector('.katex-html').getBoundingClientRect().width>width+1 :
         block?formula.scrollWidth>width+1:
         [...content].some(part=>part.getBoundingClientRect().width>width+1);
@@ -602,13 +603,10 @@ function renderChapter1Block(){
   wrap.append(title);
   const sections=el('div','','section-links hub-tiles');
   const exCount=questions.filter(q=>chapterOf(q)===1&&q.kind==='textbook-example').length;
-  const examCount=window.G12ExamQuestions?.summary(questions,1,lang).uniqueQuestionCount||0;
-  const examIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6m-6 4h6m-6 4h4"/></svg>';
   sections.append(
     hubTile('labs',BOOK_ICON,T('Concepts','கருத்துகள்'),typeof Labs!=='undefined'?T(Labs.length+' concepts',Labs.length+' கருத்துகள்'):''),
     hubTile('workshop',LAB_ICON,T('Interactive workshop','ஊடாடும் பயிற்சிக்கூடம்'),T('9 labs','9 ஆய்வகங்கள்')),
     ...(exCount?[exampleTile(1,exCount)]:[]),
-    ...(examCount?[hubTile('exam-questions-1',examIcon,T('Exam Questions','தேர்வு வினாக்கள்'),T(examCount+' questions',examCount+' வினாக்கள்'))]:[])
   );
   wrap.append(sections,el('h2',T('Exercises','பயிற்சிகள்'),'section'));
   const g=grid();g.classList.add('chapter-grid');g.setAttribute('aria-label',T('Chapter 1 exercises','அத்தியாயம் 1 பயிற்சிகள்'));wrap.append(g);
@@ -1524,7 +1522,6 @@ function render(keepOpen=false){
     return;
   }
   const examplesRoute=id.match(/^examples-(\d+)$/);
-  if(window.G12ExamQuestions?.render(id,{root,el,T,lang,questions,breadcrumb,paragraph,math,answerSection,releaseAsset,queueFormulaLayout}))return;
   if(window.InfinityReview?.render(id))return;
   if(chapter&&questions.some(q=>chapterOf(q)===Number(chapter[1])))chapterView(Number(chapter[1]));
   else if(examplesRoute&&questions.some(q=>chapterOf(q)===Number(examplesRoute[1])&&q.kind==='textbook-example'))examplesView(Number(examplesRoute[1]));
@@ -1599,7 +1596,6 @@ language.onclick=()=>{
     root.querySelector('.guru-tabs #method-1[aria-selected="true"]');
   const open=Boolean(document.querySelector('#deep')?.open);
   const revisionOpen=Boolean(root.querySelector('.infinity-revision')?.open);
-  const examState=window.G12ExamQuestions?.captureState(root);
   const practice=root.dataset.route?.startsWith('practice/');
   const headerHeight=document.querySelector('body>header').offsetHeight;
   const anchor=practice?[...root.querySelectorAll('.practice-questions [data-question-id]')]
@@ -1611,7 +1607,6 @@ language.onclick=()=>{
   lang=T('ta','en');
   save('g12-preview-language',lang);
   render(open);
-  if(examState)window.G12ExamQuestions?.restoreState(root,examState);
   if(secondMethod){
     root.querySelector('.guru-tabs #method-1')?.click();
     language.focus({preventScroll:true});

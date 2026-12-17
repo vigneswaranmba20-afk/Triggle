@@ -284,8 +284,8 @@ async function checkMigration(browser, local) {
     assert.deepEqual(shell, {redirected:false, url:base.href});
     assert(await page.evaluate(async key => {
       const saved = await (await caches.open(key)).match('./exam-papers/g12/manifest.json');
-      return (await saved.json()).papers.length === 8;
-    }, keys[0]), 'Refresh a previously visited Grade 12 pack during worker migration');
+      return !saved;
+    }, keys[0]), 'Discard previously visited Grade 12 packs');
     assert(await page.evaluate(async key => {
       const saved = await (await caches.open(key)).match('./exam-papers/echo-index.js');
       return (await saved.text()).includes('tn-dge-g10-2024-jul-supp-maths-q41');
@@ -303,36 +303,12 @@ async function checkMigration(browser, local) {
     await tags.first().waitFor();
     assert.deepEqual(await tags.allTextContents(), expectedTags);
     await context.setOffline(false);
-    const exam = route(base, {
-      class: 12, mode: 'public', lang: 'ta', question: 'tn-dge-g12-2026-mar-maths-q32',
-    }, 'exam-papers/');
-    await page.goto(exam.href);
-    const examQuestion = page.locator('[data-question-id="tn-dge-g12-2026-mar-maths-q32"]');
-    await examQuestion.waitFor();
-    assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
-    assert.equal(await examQuestion.locator('a[target="_blank"]').getAttribute('href'),
-      './pdfs/tn-g12-2026-mar-maths.pdf#page=8',
-      'The migrated reader must open the Maths extract at Q32, not the all-subject source page');
-    assert.match(await examQuestion.locator('a').first().getAttribute('href'), /g12-preview\/\?lang=ta#g12-ch3-ex3\.5-q6$/);
-    await page.waitForFunction(async key => {
-      const saved = await caches.open(key);
-      const files = await saved.keys();
-      return files.some(file => file.url.endsWith('/exam-papers/')) &&
-        files.some(file => file.url.endsWith('/g12/2026-mar.json')) &&
-        files.some(file => new URL(file.url).pathname.endsWith('/exam-papers/student.js'));
-    }, keys[0]);
-    assert.equal(await page.evaluate(async key =>
-      Boolean(await (await caches.open(key)).match('./exam-papers/g12/2022-may.json')), keys[0]), false);
+    for (const file of ['g12/2022-may.json', 'g12/manifest.json', 'pdfs/tn-g12-2026-mar-maths.pdf']) {
+      const target = new URL('exam-papers/' + file, base);
+      assert.equal((await context.request.get(target.href)).status(), 404);
+      assert.equal(await page.evaluate(async url => Boolean(await caches.match(url)), target.href), false);
+    }
     await context.setOffline(true);
-    await page.reload();
-    await examQuestion.waitFor();
-    assert.equal(await page.locator('html').getAttribute('lang'), 'ta');
-    exam.searchParams.set('lang', 'en');
-    await page.goto(exam.href);
-    await examQuestion.waitFor();
-    assert.equal(await page.locator('html').getAttribute('lang'), 'en');
-    assert.match(await examQuestion.locator('a').first().getAttribute('href'), /g12-preview\/\?lang=en#g12-ch3-ex3\.5-q6$/);
-    assert.match(await examQuestion.innerText(), /requires an internet connection/);
     const retained = route(base, {class:10, chapter:'g10-ch6', section:'concepts', concept:0, lang:'ta'}, 'index.html');
     retained.hash = 'reopen';
     await page.goto(retained.href);
@@ -361,7 +337,7 @@ async function checkMigration(browser, local) {
     await page.locator(worked).waitFor();
     assert.equal(await page.locator('.ep-lesson > .exam-metadata').innerText(), expected);
     assert.equal(await page.locator('html').getAttribute('lang'),'ta');
-    console.log('PASS stale-worker migration, retained Grade 10 access, refreshed Grade 12 catalogue, and bilingual exam reload offline');
+    console.log('PASS stale-worker migration, retained Grade 10 access, retired Grade 12 catalogue, and bilingual exam reload offline');
   } finally {
     await context.close();
   }

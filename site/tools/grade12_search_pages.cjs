@@ -58,14 +58,14 @@ ${mirrorMeta}
 <h2>Textbook exercises <span lang="ta">· பாடநூல் பயிற்சிகள்</span></h2>
 <ul>${exercises.map(ex => `<li><a href="${readerLink('../../','ex-'+ex,'en')}">Exercise ${ex}</a> · <a lang="ta" href="${readerLink('../../','ex-'+ex,'ta')}">பயிற்சி ${ex}</a></li>`).join('')}</ul>`);
   }
-  const description = 'Samacheer Kalvi Class 12 Mathematics textbook exercises, explanations and public examination resources in English and Tamil.';
+  const description = 'Samacheer Kalvi Class 12 Mathematics textbook exercises and explanations in English and Tamil.';
   write('index.html', paths[0], 'Class 12 Samacheer Maths Solutions | English and Tamil', description,
     `<nav aria-label="Breadcrumb"><a href="../">Samacheer Maths</a></nav>
 <h1>Class 12 Samacheer Kalvi Mathematics</h1><p>${description}</p>
 <p lang="ta">12 ஆம் வகுப்புச் சமச்சீர் கல்விக் கணிதப் பயிற்சிகள், தீர்வுகள் மற்றும் பொதுத்தேர்வுப் பயிற்சி தமிழிலும் ஆங்கிலத்திலும் கிடைக்கும்.</p>
 <h2>Chapters <span lang="ta">· அத்தியாயங்கள்</span></h2>
 <ol>${chapters.map(({number,title})=>`<li><a href="${chapterPath(number)}">${escape(title.en)} <span lang="ta">· ${escape(title.ta)}</span></a></li>`).join('')}</ol>
-<p><a href="../exam-papers/?class=12&amp;mode=public">Class 12 public examination papers</a> · <a href="../video-lessons/">Visual lessons</a></p>`);
+<p><a href="../video-lessons/">Visual lessons</a></p>`);
   return paths;
 }
 

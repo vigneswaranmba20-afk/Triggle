@@ -83,17 +83,6 @@ window.InfinityReview = (() => {
       paths.append(revisionTile);
     }
     if (examplesTile) paths.append(examplesTile);
-    if (chapter === 1 && window.G12ExamQuestions) {
-      const examSummary = window.G12ExamQuestions.summary(questions, 1, lang);
-      if (examSummary.uniqueQuestionCount > 0) {
-        const examIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6m-6 4h6m-6 4h4"/></svg>';
-        const examTile = hubTile('exam-questions-1', examIcon,
-          T('Exam Questions', 'தேர்வு வினாக்கள்'),
-          questionCount(examSummary.uniqueQuestionCount));
-        examTile.classList.add('study-exam-questions');
-        paths.append(examTile);
-      }
-    }
     paths.append(practiceTile);
     section.querySelector('.section-links')?.remove();
     section.querySelector('h2.section').before(paths);
@@ -213,24 +202,6 @@ window.InfinityReview = (() => {
         link(T('Practice concept MCQs', 'கருத்தின் பலவுள் தெரிவுப் பயிற்சி'), route(null, id))
       );
       notes.append(practiceLinks);
-      if (entry.history.length) {
-        const history = el('ul', '', 'infinity-exam-links');
-        for (const question of entry.history) {
-          const row = el('li');
-          const marks = question.marks + T(question.marks === 1 ? ' mark' : ' marks', ' மதிப்பெண்');
-          const anchor = el('a', question.year + ' · ' + T('Question ', 'வினா ') + question.number + ' · ' + marks, 'link');
-          const params = new URLSearchParams({
-            class: '12', mode: 'public', view: 'chapters', chapter: byAnyConcept.get(id).chapter,
-            question: question.id, answer: '1', lang
-          });
-          const origin = location.pathname.includes('/g12-preview/')
-            ? '../exam-papers/' : 'https://samacheermaths.in/site/exam-papers/';
-          anchor.href = origin + '?' + params;
-          row.append(anchor);
-          history.append(row);
-        }
-        notes.append(el('h3', T('Previous public examinations', 'முந்தைய பொதுத் தேர்வுகள்')), history);
-      }
     });
     return panel('', notes);
   }

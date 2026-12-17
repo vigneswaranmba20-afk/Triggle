@@ -27,8 +27,6 @@ const examAssetPaths = new Set([
   './exam-papers/student-copy.js', './exam-papers/practice-availability.js',
   './exam-papers/pdf-links.js', './exam-papers/echo-index.js',
   './exam-papers/textbook-references.js', './exam-papers/echo.css',
-  './assets/g12-question-header.css', './assets/g12-question-header.js',
-  './exam-papers/spectrum-levels.js',
   './assets/vendor/katex/katex.min.css', './assets/vendor/katex/katex.min.js',
   './assets/discovery.css', './assets/bond-light.css', './assets/ver-glyph.css',
   './assets/math-typesetting.css', './assets/math-notation.js', './data/curriculum.js',
@@ -38,9 +36,8 @@ const echoAssets = new Set(['echo-index.js','textbook-references.js','echo.css']
 const grade10ExamAssetPaths = new Set([
   './assets/ver-glyph.js', './assets/vendor/noto-sans-tamil/tamil.woff2',
 ].map(url));
-const supplementaryPack = /^(?:papers|g12)\/20[0-9]{2}-(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)-supp\.json$/;
+const supplementaryPack = /^papers\/20[0-9]{2}-(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)-supp\.json$/;
 const grade10ExamPack = /^(?:(?:manifest|intelligence|questions|chapters\/(?:overview|[1-8])|papers\/202[2-6])\.json|(?:figures\/[a-z0-9-]+|tangent-construction)\.svg)$/;
-const grade12ExamPack = /^g12\/(?:(?:manifest|2022-may|202[3-6]-mar|ch(?:[1-9]|1[0-2]))\.json|[a-z0-9-]+\.svg)$/;
 
 function isGrade10Exam(address) {
   const target = address.origin + address.pathname;
@@ -50,16 +47,14 @@ function isGrade10Exam(address) {
 }
 
 function isPublicExam(address) {
-  return isGrade10Exam(address) || (address.origin + address.pathname === examRoot &&
-    address.searchParams.get('class') === '12' && address.searchParams.get('mode') === 'public');
+  return isGrade10Exam(address);
 }
 
 function isExamPack(address) {
   const target = address.origin + address.pathname;
   if (!target.startsWith(examRoot)) return false;
   const resource = target.slice(examRoot.length);
-  return supplementaryPack.test(resource) || grade10ExamPack.test(resource) ||
-    grade12ExamPack.test(address.href.slice(examRoot.length));
+  return supplementaryPack.test(resource) || grade10ExamPack.test(resource);
 }
 
 async function examResource(request, key) {

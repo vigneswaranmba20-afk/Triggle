@@ -31,6 +31,9 @@ if __name__=='__main__':
             continue
         file=args.originals/(paper['id']+'.pdf')
         require(checksum(file)==paper['officialSource']['sha256'],file)
+        if paper['grade'] == 12:
+            print(paper['id'], 'external original checksum verified; no local extract')
+            continue
         start=paper['pageRange']['start']
         with fitz.open(file) as original, fitz.open(EXAM/paper['mathsOnlyPdf']['path']) as crop:
             require(len(crop)==paper['pageRange']['end']-start+1,file)

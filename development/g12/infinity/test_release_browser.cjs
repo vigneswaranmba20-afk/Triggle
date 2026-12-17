@@ -278,9 +278,8 @@ async function check(base, engine) {
         const materials = data.revision[entry.id];
         assert.equal(await revision.locator('.infinity-actions a').first().getAttribute('href'),
           '#ex-' + materials.exercise, entry.id);
-        const examLinks = await revision.locator('.infinity-exam-links a').evaluateAll(links =>
-          links.map(anchor => new URL(anchor.href).searchParams.get('question')));
-        assert.deepEqual(examLinks, materials.history.map(question => question.id), entry.id);
+        assert.equal(await revision.locator('.infinity-exam-links, a[href*=\"exam-papers\"]').count(), 0, entry.id);
+        assert.equal(materials.history, undefined);
         assert.equal(await revision.locator('.katex-error').count(), 0, entry.id);
         await revision.locator('summary').click();
         if (entry.route?.startsWith('complex-lab-')) {
