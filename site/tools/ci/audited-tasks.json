@@ -1300,7 +1300,7 @@
     },
     "node site/tools/test_cloudflare_release_browser.cjs --local \"$G12_STAGE\"": {
       "command": "node site/tools/test_cloudflare_release_browser.cjs --local \"$G12_STAGE\"",
-      "fingerprint": "232bedb81bba0747ea34ba26b720fc853ce243b8a50040e37c6e4de78f5d7f3e"
+      "fingerprint": "0c84450f7afd6c7bcecac6abf69bdf2f2f2ee55cb2f0aae17f67a2e0c7a7e6e9"
     },
     "python development/g12/infinity/test_content.py": {
       "command": "python development/g12/infinity/test_content.py",
