@@ -69,6 +69,24 @@ CHECK = r"""async ({id, expected, formulas, figure, held})=>{
     check(element.scrollWidth<=element.clientWidth+1,
           'wide equation '+element.querySelector('annotation')?.textContent);
   }
+  const expectedPairs = {'g12-ch2-ex2.7-q1-i':1,'g12-ch2-ex2.7-q1-ii':1,
+    'g12-ch2-ex2.7-q1-iii':1,'g12-ch2-ex2.7-q1-iv':4,'g12-ch2-ex2.7-q2-i':2}[id];
+  if(expectedPairs){
+    for(const mode of ['exam','detailed']){
+      main.querySelector('.vp-toggle [data-mode='+mode+']').click();
+      await document.fonts.ready;
+      await frame();
+      const pairs=[...main.querySelectorAll('.polar-pair')];
+      check(pairs.length===expectedPairs,mode+' polar pair count');
+      for(const formula of pairs){
+        const ops=[...formula.querySelectorAll('.katex-html .mop')].filter(e=>['cos','sin'].includes(e.textContent));
+        check(ops.length===2 && Math.abs(ops[0].getBoundingClientRect().top-ops[1].getBoundingClientRect().top)<1,
+              mode+' polar terms on one line');
+        check(formula.scrollWidth<=formula.clientWidth+1 && formula.scrollHeight<=formula.clientHeight,
+              mode+' polar formula overflow');
+      }
+    }
+  }
   return {errors:[...new Set(errors)],count:rendered.length};
 }"""
 

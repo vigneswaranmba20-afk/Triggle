@@ -288,6 +288,13 @@ function math(tex,display=true,route=root.dataset.route){
 
   const layout=display&&workedExampleLayoutRoutes.has(root.dataset.route)&&workedExampleLayouts.get(source);
   let rendered=layout||source;
+  // Keep each cosine and sine pair on one line. The outer gathered row
+  // for the integer parameter in Q1(i–iii) remains separate.
+  if(display && /^g12-ch2-ex2\.7-q(?:1-(?:i|ii|iii|iv)|2-i)$/.test(route)){
+    rendered=source.replace(/\\begin\{gathered\}\\cos(.+?)\\\\(?:\{\})?\+i\\sin\1\\end\{gathered\}/,
+      String.raw`\cos$1+i\sin$1`);
+    if(rendered!==source)n.classList.add('polar-pair');
+  }
   // Break the two powered identities before their imaginary terms. Keep the
   // original TeX annotation and all mathematical signs in the quick solution.
   if(display && /^g12-ch2-ex2\.8-q4-(?:iii|iv)$/.test(route) &&
