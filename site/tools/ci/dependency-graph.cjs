@@ -97,8 +97,70 @@ for (const entry of inventory) {
   testsByScriptPath.get(scriptPath).push(entry);
 }
 
+// PROJECT FLASH V1: existing, non-semantic palette token values only.
+// A small content proof, not an extension/commit-message based test bypass.
+const FLASH_PALETTES = new Map([
+  ['site/assets/home-studio.css', new Set(['--studio-rule'])],
+  ['site/assets/paper-indigo.css', new Set(['--gold', '--paper-rule', '--paper-tint'])],
+  ['site/assets/bond-light.css', new Set(['--brand-gold', '--bond-border', '--bond-tint'])],
+  ['development/g12/web/reader.css', new Set(['--brand-gold', '--brand-gold-light', '--bond-border', '--bond-tint'])],
+]);
+const FLASH_MAX_EDITS = 4;
+const FLASH_MAX_CHANNEL_DELTA = 24;
+function flashPaletteProof(changes, {base, candidate, readFile, mode, fallback, event}) {
+  if (mode !== 'web' || fallback || !['pull_request', 'push'].includes(event) ||
+      !/^[a-f0-9]{40}$/.test(base || '') || !/^[a-f0-9]{40}$/.test(candidate || '') ||
+      !Array.isArray(changes) || changes.length !== 1) return false;
+  const change = changes[0];
+  if (change.status !== 'M' || change.fromMode !== '100644' || change.toMode !== '100644' ||
+      change.binary !== false || change.paths?.length !== 1) return false;
+  const file = change.paths[0];
+  const palette = FLASH_PALETTES.get(file);
+  if (!palette) return false;
+  const before = readBlobSafe(readFile, base, file);
+  const after = readBlobSafe(readFile, candidate, file);
+  if (typeof before !== 'string' || typeof after !== 'string' || before === after) return false;
+  const oldLines = before.split('\n');
+  const newLines = after.split('\n');
+  if (oldLines.length !== newLines.length) return false;
+  const declaration = /^([ \t]*(--[a-z-]+)[ \t]*:[ \t]*)#([0-9a-fA-F]{6})([ \t]*;[ \t]*\r?)$/;
+  let edits = 0;
+  const tokens = new Set();
+  for (let i = 0; i < oldLines.length; i++) {
+    if (oldLines[i] === newLines[i]) continue;
+    const a = declaration.exec(oldLines[i]);
+    const b = declaration.exec(newLines[i]);
+    if (++edits > FLASH_MAX_EDITS || !a || !b ||
+        a[1] !== b[1] || a[4] !== b[4] || !palette.has(a[2]) || tokens.has(a[2])) return false;
+    tokens.add(a[2]);
+    // Do not grant a fast path for a major visual/contrast change.
+    for (let offset = 0; offset < 6; offset += 2) {
+      if (Math.abs(parseInt(a[3].slice(offset, offset + 2), 16) -
+          parseInt(b[3].slice(offset, offset + 2), 16)) > FLASH_MAX_CHANNEL_DELTA) return false;
+    }
+  }
+  return edits > 0;
+}
+
 function classifySingleFile(change, file, ctx) {
   const {base, candidate, readFile, textbookProof} = ctx;
+
+  // FLASH is a verified single-file palette edit, never a waiver of the
+  // source-consumer checks, contrast, release artifacts or security lanes.
+  if (ctx.flashPalette) {
+    const grade12 = file === 'development/g12/web/reader.css';
+    const home = file === 'site/assets/home-studio.css';
+    return {
+      ruleId: 'express-flash-palette',
+      tier: 'Express',
+      domains: ['smoke', 'pages', ...(grade12 || home ? ['g12-build', 'g12-auth', 'cloudflare-release'] : []),
+        ...(grade12 ? ['g12-reader'] : [])],
+      explicitTaskIds: ['node site/tools/test_chroma_browser.cjs'],
+      reason: 'PROJECT FLASH: proved small literal palette-only change; retain audited source consumers, contrast, smoke, security and release checks.',
+      transitiveConsumers: ['pages-staged', 'test_chroma_browser.cjs',
+        ...(grade12 || home ? ['g12-staged', 'g12-auth', 'cloudflare-direct'] : [])],
+    };
+  }
 
   // --- Hard FORTRESS security, CI, build, release, video-flag, global metadata ---
   if (/^(?:\.github\/|site\/tools\/ci\/|package(?:-lock)?\.json$|teacher-review\/)/.test(file)) {
@@ -523,6 +585,7 @@ function classifyV2(changes, options = {}) {
   const reasons = new Set();
   const unresolved = new Set();
   let tier = 'Express';
+  const flashPalette = flashPaletteProof(changes, {base, candidate, readFile, mode, fallback, event});
 
   for (const entry of inventory) {
     if (!entry.audited) unresolved.add('Registered test requires an explicit current command/source audit: ' + entry.id);
@@ -543,7 +606,7 @@ function classifyV2(changes, options = {}) {
           (change.status === 'M' && change.fromMode !== change.toMode)) {
         unresolved.add('File deletion, rename, copy, or mode change requires Fortress: ' + file);
       }
-      const res = classifySingleFile(change, file, {base, candidate, readFile, textbookProof, changes});
+      const res = classifySingleFile(change, file, {base, candidate, readFile, textbookProof, changes, flashPalette});
       tier = maxTier(tier, res.tier);
       for (const d of (res.domains || [])) domains.add(d);
       for (const id of (res.explicitTaskIds || [])) explicitTaskIds.add(id);

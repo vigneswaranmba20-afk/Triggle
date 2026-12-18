@@ -704,3 +704,43 @@ test('Independent evidence review rejects missing event binding, plan identity a
     assert.equal(evaluateReuseCandidate({...args, candidateRecord: bad}).eligible, false);
   }
 });
+
+test('PROJECT FLASH: only narrow palette-token edits qualify; required checks and source-consumer edges remain', () => {
+  const file = 'site/assets/bond-light.css';
+  const before = ':root{\n  --bond-border: #D7D4CC;\n  --text-primary: #181B20;\n}\n';
+  const after = before.replace('#D7D4CC', '#D9D6CE');
+  const classify = (changes, next, extra = {}) => classifyV2(changes, {
+    base: BASE_SHA, candidate: CAND_SHA, event: 'pull_request',
+    readFile: sha => sha === BASE_SHA ? before : next, ...extra,
+  });
+  const result = classify([edit(file)], after);
+  assert.equal(result.tier, 'Express');
+  assert.equal(result.proof[0].ruleId, 'express-flash-palette');
+  for (const id of ['node site/tools/test_chroma_browser.cjs', 'pages-staged', 'npm run test:security',
+    'node site/tools/check_site.cjs', 'node site/tools/validate_curriculum.cjs']) {
+    assert(result.ids.includes(id), 'FLASH omitted required task: ' + id);
+  }
+  const normal = classifyV2([edit(file)]);
+  assert(result.ids.length < normal.ids.length, 'FLASH must reduce unrelated work');
+  assert.equal(classify([edit(file)], after, {event: 'push'}).proof[0].ruleId, 'express-flash-palette');
+  for (const rejected of [
+    before.replace('#D7D4CC', '#000000'),
+    before.replace('#181B20', '#191C21'),
+    after.replace('  --text-primary', '  display:none;\n  --text-primary'),
+    after.replace(':root', '.changed'),
+    before.replace('#D7D4CC', 'url(https://example.invalid/a)'),
+    after.replace('#D9D6CE;', '#D9D6CE !important;'),
+  ]) assert.notEqual(classify([edit(file)], rejected).proof[0].ruleId, 'express-flash-palette');
+  for (const changes of [[edit(file), edit('site/assets/app.js')],
+    [edit(file, {status: 'A'})], [edit(file, {toMode: '100755'})], [edit(file, {binary: true})]]) {
+    assert(classify(changes, after).proof.every(p => p.ruleId !== 'express-flash-palette'));
+  }
+  assert.equal(classify([edit(file)], after, {fallback: 'Missing trusted base'}).tier, 'Fortress');
+  assert.notEqual(classify([edit(file)], after, {event: 'workflow_dispatch'}).proof[0].ruleId, 'express-flash-palette');
+
+  const g12 = classify([edit('development/g12/web/reader.css')], after);
+  assert.equal(g12.proof[0].ruleId, 'express-flash-palette');
+  assert(g12.ids.includes('g12-staged'));
+  assert(g12.ids.includes('node development/g12/test_auth_security.mjs "$G12_STAGE"'));
+  assert(g12.ids.includes('pages-staged'));
+});
