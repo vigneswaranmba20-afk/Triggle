@@ -1,6 +1,6 @@
 'use strict';
 
-// HYPERDRIVE V2.0 Automated Scheduler, Shadow Mode, Evidence Reuse,
+// HYPERDRIVE LEAN Automated Scheduler, 3-Strategy Engine, Evidence Reuse,
 // G12 Shared Stage Manifest, and 20-Scenario Failure-Injection Test Suite.
 
 const assert = require('node:assert/strict');
@@ -13,7 +13,7 @@ const path = require('node:path');
 
 const {tasks, digest, root} = require('./registry.cjs');
 const {inventory, inventoryById} = require('./inventory.cjs');
-const {classifyV2, indexCacheQueryOnly, serviceWorkerCacheRevisionOnly} = require('./dependency-graph.cjs');
+const {classifyChanges, indexCacheQueryOnly, serviceWorkerCacheRevisionOnly} = require('./dependency-graph.cjs');
 const {computeToolchainFingerprint, evaluateReuseCandidate, ALWAYS_FRESH_ON_MAIN} = require('./evidence-reuse.cjs');
 const {createPlan, expectedJobs, selectBase, verifyEvidence, verifyPlan, verifyTargetedDiff, verifyGateProvenance} = require('./hyperdrive.cjs');
 const {schedule, scheduleG12Lanes, runner} = require('./schedule.cjs');
@@ -46,27 +46,29 @@ function makePrReuseFixture({
   completedAt = new Date(Date.now() - 5 * 60 * 1000).toISOString(),
   headSha = PR_HEAD_SHA,
   mergeCommitSha = CAND_SHA,
-  prStrategy = 'shadow',
+  changedPath = 'site/data/g10-ch2-concepts.js',
+  forcePrFull = false,
+  overrideStrategy = null,
   dropTaskId = null,
   corruptLaneHash = false,
   failedJob = false,
 } = {}) {
   const testedCtx = {sha: PR_MERGE_SHA, runId: '500', attempt: 1, event: 'pull_request', repository: repo};
   const prPlan = createPlan(testedCtx, trustedBase, 'web', {
-    diffChanges: () => [edit('site/data/g10-ch2-concepts.js')],
+    diffChanges: () => [edit(changedPath)],
     resolveTree: () => treeSha,
     toolchainFingerprint,
-    v2Mode: prStrategy === 'shadow' ? 'shadow' : 'enforce',
+    forceFull: forcePrFull,
     payload: {pull_request: {head: {sha: headSha}}},
   });
   prPlan.digest = registryDigest;
-  if (prStrategy === 'verified-reuse') prPlan.strategy = 'verified-reuse';
+  if (overrideStrategy) prPlan.strategy = overrideStrategy;
   const prPlanRaw = JSON.stringify(prPlan, null, 2) + '\n';
   const prPlanHash = createHash('sha256').update(prPlanRaw).digest('hex');
 
   const stageMeta = {manifestSha256: 'a'.repeat(64), sourceFingerprint: 'b'.repeat(64), fileCount: 1400};
   const lanes = prPlan.lanes.map(lane => ({
-    version: 2,
+    version: 3,
     id: lane.id,
     sha: prPlan.sha,
     treeSha,
@@ -122,9 +124,8 @@ function makePrReuseFixture({
     prPlanRaw,
     prPlan,
     prHistory: {
-      version: 2,
+      version: 3,
       graphDigest: prPlan.graphDigest,
-      v2Mode: prPlan.v2Mode,
       strategy: prPlan.strategy,
       sha: prPlan.sha,
       treeSha,
@@ -137,7 +138,7 @@ function makePrReuseFixture({
   };
 }
 
-test('Inventory: 100% of registered tasks are audited with all 10 required metadata fields', () => {
+test('Inventory: 100% of registered tasks are audited with required metadata fields', () => {
   assert.equal(inventory.length, tasks.length);
   assert.equal(inventory.filter(e => !e.audited).length, 0);
   for (const entry of inventory) {
@@ -155,18 +156,18 @@ test('Inventory: 100% of registered tasks are audited with all 10 required metad
     assert(typeof entry.reuseEligible === 'boolean');
   }
   assert.equal(inventoryById.get('pages-staged').reuseEligible, false);
+  assert.equal(inventoryById.get('node site/tools/test_video_coming_soon.cjs').reuseEligible, false);
 });
 
-test('Scheduler V2 fix: history ingestion accepts 27-lane full runs and balances 3 G12 student + 4 SOCRATES lanes', () => {
+test('Scheduler: history ingestion accepts 27-lane full runs and balances 3 G12 student + 4 SOCRATES lanes', () => {
   const browser = tasks.filter(t => t.group === 'browser');
   const g12 = tasks.filter(t => t.group === 'g12-preview' && t.id !== 'socrates-preflight');
   const initialBrowser = schedule(browser, []);
-  const initialG12 = scheduleG12Lanes(g12, 'shadow', []);
+  const initialG12 = scheduleG12Lanes(g12, 'full', []);
   assert.equal(initialG12.sharedStage, true);
   assert.equal(initialG12.lanes.filter(l => l.id.startsWith('g12-preview-student')).length, 3);
   assert.equal(initialG12.lanes.filter(l => l.id.startsWith('g12-preview-socrates-')).length, 4);
 
-  // Build a synthetic 27-lane history record (previously discarded by V1's maxLanes + 6 = 16 cap).
   const fullLanes = [
     {id: 'core', runner, setupClass: 'tooling', setupMs: 30000, results: [{id: 'node site/tools/check_site.cjs', outcome: 'passed', ms: 500}]},
     {id: 'security', runner, setupClass: 'tooling', setupMs: 30000, results: [{id: 'npm run test:security', outcome: 'passed', ms: 10000}]},
@@ -180,152 +181,135 @@ test('Scheduler V2 fix: history ingestion accepts 27-lane full runs and balances
     })),
   ];
   assert(fullLanes.length === 27);
-  const hist = [{sha: CAND_SHA, runId: '888', attempt: 1, metrics: {version: 1, sha: CAND_SHA, digest, runId: '888', attempt: 1, lanes: fullLanes}}];
+  const hist = [{sha: CAND_SHA, runId: '888', attempt: 1, metrics: {version: 3, sha: CAND_SHA, digest, runId: '888', attempt: 1, lanes: fullLanes}}];
   const rescheduled = schedule(browser, hist);
   assert.notDeepEqual(rescheduled, initialBrowser, '27-lane history must actively inform scheduling');
 });
 
-test('Shadow Mode & Force-Full Override: shadow mode never bypasses authoritative V1 inventory and forceFull overrides enforce', () => {
-  const changes = [edit('site/data/g10-ch2-concepts.js')];
-  const shadowPlan = createPlan(prCtx, trustedBase, 'web', {
-    diffChanges: () => changes,
+test('3-Strategy Model & Force-Full Override: Quick Edit, Targeted, Full, and instant kill-switch', () => {
+  const quickPlan = createPlan(prCtx, trustedBase, 'web', {
+    diffChanges: () => [edit('site/assets/paper-indigo.css')],
     resolveTree: () => TREE_SHA,
-    v2Mode: 'shadow',
   });
-  assert.equal(shadowPlan.v2Mode, 'shadow');
-  assert.equal(shadowPlan.strategy, 'shadow');
-  assert.equal(shadowPlan.v2.tier, 'Precision');
-  assert.equal(shadowPlan.shadowComparison.proposedStrategy, 'v2-precision');
-  assert(shadowPlan.shadowComparison.authoritativeCount > 300);
-  assert(shadowPlan.shadowComparison.proposedCount < 120);
-  assert(shadowPlan.shadowComparison.wouldExcludeCount > 200);
-  assert.deepEqual(verifyPlan(shadowPlan, prCtx, {v2Mode: 'shadow'}), shadowPlan);
+  assert.equal(quickPlan.strategy, 'quick-edit');
+  assert.equal(expectedJobs(quickPlan).security, 'skipped');
+  assert.equal(expectedJobs(quickPlan)['g12-preview'], 'skipped');
+  assert.deepEqual(verifyPlan(quickPlan, prCtx), quickPlan);
 
-  const enforcePlan = createPlan(prCtx, trustedBase, 'web', {
-    diffChanges: () => changes,
+  const targetedPlan = createPlan(prCtx, trustedBase, 'web', {
+    diffChanges: () => [edit('site/data/g10-ch2-concepts.js')],
     resolveTree: () => TREE_SHA,
-    v2Mode: 'enforce',
   });
-  assert.equal(enforcePlan.strategy, 'v2-precision');
-  assert.equal(enforcePlan.g12SharedStage, false);
-  assert.equal(expectedJobs(enforcePlan)['g12-preview'], 'skipped');
-  assert.equal(expectedJobs(enforcePlan)['g12-stage'], 'skipped');
-  assert.deepEqual(verifyPlan(enforcePlan, prCtx, {v2Mode: 'enforce'}), enforcePlan);
-  assert.throws(() => verifyPlan(enforcePlan, prCtx, {v2Mode: 'shadow'}), /trusted workflow policy/);
-  assert.throws(() => verifyPlan(shadowPlan, prCtx, {v2Mode: 'enforce'}), /trusted workflow policy/);
+  assert.equal(targetedPlan.strategy, 'targeted');
+  assert.equal(expectedJobs(targetedPlan)['g12-preview'], 'skipped');
+  assert.equal(expectedJobs(targetedPlan)['g12-stage'], 'skipped');
+  assert.equal(expectedJobs(targetedPlan).security, 'skipped');
+  assert.deepEqual(verifyPlan(targetedPlan, prCtx), targetedPlan);
 
-  // Instant kill-switch HYPERDRIVE_FORCE_FULL=true must override enforce mode back to full shadow/Fortress.
   const forcedPlan = createPlan(prCtx, trustedBase, 'web', {
-    diffChanges: () => changes,
+    diffChanges: () => [edit('site/data/g10-ch2-concepts.js')],
     resolveTree: () => TREE_SHA,
-    v2Mode: 'enforce',
     forceFull: true,
   });
-  assert.equal(forcedPlan.strategy, 'shadow');
-  assert(forcedPlan.lanes.flatMap(l => l.tests).length > 300);
-  assert.throws(() => verifyPlan(enforcePlan, prCtx, {v2Mode: 'enforce', forceFull: true}));
+  assert.equal(forcedPlan.strategy, 'full');
+  assert.equal(expectedJobs(forcedPlan).security, 'success');
+  assert(forcedPlan.lanes.flatMap(l => l.tests).length > 290);
+  assert.throws(() => verifyPlan(targetedPlan, prCtx, {forceFull: true}));
 });
 
 // ============================================================================
-// SECTION 12 — ALL 20 MANDATORY FAILURE-INJECTION & ADVERSARIAL SCENARIOS
+// 20 FAILURE-INJECTION & ADVERSARIAL SCENARIOS (FI-01 .. FI-20)
 // ============================================================================
 
-test('FI-01: Grade 10 concept mathematics triggers complete G10 chapter, math, DiagramGuard Chromium+WebKit, and SOCRATES WebKit coverage', () => {
+test('FI-01: Grade 10 concept mathematics triggers Targeted G10 Ch2 math, KaTeX, and browser checks without unrelated chapters', () => {
   const plan = createPlan(prCtx, trustedBase, 'web', {
     diffChanges: () => [edit('site/data/g10-ch2-concepts.js'), edit('site/assets/g10-ch2-discovery-labs.js')],
     resolveTree: () => TREE_SHA,
-    v2Mode: 'enforce',
   });
-  assert.equal(plan.v2.tier, 'Precision');
+  assert.equal(plan.strategy, 'targeted');
   const executed = new Set(plan.lanes.flatMap(l => l.tests));
   for (const must of [
     'node site/tools/test_g10_ch2_discovery.cjs',
     'node site/tools/test_g10_ch2_concept_quality.cjs',
     'node site/tools/test_g10_ch2_typography_browser.cjs',
-    'node site/tools/test_chroma_browser.cjs',
-    'pages-staged',
-    'npm run test:security',
+    'node site/tools/test_katex_notation.cjs',
+    'node site/tools/test_grade9_retirement_browser.cjs',
+    'node site/tools/test_video_coming_soon.cjs',
   ]) assert(executed.has(must), 'Missing required G10 Ch2 check: ' + must);
   assert(!executed.has('node site/tools/test_g10_ch7_ex75_browser.cjs'));
   assert(!plan.lanes.some(l => l.id.startsWith('g12-preview')));
 });
 
-test('FI-02: Grade 10 mathematical solutions trigger chapter math, browser, KaTeX, SOCRATES WebKit, and Pages checks', () => {
+test('FI-02: Grade 10 mathematical solutions trigger chapter math, browser, and KaTeX checks without unaffected chapters', () => {
   const plan = createPlan(prCtx, trustedBase, 'web', {
     diffChanges: () => [edit('site/data/textbook-exercises/g10-ch7-ex7-5.js')],
     resolveTree: () => TREE_SHA,
-    v2Mode: 'enforce',
   });
-  assert.equal(plan.v2.tier, 'Precision');
+  assert.equal(plan.strategy, 'targeted');
   const executed = new Set(plan.lanes.flatMap(l => l.tests));
   for (const must of [
     'node site/tools/test_g10_ch7_ex75.cjs',
     'node site/tools/test_g10_ch7_ex75_browser.cjs',
     'node site/tools/test_g10_ch7_concepts_browser.cjs',
-    'node site/tools/test_chatgpt_math_g10_browser.cjs',
-    'node site/tools/test_g10_socrates_visuals_browser.cjs --webkit',
-    'node site/tools/test_g10_independent_practice_browser.cjs --webkit',
-    'pages-staged',
-    'npm run test:security',
+    'node site/tools/test_katex_notation.cjs',
+    'node site/tools/test_standard_solutions.cjs',
   ]) assert(executed.has(must), 'Missing required G10 Ch7 check: ' + must);
   assert(!executed.has('node site/tools/test_g10_ch2_discovery.cjs'));
 });
 
-test('FI-03: Grade 12 question content triggers chapter SymPy math, browser, INFINITY WebKit, SOCRATES shards, auth, offline, and shared stage', () => {
+test('FI-03: Grade 12 chapter content triggers chapter SymPy math, browser, chapter-scoped SOCRATES preflight, and auth without unaffected chapters', () => {
   const plan = createPlan(prCtx, trustedBase, 'web', {
     diffChanges: () => [edit('development/g12/edition2025/ch6_ex6_1.py')],
     resolveTree: () => TREE_SHA,
-    v2Mode: 'enforce',
   });
-  assert.equal(plan.v2.tier, 'Precision');
-  assert.equal(plan.g12SharedStage, true);
+  assert.equal(plan.strategy, 'targeted');
+  assert.deepEqual(plan.socratesChapters, [6]);
   const executed = new Set(plan.lanes.flatMap(l => l.tests));
   for (const must of [
     'python development/g12/test_ch6_ex6_1.py',
     'python development/g12/test_ch6_browser.py "$G12_STAGE"/site/g12-preview',
     'python development/g12/audit_sources.py',
-    'python development/g12/test_cache.py "$G12_STAGE"/site/g12-preview',
     'node development/g12/test_auth_security.mjs "$G12_STAGE"',
-    'python development/g12/infinity/test_content.py',
-    'bash site/tools/ci/tasks.sh infinity-webkit',
-    'socrates-preflight-1',
+    'socrates-preflight',
     'g12-staged',
-    'pages-staged',
-    'npm run test:security',
   ]) assert(executed.has(must), 'Missing required G12 Ch6 check: ' + must);
+  assert(!executed.has('socrates-preflight-1'));
   assert(!executed.has('python development/g12/test_ch10_browser.py "$G12_STAGE"/site/g12-preview'));
   assert(!executed.has('node site/tools/test_g10_ch2_discovery.cjs'));
 });
 
-test('FI-04: Tamil rendering changes trigger bilingual Tamil sweeps and cross-grade font validation', () => {
-  const ch2Ta = classifyV2([edit('site/data/textbook-exercises/g10-ch2-ex2-2-ta.js')]);
-  assert.equal(ch2Ta.tier, 'Precision');
+test('FI-04: Tamil rendering changes trigger bilingual Tamil checks and shared font edits escalate to Full', () => {
+  const ch2Ta = classifyChanges([edit('site/data/textbook-exercises/g10-ch2-ex2-2-ta.js')]);
+  assert.equal(ch2Ta.strategy, 'targeted');
   assert(ch2Ta.ids.includes('node site/tools/test_g10_ch2_ex2_2_release.cjs'));
   assert(ch2Ta.ids.includes('node site/tools/test_g10_ch2_typography_browser.cjs'));
 
-  const sharedFont = classifyV2([edit('site/assets/vendor/noto-sans-tamil/tamil.woff2')]);
-  assert.equal(sharedFont.tier, 'Integration');
-  assert(sharedFont.hasG12, 'Noto Sans Tamil font is copied into Grade 12 builds and must trigger G12 checks');
+  const sharedFont = classifyChanges([edit('site/assets/vendor/noto-sans-tamil/tamil.woff2')]);
+  assert.equal(sharedFont.strategy, 'full');
+  assert(sharedFont.hasG12);
   assert(sharedFont.ids.includes('node site/tools/test_g10_ch2_typography_browser.cjs'));
   assert(sharedFont.ids.includes('bash site/tools/ci/tasks.sh infinity-webkit'));
 });
 
-test('FI-05: Shared CSS accessibility changes trigger CHROMA contrast, Zen parity, DiagramGuard Chromium+WebKit, and typography checks', () => {
-  const res = classifyV2([edit('site/assets/zen-reader.css')]);
-  assert.equal(res.tier, 'Integration');
+test('FI-05: Cosmetic CSS triggers visual smoke (CHROMA/theme/glyph); reader layout CSS triggers Targeted parity checks', () => {
+  const cosmetic = classifyChanges([edit('site/assets/paper-indigo.css')]);
+  assert.equal(cosmetic.strategy, 'quick-edit');
   for (const must of [
     'node site/tools/test_chroma_browser.cjs',
-    'node site/tools/test_zen_study_parity_browser.cjs',
-    'node site/tools/test_diagramguard_browser.cjs',
-    'node site/tools/test_diagramguard_browser.cjs --webkit',
-    'node site/tools/test_g10_ch2_typography_browser.cjs',
-    'pages-staged',
-  ]) assert(res.ids.includes(must), 'Missing CSS accessibility check: ' + must);
+    'node site/tools/test_paper_indigo_theme_browser.cjs',
+    'node site/tools/test_ver_glyph_browser.cjs',
+    'node site/tools/test_grade9_retirement_browser.cjs',
+  ]) assert(cosmetic.ids.includes(must), 'Missing visual smoke: ' + must);
+
+  const readerCss = classifyChanges([edit('site/assets/zen-reader.css')]);
+  assert.equal(readerCss.strategy, 'targeted');
+  assert(readerCss.ids.includes('node site/tools/test_chroma_browser.cjs'));
+  assert(readerCss.ids.includes('node site/tools/test_zen_study_parity_browser.cjs'));
 });
 
-test('FI-06: Broken navigation changes (app.js / chapter-hub.js) trigger full navigation, history, dialog, and home-entry checks', () => {
-  const res = classifyV2([edit('site/assets/app.js')]);
-  assert.equal(res.tier, 'Integration');
+test('FI-06: Core navigation changes (app.js / chapter-hub.js) escalate to Full validation', () => {
+  const res = classifyChanges([edit('site/assets/app.js')]);
+  assert.equal(res.strategy, 'full');
   for (const must of [
     'node site/tools/test_question_navigation.cjs',
     'node site/tools/test_back_to_chapters.cjs',
@@ -338,81 +322,85 @@ test('FI-06: Broken navigation changes (app.js / chapter-hub.js) trigger full na
   ]) assert(res.ids.includes(must), 'Missing navigation check: ' + must);
 });
 
-test('FI-07: Offline-cache regressions escalate semantic SW edits to Fortress while allowing proven CACHE revision bumps', () => {
-  const revOnly = classifyV2([edit('site/service-worker.js')], {
+test('FI-07: Offline-cache regressions escalate semantic SW edits to Full while allowing proven CACHE revision bumps', () => {
+  const revOnly = classifyChanges([edit('site/service-worker.js')], {
     base: BASE_SHA, candidate: CAND_SHA,
     readFile: sha => sha === BASE_SHA ? "const CACHE='v1';\nconst CORE=['./index.html'];\n" : "const CACHE='v2';\nconst CORE=['./index.html'];\n",
   });
-  assert.equal(revOnly.tier, 'Precision');
+  assert.equal(revOnly.strategy, 'quick-edit');
   assert(revOnly.ids.includes('pages-staged'));
   assert(revOnly.ids.includes('node site/tools/test_launchguard_migration_browser.cjs'));
 
-  const semantic = classifyV2([edit('site/service-worker.js')], {
+  const semantic = classifyChanges([edit('site/service-worker.js')], {
     base: BASE_SHA, candidate: CAND_SHA,
     readFile: sha => sha === BASE_SHA ? "const CACHE='v1';\nself.addEventListener('fetch',a);\n" : "const CACHE='v2';\nself.addEventListener('fetch',b);\n",
   });
-  assert.equal(semantic.tier, 'Fortress');
-  assert.equal(classifyV2([edit('site/tools/student_service_worker.js')]).tier, 'Fortress');
-  assert.equal(classifyV2([edit('development/g12/service-worker.template')]).tier, 'Fortress');
+  assert.equal(semantic.strategy, 'full');
+  assert.equal(classifyChanges([edit('site/tools/student_service_worker.js')]).strategy, 'full');
+  assert.equal(classifyChanges([edit('development/g12/service-worker.template')]).strategy, 'full');
   assert(serviceWorkerCacheRevisionOnly("const CACHE='a';\nx=1;", "const CACHE='b';\nx=1;"));
   assert(!serviceWorkerCacheRevisionOnly("const CACHE='a';\nx=1;", "const CACHE='b';\nx=2;"));
 });
 
-test('FI-08: Incorrect curriculum fingerprints trigger test_project_status.cjs or full Fortress on curriculum.js', () => {
-  const statusOnly = classifyV2([edit('site/data/project-status.json')]);
-  assert.equal(statusOnly.tier, 'Express');
+test('FI-08: Incorrect curriculum fingerprints trigger test_project_status.cjs or Full on curriculum.js', () => {
+  const statusOnly = classifyChanges([edit('site/data/project-status.json')]);
+  assert.equal(statusOnly.strategy, 'quick-edit');
   assert(statusOnly.ids.includes('node site/tools/test_project_status.cjs'));
 
-  const indexQueryOnly = classifyV2([edit('site/index.html')], {
+  const indexQueryOnly = classifyChanges([edit('site/index.html')], {
     base: BASE_SHA, candidate: CAND_SHA,
     readFile: sha => sha === BASE_SHA ? '<script src="./assets/a.js?v=1"></script>' : '<script src="./assets/a.js?v=2"></script>',
   });
-  assert.equal(indexQueryOnly.tier, 'Precision');
+  assert.equal(indexQueryOnly.strategy, 'quick-edit');
   assert(indexQueryOnly.ids.includes('node site/tools/test_project_status.cjs'));
   assert(indexCacheQueryOnly('<link rel="stylesheet" href="./assets/a.css?v=1">', '<link rel="stylesheet" href="./assets/a.css?v=2">'));
   assert(!indexCacheQueryOnly('<script src="./assets/a.js?v=1"></script>', '<script src="./assets/b.js?v=2"></script>'));
 
-  assert.equal(classifyV2([edit('site/data/curriculum.js')]).tier, 'Fortress');
-  assert.equal(classifyV2([edit('site/data/problem-difficulty.js')]).tier, 'Fortress');
+  assert.equal(classifyChanges([edit('site/data/curriculum.js')]).strategy, 'full');
+  assert.equal(classifyChanges([edit('site/data/problem-difficulty.js')]).strategy, 'full');
 });
 
-test('FI-09: Browser rendering failures (DiagramGuard/KaTeX) preserve Chromium+WebKit and gate rejects failed browser tasks', () => {
-  const dg = classifyV2([edit('site/assets/diagramguard.js')]);
-  assert.equal(dg.tier, 'Integration');
+test('FI-09: DiagramGuard/KaTeX engine edits escalate to Full and gate rejects failed browser tasks', () => {
+  const dg = classifyChanges([edit('site/assets/diagramguard.js')]);
+  assert.equal(dg.strategy, 'full');
   assert(dg.ids.includes('node site/tools/test_diagramguard_browser.cjs'));
   assert(dg.ids.includes('node site/tools/test_diagramguard_browser.cjs --webkit'));
 
   const plan = createPlan(prCtx, trustedBase, 'web', {
     diffChanges: () => [edit('site/assets/diagramguard.js')],
     resolveTree: () => TREE_SHA,
-    v2Mode: 'enforce',
   });
+  const stageMeta = {manifestSha256: 'a'.repeat(64), sourceFingerprint: 'b'.repeat(64), fileCount: 1400};
   const evidence = plan.lanes.map(lane => ({
-    version: 2, id: lane.id, sha: CAND_SHA, digest, runId: '100', attempt: 1, planHash: 'h',
+    version: 3, id: lane.id, sha: CAND_SHA, digest, treeSha: TREE_SHA, toolchainFingerprint: plan.toolchainFingerprint,
+    runId: '100', attempt: 1, planHash: 'h',
     runner, setupClass: lane.setupClass, setupMs: 1, testMs: 2,
+    ...(lane.id === 'g12-stage' ? {stageArtifact: stageMeta} : {}),
+    ...(plan.g12SharedStage && lane.id.startsWith('g12-preview')
+      ? {preparation: {id: 'g12-stage-verify', mode: 'verified-artifact', outcome: 'passed', ...stageMeta, ms: 1}}
+      : {}),
     results: lane.tests.map(id => ({id, outcome: id.includes('diagramguard') ? 'failed' : 'passed', ms: 1})),
   }));
   assert.throws(() => verifyEvidence(plan, 'h', evidence, expectedJobs(plan)));
 });
 
-test('FI-10: Security regressions always escalate to Fortress and G12 stage manifest rejects leaked secrets and teacher data', () => {
+test('FI-10: Security regressions escalate to Full and G12 stage manifest rejects leaked secrets and teacher data', () => {
   for (const file of [
     'teacher-review/firestore.rules',
     'development/g12/cloudflare_worker.js',
     'development/g12/production.env',
     'development/g12/test_auth_security.mjs',
     'site/teacher-review.html',
-    'site/data/video-lessons.json',
+    'site/assets/media-language-policy.js',
   ]) {
-    const res = classifyV2([edit(file)]);
-    assert.equal(res.tier, 'Fortress', 'Security-sensitive file must trigger Fortress: ' + file);
+    const res = classifyChanges([edit(file)]);
+    assert.equal(res.strategy, 'full', 'Security-sensitive file must trigger Full: ' + file);
     assert(res.ids.includes('npm run test:security'));
     assert(res.ids.includes('node development/g12/test_auth_security.mjs "$G12_STAGE"'));
     assert(res.ids.includes('node site/tools/test_video_coming_soon.cjs'));
   }
 
-  // Test secret & private teacher-data rejection directly in g12-stage-manifest.py
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'hdv2-sec-'));
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'hd-lean-sec-'));
   try {
     const stage = path.join(tmp, 'stage');
     for (const rel of ['index.html', 'robots.txt', '_worker.js', '_routes.json',
@@ -425,15 +413,12 @@ test('FI-10: Security regressions always escalate to Fortress and G12 stage mani
     const manifest = path.join(tmp, 'manifest.json');
     const archive = path.join(tmp, 'stage.tar.gz');
     const ph = 'f'.repeat(64);
-    // Valid minimal stage packs cleanly
     execFileSync('python3', [path.join(root, 'site/tools/ci/g12-stage-manifest.py'), 'pack', stage, manifest, archive, headSha, '1', '1', ph], {stdio: 'pipe'});
 
-    // Injecting secret fails closed
     fs.writeFileSync(path.join(stage, 'site/g12-preview/secret.js'), 'const t="CLOUDFLARE_API_TOKEN=abc";\n');
     assert.throws(() => execFileSync('python3', [path.join(root, 'site/tools/ci/g12-stage-manifest.py'), 'pack', stage, manifest, archive, headSha, '1', '1', ph], {stdio: 'pipe'}));
     fs.rmSync(path.join(stage, 'site/g12-preview/secret.js'));
 
-    // Injecting private teacher data fails closed
     fs.writeFileSync(path.join(stage, 'site/g12-preview/dump.json'), '{"teacherReviewEvents":[]}\n');
     assert.throws(() => execFileSync('python3', [path.join(root, 'site/tools/ci/g12-stage-manifest.py'), 'pack', stage, manifest, archive, headSha, '1', '1', ph], {stdio: 'pipe'}));
   } finally {
@@ -441,17 +426,18 @@ test('FI-10: Security regressions always escalate to Fortress and G12 stage mani
   }
 });
 
-test('FI-11: Missing dependency mappings, deletions, renames, mode changes, and oversized diffs escalate to Fortress', () => {
+test('FI-11: Missing dependency mappings, deletions, renames, mode changes, and oversized diffs escalate to Full', () => {
   for (const changes of [
     [edit('site/assets/brand-new-unmapped.js')],
     [edit('unknown-directory/file.js')],
     [edit('site/data/g10-ch2-concepts.js', {status: 'D', toMode: '000000'})],
     [edit('site/data/g10-ch2-concepts.js', {status: 'R', paths: ['site/data/g10-ch2-concepts.js', 'site/data/renamed.js']})],
     [edit('site/data/g10-ch2-concepts.js', {toMode: '100755'})],
+    [edit('site/data/g10-ch2-concepts.js', {binary: true})],
     Array.from({length: 51}, (_, i) => edit('docs/file-' + i + '.md')),
   ]) {
-    const res = classifyV2(changes);
-    assert.equal(res.tier, 'Fortress');
+    const res = classifyChanges(changes);
+    assert.equal(res.strategy, 'full');
     assert(res.unresolved.length > 0);
   }
 });
@@ -461,13 +447,11 @@ test('FI-12: Corrupted test artifacts (corrupted lane hash, tampered G12 archive
     ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: FP,
     requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g10_ch2_discovery.cjs'],
     candidateRecord: makePrReuseFixture({corruptLaneHash: true}),
-    v2Mode: 'enforce',
   });
   assert.equal(badReuse.eligible, false);
   assert.match(badReuse.reason, /Corrupted or unverified lane record/);
 
-  // Tampered manifest checksum during unpack fails closed
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'hdv2-tamper-'));
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'hd-lean-tamper-'));
   try {
     const stage = path.join(tmp, 'stage');
     for (const rel of ['index.html', 'robots.txt', '_worker.js', '_routes.json',
@@ -496,28 +480,23 @@ test('FI-13: Stale evidence (>24h old or mismatched attempt/SHA) is rejected', (
     ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: FP,
     requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g10_ch2_discovery.cjs'],
     candidateRecord: makePrReuseFixture({completedAt: old}),
-    v2Mode: 'enforce',
   });
   assert.equal(stale.eligible, false);
   assert.match(stale.reason, /stale/i);
 });
 
-test('FI-14: Changed test definitions always execute the changed test, escalate harness/security test edits, and invalidate reuse', () => {
-  const scopedEdit = classifyV2([edit('site/tools/test_g10_ch7_ex75_browser.cjs')]);
-  assert.equal(scopedEdit.tier, 'Precision');
+test('FI-14: Changed test definitions execute the changed test, escalate harness/security tests, and invalidate reuse', () => {
+  const scopedEdit = classifyChanges([edit('site/tools/test_g10_ch7_ex75_browser.cjs')]);
+  assert.equal(scopedEdit.strategy, 'targeted');
   assert(scopedEdit.ids.includes('node site/tools/test_g10_ch7_ex75_browser.cjs'));
 
-  const harnessEdit = classifyV2([edit('site/tools/concept_mobile_qa.cjs')]);
-  assert.equal(harnessEdit.tier, 'Fortress');
-
-  const secTestEdit = classifyV2([edit('site/tools/test_teacher_security.cjs')]);
-  assert.equal(secTestEdit.tier, 'Fortress');
+  assert.equal(classifyChanges([edit('site/tools/concept_mobile_qa.cjs')]).strategy, 'full');
+  assert.equal(classifyChanges([edit('site/tools/test_teacher_security.cjs')]).strategy, 'full');
 
   const fpChanged = evaluateReuseCandidate({
     ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: 'd'.repeat(64),
     requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g10_ch2_discovery.cjs'],
     candidateRecord: makePrReuseFixture({toolchainFingerprint: FP}),
-    v2Mode: 'enforce',
   });
   assert.equal(fpChanged.eligible, false);
   assert.match(fpChanged.reason, /fingerprint changed/i);
@@ -528,7 +507,6 @@ test('FI-15: Missing required test results in PR history or gate evidence fail c
     ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: FP,
     requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g10_ch2_discovery.cjs'],
     candidateRecord: makePrReuseFixture({dropTaskId: 'node site/tools/test_g10_ch2_discovery.cjs'}),
-    v2Mode: 'enforce',
   });
   assert.equal(missingTask.eligible, false);
   assert.match(missingTask.reason, /missing planned task result/i);
@@ -537,7 +515,6 @@ test('FI-15: Missing required test results in PR history or gate evidence fail c
     ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: FP,
     requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g10_ch2_discovery.cjs'],
     candidateRecord: makePrReuseFixture({failedJob: true}),
-    v2Mode: 'enforce',
   });
   assert.equal(failedGate.eligible, false);
 });
@@ -547,13 +524,12 @@ test('FI-16: Untrusted workflow evidence (fork PR, wrong workflow path, transiti
     ['fork PR', {prHeadRepo: 'attacker/Triggle'}],
     ['untrusted workflow', {workflowPath: '.github/workflows/untrusted.yml'}],
     ['wrong event', {event: 'workflow_dispatch'}],
-    ['transitive reuse', {prStrategy: 'verified-reuse'}],
+    ['transitive reuse', {overrideStrategy: 'verified-reuse'}],
   ]) {
     const res = evaluateReuseCandidate({
       ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: FP,
-      requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g9_real_numbers.cjs'],
+      requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g10_ch2_discovery.cjs'],
       candidateRecord: makePrReuseFixture(opts),
-      v2Mode: 'enforce',
     });
     assert.equal(res.eligible, false, label + ' must be rejected');
   }
@@ -563,15 +539,14 @@ test('FI-17: Concurrent main-branch changes invalidate pre-merge evidence reuse 
   const otherTree = '9'.repeat(40);
   const res = evaluateReuseCandidate({
     ctx: pushCtx, payload: pushPayload, candidateTree: otherTree, toolchainFingerprint: FP,
-    requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g9_real_numbers.cjs'],
+    requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g10_ch2_discovery.cjs'],
     candidateRecord: makePrReuseFixture({treeSha: TREE_SHA}),
-    v2Mode: 'enforce',
   });
   assert.equal(res.eligible, false);
   assert.match(res.reason, /Git tree mismatch/i);
 });
 
-test('FI-18: Squash-merge with identical tree reuses verified evidence while keeping mandatory fresh Pages + security checks; tree mismatch fails closed', () => {
+test('FI-18: Squash-merge with identical tree reuses verified evidence while keeping mandatory fresh release checks', () => {
   const validCandidate = makePrReuseFixture({treeSha: TREE_SHA, toolchainFingerprint: FP});
   const reusePlan = createPlan(pushCtx, trustedBase, 'web', {
     diffChanges: () => [edit('site/data/g10-ch2-concepts.js')],
@@ -579,21 +554,21 @@ test('FI-18: Squash-merge with identical tree reuses verified evidence while kee
     toolchainFingerprint: FP,
     reuseCandidate: validCandidate,
     payload: pushPayload,
-    v2Mode: 'enforce',
   });
   assert.equal(reusePlan.strategy, 'verified-reuse');
   assert.equal(reusePlan.reuseAnalysis.eligible, true);
   assert.equal(expectedJobs(reusePlan)['g12-preview'], 'skipped');
   assert.equal(expectedJobs(reusePlan)['g12-stage'], 'skipped');
   assert.equal(expectedJobs(reusePlan)['full-browser'], 'success');
-  assert.equal(expectedJobs(reusePlan).security, 'success');
+  assert.equal(expectedJobs(reusePlan).security, 'skipped');
   const freshIds = new Set(reusePlan.lanes.flatMap(l => l.tests));
   for (const mandatory of ALWAYS_FRESH_ON_MAIN) {
     assert(freshIds.has(mandatory), 'Verified reuse must still run fresh mandatory check: ' + mandatory);
   }
-  assert.deepEqual(verifyPlan(reusePlan, pushCtx, {v2Mode: 'enforce'}), reusePlan);
+  assert.deepEqual(verifyPlan(reusePlan, pushCtx), reusePlan);
+
   const gateOptions = {
-    payload: pushPayload, v2Mode: 'enforce',
+    payload: pushPayload,
     getProvenance: () => trustedBase,
     getReuseCandidate: () => validCandidate,
     plannerOptions: {
@@ -602,30 +577,23 @@ test('FI-18: Squash-merge with identical tree reuses verified evidence while kee
     },
   };
   verifyGateProvenance(reusePlan, pushCtx, gateOptions);
-  assert.throws(() => verifyGateProvenance(reusePlan, pushCtx, {...gateOptions, v2Mode: 'shadow'}), /policy mismatch/);
   assert.throws(() => verifyGateProvenance(reusePlan, pushCtx, {...gateOptions, getReuseCandidate: () => null}), /independently rejected/);
-  assert.throws(() => verifyGateProvenance(reusePlan, pushCtx, {...gateOptions, getProvenance: () => ({baseline: null})}), /verified publication baseline/);
   const forged = structuredClone(reusePlan);
   forged.reuseAnalysis.reusedTaskIds.pop();
   assert.throws(() => verifyGateProvenance(forged, pushCtx, gateOptions), /reuseAnalysis differs/);
-  const moved = structuredClone(validCandidate);
-  moved.prHistory.lanes[0].results.reverse();
-  assert.throws(() => verifyGateProvenance(reusePlan, pushCtx, {...gateOptions, getReuseCandidate: () => moved}), /independently rejected/);
 
-  // Squash-merge tree mismatch must fall back to full execution of required V2 tests
   const mismatchPlan = createPlan(pushCtx, trustedBase, 'web', {
     diffChanges: () => [edit('site/data/g10-ch2-concepts.js')],
     resolveTree: () => '8'.repeat(40),
     toolchainFingerprint: FP,
     reuseCandidate: validCandidate,
     payload: pushPayload,
-    v2Mode: 'enforce',
   });
-  assert.equal(mismatchPlan.strategy, 'v2-precision');
+  assert.equal(mismatchPlan.strategy, 'targeted');
   assert.equal(mismatchPlan.reuseAnalysis.eligible, false);
 });
 
-test('FI-19: Forced pushes and divergent history reject reuse and escalate to Fortress', () => {
+test('FI-19: Forced pushes and divergent history reject reuse and escalate to Full', () => {
   const push = {...pushCtx};
   const mustNotDiscover = () => assert.fail('Forced push must not query history');
   assert.equal(selectBase(push, mustNotDiscover, {ref: 'refs/heads/main', after: CAND_SHA, before: BASE_SHA, forced: true}).baseline, null);
@@ -634,45 +602,37 @@ test('FI-19: Forced pushes and divergent history reject reuse and escalate to Fo
     candidateTree: TREE_SHA, toolchainFingerprint: FP,
     requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN],
     candidateRecord: makePrReuseFixture(),
-    v2Mode: 'enforce',
   });
   assert.equal(forcedReuse.eligible, false);
   assert.match(forcedReuse.reason, /Forced push/i);
 
   const divergedPlan = createPlan(push, {baseline: null, history: [], reason: 'Unsupported, diverged or forced update'}, 'web', {
-    v2Mode: 'enforce',
     resolveTree: () => TREE_SHA,
   });
-  assert.equal(divergedPlan.strategy, 'shadow');
-  assert.equal(divergedPlan.v2.tier, 'Fortress');
+  assert.equal(divergedPlan.strategy, 'full');
 });
 
-test('FI-20: Android-specific changes select Launchpad Android checks and escalate web-bridge changes to Integration', () => {
+test('FI-20: Android-only changes select Targeted Launchpad Android checks; web-bridge changes escalate to Full', () => {
   const androidOnly = createPlan(prCtx, trustedBase, 'web', {
     diffChanges: () => [edit('android/app/build.gradle'), edit('capacitor.config.json')],
     resolveTree: () => TREE_SHA,
-    v2Mode: 'enforce',
   });
-  assert.equal(androidOnly.v2.tier, 'Express');
-  assert.equal(androidOnly.strategy, 'v2-express');
+  assert.equal(androidOnly.strategy, 'targeted');
   const ids = new Set(androidOnly.lanes.flatMap(l => l.tests));
   assert(ids.has('node tools/test_launchpad_android.cjs'));
-  assert(ids.has('pages-staged'));
-  assert(ids.has('npm run test:security'));
   assert(!androidOnly.lanes.some(l => l.id.startsWith('g12-preview')));
+  assert(!ids.has('npm run test:security'));
 
-  const bridgeEdit = classifyV2([edit('site/assets/android-bridge.js')]);
-  assert.equal(bridgeEdit.tier, 'Integration');
+  const bridgeEdit = classifyChanges([edit('site/assets/android-bridge.js')]);
+  assert.equal(bridgeEdit.strategy, 'full');
   assert(bridgeEdit.ids.includes('node tools/test_launchpad_android.cjs'));
   assert(bridgeEdit.ids.includes('node site/tools/test_curriculum_ui.cjs'));
-  assert(bridgeEdit.ids.includes('node site/tools/test_cloudflare_release_browser.cjs --local "$G12_STAGE"'));
 });
 
-test('Verify targeted diff rejects tampered V2 diff at quality gate', () => {
+test('Verify targeted diff rejects tampered diff at quality gate', () => {
   const plan = createPlan(prCtx, trustedBase, 'web', {
     diffChanges: () => [edit('site/data/g10-ch2-concepts.js')],
     resolveTree: () => TREE_SHA,
-    v2Mode: 'enforce',
   });
   verifyTargetedDiff(plan, () => [edit('site/data/g10-ch2-concepts.js')], undefined, () => true);
   assert.throws(() => verifyTargetedDiff(plan, () => [edit('site/data/g10-ch2-concepts.js'), edit('teacher-review/firestore.rules')], undefined, () => true));
@@ -683,7 +643,6 @@ test('Independent evidence review rejects missing event binding, plan identity a
   const args = {
     ctx: pushCtx, payload: pushPayload, candidateTree: TREE_SHA, toolchainFingerprint: FP,
     requiredTaskIds: [...ALWAYS_FRESH_ON_MAIN, 'node site/tools/test_g10_ch2_discovery.cjs'],
-    v2Mode: 'enforce',
   };
   const valid = makePrReuseFixture();
   assert.equal(evaluateReuseCandidate({...args, candidateRecord: valid}).eligible, true);

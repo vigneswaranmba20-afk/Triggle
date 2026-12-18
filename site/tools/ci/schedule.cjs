@@ -45,7 +45,7 @@ function browserSamples(history) {
   for (const {metrics, sha, runId, attempt} of history.slice(0, 3)) {
     // V2 fix: real full runs have up to 34 lanes (core + security + g12 lanes + browser lanes);
     // V1's `maxLanes + 6` (16) silently discarded every 27-lane history record.
-    if (!metrics || ![1, 2].includes(metrics.version) || metrics.digest !== digest ||
+    if (!metrics || ![1, 2, 3].includes(metrics.version) || metrics.digest !== digest ||
         metrics.sha !== sha || String(metrics.runId) !== String(runId) || metrics.attempt !== attempt ||
         !Array.isArray(metrics.lanes) || metrics.lanes.length > maxLanes + 24) continue;
     const seen = new Set();
@@ -80,7 +80,7 @@ function g12Samples(history) {
   const setup = [];
   const expectedG12Count = [...byId.values()].filter(task => task.group === 'g12-preview' && task.id !== 'socrates-preflight').length;
   for (const {metrics, sha, runId, attempt} of history.slice(0, 3)) {
-    if (!metrics || ![1, 2].includes(metrics.version) || metrics.digest !== digest ||
+    if (!metrics || ![1, 2, 3].includes(metrics.version) || metrics.digest !== digest ||
         metrics.sha !== sha || String(metrics.runId) !== String(runId) || metrics.attempt !== attempt ||
         !Array.isArray(metrics.lanes) || metrics.lanes.length > maxLanes + 24) continue;
     const g12Lanes = metrics.lanes.filter(lane => lane && typeof lane.id === 'string' &&
@@ -211,7 +211,7 @@ function scheduleG12Lanes(selectedG12, strategy, history = []) {
     task.id !== 'g12-staged' && !socratesShardSet.has(task.id) && !studentIdSet.has(task.id));
 
   const totalWorkSec = weighted.reduce((sum, item) => sum + item.seconds, 0);
-  if (strategy === 'grade-12-socrates' || (!socratesItems.length && totalWorkSec <= 360)) {
+  if (!socratesItems.length && totalWorkSec <= 450) {
     // Keep g12-staged first in a single g12-preview lane to avoid extra job overhead.
     const ordered = [
       ...(stageItem ? [stageItem] : []),

@@ -1,5 +1,5 @@
 'use strict';
-// Grade 9 textbook notation regressions: run with npm test.
+// Grade 10 & 12 textbook notation regressions: run with npm test.
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
@@ -9,6 +9,11 @@ const ctx={window:{}};
 vm.runInNewContext(fs.readFileSync(path.join(root,'assets/math-notation.js'),'utf8'),ctx,{filename:'math-notation.js'});
 const render=ctx.window.TriggleNotation.render;
 const cases=[
+ ['[x+1]²','<span class="math-bracket">]</span></span><sup>2</sup>'],
+ ['(x+1)^2','<span class="math-bracket">)</span></span><sup>2</sup>'],
+ ['{a+b}³','<span class="math-bracket">}</span></span><sup>3</sup>'],
+ ['([x+1])²','<span class="math-bracket">)</span></span><sup>2</sup>'],
+ ['( [[1|2]] )²','<span class="math-bracket">)</span></span><sup>2</sup>'],
  ['4^(1/2)','<mfrac>'],
  ['4^(3/2)','<mfrac>'],
  ['64^(−2/3)','<mo>−</mo>'],

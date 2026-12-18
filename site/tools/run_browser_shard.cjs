@@ -71,8 +71,7 @@ const weights=Object.freeze({
   'test_grade9_retirement_browser.cjs':8.0,
   'test_ver_glyph_browser.cjs':34.3,
   'test_why_step_g10_browser.cjs':38.4,
-  'test_why_step_g10_coverage_browser.cjs':36.6,
-  'test_why_step_g9_browser.cjs':54.5
+  'test_why_step_g10_coverage_browser.cjs':36.6
 });
 function plan(total){
   const tasks=commands.map((command,originalIndex)=>{

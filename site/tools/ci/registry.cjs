@@ -42,18 +42,17 @@ const gradeInputs = {
 };
 
 add('core', 'node site/tools/test_speedguard.cjs', 4, ['smoke'], ['site/']);
-add('core', 'python3 -m py_compile site/tools/trace_video_factory.py site/tools/trace_video_release.py',
-  1, ['media'], ['site/tools/trace_video_factory.py', 'site/tools/trace_video_release.py']);
-add('core', 'python3 site/tools/trace_video_factory.py self-test --lesson g10-ch2-ap-sum',
-  1, ['media'], ['site/tools/trace_video_factory.py', 'site/video-factory/']);
-add('core', 'bash ' + taskScript + ' trace-render', 60, ['media-render'], ['site/tools/trace_video_', 'site/video-factory/']);
 add('core', 'node tools/test_launchpad_android.cjs', 2, ['android'], ['android/', 'capacitor.config.json', 'tools/', 'site/assets/android-']);
 
 for (const command of scriptCommands('test')) {
   const area = domain(command);
-  const smoke = ['node site/tools/validate_curriculum.cjs', 'node site/tools/check_site.cjs'].includes(command);
-  const media = command.includes('video') || command.includes('fola') || command.includes('voice');
-  add('core', command, 1, [smoke ? 'smoke' : media ? 'media' : area], gradeInputs[area]);
+  const smoke = [
+    'node site/tools/validate_curriculum.cjs',
+    'node site/tools/check_site.cjs',
+    'node site/tools/test_project_status.cjs',
+    'node site/tools/test_video_coming_soon.cjs',
+  ].includes(command);
+  add('core', command, 1, [smoke ? 'smoke' : area], gradeInputs[area]);
 }
 
 const dualEngine = new Set(['test_standard_solutions_browser.cjs', 'test_katex_browser.cjs']);

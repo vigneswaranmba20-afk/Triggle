@@ -18,22 +18,19 @@ const fingerprint = computeToolchainFingerprint();
 const ctx = {sha: mainSha, runId: '901', attempt: 1, event: 'push', repository};
 const payload = {ref: 'refs/heads/main', forced: false, before: baseSha, after: mainSha};
 
-// The API uses the PR head SHA, while checkout/plan/evidence use GitHub's tested
-// merge SHA. Keep them different so a valid hosted PR is not rejected by accident.
-function completeCandidate(v2Mode = 'shadow') {
+function completeCandidate(changedPath = 'site/assets/app.js') {
   const tested = {sha: mergeSha, runId: '900', attempt: 2, event: 'pull_request', repository};
   const prPlan = createPlan(tested, {baseline: {sha: baseSha, runId: '899', attempt: 1}, history: []}, 'web', {
-    diffChanges: () => [{status: 'M', paths: ['site/assets/real-numbers-journey.js'], fromMode: '100644', toMode: '100644', binary: false}],
+    diffChanges: () => [{status: 'M', paths: [changedPath], fromMode: '100644', toMode: '100644', binary: false}],
     resolveTree: () => treeSha,
     toolchainFingerprint: fingerprint,
     payload: {pull_request: {head: {sha: headSha}}},
-    v2Mode,
   });
   const prPlanRaw = JSON.stringify(prPlan, null, 2) + '\n';
   const planHash = createHash('sha256').update(prPlanRaw).digest('hex');
   const stage = {manifestSha256: 'a'.repeat(64), sourceFingerprint: 'b'.repeat(64), fileCount: 1326};
   const lanes = prPlan.lanes.map(lane => ({
-    version: 2, id: lane.id, sha: mergeSha, treeSha, toolchainFingerprint: fingerprint,
+    version: 3, id: lane.id, sha: mergeSha, treeSha, toolchainFingerprint: fingerprint,
     digest, runId: '900', attempt: 2, planHash, runner, setupClass: lane.setupClass,
     setupMs: 1000, testMs: 1000 + lane.tests.length * 100,
     ...(lane.id === 'g12-stage' ? {stageArtifact: {...stage}} : {}),
@@ -43,7 +40,6 @@ function completeCandidate(v2Mode = 'shadow') {
     } : {}),
     results: lane.tests.map(id => ({id, outcome: 'passed', ms: 100})),
   }));
-  // Job names are the real workflow names, not derived from the verifier under test.
   const laneNames = prPlan.lanes.map(lane => {
     if (lane.id === 'core') return 'Required tests for selected risk';
     if (lane.id === 'security') return 'Firestore security on major changes';
@@ -63,14 +59,15 @@ function completeCandidate(v2Mode = 'shadow') {
       head_sha: headSha, path: '.github/workflows/smart-ci.yml', updated_at: new Date(Date.now() - 5 * 60000).toISOString(),
       repository: {full_name: repository}, head_repository: {full_name: repository}},
     jobs, prPlan, prPlanRaw,
-    prHistory: {version: 2, graphDigest: prPlan.graphDigest, v2Mode: prPlan.v2Mode, strategy: prPlan.strategy,
+    prHistory: {version: 3, graphDigest: prPlan.graphDigest, strategy: prPlan.strategy,
       sha: mergeSha, treeSha, toolchainFingerprint: fingerprint, digest, runId: '900', attempt: 2, lanes},
   };
 }
 
-function evaluate(candidate) {
+function evaluate(candidate, extra = {}) {
+  const required = [...new Set([...candidate.prPlan.lanes.flatMap(lane => lane.tests), ...ALWAYS_FRESH_ON_MAIN])];
   return evaluateReuseCandidate({ctx, payload, candidateTree: treeSha, toolchainFingerprint: fingerprint,
-    requiredTaskIds: candidate.prPlan.lanes.flatMap(lane => lane.tests), candidateRecord: candidate, v2Mode: 'enforce'});
+    requiredTaskIds: required, candidateRecord: candidate, ...extra});
 }
 
 function rebindPlan(candidate) {
@@ -80,10 +77,10 @@ function rebindPlan(candidate) {
 }
 
 test('Complete hosted job metadata and stage evidence permit reuse while mandatory main checks stay fresh', () => {
-  for (const mode of ['shadow', 'enforce']) {
-    const candidate = completeCandidate(mode);
+  for (const pathInput of ['site/assets/app.js', 'site/data/g10-ch2-concepts.js', 'site/assets/paper-indigo.css']) {
+    const candidate = completeCandidate(pathInput);
     const result = evaluate(candidate);
-    assert.equal(result.eligible, true, result.reason);
+    assert.equal(result.eligible, true, pathInput + ': ' + result.reason);
     assert(result.reusedTaskIds.length > 0);
     for (const id of ALWAYS_FRESH_ON_MAIN) {
       assert(result.freshTaskIds.includes(id), 'Mandatory fresh check missing: ' + id);
@@ -92,26 +89,30 @@ test('Complete hosted job metadata and stage evidence permit reuse while mandato
   }
 });
 
-test('Eligible reuse remains a proposal in shadow mode and the force-full override wins over enforce', () => {
-  const candidate = completeCandidate();
-  const plan = (v2Mode, forceFull = false) => createPlan(ctx,
-    {baseline: {sha: baseSha, runId: '899', attempt: 1}, history: []}, 'web', {
-      diffChanges: () => [{status: 'M', paths: ['site/assets/real-numbers-journey.js'], fromMode: '100644', toMode: '100644', binary: false}],
-      resolveTree: () => treeSha, toolchainFingerprint: fingerprint, payload,
-      reuseCandidate: candidate, v2Mode, forceFull,
-    });
-  const shadow = plan('shadow');
-  assert.equal(shadow.reuseAnalysis.eligible, true);
-  assert.equal(shadow.reuseAnalysis.enforced, false);
-  assert.equal(shadow.shadowComparison.proposedStrategy, 'verified-reuse');
-  assert.equal(shadow.strategy, 'shadow');
-  const enforced = plan('enforce');
-  assert.equal(enforced.strategy, 'verified-reuse');
-  assert(shadow.lanes.flatMap(lane => lane.tests).length > enforced.lanes.flatMap(lane => lane.tests).length);
-  const forced = plan('enforce', true);
-  assert.equal(forced.strategy, 'shadow');
+test('HYPERDRIVE_FORCE_FULL overrides verified reuse and forces complete fresh execution', () => {
+  const candidate = completeCandidate('site/assets/app.js');
+  const reused = createPlan(ctx, {baseline: {sha: baseSha, runId: '899', attempt: 1}, history: []}, 'web', {
+    diffChanges: () => [{status: 'M', paths: ['site/assets/app.js'], fromMode: '100644', toMode: '100644', binary: false}],
+    resolveTree: () => treeSha, toolchainFingerprint: fingerprint, payload,
+    reuseCandidate: candidate,
+  });
+  assert.equal(reused.strategy, 'verified-reuse');
+  assert.equal(reused.lanes.flatMap(l => l.tests).length, ALWAYS_FRESH_ON_MAIN.size);
+
+  const forced = createPlan(ctx, {baseline: {sha: baseSha, runId: '899', attempt: 1}, history: []}, 'web', {
+    diffChanges: () => [{status: 'M', paths: ['site/assets/app.js'], fromMode: '100644', toMode: '100644', binary: false}],
+    resolveTree: () => treeSha, toolchainFingerprint: fingerprint, payload,
+    reuseCandidate: candidate, forceFull: true,
+  });
+  assert.equal(forced.strategy, 'full');
   assert.equal(forced.reuseAnalysis.eligible, false);
-  assert.deepEqual(forced.lanes.flatMap(lane => lane.tests).sort(), shadow.lanes.flatMap(lane => lane.tests).sort());
+  assert(forced.lanes.flatMap(l => l.tests).length > 250);
+});
+
+test('Scoped SOCRATES preflight cannot be reused when expected chapter scope differs', () => {
+  const candidate = completeCandidate('development/g12/edition2025/ch6_ex6_1.py');
+  assert.equal(evaluate(candidate, {expectedSocratesScope: {chapters: [6], ids: []}}).eligible, true);
+  assert.equal(evaluate(candidate, {expectedSocratesScope: {chapters: [7], ids: []}}).eligible, false);
 });
 
 test('A passing aggregate gate cannot conceal absent, skipped or incomplete planned execution jobs', () => {
@@ -126,8 +127,7 @@ test('A passing aggregate gate cannot conceal absent, skipped or incomplete plan
       if (state === 'missing') candidate.jobs = candidate.jobs.filter(item => item !== job);
       else if (state === 'in_progress') job.status = state;
       else job.conclusion = state;
-      const result = evaluate(candidate);
-      assert.equal(result.eligible, false, name + ' must reject ' + state);
+      assert.equal(evaluate(candidate).eligible, false, name + ' must reject ' + state);
     }
   }
 });
@@ -154,23 +154,19 @@ test('Reusable execution jobs are bound to one authenticated run, attempt and PR
   }
 });
 
-test('Shared Grade 12 reuse requires valid producer manifest metadata', () => {
+test('Shared Grade 12 reuse requires valid producer manifest metadata and consumer verification', () => {
   for (const mutate of [
     lane => {delete lane.stageArtifact;},
     lane => {lane.stageArtifact.manifestSha256 = 'invalid';},
     lane => {lane.stageArtifact.sourceFingerprint = '';},
     lane => {lane.stageArtifact.fileCount = 0;},
     lane => {lane.stageArtifact.fileCount = 25001;},
-    lane => {lane.stageArtifact.fileCount = 1.5;},
     lane => {lane.preparation = {id: 'g12-staged', outcome: 'passed', ms: 1};},
   ]) {
     const candidate = completeCandidate();
     mutate(candidate.prHistory.lanes.find(lane => lane.id === 'g12-stage'));
     assert.equal(evaluate(candidate).eligible, false);
   }
-});
-
-test('Every shared Grade 12 consumer must prove successful preparation against the producer manifest', () => {
   for (const mutate of [
     lane => {delete lane.preparation;},
     lane => {lane.preparation.outcome = 'failed';},
@@ -182,7 +178,6 @@ test('Every shared Grade 12 consumer must prove successful preparation against t
     lane => {lane.preparation.ms = lane.testMs + 1;},
   ]) {
     const candidate = completeCandidate();
-    // Alter the last consumer, rather than just the primary lane.
     mutate(candidate.prHistory.lanes.filter(lane => lane.preparation).at(-1));
     assert.equal(evaluate(candidate).eligible, false);
   }

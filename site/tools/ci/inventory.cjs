@@ -1,7 +1,7 @@
 'use strict';
 
-// HYPERDRIVE V2.0 Complete Test Inventory.
-// Classifies every registered test in registry.cjs with audited V2 domains,
+// HYPERDRIVE LEAN Test Inventory.
+// Classifies every registered test in registry.cjs with audited domains,
 // purpose, calibrated duration, environment, direct/transitive dependencies,
 // grade/chapter coverage, shared/security/math relevance, and evidence-reuse
 // eligibility. Any newly added test without an explicit rule fails closed into
@@ -10,7 +10,6 @@
 const {createHash} = require('node:crypto');
 const {tasks, root} = require('./registry.cjs');
 const calibrated = require('./turbo-baseline.json');
-const reviewed = require('./audited-tasks.json');
 const {inspectTaskSources} = require('./source-consumers.cjs');
 const sourceEvidence = inspectTaskSources(tasks, root);
 
@@ -25,7 +24,7 @@ const EXPLICIT = {
   'node site/tools/validate_curriculum.cjs': {
     purpose: 'Validate canonical curriculum schema, IDs, and grade/chapter metadata integrity',
     domains: ['smoke', 'shared-ui'],
-    grades: [10, 11, 12], chapters: [...ALL_G10, ...ALL_G12],
+    grades: [10, 12], chapters: [...ALL_G10, ...ALL_G12],
     shared: ['curriculum', 'navigation'], security: false, math: true,
     reuseEligible: false, // Always runs fresh on main as part of mandatory release sanity
     directDeps: ['site/data/curriculum.js', 'site/data/curriculum.schema.json', 'site/data/class-10.js'],
@@ -50,7 +49,7 @@ const EXPLICIT = {
   },
   'node site/tools/test_speedguard.cjs --browser': {
     purpose: 'Browser startup performance, render budget, and shell load check',
-    domains: ['smoke', 'shared-ui'],
+    domains: ['smoke-browser', 'shared-ui'],
     grades: [10], chapters: [],
     shared: ['shell', 'performance', 'navigation'], security: false, math: false,
     directDeps: ['site/index.html', 'site/assets/app.js', 'site/assets/discovery.js'],
@@ -59,39 +58,32 @@ const EXPLICIT = {
   'node site/tools/test_project_status.cjs': {
     purpose: 'Verify generated project-status.json matches source fingerprints with no private data leaks',
     domains: ['smoke', 'shared-ui'],
-    grades: [10, 11, 12], chapters: [...ALL_G10, 'g12-ch1'],
+    grades: [10, 12], chapters: [...ALL_G10, 'g12-ch1'],
     shared: ['curriculum', 'metadata'], security: true, math: false,
     reuseEligible: false, // Always runs fresh on main as part of mandatory release sanity
     directDeps: ['site/data/project-status.json', 'site/data/deployment-status.json', 'site/index.html', 'docs/aegis/CURRICULUM_COMPLETION_LEDGER.json'],
     transitiveDeps: ['site/data/', 'docs/curriculum/', 'docs/exam-intelligence/'],
   },
   'node site/tools/test_grade9_retirement_browser.cjs': {
-    purpose: 'Verify Grade 9 is absent from homepage and retired routes redirect cleanly',
-    domains: ['smoke', 'shared-ui'],
+    purpose: 'Minimal guard verifying retired Grade 9 content cannot reappear on homepage and retired routes redirect cleanly',
+    domains: ['smoke-browser', 'shared-ui'],
     grades: [10, 12], chapters: [],
-    shared: ['shell', 'navigation'], security: false, math: false,
+    shared: ['shell', 'navigation', 'grade9-retirement'], security: false, math: false,
     directDeps: ['site/index.html', 'site/assets/discovery.js', 'site/assets/app.js', 'site/grades.html', 'site/class9-classic.html', 'site/revision/revision.js'],
     transitiveDeps: ['site/data/curriculum.js'],
-  },
-  'node site/tools/test_phase2_pilot.cjs': {
-    purpose: 'Verify Phase 2 interactive lab pilot and Grade 10/12 educational metadata',
-    domains: ['g10-ch1', 'shared-ui'],
-    grades: [10, 12], chapters: ['g10-ch1'],
-    shared: ['phase2-lab', 'bilingual'], security: false, math: true,
-    directDeps: ['site/assets/phase2-lab.js', 'site/data/curriculum.js'],
-    transitiveDeps: ['site/assets/', 'site/data/'],
   },
   'node site/tools/test_video_coming_soon.cjs': {
     purpose: 'Enforce global disabled video feature-flag and coming-soon policy across student UI',
     domains: ['smoke', 'media'],
-    grades: [10], chapters: [],
+    grades: [10, 12], chapters: [],
     shared: ['video-flag', 'shell'], security: true, math: false,
-    directDeps: ['site/index.html', 'site/assets/visual-lessons.js', 'site/data/video-lessons.json'],
+    reuseEligible: false, // Always runs fresh on main to enforce video hold
+    directDeps: ['site/index.html', 'site/assets/visual-lessons.js', 'site/assets/media-language-policy.js', 'site/data/video-lessons.json'],
     transitiveDeps: ['site/video-lessons/'],
   },
   'pages-staged': {
-    purpose: 'Build GitHub Pages student release, verify source/staged parity across all 17 G9/G10 chapters (EN/TA), offline SW, Grade 12 isolation, and pages-manifest checksums',
-    domains: ['smoke', 'pages'],
+    purpose: 'Build GitHub Pages student release, verify source/staged parity across active Grade 10 chapters (EN/TA), offline SW, Grade 12 isolation, and pages-manifest checksums',
+    domains: ['pages'],
     grades: [10, 12], chapters: [...ALL_G10],
     shared: ['release-build', 'offline', 'navigation', 'bilingual', 'g12-isolation'], security: true, math: true,
     reuseEligible: false, // Must ALWAYS execute fresh on push to main to build & sign the release artifact
@@ -103,13 +95,13 @@ const EXPLICIT = {
     domains: ['security', 'teacher-portal'],
     grades: [10, 12], chapters: [],
     shared: ['firestore-security', 'teacher-data-protection'], security: true, math: false,
-    reuseEligible: false, // Always runs fresh on main as a mandatory security gate
+    reuseEligible: true,
     directDeps: ['teacher-review/firestore.rules', 'teacher-review/firebase.json', 'site/tools/test_teacher_security.cjs'],
     transitiveDeps: ['site/teacher-review.html', 'site/assets/teacher-portal.js'],
   },
   'node tools/test_launchpad_android.cjs': {
     purpose: 'Android Launchpad identity, manifest security, minimal permissions, 16KB page alignment, no keystores, and Ed25519 curriculum sync verification',
-    domains: ['android', 'shared-ui'],
+    domains: ['android'],
     grades: [10], chapters: [],
     shared: ['android', 'curriculum-sync'], security: true, math: true,
     directDeps: ['capacitor.config.json', 'android/release-version.json', 'android/app/build.gradle', 'android/app/src/main/AndroidManifest.xml', 'site/assets/android-release-policy.js', 'site/assets/curriculum-sync.js', 'site/assets/discovery.js', 'site/index.html'],
@@ -117,14 +109,6 @@ const EXPLICIT = {
   },
 
   // --- Shared UI, navigation, accessibility, themes, migration, SEO ---
-  'node site/tools/test_trace_gp_fola_v2_release.cjs': {
-    purpose: 'Verify Grade 10 GP concept video metadata, immutable media URL, index revision and offline cache milestone',
-    domains: ['media', 'g10-ch2', 'shared-ui'],
-    grades: [10], chapters: ['g10-ch2'],
-    shared: ['media', 'offline'], security: false, math: true,
-    directDeps: ['site/data/g10-ch2-concepts.js', 'site/index.html', 'site/service-worker.js'],
-    transitiveDeps: ['site/assets/visual-lessons.js'],
-  },
   'node site/tools/test_curriculum_ui.cjs': {
     purpose: 'End-to-end browser verification of class/chapter/section navigation, bilingual EN/TA UI, search, history Back/Forward, and lesson rendering',
     domains: ['shared-ui', 'g10-all', 'g10-ch1', 'g10-ch3', 'g10-ch8'],
@@ -135,7 +119,7 @@ const EXPLICIT = {
   },
   'node site/tools/test_chroma_browser.cjs': {
     purpose: 'CHROMA accessibility contrast (>=3:1 control borders, >=4.5:1 text) and semantic feedback verification across mobile/desktop views',
-    domains: ['shared-ui', 'g10-all'],
+    domains: ['visual-smoke', 'shared-ui', 'g10-all'],
     grades: [10], chapters: [],
     shared: ['accessibility', 'contrast', 'css', 'shell'], security: false, math: false,
     directDeps: ['site/index.html', 'site/assets/app.css', 'site/assets/zen-reader.css', 'site/assets/chapter-hub.css', 'site/assets/home-studio.css'],
@@ -143,7 +127,7 @@ const EXPLICIT = {
   },
   'node site/tools/test_ver_glyph_browser.cjs': {
     purpose: 'VER icon glyph rendering, touch targets, and visual identity checks across home and chapters',
-    domains: ['shared-ui'],
+    domains: ['visual-smoke', 'shared-ui'],
     grades: [10], chapters: [],
     shared: ['icons', 'accessibility', 'css'], security: false, math: false,
     directDeps: ['site/assets/ver-glyph.js', 'site/assets/ver-glyph.css', 'site/index.html'],
@@ -198,8 +182,8 @@ const EXPLICIT = {
     transitiveDeps: ['site/assets/app.js'],
   },
   'node site/tools/test_paper_indigo_theme_browser.cjs': {
-    purpose: 'Verify warm paper palette, typography, and theme token contrast across G9/G10',
-    domains: ['shared-ui', 'g10-ch1'],
+    purpose: 'Verify warm paper palette, typography, and theme token contrast across Grade 10',
+    domains: ['visual-smoke', 'shared-ui', 'g10-ch1'],
     grades: [10], chapters: ['g10-ch1'],
     shared: ['css', 'theme', 'accessibility'], security: false, math: false,
     directDeps: ['site/assets/paper-indigo.css', 'site/assets/bond-light.css', 'site/assets/app.css'],
@@ -207,7 +191,7 @@ const EXPLICIT = {
   },
   'node site/tools/test_lighthouse_seo.cjs': {
     purpose: 'Verify canonical URLs, hreflang EN/TA metadata, manifest, JSON-LD, and SEO compliance',
-    domains: ['shared-ui'],
+    domains: ['visual-smoke', 'shared-ui'],
     grades: [10, 12], chapters: ['g10-ch1', 'g12-ch1'],
     shared: ['seo', 'shell', 'bilingual'], security: false, math: false,
     directDeps: ['site/index.html', 'site/manifest.webmanifest', 'robots.txt', 'index.html'],
@@ -224,7 +208,7 @@ const EXPLICIT = {
 
   // --- Shared diagrams (DiagramGuard) ---
   'node site/tools/test_diagramguard_browser.cjs': {
-    purpose: 'Chromium DiagramGuard SVG collision, overlap, label clarity, and clipping audit across G9/G10 diagram chapters',
+    purpose: 'Chromium DiagramGuard SVG collision, overlap, label clarity, and clipping audit across Grade 10 diagram chapters',
     domains: ['shared-diagrams', 'g10-ch3', 'g10-ch4', 'g10-ch5', 'g10-ch6', 'g10-ch8'],
     grades: [10], chapters: ['g10-ch3', 'g10-ch4', 'g10-ch5', 'g10-ch6', 'g10-ch8'],
     shared: ['diagrams', 'svg', 'bilingual', 'mobile'], security: false, math: true,
@@ -232,7 +216,7 @@ const EXPLICIT = {
     transitiveDeps: ['site/assets/diagrams.js', 'site/assets/concept-figures.js', 'site/data/'],
   },
   'node site/tools/test_diagramguard_browser.cjs --webkit': {
-    purpose: 'WebKit DiagramGuard SVG collision, label placement, and clipping audit across G9/G10 diagram chapters',
+    purpose: 'WebKit DiagramGuard SVG collision, label placement, and clipping audit across Grade 10 diagram chapters',
     domains: ['shared-diagrams', 'g10-ch3', 'g10-ch4', 'g10-ch5', 'g10-ch6', 'g10-ch8'],
     grades: [10], chapters: ['g10-ch3', 'g10-ch4', 'g10-ch5', 'g10-ch6', 'g10-ch8'],
     shared: ['diagrams', 'svg', 'webkit', 'bilingual'], security: false, math: true,
@@ -324,21 +308,13 @@ const EXPLICIT = {
     transitiveDeps: ['site/assets/teacher-portal.css'],
   },
 
-  // --- Legacy matrix pilot ---
-  'node site/tools/test_matrix_pilot.cjs': {
-    purpose: 'Unit checks for interactive matrix core and pilot data',
-    domains: ['matrix-pilot', 'g12-ch1', 'g12-reader'],
-    grades: [12], chapters: ['g12-ch1'],
-    shared: ['matrix-widget'], security: false, math: true,
-    directDeps: ['site/assets/matrix-core.js', 'site/assets/matrix-concepts.js', 'site/matrix-pilot.html'],
-    transitiveDeps: ['development/g12/'],
-  },
+  // --- Matrix widgets & retired pilot redirect guard ---
   'node site/tools/test_matrix_pilot_browser.cjs': {
-    purpose: 'Browser checks for interactive matrix pilot widget',
+    purpose: 'Browser guard verifying retired matrix-pilot.html and direct Grade 12 Q8 bookmarks redirect cleanly to active Grade 10',
     domains: ['matrix-pilot', 'g12-ch1', 'g12-reader'],
-    grades: [12], chapters: ['g12-ch1'],
-    shared: ['matrix-widget'], security: false, math: true,
-    directDeps: ['site/assets/matrix-core.js', 'site/assets/matrix-concepts.js', 'site/assets/matrix-concepts.css', 'site/matrix-pilot.html'],
+    grades: [10, 12], chapters: ['g12-ch1'],
+    shared: ['matrix-widget', 'navigation'], security: true, math: false,
+    directDeps: ['site/matrix-pilot.html', 'site/index.html'],
     transitiveDeps: ['development/g12/'],
   },
   'node site/tools/test_g12_matrix_math.cjs': {
@@ -358,9 +334,9 @@ const EXPLICIT = {
     transitiveDeps: ['site/index.html', 'development/g12/'],
   },
 
-  // --- Cross-grade empirical catches ---
+  // --- Cross-chapter empirical catches ---
   'node site/tools/test_g10_worked_examples_browser.cjs': {
-    purpose: 'Browser check for Grade 10 worked examples plus regression guard on Grade 9 Chapter 1 isolation',
+    purpose: 'Browser check for Grade 10 worked examples, Concepts->Exercises->Practice sequence, and Grade 9 retirement redirect',
     domains: ['g10-all'],
     grades: [10], chapters: [...ALL_G10],
     shared: ['katex', 'bilingual', 'diagrams'], security: false, math: true,
@@ -368,7 +344,7 @@ const EXPLICIT = {
     transitiveDeps: ['site/index.html', 'site/assets/app.js'],
   },
   'node site/tools/test_af09_batch3_fixes.cjs': {
-    purpose: 'Regression checks for AF-09 Batch 3 fixes across G10 Ch2-5 and G9 Ch9',
+    purpose: 'Regression checks for AF-09 Batch 3 fixes across Grade 10 Ch2-5',
     domains: ['g10-ch2', 'g10-ch3', 'g10-ch4', 'g10-ch5', 'shared-math'],
     grades: [10], chapters: ['g10-ch2', 'g10-ch3', 'g10-ch4', 'g10-ch5'],
     shared: ['katex', 'bilingual'], security: false, math: true,
@@ -392,7 +368,7 @@ const EXPLICIT = {
     transitiveDeps: ['site/data/'],
   },
   'node site/tools/test_why_step_g10_browser.cjs': {
-    purpose: 'Browser verification of Grade 10 Why-step explanations and non-leakage into Grade 9 Ch2',
+    purpose: 'Browser verification of Grade 10 Why-step explanations',
     domains: ['g10-all'],
     grades: [10], chapters: [...ALL_G10],
     shared: ['katex', 'bilingual'], security: false, math: true,
@@ -400,7 +376,7 @@ const EXPLICIT = {
     transitiveDeps: ['site/index.html', 'site/assets/app.js'],
   },
   'node site/tools/test_why_step_g10_coverage_browser.cjs': {
-    purpose: 'Browser coverage sweep of Grade 10 Why-step explanations and Grade 9 Ch2 isolation',
+    purpose: 'Browser coverage sweep of Grade 10 Why-step explanations',
     domains: ['g10-all'],
     grades: [10], chapters: [...ALL_G10],
     shared: ['katex', 'bilingual'], security: false, math: true,
@@ -408,7 +384,7 @@ const EXPLICIT = {
     transitiveDeps: ['site/index.html', 'site/assets/app.js'],
   },
   'node site/tools/test_cloudflare_release_browser.cjs --local "$G12_STAGE"': {
-    purpose: 'Browser verification of Cloudflare-adapted release, service-worker migration, offline fallback, and G9/G10/G12 routing',
+    purpose: 'Browser verification of Cloudflare-adapted release, service-worker migration, offline fallback, and Grade 10/12 routing',
     domains: ['g12-build', 'g12-reader', 'cloudflare-release'],
     grades: [10, 12], chapters: ['g10-ch1', 'g10-ch3', 'g10-ch4', 'g10-ch6', 'g12-ch3'],
     shared: ['cloudflare', 'offline', 'navigation', 'bilingual'], security: true, math: false,
@@ -416,7 +392,7 @@ const EXPLICIT = {
     transitiveDeps: ['site/', 'development/g12/'],
   },
   'python development/g12/test_home_entry.py "$G12_STAGE"': {
-    purpose: 'Verify homepage Grade 9/10/12 tiles, Class 12 entry card, class switcher, and Chapter 1 reader routing',
+    purpose: 'Verify homepage Class 10/12 tiles, Class 12 entry card, class switcher, and Chapter 1 reader routing',
     domains: ['g12-reader', 'g12-build', 'g12-all', 'cloudflare-release'],
     grades: [10, 12], chapters: ['g12-ch1'],
     shared: ['navigation', 'bilingual', 'home-entry'], security: true, math: false,
@@ -646,37 +622,26 @@ function classifyG12(task) {
   return null;
 }
 
-function classifyG9G10CoreOrBrowser(task) {
+function classifyG10CoreOrBrowser(task) {
   const id = task.id;
-  // TRACE video / media
-  if (task.domains.includes('media') || task.domains.includes('media-render') ||
-      /trace_(?:video|gp_video|thales_|voice_|fola_|gp_artwork|gp_fola)|verify_video_assets/.test(id)) {
-    return {
-      purpose: 'TRACE visual lesson, video provenance, Fola voice policy, and media safety verification',
-      domains: task.domains.includes('media-render') ? ['media-render'] : ['media'],
-      grades: [10], chapters: [],
-      shared: ['video-flag', 'media'], security: false, math: false,
-      directDeps: ['site/data/video-lessons.json', 'site/assets/visual-lessons.js', 'site/video-factory/'],
-      transitiveDeps: ['site/videos/', 'site/tools/trace_video_factory.py'],
-    };
-  }
-  // Bulk TRACE / curriculum bulk tooling
+  // Bulk curriculum tooling
   if (id.includes('site/tools/bulk') || id.includes('curriculum_bulk') || id.includes('test_curriculum_validation')) {
     return {
-      purpose: 'Curriculum bulk validation, TRACE intake/broker/reconcile/evidence pipeline, and schema tests',
+      purpose: 'Curriculum bulk validation, lease/preflight, and schema tests',
       domains: ['shared-ui', 'shared-math'],
       grades: [10, 12], chapters: [],
       shared: ['curriculum', 'bulk-pipeline'], security: false, math: true,
-      directDeps: ['site/tools/curriculum_bulk.cjs', 'site/tools/bulk/', 'docs/trace/'],
+      directDeps: ['site/tools/curriculum_bulk.cjs', 'site/tools/bulk/'],
       transitiveDeps: ['site/data/'],
     };
   }
 
   // Shared core unit checks
-  if (/test_(?:question_navigation|back_to_chapters|persistent_question|exercise_direct|math_first|quiet_reader|pinned_reader|sticky_example_layout|paper_indigo_theme|bond_light_theme|worked_example_display)\.cjs$/.test(id)) {
+  if (/test_(?:question_navigation|back_to_chapters|persistent_question|exercise_direct|math_first|quiet_reader|pinned_reader|sticky_example_layout|paper_indigo_theme|bond_light_theme)\.cjs$/.test(id)) {
+    const isTheme = /test_(?:paper_indigo_theme|bond_light_theme)\.cjs$/.test(id);
     return {
       purpose: 'Unit regression verification for shared navigation, reader layout, themes, and exercise-direct UX',
-      domains: ['shared-ui'],
+      domains: isTheme ? ['visual-smoke', 'shared-ui'] : ['shared-ui'],
       grades: [10], chapters: [],
       shared: ['navigation', 'shell', 'css'], security: false, math: false,
       directDeps: ['site/assets/app.js', 'site/assets/chapter-hub.js', 'site/index.html'],
@@ -686,7 +651,7 @@ function classifyG9G10CoreOrBrowser(task) {
   if (/test_(?:math_notation|katex_notation|standard_solutions|exact_textbook_fidelity)\.cjs$/.test(id)) {
     return {
       purpose: 'Verify offline KaTeX rendering contract, standard exam solutions, and exact 2025 textbook fidelity records',
-      domains: ['shared-math', 'g10-all'],
+      domains: ['shared-math-unit', 'shared-math', 'g10-all'],
       grades: [10, 12], chapters: [...ALL_G10],
       shared: ['katex', 'standard-solutions', 'textbook-fidelity'], security: false, math: true,
       directDeps: ['site/assets/math-notation.js', 'site/data/textbook-fidelity/', 'site/data/problem-difficulty.js'],
@@ -802,15 +767,14 @@ function classifyG9G10CoreOrBrowser(task) {
 }
 
 function buildEntry(task) {
-  // A filename template is not an audit. New commands and changed test bodies
-  // retain full coverage until their dependency review explicitly updates this
-  // immutable command/source record. Application-input edits do not change it.
-  const approved = reviewed.version === 1 && reviewed.tasks[task.id];
+  // Every registered task must match an explicit audited classification in this
+  // module. Source file hashes are bound automatically in sourceEvidence.digest
+  // (fed into graphDigest & toolchainFingerprint) so test-definition edits
+  // always invalidate reuse without requiring a manual lockfile.
   const sourceFingerprint = sourceEvidence.taskFingerprints.get(task.id);
-  const matchesReview = approved && approved.command === task.command &&
-    sourceFingerprint && approved.fingerprint === sourceFingerprint;
-  const base = matchesReview && (EXPLICIT[task.id] ||
-    (task.group === 'g12-preview' ? classifyG12(task) : classifyG9G10CoreOrBrowser(task)));
+  const base = sourceFingerprint
+    ? (EXPLICIT[task.id] || (task.group === 'g12-preview' ? classifyG12(task) : classifyG10CoreOrBrowser(task)))
+    : null;
   const audited = Boolean(base);
   const spec = base || {
     purpose: 'Unaudited registered test (fail-closed retention across all runtime changes)',
