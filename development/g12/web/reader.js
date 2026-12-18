@@ -325,6 +325,7 @@ function queueFormulaLayout(){
   if(formulaFrame)return;
   formulaFrame=requestAnimationFrame(()=>{
     formulaFrame=0;
+    if (root.dataset.route?.startsWith('library-2/')) window.ChapterTwoLibrary?.layoutMath();
     const chapterOneQuestion=/^g12-ch1-(?:ex1\.|example-1\.)/.test(root.dataset.route);
     const formulas=root.querySelectorAll(chapterOneQuestion||root.dataset.route?.includes('-example-') ? '.formula, .formula-inline' : '.formula, .infinity-panel .formula-inline, .glee-paper .formula-inline');
     const changes=[];
