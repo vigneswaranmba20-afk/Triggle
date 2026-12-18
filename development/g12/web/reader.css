@@ -250,6 +250,10 @@ details .step+.step{border-top:1px solid var(--bond-tint);margin-top:.55rem;padd
 .formula{font-size:clamp(1rem,4vw,1.18rem);line-height:1.48;color:var(--text-primary);padding:.14rem .05em;margin:.2rem 0;max-width:100%;min-width:0;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin}
 .formula[tabindex="0"]{padding-bottom:.28rem}
 .formula .katex{font-size:1.03em}
+/* The widest general-angle answer in Ex. 2.7 is just under 20 em.
+   Use the available line width and keep the reader's zoom/scroll fallback. */
+.answer .polar-pair{container-type:inline-size}
+.answer .polar-pair .katex{font-size:clamp(.83rem,4.9cqi,1.03em)}
 .formula .katex-display{margin:.12rem 0;text-align:start}
 /* Keep tall fractions inside the display so only wide equations need to scroll. */
 main:is([data-route^="g12-ch2-"],[data-route^="ex-2."],[data-route="examples-2"],
