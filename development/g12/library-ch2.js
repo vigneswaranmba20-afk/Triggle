@@ -221,6 +221,103 @@ window.ChapterTwoLibrary = (() => {
     return figure;
   }
 
+  // Presentation variants only. Keep the original MathML and TeX annotation
+  // for accessibility, copying, and the full-width rendering.
+  function stackedTex(tex, compact) {
+    const raw = String.raw;
+    const stack = rows => raw`\begin{gathered}${rows.join(raw`\\`)}\end{gathered}`;
+    const aligned = tex.startsWith(raw`\begin{aligned}`);
+    if (aligned) {
+      // Only the single-chain proofs can move their first equality down.
+      // Keep the authored steps, matrices, cases and other tables intact.
+      if (!/^\\begin\{aligned\}(?:\(\\cos|z_1z_2|\\dfrac\{z_1\}\{z_2\})/.test(tex) ||
+          !tex.includes(raw`\\&=`)) return;
+      tex = tex.replace(raw`\begin{aligned}`, raw`\begin{aligned}&`).replace('&=', raw`\\&=`);
+    } else if (tex.includes(raw`\begin`)) return;
+
+    // Keep the two long Cartesian terms within their enclosing brackets
+    // or numerator, including in the polar product and quotient proofs.
+    const terms = /\(\\cos\\theta_1\\cos\\theta_2[^()]+\)\+i\(\\sin\\theta_1\\cos\\theta_2[^()]+\)/;
+    if (terms.test(tex)) {
+      tex = tex.replace(terms, pair => stack(pair.split(/(?=\+i\()/)))
+        .replace(raw`\bigl[`, raw`\left[`).replace(raw`\bigr]`, raw`\right]`);
+    }
+    if (aligned) return tex.replace(raw`\times`, raw`\\&{}\times`);
+
+    // If moving the equality was insufficient, keep both trigonometric
+    // terms under the same pair of extensible delimiters (including nth roots).
+    if (compact) {
+      tex = tex.replace(/(?:\\left|\\bigl)?\((\\cos(?:[^()=]|\([^()]*\))+?)([+-]i\\sin(?:[^()=]|\([^()]*\))+?)(?:\\right|\\bigr)?\)(?=$|[,^]|\\q)/,
+        (_, real, imaginary) => raw`\left(${stack([real, imaginary])}\right)`);
+    }
+
+    // Prefer breaks between independent clauses to breaks within identities.
+    // Ignore all operators nested in braces, fractions, powers or brackets.
+    const groups = [[raw`\qquad`], [raw`\quad`], [raw`\iff`, raw`\implies`, raw`\land`],
+      [raw`\times`, raw`\cdot`], ['=']];
+    const cuts = groups.map(() => []);
+    let depth = 0;
+    for (const match of tex.matchAll(/\\[a-zA-Z]+|\\.|[{}()[\]=]/g)) {
+      const token = match[0];
+      if ('{(['.includes(token)) ++depth;
+      else if ('})]'.includes(token)) --depth;
+      else if (!depth && match.index) {
+        const group = groups.findIndex(tokens => tokens.includes(token));
+        if (group < 0) continue;
+        const space = token.endsWith('quad');
+        if (space && tex[match.index-1] === ':') continue;
+        cuts[group].push({at:match.index, end:match.index + (space ? token.length : 0)});
+      }
+    }
+    if (depth) return;
+    let use = cuts.find(list => list.length);
+    if (!use) return;
+    if (compact) {
+      use = cuts.flat().sort((a,b) => a.at-b.at);
+    } else if (use === cuts[1] && use.length > 1) {
+      // Balance a list of short identities across two rows.
+      use = [use[Math.floor((use.length-1)/2)]];
+    }
+    const rows = [];
+    let start = 0;
+    for (const cut of use) {
+      // Preserve escaped TeX spaces immediately before a line break.
+      rows.push(tex.slice(start, cut.at));
+      start = cut.end;
+    }
+    rows.push(tex.slice(start));
+    return stack(rows);
+  }
+
+  const layouts = new WeakMap();
+  function layoutMath() {
+    const formulas = root.querySelectorAll('.glee-paper :is(.formula,.formula-inline)');
+    // Restore first, then measure as a batch after resize, font load or reveal.
+    for (const node of formulas) {
+      const saved = layouts.get(node);
+      if (saved) node.querySelector('.katex-html').replaceWith(saved.original);
+    }
+    const overflows = node => node.clientWidth && node.scrollWidth > node.clientWidth + 1;
+    let wide = [...formulas].filter(overflows);
+    for (const variant of ['stacked', 'compact']) {
+      for (const node of wide) {
+        const saved = layouts.get(node) || {original:node.querySelector('.katex-html')};
+        if (!saved[variant]) {
+          const tex = stackedTex(node.querySelector('annotation').textContent, variant === 'compact');
+          if (!tex || tex === saved.tex) continue;
+          const temp = document.createElement('span');
+          katex.render(tex, temp, {displayMode:node.classList.contains('formula'), output:'html', trust:false});
+          saved[variant] = temp.querySelector('.katex-html');
+          saved[variant].classList.add('glee-stacked');
+          saved.tex = tex;
+          layouts.set(node, saved);
+        }
+        node.querySelector('.katex-html').replaceWith(saved[variant]);
+      }
+      if (variant === 'stacked') wide = wide.filter(overflows);
+    }
+  }
+
   function block(item) {
     if (item.tex) {
       const node = math(item.tex);
@@ -428,5 +525,5 @@ window.ChapterTwoLibrary = (() => {
     if (root.querySelector('.glee-shell')) document.title = originalTitle;
   }
 
-  return {tiles, accepts, render, leave};
+  return {tiles, accepts, render, leave, layoutMath};
 })();

@@ -129,6 +129,7 @@ main[data-route="chapter-2"] .hub-tile-meta {
 }
 
 .glee-why {
+  padding-inline: 0;
   margin-top: .75rem;
   border: 1px solid var(--glee-border, var(--book-line));
   border-radius: .75rem;
@@ -283,11 +284,12 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
   border-radius: .45rem;
 }
 
-/* Keep each inline expression intact, including in enlarged explanations. */
+/* Allow room for italic glyph overhangs before measuring inline math. */
 .glee-paper .formula-inline {
   display: inline-block;
   max-width: 100%;
   margin-inline: 0;
+  padding-inline-end: .16em;
   vertical-align: middle;
 }
 .glee-paper .formula-inline .katex-html { white-space: nowrap; }

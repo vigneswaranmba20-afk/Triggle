@@ -32,7 +32,7 @@ def goto(page, route):
 
 
 def audit(page, label, shots, capture=False):
-    result = page.evaluate("""async () => {
+    result = page.evaluate(r"""async () => {
       await document.fonts.ready;
       await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
       const bad = [], wide = [];
@@ -51,10 +51,17 @@ def audit(page, label, shots, capture=False):
             (innerWidth >= 320 && parseFloat(getComputedStyle(document.documentElement).fontSize) <= 16 &&
              b.offsetTop !== buttons[0].offsetTop))) bad.push('short MCQ options');
       }
-      if (root.dataset.route.endsWith('roots-and-unity')) {
-        const ops = [...root.querySelectorAll('.book-key .katex-html .mop')].filter(e => ['cos','sin'].includes(e.textContent));
-        if (ops.length !== 2 || Math.abs(ops[0].getBoundingClientRect().top-ops[1].getBoundingClientRect().top)>1)
-          bad.push('split nth root');
+      const normalSize = parseFloat(getComputedStyle(document.documentElement).fontSize) <= 16;
+      if (root.dataset.route.endsWith('/roots-and-unity')) {
+        const key = root.querySelector('.book-key');
+        const ops = [...key.querySelectorAll('.katex-html .mop')].filter(e => ['cos','sin'].includes(e.textContent));
+        if (ops.length !== 2 || key.querySelectorAll('.katex-html .mfrac').length !== 2)
+          bad.push('nth-root structure');
+        // The two terms fit together at standard size. With enlarged text,
+        // they may stack inside a single pair of parentheses.
+        if (normalSize && ops.length === 2 &&
+            Math.abs(ops[0].getBoundingClientRect().top - ops[1].getBoundingClientRect().top) > 1)
+          bad.push('unnecessary nth-root break');
       }
       if (root.querySelectorAll('h1').length !== 1) bad.push('heading-count');
       if (root.querySelector('.katex-error,.math-fallback,[role=tab],.review-dialog')) bad.push('katex-or-ui-error');
@@ -70,8 +77,29 @@ def audit(page, label, shots, capture=False):
         const glyphs = e.querySelector('.katex-html');
         if (!e.querySelector('math annotation') || !glyphs || !glyphs.getBoundingClientRect().height)
           bad.push('math-missing');
+        if (glyphs?.classList.contains('glee-stacked')) {
+          // Check the visual symbols as well as the original accessible expression.
+          const original = document.createElement('span');
+          const tex = e.querySelector('annotation').textContent;
+          katex.render(tex, original, {displayMode:e.classList.contains('formula'), strict:'ignore'});
+          const symbols = node => {
+            const copy = node.querySelector('.katex-html').cloneNode(true);
+            // KaTeX draws extra-tall parentheses using SVG paths.
+            for (const paren of copy.querySelectorAll('.mopen,.mclose')) {
+              if (paren.querySelector('.delimsizing.mult svg'))
+                paren.textContent = paren.matches('.mopen') ? '(' : ')';
+            }
+            return copy.textContent.replace(/[\s\u200b]/g, '');
+          };
+          if (symbols(e) !== symbols(original) ||
+              e.querySelector('math').outerHTML !== original.querySelector('math').outerHTML)
+            bad.push('changed-expression:' + tex);
+          if (!glyphs.querySelector('.mtable')) bad.push('missing-rows:' + tex);
+        }
         if (e.clientWidth && e.scrollWidth > e.clientWidth + 1) {
           wide.push(e.querySelector('annotation').textContent);
+          if (normalSize && innerWidth >= 320 && e.closest('.glee-paper'))
+            bad.push('unnecessary-scroll:' + wide.at(-1));
           if (e.tabIndex !== 0 || !e.ariaLabel || getComputedStyle(e).overflowX !== 'auto') bad.push('focus-scroll');
         }
       }
@@ -216,7 +244,18 @@ def run(url, shots):
             page.goto(url + '?lang=' + lang + '#chapter-2')
             expect(page.locator('main')).to_have_attribute('data-route', 'chapter-2')
 
-            # 6. Multi-width visual & layout audit (320, 390, 412, 768, 1280 + 320px 200% zoom)
+            # 6. Reflow an actual long identity in place and restore its original
+            # rendering when it fits. The first condition in the same entry fits throughout.
+            goto(page, 'library-2/formulas/de-moivre-powers')
+            key = page.locator('.book-key').first
+            original = key.locator('annotation').text_content()
+            for width in (320, 768, 320):
+                page.set_viewport_size({'width': width, 'height': 800})
+                expect(key.locator('.glee-stacked')).to_have_count(int(width == 320))
+                expect(key.locator('annotation')).to_have_text(original)
+                expect(page.locator('.glee-paper .formula').first.locator('.glee-stacked')).to_have_count(0)
+
+            # All entries at phone widths, plus desktop samples and enlarged text.
             sample_routes = [
                 'chapter-2', 'library-2/exercises', 'ex-2.9', 'g12-ch2-ex2.9-q1',
                 'library-2/definitions', 'library-2/definitions/argand-plane', 'library-2/definitions/argument', 'library-2/definitions/roots-of-unity',
@@ -233,7 +272,7 @@ def run(url, shots):
                     page.add_style_tag(content='html{font-size:200%!important}')
                 size = f'{lang}-{w}' + ('-zoom' if zoom else '')
                 routes = list(sample_routes)
-                if w in (320, 390, 412):
+                if w in (320, 360, 390, 412):
                     routes.extend(route for route in math_tokens if route not in routes)
                 for route in routes:
                     goto(page, route)
@@ -245,10 +284,12 @@ def run(url, shots):
                         page.locator('[data-proof-mode="detailed"]').click()
                     if route.startswith('library-2/formulas/'):
                         page.locator('.glee-why').evaluate_all('items => items.forEach(d => d.open = true)')
-                    capture = (w in (320, 390, 412) and not zoom and route in (
+                    capture = (w in (320, 360, 390, 412) and not zoom and route in (
                         'chapter-2',
                         'library-2/definitions/argand-plane',
                         'library-2/formulas/principal-argument',
+                        'library-2/formulas/de-moivre-powers',
+                        'library-2/theorems/polar-property-3',
                         'library-2/theorems/de-moivre'
                     ))
                     evidence[label] = audit(page, label, shots, capture)
