@@ -140,6 +140,7 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
         await capture('question-'+lang+'-'+width);
       }
       await page.goto(base+'?lang='+lang+'#chapter-2');
+      await page.locator('.study-paths a[href="#ex-2.9"]').click();
       await page.locator('a[href="#practice/2"]').click();
       await page.locator('main[data-route="practice/2"] .study-start').waitFor();
       for(const chapter of [1,2]){

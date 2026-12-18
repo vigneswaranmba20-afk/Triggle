@@ -2,13 +2,29 @@
 main .glee-definitions { --jade: #166353; --jade-sage: #edf5ef; }
 main .glee-formulas { --jade: #1f5766; --jade-sage: #ebf4f6; }
 main .glee-theorems { --jade: #694d85; --jade-sage: #f2edf8; }
-main .glee-tile .hub-tile-meta { margin-top: auto; }
-
-.glee-practice-wrap {
-  margin-top: .85rem;
+main[data-route="chapter-2"] .study-paths {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
 }
-.glee-practice-wrap .hub-tile {
-  min-height: 4.5rem;
+main[data-route="chapter-2"] .study-paths .hub-tile {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto 1fr;
+  align-items: center;
+}
+main[data-route="chapter-2"] .hub-tile-top { margin: 0; }
+main[data-route="chapter-2"] .hub-tile-arrow { display: none; }
+main[data-route="chapter-2"] .hub-tile-title {
+  grid-column: 1 / -1;
+  align-self: start;
+  margin: .2rem 0 0;
+  text-wrap: balance;
+}
+main[data-route="chapter-2"] .hub-tile-meta {
+  grid-area: 1 / 2;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  color: var(--jade);
 }
 
 .glee-group-definitions { --glee-accent: #166353; --glee-tint: #edf5ef; --glee-border: #d2e4d8; }
@@ -238,4 +254,21 @@ main .glee-tile .hub-tile-meta { margin-top: auto; }
 }
 @media (prefers-reduced-motion: reduce) {
   .glee-shell * { transition: none !important; animation: none !important; }
+}
+
+/* Leave space for four short choices before the reader measures the grid. */
+main[data-route^="g12-ch2-"] .options.textbook-options button {
+  padding-inline: .3rem;
+  gap: .3rem;
+}
+@layer textbook {
+  @media (max-width: 380px) {
+    main[data-route="chapter-2"]:lang(ta) .study-paths .hub-tile {
+      padding-inline: .52rem !important;
+    }
+    main[data-route="chapter-2"]:lang(ta) .hub-tile-title {
+      font-size: .86rem !important;
+      line-height: 1.6 !important;
+    }
+  }
 }

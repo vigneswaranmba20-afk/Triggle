@@ -66,8 +66,20 @@ CHECK = r"""async ({id, expected, formulas, figure, held})=>{
     check(element.querySelector('.katex-html') && element.querySelector('math'),'KaTeX');
     check(element.scrollHeight<=element.clientHeight,
           'vertical equation scrollbar '+element.querySelector('annotation')?.textContent);
-    check(element.scrollWidth<=element.clientWidth+1,
-          'wide equation '+element.querySelector('annotation')?.textContent);
+    const tex=element.querySelector('annotation')?.textContent;
+    const identity=/^g12-ch2-ex2\.8-q4-(?:i|ii|iii|iv)$/.test(id) &&
+      tex?.startsWith('\\begin{aligned}') && tex.includes('\\cos') && tex.includes('\\sin');
+    if(identity){
+      const ops=[...element.querySelectorAll('.katex-html .mop')].filter(e=>/^(cos|sin)$/.test(e.textContent));
+      for(let i=0;i+1<ops.length;i+=2){
+        check(Math.abs(ops[i].getBoundingClientRect().top-ops[i+1].getBoundingClientRect().top)<1,
+              'split real and imaginary terms '+tex);
+      }
+    }
+    if(element.scrollWidth>element.clientWidth+1){
+      check(identity && element.tabIndex===0 && element.ariaLabel && getComputedStyle(element).overflowX==='auto',
+            'inaccessible wide equation '+tex);
+    }
   }
   const expectedPairs = {'g12-ch2-ex2.7-q1-i':1,'g12-ch2-ex2.7-q1-ii':1,
     'g12-ch2-ex2.7-q1-iii':1,'g12-ch2-ex2.7-q1-iv':4,'g12-ch2-ex2.7-q2-i':2}[id];

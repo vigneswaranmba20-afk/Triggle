@@ -110,7 +110,7 @@ window.ChapterTwoBook = (() => {
           p('Two complex numbers @0 and @1 are equal if and only if their real parts are equal and their imaginary parts are equal.',
             '@0 மற்றும் @1 ஆகிய இரு கலப்பெண்கள் சமமாக இருக்கத் தேவையானதும் போதுமானதுமான நிபந்தனை அவற்றின் மெய்ப் பகுதிகள் சமமாகவும் கற்பனைப் பகுதிகள் சமமாகவும் இருப்பதே.',
             m`z_1=x_1+iy_1`, m`z_2=x_2+iy_2`),
-          key(m`\begin{aligned}z_1=z_2 \iff &\ \operatorname{Re}(z_1)=\operatorname{Re}(z_2)\\&\ \text{and }\operatorname{Im}(z_1)=\operatorname{Im}(z_2)\end{aligned}`),
+          key(m`z_1=z_2 \iff \ \operatorname{Re}(z_1)=\operatorname{Re}(z_2)\ \text{and }\operatorname{Im}(z_1)=\operatorname{Im}(z_2)`),
           eq(m`x_1+iy_1=x_2+iy_2 \iff x_1=x_2\ \text{and}\ y_1=y_2`)),
         section('Symbols & conditions', 'குறியீடுகளும் நிபந்தனைகளும்',
           p('Condition: @0 must all be real numbers. One complex equation is therefore equivalent to two simultaneous real equations. In particular, @1 if and only if @2.',
@@ -239,7 +239,7 @@ window.ChapterTwoBook = (() => {
           p('Let @0 and @1 be polar coordinates of the point @2 corresponding to a non-zero complex number @3. The polar (or trigonometric) form of @4 is @5, abbreviated @6. Using Euler’s formula @7, the same number is written in Euler’s form @8.',
             '@3 என்ற பூஜ்ஜியமற்ற கலப்பெண்ணைக் குறிக்கும் புள்ளி @2-இன் துருவ ஆயத்தொலைகள் @0 மற்றும் @1 என்க. @4-இன் துருவ (முக்கோணவியல்) வடிவம் @5 ஆகும்; இதனைச் சுருக்கமாக @6 என எழுதலாம். ஆய்லரின் சூத்திரம் @7-இன்படி இது @8 என்ற ஆய்லர் வடிவத்தைப் பெறும்.',
             'r', m`\theta`, 'P(x,y)', 'z=x+iy', 'z', m`r(\cos\theta+i\sin\theta)`, m`r\operatorname{cis}\theta`, m`e^{i\theta}=\cos\theta+i\sin\theta`, m`z=re^{i\theta}`),
-          key(m`\begin{aligned}z&=r(\cos\theta+i\sin\theta)\\&=r\operatorname{cis}\theta=re^{i\theta}\end{aligned}`)),
+          key(m`z=r(\cos\theta+i\sin\theta)=r\operatorname{cis}\theta=re^{i\theta}`)),
         section('Symbols & conditions', 'குறியீடுகளும் நிபந்தனைகளும்',
           p('Mandatory condition: @0 (so @1). For @2, the argument @3 is undefined. Coordinates link via @4, @5, and @6. If @7 has polar coordinates @8, then its conjugate @9 has polar coordinates @10.',
             'கட்டாய நிபந்தனை: @0 (எனவே @1). @2 எனில் வீச்சு @3 வரையறுக்கப்படாது. @4, @5, @6 ஆகியவை செவ்வக–துருவத் தொடர்புகள். @7-இன் துருவ ஆயத்தொலைகள் @8 எனில் அதன் இணை எண் @9-இன் துருவ ஆயத்தொலைகள் @10.',
@@ -347,7 +347,7 @@ window.ChapterTwoBook = (() => {
             m`z_1=x_1+iy_1`, m`z_2=x_2+iy_2`, m`x_1,y_1,x_2,y_2\in\mathbb{R}`, m`k\in\mathbb{R}`),
           key(m`\begin{aligned}z_1\pm z_2&=(x_1\pm x_2)+i(y_1\pm y_2)\\z_1z_2&=(x_1x_2-y_1y_2)+i(x_1y_2+x_2y_1)\end{aligned}`),
           eq(m`\begin{aligned}kz&=kx+iky\\iz&=-y+ix\ \text{(90° anticlockwise)}\end{aligned}`),
-          eq(m`\begin{aligned}z^{-1}&=\dfrac{x}{x^2+y^2}+i\dfrac{-y}{x^2+y^2}\\&=\dfrac{\overline{z}}{|z|^2}\quad (z\ne 0)\end{aligned}`),
+          eq(m`z^{-1}=\dfrac{x}{x^2+y^2}+i\dfrac{-y}{x^2+y^2}=\dfrac{\overline{z}}{|z|^2}\quad (z\ne 0)`),
           eq(m`\dfrac{z_1}{z_2}=\dfrac{z_1\overline{z_2}}{|z_2|^2},\qquad z_2\ne 0`)),
         section('Laws of indices', 'அடுக்குக் குறியீட்டின் விதிகள்',
           eq(m`z^m z^n=z^{m+n},\qquad \dfrac{z^m}{z^n}=z^{m-n}\ (z\ne 0)`),
@@ -401,7 +401,7 @@ window.ChapterTwoBook = (() => {
       [
         section('Modulus & distance', 'மட்டு மதிப்பும் தொலைவும்',
           key(m`|z|=\sqrt{x^2+y^2},\qquad |z|^2=z\overline{z}`),
-          eq(m`\begin{aligned}\text{Distance}(z_1,z_2)&=|z_1-z_2|\\&=\sqrt{(x_1-x_2)^2+(y_1-y_2)^2}\end{aligned}`)),
+          eq(m`\text{Distance}(z_1,z_2)=|z_1-z_2|=\sqrt{(x_1-x_2)^2+(y_1-y_2)^2}`)),
         section('Summary properties (1)–(8)', 'பாடச்சுருக்கப் பண்புகள் (1)–(8)',
           eq(m`\begin{aligned}(1)\ |z|&=|\overline{z}|\\(2)\ |z_1+z_2|&\le |z_1|+|z_2|\end{aligned}`),
           eq(m`\begin{aligned}(3)\ |z_1z_2|&=|z_1|\,|z_2|\\(4)\ |z_1-z_2|&\ge\big|\,|z_1|-|z_2|\,\big|\end{aligned}`),
@@ -488,10 +488,10 @@ window.ChapterTwoBook = (() => {
       'Polar representation & Euler’s form', 'துருவ வடிவமும் ஆய்லரின் வடிவமும்',
       [
         section('Core formulas', 'முக்கிய சூத்திரங்கள்',
-          key(m`\begin{aligned}z&=r(\cos\theta+i\sin\theta)\\&=r\operatorname{cis}\theta=re^{i\theta}\end{aligned}`),
+          key(m`z=r(\cos\theta+i\sin\theta)=r\operatorname{cis}\theta=re^{i\theta}`),
           eq(m`\begin{aligned}r&=|z|=\sqrt{x^2+y^2}\\x&=r\cos\theta,\quad y=r\sin\theta\end{aligned}`),
           eq(m`\begin{aligned}e^{i\theta}&=\cos\theta+i\sin\theta\\\overline{z}&=r(\cos\theta-i\sin\theta)=re^{-i\theta}\end{aligned}`),
-          eq(m`\begin{aligned}z&=r\bigl(\cos(2k\pi+\theta)\\&\quad+i\sin(2k\pi+\theta)\bigr),\quad k\in\mathbb{Z}\end{aligned}`)),
+          eq(m`z=r\bigl(\cos(2k\pi+\theta)+i\sin(2k\pi+\theta)\bigr),\quad k\in\mathbb{Z}`)),
         section('Conditions & exceptions', 'நிபந்தனைகளும் விதிவிலக்குகளும்',
           p('Requires @0 so that @1 and @2 is defined. The alternate polar forms add any integer multiple @3 of @4 without changing the point @5.',
             '@1 மற்றும் @2 வரையறுக்கப்பட @0 கட்டாயம். மாற்று துருவ வடிவங்கள் @4-இன் எந்த முழு எண் மடங்கு @3-ஐயும் கூட்டும்போது @5 புள்ளியை மாற்றாது.',
@@ -518,8 +518,8 @@ window.ChapterTwoBook = (() => {
             '@0, @1, @2 என்க; இங்கு @3.',
             m`z=r(\cos\theta+i\sin\theta)`, m`z_1=r_1(\cos\theta_1+i\sin\theta_1)`, m`z_2=r_2(\cos\theta_2+i\sin\theta_2)`, m`r,r_1,r_2>0`),
           key(m`\text{Property 1: }\ z^{-1}=\dfrac{1}{r}(\cos\theta-i\sin\theta)`),
-          key(m`\begin{aligned}\text{Property 2: }\ z_1z_2&=r_1r_2\bigl(\cos(\theta_1+\theta_2)\\&\qquad+i\sin(\theta_1+\theta_2)\bigr)\end{aligned}`),
-          key(m`\begin{aligned}\text{Property 3: }\ \dfrac{z_1}{z_2}&=\dfrac{r_1}{r_2}\bigl[\cos(\theta_1-\theta_2)\\&\qquad+i\sin(\theta_1-\theta_2)\bigr]\end{aligned}`)),
+          key(m`\text{Property 2: }\ z_1z_2=r_1r_2\bigl(\cos(\theta_1+\theta_2)+i\sin(\theta_1+\theta_2)\bigr)`),
+          key(m`\text{Property 3: }\ \dfrac{z_1}{z_2}=\dfrac{r_1}{r_2}\bigl[\cos(\theta_1-\theta_2)+i\sin(\theta_1-\theta_2)\bigr]`)),
         section('Conditions & exceptions', 'நிபந்தனைகளும் விதிவிலக்குகளும்',
           p('In Property 1, @0 (@1). In Property 3, @2 (@3). Multiply moduli and add arguments for a product; divide moduli and subtract arguments for a quotient.',
             'பண்பு 1-இல் @0 (@1). பண்பு 3-இல் @2 (@3). பெருக்கலுக்கு மட்டுகளைப் பெருக்கி வீச்சுகளைக் கூட்டுக; வகுத்தலுக்கு மட்டுகளை வகுத்து வீச்சுகளைக் கழிக்க.',
@@ -543,8 +543,8 @@ window.ChapterTwoBook = (() => {
       'Powers of complex numbers (De Moivre)', 'கலப்பெண்களின் அடுக்குகள் (டி மாய்வர்)',
       [
         section('De Moivre’s Theorem & general form', 'டி மாய்வரின் தேற்றமும் பொது வடிவமும்',
-          key(m`\begin{aligned}(\cos\theta+i\sin\theta)^n&=\cos n\theta+i\sin n\theta\\&\quad (n\in\mathbb{Z})\end{aligned}`),
-          eq(m`\begin{aligned}\bigl[r(\cos\theta+i\sin\theta)\bigr]^n&=r^n(\cos n\theta\\&\quad+i\sin n\theta)\end{aligned}`),
+          key(m`(\cos\theta+i\sin\theta)^n=\cos n\theta+i\sin n\theta\quad (n\in\mathbb{Z})`),
+          eq(m`\bigl[r(\cos\theta+i\sin\theta)\bigr]^n=r^n(\cos n\theta+i\sin n\theta)`),
           p('General form (rational exponent): if @0 is rational, then @1 is one of the values of @2.',
             'பொது வடிவம் (விகிதமுறு அடுக்கு): @0 ஒரு விகிதமுறு எண் எனில் @1 என்பது @2-இன் மதிப்புகளில் ஒன்றாகும்.',
             'x', m`\cos x\theta+i\sin x\theta`, m`(\cos\theta+i\sin\theta)^x`)),
@@ -578,17 +578,17 @@ window.ChapterTwoBook = (() => {
           p('For a non-zero complex number @0 and positive integer @1, the @1 distinct @1-th roots are:',
             'பூஜ்ஜியமற்ற கலப்பெண் @0 மற்றும் மிகை முழு எண் @1-க்கு @1 வெவ்வேறான @1-ஆம் படிமூலங்கள்:',
             m`z=r(\cos\theta+i\sin\theta)`, 'n'),
-          key(m`\begin{aligned}z^{1/n}=r^{1/n}\!\Biggl(&\cos\!\left(\dfrac{\theta+2k\pi}{n}\right)\\&+i\sin\!\left(\dfrac{\theta+2k\pi}{n}\right)\Biggr)\end{aligned}`),
+          key(m`z^{1/n}=r^{1/n}\left(\cos\dfrac{\theta+2k\pi}{n}+i\sin\dfrac{\theta+2k\pi}{n}\right)`),
           eq(m`k=0,1,2,\ldots,n-1`)),
         section('nth roots of unity', 'ஒன்றின் n-ஆம் படிமூலங்கள்',
           p('Taking @0 and @1 with @2 gives the @3 roots @4 on the unit circle:',
             '@0, @1 மற்றும் @2 எனக் கொண்டால் அலகு வட்டத்தில் @3 மூலங்கள் @4 கிடைக்கும்:',
             'r=1', m`\theta=0`, m`\omega=e^{i\frac{2\pi}{n}}=\cos\dfrac{2\pi}{n}+i\sin\dfrac{2\pi}{n}`, 'n', m`1,\omega,\omega^2,\ldots,\omega^{n-1}`),
-          key(m`\begin{aligned}&1+\omega+\omega^2+\cdots+\omega^{n-1}=0\\&\quad (n\ge 2)\end{aligned}`),
+          key(m`1+\omega+\omega^2+\cdots+\omega^{n-1}=0\quad (n\ge 2)`),
           eq(m`1\cdot\omega\cdot\omega^2\cdots\omega^{n-1}=(-1)^{n-1}`),
           eq(m`\omega^{n-k}=\omega^{-k}=(\overline{\omega})^k,\qquad 0\le k\le n-1`)),
         section('Cube & fourth roots of unity', 'ஒன்றின் மூன்றாம் மற்றும் நான்காம் படிமூலங்கள்',
-          eq(m`\begin{aligned}n=3:&\quad 1,\ \omega=-\dfrac{1}{2}+i\dfrac{\sqrt{3}}{2},\\&\quad \omega^2=-\dfrac{1}{2}-i\dfrac{\sqrt{3}}{2}\quad(\omega^3=1)\end{aligned}`),
+          eq(m`n=3:\quad 1,\ \omega=-\dfrac{1}{2}+i\dfrac{\sqrt{3}}{2},\quad \omega^2=-\dfrac{1}{2}-i\dfrac{\sqrt{3}}{2}\quad(\omega^3=1)`),
           eq(m`n=4:\quad 1,\ i,\ -1,\ -i`)),
         section('Conditions & exceptions', 'நிபந்தனைகளும் விதிவிலக்குகளும்',
           p('Requires @0 (positive integer) and @1 for polar root extraction (for @2, the only root is @2). The sum identity @3 requires @4 (since for @5, the single root is @6).',
@@ -906,7 +906,7 @@ window.ChapterTwoBook = (() => {
             'நான்கு குறி இணைகளில் @0 ஆனது பொருந்தும் இரு இணைகளை மட்டுமே தேர்ந்தெடுக்கிறது: @1 எனில் @2, @3 ஒரே குறி (@4); @5 எனில் எதிர் குறி (@6).',
             '2xy=b', 'b>0', 'x', 'y', m`b/|b|=+1`, 'b<0', m`b/|b|=-1`)),
         guruPart('Conclusion', 'முடிவு',
-          key(m`\begin{aligned}\sqrt{a+ib}=\pm\!\Biggl(&\sqrt{\dfrac{|z|+a}{2}}\\&+i\,\dfrac{b}{|b|}\sqrt{\dfrac{|z|-a}{2}}\Biggr)\quad (b\ne 0)\end{aligned}`))
+          key(m`\sqrt{a+ib}=\pm\!\left(\sqrt{\dfrac{|z|+a}{2}}+i\,\dfrac{b}{|b|}\sqrt{\dfrac{|z|-a}{2}}\right)\quad (b\ne 0)`))
       ],
       p('Finds both square roots of any non-real complex number cleanly while preserving the correlated signs of x and y.',
         'x மற்றும் y-இன் சரியான குறிகளைத் தவறவிடாமல் எந்த மெய்யற்ற கலப்பெண்ணின் இரு வர்க்கமூலங்களையும் காண உதவுகிறது.'),
@@ -963,12 +963,12 @@ window.ChapterTwoBook = (() => {
       'Multiplication in polar form & argument of a product', 'துருவ வடிவில் பெருக்கலும் பெருக்கலின் வீச்சும்',
       [
         p('If @0 and @1 (@2), then:', '@2 கொண்ட @0 மற்றும் @1 எனில்:', m`z_1=r_1(\cos\theta_1+i\sin\theta_1)`, m`z_2=r_2(\cos\theta_2+i\sin\theta_2)`, 'r_1,r_2>0'),
-        key(m`\begin{aligned}z_1z_2&=r_1r_2\bigl(\cos(\theta_1+\theta_2)\\&\qquad+i\sin(\theta_1+\theta_2)\bigr)\end{aligned}`),
+        key(m`z_1z_2=r_1r_2\bigl(\cos(\theta_1+\theta_2)+i\sin(\theta_1+\theta_2)\bigr)`),
         eq(m`\arg(z_1z_2)=\theta_1+\theta_2=\arg(z_1)+\arg(z_2)`)
       ],
       [
         p('Multiply the two polar expressions directly:', 'இரு துருவக் கோவைகளையும் நேரடியாகப் பெருக்க:'),
-        eq(m`\begin{aligned}z_1z_2&=r_1r_2(\cos\theta_1+i\sin\theta_1)\\&\quad\times(\cos\theta_2+i\sin\theta_2)\\&=r_1r_2\bigl[(\cos\theta_1\cos\theta_2-\sin\theta_1\sin\theta_2)\\&\quad+i(\sin\theta_1\cos\theta_2+\cos\theta_1\sin\theta_2)\bigr]\\&=r_1r_2\bigl(\cos(\theta_1+\theta_2)+i\sin(\theta_1+\theta_2)\bigr)\end{aligned}`),
+        eq(m`\begin{aligned}z_1z_2&=r_1r_2(\cos\theta_1+i\sin\theta_1)\times(\cos\theta_2+i\sin\theta_2)\\&=r_1r_2\bigl[(\cos\theta_1\cos\theta_2-\sin\theta_1\sin\theta_2)+i(\sin\theta_1\cos\theta_2+\cos\theta_1\sin\theta_2)\bigr]\\&=r_1r_2\bigl(\cos(\theta_1+\theta_2)+i\sin(\theta_1+\theta_2)\bigr)\end{aligned}`),
         p('Hence @0.', 'எனவே @0.', m`\arg(z_1z_2)=\theta_1+\theta_2=\arg(z_1)+\arg(z_2)`)
       ],
       [
@@ -981,15 +981,15 @@ window.ChapterTwoBook = (() => {
             'கலப்பெண் பெருக்கல் (@0) மற்றும் அனைத்து மெய் கோணங்கள் @3-க்கும் பொருந்தும் முக்கோணவியல் கூட்டல் சூத்திரங்கள் @1, @2 பயன்படுத்தப்படுகின்றன.',
             'i^2=-1', m`\cos(\theta_1+\theta_2)=\cos\theta_1\cos\theta_2-\sin\theta_1\sin\theta_2`, m`\sin(\theta_1+\theta_2)=\sin\theta_1\cos\theta_2+\cos\theta_1\sin\theta_2`, m`\theta_1,\theta_2`)),
         guruPart('Step-by-step reasoning', 'படிப்படியான நிரூபணம்',
-          eq(m`\begin{aligned}z_1z_2&=r_1r_2(\cos\theta_1+i\sin\theta_1)\\&\quad\times(\cos\theta_2+i\sin\theta_2)\end{aligned}`),
+          eq(m`z_1z_2=r_1r_2(\cos\theta_1+i\sin\theta_1)\times(\cos\theta_2+i\sin\theta_2)`),
           p('Expand and separate the real and imaginary parts using @0:', '@0 கொண்டு விரித்து மெய், கற்பனைப் பகுதிகளைப் பிரிக்க:', 'i^2=-1'),
-          eq(m`\begin{aligned}z_1z_2&=r_1r_2\bigl[(\cos\theta_1\cos\theta_2-\sin\theta_1\sin\theta_2)\\&\qquad+i(\sin\theta_1\cos\theta_2+\cos\theta_1\sin\theta_2)\bigr]\end{aligned}`),
+          eq(m`z_1z_2=r_1r_2\bigl[(\cos\theta_1\cos\theta_2-\sin\theta_1\sin\theta_2)+i(\sin\theta_1\cos\theta_2+\cos\theta_1\sin\theta_2)\bigr]`),
           p('Replace the bracketed expressions with the compound-angle identities:', 'அடைப்புக்குறிக்குள் உள்ள கோவைகளுக்குக் கூட்டல் சூத்திரங்களைப் பிரதியிடுக:'),
-          eq(m`\begin{aligned}z_1z_2&=r_1r_2\bigl(\cos(\theta_1+\theta_2)\\&\qquad+i\sin(\theta_1+\theta_2)\bigr)\end{aligned}`),
+          eq(m`z_1z_2=r_1r_2\bigl(\cos(\theta_1+\theta_2)+i\sin(\theta_1+\theta_2)\bigr)`),
           p('Since @0, this is already in polar form with modulus @1 and argument @2.',
             '@0 என்பதால் இது மட்டு @1 மற்றும் வீச்சு @2 கொண்ட துருவ வடிவிலேயே உள்ளது.', 'r_1r_2>0', 'r_1r_2', m`\theta_1+\theta_2`)),
         guruPart('Conclusion', 'முடிவு',
-          key(m`\begin{aligned}z_1z_2&=r_1r_2\bigl(\cos(\theta_1+\theta_2)\\&\qquad+i\sin(\theta_1+\theta_2)\bigr)\end{aligned}`))
+          key(m`z_1z_2=r_1r_2\bigl(\cos(\theta_1+\theta_2)+i\sin(\theta_1+\theta_2)\bigr)`))
       ],
       p('Turns multiplying polar numbers into adding angles, simplifying products like Exercise 2.7 Q2(i) in two lines.',
         'துருவ வடிவப் பெருக்கலைக் கோணக் கூட்டலாக மாற்றி பயிற்சி 2.7 வினா 2(i) போன்ற கணக்குகளை இரு படிகளில் சுருக்க உதவுகிறது.'),
@@ -1007,7 +1007,7 @@ window.ChapterTwoBook = (() => {
       'Division in polar form & argument of a quotient', 'துருவ வடிவில் வகுத்தலும் வகுத்தலின் வீச்சும்',
       [
         p('If @0 and @1 with @2 (@3), then:', '@2 (@3) கொண்ட @0 மற்றும் @1 எனில்:', m`z_1=r_1(\cos\theta_1+i\sin\theta_1)`, m`z_2=r_2(\cos\theta_2+i\sin\theta_2)`, m`z_2\ne 0`, 'r_1,r_2>0'),
-        key(m`\begin{aligned}\dfrac{z_1}{z_2}&=\dfrac{r_1}{r_2}\bigl[\cos(\theta_1-\theta_2)\\&\qquad+i\sin(\theta_1-\theta_2)\bigr]\end{aligned}`),
+        key(m`\dfrac{z_1}{z_2}=\dfrac{r_1}{r_2}\bigl[\cos(\theta_1-\theta_2)+i\sin(\theta_1-\theta_2)\bigr]`),
         eq(m`\arg\!\left(\dfrac{z_1}{z_2}\right)=\theta_1-\theta_2=\arg(z_1)-\arg(z_2)`)
       ],
       [
@@ -1026,11 +1026,11 @@ window.ChapterTwoBook = (() => {
         guruPart('Step-by-step reasoning', 'படிப்படியான நிரூபணம்',
           eq(m`\dfrac{z_1}{z_2}=\dfrac{r_1(\cos\theta_1+i\sin\theta_1)}{r_2(\cos\theta_2+i\sin\theta_2)}\cdot\dfrac{\cos\theta_2-i\sin\theta_2}{\cos\theta_2-i\sin\theta_2}`),
           p('In the denominator, @0. In the numerator, expand using @1:', 'பகுதியில் @0. தொகுதியில் @1 கொண்டு விரிக்க:', m`\cos^2\theta_2+\sin^2\theta_2=1`, m`(-i)(i)=1`),
-          eq(m`\begin{aligned}(\cos\theta_1+i\sin\theta_1)(\cos\theta_2-i\sin\theta_2)&=(\cos\theta_1\cos\theta_2+\sin\theta_1\sin\theta_2)\\&\quad+i(\sin\theta_1\cos\theta_2-\cos\theta_1\sin\theta_2)\\&=\cos(\theta_1-\theta_2)+i\sin(\theta_1-\theta_2)\end{aligned}`),
+          eq(m`(\cos\theta_1+i\sin\theta_1)(\cos\theta_2-i\sin\theta_2)=(\cos\theta_1\cos\theta_2+\sin\theta_1\sin\theta_2)+i(\sin\theta_1\cos\theta_2-\cos\theta_1\sin\theta_2)=\cos(\theta_1-\theta_2)+i\sin(\theta_1-\theta_2)`),
           p('Divide by @0 to read off modulus @1 and argument @2.',
             '@0-ஆல் வகுத்தால் மட்டு @1 மற்றும் வீச்சு @2 கிடைக்கும்.', '1', m`r_1/r_2>0`, m`\theta_1-\theta_2`)),
         guruPart('Conclusion', 'முடிவு',
-          key(m`\begin{aligned}\dfrac{z_1}{z_2}&=\dfrac{r_1}{r_2}\bigl[\cos(\theta_1-\theta_2)\\&\qquad+i\sin(\theta_1-\theta_2)\bigr]\end{aligned}`))
+          key(m`\dfrac{z_1}{z_2}=\dfrac{r_1}{r_2}\bigl[\cos(\theta_1-\theta_2)+i\sin(\theta_1-\theta_2)\bigr]`))
       ],
       p('Divides complex numbers in polar form directly by dividing moduli and subtracting arguments.',
         'மட்டுகளை வகுத்து வீச்சுகளைக் கழிப்பதன் மூலம் துருவ வடிவ வகுத்தலை நேரடியாக முடிக்க உதவுகிறது.'),
@@ -1090,7 +1090,7 @@ window.ChapterTwoBook = (() => {
             'எனவே @0 என்பது @2-இன் @1-ஆம் படிமூலங்களில் ஒன்று; அதாவது @3-இன் மதிப்புகளில் ஒன்று.',
             m`\cos\frac{p}{q}\theta+i\sin\frac{p}{q}\theta`, 'q', m`(\cos\theta+i\sin\theta)^p`, m`(\cos\theta+i\sin\theta)^{p/q}`)),
         guruPart('Conclusion', 'முடிவு',
-          key(m`\begin{aligned}(\cos\theta+i\sin\theta)^n&=\cos n\theta+i\sin n\theta\\&\quad (n\in\mathbb{Z})\end{aligned}`))
+          key(m`(\cos\theta+i\sin\theta)^n=\cos n\theta+i\sin n\theta\quad (n\in\mathbb{Z})`))
       ],
       p('Evaluates high powers such as (−√3 + 3i)³¹ and derives trigonometric multiple-angle identities in a few lines.',
         '(−√3 + 3i)³¹ போன்ற பெரிய அடுக்குகளைக் கணக்கிடவும் பல்கோண முக்கோணவியல் முற்றொருமைகளை நிறுவவும் உதவுகிறது.'),
@@ -1154,7 +1154,7 @@ window.ChapterTwoBook = (() => {
         p('For a non-zero complex number @0 and positive integer @1, the @1 distinct @1-th roots are:',
           'பூஜ்ஜியமற்ற கலப்பெண் @0 மற்றும் மிகை முழு எண் @1-க்கு @1 வெவ்வேறான @1-ஆம் படிமூலங்கள்:',
           m`z=r(\cos\theta+i\sin\theta)`, 'n'),
-        key(m`\begin{aligned}z^{1/n}=r^{1/n}\!\Biggl(&\cos\!\left(\dfrac{\theta+2k\pi}{n}\right)\\&+i\sin\!\left(\dfrac{\theta+2k\pi}{n}\right)\Biggr)\\k&=0,1,\ldots,n-1\end{aligned}`),
+        key(m`z^{1/n}=r^{1/n}\left(\cos\dfrac{\theta+2k\pi}{n}+i\sin\dfrac{\theta+2k\pi}{n}\right)`), eq(m`k=0,1,\ldots,n-1`),
         p('For the @0-th roots of unity @1 with @2 (@3):',
           '@2 (@3) கொண்ட ஒன்றின் @0-ஆம் படிமூலங்கள் @1-க்கு:', 'n', m`1,\omega,\omega^2,\ldots,\omega^{n-1}`, m`\omega=e^{i\frac{2\pi}{n}}`, m`n\ge 2`),
         key(m`\begin{aligned}1+\omega+\omega^2+\cdots+\omega^{n-1}&=0\\1\cdot\omega\cdot\omega^2\cdots\omega^{n-1}&=(-1)^{n-1}\end{aligned}`)
