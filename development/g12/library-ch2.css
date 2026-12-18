@@ -95,6 +95,9 @@ main[data-route="chapter-2"] .hub-tile-meta {
 }
 
 .glee-figure {
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
   margin: .75rem 0;
   padding: .7rem;
   background: #fafaf6;
@@ -110,6 +113,8 @@ main[data-route="chapter-2"] .hub-tile-meta {
   margin: 0 auto;
 }
 .glee-svg text {
+  text-anchor: middle;
+  dominant-baseline: central;
   font-family: system-ui, Tamil, sans-serif;
   font-size: 11px;
 }
@@ -119,7 +124,15 @@ main[data-route="chapter-2"] .hub-tile-meta {
 .glee-svg .glee-teal { fill: #1f5766; font-weight: 700; }
 .glee-svg .glee-alt { fill: #694d85; font-weight: 700; }
 .glee-svg .glee-ang { fill: #6e2933; font-weight: 700; }
-.glee-svg .glee-small { fill: #404650; font-size: 10px; }
+.glee-region {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .15em .65em;
+  justify-content: space-between;
+  align-items: baseline;
+  max-width: 19rem;
+  margin: .4em auto 0;
+}
 .glee-figure figcaption {
   margin-top: .5rem;
   font-size: .82rem;
