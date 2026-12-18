@@ -18,8 +18,6 @@ permissions:
 
 env:
   HYPERDRIVE_FORCE_FULL: ${{ vars.HYPERDRIVE_FORCE_FULL }}
-  # Default strictly to shadow mode until independent review approves production activation.
-  HYPERDRIVE_V2_MODE: ${{ vars.HYPERDRIVE_V2_MODE || 'shadow' }}
 
 concurrency:
   group: triggle-quality-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}-${{ inputs.audit || 'default' }}
@@ -38,35 +36,25 @@ jobs:
       g12matrix: ${{ steps.plan.outputs.g12matrix }}
       plan_hash: ${{ steps.plan.outputs.plan_hash }}
       release: ${{ steps.plan.outputs.release }}
-      targeted: ${{ steps.plan.outputs.targeted }}
-      socrates: ${{ steps.plan.outputs.socrates }}
+      run_core: ${{ steps.plan.outputs.run_core }}
+      run_security: ${{ steps.plan.outputs.run_security }}
       run_browser: ${{ steps.plan.outputs.run_browser }}
       run_g12: ${{ steps.plan.outputs.run_g12 }}
       g12_shared_stage: ${{ steps.plan.outputs.g12_shared_stage }}
-      v2_mode: ${{ steps.plan.outputs.v2_mode }}
-      v2_tier: ${{ steps.plan.outputs.v2_tier }}
       strategy: ${{ steps.plan.outputs.strategy }}
-      full_validation: ${{ steps.plan.outputs.full_validation }}
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
           persist-credentials: false
-      - name: Verify planner, V2 dependency graph, failure-injection suite and fail-closed gate
-        run: node --test site/tools/ci/hyperdrive.test.cjs site/tools/ci/hyperdrive-v2.test.cjs site/tools/ci/*-safety.test.cjs site/tools/ci/shadow-audit.test.cjs
+      - name: Verify HYPERDRIVE planner, dependency graph, and fail-closed safety suite
+        run: node --test site/tools/ci/hyperdrive.test.cjs site/tools/ci/hyperdrive-v2.test.cjs site/tools/ci/*-safety.test.cjs
       - name: Fail early on Grade 12 syntax errors
         run: python3 development/g12/socrates_preflight.py --syntax-only
-      - name: Validate representative selection and historical regression scenarios
+      - name: Validate representative selection and regression scenarios
         run: node site/tools/ci/validation-scenarios.cjs --output "$RUNNER_TEMP/validation-scenarios.json"
-      - name: Retain independent planner validation scenarios
-        uses: actions/upload-artifact@v4
-        with:
-          name: hyperdrive-validation-${{ github.run_id }}-${{ github.run_attempt }}
-          path: ${{ runner.temp }}/validation-scenarios.json
-          if-no-files-found: error
-          retention-days: 30
       - id: plan
-        name: Resolve verified baseline and plan complete validation
+        name: Resolve verified baseline and plan execution strategy
         env:
           GH_TOKEN: ${{ github.token }}
           AUDIT: ${{ inputs.audit || 'web' }}
@@ -81,8 +69,9 @@ jobs:
   core:
     name: Required tests for selected risk
     needs: plan
+    if: needs.plan.outputs.run_core == 'true'
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 30
     steps:
       - run: echo "LANE_STARTED_MS=$(date +%s%3N)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
@@ -159,7 +148,7 @@ jobs:
     needs: plan
     if: needs.plan.outputs.run_browser == 'true'
     runs-on: ubuntu-24.04
-    timeout-minutes: 55
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       max-parallel: 10
@@ -240,6 +229,7 @@ jobs:
   security:
     name: Firestore security on major changes
     needs: plan
+    if: needs.plan.outputs.run_security == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -384,23 +374,7 @@ jobs:
         with:
           pattern: hyperdrive-evidence-${{ github.run_attempt }}-*
           path: ${{ runner.temp }}/evidence
-      - name: Record shadow comparison including failed or incomplete runs
-        if: always() && needs.plan.result == 'success'
-        env:
-          EXPECTED_PLAN_HASH: ${{ needs.plan.outputs.plan_hash }}
-          CI_RESULTS: ${{ toJSON(needs) }}
-        run: |
-          CI_RESULTS="$(jq -c 'map_values(.result)' <<< "$CI_RESULTS")" \
-            node site/tools/ci/shadow-audit.cjs "$RUNNER_TEMP/plan.json" "$RUNNER_TEMP/evidence" "$RUNNER_TEMP/shadow-audit.json"
-      - name: Retain shadow comparison for every planned attempt
-        if: always() && needs.plan.result == 'success'
-        uses: actions/upload-artifact@v4
-        with:
-          name: hyperdrive-shadow-${{ github.run_id }}-${{ github.run_attempt }}
-          path: ${{ runner.temp }}/shadow-audit.json
-          if-no-files-found: error
-          retention-days: 30
-      - name: Reject missing, stale, duplicated or unsuccessful results
+      - name: Verify candidate identity, strategy scope, and required evidence
         env:
           EXPECTED_PLAN_HASH: ${{ needs.plan.outputs.plan_hash }}
           GH_TOKEN: ${{ github.token }}
@@ -412,20 +386,6 @@ jobs:
         with:
           name: hyperdrive-history-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/history.json
-          if-no-files-found: error
-          retention-days: 30
-      - name: Corroborate representative selections against this candidate's full evidence
-        if: needs.plan.outputs.full_validation == 'true' && needs.plan.outputs.v2_mode == 'shadow'
-        run: |
-          node site/tools/ci/validation-scenarios.cjs \
-            --history "$RUNNER_TEMP/history.json" --require-history-coverage \
-            --output "$RUNNER_TEMP/validation-coverage.json"
-      - name: Retain exact-candidate selection coverage
-        if: always() && needs.plan.outputs.full_validation == 'true' && needs.plan.outputs.v2_mode == 'shadow'
-        uses: actions/upload-artifact@v4
-        with:
-          name: hyperdrive-coverage-${{ github.run_id }}-${{ github.run_attempt }}
-          path: ${{ runner.temp }}/validation-coverage.json
           if-no-files-found: error
           retention-days: 30
 

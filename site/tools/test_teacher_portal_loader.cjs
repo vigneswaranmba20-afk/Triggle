@@ -21,9 +21,8 @@ assert(source.includes('Loading textbook modules'), 'Teacher portal must surface
 assert(source.includes('Your teacher account is authorized, but the questions could not load'), 'Loading errors must not be mistaken for unauthorized teacher access');
 assert(source.includes('catch (loadError)'), 'Teacher permissions must be separated from lesson loading failures');
 execFileSync(process.execPath,['--input-type=module','--check'], {input:source,encoding:'utf8'});
-// Reproduce real exercise records, including the older Grade 9 "reference"
-// classification. The Grade 9 chooser must show genuine exercise entries
-// without accidentally treating worked examples or extra practice as exercises.
+// Reproduce real exercise records so the Grade 10 chooser shows genuine
+// textbook exercise entries without treating worked examples or extra practice as exercises.
 const helper=source.match(/function isReviewableExercise\(item\) \{[\s\S]*?\n\}/);
 assert(helper,'Teacher portal must expose its exercise filter for regression checks');
 const isReviewableExercise=vm.runInNewContext('('+helper[0]+')');
@@ -60,4 +59,4 @@ for (const [legacyPath, target] of [
   assert(fs.existsSync(path.resolve(root, 'site', target)), 'Compatibility target missing: ' + target);
 }
 
-console.log('PASS: Teacher portal Grade 9 exercise eligibility, data module dependency order, local asset paths, loading/error states and ES module syntax');
+console.log('PASS: Teacher portal Grade 10 exercise eligibility, data module dependency order, local asset paths, loading/error states and ES module syntax');

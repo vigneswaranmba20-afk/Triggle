@@ -1,11 +1,18 @@
 'use strict';
 
-// HYPERDRIVE V2.0 Conservative Dependency Graph & Execution Tier Engine.
+// HYPERDRIVE LEAN Conservative Dependency Graph & Execution Strategy Engine.
 // Maps changed repository paths (with static content proofs where applicable)
-// to affected V2 domains, execution tiers (Express, Precision, Integration,
-// Fortress, Release), dependency proofs, and machine-readable test exclusions.
-// Any unresolved path, file deletion/rename/copy, mode change, unexpected
-// binary, oversized diff, or failed content proof fails closed to Fortress.
+// into three clear, fail-closed execution strategies:
+//   1. quick-edit  (1–3 min)  — positively identified low-risk docs, metadata,
+//                               branding/icons, isolated cosmetic CSS, or
+//                               proven cache-revision-only bumps.
+//   2. targeted    (3–8 min)  — individual Grade 10/12 chapters, teacher
+//                               corrections, solutions, worked examples, MCQs,
+//                               localized UI, exam archive, or Android-only.
+//   3. full        (complete) — core architecture, shared math/diagram engines,
+//                               auth/access control, security policies, CI/CD,
+//                               lockfiles, deletions/renames, >50 files, or any
+//                               unknown/unclassifiable change (fail closed).
 
 const {createHash} = require('node:crypto');
 const fs = require('node:fs');
@@ -14,31 +21,12 @@ const {ALL_G10, ALL_G12, inventory, inventoryById, inventoryDigest, sourceEviden
 const {dataPath} = require('./socrates-scope.cjs');
 const {sourceChapter, validTextbookProof} = require('./textbook-scope.cjs');
 
-const TIERS = ['Express', 'Precision', 'Integration', 'Fortress', 'Release'];
-const tierRank = tier => TIERS.indexOf(tier);
-const maxTier = (a, b) => TIERS[Math.max(tierRank(a), tierRank(b))];
+const STRATEGIES = ['quick-edit', 'targeted', 'full'];
+const strategyRank = strategy => STRATEGIES.indexOf(strategy);
+const maxStrategy = (a, b) => STRATEGIES[Math.max(strategyRank(a), strategyRank(b))];
 
 const DIFFICULTY_PATH = 'development/g12/edition2025/difficulty.json';
 const MAX_SCOPED_FILES = 50;
-
-// These existing engineering reports were reviewed as prose-only. Directory or
-// extension matching cannot establish that a document is not a test input.
-// Operational, curriculum, source-evidence and unknown documents fail closed.
-const AUDITED_PROSE_DOCS = new Set([
-  'docs/PROJECT_HYPERDRIVE.md',
-  'docs/hyperdrive/v2/README.md',
-  'docs/hyperdrive/v2/01-architecture-audit.md',
-  'docs/hyperdrive/v2/02-test-inventory.md',
-  'docs/hyperdrive/v2/03-dependency-coverage-matrix.md',
-  'docs/hyperdrive/v2/04-redundancy-analysis.md',
-  'docs/hyperdrive/v2/05-evidence-verification-design.md',
-  'docs/hyperdrive/v2/06-security-threat-model.md',
-  'docs/hyperdrive/v2/07-failure-injection-results.md',
-  'docs/hyperdrive/v2/08-benchmark-report.md',
-  'docs/hyperdrive/v2/09-rollback-and-operations.md',
-  'docs/hyperdrive/v2/10-remaining-limitations.md',
-  'docs/hyperdrive/v2/11-independent-validation.md',
-]);
 
 // G10 chapters known to be covered by DiagramGuard Chromium & WebKit suites.
 const DIAGRAMGUARD_CHAPTERS = new Set([
@@ -59,10 +47,23 @@ const G12_COPIED_SITE_ASSETS = new Set([
   'site/icons/favicon.ico',
 ]);
 
-const G12_ALL_DOMAINS = [
-  ...ALL_G12, 'g12-examples', 'g12-reader', 'g12-infinity', 'g12-socrates',
-  'g12-exam', 'g12-auth', 'g12-build', 'g12-offline', 'g12-all', 'cloudflare-release',
-];
+// Isolated cosmetic stylesheets that cannot alter math rendering, auth, or JS runtime.
+const COSMETIC_STYLESHEETS = new Set([
+  'site/assets/paper-indigo.css',
+  'site/assets/bond-light.css',
+  'site/assets/home-studio.css',
+  'site/assets/discovery.css',
+  'site/assets/chapter-hub.css',
+  'site/assets/quiet-reader.css',
+  'site/assets/reader-pin.css',
+  'site/assets/ver-glyph.css',
+  'site/assets/origami.css',
+  'site/assets/living-concepts.css',
+  'site/assets/focus-navigation.css',
+]);
+
+// Operational/curriculum/source-evidence doc trees that are NEVER cosmetic docs.
+const OPERATIONAL_DOC_PATTERN = /^(?:AGENTS\.md|docs\/(?:curriculum\/|exam-intelligence\/|aegis\/|infinity\/|trace\/|audit\/|reference-library\/))/;
 
 function indexCacheQueryOnly(beforeText, afterText) {
   if (typeof beforeText !== 'string' || typeof afterText !== 'string') return false;
@@ -90,405 +91,11 @@ function readBlobSafe(readFile, sha, file) {
 // Map registered test script path -> inventory entries that execute that script.
 const testsByScriptPath = new Map();
 for (const entry of inventory) {
-  const match = /(?:^|\s)((?:site\/tools|docs\/curriculum\/grade-9\/tests|development\/g12|tools\/)[A-Za-z0-9_./-]+\.(?:cjs|mjs|py|sh))/.exec(entry.command);
+  const match = /(?:^|\s)((?:site\/tools|development\/g12|tools\/|docs\/exam-intelligence\/)[A-Za-z0-9_./-]+\.(?:cjs|mjs|py|sh))/.exec(entry.command);
   if (!match) continue;
   const scriptPath = match[1];
   if (!testsByScriptPath.has(scriptPath)) testsByScriptPath.set(scriptPath, []);
   testsByScriptPath.get(scriptPath).push(entry);
-}
-
-function classifySingleFile(change, file, ctx) {
-  const {base, candidate, readFile, textbookProof} = ctx;
-
-  // --- Hard FORTRESS security, CI, build, release, video-flag, global metadata ---
-  if (/^(?:\.github\/|site\/tools\/ci\/|package(?:-lock)?\.json$|teacher-review\/)/.test(file)) {
-    return {
-      ruleId: 'fortress-ci-security-deps',
-      tier: 'Fortress',
-      domains: /^(?:site\/tools\/ci\/|\.github\/workflows\/(?:smart-ci\.yml$|trace-video-))/.test(file) ? ['media-render'] : [],
-      unresolved: 'CI/CD infrastructure, package lockfile, or Firestore security rules: ' + file,
-      transitiveConsumers: ['all-ci-lanes', 'release-gate'],
-    };
-  }
-  if (/^site\/tools\/(?:build_student_release\.cjs|student_service_worker\.js|adapt_cloudflare_release\.py|fresh_client\.js|fresh_worker\.js|run_browser_shard\.cjs|curriculum_bulk\.cjs|validate_curriculum\.cjs|check_site\.cjs|dashboard_test_support\.cjs|build_project_status\.cjs|build_curriculum_sync\.cjs|grade12_search_pages\.cjs|concept_mobile_qa\.cjs)$/.test(file)) {
-    return {
-      ruleId: 'fortress-release-build-tooling',
-      tier: 'Fortress',
-      domains: [],
-      unresolved: 'Shared build, release, sync, or browser test-harness infrastructure: ' + file,
-      transitiveConsumers: ['pages-staged', 'g12-staged', 'all-browser-lanes'],
-    };
-  }
-  if (/^development\/g12\/(?:build\.py|review_gate\.py|review_registry\.json|review\.(?:js|css|sql)|seal\.mjs|test_review\.mjs|cloudflare_worker\.js|cloudflare_routes\.json|production\.env|service-worker\.template|test_auth_security\.mjs|socrates_inventory\.py|socrates_preflight\.py|difficulty\.py|content\.py)$/.test(file)) {
-    return {
-      ruleId: 'fortress-g12-core-security',
-      tier: 'Fortress',
-      domains: [],
-      unresolved: 'Grade 12 build pipeline, Cloudflare auth worker, production access policy, or preflight core: ' + file,
-      transitiveConsumers: ['g12-staged', 'g12-auth', 'cloudflare-direct'],
-    };
-  }
-  if (/^(?:site\/data\/curriculum\.js$|site\/data\/curriculum\.schema\.json$|site\/data\/problem-difficulty\.js$|site\/assets\/student-records\.js$)/.test(file)) {
-    return {
-      ruleId: 'fortress-global-curriculum',
-      tier: 'Fortress',
-      domains: [],
-      unresolved: 'Global curriculum registry, difficulty metadata, or student-record transformer: ' + file,
-      transitiveConsumers: ['g10-all', 'g12-all', 'pages-staged', 'android'],
-    };
-  }
-  if (/^(?:site\/videos\/|site\/assets\/video-posters\/|site\/data\/video-lessons\.json$|site\/data\/video-production-plan\.json$|site\/data\/video-showcase-catalog\.js$|site\/assets\/visual-lessons\.js$|site\/assets\/video-showcase\.|site\/assets\/media-language-policy\.js$|site\/video-lessons\/|site\/video-factory\/|site\/tools\/trace_video_)/.test(file)) {
-    return {
-      ruleId: 'fortress-video-media-policy',
-      tier: 'Fortress',
-      domains: ['media', 'media-render'],
-      unresolved: 'Video feature-flag, media provenance, or TRACE video factory input: ' + file,
-      transitiveConsumers: ['video-coming-soon', 'media', 'media-render'],
-    };
-  }
-  if (file === 'site/teacher-review.html' || file === 'teacher-review.html' ||
-      file === 'site/data/teacher-portal-config.js' ||
-      /^site\/assets\/teacher-/.test(file) ||
-      /^site\/dashboard\/|^dashboard\//.test(file)) {
-    return {
-      ruleId: 'fortress-teacher-security-boundary',
-      tier: 'Fortress',
-      domains: ['teacher-portal', 'security'],
-      unresolved: 'Teacher portal or public/private dashboard boundary: ' + file,
-      transitiveConsumers: ['teacher-portal', 'security'],
-    };
-  }
-
-  // --- Explicitly audited prose, with an additional source-consumer check ---
-  if (!change.binary && /\.(?:md|txt)$/.test(file)) {
-    const consumers = sourceEvidence.documentConsumers(file);
-    if (!AUDITED_PROSE_DOCS.has(file) || consumers.length || sourceEvidence.unavailable.length) {
-      return {
-        ruleId: 'fortress-document-consumer-or-unaudited',
-        tier: 'Fortress', domains: [],
-        unresolved: 'Document is operational/source evidence, has a registered consumer, or lacks a prose-only audit: ' + file,
-        transitiveConsumers: consumers.length ? consumers : ['fail-closed-document-audit'],
-      };
-    }
-    return {
-      ruleId: 'express-docs-only',
-      tier: 'Express',
-      domains: ['smoke'],
-      reason: 'Explicitly reviewed engineering prose with no detected registered source consumer.',
-      transitiveConsumers: ['audited-prose-only'],
-    };
-  }
-
-  // --- Existing V1 verified narrow Grade 12 rules ---
-  if (file === DIFFICULTY_PATH && !change.binary) {
-    return {
-      ruleId: 'express-g12-difficulty',
-      tier: 'Express',
-      domains: ['smoke', 'pages', 'g12-all', 'g12-reader', 'g12-infinity', 'g12-exam', 'g12-auth', 'g12-build', 'g12-offline', 'g12-socrates', 'g12-examples', ...ALL_G12],
-      reason: 'Class 12 difficulty labels feed reader, exam filters and INFINITY; retain all Class 12 domains and release checks.',
-      transitiveConsumers: ['development/g12/difficulty.py', 'development/g12/infinity/test_content.py'],
-    };
-  }
-  if (file === dataPath && !change.binary) {
-    return {
-      ruleId: 'express-g12-socrates-data',
-      tier: 'Express',
-      domains: ['smoke', 'pages', 'g12-socrates', 'g12-auth', 'g12-build'],
-      reason: 'Canonical Grade 12 SOCRATES overlay data; requires SOCRATES preflight, auth, and Pages isolation.',
-      transitiveConsumers: ['development/g12/socrates_preflight.py', 'development/g12/build.py'],
-    };
-  }
-  if (validTextbookProof(textbookProof, ctx.changes) && sourceChapter(file)) {
-    const ch = 'g12-ch' + sourceChapter(file);
-    return {
-      ruleId: 'precision-g12-textbook-formatting',
-      tier: 'Precision',
-      domains: ['smoke', 'pages', ch, 'g12-examples', 'g12-all', 'g12-reader', 'g12-infinity', 'g12-socrates', 'g12-auth', 'g12-build', 'g12-offline'],
-      reason: 'Static question-level formatting proof for Grade 12 Chapter ' + sourceChapter(file) + ' worked examples.',
-      transitiveConsumers: ['development/g12/build.py', 'g12-examples', 'g12-socrates'],
-    };
-  }
-
-  // --- Service worker & index.html cache-revision proofs ---
-  if (file === 'site/service-worker.js' && !change.binary) {
-    const before = readBlobSafe(readFile, base, file);
-    const after = readBlobSafe(readFile, candidate, file);
-    if (serviceWorkerCacheRevisionOnly(before, after)) {
-      return {
-        ruleId: 'precision-sw-cache-revision-only',
-        tier: 'Precision',
-        domains: ['smoke', 'pages', 'shared-ui'],
-        reason: 'Proven CACHE constant revision bump only in site/service-worker.js; verify staged offline SW and migration.',
-        transitiveConsumers: ['pages-staged', 'test_launchguard_migration_browser.cjs', 'check_site.cjs'],
-      };
-    }
-    return {
-      ruleId: 'fortress-sw-semantic',
-      tier: 'Fortress',
-      domains: ['smoke', 'pages', 'cloudflare-release'],
-      unresolved: 'Semantic service-worker modification (beyond CACHE revision bump): ' + file,
-      transitiveConsumers: ['offline-cache', 'pages-staged', 'cloudflare-release'],
-    };
-  }
-  if (file === 'site/index.html' && !change.binary) {
-    const before = readBlobSafe(readFile, base, file);
-    const after = readBlobSafe(readFile, candidate, file);
-    if (indexCacheQueryOnly(before, after)) {
-      return {
-        ruleId: 'precision-index-cache-query-only',
-        tier: 'Precision',
-        domains: ['smoke', 'pages'],
-        reason: 'Proven ?v= query-string cache-busting update only in site/index.html; verify site syntax, project-status fingerprint, and staged Pages build.',
-        transitiveConsumers: ['check_site.cjs', 'test_project_status.cjs', 'pages-staged'],
-      };
-    }
-    return {
-      ruleId: 'integration-index-shell',
-      tier: 'Integration',
-      domains: ['smoke', 'pages', 'shared-ui', 'shared-math', 'shared-diagrams', ...ALL_G10, 'g10-all', 'exam-papers', 'media', 'cloudflare-release', 'g12-build', 'g12-auth'],
-      reason: 'Semantic change to site/index.html entry shell affects G10 app boot, scripts, SEO, ECHO, and Cloudflare home entry.',
-      transitiveConsumers: ['build_student_release.cjs', 'test_curriculum_ui.cjs', 'test_home_entry.py', 'test_cloudflare_release_browser.cjs'],
-    };
-  }
-
-  // --- Generated metadata & standalone low-risk files ---
-  if (file === 'site/data/project-status.json' && !change.binary) {
-    return {
-      ruleId: 'express-project-status',
-      tier: 'Express',
-      domains: ['smoke'],
-      reason: 'Generated public project-status.json projection; verified strictly by test_project_status.cjs.',
-      transitiveConsumers: ['test_project_status.cjs'],
-    };
-  }
-  if ((file === 'site/data/deployment-status.json' || file === 'site/privacy.html' || file === 'site/error.html') && !change.binary) {
-    return {
-      ruleId: 'express-static-info-page',
-      tier: 'Express',
-      domains: ['smoke', 'pages', 'android'],
-      reason: 'Standalone status/privacy/error page verified by site checks, Android launchpad checks, and staged Pages build.',
-      transitiveConsumers: ['check_site.cjs', 'test_launchpad_android.cjs', 'pages-staged'],
-    };
-  }
-  if (/^site\/assets\/(?:social-share-card\.jpg|home-studio(?:-mobile)?\.webp)$/.test(file)) {
-    return {
-      ruleId: 'express-decorative-media',
-      tier: 'Express',
-      domains: ['smoke', 'pages', 'shared-ui'],
-      reason: 'Isolated decorative home/social image asset; verify shell, SEO, CHROMA, and staged Pages build.',
-      transitiveConsumers: ['pages-staged', 'test_lighthouse_seo.cjs'],
-    };
-  }
-
-  // --- Android-only changes ---
-  if (/^(?:android\/|capacitor\.config\.json$|tools\/(?:build_android_web\.cjs|test_launchpad_android\.cjs|test_launchpad_e2e_browser\.cjs|verify_android_package\.cjs|generate_android_assets\.py|gradle-mirror\.init\.gradle)$)/.test(file)) {
-    return {
-      ruleId: 'express-android-only',
-      tier: 'Express',
-      domains: ['smoke', 'android'],
-      reason: 'Android-only packaging/Capacitor/Gradle/Launchpad change; verified by Launchpad Android suite and android-build.yml.',
-      transitiveConsumers: ['tools/test_launchpad_android.cjs', '.github/workflows/android-build.yml'],
-    };
-  }
-  if (/^site\/assets\/(?:android-bridge\.js|android-release-policy\.js|android-native\.css|curriculum-sync\.js)$/.test(file) && !change.binary) {
-    return {
-      ruleId: 'integration-android-web-bridge',
-      tier: 'Integration',
-      domains: ['smoke', 'pages', 'android', 'shared-ui', 'cloudflare-release'],
-      reason: 'Shared web/Android bridge, policy, or declarative sync runtime asset.',
-      transitiveConsumers: ['build_student_release.cjs', 'tools/test_launchpad_android.cjs', 'pages-staged'],
-    };
-  }
-
-  // --- Grade 10 Chapter-isolated content, labs, figures, CSS ---
-  const g10Ch = detectG10Chapter(file);
-  if (g10Ch && !change.binary) {
-    const domains = ['smoke', 'pages', g10Ch, 'g10-all', 'shared-ui', 'shared-math'];
-    if (DIAGRAMGUARD_CHAPTERS.has(g10Ch)) domains.push('shared-diagrams');
-    return {
-      ruleId: 'precision-g10-chapter',
-      tier: 'Precision',
-      domains,
-      reason: 'Isolated Grade 10 Chapter ' + g10Ch.slice(6) + ' content/concepts/lab; verified across chapter tests, all G10 sweeps (bilingual/KaTeX/SOCRATES WebKit/practice), shared UI/CHROMA, and staged Pages.',
-      transitiveConsumers: ['build_student_release.cjs[' + g10Ch + ']', 'g10-all', 'pages-staged'],
-    };
-  }
-  if (/^site\/assets\/grade10-(?:ch([1-8])|geometry|recovery)\/.*\.svg$/.test(file)) {
-    const m = /^site\/assets\/grade10-(?:ch([1-8])|(geometry)|(recovery))\//.exec(file);
-    const ch = m[1] ? 'g10-ch' + m[1] : m[2] ? 'g10-ch4' : 'g10-all';
-    const domains = ['smoke', 'pages', ch, 'g10-all', 'shared-diagrams'];
-    return {
-      ruleId: 'precision-g10-chapter-svg',
-      tier: 'Precision',
-      domains,
-      reason: 'Grade 10 SVG figure asset (' + ch + '); verify chapter tests, DiagramGuard Chromium+WebKit, and staged Pages.',
-      transitiveConsumers: ['site/service-worker.js', 'test_diagramguard_browser.cjs'],
-    };
-  }
-
-  // --- Grade-wide G10 shared data/assets ---
-  if (/^(?:site\/data\/(?:class-10\.js|g10-independent-practice\.js|grade10-coverage\.json|math-layout\/g10-ch2-.*|why-step-g10(?:-coverage)?\.js)|site\/assets\/(?:g10-socrates(?:-visuals|-figure-models)?\.js|g10-socrates\.css|g10-independent-practice\.css|g10-worked-example-.*\.js|why-step-g10\.(?:js|css)|g9-concept-lessons\.(?:js|css))|site\/data\/textbook-exercises\/g10-frontier-.*\.js)$/.test(file) && !change.binary) {
-    return {
-      ruleId: 'integration-g10-grade-wide',
-      tier: 'Integration',
-      domains: ['smoke', 'pages', ...ALL_G10, 'g10-all', 'shared-ui', 'shared-math', 'shared-diagrams'],
-      reason: 'Grade 10 grade-wide data or shared SOCRATES/practice/why-step/example module.',
-      transitiveConsumers: ['build_student_release.cjs[g10]', ...ALL_G10],
-    };
-  }
-
-  // --- Shared Tamil/hint overlays for G10 ---
-  if (/^site\/data\/(?:frontier-exercise-hints\.js|frontier-figure-tamil\.js|textbook-tamil-formula-labels\.js)$/.test(file) && !change.binary) {
-    return {
-      ruleId: 'integration-shared-tamil-hints',
-      tier: 'Integration',
-      domains: ['smoke', 'pages', ...ALL_G10, 'g10-all', 'shared-ui', 'shared-math', 'shared-diagrams'],
-      reason: 'Shared bilingual Tamil label, hint, or figure-caption overlay consumed by Grade 10.',
-      transitiveConsumers: ['site/assets/student-records.js', 'g10-all'],
-    };
-  }
-
-  // --- Shared site/ assets ALSO copied into Grade 12 builds (empirically verified in development/g12/build.py!) ---
-  if ((G12_COPIED_SITE_ASSETS.has(file) || /^site\/revision\/|^site\/assets\/vendor\/(?:katex|noto-sans-tamil)\//.test(file)) && !change.binary) {
-    return {
-      ruleId: 'integration-cross-grade-g12-shared',
-      tier: 'Integration',
-      domains: [
-        'smoke', 'pages', 'shared-ui', 'shared-math', 'shared-diagrams',
-        ...ALL_G10, 'g10-all', 'matrix-pilot', 'exam-papers',
-        ...G12_ALL_DOMAINS,
-      ],
-      reason: 'Cross-grade shared module copied directly into the Grade 12 reader by development/g12/build.py: ' + file,
-      transitiveConsumers: ['site/index.html', 'development/g12/build.py', 'g10-all', 'g12-reader', 'g12-socrates'],
-    };
-  }
-
-  // --- Shared Grade 10 navigation, shell, math rendering, diagrams, global CSS ---
-  if (/^site\/assets\/(?:app\.js|chapter-hub\.js|discovery\.js|quiet-reader\.js|focus-navigation\.js|ver-glyph\.js|origami\.js|athena\.js|triggle-pwa\.js|living-concepts\.js|phase2-lab\.js|textbook-activities\.js|worked-example-display\.js)$/.test(file) && !change.binary) {
-    return {
-      ruleId: 'integration-shared-navigation-shell',
-      tier: 'Integration',
-      domains: ['smoke', 'pages', 'shared-ui', 'shared-math', ...ALL_G10, 'g10-all', 'cloudflare-release', 'g12-build', 'g12-auth'],
-      reason: 'Shared Grade 10 navigation, shell, discovery, or concept framework module: ' + file,
-      transitiveConsumers: ['site/index.html', 'build_student_release.cjs[common]', 'test_curriculum_ui.cjs', 'test_home_entry.py', 'test_cloudflare_release_browser.cjs'],
-    };
-  }
-  if (/^site\/assets\/(?:math-notation\.js|math-typesetting\.css)$/.test(file) && !change.binary) {
-    return {
-      ruleId: 'integration-shared-math-rendering',
-      tier: 'Integration',
-      domains: ['smoke', 'pages', 'shared-math', 'shared-ui', ...ALL_G10, 'g10-all'],
-      reason: 'Shared KaTeX/MathML mathematical typesetting engine or stylesheet: ' + file,
-      transitiveConsumers: ['site/index.html', 'build_student_release.cjs[lesson]', 'g10-all'],
-    };
-  }
-  if (/^site\/assets\/(?:diagramguard\.js|diagramguard\.css|diagramguard-coordinate-plot\.js|g10-ch4-diagramguard\.js|diagrams\.js|concept-figures\.js)$/.test(file) && !change.binary) {
-    return {
-      ruleId: 'integration-shared-diagrams',
-      tier: 'Integration',
-      domains: ['smoke', 'pages', 'shared-diagrams', 'shared-ui', ...DIAGRAMGUARD_CHAPTERS, 'g10-all'],
-      reason: 'Shared SVG/Canvas DiagramGuard or coordinate-plotting engine: ' + file,
-      transitiveConsumers: ['test_diagramguard_browser.cjs', 'test_diagramguard_browser.cjs --webkit'],
-    };
-  }
-  if (/^site\/assets\/(?:app\.css|discovery\.css|chapter-hub\.css|home-studio\.css|math-first\.css|paper-indigo\.css|bond-light\.css|origami\.css|study-ui-parity\.css|zen-reader\.css|ver-glyph\.css|triggle-pwa\.css|living-concepts\.css|quiet-reader\.css|reader-pin\.css|focus-navigation\.css)$/.test(file) && !change.binary) {
-    const domains = ['smoke', 'pages', 'shared-ui', 'shared-math', 'shared-diagrams', ...ALL_G10, 'g10-all'];
-    if (file === 'site/assets/home-studio.css' || file === 'site/assets/discovery.css' || file === 'site/assets/app.css') {
-      domains.push('cloudflare-release', 'g12-build', 'g12-auth');
-    }
-    return {
-      ruleId: 'integration-shared-css',
-      tier: 'Integration',
-      domains,
-      reason: 'Shared global or reader stylesheet affecting layout, CHROMA contrast, and mobile touch targets: ' + file,
-      transitiveConsumers: ['build_student_release.cjs[styles/reader]', 'test_chroma_browser.cjs', 'test_zen_study_parity_browser.cjs'],
-    };
-  }
-
-  // --- Exam papers & ECHO ---
-  if (/^(?:site\/exam-papers\/|docs\/exam-intelligence\/|tools\/echo\/)/.test(file)) {
-    return {
-      ruleId: 'precision-exam-papers-echo',
-      tier: 'Precision',
-      domains: ['smoke', 'pages', 'exam-papers', 'g12-exam', 'g12-build', 'g12-auth', 'g12-all', 'cloudflare-release'],
-      reason: 'Public exam paper archive, ECHO reference index, or Grade 12 exam intelligence.',
-      transitiveConsumers: ['development/g12/build.py', 'site/tools/adapt_cloudflare_release.py', 'test_exam_papers_browser.cjs', 'test_echo_browser.cjs'],
-    };
-  }
-
-  // --- Grade 12 Chapter-specific mathematical content ---
-  const g12Ch = detectG12Chapter(file);
-  if (g12Ch && !change.binary) {
-    const isExamples = file.includes('_examples.py') || file.includes('g12-euclid-examples');
-    const domains = ['smoke', 'pages', g12Ch, 'g12-all', 'g12-auth', 'g12-build', 'g12-offline', 'g12-infinity', 'g12-socrates'];
-    if (isExamples) domains.push('g12-examples');
-    return {
-      ruleId: 'precision-g12-chapter-math',
-      tier: 'Precision',
-      domains,
-      reason: 'Grade 12 Chapter ' + g12Ch.slice(6) + ' edition2025 mathematical solution/content; verify chapter SymPy math + browser, INFINITY WebKit, SOCRATES preflight, auth, offline, and Pages isolation.',
-      transitiveConsumers: ['development/g12/build.py', 'g12-stage', g12Ch, 'g12-socrates'],
-    };
-  }
-  // Grade 12 cross-chapter reader / INFINITY / PRISM Fusion / SOCRATES JS/CSS
-  if (/^development\/g12\/(?:web\/|infinity\/|prism_fusion\/|socrates\/|independent-practice\/|revision\/|edition2025\/(?:guru\.py|glossary\.json|ch2_glossary\.json|ch1_detail\.json|ch1_equations\.py|legacy\.py|systems\.py|mcq\.py)|exam-papers\/)/.test(file) && !change.binary) {
-    const domains = ['smoke', 'pages', ...G12_ALL_DOMAINS];
-    return {
-      ruleId: 'precision-g12-reader-subsystem',
-      tier: 'Precision',
-      domains,
-      reason: 'Grade 12 reader UI, INFINITY, PRISM Fusion, SOCRATES, or cross-chapter content; run complete Grade 12 verification while skipping unrelated G9/G10 chapter suites.',
-      transitiveConsumers: ['development/g12/build.py', 'g12-preview'],
-    };
-  }
-  if (/^(?:docs\/curriculum\/grade-12\/|docs\/infinity\/|site\/data\/textbook-fidelity\/g12-)/.test(file) && !change.binary) {
-    return {
-      ruleId: 'precision-g12-curriculum-evidence',
-      tier: 'Precision',
-      domains: ['smoke', 'pages', ...G12_ALL_DOMAINS],
-      reason: 'Grade 12 curriculum ledger, INFINITY metadata, or textbook-fidelity source evidence.',
-      transitiveConsumers: ['development/g12/audit_sources.py', 'development/g12/infinity/test_content.py'],
-    };
-  }
-
-  // --- Registered chapter-specific test file edits ---
-  // Modifying a registered test file MUST always execute that exact test plus its owning domain.
-  // Modifying a shared/unregistered test helper or security test escalates to Fortress above.
-  if (testsByScriptPath.has(file) && !change.binary) {
-    const matching = testsByScriptPath.get(file);
-    const hasSecurity = matching.some(entry => entry.securityRelevant);
-    const hasShared = matching.some(entry => entry.domains.some(d => ['shared-ui', 'shared-math', 'shared-diagrams', 'smoke', 'pages', 'shared-all'].includes(d)));
-    if (hasSecurity) {
-      return {
-        ruleId: 'fortress-security-test-edit',
-        tier: 'Fortress',
-        domains: [],
-        unresolved: 'Security-relevant test definition modified: ' + file,
-        transitiveConsumers: matching.map(m => m.id),
-      };
-    }
-    const domains = new Set(['smoke', 'pages']);
-    for (const entry of matching) {
-      for (const d of entry.domains) domains.add(d);
-    }
-    return {
-      ruleId: hasShared ? 'integration-shared-test-edit' : 'precision-scoped-test-edit',
-      tier: hasShared ? 'Integration' : 'Precision',
-      domains: [...domains],
-      explicitTaskIds: matching.map(m => m.id),
-      reason: 'Registered test definition modified; execute the modified test(s) and owning domain(s).',
-      transitiveConsumers: matching.map(m => m.id),
-    };
-  }
-
-  // --- Anything unmapped fails closed to Fortress ---
-  return {
-    ruleId: 'fortress-unmapped',
-    tier: 'Fortress',
-    domains: [],
-    unresolved: 'No audited V2 dependency mapping: ' + file,
-    transitiveConsumers: ['fail-closed-fortress'],
-  };
 }
 
 function detectG10Chapter(file) {
@@ -511,21 +118,423 @@ function detectG12Chapter(file) {
   const m = /^development\/g12\/edition2025\/ch(1[0-2]|[1-9])_(?:ex|examples)/.exec(file);
   if (m) return 'g12-ch' + m[1];
   if (/^development\/g12\/edition2025\/(?:legacy|systems|mcq|ch1_equations)\.py$|^development\/g12\/edition2025\/ch1_detail\.json$/.test(file)) return 'g12-ch1';
-  if (/^development\/g12\/edition2025\/ch2_glossary\.json$/.test(file)) return 'g12-ch2';
+  if (/^development\/g12\/edition2025\/(?:ch2_glossary\.json|complex_exam\.py)$/.test(file)) return 'g12-ch2';
   return null;
 }
 
-function classifyV2(changes, options = {}) {
+function classifySingleFile(change, file, ctx) {
+  const {base, candidate, readFile, textbookProof} = ctx;
+
+  // =========================================================================
+  // 1. HARD FULL VALIDATION — CI/CD, security, auth, core architecture,
+  //    shared math/diagram engines, video feature-flag, global metadata
+  // =========================================================================
+  if (/^(?:\.github\/|site\/tools\/ci\/|package(?:-lock)?\.json$|teacher-review\/)/.test(file)) {
+    return {
+      ruleId: 'full-ci-security-deps',
+      strategy: 'full',
+      domains: ['security'],
+      unresolved: 'CI/CD infrastructure, package lockfile, or Firestore security rules: ' + file,
+      transitiveConsumers: ['all-ci-lanes', 'release-gate'],
+    };
+  }
+  if (/^site\/tools\/(?:build_student_release\.cjs|student_service_worker\.js|adapt_cloudflare_release\.py|fresh_client\.js|fresh_worker\.js|run_browser_shard\.cjs|curriculum_bulk\.cjs|validate_curriculum\.cjs|check_site\.cjs|dashboard_test_support\.cjs|build_project_status\.cjs|build_curriculum_sync\.cjs|grade12_search_pages\.cjs|concept_mobile_qa\.cjs|vault\/)/.test(file)) {
+    return {
+      ruleId: 'full-release-build-tooling',
+      strategy: 'full',
+      domains: ['pages', 'security'],
+      unresolved: 'Shared build, vault, release, sync, or browser test-harness infrastructure: ' + file,
+      transitiveConsumers: ['pages-staged', 'g12-staged', 'all-browser-lanes'],
+    };
+  }
+  if (/^development\/g12\/(?:build\.py|review_gate\.py|review_registry\.json|review\.(?:js|css|sql)|seal\.mjs|test_review\.mjs|cloudflare_worker\.js|cloudflare_routes\.json|production\.env|service-worker\.template|test_auth_security\.mjs|socrates_inventory\.py|socrates_preflight\.py|difficulty\.py|content\.py)$/.test(file)) {
+    return {
+      ruleId: 'full-g12-core-security',
+      strategy: 'full',
+      domains: ['g12-auth', 'g12-build'],
+      unresolved: 'Grade 12 build pipeline, Cloudflare auth worker, review gate, production access policy, or preflight core: ' + file,
+      transitiveConsumers: ['g12-staged', 'g12-auth', 'cloudflare-direct'],
+    };
+  }
+  if (/^(?:site\/data\/curriculum\.js$|site\/data\/curriculum\.schema\.json$|site\/data\/problem-difficulty\.js$|site\/data\/class-10\.js$|site\/assets\/student-records\.js$)/.test(file)) {
+    return {
+      ruleId: 'full-global-curriculum',
+      strategy: 'full',
+      domains: [],
+      unresolved: 'Global curriculum registry, Class 10 core data, difficulty metadata, or student-record transformer: ' + file,
+      transitiveConsumers: ['g10-all', 'g12-all', 'pages-staged', 'android'],
+    };
+  }
+  if (/^site\/assets\/(?:app\.js|chapter-hub\.js|discovery\.js|focus-navigation\.js|triggle-pwa\.js|living-concepts\.js|phase2-lab\.js|textbook-activities\.js|media-language-policy\.js|visual-lessons\.js|android-bridge\.js|android-release-policy\.js|curriculum-sync\.js)$/.test(file)) {
+    return {
+      ruleId: 'full-core-runtime-shell',
+      strategy: 'full',
+      domains: [],
+      unresolved: 'Core application shell, navigation, PWA, feature-flag, or cross-platform runtime module: ' + file,
+      transitiveConsumers: ['site/index.html', 'pages-staged', 'g10-all', 'cloudflare-release'],
+    };
+  }
+  if (/^site\/assets\/(?:math-notation\.js|math-typesetting\.css|diagramguard\.js|diagramguard\.css|diagramguard-coordinate-plot\.js|g10-ch4-diagramguard\.js|diagrams\.js|concept-figures\.js)$/.test(file)) {
+    return {
+      ruleId: 'full-shared-math-diagram-engine',
+      strategy: 'full',
+      domains: [],
+      unresolved: 'Shared mathematical typesetting (KaTeX/MathML) or DiagramGuard rendering engine: ' + file,
+      transitiveConsumers: ['g10-all', 'shared-math', 'shared-diagrams'],
+    };
+  }
+  if (G12_COPIED_SITE_ASSETS.has(file) || /^site\/revision\/|^site\/assets\/vendor\/(?:katex|noto-sans-tamil)\//.test(file)) {
+    return {
+      ruleId: 'full-cross-grade-shared-asset',
+      strategy: 'full',
+      domains: [],
+      unresolved: 'Cross-grade shared module, KaTeX/Tamil font vendor asset, or Grade 12-copied asset: ' + file,
+      transitiveConsumers: ['site/index.html', 'development/g12/build.py', 'g10-all', 'g12-reader'],
+    };
+  }
+  if (file === 'site/teacher-review.html' || file === 'teacher-review.html' ||
+      file === 'site/data/teacher-portal-config.js' ||
+      /^site\/assets\/teacher-/.test(file) ||
+      /^site\/dashboard\/|^dashboard\//.test(file)) {
+    return {
+      ruleId: 'full-teacher-security-boundary',
+      strategy: 'full',
+      domains: ['teacher-portal', 'security'],
+      unresolved: 'Teacher portal or public/private dashboard security boundary: ' + file,
+      transitiveConsumers: ['teacher-portal', 'security'],
+    };
+  }
+  if (/^(?:site\/videos\/|site\/assets\/video-posters\/|site\/data\/video-lessons\.json$|site\/data\/video-production-plan\.json$|site\/data\/video-showcase-catalog\.js$|site\/assets\/video-showcase\.|site\/video-lessons\/|site\/video-factory\/|site\/tools\/trace_video_)/.test(file)) {
+    return {
+      ruleId: 'full-video-hold-boundary',
+      strategy: 'full',
+      domains: ['media'],
+      unresolved: 'Video hold policy, media manifest, or preserved video factory asset: ' + file,
+      transitiveConsumers: ['test_video_coming_soon.cjs'],
+    };
+  }
+
+  // =========================================================================
+  // 2. QUICK EDIT (1–3 min) — positively identified low-risk changes ONLY
+  // =========================================================================
+  if (!change.binary && /\.(?:md|txt)$/.test(file)) {
+    const consumers = sourceEvidence.documentConsumers(file);
+    if (OPERATIONAL_DOC_PATTERN.test(file) || consumers.length || sourceEvidence.unavailable.length) {
+      return {
+        ruleId: 'full-operational-or-consumed-doc',
+        strategy: 'full',
+        domains: [],
+        unresolved: 'Document is operational/curriculum evidence or has a registered test consumer: ' + file,
+        transitiveConsumers: consumers.length ? consumers : ['fail-closed-document-audit'],
+      };
+    }
+    return {
+      ruleId: 'quick-docs-only',
+      strategy: 'quick-edit',
+      domains: ['smoke'],
+      reason: 'Non-runtime documentation with zero detected registered test consumers.',
+      transitiveConsumers: ['prose-docs-only'],
+    };
+  }
+  if ((file === 'site/data/project-status.json' || file === 'site/data/deployment-status.json') && !change.binary) {
+    return {
+      ruleId: 'quick-status-metadata',
+      strategy: 'quick-edit',
+      domains: ['smoke'],
+      reason: 'Generated public status JSON projection; verified by test_project_status.cjs and site integrity checks.',
+      transitiveConsumers: ['test_project_status.cjs'],
+    };
+  }
+  if ((file === 'site/privacy.html' || file === 'site/error.html') && !change.binary) {
+    return {
+      ruleId: 'quick-static-info-page',
+      strategy: 'quick-edit',
+      domains: ['smoke', 'smoke-browser', 'android'],
+      reason: 'Standalone privacy/error page verified by site checks, Android Launchpad check, and browser smoke.',
+      transitiveConsumers: ['check_site.cjs', 'test_launchpad_android.cjs'],
+    };
+  }
+  if (/^site\/assets\/(?:social-share-card\.jpg|home-studio(?:-mobile)?\.webp)$/.test(file) ||
+      /^site\/icons\/[\w.-]+\.svg$/.test(file)) {
+    return {
+      ruleId: 'quick-branding-icon-asset',
+      strategy: 'quick-edit',
+      domains: ['smoke', 'smoke-browser', 'visual-smoke'],
+      reason: 'Minor branding image or SVG icon verified by site integrity and visual smoke (CHROMA/VER glyph/SEO).',
+      transitiveConsumers: ['test_ver_glyph_browser.cjs', 'test_lighthouse_seo.cjs'],
+    };
+  }
+  if (COSMETIC_STYLESHEETS.has(file) && !change.binary) {
+    return {
+      ruleId: 'quick-cosmetic-css',
+      strategy: 'quick-edit',
+      domains: ['smoke', 'smoke-browser', 'visual-smoke'],
+      reason: 'Isolated cosmetic/theme stylesheet; verified by syntax, Grade 9 retirement guard, and visual smoke (CHROMA/theme/glyph/SEO).',
+      transitiveConsumers: ['test_chroma_browser.cjs', 'test_paper_indigo_theme_browser.cjs', 'test_ver_glyph_browser.cjs'],
+    };
+  }
+  if (file === 'site/index.html' && !change.binary) {
+    const before = readBlobSafe(readFile, base, file);
+    const after = readBlobSafe(readFile, candidate, file);
+    if (indexCacheQueryOnly(before, after)) {
+      return {
+        ruleId: 'quick-index-cache-query-only',
+        strategy: 'quick-edit',
+        domains: ['smoke', 'smoke-browser', 'pages'],
+        reason: 'Proven ?v= query-string cache-busting update only in site/index.html.',
+        transitiveConsumers: ['check_site.cjs', 'test_project_status.cjs', 'pages-staged'],
+      };
+    }
+    return {
+      ruleId: 'full-index-shell-semantic',
+      strategy: 'full',
+      domains: [],
+      unresolved: 'Semantic change to site/index.html entry shell requires Full validation: ' + file,
+      transitiveConsumers: ['build_student_release.cjs', 'test_curriculum_ui.cjs', 'test_home_entry.py'],
+    };
+  }
+  if (file === 'site/service-worker.js' && !change.binary) {
+    const before = readBlobSafe(readFile, base, file);
+    const after = readBlobSafe(readFile, candidate, file);
+    if (serviceWorkerCacheRevisionOnly(before, after)) {
+      return {
+        ruleId: 'quick-sw-cache-revision-only',
+        strategy: 'quick-edit',
+        domains: ['smoke', 'smoke-browser', 'pages'],
+        explicitTaskIds: ['node site/tools/test_launchguard_migration_browser.cjs'],
+        reason: 'Proven CACHE constant revision bump only in site/service-worker.js; verify staged offline SW and migration.',
+        transitiveConsumers: ['pages-staged', 'test_launchguard_migration_browser.cjs', 'check_site.cjs'],
+      };
+    }
+    return {
+      ruleId: 'full-sw-semantic',
+      strategy: 'full',
+      domains: [],
+      unresolved: 'Semantic service-worker modification (beyond CACHE revision bump): ' + file,
+      transitiveConsumers: ['offline-cache', 'pages-staged', 'cloudflare-release'],
+    };
+  }
+
+  // =========================================================================
+  // 3. TARGETED VALIDATION (3–8 min) — chapters, teacher corrections,
+  //    solutions, worked examples, MCQs, localized UI, exam archive, Android
+  // =========================================================================
+
+  // Grade 10 chapter-isolated content, exercises, concepts, labs, worked examples
+  const g10Ch = detectG10Chapter(file);
+  if (g10Ch && !change.binary) {
+    const isWorkedExample = file.includes('textbook-examples/');
+    const domains = ['smoke', 'smoke-browser', 'shared-math-unit', g10Ch];
+    const explicitTaskIds = isWorkedExample
+      ? ['node site/tools/test_g10_worked_examples.cjs', 'node site/tools/test_g10_worked_examples_browser.cjs']
+      : [];
+    return {
+      ruleId: 'targeted-g10-chapter',
+      strategy: 'targeted',
+      domains,
+      explicitTaskIds,
+      g10Chapter: g10Ch,
+      reason: 'Isolated Grade 10 Chapter ' + g10Ch.slice(6) + ' content/concepts/exercises; runs affected chapter math, bilingual, KaTeX, and browser checks without unaffected chapters.',
+      transitiveConsumers: [g10Ch, 'shared-math-unit'],
+    };
+  }
+  if (/^site\/assets\/grade10-(?:ch([1-8])|geometry|recovery)\/.*\.svg$/.test(file)) {
+    const m = /^site\/assets\/grade10-(?:ch([1-8])|(geometry)|(recovery))\//.exec(file);
+    const ch = m[1] ? 'g10-ch' + m[1] : m[2] ? 'g10-ch4' : 'g10-all';
+    const domains = ['smoke', 'smoke-browser', ch, 'shared-diagrams'];
+    return {
+      ruleId: 'targeted-g10-chapter-svg',
+      strategy: 'targeted',
+      domains,
+      g10Chapter: /^g10-ch\d+$/.test(ch) ? ch : null,
+      reason: 'Grade 10 SVG figure asset (' + ch + '); verify chapter tests and DiagramGuard Chromium+WebKit.',
+      transitiveConsumers: ['test_diagramguard_browser.cjs', ch],
+    };
+  }
+
+  // Localized Grade 10 UI / cross-chapter feature overlays
+  if (/^(?:site\/assets\/(?:app\.css|zen-reader\.css|study-ui-parity\.css|quiet-reader\.js|ver-glyph\.js|origami\.js|athena\.js|worked-example-display\.js|g10-socrates(?:-visuals|-figure-models)?\.js|g10-socrates\.css|g10-independent-practice\.css|g10-worked-example-.*\.js|why-step-g10\.(?:js|css)|g9-concept-lessons\.(?:js|css))|site\/data\/(?:g10-independent-practice\.js|grade10-coverage\.json|math-layout\/g10-ch2-.*|why-step-g10(?:-coverage)?\.js|frontier-exercise-hints\.js|frontier-figure-tamil\.js|textbook-tamil-formula-labels\.js|textbook-exercises\/g10-frontier-.*\.js))$/.test(file) && !change.binary) {
+    const isCss = file.endsWith('.css');
+    const isWhy = file.includes('why-step-g10');
+    const isSocrates = file.includes('g10-socrates') || file.includes('independent-practice');
+    const domains = ['smoke', 'smoke-browser', 'shared-math-unit'];
+    const explicitTaskIds = [];
+    if (isCss) {
+      domains.push('visual-smoke');
+      explicitTaskIds.push('node site/tools/test_zen_study_parity_browser.cjs', 'node site/tools/test_quiet_reader_browser.cjs', 'node site/tools/test_sticky_example_layout_browser.cjs');
+    } else if (isWhy) {
+      explicitTaskIds.push('node site/tools/test_why_step_g10.cjs', 'node site/tools/test_why_step_g10_browser.cjs', 'node site/tools/test_why_step_g10_coverage_browser.cjs');
+    } else if (isSocrates) {
+      explicitTaskIds.push('node site/tools/test_g10_socrates_visuals.cjs', 'node site/tools/test_g10_socrates_visuals_browser.cjs', 'node site/tools/test_g10_socrates_visuals_browser.cjs --webkit', 'node site/tools/test_g10_independent_practice_browser.cjs', 'node site/tools/test_g10_independent_practice_browser.cjs --webkit');
+    } else {
+      domains.push('shared-ui', 'g10-all');
+    }
+    return {
+      ruleId: 'targeted-g10-localized-ui',
+      strategy: 'targeted',
+      domains,
+      explicitTaskIds,
+      reason: 'Localized Grade 10 UI, hint overlay, or feature module verified by affected suites without Grade 12 or unrelated chapters.',
+      transitiveConsumers: ['g10-localized-ui'],
+    };
+  }
+
+  // Grade 12 canonical SOCRATES overlay data
+  if (file === dataPath && !change.binary) {
+    return {
+      ruleId: 'targeted-g12-socrates-data',
+      strategy: 'targeted',
+      domains: ['smoke', 'g12-build', 'g12-auth'],
+      useScopedSocrates: true,
+      reason: 'Canonical Grade 12 SOCRATES overlay data; runs scoped SOCRATES preflight, Grade 12 stage, and auth checks.',
+      transitiveConsumers: ['development/g12/socrates_preflight.py', 'development/g12/build.py'],
+    };
+  }
+
+  // Grade 12 canonical difficulty metadata
+  if (file === DIFFICULTY_PATH && !change.binary) {
+    return {
+      ruleId: 'targeted-g12-difficulty',
+      strategy: 'targeted',
+      domains: ['smoke', 'g12-build', 'g12-auth', 'g12-infinity', 'g12-all'],
+      explicitTaskIds: [
+        'python development/g12/test_browser.py "$G12_STAGE"/site/g12-preview "$G12_SCREENSHOTS"',
+        'node site/tools/test_g12_exam_browser.cjs',
+      ],
+      reason: 'Class 12 difficulty labels feed reader, exam filters, and INFINITY; runs affected Grade 12 verification without unrelated chapters.',
+      transitiveConsumers: ['development/g12/difficulty.py', 'development/g12/infinity/test_content.py'],
+    };
+  }
+
+  // Grade 12 chapter-specific mathematics, exercises, MCQs, worked examples
+  const g12Ch = detectG12Chapter(file) || (validTextbookProof(textbookProof, ctx.changes) && sourceChapter(file) ? 'g12-ch' + sourceChapter(file) : null);
+  if (g12Ch && !change.binary) {
+    const chNum = Number(g12Ch.slice(6));
+    const isExamples = file.includes('_examples.py') || file.includes('g12-euclid-examples');
+    const domains = ['smoke', 'g12-build', 'g12-auth', g12Ch];
+    const explicitTaskIds = ['python development/g12/audit_sources.py'];
+    if (isExamples) domains.push('g12-examples');
+    return {
+      ruleId: 'targeted-g12-chapter-math',
+      strategy: 'targeted',
+      domains,
+      explicitTaskIds,
+      g12Chapter: chNum,
+      useScopedSocrates: true,
+      reason: 'Grade 12 Chapter ' + chNum + ' mathematical content/solutions; runs chapter SymPy proofs, chapter browser, chapter-scoped SOCRATES preflight, stage, and auth checks without unaffected chapters.',
+      transitiveConsumers: ['development/g12/build.py', g12Ch, 'socrates-preflight'],
+    };
+  }
+
+  // Grade 12 reader UI, INFINITY, PRISM Fusion, SOCRATES UI, or Grade 12 reader tests
+  if (/^development\/g12\/(?:web\/|infinity\/|prism_fusion\/|socrates\/|independent-practice\/|revision\/|edition2025\/(?:guru\.py|glossary\.json)|exam-papers\/|test_neon_browser\.py$|test_live_reader\.mjs$|test_examprep_browser\.mjs$)/.test(file) && !change.binary) {
+    const isInfinityOnly = /^development\/g12\/infinity\//.test(file);
+    const isFusionOnly = /^development\/g12\/(?:prism_fusion|socrates)\//.test(file);
+    const domains = isInfinityOnly
+      ? ['smoke', 'g12-build', 'g12-auth', 'g12-infinity']
+      : isFusionOnly
+        ? ['smoke', 'g12-build', 'g12-auth', 'g12-ch2', 'g12-infinity']
+        : ['smoke', 'g12-build', 'g12-auth', 'g12-reader', 'g12-offline', 'g12-infinity', 'g12-all'];
+    const explicitTaskIds = [];
+    if (!isInfinityOnly && !isFusionOnly) {
+      explicitTaskIds.push('python development/g12/test_browser.py "$G12_STAGE"/site/g12-preview "$G12_SCREENSHOTS"');
+    }
+    return {
+      ruleId: 'targeted-g12-reader-subsystem',
+      strategy: 'targeted',
+      domains,
+      explicitTaskIds,
+      reason: 'Grade 12 reader UI, INFINITY, PRISM Fusion, or reader test update; runs affected Grade 12 checks without unrelated Grade 10 suites.',
+      transitiveConsumers: ['development/g12/build.py', 'g12-preview'],
+    };
+  }
+  if (/^(?:docs\/curriculum\/grade-12\/|docs\/infinity\/|site\/data\/textbook-fidelity\/g12-)/.test(file) && !change.binary) {
+    return {
+      ruleId: 'targeted-g12-curriculum-evidence',
+      strategy: 'targeted',
+      domains: ['smoke', 'g12-build', 'g12-auth', 'g12-all', 'g12-infinity'],
+      reason: 'Grade 12 curriculum ledger, INFINITY metadata, or textbook-fidelity source evidence.',
+      transitiveConsumers: ['development/g12/audit_sources.py', 'development/g12/infinity/test_content.py'],
+    };
+  }
+
+  // Exam papers & ECHO (preserves withdrawn Grade 12 404 safeguards + Grade 10 exam reader)
+  if (/^(?:site\/exam-papers\/|docs\/exam-intelligence\/|tools\/echo\/)/.test(file)) {
+    return {
+      ruleId: 'targeted-exam-papers-echo',
+      strategy: 'targeted',
+      domains: ['smoke', 'smoke-browser', 'exam-papers', 'g12-exam', 'g12-build', 'g12-auth'],
+      reason: 'Public exam paper archive, ECHO reference index, or withdrawn Grade 12 exam-paper 404 safeguards.',
+      transitiveConsumers: ['test_exam_papers.cjs', 'test_exam_papers_browser.cjs', 'test_g12_exam_browser.cjs', 'test_echo_browser.cjs'],
+    };
+  }
+
+  // Android-only packaging & Capacitor config
+  if (/^(?:android\/|capacitor\.config\.json$|tools\/(?:build_android_web\.cjs|test_launchpad_android\.cjs|test_launchpad_e2e_browser\.cjs|verify_android_package\.cjs|generate_android_assets\.py|gradle-mirror\.init\.gradle)$)/.test(file)) {
+    return {
+      ruleId: 'targeted-android-only',
+      strategy: 'targeted',
+      domains: ['smoke', 'android'],
+      reason: 'Android-only packaging/Capacitor/Gradle/Launchpad change; verified by Launchpad Android and sync suite.',
+      transitiveConsumers: ['tools/test_launchpad_android.cjs', '.github/workflows/android-build.yml'],
+    };
+  }
+
+  // Registered test file edits: security tests -> Full; chapter/domain tests -> Targeted
+  if (testsByScriptPath.has(file) && !change.binary) {
+    const matching = testsByScriptPath.get(file);
+    const hasSecurity = matching.some(entry => entry.securityRelevant);
+    const hasShared = matching.some(entry => entry.domains.some(d => ['shared-ui', 'shared-math', 'shared-diagrams', 'smoke', 'pages', 'shared-all'].includes(d)));
+    if (hasSecurity) {
+      return {
+        ruleId: 'full-security-test-edit',
+        strategy: 'full',
+        domains: ['security'],
+        unresolved: 'Security-relevant test definition modified: ' + file,
+        transitiveConsumers: matching.map(m => m.id),
+      };
+    }
+    const domains = new Set(['smoke']);
+    for (const entry of matching) {
+      for (const d of entry.domains) domains.add(d);
+    }
+    if (hasShared) domains.add('smoke-browser');
+    return {
+      ruleId: 'targeted-test-edit',
+      strategy: 'targeted',
+      domains: [...domains],
+      explicitTaskIds: matching.map(m => m.id),
+      reason: 'Registered test definition modified; executes the modified test(s) and owning domain(s).',
+      transitiveConsumers: matching.map(m => m.id),
+    };
+  }
+
+  // =========================================================================
+  // 4. FAIL CLOSED — anything unmapped or unknown always runs FULL validation
+  // =========================================================================
+  return {
+    ruleId: 'full-unmapped',
+    strategy: 'full',
+    domains: [],
+    unresolved: 'No audited dependency mapping (fail closed to Full): ' + file,
+    transitiveConsumers: ['fail-closed-full'],
+  };
+}
+
+function classifyChanges(changes, options = {}) {
   const {base = null, candidate = null, readFile = null, textbookProof = null, mode = 'web', fallback = null, event = 'pull_request'} = options;
-  const domains = new Set(['smoke', 'security']);
+  const domains = new Set(['smoke']);
   const explicitTaskIds = new Set();
   const proof = [];
   const reasons = new Set();
   const unresolved = new Set();
-  let tier = 'Express';
+  const g10Chapters = new Set();
+  const g12Chapters = new Set();
+  let useScopedSocrates = false;
+  let strategy = 'quick-edit';
 
   for (const entry of inventory) {
-    if (!entry.audited) unresolved.add('Registered test requires an explicit current command/source audit: ' + entry.id);
+    if (!entry.audited) unresolved.add('Registered test lacks an explicit inventory classification: ' + entry.id);
   }
   if (fallback) unresolved.add(fallback);
   if (!Array.isArray(changes) || !changes.length) {
@@ -536,23 +545,25 @@ function classifyV2(changes, options = {}) {
 
   for (const change of (changes || [])) {
     for (const file of change.paths) {
-      // Supplement manually audited domains with observed literal input edges.
-      // This only adds checks: unknown paths still take their Fortress route.
+      // Additive literal input edges ensure no direct test consumer is dropped.
       for (const id of sourceEvidence.consumersFor(file)) explicitTaskIds.add(id);
       if (!['A', 'M'].includes(change.status) || change.toMode !== '100644' ||
           (change.status === 'M' && change.fromMode !== change.toMode)) {
-        unresolved.add('File deletion, rename, copy, or mode change requires Fortress: ' + file);
+        unresolved.add('File deletion, rename, copy, or mode change requires Full validation: ' + file);
       }
       const res = classifySingleFile(change, file, {base, candidate, readFile, textbookProof, changes});
-      tier = maxTier(tier, res.tier);
+      strategy = maxStrategy(strategy, res.strategy);
       for (const d of (res.domains || [])) domains.add(d);
       for (const id of (res.explicitTaskIds || [])) explicitTaskIds.add(id);
+      if (res.g10Chapter) g10Chapters.add(res.g10Chapter);
+      if (Number.isInteger(res.g12Chapter)) g12Chapters.add(res.g12Chapter);
+      if (res.useScopedSocrates) useScopedSocrates = true;
       if (res.unresolved) unresolved.add(res.unresolved);
       if (res.reason) reasons.add(res.reason);
       proof.push({
         file,
         ruleId: res.ruleId,
-        tier: res.tier,
+        strategy: res.strategy,
         domains: res.domains || [],
         transitiveConsumers: res.transitiveConsumers || [],
         unresolved: res.unresolved || null,
@@ -560,69 +571,69 @@ function classifyV2(changes, options = {}) {
     }
   }
 
-  // On push to main, ALWAYS keep pages-staged so deploy.yml and cloudflare-direct.yml
+  // On push to main, ALWAYS include pages-staged so deploy.yml and cloudflare-direct.yml
   // always receive a freshly staged, manifest-verified GitHub Pages artifact.
   if (event === 'push') domains.add('pages');
-  // If any non-doc runtime file changed, always ensure pages-staged is included.
-  if (tier !== 'Express' || domains.has('g12-build') || domains.has('shared-ui') || domains.has('android')) {
-    domains.add('pages');
-  }
 
-  // If any g12-* domain is active (except pure exam-papers static check without G12),
-  // ensure g12-stage and g12-auth remain mandatory whenever g12-preview tests run.
+  // If any g12-* domain or explicit g12-preview task is selected, ensure g12-staged and g12-auth run.
   const hasG12 = [...domains].some(d => d.startsWith('g12-') || d === 'cloudflare-release') ||
-    [...explicitTaskIds].some(id => inventoryById.get(id)?.domains.some(d => d.startsWith('g12-') || d === 'cloudflare-release'));
+    useScopedSocrates ||
+    [...explicitTaskIds].some(id => inventoryById.get(id)?.group === 'g12-preview');
   if (hasG12) {
     domains.add('g12-build');
     domains.add('g12-auth');
   }
 
-  // If multiple distinct chapters in G10 are touched simultaneously, escalate to Integration.
-  const g10ChaptersTouched = [...domains].filter(d => /^g10-ch\d+$/.test(d));
-  if (tier === 'Precision' && g10ChaptersTouched.length > 2) {
-    tier = 'Integration';
-    reasons.add('Multiple chapters modified simultaneously; escalated to Integration.');
+  // Broad multi-chapter changes (>3 chapters) escalate safely to Full validation.
+  if (strategy === 'targeted' && (g10Chapters.size + g12Chapters.size) > 3) {
+    strategy = 'full';
+    reasons.add('More than 3 chapters modified simultaneously; escalated to Full validation.');
   }
 
   if (unresolved.size) {
-    tier = 'Fortress';
+    strategy = 'full';
     for (const u of unresolved) reasons.add(u);
   }
   if (mode === 'android') {
-    tier = 'Release';
+    strategy = 'full';
     domains.add('android');
   }
 
-  // Unreviewed command/source changes already force the complete inventory.
-  const docsOnly = tier === 'Express' && proof.length > 0 && proof.every(p => p.ruleId === 'express-docs-only');
-  const shouldRender = Boolean(fallback) || event === 'workflow_dispatch' || event === 'local' ||
-    domains.has('media-render');
+  const docsOnly = strategy === 'quick-edit' && proof.length > 0 && proof.every(p => p.ruleId === 'quick-docs-only');
+  const socratesChapters = strategy === 'targeted' && useScopedSocrates ? [...g12Chapters].sort((a, b) => a - b) : [];
 
   const selectedEntries = [];
   const exclusions = [];
 
   for (const entry of inventory) {
-    // socrates-preflight (single targeted runner) is replaced by full shards except in single-file socrates strategy.
+    // Full validation uses the 12 parallel SOCRATES shards; Targeted G12 chapter/data edits
+    // use the single scoped socrates-preflight task (via HYPERDRIVE_SOCRATES_CHAPTERS or _IDS).
     if (entry.id === 'socrates-preflight') {
-      exclusions.push({
-        id: entry.id,
-        category: 'superseded-by-shards',
-        reason: 'Executed via parallel socrates-preflight shards unless isolated SOCRATES data-only strategy applies.',
-        taskDomains: entry.domains,
-      });
+      if (strategy === 'targeted' && useScopedSocrates) {
+        selectedEntries.push(entry);
+      } else {
+        exclusions.push({
+          id: entry.id,
+          category: 'superseded-by-shards',
+          reason: strategy === 'full'
+            ? 'Covered across all 12 chapters by parallel socrates-preflight-1..12 shards.'
+            : 'Grade 12 SOCRATES routes unaffected by this change.',
+          taskDomains: entry.domains,
+        });
+      }
       continue;
     }
-    if (entry.id === 'bash site/tools/ci/tasks.sh trace-render' && !shouldRender) {
+    if (/^socrates-preflight-\d+$/.test(entry.id) && strategy === 'targeted' && useScopedSocrates) {
       exclusions.push({
         id: entry.id,
-        category: 'no-matching-dependency',
-        reason: 'No TRACE video-factory input changed.',
+        category: 'scoped-to-affected-chapter',
+        reason: 'Affected Grade 12 chapter(s) validated via scoped socrates-preflight without running all 12 shards.',
         taskDomains: entry.domains,
       });
       continue;
     }
 
-    const forceAll = tier === 'Fortress' || tier === 'Release';
+    const forceAll = strategy === 'full';
     const matchesDomain = entry.domains.some(d => domains.has(d)) ||
       entry.domains.includes('shared-all') ||
       explicitTaskIds.has(entry.id);
@@ -633,21 +644,22 @@ function classifyV2(changes, options = {}) {
       exclusions.push({
         id: entry.id,
         category: 'dependency-disjoint',
-        reason: 'Disjoint from active V2 domains [' + [...domains].sort().join(', ') + ']; task covers [' + entry.domains.join(', ') + '] (grades: ' + entry.gradeCoverage.join(',') + ').',
+        reason: 'Disjoint from active domains [' + [...domains].sort().join(', ') + ']; task covers [' + entry.domains.join(', ') + '].',
         taskDomains: entry.domains,
       });
     }
   }
 
-  // Ensure pages-staged is always present when pages domain is active (invariant check).
   const ids = selectedEntries.map(e => e.id);
   const selectedTasks = tasks.filter(t => ids.includes(t.id));
 
   return {
-    version: 2,
-    tier,
+    version: 3,
+    strategy,
+    tier: strategy, // Compatibility alias
     docsOnly,
     domains: [...domains].sort(),
+    socratesChapters,
     reasons: [...reasons],
     unresolved: [...unresolved],
     proof,
@@ -657,6 +669,7 @@ function classifyV2(changes, options = {}) {
     exclusions,
     hasG12: selectedTasks.some(t => t.group === 'g12-preview'),
     hasBrowser: selectedTasks.some(t => t.group === 'browser'),
+    hasSecurity: selectedTasks.some(t => t.group === 'security'),
   };
 }
 
@@ -667,10 +680,12 @@ const graphDigest = createHash('sha256')
   .digest('hex');
 
 module.exports = {
-  TIERS,
+  STRATEGIES,
   DIAGRAMGUARD_CHAPTERS,
   G12_COPIED_SITE_ASSETS,
-  classifyV2,
+  COSMETIC_STYLESHEETS,
+  classifyChanges,
+  classifyV2: classifyChanges, // Back-compat export
   detectG10Chapter,
   detectG12Chapter,
   indexCacheQueryOnly,

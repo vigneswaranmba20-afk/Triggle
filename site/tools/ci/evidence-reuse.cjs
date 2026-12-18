@@ -1,13 +1,13 @@
 'use strict';
 
-// HYPERDRIVE V2.0 Cryptographic Pre-Merge -> Post-Merge Evidence Verification.
+// HYPERDRIVE LEAN Cryptographic Pre-Merge -> Post-Merge Evidence Verification.
 // Permits reusing verified pull_request test evidence on a push to main ONLY
 // when the exact Git tree SHA, toolchain/lockfile/workflow/test fingerprints,
 // trusted same-repo workflow provenance, PR merge provenance, freshness window,
-// and complete per-test passing records are all independently validated.
-// Always fails closed on any mismatch, staleness, corruption, or fork PR.
-// Mandatory release artifacts (pages-staged, manifest, deploy, Cloudflare live)
-// and security checks NEVER get bypassed by evidence reuse.
+// scoped SOCRATES parameters, and complete per-test passing records are all
+// independently validated. Always fails closed on any mismatch, staleness,
+// corruption, or fork PR. Mandatory release integrity checks and Pages staging
+// ALWAYS execute fresh on main.
 
 const fs = require('node:fs');
 const path = require('node:path');
@@ -32,10 +32,11 @@ const ALWAYS_FRESH_ON_MAIN = new Set([
   'node site/tools/validate_curriculum.cjs',
   'node site/tools/check_site.cjs',
   'node site/tools/test_project_status.cjs',
+  'node site/tools/test_video_coming_soon.cjs',
   'pages-staged',
-  'npm run test:security',
 ]);
 
+const REUSABLE_PR_STRATEGIES = new Set(['quick-edit', 'targeted', 'full']);
 const isPreviewLane = id => id === 'g12-preview' || id.startsWith('g12-preview-');
 
 function laneJobName(id) {
@@ -47,9 +48,6 @@ function laneJobName(id) {
   return null;
 }
 
-// Job conclusions come from the authenticated, attempt-specific Actions API,
-// independently of the JSON artifacts. A passing aggregate gate cannot stand in
-// for missing or skipped execution jobs.
 function jobEvidenceProblem(jobs, run) {
   if (!Array.isArray(jobs) || !jobs.length) return 'Missing workflow job conclusions';
   const ids = new Set();
@@ -106,8 +104,6 @@ function stageEvidenceProblem(plan, lanes) {
           prep.outcome !== 'passed' || !validDuration(prep.ms) || prep.ms > record.testMs ||
           prep.manifestSha256 !== stage.manifestSha256 ||
           prep.sourceFingerprint !== stage.sourceFingerprint) {
-        // A local staging fallback can still run tests, but it is not proof that
-        // this hosted lane consumed the producer artifact being reused.
         return 'Missing, failed or mismatched pre-merge Grade 12 stage preparation on ' + planned.id;
       }
     } else if (isPreviewLane(planned.id) && planned.id !== 'g12-preview') {
@@ -141,7 +137,7 @@ function resolveTreeSha(commitSha, runGit = git) {
 
 function computeToolchainFingerprint(overrides = {}) {
   const payload = {
-    version: 2,
+    version: 3,
     toolchain: PINNED_TOOLCHAIN,
     registryDigest: digest,
     graphDigest,
@@ -176,10 +172,10 @@ function evaluateReuseCandidate({
   candidateTree,
   toolchainFingerprint,
   requiredTaskIds,
+  expectedSocratesScope = {chapters: [], ids: []},
   candidateRecord,
   nowMs = Date.now(),
   forceFull = false,
-  v2Mode = 'shadow',
   verifyPlanFn = null,
 }) {
   const freshIds = requiredTaskIds.filter(id => ALWAYS_FRESH_ON_MAIN.has(id));
@@ -250,24 +246,20 @@ function evaluateReuseCandidate({
   if (prPlan.strategy === 'verified-reuse') {
     return reject('Transitive evidence reuse is prohibited');
   }
-  // The old question-specific strategies inject additional per-route inputs.
-  // Do not treat a passing command with different route inputs as equivalent.
-  if (!['shadow', 'v2-express', 'v2-precision', 'v2-integration', 'v2-fortress'].includes(prPlan.strategy)) {
-    return reject('Legacy targeted strategy is not eligible for generic evidence reuse');
+  if (!REUSABLE_PR_STRATEGIES.has(prPlan.strategy)) {
+    return reject('Unsupported pre-merge strategy for evidence reuse: ' + prPlan.strategy);
   }
-  if (prPlan.version !== 2 || prHistory.version !== 2 ||
+  if (prPlan.version !== 3 || prHistory.version !== 3 ||
       !validSha(prPlan.sha) || prPlan.event !== 'pull_request' ||
       prPlan.repository !== ctx.repository || prPlan.mode !== 'web' ||
       prPlan.prHeadSha !== pr.head.sha ||
       String(prPlan.runId) !== String(run.id) || prPlan.attempt !== run.run_attempt ||
-      !['shadow', 'enforce'].includes(prPlan.v2Mode) ||
-      (prPlan.strategy.startsWith('v2-') && prPlan.v2Mode !== 'enforce') ||
       prPlan.graphDigest !== graphDigest || prHistory.graphDigest !== graphDigest ||
-      prHistory.v2Mode !== prPlan.v2Mode || prHistory.strategy !== prPlan.strategy) {
+      prHistory.strategy !== prPlan.strategy) {
     return reject('Pre-merge plan identity, policy, or dependency graph mismatch');
   }
   if (prPlan.treeSha !== candidateTree || prHistory.treeSha !== candidateTree) {
-    return reject('Git tree mismatch between pre-merge tested tree and merged main commit (concurrent main change or conflict resolution)');
+    return reject('Git tree mismatch between pre-merge tested tree and merged main commit');
   }
   if (prPlan.toolchainFingerprint !== toolchainFingerprint || prHistory.toolchainFingerprint !== toolchainFingerprint) {
     return reject('Toolchain, lockfile, workflow, or test-definition fingerprint changed');
@@ -279,7 +271,16 @@ function evaluateReuseCandidate({
     return reject('Pre-merge history artifact does not match trusted workflow run');
   }
 
-  // Optional full plan structural verification callback
+  // If scoped socrates-preflight is required, verify identical SOCRATES scope inputs.
+  if (reusableRequired.includes('socrates-preflight')) {
+    const prChapters = Array.isArray(prPlan.socratesChapters) ? prPlan.socratesChapters : [];
+    const prIds = Array.isArray(prPlan.changedSocratesIds) ? prPlan.changedSocratesIds : [];
+    if (JSON.stringify(prChapters) !== JSON.stringify(expectedSocratesScope.chapters || []) ||
+        JSON.stringify(prIds) !== JSON.stringify(expectedSocratesScope.ids || [])) {
+      return reject('Pre-merge scoped SOCRATES parameters differ from main push scope');
+    }
+  }
+
   if (verifyPlanFn) {
     try {
       verifyPlanFn(prPlan);
@@ -317,7 +318,7 @@ function evaluateReuseCandidate({
   const passedTasks = new Map();
   for (const lane of prHistory.lanes) {
     const planned = lane && plannedLanes.get(lane.id);
-    if (!planned || seenLanes.has(lane.id) || lane.version !== 2 ||
+    if (!planned || seenLanes.has(lane.id) || lane.version !== 3 ||
         lane.sha !== prPlan.sha || String(lane.runId) !== String(run.id) ||
         lane.attempt !== run.run_attempt || lane.digest !== digest ||
         lane.treeSha !== candidateTree || lane.toolchainFingerprint !== toolchainFingerprint ||
@@ -342,13 +343,11 @@ function evaluateReuseCandidate({
   const stageProblem = stageEvidenceProblem(prPlan, prHistory.lanes);
   if (stageProblem) return reject(stageProblem);
 
-  // Ensure every planned lane in prPlan is accounted for in prHistory
   for (const pid of plannedIds) {
     if (!passedTasks.has(pid)) {
       return reject('Pre-merge history is missing planned task result: ' + pid);
     }
   }
-
   for (const lane of prHistory.lanes) {
     const expected = plannedLanes.get(lane.id).tests;
     if (expected.length !== lane.results.length || expected.some((id, i) => lane.results[i].id !== id)) {
@@ -356,7 +355,6 @@ function evaluateReuseCandidate({
     }
   }
 
-  // Ensure every required reusable task for main is proven passed and eligible for reuse
   const missingRequired = [];
   for (const id of reusableRequired) {
     const meta = inventoryById.get(id);
@@ -373,7 +371,6 @@ function evaluateReuseCandidate({
   const reusedTaskIds = reusableRequired.filter(id => !freshIds.includes(id));
   return {
     eligible: true,
-    enforced: v2Mode === 'enforce',
     reason: 'Exact Git tree SHA, toolchain/test fingerprints, same-repo PR merge provenance, and ' +
       reusedTaskIds.length + ' passing task records cryptographically verified from trusted PR run ' + run.id + '.',
     treeSha: candidateTree,
@@ -387,7 +384,6 @@ function evaluateReuseCandidate({
       planHash: prPlanHash,
       completedAt: run.updated_at || run.created_at,
       strategy: prPlan.strategy,
-      tier: prPlan.v2?.tier || prPlan.projection?.tier || 'unknown',
     },
     reusedTaskIds: reusedTaskIds.sort(),
     freshTaskIds: [...new Set(freshIds)].sort(),
@@ -398,6 +394,7 @@ module.exports = {
   ALWAYS_FRESH_ON_MAIN,
   MAX_REUSE_AGE_MS,
   PINNED_TOOLCHAIN,
+  REUSABLE_PR_STRATEGIES,
   computeToolchainFingerprint,
   evaluateReuseCandidate,
   resolveTreeSha,

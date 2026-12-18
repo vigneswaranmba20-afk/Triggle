@@ -371,6 +371,7 @@ def browser_checks(build, ids, workers, screenshots):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--exercise", action="append", help="Canonical exercise or examples-N group")
+    parser.add_argument("--chapter", type=int, action="append", help="Canonical Grade 12 chapter number (1-12)")
     parser.add_argument("--id", action="append", help="Canonical question ID")
     parser.add_argument("--workers", type=int, choices=(1,2,3), default=3)
     parser.add_argument("--syntax-only", action="store_true")
@@ -389,13 +390,27 @@ def main():
     data = load_data(HERE/"web"/ASSET)
     command("node", "-e", "const fs=require('node:fs'); const scope=require('../../site/tools/ci/socrates-scope.cjs');"
             "scope.dataDocument(fs.readFileSync('web/socrates-ch6-data.js','utf8'));")
+    planned = []
+    planned_chapters = []
     if args.from_plan:
-        assert not args.exercise and not args.id, "Do not override mandatory plan scope"
+        assert not args.exercise and not args.id and not args.chapter, "Do not override mandatory plan scope"
         planned = json.loads(os.environ.get("HYPERDRIVE_SOCRATES_IDS", "[]"))
+        planned_chapters = json.loads(os.environ.get("HYPERDRIVE_SOCRATES_CHAPTERS", "[]"))
         assert isinstance(planned,list) and len(planned)==len(set(planned)), "Invalid planned routes"
-        ids = planned or sorted(data)
+        assert isinstance(planned_chapters,list) and all(isinstance(c,int) and 1 <= c <= 12 for c in planned_chapters), "Invalid planned chapters"
+        if planned:
+            ids = planned
+        elif planned_chapters:
+            chapter_set = set(planned_chapters)
+            ids = sorted(rid for rid in data if registry[rid]["chapter"] in chapter_set)
+        else:
+            ids = sorted(data)
     elif args.id:
         ids = args.id
+    elif args.chapter:
+        chapter_set = set(args.chapter)
+        assert all(1 <= c <= 12 for c in chapter_set), "Invalid chapter number"
+        ids = sorted(rid for rid in data if registry[rid]["chapter"] in chapter_set)
     elif args.exercise:
         ids = sorted(rid for rid in data if any(
             group==("examples-"+str(registry[rid]["chapter"]) if registry[rid]["example"] else registry[rid]["exercise"])
@@ -403,7 +418,7 @@ def main():
     else:
         ids = sorted(data)
     if args.shard:
-        assert args.from_plan and not planned, "Only the full CI inventory can be partitioned"
+        assert args.from_plan and not planned and not planned_chapters, "Only the full CI inventory can be partitioned"
         index, count = map(int, args.shard.split("/"))
         assert 1 <= index <= count <= len(ids), "Invalid SOCRATES shard"
         start_index = len(ids) * (index - 1) // count

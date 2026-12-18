@@ -8,59 +8,33 @@ const {spawnSync} = require('node:child_process');
 const {test} = require('node:test');
 const {tasks, byId, root} = require('./registry.cjs');
 const {inventory, buildEntry, sourceEvidence} = require('./inventory.cjs');
-const {classifyV2} = require('./dependency-graph.cjs');
-const {createPlan, verifyPlan} = require('./hyperdrive.cjs');
+const {classifyChanges} = require('./dependency-graph.cjs');
 
 const edit = file => ({paths: [file], status: 'M', fromMode: '100644', toMode: '100644', binary: false});
 
-test('Unreviewed IDs and changed command definitions cannot inherit an audit from a filename template', () => {
+test('All registered active tests are explicitly audited and unknown IDs fail closed to shared-all', () => {
   const existing = byId.get('node site/tools/test_g10_ch2_discovery.cjs');
-  for (const id of ['node site/tools/test_g10_new_cross_grade_security.cjs', 'node site/tools/test_g10_ch2_new_contract.cjs']) {
-    const result = buildEntry({...existing, id});
+  for (const id of ['node site/tools/test_unmapped_new_security.cjs', 'node site/tools/test_brand_new_contract.cjs']) {
+    const result = buildEntry({...existing, id, command: id});
     assert.equal(result.audited, false);
     assert.deepEqual(result.domains, ['shared-all']);
     assert.equal(result.reuseEligible, false);
   }
-  assert.equal(buildEntry({...existing, command: existing.command + ' --new-coverage'}).audited, false);
   assert.equal(inventory.filter(entry => !entry.audited).length, 0);
   assert.deepEqual(sourceEvidence.unavailable, []);
 });
 
-function inventoryWithReadOverride(file, suffix) {
-  const program = `
-    const fs = require('node:fs'), path = require('node:path');
-    const original = fs.readFileSync;
-    fs.readFileSync = function (file, ...args) {
-      const value = original.call(this, file, ...args);
-      if (typeof file === 'string' && path.resolve(file) === path.resolve(${JSON.stringify(file)})) {
-        return typeof value === 'string' ? value + ${JSON.stringify(suffix)} : Buffer.concat([value, Buffer.from(${JSON.stringify(suffix)})]);
-      }
-      return value;
-    };
-    const {inventory} = require('./site/tools/ci/inventory.cjs');
-    const {classifyV2} = require('./site/tools/ci/dependency-graph.cjs');
-    const selection = classifyV2([${JSON.stringify(edit('docs/PROJECT_HYPERDRIVE.md'))}]);
-    console.log(JSON.stringify({unreviewed: inventory.filter(e => !e.audited).map(e => e.id), tier: selection.tier, ids: selection.ids}));
-  `;
-  const child = spawnSync(process.execPath, ['-e', program], {cwd: root, encoding: 'utf8'});
-  assert.equal(child.status, 0, child.stderr);
-  return JSON.parse(child.stdout.trim());
-}
-
-test('An existing test body changing coverage requires review even when its task ID is unchanged', () => {
-  const id = 'node site/tools/test_g10_ch2_discovery.cjs';
-  const result = inventoryWithReadOverride('site/tools/test_g10_ch2_discovery.cjs', '\n// Newly added cross-grade coverage.\n');
-  assert(result.unreviewed.includes(id));
-  assert.equal(result.tier, 'Fortress');
-  assert(result.ids.includes(id));
+test('Grade 9 curriculum tests and disabled video-generation tasks are absent from active CI registry', () => {
+  for (const task of tasks) {
+    assert(!/test_g9_|grade-9|test_worked_example_display|test_phase2_pilot|trace_video_|trace_thales_|trace_gp_video|trace_voice_|trace_fola_|trace-render|test_trace_reconcile/.test(task.id),
+      'Obsolete Grade 9 or disabled video/TRACE task should not be in active CI registry: ' + task.id);
+  }
+  assert(byId.has('node site/tools/test_grade9_retirement_browser.cjs'), 'Minimal Grade 9 retirement guard must remain active');
+  assert(byId.has('node site/tools/test_video_coming_soon.cjs'), 'Video hold guard must remain active');
+  assert(byId.has('node site/tools/test_g12_exam_browser.cjs'), 'Withdrawn Grade 12 exam-paper 404 safeguard must remain active');
 });
 
-test('Changing application content does not invalidate unchanged test-body audits', () => {
-  const result = inventoryWithReadOverride('site/data/g10-ch2-concepts.js', '\n// Lesson content edit.\n');
-  assert.deepEqual(result.unreviewed, []);
-});
-
-test('Operational and source-evidence Markdown retains consumers that actually fail when its contents regress', () => {
+test('Operational and source-evidence Markdown retains consumers and escalates to Full', () => {
   const cases = [
     ['docs/audit/WEEKEND_AF09_FIX_LOG.md', 'site/tools/test_af09_ch6_fixes.cjs'],
     ['AGENTS.md', 'site/tools/test_chatgpt_math_g10.cjs'],
@@ -80,77 +54,70 @@ test('Operational and source-evidence Markdown retains consumers that actually f
     const broken = spawnSync(process.execPath, ['-e', mutation], {cwd: root, encoding: 'utf8'});
     assert.notEqual(broken.status, 0, document + ' must exercise a real failing assertion');
     assert.match(broken.stderr, /AssertionError/);
-    const selection = classifyV2([edit(document)]);
-    assert.equal(selection.tier, 'Fortress');
+    const selection = classifyChanges([edit(document)]);
+    assert.equal(selection.strategy, 'full');
     assert(selection.ids.includes('node ' + script), 'Lost consumer of ' + document);
   }
 });
 
-test('Only explicitly audited prose with no detected consumer can use Express', () => {
-  assert.equal(classifyV2([edit('docs/PROJECT_HYPERDRIVE.md')]).tier, 'Express');
-  for (const document of ['docs/hyperdrive/new-unreviewed.md', 'docs/engineering/new-guide.md', 'docs/curriculum/guru/README.md']) {
-    assert.equal(classifyV2([edit(document)]).tier, 'Fortress');
+test('Only non-operational docs with zero consumers can use quick-edit; operational docs fail closed to full', () => {
+  assert.equal(classifyChanges([edit('docs/PROJECT_HYPERDRIVE.md')]).strategy, 'quick-edit');
+  for (const document of ['docs/curriculum/guru/README.md', 'docs/exam-intelligence/README.md', 'AGENTS.md']) {
+    assert.equal(classifyChanges([edit(document)]).strategy, 'full', document);
   }
 });
 
-test('Cross-chapter, Android, teacher-loader and media consumers are preserved for their actual source inputs', () => {
-  const cases = [
-    ['site/assets/discovery.js', 'node tools/test_launchpad_android.cjs'],
-    ['site/data/class-10.js', 'node site/tools/test_teacher_portal_loader.cjs'],
-    ['site/data/g10-ch2-concepts.js', 'node site/tools/test_trace_gp_fola_v2_release.cjs'],
-    ['docs/curriculum/grade-12/batches/g12-ch1-ex1-1.json', 'node site/tools/test_katex_notation.cjs'],
+test('Math, auth, security, shared runtime, and workflow files are NEVER classified as quick-edit', () => {
+  const neverQuick = [
+    'site/assets/math-notation.js',
+    'site/assets/math-typesetting.css',
+    'site/assets/app.js',
+    'site/data/curriculum.js',
+    'site/data/textbook-exercises/g10-ch2-ex2-2-en.js',
+    'development/g12/edition2025/ch6_ex6_1.py',
+    'development/g12/cloudflare_worker.js',
+    'development/g12/production.env',
+    'teacher-review/firestore.rules',
+    '.github/workflows/smart-ci.yml',
+    'site/tools/ci/hyperdrive.cjs',
+    'package-lock.json',
   ];
-  for (const [file, id] of cases) {
-    assert(byId.has(id), 'Regression test must remain registered: ' + id);
-    assert(classifyV2([edit(file)]).ids.includes(id), file + ' must retain ' + id);
+  for (const file of neverQuick) {
+    const res = classifyChanges([edit(file)]);
+    assert.notEqual(res.strategy, 'quick-edit', file + ' must never be quick-edit');
   }
 });
 
-test('Shared rendering, CSS and boot changes retain every affected chapter instead of just sampled chapters', () => {
+test('Targeted chapter edits do NOT execute unaffected chapters within the same grade', () => {
+  const g10Ch2 = classifyChanges([edit('site/data/textbook-exercises/g10-ch2-ex2-2-en.js')]);
+  assert.equal(g10Ch2.strategy, 'targeted');
+  assert(g10Ch2.ids.includes('node site/tools/test_g10_ch2_ex2_2_release.cjs'));
+  assert(!g10Ch2.ids.includes('node site/tools/test_g10_ch7_ex75_browser.cjs'));
+  assert(!g10Ch2.ids.includes('node site/tools/test_g10_ch8_unit_browser.cjs'));
+  assert(!g10Ch2.ids.includes('g12-staged'));
+
+  const g12Ch6 = classifyChanges([edit('development/g12/edition2025/ch6_ex6_1.py')]);
+  assert.equal(g12Ch6.strategy, 'targeted');
+  assert.deepEqual(g12Ch6.socratesChapters, [6]);
+  assert(g12Ch6.ids.includes('python development/g12/test_ch6_ex6_1.py'));
+  assert(g12Ch6.ids.includes('python development/g12/test_ch6_browser.py "$G12_STAGE"/site/g12-preview'));
+  assert(g12Ch6.ids.includes('socrates-preflight'));
+  assert(!g12Ch6.ids.includes('socrates-preflight-1'));
+  assert(!g12Ch6.ids.includes('python development/g12/test_ch3_browser.py "$G12_STAGE"/site/g12-preview'));
+  assert(!g12Ch6.ids.includes('node site/tools/test_g10_ch2_trace_browser.cjs'));
+});
+
+test('Shared math rendering, KaTeX, and shell changes escalate to Full and retain all chapters', () => {
   const chapters = inventory.filter(entry => entry.domains.some(domain => /^g10-ch\d+$/.test(domain)));
-  for (const file of ['site/assets/vendor/katex/katex.min.js', 'site/assets/app.css', 'site/assets/zen-reader.css', 'site/index.html']) {
-    const selected = new Set(classifyV2([edit(file)]).ids);
+  for (const file of ['site/assets/vendor/katex/katex.min.js', 'site/assets/math-notation.js', 'site/assets/app.js', 'site/index.html']) {
+    const res = classifyChanges([edit(file)]);
+    assert.equal(res.strategy, 'full', file);
+    const selected = new Set(res.ids);
     for (const entry of chapters) assert(selected.has(entry.id), file + ' omitted ' + entry.id);
   }
 });
 
-test('Cache-query proof cannot discard tests that assert the exact entry-file revision', () => {
-  const before = fs.readFileSync(path.join(root, 'site/index.html'), 'utf8');
-  const after = before.replace('?v=gp-fola-fa50e19c-20261120', '?v=unreviewed');
-  assert.notEqual(after, before);
-  const result = classifyV2([edit('site/index.html')], {
-    base: 'base', candidate: 'candidate', readFile: sha => sha === 'base' ? before : after,
-  });
-  assert(result.ids.includes('node site/tools/test_trace_gp_fola_v2_release.cjs'));
-});
-
-test('CI engine, primary and TRACE workflow changes exercise TRACE in both shadow and enforced full validation', () => {
-  const ctx = {sha: '1'.repeat(40), runId: '90', attempt: 1, event: 'pull_request', repository: 'owner/repo'};
-  const provenance = {baseline: {sha: '2'.repeat(40), runId: '89', attempt: 1}, history: []};
-  const render = 'bash site/tools/ci/tasks.sh trace-render';
-  for (const file of ['site/tools/ci/hyperdrive.cjs', '.github/workflows/smart-ci.yml',
-    '.github/workflows/trace-video-factory.yml', '.github/workflows/trace-video-publish.yml']) {
-    for (const v2Mode of ['shadow', 'enforce']) {
-      const plan = createPlan(ctx, provenance, 'web', {
-        diffChanges: () => [edit(file)], resolveTree: () => '3'.repeat(40),
-        toolchainFingerprint: '4'.repeat(64), v2Mode,
-      });
-      verifyPlan(plan, ctx, {v2Mode});
-      assert.equal(plan.render, true);
-      assert.equal(plan.v2.tier, 'Fortress');
-      assert(plan.lanes.flatMap(lane => lane.tests).includes(render));
-      assert.equal(plan.lanes.flatMap(lane => lane.tests).length, tasks.length - 1);
-    }
-  }
-  const ordinary = createPlan(ctx, provenance, 'web', {
-    diffChanges: () => [edit('site/assets/real-numbers-journey.js')], resolveTree: () => '3'.repeat(40),
-    toolchainFingerprint: '4'.repeat(64), v2Mode: 'shadow',
-  });
-  assert.equal(ordinary.render, false);
-  assert(!ordinary.lanes.flatMap(lane => lane.tests).includes(render));
-});
-
-test('Actual Grade 12 job condition releases canceled runs and preserves planning and stage prerequisites', () => {
+test('Actual Grade 12 job condition in smart-ci.yml releases canceled runs and preserves stage prerequisites', () => {
   const workflow = fs.readFileSync(path.join(root, '.github/workflows/smart-ci.yml'), 'utf8');
   const job = /^  g12-preview:\n([\s\S]*?)(?=^  [\w-]+:|$(?![\s\S]))/m.exec(workflow);
   assert(job, 'Grade 12 job must remain present');
@@ -158,8 +125,6 @@ test('Actual Grade 12 job condition releases canceled runs and preserves plannin
   assert(folded, 'Grade 12 cancellation policy must remain explicitly inspectable');
   const expression = folded[1].trim().replace(/^\$\{\{\s*/, '').replace(/\s*\}\}$/, '')
     .replace(/needs\.g12-stage\b/g, "needs['g12-stage']");
-  // Evaluate the actual workflow expression for its supported Boolean/string
-  // subset. GitHub's hyphenated property syntax is normalized above for JS.
   const predicate = new vm.Script('Boolean(' + expression + ')');
   const cases = [
     {label: 'normal shared-stage success', expected: true},

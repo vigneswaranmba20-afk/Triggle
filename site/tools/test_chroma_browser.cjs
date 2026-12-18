@@ -24,10 +24,10 @@ const viewports = [[320, 844], [360, 844], [390, 844], [412, 844], [430, 844], [
 const screenshots = [
   ['home-en', '', 'en'],
   ['directory-ta', '?class=10', 'ta'],
-  ['concept-ta', '?class=9&chapter=g9-ch2&section=concepts&concept=0', 'ta'],
+  ['concept-ta', '?class=10&chapter=g10-ch2&section=concepts&concept=0', 'ta'],
   ['exercise-en', '?class=10&question=c10-1-ex1-1-q1-i', 'en'],
   ['exercise-ta', '?class=10&question=c10-1-ex1-1-q1-i', 'ta'],
-  ['quiz-ta', '?class=9&chapter=g9-ch1&section=quizzes', 'ta']
+  ['quiz-ta', '?class=10&chapter=g10-ch3&section=quizzes', 'ta']
 ];
 
 function scan({ palette, studyPalette }) {
@@ -412,12 +412,22 @@ async function main() {
         });
         await page.screenshot({ path: path.join(out, name + '.png'), animations: 'disabled' });
         if (name === 'quiz-ta') {
-          const options = page.locator('.hub-quiz-question').first().locator('.hub-quiz-answers button');
-          const correct = await page.evaluate(() => window.TRIGGLE_SET_PATH.stages[0].correct);
-          await options.nth((correct + 1) % await options.count()).click();
-          await page.screenshot({ path: path.join(out, 'quiz-ta-retry.png'), animations: 'disabled' });
-          await options.nth(correct).click();
-          await page.screenshot({ path: path.join(out, 'quiz-ta-correct.png'), animations: 'disabled' });
+          const card = page.locator('.hub-quiz-question').first();
+          const options = card.locator('.hub-quiz-answers button');
+          const count = await options.count();
+          let capturedRetry = false;
+          let capturedCorrect = false;
+          for (let i = 0; i < count && (!capturedRetry || !capturedCorrect); i++) {
+            await options.nth(i).click();
+            const state = await card.locator('.hub-quiz-feedback').getAttribute('data-answer-state');
+            if (state === 'incorrect' && !capturedRetry) {
+              await page.screenshot({ path: path.join(out, 'quiz-ta-retry.png'), animations: 'disabled' });
+              capturedRetry = true;
+            } else if (state === 'correct' && !capturedCorrect) {
+              await page.screenshot({ path: path.join(out, 'quiz-ta-correct.png'), animations: 'disabled' });
+              capturedCorrect = true;
+            }
+          }
         }
       }
       await fs.writeFile(path.join(out, 'audit.json'), JSON.stringify(totals, null, 2) + '\n');

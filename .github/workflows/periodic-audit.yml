@@ -1,0 +1,46 @@
+name: Periodic and on-demand nonessential audits
+
+on:
+  schedule:
+    - cron: '0 2 * * 0'
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: Audit scope to execute
+        type: choice
+        options: [all, media, trace-bulk]
+        default: all
+
+permissions:
+  contents: read
+
+concurrency:
+  group: triggle-periodic-audit-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  nonessential-audits:
+    name: Periodic TRACE bulk and preserved video-factory checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci --no-audit --no-fund
+      - name: Run TRACE bulk intake, reconciliation, and broker tooling tests
+        if: inputs.scope == 'all' || inputs.scope == 'trace-bulk' || github.event_name == 'schedule'
+        run: npm run test:trace
+      - name: Run preserved video-asset, Fola voice, and TRACE factory checks
+        if: inputs.scope == 'all' || inputs.scope == 'media' || github.event_name == 'schedule'
+        run: |
+          npm run test:media
+          bash site/tools/ci/tasks.sh trace-render
