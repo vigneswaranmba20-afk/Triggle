@@ -24,24 +24,26 @@ window.ChapterTwoLibrary = (() => {
   const label = group => T(groups[group][0], groups[group][1]);
   const url = (group, item) => base + group + (item ? '/' + item.id : '');
 
-  function tileMeta(group) {
-    const n = ChapterTwoBook[group].length;
-    if (group === 'definitions') return T(n + ' definitions', n + ' வரையறைகள்');
-    if (group === 'formulas') return T(n + ' formula sets', n + ' சூத்திரத் தொகுப்புகள்');
-    return T(n + ' theorems & properties', n + ' தேற்றங்களும் பண்புகளும்');
-  }
-
-  function tiles(paths) {
+  function tiles(paths, exampleCount) {
+    const items = chapterTwoExercises();
+    const mcqs = items.filter(q => q.options);
     const icons = {
       definitions: BOOK_ICON,
       formulas: TriggleGlyph.icon('sigma'),
       theorems: TriggleGlyph.icon('papers')
     };
-    for (const group of ['definitions', 'formulas', 'theorems']) {
-      const tile = hubTile(url(group), icons[group], label(group), tileMeta(group));
-      tile.classList.add('book-tile', 'glee-tile', 'glee-' + group);
+    for (const group of Object.keys(groups)) {
+      const tile = hubTile(url(group), icons[group], label(group), String(ChapterTwoBook[group].length));
+      tile.classList.add('glee-tile', 'glee-' + group);
       paths.append(tile);
     }
+    paths.append(
+      hubTile('examples-2', TriggleGlyph.icon('explain'), T('Worked Examples', 'எடுத்துக்காட்டுகள்'), String(exampleCount)),
+      hubTile(url('exercises'), TriggleGlyph.icon('exercises'), T('Exercises', 'பயிற்சிகள்'),
+        String(new Set(items.map(q => q.exercise)).size)),
+      hubTile('ex-' + mcqs[0].exercise, CHECKLIST_ICON, T('MCQs', 'பலவுள் தெரிவு'), String(mcqs.length))
+    );
+    for (const tile of paths.children) tile.classList.add('book-tile');
   }
 
   function diagramSvg(id) {
@@ -336,6 +338,15 @@ window.ChapterTwoLibrary = (() => {
 
   function render(route) {
     const [, group, id] = route.split('/');
+    if (group === 'exercises') {
+      const shell = el('section', '', 'book-shell glee-shell');
+      const heading = T('Exercises', 'பயிற்சிகள்');
+      shell.append(link('← ' + T('Chapter 2', 'அத்தியாயம் 2'), 'chapter-2', 'book-back'),
+        el('h1', heading), chapterTwoExerciseGrid());
+      root.append(shell);
+      document.title = heading + ' · ' + T('Chapter 2', 'அத்தியாயம் 2') + ' · Samacheer Maths';
+      return;
+    }
     const entries = ChapterTwoBook[group];
     const i = entries.findIndex(item => item.id === id);
     const item = entries[i];
@@ -361,7 +372,7 @@ window.ChapterTwoLibrary = (() => {
   }
 
   function accepts(route) {
-    return /^library-2\/(?:definitions|formulas|theorems)(?:\/[^/]*)?$/.test(route);
+    return route === url('exercises') || /^library-2\/(?:definitions|formulas|theorems)(?:\/[^/]*)?$/.test(route);
   }
 
   function leave() {

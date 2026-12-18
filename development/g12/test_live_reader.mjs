@@ -187,7 +187,8 @@ export async function checkPublicEntry(page, origin, lang) {
   assert.equal(rows.filter(q => q.chapter === 2).length, 148);
   assert(rows.every(q => [1, 2].includes(q.chapter)));
   await page.locator('a[href="#chapter-2"]').click();
-  await page.locator('main[data-route="chapter-2"] a[href="#ex-2.7"]').click();
+  await page.locator('main[data-route="chapter-2"] a[href="#library-2/exercises"]').click();
+  await page.locator('main[data-route="library-2/exercises"] a[href="#ex-2.7"]').click();
   await page.locator('a[href="#g12-ch2-ex2.7-q1-iv"]').click();
   await page.locator('.vp-toggle [data-mode="detailed"]').click();
   const equations = page.locator('.vp-panel [data-solution-step="3"] .formula');

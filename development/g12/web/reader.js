@@ -300,11 +300,11 @@ function math(tex,display=true,route=root.dataset.route){
     if(generalForm || polarStep)
       n.classList.add('polar-pair');
   }
-  // Break the two powered identities before their imaginary terms. Keep the
-  // original TeX annotation and all mathematical signs in the quick solution.
-  if(display && /^g12-ch2-ex2\.8-q4-(?:iii|iv)$/.test(route) &&
-     source.startsWith('\\begin{aligned}')) {
-    rendered=source.replace(/ ([+-]) i\\sin/g,' \\\\ &\\quad $1 i\\sin');
+  // Keep the real and imaginary terms together without changing the
+  // authored solution or the separate equations in the derivation.
+  if(display && /^g12-ch2-ex2\.8-q4-(?:i|ii|iii|iv)$/.test(route) &&
+     source.startsWith('\\begin{aligned}u')) {
+    rendered=source.replace('\\\\&\\quad +i','+i');
   }
   if(route==='g12-ch1-ex1.8-q3'&&source===String.raw`\frac{|\operatorname{adj} B|}{|C|}=`){
     n.classList.add('adj-ratio');
@@ -635,6 +635,7 @@ function renderChapter2Block(){
   mark.innerHTML=window.TriggleGlyph?.chapter("g12-ch2")||COMPLEX_ICON;
   title.append(mark,el('h1',T('Complex Numbers','கலப்பு எண்கள்')));
   wrap.append(title);
+  if(window.ChapterTwoLibrary)return wrap;
   const sections=el('div','','section-links hub-tiles');
   const exCount=questions.filter(q=>chapterOf(q)===2&&q.kind==='textbook-example').length;
   sections.append(
@@ -643,12 +644,21 @@ function renderChapter2Block(){
     ...(exCount?[exampleTile(2,exCount)]:[])
   );
   wrap.append(sections,el('h2',T('Exercises','பயிற்சிகள்'),'section'));
-  const g=grid();g.classList.add('chapter-grid');g.setAttribute('aria-label',T('Chapter 2 exercises','அத்தியாயம் 2 பயிற்சிகள்'));wrap.append(g);
-  for(let i=1;i<=9;i++){
-    const ex='2.'+i,count=questions.filter(q=>q.exercise===ex&&listedQuestion(q)).length;
-    g.append(exerciseTile(ex,count));
-  }
+  wrap.append(chapterTwoExerciseGrid());
   return wrap;
+}
+
+function chapterTwoExercises(){
+  return questions.filter(q=>chapterOf(q)===2 && q.kind!=='textbook-example' && listedQuestion(q));
+}
+
+function chapterTwoExerciseGrid(){
+  const items=chapterTwoExercises();
+  const g=grid();g.classList.add('chapter-grid');g.setAttribute('aria-label',T('Chapter 2 exercises','அத்தியாயம் 2 பயிற்சிகள்'));
+  for(const ex of new Set(items.map(q=>q.exercise))){
+    g.append(exerciseTile(ex,items.filter(q=>q.exercise===ex).length));
+  }
+  return g;
 }
 
 function renderExerciseChapter(ch){
@@ -773,7 +783,7 @@ function complexParts(q){
   return parent ? questions.filter(x=>complexParent(x)===parent) : [];
 }
 function complexQuestionCount(){
-  return questions.filter(q=>chapterOf(q)===2&&q.kind!=='textbook-example'&&listedQuestion(q)).length;
+  return chapterTwoExercises().length;
 }
 function complexHeading(parts){
   const levels=window.TriggleGrade12Question.levels;
@@ -797,6 +807,9 @@ function exercise(ex){
   );
   const g=grid();g.classList.add('exercise-grid');g.setAttribute('aria-label',T('Exercise questions','பயிற்சி வினாக்கள்'));root.append(g);
   populateGrid(g,heading,items,false);
+  if(ch===2 && window.ChapterTwoLibrary && items.some(q=>q.options)){
+    root.append(link(T('MCQ Practice','பலவுள் தெரிவுப் பயிற்சி'),'practice/2','back'));
+  }
 }
 
 function examplesView(ch){

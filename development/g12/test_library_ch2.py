@@ -22,7 +22,7 @@ GROUPS = {
         'de-moivre', 'de-moivre-corollaries', 'nth-roots-and-unity'
     ]
 }
-WIDTHS = [(320, 740), (390, 844), (412, 870), (768, 1024), (1280, 900)]
+WIDTHS = [(320, 740), (360, 800), (390, 844), (412, 870), (768, 1024), (1280, 900)]
 
 
 def goto(page, route):
@@ -37,6 +37,24 @@ def audit(page, label, shots, capture=False):
       const bad = [], wide = [];
       const root = document.querySelector('main');
       if (document.documentElement.scrollWidth > innerWidth + 1) bad.push('page-overflow:' + document.documentElement.scrollWidth + '>' + innerWidth);
+      if (root.dataset.route === 'chapter-2') {
+        const tiles = [...root.querySelectorAll('.hub-tile')].map(a => a.getBoundingClientRect());
+        const columns = root.querySelector('.study-paths').clientWidth <= 16*parseFloat(getComputedStyle(root).fontSize) ? 1 : 2;
+        if (tiles.length !== 6 || tiles.some((r,i) => Math.abs(r.width-tiles[0].width)>1 ||
+            Math.abs(r.height-tiles[0].height)>1 || r.x!==tiles[i%columns].x ||
+            r.y!==tiles[i-i%columns].y) || (columns===2 && tiles[0].right>tiles[1].left)) bad.push('chapter grid');
+      }
+      if (root.dataset.route === 'g12-ch2-ex2.9-q1') {
+        const buttons = [...root.querySelectorAll('.options button')];
+        if (buttons.some(b => getComputedStyle(b).borderWidth !== '0px' || b.scrollWidth > b.clientWidth+1 ||
+            (innerWidth >= 320 && parseFloat(getComputedStyle(document.documentElement).fontSize) <= 16 &&
+             b.offsetTop !== buttons[0].offsetTop))) bad.push('short MCQ options');
+      }
+      if (root.dataset.route.endsWith('roots-and-unity')) {
+        const ops = [...root.querySelectorAll('.book-key .katex-html .mop')].filter(e => ['cos','sin'].includes(e.textContent));
+        if (ops.length !== 2 || Math.abs(ops[0].getBoundingClientRect().top-ops[1].getBoundingClientRect().top)>1)
+          bad.push('split nth root');
+      }
       if (root.querySelectorAll('h1').length !== 1) bad.push('heading-count');
       if (root.querySelector('.katex-error,.math-fallback,[role=tab],.review-dialog')) bad.push('katex-or-ui-error');
       for (const a of root.querySelectorAll('.book-shell a,.book-tile,.glee-mode-btn')) {
@@ -89,22 +107,28 @@ def run(url, shots):
             page.on('response', lambda r: errors.append(r.url) if r.status >= 400 and not r.url.endswith('/favicon.ico') and '/__auth/status' not in r.url else None)
             page.on('request', lambda r: errors.append(r.url) if not r.url.startswith((url, 'data:', 'blob:')) else None)
 
-            # 1. Verify exact Chapter 2 hub order: Definitions, Formulas, Theorems, Worked Examples, Exercises
+            # Both paths to the textbook MCQs must use the same exercise and IDs.
             page.goto(url + '?keep=1&lang=' + lang + '#chapter-2')
             expect(page.locator('.glee-tile')).to_have_count(3)
             assert page.locator('.study-paths a').evaluate_all('a => a.map(x => x.hash)') == [
-                '#library-2/definitions', '#library-2/formulas', '#library-2/theorems', '#examples-2'
+                '#library-2/definitions', '#library-2/formulas', '#library-2/theorems',
+                '#examples-2', '#library-2/exercises', '#ex-2.9'
             ]
-            # Obsolete entry points must be absent from Chapter 2 hub
-            assert page.locator('a[href="#concepts-2"], a[href="#complex-labs"], a[href*="revision/"]').count() == 0
-            # Exercises heading follows Worked Examples, and Exercises 2.1–2.9 remain intact
-            assert page.locator('a[href^="#ex-2."]').count() == 9
-            assert page.locator('a[href="#practice/2"]').count() == 1
-            assert page.evaluate("""() => {
-              const ex = document.querySelector('a[href="#examples-2"]');
-              const h2 = document.querySelector('main h2.section');
-              return Boolean(ex.compareDocumentPosition(h2) & Node.DOCUMENT_POSITION_FOLLOWING);
-            }""")
+            assert page.locator('a[href="#concepts-2"], a[href="#complex-labs"], a[href*="revision/"], main h2.section, .exercise-tile').count() == 0
+            assert page.locator('.study-paths small').all_text_contents() == ['10','10','12','36','9','25']
+            page.locator('.study-paths a[href="#library-2/exercises"]').tap()
+            exercises = page.locator('.exercise-tile')
+            expect(exercises).to_have_count(9)
+            assert exercises.evaluate_all('a => a.map(x => x.hash)') == [f'#ex-2.{i}' for i in range(1,10)]
+            assert [int(v.split()[0]) for v in exercises.locator('small').all_text_contents()] == [6,4,5,13,15,11,12,15,25]
+            page.locator('.book-back').tap()
+            page.locator('.study-paths a[href="#ex-2.9"]').tap()
+            expect(page.locator('a[href="#practice/2"]')).to_have_count(1)
+            mcqs = page.locator('.exercise-grid a')
+            assert mcqs.evaluate_all('a => a.map(x => x.hash)') == [f'#g12-ch2-ex2.9-q{i}' for i in range(1,26)]
+            mcqs.first.tap()
+            expect(page.locator('.options button > b')).to_have_text(['(1)', '(2)', '(3)', '(4)'])
+            goto(page, 'chapter-2')
 
             # 2. Walk every Definition, Formula, and Theorem entry
             for group, ids in GROUPS.items():
@@ -177,7 +201,7 @@ def run(url, shots):
 
             # 6. Multi-width visual & layout audit (320, 390, 412, 768, 1280 + 320px 200% zoom)
             sample_routes = [
-                'chapter-2',
+                'chapter-2', 'library-2/exercises', 'ex-2.9', 'g12-ch2-ex2.9-q1',
                 'library-2/definitions', 'library-2/definitions/argand-plane', 'library-2/definitions/argument', 'library-2/definitions/roots-of-unity',
                 'library-2/formulas', 'library-2/formulas/square-root', 'library-2/formulas/principal-argument', 'library-2/formulas/roots-and-unity',
                 'library-2/theorems', 'library-2/theorems/triangle-inequality', 'library-2/theorems/de-moivre', 'library-2/theorems/nth-roots-and-unity'

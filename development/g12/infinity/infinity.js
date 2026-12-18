@@ -59,10 +59,15 @@ window.InfinityReview = (() => {
   function chapterLinks(chapter) {
     root.dataset.study = 'chapter';
     const section = root.querySelector('.chapter-block');
-    const count = journey(chapter).length;
-    const practiceCount = bank(chapter).items.length;
     const exampleCount = questions.filter(q => chapterOf(q) === chapter && q.kind === 'textbook-example').length;
     const paths = el('div', '', 'hub-tiles study-paths');
+    if (chapter === 2 && window.ChapterTwoLibrary) {
+      ChapterTwoLibrary.tiles(paths, exampleCount);
+      section.append(paths);
+      return;
+    }
+    const count = journey(chapter).length;
+    const practiceCount = bank(chapter).items.length;
     const conceptsTile = hubTile('concepts-' + chapter, BOOK_ICON, T('Concepts', 'கருத்துகள்'),
       T(count + ' concepts', count + ' கருத்துகள்'));
     const examplesTile = exampleCount ? hubTile('examples-' + chapter, TriggleGlyph.icon('papers'),
@@ -75,24 +80,17 @@ window.InfinityReview = (() => {
     if (examplesTile) examplesTile.classList.add('study-examples');
     practiceTile.classList.add('study-practice');
     const library = chapter === 1 && window.ChapterOneLibrary;
-    const ch2Library = chapter === 2 && window.ChapterTwoLibrary;
     if (library) library.tiles(paths);
-    else if (ch2Library) ch2Library.tiles(paths);
     else paths.append(conceptsTile);
-    if (!library && !ch2Library && window.TriggleStudy) {
+    if (!library && window.TriggleStudy) {
       const revisionTile = hubTile('', TriggleGlyph.icon('sigma'), T('Formulas & Revision', 'சூத்திரங்களும் மீள்பார்வையும்'), '');
       revisionTile.href = './revision/index.html?grade=12&chapter=' + chapter + '&lang=' + lang;
       paths.append(revisionTile);
     }
     if (examplesTile) paths.append(examplesTile);
-    if (!ch2Library) paths.append(practiceTile);
+    paths.append(practiceTile);
     section.querySelector('.section-links')?.remove();
     section.querySelector('h2.section').before(paths);
-    if (ch2Library) {
-      const practiceWrap = el('div', '', 'glee-practice-wrap');
-      practiceWrap.append(practiceTile);
-      section.append(practiceWrap);
-    }
   }
 
   function routeEnhance(id) {
