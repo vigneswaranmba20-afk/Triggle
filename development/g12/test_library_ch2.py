@@ -1,6 +1,7 @@
 """Run against a production-mode staged student reader on localhost."""
 import argparse
 import json
+from math import cos, sin, tau
 from os import getenv
 from pathlib import Path
 from urllib.parse import urljoin
@@ -57,7 +58,7 @@ def audit(page, label, shots, capture=False):
       }
       if (root.querySelectorAll('h1').length !== 1) bad.push('heading-count');
       if (root.querySelector('.katex-error,.math-fallback,[role=tab],.review-dialog')) bad.push('katex-or-ui-error');
-      for (const a of root.querySelectorAll('.book-shell a,.book-tile,.glee-mode-btn')) {
+      for (const a of root.querySelectorAll('.book-shell a,.book-tile,.glee-mode-btn,.glee-figure select,.glee-why summary')) {
         const r = a.getBoundingClientRect();
         if (r.width === 0 && r.height === 0) continue;
         if (r.height < 43.9 || r.left < -1 || r.right > innerWidth + 1) {
@@ -66,7 +67,9 @@ def audit(page, label, shots, capture=False):
       }
       for (const e of root.querySelectorAll('.book-paper .formula,.book-paper .formula-inline')) {
         if (e.closest('[hidden]') || (e.closest('details') && !e.closest('details').open)) continue;
-        if (!e.querySelector('math annotation') || !e.querySelector('.katex-html')) bad.push('math-missing');
+        const glyphs = e.querySelector('.katex-html');
+        if (!e.querySelector('math annotation') || !glyphs || !glyphs.getBoundingClientRect().height)
+          bad.push('math-missing');
         if (e.clientWidth && e.scrollWidth > e.clientWidth + 1) {
           wide.push(e.querySelector('annotation').textContent);
           if (e.tabIndex !== 0 || !e.ariaLabel || getComputedStyle(e).overflowX !== 'auto') bad.push('focus-scroll');
@@ -145,6 +148,20 @@ def run(url, shots):
                     expect(page.locator('.glee-review-note')).to_be_visible()
                     assert 'Teacher Reviewed' not in page.locator('main').inner_text()
 
+                    if route.endswith('/roots-of-unity'):
+                        control = page.locator('.glee-figure select')
+                        expect(control).to_have_value('3')
+                        for n in (1, 2, 4, 3):
+                            control.select_option(str(n))
+                            dots = page.locator('.glee-svg circle[r="4.2"]').evaluate_all(
+                                'dots => dots.map(d => [d.cx.baseVal.value,d.cy.baseVal.value])')
+                            assert len(dots) == n
+                            for k in range(n):
+                                x, y = 140 + 64*cos(tau*k/n), 100 - 64*sin(tau*k/n)
+                                assert any(abs(a-x)<.1 and abs(b-y)<.1 for a,b in dots), (n,k,dots)
+                            caption = page.locator('.glee-figure figcaption').inner_text()
+                            assert any('அ' <= c <= '௿' for c in caption) == (lang == 'ta')
+
                     if group == 'formulas':
                         details = page.locator('.glee-why').first
                         if details.count():
@@ -210,13 +227,24 @@ def run(url, shots):
                 page.set_viewport_size({'width': w, 'height': h})
                 zoom = (w == 320 and h == 800)
                 if zoom:
+                    # Reset mobile page scale after the desktop viewport before doubling text.
+                    page.reload()
+                    page.locator("main[data-route]").wait_for()
                     page.add_style_tag(content='html{font-size:200%!important}')
                 size = f'{lang}-{w}' + ('-zoom' if zoom else '')
-                for route in sample_routes:
+                routes = list(sample_routes)
+                if w in (320, 390, 412):
+                    routes.extend(route for route in math_tokens if route not in routes)
+                for route in routes:
                     goto(page, route)
-                    if route == 'library-2/theorems/de-moivre':
-                        page.locator('.glee-mode-btn[data-proof-mode="detailed"]').tap()
                     label = size + '-' + route.replace('/', '-')
+                    if route.startswith('library-2/theorems/'):
+                        page.locator('.glee-mode-switch').evaluate("e => e.scrollIntoView({block:'center', behavior:'instant'})")
+                        page.locator('[data-proof-mode="exam"]').click()
+                        evidence[label + '-exam'] = audit(page, label + '-exam', shots)
+                        page.locator('[data-proof-mode="detailed"]').click()
+                    if route.startswith('library-2/formulas/'):
+                        page.locator('.glee-why').evaluate_all('items => items.forEach(d => d.open = true)')
                     capture = (w in (320, 390, 412) and not zoom and route in (
                         'chapter-2',
                         'library-2/definitions/argand-plane',

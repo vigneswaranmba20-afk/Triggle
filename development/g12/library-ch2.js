@@ -158,6 +158,7 @@ window.ChapterTwoLibrary = (() => {
       <line x1="34" y1="100" x2="246" y2="100" stroke="#696661" stroke-width="1.3"/>
       <line x1="140" y1="186" x2="140" y2="14" stroke="#696661" stroke-width="1.3"/>
       <circle cx="140" cy="100" r="64" fill="none" stroke="#9aa8a1" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <g class="cube-roots">
       <polygon points="204,100 108,44.6 108,155.4" fill="#f2edf8" stroke="#694d85" stroke-width="2"/>
       <line x1="140" y1="100" x2="108" y2="44.6" stroke="#166353" stroke-width="1.4" stroke-dasharray="3 2"/>
       <path d="M 164 100 A 24 24 0 0 0 128 79.2" fill="none" stroke="#6e2933" stroke-width="1.5"/>
@@ -167,10 +168,57 @@ window.ChapterTwoLibrary = (() => {
       <text x="212" y="95" class="glee-key">1</text>
       <text x="92" y="37" class="glee-alt">ω</text>
       <text x="86" y="172" class="glee-alt">ω²</text>
-      <text x="150" y="76" class="glee-ang">2π/3</text>
+      <text x="162" y="61" class="glee-ang">2π/3</text>
+      </g>
       <text x="234" y="114" class="glee-ax">${reLbl}</text>
       <text x="146" y="24" class="glee-ax">${imLbl}</text>
     </svg>`;
+  }
+
+  // Keep the original cube-root diagram as the initial view.
+  function unityFigure(item) {
+    const figure = el('figure', '', 'glee-figure');
+    const label = el('label', T('Order n ', 'படி n '));
+    const select = el('select');
+    for (const n of [1, 2, 3, 4]) select.add(new Option(n, n));
+    select.value = '3';
+    label.append(select);
+    const plot = el('div');
+    const caption = el('figcaption');
+    caption.setAttribute('aria-live', 'polite');
+    const draw = () => {
+      const n = Number(select.value);
+      const descriptions = {
+        1: T('Only 1. A full turn returns to the start, so ω = 1.', 'ஒரே மூலம் 1. ஒரு முழுச் சுற்றில் தொடக்கப் புள்ளிக்குத் திரும்புவதால் ω = 1.'),
+        2: T('A half-turn gives ω = −1. Both roots are real.', 'அரைச் சுற்றில் ω = −1 கிடைக்கும். இரு மூலங்களும் மெய் எண்கள்.'),
+        3: translate(item),
+        4: T('A quarter-turn gives ω = i. The four roots form a square.', 'கால் சுற்றில் ω = i கிடைக்கும். நான்கு மூலங்களும் சதுரத்தின் உச்சிகளாக அமையும்.')
+      };
+      caption.textContent = descriptions[n];
+      plot.innerHTML = diagramSvg('unity');
+      if (n === 3) return;
+      const svg = plot.firstElementChild;
+      svg.setAttribute('aria-label', descriptions[n]);
+      svg.querySelector('.cube-roots').remove();
+      const points = [[204,100,216,95,'1'], [76,100,50,95,'−1'], [140,36,150,40,'i'], [140,164,150,168,'−i']];
+      for (const [x,y,tx,ty,value] of points.slice(0,n)) {
+        const dot = document.createElementNS(svg.namespaceURI, 'circle');
+        dot.setAttribute('cx', x);
+        dot.setAttribute('cy', y);
+        dot.setAttribute('r', 4.2);
+        dot.setAttribute('class', 'glee-key');
+        const name = document.createElementNS(svg.namespaceURI, 'text');
+        name.setAttribute('x', tx);
+        name.setAttribute('y', ty);
+        name.setAttribute('class', 'glee-key');
+        name.textContent = value;
+        svg.append(dot, name);
+      }
+    };
+    select.addEventListener('change', draw);
+    draw();
+    figure.append(label, plot, caption);
+    return figure;
   }
 
   function block(item) {
@@ -179,6 +227,7 @@ window.ChapterTwoLibrary = (() => {
       if (item.primary) node.classList.add('book-key');
       return node;
     }
+    if (item.figure === 'unity') return unityFigure(item);
     if (item.figure) {
       const figure = el('figure', '', 'glee-figure');
       figure.innerHTML = diagramSvg(item.figure);
@@ -254,8 +303,7 @@ window.ChapterTwoLibrary = (() => {
   function renderTheoremPaper(item) {
     const article = el('article', '', 'book-paper glee-paper glee-paper-theorems');
     const meta = el('div', '', 'glee-meta');
-    meta.append(el('span', translate(item.kind), 'glee-badge glee-badge-theorem'),
-      el('span', translate(item.ref), 'glee-ref'));
+    meta.append(el('span', translate(item.kind), 'glee-badge glee-badge-theorem'));
     article.append(meta);
 
     const stmt = el('section');
@@ -312,6 +360,7 @@ window.ChapterTwoLibrary = (() => {
       if (linksNode) helpsSec.append(linksNode);
       article.append(helpsSec);
     }
+    article.append(el('p', translate(item.ref), 'glee-ref'));
     return article;
   }
 
@@ -320,7 +369,6 @@ window.ChapterTwoLibrary = (() => {
     const article = el('article', '', 'book-paper glee-paper glee-paper-' + group);
     const meta = el('div', '', 'glee-meta');
     if (item.badge) meta.append(el('span', translate(item.badge), 'glee-badge glee-badge-' + group));
-    if (item.ref) meta.append(el('span', translate(item.ref), 'glee-ref'));
     if (meta.childNodes.length) article.append(meta);
     for (const part of item.sections) {
       const section = el('section');
@@ -333,6 +381,7 @@ window.ChapterTwoLibrary = (() => {
       sec.append(el('h2', T('Apply in Chapter 2', 'அத்தியாயம் 2-இல் பயன்படுத்துக')), linksNode);
       article.append(sec);
     }
+    article.append(el('p', translate(item.ref), 'glee-ref'));
     return article;
   }
 
