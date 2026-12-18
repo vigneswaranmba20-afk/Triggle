@@ -23,7 +23,7 @@ GROUPS = {
         'de-moivre', 'de-moivre-corollaries', 'nth-roots-and-unity'
     ]
 }
-WIDTHS = [(320, 740), (360, 800), (390, 844), (412, 870), (768, 1024), (1280, 900)]
+WIDTHS = [(320, 740), (360, 800), (390, 844), (412, 870), (430, 932), (768, 1024), (1280, 900)]
 
 
 def goto(page, route):
@@ -115,6 +115,106 @@ def audit(page, label, shots, capture=False):
     return result['wide']
 
 
+DIAGRAMS = {'argand-plane', 'conjugate', 'modulus', 'circle-locus', 'argument', 'roots-of-unity'}
+
+
+def audit_diagram(page, name, lang, width, shots):
+    figure = page.locator('.glee-figure')
+    control = figure.locator('select')
+    if name == 'roots-of-unity':
+        expect(control).to_have_value('3')
+        assert control.locator('option').all_text_contents() == ['1', '2', '3', '4']
+    for n in ((1, 2, 4, 3) if name == 'roots-of-unity' else (0,)):
+        if n:
+            control.select_option(str(n))
+        label = f'{lang}-{width}-{name}-{n}'
+        data = figure.evaluate(r"""async fig => {
+          await document.fonts.ready;
+          await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+          const svg = fig.querySelector('.glee-svg'), view = svg.viewBox.baseVal;
+          const bad = [], labels = [...svg.querySelectorAll('text')];
+          const boxes = labels.map(e => e.getBBox());
+          const intersects = (a,b,d) => b.x < a.x+a.width+d && a.x < b.x+b.width+d &&
+                                         b.y < a.y+a.height+d && a.y < b.y+b.height+d;
+          for (const [i,b] of boxes.entries()) {
+            if (!b.width || !b.height || b.x < 2 || b.y < 2 ||
+                b.x+b.width > view.width-2 || b.y+b.height > view.height-2)
+              bad.push('clipped ' + labels[i].textContent);
+            for (let j=0; j<i; j++) if (intersects(b,boxes[j],2))
+              bad.push(labels[i].textContent+' overlaps '+labels[j].textContent);
+          }
+          // Test the stroke itself, not a diagonal's or circle's bounding rectangle.
+          for (const shape of svg.querySelectorAll('line,polyline,polygon,circle,path')) {
+            const style = getComputedStyle(shape);
+            if (style.stroke === 'none' && !shape.matches('circle,.glee-axes polygon')) continue;
+            const margin = 1.5 + (style.stroke === 'none' ? 0 : parseFloat(style.strokeWidth)/2);
+            const bounds = shape.getBBox(), length = shape.getTotalLength();
+            for (const [i,b] of boxes.entries()) {
+              if (!intersects(bounds,b,margin)) continue;
+              for (let k=0; k<=length; k+=.5) {
+                const p = shape.getPointAtLength(k);
+                if (p.x>b.x-margin && p.x<b.x+b.width+margin && p.y>b.y-margin && p.y<b.y+b.height+margin) {
+                  bad.push(labels[i].textContent+' touches '+shape.tagName);
+                  break;
+                }
+              }
+            }
+          }
+          const axes = svg.querySelector('.glee-axes');
+          const coords = e => [e.cx.baseVal.value, e.cy.baseVal.value, e.r.baseVal.value];
+          const [x,y] = coords(axes.querySelector('circle'));
+          const [h,v] = axes.querySelectorAll('line');
+          if (h.y1.baseVal.value!==y || h.y2.baseVal.value!==y || v.x1.baseVal.value!==x ||
+              v.x2.baseVal.value!==x || svg.querySelector('.glee-axes ~ polygon[fill]'))
+            bad.push('axes or origin');
+          for (const e of [document.documentElement, fig, ...fig.querySelectorAll('figcaption,.glee-region,.formula,.formula-inline')])
+            if (e.scrollWidth > e.clientWidth+1) bad.push('overflow '+e.tagName);
+          const arc = svg.querySelector('.glee-turn');
+          const length = arc?.getTotalLength();
+          return {bad, labels:labels.map(e=>e.textContent), origin:[x,y],
+                  dots:[...svg.querySelectorAll('circle')].filter(e=>!axes.contains(e)).map(coords),
+                  caption:fig.querySelector('figcaption').textContent, alt:svg.getAttribute('aria-label'),
+                  maths:[...fig.querySelectorAll('annotation')].map(e=>e.textContent),
+                  length, arc:arc && [0,.5,1].map(t=>{
+                    const p=arc.getPointAtLength(t*length);
+                    return [p.x-x,y-p.y];
+                  })};
+        }""")
+        if data['bad']:
+            figure.screenshot(path=shots / (label + '.png'))
+        assert not data['bad'], (label, data['bad'])
+        assert {'Re', 'Im', 'O'} <= set(data['labels'])
+        assert data['alt'] and data['alt'] in data['caption']
+        assert any('அ' <= c <= '௿' for c in data['alt']) == (lang == 'ta')
+        dots = data['dots']
+        if n:
+            assert data['origin'] == [140, 100] and dots[0] == [140, 100, 64]
+            assert len(dots) == n + 1
+            names = {1:['1'], 2:['1','−1'], 3:['1','ω','ω²'], 4:['1','i','−1','−i']}
+            assert data['labels'][3:] == ['θ', *names[n]]
+            for k, (x, y, _) in enumerate(dots[1:]):
+                assert abs(x-140-64*cos(tau*k/n)) < .1 and abs(y-100+64*sin(tau*k/n)) < .1, label
+            # Check the swept angle, direction and endpoint, including the full turn.
+            radius = data['arc'][0][0]
+            assert radius > 0 and abs(data['length']/radius - tau/n) < .01, label
+            for t, (x,y) in zip((0,.5,1), data['arc']):
+                assert abs(x-radius*cos(t*tau/n)) < .1 and abs(y-radius*sin(t*tau/n)) < .1, label
+            angle = [r'2\pi', r'\pi', r'\dfrac{2\pi}{3}', r'\dfrac{\pi}{2}'][n-1]
+            assert data['maths'] == [rf'\theta = {angle} = {360//n}^\circ'], label
+            assert ['ω = 1','ω = −1','ω²','ω = i'][n-1] in data['alt']
+        elif name == 'circle-locus':
+            (x,y,r), centre, a, b, c = dots
+            assert centre[:2] == [x,y] and r > 0
+            distances = [((u-x)**2+(v-y)**2)**.5 for u,v,_ in (a,b,c)]
+            assert distances[0] < r < distances[2] and abs(distances[1]-r) < .01
+            assert data['maths'] == ['r>0','|z-z_0|<r','|z-z_0|=r','|z-z_0|>r']
+        elif name == 'modulus':
+            assert {'|x|','|y|','|z|','M','P(x, y)'} <= set(data['labels'])
+            assert data['maths'] == [r'OM=|x|,\quad MP=|y|', r'OP=|z|=\sqrt{x^2+y^2}']
+        elif name == 'conjugate':
+            assert dots[0][0] == dots[1][0] and dots[0][1]+dots[1][1] == 2*data['origin'][1]
+
+
 def run(url, shots):
     shots.mkdir(exist_ok=True, parents=True)
     errors, evidence, math_tokens = [], {}, {}
@@ -175,20 +275,6 @@ def run(url, shots):
                     assert page.locator('.book-back').get_attribute('href') == '#' + start
                     expect(page.locator('.glee-review-note')).to_be_visible()
                     assert 'Teacher Reviewed' not in page.locator('main').inner_text()
-
-                    if route.endswith('/roots-of-unity'):
-                        control = page.locator('.glee-figure select')
-                        expect(control).to_have_value('3')
-                        for n in (1, 2, 4, 3):
-                            control.select_option(str(n))
-                            dots = page.locator('.glee-svg circle[r="4.2"]').evaluate_all(
-                                'dots => dots.map(d => [d.cx.baseVal.value,d.cy.baseVal.value])')
-                            assert len(dots) == n
-                            for k in range(n):
-                                x, y = 140 + 64*cos(tau*k/n), 100 - 64*sin(tau*k/n)
-                                assert any(abs(a-x)<.1 and abs(b-y)<.1 for a,b in dots), (n,k,dots)
-                            caption = page.locator('.glee-figure figcaption').inner_text()
-                            assert any('அ' <= c <= '௿' for c in caption) == (lang == 'ta')
 
                     if group == 'formulas':
                         details = page.locator('.glee-why').first
@@ -272,7 +358,7 @@ def run(url, shots):
                     page.add_style_tag(content='html{font-size:200%!important}')
                 size = f'{lang}-{w}' + ('-zoom' if zoom else '')
                 routes = list(sample_routes)
-                if w in (320, 360, 390, 412):
+                if w in (320, 360, 390, 412, 430):
                     routes.extend(route for route in math_tokens if route not in routes)
                 for route in routes:
                     goto(page, route)
@@ -284,6 +370,9 @@ def run(url, shots):
                         page.locator('[data-proof-mode="detailed"]').click()
                     if route.startswith('library-2/formulas/'):
                         page.locator('.glee-why').evaluate_all('items => items.forEach(d => d.open = true)')
+                    name = route.split('/')[-1]
+                    if w in (320, 360, 390, 430) and not zoom and route.startswith('library-2/definitions/') and name in DIAGRAMS:
+                        audit_diagram(page, name, lang, w, shots)
                     capture = (w in (320, 360, 390, 412) and not zoom and route in (
                         'chapter-2',
                         'library-2/definitions/argand-plane',
