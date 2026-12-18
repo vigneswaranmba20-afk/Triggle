@@ -326,11 +326,11 @@ function queueFormulaLayout(){
   formulaFrame=requestAnimationFrame(()=>{
     formulaFrame=0;
     const chapterOneQuestion=/^g12-ch1-(?:ex1\.|example-1\.)/.test(root.dataset.route);
-    const formulas=root.querySelectorAll(chapterOneQuestion||root.dataset.route?.includes('-example-') ? '.formula, .formula-inline' : '.formula, .infinity-panel .formula-inline');
+    const formulas=root.querySelectorAll(chapterOneQuestion||root.dataset.route?.includes('-example-') ? '.formula, .formula-inline' : '.formula, .infinity-panel .formula-inline, .glee-paper .formula-inline');
     const changes=[];
     for(const formula of formulas){
       if(!formula.getClientRects().length)continue;
-      const block=formula.classList.contains('formula');
+      const block=formula.classList.contains('formula') || formula.matches('.glee-paper .formula-inline');
       const width=block?formula.clientWidth:(formula.closest('.prose,.option-content') || formula.parentElement)?.clientWidth;
       if(!width)continue;
       const content=formula.querySelectorAll('.katex-html > .base, .katex-display > .katex > .katex-html');

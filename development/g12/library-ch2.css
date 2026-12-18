@@ -272,3 +272,27 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
     }
   }
 }
+
+.glee-figure select {
+  min-width: 4rem;
+  min-height: 44px;
+  font: inherit;
+  color: inherit;
+  background: inherit;
+  border: 1px solid var(--book-line);
+  border-radius: .45rem;
+}
+
+/* Keep each inline expression intact, including in enlarged explanations. */
+.glee-paper .formula-inline {
+  display: inline-block;
+  max-width: 100%;
+  margin-inline: 0;
+  vertical-align: middle;
+}
+.glee-paper .formula-inline .katex-html { white-space: nowrap; }
+.glee-paper .formula-inline.formula-scroll {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  padding-block: .28em;
+}

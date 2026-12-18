@@ -11,7 +11,7 @@ const registry = JSON.parse(fs.readFileSync(path.resolve(__dirname, 'review_regi
 const ch2QuestionIds = new Set(Object.keys(registry.chapters['2'].reviewedContentVersion));
 assert.equal(ch2QuestionIds.size, 148, 'Expected 148 baseline Chapter 2 problem records');
 
-// 1. Validate coverage.csv completeness (all 29 summary entries S1..S11 + D/F/P/T/C rows)
+// 1. Validate coverage.csv completeness (all 30 summary entries S1..S11 + D/F/P/T/C rows)
 const csvText = fs.readFileSync(
   path.resolve(__dirname, '../../docs/curriculum/grade-12/ch2-library/coverage.csv'),
   'utf8'
@@ -50,6 +50,8 @@ function checkTextNode(node, ctx) {
   assert(node.en && node.en.trim(), 'Missing EN text in ' + ctx);
   assert(node.ta && /[\u0b80-\u0bff]/.test(node.ta), 'Missing Tamil text in ' + ctx);
   assert(!/Teacher Reviewed/i.test(node.en), 'Forbidden Teacher Reviewed label in ' + ctx);
+  const uses = text => (text.match(/@\d+/g) || []).sort();
+  assert.deepEqual(uses(node.en), uses(node.ta), 'Unequal math occurrences in ' + ctx);
   for (const text of [node.en, node.ta]) {
     const slots = [...text.matchAll(/@(\d+)/g)].map(m => Number(m[1]));
     const expected = (node.slots || []).map((_, i) => i);
@@ -135,5 +137,122 @@ for (const [route, tokens] of Object.entries(checks)) {
     assert(joined.includes(tok), `${route} missing required token: ${tok}`);
   }
 }
+
+// 4. Check the authored expressions, including proof panels. A changed sign or
+// coefficient must fail even when the resulting TeX is perfectly valid.
+const raw = String.raw;
+function expressions(group, id) {
+  return expressionsByRoute.get('#library-2/' + group + '/' + id).split('\n');
+}
+const formula = id => expressions('formulas', id);
+const theorem = id => expressions('theorems', id);
+for (const [route, text] of expressionsByRoute) {
+  assert.doesNotMatch(text, /\\text\{[^}]*[a-zA-Z]/, 'Prose in shared math ' + route);
+  assert.doesNotMatch(text, /\\sqrt\{[^{}]+\}\s*=\s*\\pm/, 'Ambiguous principal root ' + route);
+}
+for (const entry of [...book.definitions, ...book.formulas]) {
+  assert(entry.sections[0].blocks[0].tex, entry.id + ' should start with mathematics');
+}
+for (const entry of book.formulas) {
+  assert(entry.sections.some(s => s.en === 'Quick application' && s.blocks[0].slots.length));
+  assert(entry.sections.some(s => s.blocks.some(b => b.why)));
+}
+
+const near = (x,y) => assert(Math.abs(x-y) < 1e-9, x + ' differs from ' + y);
+const square = formula('square-root');
+const principal = square.find(s => s.startsWith(raw`\sqrt{z}=`));
+const solutions = raw`w^2=z\iff w=\pm\sqrt{z}`;
+assert(square.includes(solutions));
+const derivation = book.theorems.find(t => t.id === 'square-root-derivation');
+for (const panel of [derivation.statement, derivation.examProof, derivation.guruProof.at(-1).blocks]) {
+  assert.deepEqual(panel.filter(b => b.tex).slice(-2).map(b => b.tex), [principal, solutions]);
+}
+// Read both radicands and the relative sign from the displayed equation.
+const parts = principal.match(/^\\sqrt\{z\}=\\sqrt\{\\dfrac\{\|z\|([+-])a\}\{(\d+)\}\}([+-])i\\,\\dfrac\{b\}\{\|b\|\}\\sqrt\{\\dfrac\{\|z\|([+-])a\}\{(\d+)\}\}$/);
+assert(parts, principal);
+const sign = op => op === '+' ? 1 : -1;
+for (const a of [-5,0,3]) for (const b of [-4,-1,1,4]) {
+  const r = Math.hypot(a,b);
+  const x = Math.sqrt((r + sign(parts[1])*a)/Number(parts[2]));
+  const y = sign(parts[3])*Math.sign(b)*Math.sqrt((r + sign(parts[4])*a)/Number(parts[5]));
+  assert(x>0);
+  for (const s of [-1,1]) {
+    near((s*x)**2-(s*y)**2,a);
+    near(2*(s*x)*(s*y),b);
+  }
+}
+const realAxis = square.find(s => s.includes('a>0'));
+for (const line of [raw`a>0 &: \sqrt{z}=\sqrt a,\quad w=\pm\sqrt a`,
+  raw`a<0 &: \sqrt{z}=i\sqrt{-a},\quad w=\pm i\sqrt{-a}`,raw`a=0 &: \sqrt{z}=0,\quad w=0`]) {
+  assert(realAxis.includes(line));
+}
+const angles = formula('principal-argument');
+const laws = angles.find(s => s.includes(raw`\pmod{2\pi}`));
+for (const law of [raw`(z_1z_2)&\equiv\operatorname{Arg} z_1+\operatorname{Arg} z_2`,
+  raw`\dfrac{z_1}{z_2}\right)&\equiv\operatorname{Arg} z_1-\operatorname{Arg} z_2`,
+  raw`(z^n)&\equiv n\operatorname{Arg} z`]) assert(laws.includes(law));
+assert(angles.includes(raw`z_1,z_2,z\ne0,\quad n\in\mathbb Z`));
+assert(angles.includes(raw`(-\pi,\pi]`));
+for (const [i,op] of [[2,'+'],[3,'-']]) {
+  const rule = raw`\equiv\theta_1` + op + raw`\theta_2\pmod{2\pi}`;
+  assert(theorem('polar-property-'+i).filter(s => s.includes(rule)).length >= 3);
+}
+const example = angles.find(s => /^i\^\{/.test(s));
+const exponent = Number(example.match(/\d+/)[0]);
+const turn = Number(angles[angles.indexOf(example)+3].match(/\d+/)[0]);
+assert.equal(angles[angles.indexOf(example)+1],raw`\dfrac{` + exponent + raw`\pi}{2}`);
+assert.equal(turn%2,0);
+assert.equal(exponent/2-turn,-0.5);
+assert.equal(angles[angles.indexOf(example)+2],raw`-\dfrac{\pi}{2}`);
+for (const id of ['conjugation','modulus']) {
+  assert(formula(id).some(s => s.includes(raw`n\in\mathbb{Z},\ z\ne0\ \lor\ n>0`)));
+}
+assert(formula('complex-arithmetic').includes(raw`m,n\in\mathbb Z,\quad z,z_1,z_2\ne0`));
+for (const id of ['complex-arithmetic','de-moivre-powers']) {
+  for (const x of ['0^0',id === 'complex-arithmetic' ? 'n<0' : 'n>0']) assert(formula(id).includes(x));
+}
+const roots = formula('roots-and-unity');
+const unity = expressions('definitions','roots-of-unity');
+for (const list of [roots,unity]) {
+  assert(list.includes(raw`n=1:\ \omega=1\qquad n=2:\ \omega=-1`));
+  assert(list.some(s => s.includes(raw`\omega=e^{\frac{2\pi i}{n}}`)));
+}
+assert(unity.includes(raw`n\ge3`));
+const unityProof = theorem('nth-roots-and-unity');
+assert(unityProof.some(s => s.includes(raw`\begin{cases}1& n=1\\0& n\ge2\end{cases}`)));
+assert(unityProof.some(s => s.includes(raw`w_j=w_k\iff n\mid(j-k)`)));
+assert(unityProof.includes(raw`w^n=0\iff w=0`));
+assert(theorem('de-moivre').filter(s => s.includes(raw`\gcd(|p|,q)=1`)).length >= 2);
+const nth = roots.find(s => s.startsWith('w_k='));
+const index = raw`k=0,1,\ldots,n-1`;
+for (const list of [roots,unityProof]) {
+  assert(list.includes(nth) && list.includes(index));
+  assert(list.includes('z=0') && list.includes('w=0'));
+  assert(list.some(s => s.includes(raw`\prod_{k=0}^{n-1}\omega^k`) && s.includes('(-1)^{n-1}')));
+}
+assert(roots.includes(raw`\sum_{k=0}^{n-1}\omega^k=0\quad (n\ge 2)`));
+const step = nth.match(/^w_k=\\sqrt\[n\]\{r\}\\left\(\\cos\\dfrac\{\\theta\+(\d+)k\\pi\}\{n\}\+i\\sin\\dfrac\{\\theta\+\1k\\pi\}\{n\}\\right\)$/);
+assert(step, nth);
+const multiply = ([a,b],[c,d]) => [a*c-b*d,a*d+b*c];
+for (const n of [1,2,3,4,5,8,11]) {
+  for (const [r,theta] of [[1,0],[2,-1.4],[9,Math.PI]]) {
+    const points = Array.from({length:n}, (_,k) => {
+      const phi = (theta + Number(step[1])*k*Math.PI)/n;
+      const w = [Math.cos(phi)*r**(1/n),Math.sin(phi)*r**(1/n)];
+      const [x,y] = Array(n).fill(w).reduce(multiply);
+      near(x,r*Math.cos(theta));
+      near(y,r*Math.sin(theta));
+      return w;
+    });
+    assert.equal(new Set(points.map(p => p.map(x => Math.round(x*1e8)).join())).size,n);
+    if (r === 1) {
+      const [x,y] = points.reduce(multiply);
+      near(x,(-1)**(n-1)); near(y,0);
+      near(points.reduce((s,p) => s+p[0],0),n===1 ? 1 : 0);
+      near(points.reduce((s,p) => s+p[1],0),0);
+    }
+  }
+}
+console.log('PASS authored branch conventions, signed roots, argument laws, exponent domains and indexed root reconstruction');
 
 console.log(`PASS ${rows.length} ledger rows, 30/30 book-back summary entries, 10 definitions (incl. D2.1–D2.6), 10 formula sets, 12 theorems/properties (Exam + GURU), KaTeX, bilingual slots, and verified links to 148 baseline Ch2 problems`);
