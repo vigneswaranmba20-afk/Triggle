@@ -70,18 +70,26 @@ def partition(out, rows):
         origami.css origami.js ver-glyph.js jade.css jade.js infinity.css infinity.js socrates-study.css
         socrates-study.js revision/index.html revision/flow.js revision/notebook.js
         revision/revision.css revision/revision.js revision/g12.json""".split())
-    # The student library is available only with public Chapter 1. The separate
+    # The student library is available only with public Chapters 1 and 2. The separate
     # authenticated review tree keeps the original concept lab entry points.
-    if 1 in public:
-        for asset in ('library-data.js', 'library.js', 'library.css'):
-            shutil.copyfile(HERE / asset, out / asset)
-            keep.add(asset)
+    if 1 in public or 2 in public:
+        shutil.copyfile(HERE / 'library.css', out / 'library.css')
+        keep.add('library.css')
         entry = out / 'index.html'
-        entry.write_text(entry.read_text()
-                         .replace('</head>', '<link rel="stylesheet" href="library.css"></head>')
-                         .replace('<script src="reader.js">',
-                                  '<script src="library-data.js"></script><script src="library.js"></script>'
-                                  '<script src="reader.js">'))
+        html = entry.read_text().replace('</head>', '<link rel="stylesheet" href="library.css"></head>')
+        scripts = ''
+        if 1 in public:
+            for asset in ('library-data.js', 'library.js'):
+                shutil.copyfile(HERE / asset, out / asset)
+                keep.add(asset)
+            scripts += '<script src="library-data.js"></script><script src="library.js"></script>'
+        if 2 in public:
+            for asset in ('library-ch2-data.js', 'library-ch2.js', 'library-ch2.css'):
+                shutil.copyfile(HERE / asset, out / asset)
+                keep.add(asset)
+            html = html.replace('</head>', '<link rel="stylesheet" href="library-ch2.css"></head>')
+            scripts += '<script src="library-ch2-data.js"></script><script src="library-ch2.js"></script>'
+        entry.write_text(html.replace('<script src="reader.js">', scripts + '<script src="reader.js">'))
     keep.update(q['figure']['src'] for q in released if q.get('figure'))
     keep.update(f'revision/g12-ch{n}.json' for n in public)
     # Inline worked lessons are private too. Match explicit function

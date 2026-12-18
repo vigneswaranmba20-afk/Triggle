@@ -1,0 +1,241 @@
+/* Grade 12, Chapter 2 — PROJECT GLEE student reference library (extends library.css) */
+main .glee-definitions { --jade: #166353; --jade-sage: #edf5ef; }
+main .glee-formulas { --jade: #1f5766; --jade-sage: #ebf4f6; }
+main .glee-theorems { --jade: #694d85; --jade-sage: #f2edf8; }
+main .glee-tile .hub-tile-meta { margin-top: auto; }
+
+.glee-practice-wrap {
+  margin-top: .85rem;
+}
+.glee-practice-wrap .hub-tile {
+  min-height: 4.5rem;
+}
+
+.glee-group-definitions { --glee-accent: #166353; --glee-tint: #edf5ef; --glee-border: #d2e4d8; }
+.glee-group-formulas { --glee-accent: #1f5766; --glee-tint: #ebf4f6; --glee-border: #cfe1e6; }
+.glee-group-theorems { --glee-accent: #694d85; --glee-tint: #f2edf8; --glee-border: #ddd3ea; }
+
+.glee-shell .book-back,
+.glee-shell .book-paper h2 { color: var(--glee-accent, var(--book-green)); }
+
+.glee-review-note {
+  margin: -.45rem 0 1rem;
+  font-size: .78rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.glee-row-body {
+  display: flex;
+  flex-direction: column;
+  gap: .16rem;
+  min-width: 0;
+}
+.glee-row-title {
+  overflow-wrap: anywhere;
+}
+.glee-row-meta {
+  font-size: .74rem;
+  font-weight: 550;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.glee-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem .65rem;
+  margin-bottom: .9rem;
+  padding-bottom: .75rem;
+  border-bottom: 1px solid var(--book-line);
+}
+.glee-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: .2rem .58rem;
+  border-radius: 999px;
+  font-size: .75rem;
+  font-weight: 700;
+  line-height: 1.4;
+  background: var(--glee-tint, #edf5ef);
+  color: var(--glee-accent, var(--text-correct));
+  border: 1px solid var(--glee-border, #d2e4d8);
+}
+.glee-ref {
+  font-size: .76rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.glee-paper .formula {
+  font-size: clamp(.9rem, 3.8vw, 1.14rem);
+}
+.glee-paper .book-key {
+  background: var(--glee-tint, #edf5ef);
+  border: 1px solid var(--glee-border, #d2e4d8);
+  padding: .72rem .45rem;
+}
+
+.glee-figure {
+  margin: .75rem 0;
+  padding: .7rem;
+  background: #fafaf6;
+  border: 1px solid var(--book-line);
+  border-radius: .8rem;
+  text-align: center;
+}
+.glee-svg {
+  display: block;
+  width: 100%;
+  max-width: 19rem;
+  height: auto;
+  margin: 0 auto;
+}
+.glee-svg text {
+  font-family: system-ui, Tamil, sans-serif;
+  font-size: 11px;
+}
+.glee-svg .glee-ax { fill: #525b62; font-weight: 600; }
+.glee-svg .glee-lbl { fill: #181b20; font-weight: 650; }
+.glee-svg .glee-key { fill: #166353; font-weight: 700; }
+.glee-svg .glee-teal { fill: #1f5766; font-weight: 700; }
+.glee-svg .glee-alt { fill: #694d85; font-weight: 700; }
+.glee-svg .glee-ang { fill: #6e2933; font-weight: 700; }
+.glee-svg .glee-small { fill: #404650; font-size: 10px; }
+.glee-figure figcaption {
+  margin-top: .5rem;
+  font-size: .82rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  text-align: start;
+}
+
+.glee-why {
+  margin-top: .75rem;
+  border: 1px solid var(--glee-border, var(--book-line));
+  border-radius: .75rem;
+  background: #fafaf6;
+}
+.glee-why summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .5rem .8rem;
+  cursor: pointer;
+  font-size: .9rem;
+  font-weight: 650;
+  color: var(--glee-accent, var(--book-green));
+  list-style: none;
+}
+.glee-why summary::-webkit-details-marker { display: none; }
+.glee-why summary::before {
+  content: '+';
+  display: inline-grid;
+  place-items: center;
+  width: 1.3rem;
+  height: 1.3rem;
+  margin-inline-end: .45rem;
+  border-radius: 999px;
+  background: var(--glee-tint, #edf5ef);
+  font-weight: 750;
+  flex: none;
+}
+.glee-why[open] summary::before { content: '−'; }
+.glee-why summary:focus-visible { outline: 3px solid var(--text-navigation); outline-offset: -3px; border-radius: .7rem; }
+.glee-why-body {
+  padding: 0 .8rem .75rem;
+  border-top: 1px solid var(--book-line);
+}
+
+.glee-proof-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .55rem;
+  margin-bottom: .75rem;
+}
+.glee-proof-head h2 { margin: 0; }
+.glee-mode-switch {
+  display: inline-flex;
+  gap: .25rem;
+  padding: .2rem;
+  border-radius: .7rem;
+  background: var(--glee-tint, #f2edf8);
+  border: 1px solid var(--glee-border, #ddd3ea);
+  max-width: 100%;
+}
+.glee-mode-btn {
+  min-height: 44px;
+  padding: .35rem .72rem;
+  border: 0;
+  border-radius: .52rem;
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: .82rem;
+  font-weight: 650;
+  line-height: 1.35;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.glee-mode-btn[aria-pressed="true"] {
+  background: var(--surface-content);
+  color: var(--glee-accent, #694d85);
+  box-shadow: 0 1px 3px rgba(24, 27, 32, .12);
+}
+.glee-mode-btn:focus-visible { outline: 3px solid var(--text-navigation); outline-offset: 2px; }
+
+.glee-guru-part + .glee-guru-part {
+  margin-top: .85rem;
+  padding-top: .75rem;
+  border-top: 1px dashed var(--book-line);
+}
+.glee-guru-part h3 {
+  margin: 0 0 .35rem;
+  font-size: .88rem;
+  font-weight: 720;
+  color: var(--text-navigation);
+  line-height: 1.45;
+}
+
+.glee-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin-top: .55rem;
+}
+.glee-shell .glee-link-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .35rem .78rem;
+  border-radius: .7rem;
+  border: 1px solid var(--glee-border, var(--book-line));
+  background: var(--glee-tint, #edf5ef);
+  color: var(--glee-accent, var(--book-green));
+  font-size: .85rem;
+  font-weight: 650;
+  line-height: 1.4;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.glee-shell .glee-link-pill:hover {
+  border-color: var(--glee-accent, var(--book-green));
+}
+
+.glee-shell:lang(ta) .glee-mode-btn,
+.glee-shell:lang(ta) .glee-link-pill,
+.glee-shell:lang(ta) .glee-why summary {
+  line-height: 1.6;
+}
+
+@media (max-width: 355px) {
+  .glee-mode-switch { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .glee-mode-btn { padding-inline: .4rem; font-size: .78rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .glee-shell * { transition: none !important; animation: none !important; }
+}
