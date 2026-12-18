@@ -115,8 +115,15 @@ for (const [group, entries] of Object.entries(book)) {
 
 assert.equal(destinations.size, 32);
 for (const row of rows) {
-  const match = row.match(/#library-2\/[^,]+/);
-  assert(match && destinations.has(match[0]), 'Ledger route not found in ChapterTwoBook: ' + row);
+  // A comma in an unquoted title shifts every page reference and the route.
+  const fields = row.match(/"(?:[^"]|"")*"|[^,"]+/g);
+  assert.equal(fields.length, 12, row);
+  assert.equal(fields[3], 'TN XII Maths I 2025');
+  for (const col of [4,6]) {
+    assert.match(fields[col], /^\d+(?:[- &]+\d+)*$/);
+    assert.equal(fields[col+1], fields[col].replace(/\d+/g, n => Number(n)+8), row);
+  }
+  assert(destinations.has(fields[8]), 'Ledger route not found in ChapterTwoBook: ' + row);
 }
 
 // 3. Spot-check key mathematical conditions & formulas
