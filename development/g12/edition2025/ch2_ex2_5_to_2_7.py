@@ -343,7 +343,7 @@ def records():
               b("Verification: «4(\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}) = 4(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}) = 2 + i2\\sqrt{3}».",
                 "சரிபார்ப்பு: «4(\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}) = 4(\\frac{1}{2} + i\\frac{\\sqrt{3}}{2}) = 2 + i2\\sqrt{3}».")
           ],
-          b("Polar form", "துருவ வடிவம்", r"\begin{gathered}4\left(\begin{gathered}\cos\left(2k\pi + \frac{\pi}{3}\right)\\+i\sin\left(2k\pi + \frac{\pi}{3}\right)\end{gathered}\right),\\k \in \mathbb{Z}\end{gathered}")),
+          b("Polar form", "துருவ வடிவம்", r"\begin{gathered}4\left(\cos\left(2k\pi + \frac{\pi}{3}\right)+i\sin\left(2k\pi + \frac{\pi}{3}\right)\right),\\k \in \mathbb{Z}\end{gathered}")),
 
         ex27("1-ii",
           [
@@ -357,7 +357,7 @@ def records():
               b("Verification: «2\\sqrt{3}(\\frac{\\sqrt{3}}{2} - i\\frac{1}{2}) = 3 - i\\sqrt{3}».",
                 "சரிபார்ப்பு: «2\\sqrt{3}(\\frac{\\sqrt{3}}{2} - i\\frac{1}{2}) = 3 - i\\sqrt{3}».")
           ],
-          b("Polar form", "துருவ வடிவம்", r"\begin{gathered}2\sqrt{3}\left(\begin{gathered}\cos\left(2k\pi - \frac{\pi}{6}\right)\\+i\sin\left(2k\pi - \frac{\pi}{6}\right)\end{gathered}\right),\\k \in \mathbb{Z}\end{gathered}")),
+          b("Polar form", "துருவ வடிவம்", r"\begin{gathered}2\sqrt{3}\left(\cos\left(2k\pi - \frac{\pi}{6}\right)+i\sin\left(2k\pi - \frac{\pi}{6}\right)\right),\\k \in \mathbb{Z}\end{gathered}")),
 
         ex27("1-iii",
           [
@@ -371,7 +371,7 @@ def records():
               b("Common mistake: using «\\theta = \\frac{\\pi}{4}» because «\\frac{-2}{-2} = 1» without checking that «(-2, -2)» lies in Quadrant III.",
                 "«\\frac{-2}{-2} = 1» என்றாலும் «(-2, -2)» மூன்றாம் கால்பகுதியில் உள்ளது. எனவே «\\theta = \\frac{\\pi}{4}» என எடுக்கக் கூடாது.")
           ],
-          b("Polar form", "துருவ வடிவம்", r"\begin{gathered}2\sqrt{2}\left(\begin{gathered}\cos\left(2k\pi - \frac{3\pi}{4}\right)\\+i\sin\left(2k\pi - \frac{3\pi}{4}\right)\end{gathered}\right),\\k \in \mathbb{Z}\end{gathered}")),
+          b("Polar form", "துருவ வடிவம்", r"\begin{gathered}2\sqrt{2}\left(\cos\left(2k\pi - \frac{3\pi}{4}\right)+i\sin\left(2k\pi - \frac{3\pi}{4}\right)\right),\\k \in \mathbb{Z}\end{gathered}")),
 
         ex27("1-iv", exam_steps("7-q1-iv"),
           [

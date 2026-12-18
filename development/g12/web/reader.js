@@ -293,7 +293,12 @@ function math(tex,display=true,route=root.dataset.route){
   if(display && /^g12-ch2-ex2\.7-q(?:1-(?:i|ii|iii|iv)|2-i)$/.test(route)){
     rendered=source.replace(/\\begin\{gathered\}\\cos(.+?)\\\\(?:\{\})?\+i\\sin\1\\end\{gathered\}/,
       String.raw`\cos$1+i\sin$1`);
-    if(rendered!==source)n.classList.add('polar-pair');
+    // Size both legacy and horizontal sources. Q1(iv)'s standalone
+    // final answer repeats the last step and already fits without scaling.
+    const generalForm=rendered.startsWith(String.raw`\begin{gathered}`) && rendered.includes(String.raw`\\k \in`);
+    const polarStep=rendered.includes(String.raw`\left[\cos`) && !rendered.startsWith(String.raw`\sqrt2\left[`);
+    if(generalForm || polarStep)
+      n.classList.add('polar-pair');
   }
   // Break the two powered identities before their imaginary terms. Keep the
   // original TeX annotation and all mathematical signs in the quick solution.

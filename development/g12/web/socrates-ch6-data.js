@@ -40177,7 +40177,7 @@ window.SocratesGrade12 = {
         "math": [
           "r_1=\\sqrt{(-1)^2+1^2}=\\sqrt2",
           "\\theta_1=\\pi-\\dfrac{\\pi}{4}=\\dfrac{3\\pi}{4}",
-          "i-1=\\sqrt2\\left[\\begin{gathered}\\cos\\dfrac{3\\pi}{4}\\\\{}+i\\sin\\dfrac{3\\pi}{4}\\end{gathered}\\right]"
+          "i-1=\\sqrt2\\left[\\cos\\dfrac{3\\pi}{4}+i\\sin\\dfrac{3\\pi}{4}\\right]"
         ]
       },
       {
@@ -40186,7 +40186,7 @@ window.SocratesGrade12 = {
         "ta": "«j=1,2» மற்றும் «r_2>0» எனில் மட்டுகளை வகுத்து வீச்சுகளைக் கழிக்க.",
         "math": [
           "z_j=r_j(\\cos\\theta_j+i\\sin\\theta_j)",
-          "\\dfrac{z_1}{z_2}=\\dfrac{r_1}{r_2}\\left[\\begin{gathered}\\cos(\\theta_1-\\theta_2)\\\\{}+i\\sin(\\theta_1-\\theta_2)\\end{gathered}\\right]"
+          "\\dfrac{z_1}{z_2}=\\dfrac{r_1}{r_2}\\left[\\cos(\\theta_1-\\theta_2)+i\\sin(\\theta_1-\\theta_2)\\right]"
         ]
       },
       {
@@ -40195,8 +40195,8 @@ window.SocratesGrade12 = {
         "ta": "பகுதியின் மட்டு ஒன்று. அதன் வீச்சைப் பிரதியிட்டுச் சுருக்குக.",
         "math": [
           "r_2=1,\\quad\\theta_2=\\dfrac{\\pi}{3}",
-          "\\dfrac{\\sqrt2}{1}\\left[\\begin{gathered}\\cos\\left(\\dfrac{3\\pi}{4}-\\dfrac{\\pi}{3}\\right)\\\\{}+i\\sin\\left(\\dfrac{3\\pi}{4}-\\dfrac{\\pi}{3}\\right)\\end{gathered}\\right]",
-          "=\\sqrt2\\left[\\begin{gathered}\\cos\\dfrac{5\\pi}{12}\\\\{}+i\\sin\\dfrac{5\\pi}{12}\\end{gathered}\\right]"
+          "\\dfrac{\\sqrt2}{1}\\left[\\cos\\left(\\dfrac{3\\pi}{4}-\\dfrac{\\pi}{3}\\right)+i\\sin\\left(\\dfrac{3\\pi}{4}-\\dfrac{\\pi}{3}\\right)\\right]",
+          "=\\sqrt2\\left[\\cos\\dfrac{5\\pi}{12}+i\\sin\\dfrac{5\\pi}{12}\\right]"
         ]
       }
     ]
@@ -40214,7 +40214,7 @@ window.SocratesGrade12 = {
         "ta": "«j=1,2» என்க. துருவ வடிவப் பெருக்கல் சூத்திரத்தின்படி மட்டுகளைப் பெருக்கி வீச்சுகளைக் கூட்டுக.",
         "math": [
           "z_j=r_j(\\cos\\theta_j+i\\sin\\theta_j)",
-          "z_1z_2=r_1r_2\\left[\\begin{gathered}\\cos(\\theta_1+\\theta_2)\\\\{}+i\\sin(\\theta_1+\\theta_2)\\end{gathered}\\right]"
+          "z_1z_2=r_1r_2\\left[\\cos(\\theta_1+\\theta_2)+i\\sin(\\theta_1+\\theta_2)\\right]"
         ]
       },
       {
@@ -40222,7 +40222,7 @@ window.SocratesGrade12 = {
         "en": "Both moduli are one. Substitute the angles and simplify to rectangular form.",
         "ta": "இரு மட்டுகளும் ஒன்று. கோணங்களைப் பிரதியிட்டுச் சுருக்கிச் செவ்வக வடிவில் எழுதுக.",
         "math": [
-          "1\\times1\\left[\\begin{gathered}\\cos\\left(\\dfrac{\\pi}{6}+\\dfrac{\\pi}{12}\\right)\\\\{}+i\\sin\\left(\\dfrac{\\pi}{6}+\\dfrac{\\pi}{12}\\right)\\end{gathered}\\right]",
+          "1\\times1\\left[\\cos\\left(\\dfrac{\\pi}{6}+\\dfrac{\\pi}{12}\\right)+i\\sin\\left(\\dfrac{\\pi}{6}+\\dfrac{\\pi}{12}\\right)\\right]",
           "=\\cos\\dfrac{\\pi}{4}+i\\sin\\dfrac{\\pi}{4}",
           "=\\dfrac{1}{\\sqrt2}+\\dfrac{i}{\\sqrt2}",
           "=\\dfrac{1+i}{\\sqrt2}"

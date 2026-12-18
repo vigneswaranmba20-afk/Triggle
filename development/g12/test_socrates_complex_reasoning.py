@@ -24,11 +24,11 @@ class ComplexReasoning(unittest.TestCase):
             ['node', '-e', script, str(HERE / 'web/socrates-ch6-data.js')]))
 
     def test_exam_mode_preserved(self):
-        # All 142 Exam Mode overlays after the December 17 corrections, with original marks.
+        # All 142 Exam Mode overlays with horizontal Exercise 2.7 pairs and original marks.
         import hashlib
         exam = {k:v['steps'] for k,v in self.items.items()}
         digest = hashlib.sha256(json.dumps(exam,sort_keys=True).encode()).hexdigest()
-        self.assertEqual(digest,"06492e306772a0f807c21d75fa53716e10212ac24b7a645a72ddddf638f10d22")
+        self.assertEqual(digest,"7538042cc73004558ad5ea8ba6c6c1a8f5094d5d4136b3b90d9664f7e6ad310a")
         for rid,row in self.rows.items():
             for i,detail in row.get('detailedSteps',{}).items():
                 self.assertTrue(1 <= i <= len(exam[rid]),rid)
