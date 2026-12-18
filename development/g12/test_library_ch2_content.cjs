@@ -115,8 +115,15 @@ for (const [group, entries] of Object.entries(book)) {
 
 assert.equal(destinations.size, 32);
 for (const row of rows) {
-  const match = row.match(/#library-2\/[^,]+/);
-  assert(match && destinations.has(match[0]), 'Ledger route not found in ChapterTwoBook: ' + row);
+  // A comma in an unquoted title shifts every page reference and the route.
+  const fields = row.match(/"(?:[^"]|"")*"|[^,"]+/g);
+  assert.equal(fields.length, 12, row);
+  assert.equal(fields[3], 'TN XII Maths I 2025');
+  for (const col of [4,6]) {
+    assert.match(fields[col], /^\d+(?:[- &]+\d+)*$/);
+    assert.equal(fields[col+1], fields[col].replace(/\d+/g, n => Number(n)+8), row);
+  }
+  assert(destinations.has(fields[8]), 'Ledger route not found in ChapterTwoBook: ' + row);
 }
 
 // 3. Spot-check key mathematical conditions & formulas
@@ -253,6 +260,74 @@ for (const n of [1,2,3,4,5,8,11]) {
     }
   }
 }
+
+// Exercise the displayed cycle, including the negative row. Compute each
+// power by independent quarter-turns instead of using the remainder rule.
+const unit = expressions('definitions','imaginary-unit');
+const powers = formula('powers-of-i');
+assert(unit.includes(raw`i^2=-1,\qquad i=\sqrt{-1}`));
+assert(unit.includes(raw`x^2=-1\iff x=\pm i`));
+assert(unit.includes(raw`i^n=(i^4)^q i^k=i^k`));
+assert(powers.includes(raw`n=4q+k,\quad q,k\in\mathbb Z,\quad 0\le k<4`));
+assert(powers.includes(raw`i^n=i^{4q+k}=i^k`));
+assert(powers.some(s => s.includes(raw`i^{-m}=\dfrac{1}{i^m}`)));
+const quarterTurns = n => {
+  let x = 1, y = 0;
+  for (let j = 0; j < Math.abs(n); j++) [x,y] = n < 0 ? [y,-x] : [-y,x];
+  return x ? String(x) : y === 1 ? 'i' : '-i';
+};
+const table = powers.find(s => s.startsWith(raw`\begin{aligned}i^0`));
+assert(table, 'Missing signed power table');
+const cells = [...table.matchAll(/i\^\{?(-?\d+)\}?&=(-?[1i])/g)];
+assert.deepEqual(cells.map(m => +m[1]), [0,1,2,3,-4,-3,-2,-1]);
+for (const [,n,value] of cells) assert.equal(value, quarterTurns(+n));
+for (let n = -100; n <= 100; n++) {
+  const q = Math.floor(n/4), k = n-4*q;
+  assert.equal(cells[k][2], quarterTurns(n));
+}
+const examples = unit.find(s => s.startsWith(raw`\begin{aligned}7`));
+assert(examples, 'Missing quotient and remainder examples');
+const reductions = [...examples.matchAll(/(-?\d+)&=4\((-?\d+)\)\+(\d+) & i\^\{?(-?\d+)\}?&=i\^(\d+)=(-?[1i])/g)];
+assert.equal(reductions.length, 2);
+for (const [,n,q,k,exponent,remainder,value] of reductions) {
+  assert.equal(+n, 4*q + Number(k));
+  assert(+k >= 0 && +k < 4);
+  assert.equal(exponent,n);
+  assert.equal(remainder,k);
+  assert.equal(value,quarterTurns(+n));
+}
+assert(unit.includes('90^\\circ') && unit.includes('(-y,x)'));
+assert(unit.includes('i(x+iy)=ix+i^2y=-y+ix'));
+const cycle = unit.find(s => s.includes(raw`\begin{array}`));
+assert(cycle, 'Missing rotation cycle');
+assert.deepEqual(cycle.split(/\\\\(?:\[[^\]]+\])?/).map(row =>
+  row.replace(/\\begin\{array\}\{ccccc\}|\\end\{array\}/g,'').split('&').filter(Boolean)),
+  [['i'],[raw`\swarrow`,raw`\nwarrow`],['-1','0','1'],[raw`\searrow`,raw`\nearrow`],['-i']]);
+assert(powers.some(s => s.includes(raw`\sqrt{-1}\sqrt{-1}&=i^2=-1\\\sqrt{(-1)(-1)}&=\sqrt{1}=1`)));
+assert.deepEqual(expressions('definitions','roots-of-unity').filter(s => s.startsWith('k=')), [index]);
+for (const t of book.theorems) assert(t.helps.slots.length, 'Missing application for ' + t.id);
+// Check both extremal points and both signed roots in the applications.
+const application = id => book.theorems.find(t => t.id === id).helps.slots;
+const [length,,centre,bounds,closest,farthest] = application('triangle-inequality');
+const rhs = expr => Number(expr.split('=').at(-1));
+const radius = rhs(length);
+const lower = Math.abs(radius-centre), upper = radius+Number(centre);
+assert.equal(bounds, lower+raw`\le |z-`+centre+raw`|\le`+upper);
+for (const [point,d] of [[closest,lower],[farthest,upper]]) {
+  near(Math.abs(rhs(point)),radius);
+  near(Math.abs(rhs(point)-centre),d);
+}
+const [equation,product,first,second,target] = application('square-root-derivation');
+assert.equal(equation, 'w^2='+target);
+assert.notEqual(first,second);
+for (const root of [first,second]) {
+  const [,a,b] = root.match(/^(-?\d+)([+-])i$/);
+  const [x,y] = multiply([Number(a),sign(b)],[Number(a),sign(b)]);
+  assert.equal(target, x+(y>0?'+':'')+y+'i');
+  assert.equal(rhs(product), y);
+}
+console.log('PASS principal i, integer powers from -100 to 100, signed division, rotation and radical counterexample');
+
 console.log('PASS authored branch conventions, signed roots, argument laws, exponent domains and indexed root reconstruction');
 
 console.log(`PASS ${rows.length} ledger rows, 30/30 book-back summary entries, 10 definitions (incl. D2.1–D2.6), 10 formula sets, 12 theorems/properties (Exam + GURU), KaTeX, bilingual slots, and verified links to 148 baseline Ch2 problems`);
