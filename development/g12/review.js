@@ -60,6 +60,7 @@ window.G12Review = (() => {
   function guard(id) {
     if(registry.privateBuild || id==='home' || reviewed.has(id))return false;
     if(registry.public.includes(1) && window.ChapterOneLibrary?.accepts(id))return false;
+    if(registry.public.includes(2) && window.ChapterTwoLibrary?.accepts(id))return false;
     const route=id.match(/^(?:chapter-|examples-|ex-|practice\/)(\d+)(?:\.\d+)?$/);
     if(route && registry.public.includes(Number(route[1])))return false;
     open(location.search+location.hash);

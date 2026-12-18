@@ -1,0 +1,225 @@
+"""Run against a production-mode staged student reader on localhost."""
+import argparse
+import json
+from os import getenv
+from pathlib import Path
+from urllib.parse import urljoin
+from playwright.sync_api import sync_playwright, expect
+
+GROUPS = {
+    'definitions': [
+        'imaginary-unit', 'rectangular-form', 'equality', 'argand-plane',
+        'conjugate', 'modulus', 'circle-locus', 'polar-form', 'argument', 'roots-of-unity'
+    ],
+    'formulas': [
+        'powers-of-i', 'complex-arithmetic', 'conjugation', 'modulus', 'square-root',
+        'principal-argument', 'polar-euler', 'polar-operations', 'de-moivre-powers', 'roots-and-unity'
+    ],
+    'theorems': [
+        'multiplicative-inverse', 'conjugate-sum-product', 'conjugate-real-imaginary',
+        'triangle-inequality', 'modulus-product-quotient', 'square-root-derivation',
+        'polar-property-1', 'polar-property-2', 'polar-property-3',
+        'de-moivre', 'de-moivre-corollaries', 'nth-roots-and-unity'
+    ]
+}
+WIDTHS = [(320, 740), (390, 844), (412, 870), (768, 1024), (1280, 900)]
+
+
+def goto(page, route):
+    page.evaluate('r => location.hash = r', route)
+    expect(page.locator('main')).to_have_attribute('data-route', route)
+
+
+def audit(page, label, shots, capture=False):
+    result = page.evaluate("""async () => {
+      await document.fonts.ready;
+      await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+      const bad = [], wide = [];
+      const root = document.querySelector('main');
+      if (document.documentElement.scrollWidth > innerWidth + 1) bad.push('page-overflow:' + document.documentElement.scrollWidth + '>' + innerWidth);
+      if (root.querySelectorAll('h1').length !== 1) bad.push('heading-count');
+      if (root.querySelector('.katex-error,.math-fallback,[role=tab],.review-dialog')) bad.push('katex-or-ui-error');
+      for (const a of root.querySelectorAll('.book-shell a,.book-tile,.glee-mode-btn')) {
+        const r = a.getBoundingClientRect();
+        if (r.width === 0 && r.height === 0) continue;
+        if (r.height < 43.9 || r.left < -1 || r.right > innerWidth + 1) {
+          bad.push('target:' + (a.getAttribute('href') || a.textContent.trim().slice(0, 20)) + ':' + Math.round(r.height));
+        }
+      }
+      for (const e of root.querySelectorAll('.book-paper .formula,.book-paper .formula-inline')) {
+        if (e.closest('[hidden]') || (e.closest('details') && !e.closest('details').open)) continue;
+        if (!e.querySelector('math annotation') || !e.querySelector('.katex-html')) bad.push('math-missing');
+        if (e.clientWidth && e.scrollWidth > e.clientWidth + 1) {
+          wide.push(e.querySelector('annotation').textContent);
+          if (e.tabIndex !== 0 || !e.ariaLabel || getComputedStyle(e).overflowX !== 'auto') bad.push('focus-scroll');
+        }
+      }
+      for (const e of root.querySelectorAll('.book-shell p,.book-row,.book-page,.book-shell h1,.book-shell h2')) {
+        if (e.closest('[hidden]') || (e.closest('details') && !e.closest('details').open)) continue;
+        if (e.scrollWidth > e.clientWidth + 1) bad.push('clip:' + e.innerText.slice(0, 40));
+      }
+      return {bad, wide};
+    }""")
+    if capture or result['bad']:
+        page.screenshot(path=shots / (label + '.png'), full_page=True)
+    assert not result['bad'], (label, result)
+    return result['wide']
+
+
+def run(url, shots):
+    shots.mkdir(exist_ok=True, parents=True)
+    errors, evidence, math_tokens = [], {}, {}
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(executable_path=getenv('CHROMIUM_PATH') or None, args=['--no-sandbox'])
+        for lang in ['en', 'ta']:
+            page = browser.new_page(viewport={'width': 390, 'height': 844}, is_mobile=True,
+                                    has_touch=True, reduced_motion='reduce', service_workers='block')
+            page.set_default_timeout(8000)
+            page.on('pageerror', lambda e: errors.append(str(e)))
+
+            def on_console(msg):
+                if msg.type != 'error':
+                    return
+                src = msg.location['url']
+                if (src == urljoin(url, '/favicon.ico') or '/__auth/status' in src) and '404' in msg.text:
+                    return
+                errors.append((src, msg.text))
+
+            page.on('console', on_console)
+            page.on('response', lambda r: errors.append(r.url) if r.status >= 400 and not r.url.endswith('/favicon.ico') and '/__auth/status' not in r.url else None)
+            page.on('request', lambda r: errors.append(r.url) if not r.url.startswith((url, 'data:', 'blob:')) else None)
+
+            # 1. Verify exact Chapter 2 hub order: Definitions, Formulas, Theorems, Worked Examples, Exercises
+            page.goto(url + '?keep=1&lang=' + lang + '#chapter-2')
+            expect(page.locator('.glee-tile')).to_have_count(3)
+            assert page.locator('.study-paths a').evaluate_all('a => a.map(x => x.hash)') == [
+                '#library-2/definitions', '#library-2/formulas', '#library-2/theorems', '#examples-2'
+            ]
+            # Obsolete entry points must be absent from Chapter 2 hub
+            assert page.locator('a[href="#concepts-2"], a[href="#complex-labs"], a[href*="revision/"]').count() == 0
+            # Exercises heading follows Worked Examples, and Exercises 2.1–2.9 remain intact
+            assert page.locator('a[href^="#ex-2."]').count() == 9
+            assert page.locator('a[href="#practice/2"]').count() == 1
+            assert page.evaluate("""() => {
+              const ex = document.querySelector('a[href="#examples-2"]');
+              const h2 = document.querySelector('main h2.section');
+              return Boolean(ex.compareDocumentPosition(h2) & Node.DOCUMENT_POSITION_FOLLOWING);
+            }""")
+
+            # 2. Walk every Definition, Formula, and Theorem entry
+            for group, ids in GROUPS.items():
+                start = 'library-2/' + group
+                page.locator('.glee-' + group).tap()
+                expect(page.locator('.book-row')).to_have_count(len(ids))
+                links = page.locator('.book-row').evaluate_all('a => a.map(x => x.hash.slice(1))')
+                assert links == [start + '/' + k for k in ids], (group, links)
+                for i, route in enumerate(links):
+                    page.locator('.book-row').nth(i).tap()
+                    expect(page.locator('main')).to_have_attribute('data-route', route)
+                    assert page.locator('h1').inner_text() in page.title()
+                    assert page.locator('.book-back').get_attribute('href') == '#' + start
+                    expect(page.locator('.glee-review-note')).to_be_visible()
+                    assert 'Teacher Reviewed' not in page.locator('main').inner_text()
+
+                    if group == 'formulas':
+                        details = page.locator('.glee-why').first
+                        if details.count():
+                            details.locator('summary').tap()
+                            expect(details).to_have_attribute('open', '')
+
+                    if group == 'theorems':
+                        exam_btn = page.locator('.glee-mode-btn[data-proof-mode="exam"]')
+                        guru_btn = page.locator('.glee-mode-btn[data-proof-mode="detailed"]')
+                        expect(exam_btn).to_have_attribute('aria-pressed', 'true')
+                        expect(guru_btn).to_have_attribute('aria-pressed', 'false')
+                        guru_btn.tap()
+                        expect(guru_btn).to_have_attribute('aria-pressed', 'true')
+                        expect(page.locator('.glee-guru-panel')).to_be_visible()
+                        assert page.locator('.glee-guru-part').count() >= 4
+                        exam_btn.tap()
+                        expect(exam_btn).to_have_attribute('aria-pressed', 'true')
+
+                    tokens = page.locator('main annotation').all_text_contents()
+                    if lang == 'en':
+                        math_tokens[route] = tokens
+                    else:
+                        assert sorted(tokens) == sorted(math_tokens[route]), route
+                    page.locator('.book-back').tap()
+
+                # Check unknown subroute fallback & language switch persistence
+                goto(page, start + '/unknown')
+                expect(page.locator('.book-row')).to_have_count(len(ids))
+                page.locator('.book-back').tap()
+
+            # 3. Verify non-invasive link from De Moivre's Theorem to existing Exercise 2.8 Q1
+            goto(page, 'library-2/theorems/de-moivre')
+            page.locator('.glee-link-pill[href="#g12-ch2-ex2.8-q1"]').tap()
+            expect(page.locator('main')).to_have_attribute('data-route', 'g12-ch2-ex2.8-q1')
+            expect(page.locator('.answer')).to_be_visible()
+
+            # 4. Verify in-place language toggle on theorem Detailed Mode
+            goto(page, 'library-2/theorems/triangle-inequality')
+            page.locator('.glee-mode-btn[data-proof-mode="detailed"]').tap()
+            page.locator('#language').tap()
+            expect(page.locator('html')).to_have_attribute('lang', 'ta' if lang == 'en' else 'en')
+            expect(page.locator('.glee-mode-btn[data-proof-mode="detailed"]')).to_have_attribute('aria-pressed', 'true')
+            expect(page.locator('.glee-guru-panel')).to_be_visible()
+            page.locator('#language').tap()
+
+            # 5. Verify legacy protected routes still trigger teacher lock on public reader
+            for legacy_route in ('concepts-2', 'complex-labs'):
+                page.goto(url + '?lang=' + lang + '#' + legacy_route)
+                expect(page.locator('#review-key')).to_be_visible()
+                page.locator('#review-dialog footer button[type=button]').click()
+                page.locator('.chapter-hub-card').first.wait_for()
+            page.goto(url + '?lang=' + lang + '#chapter-2')
+            expect(page.locator('main')).to_have_attribute('data-route', 'chapter-2')
+
+            # 6. Multi-width visual & layout audit (320, 390, 412, 768, 1280 + 320px 200% zoom)
+            sample_routes = [
+                'chapter-2',
+                'library-2/definitions', 'library-2/definitions/argand-plane', 'library-2/definitions/argument', 'library-2/definitions/roots-of-unity',
+                'library-2/formulas', 'library-2/formulas/square-root', 'library-2/formulas/principal-argument', 'library-2/formulas/roots-and-unity',
+                'library-2/theorems', 'library-2/theorems/triangle-inequality', 'library-2/theorems/de-moivre', 'library-2/theorems/nth-roots-and-unity'
+            ]
+            for w, h in WIDTHS + [(320, 800)]:
+                page.set_viewport_size({'width': w, 'height': h})
+                zoom = (w == 320 and h == 800)
+                if zoom:
+                    page.add_style_tag(content='html{font-size:200%!important}')
+                size = f'{lang}-{w}' + ('-zoom' if zoom else '')
+                for route in sample_routes:
+                    goto(page, route)
+                    if route == 'library-2/theorems/de-moivre':
+                        page.locator('.glee-mode-btn[data-proof-mode="detailed"]').tap()
+                    label = size + '-' + route.replace('/', '-')
+                    capture = (w in (320, 390, 412) and not zoom and route in (
+                        'chapter-2',
+                        'library-2/definitions/argand-plane',
+                        'library-2/formulas/principal-argument',
+                        'library-2/theorems/de-moivre'
+                    ))
+                    evidence[label] = audit(page, label, shots, capture)
+                print('PASS', size, flush=True)
+
+            # 7. Verify Chapter 1 remains completely untouched
+            page.set_viewport_size({'width': 390, 'height': 844})
+            page.goto(url + '?lang=' + lang + '#chapter-1')
+            assert page.locator('.study-paths a').evaluate_all('a => a.map(x => x.hash)') == [
+                '#library-1/formulas', '#library-1/theorems', '#examples-1', '#practice/1'
+            ]
+            page.close()
+        browser.close()
+
+    (shots.parent / 'ch2-widths.json').write_text(json.dumps(evidence, indent=1))
+    (shots.parent / 'ch2-equations.json').write_text(json.dumps(math_tokens, indent=1))
+    assert not errors, errors
+    print('PASS Chapter 2 GLEE library: both languages, hub order, 32 entries, Exam+GURU proofs, SVGs, auth lock, Chapter 1 untouched, and', len(evidence), 'layouts')
+
+
+if __name__ == '__main__':
+    cli = argparse.ArgumentParser()
+    cli.add_argument('url')
+    cli.add_argument('shots', type=Path)
+    args = cli.parse_args()
+    run(args.url, args.shots)

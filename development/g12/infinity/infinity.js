@@ -75,17 +75,24 @@ window.InfinityReview = (() => {
     if (examplesTile) examplesTile.classList.add('study-examples');
     practiceTile.classList.add('study-practice');
     const library = chapter === 1 && window.ChapterOneLibrary;
+    const ch2Library = chapter === 2 && window.ChapterTwoLibrary;
     if (library) library.tiles(paths);
+    else if (ch2Library) ch2Library.tiles(paths);
     else paths.append(conceptsTile);
-    if (!library && window.TriggleStudy) {
+    if (!library && !ch2Library && window.TriggleStudy) {
       const revisionTile = hubTile('', TriggleGlyph.icon('sigma'), T('Formulas & Revision', 'சூத்திரங்களும் மீள்பார்வையும்'), '');
       revisionTile.href = './revision/index.html?grade=12&chapter=' + chapter + '&lang=' + lang;
       paths.append(revisionTile);
     }
     if (examplesTile) paths.append(examplesTile);
-    paths.append(practiceTile);
+    if (!ch2Library) paths.append(practiceTile);
     section.querySelector('.section-links')?.remove();
     section.querySelector('h2.section').before(paths);
+    if (ch2Library) {
+      const practiceWrap = el('div', '', 'glee-practice-wrap');
+      practiceWrap.append(practiceTile);
+      section.append(practiceWrap);
+    }
   }
 
   function routeEnhance(id) {
@@ -1477,6 +1484,10 @@ window.InfinityReview = (() => {
     if (!id.startsWith('practice/')) viewingPrevious = null;
     if (window.ChapterOneLibrary?.accepts(id)) {
       ChapterOneLibrary.render(id);
+      return true;
+    }
+    if (window.ChapterTwoLibrary?.accepts(id)) {
+      ChapterTwoLibrary.render(id);
       return true;
     }
     if (id === 'labs' || id === 'complex-labs') {
