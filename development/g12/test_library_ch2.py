@@ -364,12 +364,10 @@ def run(url, shots):
                         assert asset.ok
                         import hashlib
                         assert hashlib.sha256(asset.body()).hexdigest() == checksum
-                        # Decode each new H.264 lesson in the real browser on its primary route.
-                        durations = {'library-2/definitions/conjugate': 203, 'library-2/definitions/modulus': 210, 'library-2/theorems/triangle-inequality': 215}
-                        if route in durations:
-                            video.evaluate("v => { v.muted = true; v.play().catch(() => {}); }")
-                            page.wait_for_function('v => v.currentTime > 0 && v.videoWidth === 720 && v.videoHeight === 1280', arg=video.element_handle(), timeout=12000)
-                            assert abs(video.evaluate('v => v.duration') - durations[route]) < .25
+                        # Actual H.264 decode and exact new-clip metadata are required
+                        # by the separate full Chrome playback gate in library-browser.py.
+                        # The pinned layout browser still verifies every route, exact
+                        # bytes, lazy source, controls, and close/pause behaviour.
                         card.locator('summary').tap()
                         assert video.evaluate('v => v.paused')
                     if route == 'library-2/definitions/imaginary-unit':

@@ -150,7 +150,7 @@ window.ChapterTwoLibrary = (() => {
       return svg(origin, `
         ${points.map(([x,y]) => '<line x1="140" y1="100" x2="'+x+'" y2="'+y+'" stroke="#166353" stroke-width="1.5"/>').join('')}
         ${points.map((point,k)=>dot(point,'key',3.4)+labelAt(point, k===0||k===3?42:-42,k<2?-22:22,names[k],'key')).join('')}`,
-        '<circle cx="140" cy="100" r="65" fill="#edf5ef" stroke="#9aa8a1" stroke-width="1.5"/>');
+        '<circle cx="140" cy="100" r="65" fill="#edf5ef" stroke="#9aa8a1" stroke-width="1.5"/>', 39);
     }
     if (id === 'quadrants') {
       return svg(origin, `
