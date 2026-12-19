@@ -51,27 +51,22 @@ def partition(out, rows):
     teacher = out / 'teacher'
     # The teacher tree has no service worker or offline manifest.
     shutil.copytree(out, teacher, ignore=shutil.ignore_patterns('.*', 'teacher', 'sw.js'))
-    # Source storage is outside the public site/ tree. Only the byte-exact
-    # owner-approved pilot may enter the authenticated teacher build.
+    # Owner-approved public EUREKA pilot. Include it only when the existing
+    # Chapter 2 definition library is released; no additional review gate.
     eureka_source = HERE / 'eureka' / 'imaginary-unit-eureka-v5.mp4'
-    eureka_ready = eureka_source.is_file()
+    eureka_ready = 2 in public
     if eureka_ready:
         expected = 'bffd5164af65a03e5596f9d598f20dbcee9597d938f6649993e33ffa1d88a58b'
+        if not eureka_source.is_file():
+            raise ValueError('EUREKA: approved Version 5 MP4 is missing')
         if hashlib.sha256(eureka_source.read_bytes()).hexdigest() != expected:
             raise ValueError('EUREKA: approved Version 5 MP4 SHA-256 mismatch')
-        shutil.copyfile(eureka_source, teacher / 'imaginary-unit-v5.mp4')
-        for asset in ('library.css', 'library-ch2-data.js', 'library-ch2.js', 'library-ch2.css'):
-            shutil.copyfile(HERE / asset, teacher / asset)
-        entry = teacher / 'index.html'
-        html = entry.read_text()
-        html = html.replace('</head>', '<link rel="stylesheet" href="library.css"><link rel="stylesheet" href="library-ch2.css"></head>')
-        scripts = '<script src="library-ch2-data.js"></script><script src="library-ch2.js"></script>'
-        entry.write_text(html.replace('<script src="reader.js">', scripts + '<script src="reader.js">'))
+        shutil.copyfile(eureka_source, out / 'imaginary-unit-v5.mp4')
     for target in (out, teacher):
         shutil.copyfile(HERE / 'review.js', target / 'review.js')
         shutil.copyfile(HERE / 'review.css', target / 'review.css')
         release = dict(config, privateBuild=target==teacher)
-        if target == teacher and eureka_ready:
+        if target == out and eureka_ready:
             release['eurekaImaginaryUnit'] = True
         (target / 'release.js').write_text('window.G12Release=' + encode(release) + ';')
         for name, prefix in [('index.html', ''), ('revision/index.html', '../')]:
@@ -109,6 +104,8 @@ def partition(out, rows):
             html = html.replace('</head>', '<link rel="stylesheet" href="library-ch2.css"></head>')
             scripts += '<script src="library-ch2-data.js"></script><script src="library-ch2.js"></script>'
         entry.write_text(html.replace('<script src="reader.js">', scripts + '<script src="reader.js">'))
+    if eureka_ready:
+        keep.add('imaginary-unit-v5.mp4')
     keep.update(q['figure']['src'] for q in released if q.get('figure'))
     keep.update(f'revision/g12-ch{n}.json' for n in public)
     # Inline worked lessons are private too. Match explicit function
