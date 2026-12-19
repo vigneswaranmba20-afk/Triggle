@@ -44,7 +44,7 @@ def revisions():
             s(1, 'Equate imaginary parts', 'கற்பனைப் பகுதிகளைச் சமப்படுத்துக',
               r'-x+y+2=2y+2', r'x+y=0\qquad(2)'),
             s(1, 'Add (1), (2) and substitute', '(1), (2) ஐக் கூட்டிப் பிரதியிடுக',
-              r'2x=-2\Rightarrow x=-1', r'y=-x=1', r'x=-1,\quad y=1')],
+              r'2x=-2\Rightarrow x=-1', r'-1+y=0\Rightarrow y=1', r'x=-1,\quad y=1')],
         'ex2.3-q3': [
             s(1, 'Inverse rules and first number', 'நேர்மாறு விதிகளும் முதல் எண்ணும்',
               r'-z,\quad z^{-1}=\frac{\bar z}{|z|^2}\ (z\ne0)',
@@ -153,6 +153,9 @@ def revisions():
         ]
         end = [rf'xy{sign}0,\ x>0\Rightarrow x={sx},\ y={sy}', rf'x+iy=\pm {roots}']
         if part == 'ii':
+            # Keep the modulus and sign calculation legible at 320 CSS px.
+            middle[0:1] = [r'x^2+y^2=|-6+8i|', r'=\sqrt{(-6)^2+8^2}=10']
+            end[0:1] = [r'xy>0,\quad x>0', r'x=\sqrt2,\quad y=2\sqrt2']
             steps['ex2.5-q10-'+part] = [intro, s(2, 'Modulus, squares and both roots', 'மட்டு, வர்க்கங்கள், இரு மூலங்கள்', *middle, *end)]
         else:
             steps['ex2.5-q10-'+part] = [intro,
@@ -165,9 +168,11 @@ def revisions():
             s(1, 'Euler’s formula', 'ஆய்லர் வாய்பாடு',
               r'p=e^{i\alpha},\quad q=e^{i\beta},\quad r=e^{i\gamma}', r'p+q+r=0'),
             s(1, 'Cubic identity', 'கன முற்றொருமை',
+              r'S=p^2+q^2+r^2-pq-qr-rp',
               r'p^3+q^3+r^3-3pqr',
-              r'=(p+q+r)(p^2+q^2+r^2-pq-qr-rp)=0',
-              r'e^{3i\alpha}+e^{3i\beta}+e^{3i\gamma}=3e^{i(\alpha+\beta+\gamma)}'),
+              r'=(p+q+r)S=0',
+              r'e^{3i\alpha}+e^{3i\beta}+e^{3i\gamma}',
+              r'=3e^{i(\alpha+\beta+\gamma)}'),
             s(1, en, ta, rf'{fn}3\alpha+{fn}3\beta+{fn}3\gamma', rf'=3{fn}(\alpha+\beta+\gamma)')]
 
     examples = {

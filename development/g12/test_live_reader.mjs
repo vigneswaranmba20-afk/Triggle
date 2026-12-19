@@ -51,7 +51,14 @@ export async function checkComplexSolutions(page, preview) {
         assert.equal(await main.locator('.answer:visible').count(), detailed ? parts || 1 : 1);
         assert.equal(await panel.locator('.answer + .vp-stage > h3').count(), detailed ? parts || 1 : 0);
         const math = (await panel.locator('annotation').allTextContents()).join('|').replace(/\s/g, '');
-        for (const expression of expected) assert(math.includes(expression), `${lang} ${key} ${mode} missing ${expression}`);
+        // The approved Exam Mode general-angle derivation intentionally differs
+        // from Detailed Mode's six trial powers. Keep both assertions strict.
+        const examAngle = {
+          'ex2.4-q6-i': [String.raw`\sin\frac{n\pi}6=0`, String.raw`n=6k`, String.raw`n_{\min}=6`],
+          'ex2.4-q6-ii': [String.raw`\cos\frac{n\pi}6=0`, String.raw`n=3+6k`, String.raw`n_{\min}=3`],
+        };
+        const required = !detailed && examAngle[key] ? examAngle[key] : expected;
+        for (const expression of required) assert(math.includes(expression), `${lang} ${key} ${mode} missing ${expression}`);
         if (key === 'ex2.5-q7') assert.equal(math.includes('504+72S'), mode === 'detailed');
         if (lang === 'ta') assert.match(await panel.innerText(), /[\u0B80-\u0BFF]/u);
         assert.equal(await main.locator('.katex-error,.math-fallback').count(), 0);
