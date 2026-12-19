@@ -275,15 +275,25 @@ def run(url, shots):
                     assert page.locator('.book-back').get_attribute('href') == '#' + start
                     expect(page.locator('.glee-review-note')).to_be_visible()
                     assert 'Teacher Reviewed' not in page.locator('main').inner_text()
-                    # Public English-only EUREKA pilot; never preload the MP4.
-                    card = page.locator('.glee-eureka-video')
-                    expected_video = route == 'library-2/definitions/imaginary-unit' and lang == 'en'
-                    expect(card).to_have_count(int(expected_video))
-                    if expected_video:
-                        assert card.evaluate("""card =>
-                          card.nextElementSibling?.matches('section') &&
-                          card.nextElementSibling.querySelector('h2')?.textContent === 'Definition'
-                        """), 'Discovery video must immediately precede the definition'
+                    # Public English-only EUREKA Gold, loaded only on demand.
+                    cards = page.locator('.glee-eureka-video')
+                    expected = {
+                        'library-2/definitions/imaginary-unit': [('imaginary-unit-v5.mp4', 'bffd5164af65a03e5596f9d598f20dbcee9597d938f6649993e33ffa1d88a58b')],
+                        'library-2/definitions/rectangular-form': [('eureka-02-rectangular-form.mp4', '6265e89402f41f98768f8af349850d796a32e1b3df4c327e5958896f548310ef')],
+                        'library-2/definitions/argand-plane': [('eureka-02-rectangular-form.mp4', '6265e89402f41f98768f8af349850d796a32e1b3df4c327e5958896f548310ef')],
+                        'library-2/definitions/equality': [('eureka-03-equality-gold.mp4', 'e94577a129fb9990c426e6e006326eafb3ee83d623152e093a6f0f553ed0d96e')],
+                        'library-2/formulas/complex-arithmetic': [('eureka-04-addition-subtraction-revised.mp4', 'eee3acbb7cfc7829da2a4598ea704e6de10fe636c8d85b19e04922e4f5e20876'), ('eureka-05-multiplication-division-inverse.mp4', '775dde28cc4075740c462cfedb7146582378f74f01bebd9a7203d41d58077ad9')],
+                        'library-2/theorems/multiplicative-inverse': [('eureka-05-multiplication-division-inverse.mp4', '775dde28cc4075740c462cfedb7146582378f74f01bebd9a7203d41d58077ad9')],
+                    }.get(route, []) if lang == 'en' else []
+                    expect(cards).to_have_count(len(expected))
+                    for ci, (filename, checksum) in enumerate(expected):
+                        card = cards.nth(ci)
+                        assert card.evaluate("""card => {
+                          const section = card.closest('section');
+                          if (!section) return false;
+                          const previous = card.previousElementSibling;
+                          return !!previous && previous.tagName !== 'H2';
+                        }"""), 'Video must follow the key formula within the section'
                         video = card.locator('video')
                         assert video.get_attribute('src') is None
                         assert video.get_attribute('autoplay') is None
@@ -291,12 +301,11 @@ def run(url, shots):
                         assert video.get_attribute('controls') is not None
                         assert video.get_attribute('playsinline') is not None
                         card.locator('summary').tap()
-                        expect(video).to_have_attribute('src', 'imaginary-unit-v5.mp4')
-                        # Verify the exact asset is served, including real bytes.
+                        expect(video).to_have_attribute('src', filename)
                         asset = page.request.get(video.evaluate('v => v.src'))
                         assert asset.ok
                         import hashlib
-                        assert hashlib.sha256(asset.body()).hexdigest() == 'bffd5164af65a03e5596f9d598f20dbcee9597d938f6649993e33ffa1d88a58b'
+                        assert hashlib.sha256(asset.body()).hexdigest() == checksum
                         card.locator('summary').tap()
                         assert video.evaluate('v => v.paused')
                     if route == 'library-2/definitions/imaginary-unit':

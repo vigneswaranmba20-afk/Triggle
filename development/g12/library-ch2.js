@@ -407,6 +407,7 @@ window.ChapterTwoLibrary = (() => {
 
     const stmt = el('section');
     stmt.append(el('h2', T('Statement', 'கூற்று')), ...item.statement.map(block));
+    stmt.append(...eurekaCards('theorems', item));
     article.append(stmt);
 
     const proofSec = el('section', '', 'glee-proof-section');
@@ -515,30 +516,84 @@ window.ChapterTwoLibrary = (() => {
     return figure;
   }
 
-  // Public, owner-approved English pilot. Independent of the old video library.
-  function eurekaImaginaryVideo() {
-    if (lang !== 'en' || window.G12Release?.eurekaImaginaryUnit !== true) return null;
+  // EUREKA: a single source file can support more than one relevant route.
+  // English on-screen content; do not mislabel it as Tamil.
+  const eurekaAssets = [
+    {
+      "src": "imaginary-unit-v5.mp4",
+      "title": "The Mystery of −1",
+      "duration": "2:31"
+    },
+    {
+      "src": "eureka-02-rectangular-form.mp4",
+      "title": "Rectangular Form & Argand Plane",
+      "duration": "3:18"
+    },
+    {
+      "src": "eureka-03-equality-gold.mp4",
+      "title": "Equality of Complex Numbers",
+      "duration": "3:23"
+    },
+    {
+      "src": "eureka-04-addition-subtraction-revised.mp4",
+      "title": "Complex Addition & Subtraction",
+      "duration": "3:51"
+    },
+    {
+      "src": "eureka-05-multiplication-division-inverse.mp4",
+      "title": "Complex Multiplication, Division & Inverse",
+      "duration": "5:34"
+    }
+  ];
+  const eurekaRoutes = {
+    "definitions/imaginary-unit": [
+      0
+    ],
+    "definitions/rectangular-form": [
+      1
+    ],
+    "definitions/argand-plane": [
+      1
+    ],
+    "definitions/equality": [
+      2
+    ],
+    "formulas/complex-arithmetic": [
+      3,
+      4
+    ],
+    "theorems/multiplicative-inverse": [
+      4
+    ]
+  };
+
+  function eurekaVideo(asset) {
     const details = el('details', '', 'glee-eureka-video');
     const summary = el('summary');
     const play = el('span', '▶', 'glee-eureka-play');
     play.setAttribute('aria-hidden','true');
     const text = el('span', '', 'glee-eureka-title');
-    text.append(el('strong','The Mystery of −1'),el('small','Silent Mathematics · 2:31'));
+    text.append(el('strong',asset.title),el('small','Silent Mathematics · '+asset.duration));
     summary.append(play,text);
     const video = el('video');
     video.controls = true;
     video.playsInline = true;
     video.preload = 'none';
-    video.setAttribute('aria-label','The Mystery of −1 — silent mathematics animation in English');
+    video.setAttribute('aria-label',asset.title+' — silent mathematics animation in English');
     const error = el('p','Video unavailable. Please try reopening the lesson.','glee-eureka-error');
     error.hidden = true;
     video.addEventListener('error',()=>{error.hidden=false;});
     details.append(summary,video,error);
     details.addEventListener('toggle',()=>{
-      if (details.open && !video.hasAttribute('src')) video.src = 'imaginary-unit-v5.mp4';
+      if (details.open && !video.hasAttribute('src')) video.src = asset.src;
       if (!details.open) video.pause();
     });
     return details;
+  }
+
+  function eurekaCards(group, item) {
+    if (lang !== 'en' || window.G12Release?.eurekaVideos !== true) return [];
+    return (eurekaRoutes[group+'/'+item.id] || []).map(i=>eurekaVideo(eurekaAssets[i]));
   }
 
   function renderEntryPaper(group, item) {
@@ -547,15 +602,20 @@ window.ChapterTwoLibrary = (() => {
     const meta = el('div', '', 'glee-meta');
     if (item.badge) meta.append(el('span', translate(item.badge), 'glee-badge glee-badge-' + group));
     if (meta.childNodes.length) article.append(meta);
+    let placed = false;
+    const cards = eurekaCards(group,item);
     for (const part of item.sections) {
       const section = el('section');
       const imaginary = group === 'definitions' && item.id === 'imaginary-unit';
-      section.append(el('h2', translate(part)), ...part.blocks.map(b =>
-        imaginary && part.en === 'A quarter-turn' && b.tex?.startsWith(String.raw`\begin{array}{ccccc}`)
-          ? eurekaQuarterTurn() : block(b)));
-      if (imaginary && part.en === 'Definition') {
-        const video = eurekaImaginaryVideo();
-        if (video) article.append(video);
+      section.append(el('h2', translate(part)));
+      for (const b of part.blocks) {
+        section.append(imaginary && part.en === 'A quarter-turn' && b.tex?.startsWith(String.raw`\begin{array}{ccccc}`)
+          ? eurekaQuarterTurn() : block(b));
+        // Definition/key formula → discovery video → explanation.
+        if (!placed && b.primary && cards.length) {
+          section.append(...cards);
+          placed = true;
+        }
       }
       article.append(section);
     }
@@ -609,7 +669,7 @@ window.ChapterTwoLibrary = (() => {
   }
 
   function leave() {
-    root.querySelector('.glee-eureka-video video')?.pause();
+    root.querySelectorAll('.glee-eureka-video video').forEach(video=>video.pause());
     if (root.querySelector('.glee-shell')) document.title = originalTitle;
   }
 
