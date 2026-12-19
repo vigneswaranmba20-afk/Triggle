@@ -8,6 +8,9 @@ from pathlib import Path
 import threading
 from playwright.sync_api import expect, sync_playwright
 from socrates_hydra import overlay
+from edition2025.ch2_exam_revision import revisions
+
+CH2_EXAM = revisions()
 
 class Silent(SimpleHTTPRequestHandler):
     def log_message(self,*args):
@@ -41,7 +44,7 @@ def open_detailed_solution(page, rid, overlays):
     expect(panel).to_have_attribute('data-mode', 'exam')
     work = panel.locator(f'[id="part-{rid}"]') if rid.startswith(("g12-ch2-ex2.2-q1-", "g12-ch2-ex2.4-q5-")) else panel
     assert [int(m) for m in work.locator('.vp-mark').evaluate_all('nodes => nodes.map(n => n.dataset.marks)')] == [
-        step['m'] for step in overlays[rid]['steps']
+        step['m'] for step in CH2_EXAM.get(rid, overlays[rid]['steps'])
     ], rid
     detailed.click()
     expect(detailed).to_have_attribute('aria-pressed', 'true')
