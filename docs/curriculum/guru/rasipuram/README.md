@@ -4,15 +4,15 @@ This is a Detailed Mode editorial checkpoint. The production reader still serves
 
 ## Reading the evidence
 
-[The ledger](04_PROGRESS_LEDGER.csv) has one row per terminal task and language. Its checkpoint is the chapter snapshot before the final typesetting pass. Filter on the stable ID plus language for a reader route. The 15 examples with grouped parts contribute 42 rows in each medium. [The register](05_CORRECTION_REGISTER.csv) uses a common issue ID for translations of the same change. A stage number is one-based and its offset counts preceding original equations. Each check gives the reason for accepting the result, or a counterexample or condition when the source is defective. The file records editorial work on an explanation separately from permission to grade the problem.
+[The ledger](04_PROGRESS_LEDGER.csv) has one row per terminal task and language. Each checkpoint identifies the chapter snapshot or the subsequent correction for that row. Filter on the stable ID plus language for a reader route. The 15 examples with grouped parts contribute 42 rows in each medium. [The register](05_CORRECTION_REGISTER.csv) uses a common issue ID for translations of the same change. A stage number is one-based and its offset counts preceding original equations. Each check gives the reason for accepting the result, or a counterexample or condition when the source is defective. The file records editorial work on an explanation separately from permission to grade the problem.
 
-| Chapter | Sections | Numbered exercises | Worked examples | MCQs included in exercises | Reader IDs | Individual tasks | Practice links | Corrected EN + TA | Blocked EN + TA |
+| Chapter | Sections | Numbered exercises | Worked examples | MCQs included in exercises | Reader IDs | Individual tasks | Practice links | Corrected EN + TA | Open notes EN + TA |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 3 | 3.1–3.7 | 46 | 31 | 10 | 86 | 87 | 3 | 167 | 5 |
-| 4 | 4.1–4.6 | 51 | 29 | 20 | 110 | 123 | 19 | 218 | 2 |
-| 5 | 5.1–5.6 | 69 | 41 | 25 | 134 | 138 | 22 | 265 | 3 |
-| 6 | 6.1–6.10 | 98 | 56 | 25 | 158 | 167 | 22 | 312 | 4 |
-| Total | 29 | 264 | 157 | 80 | 488 | 515 | 66 | 962 | 14 |
+| 3 | 3.1–3.7 | 46 | 31 | 10 | 86 | 87 | 3 | 172 | 0 |
+| 4 | 4.1–4.6 | 51 | 29 | 20 | 110 | 123 | 19 | 220 | 0 |
+| 5 | 5.1–5.6 | 69 | 41 | 25 | 134 | 138 | 22 | 268 | 0 |
+| 6 | 6.1–6.10 | 98 | 56 | 25 | 158 | 167 | 22 | 316 | 0 |
+| Total | 29 | 264 | 157 | 80 | 488 | 515 | 66 | 976 | 0 |
 
 The final two columns count language presentations per reader ID. Each medium contains 331 exercise IDs, including 104 individually routed subparts, and 157 examples. All 421 numbered items already had answers. The changes add 872 bilingual reasoning blocks, revise guidance on 130 IDs and put each Detailed answer immediately before the localized rationale. The separate vector demonstration keeps its original proof and interactive check. No additional methods or public items were introduced.
 
@@ -28,7 +28,13 @@ Use the Grade 12 Volume I EN and TA files identified by the 2025 reference manif
 
 These checks address foundational meaning, reasons for choosing the method, reproducible operations, validity conditions, discovery and independent verification. The principle IDs identify relevant checks on a solution. A new alternative method is warranted only when it improves the explanation.
 
-## Unresolved textbook conditions
+## Detailed Mode textbook corrections
+
+The eight questions below now have suggested corrections in both languages. Six affect both editions and two concern the Tamil edition. The 14 previously open editorial decisions are resolved for Detailed Mode only. These suggestions are independent explanations, without official errata or permission to change grading. The printed question and choices stay visible. Where the shared reader abbreviates a vector stem, the expanded view supplies the textbook wording.
+
+The note explains the change before the derivation. The highlighted answer addresses the proposed reading. Closing the disclosure or returning to Exam restores the original answer. For 3.7 Q8 ask for the strongest necessary condition among the listed choices and retain the exact existence proof. For 5.6 Q6 solve the printed rectangle first, then change the first constant to +12 and ask for the centre in both languages. For 6.10 Q3 ask for magnitude and for Q4 require the same direction.
+
+Run `python development/g12/test_rasipuram_corrections.py CANDIDATE` against a curriculum-check build to verify the original prompts, choices, scoring eligibility, localized revisions and reasons, working, answer placement and return to the closed view at four widths. Use a separate build from 89e54566 as the baseline to compare this follow-up alone.
 
 | Exercise and question | Medium | Reason to retain the existing restriction |
 |---|---|---|
@@ -41,7 +47,7 @@ These checks address foundational meaning, reasons for choosing the method, repr
 | 6.10 Q3 | Both | The ordered scalar triple product changes sign with orientation. |
 | 6.10 Q4 | Both | Parallel unit vectors can point in opposite directions. |
 
-The first six IDs retain their historical GURU exclusions. The two vector explanations have reviewed working and remain unscored. Resolve the printed relations, choice text or orientation assumptions through separate authorized source review. Keep all existing holds, including any additional Practice exclusions.
+The first six IDs retain their historical GURU exclusions. The two vector explanations have reviewed working and remain unscored. A change to any printed relation, option or assessment policy would require separate source review. Keep all existing holds, including any additional Practice exclusions.
 
 ## Replaying the checks
 
