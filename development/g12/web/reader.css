@@ -605,6 +605,7 @@ main[data-route^="g12-ch1-"] .case-links{display:flex;flex-wrap:wrap;gap:.6rem;m
 main[data-route^="g12-ch1-"] .case-links a{display:flex;align-items:center;min-height:44px;padding:.25rem .75rem}
 main[data-route^="g12-ch1-"] .case-links [aria-current],
 main[data-route^="g12-ch1-"] [data-case][aria-current]{border-inline-start:3px solid currentColor;padding-inline-start:.75rem}
+main[data-route^="g12-ch2-"] .vp-panel[data-mode="detailed"] .answer,
 main[data-route^="g12-ch1-"] .vp-panel[data-mode="detailed"] .answer{margin-inline:-.5rem;padding-inline:.5rem}
 main[data-route^="g12-ch1-"] .answer .katex-display>.katex>.katex-html{white-space:normal}
 
