@@ -138,6 +138,8 @@ def run(build, shots):
     chapters = {q['chapter'] for q in questions}
     rows = [q for q in questions if q['chapter'] == 2 and q.get('kind') != 'textbook-example']
     assert len(rows) == 112, len(rows)
+    examples = [q for q in questions if q['chapter'] == 2 and q.get('kind') == 'textbook-example']
+    assert len(examples) == 36
     try:
         with sync_playwright() as pw:
             browser = pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH') or None, args=['--no-sandbox'])
@@ -176,14 +178,29 @@ def run(build, shots):
                 if p.locator('html').get_attribute('lang') != lang:
                     p.locator('#language').tap()
                 check_grouped_questions(p, lang)
-                for r in rows:
+                for r in rows + examples:
                     p.evaluate('(id) => location.hash = id', r['id'])
                     p.wait_for_function('(id) => document.querySelector("main").dataset.route === id', arg=r['id'])
                     open_detailed_solution(p, r['id'], overlays)
-                    assert p.locator('.answer').inner_text().strip(), r['id']
+                    answers = p.locator('main .answer')
+                    parts = p.locator('.complex-part').count()
+                    expect(answers).to_have_count(parts or 1)
+                    assert all(text.strip() for text in answers.all_inner_texts()), r['id']
+                    if r['id'] in overlays:
+                        why = 'Why this works' if lang == 'en' else 'இம்முறை ஏன் பொருந்தும்?'
+                        verify = 'Look back and verify' if lang == 'en' else 'மீண்டும் பார்த்துச் சரிபார்க்க'
+                        assert answers.evaluate_all("""(nodes, [why, verify]) => nodes.every(answer => {
+                            const reason = answer.nextElementSibling;
+                            const check = reason?.nextElementSibling;
+                            return answer.offsetHeight > 0 &&
+                                answer.previousElementSibling?.matches('[data-solution-step]') &&
+                                reason?.querySelector('h3')?.textContent === why &&
+                                check?.querySelector('h3')?.textContent === verify &&
+                                answer.closest('.complex-part,.vp-panel')?.querySelectorAll('.answer').length === 1;
+                        })""", [why, verify]), r['id']
                     assert p.locator('.katex-error').count() == 0, r['id']
                     assert p.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'), (lang, r['id'])
-                print(f'PASS 112 Chapter 2 question/deep/answer routes ({lang})', flush=True)
+                print(f'PASS 148 Chapter 2 question/deep/answer routes ({lang})', flush=True)
 
                 p.evaluate('() => location.hash = "complex-labs"')
                 p.wait_for_function('() => document.querySelector("main").dataset.route === "complex-labs"')
