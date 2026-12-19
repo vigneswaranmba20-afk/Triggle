@@ -62,7 +62,7 @@ window.InfinityReview = (() => {
     const exampleCount = questions.filter(q => chapterOf(q) === chapter && q.kind === 'textbook-example').length;
     const paths = el('div', '', 'hub-tiles study-paths');
     if (chapter === 2 && window.ChapterTwoLibrary) {
-      ChapterTwoLibrary.tiles(paths, exampleCount);
+      ChapterTwoLibrary.tiles(paths, exampleCount, bank(chapter).items.length);
       section.append(paths);
       return;
     }

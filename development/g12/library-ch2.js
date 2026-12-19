@@ -24,9 +24,8 @@ window.ChapterTwoLibrary = (() => {
   const label = group => T(groups[group][0], groups[group][1]);
   const url = (group, item) => base + group + (item ? '/' + item.id : '');
 
-  function tiles(paths, exampleCount) {
+  function tiles(paths, exampleCount, practiceCount) {
     const items = chapterTwoExercises();
-    const mcqs = items.filter(q => q.options);
     const icons = {
       definitions: BOOK_ICON,
       formulas: TriggleGlyph.icon('sigma'),
@@ -41,7 +40,7 @@ window.ChapterTwoLibrary = (() => {
       hubTile('examples-2', TriggleGlyph.icon('explain'), T('Worked Examples', 'எடுத்துக்காட்டுகள்'), String(exampleCount)),
       hubTile(url('exercises'), TriggleGlyph.icon('exercises'), T('Exercises', 'பயிற்சிகள்'),
         String(new Set(items.map(q => q.exercise)).size)),
-      hubTile('ex-' + mcqs[0].exercise, CHECKLIST_ICON, T('MCQs', 'பலவுள் தெரிவு'), String(mcqs.length))
+      hubTile('practice/2', CHECKLIST_ICON, T('MCQ Practice', 'பலவுள் தெரிவுப் பயிற்சி'), String(practiceCount))
     );
     for (const tile of paths.children) tile.classList.add('book-tile');
   }

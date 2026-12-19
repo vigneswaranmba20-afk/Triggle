@@ -238,22 +238,35 @@ def run(url, shots):
             page.on('response', lambda r: errors.append(r.url) if r.status >= 400 and not r.url.endswith('/favicon.ico') and '/__auth/status' not in r.url else None)
             page.on('request', lambda r: errors.append(r.url) if not r.url.startswith((url, 'data:', 'blob:')) else None)
 
-            # Both paths to the textbook MCQs must use the same exercise and IDs.
+            # The hub opens interactive practice; Exercise 2.9 retains the textbook index.
             page.goto(url + '?keep=1&lang=' + lang + '#chapter-2')
             expect(page.locator('.glee-tile')).to_have_count(3)
             assert page.locator('.study-paths a').evaluate_all('a => a.map(x => x.hash)') == [
                 '#library-2/definitions', '#library-2/formulas', '#library-2/theorems',
-                '#examples-2', '#library-2/exercises', '#ex-2.9'
+                '#examples-2', '#library-2/exercises', '#practice/2'
             ]
             assert page.locator('a[href="#concepts-2"], a[href="#complex-labs"], a[href*="revision/"], main h2.section, .exercise-tile').count() == 0
-            assert page.locator('.study-paths small').all_text_contents() == ['10','10','12','36','9','25']
+            counts = page.locator('.study-paths small').all_text_contents()
+            assert counts[:5] == ['10','10','12','36','9']
+            practice_count = int(counts[5])
+            assert practice_count > 0
+            practice_tile = page.locator('.study-paths a[href="#practice/2"]')
+            assert ('MCQ Practice' if lang == 'en' else 'பலவுள் தெரிவுப் பயிற்சி') in practice_tile.inner_text()
+            practice_tile.tap()
+            expect(page.locator('main')).to_have_attribute('data-route', 'practice/2')
+            expect(page.locator('.study-start')).to_be_enabled()
+            assert int(page.locator('.infinity-counter').inner_text().split()[0]) == practice_count
+            assert page.locator('.exercise-grid').count() == 0
+            assert page.locator('input[name="combination"][value="learn:all"]').count() == 1
+            assert page.locator('input[name="combination"][value="exam:all"]').count() == 1
+            goto(page, 'chapter-2')
             page.locator('.study-paths a[href="#library-2/exercises"]').tap()
             exercises = page.locator('.exercise-tile')
             expect(exercises).to_have_count(9)
             assert exercises.evaluate_all('a => a.map(x => x.hash)') == [f'#ex-2.{i}' for i in range(1,10)]
             assert [int(v.split()[0]) for v in exercises.locator('small').all_text_contents()] == [6,4,5,13,15,11,12,15,25]
-            page.locator('.book-back').tap()
-            page.locator('.study-paths a[href="#ex-2.9"]').tap()
+            exercises.last.tap()
+            expect(page.locator('main')).to_have_attribute('data-route', 'ex-2.9')
             expect(page.locator('a[href="#practice/2"]')).to_have_count(1)
             mcqs = page.locator('.exercise-grid a')
             assert mcqs.evaluate_all('a => a.map(x => x.hash)') == [f'#g12-ch2-ex2.9-q{i}' for i in range(1,26)]
