@@ -146,16 +146,17 @@ def revisions():
     ]:
         intro = s(1, 'Compare real and imaginary parts', 'மெய் மற்றும் கற்பனைப் பகுதிகளை ஒப்பிடுக',
                   rf'(x+iy)^2={value},\quad x,y\in\mathbb R', rf'x^2-y^2={a},\quad 2xy={b}')
+        # Use short, legible equation rows for all three square-root subparts.
+        sa = f'({a})' if a.startswith('-') else a
+        sb = f'({b})' if b.startswith('-') else b
         middle = [
-            rf'x^2+y^2=|{value}|=\sqrt{{({a})^2+({b})^2}}={modulus}',
+            rf'x^2+y^2=|{value}|',
+            rf'=\sqrt{{{sa}^2+{sb}^2}}={modulus}',
             rf'x^2=\frac{{{modulus}+({a})}}2={xx}',
             rf'y^2=\frac{{{modulus}-({a})}}2={yy}',
         ]
-        end = [rf'xy{sign}0,\ x>0\Rightarrow x={sx},\ y={sy}', rf'x+iy=\pm {roots}']
+        end = [rf'xy{sign}0,\quad x>0', rf'x={sx},\quad y={sy}', rf'x+iy=\pm {roots}']
         if part == 'ii':
-            # Keep the modulus and sign calculation legible at 320 CSS px.
-            middle[0:1] = [r'x^2+y^2=|-6+8i|', r'=\sqrt{(-6)^2+8^2}=10']
-            end[0:1] = [r'xy>0,\quad x>0', r'x=\sqrt2,\quad y=2\sqrt2']
             steps['ex2.5-q10-'+part] = [intro, s(2, 'Modulus, squares and both roots', 'மட்டு, வர்க்கங்கள், இரு மூலங்கள்', *middle, *end)]
         else:
             steps['ex2.5-q10-'+part] = [intro,
