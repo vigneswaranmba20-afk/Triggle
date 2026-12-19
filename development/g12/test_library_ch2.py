@@ -275,6 +275,22 @@ def run(url, shots):
                     assert page.locator('.book-back').get_attribute('href') == '#' + start
                     expect(page.locator('.glee-review-note')).to_be_visible()
                     assert 'Teacher Reviewed' not in page.locator('main').inner_text()
+                    # The EUREKA pilot must not appear in the public reader.
+                    assert page.locator('.glee-eureka-video').count() == 0
+                    if route == 'library-2/definitions/imaginary-unit':
+                        wheel = page.locator('.glee-quarter-turn-svg')
+                        expect(wheel).to_be_visible()
+                        expect(wheel.locator('.eureka-arc')).to_have_count(4)
+                        labels = wheel.locator('text').all_text_contents()
+                        assert labels.count('× i') == 4
+                        assert {'1', 'i', '−1', '−i', '0', '90°'} <= set(labels)
+                        assert wheel.evaluate("""svg => [...svg.querySelectorAll('.eureka-arc')].every(p => {
+                          const a = p.getPointAtLength(0);
+                          const b = p.getPointAtLength(p.getTotalLength());
+                          return (a.x-180)*(155-b.y)-(155-a.y)*(b.x-180)>0;
+                        })"""), 'Quarter-turn direction must be anticlockwise'
+                        assert wheel.evaluate('svg => svg.getBoundingClientRect().width <= svg.parentElement.clientWidth')
+
 
                     if group == 'formulas':
                         details = page.locator('.glee-why').first
