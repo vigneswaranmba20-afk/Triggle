@@ -92,6 +92,10 @@ for (const [group, entries] of Object.entries(book)) {
       assert(!/\bTheorem\s+2\.\d/i.test(item.kind.en + ' ' + item.en), 'Invented theorem number in ' + route);
       assert(item.statement.length > 0 && item.examProof.length > 0 && item.guruProof.length >= 4, 'Incomplete theorem sections in ' + route);
       walkBlocks(item.statement, route + ' statement', exprs);
+      if (item.insight) {
+        assert(item.insight.en && /[\u0b80-\u0bff]/.test(item.insight.ta), 'Missing bilingual insight heading: ' + route);
+        walkBlocks(item.insight.blocks, route + ' insight', exprs);
+      }
       walkBlocks(item.examProof, route + ' examProof', exprs);
       for (const part of item.guruProof) {
         assert(part.en && /[\u0b80-\u0bff]/.test(part.ta), 'GURU part title bilingual failed: ' + route);
@@ -153,6 +157,22 @@ function expressions(group, id) {
 }
 const formula = id => expressions('formulas', id);
 const theorem = id => expressions('theorems', id);
+// EUREKA 06–08: original teaching examples, equal lengths and equality conditions.
+assert(expressions('definitions','conjugate').includes(raw`\begin{aligned}\overline{3+4i}&=3-4i\\-(3+4i)&=-3-4i\end{aligned}`));
+assert(expressions('definitions','modulus').includes(raw`\begin{aligned}|3+4i|=|-3+4i|&=5\\|3-4i|=|-3-4i|&=5\end{aligned}`));
+assert(expressions('definitions','modulus').includes('|z|=5'));
+assert(expressions('definitions','modulus').includes('|z|^2=25'));
+assert(theorem('triangle-inequality').includes(raw`\begin{aligned}|3+4i|&=5<3+4\\|(3+4i)-3|&=4>5-3\end{aligned}`));
+assert(theorem('triangle-inequality').includes('z_1=tz_2'));
+assert(theorem('triangle-inequality').includes('z_1=-tz_2'));
+assert(theorem('triangle-inequality').filter(s=>s==='t>0').length >= 2);
+for (const x of [-3,3]) for (const y of [-4,4]) assert.equal(Math.hypot(x,y),5);
+for (const t of [.25,1,2,5]) for (const [x,y] of [[0,3],[3,0],[3,4],[-3,4]]) {
+  const r=Math.hypot(x,y), s=t*r;
+  assert(Math.abs(Math.hypot((1+t)*x,(1+t)*y)-(r+s))<1e-10);
+  assert(Math.abs(Math.hypot((1-t)*x,(1-t)*y)-Math.abs(r-s))<1e-10);
+}
+assert.equal(Math.hypot(3,4),5); assert(5<3+4); assert(4>5-3);
 for (const [route, text] of expressionsByRoute) {
   assert.doesNotMatch(text, /\\text\{[^}]*[a-zA-Z]/, 'Prose in shared math ' + route);
   assert.doesNotMatch(text, /\\sqrt\{[^{}]+\}\s*=\s*\\pm/, 'Ambiguous principal root ' + route);

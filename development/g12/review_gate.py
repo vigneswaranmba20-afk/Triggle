@@ -61,18 +61,24 @@ def partition(out, rows):
         'eureka-03-equality-gold.mp4': 'e94577a129fb9990c426e6e006326eafb3ee83d623152e093a6f0f553ed0d96e',
         'eureka-04-addition-subtraction-revised.mp4': 'eee3acbb7cfc7829da2a4598ea704e6de10fe636c8d85b19e04922e4f5e20876',
         'eureka-05-multiplication-division-inverse.mp4': '775dde28cc4075740c462cfedb7146582378f74f01bebd9a7203d41d58077ad9',
+        'eureka-06-conjugate.mp4': '36f446d8c01d9c9c8a9d76fa93f6bf8c60884ba1ad2ebcf04fbddcc207b14eb1',
+        'eureka-07-modulus.mp4': '89ff123f917b25fc88ebd9e45ef12246123c7cfb70efedc80144e41a7fbfdc4e',
+        'eureka-08-triangle-inequalities.mp4': 'e45a7acd8bbcb1ca14d1161b912b99b216975d7b04b5f2dfc8f9ce691a067d33',
     }
     if eureka_ready:
         source_dir = HERE / 'eureka'
         pilot = source_dir / 'imaginary-unit-eureka-v5.mp4'
         archive = source_dir / 'EUREKA-02-05-UPLOAD.zip'
-        if not pilot.is_file() or not archive.is_file():
+        additional_archive = source_dir / 'EUREKA-06-08-UPLOAD.zip'
+        if not all(path.is_file() for path in (pilot, archive, additional_archive)):
             raise ValueError('EUREKA: approved MP4 or upload archive missing')
-        with zipfile.ZipFile(archive) as pack:
-            if sorted(pack.namelist()) != sorted(set(eureka_assets) - {'imaginary-unit-v5.mp4'}):
+        additional_names = {'eureka-06-conjugate.mp4', 'eureka-07-modulus.mp4', 'eureka-08-triangle-inequalities.mp4'}
+        original_names = set(eureka_assets) - {'imaginary-unit-v5.mp4'} - additional_names
+        with zipfile.ZipFile(archive) as pack, zipfile.ZipFile(additional_archive) as extra:
+            if sorted(pack.namelist()) != sorted(original_names) or sorted(extra.namelist()) != sorted(additional_names):
                 raise ValueError('EUREKA: unexpected archive members')
             for filename, expected in eureka_assets.items():
-                content = pilot.read_bytes() if filename == 'imaginary-unit-v5.mp4' else pack.read(filename)
+                content = pilot.read_bytes() if filename == 'imaginary-unit-v5.mp4' else (extra if filename in additional_names else pack).read(filename)
                 if hashlib.sha256(content).hexdigest() != expected:
                     raise ValueError(f'EUREKA: SHA-256 mismatch for {filename}')
                 (out / filename).write_bytes(content)

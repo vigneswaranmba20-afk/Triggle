@@ -143,6 +143,15 @@ window.ChapterTwoLibrary = (() => {
       `<circle cx="${centre[0]}" cy="${centre[1]}" r="${r}" fill="#edf5ef" stroke="#166353" stroke-width="2.2"/>`);
     }
     const origin = [140, 100];
+    if (id === 'equal-modulus') {
+      // One radius unit is 13 SVG units: sqrt(3²+4²)=5.
+      const points = [[3,4],[-3,4],[-3,-4],[3,-4]].map(([x,y]) => [140+x*13,100-y*13]);
+      const names = ['3 + 4i','−3 + 4i','−3 − 4i','3 − 4i'];
+      return svg(origin, `
+        ${points.map(([x,y]) => '<line x1="140" y1="100" x2="'+x+'" y2="'+y+'" stroke="#166353" stroke-width="1.5"/>').join('')}
+        ${points.map((point,k)=>dot(point,'key',3.4)+labelAt(point, k===0||k===3?42:-42,k<2?-22:22,names[k],'key')).join('')}`,
+        '<circle cx="140" cy="100" r="65" fill="#edf5ef" stroke="#9aa8a1" stroke-width="1.5"/>');
+    }
     if (id === 'quadrants') {
       return svg(origin, `
         <line x1="140" y1="100" x2="212" y2="48" stroke="#166353" stroke-width="2"/>
@@ -408,6 +417,11 @@ window.ChapterTwoLibrary = (() => {
     stmt.append(el('h2', T('Statement', 'கூற்று')), ...item.statement.map(block));
     stmt.append(...eurekaCards('theorems', item));
     article.append(stmt);
+    if (item.insight) {
+      const insight = el('section');
+      insight.append(el('h2', translate(item.insight)), ...item.insight.blocks.map(block));
+      article.append(insight);
+    }
 
     const proofSec = el('section', '', 'glee-proof-section');
     const head = el('div', '', 'glee-proof-head');
@@ -542,6 +556,21 @@ window.ChapterTwoLibrary = (() => {
       "src": "eureka-05-multiplication-division-inverse.mp4",
       "title": "Complex Multiplication, Division & Inverse",
       "duration": "5:34"
+    },
+    {
+      "src": "eureka-06-conjugate.mp4",
+      "title": "Conjugate — The Mirror Effect",
+      "duration": "3:23"
+    },
+    {
+      "src": "eureka-07-modulus.mp4",
+      "title": "Modulus — The Distance from Zero",
+      "duration": "3:30"
+    },
+    {
+      "src": "eureka-08-triangle-inequalities.mp4",
+      "title": "Triangle & Reverse Triangle Inequalities",
+      "duration": "3:35"
     }
   ];
   const eurekaRoutes = {
@@ -563,7 +592,13 @@ window.ChapterTwoLibrary = (() => {
     ],
     "theorems/multiplicative-inverse": [
       4
-    ]
+    ],
+    "definitions/conjugate": [5],
+    "formulas/conjugation": [5],
+    "theorems/conjugate-real-imaginary": [5],
+    "definitions/modulus": [6],
+    "formulas/modulus": [6,7],
+    "theorems/triangle-inequality": [7]
   };
 
   function eurekaVideo(asset) {
@@ -603,6 +638,8 @@ window.ChapterTwoLibrary = (() => {
     if (meta.childNodes.length) article.append(meta);
     let placed = false;
     const cards = eurekaCards(group,item);
+    // Video 08 belongs with the combined bounds, not the modulus definition.
+    const boundsCards = group === 'formulas' && item.id === 'modulus' ? cards.splice(1) : [];
     for (const part of item.sections) {
       const section = el('section');
       const imaginary = group === 'definitions' && item.id === 'imaginary-unit';
@@ -615,6 +652,7 @@ window.ChapterTwoLibrary = (() => {
           section.append(...cards);
           placed = true;
         }
+        if (boundsCards.length && part.en === 'Summary properties (1)–(8)' && b === part.blocks[part.blocks.length-1]) section.append(...boundsCards);
       }
       article.append(section);
     }
