@@ -311,3 +311,44 @@ main[data-route^="g12-ch2-"] .options.textbook-options button {
   overscroll-behavior-x: contain;
   padding-block: .28em;
 }
+
+/* EUREKA · Imaginary unit only */
+.glee-quarter-turn-svg {
+  display: block;
+  width: 100%;
+  max-width: 23rem;
+  height: auto;
+  margin: 0 auto;
+}
+.glee-eureka-video {
+  margin: .75rem 0;
+  border: 1px solid var(--glee-border, var(--book-line));
+  border-radius: .75rem;
+  background: #fafaf6;
+  min-width: 0;
+}
+.glee-eureka-video summary {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  min-height: 44px;
+  padding: .75rem;
+  color: var(--glee-accent, var(--book-green));
+  cursor: pointer;
+  list-style: none;
+}
+.glee-eureka-video summary::-webkit-details-marker { display: none; }
+.glee-eureka-video summary:focus-visible { outline: 3px solid var(--text-navigation); outline-offset: -3px; }
+.glee-eureka-play { flex: none; font-size: 1.15rem; }
+.glee-eureka-title { display: grid; gap: .2rem; min-width: 0; }
+.glee-eureka-title small { color: var(--text-secondary); font-size: .78rem; }
+.glee-eureka-video video {
+  display: block;
+  width: min(100%, 20rem);
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  margin: 0 auto .75rem;
+  background: #fafaf6;
+}
+.glee-eureka-video:not([open]) video { display: none; }
+.glee-eureka-error { padding: .5rem .75rem; }
