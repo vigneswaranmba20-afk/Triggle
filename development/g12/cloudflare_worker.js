@@ -851,8 +851,7 @@ async function teacherAsset(request, env, url) {
   const types = {js:'application/javascript', mjs:'application/javascript', html:'text/html',
     json:'application/json', css:'text/css', svg:'image/svg+xml', woff2:'font/woff2',
     png:'image/png', pdf:'application/pdf', webmanifest:'application/manifest+json', txt:'text/plain'};
-  const eurekaVideo = name === 'imaginary-unit-v5.mp4';
-  const mime = eurekaVideo ? 'video/mp4' : types[name.split('.').pop()];
+  const mime = types[name.split('.').pop()];
   if (typeof mime !== 'string' || !/^[a-zA-Z0-9_./-]+$/.test(name)) return jsonResponse({},404);
   const asset = await env.ASSETS.fetch(new Request(new URL(prefix+name+'.bin',url)));
   if (!asset.ok || /text\/html/i.test(asset.headers.get('content-type'))) {
@@ -864,34 +863,6 @@ async function teacherAsset(request, env, url) {
   const bytes = await crypto.subtle.decrypt({name:'AES-GCM',iv:data.slice(0,12),
     additionalData:encoder.encode(name)},key,data.subarray(12));
   const headers = {'Content-Type':mime, 'Content-Length':String(bytes.byteLength)};
-  // Keep this one pilot inside the existing authenticated teacher asset path.
-  // Native mobile playback and seeking may request byte ranges.
-  if (eurekaVideo) {
-    headers['Accept-Ranges'] = 'bytes';
-    const size = bytes.byteLength;
-    const range = request.headers.get('Range');
-    if (range && request.method !== 'HEAD') {
-      const match = /^bytes=(\d*)-(\d*)$/i.exec(range.trim());
-      let start = 0, end = size - 1;
-      if (match && match[1]) {
-        start = Number(match[1]);
-        if (match[2]) end = Math.min(Number(match[2]), end);
-      } else if (match && match[2]) {
-        const suffix = Number(match[2]);
-        start = Math.max(0, size - suffix);
-        if (!Number.isSafeInteger(suffix) || suffix <= 0) start = size;
-      } else start = size;
-      if (!Number.isSafeInteger(start) || !Number.isSafeInteger(end) ||
-          start < 0 || start >= size || end < start) {
-        headers['Content-Range'] = 'bytes */' + size;
-        headers['Content-Length'] = '0';
-        return withProtectedAssetHeaders(new Response(null,{status:416,headers}),url,false);
-      }
-      headers['Content-Range'] = 'bytes ' + start + '-' + end + '/' + size;
-      headers['Content-Length'] = String(end-start+1);
-      return withProtectedAssetHeaders(new Response(bytes.slice(start,end+1),{status:206,headers}),url,false);
-    }
-  }
   return withProtectedAssetHeaders(new Response(request.method==='HEAD'?null:bytes,{headers}),url,false);
 }
 
