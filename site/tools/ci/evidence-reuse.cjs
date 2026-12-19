@@ -172,6 +172,7 @@ function evaluateReuseCandidate({
   candidateTree,
   toolchainFingerprint,
   requiredTaskIds,
+  expectedDifficultyIds = [],
   expectedSocratesScope = {chapters: [], ids: []},
   candidateRecord,
   nowMs = Date.now(),
@@ -269,6 +270,17 @@ function evaluateReuseCandidate({
   }
   if (prHistory.sha !== prPlan.sha || String(prHistory.runId) !== String(run.id) || prHistory.attempt !== run.run_attempt) {
     return reject('Pre-merge history artifact does not match trusted workflow run');
+  }
+
+  // Scope changes can alter the work inside an otherwise identical test ID.
+  if (!Array.isArray(prPlan.changedDifficultyIds) ||
+      JSON.stringify(prPlan.changedDifficultyIds) !== JSON.stringify(expectedDifficultyIds)) {
+    return reject('Grade 12 difficulty verification inputs differ');
+  }
+  if (!Array.isArray(prPlan.socratesChapters) || !Array.isArray(prPlan.changedSocratesIds) ||
+      (!reusableRequired.includes('socrates-preflight') &&
+        (prPlan.socratesChapters.length || prPlan.changedSocratesIds.length))) {
+    return reject('Invalid or unexpected pre-merge SOCRATES scope');
   }
 
   // If scoped socrates-preflight is required, verify identical SOCRATES scope inputs.

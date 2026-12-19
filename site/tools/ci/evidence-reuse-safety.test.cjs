@@ -22,6 +22,7 @@ function completeCandidate(changedPath = 'site/assets/app.js') {
   const tested = {sha: mergeSha, runId: '900', attempt: 2, event: 'pull_request', repository};
   const prPlan = createPlan(tested, {baseline: {sha: baseSha, runId: '899', attempt: 1}, history: []}, 'web', {
     diffChanges: () => [{status: 'M', paths: [changedPath], fromMode: '100644', toMode: '100644', binary: false}],
+    readFile: rev => 'b("' + rev + '")',
     resolveTree: () => treeSha,
     toolchainFingerprint: fingerprint,
     payload: {pull_request: {head: {sha: headSha}}},
@@ -194,6 +195,21 @@ test('Forged stage flags or metadata cannot disguise a different producer/consum
   ]) {
     const candidate = completeCandidate();
     mutate(candidate);
+    assert.equal(evaluate(candidate).eligible, false);
+  }
+});
+
+test('Even a freshly rehashed artifact must prove the identical difficulty and test scope', () => {
+  for (const change of [
+    plan => { plan.changedDifficultyIds = ['g12-ch2-ex2.9-q1']; },
+    plan => { delete plan.changedDifficultyIds; },
+    plan => { plan.changedSocratesIds = ['g12-ch2-ex2.9-q1']; },
+    plan => { plan.graphDigest = 'a'.repeat(64); },
+    plan => { plan.toolchainFingerprint = 'b'.repeat(64); },
+  ]) {
+    const candidate = completeCandidate();
+    change(candidate.prPlan);
+    rebindPlan(candidate);
     assert.equal(evaluate(candidate).eligible, false);
   }
 });

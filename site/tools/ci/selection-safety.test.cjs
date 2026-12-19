@@ -96,7 +96,9 @@ test('Targeted chapter edits do NOT execute unaffected chapters within the same 
   assert(!g10Ch2.ids.includes('node site/tools/test_g10_ch8_unit_browser.cjs'));
   assert(!g10Ch2.ids.includes('g12-staged'));
 
-  const g12Ch6 = classifyChanges([edit('development/g12/edition2025/ch6_ex6_1.py')]);
+  const g12Ch6 = classifyChanges([edit('development/g12/edition2025/ch6_ex6_1.py')], {
+    base: 'before', candidate: 'after', readFile: rev => 'b("' + rev + '")',
+  });
   assert.equal(g12Ch6.strategy, 'targeted');
   assert.deepEqual(g12Ch6.socratesChapters, [6]);
   assert(g12Ch6.ids.includes('python development/g12/test_ch6_ex6_1.py'));

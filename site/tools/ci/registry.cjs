@@ -94,7 +94,7 @@ for (const command of g12.student) {
   const area = command.includes('test_cache') ? 'g12-offline' : command.includes('cloudflare') ? 'g12-build' : 'g12-reader';
   const id = command.replaceAll('/tmp/samacheer-release', '"$G12_STAGE"').replaceAll('/tmp/g12-screenshots', '"$G12_SCREENSHOTS"');
   const run = id.replace('"$G12_STAGE"/site/g12-preview', '"$G12_STAGE"/qa-reader');
-  add('g12-preview', run, 45, [area], ['site/', 'development/g12/'],
+  add('g12-preview', run, command.includes('library-browser.py') ? 270 : 45, [area], ['site/', 'development/g12/'],
     [command.startsWith('python ') ? 'chromium-python' : 'chromium'], id);
 }
 add('g12-preview', 'python development/g12/infinity/test_content.py', 2, ['g12-infinity'], ['development/g12/']);

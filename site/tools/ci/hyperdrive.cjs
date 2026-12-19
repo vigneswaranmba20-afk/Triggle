@@ -22,6 +22,7 @@ const {schedule, scheduleG12Lanes, runner, maxLanes, validDuration} = require('.
 const {textbookPaths, textbookEdits, validTextbookProof} = require('./textbook-scope.cjs');
 const {dataPath, validKeys, isSocratesEdit, socratesEdits, exercisesFor, MAX_CHANGED} = require('./socrates-scope.cjs');
 
+const precisionMode = () => process.env.HYPERDRIVE_PRECISION_MODE || 'shadow';
 const VERIFIED_REUSE = 'verified-reuse';
 const ALL_STRATEGIES = new Set(['quick-edit', 'targeted', 'full', VERIFIED_REUSE]);
 const SCOPED_STRATEGIES = new Set(['quick-edit', 'targeted', VERIFIED_REUSE]);
@@ -149,6 +150,7 @@ function buildLanes(selected, strategy, history) {
 
 function createPlan(ctx, provenance, mode = 'web', options = {}) {
   const {
+    precision = precisionMode(),
     diffChanges = diff,
     readDifficulty,
     readSocrates = readSocratesBlob,
@@ -190,7 +192,7 @@ function createPlan(ctx, provenance, mode = 'web', options = {}) {
   const changedSocratesIds = scoped && isSocratesEdit(changes)
     ? socratesEdits(base.sha, ctx.sha, changes, readSocrates) : [];
 
-  const fullClassification = classifyChanges(changes, {
+  const classificationOptions = {
     base: base?.sha || null,
     candidate: ctx.sha,
     readFile,
@@ -198,7 +200,19 @@ function createPlan(ctx, provenance, mode = 'web', options = {}) {
     mode,
     fallback: forceFull ? 'HYPERDRIVE_FORCE_FULL is active' : fallback,
     event: ctx.event,
-  });
+  };
+  let fullClassification = classifyChanges(changes, classificationOptions);
+  let shadowComparison = null;
+  const precisionScope = fullClassification.proof.some(p => p.ruleId.startsWith('precision-'));
+  if (scoped && precisionScope && precision !== 'enforce') {
+    const proposal = fullClassification;
+    shadowComparison = {
+      strategy: proposal.strategy, ids: proposal.ids, chapters: proposal.socratesChapters,
+      lanes: buildLanes(proposal.selectedTasks, proposal.strategy, provenance.history || []).lanes,
+      proof: proposal.proof,
+    };
+    fullClassification = classifyChanges(changes, {...classificationOptions, fallback: 'Precision shadow audit'});
+  }
 
   // If socrates-ch6-data.js changed cleanly without specific IDs (or exceeded MAX_CHANGED),
   // fail closed to full validation so all 12 SOCRATES shards run.
@@ -236,7 +250,7 @@ function createPlan(ctx, provenance, mode = 'web', options = {}) {
   // Evaluate pre-merge -> post-merge cryptographic evidence reuse on push to main.
   // Allow reusing a passing FULL PR run even if an earlier baseline mirror was unavailable;
   // reusing a quick-edit/targeted PR still requires a verified publication baseline.
-  const canConsiderReuse = !forceFull && mode === 'web' && ctx.event === 'push' && reuseCandidate &&
+  const canConsiderReuse = !shadowComparison && !forceFull && mode === 'web' && ctx.event === 'push' && reuseCandidate &&
     (Boolean(base && !fallback) || reuseCandidate.prPlan?.strategy === 'full');
 
   const reuseAnalysis = evaluateReuseCandidate({
@@ -245,6 +259,7 @@ function createPlan(ctx, provenance, mode = 'web', options = {}) {
     candidateTree: treeSha,
     toolchainFingerprint,
     requiredTaskIds: requiredForMain,
+    expectedDifficultyIds: changedDifficultyIds,
     expectedSocratesScope: {chapters: classification.socratesChapters, ids: changedSocratesIds},
     candidateRecord: canConsiderReuse ? reuseCandidate : null,
     nowMs,
@@ -269,6 +284,7 @@ function createPlan(ctx, provenance, mode = 'web', options = {}) {
     fallback,
     changes,
     classification,
+    shadowComparison,
     reuseAnalysis,
     socratesChapters: strategy === 'targeted' ? classification.socratesChapters : [],
     changedDifficultyIds: strategy === 'targeted' ? changedDifficultyIds : [],
@@ -297,7 +313,7 @@ function expectedJobs(plan) {
   };
 }
 
-function verifyPlan(plan, ctx, {forceFull = false, readFile = readGitFile} = {}) {
+function verifyPlan(plan, ctx, {forceFull = false, readFile = readGitFile, precision = precisionMode()} = {}) {
   assert.equal(plan.version, 3, 'Unsupported plan version');
   assert.equal(plan.digest, digest, 'Test registry digest mismatch');
   assert.equal(plan.graphDigest, graphDigest, 'Dependency graph digest mismatch');
@@ -309,6 +325,7 @@ function verifyPlan(plan, ctx, {forceFull = false, readFile = readGitFile} = {})
   assert(plan.base ? validSha(plan.base.sha) && !plan.fallback : typeof plan.fallback === 'string',
     'Missing trusted base or fallback');
 
+  if (plan.shadowComparison) assert.equal(plan.strategy, 'full', 'Shadow audit cannot suppress a task');
   if (forceFull) {
     assert.equal(plan.strategy, 'full', 'HYPERDRIVE_FORCE_FULL requires full execution');
   }
@@ -357,6 +374,11 @@ function verifyPlan(plan, ctx, {forceFull = false, readFile = readGitFile} = {})
       fallback: plan.fallback,
       event: plan.event,
     });
+    if (recomputed.proof.some(p => p.ruleId.startsWith('precision-'))) {
+      assert.equal(precision, 'enforce', 'Precision selection disabled');
+    }
+    assert.deepEqual(plan.socratesChapters, recomputed.socratesChapters, 'Chapter scope differs from graph');
+    assert.deepEqual(plan.classification.proof, recomputed.proof, 'Dependency proof differs from graph');
     assert.equal(plan.classification.strategy, recomputed.strategy, 'Inconsistent strategy classification');
     assert.deepEqual(plan.classification.domains, recomputed.domains, 'Inconsistent active domains');
     assert.deepEqual(plan.classification.ids, recomputed.ids, 'Inconsistent task selection');
@@ -431,11 +453,11 @@ function verifyTargetedDiff(plan, readDiff = diff, readDifficulty, isAncestor = 
   assert(isAncestor(plan.base.sha, plan.sha), 'Scoped base is not an ancestor of the candidate');
   const actual = readDiff(plan.base.sha, plan.sha);
   assert.deepEqual(actual, plan.changes, 'Scoped plan differs from the candidate tree');
-  if (plan.changedDifficultyIds.length) {
+  if (isDifficultyEdit(actual) || plan.changedDifficultyIds.length) {
     assert.deepEqual(difficultyEdits(plan.base.sha, plan.sha, actual, readDifficulty), plan.changedDifficultyIds,
       'Difficulty proof differs from the candidate tree');
   }
-  if (plan.changedSocratesIds.length) {
+  if (isSocratesEdit(actual) || plan.changedSocratesIds.length) {
     assert.deepEqual(socratesEdits(plan.base.sha, plan.sha, actual, readSocrates), plan.changedSocratesIds,
       'SOCRATES proof differs from the candidate tree');
   }
@@ -453,6 +475,7 @@ function verifyTargetedDiff(plan, readDiff = diff, readDifficulty, isAncestor = 
     fallback: plan.fallback,
     event: plan.event,
   });
+  assert.deepEqual(plan.socratesChapters, recomputed.socratesChapters, 'Recomputed chapter scope differs from candidate tree');
   assert.equal(recomputed.strategy, plan.strategy, 'Recomputed strategy differs from candidate tree');
   assert.deepEqual(recomputed.ids, plan.classification.ids, 'Recomputed task selection differs from candidate tree');
 }
@@ -778,6 +801,8 @@ function main([action, file, argument, output]) {
       '- Candidate: `' + ctx.sha + '` (tree `' + (plan.treeSha || 'unavailable') + '`)',
       '- Strategy: `' + plan.strategy + '` (force-full: `' + forceFull + '`)',
       '- Baseline: ' + (plan.base ? '`' + plan.base.sha + '` (run ' + plan.base.runId + ')' : 'Full audit'),
+      ...(plan.shadowComparison ? ['- Precision shadow proposal would run ' + plan.shadowComparison.ids.length +
+        ' tasks across ' + plan.shadowComparison.lanes.length + ' lanes. Full remains authoritative.'] : []),
       '- Active domains: ' + plan.classification.domains.join(', '),
       '- Executed tasks: `' + execution + '/' + tasks.length + '` across `' + plan.lanes.length + '` lane(s)',
       '- Security job: `' + hasSecurity + '` | G12 shared stage: `' + plan.g12SharedStage + '` | G12 preview lanes: `' + g12Matrix.length + '` | Browser lanes: `' + browserMatrix.length + '`',
