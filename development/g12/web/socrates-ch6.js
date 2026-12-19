@@ -105,6 +105,36 @@ function renderSocratesFigure(q,item){
   appendEnlargeableFigure(figure,visual,caption,q.id);
   return figure;
 }
+// The reader and the MCQ practice disclosure share the same authored expansion.
+function appendStepWorking(block,step,notes){
+  let cursor=0;
+  for(const note of notes){
+    const at=note.at ?? 0;
+    while(cursor<at)block.append(math(step.math[cursor++]));
+    block.append(paragraph(note));
+    cursor+=note.replaceCount ?? 0;
+  }
+  for(const tex of step.math.slice(cursor))block.append(math(tex));
+}
+
+function hasRasipuramDetail(q){
+  return /^g12-ch[3-6]-(?:ex|example-)/.test(q.id);
+}
+
+function appendPracticeWorking(panel,q){
+  const item=window.SocratesGrade12[q.id];
+  panel.append(paragraph({en:item.planEn,ta:item.planTa}));
+  item.steps.forEach((step,i)=>{
+    const block=el('div','','guru-stage');
+    const expanded={...step,...q.detailedSteps?.[i+1]};
+    block.append(paragraph({...expanded,math:[]}));
+    appendStepWorking(block,expanded,q.derivations?.[i+1]||[]);
+    panel.append(block);
+  });
+  panel.append(answerSection(q.answer),el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?')),
+    ...q.deep.map(paragraph),paragraph({en:item.checkEn,ta:item.checkTa}));
+}
+
 function renderSocratesQuestion(q,prompt,parts=[]){
   const item=window.SocratesGrade12?.[q.id];
   if(!item)return false;
@@ -182,14 +212,7 @@ function renderSocratesQuestion(q,prompt,parts=[]){
     // Only Detailed Mode can replace compact equations with expanded working.
     const notes=exam ? [] : (q.derivations?.[number] || []);
     if(notes.length)block.classList.add('guru-stage');
-    let cursor=0;
-    for(const note of notes){
-      const at=note.at ?? 0;
-      while(cursor<at)block.append(math(step.math[cursor++]));
-      block.append(paragraph(note));
-      cursor+=note.replaceCount ?? 0;
-    }
-    for(const tex of step.math.slice(cursor))block.append(math(tex));
+    appendStepWorking(block,step,notes);
     panel.append(block);
   }
   // Preserve the selected method between the two links to the same working.
@@ -244,7 +267,7 @@ function renderSocratesQuestion(q,prompt,parts=[]){
       if(cases.length)presentCases(exam);
       for(const nav of root.querySelectorAll('nav.nav'))nav.replaceWith(questionNav(q,nav.classList.contains('nav-top'),!exam));
     }
-    if(scoped||complex){
+    if(scoped||complex||hasRasipuramDetail(q)){
       if(exam)wrap.after(answer);else answer.remove();
     }
     for(const attr of ['role','aria-labelledby','tabindex'])panel.removeAttribute(attr);
@@ -301,7 +324,7 @@ function renderSocratesQuestion(q,prompt,parts=[]){
           const math=cases.flatMap(child=>child.answer.math.map(tex=>'('+child.key.split('-')[1]+')\\quad '+tex));
           panel.append(answerSection({en:'',ta:'',math}));
         }else panel.append(q.detailAnswer?answerSection(q.detailAnswer):answer);
-      }else if(complex){
+      }else if(complex||hasRasipuramDetail(q)){
         panel.append(parts.length?groupedAnswer([q]):answer);
       }
       if(!walk||scoped){

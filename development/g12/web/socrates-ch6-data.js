@@ -43453,10 +43453,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.1": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Each root increases by two. Express the new sum and product using the old ones.",
+    "planTa": "ஒவ்வொரு மூலத்துடனும் இரண்டைக் கூட்டுகிறோம். புதிய கூடுதலையும் பெருக்கற்பலனையும் பழையவற்றின் மூலம் எழுதுக.",
+    "checkEn": "Replacing «x» by «x-2» in the original polynomial gives «17x^2-25x-91».",
+    "checkTa": "முதற் பல்லுறுப்புக்கோவையில் «x»-க்குப் பதில் «x-2» என இட «17x^2-25x-91» கிடைக்கும்.",
     "steps": [
       {
         "en": "By Vieta's formulas, «\\alpha + \\beta = -\\dfrac{43}{17}» and «\\alpha\\beta = -\\dfrac{73}{17}».",
@@ -43484,10 +43484,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.2": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Squaring the sum introduces a cross term. Subtract it to isolate the sum of squares.",
+    "planTa": "கூடுதலை வர்க்கமாக்கும்போது வரும் இருமடங்குப் பெருக்கற்பலனைக் கழித்தால் வர்க்கங்களின் கூடுதல் கிடைக்கும்.",
+    "checkEn": "The new product is positive since «(\\alpha\\beta)^2=(\\dfrac{13}{2})^2». The constant and leading coefficients have the same sign.",
+    "checkTa": "«(\\alpha\\beta)^2=(\\dfrac{13}{2})^2» என்பதால் புதிய பெருக்கற்பலன் நேர்மம். மாறிலியும் தலைமைக் கெழுவும் ஒரே குறி கொண்டவை.",
     "steps": [
       {
         "en": "From the given equation, «\\alpha + \\beta = \\dfrac{7}{2}» and «\\alpha\\beta = \\dfrac{13}{2}».",
@@ -43513,10 +43513,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.3": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "For «r\\ne0» use the product of all three roots as the common denominator.",
+    "planTa": "«r\\ne0» எனில் மூன்று மூலங்களின் பெருக்கற்பலனைப் பொதுப் பகுதியாகக் கொள்க.",
+    "checkEn": "Multiplying the sum by «-r» must recover the sum of roots, «-p».",
+    "checkTa": "கூடுதலை «-r»-ஆல் பெருக்கினால் மூலங்களின் கூடுதல் «-p» கிடைக்க வேண்டும்.",
     "steps": [
       {
         "en": "By Vieta's formulas, «\\alpha + \\beta + \\gamma = -p» and «\\alpha\\beta\\gamma = -r» (assuming «r \\neq 0»).",
@@ -43536,10 +43536,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.4": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Count each pair twice when expanding the square of the sum of four roots.",
+    "planTa": "நான்கு மூலங்களின் கூடுதலை வர்க்கமாக்கும்போது ஒவ்வொரு சோடியின் பெருக்கற்பலனும் இருமுறை வரும்.",
+    "checkEn": "For four equal roots «t» the formula gives «16t^2-12t^2=4t^2».",
+    "checkTa": "நான்கு மூலங்களும் «t» எனில் சூத்திரப்படி «16t^2-12t^2=4t^2».",
     "steps": [
       {
         "en": "Let «\\alpha, \\beta, \\gamma, \\delta» be the roots. By Vieta's formulas, «\\Sigma_1 = -\\dfrac{b}{a}» and «\\Sigma_2 = \\dfrac{c}{a}».",
@@ -43559,10 +43559,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.5": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "A ratio fixes relative sizes. Introduce one common scale and compare all three coefficients.",
+    "planTa": "விகிதம் மட்டுமே தரப்பட்டுள்ளது. ஒரு பொதுப் பெருக்கியை அறிமுகப்படுத்தி மூன்று கெழுக்களையும் ஒப்பிடுக.",
+    "checkEn": "The last relation alone omits «b». Check that the same scale satisfies the pair-product equation too.",
+    "checkTa": "இறுதித் தொடர்பில் «b» இல்லை. அதே பெருக்கி சோடிப் பெருக்கல்களின் சமன்பாட்டையும் நிறைவு செய்ய வேண்டும்.",
     "steps": [
       {
         "en": "Write the roots as «kp,kq,kr». Multiplying the three linear factors and comparing coefficients gives all three conditions.",
@@ -43584,10 +43584,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.6": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The squared roots need three coefficients. Square both the root sum and the sum of pair products, then remove the cross terms.",
+    "planTa": "மூலங்களின் வர்க்கங்களுக்கான மூன்று கெழுக்கள் தேவை. மூலங்களின் கூடுதலையும் சோடிப் பெருக்கல்களின் கூடுதலையும் தனித்தனியே வர்க்கமாக்கிக் கலப்பு உறுப்புகளைக் கழிக்க.",
+    "checkEn": "The product of the new roots is «(-c)^2». The constant of a monic cubic is its negative.",
+    "checkTa": "புதிய மூலங்களின் பெருக்கற்பலன் «(-c)^2». தலைக்கெழு ஒன்றான முப்படிக் கோவையின் மாறிலி இதன் எதிரெண்.",
     "steps": [
       {
         "en": "Let «\\alpha, \\beta, \\gamma» be the roots, so «\\Sigma_1 = -a, \\Sigma_2 = b, \\Sigma_3 = -c».",
@@ -43615,10 +43615,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.7": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The discriminant is real. Factor it to find where its sign changes as «p» varies.",
+    "planTa": "பிரிபாகம் மெய்யெண். அதைக் காரணிப்படுத்தி «p» மாறும்போது குறி மாறும் இடங்களைக் காண்க.",
+    "checkEn": "At «p=-1» the polynomial is «(2x-1)^2». At «p=2» it is «4(x+1)^2». Both boundary cases have a double root.",
+    "checkTa": "«p=-1» எனில் கோவை «(2x-1)^2». «p=2» எனில் «4(x+1)^2». இரு எல்லைகளிலும் இரட்டை மூலம் உண்டு.",
     "steps": [
       {
         "en": "Compute and factor the discriminant «\\Delta = b^2 - 4ac».",
@@ -43640,10 +43640,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.8": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "A non-real root of a real polynomial forces its complex conjugate. Pair their factors.",
+    "planTa": "மெய்க் கெழுக்கள் கொண்ட பல்லுறுப்புக்கோவையின் மெய்யற்ற மூலத்துடன் அதன் இணைக் கலப்பெண்ணும் மூலமாகும். அவற்றின் காரணிகளை இணைக்க.",
+    "checkEn": "The polynomial is «(x-2)^2+3». Either imaginary displacement squares to «-3».",
+    "checkTa": "கோவை «(x-2)^2+3». இரு கற்பனை விலக்கங்களின் வர்க்கமும் «-3».",
     "steps": [
       {
         "en": "Since coefficients are real, the complex conjugate «2 + \\sqrt{3}i» is also a root.",
@@ -43671,10 +43671,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.9": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "A rational linear equation cannot have an irrational root. Pair the surd with its conjugate.",
+    "planTa": "விகிதமுறுக் கெழுக்களுள்ள நேரிய சமன்பாட்டிற்கு விகிதமுறா மூலம் வராது. கரணியுடன் அதன் இணையைச் சேர்க்க.",
+    "checkEn": "Both roots satisfy «(x-2)^2=3». The quadratic therefore has the least possible degree.",
+    "checkTa": "இரு மூலங்களுக்கும் «(x-2)^2=3». எனவே இரண்டே இயன்ற மிகக் குறைந்த படி.",
     "steps": [
       {
         "en": "Since coefficients are rational, the surd conjugate «2 + \\sqrt{3}» is also a root.",
@@ -43700,10 +43700,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.10": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the difference of squares twice to remove the nested radicals.",
+    "planTa": "அடுக்காக உள்ள வர்க்கமூலங்களை நீக்க இருமுறை வர்க்கங்களின் வித்தியாசத்தைப் பயன்படுத்துக.",
+    "checkEn": "The fourth power of the given positive number is «\\dfrac23». Thus it is one root of the new equation.",
+    "checkTa": "கொடுத்த மிகையெண்ணின் நான்காம் அடுக்கு «\\dfrac23». எனவே அது புதிய சமன்பாட்டின் ஒரு மூலம்.",
     "steps": [
       {
         "en": "Pair «x - \\sqrt{\\frac{\\sqrt{2}}{\\sqrt{3}}}» with «x + \\sqrt{\\frac{\\sqrt{2}}{\\sqrt{3}}}» to remove the outer radical.",
@@ -43725,10 +43725,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.11": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "A real quadratic root requires a nonnegative discriminant. Test that condition first.",
+    "planTa": "மெய் மூலம் இருக்கப் பிரிபாகம் குறையெண்ணாக இருக்கக் கூடாது. முதலில் இந்நிபந்தனையைச் சோதிக்க.",
+    "checkEn": "Completing the square gives «2(x-\\dfrac32)^2+\\dfrac52», strictly positive for every real input.",
+    "checkTa": "முழு வர்க்கமாக்கினால் «2(x-\\dfrac32)^2+\\dfrac52» கிடைக்கும். எல்லா மெய் மதிப்புகளுக்கும் இது நேர்மம்.",
     "steps": [
       {
         "en": "Evaluate the discriminant «\\Delta = b^2 - 4ac».",
@@ -43753,10 +43753,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.12": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Equal roots coincide when the square root in the quadratic formula vanishes. Solve this condition for «k».",
+    "planTa": "இருபடிச் சூத்திரத்தில் வர்க்கமூலம் பூச்சியமாகும்போது இரு மூலங்களும் ஒன்றாகும். இந்த நிபந்தனையிலிருந்து «k»-ஐக் காண்க.",
+    "checkEn": "The two values give «(x+3)^2» and «(x+6)^2» respectively.",
+    "checkTa": "இரு மதிப்புகளையும் இடும்போது முறையே «(x+3)^2», «(x+6)^2» கிடைக்கின்றன.",
     "steps": [
       {
         "en": "Set the discriminant «\\Delta = b^2 - 4ac = 0».",
@@ -43781,10 +43781,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.13": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Group the last three terms involving «q,r» as the negative of a square.",
+    "planTa": "«q,r» உள்ள கடைசி மூன்று உறுப்புகளை ஒரு வர்க்கத்தின் எதிரெண்ணாக எழுதுக.",
+    "checkEn": "The roots «p\\pm(q-r)» are rational even when they coincide at «q=r».",
+    "checkTa": "«p\\pm(q-r)» விகிதமுறு எண்கள். «q=r» எனில் இரண்டும் ஒரே விகிதமுறு எண்.",
     "steps": [
       {
         "en": "Compute the discriminant «\\Delta = b^2 - 4ac».",
@@ -43804,10 +43804,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.14": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Choose the circle centre as origin. Eliminate one coordinate using the line equation.",
+    "planTa": "வட்ட மையத்தை ஆதியாகக் கொள்க. நேர்க்கோட்டுச் சமன்பாட்டைக் கொண்டு ஓர் ஆயத்தை நீக்குக.",
+    "checkEn": "On a vertical line «x=k» the equation «y^2=r^2-k^2» also gives at most two points.",
+    "checkTa": "செங்குத்துக் கோடு «x=k» எனில் «y^2=r^2-k^2» மூலமும் அதிகபட்சம் இரு புள்ளிகளே கிடைக்கும்.",
     "steps": [
       {
         "en": "Take the circle as «x^2 + y^2 = r^2» and the line as «y = mx + c».",
@@ -43833,10 +43833,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.15": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Integer coefficients force both the complex conjugate and the surd conjugate. Divide out their quadratic factors.",
+    "planTa": "முழு எண் கெழுக்களால் இணைக் கலப்பெண்ணும் இணைக் கரணியும் மூலங்களாகும். அவற்றின் இருபடிக் காரணிகளால் வகுக்க.",
+    "checkEn": "The three pairs have products «5,7,-4». Their product «-140» matches the constant and six roots exhaust the degree.",
+    "checkTa": "மூன்று சோடிகளின் பெருக்கற்பலன்கள் «5,7,-4». இவற்றின் பெருக்கற்பலன் «-140» மாறிலிக்குச் சமம். ஆறாம் படிக்கான ஆறு மூலங்களும் கிடைத்தன.",
     "steps": [
       {
         "en": "Since coefficients are rational, the conjugates «2 - i» and «3 + \\sqrt{2}» are also roots.",
@@ -43862,10 +43862,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.16": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Only even powers occur. Treat «x^2» as one unknown to get a quadratic.",
+    "planTa": "இரட்டைப்படை அடுக்குகள் மட்டுமே உள்ளன. «x^2»-ஐ ஒரு மாறியாகக் கொண்டால் இருபடிச் சமன்பாடு கிடைக்கும்.",
+    "checkEn": "Both «4» and «5» are positive, so each has two distinct real square roots.",
+    "checkTa": "«4», «5» இரண்டும் மிகையெண்கள். ஒவ்வொன்றுக்கும் இரு வேறுபட்ட மெய் வர்க்கமூலங்கள் உண்டு.",
     "steps": [
       {
         "en": "Substitute «y = x^2» to obtain a quadratic equation in «y».",
@@ -43887,10 +43887,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.17": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "At «x=1» every power is one, so the coefficient sum tests a possible factor.",
+    "planTa": "«x=1» இல் ஒவ்வோர் அடுக்கும் ஒன்று. எனவே கெழுக்களின் கூடுதலால் ஒரு காரணியைச் சோதிக்கலாம்.",
+    "checkEn": "The three roots sum to «1+7-5=3», the negative of the quadratic coefficient.",
+    "checkTa": "மூலங்களின் கூடுதல் «1+7-5=3». இது இருபடி உறுப்பின் கெழுவின் எதிரெண்.",
     "steps": [
       {
         "en": "Sum of coefficients «1 - 3 - 33 + 35 = 0», so «x = 1» is a root and «(x-1)» is a factor.",
@@ -43910,10 +43910,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.18": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The alternating coefficient sum tests «x=-1». If it vanishes the remaining factor is quadratic.",
+    "planTa": "கெழுக்களை மாறி மாறிக் கூட்டிக் கழித்து «x=-1»-ஐச் சோதிக்க. மதிப்பு பூச்சியமெனில் எஞ்சிய காரணி இருபடியாகும்.",
+    "checkEn": "The product «(-6)(-1)\\dfrac32=9» equals «-\\dfrac{-18}{2}».",
+    "checkTa": "பெருக்கற்பலன் «(-6)(-1)\\dfrac32=9» என்பது «-\\dfrac{-18}{2}»-க்குச் சமம்.",
     "steps": [
       {
         "en": "Compare sum of odd-power coefficients «2 + (-9) = -7» and even-power coefficients «11 + (-18) = -7». Since they are equal, «x = -1» is a root.",
@@ -43933,10 +43933,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.19": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "In an arithmetic progression of three terms the middle one is their mean. It must also be a root.",
+    "planTa": "மூன்று உறுப்புகளுள்ள கூட்டுத்தொடரில் நடு உறுப்பு அவற்றின் சராசரி. அதுவும் ஒரு மூலமாக வேண்டும்.",
+    "checkEn": "If the mean is a root, the other two sum to twice the mean. Their differences from it are opposite.",
+    "checkTa": "சராசரி ஒரு மூலமெனில் மற்ற இரண்டின் கூடுதல் சராசரியின் இருமடங்கு. சராசரியிலிருந்து அவற்றின் விலக்கங்கள் எதிரெண்கள்.",
     "steps": [
       {
         "en": "Let the roots in A.P. be «\\alpha - d, \\alpha, \\alpha + d».",
@@ -43962,10 +43962,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.20": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "In geometric progression the product of the outer roots equals the square of the middle root. Use this to relate the symmetric sums.",
+    "planTa": "பெருக்குத்தொடரில் வெளிப்புற மூலங்களின் பெருக்கற்பலன் நடு மூலத்தின் வர்க்கம். இதைக் கொண்டு சமச்சீர் கூடுதல்களைத் தொடர்புபடுத்துக.",
+    "checkEn": "For the middle root «-\\dfrac cb», multiplying the outer roots must give «\\dfrac{c^2}{b^2}». All three roots are nonzero.",
+    "checkTa": "நடு மூலம் «-\\dfrac cb» எனில் வெளிப்புற மூலங்களின் பெருக்கற்பலன் «\\dfrac{c^2}{b^2}». எந்த மூலமும் பூச்சியமல்ல.",
     "steps": [
       {
         "en": "Let the roots in G.P. be «\\dfrac{\\alpha}{\\lambda}, \\alpha, \\alpha\\lambda».",
@@ -43993,10 +43993,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.21": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Harmonic progression becomes arithmetic progression on taking reciprocals. The constant term rules out a zero root.",
+    "planTa": "இசைத்தொடரின் தலைகீழிகள் கூட்டுத்தொடரில் அமையும். மாறிலி பூச்சியமல்ல என்பதால் பூச்சிய மூலம் இல்லை.",
+    "checkEn": "In the reciprocal equation the mean of the roots is «-\\dfrac q{3r}». Substituting this value must give zero.",
+    "checkTa": "தலைகீழிச் சமன்பாட்டின் மூலங்களின் சராசரி «-\\dfrac q{3r}». இதைப் பிரதியிடப் பூச்சியம் கிடைக்க வேண்டும்.",
     "steps": [
       {
         "en": "If the roots are in H.P., their reciprocals are in A.P. and satisfy the reciprocal-root equation formed by replacing «x» with «1/x».",
@@ -44018,10 +44018,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.22": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the sum to find the middle root, then the product to find the common difference.",
+    "planTa": "கூடுதலால் நடு மூலத்தையும் பெருக்கற்பலனால் பொது வித்தியாசத்தையும் காண்க.",
+    "checkEn": "In increasing order the two gaps are «2-(-2)=4» and «6-2=4». Reversing order gives the same roots.",
+    "checkTa": "ஏறுவரிசையில் «2-(-2)=4», «6-2=4». வரிசையை மாற்றினாலும் மூலங்கள் மாறாது.",
     "steps": [
       {
         "en": "Let the roots be «a-d, a, a+d». Sum of roots gives «3a = 6 \\implies a = 2».",
@@ -44047,10 +44047,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.23": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Pair factors so that both products have the linear term «-5x». This exposes a repeated quadratic expression.",
+    "planTa": "இரு பெருக்கற்பலன்களிலும் «-5x» வருமாறு காரணிகளை இணைக்க. இதனால் ஒரே இருபடிக் கோவை இருமுறை தோன்றும்.",
+    "checkEn": "The two intermediate values give «19(-1)+19=0» and «1(-19)+19=0».",
+    "checkTa": "இடைநிலை மதிப்புகளை இட «19(-1)+19=0», «1(-19)+19=0» கிடைக்கின்றன.",
     "steps": [
       {
         "en": "Pair factors with equal «x»-sum: «(x-2)(x-3)» and «(x-7)(x+2)» both have «x»-coefficient «-5».",
@@ -44080,10 +44080,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.24": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Look for two pairs whose products differ only in the constant. Use their common part as the new variable.",
+    "planTa": "மாறிலி மட்டுமே வேறுபடுமாறு இரு சோடிக் காரணிகளைத் தேர்க. பொதுப் பகுதியைப் புதிய மாறியாகக் கொள்க.",
+    "checkEn": "The paired products become «5,1» or «-1,-5». In either case their product is «5».",
+    "checkTa": "சோடிகளின் மதிப்புகள் «5,1» அல்லது «-1,-5». இரு நேர்விலும் அவற்றின் பெருக்கற்பலன் «5».",
     "steps": [
       {
         "en": "Group «(2x-3)(3x-2)» and «(6x-1)(x-2)» so both quadratics start with «6x^2 - 13x».",
@@ -44113,10 +44113,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.25": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "For a monic integer polynomial any integer root divides the constant. Test a small divisor first.",
+    "planTa": "தலைக்கெழு ஒன்றான முழு எண் பல்லுறுப்புக்கோவையின் முழு எண் மூலம் மாறிலியை வகுக்கும். முதலில் சிறிய வகுத்தியைச் சோதிக்க.",
+    "checkEn": "The opposite roots cancel in the sum. This leaves «5», consistent with the coefficient «-5».",
+    "checkTa": "எதிரெண் மூலங்களைக் கூட்டினால் பூச்சியம். மீதி «5» என்பது கெழு «-5»-க்கு ஏற்ப உள்ளது.",
     "steps": [
       {
         "en": "Test integer divisors of 20: «P(2) = 8 - 20 - 8 + 20 = 0», so «x = 2» is a root.",
@@ -44136,10 +44136,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.26": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "For a rational root in lowest terms, the numerator divides the constant and the denominator divides the leading coefficient.",
+    "planTa": "சுருக்கிய விகிதமுறு மூலத்தின் தொகுதி மாறிலியையும் பகுதி தலைமைக் கெழுவையும் வகுக்கும்.",
+    "checkEn": "The non-real roots satisfy «i^2=(-i)^2=-1». Both make the quadratic factor zero.",
+    "checkTa": "மெய்யற்ற மூலங்களுக்கு «i^2=(-i)^2=-1». இரண்டுமே இருபடிக் காரணியைப் பூச்சியமாக்கும்.",
     "steps": [
       {
         "en": "By the Rational Root Theorem, possible rational roots «p/q» have «p \\mid 3» and «q \\mid 2», giving «\\pm 1, \\pm\\frac{1}{2}, \\pm\\frac{3}{2}, \\pm 3».",
@@ -44159,10 +44159,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.27": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Bring all terms to the left. Matching coefficients from the ends suggest testing «-1».",
+    "planTa": "எல்லா உறுப்புகளையும் இடப்புறம் கொண்டுவருக. இரு முனைகளிலிருந்தும் கெழுக்கள் ஒத்திருப்பதால் «-1»-ஐச் சோதிக்க.",
+    "checkEn": "The two positive roots form a reciprocal pair since «7\\cdot\\dfrac17=1».",
+    "checkTa": "«7\\cdot\\dfrac17=1» என்பதால் இரு மிகை மூலங்களும் ஒன்றுக்கொன்று தலைகீழிகள்.",
     "steps": [
       {
         "en": "Rewrite as «7x^3 - 43x^2 - 43x + 7 = 0». This is an odd-degree Type I reciprocal equation, so «x = -1» is a root.",
@@ -44187,10 +44187,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.28": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The coefficients read the same in reverse. Divide by «x^2» after excluding zero to pair reciprocal powers.",
+    "planTa": "கெழுக்கள் இரு திசைகளிலும் ஒரே வரிசையில் உள்ளன. பூச்சியத்தை விலக்கி «x^2»-ஆல் வகுத்துத் தலைகீழ் அடுக்குகளை இணைக்க.",
+    "checkEn": "The products are «9-8=1» and «4-3=1». Each pair consists of reciprocals.",
+    "checkTa": "பெருக்கற்பலன்கள் «9-8=1», «4-3=1». ஒவ்வொரு சோடியிலும் மூலங்கள் ஒன்றுக்கொன்று தலைகீழிகள்.",
     "steps": [
       {
         "en": "This is an even-degree Type I reciprocal equation. Since «x = 0» is not a root, divide by «x^2» and group.",
@@ -44225,10 +44225,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.29": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "First solve a quadratic in cosine. Retain only values in «[-1,1]» before finding the angles.",
+    "planTa": "முதலில் கொசைனில் உள்ள இருபடிச் சமன்பாட்டைத் தீர்க்க. «[-1,1]» இல் உள்ள மதிப்புகளுக்கு மட்டும் கோணங்களைக் காண்க.",
+    "checkEn": "Both angle families give «\\cos x=\\dfrac12». Substitution gives «\\dfrac12-\\dfrac92+4=0».",
+    "checkTa": "இரு கோணத் தொகுதிகளுக்கும் «\\cos x=\\dfrac12». பிரதியிட «\\dfrac12-\\dfrac92+4=0».",
     "steps": [
       {
         "en": "Let «y = \\cos x». Solve «2y^2 - 9y + 4 = 0».",
@@ -44250,10 +44250,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.30": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Bound the positive and negative root counts separately by sign changes. Test zero separately.",
+    "planTa": "குறி மாற்றங்களால் மிகை, குறை மூலங்களின் உச்ச எண்ணிக்கைகளைத் தனித்தனியே காண்க. பூச்சியத்தையும் சோதிக்க.",
+    "checkEn": "At most three of nine roots are real. The remaining non-real roots come in conjugate pairs.",
+    "checkTa": "ஒன்பது மூலங்களில் அதிகபட்சம் மூன்று மெய் மூலங்கள். எஞ்சிய மெய்யற்ற மூலங்கள் இணைகளாக அமையும்.",
     "steps": [
       {
         "en": "Count sign changes in «P(x) = 9x^9 + 2x^5 - x^4 - 7x^2 + 2» (signs: «+, +, -, -, +»): 2 sign changes, so at most 2 positive real roots.",
@@ -44277,10 +44277,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.31": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "For the first polynomial check positivity directly. For the second combine sign changes with a known root.",
+    "planTa": "முதல் கோவை நேர்மமா என நேரடியாகச் சோதிக்க. இரண்டாவதில் குறி மாற்றங்களுடன் தெரிந்த ஒரு மூலத்தையும் பயன்படுத்துக.",
+    "checkEn": "In the second equation «P(1)=0» rules out zero positive roots. Two positive and one negative leave a conjugate pair.",
+    "checkTa": "இரண்டாவதில் «P(1)=0» என்பதால் மிகை மூலமே இல்லை எனக் கூற இயலாது. இரண்டு மிகை, ஒரு குறை மூலம் போக ஓர் இணைக் கலப்பெண் சோடி எஞ்சும்.",
     "steps": [
       {
         "en": "(i) All powers are even and all coefficients are positive, so «P(x)» and «P(-x)» both have 0 sign changes and «P(0) = 2019 \\neq 0». Hence there are no real roots; all 2018 roots are imaginary.",

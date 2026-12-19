@@ -867,7 +867,12 @@ window.InfinityReview = (() => {
     }
     const disclosure = el('details', '', 'practice-reasoning');
     disclosure.append(el('summary', T('Worked reasoning', 'தீர்வுக்கான காரணம்')));
-    whenOpened(disclosure, () => disclosure.append(...[item.solution].flat().map(text)));
+    whenOpened(disclosure, () => {
+      const q = item.origin === 'textbook' && hasRasipuramDetail(item) &&
+        questions.find(question => question.id === item.id);
+      if (q && window.SocratesGrade12?.[q.id]) appendPracticeWorking(disclosure, q);
+      else disclosure.append(...[item.solution].flat().map(text));
+    });
     out.append(disclosure);
     if (item.origin === 'textbook') {
       out.append(link(T('Open textbook solution', 'பாடநூல் தீர்வைக் காண்க'), item.id));

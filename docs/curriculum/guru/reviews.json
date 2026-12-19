@@ -1483,5 +1483,420 @@
     "status": "repaired",
     "reason": "Ungraded disclosure and identity counterexample (teacher approval confirmed by owner for 06a4690a)",
     "sha256": "3b4dbce68aa5871133d65cc8ecbae48211f487482b641ca804c15e6a5b3ff253"
+  },
+  "g12-ch3-example-3.1": {
+    "status": "repaired",
+    "reason": "Expanding 17(x−2)²+43(x−2)−73 gives x coefficient −68+43=−25 and constant 68−86−73=−91.",
+    "sha256": "ff39b95a581a542339beb36ec637b4908a3d4114fdae63ab01378215c5d08c4b"
+  },
+  "g12-ch3-example-3.2": {
+    "status": "repaired",
+    "reason": "At either original root t, 2t²+13=7t. Squaring and collecting gives 4t⁴+3t²+169=0.",
+    "sha256": "4bea5f76f9af6acf14484a64b26e4716f4a801ccd65ef3e48332289ed67a61c4"
+  },
+  "g12-ch3-example-3.3": {
+    "status": "repaired",
+    "reason": "Multiplication by the nonzero product −r reduces both sides to −p. A zero constant makes the sum undefined.",
+    "sha256": "cf133b3d97d0efdea026f7efd488f6ed3d5282a6a8a0c3cee3c26a045f8a26a3"
+  },
+  "g12-ch3-example-3.4": {
+    "status": "repaired",
+    "reason": "The 16 ordered terms of the squared sum contain four squares and two copies of each of six pair products.",
+    "sha256": "54e3fc7570094accb45e7f0d11559a8c2d4d57f1e312f5760f261911d8911aec"
+  },
+  "g12-ch3-example-3.5": {
+    "status": "repaired",
+    "reason": "For 1:1:1, a=−3 and c=−1 satisfy the cubed relation. The ratio also forces k=1 and b=3, so that relation alone cannot suffice.",
+    "sha256": "ddcbe36ab26192c3aabc2e9969aa5ba34ba50ac2596586de32745d582c2520a4"
+  },
+  "g12-ch3-example-3.6": {
+    "status": "repaired",
+    "reason": "For cubic f the identity −f(t)f(−t)=t⁶−(a²−2b)t⁴+(b²−2ac)t²−c² checks all transformed coefficients and multiplicities.",
+    "sha256": "641f976f4815695e4a56601654247529084e1fba34cf1518620790d7c5896805"
+  },
+  "g12-ch3-example-3.7": {
+    "status": "repaired",
+    "reason": "p=−1 gives (2x−1)² and p=2 gives 4(x+1)². The two simple sign changes separate the three open intervals.",
+    "sha256": "20f40db36529cc9adf56b494df3545812d71123c7ac08d7bd5e624b032d6d944"
+  },
+  "g12-ch3-example-3.8": {
+    "status": "repaired",
+    "reason": "At either conjugate, (x−2)²+3=−3+3=0. The quadratic is monic and no linear polynomial can have both distinct roots.",
+    "sha256": "34e43f7553d823a9ba15542fc3d18b2e8bff39a3954d939b07f49ee70ea2a479"
+  },
+  "g12-ch3-example-3.9": {
+    "status": "repaired",
+    "reason": "At x=2−√3 the squared difference (x−2)² equals 3. A nonconstant linear equation over the rationals cannot have this irrational root.",
+    "sha256": "8f32286cd5489433f68f9ca800f48d09159ecb69cab20662bd262fb090df0b20"
+  },
+  "g12-ch3-example-3.10": {
+    "status": "repaired",
+    "reason": "The given positive nested radical raised to the fourth power is 2/3. Multiplying its equation by 3 preserves this root.",
+    "sha256": "af9624ed4de8ade42593af84cdaffecd94c30910dad0cccc95f73bc411313552"
+  },
+  "g12-ch3-example-3.11": {
+    "status": "repaired",
+    "reason": "Completing the square gives 2(x−3/2)²+5/2, strictly positive on the real line.",
+    "sha256": "459b0e5ff274ae9ef699ca7bea2b9abc724198cc2f06136705c05b952cdaa73e"
+  },
+  "g12-ch3-example-3.12": {
+    "status": "repaired",
+    "reason": "At k=1 and 4 the original quadratic reduces to (x+3)² and (x+6)². The factored discriminant has no other zeros.",
+    "sha256": "7b09de038f61167f72bc6789bbaf4804f3032af8e8b285d2005e2288bb98eaa5"
+  },
+  "g12-ch3-example-3.13": {
+    "status": "repaired",
+    "reason": "The original expression is (x−p)²−(q−r)². The two rational roots coincide only for q=r.",
+    "sha256": "c67a189bac8ec5ec4fe48ac58af82e5c0d83a4016f1207b945994ba8b9612192"
+  },
+  "g12-ch3-example-3.14": {
+    "status": "repaired",
+    "reason": "A vertical line fixes x and leaves at most two ordinates. A nonvertical line fixes one ordinate per root of a quadratic with positive leading coefficient.",
+    "sha256": "20a6ebe2f4cc38bbd0ad1c987244b64c9201f149574e96e00e1c0f6d2c724aec"
+  },
+  "g12-ch3-example-3.15": {
+    "status": "repaired",
+    "reason": "Multiplying the quartic by x²−3x−4 gives coefficients 1,−13,62,−126,65,127,−140. Six distinct factors account for the degree.",
+    "sha256": "c6523a580a2f5c6a864d1bb96eaf130ac6f3c3cc4c4c7ce3e8576455334a090d"
+  },
+  "g12-ch3-example-3.16": {
+    "status": "repaired",
+    "reason": "For x²=4 or 5 the original expression becomes 16−36+20=0 or 25−45+20=0. Each positive square gives two distinct roots.",
+    "sha256": "5c949a23dca4e70ee0b33575c93da9a6a393934097ffd4d13ccfec734fa9d213"
+  },
+  "g12-ch3-example-3.17": {
+    "status": "repaired",
+    "reason": "The factors (x−7)(x+5) give x²−2x−35. Multiplication by x−1 restores the cubic including −33x.",
+    "sha256": "9c4faafc21fc483369dafd433de756d81e5fcb6aac98ce0e8cdef4283959094d"
+  },
+  "g12-ch3-example-3.18": {
+    "status": "repaired",
+    "reason": "Multiplying (x+1) by 2x²+9x−18 gives the four original coefficients. The three roots sum to −11/2 and multiply to 9.",
+    "sha256": "8408b44646d717b5a9ab95a52b61a707ee9cc6a0e470908864cc0e8783b34df7"
+  },
+  "g12-ch3-example-3.19": {
+    "status": "repaired",
+    "reason": "27P(−p/3)=2p³−9pq+27r. Vanishing gives a root at the mean, and Vieta then makes the outside terms equidistant from it.",
+    "sha256": "c74c01d732d631a0351cbe25867825c81051e74cbe3e044bcda7d20dff3a150d"
+  },
+  "g12-ch3-example-3.20": {
+    "status": "repaired",
+    "reason": "At t=−c/b the terms bt²+ct cancel and at³+d=0 exactly when ac³=db³. The remaining root product equals t², proving the converse.",
+    "sha256": "015245053846a09eba7948bd634265734a7f672afd7d53a48a81c5b19c9ad92c"
+  },
+  "g12-ch3-example-3.21": {
+    "status": "repaired",
+    "reason": "Substitution of the reciprocal-root mean into rx³+qx²+px+1 followed by multiplication by 27r² gives 2q³−9pqr+27r².",
+    "sha256": "45801786ad9adeea214ea78bbbdc67ae4304faf14802b8d27ea8ac339e89fd84"
+  },
+  "g12-ch3-example-3.22": {
+    "status": "repaired",
+    "reason": "Expanding (x²−4)(x−6) gives x³−6x²−4x+24. Changing the sign of the common difference just reverses the order.",
+    "sha256": "343f6a10aaacc4201d2d91630b5708dd416dea511f5bc315c01747d33b4b4eff"
+  },
+  "g12-ch3-example-3.23": {
+    "status": "repaired",
+    "reason": "At y=13 the grouped product is 19(−1), and at y=−5 it is 1(−19). Both cancel 19 and each branch has two distinct roots.",
+    "sha256": "9a7959f3bcbf43f0e26e9143dfabd04e009d998cfb6ebb7894345fc69490b472"
+  },
+  "g12-ch3-example-3.24": {
+    "status": "repaired",
+    "reason": "The grouped product is 5·1 or (−1)(−5). Direct expansion of the two solution quadratics gives the original quartic.",
+    "sha256": "de5651bdf1b7553829e9ad6fd4d9b6e3435088c6dd56d173ea17a5ba639a59ed"
+  },
+  "g12-ch3-example-3.25": {
+    "status": "repaired",
+    "reason": "The product (x²−4)(x−5) expands to x³−5x²−4x+20, with three distinct zeros.",
+    "sha256": "d2610c320b5443342a16db4d970c3c4ec8ead05ffffa584602b5cc5789bced33"
+  },
+  "g12-ch3-example-3.26": {
+    "status": "repaired",
+    "reason": "The grouped identity proves −3/2 and both square roots of −1 exhaust the cubic. Substitution at −3/2 cancels −27/4 with 27/4 and −3 with 3.",
+    "sha256": "53a73c39a9df27f31110ea6b9a7f59dc049539de59c381673cc3c5e9d3a43077"
+  },
+  "g12-ch3-example-3.27": {
+    "status": "repaired",
+    "reason": "The roots 1/7 and 7 multiply to one. Multiplying 7x²−50x+7 by x+1 gives both middle coefficients −43.",
+    "sha256": "62a7be4fdfc7c82473248eba617c36b7d04eebfea475d2c8299339f26b8af094"
+  },
+  "g12-ch3-example-3.28": {
+    "status": "repaired",
+    "reason": "(x²−6x+1)(x²−4x+1) has middle coefficient 24+2=26 and the two other inner coefficients −10. Each quadratic gives a nonzero reciprocal pair.",
+    "sha256": "d996561e5ea6856096f5e3a6d7d5b1cad5f7d7b7309f27e04eeb89b3b13246aa"
+  },
+  "g12-ch3-example-3.29": {
+    "status": "repaired",
+    "reason": "At either sign of π/3 modulo 2π, 2(1/2)²−9(1/2)+4=0. A real cosine never reaches 4.",
+    "sha256": "c6e8841d938ee750225c921d68e747eea6f6f3ee5e3230e0b6f1841c612f3d90"
+  },
+  "g12-ch3-example-3.30": {
+    "status": "repaired",
+    "reason": "The nonzero signs give variations 2 and 1. Zero is excluded, so the degree-nine polynomial has six or eight non-real roots with multiplicities.",
+    "sha256": "c950b01ba8106137a78b0e924a73131bc692dcf80466a0d789e946af8502ef59"
+  },
+  "g12-ch3-example-3.31": {
+    "status": "repaired",
+    "reason": "(i) The constant 2019 bounds P away from zero for all reals. (ii) P(0)=11, P(1)=0 and variations 2,1 force counts 2,1 with two non-real roots left.",
+    "sha256": "a7683755d66857b0406c68cc222a00f89d2800223dbc5a94c399c2af274d718b"
+  },
+  "g12-ch3-ex3.1-q1": {
+    "status": "repaired",
+    "reason": "3·4·5 − 2³ = 52, and −23/6 is negative.",
+    "sha256": "332550dd64fef85049cdae0132c55e2cafde265a158025758c3d5f4e89e7a185"
+  },
+  "g12-ch3-ex3.1-q2-i": {
+    "status": "repaired",
+    "reason": "1+2+3=6, 2+3+6=11, 1·2·3=6.",
+    "sha256": "bfcc8f89f29f2cc2d274d71a939d647d351c205c2ac4a53a91486591a0b6af21"
+  },
+  "g12-ch3-ex3.1-q2-ii": {
+    "status": "repaired",
+    "reason": "The two x² terms cancel. The remaining factor is 3 at 1, so multiplicity is exactly two.",
+    "sha256": "302b99d7c1eb3e6261e6d508bec3c871c0d9196e28631ee99f5a2966b612a083"
+  },
+  "g12-ch3-ex3.1-q2-iii": {
+    "status": "repaired",
+    "reason": "Roots sum to 7/2 and multiply to 1. Doubling the leading coefficient gives constant −2.",
+    "sha256": "7604f212758e078b992254cddbddebcd85d8bb695c2d65d0138603f0a5f04275"
+  },
+  "g12-ch3-ex3.1-q3-i": {
+    "status": "repaired",
+    "reason": "Replacing x by 2t gives 8(t³+2t²+3t+4), preserving every multiplicity.",
+    "sha256": "48ed9e846927f07dd9192668526407776ae6e3ed80f46cd92df0ffad4947b7d8"
+  },
+  "g12-ch3-ex3.1-q3-ii": {
+    "status": "repaired",
+    "reason": "The reversed cubic has constant 1. Reversing its coefficients again returns the original cubic.",
+    "sha256": "1a618c6723efc7c02c38c91a8453bf9cba97632368fb9d4e02ae67633bd21188"
+  },
+  "g12-ch3-ex3.1-q3-iii": {
+    "status": "repaired",
+    "reason": "Negating x again returns the negative of the original polynomial, with exactly the same zeros.",
+    "sha256": "72fd83ee6768b4e98d60f4a8a4795d36be87cedacb85dbeb1b169868d02de512"
+  },
+  "g12-ch3-ex3.1-q4": {
+    "status": "repaired",
+    "reason": "(3x−1)(x−3) gives 3x²−10x+3. The three roots sum to 16/3, pair sum 23/3 and product 2.",
+    "sha256": "585dd74138781b16ec4396431f0dfc87dd79e0a43a94fb62dca912c507aa145d"
+  },
+  "g12-ch3-ex3.1-q5": {
+    "status": "repaired",
+    "reason": "For the normalized quartic the first two power sums satisfy s₁=4 and s₂−4s₁+6=0.",
+    "sha256": "07051eaacbf45712c9707adada76dffb42c196fe48e06b9a35443cc151844049"
+  },
+  "g12-ch3-ex3.1-q6": {
+    "status": "repaired",
+    "reason": "6+4−1=9, 24−6−4=14 and 6·4·(−1)=−24. Second root 7/19 fails the cubic.",
+    "sha256": "de5cd414e3d1f4eca86e213c55f87624a11891fd8b0e1ce327589d94cddca03d"
+  },
+  "g12-ch3-ex3.1-q7": {
+    "status": "repaired",
+    "reason": "Multiplying the result by −d/a recovers b²/a²−2c/a. For d=0 a denominator vanishes.",
+    "sha256": "456ea11fee5bed783e2c859c6821482ba98437e5ef8324a23dc4bd9368ea10e0"
+  },
+  "g12-ch3-ex3.1-q8": {
+    "status": "repaired",
+    "reason": "The new sum is 4−5/2=3/2 and product is −10. Multiplying x²−3x/2−10 by 2 recovers the answer.",
+    "sha256": "749a091d95ec806117ba9c71e380c3d6241162999e1004c60ab125d02f1549bb"
+  },
+  "g12-ch3-ex3.1-q9": {
+    "status": "repaired",
+    "reason": "Writing q=−r(r+p) and q′=−r(r+p′) yields both formulas when defined. Equal constants with p≠p′ force q=q′=r=0.",
+    "sha256": "78703780a04172afd2a9edda7bb16639c1e9935ff428743f1cbe0593c0ff43d6"
+  },
+  "g12-ch3-ex3.1-q10": {
+    "status": "repaired",
+    "reason": "x³+x−12 rises strictly from −2 to 18 on [2,3]. The unique zero belongs to (0,12).",
+    "sha256": "6e2e27066319da787a2c5bc030d5034798c61e89284cb64b377a8ccd84a0c42f"
+  },
+  "g12-ch3-ex3.2-q1": {
+    "status": "repaired",
+    "reason": "k<0 gives two negative factors, k>8 two positive and 0<k<8 opposite signs. At k=0,8 the squares are 2x² and 2(x+2)².",
+    "sha256": "927c3771ac2a239e2ba7198c5053021f0b9028dc01a1629e6df394607c767f91"
+  },
+  "g12-ch3-ex3.2-q2": {
+    "status": "repaired",
+    "reason": "The shifted square equals −3 at each conjugate. The constant is 2²+3=7. A nonzero rational linear polynomial has only a rational root.",
+    "sha256": "3aea3a6acce3fc2b0c5c37880ad4af2d38e407ad516bf05200127cef9957baeb"
+  },
+  "g12-ch3-ex3.2-q3": {
+    "status": "repaired",
+    "reason": "The shifted square equals −4 at each conjugate. The constant is 3²+4=13. A nonzero rational linear polynomial has only a rational root.",
+    "sha256": "e083b699a22de1e1cfeba8d75dcfa6b13d1b1fb003a95056f3f166382b6209cc"
+  },
+  "g12-ch3-ex3.2-q4": {
+    "status": "repaired",
+    "reason": "The two squared values 8±2√15 are positive, distinct and multiply to 4. The irrationality argument forces both signs of each radical.",
+    "sha256": "915499bd3639bfdcccaff565e4b6a066a6635d1ad15d60d93c6889a0a83b81ce"
+  },
+  "g12-ch3-ex3.2-q5": {
+    "status": "repaired",
+    "reason": "For x=a, y²=4a² gives the two distinct points (a,±2a). If A=0 there is exactly one y because B is nonzero.",
+    "sha256": "6d1afbfa1dfd80df2767a0879ba86aeeffad574f7e38b1b00b4179376646f8ac"
+  },
+  "g12-ch3-ex3.3-q1": {
+    "status": "repaired",
+    "reason": "Expanding (2x−1)(x²−9) yields the given coefficients. −3 and 3 sum to zero.",
+    "sha256": "31f5e4127d2e73676504dbc33982fc4d0f779be17d492105a86f336a1d488967"
+  },
+  "g12-ch3-ex3.3-q2": {
+    "status": "repaired",
+    "reason": "The product is 16/9 and the pair sum 8/9+4/3+8/3=44/9. Consecutive differences are 2/3.",
+    "sha256": "d19bd1123db07b47e3126e97326cf39f2a7bc84d91bba212c352a492125e81fa"
+  },
+  "g12-ch3-ex3.3-q3": {
+    "status": "repaired",
+    "reason": "The quotient splits by −20x=−18x−2x. The three roots multiply to 8, with successive ratio 3.",
+    "sha256": "39127c7b8120cff797de417e936a1d69bf519ad424bfc45f13b90285505ad90a"
+  },
+  "g12-ch3-ex3.3-q4": {
+    "status": "repaired",
+    "reason": "The remaining roots sum to 1 and multiply to −1/2. Multiplying by x−2 reproduces the cubic with k=2.",
+    "sha256": "adc978b8fc8137a275bdb5e4410d280420f8e9afa0acead4a807c8bc170f1a95"
+  },
+  "g12-ch3-ex3.3-q5": {
+    "status": "repaired",
+    "reason": "For D=(x²−2x+5)(x²−3), direct subtraction gives P−(x²−x)D=−9D. The last quadratic has discriminant 37.",
+    "sha256": "9a8aee7cd63f571d9c6cad9c7038f934b95e45672359f83cc12fe8ebd98f4e7e"
+  },
+  "g12-ch3-ex3.3-q6-i": {
+    "status": "repaired",
+    "reason": "Values of 2x³−9x²+10x at 1/2,1,3 are 1/4−9/4+5, 2−9+10, 54−81+30, all 3.",
+    "sha256": "7a542274eda727ba4b9350d104e9206eda4b8da7e2d8b21949a64184070036ff"
+  },
+  "g12-ch3-ex3.3-q6-ii": {
+    "status": "repaired",
+    "reason": "−1+1/2+3/4=1/4, pair sum −7/8, product −3/8. These give the normalized cubic.",
+    "sha256": "2cc1c76abafa65a4ebbf6b82aab5989c11b14dc521a900733c27b25c921b0841"
+  },
+  "g12-ch3-ex3.3-q7": {
+    "status": "repaired",
+    "reason": "Substituting y=5,9 yields 25−70+45=0 and 81−126+45=0. Two nonzero distinct squares give four roots.",
+    "sha256": "b36868749dd78212220adbc8dc27c0ed3ea0b827e2a652ad172464e52ef8d2be"
+  },
+  "g12-ch3-ex3.4-q1-i": {
+    "status": "repaired",
+    "reason": "Both y=6 and y=56 give product 504. The pairs 3,−2 and 8,−7 sum to 1 and multiply to −6 and −56.",
+    "sha256": "e0207203319ad1769bb2a5dff9003d540e1c8ba100c614e096896c69d2097f08"
+  },
+  "g12-ch3-ex3.4-q1-ii": {
+    "status": "repaired",
+    "reason": "The original product minus 16 is (x−3)²((x−3)²−17). Exactly two factors vanish at 3.",
+    "sha256": "fd30193693eaaee457f21814bda549a5db87ec757b08fa8fd1b86b6a893d24b2"
+  },
+  "g12-ch3-ex3.4-q2": {
+    "status": "repaired",
+    "reason": "At y=2 the product is 5(−4)=−20. At y=19/4 it is 16(−5/4)=−20. Both branches yield two distinct roots.",
+    "sha256": "b43fe8d04d901d926b6e7197ddffc1d6345180364873f2058beaa6d5f3a8b4c2"
+  },
+  "g12-ch3-ex3.5-q1-i": {
+    "status": "repaired",
+    "reason": "At sine 1 the expression is 1−5+4=0. The only unit-circle point with ordinate 1 is (0,1).",
+    "sha256": "2410512623397a182a781872ecbe7aed33a3dbed75d595f9a878e33fec978624"
+  },
+  "g12-ch3-ex3.5-q1-ii": {
+    "status": "repaired",
+    "reason": "The quotient factors multiply to 12x²+3x−8x−2. Multiplying by x−2 returns the normalized cubic.",
+    "sha256": "304941e472064a91b4f7a801ef02c6894e537702cd7a07a0a5459341ed4cbafc"
+  },
+  "g12-ch3-ex3.5-q2-i": {
+    "status": "repaired",
+    "reason": "Testing −1, 1/2, −1/2 gives −4, −1 and −3/2 respectively. Only 1 gives zero.",
+    "sha256": "d75143dc2c391a340c708e8b0c01f7e79978b011aab6d77f4ee7bc4a8bb3fdfa"
+  },
+  "g12-ch3-ex3.5-q2-ii": {
+    "status": "repaired",
+    "reason": "The eighth powers of both integers are 1. The resulting values −1 and 5 are nonzero.",
+    "sha256": "45e405159a63cd61a4d8f2ffbb1f39073ccbe5a70eb77f5771b7256234b38bb3"
+  },
+  "g12-ch3-ex3.5-q3": {
+    "status": "repaired",
+    "reason": "For p/q=3/(2n) with q odd, a negative base gives sign (−1)^p. 8(−1/8)−8(−8)=63 and 8·8−8/8=63. For integer n the denominator stays even.",
+    "sha256": "6dcd34e4b5f11cc1437eb99f685cb0e3770087f739f8ad8a2dad2f14afa8e025"
+  },
+  "g12-ch3-ex3.5-q4": {
+    "status": "repaired",
+    "reason": "With u=b/a>0, 2t+3/t equals u+6/u for t=u/2 and t=3/u. Equality requires u²=6. A negative u gives negative RHS.",
+    "sha256": "a04829fbf1ec2b203977da425a2603d74f8f458aabfbed10bbe307ac11ae0be9"
+  },
+  "g12-ch3-ex3.5-q5-i": {
+    "status": "repaired",
+    "reason": "2+1/2=5/2 and 3+1/3=10/3. Multiplying (2x²−5x+2)(3x²−10x+3) gives the printed coefficients.",
+    "sha256": "21bf330bc21c3742936ee9b06f1483ab5d1e70c9500ef5101c7bc1b05933f01c"
+  },
+  "g12-ch3-ex3.5-q5-ii": {
+    "status": "repaired",
+    "reason": "The second factor takes 5 and −1 at 1 and −1, so neither root repeats. The other two numbers have sum −3 and product 1.",
+    "sha256": "23e0f53d24743ff2f94e96059861b65c42a288959f6d56254b1951af262cc9cf"
+  },
+  "g12-ch3-ex3.5-q6": {
+    "status": "repaired",
+    "reason": "At x=2 the sum is 16−48+32=0 and at x=3 it is 64−96+32=0. Injectivity gives uniqueness for each power.",
+    "sha256": "e9bafbe7e0ea4cc3129e21cfb71a7efc56dc6979c800452f0ef8eab077253833"
+  },
+  "g12-ch3-ex3.5-q7": {
+    "status": "repaired",
+    "reason": "The pair product (3x−1)(x−3)=3x²−10x+3. The second pair has product 1 and sum −5/2, yielding the complementary quadratic.",
+    "sha256": "2796c5b714194c3511f2155a97e02ceba10cb5ce5cf08e91277e2a2bb4d6b337"
+  },
+  "g12-ch3-ex3.6-q1": {
+    "status": "repaired",
+    "reason": "Changes in P occur on entering powers 8,7,6,5. In P(−x) they occur on entering powers 2,1,0. These give bounds only.",
+    "sha256": "5e54a2842dc38470fb099ce61918e2bba1689418372a603a4ff84b9ecd9187d5"
+  },
+  "g12-ch3-ex3.6-q2": {
+    "status": "repaired",
+    "reason": "Discriminants 25−24=1 and 25−64=−39 give two real crossings for P and none for Q. The common axis is x=5/2.",
+    "sha256": "71577d906be8c99df66b2f11a3886069ba1b22439724ad278b7eaf922d91a55f"
+  },
+  "g12-ch3-ex3.6-q3": {
+    "status": "repaired",
+    "reason": "The signs have two then one changes. There is no zero root, so at most three of nine roots are real with multiplicities.",
+    "sha256": "a13dc72d9f8d3db5ad0ee9ddb17534a4f3f92c7d0c36a04e58d44ac977ec00c8"
+  },
+  "g12-ch3-ex3.6-q4": {
+    "status": "repaired",
+    "reason": "x⁷ accounts for seven zeros. The quadratic has nonzero product −14, so it contributes one root of each sign.",
+    "sha256": "e83649b45978c45dc4b5a787d346d424c73576d8bc983ea2f743123ed17968e4"
+  },
+  "g12-ch3-ex3.6-q5": {
+    "status": "repaired",
+    "reason": "Q≥3 with equality exactly at zero. Thus x occurs only once, leaving eight non-real roots counted with multiplicity.",
+    "sha256": "ab13f2196a49e2f89e5dfbadfa2b128a969123b0d35cd49b097d8380c07aa626"
+  },
+  "g12-ch3-ex3.7-q1": {
+    "status": "repaired",
+    "reason": "The other cubes are 0, 64 and −64i, none equal to −64.",
+    "sha256": "9ce3adc3214d2b3fde8bc522887d23ea59b82ea8dfc69327996d05698ce90a4e"
+  },
+  "g12-ch3-ex3.7-q2": {
+    "status": "repaired",
+    "reason": "For n>0 all lower terms have degree <mn. A nonzero constant outer polynomial gives degree 0.",
+    "sha256": "7cb8151d22252c85830e7a84ec7894b1ab50b42f985a87a68b9565bd244eb5b6"
+  },
+  "g12-ch3-ex3.7-q3": {
+    "status": "repaired",
+    "reason": "Every extraction reduces degree by one. The degree-four example also rules out all other universal assertions.",
+    "sha256": "14f81c83ac51c9fc6f63fc7f842f6840ac3ea698edfe63b482e3bee0c1b7f8e5"
+  },
+  "g12-ch3-ex3.7-q4": {
+    "status": "repaired",
+    "reason": "Multiplying the reciprocal sum by the nonzero product −r recovers q, including for repeated roots.",
+    "sha256": "995e94215b1895bfa9cfdc9efe2a61b2f77cc3e3764bebfce04074f45bc27581"
+  },
+  "g12-ch3-ex3.7-q5": {
+    "status": "repaired",
+    "reason": "For constants −5 and −1005 the numerators −1, 5 and 5 all divide both. Only the reduced denominator 5 fails.",
+    "sha256": "d0500bd1d4d85821df03336de18bd3d64280ee999997084acfc354c281d748b8"
+  },
+  "g12-ch3-ex3.7-q6": {
+    "status": "repaired",
+    "reason": "At k=6 the quadratic is (x−3)² and at −6 it is (x+3)². Its constant 9 excludes a second zero root.",
+    "sha256": "a0005ecadc5abd6f0a92b5c57db8b6eb6b3510c5768752f28b265b6ca7796640"
+  },
+  "g12-ch3-ex3.7-q10": {
+    "status": "repaired",
+    "reason": "The coefficient of xⁿ is (−1)ⁿ, so the n equal factors exhaust the degree. For n=0 the sum is 1.",
+    "sha256": "52df34ed3b7b780ea903b64d59fa6355ffec9394d8f3622e6532f052844484ab"
   }
 }

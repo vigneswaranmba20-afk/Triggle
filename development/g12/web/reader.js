@@ -998,6 +998,7 @@ function vectorProofDiagram(interactive){
   draw();return {figure,result};
 }
 function vectorProofPilot(q){
+  const answer=answerSection(q.answer);
   const wrap=el('div','','vp-pilot'),toggle=el('div','','vp-toggle'),panel=el('section','','card quick vp-panel');
   toggle.setAttribute('role','group');toggle.setAttribute('aria-label',T('Solution mode','தீர்வு முறை'));panel.id='vp-solution';
   const buttons=['exam','detailed'].map(mode=>{const b=el('button',mode==='exam'?T('Exam Mode','தேர்வு முறை'):T('Detailed Mode','விரிவான முறை'));b.type='button';b.dataset.mode=mode;b.setAttribute('aria-controls',panel.id);b.onclick=()=>{vectorProofMode=mode;show();};toggle.append(b);return b;});
@@ -1017,6 +1018,7 @@ function vectorProofPilot(q){
     panel.dataset.mode=vectorProofMode;panel.replaceChildren();
     const exam=vectorProofMode==='exam',{figure,result}=vectorProofDiagram(!exam);
     if(exam){
+      wrap.after(answer);
       const title=el('div','','vp-exam-heading');title.append(el('h2',T('Exam-ready proof','தேர்வுக்கான நிரூபணம்')),el('span',T('5 marks','5 மதிப்பெண்கள்'),'vp-total'));panel.append(title);
       stage('1. Draw the diagram','1. படம் வரைக',true,B('Let OA and OB represent unit vectors at angles α and β to the positive x-axis.','OA, OB என்பன நேர்ம x அச்சுடன் முறையே α, β கோணங்களை உருவாக்கும் அலகு வெக்டர்கள் என்க.'),figure);
       stage('2. Write the unit vectors','2. அலகு வெக்டர்களை எழுதுக',true,B('Using the coordinate unit vectors:','ஆய அலகு வெக்டர்களைப் பயன்படுத்தி:',f.a,f.b,f.unit));
@@ -1037,11 +1039,13 @@ function vectorProofPilot(q){
         B('First use the dot product formula involving the angle. In the diagram θ = α − β. For arbitrary real angles the cosine of the smaller angle equals the cosine of the oriented difference, because cosine is even and periodic.','முதலில் கோணத்தைக் கொண்டு திசையிலிப் பெருக்கலைக் காண்க. படத்தில் θ = α − β. கொசைன் இரட்டைப்படை மற்றும் காலமுறைச் சார்பாக இருப்பதால் எந்த மெய்க் கோணங்களுக்கும் சிறிய கோணத்தின் கொசைன் திசையுள்ள வித்தியாசத்தின் கொசைனுக்குச் சமம்.',f.angle,String.raw`\hat a\cdot\hat b=1\cdot1\cdot\cos(\alpha-\beta)`,f.angleOne),
         B('Next use coordinates. Multiply corresponding components and add. The cross terms vanish because the axes are perpendicular.','அடுத்து ஆயங்களைக் கொண்டு காண்க. ஒத்த கூறுகளைப் பெருக்கிக் கூட்டுக. அச்சுகள் செங்குத்தானதால் கலப்பு உறுப்புகள் பூச்சியமாகும்.',String.raw`\hat i\cdot\hat i=\hat j\cdot\hat j=1`,String.raw`\hat i\cdot\hat j=\hat j\cdot\hat i=0`,f.comp),
         B('Equate the two expressions for the same dot product. This proves the identity.','ஒரே திசையிலிப் பெருக்கலுக்கான இரு கோவைகளையும் சமப்படுத்துக. முற்றொருமை நிறுவப்படும்.',f.identity));
+      panel.append(answer);
+      stage('Why this works','இம்முறை ஏன் பொருந்தும்?',false,...q.deep.map(paragraph));
       stage('5. Look back and verify','5. மீண்டும் பார்த்துச் சரிபார்க்க',false,B('Check the chosen angles. The symbolic argument proves the identity; numerical agreement is only a check.','தேர்ந்தெடுத்த கோணங்களைச் சரிபார்க்க. குறியீட்டு நிரூபணம் முற்றொருமையை நிறுவுகிறது; எண் மதிப்புகளின் சமத்துவம் ஒரு சரிபார்ப்பு மட்டுமே.'),result,B('Try replacing β with −β. What cosine sum identity follows?','β-க்கு பதிலாக −β என எடுத்தால் எந்தக் கொசைன் கூட்டல் முற்றொருமை கிடைக்கும்?'));
     }
     queueFormulaLayout();
   }
-  wrap.append(toggle,panel);root.append(wrap,answerSection(q.answer));show();
+  wrap.append(toggle,panel);root.append(wrap,answer);show();
 }
 function practiceHref(id, source) {
   const params = new URLSearchParams(location.search);
@@ -1164,7 +1168,8 @@ function question(q,keepOpen=false){
   const quick=section(T('Quick Solution','சுருக்கமான தீர்வு'),q.quick,'card quick');
   root.append(quick);
   const chapterWork=chapterOne(q)&&Boolean(q.detailCheck);
-  if(!chapterWork)root.append(answerSection(q.answer));
+  const answer=answerSection(q.answer);
+  if(!chapterWork)root.append(answer);
   const d=el('details');let remembered=false;try{remembered=sessionStorage.getItem('g12-open-'+q.id)==='true';}catch{}
   d.open=keepOpen||remembered;d.id='deep';
   d.ontoggle=()=>{try{sessionStorage.setItem('g12-open-'+q.id,String(d.open));}catch{}};const summary=el('summary',T('Understand Deeply','விரிவாகப் புரிந்துகொள்க'));
@@ -1172,7 +1177,15 @@ function question(q,keepOpen=false){
   if(chapterWork)d.append(el('h3',T('Work through the solution','தீர்வைச் செயல்படுத்துக'),'sc6-work-heading'));
   // Held questions retain the unscored disclosure and their original quick solution.
   for(const notes of Object.values(q.derivations || {}))d.append(...notes.map(paragraph));
-  if(chapterWork)d.append(answerSection(q.answer),el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?')));
+  if(chapterWork)d.append(answer,el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?')));
+  if(hasRasipuramDetail(q)){
+    // Keep the original Quick Solution and its answer when the disclosure is closed.
+    const why=el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?'));
+    d.append(...(q.detailConditions||[]).map(paragraph),why);
+    const positionAnswer=()=>d.open?why.before(answer):quick.after(answer);
+    d.addEventListener('toggle',positionAnswer);
+    positionAnswer();
+  }
   d.append(...q.deep.map(paragraph));
   if(chapterWork&&q.detailCheck)d.append(el('h3',T('Look back and verify','மீண்டும் பார்த்துச் சரிபார்க்க')),paragraph(q.detailCheck));
   if(q.figure){

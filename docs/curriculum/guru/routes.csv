@@ -4919,178 +4919,178 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,2,g12-ch2-example-2.7,ta,example,1,78,2,"givens, intermediate work and conclusion",1,repaired,Distribute first. Two minus signs make the last term positive when the square of i is replaced.,
 12,2,g12-ch2-example-2.8,ta,example,1,78,3,"givens, intermediate work and conclusion",1,repaired,Conjugating a power conjugates its base. Subtraction cancels the equal real parts.,
 12,2,g12-ch2-example-2.9,ta,example,1,82,2,"givens, intermediate work and conclusion",1,repaired,"Combine coordinates before taking lengths. In the difference, the minus sign acts on both coordinates of the third number.",
-12,3,g12-ch3-ex3.1-q1,en,exercise,1,114,3,dimensions and units,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q10,en,exercise,1,115,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q2-i,en,exercise,1,114,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q2-ii,en,exercise,1,114,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q2-iii,en,exercise,1,114,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q3-i,en,exercise,1,114,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q3-ii,en,exercise,1,114,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q3-iii,en,exercise,1,114,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q4,en,exercise,1,114,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q5,en,exercise,1,114,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q6,en,exercise,1,115,5,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q7,en,exercise,1,115,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q8,en,exercise,1,115,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q9,en,exercise,1,115,5,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.2-q1,en,exercise,1,120,3,factorization and root checks,1,blocked,Reasoning and translation review open,final-numbers
-12,3,g12-ch3-ex3.2-q2,en,exercise,1,120,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.2-q3,en,exercise,1,120,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.2-q4,en,exercise,1,120,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.2-q5,en,exercise,1,120,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.3-q1,en,exercise,1,125,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.3-q2,en,exercise,1,125,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.3-q3,en,exercise,1,125,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.3-q4,en,exercise,1,125,5,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.3-q5,en,exercise,1,125,5,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.3-q6-i,en,exercise,1,125,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.3-q6-ii,en,exercise,1,125,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.3-q7,en,exercise,1,125,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.4-q1-i,en,exercise,1,126,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.4-q1-ii,en,exercise,1,126,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.4-q2,en,exercise,1,126,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q1-i,en,exercise,1,132,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q1-ii,en,exercise,1,132,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q2-i,en,exercise,1,132,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q2-ii,en,exercise,1,132,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q3,en,exercise,1,132,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q4,en,exercise,1,132,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q5-i,en,exercise,1,132,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q5-ii,en,exercise,1,132,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q6,en,exercise,1,132,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q7,en,exercise,1,132,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.6-q1,en,exercise,1,135,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.6-q2,en,exercise,1,135,5,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.6-q3,en,exercise,1,135,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.6-q4,en,exercise,1,135,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers
-12,3,g12-ch3-ex3.6-q5,en,exercise,1,135,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.7-q1,en,mcq,1,135,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-12,3,g12-ch3-ex3.7-q10,en,mcq,1,136,1,factorization and root checks,1,blocked,Reasoning and translation review open,prompt-inline|work-numbers
-12,3,g12-ch3-ex3.7-q2,en,mcq,1,135,1,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers
-12,3,g12-ch3-ex3.7-q3,en,mcq,1,135,1,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers
-12,3,g12-ch3-ex3.7-q4,en,mcq,1,135,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-12,3,g12-ch3-ex3.7-q5,en,mcq,1,135,1,factorization and root checks,1,blocked,Reasoning and translation review open,prompt-inline|work-numbers
-12,3,g12-ch3-ex3.7-q6,en,mcq,1,136,1,factorization and root checks,1,blocked,Reasoning and translation review open,prompt-inline
+12,3,g12-ch3-ex3.1-q1,en,exercise,1,114,3,dimensions and units,1,repaired,"3·4·5 − 2³ = 52, and −23/6 is negative.",
+12,3,g12-ch3-ex3.1-q10,en,exercise,1,115,3,factorization and root checks,1,repaired,"x³+x−12 rises strictly from −2 to 18 on [2,3]. The unique zero belongs to (0,12).",
+12,3,g12-ch3-ex3.1-q2-i,en,exercise,1,114,2,factorization and root checks,1,repaired,"1+2+3=6, 2+3+6=11, 1·2·3=6.",
+12,3,g12-ch3-ex3.1-q2-ii,en,exercise,1,114,2,factorization and root checks,1,repaired,"The two x² terms cancel. The remaining factor is 3 at 1, so multiplicity is exactly two.",
+12,3,g12-ch3-ex3.1-q2-iii,en,exercise,1,114,2,factorization and root checks,1,repaired,Roots sum to 7/2 and multiply to 1. Doubling the leading coefficient gives constant −2.,
+12,3,g12-ch3-ex3.1-q3-i,en,exercise,1,114,2,factorization and root checks,1,repaired,"Replacing x by 2t gives 8(t³+2t²+3t+4), preserving every multiplicity.",
+12,3,g12-ch3-ex3.1-q3-ii,en,exercise,1,114,3,factorization and root checks,1,repaired,The reversed cubic has constant 1. Reversing its coefficients again returns the original cubic.,
+12,3,g12-ch3-ex3.1-q3-iii,en,exercise,1,114,2,factorization and root checks,1,repaired,"Negating x again returns the negative of the original polynomial, with exactly the same zeros.",
+12,3,g12-ch3-ex3.1-q4,en,exercise,1,114,3,factorization and root checks,1,repaired,"(3x−1)(x−3) gives 3x²−10x+3. The three roots sum to 16/3, pair sum 23/3 and product 2.",
+12,3,g12-ch3-ex3.1-q5,en,exercise,1,114,2,factorization and root checks,1,repaired,For the normalized quartic the first two power sums satisfy s₁=4 and s₂−4s₁+6=0.,
+12,3,g12-ch3-ex3.1-q6,en,exercise,1,115,5,factorization and root checks,1,repaired,"6+4−1=9, 24−6−4=14 and 6·4·(−1)=−24. Second root 7/19 fails the cubic.",
+12,3,g12-ch3-ex3.1-q7,en,exercise,1,115,3,factorization and root checks,1,repaired,Multiplying the result by −d/a recovers b²/a²−2c/a. For d=0 a denominator vanishes.,
+12,3,g12-ch3-ex3.1-q8,en,exercise,1,115,3,factorization and root checks,1,repaired,The new sum is 4−5/2=3/2 and product is −10. Multiplying x²−3x/2−10 by 2 recovers the answer.,
+12,3,g12-ch3-ex3.1-q9,en,exercise,1,115,5,factorization and root checks,1,repaired,Writing q=−r(r+p) and q′=−r(r+p′) yields both formulas when defined. Equal constants with p≠p′ force q=q′=r=0.,
+12,3,g12-ch3-ex3.2-q1,en,exercise,1,120,3,factorization and root checks,1,repaired,"k<0 gives two negative factors, k>8 two positive and 0<k<8 opposite signs. At k=0,8 the squares are 2x² and 2(x+2)².",final-numbers
+12,3,g12-ch3-ex3.2-q2,en,exercise,1,120,2,factorization and root checks,1,repaired,The shifted square equals −3 at each conjugate. The constant is 2²+3=7. A nonzero rational linear polynomial has only a rational root.,
+12,3,g12-ch3-ex3.2-q3,en,exercise,1,120,3,factorization and root checks,1,repaired,The shifted square equals −4 at each conjugate. The constant is 3²+4=13. A nonzero rational linear polynomial has only a rational root.,
+12,3,g12-ch3-ex3.2-q4,en,exercise,1,120,3,factorization and root checks,1,repaired,"The two squared values 8±2√15 are positive, distinct and multiply to 4. The irrationality argument forces both signs of each radical.",
+12,3,g12-ch3-ex3.2-q5,en,exercise,1,120,3,"givens, intermediate work and conclusion",1,repaired,"For x=a, y²=4a² gives the two distinct points (a,±2a). If A=0 there is exactly one y because B is nonzero.",
+12,3,g12-ch3-ex3.3-q1,en,exercise,1,125,3,factorization and root checks,1,repaired,Expanding (2x−1)(x²−9) yields the given coefficients. −3 and 3 sum to zero.,
+12,3,g12-ch3-ex3.3-q2,en,exercise,1,125,3,factorization and root checks,1,repaired,The product is 16/9 and the pair sum 8/9+4/3+8/3=44/9. Consecutive differences are 2/3.,
+12,3,g12-ch3-ex3.3-q3,en,exercise,1,125,3,factorization and root checks,1,repaired,"The quotient splits by −20x=−18x−2x. The three roots multiply to 8, with successive ratio 3.",
+12,3,g12-ch3-ex3.3-q4,en,exercise,1,125,5,factorization and root checks,1,repaired,The remaining roots sum to 1 and multiply to −1/2. Multiplying by x−2 reproduces the cubic with k=2.,
+12,3,g12-ch3-ex3.3-q5,en,exercise,1,125,5,factorization and root checks,1,repaired,"For D=(x²−2x+5)(x²−3), direct subtraction gives P−(x²−x)D=−9D. The last quadratic has discriminant 37.",
+12,3,g12-ch3-ex3.3-q6-i,en,exercise,1,125,3,equivalence and substitution,1,repaired,"Values of 2x³−9x²+10x at 1/2,1,3 are 1/4−9/4+5, 2−9+10, 54−81+30, all 3.",
+12,3,g12-ch3-ex3.3-q6-ii,en,exercise,1,125,3,equivalence and substitution,1,repaired,"−1+1/2+3/4=1/4, pair sum −7/8, product −3/8. These give the normalized cubic.",
+12,3,g12-ch3-ex3.3-q7,en,exercise,1,125,3,equivalence and substitution,1,repaired,"Substituting y=5,9 yields 25−70+45=0 and 81−126+45=0. Two nonzero distinct squares give four roots.",
+12,3,g12-ch3-ex3.4-q1-i,en,exercise,1,126,5,equivalence and substitution,1,repaired,"Both y=6 and y=56 give product 504. The pairs 3,−2 and 8,−7 sum to 1 and multiply to −6 and −56.",
+12,3,g12-ch3-ex3.4-q1-ii,en,exercise,1,126,5,equivalence and substitution,1,repaired,The original product minus 16 is (x−3)²((x−3)²−17). Exactly two factors vanish at 3.,
+12,3,g12-ch3-ex3.4-q2,en,exercise,1,126,5,equivalence and substitution,1,repaired,At y=2 the product is 5(−4)=−20. At y=19/4 it is 16(−5/4)=−20. Both branches yield two distinct roots.,
+12,3,g12-ch3-ex3.5-q1-i,en,exercise,1,132,3,equivalence and substitution,1,repaired,"At sine 1 the expression is 1−5+4=0. The only unit-circle point with ordinate 1 is (0,1).",
+12,3,g12-ch3-ex3.5-q1-ii,en,exercise,1,132,3,equivalence and substitution,1,repaired,The quotient factors multiply to 12x²+3x−8x−2. Multiplying by x−2 returns the normalized cubic.,
+12,3,g12-ch3-ex3.5-q2-i,en,exercise,1,132,3,factorization and root checks,1,repaired,"Testing −1, 1/2, −1/2 gives −4, −1 and −3/2 respectively. Only 1 gives zero.",
+12,3,g12-ch3-ex3.5-q2-ii,en,exercise,1,132,2,factorization and root checks,1,repaired,The eighth powers of both integers are 1. The resulting values −1 and 5 are nonzero.,
+12,3,g12-ch3-ex3.5-q3,en,exercise,1,132,5,equivalence and substitution,1,repaired,"For p/q=3/(2n) with q odd, a negative base gives sign (−1)^p. 8(−1/8)−8(−8)=63 and 8·8−8/8=63. For integer n the denominator stays even.",
+12,3,g12-ch3-ex3.5-q4,en,exercise,1,132,5,equivalence and substitution,1,repaired,"With u=b/a>0, 2t+3/t equals u+6/u for t=u/2 and t=3/u. Equality requires u²=6. A negative u gives negative RHS.",
+12,3,g12-ch3-ex3.5-q5-i,en,exercise,1,132,5,equivalence and substitution,1,repaired,2+1/2=5/2 and 3+1/3=10/3. Multiplying (2x²−5x+2)(3x²−10x+3) gives the printed coefficients.,
+12,3,g12-ch3-ex3.5-q5-ii,en,exercise,1,132,5,equivalence and substitution,1,repaired,"The second factor takes 5 and −1 at 1 and −1, so neither root repeats. The other two numbers have sum −3 and product 1.",
+12,3,g12-ch3-ex3.5-q6,en,exercise,1,132,3,"givens, intermediate work and conclusion",1,repaired,At x=2 the sum is 16−48+32=0 and at x=3 it is 64−96+32=0. Injectivity gives uniqueness for each power.,
+12,3,g12-ch3-ex3.5-q7,en,exercise,1,132,5,equivalence and substitution,1,repaired,"The pair product (3x−1)(x−3)=3x²−10x+3. The second pair has product 1 and sum −5/2, yielding the complementary quadratic.",
+12,3,g12-ch3-ex3.6-q1,en,exercise,1,135,3,factorization and root checks,1,repaired,"Changes in P occur on entering powers 8,7,6,5. In P(−x) they occur on entering powers 2,1,0. These give bounds only.",
+12,3,g12-ch3-ex3.6-q2,en,exercise,1,135,5,factorization and root checks,1,repaired,Discriminants 25−24=1 and 25−64=−39 give two real crossings for P and none for Q. The common axis is x=5/2.,
+12,3,g12-ch3-ex3.6-q3,en,exercise,1,135,3,equivalence and substitution,1,repaired,"The signs have two then one changes. There is no zero root, so at most three of nine roots are real with multiplicities.",
+12,3,g12-ch3-ex3.6-q4,en,exercise,1,135,2,factorization and root checks,1,repaired,"x⁷ accounts for seven zeros. The quadratic has nonzero product −14, so it contributes one root of each sign.",work-numbers
+12,3,g12-ch3-ex3.6-q5,en,exercise,1,135,3,factorization and root checks,1,repaired,"Q≥3 with equality exactly at zero. Thus x occurs only once, leaving eight non-real roots counted with multiplicity.",
+12,3,g12-ch3-ex3.7-q1,en,mcq,1,135,1,"givens, intermediate work and conclusion",1,repaired,"The other cubes are 0, 64 and −64i, none equal to −64.",work-numbers
+12,3,g12-ch3-ex3.7-q10,en,mcq,1,136,1,factorization and root checks,1,repaired,"The coefficient of xⁿ is (−1)ⁿ, so the n equal factors exhaust the degree. For n=0 the sum is 1.",prompt-inline|work-numbers
+12,3,g12-ch3-ex3.7-q2,en,mcq,1,135,1,factorization and root checks,1,repaired,For n>0 all lower terms have degree <mn. A nonzero constant outer polynomial gives degree 0.,work-numbers
+12,3,g12-ch3-ex3.7-q3,en,mcq,1,135,1,factorization and root checks,1,repaired,Every extraction reduces degree by one. The degree-four example also rules out all other universal assertions.,work-numbers
+12,3,g12-ch3-ex3.7-q4,en,mcq,1,135,1,"givens, intermediate work and conclusion",1,repaired,"Multiplying the reciprocal sum by the nonzero product −r recovers q, including for repeated roots.",work-numbers
+12,3,g12-ch3-ex3.7-q5,en,mcq,1,135,1,factorization and root checks,1,repaired,"For constants −5 and −1005 the numerators −1, 5 and 5 all divide both. Only the reduced denominator 5 fails.",prompt-inline|work-numbers
+12,3,g12-ch3-ex3.7-q6,en,mcq,1,136,1,factorization and root checks,1,repaired,At k=6 the quadratic is (x−3)² and at −6 it is (x+3)². Its constant 9 excludes a second zero root.,prompt-inline
 12,3,g12-ch3-ex3.7-q7,en,mcq,1,136,1,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
 12,3,g12-ch3-ex3.7-q8,en,mcq,1,136,1,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
 12,3,g12-ch3-ex3.7-q9,en,mcq,1,136,1,factorization and root checks,1,excluded,Source assessment hold in ta,no-overlay
-12,3,g12-ch3-example-3.1,en,example,1,109,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.10,en,example,1,118,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.11,en,example,1,119,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline|final-inline
-12,3,g12-ch3-example-3.12,en,example,1,119,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.13,en,example,1,119,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.14,en,example,1,119,3,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline|final-numbers
-12,3,g12-ch3-example-3.15,en,example,1,122,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.16,en,example,1,122,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline|work-numbers
-12,3,g12-ch3-example-3.17,en,example,1,123,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.18,en,example,1,123,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.19,en,example,1,124,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-inline
-12,3,g12-ch3-example-3.2,en,example,1,109,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-example-3.20,en,example,1,124,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.21,en,example,1,124,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-inline|work-numbers
-12,3,g12-ch3-example-3.22,en,example,1,125,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.23,en,example,1,125,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.24,en,example,1,126,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.25,en,example,1,127,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.26,en,example,1,127,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.27,en,example,1,130,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.28,en,example,1,130,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.29,en,example,1,131,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-inline
-12,3,g12-ch3-example-3.3,en,example,1,112,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-example-3.30,en,example,1,134,3,factorization and root checks,1,blocked,Reasoning and translation review open,prompt-numbers|prompt-inline|work-numbers|work-inline
-12,3,g12-ch3-example-3.31,en,example,1,135,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.4,en,example,1,113,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.5,en,example,1,113,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.6,en,example,1,113,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.7,en,example,1,114,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-example-3.8,en,example,1,116,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.9,en,example,1,118,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-ex3.1-q1,ta,exercise,1,122,3,dimensions and units,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q10,ta,exercise,1,123,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q2-i,ta,exercise,1,122,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q2-ii,ta,exercise,1,122,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q2-iii,ta,exercise,1,122,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q3-i,ta,exercise,1,123,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q3-ii,ta,exercise,1,123,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q3-iii,ta,exercise,1,123,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q4,ta,exercise,1,123,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q5,ta,exercise,1,123,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q6,ta,exercise,1,123,5,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q7,ta,exercise,1,123,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q8,ta,exercise,1,123,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.1-q9,ta,exercise,1,123,5,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.2-q1,ta,exercise,1,130,3,factorization and root checks,1,blocked,Reasoning and translation review open,final-numbers
-12,3,g12-ch3-ex3.2-q2,ta,exercise,1,130,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.2-q3,ta,exercise,1,130,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.2-q4,ta,exercise,1,130,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.2-q5,ta,exercise,1,130,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.3-q1,ta,exercise,1,135,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.3-q2,ta,exercise,1,135,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.3-q3,ta,exercise,1,135,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.3-q4,ta,exercise,1,136,5,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.3-q5,ta,exercise,1,136,5,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.3-q6-i,ta,exercise,1,136,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.3-q6-ii,ta,exercise,1,136,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.3-q7,ta,exercise,1,136,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.4-q1-i,ta,exercise,1,137,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.4-q1-ii,ta,exercise,1,137,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.4-q2,ta,exercise,1,137,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q1-i,ta,exercise,1,143,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q1-ii,ta,exercise,1,143,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q2-i,ta,exercise,1,143,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q2-ii,ta,exercise,1,143,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q3,ta,exercise,1,143,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q4,ta,exercise,1,143,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q5-i,ta,exercise,1,143,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q5-ii,ta,exercise,1,143,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q6,ta,exercise,1,143,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.5-q7,ta,exercise,1,143,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.6-q1,ta,exercise,1,147,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.6-q2,ta,exercise,1,147,5,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.6-q3,ta,exercise,1,147,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.6-q4,ta,exercise,1,147,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers
-12,3,g12-ch3-ex3.6-q5,ta,exercise,1,147,3,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-ex3.7-q1,ta,mcq,1,147,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-12,3,g12-ch3-ex3.7-q10,ta,mcq,1,148,1,factorization and root checks,1,blocked,Reasoning and translation review open,prompt-inline|work-numbers
-12,3,g12-ch3-ex3.7-q2,ta,mcq,1,147,1,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers
-12,3,g12-ch3-ex3.7-q3,ta,mcq,1,147,1,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers
-12,3,g12-ch3-ex3.7-q4,ta,mcq,1,148,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-12,3,g12-ch3-ex3.7-q5,ta,mcq,1,148,1,factorization and root checks,1,blocked,Reasoning and translation review open,prompt-inline|work-numbers
-12,3,g12-ch3-ex3.7-q6,ta,mcq,1,148,1,factorization and root checks,1,blocked,Reasoning and translation review open,prompt-inline
+12,3,g12-ch3-example-3.1,en,example,1,109,3,factorization and root checks,1,repaired,Expanding 17(x−2)²+43(x−2)−73 gives x coefficient −68+43=−25 and constant 68−86−73=−91.,work-numbers|work-inline
+12,3,g12-ch3-example-3.10,en,example,1,118,2,factorization and root checks,1,repaired,The given positive nested radical raised to the fourth power is 2/3. Multiplying its equation by 3 preserves this root.,work-numbers|work-inline
+12,3,g12-ch3-example-3.11,en,example,1,119,2,equivalence and substitution,1,repaired,"Completing the square gives 2(x−3/2)²+5/2, strictly positive on the real line.",work-inline|final-inline
+12,3,g12-ch3-example-3.12,en,example,1,119,2,factorization and root checks,1,repaired,At k=1 and 4 the original quadratic reduces to (x+3)² and (x+6)². The factored discriminant has no other zeros.,work-numbers|work-inline
+12,3,g12-ch3-example-3.13,en,example,1,119,2,factorization and root checks,1,repaired,The original expression is (x−p)²−(q−r)². The two rational roots coincide only for q=r.,work-numbers|work-inline
+12,3,g12-ch3-example-3.14,en,example,1,119,3,geometric hypotheses,1,repaired,A vertical line fixes x and leaves at most two ordinates. A nonvertical line fixes one ordinate per root of a quadratic with positive leading coefficient.,work-numbers|work-inline|final-numbers
+12,3,g12-ch3-example-3.15,en,example,1,122,3,factorization and root checks,1,repaired,"Multiplying the quartic by x²−3x−4 gives coefficients 1,−13,62,−126,65,127,−140. Six distinct factors account for the degree.",work-numbers|work-inline
+12,3,g12-ch3-example-3.16,en,example,1,122,2,equivalence and substitution,1,repaired,For x²=4 or 5 the original expression becomes 16−36+20=0 or 25−45+20=0. Each positive square gives two distinct roots.,work-inline|work-numbers
+12,3,g12-ch3-example-3.17,en,example,1,123,2,equivalence and substitution,1,repaired,The factors (x−7)(x+5) give x²−2x−35. Multiplication by x−1 restores the cubic including −33x.,work-numbers|work-inline
+12,3,g12-ch3-example-3.18,en,example,1,123,2,equivalence and substitution,1,repaired,Multiplying (x+1) by 2x²+9x−18 gives the four original coefficients. The three roots sum to −11/2 and multiply to 9.,work-numbers|work-inline
+12,3,g12-ch3-example-3.19,en,example,1,124,3,factorization and root checks,1,repaired,"27P(−p/3)=2p³−9pq+27r. Vanishing gives a root at the mean, and Vieta then makes the outside terms equidistant from it.",work-inline
+12,3,g12-ch3-example-3.2,en,example,1,109,2,factorization and root checks,1,repaired,"At either original root t, 2t²+13=7t. Squaring and collecting gives 4t⁴+3t²+169=0.",
+12,3,g12-ch3-example-3.20,en,example,1,124,3,factorization and root checks,1,repaired,"At t=−c/b the terms bt²+ct cancel and at³+d=0 exactly when ac³=db³. The remaining root product equals t², proving the converse.",work-numbers|work-inline
+12,3,g12-ch3-example-3.21,en,example,1,124,2,factorization and root checks,1,repaired,Substitution of the reciprocal-root mean into rx³+qx²+px+1 followed by multiplication by 27r² gives 2q³−9pqr+27r².,work-inline|work-numbers
+12,3,g12-ch3-example-3.22,en,example,1,125,3,factorization and root checks,1,repaired,Expanding (x²−4)(x−6) gives x³−6x²−4x+24. Changing the sign of the common difference just reverses the order.,work-numbers|work-inline
+12,3,g12-ch3-example-3.23,en,example,1,125,3,equivalence and substitution,1,repaired,"At y=13 the grouped product is 19(−1), and at y=−5 it is 1(−19). Both cancel 19 and each branch has two distinct roots.",work-numbers|work-inline
+12,3,g12-ch3-example-3.24,en,example,1,126,3,equivalence and substitution,1,repaired,The grouped product is 5·1 or (−1)(−5). Direct expansion of the two solution quadratics gives the original quartic.,work-numbers|work-inline
+12,3,g12-ch3-example-3.25,en,example,1,127,2,equivalence and substitution,1,repaired,"The product (x²−4)(x−5) expands to x³−5x²−4x+20, with three distinct zeros.",work-numbers|work-inline
+12,3,g12-ch3-example-3.26,en,example,1,127,2,factorization and root checks,1,repaired,The grouped identity proves −3/2 and both square roots of −1 exhaust the cubic. Substitution at −3/2 cancels −27/4 with 27/4 and −3 with 3.,work-numbers|work-inline
+12,3,g12-ch3-example-3.27,en,example,1,130,2,equivalence and substitution,1,repaired,The roots 1/7 and 7 multiply to one. Multiplying 7x²−50x+7 by x+1 gives both middle coefficients −43.,work-numbers|work-inline
+12,3,g12-ch3-example-3.28,en,example,1,130,3,equivalence and substitution,1,repaired,(x²−6x+1)(x²−4x+1) has middle coefficient 24+2=26 and the two other inner coefficients −10. Each quadratic gives a nonzero reciprocal pair.,work-numbers|work-inline
+12,3,g12-ch3-example-3.29,en,example,1,131,2,angle range and denominators,1,repaired,"At either sign of π/3 modulo 2π, 2(1/2)²−9(1/2)+4=0. A real cosine never reaches 4.",work-inline
+12,3,g12-ch3-example-3.3,en,example,1,112,2,factorization and root checks,1,repaired,Multiplication by the nonzero product −r reduces both sides to −p. A zero constant makes the sum undefined.,
+12,3,g12-ch3-example-3.30,en,example,1,134,3,factorization and root checks,1,repaired,"The nonzero signs give variations 2 and 1. Zero is excluded, so the degree-nine polynomial has six or eight non-real roots with multiplicities.",prompt-numbers|prompt-inline|work-numbers|work-inline
+12,3,g12-ch3-example-3.31,en,example,1,135,3,factorization and root checks,1,repaired,"(i) The constant 2019 bounds P away from zero for all reals. (ii) P(0)=11, P(1)=0 and variations 2,1 force counts 2,1 with two non-real roots left.",work-numbers|work-inline
+12,3,g12-ch3-example-3.4,en,example,1,113,2,factorization and root checks,1,repaired,The 16 ordered terms of the squared sum contain four squares and two copies of each of six pair products.,work-numbers|work-inline
+12,3,g12-ch3-example-3.5,en,example,1,113,2,factorization and root checks,1,repaired,"For 1:1:1, a=−3 and c=−1 satisfy the cubed relation. The ratio also forces k=1 and b=3, so that relation alone cannot suffice.",work-numbers|work-inline
+12,3,g12-ch3-example-3.6,en,example,1,113,3,factorization and root checks,1,repaired,For cubic f the identity −f(t)f(−t)=t⁶−(a²−2b)t⁴+(b²−2ac)t²−c² checks all transformed coefficients and multiplicities.,work-numbers|work-inline
+12,3,g12-ch3-example-3.7,en,example,1,114,2,factorization and root checks,1,repaired,p=−1 gives (2x−1)² and p=2 gives 4(x+1)². The two simple sign changes separate the three open intervals.,
+12,3,g12-ch3-example-3.8,en,example,1,116,3,factorization and root checks,1,repaired,"At either conjugate, (x−2)²+3=−3+3=0. The quadratic is monic and no linear polynomial can have both distinct roots.",work-numbers|work-inline
+12,3,g12-ch3-example-3.9,en,example,1,118,3,factorization and root checks,1,repaired,At x=2−√3 the squared difference (x−2)² equals 3. A nonconstant linear equation over the rationals cannot have this irrational root.,work-numbers|work-inline
+12,3,g12-ch3-ex3.1-q1,ta,exercise,1,122,3,dimensions and units,1,repaired,"3·4·5 − 2³ = 52, and −23/6 is negative.",
+12,3,g12-ch3-ex3.1-q10,ta,exercise,1,123,3,factorization and root checks,1,repaired,"x³+x−12 rises strictly from −2 to 18 on [2,3]. The unique zero belongs to (0,12).",
+12,3,g12-ch3-ex3.1-q2-i,ta,exercise,1,122,2,factorization and root checks,1,repaired,"1+2+3=6, 2+3+6=11, 1·2·3=6.",
+12,3,g12-ch3-ex3.1-q2-ii,ta,exercise,1,122,2,factorization and root checks,1,repaired,"The two x² terms cancel. The remaining factor is 3 at 1, so multiplicity is exactly two.",
+12,3,g12-ch3-ex3.1-q2-iii,ta,exercise,1,122,2,factorization and root checks,1,repaired,Roots sum to 7/2 and multiply to 1. Doubling the leading coefficient gives constant −2.,
+12,3,g12-ch3-ex3.1-q3-i,ta,exercise,1,123,2,factorization and root checks,1,repaired,"Replacing x by 2t gives 8(t³+2t²+3t+4), preserving every multiplicity.",
+12,3,g12-ch3-ex3.1-q3-ii,ta,exercise,1,123,3,factorization and root checks,1,repaired,The reversed cubic has constant 1. Reversing its coefficients again returns the original cubic.,
+12,3,g12-ch3-ex3.1-q3-iii,ta,exercise,1,123,2,factorization and root checks,1,repaired,"Negating x again returns the negative of the original polynomial, with exactly the same zeros.",
+12,3,g12-ch3-ex3.1-q4,ta,exercise,1,123,3,factorization and root checks,1,repaired,"(3x−1)(x−3) gives 3x²−10x+3. The three roots sum to 16/3, pair sum 23/3 and product 2.",
+12,3,g12-ch3-ex3.1-q5,ta,exercise,1,123,2,factorization and root checks,1,repaired,For the normalized quartic the first two power sums satisfy s₁=4 and s₂−4s₁+6=0.,
+12,3,g12-ch3-ex3.1-q6,ta,exercise,1,123,5,factorization and root checks,1,repaired,"6+4−1=9, 24−6−4=14 and 6·4·(−1)=−24. Second root 7/19 fails the cubic.",
+12,3,g12-ch3-ex3.1-q7,ta,exercise,1,123,3,factorization and root checks,1,repaired,Multiplying the result by −d/a recovers b²/a²−2c/a. For d=0 a denominator vanishes.,
+12,3,g12-ch3-ex3.1-q8,ta,exercise,1,123,3,factorization and root checks,1,repaired,The new sum is 4−5/2=3/2 and product is −10. Multiplying x²−3x/2−10 by 2 recovers the answer.,
+12,3,g12-ch3-ex3.1-q9,ta,exercise,1,123,5,factorization and root checks,1,repaired,Writing q=−r(r+p) and q′=−r(r+p′) yields both formulas when defined. Equal constants with p≠p′ force q=q′=r=0.,
+12,3,g12-ch3-ex3.2-q1,ta,exercise,1,130,3,factorization and root checks,1,repaired,"k<0 gives two negative factors, k>8 two positive and 0<k<8 opposite signs. At k=0,8 the squares are 2x² and 2(x+2)².",final-numbers
+12,3,g12-ch3-ex3.2-q2,ta,exercise,1,130,2,factorization and root checks,1,repaired,The shifted square equals −3 at each conjugate. The constant is 2²+3=7. A nonzero rational linear polynomial has only a rational root.,
+12,3,g12-ch3-ex3.2-q3,ta,exercise,1,130,3,factorization and root checks,1,repaired,The shifted square equals −4 at each conjugate. The constant is 3²+4=13. A nonzero rational linear polynomial has only a rational root.,
+12,3,g12-ch3-ex3.2-q4,ta,exercise,1,130,3,factorization and root checks,1,repaired,"The two squared values 8±2√15 are positive, distinct and multiply to 4. The irrationality argument forces both signs of each radical.",
+12,3,g12-ch3-ex3.2-q5,ta,exercise,1,130,3,"givens, intermediate work and conclusion",1,repaired,"For x=a, y²=4a² gives the two distinct points (a,±2a). If A=0 there is exactly one y because B is nonzero.",
+12,3,g12-ch3-ex3.3-q1,ta,exercise,1,135,3,factorization and root checks,1,repaired,Expanding (2x−1)(x²−9) yields the given coefficients. −3 and 3 sum to zero.,
+12,3,g12-ch3-ex3.3-q2,ta,exercise,1,135,3,factorization and root checks,1,repaired,The product is 16/9 and the pair sum 8/9+4/3+8/3=44/9. Consecutive differences are 2/3.,
+12,3,g12-ch3-ex3.3-q3,ta,exercise,1,135,3,factorization and root checks,1,repaired,"The quotient splits by −20x=−18x−2x. The three roots multiply to 8, with successive ratio 3.",
+12,3,g12-ch3-ex3.3-q4,ta,exercise,1,136,5,factorization and root checks,1,repaired,The remaining roots sum to 1 and multiply to −1/2. Multiplying by x−2 reproduces the cubic with k=2.,
+12,3,g12-ch3-ex3.3-q5,ta,exercise,1,136,5,factorization and root checks,1,repaired,"For D=(x²−2x+5)(x²−3), direct subtraction gives P−(x²−x)D=−9D. The last quadratic has discriminant 37.",
+12,3,g12-ch3-ex3.3-q6-i,ta,exercise,1,136,3,equivalence and substitution,1,repaired,"Values of 2x³−9x²+10x at 1/2,1,3 are 1/4−9/4+5, 2−9+10, 54−81+30, all 3.",
+12,3,g12-ch3-ex3.3-q6-ii,ta,exercise,1,136,3,equivalence and substitution,1,repaired,"−1+1/2+3/4=1/4, pair sum −7/8, product −3/8. These give the normalized cubic.",
+12,3,g12-ch3-ex3.3-q7,ta,exercise,1,136,3,equivalence and substitution,1,repaired,"Substituting y=5,9 yields 25−70+45=0 and 81−126+45=0. Two nonzero distinct squares give four roots.",
+12,3,g12-ch3-ex3.4-q1-i,ta,exercise,1,137,5,equivalence and substitution,1,repaired,"Both y=6 and y=56 give product 504. The pairs 3,−2 and 8,−7 sum to 1 and multiply to −6 and −56.",
+12,3,g12-ch3-ex3.4-q1-ii,ta,exercise,1,137,5,equivalence and substitution,1,repaired,The original product minus 16 is (x−3)²((x−3)²−17). Exactly two factors vanish at 3.,
+12,3,g12-ch3-ex3.4-q2,ta,exercise,1,137,5,equivalence and substitution,1,repaired,At y=2 the product is 5(−4)=−20. At y=19/4 it is 16(−5/4)=−20. Both branches yield two distinct roots.,
+12,3,g12-ch3-ex3.5-q1-i,ta,exercise,1,143,3,equivalence and substitution,1,repaired,"At sine 1 the expression is 1−5+4=0. The only unit-circle point with ordinate 1 is (0,1).",
+12,3,g12-ch3-ex3.5-q1-ii,ta,exercise,1,143,3,equivalence and substitution,1,repaired,The quotient factors multiply to 12x²+3x−8x−2. Multiplying by x−2 returns the normalized cubic.,
+12,3,g12-ch3-ex3.5-q2-i,ta,exercise,1,143,3,factorization and root checks,1,repaired,"Testing −1, 1/2, −1/2 gives −4, −1 and −3/2 respectively. Only 1 gives zero.",
+12,3,g12-ch3-ex3.5-q2-ii,ta,exercise,1,143,2,factorization and root checks,1,repaired,The eighth powers of both integers are 1. The resulting values −1 and 5 are nonzero.,
+12,3,g12-ch3-ex3.5-q3,ta,exercise,1,143,5,equivalence and substitution,1,repaired,"For p/q=3/(2n) with q odd, a negative base gives sign (−1)^p. 8(−1/8)−8(−8)=63 and 8·8−8/8=63. For integer n the denominator stays even.",
+12,3,g12-ch3-ex3.5-q4,ta,exercise,1,143,5,equivalence and substitution,1,repaired,"With u=b/a>0, 2t+3/t equals u+6/u for t=u/2 and t=3/u. Equality requires u²=6. A negative u gives negative RHS.",
+12,3,g12-ch3-ex3.5-q5-i,ta,exercise,1,143,5,equivalence and substitution,1,repaired,2+1/2=5/2 and 3+1/3=10/3. Multiplying (2x²−5x+2)(3x²−10x+3) gives the printed coefficients.,
+12,3,g12-ch3-ex3.5-q5-ii,ta,exercise,1,143,5,equivalence and substitution,1,repaired,"The second factor takes 5 and −1 at 1 and −1, so neither root repeats. The other two numbers have sum −3 and product 1.",
+12,3,g12-ch3-ex3.5-q6,ta,exercise,1,143,3,"givens, intermediate work and conclusion",1,repaired,At x=2 the sum is 16−48+32=0 and at x=3 it is 64−96+32=0. Injectivity gives uniqueness for each power.,
+12,3,g12-ch3-ex3.5-q7,ta,exercise,1,143,5,equivalence and substitution,1,repaired,"The pair product (3x−1)(x−3)=3x²−10x+3. The second pair has product 1 and sum −5/2, yielding the complementary quadratic.",
+12,3,g12-ch3-ex3.6-q1,ta,exercise,1,147,3,factorization and root checks,1,repaired,"Changes in P occur on entering powers 8,7,6,5. In P(−x) they occur on entering powers 2,1,0. These give bounds only.",
+12,3,g12-ch3-ex3.6-q2,ta,exercise,1,147,5,factorization and root checks,1,repaired,Discriminants 25−24=1 and 25−64=−39 give two real crossings for P and none for Q. The common axis is x=5/2.,
+12,3,g12-ch3-ex3.6-q3,ta,exercise,1,147,3,equivalence and substitution,1,repaired,"The signs have two then one changes. There is no zero root, so at most three of nine roots are real with multiplicities.",
+12,3,g12-ch3-ex3.6-q4,ta,exercise,1,147,2,factorization and root checks,1,repaired,"x⁷ accounts for seven zeros. The quadratic has nonzero product −14, so it contributes one root of each sign.",work-numbers
+12,3,g12-ch3-ex3.6-q5,ta,exercise,1,147,3,factorization and root checks,1,repaired,"Q≥3 with equality exactly at zero. Thus x occurs only once, leaving eight non-real roots counted with multiplicity.",
+12,3,g12-ch3-ex3.7-q1,ta,mcq,1,147,1,"givens, intermediate work and conclusion",1,repaired,"The other cubes are 0, 64 and −64i, none equal to −64.",work-numbers
+12,3,g12-ch3-ex3.7-q10,ta,mcq,1,148,1,factorization and root checks,1,repaired,"The coefficient of xⁿ is (−1)ⁿ, so the n equal factors exhaust the degree. For n=0 the sum is 1.",prompt-inline|work-numbers
+12,3,g12-ch3-ex3.7-q2,ta,mcq,1,147,1,factorization and root checks,1,repaired,For n>0 all lower terms have degree <mn. A nonzero constant outer polynomial gives degree 0.,work-numbers
+12,3,g12-ch3-ex3.7-q3,ta,mcq,1,147,1,factorization and root checks,1,repaired,Every extraction reduces degree by one. The degree-four example also rules out all other universal assertions.,work-numbers
+12,3,g12-ch3-ex3.7-q4,ta,mcq,1,148,1,"givens, intermediate work and conclusion",1,repaired,"Multiplying the reciprocal sum by the nonzero product −r recovers q, including for repeated roots.",work-numbers
+12,3,g12-ch3-ex3.7-q5,ta,mcq,1,148,1,factorization and root checks,1,repaired,"For constants −5 and −1005 the numerators −1, 5 and 5 all divide both. Only the reduced denominator 5 fails.",prompt-inline|work-numbers
+12,3,g12-ch3-ex3.7-q6,ta,mcq,1,148,1,factorization and root checks,1,repaired,At k=6 the quadratic is (x−3)² and at −6 it is (x+3)². Its constant 9 excludes a second zero root.,prompt-inline
 12,3,g12-ch3-ex3.7-q7,ta,mcq,1,148,1,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
 12,3,g12-ch3-ex3.7-q8,ta,mcq,1,148,1,"givens, intermediate work and conclusion",1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
 12,3,g12-ch3-ex3.7-q9,ta,mcq,1,148,1,factorization and root checks,1,excluded,Source assessment hold in ta,assessment-hold|no-overlay
-12,3,g12-ch3-example-3.1,ta,example,1,116,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.10,ta,example,1,127,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.11,ta,example,1,128,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline|final-inline
-12,3,g12-ch3-example-3.12,ta,example,1,128,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.13,ta,example,1,128,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.14,ta,example,1,129,3,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline|final-numbers
-12,3,g12-ch3-example-3.15,ta,example,1,132,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.16,ta,example,1,133,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline|work-numbers
-12,3,g12-ch3-example-3.17,ta,example,1,133,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.18,ta,example,1,134,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.19,ta,example,1,134,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-inline
-12,3,g12-ch3-example-3.2,ta,example,1,116,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-example-3.20,ta,example,1,134,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.21,ta,example,1,135,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-inline|work-numbers
-12,3,g12-ch3-example-3.22,ta,example,1,135,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.23,ta,example,1,136,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.24,ta,example,1,136,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.25,ta,example,1,137,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.26,ta,example,1,138,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.27,ta,example,1,141,2,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.28,ta,example,1,141,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.29,ta,example,1,142,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-inline
-12,3,g12-ch3-example-3.3,ta,example,1,120,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-example-3.30,ta,example,1,146,3,factorization and root checks,1,blocked,Reasoning and translation review open,prompt-numbers|prompt-inline|work-numbers|work-inline
-12,3,g12-ch3-example-3.31,ta,example,1,146,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.4,ta,example,1,121,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.5,ta,example,1,121,2,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.6,ta,example,1,122,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.7,ta,example,1,122,2,factorization and root checks,1,blocked,Reasoning and translation review open,
-12,3,g12-ch3-example-3.8,ta,example,1,124,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,3,g12-ch3-example-3.9,ta,example,1,126,3,factorization and root checks,1,blocked,Reasoning and translation review open,work-numbers|work-inline
+12,3,g12-ch3-example-3.1,ta,example,1,116,3,factorization and root checks,1,repaired,Expanding 17(x−2)²+43(x−2)−73 gives x coefficient −68+43=−25 and constant 68−86−73=−91.,work-numbers|work-inline
+12,3,g12-ch3-example-3.10,ta,example,1,127,2,factorization and root checks,1,repaired,The given positive nested radical raised to the fourth power is 2/3. Multiplying its equation by 3 preserves this root.,work-numbers|work-inline
+12,3,g12-ch3-example-3.11,ta,example,1,128,2,equivalence and substitution,1,repaired,"Completing the square gives 2(x−3/2)²+5/2, strictly positive on the real line.",work-inline|final-inline
+12,3,g12-ch3-example-3.12,ta,example,1,128,2,factorization and root checks,1,repaired,At k=1 and 4 the original quadratic reduces to (x+3)² and (x+6)². The factored discriminant has no other zeros.,work-numbers|work-inline
+12,3,g12-ch3-example-3.13,ta,example,1,128,2,factorization and root checks,1,repaired,The original expression is (x−p)²−(q−r)². The two rational roots coincide only for q=r.,work-numbers|work-inline
+12,3,g12-ch3-example-3.14,ta,example,1,129,3,geometric hypotheses,1,repaired,A vertical line fixes x and leaves at most two ordinates. A nonvertical line fixes one ordinate per root of a quadratic with positive leading coefficient.,work-numbers|work-inline|final-numbers
+12,3,g12-ch3-example-3.15,ta,example,1,132,3,factorization and root checks,1,repaired,"Multiplying the quartic by x²−3x−4 gives coefficients 1,−13,62,−126,65,127,−140. Six distinct factors account for the degree.",work-numbers|work-inline
+12,3,g12-ch3-example-3.16,ta,example,1,133,2,equivalence and substitution,1,repaired,For x²=4 or 5 the original expression becomes 16−36+20=0 or 25−45+20=0. Each positive square gives two distinct roots.,work-inline|work-numbers
+12,3,g12-ch3-example-3.17,ta,example,1,133,2,equivalence and substitution,1,repaired,The factors (x−7)(x+5) give x²−2x−35. Multiplication by x−1 restores the cubic including −33x.,work-numbers|work-inline
+12,3,g12-ch3-example-3.18,ta,example,1,134,2,equivalence and substitution,1,repaired,Multiplying (x+1) by 2x²+9x−18 gives the four original coefficients. The three roots sum to −11/2 and multiply to 9.,work-numbers|work-inline
+12,3,g12-ch3-example-3.19,ta,example,1,134,3,factorization and root checks,1,repaired,"27P(−p/3)=2p³−9pq+27r. Vanishing gives a root at the mean, and Vieta then makes the outside terms equidistant from it.",work-inline
+12,3,g12-ch3-example-3.2,ta,example,1,116,2,factorization and root checks,1,repaired,"At either original root t, 2t²+13=7t. Squaring and collecting gives 4t⁴+3t²+169=0.",
+12,3,g12-ch3-example-3.20,ta,example,1,134,3,factorization and root checks,1,repaired,"At t=−c/b the terms bt²+ct cancel and at³+d=0 exactly when ac³=db³. The remaining root product equals t², proving the converse.",work-numbers|work-inline
+12,3,g12-ch3-example-3.21,ta,example,1,135,2,factorization and root checks,1,repaired,Substitution of the reciprocal-root mean into rx³+qx²+px+1 followed by multiplication by 27r² gives 2q³−9pqr+27r².,work-inline|work-numbers
+12,3,g12-ch3-example-3.22,ta,example,1,135,3,factorization and root checks,1,repaired,Expanding (x²−4)(x−6) gives x³−6x²−4x+24. Changing the sign of the common difference just reverses the order.,work-numbers|work-inline
+12,3,g12-ch3-example-3.23,ta,example,1,136,3,equivalence and substitution,1,repaired,"At y=13 the grouped product is 19(−1), and at y=−5 it is 1(−19). Both cancel 19 and each branch has two distinct roots.",work-numbers|work-inline
+12,3,g12-ch3-example-3.24,ta,example,1,136,3,equivalence and substitution,1,repaired,The grouped product is 5·1 or (−1)(−5). Direct expansion of the two solution quadratics gives the original quartic.,work-numbers|work-inline
+12,3,g12-ch3-example-3.25,ta,example,1,137,2,equivalence and substitution,1,repaired,"The product (x²−4)(x−5) expands to x³−5x²−4x+20, with three distinct zeros.",work-numbers|work-inline
+12,3,g12-ch3-example-3.26,ta,example,1,138,2,factorization and root checks,1,repaired,The grouped identity proves −3/2 and both square roots of −1 exhaust the cubic. Substitution at −3/2 cancels −27/4 with 27/4 and −3 with 3.,work-numbers|work-inline
+12,3,g12-ch3-example-3.27,ta,example,1,141,2,equivalence and substitution,1,repaired,The roots 1/7 and 7 multiply to one. Multiplying 7x²−50x+7 by x+1 gives both middle coefficients −43.,work-numbers|work-inline
+12,3,g12-ch3-example-3.28,ta,example,1,141,3,equivalence and substitution,1,repaired,(x²−6x+1)(x²−4x+1) has middle coefficient 24+2=26 and the two other inner coefficients −10. Each quadratic gives a nonzero reciprocal pair.,work-numbers|work-inline
+12,3,g12-ch3-example-3.29,ta,example,1,142,2,angle range and denominators,1,repaired,"At either sign of π/3 modulo 2π, 2(1/2)²−9(1/2)+4=0. A real cosine never reaches 4.",work-inline
+12,3,g12-ch3-example-3.3,ta,example,1,120,2,factorization and root checks,1,repaired,Multiplication by the nonzero product −r reduces both sides to −p. A zero constant makes the sum undefined.,
+12,3,g12-ch3-example-3.30,ta,example,1,146,3,factorization and root checks,1,repaired,"The nonzero signs give variations 2 and 1. Zero is excluded, so the degree-nine polynomial has six or eight non-real roots with multiplicities.",prompt-numbers|prompt-inline|work-numbers|work-inline
+12,3,g12-ch3-example-3.31,ta,example,1,146,3,factorization and root checks,1,repaired,"(i) The constant 2019 bounds P away from zero for all reals. (ii) P(0)=11, P(1)=0 and variations 2,1 force counts 2,1 with two non-real roots left.",work-numbers|work-inline
+12,3,g12-ch3-example-3.4,ta,example,1,121,2,factorization and root checks,1,repaired,The 16 ordered terms of the squared sum contain four squares and two copies of each of six pair products.,work-numbers|work-inline
+12,3,g12-ch3-example-3.5,ta,example,1,121,2,factorization and root checks,1,repaired,"For 1:1:1, a=−3 and c=−1 satisfy the cubed relation. The ratio also forces k=1 and b=3, so that relation alone cannot suffice.",work-numbers|work-inline
+12,3,g12-ch3-example-3.6,ta,example,1,122,3,factorization and root checks,1,repaired,For cubic f the identity −f(t)f(−t)=t⁶−(a²−2b)t⁴+(b²−2ac)t²−c² checks all transformed coefficients and multiplicities.,work-numbers|work-inline
+12,3,g12-ch3-example-3.7,ta,example,1,122,2,factorization and root checks,1,repaired,p=−1 gives (2x−1)² and p=2 gives 4(x+1)². The two simple sign changes separate the three open intervals.,
+12,3,g12-ch3-example-3.8,ta,example,1,124,3,factorization and root checks,1,repaired,"At either conjugate, (x−2)²+3=−3+3=0. The quadratic is monic and no linear polynomial can have both distinct roots.",work-numbers|work-inline
+12,3,g12-ch3-example-3.9,ta,example,1,126,3,factorization and root checks,1,repaired,At x=2−√3 the squared difference (x−2)² equals 3. A nonconstant linear equation over the rationals cannot have this irrational root.,work-numbers|work-inline
 12,4,g12-ch4-ex4.1-q1-i,en,exercise,1,145,2,angle range and denominators,1,blocked,Reasoning and translation review open,
 12,4,g12-ch4-ex4.1-q1-ii,en,exercise,1,145,2,angle range and denominators,1,blocked,Reasoning and translation review open,
 12,4,g12-ch4-ex4.1-q2-i,en,exercise,1,145,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
