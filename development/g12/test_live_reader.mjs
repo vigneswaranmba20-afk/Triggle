@@ -40,13 +40,16 @@ export async function checkComplexSolutions(page, preview) {
       const id = 'g12-ch2-' + key;
       await page.evaluate(route => { location.hash = route; }, id);
       const main = page.locator(`main[data-route="${id}"]`);
-      await main.locator('.answer').waitFor();
+      await main.locator('.vp-toggle').waitFor();
       const parts = {'ex2.2-q1-i': 6, 'ex2.4-q5-i': 2}[key] || 0;
       for (const mode of ['exam', 'detailed']) {
         await main.locator(`.vp-toggle [data-mode="${mode}"]`).tap();
         const panel = main.locator(`.vp-panel[data-mode="${mode}"]`);
         await panel.waitFor();
         assert.equal(await panel.locator('.complex-part').count(), parts);
+        const detailed = mode === 'detailed';
+        assert.equal(await main.locator('.answer:visible').count(), detailed ? parts || 1 : 1);
+        assert.equal(await panel.locator('.answer + .vp-stage > h3').count(), detailed ? parts || 1 : 0);
         const math = (await panel.locator('annotation').allTextContents()).join('|').replace(/\s/g, '');
         for (const expression of expected) assert(math.includes(expression), `${lang} ${key} ${mode} missing ${expression}`);
         if (key === 'ex2.5-q7') assert.equal(math.includes('504+72S'), mode === 'detailed');

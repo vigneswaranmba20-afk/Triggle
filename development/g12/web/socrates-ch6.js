@@ -109,18 +109,20 @@ function renderSocratesQuestion(q,prompt,parts=[]){
   const item=window.SocratesGrade12?.[q.id];
   if(!item)return false;
   const placement=socratesFigurePlacement(q,item);
-  const scoped=chapterOne(q), cases=caseGroup(q);
+  const scoped=chapterOne(q), complex=chapterOf(q)===2, cases=caseGroup(q);
   const rankMethod=scoped&&q.echelonMethod;
-  const answer=answerSection(q.answer);
-  if(parts.length){
+  function groupedAnswer(children){
+    const answer=answerSection(q.answer);
     answer.querySelector('.step').remove();
-    for(const child of parts){
+    for(const child of children){
       const row=el('div');
       row.dataset.part=child.id;
       row.append(el('strong','('+child.key.split('-')[1]+')'),answerSection(child.answer).querySelector('.step'));
       answer.append(row);
     }
+    return answer;
   }
+  const answer=parts.length?groupedAnswer(parts):answerSection(q.answer);
   if(cases.length&&!root.dataset.caseMode)vectorProofMode='detailed';
   function presentCases(exam){
     const list=questions.filter(x=>x.exercise===q.exercise&&(exam||listedQuestion(x)));
@@ -241,6 +243,8 @@ function renderSocratesQuestion(q,prompt,parts=[]){
     if(scoped){
       if(cases.length)presentCases(exam);
       for(const nav of root.querySelectorAll('nav.nav'))nav.replaceWith(questionNav(q,nav.classList.contains('nav-top'),!exam));
+    }
+    if(scoped||complex){
       if(exam)wrap.after(answer);else answer.remove();
     }
     for(const attr of ['role','aria-labelledby','tabindex'])panel.removeAttribute(attr);
@@ -294,6 +298,8 @@ function renderSocratesQuestion(q,prompt,parts=[]){
           const math=cases.flatMap(child=>child.answer.math.map(tex=>'('+child.key.split('-')[1]+')\\quad '+tex));
           panel.append(answerSection({en:'',ta:'',math}));
         }else panel.append(q.detailAnswer?answerSection(q.detailAnswer):answer);
+      }else if(complex){
+        panel.append(parts.length?groupedAnswer([q]):answer);
       }
       if(!walk||scoped){
         const reason=el('section','','vp-stage');
