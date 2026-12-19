@@ -9,6 +9,7 @@ from pathlib import Path
 import re
 
 from content import block
+from .rasipuram_corrections import corrections
 from . import rasipuram_equations, rasipuram_mcq3
 from . import rasipuram_trigonometry, rasipuram_mcq4
 from . import rasipuram_conics, rasipuram_examples5, rasipuram_mcq5
@@ -61,6 +62,9 @@ def contributions():
 def attach(rows):
     """Fail closed on stale IDs, missing review evidence and invalid offsets."""
     authored = contributions()
+    readings = {question_id(key): value for key, value in corrections().items()}
+    if not readings.keys() <= authored.keys():
+        raise ValueError('Unknown textbook correction route')
     path = Path(__file__).parents[1] / 'web/socrates-ch6-data.js'
     overlays = json.loads(path.read_text().removeprefix('window.SocratesGrade12 = ').strip().removesuffix(';'))
     for q in rows:
@@ -77,6 +81,8 @@ def attach(rows):
                 'Inside the brackets on the left, take the cross product of the first two vectors. '
                 'On the right the scalar products are ordinary numbers that multiply the indicated '
                 'vectors. Compare all three resulting components.', q['deep'][0]['ta'])
+        if rid in readings:
+            q['detailCorrection'] = readings[rid]
         end = {}
         for entry in entries:
             step, note = entry['step'], entry['note']

@@ -262,6 +262,7 @@ function renderSocratesQuestion(q,prompt,parts=[]){
     controls.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===vectorProofMode)));
     panel.replaceChildren();panel.dataset.mode=vectorProofMode;
     const exam=vectorProofMode==='exam';
+    showTextbookPrompt(prompt,q,!exam);
     wrap.querySelector('.guru-tabs')?.remove();
     if(scoped){
       if(cases.length)presentCases(exam);
@@ -297,6 +298,7 @@ function renderSocratesQuestion(q,prompt,parts=[]){
     if(exam)heading.append(el('span',T((item.key||item.historical?'':'Suggested: ')+total+(total===1?' mark':' marks'),(item.key||item.historical?'':'பரிந்துரை: ')+total+(total===1?' மதிப்பெண்':' மதிப்பெண்கள்')),'vp-total'));
     panel.append(heading);
     if(!exam){
+      if(q.detailCorrection)panel.append(textbookCorrection(q.detailCorrection));
       const plan=el('section','','vp-stage');
       plan.dataset.solutionStage='plan';
       plan.append(el('h3',T('Understand and plan','புரிந்து திட்டமிடுக')),echelon?paragraph(echelon.plan):method===1?para(q.alternativePlan.en,q.alternativePlan.ta):scoped&&q.detailPlan?paragraph(q.detailPlan):para(item.planEn,item.planTa));
@@ -324,6 +326,9 @@ function renderSocratesQuestion(q,prompt,parts=[]){
           const math=cases.flatMap(child=>child.answer.math.map(tex=>'('+child.key.split('-')[1]+')\\quad '+tex));
           panel.append(answerSection({en:'',ta:'',math}));
         }else panel.append(q.detailAnswer?answerSection(q.detailAnswer):answer);
+      }else if(q.detailCorrection){
+        const {working,answer:result}=q.detailCorrection;
+        panel.append(...working.map(paragraph),answerSection(result));
       }else if(complex||hasRasipuramDetail(q)){
         panel.append(parts.length?groupedAnswer([q]):answer);
       }

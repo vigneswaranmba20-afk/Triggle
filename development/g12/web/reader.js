@@ -522,6 +522,23 @@ function paragraph(b,options){
 function section(title,blocks,style='card'){
   const n=el('section','',style);n.append(el('h2',title),...blocks.map(paragraph));return n;
 }
+// The labelled reading applies only while the detailed solution is visible.
+// Some vector stems use a shorter paraphrase in the shared reader.
+function showTextbookPrompt(prompt,q,detailed){
+  if(!q.detailCorrection)return;
+  const printed=q.detailCorrection.printed;
+  const blocks=detailed&&printed?[printed]:q.prompt;
+  prompt.replaceChildren(...blocks.map(b=>paragraph(b,{displayIntegrals:true})));
+  if(detailed)prompt.prepend(el('h2',T('Original textbook question','பாடநூலில் உள்ள வினா')));
+}
+
+function textbookCorrection(note){
+  const box=el('section','','card textbook-correction');
+  box.append(el('h3',T('Suggested textbook correction','பாடநூல் வினாவுக்கான பரிந்துரைக்கப்பட்ட திருத்தம்')),
+    paragraph(note.revision),el('h3',T('Why a correction is needed','திருத்தம் ஏன் தேவை?')),paragraph(note.reason));
+  return box;
+}
+
 function answerSection(b){
   const n=el('section','','card answer');
   const h=el('h2');
@@ -1174,6 +1191,9 @@ function question(q,keepOpen=false){
   d.open=keepOpen||remembered;d.id='deep';
   d.ontoggle=()=>{try{sessionStorage.setItem('g12-open-'+q.id,String(d.open));}catch{}};const summary=el('summary',T('Understand Deeply','விரிவாகப் புரிந்துகொள்க'));
   d.append(summary);
+  if(q.detailCorrection){
+    d.append(textbookCorrection(q.detailCorrection),el('h3',T('Work through the solution','தீர்வைச் செயல்படுத்துக'),'sc6-work-heading'));
+  }
   if(chapterWork)d.append(el('h3',T('Work through the solution','தீர்வைச் செயல்படுத்துக'),'sc6-work-heading'));
   // Held questions retain the unscored disclosure and their original quick solution.
   for(const notes of Object.values(q.derivations || {}))d.append(...notes.map(paragraph));
@@ -1181,8 +1201,20 @@ function question(q,keepOpen=false){
   if(hasRasipuramDetail(q)){
     // Keep the original Quick Solution and its answer when the disclosure is closed.
     const why=el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?'));
-    d.append(...(q.detailConditions||[]).map(paragraph),why);
-    const positionAnswer=()=>d.open?why.before(answer):quick.after(answer);
+    const correction=q.detailCorrection;
+    d.append(...(q.detailConditions||[]).map(paragraph),...(correction?.working||[]).map(paragraph),why);
+    const detailedAnswer=correction?answerSection(correction.answer):answer;
+    const positionAnswer=()=>{
+      showTextbookPrompt(prompt,q,d.open);
+      if(d.open){
+        answer.remove();
+        why.before(detailedAnswer);
+      }else{
+        detailedAnswer.remove();
+        quick.after(answer);
+      }
+      if(correction)queueFormulaLayout();
+    };
     d.addEventListener('toggle',positionAnswer);
     positionAnswer();
   }
