@@ -280,6 +280,10 @@ def run(url, shots):
                     expected_video = route == 'library-2/definitions/imaginary-unit' and lang == 'en'
                     expect(card).to_have_count(int(expected_video))
                     if expected_video:
+                        assert card.evaluate("""card =>
+                          card.nextElementSibling?.matches('section') &&
+                          card.nextElementSibling.querySelector('h2')?.textContent === 'Definition'
+                        """), 'Discovery video must immediately precede the definition'
                         video = card.locator('video')
                         assert video.get_attribute('src') is None
                         assert video.get_attribute('autoplay') is None
