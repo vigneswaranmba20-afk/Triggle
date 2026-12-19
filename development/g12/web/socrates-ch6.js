@@ -260,7 +260,10 @@ function renderSocratesQuestion(q,prompt,parts=[]){
     queueFormulaLayout();
   }
   function showSolution(q,item,panel,exam){
-    const total=item.steps.reduce((sum,s)=>sum+s.m,0);
+    const zen=exam && q.id.startsWith('g12-ch2-') && Array.isArray(q.examSteps);
+    const steps=zen ? q.examSteps : item.steps;
+    panel.classList.toggle('ch2-revision', Boolean(zen));
+    const total=steps.reduce((sum,s)=>sum+s.m,0);
     panel.dataset.total=String(total);
     const echelon=!exam&&method===1&&rankMethod;
     const walk=echelon?echelon.steps:!exam&&q.walkthroughs?.[method];
@@ -285,7 +288,7 @@ function renderSocratesQuestion(q,prompt,parts=[]){
         section.append(paragraph(step));
         panel.append(section);
       });
-    }else item.steps.forEach((s,i)=>{
+    }else steps.forEach((s,i)=>{
       if(!exam&&scoped&&q.rankCases&&i>=(q.caseParent?.includes('ex1.6-')?2:1))return;
       const step=exam ? s : {...s,...q.detailedSteps?.[i+1]};
       stage(q,item,panel,step[lang]||step.en,step,i+1,exam,slot===i+1);
@@ -313,7 +316,18 @@ function renderSocratesQuestion(q,prompt,parts=[]){
       panel.append(check);
     }else if(!parts.length||q===parts.at(-1)){
       const note=el('aside','','vp-key-note');
-      if(item.key){
+      if(zen && q.examProfiles){
+        note.append(el('p',T('Reported examination references; the displayed step marks are suggested practice allocations.','குறிப்பிடப்பட்ட தேர்வுத் தகவல்கள்; காட்டப்படும் படிநிலை மதிப்பெண்கள் பரிந்துரைக்கப்பட்ட பயிற்சி ஒதுக்கீடுகள்.')));
+        const months={'mar':['March','மார்ச்'],'jul':['July','ஜூலை']};
+        for(const [slug,number,page,split] of q.examProfiles){
+          const [year,month,kind]=slug.split('-');
+          const session=window.TriggleEchoIndex?.sessions?.['12/'+slug];
+          const labelEn=session?.[1]||((months[month]?.[0]||month)+' '+year+(kind==='supp'?' supplementary':''));
+          const labelTa=session?.[2]||((months[month]?.[1]||month)+' '+year+(kind==='supp'?' துணைத்தேர்வு':''));
+          note.append(el('p',T(labelEn+' · Q'+number+' · p. '+page,labelTa+' · வினா '+number+' · ப. '+page)+' · '+split));
+        }
+        if(q.examProfiles.some(profile=>profile[3].includes('*')))note.append(el('p',T('* The comparison reports possible partial credit for a correct formula.','* சரியான வாய்பாட்டிற்குப் பகுதி மதிப்பெண் கிடைக்கலாம் என ஒப்பீடு குறிப்பிடுகிறது.')));
+      }else if(item.key){
         note.append(el('p',T('Published March 2024 marking scheme · Q33 · page 4. Equivalent rigorous solutions may receive full credit.','வெளியிடப்பட்ட மார்ச் 2024 மதிப்பீட்டு வழிகாட்டி · வினா 33 · பக்கம் 4. சமமான சரியான முறைகளுக்கும் முழு மதிப்பெண் வழங்கலாம்.')));
         const a=el('a',T('View published marking key','வெளியிடப்பட்ட விடைக்குறிப்பு'));a.href=item.key.url;a.target='_blank';a.rel='noopener noreferrer';note.append(a);
       }else if(item.historical){
