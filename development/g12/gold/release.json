@@ -1,0 +1,44 @@
+{
+  "authorization": "EUREKA Gold II / 637408",
+  "baseline": "6d735659408cefd17ccb71f1b09431272876c6ba",
+  "chapters": {
+    "3": {
+      "count": 86,
+      "holds": [
+        "g12-ch3-ex3.7-q10",
+        "g12-ch3-ex3.7-q4",
+        "g12-ch3-ex3.7-q5",
+        "g12-ch3-ex3.7-q6",
+        "g12-ch3-ex3.7-q7",
+        "g12-ch3-ex3.7-q8",
+        "g12-ch3-ex3.7-q9"
+      ],
+      "sha256": "d4a8520af7aba9071c9ae9810679d8991fdd8458a99bb18f2b7a5f958016c771"
+    },
+    "4": {
+      "count": 110,
+      "holds": [
+        "g12-ch4-ex4.6-q10"
+      ],
+      "sha256": "f6f2933c51895221ace0d43004a8e17db69f963195e99ebedd0a4f9558cf53c1"
+    },
+    "5": {
+      "count": 134,
+      "holds": [
+        "g12-ch5-ex5.6-q14",
+        "g12-ch5-ex5.6-q15",
+        "g12-ch5-ex5.6-q6"
+      ],
+      "sha256": "936aa79dd2e2d5c1aca88285c81211c43dce214ed94e73e31e8419b2d9f762c6"
+    },
+    "6": {
+      "count": 158,
+      "holds": [
+        "g12-ch6-ex6.10-q3",
+        "g12-ch6-ex6.10-q4",
+        "g12-ch6-ex6.10-q7"
+      ],
+      "sha256": "848ee9abcc36e5d64c3709cb99f9bf836a4f20fb4a21b02816a5cbba217ac8a0"
+    }
+  }
+}

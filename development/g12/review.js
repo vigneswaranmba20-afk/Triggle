@@ -3,7 +3,7 @@ window.G12Review = (() => {
   const base = '/site/g12-preview/';
   const teacher = location.pathname.startsWith(base+'teacher/');
   const registry = window.G12Release;
-  const reviewed = new Set(registry.reviewed);
+  const publicIds = new Set([...registry.reviewed, ...registry.ownerReleased]);
   const translate = (en,ta) => document.documentElement.lang==='ta' ? ta : en;
   const channel = 'BroadcastChannel' in window && new BroadcastChannel('grade12-review');
   const home = () => location.replace(base+'#home');
@@ -58,9 +58,10 @@ window.G12Review = (() => {
     dialog.showModal();
   }
   function guard(id) {
-    if(registry.privateBuild || id==='home' || reviewed.has(id))return false;
+    if(registry.privateBuild || id==='home' || publicIds.has(id))return false;
     if(registry.public.includes(1) && window.ChapterOneLibrary?.accepts(id))return false;
     if(registry.public.includes(2) && window.ChapterTwoLibrary?.accepts(id))return false;
+    if(window.GoldLibrary?.accepts(id))return false;
     const route=id.match(/^(?:chapter-|examples-|ex-|practice\/)(\d+)(?:\.\d+)?$/);
     if(route && registry.public.includes(Number(route[1])))return false;
     open(location.search+location.hash);

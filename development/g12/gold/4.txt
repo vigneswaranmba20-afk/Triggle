@@ -1,0 +1,199 @@
+D1F periodicity 130-132 143-145 17
+Period and amplitude|காலமும் வீச்சும்
+A positive shift p is a period of f when every input x remains in the domain after the shift and the output repeats. The least such p, if it exists, is the fundamental period.|சார்பகத்திலுள்ள ஒவ்வொரு x உடனும் நேர்ம p ஐக் கூட்டியபின் மதிப்பு சார்பகத்தில் இருந்து சார்பு மதிப்பு மாறாவிட்டால் p ஒரு காலம். இத்தகைய மிகச்சிறிய p இருந்தால் அது அடிப்படைக் காலம்.
+=f(x+p)=f(x)
+For a sine wave with nonzero A and b the amplitude is the greatest distance from the midline. A common period of two waves may cease to be least after cancellation.|பூச்சியமற்ற A, b உடைய சைன் அலையில் நடுக்கோட்டிலிருந்து அதிகபட்சத் தொலைவே வீச்சு. உறுப்புகள் நீங்குவதால் இரு அலைகளின் பொதுக்காலம் கூடுதலின் மீச்சிறு காலமாக வேண்டியதில்லை.
+=y=A\sin(bx),\quad p=\dfrac{2\pi}{|b|};;\max |y|=|A|
++The wave completes one cycle while its argument advances through a full turn.|கோணம் ஒரு முழுச்சுற்று மாறும்போது அலை ஒரு சுற்றை முடிக்கிறது.
+=y=3\sin(2x)\implies p=\pi,\quad\max|y|=3
+
+D2 parity 131-132 144-145 9
+Even and odd functions|இரட்டை மற்றும் ஒற்றைச் சார்புகள்
+On a domain symmetric about zero, an even function keeps its value when the input changes sign. An odd function reverses the output sign. These correspond to reflection in the vertical axis and half-turn about the origin respectively.|பூச்சியத்தைப் பொறுத்துச் சமச்சீரான சார்பகத்தில் உள்ளீட்டின் குறி மாறும்போது இரட்டைச் சார்பின் மதிப்பு மாறாது. ஒற்றைச் சார்பின் மதிப்பு எதிரெண்ணாகும். முறையே செங்குத்து அச்சுப் பிரதிபலிப்பும் ஆதியைச் சுற்றிய அரைச்சுற்றும் கிடைக்கும்.
+=f(-x)=f(x),\quad g(-x)=-g(x)
++Cosine is even. Inverse tangent is odd.|கொசைன் இரட்டைச் சார்பு. நேர்மாறு டான் ஒற்றைச் சார்பு.
+=\cos(-x)=\cos x;;\tan^{-1}(-1)=-\dfrac\pi4
+
+D inverse 132-133 145-146 17
+Inverse function and principal value|நேர்மாறு சார்பும் முதன்மை மதிப்பும்
+An inverse sends each attained value back to its unique input. Restrict a periodic function to a one-to-one branch covering its range. The angle on this chosen branch is the principal value, in radians here.|நேர்மாறு சார்பு ஒவ்வொரு வெளியீட்டையும் அதன் தனித்த உள்ளீட்டுக்கு அனுப்பும். காலவட்டச் சார்பை அதன் வீச்சகம் முழுவதையும் தரும் ஒன்றுக்கொன்று கிளைக்குக் கட்டுப்படுத்துக. அதிலுள்ள கோணமே முதன்மை மதிப்பு. இங்கு கோண அலகு ரேடியன்.
+=f(x)=y\iff f^{-1}(y)=x
+The graph reflects across the diagonal because the coordinates swap. Superscript minus one on the function means inverse. The reciprocal of sine is cosecant.|ஆயங்கள் இடமாறுவதால் வரைபடம் சம ஆயக் கோட்டில் பிரதிபலிக்கும். சார்பின் மேலுள்ள எதிர் ஒன்று நேர்மாறைக் குறிக்கும். சைனின் தலைகீழ் கொசீகண்ட்.
++Both angles have the same sine. Only the smaller one is on the chosen sine branch.|இரு கோணங்களுக்கும் சைன் சமம். சிறிய கோணம் மட்டுமே தேர்ந்த கிளையில் உள்ளது.
+=\sin\dfrac\pi6=\sin\dfrac{5\pi}6=\dfrac12;;\sin^{-1}\left(\dfrac12\right)=\dfrac\pi6
+
+D3F sine 134-135 147-149 1 asin
+Inverse sine|நேர்மாறு சைன்
+For input x in the indicated domain, inverse sine gives the unique angle y in the closed range with sine x. It is increasing and odd.|காட்டிய சார்பகத்தில் x க்கு, சைன் மதிப்பு x ஆக அமையும் மூடிய வீச்சகத்தின் ஒரே கோணம் y நேர்மாறு சைன். இது ஏறும் ஒற்றைச் சார்பு.
+=y=\sin^{-1}x\iff \sin y=x;;-1\le x\le1,\quad -\dfrac\pi2\le y\le\dfrac\pi2
++Both endpoints occur. Two lies outside the real domain.|இரு முனைகளும் அடங்கும். இரண்டு மெய்ச் சார்பகத்துக்கு வெளியே உள்ளது.
+=\sin^{-1}(-1)=-\dfrac\pi2
+
+D4F cosine 140-141 154-155 6 acos
+Inverse cosine|நேர்மாறு கொசைன்
+Inverse cosine gives the unique angle y in the closed range with cosine x. It decreases from π to zero and is neither odd nor even.|கொசைன் மதிப்பு x கொண்ட மூடிய வீச்சகத்தின் ஒரே கோணம் y நேர்மாறு கொசைன். இது π முதல் பூச்சியம் வரை இறங்கும். ஒற்றையும் அல்ல இரட்டையும் அல்ல.
+=y=\cos^{-1}x\iff\cos y=x;;-1\le x\le1,\quad 0\le y\le\pi
++A negative input puts the angle beyond a right angle.|எதிர்ம உள்ளீட்டுக்குக் கோணம் செங்கோணத்தை விடப் பெரியது.
+=\cos^{-1}\left(-\dfrac12\right)=\dfrac{2\pi}3
+
+D5F tangent 145-146 159-160 8 atan
+Inverse tangent|நேர்மாறு டான்
+Inverse tangent gives the unique angle y in the open range with tangent x. It is odd and increasing. The limiting angles cannot occur because cosine vanishes there.|டான் மதிப்பு x உடைய திறந்த வீச்சகத்தின் ஒரே கோணம் y நேர்மாறு டான். இது ஏறும் ஒற்றைச் சார்பு. எல்லைக் கோணங்களில் கொசைன் பூச்சியமாதலால் அவை சேராது.
+=y=\tan^{-1}x\iff\tan y=x;;x\in\mathbb R,\quad-\dfrac\pi2<y<\dfrac\pi2
++Choose the negative representative of this angle.|இக்கோணத்திற்கு எதிர்மப் பிரதிநிதியைத் தேர்க.
+=\tan^{-1}(-\sqrt3)=-\dfrac\pi3
+
+D6F cosecant 149 164 12 acsc
+Inverse cosecant|நேர்மாறு கொசீகண்ட்
+Inverse cosecant gives the unique angle y in the stated range with cosecant x. It is odd and decreases on each separate branch. Zero would make the reciprocal undefined.|கொசீகண்ட் மதிப்பு x உடைய குறிப்பிட்ட வீச்சகத்தின் ஒரே கோணம் y நேர்மாறு கொசீகண்ட். இது ஒற்றைச் சார்பு. ஒவ்வொரு தனிக் கிளையிலும் இறங்கும். பூச்சியத்தில் தலைகீழ் வரையறுக்கப்படாது.
+=y=\operatorname{cosec}^{-1}x\iff\sin y=\dfrac1x;;|x|\ge1,\quad0<|y|\le\dfrac\pi2
++The negative branch stays below the axis.|எதிர்மக் கிளை அச்சுக்குக் கீழேயே இருக்கும்.
+=\operatorname{cosec}^{-1}(-2)=-\dfrac\pi6
+
+D7F secant 150-151 166-167 13 asec
+Inverse secant|நேர்மாறு சீகண்ட்
+Inverse secant gives the unique angle y with secant x on the stated branch. It increases on each component. Across the gap the order reverses. It is neither odd nor even.|சீகண்ட் மதிப்பு x உடைய குறிப்பிட்ட கிளையின் ஒரே கோணம் y நேர்மாறு சீகண்ட். இது ஒவ்வொரு பகுதியிலும் ஏறும். இடைவெளியைக் கடந்தால் வரிசை மாறும். ஒற்றையும் அல்ல இரட்டையும் அல்ல.
+=y=\sec^{-1}x\iff\cos y=\dfrac1x;;|x|\ge1,\quad 0\le y\le\pi,\ y\ne\dfrac\pi2
++Compare the two nearest admissible inputs.|அனுமதிக்கப்பட்ட இரு உள் முனைகளையும் ஒப்பிடுக.
+=\sec^{-1}(-1)=\pi,\quad\sec^{-1}1=0
+
+D8F cotangent 152-153 168-169 14 acot
+Inverse cotangent|நேர்மாறு கோடான்ஜெண்ட்
+Inverse cotangent gives the unique angle y with cotangent x in the stated open interval. It decreases and is neither odd nor even. The endpoints have zero sine.|கொடுக்கப்பட்ட திறந்த இடைவெளியில் கோடான்ஜெண்ட் மதிப்பு x உடைய ஒரே கோணம் y நேர்மாறு கோடான்ஜெண்ட். இது இறங்கும். ஒற்றையும் அல்ல இரட்டையும் அல்ல. முனைகளில் சைன் பூச்சியம்.
+=y=\cot^{-1}x\iff\cot y=x;;x\in\mathbb R,\quad0<y<\pi
++Zero is a valid input even though its reciprocal is undefined.|பூச்சியத்தின் தலைகீழ் வரையறுக்கப்படாவிட்டாலும் பூச்சியம் ஏற்கத்தக்க உள்ளீடு.
+=\cot^{-1}0=\dfrac\pi2,\quad\cot^{-1}(-1)=\dfrac{3\pi}4
+
+FT1 recover-angle 155 171 17
+Recovering the angle|கோணத்தை மீட்டல்
+For each function f below its inverse recovers θ precisely on the corresponding principal interval.|கீழுள்ள ஒவ்வொரு சார்பு f க்கும் உரிய முதன்மை இடைவெளியில் மட்டுமே நேர்மாறு θ ஐ மீட்கும்.
+=f^{-1}(f(\theta))=\theta
+=\sin:\ |\theta|\le\dfrac\pi2,\quad \cos:\ 0\le\theta\le\pi
+=\tan:\ |\theta|<\dfrac\pi2,\quad\cot:\ 0<\theta<\pi
+=\operatorname{cosec}:\ 0<|\theta|\le\dfrac\pi2
+=\sec:\ 0\le\theta\le\pi,\quad\theta\ne\dfrac\pi2
+!The restricted function has just one preimage for each output. The input itself is that preimage.|கட்டுப்படுத்திய சார்பில் ஒவ்வொரு மதிப்புக்கும் ஒரே முன்பிம்பம். அதுவே உள்ளீடு.
+>On each interval the direct function is one-to-one. For the split domains the two pieces have opposite output signs and hence cannot cause duplicates.|ஒவ்வொரு இடைவெளியிலும் சார்பு ஒன்றுக்கொன்று. பிரிந்த சார்பகங்களின் இரு பகுதிகள் எதிர்க்குறி மதிப்புகளைத் தருவதால் மீளுதல் இல்லை.
+>Outside the interval first locate the angle in it with the same value using symmetry and periodicity. The inverse cannot return the original angle outside its range.|வெளியிலுள்ள கோணத்துக்குச் சம மதிப்புடைய கோணத்தைச் சமச்சீர், காலம் கொண்டு உள்ளே காண்க. நேர்மாறு தன் வீச்சகத்துக்கு வெளியே மதிப்பு தராது.
+=\cos(2\pi-\theta)=\cos\theta
++Fold a full turn back into the cosine interval.|முழுச்சுற்றிலிருந்து கொசைனின் இடைவெளிக்குத் திரும்புக.
+=\cos^{-1}\left(\cos\dfrac{5\pi}3\right)=\dfrac\pi3
+
+FT2 recover-input 155 171 18
+Recovering the input|உள்ளீட்டை மீட்டல்
+For a real number x in the range of f, applying f after its inverse always returns x. Each inverse is one-to-one and nonperiodic.|f இன் வீச்சகத்தில் உள்ள மெய்யெண் x க்கு, நேர்மாறுக்குப் பின் f ஐப் பயன்படுத்தினால் x கிடைக்கும். ஒவ்வொரு நேர்மாறும் ஒன்றுக்கொன்று சார்பு, காலவட்டச் சார்பல்ல.
+=f(f^{-1}(x))=x
+=\sin,\cos:\ |x|\le1;;\tan,\cot:\ x\in\mathbb R;;\sec,\operatorname{cosec}:\ |x|\ge1
+!The inverse selects a permitted angle whose direct function value is x by definition.|வரையறையால் நேர்மாறு தேரும் அனுமதிக்கப்பட்ட கோணத்தின் சார்பு மதிப்பு x.
+>Write the output angle as y. The defining pair can be read in either direction.|வெளியீட்டுக் கோணம் y என்க. வரையறைத் தொடர்பை இரு திசையிலும் படிக்கலாம்.
+=y=f^{-1}(x)\implies f(y)=x
+>If two inputs produced y, both would equal the single value f gives there. A period would repeat an output at distinct inputs and contradict this.|இரு உள்ளீடுகளும் y தந்தால் இரண்டும் அங்குள்ள ஒரே சார்பு மதிப்புக்குச் சமமாகும். காலம் இருந்தால் வெவ்வேறு உள்ளீடுகளில் ஒரே மதிப்பு வருவது முரண்.
++Check the domain before cancellation.|நீக்குவதற்கு முன் சார்பகத்தைச் சரிபார்க்க.
+=\sec(\sec^{-1}(-3))=-3
+
+FT3 reciprocals 156 172 12
+Reciprocal identities|தலைகீழ் முற்றொருமைகள்
+For real x of magnitude at least one use the first two identities. For the tangent relation exclude zero and choose by sign.|மட்டு ஒன்று அல்லது அதற்கு மேலுள்ள மெய்யெண் x க்கு முதல் இரு முற்றொருமைகள். டான் தொடர்பில் பூச்சியத்தை நீக்கிக் குறிப்படி தேர்க.
+=\sin^{-1}\dfrac1x=\operatorname{cosec}^{-1}x;;\cos^{-1}\dfrac1x=\sec^{-1}x
+=\tan^{-1}\dfrac1x=\begin{cases}\cot^{-1}x&x>0\\\cot^{-1}x-\pi&x<0\end{cases}
+!Take reciprocals of the direct ratios. Reduce an obtuse cotangent angle by π to enter the tangent branch.|நேரடி விகிதங்களின் தலைகீழை எடுக்க. விரிகோணத்தில் π கழித்தால் டான் கிளைக்குள் வரும்.
+>The sine and cosine principal intervals already contain the corresponding reciprocal angles. Their missing points would have given division by zero.|சைன், கொசைன் முதன்மை இடைவெளிகளில் தொடர்புடைய தலைகீழ்க் கோணங்கள் அடங்கும். நீக்கிய புள்ளிகளில் பூச்சியத்தால் வகுக்க நேரிடும்.
+>For negative x the cotangent angle y lies in the second quadrant. Subtracting half a turn preserves tangent.|எதிர்ம x க்கு கோடான்ஜெண்ட் கோணம் y இரண்டாம் கால்பகுதியில் உள்ளது. அரைச்சுற்றைக் கழித்தாலும் டான் மாறாது.
+=\tan(y-\pi)=\tan y=\dfrac1x
++Without the correction the two angles differ by half a turn.|திருத்தம் இல்லையேல் அரைச்சுற்று வேறுபடும்.
+=\tan^{-1}(-1)=\dfrac{3\pi}4-\pi=-\dfrac\pi4
+
+FT4 reflection 156-157 172-173 6
+Reflection identities|பிரதிபலிப்பு முற்றொருமைகள்
+On their real inverse domains use the negative angle for sine, tangent and cosecant. For cosine, cotangent and secant use the supplementary angle.|மெய் நேர்மாறுகளின் சார்பகங்களில் சைன், டான், கொசீகண்டுக்கு எதிர்க்கோணமும் கொசைன், கோடான்ஜெண்ட், சீகண்டுக்கு மிகைநிரப்புக் கோணமும் எடுக்க.
+=f^{-1}(-x)=-f^{-1}x;;f\in\{\sin,\tan,\operatorname{cosec}\}
+=g^{-1}(-x)=\pi-g^{-1}x;;g\in\{\cos,\cot,\sec\}
+Sine and cosine require magnitude at most one, their reciprocals at least one. Tangent and cotangent accept every real input here.|சைன், கொசைனின் நேர்மாறுகளுக்கு மட்டு அதிகபட்சம் ஒன்று, தலைகீழ்களின் நேர்மாறுகளுக்குக் குறைந்தது ஒன்று. மற்ற இரண்டுக்கும் எல்லா மெய் உள்ளீடுகளும் பொருந்தும்.
+!Both transformations reverse the direct value and keep the angle in its own principal range.|இரு மாற்றங்களும் நேரடி மதிப்பின் குறியை மாற்றிக் கோணத்தை உரிய முதன்மை வீச்சகத்தில் வைக்கின்றன.
+>Let y denote the original angle. Odd symmetry fixes the first group. In the second group the sine stays unchanged and cosine changes sign.|முதல் கோணம் y என்க. முதல் தொகுதிக்கு ஒற்றைச் சமச்சீர் உதவும். இரண்டாவதில் சைன் மாறாது, கொசைன் குறி மாறும்.
+=\sin(\pi-y)=\sin y;;\cos(\pi-y)=-\cos y
+>Taking reciprocals or the cosine-to-sine ratio preserves this sign change wherever defined. Uniqueness gives the identities.|வரையறுக்கப்பட்ட இடங்களில் கொசைனின் தலைகீழும் கொசைன் சைன் விகிதமும் குறி மாறும். தனித்தன்மையால் முடிவு கிடைக்கும்.
++The inverse cosine values add to a straight angle.|நேர்மாறு கொசைன் மதிப்புகளின் கூடுதல் நேர்க்கோணம்.
+=\cos^{-1}\left(-\dfrac12\right)=\pi-\dfrac\pi3
+
+FT5 complements 157 173 16
+Complementary pairs|நிரப்புக் கோணச் சோடிகள்
+Each sum is a right angle. Use inputs of magnitude at most one for the first, all real inputs for the second and magnitude at least one for the third.|ஒவ்வொரு கூடுதலும் செங்கோணம். முதலில் மட்டு அதிகபட்சம் ஒன்று, இரண்டில் எல்லா மெய்யெண்கள், மூன்றில் மட்டு குறைந்தது ஒன்று.
+=\sin^{-1}x+\cos^{-1}x=\dfrac\pi2;;\tan^{-1}x+\cot^{-1}x=\dfrac\pi2;;\operatorname{cosec}^{-1}x+\sec^{-1}x=\dfrac\pi2
+!Subtract the first principal angle from a right angle. The cofunction has value x there and the result lies in its principal range.|செங்கோணத்திலிருந்து முதல் முதன்மைக் கோணத்தைக் கழிக்க. கிடைக்கும் கோணம் இணைச் சார்பின் முதன்மை வீச்சகத்தில் அமையும், அதன் மதிப்பு x.
+>Write y for the first angle. The closed sine interval maps onto the closed cosine interval. Removing both endpoints gives the open intervals for tangent and cotangent.|முதல் கோணம் y என்க. மூடிய சைன் இடைவெளி மூடிய கொசைன் இடைவெளியாகும். முனைகளை நீக்க டான், கோடான்ஜெண்டின் திறந்த இடைவெளிகள் கிடைக்கும்.
+=\cos\left(\dfrac\pi2-y\right)=\sin y;;\cot\left(\dfrac\pi2-y\right)=\tan y
+>Removing zero from the sine branch removes the right angle from the cosine branch. Reciprocals now give the third pair.|சைன் கிளையில் பூச்சியத்தை நீக்கினால் கொசைன் கிளையில் செங்கோணம் நீங்கும். தலைகீழ்கள் மூன்றாம் சோடியைத் தரும்.
++The middle pair also works at zero.|நடுச் சோடி பூச்சியத்திலும் பொருந்தும்.
+=\tan^{-1}0+\cot^{-1}0=0+\dfrac\pi2
+
+FT6 sums 158 174 21
+Sums and differences|கூடுதல்களும் வித்தியாசங்களும்
+For sine and cosine take x and y in the closed unit interval from −1 to 1. Write S, C, T for inverse sine, cosine and tangent and u, v for the nonnegative radicals below.|சைன், கொசைனுக்கு x, y இரண்டும் −1 முதல் 1 வரையுள்ள மூடிய இடைவெளியில் அமைக. நேர்மாறு சைன், கொசைன், டான் முறையே S, C, T. எதிரற்ற வர்க்கமூலங்கள் u, v.
+=u=\sqrt{1-x^2},\quad v=\sqrt{1-y^2}
+=S(x)\pm S(y)=S(xv\pm yu)
+For the sum require opposite signs or sum of squares at most one. For the difference require like signs or the same square bound.|கூடுதலுக்கு எதிர்க்குறி அல்லது வர்க்கக் கூடுதல் அதிகபட்சம் ஒன்று வேண்டும். வித்தியாசத்துக்கு ஒரே குறி அல்லது அதே வர்க்க வரம்பு வேண்டும்.
+=C(x)+C(y)=C(xy-uv),\quad x+y\ge0;;C(x)-C(y)=C(xy+uv),\quad x\le y
+For real x and y combine tangents only if the matching denominator is positive.|மெய் x, y க்கு உரிய பகுதி நேர்மமானால் மட்டும் டான் மதிப்புகளை இவ்வாறு சேர்க்க.
+=T(x)\pm T(y)=T\left(\dfrac{x\pm y}{1\mp xy}\right);;1\mp xy>0
+!Apply the angle addition laws. The conditions place each combined angle inside the required inverse range.|கோணக் கூட்டல் விதிகளைப் பயன்படுத்துக. நிபந்தனைகள் கூட்டிய கோணத்தை உரிய நேர்மாறு வீச்சகத்தில் வைக்கின்றன.
+>For sine the other leg is the nonnegative cosine. A sum or difference between −π and π lies on the sine branch exactly when its cosine is nonnegative. When the product term opposes the radicals, square the two nonnegative sides.|சைனுக்கு மற்ற பக்கம் எதிரற்ற கொசைன். −π முதல் π வரையிலான கோணம் சைன் கிளையில் இருக்க அதன் கொசைன் எதிரற்றதாக வேண்டும். பெருக்கல் உறுப்பு கரணிகளை எதிர்க்கும்போது இரு எதிரற்ற பக்கங்களையும் வர்க்கமாக்குக.
+=uv\ge|xy|\iff x^2+y^2\le1
+>Cosine decreases on its principal interval. The sum must not exceed π, so compare C of x with C of negative y. The difference must be nonnegative. For tangent both individual cosines are positive. The combined cosine has the denominator's sign.|முதன்மை இடைவெளியில் கொசைன் இறங்கும். கூடுதல் π ஐ மிகாமல் இருக்க x மற்றும் எதிர் y இன் C மதிப்புகளை ஒப்பிடுக. வித்தியாசம் எதிரற்றதாக வேண்டும். டானுக்கு தனித்தனிக் கொசைன்கள் நேர்மம். இணைந்த கொசைனின் குறியே பகுதியின் குறி.
+=A=T(x),\quad B=T(y);;\cos(A\pm B)=\cos A\cos B(1\mp xy)
++At a zero denominator evaluate the angles directly.|பகுதி பூச்சியமானால் கோணங்களை நேரடியாகக் காண்க.
+=T(1)+T(1)=\dfrac\pi2
+
+FT7 twice-tangent 158 175 27
+Twice the inverse tangent|நேர்மாறு டானின் இருமடங்கு
+Let A be the principal inverse tangent of real x. Choose the inverse whose range contains twice A.|மெய் x இன் முதன்மை நேர்மாறு டான் A என்க. A இன் இருமடங்கு அடங்கும் வீச்சகத்திற்குரிய நேர்மாறைத் தேர்க.
+=2A=\tan^{-1}\dfrac{2x}{1-x^2},\quad |x|<1
+=2A=\cos^{-1}\dfrac{1-x^2}{1+x^2},\quad x\ge0
+=2A=\sin^{-1}\dfrac{2x}{1+x^2},\quad |x|\le1
+!Use the double-angle ratios and check the corresponding open or closed interval.|இரட்டைக் கோண விகிதங்களைப் பயன்படுத்தி உரிய திறந்த அல்லது மூடிய இடைவெளியைச் சரிபார்க்க.
+>Cosine of A is positive. Obtain both legs by normalising the pair one and x. Double the angle using their product and difference of squares.|A இன் கொசைன் நேர்மம். ஒன்று, x ஆகியவற்றை அலகு நீளமாக்கி இரு பக்கங்களையும் காண்க. அவற்றின் பெருக்கல், வர்க்க வித்தியாசத்தால் இரட்டைக் கோணத்தைப் பெறுக.
+=\cos A=\dfrac1{\sqrt{1+x^2}},\quad\sin A=x\cos A
+>Division gives the tangent form. A quarter of π doubles to the excluded tangent endpoint but an included sine endpoint. Nonnegative x keeps twice A between zero and π.|வகுத்தால் டான் வடிவம். π இன் கால் பங்கை இரட்டிப்பாக்கினால் டானில் நீக்கிய முனையும் சைனில் சேர்த்த முனையும் கிடைக்கும். எதிரற்ற x க்கு இருமடங்கு பூச்சியத்துக்கும் π க்கும் இடையே அமையும்.
++At one the sine version is valid.|ஒன்றில் சைன் வடிவம் பொருந்தும்.
+=2\tan^{-1}1=\sin^{-1}1=\dfrac\pi2
+
+FT8 twice-sine 159 175-176 20
+Two branches of a double angle|இரட்டைக் கோணத்தின் இரு கிளைகள்
+For real x between −1 and 1 inclusive define A by the displayed expression. Choose the branch before removing the outer inverse.|−1 முதல் 1 வரையுள்ள மெய் x க்குக் காட்டியபடி A ஐ வரையறுக்க. வெளி நேர்மாறை நீக்குமுன் கிளையைத் தேர்க.
+=A=\sin^{-1}(2x\sqrt{1-x^2})
+=A=2\sin^{-1}x,\quad |x|\le\dfrac1{\sqrt2}
+=A=2\cos^{-1}x,\quad\dfrac1{\sqrt2}\le x\le1
+!Both doubled angles have the same sine. Each condition keeps its doubled angle in the principal sine interval.|இரு இரட்டைக் கோணங்களுக்கும் சைன் சமம். ஒவ்வொரு நிபந்தனையும் உரிய கோணத்தை முதன்மை சைன் இடைவெளியில் வைக்கும்.
+>For the first branch let x be sine of u. For the second let it be cosine of v. The missing ratio is nonnegative in each case.|முதல் கிளையில் x ஐ u இன் சைன் என்றும் இரண்டாவதில் v இன் கொசைன் என்றும் கொள்க. மற்ற விகிதம் இரண்டிலும் எதிரற்றது.
+=\sin2u=\sin2v=2x\sqrt{1-x^2}
+>In the first case the magnitude of u is at most a quarter of π. In the second v goes from a quarter of π to zero. Below the negative cutoff use odd symmetry.|முதலில் u இன் மட்டு அதிகபட்சம் π இன் கால் பங்கு. இரண்டில் v அங்கிருந்து பூச்சியம் வரை செல்கிறது. எதிர்ம எல்லைக்குக் கீழே ஒற்றைச் சமச்சீரைப் பயன்படுத்துக.
++At one only the cosine branch gives zero.|ஒன்றில் கொசைன் கிளையே பூச்சியம் தரும்.
+=2\cos^{-1}1=0,\quad2\sin^{-1}1=\pi
+
+FT9 conversions 159 176 11
+Converting inverse ratios|நேர்மாறு விகிதங்களை மாற்றுதல்
+For the first three conversions put u equal to the nonnegative square root below. The sign of x determines the quadrant.|முதல் மூன்று மாற்றங்களுக்கு u கீழுள்ள எதிரற்ற வர்க்கமூலம். x இன் குறி கால்பகுதியைத் தீர்மானிக்கும்.
+=u=\sqrt{1-x^2},\quad |x|\le1
+=\sin^{-1}x=\begin{cases}\cos^{-1}u&x\ge0\\-\cos^{-1}u&x<0\end{cases}
+=\sin^{-1}x=\tan^{-1}\dfrac xu,\quad |x|<1
+=\cos^{-1}x=\begin{cases}\sin^{-1}u&x\ge0\\\pi-\sin^{-1}u&x<0\end{cases}
+For positive x both following forms apply. The sine form alone also works for negative inputs.|நேர்ம x க்கு இரு வடிவங்களும் பொருந்தும். எதிர்ம உள்ளீட்டுக்கும் சைன் வடிவம் மட்டும் பொருந்தும்.
+=\tan^{-1}x=\sin^{-1}\dfrac{x}{\sqrt{1+x^2}};;=\cos^{-1}\dfrac1{\sqrt{1+x^2}}\quad(x>0)
+!Use the unit circle and choose the sign which returns the principal angle.|அலகு வட்டத்தில் முதன்மைக் கோணம் தரும் குறியைத் தேர்க.
+>For principal sine the cosine equals u. Recovering the angle by cosine loses its sign. Restore a negative sign for negative x. Dividing by u requires a nonzero cosine.|முதன்மை சைன் கோணத்தின் கொசைன் u. கொசைன் வழியே கோணத்தை மீட்கக் குறி மறையும். எதிர்ம x க்கு எதிர்க்குறியை மீட்க. u ஆல் வகுக்கக் கொசைன் பூச்சியமல்ல.
+>For principal cosine the sine is u. A negative cosine requires the supplementary angle. For tangent normalise the adjacent and opposite sides by the hypotenuse.|முதன்மை கொசைன் கோணத்தின் சைன் u. எதிர்ம கொசைனுக்கு மிகைநிரப்புக் கோணம் தேவை. டானுக்கு அடுத்துள்ள, எதிரிலுள்ள பக்கங்களைக் கர்ணத்தால் வகுக்க.
+=1^2+x^2=(\sqrt{1+x^2})^2
++The triangle has sides three, four and five.|முக்கோணப் பக்கங்கள் மூன்று, நான்கு, ஐந்து.
+=\tan^{-1}\dfrac34=\sin^{-1}\dfrac35
+
+FT10 triples 159-160 176-177 20
+Triple angles|மும்மடங்குக் கோணங்கள்
+For real x, tripling must keep the angle inside the principal range.|மெய் x க்கு மும்மடங்குக் கோணம் முதன்மை வீச்சகத்திலேயே இருக்க வேண்டும்.
+=3\sin^{-1}x=\sin^{-1}(3x-4x^3);;|x|\le\dfrac12
+=3\cos^{-1}x=\cos^{-1}(4x^3-3x);;\dfrac12\le x\le1
+!Use the triple-angle identities and invert only after checking the bounds.|மும்மடங்குக் கோண முற்றொருமைகளைப் பயன்படுத்தி வரம்புகளைச் சரிபார்த்த பின்பே நேர்மாறு எடுக்க.
+>Take u and v as the principal sine and cosine angles respectively. Expand each triple as a double plus a single angle.|முதன்மை சைன், கொசைன் கோணங்கள் முறையே u, v என்க. மும்மடங்கை இருமடங்குடனான கூட்டலாக விரிக்க.
+=\sin3u=2x(1-x^2)+(1-2x^2)x;;\cos3v=(2x^2-1)x-2x(1-x^2)
+>Divide the sine range by three to bound u and the cosine range by three to bound v. Applying the increasing sine and decreasing cosine gives the two stated restrictions.|சைன் வீச்சகத்தை மூன்றால் வகுத்து u இன் வரம்பையும் கொசைன் வீச்சகத்தை மூன்றால் வகுத்து v இன் வரம்பையும் பெறுக. ஏறும் சைன், இறங்கும் கொசைன் மூலம் கூற்றின் கட்டுப்பாடுகள் கிடைக்கும்.
++The upper sine endpoint is included.|சைன் மேல் முனை அடங்கும்.
+=3\sin^{-1}\dfrac12=\sin^{-1}1=\dfrac\pi2

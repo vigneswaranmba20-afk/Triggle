@@ -325,7 +325,7 @@ function queueFormulaLayout(){
   if(formulaFrame)return;
   formulaFrame=requestAnimationFrame(()=>{
     formulaFrame=0;
-    if (root.dataset.route?.startsWith('library-2/')) window.ChapterTwoLibrary?.layoutMath();
+    if (/^library-[2-6]\//.test(root.dataset.route)) window.ChapterTwoLibrary?.layoutMath();
     const chapterOneQuestion=/^g12-ch1-(?:ex1\.|example-1\.)/.test(root.dataset.route);
     const formulas=root.querySelectorAll(chapterOneQuestion||root.dataset.route?.includes('-example-') ? '.formula, .formula-inline' : '.formula, .infinity-panel .formula-inline, .glee-paper .formula-inline');
     const changes=[];
@@ -685,6 +685,7 @@ function renderExerciseChapter(ch){
   mark.innerHTML=window.TriggleGlyph?.chapter("g12-ch"+ch)||EQUATION_ICON;
   title.append(mark,el('h1',chapterTitles[ch][lang]));
   wrap.append(title);
+  if(window.GoldBooks?.[ch])return wrap;
   const exCount=questions.filter(q=>chapterOf(q)===ch&&q.kind==='textbook-example').length;
   if(exCount){
     const sections=el('div','','section-links hub-tiles');

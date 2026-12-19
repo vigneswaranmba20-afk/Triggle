@@ -1,0 +1,233 @@
+D1FT circle 173-174 191-192 1 circle
+Circle, centre and radius|வட்டம், மையம், ஆரம்
+A circle is the locus of points P in a plane at a fixed positive distance r from the centre C with coordinates h, k.|ஒரு தளத்தில் h, k ஆயங்களுள்ள மையம் C இலிருந்து மாறாத நேர்மத் தொலைவு r இல் அமையும் புள்ளிகள் P இன் நியமப்பாதை வட்டம்.
+=(x-h)^2+(y-k)^2=r^2
+In the general form g, f and c are real constants. A zero squared radius gives a single point and a negative value gives no real points.|பொது வடிவில் g, f, c மெய் மாறிலிகள். ஆரத்தின் வர்க்கம் பூச்சியமெனில் ஒரு புள்ளி. எதிர்மமெனில் மெய்ப் புள்ளிகள் இல்லை.
+=S=x^2+y^2+2gx+2fy+c=0;;C=(-g,-f),\quad r=\sqrt{g^2+f^2-c}
+!Square the distance formula and complete both squares to pass between forms.|தொலைவுச் சூத்திரத்தை வர்க்கப்படுத்தி இரு முழு வர்க்கங்களையும் அமைக்க.
+>The horizontal and vertical differences form perpendicular sides of a right triangle. Their squared sum is the squared distance.|கிடை, செங்குத்து வித்தியாசங்கள் செங்கோண முக்கோணத்தின் செங்குத்துப் பக்கங்கள். அவற்றின் வர்க்கக் கூடுதல் தொலைவின் வர்க்கம்.
+=S=(x+g)^2+(y+f)^2;;{}-(g^2+f^2-c)
+>Matching the signs in the brackets locates the centre. Take only the positive square root for a genuine radius.|அடைப்புகளின் குறிகளிலிருந்து மையத்தைக் காண்க. உண்மையான ஆரத்துக்கு நேர்ம வர்க்கமூலம் மட்டும் எடுக்க.
++The point P is three units right and four above the centre.|P மையத்திலிருந்து வலப்புறம் மூன்று, மேலே நான்கு அலகுகளில் உள்ளது.
+=C=(1,1),\quad P=(4,5);;r=\sqrt{3^2+4^2}=5
+
+FT1 pencil 175 192-193 2
+Circles through a common chord|பொது நாண் வழிச் செல்லும் வட்டங்கள்
+Let S be the monic circle expression and L a line expression with l and m not both zero. For real λ this family retains both common intersections, even algebraically over complex coordinates.|S வட்டக் கோவை, L நேர்க்கோட்டுக் கோவை என்க. l, m இரண்டும் ஒருசேரப் பூச்சியமல்ல. மெய் λ க்கு இக்குடும்பம் பொதுவான இரு வெட்டுப்புள்ளிகளையும் காக்கும். கலப்பெண் ஆயங்களிலும் இயற்கணிதத் தொடர்பு பொருந்தும்.
+=S=x^2+y^2+2gx+2fy+c;;L=lx+my+n;;S+\lambda L=0
+!At a common point both terms vanish. The quadratic part stays unchanged.|பொதுப்புள்ளியில் இரு உறுப்புகளும் பூச்சியம். இருபடிப் பகுதி மாறாது.
+>Adding a linear expression changes only centre and radius data. For another monic circle through two distinct common points, subtract S. The difference is linear and vanishes at both points.|நேரிய கோவை சேர்த்தால் மையம், ஆரம் சார்ந்த தரவுகளே மாறும். இரு வெவ்வேறு பொதுப்புள்ளிகள் வழிச் செல்லும் மற்றொரு வட்டத்திலிருந்து S ஐக் கழிக்க. வித்தியாசம் நேரியதாகி இரு புள்ளிகளிலும் பூச்சியமாகும்.
+=L=0\implies S+\lambda L=S
+>That difference is zero or a multiple of L. For coincident contacts require common tangency. Check for a positive squared radius before drawing a real circle.|வித்தியாசம் பூச்சியம் அல்லது L இன் மடங்கு. வெட்டுப்புள்ளிகள் ஒன்றானால் பொதுத் தொடுதலும் தேவை. மெய் வட்டம் வரைய ஆர வர்க்கம் நேர்மமா எனச் சோதிக்க.
++Adding a multiple of y preserves both endpoints on the horizontal axis.|y இன் மடங்கைக் கூட்டினாலும் கிடை அச்சிலுள்ள இரு முனைகளும் மாறா.
+=x^2+y^2-4+2y=0;;y=0\implies x=\pm2
+
+FT2 diameter 176 193 4
+Circle on a diameter|விட்டத்தை அடிப்படையாகக் கொண்ட வட்டம்
+For distinct endpoints A and B with subscripts one and two, the circle on AB as diameter consists of points P with perpendicular displacements to the endpoints, together with A and B.|ஒன்று, இரண்டு குறியீடுகள் கொண்ட வெவ்வேறு முனைகள் A, B என்க. AB விட்டமுள்ள வட்டத்தில் முனைகளுக்கான இடப்பெயர்ச்சிகள் செங்குத்தாக உள்ள புள்ளிகள் P உடன் A, B உம் அடங்கும்.
+=(x-x_1)(x-x_2);;+ (y-y_1)(y-y_2)=0
+!The dot product vanishes by the right angle in a semicircle. The converse gives the locus.|அரைவட்டக் கோணம் செங்கோணம் என்பதால் புள்ளிப் பெருக்கல் பூச்சியம். மறுதலை நியமப்பாதையைத் தரும்.
+>Let M be the midpoint. Write the two displacement vectors as a common part plus or minus half the diameter vector.|நடுப்புள்ளி M என்க. இரு இடப்பெயர்ச்சிகளையும் பொதுப் பகுதியுடன் அரை விட்ட வெக்டரைக் கூட்டியும் கழித்தும் எழுதுக.
+=\overrightarrow{PA}\cdot\overrightarrow{PB}=PM^2-MA^2
+>Zero therefore means exactly that P has the radius MA, including the endpoints where the angle argument alone is undefined.|ஆகப் பூச்சியம் எனில் P இன் மையத் தொலைவு MA. கோணம் வரையறுக்கப்படாத முனைகளும் இதில் அடங்கும்.
++The centre is the midpoint of the two intercepts.|இரு முனைகளின் நடுப்புள்ளியே மையம்.
+=A=(0,0),\quad B=(4,0);;(x-2)^2+y^2=4
+
+FT3 position 176-177 194 5
+Inside, on or outside|உள்ளே, வட்டத்தின் மீது அல்லது வெளியே
+For a real circle of centre C and positive radius r evaluate its normalised expression S at P. Negative, zero and positive mean inside, on and outside respectively.|மையம் C, நேர்ம ஆரம் r கொண்ட வட்டத்தின் சீராக்கிய கோவை S ஐ P இல் மதிப்பிடுக. எதிர்மம், பூச்சியம், நேர்மம் எனில் முறையே உள்ளே, வட்டத்தின் மீது, வெளியே.
+=S(P)=CP^2-r^2
+!Factor the difference of squares. The sum of lengths is positive.|வர்க்க வித்தியாசத்தைக் காரணிப்படுத்துக. நீளங்களின் கூடுதல் நேர்மம்.
+>Complete the squares first. If the original quadratic has a negative leading coefficient divide by it before testing the sign.|முதலில் முழு வர்க்கமாக்குக. தலைமைக் கெழு எதிர்மமெனில் குறியைச் சோதிக்குமுன் அதனால் வகுக்க.
+=S(P)=(CP-r)(CP+r)
+>The second factor cannot change the sign. Compare the first distance directly with the radius.|இரண்டாம் காரணி குறியை மாற்றாது. முதல் தொலைவை ஆரத்துடன் நேரடியாக ஒப்பிடுக.
++At the centre the result is strictly negative.|மையத்தில் மதிப்பு கண்டிப்பாக எதிர்மம்.
+=r=3,\quad S(C)=0-9=-9
+
+DFT tangents 179-180 196-197 11
+Tangent and normal to a circle|வட்டத்தின் தொடுகோடும் செங்கோடும்
+The tangent is the limiting secant at contact P with coordinates u, v. The normal passes through P perpendicular to the tangent. For centre C and radius r write X and Y for coordinates relative to C.|u, v ஆயமுள்ள தொடுபுள்ளி P இல் வெட்டுக்கோட்டின் எல்லை நிலை தொடுகோடு. P வழியே அதற்குச் செங்குத்தானது செங்கோடு. மையம் C, ஆரம் r எனில் மையம் சார்ந்த ஆயங்கள் X, Y என்க.
+=C=(-g,-f),\quad X=x+g,\quad Y=y+f
+The tangent is followed by the normal. Use the contact angle θ in the second pair.|முதலில் தொடுகோடு, அடுத்து செங்கோடு. இரண்டாம் சோடியில் தொடுபுள்ளிக் கோணம் θ பயன்படுத்துக.
+=X(u+g)+Y(v+f)=r^2;;X(v+f)-Y(u+g)=0
+=X\cos\theta+Y\sin\theta=r;;X\sin\theta-Y\cos\theta=0
+!The contact radius is normal. Take its dot product with displacement along the tangent, and test parallelism for the normal.|தொடுபுள்ளி ஆரம் செங்குத்தானது. தொடுகோட்டு இடப்பெயர்ச்சியுடன் புள்ளிப் பெருக்கல் எடுக்க. செங்கோட்டுக்கு இணைத் தன்மையைச் சோதிக்க.
+>A line at distance r meets the circle only at the perpendicular foot. Subtract the contact vector from the moving vector before taking the dot product.|r தொலைவிலுள்ள கோடு செங்குத்து அடியில் மட்டுமே வட்டத்தைச் சந்திக்கும். புள்ளிப் பெருக்கலுக்கு முன் நகரும் வெக்டரிலிருந்து தொடுபுள்ளி வெக்டரைக் கழிக்க.
+=(u+g)^2+(v+f)^2=r^2;;(u+g,v+f)=r(\cos\theta,\sin\theta)
+>Expansion gives the tangent. Setting the two-coordinate determinant to zero gives the normal without dividing by a possibly zero coordinate.|விரிக்கத் தொடுகோடு கிடைக்கும். இரு ஆயங்களின் அணிக்கோவையைப் பூச்சியமாக்கினால் பூச்சியத்தால் வகுக்காமல் செங்கோடு கிடைக்கும்.
++At the rightmost point the tangent is vertical.|வலக்கோடிப் புள்ளியில் தொடுகோடு செங்குத்தாகும்.
+=C=(0,0),\ P=(3,0)\implies x=3,\ y=0
+
+FT4 outside 181 198 12
+Tangents from an exterior point|வெளிப்புள்ளியிலிருந்து தொடுகோடுகள்
+From P outside a circle of centre O and radius a there are exactly two real tangents. Each has contact point T and the same length.|மையம் O, ஆரம் a கொண்ட வட்டத்தின் வெளிப்புள்ளி P இலிருந்து சரியாக இரு மெய்த் தொடுகோடுகள் உள்ளன. அவற்றின் தொடுபுள்ளி T எனில் நீளங்கள் சமம்.
+=OP>a>0,\quad PT=\sqrt{OP^2-a^2}
+!Intersect the given circle with the circle on diameter OP. At each intersection radius and tangent are perpendicular.|OP விட்டமுள்ள வட்டத்தால் கொடுத்த வட்டத்தை வெட்டுக. ஒவ்வொரு வெட்டிலும் ஆரமும் தொடுகோடும் செங்குத்து.
+>Choose the horizontal axis along OP and write d for its length. A right angle at T gives a dot product of zero.|OP ஐக் கிடை அச்சாகவும் அதன் நீளத்தை d எனவும் கொள்க. T இல் செங்கோணம் என்பதால் புள்ளிப் பெருக்கல் பூச்சியம்.
+=x^2+y^2=a^2,\quad x(x-d)+y^2=0;;x=\dfrac{a^2}d,\quad y=\pm\sqrt{a^2-x^2}
+>Since d exceeds a the two heights are distinct. Each contact gives one line. Pythagoras gives their common length.|d ஆனது a ஐ விடப் பெரியதால் இரு உயரங்கள் வேறு. ஒவ்வொரு தொடுபுள்ளியும் ஒரு கோட்டைத் தரும். பிதாகரஸ் விதியால் சம நீளம் கிடைக்கும்.
++An exterior point five units away gives length four.|ஐந்து அலகுத் தொலைவிலுள்ள வெளிப்புள்ளிக்கு நீளம் நான்கு.
+=OP=5,\ a=3\implies PT=4
+
+D2F conic 182-183 200-201 16
+Focus, directrix and eccentricity|குவியம், இயக்குவரை, மையத்தொலைத் தகவு
+A conic is the locus of points P whose distance from a fixed focus F is a constant positive multiple e of the perpendicular distance to a fixed line not containing F. The line is the directrix and e the eccentricity.|நிலையான குவியம் F இலிருந்து P இன் தொலைவு, F வழிச் செல்லாத நிலையான கோட்டுக்கான செங்குத்துத் தொலைவின் மாறாத நேர்ம மடங்கு e ஆக உள்ள நியமப்பாதை கூம்பு வளைவு. கோடு இயக்குவரை. e மையத்தொலைத் தகவு.
+=PF=e\,d(P,L)
+For a line with normal components l and m, not both zero, and constant n, use absolute distance. Compare e with one for ellipse, parabola or hyperbola in increasing order.|செங்குத்துக் கெழுக்கள் l, m இரண்டும் ஒருசேரப் பூச்சியமற்ற கோட்டில் மாறிலி n என்க. தொலைவுக்கு மட்டு எடுக்க. e ஒன்றைவிடக் குறைவு, சமம், அதிகம் எனில் முறையே நீள்வட்டம், பரவளையம், அதிபரவளையம்.
+=L:\ lx+my+n=0;;d(P,L)=\dfrac{|lx+my+n|}{\sqrt{l^2+m^2}}
++Equal distances identify a parabola.|சமத் தொலைவுகள் பரவளையத்தைக் குறிக்கும்.
+=PF=d(P,L)=3\implies e=1
+
+D3FT parabola 183-185 201-203 14 parabola
+Parabola and focal chord|பரவளையமும் குவிய நாணும்
+A parabola has eccentricity one. Its axis passes through the focus F perpendicular to the directrix L. The vertex is where the curve meets the axis. A chord through F is focal. The perpendicular focal chord is the latus rectum.|பரவளையத்தின் மையத்தொலைத் தகவு ஒன்று. குவியம் F வழியே இயக்குவரை L க்குச் செங்குத்தாகச் செல்வது அச்சு. அச்சிலுள்ள வளைவின் புள்ளி முனை. F வழிச் செல்லும் நாண் குவிநாண். அச்சுக்குச் செங்குத்தான குவிநாண் செவ்வகலம்.
+=y^2=4ax,\quad F=(a,0),\quad L:\ x=-a
+Here a is the positive vertex-to-focus distance. Reflect x to open left, interchange coordinates to open up, then reflect y to open down. Use coordinates relative to the vertex for translations.|a என்பது முனைக்கும் குவியத்துக்கும் உள்ள நேர்மத் தொலைவு. இடப்புறம் திறக்க x குறியை மாற்றுக. மேலே திறக்க ஆயங்களை மாற்றுக. பின் கீழே திறக்க y குறியை மாற்றுக. இடப்பெயர்ச்சிக்கு முனையை ஆதியாக்குக.
+!Equate squared distances and simplify. Set x equal to a for the latus rectum.|தொலைவுகளின் வர்க்கங்களைச் சமப்படுத்திச் சுருக்குக. செவ்வகலத்துக்கு x இடத்தில் a எடுக்க.
+>With vertex at the origin the focus and the foot on the directrix are equally far on opposite sides.|முனை ஆதியில் எனில் குவியமும் இயக்குவரையிலுள்ள செங்குத்து அடியும் எதிர்ப்புறங்களில் சமத் தொலைவில் இருக்கும்.
+=(x-a)^2+y^2=(x+a)^2;;y^2=4ax,\quad y=\pm2a
+>Both distances are nonnegative so squaring introduces no extra points. Subtract the two heights to get length four times a.|இரு தொலைவுகளும் எதிரற்றவை என்பதால் வர்க்கமாக்குவது மிகைப் புள்ளிகளைத் தராது. உயரங்களைக் கழித்தால் a இன் நான்கு மடங்கு கிடைக்கும்.
++The focus lies two units from the vertex.|முனையிலிருந்து குவியம் இரண்டு அலகுகளில் உள்ளது.
+=y^2=8x\implies F=(2,0),\quad L:\ x=-2
+
+D4FT5 ellipse 186-188 204-206 20 ellipse
+Ellipse and focal sum|நீள்வட்டமும் குவியத் தொலைவுகளின் கூடுதலும்
+For an ellipse the major and minor axes have lengths twice a and twice b, with a greater than b. From every point the distances to its two foci sum to the major axis length.|நீள்வட்டத்தின் நெட்டச்சு, குற்றச்சு நீளங்கள் முறையே a, b இன் இருமடங்குகள். a ஆனது b ஐ விடப் பெரியது. ஒவ்வொரு புள்ளியிலிருந்தும் இரு குவியத் தொலைவுகளின் கூடுதல் நெட்டச்சின் நீளம்.
+=\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1,\quad a>b>0;;PF_1+PF_2=2a
+The centre is the origin. With focal distance c from the centre, eccentricity e, foci F and matching directrices L, interchange x and y for a vertical major axis.|மையம் ஆதி. மையத்திலிருந்து குவியத் தொலைவு c, மையத்தொலைத் தகவு e, குவியங்கள் F, உரிய இயக்குவரைகள் L. செங்குத்துப் நெட்டச்சுக்கு x, y ஐ மாற்றுக.
+=c^2=a^2-b^2,\quad e=\dfrac ca;;F=(\pm c,0),\quad L:\ x=\pm\dfrac ae
+!Multiply the two directrix distances by e and add. The terms involving x cancel.|இரு இயக்குவரைத் தொலைவுகளையும் e ஆல் பெருக்கிக் கூட்டுக. x உள்ள உறுப்புகள் நீங்கும்.
+>The curve lies between the vertices in horizontal extent. Since e is less than one, the right directrix lies beyond the right vertex and similarly on the left.|கிடைத் திசையில் வளைவு முனைகளுக்கு இடையே இருக்கும். e ஒன்றைவிடக் குறைவதால் இரு இயக்குவரைகளும் அந்தந்த முனைகளுக்கு வெளியே இருக்கும்.
+=|x|\le a<\dfrac ae;;PF_1=a-ex,\quad PF_2=a+ex
+>Adding gives the claimed constant. At either focus abscissa the two heights give the latus rectum length below.|கூட்டினால் மாறாத நீளம் கிடைக்கும். குவியத்தின் கிடை ஆயத்தில் இரு உயரங்களால் கீழுள்ள செவ்வகல நீளம் கிடைக்கும்.
+=x=c\implies y=\pm\dfrac{b^2}a,\quad \ell=\dfrac{2b^2}a
++At the minor vertex each focus is five units away.|குற்றச்சு முனையில் ஒவ்வொரு குவியமும் ஐந்து அலகுத் தொலைவில் உள்ளது.
+=a=5,\quad b=3,\quad c=4;;P=(0,3)\implies PF_1+PF_2=10
+
+FT focal-equation 186-190 204-208 23
+From directrix to standard equation|இயக்குவரையிலிருந்து திட்டச் சமன்பாடு
+Take the centre as origin and positive a as horizontal semiaxis. With focus at ae and directrix at the horizontal coordinate a divided by e, eccentricity e determines the sign. The vertical semiaxis b is positive.|மையம் ஆதி, கிடை அரையச்சு நேர்ம a என்க. குவியத்தின் கிடை ஆயம் ae. இயக்குவரையின் கிடை ஆயம் a ஐ e ஆல் வகுத்தது. மையத்தொலைத் தகவு e குறியைத் தீர்மானிக்கும். செங்குத்து அரையச்சு b நேர்மம்.
+=F=(ae,0),\quad L:\ x=\dfrac ae;;b^2=a^2|1-e^2|,\quad e>0,\ e\ne1
+=\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\quad(0<e<1);;\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\quad(e>1)
+!Equate squared focal distance to squared scaled line distance. Cancel the linear terms and divide by the nonzero constant.|குவியத் தொலைவு வர்க்கத்தையும் விகிதப்படி மாற்றிய கோட்டுத் தொலைவு வர்க்கத்தையும் சமமாக்குக. நேரிய உறுப்புகளை நீக்கிப் பூச்சியமற்ற மாறிலியால் வகுக்க.
+>Use absolute distance to include both hyperbola branches. On squaring the same mixed term appears on both sides.|இரு அதிபரவளையக் கிளைகளும் அடங்கத் தொலைவுக்கு மட்டு எடுக்க. வர்க்கமாக்க இருபுறமும் ஒரே கலப்பு உறுப்பு கிடைக்கும்.
+=(x-ae)^2+y^2=(ex-a)^2;;(1-e^2)x^2+y^2=a^2(1-e^2)
+>Divide through. For a translated centre h, k replace x and y by their differences from h and k. For a vertical focal axis swap those differences.|முழுவதையும் வகுக்க. நகர்த்திய மையம் h, k எனில் x, y க்குப் பதில் அவற்றிலிருந்து h, k கழித்த வித்தியாசங்களைப் பயன்படுத்துக. செங்குத்துக் குவிய அச்சுக்கு வித்தியாசங்களை இடமாற்றுக.
++A focus five units from the centre lies beyond a vertex three units away.|மையத்திலிருந்து ஐந்து அலகுத் தொலைவிலுள்ள குவியம் மூன்று அலகுத் தொலைவிலுள்ள முனைக்கு அப்பால் உள்ளது.
+=ae=5,\quad a=3\implies e=\dfrac53,\ b=4
+
+D5FT hyperbola 189-191 207-209 25 hyperbola
+Hyperbola and asymptotes|அதிபரவளையமும் அணுகுகோடுகளும்
+A hyperbola has eccentricity greater than one. Its transverse and conjugate axes have lengths twice a and twice b. The absolute difference of focal distances is twice a.|அதிபரவளையத்தின் மையத்தொலைத் தகவு ஒன்றைவிடப் பெரியது. குறுக்கச்சு, துணையச்சு நீளங்கள் a, b இன் இருமடங்குகள். குவியத் தொலைவுகளின் வித்தியாசத்தின் மட்டு a இன் இருமடங்கு.
+=\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1,\quad a,b>0;;|PF_1-PF_2|=2a
+The centre is the origin. Write c for each focus distance from it. The positive term picks the transverse axis. Swap coordinates for a vertical axis. The last lines are asymptotes, approached at infinity.|மையம் ஆதி. அதிலிருந்து ஒவ்வொரு குவியத் தொலைவும் c. நேர்ம உறுப்பு குறுக்கச்சைக் காட்டும். செங்குத்து அச்சுக்கு ஆயங்களை மாற்றுக. இறுதிக் கோடுகளை வளைவு முடிவிலியில் அணுகுவதால் அவை அணுகுகோடுகள்.
+=c^2=a^2+b^2,\quad e=\dfrac ca;;F=(\pm c,0),\quad L:\ x=\pm\dfrac ae;;\ell=\dfrac{2b^2}a,\quad y=\pm\dfrac ba x
+!On either branch subtract the directrix distances and multiply by e. The sign swaps across the centre.|ஒவ்வொரு கிளையிலும் இயக்குவரைத் தொலைவுகளைக் கழித்து e ஆல் பெருக்குக. மையத்தைக் கடக்கக் குறி மாறும்.
+>On the right branch x is at least a. Both directrices lie left of it. On the left branch reflection interchanges the foci.|வலக்கிளையில் x குறைந்தது a. இரு இயக்குவரைகளும் அதன் இடப்புறம். இடக்கிளையில் பிரதிபலிப்பு குவியங்களை இடமாற்றும்.
+=PF_1=ex-a,\quad PF_2=ex+a\quad(x\ge a)
+>For the asymptotes rationalise the gap. The denominator grows without bound, so the gap tends to zero. Substitution at a focus abscissa gives the same latus rectum formula as for the ellipse.|அணுகுகோடுகளுக்கான இடைவெளியை விகிதப்படுத்துக. பகுதி வரம்பின்றி வளர்வதால் இடைவெளி பூச்சியத்தை அணுகும். குவியக் கிடை ஆயத்தைப் பிரதியிட நீள்வட்டத்தின் செவ்வகலச் சூத்திரமே கிடைக்கும்.
+=\dfrac ba|x|-|y|=\dfrac{ab}{|x|+\sqrt{x^2-a^2}}
++The right vertex is two and eight units from the foci.|வலது முனையிலிருந்து குவியங்கள் இரண்டு, எட்டு அலகுகளில் உள்ளன.
+=a=3,\quad b=4,\quad c=5;;8-2=6=2a
+
+DFT classify 197-199 215-217 28
+Plane sections and degeneracy|தள வெட்டுகளும் சிதைந்த வடிவங்களும்
+A conic section is the intersection of a plane and a double cone. Away from the apex, a perpendicular cut across the axis gives a circle. A slant cut through one nappe gives an ellipse if bounded, a parabola if parallel to a generator. Cutting both nappes gives a hyperbola.|இரட்டைக் கூம்பைத் தளம் வெட்டுவது கூம்பு வெட்டுமுகம். உச்சி வழிச் செல்லாமல் அச்சுக்குச் செங்குத்தாக வெட்டினால் வட்டம். ஒரு பகுதியை மட்டும் சாய்வாக வெட்டும்போது மூடிய வளைவு நீள்வட்டம், ஆக்கிக்கு இணையான வெட்டு பரவளையம். இரு பகுதிகளையும் வெட்டினால் அதிபரவளையம்.
+=Ax^2+Bxy+Cy^2+Dx+Ey+F=0;;\Delta=B^2-4AC
+For real coefficients with a quadratic term, negative, zero and positive Δ indicate ellipse, parabola and hyperbola types before degeneracy checks. For a circle also require equal squared coefficients and no mixed term.|இருபடி உறுப்பு கொண்ட மெய்க்கெழுக்களுக்கு Δ எதிர்மம், பூச்சியம், நேர்மம் எனில் முறையே நீள்வட்டம், பரவளையம், அதிபரவளைய வகைகள். சிதைவைச் சோதிக்க வேண்டும். வட்டத்துக்கு வர்க்க உறுப்புகளின் கெழுக்கள் சமம், கலப்பு உறுப்பு இல்லை.
+!Rotate to eliminate the mixed term. The product of the new squared-term coefficients is negative Δ divided by four. Complete squares.|கலப்பு உறுப்பை நீக்க அச்சுகளைச் சுழற்றுக. புதிய வர்க்கக் கெழுக்களின் பெருக்கல் Δ இன் எதிரெண்ணில் நான்கில் ஒரு பங்கு. முழு வர்க்கமாக்குக.
+>The symmetric matrix below has determinant unchanged by orthogonal rotation. Its diagonal form has coefficients of like signs, one zero or opposite signs respectively.|கீழுள்ள சமச்சீர் அணியின் அணிக்கோவை செங்குத்துச் சுழற்சியில் மாறாது. மூலைவிட்ட வடிவில் கெழுக்கள் முறையே ஒரே குறி, ஒன்று பூச்சியம் அல்லது எதிர்க்குறிகள்.
+=\begin{vmatrix}A&\dfrac B2\\\dfrac B2&C\end{vmatrix}=-\dfrac{\Delta}{4}
+>With one square left, a linear term in the other coordinate is essential for a parabola. Otherwise there may be parallel lines, one repeated line or no point. Through the apex expect a point or lines.|ஒரு வர்க்கம் மட்டும் எஞ்சினால் பரவளையத்துக்கு மற்ற ஆயத்தில் நேரிய உறுப்பு அவசியம். இல்லையேல் இணைக் கோடுகள், இரட்டைக் கோடு அல்லது வெற்றுக்கணம் கிடைக்கலாம். உச்சி வழியே புள்ளி அல்லது கோடுகள் கிடைக்கும்.
++Check the right side before naming the curve. The following give a point, no real point, a repeated axis and two crossing lines.|வலப்புறத்தைச் சோதிக்க. கீழே முறையே புள்ளி, மெய்ப் புள்ளியின்மை, இரட்டை அச்சு, வெட்டும் இரு கோடுகள் கிடைக்கும்.
+=x^2+y^2=0,\quad x^2+y^2=-1;;x^2=0,\quad x^2-y^2=0
+
+DFT parameters 199-200 217-219 29
+Parametric coordinates|துணையலகு ஆயங்கள்
+A parameter determines both coordinates of a moving point. In order these are the circle, right-opening parabola, horizontal ellipse and horizontal hyperbola centred or based at the origin. Lengths a and b are positive.|ஒரு நகரும் புள்ளியின் இரு ஆயங்களையும் துணையலகு தீர்மானிக்கும். வரிசையாக ஆதியை மையமாகவோ முனையாகவோ கொண்ட வட்டம், வலப்புறப் பரவளையம், கிடை நீள்வட்டம், கிடை அதிபரவளையம் தரப்பட்டுள்ளன. a, b நேர்ம நீளங்கள்.
+=(a\cos\theta,a\sin\theta);;(at^2,2at),\quad t\in\mathbb R;;(a\cos\theta,b\sin\theta);;(a\sec\theta,b\tan\theta)
+Use a full turn for the circle and ellipse. For the hyperbola use the interval below. The parameter need not be the polar angle.|வட்டம், நீள்வட்டத்துக்கு முழுச்சுற்று எடுக்க. அதிபரவளையத்துக்குக் கீழுள்ள இடைவெளியை எடுக்க. துணையலகு துருவக் கோணமாக வேண்டியதில்லை.
+=-\pi\le\theta\le\pi,\quad\theta\ne\pm\dfrac\pi2
+!Substitution gives the Pythagorean identities for the central curves and direct equality for the parabola.|பிரதியீட்டால் மைய வளைவுகளுக்கு முக்கோணவியல் முற்றொருமைகளும் பரவளையத்துக்கு நேரடிச் சமமும் கிடைக்கும்.
+>Divide by the corresponding axis lengths before squaring. The circle is the equal-axis case.|வர்க்கப்படுத்துமுன் உரிய அரை அச்சு நீளங்களால் வகுக்க. இரண்டும் சமமானால் வட்டம்.
+=\cos^2\theta+\sin^2\theta=1;;\sec^2\theta-\tan^2\theta=1;;(2at)^2=4a(at^2)
+>For the hyperbola choose the sign of cosine to match x. For the parabola recover t by dividing the height by twice a.|அதிபரவளையத்தில் x இன் குறிக்கேற்ப கொசைனின் குறியைத் தேர்க. பரவளையத்தில் உயரத்தை a இன் இருமடங்கால் வகுத்து t பெறுக.
++At parameter two this point lies on the parabola.|துணையலகு இரண்டில் இப்புள்ளி பரவளையத்தில் அமையும்.
+=a=1,\quad t=2\implies(4,4)
+
+FT6 normals 201-203 220-221 29
+Parabolic normals and their number|பரவளையச் செங்கோடுகளின் எண்ணிக்கை
+For positive a consider the right-opening parabola. At contact u, v the first line is tangent and the second normal. A real point admits at least one and at most three distinct real normals.|நேர்ம a உடைய வலப்புறப் பரவளையத்தில் u, v தொடுபுள்ளி என்க. முதற்கோடு தொடுகோடு, அடுத்தது செங்கோடு. மெய்ப்புள்ளியிலிருந்து குறைந்தது ஒன்று அதிகபட்சம் மூன்று வெவ்வேறு மெய்ச் செங்கோடுகள் உண்டு.
+=y^2=4ax,\quad (u,v)=(at^2,2at)
+=yv=2a(x+u),\quad ty=x+at^2;;v(x-u)+2a(y-v)=0;;y+tx=2at+at^3
+!Insert the point h, k into the normal. The resulting real cubic has at least one real root and at most three.|செங்கோட்டில் h, k ஐப் பிரதியிடுக. கிடைக்கும் மெய் முப்படிக்குக் குறைந்தது ஒன்று அதிகபட்சம் மூன்று மெய் மூலங்கள்.
+>A secant through parameters t and s has direction proportional to their sum and two. Let s approach t. Rotate this limiting direction through a right angle for the normal.|t, s துணையலகுப் புள்ளிகளின் வெட்டுக்கோட்டுத் திசை அவற்றின் கூடுதல், இரண்டு ஆகிய கூறுகளுக்கு விகிதமானது. s ஐ t க்கு அணுகச் செய்க. எல்லைத் திசையைச் செங்கோணம் திருப்பச் செங்கோட்டுத் திசை கிடைக்கும்.
+=(s+t,2)\to 2(t,1),\quad (1,-t)\perp(t,1);;at^3+(2a-h)t-k=0
+>Opposite end signs force a real root. Each distinct t gives a different slope. Repeated roots count only once as lines.|முனைகளில் எதிர்க்குறிகள் என்பதால் மெய் மூலம் உண்டு. வெவ்வேறு t வெவ்வேறு சாய்வுகள் தரும். சம மூலங்களை ஒரே கோடாக எண்ணுக.
++Three parameters give three normals here.|மூன்று துணையலகுகளால் இங்கு மூன்று செங்கோடுகள்.
+=a=1,\ (h,k)=(3,0);;t^3-t=0\implies t=0,\pm1
+
+FT central 203-204 221-222 30
+Ellipse and hyperbola normals|நீள்வட்ட, அதிபரவளையச் செங்கோடுகள்
+For positive semiaxes a and b take ε positive one for the ellipse or negative one for the hyperbola. Let u, v be a point on the curve. The tangent is followed by a division-free normal.|நேர்ம அரையச்சுகள் a, b என்க. நீள்வட்டத்துக்கு ε ஒன்று, அதிபரவளையத்துக்கு எதிர் ஒன்று. u, v வளைவின் புள்ளி. தொடுகோட்டை அடுத்து ஆயங்களால் வகுக்காத செங்கோடு தரப்பட்டுள்ளது.
+=\dfrac{x^2}{a^2}+\varepsilon\dfrac{y^2}{b^2}=1
+=\dfrac{ux}{a^2}+\varepsilon\dfrac{vy}{b^2}=1;;a^2v(x-u)-\varepsilon b^2u(y-v)=0
+For parameter θ substitute the following pair in both lines. Exclude zero cosine in the second case.|இரு கோடுகளிலும் துணையலகு θ க்குக் கீழுள்ள சோடியைப் பிரதியிடுக. இரண்டாவதில் பூச்சிய கொசைனை நீக்குக.
+=(u,v)=(a\cos\theta,b\sin\theta);;(u,v)=(a\sec\theta,b\tan\theta)
+!Subtract the equations at two points. Let the second approach the first. The limiting perpendicular gives the normal.|இரு புள்ளிகளின் சமன்பாடுகளைக் கழிக்க. இரண்டாவதை முதலாவதற்கு அணுகச் செய்க. எல்லைச் செங்குத்து செங்கோட்டைத் தரும்.
+>Let the second point be displaced by h and k. After subtraction the secant direction is perpendicular to the vector below.|இரண்டாம் புள்ளியின் இடப்பெயர்ச்சி h, k என்க. கழித்தபின் வெட்டுக்கோட்டுத் திசை கீழுள்ள வெக்டருக்குச் செங்குத்து.
+=\left(\dfrac{2u+h}{a^2},\varepsilon\dfrac{2v+k}{b^2}\right);;\longrightarrow 2\left(\dfrac u{a^2},\varepsilon\dfrac v{b^2}\right)
+>Take the dot product with displacement for the tangent. For the normal require parallel displacement. No division by u or v is needed at vertices.|தொடுகோட்டுக்கு இடப்பெயர்ச்சியுடன் புள்ளிப் பெருக்கல் எடுக்க. செங்கோட்டுக்கு இணையான இடப்பெயர்ச்சி தேவை. முனைகளில் u அல்லது v ஆல் வகுக்கத் தேவையில்லை.
++Both curves have the same tangent and normal at this vertex.|இம்முனையில் இரு வளைவுகளுக்கும் ஒரே தொடுகோடும் செங்கோடும் உண்டு.
+=(u,v)=(a,0)\implies x=a,\ y=0
+
+FT slope 204-205 222-223 12
+Slope and point of contact|சாய்வும் தொடுபுள்ளியும்
+For a nonvertical tangent with slope m and intercept c use positive lengths a, b. For the origin-centred circle of radius a, ellipse and hyperbola use ε as below. The horizontal semiaxis is a.|செங்குத்தல்லாத தொடுகோட்டின் சாய்வு m, வெட்டுத்துண்டு c. a, b நேர்ம நீளங்கள். ஆதியை மையமாகக் கொண்ட ஆரம் a உடைய வட்டம், நீள்வட்டம், அதிபரவளையத்துக்குக் கீழுள்ள ε பயன்படுத்துக. கிடை அரையச்சு a.
+=y=mx+c,\quad c^2=a^2m^2+\varepsilon b^2;;(u,v)=\left(-\dfrac{a^2m}c,\dfrac{\varepsilon b^2}c\right)
+Use plus for ellipse and circle with b equal to a for the circle. Use minus for hyperbola and require a strictly positive right side. Zero gives an asymptote. For the parabola use the next pair.|நீள்வட்டம், வட்டத்துக்குக் கூட்டல் குறி. வட்டத்தில் b என்பது a. அதிபரவளையத்துக்குக் கழித்தல் குறி, வலப்பக்கம் நேர்மம் தேவை. பூச்சியமானால் அணுகுகோடு. பரவளையத்துக்கு அடுத்த சோடி.
+=y^2=4ax,\quad c=\dfrac am,\quad m\ne0;;(u,v)=\left(\dfrac a{m^2},\dfrac{2a}m\right)
+!Compare the tangent at u, v with the slope equation and impose the curve equation.|u, v இல் தொடுகோட்டைச் சாய்வு வடிவுடன் ஒப்பிட்டு வளைவின் சமன்பாட்டைப் பயன்படுத்துக.
+>Divide the slope equation by nonzero c and compare the coefficients of x and y with the central tangent. Insert those coordinates back into the conic.|சாய்வு வடிவைப் பூச்சியமற்ற c ஆல் வகுத்து x, y கெழுக்களை மைய வளைவின் தொடுகோட்டுடன் ஒப்பிடுக. அவ்வாயங்களை மீண்டும் வளைவில் இடுக.
+=\dfrac u{a^2}=-\dfrac mc,\quad\dfrac{\varepsilon v}{b^2}=\dfrac1c
+>For the parabola divide the parameter tangent by t, so m is its reciprocal. The missing case t equal to zero is the vertical vertex tangent.|பரவளையத்தில் துணையலகுத் தொடுகோட்டை t ஆல் வகுக்க. m அதன் தலைகீழ். விடுபட்ட t பூச்சியத்தில் முனைத் தொடுகோடு செங்குத்தாகும்.
++The contact satisfies the line and parabola.|தொடுபுள்ளி கோட்டையும் பரவளையத்தையும் நிறைவு செய்யும்.
+=a=2,\ m=1\implies y=x+2,\ (u,v)=(2,4)
+
+FT perpendicular 205 223 30
+Perpendicular tangents|செங்குத்துத் தொடுகோடுகள்
+For a pair of perpendicular tangents meeting at h, k, the locus is the directrix for the right-opening parabola and the director circle for the central curves. Use horizontal semiaxis a and vertical semiaxis b. Retain only two actual contacts.|h, k இல் சந்திக்கும் இரு செங்குத்துத் தொடுகோடுகளுக்கு நியமப்பாதை வலப்புறப் பரவளையத்தின் இயக்குவரை அல்லது மைய வளைவுகளின் இயக்குவட்டம். கிடை அரையச்சு a, செங்குத்து அரையச்சு b. இரு உண்மைத் தொடுபுள்ளிகள் அவசியம்.
+=y^2=4ax\implies h=-a;;h^2+k^2=a^2+b^2\quad(e<1);;h^2+k^2=a^2-b^2\quad(e>1)
+Here e is eccentricity. For the hyperbola require a greater than b and exclude asymptotic contacts.|e மையத்தொலைத் தகவு. அதிபரவளையத்துக்கு a ஆனது b ஐ விடப் பெரியதாக வேண்டும். அணுகுகோட்டுத் தொடுதல்களை நீக்குக.
+!Set the product of the two finite tangent slopes to negative one. Check verticals separately.|இரு முடிவுறு தொடுகோட்டுச் சாய்வுகளின் பெருக்கலை எதிர் ஒன்றாக்குக. செங்குத்துக் கோடுகளைத் தனியே சோதிக்க.
+>Put the intercept equal to k minus mh. For the parabola and then the central pair the slope equations are as follows. Choose plus for the ellipse and minus for the hyperbola in the tangent condition.|வெட்டுத்துண்டு k இலிருந்து mh கழித்தது. முதலில் பரவளையம், பின் மைய வளைவுகளுக்கான சாய்வுச் சமன்பாடுகள். தொடு நிபந்தனையில் நீள்வட்டத்துக்குக் கூட்டல், அதிபரவளையத்துக்குக் கழித்தல்.
+=hm^2-km+a=0;;(h^2-a^2)m^2-2hkm+k^2\mp b^2=0
+>Vieta gives the constant term divided by the leading term. At a vertical tangent only an ellipse here has a horizontal partner, giving the four corners of its bounding rectangle.|வியட்டா விதியால் மாறிலியைத் தலைமைக் கெழுவால் வகுக்க. செங்குத்துத் தொடுகோட்டுக்குக் கிடை இணை இங்கு நீள்வட்டத்தில் மட்டும் உண்டு. அவை சூழும் செவ்வகத்தின் நான்கு மூலைகள்.
++The ellipse with semiaxes four and three gives radius five.|நான்கு, மூன்று அரையச்சுகள் கொண்ட நீள்வட்டத்தில் ஆரம் ஐந்து.
+=h^2+k^2=16+9=25
+
+FT contact-count 205 223 30
+How many real contacts?|மெய்த் தொடுபுள்ளிகள் எத்தனை?
+At an external point count distinct real tangency points, excluding asymptotes. For a noncircular ellipse or a hyperbola the normal condition gives at most four contact points. They need not all be real or give different lines.|வெளிப்புள்ளியில் அணுகுகோடுகளை நீக்கி வெவ்வேறு மெய்த் தொடுபுள்ளிகளை எண்ணுக. வட்டமல்லாத நீள்வட்டம் அல்லது அதிபரவளையத்தில் செங்கோட்டு நிபந்தனை அதிகபட்சம் நான்கு புள்ளிகளைத் தரும். அனைத்தும் மெய்யாகவோ வெவ்வேறு கோடுகளாகவோ இருக்க வேண்டியதில்லை.
+=\dfrac{u^2}{a^2}+\varepsilon\dfrac{v^2}{b^2}=1;;\varepsilon=\pm1
+For semiaxes a and b and given point h, k, the contact coordinates u, v must satisfy the following line for tangency or quadratic for normality.|அரையச்சுகள் a, b, கொடுத்த புள்ளி h, k எனில் தொடுபுள்ளி u, v தொடுதலுக்குக் கீழுள்ள கோட்டையும் செங்கோட்டுக்கு இருபடித் தொடர்பையும் நிறைவு செய்ய வேண்டும்.
+=\dfrac{hu}{a^2}+\varepsilon\dfrac{kv}{b^2}=1;;v[a^2h-(a^2-\varepsilon b^2)u]=\varepsilon b^2ku
+!Intersect the line with the conic for at most two tangencies. Eliminate v from the normal condition to obtain degree at most four.|கோட்டைக் கூம்பு வளைவுடன் வெட்ட அதிகபட்சம் இரு தொடுபுள்ளிகள். செங்கோட்டு நிபந்தனையில் v ஐ நீக்க அதிகபட்சம் நான்காம் படி.
+>Call the bracket B. Square and substitute for the square of v. Substitute candidates back to remove extraneous signs.|அடைப்பை B என்க. வர்க்கமாக்கி v இன் வர்க்கத்தைப் பிரதியிடுக. மிகைக் குறிகளை நீக்க மீண்டும் மூலத்தில் சோதிக்க.
+=\varepsilon b^2(1-\dfrac{u^2}{a^2})B^2=b^4k^2u^2
+>If B vanishes, test directly. That value of u is at least a double zero when the right side also vanishes and can supply at most two heights. For a parabola the contact parameter t instead satisfies a quadratic for tangents.|B பூச்சியமானால் நேரடியாகச் சோதிக்க. வலப்பக்கமும் பூச்சியமாகும்போது அந்த u குறைந்தது இரட்டை மூலம். அதிகபட்சம் இரு உயரங்கள் தரும். பரவளையத் தொடுகோட்டுக்குத் துணையலகு t இருபடியை நிறைவு செய்யும்.
+=y^2=4ax\implies at^2-kt+h=0
++An exterior point beyond the major vertex forces zero contact height here. Both vertices give the same normal line.|இங்கு நெட்டச்சு முனைக்கு அப்பாலுள்ள வெளிப்புள்ளிக்குத் தொடு உயரம் பூச்சியம். இரு முனைகளும் ஒரே செங்கோடு தரும்.
+=a=2,\ b=1,\ \varepsilon=1,\ (h,k)=(3,0);;v(12-3u)=0,\quad |u|\le2\implies v=0
+
+FT reflection 210-213 229-232 38
+Reflection at a conic|கூம்பு வளைவில் பிரதிபலிப்பு
+At a smooth contact the incident and reflected rays make equal angles with the normal. An axial beam on a parabola converges at its focus. An ellipse sends one focus to the other. For a hyperbola a ray aimed at one focus reflects away from the other.|சீரான தொடுபுள்ளியில் படுகதிரும் பிரதிபலிப்புக் கதிரும் செங்கோட்டுடன் சம கோணங்கள் அமைக்கும். பரவளையத்தில் அச்சுக்கு இணையான உள்வரும் கதிர்கள் குவியத்தில் கூடும். நீள்வட்டத்தில் ஒரு குவியத்திலிருந்து மற்றதற்குச் செல்லும். அதிபரவளையத்தில் ஒரு குவியத்தை நோக்கிய கதிர் மற்றதிலிருந்து விலகிச் செல்லும்.
+=v=u-2(u\cdot n)n
+Here u, v are the incoming and outgoing unit directions and n is a unit normal.|u, v முறையே வரும், செல்லும் அலகுத் திசைகள். n அலகுச் செங்குத்து வெக்டர்.
+!The tangent preserves the component along it. Reflection reverses the perpendicular component. The focal distance conditions give exactly this equality of tangential components.|தொடுகோட்டுக் கூறு மாறாது. செங்குத்துக் கூறு எதிராகும். குவியத் தொலைவு நிபந்தனைகள் தொடுகோட்டுக் கூறுகளின் சமத்துவத்தைத் தரும்.
+>Along a unit tangent t the instantaneous change of distance from a focus is the projection onto t of the unit vector w pointing from that focus. This follows by differentiating the squared distance.|அலகுத் தொடுதிசை t இல் குவியத் தொலைவின் மாற்ற வீதம் குவியத்திலிருந்து வரும் அலகு வெக்டர் w இன் t மீதான வீழல். தொலைவின் வர்க்கத்தை வகையிட இது கிடைக்கும்.
+=\dfrac{d}{ds}|P-F|=w\cdot t,\quad t=\dfrac{dP}{ds}
+>Here s measures arc length. Differentiate the constant sum for the ellipse or signed difference for one hyperbola branch. Reverse the direction for a ray aimed at a focus. For the parabola use the directrix distance, whose change is the axial projection. In each case both rays have equal tangent projections, so equal lengths force opposite normal components for reflection.|s வில் நீளம். நீள்வட்டத்தில் மாறாத கூடுதலையும் அதிபரவளையக் கிளையில் குறியுடனான வித்தியாசத்தையும் வகையிடுக. குவியத்தை நோக்கும் கதிருக்குத் திசையைத் திருப்புக. பரவளையத்தில் இயக்குவரைத் தொலைவின் மாற்றம் அச்சு வீழலாகும். ஒவ்வொன்றிலும் தொடுகோட்டு வீழல்கள் சமம். சம நீளக் கதிர்களின் செங்குத்துக் கூறுகள் பிரதிபலிப்பில் எதிராகும்.
++At the vertex of a right-opening dish the ray returns along the axis.|வலப்புறம் திறக்கும் தட்டின் முனையில் கதிர் அச்சிலேயே திரும்பும்.
+=u=(-1,0),\ n=(1,0)\implies v=(1,0)

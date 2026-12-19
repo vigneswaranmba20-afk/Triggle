@@ -30,11 +30,17 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
       assert.match(response.headers.get('cache-control'),/no-store/);
     }
     const rows=await (await fetch(base+'questions.json')).json();
-    assert.equal(rows.length,279);
+    assert.equal(rows.length,767);
+    assert.deepEqual([3,4,5,6].map(n=>rows.filter(q=>q.chapter===n).length),[86,110,134,158]);
+    assert.equal(new Set(rows.map(q=>q.id)).size,767);
+    const release=JSON.parse((await (await fetch(base+'release.js')).text()).slice('window.G12Release='.length,-1));
+    assert.deepEqual(release.public,[1,2,3,4,5,6]);
+    assert.deepEqual(release.reviewed,rows.filter(q=>q.chapter<=2).map(q=>q.id).sort());
+    assert.deepEqual(release.ownerReleased,rows.filter(q=>q.chapter>=3).map(q=>q.id).sort());
     assert.equal(rows.filter(q=>q.chapter===1).length,131);
     assert.equal(rows.filter(q=>q.chapter===2).length,148);
     assert.equal((await fetch(base+'revision/g12-ch2.json')).status,200);
-    for(const src of new Set(rows.filter(q=>q.chapter===2 && q.figure).map(q=>q.figure.src))){
+    for(const src of new Set(rows.filter(q=>q.figure).map(q=>q.figure.src))){
       assert.equal((await fetch(base+src)).status,200,src);
     }
     for(let n=3;n<=12;n++)assert.equal((await fetch(base+'revision/g12-ch'+n+'.json')).status,404);
@@ -61,7 +67,7 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
     });
     await page.goto(base);
     await page.locator('.chapter-hub-card').first().waitFor();
-    assert.equal(await page.locator('.chapter-hub-card .g12-locked').count(),10);
+    assert.equal(await page.locator('.chapter-hub-card .g12-locked').count(),6);
     async function assertNoReview() {
       assert.equal(await page.locator('.g12-reviewed').count(),0);
       assert.doesNotMatch(await page.locator('body').innerText(),/Teacher reviewed|ஆசிரியர் சரிபார்த்தது/i);
@@ -189,8 +195,9 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
       const cache=await caches.open(names.find(n=>n.startsWith('samacheer-g12-preview-')));
       const rows=await (await cache.match('/site/g12-preview/questions.json')).json();
       return !names.includes('samacheer-g12-preview-legacy') && names.includes('junior-sentinel') &&
-        rows.length===279 && rows.filter(q=>q.chapter===1).length===131 &&
-        rows.filter(q=>q.chapter===2).length===148 && !(await cache.keys()).some(r=>r.url.includes('/teacher/'));
+        rows.length===767 && rows.filter(q=>q.chapter===1).length===131 &&
+        rows.filter(q=>q.chapter===2).length===148 &&
+        [86,110,134,158].every((count,i)=>rows.filter(q=>q.chapter===i+3).length===count) && !(await cache.keys()).some(r=>r.url.includes('/teacher/'));
     }));
     await context.setOffline(true);
     await page.reload();
@@ -199,7 +206,7 @@ export async function verifyReview({worker,root,serve,browser,shots,secret,study
     await page.reload();
     await page.locator('main[data-route="chapter-2"] .chapter-block').waitFor();
     assert.deepEqual(errors,[]);
-    console.log('PASS bilingual teacher review, offline, session revocation, protected assets and '+rows.length+' approved records');
+    console.log('PASS bilingual teacher review, offline, session revocation, protected assets and '+rows.length+' public records');
     await context.close();
   }finally{await host.close()}
 }

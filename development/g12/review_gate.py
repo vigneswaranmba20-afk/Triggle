@@ -44,9 +44,18 @@ def partition(out, rows):
         if not current or current != approved:
             changed = sorted(k for k in current.keys() | approved.keys() if current.get(k) != approved.get(k))
             raise ValueError(f'Teacher re-review required for chapter {n}: {changed}')
+    solutions = load_data(out)
+    pairs = json.loads(subprocess.check_output([
+        'node', '-e', 'global.window={};require(process.argv[1]);process.stdout.write(JSON.stringify(window.SocratesGrade12Practice||{}))',
+        str(out / 'independent-practice.js')]))
+    from gold.release import CHAPTERS, authorize, install, textbook_holds
+    owner_ids = authorize(out, rows, solutions, pairs)
+    certified = public.copy()
+    public = sorted(set(certified).union(CHAPTERS))
     released = [q for q in rows if q['chapter'] in public]
     ids = {q['id'] for q in released}
-    config = {'public': public, 'reviewed': sorted(ids),
+    config = {'public': public, 'reviewed': sorted(q['id'] for q in rows if q['chapter'] in certified),
+              'ownerReleased': sorted(owner_ids),
               'counts': {n: sum(q['chapter'] == n and q.get('kind') != 'textbook-example'
                                 for q in rows) for n in range(1, 13)}}
     teacher = out / 'teacher'
@@ -105,9 +114,9 @@ def partition(out, rows):
         origami.css origami.js ver-glyph.js jade.css jade.js infinity.css infinity.js socrates-study.css
         socrates-study.js revision/index.html revision/flow.js revision/notebook.js
         revision/revision.css revision/revision.js revision/g12.json""".split())
-    # The student library is available only with public Chapters 1 and 2. The separate
+    # Only the student tree receives the reference libraries. The separate
     # authenticated review tree keeps the original concept lab entry points.
-    if 1 in public or 2 in public:
+    if public:
         shutil.copyfile(HERE / 'library.css', out / 'library.css')
         keep.add('library.css')
         entry = out / 'index.html'
@@ -124,11 +133,15 @@ def partition(out, rows):
                 keep.add(asset)
             html = html.replace('</head>', '<link rel="stylesheet" href="library-ch2.css"></head>')
             scripts += '<script src="library-ch2-data.js"></script><script src="library-ch2.js"></script>'
+        if 2 not in certified:
+            raise ValueError('Gold requires the approved Chapter 2 renderer and styles')
+        scripts += install(out, released, keep)
+        html = html.replace('</head>', '<link rel="stylesheet" href="gold.css"></head>')
         entry.write_text(html.replace('<script src="reader.js">', scripts + '<script src="reader.js">'))
     if eureka_ready:
         keep.update(eureka_assets)
     keep.update(q['figure']['src'] for q in released if q.get('figure'))
-    keep.update(f'revision/g12-ch{n}.json' for n in public)
+    keep.update(f'revision/g12-ch{n}.json' for n in certified)
     # Inline worked lessons are private too. Match explicit function
     # boundaries so a renamed renderer stops the release for inspection.
     def omit(filename, start, end):
@@ -145,10 +158,6 @@ def partition(out, rows):
     source = study.read_text()
     choices = source[source.index('  function choiceBody('):source.index('  window.TriggleStudy=')]
     study.write_text('(()=>{\n' + choices + 'window.TriggleStudy={choiceBody,fitChoices,restore:()=>false};})();')
-    solutions = load_data(out)
-    pairs = json.loads(subprocess.check_output([
-        'node', '-e', 'global.window={};require(process.argv[1]);process.stdout.write(JSON.stringify(window.SocratesGrade12Practice||{}))',
-        str(out / 'independent-practice.js')]))
     for path in list(out.rglob('*')):
         if not path.is_file() or path.name.startswith('.') or teacher in path.parents:
             continue
@@ -160,7 +169,9 @@ def partition(out, rows):
         {k: v for k, v in solutions.items() if k in ids}) + ';')
     (out / 'independent-practice.js').write_text('window.SocratesGrade12Practice=' + encode(
         {k: v for k, v in pairs.items() if k in ids and v['target'] in ids}) + ';')
-    (out / 'infinity-content.js').write_text('window.InfinityContent={lessons:[],items:[],textbookHolds:[]};')
+    # The student bank excludes the same disputed routes as the full reader.
+    holds = list(textbook_holds([q for q in released if q["chapter"] in CHAPTERS]))
+    (out / 'infinity-content.js').write_text('window.InfinityContent={lessons:[],items:[],textbookHolds:' + encode(holds) + '};')
     for name in ('index.html', 'revision/index.html'):
         page = out / name
         def available(match):

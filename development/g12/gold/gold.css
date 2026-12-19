@@ -1,0 +1,35 @@
+main .gold-tiles.study-paths {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+}
+main .gold-tiles.study-paths .hub-tile {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto 1fr;
+  align-items: center;
+}
+main .gold-tiles .hub-tile-top { margin: 0; }
+main .gold-tiles .hub-tile-arrow { display: none; }
+main .gold-tiles .hub-tile-title {
+  grid-column: 1 / -1;
+  align-self: start;
+  margin: .2rem 0 0;
+  text-wrap: balance;
+}
+main .gold-tiles .hub-tile-meta {
+  grid-area: 1 / 2;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  color: var(--jade);
+}
+@layer textbook {
+  @media (max-width: 380px) {
+    main:lang(ta) .gold-tiles.study-paths .hub-tile {
+      padding-inline: .52rem !important;
+    }
+    main:lang(ta) .gold-tiles .hub-tile-title {
+      font-size: .86rem !important;
+      line-height: 1.6 !important;
+    }
+  }
+}

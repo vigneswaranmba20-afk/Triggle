@@ -195,7 +195,27 @@ export async function checkPublicEntry(page, origin, lang) {
   const rows = await questions.json();
   assert(rows.some(q => q.id === 'g12-ch1-ex1.1-q1-i'));
   assert.equal(rows.filter(q => q.chapter === 2).length, 148);
-  assert(rows.every(q => [1, 2].includes(q.chapter)));
+  assert(rows.every(q => [1, 2, 3, 4, 5, 6].includes(q.chapter)));
+  assert.deepEqual([3,4,5,6].map(n=>rows.filter(q=>q.chapter===n).length),[86,110,134,158]);
+  for (const n of [3,4,5,6]) {
+    await page.locator('a[href="#chapter-'+n+'"]').click();
+    const hub=page.locator('main[data-route="chapter-'+n+'"] .study-paths');
+    await hub.waitFor();
+    assert.deepEqual(await hub.locator('a').evaluateAll(nodes=>nodes.map(a=>a.hash)),
+      ['#library-'+n+'/definitions','#library-'+n+'/formulas','#library-'+n+'/theorems',
+       '#examples-'+n,'#library-'+n+'/exercises','#practice/'+n]);
+    await hub.locator('a').nth(2).click();
+    await page.locator('.glee-row').first().click();
+    await page.locator('[data-proof-mode="detailed"]').click();
+    await page.locator('[data-proof-panel="detailed"]').waitFor();
+    assert.equal(await page.locator('input[type=password],.katex-error').count(),0);
+    await page.locator('.brand[href="#home"]').click();
+    await page.locator('.chapter-hub-card').first().waitFor();
+  }
+  await page.locator('a[href="#chapter-7"]').click();
+  await page.locator('#review-key').waitFor();
+  await page.locator('#review-dialog footer button[type=button]').click();
+  await page.locator('.chapter-hub-card').first().waitFor();
   await page.locator('a[href="#chapter-2"]').click();
   await page.locator('main[data-route="chapter-2"] a[href="#library-2/exercises"]').click();
   await page.locator('main[data-route="library-2/exercises"] a[href="#ex-2.7"]').click();
