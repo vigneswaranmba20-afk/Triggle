@@ -15,9 +15,8 @@ class Handler(SimpleHTTPRequestHandler):
         pass
 
 
-# Run this new public-library suite in the same full browser for layout,
-# center-point hit testing and H.264 playback. Chromium 141 headless shell
-# can hit a zero-height KaTeX strut over an unrelated button (run 50501460688).
+# H.264 playback uses the runner's full browser. The layout, math and
+# route suites keep the standard pinned Playwright Chromium.
 CHROME = environ.get('CHROMIUM_PATH') or '/usr/bin/google-chrome'
 
 
@@ -64,8 +63,7 @@ def main():
         Thread(target=server.serve_forever, daemon=True).start()
         url = f'http://127.0.0.1:{server.server_port}/site/g12-preview/'
         try:
-            run([executable, suite, url, shots], check=True,
-                env={**environ, 'CHROMIUM_PATH': CHROME})
+            run([executable, suite, url, shots], check=True)
             if suite.name == 'test_library_ch2.py':
                 verify_playback(stage, url)
         finally:

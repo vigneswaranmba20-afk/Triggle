@@ -31,6 +31,32 @@ def goto(page, route):
     expect(page.locator('main')).to_have_attribute('data-route', route)
 
 
+def select_proof(page, mode):
+    button = page.locator(f'[data-proof-mode="{mode}"]')
+    button.evaluate("e => e.scrollIntoView({block:'center', behavior:'instant'})")
+    # Older Blink builds sometimes hit a zero-height KaTeX vlist span
+    # at one pixel row over the switch. Require clear targets on both sides
+    # of the center, reject any actual overlay, and use a real pointer click.
+    position = button.evaluate("""button => {
+        const box = button.getBoundingClientRect();
+        const x = Math.round(box.left + box.width / 2);
+        const y = Math.round(box.top + box.height / 2);
+        const clear = [0, -4, 4, -8, 8, -12, 12].filter(dy => {
+            const hit = document.elementFromPoint(x, y + dy);
+            if (hit === button) return true;
+            if (hit?.matches('.katex .vlist > span') && hit.getBoundingClientRect().height === 0)
+                return false;
+            throw Error('Obstructed proof control at ' + dy + ': ' + hit?.outerHTML.slice(0, 120));
+        });
+        if (clear.length < 5 || !clear.some(d => d < 0) || !clear.some(d => d > 0))
+            throw Error('Insufficient clear proof targets: ' + clear);
+        return {x: x - box.left, y: y + clear[0] - box.top};
+    }""")
+    button.click(position=position)
+    expect(button).to_have_attribute('aria-pressed', 'true')
+    expect(page.locator(f'[data-proof-panel="{mode}"]')).to_be_visible()
+
+
 def audit(page, label, shots, capture=False):
     result = page.evaluate(r"""async () => {
       await document.fonts.ready;
@@ -424,10 +450,9 @@ def run(url, shots):
                     goto(page, route)
                     label = size + '-' + route.replace('/', '-')
                     if route.startswith('library-2/theorems/'):
-                        page.locator('.glee-mode-switch').evaluate("e => e.scrollIntoView({block:'center', behavior:'instant'})")
-                        page.locator('[data-proof-mode="exam"]').click()
+                        select_proof(page, 'exam')
                         evidence[label + '-exam'] = audit(page, label + '-exam', shots)
-                        page.locator('[data-proof-mode="detailed"]').click()
+                        select_proof(page, 'detailed')
                     if route.startswith('library-2/formulas/'):
                         page.locator('.glee-why').evaluate_all('items => items.forEach(d => d.open = true)')
                     name = route.split('/')[-1]

@@ -15,12 +15,15 @@ browser checks. The new registry runs those four existing suites, using the
 split public tree for library tests. The teacher tree and QA reader alone
 cannot exercise the student hub. Browser tests serve the staged release root
 on loopback so absolute review redirects work. Chrome starts H.264 playback
-on the actual English cards. Both new suites use the runner's full Chrome.
-Its version enters the toolchain fingerprint and is checked on the executing
-lane. [Chromium 141 headless shell](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/50501460688/job/155826055678)
-reported a zero-height KaTeX span as the center click target over Detailed Mode
-on a 320/360px viewport. The full browser runs the unchanged click and layout
-assertions. Existing pinned suites remain in place. The browser suite checks hashes,
+on the actual English cards. Its version enters the toolchain fingerprint
+and is checked on the executing lane. Layout tests use pinned Chromium.
+[Chromium 141](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/50501460688/job/155826055678)
+and [hosted Chrome](https://github.com/vigneswaranmba20-afk/Triggle/actions/runs/50502212004/job/155828471321)
+reported a zero-height KaTeX span at the center of Detailed Mode. The test
+checks seven points in 4px increments, requires at least five clear points
+including both sides, and clicks nearest the center. Only zero-height KaTeX
+spans can be skipped. Actual obstructions fail. Each click must select the intended
+mode and reveal its panel. The browser suite checks hashes,
 on-demand controls, Tamil isolation, mobile layouts and diagram geometry.
 
 | Proven input | Required consumers in addition to smoke |
