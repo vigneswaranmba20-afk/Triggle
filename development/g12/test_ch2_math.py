@@ -459,20 +459,7 @@ def verify_zen_equilibrium():
     source = load_data(HERE / 'web/socrates-ch6-data.js')
     working = revisions()
     assert len(working) == 39
-    assert len({re.sub(r'-[iv]+
-    verify_ex2_1()
-    verify_ex2_2()
-    verify_ex2_3()
-    verify_ex2_4()
-    verify_ex2_5()
-    verify_ex2_6()
-    verify_ex2_7()
-    verify_ex2_8()
-    verify_ex2_9()
-    verify_adversarial_negative_tests()
-    assert len(passed) == 112, len(passed)
-    print("PASS 112/112 Chapter 2 Complex Numbers verification checks.")
-, '', rid) for rid in working}) == 29
+    assert len({re.sub(r'-[iv]+$', '', rid) for rid in working}) == 29
     baseline = content()
     revised = deepcopy(baseline)
     attach_revision(revised)
