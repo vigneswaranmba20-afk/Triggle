@@ -3103,5 +3103,795 @@
     "status": "repaired",
     "reason": "At the upper vertex focal distances are 1 and 11, differing by 10=2a.",
     "sha256": "d23184e521e8ddd80694b8c8666208063a465f81ff1e35e8e2ce8874bc6f753d"
+  },
+  "g12-ch6-ex6.1-q1": {
+    "status": "repaired",
+    "reason": "OM·AB = (OB²−OA²)/2 vanishes for equal radii. A diameter gives M=O and no unique OM.",
+    "sha256": "10b5cf113ef315024a0ff5bf062942708991be404932d859888ae24bd31eb424"
+  },
+  "g12-ch6-ex6.1-q2": {
+    "status": "repaired",
+    "reason": "For noncollinear A,B,C, AM·BC = (AC²−AB²)/2 = 0 with both directions defined.",
+    "sha256": "77b6b9e99d10e9c8850108af73b8917df81f5440792dc6adeefa7ab4afa9186c"
+  },
+  "g12-ch6-ex6.1-q3": {
+    "status": "repaired",
+    "reason": "PA·PB = OP²−OA² = 0 since P lies on the circle and P differs from both endpoints.",
+    "sha256": "fd386bc75bee019c3f6806ffe127a1068de6973621c8b17624164d8eefc8dd5f"
+  },
+  "g12-ch6-ex6.1-q4": {
+    "status": "repaired",
+    "reason": "AC and BD share (u+v)/2. Their dot product is AD²−AB² = 0 in a nondegenerate rhombus.",
+    "sha256": "ea44fc043fa5d6bd40902ae6386ec2de3ba8931fe609641279aa5736b9e30f77"
+  },
+  "g12-ch6-ex6.1-q5": {
+    "status": "repaired",
+    "reason": "The diagonal squared difference is 4u·v. Adjacent angles are supplementary, so all four are right angles.",
+    "sha256": "e7591a93f46b30bd75b9018b3a25f1b1d5768ea0a96edf11f93fbc4a1b26127a"
+  },
+  "g12-ch6-ex6.1-q6": {
+    "status": "repaired",
+    "reason": "Oriented triangle sum cancels the common edge AC, and c×(d−b) = AC×BD. Take magnitude only after summing.",
+    "sha256": "916301d604bbed8e3a37919736cee4961acc554824dc05ddf9b928b0da29fe48"
+  },
+  "g12-ch6-ex6.1-q7": {
+    "status": "repaired",
+    "reason": "The added displacement λu is parallel to u. Its cross product with u vanishes even for λ=0.",
+    "sha256": "5ed3ca34ee7719a92bebe73e030225cc84f082ed05ca18619270fb6003926492"
+  },
+  "g12-ch6-ex6.1-q8": {
+    "status": "repaired",
+    "reason": "Each centroid cross product is one third of its cyclic full-triangle product. The three interior areas sum to [ABC].",
+    "sha256": "32263ecddf462e828b51b2477df05873b552b8efa180104917688e16c1ac1931"
+  },
+  "g12-ch6-ex6.1-q9": {
+    "status": "compliant",
+    "reason": "On the unit circle the dot product by components equals the cosine of the signed angle difference by evenness and periodicity.",
+    "sha256": "6b4fae66612cd2062fc4deb7c8e4460ab361471f5dd662d8d38514a5028ec579"
+  },
+  "g12-ch6-ex6.1-q10": {
+    "status": "repaired",
+    "reason": "The signed determinant cosβ sinα − (−sinβ) cosα has the sine of the oriented turn α+β, including negative turns.",
+    "sha256": "815c9c96f11bae04deac80590902a19a1d65bb51eb09f6d17ce0629829f5db26"
+  },
+  "g12-ch6-ex6.1-q11": {
+    "status": "repaired",
+    "reason": "Separate works 32+4+12=48 and 24+4+4=32 sum to 80 units.",
+    "sha256": "1bc9146d855a1104e3e10753fcdc8ef8140710132f30d37a070c807fd17a8792"
+  },
+  "g12-ch6-ex6.1-q12": {
+    "status": "repaired",
+    "reason": "Lengths √50 and √200 match the force magnitudes. Work sums as (6+16−5)+(20+24+8)=69.",
+    "sha256": "2dbb3a8888872225450e562f707ce47da046e2744ab293c5105e4263adc9ad89"
+  },
+  "g12-ch6-ex6.1-q13": {
+    "status": "repaired",
+    "reason": "Torque (3,−11,−7) has squared length 179 and is orthogonal to r and F. Squared direction cosines sum to 1.",
+    "sha256": "36a681a00ca17b63314ab5568d233b5ebb709abcdcf7e45fa7f72d6f87f3bd8c"
+  },
+  "g12-ch6-ex6.1-q14": {
+    "status": "repaired",
+    "reason": "Net torque (−96,115,15) equals the sum of the individual torques about the same point. Both scalar products vanish.",
+    "sha256": "ac974277f6db61d95ecdcaef0c8a8246fb224a152548332457412d23c43954a3"
+  },
+  "g12-ch6-ex6.2-q1": {
+    "status": "repaired",
+    "reason": "The determinant in the given order is 24. Reversing b and c would give −24.",
+    "sha256": "6a3de07c1dfa9ce3dc9020ef77480fc3835ae9edb0d18ccd810b89e1e0171f6d"
+  },
+  "g12-ch6-ex6.2-q2": {
+    "status": "repaired",
+    "reason": "The signed determinant is −264+224+760=720. Reversing the base edges leaves its absolute value unchanged.",
+    "sha256": "d567092067e000bf94ead722a3ba021196e22744dd47bddd5538c28f30e7049c"
+  },
+  "g12-ch6-ex6.2-q3": {
+    "status": "repaired",
+    "reason": "Both roots satisfy the volume condition: |90| at −5 and |−90| at 85. The affine signed determinant has nonzero slope.",
+    "sha256": "e46178707bc5f9f47c65410fcb902502329720966ce630fe5e668c0cfe359297"
+  },
+  "g12-ch6-ex6.2-q4": {
+    "status": "repaired",
+    "reason": "Cyclic permutations are even. Three terms survive, all D with |D|=4, and exchanging two edges realizes the other sign.",
+    "sha256": "b856ba5b9cc1bec098fcdcaa4b1cf5298ea095efcaf83e150142aeff335bc98d"
+  },
+  "g12-ch6-ex6.2-q5": {
+    "status": "repaired",
+    "reason": "Base area squared is 300 by the Gram determinant, and (2√3/5)(10√3)=12 recovers the volume.",
+    "sha256": "d5703dbcd05831ccd4b5af3c01df8414f92fcfd739b41de37f0f0a661498155d"
+  },
+  "g12-ch6-ex6.2-q6": {
+    "status": "repaired",
+    "reason": "First two vectors are not proportional. The third is exactly their sum, so the three rows have rank two.",
+    "sha256": "7e75984d7e32f4216755deb8b4d6fee3a55f4fd4a206d1c8abf8a81cacd8064c"
+  },
+  "g12-ch6-ex6.2-q7": {
+    "status": "repaired",
+    "reason": "The unique root is c₃=2 and the resulting vector equals 2a−b, proving sufficiency.",
+    "sha256": "a48d96dc18867e2522025fa36f037e30bc9d4e89090101d72140886738e322ec"
+  },
+  "g12-ch6-ex6.2-q8": {
+    "status": "repaired",
+    "reason": "(1,−1,1)·(y,x,1+x−y)=1 identically. No division restricts either parameter.",
+    "sha256": "d83f70eecc7c700072a1d3e4af48e033b6400e3f50216f3316524431e15d3b6a"
+  },
+  "g12-ch6-ex6.2-q9": {
+    "status": "repaired",
+    "reason": "The determinant is c²−ab. With a=b=1,c=−1 it vanishes but c is not the nonnegative geometric mean.",
+    "sha256": "e2956306e7f7a36d3f99c30f1e5c0458b0bcef61e942e06fe721772124d71346"
+  },
+  "g12-ch6-ex6.2-q10": {
+    "status": "repaired",
+    "reason": "Both unit normals give squared signed area |a|²|b|² sin²(π/6)=|a|²|b|²/4.",
+    "sha256": "551a006ec8065cade89471b34c35fc15f62f23ef5a2d59216a4b3a91123877dd"
+  },
+  "g12-ch6-ex6.3-q1-i": {
+    "status": "repaired",
+    "reason": "Independent expansion 2b−(6)a gives (-2, 14, -22), matching the two ordered cross products.",
+    "sha256": "9f2dc7f004d8b715dbd739adbfe73453efa5ff379aa6afd0a86ab6f96d942d19"
+  },
+  "g12-ch6-ex6.3-q1-ii": {
+    "status": "repaired",
+    "reason": "Independent expansion 2b−(-6)c gives (22, 14, 2), matching the two ordered cross products.",
+    "sha256": "0058abaac283983e507b821da904e49d4e6b587f5e51342b98ca0c0394fa38c5"
+  },
+  "g12-ch6-ex6.3-q2": {
+    "status": "repaired",
+    "reason": "Each coordinate is omitted once and included twice across the three projections, leaving exactly 2a.",
+    "sha256": "613cef33f6dcc3807ca8a4a1294c5bc8775848ff24e5da69437ae76e51e62038"
+  },
+  "g12-ch6-ex6.3-q3": {
+    "status": "repaired",
+    "reason": "Adding the three argument vectors telescopes to zero. Dependence makes their signed volume zero for all vectors.",
+    "sha256": "ba992b0e336ebc59f7af2bf1271cba62c139889f68be68cc70ce284719044fda"
+  },
+  "g12-ch6-ex6.3-q4-i": {
+    "status": "repaired",
+    "reason": "Independent expansion -11b−(-7)a gives (-19, -34, -29), matching the two ordered cross products.",
+    "sha256": "d576c69c267411f9dc0a59271c4482961c3707c5a11a33e9897edc890841d528"
+  },
+  "g12-ch6-ex6.3-q4-ii": {
+    "status": "repaired",
+    "reason": "Independent expansion -11b−(19)c gives (-14, -17, -79), matching the two ordered cross products.",
+    "sha256": "2343d26c318da79f4dbc0e8f8dc0297f666d332616d376deb51bba083e9039d6"
+  },
+  "g12-ch6-ex6.3-q5": {
+    "status": "repaired",
+    "reason": "Lagrange’s identity independently gives 14(−3)−8(4)=−74.",
+    "sha256": "21849418cd91340efba84220c86c462b32b2186a6274b41cc5bf42cd691f94eb"
+  },
+  "g12-ch6-ex6.3-q6": {
+    "status": "repaired",
+    "reason": "Both inner cross products belong to the same one-dimensional normal subspace, including zero. Alternation gives the zero vector.",
+    "sha256": "d949f273cca007b9c231a932a7dd4814d6d4f0d9fdc3561c9a3d86f55de1fc25"
+  },
+  "g12-ch6-ex6.3-q7": {
+    "status": "repaired",
+    "reason": "Solving the independent component system yields (0,10,−3). The common vector is (11,−16,7).",
+    "sha256": "2e7e9f2b98afb340557ade7b813ddbe6c6b36a12b965aaf81183d2679a301b91"
+  },
+  "g12-ch6-ex6.3-q8": {
+    "status": "repaired",
+    "reason": "Independence forces a·c=1/2 and a·b=0. Unit vectors i,j,(1/2,0,√3/2) realize both and the given product.",
+    "sha256": "eed566566c027373d4c6b191947c53345db6f74fa1a25d6fcc207686c252de68"
+  },
+  "g12-ch6-ex6.4-q1": {
+    "status": "repaired",
+    "reason": "At t=0 the fixed point is recovered. The displacement (2t,−6t,7t) has zero cross product with (2,−6,7).",
+    "sha256": "bca8484641b80972f334c5c525ab0a764e7b3019bf4cc255a961e5c0bd5f94bd"
+  },
+  "g12-ch6-ex6.4-q2": {
+    "status": "repaired",
+    "reason": "The original 8−z reverses the last sign. At s=0 the new point is recovered with direction (−4,5,−6).",
+    "sha256": "340d6dfe94fdf60a1e1ce95f51d05741469dd6f6f5d796d9729c647dcdb54b4e"
+  },
+  "g12-ch6-ex6.4-q3": {
+    "status": "repaired",
+    "reason": "The xz point gives all ratios 7/3, the yz point gives all ratios −3. Both are outside the finite segment.",
+    "sha256": "8316547f0054117fd380535b716aa3eaebf8a8572d4fbb49713465a5de9bbdc8"
+  },
+  "g12-ch6-ex6.4-q4": {
+    "status": "repaired",
+    "reason": "t=0,1 recover the two endpoints. The squared direction cosines sum to (4+9+36)/49=1.",
+    "sha256": "e62b5399f571a44dc75c3d5a5267d2bad008a19464e8a5a607945806284dc3aa"
+  },
+  "g12-ch6-ex6.4-q5-i": {
+    "status": "repaired",
+    "reason": "The directions are negatives, with absolute cosine one. The smaller angle is zero, outside the strict acute interval.",
+    "sha256": "c109618baed478ac84b5eaf9b24f9957df897c843f77267ba2209de1b69a09c8"
+  },
+  "g12-ch6-ex6.4-q5-ii": {
+    "status": "repaired",
+    "reason": "15/√300 = √3/2 gives 30° on the smaller-angle range. Reversing either direction preserves it.",
+    "sha256": "fa24a5e86d7fe2900b7f81d79394addafec40b1ea7345ef9326bb2a7580e7969"
+  },
+  "g12-ch6-ex6.4-q5-iii": {
+    "status": "repaired",
+    "reason": "Both lines contain the origin. Dot product 6−24+18=0 gives a right angle, outside the strict acute interval.",
+    "sha256": "df46d0c96aec1668a64ff1a3ab6864a2ebeaa2db2c6bd7d6890e91608a84a946"
+  },
+  "g12-ch6-ex6.4-q6": {
+    "status": "repaired",
+    "reason": "BA²=BC²=9 and AC²=18. Thus the right angle is at B by the converse of Pythagoras.",
+    "sha256": "ee015450856a2fe314eb37a776b32e5335504bce431719cc4377359b4b918764"
+  },
+  "g12-ch6-ex6.4-q7": {
+    "status": "repaired",
+    "reason": "Substitution gives (15,3,−5)=3(5,1,−5/3). The fixed endpoints differ by a vector not parallel to either direction.",
+    "sha256": "662584f3110fda1e8a1d1bdb582952d93e85057366215d50b48de50a1563e0d6"
+  },
+  "g12-ch6-ex6.4-q8": {
+    "status": "repaired",
+    "reason": "The only orthogonal directions occur at admissible m=1. Matching x,z then forces incompatible y values 23/4 and −1.",
+    "sha256": "41c9d842d68d9fb616ffb4a45b64d361690a61ab8fa180c8de6fc8f910b08399"
+  },
+  "g12-ch6-ex6.4-q9": {
+    "status": "repaired",
+    "reason": "The line A+t(−3,1,1) contains B and C at t=1,−2 respectively.",
+    "sha256": "60108ae34d5420ed567db41902c0828d4f3d091552ae1576c4d5b23b69e894ba"
+  },
+  "g12-ch6-ex6.5-q1": {
+    "status": "repaired",
+    "reason": "The direction is orthogonal to both inputs. Determinants 72 and −33 rule out either intersection, so no common intersecting perpendicular through the prescribed point exists.",
+    "sha256": "f10bbcf29230cbbc64f8053a5311905667c41a523b254396f8bae5d316d7be22"
+  },
+  "g12-ch6-ex6.5-q2": {
+    "status": "repaired",
+    "reason": "Solving for a connector perpendicular to both lines gives s=9, t=23/5. Its length is 7/√5.",
+    "sha256": "b93f8ad90b6af3caa1ca3e164576d3eca63e7e0304f846664b25ac7d17739287"
+  },
+  "g12-ch6-ex6.5-q3": {
+    "status": "repaired",
+    "reason": "For m=9/2 both lines contain (−2,−11/2,−5). The independent x and z equations allow only this pair of parameters.",
+    "sha256": "2aab0d08cebb472c8f29f506045d3800ec7bd6ece176e9616821e34552927ee9"
+  },
+  "g12-ch6-ex6.5-q4": {
+    "status": "repaired",
+    "reason": "At (6,2,1), the first pair of ratios equals 1, the second pair equals 0, and both fixed coordinates hold.",
+    "sha256": "fc425f894b8a329cfe5d59667cd2b5e174f40ed3409c23ab36a8243af1a9446c"
+  },
+  "g12-ch6-ex6.5-q5": {
+    "status": "repaired",
+    "reason": "The original parameters s=22/7, t=19/7 give the connector (4,−6,12)/7 of length 2, perpendicular to both directions.",
+    "sha256": "1b37eddd95c6b90379244966f0ae04942fe159ab80c3a09f92d14b2e07a5c2cb"
+  },
+  "g12-ch6-ex6.5-q6": {
+    "status": "repaired",
+    "reason": "Removing the parallel component leaves squared length 14−1/6=83/6. It is attained at t=1/6 from the new point.",
+    "sha256": "284d041432f9edb58f9398b5ebdc5c7c59a3251fc92255edf16c54de0e1ad3d6"
+  },
+  "g12-ch6-ex6.5-q7": {
+    "status": "repaired",
+    "reason": "H=(1,6,0) gives equal original ratios of 1. PH=(−4,2,−2) gives −8+6+2=0 with the direction.",
+    "sha256": "26f4ce40e5f4db4eb7dcc1ccdc0c6bc7043ffc358ca5a98fddc0eb57eb1a1169"
+  },
+  "g12-ch6-ex6.6-q1": {
+    "status": "repaired",
+    "reason": "The two feet ±7(3,−4,5)/√50 both have length 7, and give different planes unless the orientation is fixed.",
+    "sha256": "5e1df215dafbef579f07f52e90c1006d9675f2686295557c2bee54696d7f9137"
+  },
+  "g12-ch6-ex6.6-q2": {
+    "status": "repaired",
+    "reason": "The foot 5(12,3,−4)/13 has norm 5 and gives 5(144+9+16)/13=65.",
+    "sha256": "fa9b67c244cd83e2bf5ba2c672c405372ad12a48f08416e6f5bff3099e75e325"
+  },
+  "g12-ch6-ex6.6-q3": {
+    "status": "repaired",
+    "reason": "At (2,6,3), 2+3·6+5·3=35. The nonzero coefficient vector equals the given normal.",
+    "sha256": "b01095f8a2a94b27dcf56d9cfd2c80bd7a77c8d8196c8f89203bbb4fdde8e0f6"
+  },
+  "g12-ch6-ex6.6-q4": {
+    "status": "repaired",
+    "reason": "The English acute condition selects k=3. The Tamil equal-angle wording also admits k=−3. Both planes reduce to x+y+z=2.",
+    "sha256": "6e1a02e617362254f839af75f45a84918021538828c6d352b58070f1c57e7e27"
+  },
+  "g12-ch6-ex6.6-q5": {
+    "status": "repaired",
+    "reason": "The points (2,0,0),(0,3,0),(0,0,−4) give 6(2)=4(3)=(−3)(−4)=12.",
+    "sha256": "98c069da9e8c907a653d9b9aa89e133a63a833d03ebdb3e8bac14fd253845610"
+  },
+  "g12-ch6-ex6.6-q6": {
+    "status": "repaired",
+    "reason": "Substitution of each of the three intercepts gives 3, and averaging them recovers (u,v,w).",
+    "sha256": "fc3035bae6ff8ad2bd4fb05e1defbce109431f678ce2a2067a663c3d737b4650"
+  },
+  "g12-ch6-ex6.7-q1": {
+    "status": "repaired",
+    "reason": "Both directions are orthogonal to (1,−2,4). Their base points give 15 and −13, distinct from the required 20.",
+    "sha256": "92a7af6926189edd8b536fd8c03c706fcb24e2776312aab41de4d07fc5fb6fe2"
+  },
+  "g12-ch6-ex6.7-q2": {
+    "status": "repaired",
+    "reason": "The point products 6+8−5 and 27+12−30 both equal 9. The normal product 6+24−30 vanishes.",
+    "sha256": "e823aca29d344aacb37ee766459112872e300d0915a5119d1445efc6ef2aa9e7"
+  },
+  "g12-ch6-ex6.7-q3": {
+    "status": "repaired",
+    "reason": "Both points give −14. The line direction gives 36+44−80=0, but its starting point gives 61.",
+    "sha256": "23befd3550787d5469a339177877b33f1de7aac3ce08eab0b53c19fe255878a6"
+  },
+  "g12-ch6-ex6.7-q4": {
+    "status": "repaired",
+    "reason": "The new normal gives 1+20−21=0 and 3−10+7=0. The line starts at a point with product −37, distinct from 9.",
+    "sha256": "4526fda4c39df842c8b77ea9265a92bbd0ee7522622b9e41877953f15484b9d7"
+  },
+  "g12-ch6-ex6.7-q5": {
+    "status": "repaired",
+    "reason": "On the given line the left side is −4+s(18+2−20)=−4. The normals give 9−4−5=0.",
+    "sha256": "91752555c9f9776d0cd98874a1f5d067911a7b69f429ec5eb1a5a57a9144ab7e"
+  },
+  "g12-ch6-ex6.7-q6": {
+    "status": "repaired",
+    "reason": "The independent displacements give products −8−24+32=0 and 6−6=0. All three points give 16.",
+    "sha256": "b17ee93a09bd3a39467ec8d539af5a7c58cb8684332624fcb73179350006c3d3"
+  },
+  "g12-ch6-ex6.7-q7": {
+    "status": "repaired",
+    "reason": "The parameter coefficients give −3+10−7=0 and −15−20+35=0. The sole remaining term is 18−5−7=6.",
+    "sha256": "230e5ee6104eb5bae6e266bb6b2254fd61c0ba4b66ce20c91cd5413301891cc9"
+  },
+  "g12-ch6-ex6.8-q1": {
+    "status": "repaired",
+    "reason": "Taking s=t=−1 gives (1,3,2) on both lines and 17−141−48=−172 on the proposed plane.",
+    "sha256": "1c9de772c8eb252c270ce73a57d541f1b6c88da04e034f6ea849ef0738fc4649"
+  },
+  "g12-ch6-ex6.8-q2": {
+    "status": "repaired",
+    "reason": "At ratios 1/5 and −2/5 the lines meet at (11/5,16/5,23/5), giving (11+32−23)/5=4.",
+    "sha256": "69af884ec8f103bc62933f95385d352979f685db4502953ee685dac5b2c103ea"
+  },
+  "g12-ch6-ex6.8-q3": {
+    "status": "repaired",
+    "reason": "Factoring gives 2(2−m²)(m²+3)=0. Both surviving m give the same direction and distinct lines because (2,0,−2) is not proportional to (1,2,2).",
+    "sha256": "cf3608527b5342c22e2b5aca732565b8ffc87ef5971469496c3e66a7dc049bed"
+  },
+  "g12-ch6-ex6.8-q4": {
+    "status": "repaired",
+    "reason": "For −2 the y+z changes are −2+2 and 2−2. For 2 the y−z changes are 2−2 on both lines. Both left sides start at −1.",
+    "sha256": "91e5397e802d6b9c885485c0f5eff37e14b46622b8939def0f8a56e5701c2e04"
+  },
+  "g12-ch6-ex6.9-q1": {
+    "status": "repaired",
+    "reason": "6F₁+F₂ has coefficients (15,−47,28,−7). The extra point gives −30−47+84−7=0 and is off the common line.",
+    "sha256": "22783d54a677603bb31c040029aad806fab19ecbf5a6e40ce069d95fb3187eca"
+  },
+  "g12-ch6-ex6.9-q2": {
+    "status": "repaired",
+    "reason": "With weights a,b the squared condition reduces to 0=8a(7a+2b). The choices a=0 and (a,b)=(2,−7) both give 2/√3 before squaring. EN p291 and TA p319 keys give only the latter.",
+    "sha256": "f67879f339ed6cd2f31106dda8d7c2bd157c4265d39c8cc25f5f60459e74d6f4"
+  },
+  "g12-ch6-ex6.9-q3": {
+    "status": "repaired",
+    "reason": "Lengths 3 and 7 give 8/21. The direction component within the plane has squared length 9−64/49>0, so the angle is strictly acute.",
+    "sha256": "afedb9ea63cbb5262783349612f78fb6d06f2495a0d585bee4aeec01b971fac8"
+  },
+  "g12-ch6-ex6.9-q4": {
+    "status": "repaired",
+    "reason": "The dot product is −2. Reversing the second normal makes it +2 and 2²<6·9 proves the smaller angle is acute.",
+    "sha256": "77f13d87314701d53b883cac73588073ea5a90597a539afc38e637a46cebe036"
+  },
+  "g12-ch6-ex6.9-q5": {
+    "status": "repaired",
+    "reason": "The point gives normal product −11, while every point on the original plane gives −7. Their difference in absolute value is 4.",
+    "sha256": "e077542fa6e5c373e45dd54a1ecafaa8da672a45121235d443f23aece46f0e31"
+  },
+  "g12-ch6-ex6.9-q6": {
+    "status": "repaired",
+    "reason": "Subtracting (1,−1,1)/3 gives the foot (2/3,−5/3,8/3), whose plane product is 15/3=5. The displacement length is √3/3.",
+    "sha256": "d0d4a89a61d1cbfea150d8a82b64353edce6aa6aeb059cca72501fa65f2a4f79"
+  },
+  "g12-ch6-ex6.9-q7": {
+    "status": "repaired",
+    "reason": "All three ratios at (2,2,0) equal one and 4−2+0=2. The positive dot product 2 is below 3√6.",
+    "sha256": "c44549c160b13adf55d606bed28aacc435aecae099764ad9524941d014c70026"
+  },
+  "g12-ch6-ex6.9-q8": {
+    "status": "repaired",
+    "reason": "The point expression is 16−2=14. Moving by −(1,2,3) subtracts 14, giving a point on the plane and distance 14/√14=√14.",
+    "sha256": "bdef84dd9b19302446affddb01f720d2d9c2b2b01d7ad3f2fdc47e0f450112a6"
+  },
+  "g12-ch6-ex6.10-q1": {
+    "status": "repaired",
+    "reason": "In either orientation the parallel vectors give a zero cross product. A zero operand also gives zero directly.",
+    "sha256": "519bcde483bdeca45c1d337bbd6a7b3394cda35e6cfc5f3dd47c8f4942495e67"
+  },
+  "g12-ch6-ex6.10-q2": {
+    "status": "repaired",
+    "reason": "Both repeated-row determinants are zero by antisymmetry. Equivalently α is orthogonal to β×γ.",
+    "sha256": "da56b51ac8137abb9d168c6c4c7b03f06b600efc422edea902f244a0e1f52546"
+  },
+  "g12-ch6-ex6.10-q3": {
+    "status": "repaired",
+    "reason": "With first two edges i,j, third edge 2k gives +2 and −2k gives −2. All pairwise scalar products remain zero.",
+    "sha256": "a6574386693c03a87be64e14086090abf3144b369cb24f1e1d4321849fa611ee"
+  },
+  "g12-ch6-ex6.10-q4": {
+    "status": "repaired",
+    "reason": "For a=i and b=j, choosing c=i gives j, while c=−i gives −j. Both satisfy the printed relations.",
+    "sha256": "ddbb07f558739658a60ecee7f2816b3672dae308b962adb4f4b91a76aa450fe7"
+  },
+  "g12-ch6-ex6.10-q5": {
+    "status": "repaired",
+    "reason": "Cyclic permutations preserve +1. The last denominator swaps b,c and gives −1. The sum is 1+1−1.",
+    "sha256": "504c17862ccd7c1c1fb38005d9f1560e64581d5ad9aa45afbaba8afa692b589d"
+  },
+  "g12-ch6-ex6.10-q6": {
+    "status": "repaired",
+    "reason": "After subtracting edge one from both other edges the determinant is triangular with diagonal 1,1,π. Its absolute value is π.",
+    "sha256": "0a8465e00bab122bd41759e54e02977198b3180559ec5b23a4bde82c4d7f4520"
+  },
+  "g12-ch6-ex6.10-q7": {
+    "status": "repaired",
+    "reason": "The acute and obtuse angles each give sin²θ=1/4. Only π/6 appears in the printed options.",
+    "sha256": "9b310a91fd8b41742b4695a0aeca58375e7b3191f26aa5704ef125e3007f4dc3"
+  },
+  "g12-ch6-ex6.10-q8": {
+    "status": "repaired",
+    "reason": "Directly a×b=(−1,1,0), then (a×b)×c=(0,0,−1)=b−a. The independent pair gives unique coefficients.",
+    "sha256": "ba68bed2fea826af5a973d1ade34a2f6cfdf033b1580b19fd473e102925b55c0"
+  },
+  "g12-ch6-ex6.10-q9": {
+    "status": "repaired",
+    "reason": "v×w=Dc by the vector triple product. With u·c=D the determinant is 9, and the outer square gives 81.",
+    "sha256": "1556d61cdd69107a887e423039d973b721dbb451cd5adbb78c2badc97ab5dcd2"
+  },
+  "g12-ch6-ex6.10-q10": {
+    "status": "repaired",
+    "reason": "The unit vectors i,(−i+j)/√2,(i+k)/√2 have determinant 1/2 and satisfy both coefficient equations. Their first angle is 3π/4.",
+    "sha256": "3cb9e1de0a54bb2ed4bce5371580477f0d483abf799115c3c5dd46a74b599145"
+  },
+  "g12-ch6-ex6.10-q11": {
+    "status": "repaired",
+    "reason": "The absolute new determinant is |D|² for any orientation. Thus the known volume 8 gives 64 cubic units.",
+    "sha256": "3b5ed083166fc2eb4fe042fc7aec2c8bbe627909d01c5869e724ac3a270b1b0e"
+  },
+  "g12-ch6-ex6.10-q12": {
+    "status": "repaired",
+    "reason": "Both possible normal angles yield a smaller plane angle of zero. A vanishing normal would violate the premise.",
+    "sha256": "921179ff157c54496410dabd12581bd9371d03f394a99aecbccb95a4168eed45"
+  },
+  "g12-ch6-ex6.10-q13": {
+    "status": "repaired",
+    "reason": "The difference is (b·c)a−(a·b)c. Both coefficients are nonzero, so equality forces a and c to be nonzero scalar multiples.",
+    "sha256": "a4322e94fe17814a49790eb0994d4f139ff424fba1c16de6e3c563d548c78a18"
+  },
+  "g12-ch6-ex6.10-q14": {
+    "status": "repaired",
+    "reason": "The computed nonzero vector gives −34−63+97=0 with a and −391+294+97=0 with b×c. Both perpendicularity tests pass.",
+    "sha256": "e48c34173439a3b5d1aef98870f504328fc56bc4dc2d1cf8da716ba6a1161b05"
+  },
+  "g12-ch6-ex6.10-q15": {
+    "status": "repaired",
+    "reason": "A scaled second direction is (2,3,4). Its dot product with (3,−2,0) is 6−6+0=0. Intersection is unnecessary for the direction angle.",
+    "sha256": "714966cc2a56249ce0239f2e84bea756c2516fa55471059b310013feaa41669a"
+  },
+  "g12-ch6-ex6.10-q16": {
+    "status": "repaired",
+    "reason": "At α=−6 and β=7 the constant is 2+3−12+7=0 and t coefficient is 3−15+12=0. This works for every t.",
+    "sha256": "f6830ca569110441069edc045ae165716fed30c2a9554853bb96de222ae6c173"
+  },
+  "g12-ch6-ex6.10-q17": {
+    "status": "repaired",
+    "reason": "Both vectors are nonzero. The squared normalized dot product is 9/(9·2)=1/2. The acute complement is 45°.",
+    "sha256": "7d03aeeeb361c3bb3555aa077ee83099f2eaec79fea0c8ce5a7940d3440e5f5a"
+  },
+  "g12-ch6-ex6.10-q18": {
+    "status": "repaired",
+    "reason": "Direction dotted with normal is −1+0−4=−5, so the intersection is unique. At t=1 the point gives 5−1−1=3.",
+    "sha256": "77a274e10076a4a8b50bcb11c5c6aa8587b330a1a98ad938a3639a0222f51740"
+  },
+  "g12-ch6-ex6.10-q19": {
+    "status": "repaired",
+    "reason": "The foot −(3,−6,2)/7 satisfies the plane equation and has length one.",
+    "sha256": "5c60d1cc700fe872f8c6dd33ec0487b705e02a1069add2f2b3f2db0b39f7ce29"
+  },
+  "g12-ch6-ex6.10-q20": {
+    "status": "repaired",
+    "reason": "The point (−7,0,0) on plane one has distance |−14+7|/√56=7/(2√14) to plane two.",
+    "sha256": "c3cd94c04c53e89e65f5dd00d28e6327c631c3da05dc8a145a5c744403d6f4e1"
+  },
+  "g12-ch6-ex6.10-q21": {
+    "status": "repaired",
+    "reason": "Both c=√3 and c=−√3 give squared length 3·1/3=1. The resulting unit vectors are opposites.",
+    "sha256": "959e2aa17df9e648a5e1b10a259cc0042f583b85d7d09c6095785b823c5e7c80"
+  },
+  "g12-ch6-ex6.10-q22": {
+    "status": "repaired",
+    "reason": "The parameter-zero point is (1,−2,−1). Adding (0,6,−1) gives (1,4,−2). Every other pair fails x=1.",
+    "sha256": "075d73eca819f8e159b5a91b2fdd000ea934f545459df7e6464f840c717fcc69"
+  },
+  "g12-ch6-ex6.10-q23": {
+    "status": "repaired",
+    "reason": "Both constants give |3+k|=6 and distance 6/√3=2√3. Half that is the origin distance √3.",
+    "sha256": "421e5ab3c878db89796c983dff834ddc3ec95669db723ebfb2117923330cd25d"
+  },
+  "g12-ch6-ex6.10-q24": {
+    "status": "repaired",
+    "reason": "At (−1/2,−2) the normals are (2,1/2,1) and (4,1,2). Their ratio is two but 5≠6, giving distinct parallel planes.",
+    "sha256": "a338c784614f034e323afc932cacedc687264d56898cb86769fdd8ceab81c157"
+  },
+  "g12-ch6-ex6.10-q25": {
+    "status": "repaired",
+    "reason": "The two algebraic roots ±2√3 both give distance 1/5. Only 2√3 satisfies λ>0.",
+    "sha256": "32311083bf31a719a7f6a284a5273c339770d3c8da04685de2ae1af3de5496b4"
+  },
+  "g12-ch6-example-6.1": {
+    "status": "repaired",
+    "reason": "CA is opposite AC, so CA·AB=−bc cos A. Cyclic replacement gives the other two equations.",
+    "sha256": "4f29c3a5bea65bf680884de622a6b6baeb9f94cfa595b8450267400db6210d12"
+  },
+  "g12-ch6-example-6.2": {
+    "status": "repaired",
+    "reason": "Dotting closure with BC gives a²−ab cos C−ac cos B=0, and cyclic permutation proves the other projections.",
+    "sha256": "4dfead58b0175643f8001824b7f08653723f0ae97d58cc11c5b5390ae2a53c44"
+  },
+  "g12-ch6-example-6.3": {
+    "status": "repaired",
+    "reason": "The y components contribute (−sin α)sin β. The angle argument uses only evenness and periodicity.",
+    "sha256": "72116d20ca5f7ee690c66749514701e2582182768ca12962f72dddc35700096b"
+  },
+  "g12-ch6-example-6.4": {
+    "status": "repaired",
+    "reason": "Each cyclic product equals twice the same positive area in magnitude. Dividing by abc then taking reciprocals is valid.",
+    "sha256": "8f8668d3a56f88c106e41e8343eac3574c4d0d6f1cbe057bb49aa8fa11cb6df6"
+  },
+  "g12-ch6-example-6.5": {
+    "status": "repaired",
+    "reason": "For β=0, α=π/2 the product is i×j=k. Reversal negates the determinant, including clockwise cases.",
+    "sha256": "2f34f80d46b54e44a614d1b9313d27e6e94728190fe61bbc1e5a966e4967376b"
+  },
+  "g12-ch6-example-6.6": {
+    "status": "repaired",
+    "reason": "The mixed products cancel and the remaining 2b²+2c² equals 4(AD²+BD²).",
+    "sha256": "e126a0d5d6b7f25e3a1d928ba057c87b56c2d4f55bac650a0023681639d37d7c"
+  },
+  "g12-ch6-example-6.7": {
+    "status": "repaired",
+    "reason": "The unique intersection of two nonparallel altitudes satisfies c·(a−b)=0. If c=0 it is C itself.",
+    "sha256": "1c487d8987a6ac5e8221674642202222c7f663aa88af2a2b0eaf93552edb5611"
+  },
+  "g12-ch6-example-6.8": {
+    "status": "repaired",
+    "reason": "Bilinearity gives (−1/2)(−1/2)=1/4 for the area multiplier.",
+    "sha256": "f349f7a5c1785aa4136e8b4634c5dd8abd8224e74198ab4d2972e5ec95f542ee"
+  },
+  "g12-ch6-example-6.9": {
+    "status": "repaired",
+    "reason": "Individual works are 4+20−6=18 and −2−8+1=−9, summing to 9.",
+    "sha256": "79f799c9244c13d0edb9449ffabc0cb0804a852635b90df859f40552566522cc"
+  },
+  "g12-ch6-example-6.10": {
+    "status": "repaired",
+    "reason": "The two works at λ=−4 are 9+8−6=11 and 6−4+3=5, giving 16.",
+    "sha256": "0de30a24a3cf9bb8c019a2cb0d8d3611c6bfcfc098205bbbdab6ac5fa54bb55c"
+  },
+  "g12-ch6-example-6.11": {
+    "status": "repaired",
+    "reason": "Torque (−1,0,−2) gives zero dot products with both inputs. Its squared norm is 5.",
+    "sha256": "176f4d32cdf9a0a88e0b4f200c2a77e78975860346ff5c04522d70967c66293d"
+  },
+  "g12-ch6-example-6.12": {
+    "status": "repaired",
+    "reason": "Cross product (6,5,4) dotted with (−3,−1,5) gives −18−5+20=−3.",
+    "sha256": "902ea08bcb1fd3ee2d40940cd32ae1dc598248cd63f02af806dec0e59720fea1"
+  },
+  "g12-ch6-example-6.13": {
+    "status": "repaired",
+    "reason": "(1,2,−1)×(3,−1,2)=(3,−5,−7). Dotting yields −7, volume 7.",
+    "sha256": "75db078482b296ae5708ef7abb3d7d0ca2769b04f9e3061a2ed43bc48a94ddf3"
+  },
+  "g12-ch6-example-6.14": {
+    "status": "repaired",
+    "reason": "The third row equals the sum of the first two, directly proving dependence.",
+    "sha256": "2b44da5bc814c7991d931bb5032c0f930517a5f464290820b0259a458b3b70c0"
+  },
+  "g12-ch6-example-6.15": {
+    "status": "repaired",
+    "reason": "The first two rows have cross product (−7,7,7), giving −7−21+28=0 at m=−3. Slope 7 ensures uniqueness.",
+    "sha256": "1814443b2a7a23eb9ed48c4a102209e9ac0e0482bc3f32420be68319b64faa37"
+  },
+  "g12-ch6-example-6.16": {
+    "status": "repaired",
+    "reason": "The three displacement vectors sum to (10−6−4,−12+10+2,−4−6+10)=(0,0,0).",
+    "sha256": "d616199fac759a7ea5536f57b7b3253ea4a13d68efc028c8c4ed9aa51fba2e4a"
+  },
+  "g12-ch6-example-6.17": {
+    "status": "repaired",
+    "reason": "The coefficient rows (1,1,0),(0,1,1),(1,0,1) have determinant 2, hence multiply the zero original determinant by 2.",
+    "sha256": "de8a252e063decf3942b5e4c81bd85873edd2ecc2b87e958bff1baea2788f03f"
+  },
+  "g12-ch6-example-6.18": {
+    "status": "repaired",
+    "reason": "The row transformation has determinant 1 and preserves signed volume even for dependent vectors.",
+    "sha256": "20a75aa83f6c5c3335398b8684279d42291f9d523e4d3da96b71bc4796e06530"
+  },
+  "g12-ch6-example-6.19": {
+    "status": "repaired",
+    "reason": "Cyclic order gives both v·a and u·c equal to D, so u·(v×w)=D² without division by D.",
+    "sha256": "03621e327f2c16f7ec17facd3003497fc4007a920b8c4221026e23b96b902644"
+  },
+  "g12-ch6-example-6.20": {
+    "status": "repaired",
+    "reason": "(a×b)·c=a·(b×c) while (a×b)·a=0, preserving the vector multiplier a.",
+    "sha256": "a898d2a3da4eb3ac6a3d07a291479e7afc8c3cf07912f332a6defcadd41dd092"
+  },
+  "g12-ch6-example-6.21": {
+    "status": "repaired",
+    "reason": "Expanding p×q directly and as −q×p preserves signs and proves both forms without nonzero assumptions.",
+    "sha256": "d10b054a0a3ad1c43800652c6babe242dfd9b78aba91221352e1fcec134f7aea"
+  },
+  "g12-ch6-example-6.22": {
+    "status": "repaired",
+    "reason": "Direct cross products a×b=(7,0,−7), b×c=(14,3,−13) recover the two distinct results.",
+    "sha256": "7b34c875f5537fbc25890d852cc955dcaa21b829a54d551ec80abac7df495e8f"
+  },
+  "g12-ch6-example-6.23": {
+    "status": "repaired",
+    "reason": "Taking independent linear combinations 28c−12d and 10b−34a gives (−24,24,−40), orthogonal to both inner products.",
+    "sha256": "1abb4db956f328e75ced5cd76dcc3d067987df66ec051327adb7f2b452ec8f9b"
+  },
+  "g12-ch6-example-6.24": {
+    "status": "repaired",
+    "reason": "The three nonzero denominators restore the same parameter, and t=0 includes the base point.",
+    "sha256": "e526c528acd0e0d12d2709227491a1f0a9325460b28af49f8c3b40b4366d3273"
+  },
+  "g12-ch6-example-6.25": {
+    "status": "repaired",
+    "reason": "The squared components sum to 14/14=1. Cross product and all ratios vanish at (3,−2,6).",
+    "sha256": "eab9b9e785c5aea00081bec70773882e62de5cb6d7a5be341c03382148f63bbb"
+  },
+  "g12-ch6-example-6.26": {
+    "status": "repaired",
+    "reason": "The direction is −2 times the parameter coefficient, and t=0 returns (−4,2,−3).",
+    "sha256": "ea1ab5fa63460ce762aed2d3aed1733d478361a5c69cb3126866f7bf0279c386"
+  },
+  "g12-ch6-example-6.27": {
+    "status": "repaired",
+    "reason": "At t=6 the second endpoint is (13,−5,2). Nonzero z coefficient gives a unique crossing at t=4.",
+    "sha256": "4fbfaaa6d9cd0eeee7198dcee8ffd82f25466d6777bdebebed980d2433515f15"
+  },
+  "g12-ch6-example-6.28": {
+    "status": "repaired",
+    "reason": "All cosine inputs lie in [−1,1], squared sum 1, negative third gives obtuse γ for the indicated orientation.",
+    "sha256": "e9f408baa0c555ec1e082519e1e1bfa4ac8f1a60b77257de5a5e34df1a3e09d4"
+  },
+  "g12-ch6-example-6.29": {
+    "status": "repaired",
+    "reason": "Both squared lengths are positive, 9 and 81. The cosine 18/27 lies strictly between zero and one.",
+    "sha256": "58fdf457ad924ef7a752b1f4a846287a52c404f4f8a6e732573e37f207928dae"
+  },
+  "g12-ch6-example-6.30": {
+    "status": "repaired",
+    "reason": "Zero dot product with nonzero lengths yields a right angle. Connector triple product 18+12−36=−6 excludes intersection.",
+    "sha256": "6a91f7c0e3759df35e5320ec9e7229e1c25f217193902eaf38385976bd529d94"
+  },
+  "g12-ch6-example-6.31": {
+    "status": "repaired",
+    "reason": "Direction dot product −4+3+1=0, but the nonzero triple product −52 excludes a point of intersection.",
+    "sha256": "0e494757204370a3630342b04eb191c8c47773a1c903b3a7ae82ee294179bbe7"
+  },
+  "g12-ch6-example-6.32": {
+    "status": "repaired",
+    "reason": "Directions are proportional, while (2,1,1) joining the base points is not a multiple of either.",
+    "sha256": "3c99290a696425f352f6b6dcdbe0b74e345287fb74553c5e595e101324de5cd2"
+  },
+  "g12-ch6-example-6.33": {
+    "status": "repaired",
+    "reason": "The planar determinant 11 gives a unique pair, and 4(−1)−(−1)=−3 verifies the remaining coordinate.",
+    "sha256": "7291c2f71e2f460ef6c49a120eafc232ec12ee98b2f425c079bc39b111c0f05d"
+  },
+  "g12-ch6-example-6.34": {
+    "status": "repaired",
+    "reason": "Both lines contain (3,6,1). The normal has dot products 16−18+2=0 and 8−12+4=0.",
+    "sha256": "ba3521d06a2e39edd1443af239034294cb1b34e42d142782ea2aa66c7d6df9b7"
+  },
+  "g12-ch6-example-6.35": {
+    "status": "repaired",
+    "reason": "(0,2,−3)+2(1,2,3)=(2,6,3) attains zero separation.",
+    "sha256": "371e7242c3eb6518952e78f94ac7d335efe97fbb5bbfb1da750aeb64532acf7c"
+  },
+  "g12-ch6-example-6.36": {
+    "status": "repaired",
+    "reason": "The squared perpendicular separation is |w|²−(w·u)²/|u|²=46−49/9=365/9.",
+    "sha256": "ea0573e51d9775cb3505ab9a8b12f84f8d65299cb81bc82e88ae0a28a4d624ed"
+  },
+  "g12-ch6-example-6.37": {
+    "status": "repaired",
+    "reason": "Squared distance 14t²−28t+40=14(t−1)²+26 attains its minimum uniquely at t=1.",
+    "sha256": "b71a989eba48ace357729adf52ebb1ce9614559db25996a1b0d84addc1a8d94a"
+  },
+  "g12-ch6-example-6.38": {
+    "status": "repaired",
+    "reason": "The feet ±12n/7 have length 12 and dot product ±84 with n, exhausting both parallel planes.",
+    "sha256": "85441067e894b01efcbd9515d7cbbd1d3b980fd37968e0400b6c8b690890be78"
+  },
+  "g12-ch6-example-6.39": {
+    "status": "repaired",
+    "reason": "The point (0,2,0) gives 8/√34 and the normal has squared length 34/34.",
+    "sha256": "dadee30cd984f73712f535ae853b0e276650e5462108aa497106a1a24ec76fe2"
+  },
+  "g12-ch6-example-6.40": {
+    "status": "repaired",
+    "reason": "The unit normal squared norm is 169/169, and multiplying by 13 recovers constant 5.",
+    "sha256": "ab1cea9527eae529bdb09f2e27e6eef689262ec5ad3ebd155ce5203ed383224b"
+  },
+  "g12-ch6-example-6.41": {
+    "status": "repaired",
+    "reason": "Substitution 2·4−2−3=3 and normal (2,−1,1) determine the plane uniquely.",
+    "sha256": "bd78b3777eec2420324abfc309bf3ae125ff11a6d0f3732158d8d9641fa386bf"
+  },
+  "g12-ch6-example-6.42": {
+    "status": "repaired",
+    "reason": "At k=0 the coefficient triples (1,1,−2) and (2,2,−4) give distinct parallel planes, disproving an unconditional claim.",
+    "sha256": "4aea570de9be879634883a36111d8d52b1bacaa94ed71e977e523c8343458c5a"
+  },
+  "g12-ch6-example-6.43": {
+    "status": "repaired",
+    "reason": "The normal dot products are −18+24−6=0 and −9+8+1=0. The base point gives 13.",
+    "sha256": "2506398858e7dab92169d96d588bd3cdbb518ee4db657274d73a3209d10e5001"
+  },
+  "g12-ch6-example-6.44": {
+    "status": "repaired",
+    "reason": "Substituting both points yields 3. Dotting (1,2,3) with (3,0,−1) and (1,1,−1) gives zero.",
+    "sha256": "cf35dd26570febcac490550ad5cdb261453d862596d0c398ab9015a249123da9"
+  },
+  "g12-ch6-example-6.45": {
+    "status": "repaired",
+    "reason": "Substitution gives 8−t=8 exactly at t=0. The unique intersection is the base point.",
+    "sha256": "8b133bfa3ec54879cd9b5bbfcc2b2b26c26eb5bbbfa0c0c3744e2624797f5dab"
+  },
+  "g12-ch6-example-6.46": {
+    "status": "repaired",
+    "reason": "Base points give −1+6−5=0 and 2−8+6=0. Direction dot products 3−10+7 and 1−8+7 both vanish.",
+    "sha256": "89f14485f07d91fbbe10cc2b1b2f9d43ffc32a6cf75a2ba84c49436b02abefc4"
+  },
+  "g12-ch6-example-6.47": {
+    "status": "repaired",
+    "reason": "The squared cosine is 64/(12·24)=2/9, so the smaller angle has positive cosine √2/3.",
+    "sha256": "abc5e5af7cc1ed7ec0c944636fed1a8ce1582cc4b38ad56aa968f50ee78c2489"
+  },
+  "g12-ch6-example-6.48": {
+    "status": "repaired",
+    "reason": "The squared sine is 16/18=8/9. A strict interior angle therefore exists.",
+    "sha256": "1cf28597f67af1aea767bf200ba8e6feefe7c20e420275b408f93373c584de9d"
+  },
+  "g12-ch6-example-6.49": {
+    "status": "repaired",
+    "reason": "Moving P by (2/7)(6,−3,2) adds 14 to the residual, reaching the plane at distance 2.",
+    "sha256": "1042248ff7faa77a99cea2adb5636374c9f8a56efa3d951facbf647b736fb0db"
+  },
+  "g12-ch6-example-6.50": {
+    "status": "repaired",
+    "reason": "The plane expression along the line is 5+t, giving t=0 uniquely. Squared distance to (5,−5,−10) equals 181.",
+    "sha256": "694d95c16f259483bfe4f3e776f83c531509fc27938547d3ebfefbec09ca348f"
+  },
+  "g12-ch6-example-6.51": {
+    "status": "repaired",
+    "reason": "The signed normal coordinates are −1/3 and −5/6, separated by 1/2.",
+    "sha256": "ebb2acb10556d80d7fca051357ccdcb5d8219b844a80ee106b5f8314cb5e60a7"
+  },
+  "g12-ch6-example-6.52": {
+    "status": "repaired",
+    "reason": "The signed normal positions are 6/3 and 27/9. Their separation is 1.",
+    "sha256": "ec3f46397aa630a955e8c6d19df307f250b2c1228c793f3f145a7c142155e8a3"
+  },
+  "g12-ch6-example-6.53": {
+    "status": "repaired",
+    "reason": "The linear combination has normal (11,−4,20) and constant −1. Substitution gives −11−8+20−1=0.",
+    "sha256": "ec603d6a7ab00d7d2e22200f17077816383abb13f93c7afadc6e0640eb78bedf"
+  },
+  "g12-ch6-example-6.54": {
+    "status": "repaired",
+    "reason": "Subtracting equations preserves the intersection, and the normal (1,2,1) gives 1+2−3=0.",
+    "sha256": "357ecb243e53c2bbf54a5db0e28dde2ea4318af0f1dbe88da2889b421a784a4d"
+  },
+  "g12-ch6-example-6.55": {
+    "status": "repaired",
+    "reason": "The midpoint (2,4,7) lies on the plane and the image displacement is (2,4,8)=2n.",
+    "sha256": "6e058e33af1e8003211862fc551f4bc57f2766de55c4b6eebe154b900a9b7141"
+  },
+  "g12-ch6-example-6.56": {
+    "status": "repaired",
+    "reason": "The base point has residual 2+1+2−5=0. Direction dot normal is 3−4+2=1, so the base point is the unique intersection.",
+    "sha256": "d4e2296297f6b4cc871bd6ee1805866711a0d1f071f642b53404d43eb66aee92"
   }
 }

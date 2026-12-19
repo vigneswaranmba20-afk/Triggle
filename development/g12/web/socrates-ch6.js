@@ -329,7 +329,7 @@ function renderSocratesQuestion(q,prompt,parts=[]){
       }
       if(!walk||scoped){
         const reason=el('section','','vp-stage');
-        const why=echelon?[echelon.why]:scoped&&q.detailWhy?[q.detailWhy]:walk?q.deep.slice(0,1):q.deep;
+        const why=echelon?[echelon.why]:(scoped||hasRasipuramDetail(q))&&q.detailWhy?[q.detailWhy]:walk?q.deep.slice(0,1):q.deep;
         reason.append(el('h3',T('Why this works','இம்முறை ஏன் பொருந்தும்?')),...why.map(paragraph));
         panel.append(reason);
       }

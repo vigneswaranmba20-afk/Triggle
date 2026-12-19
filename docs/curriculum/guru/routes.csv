@@ -5579,322 +5579,322 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,5,g12-ch5-example-5.7,ta,example,1,203,2,geometric hypotheses,1,repaired,2√(25−16)=6 recovers the chord length.,work-numbers|work-inline
 12,5,g12-ch5-example-5.8,ta,example,1,203,1,geometric hypotheses,1,repaired,Every signed centre is three units from both axes. Four independent pairs exhaust the choices.,work-numbers|work-inline
 12,5,g12-ch5-example-5.9,ta,example,1,203,2,geometric hypotheses,1,repaired,The squared radius 5/4 is positive and expansion restores the constant 6 after scaling.,work-numbers|work-inline
-12,6,g12-ch6-ex6.1-q1,en,exercise,1,239,4,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q10,en,exercise,1,239,5,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q11,en,exercise,1,239,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q12,en,exercise,1,239,4,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q13,en,exercise,1,239,5,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q14,en,exercise,1,239,4,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q2,en,exercise,1,239,4,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q3,en,exercise,1,239,4,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q4,en,exercise,1,239,4,geometric hypotheses,1,blocked,Reasoning and translation review open,guidance-numbers|guidance-inline
-12,6,g12-ch6-ex6.1-q5,en,exercise,1,239,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,guidance-numbers|guidance-inline
-12,6,g12-ch6-ex6.1-q6,en,exercise,1,239,4,dimensions and units,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q7,en,exercise,1,239,3,dimensions and units,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q8,en,exercise,1,239,4,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q9,en,exercise,1,239,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,vector-pilot|work-numbers
-12,6,g12-ch6-ex6.10-q1,en,mcq,1,284,1,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q10,en,mcq,1,285,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q11,en,mcq,1,285,1,dimensions and units,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q12,en,mcq,1,285,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q13,en,mcq,1,285,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q14,en,mcq,1,285,1,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q15,en,mcq,1,285,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q16,en,mcq,1,286,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q17,en,mcq,1,286,1,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
-12,6,g12-ch6-ex6.10-q18,en,mcq,1,286,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q19,en,mcq,1,286,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q2,en,mcq,1,284,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q20,en,mcq,1,286,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q21,en,mcq,1,286,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q22,en,mcq,1,286,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q23,en,mcq,1,286,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q24,en,mcq,1,286,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q25,en,mcq,1,286,1,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,work-numbers
-12,6,g12-ch6-ex6.10-q3,en,mcq,1,284,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q4,en,mcq,1,284,1,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q5,en,mcq,1,284,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q6,en,mcq,1,284,1,dimensions and units,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q7,en,mcq,1,285,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q8,en,mcq,1,285,1,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,work-numbers
-12,6,g12-ch6-ex6.10-q9,en,mcq,1,285,1,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q1,en,exercise,1,245,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q10,en,exercise,1,246,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q2,en,exercise,1,245,3,dimensions and units,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q3,en,exercise,1,245,2,dimensions and units,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q4,en,exercise,1,245,3,dimensions and units,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q5,en,exercise,1,245,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q6,en,exercise,1,245,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q7,en,exercise,1,245,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q8,en,exercise,1,246,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q9,en,exercise,1,246,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q1-i,en,exercise,1,250,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q1-ii,en,exercise,1,250,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q2,en,exercise,1,250,4,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q3,en,exercise,1,250,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q4-i,en,exercise,1,250,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q4-ii,en,exercise,1,250,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q5,en,exercise,1,250,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q6,en,exercise,1,250,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,work-numbers
-12,6,g12-ch6-ex6.3-q7,en,exercise,1,250,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q8,en,exercise,1,250,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q1,en,exercise,1,257,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q2,en,exercise,1,257,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q3,en,exercise,1,257,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,guidance-numbers|guidance-inline
-12,6,g12-ch6-ex6.4-q4,en,exercise,1,257,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q5-i,en,exercise,1,257,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q5-ii,en,exercise,1,257,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q5-iii,en,exercise,1,257,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q6,en,exercise,1,257,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q7,en,exercise,1,257,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q8,en,exercise,1,257,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q9,en,exercise,1,257,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.5-q1,en,exercise,1,263,5,equivalence and substitution,1,blocked,Reasoning and translation review open,guidance-numbers
-12,6,g12-ch6-ex6.5-q2,en,exercise,1,263,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.5-q3,en,exercise,1,263,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,guidance-numbers
-12,6,g12-ch6-ex6.5-q4,en,exercise,1,263,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.5-q5,en,exercise,1,263,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.5-q6,en,exercise,1,263,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.5-q7,en,exercise,1,263,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.6-q1,en,exercise,1,267,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.6-q2,en,exercise,1,267,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.6-q3,en,exercise,1,267,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.6-q4,en,exercise,1,267,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.6-q5,en,exercise,1,267,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.6-q6,en,exercise,1,267,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.7-q1,en,exercise,1,271,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.7-q2,en,exercise,1,271,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.7-q3,en,exercise,1,271,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.7-q4,en,exercise,1,271,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.7-q5,en,exercise,1,271,5,equivalence and substitution,1,blocked,Reasoning and translation review open,guidance-numbers|guidance-inline
-12,6,g12-ch6-ex6.7-q6,en,exercise,1,271,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.7-q7,en,exercise,1,271,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.8-q1,en,exercise,1,274,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.8-q2,en,exercise,1,274,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.8-q3,en,exercise,1,274,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.8-q4,en,exercise,1,274,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.9-q1,en,exercise,1,284,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.9-q2,en,exercise,1,284,5,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-12,6,g12-ch6-ex6.9-q3,en,exercise,1,284,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.9-q4,en,exercise,1,284,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.9-q5,en,exercise,1,284,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.9-q6,en,exercise,1,284,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.9-q7,en,exercise,1,284,5,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.9-q8,en,exercise,1,284,5,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.1,en,example,1,233,5,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.10,en,example,1,238,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.11,en,example,1,238,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.12,en,example,1,243,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.13,en,example,1,244,2,dimensions and units,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.14,en,example,1,244,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.15,en,example,1,244,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.16,en,example,1,244,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.17,en,example,1,245,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.18,en,example,1,245,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.19,en,example,1,248,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.2,en,example,1,233,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.20,en,example,1,248,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.21,en,example,1,248,4,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.22,en,example,1,249,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.23,en,example,1,249,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.24,en,example,1,253,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.25,en,example,1,253,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.26,en,example,1,254,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.27,en,example,1,254,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.28,en,example,1,254,3,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.29,en,example,1,256,3,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.3,en,example,1,234,5,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.30,en,example,1,256,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.31,en,example,1,256,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.32,en,example,1,257,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.33,en,example,1,258,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.34,en,example,1,260,5,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.35,en,example,1,261,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-12,6,g12-ch6-example-6.36,en,example,1,262,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.37,en,example,1,262,4,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.38,en,example,1,266,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.39,en,example,1,266,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.4,en,example,1,234,4,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.40,en,example,1,266,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.41,en,example,1,267,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.42,en,example,1,267,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.43,en,example,1,270,5,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.44,en,example,1,270,5,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.45,en,example,1,272,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.46,en,example,1,273,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.47,en,example,1,275,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.48,en,example,1,276,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.49,en,example,1,277,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.5,en,example,1,235,5,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.50,en,example,1,278,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.51,en,example,1,279,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.52,en,example,1,279,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.53,en,example,1,280,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.54,en,example,1,281,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.55,en,example,1,282,5,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.56,en,example,1,283,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.6,en,example,1,235,4,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.7,en,example,1,236,4,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.8,en,example,1,236,3,geometric hypotheses,1,blocked,Reasoning and translation review open,prompt-numbers|prompt-inline
-12,6,g12-ch6-example-6.9,en,example,1,237,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q1,ta,exercise,1,259,4,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q10,ta,exercise,1,259,5,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q11,ta,exercise,1,259,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q12,ta,exercise,1,259,4,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q13,ta,exercise,1,260,5,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q14,ta,exercise,1,260,4,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q2,ta,exercise,1,259,4,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q3,ta,exercise,1,259,4,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q4,ta,exercise,1,259,4,geometric hypotheses,1,blocked,Reasoning and translation review open,guidance-numbers|guidance-inline
-12,6,g12-ch6-ex6.1-q5,ta,exercise,1,259,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,guidance-numbers|guidance-inline
-12,6,g12-ch6-ex6.1-q6,ta,exercise,1,259,4,dimensions and units,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q7,ta,exercise,1,259,3,dimensions and units,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q8,ta,exercise,1,259,4,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.1-q9,ta,exercise,1,259,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,vector-pilot|work-numbers
-12,6,g12-ch6-ex6.10-q1,ta,mcq,1,311,1,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q10,ta,mcq,1,312,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q11,ta,mcq,1,312,1,dimensions and units,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q12,ta,mcq,1,312,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q13,ta,mcq,1,312,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q14,ta,mcq,1,313,1,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q15,ta,mcq,1,313,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q16,ta,mcq,1,313,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q17,ta,mcq,1,313,1,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers
-12,6,g12-ch6-ex6.10-q18,ta,mcq,1,313,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q19,ta,mcq,1,313,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q2,ta,mcq,1,311,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q20,ta,mcq,1,313,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q21,ta,mcq,1,313,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q22,ta,mcq,1,313,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q23,ta,mcq,1,313,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q24,ta,mcq,1,314,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q25,ta,mcq,1,314,1,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,work-numbers
-12,6,g12-ch6-ex6.10-q3,ta,mcq,1,311,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q4,ta,mcq,1,311,1,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q5,ta,mcq,1,311,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q6,ta,mcq,1,312,1,dimensions and units,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q7,ta,mcq,1,312,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.10-q8,ta,mcq,1,312,1,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,work-numbers
-12,6,g12-ch6-ex6.10-q9,ta,mcq,1,312,1,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q1,ta,exercise,1,266,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q10,ta,exercise,1,267,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q2,ta,exercise,1,266,3,dimensions and units,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q3,ta,exercise,1,266,2,dimensions and units,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q4,ta,exercise,1,267,3,dimensions and units,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q5,ta,exercise,1,267,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q6,ta,exercise,1,267,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q7,ta,exercise,1,267,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q8,ta,exercise,1,267,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.2-q9,ta,exercise,1,267,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q1-i,ta,exercise,1,271,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q1-ii,ta,exercise,1,271,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q2,ta,exercise,1,271,4,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q3,ta,exercise,1,271,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q4-i,ta,exercise,1,272,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q4-ii,ta,exercise,1,272,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q5,ta,exercise,1,272,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q6,ta,exercise,1,272,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,work-numbers
-12,6,g12-ch6-ex6.3-q7,ta,exercise,1,272,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.3-q8,ta,exercise,1,272,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q1,ta,exercise,1,280,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q2,ta,exercise,1,280,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q3,ta,exercise,1,280,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,guidance-numbers|guidance-inline
-12,6,g12-ch6-ex6.4-q4,ta,exercise,1,280,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q5-i,ta,exercise,1,280,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q5-ii,ta,exercise,1,280,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q5-iii,ta,exercise,1,280,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q6,ta,exercise,1,280,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q7,ta,exercise,1,280,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q8,ta,exercise,1,280,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.4-q9,ta,exercise,1,280,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.5-q1,ta,exercise,1,286,5,equivalence and substitution,1,blocked,Reasoning and translation review open,guidance-numbers
-12,6,g12-ch6-ex6.5-q2,ta,exercise,1,286,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.5-q3,ta,exercise,1,287,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,guidance-numbers
-12,6,g12-ch6-ex6.5-q4,ta,exercise,1,287,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.5-q5,ta,exercise,1,287,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.5-q6,ta,exercise,1,287,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.5-q7,ta,exercise,1,287,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.6-q1,ta,exercise,1,292,2,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.6-q2,ta,exercise,1,292,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.6-q3,ta,exercise,1,292,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.6-q4,ta,exercise,1,292,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.6-q5,ta,exercise,1,292,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.6-q6,ta,exercise,1,292,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.7-q1,ta,exercise,1,296,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.7-q2,ta,exercise,1,296,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.7-q3,ta,exercise,1,296,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.7-q4,ta,exercise,1,297,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.7-q5,ta,exercise,1,297,5,equivalence and substitution,1,blocked,Reasoning and translation review open,guidance-numbers|guidance-inline
-12,6,g12-ch6-ex6.7-q6,ta,exercise,1,297,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.7-q7,ta,exercise,1,297,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.8-q1,ta,exercise,1,299,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.8-q2,ta,exercise,1,300,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.8-q3,ta,exercise,1,300,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.8-q4,ta,exercise,1,300,5,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.9-q1,ta,exercise,1,311,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.9-q2,ta,exercise,1,311,5,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-12,6,g12-ch6-ex6.9-q3,ta,exercise,1,311,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.9-q4,ta,exercise,1,311,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.9-q5,ta,exercise,1,311,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.9-q6,ta,exercise,1,311,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.9-q7,ta,exercise,1,311,5,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-ex6.9-q8,ta,exercise,1,311,5,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.1,ta,example,1,253,5,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.10,ta,example,1,258,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.11,ta,example,1,258,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.12,ta,example,1,264,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.13,ta,example,1,265,2,dimensions and units,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.14,ta,example,1,265,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.15,ta,example,1,265,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.16,ta,example,1,265,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.17,ta,example,1,266,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.18,ta,example,1,266,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.19,ta,example,1,270,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.2,ta,example,1,253,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.20,ta,example,1,270,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.21,ta,example,1,270,4,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.22,ta,example,1,270,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.23,ta,example,1,271,4,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.24,ta,example,1,275,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.25,ta,example,1,275,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.26,ta,example,1,276,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.27,ta,example,1,276,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.28,ta,example,1,277,3,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.29,ta,example,1,278,3,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.3,ta,example,1,254,5,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.30,ta,example,1,279,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.31,ta,example,1,279,3,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.32,ta,example,1,280,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.33,ta,example,1,281,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.34,ta,example,1,284,5,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.35,ta,example,1,285,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-12,6,g12-ch6-example-6.36,ta,example,1,285,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.37,ta,example,1,286,4,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.38,ta,example,1,290,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.39,ta,example,1,290,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.4,ta,example,1,254,4,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.40,ta,example,1,291,2,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.41,ta,example,1,291,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.42,ta,example,1,291,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.43,ta,example,1,295,5,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.44,ta,example,1,296,5,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.45,ta,example,1,297,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.46,ta,example,1,299,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-inline
-12,6,g12-ch6-example-6.47,ta,example,1,301,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.48,ta,example,1,302,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.49,ta,example,1,304,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.5,ta,example,1,255,5,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.50,ta,example,1,304,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.51,ta,example,1,305,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.52,ta,example,1,305,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.53,ta,example,1,307,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.54,ta,example,1,307,3,equivalence and substitution,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.55,ta,example,1,309,5,orientation and nonzero lengths,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.56,ta,example,1,310,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.6,ta,example,1,255,4,geometric hypotheses,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,6,g12-ch6-example-6.7,ta,example,1,256,4,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,6,g12-ch6-example-6.8,ta,example,1,257,3,geometric hypotheses,1,blocked,Reasoning and translation review open,prompt-numbers|prompt-inline
-12,6,g12-ch6-example-6.9,ta,example,1,257,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
+12,6,g12-ch6-ex6.1-q1,en,exercise,1,239,4,geometric hypotheses,1,repaired,OM·AB = (OB²−OA²)/2 vanishes for equal radii. A diameter gives M=O and no unique OM.,
+12,6,g12-ch6-ex6.1-q10,en,exercise,1,239,5,orientation and nonzero lengths,1,repaired,"The signed determinant cosβ sinα − (−sinβ) cosα has the sine of the oriented turn α+β, including negative turns.",
+12,6,g12-ch6-ex6.1-q11,en,exercise,1,239,3,"givens, intermediate work and conclusion",1,repaired,Separate works 32+4+12=48 and 24+4+4=32 sum to 80 units.,
+12,6,g12-ch6-ex6.1-q12,en,exercise,1,239,4,orientation and nonzero lengths,1,repaired,Lengths √50 and √200 match the force magnitudes. Work sums as (6+16−5)+(20+24+8)=69.,
+12,6,g12-ch6-ex6.1-q13,en,exercise,1,239,5,orientation and nonzero lengths,1,repaired,"Torque (3,−11,−7) has squared length 179 and is orthogonal to r and F. Squared direction cosines sum to 1.",
+12,6,g12-ch6-ex6.1-q14,en,exercise,1,239,4,orientation and nonzero lengths,1,repaired,"Net torque (−96,115,15) equals the sum of the individual torques about the same point. Both scalar products vanish.",
+12,6,g12-ch6-ex6.1-q2,en,exercise,1,239,4,geometric hypotheses,1,repaired,"For noncollinear A,B,C, AM·BC = (AC²−AB²)/2 = 0 with both directions defined.",
+12,6,g12-ch6-ex6.1-q3,en,exercise,1,239,4,geometric hypotheses,1,repaired,PA·PB = OP²−OA² = 0 since P lies on the circle and P differs from both endpoints.,
+12,6,g12-ch6-ex6.1-q4,en,exercise,1,239,4,geometric hypotheses,1,repaired,AC and BD share (u+v)/2. Their dot product is AD²−AB² = 0 in a nondegenerate rhombus.,guidance-numbers|guidance-inline
+12,6,g12-ch6-ex6.1-q5,en,exercise,1,239,3,orientation and nonzero lengths,1,repaired,"The diagonal squared difference is 4u·v. Adjacent angles are supplementary, so all four are right angles.",guidance-numbers|guidance-inline
+12,6,g12-ch6-ex6.1-q6,en,exercise,1,239,4,dimensions and units,1,repaired,"Oriented triangle sum cancels the common edge AC, and c×(d−b) = AC×BD. Take magnitude only after summing.",
+12,6,g12-ch6-ex6.1-q7,en,exercise,1,239,3,dimensions and units,1,repaired,The added displacement λu is parallel to u. Its cross product with u vanishes even for λ=0.,
+12,6,g12-ch6-ex6.1-q8,en,exercise,1,239,4,geometric hypotheses,1,repaired,Each centroid cross product is one third of its cyclic full-triangle product. The three interior areas sum to [ABC].,
+12,6,g12-ch6-ex6.1-q9,en,exercise,1,239,2,orientation and nonzero lengths,1,compliant,On the unit circle the dot product by components equals the cosine of the signed angle difference by evenness and periodicity.,vector-pilot|work-numbers
+12,6,g12-ch6-ex6.10-q1,en,mcq,1,284,1,orientation and nonzero lengths,1,repaired,In either orientation the parallel vectors give a zero cross product. A zero operand also gives zero directly.,
+12,6,g12-ch6-ex6.10-q10,en,mcq,1,285,1,geometric hypotheses,1,repaired,"The unit vectors i,(−i+j)/√2,(i+k)/√2 have determinant 1/2 and satisfy both coefficient equations. Their first angle is 3π/4.",
+12,6,g12-ch6-ex6.10-q11,en,mcq,1,285,1,dimensions and units,1,repaired,The absolute new determinant is |D|² for any orientation. Thus the known volume 8 gives 64 cubic units.,
+12,6,g12-ch6-ex6.10-q12,en,mcq,1,285,1,geometric hypotheses,1,repaired,Both possible normal angles yield a smaller plane angle of zero. A vanishing normal would violate the premise.,
+12,6,g12-ch6-ex6.10-q13,en,mcq,1,285,1,"givens, intermediate work and conclusion",1,repaired,"The difference is (b·c)a−(a·b)c. Both coefficients are nonzero, so equality forces a and c to be nonzero scalar multiples.",
+12,6,g12-ch6-ex6.10-q14,en,mcq,1,285,1,orientation and nonzero lengths,1,repaired,The computed nonzero vector gives −34−63+97=0 with a and −391+294+97=0 with b×c. Both perpendicularity tests pass.,
+12,6,g12-ch6-ex6.10-q15,en,mcq,1,285,1,geometric hypotheses,1,repaired,"A scaled second direction is (2,3,4). Its dot product with (3,−2,0) is 6−6+0=0. Intersection is unnecessary for the direction angle.",
+12,6,g12-ch6-ex6.10-q16,en,mcq,1,286,1,"givens, intermediate work and conclusion",1,repaired,At α=−6 and β=7 the constant is 2+3−12+7=0 and t coefficient is 3−15+12=0. This works for every t.,
+12,6,g12-ch6-ex6.10-q17,en,mcq,1,286,1,geometric hypotheses,1,repaired,Both vectors are nonzero. The squared normalized dot product is 9/(9·2)=1/2. The acute complement is 45°.,work-numbers
+12,6,g12-ch6-ex6.10-q18,en,mcq,1,286,1,"givens, intermediate work and conclusion",1,repaired,"Direction dotted with normal is −1+0−4=−5, so the intersection is unique. At t=1 the point gives 5−1−1=3.",
+12,6,g12-ch6-ex6.10-q19,en,mcq,1,286,1,"givens, intermediate work and conclusion",1,repaired,"The foot −(3,−6,2)/7 satisfies the plane equation and has length one.",
+12,6,g12-ch6-ex6.10-q2,en,mcq,1,284,1,"givens, intermediate work and conclusion",1,repaired,Both repeated-row determinants are zero by antisymmetry. Equivalently α is orthogonal to β×γ.,
+12,6,g12-ch6-ex6.10-q20,en,mcq,1,286,1,"givens, intermediate work and conclusion",1,repaired,"The point (−7,0,0) on plane one has distance |−14+7|/√56=7/(2√14) to plane two.",
+12,6,g12-ch6-ex6.10-q21,en,mcq,1,286,1,"givens, intermediate work and conclusion",1,repaired,Both c=√3 and c=−√3 give squared length 3·1/3=1. The resulting unit vectors are opposites.,
+12,6,g12-ch6-ex6.10-q22,en,mcq,1,286,1,"givens, intermediate work and conclusion",1,repaired,"The parameter-zero point is (1,−2,−1). Adding (0,6,−1) gives (1,4,−2). Every other pair fails x=1.",
+12,6,g12-ch6-ex6.10-q23,en,mcq,1,286,1,"givens, intermediate work and conclusion",1,repaired,Both constants give |3+k|=6 and distance 6/√3=2√3. Half that is the origin distance √3.,
+12,6,g12-ch6-ex6.10-q24,en,mcq,1,286,1,"givens, intermediate work and conclusion",1,repaired,"At (−1/2,−2) the normals are (2,1/2,1) and (4,1,2). Their ratio is two but 5≠6, giving distinct parallel planes.",
+12,6,g12-ch6-ex6.10-q25,en,mcq,1,286,1,orientation and nonzero lengths,1,repaired,The two algebraic roots ±2√3 both give distance 1/5. Only 2√3 satisfies λ>0.,work-numbers
+12,6,g12-ch6-ex6.10-q3,en,mcq,1,284,1,"givens, intermediate work and conclusion",1,repaired,"With first two edges i,j, third edge 2k gives +2 and −2k gives −2. All pairwise scalar products remain zero.",
+12,6,g12-ch6-ex6.10-q4,en,mcq,1,284,1,orientation and nonzero lengths,1,repaired,"For a=i and b=j, choosing c=i gives j, while c=−i gives −j. Both satisfy the printed relations.",
+12,6,g12-ch6-ex6.10-q5,en,mcq,1,284,1,"givens, intermediate work and conclusion",1,repaired,"Cyclic permutations preserve +1. The last denominator swaps b,c and gives −1. The sum is 1+1−1.",
+12,6,g12-ch6-ex6.10-q6,en,mcq,1,284,1,dimensions and units,1,repaired,"After subtracting edge one from both other edges the determinant is triangular with diagonal 1,1,π. Its absolute value is π.",
+12,6,g12-ch6-ex6.10-q7,en,mcq,1,285,1,geometric hypotheses,1,repaired,The acute and obtuse angles each give sin²θ=1/4. Only π/6 appears in the printed options.,
+12,6,g12-ch6-ex6.10-q8,en,mcq,1,285,1,orientation and nonzero lengths,1,repaired,"Directly a×b=(−1,1,0), then (a×b)×c=(0,0,−1)=b−a. The independent pair gives unique coefficients.",work-numbers
+12,6,g12-ch6-ex6.10-q9,en,mcq,1,285,1,orientation and nonzero lengths,1,repaired,"v×w=Dc by the vector triple product. With u·c=D the determinant is 9, and the outer square gives 81.",
+12,6,g12-ch6-ex6.2-q1,en,exercise,1,245,2,orientation and nonzero lengths,1,repaired,The determinant in the given order is 24. Reversing b and c would give −24.,
+12,6,g12-ch6-ex6.2-q10,en,exercise,1,246,3,geometric hypotheses,1,repaired,Both unit normals give squared signed area |a|²|b|² sin²(π/6)=|a|²|b|²/4.,
+12,6,g12-ch6-ex6.2-q2,en,exercise,1,245,3,dimensions and units,1,repaired,The signed determinant is −264+224+760=720. Reversing the base edges leaves its absolute value unchanged.,
+12,6,g12-ch6-ex6.2-q3,en,exercise,1,245,2,dimensions and units,1,repaired,Both roots satisfy the volume condition: |90| at −5 and |−90| at 85. The affine signed determinant has nonzero slope.,
+12,6,g12-ch6-ex6.2-q4,en,exercise,1,245,3,dimensions and units,1,repaired,"Cyclic permutations are even. Three terms survive, all D with |D|=4, and exchanging two edges realizes the other sign.",
+12,6,g12-ch6-ex6.2-q5,en,exercise,1,245,3,orientation and nonzero lengths,1,repaired,"Base area squared is 300 by the Gram determinant, and (2√3/5)(10√3)=12 recovers the volume.",
+12,6,g12-ch6-ex6.2-q6,en,exercise,1,245,2,orientation and nonzero lengths,1,repaired,"First two vectors are not proportional. The third is exactly their sum, so the three rows have rank two.",
+12,6,g12-ch6-ex6.2-q7,en,exercise,1,245,2,orientation and nonzero lengths,1,repaired,"The unique root is c₃=2 and the resulting vector equals 2a−b, proving sufficiency.",
+12,6,g12-ch6-ex6.2-q8,en,exercise,1,246,3,orientation and nonzero lengths,1,repaired,"(1,−1,1)·(y,x,1+x−y)=1 identically. No division restricts either parameter.",
+12,6,g12-ch6-ex6.2-q9,en,exercise,1,246,3,orientation and nonzero lengths,1,repaired,"The determinant is c²−ab. With a=b=1,c=−1 it vanishes but c is not the nonnegative geometric mean.",
+12,6,g12-ch6-ex6.3-q1-i,en,exercise,1,250,2,orientation and nonzero lengths,1,repaired,"Independent expansion 2b−(6)a gives (-2, 14, -22), matching the two ordered cross products.",
+12,6,g12-ch6-ex6.3-q1-ii,en,exercise,1,250,2,orientation and nonzero lengths,1,repaired,"Independent expansion 2b−(-6)c gives (22, 14, 2), matching the two ordered cross products.",
+12,6,g12-ch6-ex6.3-q2,en,exercise,1,250,4,orientation and nonzero lengths,1,repaired,"Each coordinate is omitted once and included twice across the three projections, leaving exactly 2a.",
+12,6,g12-ch6-ex6.3-q3,en,exercise,1,250,2,"givens, intermediate work and conclusion",1,repaired,Adding the three argument vectors telescopes to zero. Dependence makes their signed volume zero for all vectors.,
+12,6,g12-ch6-ex6.3-q4-i,en,exercise,1,250,3,orientation and nonzero lengths,1,repaired,"Independent expansion -11b−(-7)a gives (-19, -34, -29), matching the two ordered cross products.",
+12,6,g12-ch6-ex6.3-q4-ii,en,exercise,1,250,3,orientation and nonzero lengths,1,repaired,"Independent expansion -11b−(19)c gives (-14, -17, -79), matching the two ordered cross products.",
+12,6,g12-ch6-ex6.3-q5,en,exercise,1,250,3,orientation and nonzero lengths,1,repaired,Lagrange’s identity independently gives 14(−3)−8(4)=−74.,
+12,6,g12-ch6-ex6.3-q6,en,exercise,1,250,3,orientation and nonzero lengths,1,repaired,"Both inner cross products belong to the same one-dimensional normal subspace, including zero. Alternation gives the zero vector.",work-numbers
+12,6,g12-ch6-ex6.3-q7,en,exercise,1,250,3,orientation and nonzero lengths,1,repaired,"Solving the independent component system yields (0,10,−3). The common vector is (11,−16,7).",
+12,6,g12-ch6-ex6.3-q8,en,exercise,1,250,3,geometric hypotheses,1,repaired,"Independence forces a·c=1/2 and a·b=0. Unit vectors i,j,(1/2,0,√3/2) realize both and the given product.",
+12,6,g12-ch6-ex6.4-q1,en,exercise,1,257,3,equivalence and substitution,1,repaired,"At t=0 the fixed point is recovered. The displacement (2t,−6t,7t) has zero cross product with (2,−6,7).",
+12,6,g12-ch6-ex6.4-q2,en,exercise,1,257,3,equivalence and substitution,1,repaired,"The original 8−z reverses the last sign. At s=0 the new point is recovered with direction (−4,5,−6).",
+12,6,g12-ch6-ex6.4-q3,en,exercise,1,257,3,"givens, intermediate work and conclusion",1,repaired,"The xz point gives all ratios 7/3, the yz point gives all ratios −3. Both are outside the finite segment.",guidance-numbers|guidance-inline
+12,6,g12-ch6-ex6.4-q4,en,exercise,1,257,5,equivalence and substitution,1,repaired,"t=0,1 recover the two endpoints. The squared direction cosines sum to (4+9+36)/49=1.",
+12,6,g12-ch6-ex6.4-q5-i,en,exercise,1,257,2,geometric hypotheses,1,repaired,"The directions are negatives, with absolute cosine one. The smaller angle is zero, outside the strict acute interval.",
+12,6,g12-ch6-ex6.4-q5-ii,en,exercise,1,257,3,geometric hypotheses,1,repaired,15/√300 = √3/2 gives 30° on the smaller-angle range. Reversing either direction preserves it.,
+12,6,g12-ch6-ex6.4-q5-iii,en,exercise,1,257,2,geometric hypotheses,1,repaired,"Both lines contain the origin. Dot product 6−24+18=0 gives a right angle, outside the strict acute interval.",
+12,6,g12-ch6-ex6.4-q6,en,exercise,1,257,2,geometric hypotheses,1,repaired,BA²=BC²=9 and AC²=18. Thus the right angle is at B by the converse of Pythagoras.,
+12,6,g12-ch6-ex6.4-q7,en,exercise,1,257,3,"givens, intermediate work and conclusion",1,repaired,"Substitution gives (15,3,−5)=3(5,1,−5/3). The fixed endpoints differ by a vector not parallel to either direction.",
+12,6,g12-ch6-ex6.4-q8,en,exercise,1,257,3,orientation and nonzero lengths,1,repaired,"The only orthogonal directions occur at admissible m=1. Matching x,z then forces incompatible y values 23/4 and −1.",
+12,6,g12-ch6-ex6.4-q9,en,exercise,1,257,3,"givens, intermediate work and conclusion",1,repaired,"The line A+t(−3,1,1) contains B and C at t=1,−2 respectively.",
+12,6,g12-ch6-ex6.5-q1,en,exercise,1,263,5,equivalence and substitution,1,repaired,"The direction is orthogonal to both inputs. Determinants 72 and −33 rule out either intersection, so no common intersecting perpendicular through the prescribed point exists.",guidance-numbers
+12,6,g12-ch6-ex6.5-q2,en,exercise,1,263,3,"givens, intermediate work and conclusion",1,repaired,"Solving for a connector perpendicular to both lines gives s=9, t=23/5. Its length is 7/√5.",
+12,6,g12-ch6-ex6.5-q3,en,exercise,1,263,3,"givens, intermediate work and conclusion",1,repaired,"For m=9/2 both lines contain (−2,−11/2,−5). The independent x and z equations allow only this pair of parameters.",guidance-numbers
+12,6,g12-ch6-ex6.5-q4,en,exercise,1,263,3,"givens, intermediate work and conclusion",1,repaired,"At (6,2,1), the first pair of ratios equals 1, the second pair equals 0, and both fixed coordinates hold.",
+12,6,g12-ch6-ex6.5-q5,en,exercise,1,263,4,"givens, intermediate work and conclusion",1,repaired,"The original parameters s=22/7, t=19/7 give the connector (4,−6,12)/7 of length 2, perpendicular to both directions.",
+12,6,g12-ch6-ex6.5-q6,en,exercise,1,263,5,equivalence and substitution,1,repaired,Removing the parallel component leaves squared length 14−1/6=83/6. It is attained at t=1/6 from the new point.,
+12,6,g12-ch6-ex6.5-q7,en,exercise,1,263,5,equivalence and substitution,1,repaired,"H=(1,6,0) gives equal original ratios of 1. PH=(−4,2,−2) gives −8+6+2=0 with the direction.",
+12,6,g12-ch6-ex6.6-q1,en,exercise,1,267,2,equivalence and substitution,1,repaired,"The two feet ±7(3,−4,5)/√50 both have length 7, and give different planes unless the orientation is fixed.",
+12,6,g12-ch6-ex6.6-q2,en,exercise,1,267,5,equivalence and substitution,1,repaired,"The foot 5(12,3,−4)/13 has norm 5 and gives 5(144+9+16)/13=65.",
+12,6,g12-ch6-ex6.6-q3,en,exercise,1,267,3,equivalence and substitution,1,repaired,"At (2,6,3), 2+3·6+5·3=35. The nonzero coefficient vector equals the given normal.",
+12,6,g12-ch6-ex6.6-q4,en,exercise,1,267,3,geometric hypotheses,1,repaired,The English acute condition selects k=3. The Tamil equal-angle wording also admits k=−3. Both planes reduce to x+y+z=2.,
+12,6,g12-ch6-ex6.6-q5,en,exercise,1,267,3,"givens, intermediate work and conclusion",1,repaired,"The points (2,0,0),(0,3,0),(0,0,−4) give 6(2)=4(3)=(−3)(−4)=12.",
+12,6,g12-ch6-ex6.6-q6,en,exercise,1,267,3,geometric hypotheses,1,repaired,"Substitution of each of the three intercepts gives 3, and averaging them recovers (u,v,w).",
+12,6,g12-ch6-ex6.7-q1,en,exercise,1,271,5,equivalence and substitution,1,repaired,"Both directions are orthogonal to (1,−2,4). Their base points give 15 and −13, distinct from the required 20.",
+12,6,g12-ch6-ex6.7-q2,en,exercise,1,271,3,equivalence and substitution,1,repaired,The point products 6+8−5 and 27+12−30 both equal 9. The normal product 6+24−30 vanishes.,
+12,6,g12-ch6-ex6.7-q3,en,exercise,1,271,5,equivalence and substitution,1,repaired,"Both points give −14. The line direction gives 36+44−80=0, but its starting point gives 61.",
+12,6,g12-ch6-ex6.7-q4,en,exercise,1,271,5,equivalence and substitution,1,repaired,"The new normal gives 1+20−21=0 and 3−10+7=0. The line starts at a point with product −37, distinct from 9.",
+12,6,g12-ch6-ex6.7-q5,en,exercise,1,271,5,equivalence and substitution,1,repaired,On the given line the left side is −4+s(18+2−20)=−4. The normals give 9−4−5=0.,guidance-numbers|guidance-inline
+12,6,g12-ch6-ex6.7-q6,en,exercise,1,271,5,equivalence and substitution,1,repaired,The independent displacements give products −8−24+32=0 and 6−6=0. All three points give 16.,
+12,6,g12-ch6-ex6.7-q7,en,exercise,1,271,3,equivalence and substitution,1,repaired,The parameter coefficients give −3+10−7=0 and −15−20+35=0. The sole remaining term is 18−5−7=6.,
+12,6,g12-ch6-ex6.8-q1,en,exercise,1,274,5,equivalence and substitution,1,repaired,"Taking s=t=−1 gives (1,3,2) on both lines and 17−141−48=−172 on the proposed plane.",
+12,6,g12-ch6-ex6.8-q2,en,exercise,1,274,3,"givens, intermediate work and conclusion",1,repaired,"At ratios 1/5 and −2/5 the lines meet at (11/5,16/5,23/5), giving (11+32−23)/5=4.",
+12,6,g12-ch6-ex6.8-q3,en,exercise,1,274,3,"givens, intermediate work and conclusion",1,repaired,"Factoring gives 2(2−m²)(m²+3)=0. Both surviving m give the same direction and distinct lines because (2,0,−2) is not proportional to (1,2,2).",
+12,6,g12-ch6-ex6.8-q4,en,exercise,1,274,5,equivalence and substitution,1,repaired,For −2 the y+z changes are −2+2 and 2−2. For 2 the y−z changes are 2−2 on both lines. Both left sides start at −1.,
+12,6,g12-ch6-ex6.9-q1,en,exercise,1,284,3,"givens, intermediate work and conclusion",1,repaired,"6F₁+F₂ has coefficients (15,−47,28,−7). The extra point gives −30−47+84−7=0 and is off the common line.",
+12,6,g12-ch6-ex6.9-q2,en,exercise,1,284,5,"givens, intermediate work and conclusion",1,repaired,"With weights a,b the squared condition reduces to 0=8a(7a+2b). The choices a=0 and (a,b)=(2,−7) both give 2/√3 before squaring. EN p291 and TA p319 keys give only the latter.",work-numbers
+12,6,g12-ch6-ex6.9-q3,en,exercise,1,284,3,geometric hypotheses,1,repaired,"Lengths 3 and 7 give 8/21. The direction component within the plane has squared length 9−64/49>0, so the angle is strictly acute.",
+12,6,g12-ch6-ex6.9-q4,en,exercise,1,284,3,geometric hypotheses,1,repaired,The dot product is −2. Reversing the second normal makes it +2 and 2²<6·9 proves the smaller angle is acute.,
+12,6,g12-ch6-ex6.9-q5,en,exercise,1,284,3,"givens, intermediate work and conclusion",1,repaired,"The point gives normal product −11, while every point on the original plane gives −7. Their difference in absolute value is 4.",
+12,6,g12-ch6-ex6.9-q6,en,exercise,1,284,2,orientation and nonzero lengths,1,repaired,"Subtracting (1,−1,1)/3 gives the foot (2/3,−5/3,8/3), whose plane product is 15/3=5. The displacement length is √3/3.",
+12,6,g12-ch6-ex6.9-q7,en,exercise,1,284,5,geometric hypotheses,1,repaired,"All three ratios at (2,2,0) equal one and 4−2+0=2. The positive dot product 2 is below 3√6.",
+12,6,g12-ch6-ex6.9-q8,en,exercise,1,284,5,orientation and nonzero lengths,1,repaired,"The point expression is 16−2=14. Moving by −(1,2,3) subtracts 14, giving a point on the plane and distance 14/√14=√14.",
+12,6,g12-ch6-example-6.1,en,example,1,233,5,geometric hypotheses,1,repaired,"CA is opposite AC, so CA·AB=−bc cos A. Cyclic replacement gives the other two equations.",
+12,6,g12-ch6-example-6.10,en,example,1,238,3,"givens, intermediate work and conclusion",1,repaired,"The two works at λ=−4 are 9+8−6=11 and 6−4+3=5, giving 16.",work-numbers|work-inline
+12,6,g12-ch6-example-6.11,en,example,1,238,3,"givens, intermediate work and conclusion",1,repaired,"Torque (−1,0,−2) gives zero dot products with both inputs. Its squared norm is 5.",work-inline
+12,6,g12-ch6-example-6.12,en,example,1,243,2,"givens, intermediate work and conclusion",1,repaired,"Cross product (6,5,4) dotted with (−3,−1,5) gives −18−5+20=−3.",work-numbers|work-inline
+12,6,g12-ch6-example-6.13,en,example,1,244,2,dimensions and units,1,repaired,"(1,2,−1)×(3,−1,2)=(3,−5,−7). Dotting yields −7, volume 7.",
+12,6,g12-ch6-example-6.14,en,example,1,244,2,orientation and nonzero lengths,1,repaired,"The third row equals the sum of the first two, directly proving dependence.",
+12,6,g12-ch6-example-6.15,en,example,1,244,3,"givens, intermediate work and conclusion",1,repaired,"The first two rows have cross product (−7,7,7), giving −7−21+28=0 at m=−3. Slope 7 ensures uniqueness.",
+12,6,g12-ch6-example-6.16,en,example,1,244,3,"givens, intermediate work and conclusion",1,repaired,"The three displacement vectors sum to (10−6−4,−12+10+2,−4−6+10)=(0,0,0).",
+12,6,g12-ch6-example-6.17,en,example,1,245,3,orientation and nonzero lengths,1,repaired,"The coefficient rows (1,1,0),(0,1,1),(1,0,1) have determinant 2, hence multiply the zero original determinant by 2.",work-inline
+12,6,g12-ch6-example-6.18,en,example,1,245,3,orientation and nonzero lengths,1,repaired,The row transformation has determinant 1 and preserves signed volume even for dependent vectors.,work-inline
+12,6,g12-ch6-example-6.19,en,example,1,248,3,"givens, intermediate work and conclusion",1,repaired,"Cyclic order gives both v·a and u·c equal to D, so u·(v×w)=D² without division by D.",
+12,6,g12-ch6-example-6.2,en,example,1,233,3,geometric hypotheses,1,repaired,"Dotting closure with BC gives a²−ab cos C−ac cos B=0, and cyclic permutation proves the other projections.",
+12,6,g12-ch6-example-6.20,en,example,1,248,3,"givens, intermediate work and conclusion",1,repaired,"(a×b)·c=a·(b×c) while (a×b)·a=0, preserving the vector multiplier a.",
+12,6,g12-ch6-example-6.21,en,example,1,248,4,orientation and nonzero lengths,1,repaired,Expanding p×q directly and as −q×p preserves signs and proves both forms without nonzero assumptions.,
+12,6,g12-ch6-example-6.22,en,example,1,249,3,"givens, intermediate work and conclusion",1,repaired,"Direct cross products a×b=(7,0,−7), b×c=(14,3,−13) recover the two distinct results.",work-inline
+12,6,g12-ch6-example-6.23,en,example,1,249,4,"givens, intermediate work and conclusion",1,repaired,"Taking independent linear combinations 28c−12d and 10b−34a gives (−24,24,−40), orthogonal to both inner products.",
+12,6,g12-ch6-example-6.24,en,example,1,253,3,equivalence and substitution,1,repaired,"The three nonzero denominators restore the same parameter, and t=0 includes the base point.",work-inline
+12,6,g12-ch6-example-6.25,en,example,1,253,3,equivalence and substitution,1,repaired,"The squared components sum to 14/14=1. Cross product and all ratios vanish at (3,−2,6).",work-inline
+12,6,g12-ch6-example-6.26,en,example,1,254,3,equivalence and substitution,1,repaired,"The direction is −2 times the parameter coefficient, and t=0 returns (−4,2,−3).",
+12,6,g12-ch6-example-6.27,en,example,1,254,3,equivalence and substitution,1,repaired,"At t=6 the second endpoint is (13,−5,2). Nonzero z coefficient gives a unique crossing at t=4.",
+12,6,g12-ch6-example-6.28,en,example,1,254,3,geometric hypotheses,1,repaired,"All cosine inputs lie in [−1,1], squared sum 1, negative third gives obtuse γ for the indicated orientation.",work-numbers|work-inline
+12,6,g12-ch6-example-6.29,en,example,1,256,3,geometric hypotheses,1,repaired,"Both squared lengths are positive, 9 and 81. The cosine 18/27 lies strictly between zero and one.",work-numbers|work-inline
+12,6,g12-ch6-example-6.3,en,example,1,234,5,angle range and denominators,1,repaired,The y components contribute (−sin α)sin β. The angle argument uses only evenness and periodicity.,
+12,6,g12-ch6-example-6.30,en,example,1,256,3,geometric hypotheses,1,repaired,Zero dot product with nonzero lengths yields a right angle. Connector triple product 18+12−36=−6 excludes intersection.,
+12,6,g12-ch6-example-6.31,en,example,1,256,3,orientation and nonzero lengths,1,repaired,"Direction dot product −4+3+1=0, but the nonzero triple product −52 excludes a point of intersection.",
+12,6,g12-ch6-example-6.32,en,example,1,257,3,"givens, intermediate work and conclusion",1,repaired,"Directions are proportional, while (2,1,1) joining the base points is not a multiple of either.",work-numbers|work-inline
+12,6,g12-ch6-example-6.33,en,example,1,258,3,"givens, intermediate work and conclusion",1,repaired,"The planar determinant 11 gives a unique pair, and 4(−1)−(−1)=−3 verifies the remaining coordinate.",work-inline
+12,6,g12-ch6-example-6.34,en,example,1,260,5,equivalence and substitution,1,repaired,"Both lines contain (3,6,1). The normal has dot products 16−18+2=0 and 8−12+4=0.",work-numbers|work-inline
+12,6,g12-ch6-example-6.35,en,example,1,261,3,"givens, intermediate work and conclusion",1,repaired,"(0,2,−3)+2(1,2,3)=(2,6,3) attains zero separation.",work-numbers
+12,6,g12-ch6-example-6.36,en,example,1,262,3,"givens, intermediate work and conclusion",1,repaired,The squared perpendicular separation is |w|²−(w·u)²/|u|²=46−49/9=365/9.,work-inline
+12,6,g12-ch6-example-6.37,en,example,1,262,4,orientation and nonzero lengths,1,repaired,Squared distance 14t²−28t+40=14(t−1)²+26 attains its minimum uniquely at t=1.,work-numbers|work-inline
+12,6,g12-ch6-example-6.38,en,example,1,266,3,equivalence and substitution,1,repaired,"The feet ±12n/7 have length 12 and dot product ±84 with n, exhausting both parallel planes.",
+12,6,g12-ch6-example-6.39,en,example,1,266,3,equivalence and substitution,1,repaired,"The point (0,2,0) gives 8/√34 and the normal has squared length 34/34.",work-numbers|work-inline
+12,6,g12-ch6-example-6.4,en,example,1,234,4,geometric hypotheses,1,repaired,Each cyclic product equals twice the same positive area in magnitude. Dividing by abc then taking reciprocals is valid.,
+12,6,g12-ch6-example-6.40,en,example,1,266,2,orientation and nonzero lengths,1,repaired,"The unit normal squared norm is 169/169, and multiplying by 13 recovers constant 5.",
+12,6,g12-ch6-example-6.41,en,example,1,267,3,equivalence and substitution,1,repaired,"Substitution 2·4−2−3=3 and normal (2,−1,1) determine the plane uniquely.",work-numbers|work-inline
+12,6,g12-ch6-example-6.42,en,example,1,267,3,"givens, intermediate work and conclusion",1,repaired,"At k=0 the coefficient triples (1,1,−2) and (2,2,−4) give distinct parallel planes, disproving an unconditional claim.",work-numbers|work-inline
+12,6,g12-ch6-example-6.43,en,example,1,270,5,equivalence and substitution,1,repaired,The normal dot products are −18+24−6=0 and −9+8+1=0. The base point gives 13.,work-numbers|work-inline
+12,6,g12-ch6-example-6.44,en,example,1,270,5,equivalence and substitution,1,repaired,"Substituting both points yields 3. Dotting (1,2,3) with (3,0,−1) and (1,1,−1) gives zero.",work-numbers|work-inline
+12,6,g12-ch6-example-6.45,en,example,1,272,2,"givens, intermediate work and conclusion",1,repaired,Substitution gives 8−t=8 exactly at t=0. The unique intersection is the base point.,work-numbers|work-inline
+12,6,g12-ch6-example-6.46,en,example,1,273,3,equivalence and substitution,1,repaired,Base points give −1+6−5=0 and 2−8+6=0. Direction dot products 3−10+7 and 1−8+7 both vanish.,work-inline
+12,6,g12-ch6-example-6.47,en,example,1,275,3,geometric hypotheses,1,repaired,"The squared cosine is 64/(12·24)=2/9, so the smaller angle has positive cosine √2/3.",
+12,6,g12-ch6-example-6.48,en,example,1,276,3,geometric hypotheses,1,repaired,The squared sine is 16/18=8/9. A strict interior angle therefore exists.,
+12,6,g12-ch6-example-6.49,en,example,1,277,2,"givens, intermediate work and conclusion",1,repaired,"Moving P by (2/7)(6,−3,2) adds 14 to the residual, reaching the plane at distance 2.",work-numbers|work-inline
+12,6,g12-ch6-example-6.5,en,example,1,235,5,angle range and denominators,1,repaired,"For β=0, α=π/2 the product is i×j=k. Reversal negates the determinant, including clockwise cases.",
+12,6,g12-ch6-example-6.50,en,example,1,278,3,"givens, intermediate work and conclusion",1,repaired,"The plane expression along the line is 5+t, giving t=0 uniquely. Squared distance to (5,−5,−10) equals 181.",work-numbers|work-inline
+12,6,g12-ch6-example-6.51,en,example,1,279,2,"givens, intermediate work and conclusion",1,repaired,"The signed normal coordinates are −1/3 and −5/6, separated by 1/2.",
+12,6,g12-ch6-example-6.52,en,example,1,279,2,"givens, intermediate work and conclusion",1,repaired,The signed normal positions are 6/3 and 27/9. Their separation is 1.,work-numbers|work-inline
+12,6,g12-ch6-example-6.53,en,example,1,280,3,equivalence and substitution,1,repaired,"The linear combination has normal (11,−4,20) and constant −1. Substitution gives −11−8+20−1=0.",work-numbers|work-inline
+12,6,g12-ch6-example-6.54,en,example,1,281,3,equivalence and substitution,1,repaired,"Subtracting equations preserves the intersection, and the normal (1,2,1) gives 1+2−3=0.",work-numbers|work-inline
+12,6,g12-ch6-example-6.55,en,example,1,282,5,orientation and nonzero lengths,1,repaired,"The midpoint (2,4,7) lies on the plane and the image displacement is (2,4,8)=2n.",work-numbers|work-inline
+12,6,g12-ch6-example-6.56,en,example,1,283,2,"givens, intermediate work and conclusion",1,repaired,"The base point has residual 2+1+2−5=0. Direction dot normal is 3−4+2=1, so the base point is the unique intersection.",work-numbers|work-inline
+12,6,g12-ch6-example-6.6,en,example,1,235,4,geometric hypotheses,1,repaired,The mixed products cancel and the remaining 2b²+2c² equals 4(AD²+BD²).,work-numbers|work-inline
+12,6,g12-ch6-example-6.7,en,example,1,236,4,geometric hypotheses,1,repaired,The unique intersection of two nonparallel altitudes satisfies c·(a−b)=0. If c=0 it is C itself.,
+12,6,g12-ch6-example-6.8,en,example,1,236,3,geometric hypotheses,1,repaired,Bilinearity gives (−1/2)(−1/2)=1/4 for the area multiplier.,prompt-numbers|prompt-inline
+12,6,g12-ch6-example-6.9,en,example,1,237,3,"givens, intermediate work and conclusion",1,repaired,"Individual works are 4+20−6=18 and −2−8+1=−9, summing to 9.",
+12,6,g12-ch6-ex6.1-q1,ta,exercise,1,259,4,geometric hypotheses,1,repaired,OM·AB = (OB²−OA²)/2 vanishes for equal radii. A diameter gives M=O and no unique OM.,
+12,6,g12-ch6-ex6.1-q10,ta,exercise,1,259,5,orientation and nonzero lengths,1,repaired,"The signed determinant cosβ sinα − (−sinβ) cosα has the sine of the oriented turn α+β, including negative turns.",
+12,6,g12-ch6-ex6.1-q11,ta,exercise,1,259,3,"givens, intermediate work and conclusion",1,repaired,Separate works 32+4+12=48 and 24+4+4=32 sum to 80 units.,
+12,6,g12-ch6-ex6.1-q12,ta,exercise,1,259,4,orientation and nonzero lengths,1,repaired,Lengths √50 and √200 match the force magnitudes. Work sums as (6+16−5)+(20+24+8)=69.,
+12,6,g12-ch6-ex6.1-q13,ta,exercise,1,260,5,orientation and nonzero lengths,1,repaired,"Torque (3,−11,−7) has squared length 179 and is orthogonal to r and F. Squared direction cosines sum to 1.",
+12,6,g12-ch6-ex6.1-q14,ta,exercise,1,260,4,orientation and nonzero lengths,1,repaired,"Net torque (−96,115,15) equals the sum of the individual torques about the same point. Both scalar products vanish.",
+12,6,g12-ch6-ex6.1-q2,ta,exercise,1,259,4,geometric hypotheses,1,repaired,"For noncollinear A,B,C, AM·BC = (AC²−AB²)/2 = 0 with both directions defined.",
+12,6,g12-ch6-ex6.1-q3,ta,exercise,1,259,4,geometric hypotheses,1,repaired,PA·PB = OP²−OA² = 0 since P lies on the circle and P differs from both endpoints.,
+12,6,g12-ch6-ex6.1-q4,ta,exercise,1,259,4,geometric hypotheses,1,repaired,AC and BD share (u+v)/2. Their dot product is AD²−AB² = 0 in a nondegenerate rhombus.,guidance-numbers|guidance-inline
+12,6,g12-ch6-ex6.1-q5,ta,exercise,1,259,3,orientation and nonzero lengths,1,repaired,"The diagonal squared difference is 4u·v. Adjacent angles are supplementary, so all four are right angles.",guidance-numbers|guidance-inline
+12,6,g12-ch6-ex6.1-q6,ta,exercise,1,259,4,dimensions and units,1,repaired,"Oriented triangle sum cancels the common edge AC, and c×(d−b) = AC×BD. Take magnitude only after summing.",
+12,6,g12-ch6-ex6.1-q7,ta,exercise,1,259,3,dimensions and units,1,repaired,The added displacement λu is parallel to u. Its cross product with u vanishes even for λ=0.,
+12,6,g12-ch6-ex6.1-q8,ta,exercise,1,259,4,geometric hypotheses,1,repaired,Each centroid cross product is one third of its cyclic full-triangle product. The three interior areas sum to [ABC].,
+12,6,g12-ch6-ex6.1-q9,ta,exercise,1,259,2,orientation and nonzero lengths,1,compliant,On the unit circle the dot product by components equals the cosine of the signed angle difference by evenness and periodicity.,vector-pilot|work-numbers
+12,6,g12-ch6-ex6.10-q1,ta,mcq,1,311,1,orientation and nonzero lengths,1,repaired,In either orientation the parallel vectors give a zero cross product. A zero operand also gives zero directly.,
+12,6,g12-ch6-ex6.10-q10,ta,mcq,1,312,1,geometric hypotheses,1,repaired,"The unit vectors i,(−i+j)/√2,(i+k)/√2 have determinant 1/2 and satisfy both coefficient equations. Their first angle is 3π/4.",
+12,6,g12-ch6-ex6.10-q11,ta,mcq,1,312,1,dimensions and units,1,repaired,The absolute new determinant is |D|² for any orientation. Thus the known volume 8 gives 64 cubic units.,
+12,6,g12-ch6-ex6.10-q12,ta,mcq,1,312,1,geometric hypotheses,1,repaired,Both possible normal angles yield a smaller plane angle of zero. A vanishing normal would violate the premise.,
+12,6,g12-ch6-ex6.10-q13,ta,mcq,1,312,1,"givens, intermediate work and conclusion",1,repaired,"The difference is (b·c)a−(a·b)c. Both coefficients are nonzero, so equality forces a and c to be nonzero scalar multiples.",
+12,6,g12-ch6-ex6.10-q14,ta,mcq,1,313,1,orientation and nonzero lengths,1,repaired,The computed nonzero vector gives −34−63+97=0 with a and −391+294+97=0 with b×c. Both perpendicularity tests pass.,
+12,6,g12-ch6-ex6.10-q15,ta,mcq,1,313,1,geometric hypotheses,1,repaired,"A scaled second direction is (2,3,4). Its dot product with (3,−2,0) is 6−6+0=0. Intersection is unnecessary for the direction angle.",
+12,6,g12-ch6-ex6.10-q16,ta,mcq,1,313,1,"givens, intermediate work and conclusion",1,repaired,At α=−6 and β=7 the constant is 2+3−12+7=0 and t coefficient is 3−15+12=0. This works for every t.,
+12,6,g12-ch6-ex6.10-q17,ta,mcq,1,313,1,geometric hypotheses,1,repaired,Both vectors are nonzero. The squared normalized dot product is 9/(9·2)=1/2. The acute complement is 45°.,work-numbers
+12,6,g12-ch6-ex6.10-q18,ta,mcq,1,313,1,"givens, intermediate work and conclusion",1,repaired,"Direction dotted with normal is −1+0−4=−5, so the intersection is unique. At t=1 the point gives 5−1−1=3.",
+12,6,g12-ch6-ex6.10-q19,ta,mcq,1,313,1,"givens, intermediate work and conclusion",1,repaired,"The foot −(3,−6,2)/7 satisfies the plane equation and has length one.",
+12,6,g12-ch6-ex6.10-q2,ta,mcq,1,311,1,"givens, intermediate work and conclusion",1,repaired,Both repeated-row determinants are zero by antisymmetry. Equivalently α is orthogonal to β×γ.,
+12,6,g12-ch6-ex6.10-q20,ta,mcq,1,313,1,"givens, intermediate work and conclusion",1,repaired,"The point (−7,0,0) on plane one has distance |−14+7|/√56=7/(2√14) to plane two.",
+12,6,g12-ch6-ex6.10-q21,ta,mcq,1,313,1,"givens, intermediate work and conclusion",1,repaired,Both c=√3 and c=−√3 give squared length 3·1/3=1. The resulting unit vectors are opposites.,
+12,6,g12-ch6-ex6.10-q22,ta,mcq,1,313,1,"givens, intermediate work and conclusion",1,repaired,"The parameter-zero point is (1,−2,−1). Adding (0,6,−1) gives (1,4,−2). Every other pair fails x=1.",
+12,6,g12-ch6-ex6.10-q23,ta,mcq,1,313,1,"givens, intermediate work and conclusion",1,repaired,Both constants give |3+k|=6 and distance 6/√3=2√3. Half that is the origin distance √3.,
+12,6,g12-ch6-ex6.10-q24,ta,mcq,1,314,1,"givens, intermediate work and conclusion",1,repaired,"At (−1/2,−2) the normals are (2,1/2,1) and (4,1,2). Their ratio is two but 5≠6, giving distinct parallel planes.",
+12,6,g12-ch6-ex6.10-q25,ta,mcq,1,314,1,orientation and nonzero lengths,1,repaired,The two algebraic roots ±2√3 both give distance 1/5. Only 2√3 satisfies λ>0.,work-numbers
+12,6,g12-ch6-ex6.10-q3,ta,mcq,1,311,1,"givens, intermediate work and conclusion",1,repaired,"With first two edges i,j, third edge 2k gives +2 and −2k gives −2. All pairwise scalar products remain zero.",
+12,6,g12-ch6-ex6.10-q4,ta,mcq,1,311,1,orientation and nonzero lengths,1,repaired,"For a=i and b=j, choosing c=i gives j, while c=−i gives −j. Both satisfy the printed relations.",
+12,6,g12-ch6-ex6.10-q5,ta,mcq,1,311,1,"givens, intermediate work and conclusion",1,repaired,"Cyclic permutations preserve +1. The last denominator swaps b,c and gives −1. The sum is 1+1−1.",
+12,6,g12-ch6-ex6.10-q6,ta,mcq,1,312,1,dimensions and units,1,repaired,"After subtracting edge one from both other edges the determinant is triangular with diagonal 1,1,π. Its absolute value is π.",
+12,6,g12-ch6-ex6.10-q7,ta,mcq,1,312,1,geometric hypotheses,1,repaired,The acute and obtuse angles each give sin²θ=1/4. Only π/6 appears in the printed options.,
+12,6,g12-ch6-ex6.10-q8,ta,mcq,1,312,1,orientation and nonzero lengths,1,repaired,"Directly a×b=(−1,1,0), then (a×b)×c=(0,0,−1)=b−a. The independent pair gives unique coefficients.",work-numbers
+12,6,g12-ch6-ex6.10-q9,ta,mcq,1,312,1,orientation and nonzero lengths,1,repaired,"v×w=Dc by the vector triple product. With u·c=D the determinant is 9, and the outer square gives 81.",
+12,6,g12-ch6-ex6.2-q1,ta,exercise,1,266,2,orientation and nonzero lengths,1,repaired,The determinant in the given order is 24. Reversing b and c would give −24.,
+12,6,g12-ch6-ex6.2-q10,ta,exercise,1,267,3,geometric hypotheses,1,repaired,Both unit normals give squared signed area |a|²|b|² sin²(π/6)=|a|²|b|²/4.,
+12,6,g12-ch6-ex6.2-q2,ta,exercise,1,266,3,dimensions and units,1,repaired,The signed determinant is −264+224+760=720. Reversing the base edges leaves its absolute value unchanged.,
+12,6,g12-ch6-ex6.2-q3,ta,exercise,1,266,2,dimensions and units,1,repaired,Both roots satisfy the volume condition: |90| at −5 and |−90| at 85. The affine signed determinant has nonzero slope.,
+12,6,g12-ch6-ex6.2-q4,ta,exercise,1,267,3,dimensions and units,1,repaired,"Cyclic permutations are even. Three terms survive, all D with |D|=4, and exchanging two edges realizes the other sign.",
+12,6,g12-ch6-ex6.2-q5,ta,exercise,1,267,3,orientation and nonzero lengths,1,repaired,"Base area squared is 300 by the Gram determinant, and (2√3/5)(10√3)=12 recovers the volume.",
+12,6,g12-ch6-ex6.2-q6,ta,exercise,1,267,2,orientation and nonzero lengths,1,repaired,"First two vectors are not proportional. The third is exactly their sum, so the three rows have rank two.",
+12,6,g12-ch6-ex6.2-q7,ta,exercise,1,267,2,orientation and nonzero lengths,1,repaired,"The unique root is c₃=2 and the resulting vector equals 2a−b, proving sufficiency.",
+12,6,g12-ch6-ex6.2-q8,ta,exercise,1,267,3,orientation and nonzero lengths,1,repaired,"(1,−1,1)·(y,x,1+x−y)=1 identically. No division restricts either parameter.",
+12,6,g12-ch6-ex6.2-q9,ta,exercise,1,267,3,orientation and nonzero lengths,1,repaired,"The determinant is c²−ab. With a=b=1,c=−1 it vanishes but c is not the nonnegative geometric mean.",
+12,6,g12-ch6-ex6.3-q1-i,ta,exercise,1,271,2,orientation and nonzero lengths,1,repaired,"Independent expansion 2b−(6)a gives (-2, 14, -22), matching the two ordered cross products.",
+12,6,g12-ch6-ex6.3-q1-ii,ta,exercise,1,271,2,orientation and nonzero lengths,1,repaired,"Independent expansion 2b−(-6)c gives (22, 14, 2), matching the two ordered cross products.",
+12,6,g12-ch6-ex6.3-q2,ta,exercise,1,271,4,orientation and nonzero lengths,1,repaired,"Each coordinate is omitted once and included twice across the three projections, leaving exactly 2a.",
+12,6,g12-ch6-ex6.3-q3,ta,exercise,1,271,2,"givens, intermediate work and conclusion",1,repaired,Adding the three argument vectors telescopes to zero. Dependence makes their signed volume zero for all vectors.,
+12,6,g12-ch6-ex6.3-q4-i,ta,exercise,1,272,3,orientation and nonzero lengths,1,repaired,"Independent expansion -11b−(-7)a gives (-19, -34, -29), matching the two ordered cross products.",
+12,6,g12-ch6-ex6.3-q4-ii,ta,exercise,1,272,3,orientation and nonzero lengths,1,repaired,"Independent expansion -11b−(19)c gives (-14, -17, -79), matching the two ordered cross products.",
+12,6,g12-ch6-ex6.3-q5,ta,exercise,1,272,3,orientation and nonzero lengths,1,repaired,Lagrange’s identity independently gives 14(−3)−8(4)=−74.,
+12,6,g12-ch6-ex6.3-q6,ta,exercise,1,272,3,orientation and nonzero lengths,1,repaired,"Both inner cross products belong to the same one-dimensional normal subspace, including zero. Alternation gives the zero vector.",work-numbers
+12,6,g12-ch6-ex6.3-q7,ta,exercise,1,272,3,orientation and nonzero lengths,1,repaired,"Solving the independent component system yields (0,10,−3). The common vector is (11,−16,7).",
+12,6,g12-ch6-ex6.3-q8,ta,exercise,1,272,3,geometric hypotheses,1,repaired,"Independence forces a·c=1/2 and a·b=0. Unit vectors i,j,(1/2,0,√3/2) realize both and the given product.",
+12,6,g12-ch6-ex6.4-q1,ta,exercise,1,280,3,equivalence and substitution,1,repaired,"At t=0 the fixed point is recovered. The displacement (2t,−6t,7t) has zero cross product with (2,−6,7).",
+12,6,g12-ch6-ex6.4-q2,ta,exercise,1,280,3,equivalence and substitution,1,repaired,"The original 8−z reverses the last sign. At s=0 the new point is recovered with direction (−4,5,−6).",
+12,6,g12-ch6-ex6.4-q3,ta,exercise,1,280,3,"givens, intermediate work and conclusion",1,repaired,"The xz point gives all ratios 7/3, the yz point gives all ratios −3. Both are outside the finite segment.",guidance-numbers|guidance-inline
+12,6,g12-ch6-ex6.4-q4,ta,exercise,1,280,5,equivalence and substitution,1,repaired,"t=0,1 recover the two endpoints. The squared direction cosines sum to (4+9+36)/49=1.",
+12,6,g12-ch6-ex6.4-q5-i,ta,exercise,1,280,2,geometric hypotheses,1,repaired,"The directions are negatives, with absolute cosine one. The smaller angle is zero, outside the strict acute interval.",
+12,6,g12-ch6-ex6.4-q5-ii,ta,exercise,1,280,3,geometric hypotheses,1,repaired,15/√300 = √3/2 gives 30° on the smaller-angle range. Reversing either direction preserves it.,
+12,6,g12-ch6-ex6.4-q5-iii,ta,exercise,1,280,2,geometric hypotheses,1,repaired,"Both lines contain the origin. Dot product 6−24+18=0 gives a right angle, outside the strict acute interval.",
+12,6,g12-ch6-ex6.4-q6,ta,exercise,1,280,2,geometric hypotheses,1,repaired,BA²=BC²=9 and AC²=18. Thus the right angle is at B by the converse of Pythagoras.,
+12,6,g12-ch6-ex6.4-q7,ta,exercise,1,280,3,"givens, intermediate work and conclusion",1,repaired,"Substitution gives (15,3,−5)=3(5,1,−5/3). The fixed endpoints differ by a vector not parallel to either direction.",
+12,6,g12-ch6-ex6.4-q8,ta,exercise,1,280,3,orientation and nonzero lengths,1,repaired,"The only orthogonal directions occur at admissible m=1. Matching x,z then forces incompatible y values 23/4 and −1.",
+12,6,g12-ch6-ex6.4-q9,ta,exercise,1,280,3,"givens, intermediate work and conclusion",1,repaired,"The line A+t(−3,1,1) contains B and C at t=1,−2 respectively.",
+12,6,g12-ch6-ex6.5-q1,ta,exercise,1,286,5,equivalence and substitution,1,repaired,"The direction is orthogonal to both inputs. Determinants 72 and −33 rule out either intersection, so no common intersecting perpendicular through the prescribed point exists.",guidance-numbers
+12,6,g12-ch6-ex6.5-q2,ta,exercise,1,286,3,"givens, intermediate work and conclusion",1,repaired,"Solving for a connector perpendicular to both lines gives s=9, t=23/5. Its length is 7/√5.",
+12,6,g12-ch6-ex6.5-q3,ta,exercise,1,287,3,"givens, intermediate work and conclusion",1,repaired,"For m=9/2 both lines contain (−2,−11/2,−5). The independent x and z equations allow only this pair of parameters.",guidance-numbers
+12,6,g12-ch6-ex6.5-q4,ta,exercise,1,287,3,"givens, intermediate work and conclusion",1,repaired,"At (6,2,1), the first pair of ratios equals 1, the second pair equals 0, and both fixed coordinates hold.",
+12,6,g12-ch6-ex6.5-q5,ta,exercise,1,287,4,"givens, intermediate work and conclusion",1,repaired,"The original parameters s=22/7, t=19/7 give the connector (4,−6,12)/7 of length 2, perpendicular to both directions.",
+12,6,g12-ch6-ex6.5-q6,ta,exercise,1,287,5,equivalence and substitution,1,repaired,Removing the parallel component leaves squared length 14−1/6=83/6. It is attained at t=1/6 from the new point.,
+12,6,g12-ch6-ex6.5-q7,ta,exercise,1,287,5,equivalence and substitution,1,repaired,"H=(1,6,0) gives equal original ratios of 1. PH=(−4,2,−2) gives −8+6+2=0 with the direction.",
+12,6,g12-ch6-ex6.6-q1,ta,exercise,1,292,2,equivalence and substitution,1,repaired,"The two feet ±7(3,−4,5)/√50 both have length 7, and give different planes unless the orientation is fixed.",
+12,6,g12-ch6-ex6.6-q2,ta,exercise,1,292,5,equivalence and substitution,1,repaired,"The foot 5(12,3,−4)/13 has norm 5 and gives 5(144+9+16)/13=65.",
+12,6,g12-ch6-ex6.6-q3,ta,exercise,1,292,3,equivalence and substitution,1,repaired,"At (2,6,3), 2+3·6+5·3=35. The nonzero coefficient vector equals the given normal.",
+12,6,g12-ch6-ex6.6-q4,ta,exercise,1,292,3,geometric hypotheses,1,repaired,The English acute condition selects k=3. The Tamil equal-angle wording also admits k=−3. Both planes reduce to x+y+z=2.,
+12,6,g12-ch6-ex6.6-q5,ta,exercise,1,292,3,"givens, intermediate work and conclusion",1,repaired,"The points (2,0,0),(0,3,0),(0,0,−4) give 6(2)=4(3)=(−3)(−4)=12.",
+12,6,g12-ch6-ex6.6-q6,ta,exercise,1,292,3,geometric hypotheses,1,repaired,"Substitution of each of the three intercepts gives 3, and averaging them recovers (u,v,w).",
+12,6,g12-ch6-ex6.7-q1,ta,exercise,1,296,5,equivalence and substitution,1,repaired,"Both directions are orthogonal to (1,−2,4). Their base points give 15 and −13, distinct from the required 20.",
+12,6,g12-ch6-ex6.7-q2,ta,exercise,1,296,3,equivalence and substitution,1,repaired,The point products 6+8−5 and 27+12−30 both equal 9. The normal product 6+24−30 vanishes.,
+12,6,g12-ch6-ex6.7-q3,ta,exercise,1,296,5,equivalence and substitution,1,repaired,"Both points give −14. The line direction gives 36+44−80=0, but its starting point gives 61.",
+12,6,g12-ch6-ex6.7-q4,ta,exercise,1,297,5,equivalence and substitution,1,repaired,"The new normal gives 1+20−21=0 and 3−10+7=0. The line starts at a point with product −37, distinct from 9.",
+12,6,g12-ch6-ex6.7-q5,ta,exercise,1,297,5,equivalence and substitution,1,repaired,On the given line the left side is −4+s(18+2−20)=−4. The normals give 9−4−5=0.,guidance-numbers|guidance-inline
+12,6,g12-ch6-ex6.7-q6,ta,exercise,1,297,5,equivalence and substitution,1,repaired,The independent displacements give products −8−24+32=0 and 6−6=0. All three points give 16.,
+12,6,g12-ch6-ex6.7-q7,ta,exercise,1,297,3,equivalence and substitution,1,repaired,The parameter coefficients give −3+10−7=0 and −15−20+35=0. The sole remaining term is 18−5−7=6.,
+12,6,g12-ch6-ex6.8-q1,ta,exercise,1,299,5,equivalence and substitution,1,repaired,"Taking s=t=−1 gives (1,3,2) on both lines and 17−141−48=−172 on the proposed plane.",
+12,6,g12-ch6-ex6.8-q2,ta,exercise,1,300,3,"givens, intermediate work and conclusion",1,repaired,"At ratios 1/5 and −2/5 the lines meet at (11/5,16/5,23/5), giving (11+32−23)/5=4.",
+12,6,g12-ch6-ex6.8-q3,ta,exercise,1,300,3,"givens, intermediate work and conclusion",1,repaired,"Factoring gives 2(2−m²)(m²+3)=0. Both surviving m give the same direction and distinct lines because (2,0,−2) is not proportional to (1,2,2).",
+12,6,g12-ch6-ex6.8-q4,ta,exercise,1,300,5,equivalence and substitution,1,repaired,For −2 the y+z changes are −2+2 and 2−2. For 2 the y−z changes are 2−2 on both lines. Both left sides start at −1.,
+12,6,g12-ch6-ex6.9-q1,ta,exercise,1,311,3,"givens, intermediate work and conclusion",1,repaired,"6F₁+F₂ has coefficients (15,−47,28,−7). The extra point gives −30−47+84−7=0 and is off the common line.",
+12,6,g12-ch6-ex6.9-q2,ta,exercise,1,311,5,"givens, intermediate work and conclusion",1,repaired,"With weights a,b the squared condition reduces to 0=8a(7a+2b). The choices a=0 and (a,b)=(2,−7) both give 2/√3 before squaring. EN p291 and TA p319 keys give only the latter.",work-numbers
+12,6,g12-ch6-ex6.9-q3,ta,exercise,1,311,3,geometric hypotheses,1,repaired,"Lengths 3 and 7 give 8/21. The direction component within the plane has squared length 9−64/49>0, so the angle is strictly acute.",
+12,6,g12-ch6-ex6.9-q4,ta,exercise,1,311,3,geometric hypotheses,1,repaired,The dot product is −2. Reversing the second normal makes it +2 and 2²<6·9 proves the smaller angle is acute.,
+12,6,g12-ch6-ex6.9-q5,ta,exercise,1,311,3,"givens, intermediate work and conclusion",1,repaired,"The point gives normal product −11, while every point on the original plane gives −7. Their difference in absolute value is 4.",
+12,6,g12-ch6-ex6.9-q6,ta,exercise,1,311,2,orientation and nonzero lengths,1,repaired,"Subtracting (1,−1,1)/3 gives the foot (2/3,−5/3,8/3), whose plane product is 15/3=5. The displacement length is √3/3.",
+12,6,g12-ch6-ex6.9-q7,ta,exercise,1,311,5,geometric hypotheses,1,repaired,"All three ratios at (2,2,0) equal one and 4−2+0=2. The positive dot product 2 is below 3√6.",
+12,6,g12-ch6-ex6.9-q8,ta,exercise,1,311,5,orientation and nonzero lengths,1,repaired,"The point expression is 16−2=14. Moving by −(1,2,3) subtracts 14, giving a point on the plane and distance 14/√14=√14.",
+12,6,g12-ch6-example-6.1,ta,example,1,253,5,geometric hypotheses,1,repaired,"CA is opposite AC, so CA·AB=−bc cos A. Cyclic replacement gives the other two equations.",
+12,6,g12-ch6-example-6.10,ta,example,1,258,3,"givens, intermediate work and conclusion",1,repaired,"The two works at λ=−4 are 9+8−6=11 and 6−4+3=5, giving 16.",work-numbers|work-inline
+12,6,g12-ch6-example-6.11,ta,example,1,258,3,"givens, intermediate work and conclusion",1,repaired,"Torque (−1,0,−2) gives zero dot products with both inputs. Its squared norm is 5.",work-inline
+12,6,g12-ch6-example-6.12,ta,example,1,264,2,"givens, intermediate work and conclusion",1,repaired,"Cross product (6,5,4) dotted with (−3,−1,5) gives −18−5+20=−3.",work-numbers|work-inline
+12,6,g12-ch6-example-6.13,ta,example,1,265,2,dimensions and units,1,repaired,"(1,2,−1)×(3,−1,2)=(3,−5,−7). Dotting yields −7, volume 7.",
+12,6,g12-ch6-example-6.14,ta,example,1,265,2,orientation and nonzero lengths,1,repaired,"The third row equals the sum of the first two, directly proving dependence.",
+12,6,g12-ch6-example-6.15,ta,example,1,265,3,"givens, intermediate work and conclusion",1,repaired,"The first two rows have cross product (−7,7,7), giving −7−21+28=0 at m=−3. Slope 7 ensures uniqueness.",
+12,6,g12-ch6-example-6.16,ta,example,1,265,3,"givens, intermediate work and conclusion",1,repaired,"The three displacement vectors sum to (10−6−4,−12+10+2,−4−6+10)=(0,0,0).",
+12,6,g12-ch6-example-6.17,ta,example,1,266,3,orientation and nonzero lengths,1,repaired,"The coefficient rows (1,1,0),(0,1,1),(1,0,1) have determinant 2, hence multiply the zero original determinant by 2.",work-inline
+12,6,g12-ch6-example-6.18,ta,example,1,266,3,orientation and nonzero lengths,1,repaired,The row transformation has determinant 1 and preserves signed volume even for dependent vectors.,work-inline
+12,6,g12-ch6-example-6.19,ta,example,1,270,3,"givens, intermediate work and conclusion",1,repaired,"Cyclic order gives both v·a and u·c equal to D, so u·(v×w)=D² without division by D.",
+12,6,g12-ch6-example-6.2,ta,example,1,253,3,geometric hypotheses,1,repaired,"Dotting closure with BC gives a²−ab cos C−ac cos B=0, and cyclic permutation proves the other projections.",
+12,6,g12-ch6-example-6.20,ta,example,1,270,3,"givens, intermediate work and conclusion",1,repaired,"(a×b)·c=a·(b×c) while (a×b)·a=0, preserving the vector multiplier a.",
+12,6,g12-ch6-example-6.21,ta,example,1,270,4,orientation and nonzero lengths,1,repaired,Expanding p×q directly and as −q×p preserves signs and proves both forms without nonzero assumptions.,
+12,6,g12-ch6-example-6.22,ta,example,1,270,3,"givens, intermediate work and conclusion",1,repaired,"Direct cross products a×b=(7,0,−7), b×c=(14,3,−13) recover the two distinct results.",work-inline
+12,6,g12-ch6-example-6.23,ta,example,1,271,4,"givens, intermediate work and conclusion",1,repaired,"Taking independent linear combinations 28c−12d and 10b−34a gives (−24,24,−40), orthogonal to both inner products.",
+12,6,g12-ch6-example-6.24,ta,example,1,275,3,equivalence and substitution,1,repaired,"The three nonzero denominators restore the same parameter, and t=0 includes the base point.",work-inline
+12,6,g12-ch6-example-6.25,ta,example,1,275,3,equivalence and substitution,1,repaired,"The squared components sum to 14/14=1. Cross product and all ratios vanish at (3,−2,6).",work-inline
+12,6,g12-ch6-example-6.26,ta,example,1,276,3,equivalence and substitution,1,repaired,"The direction is −2 times the parameter coefficient, and t=0 returns (−4,2,−3).",
+12,6,g12-ch6-example-6.27,ta,example,1,276,3,equivalence and substitution,1,repaired,"At t=6 the second endpoint is (13,−5,2). Nonzero z coefficient gives a unique crossing at t=4.",
+12,6,g12-ch6-example-6.28,ta,example,1,277,3,geometric hypotheses,1,repaired,"All cosine inputs lie in [−1,1], squared sum 1, negative third gives obtuse γ for the indicated orientation.",work-numbers|work-inline
+12,6,g12-ch6-example-6.29,ta,example,1,278,3,geometric hypotheses,1,repaired,"Both squared lengths are positive, 9 and 81. The cosine 18/27 lies strictly between zero and one.",work-numbers|work-inline
+12,6,g12-ch6-example-6.3,ta,example,1,254,5,angle range and denominators,1,repaired,The y components contribute (−sin α)sin β. The angle argument uses only evenness and periodicity.,
+12,6,g12-ch6-example-6.30,ta,example,1,279,3,geometric hypotheses,1,repaired,Zero dot product with nonzero lengths yields a right angle. Connector triple product 18+12−36=−6 excludes intersection.,
+12,6,g12-ch6-example-6.31,ta,example,1,279,3,orientation and nonzero lengths,1,repaired,"Direction dot product −4+3+1=0, but the nonzero triple product −52 excludes a point of intersection.",
+12,6,g12-ch6-example-6.32,ta,example,1,280,3,"givens, intermediate work and conclusion",1,repaired,"Directions are proportional, while (2,1,1) joining the base points is not a multiple of either.",work-numbers|work-inline
+12,6,g12-ch6-example-6.33,ta,example,1,281,3,"givens, intermediate work and conclusion",1,repaired,"The planar determinant 11 gives a unique pair, and 4(−1)−(−1)=−3 verifies the remaining coordinate.",work-inline
+12,6,g12-ch6-example-6.34,ta,example,1,284,5,equivalence and substitution,1,repaired,"Both lines contain (3,6,1). The normal has dot products 16−18+2=0 and 8−12+4=0.",work-numbers|work-inline
+12,6,g12-ch6-example-6.35,ta,example,1,285,3,"givens, intermediate work and conclusion",1,repaired,"(0,2,−3)+2(1,2,3)=(2,6,3) attains zero separation.",work-numbers
+12,6,g12-ch6-example-6.36,ta,example,1,285,3,"givens, intermediate work and conclusion",1,repaired,The squared perpendicular separation is |w|²−(w·u)²/|u|²=46−49/9=365/9.,work-inline
+12,6,g12-ch6-example-6.37,ta,example,1,286,4,orientation and nonzero lengths,1,repaired,Squared distance 14t²−28t+40=14(t−1)²+26 attains its minimum uniquely at t=1.,work-numbers|work-inline
+12,6,g12-ch6-example-6.38,ta,example,1,290,3,equivalence and substitution,1,repaired,"The feet ±12n/7 have length 12 and dot product ±84 with n, exhausting both parallel planes.",
+12,6,g12-ch6-example-6.39,ta,example,1,290,3,equivalence and substitution,1,repaired,"The point (0,2,0) gives 8/√34 and the normal has squared length 34/34.",work-numbers|work-inline
+12,6,g12-ch6-example-6.4,ta,example,1,254,4,geometric hypotheses,1,repaired,Each cyclic product equals twice the same positive area in magnitude. Dividing by abc then taking reciprocals is valid.,
+12,6,g12-ch6-example-6.40,ta,example,1,291,2,orientation and nonzero lengths,1,repaired,"The unit normal squared norm is 169/169, and multiplying by 13 recovers constant 5.",
+12,6,g12-ch6-example-6.41,ta,example,1,291,3,equivalence and substitution,1,repaired,"Substitution 2·4−2−3=3 and normal (2,−1,1) determine the plane uniquely.",work-numbers|work-inline
+12,6,g12-ch6-example-6.42,ta,example,1,291,3,"givens, intermediate work and conclusion",1,repaired,"At k=0 the coefficient triples (1,1,−2) and (2,2,−4) give distinct parallel planes, disproving an unconditional claim.",work-numbers|work-inline
+12,6,g12-ch6-example-6.43,ta,example,1,295,5,equivalence and substitution,1,repaired,The normal dot products are −18+24−6=0 and −9+8+1=0. The base point gives 13.,work-numbers|work-inline
+12,6,g12-ch6-example-6.44,ta,example,1,296,5,equivalence and substitution,1,repaired,"Substituting both points yields 3. Dotting (1,2,3) with (3,0,−1) and (1,1,−1) gives zero.",work-numbers|work-inline
+12,6,g12-ch6-example-6.45,ta,example,1,297,2,"givens, intermediate work and conclusion",1,repaired,Substitution gives 8−t=8 exactly at t=0. The unique intersection is the base point.,work-numbers|work-inline
+12,6,g12-ch6-example-6.46,ta,example,1,299,3,equivalence and substitution,1,repaired,Base points give −1+6−5=0 and 2−8+6=0. Direction dot products 3−10+7 and 1−8+7 both vanish.,work-inline
+12,6,g12-ch6-example-6.47,ta,example,1,301,3,geometric hypotheses,1,repaired,"The squared cosine is 64/(12·24)=2/9, so the smaller angle has positive cosine √2/3.",
+12,6,g12-ch6-example-6.48,ta,example,1,302,3,geometric hypotheses,1,repaired,The squared sine is 16/18=8/9. A strict interior angle therefore exists.,
+12,6,g12-ch6-example-6.49,ta,example,1,304,2,"givens, intermediate work and conclusion",1,repaired,"Moving P by (2/7)(6,−3,2) adds 14 to the residual, reaching the plane at distance 2.",work-numbers|work-inline
+12,6,g12-ch6-example-6.5,ta,example,1,255,5,angle range and denominators,1,repaired,"For β=0, α=π/2 the product is i×j=k. Reversal negates the determinant, including clockwise cases.",
+12,6,g12-ch6-example-6.50,ta,example,1,304,3,"givens, intermediate work and conclusion",1,repaired,"The plane expression along the line is 5+t, giving t=0 uniquely. Squared distance to (5,−5,−10) equals 181.",work-numbers|work-inline
+12,6,g12-ch6-example-6.51,ta,example,1,305,2,"givens, intermediate work and conclusion",1,repaired,"The signed normal coordinates are −1/3 and −5/6, separated by 1/2.",
+12,6,g12-ch6-example-6.52,ta,example,1,305,2,"givens, intermediate work and conclusion",1,repaired,The signed normal positions are 6/3 and 27/9. Their separation is 1.,work-numbers|work-inline
+12,6,g12-ch6-example-6.53,ta,example,1,307,3,equivalence and substitution,1,repaired,"The linear combination has normal (11,−4,20) and constant −1. Substitution gives −11−8+20−1=0.",work-numbers|work-inline
+12,6,g12-ch6-example-6.54,ta,example,1,307,3,equivalence and substitution,1,repaired,"Subtracting equations preserves the intersection, and the normal (1,2,1) gives 1+2−3=0.",work-numbers|work-inline
+12,6,g12-ch6-example-6.55,ta,example,1,309,5,orientation and nonzero lengths,1,repaired,"The midpoint (2,4,7) lies on the plane and the image displacement is (2,4,8)=2n.",work-numbers|work-inline
+12,6,g12-ch6-example-6.56,ta,example,1,310,2,"givens, intermediate work and conclusion",1,repaired,"The base point has residual 2+1+2−5=0. Direction dot normal is 3−4+2=1, so the base point is the unique intersection.",work-numbers|work-inline
+12,6,g12-ch6-example-6.6,ta,example,1,255,4,geometric hypotheses,1,repaired,The mixed products cancel and the remaining 2b²+2c² equals 4(AD²+BD²).,work-numbers|work-inline
+12,6,g12-ch6-example-6.7,ta,example,1,256,4,geometric hypotheses,1,repaired,The unique intersection of two nonparallel altitudes satisfies c·(a−b)=0. If c=0 it is C itself.,
+12,6,g12-ch6-example-6.8,ta,example,1,257,3,geometric hypotheses,1,repaired,Bilinearity gives (−1/2)(−1/2)=1/4 for the area multiplier.,prompt-numbers|prompt-inline
+12,6,g12-ch6-example-6.9,ta,example,1,257,3,"givens, intermediate work and conclusion",1,repaired,"Individual works are 4+20−6=18 and −2−8+1=−9, summing to 9.",
 12,7,g12-ch7-ex7.1-q1-i,en,exercise,2,12,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,7,g12-ch7-ex7.1-q1-ii,en,exercise,2,12,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
 12,7,g12-ch7-ex7.1-q10,en,exercise,2,13,3,geometric hypotheses,1,blocked,Reasoning and translation review open,

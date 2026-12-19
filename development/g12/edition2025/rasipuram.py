@@ -12,12 +12,14 @@ from content import block
 from . import rasipuram_equations, rasipuram_mcq3
 from . import rasipuram_trigonometry, rasipuram_mcq4
 from . import rasipuram_conics, rasipuram_examples5, rasipuram_mcq5
+from . import rasipuram_vectors, rasipuram_examples6, rasipuram_mcq6
 
 
 CHAPTERS = {
     3: (rasipuram_equations, rasipuram_mcq3),
     4: (rasipuram_trigonometry, rasipuram_mcq4),
     5: (rasipuram_conics, rasipuram_examples5, rasipuram_mcq5),
+    6: (rasipuram_vectors, rasipuram_examples6, rasipuram_mcq6),
 }
 
 
@@ -70,6 +72,11 @@ def attach(rows):
             raise ValueError(f'Missing mathematical check for {rid}')
         if 'derivations' in q or 'walkthroughs' in q:
             raise ValueError(f'Existing GURU content for {rid}')
+        if rid == 'g12-ch6-ex6.3-q4-i':
+            q['detailWhy'] = block(
+                'Inside the brackets on the left, take the cross product of the first two vectors. '
+                'On the right the scalar products are ordinary numbers that multiply the indicated '
+                'vectors. Compare all three resulting components.', q['deep'][0]['ta'])
         end = {}
         for entry in entries:
             step, note = entry['step'], entry['note']
