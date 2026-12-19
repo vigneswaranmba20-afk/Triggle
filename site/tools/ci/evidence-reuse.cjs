@@ -10,6 +10,7 @@
 // ALWAYS execute fresh on main.
 
 const fs = require('node:fs');
+const {execFileSync} = require('node:child_process');
 const path = require('node:path');
 const {createHash} = require('node:crypto');
 const {root, digest, byId} = require('./registry.cjs');
@@ -135,10 +136,18 @@ function resolveTreeSha(commitSha, runGit = git) {
   }
 }
 
+// Hosted Chrome is supplied by the runner image. Bind the actual version
+// as well as the pinned Playwright engines before reusing any results.
+const libraryChrome = process.env.CHROMIUM_PATH || '/usr/bin/google-chrome';
+const libraryChromeVersion = fs.existsSync(libraryChrome)
+  ? execFileSync(libraryChrome, ['--version'], {encoding: 'utf8', timeout: 10000}).trim()
+  : 'unavailable';
+
 function computeToolchainFingerprint(overrides = {}) {
   const payload = {
     version: 3,
     toolchain: PINNED_TOOLCHAIN,
+    libraryChromeVersion,
     registryDigest: digest,
     graphDigest,
     packageJsonSha: sha256File('package.json'),

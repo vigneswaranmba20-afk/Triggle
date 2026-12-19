@@ -576,6 +576,9 @@ function loadPlan(file, ctx, {forceFull = false} = {}) {
 function runLane(plan, checksum, laneId, target) {
   const lane = plan.lanes.find(item => item.id === laneId);
   assert(lane, 'No planned lane: ' + laneId);
+  if (lane.tests.some(id => id.startsWith('python site/tools/ci/library-browser.py '))) {
+    assert.equal(plan.toolchainFingerprint, computeToolchainFingerprint(), 'Library browser version or toolchain drift');
+  }
   const start = Date.now();
   const setupStart = Number(process.env.LANE_STARTED_MS || start);
   const work = path.join(path.dirname(path.resolve(target)), lane.id);

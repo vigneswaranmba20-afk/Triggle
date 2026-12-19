@@ -15,11 +15,15 @@ class Handler(SimpleHTTPRequestHandler):
         pass
 
 
+# Run this new public-library suite in the same full browser for layout,
+# center-point hit testing and H.264 playback. Chromium 141 headless shell
+# can hit a zero-height KaTeX strut over an unrelated button (run 50501460688).
+CHROME = environ.get('CHROMIUM_PATH') or '/usr/bin/google-chrome'
+
+
 def verify_playback(stage, url):
-    # Hosted Ubuntu's Chrome supports H.264. The bundled Chromium shell
-    # used by the layout sweep may lack the proprietary codec.
     with sync_playwright() as pw:
-        browser = pw.chromium.launch(executable_path=environ.get('CHROMIUM_PATH') or '/usr/bin/google-chrome')
+        browser = pw.chromium.launch(executable_path=CHROME)
         page = browser.new_page()
         page.goto(url + '?lang=en#chapter-2')
         page.wait_for_selector('.glee-tile')
@@ -60,7 +64,8 @@ def main():
         Thread(target=server.serve_forever, daemon=True).start()
         url = f'http://127.0.0.1:{server.server_port}/site/g12-preview/'
         try:
-            run([executable, suite, url, shots], check=True)
+            run([executable, suite, url, shots], check=True,
+                env={**environ, 'CHROMIUM_PATH': CHROME})
             if suite.name == 'test_library_ch2.py':
                 verify_playback(stage, url)
         finally:
