@@ -51,10 +51,29 @@ def partition(out, rows):
     teacher = out / 'teacher'
     # The teacher tree has no service worker or offline manifest.
     shutil.copytree(out, teacher, ignore=shutil.ignore_patterns('.*', 'teacher', 'sw.js'))
+    # Source storage is outside the public site/ tree. Only the byte-exact
+    # owner-approved pilot may enter the authenticated teacher build.
+    eureka_source = HERE / 'eureka' / 'imaginary-unit-eureka-v5.mp4'
+    eureka_ready = eureka_source.is_file()
+    if eureka_ready:
+        expected = 'bffd5164af65a03e5596f9d598f20dbcee9597d938f6649993e33ffa1d88a58b'
+        if hashlib.sha256(eureka_source.read_bytes()).hexdigest() != expected:
+            raise ValueError('EUREKA: approved Version 5 MP4 SHA-256 mismatch')
+        shutil.copyfile(eureka_source, teacher / 'imaginary-unit-v5.mp4')
+        for asset in ('library.css', 'library-ch2-data.js', 'library-ch2.js', 'library-ch2.css'):
+            shutil.copyfile(HERE / asset, teacher / asset)
+        entry = teacher / 'index.html'
+        html = entry.read_text()
+        html = html.replace('</head>', '<link rel="stylesheet" href="library.css"><link rel="stylesheet" href="library-ch2.css"></head>')
+        scripts = '<script src="library-ch2-data.js"></script><script src="library-ch2.js"></script>'
+        entry.write_text(html.replace('<script src="reader.js">', scripts + '<script src="reader.js">'))
     for target in (out, teacher):
         shutil.copyfile(HERE / 'review.js', target / 'review.js')
         shutil.copyfile(HERE / 'review.css', target / 'review.css')
-        (target / 'release.js').write_text('window.G12Release=' + encode(dict(config, privateBuild=target==teacher)) + ';')
+        release = dict(config, privateBuild=target==teacher)
+        if target == teacher and eureka_ready:
+            release['eurekaImaginaryUnit'] = True
+        (target / 'release.js').write_text('window.G12Release=' + encode(release) + ';')
         for name, prefix in [('index.html', ''), ('revision/index.html', '../')]:
             page = target / name
             tags = (f'<link rel="stylesheet" href="{prefix}review.css">'
