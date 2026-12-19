@@ -5,6 +5,7 @@ import json
 import re
 import shutil
 import subprocess
+import zipfile
 
 HERE = Path(__file__).parent
 REGISTRY = HERE / 'review_registry.json'
@@ -51,23 +52,37 @@ def partition(out, rows):
     teacher = out / 'teacher'
     # The teacher tree has no service worker or offline manifest.
     shutil.copytree(out, teacher, ignore=shutil.ignore_patterns('.*', 'teacher', 'sw.js'))
-    # Owner-approved public EUREKA pilot. Include it only when the existing
-    # Chapter 2 definition library is released; no additional review gate.
-    eureka_source = HERE / 'eureka' / 'imaginary-unit-eureka-v5.mp4'
+    # EUREKA videos are public only when the existing Chapter 2 library is public.
+    # The archive is a source asset; only byte-verified MP4s enter the public build.
     eureka_ready = 2 in public
+    eureka_assets = {
+        'imaginary-unit-v5.mp4': 'bffd5164af65a03e5596f9d598f20dbcee9597d938f6649993e33ffa1d88a58b',
+        'eureka-02-rectangular-form.mp4': '1eba6520db0098e3cd707c90d938c1bf92df4cdb39ec860a513d66c51cbb0074',
+        'eureka-03-equality-gold.mp4': 'e94577a129fb9990c426e6e006326eafb3ee83d623152e093a6f0f553ed0d96e',
+        'eureka-04-addition-subtraction-revised.mp4': 'eee3acbb7cfc7829da2a4598ea704e6de10fe636c8d85b19e04922e4f5e20876',
+        'eureka-05-multiplication-division-inverse.mp4': '775dde28cc4075740c462cfedb7146582378f74f01bebd9a7203d41d58077ad9',
+    }
     if eureka_ready:
-        expected = 'bffd5164af65a03e5596f9d598f20dbcee9597d938f6649993e33ffa1d88a58b'
-        if not eureka_source.is_file():
-            raise ValueError('EUREKA: approved Version 5 MP4 is missing')
-        if hashlib.sha256(eureka_source.read_bytes()).hexdigest() != expected:
-            raise ValueError('EUREKA: approved Version 5 MP4 SHA-256 mismatch')
-        shutil.copyfile(eureka_source, out / 'imaginary-unit-v5.mp4')
+        source_dir = HERE / 'eureka'
+        pilot = source_dir / 'imaginary-unit-eureka-v5.mp4'
+        archive = source_dir / 'EUREKA-02-05-UPLOAD.zip'
+        if not pilot.is_file() or not archive.is_file():
+            raise ValueError('EUREKA: approved MP4 or upload archive missing')
+        with zipfile.ZipFile(archive) as pack:
+            if sorted(pack.namelist()) != sorted(set(eureka_assets) - {'imaginary-unit-v5.mp4'}):
+                raise ValueError('EUREKA: unexpected archive members')
+            for filename, expected in eureka_assets.items():
+                content = pilot.read_bytes() if filename == 'imaginary-unit-v5.mp4' else pack.read(filename)
+                if hashlib.sha256(content).hexdigest() != expected:
+                    raise ValueError(f'EUREKA: SHA-256 mismatch for {filename}')
+                (out / filename).write_bytes(content)
     for target in (out, teacher):
         shutil.copyfile(HERE / 'review.js', target / 'review.js')
         shutil.copyfile(HERE / 'review.css', target / 'review.css')
         release = dict(config, privateBuild=target==teacher)
         if target == out and eureka_ready:
             release['eurekaImaginaryUnit'] = True
+            release['eurekaVideos'] = True
         (target / 'release.js').write_text('window.G12Release=' + encode(release) + ';')
         for name, prefix in [('index.html', ''), ('revision/index.html', '../')]:
             page = target / name
@@ -105,7 +120,7 @@ def partition(out, rows):
             scripts += '<script src="library-ch2-data.js"></script><script src="library-ch2.js"></script>'
         entry.write_text(html.replace('<script src="reader.js">', scripts + '<script src="reader.js">'))
     if eureka_ready:
-        keep.add('imaginary-unit-v5.mp4')
+        keep.update(eureka_assets)
     keep.update(q['figure']['src'] for q in released if q.get('figure'))
     keep.update(f'revision/g12-ch{n}.json' for n in public)
     # Inline worked lessons are private too. Match explicit function
