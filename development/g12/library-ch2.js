@@ -515,11 +515,9 @@ window.ChapterTwoLibrary = (() => {
     return figure;
   }
 
-  // The builder enables this narrow preview only when the exact approved MP4
-  // is present in the authenticated teacher tree. Never enable the old videos.
+  // Public, owner-approved English pilot. Independent of the old video library.
   function eurekaImaginaryVideo() {
-    if (lang !== 'en' || window.G12Release?.privateBuild !== true ||
-        window.G12Release?.eurekaImaginaryUnit !== true || window.G12Review?.teacher !== true) return null;
+    if (lang !== 'en' || window.G12Release?.eurekaImaginaryUnit !== true) return null;
     const details = el('details', '', 'glee-eureka-video');
     const summary = el('summary');
     const play = el('span', '▶', 'glee-eureka-play');
