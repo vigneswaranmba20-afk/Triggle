@@ -279,8 +279,8 @@ def run(url, shots):
                     cards = page.locator('.glee-eureka-video')
                     expected = {
                         'library-2/definitions/imaginary-unit': [('imaginary-unit-v5.mp4', 'bffd5164af65a03e5596f9d598f20dbcee9597d938f6649993e33ffa1d88a58b')],
-                        'library-2/definitions/rectangular-form': [('eureka-02-rectangular-form.mp4', '1eba6520db0098e3cd707c90d938c1bf92df4cdb39ec860a513d66c51cbb0074')],
-                        'library-2/definitions/argand-plane': [('eureka-02-rectangular-form.mp4', '1eba6520db0098e3cd707c90d938c1bf92df4cdb39ec860a513d66c51cbb0074')],
+                        'library-2/definitions/rectangular-form': [('eureka-02-rectangular-form.mp4', '6265e89402f41f98768f8af349850d796a32e1b3df4c327e5958896f548310ef')],
+                        'library-2/definitions/argand-plane': [('eureka-02-rectangular-form.mp4', '6265e89402f41f98768f8af349850d796a32e1b3df4c327e5958896f548310ef')],
                         'library-2/definitions/equality': [('eureka-03-equality-gold.mp4', 'e94577a129fb9990c426e6e006326eafb3ee83d623152e093a6f0f553ed0d96e')],
                         'library-2/formulas/complex-arithmetic': [('eureka-04-addition-subtraction-revised.mp4', 'eee3acbb7cfc7829da2a4598ea704e6de10fe636c8d85b19e04922e4f5e20876'), ('eureka-05-multiplication-division-inverse.mp4', '775dde28cc4075740c462cfedb7146582378f74f01bebd9a7203d41d58077ad9')],
                         'library-2/theorems/multiplicative-inverse': [('eureka-05-multiplication-division-inverse.mp4', '775dde28cc4075740c462cfedb7146582378f74f01bebd9a7203d41d58077ad9')],

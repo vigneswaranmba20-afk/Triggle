@@ -526,8 +526,8 @@ window.ChapterTwoLibrary = (() => {
     },
     {
       "src": "eureka-02-rectangular-form.mp4",
-      "title": "Rectangular Form of a Complex Number",
-      "duration": "2:35"
+      "title": "Rectangular Form & Argand Plane",
+      "duration": "3:18"
     },
     {
       "src": "eureka-03-equality-gold.mp4",
