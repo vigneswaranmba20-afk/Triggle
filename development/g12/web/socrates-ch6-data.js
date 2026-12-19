@@ -31596,9 +31596,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.2-q4": {
     "diagram": null,
     "planEn": "Use a standard cosine value in the interval from zero to pi.",
-    "checkEn": "The inverse cosine of a positive number is acute. An angle of sixty degrees has horizontal unit-circle coordinate one half.",
+    "checkEn": "Since «0<\\dfrac12<1», the principal angle is acute. At «\\dfrac\\pi3» the horizontal coordinate on the unit circle is «\\dfrac12».",
     "planTa": "பூச்சியம் முதல் பை வரையிலான இடைவெளியில் ஒரு சிறப்புக் கொசைன் மதிப்பைப் பயன்படுத்துக.",
-    "checkTa": "நேர்ம எண்ணின் நேர்மாறு கொசைன் ஒரு குறுங்கோணம். அலகு வட்டத்தில் அறுபது பாகைக் கோணத்தின் கிடைமட்ட ஆயத்தொலைவு ஓர் அரை.",
+    "checkTa": "«0<\\dfrac12<1» என்பதால் முதன்மைக் கோணம் குறுங்கோணம். «\\dfrac\\pi3» கோணத்தில் அலகு வட்டத்தின் கிடைமட்ட ஆயம் «\\dfrac12».",
     "steps": [
       {
         "m": 1,
@@ -34498,9 +34498,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q1-iii": {
     "diagram": null,
     "planEn": "Subtract a full turn in radians. The angle «5-2\\pi» is already in the principal sine interval.",
-    "checkEn": "Because «\\dfrac{3\\pi}{2}<5<2\\pi», the reduced angle lies between «-\\dfrac\\pi2» and 0. There is only one angle in the principal interval with this sine.",
+    "checkEn": "Add back the removed turn. «(5-2\\pi)+2\\pi=5» gives the same sine. The negative result agrees with the sign of sine in the fourth quadrant.",
     "planTa": "ரேடியனில் ஒரு முழுச் சுற்றைக் கழிக்கவும். «5-2\\pi» ஏற்கெனவே சைனின் முதன்மை இடைவெளியில் உள்ளது.",
-    "checkTa": "«\\dfrac{3\\pi}{2}<5<2\\pi» என்பதால் குறைத்த கோணம் «-\\dfrac\\pi2»-க்கும் 0-க்கும் இடையில் உள்ளது. இச்சைன் மதிப்புடைய கோணம் முதன்மை இடைவெளியில் ஒன்றே.",
+    "checkTa": "நீக்கிய முழுச் சுற்றை மீண்டும் கூட்டுக. «(5-2\\pi)+2\\pi=5» என்பதால் அதே சைன் கிடைக்கும். எதிர்ம விடை நான்காம் கால்பகுதியில் சைனின் குறியுடன் பொருந்துகிறது.",
     "steps": [
       {
         "m": 1,
@@ -34523,10 +34523,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-ex4.5-q10": {
     "diagram": null,
-    "planEn": "Let «S» be the left-hand sum. Equality with an inverse tangent requires that «S» lie in the principal interval. The tangent sum has numerator and denominator",
-    "checkEn": "At all three candidates «D>0», so the cosine of «S» is positive. The sum «S» is strictly between «-\\dfrac{3\\pi}2» and «\\dfrac{3\\pi}2». Its positive cosine puts it in the principal tangent interval, proving that all candidates satisfy the original equality.",
-    "planTa": "இடப்பக்கக் கூடுதலை «S» என்க. நேர்மாறு தொடுகோட்டுக்குச் சமமாக இருக்க «S» முதன்மை இடைவெளியில் அமைய வேண்டும். தொடுகோட்டுக் கூட்டின் தொகுதியும் பகுதியும்",
-    "checkTa": "கிடைத்த மூன்று மதிப்புகளிலும் «D>0». எனவே «S»-ன் கொசைன் மிகையெண். கூட்டுக் கோணம் «S» என்பது «-\\dfrac{3\\pi}2», «\\dfrac{3\\pi}2» ஆகியவற்றுக்கு இடையில் உள்ளது. அதன் மிகையெண் கொசைனால் தொடுகோட்டின் முதன்மை இடைவெளியில் அமைகிறது. ஆகவே மூன்று மதிப்புகளும் கொடுத்த சமன்பாட்டை நிறைவு செய்கின்றன.",
+    "planEn": "Let «S» denote the sum on the left. Compare tangents where defined, then test the principal interval to distinguish angles with equal tangents.",
+    "checkEn": "At zero the two outer terms cancel. Negating «x» negates both sides, so the roots «\\pm\\dfrac12» must occur together.",
+    "planTa": "இடப்பக்கக் கூடுதல் «S» என்க. டேன்ஜென்ட் வரையறுக்கப்பட்டால் அதன் மதிப்புகளை ஒப்பிடுக. பின் ஒரே டேன்ஜென்ட் மதிப்புள்ள கோணங்களை வேறுபடுத்த முதன்மை இடைவெளியைச் சோதிக்க.",
+    "checkTa": "பூச்சியத்தில் இரு ஓர உறுப்புகளும் ஒன்றையொன்று நீக்கும். «x»-இன் குறியை மாற்றினால் இருபுறமும் குறி மாறும். ஆகவே «\\pm\\dfrac12» இரண்டும் சோடி மூலங்களாக வரும்.",
     "steps": [
       {
         "m": 1,
@@ -34566,9 +34566,9 @@ window.SocratesGrade12 = {
       "detailedStep": 1
     },
     "planEn": "Express the value in terms of «x». Let «u=1-x». The reference triangle has horizontal leg «|u|» and hypotenuse 1. The other leg follows from Pythagoras.",
-    "checkEn": "The real inverse cosine requires «-1\\le u\\le1» and returns an angle in «[0,\\pi]». Sine is nonnegative there, even if the horizontal coordinate is negative. At either endpoint the triangle degenerates and the sine equals zero.",
+    "checkEn": "At «x=1» the angle is «\\cos^{-1}0=\\dfrac\\pi2», so its sine is «1». The formula gives «\\sqrt{1(2-1)}=1». At «x=0,2» both give zero.",
     "planTa": "கொடுத்த கோவையின் மதிப்பை «x»-ன் சார்பில் காண்போம். «u=1-x» என்க. மேற்கோள் முக்கோணத்தின் கிடைமட்டப் பக்கம் «|u|», கர்ணம் 1. மற்ற பக்கத்தைப் பித்தகோரஸ் தேற்றத்தால் காண்க.",
-    "checkTa": "மெய் நேர்மாறு கொசைனுக்கு «-1\\le u\\le1» தேவை, அதன் கோணம் «[0,\\pi]»-இல் உள்ளது. கிடைமட்ட ஆயம் குறையெண்ணானாலும் சைன் குறையெண்ணல்ல. இரு எல்லைகளிலும் முக்கோணம் சுருங்கிச் சைன் பூச்சியமாகிறது.",
+    "checkTa": "«x=1» எனில் கோணம் «\\cos^{-1}0=\\dfrac\\pi2». அதன் சைன் «1». சூத்திரமும் «\\sqrt{1(2-1)}=1» தருகிறது. «x=0,2» எனில் இரண்டிலும் பூச்சியம் கிடைக்கும்.",
     "steps": [
       {
         "m": 1,
@@ -34606,9 +34606,9 @@ window.SocratesGrade12 = {
       "detailedStep": 1
     },
     "planEn": "Express the value in terms of «x». Let «u=3x-1». Use a reference triangle with adjacent leg 1 and opposite leg «|u|». Its hypotenuse is «\\sqrt{1+u^2}».",
-    "checkEn": "Inverse tangent lies strictly between «-\\dfrac\\pi2» and «\\dfrac\\pi2». Its cosine is positive for both signs of «u». If «u=0», the formula gives 1 directly.",
+    "checkEn": "Test a negative tangent. At «x=0» the angle is «-\\dfrac\\pi4». Its cosine «\\dfrac1{\\sqrt2}» agrees with «\\dfrac1{\\sqrt{1+(-1)^2}}».",
     "planTa": "கொடுத்த கோவையின் மதிப்பை «x»-ன் சார்பில் காண்போம். «u=3x-1» என்க. மேற்கோள் முக்கோணத்தின் அடுத்த பக்கம் 1, எதிர்ப்பக்கம் «|u|». அதன் கர்ணம் «\\sqrt{1+u^2}».",
-    "checkTa": "நேர்மாறு தொடுகோட்டுக் கோணம் «-\\dfrac\\pi2», «\\dfrac\\pi2» ஆகியவற்றுக்கு இடையில் உள்ளது. «u»-ன் இரு குறிகளுக்கும் அதன் கொசைன் நேர்மம். «u=0» எனில் சூத்திரம் நேரடியாக 1 தருகிறது.",
+    "checkTa": "எதிர்மத் தொடுகோட்டு மதிப்பைச் சோதிக்க. «x=0» எனில் கோணம் «-\\dfrac\\pi4». அதன் கொசைன் «\\dfrac1{\\sqrt2}» என்பது «\\dfrac1{\\sqrt{1+(-1)^2}}» உடன் பொருந்துகிறது.",
     "steps": [
       {
         "m": 1,
@@ -34637,9 +34637,9 @@ window.SocratesGrade12 = {
       "detailedStep": 1
     },
     "planEn": "Express the value in terms of «x». Let «u=x+\\dfrac12». The reference triangle has opposite leg «|u|», hypotenuse 1, and adjacent leg «\\sqrt{1-u^2}».",
-    "checkEn": "On the principal sine interval the cosine is nonnegative. Its zero endpoints cannot be used in the tangent ratio. Hence «-1<u<1», and the numerator retains the sign of «u».",
+    "checkEn": "At «x=0» the inner angle is «\\dfrac\\pi6» and the ratio is «\\dfrac{\\frac12}{\\frac{\\sqrt3}2}=\\dfrac1{\\sqrt3}». At either excluded endpoint the cosine would be zero.",
     "planTa": "கொடுத்த கோவையின் மதிப்பை «x»-ன் சார்பில் காண்போம். «u=x+\\dfrac12» என்க. மேற்கோள் முக்கோணத்தின் எதிர்ப்பக்கம் «|u|», கர்ணம் 1, அடுத்த பக்கம் «\\sqrt{1-u^2}».",
-    "checkTa": "சைனின் முதன்மை இடைவெளியில் கொசைன் குறையெண்ணல்ல. கொசைன் பூச்சியமாகும் முனைகளைத் தொடுகோட்டு விகிதத்தில் பயன்படுத்த முடியாது. எனவே «-1<u<1», தொகுதி «u»-ன் குறியைக் கொண்டுள்ளது.",
+    "checkTa": "«x=0» எனில் உட்கோணம் «\\dfrac\\pi6». விகிதம் «\\dfrac{\\frac12}{\\frac{\\sqrt3}2}=\\dfrac1{\\sqrt3}». நீக்கப்பட்ட இரு முனைகளிலும் கொசைன் பூச்சியமாகும்.",
     "steps": [
       {
         "m": 1,
@@ -34672,9 +34672,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q3-i": {
     "diagram": null,
     "planEn": "The innermost inverse sine returns «\\dfrac\\pi3». Its cosine is «\\dfrac12».",
-    "checkEn": "Both «\\dfrac\\pi3» and «\\dfrac\\pi6» lie within the principal sine interval. Evaluate from the innermost expression outward.",
+    "checkEn": "Apply sine to the proposed outer angle. «\\sin\\dfrac\\pi6=\\dfrac12=\\cos\\dfrac\\pi3», which matches the middle expression.",
     "planTa": "உள்ளேயுள்ள நேர்மாறு சைன் «\\dfrac\\pi3» தருகிறது. அதன் கொசைன் «\\dfrac12».",
-    "checkTa": "«\\dfrac\\pi3», «\\dfrac\\pi6» இரண்டும் சைனின் முதன்மை இடைவெளிக்குள் உள்ளன. உட்கோவையிலிருந்து வெளிப்புறமாக மதிப்பிடுக.",
+    "checkTa": "கிடைத்த வெளிக்கோணத்தின் சைனைக் காண்க. «\\sin\\dfrac\\pi6=\\dfrac12=\\cos\\dfrac\\pi3» என்பது நடுவிலுள்ள கோவையுடன் பொருந்துகிறது.",
     "steps": [
       {
         "m": 1,
@@ -34698,9 +34698,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q3-ii": {
     "diagram": null,
     "planEn": "Let «A=\\sin^{-1}\\dfrac35» and «B=\\sin^{-1}\\dfrac45». They are acute, and «\\cos A=\\dfrac45=\\sin B».",
-    "checkEn": "Among acute angles the sine value identifies the angle uniquely. So «B» is the complement of «A». Cotangent at «\\dfrac\\pi2» is defined because sine is 1.",
+    "checkEn": "Check by addition. «\\cos(A+B)=\\dfrac{4\\cdot3-3\\cdot4}{25}=0» and «\\sin(A+B)=\\dfrac{9+16}{25}=1», so their quotient is zero.",
     "planTa": "«A=\\sin^{-1}\\dfrac35», «B=\\sin^{-1}\\dfrac45» என்க. இவை குறுங்கோணங்கள், «\\cos A=\\dfrac45=\\sin B».",
-    "checkTa": "குறுங்கோணத்தில் சைன் மதிப்பு கோணத்தைத் தனித்துத் தீர்மானிக்கிறது. எனவே «B» என்பது «A»-ன் நிரப்புக் கோணம். «\\dfrac\\pi2»-இல் சைன் 1 என்பதால் கோடான்ஜெண்ட் வரையறுக்கப்பட்டுள்ளது.",
+    "checkTa": "கூட்டுச் சூத்திரத்தால் சரிபார்க்க. «\\cos(A+B)=\\dfrac{4\\cdot3-3\\cdot4}{25}=0», «\\sin(A+B)=\\dfrac{9+16}{25}=1». எனவே அவற்றின் ஈவு பூச்சியம்.",
     "steps": [
       {
         "m": 1,
@@ -34725,9 +34725,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q3-iii": {
     "diagram": null,
     "planEn": "The first angle is acute with tangent «\\dfrac34». The inverse cotangent of «\\dfrac32» is acute with tangent «\\dfrac23».",
-    "checkEn": "Use the 3, 4, 5 triangle for the first angle. The tangent sum denominator is one-half, so the tangent of the sum is defined.",
+    "checkEn": "Subtract «B» from the sum to test the result. The difference formula gives «\\dfrac{17\\cdot3-2\\cdot6}{6\\cdot3+17\\cdot2}=\\dfrac34», the tangent of «A».",
     "planTa": "முதல் கோணம் குறுங்கோணம், அதன் தொடுகோட்டு மதிப்பு «\\dfrac34». «\\dfrac32»-ன் நேர்மாறு கோடான்ஜெண்ட் குறுங்கோணம், அதன் தொடுகோட்டு மதிப்பு «\\dfrac23».",
-    "checkTa": "முதல் கோணத்திற்கு 3, 4, 5 பக்கங்களுடைய முக்கோணத்தைப் பயன்படுத்துக. தொடுகோட்டுக் கூட்டல் சூத்திரத்தின் பகுதி அரை என்பதால் கூட்டுக் கோணத்தின் தொடுகோட்டு மதிப்பு வரையறுக்கப்பட்டுள்ளது.",
+    "checkTa": "விடையைச் சோதிக்கக் கூட்டுக் கோணத்திலிருந்து «B» ஐக் கழிக்க. வித்தியாசச் சூத்திரத்தால் «\\dfrac{17\\cdot3-2\\cdot6}{6\\cdot3+17\\cdot2}=\\dfrac34» கிடைக்கும். இது «A» இன் தொடுகோட்டு மதிப்பு.",
     "steps": [
       {
         "m": 1,
@@ -34764,9 +34764,9 @@ window.SocratesGrade12 = {
       "marks": 3
     },
     "planEn": "Let «S» be the sum of the two inverse tangents and use the tangent addition formula.",
-    "checkEn": "Both tangent inputs are between 0 and 1, so the two angles each lie between 0 and «\\dfrac\\pi4». Their sum lies in the principal range and is recovered without adding a period.",
+    "checkEn": "As a reverse check, subtract the second angle from the proposed sum. Its tangent is «\\dfrac{24-2\\cdot7}{2\\cdot24+7}=\\dfrac2{11}», as required.",
     "planTa": "இரு நேர்மாறு தொடுகோட்டு மதிப்புகளின் கூட்டைக் «S» என்க. தொடுகோட்டுக் கூட்டல் சூத்திரத்தைப் பயன்படுத்துக.",
-    "checkTa": "இரு தொடுகோட்டு உள்ளீடுகளும் 0, 1 ஆகியவற்றுக்கு இடையில் உள்ளன. எனவே ஒவ்வொரு கோணமும் 0, «\\dfrac\\pi4» ஆகியவற்றுக்கு இடையில் உள்ளது. கூட்டுக் கோணம் முதன்மை வீச்சகத்தில் இருப்பதால் காலத்தைக் கூட்ட வேண்டியதில்லை.",
+    "checkTa": "சரிபார்க்கக் கொடுத்த கூட்டுக் கோணத்திலிருந்து இரண்டாம் கோணத்தைக் கழிக்க. வித்தியாசத்தின் தொடுகோட்டு மதிப்பு «\\dfrac{24-2\\cdot7}{2\\cdot24+7}=\\dfrac2{11}» என எதிர்பார்த்தபடி கிடைக்கிறது.",
     "steps": [
       {
         "m": 1,
@@ -34799,9 +34799,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q4-ii": {
     "diagram": null,
     "planEn": "Let «A=\\sin^{-1}\\dfrac35» and «B=\\cos^{-1}\\dfrac{12}{13}». Both are acute. Apply the sine difference formula.",
-    "checkEn": "The corresponding positive ratios are «\\cos A=\\dfrac45» and «\\sin B=\\dfrac5{13}». A difference of acute angles is in the principal inverse sine range, so applying the inverse returns «A-B».",
+    "checkEn": "Also «\\cos(A-B)=\\dfrac{48+15}{65}=\\dfrac{63}{65}>0». This agrees with the principal interval and «16^2+63^2=65^2».",
     "planTa": "«A=\\sin^{-1}\\dfrac35», «B=\\cos^{-1}\\dfrac{12}{13}» என்க. இரண்டும் குறுங்கோணங்கள். சைன் வித்தியாசச் சூத்திரத்தைப் பயன்படுத்துக.",
-    "checkTa": "உரிய மிகையெண் விகிதங்கள் «\\cos A=\\dfrac45», «\\sin B=\\dfrac5{13}». இரு குறுங்கோணங்களின் வித்தியாசம் நேர்மாறு சைனின் முதன்மை வீச்சகத்தில் உள்ளது. எனவே நேர்மாறைப் பயன்படுத்த «A-B» கிடைக்கும்.",
+    "checkTa": "மேலும் «\\cos(A-B)=\\dfrac{48+15}{65}=\\dfrac{63}{65}>0». இது முதன்மை இடைவெளிக்கும் «16^2+63^2=65^2» என்பதற்கும் பொருந்துகிறது.",
     "steps": [
       {
         "m": 1,
@@ -34839,9 +34839,9 @@ window.SocratesGrade12 = {
       "marks": 5
     },
     "planEn": "Let «A,B,C» be the three given inverse tangents. Expand «\\sin(A+B+C)» and take out the product of their cosines.",
-    "checkEn": "The angles are in the principal tangent interval, so none of their cosines is zero. Because their sum is «\\pi», the expanded sine is zero. Divide by the positive factor «K».",
+    "checkEn": "Test three equal angles «\\dfrac\\pi3». Each tangent is «\\sqrt3», and «(\\sqrt3)^3=3\\sqrt3» equals their sum.",
     "planTa": "கொடுத்த மூன்று நேர்மாறு தொடுகோட்டு மதிப்புகளை «A,B,C» என்க. «\\sin(A+B+C)»-ஐ விரித்து அவற்றின் கொசைன் பெருக்கலைப் பிரிக்கவும்.",
-    "checkTa": "கோணங்கள் தொடுகோட்டின் முதன்மை இடைவெளியில் இருப்பதால் அவற்றின் கொசைன்களில் எதுவும் பூச்சியமல்ல. அவற்றின் கூடுதல் «\\pi» என்பதால் விரிவாக்கப்பட்ட சைன் பூச்சியம். மிகையெண் காரணியான «K»-ஆல் வகுக்கவும்.",
+    "checkTa": "மூன்று கோணங்களும் «\\dfrac\\pi3» என எடுத்துச் சோதிக்க. ஒவ்வொன்றின் தொடுகோட்டு மதிப்பும் «\\sqrt3». அவற்றின் பெருக்கற்பலன் «(\\sqrt3)^3=3\\sqrt3» என்பது அவற்றின் கூட்டுக்குச் சமம்.",
     "steps": [
       {
         "m": 1,
@@ -34890,9 +34890,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q7": {
     "diagram": null,
     "planEn": "Set «A=\\tan^{-1}x». The input bound gives «|A|<\\dfrac\\pi6», so both «2A» and «3A» are in the principal tangent interval.",
-    "checkEn": "The double-angle formula gives the second term on the left as «2A». Adding «A» and «2A» gives the tangent formula for «3A». Both denominators are positive under the given strict bound.",
+    "checkEn": "The endpoints matter. At «x=\\pm\\dfrac1{\\sqrt3}», «1-3x^2=0» and «3A=\\pm\\dfrac\\pi2». Both the fraction and the principal-angle test fail there.",
     "planTa": "«A=\\tan^{-1}x» என்க. உள்ளீட்டு எல்லையால் «|A|<\\dfrac\\pi6». எனவே «2A», «3A» இரண்டும் தொடுகோட்டின் முதன்மை இடைவெளியில் உள்ளன.",
-    "checkTa": "இரட்டைக் கோணச் சூத்திரப்படி இடப்பக்கத்தின் இரண்டாம் உறுப்பு «2A». «A», «2A» ஆகியவற்றைக் கூட்டி «3A»-க்கான தொடுகோட்டுச் சூத்திரத்தைப் பெறலாம். கொடுத்த கண்டிப்பான எல்லையின்படி இரு பகுதிகளும் மிகையெண்கள்.",
+    "checkTa": "இரு முனைகளையும் கவனிக்க. «x=\\pm\\dfrac1{\\sqrt3}» எனில் «1-3x^2=0», «3A=\\pm\\dfrac\\pi2». அங்கு பின்னம் வரையறுக்கப்படாது. கோணமும் முதன்மை இடைவெளியில் இல்லை.",
     "steps": [
       {
         "m": 1,
@@ -34927,9 +34927,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q8": {
     "diagram": null,
     "planEn": "Write «U=\\dfrac xy», «V=\\dfrac{x-y}{x+y}». The inputs require «y\\ne0» and «x+y\\ne0». The numerator and denominator in the tangent difference formula are equal.",
-    "checkEn": "The difference lies in «(-\\pi,\\pi)» and its tangent is 1. It could be «\\dfrac\\pi4» or «-\\dfrac{3\\pi}4». Its cosine has the sign of «1+UV», since both individual cosines are positive.",
+    "checkEn": "For «x=0,y=1» the inputs are «0,-1» and the difference is «\\dfrac\\pi4». For «x=-2,y=1» the inputs are «-2,3», so the difference is negative and must be «-\\dfrac{3\\pi}4».",
     "planTa": "«U=\\dfrac xy», «V=\\dfrac{x-y}{x+y}» என்க. உள்ளீடுகளுக்கு «y\\ne0», «x+y\\ne0» தேவை. தொடுகோட்டு வித்தியாசச் சூத்திரத்தில் தொகுதியும் பகுதியும் சமம்.",
-    "checkTa": "கோணங்களின் வித்தியாசம் «(-\\pi,\\pi)»-இல் உள்ளது, அதன் தொடுகோட்டு மதிப்பு 1. அது «\\dfrac\\pi4» அல்லது «-\\dfrac{3\\pi}4» ஆகலாம். இரு தனிக் கோணங்களின் கொசைன்களும் மிகையெண் என்பதால் வித்தியாசத்தின் கொசைன் «1+UV»-ன் குறியைக் கொண்டது.",
+    "checkTa": "«x=0,y=1» எனில் உள்ளீடுகள் «0,-1». வித்தியாசம் «\\dfrac\\pi4». «x=-2,y=1» எனில் உள்ளீடுகள் «-2,3». எனவே வித்தியாசம் எதிர்மம். அது «-\\dfrac{3\\pi}4» ஆகவே வேண்டும்.",
     "steps": [
       {
         "m": 1,
@@ -34963,9 +34963,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q9-i": {
     "diagram": null,
     "planEn": "The sum is positive, so «x>0». The domains then require «x\\ge12». The two angles must be complements.",
-    "checkEn": "For complementary acute angles, the sine of one is the cosine of the other. This gives the displayed equation by the sine and cosine square identity. At 13 both ratios are positive and strictly less than 1, so the matching acute angles really are complementary.",
+    "checkEn": "At «x=13» use a right triangle of sides «5,12,13». The two inverse sines give its two acute angles, which sum to «\\dfrac\\pi2». At «x=-13» both angles would be negative.",
     "planTa": "கூடுதல் மிகையெண் என்பதால் «x>0». சார்பகங்களின்படி «x\\ge12» தேவை. இரு கோணங்களும் ஒன்றுக்கொன்று நிரப்புக் கோணங்கள்.",
-    "checkTa": "நிரப்புக் குறுங்கோணங்களில் ஒன்றின் சைன் மற்றதன் கொசைன். சைன், கொசைன் வர்க்க முற்றொருமையால் காட்டிய சமன்பாடு கிடைக்கிறது. 13-இல் இரு விகிதங்களும் 0, 1 ஆகியவற்றுக்கு இடையில் உள்ளதால் அவற்றுக்குரிய குறுங்கோணங்கள் உண்மையில் நிரப்புக் கோணங்கள்.",
+    "checkTa": "«x=13» எனில் «5,12,13» பக்கங்களுள்ள செங்கோண முக்கோணத்தை எடுக்க. இரு நேர்மாறு சைன்களும் அதன் இரு குறுங்கோணங்களைத் தரும். அவற்றின் கூட்டு «\\dfrac\\pi2». «x=-13» எனில் இரு கோணங்களும் எதிர்மமாகிவிடும்.",
     "steps": [
       {
         "m": 1,
@@ -34998,9 +34998,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q9-ii": {
     "diagram": null,
     "planEn": "Set «A=\\tan^{-1}a» and «B=\\tan^{-1}b». Both are acute, so «2A» and «2B» lie in the principal cosine interval. The right side is «2A-2B» by the cosine double angle identity.",
-    "checkEn": "The difference of two acute angles lies in the inverse tangent range. The tangent difference denominator is «1+ab>0», so taking tangent gives the unique real input «x».",
+    "checkEn": "When «a=b» the two inverse cosines cancel and the formula gives «x=0». Interchanging «a,b» reverses the sign of both the difference and «x», as expected for odd inverse tangent.",
     "planTa": "«A=\\tan^{-1}a», «B=\\tan^{-1}b» என்க. இரண்டும் குறுங்கோணங்கள் என்பதால் «2A», «2B» கொசைனின் முதன்மை இடைவெளியில் உள்ளன. கொசைன் இரட்டைக் கோண முற்றொருமைப்படி வலப்பக்கம் «2A-2B».",
-    "checkTa": "இரு குறுங்கோணங்களின் வித்தியாசம் நேர்மாறு தொடுகோட்டின் வீச்சகத்தில் உள்ளது. தொடுகோட்டு வித்தியாசச் சூத்திரத்தின் பகுதி «1+ab>0». எனவே தொடுகோட்டு மதிப்பைக் காண ஒரே மெய் உள்ளீடு «x» கிடைக்கும்.",
+    "checkTa": "«a=b» எனில் இரு நேர்மாறு கொசைன்களின் வித்தியாசம் பூச்சியம். சூத்திரமும் «x=0» தருகிறது. «a,b» ஐ இடமாற்றினால் வித்தியாசத்தின் குறியும் «x» இன் குறியும் மாறும். இது நேர்மாறு தொடுகோட்டின் ஒற்றைச் சார்புப் பண்புடன் பொருந்தும்.",
     "steps": [
       {
         "m": 1,
@@ -35035,9 +35035,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q9-iii": {
     "diagram": null,
     "planEn": "Require «\\sin x\\ne0». Then «|\\cos x|<1», so the left-hand double angle is in the principal tangent interval. Take tangent of both sides.",
-    "checkEn": "The identity «1-\\cos^2x=\\sin^2x» allows multiplication by the nonzero denominator. Every resulting angle has nonzero sine. The angles on both sides of the original equation lie in «(-\\dfrac\\pi2,\\dfrac\\pi2)», where equal tangent values imply equal angles. The calculation is reversible.",
+    "checkEn": "At «x=\\dfrac\\pi4» both sides have tangent «2\\sqrt2». Each added half-turn reverses the signs of both «\\cos x» and «\\operatorname{cosec} x», so both sides change sign together.",
     "planTa": "«\\sin x\\ne0» வேண்டும். அப்போது «|\\cos x|<1». எனவே இடப்பக்க இரட்டைக் கோணம் தொடுகோட்டின் முதன்மை இடைவெளியில் உள்ளது. இரு பக்கங்களின் தொடுகோட்டு மதிப்பைக் காண்க.",
-    "checkTa": "«1-\\cos^2x=\\sin^2x» முற்றொருமையால் பூச்சியமற்ற பகுதியால் பெருக்க முடியும். கிடைத்த எல்லாக் கோணங்களுக்கும் சைன் பூச்சியமல்ல. இரு பக்கங்களின் கோணங்களும் «(-\\dfrac\\pi2,\\dfrac\\pi2)»-இல் உள்ளன. இந்த இடைவெளியில் ஒரே தொடுகோட்டு மதிப்பைத் தரும் கோணம் ஒன்றே. எனவே இக்கணக்கைத் திருப்பிப் பயன்படுத்தலாம்.",
+    "checkTa": "«x=\\dfrac\\pi4» எனில் இரு பக்கங்களின் தொடுகோட்டு மதிப்பும் «2\\sqrt2». ஒவ்வொரு அரைச் சுற்றைக் கூட்டும்போதும் «\\cos x», «\\operatorname{cosec} x» இரண்டின் குறிகளும் மாறும். எனவே இரு பக்கங்களும் ஒரே நேரத்தில் குறி மாறும்.",
     "steps": [
       {
         "m": 1,
@@ -35070,9 +35070,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q9-iv": {
     "diagram": null,
     "planEn": "As «x>0», both inverse cotangents are acute. Their tangents are «\\dfrac1x» and «\\dfrac1{x+2}». Apply the tangent difference formula.",
-    "checkEn": "The difference of the two acute angles is in the principal tangent interval. The tangent of «\\dfrac\\pi{12}» is «2-\\sqrt3» from subtracting «\\dfrac\\pi6» from «\\dfrac\\pi4». Choose the positive square root for «x+1».",
+    "checkEn": "At «x=\\sqrt3» the first angle is «\\dfrac\\pi6». Since «\\dfrac1{2-\\sqrt3}=2+\\sqrt3», the second is «\\dfrac\\pi{12}». Their difference is «\\dfrac\\pi{12}».",
     "planTa": "«x>0» என்பதால் இரு நேர்மாறு கோடான்ஜெண்ட் மதிப்புகளும் குறுங்கோணங்கள். அவற்றின் தொடுகோட்டு மதிப்புகள் «\\dfrac1x», «\\dfrac1{x+2}». தொடுகோட்டு வித்தியாசச் சூத்திரத்தைப் பயன்படுத்துக.",
-    "checkTa": "இரு குறுங்கோணங்களின் வித்தியாசம் தொடுகோட்டின் முதன்மை இடைவெளியில் உள்ளது. «\\dfrac\\pi4»-இலிருந்து «\\dfrac\\pi6»-ஐக் கழித்தால் «\\dfrac\\pi{12}», அதன் தொடுகோட்டு மதிப்பு «2-\\sqrt3». «x+1»-க்கு நேர்ம வர்க்கமூலத்தைத் தேர்ந்தெடுக்கவும்.",
+    "checkTa": "«x=\\sqrt3» எனில் முதல் கோணம் «\\dfrac\\pi6». «\\dfrac1{2-\\sqrt3}=2+\\sqrt3» என்பதால் இரண்டாம் கோணம் «\\dfrac\\pi{12}». அவற்றின் வித்தியாசம் «\\dfrac\\pi{12}».",
     "steps": [
       {
         "m": 1,
@@ -38458,9 +38458,9 @@ window.SocratesGrade12 = {
       "marks": 5
     },
     "planEn": "Put the road at «y=0», with «x=0» at the centre. The vertex is «(0,10)» and the arch reaches the road at «x=\\pm15».",
-    "checkEn": "The width at ground level is 30 m, so the points on the ground are each 15 m from the central axis. The equation uses «x^2» because points at equal distances on opposite sides have equal heights.",
+    "checkEn": "The drop from the centre varies as the square of the distance. At «6» m its fraction of the full drop is «(\\dfrac{6}{15})^2=\\dfrac{4}{25}». This gives «10(\\dfrac{4}{25})=1.6» m, leaving «10-1.6=8.4» m.",
     "planTa": "சாலையை «y=0» என்றும் மையத்தில் «x=0» என்றும் கொள்க. முனை «(0,10)». வளைவு «x=\\pm15»-இல் சாலையைச் சந்திக்கிறது.",
-    "checkTa": "தரைமட்ட அகலம் 30 மீ. ஆகவே தரையைத் தொடும் இரு புள்ளிகளும் மைய அச்சிலிருந்து 15 மீ தூரத்தில் உள்ளன. எதிர்ப்புறங்களில் சம தொலைவிலுள்ள புள்ளிகளின் உயரங்கள் சமம் என்பதால் சமன்பாட்டில் «x^2» வருகிறது.",
+    "checkTa": "மையத்திலிருந்து உயரக் குறைவு தொலைவின் வர்க்கத்திற்கு நேர்விகிதத்தில் உள்ளது. «6» மீ தொலைவில் மொத்தக் குறைவில் «(\\dfrac{6}{15})^2=\\dfrac{4}{25}» பங்கு குறையும். குறைவு «10(\\dfrac{4}{25})=1.6» மீ என்பதால் எஞ்சிய உயரம் «10-1.6=8.4» மீ.",
     "steps": [
       {
         "m": 1,
@@ -38508,9 +38508,9 @@ window.SocratesGrade12 = {
   "g12-ch5-ex5.5-q10": {
     "diagram": null,
     "planEn": "Place «A=(-5,0)» and «B=(5,0)». For location «P», the difference «PB-PA» is 6. The focus distance from the centre is 5 and the half-difference is 3.",
-    "checkEn": "A fixed nonzero difference in distances to two foci defines a hyperbola. The equation of both branches comes from the absolute difference. Here «PB>PA», so the location is on the branch closer to «A», with «x\\leq-3» in the chosen coordinates.",
+    "checkEn": "At «(-3,0)», «PB-PA=8-2=6» km. At «(3,0)» the difference is «2-8=-6» km. Both points satisfy the squared equation, but only the left vertex has the required sign.",
     "planTa": "«A=(-5,0)», «B=(5,0)» என அமைக்கவும். «P» என்ற இடத்திற்கு «PB-PA» என்பது 6. மையத்திலிருந்து குவியத் தொலைவு 5, தொலைவுகளின் வித்தியாசத்தின் பாதி 3.",
-    "checkTa": "இரு குவியங்களுக்கான தொலைவுகளின் வித்தியாசம் ஒரு மாறாத, பூச்சியமற்ற மதிப்பாக இருந்தால் அதிபரவளையம் கிடைக்கும். வித்தியாசத்தின் தனிமதிப்பைப் பயன்படுத்தினால் இரு கிளைகளும் கிடைக்கும். இங்கு «PB>PA» என்பதால் «A»-க்கு அருகிலுள்ள «x\\leq-3» கிளை மட்டுமே பொருந்தும்.",
+    "checkTa": "«(-3,0)» இல் «PB-PA=8-2=6» கி.மீ. «(3,0)» இல் வித்தியாசம் «2-8=-6» கி.மீ. இரு புள்ளிகளும் வர்க்கப்படுத்திய சமன்பாட்டை நிறைவு செய்தாலும் இடப்புற முனையில் மட்டுமே தேவையான குறி கிடைக்கிறது.",
     "steps": [
       {
         "m": 1,
@@ -38563,9 +38563,9 @@ window.SocratesGrade12 = {
   "g12-ch5-ex5.5-q2": {
     "diagram": null,
     "planEn": "Let «a» be the half-width and use the nominal height of 5 m as the vertical semiaxis. The road edges lie at «x=\\pm8».",
-    "checkEn": "The opening gets higher at «x=8» as «a» increases. A wider opening clears the truck, but a width below «80/3» m is too narrow at the stated height. The printed 26.6 m is a low approximation. To the nearest centimetre, use 26.67 m.",
+    "checkEn": "At the limiting width the two terms of the ellipse equation at either road edge are «(\\dfrac{8\\cdot3}{40})^2=\\dfrac{9}{25}» and «(\\dfrac{4}{5})^2=\\dfrac{16}{25}». Their sum is «1», so the truck height is attained exactly.",
     "planTa": "திறப்பின் அரை அகலத்தை «a» என்க. கொடுக்கப்பட்ட 5 மீ உயரத்தைச் செங்குத்து அரை அச்சாகக் கொள்க. சாலையின் விளிம்புகள் «x=\\pm8»-இல் உள்ளன.",
-    "checkTa": "«a» அதிகரிக்கும்போது «x=8»-இல் திறப்பின் உயரம் அதிகரிக்கும். அகலத்தை அதிகரித்தால் வாகனம் செல்ல முடியும். கொடுக்கப்பட்ட உயரத்திற்கு «80/3» மீட்டரைவிடக் குறைந்த அகலம் போதாது. நூலின் 26.6 மீ மதிப்பு குறைவான தோராயம். அருகிலுள்ள சென்டிமீட்டருக்குத் தோராயமாக 26.67 மீ எடுக்கவும்.",
+    "checkTa": "குறைந்தபட்ச அகலத்தில், சாலையின் இரு விளிம்புகளிலும் நீள்வட்டச் சமன்பாட்டின் உறுப்புகள் «(\\dfrac{8\\cdot3}{40})^2=\\dfrac{9}{25}», «(\\dfrac{4}{5})^2=\\dfrac{16}{25}». இவற்றின் கூடுதல் «1» என்பதால் வாகனத்தின் உயரம் சரியாகக் கிடைக்கிறது.",
     "steps": [
       {
         "m": 1,
@@ -38604,9 +38604,9 @@ window.SocratesGrade12 = {
       "marks": 5
     },
     "planEn": "Use the origin «(0,0)» and the vertex «(0.5,4)».",
-    "checkEn": "The vertex is the highest point. At the requested location the water has moved a quarter metre horizontally from the vertex, making its height drop by one metre.",
+    "checkEn": "The points at «x=\\dfrac{1}{4}» and «x=\\dfrac{3}{4}» lie equally far from the axis «x=\\dfrac{1}{2}». On the rising side «4-16(-\\dfrac{1}{4})^2=3», confirming the height on the falling side.",
     "planTa": "ஆதி «(0,0)», முனை «(0.5,4)» ஆகியவற்றைப் பயன்படுத்துக.",
-    "checkTa": "முனையே மிக உயரமான புள்ளி. கேட்கப்பட்ட இடம் முனையிலிருந்து கிடைமட்டமாகக் கால் மீட்டர் தள்ளி உள்ளது. அந்தத் தொலைவில் நீரின் உயரம் ஒரு மீட்டர் குறைகிறது.",
+    "checkTa": "«x=\\dfrac{1}{4}», «x=\\dfrac{3}{4}» ஆகிய இடங்கள் «x=\\dfrac{1}{2}» என்ற அச்சிலிருந்து சம தொலைவில் உள்ளன. ஏறும்போது உயரம் «4-16(-\\dfrac{1}{4})^2=3» என்பதால் இறங்கும்போதும் அதே உயரம் கிடைக்கும்.",
     "steps": [
       {
         "m": 1,
@@ -38654,9 +38654,9 @@ window.SocratesGrade12 = {
   "g12-ch5-ex5.5-q4-a": {
     "diagram": null,
     "planEn": "Put the vertex at the origin and take the positive «x»-axis towards the opening. The focus is «(1.2,0)».",
-    "checkEn": "In the standard horizontal parabola, «a» is the vertex-to-focus distance. The rim width fixes a later measurement and is not needed to find the curve equation.",
+    "checkEn": "On the vertical line through the focus «x=\\dfrac{6}{5}», the equation gives «y^2=\\dfrac{144}{25}». Both points are «\\dfrac{12}{5}» m from the focus and «\\dfrac{6}{5}+\\dfrac{6}{5}=\\dfrac{12}{5}» m from the directrix.",
     "planTa": "முனையை ஆதியாகக் கொள்க. திறப்பை நோக்கி நேர்ம «x»-அச்சை அமைக்கவும். குவியம் «(1.2,0)».",
-    "checkTa": "கிடைமட்டப் பரவளையத்தின் திட்ட வடிவில் «a» என்பது முனைக்கும் குவியத்திற்கும் இடையேயான தொலைவு. விளிம்பின் அகலம் ஆழத்தைக் கணக்கிட உதவும். வளைவரையின் சமன்பாட்டைக் காணக் குவியத் தொலைவு போதும்.",
+    "checkTa": "குவியம் வழியே செல்லும் «x=\\dfrac{6}{5}» என்ற செங்குத்துக் கோட்டில் «y^2=\\dfrac{144}{25}» கிடைக்கும். இரு புள்ளிகளும் குவியத்திலிருந்து «\\dfrac{12}{5}» மீ தொலைவிலும் இயக்குவரையிலிருந்து «\\dfrac{6}{5}+\\dfrac{6}{5}=\\dfrac{12}{5}» மீ தொலைவிலும் உள்ளன.",
     "steps": [
       {
         "m": 1,
@@ -38680,9 +38680,9 @@ window.SocratesGrade12 = {
   "g12-ch5-ex5.5-q4-b": {
     "diagram": null,
     "planEn": "The rim is 5 m wide, so its vertical coordinates are «y=\\pm2.5». Substitute into the parabola from part (a).",
-    "checkEn": "The rim has the same «x»-coordinate above and below the symmetry axis. Its distance from the vertex along this axis is the depth.",
+    "checkEn": "At this depth «y^2=(\\dfrac{24}{5})(\\dfrac{125}{96})=\\dfrac{25}{4}». The two rim points are «\\dfrac{5}{2}-(-\\dfrac{5}{2})=5» m apart, as required.",
     "planTa": "விளிம்பு 5 மீ அகலம் கொண்டது. அதன் செங்குத்து ஆயங்கள் «y=\\pm2.5». இவற்றைப் பகுதி (a)-இல் பெற்ற பரவளையச் சமன்பாட்டில் பிரதியிடுக.",
-    "checkTa": "சமச்சீர் அச்சுக்கு மேலும் கீழும் விளிம்பின் «x»-ஆயம் ஒன்றே. அச்சின் வழியாக முனையிலிருந்து விளிம்பு வரை உள்ள தொலைவே ஆழம்.",
+    "checkTa": "இந்த ஆழத்தில் «y^2=(\\dfrac{24}{5})(\\dfrac{125}{96})=\\dfrac{25}{4}». எனவே இரு விளிம்புப் புள்ளிகளுக்கும் இடையே கொடுக்கப்பட்ட «\\dfrac{5}{2}-(-\\dfrac{5}{2})=5» மீ அகலம் கிடைக்கும்.",
     "steps": [
       {
         "m": 1,
@@ -38711,9 +38711,9 @@ window.SocratesGrade12 = {
       "prompt": true
     },
     "planEn": "Measure height «y» above the road and horizontal distance «x» from the midpoint. The diagram gives «(0,3)» and «(30,16)».",
-    "checkEn": "The vertex cable is already 3 m long. The first two away from it are one and two intervals from the centre. Since the road is horizontal at height zero, each cable length equals the height of the parabola there.",
+    "checkEn": "Doubling the horizontal distance should quadruple the rise above the vertex. Indeed «3.52-3=0.52» and «5.08-3=2.08=4(0.52)».",
     "planTa": "சாலைக்கு மேல் உள்ள உயரத்தை «y» என்றும் நடுப்புள்ளியிலிருந்து கிடைமட்டத் தூரத்தை «x» என்றும் கொள்க. படத்திலிருந்து «(0,3)», «(30,16)» கிடைக்கின்றன.",
-    "checkTa": "முனையிலுள்ள கம்பிவடத்தின் நீளம் 3 மீ. முனையை விட்டு முதல் இரு கம்பிவடங்களும் முறையே ஒன்று, இரண்டு இடைவெளிகளில் உள்ளன. சாலை உயரம் பூச்சியம் என்பதால் ஒவ்வொரு கம்பிவடத்தின் நீளமும் அந்த இடத்திலுள்ள பரவளையத்தின் உயரத்திற்குச் சமம்.",
+    "checkTa": "கிடைமட்டத் தொலைவு இருமடங்கானால் முனைக்கு மேலுள்ள உயரம் நான்கு மடங்காக வேண்டும். இங்கு «3.52-3=0.52», «5.08-3=2.08=4(0.52)».",
     "steps": [
       {
         "m": 1,
@@ -38751,9 +38751,9 @@ window.SocratesGrade12 = {
       "prompt": true
     },
     "planEn": "The centre is between the top and base. Their distance ratio is 1:2, so use «y=50» at the top and «y=-100» at the base.",
-    "checkEn": "At each height the sides occur at opposite horizontal coordinates, so the diameter is twice the positive horizontal coordinate. Substituting the base height gives about 148.98 m. Both printed keys give 148.91 m.",
+    "checkEn": "The narrowest diameter is «60» m. The equation makes «D^2-60^2» proportional to «y^2». Its base-to-top ratio is «(-\\dfrac{100}{50})^2=4», consistent with the wider base.",
     "planTa": "மையம் மேல்பகுதிக்கும் அடிப்பகுதிக்கும் இடையில் உள்ளது. அவற்றின் தொலைவுகளின் விகிதம் 1:2. ஆகவே மேல்பகுதிக்கு «y=50», அடிப்பகுதிக்கு «y=-100» எனக் கொள்க.",
-    "checkTa": "ஒவ்வொரு உயரத்திலும் இரு பக்கங்களின் கிடைமட்ட ஆயங்கள் எதிர்க்குறிகளுடன் சம அளவு கொண்டவை. நேர்ம கிடைமட்ட ஆயத்தின் இரு மடங்கே விட்டம். அடிப்பகுதியின் உயரத்தைப் பிரதியிட்டால் சுமார் 148.98 மீ கிடைக்கும். இரு பாடநூல்களின் விடைக்குறிப்புகளிலும் 148.91 மீ என அச்சிடப்பட்டுள்ளது.",
+    "checkTa": "மிகக் குறைந்த விட்டம் «60» மீ. சமன்பாட்டின்படி «D^2-60^2» என்பது «y^2» க்கு நேர்விகிதத்தில் உள்ளது. அடிப்பகுதியிலும் மேல்பகுதியிலும் அதன் மதிப்புகளின் விகிதம் «(-\\dfrac{100}{50})^2=4». எனவே அடிப்பகுதி அகலமாக இருப்பது பொருந்துகிறது.",
     "steps": [
       {
         "m": 1,
@@ -38792,9 +38792,9 @@ window.SocratesGrade12 = {
       "marks": 5
     },
     "planEn": "Write the rod endpoints as «(u,0)» and «(0,v)». The point is one quarter of the way from the first endpoint to the second.",
-    "checkEn": "Every point on the ellipse can be obtained this way. For a point «(x,y)» on the ellipse, the endpoints «u=4x/3» and «v=4y» satisfy the rod length and recover that point at one quarter of the rod.",
+    "checkEn": "When the rod lies along the horizontal axis, the point is «1.2-0.3=0.9» m from the origin. With the rod vertical it is «0.3» m from the origin. These are the two semiaxes.",
     "planTa": "தடியின் முனைகளை «(u,0)», «(0,v)» என எழுதுக. முதல் முனையிலிருந்து இரண்டாவது முனை நோக்கிய தூரத்தின் நான்கில் ஒரு பங்கில் புள்ளி உள்ளது.",
-    "checkTa": "நீள்வட்டத்தின் ஒவ்வொரு புள்ளியையும் இவ்வாறு பெறலாம். அதன் மீது «(x,y)» என்ற புள்ளிக்கு «u=4x/3», «v=4y» என்ற முனை ஆயங்கள் தடியின் நீள நிபந்தனையை நிறைவு செய்கின்றன. அவற்றைப் பயன்படுத்தினால் தடியின் நான்கில் ஒரு பங்கு தொலைவில் அப்புள்ளி கிடைக்கும்.",
+    "checkTa": "தடி கிடைமட்ட அச்சில் இருக்கும்போது புள்ளி ஆதியிலிருந்து «1.2-0.3=0.9» மீ தொலைவில் உள்ளது. தடி செங்குத்தாக இருக்கும்போது இத்தொலைவு «0.3» மீ. இவையே இரு அரை அச்சுகளின் நீளங்கள்.",
     "steps": [
       {
         "m": 1,
@@ -38851,9 +38851,9 @@ window.SocratesGrade12 = {
       "marks": 5
     },
     "planEn": "Take the pipe opening as the origin and take «y» positive downwards. Use the known point «(3,2.5)».",
-    "checkEn": "The ground is three times as far below the pipe as the first measured point. The height drop is proportional to the square of the horizontal distance, so the distance grows by the square root of three.",
+    "checkEn": "Substitute the outward distance. The drop is «(\\dfrac{5}{18})(3\\sqrt3)^2=7.5» m, the full height of the pipe.",
     "planTa": "குழாய் வாயை ஆதியாகக் கொள்க. கீழ்நோக்கிய திசையை நேர்ம «y» எனக் கொள்க. தெரிந்த புள்ளி «(3,2.5)»-ஐப் பயன்படுத்துக.",
-    "checkTa": "குழாயிலிருந்து தரை வரை உள்ள செங்குத்துத் தூரம் முதலில் அளந்த தூரத்தைவிட மூன்று மடங்கு. கீழிறங்கிய உயரம் கிடைமட்டத் தூரத்தின் வர்க்கத்திற்கு நேர்விகிதத்தில் உள்ளது. எனவே கிடைமட்டத் தூரம் மூன்றின் வர்க்கமூல மடங்காகிறது.",
+    "checkTa": "வெளிநோக்கிய தொலைவைப் பிரதியிடுக. கீழிறங்கிய தூரம் «(\\dfrac{5}{18})(3\\sqrt3)^2=7.5» மீ. இது குழாயின் முழு உயரத்திற்குச் சமம்.",
     "steps": [
       {
         "m": 1,
@@ -38901,9 +38901,9 @@ window.SocratesGrade12 = {
   "g12-ch5-ex5.5-q9": {
     "diagram": null,
     "planEn": "The ground intersections are «x=0» and «x=12». Use the vertex «(6,4)» to find the scale.",
-    "checkEn": "The angle of projection is the angle the tangent at the starting point makes with the horizontal ground. Its tangent equals the curve slope there.",
+    "checkEn": "The slope at the highest point is «\\dfrac{12-2\\cdot6}9=0». At landing it is «\\dfrac{12-2\\cdot12}9=-\\dfrac{4}{3}», opposite to the launch slope as symmetry requires.",
     "planTa": "பாதை தரையை «x=0», «x=12» ஆகிய இடங்களில் சந்திக்கிறது. அளவுக் காரணியைக் காண «(6,4)» என்ற முனையைப் பயன்படுத்துக.",
-    "checkTa": "எறிகோணம் என்பது தொடக்கப் புள்ளியில் பாதைக்கான தொடுகோடு கிடைமட்டத் தரையுடன் ஏற்படுத்தும் கோணம். அந்தக் கோணத்தின் டேன்ஜென்ட் அப்புள்ளியில் பாதையின் சாய்வுக்குச் சமம்.",
+    "checkTa": "உச்சியில் சாய்வு «\\dfrac{12-2\\cdot6}9=0». தரையை அடையும்போது சாய்வு «\\dfrac{12-2\\cdot12}9=-\\dfrac{4}{3}». சமச்சீருக்கு ஏற்ப இது தொடக்கச் சாய்வின் எதிரெண்.",
     "steps": [
       {
         "m": 1,
@@ -43453,10 +43453,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.1": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Each root increases by two. Express the new sum and product using the old ones.",
+    "planTa": "ஒவ்வொரு மூலத்துடனும் இரண்டைக் கூட்டுகிறோம். புதிய கூடுதலையும் பெருக்கற்பலனையும் பழையவற்றின் மூலம் எழுதுக.",
+    "checkEn": "Replacing «x» by «x-2» in the original polynomial gives «17x^2-25x-91».",
+    "checkTa": "முதற் பல்லுறுப்புக்கோவையில் «x»-க்குப் பதில் «x-2» என இட «17x^2-25x-91» கிடைக்கும்.",
     "steps": [
       {
         "en": "By Vieta's formulas, «\\alpha + \\beta = -\\dfrac{43}{17}» and «\\alpha\\beta = -\\dfrac{73}{17}».",
@@ -43484,10 +43484,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.2": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Squaring the sum introduces a cross term. Subtract it to isolate the sum of squares.",
+    "planTa": "கூடுதலை வர்க்கமாக்கும்போது வரும் இருமடங்குப் பெருக்கற்பலனைக் கழித்தால் வர்க்கங்களின் கூடுதல் கிடைக்கும்.",
+    "checkEn": "The new product is positive since «(\\alpha\\beta)^2=(\\dfrac{13}{2})^2». The constant and leading coefficients have the same sign.",
+    "checkTa": "«(\\alpha\\beta)^2=(\\dfrac{13}{2})^2» என்பதால் புதிய பெருக்கற்பலன் நேர்மம். மாறிலியும் தலைமைக் கெழுவும் ஒரே குறி கொண்டவை.",
     "steps": [
       {
         "en": "From the given equation, «\\alpha + \\beta = \\dfrac{7}{2}» and «\\alpha\\beta = \\dfrac{13}{2}».",
@@ -43513,10 +43513,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.3": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "For «r\\ne0» use the product of all three roots as the common denominator.",
+    "planTa": "«r\\ne0» எனில் மூன்று மூலங்களின் பெருக்கற்பலனைப் பொதுப் பகுதியாகக் கொள்க.",
+    "checkEn": "Multiplying the sum by «-r» must recover the sum of roots, «-p».",
+    "checkTa": "கூடுதலை «-r»-ஆல் பெருக்கினால் மூலங்களின் கூடுதல் «-p» கிடைக்க வேண்டும்.",
     "steps": [
       {
         "en": "By Vieta's formulas, «\\alpha + \\beta + \\gamma = -p» and «\\alpha\\beta\\gamma = -r» (assuming «r \\neq 0»).",
@@ -43536,10 +43536,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.4": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Count each pair twice when expanding the square of the sum of four roots.",
+    "planTa": "நான்கு மூலங்களின் கூடுதலை வர்க்கமாக்கும்போது ஒவ்வொரு சோடியின் பெருக்கற்பலனும் இருமுறை வரும்.",
+    "checkEn": "For four equal roots «t» the formula gives «16t^2-12t^2=4t^2».",
+    "checkTa": "நான்கு மூலங்களும் «t» எனில் சூத்திரப்படி «16t^2-12t^2=4t^2».",
     "steps": [
       {
         "en": "Let «\\alpha, \\beta, \\gamma, \\delta» be the roots. By Vieta's formulas, «\\Sigma_1 = -\\dfrac{b}{a}» and «\\Sigma_2 = \\dfrac{c}{a}».",
@@ -43559,10 +43559,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.5": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "A ratio fixes relative sizes. Introduce one common scale and compare all three coefficients.",
+    "planTa": "விகிதம் மட்டுமே தரப்பட்டுள்ளது. ஒரு பொதுப் பெருக்கியை அறிமுகப்படுத்தி மூன்று கெழுக்களையும் ஒப்பிடுக.",
+    "checkEn": "The last relation alone omits «b». Check that the same scale satisfies the pair-product equation too.",
+    "checkTa": "இறுதித் தொடர்பில் «b» இல்லை. அதே பெருக்கி சோடிப் பெருக்கல்களின் சமன்பாட்டையும் நிறைவு செய்ய வேண்டும்.",
     "steps": [
       {
         "en": "Write the roots as «kp,kq,kr». Multiplying the three linear factors and comparing coefficients gives all three conditions.",
@@ -43584,10 +43584,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.6": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The squared roots need three coefficients. Square both the root sum and the sum of pair products, then remove the cross terms.",
+    "planTa": "மூலங்களின் வர்க்கங்களுக்கான மூன்று கெழுக்கள் தேவை. மூலங்களின் கூடுதலையும் சோடிப் பெருக்கல்களின் கூடுதலையும் தனித்தனியே வர்க்கமாக்கிக் கலப்பு உறுப்புகளைக் கழிக்க.",
+    "checkEn": "The product of the new roots is «(-c)^2». The constant of a monic cubic is its negative.",
+    "checkTa": "புதிய மூலங்களின் பெருக்கற்பலன் «(-c)^2». தலைக்கெழு ஒன்றான முப்படிக் கோவையின் மாறிலி இதன் எதிரெண்.",
     "steps": [
       {
         "en": "Let «\\alpha, \\beta, \\gamma» be the roots, so «\\Sigma_1 = -a, \\Sigma_2 = b, \\Sigma_3 = -c».",
@@ -43615,10 +43615,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.7": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The discriminant is real. Factor it to find where its sign changes as «p» varies.",
+    "planTa": "பிரிபாகம் மெய்யெண். அதைக் காரணிப்படுத்தி «p» மாறும்போது குறி மாறும் இடங்களைக் காண்க.",
+    "checkEn": "At «p=-1» the polynomial is «(2x-1)^2». At «p=2» it is «4(x+1)^2». Both boundary cases have a double root.",
+    "checkTa": "«p=-1» எனில் கோவை «(2x-1)^2». «p=2» எனில் «4(x+1)^2». இரு எல்லைகளிலும் இரட்டை மூலம் உண்டு.",
     "steps": [
       {
         "en": "Compute and factor the discriminant «\\Delta = b^2 - 4ac».",
@@ -43640,10 +43640,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.8": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "A non-real root of a real polynomial forces its complex conjugate. Pair their factors.",
+    "planTa": "மெய்க் கெழுக்கள் கொண்ட பல்லுறுப்புக்கோவையின் மெய்யற்ற மூலத்துடன் அதன் இணைக் கலப்பெண்ணும் மூலமாகும். அவற்றின் காரணிகளை இணைக்க.",
+    "checkEn": "The polynomial is «(x-2)^2+3». Either imaginary displacement squares to «-3».",
+    "checkTa": "கோவை «(x-2)^2+3». இரு கற்பனை விலக்கங்களின் வர்க்கமும் «-3».",
     "steps": [
       {
         "en": "Since coefficients are real, the complex conjugate «2 + \\sqrt{3}i» is also a root.",
@@ -43671,10 +43671,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.9": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "A rational linear equation cannot have an irrational root. Pair the surd with its conjugate.",
+    "planTa": "விகிதமுறுக் கெழுக்களுள்ள நேரிய சமன்பாட்டிற்கு விகிதமுறா மூலம் வராது. கரணியுடன் அதன் இணையைச் சேர்க்க.",
+    "checkEn": "Both roots satisfy «(x-2)^2=3». The quadratic therefore has the least possible degree.",
+    "checkTa": "இரு மூலங்களுக்கும் «(x-2)^2=3». எனவே இரண்டே இயன்ற மிகக் குறைந்த படி.",
     "steps": [
       {
         "en": "Since coefficients are rational, the surd conjugate «2 + \\sqrt{3}» is also a root.",
@@ -43700,10 +43700,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.10": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the difference of squares twice to remove the nested radicals.",
+    "planTa": "அடுக்காக உள்ள வர்க்கமூலங்களை நீக்க இருமுறை வர்க்கங்களின் வித்தியாசத்தைப் பயன்படுத்துக.",
+    "checkEn": "The fourth power of the given positive number is «\\dfrac23». Thus it is one root of the new equation.",
+    "checkTa": "கொடுத்த மிகையெண்ணின் நான்காம் அடுக்கு «\\dfrac23». எனவே அது புதிய சமன்பாட்டின் ஒரு மூலம்.",
     "steps": [
       {
         "en": "Pair «x - \\sqrt{\\frac{\\sqrt{2}}{\\sqrt{3}}}» with «x + \\sqrt{\\frac{\\sqrt{2}}{\\sqrt{3}}}» to remove the outer radical.",
@@ -43725,10 +43725,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.11": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "A real quadratic root requires a nonnegative discriminant. Test that condition first.",
+    "planTa": "மெய் மூலம் இருக்கப் பிரிபாகம் குறையெண்ணாக இருக்கக் கூடாது. முதலில் இந்நிபந்தனையைச் சோதிக்க.",
+    "checkEn": "Completing the square gives «2(x-\\dfrac32)^2+\\dfrac52», strictly positive for every real input.",
+    "checkTa": "முழு வர்க்கமாக்கினால் «2(x-\\dfrac32)^2+\\dfrac52» கிடைக்கும். எல்லா மெய் மதிப்புகளுக்கும் இது நேர்மம்.",
     "steps": [
       {
         "en": "Evaluate the discriminant «\\Delta = b^2 - 4ac».",
@@ -43753,10 +43753,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.12": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Equal roots coincide when the square root in the quadratic formula vanishes. Solve this condition for «k».",
+    "planTa": "இருபடிச் சூத்திரத்தில் வர்க்கமூலம் பூச்சியமாகும்போது இரு மூலங்களும் ஒன்றாகும். இந்த நிபந்தனையிலிருந்து «k»-ஐக் காண்க.",
+    "checkEn": "The two values give «(x+3)^2» and «(x+6)^2» respectively.",
+    "checkTa": "இரு மதிப்புகளையும் இடும்போது முறையே «(x+3)^2», «(x+6)^2» கிடைக்கின்றன.",
     "steps": [
       {
         "en": "Set the discriminant «\\Delta = b^2 - 4ac = 0».",
@@ -43781,10 +43781,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.13": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Group the last three terms involving «q,r» as the negative of a square.",
+    "planTa": "«q,r» உள்ள கடைசி மூன்று உறுப்புகளை ஒரு வர்க்கத்தின் எதிரெண்ணாக எழுதுக.",
+    "checkEn": "The roots «p\\pm(q-r)» are rational even when they coincide at «q=r».",
+    "checkTa": "«p\\pm(q-r)» விகிதமுறு எண்கள். «q=r» எனில் இரண்டும் ஒரே விகிதமுறு எண்.",
     "steps": [
       {
         "en": "Compute the discriminant «\\Delta = b^2 - 4ac».",
@@ -43804,10 +43804,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.14": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Choose the circle centre as origin. Eliminate one coordinate using the line equation.",
+    "planTa": "வட்ட மையத்தை ஆதியாகக் கொள்க. நேர்க்கோட்டுச் சமன்பாட்டைக் கொண்டு ஓர் ஆயத்தை நீக்குக.",
+    "checkEn": "On a vertical line «x=k» the equation «y^2=r^2-k^2» also gives at most two points.",
+    "checkTa": "செங்குத்துக் கோடு «x=k» எனில் «y^2=r^2-k^2» மூலமும் அதிகபட்சம் இரு புள்ளிகளே கிடைக்கும்.",
     "steps": [
       {
         "en": "Take the circle as «x^2 + y^2 = r^2» and the line as «y = mx + c».",
@@ -43833,10 +43833,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.15": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Integer coefficients force both the complex conjugate and the surd conjugate. Divide out their quadratic factors.",
+    "planTa": "முழு எண் கெழுக்களால் இணைக் கலப்பெண்ணும் இணைக் கரணியும் மூலங்களாகும். அவற்றின் இருபடிக் காரணிகளால் வகுக்க.",
+    "checkEn": "The three pairs have products «5,7,-4». Their product «-140» matches the constant and six roots exhaust the degree.",
+    "checkTa": "மூன்று சோடிகளின் பெருக்கற்பலன்கள் «5,7,-4». இவற்றின் பெருக்கற்பலன் «-140» மாறிலிக்குச் சமம். ஆறாம் படிக்கான ஆறு மூலங்களும் கிடைத்தன.",
     "steps": [
       {
         "en": "Since coefficients are rational, the conjugates «2 - i» and «3 + \\sqrt{2}» are also roots.",
@@ -43862,10 +43862,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.16": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Only even powers occur. Treat «x^2» as one unknown to get a quadratic.",
+    "planTa": "இரட்டைப்படை அடுக்குகள் மட்டுமே உள்ளன. «x^2»-ஐ ஒரு மாறியாகக் கொண்டால் இருபடிச் சமன்பாடு கிடைக்கும்.",
+    "checkEn": "Both «4» and «5» are positive, so each has two distinct real square roots.",
+    "checkTa": "«4», «5» இரண்டும் மிகையெண்கள். ஒவ்வொன்றுக்கும் இரு வேறுபட்ட மெய் வர்க்கமூலங்கள் உண்டு.",
     "steps": [
       {
         "en": "Substitute «y = x^2» to obtain a quadratic equation in «y».",
@@ -43887,10 +43887,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.17": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "At «x=1» every power is one, so the coefficient sum tests a possible factor.",
+    "planTa": "«x=1» இல் ஒவ்வோர் அடுக்கும் ஒன்று. எனவே கெழுக்களின் கூடுதலால் ஒரு காரணியைச் சோதிக்கலாம்.",
+    "checkEn": "The three roots sum to «1+7-5=3», the negative of the quadratic coefficient.",
+    "checkTa": "மூலங்களின் கூடுதல் «1+7-5=3». இது இருபடி உறுப்பின் கெழுவின் எதிரெண்.",
     "steps": [
       {
         "en": "Sum of coefficients «1 - 3 - 33 + 35 = 0», so «x = 1» is a root and «(x-1)» is a factor.",
@@ -43910,10 +43910,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.18": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The alternating coefficient sum tests «x=-1». If it vanishes the remaining factor is quadratic.",
+    "planTa": "கெழுக்களை மாறி மாறிக் கூட்டிக் கழித்து «x=-1»-ஐச் சோதிக்க. மதிப்பு பூச்சியமெனில் எஞ்சிய காரணி இருபடியாகும்.",
+    "checkEn": "The product «(-6)(-1)\\dfrac32=9» equals «-\\dfrac{-18}{2}».",
+    "checkTa": "பெருக்கற்பலன் «(-6)(-1)\\dfrac32=9» என்பது «-\\dfrac{-18}{2}»-க்குச் சமம்.",
     "steps": [
       {
         "en": "Compare sum of odd-power coefficients «2 + (-9) = -7» and even-power coefficients «11 + (-18) = -7». Since they are equal, «x = -1» is a root.",
@@ -43933,10 +43933,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.19": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "In an arithmetic progression of three terms the middle one is their mean. It must also be a root.",
+    "planTa": "மூன்று உறுப்புகளுள்ள கூட்டுத்தொடரில் நடு உறுப்பு அவற்றின் சராசரி. அதுவும் ஒரு மூலமாக வேண்டும்.",
+    "checkEn": "If the mean is a root, the other two sum to twice the mean. Their differences from it are opposite.",
+    "checkTa": "சராசரி ஒரு மூலமெனில் மற்ற இரண்டின் கூடுதல் சராசரியின் இருமடங்கு. சராசரியிலிருந்து அவற்றின் விலக்கங்கள் எதிரெண்கள்.",
     "steps": [
       {
         "en": "Let the roots in A.P. be «\\alpha - d, \\alpha, \\alpha + d».",
@@ -43962,10 +43962,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.20": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "In geometric progression the product of the outer roots equals the square of the middle root. Use this to relate the symmetric sums.",
+    "planTa": "பெருக்குத்தொடரில் வெளிப்புற மூலங்களின் பெருக்கற்பலன் நடு மூலத்தின் வர்க்கம். இதைக் கொண்டு சமச்சீர் கூடுதல்களைத் தொடர்புபடுத்துக.",
+    "checkEn": "For the middle root «-\\dfrac cb», multiplying the outer roots must give «\\dfrac{c^2}{b^2}». All three roots are nonzero.",
+    "checkTa": "நடு மூலம் «-\\dfrac cb» எனில் வெளிப்புற மூலங்களின் பெருக்கற்பலன் «\\dfrac{c^2}{b^2}». எந்த மூலமும் பூச்சியமல்ல.",
     "steps": [
       {
         "en": "Let the roots in G.P. be «\\dfrac{\\alpha}{\\lambda}, \\alpha, \\alpha\\lambda».",
@@ -43993,10 +43993,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.21": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Harmonic progression becomes arithmetic progression on taking reciprocals. The constant term rules out a zero root.",
+    "planTa": "இசைத்தொடரின் தலைகீழிகள் கூட்டுத்தொடரில் அமையும். மாறிலி பூச்சியமல்ல என்பதால் பூச்சிய மூலம் இல்லை.",
+    "checkEn": "In the reciprocal equation the mean of the roots is «-\\dfrac q{3r}». Substituting this value must give zero.",
+    "checkTa": "தலைகீழிச் சமன்பாட்டின் மூலங்களின் சராசரி «-\\dfrac q{3r}». இதைப் பிரதியிடப் பூச்சியம் கிடைக்க வேண்டும்.",
     "steps": [
       {
         "en": "If the roots are in H.P., their reciprocals are in A.P. and satisfy the reciprocal-root equation formed by replacing «x» with «1/x».",
@@ -44018,10 +44018,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.22": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the sum to find the middle root, then the product to find the common difference.",
+    "planTa": "கூடுதலால் நடு மூலத்தையும் பெருக்கற்பலனால் பொது வித்தியாசத்தையும் காண்க.",
+    "checkEn": "In increasing order the two gaps are «2-(-2)=4» and «6-2=4». Reversing order gives the same roots.",
+    "checkTa": "ஏறுவரிசையில் «2-(-2)=4», «6-2=4». வரிசையை மாற்றினாலும் மூலங்கள் மாறாது.",
     "steps": [
       {
         "en": "Let the roots be «a-d, a, a+d». Sum of roots gives «3a = 6 \\implies a = 2».",
@@ -44047,10 +44047,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.23": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Pair factors so that both products have the linear term «-5x». This exposes a repeated quadratic expression.",
+    "planTa": "இரு பெருக்கற்பலன்களிலும் «-5x» வருமாறு காரணிகளை இணைக்க. இதனால் ஒரே இருபடிக் கோவை இருமுறை தோன்றும்.",
+    "checkEn": "The two intermediate values give «19(-1)+19=0» and «1(-19)+19=0».",
+    "checkTa": "இடைநிலை மதிப்புகளை இட «19(-1)+19=0», «1(-19)+19=0» கிடைக்கின்றன.",
     "steps": [
       {
         "en": "Pair factors with equal «x»-sum: «(x-2)(x-3)» and «(x-7)(x+2)» both have «x»-coefficient «-5».",
@@ -44080,10 +44080,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.24": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Look for two pairs whose products differ only in the constant. Use their common part as the new variable.",
+    "planTa": "மாறிலி மட்டுமே வேறுபடுமாறு இரு சோடிக் காரணிகளைத் தேர்க. பொதுப் பகுதியைப் புதிய மாறியாகக் கொள்க.",
+    "checkEn": "The paired products become «5,1» or «-1,-5». In either case their product is «5».",
+    "checkTa": "சோடிகளின் மதிப்புகள் «5,1» அல்லது «-1,-5». இரு நேர்விலும் அவற்றின் பெருக்கற்பலன் «5».",
     "steps": [
       {
         "en": "Group «(2x-3)(3x-2)» and «(6x-1)(x-2)» so both quadratics start with «6x^2 - 13x».",
@@ -44113,10 +44113,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.25": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "For a monic integer polynomial any integer root divides the constant. Test a small divisor first.",
+    "planTa": "தலைக்கெழு ஒன்றான முழு எண் பல்லுறுப்புக்கோவையின் முழு எண் மூலம் மாறிலியை வகுக்கும். முதலில் சிறிய வகுத்தியைச் சோதிக்க.",
+    "checkEn": "The opposite roots cancel in the sum. This leaves «5», consistent with the coefficient «-5».",
+    "checkTa": "எதிரெண் மூலங்களைக் கூட்டினால் பூச்சியம். மீதி «5» என்பது கெழு «-5»-க்கு ஏற்ப உள்ளது.",
     "steps": [
       {
         "en": "Test integer divisors of 20: «P(2) = 8 - 20 - 8 + 20 = 0», so «x = 2» is a root.",
@@ -44136,10 +44136,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.26": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "For a rational root in lowest terms, the numerator divides the constant and the denominator divides the leading coefficient.",
+    "planTa": "சுருக்கிய விகிதமுறு மூலத்தின் தொகுதி மாறிலியையும் பகுதி தலைமைக் கெழுவையும் வகுக்கும்.",
+    "checkEn": "The non-real roots satisfy «i^2=(-i)^2=-1». Both make the quadratic factor zero.",
+    "checkTa": "மெய்யற்ற மூலங்களுக்கு «i^2=(-i)^2=-1». இரண்டுமே இருபடிக் காரணியைப் பூச்சியமாக்கும்.",
     "steps": [
       {
         "en": "By the Rational Root Theorem, possible rational roots «p/q» have «p \\mid 3» and «q \\mid 2», giving «\\pm 1, \\pm\\frac{1}{2}, \\pm\\frac{3}{2}, \\pm 3».",
@@ -44159,10 +44159,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.27": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Bring all terms to the left. Matching coefficients from the ends suggest testing «-1».",
+    "planTa": "எல்லா உறுப்புகளையும் இடப்புறம் கொண்டுவருக. இரு முனைகளிலிருந்தும் கெழுக்கள் ஒத்திருப்பதால் «-1»-ஐச் சோதிக்க.",
+    "checkEn": "The two positive roots form a reciprocal pair since «7\\cdot\\dfrac17=1».",
+    "checkTa": "«7\\cdot\\dfrac17=1» என்பதால் இரு மிகை மூலங்களும் ஒன்றுக்கொன்று தலைகீழிகள்.",
     "steps": [
       {
         "en": "Rewrite as «7x^3 - 43x^2 - 43x + 7 = 0». This is an odd-degree Type I reciprocal equation, so «x = -1» is a root.",
@@ -44187,10 +44187,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.28": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The coefficients read the same in reverse. Divide by «x^2» after excluding zero to pair reciprocal powers.",
+    "planTa": "கெழுக்கள் இரு திசைகளிலும் ஒரே வரிசையில் உள்ளன. பூச்சியத்தை விலக்கி «x^2»-ஆல் வகுத்துத் தலைகீழ் அடுக்குகளை இணைக்க.",
+    "checkEn": "The products are «9-8=1» and «4-3=1». Each pair consists of reciprocals.",
+    "checkTa": "பெருக்கற்பலன்கள் «9-8=1», «4-3=1». ஒவ்வொரு சோடியிலும் மூலங்கள் ஒன்றுக்கொன்று தலைகீழிகள்.",
     "steps": [
       {
         "en": "This is an even-degree Type I reciprocal equation. Since «x = 0» is not a root, divide by «x^2» and group.",
@@ -44225,10 +44225,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.29": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "First solve a quadratic in cosine. Retain only values in «[-1,1]» before finding the angles.",
+    "planTa": "முதலில் கொசைனில் உள்ள இருபடிச் சமன்பாட்டைத் தீர்க்க. «[-1,1]» இல் உள்ள மதிப்புகளுக்கு மட்டும் கோணங்களைக் காண்க.",
+    "checkEn": "Both angle families give «\\cos x=\\dfrac12». Substitution gives «\\dfrac12-\\dfrac92+4=0».",
+    "checkTa": "இரு கோணத் தொகுதிகளுக்கும் «\\cos x=\\dfrac12». பிரதியிட «\\dfrac12-\\dfrac92+4=0».",
     "steps": [
       {
         "en": "Let «y = \\cos x». Solve «2y^2 - 9y + 4 = 0».",
@@ -44250,10 +44250,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.30": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Bound the positive and negative root counts separately by sign changes. Test zero separately.",
+    "planTa": "குறி மாற்றங்களால் மிகை, குறை மூலங்களின் உச்ச எண்ணிக்கைகளைத் தனித்தனியே காண்க. பூச்சியத்தையும் சோதிக்க.",
+    "checkEn": "At most three of nine roots are real. The remaining non-real roots come in conjugate pairs.",
+    "checkTa": "ஒன்பது மூலங்களில் அதிகபட்சம் மூன்று மெய் மூலங்கள். எஞ்சிய மெய்யற்ற மூலங்கள் இணைகளாக அமையும்.",
     "steps": [
       {
         "en": "Count sign changes in «P(x) = 9x^9 + 2x^5 - x^4 - 7x^2 + 2» (signs: «+, +, -, -, +»): 2 sign changes, so at most 2 positive real roots.",
@@ -44277,10 +44277,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch3-example-3.31": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "For the first polynomial check positivity directly. For the second combine sign changes with a known root.",
+    "planTa": "முதல் கோவை நேர்மமா என நேரடியாகச் சோதிக்க. இரண்டாவதில் குறி மாற்றங்களுடன் தெரிந்த ஒரு மூலத்தையும் பயன்படுத்துக.",
+    "checkEn": "In the second equation «P(1)=0» rules out zero positive roots. Two positive and one negative leave a conjugate pair.",
+    "checkTa": "இரண்டாவதில் «P(1)=0» என்பதால் மிகை மூலமே இல்லை எனக் கூற இயலாது. இரண்டு மிகை, ஒரு குறை மூலம் போக ஓர் இணைக் கலப்பெண் சோடி எஞ்சும்.",
     "steps": [
       {
         "en": "(i) All powers are even and all coefficients are positive, so «P(x)» and «P(-x)» both have 0 sign changes and «P(0) = 2019 \\neq 0». Hence there are no real roots; all 2018 roots are imaginary.",
@@ -44304,10 +44304,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.1": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Inverse sine selects an angle in «[-\\dfrac\\pi2,\\dfrac\\pi2]». A negative sine requires its negative half.",
+    "planTa": "நேர்மாறு சைன் «[-\\dfrac\\pi2,\\dfrac\\pi2]» இடைவெளியில் கோணத்தைத் தரும். சைன் குறையெண் என்பதால் எதிர்மப் பகுதியில் தேடுக.",
+    "checkEn": "The conversion «-\\dfrac\\pi6\\cdot\\dfrac{180^\\circ}\\pi=-30^\\circ» gives the same sine.",
+    "checkTa": "«-\\dfrac\\pi6\\cdot\\dfrac{180^\\circ}\\pi=-30^\\circ» என மாற்றினாலும் சைன் மதிப்பு மாறாது.",
     "steps": [
       {
         "en": "Let «\\sin^{-1}\\left(-\\frac{1}{2}\\right) = y», so «\\sin y = -\\frac{1}{2}» with «y \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]».",
@@ -44321,10 +44321,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.2": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Ask whether a real angle can have sine «2» before looking for its principal value.",
+    "planTa": "முதன்மை மதிப்பைத் தேடும் முன் மெய்க் கோணத்தின் சைன் «2» ஆகுமா எனச் சோதிக்க.",
+    "checkEn": "A unit circle has no point at height «2».",
+    "checkTa": "அலகு வட்டத்தில் உயரம் «2» கொண்ட புள்ளி இல்லை.",
     "steps": [
       {
         "en": "The domain of «y = \\sin^{-1} x» is «[-1, 1]». Since «2 \\notin [-1, 1]», «\\sin^{-1}(2)» does not exist.",
@@ -44336,10 +44336,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.3": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "For each input find an angle with that sine inside the principal interval. Reflect the obtuse angle about the vertical axis.",
+    "planTa": "ஒவ்வொரு சைன் மதிப்புக்கும் முதன்மை இடைவெளியில் கோணத்தைக் காண்க. விரிகோணத்தைச் செங்குத்து அச்சில் பிரதிபலிக்க.",
+    "checkEn": "Taking the sine of the three answers gives «\\dfrac1{\\sqrt2},-\\dfrac{\\sqrt3}2,\\dfrac12» in order.",
+    "checkTa": "மூன்று விடைகளின் சைன் மதிப்புகள் முறையே «\\dfrac1{\\sqrt2},-\\dfrac{\\sqrt3}2,\\dfrac12».",
     "steps": [
       {
         "en": "Use the principal range «\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]» of «\\sin^{-1}».",
@@ -44353,10 +44353,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.4": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Bound the entire input of inverse sine. Solve for «x^2» before separating the two signs of «x».",
+    "planTa": "நேர்மாறு சைனின் முழு உள்ளீட்டுக்கும் எல்லையிடுக. «x^2»-ஐக் கண்டபின் «x»-இன் இரு குறிகளையும் கருதுக.",
+    "checkEn": "At «x=\\pm1» the input is «-1». At «x=\\pm\\dfrac1{\\sqrt3}» it is «1». All four endpoints belong.",
+    "checkTa": "«x=\\pm1» எனில் உள்ளீடு «-1». «x=\\pm\\dfrac1{\\sqrt3}» எனில் «1». நான்கு எல்லைப் புள்ளிகளும் அடங்கும்.",
     "steps": [
       {
         "en": "The domain of «\\sin^{-1} u» is «-1 \\le u \\le 1», so require «-1 \\le 2 - 3x^2 \\le 1».",
@@ -44378,10 +44378,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.5": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "On «[0,\\pi]» cosine decreases from one to minus one. Locate the positive value in the first quadrant.",
+    "planTa": "«[0,\\pi]» இல் கொசைன் ஒன்றிலிருந்து எதிர் ஒன்றுவரை குறைகிறது. மிகை மதிப்பை முதலாம் கால்பகுதியில் காண்க.",
+    "checkEn": "The unit circle point at «\\dfrac\\pi6» has horizontal coordinate «\\dfrac{\\sqrt3}2».",
+    "checkTa": "«\\dfrac\\pi6» கோணத்திற்கான அலகு வட்டப் புள்ளியின் கிடைமட்ட ஆயம் «\\dfrac{\\sqrt3}2».",
     "steps": [
       {
         "en": "Let «\\cos^{-1}\\left(\\frac{\\sqrt{3}}{2}\\right) = y», so «\\cos y = \\frac{\\sqrt{3}}{2}» with «y \\in [0, \\pi]».",
@@ -44395,10 +44395,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.6": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the upper semicircle for inverse cosine. Reflection across the horizontal axis preserves the horizontal coordinate.",
+    "planTa": "நேர்மாறு கொசைனுக்கு மேல் அரைவட்டத்தைப் பயன்படுத்துக. கிடைமட்ட அச்சில் பிரதிபலித்தால் கிடைமட்ட ஆயம் மாறாது.",
+    "checkEn": "The first and third answers must be obtuse because their cosines are negative. The second is acute.",
+    "checkTa": "முதல், மூன்றாம் விடைகளின் கொசைன் எதிர்மம் என்பதால் அவை விரிகோணங்கள். இரண்டாவது குறுங்கோணம்.",
     "steps": [
       {
         "en": "Use the principal range «[0, \\pi]» of «\\cos^{-1}».",
@@ -44412,10 +44412,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.7": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Bound the inner sine for every real argument. The angle «x» itself is unrestricted unless the outer input fails.",
+    "planTa": "எல்லா மெய்க் கோணங்களுக்கும் உட்புறச் சைனின் எல்லைகளைக் காண்க. வெளிப்புறச் சார்பின் உள்ளீடு ஏற்புடையதெனில் «x»-க்குக் கட்டுப்பாடு இல்லை.",
+    "checkEn": "Try «x=\\pi» outside the printed interval. The input «\\dfrac{2+0}3=\\dfrac23» is valid.",
+    "checkTa": "அச்சிட்ட இடைவெளிக்கு வெளியே «x=\\pi» என இடுக. உள்ளீடு «\\dfrac{2+0}3=\\dfrac23» ஏற்புடையது.",
     "steps": [
       {
         "en": "The domain of «\\cos^{-1} u» is «-1 \\le u \\le 1», so require «-1 \\le \\dfrac{2+\\sin x}{3} \\le 1».",
@@ -44435,10 +44435,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.8": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The tangent is positive here. Seek the principal angle strictly between zero and a right angle.",
+    "planTa": "இங்கு டேன்ஜென்ட் நேர்மம். பூச்சியத்தைவிடப் பெரியதும் செங்கோணத்தைவிடச் சிறியதுமான முதன்மைக் கோணத்தைக் காண்க.",
+    "checkEn": "Dividing sine by cosine gives «2\\cdot\\dfrac{\\sqrt3}2=\\sqrt3» at this angle.",
+    "checkTa": "இந்தக் கோணத்தில் சைனைக் கொசைனால் வகுக்க «2\\cdot\\dfrac{\\sqrt3}2=\\sqrt3» கிடைக்கும்.",
     "steps": [
       {
         "en": "Let «\\tan^{-1}(\\sqrt{3}) = y», so «\\tan y = \\sqrt{3}» with «y \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)».",
@@ -44452,10 +44452,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.9": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Distinguish the two orders of composition. Inverse tangent returns a principal angle, while tangent recovers the original real input.",
+    "planTa": "சார்புகளின் வரிசையைக் கவனிக்க. நேர்மாறு டேன்ஜென்ட் முதன்மைக் கோணத்தைத் தரும். அதன்பின் டேன்ஜென்ட் எடுத்தால் கொடுத்த மெய்யெண் கிடைக்கும்.",
+    "checkEn": "In part (ii), «\\dfrac{3\\pi}5-(-\\dfrac{2\\pi}5)=\\pi», exactly one tangent period.",
+    "checkTa": "பகுதி (ii) இல் «\\dfrac{3\\pi}5-(-\\dfrac{2\\pi}5)=\\pi». இது டேன்ஜென்டின் ஒரு காலம்.",
     "steps": [
       {
         "en": "Use «\\tan^{-1} : \\mathbb{R} \\to \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)» and period «\\pi» of «\\tan».",
@@ -44469,10 +44469,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.10": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Select each angle on its own principal branch before using a common denominator.",
+    "planTa": "ஒவ்வொரு கோணத்தையும் அதற்குரிய முதன்மை இடைவெளியில் தேர்ந்தபின் பொதுப் பகுதியைப் பயன்படுத்துக.",
+    "checkEn": "In degrees the same sum is «-45^\\circ+60^\\circ-30^\\circ=-15^\\circ».",
+    "checkTa": "பாகை அளவில் அதே கூடுதல் «-45^\\circ+60^\\circ-30^\\circ=-15^\\circ».",
     "steps": [
       {
         "en": "Evaluate each principal value separately within its principal branch.",
@@ -44494,10 +44494,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.11": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Name the inverse sine angle. Its cosine must be positive in the open principal interval.",
+    "planTa": "நேர்மாறு சைன் கோணத்திற்குப் பெயரிடுக. திறந்த முதன்மை இடைவெளியில் அதன் கொசைன் நேர்மம்.",
+    "checkEn": "At «x=\\pm1» the cosine vanishes. This explains why both endpoints are excluded.",
+    "checkTa": "«x=\\pm1» எனில் கொசைன் பூச்சியம். எனவே இரு எல்லைகளும் விலக்கப்படுகின்றன.",
     "steps": [
       {
         "en": "Let «\\theta = \\sin^{-1} x», so «\\sin\\theta = x» and «\\theta \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)» (since «|x| < 1»).",
@@ -44517,10 +44517,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.12": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Take reciprocals of the given values to identify the sine and cosine. Use each inverse function’s own principal range.",
+    "planTa": "கொடுத்த மதிப்புகளின் தலைகீழிகளை எடுத்து சைன், கொசைனைக் காண்க. ஒவ்வொரு நேர்மாறு சார்பிற்கும் உரிய முதன்மை வீச்சைப் பயன்படுத்துக.",
+    "checkEn": "The sine of the first angle is «-1». The cosine of the second is «-\\dfrac12», whose reciprocal is «-2».",
+    "checkTa": "முதல் கோணத்தின் சைன் «-1». இரண்டாம் கோணத்தின் கொசைன் «-\\dfrac12». அதன் தலைகீழி «-2».",
     "steps": [
       {
         "en": "(i) The principal range of «\\operatorname{cosec}^{-1}» is «\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right] \\setminus \\{0\\}». Since «\\operatorname{cosec}(-\\frac{\\pi}{2}) = -1», «\\operatorname{cosec}^{-1}(-1) = -\\frac{\\pi}{2}».",
@@ -44538,10 +44538,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.13": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "A negative secant requires a negative cosine. The principal secant angle therefore lies in the second quadrant.",
+    "planTa": "செக்கன்ட் எதிர்மம் எனில் கொசைனும் எதிர்மம். எனவே முதன்மைக் கோணம் இரண்டாம் கால்பகுதியில் அமையும்.",
+    "checkEn": "The reciprocal of «-\\dfrac{\\sqrt3}2» is «-\\dfrac{2\\sqrt3}3».",
+    "checkTa": "«-\\dfrac{\\sqrt3}2»-இன் தலைகீழி «-\\dfrac{2\\sqrt3}3».",
     "steps": [
       {
         "en": "Let «\\theta = \\sec^{-1}\\left(-\\frac{2\\sqrt{3}}{3}\\right)» with «\\theta \\in [0, \\pi] \\setminus \\{\\frac{\\pi}{2}\\}».",
@@ -44555,10 +44555,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.14": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Positive cotangent puts the principal angle in the first quadrant. Choose adjacent and opposite lengths in the given ratio.",
+    "planTa": "கோடேன்ஜென்ட் நேர்மம் என்பதால் முதன்மைக் கோணம் முதலாம் கால்பகுதியில் உள்ளது. அடுத்துள்ள பக்கத்தையும் எதிர்ப்பக்கத்தையும் கொடுத்த விகிதத்தில் தேர்க.",
+    "checkEn": "The lengths «1,7» give squared hypotenuse «1+49=50», so the cosine is positive and less than one.",
+    "checkTa": "பக்கங்கள் «1,7» எனில் கர்ணத்தின் வர்க்கம் «1+49=50». எனவே கொசைன் நேர்மமாகவும் ஒன்றைவிடச் சிறியதாகவும் உள்ளது.",
     "steps": [
       {
         "en": "Since «\\cot^{-1} x \\in (0, \\pi)» and «\\cot\\theta = \\frac{1}{7} > 0», «\\theta» is acute («\\theta \\in (0, \\frac{\\pi}{2})») with «\\tan\\theta = 7».",
@@ -44579,10 +44579,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.15": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The square root hides the sign of «x». Compare principal quadrants separately for positive and negative inputs.",
+    "planTa": "வர்க்கமூலத்தால் «x»-இன் குறி தெரியாது. மிகை, குறை உள்ளீடுகளுக்கு முதன்மைக் கால்பகுதிகளைத் தனித்தனியே ஒப்பிடுக.",
+    "checkEn": "At «x=-2» the angles are «\\dfrac\\pi3» and «\\dfrac{2\\pi}3». This rules out the negative branch.",
+    "checkTa": "«x=-2» எனில் கோணங்கள் «\\dfrac\\pi3», «\\dfrac{2\\pi}3». ஆகவே எதிர்மக் கிளையில் சமத்துவம் இல்லை.",
     "steps": [
       {
         "en": "Let «\\alpha = \\cot^{-1}\\left(\\frac{1}{\\sqrt{x^2-1}}\\right)», so «\\cot\\alpha = \\frac{1}{\\sqrt{x^2-1}} > 0» and «\\alpha \\in (0, \\frac{\\pi}{2})» is acute.",
@@ -44608,10 +44608,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.16": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Combine one inverse sine with one inverse cosine. Only a single inverse cosine remains to be bounded.",
+    "planTa": "ஒரு நேர்மாறு சைனையும் ஒரு நேர்மாறு கொசைனையும் கூட்டுக. எஞ்சும் ஒரு நேர்மாறு கொசைனின் எல்லைகளைக் காண்க.",
+    "checkEn": "The lower bound occurs at «x=1» and the upper at «x=-1». Both are attained.",
+    "checkTa": "«x=1» இல் கீழெல்லையும் «x=-1» இல் மேலெல்லையும் எட்டப்படுகின்றன.",
     "steps": [
       {
         "en": "Use the identity «\\sin^{-1} x + \\cos^{-1} x = \\frac{\\pi}{2}» for «x \\in [-1, 1]».",
@@ -44633,10 +44633,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.17": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use whole periods and reflections to place each angle in its own principal interval. The last input is in radians.",
+    "planTa": "முழுக் காலங்களையும் பிரதிபலிப்பையும் பயன்படுத்தி ஒவ்வொரு கோணத்தையும் உரிய முதன்மை இடைவெளிக்குள் கொண்டுவருக. கடைசி உள்ளீடு ரேடியனில் உள்ளது.",
+    "checkEn": "In part (iv), «3\\pi<10<\\dfrac{7\\pi}2» implies «-\\dfrac\\pi2<3\\pi-10<0», as the sine sign requires.",
+    "checkTa": "பகுதி (iv) இல் «3\\pi<10<\\dfrac{7\\pi}2» என்பதால் «-\\dfrac\\pi2<3\\pi-10<0». இது சைனின் குறிக்குப் பொருந்துகிறது.",
     "steps": [
       {
         "en": "Fold each angle into the principal range of its inverse function.",
@@ -44650,10 +44650,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.18": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Fix the principal angles before halving them. In part (iii) the two fractions are the sine and cosine of one double angle.",
+    "planTa": "அரைக்கோணம் காணும் முன் முதன்மைக் கோணங்களைத் தேர்க. பகுதி (iii) இல் இரு பின்னங்களும் ஒரே இரட்டைக் கோணத்தின் சைன், கொசைன் ஆகும்.",
+    "checkEn": "At «a=-1» the two halves cancel. At «a=1» they add to «\\dfrac\\pi2», where tangent is undefined.",
+    "checkTa": "«a=-1» இல் அரைக்கோணங்களின் கூடுதல் பூச்சியம். «a=1» இல் கூடுதல் «\\dfrac\\pi2». அங்கு டேன்ஜென்ட் வரையறுக்கப்படவில்லை.",
     "steps": [
       {
         "en": "(i) Substitute «\\sin^{-1}(-\\frac{1}{2}) = -\\frac{\\pi}{6}».",
@@ -44693,10 +44693,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.19": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Inverse cosine selects an angle on the upper semicircle. Its sine is nonnegative even when its cosine is negative.",
+    "planTa": "நேர்மாறு கொசைன் மேல் அரைவட்டத்தில் கோணத்தைத் தரும். கொசைன் எதிர்மமாக இருந்தாலும் சைன் குறையெண்ணாகாது.",
+    "checkEn": "At «x=-\\dfrac12» the angle is «\\dfrac{2\\pi}3». Its negative tangent confirms the sign of the denominator.",
+    "checkTa": "«x=-\\dfrac12» எனில் கோணம் «\\dfrac{2\\pi}3». டேன்ஜென்ட் எதிர்மமாக இருப்பது பகுதியின் குறியை உறுதிசெய்கிறது.",
     "steps": [
       {
         "en": "Let «\\theta = \\cos^{-1} x \\in (0, \\pi) \\setminus \\{\\frac{\\pi}{2}\\}», so «\\cos\\theta = x» and «\\sin\\theta > 0».",
@@ -44710,10 +44710,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.20": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use a right triangle with side lengths «3,4,5» for both principal angles. Convert secant to cosine first.",
+    "planTa": "இரு முதன்மைக் கோணங்களுக்கும் «3,4,5» பக்கங்கள் கொண்ட செங்கோண முக்கோணத்தைப் பயன்படுத்துக. முதலில் செக்கன்டைக் கொசைனாக மாற்றுக.",
+    "checkEn": "The two angles coincide. The double-angle formula gives «2\\cdot\\dfrac35\\cdot\\dfrac45=\\dfrac{24}{25}».",
+    "checkTa": "இரு கோணங்களும் சமம். இரட்டைக் கோணச் சூத்திரப்படி «2\\cdot\\dfrac35\\cdot\\dfrac45=\\dfrac{24}{25}».",
     "steps": [
       {
         "en": "Convert «\\sec^{-1}\\left(\\frac{5}{4}\\right)» to «\\sin^{-1}».",
@@ -44735,10 +44735,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.21": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Find the tangent of each sum. Keep track of the sign of its cosine to select the angle itself.",
+    "planTa": "ஒவ்வொரு கூடுதலின் டேன்ஜென்டைக் காண்க. கோணத்தைத் தீர்மானிக்க அதன் கொசைனின் குறியையும் கவனிக்க.",
+    "checkEn": "Both sums are positive and acute. Their tangents therefore determine them uniquely.",
+    "checkTa": "இரு கூடுதல்களும் மிகை குறுங்கோணங்கள். எனவே அவற்றின் டேன்ஜென்ட் மதிப்புகள் கோணங்களைத் தனித்தனியே உறுதிசெய்கின்றன.",
     "steps": [
       {
         "en": "(i) Since «\\frac{1}{2}\\cdot\\frac{1}{3} = \\frac{1}{6} < 1», apply «\\tan^{-1} x + \\tan^{-1} y = \\tan^{-1}\\dfrac{x+y}{1-xy}».",
@@ -44760,10 +44760,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.22": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Name the three acute angles. The sum of the first two is supplementary to the third, so expand its cosine.",
+    "planTa": "மூன்று குறுங்கோணங்களுக்கும் பெயரிடுக. முதல் இரண்டின் கூடுதல் மூன்றாவது கோணத்தின் மிகைநிரப்புக் கோணம். அதன் கொசைனை விரிக்க.",
+    "checkEn": "Before squaring, the product of the two positive sines must equal «xy+z», also positive.",
+    "checkTa": "வர்க்கமாக்கும் முன் நேர்மமான இரு சைன்களின் பெருக்கற்பலன் நேர்மமான «xy+z»-க்குச் சமமாக வேண்டும்.",
     "steps": [
       {
         "en": "Let «\\alpha = \\cos^{-1} x» and «\\beta = \\cos^{-1} y», so «\\alpha + \\beta = \\pi - \\cos^{-1} z».",
@@ -44796,10 +44796,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.23": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use consecutive differences of inverse tangents. A whole multiple of «\\pi» will not change the final tangent.",
+    "planTa": "அடுத்தடுத்த நேர்மாறு டேன்ஜென்ட்களின் வித்தியாசங்களைப் பயன்படுத்துக. «\\pi»-இன் முழு மடங்கால் இறுதி டேன்ஜென்ட் மதிப்பு மாறாது.",
+    "checkEn": "When «d=0» all terms are equal, so both the sum and the endpoint numerator vanish.",
+    "checkTa": "«d=0» எனில் எல்லா உறுப்புகளும் சமம். எனவே கூடுதலும் இறுதிப் பின்னத்தின் தொகுதியும் பூச்சியம்.",
     "steps": [
       {
         "en": "Put «\\theta_k=\\tan^{-1}a_k». Consecutive terms differ by «d», so the tangent difference formula gives",
@@ -44829,10 +44829,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.24": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "For positive «x», compare the left side with the difference between «\\dfrac\\pi4» and the principal inverse tangent of «x».",
+    "planTa": "«x» நேர்மம் எனில் இடப்பக்கத்தை «\\dfrac\\pi4»-க்கும் «x»-இன் முதன்மை நேர்மாறு டேன்ஜென்ட்டுக்கும் உள்ள வித்தியாசத்துடன் ஒப்பிடுக.",
+    "checkEn": "Substitution gives «\\dfrac\\pi4-\\dfrac\\pi6=\\dfrac\\pi{12}» on the left, half of «\\dfrac\\pi6» on the right.",
+    "checkTa": "பிரதியிட்டால் இடப்பக்கம் «\\dfrac\\pi4-\\dfrac\\pi6=\\dfrac\\pi{12}». வலப்பக்கமும் «\\dfrac\\pi6»-இன் பாதியே.",
     "steps": [
       {
         "en": "Since «x > 0», «\\tan^{-1}\\left(\\frac{1-x}{1+x}\\right) = \\tan^{-1} 1 - \\tan^{-1} x = \\frac{\\pi}{4} - \\tan^{-1} x».",
@@ -44854,10 +44854,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.25": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the complementary-angle identity on the common domain. Inverse sine increases throughout that domain.",
+    "planTa": "பொது வரையறைத் தொகுதியில் நிரப்புக் கோண முற்றொருமையைப் பயன்படுத்துக. அத்தொகுதி முழுவதும் நேர்மாறு சைன் அதிகரிக்கிறது.",
+    "checkEn": "At «x=\\dfrac1{\\sqrt2}» the angles are equal, but at «x=1» the first exceeds the second.",
+    "checkTa": "«x=\\dfrac1{\\sqrt2}» இல் கோணங்கள் சமம். «x=1» இல் முதல் கோணம் இரண்டாவதைவிடப் பெரியது.",
     "steps": [
       {
         "en": "Note that «x \\in [-1, 1]». Add «\\sin^{-1} x» to both sides and use «\\sin^{-1} x + \\cos^{-1} x = \\frac{\\pi}{2}».",
@@ -44877,10 +44877,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.26": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Express cotangent as cosine divided by sine. A zero cosine is allowed, but a zero sine is excluded.",
+    "planTa": "கோடேன்ஜென்டைக் கொசைனுக்கும் சைனுக்கும் உள்ள விகிதமாக எழுதுக. கொசைன் பூச்சியமாகலாம். சைன் பூச்சியமாகக் கூடாது.",
+    "checkEn": "At «x=\\pm1» the cosine and hence the cotangent are zero. The original expression is undefined at «x=0».",
+    "checkTa": "«x=\\pm1» இல் கொசைனும் கோடேன்ஜென்ட்டும் பூச்சியம். «x=0» இல் கொடுத்த கோவை வரையறுக்கப்படவில்லை.",
     "steps": [
       {
         "en": "Let «\\theta = \\sin^{-1} x». Since «x \\neq 0», «\\theta \\in \\left[-\\frac{\\pi}{2}, 0\\right) \\cup \\left(0, \\frac{\\pi}{2}\\right]».",
@@ -44900,10 +44900,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.27": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The given bound makes the tangent addition denominator positive. Retain that bound when testing the roots.",
+    "planTa": "கொடுத்த நிபந்தனையால் டேன்ஜென்ட் கூட்டல் சூத்திரத்தின் பகுதி நேர்மம். மூலங்களைச் சோதிக்கும்போதும் இந்நிபந்தனையைப் பயன்படுத்துக.",
+    "checkEn": "For «x=\\dfrac16», the numerator and denominator both equal «\\dfrac56». Both angles are acute and their sum has positive cosine.",
+    "checkTa": "«x=\\dfrac16» எனில் தொகுதியும் பகுதியும் «\\dfrac56». இரண்டும் குறுங்கோணங்கள். அவற்றின் கூடுதலின் கொசைன் நேர்மம்.",
     "steps": [
       {
         "en": "Since «(2x)(3x) = 6x^2 < 1», apply «\\tan^{-1} u + \\tan^{-1} v = \\tan^{-1}\\dfrac{u+v}{1-uv}».",
@@ -44929,10 +44929,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.28": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "First exclude the two poles. Combine the tangents, then check whether their sum represents the requested principal angle.",
+    "planTa": "முதலில் இரு பகுதிகளும் பூச்சியமாகும் மதிப்புகளை விலக்குக. டேன்ஜென்ட்களை இணைத்தபின் கோணங்களின் கூடுதல் கேட்ட முதன்மைக் கோணமா எனச் சோதிக்க.",
+    "checkEn": "Replacing «x» by «-x» exchanges the two terms. Thus each admissible positive solution has a negative partner.",
+    "checkTa": "«x»-க்குப் பதில் «-x» என இட இரு உறுப்புகளும் இடம் மாறும். எனவே ஏற்கத்தக்க ஒவ்வொரு மிகைத் தீர்வுக்கும் ஒரு குறைத் தீர்வு உண்டு.",
     "steps": [
       {
         "en": "Combine the two «\\tan^{-1}» terms and equate the tangent to «\\tan\\frac{\\pi}{4} = 1».",
@@ -44959,10 +44959,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.29": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the nonnegative cosine of the principal sine angle and a right triangle for the inverse cotangent.",
+    "planTa": "முதன்மைச் சைன் கோணத்தின் குறையற்ற கொசைனையும் நேர்மாறு கோடேன்ஜென்ட்டுக்கு ஒரு செங்கோண முக்கோணத்தையும் பயன்படுத்துக.",
+    "checkEn": "For either sign the inner sine value is «\\pm\\dfrac35». Both corresponding angles have cosine «\\dfrac45».",
+    "checkTa": "இரு குறிகளுக்கும் உட்புறச் சைன் மதிப்பு «\\pm\\dfrac35». அவற்றுக்குரிய இரு கோணங்களின் கொசைனும் «\\dfrac45».",
     "steps": [
       {
         "en": "Simplify the LHS using «\\cos(\\sin^{-1} u) = \\sqrt{1-u^2}».",
@@ -44985,10 +44985,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.1": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Express the fixed distance from the centre using the two coordinate differences.",
+    "planTa": "மையத்திலிருந்து உள்ள மாறாத தொலைவை இரு ஆய வேறுபாடுகளால் எழுதுக.",
+    "checkEn": "The point «(0,-4)» is three units to the right of the centre. It gives «16-32+16=0».",
+    "checkTa": "மையத்திலிருந்து மூன்று அலகுகள் வலப்புறமுள்ள «(0,-4)» என்ற புள்ளிக்கு «16-32+16=0».",
     "steps": [
       {
         "en": "Substitute «(h, k) = (-3, -4)» and «r = 3» into «(x - h)^2 + (y - k)^2 = r^2» and expand.",
@@ -45007,10 +45007,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.2": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Keep both chord endpoints fixed and choose the circle whose centre lies on the chord.",
+    "planTa": "நாணின் இரு முனைகளையும் மாறாமல் வைத்து மையம் நாணின் மீதமையும் வட்டத்தைத் தேர்க.",
+    "checkEn": "The centre «(-\\frac32,-\\frac12)» is on the line since «-9-1+10=0» after doubling.",
+    "checkTa": "மையம் «(-\\frac32,-\\frac12)» கோட்டின் மீதுள்ளது. பிரதியிட்டு இரண்டால் பெருக்கினால் «-9-1+10=0».",
     "steps": [
       {
         "en": "Any circle passing through the intersection of «x^2 + y^2 - 16 = 0» and «3x + y + 5 = 0» has the form «x^2 + y^2 - 16 + \\lambda(3x + y + 5) = 0».",
@@ -45040,10 +45040,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.3": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Separate the fixed centre from the radius that changes with «c».",
+    "planTa": "நிலையான மையத்தையும் «c»-க்கு ஏற்ப மாறும் ஆரத்தையும் தனித்தனியே காண்க.",
+    "checkEn": "At the boundary «c=13» the line still contains the centre but there is no positive diameter.",
+    "checkTa": "எல்லை மதிப்பு «c=13» எனில் மையம் கோட்டின் மீது இருந்தாலும் நேர்ம நீளமுள்ள விட்டம் இல்லை.",
     "steps": [
       {
         "en": "Read the centre of «x^2 + y^2 - 6x + 4y + c = 0» using «(-g, -f)».",
@@ -45065,10 +45065,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.4": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the right angle subtended by a diameter at another point of the circle.",
+    "planTa": "விட்டம் வட்டத்தின் மற்றொரு புள்ளியில் அமைக்கும் செங்கோணத்தைப் பயன்படுத்துக.",
+    "checkEn": "The centre «(-\\frac32,-\\frac12)» is the midpoint of the two endpoints.",
+    "checkTa": "மையம் «(-\\frac32,-\\frac12)» இரு முனைகளின் நடுப்புள்ளியே.",
     "steps": [
       {
         "en": "Apply the diameter form «(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0».",
@@ -45082,10 +45082,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.5": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Compare squared lengths to avoid taking square roots.",
+    "planTa": "வர்க்கமூலம் காணாமல் நீளங்களின் வர்க்கங்களை ஒப்பிடுக.",
+    "checkEn": "The point is one unit left and one unit below the centre, so «1+1<13».",
+    "checkTa": "மையத்திலிருந்து ஓர் அலகு இடப்புறமும் ஓர் அலகு கீழேயும் புள்ளி உள்ளது. எனவே «1+1<13».",
     "steps": [
       {
         "en": "Evaluate «S_1 = x_1^2 + y_1^2 - 6x_1 - 8y_1 + 12» at «(x_1, y_1) = (2, 3)».",
@@ -45099,10 +45099,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.6": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The two intercepts are the endpoints of the diameter.",
+    "planTa": "அச்சுகளுடன் கோடு வெட்டும் புள்ளிகளே விட்டத்தின் முனைகள்.",
+    "checkEn": "The midpoint is «(2,\\frac32)» and the diameter has length «\\sqrt{4^2+3^2}=5».",
+    "checkTa": "நடுப்புள்ளி «(2,\\frac32)». விட்டத்தின் நீளம் «\\sqrt{4^2+3^2}=5».",
     "steps": [
       {
         "en": "Find the intercepts «A» (set «y = 0») and «B» (set «x = 0»).",
@@ -45124,10 +45124,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.7": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Drop a perpendicular from the centre. It bisects the chord, making a right triangle with half the chord and a radius.",
+    "planTa": "மையத்திலிருந்து வரையும் செங்குத்து நாணைச் சமமாகப் பிரிக்கும். இந்தச் செங்குத்து, அரை நாண், ஆரம் ஆகியவை செங்கோண முக்கோணம் அமைக்கும்.",
+    "checkEn": "The chord length is «2\\sqrt{25-16}=6» units.",
+    "checkTa": "நாணின் நீளம் «2\\sqrt{25-16}=6» அலகுகள்.",
     "steps": [
       {
         "en": "Find the perpendicular distance «d» from the centre «(2, 1)» to «3x + 4y + 10 = 0».",
@@ -45150,10 +45150,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.8": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Tangency fixes both distances to the axes, so «|h|=|k|=3» for the centre «(h,k)».",
+    "planTa": "இரு அச்சுகளையும் தொடுவதால் மையம் «(h,k)» எனில் «|h|=|k|=3».",
+    "checkEn": "The feet «(h,0)» and «(0,k)» are each three units from the centre, giving both points of contact.",
+    "checkTa": "செங்குத்துகளின் அடிகள் «(h,0)», «(0,k)» மையத்திலிருந்து தலா மூன்று அலகுத் தொலைவில் உள்ளன. இவையே தொடுபுள்ளிகள்.",
     "steps": [
       {
         "en": "Since each circle has radius «3» and touches both axes, its centre is «(\\pm 3, \\pm 3)» in one of the four quadrants.",
@@ -45168,10 +45168,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.9": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "First make the quadratic coefficients equal. Then complete both squares.",
+    "planTa": "முதலில் இருபடிக் கெழுக்களைச் சமமாக்கி இரு முழு வர்க்கங்களை அமைக்க.",
+    "checkEn": "Expanding restores «1+\\frac94-\\frac54=2» as the constant.",
+    "checkTa": "விரித்தால் மாறிலி «1+\\frac94-\\frac54=2» என மீண்டும் கிடைக்கும்.",
     "steps": [
       {
         "en": "For a circle, the coefficients of «x^2» and «y^2» must be equal, which determines «a».",
@@ -45193,10 +45193,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.10": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Three noncollinear points determine one circle. The slopes from the first point are «-2» and «\\frac12».",
+    "planTa": "முதல் புள்ளியிலிருந்து மற்றவற்றுக்கான சாய்வுகள் «-2», «\\frac12». ஒரே கோட்டில் இல்லாத மூன்று புள்ளிகள் ஒரே வட்டத்தைத் தீர்மானிக்கும்.",
+    "checkEn": "The squared distances to the centre are all «2.5».",
+    "checkTa": "மையத்திலிருந்து மூன்று புள்ளிகளின் தொலைவுகளின் வர்க்கங்களும் «2.5».",
     "steps": [
       {
         "en": "Substitute the three points into «x^2 + y^2 + 2gx + 2fy + c = 0» to form a linear system in «g, f, c».",
@@ -45226,10 +45226,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.11": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The radius through the contact point is normal to the tangent.",
+    "planTa": "தொடுபுள்ளி வழியாக வரும் ஆரம் தொடுகோட்டிற்குச் செங்குத்தானது.",
+    "checkEn": "Both lines contain the point since «-9-16+25=0» and «-12+12=0».",
+    "checkTa": "«-9-16+25=0», «-12+12=0» என்பதால் இரு கோடுகளும் தொடுபுள்ளி வழியே செல்கின்றன.",
     "steps": [
       {
         "en": "Verify «(-3)^2 + 4^2 = 25» so «P» lies on the circle. Apply «xx_1 + yy_1 = a^2» for the tangent and «xy_1 - yx_1 = 0» for the normal.",
@@ -45243,10 +45243,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.12": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the centre and radius to locate both parallel tangents of the given slope.",
+    "planTa": "மையம், ஆரம் கொண்டு கொடுத்த சாய்வுள்ள இணைத் தொடுகோடுகள் இரண்டையும் காண்க.",
+    "checkEn": "In either case «|c|=3\\sqrt{17}» gives a distance of three.",
+    "checkTa": "இரு மதிப்புகளுக்கும் «|c|=3\\sqrt{17}» என்பதால் தொலைவு மூன்று.",
     "steps": [
       {
         "en": "Apply the tangency condition «c^2 = a^2(1 + m^2)» with «a^2 = 9» and «m = 4».",
@@ -45265,10 +45265,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.13": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Each span is a diameter. Count the widths of the pillars before placing the centres.",
+    "planTa": "ஒவ்வொரு திறப்பின் அகலமும் விட்டமே. மையங்களை அமைக்கும்போது தூண்களின் அகலங்களையும் சேர்க்க.",
+    "checkEn": "At water level the ends have «x=2,22» and «x=24,44», leaving two metres between the openings.",
+    "checkTa": "நீர்மட்டத்தில் முனைகள் «x=2,22» மற்றும் «x=24,44». இடைவெளி இரண்டு மீட்டர்.",
     "steps": [
       {
         "en": "Place the origin at the outer left edge of the first pillar along the water level («x»-axis). Each vent has radius «r = 10\\text{ m}».",
@@ -45291,10 +45291,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.14": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Intersect the parabola with the perpendicular to its axis through the focus.",
+    "planTa": "குவியம் வழியே அச்சுக்குச் செங்குத்தாக வரையும் கோடு பரவளையத்தை வெட்டும் புள்ளிகளைக் காண்க.",
+    "checkEn": "Each half of the chord has length «2a».",
+    "checkTa": "நாணின் ஒவ்வொரு பாதியின் நீளமும் «2a».",
     "steps": [
       {
         "en": "The latus rectum is the focal chord perpendicular to the axis of symmetry, passing through the focus «(a, 0)».",
@@ -45317,10 +45317,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.15": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The latus rectum is the chord through a focus perpendicular to the major axis.",
+    "planTa": "ஒரு குவியம் வழியே நெட்டச்சுக்குச் செங்குத்தாகச் செல்லும் நாணே செவ்வகலம்.",
+    "checkEn": "Both ordinates give «e^2+\\frac{b^2}{a^2}=1» for the horizontal case.",
+    "checkTa": "கிடைமட்ட நெட்டச்சுக்கு இரு முனைகளிலும் «e^2+\\frac{b^2}{a^2}=1».",
     "steps": [
       {
         "en": "For a horizontal major axis, substitute «x = ae» (the focus lies at «(ae, 0)» with «b^2 = a^2(1 - e^2)») into the ellipse equation.",
@@ -45343,10 +45343,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.16": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Find the vertex halfway from the focus to its perpendicular foot on the directrix.",
+    "planTa": "குவியத்திற்கும் இயக்குவரையில் அதன் செங்குத்தின் அடிக்கும் இடையிலுள்ள நடுப்புள்ளியே முனை.",
+    "checkEn": "At the origin both distances equal «\\sqrt2». Only «x\\le0» allows a real ordinate.",
+    "checkTa": "ஆதியில் இரு தொலைவுகளும் «\\sqrt2». «x\\le0» எனில் மட்டுமே இரண்டாம் ஆயம் மெய்யெண்ணாகும்.",
     "steps": [
       {
         "en": "The vertex is the midpoint between focus «(-\\sqrt{2}, 0)» and directrix foot «(\\sqrt{2}, 0)», so vertex is «(0, 0)» and the parabola opens left with «a = \\sqrt{2}».",
@@ -45361,10 +45361,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.17": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the vertex as a temporary origin.",
+    "planTa": "முனையைப் புதிய ஆதியாகக் கொள்க.",
+    "checkEn": "The reflected focus gives the directrix «x=5+3=8».",
+    "checkTa": "குவியத்தின் எதிர்ப்புறம் இயக்குவரை «x=5+3=8».",
     "steps": [
       {
         "en": "Both points share «y = -2», and the focus «(2, -2)» is «3» units to the left of vertex «(5, -2)», so the parabola opens left with «a = 3».",
@@ -45379,10 +45379,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.18": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "A vertical axis makes the horizontal displacement the squared term.",
+    "planTa": "அச்சு செங்குத்தாக இருப்பதால் கிடைமட்ட இடப்பெயர்ச்சியே வர்க்க உறுப்பாகும்.",
+    "checkEn": "The given point yields «9+6-12-3=0».",
+    "checkTa": "கொடுத்த புள்ளிக்கு «9+6-12-3=0».",
     "steps": [
       {
         "en": "An axis parallel to the «y»-axis with vertex «(-1, -2)» gives «(x + 1)^2 = 4a(y + 2)». Substitute «(3, 6)» to find «a».",
@@ -45410,10 +45410,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.19": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Complete the square by adding «(-2)^2=4» on both sides.",
+    "planTa": "இருபுறமும் «(-2)^2=4» சேர்த்து முழு வர்க்கமாக்குக.",
+    "checkEn": "The focus and directrix are each «\\frac54» units from the vertex.",
+    "checkTa": "முனையிலிருந்து குவியம், இயக்குவரை இரண்டும் தலா «\\frac54» அலகுத் தொலைவில் உள்ளன.",
     "steps": [
       {
         "en": "Complete the square in «x» to rewrite in standard form «(x - h)^2 = 4a(y - k)».",
@@ -45436,10 +45436,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.20": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Read the distances from the centre to a vertex and to a focus.",
+    "planTa": "மையத்திலிருந்து ஒரு முனைக்கும் ஒரு குவியத்திற்கும் உள்ள தொலைவுகளைக் காண்க.",
+    "checkEn": "At «(3,0)» the focal distances add to «1+5=6=2a».",
+    "checkTa": "«(3,0)» இல் குவியங்களுக்கான தொலைவுகளின் கூடுதல் «1+5=6=2a».",
     "steps": [
       {
         "en": "The centre is «(0, 0)» and the major axis lies along the «x»-axis with «a = 3» and «c = 2».",
@@ -45454,10 +45454,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.21": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The distance to the focus is half the distance to the directrix.",
+    "planTa": "குவியத்திற்கான தொலைவு இயக்குவரைக்கான தொலைவின் பாதி.",
+    "checkEn": "The axis ratio gives «e^2=1-\\frac{75}{100}=\\frac14».",
+    "checkTa": "அச்சுகளின் விகிதத்திலிருந்து «e^2=1-\\frac{75}{100}=\\frac14».",
     "steps": [
       {
         "en": "Use the focus-directrix definition «SP = e \\cdot PM» for a point «P(x, y)» on the ellipse.",
@@ -45479,10 +45479,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.22": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Read the semiaxes after normalising the right side to one.",
+    "planTa": "வலப்பக்கத்தை ஒன்றாக்கியபின் அரை அச்சுகளைக் காண்க.",
+    "checkEn": "Setting «y=4» gives «(x+5)^2=36» at the vertices.",
+    "checkTa": "«y=4» எனில் முனைகளில் «(x+5)^2=36».",
     "steps": [
       {
         "en": "Complete the squares in «x» and «y» and divide by «144».",
@@ -45504,10 +45504,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.23": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Locate the centre before shifting along the longer axis.",
+    "planTa": "நெட்டச்சில் நகரும் முன் மையத்தைக் காண்க.",
+    "checkEn": "At «y=1\\pm2\\sqrt3» the endpoints satisfy «(x+3)^2=1», giving length two.",
+    "checkTa": "«y=1\\pm2\\sqrt3» இல் «(x+3)^2=1». எனவே செவ்வகல நீளம் இரண்டு.",
     "steps": [
       {
         "en": "Complete the squares in «x» and «y» and divide by «16».",
@@ -45530,10 +45530,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.24": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The common axis of the foci and vertices fixes the orientation.",
+    "planTa": "குவியங்களும் முனைகளும் அமைந்துள்ள அச்சே திசையைத் தீர்மானிக்கும்.",
+    "checkEn": "With «x=0» we recover «y=\\pm4». Also «\\sqrt{16+20}=6».",
+    "checkTa": "«x=0» எனில் «y=\\pm4». மேலும் «\\sqrt{16+20}=6».",
     "steps": [
       {
         "en": "Both vertices and foci lie on the «y»-axis symmetric about «(0, 0)», so the transverse axis is the «y»-axis with «a = 4», «c = 6».",
@@ -45548,10 +45548,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.25": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Set the right side to one before reading the axes.",
+    "planTa": "அச்சுகளைக் காணுமுன் வலப்பக்கத்தை ஒன்றாக்குக.",
+    "checkEn": "At «y=0», «9x^2=144» gives «x=\\pm4».",
+    "checkTa": "«y=0» எனில் «9x^2=144», எனவே «x=\\pm4».",
     "steps": [
       {
         "en": "Divide by «144» to get standard form «\\dfrac{x^2}{16} - \\dfrac{y^2}{9} = 1».",
@@ -45573,10 +45573,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.26": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Locate the centre by translating both squares.",
+    "planTa": "இரு முழு வர்க்கங்கள் மூலம் மையத்தைக் காண்க.",
+    "checkEn": "The foci are symmetric about «(2,1)» and «\\frac65>1».",
+    "checkTa": "குவியங்கள் «(2,1)»-ஐப் பொறுத்துச் சமச்சீரானவை. மேலும் «\\frac65>1».",
     "steps": [
       {
         "en": "Complete the squares in «x» and «y» and divide by «275».",
@@ -45599,10 +45599,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.27": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Halve both orbital dimensions to obtain semiaxes.",
+    "planTa": "சுற்றுப்பாதையின் இரு அளவுகளையும் பாதியாக்கி அரை அச்சுகளைப் பெறுக.",
+    "checkEn": "The ratio «\\frac{9.12}{36.18}=\\frac{4.56}{18.09}» gives the same eccentricity.",
+    "checkTa": "«\\frac{9.12}{36.18}=\\frac{4.56}{18.09}» என்ற விகிதமும் அதே மையத்தொலைத்தகவைத் தரும்.",
     "steps": [
       {
         "en": "The length and width equal «2a = 36.18» and «2b = 9.12», so «a = 18.09» and «b = 4.56».",
@@ -45617,10 +45617,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.28": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "There is no mixed «xy» term. Compare the two pure squares.",
+    "planTa": "கலப்பு உறுப்பு «xy» இல்லை. இரு வர்க்க உறுப்புகளையும் ஒப்பிடுக.",
+    "checkEn": "The last curve has two branches since «|x-2|» is at least three.",
+    "checkTa": "கடைசி வளைவரையில் «|x-2|» குறைந்தது மூன்று என்பதால் இரு கிளைகள் அமையும்.",
     "steps": [
       {
         "en": "Rewrite each in the form «Ax^2 + Cy^2 + Dx + Ey + F = 0» (here «B = 0») and compare «A» and «C».",
@@ -45634,10 +45634,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.29": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Translate the vertex to the origin, retaining the direction of both axes.",
+    "planTa": "அச்சுகளின் திசை மாறாமல் முனையை ஆதியாக மாற்றுக.",
+    "checkEn": "Substituting «y=-2x-1» gives the repeated root «(x-1)^2=0».",
+    "checkTa": "«y=-2x-1» எனப் பிரதியிட்டால் «(x-1)^2=0» என இரட்டை மூலம் கிடைக்கும்.",
     "steps": [
       {
         "en": "Complete the square to get «(x + 3)^2 = -4(y - 1)». Using «X = x + 3», «Y = y - 1», we have «X^2 = -4Y» and «(X_1, Y_1) = (4, -4)».",
@@ -45664,10 +45664,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.30": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the ellipse parameter to locate the point of contact.",
+    "planTa": "நீள்வட்ட அளபுரியால் தொடுபுள்ளியைக் காண்க.",
+    "checkEn": "Both lines pass through the point since «4+4=8» and «8-2=6».",
+    "checkTa": "«4+4=8», «8-2=6» என்பதால் இரு கோடுகளும் தொடுபுள்ளி வழியே செல்கின்றன.",
     "steps": [
       {
         "en": "Rewrite as «\\dfrac{x^2}{32} + \\dfrac{y^2}{8} = 1», so «a = 4\\sqrt{2}» and «b = 2\\sqrt{2}». At «\\theta = \\dfrac{\\pi}{4}», the point is «(a\\cos\\theta, b\\sin\\theta) = (4, 2)».",
@@ -45681,10 +45681,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.31": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Compare the arch and truck heights at the two upper corners.",
+    "planTa": "மேல் இரு மூலைகளில் வளைவின் உயரத்தையும் வாகன உயரத்தையும் ஒப்பிடுக.",
+    "checkEn": "Even before rounding, «\\frac{135}{16}>2.7^2».",
+    "checkTa": "தோராயமாக்கும் முன்னரே «\\frac{135}{16}>2.7^2».",
     "steps": [
       {
         "en": "Centre the truck in the opening as shown, with the road midpoint at «(0, 0)». Then «a = 6» and «b = 3», so the arch satisfies «\\dfrac{x^2}{36} + \\dfrac{y^2}{9} = 1» («y \\ge 0»).",
@@ -45712,10 +45712,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.32": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Subtract the nearest distance from the farthest to cancel the semimajor axis.",
+    "planTa": "பெருமத் தொலைவிலிருந்து சிறுமத் தொலைவைக் கழித்தால் அரை நெட்டச்சு நீங்கும்.",
+    "checkEn": "In millions of kilometres «a=123.25» and «c=28.75» recover both distances.",
+    "checkTa": "மில்லியன் கிலோமீட்டரில் «a=123.25», «c=28.75» இரு தொலைவுகளையும் தருகின்றன.",
     "steps": [
       {
         "en": "With semi-major axis «a» and focal distance «c» from the centre, the aphelion is «a + c» and perihelion is «a - c».",
@@ -45735,10 +45735,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.33": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Place the origin at the top and measure height upwards.",
+    "planTa": "உச்சியை ஆதியாக வைத்து மேல்நோக்கி உயரத்தை அளக்க.",
+    "checkEn": "Both ends give «3(400)=-80(-15)=1200».",
+    "checkTa": "இரு முனைகளிலும் «3(400)=-80(-15)=1200».",
     "steps": [
       {
         "en": "Take the highest point (vertex) as «(0, 0)» with the parabola opening downward: «x^2 = -4ay». The base endpoints are «(\\pm 20, -15)».",
@@ -45753,10 +45753,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.34": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The focus fixes the shape. Measure width perpendicular to the axis.",
+    "planTa": "குவியம் வடிவத்தைத் தீர்மானிக்கும். அச்சுக்குச் செங்குத்தாக அகலத்தை அளக்க.",
+    "checkEn": "The edge ordinates differ by «2\\sqrt6-(-2\\sqrt6)=4\\sqrt6» metres.",
+    "checkTa": "ஓரங்களின் இரண்டாம் ஆய வேறுபாடு «2\\sqrt6-(-2\\sqrt6)=4\\sqrt6» மீட்டர்.",
     "steps": [
       {
         "en": "Model the cross-section as «y^2 = 4ax» with «a = 2», giving «y^2 = 8x».",
@@ -45779,10 +45779,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.35": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Parallel incident rays meet at the focus after reflection.",
+    "planTa": "இணையாக விழும் கதிர்கள் எதிரொளித்துக் குவியத்தில் சந்திக்கும்.",
+    "checkEn": "The focus «(0,8)» lies on the axis above the vertex.",
+    "checkTa": "குவியம் «(0,8)» அச்சின் மீது முனைக்கு மேலே உள்ளது.",
     "steps": [
       {
         "en": "Rewrite «y = \\dfrac{1}{32}x^2» in standard form «x^2 = 4ay».",
@@ -45797,10 +45797,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.36": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use a rim point to find the equation and then locate the focus.",
+    "planTa": "விளிம்புப் புள்ளியால் சமன்பாட்டையும் அதிலிருந்து குவியத்தையும் காண்க.",
+    "checkEn": "At the rim «\\frac{40}{3}(30)=400=20^2».",
+    "checkTa": "விளிம்பில் «\\frac{40}{3}(30)=400=20^2».",
     "steps": [
       {
         "en": "Place the vertex at «(0, 0)» opening right: «y^2 = 4ax». At depth «30\\text{ cm}» and half-width «20\\text{ cm}», the point «(30, 20)» lies on the parabola.",
@@ -45823,10 +45823,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.37": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Locate the shared focus from the ellipse first.",
+    "planTa": "முதலில் நீள்வட்டத்திலிருந்து பொதுக் குவியத்தைக் காண்க.",
+    "checkEn": "The parabola has its focus «\\sqrt7» units to the right of the vertex.",
+    "checkTa": "பரவளையத்தின் குவியம் முனைக்கு வலப்புறம் «\\sqrt7» அலகுத் தொலைவில் உள்ளது.",
     "steps": [
       {
         "en": "Find the right focus of the ellipse «\\dfrac{x^2}{16} + \\dfrac{y^2}{9} = 1».",
@@ -45849,10 +45849,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.38": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Symmetry places the two foci equally far from the middle.",
+    "planTa": "சமச்சீரால் இரு குவியங்களும் நடுவிலிருந்து சம தொலைவில் அமையும்.",
+    "checkEn": "Each focus is «17-15=2» metres from the nearer end.",
+    "checkTa": "ஒவ்வொரு குவியமும் அருகிலுள்ள முனையிலிருந்து «17-15=2» மீட்டர் தொலைவில் உள்ளது.",
     "steps": [
       {
         "en": "The length «2a = 34\\text{ m}» gives «a = 17\\text{ m}», and the ceiling height gives «b = 8\\text{ m}».",
@@ -45867,10 +45867,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.39": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the reflection property of the ellipse to locate the second focus.",
+    "planTa": "நீள்வட்டத்தின் எதிரொளிப்புப் பண்பால் மற்ற குவியத்தின் இடத்தைக் காண்க.",
+    "checkEn": "The two possible focus coordinates round to «(-9,0)» and «(31,0)». Their midpoint is «(11,0)».",
+    "checkTa": "முழுமையாக்கிய குவியங்கள் «(-9,0)», «(31,0)». அவற்றின் நடுப்புள்ளி «(11,0)».",
     "steps": [
       {
         "en": "Read «a^2 = 484» and «b^2 = 64» from the ellipse equation and compute «c».",
@@ -45885,10 +45885,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.40": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "A constant nonzero difference smaller than the station separation defines a hyperbola.",
+    "planTa": "நிலைய இடைவெளியைவிடக் குறைந்த பூச்சியமற்ற மாறாத தொலைவு வேறுபாடு அதிபரவளையத்தைத் தரும்.",
+    "checkEn": "At «(0,400)» the difference is «400-200=200» kilometres.",
+    "checkTa": "«(0,400)» இல் வேறுபாடு «400-200=200» கிலோமீட்டர்.",
     "steps": [
       {
         "en": "The foci are «A(0, 0)» and «B(0, 600)», so the centre is «(0, 300)» with «2c = 600 \\implies c = 300» and vertical transverse axis.",
@@ -45911,10 +45911,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch5-example-5.41": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The two foci determine the centre and the vertex determines the transverse semiaxis.",
+    "planTa": "இரு குவியங்கள் மையத்தையும் முனை அரைக் குறுக்கச்சையும் தீர்மானிக்கும்.",
+    "checkEn": "The upper vertex is one metre below «(0,6)» and «25+11=36».",
+    "checkTa": "மேல் முனை «(0,6)»-க்கு ஒரு மீட்டர் கீழே உள்ளது. மேலும் «25+11=36».",
     "steps": [
       {
         "en": "Find the distance between the two foci «F_1» and «F_2» to determine «c».",
