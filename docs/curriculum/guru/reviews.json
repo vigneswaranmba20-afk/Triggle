@@ -1577,17 +1577,17 @@
   "g12-ch3-example-3.19": {
     "status": "repaired",
     "reason": "27P(−p/3)=2p³−9pq+27r. Vanishing gives a root at the mean, and Vieta then makes the outside terms equidistant from it.",
-    "sha256": "c74c01d732d631a0351cbe25867825c81051e74cbe3e044bcda7d20dff3a150d"
+    "sha256": "36ae93d66e3adfbff66c99792b0b0b34c9b4905635aaca31ea21b2ac55df1c78"
   },
   "g12-ch3-example-3.20": {
     "status": "repaired",
     "reason": "At t=−c/b the terms bt²+ct cancel and at³+d=0 exactly when ac³=db³. The remaining root product equals t², proving the converse.",
-    "sha256": "015245053846a09eba7948bd634265734a7f672afd7d53a48a81c5b19c9ad92c"
+    "sha256": "5552ba9c7fe868794cbea202050d49f3d1773ea9f758411388dc9c938990f6c4"
   },
   "g12-ch3-example-3.21": {
     "status": "repaired",
     "reason": "Substitution of the reciprocal-root mean into rx³+qx²+px+1 followed by multiplication by 27r² gives 2q³−9pqr+27r².",
-    "sha256": "45801786ad9adeea214ea78bbbdc67ae4304faf14802b8d27ea8ac339e89fd84"
+    "sha256": "99a36052a905b75d5beff1dd1d9723e1a072f9cc793a0ca9af0eed23476b06bc"
   },
   "g12-ch3-example-3.22": {
     "status": "repaired",
@@ -1812,7 +1812,7 @@
   "g12-ch3-ex3.5-q3": {
     "status": "repaired",
     "reason": "For p/q=3/(2n) with q odd, a negative base gives sign (−1)^p. 8(−1/8)−8(−8)=63 and 8·8−8/8=63. For integer n the denominator stays even.",
-    "sha256": "6dcd34e4b5f11cc1437eb99f685cb0e3770087f739f8ad8a2dad2f14afa8e025"
+    "sha256": "676ca837059c2e12391a7d4bb7c25783f319ad30a823ef62b787dd6794f29a4e"
   },
   "g12-ch3-ex3.5-q4": {
     "status": "repaired",
@@ -1887,7 +1887,7 @@
   "g12-ch3-ex3.7-q5": {
     "status": "repaired",
     "reason": "For constants −5 and −1005 the numerators −1, 5 and 5 all divide both. Only the reduced denominator 5 fails.",
-    "sha256": "d0500bd1d4d85821df03336de18bd3d64280ee999997084acfc354c281d748b8"
+    "sha256": "7d7a9e492e729ca9c0cac929c03c2160336178b8a32355365f44b175711c92b4"
   },
   "g12-ch3-ex3.7-q6": {
     "status": "repaired",
@@ -2402,7 +2402,7 @@
   "g12-ch4-ex4.6-q12": {
     "status": "repaired",
     "reason": "The numerator and denominator are both 5/6. Only π/4 in the acute interval has tangent 1, so the third angle is 3π/4.",
-    "sha256": "fe7bde01a4bf83ddf7073fb022d6a1a5de338529201f0feb95f1efeb1f52e85e"
+    "sha256": "c8e84ccffbe97903d36cc515795954dee36c1ba7f6916e089464f4db47357a5e"
   },
   "g12-ch4-ex4.6-q13": {
     "status": "repaired",
@@ -2872,7 +2872,7 @@
   "g12-ch5-ex5.6-q20": {
     "status": "repaired",
     "reason": "The normalized equation has centre (3,9/2) and semiaxes 3/2,√2. Focal distance √(9/4−2)=1/2 gives e=1/3.",
-    "sha256": "471555cc83ea8e11fdb6c3601c56480a55fd55260d3aa0b97bee8c2896449f2f"
+    "sha256": "944da6aa28025c293658bc387511dd8faeeb9c89dc18fb71ccc8304fa6571afb"
   },
   "g12-ch5-ex5.6-q21": {
     "status": "repaired",
@@ -3352,7 +3352,7 @@
   "g12-ch6-ex6.5-q5": {
     "status": "repaired",
     "reason": "The original parameters s=22/7, t=19/7 give the connector (4,−6,12)/7 of length 2, perpendicular to both directions.",
-    "sha256": "1b37eddd95c6b90379244966f0ae04942fe159ab80c3a09f92d14b2e07a5c2cb"
+    "sha256": "8a4d62dc112f61450e41bc81b9ad98432b432bc9756ea82f40e3532a7e2d4386"
   },
   "g12-ch6-ex6.5-q6": {
     "status": "repaired",
@@ -3437,7 +3437,7 @@
   "g12-ch6-ex6.8-q2": {
     "status": "repaired",
     "reason": "At ratios 1/5 and −2/5 the lines meet at (11/5,16/5,23/5), giving (11+32−23)/5=4.",
-    "sha256": "69af884ec8f103bc62933f95385d352979f685db4502953ee685dac5b2c103ea"
+    "sha256": "f277639f9dbf11b03c54362eae37f108cac9fe9e07c8dedb620f0cd0a9c9d957"
   },
   "g12-ch6-ex6.8-q3": {
     "status": "repaired",
@@ -3447,7 +3447,7 @@
   "g12-ch6-ex6.8-q4": {
     "status": "repaired",
     "reason": "For −2 the y+z changes are −2+2 and 2−2. For 2 the y−z changes are 2−2 on both lines. Both left sides start at −1.",
-    "sha256": "91e5397e802d6b9c885485c0f5eff37e14b46622b8939def0f8a56e5701c2e04"
+    "sha256": "1ee33c6c861b77775675557285721ce89b0af996e43b063fefe5818f87684af4"
   },
   "g12-ch6-ex6.9-q1": {
     "status": "repaired",

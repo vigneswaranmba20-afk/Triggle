@@ -30,8 +30,8 @@ def contribute(add):
         r'\sum\dfrac1\alpha=\dfrac{\beta\gamma+\gamma\alpha+\alpha\beta}{\alpha\beta\gamma}'
         r'=\dfrac q{-r}', at=2)
     add('3.7/5', 1, '2 5 6 19 43',
-        r'Both polynomials have integer coefficients. For a root «p/q» in lowest terms with «q>0», the rational root theorem requires «p» to divide the constant and «q» to divide the leading coefficient. Compare the denominators in option order.',
-        r'இரு கோவைகளிலும் கெழுக்கள் முழு எண்கள். «q>0» எனக் கொண்டு சுருக்கிய வடிவில் மூலம் «p/q» என்க. விகிதமுறு மூலத் தேற்றப்படி «p» மாறிலி உறுப்பையும் «q» தலைமைக் கெழுவையும் வகுக்க வேண்டும். விடைகளின் வரிசையில் பகுதிகளை ஒப்பிடுக.',
+        r'Both polynomials have integer coefficients. For a root «\dfrac{p}{q}» in lowest terms with «q>0», the rational root theorem requires «p» to divide the constant and «q» to divide the leading coefficient. Compare the denominators in option order.',
+        r'இரு கோவைகளிலும் கெழுக்கள் முழு எண்கள். «q>0» எனக் கொண்டு சுருக்கிய வடிவில் மூலம் «\dfrac{p}{q}» என்க. விகிதமுறு மூலத் தேற்றப்படி «p» மாறிலி உறுப்பையும் «q» தலைமைக் கெழுவையும் வகுக்க வேண்டும். விடைகளின் வரிசையில் பகுதிகளை ஒப்பிடுக.',
         r'-10^3-5=-1000-5=-1005', r'q=1,\ 4,\ 5,\ 1', r'4=1\cdot4=4\cdot1',
         check='For constants −5 and −1005 the numerators −1, 5 and 5 all divide both. Only the reduced denominator 5 fails.')
     add('3.7/6', 1, '2 5 6 13 20 21 31 36',

@@ -84,7 +84,7 @@ def contribute(add):
         r'\tan A=\dfrac12,\quad\tan B=\dfrac13',
         r'1-\tan A\tan B=1-\dfrac16=\dfrac56>0',
         r'\tan(A+B)=\dfrac{\tan A+\tan B}{1-\tan A\tan B}',
-        r'=\dfrac{(3+2)/6}{5/6}=\dfrac{5/6}{5/6}=1',
+        r'=\dfrac{\frac{3+2}{6}}{\frac{5}{6}}=\dfrac{\frac{5}{6}}{\frac{5}{6}}=1',
         r'A+B=\tan^{-1}1=\dfrac\pi4', replace=1,
         check='The numerator and denominator are both 5/6. Only π/4 in the acute interval has tangent 1, so the third angle is 3π/4.')
     add('4.6/13', 1, '5 12 19 35',

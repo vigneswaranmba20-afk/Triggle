@@ -407,9 +407,9 @@ def _higher_degree(add):
     add('3.5/3', 5, '5 11 17 21 22 23',
         'For a negative base, use absolute values to solve for its magnitude. The numerator parity determines the sign of the power. Check the negative value by substitution.',
         'எதிர்ம அடிமானத்திற்கு முதலில் தனிமதிப்பைக் கொண்டு அதன் அளவைக் காண்க. குறியைத் தொகுதியின் இரட்டைப்படை அல்லது ஒற்றைப்படைத் தன்மையே தீர்மானிக்கும். எதிர்ம மதிப்பை நேரடியாகச் சரிபார்க்க.',
-        r'|x|=|t|^{2n/3}',
-        r't=8\implies |x|=(2^3)^{2n/3}=4^n',
-        r't=-\dfrac18\implies |x|=(2^{-3})^{2n/3}=4^{-n}',
+        r'|x|=|t|^{\frac{2n}{3}}',
+        r't=8\implies |x|=(2^3)^{\frac{2n}{3}}=4^n',
+        r't=-\dfrac18\implies |x|=(2^{-3})^{\frac{2n}{3}}=4^{-n}',
         r'8\left(-\dfrac18\right)-8(-8)=-1+64=63')
     add('3.5/4', 2, '5 6 11 19',
         'Both radicals must exist, and the second excludes zero. Multiply the substituted equality by the positive first radical.',
@@ -709,8 +709,8 @@ def _examples(add):
         r'9pq=2p^3+27r', replace=1,
         check='27P(−p/3)=2p³−9pq+27r. Vanishing gives a root at the mean, and Vieta then makes the outside terms equidistant from it.')
     add('E3.19', 3, '20 31 38',
-        r'Conversely, reverse this calculation to see that the mean «\alpha=-p/3» is a root. The remaining roots «u,v» then have equal differences about it, including the case of zero difference.',
-        r'மறுதலையாக இக்கணக்கைப் பின்னோக்கிச் செய்தால் சராசரி «\alpha=-p/3» ஒரு மூலம். எஞ்சிய மூலங்கள் «u,v» எனில் நடு உறுப்பின் இருபுறமும் வித்தியாசம் சமம். பூச்சிய வித்தியாசமும் இதில் அடங்கும்.',
+        r'Conversely, reverse this calculation to see that the mean «\alpha=-\dfrac{p}{3}» is a root. The remaining roots «u,v» then have equal differences about it, including the case of zero difference.',
+        r'மறுதலையாக இக்கணக்கைப் பின்னோக்கிச் செய்தால் சராசரி «\alpha=-\dfrac{p}{3}» ஒரு மூலம். எஞ்சிய மூலங்கள் «u,v» எனில் நடு உறுப்பின் இருபுறமும் வித்தியாசம் சமம். பூச்சிய வித்தியாசமும் இதில் அடங்கும்.',
         r'u+v=-p-\alpha=2\alpha',
         r'\alpha-u=v-\alpha', at=1)
 
@@ -723,7 +723,7 @@ def _examples(add):
         r'வியட்டா சூத்திரத்திற்காக «a\ne0» என்பதால் அதனால் வகுக்க. சோடிப் பெருக்கற்பலன்களின் கூடுதலில் நடு மூலம் கூடுதல் காரணியாக வருகிறது. «b\ne0» என்பதால் முதல் கூடுதலால் வகுக்கலாம்.',
         r'\Sigma_1=\dfrac{\alpha}{\lambda}+\alpha+\alpha\lambda=-\dfrac ba\ne0',
         r'\begin{aligned}\Sigma_2&=\dfrac{\alpha^2}{\lambda}+\alpha^2+\alpha^2\lambda\\&=\alpha\Sigma_1=\dfrac ca\end{aligned}',
-        r'\alpha=\dfrac{\Sigma_2}{\Sigma_1}=\dfrac{c/a}{-b/a}=-\dfrac cb',
+        r'\alpha=\dfrac{\Sigma_2}{\Sigma_1}=\dfrac{\frac{c}{a}}{-\frac{b}{a}}=-\dfrac cb',
         replace=1, check='At t=−c/b the terms bt²+ct cancel and at³+d=0 exactly when ac³=db³. The remaining root product equals t², proving the converse.')
     add('E3.20', 3, '11 12 13 14 19',
         'The common ratio cancels from the product. Multiply the two negative fractions by their common denominator.',
@@ -731,16 +731,16 @@ def _examples(add):
         r'\dfrac{\alpha}{\lambda}\,\alpha\,(\alpha\lambda)=\alpha^3=-\dfrac da',
         r'-\dfrac{c^3}{b^3}=-\dfrac da\quad\Rightarrow\quad ac^3=db^3', replace=1)
     add('E3.20', 3, '5 19 31 38',
-        r'Conversely, suppose this condition holds. Set «t=-c/b\ne0». Both groups in the cubic vanish. For the other roots «u,v», Vieta’s product gives equal successive ratios.',
-        r'மறுதலையாக இந்நிபந்தனை நிறைவேறட்டும். «t=-c/b\ne0» என்க. முப்படிக் கோவையின் இரு தொகுதிகளும் பூச்சியமாகும். பிற மூலங்கள் «u,v» எனில் வியட்டாவின் பெருக்கற்பலனால் அடுத்தடுத்த விகிதங்கள் சமமாகும்.',
+        r'Conversely, suppose this condition holds. Set «t=-\dfrac{c}{b}\ne0». Both groups in the cubic vanish. For the other roots «u,v», Vieta’s product gives equal successive ratios.',
+        r'மறுதலையாக இந்நிபந்தனை நிறைவேறட்டும். «t=-\dfrac{c}{b}\ne0» என்க. முப்படிக் கோவையின் இரு தொகுதிகளும் பூச்சியமாகும். பிற மூலங்கள் «u,v» எனில் வியட்டாவின் பெருக்கற்பலனால் அடுத்தடுத்த விகிதங்கள் சமமாகும்.',
         r'bt+c=0,\quad at^3+d=\dfrac{db^3-ac^3}{b^3}=0',
         r'P(t)=(at^3+d)+t(bt+c)=0',
         r'utv=-\dfrac da=t^3\Rightarrow uv=t^2',
         r'\dfrac tu=\dfrac vt', at=1)
 
     add('E3.21', 1, '5 11 14 19',
-        r'No root is zero since «r\ne0». Write an original root as «1/x» with «x\ne0». Multiply every term by «x^3». The new constant is one, so no zero root has been introduced.',
-        r'«r\ne0» என்பதால் எந்த மூலமும் பூச்சியம் இல்லை. பழைய மூலத்தை «1/x» என எழுதுக. இங்கு «x\ne0». ஒவ்வோர் உறுப்பையும் «x^3» ஆல் பெருக்குக. புதிய மாறிலி ஒன்று என்பதால் பூச்சியம் மூலமாகச் சேரவில்லை.',
+        r'No root is zero since «r\ne0». Write an original root as «\dfrac{1}{x}» with «x\ne0». Multiply every term by «x^3». The new constant is one, so no zero root has been introduced.',
+        r'«r\ne0» என்பதால் எந்த மூலமும் பூச்சியம் இல்லை. பழைய மூலத்தை «\dfrac{1}{x}» என எழுதுக. இங்கு «x\ne0». ஒவ்வோர் உறுப்பையும் «x^3» ஆல் பெருக்குக. புதிய மாறிலி ஒன்று என்பதால் பூச்சியம் மூலமாகச் சேரவில்லை.',
         r'\dfrac1{x^3}+\dfrac p{x^2}+\dfrac qx+r=0',
         r'1+px+qx^2+rx^3=0')
     add('E3.21', 2, '2 6 11 12 13 14 41',

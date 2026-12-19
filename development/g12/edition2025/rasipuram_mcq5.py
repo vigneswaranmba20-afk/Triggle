@@ -145,16 +145,16 @@ def contribute(add):
         r'a^2=b^2+c^2=2c^2', r'e=\dfrac ca=\dfrac c{\sqrt2 c}', replace=3,
         check='In triangle BOF, normalizing OB=OF=1 gives BF=√2=a and c/a=1/√2.')
     add('5.6/20', 1, '2 6 12 13 33 34',
-        r'Move «y^2/9» to the left. Factor out «8/9» from the quadratic and linear terms in «y» and use half of «-9» to complete the square.',
-        r'«y^2/9»-ஐ இடப்புறம் கொண்டுவருக. «y»-இன் இருபடி, ஒருபடி உறுப்புகளில் «8/9»-ஐப் பொதுவாக எடுத்து «-9»-இன் பாதியைப் பயன்படுத்தி முழு வர்க்கமாக்குக.',
+        r'Move «\dfrac{y^2}{9}» to the left. Factor out «\dfrac{8}{9}» from the quadratic and linear terms in «y» and use half of «-9» to complete the square.',
+        r'«\dfrac{y^2}{9}»-ஐ இடப்புறம் கொண்டுவருக. «y»-இன் இருபடி, ஒருபடி உறுப்புகளில் «\dfrac{8}{9}»-ஐப் பொதுவாக எடுத்து «-9»-இன் பாதியைப் பயன்படுத்தி முழு வர்க்கமாக்குக.',
         r'(x-3)^2+\dfrac89(y^2-9y)+16=0',
         r'y^2-9y=\left(y-\dfrac92\right)^2-\dfrac{81}4',
         r'\dfrac89\cdot\dfrac{81}4-16=18-16=2',
         check='The normalized equation has centre (3,9/2) and semiaxes 3/2,√2. Focal distance √(9/4−2)=1/2 gives e=1/3.')
     add('5.6/20', 1, '2 6 12 21 34',
-        r'Divide by two. The vertical denominator is larger. The ratio to be squared for eccentricity is «c/a», where «c» is the distance to a focus from the centre.',
-        r'இரண்டால் வகுக்க. செங்குத்து உறுப்பின் பகுதி பெரியது. மையத்தொலைத் தகவின் வர்க்கத்தைக் காண «c/a»-ஐ வர்க்கமாக்குக. இங்கு «c» என்பது மையத்திலிருந்து குவியத்திற்கான தொலைவு.',
-        r'\dfrac{(x-3)^2}{2}+\dfrac{(y-9/2)^2}{9/4}=1',
+        r'Divide by two. The vertical denominator is larger. The ratio to be squared for eccentricity is «\dfrac{c}{a}», where «c» is the distance to a focus from the centre.',
+        r'இரண்டால் வகுக்க. செங்குத்து உறுப்பின் பகுதி பெரியது. மையத்தொலைத் தகவின் வர்க்கத்தைக் காண «\dfrac{c}{a}»-ஐ வர்க்கமாக்குக. இங்கு «c» என்பது மையத்திலிருந்து குவியத்திற்கான தொலைவு.',
+        r'\dfrac{(x-3)^2}{2}+\dfrac{\left(y-\frac{9}{2}\right)^2}{\frac{9}{4}}=1',
         r'e^2=\dfrac{c^2}{a^2}=\dfrac{a^2-b^2}{a^2}', at=1)
     add('5.6/21', 1, '2 4 5 19 20 31 33',
         r'Use contact parameter «t» at «(t^2,2t)» and write the tangent through «P=(x,y)». At «t=0» the tangent is vertical. No horizontal tangent exists, so a perpendicular pair has two nonzero parameters.',

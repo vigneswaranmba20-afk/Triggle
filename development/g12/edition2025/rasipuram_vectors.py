@@ -520,7 +520,7 @@ def _skew(add):
             'Expand the ordered cross product using signs «+,-,+». A nonzero result rules out parallel directions.',
             'வரிசையைப் பாதுகாத்து வெக்டர் பெருக்கலை «+,-,+» என்ற குறிகளுடன் விரிக்க. பூச்சியமற்ற விடையால் திசைகள் இணை அல்ல எனத் தெரிகிறது.',
             r'\mathbf N=\mathbf u\times\mathbf v', *work,
-            (r'\mathbf n=\mathbf N=' if key == '2' else r'\mathbf n=\mathbf N/6=') + _coords(n),
+            (r'\mathbf n=\mathbf N=' if key == '2' else r'\mathbf n=\dfrac{\mathbf N}{6}=') + _coords(n),
             at=2 if key == '2' else 0, replace=1 if key == '2' else 2, check=evidence)
         add('6.5/'+key, pos+1, '5 6 11 12 16 24 33',
             'If the lines intersect, their connector is a linear combination of the two directions and hence orthogonal to the normal. Calculate its signed scalar product.',
@@ -760,7 +760,7 @@ def _coplanar(add):
         'The negative first component of the second direction enters both the middle and last minors. Divide the nonzero result throughout by «-5».',
         'இரண்டாம் திசையின் எதிர்ம முதல் கூறு நடு மற்றும் கடைசிச் சிற்றணிக்கோவைகளில் வரும். பூச்சியமற்ற விடையின் அனைத்துக் கூறுகளையும் «-5» ஆல் வகுக்க.',
         r'\mathbf N=\mathbf u\times\mathbf v', *_cross((1,1,3), (-3,2,1), 'N')[1],
-        r'\mathbf N=(-5,-10,5)\ne\mathbf0', r'\mathbf n=\mathbf N/(-5)', replace=1,
+        r'\mathbf N=(-5,-10,5)\ne\mathbf0', r'\mathbf n=\dfrac{\mathbf N}{-5}', replace=1,
         check='At ratios 1/5 and −2/5 the lines meet at (11/5,16/5,23/5), giving (11+32−23)/5=4.')
     add('6.8/2', 3, '6 11 12 24 33',
         'Evaluate at each base point, then allow the common ratios «s» and «t» to vary separately. Both lines keep the same constant.',
@@ -815,13 +815,13 @@ def _coplanar(add):
         'Substitute the negative root. Divide by fourteen, then use the first point to find the constant.',
         'எதிர்ம மூலத்தைப் பிரதியிடுக. பதினான்கால் வகுத்து முதல் புள்ளியைக் கொண்டு மாறிலியைக் காண்க.',
         r'\mathbf N=(0,10-2(-2),4-5(-2))',
-        r'=(0,14,14)\ne\mathbf0', r'\mathbf n=\mathbf N/14=(0,1,1)',
+        r'=(0,14,14)\ne\mathbf0', r'\mathbf n=\dfrac{\mathbf N}{14}=(0,1,1)',
         *_scalar((1,-1,0), (0,1,1)), r'y+z=-1', replace=2)
     add('6.8/4', 5, '6 11 12 13 16 19 33',
         'Substitute the positive root. Divide by six. The last component changes sign but the base point still has zero last coordinate.',
         'நேர்ம மூலத்தைப் பிரதியிட்டு ஆறால் வகுக்க. இறுதிக் கூறின் குறி மாறினாலும் அடிப்புள்ளியின் இறுதி ஆயம் பூச்சியமே.',
         r'\mathbf N=(0,10-2(2),4-5(2))',
-        r'=(0,6,-6)\ne\mathbf0', r'\mathbf n=\mathbf N/6=(0,1,-1)',
+        r'=(0,6,-6)\ne\mathbf0', r'\mathbf n=\dfrac{\mathbf N}{6}=(0,1,-1)',
         *_scalar((1,-1,0), (0,1,-1)), r'y-z=-1', replace=2)
 
 
