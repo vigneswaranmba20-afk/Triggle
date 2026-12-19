@@ -275,8 +275,26 @@ def run(url, shots):
                     assert page.locator('.book-back').get_attribute('href') == '#' + start
                     expect(page.locator('.glee-review-note')).to_be_visible()
                     assert 'Teacher Reviewed' not in page.locator('main').inner_text()
-                    # The EUREKA pilot must not appear in the public reader.
-                    assert page.locator('.glee-eureka-video').count() == 0
+                    # Public English-only EUREKA pilot; never preload the MP4.
+                    card = page.locator('.glee-eureka-video')
+                    expected_video = route == 'library-2/definitions/imaginary-unit' and lang == 'en'
+                    expect(card).to_have_count(int(expected_video))
+                    if expected_video:
+                        video = card.locator('video')
+                        assert video.get_attribute('src') is None
+                        assert video.get_attribute('autoplay') is None
+                        assert video.get_attribute('preload') == 'none'
+                        assert video.get_attribute('controls') is not None
+                        assert video.get_attribute('playsinline') is not None
+                        card.locator('summary').tap()
+                        expect(video).to_have_attribute('src', 'imaginary-unit-v5.mp4')
+                        # Verify the exact asset is served, including real bytes.
+                        asset = page.request.get(video.evaluate('v => v.src'))
+                        assert asset.ok
+                        import hashlib
+                        assert hashlib.sha256(asset.body()).hexdigest() == 'bffd5164af65a03e5596f9d598f20dbcee9597d938f6649993e33ffa1d88a58b'
+                        card.locator('summary').tap()
+                        assert video.evaluate('v => v.paused')
                     if route == 'library-2/definitions/imaginary-unit':
                         wheel = page.locator('.glee-quarter-turn-svg')
                         expect(wheel).to_be_visible()
