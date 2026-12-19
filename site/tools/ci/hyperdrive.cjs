@@ -22,7 +22,7 @@ const {schedule, scheduleG12Lanes, runner, maxLanes, validDuration} = require('.
 const {textbookPaths, textbookEdits, validTextbookProof} = require('./textbook-scope.cjs');
 const {dataPath, validKeys, isSocratesEdit, socratesEdits, exercisesFor, MAX_CHANGED} = require('./socrates-scope.cjs');
 
-const precisionMode = () => process.env.HYPERDRIVE_PRECISION_MODE || 'shadow';
+const precisionMode = () => process.env.HYPERDRIVE_PRECISION_MODE ?? 'enforce';
 const VERIFIED_REUSE = 'verified-reuse';
 const ALL_STRATEGIES = new Set(['quick-edit', 'targeted', 'full', VERIFIED_REUSE]);
 const SCOPED_STRATEGIES = new Set(['quick-edit', 'targeted', VERIFIED_REUSE]);
