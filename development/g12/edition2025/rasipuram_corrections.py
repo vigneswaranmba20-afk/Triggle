@@ -42,4 +42,18 @@ def corrections():
             block('Choice 1 with the corrected wording. The three zeros are',
                   'திருத்திய விடை (1). மூன்று பூச்சியமாக்கிகள்',
                   r'-1,\qquad \dfrac{1\pm i\sqrt{11}}2')),
+        '4.5/5': reading(
+            block(r'For real «x,y,z», add the following hypothesis before proving the identity.',
+                  r'«x,y,z» மெய்யெண்கள் என்க. முற்றொருமையை நிரூபிக்கும் முன் பின்வரும் நிபந்தனையைச் சேர்க்கவும்.',
+                  r'xy+yz+zx<1'),
+            block(r'Equal tangents can come from angles differing by «\pi». For «x=y=z=1», the left side and the principal value on the right differ by exactly that amount.',
+                  r'«\pi» அளவு வேறுபடும் இரு கோணங்களின் டேன்ஜென்ட் மதிப்புகள் சமமாக இருக்கலாம். «x=y=z=1» எனில் இடப்பக்கத்திற்கும் வலப்பக்க முதன்மை மதிப்பிற்கும் உள்ள வேறுபாடு இதுவே.',
+                  r'3\tan^{-1}1=\dfrac{3\pi}{4}',
+                  r'\tan^{-1}\!\left(\dfrac{3-1}{1-3}\right)=-\dfrac{\pi}{4}'),
+            block(r'The identity holds exactly when «xy+yz+zx<1».',
+                  r'இம்முற்றொருமை பொருந்துவதற்குத் தேவையானதும் போதுமானதுமான நிபந்தனை «xy+yz+zx<1».',
+                  r'S=\tan^{-1}\!\left(\dfrac ND\right)'),
+            block(r'Now «S» lies in the principal interval, so taking the inverse tangent returns «S» itself.',
+                  r'இப்போது «S» முதன்மை மதிப்பு இடைவெளியில் உள்ளது. எனவே நேர்மாறு டேன்ஜென்ட் சார்பைப் பயன்படுத்தினால் «S» மீண்டும் கிடைக்கும்.',
+                  r'\tan^{-1}(\tan S)=S')),
     }
