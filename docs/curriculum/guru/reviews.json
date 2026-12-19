@@ -1898,5 +1898,550 @@
     "status": "repaired",
     "reason": "The coefficient of xⁿ is (−1)ⁿ, so the n equal factors exhaust the degree. For n=0 the sum is 1.",
     "sha256": "52df34ed3b7b780ea903b64d59fa6355ffec9394d8f3622e6532f052844484ab"
+  },
+  "g12-ch4-example-4.1": {
+    "status": "repaired",
+    "reason": "−30° lies in [−90°,90°] and its sine is −1/2.",
+    "sha256": "b56934d9e2526ca77380c4f2448e1f67d39c36215f5dc8dfc164a136e986f13a"
+  },
+  "g12-ch4-example-4.2": {
+    "status": "repaired",
+    "reason": "A sine of 2 would force cos² y = −3, impossible for a real y.",
+    "sha256": "b71f1864f146823ffaee4d6ef04d2fb16a0298dd8ea1db57df6a153ca77e5b31"
+  },
+  "g12-ch4-example-4.3": {
+    "status": "repaired",
+    "reason": "All three outputs lie in [−π/2,π/2] with respective sines √2/2, −√3/2 and 1/2.",
+    "sha256": "cb534ad7141f2278900819869b866dca921b1dada78922ddbaa2ab3c555dbcb1"
+  },
+  "g12-ch4-example-4.4": {
+    "status": "repaired",
+    "reason": "At ±1 and ±1/√3 the inputs are −1 and 1 respectively. A smaller magnitude exceeds 1, a larger one falls below −1.",
+    "sha256": "00541bbd324a4af4f4a764d65442b686da788130f7d7a8c56b68b54ee903372b"
+  },
+  "g12-ch4-example-4.5": {
+    "status": "repaired",
+    "reason": "Cosine decreases on [0,π], so no other principal angle has cosine √3/2.",
+    "sha256": "fc63e78ba02a63c7ab09bc9a346ab56fb5017982abcaa632bdf00ca0fd4be867"
+  },
+  "g12-ch4-example-4.6": {
+    "status": "repaired",
+    "reason": "Cosines of 3π/4, π/3, 5π/6 are −1/√2, 1/2, −√3/2, all outputs in [0,π].",
+    "sha256": "16da8131955604bacb4565f8cd6e304dd7f4a4f3609ee3c6dad498a63c376345"
+  },
+  "g12-ch4-example-4.7": {
+    "status": "repaired",
+    "reason": "The input stays in [1/3,1] on every period. x=π contradicts the printed restriction in both editions.",
+    "sha256": "3d3ffd37a49c72f909c9257c9c38c4700e756d6f69b1a3e5ff6322dd1bd27f5e"
+  },
+  "g12-ch4-example-4.8": {
+    "status": "repaired",
+    "reason": "Since cosine is 1/2 at π/3, the ratio equals √3 and the angle lies below π/2.",
+    "sha256": "60350be3d2ba82a23c4abb6c56646eb5bb4fb8467d59d6733dfa319927147815"
+  },
+  "g12-ch4-example-4.9": {
+    "status": "repaired",
+    "reason": "−π/3 and −2π/5 are on the open principal branch. The latter differs by π from 3π/5. 2019 is a real argument.",
+    "sha256": "eb30b692df4b125b1e12579507454b9d6a6db87aadd11ccc3d5df801e96933e4"
+  },
+  "g12-ch4-example-4.10": {
+    "status": "repaired",
+    "reason": "In degrees −45 + 60 − 30 = −15, which equals −π/12 radians.",
+    "sha256": "4a7309d26ebbff8ed024e78b52d5ad8a7da46d9031f520d1740414eb422d2c2f"
+  },
+  "g12-ch4-example-4.11": {
+    "status": "repaired",
+    "reason": "On the open principal interval cosine is positive, hence division yields x/√(1−x²). At either endpoint tangent is undefined.",
+    "sha256": "62fd80cab3a00bf626e667d97bf8632a6fd2638b584e9d8ace07be2ace6cf2ee"
+  },
+  "g12-ch4-example-4.12": {
+    "status": "repaired",
+    "reason": "−π/2 is included for inverse cosecant and 2π/3 is included for inverse secant. Their reciprocal ratios are −1 and −2.",
+    "sha256": "f8be82b74e3e64e1d50c45a6ec09c27fff70b3ebb925386ec6552429c78aa1ac"
+  },
+  "g12-ch4-example-4.13": {
+    "status": "repaired",
+    "reason": "sec(5π/6)=−2/√3=−2√3/3, and the argument has magnitude above 1.",
+    "sha256": "9c4022459b167b74c25d45d62e491b3505b1f4a320ab3e0c29545f72565acda2"
+  },
+  "g12-ch4-example-4.14": {
+    "status": "repaired",
+    "reason": "The adjacent/opposite ratio is 1/7, and cos²θ=1/(1+7²)=1/50 with positive cosine.",
+    "sha256": "c567590126e031644b1e331c400bc18aae5107f7cc6bac5709426ceb8cfd663e"
+  },
+  "g12-ch4-example-4.15": {
+    "status": "repaired",
+    "reason": "At x=−2 the acute angle is π/3 and inverse secant gives 2π/3. Equality holds precisely for x>1 in the stated domain.",
+    "sha256": "4a637b3c44030e53c877f7d2ae87bce628516a4346a480cc6ff63c8cbe89b6b6"
+  },
+  "g12-ch4-example-4.16": {
+    "status": "repaired",
+    "reason": "The expression is π/2+arccos x. x=1 reaches π/2 and x=−1 reaches 3π/2.",
+    "sha256": "c9713a33c9bd975fee08c9ad15cc0136efb132a9a42dd216269415ad7b85aa73"
+  },
+  "g12-ch4-example-4.17": {
+    "status": "repaired",
+    "reason": "The reduced angles preserve cosine 1/2, tangent −1 and secant 2. Since 3π<10<7π/2, 3π−10 is principal and has the original sine.",
+    "sha256": "3a29f30479e87143d2ecf48164341781e608c2299384dbd5a47149390d4c5980"
+  },
+  "g12-ch4-example-4.18": {
+    "status": "repaired",
+    "reason": "(i) π/3+π/6=π/2. (ii) 2(3/4)²−1=1/8. (iii) At a=−2,−1,0,1/2,1,2 the branches give 3/4,0,0,4/3,undefined,undefined.",
+    "sha256": "390c1f5f4ba9e7ad6b552170c5d8aec5bc0a37d33c3802a756ef0f01df854549"
+  },
+  "g12-ch4-example-4.19": {
+    "status": "repaired",
+    "reason": "For x=−1/2 the angle is 2π/3 and the ratio is −√3. The numerator stays positive and the sign follows x on both intervals.",
+    "sha256": "050a65c414e1ac7f2b31881e9b75d6d809f4f5fc36fc62e69586df41ea02a3ab"
+  },
+  "g12-ch4-example-4.20": {
+    "status": "repaired",
+    "reason": "Both acute angles have sine 3/5 and cosine 4/5. The addition formula gives (12+12)/25=24/25.",
+    "sha256": "90e688b1ce922e8f28a501d7b334ca3f37b6b99309d843f78f2dd6a6b14c5473"
+  },
+  "g12-ch4-example-4.21": {
+    "status": "repaired",
+    "reason": "(i) Numerator and denominator both equal 5/6. (ii) After doubling, the sum has tangent (31/21)/(17/21)=31/17 and positive cosine.",
+    "sha256": "a41a9b1598b7db2dba7e56f3bdf166146833127677c918e598ccc21617e630a9"
+  },
+  "g12-ch4-example-4.22": {
+    "status": "repaired",
+    "reason": "The supplement gives −z=xy−√((1−x²)(1−y²)). Squaring positive quantities and removing x²y² yields precisely the target.",
+    "sha256": "410eefdf933f226963481ab2783dcc74c9ded9ee964e4d054802eadc4c87100c"
+  },
+  "g12-ch4-example-4.23": {
+    "status": "repaired",
+    "reason": "Each summand equals the angle difference modulo π. Thus their sum has tangent tan(θn−θ1), defined iff 1+a₁aₙ≠0 once adjacent denominators exist.",
+    "sha256": "3adf21af63e42e5796c91c4684816173f883b4e5a993fa8a38c51580196e8901"
+  },
+  "g12-ch4-example-4.24": {
+    "status": "repaired",
+    "reason": "At 1/√3 the left angle is π/4−π/6=π/12, the right is π/12, and all transformations on x>0 are reversible.",
+    "sha256": "346af3f60cd2750f7f86987619984510fe305e0026efc6964ce4db0cbaeaf525"
+  },
+  "g12-ch4-example-4.25": {
+    "status": "repaired",
+    "reason": "The difference 2arcsin x−π/2 is strictly increasing on [−1,1], vanishes at 1/√2 and reaches π/2 at 1.",
+    "sha256": "2ad928b48127f044d7c7c802ca610bf9b7f21bea0ab21c1650d63e461176c799"
+  },
+  "g12-ch4-example-4.26": {
+    "status": "repaired",
+    "reason": "The principal angle has nonnegative cosine, zero only at ±π/2. The denominator keeps the sign of x and excludes exactly zero.",
+    "sha256": "ab5afbf78a442b370badfd7534e5b689998bf53d11ee75c914beca324c9a1c39"
+  },
+  "g12-ch4-example-4.27": {
+    "status": "repaired",
+    "reason": "At 1/6 the product is 1/6 and the sum tangent is (5/6)/(5/6)=1. The other root −1 violates the bound.",
+    "sha256": "a05f20bc3703561ecfb3c2b844699ea659d17fdf4870a0bdb280cddf19d44ad8"
+  },
+  "g12-ch4-example-4.28": {
+    "status": "repaired",
+    "reason": "For both roots uv=1/7, u+v=6/7. Then cos(sum)>0 and tan(sum)=1 within (−π,π), hence sum=π/4.",
+    "sha256": "2568dae116e03e702e02213d431d522f236658809b27b0f1be8ef4ac4673f290"
+  },
+  "g12-ch4-example-4.29": {
+    "status": "repaired",
+    "reason": "At ±3/4 the inner sine is ±3/5, yielding cosine 4/5. The cotangent triangle yields the same positive sine, so both signs work.",
+    "sha256": "be08f4b353d279832fa462b08edf8dda0261332ba7f1d000d9ee4879af6cc19c"
+  },
+  "g12-ch4-ex4.1-q1-i": {
+    "status": "repaired",
+    "reason": "Each of the 21 multiples of π lies in the closed interval. The next zeros ±11π lie outside.",
+    "sha256": "fa9c0e0fa8868f640bfcaf3c03a471a8f6087a3293ed44c6e219545324553475"
+  },
+  "g12-ch4-ex4.1-q1-ii": {
+    "status": "repaired",
+    "reason": "The endpoints have sine 0. Subtracting or adding 2π to −π/2 once gives the only other minima in range.",
+    "sha256": "d9771e113840c65ddde9fa1ea06797d9e501d5e1ffb044e5e9c0e13092a4cffd"
+  },
+  "g12-ch4-ex4.1-q2-i": {
+    "status": "repaired",
+    "reason": "At x=\\dfrac\\pi{14} the argument is π/2. Its change over T is ±2π, the least nonzero sine period in magnitude.",
+    "sha256": "90d4b7920fb0e0d6f6d6e03020fd338c50e6320fefde8847110f41636ff91431"
+  },
+  "g12-ch4-ex4.1-q2-ii": {
+    "status": "repaired",
+    "reason": "At x=\\dfrac{3\\pi}2 the argument is π/2. Its change over T is ±2π, the least nonzero sine period in magnitude.",
+    "sha256": "96238f54c2e9d851caed3e9e3e8b5a41028524fe0868ebd84d74d9314540204f"
+  },
+  "g12-ch4-ex4.1-q2-iii": {
+    "status": "repaired",
+    "reason": "At x=-\\dfrac\\pi4 the argument is π/2. Its change over T is ±2π, the least nonzero sine period in magnitude.",
+    "sha256": "247a4188e0233ca3280b8a535eab0907f51969e0a9c9660e3610d388906a7916"
+  },
+  "g12-ch4-ex4.1-q3": {
+    "status": "repaired",
+    "reason": "The sine heights at 0, π/2, π, 3π/2 are 0, 1, 0, −1. The next zero is the excluded 6π.",
+    "sha256": "b85f322608d94ce51b9e2c34abc9523beb7c5ee4dd7d48af63b5a5c76496caca"
+  },
+  "g12-ch4-ex4.1-q4-i": {
+    "status": "repaired",
+    "reason": "π/3 is in the inverse sine interval and both sines are √3/2.",
+    "sha256": "6a313e6a1db37e1c96bde9ee9418af12af8e4dcebe965bbfcf59808d731f1ceb"
+  },
+  "g12-ch4-ex4.1-q4-ii": {
+    "status": "repaired",
+    "reason": "−π/4 is the unique principal angle with sine −1/√2.",
+    "sha256": "7492393f92f41947e028fe7697d0d2bf173d235d0bf6ec4fb1a2a1ceba9f2970"
+  },
+  "g12-ch4-ex4.1-q5": {
+    "status": "repaired",
+    "reason": "u−sin u is strictly increasing from 0 on [0,π/2]. The two comparisons reverse at negative inputs by oddness.",
+    "sha256": "db5b78c8ebcfa33ff2e54727b46a9613263554430299d1eb9af52842f004fd3d"
+  },
+  "g12-ch4-ex4.1-q6-i": {
+    "status": "repaired",
+    "reason": "The excess of numerator over absolute denominator is (|x|−1)², zero exactly at ±1.",
+    "sha256": "d2c9a89ebeb0601ff192f3ac06626c99016b4392f6b0a8832efd0521dcba020d"
+  },
+  "g12-ch4-ex4.1-q6-ii": {
+    "status": "repaired",
+    "reason": "The increasing linear map 2x−1 sends [0,1] onto [−1,1], excluding all exterior points.",
+    "sha256": "a0baa9e70e9953755de970b50a0617ae4c694382ef2960b6e98ee0ae5096bc6b"
+  },
+  "g12-ch4-ex4.1-q7": {
+    "status": "repaired",
+    "reason": "The sine addition gives sin(6π/9)=√3/2. The principal preimage is π/3.",
+    "sha256": "b9f332115494c5f24b21e4b9543feab9e2cc3ebbbc22e00ac8213fe8861aeb27"
+  },
+  "g12-ch4-ex4.2-q1-i": {
+    "status": "repaired",
+    "reason": "−6 through 5 gives 12 indices and extreme zeros ±11π/2. The next zeros ±13π/2 are too far.",
+    "sha256": "c6083de3100fe250f6e353c318ff7be46b467a09ec2f33408ef9df830ea3562f"
+  },
+  "g12-ch4-ex4.2-q1-ii": {
+    "status": "repaired",
+    "reason": "cos(±5π)=−1. Successive solutions are separated by 2π, so five gaps yield six solutions.",
+    "sha256": "9e646c24d14fb3de3a756a026560172391d1f188e70247c725d3f27680b28c67"
+  },
+  "g12-ch4-ex4.2-q2": {
+    "status": "repaired",
+    "reason": "cos at ±π/6 is √3/2, and the negative angle is outside [0,π].",
+    "sha256": "ec4221f622180ff2fa3841978b0b47989b568d4419260683dd93e7967b4ce658"
+  },
+  "g12-ch4-ex4.2-q3": {
+    "status": "repaired",
+    "reason": "Reflecting [0,π] reverses its endpoints and the cosine sign. Injectivity gives the identity including x=±1.",
+    "sha256": "8aaded741388f5ac91cf51eed04db402878e594facf9b1138bf71aaffb040e5d"
+  },
+  "g12-ch4-ex4.2-q4": {
+    "status": "repaired",
+    "reason": "A 60° base angle in either right triangle has adjacent side 1 and hypotenuse 2. The inverse result is π/3.",
+    "sha256": "840f7211115bda386fccb2efcdfab2bf4f1cec41ed030dd7b55cf5457c10424a"
+  },
+  "g12-ch4-ex4.2-q5-i": {
+    "status": "repaired",
+    "reason": "The principal angles are 60° and 30°. Twice 60° plus 30° equals 150°.",
+    "sha256": "841db751cbef58ddf96f83175d2498b74ea9b28ab4713ebb03c0931f03cf62ad"
+  },
+  "g12-ch4-ex4.2-q5-ii": {
+    "status": "repaired",
+    "reason": "sin(−π/2)=−1 at the lower endpoint. Adding 60° to −90° gives −30°.",
+    "sha256": "3e4ecc17bdaeb3bffa1ee47f73c796011f6c2172c164f9ca6989139007355be8"
+  },
+  "g12-ch4-ex4.2-q5-iii": {
+    "status": "repaired",
+    "reason": "1/7+1/17=24/119, strictly between zero and one. No supplementary correction is needed.",
+    "sha256": "c20e357cb77d7d5e68e54b6b781a4a0b869378be506881025ce3065a7d3ecaef"
+  },
+  "g12-ch4-ex4.2-q6-i": {
+    "status": "repaired",
+    "reason": "u=|x|≥0 must lie in [−1,5]∩[−3,5], hence 0≤u≤5. Both endpoints ±5 give valid arguments.",
+    "sha256": "96800d045bede53719ca83f6fe3b1244559a76878c7363815d5a315948c0abcb"
+  },
+  "g12-ch4-ex4.2-q6-ii": {
+    "status": "repaired",
+    "reason": "The sum exists exactly on [−1,1]∩[−1,1]. Its constant value there does not define either term outside the domain.",
+    "sha256": "736cd857fecc699f8f17ff6e6d03d5e1143ed3045320532712d1be2d68eb5bba"
+  },
+  "g12-ch4-ex4.2-q7": {
+    "status": "repaired",
+    "reason": "Cosine maps (π/2,π) bijectively to (−1,0). The affine inverse maps that interval to (0,1/3).",
+    "sha256": "2c1bf4ab1749b7be5d29330fc10971eebf3b8ebae4e9a3323b93fdab4d60fe01"
+  },
+  "g12-ch4-ex4.2-q8-i": {
+    "status": "repaired",
+    "reason": "Acute complementary angles have sum π/2 and outer cosine 0.",
+    "sha256": "34015a00ad458be8d4d667b24af8998aa3961c7f35bfe8f18ff138ea1088dc18"
+  },
+  "g12-ch4-ex4.2-q8-ii": {
+    "status": "repaired",
+    "reason": "The two principal angles are 120° and 135°. Their unrestricted sum 255° equals 17π/12.",
+    "sha256": "3d8989975226b513b36799dbfed148f7785669930aecb8e3f3001598ed192f76"
+  },
+  "g12-ch4-ex4.3-q1-i": {
+    "status": "repaired",
+    "reason": "9−x²=(3−x)(3+x) is nonnegative precisely on [−3,3]. Both endpoints map to arctan 0.",
+    "sha256": "15ea52c32208566d966e62c719f33f68e04212c73962c4b066ac1bdaf3b5a16a"
+  },
+  "g12-ch4-ex4.3-q1-ii": {
+    "status": "repaired",
+    "reason": "1−x² may be arbitrarily negative. The whole interval (−∞,1] still lies within the real arctangent domain.",
+    "sha256": "ad3b8d741903da674df3286d7fd205062cfbc86079450c28bd2f38442c4b74ac"
+  },
+  "g12-ch4-ex4.3-q2-i": {
+    "status": "repaired",
+    "reason": "tan(π/4)=1=tan(5π/4), with π/4 strictly inside the open principal branch.",
+    "sha256": "a86549dbed282c0039d3e5e4ce4c632ae632ed97c6692c6bb2db77e52e1cd33f"
+  },
+  "g12-ch4-ex4.3-q2-ii": {
+    "status": "repaired",
+    "reason": "−π/6 belongs to (−π/2,π/2), so no period adjustment is possible.",
+    "sha256": "b477f35fc79e853743485dcb3fb376ef3cd3a23c44cb7c3434b4f612a4ce7093"
+  },
+  "g12-ch4-ex4.3-q3-i": {
+    "status": "repaired",
+    "reason": "The input 7π/4 is positive and finite, giving an acute angle with tangent precisely 7π/4.",
+    "sha256": "7e6779d31c7d4108ff0e315d206724c07c70ace28009738f0fa39ca9509f2384"
+  },
+  "g12-ch4-ex4.3-q3-ii": {
+    "status": "repaired",
+    "reason": "Tangent is bijective on its open principal interval. A finite input of 1947 gives an interior preimage.",
+    "sha256": "1abac21f8f3850388eac35730d0e354e2a5df94910bf0ba41fc793161be46119"
+  },
+  "g12-ch4-ex4.3-q3-iii": {
+    "status": "repaired",
+    "reason": "Tangent is bijective on its open principal interval. A finite input of -0.2021 gives an interior preimage.",
+    "sha256": "ef75506d2219d34a9ba8017b10a84dd0da1c84809b5a6d44e673ba443127553b"
+  },
+  "g12-ch4-ex4.3-q4-i": {
+    "status": "repaired",
+    "reason": "The difference 60°−(−30°) gives a cosine of zero. Infinity in the printed key cannot be a real tangent value.",
+    "sha256": "81249dce8cb3a50c2d896c94d0c86b07a588ada1a6c10bcbf907463ec73a6150"
+  },
+  "g12-ch4-ex4.3-q4-ii": {
+    "status": "repaired",
+    "reason": "tan A=1/2<3/4=tan B, hence sin(A−B)<0. The determinant of the unit directions gives −2/(5√5).",
+    "sha256": "04df847b7ad06732b14d64e0feb8415ad762c47922a26e0a5be6659691c130cd"
+  },
+  "g12-ch4-ex4.3-q4-iii": {
+    "status": "repaired",
+    "reason": "The unit vectors (3/5,4/5) and (4/5,3/5) have dot product 24/25.",
+    "sha256": "ab9d28441877dceb9f6ccfd2481608aa9dce5c2f6c5c211b85d8abc5a563edb4"
+  },
+  "g12-ch4-ex4.4-q1-i": {
+    "status": "repaired",
+    "reason": "cos(π/6)=√3/2, so sec(π/6)=2/√3 and π/6 lies in the first quadrant.",
+    "sha256": "9fddee90b5462e3b5ae5711432db2daa8f457428657366d8b8733ede8d2edab8"
+  },
+  "g12-ch4-ex4.4-q1-ii": {
+    "status": "repaired",
+    "reason": "The quotient (√3/2)/(1/2)=√3 at π/6 and cot is strictly decreasing on (0,π).",
+    "sha256": "846f750b91f4649c38cf4dc7d27238d723626be219a2bf699ca2ae8d9fc6b59f"
+  },
+  "g12-ch4-ex4.4-q1-iii": {
+    "status": "repaired",
+    "reason": "−π/4 is in the negative principal interval, with sine −1/√2 and cosecant −√2.",
+    "sha256": "36e5282f8a8a49fc136a8be8b19703e689d74e7b53af699db7b1d794b9dd0f54"
+  },
+  "g12-ch4-ex4.4-q2-i": {
+    "status": "repaired",
+    "reason": "The principal angles 60° and 120° have tangent √3 and secant −2 respectively. The difference is −60°.",
+    "sha256": "2381934d87c3ad8e9fa70c4624ee8ce61b83f0f5409a075101e0e66b70202914"
+  },
+  "g12-ch4-ex4.4-q2-ii": {
+    "status": "repaired",
+    "reason": "Since 0<1/2<1/√3, arctan(1/2)−π/6 is strictly between −π/6 and 0. The denominator 2√3+1 is positive.",
+    "sha256": "e9b0d810296b1778690c3a4bd8e709b1867dbb2c74b6b389131028ad37308827"
+  },
+  "g12-ch4-ex4.4-q2-iii": {
+    "status": "repaired",
+    "reason": "45°−60°−135°=−150°. All three individual values satisfy the textbook branches.",
+    "sha256": "23ac92aac90e5711f3c8331582f27088d407d5bb0884923e2c9eb606bd4747ed"
+  },
+  "g12-ch4-ex4.5-q1-i": {
+    "status": "repaired",
+    "reason": "The inner cosine is −1, an allowed endpoint. Its principal sine preimage is −π/2.",
+    "sha256": "fd5bce7745de09909de915e9f421043a3a04613295926b0d56f860b31faa9b36"
+  },
+  "g12-ch4-ex4.5-q1-ii": {
+    "status": "repaired",
+    "reason": "Subtracting a full negative turn leaves −π/2, whose sine is −1. The principal tangent preimage is −π/4.",
+    "sha256": "9da3e5a6c461273227ca1a3b6cdfe2a9cd936ed2653b1ccae36e8d61a11d2a8b"
+  },
+  "g12-ch4-ex4.5-q1-iii": {
+    "status": "repaired",
+    "reason": "3π/2<5<2π implies −π/2<5−2π<0, with the same sine by periodicity.",
+    "sha256": "a09ddc2f15f0e0fa1662f3726564690b932fbbeaae3f3ed302d7f2a82245e77f"
+  },
+  "g12-ch4-ex4.5-q2-i": {
+    "status": "repaired",
+    "reason": "The upper unit semicircle has height √(1−(1−x)²). At x=0,1,2 the heights are 0,1,0.",
+    "sha256": "32e6eb6e1bf12e5aa07c91157d8e215f94e6ebf1ab7fe5e069a24091d3921ab0"
+  },
+  "g12-ch4-ex4.5-q2-ii": {
+    "status": "repaired",
+    "reason": "1+tan²θ=sec²θ gives the positive reciprocal on the principal interval. At x=1/3 the result is 1.",
+    "sha256": "0b861add6d4bf8d7f5e259d59c101a38d2450bee5ff9ef8330516790a2fc615e"
+  },
+  "g12-ch4-ex4.5-q2-iii": {
+    "status": "repaired",
+    "reason": "On the interior cosine is positive. At x=−1/2 the tangent is 0, at either boundary cosine is 0 and tangent is undefined.",
+    "sha256": "c9c23a8d1df7df35709838f84a2f49d3fbab9a06f37bc27c395480494909ad48"
+  },
+  "g12-ch4-ex4.5-q3-i": {
+    "status": "repaired",
+    "reason": "At the inner angle π/3, cosine is 1/2. The principal inverse sine is π/6.",
+    "sha256": "b47203bcad1613aca06c81a31d06a13cb86cf89936f96969265549b3522bc788"
+  },
+  "g12-ch4-ex4.5-q3-ii": {
+    "status": "repaired",
+    "reason": "The complementary 3-4-5 triangle angles have sum π/2, whose cotangent is 0/1.",
+    "sha256": "aa4a9505ac286d1e5d14d4cef93685484f93b5520960792de687ba614bc415f2"
+  },
+  "g12-ch4-ex4.5-q3-iii": {
+    "status": "repaired",
+    "reason": "The sum tangent numerator is 17/12 and the denominator is 1/2. Their quotient is 17/6.",
+    "sha256": "6e3b4f43963205b8a4d19037228bd06dde57dac046b502982ab20d130349593c"
+  },
+  "g12-ch4-ex4.5-q4-i": {
+    "status": "repaired",
+    "reason": "The angles sum to less than π/2. Their sum tangent is (48+77)/(264−14)=1/2, uniquely fixing the angle.",
+    "sha256": "157ce8d1d3b7348de66ae717126bf0c33ce49bc7e6742ca7fdcab982e709a4ad"
+  },
+  "g12-ch4-ex4.5-q4-ii": {
+    "status": "repaired",
+    "reason": "For A−B, sine is 16/65 and cosine is (48+15)/65=63/65>0. This is the principal angle.",
+    "sha256": "cd3839198b9de7bd3369f3018ebcdb219e569281046cecf9a0004ffa3b8f0576"
+  },
+  "g12-ch4-ex4.5-q6": {
+    "status": "repaired",
+    "reason": "Each cosine factor is strictly positive. Dividing sin π=0 by their product gives x+y+z−xyz=0 without a sum-tangent restriction.",
+    "sha256": "7180bfb65f595e0946c86afc490e693b649046860d4676b080207692325244a0"
+  },
+  "g12-ch4-ex4.5-q7": {
+    "status": "repaired",
+    "reason": "|A|<π/6 implies |3A|<π/2 and |2A|<π/3. Both compositions return the actual angles without a period correction.",
+    "sha256": "2c0e1974f23f372112e5e52e20dea4bc3b8ba4381cf4813467054513840a0b3a"
+  },
+  "g12-ch4-ex4.5-q8": {
+    "status": "repaired",
+    "reason": "Since x²+y²>0, the sign of cos S agrees with y(x+y). Within (−π,π), tangent 1 gives π/4 or −3π/4. At x=−2,y=1 the latter applies.",
+    "sha256": "0424df2fde429bfd0036a9db66b3ef1a91040897ea71650ff8fe7f6edaa10607"
+  },
+  "g12-ch4-ex4.5-q9-i": {
+    "status": "repaired",
+    "reason": "For x=13 the two sines are the ratios of complementary acute angles in a 5-12-13 triangle. The negative root gives −π/2.",
+    "sha256": "e6a1981631076333cb54c9a9be9399f7bdd9ee136f6c7f2f9c1b5d686aef7852"
+  },
+  "g12-ch4-ex4.5-q9-ii": {
+    "status": "repaired",
+    "reason": "A−B is principal, so arctan((a−b)/(1+ab))=A−B even when a≤b. Doubling recovers the original equation.",
+    "sha256": "5605d16e582ad9f5c72e93ef8c9db99ee2b3750fecbd28460e38e486988d3683"
+  },
+  "g12-ch4-ex4.5-q9-iii": {
+    "status": "repaired",
+    "reason": "At all x=π/4+kπ, sine and cosine coincide and are nonzero. Equal tangents imply equality because both angles are principal.",
+    "sha256": "ffad00e9256d8a5c62faf765ebed9eca0a19eeb25b209d8224164ab6867352c3"
+  },
+  "g12-ch4-ex4.5-q9-iv": {
+    "status": "repaired",
+    "reason": "At √3 the tangent difference is 2/(4+2√3)=2−√3=tan(π/12). The difference is acute and the second algebraic root is negative.",
+    "sha256": "f14f4ef49a6b14a12277d7b5625d370b598d04aa4894170856e5dabce6dd859f"
+  },
+  "g12-ch4-ex4.5-q10": {
+    "status": "repaired",
+    "reason": "N−3xD=2x(2x−1)(2x+1). All three roots give D>0, hence |S|<π/2 within its possible range, proving sufficiency.",
+    "sha256": "df6b8f5803aa53c5bb172f7af4e2f92d6be7ebe157d94b72973579d4dc016d55"
+  },
+  "g12-ch4-ex4.6-q1": {
+    "status": "repaired",
+    "reason": "Cosine equals sin A. The endpoints give the permitted outputs π/2 and −π/2 respectively.",
+    "sha256": "12083437f8a7c55660266c23753f8a7ea9a5d4ac9d7c0d6b7188b24a7f8f0873"
+  },
+  "g12-ch4-ex4.6-q2": {
+    "status": "repaired",
+    "reason": "The two principal complementary pairs sum to π, leaving π/3 after subtracting 2π/3.",
+    "sha256": "5df94c773974563db8fbdf38db4c41e6af05b80e66fe4e3c4d35c5b065cca827"
+  },
+  "g12-ch4-ex4.6-q3": {
+    "status": "repaired",
+    "reason": "Both inputs 3/5 and 12/13 belong to (0,1), so each pair sums to π/2, with opposite signs.",
+    "sha256": "978a27001caa384d1772280580f0a394c8334ccc86b479d2e017203b60b7970b"
+  },
+  "g12-ch4-ex4.6-q4": {
+    "status": "repaired",
+    "reason": "Sine increases on the whole allowed interval. The two boundary inputs produce x=±1.",
+    "sha256": "172c455818806f6dbd74b470224e34cd21ae6f7480f6a436e73934d3675e28ef"
+  },
+  "g12-ch4-ex4.6-q5": {
+    "status": "repaired",
+    "reason": "Sine is injective on the closed principal interval. The proposed angle is outside it for every x outside [0,π].",
+    "sha256": "144588195ae81ce9e11d127860dbc180e9dabe2282bdf6c0fb9e8e32b255ddf0"
+  },
+  "g12-ch4-ex4.6-q6": {
+    "status": "repaired",
+    "reason": "All positive integer powers of 1 equal 1. Thus 3−9/3=0 with nonzero divisor.",
+    "sha256": "30d530404e7ac73a281b4a888dd3bc0c19abef2d54c863ad3ed12678951e362f"
+  },
+  "g12-ch4-ex4.6-q7": {
+    "status": "repaired",
+    "reason": "The sum π/10+2π/5 is π/2, with both angles acute.",
+    "sha256": "ec714d7d8b31878a8b6431c9767e507e2d2f5dfb38efbc6f83ee4951c4dba4fb"
+  },
+  "g12-ch4-ex4.6-q8": {
+    "status": "repaired",
+    "reason": "Adding one throughout 0≤x−1≤1 gives 1≤x≤2. Both endpoints yield admissible inputs.",
+    "sha256": "cc88de7d6aacba197bdb501719336497a66fbada447abe42dc4ab1c0f4b3f63a"
+  },
+  "g12-ch4-ex4.6-q9": {
+    "status": "repaired",
+    "reason": "The cosine addition identity gives −sin A, consistent with the negative sign in quadrant II.",
+    "sha256": "ca5297bb5c30bd04b33e3704088fd70d6bc1e63f5b137344acde548d1429a7c1"
+  },
+  "g12-ch4-ex4.6-q10": {
+    "status": "repaired",
+    "reason": "Since tan S=1/2 and 0<S<π/2, sin 2S=4/5, cos 2S=3/5 and tan 2S=4/3. Only options 1 and 4 agree.",
+    "sha256": "b4e0b1c3d9563ae942dc0e8f908da7a4fb3f1c5bd836e3b9ba56838a04ed6ee5"
+  },
+  "g12-ch4-ex4.6-q11": {
+    "status": "repaired",
+    "reason": "The input equals −1 at both ±√2 and 1 at both ±2. Symmetry in x excludes one-sided choices.",
+    "sha256": "7e9e04f7e1e1f671bca2d525395dd3a6e7de9afbc453aba21624e9c328128661"
+  },
+  "g12-ch4-ex4.6-q12": {
+    "status": "repaired",
+    "reason": "The numerator and denominator are both 5/6. Only π/4 in the acute interval has tangent 1, so the third angle is 3π/4.",
+    "sha256": "fe7bde01a4bf83ddf7073fb022d6a1a5de338529201f0feb95f1efeb1f52e85e"
+  },
+  "g12-ch4-ex4.6-q13": {
+    "status": "repaired",
+    "reason": "At 4 the angles are π/2 and π/3. Substitution into the four option polynomials gives 6, 0, 8, 14 respectively.",
+    "sha256": "177cfd8a822349f2c2abcc23f1237e370130bb053d3bbe0509ebd323907cd341"
+  },
+  "g12-ch4-ex4.6-q14": {
+    "status": "repaired",
+    "reason": "The complement lies in [0,π] and has cosine t even at t=±1. No restriction on 2x is needed.",
+    "sha256": "bc5a35f633212e2de16645c1372f55f87330da8d2368d731d54b7fa19bdf7136"
+  },
+  "g12-ch4-ex4.6-q15": {
+    "status": "repaired",
+    "reason": "At t=0 the angles are π/2 and 0. At t=1 both are π/4. For the whole domain 2u=π.",
+    "sha256": "f7a3ef90e8ed6d9cb6468f4ad021385c6a4e0d6642c6a851cf3d84ab8749a45f"
+  },
+  "g12-ch4-ex4.6-q16": {
+    "status": "repaired",
+    "reason": "The denominator is positive. The entire doubled interval [−π/2,π/2] is in the principal sine range.",
+    "sha256": "3014528a583f01a857f83f938484f0146331de8d32b14f0eb2afd2d2cf4bdd3e"
+  },
+  "g12-ch4-ex4.6-q17": {
+    "status": "repaired",
+    "reason": "At x=√3 the principal difference is π/3−π/6=π/6. Strict increase of arctangent rules out another x.",
+    "sha256": "723afe3994fa3cca41fff9bab34772affaffba245656bb1c72a43ccc45ed2473"
+  },
+  "g12-ch4-ex4.6-q18": {
+    "status": "repaired",
+    "reason": "The acute angle with sine 1/√5 has cosine 2/√5, so its complement has cotangent 1/2.",
+    "sha256": "5c1539707aa04183156ba936cadd466b72a9a4f4dddbd1ab3ee90c04cc2ac6ac"
+  },
+  "g12-ch4-ex4.6-q19": {
+    "status": "repaired",
+    "reason": "Multiplying both sides by 5 gives 3, which is admissible. The two acute angles have complementary ratios 3/5 and 4/5.",
+    "sha256": "022b30ce215afd96dec61e650786028baa2278565d7d4b351f866ee64f87ddb1"
+  },
+  "g12-ch4-ex4.6-q20": {
+    "status": "repaired",
+    "reason": "The sine and positive cosine obtained have squares summing to one and ratio x, preserving the sign of x.",
+    "sha256": "7c7e9c1a60ebbf12e114720ab79331d976fe87722dd1036835b7b5cfa1d179a0"
   }
 }

@@ -5091,226 +5091,226 @@ grade,chapter,id,lang,type,volume,pdf,baseSteps,focus,methods,status,reason,sign
 12,3,g12-ch3-example-3.7,ta,example,1,122,2,factorization and root checks,1,repaired,p=−1 gives (2x−1)² and p=2 gives 4(x+1)². The two simple sign changes separate the three open intervals.,
 12,3,g12-ch3-example-3.8,ta,example,1,124,3,factorization and root checks,1,repaired,"At either conjugate, (x−2)²+3=−3+3=0. The quadratic is monic and no linear polynomial can have both distinct roots.",work-numbers|work-inline
 12,3,g12-ch3-example-3.9,ta,example,1,126,3,factorization and root checks,1,repaired,At x=2−√3 the squared difference (x−2)² equals 3. A nonconstant linear equation over the rationals cannot have this irrational root.,work-numbers|work-inline
-12,4,g12-ch4-ex4.1-q1-i,en,exercise,1,145,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q1-ii,en,exercise,1,145,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q2-i,en,exercise,1,145,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q2-ii,en,exercise,1,145,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q2-iii,en,exercise,1,145,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q3,en,exercise,1,145,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q4-i,en,exercise,1,145,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q4-ii,en,exercise,1,145,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q5,en,exercise,1,145,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q6-i,en,exercise,1,145,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q6-ii,en,exercise,1,145,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q7,en,exercise,1,145,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q1-i,en,exercise,1,150,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q1-ii,en,exercise,1,150,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q2,en,exercise,1,150,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q3,en,exercise,1,150,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q4,en,exercise,1,150,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q5-i,en,exercise,1,150,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-12,4,g12-ch4-ex4.2-q5-ii,en,exercise,1,150,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q5-iii,en,exercise,1,150,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q6-i,en,exercise,1,151,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q6-ii,en,exercise,1,151,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q7,en,exercise,1,151,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q8-i,en,exercise,1,151,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q8-ii,en,exercise,1,151,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q1-i,en,exercise,1,155,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q1-ii,en,exercise,1,155,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q2-i,en,exercise,1,155,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q2-ii,en,exercise,1,155,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q3-i,en,exercise,1,156,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q3-ii,en,exercise,1,156,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q3-iii,en,exercise,1,156,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q4-i,en,exercise,1,156,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q4-ii,en,exercise,1,156,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q4-iii,en,exercise,1,156,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.4-q1-i,en,exercise,1,162,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.4-q1-ii,en,exercise,1,162,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.4-q1-iii,en,exercise,1,162,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.4-q2-i,en,exercise,1,163,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.4-q2-ii,en,exercise,1,163,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.4-q2-iii,en,exercise,1,163,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q1-i,en,exercise,1,174,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q1-ii,en,exercise,1,174,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q1-iii,en,exercise,1,174,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q10,en,exercise,1,174,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q2-i,en,exercise,1,174,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q2-ii,en,exercise,1,174,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q2-iii,en,exercise,1,174,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q3-i,en,exercise,1,174,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q3-ii,en,exercise,1,174,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q3-iii,en,exercise,1,174,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q4-i,en,exercise,1,174,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q4-ii,en,exercise,1,174,3,angle range and denominators,1,blocked,Reasoning and translation review open,
+12,4,g12-ch4-ex4.1-q1-i,en,exercise,1,145,2,angle range and denominators,1,repaired,Each of the 21 multiples of π lies in the closed interval. The next zeros ±11π lie outside.,
+12,4,g12-ch4-ex4.1-q1-ii,en,exercise,1,145,2,angle range and denominators,1,repaired,The endpoints have sine 0. Subtracting or adding 2π to −π/2 once gives the only other minima in range.,
+12,4,g12-ch4-ex4.1-q2-i,en,exercise,1,145,2,"givens, intermediate work and conclusion",1,repaired,"At x=\dfrac\pi{14} the argument is π/2. Its change over T is ±2π, the least nonzero sine period in magnitude.",
+12,4,g12-ch4-ex4.1-q2-ii,en,exercise,1,145,2,"givens, intermediate work and conclusion",1,repaired,"At x=\dfrac{3\pi}2 the argument is π/2. Its change over T is ±2π, the least nonzero sine period in magnitude.",
+12,4,g12-ch4-ex4.1-q2-iii,en,exercise,1,145,2,angle range and denominators,1,repaired,"At x=-\dfrac\pi4 the argument is π/2. Its change over T is ±2π, the least nonzero sine period in magnitude.",
+12,4,g12-ch4-ex4.1-q3,en,exercise,1,145,2,angle range and denominators,1,repaired,"The sine heights at 0, π/2, π, 3π/2 are 0, 1, 0, −1. The next zero is the excluded 6π.",
+12,4,g12-ch4-ex4.1-q4-i,en,exercise,1,145,2,"givens, intermediate work and conclusion",1,repaired,π/3 is in the inverse sine interval and both sines are √3/2.,
+12,4,g12-ch4-ex4.1-q4-ii,en,exercise,1,145,2,angle range and denominators,1,repaired,−π/4 is the unique principal angle with sine −1/√2.,
+12,4,g12-ch4-ex4.1-q5,en,exercise,1,145,3,angle range and denominators,1,repaired,"u−sin u is strictly increasing from 0 on [0,π/2]. The two comparisons reverse at negative inputs by oddness.",
+12,4,g12-ch4-ex4.1-q6-i,en,exercise,1,145,2,"givens, intermediate work and conclusion",1,repaired,"The excess of numerator over absolute denominator is (|x|−1)², zero exactly at ±1.",
+12,4,g12-ch4-ex4.1-q6-ii,en,exercise,1,145,2,angle range and denominators,1,repaired,"The increasing linear map 2x−1 sends [0,1] onto [−1,1], excluding all exterior points.",
+12,4,g12-ch4-ex4.1-q7,en,exercise,1,145,2,angle range and denominators,1,repaired,The sine addition gives sin(6π/9)=√3/2. The principal preimage is π/3.,
+12,4,g12-ch4-ex4.2-q1-i,en,exercise,1,150,3,angle range and denominators,1,repaired,−6 through 5 gives 12 indices and extreme zeros ±11π/2. The next zeros ±13π/2 are too far.,
+12,4,g12-ch4-ex4.2-q1-ii,en,exercise,1,150,3,angle range and denominators,1,repaired,"cos(±5π)=−1. Successive solutions are separated by 2π, so five gaps yield six solutions.",
+12,4,g12-ch4-ex4.2-q2,en,exercise,1,150,2,angle range and denominators,1,repaired,"cos at ±π/6 is √3/2, and the negative angle is outside [0,π].",
+12,4,g12-ch4-ex4.2-q3,en,exercise,1,150,3,angle range and denominators,1,repaired,"Reflecting [0,π] reverses its endpoints and the cosine sign. Injectivity gives the identity including x=±1.",
+12,4,g12-ch4-ex4.2-q4,en,exercise,1,150,2,angle range and denominators,1,repaired,A 60° base angle in either right triangle has adjacent side 1 and hypotenuse 2. The inverse result is π/3.,
+12,4,g12-ch4-ex4.2-q5-i,en,exercise,1,150,2,"givens, intermediate work and conclusion",1,repaired,The principal angles are 60° and 30°. Twice 60° plus 30° equals 150°.,work-numbers
+12,4,g12-ch4-ex4.2-q5-ii,en,exercise,1,150,2,"givens, intermediate work and conclusion",1,repaired,sin(−π/2)=−1 at the lower endpoint. Adding 60° to −90° gives −30°.,
+12,4,g12-ch4-ex4.2-q5-iii,en,exercise,1,150,3,"givens, intermediate work and conclusion",1,repaired,"1/7+1/17=24/119, strictly between zero and one. No supplementary correction is needed.",
+12,4,g12-ch4-ex4.2-q6-i,en,exercise,1,151,3,"givens, intermediate work and conclusion",1,repaired,"u=|x|≥0 must lie in [−1,5]∩[−3,5], hence 0≤u≤5. Both endpoints ±5 give valid arguments.",
+12,4,g12-ch4-ex4.2-q6-ii,en,exercise,1,151,2,"givens, intermediate work and conclusion",1,repaired,"The sum exists exactly on [−1,1]∩[−1,1]. Its constant value there does not define either term outside the domain.",
+12,4,g12-ch4-ex4.2-q7,en,exercise,1,151,3,angle range and denominators,1,repaired,"Cosine maps (π/2,π) bijectively to (−1,0). The affine inverse maps that interval to (0,1/3).",
+12,4,g12-ch4-ex4.2-q8-i,en,exercise,1,151,2,"givens, intermediate work and conclusion",1,repaired,Acute complementary angles have sum π/2 and outer cosine 0.,
+12,4,g12-ch4-ex4.2-q8-ii,en,exercise,1,151,3,"givens, intermediate work and conclusion",1,repaired,The two principal angles are 120° and 135°. Their unrestricted sum 255° equals 17π/12.,
+12,4,g12-ch4-ex4.3-q1-i,en,exercise,1,155,2,"givens, intermediate work and conclusion",1,repaired,"9−x²=(3−x)(3+x) is nonnegative precisely on [−3,3]. Both endpoints map to arctan 0.",
+12,4,g12-ch4-ex4.3-q1-ii,en,exercise,1,155,2,angle range and denominators,1,repaired,"1−x² may be arbitrarily negative. The whole interval (−∞,1] still lies within the real arctangent domain.",
+12,4,g12-ch4-ex4.3-q2-i,en,exercise,1,155,2,"givens, intermediate work and conclusion",1,repaired,"tan(π/4)=1=tan(5π/4), with π/4 strictly inside the open principal branch.",
+12,4,g12-ch4-ex4.3-q2-ii,en,exercise,1,155,2,angle range and denominators,1,repaired,"−π/6 belongs to (−π/2,π/2), so no period adjustment is possible.",
+12,4,g12-ch4-ex4.3-q3-i,en,exercise,1,156,2,"givens, intermediate work and conclusion",1,repaired,"The input 7π/4 is positive and finite, giving an acute angle with tangent precisely 7π/4.",
+12,4,g12-ch4-ex4.3-q3-ii,en,exercise,1,156,2,"givens, intermediate work and conclusion",1,repaired,Tangent is bijective on its open principal interval. A finite input of 1947 gives an interior preimage.,
+12,4,g12-ch4-ex4.3-q3-iii,en,exercise,1,156,2,angle range and denominators,1,repaired,Tangent is bijective on its open principal interval. A finite input of -0.2021 gives an interior preimage.,
+12,4,g12-ch4-ex4.3-q4-i,en,exercise,1,156,2,"givens, intermediate work and conclusion",1,repaired,The difference 60°−(−30°) gives a cosine of zero. Infinity in the printed key cannot be a real tangent value.,
+12,4,g12-ch4-ex4.3-q4-ii,en,exercise,1,156,3,angle range and denominators,1,repaired,"tan A=1/2<3/4=tan B, hence sin(A−B)<0. The determinant of the unit directions gives −2/(5√5).",
+12,4,g12-ch4-ex4.3-q4-iii,en,exercise,1,156,3,angle range and denominators,1,repaired,"The unit vectors (3/5,4/5) and (4/5,3/5) have dot product 24/25.",
+12,4,g12-ch4-ex4.4-q1-i,en,exercise,1,162,2,"givens, intermediate work and conclusion",1,repaired,"cos(π/6)=√3/2, so sec(π/6)=2/√3 and π/6 lies in the first quadrant.",
+12,4,g12-ch4-ex4.4-q1-ii,en,exercise,1,162,2,"givens, intermediate work and conclusion",1,repaired,"The quotient (√3/2)/(1/2)=√3 at π/6 and cot is strictly decreasing on (0,π).",
+12,4,g12-ch4-ex4.4-q1-iii,en,exercise,1,162,2,"givens, intermediate work and conclusion",1,repaired,"−π/4 is in the negative principal interval, with sine −1/√2 and cosecant −√2.",
+12,4,g12-ch4-ex4.4-q2-i,en,exercise,1,163,3,"givens, intermediate work and conclusion",1,repaired,The principal angles 60° and 120° have tangent √3 and secant −2 respectively. The difference is −60°.,
+12,4,g12-ch4-ex4.4-q2-ii,en,exercise,1,163,3,"givens, intermediate work and conclusion",1,repaired,"Since 0<1/2<1/√3, arctan(1/2)−π/6 is strictly between −π/6 and 0. The denominator 2√3+1 is positive.",
+12,4,g12-ch4-ex4.4-q2-iii,en,exercise,1,163,3,"givens, intermediate work and conclusion",1,repaired,45°−60°−135°=−150°. All three individual values satisfy the textbook branches.,
+12,4,g12-ch4-ex4.5-q1-i,en,exercise,1,174,2,"givens, intermediate work and conclusion",1,repaired,"The inner cosine is −1, an allowed endpoint. Its principal sine preimage is −π/2.",
+12,4,g12-ch4-ex4.5-q1-ii,en,exercise,1,174,2,"givens, intermediate work and conclusion",1,repaired,"Subtracting a full negative turn leaves −π/2, whose sine is −1. The principal tangent preimage is −π/4.",
+12,4,g12-ch4-ex4.5-q1-iii,en,exercise,1,174,2,angle range and denominators,1,repaired,"3π/2<5<2π implies −π/2<5−2π<0, with the same sine by periodicity.",
+12,4,g12-ch4-ex4.5-q10,en,exercise,1,174,3,angle range and denominators,1,repaired,"N−3xD=2x(2x−1)(2x+1). All three roots give D>0, hence |S|<π/2 within its possible range, proving sufficiency.",
+12,4,g12-ch4-ex4.5-q2-i,en,exercise,1,174,3,geometric hypotheses,1,repaired,"The upper unit semicircle has height √(1−(1−x)²). At x=0,1,2 the heights are 0,1,0.",
+12,4,g12-ch4-ex4.5-q2-ii,en,exercise,1,174,2,geometric hypotheses,1,repaired,1+tan²θ=sec²θ gives the positive reciprocal on the principal interval. At x=1/3 the result is 1.,
+12,4,g12-ch4-ex4.5-q2-iii,en,exercise,1,174,3,geometric hypotheses,1,repaired,"On the interior cosine is positive. At x=−1/2 the tangent is 0, at either boundary cosine is 0 and tangent is undefined.",
+12,4,g12-ch4-ex4.5-q3-i,en,exercise,1,174,2,"givens, intermediate work and conclusion",1,repaired,"At the inner angle π/3, cosine is 1/2. The principal inverse sine is π/6.",
+12,4,g12-ch4-ex4.5-q3-ii,en,exercise,1,174,2,"givens, intermediate work and conclusion",1,repaired,"The complementary 3-4-5 triangle angles have sum π/2, whose cotangent is 0/1.",
+12,4,g12-ch4-ex4.5-q3-iii,en,exercise,1,174,3,angle range and denominators,1,repaired,The sum tangent numerator is 17/12 and the denominator is 1/2. Their quotient is 17/6.,
+12,4,g12-ch4-ex4.5-q4-i,en,exercise,1,174,3,"givens, intermediate work and conclusion",1,repaired,"The angles sum to less than π/2. Their sum tangent is (48+77)/(264−14)=1/2, uniquely fixing the angle.",
+12,4,g12-ch4-ex4.5-q4-ii,en,exercise,1,174,3,angle range and denominators,1,repaired,"For A−B, sine is 16/65 and cosine is (48+15)/65=63/65>0. This is the principal angle.",
 12,4,g12-ch4-ex4.5-q5,en,exercise,1,174,1,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
-12,4,g12-ch4-ex4.5-q6,en,exercise,1,174,5,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q7,en,exercise,1,174,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q8,en,exercise,1,174,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q9-i,en,exercise,1,174,3,equivalence and substitution,1,blocked,Reasoning and translation review open,guidance-numbers|work-numbers
-12,4,g12-ch4-ex4.5-q9-ii,en,exercise,1,174,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q9-iii,en,exercise,1,174,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q9-iv,en,exercise,1,174,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q1,en,mcq,1,174,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q10,en,mcq,1,175,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q11,en,mcq,1,175,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q12,en,mcq,1,175,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q13,en,mcq,1,175,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q14,en,mcq,1,176,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q15,en,mcq,1,176,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q16,en,mcq,1,176,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q17,en,mcq,1,176,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q18,en,mcq,1,176,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q19,en,mcq,1,176,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q2,en,mcq,1,174,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q20,en,mcq,1,176,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q3,en,mcq,1,175,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q4,en,mcq,1,175,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q5,en,mcq,1,175,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q6,en,mcq,1,175,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q7,en,mcq,1,175,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q8,en,mcq,1,175,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q9,en,mcq,1,175,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-example-4.1,en,example,1,144,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.10,en,example,1,155,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.11,en,example,1,155,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.12,en,example,1,161,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.13,en,example,1,162,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.14,en,example,1,162,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.15,en,example,1,162,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.16,en,example,1,168,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.17,en,example,1,168,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.18,en,example,1,169,5,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.19,en,example,1,170,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.2,en,example,1,144,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-example-4.20,en,example,1,170,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.21,en,example,1,171,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.22,en,example,1,171,3,angle range and denominators,1,blocked,Reasoning and translation review open,work-inline
-12,4,g12-ch4-example-4.23,en,example,1,171,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-example-4.24,en,example,1,172,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.25,en,example,1,172,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.26,en,example,1,172,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.27,en,example,1,173,3,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.28,en,example,1,173,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.29,en,example,1,173,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.3,en,example,1,144,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.4,en,example,1,145,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-inline|work-numbers
-12,4,g12-ch4-example-4.5,en,example,1,149,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.6,en,example,1,150,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-example-4.7,en,example,1,150,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.8,en,example,1,154,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.9,en,example,1,154,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-inline
-12,4,g12-ch4-ex4.1-q1-i,ta,exercise,1,159,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q1-ii,ta,exercise,1,159,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q2-i,ta,exercise,1,159,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q2-ii,ta,exercise,1,159,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q2-iii,ta,exercise,1,159,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q3,ta,exercise,1,159,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q4-i,ta,exercise,1,159,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q4-ii,ta,exercise,1,159,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q5,ta,exercise,1,159,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q6-i,ta,exercise,1,159,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q6-ii,ta,exercise,1,159,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.1-q7,ta,exercise,1,159,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q1-i,ta,exercise,1,165,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q1-ii,ta,exercise,1,165,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q2,ta,exercise,1,165,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q3,ta,exercise,1,165,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q4,ta,exercise,1,165,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q5-i,ta,exercise,1,165,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,work-numbers
-12,4,g12-ch4-ex4.2-q5-ii,ta,exercise,1,165,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q5-iii,ta,exercise,1,165,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q6-i,ta,exercise,1,165,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q6-ii,ta,exercise,1,165,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q7,ta,exercise,1,165,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q8-i,ta,exercise,1,165,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.2-q8-ii,ta,exercise,1,165,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q1-i,ta,exercise,1,170,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q1-ii,ta,exercise,1,170,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q2-i,ta,exercise,1,170,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q2-ii,ta,exercise,1,170,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q3-i,ta,exercise,1,171,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q3-ii,ta,exercise,1,171,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q3-iii,ta,exercise,1,171,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q4-i,ta,exercise,1,171,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q4-ii,ta,exercise,1,171,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.3-q4-iii,ta,exercise,1,171,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.4-q1-i,ta,exercise,1,178,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.4-q1-ii,ta,exercise,1,178,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.4-q1-iii,ta,exercise,1,178,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.4-q2-i,ta,exercise,1,178,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.4-q2-ii,ta,exercise,1,178,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.4-q2-iii,ta,exercise,1,178,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q1-i,ta,exercise,1,191,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q1-ii,ta,exercise,1,191,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q1-iii,ta,exercise,1,191,2,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q10,ta,exercise,1,192,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q2-i,ta,exercise,1,191,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q2-ii,ta,exercise,1,191,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q2-iii,ta,exercise,1,191,3,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q3-i,ta,exercise,1,191,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q3-ii,ta,exercise,1,191,2,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q3-iii,ta,exercise,1,191,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q4-i,ta,exercise,1,191,3,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q4-ii,ta,exercise,1,191,3,angle range and denominators,1,blocked,Reasoning and translation review open,
+12,4,g12-ch4-ex4.5-q6,en,exercise,1,174,5,angle range and denominators,1,repaired,Each cosine factor is strictly positive. Dividing sin π=0 by their product gives x+y+z−xyz=0 without a sum-tangent restriction.,
+12,4,g12-ch4-ex4.5-q7,en,exercise,1,174,3,angle range and denominators,1,repaired,|A|<π/6 implies |3A|<π/2 and |2A|<π/3. Both compositions return the actual angles without a period correction.,
+12,4,g12-ch4-ex4.5-q8,en,exercise,1,174,3,angle range and denominators,1,repaired,"Since x²+y²>0, the sign of cos S agrees with y(x+y). Within (−π,π), tangent 1 gives π/4 or −3π/4. At x=−2,y=1 the latter applies.",
+12,4,g12-ch4-ex4.5-q9-i,en,exercise,1,174,3,equivalence and substitution,1,repaired,For x=13 the two sines are the ratios of complementary acute angles in a 5-12-13 triangle. The negative root gives −π/2.,guidance-numbers|work-numbers
+12,4,g12-ch4-ex4.5-q9-ii,en,exercise,1,174,3,angle range and denominators,1,repaired,"A−B is principal, so arctan((a−b)/(1+ab))=A−B even when a≤b. Doubling recovers the original equation.",
+12,4,g12-ch4-ex4.5-q9-iii,en,exercise,1,174,3,equivalence and substitution,1,repaired,"At all x=π/4+kπ, sine and cosine coincide and are nonzero. Equal tangents imply equality because both angles are principal.",
+12,4,g12-ch4-ex4.5-q9-iv,en,exercise,1,174,3,angle range and denominators,1,repaired,At √3 the tangent difference is 2/(4+2√3)=2−√3=tan(π/12). The difference is acute and the second algebraic root is negative.,
+12,4,g12-ch4-ex4.6-q1,en,mcq,1,174,1,angle range and denominators,1,repaired,Cosine equals sin A. The endpoints give the permitted outputs π/2 and −π/2 respectively.,
+12,4,g12-ch4-ex4.6-q10,en,mcq,1,175,1,angle range and denominators,1,repaired,"Since tan S=1/2 and 0<S<π/2, sin 2S=4/5, cos 2S=3/5 and tan 2S=4/3. Only options 1 and 4 agree.",
+12,4,g12-ch4-ex4.6-q11,en,mcq,1,175,1,angle range and denominators,1,repaired,The input equals −1 at both ±√2 and 1 at both ±2. Symmetry in x excludes one-sided choices.,
+12,4,g12-ch4-ex4.6-q12,en,mcq,1,175,1,geometric hypotheses,1,repaired,"The numerator and denominator are both 5/6. Only π/4 in the acute interval has tangent 1, so the third angle is 3π/4.",
+12,4,g12-ch4-ex4.6-q13,en,mcq,1,175,1,angle range and denominators,1,repaired,"At 4 the angles are π/2 and π/3. Substitution into the four option polynomials gives 6, 0, 8, 14 respectively.",
+12,4,g12-ch4-ex4.6-q14,en,mcq,1,176,1,"givens, intermediate work and conclusion",1,repaired,"The complement lies in [0,π] and has cosine t even at t=±1. No restriction on 2x is needed.",
+12,4,g12-ch4-ex4.6-q15,en,mcq,1,176,1,angle range and denominators,1,repaired,At t=0 the angles are π/2 and 0. At t=1 both are π/4. For the whole domain 2u=π.,
+12,4,g12-ch4-ex4.6-q16,en,mcq,1,176,1,angle range and denominators,1,repaired,"The denominator is positive. The entire doubled interval [−π/2,π/2] is in the principal sine range.",
+12,4,g12-ch4-ex4.6-q17,en,mcq,1,176,1,angle range and denominators,1,repaired,At x=√3 the principal difference is π/3−π/6=π/6. Strict increase of arctangent rules out another x.,
+12,4,g12-ch4-ex4.6-q18,en,mcq,1,176,1,angle range and denominators,1,repaired,"The acute angle with sine 1/√5 has cosine 2/√5, so its complement has cotangent 1/2.",
+12,4,g12-ch4-ex4.6-q19,en,mcq,1,176,1,angle range and denominators,1,repaired,"Multiplying both sides by 5 gives 3, which is admissible. The two acute angles have complementary ratios 3/5 and 4/5.",
+12,4,g12-ch4-ex4.6-q2,en,mcq,1,174,1,angle range and denominators,1,repaired,"The two principal complementary pairs sum to π, leaving π/3 after subtracting 2π/3.",
+12,4,g12-ch4-ex4.6-q20,en,mcq,1,176,1,angle range and denominators,1,repaired,"The sine and positive cosine obtained have squares summing to one and ratio x, preserving the sign of x.",
+12,4,g12-ch4-ex4.6-q3,en,mcq,1,175,1,"givens, intermediate work and conclusion",1,repaired,"Both inputs 3/5 and 12/13 belong to (0,1), so each pair sums to π/2, with opposite signs.",
+12,4,g12-ch4-ex4.6-q4,en,mcq,1,175,1,angle range and denominators,1,repaired,Sine increases on the whole allowed interval. The two boundary inputs produce x=±1.,
+12,4,g12-ch4-ex4.6-q5,en,mcq,1,175,1,angle range and denominators,1,repaired,"Sine is injective on the closed principal interval. The proposed angle is outside it for every x outside [0,π].",
+12,4,g12-ch4-ex4.6-q6,en,mcq,1,175,1,angle range and denominators,1,repaired,All positive integer powers of 1 equal 1. Thus 3−9/3=0 with nonzero divisor.,
+12,4,g12-ch4-ex4.6-q7,en,mcq,1,175,1,angle range and denominators,1,repaired,"The sum π/10+2π/5 is π/2, with both angles acute.",
+12,4,g12-ch4-ex4.6-q8,en,mcq,1,175,1,angle range and denominators,1,repaired,Adding one throughout 0≤x−1≤1 gives 1≤x≤2. Both endpoints yield admissible inputs.,
+12,4,g12-ch4-ex4.6-q9,en,mcq,1,175,1,angle range and denominators,1,repaired,"The cosine addition identity gives −sin A, consistent with the negative sign in quadrant II.",
+12,4,g12-ch4-example-4.1,en,example,1,144,1,angle range and denominators,1,repaired,"−30° lies in [−90°,90°] and its sine is −1/2.",work-numbers|work-inline
+12,4,g12-ch4-example-4.10,en,example,1,155,2,angle range and denominators,1,repaired,"In degrees −45 + 60 − 30 = −15, which equals −π/12 radians.",work-numbers|work-inline
+12,4,g12-ch4-example-4.11,en,example,1,155,2,angle range and denominators,1,repaired,"On the open principal interval cosine is positive, hence division yields x/√(1−x²). At either endpoint tangent is undefined.",work-numbers|work-inline
+12,4,g12-ch4-example-4.12,en,example,1,161,2,angle range and denominators,1,repaired,−π/2 is included for inverse cosecant and 2π/3 is included for inverse secant. Their reciprocal ratios are −1 and −2.,work-numbers|work-inline
+12,4,g12-ch4-example-4.13,en,example,1,162,1,angle range and denominators,1,repaired,"sec(5π/6)=−2/√3=−2√3/3, and the argument has magnitude above 1.",work-numbers|work-inline
+12,4,g12-ch4-example-4.14,en,example,1,162,2,angle range and denominators,1,repaired,"The adjacent/opposite ratio is 1/7, and cos²θ=1/(1+7²)=1/50 with positive cosine.",work-numbers|work-inline
+12,4,g12-ch4-example-4.15,en,example,1,162,2,angle range and denominators,1,repaired,At x=−2 the acute angle is π/3 and inverse secant gives 2π/3. Equality holds precisely for x>1 in the stated domain.,work-numbers|work-inline
+12,4,g12-ch4-example-4.16,en,example,1,168,2,angle range and denominators,1,repaired,The expression is π/2+arccos x. x=1 reaches π/2 and x=−1 reaches 3π/2.,work-numbers|work-inline
+12,4,g12-ch4-example-4.17,en,example,1,168,1,angle range and denominators,1,repaired,"The reduced angles preserve cosine 1/2, tangent −1 and secant 2. Since 3π<10<7π/2, 3π−10 is principal and has the original sine.",work-numbers|work-inline
+12,4,g12-ch4-example-4.18,en,example,1,169,5,angle range and denominators,1,repaired,"(i) π/3+π/6=π/2. (ii) 2(3/4)²−1=1/8. (iii) At a=−2,−1,0,1/2,1,2 the branches give 3/4,0,0,4/3,undefined,undefined.",work-numbers|work-inline
+12,4,g12-ch4-example-4.19,en,example,1,170,1,angle range and denominators,1,repaired,For x=−1/2 the angle is 2π/3 and the ratio is −√3. The numerator stays positive and the sign follows x on both intervals.,work-numbers|work-inline
+12,4,g12-ch4-example-4.2,en,example,1,144,1,angle range and denominators,1,repaired,"A sine of 2 would force cos² y = −3, impossible for a real y.",
+12,4,g12-ch4-example-4.20,en,example,1,170,2,angle range and denominators,1,repaired,Both acute angles have sine 3/5 and cosine 4/5. The addition formula gives (12+12)/25=24/25.,work-numbers|work-inline
+12,4,g12-ch4-example-4.21,en,example,1,171,2,angle range and denominators,1,repaired,"(i) Numerator and denominator both equal 5/6. (ii) After doubling, the sum has tangent (31/21)/(17/21)=31/17 and positive cosine.",work-numbers|work-inline
+12,4,g12-ch4-example-4.22,en,example,1,171,3,angle range and denominators,1,repaired,The supplement gives −z=xy−√((1−x²)(1−y²)). Squaring positive quantities and removing x²y² yields precisely the target.,work-inline
+12,4,g12-ch4-example-4.23,en,example,1,171,3,angle range and denominators,1,repaired,"Each summand equals the angle difference modulo π. Thus their sum has tangent tan(θn−θ1), defined iff 1+a₁aₙ≠0 once adjacent denominators exist.",
+12,4,g12-ch4-example-4.24,en,example,1,172,2,angle range and denominators,1,repaired,"At 1/√3 the left angle is π/4−π/6=π/12, the right is π/12, and all transformations on x>0 are reversible.",work-numbers|work-inline
+12,4,g12-ch4-example-4.25,en,example,1,172,2,angle range and denominators,1,repaired,"The difference 2arcsin x−π/2 is strictly increasing on [−1,1], vanishes at 1/√2 and reaches π/2 at 1.",work-numbers|work-inline
+12,4,g12-ch4-example-4.26,en,example,1,172,2,angle range and denominators,1,repaired,"The principal angle has nonnegative cosine, zero only at ±π/2. The denominator keeps the sign of x and excludes exactly zero.",work-numbers|work-inline
+12,4,g12-ch4-example-4.27,en,example,1,173,3,angle range and denominators,1,repaired,At 1/6 the product is 1/6 and the sum tangent is (5/6)/(5/6)=1. The other root −1 violates the bound.,work-numbers|work-inline
+12,4,g12-ch4-example-4.28,en,example,1,173,2,angle range and denominators,1,repaired,"For both roots uv=1/7, u+v=6/7. Then cos(sum)>0 and tan(sum)=1 within (−π,π), hence sum=π/4.",work-numbers|work-inline
+12,4,g12-ch4-example-4.29,en,example,1,173,2,angle range and denominators,1,repaired,"At ±3/4 the inner sine is ±3/5, yielding cosine 4/5. The cotangent triangle yields the same positive sine, so both signs work.",work-numbers|work-inline
+12,4,g12-ch4-example-4.3,en,example,1,144,1,angle range and denominators,1,repaired,"All three outputs lie in [−π/2,π/2] with respective sines √2/2, −√3/2 and 1/2.",work-numbers|work-inline
+12,4,g12-ch4-example-4.4,en,example,1,145,2,angle range and denominators,1,repaired,"At ±1 and ±1/√3 the inputs are −1 and 1 respectively. A smaller magnitude exceeds 1, a larger one falls below −1.",work-inline|work-numbers
+12,4,g12-ch4-example-4.5,en,example,1,149,1,angle range and denominators,1,repaired,"Cosine decreases on [0,π], so no other principal angle has cosine √3/2.",work-numbers|work-inline
+12,4,g12-ch4-example-4.6,en,example,1,150,1,angle range and denominators,1,repaired,"Cosines of 3π/4, π/3, 5π/6 are −1/√2, 1/2, −√3/2, all outputs in [0,π].",
+12,4,g12-ch4-example-4.7,en,example,1,150,2,angle range and denominators,1,repaired,"The input stays in [1/3,1] on every period. x=π contradicts the printed restriction in both editions.",work-numbers|work-inline
+12,4,g12-ch4-example-4.8,en,example,1,154,1,angle range and denominators,1,repaired,"Since cosine is 1/2 at π/3, the ratio equals √3 and the angle lies below π/2.",work-numbers|work-inline
+12,4,g12-ch4-example-4.9,en,example,1,154,1,angle range and denominators,1,repaired,−π/3 and −2π/5 are on the open principal branch. The latter differs by π from 3π/5. 2019 is a real argument.,work-inline
+12,4,g12-ch4-ex4.1-q1-i,ta,exercise,1,159,2,angle range and denominators,1,repaired,Each of the 21 multiples of π lies in the closed interval. The next zeros ±11π lie outside.,
+12,4,g12-ch4-ex4.1-q1-ii,ta,exercise,1,159,2,angle range and denominators,1,repaired,The endpoints have sine 0. Subtracting or adding 2π to −π/2 once gives the only other minima in range.,
+12,4,g12-ch4-ex4.1-q2-i,ta,exercise,1,159,2,"givens, intermediate work and conclusion",1,repaired,"At x=\dfrac\pi{14} the argument is π/2. Its change over T is ±2π, the least nonzero sine period in magnitude.",
+12,4,g12-ch4-ex4.1-q2-ii,ta,exercise,1,159,2,"givens, intermediate work and conclusion",1,repaired,"At x=\dfrac{3\pi}2 the argument is π/2. Its change over T is ±2π, the least nonzero sine period in magnitude.",
+12,4,g12-ch4-ex4.1-q2-iii,ta,exercise,1,159,2,angle range and denominators,1,repaired,"At x=-\dfrac\pi4 the argument is π/2. Its change over T is ±2π, the least nonzero sine period in magnitude.",
+12,4,g12-ch4-ex4.1-q3,ta,exercise,1,159,2,angle range and denominators,1,repaired,"The sine heights at 0, π/2, π, 3π/2 are 0, 1, 0, −1. The next zero is the excluded 6π.",
+12,4,g12-ch4-ex4.1-q4-i,ta,exercise,1,159,2,"givens, intermediate work and conclusion",1,repaired,π/3 is in the inverse sine interval and both sines are √3/2.,
+12,4,g12-ch4-ex4.1-q4-ii,ta,exercise,1,159,2,angle range and denominators,1,repaired,−π/4 is the unique principal angle with sine −1/√2.,
+12,4,g12-ch4-ex4.1-q5,ta,exercise,1,159,3,angle range and denominators,1,repaired,"u−sin u is strictly increasing from 0 on [0,π/2]. The two comparisons reverse at negative inputs by oddness.",
+12,4,g12-ch4-ex4.1-q6-i,ta,exercise,1,159,2,"givens, intermediate work and conclusion",1,repaired,"The excess of numerator over absolute denominator is (|x|−1)², zero exactly at ±1.",
+12,4,g12-ch4-ex4.1-q6-ii,ta,exercise,1,159,2,angle range and denominators,1,repaired,"The increasing linear map 2x−1 sends [0,1] onto [−1,1], excluding all exterior points.",
+12,4,g12-ch4-ex4.1-q7,ta,exercise,1,159,2,angle range and denominators,1,repaired,The sine addition gives sin(6π/9)=√3/2. The principal preimage is π/3.,
+12,4,g12-ch4-ex4.2-q1-i,ta,exercise,1,165,3,angle range and denominators,1,repaired,−6 through 5 gives 12 indices and extreme zeros ±11π/2. The next zeros ±13π/2 are too far.,
+12,4,g12-ch4-ex4.2-q1-ii,ta,exercise,1,165,3,angle range and denominators,1,repaired,"cos(±5π)=−1. Successive solutions are separated by 2π, so five gaps yield six solutions.",
+12,4,g12-ch4-ex4.2-q2,ta,exercise,1,165,2,angle range and denominators,1,repaired,"cos at ±π/6 is √3/2, and the negative angle is outside [0,π].",
+12,4,g12-ch4-ex4.2-q3,ta,exercise,1,165,3,angle range and denominators,1,repaired,"Reflecting [0,π] reverses its endpoints and the cosine sign. Injectivity gives the identity including x=±1.",
+12,4,g12-ch4-ex4.2-q4,ta,exercise,1,165,2,angle range and denominators,1,repaired,A 60° base angle in either right triangle has adjacent side 1 and hypotenuse 2. The inverse result is π/3.,
+12,4,g12-ch4-ex4.2-q5-i,ta,exercise,1,165,2,"givens, intermediate work and conclusion",1,repaired,The principal angles are 60° and 30°. Twice 60° plus 30° equals 150°.,work-numbers
+12,4,g12-ch4-ex4.2-q5-ii,ta,exercise,1,165,2,"givens, intermediate work and conclusion",1,repaired,sin(−π/2)=−1 at the lower endpoint. Adding 60° to −90° gives −30°.,
+12,4,g12-ch4-ex4.2-q5-iii,ta,exercise,1,165,3,"givens, intermediate work and conclusion",1,repaired,"1/7+1/17=24/119, strictly between zero and one. No supplementary correction is needed.",
+12,4,g12-ch4-ex4.2-q6-i,ta,exercise,1,165,3,"givens, intermediate work and conclusion",1,repaired,"u=|x|≥0 must lie in [−1,5]∩[−3,5], hence 0≤u≤5. Both endpoints ±5 give valid arguments.",
+12,4,g12-ch4-ex4.2-q6-ii,ta,exercise,1,165,2,"givens, intermediate work and conclusion",1,repaired,"The sum exists exactly on [−1,1]∩[−1,1]. Its constant value there does not define either term outside the domain.",
+12,4,g12-ch4-ex4.2-q7,ta,exercise,1,165,3,angle range and denominators,1,repaired,"Cosine maps (π/2,π) bijectively to (−1,0). The affine inverse maps that interval to (0,1/3).",
+12,4,g12-ch4-ex4.2-q8-i,ta,exercise,1,165,2,"givens, intermediate work and conclusion",1,repaired,Acute complementary angles have sum π/2 and outer cosine 0.,
+12,4,g12-ch4-ex4.2-q8-ii,ta,exercise,1,165,3,"givens, intermediate work and conclusion",1,repaired,The two principal angles are 120° and 135°. Their unrestricted sum 255° equals 17π/12.,
+12,4,g12-ch4-ex4.3-q1-i,ta,exercise,1,170,2,"givens, intermediate work and conclusion",1,repaired,"9−x²=(3−x)(3+x) is nonnegative precisely on [−3,3]. Both endpoints map to arctan 0.",
+12,4,g12-ch4-ex4.3-q1-ii,ta,exercise,1,170,2,angle range and denominators,1,repaired,"1−x² may be arbitrarily negative. The whole interval (−∞,1] still lies within the real arctangent domain.",
+12,4,g12-ch4-ex4.3-q2-i,ta,exercise,1,170,2,"givens, intermediate work and conclusion",1,repaired,"tan(π/4)=1=tan(5π/4), with π/4 strictly inside the open principal branch.",
+12,4,g12-ch4-ex4.3-q2-ii,ta,exercise,1,170,2,angle range and denominators,1,repaired,"−π/6 belongs to (−π/2,π/2), so no period adjustment is possible.",
+12,4,g12-ch4-ex4.3-q3-i,ta,exercise,1,171,2,"givens, intermediate work and conclusion",1,repaired,"The input 7π/4 is positive and finite, giving an acute angle with tangent precisely 7π/4.",
+12,4,g12-ch4-ex4.3-q3-ii,ta,exercise,1,171,2,"givens, intermediate work and conclusion",1,repaired,Tangent is bijective on its open principal interval. A finite input of 1947 gives an interior preimage.,
+12,4,g12-ch4-ex4.3-q3-iii,ta,exercise,1,171,2,angle range and denominators,1,repaired,Tangent is bijective on its open principal interval. A finite input of -0.2021 gives an interior preimage.,
+12,4,g12-ch4-ex4.3-q4-i,ta,exercise,1,171,2,"givens, intermediate work and conclusion",1,repaired,The difference 60°−(−30°) gives a cosine of zero. Infinity in the printed key cannot be a real tangent value.,
+12,4,g12-ch4-ex4.3-q4-ii,ta,exercise,1,171,3,angle range and denominators,1,repaired,"tan A=1/2<3/4=tan B, hence sin(A−B)<0. The determinant of the unit directions gives −2/(5√5).",
+12,4,g12-ch4-ex4.3-q4-iii,ta,exercise,1,171,3,angle range and denominators,1,repaired,"The unit vectors (3/5,4/5) and (4/5,3/5) have dot product 24/25.",
+12,4,g12-ch4-ex4.4-q1-i,ta,exercise,1,178,2,"givens, intermediate work and conclusion",1,repaired,"cos(π/6)=√3/2, so sec(π/6)=2/√3 and π/6 lies in the first quadrant.",
+12,4,g12-ch4-ex4.4-q1-ii,ta,exercise,1,178,2,"givens, intermediate work and conclusion",1,repaired,"The quotient (√3/2)/(1/2)=√3 at π/6 and cot is strictly decreasing on (0,π).",
+12,4,g12-ch4-ex4.4-q1-iii,ta,exercise,1,178,2,"givens, intermediate work and conclusion",1,repaired,"−π/4 is in the negative principal interval, with sine −1/√2 and cosecant −√2.",
+12,4,g12-ch4-ex4.4-q2-i,ta,exercise,1,178,3,"givens, intermediate work and conclusion",1,repaired,The principal angles 60° and 120° have tangent √3 and secant −2 respectively. The difference is −60°.,
+12,4,g12-ch4-ex4.4-q2-ii,ta,exercise,1,178,3,"givens, intermediate work and conclusion",1,repaired,"Since 0<1/2<1/√3, arctan(1/2)−π/6 is strictly between −π/6 and 0. The denominator 2√3+1 is positive.",
+12,4,g12-ch4-ex4.4-q2-iii,ta,exercise,1,178,3,"givens, intermediate work and conclusion",1,repaired,45°−60°−135°=−150°. All three individual values satisfy the textbook branches.,
+12,4,g12-ch4-ex4.5-q1-i,ta,exercise,1,191,2,"givens, intermediate work and conclusion",1,repaired,"The inner cosine is −1, an allowed endpoint. Its principal sine preimage is −π/2.",
+12,4,g12-ch4-ex4.5-q1-ii,ta,exercise,1,191,2,"givens, intermediate work and conclusion",1,repaired,"Subtracting a full negative turn leaves −π/2, whose sine is −1. The principal tangent preimage is −π/4.",
+12,4,g12-ch4-ex4.5-q1-iii,ta,exercise,1,191,2,angle range and denominators,1,repaired,"3π/2<5<2π implies −π/2<5−2π<0, with the same sine by periodicity.",
+12,4,g12-ch4-ex4.5-q10,ta,exercise,1,192,3,angle range and denominators,1,repaired,"N−3xD=2x(2x−1)(2x+1). All three roots give D>0, hence |S|<π/2 within its possible range, proving sufficiency.",
+12,4,g12-ch4-ex4.5-q2-i,ta,exercise,1,191,3,geometric hypotheses,1,repaired,"The upper unit semicircle has height √(1−(1−x)²). At x=0,1,2 the heights are 0,1,0.",
+12,4,g12-ch4-ex4.5-q2-ii,ta,exercise,1,191,2,geometric hypotheses,1,repaired,1+tan²θ=sec²θ gives the positive reciprocal on the principal interval. At x=1/3 the result is 1.,
+12,4,g12-ch4-ex4.5-q2-iii,ta,exercise,1,191,3,geometric hypotheses,1,repaired,"On the interior cosine is positive. At x=−1/2 the tangent is 0, at either boundary cosine is 0 and tangent is undefined.",
+12,4,g12-ch4-ex4.5-q3-i,ta,exercise,1,191,2,"givens, intermediate work and conclusion",1,repaired,"At the inner angle π/3, cosine is 1/2. The principal inverse sine is π/6.",
+12,4,g12-ch4-ex4.5-q3-ii,ta,exercise,1,191,2,"givens, intermediate work and conclusion",1,repaired,"The complementary 3-4-5 triangle angles have sum π/2, whose cotangent is 0/1.",
+12,4,g12-ch4-ex4.5-q3-iii,ta,exercise,1,191,3,angle range and denominators,1,repaired,The sum tangent numerator is 17/12 and the denominator is 1/2. Their quotient is 17/6.,
+12,4,g12-ch4-ex4.5-q4-i,ta,exercise,1,191,3,"givens, intermediate work and conclusion",1,repaired,"The angles sum to less than π/2. Their sum tangent is (48+77)/(264−14)=1/2, uniquely fixing the angle.",
+12,4,g12-ch4-ex4.5-q4-ii,ta,exercise,1,191,3,angle range and denominators,1,repaired,"For A−B, sine is 16/65 and cosine is (48+15)/65=63/65>0. This is the principal angle.",
 12,4,g12-ch4-ex4.5-q5,ta,exercise,1,191,1,angle range and denominators,1,excluded,Source assessment hold in en/ta,assessment-hold|no-overlay
-12,4,g12-ch4-ex4.5-q6,ta,exercise,1,191,5,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q7,ta,exercise,1,191,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q8,ta,exercise,1,191,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q9-i,ta,exercise,1,192,3,equivalence and substitution,1,blocked,Reasoning and translation review open,guidance-numbers|work-numbers
-12,4,g12-ch4-ex4.5-q9-ii,ta,exercise,1,192,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q9-iii,ta,exercise,1,192,3,equivalence and substitution,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.5-q9-iv,ta,exercise,1,192,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q1,ta,mcq,1,192,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q10,ta,mcq,1,193,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q11,ta,mcq,1,193,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q12,ta,mcq,1,193,1,geometric hypotheses,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q13,ta,mcq,1,193,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q14,ta,mcq,1,193,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q15,ta,mcq,1,193,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q16,ta,mcq,1,193,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q17,ta,mcq,1,193,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q18,ta,mcq,1,193,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q19,ta,mcq,1,194,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q2,ta,mcq,1,192,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q20,ta,mcq,1,194,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q3,ta,mcq,1,192,1,"givens, intermediate work and conclusion",1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q4,ta,mcq,1,192,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q5,ta,mcq,1,192,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q6,ta,mcq,1,192,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q7,ta,mcq,1,192,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q8,ta,mcq,1,192,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-ex4.6-q9,ta,mcq,1,193,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-example-4.1,ta,example,1,158,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.10,ta,example,1,170,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.11,ta,example,1,170,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.12,ta,example,1,177,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.13,ta,example,1,177,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.14,ta,example,1,178,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.15,ta,example,1,178,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.16,ta,example,1,185,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.17,ta,example,1,185,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.18,ta,example,1,186,5,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.19,ta,example,1,187,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.2,ta,example,1,158,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-example-4.20,ta,example,1,187,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.21,ta,example,1,187,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.22,ta,example,1,188,3,angle range and denominators,1,blocked,Reasoning and translation review open,work-inline
-12,4,g12-ch4-example-4.23,ta,example,1,188,3,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-example-4.24,ta,example,1,189,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.25,ta,example,1,189,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.26,ta,example,1,189,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.27,ta,example,1,190,3,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.28,ta,example,1,190,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.29,ta,example,1,190,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.3,ta,example,1,158,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.4,ta,example,1,159,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-inline|work-numbers
-12,4,g12-ch4-example-4.5,ta,example,1,164,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.6,ta,example,1,164,1,angle range and denominators,1,blocked,Reasoning and translation review open,
-12,4,g12-ch4-example-4.7,ta,example,1,164,2,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.8,ta,example,1,169,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-numbers|work-inline
-12,4,g12-ch4-example-4.9,ta,example,1,169,1,angle range and denominators,1,blocked,Reasoning and translation review open,work-inline
+12,4,g12-ch4-ex4.5-q6,ta,exercise,1,191,5,angle range and denominators,1,repaired,Each cosine factor is strictly positive. Dividing sin π=0 by their product gives x+y+z−xyz=0 without a sum-tangent restriction.,
+12,4,g12-ch4-ex4.5-q7,ta,exercise,1,191,3,angle range and denominators,1,repaired,|A|<π/6 implies |3A|<π/2 and |2A|<π/3. Both compositions return the actual angles without a period correction.,
+12,4,g12-ch4-ex4.5-q8,ta,exercise,1,191,3,angle range and denominators,1,repaired,"Since x²+y²>0, the sign of cos S agrees with y(x+y). Within (−π,π), tangent 1 gives π/4 or −3π/4. At x=−2,y=1 the latter applies.",
+12,4,g12-ch4-ex4.5-q9-i,ta,exercise,1,192,3,equivalence and substitution,1,repaired,For x=13 the two sines are the ratios of complementary acute angles in a 5-12-13 triangle. The negative root gives −π/2.,guidance-numbers|work-numbers
+12,4,g12-ch4-ex4.5-q9-ii,ta,exercise,1,192,3,angle range and denominators,1,repaired,"A−B is principal, so arctan((a−b)/(1+ab))=A−B even when a≤b. Doubling recovers the original equation.",
+12,4,g12-ch4-ex4.5-q9-iii,ta,exercise,1,192,3,equivalence and substitution,1,repaired,"At all x=π/4+kπ, sine and cosine coincide and are nonzero. Equal tangents imply equality because both angles are principal.",
+12,4,g12-ch4-ex4.5-q9-iv,ta,exercise,1,192,3,angle range and denominators,1,repaired,At √3 the tangent difference is 2/(4+2√3)=2−√3=tan(π/12). The difference is acute and the second algebraic root is negative.,
+12,4,g12-ch4-ex4.6-q1,ta,mcq,1,192,1,angle range and denominators,1,repaired,Cosine equals sin A. The endpoints give the permitted outputs π/2 and −π/2 respectively.,
+12,4,g12-ch4-ex4.6-q10,ta,mcq,1,193,1,angle range and denominators,1,repaired,"Since tan S=1/2 and 0<S<π/2, sin 2S=4/5, cos 2S=3/5 and tan 2S=4/3. Only options 1 and 4 agree.",
+12,4,g12-ch4-ex4.6-q11,ta,mcq,1,193,1,angle range and denominators,1,repaired,The input equals −1 at both ±√2 and 1 at both ±2. Symmetry in x excludes one-sided choices.,
+12,4,g12-ch4-ex4.6-q12,ta,mcq,1,193,1,geometric hypotheses,1,repaired,"The numerator and denominator are both 5/6. Only π/4 in the acute interval has tangent 1, so the third angle is 3π/4.",
+12,4,g12-ch4-ex4.6-q13,ta,mcq,1,193,1,angle range and denominators,1,repaired,"At 4 the angles are π/2 and π/3. Substitution into the four option polynomials gives 6, 0, 8, 14 respectively.",
+12,4,g12-ch4-ex4.6-q14,ta,mcq,1,193,1,"givens, intermediate work and conclusion",1,repaired,"The complement lies in [0,π] and has cosine t even at t=±1. No restriction on 2x is needed.",
+12,4,g12-ch4-ex4.6-q15,ta,mcq,1,193,1,angle range and denominators,1,repaired,At t=0 the angles are π/2 and 0. At t=1 both are π/4. For the whole domain 2u=π.,
+12,4,g12-ch4-ex4.6-q16,ta,mcq,1,193,1,angle range and denominators,1,repaired,"The denominator is positive. The entire doubled interval [−π/2,π/2] is in the principal sine range.",
+12,4,g12-ch4-ex4.6-q17,ta,mcq,1,193,1,angle range and denominators,1,repaired,At x=√3 the principal difference is π/3−π/6=π/6. Strict increase of arctangent rules out another x.,
+12,4,g12-ch4-ex4.6-q18,ta,mcq,1,193,1,angle range and denominators,1,repaired,"The acute angle with sine 1/√5 has cosine 2/√5, so its complement has cotangent 1/2.",
+12,4,g12-ch4-ex4.6-q19,ta,mcq,1,194,1,angle range and denominators,1,repaired,"Multiplying both sides by 5 gives 3, which is admissible. The two acute angles have complementary ratios 3/5 and 4/5.",
+12,4,g12-ch4-ex4.6-q2,ta,mcq,1,192,1,angle range and denominators,1,repaired,"The two principal complementary pairs sum to π, leaving π/3 after subtracting 2π/3.",
+12,4,g12-ch4-ex4.6-q20,ta,mcq,1,194,1,angle range and denominators,1,repaired,"The sine and positive cosine obtained have squares summing to one and ratio x, preserving the sign of x.",
+12,4,g12-ch4-ex4.6-q3,ta,mcq,1,192,1,"givens, intermediate work and conclusion",1,repaired,"Both inputs 3/5 and 12/13 belong to (0,1), so each pair sums to π/2, with opposite signs.",
+12,4,g12-ch4-ex4.6-q4,ta,mcq,1,192,1,angle range and denominators,1,repaired,Sine increases on the whole allowed interval. The two boundary inputs produce x=±1.,
+12,4,g12-ch4-ex4.6-q5,ta,mcq,1,192,1,angle range and denominators,1,repaired,"Sine is injective on the closed principal interval. The proposed angle is outside it for every x outside [0,π].",
+12,4,g12-ch4-ex4.6-q6,ta,mcq,1,192,1,angle range and denominators,1,repaired,All positive integer powers of 1 equal 1. Thus 3−9/3=0 with nonzero divisor.,
+12,4,g12-ch4-ex4.6-q7,ta,mcq,1,192,1,angle range and denominators,1,repaired,"The sum π/10+2π/5 is π/2, with both angles acute.",
+12,4,g12-ch4-ex4.6-q8,ta,mcq,1,192,1,angle range and denominators,1,repaired,Adding one throughout 0≤x−1≤1 gives 1≤x≤2. Both endpoints yield admissible inputs.,
+12,4,g12-ch4-ex4.6-q9,ta,mcq,1,193,1,angle range and denominators,1,repaired,"The cosine addition identity gives −sin A, consistent with the negative sign in quadrant II.",
+12,4,g12-ch4-example-4.1,ta,example,1,158,1,angle range and denominators,1,repaired,"−30° lies in [−90°,90°] and its sine is −1/2.",work-numbers|work-inline
+12,4,g12-ch4-example-4.10,ta,example,1,170,2,angle range and denominators,1,repaired,"In degrees −45 + 60 − 30 = −15, which equals −π/12 radians.",work-numbers|work-inline
+12,4,g12-ch4-example-4.11,ta,example,1,170,2,angle range and denominators,1,repaired,"On the open principal interval cosine is positive, hence division yields x/√(1−x²). At either endpoint tangent is undefined.",work-numbers|work-inline
+12,4,g12-ch4-example-4.12,ta,example,1,177,2,angle range and denominators,1,repaired,−π/2 is included for inverse cosecant and 2π/3 is included for inverse secant. Their reciprocal ratios are −1 and −2.,work-numbers|work-inline
+12,4,g12-ch4-example-4.13,ta,example,1,177,1,angle range and denominators,1,repaired,"sec(5π/6)=−2/√3=−2√3/3, and the argument has magnitude above 1.",work-numbers|work-inline
+12,4,g12-ch4-example-4.14,ta,example,1,178,2,angle range and denominators,1,repaired,"The adjacent/opposite ratio is 1/7, and cos²θ=1/(1+7²)=1/50 with positive cosine.",work-numbers|work-inline
+12,4,g12-ch4-example-4.15,ta,example,1,178,2,angle range and denominators,1,repaired,At x=−2 the acute angle is π/3 and inverse secant gives 2π/3. Equality holds precisely for x>1 in the stated domain.,work-numbers|work-inline
+12,4,g12-ch4-example-4.16,ta,example,1,185,2,angle range and denominators,1,repaired,The expression is π/2+arccos x. x=1 reaches π/2 and x=−1 reaches 3π/2.,work-numbers|work-inline
+12,4,g12-ch4-example-4.17,ta,example,1,185,1,angle range and denominators,1,repaired,"The reduced angles preserve cosine 1/2, tangent −1 and secant 2. Since 3π<10<7π/2, 3π−10 is principal and has the original sine.",work-numbers|work-inline
+12,4,g12-ch4-example-4.18,ta,example,1,186,5,angle range and denominators,1,repaired,"(i) π/3+π/6=π/2. (ii) 2(3/4)²−1=1/8. (iii) At a=−2,−1,0,1/2,1,2 the branches give 3/4,0,0,4/3,undefined,undefined.",work-numbers|work-inline
+12,4,g12-ch4-example-4.19,ta,example,1,187,1,angle range and denominators,1,repaired,For x=−1/2 the angle is 2π/3 and the ratio is −√3. The numerator stays positive and the sign follows x on both intervals.,work-numbers|work-inline
+12,4,g12-ch4-example-4.2,ta,example,1,158,1,angle range and denominators,1,repaired,"A sine of 2 would force cos² y = −3, impossible for a real y.",
+12,4,g12-ch4-example-4.20,ta,example,1,187,2,angle range and denominators,1,repaired,Both acute angles have sine 3/5 and cosine 4/5. The addition formula gives (12+12)/25=24/25.,work-numbers|work-inline
+12,4,g12-ch4-example-4.21,ta,example,1,187,2,angle range and denominators,1,repaired,"(i) Numerator and denominator both equal 5/6. (ii) After doubling, the sum has tangent (31/21)/(17/21)=31/17 and positive cosine.",work-numbers|work-inline
+12,4,g12-ch4-example-4.22,ta,example,1,188,3,angle range and denominators,1,repaired,The supplement gives −z=xy−√((1−x²)(1−y²)). Squaring positive quantities and removing x²y² yields precisely the target.,work-inline
+12,4,g12-ch4-example-4.23,ta,example,1,188,3,angle range and denominators,1,repaired,"Each summand equals the angle difference modulo π. Thus their sum has tangent tan(θn−θ1), defined iff 1+a₁aₙ≠0 once adjacent denominators exist.",
+12,4,g12-ch4-example-4.24,ta,example,1,189,2,angle range and denominators,1,repaired,"At 1/√3 the left angle is π/4−π/6=π/12, the right is π/12, and all transformations on x>0 are reversible.",work-numbers|work-inline
+12,4,g12-ch4-example-4.25,ta,example,1,189,2,angle range and denominators,1,repaired,"The difference 2arcsin x−π/2 is strictly increasing on [−1,1], vanishes at 1/√2 and reaches π/2 at 1.",work-numbers|work-inline
+12,4,g12-ch4-example-4.26,ta,example,1,189,2,angle range and denominators,1,repaired,"The principal angle has nonnegative cosine, zero only at ±π/2. The denominator keeps the sign of x and excludes exactly zero.",work-numbers|work-inline
+12,4,g12-ch4-example-4.27,ta,example,1,190,3,angle range and denominators,1,repaired,At 1/6 the product is 1/6 and the sum tangent is (5/6)/(5/6)=1. The other root −1 violates the bound.,work-numbers|work-inline
+12,4,g12-ch4-example-4.28,ta,example,1,190,2,angle range and denominators,1,repaired,"For both roots uv=1/7, u+v=6/7. Then cos(sum)>0 and tan(sum)=1 within (−π,π), hence sum=π/4.",work-numbers|work-inline
+12,4,g12-ch4-example-4.29,ta,example,1,190,2,angle range and denominators,1,repaired,"At ±3/4 the inner sine is ±3/5, yielding cosine 4/5. The cotangent triangle yields the same positive sine, so both signs work.",work-numbers|work-inline
+12,4,g12-ch4-example-4.3,ta,example,1,158,1,angle range and denominators,1,repaired,"All three outputs lie in [−π/2,π/2] with respective sines √2/2, −√3/2 and 1/2.",work-numbers|work-inline
+12,4,g12-ch4-example-4.4,ta,example,1,159,2,angle range and denominators,1,repaired,"At ±1 and ±1/√3 the inputs are −1 and 1 respectively. A smaller magnitude exceeds 1, a larger one falls below −1.",work-inline|work-numbers
+12,4,g12-ch4-example-4.5,ta,example,1,164,1,angle range and denominators,1,repaired,"Cosine decreases on [0,π], so no other principal angle has cosine √3/2.",work-numbers|work-inline
+12,4,g12-ch4-example-4.6,ta,example,1,164,1,angle range and denominators,1,repaired,"Cosines of 3π/4, π/3, 5π/6 are −1/√2, 1/2, −√3/2, all outputs in [0,π].",
+12,4,g12-ch4-example-4.7,ta,example,1,164,2,angle range and denominators,1,repaired,"The input stays in [1/3,1] on every period. x=π contradicts the printed restriction in both editions.",work-numbers|work-inline
+12,4,g12-ch4-example-4.8,ta,example,1,169,1,angle range and denominators,1,repaired,"Since cosine is 1/2 at π/3, the ratio equals √3 and the angle lies below π/2.",work-numbers|work-inline
+12,4,g12-ch4-example-4.9,ta,example,1,169,1,angle range and denominators,1,repaired,−π/3 and −2π/5 are on the open principal branch. The latter differs by π from 3π/5. 2019 is a real argument.,work-inline
 12,5,g12-ch5-ex5.1-q1,en,exercise,1,190,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.1-q10,en,exercise,1,190,2,geometric hypotheses,1,blocked,Reasoning and translation review open,
 12,5,g12-ch5-ex5.1-q11-i,en,exercise,1,190,2,geometric hypotheses,1,blocked,Reasoning and translation review open,

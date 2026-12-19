@@ -10,10 +10,12 @@ import re
 
 from content import block
 from . import rasipuram_equations, rasipuram_mcq3
+from . import rasipuram_trigonometry, rasipuram_mcq4
 
 
 CHAPTERS = {
     3: (rasipuram_equations, rasipuram_mcq3),
+    4: (rasipuram_trigonometry, rasipuram_mcq4),
 }
 
 

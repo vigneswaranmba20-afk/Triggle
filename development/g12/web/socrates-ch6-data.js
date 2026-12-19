@@ -31596,9 +31596,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.2-q4": {
     "diagram": null,
     "planEn": "Use a standard cosine value in the interval from zero to pi.",
-    "checkEn": "The inverse cosine of a positive number is acute. An angle of sixty degrees has horizontal unit-circle coordinate one half.",
+    "checkEn": "Since «0<\\dfrac12<1», the principal angle is acute. At «\\dfrac\\pi3» the horizontal coordinate on the unit circle is «\\dfrac12».",
     "planTa": "பூச்சியம் முதல் பை வரையிலான இடைவெளியில் ஒரு சிறப்புக் கொசைன் மதிப்பைப் பயன்படுத்துக.",
-    "checkTa": "நேர்ம எண்ணின் நேர்மாறு கொசைன் ஒரு குறுங்கோணம். அலகு வட்டத்தில் அறுபது பாகைக் கோணத்தின் கிடைமட்ட ஆயத்தொலைவு ஓர் அரை.",
+    "checkTa": "«0<\\dfrac12<1» என்பதால் முதன்மைக் கோணம் குறுங்கோணம். «\\dfrac\\pi3» கோணத்தில் அலகு வட்டத்தின் கிடைமட்ட ஆயம் «\\dfrac12».",
     "steps": [
       {
         "m": 1,
@@ -34498,9 +34498,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q1-iii": {
     "diagram": null,
     "planEn": "Subtract a full turn in radians. The angle «5-2\\pi» is already in the principal sine interval.",
-    "checkEn": "Because «\\dfrac{3\\pi}{2}<5<2\\pi», the reduced angle lies between «-\\dfrac\\pi2» and 0. There is only one angle in the principal interval with this sine.",
+    "checkEn": "Add back the removed turn. «(5-2\\pi)+2\\pi=5» gives the same sine. The negative result agrees with the sign of sine in the fourth quadrant.",
     "planTa": "ரேடியனில் ஒரு முழுச் சுற்றைக் கழிக்கவும். «5-2\\pi» ஏற்கெனவே சைனின் முதன்மை இடைவெளியில் உள்ளது.",
-    "checkTa": "«\\dfrac{3\\pi}{2}<5<2\\pi» என்பதால் குறைத்த கோணம் «-\\dfrac\\pi2»-க்கும் 0-க்கும் இடையில் உள்ளது. இச்சைன் மதிப்புடைய கோணம் முதன்மை இடைவெளியில் ஒன்றே.",
+    "checkTa": "நீக்கிய முழுச் சுற்றை மீண்டும் கூட்டுக. «(5-2\\pi)+2\\pi=5» என்பதால் அதே சைன் கிடைக்கும். எதிர்ம விடை நான்காம் கால்பகுதியில் சைனின் குறியுடன் பொருந்துகிறது.",
     "steps": [
       {
         "m": 1,
@@ -34523,10 +34523,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-ex4.5-q10": {
     "diagram": null,
-    "planEn": "Let «S» be the left-hand sum. Equality with an inverse tangent requires that «S» lie in the principal interval. The tangent sum has numerator and denominator",
-    "checkEn": "At all three candidates «D>0», so the cosine of «S» is positive. The sum «S» is strictly between «-\\dfrac{3\\pi}2» and «\\dfrac{3\\pi}2». Its positive cosine puts it in the principal tangent interval, proving that all candidates satisfy the original equality.",
-    "planTa": "இடப்பக்கக் கூடுதலை «S» என்க. நேர்மாறு தொடுகோட்டுக்குச் சமமாக இருக்க «S» முதன்மை இடைவெளியில் அமைய வேண்டும். தொடுகோட்டுக் கூட்டின் தொகுதியும் பகுதியும்",
-    "checkTa": "கிடைத்த மூன்று மதிப்புகளிலும் «D>0». எனவே «S»-ன் கொசைன் மிகையெண். கூட்டுக் கோணம் «S» என்பது «-\\dfrac{3\\pi}2», «\\dfrac{3\\pi}2» ஆகியவற்றுக்கு இடையில் உள்ளது. அதன் மிகையெண் கொசைனால் தொடுகோட்டின் முதன்மை இடைவெளியில் அமைகிறது. ஆகவே மூன்று மதிப்புகளும் கொடுத்த சமன்பாட்டை நிறைவு செய்கின்றன.",
+    "planEn": "Let «S» denote the sum on the left. Compare tangents where defined, then test the principal interval to distinguish angles with equal tangents.",
+    "checkEn": "At zero the two outer terms cancel. Negating «x» negates both sides, so the roots «\\pm\\dfrac12» must occur together.",
+    "planTa": "இடப்பக்கக் கூடுதல் «S» என்க. டேன்ஜென்ட் வரையறுக்கப்பட்டால் அதன் மதிப்புகளை ஒப்பிடுக. பின் ஒரே டேன்ஜென்ட் மதிப்புள்ள கோணங்களை வேறுபடுத்த முதன்மை இடைவெளியைச் சோதிக்க.",
+    "checkTa": "பூச்சியத்தில் இரு ஓர உறுப்புகளும் ஒன்றையொன்று நீக்கும். «x»-இன் குறியை மாற்றினால் இருபுறமும் குறி மாறும். ஆகவே «\\pm\\dfrac12» இரண்டும் சோடி மூலங்களாக வரும்.",
     "steps": [
       {
         "m": 1,
@@ -34566,9 +34566,9 @@ window.SocratesGrade12 = {
       "detailedStep": 1
     },
     "planEn": "Express the value in terms of «x». Let «u=1-x». The reference triangle has horizontal leg «|u|» and hypotenuse 1. The other leg follows from Pythagoras.",
-    "checkEn": "The real inverse cosine requires «-1\\le u\\le1» and returns an angle in «[0,\\pi]». Sine is nonnegative there, even if the horizontal coordinate is negative. At either endpoint the triangle degenerates and the sine equals zero.",
+    "checkEn": "At «x=1» the angle is «\\cos^{-1}0=\\dfrac\\pi2», so its sine is «1». The formula gives «\\sqrt{1(2-1)}=1». At «x=0,2» both give zero.",
     "planTa": "கொடுத்த கோவையின் மதிப்பை «x»-ன் சார்பில் காண்போம். «u=1-x» என்க. மேற்கோள் முக்கோணத்தின் கிடைமட்டப் பக்கம் «|u|», கர்ணம் 1. மற்ற பக்கத்தைப் பித்தகோரஸ் தேற்றத்தால் காண்க.",
-    "checkTa": "மெய் நேர்மாறு கொசைனுக்கு «-1\\le u\\le1» தேவை, அதன் கோணம் «[0,\\pi]»-இல் உள்ளது. கிடைமட்ட ஆயம் குறையெண்ணானாலும் சைன் குறையெண்ணல்ல. இரு எல்லைகளிலும் முக்கோணம் சுருங்கிச் சைன் பூச்சியமாகிறது.",
+    "checkTa": "«x=1» எனில் கோணம் «\\cos^{-1}0=\\dfrac\\pi2». அதன் சைன் «1». சூத்திரமும் «\\sqrt{1(2-1)}=1» தருகிறது. «x=0,2» எனில் இரண்டிலும் பூச்சியம் கிடைக்கும்.",
     "steps": [
       {
         "m": 1,
@@ -34606,9 +34606,9 @@ window.SocratesGrade12 = {
       "detailedStep": 1
     },
     "planEn": "Express the value in terms of «x». Let «u=3x-1». Use a reference triangle with adjacent leg 1 and opposite leg «|u|». Its hypotenuse is «\\sqrt{1+u^2}».",
-    "checkEn": "Inverse tangent lies strictly between «-\\dfrac\\pi2» and «\\dfrac\\pi2». Its cosine is positive for both signs of «u». If «u=0», the formula gives 1 directly.",
+    "checkEn": "Test a negative tangent. At «x=0» the angle is «-\\dfrac\\pi4». Its cosine «\\dfrac1{\\sqrt2}» agrees with «\\dfrac1{\\sqrt{1+(-1)^2}}».",
     "planTa": "கொடுத்த கோவையின் மதிப்பை «x»-ன் சார்பில் காண்போம். «u=3x-1» என்க. மேற்கோள் முக்கோணத்தின் அடுத்த பக்கம் 1, எதிர்ப்பக்கம் «|u|». அதன் கர்ணம் «\\sqrt{1+u^2}».",
-    "checkTa": "நேர்மாறு தொடுகோட்டுக் கோணம் «-\\dfrac\\pi2», «\\dfrac\\pi2» ஆகியவற்றுக்கு இடையில் உள்ளது. «u»-ன் இரு குறிகளுக்கும் அதன் கொசைன் நேர்மம். «u=0» எனில் சூத்திரம் நேரடியாக 1 தருகிறது.",
+    "checkTa": "எதிர்மத் தொடுகோட்டு மதிப்பைச் சோதிக்க. «x=0» எனில் கோணம் «-\\dfrac\\pi4». அதன் கொசைன் «\\dfrac1{\\sqrt2}» என்பது «\\dfrac1{\\sqrt{1+(-1)^2}}» உடன் பொருந்துகிறது.",
     "steps": [
       {
         "m": 1,
@@ -34637,9 +34637,9 @@ window.SocratesGrade12 = {
       "detailedStep": 1
     },
     "planEn": "Express the value in terms of «x». Let «u=x+\\dfrac12». The reference triangle has opposite leg «|u|», hypotenuse 1, and adjacent leg «\\sqrt{1-u^2}».",
-    "checkEn": "On the principal sine interval the cosine is nonnegative. Its zero endpoints cannot be used in the tangent ratio. Hence «-1<u<1», and the numerator retains the sign of «u».",
+    "checkEn": "At «x=0» the inner angle is «\\dfrac\\pi6» and the ratio is «\\dfrac{\\frac12}{\\frac{\\sqrt3}2}=\\dfrac1{\\sqrt3}». At either excluded endpoint the cosine would be zero.",
     "planTa": "கொடுத்த கோவையின் மதிப்பை «x»-ன் சார்பில் காண்போம். «u=x+\\dfrac12» என்க. மேற்கோள் முக்கோணத்தின் எதிர்ப்பக்கம் «|u|», கர்ணம் 1, அடுத்த பக்கம் «\\sqrt{1-u^2}».",
-    "checkTa": "சைனின் முதன்மை இடைவெளியில் கொசைன் குறையெண்ணல்ல. கொசைன் பூச்சியமாகும் முனைகளைத் தொடுகோட்டு விகிதத்தில் பயன்படுத்த முடியாது. எனவே «-1<u<1», தொகுதி «u»-ன் குறியைக் கொண்டுள்ளது.",
+    "checkTa": "«x=0» எனில் உட்கோணம் «\\dfrac\\pi6». விகிதம் «\\dfrac{\\frac12}{\\frac{\\sqrt3}2}=\\dfrac1{\\sqrt3}». நீக்கப்பட்ட இரு முனைகளிலும் கொசைன் பூச்சியமாகும்.",
     "steps": [
       {
         "m": 1,
@@ -34672,9 +34672,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q3-i": {
     "diagram": null,
     "planEn": "The innermost inverse sine returns «\\dfrac\\pi3». Its cosine is «\\dfrac12».",
-    "checkEn": "Both «\\dfrac\\pi3» and «\\dfrac\\pi6» lie within the principal sine interval. Evaluate from the innermost expression outward.",
+    "checkEn": "Apply sine to the proposed outer angle. «\\sin\\dfrac\\pi6=\\dfrac12=\\cos\\dfrac\\pi3», which matches the middle expression.",
     "planTa": "உள்ளேயுள்ள நேர்மாறு சைன் «\\dfrac\\pi3» தருகிறது. அதன் கொசைன் «\\dfrac12».",
-    "checkTa": "«\\dfrac\\pi3», «\\dfrac\\pi6» இரண்டும் சைனின் முதன்மை இடைவெளிக்குள் உள்ளன. உட்கோவையிலிருந்து வெளிப்புறமாக மதிப்பிடுக.",
+    "checkTa": "கிடைத்த வெளிக்கோணத்தின் சைனைக் காண்க. «\\sin\\dfrac\\pi6=\\dfrac12=\\cos\\dfrac\\pi3» என்பது நடுவிலுள்ள கோவையுடன் பொருந்துகிறது.",
     "steps": [
       {
         "m": 1,
@@ -34698,9 +34698,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q3-ii": {
     "diagram": null,
     "planEn": "Let «A=\\sin^{-1}\\dfrac35» and «B=\\sin^{-1}\\dfrac45». They are acute, and «\\cos A=\\dfrac45=\\sin B».",
-    "checkEn": "Among acute angles the sine value identifies the angle uniquely. So «B» is the complement of «A». Cotangent at «\\dfrac\\pi2» is defined because sine is 1.",
+    "checkEn": "Check by addition. «\\cos(A+B)=\\dfrac{4\\cdot3-3\\cdot4}{25}=0» and «\\sin(A+B)=\\dfrac{9+16}{25}=1», so their quotient is zero.",
     "planTa": "«A=\\sin^{-1}\\dfrac35», «B=\\sin^{-1}\\dfrac45» என்க. இவை குறுங்கோணங்கள், «\\cos A=\\dfrac45=\\sin B».",
-    "checkTa": "குறுங்கோணத்தில் சைன் மதிப்பு கோணத்தைத் தனித்துத் தீர்மானிக்கிறது. எனவே «B» என்பது «A»-ன் நிரப்புக் கோணம். «\\dfrac\\pi2»-இல் சைன் 1 என்பதால் கோடான்ஜெண்ட் வரையறுக்கப்பட்டுள்ளது.",
+    "checkTa": "கூட்டுச் சூத்திரத்தால் சரிபார்க்க. «\\cos(A+B)=\\dfrac{4\\cdot3-3\\cdot4}{25}=0», «\\sin(A+B)=\\dfrac{9+16}{25}=1». எனவே அவற்றின் ஈவு பூச்சியம்.",
     "steps": [
       {
         "m": 1,
@@ -34725,9 +34725,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q3-iii": {
     "diagram": null,
     "planEn": "The first angle is acute with tangent «\\dfrac34». The inverse cotangent of «\\dfrac32» is acute with tangent «\\dfrac23».",
-    "checkEn": "Use the 3, 4, 5 triangle for the first angle. The tangent sum denominator is one-half, so the tangent of the sum is defined.",
+    "checkEn": "Subtract «B» from the sum to test the result. The difference formula gives «\\dfrac{17\\cdot3-2\\cdot6}{6\\cdot3+17\\cdot2}=\\dfrac34», the tangent of «A».",
     "planTa": "முதல் கோணம் குறுங்கோணம், அதன் தொடுகோட்டு மதிப்பு «\\dfrac34». «\\dfrac32»-ன் நேர்மாறு கோடான்ஜெண்ட் குறுங்கோணம், அதன் தொடுகோட்டு மதிப்பு «\\dfrac23».",
-    "checkTa": "முதல் கோணத்திற்கு 3, 4, 5 பக்கங்களுடைய முக்கோணத்தைப் பயன்படுத்துக. தொடுகோட்டுக் கூட்டல் சூத்திரத்தின் பகுதி அரை என்பதால் கூட்டுக் கோணத்தின் தொடுகோட்டு மதிப்பு வரையறுக்கப்பட்டுள்ளது.",
+    "checkTa": "விடையைச் சோதிக்கக் கூட்டுக் கோணத்திலிருந்து «B» ஐக் கழிக்க. வித்தியாசச் சூத்திரத்தால் «\\dfrac{17\\cdot3-2\\cdot6}{6\\cdot3+17\\cdot2}=\\dfrac34» கிடைக்கும். இது «A» இன் தொடுகோட்டு மதிப்பு.",
     "steps": [
       {
         "m": 1,
@@ -34764,9 +34764,9 @@ window.SocratesGrade12 = {
       "marks": 3
     },
     "planEn": "Let «S» be the sum of the two inverse tangents and use the tangent addition formula.",
-    "checkEn": "Both tangent inputs are between 0 and 1, so the two angles each lie between 0 and «\\dfrac\\pi4». Their sum lies in the principal range and is recovered without adding a period.",
+    "checkEn": "As a reverse check, subtract the second angle from the proposed sum. Its tangent is «\\dfrac{24-2\\cdot7}{2\\cdot24+7}=\\dfrac2{11}», as required.",
     "planTa": "இரு நேர்மாறு தொடுகோட்டு மதிப்புகளின் கூட்டைக் «S» என்க. தொடுகோட்டுக் கூட்டல் சூத்திரத்தைப் பயன்படுத்துக.",
-    "checkTa": "இரு தொடுகோட்டு உள்ளீடுகளும் 0, 1 ஆகியவற்றுக்கு இடையில் உள்ளன. எனவே ஒவ்வொரு கோணமும் 0, «\\dfrac\\pi4» ஆகியவற்றுக்கு இடையில் உள்ளது. கூட்டுக் கோணம் முதன்மை வீச்சகத்தில் இருப்பதால் காலத்தைக் கூட்ட வேண்டியதில்லை.",
+    "checkTa": "சரிபார்க்கக் கொடுத்த கூட்டுக் கோணத்திலிருந்து இரண்டாம் கோணத்தைக் கழிக்க. வித்தியாசத்தின் தொடுகோட்டு மதிப்பு «\\dfrac{24-2\\cdot7}{2\\cdot24+7}=\\dfrac2{11}» என எதிர்பார்த்தபடி கிடைக்கிறது.",
     "steps": [
       {
         "m": 1,
@@ -34799,9 +34799,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q4-ii": {
     "diagram": null,
     "planEn": "Let «A=\\sin^{-1}\\dfrac35» and «B=\\cos^{-1}\\dfrac{12}{13}». Both are acute. Apply the sine difference formula.",
-    "checkEn": "The corresponding positive ratios are «\\cos A=\\dfrac45» and «\\sin B=\\dfrac5{13}». A difference of acute angles is in the principal inverse sine range, so applying the inverse returns «A-B».",
+    "checkEn": "Also «\\cos(A-B)=\\dfrac{48+15}{65}=\\dfrac{63}{65}>0». This agrees with the principal interval and «16^2+63^2=65^2».",
     "planTa": "«A=\\sin^{-1}\\dfrac35», «B=\\cos^{-1}\\dfrac{12}{13}» என்க. இரண்டும் குறுங்கோணங்கள். சைன் வித்தியாசச் சூத்திரத்தைப் பயன்படுத்துக.",
-    "checkTa": "உரிய மிகையெண் விகிதங்கள் «\\cos A=\\dfrac45», «\\sin B=\\dfrac5{13}». இரு குறுங்கோணங்களின் வித்தியாசம் நேர்மாறு சைனின் முதன்மை வீச்சகத்தில் உள்ளது. எனவே நேர்மாறைப் பயன்படுத்த «A-B» கிடைக்கும்.",
+    "checkTa": "மேலும் «\\cos(A-B)=\\dfrac{48+15}{65}=\\dfrac{63}{65}>0». இது முதன்மை இடைவெளிக்கும் «16^2+63^2=65^2» என்பதற்கும் பொருந்துகிறது.",
     "steps": [
       {
         "m": 1,
@@ -34839,9 +34839,9 @@ window.SocratesGrade12 = {
       "marks": 5
     },
     "planEn": "Let «A,B,C» be the three given inverse tangents. Expand «\\sin(A+B+C)» and take out the product of their cosines.",
-    "checkEn": "The angles are in the principal tangent interval, so none of their cosines is zero. Because their sum is «\\pi», the expanded sine is zero. Divide by the positive factor «K».",
+    "checkEn": "Test three equal angles «\\dfrac\\pi3». Each tangent is «\\sqrt3», and «(\\sqrt3)^3=3\\sqrt3» equals their sum.",
     "planTa": "கொடுத்த மூன்று நேர்மாறு தொடுகோட்டு மதிப்புகளை «A,B,C» என்க. «\\sin(A+B+C)»-ஐ விரித்து அவற்றின் கொசைன் பெருக்கலைப் பிரிக்கவும்.",
-    "checkTa": "கோணங்கள் தொடுகோட்டின் முதன்மை இடைவெளியில் இருப்பதால் அவற்றின் கொசைன்களில் எதுவும் பூச்சியமல்ல. அவற்றின் கூடுதல் «\\pi» என்பதால் விரிவாக்கப்பட்ட சைன் பூச்சியம். மிகையெண் காரணியான «K»-ஆல் வகுக்கவும்.",
+    "checkTa": "மூன்று கோணங்களும் «\\dfrac\\pi3» என எடுத்துச் சோதிக்க. ஒவ்வொன்றின் தொடுகோட்டு மதிப்பும் «\\sqrt3». அவற்றின் பெருக்கற்பலன் «(\\sqrt3)^3=3\\sqrt3» என்பது அவற்றின் கூட்டுக்குச் சமம்.",
     "steps": [
       {
         "m": 1,
@@ -34890,9 +34890,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q7": {
     "diagram": null,
     "planEn": "Set «A=\\tan^{-1}x». The input bound gives «|A|<\\dfrac\\pi6», so both «2A» and «3A» are in the principal tangent interval.",
-    "checkEn": "The double-angle formula gives the second term on the left as «2A». Adding «A» and «2A» gives the tangent formula for «3A». Both denominators are positive under the given strict bound.",
+    "checkEn": "The endpoints matter. At «x=\\pm\\dfrac1{\\sqrt3}», «1-3x^2=0» and «3A=\\pm\\dfrac\\pi2». Both the fraction and the principal-angle test fail there.",
     "planTa": "«A=\\tan^{-1}x» என்க. உள்ளீட்டு எல்லையால் «|A|<\\dfrac\\pi6». எனவே «2A», «3A» இரண்டும் தொடுகோட்டின் முதன்மை இடைவெளியில் உள்ளன.",
-    "checkTa": "இரட்டைக் கோணச் சூத்திரப்படி இடப்பக்கத்தின் இரண்டாம் உறுப்பு «2A». «A», «2A» ஆகியவற்றைக் கூட்டி «3A»-க்கான தொடுகோட்டுச் சூத்திரத்தைப் பெறலாம். கொடுத்த கண்டிப்பான எல்லையின்படி இரு பகுதிகளும் மிகையெண்கள்.",
+    "checkTa": "இரு முனைகளையும் கவனிக்க. «x=\\pm\\dfrac1{\\sqrt3}» எனில் «1-3x^2=0», «3A=\\pm\\dfrac\\pi2». அங்கு பின்னம் வரையறுக்கப்படாது. கோணமும் முதன்மை இடைவெளியில் இல்லை.",
     "steps": [
       {
         "m": 1,
@@ -34927,9 +34927,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q8": {
     "diagram": null,
     "planEn": "Write «U=\\dfrac xy», «V=\\dfrac{x-y}{x+y}». The inputs require «y\\ne0» and «x+y\\ne0». The numerator and denominator in the tangent difference formula are equal.",
-    "checkEn": "The difference lies in «(-\\pi,\\pi)» and its tangent is 1. It could be «\\dfrac\\pi4» or «-\\dfrac{3\\pi}4». Its cosine has the sign of «1+UV», since both individual cosines are positive.",
+    "checkEn": "For «x=0,y=1» the inputs are «0,-1» and the difference is «\\dfrac\\pi4». For «x=-2,y=1» the inputs are «-2,3», so the difference is negative and must be «-\\dfrac{3\\pi}4».",
     "planTa": "«U=\\dfrac xy», «V=\\dfrac{x-y}{x+y}» என்க. உள்ளீடுகளுக்கு «y\\ne0», «x+y\\ne0» தேவை. தொடுகோட்டு வித்தியாசச் சூத்திரத்தில் தொகுதியும் பகுதியும் சமம்.",
-    "checkTa": "கோணங்களின் வித்தியாசம் «(-\\pi,\\pi)»-இல் உள்ளது, அதன் தொடுகோட்டு மதிப்பு 1. அது «\\dfrac\\pi4» அல்லது «-\\dfrac{3\\pi}4» ஆகலாம். இரு தனிக் கோணங்களின் கொசைன்களும் மிகையெண் என்பதால் வித்தியாசத்தின் கொசைன் «1+UV»-ன் குறியைக் கொண்டது.",
+    "checkTa": "«x=0,y=1» எனில் உள்ளீடுகள் «0,-1». வித்தியாசம் «\\dfrac\\pi4». «x=-2,y=1» எனில் உள்ளீடுகள் «-2,3». எனவே வித்தியாசம் எதிர்மம். அது «-\\dfrac{3\\pi}4» ஆகவே வேண்டும்.",
     "steps": [
       {
         "m": 1,
@@ -34963,9 +34963,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q9-i": {
     "diagram": null,
     "planEn": "The sum is positive, so «x>0». The domains then require «x\\ge12». The two angles must be complements.",
-    "checkEn": "For complementary acute angles, the sine of one is the cosine of the other. This gives the displayed equation by the sine and cosine square identity. At 13 both ratios are positive and strictly less than 1, so the matching acute angles really are complementary.",
+    "checkEn": "At «x=13» use a right triangle of sides «5,12,13». The two inverse sines give its two acute angles, which sum to «\\dfrac\\pi2». At «x=-13» both angles would be negative.",
     "planTa": "கூடுதல் மிகையெண் என்பதால் «x>0». சார்பகங்களின்படி «x\\ge12» தேவை. இரு கோணங்களும் ஒன்றுக்கொன்று நிரப்புக் கோணங்கள்.",
-    "checkTa": "நிரப்புக் குறுங்கோணங்களில் ஒன்றின் சைன் மற்றதன் கொசைன். சைன், கொசைன் வர்க்க முற்றொருமையால் காட்டிய சமன்பாடு கிடைக்கிறது. 13-இல் இரு விகிதங்களும் 0, 1 ஆகியவற்றுக்கு இடையில் உள்ளதால் அவற்றுக்குரிய குறுங்கோணங்கள் உண்மையில் நிரப்புக் கோணங்கள்.",
+    "checkTa": "«x=13» எனில் «5,12,13» பக்கங்களுள்ள செங்கோண முக்கோணத்தை எடுக்க. இரு நேர்மாறு சைன்களும் அதன் இரு குறுங்கோணங்களைத் தரும். அவற்றின் கூட்டு «\\dfrac\\pi2». «x=-13» எனில் இரு கோணங்களும் எதிர்மமாகிவிடும்.",
     "steps": [
       {
         "m": 1,
@@ -34998,9 +34998,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q9-ii": {
     "diagram": null,
     "planEn": "Set «A=\\tan^{-1}a» and «B=\\tan^{-1}b». Both are acute, so «2A» and «2B» lie in the principal cosine interval. The right side is «2A-2B» by the cosine double angle identity.",
-    "checkEn": "The difference of two acute angles lies in the inverse tangent range. The tangent difference denominator is «1+ab>0», so taking tangent gives the unique real input «x».",
+    "checkEn": "When «a=b» the two inverse cosines cancel and the formula gives «x=0». Interchanging «a,b» reverses the sign of both the difference and «x», as expected for odd inverse tangent.",
     "planTa": "«A=\\tan^{-1}a», «B=\\tan^{-1}b» என்க. இரண்டும் குறுங்கோணங்கள் என்பதால் «2A», «2B» கொசைனின் முதன்மை இடைவெளியில் உள்ளன. கொசைன் இரட்டைக் கோண முற்றொருமைப்படி வலப்பக்கம் «2A-2B».",
-    "checkTa": "இரு குறுங்கோணங்களின் வித்தியாசம் நேர்மாறு தொடுகோட்டின் வீச்சகத்தில் உள்ளது. தொடுகோட்டு வித்தியாசச் சூத்திரத்தின் பகுதி «1+ab>0». எனவே தொடுகோட்டு மதிப்பைக் காண ஒரே மெய் உள்ளீடு «x» கிடைக்கும்.",
+    "checkTa": "«a=b» எனில் இரு நேர்மாறு கொசைன்களின் வித்தியாசம் பூச்சியம். சூத்திரமும் «x=0» தருகிறது. «a,b» ஐ இடமாற்றினால் வித்தியாசத்தின் குறியும் «x» இன் குறியும் மாறும். இது நேர்மாறு தொடுகோட்டின் ஒற்றைச் சார்புப் பண்புடன் பொருந்தும்.",
     "steps": [
       {
         "m": 1,
@@ -35035,9 +35035,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q9-iii": {
     "diagram": null,
     "planEn": "Require «\\sin x\\ne0». Then «|\\cos x|<1», so the left-hand double angle is in the principal tangent interval. Take tangent of both sides.",
-    "checkEn": "The identity «1-\\cos^2x=\\sin^2x» allows multiplication by the nonzero denominator. Every resulting angle has nonzero sine. The angles on both sides of the original equation lie in «(-\\dfrac\\pi2,\\dfrac\\pi2)», where equal tangent values imply equal angles. The calculation is reversible.",
+    "checkEn": "At «x=\\dfrac\\pi4» both sides have tangent «2\\sqrt2». Each added half-turn reverses the signs of both «\\cos x» and «\\operatorname{cosec} x», so both sides change sign together.",
     "planTa": "«\\sin x\\ne0» வேண்டும். அப்போது «|\\cos x|<1». எனவே இடப்பக்க இரட்டைக் கோணம் தொடுகோட்டின் முதன்மை இடைவெளியில் உள்ளது. இரு பக்கங்களின் தொடுகோட்டு மதிப்பைக் காண்க.",
-    "checkTa": "«1-\\cos^2x=\\sin^2x» முற்றொருமையால் பூச்சியமற்ற பகுதியால் பெருக்க முடியும். கிடைத்த எல்லாக் கோணங்களுக்கும் சைன் பூச்சியமல்ல. இரு பக்கங்களின் கோணங்களும் «(-\\dfrac\\pi2,\\dfrac\\pi2)»-இல் உள்ளன. இந்த இடைவெளியில் ஒரே தொடுகோட்டு மதிப்பைத் தரும் கோணம் ஒன்றே. எனவே இக்கணக்கைத் திருப்பிப் பயன்படுத்தலாம்.",
+    "checkTa": "«x=\\dfrac\\pi4» எனில் இரு பக்கங்களின் தொடுகோட்டு மதிப்பும் «2\\sqrt2». ஒவ்வொரு அரைச் சுற்றைக் கூட்டும்போதும் «\\cos x», «\\operatorname{cosec} x» இரண்டின் குறிகளும் மாறும். எனவே இரு பக்கங்களும் ஒரே நேரத்தில் குறி மாறும்.",
     "steps": [
       {
         "m": 1,
@@ -35070,9 +35070,9 @@ window.SocratesGrade12 = {
   "g12-ch4-ex4.5-q9-iv": {
     "diagram": null,
     "planEn": "As «x>0», both inverse cotangents are acute. Their tangents are «\\dfrac1x» and «\\dfrac1{x+2}». Apply the tangent difference formula.",
-    "checkEn": "The difference of the two acute angles is in the principal tangent interval. The tangent of «\\dfrac\\pi{12}» is «2-\\sqrt3» from subtracting «\\dfrac\\pi6» from «\\dfrac\\pi4». Choose the positive square root for «x+1».",
+    "checkEn": "At «x=\\sqrt3» the first angle is «\\dfrac\\pi6». Since «\\dfrac1{2-\\sqrt3}=2+\\sqrt3», the second is «\\dfrac\\pi{12}». Their difference is «\\dfrac\\pi{12}».",
     "planTa": "«x>0» என்பதால் இரு நேர்மாறு கோடான்ஜெண்ட் மதிப்புகளும் குறுங்கோணங்கள். அவற்றின் தொடுகோட்டு மதிப்புகள் «\\dfrac1x», «\\dfrac1{x+2}». தொடுகோட்டு வித்தியாசச் சூத்திரத்தைப் பயன்படுத்துக.",
-    "checkTa": "இரு குறுங்கோணங்களின் வித்தியாசம் தொடுகோட்டின் முதன்மை இடைவெளியில் உள்ளது. «\\dfrac\\pi4»-இலிருந்து «\\dfrac\\pi6»-ஐக் கழித்தால் «\\dfrac\\pi{12}», அதன் தொடுகோட்டு மதிப்பு «2-\\sqrt3». «x+1»-க்கு நேர்ம வர்க்கமூலத்தைத் தேர்ந்தெடுக்கவும்.",
+    "checkTa": "«x=\\sqrt3» எனில் முதல் கோணம் «\\dfrac\\pi6». «\\dfrac1{2-\\sqrt3}=2+\\sqrt3» என்பதால் இரண்டாம் கோணம் «\\dfrac\\pi{12}». அவற்றின் வித்தியாசம் «\\dfrac\\pi{12}».",
     "steps": [
       {
         "m": 1,
@@ -44304,10 +44304,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.1": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Inverse sine selects an angle in «[-\\dfrac\\pi2,\\dfrac\\pi2]». A negative sine requires its negative half.",
+    "planTa": "நேர்மாறு சைன் «[-\\dfrac\\pi2,\\dfrac\\pi2]» இடைவெளியில் கோணத்தைத் தரும். சைன் குறையெண் என்பதால் எதிர்மப் பகுதியில் தேடுக.",
+    "checkEn": "The conversion «-\\dfrac\\pi6\\cdot\\dfrac{180^\\circ}\\pi=-30^\\circ» gives the same sine.",
+    "checkTa": "«-\\dfrac\\pi6\\cdot\\dfrac{180^\\circ}\\pi=-30^\\circ» என மாற்றினாலும் சைன் மதிப்பு மாறாது.",
     "steps": [
       {
         "en": "Let «\\sin^{-1}\\left(-\\frac{1}{2}\\right) = y», so «\\sin y = -\\frac{1}{2}» with «y \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]».",
@@ -44321,10 +44321,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.2": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Ask whether a real angle can have sine «2» before looking for its principal value.",
+    "planTa": "முதன்மை மதிப்பைத் தேடும் முன் மெய்க் கோணத்தின் சைன் «2» ஆகுமா எனச் சோதிக்க.",
+    "checkEn": "A unit circle has no point at height «2».",
+    "checkTa": "அலகு வட்டத்தில் உயரம் «2» கொண்ட புள்ளி இல்லை.",
     "steps": [
       {
         "en": "The domain of «y = \\sin^{-1} x» is «[-1, 1]». Since «2 \\notin [-1, 1]», «\\sin^{-1}(2)» does not exist.",
@@ -44336,10 +44336,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.3": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "For each input find an angle with that sine inside the principal interval. Reflect the obtuse angle about the vertical axis.",
+    "planTa": "ஒவ்வொரு சைன் மதிப்புக்கும் முதன்மை இடைவெளியில் கோணத்தைக் காண்க. விரிகோணத்தைச் செங்குத்து அச்சில் பிரதிபலிக்க.",
+    "checkEn": "Taking the sine of the three answers gives «\\dfrac1{\\sqrt2},-\\dfrac{\\sqrt3}2,\\dfrac12» in order.",
+    "checkTa": "மூன்று விடைகளின் சைன் மதிப்புகள் முறையே «\\dfrac1{\\sqrt2},-\\dfrac{\\sqrt3}2,\\dfrac12».",
     "steps": [
       {
         "en": "Use the principal range «\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]» of «\\sin^{-1}».",
@@ -44353,10 +44353,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.4": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Bound the entire input of inverse sine. Solve for «x^2» before separating the two signs of «x».",
+    "planTa": "நேர்மாறு சைனின் முழு உள்ளீட்டுக்கும் எல்லையிடுக. «x^2»-ஐக் கண்டபின் «x»-இன் இரு குறிகளையும் கருதுக.",
+    "checkEn": "At «x=\\pm1» the input is «-1». At «x=\\pm\\dfrac1{\\sqrt3}» it is «1». All four endpoints belong.",
+    "checkTa": "«x=\\pm1» எனில் உள்ளீடு «-1». «x=\\pm\\dfrac1{\\sqrt3}» எனில் «1». நான்கு எல்லைப் புள்ளிகளும் அடங்கும்.",
     "steps": [
       {
         "en": "The domain of «\\sin^{-1} u» is «-1 \\le u \\le 1», so require «-1 \\le 2 - 3x^2 \\le 1».",
@@ -44378,10 +44378,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.5": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "On «[0,\\pi]» cosine decreases from one to minus one. Locate the positive value in the first quadrant.",
+    "planTa": "«[0,\\pi]» இல் கொசைன் ஒன்றிலிருந்து எதிர் ஒன்றுவரை குறைகிறது. மிகை மதிப்பை முதலாம் கால்பகுதியில் காண்க.",
+    "checkEn": "The unit circle point at «\\dfrac\\pi6» has horizontal coordinate «\\dfrac{\\sqrt3}2».",
+    "checkTa": "«\\dfrac\\pi6» கோணத்திற்கான அலகு வட்டப் புள்ளியின் கிடைமட்ட ஆயம் «\\dfrac{\\sqrt3}2».",
     "steps": [
       {
         "en": "Let «\\cos^{-1}\\left(\\frac{\\sqrt{3}}{2}\\right) = y», so «\\cos y = \\frac{\\sqrt{3}}{2}» with «y \\in [0, \\pi]».",
@@ -44395,10 +44395,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.6": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the upper semicircle for inverse cosine. Reflection across the horizontal axis preserves the horizontal coordinate.",
+    "planTa": "நேர்மாறு கொசைனுக்கு மேல் அரைவட்டத்தைப் பயன்படுத்துக. கிடைமட்ட அச்சில் பிரதிபலித்தால் கிடைமட்ட ஆயம் மாறாது.",
+    "checkEn": "The first and third answers must be obtuse because their cosines are negative. The second is acute.",
+    "checkTa": "முதல், மூன்றாம் விடைகளின் கொசைன் எதிர்மம் என்பதால் அவை விரிகோணங்கள். இரண்டாவது குறுங்கோணம்.",
     "steps": [
       {
         "en": "Use the principal range «[0, \\pi]» of «\\cos^{-1}».",
@@ -44412,10 +44412,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.7": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Bound the inner sine for every real argument. The angle «x» itself is unrestricted unless the outer input fails.",
+    "planTa": "எல்லா மெய்க் கோணங்களுக்கும் உட்புறச் சைனின் எல்லைகளைக் காண்க. வெளிப்புறச் சார்பின் உள்ளீடு ஏற்புடையதெனில் «x»-க்குக் கட்டுப்பாடு இல்லை.",
+    "checkEn": "Try «x=\\pi» outside the printed interval. The input «\\dfrac{2+0}3=\\dfrac23» is valid.",
+    "checkTa": "அச்சிட்ட இடைவெளிக்கு வெளியே «x=\\pi» என இடுக. உள்ளீடு «\\dfrac{2+0}3=\\dfrac23» ஏற்புடையது.",
     "steps": [
       {
         "en": "The domain of «\\cos^{-1} u» is «-1 \\le u \\le 1», so require «-1 \\le \\dfrac{2+\\sin x}{3} \\le 1».",
@@ -44435,10 +44435,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.8": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The tangent is positive here. Seek the principal angle strictly between zero and a right angle.",
+    "planTa": "இங்கு டேன்ஜென்ட் நேர்மம். பூச்சியத்தைவிடப் பெரியதும் செங்கோணத்தைவிடச் சிறியதுமான முதன்மைக் கோணத்தைக் காண்க.",
+    "checkEn": "Dividing sine by cosine gives «2\\cdot\\dfrac{\\sqrt3}2=\\sqrt3» at this angle.",
+    "checkTa": "இந்தக் கோணத்தில் சைனைக் கொசைனால் வகுக்க «2\\cdot\\dfrac{\\sqrt3}2=\\sqrt3» கிடைக்கும்.",
     "steps": [
       {
         "en": "Let «\\tan^{-1}(\\sqrt{3}) = y», so «\\tan y = \\sqrt{3}» with «y \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)».",
@@ -44452,10 +44452,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.9": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Distinguish the two orders of composition. Inverse tangent returns a principal angle, while tangent recovers the original real input.",
+    "planTa": "சார்புகளின் வரிசையைக் கவனிக்க. நேர்மாறு டேன்ஜென்ட் முதன்மைக் கோணத்தைத் தரும். அதன்பின் டேன்ஜென்ட் எடுத்தால் கொடுத்த மெய்யெண் கிடைக்கும்.",
+    "checkEn": "In part (ii), «\\dfrac{3\\pi}5-(-\\dfrac{2\\pi}5)=\\pi», exactly one tangent period.",
+    "checkTa": "பகுதி (ii) இல் «\\dfrac{3\\pi}5-(-\\dfrac{2\\pi}5)=\\pi». இது டேன்ஜென்டின் ஒரு காலம்.",
     "steps": [
       {
         "en": "Use «\\tan^{-1} : \\mathbb{R} \\to \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)» and period «\\pi» of «\\tan».",
@@ -44469,10 +44469,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.10": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Select each angle on its own principal branch before using a common denominator.",
+    "planTa": "ஒவ்வொரு கோணத்தையும் அதற்குரிய முதன்மை இடைவெளியில் தேர்ந்தபின் பொதுப் பகுதியைப் பயன்படுத்துக.",
+    "checkEn": "In degrees the same sum is «-45^\\circ+60^\\circ-30^\\circ=-15^\\circ».",
+    "checkTa": "பாகை அளவில் அதே கூடுதல் «-45^\\circ+60^\\circ-30^\\circ=-15^\\circ».",
     "steps": [
       {
         "en": "Evaluate each principal value separately within its principal branch.",
@@ -44494,10 +44494,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.11": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Name the inverse sine angle. Its cosine must be positive in the open principal interval.",
+    "planTa": "நேர்மாறு சைன் கோணத்திற்குப் பெயரிடுக. திறந்த முதன்மை இடைவெளியில் அதன் கொசைன் நேர்மம்.",
+    "checkEn": "At «x=\\pm1» the cosine vanishes. This explains why both endpoints are excluded.",
+    "checkTa": "«x=\\pm1» எனில் கொசைன் பூச்சியம். எனவே இரு எல்லைகளும் விலக்கப்படுகின்றன.",
     "steps": [
       {
         "en": "Let «\\theta = \\sin^{-1} x», so «\\sin\\theta = x» and «\\theta \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)» (since «|x| < 1»).",
@@ -44517,10 +44517,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.12": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Take reciprocals of the given values to identify the sine and cosine. Use each inverse function’s own principal range.",
+    "planTa": "கொடுத்த மதிப்புகளின் தலைகீழிகளை எடுத்து சைன், கொசைனைக் காண்க. ஒவ்வொரு நேர்மாறு சார்பிற்கும் உரிய முதன்மை வீச்சைப் பயன்படுத்துக.",
+    "checkEn": "The sine of the first angle is «-1». The cosine of the second is «-\\dfrac12», whose reciprocal is «-2».",
+    "checkTa": "முதல் கோணத்தின் சைன் «-1». இரண்டாம் கோணத்தின் கொசைன் «-\\dfrac12». அதன் தலைகீழி «-2».",
     "steps": [
       {
         "en": "(i) The principal range of «\\operatorname{cosec}^{-1}» is «\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right] \\setminus \\{0\\}». Since «\\operatorname{cosec}(-\\frac{\\pi}{2}) = -1», «\\operatorname{cosec}^{-1}(-1) = -\\frac{\\pi}{2}».",
@@ -44538,10 +44538,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.13": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "A negative secant requires a negative cosine. The principal secant angle therefore lies in the second quadrant.",
+    "planTa": "செக்கன்ட் எதிர்மம் எனில் கொசைனும் எதிர்மம். எனவே முதன்மைக் கோணம் இரண்டாம் கால்பகுதியில் அமையும்.",
+    "checkEn": "The reciprocal of «-\\dfrac{\\sqrt3}2» is «-\\dfrac{2\\sqrt3}3».",
+    "checkTa": "«-\\dfrac{\\sqrt3}2»-இன் தலைகீழி «-\\dfrac{2\\sqrt3}3».",
     "steps": [
       {
         "en": "Let «\\theta = \\sec^{-1}\\left(-\\frac{2\\sqrt{3}}{3}\\right)» with «\\theta \\in [0, \\pi] \\setminus \\{\\frac{\\pi}{2}\\}».",
@@ -44555,10 +44555,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.14": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Positive cotangent puts the principal angle in the first quadrant. Choose adjacent and opposite lengths in the given ratio.",
+    "planTa": "கோடேன்ஜென்ட் நேர்மம் என்பதால் முதன்மைக் கோணம் முதலாம் கால்பகுதியில் உள்ளது. அடுத்துள்ள பக்கத்தையும் எதிர்ப்பக்கத்தையும் கொடுத்த விகிதத்தில் தேர்க.",
+    "checkEn": "The lengths «1,7» give squared hypotenuse «1+49=50», so the cosine is positive and less than one.",
+    "checkTa": "பக்கங்கள் «1,7» எனில் கர்ணத்தின் வர்க்கம் «1+49=50». எனவே கொசைன் நேர்மமாகவும் ஒன்றைவிடச் சிறியதாகவும் உள்ளது.",
     "steps": [
       {
         "en": "Since «\\cot^{-1} x \\in (0, \\pi)» and «\\cot\\theta = \\frac{1}{7} > 0», «\\theta» is acute («\\theta \\in (0, \\frac{\\pi}{2})») with «\\tan\\theta = 7».",
@@ -44579,10 +44579,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.15": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The square root hides the sign of «x». Compare principal quadrants separately for positive and negative inputs.",
+    "planTa": "வர்க்கமூலத்தால் «x»-இன் குறி தெரியாது. மிகை, குறை உள்ளீடுகளுக்கு முதன்மைக் கால்பகுதிகளைத் தனித்தனியே ஒப்பிடுக.",
+    "checkEn": "At «x=-2» the angles are «\\dfrac\\pi3» and «\\dfrac{2\\pi}3». This rules out the negative branch.",
+    "checkTa": "«x=-2» எனில் கோணங்கள் «\\dfrac\\pi3», «\\dfrac{2\\pi}3». ஆகவே எதிர்மக் கிளையில் சமத்துவம் இல்லை.",
     "steps": [
       {
         "en": "Let «\\alpha = \\cot^{-1}\\left(\\frac{1}{\\sqrt{x^2-1}}\\right)», so «\\cot\\alpha = \\frac{1}{\\sqrt{x^2-1}} > 0» and «\\alpha \\in (0, \\frac{\\pi}{2})» is acute.",
@@ -44608,10 +44608,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.16": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Combine one inverse sine with one inverse cosine. Only a single inverse cosine remains to be bounded.",
+    "planTa": "ஒரு நேர்மாறு சைனையும் ஒரு நேர்மாறு கொசைனையும் கூட்டுக. எஞ்சும் ஒரு நேர்மாறு கொசைனின் எல்லைகளைக் காண்க.",
+    "checkEn": "The lower bound occurs at «x=1» and the upper at «x=-1». Both are attained.",
+    "checkTa": "«x=1» இல் கீழெல்லையும் «x=-1» இல் மேலெல்லையும் எட்டப்படுகின்றன.",
     "steps": [
       {
         "en": "Use the identity «\\sin^{-1} x + \\cos^{-1} x = \\frac{\\pi}{2}» for «x \\in [-1, 1]».",
@@ -44633,10 +44633,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.17": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use whole periods and reflections to place each angle in its own principal interval. The last input is in radians.",
+    "planTa": "முழுக் காலங்களையும் பிரதிபலிப்பையும் பயன்படுத்தி ஒவ்வொரு கோணத்தையும் உரிய முதன்மை இடைவெளிக்குள் கொண்டுவருக. கடைசி உள்ளீடு ரேடியனில் உள்ளது.",
+    "checkEn": "In part (iv), «3\\pi<10<\\dfrac{7\\pi}2» implies «-\\dfrac\\pi2<3\\pi-10<0», as the sine sign requires.",
+    "checkTa": "பகுதி (iv) இல் «3\\pi<10<\\dfrac{7\\pi}2» என்பதால் «-\\dfrac\\pi2<3\\pi-10<0». இது சைனின் குறிக்குப் பொருந்துகிறது.",
     "steps": [
       {
         "en": "Fold each angle into the principal range of its inverse function.",
@@ -44650,10 +44650,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.18": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Fix the principal angles before halving them. In part (iii) the two fractions are the sine and cosine of one double angle.",
+    "planTa": "அரைக்கோணம் காணும் முன் முதன்மைக் கோணங்களைத் தேர்க. பகுதி (iii) இல் இரு பின்னங்களும் ஒரே இரட்டைக் கோணத்தின் சைன், கொசைன் ஆகும்.",
+    "checkEn": "At «a=-1» the two halves cancel. At «a=1» they add to «\\dfrac\\pi2», where tangent is undefined.",
+    "checkTa": "«a=-1» இல் அரைக்கோணங்களின் கூடுதல் பூச்சியம். «a=1» இல் கூடுதல் «\\dfrac\\pi2». அங்கு டேன்ஜென்ட் வரையறுக்கப்படவில்லை.",
     "steps": [
       {
         "en": "(i) Substitute «\\sin^{-1}(-\\frac{1}{2}) = -\\frac{\\pi}{6}».",
@@ -44693,10 +44693,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.19": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Inverse cosine selects an angle on the upper semicircle. Its sine is nonnegative even when its cosine is negative.",
+    "planTa": "நேர்மாறு கொசைன் மேல் அரைவட்டத்தில் கோணத்தைத் தரும். கொசைன் எதிர்மமாக இருந்தாலும் சைன் குறையெண்ணாகாது.",
+    "checkEn": "At «x=-\\dfrac12» the angle is «\\dfrac{2\\pi}3». Its negative tangent confirms the sign of the denominator.",
+    "checkTa": "«x=-\\dfrac12» எனில் கோணம் «\\dfrac{2\\pi}3». டேன்ஜென்ட் எதிர்மமாக இருப்பது பகுதியின் குறியை உறுதிசெய்கிறது.",
     "steps": [
       {
         "en": "Let «\\theta = \\cos^{-1} x \\in (0, \\pi) \\setminus \\{\\frac{\\pi}{2}\\}», so «\\cos\\theta = x» and «\\sin\\theta > 0».",
@@ -44710,10 +44710,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.20": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use a right triangle with side lengths «3,4,5» for both principal angles. Convert secant to cosine first.",
+    "planTa": "இரு முதன்மைக் கோணங்களுக்கும் «3,4,5» பக்கங்கள் கொண்ட செங்கோண முக்கோணத்தைப் பயன்படுத்துக. முதலில் செக்கன்டைக் கொசைனாக மாற்றுக.",
+    "checkEn": "The two angles coincide. The double-angle formula gives «2\\cdot\\dfrac35\\cdot\\dfrac45=\\dfrac{24}{25}».",
+    "checkTa": "இரு கோணங்களும் சமம். இரட்டைக் கோணச் சூத்திரப்படி «2\\cdot\\dfrac35\\cdot\\dfrac45=\\dfrac{24}{25}».",
     "steps": [
       {
         "en": "Convert «\\sec^{-1}\\left(\\frac{5}{4}\\right)» to «\\sin^{-1}».",
@@ -44735,10 +44735,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.21": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Find the tangent of each sum. Keep track of the sign of its cosine to select the angle itself.",
+    "planTa": "ஒவ்வொரு கூடுதலின் டேன்ஜென்டைக் காண்க. கோணத்தைத் தீர்மானிக்க அதன் கொசைனின் குறியையும் கவனிக்க.",
+    "checkEn": "Both sums are positive and acute. Their tangents therefore determine them uniquely.",
+    "checkTa": "இரு கூடுதல்களும் மிகை குறுங்கோணங்கள். எனவே அவற்றின் டேன்ஜென்ட் மதிப்புகள் கோணங்களைத் தனித்தனியே உறுதிசெய்கின்றன.",
     "steps": [
       {
         "en": "(i) Since «\\frac{1}{2}\\cdot\\frac{1}{3} = \\frac{1}{6} < 1», apply «\\tan^{-1} x + \\tan^{-1} y = \\tan^{-1}\\dfrac{x+y}{1-xy}».",
@@ -44760,10 +44760,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.22": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Name the three acute angles. The sum of the first two is supplementary to the third, so expand its cosine.",
+    "planTa": "மூன்று குறுங்கோணங்களுக்கும் பெயரிடுக. முதல் இரண்டின் கூடுதல் மூன்றாவது கோணத்தின் மிகைநிரப்புக் கோணம். அதன் கொசைனை விரிக்க.",
+    "checkEn": "Before squaring, the product of the two positive sines must equal «xy+z», also positive.",
+    "checkTa": "வர்க்கமாக்கும் முன் நேர்மமான இரு சைன்களின் பெருக்கற்பலன் நேர்மமான «xy+z»-க்குச் சமமாக வேண்டும்.",
     "steps": [
       {
         "en": "Let «\\alpha = \\cos^{-1} x» and «\\beta = \\cos^{-1} y», so «\\alpha + \\beta = \\pi - \\cos^{-1} z».",
@@ -44796,10 +44796,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.23": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use consecutive differences of inverse tangents. A whole multiple of «\\pi» will not change the final tangent.",
+    "planTa": "அடுத்தடுத்த நேர்மாறு டேன்ஜென்ட்களின் வித்தியாசங்களைப் பயன்படுத்துக. «\\pi»-இன் முழு மடங்கால் இறுதி டேன்ஜென்ட் மதிப்பு மாறாது.",
+    "checkEn": "When «d=0» all terms are equal, so both the sum and the endpoint numerator vanish.",
+    "checkTa": "«d=0» எனில் எல்லா உறுப்புகளும் சமம். எனவே கூடுதலும் இறுதிப் பின்னத்தின் தொகுதியும் பூச்சியம்.",
     "steps": [
       {
         "en": "Put «\\theta_k=\\tan^{-1}a_k». Consecutive terms differ by «d», so the tangent difference formula gives",
@@ -44829,10 +44829,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.24": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "For positive «x», compare the left side with the difference between «\\dfrac\\pi4» and the principal inverse tangent of «x».",
+    "planTa": "«x» நேர்மம் எனில் இடப்பக்கத்தை «\\dfrac\\pi4»-க்கும் «x»-இன் முதன்மை நேர்மாறு டேன்ஜென்ட்டுக்கும் உள்ள வித்தியாசத்துடன் ஒப்பிடுக.",
+    "checkEn": "Substitution gives «\\dfrac\\pi4-\\dfrac\\pi6=\\dfrac\\pi{12}» on the left, half of «\\dfrac\\pi6» on the right.",
+    "checkTa": "பிரதியிட்டால் இடப்பக்கம் «\\dfrac\\pi4-\\dfrac\\pi6=\\dfrac\\pi{12}». வலப்பக்கமும் «\\dfrac\\pi6»-இன் பாதியே.",
     "steps": [
       {
         "en": "Since «x > 0», «\\tan^{-1}\\left(\\frac{1-x}{1+x}\\right) = \\tan^{-1} 1 - \\tan^{-1} x = \\frac{\\pi}{4} - \\tan^{-1} x».",
@@ -44854,10 +44854,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.25": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the complementary-angle identity on the common domain. Inverse sine increases throughout that domain.",
+    "planTa": "பொது வரையறைத் தொகுதியில் நிரப்புக் கோண முற்றொருமையைப் பயன்படுத்துக. அத்தொகுதி முழுவதும் நேர்மாறு சைன் அதிகரிக்கிறது.",
+    "checkEn": "At «x=\\dfrac1{\\sqrt2}» the angles are equal, but at «x=1» the first exceeds the second.",
+    "checkTa": "«x=\\dfrac1{\\sqrt2}» இல் கோணங்கள் சமம். «x=1» இல் முதல் கோணம் இரண்டாவதைவிடப் பெரியது.",
     "steps": [
       {
         "en": "Note that «x \\in [-1, 1]». Add «\\sin^{-1} x» to both sides and use «\\sin^{-1} x + \\cos^{-1} x = \\frac{\\pi}{2}».",
@@ -44877,10 +44877,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.26": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Express cotangent as cosine divided by sine. A zero cosine is allowed, but a zero sine is excluded.",
+    "planTa": "கோடேன்ஜென்டைக் கொசைனுக்கும் சைனுக்கும் உள்ள விகிதமாக எழுதுக. கொசைன் பூச்சியமாகலாம். சைன் பூச்சியமாகக் கூடாது.",
+    "checkEn": "At «x=\\pm1» the cosine and hence the cotangent are zero. The original expression is undefined at «x=0».",
+    "checkTa": "«x=\\pm1» இல் கொசைனும் கோடேன்ஜென்ட்டும் பூச்சியம். «x=0» இல் கொடுத்த கோவை வரையறுக்கப்படவில்லை.",
     "steps": [
       {
         "en": "Let «\\theta = \\sin^{-1} x». Since «x \\neq 0», «\\theta \\in \\left[-\\frac{\\pi}{2}, 0\\right) \\cup \\left(0, \\frac{\\pi}{2}\\right]».",
@@ -44900,10 +44900,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.27": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "The given bound makes the tangent addition denominator positive. Retain that bound when testing the roots.",
+    "planTa": "கொடுத்த நிபந்தனையால் டேன்ஜென்ட் கூட்டல் சூத்திரத்தின் பகுதி நேர்மம். மூலங்களைச் சோதிக்கும்போதும் இந்நிபந்தனையைப் பயன்படுத்துக.",
+    "checkEn": "For «x=\\dfrac16», the numerator and denominator both equal «\\dfrac56». Both angles are acute and their sum has positive cosine.",
+    "checkTa": "«x=\\dfrac16» எனில் தொகுதியும் பகுதியும் «\\dfrac56». இரண்டும் குறுங்கோணங்கள். அவற்றின் கூடுதலின் கொசைன் நேர்மம்.",
     "steps": [
       {
         "en": "Since «(2x)(3x) = 6x^2 < 1», apply «\\tan^{-1} u + \\tan^{-1} v = \\tan^{-1}\\dfrac{u+v}{1-uv}».",
@@ -44929,10 +44929,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.28": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "First exclude the two poles. Combine the tangents, then check whether their sum represents the requested principal angle.",
+    "planTa": "முதலில் இரு பகுதிகளும் பூச்சியமாகும் மதிப்புகளை விலக்குக. டேன்ஜென்ட்களை இணைத்தபின் கோணங்களின் கூடுதல் கேட்ட முதன்மைக் கோணமா எனச் சோதிக்க.",
+    "checkEn": "Replacing «x» by «-x» exchanges the two terms. Thus each admissible positive solution has a negative partner.",
+    "checkTa": "«x»-க்குப் பதில் «-x» என இட இரு உறுப்புகளும் இடம் மாறும். எனவே ஏற்கத்தக்க ஒவ்வொரு மிகைத் தீர்வுக்கும் ஒரு குறைத் தீர்வு உண்டு.",
     "steps": [
       {
         "en": "Combine the two «\\tan^{-1}» terms and equate the tangent to «\\tan\\frac{\\pi}{4} = 1».",
@@ -44959,10 +44959,10 @@ window.SocratesGrade12 = {
   },
   "g12-ch4-example-4.29": {
     "diagram": null,
-    "planEn": "Use the given quantities and conditions in the working below.",
-    "planTa": "கொடுக்கப்பட்ட அளவுகளையும் நிபந்தனைகளையும் கீழுள்ள தீர்வில் பயன்படுத்துக.",
-    "checkEn": "Compare the result with the stated conditions and the final answer.",
-    "checkTa": "கிடைத்த முடிவைக் கொடுக்கப்பட்ட நிபந்தனைகளுடனும் இறுதி விடையுடனும் ஒப்பிடுக.",
+    "planEn": "Use the nonnegative cosine of the principal sine angle and a right triangle for the inverse cotangent.",
+    "planTa": "முதன்மைச் சைன் கோணத்தின் குறையற்ற கொசைனையும் நேர்மாறு கோடேன்ஜென்ட்டுக்கு ஒரு செங்கோண முக்கோணத்தையும் பயன்படுத்துக.",
+    "checkEn": "For either sign the inner sine value is «\\pm\\dfrac35». Both corresponding angles have cosine «\\dfrac45».",
+    "checkTa": "இரு குறிகளுக்கும் உட்புறச் சைன் மதிப்பு «\\pm\\dfrac35». அவற்றுக்குரிய இரு கோணங்களின் கொசைனும் «\\dfrac45».",
     "steps": [
       {
         "en": "Simplify the LHS using «\\cos(\\sin^{-1} u) = \\sqrt{1-u^2}».",
