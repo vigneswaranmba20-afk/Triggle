@@ -145,7 +145,9 @@ DIAGRAMS = {'argand-plane', 'conjugate', 'modulus', 'circle-locus', 'argument', 
 
 
 def audit_diagram(page, name, lang, width, shots):
-    figure = page.locator('.glee-figure')
+    figures = page.locator('.glee-figure')
+    expect(figures).to_have_count(2 if name in ('modulus', 'equal-modulus') else 1)
+    figure = figures.nth(1 if name == 'equal-modulus' else 0)
     control = figure.locator('select')
     if name == 'roots-of-unity':
         expect(control).to_have_value('3')
@@ -239,6 +241,12 @@ def audit_diagram(page, name, lang, width, shots):
             assert data['maths'] == [r'OM=|x|,\quad MP=|y|', r'OP=|z|=\sqrt{x^2+y^2}']
         elif name == 'conjugate':
             assert dots[0][0] == dots[1][0] and dots[0][1]+dots[1][1] == 2*data['origin'][1]
+        elif name == 'equal-modulus':
+            (x,y,r), *points = dots
+            assert [x,y] == data['origin'] and r == 65 and len(points) == 4
+            assert {(u-x,y-v) for u,v,_ in points} == {(39,52),(-39,52),(-39,-52),(39,-52)}
+            assert all(abs(((u-x)**2+(v-y)**2)**.5-r)<.01 for u,v,_ in points)
+            assert {'3 + 4i','−3 + 4i','−3 − 4i','3 − 4i'} <= set(data['labels'])
 
 
 def run(url, shots):
@@ -323,6 +331,12 @@ def run(url, shots):
                         'library-2/definitions/equality': [('eureka-03-equality-gold.mp4', 'e94577a129fb9990c426e6e006326eafb3ee83d623152e093a6f0f553ed0d96e')],
                         'library-2/formulas/complex-arithmetic': [('eureka-04-addition-subtraction-revised.mp4', 'eee3acbb7cfc7829da2a4598ea704e6de10fe636c8d85b19e04922e4f5e20876'), ('eureka-05-multiplication-division-inverse.mp4', '775dde28cc4075740c462cfedb7146582378f74f01bebd9a7203d41d58077ad9')],
                         'library-2/theorems/multiplicative-inverse': [('eureka-05-multiplication-division-inverse.mp4', '775dde28cc4075740c462cfedb7146582378f74f01bebd9a7203d41d58077ad9')],
+                        'library-2/definitions/conjugate': [('eureka-06-conjugate.mp4', '36f446d8c01d9c9c8a9d76fa93f6bf8c60884ba1ad2ebcf04fbddcc207b14eb1')],
+                        'library-2/formulas/conjugation': [('eureka-06-conjugate.mp4', '36f446d8c01d9c9c8a9d76fa93f6bf8c60884ba1ad2ebcf04fbddcc207b14eb1')],
+                        'library-2/theorems/conjugate-real-imaginary': [('eureka-06-conjugate.mp4', '36f446d8c01d9c9c8a9d76fa93f6bf8c60884ba1ad2ebcf04fbddcc207b14eb1')],
+                        'library-2/definitions/modulus': [('eureka-07-modulus.mp4', '89ff123f917b25fc88ebd9e45ef12246123c7cfb70efedc80144e41a7fbfdc4e')],
+                        'library-2/formulas/modulus': [('eureka-07-modulus.mp4', '89ff123f917b25fc88ebd9e45ef12246123c7cfb70efedc80144e41a7fbfdc4e'), ('eureka-08-triangle-inequalities.mp4', 'e45a7acd8bbcb1ca14d1161b912b99b216975d7b04b5f2dfc8f9ce691a067d33')],
+                        'library-2/theorems/triangle-inequality': [('eureka-08-triangle-inequalities.mp4', 'e45a7acd8bbcb1ca14d1161b912b99b216975d7b04b5f2dfc8f9ce691a067d33')],
                     }.get(route, []) if lang == 'en' else []
                     expect(cards).to_have_count(len(expected))
                     for ci, (filename, checksum) in enumerate(expected):
@@ -333,6 +347,11 @@ def run(url, shots):
                           const previous = card.previousElementSibling;
                           return !!previous && previous.tagName !== 'H2';
                         }"""), 'Video must follow the key formula within the section'
+                        if route == 'library-2/formulas/modulus':
+                            expected_heading = ['Modulus & distance', 'Summary properties (1)–(8)'][ci]
+                            assert card.evaluate("card => card.closest('section').querySelector('h2').textContent") == expected_heading
+                        if route == 'library-2/theorems/triangle-inequality':
+                            assert card.evaluate("card => card.closest('section').nextElementSibling.querySelector('h2').textContent") == 'When is equality attained?'
                         video = card.locator('video')
                         assert video.get_attribute('src') is None
                         assert video.get_attribute('autoplay') is None
@@ -345,6 +364,12 @@ def run(url, shots):
                         assert asset.ok
                         import hashlib
                         assert hashlib.sha256(asset.body()).hexdigest() == checksum
+                        # Decode each new H.264 lesson in the real browser on its primary route.
+                        durations = {'library-2/definitions/conjugate': 203, 'library-2/definitions/modulus': 210, 'library-2/theorems/triangle-inequality': 215}
+                        if route in durations:
+                            video.evaluate("v => { v.muted = true; v.play().catch(() => {}); }")
+                            page.wait_for_function('v => v.currentTime > 0 && v.videoWidth === 720 && v.videoHeight === 1280', arg=video.element_handle(), timeout=12000)
+                            assert abs(video.evaluate('v => v.duration') - durations[route]) < .25
                         card.locator('summary').tap()
                         assert video.evaluate('v => v.paused')
                     if route == 'library-2/definitions/imaginary-unit':
@@ -458,6 +483,8 @@ def run(url, shots):
                     name = route.split('/')[-1]
                     if w in (320, 360, 390, 430) and not zoom and route.startswith('library-2/definitions/') and name in DIAGRAMS:
                         audit_diagram(page, name, lang, w, shots)
+                        if name == 'modulus':
+                            audit_diagram(page, 'equal-modulus', lang, w, shots)
                     capture = (w in (320, 360, 390, 412) and not zoom and route in (
                         'chapter-2',
                         'library-2/definitions/argand-plane',
