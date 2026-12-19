@@ -3502,12 +3502,12 @@
   "g12-ch6-ex6.10-q3": {
     "status": "repaired",
     "reason": "With first two edges i,j, third edge 2k gives +2 and −2k gives −2. All pairwise scalar products remain zero.",
-    "sha256": "a6574386693c03a87be64e14086090abf3144b369cb24f1e1d4321849fa611ee"
+    "sha256": "84c2ef45e964816f80325ef9933baa6a837807389b352931d59b197b3d4c284c"
   },
   "g12-ch6-ex6.10-q4": {
     "status": "repaired",
     "reason": "For a=i and b=j, choosing c=i gives j, while c=−i gives −j. Both satisfy the printed relations.",
-    "sha256": "ddbb07f558739658a60ecee7f2816b3672dae308b962adb4f4b91a76aa450fe7"
+    "sha256": "894577fb55d2193453e6ac653ab1e2aa7c03e5afdeb2bfe9c2d19fdef6d5c31a"
   },
   "g12-ch6-ex6.10-q5": {
     "status": "repaired",
